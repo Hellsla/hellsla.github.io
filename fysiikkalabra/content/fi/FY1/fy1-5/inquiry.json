@@ -367,9 +367,9 @@
           "feedback": "Suoraan verrannollisen suureen kuvaaja kulkee origon kautta, koska suhde $s : t$ on vakio. Tässä suora alkaa kohdasta $s_0 \\neq 0$, joten suhde $s : t$ muuttuu ajan mukana."
         },
         {
-          "text": "Kuljettu matka $\\Delta s = s - s_0$ on suoraan verrannollinen aikaan $t$.",
+          "text": "Paikan muutos $\\Delta s = s - s_0$ on suoraan verrannollinen aikaan $t$.",
           "correct": true,
-          "feedback": "Oikein. Suora on joka kohdassa yhtä jyrkkä, joten $\\Delta s = vt$ ja suhde $\\Delta s : t = v$ on vakio. Paikasta $s$ vähennetään alkupaikka $s_0$, ja jäljelle jäävä matka on verrannollinen aikaan."
+          "feedback": "Oikein. Suora on joka kohdassa yhtä jyrkkä, joten $\\Delta s = vt$ ja suhde $\\Delta s : t = v$ on vakio. Paikasta $s$ vähennetään alkupaikka $s_0$, ja jäljelle jäävä paikan muutos on verrannollinen aikaan."
         },
         {
           "text": "Kappale ei liiku tasaisesti, koska suora ei kulje origon kautta.",

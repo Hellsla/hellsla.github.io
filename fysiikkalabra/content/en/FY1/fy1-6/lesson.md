@@ -52,7 +52,7 @@ When there is no air resistance, all objects fall with the same acceleration reg
   <foreignObject x="255" y="391.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{same speed}$</div></foreignObject>
 </svg>
 
-In air the situation is different. When objects have the same shape and size, they move in the same air at the same speed and so the air resistance is the same. It slows the fall more the smaller the mass is: of two balls of the same size, the lighter one lags behind in air. A feather has a large surface and a small mass, so air resistance slows it much more than a hammer, and this is why at home a feather falls more slowly. Mass matters in air only because air resistance is also acting; in a vacuum all objects fall alike.
+In air the situation is different. When two objects of the same shape and size move in the same air at the same speed, the air resistance on them is equally large. It slows the fall more the smaller the mass is: of two balls of the same size, the lighter one lags behind in air. A feather has a large surface and a small mass, so air resistance slows it much more than a hammer, and this is why at home a feather falls more slowly. Mass matters in air only because air resistance is also acting; in a vacuum all objects fall alike.
 
 ```pysahdy
 In free fall all objects have the same $g$. Why does a feather still fall more slowly than a hammer at home?

@@ -367,9 +367,9 @@
           "feedback": "The graph of a directly proportional quantity passes through the origin, because the ratio $s : t$ is constant. Here the line starts from $s_0 \\neq 0$, so the ratio $s : t$ changes with time."
         },
         {
-          "text": "The distance travelled $\\Delta s = s - s_0$ is directly proportional to the time $t$.",
+          "text": "The change in position $\\Delta s = s - s_0$ is directly proportional to the time $t$.",
           "correct": true,
-          "feedback": "Correct. The line is equally steep everywhere, so $\\Delta s = vt$ and the ratio $\\Delta s : t = v$ is constant. When the initial position $s_0$ is subtracted from the position $s$, the remaining distance is proportional to time."
+          "feedback": "Correct. The line is equally steep everywhere, so $\\Delta s = vt$ and the ratio $\\Delta s : t = v$ is constant. When the initial position $s_0$ is subtracted from the position $s$, the remaining change in position is proportional to time."
         },
         {
           "text": "The object does not move uniformly, because the line does not pass through the origin.",

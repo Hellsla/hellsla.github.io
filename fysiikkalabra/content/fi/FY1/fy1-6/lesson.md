@@ -52,7 +52,7 @@ Kun ilmanvastusta ei ole, kaikki kappaleet putoavat samalla kiihtyvyydellä riip
   <foreignObject x="248.5" y="391.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{sama nopeus}$</div></foreignObject>
 </svg>
 
-Ilmassa tilanne on toinen. Kun kappaleiden muoto ja koko ovat samat, ne liikkuvat samassa ilmassa samalla nopeudella ja ilmanvastus on siksi sama. Se hidastaa putoamista sitä enemmän, mitä pienempi massa on: samankokoisista palloista kevyempi jää ilmassa jälkeen. Höyhenellä on suuri pinta ja pieni massa, joten ilmanvastus hidastaa sitä paljon enemmän kuin vasaraa, ja siksi kotona höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana; tyhjiössä kaikki kappaleet putoavat samoin.
+Ilmassa tilanne on toinen. Kun kaksi muodoltaan ja kooltaan samanlaista kappaletta liikkuu samassa ilmassa samalla nopeudella, niihin kohdistuu yhtä suuri ilmanvastus. Se hidastaa putoamista sitä enemmän, mitä pienempi massa on: samankokoisista palloista kevyempi jää ilmassa jälkeen. Höyhenellä on suuri pinta ja pieni massa, joten ilmanvastus hidastaa sitä paljon enemmän kuin vasaraa, ja siksi kotona höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana; tyhjiössä kaikki kappaleet putoavat samoin.
 
 ```pysahdy
 Vapaassa pudotuksessa kaikilla kappaleilla on sama $g$. Miksi höyhen kuitenkin putoaa kotona hitaammin kuin vasara?

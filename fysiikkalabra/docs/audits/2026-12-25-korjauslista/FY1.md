@@ -281,6 +281,32 @@ Taulukko on muodostettu suoraan git-erosta (lauseittain; pitkistä kohdista vain
 
 Todennäköisiä ongelmia ei korjattu, paitsi yllä mainitut. Vastausta tai opetettua sisältöä muuttavat ovat kohdassa Kysymykset opettajalle.
 
+## STYLE-FY1-4-raportin kohdat (koordinaattori, haara claude/korjauslista-style-fy1-4)
+
+Kaikki kuusi tekstikorjausta hyväksytty ja tehty kolmella kielellä (korttia ei ole selkosuomeksi).
+
+| Kohta | Tila | UUSI (suomi) |
+|---|---|---|
+| fy1-6 teoria | korjattu (virke oli tässä työssä tehty virhe: ehto oli muuttunut väitteeksi) | Kun kaksi muodoltaan ja kooltaan samanlaista kappaletta liikkuu samassa ilmassa samalla nopeudella, niihin kohdistuu yhtä suuri ilmanvastus. |
+| fy1-7 Testaa 3 | korjattu; mäntyä käytetään vain tässä laskussa; vastausarvo ja toleranssi ennallaan | 4,0 kg, kaksi merkitsevää numeroa (B 1027) |
+| fy1-3 virhearvio | korjattu | Keskiarvon epävarmuus on yleensä tätä hajontaa pienempi, ja se pienenee, kun mittauksia on enemmän. Siksi Δx on keskiarvolle varovainen arvio. |
+| fy1-5 suoraan verrannollisuus | korjattu | … ja suuntautuu positiiviseen suuntaan … |
+| fy1-5 Testaa 1 | korjattu (vaihtoehto ja palaute) | Paikan muutos Δs = s − s₀ on suoraan verrannollinen aikaan t. |
+| kortti fy1-keskinopeus | korjattu | Kun kappale liikkuu suoraa pitkin yhteen suuntaan, siirtymän suuruus on sama kuin kuljettu matka. |
+
+### Ehdotukset opettajalle (PED-08; ei tehty)
+
+**fy1-4, Testaa ja arvioi (tavoite ”milloin lineaarinen malli ei sovi”).** Uusi monivalinta käsitetehtävän jälkeen.
+Kysymys: ”Mittauspisteet ovat sarjan päissä sovitetun suoran yläpuolella ja keskellä sen alapuolella. Mitä tästä voi päätellä?”
+- ”Lineaarinen malli ei sovi, koska poikkeamat ovat systemaattisia.” (oikein) Palaute: ”Oikein. Satunnaisvirhe hajottaisi pisteitä suoran molemmin puolin ilman säännönmukaisuutta.”
+- ”Malli sopii, koska pisteitä on suoran kummallakin puolella.” Palaute: ”Katso, missä kohdissa pisteet ovat ylä- ja alapuolella. Säännönmukainen kaareutuminen kertoo, ettei suora kuvaa riippuvuutta.”
+- ”Mittauksissa on vain suuri satunnaisvirhe.” Palaute: ”Satunnaisvirhe ei järjestä poikkeamia päiden ja keskikohdan mukaan.”
+
+**fy1-1, Testaa ja arvioi (tavoite ”aineen rakenne ja Maan paikka”).** Uusi itsearvioitava selitystehtävä.
+Kysymys: ”Järjestä suurimmasta pienimpään: kvarkki, atomi, protoni, molekyyli, ydin. Kerro sitten, mihin rakenteisiin Maa kuuluu planeettakunnasta galaksiryhmään.”
+Mallivastaus: ”Molekyyli, atomi, ydin, protoni, kvarkki. Maa kuuluu Aurinkokuntaan, Aurinkokunta Linnunrataan ja Linnunrata Paikalliseen galaksiryhmään.”
+Palaute (kriteerit): järjestys on oikein; kolme rakennetta on nimetty oikeassa järjestyksessä.
+
 ## YO, KOE, LOPS, QA
 
 Riippumaton ratkaisu: kolme erillistä vain lukevaa tarkistajaa (suomenkieliset tekstit). Tehtäväavaimet olivat samassa tiedostossa kuin tehtävänannot, joten ratkaiseminen ei ollut täysin sokko.

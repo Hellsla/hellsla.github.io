@@ -27,7 +27,7 @@ Tasainen liike on liikettä suoraa pitkin vakionopeudella. Kappale kulkee yhtä 
 <figure class="unit-photo"><img src="pics/fy1/city-highway-light-trails.webp" alt="Moottoritie yöllä kaupungissa. Tiellä on valkoisia ja punaisia valoviivoja."><figcaption>Kun kuva otetaan pitkällä valotusajalla, autojen valot piirtävät viivoja. Valkoiset ovat ajovaloja ja punaiset takavaloja. Kuvasta näkyy liikkeen rata. Kuvasta ei näe, oliko liike tasaista.</figcaption></figure>
 
 ### Suoraan verrannollisuus
-Kaksi suuretta ovat suoraan verrannollisia, jos niiden suhde eli osamäärä on aina sama. Oletetaan, että tasainen liike alkaa nollakohdasta. Silloin paikka $s$ on sama kuin kuljettu matka. Paikka ja aika $t$ ovat suoraan verrannollisia. Kaksinkertainen aika antaa kaksinkertaisen matkan. Suhde $s : t$ on nopeus $v$. $(t, s)$-kuvaajassa tämä näkyy suorana, joka kulkee origon kautta.
+Kaksi suuretta ovat suoraan verrannollisia, jos niiden suhde eli osamäärä on aina sama. Oletetaan, että tasainen liike alkaa nollakohdasta ja kulkee positiiviseen suuntaan. Silloin paikka $s$ on sama kuin kuljettu matka. Paikka ja aika $t$ ovat suoraan verrannollisia. Kaksinkertainen aika antaa kaksinkertaisen matkan. Suhde $s : t$ on nopeus $v$. $(t, s)$-kuvaajassa tämä näkyy suorana, joka kulkee origon kautta.
 
 ```pysahdy
 Kärry lähtee nollakohdasta. Se kulkee $3\,\text{s}$:ssa $6\,\text{m}$. Kuinka pitkän matkan se kulkee $9\,\text{s}$:ssa samalla nopeudella?
