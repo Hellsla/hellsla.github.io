@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a45ffee2b9afecb2
+CONTENT-HASH: 71f9066adcb82697
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: a45ffee2b9afecb2
 (none)
 
 ## Checked
-- Delta only: unit form, the square-metre wording, the graph-reading sentence and the reworded answers are clear and followable.
+- Delta: the added graph-reading step of L1-06 follows the principle and leads to the model answer; "kaukana origosta" in the fit task is correct.

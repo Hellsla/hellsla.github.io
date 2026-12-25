@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 09b5a7a6e1d5f13d
+CONTENT-HASH: 35c6cf87d1133eca
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta only: unit form, the square-metre wording, the graph-reading sentence and the reworded answers are clear and followable.
+- Delta only (packet diff).
+- L1-06: the added graph-reading step says which two things are read and why the slope is U : I.

@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 27d13fc2566212b6
+CONTENT-HASH: f69ee6e69592413e
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/en/FY6/fy6-1/inquiry.json:247 — the added criterion expects the student to say the numbers are model values, but the prompt does not ask it — add that request to the prompt or drop the criterion.
+- templates/inquiry.js:466 (shared, not this lesson; read from code, not run) - 'Record' does not refuse a value that is still null, so rows of dashes may count toward min 2 and open the prediction feedback - refuse keys listed in simState.pending.
 
 ## Checked
-- batch delta review: changed wording, criteria and feedback read in this language; consistent with the Finnish change.
+- Full packet read: lesson, inquiry sequence, exit ticket, sim-spec, capture list.
+- Predictions precede evidence; each experiment varies one quantity and can refute its prediction; option feedback repairs the misconception.
+- Changed: insulating-glove question (still asks the insulator idea, answer unchanged); sim.js reports a pending list, no visible change to the activity.
+- No captures opened for this language.

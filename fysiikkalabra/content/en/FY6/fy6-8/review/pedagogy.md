@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 490c4befd9a404a9
+CONTENT-HASH: 4b94ad3070631f0e
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/en/FY6/fy6-8/inquiry.json:332 — the added criterion expects the student to say the numbers are model values, but the prompt does not ask it — add that request to the prompt or drop the criterion.
+None.
 
 ## Checked
-- batch delta review: changed wording, criteria and feedback read in this language; consistent with the Finnish change.
+- Delta packet read: previous report and diff; koe-1 to koe-3 and predictions compared in the Finnish inquiry.json.
+- Three decimals in the tables for I and U match the values quoted in hints, feedback and the model answer; the slope calculation stays followable.
+- No captures or simulation opened.

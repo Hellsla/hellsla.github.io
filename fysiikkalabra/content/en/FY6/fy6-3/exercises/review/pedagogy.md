@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0e95ce067bb18cf7
+CONTENT-HASH: 3b0b7b2a326db955
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 0e95ce067bb18cf7
 (none)
 
 ## Checked
-- Delta only: unit form, the square-metre wording, the graph-reading sentence and the reworded answers are clear and followable.
+- Delta: the added graph-reading step of L1-06 now follows the whole Principle step (commit 96ff3a8b9c; before it, it split the Principle); "far from the origin" is correct.
