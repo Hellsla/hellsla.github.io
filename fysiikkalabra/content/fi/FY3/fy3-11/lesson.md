@@ -117,7 +117,7 @@ missä $W$ on kaasun tekemä työ (J), $p$ kaasun paine (Pa) ja $\Delta V$ kaasu
 ```kaavat
 lämpöopin 1. pääsääntö :: \Delta U = Q + W
 ```
-missä $Q$ on kaasuun siirtynyt lämpö (J) ja $W$ kaasuun tehty työ (J), kuten luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Pääsäännössä $W$ on siis kaasuun tehty työ: kun kaasu laajenee ja tekee työn $p\,\Delta V$, siihen tehty työ on $W = -p\,\Delta V$, joten $\Delta U = Q - p\,\Delta V$.
+missä $Q$ on kaasuun siirtynyt lämpö (J) ja $W$ kaasuun tehty työ (J), kuten luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Pääsäännössä $W$ on siis kaasuun tehty työ. Kaasun tekemälle työlle käytetään merkintää $W_\text{k} = p\,\Delta V$: kun kaasu laajenee, siihen tehty työ on $W = -W_\text{k}$, joten $\Delta U = Q - W_\text{k} = Q - p\,\Delta V$.
 
 Lämpövoimakoneen yhden kierroksen aikana tekemä työ ja hyötysuhde ovat
 ```latex
@@ -164,7 +164,7 @@ Lämpöpumppu luovuttaa sisälle lämmön $Q_1$, joka on ulkoilmasta otetun läm
 ```kaavat
 lämpöpumpun suorituskyky :: \varepsilon = \frac{Q_1}{W} = \frac{Q_1}{Q_1 - Q_2}
 ```
-missä $Q_1$ on lämpimälle puolelle eli sisälle luovutettu lämpö (J), $Q_2$ kylmältä puolelta eli ulkoilmasta otettu lämpö (J), $W$ pumpun käyttämä sähköenergia eli työ (J) ja $\varepsilon$ lämpökerroin. Lämpökerroin voidaan laskea samalla tavalla tehoista.
+missä $Q_1$ on lämpimälle puolelle eli sisälle luovutettu lämpö (J), $Q_2$ kylmältä puolelta eli ulkoilmasta otettu lämpö (J), $W$ pumpun käyttämä sähköenergia eli työ (J) ja $\varepsilon$ lämpökerroin eli suorituskyky. Lämpökerroin voidaan laskea samalla tavalla tehoista.
 
 ## Esimerkki
 Biovoimalaitoksen kattilaan syötetään puuhakkeen energiaa teholla $500\,\text{MW}$. Kun laitos tuottaa pelkkää sähköä, sähköteho on $190\,\text{MW}$. Talvella sama laitos toimii yhteistuotantovoimalaitoksena: se tuottaa $150\,\text{MW}$ sähköä ja $290\,\text{MW}$ kaukolämpöä. Mikä on hyötysuhde kummassakin tapauksessa, ja kuinka suuri teho siirtyy ympäristöön hukkalämpönä?
@@ -230,7 +230,7 @@ Moni ajattelee, että parempi tekniikka voisi tehdä lämpövoimakoneesta lähes
 Toinen virhe on pitää lämpöpumppua ikiliikkujana, koska se luovuttaa enemmän lämpöä kuin käyttää sähköä. Ylimääräinen lämpö tulee ulkoilmasta, eikä energiaa synny tyhjästä. Kolmas virhe on ajatella, että paineistettu kaasu tekee työtä jo sillä, että sen paine on suuri. Työtä tehdään vain, kun tilavuus muuttuu ja mäntä liikkuu.
 
 ## Tiivistelmä
-- Vakiopaineessa laajeneva kaasu tekee työn $W = p\,\Delta V$, joka on ($V$, $p$)-kuvaajan alle jäävä pinta-ala. Ensimmäisessä pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten laajenevalle kaasulle $\Delta U = Q - p\,\Delta V$.
+- Vakiopaineessa laajeneva kaasu tekee työn $W_\text{k} = p\,\Delta V$, joka on ($V$, $p$)-kuvaajan alle jäävä pinta-ala. Ensimmäisessä pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten laajenevalle kaasulle $W = -W_\text{k}$ ja $\Delta U = Q - p\,\Delta V$.
 - Mäntäkone voi toistaa työnsä vain, jos kaasu jäähdytetään ennen kuin mäntä palautetaan; silloin lämpöä siirtyy kylmempään.
 - Lämpövoimakone ottaa lämpöä $Q_1$ kuumasta lähteestä, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön: $W = Q_1 - Q_2$.
 - Hyötysuhde on $\eta = W/Q_1 = (Q_1 - Q_2)/Q_1$. Lämpövoimakone ei voi muuttaa kaikkea lämpöä työksi.

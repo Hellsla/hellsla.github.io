@@ -82,7 +82,7 @@ $$
 ## fy3-11-L2-03
 **Annettu:** ilmaan siirtyvä lämpö $Q = 700{,}0\,\text{J}$, paine pysyy $p = 125\,\text{kPa}$, tilavuuden kasvu $\Delta V = 1{,}60\,\textsf{l}$
 **Kysytty:** sisäenergian muutos $\Delta U$ jouleina etumerkkeineen
-**Periaate:** Energia säilyy. Ilmaan tuleva lämpö jakautuu sisäenergian muutokseksi ja ilman tekemäksi työksi: ensimmäinen pääsääntö $\Delta U = Q + W$. Siinä $W$ on ilmaan tehty työ. Mäntä liikkuu kevyesti, joten paine pysyy vakiona. Ilma laajenee ja tekee työn $p\,\Delta V$. Siksi ilmaan tehty työ on $W = -p\,\Delta V$.
+**Periaate:** Energia säilyy. Ilmaan tuleva lämpö jakautuu sisäenergian muutokseksi ja ilman tekemäksi työksi: ensimmäinen pääsääntö $\Delta U = Q + W$. Siinä $W$ on ilmaan tehty työ. Mäntä liikkuu kevyesti, joten paine pysyy vakiona. Ilma laajenee ja tekee työn $W_\text{k} = p\,\Delta V$. Siksi ilmaan tehty työ on $W = -W_\text{k} = -p\,\Delta V$.
 **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\
 W &= -p\,\Delta V \\
 \Delta U &= Q - p\,\Delta V
@@ -276,13 +276,14 @@ Lämpökerroin on pienin kylmimpänä kuukautena. Kun lämpötilaero kasvaa, lä
 
 ## fy3-11-L3-05
 **Annettu:** poikkipinta-ala $A = 200\,\text{cm}^2$, paine $p = 125\,\text{kPa}$ vakiona, vastuksen teho $P = 260\,\text{W}$, aika $t = 4{,}0\,\text{s}$, männän korkeus $h_1 = 10{,}0\,\text{cm}$ alussa ja $h_2 = 22{,}0\,\text{cm}$ lopussa
-**Kysytty:** a) lämpö $Q$ ja kaasun työ $W$, b) sisäenergian muutos $\Delta U$ kilojouleina (vastauslaatikkoon), c) työksi muuttunut osuus ja perustelu, miksi yksittäinen laajeneminen ei ole lämpövoimakone
-**Periaate:** Vastuksen energia siirtyy ilmaan lämpönä, $Q = Pt$. Paine on vakio, joten ilman tekemä työ on $W = p\,\Delta V$. Tilavuuden muutos saadaan männän siirtymästä: $\Delta V = A\,\Delta h$. Energia säilyy. Ensimmäisen pääsäännön mukaan sisäenergia muuttuu lämmön ja ilmaan tehdyn työn verran. Laajenevaan ilmaan tehty työ on $-p\,\Delta V$. Siksi $\Delta U = Q - p\,\Delta V$.
-**Kuvaajan lukeminen:** Taulukosta männän korkeus kasvaa arvosta $h_1 = 10{,}0\,\text{cm}$ arvoon $h_2 = 22{,}0\,\text{cm}$. Siis $\Delta h = 12{,}0\,\text{cm}$. Korkeus kasvaa joka sekunti likimain saman verran ($3{,}0\,\text{cm/s}$). Paine on annettu vakioksi, ja tasainen nousu sopii vakiotehoiseen lämmitykseen.
+**Kysytty:** a) lämpö $Q$ ja kaasun työ $W_\text{k}$, b) sisäenergian muutos $\Delta U$ kilojouleina (vastauslaatikkoon), c) työksi muuttunut osuus ja perustelu, miksi yksittäinen laajeneminen ei ole lämpövoimakone
+**Periaate:** Vastuksen energia siirtyy ilmaan lämpönä, $Q = Pt$. Paine on vakio, joten ilman tekemä työ on $W_\text{k} = p\,\Delta V$. Tilavuuden muutos saadaan männän siirtymästä: $\Delta V = A\,\Delta h$. Energia säilyy. Ensimmäisen pääsäännön mukaan sisäenergia muuttuu lämmön ja ilmaan tehdyn työn verran. Laajenevaan ilmaan tehty työ on $W = -W_\text{k}$. Siksi $\Delta U = Q - p\,\Delta V$.
+**Taulukon lukeminen:** Taulukosta männän korkeus kasvaa arvosta $h_1 = 10{,}0\,\text{cm}$ arvoon $h_2 = 22{,}0\,\text{cm}$. Siis $\Delta h = 12{,}0\,\text{cm}$. Korkeus kasvaa joka sekunti likimain saman verran ($3{,}0\,\text{cm/s}$). Paine on annettu vakioksi, ja tasainen nousu sopii vakiotehoiseen lämmitykseen.
 **Kaava:** $$\begin{aligned} Q &= Pt \\
 \Delta V &= A\,\Delta h \\
-W &= p\,\Delta V \\
-\Delta U &= Q - W \\
+W_\text{k} &= p\,\Delta V \\
+\Delta U &= Q + W \\
+&= Q - W_\text{k} \\
 &= Q - p\,\Delta V
 \end{aligned}
 $$
@@ -294,7 +295,7 @@ Q &= 260\,\text{W} \cdot 4{,}0\,\text{s} \\
 &= 1040\,\text{J} \\
 \Delta V &= 0{,}0200\,\text{m}^2 \cdot 0{,}120\,\text{m} \\
 &= 2{,}40 \cdot 10^{-3}\,\text{m}^3 \\
-W &= 125\,000\,\text{Pa} \cdot 2{,}40 \cdot 10^{-3}\,\text{m}^3 \\
+W_\text{k} &= 125\,000\,\text{Pa} \cdot 2{,}40 \cdot 10^{-3}\,\text{m}^3 \\
 &= 300\,\text{J}
 \end{aligned}
 ```
@@ -306,11 +307,11 @@ b)
 &= 0{,}74\,\text{kJ}
 \end{aligned}
 ```
-c) Työksi muuttui osuus $\tfrac{W}{Q} = \tfrac{300\,\text{J}}{1040\,\text{J}} = 0{,}288 \approx 29\,\%$.
+c) Työksi muuttui osuus $\tfrac{W_\text{k}}{Q} = \tfrac{300\,\text{J}}{1040\,\text{J}} = 0{,}288 \approx 29\,\%$.
 **Vastaus:** b) $\Delta U = 0{,}74\,\text{kJ}$, kaksi merkitsevää numeroa, koska teho $260\,\text{W}$ ja aika $4{,}0\,\text{s}$ on annettu kahdella numerolla. Vastauslaatikkoon tulee tämä luku.
 **Perustelu c):** Noin $29\,\%$ lämmöstä muuttui työksi. Loput noin $71\,\%$ jäi ilman sisäenergiaksi, joten ilma lämpeni. Tämä sopii ilmaan: kaksiatomisella kaasulla vakiopaineessa työn osuus on noin $\tfrac{2}{7} \approx 29\,\%$ saadusta lämmöstä. Yksittäinen laajeneminen ei ole lämpövoimakone, koska kone toistaa työnsä kierros kerrallaan.
 
-Jotta mäntä saadaan takaisin alkuun, ilma on jäähdytettävä ja puristettava. Jäähdytyksessä lämpöä siirtyy kylmempään ympäristöön. Yhden laajenemisen työn osuus $29\,\%$ ei siis ole kierroksen hyötysuhde. Kierroksen hyötysuhde on $\eta = W/Q_1$, ja siinä työ on $W = Q_1 - Q_2$.
+Jotta mäntä saadaan takaisin alkuun, ilma on jäähdytettävä ja puristettava. Jäähdytyksessä lämpöä siirtyy kylmempään ympäristöön. Yhden laajenemisen työn osuus $29\,\%$ ei siis ole kierroksen hyötysuhde. Kierroksen hyötysuhde on $\eta = W/Q_1$, ja siinä $W$ on koko kierroksen nettotyö, $W = Q_1 - Q_2$.
 **Järkevyys:** Sisäenergian muutos on positiivinen ja pienempi kuin lämpö, $0 < 740\,\text{J} < 1040\,\text{J}$, kuten pitääkin, kun kaasu laajenee ja saa lämpöä. Energiatase: $740\,\text{J} + 300\,\text{J} = 1040\,\text{J}$. Männän nopeus $3{,}0\,\text{cm/s}$ on hidas, joten kevyen männän liike on rauhallista.
 
 ## fy3-11-L2-08

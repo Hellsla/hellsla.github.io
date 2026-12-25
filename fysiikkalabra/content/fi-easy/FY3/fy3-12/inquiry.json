@@ -52,7 +52,7 @@
       "layout": "models",
       "justify": true,
       "title": "Ennuste 1: miksi maanpinta on lämpimämpi?",
-      "prompt": "Ilman kasvihuoneilmiötä maanpinnan keskilämpötila olisi noin $-18\\,{}^\\circ\\text{C}$. Se on kuitenkin noin $+15\\,{}^\\circ\\text{C}$. Kolme opiskelijaa selittää eroa. Kenen selitys on mielestäsi paras?",
+      "prompt": "Yksinkertaisen mallin mukaan maanpinnan keskilämpötila olisi ilman kasvihuoneilmiötä noin $-18\\,{}^\\circ\\text{C}$. Se on kuitenkin noin $+15\\,{}^\\circ\\text{C}$. Kolme opiskelijaa selittää eroa. Kenen selitys on mielestäsi paras?",
       "choices": [
         {
           "text": "Aino: Ilmakehä on kuin peitto, joka estää lämpöä johtumasta maanpinnalta avaruuteen.",

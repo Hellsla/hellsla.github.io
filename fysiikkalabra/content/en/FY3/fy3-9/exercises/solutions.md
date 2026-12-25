@@ -168,9 +168,9 @@ A horizontal graph is wrong, because a constant temperature does not mean a cons
 **Principle:** The amount and the temperature of the air stay the same, so Boyle's law holds: the pressure is inversely proportional to the volume and the product $pV$ stays constant.
 **Formula:** $$\begin{aligned} p_1 V_1 &= p_2 V_2 \\ V_2 &= \dfrac{p_1 V_1}{p_2} \end{aligned}$$
 **Conversions:** No units need to be converted: the kilopascals cancel in the quotient, and the volume comes out directly in litres.
-**Substitution:** $V_2 = \dfrac{101\,\text{kPa} \cdot 1.50\,\textsf{l}}{240\,\text{kPa}} = 0.6312\,\textsf{l}$
+**Substitution:** $V_2 = \dfrac{101\,\text{kPa} \cdot 1.50\,\textsf{l}}{240\,\text{kPa}} = 0.6313\,\textsf{l}$
 **Answer:** $V_2 \approx 0.63\,\textsf{l}$, two significant figures like the pressure $240\,\text{kPa}$.
-**Reasonableness:** The pressure increases, so the volume must decrease. The pressure ratio is $240 : 101 \approx 2.4$, and $1.50\,\textsf{l} : 2.4 \approx 0.63\,\textsf{l}$. The product $pV$ is $101\,\text{kPa} \cdot 1.50\,\textsf{l} = 151.5\,\text{kPa}\cdot\textsf{l}$ at the start and $$\begin{aligned} &240\,\text{kPa} \cdot 0.6312\,\textsf{l} \\ &= 151.5\,\text{kPa}\cdot\textsf{l} \end{aligned}$$ at the end.
+**Reasonableness:** The pressure increases, so the volume must decrease. The pressure ratio is $240 : 101 \approx 2.4$, and $1.50\,\textsf{l} : 2.4 \approx 0.63\,\textsf{l}$. The product $pV$ is $101\,\text{kPa} \cdot 1.50\,\textsf{l} = 151.5\,\text{kPa}\cdot\textsf{l}$ at the start and $$\begin{aligned} &240\,\text{kPa} \cdot 0.6313\,\textsf{l} \\ &= 151.5\,\text{kPa}\cdot\textsf{l} \end{aligned}$$ at the end.
 
 ## fy3-9-L1-08
 **Find:** what a straight line through the origin in a $(1/V,\,p)$ graph shows.
@@ -240,7 +240,7 @@ V_\text{h} &= \dfrac{284\,\text{kPa}\cdot\text{ml}}{142.9\,\text{kPa}} \\
 **Principle:** The volume and the amount of air are constant, so the pressure is directly proportional to the temperature in kelvins, $p = kT$. So a line fitted to the $(\theta,\,p)$ points reaches the pressure $p = 0$ at the temperature $T = 0\,\text{K}$, which is absolute zero.
 **Reading the graph:** A line is fitted to the points so that the points lie evenly on both sides of it. Two points far apart are read from the line.
 
-The fitted line passes less than $0.04\,\text{kPa}$ from the measured points $(0.0\,{}^\circ\text{C};\ 100.1\,\text{kPa})$ and $(80.0\,{}^\circ\text{C};\ 129.1\,\text{kPa})$, so they are suitable as points of the line. The extension of the line to the left of the graph meets the $\theta$ axis where $p = 0$.
+The fitted line passes about $0.04\,\text{kPa}$ from the measured points $(0.0\,{}^\circ\text{C};\ 100.1\,\text{kPa})$ and $(80.0\,{}^\circ\text{C};\ 129.1\,\text{kPa})$, so they are suitable as points of the line. The extension of the line to the left of the graph meets the $\theta$ axis where $p = 0$.
 **Model answer b):** The result differs from the known value $-273.15\,{}^\circ\text{C}$ by about $3\,\text{K}$, that is, about $1\,\%$, which is within the measurement uncertainty when the points are less than $0.3\,\text{kPa}$ from the line.
 
 The extrapolation reaches about $276\,\text{K}$ below the measured range, although the measurement interval is only $80\,\text{K}$, so even a small error in the slope changes the result a lot.
@@ -308,7 +308,7 @@ The ratio of the pressures $481 : 404 \approx 1.19$ is the same as the ratio of 
 
 ## fy3-9-L3-05
 **Given:** from the table the depths $h = 0.0$; $5.0$; $10.0$; $20.0\,\text{m}$ and the volumes $V = 6.0$; $4.0$; $3.0$; $2.0\,\textsf{l}$; $p_0 = 101\,\text{kPa}$, $\rho = 1000\,\tfrac{\text{kg}}{\text{m}^3}$, $g = 9.81\,\tfrac{\text{m}}{\text{s}^2}$, limit $V_\text{limit} = 1.5\,\textsf{l}$; temperature and amount of air constant
-**Find:** a) whether the air in the lungs obeys Boyle's law; b) the depth $h$ in metres at which $V = 1.5\,\textsf{l}$; c) the increase of pressure compared with the surface
+**Find:** a) whether the air in the lungs obeys Boyle's law; b) the depth $h$ in metres at which $V = 1.5\,\textsf{l}$; c) the ratio of the pressures and the ratio of the volumes, and how they compare
 **Principle:** At the depth $h$ the lungs are subject to the hydrostatic pressure of the water in addition to the atmospheric pressure, $p = p_0 + \rho g h$. The pressure in the lungs is the same as the pressure of the surroundings. The temperature and the amount of the air stay the same, so Boyle's law holds if the product $pV$ is constant.
 **Reading the graph:** For each depth in the table the pressure is calculated with the formula $p = p_0 + \rho g h$ and multiplied by the volume. The mean of the products $pV$ gives the constant of Boyle's law, and it is used to calculate the pressure at which $V = 1.5\,\textsf{l}$.
 **Model answer a):** The pressures are $101$; $150$; $199$ and $297\,\text{kPa}$, and the products $pV = 606$; $600$; $597$ and $594\,\text{kPa}\cdot\textsf{l}$. The products decrease steadily, but differ from each other by less than $2\,\%$, which is within the measurement uncertainty, so the air in the lungs obeys Boyle's law.
@@ -373,7 +373,7 @@ In graph C the pressure stays the same, which confuses a constant temperature wi
 **Principle:** The container is closed and rigid, so the volume and the amount of air stay the same. The change of state is isochoric: the pressure is directly proportional to the kelvin temperature, $p_1/T_1 = p_2/T_2$.
 **Reading the graph:** The points of the graph lie on grid crossings. At the point whose horizontal value is $T_1 = 300\,\text{K}$ the pressure $p_1 = 120\,\text{kPa}$ is read from the vertical axis. The other points, for example $(200\,\text{K};\ 80\,\text{kPa})$ and $(350\,\text{K};\ 140\,\text{kPa})$, give the same ratio $p/T = 0.40\,\text{kPa/K}$, so they lie on one line through the origin.
 **Formula:** $$\begin{aligned} \dfrac{p_1}{T_1} &= \dfrac{p_2}{T_2} \\ p_2 &= p_1 \cdot \dfrac{T_2}{T_1} \end{aligned}$$
-**Conversions:** $T_2 = 100 + 273.15\,\text{K} = 373.15\,\text{K}$, because the ratio needs the kelvin temperature. The pressure needs no conversion, because the units cancel.
+**Conversions:** $T_2 = (100 + 273.15)\,\text{K} = 373.15\,\text{K}$, because the ratio needs the kelvin temperature. The pressure needs no conversion, because the units cancel.
 **Substitution:** $p_2 = 120\,\text{kPa} \cdot \dfrac{373.15\,\text{K}}{300\,\text{K}} = 149.26\,\text{kPa}$
 **Answer:** $p_2 \approx 149\,\text{kPa}$, three significant figures as in the pressure read, $120\,\text{kPa}$. Reading a graph is an estimate, so the answer is accepted within $\pm 2\,\%$.
 **Reasonableness:** The temperature rises by about $24\,\%$ ($373 : 300 \approx 1.24$), so the pressure must rise by the same amount: $120\,\text{kPa} \cdot 1.24 \approx 149\,\text{kPa}$. The result is also above the last point of the graph, $140\,\text{kPa}$, as it should be, because $100\,{}^\circ\text{C}$ is hotter than $350\,\text{K}$.

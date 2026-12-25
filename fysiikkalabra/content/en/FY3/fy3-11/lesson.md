@@ -117,7 +117,7 @@ where $W$ is the work done by the gas (J), $p$ the pressure of the gas (Pa) and 
 ```kaavat
 first law of thermodynamics :: \Delta U = Q + W
 ```
-where $Q$ is the quantity of heat transferred to the gas (J) and $W$ the work done on the gas (J), as in the chapter *Internal energy, heat and conservation of energy*. So in the first law $W$ is the work done on the gas: when the gas expands and does the work $p\,\Delta V$, the work done on it is $W = -p\,\Delta V$, so $\Delta U = Q - p\,\Delta V$.
+where $Q$ is the quantity of heat transferred to the gas (J) and $W$ the work done on the gas (J), as in the chapter *Internal energy, heat and conservation of energy*. So in the first law $W$ is the work done on the gas. The work done by the gas is written $W_\text{g} = p\,\Delta V$: when the gas expands, the work done on it is $W = -W_\text{g}$, so $\Delta U = Q - W_\text{g} = Q - p\,\Delta V$.
 
 During one cycle of a heat engine, the work done and the efficiency are
 ```latex
@@ -238,7 +238,7 @@ Many people think that better technology could make a heat engine almost perfect
 Another mistake is to think of a heat pump as a perpetual motion machine, because it gives out more heat than it uses electricity. The extra heat comes from the outdoor air, and energy is not created out of nothing. A third mistake is to think that a pressurised gas does work just because its pressure is high. Work is done only when the volume changes and the piston moves.
 
 ## Summary
-- A gas that expands at constant pressure does the work $W = p\,\Delta V$, which is the area under the ($V$, $p$) graph. In the first law $\Delta U = Q + W$ the work $W$ is the work done on the gas, so for an expanding gas $\Delta U = Q - p\,\Delta V$.
+- A gas that expands at constant pressure does the work $W_\text{g} = p\,\Delta V$, which is the area under the ($V$, $p$) graph. In the first law $\Delta U = Q + W$ the work $W$ is the work done on the gas, so for an expanding gas $W = -W_\text{g}$ and $\Delta U = Q - p\,\Delta V$.
 - A piston machine can repeat its work only if the gas is cooled before the piston is returned; then heat is transferred to something colder.
 - A heat engine takes heat $Q_1$ from a hot source, does work $W$ and gives up heat $Q_2$ to a colder environment: $W = Q_1 - Q_2$.
 - Efficiency is $\eta = W/Q_1 = (Q_1 - Q_2)/Q_1$. A heat engine cannot turn all the heat into work.

@@ -84,7 +84,7 @@ $$
 **Find:** the change in internal energy $\Delta U$ in joules with its sign
 **Principle:** Energy is conserved, so the heat supplied to the air is divided into a change in internal energy and the work done by the air: the first law $\Delta U = Q + W$, where $W$ is the work done on the air.
 
-The piston moves freely, so the pressure stays constant. The air expands and does the work $p\,\Delta V$, so the work done on it is $W = -p\,\Delta V$.
+The piston moves freely, so the pressure stays constant. The air expands and does the work $W_\text{g} = p\,\Delta V$, so the work done on it is $W = -W_\text{g} = -p\,\Delta V$.
 **Formula:** $$\begin{aligned} \Delta U &= Q + W \\
 W &= -p\,\Delta V \\
 \Delta U &= Q - p\,\Delta V
@@ -322,17 +322,18 @@ The coefficient of performance is the smallest in the coldest month, because it 
 
 ## fy3-11-L3-05
 **Given:** cross-sectional area $A = 200\,\text{cm}^2$, constant pressure $p = 125\,\text{kPa}$, power of the resistor $P = 260\,\text{W}$, time $t = 4.0\,\text{s}$, height of the piston $h_1 = 10.0\,\text{cm}$ at the start and $h_2 = 22.0\,\text{cm}$ at the end
-**Find:** a) the heat $Q$ and the work $W$ done by the gas, b) the change in internal energy $\Delta U$ in kilojoules (for the answer box), c) the share that became work, and a justification of why a single expansion is not a heat engine
+**Find:** a) the heat $Q$ and the work $W_\text{g}$ done by the gas, b) the change in internal energy $\Delta U$ in kilojoules (for the answer box), c) the share that became work, and a justification of why a single expansion is not a heat engine
 **Principle:** The energy of the resistor is transferred to the air as heat, $Q = Pt$.
 
-The pressure is constant, so the work done by the air is $W = p\,\Delta V$, and the change in volume is obtained from the displacement of the piston: $\Delta V = A\,\Delta h$.
+The pressure is constant, so the work done by the air is $W_\text{g} = p\,\Delta V$, and the change in volume is obtained from the displacement of the piston: $\Delta V = A\,\Delta h$.
 
-Energy is conserved: by the first law the internal energy changes by the heat and the work done on the air. The work done on the expanding air is $-p\,\Delta V$, so $\Delta U = Q - p\,\Delta V$.
-**Reading the graph:** From the table the height of the piston grows from $h_1 = 10.0\,\text{cm}$ to $h_2 = 22.0\,\text{cm}$, so $\Delta h = 12.0\,\text{cm}$. The height grows by about the same amount every second ($3.0\,\text{cm/s}$). The pressure is given as constant, and the steady rise fits heating with a constant power.
+Energy is conserved: by the first law the internal energy changes by the heat and the work done on the air. The work done on the expanding air is $W = -W_\text{g}$, so $\Delta U = Q - p\,\Delta V$.
+**Reading the table:** From the table the height of the piston grows from $h_1 = 10.0\,\text{cm}$ to $h_2 = 22.0\,\text{cm}$, so $\Delta h = 12.0\,\text{cm}$. The height grows by about the same amount every second ($3.0\,\text{cm/s}$). The pressure is given as constant, and the steady rise fits heating with a constant power.
 **Formula:** $$\begin{aligned} Q &= Pt \\
 \Delta V &= A\,\Delta h \\
-W &= p\,\Delta V \\
-\Delta U &= Q - W \\
+W_\text{g} &= p\,\Delta V \\
+\Delta U &= Q + W \\
+&= Q - W_\text{g} \\
 &= Q - p\,\Delta V
 \end{aligned}
 $$
@@ -344,7 +345,7 @@ Q &= 260\,\text{W} \cdot 4.0\,\text{s} \\
 &= 1040\,\text{J} \\
 \Delta V &= 0.0200\,\text{m}^2 \cdot 0.120\,\text{m} \\
 &= 2.40 \cdot 10^{-3}\,\text{m}^3 \\
-W &= 125\,000\,\text{Pa} \cdot 2.40 \cdot 10^{-3}\,\text{m}^3 \\
+W_\text{g} &= 125\,000\,\text{Pa} \cdot 2.40 \cdot 10^{-3}\,\text{m}^3 \\
 &= 300\,\text{J}
 \end{aligned}
 ```
@@ -356,7 +357,7 @@ b)
 &= 0.74\,\text{kJ}
 \end{aligned}
 ```
-c) The share that became work is $\tfrac{W}{Q} = \tfrac{300\,\text{J}}{1040\,\text{J}} = 0.288 \approx 29\,\%$.
+c) The share that became work is $\tfrac{W_\text{g}}{Q} = \tfrac{300\,\text{J}}{1040\,\text{J}} = 0.288 \approx 29\,\%$.
 **Answer:** b) $\Delta U = 0.74\,\text{kJ}$, two significant figures, because the power $260\,\text{W}$ and the time $4.0\,\text{s}$ are given with two figures. This number goes in the answer box.
 **Justification c):** About $29\,\%$ of the heat became work, and the remaining about $71\,\%$ stayed as the internal energy of the air, so the air warmed up.
 
@@ -364,7 +365,7 @@ This fits air: for a diatomic gas at constant pressure the share of the work is 
 
 To bring the piston back to the start, the air has to be cooled and compressed, and in the cooling heat is transferred to the colder surroundings.
 
-The work share $29\,\%$ of one expansion is therefore not the efficiency of a cycle: that is $\eta = W/Q_1$, where the work is $W = Q_1 - Q_2$.
+The work share $29\,\%$ of one expansion is therefore not the efficiency of a cycle: that is $\eta = W/Q_1$, where $W$ is the net work of the whole cycle, $W = Q_1 - Q_2$.
 **Reasonableness:** The change in internal energy is positive and smaller than the heat, $0 < 740\,\text{J} < 1040\,\text{J}$, as it should be when a gas expands and receives heat. Energy balance: $740\,\text{J} + 300\,\text{J} = 1040\,\text{J}$. The speed of the piston, $3.0\,\text{cm/s}$, is slow, so the motion of the light piston is calm.
 
 ## fy3-11-L2-08
