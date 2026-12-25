@@ -19,5 +19,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-kulmakerroin": "The slope $\\tfrac{\\Delta y}{\\Delta x}$ of a line is calculated from two points on the line.",
+    "card:fy1-lineaarinen-malli": "In the line equation $y = kx + b$, the constant $b$ is where the line meets the $y$-axis.",
+    "fy1-2": "Convert a unit by substituting, for example $1\\,\\text{km} = 1000\\,\\text{m}$."
+  }
 }

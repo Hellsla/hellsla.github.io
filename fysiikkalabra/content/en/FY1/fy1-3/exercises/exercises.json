@@ -24,7 +24,10 @@
       "figure": "fy1-3/pendulum-dots",
       "answer": 0.35,
       "unit": "s",
-      "tolerance": 0.15
+      "tolerance": 0.15,
+      "mistakes": [
+        {"value": 0.7, "feedback": "This is the whole range. The question asks for half of it."}
+      ]
     },
     {
       "id": "fy1-3-L1-04",
@@ -32,7 +35,10 @@
       "text": "A kitchen scale shows a reading of $0.9\\,\\text{g}$ when empty. An object is placed on the scale, and the scale shows $36.4\\,\\text{g}$. What is the mass of the object?",
       "answer": 35.5,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 37.3, "feedback": "You added the reading of the empty scale. With the object on it, does the scale show too much or too little?"}
+      ]
     },
     {
       "id": "fy1-3-L1-05",
@@ -147,7 +153,10 @@
       "text": "The rolling time of a ball is measured six times: $1.84\\,\\text{s}$, $1.91\\,\\text{s}$, $1.78\\,\\text{s}$, $1.88\\,\\text{s}$, $1.96\\,\\text{s}$ and $1.82\\,\\text{s}$. The estimate of random error is taken to be half of the range. What percentage of the mean is it?",
       "answer": 4.83,
       "unit": "%",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 9.65147, "feedback": "You used the whole range. The estimate of the random error is half of it."}
+      ]
     },
     {
       "id": "fy1-3-L2-02",
@@ -163,7 +172,10 @@
       "text": "The length of a glass tube is measured three times, and the results have been recorded in different units: $12.4\\,\\text{cm}$, $0.125\\,\\text{m}$ and $123\\,\\text{mm}$. What is the mean in centimetres?",
       "answer": 12.4,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 45.175, "feedback": "The results are written in different units. Convert them to the same unit before averaging."}
+      ]
     },
     {
       "id": "fy1-3-L2-04",
@@ -286,7 +298,11 @@
       "answer": 14,
       "unit": "swings",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {"value": 13, "feedback": "You rounded down. Check whether this number of swings still meets the requirement."},
+        {"value": 20, "feedback": "This is the required time in seconds, not the number of swings. How long does one swing take?"}
+      ]
     },
     {
       "id": "fy1-3-L2-08",
@@ -362,7 +378,10 @@
       "text": "In hand timing the stopwatch is always started $0.18\\,\\text{s}$ too late and always stopped $0.12\\,\\text{s}$ too late (the delays are the same every time). In one measurement the stopwatch reading is $3.44\\,\\text{s}$. What percentage of the true time is the systematic error, that is, the reading minus the true time? Give the answer with its sign.",
       "answer": -1.714,
       "unit": "%",
-      "tolerance": 0.3
+      "tolerance": 0.3,
+      "mistakes": [
+        {"value": -8.02139, "feedback": "You added the delays. One is at the start and one at the end: how does each affect the measured time?"}
+      ]
     },
     {
       "id": "fy1-3-L3-02",
@@ -371,7 +390,10 @@
       "figure": "fy1-3/paper-stack",
       "answer": 2.0,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 500, "feedback": "This is the reading uncertainty of the whole stack. The question asks for one sheet."}
+      ]
     },
     {
       "id": "fy1-3-L3-03",
@@ -444,7 +466,10 @@
       ],
       "answer": 0.04,
       "unit": "g/cm³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.14, "feedback": "This is the difference of the results. The question asks for the gap between the uncertainty intervals: where does each interval end?"}
+      ]
     },
     {
       "id": "fy1-3-L3-06",

@@ -3197,3 +3197,73 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy6-16	content/fi/FY6/fy6-16/lesson.md	d8107253df48f2f6	645d620dc40b3a28	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	en	fy6-16	content/en/FY6/fy6-16/lesson.md	317b233295aad5de	5be19cbf883ac45d	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy6-16	content/fi-easy/FY6/fy6-16/lesson.md	1aebc02cd0e42999	b37105aa179eb8e6	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-24	fi	fy1-1	prior:fy1-1.json	e3b0c44298fc1c14	58545cc513477c81	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	en	fy1-1	content/en/FY1/fy1-1/meta.json	f2dd124b369d65e1	0d4bf4df2a7025dd	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/meta.json	1f170d2085a08cff	4ec2fc6fd951235e	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi	fy1-2	prior:fy1-2.json	e3b0c44298fc1c14	53b2b802addc289a	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	en	fy1-2	content/en/FY1/fy1-2/meta.json	bc8eb53cfe131481	f3e628354ddaa2b8	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/meta.json	62b01866b4062d79	d8b06827afe10081	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi	fy1-3	prior:fy1-3.json	e3b0c44298fc1c14	7c6a1572e2d1689e	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	en	fy1-3	content/en/FY1/fy1-3/meta.json	26ae6f0661b62777	34fa78cc11e2efb0	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/meta.json	fb884a614c904e39	da23e34c7c27a6cc	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi	fy1-4	prior:fy1-4.json	e3b0c44298fc1c14	ac0d5b450e8e89b8	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	en	fy1-4	content/en/FY1/fy1-4/meta.json	b2f6283050117e5e	46d4c902c6e194a8	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/meta.json	1a43de4e6fc70f1a	72a7a2b48e30b2bc	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi	fy1-5	prior:fy1-5.json	e3b0c44298fc1c14	0554eb0309cdfce1	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	en	fy1-5	content/en/FY1/fy1-5/meta.json	df6fc16c37b4bc9f	3f2e34bfeee59119	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/meta.json	d8ee237865e9ac54	87c1233ebf5b515a	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi	fy1-6	prior:fy1-6.json	e3b0c44298fc1c14	c2f685dacfef1717	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	en	fy1-6	content/en/FY1/fy1-6/meta.json	4d136be702a018ee	e209af1f95cc0d2c	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/meta.json	36a1f0d4bb0d5a64	bea6146b62ee2bd7	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi	fy1-7	prior:fy1-7.json	e3b0c44298fc1c14	35145df0ea459b07	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	en	fy1-7	content/en/FY1/fy1-7/meta.json	92cf8b5ffafd6689	4e591a5d26588046	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/meta.json	38aa6e1de68759dd	95bc05a4a91c4ccd	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi	fy1-8	prior:fy1-8.json	e3b0c44298fc1c14	1282e5f1d504b332	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	en	fy1-8	content/en/FY1/fy1-8/meta.json	1ce0f94e1c158214	ba44e00d7469163a	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/meta.json	01cdf63224446fcd	bb93953549727db5	B 590 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Kyl"
+2026-12-24	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/meta.json	26feacec359d556d	bb93953549727db5	B 590 (Pohjatiedot, opettaja 2026-12-22 "Kyl") ja aiemmin tälle luvulle kirjatut hyväksynnät (tsv:n rivit 2026-12-22 ja 2026-12-23)
+2026-12-24	fi	fy1-1	content/fi/FY1/fy1-1/exercises/exercises.json	c889ec12a8f0f427	a0e204575d496742	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	en	fy1-1	content/en/FY1/fy1-1/exercises/exercises.json	0b648ded169b39ab	e4ded7490c74096d	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	3f83f54d3ae83b6e	f94aa18f7a05b171	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi	fy1-2	content/fi/FY1/fy1-2/exercises/exercises.json	10c29a4e25653a11	0352df0670ba4a93	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	en	fy1-2	content/en/FY1/fy1-2/exercises/exercises.json	5d0048e1dbd8cc1b	a93e394ac4542dcf	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/exercises.json	49f7e3c8ca8c7d07	975d95df69fa10ef	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi	fy1-3	content/fi/FY1/fy1-3/exercises/exercises.json	9136f257ec4fae21	a0cd063c198e38ea	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	en	fy1-3	content/en/FY1/fy1-3/exercises/exercises.json	3708d98ff1ec621d	4e2d6caf0691a45b	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/exercises.json	f35da25ae4db43ab	9e713e918c475b0f	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi	fy1-4	content/fi/FY1/fy1-4/exercises/exercises.json	68bc6d85b4828f0f	ef36b4b0c167be0c	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	en	fy1-4	content/en/FY1/fy1-4/exercises/exercises.json	0eb8ce14d44bf03d	7236c3bc52699727	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/exercises/exercises.json	56bf19b183cc0024	3056bfa19e6e133e	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi	fy1-5	content/fi/FY1/fy1-5/exercises/exercises.json	497c35a5dec5a036	74f2377fad72ddd6	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	en	fy1-5	content/en/FY1/fy1-5/exercises/exercises.json	443a6957f58ba9e5	7506cc0545323eab	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/exercises/exercises.json	7094eebf80c1dcc5	3faa1dea3ab12c2e	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi	fy1-6	content/fi/FY1/fy1-6/exercises/exercises.json	a72ee0c2321bccc2	6ea6215b83ab9d18	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	en	fy1-6	content/en/FY1/fy1-6/exercises/exercises.json	39d8dab8b7cbaadb	e325d101de581fb1	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/exercises.json	f89b1e4708d2d0fe	6fee93392a7cd91e	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi	fy1-7	content/fi/FY1/fy1-7/exercises/exercises.json	e3cca1142af46ebc	945a269752c09207	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	en	fy1-7	content/en/FY1/fy1-7/exercises/exercises.json	14da20dcc736e975	e2287d1aa3cebe75	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/exercises.json	c3009078a809b04b	6c2b7e87368e5b35	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi	fy1-8	content/fi/FY1/fy1-8/exercises/exercises.json	8f41c56733348e11	225242c0b629694d	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	en	fy1-8	content/en/FY1/fy1-8/exercises/exercises.json	7bde84a890e903ae	6c9cbb069b964fc5	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/exercises.json	bbd9e56e2e240bb9	81db732fa267fdb3	B 593 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyn"; fy1-8-L2-03 arvo laskettu uusista luvuista
+2026-12-24	fi	fy1-1	content/fi/FY1/fy1-1/exercises/exercises.json	a8ebd7e037a397c4	a0e204575d496742	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	en	fy1-1	content/en/FY1/fy1-1/exercises/exercises.json	1883c51d943ed698	e4ded7490c74096d	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	33a8c15a42fea121	f94aa18f7a05b171	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	6256788722fc7cab	f94aa18f7a05b171	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/exercises.json	3a4bc134a8c02d48	975d95df69fa10ef	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	en	fy1-3	content/en/FY1/fy1-3/exercises/exercises.json	505f2f8a27eb7884	4e2d6caf0691a45b	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/exercises.json	522070686adff0a9	9e713e918c475b0f	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi	fy1-4	content/fi/FY1/fy1-4/exercises/exercises.json	a1ed2fadabc541d0	ef36b4b0c167be0c	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/exercises/exercises.json	7f73c08952aae4d2	3056bfa19e6e133e	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/figures.json	0247b7bcc241e4cc	245e7954b4b019b0	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	en	fy1-5	content/en/FY1/fy1-5/exercises/exercises.json	c738ff512ec4b6e2	7506cc0545323eab	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/exercises/exercises.json	083df361be962437	3faa1dea3ab12c2e	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	en	fy1-6	content/en/FY1/fy1-6/exercises/exercises.json	a031bfebf31eaba5	e325d101de581fb1	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/exercises.json	e8e5a56738d9676b	6fee93392a7cd91e	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi	fy1-7	content/fi/FY1/fy1-7/exercises/exercises.json	889c3aaed4fa40ee	945a269752c09207	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	en	fy1-7	content/en/FY1/fy1-7/exercises/exercises.json	e4834aeb22ec93ca	e2287d1aa3cebe75	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	en	fy1-7	content/en/FY1/fy1-7/figures.json	ded86d19c6c5745c	fc2cb17d0792bf00	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/exercises.json	f829170c73f4d22e	6c2b7e87368e5b35	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi	fy1-8	content/fi/FY1/fy1-8/exercises/exercises.json	48302958637794b7	225242c0b629694d	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	en	fy1-8	content/en/FY1/fy1-8/exercises/exercises.json	039daed48065f923	6c9cbb069b964fc5	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)
+2026-12-24	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/exercises.json	c48c448005537033	81db732fa267fdb3	B 593 (opettaja 2026-12-22 "Hyväksyn") ja aiemmin tälle tehtäväsarjalle kirjatut hyväksynnät (teacher-text.tsv)

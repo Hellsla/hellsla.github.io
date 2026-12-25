@@ -25,7 +25,10 @@
       "figure": "fy1-5/line-read",
       "answer": 60,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 375, "feedback": "Kerroit matkan nopeudella. Ratkaise aika yhtälöstä s = vt."}
+      ]
     },
     {
       "id": "fy1-5-L1-04",
@@ -33,7 +36,10 @@
       "text": "Kappale liikkuu tasaisesti lähtöpisteestään ja kulkee ajassa $4{,}0\\,\\text{s}$ matkan $18\\,\\text{m}$. Kuinka pitkän matkan se kulkee ajassa $10\\,\\text{s}$?",
       "answer": 45,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24, "feedback": "Lisäsit matkaan kuluneen lisäajan. Metrejä ja sekunteja ei voi laskea yhteen: mikä on kappaleen nopeus?"}
+      ]
     },
     {
       "id": "fy1-5-L1-05",
@@ -82,7 +88,10 @@
       ],
       "answer": 9.6,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "Jaoit ajan nopeudella. Suorakulmion pinta-ala on sen sivujen tulo."}
+      ]
     },
     {
       "id": "fy1-5-L1-08",
@@ -93,7 +102,10 @@
       ],
       "answer": 2.5,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.15, "feedback": "Nopeutesi yksikkö on kilometri minuutissa. Kysyttiin metrejä sekunnissa."}
+      ]
     },
     {
       "id": "fy1-5-L1-09",
@@ -115,7 +127,10 @@
       "text": "Auto ajaa tasaisella nopeudella $54\\,\\text{km/h}$. Kuinka pitkän matkan se kulkee $14\\,\\text{s}$:ssa? Vastaa metreinä.",
       "answer": 210,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 756, "feedback": "Kerroit keskenään km/h ja sekunnit. Muunna nopeus ensin yksikköön m/s."}
+      ]
     },
     {
       "id": "fy1-5-L2-02",
@@ -131,7 +146,11 @@
       "text": "Retkeilijä on kohdassa, joka on $1{,}5\\,\\text{km}$:n päässä mökistä. Hän kävelee suoraa polkua mökistä poispäin tasaisesti nopeudella $1{,}5\\,\\text{m/s}$. Kuinka kaukana mökistä hän on $10\\,\\text{min}$:n kuluttua? Vastaa kilometreinä.",
       "answer": 2.4,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9, "feedback": "Tämä on kävelty matka. Retkeilijä oli jo alussa jonkin matkan päässä mökistä."},
+        {"value": 1.515, "feedback": "Kerroit nopeuden (m/s) minuuteilla. Tarkista ajan yksikkö."}
+      ]
     },
     {
       "id": "fy1-5-L2-04",
@@ -140,7 +159,10 @@
       "figure": "fy1-5/lightning",
       "answer": 1.7,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 68.6, "feedback": "Jaoit nopeuden ajalla. Mitä yksikköä tulokselle silloin tulee?"}
+      ]
     },
     {
       "id": "fy1-5-L2-05",
@@ -200,7 +222,11 @@
       ],
       "answer": 17,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 33, "feedback": "Teit saman päättelyn kuin opiskelija. Kolminkertaistuuko paikka vai kärryn kulkema matka?"},
+        {"value": 9, "feedback": "Tämä on kärryn kulkema matka. Se ei lähtenyt nollakohdasta."}
+      ]
     },
     {
       "id": "fy1-5-L2-07",
@@ -212,7 +238,10 @@
       ],
       "answer": 8.0,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10, "feedback": "Tämä on tarvittava aika sekunteina. Kysyttiin matkaa."}
+      ]
     },
     {
       "id": "fy1-5-L2-08",
@@ -308,7 +337,10 @@
       "text": "Tutkimusluotain on $40{,}0\\,\\text{AU}$:n päässä Auringosta ja etenee siitä poispäin nopeudella $12{,}0\\,\\text{km/s}$. Oleta nopeus vakioksi.\n\nKuinka monen vuoden kuluttua luotain on mallin mukaan $60{,}0\\,\\text{AU}$:n päässä Auringosta? Käytä arvoja $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$ ja $1\\,\\text{a} = 31\\,557\\,600\\,\\text{s}$. Tulos on mallin arvo.",
       "answer": 7.9,
       "unit": "a",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 23.7024, "feedback": "Luotain on jo matkalla. Kuinka pitkä matka sillä on vielä jäljellä?"}
+      ]
     },
     {
       "id": "fy1-5-L3-02",
@@ -316,7 +348,10 @@
       "text": "Oletetaan, että Voyager 2 on $150\\,\\text{AU}$:n etäisyydellä Maasta. Radiosignaali etenee tyhjiössä tasaisesti nopeudella $299\\,792\\,458\\,\\text{m/s}$.\n\nKuinka monta tuntia kuluu siitä, kun komento lähtee Maasta, siihen, kun luotaimen vastaus saapuu Maahan? Luotaimen liike ja sen käsittelyaika vastausta varten jätetään huomiotta. Käytä arvoa $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$. Perustele, miksi liikkeen voi jättää huomiotta.",
       "answer": 41.6,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20.7919, "feedback": "Tämä on kulkuaika yhteen suuntaan. Vastauksen pitää vielä tulla takaisin."}
+      ]
     },
     {
       "id": "fy1-5-L3-03",
@@ -325,7 +360,11 @@
       "figure": "fy1-5/two-friends",
       "answer": 90,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "Tämä on kävelijän etumatka, kun pyöräilijä lähtee. Kävelijä jatkaa matkaa sen jälkeenkin."},
+        {"value": 180, "feedback": "Kerroit pyöräilijän nopeuden kävelijän etumatka-ajalla. Kirjoita kummankin paikka ajan funktiona ja merkitse ne yhtä suuriksi."}
+      ]
     },
     {
       "id": "fy1-5-L3-04",
@@ -375,7 +414,11 @@
             "60.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2, "feedback": "Laskit osien nopeuksien keskiarvon. Osat kestävät eri ajan."},
+        {"value": 1.57143, "feedback": "Jaoit loppupaikan loppuhetkellä. Aikaväli ei ala nollasta: tarvitset paikan ja ajan muutokset."}
+      ]
     },
     {
       "id": "fy1-5-L3-05",
@@ -414,7 +457,10 @@
             "11.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 366.667, "feedback": "Jaoit paikan ajalla. Luoti ei ollut hetkellä nolla lähtökohdassa."}
+      ]
     }
   ]
 }

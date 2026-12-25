@@ -46,6 +46,12 @@
           "LOPS FY1: tutustuu aineen rakenteen ja maailmankaikkeuden mittasuhteisiin"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "math:potenssit",
+            "use": "Kokoja verrataan jakamalla kymmenpotenssit: $10^{n} : 10^{m} = 10^{n-m}$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "fysiikka",
@@ -64,6 +70,16 @@
         ],
         "prerequisites": [
           "fy1-1"
+        ],
+        "prior": [
+          {
+            "to": "fy1-1",
+            "use": "Kymmenpotenssimuoto $a\\cdot10^{n}$: yksi askel eksponentissa on kymmenkertainen koko."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Neliöyksikön muunnoksessa potenssi korotetaan: $(10^{3})^{2} = 10^{6}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -85,6 +101,12 @@
         "prerequisites": [
           "fy1-2"
         ],
+        "prior": [
+          {
+            "to": "card:fy1-merkitsevat-numerot",
+            "use": "Tulos on lukuarvo ja yksikkö, ja se pyöristetään merkitsevien numeroiden mukaan."
+          }
+        ],
         "sim": true,
         "glossary": [
           "mittaus",
@@ -105,6 +127,16 @@
         "prerequisites": [
           "fy1-3"
         ],
+        "prior": [
+          {
+            "to": "card:fy1-satunnaisvirhe",
+            "use": "Satunnaisvirhe hajottaa toistettuja mittaustuloksia kumpaankin suuntaan."
+          },
+          {
+            "to": "fy1-2",
+            "use": "Kuvaajan akseleille tarvitaan suureen symboli ja yksikkö, esimerkiksi $t$ ja $\\text{s}$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "kuvaaja",
@@ -123,6 +155,20 @@
         ],
         "prerequisites": [
           "fy1-4"
+        ],
+        "prior": [
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin $\\tfrac{\\Delta y}{\\Delta x}$ lasketaan kahdesta suoran pisteestä."
+          },
+          {
+            "to": "card:fy1-lineaarinen-malli",
+            "use": "Suoran yhtälössä $y = kx + b$ vakiotermi $b$ on suoran leikkauskohta $y$-akselilla."
+          },
+          {
+            "to": "fy1-2",
+            "use": "Yksikkö muunnetaan sijoittamalla, esimerkiksi $1\\,\\text{km} = 1000\\,\\text{m}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -143,6 +189,20 @@
         "prerequisites": [
           "fy1-5"
         ],
+        "prior": [
+          {
+            "to": "card:fy1-tasainen-liike",
+            "use": "Tasaisen liikkeen nopeus pysyy samana. Se on vertailukohta putoamiselle."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Kulmakerroin on pystyakselin suureen muutos vaaka-akselin yksikköä kohti."
+          },
+          {
+            "to": "fy1-2",
+            "use": "Yksikkö muunnetaan kirjoittamalla vanhan yksikön paikalle sen arvo uudessa."
+          }
+        ],
         "sim": true,
         "glossary": [
           "putoamiskiihtyvyys",
@@ -159,6 +219,24 @@
         ],
         "prerequisites": [
           "fy1-4"
+        ],
+        "prior": [
+          {
+            "to": "card:fy1-lineaarinen-malli",
+            "use": "Jos suora kulkee origon kautta, suureet ovat suoraan verrannolliset."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Mittauspisteisiin sovitetun suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
+          },
+          {
+            "to": "card:fy1-kymmenpotenssi",
+            "use": "Yksiköt muunnetaan SI-yksiköiksi kymmenpotenssien avulla."
+          },
+          {
+            "to": "card:fy1-merkitsevat-numerot",
+            "use": "Tiheyden tarkkuus annetaan lähtöarvojen merkitsevien numeroiden mukaan."
+          }
         ],
         "sim": false,
         "glossary": [
@@ -179,6 +257,24 @@
           "fy1-3",
           "fy1-4",
           "fy1-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy1-tasainen-liike",
+            "use": "Esimerkki ja hypoteesi käyttävät tasaisen liikkeen mallia $s = vt$."
+          },
+          {
+            "to": "card:fy1-mittausvirhe",
+            "use": "Suhteellinen epävarmuus vertaa mittausepävarmuutta tulokseen."
+          },
+          {
+            "to": "card:fy1-satunnaisvirhe",
+            "use": "Toistot näyttävät satunnaisvirheen hajonnan, ja tulokseksi lasketaan keskiarvo."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Mittauspisteisiin sovitetun suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
+          }
         ],
         "sim": false,
         "glossary": [

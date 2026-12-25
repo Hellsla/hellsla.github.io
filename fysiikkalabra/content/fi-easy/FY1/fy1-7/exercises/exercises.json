@@ -7,7 +7,10 @@
       "text": "Kierrätyspisteellä punnitaan harmaa metallinen harkko. Sen massa on $340\\,\\text{g}$ ja tilavuus $30{,}0\\,\\text{cm}^3$. Kuinka suuri on harkon aineen tiheys? Anna vastaus yksikössä $\\text{g/cm}^3$.",
       "answer": 11.3,
       "unit": "g/cm³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.0882353, "feedback": "Jaoit väärin päin. Tarkista yksikkö g/cm³."}
+      ]
     },
     {
       "id": "fy1-7-L1-02",
@@ -16,7 +19,10 @@
       "text": "Alumiinilevyn tilavuus on $35{,}0\\,\\text{cm}^3$, ja alumiinin tiheys on $2{,}70\\,\\text{g/cm}^3$. Kuinka suuri on levyn massa? Anna vastaus grammoina.",
       "answer": 94.5,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.963, "feedback": "Jaoit tilavuuden tiheydellä. Ratkaise massa tiheyden kaavasta."}
+      ]
     },
     {
       "id": "fy1-7-L1-03",
@@ -24,7 +30,10 @@
       "text": "Kemian luokassa mitataan vaa'alla $316\\,\\text{g}$ etanolia. Etanolin tiheys on $0{,}79\\,\\text{g/cm}^3$. Kuinka suuri on nesteen tilavuus? Anna vastaus kuutiosenttimetreinä.",
       "answer": 400,
       "unit": "cm³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 249.64, "feedback": "Kerroit massan ja tiheyden. Ratkaise tilavuus tiheyden kaavasta."}
+      ]
     },
     {
       "id": "fy1-7-L1-04",
@@ -32,7 +41,10 @@
       "text": "Betonilaatan tilavuus on $0{,}75\\,\\text{m}^3$. Betonin tiheys on $2400\\,\\text{kg/m}^3$. Kuinka suuri on laatan massa? Anna vastaus kilogrammoina.",
       "answer": 1800,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3200, "feedback": "Jaoit tiheyden tilavuudella. Tarkista yksiköt."}
+      ]
     },
     {
       "id": "fy1-7-L1-05",
@@ -112,7 +124,10 @@
       ],
       "answer": 56.5,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.26, "feedback": "Jaoit tiheyden tilavuudella. Tuloksen yksikön pitää olla gramma."}
+      ]
     },
     {
       "id": "fy1-7-L1-09",
@@ -174,7 +189,10 @@
       "text": "Laboratoriossa on pullo, jossa on $2{,}5\\,\\text{dm}^3$ etanolia. Etanolin tiheys on $790\\,\\text{kg/m}^3$. Kuinka suuri on nesteen massa? Anna vastaus kilogrammoina.",
       "answer": 2.0,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 316, "feedback": "Jaoit tiheyden tilavuudella. Ratkaise massa. Muuta tilavuus samaan yksikköön kuin tiheydessä."}
+      ]
     },
     {
       "id": "fy1-7-L2-03",
@@ -183,7 +201,10 @@
       "figure": "fy1-7/cylinders-read",
       "answer": 8900,
       "unit": "kg/m³",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 1780, "feedback": "Käytit koko lukemaa. Siinä on myös vesi."}
+      ]
     },
     {
       "id": "fy1-7-L2-04",
@@ -191,7 +212,10 @@
       "text": "Tyhjän mittapullon massa on $215\\,\\text{g}$. Pulloon kaadetaan $250\\,\\text{cm}^3$ tuntematonta nestettä. Sitten vaaka näyttää $412\\,\\text{g}$. Kuinka suuri on nesteen tiheys? Anna vastaus yksikössä $\\text{kg/m}^3$.",
       "answer": 788,
       "unit": "kg/m³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1648, "feedback": "Massassa on myös pullo. Mikä on nesteen massa?"}
+      ]
     },
     {
       "id": "fy1-7-L2-05",
@@ -275,7 +299,10 @@
             "176.8"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 1768, "feedback": "Massassa on myös mittalasi. Käytä suoran kulmakerrointa."}
+      ]
     },
     {
       "id": "fy1-7-L2-07",
@@ -288,7 +315,11 @@
       ],
       "answer": 8.9,
       "unit": "g/cm³",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 1.48611, "feedback": "Sama virhe kuin oppilaalla. Mitä toisessa lukemassa on mukana?"},
+        {"value": 1.78333, "feedback": "Jaoit veden tilavuudella. Tarvitset kappaleen tilavuuden."}
+      ]
     },
     {
       "id": "fy1-7-L2-08",
@@ -442,7 +473,10 @@
       "text": "Kuparikappaleella ja alumiinikappaleella on sama massa. Kuinka moninkertainen on alumiinikappaleen tilavuus kuparikappaleen tilavuuteen verrattuna? Käytä taulukon tiheyksiä.\n\na) Laske tilavuuksien suhde.\n\nb) Kuparikappale ja alumiinikappale ovat ulkoisilta mitoiltaan samankokoiset, ja niillä on sama massa. Kummankin täytyy olla ontto vai vain toisen? Perustele tiheyksien avulla. Älä laske uutta lukua.\n\nVastauskenttään tulee kohdan a) tilavuuksien suhde.",
       "answer": 3.32,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.301339, "feedback": "Suhde on väärin päin. Kumpi metalli vie enemmän tilaa?"}
+      ]
     },
     {
       "id": "fy1-7-L3-02",
@@ -450,7 +484,10 @@
       "text": "Kappale tehdään valamalla yhteen $100\\,\\text{cm}^3$ alumiinia ja $50\\,\\text{cm}^3$ rautaa. Oletetaan, että tilavuudet voi laskea yhteen. Käytä luvun tiheystaulukkoa.\n\na) Kuinka suuri on kappaleen keskimääräinen tiheys? Anna vastaus yksikössä $\\text{g/cm}^3$.\n\nb) Opiskelija laskee keskitiheydeksi tiheyksien keskiarvon $(2{,}70 + 7{,}87) : 2 \\approx 5{,}3\\,\\text{g/cm}^3$. Onko tulos liian suuri vai liian pieni? Perustele. Mihin suuntaan keskitiheys muuttuisi, jos valuun jäisi ilmakuplia?\n\nVastauskenttään tulee kohdan a) keskitiheys.",
       "answer": 4.42,
       "unit": "g/cm³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.285, "feedback": "Laskit tiheyksien keskiarvon. Metalleja on eri määrät. Laske koko massa ja koko tilavuus."}
+      ]
     },
     {
       "id": "fy1-7-L3-03",
@@ -458,7 +495,10 @@
       "text": "Pyöreän kuparilangan halkaisija on $1{,}0\\,\\text{mm}$ ja massa $0{,}50\\,\\text{kg}$. Kuinka pitkä lanka on? Langan poikkileikkaus on ympyrä, jonka pinta-ala on $\\pi r^2$. Langan tilavuus on pinta-ala kertaa pituus. Käytä luvun tiheystaulukkoa.",
       "answer": 71,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.7628, "feedback": "Käytit halkaisijaa. Kaavassa on säde."}
+      ]
     },
     {
       "id": "fy1-7-L3-04",
@@ -471,7 +511,11 @@
       ],
       "answer": 11.3,
       "unit": "g/cm³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.41667, "feedback": "Tämä on oppilaan ensimmäinen tulos. Kupla ei ole osa kappaletta."},
+        {"value": 8.07143, "feedback": "Lisäsit kuplan tilavuuden. Pitäisikö se vähentää?"}
+      ]
     },
     {
       "id": "fy1-7-L3-05",
@@ -483,7 +527,10 @@
       ],
       "answer": 39.9,
       "unit": "cm³",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 58.0357, "feedback": "Laskit kuin kaikki olisi kuparia. Kirjoita massa molempien metallien avulla."}
+      ]
     }
   ]
 }
