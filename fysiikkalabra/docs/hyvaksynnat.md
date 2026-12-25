@@ -709,6 +709,7 @@ Opettajan vastaus sanatarkasti (kysymykseen, mitä "Vahvistan" koskee): "Hyväks
 | 1087 | fy8-14 teoria, Optimointi (#2142), fi, en ja fi-easy: "Vertailutaso kertoo, kuinka suuri annos tavallisessa tutkimuksessa yleensä riittää; jos se ylittyy toistuvasti, kuvaustapa tarkistetaan." | "Lisää lause" (opettaja 2026-12-25; lause näytetty). |
 | 1088 | FY3 Sovella s2 d, vain en (#2144): arviointiperusteessa höyrystyvän veden massa on $m_\text{v}$ kuten ratkaisussa. | valtuutus B 910; opettajalle kerrottu 2026-12-25. |
 | 1089 | FY3 Sovella s2 d (#2144), fi, en ja fi-easy: sijoitusrivin tulos 0,031 → 0,032 (4190·17/2,26·10⁶ = 0,0315); vastaus noin 3 % ennallaan. | valtuutus B 910; koordinaattori laski; opettajalle kerrottu 2026-12-25. |
+| 1090 | fy5-16 lähdetehtävä, vain en (#2143): tieto annetaan alemmasta toiminta-arvosta alkaen, suojaimet ja kuulontutkimus sen ylittyessä. | valtuutus B 910; direktiivi 2003/10/EY; sama täsmennys kuin B 1080; opettajalle kerrottu 2026-12-25. |
 
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-28 1–30, docs/hyvaksynnat.md`. Kohdat 1–29: PR #907; kohta 30: PR #903. Tarkistus: kirjattava suomenkielinen teksti on merkki merkiltä taulukon uusi-sarakkeen mukainen (näissä teksteissä ei sisältötiivistettä).
