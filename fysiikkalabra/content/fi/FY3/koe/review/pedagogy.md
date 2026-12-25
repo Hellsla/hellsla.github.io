@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 74752e188a60096e
+CONTENT-HASH: 374f22f2ce2da49e
 
 ## Blocking
 None.
 
 ## Polish
-- fy3-k3 c–d: the new $W_\text{k}$ (work by the gas) versus $W$ (work on the gas) is consistent in solution and rubric, and the common mistake names the sign error. No change needed; d has no `calculation` tick, so the value 66 J is credited only through the units tick.
-- fy3-k4 b and fy3-k5 c: a tick rewards something the statement does not ask (where the lost energy went; the boiling comparison, which belongs to d). Ask it in the statement or move the point.
-- fy3-k7 e: the fourth tick (Finnish electricity mix) goes beyond the data given; add "arvioi myös, miten sähkön tuotantotapa vaikuttaa" or reword the tick.
+- fy3-k4 b and fy3-k5 c: the added questions are answered only inside **Järkevyys** ("lämmittää ... ympäröivää ilmaa", "vesi ei kiehu"). State both in **Vastaus**, so a student finds the model answer to the whole question there.
+- fy3-k7 e: the third and fourth ticks overlap ("päästöt ... samat"). Start the fourth as "Selitin eron pienuuden: ...".
+- fy3-k4 d, new aligned rows: $Q_1$ and $Q_3$ show the symbolic form first, $Q_2$ does not. Add $Q_2 = sm$.
+- fy3-k3 d (carried over): no `calculation` tick, so the value 66 J is credited only through the units tick.
 - fy3-k4 d (carried over): the third tick holds two acts (value about 250 kJ and the body cooling).
 - fy3-k2 c (carried over): the assumptions tick asks more than the question.
-- fy3-k6 e solution: the conclusion and improvements run on inside the third bullet; make them their own paragraph.
+- fy3-k6 e (carried over): conclusion and improvements run on inside the third bullet of the solution; make them their own paragraph.
 
 ## Checked
-- Whole exam read: statements, rubrics, solutions, figure sources against the exam guidelines.
-- Audit corrections (k1 h conditions for uniform expansion, k3 c–d notation and sign convention, units in k4 d and k7 a, k6 a wording): clear, at course level, no new jump.
-- Structure 20 + 2×15 + 20 = 70 p; levels rise; first parts accessible; distractors are real errors; task figures disclose no answer; k6 and k7 demand interpretation, connection and evaluation.
+- Delta since the last PASS: the two added questions (k4 b, k5 c), the two reworded ticks (k7 a, k7 e) and the aligned rows in k4 d.
+- Both added questions are now asked where a tick already rewarded them, so statement, rubric and solution match. They disclose nothing in k5 d and add no real workload.
+- Both reworded ticks are fair: each asks only what its part asks and what the given data support.
 - No page captures opened (layout is the visual reviewer's).
