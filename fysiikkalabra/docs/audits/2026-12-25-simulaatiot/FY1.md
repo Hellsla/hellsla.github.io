@@ -362,3 +362,56 @@ Huomattavaa: `avoin-1` pyytää lukemaan nopeudet puolen sekunnin välein, mutta
 |---|---|---|
 | lang/fi-easy.json etaisyys_alle | Etäisyys $d = 10^{ 6{,}00 }\,\text{km}$ | Etäisyys $d < 10^{6}\,\text{km}$ |
 
+
+## Valon kulkuaika ei ole pituuden yksikkö (valtuutus B 910 (koordinaattori, B 1053))
+
+fy1-2:n tiedetarkastus: valon kulkuaikaa kutsuttiin etäisyyden kolmanneksi yksiköksi. Kalvoissa, korteissa ja simulaation teksteissä (`lang/`) väitettä ei ole. Merkintä: valtuutus B 910 (koordinaattori, B 1053).
+
+### Suomi: fy1-2 (valtuutus B 910 (koordinaattori, B 1053))
+
+| Kohta | NYT | UUSI |
+|---|---|---|
+| inquiry activities/hook/question | Miksi sama etäisyys ilmoitetaan eri yksiköillä, ja mitä lukujen välillä pitää tehdä, jotta ne tarkoittavat samaa? | Miksi sama etäisyys ilmoitetaan eri tavoilla, ja mitä lukujen välillä pitää tehdä, jotta ne tarkoittavat samaa? |
+| inquiry activities/ennuste-2/choices/3/feedback | Mallissa käy toisin: matka ja suure pysyvät samana, mutta lukuarvo muuttuu yksikön mukana ($10^{9}$, $6{,}68$ ja $3340$). | Mallissa käy toisin: matka pysyy samana, mutta lukuarvo riippuu esitystavasta ($10^{9}$, $6{,}68$ ja $3340$). |
+| inquiry activities/koe-1/intro | Vertaa lopuksi lukua $n = 9$ kolmessa yksikössä: $10^{9}\,\text{km}$, AU ja sekunnit. | Vertaa lopuksi lukua $n = 9$ kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina. |
+| inquiry activities/johtopaatos/prompt | Kuinka monta kertaa pidempi Voyager 2:n signaalin kulkuaika on kuin yhden AU:n kulkuaika, ja miksi etäisyys voidaan ilmoittaa kolmella eri yksiköllä? | Kuinka monta kertaa pidempi Voyager 2:n signaalin kulkuaika on kuin yhden AU:n kulkuaika, ja miksi etäisyys voidaan ilmoittaa kolmella eri tavalla? |
+| inquiry activities/johtopaatos/model | Sama matka voidaan kirjoittaa kilometreinä, AU:na tai valon kulkuaikana: luvut ovat eri, koska yksiköt ovat eri, mutta ne kuvaavat samaa matkaa: yksikön paikalle voi aina kirjoittaa sen arvon toisessa yksikössä. | Sama matka voidaan kirjoittaa kilometreinä, AU:na tai valon kulkuaikana: luvut ovat eri, mutta ne kuvaavat samaa matkaa. Kilometri ja AU ovat pituuden yksiköitä, joten yksikön paikalle voi kirjoittaa sen arvon toisessa yksikössä; valon kulkuaika saadaan jakamalla matka valon nopeudella. |
+| inquiry activities/johtopaatos/criteria/3 | – | Valon kulkuaika saadaan jakamalla matka valon nopeudella. |
+| inquiry activities/pohdi/prompt | Palaa sitten alun kysymykseen: miksi sama etäisyys voidaan ilmoittaa kilometreinä, astronomisina yksikköinä ja valon kulkuaikana, ja milloin mikin yksikkö on käyttökelpoinen? | Palaa sitten alun kysymykseen: miksi sama etäisyys voidaan ilmoittaa kilometreinä, astronomisina yksikköinä ja valon kulkuaikana, ja milloin mikin esitystapa on käyttökelpoinen? |
+| inquiry activities/tarkistus-3/prompt | Mitä tarvitaan, jotta voi siirtyä yksiköstä toiseen? | Mitä tarvitaan, jotta voi siirtyä esitystavasta toiseen? |
+| inquiry activities/tarkistus-3/model | Suure pysyy samana, vain lukuarvo muuttuu. | Matka pysyy samana, vain esitystapa muuttuu. |
+| inquiry activities/tarkistus-3/criteria/4 | Muistan, että suure pysyy samana ja vain lukuarvo muuttuu. | Muistan, että matka pysyy samana ja vain esitystapa muuttuu. |
+| lesson.md, pääkuvan vaihtoehtoinen teksti | Viivan alla kolme samanpituista viivainta, joiden jakoviivat ovat eri tiheässä: sama matka kolmella eri yksiköllä. | Viivan alla kolme samanpituista viivainta, joiden jakoviivat ovat eri tiheässä: sama matka kolmella eri tavalla. |
+
+### Englanti: fy1-2 (valtuutus B 910 (koordinaattori, B 1053))
+
+| Kohta | NYT | UUSI |
+|---|---|---|
+| inquiry activities/hook/question | Why is the same distance given in different units, and what must be done between the numbers so that they mean the same thing? | Why is the same distance given in different ways, and what must be done between the numbers so that they mean the same thing? |
+| inquiry activities/ennuste-2/choices/3/feedback | In the model, something different happens: the distance stays the same, but the numerical value changes with the unit ($10^{9}$, $6.68$ and $3340$). | In the model, something different happens: the distance stays the same, but the numerical value depends on the way it is expressed ($10^{9}$, $6.68$ and $3340$). |
+| inquiry activities/koe-1/intro | Finally compare the value for $n = 9$ in three units: $10^{9}\,\text{km}$, AU and seconds. | Finally compare the value for $n = 9$ written in three ways: in kilometres, in AU and as the light travel time in seconds. |
+| inquiry activities/johtopaatos/prompt | How many times longer is the signal travel time to Voyager 2 than the travel time of one AU, and why can a distance be given in three different units? | How many times longer is the signal travel time to Voyager 2 than the travel time of one AU, and why can a distance be given in three different ways? |
+| inquiry activities/johtopaatos/model | The same distance can be written in kilometres, in AU or as the travel time of light: the numbers are different because the units are different, but they describe the same distance: in place of a unit one can always write its value in another unit. | The same distance can be written in kilometres, in AU or as the travel time of light: the numbers are different, but they describe the same distance. The kilometre and the AU are units of length, so in place of a unit one can write its value in the other unit; the travel time of light is obtained by dividing the distance by the speed of light. |
+| inquiry activities/johtopaatos/criteria/3 | – | The travel time of light is obtained by dividing the distance by the speed of light. |
+| inquiry activities/pohdi/prompt | Then return to the question at the beginning: why can the same distance be given in kilometres, in astronomical units and as the travel time of light, and when is each unit useful? | Then return to the question at the beginning: why can the same distance be given in kilometres, in astronomical units and as the travel time of light, and when is each way of expressing it useful? |
+| inquiry activities/tarkistus-3/prompt | What is needed to move from one unit to another? | What is needed to move from one way of expressing it to another? |
+| inquiry activities/tarkistus-3/model | The quantity stays the same, only the numerical value changes. | The distance stays the same, only the way of expressing it changes. |
+| inquiry activities/tarkistus-3/criteria/4 | I remember that the quantity stays the same and only the numerical value changes. | I remember that the distance stays the same and only the way of expressing it changes. |
+| lesson.md, pääkuvan vaihtoehtoinen teksti | Under the line are three rulers of the same length whose marks are spaced differently: the same distance in three different units. | Under the line are three rulers of the same length whose marks are spaced differently: the same distance in three different ways. |
+
+### Helpotettu suomi: fy1-2 (valtuutus B 910 (koordinaattori, B 1053))
+
+| Kohta | NYT | UUSI |
+|---|---|---|
+| inquiry activities/hook/question | Miksi sama etäisyys ilmoitetaan eri yksiköillä? | Miksi sama etäisyys ilmoitetaan eri tavoilla? |
+| inquiry activities/ennuste-2/choices/3/feedback | Mallissa käy toisin: matka pysyy samana, mutta luku muuttuu yksikön mukana ($10^{9}$, $6{,}68$ ja $3340$). | Mallissa käy toisin: matka pysyy samana, mutta luku riippuu esitystavasta ($10^{9}$, $6{,}68$ ja $3340$). |
+| inquiry activities/koe-1/intro | Vertaa lopuksi lukua $n = 9$ kolmessa yksikössä: $10^{9}\,\text{km}$, AU ja sekunnit. | Vertaa lopuksi lukua $n = 9$ kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina. |
+| inquiry activities/johtopaatos/prompt | Miksi etäisyys voidaan ilmoittaa kolmella eri yksiköllä? | Miksi etäisyys voidaan ilmoittaa kolmella eri tavalla? |
+| inquiry activities/johtopaatos/model | Luvut ovat eri, koska yksiköt ovat eri. | Luvut ovat eri. |
+| inquiry activities/johtopaatos/model | Yksikön paikalle voi aina kirjoittaa sen arvon toisessa yksikössä. | Kilometri ja AU ovat pituuden yksiköitä. Siksi yksikön paikalle voi kirjoittaa sen arvon toisessa yksikössä. Valon kulkuaika saadaan, kun matka jaetaan valon nopeudella. |
+| inquiry activities/johtopaatos/criteria/3 | – | Valon kulkuaika saadaan jakamalla matka valon nopeudella. |
+| inquiry activities/pohdi/prompt | Milloin mikin yksikkö on käyttökelpoinen? | Milloin mikin esitystapa on käyttökelpoinen? |
+| inquiry activities/tarkistus-3/prompt | Mitä tarvitaan, jotta voi siirtyä yksiköstä toiseen? | Mitä tarvitaan, jotta voi siirtyä esitystavasta toiseen? |
+| inquiry activities/tarkistus-3/model | Suure pysyy samana. Vain lukuarvo muuttuu. | Matka pysyy samana. Vain esitystapa muuttuu. |
+| inquiry activities/tarkistus-3/criteria/4 | Muistan, että suure pysyy samana ja vain lukuarvo muuttuu. | Muistan, että matka pysyy samana ja vain esitystapa muuttuu. |
+| lesson.md, pääkuvan vaihtoehtoinen teksti | Sama matka on mitattu kolmella eri yksiköllä. | Sama matka on esitetty kolmella eri tavalla. |

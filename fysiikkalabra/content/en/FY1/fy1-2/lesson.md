@@ -2,7 +2,7 @@
 
 > **Why** is the distance to the Voyager 2 probe sometimes given in kilometres, sometimes in astronomical units and sometimes in light-hours, even though it is one and the same distance?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: in space, the Sun on the left and the Voyager 2 probe on the right, with a dashed line and planets between them. Under the line are three rulers of the same length whose marks are spaced differently: the same distance in three different units." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: in space, the Sun on the left and the Voyager 2 probe on the right, with a dashed line and planets between them. Under the line are three rulers of the same length whose marks are spaced differently: the same distance in three different ways." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

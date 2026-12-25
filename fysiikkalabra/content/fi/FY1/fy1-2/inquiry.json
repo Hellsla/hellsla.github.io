@@ -16,7 +16,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "NASAn Voyager 2 -luotain lähti matkaan vuonna 1977, ja se on ylittänyt heliopaussin eli aurinkotuulen puhaltaman kuplan rajan. Nyt se liikkuu tähtienvälisessä avaruudessa, vaikka on yhä Auringon painovoiman piirissä. Silti sen kanssa pidetään yhteyttä radiosignaaleilla. Luotaimen etäisyydestä kerrotaan välillä kilometreinä, välillä astronomisina yksikköinä ja välillä sillä ajalla, jonka signaali kulkee sen luota tänne.",
-      "question": "Miksi sama etäisyys ilmoitetaan eri yksiköillä, ja mitä lukujen välillä pitää tehdä, jotta ne tarkoittavat samaa?"
+      "question": "Miksi sama etäisyys ilmoitetaan eri tavoilla, ja mitä lukujen välillä pitää tehdä, jotta ne tarkoittavat samaa?"
     },
     {
       "id": "kertaus",
@@ -103,7 +103,7 @@
         },
         {
           "text": "Kaikissa sama, koska matka on sama.",
-          "feedback": "Mallissa käy toisin: matka ja suure pysyvät samana, mutta lukuarvo muuttuu yksikön mukana ($10^{9}$, $6{,}68$ ja $3340$). Lukuarvo ilman yksikköä ei kerro matkaa."
+          "feedback": "Mallissa käy toisin: matka pysyy samana, mutta lukuarvo riippuu esitystavasta ($10^{9}$, $6{,}68$ ja $3340$). Lukuarvo ilman yksikköä ei kerro matkaa."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: etäisyyden kymmenpotenssi",
-      "intro": "Testaa ennuste 2. Liu'uta etäisyyttä $d = 10^{n}\\,\\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina. Siirrä liukusäädintä niin, että liukusäätimen otsikossa lukee täsmälleen $n = 8{,}00$ (ja niin edelleen), ja paina sitten *Kirjaa mittaus*. Katso, mitä taulukon luvuille tapahtuu, kun $n$ kasvaa yhdellä. Vertaa lopuksi lukua $n = 9$ kolmessa yksikössä: $10^{9}\\,\\text{km}$, AU ja sekunnit.",
+      "intro": "Testaa ennuste 2. Liu'uta etäisyyttä $d = 10^{n}\\,\\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina. Siirrä liukusäädintä niin, että liukusäätimen otsikossa lukee täsmälleen $n = 8{,}00$ (ja niin edelleen), ja paina sitten *Kirjaa mittaus*. Katso, mitä taulukon luvuille tapahtuu, kun $n$ kasvaa yhdellä. Vertaa lopuksi lukua $n = 9$ kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.",
       "initial": {
         "n": 7
       },
@@ -232,13 +232,13 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten valon kulkuaika riippuu matkasta? Kuinka monta kertaa pidempi Voyager 2:n signaalin kulkuaika on kuin yhden AU:n kulkuaika, ja miksi etäisyys voidaan ilmoittaa kolmella eri yksiköllä?",
-      "model": "Kokeessa 1 jokainen $n$:n kasvu yhdellä kymmenkertaisti sekä etäisyyden AU:na että valon kulkuajan: $n = 7$ antoi $33{,}4\\,\\text{s}$, $n = 8$ antoi $334\\,\\text{s}$ ja $n = 9$ antoi $3340\\,\\text{s}$. Valon nopeus on vakio, joten aika on suoraan verrannollinen matkaan, $t = s : c$. Kokeessa 2 mallin arvo päivälle 1.1.2026 oli $142{,}2\\,\\text{AU}$ ja kulkuaika $19{,}7\\,\\text{h}$, mikä on noin 142 kertaa yhden AU:n kulkuaika $8{,}32\\,\\text{min}$. Myöhemmin kulkuaika on pidempi, koska luotain etääntyy. Sama matka voidaan kirjoittaa kilometreinä, AU:na tai valon kulkuaikana: luvut ovat eri, koska yksiköt ovat eri, mutta ne kuvaavat samaa matkaa: yksikön paikalle voi aina kirjoittaa sen arvon toisessa yksikössä. Arvot ovat mallin laskemia julkaistuista lähtötiedoista, ja signaalin kulkuaika Maahan voi poiketa niistä enintään noin kahdeksan minuuttia.",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten valon kulkuaika riippuu matkasta? Kuinka monta kertaa pidempi Voyager 2:n signaalin kulkuaika on kuin yhden AU:n kulkuaika, ja miksi etäisyys voidaan ilmoittaa kolmella eri tavalla?",
+      "model": "Kokeessa 1 jokainen $n$:n kasvu yhdellä kymmenkertaisti sekä etäisyyden AU:na että valon kulkuajan: $n = 7$ antoi $33{,}4\\,\\text{s}$, $n = 8$ antoi $334\\,\\text{s}$ ja $n = 9$ antoi $3340\\,\\text{s}$. Valon nopeus on vakio, joten aika on suoraan verrannollinen matkaan, $t = s : c$. Kokeessa 2 mallin arvo päivälle 1.1.2026 oli $142{,}2\\,\\text{AU}$ ja kulkuaika $19{,}7\\,\\text{h}$, mikä on noin 142 kertaa yhden AU:n kulkuaika $8{,}32\\,\\text{min}$. Myöhemmin kulkuaika on pidempi, koska luotain etääntyy. Sama matka voidaan kirjoittaa kilometreinä, AU:na tai valon kulkuaikana: luvut ovat eri, mutta ne kuvaavat samaa matkaa. Kilometri ja AU ovat pituuden yksiköitä, joten yksikön paikalle voi kirjoittaa sen arvon toisessa yksikössä; valon kulkuaika saadaan jakamalla matka valon nopeudella. Arvot ovat mallin laskemia julkaistuista lähtötiedoista, ja signaalin kulkuaika Maahan voi poiketa niistä enintään noin kahdeksan minuuttia.",
       "criteria": [
         "Kirjoitin, että kulkuaika on suoraan verrannollinen matkaan, koska valon nopeus on vakio.",
         "Käytin taulukoiden lukuja: kymmenkertainen matka antaa kymmenkertaisen ajan.",
         "Vertasin Voyager 2:n kulkuaikaa yhden AU:n kulkuaikaan ja sain suhteeksi noin 142.",
-        "Selitin, että yksikön vaihto muuttaa lukuarvon mutta ei suuretta, ja että muunnoksessa yksikön paikalle kirjoitetaan sen arvo toisessa yksikössä.",
+        "Selitin, että yksikön vaihto muuttaa lukuarvon mutta ei suuretta, ja että muunnoksessa yksikön paikalle kirjoitetaan sen arvo toisessa yksikössä. Valon kulkuaika saadaan jakamalla matka valon nopeudella.",
         "Sanoin, että luvut ovat mallin laskemia eivätkä mittauksia."
       ]
     },
@@ -256,7 +256,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yksikkömuunnoksiin. Palaa sitten alun kysymykseen: miksi sama etäisyys voidaan ilmoittaa kilometreinä, astronomisina yksikköinä ja valon kulkuaikana, ja milloin mikin yksikkö on käyttökelpoinen?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yksikkömuunnoksiin. Palaa sitten alun kysymykseen: miksi sama etäisyys voidaan ilmoittaa kilometreinä, astronomisina yksikköinä ja valon kulkuaikana, ja milloin mikin esitystapa on käyttökelpoinen?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -440,14 +440,14 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Selitä ja siirrä",
-      "prompt": "Selitä omin sanoin, miksi tähtitieteessä etäisyyksiä ilmoitetaan astronomisina yksikköinä tai valon kulkuaikana kilometrien sijaan. Mitä tarvitaan, jotta voi siirtyä yksiköstä toiseen?",
-      "model": "Kilometreinä tähtitieteelliset etäisyydet olisivat valtavia lukuja: Neptunus on Auringosta noin $4{,}5\\cdot10^{9}\\,\\text{km}$:n ja Voyager 2 yli $2\\cdot10^{10}\\,\\text{km}$:n päässä. Astronominen yksikkö $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$ vastaa likimain Maan ja Auringon keskimääräistä etäisyyttä, joten Neptunuksen etäisyyttä $30{,}1\\,\\text{AU}$ on helppo verrata Maan etäisyyteen: Neptunus on noin 30 kertaa niin kaukana Auringosta kuin Maa. Valon kulkuaika kertoo, kuinka kauan viesti on matkalla: Voyager 2:lle noin 20 tuntia. Yksiköstä toiseen siirrytään kirjoittamalla yksikön paikalle sen arvo, esimerkiksi $$\\begin{aligned} &30{,}1\\,\\text{AU} \\\\ &= 30{,}1\\cdot1{,}496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$; valon kulkuaikaan siirrytään jakamalla matka valon nopeudella, $t = s : c$. Suure pysyy samana, vain lukuarvo muuttuu.",
+      "prompt": "Selitä omin sanoin, miksi tähtitieteessä etäisyyksiä ilmoitetaan astronomisina yksikköinä tai valon kulkuaikana kilometrien sijaan. Mitä tarvitaan, jotta voi siirtyä esitystavasta toiseen?",
+      "model": "Kilometreinä tähtitieteelliset etäisyydet olisivat valtavia lukuja: Neptunus on Auringosta noin $4{,}5\\cdot10^{9}\\,\\text{km}$:n ja Voyager 2 yli $2\\cdot10^{10}\\,\\text{km}$:n päässä. Astronominen yksikkö $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$ vastaa likimain Maan ja Auringon keskimääräistä etäisyyttä, joten Neptunuksen etäisyyttä $30{,}1\\,\\text{AU}$ on helppo verrata Maan etäisyyteen: Neptunus on noin 30 kertaa niin kaukana Auringosta kuin Maa. Valon kulkuaika kertoo, kuinka kauan viesti on matkalla: Voyager 2:lle noin 20 tuntia. Yksiköstä toiseen siirrytään kirjoittamalla yksikön paikalle sen arvo, esimerkiksi $$\\begin{aligned} &30{,}1\\,\\text{AU} \\\\ &= 30{,}1\\cdot1{,}496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$; valon kulkuaikaan siirrytään jakamalla matka valon nopeudella, $t = s : c$. Matka pysyy samana, vain esitystapa muuttuu.",
       "criteria": [
         "Sanon, että kilometreinä luvut olisivat hyvin suuria ja hankalia.",
         "Mainitsen, että AU vastaa likimain Maan ja Auringon keskimääräistä etäisyyttä ja antaa vertailukohdan.",
         "Sanon, että valon kulkuaika kertoo, kuinka kauan signaali on matkalla.",
         "Kerron, että yksiköstä toiseen siirrytään kirjoittamalla yksikön paikalle sen arvo, ja valon kulkuaikaan jakamalla matka valon nopeudella.",
-        "Muistan, että suure pysyy samana ja vain lukuarvo muuttuu."
+        "Muistan, että matka pysyy samana ja vain esitystapa muuttuu."
       ],
       "optional": true
     },

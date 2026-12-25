@@ -2,7 +2,7 @@
 
 > **Miksi** Voyager 2 -luotaimen etäisyys kerrotaan välillä kilometreinä, välillä astronomisina yksikköinä ja välillä valotunteina, vaikka matka on aina sama?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: avaruus. Vasemmalla on Aurinko ja oikealla Voyager 2 -luotain. Niiden välissä on katkoviiva ja planeettoja. Viivan alla on kolme yhtä pitkää viivainta. Viivainten jakoviivat ovat eri tiheässä. Sama matka on mitattu kolmella eri yksiköllä." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: avaruus. Vasemmalla on Aurinko ja oikealla Voyager 2 -luotain. Niiden välissä on katkoviiva ja planeettoja. Viivan alla on kolme yhtä pitkää viivainta. Viivainten jakoviivat ovat eri tiheässä. Sama matka on esitetty kolmella eri tavalla." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

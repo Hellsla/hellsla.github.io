@@ -16,7 +16,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "NASA's Voyager 2 probe was launched in 1977, and it has crossed the heliopause, the edge of the bubble blown by the solar wind. It is now travelling in interstellar space, although it is still within the Sun's gravitational influence. We still keep in contact with it by radio signals. The distance of the probe is sometimes given in kilometres, sometimes in astronomical units and sometimes as the time a signal takes to travel from there to here.",
-      "question": "Why is the same distance given in different units, and what must be done between the numbers so that they mean the same thing?"
+      "question": "Why is the same distance given in different ways, and what must be done between the numbers so that they mean the same thing?"
     },
     {
       "id": "kertaus",
@@ -103,7 +103,7 @@
         },
         {
           "text": "The same in all, because the distance is the same.",
-          "feedback": "In the model, something different happens: the distance stays the same, but the numerical value changes with the unit ($10^{9}$, $6.68$ and $3340$). A number without a unit does not tell the distance."
+          "feedback": "In the model, something different happens: the distance stays the same, but the numerical value depends on the way it is expressed ($10^{9}$, $6.68$ and $3340$). A number without a unit does not tell the distance."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the power of ten of the distance",
-      "intro": "Test prediction 2. Drag the slider for the distance $d = 10^{n}\\,\\text{km}$ and record the distance in AU and the light travel time in seconds for $n = 7$, $n = 8$ and $n = 9$. Move the slider so that the slider title reads exactly $n = 8.00$ (and so on), and then press *Record measurement*. Look at what happens to the numbers in the table when $n$ increases by one. Finally compare the value for $n = 9$ in three units: $10^{9}\\,\\text{km}$, AU and seconds.",
+      "intro": "Test prediction 2. Drag the slider for the distance $d = 10^{n}\\,\\text{km}$ and record the distance in AU and the light travel time in seconds for $n = 7$, $n = 8$ and $n = 9$. Move the slider so that the slider title reads exactly $n = 8.00$ (and so on), and then press *Record measurement*. Look at what happens to the numbers in the table when $n$ increases by one. Finally compare the value for $n = 9$ written in three ways: in kilometres, in AU and as the light travel time in seconds.",
       "initial": {
         "n": 7
       },
@@ -232,13 +232,13 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write, based on your tables: how does the travel time of light depend on the distance? How many times longer is the signal travel time to Voyager 2 than the travel time of one AU, and why can a distance be given in three different units?",
-      "model": "In Experiment 1 every increase of $n$ by one made both the distance in AU and the travel time of light ten times greater: $n = 7$ gave $33.4\\,\\text{s}$, $n = 8$ gave $334\\,\\text{s}$ and $n = 9$ gave $3340\\,\\text{s}$. The speed of light is constant, so the time is directly proportional to the distance, $t = s : c$. In Experiment 2 the value of the model for 1 January 2026 was $142.2\\,\\text{AU}$ and the travel time $19.7\\,\\text{h}$, which is about 142 times the travel time of one AU, $8.32\\,\\text{min}$. Later the travel time is longer, because the probe is moving away. The same distance can be written in kilometres, in AU or as the travel time of light: the numbers are different because the units are different, but they describe the same distance: in place of a unit one can always write its value in another unit. The values are calculated by the model from published initial data, and the travel time of the signal to the Earth may differ from them by at most about eight minutes.",
+      "prompt": "Write, based on your tables: how does the travel time of light depend on the distance? How many times longer is the signal travel time to Voyager 2 than the travel time of one AU, and why can a distance be given in three different ways?",
+      "model": "In Experiment 1 every increase of $n$ by one made both the distance in AU and the travel time of light ten times greater: $n = 7$ gave $33.4\\,\\text{s}$, $n = 8$ gave $334\\,\\text{s}$ and $n = 9$ gave $3340\\,\\text{s}$. The speed of light is constant, so the time is directly proportional to the distance, $t = s : c$. In Experiment 2 the value of the model for 1 January 2026 was $142.2\\,\\text{AU}$ and the travel time $19.7\\,\\text{h}$, which is about 142 times the travel time of one AU, $8.32\\,\\text{min}$. Later the travel time is longer, because the probe is moving away. The same distance can be written in kilometres, in AU or as the travel time of light: the numbers are different, but they describe the same distance. The kilometre and the AU are units of length, so in place of a unit one can write its value in the other unit; the travel time of light is obtained by dividing the distance by the speed of light. The values are calculated by the model from published initial data, and the travel time of the signal to the Earth may differ from them by at most about eight minutes.",
       "criteria": [
         "I wrote that the travel time is directly proportional to the distance, because the speed of light is constant.",
         "I used the numbers in the tables: a ten times longer distance gives a ten times longer time.",
         "I compared the travel time to Voyager 2 with the travel time of one AU and got a ratio of about 142.",
-        "I explained that changing the unit changes the numerical value but not the quantity, and that in a conversion the unit is replaced by its value in the other unit.",
+        "I explained that changing the unit changes the numerical value but not the quantity, and that in a conversion the unit is replaced by its value in the other unit. The travel time of light is obtained by dividing the distance by the speed of light.",
         "I said that the numbers are calculated by the model and are not measurements."
       ]
     },
@@ -256,7 +256,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Return to your predictions",
-      "prompt": "Compare your predictions with the values of the model in the experiments and with the unit conversions. Then return to the question at the beginning: why can the same distance be given in kilometres, in astronomical units and as the travel time of light, and when is each unit useful?",
+      "prompt": "Compare your predictions with the values of the model in the experiments and with the unit conversions. Then return to the question at the beginning: why can the same distance be given in kilometres, in astronomical units and as the travel time of light, and when is each way of expressing it useful?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -440,14 +440,14 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Explain and transfer",
-      "prompt": "Explain in your own words why in astronomy distances are given in astronomical units or as the travel time of light instead of kilometres. What is needed to move from one unit to another?",
-      "model": "In kilometres, astronomical distances would be huge numbers: Neptune is about $4.5\\cdot10^{9}\\,\\text{km}$ and Voyager 2 more than $2\\cdot10^{10}\\,\\text{km}$ from the Sun. The astronomical unit $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$ is close to the mean distance between the Earth and the Sun, so Neptune's distance $30.1\\,\\text{AU}$ is easy to compare with the Earth's: Neptune is about 30 times as far from the Sun as the Earth. The travel time of light tells how long a message is on its way: for Voyager 2 about 20 hours. You move from one unit to another by writing the value of the unit in place of the unit, for example $$\\begin{aligned} &30.1\\,\\text{AU} \\\\ &= 30.1\\cdot1.496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$; to get the travel time of light you divide the distance by the speed of light, $t = s : c$. The quantity stays the same, only the numerical value changes.",
+      "prompt": "Explain in your own words why in astronomy distances are given in astronomical units or as the travel time of light instead of kilometres. What is needed to move from one way of expressing it to another?",
+      "model": "In kilometres, astronomical distances would be huge numbers: Neptune is about $4.5\\cdot10^{9}\\,\\text{km}$ and Voyager 2 more than $2\\cdot10^{10}\\,\\text{km}$ from the Sun. The astronomical unit $1\\,\\text{AU} = 1.496\\cdot10^{8}\\,\\text{km}$ is close to the mean distance between the Earth and the Sun, so Neptune's distance $30.1\\,\\text{AU}$ is easy to compare with the Earth's: Neptune is about 30 times as far from the Sun as the Earth. The travel time of light tells how long a message is on its way: for Voyager 2 about 20 hours. You move from one unit to another by writing the value of the unit in place of the unit, for example $$\\begin{aligned} &30.1\\,\\text{AU} \\\\ &= 30.1\\cdot1.496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$; to get the travel time of light you divide the distance by the speed of light, $t = s : c$. The distance stays the same, only the way of expressing it changes.",
       "criteria": [
         "I say that in kilometres the numbers would be very large and awkward.",
         "I mention that the AU is close to the mean distance between the Earth and the Sun and gives a point of comparison.",
         "I say that the travel time of light tells how long a signal is on its way.",
         "I explain that you move from one unit to another by writing the value of the unit in place of the unit, and to the travel time of light by dividing the distance by the speed of light.",
-        "I remember that the quantity stays the same and only the numerical value changes."
+        "I remember that the distance stays the same and only the way of expressing it changes."
       ],
       "optional": true
     },
