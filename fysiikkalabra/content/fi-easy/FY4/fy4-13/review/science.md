@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: b3db483436e6b31c
+CONTENT-HASH: 32f4e88510087e50
 
 ## Blocking
 
 ## Polish
-- lesson.md:14, pics/fy4/fy4-13-tilanne.webp — (carried) the arrow G₂ is still too long: G₁ : G₂ : T is about 64 : 45 : 24, so the diagrams give different accelerations. The order of lengths is right — shorten G₂.
-- inquiry.json:113 (sim howto) — before the start the cart is still held and by the lesson T = m₂g, but the visible diagrams and readings show T < m₂g — say that they describe the motion after release.
-- inquiry.json:428 (check-1, option g) — "kokonaisvoima on paino miinus jännitysvoima" fits only the heavier body; the lighter one's net force is T − G₁, upwards — name both.
-- inquiry.json:414 (check-1, right option) and lesson.md (Tiivistelmä) — "Kiihtyvyydet ovat yhtä suuret", "saman kiihtyvyyden" — for opposite directions "kiihtyvyyksien suuruus on sama", as in the feedback, is exact.
-- inquiry.json (exp-2 solution, Vastaus) — (carried) "koska tulos on lukemien erotus" is half the reason — add that the readings are to 0,01 N.
+- inquiry.json:113 (sim `howto`) — "Voimakuviot ja lukemat näkyvät heti, myös ennen käynnistystä": before the start the cart is still held, and the lesson itself says T = m₂g then ("kun kärryä pidetään paikallaan"), yet the sim shows T = 3,27 N < 4,91 N at t = 0,00 s — add that they are the values after release.
+- lesson.md:14, figure `tilanne` — measured on the capture, G₁ : G₂ : T ≈ 69 : 47 : 24. The cart's diagram gives a ≈ 0,35g and the weight's a ≈ 0,49g. The order of lengths is right and no scale is claimed — lengthen T₁ and T₂ to about 28 (or shorten G₂).
+- inquiry.json:428, check-1, option "Kummankin kiihtyvyys on g" — "kokonaisvoima on paino miinus jännitysvoima" fits the heavier body only as a magnitude; the lighter one's net force is T − G₁ upwards — name both.
+- inquiry.json:414, lesson.md:299 — "Kiihtyvyydet ovat yhtä suuret", "saman kiihtyvyyden": the two hanging bodies accelerate in opposite directions — "kiihtyvyyksien suuruus on sama", as the feedback already says.
+- inquiry.json:113 — the text names the button *Alusta*, but on this page the button reads "Aloita alusta" — use the button's name.
 
 ## Checked
-- Mode: full. Lesson, inquiry and exit ticket read in full; every formula and number compared by script with the Finnish version: the same.
-- Recomputed with own equations: example 2.80 m/s², 4.20 N; exp-1 T 2.45, 3.27, 3.68 N; exp-2 3.68 N, net 0.736 N; data 3.27 N; siirto 0.307 kg; check-2 3.36 N; check-3 3.27 m/s², 5.23 N; every mistake value.
-- Simulation run in this language's preview: all 32 combinations of situation and masses give my a, T and net forces; three runs end at 0.60 m with v² = 2as; equal masses stay at rest. Code read.
-- Experiments lock the situation and m₂, vary only m₁, and simState gives the measured keys.
-- Figures viewed as rendered in the preview: only forces on the body, T₁ = T₂, N = G₁, v and a beside the bodies. Other lengths agree with their forces.
-- "Etsi virhe" figure: the one error is G₂ drawn on the cart.
-- Light inextensible string, light frictionless pulley, no friction or air resistance: stated; equal tensions follow from these, not the third law.
-- Each choice has one right option and correct feedback; the exit ticket is right (a falls, T rises towards m₂g).
-- Not opened: the packet's captures (the preview was used instead).
-- Hash the same at the start and the end.
+- Hash 32f4e88510087e50 at the start and the end.
+- All numbers of the worked example, experiments, data task, transfer and checks recomputed by solving the two equations of motion as a linear system: all agree with the text and lesson-answers.py.
+- Common-mistake values recomputed (1,63; 0,2446; 0,2032; 7,85; 5,61; 4,48): each matches the error its feedback names.
+- Formulas, signs and conditions (light inextensible string, light frictionless fixed pulley, no friction or air resistance) are stated where used; scope is FY4.
+- T₁ and T₂ are never called a third-law pair; the true reaction (cart on string) is right in theory, retrieval task and exit ticket.
+- Force diagrams: forces, directions, points and names right in tilanne, atwood, pulkat and esimerkki; pulkat (T/F = 3/8) and esimerkki (12 units/N) are to scale.
+- Etsi virhe figure: exactly one error, G₂ drawn on the cart.
+- Every choice has exactly one correct option, and every distractor is wrong.
+- sim.js: physics() implements the lesson's model in both situations; experiments lock `tapa` and `m2`, vary only `m1`, and all listed masses exist in the menus.
+- Solutions: symbols first; rounding reasons sound.
