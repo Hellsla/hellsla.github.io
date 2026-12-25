@@ -71,13 +71,57 @@ yhdistetyssä tilassa. fy6-9:n tiedostoihin FY6:n haara ei tällä hetkellä kos
 - `lang/fi.json` `sims.fy6-9.lukemat`: %-merkki jää, kun hyötysuhdetta ei ole.
 - Simulaation canvasin tekstivastine on vain ”Simulaatio: <otsikko>”; arvot ovat lukemarivissä.
 
+## Toinen kierros: SIM-04, SIM-06, SIM-07, UX-06
+
+**SIM-04 (avoin tutkimus).** FY1–FY8:n 97 sivulla on 237 koetta. Jokaisessa muutettava muuttuja on valittu valmiiksi ja
+muut on lukittu; opiskelija valitsee mittauspisteet (vähintään 2–3) ja kirjoittaa sivun lopussa johtopäätöksen. Kokeen
+ulkopuolella liukuja saa muuttaa vapaasti, mutta mikään tehtävä ei pyydä valitsemaan muuttujaa itse. Omaa tutkimusta
+harjoitellaan luvussa fy1-8. Uusia tehtäviä ei tehty.
+
+**SIM-06 (ei pelkkää kopiointia).** 97 sivusta 94:llä on selitystehtävä, jossa johtopäätös kirjoitetaan omista
+taulukoista (mallivastaus ja arviointikriteerit). Kolmella muulla (fy1-1, fy2-8, fy4-1) on muita tulkintatehtäviä.
+Jokaisella sivulla on myös ennuste, joka paljastuu kokeen tai teorian jälkeen. Luettu: selitystehtävien alut ja
+rakenne; kaikkia mallivastauksia ei luettu.
+
+**SIM-07 (oikeat tutkimukset).** FY10:n 27 kokeellisen tutkimuksen esitiedot viittaavat FY1–FY8:n lukuihin, mutta
+lukujen tekstistä on linkki tutkimukseen vain kahdesta (fy5-8 → jousivakio, fy6-8 → paristo).
+
+**Kopiointi (SIM-05, korjaus aiempaan).** Jokaisessa 237 koetaulukossa on ”Kopioi taulukko” -painike (sarkaimilla
+eroteltu taulukko laskentaohjelmaan; `test_inquiry.py` testaa). CSV-latauskin on tuettu (`export`-kenttä), mutta sitä
+ei ole kytketty millekään FY1–FY8:n kokeelle. Aiempi maininta ”CSV-vientiä ei ole” oli väärä.
+
+**UX-06, 320 px:n reflow** (141 suomenkielistä FY1–FY8-sivua, sivun oma kaavojen sovitus ajettu): suljettuna 0 sivulla
+vaakavieritystä; 360 px:ssä 0 sivulla myös kaikki avattuina. 320 px:ssä kaikki avattuina 12 sivua vierii enintään 24 px
+(pitkät kaavat tekstin seassa): fy1-1, fy2-2, fy2-3, fy2-4, fy2-5, fy2-8, fy3-11, fy4-10, fy6-12, fy7-14, fy8-10, fy8-15.
+CI ei tarkista 320 px:ää. `check_layout.py --width 320` (kokeiltu fy2-2, fy3-10, fy6-3) näyttää lisäksi helpotetussa
+suomessa kaavoja, jotka vaativat vieritystä 6–27 px. Korjaus kuuluisi jaettuun ulkoasuun (`site.css`, kaavojen rivitys).
+
+**UX-06, simulaatioiden tekstikontrasti** (97 sivua, 1280 ja 360 px, alkutila): tekstin väriä verrattiin alla olevan
+canvasin yleisimpään väriin. Alle 4:1:
+
+- oranssi `#e8590c` vaalealla pohjalla 2,75–3,6:1: fy4-7, fy4-8, fy5-4, fy7-6, fy7-8, fy8-7, fy8-9, fy8-14;
+- muut: fy1-6 (oranssi ”A”, 2,86), fy6-2 (vaalea oranssi harmaalla näytöllä, 2,79), fy7-14 (pinkki, 3,57),
+  fy3-5 (vihreä, 3,77).
+
+Lisäksi 11 sivulla on 4,1–4,5:1:n tekstejä (harmaat asteikkoluvut, vihreä, punaoranssi). Mittaamatta: viivojen ja
+symbolien kontrasti (3:1), käynnistetyn simulaation muut tilat ja ruudunlukija. Simulaatioiden värejä ei muutettu.
+
+**Teoriakuvien kuvaparit** (mitään kuvaa ei muutettu; UUSI on tehty vain selaimessa): `selain/kontrasti-*.png`.
+Sävyt: oranssi `#e8590c` → `#b84700` (4,8:1), ruskea `#b8622d` → `#9c4f22` (5,3:1), FY8-kokeen harmaa ”ekstrapolointi”
+`#6b7480` → `#5f6874` (5,1:1). fy4-11:n viidestä kuvasta axe liputti vain ruskean tekstin; loput on näytetty samalla.
+
 ## Kysymykset opettajalle
 
 1. **Puhelimen simulaationimiöt (UX-02):** 360 px:ssä canvas on 294 px leveä, ja pienimmät KaTeX-nimiöt ovat
    9,4–12,5 px (pienin fy3-1). Teoriakuvissa pienimmät: fy2-4 ja fy4-10 8,2 px, fy4-6 8,8 px, fy3-13 8,9 px. Suurentaminen muuttaa
    ulkoasua. Ehdotus: tavoite vähintään 12 px simulaatio kerrallaan, kuvaparit hyväksyttäväksi.
 2. **fy5-13:** korjaus näyttää 700 Hz:llä 36 solmupistettä (ennen 26). Hyväksytäänkö (kuvapari)?
-3. **SIM-05 (aineiston vienti CSV:nä)** olisi uusi ominaisuus. Tehdäänkö?
+3. **Teoriakuvien tekstisävyt (fy4-11, fy8-9, fy8-13, FY8-koe):** hyväksytäänkö tummemmat sävyt (kuvaparit)?
+4. **Simulaatioiden oranssit tekstit** (8 sivua): tummennetaanko `#e8590c` tekstissä samalla tavalla? Nuolet ennallaan.
+5. **SIM-07, ehdotus:** lisätäänkö ”Tee mittaus oikeasti” -linkki näihin viiteen lukuun: fy4-6 → liukukitka,
+   fy4-10 → liikemäärä, fy5-9 → heiluri, fy5-13 → resonanssi, fy7-10 → taitekerroin?
+6. **SIM-04, ehdotus:** yksi avoin tehtävä (”valitse itse, mitä muutat, ja perustele johtopäätös”) lukuihin fy5-9
+   (mistä jaksonaika riippuu), fy4-6 (mistä kiihtyvyys riippuu) ja fy6-3 (mistä langan resistanssi riippuu)?
 
 ## Kohtien tila
 
@@ -86,10 +130,10 @@ yhdistetyssä tilassa. fy6-9:n tiedostoihin FY6:n haara ei tällä hetkellä kos
 | SIM-01 | korjattu | Laskentamalli verrattu omaan arvoon jokaisessa simulaatiossa; 6 vikaa korjattu. Katselmoinnit puuttuvat. |
 | SIM-02 | vaatii päätöksen | Puutteet yllä (fy4-14, fy6-12, fy7-8, fy5-12). Muut mallilaatikot vain agenttien lukemina. |
 | SIM-03 | jo kunnossa | Luettu fy1-3, fy1-4, fy5-7, fy8-16: simuloitu tai esimerkkiaineisto nimetään. Ei kaikkia lukuja. |
-| SIM-04 | kesken | Ei arvioitu: uudet tutkimustehtävät kuuluvat kurssien tekijöille. |
-| SIM-05 | vaatii päätöksen | Simulaatioissa ei ole CSV-vientiä. |
-| SIM-06 | kesken | Tehtävätekstejä ei arvioitu. |
-| SIM-07 | kesken | Ei arvioitu. |
+| SIM-04 | vaatii päätöksen | Ohjattuja kokeita 237, avointa muuttujan valintaa ei pyydetä; kysymys 6. |
+| SIM-05 | jo kunnossa | Kopioi taulukko jokaisessa koetaulukossa; CSV-latausta ei ole kytketty. |
+| SIM-06 | jo kunnossa | Ennuste ja oma johtopäätös tai tulkinta joka sivulla; mallivastauksia ei luettu kaikkia. |
+| SIM-07 | vaatii päätöksen | Linkki oikeaan tutkimukseen vain kahdesta luvusta; kysymys 5. |
 | SIM-08 | korjattu | Ääriarvot, nolla, reset, NaN, satunnaisuus: ks. ajot yllä. |
 | SIM-09 | jo kunnossa | Natiivit ohjaimet, nuolinäppäimet, napautukset; raahauskahvat `test_sims.py`. Oikealla laitteella ei testattu. |
 | SIM-10 | korjattu | fy5-6 ja fy8-5 (yllä). Kuvaajien pikselisijainteja ei verrattu kaikissa. |
@@ -98,7 +142,7 @@ yhdistetyssä tilassa. fy6-9:n tiedostoihin FY6:n haara ei tällä hetkellä kos
 | UX-03 | jo kunnossa | Vain kolme simulaatiota silmämääräisesti; teoriakuvien voimakuviot ovat CI:n ja kurssikatselmointien varassa. |
 | UX-04 | jo kunnossa | CI:n `check_layout.py` (≥ 17 px); kaavojen ulkoasua ei arvioitu uudelleen. |
 | UX-05 | jo kunnossa | CI:n `check_layout.py`. |
-| UX-06 | vaatii testausta | Vain automaattinen axe; **WCAG 2.2 AA:n täyttymistä ei väitetä.** Canvasin kontrasteja, 320 px:n reflowta ja ruudunlukijaa ei testattu. |
+| UX-06 | vaatii päätöksen | axe, 320/360 px:n reflow ja simulaatiotekstien kontrasti mitattu, puutteita on; **WCAG 2.2 AA:n täyttymistä ei väitetä.** Ruudunlukijaa ja viivojen kontrastia ei testattu. |
 | UX-07 | jo kunnossa | Tab-kierros simulaatiosivuilla ja `test_inquiry.py`; haaria ja valikkoa ei erikseen käytetty näppäimistöllä. |
 | UX-08 | jo kunnossa | Ei ansoja; kuvan ja simulaation suurennus palauttavat kohdistuksen. Haun ja valikon dialogeja ei testattu. |
 | UX-09 | jo kunnossa | CI:n `check_a11y.py`; canvas nimetty. Vastineiden laatua ei arvioitu kuva kerrallaan. |
