@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e9b128db8ee23f0c
+CONTENT-HASH: 708e4f5f73b4cb16
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json, Prediction 1 first distractor: "In the model, something different happens: on 1 January 2026, according to the model, ..." names the model twice. Delete "according to the model,".
-- [Minor] inquiry.json, Prediction 2 distractors: "something different happens" suits a question about units poorly. Use "The model shows otherwise:".
+- [Minor] inquiry.json, Prediction 1 first distractor: the model is named twice; delete "according to the model,".
 
 ## Checked
-- batch delta review: sim-390, sim-1280, t25/t50/t100, stage-ennusta-390, fig-1..6-390, fig-row-1280.
+- batch delta review: fig-1…6-390, fig-row-1280, sim-390, stage-herata-390, exp-koe-1-390-1; own renders at 390 of the changed explain box (tarkistus-3, opened model answer) and the conclusion box; the conclusion model answer (locked) and changed feedback judged from the diff.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,21 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: cc9ec59d6a55654e
+VERDICT: PASS
+CONTENT-HASH: 168809864fc450f1
 
 ## Blocking
-- inquiry.json:124, 235, 236, 241 — **A, wrong definition.** Light travel time is called a third unit of distance: "kolmessa yksikössä: 10⁹ km, AU ja sekunnit", "kolmella eri yksiköllä", and the model answer "luvut ovat eri, koska yksiköt ovat eri … yksikön paikalle voi aina kirjoittaa sen arvon toisessa yksikössä". A second is a unit of time; an AU cannot be replaced by 499 s. Contradicts lesson.md (t = s/c) and line 444; criterion 241 credits only the unit swap — :124 "kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina"; :235 "kolmella eri tavalla"; :236 "Kilometri ja AU ovat pituuden yksiköitä, joten yksikön paikalle voi kirjoittaa sen arvon toisessa yksikössä. Valon kulkuaika on eri suure, aika. Se saadaan jakamalla matka valon nopeudella."; :241 add the division by c.
-- inquiry.json:106 — **A, same error**: "matka ja suure pysyvät samana, mutta lukuarvo muuttuu yksikön mukana", where 3340 s is a time — "matka pysyy samana, mutta lukuarvo riippuu esitystavasta". Its approved opener stays.
 
 ## Polish
-- inquiry.json:19, 259, 443, 444 (end), and the hero's alt text — the same loose "unit"; "way of writing" would match prediction 2.
-- inquiry.json:124 — "n = 8,00" is not in the slider's caption, which reads d = 10^8,00 km.
-- inquiry.json:154 — quotes 3340 s "in the table", which prints 3336.
-- inquiry.json:62, 71, 236 — 142,2 AU; the sim prints 142.
-- inquiry.json:69 — "tens of hours" for 19.7 h; "about 20 hours".
+- inquiry.json:124 — "n = 8,00" is not in the slider's caption, which reads d = 10^8,00 km (open from round 1).
+- inquiry.json:154 — quotes 3340 s "in the table", which prints 3336 (open from round 1).
+- inquiry.json:62, 71, 236 — 142,2 AU; the sim prints 142 (open from round 1).
+- inquiry.json:69 — "tens of hours" for 19.7 h; "about 20 hours" (open from round 1).
 
 ## Checked
-- Recomputed: Neptune 4.503·10⁹ km, 4.17 h; Mercury 3.22 min; 3.236 AU/a; Saturn 79 min; mistake values.
-- Voyager model: table rows, 1.1.2026, 15.2.2026; solar slowing 0.08 km/s.
-- Sim fix run in the preview: d < 10⁶ km at the Sun, 10^6,00 at n = 6; view follows Voyager on a date change, otherwise stays.
-- koe-1 gives 33.36, 333.6, 3335.6 s; koe-2 142.2 and 155.1 AU, 19.7 and 21.5 h.
-- Prediction 2's new wording is right; every choice has one correct option; feedback openers change no physics.
-- Theory (SI, prefixes, km², significant figures), figures, light pulse.
+- Round 2: judged the diff of commit 3e6926385e and what it touches; the rest of the lesson is unchanged since round 1.
+- Both round 1 Blocking items fixed: 106, 124, 235, 236 and 241 no longer call light travel time a unit of distance; 236 and 241 give unit replacement for km and AU only, and division by c for the time.
+- Lines 19, 259, 443, 444, 450 and the hero's alt text now speak of ways of expressing the distance; 443, 444, 449 and 450 agree with each other.
+- Searched inquiry.json, lesson.md, figures.json, exercises.json and solutions.md: the same claim is nowhere else; the light-year is correctly a unit of length.
+- Recomputed the numbers in the changed lines: 33.4, 334 and 3340 s; 6.68 AU; 19.7 h; 8.32 min; 4.50·10⁹ km.
+- Prediction 2 still has exactly one correct option, and its feedback agrees with experiment 1.
+- From round 1, not redone: Voyager model, simulation behaviour, experiment values, theory and figures.
