@@ -282,6 +282,8 @@ def validate(folder, inquiry, lesson_md):
                 if key in a and (not isinstance(a[key], dict) or not all(isinstance(v, str) for v in a[key].values())): errs.append(f"{path}.{key}: {{param: text}}")
             if "predict" in a: _check_predict(a, path, errs)
             if "export" in a: _check_export(a, path, errs)
+            if "vary_decimals" in a and (not isinstance(a["vary_decimals"], int) or isinstance(a["vary_decimals"], bool) or not 0 <= a["vary_decimals"] <= 6):
+                errs.append(f"{path}.vary_decimals: an integer 0-6, the decimals of the varied parameter in the table")
         elif t == "sim":
             for k, _ in SIM_INFO:
                 if k in a and (not isinstance(a[k], str) or not a[k].strip()): errs.append(f"{path}.{k}: markdown text")
@@ -587,6 +589,7 @@ def experiment_html(a, md, lid):
     cols = "".join(f'<th data-plain="{esc(plain_label(l))}">{tex_name(l)}</th>' for l in labels)   # data-plain: the heading in the exported table
     measure = json.dumps([m["key"] if isinstance(m, dict) else m for m in a["measure"]])
     places = {m["key"]: m["decimals"] for m in a["measure"] if isinstance(m, dict) and "decimals" in m}
+    if "vary_decimals" in a: places[a["vary"]] = a["vary_decimals"]   # the varied parameter's column (111.5: a count is "1", not "1,00")
     places_attr = f" data-decimals='{esc(json.dumps(places))}'" if places else ""
     pr, predict, result = a.get("predict"), "", ""
     if pr:   # the numeric prediction (work queue 53.1; inquiry.js part 3d): asked before the first measurement, compared under the table
@@ -600,10 +603,10 @@ def experiment_html(a, md, lid):
                    f'<output aria-live="polite"></output></form>')
         result = '<p class="exp-predict-result" role="status" aria-live="polite" hidden></p>'
     q = f'<div class="exp-question" data-min="{a.get("min", 2)}">{question_html(a["question"], md, lid, a["id"])}</div>' if a.get("question") else ""
-    export_btn, export_attr = "", ""   # the CSV download (52.1): one icon button, its accessible name is the existing "Lataa CSV" (exp_csv)
-    if a.get("export"):
-        export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
-        export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\''
+    # the CSV download: one icon button, its accessible name is the existing "Lataa CSV" (exp_csv). Every experiment has it
+    # (work queue 111.5, B 1034); an `export` key (52.1) keeps its own Graphical Analysis format.
+    export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
+    export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\'' if a.get("export") else ""
     return (f'<div class="experiment" data-initial=\'{esc(json.dumps(a["initial"]))}\' data-locked=\'{esc(json.dumps(a["locked"]))}\' '
             f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\'{places_attr} data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
             f'<div class="intro">{md(a["intro"])}</div>'

@@ -77,6 +77,9 @@ window.flSimPanels = ({ onChange, names } = {}) => {
     });
   };
 
+  // a canvas label that states a value ("$v = 3\,\text{m/s}$", "$10\,\text{N}$"), not a bare tick or a symbol: the demo mode
+  // hides these with the readout (part "demo mode" below)
+  const VALUE = /=[^=$]*\d|\d[^$]*\\text\{/;
   const MATH = { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false };
   // the playback-speed choice gets class sim-speed on its label, so the card's playback row (site.css .sim-card2) can put it
   // at the row's end without a name row of its own; its name stays as the select's aria-label (work queue 10, PR 2-3).
@@ -358,7 +361,7 @@ window.flSimPanels = ({ onChange, names } = {}) => {
           const color = ctx.fillStyle;
           const put = () => {                    // the label's text, size and colour (written after draw(), above)
             if (!el.parentNode) layer.appendChild(el);
-            if (el.__s !== str) { mixed(el, str); el.__s = str; }
+            if (el.__s !== str) { mixed(el, str); el.__s = str; el.classList.toggle('sim-tex-value', VALUE.test(str)); }
             st.display = shown; st.fontSize = fs; st.color = color;
           };
           const sh = shape(str);
@@ -555,7 +558,7 @@ window.flSimPanels = ({ onChange, names } = {}) => {
       box.classList.toggle('sim-expanded', on);
       document.documentElement.classList.toggle('sim-open', on);
       label(on);
-      if (!on) { window.scrollTo(0, back); b.focus({ preventScroll: true }); }
+      if (!on) { setDemo(false); window.scrollTo(0, back); b.focus({ preventScroll: true }); }
     };
     const toggle = (on) => {
       set(on);
@@ -569,6 +572,48 @@ window.flSimPanels = ({ onChange, names } = {}) => {
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && box.classList.contains('sim-expanded')) toggle(false); });
     label(false);
     box.prepend(b);
+    // demo mode (work queue 111.5, B 1034): the enlarged card for a class's screen. Larger readings, the readout and the value
+    // labels hideable for a prediction, keys Space (the sketch's first button, else pause), R (start state), H, Esc (above).
+    // ?demo in the address opens it (the #tutki of the chapter link stays); nothing is stored.
+    const root = box.querySelector('#sim-root');
+    if (!root) return;
+    const bar = document.createElement('div'); bar.className = 'sim-demo-bar';
+    const toggleButton = (cls, key) => { const x = document.createElement('button'); x.type = 'button'; x.className = cls; x.textContent = window.flMsg(key); x.setAttribute('aria-pressed', 'false'); bar.appendChild(x); return x; };
+    const demo = toggleButton('sim-demo-on', 'sim_demo'), hide = toggleButton('sim-demo-hide', 'sim_demo_hide');
+    hide.removeAttribute('aria-pressed');
+    const keys = document.createElement('p'); keys.className = 'sim-demo-keys'; keys.textContent = window.flMsg('sim_demo_keys'); bar.appendChild(keys);
+    root.before(bar);
+    box.tabIndex = -1;
+    const address = (on) => {
+      const u = new URL(location.href);
+      if (u.searchParams.has('demo') === on) return;
+      if (on) u.searchParams.set('demo', '1'); else u.searchParams.delete('demo');
+      try { history.replaceState(history.state, '', u); } catch (e) { /* a file page */ }
+    };
+    const setHidden = (on) => { box.classList.toggle('sim-hide', on); hide.textContent = window.flMsg(on ? 'sim_demo_show' : 'sim_demo_hide'); };   // the text says what a press does
+    const setDemo = (on) => {
+      box.classList.toggle('sim-demo', on); demo.setAttribute('aria-pressed', String(on));
+      if (!on) setHidden(false);
+      address(on);
+      if (on) box.focus({ preventScroll: true });   // the keys act at once, not on the button that was pressed
+    };
+    demo.addEventListener('click', () => setDemo(!box.classList.contains('sim-demo')));
+    hide.addEventListener('click', () => { setHidden(!box.classList.contains('sim-hide')); box.focus({ preventScroll: true }); });
+    let paused = false;
+    document.addEventListener('keydown', (e) => {
+      if (!box.classList.contains('sim-demo') || e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+      if (e.target.closest && e.target.closest('input, select, textarea, button, [contenteditable], .sim-handle')) return;   // the control takes its own key
+      const k = e.key.toLowerCase(), A = window.simAdapter;
+      if (k === ' ') {
+        const go = root.querySelector('.controls button:not([disabled])');
+        if (go) go.click(); else if (A) { paused = !paused; if (paused) A.pause(); else A.resume(); }
+      } else if (k === 'r' && A) A.reset();
+      else if (k === 'h') setHidden(!box.classList.contains('sim-hide'));
+      else return;
+      e.preventDefault();
+      if (window.flSimWake) window.flSimWake();
+    });
+    if (new URLSearchParams(location.search).has('demo')) { toggle(true); setDemo(true); }
   };
   window.p5 = Embedded;
 })();
