@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7f70b584cf7f0387
+CONTENT-HASH: 80c08b2ad674983a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: L1-11 wording, L3-02 premise, solution wording and order-of-magnitude note.
-- L3-02: "ei ensin hidastu vaan nopeutuu heti" makes the answer unique without disclosing it; the Periaate and counter-case follow from it.
-- The cited chapter name matches the FY1 chapter.
-- Finnish clear.
+- Delta only: L2-06 task, table caption, solution Annettu and Vastaus.
+- "suhteelliset voimakkuudet" matches the lesson's term and the wording of the spectrum figures; no "korkeus" for peak size remains there.
+- "kolmannen piikin voimakkuus on 0,80": grammatical and clear.

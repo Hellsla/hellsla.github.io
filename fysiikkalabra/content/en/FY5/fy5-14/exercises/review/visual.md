@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 246067ec7305bf2a
+CONTENT-HASH: fa84115b05e58311
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md, fy5-14-L2-06 — task and table now say "relative strengths", but **Given** still says "relative heights" (Answer: "the height 0.80") — write "strengths"/"strength".
-- [Minor] figure fy5-14/huojunta-ratkaisu (task 14-22) — "slows down" and "speeds up: observed" have no subject — "beats slow down", "beats speed up: observed".
+- [Minor] solutions.md fy5-14-L2-06 Processing the data at 390 px — stacked inline fractions nearly touch between lines (unchanged text) — set the four ratios in display.
 
 ## Checked
-- Delta: 14-10, 14-11 (order-of-magnitude sentence), 14-12, 14-22 text, solution and figure (open-exercises, levels 1–3 captures); 14-17 task and caption (stage-exercises-390-1..3).
-- Not seen rendered: the changed Principle and Answer sentences of 14-17 (core solution, closed); judged from source.
+- Delta: element captures of task 14-17 (fy5-14-L2-06) with answer and solution open, at 390 and 1280 px, taken from the current preview page (capture stamp matches this hash).
+- New wording "relative strengths" (Given) and "the strength 0.80" (Answer) renders, is consistent with the task text and table caption; layout intact (the stage bar over the element capture is the sticky header).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 4
