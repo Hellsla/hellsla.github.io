@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a57ca6c280fcf080
+CONTENT-HASH: da14bcdae1805b8b
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:328 — the conclusion's criterion asks the student to say that the numbers are model values, not measurements, but the prompt (inquiry.json:322) does not ask for it — add that request to the prompt, as fy6-4 does.
+None.
 
 ## Checked
-- lesson, inquiry and exit ticket read in full; hash the same at the start and the end.
-- Recomputed with my own formulas: lamp 0.182 A / 0.250 A, 8.2 / 12.0 ohm; wire 2.50 / 5.00 ohm; wire length 4.8 m; 0.408 ohm; fitted line 22 ohm. All agree.
-- Ohm's law is kept apart from the definition R = U : I; constant temperature is stated as the condition; the lamp's rise is explained by the hotter lattice.
-- Simulation: sim.js follows the lesson's model, the four experiments isolate one variable, simState gives the measured keys, the start readings in the fi captures are 0.050, 0.182, 1.200 and 0.300 A as calculated.
-- Figures of this language at 390 px viewed: circuits, polarities, current directions, scales and numbers right.
-- Not done: the simulation was judged from its code and the captures, not run in a browser.
+- batch delta review: only the last sentence of the conclusion's prompt is new. It asks for what the criterion "luvut ovat mallin arvoja eivätkä mittauksia" already required, and the model answer answers it with the model's assumptions (ideal meters, constant temperature). No number changed; simulation not rerun.

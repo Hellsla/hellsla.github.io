@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 490c4befd9a404a9
+CONTENT-HASH: edd71b345c599ef8
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: 490c4befd9a404a9
 - None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-8-sim-390, fig-1–9, 13-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
+- batch delta review: the diff; fy6-8-sim-390, fig-1–9, 13-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Conclusion card.

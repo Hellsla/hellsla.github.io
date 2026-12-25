@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 27d13fc2566212b6
+CONTENT-HASH: dd5e768be985472d
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: 27d13fc2566212b6
 - None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
+- batch delta review: the diff; fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Conclusion card and of Example 3 with the 12000 feedback, hints and solution open.

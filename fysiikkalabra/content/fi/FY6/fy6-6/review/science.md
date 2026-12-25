@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8c20ea61c3c9d757
+CONTENT-HASH: ea4a322c08f2b35c
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY6/fy6-6/inquiry.json:241 — "$P_2$ ei kasvanut koko ajan" suggests that P₂ rose at first, but it falls all the way at the suggested values: 9.0 → 8.0 → 5.76 W (R₂ = 4, 8, 16 Ω) — give the values, or say that P₂ decreased.
+- inquiry.json, conclusion's model answer (not in this diff, still open from the last report) — "$P_2$ ei kasvanut koko ajan" suggests a rise first, but at the suggested values P₂ only falls: 9,0 → 8,0 → 5,76 W (R₂ = 4, 8, 16 Ω) — say that P₂ decreased.
 
 ## Checked
-- Recomputed with own formulas: 9.6 and 4.8 W, 4320 J, 37.2 min, 12.8 W, toaster 58.8 Ω, 0.77 W, ratio about 1200; all agree.
-- P = UI for any component, P = RI² = U²/R for a resistor only, constant-power condition of E = Pt: stated.
-- Predictions, distractors, feedback, numeric mistakes, model answers and criteria: one correct option each, numbers right.
-- Simulation: shared model gives 4.0/8.0 W in series and 36/18 W in parallel; assumptions (no losses, constant R) are stated.
+- batch delta review: only the last sentence of the conclusion's prompt is new; it agrees with the criterion on model values and with the model answer's last sentence. Series 4,0 and 8,0 W and parallel 36 and 18 W recomputed, right. Simulation not rerun.

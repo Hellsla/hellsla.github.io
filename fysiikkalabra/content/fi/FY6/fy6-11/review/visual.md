@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a627319d3973c8a6
+CONTENT-HASH: 62813165e6f4dcd5
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: a627319d3973c8a6
 - None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-11-sim-390, fig-1–11, 17–21-390, fig-row-1280, sim-1280 (current captures; fig and row captures viewed together on one sheet).
+- batch delta review: the diff; fy6-11-sim-390, fig-1–11, 17–21-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.

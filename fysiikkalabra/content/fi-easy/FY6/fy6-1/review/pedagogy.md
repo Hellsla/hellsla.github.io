@@ -1,20 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 06389601078c43e1
+CONTENT-HASH: 9c31ca8a32fa3a56
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY6/fy6-1/inquiry.json:242 (conclusion criteria) — "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia." is not asked for in the prompt — add "Kerro myös, millaisia lukuja käytit." or drop the criterion.
-- content/fi-easy/FY6/fy6-1/lesson.md:109 — "keskivirran" is not explained for an S2 reader — "antaa ajan $t$ keskivirran eli keskimääräisen virran."
-- content/fi-easy/FY6/fy6-1/inquiry.json:213 — "Mitä kahden lampun simulaation lukemat osoittavat virrasta?" is a hard genitive chain — "Simulaatiossa on kaksi lamppua. Mitä lukemat kertovat virrasta?"
-- content/fi-easy/FY6/fy6-1/lesson.md:39 — the theory now says insulator charges cannot move "vapaasti", while the glossary tooltip for eriste (packet) says they cannot move at all — align the glossary entry in a shared change.
+- inquiry.json `johtopaatos` model: sanoo vain "mallin arvoissa", vaikka tehtävä ja kriteeri kysyvät, ovatko luvut mittaustuloksia. Lisää lause "Luvut ovat mallin arvoja. Ne eivät ole mittaustuloksia."
 
 ## Checked
-- Full delta packet read (lesson, inquiry and exit-ticket diffs).
-- "vapaasti" wording agrees in theory, Pysähdy answer, summary and exit ticket.
-- "polarisoituu" is explained in its own short sentences; no task depends on it.
-- "simulaation lukemat" wording keeps predictions, experiments and conclusion aligned.
-- Capture opened: fi-easy Tutki at 390 px (part 2), nothing clipped there.
-- Not opened: theory, solution, exit ticket and reflection captures; simulation not run.
-- The packet says check_lesson.py was not run for this language; I did not run it.
+batch delta review: read the diff; compared the new short "Kerro myös" sentence with the full model answer and the model-values criterion (now asked for in the prompt); "jokaista coulombia kohti siirtyy" is clear; viewed the listed captures as one montage; simulation not operated.

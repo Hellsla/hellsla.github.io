@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 79ac62f538005301
+CONTENT-HASH: f75dbb1550a7c001
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta: the energy-per-coulomb wording, rounded time (about 14.5 h), order-of-magnitude limit and new circuit descriptions are clear.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+- Delta: in L1-04 and L3-02 the "per coulomb" wording is clear, matches the definition of voltage and keeps each principle easy to follow.
+- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.

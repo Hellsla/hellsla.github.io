@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 743c76d58f8ce6c4
+CONTENT-HASH: 1ea1ab318c1e1a26
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY6/fy6-10/lesson.md:85 — the caption's list of forces on each hanging balloon leaves out buoyancy, which is not small against a balloon's weight — optional: add it or say it is ignored.
+None.
 
 ## Checked
-- Recomputed: 3.99/0.999/0.250/2.00 mN, 0.240 mN, 0.923 mN, 30.0 nC, ratio 16; all agree.
-- Coulomb's law conditions (point charges, spherical symmetry, vacuum/air), equal third-law pair, superposition: stated correctly.
-- Induction and polarisation mechanisms, grounding order, charge conservation: correct.
-- Force figures: directions, equal pair lengths and the to-scale sum F₁ + F₂ are right; figure loads match the text.
-- Simulation run in the browser: readings match; clipped and minimum arrows and missing induction are disclosed.
+- batch delta review: the prompt's new last sentence agrees with the criterion on model values and the model answer's end. Experiment 2 is marked core: the conclusion's charge, equal-forces, sign and field-line criteria need it, so this is right. Recomputed 3,99, 0,999, 0,250 and 2,00 mN from Coulomb's law. Simulation not rerun.

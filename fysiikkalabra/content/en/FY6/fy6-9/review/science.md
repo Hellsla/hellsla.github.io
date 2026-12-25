@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 90e4a23d78db9ecb
+CONTENT-HASH: 159fa4c1c5a82ff4
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the opening question's changed wording was judged ("charging slows down towards the end" instead of "the current decreases"). It is true for the phone described and for the model, agrees with the Why question, the theory heading, the summary and the conclusion's model answer, and no longer gives away the answer to prediction 1. No choice or number changed; numbers and simulation were not rechecked in this round.
+- batch delta review: the English prompt's new last sentence agrees with the last criterion and with the model answer, which names the simplified model and sets it against a real Li-ion battery. Currents 0.66 A and −0.88 A recomputed with 0.50 Ω, right. Simulation not rerun.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff5167226e1a73b1
+CONTENT-HASH: c55447a4f87154ca
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: ff5167226e1a73b1
 - None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-10-sim-390, fig-1–15, 18-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
+- batch delta review: the diff; fy6-10-sim-390, fig-1–15, 18-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Koe 2 with its Ydintehtävä tag, outside the closed box.

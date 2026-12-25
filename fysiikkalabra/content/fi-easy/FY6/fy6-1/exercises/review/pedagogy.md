@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 04c8f7a369068a98
+CONTENT-HASH: ee4012b7a9c79f53
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta: the energy-per-coulomb wording, rounded time (about 14.5 h), order-of-magnitude limit and new circuit descriptions are clear.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+- Delta: in L1-04 and L3-02 the new wording (energy transferred per coulomb) is plain, matches U = E/Q and keeps each principle easy to follow.
+- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.

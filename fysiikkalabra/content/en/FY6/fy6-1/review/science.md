@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 27d13fc2566212b6
+CONTENT-HASH: dd5e768be985472d
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:247 — the conclusion's criterion asks the student to say that the numbers are model values, not measurements, but the prompt (inquiry.json:241) does not ask for it — add that request to the prompt, as fy6-4 does.
-- lesson.md:39 — the sentence on polarisation of molecules does not say when the charges shift — add that it happens near a charged body or in an electric field.
+None.
 
 ## Checked
-- batch delta review: the changed lines read; charge, current and energy kept apart, the added criterion and the numbers (5400 C = 1500 mAh) right.
+- batch delta review: the English diff read. The new request matches the existing criterion, and the model answer says "in the model's values". "36 J is transferred per coulomb" and "how much energy is transferred per coulomb" state voltage correctly; no "coulomb transfers" wording found in the FY6 texts. Recomputed 432 kJ and 0.200 A.

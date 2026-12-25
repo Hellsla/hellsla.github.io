@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 90e4a23d78db9ecb
+CONTENT-HASH: 159fa4c1c5a82ff4
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: 90e4a23d78db9ecb
 - None.
 
 ## Checked
-- batch delta review: the diff; fy6-9-sim-390, fig-1–7-390, fig-row-1280, intro-1280, and my own 390 px capture of Pohdinta with the changed question.
+- batch delta review: the diff; fy6-9-sim-390, fig-1–7-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Conclusion card.
