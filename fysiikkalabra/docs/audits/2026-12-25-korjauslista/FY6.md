@@ -724,3 +724,37 @@ Laskin itse: 1-10, 1-23, check-2, fy6-2 esimerkki 1, L2-03, L2-05, L3-02, L3-05 
 
 Huomio pääsessiolle: FY6-sovellan ja FY6-kokeen arvioinnit olivat HEADissa ajan tasalla (kaikki 3 kieltä), ja nyt ne ovat vanhentuneet (status draft). Build poistaa silloin sivut FY6-sovella ja FY6-koe julkaistulta sivustolta, kunnes arvioinnit on ajettu (tai muutos peruttu). Sovellassa muutos on vain johdannon kaksoisvirke: sen voi perua, jos sovellaa ei haluta arvioida uudelleen. Rutiinien (sulake, sahkon-hinta, virheraja) arviointisormenjälkiä en tarkistanut.
 
+
+## STYLE-FY5-8: FY6:n seitsemän tekstikorjausta
+
+Lähde: `STYLE-FY5-8.md` (haara claude/korjauslista-style-fy5-8). Kaikki seitsemän hyväksytty, ei hylättyjä.
+
+| kohta | muutos | kielet |
+|---|---|---|
+| fy6-5 solutions 39 | lauseen loppuun piste (630 V Ω, 2100 Ω²) | fi, fi-easy, en |
+| fy6-5 solutions 184 | "Lasku 6 V" → "Jännite 6 V" (en: A voltage of 6 V) | fi, fi-easy, en |
+| fy6-5 solutions 189 | "lähteiden yhteinen teho ja vastusten yhteinen teho ovat molemmat" | fi (fi-easy, en olivat kunnossa) |
+| fy6-8 inquiry:485 | mallivastauksen lause selkeytetty (puolet sisäisen resistanssin jännitteestä, ryhmän resistanssi R_s:2) | fi, fi-easy, en |
+| fy6-11 exercises:148, solutions:77 | "suuruusluokaltaan 10⁴ V", "noin kymmenen kilovoltin luokka" | fi, fi-easy, en |
+| fy6-11 solutions:34 | "kuten levyilläkin" | fi (fi-easy, en olivat kunnossa) |
+| fy6-15 lesson:82 | "Ihmistä sulake suojaa vain" | fi (fi-easy, en olivat kunnossa) |
+
+## PED-08: valmiit ehdotukset (opettaja päättää; sivuille ei lisätty mitään)
+
+Jokaisessa luvussa yksi alun tavoite ei näy Testaa ja arvioi -osion kysymyksissä. Paikka: osion viimeisen tehtävän (`tarkistus-3`) jälkeen, ennen Pohdintatehtävää, tai pohdintatehtävän toiseksi kysymykseksi. Luvut on laskettu.
+
+**fy6-4** (tavoite: sekakytkennän virrat ja jännitteet). Laskutehtävä: "9,0 V:n paristoon on kytketty 60 Ω:n vastus sarjaan 90 Ω:n ja 45 Ω:n rinnankytkennän kanssa. Kuinka suuri virta kulkee 45 Ω:n vastuksen läpi? Vastaa milliampeereina." Vastaus 67 mA (R_rinn = 30 Ω, R = 90 Ω, I = 0,10 A, U_rinn = 3,0 V, I = 3,0 V : 45 Ω). Palautteet: oikein "Ratkaisit kytkennän vaiheittain."; 100 mA "Tämä on pääjohdon virta. Se jakautuu rinnakkaisiin haaroihin."; 200 mA "45 Ω:n vastuksen yli ei ole koko pariston jännite."
+
+**fy6-7** (tavoite: sähkölasku). Laskutehtävä: "Mittarin lukema on kuun alussa 8 120 kWh ja lopussa 8 320 kWh. Energia maksaa 15 snt/kWh ja perusmaksu on 8,00 €. Kuinka suuri lasku on?" Vastaus 38 € (200 kWh · 0,15 € + 8,00 €). Palautteet: 30 € "Perusmaksu puuttuu."; 1 256 € "Kulutus on lukemien erotus, ei loppulukema."; 3 008 € "Muunna sentit euroiksi."
+
+**fy6-9** (tavoite: miksi latausvirta pienenee). Käsitetehtävä: "Akkua ladataan vakiojännitteisellä laturilla. Miksi latausvirta pienenee akun täyttyessä?" Vaihtoehdot: (oikein) "Akun lähdejännite kasvaa, joten laturin ja akun jännite-ero pienenee." (I = (U_lat − E) : R_kok); (väärä) "Laturista loppuu energia." → "Laturi saa energiaa verkosta."; (väärä) "Virtaa kuluu akussa, joten sitä on vähemmän jäljellä." → "Virta ei kulu: sama virta kulkee koko piirissä."
+
+**fy6-10** (tavoite: kenttäviivat). Käsitetehtävä: "Mikä kuvaa negatiivisen pistevarauksen sähkökenttää?" Vaihtoehdot: (oikein) "Kenttäviivat tulevat joka suunnasta kohti varausta ja ovat tiheimmässä varauksen lähellä, missä kenttä on voimakkain."; (väärä) "Viivat lähtevät varauksesta ulospäin." → "Näin piirretään positiivisen varauksen kenttä."; (väärä) "Viivat ovat ympyröitä varauksen ympärillä." → "Pistevarauksen kentän suunta on säteen suuntainen."
+
+**fy6-14** (tavoite: etuvastus). Laskutehtävä: "LED kytketään 9,0 V:n lähteeseen. LEDin jännite on 2,0 V ja sen virraksi halutaan 15 mA. Kuinka suuri etuvastus tarvitaan?" Vastaus 4,7 · 10² Ω (R = (9,0 − 2,0) V : 0,015 A). Palautteet: 600 Ω "Vähennä LEDin jännite lähteen jännitteestä."; 130 Ω "Vastuksen yli on lähteen ja LEDin jännitteiden erotus, ei LEDin jännite."; 0,47 Ω "Muunna milliampeerit ampeereiksi."
+
+**fy6-15** (tavoitteet: ryhmäjohdon virta ja kehon virta; kaksi vaihtoehtoa, valitse toinen tai molemmat). (a) "Samaan 16 A:n sulakkeella suojattuun ryhmäjohtoon (230 V) on kytketty 2 000 W:n ja 1 200 W:n laitteet. Kuinka suuri on kokonaisvirta, ja ylittyykö sulakkeen nimellisvirta?" Vastaus 14 A, ei ylity (3 200 W : 230 V). Palaute 8,7 A: "Molempien laitteiden virta lasketaan yhteen." (b) "Märällä iholla virtatien resistanssi on noin 1,0 kΩ. Kuinka suuri virta kulkee kehon läpi, jos kosketusjännite on 230 V?" Vastaus noin 0,23 A, hengenvaarallinen. Palaute 230 A: "Muunna kilo-ohmit ohmeiksi." Luvut ovat luvun omia; kuivan ihon tapausta ei esitetä turvallisena.
+
+## Jaettuihin tiedostoihin (lisäys)
+
+- `scripts/round.py` (esitarkistus) etsii moduulia `zxing_cpp`, mutta paketti `zxing-cpp` asentaa moduulin `zxingcpp`: round.py keskeytyy, vaikka paketti on asennettu. Kierretty tässä istunnossa väliaikaisella shimillä, jaettua tiedostoa ei muutettu.

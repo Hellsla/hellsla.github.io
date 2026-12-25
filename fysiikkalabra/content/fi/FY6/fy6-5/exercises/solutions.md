@@ -36,7 +36,7 @@
 **Muunnokset:** Ei tarvita: $1\,\Omega \cdot 1\,\text{A} = 1\,\text{V}$.
 **Sijoitus:** $U = 40\,\Omega \cdot 0{,}15\,\text{A} = 6{,}0\,\text{V}$
 **Vastaus:** $6{,}0\,\text{V}$, kaksi merkitsevää numeroa kuten resistanssissa ja virrassa.
-**Järkevyys:** Arvio $40\,\Omega \cdot 0{,}1\,\text{A} = 4\,\text{V}$ ja $40\,\Omega \cdot 0{,}2\,\text{A} = 8\,\text{V}$, joten $6\,\text{V}$ on niiden välissä. Lasku $6\,\text{V}$ on pienempi kuin tyypillisen paristo- tai verkkolaitelähteen jännite ($9\,\text{V}$ tai $12\,\text{V}$), joten vastus voi olla tällaisessa piirissä, ja $\Omega \cdot \text{A} = \text{V}$ antaa oikean yksikön.
+**Järkevyys:** Arvio $40\,\Omega \cdot 0{,}1\,\text{A} = 4\,\text{V}$ ja $40\,\Omega \cdot 0{,}2\,\text{A} = 8\,\text{V}$, joten $6\,\text{V}$ on niiden välissä. Jännite $6\,\text{V}$ on pienempi kuin tyypillisen paristo- tai verkkolaitelähteen jännite ($9\,\text{V}$ tai $12\,\text{V}$), joten vastus voi olla tällaisessa piirissä, ja $\Omega \cdot \text{A} = \text{V}$ antaa oikean yksikön.
 
 ## fy6-5-L1-05
 **Annettu:** kuvaajan potentiaalit silmukan kohdissa; nollakohta on lähteen miinusnapa
@@ -181,12 +181,12 @@ Kolme yhtälöä riittää kolmelle tuntemattomalle virralle.
 Energiataseessa lähteiden tuottama teho muuttuu täysin vastusten sisäenergiaksi, koska ideaalisissa lähteissä ja johtimissa ei häviä energiaa.
 **Kaava:** $$\begin{aligned} I_1 + I_3 &= I_2 \\ R_1 I_1 + R_2 I_2 &= U_1 \\ R_3 I_3 + R_2 I_2 &= U_2 \\ I_1 &= \dfrac{U_1 - R_2 I_2}{R_1} \\ I_3 &= \dfrac{U_2 - R_2 I_2}{R_3} \\ R_1 R_3 I_2 &= R_3 (U_1 - R_2 I_2) \\ &\quad + R_1 (U_2 - R_2 I_2) \\ D &= R_1 R_3 + R_2 R_3 + R_1 R_2 \\ I_2 D &= U_1 R_3 + U_2 R_1 \\ I_2 &= \dfrac{U_1 R_3 + U_2 R_1}{D} \\ P_\text{lähde} &= UI \\ P_\text{vastus} &= RI^2 \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki suureet ovat jo SI-yksiköissä ilman etuliitteitä.
-**Sijoitus:** Osoittaja on $12\,\text{V} \cdot 30\,\Omega + 9{,}0\,\text{V} \cdot 30\,\Omega = 630\,\text{V}\,\Omega$ Nimittäjä on $$\begin{aligned} D &= 30\,\Omega \cdot 30\,\Omega + 20\,\Omega \cdot 30\,\Omega \\ &\quad + 30\,\Omega \cdot 20\,\Omega = 2100\,\Omega^2 \end{aligned}$$ Siten $I_2 = \dfrac{630\,\text{V}\,\Omega}{2100\,\Omega^2} = 0{,}30\,\text{A}$.
+**Sijoitus:** Osoittaja on $12\,\text{V} \cdot 30\,\Omega + 9{,}0\,\text{V} \cdot 30\,\Omega = 630\,\text{V}\,\Omega$. Nimittäjä on $$\begin{aligned} D &= 30\,\Omega \cdot 30\,\Omega + 20\,\Omega \cdot 30\,\Omega \\ &\quad + 30\,\Omega \cdot 20\,\Omega = 2100\,\Omega^2. \end{aligned}$$ Siten $I_2 = \dfrac{630\,\text{V}\,\Omega}{2100\,\Omega^2} = 0{,}30\,\text{A}$.
 
 Silloin $I_1 = \dfrac{12\,\text{V} - 6{,}0\,\text{V}}{30\,\Omega} = 0{,}20\,\text{A}$ ja $I_3 = \dfrac{9{,}0\,\text{V} - 6{,}0\,\text{V}}{30\,\Omega} = 0{,}10\,\text{A}$.
 
 Lähteiden teho on $12\,\text{V} \cdot 0{,}20\,\text{A} + 9{,}0\,\text{V} \cdot 0{,}10\,\text{A} = 2{,}4\,\text{W} + 0{,}90\,\text{W} = 3{,}3\,\text{W}$. Vastusten teho on $$\begin{aligned} &30\,\Omega \cdot (0{,}20\,\text{A})^2 \\ &+ 20\,\Omega \cdot (0{,}30\,\text{A})^2 \\ &+ 30\,\Omega \cdot (0{,}10\,\text{A})^2 \\ &= 1{,}2\,\text{W} + 1{,}8\,\text{W} + 0{,}30\,\text{W} \\ &= 3{,}3\,\text{W} \end{aligned}$$.
-**Vastaus:** $I_2 = 0{,}30\,\text{A}$, kaksi merkitsevää numeroa kuten annetuissa arvoissa. Muut haaravirrat ovat $I_1 = 0{,}20\,\text{A}$ ja $I_3 = 0{,}10\,\text{A}$, ja lähteiden ja vastusten teho on molemmat $3{,}3\,\text{W}$, joten energiatase toteutuu.
+**Vastaus:** $I_2 = 0{,}30\,\text{A}$, kaksi merkitsevää numeroa kuten annetuissa arvoissa. Muut haaravirrat ovat $I_1 = 0{,}20\,\text{A}$ ja $I_3 = 0{,}10\,\text{A}$, ja lähteiden yhteinen teho ja vastusten yhteinen teho ovat molemmat $3{,}3\,\text{W}$, joten energiatase toteutuu.
 **Järkevyys:** Virtalaki toteutuu: $0{,}20\,\text{A} + 0{,}10\,\text{A} = 0{,}30\,\text{A}$. Pisteiden $M$ ja $N$ välinen jännite on $R_2 I_2 = 6{,}0\,\text{V}$, ja se saadaan myös kummankin lähteen puolelta: $$12\,\text{V} - 30\,\Omega \cdot 0{,}20\,\text{A} = 6{,}0\,\text{V}$$ ja $$\begin{aligned} &9{,}0\,\text{V} - 30\,\Omega \cdot 0{,}10\,\text{A} \\ &= 6{,}0\,\text{V} \end{aligned}$$. Kaikki virrat ovat positiivisia, joten kumpikin lähde todella tuottaa virtaa pisteeseen $M$.
 
 ## fy6-5-L3-05

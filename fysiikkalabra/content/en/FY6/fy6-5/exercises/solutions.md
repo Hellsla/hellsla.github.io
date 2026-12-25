@@ -36,7 +36,7 @@
 **Conversions:** Not needed: $1\,\Omega \cdot 1\,\text{A} = 1\,\text{V}$.
 **Substitution:** $U = 40\,\Omega \cdot 0.15\,\text{A} = 6.0\,\text{V}$
 **Answer:** $6.0\,\text{V}$, two significant figures like the resistance and the current.
-**Reasonableness:** The estimates $40\,\Omega \cdot 0.1\,\text{A} = 4\,\text{V}$ and $40\,\Omega \cdot 0.2\,\text{A} = 8\,\text{V}$ put $6\,\text{V}$ between them. A drop of $6\,\text{V}$ is smaller than the voltage of a typical battery or mains adapter ($9\,\text{V}$ or $12\,\text{V}$), so the resistor can be in such a circuit, and $\Omega \cdot \text{A} = \text{V}$ gives the right unit.
+**Reasonableness:** The estimates $40\,\Omega \cdot 0.1\,\text{A} = 4\,\text{V}$ and $40\,\Omega \cdot 0.2\,\text{A} = 8\,\text{V}$ put $6\,\text{V}$ between them. A voltage of $6\,\text{V}$ is smaller than the voltage of a typical battery or mains adapter ($9\,\text{V}$ or $12\,\text{V}$), so the resistor can be in such a circuit, and $\Omega \cdot \text{A} = \text{V}$ gives the right unit.
 
 ## fy6-5-L1-05
 **Given:** the potentials of the graph at the points of the loop; the zero point is the negative terminal of the source
@@ -197,7 +197,7 @@ When the zero point is the positive terminal, the potential of the wire between 
 Three equations are enough for three unknown currents. In the energy balance the power produced by the sources turns completely into internal energy of the resistors, because no energy is lost in ideal sources and wires.
 **Formula:** $$\begin{aligned} I_1 + I_3 &= I_2 \\ R_1 I_1 + R_2 I_2 &= U_1 \\ R_3 I_3 + R_2 I_2 &= U_2 \\ I_1 &= \dfrac{U_1 - R_2 I_2}{R_1} \\ I_3 &= \dfrac{U_2 - R_2 I_2}{R_3} \\ R_1 R_3 I_2 &= R_3 (U_1 - R_2 I_2) \\ &\quad + R_1 (U_2 - R_2 I_2) \\ D &= R_1 R_3 + R_2 R_3 + R_1 R_2 \\ I_2 D &= U_1 R_3 + U_2 R_1 \\ I_2 &= \dfrac{U_1 R_3 + U_2 R_1}{D} \\ P_\text{source} &= UI \\ P_\text{resistor} &= RI^2 \end{aligned}$$
 **Conversions:** Not needed: all quantities are already in SI units without prefixes.
-**Substitution:** The numerator is $12\,\text{V} \cdot 30\,\Omega + 9.0\,\text{V} \cdot 30\,\Omega = 630\,\text{V}\,\Omega$ The denominator is $$\begin{aligned} D &= 30\,\Omega \cdot 30\,\Omega + 20\,\Omega \cdot 30\,\Omega \\ &\quad + 30\,\Omega \cdot 20\,\Omega = 2100\,\Omega^2 \end{aligned}$$ So $I_2 = \dfrac{630\,\text{V}\,\Omega}{2100\,\Omega^2} = 0.30\,\text{A}$.
+**Substitution:** The numerator is $12\,\text{V} \cdot 30\,\Omega + 9.0\,\text{V} \cdot 30\,\Omega = 630\,\text{V}\,\Omega$. The denominator is $$\begin{aligned} D &= 30\,\Omega \cdot 30\,\Omega + 20\,\Omega \cdot 30\,\Omega \\ &\quad + 30\,\Omega \cdot 20\,\Omega = 2100\,\Omega^2. \end{aligned}$$ So $I_2 = \dfrac{630\,\text{V}\,\Omega}{2100\,\Omega^2} = 0.30\,\text{A}$.
 
 Then $I_1 = \dfrac{12\,\text{V} - 6.0\,\text{V}}{30\,\Omega} = 0.20\,\text{A}$ and $I_3 = \dfrac{9.0\,\text{V} - 6.0\,\text{V}}{30\,\Omega} = 0.10\,\text{A}$.
 
