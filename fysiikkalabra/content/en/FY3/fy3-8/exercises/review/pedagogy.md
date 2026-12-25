@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c6d15e31c5471798
+CONTENT-HASH: 0cc6de5ba7a21f2c
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- content/en/FY3/fy3-8/exercises/solutions.md (rail order-of-magnitude task) — the solution now uses the limit √10 ≈ 3.2, but the stem and the correct-option feedback (exercises.json) say "greater than 3" / "over 3" — use one rule in all three.
 
 ## Checked
-- L-series solutions: the isotropy condition for γ ≈ 3α matches the lesson and is stated in plain words.
-- Gear solution: 'evenly heated metal object' adds the needed condition; steps unchanged.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: answer 23·10⁻⁶ 1/K with its two-figure reason is followable; 22.9 stays inside the 3 % tolerance.
+- Capillary area 0.2827 mm² now reproduces 75.9 mm and 77.8 mm.
+- Judged from the packet diff; captures not opened.

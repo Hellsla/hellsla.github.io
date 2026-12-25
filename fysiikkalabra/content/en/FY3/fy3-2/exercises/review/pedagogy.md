@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b12bb1cb5e435c43
+CONTENT-HASH: 8125eb0a834d821b
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta: the added clause states the no-losses condition first and then applies conservation of energy to equate spring work and lifting work mgh.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Delta: "25.48 cm before rounding" now matches the substitution line; answer 25 cm unchanged.
+- Approximate-equality signs mark the rounded power and energy values correctly; the chain stays followable.
 - Judged from the packet diff; captures not opened.

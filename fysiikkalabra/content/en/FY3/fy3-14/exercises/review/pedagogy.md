@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1e0b2b827b03854e
+CONTENT-HASH: 4adc806193efb0d7
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta: every changed principle line names insulation and conservation of energy, and the following sentences still give the heat balance or the comparison a student needs.
-- Task data, levels and answers unchanged; captures not opened (wording only).
+- Delta: "about 85 %" is correct (20.04 kJ of 23.55 kJ); the old "almost half" was wrong.
+- Judged from the packet diff; captures not opened.
