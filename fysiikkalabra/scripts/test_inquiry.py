@@ -283,14 +283,14 @@ def restore_checks(pg, url, lid, ex, loc, want):
     check(f"{eid}: the stored measurements come back on a new visit, the same rows", got == want, f"{got} != {want}")
     check(f"{eid}: a restored table is not written back to localStorage", writes == 0, f"{writes} writes")
     check(f"{eid}: Kopioi taulukko is on for a restored table", qloc.locator(".exp-copy").is_enabled())
-    # the icon buttons (teacher 2026-11-13): found by their aria-label, 40 px square at least, all four buttons on one row
-    for cls in ("exp-reset", "exp-copy"):
+    # the icon buttons (teacher 2026-11-13): found by their aria-label, 40 px square at least, all five buttons (CSV B 1035) on one row
+    for cls in ("exp-reset", "exp-copy", "exp-export"):
         b = qloc.locator("." + cls); box = b.bounding_box()
         check(f"{eid}: .{cls} is an icon button with aria-label, title and an svg, at least 40x40",
               bool(b.get_attribute("aria-label")) and b.get_attribute("title") == b.get_attribute("aria-label") and b.locator("svg").count() == 1
               and box and box["width"] >= 39.5 and box["height"] >= 39.5, str(box))
     tops = qloc.locator(".exp-controls button").evaluate_all("(bs) => bs.map((b) => Math.round(b.getBoundingClientRect().top))")
-    check(f"{eid}: the four buttons share one row at 1280 px", len(set(tops)) == 1, str(tops))
+    check(f"{eid}: the five buttons share one row at 1280 px", len(tops) == 5 and len(set(tops)) == 1, str(tops))
     check(f"{eid}: Alkutila, Vakiona and Muutetaan are three rows of their own", qloc.locator(".exp-setup > div").count() == 3)
     cap = qloc.locator(".exp-table caption").evaluate("(c) => c.getBoundingClientRect().height")
     check(f"{eid}: the table's caption stays on one row at 1280 px (teacher 2026-11-13)", cap < 36, str(cap))
@@ -304,7 +304,7 @@ def restore_checks(pg, url, lid, ex, loc, want):
           and len(rl.inner_text()) < len(rl.get_attribute("aria-label")) and rl.get_attribute("title") == rl.get_attribute("aria-label"))
     q.set_viewport_size({"width": 390, "height": 900}); q.wait_for_timeout(300)
     tops = qloc.locator(".exp-controls button").evaluate_all("(bs) => bs.map((b) => Math.round(b.getBoundingClientRect().top))")
-    check(f"{eid}: the four buttons share one row at 390 px (teacher 2026-11-13)", len(set(tops)) == 1, str(tops))
+    check(f"{eid}: the five buttons share one row at 390 px (teacher 2026-11-13; CSV B 1035)", len(tops) == 5 and len(set(tops)) == 1, str(tops))
     q.set_viewport_size({"width": 1280, "height": 900})
     q.close()
 
@@ -500,6 +500,8 @@ def generic(lid):
         if n_opt:                                         # optional activities: closed, named boxes that open from the keyboard
             st = pg.evaluate("[...document.querySelectorAll('details.opt')].map((d) => [d.open, /Valinnainen|Syventävä|Lisätiedoksi/.test(d.querySelector('summary').textContent) || !d.querySelector('.opt-tag'), !!d.querySelector('.activity[id]')])")
             check("optional activities start closed, are named Valinnainen (or Syventävä, Lisätiedoksi: LOPS 2019 extension, teacher 2026-11-07) and keep their ids (closed required boxes carry no tag)", all(not o and v and i for o, v, i in st), str(st))
+            parts = pg.evaluate("[...document.querySelectorAll('details.opt:not(.kc-fold) > summary')].map((s) => [...s.childNodes].filter((n) => !n.classList?.contains('opt-tag') && n.textContent.trim()).map((n) => n.nodeName))")
+            check("an optional box's title is one element, so a formula in it cannot break into flex columns", all(p == ["SPAN"] for p in parts), str(parts))
             pg.locator("details.opt > summary").first.focus(); pg.keyboard.press("Enter")
             check("an optional box opens from the keyboard", pg.locator("details.opt").first.evaluate("(d) => d.open"))
             pg.evaluate("document.querySelectorAll('details.opt').forEach((d) => { d.open = true; })")   # the rest of the run treats them like the others
