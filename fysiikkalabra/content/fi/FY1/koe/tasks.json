@@ -904,6 +904,7 @@
   },
   {
    "id": "fy1-k7",
+   "rasti": true,
    "title": "Paperiarkin paksuus",
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi.",
@@ -916,24 +917,25 @@
      "text": "Pinoa mitatessa arkkien väliin voi jäädä ilmaa, ja viivoittimen nollakohta voi olla väärässä kohdassa. Miten kumpikin vaikuttaa mitattuun paksuuteen, millainen virhe se on ja miten se huomataan tai vältetään?",
      "criteria": [
       {
-       "text": "Arkkien väliin jäävä ilma kasvattaa mitattua paksuutta: virhe on systemaattinen.",
+       "text": "Kirjoitin, että arkkien väliin jäävä ilma kasvattaa mitattua paksuutta ja että virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Ilman vaikutus vältetään tai sitä pienennetään puristamalla pino joka kerta samalla tavalla.",
+       "text": "Kirjoitin, että ilman vaikutusta pienennetään puristamalla pino joka kerta samalla tavalla.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Väärä nollakohta siirtää kaikkia tuloksia yhtä paljon: virhe on systemaattinen.",
+       "text": "Kirjoitin, että väärä nollakohta siirtää kaikkia tuloksia yhtä paljon ja että virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Nollakohdan virhe huomataan siitä, että suora ei kulje origon kautta, tai vältetään lukemalla pinon paksuus kahden asteikon kohdan erotuksena. Myös muu perusteltu tapa, esimerkiksi nollakohdan tarkistaminen toisella viivoittimella, hyväksytään.",
+       "text": "Kirjoitin, että nollakohdan virhe huomataan siitä, ettei suora kulje origon kautta, tai että se vältetään lukemalla paksuus kahden asteikon kohdan erotuksena.",
        "tag": "experiment",
-       "points": 1
+       "points": 1,
+       "detail": "Myös muu perusteltu tapa, esimerkiksi nollakohdan tarkistaminen toisella viivoittimella, hyväksytään."
       }
      ]
     },
@@ -949,15 +951,24 @@
       },
       {
        "key": "graph_points",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Aloitin molemmat akselit nollasta, joten origo näkyy kuvaajassa.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "Suora kulkee pisteiden joukon keskeltä."
+       "points": 1
       },
       {
-       "text": "Perustelee, että suoran kuuluu kulkea origon kautta: nollan arkin pino on nollan paksuinen, ja pisteet sopivat tähän epävarmuuden rajoissa.",
+       "text": "Piirsin suoran pisteiden joukon keskeltä, niin että pisteitä jää sen molemmin puolin tai ne ovat suoralla.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että suoran kuuluu kulkea origon kautta, koska nollan arkin pino on nollan paksuinen ja pisteet sopivat tähän epävarmuuden rajoissa.",
        "tag": "concept",
        "points": 1
       }
@@ -989,14 +1000,26 @@
        "detail": "Kulmakerroin origosta ja kaukana siitä olevasta suoran pisteestä, esimerkiksi $\\tfrac{51\\,\\text{mm}}{500}$."
       },
       {
-       "key": "units_precision",
-       "points": 2,
-       "detail": "$0{,}102\\,\\text{mm} = 102\\,\\mu\\text{m}$."
+       "text": "Muunsin tuloksen mikrometreiksi.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$0{,}102\\,\\text{mm} = 102\\,\\mu\\text{m}$"
       },
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Annettu lukeman epävarmuus $1\\,\\text{mm}$ jaettuna $500$ arkilla on $2\\,\\mu\\text{m}$: $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "key": "units_precision",
+       "points": 1
+      },
+      {
+       "text": "Jaoin lukeman epävarmuuden $1\\,\\text{mm}$ arkkien määrällä $500$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$2\\,\\mu\\text{m}$"
+      },
+      {
+       "text": "Kirjoitin yhden arkin paksuuden epävarmuuksineen muodossa $d_1 \\pm \\Delta d_1$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$d_1 = (102 \\pm 2)\\,\\mu\\text{m}$"
       }
      ]
     },
@@ -1012,7 +1035,7 @@
      },
      "criteria": [
       {
-       "text": "Yhden neliömetrin arkin tilavuus on $V = 1\\,\\text{m}^2 \\cdot d_1$.",
+       "text": "Kirjoitin yhden neliömetrin arkin tilavuudeksi $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },
