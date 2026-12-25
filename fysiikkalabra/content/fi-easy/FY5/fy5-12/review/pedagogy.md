@@ -4,7 +4,11 @@ CONTENT-HASH: c3e0a2b09a01784c
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-12/lesson.md:18 — "Kun samalla puolella narua olevat pulssit ovat päällekkäin" on raskas rakenne selkeäkieliselle. — "Jos pulssit ovat samalla puolella narua, ne vahvistavat toisiaan. Kun ne ovat täsmälleen päällekkäin, naru poikkeaa hetken kaksi kertaa niin paljon kuin yhden pulssin takia."
+- content/fi-easy/FY5/fy5-12/lesson.md:18 — "Kun samalla puolella narua olevat pulssit ovat päällekkäin" on raskas rakenne selkeäkielelle. — "Jos pulssit ovat samalla puolella narua, ne vahvistavat toisiaan. Kun ne ovat päällekkäin, naru poikkeaa hetken kaksi kertaa niin paljon kuin yhden pulssin takia."
 
 ## Checked
-- batch delta review: feedback wording, the Etsi virhe stem, the closed calculation note on the sign of Δs, the model answer, the photo caption (nodal lines explained where named), "Lähimmät" and the split summary bullet are clear and consistent; figure changes are teacher-approved.
+- Delta read from the fi-easy files against fa8c18855c (last earlier report).
+- Photo caption now explains the nodal lines where it names them.
+- Etsi virhe stem ("Päättelyssä on virhe. Missä se on?") is clear and discloses nothing beyond the task type.
+- The note on unsigned Δs sits in the closed calculation box and is consistent with the definition of matkaero.
+- Summary bullet split, "Lähimmät", option feedback and the loudspeaker model answer are clear and physically consistent.

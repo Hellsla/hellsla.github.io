@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-batch delta review: the reworded correct option explains both the bright surface (strong reflection) and the shadow (attenuation), matches its feedback and the other options' feedback, and remains the only correct choice without giving itself away.
+- Delta review: the packet shows an empty diff, and the English content hash equals that of the version passed earlier.
+- No open findings from the earlier report.

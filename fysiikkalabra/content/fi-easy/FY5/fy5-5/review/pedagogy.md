@@ -6,4 +6,7 @@ CONTENT-HASH: 9f756992b8c03e55
 ## Polish
 
 ## Checked
-- batch delta review: "Mallissa käy toisin / juuri näin" is clear and matches each option; the added request to say whether the numbers are model values matches the existing criterion and model answer; figure changes are teacher-approved.
+- Delta read from the fi-easy files against 0aec8e1f34 (last earlier report).
+- inquiry.json "Mallissa käy toisin / juuri näin" is clear and matches each option.
+- The conclusion prompt now asks whether the numbers are model values; model answer and criterion answer exactly that.
+- Hero description "syyskuun illan": no conflicting season in lesson or inquiry text.

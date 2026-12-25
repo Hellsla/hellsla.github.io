@@ -5,7 +5,8 @@ CONTENT-HASH: c6dc66f0cb7a0337
 None.
 
 ## Polish
-- inquiry.json, simulation howto (carried over): it does not mention the line distance L and phase difference sliders, and the chapter's sources are in phase. Add one sentence.
+- content/en/FY5/fy5-12/inquiry.json:111 (carried over): the simulation howto does not mention the phase difference slider or name the line distance L, and the chapter's sources are in phase. Add one sentence.
 
 ## Checked
-batch delta review: feedback openings, the note on the sign of the path difference (behind a closed box), the find-the-error quotation and question, the reworded model answer and "nearest path differences" are clear and consistent; theory figures 2-5 legible at 390 px with labels beside colour.
+- Delta review: the packet shows an empty diff, and the English content hash equals that of the version passed earlier.
+- The carried-over howto gap is still in the file.

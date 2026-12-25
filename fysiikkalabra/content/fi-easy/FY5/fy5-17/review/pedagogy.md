@@ -7,4 +7,6 @@ CONTENT-HASH: 3da218ff33adb4cc
 - content/fi-easy/FY5/fy5-17/inquiry.json:115 — "vaimentaa läpi päässeen äänen nopeasti": palaute puhuu voimakkaasta vaimenemisesta. — "Lisäksi luu vaimentaa voimakkaasti sitä ääntä, joka pääsee pinnan läpi."
 
 ## Checked
-- batch delta review: the correct option now names both reflection and attenuation, consistent with its feedback and with the distractor feedback; the shadow is explained.
+- Delta read from the fi-easy files against d118069785 (last earlier report).
+- The correct option now names both reflection and attenuation, so it explains the bright line and the shadow.
+- It agrees with its own feedback and the distractor feedback.
