@@ -56,7 +56,7 @@
       "choices": [
         {
           "text": "The current through all of them is equal, because the voltage is the same and the LEDs are similar components.",
-          "feedback": "The values of the model refute this: the current through the red LED is $17.8\\,\\text{mA}$, through the green one only $0.11\\,\\text{mA}$, and practically no current flows through the blue and violet ones. An LED is not a resistor: a current flows through it only when the voltage is enough to give an electron the energy of a photon."
+          "feedback": "The values of the model refute this: the current through the red LED is $17.8\\,\\text{mA}$, through the green one only $0.11\\,\\text{mA}$, and practically no current flows through the blue and violet ones. An LED is not a resistor: a clear current flows through it only when the voltage is enough to give an electron the energy of a photon."
         },
         {
           "text": "The current of the red one is greatest and those of the blue and violet ones almost zero, because their photons require more energy.",
@@ -91,7 +91,7 @@
           "text": "The current is almost zero up to a certain voltage and then grows steeply and almost linearly.",
           "figure": "fy8-6/opt-kynnys",
           "correct": true,
-          "feedback": "The values of the model support this: in the range $1.50$–$1.80\\,\\text{V}$ the current is less than $0.2\\,\\text{mA}$, but at $2.00\\,\\text{V}$ it is $6.7\\,\\text{mA}$ and at $2.40\\,\\text{V}$ $28.9\\,\\text{mA}$. Because of conservation of energy, an electron must receive at least approximately the energy of a photon before the LED can emit light."
+          "feedback": "The values of the model support this: in the range $1.50$–$1.80\\,\\text{V}$ the current is less than $0.2\\,\\text{mA}$, but at $2.00\\,\\text{V}$ it is $6.7\\,\\text{mA}$ and at $2.40\\,\\text{V}$ $28.9\\,\\text{mA}$. Because of conservation of energy, an electron must receive at least approximately the energy of a photon before the LED emits light clearly."
         },
         {
           "text": "The current grows until the LED lights up and stays the same after that, even if the voltage is raised further.",
@@ -413,7 +413,7 @@
         "I justify that the energy of a photon of blue light is greater than that of red light, because its wavelength is shorter ($E = \\tfrac{hc}{\\lambda}$).",
         "I conclude that the LED lights up when $eU_\\text{k} \\approx hf$, so the threshold voltage of the blue LED is greater."
       ],
-      "model": "In an LED an electron falls from the conduction band into a hole of the valence band and creates one photon whose energy is approximately equal to the energy gap $E_\\text{g}$ of the semiconductor. The voltage $U$ gives every electron that passes through the LED the energy $eU$, so photons can be created only when $eU$ is approximately the energy $hf$ of a photon. The wavelength of blue light is shorter than that of red light, so the energy $\\tfrac{hc}{\\lambda}$ of its photon is greater: about $2.6\\,\\text{eV}$ instead of about $2.0\\,\\text{eV}$ for red. The energy gap of the semiconductor of a blue LED is therefore greater, and its threshold voltage is about $2.5\\,\\text{V}$, whereas that of a red one is about $1.9\\,\\text{V}$."
+      "model": "In an LED an electron falls from the conduction band into a hole of the valence band and creates one photon whose energy is approximately equal to the energy gap $E_\\text{g}$ of the semiconductor. The voltage $U$ gives every electron that passes through the LED the energy $eU$, so photons are created in large numbers only when $eU$ is approximately the energy $hf$ of a photon. The wavelength of blue light is shorter than that of red light, so the energy $\\tfrac{hc}{\\lambda}$ of its photon is greater: about $2.6\\,\\text{eV}$ instead of about $2.0\\,\\text{eV}$ for red. The energy gap of the semiconductor of a blue LED is therefore greater, and its threshold voltage is about $2.5\\,\\text{V}$, whereas that of a red one is about $1.9\\,\\text{V}$."
     },
     {
       "id": "lahtolippu",

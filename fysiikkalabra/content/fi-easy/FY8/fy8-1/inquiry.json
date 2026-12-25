@@ -450,8 +450,7 @@
       "criteria": [
         "Sanon, että kirkkaampi valo tuo sekunnissa enemmän fotoneja, mutta jokaisen fotonin energia $hf$ pysyy samana.",
         "Selitän, että yksi elektroni saa yhden fotonin energian, joten suurin liike-energia $hf - W$ ei muutu.",
-        "Päättelen, että intensiteetti kasvattaa irtoavien elektronien määrää, ei niiden suurinta nopeutta.",
-        "Kerron, että nopeampia elektroneja saadaan lyhyemmällä aallonpituudella eli suuremmalla taajuudella."
+        "Päättelen, että intensiteetti kasvattaa sekunnissa irtoavien elektronien määrää, ei niiden suurinta nopeutta."
       ],
       "model": "Väite ei pidä paikkaansa. Kirkkaampi valo tuo kyllä enemmän energiaa sekunnissa. Energia tulee kuitenkin useampana fotonina, ja jokaisen fotonin energia on edelleen $hf$, koska valon väri eli taajuus ei muutu. Yksi fotoni luovuttaa energiansa yhdelle elektronille. Siksi elektronin suurin liike-energia on aina $E_\\text{k,max} = hf - W$, eikä se riipu intensiteetistä. Kirkkaampi valo irrottaa siis enemmän elektroneja sekunnissa, ja niiden muodostama sähkövirta kasvaa. Nopeimmat elektronit lentävät kuitenkin yhtä nopeasti kuin ennenkin. Nopeampia elektroneja saadaan vain suuremmalla taajuudella, esimerkiksi violetilla tai ultraviolettivalolla."
     },

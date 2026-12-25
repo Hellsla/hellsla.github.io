@@ -34,7 +34,7 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$
-**Answer:** $0.800\,\text{eV}$, three significant figures like the constants; the wavelength $1550\,\text{nm}$ is given with at least three.
+**Answer:** $0.800\,\text{eV}$, three significant figures: the wavelength $1550\,\text{nm}$ is given with at least three.
 **Reasonableness:** The wavelength is more than twice the wavelength of visible red light, so the energy is less than half of the about $1.9\,\text{eV}$ of a red photon. The photon is infrared, and its energy is smaller than the lower limit of visible light, $1.7\,\text{eV}$, as it should be.
 
 ## fy8-7-L1-03
@@ -187,7 +187,7 @@ $$
 
 **Substitution:** $E = \dfrac{1.0 \cdot 10^{19}}{2} \cdot \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5.0 \cdot 10^{18} \cdot 3.6118 \cdot 10^{-19}\,\text{J} = 1.8059\,\text{J}$
 
-**Answer:** at least $1.9\,\text{J}$, two significant figures like the number of ions $1.0 \cdot 10^{19}$. The limit $1.81\,\text{J}$ is rounded up, because a smaller energy is not enough for the inversion.
+**Answer:** at least $1.9\,\text{J}$, two significant figures like the number of ions $1.0 \cdot 10^{19}$. The limit $1.81\,\text{J}$ is rounded up, because a smaller energy, for example $1.8\,\text{J}$, is not enough for the inversion.
 
 **Reasonableness:** The estimate is a lower limit: in reality the ions decay already during the pumping and only a small part of the light of a flash lamp is absorbed, so the lamp has to produce much more energy. That is why a three-level ruby laser needs a powerful flash lamp.
 
@@ -343,8 +343,8 @@ c) $\Delta E = 2.5514\,\text{eV} - 2.0097\,\text{eV} = 0.5417\,\text{eV}$
 
 ## fy8-7-L2-06
 **Given:** wavelengths and powers of the diodes (table): A $405\,\text{nm}$, $10\,\text{mW}$; B $520\,\text{nm}$, $6.0\,\text{mW}$; C $650\,\text{nm}$, $5.0\,\text{mW}$; D $980\,\text{nm}$, $4.0\,\text{mW}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$
-**Find:** the ratio of the greatest and the smallest photon flux $\tfrac{N}{t}$
-**Principle:** The photons of each diode are identical, so the power is the number of photons per second multiplied by the energy of a photon $\tfrac{hc}{\lambda}$. The photon flux thus depends on both the power and the wavelength.
+**Find:** the ratio of the greatest and the smallest number of photons per second $\tfrac{N}{t}$
+**Principle:** The photons of each diode are identical, so the power is the number of photons per second multiplied by the energy of a photon $\tfrac{hc}{\lambda}$. The number of photons per second thus depends on both the power and the wavelength.
 **Reading the graph:** From the table: the wavelengths of the diodes increase from A to D and the powers decrease from A to D.
 **Formula:** $$\begin{aligned} P &= \dfrac{N}{t} \cdot hf \\
 f &= \dfrac{c}{\lambda} \\
@@ -354,13 +354,13 @@ $$
 **Conversions:** $P = 10\,\text{mW} = 10 \cdot 10^{-3}\,\text{W}$ and so on; $\lambda = 405\,\text{nm} = 405 \cdot 10^{-9}\,\text{m}$ and so on.
 **Substitution:** a) $hc = 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}$. Diode A: $\tfrac{N}{t} = \dfrac{10 \cdot 10^{-3}\,\text{W} \cdot 405 \cdot 10^{-9}\,\text{m}}{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}} = 2.039 \cdot 10^{16}\,\tfrac{1}{\text{s}}$. In the same way for diode B $1.571 \cdot 10^{16}\,\tfrac{1}{\text{s}}$, for diode C $1.636 \cdot 10^{16}\,\tfrac{1}{\text{s}}$ and for diode D $1.973 \cdot 10^{16}\,\tfrac{1}{\text{s}}$.
 
-b) The order by photon flux is A, D, C, B, but by power A, B, C, D. Diode B is more powerful than C and D, but its photons carry more energy than the photons of C and D, so the same power is enough for a smaller number of photons.
+b) The order by the number of photons per second is A, D, C, B, but by power A, B, C, D. Diode B is more powerful than C and D, but its photons carry more energy than the photons of C and D, so the same power is enough for a smaller number of photons.
 
-c) The greatest photon flux is that of diode A and the smallest that of diode B, so the ratio is $\dfrac{2.039 \cdot 10^{16}\,\tfrac{1}{\text{s}}}{1.571 \cdot 10^{16}\,\tfrac{1}{\text{s}}} = 1.298$
+c) Diode A emits the most photons per second and diode B the fewest, so the ratio is $\dfrac{2.039 \cdot 10^{16}\,\tfrac{1}{\text{s}}}{1.571 \cdot 10^{16}\,\tfrac{1}{\text{s}}} = 1.298$
 
-**Answer:** $1.3$, that is, the photon flux of diode A is about $1.3$ times the photon flux of diode B; two significant figures like the values of the powers $6.0$, $5.0$ and $4.0\,\text{mW}$.
+**Answer:** $1.3$, that is, diode A emits about $1.3$ times as many photons per second as diode B; two significant figures like the values of the powers $6.0$, $5.0$ and $4.0\,\text{mW}$.
 
-**Reasonableness:** The ratio is greater than one, because A is the diode with the greatest photon flux. The ratio of the powers is $\tfrac{10}{6.0} = 1.67$ and the ratio of the wavelengths $\tfrac{405}{520} = 0.779$, and $1.67 \cdot 0.779 = 1.3$, as it should be. The unit cancels, so the result is a pure number.
+**Reasonableness:** The ratio is greater than one, because A emits the most photons per second. The ratio of the powers is $\tfrac{10}{6.0} = 1.67$ and the ratio of the wavelengths $\tfrac{405}{520} = 0.779$, and $1.67 \cdot 0.779 = 1.3$, as it should be. The unit cancels, so the result is a pure number.
 
 ## fy8-7-L2-07
 **Find:** what is wrong in the student’s reasoning
@@ -403,8 +403,8 @@ b) $\eta_\text{q} = \dfrac{8.080 \cdot 10^{19}\,\tfrac{1}{\text{s}}}{9.826 \cdot
 
 c) The thermal power is $20.0\,\text{W} - 15.0\,\text{W} = 5.0\,\text{W}$. The energy difference of the photons is $$
 \begin{aligned}
-\dfrac{hc}{\lambda_\text{p}} - \dfrac{hc}{\lambda_\text{L}} &= 2.0354 \cdot 10^{-19}\,\text{J} \\
-&- 1.8566 \cdot 10^{-19}\,\text{J} \\
+\dfrac{hc}{\lambda_\text{p}} - \dfrac{hc}{\lambda_\text{L}} &= 2.0353 \cdot 10^{-19}\,\text{J} \\
+&- 1.8565 \cdot 10^{-19}\,\text{J} \\
 &= 1.788 \cdot 10^{-20}\,\text{J}
 \end{aligned}
 $$, so the unavoidable part is $$
@@ -454,7 +454,7 @@ d) In a neodymium laser the lower laser level empties immediately, so an inversi
 
 Then laser oscillation does not start, but the medium emits only weak spontaneous light in all directions, and $P_\text{L} \approx 0$. At the threshold the gain is equal to the losses, and above the threshold additional pumping turns into laser light.
 
-**Answer:** $0.52$ laser photons per additional pump photon, two significant figures, because the scatter of the fit (tolerance $6\,\%$) does not support more. The threshold power $25\,\text{mW}$ and the slope $0.40$ are not for the answer box.
+**Answer:** $0.52$ laser photons per additional pump photon, two significant figures, because the scatter of the points means that the slope of the fitted line is known only to about two figures. The threshold power $25\,\text{mW}$ and the slope $0.40$ are not for the answer box.
 
 **Reasonableness:** The number is less than one, because each pump photon produces at most one laser photon, so the value $0.52$ is possible. The greatest possible value of the slope would be $\tfrac{808}{1064} = 0.76$, and the actual $0.40$ is below it; $0.52 \cdot 0.76 = 0.40$, as it should be.
 

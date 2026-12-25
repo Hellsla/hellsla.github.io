@@ -11,7 +11,7 @@
 ### Aineen pienimmät rakenneosat
 Atomi koostuu ytimestä ja elektroneista, ja ydin protoneista ja neutroneista (luku *Atomiydin ja radioaktiivinen hajoaminen*). Protoni ja neutroni eivät kuitenkaan ole alkeishiukkasia: kumpikin koostuu kolmesta **kvarkista**. Elektronille ja kvarkeille ei ole mitattu kokoa: kokeiden mukaan ne ovat pienempiä kuin noin $10^{-18}\,\text{m}$. Niitä sanotaan **perushiukkasiksi** eli alkeishiukkasiksi. Hiukkasfysiikan **standardimalli** on teoria, joka kertoo, mitä perushiukkasia on olemassa ja miten ne vuorovaikuttavat. Se on yksi fysiikan tarkimmin testatuista teorioista.
 
-<svg data-fig="skaalat" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva, ei mittakaavassa: kolme suurennosta vasemmalta oikealle. Vasemmalla atomi, noin 10 potenssiin miinus 10 metriä: vaaleansininen elektronipilvi, jossa on viisi sinistä elektronia, ja keskellä pieni ydin. Keskellä ydin suurennettuna, noin 10 potenssiin miinus 14 metriä: punaisia protoneja ja harmaita neutroneja tiiviisti yhdessä. Oikealla yksi protoni suurennettuna, noin 10 potenssiin miinus 15 metriä: sen sisällä kolme kvarkkia u, u ja d, joiden välillä on gluonien jousimaiset viivat. Kvarkit ja elektronit ovat pienempiä kuin noin 10 potenssiin miinus 18 metriä." style="max-width:100%;font-size:24px">
+<svg data-fig="skaalat" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva, ei mittakaavassa: kolme suurennosta vasemmalta oikealle. Vasemmalla atomi, noin 10 potenssiin miinus 10 metriä: vaaleansininen elektronipilvi, jossa on viisi sinistä elektronia, ja keskellä pieni ydin. Keskellä ydin suurennettuna, noin 10 potenssiin miinus 14 metriä: punaisia protoneja ja harmaita neutroneja tiiviisti yhdessä. Oikealla yksi protoni suurennettuna, noin 10 potenssiin miinus 15 metriä: sen sisällä kolme kvarkkia u, u ja d, joiden välillä on gluonien jousimaiset viivat." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-15-skaalat.webp" x="2.5" y="0" width="597" height="338.3" preserveAspectRatio="none"/>
   <foreignObject x="450" y="106.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$u$</div></foreignObject>
   <foreignObject x="516" y="106.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$u$</div></foreignObject>
@@ -99,7 +99,7 @@ Hiukkaset jakautuvat kolmeen **sukupolveen**. Kaikki tavallinen aine koostuu ens
 </svg>
 
 ### Hadronit koostuvat kvarkeista
-Kvarkeista koostuvia hiukkasia sanotaan **hadroneiksi**. Kolmen kvarkin hadroni on **baryoni**: protoni on $uud$ ja neutroni $udd$. Hadronin varaus on sen kvarkkien varausten summa. Protonin varaus on $+\tfrac{2}{3}e + \tfrac{2}{3}e - \tfrac{1}{3}e = +e$ ja neutronin $+\tfrac{2}{3}e - \tfrac{1}{3}e - \tfrac{1}{3}e = 0$. Kvarkin ja antikvarkin muodostama hadroni on **mesoni**, esimerkiksi pioni $\pi^+ = u\bar{d}$. Kvarkkien murtolukuvaraukset sopivat aina yhteen niin, että hadronin varaus on alkeisvarauksen kokonaislukumonikerta.
+Kvarkeista koostuvia hiukkasia sanotaan **hadroneiksi**. Kolmen kvarkin hadroni on **baryoni**: protoni on $uud$ ja neutroni $udd$. Nämä ovat niiden niin sanotut valenssikvarkit; sisällä on lisäksi gluoneja ja lyhytikäisiä kvarkki–antikvarkki-pareja (merikvarkkeja). Hadronin varaus on sen kvarkkien varausten summa. Protonin varaus on $+\tfrac{2}{3}e + \tfrac{2}{3}e - \tfrac{1}{3}e = +e$ ja neutronin $+\tfrac{2}{3}e - \tfrac{1}{3}e - \tfrac{1}{3}e = 0$. Kvarkin ja antikvarkin muodostama hadroni on **mesoni**, esimerkiksi pioni $\pi^+ = u\bar{d}$. Kvarkkien murtolukuvaraukset sopivat aina yhteen niin, että hadronin varaus on alkeisvarauksen kokonaislukumonikerta.
 
 Vapaata kvarkkia ei ole koskaan havaittu. Vahva vuorovaikutus pitää kvarkit hadronin sisällä: kun kvarkkia yritetään repiä irti, työhön kuluva energia synnyttää uusia kvarkki–antikvarkki-pareja, ja törmäyksestä lähtee hadroneja eikä yksittäisiä kvarkkeja.
 
@@ -145,12 +145,12 @@ Käänteinen ilmiö on **parinmuodostus**: atomiytimen lähellä fotoni voi muut
 </svg>
 
 ### Neljä perusvuorovaikutusta
-Kaikki tunnetut voimat palautuvat neljään **perusvuorovaikutukseen**. Standardimallin mukaan vuorovaikutus välittyy **välittäjähiukkasten** avulla: hiukkaset lähettävät ja absorboivat välittäjähiukkasia, ja tämä muuttaa niiden liiketilaa.
+Kaikki tunnetut voimat palautuvat neljään **perusvuorovaikutukseen**. Standardimalli kuvaa niistä kolme: vahvan, sähkömagneettisen ja heikon. Sen mukaan vuorovaikutus välittyy **välittäjähiukkasten** avulla: hiukkaset lähettävät ja absorboivat välittäjähiukkasia, ja tämä muuttaa niiden liiketilaa.
 
 - **vahva**: välittäjä gluoni $g$, vaikuttaa kvarkkeihin
 - **sähkömagneettinen**: välittäjä fotoni $\gamma$, vaikuttaa varattuihin hiukkasiin
 - **heikko**: välittäjät $W^+$, $W^-$ ja $Z^0$, vaikuttaa kvarkkeihin ja leptoneihin
-- **gravitaatio**: välittäjä gravitoni (hypoteettinen), vaikuttaa kaikkeen
+- **gravitaatio**: vaikuttaa kaikkeen; ei kuulu standardimalliin, ja ehdotettua välittäjää gravitonia ei ole havaittu (hypoteettinen)
 
 Sähkömagneettisen vuorovaikutuksen ja gravitaation kantama on rajaton. Vahva vuorovaikutus ulottuu vain noin $10^{-15}\,\text{m}$:n ja heikko noin $10^{-18}\,\text{m}$:n päähän (suuruusluokkia). **Fotoni** on sähkömagneettisen vuorovaikutuksen välittäjähiukkanen. Kun kaksi elektronia hylkii toisiaan, ne vaihtavat fotoneja. Sama hiukkanen on valon kvantti (luku *Valosähköinen ilmiö ja fotoni*), mutta vuorovaikutuksessa vaihdettuja fotoneja ei havaita valona. **Vahva vuorovaikutus** sitoo kvarkit hadroneiksi ja vaikuttaa myös nukleonien välillä ytimessä. **Heikko vuorovaikutus** voi muuttaa kvarkin lajin, ja se aiheuttaa beetahajoamisen. **Gravitaatio** on perusvuorovaikutuksista heikoin: kahden protonin välinen sähköinen hylkimisvoima on noin $10^{36}$ kertaa suurempi kuin niiden välinen gravitaatiovoima. Gravitaation välittäjää gravitonia ei ole havaittu, eikä gravitaatio kuulu standardimalliin.
 
@@ -220,7 +220,7 @@ Taulukossa ovat tämän luvun hiukkasten luvut: protoni $p$, neutroni $n$, antip
 ### Energia ratkaisee, voiko hiukkanen hajota
 Hiukkanen voi hajota itsestään vain kevyemmiksi hiukkasiksi. Hajoamisessa vapautuva energia on
 ```kaavat
-ydinreaktiossa vapautuva energia :: Q = (m_\text{alku} - m_\text{loppu})\,c^2
+hajoamisessa vapautuva energia :: Q = (m_\text{alku} - m_\text{loppu})\,c^2
 ```
 missä $m_\text{alku}$ on hajoavan hiukkasen massa ja $m_\text{loppu}$ syntyvien hiukkasten massojen summa (luku *Massavaje ja ytimen sidosenergia*). Hajoaminen voi tapahtua vain, kun $Q > 0$ ja kaikki kolme lukua säilyvät. Nämä ovat välttämättömiä ehtoja mutta eivät aina riittäviä: reaktion pitää myös olla jonkin vuorovaikutuksen välitettävissä, ja muut säilymislait voivat silti estää sen. Hiukkasten massat ilmoitetaan yksikössä $\tfrac{\text{MeV}}{c^2}$, jolloin $c^2$ supistuu ja $Q$ saadaan suoraan megaelektronivoltteina.
 
@@ -321,7 +321,7 @@ Toinen virhe on ajatella, että antiaineella on negatiivinen massa tai että se 
 ## Tiivistelmä
 - Standardimallin perushiukkaset ovat kuusi kvarkkia, kuusi leptonia, välittäjähiukkaset ja Higgsin bosoni. Tavallinen aine koostuu kvarkeista $u$ ja $d$ sekä elektroneista.
 - Kvarkin varaus on $+\tfrac{2}{3}e$ tai $-\tfrac{1}{3}e$. Baryoni on kolme kvarkkia (protoni $uud$, neutroni $udd$), mesoni kvarkki ja antikvarkki. Vapaita kvarkkeja ei havaita.
-- Perusvuorovaikutukset ja niiden välittäjät: vahva (gluoni), sähkömagneettinen (fotoni), heikko ($W^\pm$, $Z^0$) ja gravitaatio (hypoteettinen gravitoni).
+- Perusvuorovaikutukset ja niiden välittäjät: vahva (gluoni), sähkömagneettinen (fotoni), heikko ($W^\pm$, $Z^0$) ja gravitaatio, joka ei kuulu standardimalliin (gravitoni on hypoteettinen).
 - Higgsin kenttä antaa massan $W$- ja $Z$-bosoneille, kvarkeille ja varatuille leptoneille. Sen kvantti Higgsin bosoni löydettiin CERNissä vuonna 2012.
 - Antihiukkasella on sama massa ja vastakkainen varaus. Hiukkanen ja antihiukkanen voivat annihiloitua säteilyksi.
 - Varaus säilyy aina. Tavanomaisissa hiukkasreaktioissa säilyvät myös baryoniluku ja kokonaisleptoniluku. Hajoaminen vaatii lisäksi, että $Q = (m_\text{alku} - m_\text{loppu})\,c^2 > 0$. Ehdot ovat välttämättömiä, eivät aina riittäviä.

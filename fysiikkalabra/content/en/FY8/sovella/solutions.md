@@ -51,7 +51,7 @@ The second excited state decays in only about $0.7\,\text{s}$, so many atoms emi
 
 The claim is false: the energy $0.83\,\text{eV}$ of a $1500\,\text{nm}$ photon is smaller than $1.12\,\text{eV}$.
 
-More intense radiation brings more photons to the sensor, but none of them raises an electron to the conduction band, so the pixel detects nothing.
+More intense radiation brings more photons to the sensor, but none of them raises an electron to the conduction band, so the pixel detects nothing. This holds at ordinary intensities, where an electron receives energy from one photon at a time.
 **Reasonableness:** The limit $1.1\,\mu\text{m}$ is in the near infrared, and silicon sensors are indeed also used to photograph the near infrared. The threshold is the same idea as in the photoelectric effect: what matters is the energy of a single photon, not the intensity of the light.
 
 ### Hyväksytään myös
@@ -89,7 +89,7 @@ Atomic masses include the electrons: a plutonium atom has $94$ electrons, a uran
 **Formula:** $$\begin{aligned} P &= AQ \\ A &= \dfrac{P}{Q} \\ A &= \lambda N \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \\ N &= \dfrac{A}{\lambda} \\ m &= N m_\text{Pu} \end{aligned}$$
 **Conversions:** $Q = 5.594 \cdot 10^{6} \cdot 1.602 \cdot 10^{-19}\,\text{J} = 8.961 \cdot 10^{-13}\,\text{J}$. $T_{1/2} = 87.7 \cdot 365.25 \cdot 24 \cdot 3600\,\text{s} = 2.768 \cdot 10^{9}\,\text{s}$. $$\begin{aligned} m_\text{Pu} &= 238.049560 \\ &\cdot 1.66054 \cdot 10^{-27}\,\text{kg} \\ &= 3.953 \cdot 10^{-25}\,\text{kg} \end{aligned}$$.
 **Substitution:** $A = \dfrac{2000\,\text{W}}{8.961 \cdot 10^{-13}\,\text{J}} = 2.232 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, $\lambda = \dfrac{0.6931}{2.768 \cdot 10^{9}\,\text{s}} = 2.505 \cdot 10^{-10}\,\tfrac{1}{\text{s}}$, $N = \dfrac{2.232 \cdot 10^{15}\,\tfrac{1}{\text{s}}}{2.505 \cdot 10^{-10}\,\tfrac{1}{\text{s}}} = 8.911 \cdot 10^{24}$ and $m = 8.911 \cdot 10^{24} \cdot 3.953 \cdot 10^{-25}\,\text{kg} = 3.52\,\text{kg}$. The plutonium in the plutonium dioxide is $4.8\,\text{kg} \cdot \dfrac{238}{238 + 2 \cdot 16} = 4.23\,\text{kg}$, so the fraction is $3.52\,\text{kg} : 4.23\,\text{kg} = 0.83$.
-**Answer:** The generator must contain about $m \approx 3.5\,\text{kg}$ of plutonium-238, two significant figures like the mass of the fuel and the power. This is about $83\,\%$ of the plutonium of the generator.
+**Answer:** The generator must contain about $m \approx 3.5\,\text{kg}$ of plutonium-238, two significant figures like the mass of the fuel. This is about $83\,\%$ of the plutonium of the generator.
 **Reasonableness:** The fraction is below $100\,\%$, as it should be: in production other isotopes of plutonium come along with plutonium-238, and part of the plutonium-238 has decayed before the launch. The result also agrees with the known figure: plutonium-238 produces heat at about $2000\,\text{W} : 3520\,\text{g} \approx 0.57\,\tfrac{\text{W}}{\text{g}}$.
 
 ### c)
@@ -374,7 +374,7 @@ For the near points the source and the tube should be fixed on a stand where the
 ### d)
 **Given:** $K = 3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}$ and $d = 1.3\,\text{cm}$ of part b, background $R_\text{b} = 22.4\,\tfrac{1}{\text{min}}$, dose rate $3.0\,\mu\text{Sv/h}$ at $10\,\text{cm}$
 **Find:** the distance $r$ at which the net count rate equals that of the background, and an evaluation of the reasoning
-**Principle:** According to the model of part b the net count rate decreases like $\tfrac{1}{(r + d)^2}$. We set it equal to the count rate of the background. The dose rate of a point source decreases in the same way with the square of the distance, so it can be estimated for the same distance.
+**Principle:** According to the model of part b the net count rate decreases like $\tfrac{1}{(r + d)^2}$. We set it equal to the count rate of the background. The dose rate of a point source decreases in the same way with the square of the distance when air hardly attenuates the radiation, so it can be estimated for the same distance.
 **Formula:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{b} \\ \dfrac{K}{(r + d)^2} &= R_\text{b} \\ r &= \sqrt{\dfrac{K}{R_\text{b}}} - d \end{aligned}$$, and the dose rate $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
 **Conversions:** Not needed.
 **Substitution:** $r = \sqrt{\dfrac{3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}}{22.4\,\tfrac{1}{\text{min}}}} - 1.3\,\text{cm} = 37.5\,\text{cm} - 1.3\,\text{cm} = 36.2\,\text{cm}$ and $H = 3.0\,\mu\text{Sv/h} \cdot \left(\dfrac{10\,\text{cm}}{36.2\,\text{cm}}\right)^2 = 0.23\,\mu\text{Sv/h}$

@@ -5,6 +5,6 @@
   },
   {
     "q": "Natriumlevyn irrotustyö on $W = 2{,}36\\,\\text{eV}$. Levyä valaistaan keltaisella valolla, $\\lambda = 590\\,\\text{nm}$, eikä elektroneja irtoa. Kumpi auttaa: keltaisen valon kirkastaminen vai vaihtaminen siniseen valoon, $\\lambda = 470\\,\\text{nm}$? Miksi?",
-    "a": "Sininen valo. Yksi elektroni saa yhden fotonin energian. Keltaisen valon fotonin energia $2{,}10\\,\\text{eV}$ on pienempi kuin irrotustyö. Kirkastaminen tuo siis vain lisää fotoneja, joiden energia on liian pieni. Sinisen valon fotonin energia $2{,}64\\,\\text{eV}$ on suurempi kuin $2{,}36\\,\\text{eV}$, joten elektroneja irtoaa. Taajuus ratkaisee, irtoaako elektroneja. Saman värin kirkastaminen lisää vain irtoavien elektronien määrää, kun elektroneja irtoaa."
+    "a": "Sininen valo. Yksi elektroni saa yhden fotonin energian. Keltaisen valon fotonin energia $2{,}10\\,\\text{eV}$ on pienempi kuin irrotustyö. Kirkastaminen tuo siis vain lisää fotoneja, joiden energia on liian pieni. Sinisen valon fotonin energia $2{,}64\\,\\text{eV}$ on suurempi kuin $2{,}36\\,\\text{eV}$, joten elektroneja irtoaa. Taajuus ratkaisee, irtoaako elektroneja. Saman värin kirkastaminen lisää vain sekunnissa irtoavien elektronien määrää, kun elektroneja irtoaa."
   }
 ]

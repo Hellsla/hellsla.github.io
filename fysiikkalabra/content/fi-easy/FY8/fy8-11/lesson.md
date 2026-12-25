@@ -11,7 +11,7 @@
 ### Raskaat ytimet jakautuvat, kevyet yhtyvät
 Luvussa *Massavaje ja ytimen sidosenergia* ytimen sidosenergia laskettiin massavajeesta. Kun sidosenergia jaetaan nukleonien määrällä, saadaan **sidosenergia nukleonia kohti** $\tfrac{E_\text{B}}{A}$. Nukleoni on protoni tai neutroni. Sidosenergia nukleonia kohti kertoo, kuinka tiukasti ytimen protonit ja neutronit ovat keskimäärin sitoutuneet toisiinsa. Kuvaajan huippu on raudan ja nikkelin kohdalla, noin $8{,}8\,\text{MeV}$. Energiaa vapautuu aina, kun ydinreaktion tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden. Siksi raskas ydin voi vapauttaa energiaa jakautumalla kahdeksi keskiraskaaksi ytimeksi. Myös kevyet ytimet voivat vapauttaa energiaa yhtymällä raskaammaksi ytimeksi. Molemmissa reaktioissa siirrytään kuvaajalla ylöspäin, ja se näkyy massan pienenemisenä.
 
-<svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina massaluvun funktiona. Massaluku on nollasta 240:een. Pisteet on laskettu atomimassoista: deuterium 1,1, helium-4 7,1, hiili-12 7,7, rauta-56 8,8, krypton-92 8,5, barium-141 8,3 ja uraani-235 7,6 megaelektronivolttia. Käyrä nousee jyrkästi kevyillä ytimillä. Se on korkeimmillaan raudan kohdalla ja laskee loivasti raskaita ytimiä kohti. Vasemmalla nuoli kulkee kevyistä ytimistä viistosti oikealle ylöspäin kohti huippua: fuusio. Oikealla nuoli kulkee uraanista viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio." style="max-width:100%;font-size:24px">
+<svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina massaluvun funktiona. Massaluku on nollasta 240:een. Pisteet on laskettu atomimassoista: deuterium 1,1, helium-4 7,1, hiili-12 7,7, rauta-56 8,8, krypton-92 8,5, barium-141 8,3 ja uraani-235 7,6 megaelektronivolttia. Käyrä nousee jyrkästi kevyillä ytimillä. Se on korkeimmillaan raudan ja nikkelin kohdalla ja laskee loivasti raskaita ytimiä kohti. Vasemmalla nuoli kulkee kevyistä ytimistä viistosti oikealle ylöspäin kohti huippua: fuusio. Oikealla nuoli kulkee uraanista viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio." style="max-width:100%;font-size:24px">
   <line x1="163.5" y1="318" x2="163.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="230.5" y1="318" x2="230.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="298" y1="318" x2="298" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -76,7 +76,7 @@ Luvussa *Massavaje ja ytimen sidosenergia* ytimen sidosenergia laskettiin massav
 ```pysahdy
 Miksi rauta-56-ytimen halkaiseminen tai kahden rauta-56-ytimen yhdistäminen ei vapauta energiaa?
 ---
-Rauta-56 on kuvaajan huipulla. Kun se halkaistaan tai yhdistetään toisen rautaytimen kanssa, tuotteet ovat kuvaajalla alempana ja niiden nukleonit ovat heikommin sidottuja. Reaktio tarvitsee energiaa eikä vapauta sitä.
+Rauta-56 on aivan kuvaajan huipun lähellä. Kun se halkaistaan tai yhdistetään toisen rautaytimen kanssa, tuotteet ovat kuvaajalla alempana ja niiden nukleonit ovat heikommin sidottuja. Reaktio tarvitsee energiaa eikä vapauta sitä.
 ```
 
 ### Fissio
@@ -123,7 +123,7 @@ $N_2 = 1000 \cdot 0{,}8^2 = 640$. Neutroneja on joka sukupolvessa vähemmän, jo
 ```
 
 ### Ydinreaktori
-**Ydinreaktori** on laite, jossa ketjureaktio pidetään hallitusti kriittisenä, $k = 1$. Polttoaineena on uraanidioksidia, jossa uraani-235:n osuutta on kasvatettu eli rikastettu luonnon $0{,}7\,\%$:sta noin $3$–$5\,\%$:iin. Fissiossa syntyvät neutronit ovat nopeita, mutta uraani-235 jakautuu paljon todennäköisemmin hitaan neutronin osuessa. Siksi reaktorissa on **hidastinta**, kevytvesireaktorissa tavallista vettä: neutronit menettävät energiaansa törmäillessään vesimolekyylien vetyytimiin. Sama vesi toimii jäähdytteenä, joka kuljettaa lämmön pois. **Säätösauvat** sisältävät ainetta, kuten booria, joka absorboi neutroneja. Kun sauvoja työnnetään syvemmälle, kasvukerroin pienenee.
+**Ydinreaktori** on laite, jossa ketjureaktio pidetään hallitusti kriittisenä, $k = 1$. Polttoaineena on uraanidioksidia, jossa uraani-235:n osuutta on kasvatettu eli rikastettu luonnon $0{,}7\,\%$:sta noin $3$–$5\,\%$:iin. Fissiossa syntyvät neutronit ovat nopeita, mutta uraani-235 jakautuu paljon todennäköisemmin hitaan neutronin osuessa. Siksi reaktorissa on **hidastinta**, kevytvesireaktorissa tavallista vettä: neutronit menettävät energiaansa törmäillessään vesimolekyylien vety-ytimiin. Sama vesi toimii jäähdytteenä, joka kuljettaa lämmön pois. **Säätösauvat** sisältävät ainetta, kuten booria, joka absorboi neutroneja. Kun sauvoja työnnetään syvemmälle, kasvukerroin pienenee.
 
 Reaktoria pystytään säätämään, koska pieni osa neutroneista vapautuu vasta sekuntien kuluttua. Uraani-235:llä tämä osuus on noin $0{,}65\,\%$. Nämä **viivästyneet neutronit** vapautuvat fissiotuotteiden hajoamisesta. Ne hidastavat ketjun muutoksia niin paljon, että säätösauvat ehtivät reagoida. Ydinvoimalassa reaktorin lämpö tuottaa höyryä, joka pyörittää turbiinia ja generaattoria kuten muissakin lämpövoimaloissa.
 

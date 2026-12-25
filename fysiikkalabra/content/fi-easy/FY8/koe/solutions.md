@@ -1,7 +1,7 @@
 ## fy8-k1
 
 ### a)
-**Perustelu:** Valosähköisessä ilmiössä yksi fotoni irrottaa yhden elektronin. Elektronin suurin liike-energia on $E_\text{k,max} = hf - W$. Se riippuu vain taajuudesta ja irrotustyöstä. Se ei riipu intensiteetistä. Kun intensiteetti kaksinkertaistuu, fotoneja tulee kaksi kertaa niin paljon sekunnissa. Siksi myös irtoavia elektroneja on kaksi kertaa niin paljon.
+**Perustelu:** Valosähköisessä ilmiössä yksi fotoni irrottaa yhden elektronin. Elektronin suurin liike-energia on $E_\text{k,max} = hf - W$. Se riippuu vain taajuudesta ja irrotustyöstä. Se ei riipu intensiteetistä. Kun intensiteetti kaksinkertaistuu, fotoneja tulee kaksi kertaa niin paljon sekunnissa. Siksi myös irtoavia elektroneja on sekunnissa kaksi kertaa niin paljon.
 
 Vaihtoehto, jossa liike-energia kaksinkertaistuu, perustuu virheelliseen käsitykseen. Siinä luullaan, että kirkkaampi valo antaa jokaiselle elektronille enemmän energiaa. Energia kasvaisi vain, jos taajuus kasvaisi.
 
@@ -30,7 +30,7 @@ Suhde $3{,}0$ syntyy, jos luulee energian olevan verrannollinen lukuun $\tfrac{1
 Arvo $1{,}3\,\text{V}$ syntyy, kun suhde käännetään väärinpäin. Arvo $4{,}0\,\text{V}$ syntyy, kun suhde korotetaan toiseen potenssiin ($1{,}9\,\text{V} \cdot 1{,}44^2 \approx 4{,}0\,\text{V}$). Riippuvuus on kuitenkin suoraan käänteinen. Arvo $1{,}9\,\text{V}$ on punaisen LEDin kynnysjännite. Se pätisi vain, jos aallonpituus ei vaikuttaisi.
 
 ### f)
-**Perustelu:** Stimuloidussa emissiossa virittyneen atomin ohi kulkee fotoni, jonka energia vastaa siirtymää. Se saa atomin siirtymään alemmalle tasolle ja lähettämään toisen fotonin. Uusi fotoni on samassa vaiheessa, sillä on sama taajuus ja se kulkee samaan suuntaan. Näin syntyy koherenttia, yhdensuuntaista laservaloa. Koherentti tarkoittaa, että aallot ovat samassa vaiheessa.
+**Perustelu:** Stimuloidussa emissiossa virittyneen atomin ohi kulkee fotoni, jonka energia vastaa siirtymää. Se saa atomin siirtymään alemmalle tasolle ja lähettämään toisen fotonin. Uusi fotoni on samassa vaiheessa, sillä on sama taajuus ja se kulkee samaan suuntaan. Myös sen polarisaatio eli sähkökentän värähtelysuunta on sama. Näin syntyy koherenttia, yhdensuuntaista laservaloa. Koherentti tarkoittaa, että aaltojen vaihe-ero pysyy samana.
 
 Absorptio ja satunnaisiin suuntiin tapahtuva spontaani emissio kuvaavat tavallista valonlähdettä. Fotoni ei myöskään jakaudu kahdeksi. Uuden fotonin energia tulee atomilta, joka luovuttaa koko siirtymän energian. Molemmilla fotoneilla on siis koko siirtymän energia $hf$.
 
@@ -281,7 +281,7 @@ Vahva vuorovaikutus ei muuta kvarkin lajia. Suunta $\text{u} \to \text{d}$ olisi
 **Periaate:** Jos malli $eU_\text{k} = hf$ pitäisi täsmälleen, suora kulkisi origon kautta. Jos systemaattinen virhe vaikuttaa kaikkiin mittauksiin yhtä paljon, se siirtää suoraa mutta ei muuta sen kulmakerrointa.
 **Mallivastaus:** Mitatut kynnysjännitteet ovat kaikilla väreillä $0{,}02$–$0{,}07\,\text{V}$ pienempiä kuin malli $\tfrac{hf}{e}$ ennustaa. Siksi suora leikkaa pystyakselin alapuolelta ($-0{,}1\,\text{V}$).
 
-Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa energia-aukkoa vastaavalla energialla. Se on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa. Poikkeama kuitenkin vaihtelee värin mukaan. Siksi kulmakerroin ja $h$ poikkeavat hieman mallista.
+Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa likimain energia-aukkoa vastaavalla energialla. Se on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa. Poikkeama kuitenkin vaihtelee värin mukaan. Siksi kulmakerroin ja $h$ poikkeavat hieman mallista.
 
 ### Yleisiä virheitä
 - Kuvaajaan laitetaan aallonpituus taajuuden sijasta. Silloin pisteet eivät ole suoralla.
@@ -387,7 +387,7 @@ Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa energia
 ### b)
 **Annettu:** a-kohdan käyrä, alkuarvo $N_0 \approx 800$
 **Kysytty:** puoliintumisaika $T_{1/2}$
-**Periaate:** Puoliintumisaika on aika, jossa hajoamisten määrä (ja aktiivisuus) puolittuu. Eksponentiaalisessa laissa se on sama alkuhetkestä riippumatta.
+**Periaate:** Puoliintumisaika on aika, jossa ytimistä hajoaa keskimäärin puolet. Silloin myös aktiivisuus puolittuu. Eksponentiaalisessa laissa se on sama alkuhetkestä riippumatta.
 **Kuvaajan lukeminen:** Käyrä on arvossa $400$ noin ajanhetkellä $3{,}2\,\text{min}$. Tarkistus: arvo $200$ saavutetaan noin kohdassa $6{,}4\,\text{min}$. Kahden puolittumisen aika on siis $2 \cdot 3{,}2\,\text{min}$.
 **Kaava:** $N(T_{1/2}) = \dfrac{N_0}{2}$
 **Muunnokset:** Ei tarvita. Aika luetaan suoraan minuutteina.
@@ -508,7 +508,7 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 
 ### d)
 **Kysytty:** orbitaalin merkitys ja energioiden kvantittuminen
-**Periaate:** Aaltomekaanisessa mallissa elektronia kuvataan aaltomaisella tilalla. Tilan neliö kertoo löytymistodennäköisyyden. Atomiin rajoitettu aalto on seisova aalto.
+**Periaate:** Aaltomekaanisessa mallissa elektronia kuvataan aaltofunktiolla. Aaltofunktion itseisarvon neliö kertoo todennäköisyystiheyden, eli sen, mistä kohdista elektroni löytyy todennäköisimmin. Atomiin rajoitettu aalto on seisova aalto.
 **Mallivastaus:** Orbitaali on ytimen ympärillä oleva alue, jossa elektroni löytyy suurella todennäköisyydellä, esimerkiksi $90\,\%$. Se ei ole rata. Toisin kuin Bohrin mallissa, elektronilla ei ole tarkkaa paikkaa ja nopeutta samaan aikaan.
 
 Ytimen ympärille rajoitettu elektronin tila on seisova aalto. Atomiin mahtuvat vain tietyt seisovat aallot. Jokaista sallittua seisovaa aaltoa vastaa tietty energia. Siksi atomin energiat ovat erillisiä eli kvantittuneita. Ne eivät ole jatkuvia.
@@ -617,7 +617,7 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto. Atomiin mahtuvat 
 ### d)
 **Annettu:** $\dot{H}_0 = 160\,\mu\text{Sv/h}$ etäisyydellä $1{,}0\,\text{m}$, etäisyys $3{,}0\,\text{m}$, oleskelu $2000\,\text{h/a}$, raja $1\,\text{mSv/a}$, $\mu = 0{,}114\,\text{mm}^{-1}$
 **Kysytty:** lyijylevyn paksuus $d$
-**Periaate:** Sallittu annosnopeus saadaan vuosirajasta ja oleskeluajasta. Ilman suojaa annosnopeus pienenee etäisyyden neliön käänteisluvun mukaan. Lyijy vaimentaa annosnopeutta eksponentiaalisesti, kunnes se on sallittu.
+**Periaate:** Sallittu annosnopeus saadaan vuosirajasta ja oleskeluajasta. Ilman suojaa pienen lähteen annosnopeus pienenee etäisyyden neliön käänteisluvun mukaan. Lyijy vaimentaa annosnopeutta eksponentiaalisesti, kunnes se on sallittu.
 **Kaava:** Etäisyys on kolminkertainen ($r = 3r_0$), joten $$\begin{aligned} \dot{H}_\text{ilman} &= \dot{H}_0 \cdot \dfrac{r_0^2}{r^2} = \dfrac{\dot{H}_0}{9} \\ \dot{H} &= \dot{H}_\text{ilman}\, e^{-\mu d} \\ \dot{H} &= \dfrac{\dot{H}_0}{9}\, e^{-\mu d} \\ e^{\mu d} &= \dfrac{\dot{H}_0 / 9}{\dot{H}} \\ d &= \dfrac{1}{\mu} \ln \dfrac{\dot{H}_0 / 9}{\dot{H}} \end{aligned}$$ Tässä $\dot{H}$ on sallittu annosnopeus.
 **Muunnokset:** $1\,\text{mSv} = 1000\,\mu\text{Sv}$
 **Sijoitus:** $\dot{H} = \dfrac{1000\,\mu\text{Sv}}{2000\,\text{h}} = 0{,}5\,\mu\text{Sv/h}$ ja ilman suojaa $\dot{H}_0 / 9 = \dfrac{160\,\mu\text{Sv/h}}{9} = 17{,}8\,\mu\text{Sv/h}$. Siis $d = \dfrac{1}{0{,}1137\,\text{mm}^{-1}} \ln\dfrac{17{,}8}{0{,}5} = \dfrac{3{,}57}{0{,}1137\,\text{mm}^{-1}} \approx 31{,}4\,\text{mm}$

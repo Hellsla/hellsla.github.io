@@ -69,7 +69,7 @@ def painotus():
 
 def etaisyys():
     """Kaava, the inverse-square law: rays from a point source through 1, 4 and 9 squares at r, 2r and 3r."""
-    f = Fig("fy813-etaisyys", 384, "Kaavakuva etäisyyden neliölaista. Vasemmalla pistemäinen säteilylähde, josta neljä "
+    f = Fig("fy813-etaisyys", 384, "Kaavakuva etäisyyden neliölaista. Vasemmalla pistemäinen säteilylähde, josta kaksi "
             "säderajaa leviää oikealle. Etäisyydellä r säteet kulkevat yhden ruudun läpi, etäisyydellä 2 r saman "
             "säteilyn on jakauduttava 2 kertaa 2 eli neljälle samankokoiselle ruudulle ja etäisyydellä 3 r 3 kertaa 3 eli "
             "yhdeksälle ruudulle. Yhden ruudun läpi kulkee siis 2 r:n etäisyydellä neljäsosa ja 3 r:n etäisyydellä "

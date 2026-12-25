@@ -11,7 +11,7 @@
 ### The smallest building blocks of matter
 An atom consists of a nucleus and electrons, and the nucleus of protons and neutrons (chapter *The atomic nucleus and radioactive decay*). However, the proton and the neutron are not elementary particles: each is made of three **quarks**. No size has been measured for the electron or the quarks: experiments show that they are smaller than about $10^{-18}\,\text{m}$. They are called **fundamental particles**, or elementary particles. The **Standard Model** of particle physics is the theory that tells which fundamental particles exist and how they interact. It is one of the most precisely tested theories in physics.
 
-<svg data-fig="skaalat" viewBox="0 0 600 330" role="img" aria-label="Schematic figure, not to scale: three magnifications from left to right. On the left an atom, about 10 to the power minus 10 metres: a light blue electron cloud with five blue electrons and a small nucleus in the middle. In the middle the nucleus magnified, about 10 to the power minus 14 metres: red protons and grey neutrons packed tightly together. On the right one proton magnified, about 10 to the power minus 15 metres: inside it three quarks u, u and d with spring-like lines of gluons between them. Quarks and electrons are smaller than about 10 to the power minus 18 metres." style="max-width:100%;font-size:24px">
+<svg data-fig="skaalat" viewBox="0 0 600 330" role="img" aria-label="Schematic figure, not to scale: three magnifications from left to right. On the left an atom, about 10 to the power minus 10 metres: a light blue electron cloud with five blue electrons and a small nucleus in the middle. In the middle the nucleus magnified, about 10 to the power minus 14 metres: red protons and grey neutrons packed tightly together. On the right one proton magnified, about 10 to the power minus 15 metres: inside it three quarks u, u and d with spring-like lines of gluons between them." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-15-skaalat.webp" x="2.5" y="0" width="597" height="338.3" preserveAspectRatio="none"/>
   <foreignObject x="450" y="106.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$u$</div></foreignObject>
   <foreignObject x="516" y="106.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$u$</div></foreignObject>
@@ -99,7 +99,7 @@ The particles fall into three **generations**. All ordinary matter is made of th
 </svg>
 
 ### Hadrons are made of quarks
-Particles made of quarks are called **hadrons**. A hadron of three quarks is a **baryon**: the proton is $uud$ and the neutron $udd$. The charge of a hadron is the sum of the charges of its quarks. The charge of the proton is $+\tfrac{2}{3}e + \tfrac{2}{3}e - \tfrac{1}{3}e = +e$ and that of the neutron is $+\tfrac{2}{3}e - \tfrac{1}{3}e - \tfrac{1}{3}e = 0$. A hadron made of a quark and an antiquark is a **meson**, for example the pion $\pi^+ = u\bar{d}$. The fractional charges of the quarks always fit together so that the charge of a hadron is a whole-number multiple of the elementary charge.
+Particles made of quarks are called **hadrons**. A hadron of three quarks is a **baryon**: the proton is $uud$ and the neutron $udd$. These are their so-called valence quarks; inside there are also gluons and short-lived quark–antiquark pairs (sea quarks). The charge of a hadron is the sum of the charges of its quarks. The charge of the proton is $+\tfrac{2}{3}e + \tfrac{2}{3}e - \tfrac{1}{3}e = +e$ and that of the neutron is $+\tfrac{2}{3}e - \tfrac{1}{3}e - \tfrac{1}{3}e = 0$. A hadron made of a quark and an antiquark is a **meson**, for example the pion $\pi^+ = u\bar{d}$. The fractional charges of the quarks always fit together so that the charge of a hadron is a whole-number multiple of the elementary charge.
 
 A free quark has never been observed. The strong interaction keeps the quarks inside a hadron: when one tries to pull a quark out, the energy spent on the work creates new quark–antiquark pairs, and hadrons, not single quarks, come out of the collision.
 
@@ -145,12 +145,12 @@ The reverse phenomenon is **pair production**: close to an atomic nucleus a phot
 </svg>
 
 ### The four fundamental interactions
-All known forces can be traced back to four **fundamental interactions**. According to the Standard Model, an interaction is carried by **mediator particles** (force-carrier particles): particles emit and absorb mediator particles, and this changes their state of motion.
+All known forces can be traced back to four **fundamental interactions**. The Standard Model describes three of them: the strong, the electromagnetic and the weak. According to it, an interaction is carried by **mediator particles** (force-carrier particles): particles emit and absorb mediator particles, and this changes their state of motion.
 
 - **strong**: mediator the gluon $g$, acts on quarks
 - **electromagnetic**: mediator the photon $\gamma$, acts on charged particles
 - **weak**: mediators $W^+$, $W^-$ and $Z^0$, acts on quarks and leptons
-- **gravitational**: mediator the graviton (hypothetical), acts on everything
+- **gravitational**: acts on everything; not part of the Standard Model, and the proposed mediator, the graviton, has not been observed (hypothetical)
 
 The range of the electromagnetic interaction and of gravity is unlimited. The strong interaction reaches only about $10^{-15}\,\text{m}$ and the weak interaction about $10^{-18}\,\text{m}$ (orders of magnitude). The **photon** is the mediator particle of the electromagnetic interaction. When two electrons repel each other, they exchange photons. It is the same particle as the quantum of light (chapter *The photoelectric effect and the photon*), but the photons exchanged in an interaction are not observed as light. The **strong interaction** binds quarks into hadrons and also acts between nucleons in the nucleus. The **weak interaction** can change the type of a quark, and it causes beta decay. **Gravity** is the weakest of the fundamental interactions: the electric repulsive force between two protons is about $10^{36}$ times greater than the gravitational force between them. The mediator of gravity, the graviton, has not been observed, and gravity is not part of the Standard Model.
 
@@ -220,7 +220,7 @@ The table gives the numbers for the particles of this chapter: the proton $p$, n
 ### Energy decides whether a particle can decay
 A particle can decay on its own only into lighter particles. The energy released in the decay is
 ```kaavat
-energy released in a nuclear reaction :: Q = (m_\text{initial} - m_\text{final})\,c^2
+energy released in a decay :: Q = (m_\text{initial} - m_\text{final})\,c^2
 ```
 where $m_\text{initial}$ is the mass of the decaying particle and $m_\text{final}$ is the sum of the masses of the particles produced (chapter *Mass defect and nuclear binding energy*). The decay can happen only when $Q > 0$ and all three numbers are conserved. These are necessary but not always sufficient conditions: the reaction must also be mediated by some interaction, and other conservation laws can still prevent it. The masses of particles are given in the unit $\tfrac{\text{MeV}}{c^2}$, so $c^2$ cancels and $Q$ comes out directly in megaelectronvolts.
 
@@ -323,7 +323,7 @@ Another mistake is to think that antimatter has negative mass or is somehow "opp
 ## Summary
 - The fundamental particles of the Standard Model are six quarks, six leptons, the mediator particles and the Higgs boson. Ordinary matter is made of the quarks $u$ and $d$ and of electrons.
 - The charge of a quark is $+\tfrac{2}{3}e$ or $-\tfrac{1}{3}e$. A baryon is three quarks (proton $uud$, neutron $udd$), a meson a quark and an antiquark. Free quarks are not observed.
-- The fundamental interactions and their mediators: strong (gluon), electromagnetic (photon), weak ($W^\pm$, $Z^0$) and gravitational (the hypothetical graviton).
+- The fundamental interactions and their mediators: strong (gluon), electromagnetic (photon), weak ($W^\pm$, $Z^0$) and gravitational, which is not part of the Standard Model (the graviton is hypothetical).
 - The Higgs field gives mass to the $W$ and $Z$ bosons, the quarks and the charged leptons. Its quantum, the Higgs boson, was discovered at CERN in 2012.
 - An antiparticle has the same mass and the opposite charge. A particle and an antiparticle can annihilate into radiation.
 - The charge is always conserved. In ordinary particle reactions the baryon number and the total lepton number are also conserved. A decay further requires $Q = (m_\text{initial} - m_\text{final})\,c^2 > 0$. The conditions are necessary, not always sufficient.

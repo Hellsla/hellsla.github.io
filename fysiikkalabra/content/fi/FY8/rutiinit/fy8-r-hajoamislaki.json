@@ -12,7 +12,7 @@
    "kuva_alt": "Kuvaaja: FDG-ruiskun aktiivisuus A (MBq) ajan t (min) funktiona. Käyrä laskee yhä loivemmin. Se alkaa arvosta 480 MBq, on 240 MBq kohdassa 110 min, 120 MBq kohdassa 220 min ja 60 MBq kohdassa 330 min.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{min}$, $T_{1/2}=110\\,\\text{min}$ ja kuvaaja. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
-    "**Periaate.** Jokaisella fluori-18-ytimellä on sama hajoamistodennäköisyys aikayksikössä. Siksi aktiivisuus puolittuu aina samassa ajassa, puoliintumisajassa $T_{1/2}$. **Kuvaajan lukeminen:** käyrä alkaa arvosta $A_0=480\\,\\text{MBq}$.",
+    "**Periaate.** Jokaisella fluori-18-ytimellä on sama hajoamistodennäköisyys aikayksikköä kohti. Siksi aktiivisuus puolittuu aina samassa ajassa, puoliintumisajassa $T_{1/2}$. **Kuvaajan lukeminen:** käyrä alkaa arvosta $A_0=480\\,\\text{MBq}$.",
     "**Kaava.** $A=A_0\\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$",
     "**Muunnokset.** Ei tarvita: $t$ ja $T_{1/2}$ ovat molemmat minuutteina, joten suhde $t/T_{1/2}$ on paljas luku.",
     "**Sijoitus.** $\\begin{aligned}A&=480\\,\\text{MBq}\\\\&\\quad\\cdot\\left(\\tfrac{1}{2}\\right)^{ {{t}}\\,\\text{min}/110\\,\\text{min}}\\end{aligned}$",

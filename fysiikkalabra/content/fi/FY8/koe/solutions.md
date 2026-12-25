@@ -1,7 +1,7 @@
 ## fy8-k1
 
 ### a)
-**Perustelu:** Valosähköisessä ilmiössä yksi fotoni irrottaa yhden elektronin. Elektronin suurin liike-energia on $E_\text{k,max} = hf - W$, joka riippuu vain taajuudesta ja irrotustyöstä, ei intensiteetistä. Intensiteetin kaksinkertaistaminen tarkoittaa kaksi kertaa niin monta fotonia sekunnissa, joten myös irtoavia elektroneja on kaksi kertaa niin paljon. Vaihtoehto, jossa liike-energia kaksinkertaistuu, perustuu virheelliseen käsitykseen, että kirkkaampi valo antaa jokaiselle elektronille enemmän energiaa; energia kasvaisi vain taajuuden kasvaessa.
+**Perustelu:** Valosähköisessä ilmiössä yksi fotoni irrottaa yhden elektronin. Elektronin suurin liike-energia on $E_\text{k,max} = hf - W$, joka riippuu vain taajuudesta ja irrotustyöstä, ei intensiteetistä. Intensiteetin kaksinkertaistaminen tarkoittaa kaksi kertaa niin monta fotonia sekunnissa, joten myös irtoavia elektroneja on sekunnissa kaksi kertaa niin paljon. Vaihtoehto, jossa liike-energia kaksinkertaistuu, perustuu virheelliseen käsitykseen, että kirkkaampi valo antaa jokaiselle elektronille enemmän energiaa; energia kasvaisi vain taajuuden kasvaessa.
 
 ### b)
 **Perustelu:** Pysäytysjännitteelle $eU_\text{s} = hf - W$, joten kuvaajan suora leikkaa vaaka-akselin kynnystaajuudella $f_0$, jolla $hf_0 = W$. Jatkamalla suoraa kohti jännitettä $0$ saadaan $f_0 \approx 5{,}6 \cdot 10^{14}\,\text{Hz}$, joten $W = hf_0$. Sijoitus:
@@ -26,7 +26,7 @@ Suhde $3{,}0$ syntyy, jos energian luullaan olevan verrannollinen lukuun $\tfrac
 **Perustelu:** Kun $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$, kynnysjännite on kääntäen verrannollinen aallonpituuteen. Sinisen LEDin kynnysjännite on $1{,}9\,\text{V} \cdot \tfrac{650}{450} \approx 2{,}7\,\text{V}$. Lyhyempi aallonpituus tarkoittaa suurempaa fotonin energiaa, joten jännite kasvaa; arvo $1{,}3\,\text{V}$ saadaan kääntämällä suhde väärinpäin. Arvo $4{,}0\,\text{V}$ syntyy, jos suhde korotetaan toiseen potenssiin ($1{,}9\,\text{V} \cdot 1{,}44^2 \approx 4{,}0\,\text{V}$), vaikka riippuvuus on suoraan käänteinen. Arvo $1{,}9\,\text{V}$ on punaisen LEDin kynnysjännite; se pätisi vain, jos aallonpituudella ei olisi vaikutusta.
 
 ### f)
-**Perustelu:** Stimuloidussa emissiossa virittyneen atomin ohi kulkeva fotoni, jonka energia vastaa siirtymää, saa atomin siirtymään alemmalle tasolle ja lähettämään toisen fotonin, joka on samassa vaiheessa, samalla taajuudella ja samaan suuntaan. Tästä kasvaa koherentti, yhdensuuntainen laservalo.
+**Perustelu:** Stimuloidussa emissiossa virittyneen atomin ohi kulkeva fotoni, jonka energia vastaa siirtymää, saa atomin siirtymään alemmalle tasolle ja lähettämään toisen fotonin, joka on samassa vaiheessa, samalla taajuudella, samaan suuntaan ja samalla tavalla polarisoitunut. Tästä kasvaa koherentti, yhdensuuntainen laservalo.
 
 Absorptio ja satunnaisiin suuntiin tapahtuva spontaani emissio kuvaavat tavallista valonlähdettä, ja fotoni ei jakaudu kahdeksi: uuden fotonin energia tulee atomilta, joka luovuttaa koko siirtymän energian, joten molemmilla fotoneilla on koko siirtymän energia $hf$.
 
@@ -271,7 +271,7 @@ Vaihtoehto $16\,\text{h}$ on neljä puoliintumisaikaa, jolloin aktiivisuus on vi
 **Periaate:** Jos malli $eU_\text{k} = hf$ pitäisi täsmälleen, suora kulkisi origon kautta. Systemaattinen virhe, joka vaikuttaa kaikkiin mittauksiin yhtä paljon, siirtää suoraa mutta ei muuta sen kulmakerrointa.
 **Mallivastaus:** Mitatut kynnysjännitteet ovat kaikilla väreillä $0{,}02$–$0{,}07\,\text{V}$ pienempiä kuin malli $\tfrac{hf}{e}$ ennustaa, joten suora leikkaa pystyakselin alapuolelta ($-0{,}1\,\text{V}$).
 
-Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa energia-aukkoa vastaavalla energialla, joka on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa; koska se vaihtelee värin mukaan, kulmakerroin ja $h$ poikkeavat hieman mallista.
+Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa likimain energia-aukkoa vastaavalla energialla, joka on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa; koska se vaihtelee värin mukaan, kulmakerroin ja $h$ poikkeavat hieman mallista.
 
 ### Yleisiä virheitä
 - Kuvaajaan laitetaan aallonpituus taajuuden sijasta, jolloin pisteet eivät ole suoralla.
@@ -377,7 +377,7 @@ Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa energ
 ### b)
 **Annettu:** a-kohdan käyrä, alkuarvo $N_0 \approx 800$
 **Kysytty:** puoliintumisaika $T_{1/2}$
-**Periaate:** Puoliintumisaika on aika, jonka kuluessa hajoamisten määrä (ja aktiivisuus) puolittuu. Eksponentiaalisessa laissa se on sama alkuhetkestä riippumatta.
+**Periaate:** Puoliintumisaika on aika, jonka kuluessa ytimistä hajoaa keskimäärin puolet, jolloin myös aktiivisuus puolittuu. Eksponentiaalisessa laissa se on sama alkuhetkestä riippumatta.
 **Kuvaajan lukeminen:** Käyrä on arvossa $400$ noin ajanhetkellä $3{,}2\,\text{min}$. Tarkistus: arvo $200$ saavutetaan noin $6{,}4\,\text{min}$ kohdalla, joten kahden puolittumisen aika on $2 \cdot 3{,}2\,\text{min}$.
 **Kaava:** $N(T_{1/2}) = \dfrac{N_0}{2}$
 **Muunnokset:** Ei tarvita; aika luetaan suoraan minuutteina.
@@ -498,7 +498,7 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 
 ### d)
 **Kysytty:** orbitaalin merkitys ja energioiden kvantittuminen
-**Periaate:** Aaltomekaanisessa mallissa elektronia kuvataan aaltomaisella tilalla, jonka neliö kertoo löytymistodennäköisyyden. Atomissa rajoitettu aalto on seisova aalto.
+**Periaate:** Aaltomekaanisessa mallissa elektronia kuvataan aaltofunktiolla, jonka itseisarvon neliö kertoo löytymisen todennäköisyystiheyden. Atomissa rajoitettu aalto on seisova aalto.
 **Mallivastaus:** Orbitaali on ytimen ympärillä oleva alue, jossa elektroni löytyy suurella todennäköisyydellä, esimerkiksi $90\,\%$. Se ei ole rata, eikä elektronilla ole tarkkaa paikkaa ja nopeutta samaan aikaan, toisin kuin Bohrin mallissa.
 
 Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt seisovat aallot mahtuvat atomiin. Jokaista sallittua seisovaa aaltoa vastaa tietty energia, ja siksi atomin energiat ovat erillisiä eli kvantittuneita eivätkä jatkuvia.
@@ -607,7 +607,7 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt se
 ### d)
 **Annettu:** $\dot{H}_0 = 160\,\mu\text{Sv/h}$ etäisyydellä $1{,}0\,\text{m}$, etäisyys $3{,}0\,\text{m}$, oleskelu $2000\,\text{h/a}$, raja $1\,\text{mSv/a}$, $\mu = 0{,}114\,\text{mm}^{-1}$
 **Kysytty:** lyijylevyn paksuus $d$
-**Periaate:** Sallittu annosnopeus saadaan vuosirajasta ja oleskeluajasta. Ilman suojaa annosnopeus pienenee etäisyyden neliön käänteisluvun mukaan, ja lyijy vaimentaa sen sitten eksponentiaalisesti, kunnes annosnopeus on sallittu.
+**Periaate:** Sallittu annosnopeus saadaan vuosirajasta ja oleskeluajasta. Ilman suojaa pienen lähteen annosnopeus pienenee etäisyyden neliön käänteisluvun mukaan, ja lyijy vaimentaa sen sitten eksponentiaalisesti, kunnes annosnopeus on sallittu.
 **Kaava:** Etäisyys on kolminkertainen ($r = 3r_0$), joten $$\begin{aligned} \dot{H}_\text{ilman} &= \dot{H}_0 \cdot \dfrac{r_0^2}{r^2} = \dfrac{\dot{H}_0}{9} \\ \dot{H} &= \dot{H}_\text{ilman}\, e^{-\mu d} \\ \dot{H} &= \dfrac{\dot{H}_0}{9}\, e^{-\mu d} \\ e^{\mu d} &= \dfrac{\dot{H}_0 / 9}{\dot{H}} \\ d &= \dfrac{1}{\mu} \ln \dfrac{\dot{H}_0 / 9}{\dot{H}} \end{aligned}$$ Tässä $\dot{H}$ on sallittu annosnopeus.
 **Muunnokset:** $1\,\text{mSv} = 1000\,\mu\text{Sv}$
 **Sijoitus:** $\dot{H} = \dfrac{1000\,\mu\text{Sv}}{2000\,\text{h}} = 0{,}5\,\mu\text{Sv/h}$ ja ilman suojaa $\dot{H}_0 / 9 = \dfrac{160\,\mu\text{Sv/h}}{9} = 17{,}8\,\mu\text{Sv/h}$; $d = \dfrac{1}{0{,}1137\,\text{mm}^{-1}} \ln\dfrac{17{,}8}{0{,}5} = \dfrac{3{,}57}{0{,}1137\,\text{mm}^{-1}} \approx 31{,}4\,\text{mm}$

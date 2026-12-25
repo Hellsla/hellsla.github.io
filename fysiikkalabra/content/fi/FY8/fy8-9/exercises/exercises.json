@@ -311,7 +311,7 @@
         "data",
         "experiment"
       ],
-      "text": "Taustasäteily mitattiin Geiger-mittarilla ilman näytettä kymmenessä peräkkäisessä $10\\,\\text{s}$:n jaksossa (esimerkkiaineisto). Pulssimäärien summa on $80$. Sen jälkeen mittariin tuotiin radioaktiivinen näyte, ja yhdessä $10\\,\\text{s}$:n jaksossa saatiin $340$ pulssia.\n\na) Laske taustan keskimääräinen pulssimäärä $10\\,\\text{s}$:n jaksossa.\n\nb) Laske näytteen aiheuttama nettopulssitaajuus pulsseina sekunnissa.\n\nc) Pulssimäärän satunnaishajonta on suuruudeltaan $\\pm\\sqrt{N}$. Laske pulssimäärän $340$ suhteellinen hajonta prosentteina ja arvioi, miksi taustan vaihtelu $5$–$11$ pulssia ei muuta nettotulosta merkittävästi.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Taustasäteily mitattiin Geiger-mittarilla ilman näytettä kymmenessä peräkkäisessä $10\\,\\text{s}$:n jaksossa (esimerkkiaineisto). Pulssimäärien summa on $80$. Sen jälkeen mittariin tuotiin radioaktiivinen näyte, ja yhdessä $10\\,\\text{s}$:n jaksossa saatiin $340$ pulssia.\n\na) Laske taustan keskimääräinen pulssimäärä $10\\,\\text{s}$:n jaksossa.\n\nb) Laske näytteen aiheuttama nettopulssitaajuus pulsseina sekunnissa.\n\nc) Pulssimäärän keskihajonta on noin $\\sqrt{N}$, joten tulos ilmoitetaan muodossa $N \\pm \\sqrt{N}$. Laske pulssimäärän $340$ suhteellinen hajonta prosentteina ja arvioi, miksi taustan vaihtelu $5$–$11$ pulssia ei muuta nettotulosta merkittävästi.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "answer": 33.2,
       "unit": "1/s",
       "tolerance": 0.02,

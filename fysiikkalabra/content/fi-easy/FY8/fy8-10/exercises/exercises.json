@@ -40,8 +40,8 @@
     {
       "id": "fy8-10-L1-05",
       "level": 1,
-      "text": "Deuteriumytimen ${}^{2}_{1}\\text{H}$ sidosenergia on $2{,}224\\,\\text{MeV}$. Kuinka suuri on sen massavaje? Käytä arvoa $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$. Anna vastaus yksikössä $10^{-3}\\,\\text{u}$.",
-      "answer": 2.388,
+      "text": "Deuteriumytimen ${}^{2}_{1}\\text{H}$ sidosenergia on $2{,}225\\,\\text{MeV}$. Kuinka suuri on sen massavaje? Käytä arvoa $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$. Anna vastaus yksikössä $10^{-3}\\,\\text{u}$.",
+      "answer": 2.389,
       "unit": "10⁻³ u",
       "tolerance": 0.02
     },
@@ -90,7 +90,7 @@
       "id": "fy8-10-L1-08",
       "level": 1,
       "core": true,
-      "text": "Sidosenergia nukleonia kohti $\\tfrac{E_\\text{B}}{A}$ on suurin rauta-56:n ja nikkeli-62:n ytimillä. Mitä tämä kertoo? (Nukleoni on protoni tai neutroni.)",
+      "text": "Sidosenergia nukleonia kohti $\\tfrac{E_\\text{B}}{A}$ on suurin nikkeli-62:n ytimillä. Rauta-56:lla se on melkein yhtä suuri. Mitä tämä kertoo? (Nukleoni on protoni tai neutroni.)",
       "kind": [
         "concept",
         "reasoning"
@@ -259,7 +259,7 @@
     {
       "id": "fy8-10-L2-07",
       "level": 2,
-      "text": "Rauta-56 on sidosenergiakäyrän huipulla nikkeli-62:n kanssa, noin $8{,}8\\,\\text{MeV}$ nukleonia kohti. Miksi energiaa ei saada yhdistämällä rautaytimiä toisiinsa tai halkaisemalla niitä?",
+      "text": "Rauta-56 on aivan sidosenergiakäyrän huipun lähellä. Suurin arvo on nikkeli-62:lla. Raudan arvo on noin $8{,}8\\,\\text{MeV}$ nukleonia kohti. Miksi energiaa ei saada yhdistämällä rautaytimiä toisiinsa tai halkaisemalla niitä?",
       "kind": [
         "concept",
         "reasoning"
@@ -457,7 +457,7 @@
       "text": "Uraani-235-ydin ${}^{235}\\text{U}$ halkeaa kahdeksi kevyemmäksi ytimeksi. Tehdään tehtävä yksinkertaiseksi. Syntyvien ytimien massaluvut ovat $118$ ja $117$. Vapaita neutroneja ei oteta huomioon. Kummankin syntyvän ytimen sidosenergia nukleonia kohti luetaan kuvaajasta kohdasta $A = 120$. Kuvassa on 32 ytimen sidosenergia nukleonia kohti $\\tfrac{E_\\text{B}}{A}$ massaluvun $A$ funktiona. Kuvaajan voi lukea noin $0{,}1\\,\\text{MeV}$ tarkkuudella.\n\na) Lue kuvaajasta sidosenergia nukleonia kohti uraani-235:lle ja syntyville ytimille.\n\nb) Arvioi halkeamisessa vapautuva energia $Q$. Se on syntyvien ytimien ja alkuperäisen ytimen sidosenergioiden erotus. Vastauslaatikkoon tulee b-kohdan tulos megaelektronivoltteina.\n\nc) Selitä kuvaajan avulla, miksi halkeamisessa vapautuu energiaa. Miksi sama arvio antaisi rauta-56-ytimen halkeamiselle kahdeksi samanlaiseksi ytimeksi negatiivisen tuloksen?",
       "answer": 211.5,
       "unit": "MeV",
-      "tolerance": 0.15
+      "tolerance": 0.25
     }
   ]
 }

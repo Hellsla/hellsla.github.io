@@ -1,7 +1,7 @@
 ## fy8-k1
 
 ### a)
-**Justification:** In the photoelectric effect one photon releases one electron. The maximum kinetic energy of an electron is $E_\text{k,max} = hf - W$, which depends only on the frequency and the work function, not on the intensity. Doubling the intensity means twice as many photons per second, so there are also twice as many emitted electrons. The option in which the kinetic energy doubles is based on the erroneous idea that brighter light gives each electron more energy; the energy would grow only if the frequency grew.
+**Justification:** In the photoelectric effect one photon releases one electron. The maximum kinetic energy of an electron is $E_\text{k,max} = hf - W$, which depends only on the frequency and the work function, not on the intensity. Doubling the intensity means twice as many photons per second, so there are also twice as many emitted electrons per second. The option in which the kinetic energy doubles is based on the erroneous idea that brighter light gives each electron more energy; the energy would grow only if the frequency grew.
 
 ### b)
 **Justification:** For the stopping voltage $eU_\text{s} = hf - W$, so the line of the graph crosses the horizontal axis at the threshold frequency $f_0$, at which $hf_0 = W$. Extending the line towards the voltage $0$ gives $f_0 \approx 5.6 \cdot 10^{14}\,\text{Hz}$, so $W = hf_0$. Substitution:
@@ -26,7 +26,7 @@ The ratio $3.0$ arises if the energy is thought to be proportional to $\tfrac{1}
 **Justification:** When $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$, the threshold voltage is inversely proportional to the wavelength. The threshold voltage of the blue LED is $1.9\,\text{V} \cdot \tfrac{650}{450} \approx 2.7\,\text{V}$. A shorter wavelength means a greater photon energy, so the voltage increases; the value $1.3\,\text{V}$ is obtained by turning the ratio upside down. The value $4.0\,\text{V}$ arises if the ratio is squared ($1.9\,\text{V} \cdot 1.44^2 \approx 4.0\,\text{V}$), although the dependence is directly inverse. The value $1.9\,\text{V}$ is the threshold voltage of the red LED; it would hold only if the wavelength had no effect.
 
 ### f)
-**Justification:** In stimulated emission a photon whose energy corresponds to the transition passes an excited atom and makes the atom move to a lower level and emit another photon, which is in the same phase, with the same frequency and in the same direction. From this grows coherent, parallel laser light.
+**Justification:** In stimulated emission a photon whose energy corresponds to the transition passes an excited atom and makes the atom move to a lower level and emit another photon, which is in the same phase, with the same frequency, in the same direction and with the same polarisation. From this grows coherent, parallel laser light.
 
 Absorption and spontaneous emission in random directions describe an ordinary light source, and a photon does not split into two: the energy of the new photon comes from the atom, which gives up the energy of the whole transition, so both photons have the energy $hf$ of the whole transition.
 
@@ -271,7 +271,7 @@ The option $16\,\text{h}$ is four half-lives, when the activity is still $0.20\,
 **Principle:** If the model $eU_\text{k} = hf$ held exactly, the line would pass through the origin. A systematic error that affects all the measurements equally shifts the line but does not change its slope.
 **Model answer:** The measured threshold voltages are $0.02$–$0.07\,\text{V}$ smaller for all the colours than the model $\tfrac{hf}{e}$ predicts, so the line crosses the vertical axis below the origin ($-0.1\,\text{V}$).
 
-One cause is that the light of an LED is a wide spectrum, and the LED starts to produce light at the energy corresponding to the energy gap, which is smaller than the energy $hf$ of a photon at the peak of the spectrum. If the deviation were constant, it would only shift the line; because it varies with the colour, the slope and $h$ differ slightly from the model.
+One cause is that the light of an LED is a wide spectrum, and the LED starts to produce light at roughly the energy corresponding to the energy gap, which is smaller than the energy $hf$ of a photon at the peak of the spectrum. If the deviation were constant, it would only shift the line; because it varies with the colour, the slope and $h$ differ slightly from the model.
 
 ### Yleisiä virheitä
 - The wavelength is put on the graph instead of the frequency, so the points are not on a line.
@@ -377,7 +377,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 ### b)
 **Given:** the curve of part a, initial value $N_0 \approx 800$
 **Find:** the half-life $T_{1/2}$
-**Principle:** The half-life is the time in which the number of decays (and the activity) halves. In an exponential law it is the same regardless of the starting moment.
+**Principle:** The half-life is the time in which, on average, half of the nuclei decay, so the activity halves too. In an exponential law it is the same regardless of the starting moment.
 **Reading the graph:** The curve is at $400$ at about the moment $3.2\,\text{min}$. Check: the value $200$ is reached at about $6.4\,\text{min}$, so the time of two halvings is $2 \cdot 3.2\,\text{min}$.
 **Formula:** $N(T_{1/2}) = \dfrac{N_0}{2}$
 **Conversions:** Not needed; the time is read directly in minutes.
@@ -498,7 +498,7 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 
 ### d)
 **Find:** the meaning of an orbital and the quantisation of energies
-**Principle:** In the wave-mechanical model the electron is described by a wavelike state whose square tells the probability of finding it. In an atom a confined wave is a standing wave.
+**Principle:** In the wave-mechanical model the electron is described by a wave function, and the square of its absolute value gives the probability density of finding it. In an atom a confined wave is a standing wave.
 **Model answer:** An orbital is a region around the nucleus where the electron is found with a high probability, for example $90\,\%$. It is not an orbit, and the electron does not have an exact position and velocity at the same time, unlike in the Bohr model.
 
 The state of an electron confined around the nucleus is a standing wave, and only certain standing waves fit in the atom. Each allowed standing wave has a certain energy, and so the energies of an atom are discrete, that is, quantised, and not continuous.
@@ -607,7 +607,7 @@ The state of an electron confined around the nucleus is a standing wave, and onl
 ### d)
 **Given:** $\dot{H}_0 = 160\,\mu\text{Sv/h}$ at the distance $1.0\,\text{m}$, distance $3.0\,\text{m}$, stay $2000\,\text{h/a}$, limit $1\,\text{mSv/a}$, $\mu = 0.114\,\text{mm}^{-1}$
 **Find:** the thickness $d$ of the lead plate
-**Principle:** The allowed dose rate is obtained from the annual limit and the time of stay. Without a shield the dose rate decreases as the inverse square of the distance, and lead then attenuates it exponentially until the dose rate is allowed.
+**Principle:** The allowed dose rate is obtained from the annual limit and the time of stay. Without a shield the dose rate of a small source decreases as the inverse square of the distance, and lead then attenuates it exponentially until the dose rate is allowed.
 **Formula:** The distance is three times as great ($r = 3r_0$), so $$\begin{aligned} \dot{H}_\text{without} &= \dot{H}_0 \cdot \dfrac{r_0^2}{r^2} = \dfrac{\dot{H}_0}{9} \\ \dot{H} &= \dot{H}_\text{without}\, e^{-\mu d} \\ \dot{H} &= \dfrac{\dot{H}_0}{9}\, e^{-\mu d} \\ e^{\mu d} &= \dfrac{\dot{H}_0 / 9}{\dot{H}} \\ d &= \dfrac{1}{\mu} \ln \dfrac{\dot{H}_0 / 9}{\dot{H}} \end{aligned}$$ Here $\dot{H}$ is the allowed dose rate.
 **Conversions:** $1\,\text{mSv} = 1000\,\mu\text{Sv}$
 **Substitution:** $\dot{H} = \dfrac{1000\,\mu\text{Sv}}{2000\,\text{h}} = 0.5\,\mu\text{Sv/h}$ and without a shield $\dot{H}_0 / 9 = \dfrac{160\,\mu\text{Sv/h}}{9} = 17.8\,\mu\text{Sv/h}$; $d = \dfrac{1}{0.1137\,\text{mm}^{-1}} \ln\dfrac{17.8}{0.5} = \dfrac{3.57}{0.1137\,\text{mm}^{-1}} \approx 31.4\,\text{mm}$

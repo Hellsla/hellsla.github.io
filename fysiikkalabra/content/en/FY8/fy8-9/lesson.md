@@ -34,7 +34,7 @@ Because every nucleus has the same probability of decaying, about the same *frac
 </svg>
 
 ### Half-life
-The **half-life** $T_{1/2}$ is the time in which half of the undecayed nuclei of a sample decay. During the next half-life half of the *remaining* nuclei decay, so after two half-lives a quarter is left, not nothing. The half-life is a property of the isotope: it does not depend on the size of the sample or on when the timing is started. The table lists some half-lives; the unit $\text{d}$ is a day and $\text{a}$ a year.
+The **half-life** $T_{1/2}$ is the time in which on average half of the undecayed nuclei of a sample decay: a single nucleus decays during it with the probability $\tfrac{1}{2}$. During the next half-life half of the *remaining* nuclei decay, so after two half-lives a quarter is left, not nothing. The half-life is a property of the isotope: it does not depend on the size of the sample or on when the timing is started. The table lists some half-lives; the unit $\text{d}$ is a day and $\text{a}$ a year.
 
 ```pysahdy
 A sample initially contains $8000$ undecayed nuclei and its half-life is $2\,\text{h}$. About how many undecayed nuclei remain after $6\,\text{h}$?
@@ -119,7 +119,7 @@ where $N$ is the number of undecayed nuclei at the time $t$, $N_0$ their number 
 </svg>
 
 ### The decay constant and activity
-The probability of a nucleus decaying per unit of time is described by the **decay constant** $\lambda$, whose unit is $\tfrac{1}{\text{s}}$. When there are $N$ nuclei, on average $\lambda N$ nuclei decay per second, so the activity is
+The probability of a nucleus decaying per unit of time is described by the **decay constant** $\lambda$, whose unit is $\tfrac{1}{\text{s}}$. When $\lambda \Delta t$ is much smaller than $1$, a single nucleus decays in a short time $\Delta t$ with a probability that is approximately $\lambda \Delta t$. When there are $N$ nuclei, on average $\lambda N$ decays happen per unit of time, so the activity is
 ```kaavat
 activity :: A = \lambda N
 ```
@@ -293,6 +293,6 @@ Another mistake is to think that a nucleus that has lasted a long time is "due" 
 
 ## Summary
 - The moment of decay of a single nucleus cannot be predicted. Every nucleus of the same isotope has the same probability of decaying per unit of time, and it does not depend on the age of the nucleus.
-- The half-life $T_{1/2}$ is the time in which half of the undecayed nuclei decay: $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}} = N_0 e^{-\lambda t}$.
+- The half-life $T_{1/2}$ is the time in which on average half of the undecayed nuclei decay: $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}} = N_0 e^{-\lambda t}$.
 - The decay constant is $\lambda = \tfrac{\ln 2}{T_{1/2}}$, and the activity is $A = \lambda N$, with the unit $1\,\text{Bq} = 1\,\tfrac{1}{\text{s}}$. The activity decreases according to the same decay law as the number of nuclei.
 - The half-life is determined by fitting the function $y = A\,e^{-Ct} + B$ to the data points: $C$ is the decay constant and $B$ the background radiation, and $T_{1/2} = \tfrac{\ln 2}{C}$.

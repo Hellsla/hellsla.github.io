@@ -512,7 +512,7 @@
    "luku": "fy8-7",
    "aihe": "fy8-kvantti-ilmioiden-sovellukset",
    "kasite": "Stimuloitu emissio",
-   "maaritelma": "Fotoni saa virittyneen atomin emittoimaan toisen samanenergisen fotonin."
+   "maaritelma": "Fotoni saa virittyneen atomin emittoimaan toisen fotonin, jolla on sama energia, suunta, vaihe ja polarisaatio."
   },
   {
    "id": "fy8-laser",
@@ -864,7 +864,7 @@
    "luku": "fy8-9",
    "aihe": "fy8-hajoamislaki",
    "kasite": "Hajoamisvakio",
-   "maaritelma": "Kuvaa yksittäisen radioaktiivisen ytimen hajoamisen todennäköisyyttä aikayksikössä."
+   "maaritelma": "Kuvaa yksittäisen radioaktiivisen ytimen hajoamistodennäköisyyttä aikayksikköä kohti."
   },
   {
    "id": "fy8-puoliintumisaika",
@@ -872,7 +872,7 @@
    "luku": "fy8-9",
    "aihe": "fy8-hajoamislaki",
    "kasite": "Puoliintumisaika",
-   "maaritelma": "Aika, jossa radioaktiivisten ydinten lukumäärä ja näytteen aktiivisuus pienenevät puoleen."
+   "maaritelma": "Aika, jossa radioaktiivisten ydinten lukumäärä ja näytteen aktiivisuus pienenevät keskimäärin puoleen."
   },
   {
    "id": "fy8-hajoamislaki",
@@ -916,7 +916,7 @@
    "luku": "fy8-12",
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Säteilyn vaimeneminen",
-   "maaritelma": "Gammasäteilyn intensiteetti pienenee aineessa eksponentiaalisesti esteen paksuuden $d$ kasvaessa.",
+   "maaritelma": "Kapean gammasäteilykeilan intensiteetti pienenee aineessa eksponentiaalisesti esteen paksuuden $d$ kasvaessa, kun sironnut säteily ei juuri pääse ilmaisimeen.",
    "kaava": "I = I_0 e^{-\\mu d}",
    "kaava_puhe": "I on I nolla kertaa e potenssiin miinus myy d"
   },
@@ -936,7 +936,7 @@
    "luku": "fy8-12",
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Puoliintumispaksuus",
-   "maaritelma": "Ainekerroksen paksuus, joka pienentää säteilyn intensiteetin puoleen."
+   "maaritelma": "Ainekerroksen paksuus, joka pienentää säteilyn intensiteetin puoleen. Se riippuu aineesta ja fotonien energiasta."
   },
   {
    "id": "fy8-etaisyyden-nelion-laki",
@@ -944,7 +944,7 @@
    "luku": null,
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Etäisyyden neliön laki",
-   "maaritelma": "Pistemäisen lähteen säteilyn intensiteetti on kääntäen verrannollinen etäisyyden neliöön.",
+   "maaritelma": "Pistemäisen lähteen säteilyn intensiteetti on kääntäen verrannollinen etäisyyden neliöön, kun väliaine ei juuri vaimenna eikä sirota säteilyä.",
    "kaava": "I \\propto \\dfrac{1}{r^2}",
    "kaava_puhe": "I on verrannollinen yksi per r toiseen"
   },

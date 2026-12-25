@@ -328,7 +328,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Miksi energiaa vapautuu sekä silloin, kun uraaniydin jakautuu, että silloin, kun vetyytimet yhtyvät heliumiksi?",
+      "prompt": "Miksi energiaa vapautuu sekä silloin, kun uraaniydin jakautuu, että silloin, kun vety-ytimet yhtyvät heliumiksi?",
       "choices": [
         {
           "text": "Kummassakin tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden.",

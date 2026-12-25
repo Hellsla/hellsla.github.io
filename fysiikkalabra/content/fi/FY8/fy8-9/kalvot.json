@@ -33,7 +33,7 @@
     {"type": "muistiinpano", "id": "puoliintumisaika", "title": "Puoliintumisaika", "cols": "c46",
      "left": [
        {"p": "Yksittäisen ytimen hajoamishetkeä **ei voi ennustaa**.", "f": false},
-       {"p": "**Puoliintumisaika** $T_{1/2}$ on aika, jonka kuluessa puolet näytteen hajoamattomista ytimistä hajoaa."},
+       {"p": "**Puoliintumisaika** $T_{1/2}$ on aika, jonka kuluessa näytteen hajoamattomista ytimistä hajoaa keskimäärin puolet."},
        {"p": "Se on isotoopin ominaisuus. Se ei riipu näytteen koosta."},
        {"p": "Puolittuminen koskee suurta ydinjoukkoa: pienessä joukossa sattuma näkyy."}
      ],

@@ -320,24 +320,24 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Concept",
-      "prompt": "The binding energy of the deuterium nucleus ${}^{2}_{1}\\text{H}$ is $2.224\\,\\text{MeV}$. What does this mean?",
+      "prompt": "The binding energy of the deuterium nucleus ${}^{2}_{1}\\text{H}$ is $2.225\\,\\text{MeV}$. What does this mean?",
       "choices": [
         {
-          "text": "Breaking the nucleus into a proton and a neutron requires the energy $2.224\\,\\text{MeV}$.",
+          "text": "Breaking the nucleus into a proton and a neutron requires the energy $2.225\\,\\text{MeV}$.",
           "correct": true,
           "feedback": "Correct. The binding energy is the energy needed to break a nucleus into separate nucleons. The same energy was released when a proton and a neutron bound into deuterium, and this is why the nucleus is lighter than its parts."
         },
         {
-          "text": "The nucleus releases the energy $2.224\\,\\text{MeV}$ when it breaks into a proton and a neutron.",
-          "feedback": "The direction is the wrong way round. A separate proton and neutron are heavier than the deuterium nucleus, so the energy $2.224\\,\\text{MeV}$ has to be *supplied* to separate them. Energy is released when the nucleus forms."
+          "text": "The nucleus releases the energy $2.225\\,\\text{MeV}$ when it breaks into a proton and a neutron.",
+          "feedback": "The direction is the wrong way round. A separate proton and neutron are heavier than the deuterium nucleus, so the energy $2.225\\,\\text{MeV}$ has to be *supplied* to separate them. Energy is released when the nucleus forms."
         },
         {
-          "text": "The sum of the kinetic energies of the proton and the neutron in the nucleus is $2.224\\,\\text{MeV}$.",
+          "text": "The sum of the kinetic energies of the proton and the neutron in the nucleus is $2.225\\,\\text{MeV}$.",
           "feedback": "The binding energy is not the kinetic energy of the nucleons. It is the energy $\\Delta m\\,c^2$ corresponding to the mass defect, which is needed to break the nucleus into separate nucleons."
         },
         {
-          "text": "The mass of the nucleus is greater than the mass of its parts by the amount corresponding to the energy $2.224\\,\\text{MeV}$.",
-          "feedback": "The opposite is true: the nucleus is *lighter* than its separate nucleons. The mass defect $\\Delta m = \\tfrac{2.224\\,\\text{MeV}}{c^2}$ is what the nucleus lacks compared with the mass of its parts."
+          "text": "The mass of the nucleus is greater than the mass of its parts by the amount corresponding to the energy $2.225\\,\\text{MeV}$.",
+          "feedback": "The opposite is true: the nucleus is *lighter* than its separate nucleons. The mass defect $\\Delta m = \\tfrac{2.225\\,\\text{MeV}}{c^2}$ is what the nucleus lacks compared with the mass of its parts."
         }
       ]
     },

@@ -34,7 +34,7 @@ Koska jokaisella ytimellä on sama hajoamistodennäköisyys, tietyssä ajassa ha
 </svg>
 
 ### Puoliintumisaika
-**Puoliintumisaika** $T_{1/2}$ on aika, jonka kuluessa puolet näytteen hajoamattomista ytimistä hajoaa. Seuraavan puoliintumisajan aikana hajoaa puolet *jäljellä olevista*, joten kahden puoliintumisajan kuluttua jäljellä on neljäsosa eikä nolla. Puoliintumisaika on isotoopin ominaisuus, joka ei riipu näytteen koosta eikä siitä, milloin ajanotto aloitetaan. Taulukossa on puoliintumisaikoja; yksikkö $\text{d}$ on vuorokausi ja $\text{a}$ vuosi.
+**Puoliintumisaika** $T_{1/2}$ on aika, jonka kuluessa näytteen hajoamattomista ytimistä hajoaa keskimäärin puolet: yksittäinen ydin hajoaa sen aikana todennäköisyydellä $\tfrac{1}{2}$. Seuraavan puoliintumisajan aikana hajoaa puolet *jäljellä olevista*, joten kahden puoliintumisajan kuluttua jäljellä on neljäsosa eikä nolla. Puoliintumisaika on isotoopin ominaisuus, joka ei riipu näytteen koosta eikä siitä, milloin ajanotto aloitetaan. Taulukossa on puoliintumisaikoja; yksikkö $\text{d}$ on vuorokausi ja $\text{a}$ vuosi.
 
 ```pysahdy
 Näytteessä on aluksi $8000$ hajoamatonta ydintä ja sen puoliintumisaika on $2\,\text{h}$. Noin kuinka monta hajoamatonta ydintä on jäljellä $6\,\text{h}$:n kuluttua?
@@ -119,7 +119,7 @@ missä $N$ on hajoamattomien ytimien määrä hetkellä $t$, $N_0$ niiden määr
 </svg>
 
 ### Hajoamisvakio ja aktiivisuus
-Ytimen hajoamistodennäköisyyttä aikayksikköä kohti kuvaa **hajoamisvakio** $\lambda$, jonka yksikkö on $\tfrac{1}{\text{s}}$. Kun ytimiä on $N$, sekunnissa hajoaa keskimäärin $\lambda N$ ydintä, joten aktiivisuus on
+Ytimen hajoamistodennäköisyyttä aikayksikköä kohti kuvaa **hajoamisvakio** $\lambda$, jonka yksikkö on $\tfrac{1}{\text{s}}$. Kun $\lambda \Delta t$ on paljon pienempi kuin $1$, yksittäinen ydin hajoaa lyhyessä ajassa $\Delta t$ todennäköisyydellä, joka on likimain $\lambda \Delta t$. Kun ytimiä on $N$, hajoamisia tapahtuu aikayksikössä keskimäärin $\lambda N$, joten aktiivisuus on
 ```kaavat
 aktiivisuus :: A = \lambda N
 ```
@@ -295,6 +295,6 @@ Toinen virhe on ajatella, että pitkään säilynyt ydin on "vuorossa" ja hajoaa
 
 ## Tiivistelmä
 - Yksittäisen ytimen hajoamishetkeä ei voi ennustaa. Jokaisella saman isotoopin ytimellä on sama hajoamistodennäköisyys aikayksikössä, eikä se riipu ytimen iästä.
-- Puoliintumisaika $T_{1/2}$ on aika, jonka kuluessa puolet hajoamattomista ytimistä hajoaa: $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}} = N_0 e^{-\lambda t}$.
+- Puoliintumisaika $T_{1/2}$ on aika, jonka kuluessa hajoamattomista ytimistä hajoaa keskimäärin puolet: $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}} = N_0 e^{-\lambda t}$.
 - Hajoamisvakio on $\lambda = \tfrac{\ln 2}{T_{1/2}}$, ja aktiivisuus on $A = \lambda N$, yksikkönä $1\,\text{Bq} = 1\,\tfrac{1}{\text{s}}$. Aktiivisuus pienenee samaa hajoamislakia kuin ytimien määrä.
 - Puoliintumisaika määritetään sovittamalla mittauspisteisiin funktio $y = A\,e^{-Ct} + B$: $C$ on hajoamisvakio ja $B$ taustasäteily, ja $T_{1/2} = \tfrac{\ln 2}{C}$.

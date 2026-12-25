@@ -54,7 +54,7 @@
 
 **Kysytty:** lähteen aktiivisuus $A$ kilobecquereleinä
 
-**Periaate:** Jokainen ydin hajoaa sekunnissa todennäköisyydellä $\lambda$. Siksi $N$ ytimestä hajoaa sekunnissa keskimäärin $\lambda N$. Tämä on aktiivisuus.
+**Periaate:** Hajoamisvakio $\lambda$ on ytimen hajoamistodennäköisyys aikayksikköä kohti. Siksi $N$ ytimen joukossa tapahtuu keskimäärin $\lambda N$ hajoamista sekunnissa, kun $\lambda$ on yksikössä $\tfrac{1}{\text{s}}$. Tämä on aktiivisuus.
 
 **Kaava:** $A = \lambda N$
 
@@ -174,7 +174,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Vastaus:** $1{,}00 \cdot 10^{-6}\,\tfrac{1}{\text{s}}$. Vastauksessa on kolme merkitsevää numeroa, koska puoliintumisajassa $8{,}02\,\text{d}$ on kolme.
 
-**Järkevyys:** Sekunnissa hajoaa noin miljoonasosa ytimistä. Vuorokaudessa hajoaa siis noin $86\,400 \cdot 10^{-6} \approx 0{,}09$ eli $9\,\%$ jäljellä olevista. Koska $0{,}91^{8} \approx 0{,}47$, kahdeksan vuorokauden jälkeen jäljellä on noin puolet. Se sopii puoliintumisaikaan $8{,}02\,\text{d}$.
+**Järkevyys:** Sekunnissa hajoaa noin miljoonasosa ytimistä. Vuorokaudessa hajoaa siis noin $8\,\%$ jäljellä olevista, koska $1 - e^{-86\,400 \cdot 10^{-6}} \approx 0{,}083$. Koska $0{,}917^{8} \approx 0{,}50$, kahdeksan vuorokauden jälkeen jäljellä on noin puolet. Se sopii puoliintumisaikaan $8{,}02\,\text{d}$.
 
 ## fy8-9-L2-02
 **Annettu:** aktiivisuus $A = 37\,\text{kBq}$, amerikium-241:n puoliintumisaika $T_{1/2} = 433\,\text{a}$, $1\,\text{a} = 365{,}25\,\text{d}$
@@ -276,7 +276,7 @@ Tausta hidastaa kokonaispulssimäärän pienenemistä ja siirtää kokonaismää
 
 **Muunnokset:** Jakson pituus on $\Delta t = 10\,\text{s}$. Pulssimäärä jaetaan kymmenellä, jotta saadaan pulsseja sekunnissa.
 
-**Sijoitus:** a) Taustan pulssimäärien summa on $80$, joten keskiarvo on $N_\text{tausta} = \dfrac{80}{10} = 8{,}0$ pulssia $10\,\text{s}$:ssa. b) $N_\text{netto} = 340 - 8{,}0 = 332$ ja $R = \dfrac{332}{10\,\text{s}} = 33{,}2\,\tfrac{1}{\text{s}}$. c) Vaihtelu on $\sqrt{340} = 18{,}4$, joten suhteellinen vaihtelu on $\dfrac{18{,}4}{340} = 0{,}0542 = 5{,}4\,\%$.
+**Sijoitus:** a) Taustan pulssimäärien summa on $80$, joten keskiarvo on $N_\text{tausta} = \dfrac{80}{10} = 8{,}0$ pulssia $10\,\text{s}$:ssa. b) $N_\text{netto} = 340 - 8{,}0 = 332$ ja $R = \dfrac{332}{10\,\text{s}} = 33{,}2\,\tfrac{1}{\text{s}}$. c) Vaihtelu on $\sqrt{340} = 18{,}4$, joten suhteellinen vaihtelu on $\dfrac{18{,}4}{340} = 0{,}0542 = 5{,}4\,\%$. Pulssitaajuudessa sama vaihtelu on $18{,}4 : 10\,\text{s} \approx 1{,}8\,\tfrac{1}{\text{s}}$.
 
 **Vastaus:** $33{,}2\,\tfrac{1}{\text{s}}$. Vastauksessa on kolme merkitsevää numeroa kuten nettopulssimäärässä $332$.
 
@@ -498,7 +498,7 @@ A &= \lambda N \\
 &= 4{,}4\cdot10^{3}\,\text{Bq}
 \end{aligned}$$
 
-Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\,\text{Bq}$.
+Suuruusluokan raja on noin $3$ ($\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kerroin 4,4 on sitä suurempi. Siksi suuruusluokka on $10^{4}\,\text{Bq}$.
 
 **Vastaus:** $10^{4}\,\text{Bq}$. Perustelu: $A = \lambda N$ ja $\lambda = \ln 2/T_{1/2}$.
 

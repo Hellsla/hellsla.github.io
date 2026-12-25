@@ -28,7 +28,7 @@
 
 **Sijoitus:** $A = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{24{,}0\,\text{h} / 6{,}01\,\text{h}} = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{3{,}9933} = 600\,\text{MBq} \cdot 0{,}062789 = 37{,}67\,\text{MBq}$
 
-**Vastaus:** $38\,\text{MBq}$, kaksi merkitsevää numeroa, koska aktiivisuus $600\,\text{MBq}$ on annettu kahden tai kolmen merkitsevän numeron tarkkuudella.
+**Vastaus:** $38\,\text{MBq}$, kaksi merkitsevää numeroa. Aktiivisuuden $600\,\text{MBq}$ loppunollat voivat olla merkitseviä tai eivät, joten tulosta ei ilmoiteta tätä tarkemmin.
 
 **Järkevyys:** Vuorokaudessa kuluu lähes tasan neljä puoliintumisaikaa, ja $600\,\text{MBq} : 16 = 37{,}5\,\text{MBq}$. Todellisuudessa aktiivisuus on vielä pienempi, koska osa merkkiaineesta poistuu virtsan mukana.
 
@@ -252,7 +252,7 @@ $$
 
 **Periaate:** Positroni on varattu hiukkanen, joten se pysähtyy kudoksessa millimetrien matkalla ja annihiloituu elektronin kanssa. Alussa liikemäärä on lähes nolla, joten annihilaatiossa syntyy kaksi fotonia, jotka lähtevät vastakkaisiin suuntiin ja joilla on sama energia $E_\gamma = m_e c^2 = 511\,\text{keV}$.
 
-**Mallivastaus:** Positroni annihiloituu elektronin kanssa kahdeksi vastakkaiseksi fotoniksi, joiden yhdistävä jana kulkee lähteen kautta. Ilmaisin havaitsee fotonit yhtä aikaa, ja lähde on tällä janalla. Monen janan leikkauskohta paljastaa merkkiaineen paikan. Positronia itseään ilmaisin ei havaitse, koska se pysähtyy kudokseen, ja se on sähkövarauksellinen eikä kulje suoraan ulos.
+**Mallivastaus:** Positroni annihiloituu elektronin kanssa kahdeksi vastakkaiseksi fotoniksi, joiden yhdistävä jana kulkee lähteen kautta. Ilmaisin havaitsee fotonit yhtä aikaa, ja lähde on tällä janalla. Monista janoista laskettu kuva paljastaa merkkiaineen paikan. Positronia itseään ilmaisin ei havaitse, koska se pysähtyy kudokseen, ja se on sähkövarauksellinen eikä kulje suoraan ulos.
 
 Fotonien energia on aina $511\,\text{keV}$, joten se ei kerro syvyydestä vaan vain sen, että kyseessä on annihilaatio.
 
@@ -363,7 +363,7 @@ H &= k A_0 + H_\text{TT} \\
 \end{aligned}
 $$
 
-**Muunnokset:** Ei tarvita: odotusaika ja puoliintumisaika ovat molemmat minuutteina, ja annoskerroin on millisievertteinä megabecquerelia kohti.
+**Muunnokset:** Ei tarvita: odotusaika ja puoliintumisaika ovat molemmat minuutteina, ja annoskerroin on millisieverteinä megabecquerelia kohti.
 
 **Sijoitus:** $A_\text{kuv} = 2{,}0\,\tfrac{\text{MBq}}{\text{kg}} \cdot 75\,\text{kg} = 150\,\text{MBq}$ ja $\left(\tfrac{1}{2}\right)^{60\,\text{min} / 110\,\text{min}} = \left(\tfrac{1}{2}\right)^{0{,}5455} = 0{,}6853$, joten $A_0 = \dfrac{150\,\text{MBq}}{0{,}6853} = 218{,}9\,\text{MBq}$. Tällöin $$
 \begin{aligned}

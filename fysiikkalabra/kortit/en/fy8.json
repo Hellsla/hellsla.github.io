@@ -512,7 +512,7 @@
    "luku": "fy8-7",
    "aihe": "fy8-kvantti-ilmioiden-sovellukset",
    "kasite": "Stimulated emission",
-   "maaritelma": "A photon causes an excited atom to emit a second photon of the same energy."
+   "maaritelma": "A photon causes an excited atom to emit a second photon with the same energy, direction, phase and polarisation."
   },
   {
    "id": "fy8-laser",
@@ -872,7 +872,7 @@
    "luku": "fy8-9",
    "aihe": "fy8-hajoamislaki",
    "kasite": "Half-life",
-   "maaritelma": "The time in which the number of radioactive nuclei and the activity of a sample fall to half."
+   "maaritelma": "The time in which the number of radioactive nuclei and the activity of a sample fall, on average, to half."
   },
   {
    "id": "fy8-hajoamislaki",
@@ -916,7 +916,7 @@
    "luku": "fy8-12",
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Attenuation of radiation",
-   "maaritelma": "The intensity of gamma radiation in matter decreases exponentially as the thickness $d$ of the barrier grows.",
+   "maaritelma": "The intensity of a narrow beam of gamma radiation decreases exponentially as the thickness $d$ of the barrier grows, when little scattered radiation reaches the detector.",
    "kaava": "I = I_0 e^{-\\mu d}",
    "kaava_puhe": "I is I zero times e to the power minus mu d"
   },
@@ -936,7 +936,7 @@
    "luku": "fy8-12",
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Half-value thickness",
-   "maaritelma": "The thickness of a layer of material that reduces the intensity of radiation to half."
+   "maaritelma": "The thickness of a layer of material that reduces the intensity of radiation to half. It depends on the material and on the photon energy."
   },
   {
    "id": "fy8-etaisyyden-nelion-laki",
@@ -944,7 +944,7 @@
    "luku": null,
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Inverse square law",
-   "maaritelma": "The intensity of the radiation of a point source is inversely proportional to the square of the distance.",
+   "maaritelma": "The intensity of the radiation of a point source is inversely proportional to the square of the distance, when the medium hardly absorbs or scatters it.",
    "kaava": "I \\propto \\dfrac{1}{r^2}",
    "kaava_puhe": "I is proportional to one divided by r squared"
   },

@@ -11,7 +11,7 @@
 ### Heavy nuclei split, light nuclei join
 In the chapter *Mass defect and nuclear binding energy*, the binding energy of a nucleus was calculated from the mass defect. When the binding energy is divided by the number of nucleons, the result is the **binding energy per nucleon** $\tfrac{E_\text{B}}{A}$. It tells how tightly the protons and neutrons of a nucleus are bound on average. The peak of the graph is at iron and nickel, about $8.8\,\text{MeV}$. Energy is released whenever the nucleons in the products of a nuclear reaction are bound more tightly than those in the starting materials. So a heavy nucleus can release energy by splitting into two medium-heavy nuclei, and light nuclei can release energy by joining into a heavier nucleus. In both reactions, the graph is climbed upwards, and this shows up as a decrease in mass.
 
-<svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Graph to scale: the binding energy per nucleon of a nucleus in megaelectronvolts as a function of the mass number, from zero to 240. The points have been calculated from atomic masses: deuterium 1.1, helium-4 7.1, carbon-12 7.7, iron-56 8.8, krypton-92 8.5, barium-141 8.3 and uranium-235 7.6 megaelectronvolts. The curve rises steeply for light nuclei, is highest at iron and falls gently towards heavy nuclei. On the left, an arrow from the light nuclei obliquely up and to the right towards the peak: fusion. On the right, an arrow from uranium obliquely up and to the left to the medium-heavy nuclei: fission." style="max-width:100%;font-size:24px">
+<svg data-fig="sidosenergia" viewBox="0 0 600 380" role="img" aria-label="Graph to scale: the binding energy per nucleon of a nucleus in megaelectronvolts as a function of the mass number, from zero to 240. The points have been calculated from atomic masses: deuterium 1.1, helium-4 7.1, carbon-12 7.7, iron-56 8.8, krypton-92 8.5, barium-141 8.3 and uranium-235 7.6 megaelectronvolts. The curve rises steeply for light nuclei, is highest around iron and nickel and falls gently towards heavy nuclei. On the left, an arrow from the light nuclei obliquely up and to the right towards the peak: fusion. On the right, an arrow from uranium obliquely up and to the left to the medium-heavy nuclei: fission." style="max-width:100%;font-size:24px">
   <line x1="163.5" y1="318" x2="163.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="230.5" y1="318" x2="230.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="298" y1="318" x2="298" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -76,7 +76,7 @@ In the chapter *Mass defect and nuclear binding energy*, the binding energy of a
 ```pysahdy
 Why does neither splitting an iron-56 nucleus nor joining two iron-56 nuclei release energy?
 ---
-Iron-56 is at the peak of the graph, so the products of splitting it or of joining it with another iron nucleus lie lower: their nucleons are bound less tightly. Such a reaction needs energy instead of releasing it.
+Iron-56 is very close to the peak of the graph, so the products of splitting it or of joining it with another iron nucleus lie lower: their nucleons are bound less tightly. Such a reaction needs energy instead of releasing it.
 ```
 
 ### Fission

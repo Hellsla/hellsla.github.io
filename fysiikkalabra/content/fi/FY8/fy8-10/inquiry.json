@@ -320,24 +320,24 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Deuteriumytimen ${}^{2}_{1}\\text{H}$ sidosenergia on $2{,}224\\,\\text{MeV}$. Mitä tämä tarkoittaa?",
+      "prompt": "Deuteriumytimen ${}^{2}_{1}\\text{H}$ sidosenergia on $2{,}225\\,\\text{MeV}$. Mitä tämä tarkoittaa?",
       "choices": [
         {
-          "text": "Ytimen hajottamiseen protoniksi ja neutroniksi tarvitaan energiaa $2{,}224\\,\\text{MeV}$.",
+          "text": "Ytimen hajottamiseen protoniksi ja neutroniksi tarvitaan energiaa $2{,}225\\,\\text{MeV}$.",
           "correct": true,
           "feedback": "Oikein. Sidosenergia on energia, joka tarvitaan ytimen hajottamiseen erillisiksi nukleoneiksi. Sama energia vapautui, kun protoni ja neutroni sitoutuivat deuteriumiksi, ja siksi ydin on osiaan kevyempi."
         },
         {
-          "text": "Ydin vapauttaa energiaa $2{,}224\\,\\text{MeV}$, kun se hajoaa protoniksi ja neutroniksi.",
-          "feedback": "Suunta on väärin päin. Erilliset protoni ja neutroni ovat raskaampia kuin deuteriumydin, joten niiden erottamiseen täytyy *tuoda* energiaa $2{,}224\\,\\text{MeV}$. Energia vapautuu silloin, kun ydin muodostuu."
+          "text": "Ydin vapauttaa energiaa $2{,}225\\,\\text{MeV}$, kun se hajoaa protoniksi ja neutroniksi.",
+          "feedback": "Suunta on väärin päin. Erilliset protoni ja neutroni ovat raskaampia kuin deuteriumydin, joten niiden erottamiseen täytyy *tuoda* energiaa $2{,}225\\,\\text{MeV}$. Energia vapautuu silloin, kun ydin muodostuu."
         },
         {
-          "text": "Ytimen protonin ja neutronin liike-energioiden summa on $2{,}224\\,\\text{MeV}$.",
+          "text": "Ytimen protonin ja neutronin liike-energioiden summa on $2{,}225\\,\\text{MeV}$.",
           "feedback": "Sidosenergia ei ole nukleonien liike-energiaa. Se on massavajetta vastaava energia $\\Delta m\\,c^2$, joka tarvitaan ytimen hajottamiseen erillisiksi nukleoneiksi."
         },
         {
-          "text": "Ytimen massa on energiaa $2{,}224\\,\\text{MeV}$ vastaavan määrän suurempi kuin sen osien massa.",
-          "feedback": "Asia on päinvastoin: ydin on *kevyempi* kuin sen erilliset nukleonit. Massavaje $\\Delta m = \\tfrac{2{,}224\\,\\text{MeV}}{c^2}$ on se, mitä ytimestä puuttuu osien massaan verrattuna."
+          "text": "Ytimen massa on energiaa $2{,}225\\,\\text{MeV}$ vastaavan määrän suurempi kuin sen osien massa.",
+          "feedback": "Asia on päinvastoin: ydin on *kevyempi* kuin sen erilliset nukleonit. Massavaje $\\Delta m = \\tfrac{2{,}225\\,\\text{MeV}}{c^2}$ on se, mitä ytimestä puuttuu osien massaan verrattuna."
         }
       ]
     },

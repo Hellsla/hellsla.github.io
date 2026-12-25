@@ -450,8 +450,7 @@
       "criteria": [
         "I say that brighter light brings more photons each second, but the energy $hf$ of each photon stays the same.",
         "I explain that one electron receives the energy of one photon, so the maximum kinetic energy $hf - W$ does not change.",
-        "I conclude that the intensity increases the number of released electrons, not their maximum speed.",
-        "I say that faster electrons are obtained with a shorter wavelength, that is a higher frequency."
+        "I conclude that the intensity increases the number of electrons released per second, not their maximum speed."
       ],
       "model": "The claim does not hold. Brighter light does bring more energy per second, but it comes as more photons, each of which still has the energy $hf$, because the colour of the light, that is its frequency, does not change. One photon gives its energy to one electron, so the maximum kinetic energy of an electron is always $E_\\text{k,max} = hf - W$ and does not depend on the intensity. Brighter light therefore releases more electrons per second, and the current they form grows, but the fastest electrons fly as fast as before. Faster electrons are obtained only with a higher frequency, for example with violet or ultraviolet light."
     },

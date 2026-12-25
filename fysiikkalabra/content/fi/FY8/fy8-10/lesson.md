@@ -149,9 +149,9 @@ Ytimien sidoksen lujuutta vertaillaan **sidosenergialla nukleonia kohti**
 ```kaavat
 ytimen sidososuus :: \frac{E_\text{B}}{A}
 ```
-missä $A$ on massaluku eli nukleonien määrä. Kuvaajassa se on laskettu atomimassoista $32$ ytimelle. Kevyillä ytimillä arvo kasvaa jyrkästi, koska jokaisella nukleonilla on yhä enemmän naapureita, joihin vahva vuorovaikutus sitoo sen. Helium-4 on poikkeuksellisen tiiviisti sidottu. Arvo on suurin, noin $8{,}8\,\text{MeV}$, rauta-56:n ja nikkeli-62:n kohdalla. Raskaammilla ytimillä se pienenee loivasti, koska vahva vuorovaikutus vaikuttaa vain lähinaapureiden välillä, mutta protonien sähköinen hylkiminen ulottuu koko ytimen yli.
+missä $A$ on massaluku eli nukleonien määrä. Kuvaajassa se on laskettu atomimassoista $32$ ytimelle. Kevyillä ytimillä arvo kasvaa jyrkästi, koska jokaisella nukleonilla on yhä enemmän naapureita, joihin vahva vuorovaikutus sitoo sen. Helium-4 on poikkeuksellisen tiiviisti sidottu. Arvo on suurin nikkeli-62:lla, noin $8{,}8\,\text{MeV}$, ja rauta-56 on aivan huipun lähellä. Raskaammilla ytimillä se pienenee loivasti, koska vahva vuorovaikutus vaikuttaa vain lähinaapureiden välillä, mutta protonien sähköinen hylkiminen ulottuu koko ytimen yli.
 
-<svg data-fig="kayra" viewBox="0 0 600 350" role="img" aria-label="Kuvaaja mittakaavassa: sidosenergia nukleonia kohti megaelektronivoltteina massaluvun A funktiona, A nollasta 250:een, pystyakseli nollasta 10 megaelektronivolttiin. Pisteet ovat 32 ytimen arvoja atomimassoista laskettuina. Deuteriumilla arvo on 1,11 MeV, helium-4:llä 7,07 MeV, joka on selvästi naapureitaan suurempi. Arvo nousee jyrkästi kevyillä ytimillä, on suurin noin 8,8 MeV rauta-56:n ja nikkeli-62:n kohdalla ja pienenee loivasti raskaita ytimiä kohti: uraani-238:lla 7,57 MeV. Vasemmalla oranssi nuoli ylöspäin oikealle: fuusio eli kevyiden ytimien yhtyminen. Oikealla oranssi nuoli vasemmalle kohti huippua: fissio eli raskaan ytimen halkeaminen." style="max-width:100%;font-size:24px">
+<svg data-fig="kayra" viewBox="0 0 600 350" role="img" aria-label="Kuvaaja mittakaavassa: sidosenergia nukleonia kohti megaelektronivoltteina massaluvun A funktiona, A nollasta 250:een, pystyakseli nollasta 10 megaelektronivolttiin. Pisteet ovat 32 ytimen arvoja atomimassoista laskettuina. Deuteriumilla arvo on 1,11 MeV, helium-4:llä 7,07 MeV, joka on selvästi naapureitaan suurempi. Arvo nousee jyrkästi kevyillä ytimillä, on suurin, noin 8,8 MeV, nikkeli-62:lla (rauta-56 on aivan lähellä) ja pienenee loivasti raskaita ytimiä kohti: uraani-238:lla 7,57 MeV. Vasemmalla oranssi nuoli ylöspäin oikealle: fuusio eli kevyiden ytimien yhtyminen. Oikealla oranssi nuoli vasemmalle kohti huippua: fissio eli raskaan ytimen halkeaminen." style="max-width:100%;font-size:24px">
   <line x1="212" y1="300" x2="212" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="294" y1="300" x2="294" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="376" y1="300" x2="376" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -289,13 +289,13 @@ $$.
 ### Atomimassat beetahajoamisessa
 Beetahajoamisessa ytimen varausluku muuttuu, joten lähtö- ja tytäratomissa on eri määrä elektroneja. Jos käytetään ydinmassoja, mukaan lasketaan syntyvän elektronin tai positronin massa. Neutraalien atomien massoilla $M$ kirjanpito riippuu hajoamislajista. Beeta miinus -hajoamisessa tytärytimessä on yksi protoni enemmän, joten tytäratomissa on yksi elektroni enemmän kuin lähtöatomissa. Tämä ylimääräinen elektroni vastaa massaltaan syntyvää beetahiukkasta, joten elektronin massaa ei lisätä erikseen:
 ```latex
-Q(\beta^-) = [M(\text{X}) - M(\text{Y})]\,c^2
+Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2
 ```
-missä $M(\text{X})$ on lähtöatomin ja $M(\text{Y})$ tytäratomin massa. Beeta plus -hajoamisessa tytäratomissa on yksi elektroni vähemmän kuin lähtöatomissa, ja lisäksi syntyy positroni, jonka massa on sama kuin elektronin. Siksi kahden elektronin massa vähennetään:
+missä $m(\text{X})$ on lähtöatomin ja $m(\text{Y})$ tytäratomin massa. Beeta plus -hajoamisessa tytäratomissa on yksi elektroni vähemmän kuin lähtöatomissa, ja lisäksi syntyy positroni, jonka massa on sama kuin elektronin. Siksi kahden elektronin massa vähennetään:
 ```latex
-Q(\beta^+) = [M(\text{X}) - M(\text{Y}) - 2m_e]\,c^2
+Q(\beta^+) = [m(\text{X}) - m(\text{Y}) - 2m_\text{e}]\,c^2
 ```
-missä $m_e = 0{,}000549\,\text{u}$ on elektronin massa. Malli jättää huomiotta atomin elektronien sidosenergiat, jotka ovat tällä tarkkuudella merkityksettömän pieniä.
+missä $m_\text{e} = 0{,}000549\,\text{u}$ on elektronin massa. Malli jättää huomiotta atomin elektronien sidosenergiat, jotka ovat tällä tarkkuudella merkityksettömän pieniä.
 
 ## Esimerkki
 Laske helium-4-ytimen ${}^{4}_{2}\text{He}$ sidosenergia ja sidosenergia nukleonia kohti. Käytä atomimassoja $m({}^{4}\text{He}) = 4{,}002603\,\text{u}$, $m_\text{H} = 1{,}007825\,\text{u}$ ja $m_\text{n} = 1{,}008665\,\text{u}$ (AME2020) sekä $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$.
@@ -364,4 +364,4 @@ Toinen virhe on ajatella, että massa säilyy ydinreaktiossa kuten kemiassa. Ydi
 
 - Sidosenergia $E_\text{B} = \Delta m\,c^2$ tarvitaan ytimen hajottamiseen nukleoneiksi, ja se vapautuu ytimen muodostuessa. Sijoitus $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$ antaa energian megaelektronivoltteina.
 - Sidosenergia nukleonia kohti on suurin, noin $8{,}8\,\text{MeV}$, raudan ja nikkelin kohdalla; fuusio ja fissio vapauttavat energiaa, koska ne siirtävät nukleoneja tiiviimmin sidottuihin ytimiin.
-- Reaktioenergia on $Q = (m_\text{alku} - m_\text{loppu})\,c^2$: massa ei säily ydinreaktiossa, vaikka massaluku ja varausluku säilyvät. Atomimassoilla beeta miinus -hajoamisessa $Q(\beta^-) = [M(\text{X}) - M(\text{Y})]\,c^2$, ja beeta plus -hajoamisessa vähennetään lisäksi $2m_e$.
+- Reaktioenergia on $Q = (m_\text{alku} - m_\text{loppu})\,c^2$: massa ei säily ydinreaktiossa, vaikka massaluku ja varausluku säilyvät. Atomimassoilla beeta miinus -hajoamisessa $Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2$, ja beeta plus -hajoamisessa vähennetään lisäksi $2m_\text{e}$.
