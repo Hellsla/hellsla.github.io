@@ -578,3 +578,21 @@ QA-04: katsottu kuvina 3 webp-taustaa (s1 x2, s4 kuitu); SVG-kerrokset ja koekuv
 QA-05: toleranssit verrattu ratkaisun hyväksymisväleihin (k2 b, s2 c, s5 b: ok); kenttien toimintaa selaimessa ei testattu.
 
 Testit: practice.py check FY7 ja FY7/koe OK (vanha 1+1 rastivaroitus), answers.py x2 ok, rutiini.py check ok, concept_cards.py check ok, check_latex ja check_i18n: ei rivejä näistä tiedostoista.
+
+## STYLE-FY5-8 (koordinaattorin lisäys)
+Raportin 14 FY7:n tekstikorjausta on tehty (fi, en, fi-easy; kortit fi ja en). Yhtään ei hylätty: kukin korjaa todellisen epätarkkuuden (ehto puuttui, termi oli vieras tai lause oli sisäisesti ristiriitainen). Rivit: fy7-6 tehtävä (L2-09 "Samaan putkeen"), keskeisdifferenssi, "tämä sähkökenttä"; fy7-7 2π-palaute (4 kohtaa) ja TWh-perustelu; fy7-8 voimajohdon pituus, häviöteho, tiivistelmän ehto; fy7-9 kahteen kertaan kirjoitettu lauseke; kortit: kokonaisheijastus, massaspektrometri (koordinaattorin sanamuoto), optinen matkaero, magneettivuo, induktiolaki. Suomenkieliset muutokset odottavat opettajan hyväksyntää.
+
+## Opettajan päätettäväksi: PED-08-kysymysehdotukset (ei lisätty)
+Kukin ehdotus on uusi Testaa ja arvioi -kysymys nykyisten tarkista-kysymysten jälkeen (ennen Pohdintatehtävää). Luvut on laskettu koodilla.
+
+| Luku | Kysymys | Vastaus | Palautteet |
+|---|---|---|---|
+| fy7-1 | Maan kentän vaakakomponentti on $15\,\mu\text{T}$ pohjoiseen. Sauvamagneetin kenttä kompassin kohdalla on $20\,\mu\text{T}$ itään. Kuinka suuri on summakenttä ja kuinka paljon neula kääntyy pohjoisesta itään? | $B=25\,\mu\text{T}$, $\theta=53^\circ$ ($\tan\theta = 20:15$) | $35\,\mu\text{T}$: kentät ovat kohtisuorassa, eivät samansuuntaisia. $37^\circ$: kulma mitataan pohjoisesta, joten $\tan\theta = B_\text{itä} : B_\text{pohj}$. |
+| fy7-3 | Käämissä on $200$ kierrosta, pituus $l = (25{,}0 \pm 0{,}2)\,\text{cm}$. Sovitetun suoran $B(I)$ kulmakerroin on $k = (1{,}02 \pm 0{,}02)\,\text{mT/A}$. Määritä $\mu_0$ epävarmuuksineen. | $\mu_0 = kl:N = (1{,}28 \pm 0{,}04)\cdot 10^{-6}\,\text{T·m/A}$; taulukkoarvo $1{,}26\cdot10^{-6}$ on välissä | Yksikkövirhe (mT, cm) → tarkista muunnokset. Epävarmuus: suhteelliset epävarmuudet lasketaan yhteen ($2{,}0\,\% + 0{,}8\,\%$). |
+| fy7-4 | Kaksi $2{,}0\,\text{m}$:n rinnakkaista johdinta on $5{,}0\,\text{cm}$:n päässä toisistaan, kummassakin $25\,\text{A}$ samaan suuntaan. Kuinka suuri voima niiden välillä on ja mihin suuntaan? | $F=\mu_0 I_1 I_2 l:(2\pi r) = 5{,}0\,\text{mN}$, vetävä | Hylkivä: samansuuntaiset virrat vetävät. Kerroin $10^{2}$ pielessä: muunna senttimetrit metreiksi. |
+| fy7-7 | Generaattorin käämissä on $100$ kierrosta, pinta-ala $0{,}020\,\text{m}^2$, kenttä $0{,}25\,\text{T}$ ja pyörimistaajuus $12\,\text{Hz}$. Laske huippujännite ja jaksonaika. | $e_0 = NBA\cdot 2\pi f = 38\,\text{V}$, $T = 1:f = 83\,\text{ms}$ | $6{,}0\,\text{V}$: tekijä $2\pi$ puuttuu. $T=12\,\text{s}$: jaksonaika on taajuuden käänteisluku. |
+| fy7-10 | Valo tulee ilmasta aineeseen. Mitatut parit (tulokulma; taitekulma): ($20^\circ$; $13{,}2^\circ$), ($40^\circ$; $25{,}4^\circ$), ($60^\circ$; $35{,}3^\circ$). Piirrä $\sin\alpha_1$ kulman $\sin\alpha_2$ funktiona ja määritä taitekerroin. | pisteet ($0{,}228$; $0{,}342$), ($0{,}429$; $0{,}643$), ($0{,}578$; $0{,}866$); suora origon kautta, kulmakerroin $n \approx 1{,}50$ | Akselit väärin päin → $0{,}67$. Kulmien suhde $\alpha_1:\alpha_2$ ei ole vakio, vaan sinien suhde. |
+| fy7-11 | Valo osuu ilmasta lasiin tulokulmassa $45{,}0^\circ$. Lasin taitekerroin on punaiselle $1{,}514$ ja violetille $1{,}532$. Laske taitekulmat ja niiden ero. | punainen $27{,}84^\circ$, violetti $27{,}49^\circ$, ero $0{,}35^\circ$; violetti taittuu enemmän | Punainen taittuu enemmän: suurempi $n$ → pienempi taitekulma. |
+| fy7-13 | Hilassa on $300$ viivaa millimetrillä. Varjostin on $1{,}50\,\text{m}$:n päässä, ja ensimmäinen maksimi on $29{,}0\,\text{cm}$:n päässä keskimaksimista. Määritä laserin aallonpituus. | $\theta = 10{,}94^\circ$ ($\tan\theta = x:L$), $\lambda = d\sin\theta = 633\,\text{nm}$ | $644\,\text{nm}$: käytit $\sin\theta = x:L$; $x:L$ on $\tan\theta$. |
+
+Huom. fy7-3:ssa Tutki-vaiheessa on jo mittaus- ja epävarmuustehtävä; ehdotus toistaa sen eri datalla. Jos se riittää, riviä ei tarvitse lisätä.
