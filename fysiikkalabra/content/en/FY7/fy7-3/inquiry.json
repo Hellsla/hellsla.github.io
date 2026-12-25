@@ -59,16 +59,16 @@
       "choices": [
         {
           "text": "It stays the same, because there are as many turns and as much current as before.",
-          "feedback": "The values of the model contradict this: at the centre of the coil $B$ falls from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$. The field does not depend on the total number of turns but on how close together they are: in the stretched coil there are half as many turns per metre."
+          "feedback": "In the model, something else happens: at the centre of the coil $B$ falls from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$. The field does not depend on the total number of turns but on how close together they are: in the stretched coil there are half as many turns per metre."
         },
         {
           "text": "It is roughly halved, because the turns are now twice as far apart.",
           "correct": true,
-          "feedback": "The values of the model support this: $B$ falls from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$, and the turn density $n$ is halved from $1000\\,\\tfrac{1}{\\text{m}}$ to $500\\,\\tfrac{1}{\\text{m}}$. The field at the centre is produced mostly by the turns close by, and they are now farther apart."
+          "feedback": "This is just what happens in the model: $B$ falls from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$, and the turn density $n$ is halved from $1000\\,\\tfrac{1}{\\text{m}}$ to $500\\,\\tfrac{1}{\\text{m}}$. The field at the centre is produced mostly by the turns close by, and they are now farther apart."
         },
         {
           "text": "It increases, because a longer coil is a bigger magnet and its field is more extensive.",
-          "feedback": "The values of the model contradict this: at the centre $B$ falls from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$. The field of a longer coil extends farther, but it is weaker, because the same turns are spread over a greater length."
+          "feedback": "In the model, something else happens: at the centre $B$ falls from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$. The field of a longer coil extends farther, but it is weaker, because the same turns are spread over a greater length."
         }
       ]
     },
@@ -88,23 +88,23 @@
         {
           "text": "Equal, because inside the coil the field is uniform right up to the ends.",
           "figure": "fy7-3/opt-axis-flat",
-          "feedback": "The values of the model contradict this: at the centre $B = 2.46\\,\\text{mT}$, at the end only $1.25\\,\\text{mT}$. The field is almost uniform in the middle part, but at the end there are no turns on the other side any more, and the field lines spread out."
+          "feedback": "In the model, something else happens: at the centre $B = 2.46\\,\\text{mT}$, at the end only $1.25\\,\\text{mT}$. The field is almost uniform in the middle part, but at the end there are no turns on the other side any more, and the field lines spread out."
         },
         {
           "text": "About half of the value at the centre, because there are turns on one side only.",
           "figure": "fy7-3/opt-axis-half",
           "correct": true,
-          "feedback": "The values of the model support this: at the centre $B = 2.46\\,\\text{mT}$ and at the end $1.25\\,\\text{mT}$, about half. At the centre there are turns on both sides, at the end on one side only."
+          "feedback": "This is just what happens in the model: at the centre $B = 2.46\\,\\text{mT}$ and at the end $1.25\\,\\text{mT}$, about half. At the centre there are turns on both sides, at the end on one side only."
         },
         {
           "text": "Almost zero, because the end of the coil is already outside the coil.",
           "figure": "fy7-3/opt-axis-zero",
-          "feedback": "The values of the model contradict this: at the end $B = 1.25\\,\\text{mT}$, about half of the value $2.46\\,\\text{mT}$ at the centre. The field weakens quickly only outside the coil: at $2\\,\\text{cm}$ beyond the end it is only about $0.36\\,\\text{mT}$."
+          "feedback": "In the model, something else happens: at the end $B = 1.25\\,\\text{mT}$, about half of the value $2.46\\,\\text{mT}$ at the centre. The field weakens quickly only outside the coil: at $2\\,\\text{cm}$ beyond the end it is only about $0.36\\,\\text{mT}$."
         },
         {
           "text": "Greater than at the centre, because the field lines are densest at the poles.",
           "figure": "fy7-3/opt-axis-up",
-          "feedback": "The values of the model contradict this: at the end $B = 1.25\\,\\text{mT}$ is smaller than at the centre, $2.46\\,\\text{mT}$. At the end of the coil the field lines do not get denser but spread out as they turn to the outside."
+          "feedback": "In the model, something else happens: at the end $B = 1.25\\,\\text{mT}$ is smaller than at the centre, $2.46\\,\\text{mT}$. At the end of the coil the field lines do not get denser but spread out as they turn to the outside."
         }
       ]
     },
@@ -222,6 +222,20 @@
         }
       ],
       "min": 2
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Limits of the model: when does the formula hold?",
+      "prompt": "The formula $B = \\mu_0 \\tfrac{NI}{l}$ holds when the coil is much longer than it is thick. Set $N = 200$, $I = 2.0\\,\\text{A}$ and $x = 0\\,\\text{cm}$. Record $B$ for the lengths $10\\,\\text{cm}$, $20\\,\\text{cm}$ and $40\\,\\text{cm}$ and calculate what percentage it is of the value given by the formula. The diameter of the coil is $4.0\\,\\text{cm}$. How long must the coil be for the error of the formula to be at most about $2\\,\\%$?",
+      "model": "The formula gives $5.03\\,\\text{mT}$, $2.51\\,\\text{mT}$ and $1.26\\,\\text{mT}$. The simulation gives $4.67\\,\\text{mT}$, $2.46\\,\\text{mT}$ and $1.25\\,\\text{mT}$, that is about $93\\,\\%$, $98\\,\\%$ and $99.5\\,\\%$ of the value given by the formula. The error is about $2\\,\\%$ when the length is $20\\,\\text{cm}$, that is five times the diameter, and it decreases as the coil gets longer. In a short coil the field stays weaker because turns are missing close by in each direction. The comparison is between two calculation models, not a measurement.",
+      "criteria": [
+        "I calculate the values of the formula and compare the readings of the simulation with them as percentages.",
+        "I conclude that the error is about $2\\,\\%$ when the length of the coil is about five times its diameter.",
+        "I explain why the field of a short coil stays below the value of the formula."
+      ]
     },
     {
       "id": "johtopaatos",
@@ -351,7 +365,7 @@
         },
         {
           "text": "There is no error in the calculation; the field of a coil is usually as weak as the Earth's field.",
-          "feedback": "The fields of school coils are typically millitesla, hundreds of times stronger than the Earth's field. Check the units: the unit of $\\mu_0$ requires the length in metres."
+          "feedback": "The fields of school coils are typically millitesla, tens of times or about a hundred times stronger than the Earth's field. Check the units: the unit of $\\mu_0$ requires the length in metres."
         }
       ]
     },

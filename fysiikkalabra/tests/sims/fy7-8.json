@@ -140,5 +140,32 @@
   "expected": 1,
   "tol": 0,
   "note": "the readout says when the transfer is impossible"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'linja'); I(R[0],20); I(R[1],100); I(R[2],100);",
+  "expr": "(() => { const S=window.simState, r=document.querySelector('#sim-root .readout').textContent; return S.mahdoton && r.includes('vähintään yhtä suuri') && S.labels.some(q=>q.s.includes('\\\\ge P')) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "20 kV, 100 MW, 100 km: R I = U, P_h = P = 100 MW: 'at least as large', P_h ≥ P"
+ },
+ {
+  "expr": "document.body.textContent.includes('Jos häviöteho olisi vähintään yhtä suuri') ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "model box: the limit case is included"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'linja'); I(R[0],400); I(R[1],200); I(R[2],150);",
+  "expr": "window.simState.labels.some(q=>q.s==='$19{,}9\\\\,\\\\text{kV}$') ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "town side voltage 20 kV · (1 − R I / U) = 19,9 kV at 400 kV, 200 MW, 150 km"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'linja'); I(R[0],50); I(R[1],200); I(R[2],150);",
+  "expr": "window.simState.labels.some(q=>q.s==='$10{,}4\\\\,\\\\text{kV}$') ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "town side voltage 10,4 kV at 50 kV, 200 MW, 150 km"
  }
 ]

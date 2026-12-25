@@ -61,16 +61,16 @@
       "choices": [
         {
           "text": "The speed increases, because the magnetic field attracts the proton.",
-          "feedback": "The values of the model contradict this: when the proton has gone round a semicircle and returned to the detector, its speed is still the same as at the start, for example $1.00 \\cdot 10^{6}\\,\\text{m/s}$. The magnetic force is perpendicular to the velocity, so it does no work and does not increase the kinetic energy."
+          "feedback": "In the model, something else happens: when the proton has gone round a semicircle and returned to the detector, its speed is still the same as at the start, for example $1.00 \\cdot 10^{6}\\,\\text{m/s}$. The magnetic force is perpendicular to the velocity, so it does no work and does not increase the kinetic energy."
         },
         {
           "text": "The speed decreases, because the magnetic field brakes the motion.",
-          "feedback": "The values of the model contradict this: at the end the speed is the same as at the start, for example $1.00 \\cdot 10^{6}\\,\\text{m/s}$. A force that is perpendicular to the motion all the time neither increases nor decreases the speed but turns the direction of the motion."
+          "feedback": "In the model, something else happens: at the end the speed is the same as at the start, for example $1.00 \\cdot 10^{6}\\,\\text{m/s}$. A force that is perpendicular to the motion all the time neither increases nor decreases the speed but turns the direction of the motion."
         },
         {
           "text": "The speed stays the same, but the direction of the motion changes.",
           "correct": true,
-          "feedback": "The values of the model support this: at the end the speed is the same as at the start, for example $1.00 \\cdot 10^{6}\\,\\text{m/s}$, although the proton has turned through a semicircle and moves in the opposite direction. The magnetic force is perpendicular to the velocity all the time, so it does no work."
+          "feedback": "This is just what happens in the model: at the end the speed is the same as at the start, for example $1.00 \\cdot 10^{6}\\,\\text{m/s}$, although the proton has turned through a semicircle and moves in the opposite direction. The magnetic force is perpendicular to the velocity all the time, so it does no work."
         }
       ]
     },
@@ -90,23 +90,23 @@
         {
           "text": "The radius halves, because a greater force acts on the greater speed.",
           "figure": "fy7-2/opt-radius-half",
-          "feedback": "The values of the model contradict this: at a speed of $1.0 \\cdot 10^{6}\\,\\text{m/s}$ the proton strikes the detector $10.4\\,\\text{cm}$ from the slit, at a speed of $2.0 \\cdot 10^{6}\\,\\text{m/s}$ $20.9\\,\\text{cm}$ from it. The force does double, but turning a faster particle onto the same path would need a centripetal force $mv^2 : r$, which grows as the square of the speed."
+          "feedback": "In the model, something else happens: at a speed of $1.0 \\cdot 10^{6}\\,\\text{m/s}$ the proton strikes the detector $10.4\\,\\text{cm}$ from the slit, at a speed of $2.0 \\cdot 10^{6}\\,\\text{m/s}$ $20.9\\,\\text{cm}$ from it. The force does double, but turning a faster particle onto the same path would need a centripetal force $mv^2 : r$, which grows as the square of the speed."
         },
         {
           "text": "The radius stays the same, because the force grows in the same proportion as the speed.",
           "figure": "fy7-2/opt-radius-same",
-          "feedback": "The values of the model contradict this: the point of impact moves from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. The force grows with the speed, but the centripetal force needed, $mv^2 : r$, grows as the square of the speed, so the path becomes gentler."
+          "feedback": "In the model, something else happens: the point of impact moves from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. The force grows with the speed, but the centripetal force needed, $mv^2 : r$, grows as the square of the speed, so the path becomes gentler."
         },
         {
           "text": "The radius doubles, because the path becomes gentler as the speed increases.",
           "figure": "fy7-2/opt-radius-double",
           "correct": true,
-          "feedback": "The values of the model support this: the distance of the point of impact from the slit, that is the diameter of the path, grows from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. From the equation $|q|vB = mv^2 : r$ we get $r = mv : (|q|B)$, so the radius is directly proportional to the speed."
+          "feedback": "This is just what happens in the model: the distance of the point of impact from the slit, that is the diameter of the path, grows from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. From the equation $|q|vB = mv^2 : r$ we get $r = mv : (|q|B)$, so the radius is directly proportional to the speed."
         },
         {
           "text": "The radius quadruples, because the kinetic energy quadruples.",
           "figure": "fy7-2/opt-radius-quad",
-          "feedback": "The values of the model contradict this: the point of impact only doubles, from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. The radius depends on the product $mv$, not on the kinetic energy: $r = mv : (|q|B)$."
+          "feedback": "In the model, something else happens: the point of impact only doubles, from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. The radius depends on the product $mv$, not on the kinetic energy: $r = mv : (|q|B)$."
         }
       ]
     },
@@ -125,15 +125,15 @@
         {
           "text": "It travels straight like the proton, because the speed is the same.",
           "correct": true,
-          "feedback": "The values of the model support this: the deflection of all the particles is $0\\,\\text{cm}$. The forces $F_\\text{s} = |q|E$ and $F_\\text{m} = |q|vB$ on the alpha particle are each twice those on the proton, $4.8 \\cdot 10^{-14}\\,\\text{N}$, but still equal and opposite. The selector selects the speed $v = E : B$, not the mass or the charge."
+          "feedback": "This is just what happens in the model: the deflection of all the particles is $0\\,\\text{cm}$. The forces $F_\\text{s} = |q|E$ and $F_\\text{m} = |q|vB$ on the alpha particle are each twice those on the proton, $4.8 \\cdot 10^{-14}\\,\\text{N}$, but still equal and opposite. The selector selects the speed $v = E : B$, not the mass or the charge."
         },
         {
           "text": "It curves in the direction of the electric force, because its charge is greater.",
-          "feedback": "The values of the model contradict this: the alpha particle also travels straight. Twice the charge doubles the electric force but also the magnetic force $|q|vB$, so the forces still cancel each other."
+          "feedback": "In the model, something else happens: the alpha particle also travels straight. Twice the charge doubles the electric force but also the magnetic force $|q|vB$, so the forces still cancel each other."
         },
         {
           "text": "It curves, because the fields have been adjusted for the mass of the proton.",
-          "feedback": "The values of the model contradict this: the deflection is $0\\,\\text{cm}$ for all the particles. The mass does not appear in the condition $|q|E = |q|vB$ at all. When the forces are equal and opposite, the net force is zero, and a zero force does not bend even a heavy particle."
+          "feedback": "In the model, something else happens: the deflection is $0\\,\\text{cm}$ for all the particles. The mass does not appear in the condition $|q|E = |q|vB$ at all. When the forces are equal and opposite, the net force is zero, and a zero force does not bend even a heavy particle."
         }
       ]
     },

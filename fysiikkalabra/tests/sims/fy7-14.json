@@ -224,5 +224,19 @@
   "expected": 1,
   "tol": 0,
   "note": "the readout shows 2nd = 274,0 nm"
+ },
+ {
+  "expr": "(() => { const S=window.simState, t=document.querySelector('#sim-root .readout').textContent; return S.shifts===1 && S.nref===1 && /kääntäviä heijastuksia: 1+Heij/.test(t) && !S.labels.some(l=>/pinnoite|\\$d\\$/.test(l.s)) && S.labels.some(l=>/ilma–lasi/.test(l.s)) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'pinnoite'); I(R[0],0);",
+  "note": "bare glass (coating, d = 0): one inverting reflection, one reflected wave, the surface labelled air–glass"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return S.shifts===2 && S.nref===2 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'pinnoite'); I(R[0],100);",
+  "note": "a coating, d = 100 nm: two reflected waves"
  }
 ]

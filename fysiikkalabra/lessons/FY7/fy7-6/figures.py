@@ -1,7 +1,7 @@
 """Figures of this lesson (scripts/figlib.py); `python scripts/figures.py fy7-6` writes them into lesson.md.
 FY7 colours (course brief): force #c92a2a, velocity #1971c2, current #7048e8, magnetic field #2b8a3e, N pole #f2a69c,
-S pole #d0e6fb; into the page a cross, out of the page a dot in a circle. Energy: the loss of potential energy muted,
-kinetic energy #1971c2, internal energy (heat) #e8590c."""
+S pole #d0e6fb; into the page a cross, out of the page a dot in a circle. Energy: the loss of potential energy #2b8a3e,
+kinetic energy #e8590c, internal energy (heat) #c92a2a."""
 import math
 from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, GOOD, IRON,
                     COPPER, ALUMINIUM, METAL_EDGE, SAND, SAND_LIGHT, SAND_DARK, GRAIN, GLASS, PAPER, HEAT, HEAT_LIGHT,
@@ -132,16 +132,16 @@ def energy():
               xlabel=None, ylabel=r"E\ (\text{mJ})", origin_label=True)
     groups = (("muovi", 196.2, 196.2, 0.0), ("kupari", 196.2, 0.225, 195.975))
     for gi, (name, ep, ek, q) in enumerate(groups):
-        for bi, (val, col, lab) in enumerate(((ep, MUTED, r"\Delta E_\text{p}"), (ek, COLD, r"E_\text{k}"), (q, HEAT, r"Q"))):
+        for bi, (val, col, lab) in enumerate(((ep, GOOD, r"\Delta E_\text{p}"), (ek, HEAT, r"E_\text{k}"), (q, HOT, r"Q"))):
             x = 0.6 + gi * 3.4 + bi * 0.9
             x0, x1 = ax.X(x), ax.X(x + 0.7)
             if val > 0.5: f.rect(x0, ax.Y(val), x1 - x0, ax.Y(0) - ax.Y(val), col)
-            f.tex((x0 + x1) / 2, 302, lab, "middle", COLD if col == COLD else HEAT if col == HEAT else INK)
+            f.tex((x0 + x1) / 2, 302, lab, "middle", col)
         f.tex(ax.X(0.6 + gi * 3.4 + 1.25), 342, r"\text{" + name + r"putki}", "middle", w=150)
     # the copper tube's kinetic energy: too small to see, said in words
     xk = ax.X(0.6 + 3.4 + 0.9 + 0.35)
     f.line(xk, ax.Y(0) - 4, xk, ax.Y(60), MUTED, 1.5, "5 4")
-    f.tex(xk, ax.Y(70), r"0{,}2\,\text{mJ}", "middle", COLD, bg=True)
+    f.tex(xk, ax.Y(70), r"0{,}2\,\text{mJ}", "middle", HEAT, bg=True)
     return f.svg()
 
 

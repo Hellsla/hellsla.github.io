@@ -87,15 +87,15 @@
         {
           "text": "It falls to a quarter.",
           "correct": true,
-          "feedback": "The values of the model support this: at $200\\,\\text{kV}$ the current is $1000\\,\\text{A}$ and the loss $6.0\\,\\text{MW}$, at $400\\,\\text{kV}$ the current is $500\\,\\text{A}$ and the loss $1.5\\,\\text{MW}$. The current halves, and the power loss $P_\\text{h} = R I^2$ falls to a quarter."
+          "feedback": "This is just what happens in the model: at $200\\,\\text{kV}$ the current is $1000\\,\\text{A}$ and the loss $6.0\\,\\text{MW}$, at $400\\,\\text{kV}$ the current is $500\\,\\text{A}$ and the loss $1.5\\,\\text{MW}$. The current halves, and the power loss $P_\\text{h} = R I^2$ falls to a quarter."
         },
         {
           "text": "It becomes four times as large, because the power is $P = U^2 : R$.",
-          "feedback": "The values of the model contradict this: the loss decreases from $6.0\\,\\text{MW}$ to $1.5\\,\\text{MW}$. In the expression $U^2 : R$ the voltage is the voltage across the resistor, but the transmission voltage is not across the resistance of the line. The loss of the line depends on the current: $P_\\text{h} = R I^2$."
+          "feedback": "In the model, something else happens: the loss decreases from $6.0\\,\\text{MW}$ to $1.5\\,\\text{MW}$. In the expression $U^2 : R$ the voltage is the voltage across the resistor, but the transmission voltage is not across the resistance of the line. The loss of the line depends on the current: $P_\\text{h} = R I^2$."
         },
         {
           "text": "It stays the same, because the transmitted power is the same.",
-          "feedback": "The values of the model contradict this: the loss decreases from $6.0\\,\\text{MW}$ to $1.5\\,\\text{MW}$. The same power flows at a higher voltage with a smaller current, and it is the current that heats the line: $P_\\text{h} = R I^2$."
+          "feedback": "In the model, something else happens: the loss decreases from $6.0\\,\\text{MW}$ to $1.5\\,\\text{MW}$. The same power flows at a higher voltage with a smaller current, and it is the current that heats the line: $P_\\text{h} = R I^2$."
         }
       ]
     },
@@ -105,7 +105,7 @@
       "type": "sim",
       "text": "A power plant sends power to a city along a power line. Choose the transmission voltage, the power and the length of the line, and watch how large a share of the power becomes internal energy in the line.",
       "howto": "Adjust the transmission voltage $U$, the transmitted power $P$ and the length of the line $l$. On the left of the picture is the power plant with its step-up transformer, in the middle the power line, and on the right the step-down transformer and the city. The line turns the redder, the larger the share of the power that becomes internal energy in it. The *bars* under the picture show the power that arrives (green) and the power loss (orange) on the same scale. From the Readings row you see the current of the line, its resistance and the turns ratio of the step-up transformer. *View* chooses the transformer or the power line. In the transformer you adjust the turns of the coils and the load resistance.",
-      "model": "The model treats the transmission in a simplified way as transmission along two conductors: the power $P$ is sent by the power plant at the voltage $U$, and the total resistance of the conductors is $R = 0.040\\,\\tfrac{\\Omega}{\\text{km}} \\cdot l$. The real transmission grid is three-phase, but the dependence of the loss on the current is the same. The voltage of the generator is always $20\\,\\text{kV}$, and the transformers are assumed to be ideal. If the power loss would be greater than the power sent, the transmission is not possible, and the model says so. The readings are values calculated by the model, not measurements. The transformer is ideal, and the flux drawn in the core is an illustration. If the secondary voltage is raised while the resistance of the load stays the same, both the current and the power increase.",
+      "model": "The model treats the transmission in a simplified way as transmission along two conductors: the power $P$ is sent by the power plant at the voltage $U$, and the total resistance of the conductors is $R = 0.040\\,\\tfrac{\\Omega}{\\text{km}} \\cdot l$. The real transmission grid is three-phase, but the dependence of the loss on the current is the same. The voltage of the generator is always $20\\,\\text{kV}$, and the transformers are assumed to be ideal. If the power loss would be at least as large as the power sent, the transmission is not possible, and the model says so. The readings are values calculated by the model, not measurements. The transformer is ideal, and the flux drawn in the core is an illustration. If the secondary voltage is raised while the resistance of the load stays the same, both the current and the power increase.",
       "calc": "The current of the line is obtained from the power and the transmission voltage, $I = P : U$, and the power that becomes internal energy in the line is\n\n$$P_\\text{h} = R I^2$$\n\nThe power that arrives is $P_\\text{arriving} = P - P_\\text{h}$, and the share of the loss is $P_\\text{h} : P$. The turns ratio of the step-up transformer is $N_1 : N_2 = 20\\,\\text{kV} : U$."
     },
     {
@@ -152,6 +152,20 @@
         }
       ],
       "min": 3
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Open task: how long can the line be?",
+      "prompt": "A new power line may waste at most $2.0\\,\\%$ of the power transmitted. Use the simulation to find out how long the line can be when the power is $100\\,\\text{MW}$ and the voltage $110\\,\\text{kV}$. Then choose one change yourself (power or voltage) and find out how the greatest length changes. Justify the result with formulas.",
+      "model": "When $U = 110\\,\\text{kV}$ and $P = 100\\,\\text{MW}$, the current is $909\\,\\text{A}$. At a length of $60\\,\\text{km}$ the loss is $1.98\\,\\%$ and at $70\\,\\text{km}$ it is $2.31\\,\\%$, so the greatest length, to the precision of the slider, is $60\\,\\text{km}$. The share of the loss is $\\tfrac{P_\\text{h}}{P} = \\tfrac{R I^2}{P} = \\tfrac{R P}{U^2}$, and $R$ is proportional to the length. When the power doubles to $200\\,\\text{MW}$, the length halves: $30\\,\\text{km}$ again gives $1.98\\,\\%$. When the voltage doubles to $220\\,\\text{kV}$ and the power is $100\\,\\text{MW}$, the length becomes four times as great: $240\\,\\text{km}$ gives $1.98\\,\\%$ and $250\\,\\text{km}$ $2.07\\,\\%$. The numbers are values of a simplified two-conductor model; a real line is three-phase, and its resistance depends on the conductors.",
+      "criteria": [
+        "I find the greatest length at which the loss is at most $2.0\\,\\%$ of the power.",
+        "I change only one quantity, the power or the voltage, and compare the new greatest length with the original one.",
+        "I justify the result with the equation $\\tfrac{P_\\text{h}}{P} = \\tfrac{R P}{U^2}$."
+      ]
     },
     {
       "id": "johtopaatos",

@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "Punainen, koska sen aallonpituus on pisin.",
-          "feedback": "Mallin arvot kumoavat tämän. Kun huippukulma on $60^\\circ$ ja tulokulma $50^\\circ$, punainen poikkeaa $38{,}4^\\circ$ ja violetti $39{,}8^\\circ$. Pitkä aallonpituus ei tarkoita suurta taittumista. Lasissa punaisen taitekerroin $1{,}5143$ on pienin, joten punainen taittuu vähiten."
+          "feedback": "Mallissa käy toisin. Kun huippukulma on $60^\\circ$ ja tulokulma $50^\\circ$, punainen poikkeaa $38{,}4^\\circ$ ja violetti $39{,}8^\\circ$. Pitkä aallonpituus ei tarkoita suurta taittumista. Lasissa punaisen taitekerroin $1{,}5143$ on pienin, joten punainen taittuu vähiten."
         },
         {
           "text": "Violetti, koska sen taitekerroin lasissa on suurin.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Jokaisella huippukulmalla violetin poikkeamakulma on suurempi kuin punaisen, esimerkiksi $39{,}8^\\circ$ ja $38{,}4^\\circ$, kun huippukulma on $60^\\circ$. Violetin taitekerroin $1{,}5302$ on suurempi kuin punaisen taitekerroin $1{,}5143$, joten violetti taittuu kummassakin pinnassa eniten."
+          "feedback": "Mallissa käy juuri näin. Jokaisella huippukulmalla violetin poikkeamakulma on suurempi kuin punaisen, esimerkiksi $39{,}8^\\circ$ ja $38{,}4^\\circ$, kun huippukulma on $60^\\circ$. Violetin taitekerroin $1{,}5302$ on suurempi kuin punaisen taitekerroin $1{,}5143$, joten violetti taittuu kummassakin pinnassa eniten."
         },
         {
           "text": "Kaikki värit poikkeavat yhtä paljon; prisma vain värjää valon reunat.",
-          "feedback": "Mallin arvot kumoavat tämän. Punaisen ja violetin poikkeamakulmat ovat erilaiset, ja ero kasvaa huippukulman mukana $0{,}53^\\circ$:sta $4{,}4^\\circ$:een. Prisma ei värjää valoa. Se erottaa värit, jotka ovat jo valkoisessa valossa, koska taitekerroin on eri väreille eri suuri."
+          "feedback": "Mallissa käy toisin. Punaisen ja violetin poikkeamakulmat ovat erilaiset, ja ero kasvaa huippukulman mukana $0{,}53^\\circ$:sta $4{,}4^\\circ$:een. Prisma ei värjää valoa. Se erottaa värit, jotka ovat jo valkoisessa valossa, koska taitekerroin on eri väreille eri suuri."
         }
       ]
     },
@@ -101,7 +101,7 @@
       "type": "sim",
       "text": "Kapea valkoisen valon kimppu osuu prismaan pimennetyssä huoneessa. Säädä huippukulmaa, tulokulmaa ja ainetta. Seuraa, kuinka paljon kukin väri poikkeaa.",
       "howto": "Säädä prisman huippukulmaa $A$ ja tulokulmaa $\\alpha_1$ ja valitse aine. Valkoinen säde tulee vasemmalta. Prismassa se hajoaa seitsemäksi värisäteeksi, jotka näyttävät päällekkäin valkoisilta. Oikealla olevaan varjostimeen osuu spektri. Katkoviivat ovat pintojen normaalit ja tulevan säteen jatke. Värisäteen ja jatkeen välinen kulma on poikkeamakulma. Lukemat-riviltä näet punaisen ($656\\,\\text{nm}$) ja violetin ($405\\,\\text{nm}$) poikkeamakulmat, niiden eron ja taitekertoimet.",
-      "model": "Malli käsittelee valoa säteinä. Kapea kimppu osuu prisman vasemman sivun keskelle. Jokaisen värin suunta lasketaan taittumislaista $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ kummassakin pinnassa. Prisma on ilmassa, ja ilman taitekerroin on $1$. Taitekerroin saadaan käyrästä, joka on sovitettu aineen taulukkoarvoihin. Kruunulasin ja veden punaisen ja violetin taitekertoimet ovat luvun taulukon arvot. Pinnoista heijastuvaa osaa valosta ei piirretä. Jos väri ei pääse ulos toisesta pinnasta, sen säde piirretään heijastuneena takaisin lasiin. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
+      "model": "Malli käsittelee valoa säteinä. Kapea kimppu osuu prisman vasemman sivun keskelle. Jokaisen värin suunta lasketaan taittumislaista $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ kummassakin pinnassa. Prisma on ilmassa, ja ilman taitekerroin on $1$. Taitekerroin saadaan käyrästä, joka on sovitettu aineen taulukkoarvoihin. Kruunulasin ja veden punaisen ja violetin taitekertoimet ovat luvun taulukon arvot. Pinnoista heijastuvaa osaa valosta ei piirretä. Jos väri ei pääse ulos toisesta pinnasta, sen säde piirretään heijastuneena takaisin prismaan. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Ensimmäisessä pinnassa $\\sin\\alpha_2 = \\sin\\alpha_1 : n$. Lasin sisällä $\\alpha_3 = A - \\alpha_2$, ja toisessa pinnassa $\\sin\\alpha_4 = n \\sin\\alpha_3$. Poikkeamakulma on\n\n$$\\delta = \\alpha_1 + \\alpha_4 - A$$\n\nja värien ero on $\\Delta\\delta = \\delta_\\text{v} - \\delta_\\text{p}$. Jos $n \\sin\\alpha_3 > 1$, väri ei pääse ulos."
     },
     {
@@ -202,11 +202,11 @@
           },
           {
             "text": "Se kasvaa koko ajan samassa suhteessa kuin tulokulma kasvaa.",
-            "feedback": "Mallin arvot kumoavat tämän. Kun tulokulma kasvaa $40^\\circ$:sta $50^\\circ$:een, poikkeamakulma pienenee $40{,}0^\\circ$:sta $38{,}4^\\circ$:een. Vasta sen jälkeen se kasvaa. Poikkeamakulmalla on pienin arvo."
+            "feedback": "Mallissa käy toisin. Kun tulokulma kasvaa $40^\\circ$:sta $50^\\circ$:een, poikkeamakulma pienenee $40{,}0^\\circ$:sta $38{,}4^\\circ$:een. Vasta sen jälkeen se kasvaa. Poikkeamakulmalla on pienin arvo."
           },
           {
             "text": "Se pysyy samana, koska prisma ja sen aine eivät muutu.",
-            "feedback": "Mallin arvot kumoavat tämän. $\\delta_\\text{p}$ vaihtelee välillä $38{,}4^\\circ$–$50{,}3^\\circ$. Kun tulokulma muuttuu, muuttuvat myös $\\alpha_2$, $\\alpha_3$ ja $\\alpha_4$. Niiden mukana muuttuu $\\delta = \\alpha_1 + \\alpha_4 - A$."
+            "feedback": "Mallissa käy toisin. $\\delta_\\text{p}$ vaihtelee välillä $38{,}4^\\circ$–$50{,}3^\\circ$. Kun tulokulma muuttuu, muuttuvat myös $\\alpha_2$, $\\alpha_3$ ja $\\alpha_4$. Niiden mukana muuttuu $\\delta = \\alpha_1 + \\alpha_4 - A$."
           }
         ]
       },

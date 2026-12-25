@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "Kun käämin taso on kohtisuorassa kenttää vastaan ja vuo on suurin.",
-          "feedback": "Mallin kuvaajat kumoavat tämän: kun vuo on suurin, $\\Phi = BA$, jännite on $e = 0$. Vuo on silloin käännekohdassaan eikä hetkeen juuri muutu, ja jännite riippuu vuon muutosnopeudesta, ei vuon suuruudesta."
+          "feedback": "Mallissa käy toisin: kun vuo on suurin, $\\Phi = BA$, jännite on $e = 0$. Vuo on silloin käännekohdassaan eikä hetkeen juuri muutu, ja jännite riippuu vuon muutosnopeudesta, ei vuon suuruudesta."
         },
         {
           "text": "Kun käämin taso on kentän suuntainen ja vuo on nolla.",
           "correct": true,
-          "feedback": "Mallin kuvaajat tukevat tätä: kun $\\Phi = 0$, jännite on huippuarvossaan $e_0$, esimerkiksi $2{,}51\\,\\text{V}$, kun $f = 2{,}0\\,\\text{Hz}$. Silloin käämin sivut liikkuvat kohtisuoraan kenttäviivojen poikki, ja vuo muuttuu nopeimmin."
+          "feedback": "Mallissa käy juuri näin: kun $\\Phi = 0$, jännite on huippuarvossaan $e_0$, esimerkiksi $2{,}51\\,\\text{V}$, kun $f = 2{,}0\\,\\text{Hz}$. Silloin käämin sivut liikkuvat kohtisuoraan kenttäviivojen poikki, ja vuo muuttuu nopeimmin."
         },
         {
           "text": "Jännite on yhtä suuri kaikissa asennoissa, koska käämi pyörii tasaisesti.",
-          "feedback": "Mallin kuvaajat kumoavat tämän: jännite vaihtelee sinimuotoisesti välillä $-e_0$ ja $e_0$ ja käy kahdesti kierroksessa nollassa. Pyöriminen on tasaista, mutta vuo muuttuu eri asennoissa eri nopeudella."
+          "feedback": "Mallissa käy toisin: jännite vaihtelee sinimuotoisesti välillä $-e_0$ ja $e_0$ ja käy kahdesti kierroksessa nollassa. Pyöriminen on tasaista, mutta vuo muuttuu eri asennoissa eri nopeudella."
         }
       ]
     },
@@ -83,16 +83,16 @@
       "choices": [
         {
           "text": "Se pysyy samana; vain jännitteen taajuus kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat tämän: taajuudella $1{,}0\\,\\text{Hz}$ huippuarvo on $1{,}26\\,\\text{V}$ ja taajuudella $2{,}0\\,\\text{Hz}$ $2{,}51\\,\\text{V}$. Sama vuon muutos tapahtuu puolessa ajassa, joten muutosnopeus ja jännite kaksinkertaistuvat."
+          "feedback": "Mallissa käy toisin: taajuudella $1{,}0\\,\\text{Hz}$ huippuarvo on $1{,}26\\,\\text{V}$ ja taajuudella $2{,}0\\,\\text{Hz}$ $2{,}51\\,\\text{V}$. Sama vuon muutos tapahtuu puolessa ajassa, joten muutosnopeus ja jännite kaksinkertaistuvat."
         },
         {
           "text": "Se kaksinkertaistuu, ja myös jännitteen taajuus kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: huippuarvo kasvaa $1{,}26\\,\\text{V}$:sta $2{,}51\\,\\text{V}$:iin, ja jaksonaika lyhenee $1{,}0\\,\\text{s}$:sta $0{,}50\\,\\text{s}$:iin. Vuo muuttuu yhtä paljon puolessa ajassa, joten $\\Delta\\Phi : \\Delta t$ kaksinkertaistuu."
+          "feedback": "Mallissa käy juuri näin: huippuarvo kasvaa $1{,}26\\,\\text{V}$:sta $2{,}51\\,\\text{V}$:iin, ja jaksonaika lyhenee $1{,}0\\,\\text{s}$:sta $0{,}50\\,\\text{s}$:iin. Vuo muuttuu yhtä paljon puolessa ajassa, joten $\\Delta\\Phi : \\Delta t$ kaksinkertaistuu."
         },
         {
           "text": "Se nelinkertaistuu, koska sekä vuon muutos että sen nopeus kaksinkertaistuvat.",
-          "feedback": "Mallin arvot kumoavat tämän: huippuarvo kasvaa $1{,}26\\,\\text{V}$:sta $2{,}51\\,\\text{V}$:iin eli vain kaksinkertaiseksi. Vuon muutos kierroksessa on sama, $BA$:sta $-BA$:han; vain aika, jossa se tapahtuu, puolittuu."
+          "feedback": "Mallissa käy toisin: huippuarvo kasvaa $1{,}26\\,\\text{V}$:sta $2{,}51\\,\\text{V}$:iin eli vain kaksinkertaiseksi. Vuon muutos kierroksessa on sama, $BA$:sta $-BA$:han; vain aika, jossa se tapahtuu, puolittuu."
         }
       ]
     },

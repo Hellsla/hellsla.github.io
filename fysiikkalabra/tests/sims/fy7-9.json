@@ -182,5 +182,12 @@
   "expected": 1,
   "tol": 0,
   "note": "300 K: the readout says below 0,01 % and infrared"
+ },
+ {
+  "setup": "const R=document.querySelector('#sim-root input[type=range]'), Se=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R,800); I(Se,'lyhyt');",
+  "expr": "window.simState.glow >= 0.15 ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "800 K: the glow is visible (the readout says dark red)"
  }
 ]

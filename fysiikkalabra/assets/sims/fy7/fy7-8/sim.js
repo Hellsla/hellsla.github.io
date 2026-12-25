@@ -266,7 +266,7 @@ new p5((p) => {
     // the sent power P as a dashed outline behind the delivered bar
     p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 4]); p.rect(xb, ya - 3, s.P * sc, bh + 6, 2); p.drawingContext.setLineDash([]);
     lab(s.mahdoton ? '$0\\,\\text{MW}$' : `$${mw(s.perille)}\\,\\text{MW}$`, xb + Math.max(wa, s.P * sc) + 8, ya + bh * 0.5 + fh * 0.35, 'l', fh, INKC);
-    lab(s.mahdoton ? '$P_\\text{h} > P$' : `$${mw(s.Ph)}\\,\\text{MW}$`, xb + Math.min(wb, wmax) + 8, yb + bh * 0.5 + fh * 0.35, 'l', fh, s.mahdoton ? HOT : INKC);
+    lab(s.mahdoton ? '$P_\\text{h} \\ge P$' : `$${mw(s.Ph)}\\,\\text{MW}$`, xb + Math.min(wb, wmax) + 8, yb + bh * 0.5 + fh * 0.35, 'l', fh, s.mahdoton ? HOT : INKC);
   }
 
   // every canvas text: drawn and its ink box pushed to simState.labels (canvas coordinates)

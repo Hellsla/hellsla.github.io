@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "They stay in place, but there are more of them, because there are more slits.",
-          "feedback": "The values of the model disprove this: the dot moves from $19.9\\,\\text{cm}$ to $42.4\\,\\text{cm}$. The directions of the maxima depend on the spacing $d$ of the slits, not on the number of slits. In fact a denser grating gives fewer maxima: a grating with $600$ lines gives only $k = 0, \\pm 1, \\pm 2$."
+          "feedback": "In the model, something else happens: the dot moves from $19.9\\,\\text{cm}$ to $42.4\\,\\text{cm}$. The directions of the maxima depend on the spacing $d$ of the slits, not on the number of slits. In fact a denser grating gives fewer maxima: a grating with $600$ lines gives only $k = 0, \\pm 1, \\pm 2$."
         },
         {
           "text": "They move farther from the central maximum.",
           "correct": true,
-          "feedback": "The values of the model support this: when $L = 1.00\\,\\text{m}$, the dot is $19.9\\,\\text{cm}$ from the central maximum with a $300$-line grating and $42.4\\,\\text{cm}$ with a $600$-line grating. In a denser grating the spacing $d$ of the slits is smaller, so a larger angle is needed to reach the same path difference $\\lambda$."
+          "feedback": "This is just what happens in the model: when $L = 1.00\\,\\text{m}$, the dot is $19.9\\,\\text{cm}$ from the central maximum with a $300$-line grating and $42.4\\,\\text{cm}$ with a $600$-line grating. In a denser grating the spacing $d$ of the slits is smaller, so a larger angle is needed to reach the same path difference $\\lambda$."
         },
         {
           "text": "They move closer to the central maximum.",
-          "feedback": "The values of the model disprove this: with a $300$-line grating the dot is $19.9\\,\\text{cm}$ and with a $600$-line grating $42.4\\,\\text{cm}$ from the central maximum. When the spacing $d$ of the slits decreases, the path difference $d\\sin\\theta$ grows more slowly with the angle, so the maximum is at a larger angle."
+          "feedback": "In the model, something else happens: with a $300$-line grating the dot is $19.9\\,\\text{cm}$ and with a $600$-line grating $42.4\\,\\text{cm}$ from the central maximum. When the spacing $d$ of the slits decreases, the path difference $d\\sin\\theta$ grows more slowly with the angle, so the maximum is at a larger angle."
         }
       ]
     },
@@ -83,16 +83,16 @@
       "choices": [
         {
           "text": "Blue, because blue light is refracted the most in a prism, too.",
-          "feedback": "The values of the model disprove this: the maximum of blue is at $15.66^\\circ$ and that of red at $22.95^\\circ$. In a prism blue is refracted most, because the refractive index of glass is largest for it. In a grating the angle is decided by the path difference: a longer wavelength needs a larger path difference and therefore a larger angle."
+          "feedback": "In the model, something else happens: the maximum of blue is at $15.66^\\circ$ and that of red at $22.95^\\circ$. In a prism blue is refracted most, because the refractive index of glass is largest for it. In a grating the angle is decided by the path difference: a longer wavelength needs a larger path difference and therefore a larger angle."
         },
         {
           "text": "Red, because its wavelength is the longest.",
           "correct": true,
-          "feedback": "The values of the model support this: the angles are $15.66^\\circ$ ($450\\,\\text{nm}$), $18.61^\\circ$ ($532\\,\\text{nm}$) and $22.95^\\circ$ ($650\\,\\text{nm}$). In a maximum the path difference $d\\sin\\theta$ is one wavelength, so a longer wavelength needs a larger angle. The order is the opposite of that in a prism."
+          "feedback": "This is just what happens in the model: the angles are $15.66^\\circ$ ($450\\,\\text{nm}$), $18.61^\\circ$ ($532\\,\\text{nm}$) and $22.95^\\circ$ ($650\\,\\text{nm}$). In a maximum the path difference $d\\sin\\theta$ is one wavelength, so a longer wavelength needs a larger angle. The order is the opposite of that in a prism."
         },
         {
           "text": "All at the same angle, because the grating is the same.",
-          "feedback": "The values of the model disprove this: the angles are $15.66^\\circ$, $18.61^\\circ$ and $22.95^\\circ$. The same grating gives the same spacing $d$ of the slits, but the path difference in a maximum must be exactly one wavelength, so the angle depends on the wavelength."
+          "feedback": "In the model, something else happens: the angles are $15.66^\\circ$, $18.61^\\circ$ and $22.95^\\circ$. The same grating gives the same spacing $d$ of the slits, but the path difference in a maximum must be exactly one wavelength, so the angle depends on the wavelength."
         }
       ]
     },
@@ -274,6 +274,21 @@
       ],
       "min": 3,
       "optional": true
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "How wide does a narrow slit spread the light?",
+      "prompt": "Choose *Slits: single slit*. Design an experiment of your own to find out how the slit width $b$ affects the width of the central bright region. State what you keep constant. Read the distance $x$ of the first dark spot from the centre on the graph and the scale of the screen for at least three slit widths. Is the bright region halved when the slit becomes twice as wide? What does the graph leave out about the amount of light?",
+      "model": "I keep the wavelength $650\\,\\text{nm}$ and the distance $L = 1.00\\,\\text{m}$ constant. The first dark spot is about $85\\,\\text{cm}$ from the centre when $b = 1.0\\,\\mu\\text{m}$, about $34\\,\\text{cm}$ when $b = 2.0\\,\\mu\\text{m}$ and about $16\\,\\text{cm}$ when $b = 4.0\\,\\mu\\text{m}$. A narrower slit spreads the light more widely. When the slit widens from $2.0\\,\\mu\\text{m}$ to $4.0\\,\\mu\\text{m}$, the bright region narrows to roughly half ($34 : 16 \\approx 2.1$), but from $1.0\\,\\mu\\text{m}$ to $2.0\\,\\mu\\text{m}$ it narrows more ($85 : 34 = 2.5$). So the width on the screen is not exactly inversely proportional to the slit width, because at large angles $x = L\\tan\\theta$ grows faster than $\\sin\\theta$. The graph shows the intensity relative to the largest value of the pattern, so it does not show that less light gets through a narrow slit and the pattern is dimmer. The values are read from the graph of the model and are not measurements.",
+      "criteria": [
+        "I stated which quantities I kept constant and gave the distance of the first dark spot for at least three slit widths.",
+        "I concluded from the readings that a narrower slit spreads the light more widely.",
+        "I used the readings to show that the width of the bright region is not exactly inversely proportional to the slit width.",
+        "I said that the graph does not show how much light gets through the slit."
+      ]
     },
     {
       "id": "johtopaatos",

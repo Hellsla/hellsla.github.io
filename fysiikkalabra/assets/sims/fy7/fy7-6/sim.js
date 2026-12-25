@@ -16,6 +16,7 @@ new p5((p) => {
   const VT = { kupari: 0.15, alumiini: 0.15 * 5.96e7 / 3.77e7, rako: 1.5 };   // terminal speeds (m/s); plastic: none
   const RED = [201, 42, 42], VIOLET = [112, 72, 232], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], RULEC = [227, 220, 203];
   const NPOLE = [242, 166, 156], SPOLE = [208, 230, 251], HEATC = [232, 89, 12], COLDC = [25, 113, 194];
+  const EPC = [43, 138, 62], EKC = HEATC, QC = RED;                 // energies: potential green, kinetic orange, internal energy red
   const TRACE = { muovi: INKC, alumiini: [138, 150, 163], kupari: [184, 98, 45], rako: [184, 98, 45] };
   const TUBE = { muovi: [[238, 245, 249], [201, 214, 224]], alumiini: [[226, 231, 236], [160, 170, 181]],
                  kupari: [[222, 150, 104], [150, 76, 34]], rako: [[222, 150, 104], [150, 76, 34]] };
@@ -220,7 +221,8 @@ new p5((p) => {
 
   // --- the energy bars (local 400 × 165): the loss of potential energy, the kinetic energy and the tube's internal energy ---
   function bars(st, fh) {
-    const L = 96, W = 270, Emax = M * g * H, rows = [['$\\Delta E_\\text{p}$', st.Ep, MUTEDC], ['$E_\\text{k}$', st.Ek, COLDC], ['$Q$', st.Q, HEATC]];
+    const L = 96, W = 270, Emax = M * g * H, rows = [['$\\Delta E_\\text{p}$', st.Ep, EPC], ['$E_\\text{k}$', st.Ek, EKC], ['$Q$', st.Q, QC]];
+    window.fy76bars = rows.map((r) => r[2].join(','));
     lab(__('energia'), 14, 22, 'l', fh, INKC);
     rows.forEach(([name, E, col], i) => {
       const yr = 52 + i * 38;
@@ -233,7 +235,7 @@ new p5((p) => {
         if (wf > 8) { c.strokeStyle = 'rgba(255,255,255,0.55)'; c.lineWidth = 1.4; c.lineCap = 'round'; c.beginPath(); c.moveTo(L + 4, yr - 7.6); c.lineTo(L + wf - 4, yr - 7.6); c.stroke(); } }
       c.restore();
       p.noFill(); p.stroke(...RULEC); p.strokeWeight(1.5); p.rect(L, yr - 11, W, 22, 3);
-      lab(name, L - 12, yr + fh * 0.35, 'r', fh, col === MUTEDC ? INKC : col);
+      lab(name, L - 12, yr + fh * 0.35, 'r', fh, col);
     });
   }
 

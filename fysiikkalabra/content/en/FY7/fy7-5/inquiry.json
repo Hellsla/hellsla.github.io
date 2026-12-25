@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "The greatest voltage, because the whole coil is then in the magnetic field.",
-          "feedback": "The values of the model contradict this: when the coil is completely inside the field, the voltage is $0\\,\\text{mV}$, even though the flux is then at its greatest, $2.0\\,\\text{mWb}$. A voltage does not arise from the field but from a change in flux, and inside the field the flux through the coil does not change."
+          "feedback": "In the model, something else happens: when the coil is completely inside the field, the voltage is $0\\,\\text{mV}$, even though the flux is then at its greatest, $2.0\\,\\text{mWb}$. A voltage does not arise from the field but from a change in flux, and inside the field the flux through the coil does not change."
         },
         {
           "text": "Zero, because the magnetic flux through the coil does not then change.",
           "correct": true,
-          "feedback": "The values of the model support this: inside the field the voltage is $0\\,\\text{mV}$, and the flux graph is horizontal at $2.0\\,\\text{mWb}$. The voltage is $-20\\,\\text{mV}$ only during entry and $+20\\,\\text{mV}$ during exit, when the flux through the coil changes."
+          "feedback": "This is just what happens in the model: inside the field the voltage is $0\\,\\text{mV}$, and the flux graph is horizontal at $2.0\\,\\text{mWb}$. The voltage is $-20\\,\\text{mV}$ only during entry and $+20\\,\\text{mV}$ during exit, when the flux through the coil changes."
         },
         {
           "text": "The same voltage as on entry, because the coil is still moving at the same speed.",
-          "feedback": "The values of the model contradict this: on entry the voltage is $-20\\,\\text{mV}$, but inside the field it is $0\\,\\text{mV}$. Motion alone is not enough: a voltage arises only when the flux through the coil changes. Inside the field, as much field enters the area of the coil as leaves it."
+          "feedback": "In the model, something else happens: on entry the voltage is $-20\\,\\text{mV}$, but inside the field it is $0\\,\\text{mV}$. Motion alone is not enough: a voltage arises only when the flux through the coil changes. Inside the field, as much field enters the area of the coil as leaves it."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "It stays the same, because the coil and the field are the same.",
-          "feedback": "The values of the model contradict this: at a speed of $0.10\\,\\text{m/s}$ the voltage is $-20.0\\,\\text{mV}$, and at $0.20\\,\\text{m/s}$ it is $-40.0\\,\\text{mV}$. The change in flux is the same, $2.0\\,\\text{mWb}$, but it happens in half the time, so the rate of change and the voltage double."
+          "feedback": "In the model, something else happens: at a speed of $0.10\\,\\text{m/s}$ the voltage is $-20.0\\,\\text{mV}$, and at $0.20\\,\\text{m/s}$ it is $-40.0\\,\\text{mV}$. The change in flux is the same, $2.0\\,\\text{mWb}$, but it happens in half the time, so the rate of change and the voltage double."
         },
         {
           "text": "It doubles, but the entry takes half as long.",
           "correct": true,
-          "feedback": "The values of the model support this: the voltage changes from $-20.0\\,\\text{mV}$ to $-40.0\\,\\text{mV}$, and the duration of the entry shortens from $1.00\\,\\text{s}$ to $0.50\\,\\text{s}$. The same change in flux happens in half the time, so the rate of change is twice as great."
+          "feedback": "This is just what happens in the model: the voltage changes from $-20.0\\,\\text{mV}$ to $-40.0\\,\\text{mV}$, and the duration of the entry shortens from $1.00\\,\\text{s}$ to $0.50\\,\\text{s}$. The same change in flux happens in half the time, so the rate of change is twice as great."
         },
         {
           "text": "It halves, because the coil is at the edge of the field for a shorter time.",
-          "feedback": "The values of the model contradict this: the voltage grows from $-20.0\\,\\text{mV}$ to $-40.0\\,\\text{mV}$. A shorter time does not make the voltage smaller but greater, because the same change in flux $2.0\\,\\text{mWb}$ happens faster. Only the duration of the voltage pulse is shorter."
+          "feedback": "In the model, something else happens: the voltage grows from $-20.0\\,\\text{mV}$ to $-40.0\\,\\text{mV}$. A shorter time does not make the voltage smaller but greater, because the same change in flux $2.0\\,\\text{mWb}$ happens faster. Only the duration of the voltage pulse is shorter."
         }
       ]
     },

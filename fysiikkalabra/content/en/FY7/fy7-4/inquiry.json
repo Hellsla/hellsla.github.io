@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "The reading does not change with either current, because the wire touches neither the magnet nor the balance.",
-          "feedback": "The values of the model refute this: without a current the reading is $245.30\\,\\text{g}$, but with $6.0\\,\\text{A}$ it is $247.75\\,\\text{g}$. The magnetic field transmits the force without contact, and by Newton's third law the wire pushes the magnet with an equal and opposite force."
+          "feedback": "In the model, something else happens: without a current the reading is $245.30\\,\\text{g}$, but with $6.0\\,\\text{A}$ it is $247.75\\,\\text{g}$. The magnetic field transmits the force without contact, and by Newton's third law the wire pushes the magnet with an equal and opposite force."
         },
         {
           "text": "The reading changes, and when the direction of the current is reversed it changes by the same amount in the opposite direction.",
           "correct": true,
-          "feedback": "The values of the model support this: with $6.0\\,\\text{A}$ the reading is $247.75\\,\\text{g}$ and with $-6.0\\,\\text{A}$ it is $242.85\\,\\text{g}$, each $2.45\\,\\text{g}$ from the zero reading $245.30\\,\\text{g}$. The direction of the force depends on the direction of the current, and the change is proportional to the current."
+          "feedback": "This is just what happens in the model: with $6.0\\,\\text{A}$ the reading is $247.75\\,\\text{g}$ and with $-6.0\\,\\text{A}$ it is $242.85\\,\\text{g}$, each $2.45\\,\\text{g}$ from the zero reading $245.30\\,\\text{g}$. The direction of the force depends on the direction of the current, and the change is proportional to the current."
         },
         {
           "text": "The reading changes, but the direction of the current does not matter: the change is always in the same direction.",
-          "feedback": "The values of the model refute this: with $6.0\\,\\text{A}$ the reading rises to $247.75\\,\\text{g}$, but with $-6.0\\,\\text{A}$ it falls to $242.85\\,\\text{g}$. The magnetic force is not an attraction but is perpendicular to the current and the field, so reversing the current reverses the force."
+          "feedback": "In the model, something else happens: with $6.0\\,\\text{A}$ the reading rises to $247.75\\,\\text{g}$, but with $-6.0\\,\\text{A}$ it falls to $242.85\\,\\text{g}$. The magnetic force is not an attraction but is perpendicular to the current and the field, so reversing the current reverses the force."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "It stays the same, because the current, the field and the length of the wire are the same.",
-          "feedback": "The values of the model refute this: for the perpendicular wire the change is $2.45\\,\\text{g}$, at $30^\\circ$ only $1.22\\,\\text{g}$. Only the component of the field perpendicular to the wire, $B \\sin\\alpha$, produces a force, and a wire parallel to the field experiences no force at all."
+          "feedback": "In the model, something else happens: for the perpendicular wire the change is $2.45\\,\\text{g}$, at $30^\\circ$ only $1.22\\,\\text{g}$. Only the component of the field perpendicular to the wire, $B \\sin\\alpha$, produces a force, and a wire parallel to the field experiences no force at all."
         },
         {
           "text": "It falls to a half.",
           "correct": true,
-          "feedback": "The values of the model support this: the change falls from $2.45\\,\\text{g}$ to $1.22\\,\\text{g}$. At $60^\\circ$ it is $2.12\\,\\text{g}$ and at $0^\\circ$ zero. The change is proportional to the sine of the angle, and $\\sin 30^\\circ = 0.5$."
+          "feedback": "This is just what happens in the model: the change falls from $2.45\\,\\text{g}$ to $1.22\\,\\text{g}$. At $60^\\circ$ it is $2.12\\,\\text{g}$ and at $0^\\circ$ zero. The change is proportional to the sine of the angle, and $\\sin 30^\\circ = 0.5$."
         },
         {
           "text": "It falls to a third, because the angle falls to a third.",
-          "feedback": "The values of the model refute this: at $30^\\circ$ the change is $1.22\\,\\text{g}$, which is half of $2.45\\,\\text{g}$, not a third. The force is not proportional to the angle but to the sine of the angle: $\\sin 30^\\circ = 0.5$ and $\\sin 90^\\circ = 1$."
+          "feedback": "In the model, something else happens: at $30^\\circ$ the change is $1.22\\,\\text{g}$, which is half of $2.45\\,\\text{g}$, not a third. The force is not proportional to the angle but to the sine of the angle: $\\sin 30^\\circ = 0.5$ and $\\sin 90^\\circ = 1$."
         }
       ]
     },

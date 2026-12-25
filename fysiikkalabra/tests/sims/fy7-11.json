@@ -119,5 +119,61 @@
   "expected": 1,
   "tol": 0,
   "note": "the readout shows δ_p 38,4°, δ_v 39,8°, Δδ 1,40° and both refractive indices"
+ },
+ {
+  "expr": "(() => { const t=document.querySelector('#sim-root .readout').textContent; return window.simState.ulos===0 && /Mikään väri ei pääse ulos/.test(t) && /takaisin prismaan/.test(t) && !/lasiin|Osa väreistä/.test(t) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'vesi'); I(R[0],70); I(R[1],20);",
+  "note": "water, A = 70°, α1 = 20°: no colour gets out, said as such; back into the prism, not into glass"
+ },
+ {
+  "expr": "(() => { const t=document.querySelector('#sim-root .readout').textContent; return window.simState.ulos>0 && window.simState.ulos<7 && /takaisin prismaan/.test(t) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'kruunu'); I(R[0],60); I(R[1],30);",
+  "note": "some colours trapped: reflected back into the prism"
+ },
+ {
+  "expr": "(() => { const cv=document.querySelector('#sim-root canvas'), k=cv.width/600, d=cv.getContext('2d').getImageData(Math.round(589*k),Math.round(20*k),1,Math.round(360*k)).data; let red=0, blue=0; for(let i=0;i<d.length;i+=4){ if(d[i]-d[i+2]>100) red++; if(d[i+2]-d[i]>100) blue++; } return red && blue ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'flint'); I(R[0],60); I(R[1],50);",
+  "note": "flint glass, A = 60°, α1 = 50°: the screen shows the spectrum in colour (a red and a violet end), not a white blob"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return S.reflEnds && S.reflEnds.length && S.reflEnds.every(q=>q.y<=S.baseY+0.01) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'kruunu'); I(R[0],70); I(R[1],20);",
+  "note": "kruunu, A = 70°, α1 = 20°: the totally reflected rays end inside the prism, not below its base"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return S.reflEnds && S.reflEnds.length && S.reflEnds.every(q=>q.y<=S.baseY+0.01) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'vesi'); I(R[0],70); I(R[1],20);",
+  "note": "vesi, A = 70°, α1 = 20°: the totally reflected rays end inside the prism, not below its base"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return S.reflEnds && S.reflEnds.length && S.reflEnds.every(q=>q.y<=S.baseY+0.01) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'kruunu'); I(R[0],65); I(R[1],20);",
+  "note": "kruunu, A = 65°, α1 = 20°: the totally reflected rays end inside the prism, not below its base"
+ },
+ {
+  "expr": "(() => { const S=window.simState, b=S.beam, c=S.scale; if(!b) return 0; for(let i=0;i<=400;i++){ const x=b[0]+(b[2]-b[0])*i/400, y=b[1]+(b[3]-b[1])*i/400; if(x>c.x0-3 && x<c.x1+3 && y>c.y0-3 && y<c.y1+3) return 0; } return 1 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'kruunu'); I(R[0],30); I(R[1],80);",
+  "note": "A = 30°, α1 = 80°: the white beam does not cross the colour scale"
+ },
+ {
+  "expr": "(() => { const S=window.simState, b=S.beam, c=S.scale; if(!b) return 0; for(let i=0;i<=400;i++){ const x=b[0]+(b[2]-b[0])*i/400, y=b[1]+(b[3]-b[1])*i/400; if(x>c.x0-3 && x<c.x1+3 && y>c.y0-3 && y<c.y1+3) return 0; } return 1 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'kruunu'); I(R[0],60); I(R[1],80);",
+  "note": "A = 60°, α1 = 80°: the white beam does not cross the colour scale"
  }
 ]

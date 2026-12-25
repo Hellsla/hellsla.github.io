@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "The falling time is the same in all the tubes, because the magnet does not attract copper or aluminium.",
-          "feedback": "The model's values contradict this: in the plastic tube the falling time is $0.45\\,\\text{s}$, in the aluminium tube $4.24\\,\\text{s}$ and in the copper tube $6.68\\,\\text{s}$. The magnet does not attract the metal, but a moving magnet changes the flux through the cross-section of the tube, and the eddy currents induced in the wall brake it."
+          "feedback": "In the model, something else happens: in the plastic tube the falling time is $0.45\\,\\text{s}$, in the aluminium tube $4.24\\,\\text{s}$ and in the copper tube $6.68\\,\\text{s}$. The magnet does not attract the metal, but a moving magnet changes the flux through the cross-section of the tube, and the eddy currents induced in the wall brake it."
         },
         {
           "text": "In the metal tubes the magnet falls more slowly than in the plastic tube, and most slowly in the copper tube.",
           "correct": true,
-          "feedback": "The model's values support this: $0.45\\,\\text{s}$ in the plastic tube, $4.24\\,\\text{s}$ in the aluminium tube and $6.68\\,\\text{s}$ in the copper tube. Eddy currents appear in the wall of a metal tube and brake the magnet, and in copper, which conducts better, the currents and the braking are greater."
+          "feedback": "This is just what happens in the model: $0.45\\,\\text{s}$ in the plastic tube, $4.24\\,\\text{s}$ in the aluminium tube and $6.68\\,\\text{s}$ in the copper tube. Eddy currents appear in the wall of a metal tube and brake the magnet, and in copper, which conducts better, the currents and the braking are greater."
         },
         {
           "text": "In the metal tubes the magnet falls more slowly than in the plastic tube, and most slowly in the aluminium tube, because aluminium is lighter.",
-          "feedback": "The model's values contradict this: in the aluminium tube the falling time is $4.24\\,\\text{s}$, in the copper tube longer, $6.68\\,\\text{s}$. It is not the mass of the tube that brakes the magnet but the eddy currents induced in the wall. Copper conducts better, so the currents and the braking are greater in it."
+          "feedback": "In the model, something else happens: in the aluminium tube the falling time is $4.24\\,\\text{s}$, in the copper tube longer, $6.68\\,\\text{s}$. It is not the mass of the tube that brakes the magnet but the eddy currents induced in the wall. Copper conducts better, so the currents and the braking are greater in it."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "It hardly changes, because the tube still contains almost as much copper.",
-          "feedback": "The model's values contradict this: in the intact copper tube the falling time is $6.68\\,\\text{s}$, in the slit tube only $0.82\\,\\text{s}$. The eddy currents circulate around the tube, and the slit cuts their path. What matters is not the amount of copper but whether the current can go round a closed loop."
+          "feedback": "In the model, something else happens: in the intact copper tube the falling time is $6.68\\,\\text{s}$, in the slit tube only $0.82\\,\\text{s}$. The eddy currents circulate around the tube, and the slit cuts their path. What matters is not the amount of copper but whether the current can go round a closed loop."
         },
         {
           "text": "It becomes much shorter, because the slit cuts the currents that circulate around the tube.",
           "correct": true,
-          "feedback": "The model's values support this: the falling time shortens from $6.68\\,\\text{s}$ to $0.82\\,\\text{s}$, but it is still about twice that of the plastic tube, $0.45\\,\\text{s}$, because smaller eddy currents still circulate in the wall around the slit. An eddy current needs a closed loop. For the same reason the iron core of a transformer is built from insulated laminations."
+          "feedback": "This is just what happens in the model: the falling time shortens from $6.68\\,\\text{s}$ to $0.82\\,\\text{s}$, but it is still about twice that of the plastic tube, $0.45\\,\\text{s}$, because smaller eddy currents still circulate in the wall around the slit. An eddy current needs a closed loop. For the same reason the iron core of a transformer is built from insulated laminations."
         },
         {
           "text": "It becomes longer, because more currents appear at the edges of the slit and brake the magnet.",
-          "feedback": "The model's values contradict this: the falling time shortens from $6.68\\,\\text{s}$ to $0.82\\,\\text{s}$. Only small currents circulate at the edges of the slit; the large eddy current that circulated around the tube is cut, because the current cannot cross the slit."
+          "feedback": "In the model, something else happens: the falling time shortens from $6.68\\,\\text{s}$ to $0.82\\,\\text{s}$. Only small currents circulate at the edges of the slit; the large eddy current that circulated around the tube is cut, because the current cannot cross the slit."
         }
       ]
     },
@@ -100,7 +100,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Drop an object into a vertical tube one metre long. Change the material of the tube and the object, and compare the falling times, the graph and the energy bars.",
-      "howto": "Choose a tube and an object and press *Drop*. On the left you see the tube cut lengthwise. When the magnet falls in a metal tube, violet eddy-current rings appear below and above it, and their thickness shows the size of the braking force. In the tube with a slit, the eddy currents appear as small loops instead of rings, and their lines also get thicker as the braking force grows. The red arrows are the weight $\\overline{G}$ and the braking force $\\overline{F}_\\text{j}$ on the same scale. The graph shows the distance fallen $y$ as a function of time $t$; the latest magnet drop in each tube stays visible. The energy bars show the decrease in potential energy $\\Delta E_\\text{p}$, the kinetic energy $E_\\text{k}$ and the energy converted into internal energy of the tube $Q$. Record a measurement only when the readout says that the object has fallen through the tube.",
+      "howto": "Choose a tube and an object and press *Drop*. On the left you see the tube cut lengthwise. When the magnet falls in a metal tube, violet eddy-current rings appear below and above it, and their thickness shows the size of the braking force. In the tube with a slit, the eddy currents appear as small loops instead of rings, and their lines also get thicker as the braking force grows. The red arrows are the weight $\\overline{G}$ and the braking force $\\overline{F}_\\text{j}$ on the same scale. The graph shows the distance fallen $y$ as a function of time $t$; the latest magnet drop in each tube stays visible. The energy bars show the decrease in potential energy $\\Delta E_\\text{p}$, the kinetic energy $E_\\text{k}$ and the energy converted into internal energy of the tube $Q$. Record a result only when the readout says that the object has fallen through the tube.",
       "model": "The mass of the magnet is $20\\,\\text{g}$ and the length of the tube $1.00\\,\\text{m}$; the magnet starts from rest at the upper end of the tube, and the time is measured until it has fallen the length of the tube. The magnet in the picture is not to scale. There is no air resistance and no friction against the wall, and the effect of the ends of the tube is ignored. In a metal tube the braking force in the model is proportional to the speed, $F_\\text{j} = k v$. The coefficient $k$ is chosen so that in the copper tube the steady final speed of the magnet is $0.15\\,\\text{m/s}$, which is of the same order of magnitude as in school drop experiments. The electrical conductivity of aluminium is about $63\\,\\%$ of that of copper, so $k$ for the aluminium tube is $0.63$ times as large. For the slit tube the model's $k$ is estimated at one tenth of the value for the intact copper tube. The plastic tube and the non-magnetised steel object are not braked. The numbers are values calculated by the model, not measurements.",
       "calc": "The weight $G = mg$ acts on the magnet downwards and the braking force $F_\\text{j} = k v$ upwards. As the speed grows, the braking force grows until it equals the weight. Then the magnet falls at a steady final speed\n\n$$v_\\text{t} = \\frac{mg}{k}$$\n\nThe energies are calculated from the distance fallen $y$ and the speed $v$: $\\Delta E_\\text{p} = m g y$, $E_\\text{k} = \\tfrac{1}{2} m v^2$ and the energy converted into internal energy of the tube $Q = \\Delta E_\\text{p} - E_\\text{k}$. In the plastic tube the object falls freely: $y = \\tfrac{1}{2} g t^2$ and $v = g t$."
     },

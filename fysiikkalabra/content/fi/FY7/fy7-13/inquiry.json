@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "Ne pysyvät paikallaan, mutta niitä tulee enemmän, koska rakoja on enemmän.",
-          "feedback": "Mallin arvot kumoavat tämän: piste siirtyy $19{,}9\\,\\text{cm}$:stä $42{,}4\\,\\text{cm}$:iin. Maksimien suunnat riippuvat rakojen välistä $d$, eivät rakojen määrästä. Itse asiassa maksimeja syntyy tiheämmällä hilalla vähemmän: $600$ viivan hilalla vain $k = 0, \\pm 1, \\pm 2$."
+          "feedback": "Mallissa käy toisin: piste siirtyy $19{,}9\\,\\text{cm}$:stä $42{,}4\\,\\text{cm}$:iin. Maksimien suunnat riippuvat rakojen välistä $d$, eivät rakojen määrästä. Itse asiassa maksimeja syntyy tiheämmällä hilalla vähemmän: $600$ viivan hilalla vain $k = 0, \\pm 1, \\pm 2$."
         },
         {
           "text": "Ne siirtyvät kauemmas keskimaksimista.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kun $L = 1{,}00\\,\\text{m}$, piste on $300$ viivan hilalla $19{,}9\\,\\text{cm}$:n ja $600$ viivan hilalla $42{,}4\\,\\text{cm}$:n päässä keskimaksimista. Tiheämmässä hilassa rakojen väli $d$ on pienempi, joten saman matkaeron $\\lambda$ saavuttamiseen tarvitaan suurempi kulma."
+          "feedback": "Mallissa käy juuri näin: kun $L = 1{,}00\\,\\text{m}$, piste on $300$ viivan hilalla $19{,}9\\,\\text{cm}$:n ja $600$ viivan hilalla $42{,}4\\,\\text{cm}$:n päässä keskimaksimista. Tiheämmässä hilassa rakojen väli $d$ on pienempi, joten saman matkaeron $\\lambda$ saavuttamiseen tarvitaan suurempi kulma."
         },
         {
           "text": "Ne siirtyvät lähemmäs keskimaksimia.",
-          "feedback": "Mallin arvot kumoavat tämän: $300$ viivan hilalla piste on $19{,}9\\,\\text{cm}$:n ja $600$ viivan hilalla $42{,}4\\,\\text{cm}$:n päässä keskimaksimista. Kun rakojen väli $d$ pienenee, matkaero $d\\sin\\theta$ kasvaa hitaammin kulman mukana, joten maksimi on suuremmassa kulmassa."
+          "feedback": "Mallissa käy toisin: $300$ viivan hilalla piste on $19{,}9\\,\\text{cm}$:n ja $600$ viivan hilalla $42{,}4\\,\\text{cm}$:n päässä keskimaksimista. Kun rakojen väli $d$ pienenee, matkaero $d\\sin\\theta$ kasvaa hitaammin kulman mukana, joten maksimi on suuremmassa kulmassa."
         }
       ]
     },
@@ -83,16 +83,16 @@
       "choices": [
         {
           "text": "Sinisen, koska sininen valo taittuu prismassakin eniten.",
-          "feedback": "Mallin arvot kumoavat tämän: sinisen maksimi on $15{,}66^\\circ$:n ja punaisen $22{,}95^\\circ$:n kulmassa. Prismassa sininen taittuu eniten, koska lasin taitekerroin on sille suurin. Hilassa kulman määrää matkaero: pidempi aallonpituus vaatii suuremman matkaeron ja siksi suuremman kulman."
+          "feedback": "Mallissa käy toisin: sinisen maksimi on $15{,}66^\\circ$:n ja punaisen $22{,}95^\\circ$:n kulmassa. Prismassa sininen taittuu eniten, koska lasin taitekerroin on sille suurin. Hilassa kulman määrää matkaero: pidempi aallonpituus vaatii suuremman matkaeron ja siksi suuremman kulman."
         },
         {
           "text": "Punaisen, koska sen aallonpituus on pisin.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kulmat ovat $15{,}66^\\circ$ ($450\\,\\text{nm}$), $18{,}61^\\circ$ ($532\\,\\text{nm}$) ja $22{,}95^\\circ$ ($650\\,\\text{nm}$). Maksimissa matkaero $d\\sin\\theta$ on yksi aallonpituus, joten pidempi aallonpituus tarvitsee suuremman kulman. Järjestys on päinvastainen kuin prismassa."
+          "feedback": "Mallissa käy juuri näin: kulmat ovat $15{,}66^\\circ$ ($450\\,\\text{nm}$), $18{,}61^\\circ$ ($532\\,\\text{nm}$) ja $22{,}95^\\circ$ ($650\\,\\text{nm}$). Maksimissa matkaero $d\\sin\\theta$ on yksi aallonpituus, joten pidempi aallonpituus tarvitsee suuremman kulman. Järjestys on päinvastainen kuin prismassa."
         },
         {
           "text": "Kaikkien yhtä suuressa, koska hila on sama.",
-          "feedback": "Mallin arvot kumoavat tämän: kulmat ovat $15{,}66^\\circ$, $18{,}61^\\circ$ ja $22{,}95^\\circ$. Sama hila antaa saman rakojen välin $d$, mutta maksimin matkaeron on oltava juuri yksi aallonpituus, joten kulma riippuu aallonpituudesta."
+          "feedback": "Mallissa käy toisin: kulmat ovat $15{,}66^\\circ$, $18{,}61^\\circ$ ja $22{,}95^\\circ$. Sama hila antaa saman rakojen välin $d$, mutta maksimin matkaeron on oltava juuri yksi aallonpituus, joten kulma riippuu aallonpituudesta."
         }
       ]
     },
@@ -274,6 +274,21 @@
       ],
       "min": 3,
       "optional": true
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Kuinka leveälle kapea rako levittää valon?",
+      "prompt": "Valitse *Raot: yksi rako*. Suunnittele itse koe, jolla selvität, miten raon leveys $b$ vaikuttaa keskimmäisen valoalueen leveyteen. Kerro, mitä pidät vakiona. Lue kuvaajasta ja varjostimen asteikolta ensimmäisen tumman kohdan etäisyys $x$ keskeltä vähintään kolmella raon leveydellä. Puolittuuko valoalue, kun rako levenee kaksinkertaiseksi? Mitä kuvaaja jättää kertomatta valon määrästä?",
+      "model": "Pidän vakiona aallonpituuden $650\\,\\text{nm}$ ja etäisyyden $L = 1{,}00\\,\\text{m}$. Ensimmäinen tumma kohta on noin $85\\,\\text{cm}$:n päässä keskeltä, kun $b = 1{,}0\\,\\mu\\text{m}$, noin $34\\,\\text{cm}$:n päässä, kun $b = 2{,}0\\,\\mu\\text{m}$, ja noin $16\\,\\text{cm}$:n päässä, kun $b = 4{,}0\\,\\mu\\text{m}$. Kapeampi rako levittää valon laajemmalle. Kun rako levenee arvosta $2{,}0\\,\\mu\\text{m}$ arvoon $4{,}0\\,\\mu\\text{m}$, valoalue kapenee suunnilleen puoleen ($34 : 16 \\approx 2{,}1$), mutta arvosta $1{,}0\\,\\mu\\text{m}$ arvoon $2{,}0\\,\\mu\\text{m}$ enemmän ($85 : 34 = 2{,}5$). Leveys varjostimella ei siis ole tarkasti kääntäen verrannollinen raon leveyteen, koska suurilla kulmilla $x = L\\tan\\theta$ kasvaa nopeammin kuin $\\sin\\theta$. Kuvaaja näyttää intensiteetin suhteessa kuvion suurimpaan arvoon, joten siitä ei näe, että kapeasta raosta pääsee vähemmän valoa ja kuvio on himmeämpi. Arvot on luettu mallin kuvaajasta, eivätkä ne ole mittauksia.",
+      "criteria": [
+        "Kerroin, mitkä suureet pidin vakiona, ja annoin ensimmäisen tumman kohdan etäisyyden vähintään kolmella raon leveydellä.",
+        "Päättelin lukemista, että kapeampi rako levittää valon laajemmalle.",
+        "Perustelin lukemilla, ettei valoalueen leveys ole tarkasti kääntäen verrannollinen raon leveyteen.",
+        "Kerroin, ettei kuvaaja näytä, paljonko valoa raosta pääsee."
+      ]
     },
     {
       "id": "johtopaatos",

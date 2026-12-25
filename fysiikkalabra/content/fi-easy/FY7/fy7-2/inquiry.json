@@ -61,16 +61,16 @@
       "choices": [
         {
           "text": "Vauhti kasvaa, koska magneettikenttä vetää protonia puoleensa.",
-          "feedback": "Mallin arvot kumoavat tämän. Kun protoni on kiertänyt puoliympyrän ja palannut ilmaisimeen, sen vauhti on yhä sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$. Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi se ei tee työtä eikä kasvata liike-energiaa."
+          "feedback": "Mallissa käy toisin. Kun protoni on kiertänyt puoliympyrän ja palannut ilmaisimeen, sen vauhti on yhä sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$. Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi se ei tee työtä eikä kasvata liike-energiaa."
         },
         {
           "text": "Vauhti pienenee, koska magneettikenttä jarruttaa liikettä.",
-          "feedback": "Mallin arvot kumoavat tämän. Vauhti on lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$. Voima on koko ajan kohtisuorassa liikettä vastaan. Se ei kasvata eikä pienennä vauhtia, vaan kääntää liikkeen suuntaa."
+          "feedback": "Mallissa käy toisin. Vauhti on lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$. Voima on koko ajan kohtisuorassa liikettä vastaan. Se ei kasvata eikä pienennä vauhtia, vaan kääntää liikkeen suuntaa."
         },
         {
           "text": "Vauhti pysyy samana, mutta liikkeen suunta muuttuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Vauhti on lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$, vaikka protoni on kääntynyt puoliympyrän verran ja kulkee vastakkaiseen suuntaan. Magneettinen voima on koko ajan kohtisuorassa nopeutta vastaan, joten se ei tee työtä."
+          "feedback": "Mallissa käy juuri näin. Vauhti on lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$, vaikka protoni on kääntynyt puoliympyrän verran ja kulkee vastakkaiseen suuntaan. Magneettinen voima on koko ajan kohtisuorassa nopeutta vastaan, joten se ei tee työtä."
         }
       ]
     },
@@ -90,23 +90,23 @@
         {
           "text": "Säde puolittuu, koska suurempaan vauhtiin vaikuttaa suurempi voima.",
           "figure": "fy7-2/opt-radius-half",
-          "feedback": "Mallin arvot kumoavat tämän. Vauhdilla $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$ protoni osuu ilmaisimeen $10{,}4\\,\\text{cm}$:n päähän raosta. Vauhdilla $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$ se osuu $20{,}9\\,\\text{cm}$:n päähän. Voima kyllä kaksinkertaistuu. Nopeamman hiukkasen pitäminen samalla radalla vaatisi kuitenkin keskeisvoiman $mv^2 : r$, ja se kasvaa vauhdin neliön mukana."
+          "feedback": "Mallissa käy toisin. Vauhdilla $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$ protoni osuu ilmaisimeen $10{,}4\\,\\text{cm}$:n päähän raosta. Vauhdilla $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$ se osuu $20{,}9\\,\\text{cm}$:n päähän. Voima kyllä kaksinkertaistuu. Nopeamman hiukkasen pitäminen samalla radalla vaatisi kuitenkin keskeisvoiman $mv^2 : r$, ja se kasvaa vauhdin neliön mukana."
         },
         {
           "text": "Säde pysyy samana, koska voima kasvaa samassa suhteessa kuin vauhti.",
           "figure": "fy7-2/opt-radius-same",
-          "feedback": "Mallin arvot kumoavat tämän. Osumakohta siirtyy $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Voima kasvaa vauhdin mukana. Keskeisvoiman tarve $mv^2 : r$ kasvaa kuitenkin vauhdin neliön mukana, joten rata loivenee."
+          "feedback": "Mallissa käy toisin. Osumakohta siirtyy $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Voima kasvaa vauhdin mukana. Keskeisvoiman tarve $mv^2 : r$ kasvaa kuitenkin vauhdin neliön mukana, joten rata loivenee."
         },
         {
           "text": "Säde kaksinkertaistuu, koska rata loivenee vauhdin kasvaessa.",
           "figure": "fy7-2/opt-radius-double",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Osumakohdan etäisyys raosta eli radan halkaisija kasvaa $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Yhtälöstä $|q|vB = mv^2 : r$ saadaan $r = mv : (|q|B)$. Säde on siis suoraan verrannollinen vauhtiin."
+          "feedback": "Mallissa käy juuri näin. Osumakohdan etäisyys raosta eli radan halkaisija kasvaa $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Yhtälöstä $|q|vB = mv^2 : r$ saadaan $r = mv : (|q|B)$. Säde on siis suoraan verrannollinen vauhtiin."
         },
         {
           "text": "Säde nelinkertaistuu, koska liike-energia nelinkertaistuu.",
           "figure": "fy7-2/opt-radius-quad",
-          "feedback": "Mallin arvot kumoavat tämän. Osumakohta vain kaksinkertaistuu: $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Säde riippuu tulosta $mv$ eikä liike-energiasta: $r = mv : (|q|B)$."
+          "feedback": "Mallissa käy toisin. Osumakohta vain kaksinkertaistuu: $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Säde riippuu tulosta $mv$ eikä liike-energiasta: $r = mv : (|q|B)$."
         }
       ]
     },
@@ -125,15 +125,15 @@
         {
           "text": "Se kulkee suoraan kuten protoni, koska vauhti on sama.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kaikkien hiukkasten poikkeama on $0\\,\\text{cm}$. Alfahiukkaseen vaikuttavat voimat $F_\\text{s} = |q|E$ ja $F_\\text{m} = |q|vB$ ovat kumpikin kaksinkertaiset protoniin verrattuna, $4{,}8 \\cdot 10^{-14}\\,\\text{N}$. Ne ovat silti yhtä suuret ja vastakkaiset. Valitsin valitsee vauhdin $v = E : B$, ei massaa eikä varausta."
+          "feedback": "Mallissa käy juuri näin: kaikkien hiukkasten poikkeama on $0\\,\\text{cm}$. Alfahiukkaseen vaikuttavat voimat $F_\\text{s} = |q|E$ ja $F_\\text{m} = |q|vB$ ovat kumpikin kaksinkertaiset protoniin verrattuna, $4{,}8 \\cdot 10^{-14}\\,\\text{N}$. Ne ovat silti yhtä suuret ja vastakkaiset. Valitsin valitsee vauhdin $v = E : B$, ei massaa eikä varausta."
         },
         {
           "text": "Se kaartuu sähköisen voiman suuntaan, koska sen varaus on suurempi.",
-          "feedback": "Mallin arvot kumoavat tämän: alfahiukkanenkin kulkee suoraan. Kaksinkertainen varaus kaksinkertaistaa sähköisen voiman, mutta myös magneettisen voiman $|q|vB$. Voimat kumoavat siis yhä toisensa."
+          "feedback": "Mallissa käy toisin: alfahiukkanenkin kulkee suoraan. Kaksinkertainen varaus kaksinkertaistaa sähköisen voiman, mutta myös magneettisen voiman $|q|vB$. Voimat kumoavat siis yhä toisensa."
         },
         {
           "text": "Se kaartuu, koska kentät on säädetty protonin massan mukaan.",
-          "feedback": "Mallin arvot kumoavat tämän: poikkeama on $0\\,\\text{cm}$ kaikilla hiukkasilla. Massa ei esiinny ehdossa $|q|E = |q|vB$ lainkaan. Kun voimat ovat yhtä suuret ja vastakkaiset, kokonaisvoima on nolla. Nollavoima ei taivuta raskastakaan hiukkasta."
+          "feedback": "Mallissa käy toisin: poikkeama on $0\\,\\text{cm}$ kaikilla hiukkasilla. Massa ei esiinny ehdossa $|q|E = |q|vB$ lainkaan. Kun voimat ovat yhtä suuret ja vastakkaiset, kokonaisvoima on nolla. Nollavoima ei taivuta raskastakaan hiukkasta."
         }
       ]
     },
