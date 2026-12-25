@@ -2077,7 +2077,7 @@
       "ulat": "Charger voltage $U_\\text{ch} = {{U}}\\,\\text{V}$",
       "resistanssi": "Resistance of charger and wires $R = {{R}}\\,\\Omega$",
       "alku": "Charge level at the start ${{s}}\\,\\%$",
-      "lukemat": "Current $I = {{I}}\\,\\text{A}$, source voltage $E = {{E}}\\,\\text{V}$, terminal voltage $U = {{U}}\\,\\text{V}$<br>Charge level ${{soc}}\\,\\%$, charge passed through the battery ${{dQ}}\\,\\text{Ah}$<br>From the charger $W_\\text{ch} = {{Wlat}}\\,\\text{Wh}$, into the battery $W_\\text{batt} = {{Wkem}}\\,\\text{Wh}$, into internal energy ${{Whav}}\\,\\text{Wh}$<br><strong>Efficiency $\\eta = {{eta}}\\,\\%$</strong>",
+      "lukemat": "Current $I = {{I}}\\,\\text{A}$, source voltage $E = {{E}}\\,\\text{V}$, terminal voltage $U = {{U}}\\,\\text{V}$<br>Charge level ${{soc}}\\,\\%$, charge passed through the battery ${{dQ}}\\,\\text{Ah}$<br>From the charger $W_\\text{ch} = {{Wlat}}\\,\\text{Wh}$, into the battery $W_\\text{batt} = {{Wkem}}\\,\\text{Wh}$, into internal energy ${{Whav}}\\,\\text{Wh}$<br><strong>Efficiency $\\eta = {{eta}}$</strong>",
       "latautuu": "$\\text{charging}$",
       "purkautuu": "$\\text{discharging}$",
       "taynna": "$\\text{full}$",
