@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5de1c320296dbf2b
+CONTENT-HASH: 5dbc6808fa4fcb02
 
 ## Blocking
 
-
 ## Polish
-
+- None.
 
 ## Checked
-- Delta (principle lines): example-390-1 (rewritten principle renders, nothing clipped), open-tarkista-1280-2.
-- Changed inquiry solutions: judged from the diff.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+batch delta review: sim-390, figures 1–5, open-ennusta-1280, opened conclusion (390); the sim's mixed end states were not captured.
