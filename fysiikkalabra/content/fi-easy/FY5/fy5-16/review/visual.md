@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9ad91d1e98bb60e6
+CONTENT-HASH: 6854fb01f1ac78c8
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] meta.json Pohjatiedot "Diffraktio" — "Pidempi aallonpituus taipuu enemmän": a wavelength does not bend — write "Pidempiaaltoinen aalto taipuu enemmän."
+- [Minor] lesson.md "Työmelu laissa" (stage-selita-390-2; mostly older text) — one very long paragraph, more than a phone screen — split before "Altistuksen raja-arvo on …".
 
 ## Checked
-- Delta review of the fi-easy lesson since the previous visual report (source diff read).
-- all fig-*-390 captures (one montage); changed pictures (control, transducers) with their labels.
-- Pohjatiedot opened at 390; changed text re-rendered at 390.
+- Delta: stage-selita-390-2 (changed work-noise paragraph), stage-selita-390-3 (the text and figure after it, layout intact).
+- open-tarkista-1280-1 ("korviahuumaavaa" in the concept task, card layout).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
