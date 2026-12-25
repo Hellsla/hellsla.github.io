@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: de2016199cfe6029
+CONTENT-HASH: 5ac7c2e4700d085c
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: de2016199cfe6029
 - None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-12-sim-390, fig-1–5-390, fig-row-1280, sim-1280 (current captures; fig and row captures viewed together on one sheet).
+- batch delta review: the diff; fy6-12-sim-390, sim-1280, fig-1–5-390, fig-row-1280, my own 360 px capture of the opened how-to box and my own captures of other states (Finnish page, 360 and 1280 px: electron and alpha, d = 2 and 10 cm; arrow one length, inside the picture).

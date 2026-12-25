@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: aa32f5bea7a1b257
+CONTENT-HASH: 5ac7c2e4700d085c
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- inquiry.json `koe-2` (and so `johtopaatos`): on a phone both sit in the closed box "Lisää tutkittavaa" (contact-2 #17–18), although `ennuste-2` is revealed only by `koe-2` — add `"core": true` to `koe-2`.
+- inquiry.json `siirto` solution, last sentence: "joten se on paljon hitaampi kuin esimerkin revontulielektroni, vaikka energiat ovat samaa suuruusluokkaa, mutta silti noin kymmenen kertaa nopeampi kuin raketin palokaasut." stacks two contrasts — "… vaikka energiat ovat samaa suuruusluokkaa. Silti ioni on noin kymmenen kertaa nopeampi kuin raketin palokaasut."
 
 ## Checked
-- Full review of lesson text, inquiry sequence and exit ticket: learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
-- Changed figure "tasapotentiaali": viewed in the fresh preview at 390 px; legible, colour not alone. The later force-arrow redraw (B 815/820: arrows start at the body) was checked from the new pictures; it changes nothing the reader must work out.
-- Page captures predate the change; unchanged figures and the simulation were not re-opened.
+- Packet read in full: path, slot goals, two predictions with option feedback, two experiments, conclusion, 7-stage example, error task, transfer, checks, exit ticket.
+- Each experiment can refute its prediction (one quantity varied; energy read from the model's motion).
+- Recomputed: proton about 310 km/s, electron about 13 000 km/s at 500 V; 5 keV about 40 000 km/s; transfer mistake values 1,33 and 29,7.
+- Captures opened: contact-1 to 3, lab-1280, sim-t50 and t100 at 390 px, theory-1280-2; figures legible, no clipping seen.
+- Not checked: the simulation was not driven; tarkista/ennusta 1280 px and exercise-solution captures not opened; exercise set not reviewed.
