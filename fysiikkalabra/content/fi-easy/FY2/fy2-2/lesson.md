@@ -178,7 +178,7 @@ Toinen virhe on laskea yhteen energioita eri yksiköissä. Esimerkiksi $1{,}5\,\
 
 ## Tiivistelmä
 - Energia muuttuu ketjussa muodosta toiseen, esimerkiksi säteily, kemiallinen energia, liike-energia ja lämpöenergia.
-- Energia säilyy eikä häviä (luku *Energialajit ja energian säilyminen*). Monissa todellisissa energianmuunnoksissa osa energiasta muuttuu lämpöenergiaksi. Lämpöenergia siirtyy lämpönä ympäristöön.
+- Energia säilyy (luku *Energialajit ja energian säilyminen*). Monissa todellisissa energianmuunnoksissa osa energiasta muuttuu lämpöenergiaksi. Lämpöenergia siirtyy lämpönä ympäristöön.
 - Energian yksikkö on joule (J). Etuliitteet: $1\,\text{kJ} = 1000\,\text{J}$, $1\,\text{MJ} = 1000\,\text{kJ}$, $1\,\text{GJ} = 1000\,\text{MJ}$ ja $1\,\text{TJ} = 1000\,\text{GJ}$.
 - Etuliite korvataan arvollaan: $2{,}5\,\text{kJ} = 2{,}5 \cdot 1000\,\text{J}$. Energioita lasketaan yhteen samassa yksikössä.
 - Arjen energioiden koko vaihtelee jouleista terajouleihin. Vertailu tehdään kymmenpotensseina.

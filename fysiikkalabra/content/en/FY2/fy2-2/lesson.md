@@ -176,7 +176,7 @@ Another mistake is to add energies in different units, for example $1.5\,\text{M
 
 ## Summary
 - Energy changes from one form to another in a chain, for example radiation, chemical energy, kinetic energy and thermal energy.
-- Energy is conserved and none disappears (chapter *Forms of energy and conservation of energy*). In many real energy conversions, part of the energy turns into thermal energy, which is transferred as heat to the surroundings.
+- Energy is conserved (chapter *Forms of energy and conservation of energy*). In many real energy conversions, part of the energy turns into thermal energy, which is transferred as heat to the surroundings.
 - The unit of energy is the joule (J). Prefixes: $1\,\text{kJ} = 1000\,\text{J}$, $1\,\text{MJ} = 1000\,\text{kJ}$, $1\,\text{GJ} = 1000\,\text{MJ}$ and $1\,\text{TJ} = 1000\,\text{GJ}$.
 - A prefix is replaced by its value: $2.5\,\text{kJ} = 2.5 \cdot 1000\,\text{J}$. Energies are added in the same unit.
 - Everyday energies range from joules to terajoules, and they are compared using powers of ten.
