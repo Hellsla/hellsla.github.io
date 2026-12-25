@@ -32,7 +32,7 @@ new p5((p) => {
   function update(P) {                                                   // forces at the current position, at rest or moving
     const { L, A, m } = geom(P), b = buoy(P, y), G = m * g;
     const c = 2 * ZETA * Math.sqrt(m * P.neste * A * g);
-    FvDrag = P.tila === 'pito' ? 0 : c * v;                                // positive: down-moving cube, the resistance points up
+    FvDrag = P.tila === 'pito' || b.hs <= 0 ? 0 : c * v;                  // positive: down-moving cube, the resistance points up; none above the liquid
     Nfl = (y >= H - 1e-9 && G - b.Fn > 0) ? G - b.Fn : 0;
     aDown = P.tila === 'pito' || Nfl > 0 ? 0 : (G - b.Fn - FvDrag) / m;
   }
@@ -104,7 +104,7 @@ new p5((p) => {
     const bt = running ? __('tauko') : (t > 0 && !done ? __('jatka') : __('kaynnista')); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     const state = held ? 'tl_pito' : Nfl > 0 ? 'tl_pohjalla' : !settled && t > 0 ? (v > 0 ? 'tl_uppoaa' : 'tl_nousee') : settled && t > 0 ? (frac < 99.9 ? 'tl_kelluu' : 'tl_pohjalla') : 'tl_lepaa';
     readout.html(__('lukemat', { rk: tx(P.aine, 0), rn: tx(P.neste, 0), V: tx(P.V, 2), G: tx(G, 2), Fn: tx(b.Fn, 2), Vs: tx(b.Vs * 1000, 3), fr: tx(frac, 1),
-                                 sF: tx(sumUp, 2), N: tx(Nfl, 2), Fp: held ? tx(Fp, 2) : '\\ldots', st: __(state) }));
+                                 Fv: tx(Math.abs(FvDrag), 2), sF: tx(sumUp, 2), N: tx(Nfl, 2), Fp: tx(held ? Fp : 0, 2), st: __(state) }));
     window.simState = { aine: P.aine, neste: P.neste, V: P.V, tila: P.tila, syvyys: P.syvyys, t, y: y * 100, v, a: -aDown, G, Fn: b.Fn, Vs: b.Vs * 1000, frac,
                         N: Nfl, Fp, Fv: FvDrag, sumF: sumUp, running, done, settled,
                         FnS: settled ? b.Fn : null, VsS: settled ? b.Vs * 1000 : null, fracS: settled ? frac : null, NS: settled ? Nfl : null,

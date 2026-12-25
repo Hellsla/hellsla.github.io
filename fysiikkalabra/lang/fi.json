@@ -1509,7 +1509,7 @@
       "tl_kelluu": "$\\text{kelluu}$",
       "tl_pohjalla": "$\\text{pohjalla}$",
       "tl_pito": "$\\text{tangon varassa}$",
-      "lukemat": "$\\rho_\\text{kappale} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{neste} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{noste} = {{Fn}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positiivinen suunta ylös)<br>$V_\\text{syrj} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{p} = {{Fp}}\\,\\text{N}$, {{st}}"
+      "lukemat": "$\\rho_\\text{kappale} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{neste} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{noste} = {{Fn}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positiivinen suunta ylös)<br>$V_\\text{syrj} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{p} = {{Fp}}\\,\\text{N}$, {{st}}"
     },
     "fy4-13": {
       "kaynnista": "Käynnistä",

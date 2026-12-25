@@ -2840,7 +2840,7 @@
       "tl_kelluu": "$\\text{floating}$",
       "tl_pohjalla": "$\\text{on the bottom}$",
       "tl_pito": "$\\text{held by the rod}$",
-      "lukemat": "$\\rho_\\text{body} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{liquid} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{buoyancy} = {{Fn}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positive direction up)<br>$V_\\text{disp} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{rod} = {{Fp}}\\,\\text{N}$, {{st}}"
+      "lukemat": "$\\rho_\\text{body} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{liquid} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{buoyancy} = {{Fn}}\\,\\text{N}$, $F_\\text{d} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positive direction up)<br>$V_\\text{disp} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{rod} = {{Fp}}\\,\\text{N}$, {{st}}"
     }
   },
   "practice": {
