@@ -66,7 +66,7 @@
         },
         {
           "text": "Keskiarvo etääntyy oikeasta ajasta, koska virheet kasautuvat.",
-          "feedback": "Satunnaiset virheet eivät kasaudu samaan suuntaan. Osa heittää ylös ja osa alas. Kokeessa 1 keskiarvon ero oikeaan aikaan pieneni, kun simulaation lukemia lisättiin."
+          "feedback": "Satunnaiset virheet eivät kasaudu samaan suuntaan. Osa heittää ylös ja osa alas. Kokeessa 1 keskiarvon ero oikeaan aikaan pieneni, kun mittauksia lisättiin."
         },
         {
           "text": "Yksittäiset tulokset alkavat osua samaan lukuun, kun mittauksia on tarpeeksi.",
@@ -110,7 +110,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Kuula vierii rampilla, ja käsikello antaa joka kerta lukeman. Pisteet kasautuvat aika-akselille. Näet keskiarvon ja oikean ajan. Liukusäätimillä valitset toistojen määrän ja kahden virheen suuruuden.",
-      "howto": "Paina *Käynnistä*, niin simulaation lukemia tulee yksi kerrallaan. Voit myös vetää *Toistoja*-liukusäädintä. Silloin näet saman sarjan ensimmäiset $n$ tulosta. *Satunnaisvirhe* kertoo, kuinka paljon tulokset heittelevät. *Systemaattinen virhe* kertoo, kuinka paljon kello näyttää joka kerta liikaa (plus) tai liian vähän (miinus). Oranssi piste on viimeisin lukema. Vihreä katkoviiva on oikea aika ja musta viiva on keskiarvo.",
+      "howto": "Paina *Käynnistä*, niin simuloituja mittauksia tehdään yksi kerrallaan. Voit myös vetää *Toistoja*-liukusäädintä. Silloin näet saman sarjan ensimmäiset $n$ tulosta. *Satunnaisvirhe* kertoo, kuinka paljon tulokset heittelevät. *Systemaattinen virhe* kertoo, kuinka paljon kello näyttää joka kerta liikaa (plus) tai liian vähän (miinus). Oranssi piste on viimeisin lukema. Vihreä katkoviiva on oikea aika ja musta viiva on keskiarvo.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja, eivät oikean kokeen mittauksia. Kuulan oikea vierimisaika on $T = 2{,}40\\,\\text{s}$. Malli tuntee sen, mutta oikeassa kokeessa sitä ei tiedetä. Lukema on $t_i = T + \\Delta t_\\text{sys} + \\Delta t_\\text{sat}\\,g_i$ pyöristettynä sadasosasekuntiin. Tässä $g_i$ on kiinteä satunnaislukujen sarja. Sama sarja alkaa aina alusta, joten kokeen voi toistaa. Luku $\\Delta t_\\text{sat}$ on yksittäisen lukeman tyypillinen poikkeama. Monen lukeman vaihteluvälin puolikas on sitä suurempi.",
       "calc": "Keskiarvo $\\bar{t}$ on $n$ ensimmäisen lukeman summa jaettuna luvulla $n$. Vaihteluvälin puolikas on $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$. Keskiarvon ero oikeaan aikaan on $\\bar{t} - T$. Sen näkee vain mallissa, koska oikeaa aikaa ei yleensä tunneta."
     },
@@ -162,18 +162,18 @@
           {
             "text": "Keskiarvon ero oikeaan aikaan pienenee. Vaihteluvälin puolikas asettuu noin $0{,}25\\,\\text{s}$:iin.",
             "correct": true,
-            "feedback": "Oikein. Rivillä $n = 1$ keskiarvo on yksittäinen tulos, ja ero oikeaan on $-0{,}22\\,\\text{s}$. Rivillä $n = 40$ ero on alle $0{,}01\\,\\text{s}$. Vaihteluvälin puolikas asettuu noin $0{,}25\\,\\text{s}$:iin, koska simulaation yksittäiset lukemat heittelevät yhä. Rivillä $n = 1$ se on nolla, koska tuloksia on vain yksi."
+            "feedback": "Oikein. Rivillä $n = 1$ keskiarvo on yksittäinen tulos, ja ero oikeaan on $-0{,}22\\,\\text{s}$. Rivillä $n = 40$ ero on alle $0{,}01\\,\\text{s}$. Vaihteluvälin puolikas asettuu noin $0{,}25\\,\\text{s}$:iin, koska yksittäiset mittaukset heittelevät yhä. Rivillä $n = 1$ se on nolla, koska tuloksia on vain yksi."
           },
           {
             "text": "Sekä keskiarvon ero että vaihteluvälin puolikas pienenevät kohti nollaa.",
-            "feedback": "Vaihteluväli ei pienene, koska simulaation yksittäiset lukemat heittelevät yhä yhtä paljon. Taulukossa puolikas on riveillä $n = 5$ ja $n = 40$ noin $0{,}25\\,\\text{s}$."
+            "feedback": "Vaihteluväli ei pienene, koska yksittäiset mittaukset heittelevät yhä yhtä paljon. Taulukossa puolikas on riveillä $n = 5$ ja $n = 40$ noin $0{,}25\\,\\text{s}$."
           },
           {
             "text": "Keskiarvo pysyy samana kaikilla $n$, ja vain vaihteluväli muuttuu.",
             "feedback": "Keskiarvo muuttuu. Rivillä $n = 1$ se on yksittäinen tulos $2{,}18\\,\\text{s}$. Rivillä $n = 40$ se on lähes oikea aika $2{,}40\\,\\text{s}$."
           },
           {
-            "text": "Sekä keskiarvon ero että vaihteluvälin puolikas kasvavat, kun simulaation lukemia tulee lisää.",
+            "text": "Sekä keskiarvon ero että vaihteluvälin puolikas kasvavat mittausten lisääntyessä.",
             "feedback": "Keskiarvon ero ei kasva vaan pienenee, koska liian suuret ja liian pienet tulokset kumoavat toisensa. Vain vaihteluväli kasvaa aluksi nollasta, kun mukaan tulee useampi tulos."
           }
         ]
@@ -340,7 +340,7 @@
         "Sanon, että systemaattisen virheen voi huomata vain vertaamalla tunnettuun vertailuarvoon tai toiseen mittaustapaan, kuten jäävettä lämpömittariaineistossa.",
         "Kutsun simulaation lukuja mallin arvoiksi enkä oikeiksi mittauksiksi."
       ],
-      "model": "Kokeessa 1 yksittäisen tuloksen ero oikeaan aikaan oli mallin arvoissa $-0{,}22\\,\\text{s}$. 40 tuloksen keskiarvon ero oli alle $0{,}01\\,\\text{s}$. Keskiarvo siis vaimentaa satunnaisvirhettä. Vaihteluvälin puolikas pysyi silti noin $0{,}25\\,\\text{s}$:ssa, koska simulaation yksittäiset lukemat heittelevät edelleen. Kokeessa 2 mallin kellossa oli systemaattinen virhe $+0{,}30\\,\\text{s}$. 40 toiston keskiarvo asettui noin $0{,}30\\,\\text{s}$ oikean ajan yläpuolelle. Keskiarvo ei siis korjaa systemaattista virhettä. Lämpömittariaineistossa lukemat toistuivat hyvin ($1{,}4\\,{}^\\circ\\text{C}$–$1{,}6\\,{}^\\circ\\text{C}$), mutta jäävedessä oikea arvo on $0\\,{}^\\circ\\text{C}$. Systemaattinen virhe huomattiin siis vertaamalla tunnettuun vertailuarvoon. Jos virhe on kaikilla lukemilla sama, se korjataan vähentämällä virhe lukemista."
+      "model": "Kokeessa 1 yksittäisen tuloksen ero oikeaan aikaan oli mallin arvoissa $-0{,}22\\,\\text{s}$. 40 tuloksen keskiarvon ero oli alle $0{,}01\\,\\text{s}$. Keskiarvo siis vaimentaa satunnaisvirhettä. Vaihteluvälin puolikas pysyi silti noin $0{,}25\\,\\text{s}$:ssa, koska yksittäiset mittaukset heittelevät edelleen. Kokeessa 2 mallin kellossa oli systemaattinen virhe $+0{,}30\\,\\text{s}$. 40 toiston keskiarvo asettui noin $0{,}30\\,\\text{s}$ oikean ajan yläpuolelle. Keskiarvo ei siis korjaa systemaattista virhettä. Lämpömittariaineistossa lukemat toistuivat hyvin ($1{,}4\\,{}^\\circ\\text{C}$–$1{,}6\\,{}^\\circ\\text{C}$), mutta jäävedessä oikea arvo on $0\\,{}^\\circ\\text{C}$. Systemaattinen virhe huomattiin siis vertaamalla tunnettuun vertailuarvoon. Jos virhe on kaikilla lukemilla sama, se korjataan vähentämällä virhe lukemista."
     },
     {
       "id": "kaava-teoria",
@@ -412,7 +412,7 @@
         },
         {
           "text": "Mittauksia pitäisi olla sata eikä kymmenen, jolloin kulunut nollakohta kumoutuisi.",
-          "feedback": "Toistojen lisääminen ei auta, koska virhe on joka lukemassa samansuuntainen. Kokeessa 2 simulaation 40 lukemaa eivät poistaneet systemaattista virhettä $0{,}30\\,\\text{s}$."
+          "feedback": "Toistojen lisääminen ei auta, koska virhe on joka lukemassa samansuuntainen. Kokeessa 2 simulaation 40 mittausta eivät poistaneet systemaattista virhettä $0{,}30\\,\\text{s}$."
         },
         {
           "text": "Keskiarvoon pitäisi ottaa vain pienimmät lukemat.",
