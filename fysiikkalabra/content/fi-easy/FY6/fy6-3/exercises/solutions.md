@@ -62,7 +62,7 @@
 **Annettu:** hehkulampun ominaiskäyrä $(I, U)$-kuvaajana; jännite $U = 1{,}0\,\text{V}$
 **Kysytty:** lampun resistanssi $R$ jännitteellä $1{,}0\,\text{V}$
 **Periaate:** Resistanssi on jännitteen ja virran suhde käyrän samassa pisteessä. Lamppu ei noudata Ohmin lakia. Siksi resistanssi pitää lukea juuri tällä jännitteellä. Sitä ei saa lukea käyrän jyrkkyydestä eikä toisesta pisteestä.
-**Kuvaajan lukeminen:** Pystyakselilta etsitään $U = 1{,}0\,\text{V}$, ja siitä mennään vaakasuoraan käyrälle. Käyrän piste on vaaka-akselilla kohdassa $I = 0{,}15\,\text{A}$. Se on keskellä ruudukon viivojen $0{,}10\,\text{A}$ ja $0{,}20\,\text{A}$ välissä.
+**Kuvaajan lukeminen:** Pystyakselilta etsitään $U = 1{,}0\,\text{V}$, ja siitä mennään vaakasuoraan käyrälle. Käyrän piste on vaaka-akselilla kohdassa $I = 0{,}15\,\text{A}$. Siinä on ruudukon viiva. Se on numeroitujen arvojen $0{,}10\,\text{A}$ ja $0{,}20\,\text{A}$ puolivälissä.
 **Kaava:** $R = \dfrac{U}{I}$
 **Muunnokset:** Ei tarvita. Jännite on voltteina ja virta ampeereina.
 **Sijoitus:** $R = \dfrac{1{,}0\,\text{V}}{0{,}15\,\text{A}} = 6{,}67\,\Omega$
@@ -160,7 +160,7 @@ Pidempi lanka ei tarjoa virralle enemmän tilaa. Virran kulkutilaa kuvaa poikkip
 **Kaava:** $R = \dfrac{U}{I}$ ja suhde $\dfrac{R_{5{,}0}}{R_{1{,}0}}$
 **Muunnokset:** Ei tarvita. Jännite on voltteina ja virta ampeereina.
 **Sijoitus:** $R = 1{,}0\,\text{V} : 0{,}098\,\text{A} = 10{,}2\,\Omega$, $2{,}0\,\text{V} : 0{,}146\,\text{A} = 13{,}7\,\Omega$, $3{,}0\,\text{V} : 0{,}187\,\text{A} = 16{,}0\,\Omega$, $4{,}0\,\text{V} : 0{,}221\,\text{A} = 18{,}1\,\Omega$ ja $5{,}0\,\text{V} : 0{,}248\,\text{A} = 20{,}2\,\Omega$. Suhde on $\dfrac{20{,}2\,\Omega}{10{,}2\,\Omega} = 1{,}98$
-**Vastaus:** $2{,}0$ kertaa, kaksi merkitsevää numeroa kuten jännitteissä. Lamppu ei noudata Ohmin lakia, koska resistanssi kasvaa $10\,\Omega$:sta noin $20\,\Omega$:iin.
+**Vastaus:** $2{,}0$. Jännitteellä $5{,}0\,\text{V}$ lampun resistanssi on $2{,}0$ kertaa niin suuri kuin jännitteellä $1{,}0\,\text{V}$. Merkitseviä numeroita on kaksi kuten jännitteissä. Lamppu ei noudata Ohmin lakia, koska resistanssi kasvaa $10\,\Omega$:sta noin $20\,\Omega$:iin.
 **Järkevyys:** Jännite kasvaa viisinkertaiseksi ($5{,}0\,\text{V} : 1{,}0\,\text{V} = 5{,}0$), mutta virta kasvaa vain noin $2{,}5$-kertaiseksi ($0{,}248\,\text{A} : 0{,}098\,\text{A} = 2{,}5$). Ohmin lain mukaan virtakin kasvaisi viisinkertaiseksi. Siksi resistanssin on kasvettava noin $5{,}0 : 2{,}5 = 2{,}0$-kertaiseksi, kuten laskettiin. Selitys: suurempi virta kuumentaa volframilankaa, ja kuuman metallilangan resistanssi on suurempi. Lampun lämpötila muuttuu mittauksen aikana. Siksi Ohmin lain ehto vakiolämpötilasta ei toteudu.
 
 ## fy6-3-L2-07
@@ -247,7 +247,7 @@ Tämän kuvaajan kulmakerroin on $\dfrac{\Delta I}{\Delta U}$. Se on resistanssi
 **Kohta d):** Hehkulampussa on ohut volframilanka. Lanka kuumenee sitä enemmän, mitä suurempi virta sen läpi kulkee. Metallin resistiivisyys kasvaa, kun lämpötila nousee. Siksi kuuman langan resistanssi on suurempi kuin kylmän langan. Kun jännite kasvaa, virta kasvaa hitaammin kuin suoraan verrannollisesti, ja kuvaaja kaartuu suoran alapuolelle.
 
 Ohmin laki edellyttää, että johtimen lämpötila pysyy samana. Tämä ehto ei toteudu hehkulampussa. Ideaalisen vastuksen mallissa resistanssi on vakio, joten malli ei kuvaa lamppua. Jokaisessa pisteessä lampun resistanssi on silti suhde $U : I$.
-**Vastaus:** $40{,}0\,\Omega$ on taulukon vastuksen resistanssi. Tuloksessa on kolme merkitsevää numeroa kuten luetuissa arvoissa $15{,}0\,\text{V}$ ja $0{,}375\,\text{A}$. Vastus noudattaa Ohmin lakia. Tehot ovat $0{,}90\,\text{W}$ jännitteellä $6{,}0\,\text{V}$ ja $3{,}60\,\text{W}$ jännitteellä $12{,}0\,\text{V}$.
+**Vastaus:** $40{,}0\,\Omega$. Arvo on taulukon vastuksen resistanssi. Tuloksessa on kolme merkitsevää numeroa kuten luetuissa arvoissa $15{,}0\,\text{V}$ ja $0{,}375\,\text{A}$. Vastus noudattaa Ohmin lakia. Tehot ovat $0{,}90\,\text{W}$ jännitteellä $6{,}0\,\text{V}$ ja $3{,}60\,\text{W}$ jännitteellä $12{,}0\,\text{V}$.
 **Järkevyys:** Suhde $U : I$ on sama myös muissa pisteissä: $3{,}0\,\text{V} : 0{,}075\,\text{A} = 40\,\Omega$ ja $9{,}0\,\text{V} : 0{,}225\,\text{A} = 40\,\Omega$. Jännite kaksinkertaistuu arvosta $6{,}0\,\text{V}$ arvoon $12{,}0\,\text{V}$. Silloin myös virta kaksinkertaistuu, joten teho nelinkertaistuu: $3{,}60\,\text{W} : 0{,}90\,\text{W} = 4{,}0$. Yksiköt menevät oikein: $\text{V} : \text{A} = \Omega$.
 
 ## fy6-3-L2-09
@@ -255,9 +255,9 @@ Ohmin laki edellyttää, että johtimen lämpötila pysyy samana. Tämä ehto ei
 **Periaate:** Johtimen resistanssi on $R = \rho l : A$. Tässä $\rho$ on aineen resistiivisyys, $l$ on pituus ja $A$ on poikkipinta-ala. Kaava sopii, koska aine, pituus ja paksuus tunnetaan. Pitkä johdin vastustaa enemmän ja paksu johdin vähemmän.
 **Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
 
-**Oletukset.** Kuparin resistiivisyys on $\rho = 1{,}678\cdot10^{-8}\,\Omega\text{m}$ (MAFY). Pituus $l = 100\,\text{m}$ ja ala $A = 1{,}5\,\text{mm}^2$ on annettu. Pituus voi olla $90\ldots110\,\text{m}$. Muunnos: $1\,\text{mm} = 10^{-3}\,\text{m}$, joten $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ ja $1{,}5\,\text{mm}^2 = 1{,}5\cdot10^{-6}\,\text{m}^2$.
+**Oletukset.** Kuparin resistiivisyys on $\rho = 1{,}678\cdot10^{-8}\,\Omega\cdot\text{m}$ (MAFY). Pituus $l = 100\,\text{m}$ ja ala $A = 1{,}5\,\text{mm}^2$ on annettu. Pituus voi olla $90\ldots110\,\text{m}$. Muunnos: $1\,\text{mm} = 10^{-3}\,\text{m}$, joten $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ ja $1{,}5\,\text{mm}^2 = 1{,}5\cdot10^{-6}\,\text{m}^2$.
 **Kaava symbolein.** $R = \rho l : A$.
-**Arvio päässä.** Kun $\rho \approx 10^{-8}\,\Omega\text{m}$, $l \approx 10^{2}\,\text{m}$ ja $A \approx 10^{-6}\,\text{m}^2$, niin $R \approx 10^{0}\,\Omega$.
-**Tarkempi lasku.** Osoittaja on $\rho l = 1{,}678\cdot10^{-6}\,\Omega\text{m}^2$, joten $R = \dfrac{1{,}678\cdot10^{-6}}{1{,}5\cdot10^{-6}}\,\Omega = 1{,}12\,\Omega$. Kerroin $1{,}12$ on alle $3$, joten suuruusluokka on $10^{0}\,\Omega$.
+**Arvio päässä.** Kun $\rho \approx 10^{-8}\,\Omega\cdot\text{m}$, $l \approx 10^{2}\,\text{m}$ ja $A \approx 10^{-6}\,\text{m}^2$, niin $R \approx 10^{0}\,\Omega$.
+**Tarkempi lasku.** Osoittaja on $\rho l = 1{,}678\cdot10^{-6}\,\Omega\cdot\text{m}^2$, joten $R = \dfrac{1{,}678\cdot10^{-6}}{1{,}5\cdot10^{-6}}\,\Omega = 1{,}12\,\Omega$. Kerroin $1{,}12$ on alle $3$, joten suuruusluokka on $10^{0}\,\Omega$.
 **Vastaus:** $10^{0}\,\Omega$. Perustelu: $R = \rho l : A$ ja ala neliömetreinä.
 **Järkevyys:** Pituudella $90\ldots110\,\text{m}$ tulos on $1{,}0\ldots1{,}2\,\Omega$. Suuruusluokka on aina sama. Jos johtimessa kulkee $10\,\text{A}$, sen yli jää jännite $U = RI = 1{,}12\,\Omega \cdot 10\,\text{A} \approx 11\,\text{V}$. Se on noin $5\,\%$ jännitteestä $230\,\text{V}$. Arvo on järkevä: kupari johtaa hyvin, mutta sadan metrin matkalla häviö huomataan.
