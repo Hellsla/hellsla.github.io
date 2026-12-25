@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3f6f9ae0220a597b
+CONTENT-HASH: 0b6b91f25c289726
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] exercises.json fy1-7-L1-10, option 10^3 feedback — "kymmenen kerrosta korkea" is hyperbole for 30 m; optional.
-- [Minor] solutions.md fy1-7-L1-10 Oletukset — "normaalipaine ja 0 °C" is a long parenthesis after "(annettu; ...)"; optional split into two sentences.
+- none
 
 ## Checked
-- fy1-7-open-exercises-1280-8 (lesson shots folder): L1-10 options with feedback, answer, full solution and Järkevyys read; layout fine, no clipping. 360 px from the deterministic layout check (packet).
-- exercises.json L1-10 read in full: situation (area, density) now precedes the question; the 10^1 feedback names a possible slip (h = 0,3 m, V = 18 m^3, m ≈ 2,3·10^1 kg) and computes its consequence; the MAFY reference is gone; solution says "annettu". Round 3 fixes verified. Options and feedback are short, LaTeX units upright with thin space; options fit narrow widths.
+- Own 390 px element renders of the current preview build, every solution open: L2-03 (Kuvan lukeminen, new Vastaus reasoning, cylinder figure), L3-01 (Mallivastaus b), L3-04 (Sijoitus 9,417): clear, aligned, nothing clipped.
+- exercises.json change is teacher-approved; not re-judged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

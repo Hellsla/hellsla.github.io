@@ -254,7 +254,7 @@
         "I said at which slope and constant term $d$ was smallest, and I gave the numbers.",
         "I explained that the deviation grows when the line moves away from the middle of the set of points.",
         "I interpreted the slope (speed) and the constant term (mass of the empty cylinder) physically.",
-        "I stated that the line does not pass through every point but the fit is still good, because there are roughly equal numbers of points above and below the line at the smallest value of $d$.",
+        "I stated that the line does not pass through every point but the fit is still good, because at the smallest value of $d$ the deviations are small and those above and below the line roughly cancel.",
         "For experiment 3 I stated that the line does not fit when the deviations are systematic (above at the ends and below in the middle, or the other way round), even if $d$ is smallest."
       ]
     },

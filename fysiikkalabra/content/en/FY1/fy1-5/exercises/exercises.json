@@ -27,7 +27,7 @@
       "unit": "s",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 375, "feedback": "You multiplied the distance by the speed. Solve s = vt for the time."}
+        {"value": 375, "feedback": "You multiplied the distance by the speed. Solve $s = vt$ for the time."}
       ]
     },
     {
@@ -129,7 +129,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 756, "feedback": "You multiplied km/h by seconds. Convert the speed to m/s first."}
+        {"value": 756, "feedback": "You multiplied $\\text{km/h}$ by seconds. Convert the speed to $\\text{m/s}$ first."}
       ]
     },
     {

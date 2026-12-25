@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 740e4f61558b22eb
+CONTENT-HASH: fe74e3c41ace681e
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:126: "Maassa höyhen putoaa hitaammin" can be read as "on the ground" right after "osuvat maahan". Write "Maapallolla höyhen putoaa hitaammin ...".
 
 ## Checked
-- "joten niiden nopeudet ovat joka hetki yhtä suuret" is clearer than the old wording, which could suggest constant speed, and it supports the landing-together conclusion.
+- Delta only: two solution sentences (teacher-approved task text not re-judged).
+- The decimal-place reason for t_0 = 0,15 s is understandable for a subtraction.
+- The cross-reference for the limit 3 names the chapter, not an id.

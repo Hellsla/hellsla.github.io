@@ -1,16 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 0d9116749dfdb6c5
+VERDICT: FAIL
+CONTENT-HASH: 32f300a86ec73512
 
 ## Blocking
-- none
+- [Major] exercises.json fy1-4-L3-01 wrong-answer feedback — new text shows a formula as plain text: "Solve s = 0 for time and check the unit." — a plain-text symbol the student reads is blocking (NOTES §1); it renders upright, unlike the maths around it — write "Solve $s = 0$ for time…" (same fix in the fi and fi-easy files).
 
 ## Polish
-- [Minor] exercise 4-6 option thumbnails (fy1-4-open-exercises-1280-5) — tick numbers and axis labels are very small in the two-column grid; acceptable as option sketches, enlarge if the figures are next revised.
+- none
 
 ## Checked
-- Delta: 4-16 task text and 4-22 solution wording (linear range exceeded; may stretch permanently).
-- fy1-4-open-exercises-L2-1280-6 (4-16 new wording, table, answer), L3-1280-6 (4-22 solution), 1280-1 and 1280-5 (4-2; 4-6 option figures), contact-6 and contact-7 for levels 2 and 3 layout.
-- New wording is clear and idiomatic; numbers and units in LaTeX; option figures legible enough and distinct; no clipping or overflow.
+- Delta at 390 px: cards 4-3, 4-6 (middle-line option figure), 4-20, 4-23 (new three-lines figure) with solutions open and feedback shown; 4-23 figure at full size; L3-01 feedback triggered.
+- Three-lines and option figures legible, lines told apart by dash and colour; "height h" and the new significant-figure wording wrap cleanly; no KaTeX errors or clipping.
+- Contact sheet 5 (current captures).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

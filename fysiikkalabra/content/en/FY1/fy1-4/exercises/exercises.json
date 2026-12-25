@@ -492,7 +492,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": -2.125, "feedback": "You divided the slope by the constant term. Solve s = 0 for time and check the unit."}
+        {"value": -2.125, "feedback": "You divided the slope by the constant term. Solve $s = 0$ for time and check the unit."}
       ]
     },
     {

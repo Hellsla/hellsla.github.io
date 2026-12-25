@@ -76,7 +76,7 @@
 **Kaava:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Muunnokset:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1{,}0 \cdot 10^{-5}\,\text{m}^3$ ja $89{,}0\,\text{g} = 89{,}0 \cdot 10^{-3}\,\text{kg} = 0{,}0890\,\text{kg}$.
 **Sijoitus:** $\rho = \dfrac{0{,}0890\,\text{kg}}{1{,}0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
-**Vastaus:** $8{,}9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, kaksi merkitsevää numeroa numerosäännön mukaan, kun lukemat otetaan tarkalleen viivoilta. Todellinen epävarmuus on suurempi: yhden pienen viivan ($2\,\text{ml}$) lukuvirhe muuttaisi tilavuutta $20\,\%$, joten tulos on luotettava vain noin $9\cdot10^3\,\tfrac{\text{kg}}{\text{m}^3}$:n tarkkuudella.
+**Vastaus:** $8{,}9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, kaksi merkitsevää numeroa numerosäännön mukaan, kun lukemat otetaan tarkalleen viivoilta. Todellinen epävarmuus on suurempi: yhden pienen viivan ($2\,\text{ml}$) lukuvirhe muuttaisi tilavuutta $20\,\%$, joten tulokseen voi luottaa vain yhden merkitsevän numeron tarkkuudella: tiheys on noin $9\cdot10^3\,\tfrac{\text{kg}}{\text{m}^3}$.
 **Järkevyys:** Arvio: $89\,\text{g} : 10\,\text{cm}^3 \approx 9\,\tfrac{\text{g}}{\text{cm}^3}$, mikä on $9000\,\tfrac{\text{kg}}{\text{m}^3}$. Tulos on lähellä kuparin tiheyttä $8960\,\tfrac{\text{kg}}{\text{m}^3}$, joten kappale voi olla kuparia.
 
 ## fy1-7-L2-04

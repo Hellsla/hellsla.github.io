@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0d9116749dfdb6c5
+CONTENT-HASH: 32f300a86ec73512
 
 ## Blocking
 
 ## Polish
+- exercises/solutions.md:114 (L3-02) — k₃ is written −0.90 °C/min with two figures although the answer now says the difference −9 °C has one — write −0.9 there too.
 
 ## Checked
-- Delta L2-07: the new first sentence says the same as before (several objects of different volumes from each of metals A and B, each weighed) and matches the Finnish; the data table, question, answer and tolerance are unchanged.
-- L2-07 recomputed by least squares: k_A = 2.71 g/cm^3, k_B = 7.84 g/cm^3, ratio 2.89, so 2.9 is right; the slope is the density because each metal is uniform.
-- Delta in solutions.md (spring, L3-04): "the linear range of the spring is exceeded", and permanent stretching only as a possibility under a greater load. This is more careful than the old "beyond its elastic range", because the data show only the loss of linearity.
-- Delta L1-06, option figures: least-squares line s = 0.551t - 0.08 leaves three points above and three below (pick-centre); the line s = 0.4t + 0.2 passes through the first three points and leaves the others 0.4, 0.3 and 0.8 m above (pick-most); pick-ends passes through the first and last points with the four others below; pick-polyline joins all points.
-- Each L1-06 figure matches its option text, exactly one option is correct, and the English figure descriptions state no verdict.
-- Hash 0d9116749dfdb6c5 at the start and the end.
+- L3-02: slopes −1.8, −1.2 and −0.9 °C/min, ratio 2.0. The new reason is right: 51 °C − 60 °C = −9 °C has one significant figure, so “about 2 times”.
+- L3-02: the answer field (2.0, 2 %) accepts both 2 and 2.0.
+- L3-05: slopes 0.58 and 0.42 m/s give 0.50 ± 0.08 m/s, 16 %; there are measurement points on both sides of each line.
+- L1-06: the new figure description (line from (0.5 s; 0.2 m) to (6.5 s; 3.5 m)) leaves three points above and three below.
+- All wrong-answer values in the set's `mistakes` were recomputed from the task data in one script: each follows from the error its feedback names, and none lies inside the tolerance of the right answer.
+- Hash with --exercises --lang en the same at the start and the end.

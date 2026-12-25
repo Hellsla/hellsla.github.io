@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 740e4f61558b22eb
+CONTENT-HASH: fe74e3c41ace681e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-6-L3-01 Järkevyys (unchanged text) — "ero säilyy sellaisena, joka se oli" is ungrammatical — "ero pysyy samana kuin se oli".
+- none
 
 ## Checked
-- Delta: fy1-6-L1-06 Mallivastaus, own element render of the current preview build at 390 px, choices and figures included: "joten niiden nopeudet ovat joka hetki yhtä suuret" is natural and clear; wraps inside the card.
+- Own 390 px element renders of the current preview build, every solution open: L1-10 (new limit-of-3 reference) and L3-05 ("kaksi desimaalia" reason): natural Finnish, maths reads well, nothing clipped.
+- exercises.json change is teacher-approved; not re-judged.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 709b27aace2d2c58
+CONTENT-HASH: c0660df3d3a8ed7f
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json line 310 — "Oikein. Oikea tulos on" repeats "oikea" — write "Oikein. Paikka on".
+- [Minor] inquiry.json Pohdinta (stage-herata-390): "Tähtitieteellinen yksikkö AU" remains while the lesson now says "astronominen yksikkö"; use "Astronominen yksikkö AU".
 
 ## Checked
-- batch delta review: sim-390, all fig-390, fig-row-1280, open-ennusta/tarkista 1280; exit ticket has the two questions the intro names.
+- batch delta review: sim-390, all fig-390, fig-row-1280, theory-1280-1, example-390-2, stage-herata, ennusta, sovella-390-3 and tarkista-390-1; the reworded option, comparison sentence and Δs check render cleanly.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

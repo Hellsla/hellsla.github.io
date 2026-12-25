@@ -492,7 +492,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": -2.125, "feedback": "Jaoit kulmakertoimen vakiotermillä. Ratkaise yhtälö s = 0 ajan suhteen ja tarkista yksikkö."}
+        {"value": -2.125, "feedback": "Jaoit kulmakertoimen vakiotermillä. Ratkaise yhtälö $s = 0$ ajan suhteen ja tarkista yksikkö."}
       ]
     },
     {

@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2c0bbe536bae0197
+CONTENT-HASH: d02f8c5d03e0ee0c
 
 ## Blocking
 
 ## Polish
-- none
+- `exercises/solutions.md` (a task's Periaate) and the `meta.json` key concept still describe a systematic error as nearly the same in every measurement; the lesson now says it is not always (stretched tape). Align the wording.
 
 ## Checked
-- Delta only: siirto (zero reading 1,8 g), check-2 data and tolerance, exp-3 mistake feedback, small text fixes.
-- Siirto: 5,24 g follows step by step; the mistake values 5,6, 26,2, 3,8 and 28 each match one recognisable error.
-- Check-2: the shown answer 2,1 % is inside the relative 2 % tolerance; the mistake values match the new data.
-- Exp-3: the new feedback names the inverted ratio and repairs it without giving the number.
-- No answer is disclosed before the student acts; workload and learning path unchanged.
+batch delta review: systematic error, error estimate, comparison and rounding paragraphs, conditional correction formula and summary; simulation and figure row captures.

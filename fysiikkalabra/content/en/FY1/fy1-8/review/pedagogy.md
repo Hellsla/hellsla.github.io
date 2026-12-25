@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 067271016e2d6a0d
+CONTENT-HASH: ea10d5259c19d244
 
 ## Blocking
 
 ## Polish
-- inquiry.json:345 — "you cannot tell the cause" is vague — "so you cannot tell what caused the change in speed."
+- The new rule (relative uncertainty with as many figures as the uncertainty) is not followed in the worked example's reasonableness check: $\approx 4.9\,\%$ and $17\,\%$ come from $0.2\,\text{s}$; write $5\,\%$ and $20\,\%$, or call them calculator values.
 
 ## Checked
-- batch delta review: fair-experiment, Find-the-error and hypothesis options and feedback; corrected result now only in feedback; clear and consistent.
+batch delta review: lab-record wording, significant figures of relative uncertainty against the example, table and checks, pointer to the Challenge tasks assessment task (names match), figure captures.

@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c38ab2b621a84d36
+CONTENT-HASH: 19f65300b2ed9aa7
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: fig-1…5-390, fig-row-1280; the reworded model answer judged from the diff (it sits behind a locked button).
+- batch delta review: stage-selita-390 1–5 (Finnish quotes, new sentence, table), stage-sovella-390 1–3 (new report sentence), fig-1–5-390; the changed model answer is behind its button, judged from the diff.

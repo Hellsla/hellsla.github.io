@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ac590c308e91f948
+CONTENT-HASH: 65222281248140bc
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: fig-1…9-390, fig-row-1280, sim-390, open-exit-1280, stage-selita-390-1.
+- batch delta review: top-390 (new Miksi), example-390 1–2, stage-selita-390 1–4, fig-1–9-390, sim-390; the changed choice feedback judged from the diff.

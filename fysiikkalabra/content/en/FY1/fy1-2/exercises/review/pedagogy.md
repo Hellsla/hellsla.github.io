@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b4acc722f340443e
+CONTENT-HASH: 506a9129f10dc83b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: L2-05 intermediate values (70.376 km/h, 19.549 m/s, answer 19.5 m/s) can be followed; order of speeds unchanged.
-- "Self-assessment b)" now says which part the criteria belong to (L3-01, L3-02).
+- Delta only: the 1.2949·10^6 px intermediate now reproduces 674.4; the 90 W rounding in the reasonableness check is explicit.
+- The new order-of-magnitude boundary sentence names the chapter where the limit 3 is explained.
+- L1-04 wording is clear; exercises.json and figures.json changes are teacher-approved text.

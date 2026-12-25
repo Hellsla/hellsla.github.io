@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 0ff5326565cc46ac
+CONTENT-HASH: 8c238d62af5a6d88
 
 ## Blocking
 
 ## Polish
-- none
+- The comparison figure still says "the difference is larger than the uncertainty estimates explain", while the text now says "looks larger" and calls it a rough check.
 
 ## Checked
-- Delta only: siirto (zero reading 1,8 g), check-2 data and tolerance, exp-3 mistake feedback, small text fixes.
-- Siirto: 5,24 g follows step by step; the mistake values 5,6, 26,2, 3,8 and 28 each match one recognisable error.
-- Check-2: the shown answer 2,1 % is inside the relative 2 % tolerance; the mistake values match the new data.
-- Exp-3: the new feedback names the inverted ratio and repairs it without giving the number.
-- No answer is disclosed before the student acts; workload and learning path unchanged.
+batch delta review: systematic error that need not be constant (consistent with the correction formula, summary and tasks), scatter and uncertainty wording, comparison caveat, rounding sentence, figure captures.

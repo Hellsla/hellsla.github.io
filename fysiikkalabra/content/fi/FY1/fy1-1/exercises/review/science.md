@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 055a88a263d3fa51
+CONTENT-HASH: 6756212fea1861b3
 
 ## Blocking
 (none)
 
 ## Polish
-- solutions.md:238 (fy1-1-L1-11, Järkevyys; older text) — "hius on lähes silmin nähtävän ohut" says a hair is almost visible, though it is visible — write "hius on juuri ja juuri silmin nähtävän paksu", as the English version now does.
+- solutions.md:238 (repeated; older text) — "hius on lähes silmin nähtävän ohut" says a hair is almost visible, though it is visible — write "juuri ja juuri silmin nähtävän paksu".
 
 ## Checked
-- Delta review: L2-03, L2-06 and L1-10; both previous Blocking items are fixed.
-- L2-03: 4,0·10^7 m : 2 m = 2,0·10^7; with 1,7 m 2,35·10^7, so 2,4·10^7. A shorter person means more people: the check is a real one and its direction is right.
-- L2-06: the rule (limit about 3) and the reason 9,46 > 3 agree; exponents 0, 7, 9, 21, difference 21; ratio 5,6·10^20.
-- L1-10: 695 700 : 6 378 = 109,08, answer 109; radii 6,957·10^5 km and 6,378·10^3 km are of the orders 10^6 and 10^4 km, ratio 10^2.
-- The order-of-magnitude lines of the other solutions follow the same limit.
+- Delta review of the diff in the packet, with the tasks it touches.
+- L1-09: the new rule (as many times farther as it is wider than the Moon) is right; 1,39·10^9 : 3,47·10^6 = 401, distance 1,54·10^11 m; task and solution use the same words.
+- L1-09, option 1,5·10^8 m: 0,39 of the Moon's distance and less than the Sun's radius 6,95·10^8 m, so "mahdotonta" is right; one correct option.
+- L2-04: ratio 109,449, cube 1,311 million; the mistake values 109,449 and 3 · 109,449 = 328,35 match their feedback.
+- L3-03: 5,0 cm · 75 = 375 cm; the inverted ratio gives 0,0667 cm, as its feedback says.
+- `exact` on L2-06 (21) and L3-02 (−15 − (−35) = 20) suits a count of orders of magnitude.
+- L3-05: 119,0 + 23,46 = 142,5 AU; only the unit's name changed.
+- No mistake value lies within the accepted range of an answer or of another mistake.
 - Hash the same at the start and the end.

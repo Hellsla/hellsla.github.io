@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 87fbc103f4f00f1e
+CONTENT-HASH: b5a8d1d7a3c374af
 
 ## Blocking
-- none
 
 ## Polish
-- inquiry.json:186 — "ei ole suoraan verrannollinen" lacks its object — "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen."
-- lesson.md:201 — the two-calculations advice does not say what to conclude — add "Oikea arvo on näiden tulosten välissä."
 
 ## Checked
-- batch delta review: shortened options and the moved results in feedback are clear, nothing is disclosed before choosing; new uncertainty paragraph fits the next one; density and displacement figures are legible with labels beside colour.
+batch delta review: exponent and deviation wording, two-figure answer 4,0 kg with its reason against the theory figure (0,50 g/cm3); figure row capture.

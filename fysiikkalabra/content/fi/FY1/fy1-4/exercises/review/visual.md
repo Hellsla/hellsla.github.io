@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bac786d3ecac9b5c
+CONTENT-HASH: 8a763eec60666213
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions.md L3-05 Järkevyys: three percentages (7 %, 15 %, 16 %) in a row; consider naming which is which ("noin 15 % koko kaistan leveydestä, 16 % epävarmuudesta").
-- [Minor] exercises.json L3-05 text is long (about 130 words in three paragraphs); acceptable since situation and question are separate.
+- [Minor] figure fy1-4/three-lines (L3-05 solution) — legend and tick labels are about 11 px at 390 px; still readable — enlarge the figure's text in figures.py when the figure is next edited.
 
 ## Checked
-- Delta: L3-05 text and solution, L2-08 Mallivastaus c) (mittauspisteisiin fix, 13,4 °C, 0,1 °C), "Järkevyys" rewrite.
-- Opened open-exercises-L3-1280-7 (new text with the edge-lines sentence, data table, Periaate wording) and -8 (Kaava aligned block, Sijoitus rows, Vastaus; no clipping), -4 and -5 (neighbouring tasks), L3-1280-6 and tarkista-1280-3 for layout context.
-- The L2-08 and L3-05 Järkevyys paragraphs were judged from source LaTeX: quantities with units in LaTeX, "noin $7\,\%$ koko nousun $2{,}75\,\text{m}$:stä" has the correct case ending, decimal commas in {,}.
-- Fixed the earlier "mittapisteisiin" polish item.
+- Own 390 px element renders of the current preview build, every solution open: L1-06 (four pick-* option figures), L3-02 ("noin 2 kertaa"), L3-04 (spring text), L3-05 (new sentence and three-lines figure: the lines differ by dash and colour, legend present, nothing clipped).
+- Teacher-approved wording not re-judged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

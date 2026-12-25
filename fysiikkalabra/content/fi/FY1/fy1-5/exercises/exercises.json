@@ -27,7 +27,7 @@
       "unit": "s",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 375, "feedback": "Kerroit matkan nopeudella. Ratkaise aika yhtälöstä s = vt."}
+        {"value": 375, "feedback": "Kerroit matkan nopeudella. Ratkaise aika yhtälöstä $s = vt$."}
       ]
     },
     {
@@ -129,7 +129,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 756, "feedback": "Kerroit keskenään km/h ja sekunnit. Muunna nopeus ensin yksikköön m/s."}
+        {"value": 756, "feedback": "Kerroit keskenään $\\text{km/h}$ ja sekunnit. Muunna nopeus ensin yksikköön $\\text{m/s}$."}
       ]
     },
     {

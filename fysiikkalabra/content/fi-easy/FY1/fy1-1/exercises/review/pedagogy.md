@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2820e59fdebf5fcd
+CONTENT-HASH: b0a882e74b493324
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 2820e59fdebf5fcd
 - none
 
 ## Checked
-- L2-03 sanity check: the 2 m bound (2,0·10^7) and the direction of the correction are followable and agree with 2,4·10^7.
-- L2-06 principle: still consistent with the order-of-magnitude rule applied in the substitution.
-- L2-07 uncertainty: two-sentence version is clearer; 0,5 mm, 0,25 mm and 0,001 mm per sheet agree with the given data.
-- L1-10 sanity check: 10^6 km and 10^4 km follow the factor-3 rule; ratio 10^2 matches 109.
-- Delta only (solutions.md diff); captures not reopened; hash run with --lang fi-easy.
+- New number-task mistake feedbacks (L2-04, L3-03) match their wrong values and do not give the answer.
+- L1-09: reworded comparison rule agrees in task and solution; new 1,5·10^8 m feedback (smaller than the Sun's radius) is correct.
+- "Astronominen yksikkö" matches the lesson text of fy1-1 and fy1-2.
+- L2-06 and L3-02 exact flag fits whole orders of magnitude.
+- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.

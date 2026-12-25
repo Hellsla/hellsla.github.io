@@ -189,7 +189,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 117.72, "feedback": "Kerroit nopeuden kiihtyvyydellä. Ratkaise aika yhtälöstä v = gt."},
+        {"value": 117.72, "feedback": "Kerroit nopeuden kiihtyvyydellä. Ratkaise aika yhtälöstä $v = gt$."},
         {"value": 0.8175, "feedback": "Jaoit väärin päin. Tarkista tuloksen yksikkö."}
       ]
     },

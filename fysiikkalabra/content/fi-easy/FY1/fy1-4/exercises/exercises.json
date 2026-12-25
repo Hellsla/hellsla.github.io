@@ -474,7 +474,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": -2.125, "feedback": "Jaoit väärin päin. Ratkaise aika yhtälöstä s = 0. Tarkista yksikkö."}
+        {"value": -2.125, "feedback": "Jaoit väärin päin. Ratkaise aika yhtälöstä $s = 0$. Tarkista yksikkö."}
       ]
     },
     {

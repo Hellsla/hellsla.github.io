@@ -189,7 +189,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 117.72, "feedback": "You multiplied the speed by the acceleration. Solve v = gt for the time."},
+        {"value": 117.72, "feedback": "You multiplied the speed by the acceleration. Solve $v = gt$ for the time."},
         {"value": 0.8175, "feedback": "You divided the wrong way round. Check the unit of the result."}
       ]
     },

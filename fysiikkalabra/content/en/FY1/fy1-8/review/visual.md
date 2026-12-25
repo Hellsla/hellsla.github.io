@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 067271016e2d6a0d
+CONTENT-HASH: ea10d5259c19d244
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- batch delta review: figures at 390 px, fig-row-1280, error-analysis feedback opened at 390 px; other inquiry wording from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+- batch delta review: contact-1, stage-selita-390 1–5, stage-sovella-390 (revised task text), fig-row-1280.

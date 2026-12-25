@@ -545,7 +545,7 @@
       "prompt": "Explain in your own words why a feather falls more slowly than a hammer in air but equally fast in a vacuum, and how the acceleration of free fall can be read from a $(t, v)$ graph.",
       "criteria": [
         "I say that in a vacuum all objects have the same acceleration of free fall $g$ regardless of mass.",
-        "I say that air resistance slows the fall more the smaller the mass is for objects of the same size at the same speed, and that a feather has a large surface and a small mass, so it falls more slowly in air.",
+        "I say that air resistance slows the fall more the smaller the mass is for objects of the same shape and size at the same speed, and that a feather has a large surface and a small mass, so it falls more slowly in air.",
         "I say that the acceleration of free fall is the slope $\\dfrac{\\Delta v}{\\Delta t}$ of the line on the $(t, v)$ graph.",
         "I use the units correctly: speed in $\\text{m/s}$ and acceleration in $\\text{m/s}^2$."
       ],

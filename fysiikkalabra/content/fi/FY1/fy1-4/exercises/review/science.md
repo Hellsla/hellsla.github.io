@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bac786d3ecac9b5c
+CONTENT-HASH: 8a763eec60666213
 
 ## Blocking
+(none)
 
 ## Polish
-- exercises.json fy1-4-L2-02 — The data imply $s \approx 0{,}5\,\text{m}$ at $t = 0$, which conflicts with calling $s$ the "kulkema matka". The answer is what the fitted line gives, so this is not an error. Optional fix: call $s$ "paikka" or "etäisyys lähtöviivasta".
-- exercises.json fy1-4-L3-05 — The given steeper line ($s = 0{,}58t - 0{,}03$) is not quite at the band's edge: the point at $2{,}0\,\text{s}$ lies $0{,}27\,\text{m}$ above it and the point at $5{,}0\,\text{s}$ $0{,}27\,\text{m}$ below it. It still has points on both sides, as the task says. This is not an error.
+(none)
 
 ## Checked
-- I recomputed every changed answer in one script with my own least-squares fits, and they match answers.py and exercises.json:
-  - L2-02: $s = 0{,}794t + 0{,}52$ gives $6{,}87 \to 6{,}9\,\text{m}$. The line points $(1{,}0;\ 1{,}31)$ and $(6{,}0;\ 5{,}29)$ round to $1{,}3$ and $5{,}3$, so $k = 0{,}80\,\text{m/s}$. Tolerance 0,06 gives $6{,}49\ldots7{,}31\,\text{m}$, which matches the solution's $6{,}5\ldots7{,}3\,\text{m}$.
-  - L3-05: $k_\text{max} = 0{,}58$ and $k_\text{min} = 0{,}42\,\text{m/s}$, mean $0{,}50$, $\Delta k = 0{,}080$, 16 %. The least-squares slope $0{,}51\,\text{m/s}$ lies inside $0{,}42\ldots0{,}58$. Each given line has measurement points on both sides.
-  - L2-09: the fit is $T = 1{,}52t - 1{,}83$; the line points are $7{,}29 \to 7{,}3$ and $16{,}41 \to 16{,}4$, so $k = 1{,}517\,{}^\circ\text{C/h}$.
-- L2-09 model values: $10{,}33$, $13{,}37$, $22{,}47$ and $-1{,}80\,{}^\circ\text{C}$. The solutions give $10{,}3$, $13{,}4$, $22{,}5$ and $-1{,}8$. My earlier Blocking item (13,3) is fixed in fi, en and fi-easy, and the differences are now at most $0{,}1\,{}^\circ\text{C}$.
-- L3-05 Järkevyys is now a real check: a band about $0{,}4\,\text{m}$ wide over a rise of $2{,}75\,\text{m}$ is about 15 %, close to 16 %. "Ei takaa" and "arvioitu rajaus" are kept, as the guardrails ask.
-- L2-02 and L2-09 now fit the line and read two far-apart points from it, not from measurement points. This follows the brief and the guardrails.
-- L2-09 a): the points are marked separately with no curve through them.
-- The hash was the same at the start and the end.
+- Delta review. The packet hides the teacher-approved change of exercises.json, so it was read from the git diff since the last review: mistake feedback on 12 tasks and option figures on L1-06.
+- All mistake values recomputed from the task texts and equal to the file's: L1-01 (1,443; 0,769), L1-02 (15), L1-03 (16,67; 23,33), L1-04 (−0,667), L1-05 (208,3), L1-08 (4,5; 11,5), L2-03 (1; 1,3), L2-04 (2), L2-07 (0,3455), L3-01 (−2,125), L3-03 (0,0625), L3-05 (32). Each feedback names the error that gives its value.
+- L2-07 with my own least-squares slopes: ratio 2,894, answer 2,9.
+- L3-02 (coffee): −1,8 and −0,90 °C/min, ratio 2,0. The last interval's difference, 9 °C, has one significant figure, so "noin 2 kertaa" is right, and the field's 2,0 accepts 2.
+- L1-06 figures: the least-squares line s = 0,551t − 0,08 passes (0,5; 0,2) and (6,5; 3,5), as the description says; pick-most passes the first three points and leaves the other three above it; pick-ends passes the first and last. Each figure matches its option; one correct option.
+- Hash the same at the start and the end.

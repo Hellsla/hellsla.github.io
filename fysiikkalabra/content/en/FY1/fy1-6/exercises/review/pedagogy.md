@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 62d4cdaecd172da6
+CONTENT-HASH: 0db41cd3e6925d6c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: L2-08 correct reason wording (still explains the answer; distractor reasons unaffected) and L1 hammer-and-feather model answer ("equal at every moment").
-- Level and data unchanged.
+- Delta only: the decimal-places reason for t0 = 0.15 s is correct for a difference and states the rule used.
+- The order-of-magnitude boundary now points to the chapter that explains it.

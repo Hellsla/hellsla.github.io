@@ -254,7 +254,7 @@
         "Ilmoitin, millä kulmakertoimella ja vakiotermillä $d$ oli pienin, ja annoin luvut.",
         "Selitin, että poikkeama kasvaa, kun suora siirtyy pois pisteiden joukon keskeltä.",
         "Tulkitsin kulmakertoimen (nopeus) ja vakiotermin (tyhjän lasin massa) fysikaalisesti.",
-        "Totesin, että suora ei kulje jokaisen pisteen kautta mutta sovitus on silti hyvä, koska pisteitä on suunnilleen yhtä monta suoran ylä- ja alapuolella pienimmällä $d$:n arvolla.",
+        "Totesin, että suora ei kulje jokaisen pisteen kautta mutta sovitus on silti hyvä, koska pienimmällä $d$:n arvolla poikkeamat ovat pieniä ja ylä- ja alapuolen poikkeamat suunnilleen kumoavat toisensa.",
         "Kokeen 3 osalta totesin, että suora ei sovi, kun poikkeamat ovat systemaattisia (päissä ylä-, keskellä alapuolella tai päinvastoin), vaikka $d$ olisi pienin."
       ]
     },

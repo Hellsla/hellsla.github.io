@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fa1c061f4d8227f6
+CONTENT-HASH: b42cbec85131030d
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy1/fy1-2/sim.js (liukusäädin) — alussa ja Aurinko-hypyn jälkeen otsikko näyttää $d = 10^{6{,}00}$ km, vaikka lukema on $d = 0$ km — näytä todellinen etäisyys tai kerro, että säädin alkaa $10^6$ km:stä.
+- `lesson.md`, merkitsevät numerot: "Asiayhteys" is not explained for an S2 reader and "Sen voi päätellä tilanteesta" repeats it; "Tilanne voi kuitenkin tehdä niistä merkitseviä" would be enough.
 
 ## Checked
-- Full review (simulation changed): learning path, opening question, predictions, experiments, conclusion, checks, exit ticket.
-- Selkokieli: short sentences, terms explained at first use, same content as Finnish.
-- Slider dragged in Playwright at 390 px (touch) and 1280 px: n = 7, 8, 9 reachable, koe 1 toimii puhelimessa.
-- Captures (simulation, figures, worked example): legible, nothing clipped.
+batch delta review: new terms johdannaissuure/kerrannaisyksikkö, trailing-zero paragraph, five-figure intermediates in hints and solutions; simulation and first theory figure captures.

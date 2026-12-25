@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 95bb9b84b900f2c0
+CONTENT-HASH: 828c37582e0375b1
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- `lesson.md`: "arvioida arvon pala kerrallaan" is odd Finnish; "arvioida arvon kahden vierekkäisen pisteen väliltä".
+- `lesson.md`: "Ohjelma valitsee suoran" does not say which program; "Tietokoneohjelma (myös tämän sivun simulaatio)". "Neliö" could be opened ("luku kerrottuna itsellään").
+- `inquiry.json`, a self-assessment criterion still justifies the fit by equal point counts, which the theory now calls insufficient; drop the count and keep the smallest d.
 
 ## Checked
-- Removing "Sen ulkopuolelta mittaukset eivät kerro mitään" loses nothing needed: the next paragraph still says that extrapolation assumes the same dependence and gives only an estimate.
-- The new $\Delta$ passage is at first use in the slope formula, in short sentences, and separates change from the uncertainty of the earlier chapter with a usable cue.
-- It matches the approved Finnish and discloses no answer.
-- Hash at start and end: 95bb9b84b900f2c0.
+batch delta review: connecting versus fitting, least-squares paragraph, pysahdy, misconception and summary against the simulation (RMS deviation) and feedback; simulation and figure row captures.

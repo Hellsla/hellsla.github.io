@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Voyager 2 -luotain lähti Maasta vuonna 1977. Marraskuussa 2018 se ylitti heliopaussin. Heliopaussi on raja, jonka ulkopuolella aurinkotuuli ei enää hallitse avaruutta. Mittausten mukaan luotain oli silloin $119{,}0\\,\\text{AU}$:n päässä Auringosta (Burlaga ym. 2019). Se eteni poispäin nopeudella $15{,}341\\,\\text{km/s}$ (NASA/JPL). Tähtitieteellinen yksikkö AU on suunnilleen Maan ja Auringon etäisyys. Luotaimen viereen ei voi ojentaa viivainta. Sen etäisyyden voi silti ilmoittaa mille tahansa päivälle.",
+      "text": "Voyager 2 -luotain lähti Maasta vuonna 1977. Marraskuussa 2018 se ylitti heliopaussin. Heliopaussi on raja, jonka ulkopuolella aurinkotuuli ei enää hallitse avaruutta. Mittausten mukaan luotain oli silloin $119{,}0\\,\\text{AU}$:n päässä Auringosta (Burlaga ym. 2019). Se eteni poispäin nopeudella $15{,}341\\,\\text{km/s}$ (NASA/JPL). Astronominen yksikkö AU on suunnilleen Maan ja Auringon etäisyys. Luotaimen viereen ei voi ojentaa viivainta. Sen etäisyyden voi silti ilmoittaa mille tahansa päivälle.",
       "question": "Mitä tietoja tarvitset, jos haluat laskea luotaimen etäisyyden Auringosta esimerkiksi vuoden päästä? Mitä oletat luotaimen nopeudesta?"
     },
     {

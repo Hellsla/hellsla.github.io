@@ -545,7 +545,7 @@
       "prompt": "Selitä omin sanoin, miksi höyhen putoaa ilmassa hitaammin kuin vasara mutta tyhjiössä yhtä nopeasti. Selitä myös, miten putoamiskiihtyvyyden voi lukea $(t, v)$-kuvaajasta.",
       "criteria": [
         "Sanon, että tyhjiössä kaikilla kappaleilla on sama putoamiskiihtyvyys $g$ massasta riippumatta.",
-        "Sanon, että ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samankokoisista kappaleista, kun nopeus on sama. Höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.",
+        "Sanon, että ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samanmuotoisista ja samankokoisista kappaleista, kun nopeus on sama. Höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.",
         "Sanon, että putoamiskiihtyvyys on $(t, v)$-kuvaajan suoran kulmakerroin $\\dfrac{\\Delta v}{\\Delta t}$.",
         "Käytän yksiköitä oikein: nopeus yksikössä $\\text{m/s}$ ja kiihtyvyys yksikössä $\\text{m/s}^2$."
       ],

@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5e8bbaca27a5a33c
+CONTENT-HASH: fa4101310c4c7ccf
 
 ## Blocking
-- none
 
 ## Polish
-- inquiry.json:144 — "syytä" no longer says of what — "Siksi nopeuden muutoksen syytä ei voi päätellä."
+- `lesson.md`, "Tutkimuskysymys ja hypoteesi": two quotations mix straight and typographic marks (`"Auto liikkuu ... $s = vt$.”` and `”auto kulkee jotenkin"`); use ”...” in both.
 
 ## Checked
-- batch delta review: the reworded fair-experiment, percentage-error and hypothesis options and feedback are clear, consistent with their stems and keep one error per distractor.
+batch delta review: hypothesis, recording, relative-uncertainty figures rule (matches the inquiry and exercise solutions), summary, report-criteria pointer (the task exists); figure row and uncertainty graph captures.

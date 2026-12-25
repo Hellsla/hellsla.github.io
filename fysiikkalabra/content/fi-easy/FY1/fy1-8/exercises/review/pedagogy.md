@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3e12dfb60be5676a
+CONTENT-HASH: 69a903dcb2a9a0aa
 
 ## Blocking
-
-## Polish
 - none
 
+## Polish
+- exercises/solutions.md:38 — "yksi merkitsevä numero (kaksi, jos ...), koska epävarmuus ilmoitetaan yhdellä numerolla" contradicts itself — write "yksi merkitsevä numero, koska epävarmuus ilmoitetaan yhdellä numerolla (kahdella vain, jos ensimmäinen numero on 1)."
+
 ## Checked
-- Delta only: L2-03 positions 110 cm and 362 cm, exact flag on the repeat count.
-- L2-03: slope still 0,42 m/s; the solution is followable, and the clear intercept 0,26 m now shows why s2 : t2 gives the wrong speed.
-- Exact matching suits the whole number of repeats (4).
-- The reworded uncertainty sentence in the cooling task is clearer plain Finnish.
+- L2-01 and L3-01: after removing the acceptance sentence, the tolerances still accept the rounded 3 % and 0,03 m/s.
+- Other solution rewordings and the 4 s substitution are followable.
+- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.

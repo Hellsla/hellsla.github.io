@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 90339162d15eacd6
+CONTENT-HASH: 1cfed6ebeda5cd54
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy1/fy1-2/sim.js (slider) — at the start and after jumping to the Sun the label reads $d = 10^{6.00}$ km while the readout says $d = 0$ km — show the true distance at the lower limit, or say that the slider starts at $10^6$ km.
+- `inquiry.json` hints and solutions now carry five-figure intermediates ($4.8416\cdot10^{8}$, $5.7895\cdot10^{7}$) with four-figure data; one short "unrounded intermediate" remark would explain the extra digit.
 
 ## Checked
-- Full review (simulation changed): learning path, opening question, predictions, experiments, conclusion, checks, exit ticket.
-- Slider dragged in Playwright at 390 px (touch) and 1280 px: n = 7, 8, 9 reachable, experiment 1 can be done.
-- English captures (simulation, figures, worked example): labels translated, legible, nothing clipped.
+batch delta review: derived quantity and prefixed unit terms, the revised significant-figure paragraph against the tasks' answers, intermediate values recomputed, figure captures.

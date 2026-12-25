@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0101d242d28ab587
+CONTENT-HASH: 06be84f307439482
 
 ## Blocking
 - none
@@ -8,5 +8,6 @@ CONTENT-HASH: 0101d242d28ab587
 - none
 
 ## Checked
-- L2-08 reason and L1-06 model answer: clearer Finnish, same physics, consistent with their feedback.
-- Delta only; hash unchanged from start to end.
+- Solution changes ("katki", two decimals for t0, pointer to where the factor-3 limit is justified) are correct and followable.
+- The fy1-1 chapter does justify the limit with its axis-midpoint figure.
+- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.

@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6ab522b34aa77e92
+CONTENT-HASH: d02f8c5d03e0ee0c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md Miksi-kysymys — "kaikki käyttävät samaa kelloa", vaikka kuvassa ja Pohdinnassa jokaisella on oma kello — "samanlaista kelloa".
-- [Minor] lesson.md, inquiry.json — "käsikello" tarkoittaa yleiskielessä soittokelloa tai rannekelloa, mikä voi hämmentää S2-oppijaa — "sekuntikello".
-- [Minor] inquiry.json, Koe 1:n oikea palaute — "Rivillä $n = 1$ se on nolla": "se" on kaukana pääsanastaan — "Rivillä $n = 1$ vaihteluvälin puolikas on nolla".
-- [Minor] Koe 3:n lukemataulukko (contact-4 #37) — "satunnaisvirhe"-otsikosta puuttuu "(s)" — lisää yksikkö.
-- [Minor] lesson.md example-plot — akselilla "3" lukujen "3,1 … 3,4" rinnalla — "3,0".
+- [Minor] fig compare-intervals (fig-4-390): the label "ero on suurempi kuin epävarmuusarviot selittävät" is firmer than the new text "ero näyttää suuremmalta"; if the approved figure is next redrawn, write "ero näyttää suuremmalta kuin epävarmuusarviot selittävät".
 
 ## Checked
-- contact-1 to contact-5 (opening, figures, sim 390/1280, stages, theory, examples, opened predictions, checks, level 1 solutions); lesson, inquiry and exit-ticket text read.
-- Rendered from the current preview at 390 and 1280 px: compare-intervals (3,0 axis, "epävarmuusarviot") and error-types (dark arrow).
+- batch delta review: sim-390, all fig-390, fig-row-1280, theory-1280-1/2/3, example-390, stage-tarkista-390-2, stage-sovella and own 390 px capture of the opened coin task (new 1,8 g values, hints, solution); nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

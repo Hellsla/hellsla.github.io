@@ -78,7 +78,7 @@ After that, the water reaches the long mark halfway between the numbers $40$ and
 **Formula:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Conversions:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1.0 \cdot 10^{-5}\,\text{m}^3$ and $89.0\,\text{g} = 89.0 \cdot 10^{-3}\,\text{kg} = 0.0890\,\text{kg}$.
 **Substitution:** $\rho = \dfrac{0.0890\,\text{kg}}{1.0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
-**Answer:** $8.9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, two significant figures by the significant-figure rule when the readings are taken exactly on the lines. The real uncertainty is larger: a reading error of one small line ($2\,\text{ml}$) would change the volume by $20\,\%$, so the result is reliable only to about $9\cdot10^3\,\tfrac{\text{kg}}{\text{m}^3}$.
+**Answer:** $8.9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, two significant figures by the significant-figure rule when the readings are taken exactly on the lines. The real uncertainty is larger: a reading error of one small line ($2\,\text{ml}$) would change the volume by $20\,\%$, so the result can be trusted to only one significant figure: the density is about $9\cdot10^3\,\tfrac{\text{kg}}{\text{m}^3}$.
 **Reasonableness:** Estimate: $89\,\text{g} : 10\,\text{cm}^3 \approx 9\,\tfrac{\text{g}}{\text{cm}^3}$, which is $9000\,\tfrac{\text{kg}}{\text{m}^3}$. The result is close to the density of copper, $8960\,\tfrac{\text{kg}}{\text{m}^3}$, so the object may be copper.
 
 ## fy1-7-L2-04

@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1f0fb02a51a67f4f
+CONTENT-HASH: ffe4c9d8e5bb6026
 
 ## Blocking
 
 ## Polish
-- solutions.md fy1-7-L1-10 (line 430): still no Conversion line; add "No conversion is needed."
-- solutions.md line 439: "The factor 2.3 is below 3" reads as an arbitrary threshold; say "below about 3 (the square root of ten is 3.16)".
+- content/en/FY1/fy1-7/exercises/solutions.md:81 — "two significant figures by the significant-figure rule when the readings are taken exactly on the lines" followed by "reliable only to about 9·10^3" gives two precisions — lead with one: "8.9·10^3 kg/m^3 as calculated; because one small line changes the volume by 20 %, the result is reliable only to about 9·10^3 kg/m^3."
 
 ## Checked
-- Round 3 fix verified: the density sentence now comes before the question, which is its own last sentence.
-- 10^1 option feedback names a real slip (height 0.3 m instead of 3 m): V = 18 m^3, m = 23 kg, which is 10^1 kg. It fits the option.
-- Solution now says the density is given. It still gives MAFY only as context for the temperature.
-- The student estimates only the room height, which the solution anchors with the door height. The range 2.5...3.5 m stays at 10^2 kg (R1, R2 hold).
-- The other wrong options still compute (30 m gives 2.3e3 kg; water gives 1.8e5 kg).
-- Options are short and fit 360 px.
+- Delta only: the reading-error estimate (2 ml of 10 ml is 20 %) is correct and helps the student judge the result.
+- "Reading the figure", the removed tolerance note, the copper mass comparison, 9.417 and "low-density" are clear.
