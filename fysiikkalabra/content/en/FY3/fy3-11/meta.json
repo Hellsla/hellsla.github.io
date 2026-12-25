@@ -24,5 +24,12 @@
     "condensing power plant"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-termodynamiikan-ensimmainen-paasaanto": "$\\Delta U = Q + W$, where $W$ is the work done on the gas.",
+    "card:fy3-mekaaninen-tyo": "Work $W = Fs$ is also the area between the $(s, F)$ graph and the $s$-axis.",
+    "card:fy3-paine": "The force of pressure on a surface is $F = pA$.",
+    "card:fy2-lampoarvo": "The energy of a fuel is $E = Hm$, where $H$ is the heating value.",
+    "card:fy2-kilowattitunti": "$1\\,\\text{kWh} = 3.6\\,\\text{MJ}$."
+  }
 }

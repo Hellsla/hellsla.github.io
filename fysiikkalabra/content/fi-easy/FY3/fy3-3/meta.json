@@ -39,5 +39,10 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-suoraan-verrannollisuus": "Suoraan verrannollisten suureiden suhde $y/x$ pysyy samana.",
+    "card:fy1-kulmakerroin": "Suoran kulmakerroin lasketaan kahdesta suoran pisteestä.",
+    "card:fy1-ekstrapolointi": "Suoran jatkaminen mittausten ulkopuolelle on ekstrapolointia. Se on mallin arvio."
+  }
 }

@@ -41,5 +41,12 @@
     }
   ],
   "sim": false,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampo": "Lämpö on energiaa, joka siirtyy kuumemmasta kylmempään.",
+    "card:fy3-lampoliike": "Lämpötila kertoo, kuinka voimakasta hiukkasten lämpöliike on.",
+    "card:fy3-kelvinasteikko": "Lämpötilaero on yhtä suuri kelvineinä ja celsiusasteina.",
+    "card:fy2-teho": "Kun teho on tasainen, siirtyvä energia on $E = P\\,t$.",
+    "card:fy2-kilowattitunti": "$1\\,\\text{kWh}$ on energia, jonka $1\\,\\text{kW}$:n teho siirtää tunnissa."
+  }
 }

@@ -33,5 +33,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampomaara": "Kun olomuoto ei muutu, lämpömäärä on $Q = cm\\Delta T$.",
+    "card:fy3-ominaissulamislampo": "Sulattamiseen tarvitaan $Q = sm$. Puhtaan aineen lämpötila pysyy samana.",
+    "card:fy3-ominaishoyrystymislampo": "Höyrystämiseen tarvitaan $Q = rm$.",
+    "fy3-12": "Seinän läpi siirtyvä teho on $P = UA\\Delta T$, kun lämpötilat eivät muutu.",
+    "card:fy2-kilowattitunti": "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+  }
 }

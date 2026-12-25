@@ -19,5 +19,12 @@
     "Boyle's law"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-paine": "Pressure is $p = F/A$, where $F$ is the force perpendicular to the surface.",
+    "card:fy3-kaasun-paine": "Gas pressure comes from particles colliding with the walls.",
+    "card:fy3-kelvinasteikko": "The temperature in kelvins is $T = \\theta + 273{,}15\\,\\text{K}$ ($\\theta$ in degrees Celsius).",
+    "card:fy3-kokonaispaine": "At depth $h$ in a liquid the total pressure is $p = p_0 + \\rho g h$.",
+    "card:fy1-suoraan-verrannollisuus": "Direct proportionality $y = kx$ is a straight line through the origin."
+  }
 }

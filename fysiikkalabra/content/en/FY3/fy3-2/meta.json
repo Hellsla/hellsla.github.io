@@ -17,5 +17,10 @@
     "joule"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-voima": "Force measures the strength of an interaction, and its unit is the newton.",
+    "card:fy3-paino": "The weight of an object is $G = mg$, where $g = 9.81\\,\\text{m/s}^2$.",
+    "card:fy1-tasainen-liike": "In uniform motion the speed is $v = s/t$."
+  }
 }

@@ -29,5 +29,10 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampoliike": "Kun lämpötila nousee, hiukkasten lämpöliike voimistuu.",
+    "card:fy3-kelvinasteikko": "Lämpötilan muutos on yhtä suuri kelvineinä ja celsiusasteina.",
+    "card:fy1-tiheys": "Tiheys on $\\rho = m/V$. Sama massa isommassa tilavuudessa on harvempaa."
+  }
 }
