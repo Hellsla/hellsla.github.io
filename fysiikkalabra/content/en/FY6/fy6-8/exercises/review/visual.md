@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8859629a37a9d3e4
+CONTENT-HASH: f23ec5b69ec8fad9
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- [Minor] solutions fy6-8-L3-04 — part labels a), b), c) run on inside or at the end of a paragraph — start each part on its own line.
 
 ## Checked
-- Delta review (en): own 390 px captures from preview/en of the full cards L2-01, L3-04 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-8 L2-01, L2-02, L3-01, L3-03, L3-04.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8b03ddf21ded9d38
+CONTENT-HASH: c0fb8bbf847d669d
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] answer boxes fy6-6 L2-06, L3-05 — the box shows more figures (172 %, 152.5 W) than the solution says are justified — match the stated rounding.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-6-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
-- Hint text diff of commit 91f30cc2.
-- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-6 L1-01, L2-03, L2-06, L3-01, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

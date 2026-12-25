@@ -5,10 +5,11 @@ CONTENT-HASH: 141cd0bff0b4f5c6
 - none
 
 ## Polish
-- [Minor] solutions fy6-16-L2-05, L2-07 — parts "a)" and "b)" run on inside the rounding paragraph — start the part answers on their own paragraphs.
+- [Minor] solutions fy6-16 L2-05, L2-07 — part labels a), b), c) run on inside or at the end of a paragraph — start each part on its own line.
 
 ## Checked
-- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L2-05, L2-07, L2-09, L3-03, L3-05; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-16 L2-05, L2-07, L2-09, L3-03.
+- no horizontal overflow, no KaTeX error on these. The diff is empty (same content as the previous PASS); spot check of these four.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 5

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: da670b80d68dcb9d
+CONTENT-HASH: 04c8f7a369068a98
 
 ## Blocking
-None.
-
-## Polish
 - none
 
+## Polish
+- [Minor] solutions fy6-1-L3-05 — part labels a), b), c) run on inside or at the end of a paragraph — start each part on its own line.
+
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L2-08, L3-05), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-1 L1-10, L2-03, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5
