@@ -12,7 +12,7 @@ figures.py, the same as on the page); "kalvo/x" is a figure of lessons/<COURSE>/
 page computes is written {n:<key>:<significant figures>} and comes from lesson-answers.py, answers.py or the source's own
 "calc" (name: expression), never typed. The engine is assets/shared/esitykset/kalvot.js (the presentations' own);
 the decks are not in the presentations' catalogue, have no link on the site and carry noindex."""
-import ast, contextlib, html, importlib.util, json, math, os, pathlib, re, shutil, subprocess, sys
+import ast, base64, contextlib, html, importlib.util, io, json, math, os, pathlib, re, shutil, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or HERE.parent)   # the same root as courses.py: a temporary root has its own lessons
@@ -22,6 +22,9 @@ import courses, figlib, i18n
 SRC = "kalvot.json"
 ASSETS = ROOT / "assets/shared/oppituntikalvot"
 OUT_DIR = "kalvot"
+# the paper colours a drawing may lay under itself: the opening illustrations' own (figlib.PAPER), its near twin and the
+# page's cream. On a slide that sheet is left out, so the picture stands on the slide's colour (B 825).
+PAPERS = (figlib.PAPER.lower(), "#f6f1e3", "#f7f3ec")
 # the boxes: (class, name by language, pen). Each has its own colour, border and icon, so they differ without colour too.
 # The third value is the pencil's default (teacher 2026-12-23: not on every slide, one worked example's solution only):
 # a slide's own "pen": true|false decides. "teoria" is a note that is not copied.
@@ -120,6 +123,71 @@ def walk(o, f):
     return o
 
 
+def attr(tag, name, default=None):
+    m = re.search(rf'\s{name}="([^"]*)"', tag)
+    return m[1] if m else default
+
+
+def clear_paper(svg):
+    """The drawing without the paper sheet under it: a paper-coloured rect (no stroke) that spans its <svg>'s width, when
+    such rects together span its height (a photo-shaped title has two). Walls, floors and bodies are smaller and stay."""
+    open_, cut = [], []
+    for m in re.finditer(r"<(/?)(svg|rect)\b([^>]*?)(/?)>", svg):
+        closing, tag, attrs, empty = m.groups()
+        if tag == "svg" and not closing and not empty:
+            box = [float(v) for v in re.split(r"[ ,]+", attr(attrs, "viewBox", "0 0 0 0").strip())]
+            open_.append((box, []))
+        elif tag == "svg" and closing and open_:
+            (vx, vy, vw, vh), sheets = open_.pop()
+            top = vy
+            for y0, y1, *_ in sorted(sheets):
+                if y0 <= top + .5: top = max(top, y1)
+            if sheets and top >= vy + vh - .5: cut += [s[2:] for s in sheets]
+        elif tag == "rect" and not closing and open_:
+            (vx, vy, vw, vh), sheets = open_[-1]
+            fill = attr(attrs, "fill", "")
+            if fill.lower() not in PAPERS or attr(attrs, "stroke", "none") != "none": continue
+            num = lambda name, whole, default: whole if attr(attrs, name) == "100%" else float(attr(attrs, name, default))
+            x, y, w, h = num("x", vx, 0), num("y", vy, 0), num("width", vw, 0), num("height", vh, 0)
+            if x <= vx + .5 and x + w >= vx + vw - .5: sheets.append((y, y + h, m.start(), m.end()))
+    for a, b in sorted(cut, reverse=True):
+        svg = svg[:a] + re.sub(r'(\sfill=")[^"]*"', r'\1none"', svg[a:b]) + svg[b:]
+    return svg
+
+
+def sheet_of(href):
+    """The colour of a raster picture's own sheet (its margin one light colour: cream or white), None for a scene."""
+    from PIL import Image
+    if href.startswith("data:"): src = io.BytesIO(base64.b64decode(href.split(",", 1)[1]))
+    elif href.startswith(("pics/", "shared/pics/")): src = courses.pic_source(href)
+    else: return None
+    with Image.open(src) as im:
+        im = im.convert("RGB"); w, h = im.size
+        at = [8 + i * (w - 17) // 40 for i in range(41)], [8 + i * (h - 17) // 40 for i in range(41)]
+        px = [im.getpixel((x, y)) for x in at[0] for y in (8, h - 9)] + [im.getpixel((x, y)) for y in at[1] for x in (8, w - 9)]
+    mid = [sorted(c)[len(px) // 2] for c in zip(*px)]
+    near = sum(max(abs(a - b) for a, b in zip(p, mid)) <= 6 for p in px)
+    return mid if near >= .9 * len(px) and sum(mid) > 675 else None
+
+
+def blend_rasters(svg):
+    """A raster picture's cream or white sheet takes the slide's colour, as on the lesson pages (site.css): the sheet's
+    colour is lifted to white, and "darken" then shows the slide wherever the picture is lighter than it."""
+    out = []
+
+    def one(m):
+        mid = sheet_of(attr(m[0], "href", ""))
+        if not mid: return m[0]
+        fid = f"kv-sheet{len(out)}"
+        r, g, b = (f"{256 / max(c, 1):.4f}" for c in mid)
+        out.append(f'<filter id="{fid}" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" '
+                   f'values="{r} 0 0 0 0 0 {g} 0 0 0 0 0 {b} 0 0 0 0 0 1 0"/></filter>')
+        return m[0].replace("<image ", f'<image filter="url(#{fid})" style="mix-blend-mode:darken" ', 1)
+
+    svg = re.sub(r"<image\b[^>]*>", one, svg)
+    return re.sub(r"(<svg\b[^>]*>)", lambda m: f"{m[1]}<defs>{''.join(out)}</defs>", svg, count=1) if out else svg
+
+
 class Figures:
     """The chapter's own figures (figures.py) and the deck's (kalvot_figures.py), by "<id>/<name>" or "kalvo/<name>"."""
     def __init__(self, folder, lang):
@@ -135,6 +203,7 @@ class Figures:
         own, name = ref.split("/", 1)
         if own not in self.sets or name not in self.sets[own]: raise ValueError(f"no figure {ref!r}")
         with frozen(): svg = self.sets[own][name]()
+        svg = blend_rasters(clear_paper(svg))
         # a figure may stand on several slides: its ids are its own each time, or the copy on a hidden slide takes the
         # clip paths and arrow heads away from the one in sight
         self.n = getattr(self, "n", 0) + 1
