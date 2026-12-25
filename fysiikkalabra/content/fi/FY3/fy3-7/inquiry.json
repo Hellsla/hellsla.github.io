@@ -290,7 +290,7 @@
       "unit": "W",
       "tolerance": 0.02,
       "hints": [
-        "Kuinka suuri lämpömäärä tarvitaan $0{,}30\\,\\text{kg}$:n vettä höyrystämiseen, ja kuinka pitkässä ajassa se siirretään?",
+        "Kuinka suuri lämpömäärä tarvitaan $0{,}30\\,\\text{kg}$:n vesimäärän höyrystämiseen, ja kuinka pitkässä ajassa se siirretään?",
         "Höyrystämiseen tarvitaan $Q = rm$, ja teho on $P = \\dfrac{Q}{t} = \\dfrac{rm}{t}$.",
         "Sijoita: $P = \\dfrac{2260\\,\\text{kJ/kg} \\cdot 0{,}30\\,\\text{kg}}{3600\\,\\text{s}}$. Muista, että $1\\,\\text{J/s} = 1\\,\\text{W}$."
       ],

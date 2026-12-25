@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: only the piston speed changes",
-      "intro": "Test prediction 2. The walls are locked as insulated, and only the speed of the piston changes. In the simulation press *Reset* and *Push the piston*. When the piston has stopped ($V = 75\\,\\%$), press *Record measurement*. Then change the speed of the piston, press *Reset* and *Push the piston* again, and record again. Compare, for both runs, the change in internal energy $\\Delta U$ and the work $W$ and the temperature rise $\\Delta T$. A slow push takes about $19\\,\\text{s}$; *Speed: fast* speeds up the viewing without changing the readings.",
+      "intro": "Test prediction 2. The walls are locked as insulated, and only the speed of the piston changes. In the simulation press *Reset* and *Push the piston*. When the piston has stopped ($V = 75\\,\\%$), press *Record measurement*. Then change the speed of the piston, press *Reset* and *Push the piston* again, and record again. Compare, for both runs, the change in internal energy $\\Delta U$ and the work $W$ and the temperature rise $\\Delta T$. A slow push takes about $19\\,\\text{s}$; *Speed: fast* speeds up the viewing without changing the readings. In a real pump the piston is much slower than the molecules, so there the difference between a fast and a slow push comes mainly from whether heat has time to leave.",
       "initial": {
         "push": "hidas",
         "wall": "eristetty"
@@ -225,7 +225,7 @@
         "koe-2"
       ],
       "prompt": "Write a short conclusion based on your tables. How did the rise in temperature depend on the work done in the insulated cylinder? Where did the energy brought by the work go in the conducting cylinder? Which of the explanations in prediction 1 do your measurements refute, and with which readings?",
-      "model": "In the insulated cylinder, the temperature rose the more, the more work the piston did: with the slow push $W = +13.1\\,\\text{J}$ and $\\Delta T \\approx 37\\,\\text{K}$, with the fast push $W = +19.1\\,\\text{J}$ and $\\Delta T \\approx 53\\,\\text{K}$, in both cases about $2.8\\,\\text{K}$ per joule. All the work stayed in the gas, $\\Delta U = W$. In the conducting cylinder the same compression did work $W \\approx +12.4\\,\\text{J}$, but an equal amount of energy left as heat through the walls, $Q \\approx -12.4\\,\\text{J}$, and the temperature returned to $293\\,\\text{K}$, even though the pressure remained $1.33$ times the original. So Aino's explanation (pressure raises the temperature) and Cem's explanation (heat is packed together) do not hold: the same compression gave a different temperature depending on whether the energy stayed in the gas. The readings are calculated by the model; with a real pump you could measure the same with a thermometer.",
+      "model": "In the insulated cylinder, the temperature rose the more, the more work the piston did: with the slow push $W = +13.1\\,\\text{J}$ and $\\Delta T \\approx 37\\,\\text{K}$, with the fast push $W = +19.1\\,\\text{J}$ and $\\Delta T \\approx 53\\,\\text{K}$, in both cases about $2.8\\,\\text{K}$ per joule. All the work stayed in the gas, $\\Delta U = W$. The difference in work is this large because the piston of the model moves at nearly the speed of the particles; in a real pump the piston is much slower. In the conducting cylinder the same compression did work $W \\approx +12.4\\,\\text{J}$, but an equal amount of energy left as heat through the walls, $Q \\approx -12.4\\,\\text{J}$, and the temperature returned to $293\\,\\text{K}$, even though the pressure remained $1.33$ times the original. So Aino's explanation (pressure raises the temperature) and Cem's explanation (heat is packed together) do not hold: the same compression gave a different temperature depending on whether the energy stayed in the gas. The readings are calculated by the model; with a real pump you could measure the same with a thermometer.",
       "criteria": [
         "I linked the rise in temperature to the work done, using numbers.",
         "I said that in the conducting cylinder the energy brought by the work left as heat ($Q \\approx -W$).",
@@ -398,7 +398,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Explain and transfer",
-      "prompt": "You pump the same tyre twice to the same pressure: once quickly and once very slowly. Both times you do roughly the same amount of work on the air. Explain why the pump gets warmer when you pump quickly. Use the concepts internal energy, work and heat, and the equation $\\Delta U = Q + W$.",
+      "prompt": "You pump the same tyre twice to the same pressure: once quickly and once very slowly. Explain why the pump gets warmer when you pump quickly. Use the concepts internal energy, work and heat, and the equation $\\Delta U = Q + W$.",
       "criteria": [
         "I say that work transfers energy to the air and increases its internal energy, which shows up as a rise in temperature.",
         "I say that energy is transferred as heat from the warm air through the walls to the surroundings, so $Q$ is negative.",

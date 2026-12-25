@@ -215,7 +215,7 @@
         "experiment"
       ],
       "text": "Ryhmä mittasi mittakellolla $0{,}800\\,\\text{m}$ pitkän metallisauvan pituuden muutoksen $\\Delta l$, kun sauvaa lämmitettiin lämpötilasta $20\\,{}^\\circ\\text{C}$. Mittakellon lukematarkkuus on $0{,}01\\,\\text{mm}$.\n\na) Laske sauvan aineen pituuden lämpötilakerroin $\\alpha$ yksikössä $10^{-6}\\,\\tfrac{1}{\\text{K}}$ taulukon ensimmäisen ja viimeisen pisteen avulla.\n\nb) Päättele oppitunnin taulukosta (teräs 12, alumiini 23, kupari 17, kaikki yksikössä $10^{-6}\\,\\tfrac{1}{\\text{K}}$), mistä metallista sauva on tehty, ja selitä, miksi mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla.\n\nVastauskenttään tulee kohdan a) tulos.",
-      "answer": 22.9,
+      "answer": 23,
       "unit": "10⁻⁶ 1/K",
       "tolerance": 0.03,
       "data": {

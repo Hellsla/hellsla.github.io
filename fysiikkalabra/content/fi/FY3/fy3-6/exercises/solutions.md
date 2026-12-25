@@ -149,7 +149,7 @@ $$
 **Annettu:** $m = 0{,}50\,\text{kg}$, $P = 100\,\text{W}$; suoran päät $(0\,\text{s};\ 20{,}0\,{}^\circ\text{C})$ ja $(300\,\text{s};\ 34{,}5\,{}^\circ\text{C})$; kaikki vastuksen energia siirtyy nesteeseen
 **Kysytty:** nesteen ominaislämpökapasiteetti $c$ yksikössä $\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Periaate:** Vakioteholla nesteeseen siirtyvä lämpömäärä on $Q = P t$. Kun olomuoto ei muutu, $Q = c m \Delta T$, joten $P t = c m \Delta T$.
-**Kuvaajan lukeminen:** Pisteet ovat suoran lomassa: suora antaa ajalla $120\,\text{s}$ arvon $25{,}8\,{}^\circ\text{C}$ ja ajalla $240\,\text{s}$ arvon $31{,}6\,{}^\circ\text{C}$, kuten taulukossa. Suoran päät antavat lämpötilan muutoksen $\Delta T = 34{,}5\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 14{,}5\,\text{K}$ ajassa $\Delta t = 300\,\text{s}$, joten kulmakerroin on $\dfrac{\Delta T}{\Delta t} = \dfrac{14{,}5\,\text{K}}{300\,\text{s}} = 0{,}0483\,\tfrac{\text{K}}{\text{s}}$.
+**Kuvaajan lukeminen:** Pisteet ovat suoran lomassa: suora antaa ajalla $120\,\text{s}$ arvon $25{,}8\,{}^\circ\text{C}$ ja ajalla $240\,\text{s}$ arvon $31{,}6\,{}^\circ\text{C}$, kuten taulukossa. Suoran päät antavat lämpötilan muutoksen $\Delta T = 34{,}5\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 14{,}5\,\text{K}$ ajassa $\Delta t = 300\,\text{s}$, joten kulmakerroin on $\dfrac{\Delta T}{\Delta t} = \dfrac{14{,}5\,\text{K}}{300\,\text{s}} = 0{,}04833\,\tfrac{\text{K}}{\text{s}}$.
 **Kaava:** $$\begin{aligned} E &= P \Delta t \\
 Q &= c m \Delta T \\
 Q &= E \\
@@ -159,7 +159,7 @@ c &= \dfrac{P \Delta t}{m \Delta T} \\
 \end{aligned}
 $$
 **Muunnokset:** Teho $100\,\text{W} = 100\,\tfrac{\text{J}}{\text{s}}$ ja aika sekunteina ovat SI-yksiköissä, joten muunnoksia ei tarvita. Lämpötilan muutos on sama celsiusasteina ja kelvineinä.
-**Sijoitus:** $c = \dfrac{100\,\tfrac{\text{J}}{\text{s}}}{0{,}50\,\text{kg} \cdot 0{,}0483\,\tfrac{\text{K}}{\text{s}}} = 4138\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
+**Sijoitus:** $c = \dfrac{100\,\tfrac{\text{J}}{\text{s}}}{0{,}50\,\text{kg} \cdot 0{,}04833\,\tfrac{\text{K}}{\text{s}}} = 4138\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Vastaus:** $4100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, kaksi merkitsevää numeroa kuten massassa $0{,}50\,\text{kg}$.
 
 b) Neste on vettä, koska taulukon arvo $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ poikkeaa tuloksesta vain noin $1\,\%$ eikä muiden taulukon aineiden arvo ($2100$ tai pienempi) tule lähelle.
@@ -171,7 +171,7 @@ c) Lämpöhäviöitä voi pienentää kalorimetrin eristyksellä ja kannella: si
 **Annettu:** kummassakin $m = 0{,}40\,\text{kg}$, sama teho $P$ ja sama aika; ajassa $120\,\text{s}$ nesteen A lämpötila nousee $20{,}0\,{}^\circ\text{C}$:sta $38{,}1\,{}^\circ\text{C}$:seen ja nesteen B $20{,}0\,{}^\circ\text{C}$:sta $29{,}0\,{}^\circ\text{C}$:seen; taulukosta veden $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Kysytty:** a) kumpi neste on vettä; b) öljyn ominaislämpökapasiteetti $c_\text{ö}$
 **Periaate:** Sama teho samassa ajassa antaa kummallekin nesteelle saman lämpömäärän $Q$, ja massat ovat samat. Koska $Q = c m \Delta T$, tulo $c\,\Delta T$ on kummallakin sama, joten suuremman $c$:n neste lämpenee vähemmän.
-**Kuvaajan lukeminen:** Taulukon lämpötilat nousevat tasaisesti: neste A lämpenee noin $4{,}5\,\text{K}$ ja neste B noin $2{,}3\,\text{K}$ jokaisessa $30\,\text{s}$:n välissä. Siksi koko ajan $120\,\text{s}$ muutokset ovat $\Delta T_\text{A} = 38{,}1\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 18{,}1\,\text{K}$ ja $\Delta T_\text{B} = 29{,}0\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 9{,}0\,\text{K}$. Neste B lämpenee hitaammin, joten B on vettä ja A öljyä.
+**Taulukon lukeminen:** Taulukon lämpötilat nousevat tasaisesti: neste A lämpenee noin $4{,}5\,\text{K}$ ja neste B noin $2{,}3\,\text{K}$ jokaisessa $30\,\text{s}$:n välissä. Siksi koko ajan $120\,\text{s}$ muutokset ovat $\Delta T_\text{A} = 38{,}1\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 18{,}1\,\text{K}$ ja $\Delta T_\text{B} = 29{,}0\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 9{,}0\,\text{K}$. Neste B lämpenee hitaammin, joten B on vettä ja A öljyä.
 **Kaava:** $$\begin{aligned} Q_\text{ö} &= Q_\text{v} \\
 Q &= c m \Delta T \\
 c_\text{ö} m \Delta T_\text{A} &= c_\text{v} m \Delta T_\text{B} \\
@@ -263,9 +263,9 @@ $$
 
 ## fy3-6-L3-04
 **Annettu:** vesi $m = 0{,}50\,\text{kg}$, $P = 200\,\text{W}$; taulukosta lämpötilat $20{,}0\,{}^\circ\text{C}$ ($0\,\text{s}$), $25{,}6\,{}^\circ\text{C}$ ($60\,\text{s}$), $56{,}8\,{}^\circ\text{C}$ ($480\,\text{s}$) ja $63{,}6\,{}^\circ\text{C}$ ($600\,\text{s}$); taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
-**Kysytty:** a) $c$ ensimmäisestä minuutista; b) kuvaajan kaartumisen syy; c) keskimääräinen lämpöhäviön teho $P_\text{häviö}$ välillä $480\text{–}600\,\text{s}$ watteina
+**Kysytty:** a) $c$ ensimmäisestä minuutista; b) lämpötilan nousun hidastumisen syy; c) keskimääräinen lämpöhäviön teho $P_\text{häviö}$ välillä $480\text{–}600\,\text{s}$ watteina
 **Periaate:** Vastuksen antama energia on $P t$. Se jakautuu veden lämpenemiseen $c m \Delta T$ ja lämpöhäviöön ympäristöön, joten $P t = c m \Delta T + P_\text{häviö} t$. Kun häviöt ovat mitättömiä, koko energia lämmittää vettä.
-**Kuvaajan lukeminen:** Ensimmäisessä minuutissa lämpötila nousee $25{,}6\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 5{,}6\,\text{K}$. Välillä $480\text{–}600\,\text{s}$ nousu on $63{,}6\,{}^\circ\text{C} - 56{,}8\,{}^\circ\text{C} = 6{,}8\,\text{K}$ ajassa $120\,\text{s}$.
+**Taulukon lukeminen:** Ensimmäisessä minuutissa lämpötila nousee $25{,}6\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 5{,}6\,\text{K}$. Välillä $480\text{–}600\,\text{s}$ nousu on $63{,}6\,{}^\circ\text{C} - 56{,}8\,{}^\circ\text{C} = 6{,}8\,\text{K}$ ajassa $120\,\text{s}$.
 **Kaava:** $$\begin{aligned} E &= P t \\
 Q &= c m \Delta T \\
 E &= Q \\
@@ -283,9 +283,9 @@ $$\begin{aligned} c &= \dfrac{200\,\text{W} \cdot 60\,\text{s}}{0{,}50\,\text{kg
 
 a) Ensimmäisestä minuutista saadaan $c \approx 4300\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, joka on vain noin $2\,\%$ taulukkoarvoa suurempi.
 
-b) Teho on vakio, mutta lämpötilan nousu pienenee $5{,}6\,\text{K}$:sta $3{,}4\,\text{K}$:iin minuutissa, koska lämpimämpi vesi ja astia luovuttavat ympäristöön yhä enemmän lämpöä. Alussa häviöt ovat pienet, joten $c$ kannattaa sovittaa kuvaajan alkuosaan, jossa vastuksen energia lämmittää lähes kokonaan vettä.
+b) Teho on vakio, mutta lämpötilan nousu pienenee $5{,}6\,\text{K}$:sta $3{,}4\,\text{K}$:iin minuutissa, koska lämpimämpi vesi ja astia luovuttavat ympäristöön yhä enemmän lämpöä. Alussa häviöt ovat pienet, joten $c$ kannattaa määrittää mittauksen alkuosasta, jossa vastuksen energia lämmittää lähes kokonaan vettä.
 
-**Järkevyys:** Häviöteho on noin $41\,\%$ vastuksen $200\,\text{W}$:n tehosta, ja loppua kohti kaartuva käyrä sopii tähän. Lämpötilaero huoneeseen on välillä keskimäärin $60{,}2\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} \approx 40\,\text{K}$, joten häviö on noin $81\,\text{W} : 40\,\text{K} \approx 2\,\text{W/K}$, mikä on tavallisen avoimen astian suuruusluokkaa. Alussa häviö on vain noin $2\,\tfrac{\text{W}}{\text{K}} \cdot 3\,\text{K} \approx 6\,\text{W}$ eli noin $3\,\%$ tehosta, joten a)-kohdan $c$ on vain muutaman prosentin liian suuri.
+**Järkevyys:** Häviöteho on noin $41\,\%$ vastuksen $200\,\text{W}$:n tehosta, ja loppua kohti hidastuva lämpeneminen sopii tähän. Lämpötilaero huoneeseen on välillä keskimäärin $60{,}2\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} \approx 40\,\text{K}$, joten häviö on noin $81\,\text{W} : 40\,\text{K} \approx 2\,\text{W/K}$, mikä on tavallisen avoimen astian suuruusluokkaa. Alussa häviö on vain noin $2\,\tfrac{\text{W}}{\text{K}} \cdot 3\,\text{K} \approx 6\,\text{W}$ eli noin $3\,\%$ tehosta, joten a)-kohdan $c$ on vain muutaman prosentin liian suuri.
 
 ## fy3-6-L3-05
 **Annettu:** vesi $m = 0{,}300\,\text{kg}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ taulukosta, huoneen lämpötila $T_\text{huone} = 20{,}0\,{}^\circ\text{C}$, välin pituus $10\,\text{min}$; lämpötilat $90{,}0$, $72{,}5$, $59{,}6$, $49{,}5$, $42{,}3$, $36{,}6$ ja $32{,}5\,{}^\circ\text{C}$ kymmenen minuutin välein
@@ -332,7 +332,7 @@ Jäähtyminen hidastuu, koska luovutettu teho on verrannollinen lämpötilaeroon
 
 $$\begin{aligned} Q &= cm\Delta T \\ &= 4{,}182\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 150\,\text{kg} \\ &\cdot 28\,\text{K} \\ &= 17\,564\,\text{kJ} \end{aligned}$$
 
-Se on $1{,}8 \cdot 10^{7}\,\text{J}$. Kerroin $1{,}8$ on alle $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
+Se on $1{,}8 \cdot 10^{7}\,\text{J}$. Kerroin $1{,}8$ on alle rajan $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{7}\,\text{J}$.
 
 **Vastaus:** $10^{7}\,\text{J}$.
 
@@ -342,7 +342,7 @@ Se on $1{,}8 \cdot 10^{7}\,\text{J}$. Kerroin $1{,}8$ on alle $3$, joten suuruus
 **Annettu:** kuparin massa $m = 3{,}0\,\text{kg}$, lämpötila $85\,{}^\circ\text{C} \to 25\,{}^\circ\text{C}$; kuvasta $c$
 **Kysytty:** putken luovuttama lämpömäärä $Q_\text{luov}$ kilojouleina
 **Periaate:** Lämpömäärä, jonka kappale luovuttaa jäähtyessään olomuodon pysyessä samana, on suuruudeltaan $cm\left|\Delta T\right|$. Kupari pysyy kiinteänä.
-**Kuvaajan lukeminen:** vaakapylväs kuparin kohdalla päättyy lukuun $385$, joten $c = 385\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}$. Se on pylvästen lyhin, mikä sopii: kupari lämpenee ja jäähtyy helposti.
+**Kuvaajan lukeminen:** Vaakapylväs kuparin kohdalla päättyy lukuun $385$, joten $c = 385\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}$. Se on pylvästen lyhin, mikä sopii: kupari lämpenee ja jäähtyy helposti.
 **Kaava:** $Q_\text{luov} = cm\left|\Delta T\right|$
 **Muunnokset:** $\left|\Delta T\right| = 85\,{}^\circ\text{C} - 25\,{}^\circ\text{C} = 60\,\text{K}$ (muutos kelvineinä on sama kuin celsiusasteina). Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $Q_\text{luov} = 385\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 3{,}0\,\text{kg} \cdot 60\,\text{K} = 69\,300\,\text{J} = 69{,}3\,\text{kJ} \approx 69\,\text{kJ}$

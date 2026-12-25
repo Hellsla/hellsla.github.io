@@ -228,13 +228,13 @@ $$
 
 **Sijoitus:** $\alpha = \dfrac{0{,}00110\,\text{m}}{0{,}800\,\text{m} \cdot 60\,\text{K}} = \dfrac{0{,}00110}{48}\,\tfrac{1}{\text{K}} = 22{,}9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$
 
-**Vastaus:** a) $\alpha \approx 22{,}9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, kolme merkitsevää numeroa, koska pituuden muutos $1{,}10\,\text{mm}$ on annettu kolmella numerolla.
+**Vastaus:** a) $\alpha \approx 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (laskettu $22{,}9$), kaksi merkitsevää numeroa, koska lämpötilaero $60\,\text{K}$ on kokonaisasteiden erotuksena kahden numeron arvo.
 
 Mallivastaus b): kerroin on lähimpänä alumiinin arvoa $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, joten sauva on alumiinia. Teräksen arvo $12$ ja kuparin $17$ ovat selvästi kauempana.
 
 Mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi: jokaisella lukemalla on mittausepävarmuus ja sauva ei lämpene täysin tasaisesti.
 
-Siksi askelten $0{,}17\ldots 0{,}20\,\text{mm}$ vaihtelu on odotettua, ja kaikkien pisteiden kautta sovitettu suora antaa saman kulmakertoimen kuin päätepisteet, $\alpha \approx 22{,}9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$.
+Siksi askelten $0{,}17\ldots 0{,}20\,\text{mm}$ vaihtelu on odotettua, ja kaikkien pisteiden kautta sovitettu suora antaa saman kulmakertoimen kuin päätepisteet, $\alpha \approx 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$.
 **Järkevyys:** Alumiinisauvan odotettu pituuden muutos koko välillä on $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 0{,}800\,\text{m} \cdot 60\,\text{K} = 1{,}10\,\text{mm}$, mikä vastaa mitattua. Teräkselle tulisi $0{,}58\,\text{mm}$ ja kuparille $0{,}82\,\text{mm}$, jotka poikkeavat mitatusta selvästi enemmän kuin mittakellon tarkkuus $0{,}01\,\text{mm}$.
 
 ## fy3-8-L2-07
@@ -297,12 +297,12 @@ h &= \dfrac{\Delta V_\text{etanoli} - \Delta V_\text{pallo}}{A} \\
 &= \dfrac{\Delta V_\text{etanoli} - \Delta V_\text{pallo}}{\pi r^2}
 \end{aligned}
 $$
-**Muunnokset:** $V_0 = 1{,}00\,\text{cm}^3 = 1000\,\text{mm}^3$, jotta tilavuudet ja kapillaarin ala ovat samassa yksikössä, ja $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. Kapillaarin ala on $A = \pi \cdot (0{,}30\,\text{mm})^2 = 0{,}283\,\text{mm}^2$.
+**Muunnokset:** $V_0 = 1{,}00\,\text{cm}^3 = 1000\,\text{mm}^3$, jotta tilavuudet ja kapillaarin ala ovat samassa yksikössä, ja $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. Kapillaarin ala on $A = \pi \cdot (0{,}30\,\text{mm})^2 = 0{,}2827\,\text{mm}^2$.
 **Sijoitus:** $$\begin{aligned} \Delta V_\text{etanoli} &= 1{,}1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 22{,}0\,\text{mm}^3 \end{aligned}$$ ja $$\begin{aligned} \Delta V_\text{pallo} &= 3 \cdot 9{,}0 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 0{,}54\,\text{mm}^3 \end{aligned}$$. Siis
-$h = \dfrac{22{,}0\,\text{mm}^3 - 0{,}54\,\text{mm}^3}{0{,}283\,\text{mm}^2} = 75{,}9\,\text{mm}$
+$h = \dfrac{22{,}0\,\text{mm}^3 - 0{,}54\,\text{mm}^3}{0{,}2827\,\text{mm}^2} = 75{,}9\,\text{mm}$
 **Vastaus:** a) $h \approx 75{,}9\,\text{mm}$, kolme merkitsevää numeroa laskettuna; kertoimet $1{,}1 \cdot 10^{-3}$ ja $9{,}0 \cdot 10^{-6}$ ovat kahden numeron arvoja, joten käytännössä nousu on noin $76\,\text{mm}$.
 
-Mallivastaus b): ilman pallon laajenemista nousu olisi $\dfrac{22{,}0\,\text{mm}^3}{0{,}283\,\text{mm}^2} = 77{,}8\,\text{mm}$, eli $\dfrac{77{,}8\,\text{mm} - 75{,}9\,\text{mm}}{75{,}9\,\text{mm}} = 2{,}5\,\%$ suurempi.
+Mallivastaus b): ilman pallon laajenemista nousu olisi $\dfrac{22{,}0\,\text{mm}^3}{0{,}2827\,\text{mm}^2} = 77{,}8\,\text{mm}$, eli $\dfrac{77{,}8\,\text{mm} - 75{,}9\,\text{mm}}{75{,}9\,\text{mm}} = 2{,}5\,\%$ suurempi.
 
 Pallon laajeneminen on siis pieni mutta ei mitätön korjaus.
 
@@ -388,7 +388,7 @@ Kohdassa a) viimeisimmän mittauksen epävarmuus $\pm 4{,}0\,\text{mm}$ vastaa n
 
 **Arvio päässä.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ ja $\Delta T = 4\cdot10^{1}\,\text{K} \approx 10^{2}\,\text{K}$ antavat $\Delta l \approx 10^{-5+3+2}\,\text{m} = 10^{0}\,\text{m}$. Tarkempi lasku varmistaa tuloksen.
 
-**Tarkempi lasku.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0{,}48\,\text{m} \end{aligned}$$, siis $4{,}8 \cdot 10^{-1}\,\text{m}$. Kerroin $4{,}8$ on yli $3$, joten suuruusluokka on $10^{0}\,\text{m}$.
+**Tarkempi lasku.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0{,}48\,\text{m} \end{aligned}$$, siis $4{,}8 \cdot 10^{-1}\,\text{m}$. Kerroin $4{,}8$ on yli rajan $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{0}\,\text{m}$.
 
 **Vastaus:** $10^{0}\,\text{m}$.
 

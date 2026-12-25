@@ -224,7 +224,7 @@ After that the colder water is lighter and stays at the surface, so the water at
 $$
 **Conversions:** $\Delta l = 1.10\,\text{mm} = 0.00110\,\text{m}$, so that the units cancel. The result is given in the unit $10^{-6}\,\tfrac{1}{\text{K}}$.
 **Substitution:** $\alpha = \dfrac{0.00110\,\text{m}}{0.800\,\text{m} \cdot 60\,\text{K}} = \dfrac{0.00110}{48}\,\tfrac{1}{\text{K}} = 22.9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$
-**Answer:** a) $\alpha \approx 22.9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, three significant figures, because the change in length $1.10\,\text{mm}$ is given to three figures.
+**Answer:** a) $\alpha \approx 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (calculated $22.9$), two significant figures, because the temperature difference $60\,\text{K}$, a difference of whole degrees, has two figures.
 
 Model answer b): the coefficient is closest to the value for aluminium, $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, so the rod is aluminium.
 
@@ -232,7 +232,7 @@ The value for steel, $12$, and for copper, $17$, are clearly further away.
 
 The measurement points usually do not lie exactly on the same straight line because of measurement uncertainty: every reading has an uncertainty, and the rod does not warm up completely evenly.
 
-So the variation of the steps $0.17\ldots 0.20\,\text{mm}$ is to be expected, and a straight line fitted through all the points gives the same slope as the end points, $\alpha \approx 22.9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$.
+So the variation of the steps $0.17\ldots 0.20\,\text{mm}$ is to be expected, and a straight line fitted through all the points gives the same slope as the end points, $\alpha \approx 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$.
 
 **Reasonableness:** The expected change in the length of an aluminium rod over the whole range is $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 0.800\,\text{m} \cdot 60\,\text{K} = 1.10\,\text{mm}$, which matches the measured value. For steel it would be $0.58\,\text{mm}$ and for copper $0.82\,\text{mm}$, which differ from the measured value clearly more than the accuracy of the dial gauge, $0.01\,\text{mm}$.
 
@@ -298,12 +298,12 @@ h &= \dfrac{\Delta V_\text{ethanol} - \Delta V_\text{bulb}}{A} \\
 &= \dfrac{\Delta V_\text{ethanol} - \Delta V_\text{bulb}}{\pi r^2}
 \end{aligned}
 $$
-**Conversions:** $V_0 = 1.00\,\text{cm}^3 = 1000\,\text{mm}^3$, so that the volumes and the area of the capillary are in the same unit, and $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. The area of the capillary is $A = \pi \cdot (0.30\,\text{mm})^2 = 0.283\,\text{mm}^2$.
+**Conversions:** $V_0 = 1.00\,\text{cm}^3 = 1000\,\text{mm}^3$, so that the volumes and the area of the capillary are in the same unit, and $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. The area of the capillary is $A = \pi \cdot (0.30\,\text{mm})^2 = 0.2827\,\text{mm}^2$.
 **Substitution:** $$\begin{aligned} \Delta V_\text{ethanol} &= 1.1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 22.0\,\text{mm}^3 \end{aligned}$$ and $$\begin{aligned} \Delta V_\text{bulb} &= 3 \cdot 9.0 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 0.54\,\text{mm}^3 \end{aligned}$$. So
-$h = \dfrac{22.0\,\text{mm}^3 - 0.54\,\text{mm}^3}{0.283\,\text{mm}^2} = 75.9\,\text{mm}$
+$h = \dfrac{22.0\,\text{mm}^3 - 0.54\,\text{mm}^3}{0.2827\,\text{mm}^2} = 75.9\,\text{mm}$
 **Answer:** a) $h \approx 75.9\,\text{mm}$, three significant figures as calculated; the coefficients $1.1 \cdot 10^{-3}$ and $9.0 \cdot 10^{-6}$ are values with two figures, so in practice the rise is about $76\,\text{mm}$.
 
-Model answer b): without the expansion of the bulb the rise would be $\dfrac{22.0\,\text{mm}^3}{0.283\,\text{mm}^2} = 77.8\,\text{mm}$, that is $\dfrac{77.8\,\text{mm} - 75.9\,\text{mm}}{75.9\,\text{mm}} = 2.5\,\%$ greater. So the expansion of the bulb is a small but not negligible correction.
+Model answer b): without the expansion of the bulb the rise would be $\dfrac{22.0\,\text{mm}^3}{0.2827\,\text{mm}^2} = 77.8\,\text{mm}$, that is $\dfrac{77.8\,\text{mm} - 75.9\,\text{mm}}{75.9\,\text{mm}} = 2.5\,\%$ greater. So the expansion of the bulb is a small but not negligible correction.
 
 Model answer c): with water $\gamma = 0.21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ the growth in volume would be $4.2\,\text{mm}^3$, of which the bulb's share $0.54\,\text{mm}^3$ leaves $3.66\,\text{mm}^3$, that is a rise of only $12.9\,\text{mm}$.
 
@@ -392,7 +392,7 @@ In part a) the uncertainty of the latest measurement, $\pm 4.0\,\text{mm}$, corr
 
 **Estimate in your head.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ and $\Delta T = 4\cdot10^{1}\,\text{K} \approx 10^{2}\,\text{K}$ give $\Delta l \approx 10^{-5+3+2}\,\text{m} = 10^{0}\,\text{m}$. The more exact calculation confirms the result.
 
-**More exact calculation.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0.48\,\text{m} \end{aligned}$$, that is $4.8 \cdot 10^{-1}\,\text{m}$. The factor $4.8$ is over $3$, so the order of magnitude is $10^{0}\,\text{m}$.
+**More exact calculation.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0.48\,\text{m} \end{aligned}$$, that is $4.8 \cdot 10^{-1}\,\text{m}$. The factor $4.8$ is over the limit $\sqrt{10} \approx 3.2$ (chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{0}\,\text{m}$.
 
 **Answer:** $10^{0}\,\text{m}$.
 

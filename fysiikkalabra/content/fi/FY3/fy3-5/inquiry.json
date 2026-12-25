@@ -183,7 +183,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vain männän nopeus muuttuu",
-      "intro": "Testaa ennuste 2. Seinät lukitaan eristetyiksi, ja vain männän nopeus muuttuu. Paina simulaatiossa *Alusta* ja *Työnnä mäntää*. Kun mäntä on pysähtynyt ($V = 75\\,\\%$), paina *Kirjaa mittaus*. Vaihda sitten männän nopeus, paina taas *Alusta* ja *Työnnä mäntää*, ja kirjaa uudelleen. Vertaa kummallakin kerralla sisäenergian muutosta $\\Delta U$ ja työtä $W$ sekä lämpötilan nousua $\\Delta T$. Hidas työntö kestää noin $19\\,\\text{s}$; *Nopeus: nopea* nopeuttaa katselua muuttamatta lukemia.",
+      "intro": "Testaa ennuste 2. Seinät lukitaan eristetyiksi, ja vain männän nopeus muuttuu. Paina simulaatiossa *Alusta* ja *Työnnä mäntää*. Kun mäntä on pysähtynyt ($V = 75\\,\\%$), paina *Kirjaa mittaus*. Vaihda sitten männän nopeus, paina taas *Alusta* ja *Työnnä mäntää*, ja kirjaa uudelleen. Vertaa kummallakin kerralla sisäenergian muutosta $\\Delta U$ ja työtä $W$ sekä lämpötilan nousua $\\Delta T$. Hidas työntö kestää noin $19\\,\\text{s}$; *Nopeus: nopea* nopeuttaa katselua muuttamatta lukemia. Oikeassa pumpussa mäntä on paljon hitaampi kuin molekyylit, joten siellä nopean ja hitaan työnnön ero syntyy lähinnä siitä, ehtiikö lämpö siirtyä pois.",
       "initial": {
         "push": "hidas",
         "wall": "eristetty"
@@ -222,7 +222,7 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella lyhyt johtopäätös. Miten lämpötilan nousu riippui tehdystä työstä eristetyssä sylinterissä? Mihin työn tuoma energia joutui johtavassa sylinterissä? Minkä ennusteen 1 selityksistä mittauksesi kumoavat, ja millä lukemilla?",
-      "model": "Eristetyssä sylinterissä lämpötila nousi sitä enemmän, mitä enemmän mäntä teki työtä: hitaalla työnnöllä $W = +13{,}1\\,\\text{J}$ ja $\\Delta T \\approx 37\\,\\text{K}$, nopealla $W = +19{,}1\\,\\text{J}$ ja $\\Delta T \\approx 53\\,\\text{K}$, kummallakin noin $2{,}8\\,\\text{K}$ joulea kohden. Koko työ jäi kaasuun, $\\Delta U = W$. Johtavassa sylinterissä sama puristus teki työn $W \\approx +12{,}4\\,\\text{J}$, mutta yhtä suuri energia lähti lämpönä seinien läpi, $Q \\approx -12{,}4\\,\\text{J}$, ja lämpötila palasi $293\\,\\text{K}$:iin, vaikka paine jäi $1{,}33$-kertaiseksi. Siksi Ainon selitys (paine nostaa lämpötilan) ja Cemin selitys (lämpö tiivistyy) eivät pidä: sama puristus antoi eri lämpötilan sen mukaan, jäikö energia kaasuun. Lukemat ovat mallin laskemia; oikeasta pumpusta saman voisi mitata lämpömittarilla.",
+      "model": "Eristetyssä sylinterissä lämpötila nousi sitä enemmän, mitä enemmän mäntä teki työtä: hitaalla työnnöllä $W = +13{,}1\\,\\text{J}$ ja $\\Delta T \\approx 37\\,\\text{K}$, nopealla $W = +19{,}1\\,\\text{J}$ ja $\\Delta T \\approx 53\\,\\text{K}$, kummallakin noin $2{,}8\\,\\text{K}$ joulea kohden. Koko työ jäi kaasuun, $\\Delta U = W$. Näin suuri työero johtuu siitä, että mallin mäntä liikkuu lähes hiukkasten nopeuksilla; oikeassa pumpussa mäntä on paljon hitaampi. Johtavassa sylinterissä sama puristus teki työn $W \\approx +12{,}4\\,\\text{J}$, mutta yhtä suuri energia lähti lämpönä seinien läpi, $Q \\approx -12{,}4\\,\\text{J}$, ja lämpötila palasi $293\\,\\text{K}$:iin, vaikka paine jäi $1{,}33$-kertaiseksi. Siksi Ainon selitys (paine nostaa lämpötilan) ja Cemin selitys (lämpö tiivistyy) eivät pidä: sama puristus antoi eri lämpötilan sen mukaan, jäikö energia kaasuun. Lukemat ovat mallin laskemia; oikeasta pumpusta saman voisi mitata lämpömittarilla.",
       "criteria": [
         "Liitin lämpötilan nousun tehtyyn työhön lukujen avulla.",
         "Kerroin, että johtavassa sylinterissä työn tuoma energia lähti lämpönä ($Q \\approx -W$).",
@@ -395,7 +395,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Selitä ja siirrä",
-      "prompt": "Pumppaat samaa rengasta kahdesti samaan paineeseen: kerran nopeasti ja kerran hyvin hitaasti. Kummallakin kerralla teet ilmaan suunnilleen saman työn. Selitä, miksi pumppu lämpenee nopeasti pumpatessa enemmän. Käytä käsitteitä sisäenergia, työ ja lämpö sekä yhtälöä $\\Delta U = Q + W$.",
+      "prompt": "Pumppaat samaa rengasta kahdesti samaan paineeseen: kerran nopeasti ja kerran hyvin hitaasti. Selitä, miksi pumppu lämpenee nopeasti pumpatessa enemmän. Käytä käsitteitä sisäenergia, työ ja lämpö sekä yhtälöä $\\Delta U = Q + W$.",
       "criteria": [
         "Sanon, että työ siirtää ilmaan energiaa ja kasvattaa sen sisäenergiaa, mikä näkyy lämpötilan nousuna.",
         "Sanon, että lämpimästä ilmasta siirtyy energiaa lämpönä seinien kautta ympäristöön, joten $Q$ on negatiivinen.",
