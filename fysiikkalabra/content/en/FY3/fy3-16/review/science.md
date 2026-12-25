@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c6980683530eb444
+CONTENT-HASH: a31b6ac2d560acf9
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: 1.50 · 4190 = 6285 J/K is exact; the exit ticket gives r, not Q, the unit kJ/kg, and 4190 · 80 = 335 kJ; the added conditions (pure substance, constant pressure, ice at 0 °C, only wall heat) are right and agree with the worked example, where the drinks also melt ice.
+- batch delta review: only the question about model or measured values is new, and the model answer covers it (values calculated with a model of uniform inside temperature). Numbers and claims match the Finnish text; hash the same at the start and the end.

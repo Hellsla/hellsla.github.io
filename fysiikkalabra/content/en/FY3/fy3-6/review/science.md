@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 20a4f3294041fedd
+CONTENT-HASH: 883ce92defb72082
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the added opening sentence (sand heats faster than water) agrees with the Why question, c of sand 800 against water 4190 J/(kg·K) (about one fifth) and the figure.
+- batch delta review: recomputed final temperatures 44.0, 26.8, 40.0, 55.0 and 63.1 °C, heat capacities 838 and 160 J/K; the model answer names an assumption (no heat to the surroundings), as the new question asks. Numbers and claims match the Finnish text; hash the same at the start and the end.

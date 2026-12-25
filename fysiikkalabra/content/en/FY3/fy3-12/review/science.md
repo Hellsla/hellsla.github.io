@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d1a12a06a719006a
+CONTENT-HASH: 88248758b6c58321
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: −18 °C is now the effective radiating temperature of a simple radiation balance model in the theory, summary and prediction 1, consistent with the balance task (240 and 390 W/m²); one correct option stays in both changed tasks; 1.0 · 1.5 · 30 = 45 W recomputed; the wall-area wording agrees with 1.0/0.17, about 6.
+- batch delta review: only the question about model or measured values is new, and the model answer covers it (example values of a simple model; real values from satellites and surface measurements). Numbers and claims match the Finnish text; hash the same at the start and the end.
