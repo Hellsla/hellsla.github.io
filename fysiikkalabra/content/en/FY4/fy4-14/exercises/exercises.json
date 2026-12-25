@@ -297,7 +297,7 @@
     {
       "id": "fy4-14-L2-07",
       "level": 2,
-      "text": "The table shows the downward speed of a skydiver as a function of time after the parachute has opened. The data is example data, and the skydiver moves downward all the time.\n\nWhich statement about the net force acting on the skydiver is correct?",
+      "text": "The table shows the downward speed of a skydiver as a function of time after the parachute has opened. The data is example data, and the skydiver moves downward all the time. The parachute fills gradually, so air resistance does not reach its full value at once.\n\nWhich statement about the net force acting on the skydiver is correct?",
       "kind": [
         "data",
         "concept"
@@ -421,7 +421,7 @@
     {
       "id": "fy4-14-L3-04",
       "level": 3,
-      "text": "The mass of a skydiver with equipment is $82.0\\,\\text{kg}$. The table shows the downward speed of the skydiver after the parachute opens. The data is example data.\n\na) What is the air resistance at the moment $t = 1.0\\,\\text{s}$? Estimate the acceleration from the points $t = 0.5\\,\\text{s}$ and $t = 1.5\\,\\text{s}$ and choose down as the positive direction.\n\nb) How many times the weight is the air resistance then, and in which direction does the net force point? Explain why the skydiver nevertheless does not rise.\n\nc) Deduce the air resistance at the end from the table and explain why the speed then stays constant.\n\nThe answer box takes the result of part a).",
+      "text": "The mass of a skydiver with equipment is $82.0\\,\\text{kg}$. The table shows the downward speed of the skydiver after the parachute opens. The data is example data. The parachute fills gradually, so air resistance does not reach its full value at once.\n\na) What is the air resistance at the moment $t = 1.0\\,\\text{s}$? Estimate the acceleration from the points $t = 0.5\\,\\text{s}$ and $t = 1.5\\,\\text{s}$ and choose down as the positive direction.\n\nb) How many times the weight is the air resistance then, and in which direction does the net force point? Explain why the skydiver nevertheless does not rise.\n\nc) Deduce the air resistance at the end from the table and explain why the speed then stays constant.\n\nThe answer box takes the result of part a).",
       "kind": [
         "data",
         "model",

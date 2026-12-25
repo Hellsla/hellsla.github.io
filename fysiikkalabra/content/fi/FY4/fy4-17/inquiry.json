@@ -96,7 +96,7 @@
         },
         {
           "text": "Koko kuutio, koska kuutio on tehty puusta, joka imee vettä.",
-          "feedback": "Mallissa käy toisin. Mallissa kuutio ei ime itseensä vettä. Jos koko kuutio olisi veden alla, noste olisi $9{,}81\\,\\text{N}$, joka on suurempi kuin paino $4{,}41\\,\\text{N}$, ja kuutio nousisi pintaan. Se asettuu kellumaan vasta, kun noste on pienentynyt painon suuruiseksi."
+          "feedback": "Mallissa käy toisin: kuutio ei ime itseensä vettä. Jos koko kuutio olisi veden alla, noste olisi $9{,}81\\,\\text{N}$, joka on suurempi kuin paino $4{,}41\\,\\text{N}$, ja kuutio nousisi pintaan. Se asettuu kellumaan vasta, kun noste on pienentynyt painon suuruiseksi."
         }
       ]
     },

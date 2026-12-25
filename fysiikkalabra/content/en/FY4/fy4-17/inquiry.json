@@ -96,7 +96,7 @@
         },
         {
           "text": "The whole cube, because the cube is made of wood, which absorbs water.",
-          "feedback": "In the model, something different happens. In the model the cube does not absorb water. If the whole cube were under water, the buoyant force would be $9.81\\,\\text{N}$, which is greater than the weight $4.41\\,\\text{N}$, and the cube would rise to the surface. It settles to float only when the buoyant force has decreased to the magnitude of the weight."
+          "feedback": "In the model, something different happens: the cube does not absorb water. If the whole cube were under water, the buoyant force would be $9.81\\,\\text{N}$, which is greater than the weight $4.41\\,\\text{N}$, and the cube would rise to the surface. It settles to float only when the buoyant force has decreased to the magnitude of the weight."
         }
       ]
     },

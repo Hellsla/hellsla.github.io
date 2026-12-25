@@ -327,7 +327,7 @@
     {
       "id": "fy4-13-L3-01",
       "level": 3,
-      "text": "An elevator cabin of mass $800\\,\\text{kg}$ hangs from the end of a light, inextensible rope. The rope passes over a light, frictionless wheel, and at its other end is a counterweight of mass $1200\\,\\text{kg}$.\n\nThe motor and the brake are disconnected: the counterweight accelerates freely downwards and the cabin upwards. Friction and air resistance are neglected.\n\nDraw the free-body diagrams of the cabin and the counterweight. What is the force that the rope exerts on the axle of the wheel, when the wheel is light and the axle holds it in place?",
+      "text": "An elevator cabin of mass $800\\,\\text{kg}$ hangs from the end of a light, inextensible rope. The rope passes over a light, frictionless wheel, and at its other end is a counterweight of mass $1200\\,\\text{kg}$.\n\nThe motor and the brake are disconnected, so the counterweight starts to accelerate downwards and the cabin upwards. Friction and air resistance are neglected.\n\nDraw the free-body diagrams of the cabin and the counterweight. What is the force that the rope exerts on the axle of the wheel, when the wheel is light and the axle holds it in place?",
       "answer": 18835.2,
       "unit": "N",
       "tolerance": 0.02,
