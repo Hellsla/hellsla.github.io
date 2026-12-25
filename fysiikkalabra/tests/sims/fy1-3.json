@@ -266,5 +266,11 @@
   "expected": 1,
   "tol": 0,
   "note": "sat 0, sys +0,30 s, n = 40: the stack stays below the labels"
+ },
+ {
+  "expr": "(() => { const R=[...document.querySelectorAll('#sim-root input[type=range]')], S=(i,v)=>{R[i].value=v; R[i].dispatchEvent(new Event('input',{bubbles:true}));}; S(1,0.15); S(2,0.3); S(0,40); window.flSimRedraw(); const c=document.querySelector('#sim-root canvas'), q=c.width/600, g=c.getContext('2d'); const green=(y0,y1)=>{ const d=g.getImageData(Math.round(268*q), Math.round(y0*q), Math.round(4*q), Math.round((y1-y0)*q)).data; let n=0; for (let i=0;i<d.length;i+=4) if (d[i+1]>d[i]+40 && d[i+1]>d[i+2]+20) n++; return n; }; return green(183,194)===0 && green(200,240)>0 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the green T line starts below the t̄ label row, so it cannot run through t̄ when the mean is on T (work queue 111, FY1 report: fy1-3 P1)"
  }
 ]

@@ -213,5 +213,18 @@
   "expected": 29.43,
   "tol": 1e-06,
   "note": "a locked clock (t = 3 s): Pudota replays the fall and stops at 3 s, v = 9,81 · 3 = 29,43 m/s, not at 4 s"
+ },
+ {
+  "setup": "const r=document.querySelectorAll('#sim-root input[type=range]'), s=document.querySelectorAll('#sim-root select'); const F=(e)=>{e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));}; s[0].value='0'; F(s[0]); r[0].value=1; F(r[0]); r[1].value=8; F(r[1]); r[2].value=4; F(r[2]);",
+  "expr": "(() => { window.flSimRedraw(); const c=document.querySelector('#sim-root canvas'), q=c.width/600, g=c.getContext('2d'); const orange=(x0,y0,x1,y1)=>{ const d=g.getImageData(Math.round(x0*q), Math.round(y0*q), Math.round((x1-x0)*q), Math.round((y1-y0)*q)).data; let n=0; for (let i=0;i<d.length;i+=4) if (d[i]>190 && d[i+1]>80 && d[i+1]<170 && d[i+2]<90) n++; return n; }; window.flOrange=orange(360,120,480,300)>60*q*q && orange(486,61,514,89)>30*q*q ? 1 : 0; return 1 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "runs the check below and stores its result (the step is heavy: a frame over 100 ms here must not leave the judgement out)"
+ },
+ {
+  "expr": "window.flOrange",
+  "expected": 1,
+  "tol": 0,
+  "note": "vacuum, 1,0 and 8,0 kg, t = 4 s: A's orange line and ring stay visible around B's (same curve) (work queue 111, FY1 report: fy1-6 P1)"
  }
 ]
