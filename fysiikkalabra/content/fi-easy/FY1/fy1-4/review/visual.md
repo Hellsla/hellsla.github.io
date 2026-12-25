@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fc0afad59db416a0
+CONTENT-HASH: a437da699268af99
 
 ## Blocking
 - none
@@ -8,7 +8,7 @@ CONTENT-HASH: fc0afad59db416a0
 - none
 
 ## Checked
-- batch delta review: changed self-assessment criterion (deviations cancel) at 360 px (own element render), fy1-4-fig-row-1280; text natural, maths typeset, nothing clipped.
+- batch delta review: sim-390, fig-1…9-390, fig-row-1280, exp-koe-1/2/3-390-1 (the three changed intros read naturally, maths typeset, nothing clipped).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

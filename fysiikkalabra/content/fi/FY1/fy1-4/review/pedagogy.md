@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6eae09530dc386d7
+CONTENT-HASH: 3fc376da4d08e817
 
 ## Blocking
 
 ## Polish
-- content/fi/FY1/fy1-4/lesson.md:387 — the worked example still justifies the eye fit by equal numbers of points above and below, while the rubric now speaks of deviations that cancel — consider the same wording ("poikkeamat ylä- ja alapuolella suunnilleen kumoavat toisensa").
+- content/fi/FY1/fy1-4/inquiry.json:134,154,188 — the intros now say "kirjaa simulaation lukemat", but the button is still "Kirjaa mittaus" (shared lang file) — a student will find it; align the wording if the label is ever revised.
 
 ## Checked
-- batch delta review: the new rubric criterion (small deviations that roughly cancel at the smallest d) is observable, matches the investigation and is a better reason than counting points.
+- batch delta review: the three experiment intros stay clear (what to vary, record three times, include the smallest d); nothing disclosed; consistent with the commit order.

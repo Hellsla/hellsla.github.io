@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 3b65190b8f3ecf3c
+CONTENT-HASH: c96aaa6921771998
 
 ## Blocking
 None
 
 ## Polish
-- lesson.md:343 and lesson.md:346 — "hiukkasten välillä" the electromagnetic interaction is far stronger than gravitation: true for charged particles only. The condition is given in the list of interactions above, so no wrong picture is left — write "varattujen hiukkasten välillä" / "Kahden varatun hiukkasen välillä".
-- lesson.md:248 — the aria-label of object-types says each step is ten times the size, but the ticks stand at every second power (10⁴, 10⁶, 10⁸ …) — "jokainen asteikkoväli on satakertainen koko".
+- lesson.md:343 and lesson.md:346 — "hiukkasten välillä" the electromagnetic interaction is far stronger than gravitation: true for charged particles only; the list above gives the condition, so no wrong picture is left — "varattujen hiukkasten välillä".
+- lesson.md:208 — "tähden energia syntyy" in fusion reads as energy being created — "vapautuu" (the English has "released").
+- lesson.md:248 — the aria-label of object-types says each step is ten times the size, but the ticks are a hundredfold apart — "jokainen asteikkoväli on satakertainen koko".
+- lesson.md:196 — the aria-label of atom-stadium says a pea of about 5 mm; 200 m and the lesson's hydrogen values give about 3 mm — "muutama millimetri".
+- inquiry.json:548 — "ja päinvastoin" would make the Milky Way a fraction of a pixel when the atom fills the picture — say it does not fit, as the fi-easy text does.
 
 ## Checked
-- All numbers of the example, inquiry and lesson-answers.py recomputed with own formulas: 6,47·10⁴; Δn 5 and 8; midpoint −4; 12 732 km; 57 917; every listed mistake value.
-- Astronomical values: Sgr A* horizon from 4,3·10⁶ solar masses 2,54·10¹⁰ m, 120 AU = 1,8·10¹³ m, 93 billion ly, Proxima 4,0·10¹⁶ m, proton–proton force ratio 1,2·10³⁶.
-- Orders of magnitude: the "about 3" rule agrees with the theory, the figure, check-1 and the sim's rounded log for all 43 objects.
-- Experiments, computed from the sim's own nearest-object rule (not run in a browser): the initial states give water, Earth and the universe; each jump target becomes the nearest object, Planck length at the slider limit included; hair (n = −4) at the midpoint.
-- Every choice task has exactly one correct option; distractors and feedback are right.
-- Log positions in scale-axis, magnitude and object-types are to scale; ladder and matter-ladder are labelled not to scale, and atom-stadium says the pea is drawn too large.
-- Interactions figure: gravitation points from Earth to the Sun, nucleus and electron attract each other, beta-minus products are right.
-- Matter, astronomical structures and the four interactions are qualitative and inside the FY1 scope notes.
-- Simulation: sizes d/W · 560 px, radius/diameter handling, enlarged nucleus and symbolic pictures are stated in the model box.
-- Exit ticket, summary and misconceptions agree with the theory.
+- All lesson and inquiry numbers recomputed in one script with own formulas: 6,47·10⁴; Δn 5 and 8; midpoint −4; 12 732 km; 57 917; all mistake values. They agree with lesson-answers.py.
+- Astronomical values: Sgr A* horizon 2,54·10¹⁰ m from 4,3·10⁶ solar masses, 93 billion ly, 120 AU = 1,8·10¹³ m, Sun/Earth 109, proton–proton force ratio 1,2·10³⁶.
+- Simulation change: only label selection changed; the filter cannot empty the list, and sizes, positions and simState are untouched.
+- Run in the browser at 360 and 1280 px: each of the 43 menu jumps makes its own object the nearest one, its name label is shown, no labels overlap or leave the canvas, no page errors.
+- Experiments: the initial states −9, 7,7 and 27,5 give water (−10), Earth (7) and the universe (27); jumps give −10, −15, −18, 9, 13, 21 and −35; L = −4 gives hair (−4).
+- Changed texts (model feedback of both predictions, "exponent of the view width", shortened reasonableness check): right; L is an exponent, not an order of magnitude (10^7,7 is of the order 10⁸).
+- Every choice task has exactly one correct option; distractors, feedback, solutions and model answers are right.
+- Structure of matter, astronomical structures and the four interactions are qualitative and inside the FY1 scope notes; exit ticket and summary agree with the theory.
+- Figures 5 and 9 viewed: gravitation points to the Sun, nucleus and electron attract, beta-minus products right.

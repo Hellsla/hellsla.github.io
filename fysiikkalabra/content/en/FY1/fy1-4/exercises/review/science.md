@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 32f300a86ec73512
+CONTENT-HASH: f1904df5d2cfb4ff
 
 ## Blocking
+(none)
 
 ## Polish
-- exercises/solutions.md:114 (L3-02) — k₃ is written −0.90 °C/min with two figures although the answer now says the difference −9 °C has one — write −0.9 there too.
+(none)
 
 ## Checked
-- L3-02: slopes −1.8, −1.2 and −0.9 °C/min, ratio 2.0. The new reason is right: 51 °C − 60 °C = −9 °C has one significant figure, so “about 2 times”.
-- L3-02: the answer field (2.0, 2 %) accepts both 2 and 2.0.
-- L3-05: slopes 0.58 and 0.42 m/s give 0.50 ± 0.08 m/s, 16 %; there are measurement points on both sides of each line.
-- L1-06: the new figure description (line from (0.5 s; 0.2 m) to (6.5 s; 3.5 m)) leaves three points above and three below.
-- All wrong-answer values in the set's `mistakes` were recomputed from the task data in one script: each follows from the error its feedback names, and none lies inside the tolerance of the right answer.
-- Hash with --exercises --lang en the same at the start and the end.
+- Delta review of the English diff (L3-01 typesetting; L3-05 text, principle and reasonableness check).
+- L3-05: steeper from the lower to the upper edge, gentler from the upper to the lower edge is the right construction for the greatest and least slope; the old "along the edges" did not say this.
+- It agrees with the given points: my least-squares line is s = 0,510t + 0,273, so 0,78 m at 1,0 s and 3,33 m at 6,0 s; the steeper line is 0,23 m below and 0,12 m above it, the gentler 0,17 m above and 0,28 m below it.
+- Both lines have data points on both sides (residual signs computed for all six points).
+- Slopes 0,58 and 0,42 m/s, mean 0,50, half the difference 0,08, so 16 %; the mistake value 32 is the whole difference. Best slope 0,51 is inside the range.
+- The text still says the range is an estimate and no certain limit, as the guardrails ask.
+- L3-01: −0,40 : 0,85 = −0,47 s; the inverted ratio is −2,125.
+- Task, principle and reasonableness check say the same. Hash the same at the start and the end.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5d8e950123e22abd
+CONTENT-HASH: 3a6c746a868ad788
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] 7-25 solution: the new $40\,\text{cm}^3$ remark follows the aluminium calculation. Placing it right after the significant-figures sentence would keep the precision reasoning together.
 
 ## Checked
-- contact-1 sheet; own 390 px render of L2-03 with solution open: the new Vastaus sentence is clear and natural, maths reads well, nothing clipped.
+- Own 360 px renders of the current preview, hints/solutions open: card 7-25 (task and solution); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

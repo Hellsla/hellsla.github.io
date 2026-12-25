@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 47ad5e6f0e00084e
+CONTENT-HASH: e5d1a5aaf6b13ccd
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md / sim readout vs inquiry.json — theory says "only the distance $\Delta s$" and the readout "Distance from the start", the revised feedback says "change in position" — use one term.
+- [Minor] inquiry.json, Prediction 1: "In the model, something different happens: the model calculates ..." repeats "model". Use "...: it calculates the positions exactly".
 
 ## Checked
-- batch delta review: contact-1, stage-selita-390 1–4, fig-9-390, fig-row-1280.
+- batch delta review: sim-390, open-ennusta-1280 1-2, fig-1..9-390, fig-row-1280; answered feedback read in the diff.

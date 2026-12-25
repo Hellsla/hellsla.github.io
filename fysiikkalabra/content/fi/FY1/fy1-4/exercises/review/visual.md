@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b9935b667ada8995
+CONTENT-HASH: 188cf1b4ca0e01e2
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] 4-23 task and Periaate: "vedetään sarjan alussa kaistan alareunasta sarjan lopussa kaistan yläreunaan" is heavy to parse. Use "Jyrkempi suora alkaa sarjan alussa kaistan alareunasta ja päättyy sarjan lopussa sen yläreunaan; loivempi kulkee päinvastoin, yläreunasta alareunaan."
 
 ## Checked
-- contact-1 sheet; own 390 px render of L3-01 with the -2,125 feedback triggered and solution open: s = 0 is set as maths, nothing clipped.
+- Own 360 px renders of the current preview, hints/solutions open: card 4-23 (task and whole solution, with figure); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

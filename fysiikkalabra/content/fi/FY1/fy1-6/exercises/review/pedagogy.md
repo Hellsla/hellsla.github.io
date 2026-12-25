@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fe74e3c41ace681e
+CONTENT-HASH: 122add4cbec5997c
 
 ## Blocking
 
 ## Polish
+- content/fi/FY1/fy1-6/exercises/exercises.json:442 — the 5 % criterion sits between the two questions — move it before "Missä kohdin ..."/the first question so the task ends with the questions.
+- content/fi/FY1/fy1-6/exercises/solutions.md — "≈ 5 %" right before "more than 5 %" reads as if the limit is only just reached — write 5,1 % (5.1 % in en).
 
 ## Checked
-- Delta only: two solution sentences (teacher-approved task text not re-judged).
-- The decimal-place reason for t_0 = 0,15 s is understandable for a subtraction.
-- The cross-reference for the limit 3 names the chapter, not an id.
+- Delta only: the stated 5 % criterion makes "when does the model stop" answerable; the data give 0.10 s for the paper and the ball stays within it.
+- Distractor "falls 9.8 m every second" now states one clear misconception and its feedback still repairs it.
+- Maths markup and \tfrac change do not affect reading the steps.

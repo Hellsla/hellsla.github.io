@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5b0af85bbcf972b9
+CONTENT-HASH: e622831803b46481
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises.json:199 (L1-10) — the mistake value 0,0686 uses 343 m/s, the solution 343,4 m/s — write 0,06868. The 4 % tolerance covers both.
+- solutions.md:177 (L3-04) — the field now accepts 4, but the answer gives only about 3,8 — add that 4 is also accepted, because the difference 0,04 s has one significant figure.
 
 ## Checked
-- Delta review. The packet hides the teacher-approved change of exercises.json, so it was read from the git diff since the last review: mistake feedback on 13 tasks, nothing else.
-- Every mistake value was recomputed from the task text and, apart from the rounding above, equals the file's; each feedback names the error that gives its value.
-- L1-04: the added "kahdella, jos ensimmäinen numero on 1" agrees with the lesson's rule; 0,2 cm keeps one figure.
-- L2-01: 0,2 : 8,0 = 2,5 %; the field accepts 3 % too, and the whole range (5 %) stays outside the accepted range.
-- L2-07: slope 0,30 m/s, inverse 3,3 s/m; the new sentence (the number has no visible meaning until the axes are named) is right.
-- L3-01: 0,066 : 2 = 0,033 m/s, reported as 0,43 ± 0,03 m/s; both values are accepted.
-- L3-02: 2,4 − 1,0 = 1,4 K/min; the temperature changes differ by 7. L3-03: 4 repeats, 5 without the set-up time.
-- L3-04: 0,15 : 0,04 = 3,75; "suhde on karkea" is right, because the difference has one significant figure.
-- L1-10: 0,2 : 0,05 = 4 s, 343,4 · 4 = 1373,6 m, rounded up to 1,4 km as a minimum.
+- Delta review of the Finnish diff: the tolerances of L2-07 and L3-04.
+- L2-07: tolerance 4 % accepts 0,288–0,312 m/s. My least-squares slope is 0,2995 m/s, and through the origin 0,3005 m/s; a line read by eye can give 0,29 or 0,31, so the width suits a graph reading. The inverse 3,3 stays outside.
+- L3-04: 0,15 : 0,04 = 3,75; tolerance 7 % accepts 3,49–4,01, so 3,8 and the one-figure 4 pass. The difference 0,04 s has one figure and the solution calls the ratio rough, so the width is justified.
+- L3-04: the inverted ratio 0,267 stays far outside.
+- answers.py still gives 0,3 and 3,75; answers, units, data and solutions are unchanged.
 - Hash the same at the start and the end.

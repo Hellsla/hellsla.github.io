@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: fe74e3c41ace681e
+CONTENT-HASH: 122add4cbec5997c
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises.json:497–498 (L3-04) — the mistake values 37,9135 and 163,758 are computed from the ball's measured 3,93 m/s, but the task and the feedback speak of the model's 3,924 m/s — use 37,97 and 163,4. The 3 % tolerance catches the student's value either way.
+- solutions.md:188 (L3-04) — the deviation at 0,10 s is written "≈ 5 %", but the criterion is "more than 5 %" and the answer says it is exceeded — write 5,2 % (0,981 and 0,93 m/s; with the rounded 0,98 it is 5,1 %), so that the reader sees the limit crossed.
+- exercises.json:497 (L3-04), from the earlier report — the mistake values 37,9135 and 163,758 use the ball's 3,93 m/s; the model's 3,924 m/s gives 37,97 and 163,4. The tolerance covers both.
 
 ## Checked
-- Delta review. The packet hides the teacher-approved change of exercises.json, so it was read from the git diff since the last review: mistake feedback on 13 tasks, nothing else.
-- Every mistake value was recomputed from the task text; all but the two above are equal to the file's, and each feedback names the error that gives its value.
-- The values ½gt² (3,14 m; 12,96 m; 66,78 m) are named as distances, which is right.
-- L2-02: A 4 m/s², B 8 m/s², so 20 : 8 = 2,5 s; the inverted ratio gives 10 s.
-- L2-07: 2,00 and 4,505 m/s, g = 2,505 : 0,255 = 9,82 m/s²; one gate only gives 7,83.
-- L3-05: t₀ = 0,65 − 0,50 = 0,15 s; the new rounding reason (decimals decide in a difference) is right.
-- Order-of-magnitude task: 19,62 m/s = 1,96·10^1, below the limit 3, so 10^1 m/s.
-- No mistake value lies within the accepted range of an answer.
+- Delta review of the Finnish diff (L1-07 option, L2-01 and L3-05 typesetting, L3-04 criterion).
+- L3-04: the 5 % criterion is now in the task, so the question has one answer. Deviations from 9,81 m/s² · t: paper 0,1 % at 0,05 s, 5,2 % at 0,10 s, 17,8 % at 0,15 s and growing; ball at most 0,6 % in every row.
+- L3-04: (3,924 − 1,49) : 3,924 = 62,0 %.
+- L1-07: the old option (9,8 m farther each second) was a true statement about the distances of successive seconds; the new one (9,8 m every second) is plainly wrong, and its feedback fits. One correct option.
+- L2-01: 12,0 : 9,81 = 1,22 s; the product is 117,72.
+- L3-05: 7,5, 8,9, 9,2 and 9,8 m/s², t₀ = 0,15 s, unchanged.
 - Hash the same at the start and the end.

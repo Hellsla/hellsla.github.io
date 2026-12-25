@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 84c49a3c387f18e1
+CONTENT-HASH: 2ec847486cb45ed6
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 84c49a3c387f18e1
 - none
 
 ## Checked
-- Delta: 4-19 wrong-answer feedback typed in at 360 and 390 px: "$s = 0$" now set as maths (fixed). 1280 px card layout intact. From own element renders of the current preview, details open.
+- Own 360 px renders of the current preview, hints/solutions open: card 4-23 (task and whole solution, with figure); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

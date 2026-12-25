@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5d8e950123e22abd
+CONTENT-HASH: 3a6c746a868ad788
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the answer line now leads from the calculated value to one clear statement of trust (one significant figure, about 9·10^3), which resolves the earlier two-precision reading.
-- The 2 ml in 10 ml = 20 % argument and the Reasonableness step stay consistent. No captures reopened.
+- Delta only: the added sentence explains why 40 cm^3 is also accepted (520 g read as two figures); 40 is inside the 3 % tolerance.
+- The main answer 39.9 cm^3 and the steps stay followable.

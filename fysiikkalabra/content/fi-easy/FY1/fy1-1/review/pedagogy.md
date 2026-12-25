@@ -1,24 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: badc3c71dad2ca2f
+CONTENT-HASH: e28c2d1d159b4e71
 
 ## Blocking
-- none
 
 ## Polish
-- inquiry.json:97 — the "neljä suuruusluokkaa" feedback is hard to parse for an S2 reader — "Neljä suuruusluokkaa on vasta ero Neptunuksen radan ja lähimmän tähden etäisyyden välillä."
-- inquiry.json:506 — "Se on eksponenttien erotus ylhäällä" is unclear — "Suhde lasketaan vähentämällä eksponentit: $10^{8}/10^{3} = 10^{8-3} = 10^{5}$."
-- inquiry.json:281 — "sironnasta" is unexplained — "Protoneihin ammutaan hiukkasia. Protonin koko päätellään mallin avulla siitä, miten hiukkaset siroavat eli kimpoavat eri suuntiin."
-- lesson.md:19 — "kvanttigravitaatio" is explained with another hard word ("kvanttiteoria") — "Siinä koossa nykyiset fysiikan teoriat eivät todennäköisesti enää riitä."
-- lesson.md:316 — "Esimerkki on hangatun ilmapallon kyky vetää paperisilppuja" is a heavy structure — "Esimerkiksi hangattu ilmapallo vetää puoleensa paperinpaloja."
+- inquiry.json:97 — "Neljä suuruusluokkaa on vasta ... etäisyyden luokkaa" is hard for an S2 reader — "Neljä suuruusluokkaa on vasta Neptunuksen radan koon ja lähimmän tähden etäisyyden välinen ero."
+- inquiry.json:506 — "Se on eksponenttien erotus ylhäällä" is unclear — "Eksponentit vähennetään: $10^{8-3} = 10^{5}$."
+- inquiry.json:18 — the hook gives the proton's size, so prediction 1 can be calculated instead of predicted — use another smallest size.
+- lesson.md — "Kvanttigravitaatio tarkoittaa painovoiman kvanttiteoriaa" explains one hard word with another — "Näin pienessä koossa nykyiset fysiikan teoriat eivät todennäköisesti enää riitä."
 
 ## Checked
-- Path: the opening questions (structure of matter, Earth's address, powers of ten) are answered in theory and in Palaa ennusteisiisi.
-- Predictions come before the evidence and can be refuted by the table's n values; no earlier stage seen gives the answer.
-- Experiments 1–2 are a suitable investigation with model values, labelled as such; experiment 3 is optional.
-- Figures sit beside their paragraphs and are legible at 390 px; "ei mittakaavassa" is marked.
-- Worked example has seven stages, one step each; symbolic form comes before substitution.
-- Numeric solutions in inquiry.json are complete; distractor feedback names each misconception.
-- Exit ticket tests the strong interaction and why models are tested.
-- Phone captures: simulation controls and readout are usable, nothing clipped in those opened.
-- Workload fits about one lesson when optional parts are skipped.
-- Exercises were not judged (separate review).
+- Full read; both slot goals and the opening question are answered in one lesson's workload (extras optional).
+- Predictions precede evidence and the recorded n values can refute them; option feedback, including the new 'this is what happens in the model' wording, repairs or names evidence.
+- Sim change: the object named in the readout now keeps its canvas label; 390 px captures legible, readout repeats the small labels.
+- Theory figures sit by their paragraphs and are legible in the captures opened.
+- Worked example is staged and followable.
+- Checks use misconception-based distractors, numeric solutions are complete, exit ticket tests the core idea.
+- Matches the Finnish; plain-language additions (ennuste, suuruusluokka, AU) help the reader.

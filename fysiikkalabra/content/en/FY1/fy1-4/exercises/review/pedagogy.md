@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 32f300a86ec73512
+CONTENT-HASH: f1904df5d2cfb4ff
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the L2 cooling-rate answer (about 2 times) follows from the slopes, and the one-figure temperature difference explains the precision.
-- The conclusion that one line does not fit is unchanged and still supported by the three slopes.
+- Delta only: the new wording says how to draw the steeper and gentler line; it agrees with the given points and the data, and with Periaate and Järkevyys.
+- "s = 0" in maths in the feedback is fine.
+- No new disclosure: the line points were already given.

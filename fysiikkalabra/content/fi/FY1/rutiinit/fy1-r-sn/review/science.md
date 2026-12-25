@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 281ff5135a1744cf
+CONTENT-HASH: 98b00389d5f34997
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-1. `tulo`, Järkevyys (fi, en, fi-easy): "niiden välissä" / "between the two products" pitää paikkansa, kun rajat luetaan mukaan. Neljällä rivillä 300:sta pyöristetty vastaus on sama kuin raja: #0000 ($2{,}00\cdot 2{,}0$: molemmat tulot 4, vastaus 4,0), #0040 (16; rajat 16 ja 20), #0076 (54; 45 ja 54), #0095 (56; 48 ja 56). Lisäys "tai yhtä suuri kuin toinen niistä" poistaisi epäselvyyden. Taso C, ei estä.
-2. (Aiemmalta kierrokselta, ennallaan, ei estä.) Arvot kuten $t=50\,\text{s}$: talon säännön mukaan loppunolla on merkitsevä, mutta opiskelija voi lukea arvon yhden numeron tarkkuudeksi.
+- rutiinit/FY1/fy1-r-sn.json, `osamaara` — sama tulkintakysymys jää matkaan: kahdeksalla rivillä (#0100, #0101, #0152, #0200, #0201, #0259, #0298, #0299) s on 200, 300, 500 tai 600 m, ja testissä s = 600. Säännön mukaan (B 1027) kokonaisluvun loppunollat eivät yleensä ole merkitseviä, mutta ratkaisu sanoo epätarkimmassa luvussa olevan kaksi. Asiayhteys voi tehdä nollista merkitseviä, joten ei estä. Korjaus: rajoitteet s != 200, 300, 400, 500 ja 600.
+- `tulo`, Järkevyys (aiemmalta kierrokselta, ennallaan): neljällä rivillä vastaus on sama kuin raja; "tai yhtä suuri kuin toinen niistä" poistaisi epäselvyyden.
 
 ## Checked
-Kierros 1 (B 557), delta. Edellinen hyväksytty versio: hash `9d79209e497bd7e5`.
-- Hash alussa ja lopussa `281ff5135a1744cf`.
-- Diff edellisen raportin commitista (`6746037c6f`): kussakin kolmessa kielitiedostossa muuttui vain rivi 52. Muu sisältö on ennallaan, eikä sitä arvioitu uudelleen.
-- Matematiikka: sivut ovat positiivisia, joten alaspäin pyöristettyjen sivujen tulo $\le xy\le$ ylöspäin pyöristettyjen tulo. Vastaus on enintään $99\,\text{m}^2$, joten kokonaislukurajat (enintään 100) voi esittää tarkasti kahdella merkitsevällä numerolla. Siksi vastauksen pyöristys ei voi viedä sitä rajojen ulkopuolelle.
-- Oma skripti (Decimal, ROUND_HALF_UP) laski paketin kaikki 300 `tulo`-riviä: vastaukset ja merkitsevien numeroiden määrät täsmäävät (0 poikkeamaa), 0 vastausta rajojen ulkopuolella, 4 rajalla.
-- Lisäksi laskettu 64 000 paria ($x=2{,}00\ldots 9{,}99$, $y=2{,}0\ldots 9{,}9$): 0 rajojen ulkopuolella.
-- Uusi lause on parempi kuin vanha "lähellä vastausta": väli on täsmällinen ehto, ja kokonaisluvuiksi pyöristetty arvio voi poiketa vastauksesta selvästi, kun sivut ovat lyhyitä.
-- Kielet: fi, en ja fi-easy sanovat saman (ensin alaspäin, sitten ylöspäin, kaksi tuloa, vastaus välissä). Yksiköt ja muut ratkaisuvaiheet ovat ristiriidattomia lauseen kanssa.
+- Delta: `osamaara`-variantin rajoitteet t != 50, 60, 70, 80 ja 90 sekä kolme käsin laskettua testiä. Tekstit eivät muuttuneet.
+- Testit omalla laskulla: 99,9 : 51 = 1,959 → 2,0; 399 : 51 = 7,824 → 7,8; 600 : 51 = 11,76 → 12. Kaikki täsmäävät. Myös 87,5 : 61 → 1,4 ja 345 : 73 → 4,7.
+- Paketin kaikki 1200 riviä laskettu omalla skriptillä (Decimal, puolikas ylöspäin): vastauksissa 0 poikkeamaa. `osamaara`-rivien virhearvot (tulo ja käänteisluku) täsmäävät.
+- Yhdelläkään rivillä t ei ole 50, 60, 70, 80 tai 90; t on 51–99 s. Aiemman raportin huomio ajasta 50 s on korjattu.
+- Nopeudet 1,1–12 m/s sopivat kävelijälle, juoksijalle ja pyöräilijälle; rajat 1,0 ja 12 pitävät.
+- Hash sama alussa ja lopussa.

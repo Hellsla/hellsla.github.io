@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8a763eec60666213
+CONTENT-HASH: 188cf1b4ca0e01e2
 
 ## Blocking
 (none)
@@ -8,9 +8,11 @@ CONTENT-HASH: 8a763eec60666213
 (none)
 
 ## Checked
-- Delta review. The packet hides the teacher-approved change of exercises.json, so it was read from the git diff since the last review: mistake feedback on 12 tasks and option figures on L1-06.
-- All mistake values recomputed from the task texts and equal to the file's: L1-01 (1,443; 0,769), L1-02 (15), L1-03 (16,67; 23,33), L1-04 (−0,667), L1-05 (208,3), L1-08 (4,5; 11,5), L2-03 (1; 1,3), L2-04 (2), L2-07 (0,3455), L3-01 (−2,125), L3-03 (0,0625), L3-05 (32). Each feedback names the error that gives its value.
-- L2-07 with my own least-squares slopes: ratio 2,894, answer 2,9.
-- L3-02 (coffee): −1,8 and −0,90 °C/min, ratio 2,0. The last interval's difference, 9 °C, has one significant figure, so "noin 2 kertaa" is right, and the field's 2,0 accepts 2.
-- L1-06 figures: the least-squares line s = 0,551t − 0,08 passes (0,5; 0,2) and (6,5; 3,5), as the description says; pick-most passes the first three points and leaves the other three above it; pick-ends passes the first and last. Each figure matches its option; one correct option.
-- Hash the same at the start and the end.
+- Delta review of the Finnish diff (L3-01 typesetting; L3-05 text, principle and reasonableness check).
+- L3-05: steeper from the lower to the upper edge, gentler from the upper to the lower edge is the right construction for the greatest and least slope; the old "along the edges" did not say this.
+- It agrees with the given points: my least-squares line is s = 0,510t + 0,273, so 0,78 m at 1,0 s and 3,33 m at 6,0 s; the steeper line is 0,23 m below and 0,12 m above it, the gentler 0,17 m above and 0,28 m below it.
+- Both lines have data points on both sides (residual signs computed for all six points).
+- Slopes 0,58 and 0,42 m/s, mean 0,50, half the difference 0,08, so 16 %; the mistake value 32 is the whole difference. Best slope 0,51 is inside the range.
+- The text still says the range is an estimate and no certain limit, as the guardrails ask.
+- L3-01: −0,40 : 0,85 = −0,47 s; the inverted ratio is −2,125.
+- Task, principle and reasonableness check say the same. Hash the same at the start and the end.

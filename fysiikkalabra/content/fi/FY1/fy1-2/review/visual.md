@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2c9d9cbf4fad8831
+CONTENT-HASH: cc9ec59d6a55654e
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] lesson.md Merkitsevät numerot — "Sen voi päätellä tilanteesta.": "Sen" has no clear referent — "Merkitsevien numeroiden määrä päätellään asiayhteydestä."
+- [Minor] inquiry.json Ennuste 1 feedback "Noin 8 minuuttia" — "Mallissa käy toisin: … on mallin mukaan" repeats "malli" — drop "mallin mukaan".
 
 ## Checked
-- batch delta review: stage-selita-390 1–6, fig-1–6-390, sim-390, open-tarkista-1280 1–4; the siirto solution's added digits judged from the diff.
+- batch delta review: fig-1–6-390, fig-row-1280, sim-390 (d < 10^6 km caption), sim-t25/t50/t100-390; feedback and Ennuste 2 wording judged from the diff.

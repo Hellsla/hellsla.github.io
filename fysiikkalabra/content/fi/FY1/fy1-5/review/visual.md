@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f75d6f1222e2b544
+CONTENT-HASH: f587282afdb19400
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: f75d6f1222e2b544
 - none
 
 ## Checked
-- batch delta review: contact-1 sheet and own 390 px render of the changed Pohdinta hook (Astronominen yksikkö): term consistent with the glossary use, nothing clipped.
+- batch delta review: fig-1–9-390, fig-row-1280, sim-390; feedback openings judged from the diff (maths unchanged).

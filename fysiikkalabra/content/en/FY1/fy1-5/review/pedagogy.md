@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 47ad5e6f0e00084e
+CONTENT-HASH: e5d1a5aaf6b13ccd
 
 ## Blocking
 
 ## Polish
-- Feedback "the remaining change in position is proportional to time": "remaining" is left over from "distance"; "this change in position" reads better.
 
 ## Checked
-batch delta review: new Miksi question, positive-direction condition, change-in-position wording in the options and feedback, figure captures.
+- batch delta review: new feedback openers ("in the model ...") fit correct and wrong options, keep each explanation of the misconception, and are clear in this language; no new disclosure.

@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3b65190b8f3ecf3c
+CONTENT-HASH: c96aaa6921771998
 
 ## Blocking
 
 ## Polish
-- inquiry.json:97 — "Neljä suuruusluokkaa on vasta Neptunuksen radan ja lähimmän tähden etäisyyden luokkaa" is garbled — "Neljä suuruusluokkaa on vasta ero Neptunuksen radan säteen ja lähimmän tähden etäisyyden välillä, ja Linnunrata on vielä paljon suurempi."
-- inquiry.json:124 (also exp-2, exp-3 intros) — the text says *Kirjaa mittaus*, but the button reads "Kirjaa" — "Paina *Alkutila* ja sitten *Kirjaa*."
-- inquiry.json:18 — the hook gives the proton diameter, so Ennuste 1 (atom vs. its proton nucleus) can be computed rather than predicted — use another smallest size in the hook (e.g. the quark upper limit).
-- inquiry.json:267 — how sizes can be known, the direct answer to the Miksi question, is only in an optional box — add one sentence to "Fysiikka rakentaa malleja ja testaa ne" in lesson.md: sizes too small or large to see are inferred indirectly from measurements with a model.
-- inquiry.json:544 — the criterion "ero 5 tarkoittaa satatuhatkertaista" assesses something the prompt does not ask — "Havainnollistan esimerkillä, että esimerkiksi ero 5 tarkoittaa satatuhatkertaista kokoa."
+- inquiry.json:97 — "Neljä suuruusluokkaa on vasta Neptunuksen radan ja lähimmän tähden etäisyyden luokkaa" is garbled — "Neljä suuruusluokkaa on vasta ero Neptunuksen radan koon ja lähimmän tähden etäisyyden välillä, ja Linnunrata on vielä paljon suurempi."
+- inquiry.json:58 — "suuruusluokkaa suurempi" is used before the theory explains it — add "Yksi suuruusluokka tarkoittaa kymmenkertaista kokoa." (fi-easy already does).
+- inquiry.json:506 — "se on eksponenttien erotus ylhäällä" is unclear — "ja sen eksponentti on eksponenttien erotus: $10^{8-3} = 10^{5}$."
+- inquiry.json:18 — the hook gives the proton's size, so prediction 1 can be calculated instead of predicted — use another smallest size in the hook.
+- inquiry.json:544 — the prompt does not ask about "ero 5" or rounded sizes (line 546) — word the criteria to what is asked.
 
 ## Checked
-- Learning path follows from the prerequisites; both slot goals and the opening question's three parts are covered.
-- Predictions precede evidence; wrong-option feedback repairs the misconception; exp-1 and exp-2 readings can refute them.
-- The zoom simulation serves the scale goal; its text is in closed boxes and the readout repeats the small 390 px canvas labels.
-- Theory figures sit by their paragraphs and are legible at 390 and 1280 px.
-- Worked example staged in seven steps, followable.
-- Checks use misconception-based distractors; numeric solution complete.
-- Exit ticket tests interactions and model testing.
-- Core path is short; extras are optional; workload fits one lesson.
-- Exercise set not judged (reviewed apart).
+- Full read; both slot goals and the opening question are answered in one lesson's workload (extras optional).
+- Predictions precede evidence and the recorded n values can refute them; option feedback, including the new 'this is what happens in the model' wording, repairs or names evidence.
+- Sim change: the object named in the readout now keeps its canvas label; 390 px captures legible, readout repeats the small labels.
+- Theory figures sit by their paragraphs and are legible in the captures opened.
+- Worked example is staged and followable.
+- Checks use misconception-based distractors, numeric solutions are complete, exit ticket tests the core idea.

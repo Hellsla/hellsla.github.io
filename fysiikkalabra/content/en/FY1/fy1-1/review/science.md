@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: b2aa067f18c60bbd
+CONTENT-HASH: 9921ce3544babd63
 
 ## Blocking
+None
 
 ## Polish
-- lesson.md:248 — the aria-label of the object-types figure says "each step is a tenfold size", but its ticks are a hundredfold apart (10⁴, 10⁶, 10⁸ …) — write "each tick interval is a hundredfold size" (the Finnish label in figures.json:35 has the same claim).
-- inquiry.json:278 — "a proton is not larger than the wavelength of light" is true but hides the reason: the proton is about 10⁸ times smaller than the wavelength — write "a proton is far smaller than the wavelength of light".
+- lesson.md:343 and lesson.md:346 — "between particles" the electromagnetic interaction is stronger than gravity: true for charged particles only; the list above gives the condition — "between charged particles".
+- figures.json:35 — the object-types aria-label says each step is a tenfold size, but the ticks are a hundredfold apart — "each tick interval is a hundredfold size".
+- figures.json:23 — a pea of about 5 mm; 200 m and the lesson's hydrogen values give about 3 mm — "a few millimetres".
+- inquiry.json:278 — "a proton is not larger than the wavelength of light" understates the reason — "far smaller than".
+- inquiry.json:548 — "and the other way round" would make the Milky Way a fraction of a pixel when the atom fills the picture — say it would not fit.
 
 ## Checked
-- Recomputed from the task data in one script: atom/proton 6.47·10⁴, Sun/Earth 109, Sun/neutron star 5.79·10⁴, Earth's diameter 12 732 km and its mistake values, exponent midpoint −4; all agree with lesson-answers.py and inquiry.json.
-- Magnitudes: event horizon of Sgr A* 2.54·10¹⁰ m for 4.3 million solar masses, universe 93 billion ly, 120 AU = 1.8·10¹³ m, Oort cloud 10⁵ AU = 1.5·10¹⁶ m, proton electric/gravity ratio 1.2·10³⁶.
-- Experiments 1–3, from the sim.js data: initial views give water molecule, Earth and universe as nearest; every menu jump lands on its own object; n = −10, −15, −18, 7, 9, 13, 21, 27, −35, −4 as the questions need.
-- Neptune–Milky Way eight orders holds for both the radius and the diameter of the orbit.
-- Simulation: drawn width d/W·560 px is the stated model; rounding, upper limits, enlarged nuclei and dots, and the event horizon as a boundary are all said.
-- Figures: marker positions on the three axes recomputed, to scale; stadium/pea ratio 4·10⁴; schematic figures say so.
-- Interactions figure: force on Earth points to the Sun, nucleus and electron attract, beta-minus products right.
-- Every choice task has exactly one correct option; the feedback's physics and numbers are right.
-- Exit ticket, summary and model answers agree with the theory; scope stays qualitative as the FY1 notes require.
+- Compared with the Finnish in full: same claims and conditions; a script found no difference in numbers, answers, tolerances or correct options.
+- All lesson and inquiry numbers recomputed in one script with own formulas: 6,47·10⁴; Δn 5 and 8; midpoint −4; 12 732 km; 57 917; all mistake values. They agree with lesson-answers.py.
+- Astronomical values: Sgr A* horizon 2,54·10¹⁰ m from 4,3·10⁶ solar masses, 93 billion ly, 120 AU = 1,8·10¹³ m, Sun/Earth 109, proton–proton force ratio 1,2·10³⁶.
+- Simulation change: only label selection changed; the filter cannot empty the list, and sizes, positions and simState are untouched.
+- Run in the browser at 360 and 1280 px: each of the 43 menu jumps makes its own object the nearest one, its English name label is shown, no labels overlap or leave the canvas, no page errors.
+- Experiments: the initial states −9, 7.7 and 27.5 give water, Earth and the universe; n = −10, −15, −18, 7, 9, 13, 21, 27, −35 and −4 as the questions need.
+- Changed texts (model feedback of both predictions, "exponent of the view width", shortened reasonableness check): right; L is an exponent, not an order of magnitude (10^7,7 is of the order 10⁸).
+- Every choice task has exactly one correct option; distractors, feedback, solutions and model answers are right.
+- Structure of matter, astronomical structures and the four interactions are qualitative and inside the FY1 scope notes; exit ticket and summary agree with the theory.

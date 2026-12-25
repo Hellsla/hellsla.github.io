@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bccd221fb9e5ba0b
+CONTENT-HASH: fc743feab16724c4
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:223 (repeated; older text) — "The program chooses the line" has no program introduced before it — "A calculator or spreadsheet program chooses".
+(none)
 
 ## Checked
-batch delta review: small deviations at the smallest $d$ that roughly cancel are the right ground for a good fit; the criterion now agrees with the theory (the point count alone is not enough) and with the model answer, and stays distinct from the experiment 3 criterion (systematic pattern although $d$ is smallest).
+- batch delta review: the three experiment intros now say to record the simulation readings instead of measurements, which is right, because the student reads a model fit and measures nothing. Initial values, locked quantities, the varied parameter, the key d and min 3 in inquiry.json agree with the intros. The minimum of d is still among the readings asked for. No number, option or feedback changed. Hash the same at the start and the end.

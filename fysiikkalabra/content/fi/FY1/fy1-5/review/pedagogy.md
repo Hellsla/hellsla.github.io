@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f75d6f1222e2b544
+CONTENT-HASH: f587282afdb19400
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: "Astronominen yksikkö" is the right term, its explanation follows at once, and it matches the fy1-1 solutions.
+- batch delta review: new feedback openers ("in the model ...") fit correct and wrong options, keep each explanation of the misconception, and are clear in this language; no new disclosure.

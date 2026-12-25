@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: badc3c71dad2ca2f
+CONTENT-HASH: e28c2d1d159b4e71
 
 ## Blocking
 - none
@@ -8,7 +8,7 @@ CONTENT-HASH: badc3c71dad2ca2f
 - none
 
 ## Checked
-- batch delta review: hash-current sim-390, exp-1-390, stage-sovella-390-3/4, all fig-390, fig-row-1280, theory-1280-1/3/4 and own 390 px captures of the two changed Esimerkki prompts; new paragraphs and changed wording render cleanly. The Maan koko solution was judged from the diff only.
+- batch delta review: sim-390, sim-t25/t50/t100-390, sim-1280 (the nearest object keeps its label, nothing clipped), fig-1…10-390, fig-row-1280, open-ennusta-1280; the changed feedback openings judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

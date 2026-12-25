@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: b2aa067f18c60bbd
+CONTENT-HASH: 9921ce3544babd63
 
 ## Blocking
 
 ## Polish
-- inquiry.json:58 — "orders of magnitude" is used in both predictions before the theory defines it; a first-time student may not know the term. — Write "By how many orders of magnitude (factors of ten) is the atom larger than its nucleus?"
-- inquiry.json:18 — the hook gives the proton's size just before prediction 1, which gives the atom's size and says the nucleus is a proton, so the answer can be calculated rather than predicted. — Use a different smallest size in the hook (for example the Planck length).
-- inquiry.json:544 — the explain check's prompt does not ask about "a difference of 5", nor about rounded sizes (line 546). — Drop "and whose sizes are rounded", and word line 544 as "a difference of n means a 10^n-fold difference".
-- lesson.md:67 — "the factor" is not named when scientific notation is introduced. — "If the factor a in a · 10^n is below about 3, ..."
+- inquiry.json:58 — "orders of magnitude" is used before the theory defines it — add "One order of magnitude means a tenfold size." (the fi-easy version does).
+- inquiry.json:18 — the hook gives the proton's size, so prediction 1 can be calculated instead of predicted — use another smallest size in the hook.
+- inquiry.json:506 — "it is the difference of the exponents in the superscript" is unclear — "and its exponent is the difference of the exponents: $10^{8-3} = 10^{5}$."
+- inquiry.json:544 — the prompt does not ask about "a difference of 5" or rounded sizes (line 546) — word the criteria to what is asked.
 
 ## Checked
-- Path: the opening question (matter, Earth's address, powers of ten) is answered by the sim, theory and reflection; 27-(-15)=42 and 27-(-35)=62 agree.
-- Both predictions are arguable and can be refuted by the recorded n values; reveal row counts match the experiment instructions.
-- The optional midpoint experiment links a calculation to an object found in the model.
-- Worked example is staged, one step per stage, and followable.
-- Theory figures sit by their paragraphs and are legible at 390 and 1280 px.
-- Distractor feedback in the predictions and checks names the specific misconception; numeric tasks have hints, mistake feedback and full solutions.
-- Exit ticket tests the strong interaction and the testing of models.
-- Sim controls and readout are understandable at 390 px; usage and assumptions sit behind closed boxes.
-- English reads clearly at the students' level; glossary.json still lacks "observable universe" (noted in the packet).
-- Workload: theory is dense, but extras are marked optional or "extra information".
+- Full read; both slot goals and the opening question are answered in one lesson's workload (extras optional).
+- Predictions precede evidence and the recorded n values can refute them; option feedback, including the new 'this is what happens in the model' wording, repairs or names evidence.
+- Sim change: the object named in the readout now keeps its canvas label; 390 px captures legible, readout repeats the small labels.
+- Theory figures sit by their paragraphs and are legible in the captures opened.
+- Worked example is staged and followable.
+- Checks use misconception-based distractors, numeric solutions are complete, exit ticket tests the core idea.
+- Translation matches the Finnish; the new nearest-star feedback reads more clearly than the Finnish.

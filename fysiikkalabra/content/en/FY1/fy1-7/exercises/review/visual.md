@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 64717e3cb317e72c
+CONTENT-HASH: 4271affdba06417c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] L1-01 wrong-answer feedback: the unit "g/cm³" is plain text; set it as $\text{g/cm}^3$.
+- [Minor] 7-25 solution: the new $40\,\text{cm}^3$ remark follows the aluminium calculation. Placing it right after the significant-figures sentence would keep the precision reasoning together.
 
 ## Checked
-- Render at 360: card 7-13 solution (the changed one-significant-figure sentence) wraps cleanly.
-- No KaTeX errors; also looked at card 7-19 at 360 (unchanged), no visible clipping.
+- Own 360 px renders of the current preview, hints/solutions open: card 7-25 (task and solution); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

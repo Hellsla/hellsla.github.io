@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f75d6f1222e2b544
+CONTENT-HASH: f587282afdb19400
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json:18 (repeated; older text) — the distance can be given ”mille tahansa päivälle”, which the constant-speed model does not support without limit — write ”vuosiksi eteenpäin”.
+(none)
 
 ## Checked
-batch delta review: only the unit's name changed; "astronominen yksikkö" is the term of the lesson and fy1-2, and AU as roughly the Earth–Sun distance is right.
+- batch delta review: only the openings of the prediction feedback changed. Recomputed: s = 2,0 m/s · t gives 4,0 m and 8,0 m; s = 6,0 m + 2,0 m/s · 4,0 s = 14 m; from 10 m at 2,0 s two seconds add 4,0 m. Each prediction has one correct option, its feedback confirms it, and each wrong option's feedback says why it is wrong. "In the model" is the right source for the claims, and real scatter is still kept apart from the exact model values. Hash the same at the start and the end.

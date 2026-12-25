@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1cfed6ebeda5cd54
+CONTENT-HASH: e9b128db8ee23f0c
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, Significant figures — "a power of $1500\,\text{W}$" reads like "power of ten" in this chapter — write "a power rating of $1500\,\text{W}$".
+- [Minor] inquiry.json, Prediction 1 first distractor: "In the model, something different happens: on 1 January 2026, according to the model, ..." names the model twice. Delete "according to the model,".
+- [Minor] inquiry.json, Prediction 2 distractors: "something different happens" suits a question about units poorly. Use "The model shows otherwise:".
 
 ## Checked
-- batch delta review: contact-1, stage-selita-390 1–6, open-tarkista-1280 1–4, fig-row-1280.
+- batch delta review: sim-390, sim-1280, t25/t50/t100, stage-ennusta-390, fig-1..6-390, fig-row-1280.

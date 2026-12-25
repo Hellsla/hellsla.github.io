@@ -1,11 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: 2c9d9cbf4fad8831
+VERDICT: FAIL
+CONTENT-HASH: cc9ec59d6a55654e
 
 ## Blocking
-None
+- inquiry.json:124, 235, 236, 241 — **A, wrong definition.** Light travel time is called a third unit of distance: "kolmessa yksikössä: 10⁹ km, AU ja sekunnit", "kolmella eri yksiköllä", and the model answer "luvut ovat eri, koska yksiköt ovat eri … yksikön paikalle voi aina kirjoittaa sen arvon toisessa yksikössä". A second is a unit of time; an AU cannot be replaced by 499 s. Contradicts lesson.md (t = s/c) and line 444; criterion 241 credits only the unit swap — :124 "kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina"; :235 "kolmella eri tavalla"; :236 "Kilometri ja AU ovat pituuden yksiköitä, joten yksikön paikalle voi kirjoittaa sen arvon toisessa yksikössä. Valon kulkuaika on eri suure, aika. Se saadaan jakamalla matka valon nopeudella."; :241 add the division by c.
+- inquiry.json:106 — **A, same error**: "matka ja suure pysyvät samana, mutta lukuarvo muuttuu yksikön mukana", where 3340 s is a time — "matka pysyy samana, mutta lukuarvo riippuu esitystavasta". Its approved opener stays.
 
 ## Polish
-None
+- inquiry.json:19, 259, 443, 444 (end), and the hero's alt text — the same loose "unit"; "way of writing" would match prediction 2.
+- inquiry.json:124 — "n = 8,00" is not in the slider's caption, which reads d = 10^8,00 km.
+- inquiry.json:154 — quotes 3340 s "in the table", which prints 3336.
+- inquiry.json:62, 71, 236 — 142,2 AU; the sim prints 142.
+- inquiry.json:69 — "tens of hours" for 19.7 h; "about 20 hours".
 
 ## Checked
-batch delta review: 4,8416·10⁸ km : 1,496·10⁸ km = 3,236; 5,7895·10⁷ km → 193,11 s → 3,219 min, all recomputed. The significant-figure text (1500 W two, 230 V three from context, 10 min exact) follows the guardrail; johdannaissuure, johdannaisyksikkö and kerrannaisyksikkö are used correctly and agree with the exercise feedback on the newton and volume.
+- Recomputed: Neptune 4.503·10⁹ km, 4.17 h; Mercury 3.22 min; 3.236 AU/a; Saturn 79 min; mistake values.
+- Voyager model: table rows, 1.1.2026, 15.2.2026; solar slowing 0.08 km/s.
+- Sim fix run in the preview: d < 10⁶ km at the Sun, 10^6,00 at n = 6; view follows Voyager on a date change, otherwise stays.
+- koe-1 gives 33.36, 333.6, 3335.6 s; koe-2 142.2 and 155.1 AU, 19.7 and 21.5 h.
+- Prediction 2's new wording is right; every choice has one correct option; feedback openers change no physics.
+- Theory (SI, prefixes, km², significant figures), figures, light pulse.

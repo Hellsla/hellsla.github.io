@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fd820c660afd6d7a
+CONTENT-HASH: f1904df5d2cfb4ff
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] 4-23 data table (outside this delta): the caption is squeezed to the narrow table width and breaks almost word by word at 360 px. Let the caption use the box width.
 
 ## Checked
-- Fixed: L3-01 feedback (card 4-19) now sets $s = 0$ as maths.
-- Renders at 390/360 with solutions open and feedback triggered: cards 4-19, 4-3 (390), 4-1 (360), 4-23 with the three-lines figure (390).
-- No overflow or KaTeX errors at 360/390.
+- Own 360 px renders of the current preview, hints/solutions open: card 4-23 (task and whole solution, with figure); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 69a903dcb2a9a0aa
+CONTENT-HASH: 6d06eeab04bc0a7a
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi-easy/FY1/fy1-8/exercises/exercises.json:199 (L1-10, mistake feedback) — "että virhe on enintään $5\,\%$" uses virhe for the uncertainty; the task and the guardrails keep the terms apart — "että epävarmuus on enintään $5\,\%$" (teacher-approved text: needs a new approval).
-- content/fi-easy/FY1/fy1-8/exercises/solutions.md:38 (L1-04) — the bracket "(kaksi, jos ensimmäinen numero on 1)" splits the reason — put the rule in its own sentence.
-- content/fi-easy/FY1/fy1-8/exercises/solutions.md:207 (L1-10) — the check still writes $4{,}0\,\text{s}$ where Sijoitus now has $4\,\text{s}$ — use the same form.
+- solutions.md:178 (L3-04) — the field now accepts 4, but the answer gives only about 3,8 — add that 4 is also accepted, because the difference 0,04 s has one significant figure.
 
 ## Checked
-- Delta only; hash the same at start and end.
-- L1-04: $0{,}4/2=0{,}2\,\text{cm}$; the added rule agrees with the lesson.
-- L2-01 ($2{,}5\,\%$) and L3-01 ($0{,}033\,\text{m/s}$): only the note on the answer field was removed; values and rounding hold.
-- Swapped-axes task: the slope $3{,}3$ is $1/v$ with $v=0{,}30\,\text{m/s}$; the new sentence no longer contradicts the explanation before it.
-- L3-04: $0{,}15/0{,}04=3{,}75$; the difference has one significant figure, so "suhde on karkea" is right.
-- L1-10: $t_\text{min}=0{,}2/0{,}05=4\,\text{s}$, $343{,}4\cdot4=1373{,}6\,\text{m}$, rounded up to $1{,}4\,\text{km}$ as a lower limit must be.
-- exercises.json is a teacher-approved text change; its mistake values were still recomputed and agree.
+- Delta review of the easy Finnish diff: the tolerances of L2-07 and L3-04.
+- L2-07: tolerance 4 % accepts 0,288–0,312 m/s. My least-squares slope is 0,2995 m/s, and through the origin 0,3005 m/s; a line read by eye can give 0,29 or 0,31, so the width suits a graph reading. The inverse 3,3 stays outside.
+- L3-04: 0,15 : 0,04 = 3,75; tolerance 7 % accepts 3,49–4,01, so 3,8 and the one-figure 4 pass. The difference 0,04 s has one figure and the solution calls the ratio rough, so the width is justified.
+- L3-04: the inverted ratio 0,267 stays far outside.
+- answers.py still gives 0,3 and 3,75; answers, units, data and solutions are unchanged.
+- Hash the same at the start and the end.

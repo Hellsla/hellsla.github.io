@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6eae09530dc386d7
+CONTENT-HASH: 3fc376da4d08e817
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] inquiry.json Koe 1 intro — "kerran, kun …, sekä sen molemmin puolin" is elliptical — "kun suora on mielestäsi parhaimmillaan sekä kun kulmakerroin on sitä pienempi ja suurempi".
 
 ## Checked
-- batch delta review: contact-1 sheet and own 390 px render of the changed self-assessment criterion (kumoavat toisensa): clear, d set as maths, nothing clipped.
+- batch delta review: fig-1–9-390, fig-row-1280, sim-390, exp-koe-1–3-390 (new intros).

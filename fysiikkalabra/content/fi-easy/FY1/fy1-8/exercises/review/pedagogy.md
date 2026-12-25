@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 69a903dcb2a9a0aa
+CONTENT-HASH: 6d06eeab04bc0a7a
 
 ## Blocking
-- none
 
 ## Polish
-- exercises/solutions.md:38 — "yksi merkitsevä numero (kaksi, jos ...), koska epävarmuus ilmoitetaan yhdellä numerolla" contradicts itself — write "yksi merkitsevä numero, koska epävarmuus ilmoitetaan yhdellä numerolla (kahdella vain, jos ensimmäinen numero on 1)."
 
 ## Checked
-- L2-01 and L3-01: after removing the acceptance sentence, the tolerances still accept the rounded 3 % and 0,03 m/s.
-- Other solution rewordings and the 4 s substitution are followable.
-- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.
+- Delta only: tolerances 0.04 (toy car, 0.3 m/s) and 0.07 (ratio 3.75, so 4 is accepted) allow sensible graph readings and rounding.
+- No listed mistake value falls inside the widened ranges.

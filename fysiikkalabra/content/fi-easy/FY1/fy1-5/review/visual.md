@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5174cc36211f0cc1
+CONTENT-HASH: f0fb3f4273db4f0c
 
 ## Blocking
 - none
@@ -8,7 +8,7 @@ CONTENT-HASH: 5174cc36211f0cc1
 - none
 
 ## Checked
-- batch delta review: changed Pohdinta hook ("Astronominen yksikkö") at 360 px (own element render), fy1-5-fig-row-1280; text natural, maths typeset, nothing clipped.
+- batch delta review: sim-390, fig-1…9-390, fig-row-1280, open-ennusta-1280; the changed feedback openings judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

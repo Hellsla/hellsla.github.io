@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0db41cd3e6925d6c
+CONTENT-HASH: 6444361d3e3ff0c6
 
 ## Blocking
+(none)
 
 ## Polish
+- solutions.md:200 (L3-04) — the deviation at 0,10 s is written "≈ 5 %", but the criterion is "more than 5 %" and the answer says it is exceeded — write 5,2 % (0,981 and 0,93 m/s; with the rounded 0,98 it is 5,1 %), so that the reader sees the limit crossed.
+- exercises.json:497 (L3-04), from the earlier report — the mistake values 37,9135 and 163,758 use the ball's 3,93 m/s; the model's 3,924 m/s gives 37,97 and 163,4. The tolerance covers both.
 
 ## Checked
-- L3-05: slope 19.6 : 2.00 = 9.8 m/s² and t₀ = 0.65 s − 0.50 s = 0.15 s. The new reason (decimal places decide in a difference) is right and better than the old one.
-- Order-of-magnitude task: 9.81 · 2.0 = 19.62 m/s, mantissa 1.96 below 3, so 10^1 m/s; the boundary now has its source.
-- L2-07: speeds 2.00 and 4.50 m/s, g = 2.50 : 0.255 = 9.82 m/s². The reworded clock sentence (midpoint of the blocking interval) is exact for constant acceleration.
-- L3-04: (3.924 − 1.49) : 3.924 = 62.0 %.
-- All wrong-answer values in the set's `mistakes` were recomputed from the task data in one script: each follows from the error its feedback names, and none lies inside the tolerance of the right answer.
-- Hash with --exercises --lang en the same at the start and the end.
+- Delta review of the English diff (L1-07 option, L2-01 and L3-05 typesetting, L3-04 criterion).
+- L3-04: the 5 % criterion is now in the task, so the question has one answer. Deviations from 9,81 m/s² · t: paper 0,1 % at 0,05 s, 5,2 % at 0,10 s, 17,8 % at 0,15 s and growing; ball at most 0,6 % in every row.
+- L3-04: (3,924 − 1,49) : 3,924 = 62,0 %.
+- L1-07: the old option (9,8 m farther each second) was a true statement about the distances of successive seconds; the new one (9,8 m every second) is plainly wrong, and its feedback fits. One correct option.
+- L2-01: 12,0 : 9,81 = 1,22 s; the product is 117,72.
+- L3-05: 7,5, 8,9, 9,2 and 9,8 m/s², t₀ = 0,15 s, unchanged.
+- Hash the same at the start and the end.

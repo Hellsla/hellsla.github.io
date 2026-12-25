@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: b2aa067f18c60bbd
+CONTENT-HASH: 9921ce3544babd63
 
 ## Blocking
 
 ## Polish
-- [Minor] review/shots/fy1-1-stage-selita-390 (nested-boxes figure) — the full-screen button covers the "10^27 m" label at 390 px; the size is also in the text and full screen shows it, so it may wait — shared component: keep the button clear of labels.
+- [Minor] inquiry.json, correct-choice feedback of Predictions 1 and 2: "This is exactly what happens in the model" introduces fixed sizes, where nothing happens. Use "These are the values in the model:".
 
 ## Checked
-- batch delta review: contact-1, stage-selita-390 1–8, stage-sovella-390, exp-1..3-390, fig-7-390, fig-10-390, fig-row-1280.
+- batch delta review: sim-390, sim-1280, t25/t50/t100, open-ennusta-1280-1, fig-1..10-390, fig-row-1280.

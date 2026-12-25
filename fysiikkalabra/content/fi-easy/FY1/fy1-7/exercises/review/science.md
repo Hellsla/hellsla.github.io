@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 54bca9c9cc066465
+CONTENT-HASH: a0f516482d1a093e
 
 ## Blocking
 (none)
@@ -8,7 +8,10 @@ CONTENT-HASH: 54bca9c9cc066465
 (none)
 
 ## Checked
-- Delta review of the diff in the packet (L2-03).
-- 89.0 g : 10 cm³ = 8900 kg/m³; a 2 ml reading error is 20 % of 10 ml (volumes 8 and 12 ml give 11 100 and 7400 kg/m³), so trusting only one significant figure, about 9·10³ kg/m³, is a fair statement.
-- The sentence no longer calls 9·10³ kg/m³ a precision; the keyed answer and the copper comparison are unaffected.
+- Delta review of the easy Finnish diff (L3-05, the added sentence on 40 cm³).
+- (520 − 270) g : 6,26 g/cm³ = 39,94 cm³; two figures give 40 cm³.
+- The condition is right: an integer's trailing zero is usually not significant, so 520 g may be read with two figures; ±10 g in the mass gives 38,3–41,5 cm³.
+- The field accepts 38,7–41,1 cm³ (3 %), so 40 is accepted as the solution says; the mistake value 58,04 stays outside.
+- The keyed answer still rests on the stated exact values, and the added sentence is conditional, so the two do not contradict each other.
+- Aluminium 60,1 cm³ and the mass check 357,5 g + 162,3 g = 519,8 g are unaffected.
 - Hash the same at the start and the end.

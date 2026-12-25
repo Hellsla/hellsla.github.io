@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fc0afad59db416a0
+CONTENT-HASH: a437da699268af99
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: fc0afad59db416a0
 (none)
 
 ## Checked
-batch delta review: small deviations at the smallest $d$ that roughly cancel are the right ground for a good fit; the criterion now agrees with the theory (the point count alone is not enough) and with the model answer, and stays distinct from the experiment 3 criterion (systematic pattern although $d$ is smallest).
+- batch delta review: the three experiment intros now say to record the simulation readings instead of measurements, which is right, because the student reads a model fit and measures nothing. Initial values, locked quantities, the varied parameter, the key d and min 3 in inquiry.json agree with the intros. The minimum of d is still among the readings asked for. No number, option or feedback changed. Hash the same at the start and the end.

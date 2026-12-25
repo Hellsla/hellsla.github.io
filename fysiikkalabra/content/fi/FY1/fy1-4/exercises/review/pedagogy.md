@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8a763eec60666213
+CONTENT-HASH: 188cf1b4ca0e01e2
 
 ## Blocking
 
 ## Polish
+- content/fi/FY1/fy1-4/exercises/exercises.json:570 — "sarjan alussa ... sarjan lopussa" packs four positions and "sarja" is undefined in the task — "Jyrkempi suora vedetään vasemmalta kaistan alareunasta oikealle kaistan yläreunaan ja loivempi päinvastoin."
 
 ## Checked
-- Delta only: coffee-cooling answer and the teacher-approved text and figure changes.
-- "noin 2 kertaa (laskimella 2,0)" with the one-figure difference as the reason is followable; the field still accepts it.
-- The conclusion that one line does not fit is unchanged.
+- Delta only: the new wording says how to draw the steeper and gentler line; it agrees with the given points and the data, and with Periaate and Järkevyys.
+- "s = 0" in maths in the feedback is fine.
+- No new disclosure: the line points were already given.
