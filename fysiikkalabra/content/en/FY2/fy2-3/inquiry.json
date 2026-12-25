@@ -261,7 +261,7 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Conclusion: power and time",
-      "prompt": "Write, based on the readouts of the simulation and the graph: why can a $10\\,\\text{W}$ lamp transform more energy than a $1800\\,\\text{W}$ hair dryer? How do power and time together determine the energy transformed?",
+      "prompt": "Write, based on the readouts of the simulation and the graph: why can a $10\\,\\text{W}$ lamp transform more energy than a $1800\\,\\text{W}$ hair dryer? How do power and time together determine the energy transformed? Also say whether the numbers are model values or measured results.",
       "model": "Power tells how much energy is transformed per second: $1800\\,\\text{J}$ for the dryer and $10\\,\\text{J}$ for the lamp. The energy transformed is power times time, so a small power is enough when there is a lot of time. In the experiment the dryer transformed $540\\,\\text{kJ}$ in five minutes, and the energy of the lamp was equal when $t_\\text{B} = 900\\,\\text{min} = 15\\,\\text{h}$. With a longer usage time the lamp transforms more: in a day $864\\,\\text{kJ}$. In the graph the line of the lamp is gentle because the power is small, but it continues a long way. The numbers are values of the simulation model calculated from rated powers, not measurements.",
       "criteria": [
         "I said in words that power is energy per second.",

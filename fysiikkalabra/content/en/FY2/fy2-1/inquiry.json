@@ -326,7 +326,7 @@
         "exp-2"
       ],
       "title": "Conclusion from the experiments",
-      "prompt": "Write a conclusion based on your experiments: What happened to the potential energy and the kinetic energy? What did friction change? What happened to the total energy? Use the numbers from your tables.",
+      "prompt": "Write a conclusion based on your experiments: What happened to the potential energy and the kinetic energy? What did friction change? What happened to the total energy? Use the numbers from your tables. Also say whether the numbers are model values or measured results.",
       "criteria": [
         "I say that without friction the potential energy and the kinetic energy change into each other and their sum stays the same.",
         "I say that with friction the mechanical energy decreases and the thermal energy increases by the same amount.",

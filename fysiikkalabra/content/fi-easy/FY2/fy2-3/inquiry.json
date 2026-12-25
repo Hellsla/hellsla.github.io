@@ -261,7 +261,7 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: teho ja aika",
-      "prompt": "Kirjoita vastaus simulaation lukemien ja kuvaajan perusteella. Miksi $10\\,\\text{W}$:n lamppu voi muuntaa enemmän energiaa kuin $1800\\,\\text{W}$:n hiustenkuivain? Miten teho ja aika yhdessä ratkaisevat, kuinka paljon energiaa muuntuu?",
+      "prompt": "Kirjoita vastaus simulaation lukemien ja kuvaajan perusteella. Miksi $10\\,\\text{W}$:n lamppu voi muuntaa enemmän energiaa kuin $1800\\,\\text{W}$:n hiustenkuivain? Miten teho ja aika yhdessä ratkaisevat, kuinka paljon energiaa muuntuu? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Teho kertoo, kuinka paljon energiaa muuntuu sekunnissa: kuivaimella $1800\\,\\text{J}$ ja lampulla $10\\,\\text{J}$. Muuntunut energia on teho kertaa aika. Siksi pieni teho riittää, kun aikaa on paljon. Kokeessa kuivain muunsi viidessä minuutissa $540\\,\\text{kJ}$. Lampun energia oli yhtä suuri, kun $t_\\text{B} = 900\\,\\text{min} = 15\\,\\text{h}$. Pidemmällä käyttöajalla lamppu muuntaa enemmän: vuorokaudessa $864\\,\\text{kJ}$. Kuvaajassa lampun suora on loiva, koska teho on pieni. Suora jatkuu silti pitkälle. Luvut ovat simulaation mallin arvoja. Ne on laskettu nimellistehoista, eivätkä ne ole mittauksia.",
       "criteria": [
         "Sanoin, että teho on energia sekunnissa.",

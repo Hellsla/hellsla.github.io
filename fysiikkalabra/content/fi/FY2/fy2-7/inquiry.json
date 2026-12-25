@@ -206,7 +206,7 @@
    "stage": "tutki",
    "type": "explain",
    "title": "Johtopäätös: miksi energia siirretään näin?",
-   "prompt": "Kirjoita aineistojen perusteella: Miksi voimalinjoissa käytetään korkeaa jännitettä? Kuinka suuri osa energiasta häviää sähköverkossa ja kaukolämpöverkossa? Mitä häviölle tapahtuu energiana?",
+   "prompt": "Kirjoita aineistojen perusteella: Miksi voimalinjoissa käytetään korkeaa jännitettä? Kuinka suuri osa energiasta häviää sähköverkossa ja kaukolämpöverkossa? Mitä häviölle tapahtuu energiana? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
    "model": "Sama teho siirtyy korkealla jännitteellä pienemmällä sähkövirralla, ja johdin lämpenee virran kasvaessa. Mallin esimerkissä $10\\,\\text{MW}$:n siirrosta häviää jännitteellä $20\\,\\text{kV}$ $8{,}0\\,\\%$, mutta jännitteellä $400\\,\\text{kV}$ vain $0{,}020\\,\\%$, joten pitkät matkat siirretään korkealla jännitteellä. Suomessa sähköverkon häviö oli vuonna 2024 noin $4\\,\\%$ ja kaukolämpöverkon noin $9\\,\\%$ (Energiateollisuus). Kaukolämmön häviö on suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää ja lämpöä karkaa eristeen läpi koko matkalla. Häviö ei katoa vaan muuttuu lämmöksi ympäristöön, joten energia säilyy, mutta käyttäjä ei saa sitä hyötyyn.",
    "criteria": [
     "Selitin, että korkealla jännitteellä sama teho siirtyy pienemmällä sähkövirralla ja siksi johdin lämpenee vähemmän.",

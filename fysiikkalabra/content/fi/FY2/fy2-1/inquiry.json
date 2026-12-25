@@ -326,7 +326,7 @@
         "exp-2"
       ],
       "title": "Johtopäätös kokeista",
-      "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Mitä tapahtui potentiaalienergialle ja liike-energialle? Mitä kitka muutti? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja.",
+      "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Mitä tapahtui potentiaalienergialle ja liike-energialle? Mitä kitka muutti? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Sanon, että ilman kitkaa potentiaalienergia ja liike-energia muuttuvat toisikseen ja niiden summa pysyy samana.",
         "Sanon, että kitkan kanssa mekaaninen energia pienenee ja lämpöenergia kasvaa saman verran.",
