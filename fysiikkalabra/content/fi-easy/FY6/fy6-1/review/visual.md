@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 99415e4faacf118e
+CONTENT-HASH: e6464e9f9c525492
 
 ## Blocking
-- None.
 
 ## Polish
-- None.
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px captures from preview/fi-easy (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed "Pysähdy" box with its answer and worked-example step 5.
-- No simulation capture reopened: the sim.js change adds only a state field.
+- batch delta review: sim-390, fig-1..9 and fig-13..15-390, fig-row-1280, open-tarkista-1280-2; the changed feedback and solution wording judged from the diff and source.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 9f3abd85fe78d62e
+CONTENT-HASH: d3dbe4e61306d054
 
-Delta over the previous PASS (319b8003295f6f38): only the fy2-k5 tick detail changed, one formula split into two $...$ parts before the ≈ sign for line wrapping; no number or word changed (git diff). Polish items kept; Checked lists the previous review.
+Delta over the previous PASS (9f3abd85fe78d62e): one sentence of the fy2-k7 a solution principle now limits the heat statement to "this chain" (git diff against main). Correct, clearer and matches the task and model answer.
 
 ## Blocking
 - none
@@ -15,6 +15,6 @@ Delta over the previous PASS (319b8003295f6f38): only the fy2-k5 tick detail cha
 - tasks.json fy2-k6 table head 'at $3$' — write '03:00' (carried over).
 
 ## Checked
-- Delta review of the rasti criteria only (diff against main, read against tasks and solutions.md); the rest of the exam not rejudged.
-- k2-k7: each rewritten tick is one observable first-person item and its numbers and reasoning agree with the model answer; the split 2-point criteria (k2 a, k3 a and d, k4 b, k5 a and b, k6 c and d, k7 b and d) can be ticked separately and keep the point totals of the parts.
-- The English is natural first person and matches the fi ticks in meaning.
+- The changed principle line, read against the fy2-k7 a task and its model answer; no answer disclosure, rubric and points unchanged.
+- The rest of the exam not rejudged; captures not reopened (one short sentence in a solution).
+- Hash unchanged at the end.

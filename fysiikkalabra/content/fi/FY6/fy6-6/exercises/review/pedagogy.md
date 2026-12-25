@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a6112170d6291997
+CONTENT-HASH: eb98705cd5d9fcfc
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- exercises/exercises.json:142 — a student who rounds normally gets no explanation for 16 V — add a mistake: value 16, ”Raja-arvo pyöristetään alaspäin, jotta suurin sallittu teho ei ylity.”
+None.
 
 ## Checked
-- L2-03: the shown answer is 15 V (limit rounded down, explained in the solution); the check accepts 15 and 15,8 V and rejects 16 V.
-- The mistake hint (250) still fits.
+- Solution: voltage as electrical energy transformed per coulomb passing through is correct and followable.
+- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
