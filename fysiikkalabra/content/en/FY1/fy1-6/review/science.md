@@ -1,17 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2fca4434c01bfa19
+CONTENT-HASH: fac73ad3a43b71ef
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- lesson.md:34: acceleration is defined with speed, the Formula section uses velocity; say once that they agree in a straight fall downwards.
-- lesson.md:5: the hero picture (and its aria-label) still shows the hammer and the feather at the same height, so it still gives the result before the predictions.
+- inquiry.json, "johtopaatos" model answer — its last lines name only the numbers of experiments 1 and 2 as model values, while the prompt now asks about all the numbers; say "experiments 1–3" there (the opening sentence and the criterion already credit the model, so nothing is wrong).
 
 ## Checked
-- This is a delta review, not a new full review. It judges only the diff since version 1c7204215a688cf8 (PASS), which rests on the full audit in audit-science.md. No page was built and no captures were viewed.
-- lesson.md:3, opening question: no false presupposition; the lesson answers both parts (equal acceleration without air resistance, line 43; air resistance on the feather, lines 55 and 60).
-- inquiry.json:18, hook: the Apollo 15 facts kept are right (1971, Scott, hammer, falcon feather, released together). The home result is right for a fall in air. The hook question is unchanged and is now open.
-- What relied on the removed sentence still holds: the feedback at inquiry.json:231 names the Moon drop as evidence, and the prompt at line 376 and the model answer at line 552 state the equal fall themselves.
-- The recap task after the hook still agrees: 1.4 m : 1.3 s = 1.1 m/s, and a fall of 1.4 m at 1.62 m/s² takes 1.31 s.
-- Everything else, and the other polish items, stands as in the previous report.
+- batch delta review: the only change is one sentence added to the conclusion prompt (whether the numbers are model values or measured results). All three experiments are read from the simulation, so "model values" is the one right answer, and the last criterion says the same. Recomputed: g t = 9.81, 19.62, 29.43 and 39.24 m/s; one drag constant fits both air values at 4.0 s (10.5 m/s for 0.1 kg gives 37.5 m/s for 10 kg). No choice, answer or simulation changed. Hash the same at the start and the end.

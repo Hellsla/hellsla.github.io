@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dd062de7583b9360
+CONTENT-HASH: e59e87ab86a8eb3b
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- exercises.json fy1-5-L2-09, option 10^3 feedback — "36 · 60 ≈ 2 · 10^3" is hours converted to minutes (2160 min), not seconds; say "tunnit on muunnettu minuuteiksi (36 · 60 = 2160) ja luku on luettu sekunneiksi".
-- Reason 4 ("5 m/s") can go with the correct option 10^5; the feedback already says the reasoning is wrong, but one clause such as "vaikka vastaus 10^5 voi sattua oikeaksi" would make the point explicit.
-- Solution "Mallivastaus: Aika saadaan matkasta ja vauhdista. Lasku tehdään vaihe vaiheelta." is filler; could be dropped.
+- exercises/solutions.md:187 — the reason "35 s on annettu kahdella numerolla" rests on a time point the task sets, which is normally treated as exact — write "kaksi merkitsevää numeroa kuten aikavälin alussa 5,0 s ja paikoissa" or give only the rounding.
+- exercises/exercises.json:366 — the 180 m feedback gives a method but does not name the slip — add first "Tämä on juoksijan matka 40 sekunnissa."
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L2-09: 1,3·10^5 s gives 10^5 s; the distractor values are consistent with the rule. Followable; no disclosure.
+- New mistake values recomputed for all listed tasks; feedback fits and does not give the answer.
+- L3-03 runner replaces cyclist consistently in task, solution and figure (figures.py).
+- L2-09 and L1 solution wording changes are followable.
+- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.

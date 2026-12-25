@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b4acc722f340443e
+CONTENT-HASH: 506a9129f10dc83b
 
 ## Blocking
 - none
@@ -8,7 +8,9 @@ CONTENT-HASH: b4acc722f340443e
 - none
 
 ## Checked
-- Delta: cards 2-15, 2-18, 2-20, 2-21 and the pendulum task (hints, solution) rendered open at 390 px: aligned chains, three-decimal values and "Self-assessment b)" clean, nothing clipped.
+- Delta: cards 2-4, 2-19, 2-21, 2-24 rendered at 390 px with solutions open and, where defined, wrong-answer feedback shown.
+- New wording ("lie against the scale", order-of-magnitude boundary sentence, 1.2949 substitution, power-bank reasonableness) wraps cleanly; no KaTeX errors, clipping or overflow.
+- Contact sheet 6 (current captures) for the surrounding layout.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

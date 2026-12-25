@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 067271016e2d6a0d
+CONTENT-HASH: 07113ef43fc4d79d
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json, step `virhe`, correct option's feedback — the distance is called $s$, the prompt calls it $s_\text{min}$ — write $s_\text{min} = 2.4\,\text{m}$.
+(none)
 
 ## Checked
-- batch delta review: 0.60 m/s · 0.2 s : 0.050 = 2.4 m and the student's 0.024 m recomputed; fair-experiment, percentage and hypothesis choices each have one correct option, and the lengthened distractors are still wrong with matching feedback. Hash unchanged at start and end.
+batch delta review: recomputed 1.7/0.42 = 4.05 s, 0.2/4.05 = 4.9 %, 0.50/0.42 = 1.19 s, 0.2/1.19 = 16.8 % (17 %). Calling them calculator values used for comparing with the limit agrees with the lesson's one-figure rounding rule; the conclusions hold.

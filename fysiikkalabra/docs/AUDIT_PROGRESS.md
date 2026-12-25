@@ -8,18 +8,18 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY1-01 | P1 | Suureet ja yksiköt | kesken | | |
-| FY1-02 | P1 | Mittaaminen | kesken | | |
-| FY1-03 | P1 | Mittaaminen | kesken | | |
-| FY1-04 | P1 | Mittaaminen | kesken | | |
-| FY1-05 | P1 | Suoran sovittaminen | kesken | | |
-| FY1-06 | P1 | Graafinen esitys | kesken | | |
-| FY1-07 | P1 | Tasainen liike | kesken | | |
-| FY1-08 | P1 | Tasainen liike, Voyager 2 | kesken | | |
-| FY1-09 | P1 | Putoamiskiihtyvyys | kesken | | |
-| FY1-10 | P2 | Maailmankaikkeuden mittasuhteet | kesken | | |
-| FY1-11 | P2 | Tiheys | kesken | | |
-| FY1-12 | P2 | Oma kokeellinen tutkimus | kesken | | |
+| FY1-01 | P1 | Suureet ja yksiköt | korjattu | fy1-2 lesson, kalvot (B 1027); audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-02 | P1 | Mittaaminen | korjattu | fy1-3 lesson, kalvot; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-03 | P1 | Mittaaminen | jo kunnossa | teoria sanoo jo karkeaksi arvioksi; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-04 | P1 | Mittaaminen | korjattu | fy1-3 lesson; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-05 | P1 | Suoran sovittaminen | korjattu | fy1-4 lesson, kalvot; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-06 | P1 | Graafinen esitys | korjattu | fy1-4 lesson; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-07 | P1 | Tasainen liike | jo kunnossa | FY4-1 selittää s ja x; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-08 | P1 | Tasainen liike, Voyager 2 | korjattu | fy1-5 lesson, kalvot; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-09 | P1 | Putoamiskiihtyvyys | korjattu | fy1-6 lesson, kalvot; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-10 | P2 | Maailmankaikkeuden mittasuhteet | korjattu | fy1-1 lesson, ydinasia/lisätieto; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-11 | P2 | Tiheys | jo kunnossa | teoria ja 7-18; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
+| FY1-12 | P2 | Oma kokeellinen tutkimus | korjattu | fy1-8 inquiry: viittaus fy1-s3:een; audits/2026-12-25-korjauslista/FY1.md | luettu, riippumaton ratkaisu |
 
 ## FY2 (11 kohtaa; tekijä: FY2)
 

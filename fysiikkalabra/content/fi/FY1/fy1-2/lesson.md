@@ -2,7 +2,7 @@
 
 > **Miksi** Voyager 2 -luotaimen etäisyys ilmoitetaan välillä kilometreinä, välillä astronomisina yksikköinä ja välillä valotunteina, vaikka kyse on yhdestä ja samasta matkasta?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: avaruudessa Aurinko vasemmalla ja Voyager 2 -luotain oikealla, välissä katkoviiva ja planeettoja. Viivan alla kolme samanpituista viivainta, joiden jakoviivat ovat eri tiheässä: sama matka kolmella eri yksiköllä." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: avaruudessa Aurinko vasemmalla ja Voyager 2 -luotain oikealla, välissä katkoviiva ja planeettoja. Viivan alla kolme samanpituista viivainta, joiden jakoviivat ovat eri tiheässä: sama matka kolmella eri tavalla." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -37,7 +37,7 @@ Lukuarvo ilman yksikköä ei kerro mitään: 12 voisi tarkoittaa senttimetrejä,
 ```
 
 ### SI-järjestelmä
-Jotta metri olisi sama metri kaikkialla maailmassa, tiedeyhteisö on sopinut yhteisestä yksikköjärjestelmästä, **SI-järjestelmästä**. Sillä on seitsemän perussuuretta, ja jokaiselle on oma perusyksikkönsä. Kaikki muut suureet johdetaan niistä: nopeus on pituus jaettuna ajalla, joten sen yksikkö on $\text{m/s}$, ja pinta-alan yksikkö on $\text{m}^2$.
+Jotta metri olisi sama metri kaikkialla maailmassa, tiedeyhteisö on sopinut yhteisestä yksikköjärjestelmästä, **SI-järjestelmästä**. Sillä on seitsemän perussuuretta, ja jokaiselle on oma perusyksikkönsä. Kaikki muut suureet, **johdannaissuureet**, johdetaan niistä, ja niiden yksikkö on **johdannaisyksikkö**: nopeus on pituus jaettuna ajalla, joten sen yksikkö on $\text{m/s}$, ja pinta-alan yksikkö on $\text{m}^2$.
 
 | Perussuure | Symboli | SI-yksikkö |
 |---|---|---|
@@ -54,7 +54,7 @@ Tällä kurssilla tarvitaan eniten kolmea ensimmäistä. Muut perussuureet tulev
 <figure class="unit-photo"><img src="pics/fy1/nist-4-kibble-balance.webp" alt="Monimutkainen metallinen laite, jossa on telineitä, keloja, johtoja ja tyhjiökammion osia tummaa taustaa vasten."><figcaption>NIST-4-Kibble-vaaka Yhdysvaltain standardi-instituutissa. Kilogramma määritellään nykyään luonnonvakion, Planckin vakion, avulla, ja tällaisella vaa'alla massa voidaan mitata tuon määritelmän mukaisesti.</figcaption></figure>
 
 ### Etuliitteet ja kymmenpotenssit
-Metri sopii huoneen mittaamiseen mutta ei atomille eikä Neptunukselle. Siksi yksikön eteen liitetään **etuliite**, joka on kymmenpotenssin lyhenne: $1\,\text{km} = 10^{3}\,\text{m}$ ja $1\,\text{mm} = 10^{-3}\,\text{m}$. Yleisimmät etuliitteet etenevät tuhannen kertoimen portain (poikkeuksia ovat esimerkiksi senti $10^{-2}$ ja desi $10^{-1}$), ja suuret ja pienet luvut kirjoitetaan kymmenpotenssimuodossa $a\cdot10^{n}$, jossa $1 \le a < 10$ ja $n$ on kokonaisluku. Esimerkiksi Maan ja Auringon etäisyys on $1{,}5\cdot10^{11}\,\text{m} = 1{,}5\cdot10^{8}\,\text{km}$.
+Metri sopii huoneen mittaamiseen mutta ei atomille eikä Neptunukselle. Siksi yksikön eteen liitetään **etuliite**, joka on kymmenpotenssin lyhenne. Näin syntyy **kerrannaisyksikkö**: $1\,\text{km} = 10^{3}\,\text{m}$ ja $1\,\text{mm} = 10^{-3}\,\text{m}$. Yleisimmät etuliitteet etenevät tuhannen kertoimen portain (poikkeuksia ovat esimerkiksi senti $10^{-2}$ ja desi $10^{-1}$), ja suuret ja pienet luvut kirjoitetaan kymmenpotenssimuodossa $a\cdot10^{n}$, jossa $1 \le a < 10$ ja $n$ on kokonaisluku. Esimerkiksi Maan ja Auringon etäisyys on $1{,}5\cdot10^{11}\,\text{m} = 1{,}5\cdot10^{8}\,\text{km}$.
 
 <svg data-fig="prefixes" data-style="house" viewBox="0 0 600 290" role="img" aria-label="Etuliitteet ovat kymmenpotenssien lyhenteitä. Kahdeksan laatikkoa kuvaa kerrointa nano $10^{-9}$, mikro $10^{-6}$, milli $10^{-3}$, ei etuliitettä $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ ja tera $10^{12}$. Nuolten välillä kerroin kasvaa joka askeleella tuhatkertaiseksi. Alimmalla rivillä etuliite on yhdistetty metriin." style="max-width:100%;font-size:24px">
   <rect x="22" y="54" width="52" height="58" rx="8" fill="#d0e6fb" stroke="#727e8a" stroke-width="1.75"/>
@@ -144,9 +144,9 @@ Yksikkö valitaan niin, että lukuarvo on helppo lukea. Luvussa *Fysiikka tietee
 Esimerkiksi vetyatomin halkaisija on $0{,}11\,\text{nm}$ ja protonin $1{,}7\,\text{fm}$. Yksikkö ei muuta kokoa, vain sen kirjoitustapaa. Astronominen yksikkö ja valovuosi eivät ole SI-yksiköitä, mutta ne on määritelty metreinä, joten ne voi aina muuntaa metreiksi.
 
 ### Merkitsevät numerot
-Lukuarvon **merkitsevät numerot** kertovat, kuinka tarkasti suure tunnetaan. Ensimmäisestä nollasta eroavasta numerosta alkaen kaikki numerot, myös desimaaliluvun loppunollat, ovat merkitseviä: $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja $3{,}0\,\text{m}$ kaksi. Kymmenpotenssimuoto tekee tarkkuuden näkyväksi: $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja $3\cdot10^{8}$ yksi. Pelkässä kokonaisluvussa loppunollat voivat olla merkitseviä tai pelkkiä paikanvaraajia: luvusta $384\,400\,\text{km}$ ei näe, onko tarkkuus sata, kymmenen vai yksi kilometri. Kirjoita siksi tarkkuus näkyviin kymmenpotenssimuodossa, esimerkiksi $3{,}844\cdot10^{5}\,\text{km}$ (neljä merkitsevää numeroa).
+Lukuarvon **merkitsevät numerot** kertovat, kuinka tarkasti suure tunnetaan. Ensimmäisestä nollasta eroavasta numerosta alkaen kaikki numerot, myös desimaaliluvun loppunollat, ovat merkitseviä: $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja $3{,}0\,\text{m}$ kaksi. Kymmenpotenssimuoto tekee tarkkuuden näkyväksi: $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja $3\cdot10^{8}$ yksi. Kokonaisluvun loppunollat eivät yleensä ole merkitseviä: teho $1500\,\text{W}$ luetaan tavallisesti kahden merkitsevän numeron arvoksi. Asiayhteys voi kuitenkin tehdä niistä merkitseviä: mittarin lukemassa $230\,\text{V}$ on kolme merkitsevää numeroa. Sen voi päätellä tilanteesta. Tehtävän asettama aikaväli tai lukumäärä, kuten $10\,\text{min}$, on tarkka eikä rajoita tuloksen merkitseviä numeroita.
 
-Tämän kirjan tehtävissä mitatun tai nimellisarvon loppunollat luetaan merkitseviksi, ellei tehtävä toisin sano: luvussa $230\,\text{V}$ on kolme merkitsevää numeroa. Tehtävän asettama aikaväli tai lukumäärä, kuten $10\,\text{min}$, on sen sijaan tarkka eikä rajoita tuloksen merkitseviä numeroita.
+Jos tarkkuuden pitää näkyä itse luvusta, kirjoita se kymmenpotenssimuodossa, esimerkiksi $3{,}844\cdot10^{5}\,\text{km}$ (neljä merkitsevää numeroa).
 
 Kertolaskun ja jakolaskun tulos annetaan niin monella merkitsevällä numerolla kuin epätarkimmassa tekijässä on. Pyöristys tehdään vasta lopuksi, ja tarkoilla luvuilla kuten muunnoskertoimella $1000$ ei ole rajoittavaa vaikutusta. Esimerkiksi $1{,}85\,\text{m}\cdot0{,}92\,\text{m} = 1{,}702\,\text{m}^2$ pyöristetään arvoon $1{,}7\,\text{m}^2$.
 

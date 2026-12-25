@@ -112,7 +112,7 @@
           "feedback": "Nopeus ei ole vakio vaan kasvaa: sen antaa $v = g\\,t$. Luku $9{,}8\\,\\text{m/s}^2$ on nopeuden kasvun suuruus sekunnissa, ei nopeus itse."
         },
         {
-          "text": "Kappale putoaa joka sekunti $9{,}8\\,\\text{m}$ lisää.",
+          "text": "Kappale putoaa joka sekunti $9{,}8\\,\\text{m}$.",
           "feedback": "Kulmakertoimen yksikkö on $\\text{m/s}^2$, ei metri. Se kertoo nopeuden muutoksen eikä kuljetun matkan. Matka kasvaa joka sekunti yhä enemmän, koska nopeus kasvaa."
         },
         {
@@ -189,7 +189,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 117.72, "feedback": "Kerroit nopeuden kiihtyvyydellä. Ratkaise aika yhtälöstä v = gt."},
+        {"value": 117.72, "feedback": "Kerroit nopeuden kiihtyvyydellä. Ratkaise aika yhtälöstä $v = gt$."},
         {"value": 0.8175, "feedback": "Jaoit väärin päin. Tarkista tuloksen yksikkö."}
       ]
     },
@@ -439,7 +439,7 @@
     {
       "id": "fy1-6-L3-04",
       "level": 3,
-      "text": "Kahden kappaleen, pienen pallon ja suodatinpaperin, nopeus mitattiin videolta hetkinä $t$ pudotuksen alusta. Kappaleet päästettiin putoamaan levosta ilmassa.\n\nPiirrä molempien $(t, v)$-kuvaajat samaan koordinaatistoon. Missä kohdin ja miksi malli $v = g\\,t$ lakkaa pätemästä suodatinpaperille mutta ei vielä pallolle? Kuinka monta prosenttia suodatinpaperin nopeus on pienempi kuin mallin antama nopeus hetkellä $0{,}40\\,\\text{s}$?",
+      "text": "Kahden kappaleen, pienen pallon ja suodatinpaperin, nopeus mitattiin videolta hetkinä $t$ pudotuksen alusta. Kappaleet päästettiin putoamaan levosta ilmassa.\n\nPiirrä molempien $(t, v)$-kuvaajat samaan koordinaatistoon. Missä kohdin ja miksi malli $v = g\\,t$ lakkaa pätemästä suodatinpaperille mutta ei vielä pallolle? Malli lakkaa pätemästä, kun mitattu nopeus poikkeaa mallin antamasta nopeudesta yli $5\\,\\%$. Kuinka monta prosenttia suodatinpaperin nopeus on pienempi kuin mallin antama nopeus hetkellä $0{,}40\\,\\text{s}$?",
       "kind": [
         "data",
         "graph",

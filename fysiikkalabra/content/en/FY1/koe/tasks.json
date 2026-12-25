@@ -943,7 +943,7 @@
      "id": "b",
      "kind": "graph",
      "points": 6,
-     "text": "A student measured the thickness $d$ of stacks of different numbers of sheets $N$. The uncertainty of each reading is $1\\,\\text{mm}$. Draw the $(N, d)$ graph of the measurements and fit a line to it. Must the line pass through the origin? Justify your answer.\n\n| $N$ | $100$ | $200$ | $300$ | $400$ | $500$ |\n|---|---|---|---|---|---|\n| $d\\ (\\text{mm})$ | $10$ | $21$ | $30$ | $41$ | $51$ |",
+     "text": "A student measured the thickness $d$ of stacks of different numbers of sheets $N$. The uncertainty of each measured thickness $d$ is $1\\,\\text{mm}$. Draw the $(N, d)$ graph of the measurements and fit a line to it. Must the line pass through the origin? Justify your answer.\n\n| $N$ | $100$ | $200$ | $300$ | $400$ | $500$ |\n|---|---|---|---|---|---|\n| $d\\ (\\text{mm})$ | $10$ | $21$ | $30$ | $41$ | $51$ |",
      "criteria": [
       {
        "key": "graph_axes",
@@ -1010,7 +1010,7 @@
        "points": 1
       },
       {
-       "text": "I divided the reading uncertainty $1\\,\\text{mm}$ by the number of sheets, $500$.",
+       "text": "I divided the thickness uncertainty $1\\,\\text{mm}$ by the number of sheets, $500$.",
        "tag": "experiment",
        "points": 1,
        "detail": "$2\\,\\mu\\text{m}$"

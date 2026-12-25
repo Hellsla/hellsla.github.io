@@ -802,6 +802,7 @@
       "voyager_2": "Voyager 2",
       "malli": "model",
       "etaisyys_n": "Distance $d = 10^{ {{n}} }\\,\\text{km}$",
+      "etaisyys_alle": "Distance $d < 10^{6}\\,\\text{km}$",
       "selite": "One pixel is the diameter of the Moon, $3474\\,\\text{km}$. Bottom bar: distance from the Sun, logarithmic scale.",
       "nakyma": "<strong>Centre of the view:</strong> $d = {{km}}\\,\\text{km} = {{au}}\\,\\text{AU}$, light travels from the Sun to this point in a time $t = {{t}}$",
       "matka": "<br><strong>Path of the light:</strong> $s = {{s}}\\,\\text{km}$, elapsed time $t = {{t}}$, animation speed ${{x}}$ times real time",

@@ -3,7 +3,7 @@
   "slides": [
     {"type": "title", "id": "otsikko", "title": "Tasainen liike: nopeus, paikka ja kuvaajat", "eyebrow": "FY1 · luku 5", "fig": "kalvo/title", "keys": ["**Tasainen liike** ja **nopeus**", "$s = s_0 + vt$", "**$(t, s)$-kuvaaja**"], "notes": "Kysy: miten tiedetään, missä Voyager 2 on tänään, vaikka sitä ei näy millään kaukoputkella?"},
 
-    {"type": "pohdi", "id": "herate", "title": "Missä luotain on ensi vuonna?", "left": [{"p": "Voyager 2 -luotain on yli $20$ miljardin kilometrin päässä Auringosta.", "f": false}, {"p": "Silti sen paikan voi laskea etukäteen mille tahansa päivälle.", "f": false}, {"p": "Mitä laskua varten pitää tietää?"}], "notes": "Kerää ehdotukset: alkupaikka, nopeus, aika. Palataan tähän esimerkissä.", "right": [{"fig": "kalvo/voyager-q", "f": false}], "cols": "c46"},
+    {"type": "pohdi", "id": "herate", "title": "Missä luotain on ensi vuonna?", "left": [{"p": "Voyager 2 -luotain on yli $20$ miljardin kilometrin päässä Auringosta.", "f": false}, {"p": "Silti sen paikan voi ennustaa vuosiksi eteenpäin.", "f": false}, {"p": "Mitä laskua varten pitää tietää?"}], "notes": "Kerää ehdotukset: alkupaikka, nopeus, aika. Palataan tähän esimerkissä.", "right": [{"fig": "kalvo/voyager-q", "f": false}], "cols": "c46"},
 
     {"type": "muistiinpano", "id": "tasainen", "title": "Tasainen liike", "cols": "c46", "left": [{"p": "**Tasainen liike:** liike suoraa pitkin **vakionopeudella**.", "f": false}, {"p": "Kappale kulkee yhtä pitkissä ajoissa yhtä pitkät matkat."}, {"p": "**Nopeus** kertoo, kuinka pitkän matkan kappale kulkee yhdessä sekunnissa."}, {"p": "Yksikkö on metri sekunnissa, $\\text{m/s}$."}], "right": [{"fig": "kalvo/motion", "f": false}], "pen": true},
 
