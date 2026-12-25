@@ -166,7 +166,7 @@ def pipes():
     f.tex(300, 234, r"\text{toinen pää suljettu}", "middle", w=260)
     pipe(294, lambda u: math.cos(math.pi * u / 2), True, (1.0,), r"f_1", r"L = \tfrac{\lambda}{4}")
     pipe(370, lambda u: math.cos(3 * math.pi * u / 2), True, (1 / 3, 1.0), r"f_3", r"L = \tfrac{3\lambda}{4}")
-    f.tex(300, 20, r"\text{ilman siirtymä}", "middle", WAVE, w=260)   # last: the ASETTELU.tsv shifts count the labels
+    f.tex(300, 13, r"\text{ilman siirtymä}", "middle", WAVE, w=260)   # last: the ASETTELU.tsv shifts count the labels
     return f.svg()
 
 
