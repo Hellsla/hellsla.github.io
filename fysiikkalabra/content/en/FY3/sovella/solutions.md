@@ -176,7 +176,7 @@ Energy is conserved: the energy needed for the vaporisation comes from the cooli
 
 **Formula:** $$\begin{aligned} Q_\text{released} &= Q_\text{received} \\ Q_\text{released} &= c m \Delta T \\ Q_\text{received} &= r m_\text{v} \\ c m \Delta T &= r m_\text{v} \\ \dfrac{m_\text{v}}{m} &= \dfrac{c \Delta T}{r} \end{aligned}$$
 **Conversions:** $\Delta T = 117\,{}^\circ\text{C} - 100\,{}^\circ\text{C} = 17\,\text{K}$ and $r = 2.26 \cdot 10^6\,\text{J/kg}$
-**Substitution:** $\dfrac{m_\text{v}}{m} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 17\,\text{K}}{2.26 \cdot 10^6\,\text{J/kg}} = 0.031$
+**Substitution:** $\dfrac{m_\text{v}}{m} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 17\,\text{K}}{2.26 \cdot 10^6\,\text{J/kg}} = 0.032$
 **Answer:** about $3\,\%$ of the water vaporises in an instant. One significant figure is enough, because the heat of the potatoes and the cooker was left out of the calculation. They also cool down and vaporise more water, so the real fraction is slightly larger.
 **Reasonableness:** After part c there is about $1.4\,\text{kg}$ of water, and about $40\,\text{g}$ of it vaporises. That is about $2.4\,\text{mol}$, and as an ideal gas at $100\,{}^\circ\text{C}$ and a pressure of $101\,\text{kPa}$ it takes up a volume of $V = \dfrac{nRT}{p} \approx 70\,\textsf{l}$.
 

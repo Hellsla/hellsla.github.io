@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6867d82480287705
+CONTENT-HASH: 670327df0dfafa55
 
 ## Blocking
 None.
 
 ## Polish
-- s3 c, tick 2 (as in the Finnish): the reason why gauge and absolute differences agree is not asked in the part.
+- tasks.json, s2 d: the answer `value` is still 0.031; 0.03152 rounds to 0.032, as the solution now says. It is not wrong for marking (10 % tolerance, 0.0279–0.0341, and no answer field is shown for so wide a tolerance), but 0.032 would make the two agree. The same in all three languages.
+- s3 c, tick 2 (as in the Finnish): the reason why gauge and absolute differences agree is not asked in the part. Accept the correct 150 bar difference, or ask for the reason.
 
 ## Checked
-- All tasks, ticks and solutions read against the Finnish. By script: the numbers of every string and solution section, and all points, criterion keys, tags, answers, tolerances and links, equal the Finnish.
-- Changes since the last PASS: the s1 intensity sentence (teho pinta-alaa kohti, 800 W/m² on the perpendicular area; matches 400 W and 0,59 in c) and the litre sign in s3 c and d. Both are correct and mean the same as the Finnish.
-- Every numeric answer recomputed from the task data: 237 W, 0,594, 119 W; 117,0 °C, 0,127 kg, 3,15 %, about 70 l of steam; 248 kPa, 10,3 cm³, 14,7 l, 725 l, 36,3 min, 89 min at the surface.
-- The simplified sentences keep the conditions: steam only under the lid, potatoes already hot, same air temperature in tank and lungs.
-- Directions of the assumptions in s1 e and s3 d are right. Diving advice: breathe normally, never hold the breath.
-- The s1 data is marked as calculated from a model. Scope stays in FY3.
+- Delta since the last PASS (6867d82480287705, which is the hash of the committed version): one line, solutions.md s2 d, Substitution, result 0.031 → 0.032. Diff read in full; tasks.json, answers.py and figures.py are unchanged.
+- Recomputed: 4190 · 17 / 2.26·10^6 = 0.03152, which rounds to 0.032. The new value is right and the old one was a rounding error. answers.py gives 0.0315.
+- What the line touches in s2 d still agrees: "about 3 %", the tick's 0.03, about 40 g (43 g), 2.4 mol and about 70 l of steam (74 l). With r = 2.21·10^6 J/kg the fraction is 0.0322, so "the results do not change" holds.
+- With 116–118 °C, which the solution accepts, the fraction is 0.030–0.033, inside the tolerance.
+- s2 a and c, the inputs of d, recomputed: 117.0 °C and 0.127 kg.
+- The other tasks are unchanged and were not reviewed again; the other Polish items are carried over from the previous report.
