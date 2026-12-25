@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment: the amount of greenhouse gases",
-      "intro": "Compare your prediction 1 with the source values. The simulation does not calculate the temperatures; they are given to it ready-made (sources: *Model assumptions*). The picture shows what happens to the thermal radiation. Change the amount of greenhouse gases and record every level: no greenhouse gases, pre-industrial, early-2020s and double carbon dioxide. At the level $0\\,\\text{ppm}$ water vapour and methane have also been removed from the atmosphere. At each level wait until the thermometer has settled, and watch what happens to the thermal radiation in the atmosphere.",
+      "intro": "Compare your prediction 1 with the source values. The simulation does not calculate the temperatures; they are given to it ready-made (sources: *Model assumptions*). The picture shows what happens to the thermal radiation. Change the amount of greenhouse gases and record every level: no greenhouse gases, pre-industrial, early-2020s and double carbon dioxide. At the level $0\\,\\text{ppm}$ water vapour and methane have also been removed from the atmosphere. At each level wait until the thermometer has settled.",
       "initial": {
         "co2": "420"
       },
