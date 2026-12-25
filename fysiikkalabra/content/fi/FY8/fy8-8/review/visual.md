@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c2ddf84f08b98545
+CONTENT-HASH: 58587c8d954bc709
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] fy8-8-fig-7-390: the γ label sits on its own loop arrow; move it just outside the loop if the teacher approves a figure change (not part of this delta).
 
 ## Checked
-- Delta only, own captures from preview/fy8-8.html at 360 and 1280 px (`?ratkaisut=1`, boxes opened).
-- The changed model answer ("kaksi ruutua alas ja kaksi vasemmalle"), the gamma solution's Järkevyys and the theory paragraph on cobalt-60 with its level diagram ("kahden fotonin lähtiessä").
-- Yleinen virhekäsitys and Tiivistelmä ("elektroninsieppaus"); Pohjatiedot block.
-- No katex-error, no horizontal overflow, no page errors.
+- batch delta review: sim-390, sim-t50-1280 (emitted alpha stays on the canvas), theory-1280-3 ("Tytärytimen"), fig-7-390; feedback and solution wording read from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ea97346e02a73faa
+CONTENT-HASH: 1f5a82ac3f0d83e9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure 8 (fluorescence) — for science: the arrows are still labelled "lämpöä", while the edited text now says the energy goes in small steps to the vibrations of the molecule — relabel to match, if the teacher approves a figure change.
+- [Minor] fy8-2-fig-8-390 (fluorescence): for science: the arrows are labelled "lämpöä", while the text says the energy goes in small steps to the molecule's vibrations; relabel if the teacher approves a figure change (carried).
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built fi page (details and choices opened; scratchpad snip-les2-fi); no KaTeX errors, page width 390.
-- fig-6, fig-7, fig-8, fig-9 captures at 390 px.
+- batch delta review: stage-selita-390-1 and -2 (photos, edited paragraphs), sim-390, fig-row-1280, fig-8-390, open-ennusta-1280-1; feedback and howto wording read from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

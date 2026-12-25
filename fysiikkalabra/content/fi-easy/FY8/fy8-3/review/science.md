@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 74c7f875ccfdb4df
+CONTENT-HASH: ea3e41ff2f56df51
 
 ## Blocking
 
 ## Polish
-- inquiry.json simulaatio.model — the 0,03 eV tolerance also gives an absorbing band just below the ionisation energy of $n_\text{a} = 2$ and $3$, not only the ground state — add "sama koskee muita tiloja".
+- lesson.md, "Siirtymässä syntyy tai katoaa fotoni" — "Sidottu atomi absorboi fotonin vain, jos …" — it is the electron that is bound, not the atom — "Kun elektroni pysyy sidottuna atomiin, atomi absorboi fotonin vain, jos …".
+- inquiry.json, ennuste-2, right option's feedback — "Kaikki perustilaan päättyvät siirtymät ovat ultraviolettia, ja niiden aallonpituus on alle 122 nm" — the transition 2 → 1 is itself given as 122 nm — "enintään noin 122 nm"; the same in the model answer of johtopaatos.
 
 ## Checked
-- The change since the last PASS: the visible zone of the strip in sim.js now ends at 750 nm, like `region()`. Lines and ticks use the same linear scale, so every line stays in its right place; my earlier polish item is fixed.
-- One script with my own formulas: 3→2 656,47 nm; 486,3/434,2/410,3/397,1/389,0 nm; 2→1 121,6 nm; 5→3 1282 nm; 4→3 1875,6 nm; siirto 1,0402 eV; the wrong calculation 1459 nm. All agree.
-- pysähdy boxes: 1,4 eV, 1,28·10^3 nm and −0,54 eV.
-- koe-3 in the sim's logic: 10,20 → n = 2, 11,00 passes, 12,10 → n = 3 (within 0,03 eV of 12,089), 14,00 ionises with 0,40 eV.
-- Each choice item has exactly one correct option and correct feedback.
-- Level and spectrum figures are to scale where they say so (SVG coordinates).
-- Bohr's model is presented as a historical step with its limits; schematic radii are stated.
-- Energy zero, ground state and the ≥ threshold agree in theory, summary, sim box and exit ticket.
+- Round: 1.
+- Own script: E2–E6; Balmer 656, 486, 434, 410, 397, 389 nm; Lyman 91,2–122 nm; Paschen 821–1876 nm; worked example 656,5 nm; 5 → 3 1282 nm; siirto 1,04 eV; every mistake value; all agree.
+- Simulation run in the preview: koe 1 and koe 2 wavelengths, koe 3 results (10,20 → n = 2; 11,00 passes; 12,10 → n = 3; 14,00 ionises, 0,40 eV) as the feedback says; 13,20–13,55 eV absorbed, 13,60 eV ionises.
+- The experiments lock the controlled variables; the model box states the 0,03 eV tolerance, the schematic orbits and the shortened gap.
+- Figures looked at: levels, absorption (levels at the right heights), Bohr radii 1 : 4 : 9 and spectrum are to scale as they say; the four option graphs match their options.
+- One correct option in every choice; feedback, exit ticket and model answers agree with the theory.
+- Bohr's model: conditions and limits (one electron, no orbit) stated; energy levels given as data, inside the scope.
+- Hash the same at the start and at the end.

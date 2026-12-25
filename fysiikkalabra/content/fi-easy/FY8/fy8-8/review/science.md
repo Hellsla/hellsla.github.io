@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 699b35d74f728363
+CONTENT-HASH: 27285fb591d0b6b9
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta review: judged the packet's diff: the recoil sentences in inquiry.json:207 and lesson.md:134 and the two alt texts of the cloud chamber photos. The only change since my last report (f16a723f7dde7a7a) is the sentence in inquiry.json:207.
-- The earlier blocking item is fixed: the solution now says "Kun kaksi fotonia lähtee, ydin saa vähän liike-energiaa", so 0.03 keV belongs to both photons together.
-- Recomputed from E²/(2Mc²) with the mass of nickel-60: 0.0123 keV (1173.2 keV) + 0.0159 keV (1332.5 keV) = 0.028 keV, about 0.03 keV.
-- The gap of about 0.1 keV to the level at 2505.8 keV is mostly rounding, as the text says; the recoil is the smaller part.
-- Searched the lesson for every mention of the recoil: lesson.md:134 (two photons, 0.03 keV), inquiry.json:207 (the same) and exercises/solutions.md:109 (one photon, 0.01 keV) agree.
-- Opened both photos: the beta alt text (thin winding tracks from a source at the upper left) and the alpha alt text (short, thick, straight tracks in different directions, some thin winding ones) match them.
-- The check results were not in the packet (check_lesson.py had not been run); I did not run it.
-- The hash was the same at the start and the end.
+- Round: 1.
+- Own script: Cs-137 photon 1,0600·10⁻¹³ J and 1,874 pm; 500 nm is 267 000 times longer; Tc-99m 8,826 pm; ratio 4,7; Co-60 sum 2505,7 keV, recoil 0,028 keV; siirto 7 alpha and 4 beta; all agree.
+- Simulation stepped k = 0–14 in the preview: Z, N, A and decay mode right for the main branch of U-238 at every step, 8 alpha and 6 beta minus, end at Pb-206; the seven green nuclides are right.
+- The model box states the main-branch choice, Pa-234m, Bi-209 and that no times are shown.
+- Decay equations conserve mass and charge number, electron capture included (Be-7 → Li-7); its condition compared with beta plus is right.
+- Figures looked at: 6 + 6 and 6 + 8 nucleons, nuclide chart (beta plus above, beta minus below the belt), shifts on the N–Z grid, Ni-60 levels to scale.
+- Beta electron created in the decay, gamma leaves Z and A: the same in theory, misconceptions, feedback and model answers.
+- One correct option in every choice; distractors wrong for the reason the feedback gives.
+- Hash the same at the start and at the end.

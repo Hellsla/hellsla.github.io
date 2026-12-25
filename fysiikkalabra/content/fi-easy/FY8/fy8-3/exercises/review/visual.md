@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9ec892d07dc99ef6
+CONTENT-HASH: 912c159ac6f2df97
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 9ec892d07dc99ef6
 (none)
 
 ## Checked
-- Delta is one `exact` flag on a count answer, no visible text or figure; judged from the diff, with the same task card seen on the fi page at 1280 px (shared layout).
+- Delta, round 1: own 390 px capture of the changed Vastaus paragraph (366 THz, 365 THz), formulas and units render cleanly; the energy-level figure's new description read from the diff, fig-6-390 opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

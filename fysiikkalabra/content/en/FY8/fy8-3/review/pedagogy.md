@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 415c42384a384b0b
+CONTENT-HASH: 0e5152541e7ab241
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-3 — the prompt hands over 10,2 and 12,1 eV, so the choice for 11,0 eV is nearly arithmetic — give one threshold or ask for the reason first.
-- inquiry.json johtopaatos — the model answer leans on optional experiment 2 — mark that sentence "if you did experiment 2".
-- inquiry.json sim boxes — "Assumptions of the model and explanation" reads much like "Assumptions of the model" — rename the first.
+- content/en/FY8/fy8-3/inquiry.json, ennuste-3 prompt — it gives $10.2$ and $12.1\,\text{eV}$, so the choice for $11.0\,\text{eV}$ is nearly arithmetic. — Give only the level energies, or ask for the reason before the thresholds.
+- content/en/FY8/fy8-3/lesson.md, opening question — the four listed wavelengths already show the shrinking gaps that prediction 1 asks about. — "... into just four clearly visible coloured lines, and why exactly at those wavelengths?" (values after the prediction).
+- lang/en.json, simulation boxes — "Assumptions of the model and explanation" reads like a duplicate of "Assumptions of the model" directly under it. — Name the first one "Explanation".
 
 ## Checked
-- Scope: the only change since the last PASS is sim.js drawing (glows, spheres, electron trail, white edges, visible zone to 750 nm, localised level labels); lesson and inquiry texts are unchanged and stand on the earlier review.
-- Sim captures: Bohr picture, level diagram, transition arrow, photon wave and spectrum strip stay readable; nothing clipped.
-- Electron and photon are told apart by shape as well as colour (sphere, wavy arrow).
-- Level labels use the page language decimal mark; readout agrees with the levels (3 to 2: 1,889 eV, 656,5 nm).
-- The wider visible zone keeps the 400–700 nm ticks and changes no value an experiment records.
-- Predictions, locked parameters and feedback are untouched, so nothing new is disclosed.
-- Hash unchanged at the end.
+- Path runs from the lamp through predictions, two locked experiments and a conclusion to the theory; the opening question is answered.
+- Predictions 1 and 3 are refutable by experiments 1 and 3; each option's feedback names the misconception.
+- Figures sit with their paragraphs and are legible at 390 px; colours are backed by labels.
+- Simulation at 390 and 1280 px: nothing clipped, controls and readout understandable.
+- Worked example has one step per stage; transfer and checks use distractors based on real errors.
+- Exit ticket tests the core; workload fits one lesson with optional parts marked.
+- Exercises not judged here.

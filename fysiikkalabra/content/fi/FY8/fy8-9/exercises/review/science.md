@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6d9a76e93cb850e5
+CONTENT-HASH: e3cdcd4e56e6c837
 
 ## Blocking
 
 ## Polish
-- exercises.json:431, fy8-9-L2-11 — the given formula calls the number of all potassium atoms $N$, while $A = \lambda N$ needs the K-40 nuclei only — say that the formula gives the number of potassium atoms, or use $N_\text{K}$ (carried).
+- exercises.json:433, L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs the K-40 nuclei only — use N_K, or say that the formula gives all potassium atoms (carried).
 
 ## Checked
-- Every line of the exercise set in the packet read. Hash the same at the start and the end.
-- All 22 numeric answers (L1, L2, L3) recomputed with an own script from the task texts; they agree with answers.py and exercises.json.
-- L2-11: 4433 Bq, so 10^4 Bq is the right order of magnitude; the distractor from all potassium atoms is right as an error.
-- Mistake values recomputed by hand and right (for example 247.1, 37.03, 1969, 838.3, 3931, 3534, 5.453, 0.8011); the table of L2-07 sums to 80.
-- L1-09: the figure code read; only graph C is right.
-- Solutions: symbolic form first, units, significant figures and the conditions of the decay law are right.
+- Round: 1.
+- Delta review: every changed line judged and recomputed.
+- L2-07: the standard deviation of a count is about √N; √340 = 18,4, 5,4 %, 1,8 1/s in the rate; net rate 33,2 1/s unchanged.
+- L3-05: multiplying the remaining fractions gives λ_eff = λ_fys + λ_bio, a right derivation, better than the sum of probabilities; T_eff 3,065 d, T_bio 4,96 d, 50,1 % and 16,4 % agree.
+- Activity principle: λ as probability per unit time, λN decays per second on average: right and as in the lesson.
+- I-131 check: 1 − e^(−0,0864) = 0,083 and 0,917⁸ = 0,50, right (the old 9 % and 0,47 were not).
+- L2-11: 4,4 is over √10 ≈ 3,2, so 10⁴ Bq, the rule of the FY1 chapter named.

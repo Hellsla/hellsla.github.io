@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6d9a76e93cb850e5
+CONTENT-HASH: e3cdcd4e56e6c837
 
 ## Blocking
 (none)
@@ -8,9 +8,7 @@ CONTENT-HASH: 6d9a76e93cb850e5
 (none)
 
 ## Checked
-- Delta (figure `aktiivisuus`, used by exercise 9-19: curve readings added to its description; teacher-approved text not re-judged).
-- Own captures of preview/fy8-9.html: exercise 9-19 with answer and solution open at 390 and 1280 px; the description read from the DOM.
-- Graph legible, unchanged; no KaTeX errors or page overflow. Other exercises not recaptured.
+- Delta: own 390 px captures of preview/fy8-9.html (?ratkaisut=1), solution open: tasks 9-4, 9-10, 9-16, 9-20 and 9-25 (all changed task texts and solution sentences). No KaTeX errors, page width 390, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

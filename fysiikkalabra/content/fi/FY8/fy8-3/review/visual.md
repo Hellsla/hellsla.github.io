@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c66eaf6a3fd0db5f
+CONTENT-HASH: f6a9313abe4a076a
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim spectrum strip — the visible zone now ends at 750 nm but the last tick is 700 — optional: a tick at 750.
+(none)
 
 ## Checked
-- Delta (sim.js: visible zone of the spectrum strip 380–750 nm).
-- Opened sim-390, sim-t100-1280, lab-1280.
-- Strip, ticks 400–700, the 656,5 nm marker and line, level diagram and orbits are clear at 390 and 1280 px; nothing clipped or overlapping; labels LaTeX with decimal commas; layout around the sim unchanged.
+- batch delta review: sim-390, sim-1280, theory-1280-3, fig-8-390, fig-10-390; own capture of the off-strip marker (absorption, 2480 nm: arrow beside the IR part, inside the canvas); wording read from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

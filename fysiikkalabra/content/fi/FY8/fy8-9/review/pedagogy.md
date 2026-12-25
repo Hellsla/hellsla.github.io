@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ad8810f2feec3ab1
+CONTENT-HASH: 3a0d9ecff56ab2ae
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:5 — carried over, not re-read: "puoliintuu aina samassa ajassa" on the first screen hints at Ennuste 1. — "selittämään, miten satunnaisesti hajoavista ytimistä muodostuu säännöllinen hajoamislaki."
-- inquiry.json (sovitus) — carried over: a non-optional task needs Graphical Analysis Pro. — "Jos ohjelmaa ei ole, avaa vihje 3."
-- inquiry.json — carried over: the workload fills a whole hour. — Mark "virhe" optional.
+- inquiry.json:164 — Koe 2 and Koe 3, which Ennuste 2 and the conclusion need, are folded under "Lisää tutkittavaa" on a phone — add `"core": true` to `koe-2`, so the small-sample run stays in view.
+- inquiry.json:359 — "Sovita aineistoon Graphical Analysis Pro -ohjelmassa funktio …" blocks a student without that program — "Sovita aineistoon Graphical Analysis Pro -ohjelmassa (tai muulla sovitusohjelmalla) funktio …".
+- lesson.md:56 — the source paragraph spends four sentences on the iodine-131 rounding — "Lähde: NNDC NuDat 3 -tietokanta, arvot pyöristetty kolmeen merkitsevään numeroon. Jodi-131:lle käytetään vakiintunutta arvoa $8{,}02\,\text{d}$."
 
 ## Checked
-- Delta review: read the packet's header, previous report, diff, capture list and instructions only.
-- "näin säännöllisesti" is now "niin säännöllisesti" in the lead and the reflect prompt; correct Finnish, discloses nothing.
-- The rest rests on the earlier PASS; not re-read. No captures opened.
+- Path: randomness, half-life, activity, law, logarithm, fitting; the opening question is answered; slot goals only.
+- Predictions precede the experiments; seeded random series can refute each wrong option; locked variables are right.
+- Simulation at 390/1280 px: nuclei, graph, readout and boxes understandable.
+- Figures beside their text and legible; seven-stage example; graph task needs its figure and does not give the answer away.
+- Feedback repairs misconceptions; exit ticket tests the core; workload fits one lesson with optional parts.
+- Round: 1.

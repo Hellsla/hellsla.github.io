@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ed262b4bbc259aa7
+CONTENT-HASH: 4afa091fd3ac87f7
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta: fy8-3-L2-06 now has "exact": true. The answer is a count of absorbed photons (3), so a near value should not pass; this is right.
-- Read the task entry: the question, figure reference and table are unchanged, so no captures needed.
-- Hash identical at start and end.
+- Delta review: L3-04 answer now says that 365 THz would not yet be enough; this explains the rounding up and agrees with the computed 365.3 THz.
+- figures.json: the English description of the hydrogen level diagram gives the same levels, energies, arrows and axis break as the Finnish one.
+- No captures opened.

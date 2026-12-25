@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2afbeee1b74a6af9
+CONTENT-HASH: 6d70e35d2a0b2f8a
 
 ## Blocking
 
 ## Polish
-- inquiry.json:5 — the learning goal on the first screen says the number "always halves in the same time", which hints at Prediction 1. — "explain how randomly decaying nuclei give rise to a regular decay law."
-- inquiry.json:17 — "In the isotope department" is not the English term. — "In the nuclear medicine department of a hospital".
-- inquiry.json (sovitus) — a non-optional task needs Graphical Analysis Pro; only hint 3 lets a student without it finish. — Add: "If you do not have the program, open hint 3."
-- inquiry.json — two predictions, three experiments, a fit and further application tasks make a full hour. — Mark "virhe" optional.
+- content/en/FY8/fy8-9/inquiry.json, `learn` — "always halves in the same time" on the first screen hints at prediction 1. — "explain how randomly decaying nuclei give rise to a regular decay law."
+- content/en/FY8/fy8-9/inquiry.json, hook — "In the isotope department" is not the English term. — "In the nuclear medicine department of a hospital".
+- content/en/FY8/fy8-9/inquiry.json, `sovitus` prompt — a required task needs Graphical Analysis Pro; only hint 3 lets a student without it finish. — Add: "If you do not have the program, open hint 3."
+- content/en/FY8/fy8-9/inquiry.json, `virhe` — predictions, three experiments, a fit and further tasks make a full hour. — Mark "virhe" optional.
 
 ## Checked
-- Read the packet from the hero figure to its end (lesson, inquiry, exit ticket, sim-spec, instructions); lead from the diff and the preview.
-- The earlier Blocking is resolved: one interval (740 to 370 MBq in six hours) does not answer Prediction 1 (a second half-life).
-- Lead, hook question and reflect prompt no longer say "halves"; the theory answers the opening question.
-- Predictions refutable by the experiments; example staged, numbers agree; exit ticket tests the core.
-- The packet has no English captures: opened the 390 px first screen and the nuclei, decay-law and fit figures from the built preview; labels English and legible. Other layout rests on the passed checks and the Finnish captures.
+- Path: hospital question, two predictions, three locked experiments, conclusion, theory; the opening question is answered.
+- Both predictions are refutable by the sim's series; numbers in feedback and model answers agree with the captures.
+- Simulation at 390 and 1280 px: nuclei (disc or ring, not colour alone), graph and readout legible.
+- Activity graph (check 2) has readable grid and axes, and gives the data without stating the half-life.
+- Theory figures sit with their paragraphs; the example is staged; transfer and check distractors are real errors; exit ticket tests the core.
 - Exercises not judged here.

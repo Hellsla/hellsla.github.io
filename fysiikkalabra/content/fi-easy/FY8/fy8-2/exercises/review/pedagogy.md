@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b97084e9d5998b4a
+CONTENT-HASH: e929d2f952563723
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review of the changed text (last commit, end-of-course corrections).
-- L2-05: line 435.7 nm is now called blue; the identification still rests on the three wavelengths, so the task's demand and level are unchanged.
+- Round: 1. Delta review of the one changed line (L2-07 solution, calibration range 173 to 172 nm).
+- 577,0 nm − 404,7 nm = 172,3 nm, matching the mercury points the same solution names; 172 is correct.
+- The argument (deviations at most 0,8 nm are small against the range), task demand and level are unchanged; Finnish case form ($172\,\text{nm}$:n) is right.
