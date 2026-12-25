@@ -36,7 +36,7 @@
 **Conversions:** Finally $1\,\text{kW} = 1000\,\text{W}$.
 **Substitution:** $P_\text{h} = 2.5\,\Omega \cdot (120\,\text{A})^2 = 2.5\,\Omega \cdot 14\,400\,\text{A}^2 = 36\,000\,\text{W} = 36\,\text{kW}$
 **Answer:** $36\,\text{kW}$, two significant figures like the resistance $2.5\,\Omega$.
-**Reasonableness:** Units: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. The loss corresponds to the power of about five electric sauna heaters; in a distribution line such a power can be lost when the current is over a hundred amperes.
+**Reasonableness:** Units: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. The loss corresponds to the power of about five electric sauna heaters; a loss this large is possible in a distribution line when the current is over a hundred amperes.
 
 ## fy7-8-L1-05
 **Given:** line voltage of the three-phase line $U = 400\,\text{kV}$, current of a phase conductor $I = 800\,\text{A}$, power factor $\cos\varphi = 1$
@@ -254,7 +254,7 @@ $I = \dfrac{200 \cdot 10^{6}\,\text{W}}{200 \cdot 10^{3}\,\text{V}} = 1000\,\tex
 
 $R = \dfrac{4.0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 4.0\,\Omega$
 **Answer:** $4.0\,\Omega$, two significant figures like the share $2.0\,\%$ read from the graph.
-**Reasonableness:** A check with another point of the curve: if the voltage is halved to $100\,\text{kV}$, the current doubles and the power loss becomes four times as large, so the share is $4 \cdot 2.0\,\% = 8.0\,\%$. This is exactly the value the curve gives at $100\,\text{kV}$. A resistance of a few ohms suits a power line hundreds of kilometres long.
+**Reasonableness:** A check with another point of the curve: if the voltage is halved to $100\,\text{kV}$, the current doubles and the power loss becomes four times as large, so the share is $4 \cdot 2.0\,\% = 8.0\,\%$. This is exactly the value the curve gives at $100\,\text{kV}$. A resistance of a few ohms suits a power line about a hundred kilometres long.
 
 ## fy7-8-L2-10
 **Given:** from the source material ([Fingrid – Suomen sähköjärjestelmä](https://www.fingrid.fi/kantaverkko/kehittaminen/suomen-sahkojarjestelma/), read 16 November 2026) the voltage levels and lengths of the power lines of the transmission grid and the voltage levels of the distribution networks; from the task the active power $P = 200\,\text{MW}$, the power factor $\cos\varphi = 1$, the line voltages $U_{110} = 110\,\text{kV}$ and $U_{400} = 400\,\text{kV}$ and the resistance of one phase conductor $R = 4.0\,\Omega$

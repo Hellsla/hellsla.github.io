@@ -58,7 +58,7 @@
    "luku": "fy7-5",
    "aihe": "fy7-magnetismi",
    "kasite": "Magneettivuo",
-   "maaritelma": "Pinnan läpi kulkeva magneettikentän määrä, kun kenttä on kohtisuorassa pintaa vastaan.",
+   "maaritelma": "Pinnan läpi kulkeva magneettikentän määrä; kaava $\\Phi = BA$ pätee, kun kenttä on kohtisuorassa pintaa vastaan.",
    "kaava": "\\Phi = BA",
    "kaava_puhe": "fii on B kertaa A"
   },
@@ -76,7 +76,7 @@
    "luku": "fy7-5",
    "aihe": "fy7-induktio",
    "kasite": "Faradayn induktiolaki",
-   "maaritelma": "Muuttuva magneettivuo synnyttää jännitteen.",
+   "maaritelma": "Muuttuva magneettivuo synnyttää jännitteen; kaava antaa keskimääräisen jännitteen ajalla $\\Delta t$ ($N$ = kierrosten lukumäärä).",
    "kaava": "e = -N \\cdot \\dfrac{\\Delta\\Phi}{\\Delta t}",
    "kaava_puhe": "e on miinus N kertaa delta fii jaettuna delta t:llä"
   },
@@ -164,7 +164,7 @@
    "luku": "fy7-12",
    "aihe": "fy7-valo",
    "kasite": "Kokonaisheijastus",
-   "maaritelma": "Ilmiö, jossa valo heijastuu kokonaan takaisin tiheämmästä aineesta rajakulman ylittyessä."
+   "maaritelma": "Ilmiö, jossa optisesti tiheämmässä aineessa etenevä valo heijastuu rajapinnasta kokonaan takaisin, kun tulokulma on suurempi kuin rajakulma."
   },
   {
    "id": "fy7-hila",
@@ -214,7 +214,7 @@
    "luku": "fy7-2",
    "aihe": "fy7-magnetismi",
    "kasite": "Massaspektrometri",
-   "maaritelma": "Laite, joka erottaa samanvauhtiset ionit massan mukaan, koska magneettikentässä radan säde on verrannollinen massaan.",
+   "maaritelma": "Laite, joka erottaa massan mukaan samanvauhtiset ionit, joilla on yhtä suuri varaus; magneettikentässä radan säde on silloin verrannollinen massaan.",
    "kaava": "m = \\dfrac{|q| B_2 r}{v}",
    "kaava_puhe": "m on q:n itseisarvo kertaa B kaksi kertaa r jaettuna v:llä"
   },
@@ -352,7 +352,7 @@
    "luku": "fy7-14",
    "aihe": "fy7-valo",
    "kasite": "Optinen matkaero",
-   "maaritelma": "Kalvon pinnoista heijastuneiden aaltojen matkaero, kun kalvossa kuljettu lisämatka kerrotaan kalvon taitekertoimella.",
+   "maaritelma": "Kalvon pinnoista heijastuneiden aaltojen matkaero, kun valo tulee kohtisuoraan kalvoon: kalvossa kuljettu lisämatka $2d$ kerrotaan kalvon taitekertoimella.",
    "kaava": "\\Delta s = 2nd",
    "kaava_puhe": "delta s on kaksi kertaa n kertaa d"
   },

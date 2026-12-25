@@ -9,7 +9,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.35, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."},
+        {"value": 1.35, "feedback": "Check the factor $2\\pi$: the peak value is $e_0 = NBA \\cdot 2\\pi f$, where $f$ is the rotation frequency (revolutions per second)."},
         {"value": 5.998, "feedback": "This is the rms value. The question asks for the peak value."}
       ]
     },
@@ -150,7 +150,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 1357, "feedback": "Check the unit of the rotation frequency. It was given in revolutions per minute."},
-        {"value": 3.6, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."}
+        {"value": 3.6, "feedback": "Check the factor $2\\pi$: the peak value is $e_0 = NBA \\cdot 2\\pi f$, where $f$ is the rotation frequency (revolutions per second)."}
       ]
     },
     {
@@ -163,7 +163,7 @@
       "unit": "T",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 0.8, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."}
+        {"value": 0.8, "feedback": "Check the factor $2\\pi$: the peak value is $e_0 = NBA \\cdot 2\\pi f$, where $f$ is the rotation frequency (revolutions per second)."}
       ]
     },
     {
@@ -175,7 +175,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 6.366, "feedback": "You used the rms value as the peak value. The formula $NBA\\cdot 2\\pi f$ gives the peak value."},
-        {"value": 56.57, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."}
+        {"value": 56.57, "feedback": "Check the factor $2\\pi$: the peak value is $e_0 = NBA \\cdot 2\\pi f$, where $f$ is the rotation frequency (revolutions per second)."}
       ]
     },
     {

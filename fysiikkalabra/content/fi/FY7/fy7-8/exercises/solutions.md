@@ -36,7 +36,7 @@
 **Muunnokset:** Lopuksi $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** $P_\text{h} = 2{,}5\,\Omega \cdot (120\,\text{A})^2 = 2{,}5\,\Omega \cdot 14\,400\,\text{A}^2 = 36\,000\,\text{W} = 36\,\text{kW}$
 **Vastaus:** $36\,\text{kW}$, kaksi merkitsevää numeroa kuten resistanssissa $2{,}5\,\Omega$.
-**Järkevyys:** Yksiköt: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. Häviö vastaa noin viiden sähkökiukaan tehoa; jakelujohdossa sellainen teho voi kulkea, kun virta on yli sata ampeeria.
+**Järkevyys:** Yksiköt: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. Häviö vastaa noin viiden sähkökiukaan tehoa; näin suuri häviö on jakelujohdossa mahdollinen, kun virta on yli sata ampeeria.
 
 ## fy7-8-L1-05
 **Annettu:** kolmivaihejohdon pääjännite $U = 400\,\text{kV}$, vaihejohtimen virta $I = 800\,\text{A}$, tehokerroin $\cos\varphi = 1$
@@ -236,7 +236,7 @@ $I = \dfrac{200 \cdot 10^{6}\,\text{W}}{200 \cdot 10^{3}\,\text{V}} = 1000\,\tex
 
 $R = \dfrac{4{,}0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 4{,}0\,\Omega$
 **Vastaus:** $4{,}0\,\Omega$, kaksi merkitsevää numeroa kuten kuvaajalta luettu osuus $2{,}0\,\%$.
-**Järkevyys:** Tarkistus toisella käyrän pisteellä: jos jännite puolitetaan arvoon $100\,\text{kV}$, virta kaksinkertaistuu ja häviöteho nelinkertaistuu, joten osuus on $4 \cdot 2{,}0\,\% = 8{,}0\,\%$. Juuri tämän arvon käyrä antaa kohdassa $100\,\text{kV}$. Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle.
+**Järkevyys:** Tarkistus toisella käyrän pisteellä: jos jännite puolitetaan arvoon $100\,\text{kV}$, virta kaksinkertaistuu ja häviöteho nelinkertaistuu, joten osuus on $4 \cdot 2{,}0\,\% = 8{,}0\,\%$. Juuri tämän arvon käyrä antaa kohdassa $100\,\text{kV}$. Muutaman ohmin resistanssi sopii noin sadan kilometrin voimajohdolle.
 
 ## fy7-8-L2-10
 **Annettu:** aineistosta ([Fingrid – Suomen sähköjärjestelmä](https://www.fingrid.fi/kantaverkko/kehittaminen/suomen-sahkojarjestelma/), luettu 16. marraskuuta 2026) kantaverkon voimajohtojen jännitetasot ja pituudet sekä jakeluverkkojen jännitetasot; tehtävästä pätöteho $P = 200\,\text{MW}$, tehokerroin $\cos\varphi = 1$, pääjännitteet $U_{110} = 110\,\text{kV}$ ja $U_{400} = 400\,\text{kV}$ sekä yhden vaihejohtimen resistanssi $R = 4{,}0\,\Omega$

@@ -215,6 +215,6 @@ Many people calculate the power loss of a power line with the expression $P = U^
 ## Summary
 - In a transformer the alternating current of the primary coil produces a changing magnetic flux in the iron core, and the flux induces an alternating voltage in the secondary coil. With a constant direct current the flux does not change, and the transformer does not work.
 - In an ideal transformer $U_1 : U_2 = N_1 : N_2 = I_2 : I_1$. Power is conserved, so at the same power the current is smaller on the side with the higher voltage.
-- The power loss of a transmission line is $P_\text{h} = R I^2$, where $I = P : U$. Double the transmission voltage reduces the loss to a quarter.
+- The power loss of a transmission line is $P_\text{h} = R I^2$, where $I = P : U$. When the transmitted power and the line stay the same, doubling the transmission voltage reduces the loss to a quarter.
 - Electricity is transmitted over long distances at high voltage: the voltages of the Finnish transmission grid are $400\,\text{kV}$, $220\,\text{kV}$ and $110\,\text{kV}$, and transformers lower the voltage step by step to the $400\,\text{V}$ and $230\,\text{V}$ of the low-voltage network.
 - Calculations use the simplified two-wire model $P = UI$. The real transmission grid is three-phase: $400\,\text{kV}$ is the line voltage, and the active power is $P = \sqrt{3}\,U I \cos\varphi$.

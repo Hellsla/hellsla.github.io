@@ -115,7 +115,7 @@ The claim about the average value is wrong, because the average is zero. The cla
 **Formula:** $P = \dfrac{E}{t}$ and share $= \dfrac{P}{P_\text{n}} \cdot 100\,\%$
 **Conversions:** $t = 366 \cdot 24\,\text{h} = 8784\,\text{h}$, $E = 19.8\,\text{TWh} = 19.8 \cdot 10^{12}\,\text{Wh}$ and $P_\text{n} = 8358\,\text{MW} = 8358 \cdot 10^{6}\,\text{W}$
 **Substitution:** $P = \dfrac{19.8 \cdot 10^{12}\,\text{Wh}}{8784\,\text{h}} = 2.254 \cdot 10^{9}\,\text{W}$ and share $$\begin{aligned} &= \dfrac{2.254 \cdot 10^{9}\,\text{W}}{8358 \cdot 10^{6}\,\text{W}} \cdot 100\,\% \\ &= 26.97\,\% \end{aligned}$$
-**Answer:** $27\,\%$, two significant figures, because the production $19.8\,\text{TWh}$ is given to three figures and the result is an estimate.
+**Answer:** $27\,\%$; the result is an estimate, so it is given to two significant figures.
 **Reasonableness:** The average power of wind turbines is typically a quarter to a third of the rated power, so $27\,\%$ is believable. The true share is slightly larger, because the rated power grew during the year: at the beginning of the year there were fewer turbines than at the end.
 
 ## fy7-7-L2-05

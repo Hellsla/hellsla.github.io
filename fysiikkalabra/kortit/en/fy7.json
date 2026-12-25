@@ -58,7 +58,7 @@
    "luku": "fy7-5",
    "aihe": "fy7-magnetismi",
    "kasite": "Magnetic flux",
-   "maaritelma": "The amount of magnetic field passing through a surface, when the field is perpendicular to the surface.",
+   "maaritelma": "The amount of magnetic field passing through a surface; the formula $\\Phi = BA$ applies when the field is perpendicular to the surface.",
    "kaava": "\\Phi = BA",
    "kaava_puhe": "phi equals B times A"
   },
@@ -76,7 +76,7 @@
    "luku": "fy7-5",
    "aihe": "fy7-induktio",
    "kasite": "Faraday's law of induction",
-   "maaritelma": "A changing magnetic flux induces a voltage.",
+   "maaritelma": "A changing magnetic flux induces a voltage; the formula gives the average voltage during the time $\\Delta t$ ($N$ = number of turns).",
    "kaava": "e = -N \\cdot \\dfrac{\\Delta\\Phi}{\\Delta t}",
    "kaava_puhe": "e equals minus N times delta phi divided by delta t"
   },
@@ -164,7 +164,7 @@
    "luku": "fy7-12",
    "aihe": "fy7-valo",
    "kasite": "Total internal reflection",
-   "maaritelma": "Light is reflected entirely back into the denser material when the critical angle is exceeded."
+   "maaritelma": "The phenomenon in which light travelling in the optically denser material is reflected entirely back from the boundary when the angle of incidence is greater than the critical angle."
   },
   {
    "id": "fy7-hila",
@@ -214,7 +214,7 @@
    "luku": "fy7-2",
    "aihe": "fy7-magnetismi",
    "kasite": "Mass spectrometer",
-   "maaritelma": "A device that separates ions of equal speed by mass, because the radius of their path in a magnetic field is proportional to the mass.",
+   "maaritelma": "A device that separates, according to mass, ions that have the same speed and equal charge; in a magnetic field the radius of the path is then proportional to the mass.",
    "kaava": "m = \\dfrac{|q| B_2 r}{v}",
    "kaava_puhe": "m equals the absolute value of q times B two times r over v"
   },
@@ -352,7 +352,7 @@
    "luku": "fy7-14",
    "aihe": "fy7-valo",
    "kasite": "Optical path difference",
-   "maaritelma": "The path difference of the waves reflected from the film's surfaces, with the extra distance in the film multiplied by its refractive index.",
+   "maaritelma": "The path difference of the waves reflected from the film's surfaces when light falls perpendicularly on the film: the extra distance $2d$ in the film multiplied by its refractive index.",
    "kaava": "\\Delta s = 2nd",
    "kaava_puhe": "delta s equals two n d"
   },
