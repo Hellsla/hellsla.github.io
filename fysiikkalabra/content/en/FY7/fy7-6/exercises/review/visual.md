@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 635d1057b6763fcf
+VERDICT: PASS
+CONTENT-HASH: 8b9cf53f24e2e56c
 
 ## Blocking
-- [Major] solutions.md fy7-6-L3-05, Substitution (changed line), 390 px — the inline display-size fractions of the four ratios collide on wrapping: the denominator 1.00² touches 0.76, and 0.80² overlaps the numerator 0.073 — digits are hard to read — put each ratio on its own line with blank lines between (or in an aligned block), or write them with a colon (1.21 : 1.00² = 1.21).
 
 ## Polish
+- [Minor] solutions.md fy7-6-L3-05, Substitution (card 6-22) — the four ratio fractions no longer collide, but their rows stand very close (little space between a denominator and the next numerator) — an aligned display block would give them more air.
 
 ## Checked
-- Delta: own 390 px renders of the current preview, solutions open: 6-13 (L2-05), 6-17 (L2-09, with graph), 6-18 (L3-01), 6-21 (L3-04), 6-22 (L3-05); 2x zoom of 6-22 Substitution and Reasonableness.
-- Other changes (m_tube, "mean falling times", 1.0·10² mW, task wording) render and read well.
+- Round 2 delta on own renders of a fresh preview build (the packet's shots folder was absent), solutions open, 390 px: 6-13, 6-17 (with graph), 6-18, 6-21, 6-22, 6-23 (with graph); 3x zoom of the 6-22 ratios.
+- 1280 px: the 6-22 ratios.
+- Previous Major (fraction collision) is resolved: no overlap at either width; m_tube, "mean falling times", 1.0·10² mW and the task wording read well; nothing clipped.
 
 ## Scores
-illustrations 4 · typography 3 · Finnish n/a (English: 5) · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4

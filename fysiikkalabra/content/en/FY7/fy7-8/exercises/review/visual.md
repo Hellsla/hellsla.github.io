@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 0483ec8631e75c4f
+VERDICT: PASS
+CONTENT-HASH: aea6f94148302637
 
 ## Blocking
-- [Major] solutions.md fy7-8-L2-10, Answer (changed line), 390 px — the page sets "13 MW" apart and capitalises the rest, so the answer text begins "Is the power loss at the line voltage 110 kV (more precisely 13.2 MW)." — a statement reads as a broken question — reword: "$13\,\text{MW}$. This is the power loss at the line voltage $110\,\text{kV}$ (more precisely $13.2\,\text{MW}$). …"
 
 ## Polish
+- [Minor] solutions.md, card 8-22, Substitution part c) — the calculation block starts with "= (43 440 MWh − …" with no quantity on its first row ("c) Saving" stands outside it) — begin the chain with "saving =" inside the maths.
 
 ## Checked
-- Delta: own 390 px renders of the current preview, solutions open: 8-4, 8-7, 8-17, 8-18, 8-21, 8-22, 8-23.
-- Other changed sentences and values (330.6 MW, 2.031·10⁻⁴, the new precision reasons) read well; chains aligned, graph and tables intact, nothing clipped.
+- Round 2 delta on own 390 px renders of a fresh preview build (the packet's shots folder was absent), solutions open: 8-4, 8-7, 8-10, 8-11, 8-14, 8-15, 8-17 (with graph), 8-18, 8-21, 8-22, 8-23 (with table).
+- Previous Major is resolved: in 8-18 "13 MW" is set apart and the answer text continues "This is the power loss at the line voltage 110 kV (more precisely 13.2 MW)."
+- The other changed sentences and values (330.6 MW, 2.031·10⁻⁴, the precision reasons, "about a hundred kilometres") read well; chains aligned, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish n/a (English: 4) · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 4) · accessibility 4

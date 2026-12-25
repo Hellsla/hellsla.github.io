@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0483ec8631e75c4f
+CONTENT-HASH: aea6f94148302637
 
 ## Blocking
 None.
@@ -8,10 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
-- Voltage ratio: (400 : 220)² = 3.306; 100 MW → 455 A, 330.6 MW → 826 A.
-- 840 kW : 4 = 210 kW; the factor is exact, so the precision of the loss carries over.
-- Yearly saving: 4.959 and 1.500 MW, 43 440 and 13 140 MWh, 1.5 million €; the resistance per kilometre has two figures.
-- L3-05: a = 1.3 : 6400 = 2.031 · 10⁻⁴ kW⁻¹, P_out = 54.35 kW: the shown a now gives the shown 2954 kW².
-- L2-09: 4.0 Ω at 0.040 Ω/km is 100 km, so "about a hundred kilometres" is right (earlier polish settled).
-- Three-phase task: 1050 A and 289 A, 13.2 MW and 1.0 MW with P_h = 3RI².
+- Delta review: only the reworded Answer line of L2-10 (solutions.md:310) and the solution and task around it; the rest was not judged again.
+- Currents recomputed from the task: 200 MW : (√3 · 110 kV) = 1049.7 A and 200 MW : (√3 · 400 kV) = 288.7 A, shown as 1050 A and 289 A.
+- Power losses with P_h = 3RI², R = 4.0 Ω per conductor: 13.22 MW and 1.000 MW, shown as 13 MW (13.2 MW) and 1.0 MW.
+- The answer now leads with the quantity the box asks for (110 kV, MW); it agrees with exercises.json (13.2231 MW), and the rounded 13 MW stays inside the 2 % tolerance.
+- "This is the power loss at the line voltage 110 kV" refers to the right value; parts c) and d) and the reasonableness check say the same.
+- Two significant figures follow from the resistance 4.0 Ω.
