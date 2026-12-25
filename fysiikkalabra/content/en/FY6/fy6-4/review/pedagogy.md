@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0e16e74f4b202256
+CONTENT-HASH: ed16be56d539d46a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- `lesson.md:93` — the text does not say how I ≈ 0.18 A is found. Add: "The current is the one at which the two voltages add up to $5.0\,\text{V}$."
+- `inquiry.json:350` (siirto) — same topology as the worked example; only the numbers are new.
 
 ## Checked
-- Redrawn mixed-circuit pictures: dots only where three wires meet; topology matches text and tasks.
-- Both predictions are refutable by experiments that vary only R2.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+- Path from Ohm's law to series, parallel and mixed connections; opening question answered in the series and parallel paragraphs.
+- Both predictions precede the evidence and their experiments can refute them; option feedback names each misconception.
+- Seven-stage worked example; transfer figure legible and needed; its solution is complete.
+- Checks test concepts; exit ticket tests the core idea.
+- Captures at 390 and 1280 px (sim, figures, stages): nothing clipped.
+- Hash unchanged at the end; exercises not judged.

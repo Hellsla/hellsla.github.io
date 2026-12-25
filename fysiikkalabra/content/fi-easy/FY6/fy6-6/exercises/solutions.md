@@ -1,7 +1,7 @@
 ## fy6-6-L1-01
 **Annettu:** jännite $U = 5{,}0\,\text{V}$, virta $I = 2{,}4\,\text{A}$
 **Kysytty:** latausteho $P$ watteina
-**Periaate:** Sähköteho on jännitteen ja virran tulo. Jännite kertoo, montako joulea yksi coulombi luovuttaa. Virta kertoo, montako coulombia kulkee sekunnissa. Kaava toimii kaikille laitteille, myös laturille.
+**Periaate:** Sähköteho on jännitteen ja virran tulo. Jännite kertoo, montako joulea sähköenergiaa muuttuu jokaista kulkevaa coulombia kohti. Virta kertoo, montako coulombia kulkee sekunnissa. Kaava toimii kaikille laitteille, myös laturille.
 **Kaava:** $P = UI$
 **Muunnokset:** Ei tarvita: $1\,\text{V} \cdot 1\,\text{A} = 1\,\text{W}$.
 **Sijoitus:** $P = 5{,}0\,\text{V} \cdot 2{,}4\,\text{A} = 12\,\text{W}$

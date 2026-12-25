@@ -218,9 +218,9 @@ s_\text{p} = v_0\,t_\text{r} + \frac{v_0^2}{2a}
 missä $s_\text{p}$ on pysähtymismatka ($\text{m}$). Malli olettaa, että tie on vaakasuora, hidastuvuus on jarrutuksen ajan vakio ja ilmanvastus jätetään huomiotta. Nopeus sijoitetaan yksikössä $\text{m/s}$.
 
 ### Hidastuvuus kitkasta
-Vaakasuoralla tiellä auto ei kiihdy pystysuunnassa, joten tukivoima on yhtä suuri kuin paino, $N = mg$. Kun jarrutetaan niin lujaa kuin pito sallii, kitka on täysin kehittynyt lepokitka eli lähtökitka $F_{\mu 0} = \mu_0 N$, jossa $\mu_0$ on renkaiden ja tien välinen lepokitkakerroin. Newtonin toisen lain mukaan $\mu_0 mg = ma$, ja massa supistuu:
+Vaakasuoralla tiellä auto ei kiihdy pystysuunnassa, joten tukivoima on yhtä suuri kuin paino, $N = mg$. Kun jarrutetaan niin lujaa kuin pito sallii, kitka on täysin kehittynyt lepokitka eli lähtökitka $F_{\mu 0} = \mu_0 N$, jossa $\mu_0$ on renkaiden ja tien välinen lepokitkakerroin. Newtonin toisen lain mukaan $\mu_0 mg = ma_\text{max}$, ja massa supistuu. Näin saadaan suurin mahdollinen hidastuvuus; kevyemmin jarrutettaessa $a$ on pienempi:
 ```latex
-a = \mu_0 g
+a_\text{max} = \mu_0 g
 ```
 missä $\mu_0$ on lepokitkakerroin (ei yksikköä) ja $g = 9{,}81\,\text{m/s}^2$. Kuivan asfaltin $9{,}0\,\text{m/s}^2$ vastaa lepokitkakerrointa $0{,}92$. Tässä mallissa jarrutusmatka ei riipu auton massasta. Raskaan kuorma-auton jarrutusmatka on silti usein pidempi, koska sen jarrut ja renkaat eivät aina pysty käyttämään koko pitoa.
 
@@ -341,6 +341,6 @@ Moni ajattelee, että kaksinkertainen nopeus tarkoittaa kaksinkertaista pysähty
 ## Tiivistelmä
 - Pysähtymismatka on reaktiomatka $s_\text{r} = v_0\,t_\text{r}$ plus jarrutusmatka $s_\text{j} = \tfrac{v_0^2}{2a}$, kun hidastuvuus on vakio.
 - Reaktiomatka on verrannollinen nopeuteen, jarrutusmatka nopeuden neliöön: kaksinkertainen nopeus antaa nelinkertaisen jarrutusmatkan.
-- Jarrutuksessa autoa hidastaa renkaiden ja tien kitka. Vaakasuoralla tiellä $a = \mu_0 g$, joten liukas tie pidentää jarrutusmatkaa moninkertaiseksi.
+- Jarrutuksessa autoa hidastaa renkaiden ja tien kitka. Vaakasuoralla tiellä suurin mahdollinen hidastuvuus on $a_\text{max} = \mu_0 g$, joten liukas tie pidentää jarrutusmatkaa moninkertaiseksi.
 - Kun matkustaja pysähtyy samasta alkunopeudesta samaan loppunopeuteen, hänen liikemääränsä muutos on sama vyön kanssa ja ilman. Turvavyö ja turvatyyny pidentävät törmäysaikaa, joten keskimääräinen voima $F_\text{ka} = \tfrac{m\,\Delta v}{\Delta t}$ pienenee.
 - Turvatyyny jakaa voiman suurelle alalle ja toimii yhdessä turvavyön kanssa, ei sen sijasta.

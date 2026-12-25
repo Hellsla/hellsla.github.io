@@ -9,7 +9,7 @@ address outside the folder; no page of the site's sources and not the presentati
 Browser: at 1920x1080 (full screen: no bar, no padding) no console error, nothing outside its slide or scrolled, running
 text at least 36 px and figure labels at least as large as the running text; the simulation's frame is loaded only on its slide, and Page Down
 from inside it moves the deck; at 390 px no sideways scroll of the page; printed, every step is shown."""
-import argparse, concurrent.futures, functools, html, http.server, inspect, json, os, pathlib, re, shutil, socketserver, subprocess, sys, tempfile, threading
+import argparse, base64, concurrent.futures, functools, html, io, http.server, inspect, json, os, pathlib, re, shutil, socketserver, subprocess, sys, tempfile, threading
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -325,6 +325,66 @@ WHITEBG = r"""() => { const out = [], white = c => { const m = (c || '').match(/
 }"""
 
 
+# the picture's own background is the sheet's colour (teacher 2026-12-25, B 825): no paper-coloured sheet over the whole
+# drawing. A painted wall, a sky and a body of a force diagram (the same colour, but smaller) are not paper.
+PAPERBG = r"""papers => { const out = [], hex = c => { const m = (c || '').match(/[\d.]+/g); return m && (m.length < 4 || +m[3] > .5) ? '#' + m.slice(0, 3).map(v => (+v).toString(16).padStart(2, '0')).join('') : null; };
+  const under = e => { for (; e; e = e.parentElement) { const c = hex(getComputedStyle(e).backgroundColor); if (c) return c; } };
+  for (const s of document.querySelectorAll('.slide.cur svg.sfig')) {
+    const r = s.getBoundingClientRect(); if (!r.width) continue;
+    const v = s.viewBox.baseVal, m = s.getScreenCTM(), a = new DOMPoint(v.x, v.y).matrixTransform(m), z = new DOMPoint(v.x + v.width, v.y + v.height).matrixTransform(m);
+    const by = {};
+    for (const e of s.querySelectorAll('rect, path, polygon')) {
+      if (e.closest('defs, clipPath, mask, marker, pattern')) continue;
+      const f = hex(getComputedStyle(e).fill); if (papers.includes(f) && f !== under(s)) (by[f] = by[f] || []).push(e.getBoundingClientRect()); }
+    for (const [f, boxes] of Object.entries(by)) {
+      let hit = 0; for (let i = 0; i < 20; i++) for (let j = 0; j < 20; j++) {
+        const x = a.x + (i + .5) * (z.x - a.x) / 20, y = a.y + (j + .5) * (z.y - a.y) / 20;
+        hit += boxes.some(b => x >= b.left && x <= b.right && y >= b.top && y <= b.bottom); }
+      if (hit >= 392) out.push(f + ' behind the whole drawing, the sheet is ' + under(s)); } }
+  return out.slice(0, 3);
+}"""
+
+# the drawn raster pictures of a slide: the part of each in sight (a nested <svg> crops it) and the colour under it
+RASTERS = r"""() => [...document.querySelectorAll('.slide.cur svg.sfig image')].map(i => { const top = i.closest('svg.sfig');
+  let {left: l, top: t, right: r, bottom: b} = i.getBoundingClientRect(); if (r <= l) return null;
+  for (let e = i.parentElement; e && e !== top; e = e.parentElement) { if (e.tagName !== 'svg') continue;
+    const m = e.parentElement.getScreenCTM(), n = k => e[k].baseVal.value;
+    const a = new DOMPoint(n('x'), n('y')).matrixTransform(m), z = new DOMPoint(n('x') + n('width'), n('y') + n('height')).matrixTransform(m);
+    l = Math.max(l, a.x); t = Math.max(t, a.y); r = Math.min(r, z.x); b = Math.min(b, z.y); }
+  let c; for (let e = top; e && !c; e = e.parentElement) { const x = getComputedStyle(e).backgroundColor; if (x !== 'rgba(0, 0, 0, 0)') c = x.match(/\d+/g).slice(0, 3).map(Number); }
+  return r - l > 20 && b - t > 20 ? {href: i.getAttribute('href'), box: [l, t, r - l, b - t], bg: c} : null; }).filter(Boolean)"""
+
+
+def flat_margin(pixels):
+    """The median colour of the pixels when at least 90 % of them are that colour and it is light; None for a scene."""
+    mid = [sorted(c)[len(pixels) // 2] for c in zip(*pixels)]
+    near = sum(max(abs(a - b) for a, b in zip(p, mid)) <= 6 for p in pixels)
+    return mid if near >= .9 * len(pixels) and sum(mid) > 675 else None
+
+
+def margin(im, inset):
+    """Pixels a little inside the picture's edge."""
+    w, h = im.size
+    at = [inset + i * (w - 1 - 2 * inset) // 40 for i in range(41)], [inset + i * (h - 1 - 2 * inset) // 40 for i in range(41)]
+    return [im.getpixel((x, y)) for x in at[0] for y in (inset, h - 1 - inset)] + [im.getpixel((x, y)) for y in at[1] for x in (inset, w - 1 - inset)]
+
+
+def raster_backgrounds(pg):
+    """A raster picture whose own margin is one light colour (a sheet, not a scene) shows the sheet's colour there."""
+    from PIL import Image
+    bad = []
+    for r in pg.evaluate(RASTERS):
+        src = r["href"]
+        if not src.startswith("data:"): continue
+        own = Image.open(io.BytesIO(base64.b64decode(src.split(",", 1)[1]))).convert("RGB")
+        if not flat_margin(margin(own, 8)): continue
+        x, y, w, h = r["box"]
+        shot = Image.open(io.BytesIO(pg.screenshot(clip={"x": x, "y": y, "width": w, "height": h}))).convert("RGB")
+        seen = flat_margin(margin(shot, max(3, shot.width // 100)))
+        if not seen or max(abs(a - b) for a, b in zip(seen, r["bg"])) > 3: bad.append((seen, r["bg"]))
+    return bad[:3]
+
+
 # a note's formulas are typeset: no "$" left outside KaTeX's own markup, no formula KaTeX could not read
 RAWNOTES = r"""sel => [...document.querySelectorAll(sel)].map(a => { const c = a.cloneNode(true); c.querySelectorAll('.katex, .katex-error').forEach(e => e.remove());
   return c.textContent.includes('$') || a.querySelector('.katex-error') ? a.textContent.slice(0, 40) : null; }).filter(Boolean).slice(0, 3)"""
@@ -565,6 +625,10 @@ def browser(paths, shots, template=True):
                         check(f"{lid} slide {k + 1}: no label cut off at its picture's edge", not cut, cut)
                         white = pg.evaluate(WHITEBG)
                         check(f"{lid} slide {k + 1}: no white background behind a picture", not white, white)
+                        paper = pg.evaluate(PAPERBG, list(ok.PAPERS))
+                        check(f"{lid} slide {k + 1}: no paper of another colour behind a picture", not paper, paper)
+                        boxed = raster_backgrounds(pg)
+                        check(f"{lid} slide {k + 1}: a raster picture's sheet is the slide's colour", not boxed, boxed)
                         empty = pg.evaluate(EMPTY)
                         if empty > 45: print(f"WARN {lid} slide {k + 1}: {empty} % of the sheet is empty")
                     if shots:

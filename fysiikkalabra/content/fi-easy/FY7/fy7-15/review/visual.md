@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ec497d50cf044e18
+CONTENT-HASH: 38d0ab1c6085b20e
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, figure polarisaattorit: the purple dotted projection lines are unexplained, and purple is the palette's momentum colour; make them muted grey (#6b7480), dotted.
-- [Minor] lesson.md, figure polarisaattorit: the field after each film is blue (the velocity colour), while the simulation's legend uses brown for the oscillation direction; use the same brown.
 
 ## Checked
-- fieasy-15-fig-390 (new figure polarisaattorit): legible, labels clear of shapes, order and shrinking arrows read; alt text read in source.
-- fieasy-15-sim-390: readout and canvas intact at the default angles (the changed angle branch, over 90°, not set).
+- batch delta review: sim-390, fig-1..9-390, fig-row-1280, theory-1280-1..3, stage-selita-390-4..5, stage-tutki-390-2, open-ennusta-1280-1..2; closed boxes and feedback from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
