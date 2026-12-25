@@ -246,7 +246,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write, on the basis of your tables: how did the field at the centre of the coil change when the same coil was stretched to twice its length? What quantity therefore determines the field? How did the field change when the sensor moved from the centre to the end of the coil and beyond it?",
+      "prompt": "Write, on the basis of your tables: how did the field at the centre of the coil change when the same coil was stretched to twice its length? What quantity therefore determines the field? How did the field change when the sensor moved from the centre to the end of the coil and beyond it? Also say whether the numbers are model values or measured results, and name one assumption of the model.",
       "model": "When the coil of $200$ turns was stretched from $20\\,\\text{cm}$ to $40\\,\\text{cm}$, the field at the centre fell to about a half, from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$ in the values of the model. At the same time the turn density $n = N : l$ was halved. So the field is not determined by the total number of turns but by the turn density and the current. In experiment 2 the field stayed almost the same in the middle part of the coil ($2.46\\,\\text{mT}$ at the centre, $2.41\\,\\text{mT}$ at $5\\,\\text{cm}$), was about a half at the end ($1.25\\,\\text{mT}$) and weakened quickly outside the coil. Inside a long coil the field is therefore almost uniform, but not right up to the ends. The model has no iron core and no Earth's field.",
       "criteria": [
         "I compare the numbers of experiment 1 and state that doubling the length about halved the field.",

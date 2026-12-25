@@ -246,7 +246,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: Miten käämin keskellä oleva kenttä muuttui, kun sama käämi venytettiin kaksinkertaiseen pituuteen? Mikä suure siis määrää kentän? Miten kenttä muuttui, kun anturi siirtyi keskeltä käämin päähän ja sen ulkopuolelle?",
+      "prompt": "Kirjoita taulukoidesi perusteella: Miten käämin keskellä oleva kenttä muuttui, kun sama käämi venytettiin kaksinkertaiseen pituuteen? Mikä suure siis määrää kentän? Miten kenttä muuttui, kun anturi siirtyi keskeltä käämin päähän ja sen ulkopuolelle? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia, ja yksi mallin oletus.",
       "model": "Kun $200$ kierroksen käämi venytettiin $20\\,\\text{cm}$:stä $40\\,\\text{cm}$:iin, keskikohdan kenttä pieneni noin puoleen. Mallin arvot olivat $2{,}46\\,\\text{mT}$ ja $1{,}25\\,\\text{mT}$. Samalla kierrostiheys $n = N : l$ puolittui. Kenttää ei siis määrää kierrosten kokonaismäärä vaan kierrostiheys ja virta. Kokeessa 2 kenttä pysyi lähes samana käämin keskiosassa ($2{,}46\\,\\text{mT}$ keskellä ja $2{,}41\\,\\text{mT}$ kohdassa $5\\,\\text{cm}$). Käämin päässä kenttä oli noin puolet ($1{,}25\\,\\text{mT}$), ja käämin ulkopuolella se heikkeni nopeasti. Pitkän käämin sisällä kenttä on siis lähes homogeeninen, mutta ei aivan päihin asti. Mallissa ei ole rautasydäntä eikä Maan kenttää.",
       "criteria": [
         "Vertaan kokeen 1 lukuja ja kerron, että kaksinkertainen pituus noin puolitti kentän.",

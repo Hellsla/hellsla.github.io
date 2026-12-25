@@ -275,7 +275,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: muuttiko magneettikenttä protonin vauhtia? Miten osumakohta ja radan säde riippuivat vauhdista? Miksi nopeusvalitsimen läpi kulkivat suoraan kaikki hiukkaset, vaikka niiden massat ja varaukset olivat erilaiset?",
+      "prompt": "Kirjoita taulukoidesi perusteella: muuttiko magneettikenttä protonin vauhtia? Miten osumakohta ja radan säde riippuivat vauhdista? Miksi nopeusvalitsimen läpi kulkivat suoraan kaikki hiukkaset, vaikka niiden massat ja varaukset olivat erilaiset? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Vauhti oli lopussa sama kuin alussa, esimerkiksi $1{,}00 \\cdot 10^{6}\\,\\text{m/s}$, vaikka protonin liike kääntyi vastakkaiseen suuntaan: magneettinen voima on kohtisuorassa nopeutta vastaan eikä tee työtä. Kun vauhti kaksinkertaistui $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$:sta $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$:iin, osumakohta siirtyi $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin, joten myös säde $r = d : 2$ kaksinkertaistui: säde on suoraan verrannollinen vauhtiin. Nopeusvalitsimessa poikkeama oli $0\\,\\text{cm}$ kaikilla hiukkasilla. Alfahiukkaseen vaikutti sekä sähköinen että magneettinen voima $48\\,\\text{fN}$, kaksinkertainen protonin $24\\,\\text{fN}$:iin verrattuna, mutta voimat olivat yhä yhtä suuret ja vastakkaiset, joten kokonaisvoima oli nolla. Ehdosta $|q|E = |q|vB$ varaus supistuu, ja suoraan kulkee vauhti $v = E : B = 1{,}0 \\cdot 10^{6}\\,\\text{m/s}$. Luvut ovat mallin arvoja.",
       "criteria": [
         "Totesin taulukon perusteella, että vauhti pysyi samana, ja perustelin sen sillä, että voima on kohtisuorassa nopeutta vastaan.",
