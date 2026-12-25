@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cd6c1a5e3b105178
+CONTENT-HASH: 8e85730d2ef2706d
 
 ## Blocking
 
 ## Polish
-- [Minor] fig fy4-15 ilmalierio (carried, not re-checked) — an air-particle circle sits on the ρ of "m = ρAvt" — move that particle clear of the label.
+- [Minor] figure "m = ρAvt" (wind cylinder, carried) — an air-particle circle sits against the ρ of the label — move that particle clear of the label.
 
 ## Checked
-- Own 390 px capture of the built preview page: inquiry check "2", hint 3 opened; the product wraps after a multiplication dot, 9.81 · 8.0 W stays together, inside the hint box.
-- No KaTeX errors, page width 390 px. Delta only: figures and the rest of the page not re-captured.
+- contact-1.png (opening, figures, worked example, first inquiry stages).
+- stage-selita-390-1, theory-1280-1, theory-1280-3: changed "Power tells how much energy per second" paragraph, figure beside and below the text, layout intact.
+- Own captures of the built en preview at 390 and 1280 px, details opened: the Stop and think answer and the Summary with the new "average power" clause; units and symbols render, no KaTeX errors, no horizontal overflow.
+- Delta only: other captures not reopened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 5

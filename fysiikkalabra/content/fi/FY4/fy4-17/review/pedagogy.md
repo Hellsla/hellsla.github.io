@@ -1,22 +1,25 @@
-VERDICT: FAIL
-CONTENT-HASH: 18fc366f5099614c
+VERDICT: PASS
+CONTENT-HASH: efa8f8a9b188267a
 
 ## Blocking
-- assets/sims/fy4/fy4-17/sim.js:217 — The material-independent scale (7800·V·g across 130/160 units) makes most force arrows unreadable. At 390 px, held pine (Koe 1) shows G and F_p as dots and noste as a stub of a few pixels; birch and pine in Koe 2 are the same. At 1280 px, pine G is about 7 px. The force diagram the lesson asks students to read shows nothing for the light materials. — Keep one scale per volume for all materials, but make small forces legible (pine G at least about 25 CSS px at 390 px). For example, use `S = D.len / (2700·V·g)`, and draw arrows that do not fit with a visible break mark so a cut arrow is not read as a true length.
-- assets/sims/fy4/fy4-17/sim.js:217 — `Math.max(7800, P.neste)` changes the scale when the liquid is mercury. In Koe 4 the steel cube's G arrow shrinks by over 40 % on switching from water to mercury although G stays 76,5 N. That supports the distractor "paino on elohopeassa pienempi". — Remove `P.neste` from the scale, and mark any arrow that does not fit as above.
+
+None.
 
 ## Polish
-- content/fi/FY4/fy4-17/inquiry.json:113 — The prompt is hard to follow. Suggest: "Alumiinikuutiota pidetään tangolla kokonaan veden alla. Miten noste muuttuu, kun kuutio työnnetään syvemmälle?"
-- content/fi/FY4/fy4-17/inquiry.json:465 (exp-4 mercury feedback) — "koko kuution upottaessa" is ungrammatical. Suggest: "kun koko kuutio on upoksissa, noste olisi $133\,\text{N}$".
-- content/fi/FY4/fy4-17/inquiry.json:594 — Laskutehtävä is close to the worked example (floating wooden cube, mass given, submerged volume). Asking for the mass from the submerged volume would test more.
+- assets/sims/fy4/fy4-17/sim.js (diagram, scale `S`) — at 390 px the held pine cube's G arrow is only about 10–15 px; readable and comparable, but small. Enlarging `D.len` (long arrows already get a break mark) would help.
+- content/fi/FY4/fy4-17/inquiry.json (exp-4, mercury feedback) — "koko kuution upottaessa" is ungrammatical. Write "kun koko kuutio on upoksissa, noste olisi $133\,\text{N}$".
+- content/fi/FY4/fy4-17/lesson.md:131 — the paragraph under "Uppoaa, kelluu tai nousee" exceeds about 120 words. Split before "Voimat määräävät kiihtyvyyden suunnan".
+- content/fi/FY4/fy4-17/inquiry.json (check-2) — close to the worked example (floating wooden cube, mass given, submerged volume). Asking for the mass from the submerged volume would test more.
+- assets/sims/fy4/fy4-17/sim.js (note `selite`, lang) — "voimat ovat samassa mittakaavassa" stands under diagrams where steel's arrows are shortened; the break mark is explained only in Käyttöohje. Add "katkaisumerkillä lyhennettyjä lukuun ottamatta" if the teacher allows the text.
 
 ## Checked
-- Path from pressure difference to Arkhimedes to floating; opening question answered; slot goals covered, air included.
-- Predictions precede evidence; experiments can refute them; variables locked; option feedback repairs misconceptions.
-- Steel and pine noste arrows are now equal in Koe 1 (previous finding fixed in that respect).
-- Theory figures sit beside their text and are legible.
+- Path from pressure difference to Archimedes to floating; opening question answered; slot goals covered, air included.
+- Predictions precede evidence; experiments can refute them; variables locked; feedback repairs misconceptions.
+- Both previous blocking findings fixed (preview, 390 and 1280 px): pine arrows are readable, steel's weight arrow keeps its length in water and mercury, shortened arrows carry a break mark.
+- Equal buoyancy arrows for pine and steel; floating birch shows equal G and buoyancy.
+- Theory figures beside their text and legible.
 - Worked example staged, symbolic first, force diagram before equations.
-- fbd plan: identify (check-1), equations, draw (check-3); each distractor has one error that its feedback names.
+- fbd plan: identify, equations, draw; each distractor diagram has one error that its feedback names, descriptions reveal no answer.
 - Exit ticket tests the core idea.
-- Simulation tried in preview at 390 and 1280 px (held pine, steel, steel in mercury).
+- The packet's simulation captures are stale (old arrow scale); judged from a live preview instead.
 - Exercise set not judged (reviewed separately).

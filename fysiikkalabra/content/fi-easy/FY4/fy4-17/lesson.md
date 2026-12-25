@@ -332,7 +332,7 @@ Toinen virhe on ajatella, että noste on suurempi syvemmällä. Kun kappale on k
 
 Kolmas virhe on väittää, että uppoavaan kappaleeseen ei kohdistu nostetta. Jousivaa'an lukema vedessä on pienempi kuin ilmassa, vaikka kappale uppoaisi.
 
-Neljäs virhe on kirjoittaa aina $F_\text{noste} = G$. Noste on yhtä suuri kuin paino vain silloin, kun kappale on levossa eikä siihen vaikuta mikään muu voima (lanka, tanko tai pohja), esimerkiksi kun kappale kelluu.
+Neljäs virhe on kirjoittaa aina $F_\text{noste} = G$. Noste on yhtä suuri kuin paino vain silloin, kun kappaleella ei ole kiihtyvyyttä ylös tai alas eikä siihen vaikuta mikään muu pystysuora voima (lanka, tanko tai pohja), esimerkiksi kun kappale kelluu.
 
 ## Tiivistelmä
 - Noste $\overline{F}_\text{noste}$ on voima, jolla neste tai kaasu työntää kappaletta. Se osoittaa levossa olevassa nesteessä suoraan ylös. Noste syntyy, koska paine kasvaa syvyyden mukana.

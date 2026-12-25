@@ -1,22 +1,23 @@
 VERDICT: FAIL
-CONTENT-HASH: 953c44163dabd88f
+CONTENT-HASH: 489372ea6d93790d
 
 ## Blocking
-- assets/sims/fy4/fy4-17 (force panel; sim-390.png, sim-t25-390.png) — Arrows for light bodies are unreadable. At 390 px the held pine cube (Koe 1, $G = 4{,}41\,\text{N}$, noste $9{,}81\,\text{N}$) shows $\overline{G}$ and $\overline{F}_\text{p}$ as dots and noste as a stub; the floating cube of Koe 2 and the default birch cube show the same. Direction and equal length, the thing to be seen, cannot be read. — Choose a scale that makes the smallest key force at least about 25 CSS px; mark an arrow that does not fit as cut (the Käyttöohje already sends the student to the readout for it).
-- content/fi-easy/FY4/fy4-17/inquiry.json:135 (and the sim's scale) — "yksi newton on piirretty aina yhtä pitkäksi" is false: the scale changes with liquid and volume. In preview, the $1{,}0\,\text{dm}^3$ steel cube's $\overline{G}$ arrow ($76{,}5\,\text{N}$) shrinks by about 40 % from water to mercury (Koe 4), and a $2{,}0\,\text{dm}^3$ cube ($153\,\text{N}$) gets the same length as the $1{,}0\,\text{dm}^3$ one. This supports the Koe 4 distractor "paino on elohopeassa pienempi". — Keep one scale for all liquids and volumes, with cut marks for long arrows; at minimum the scale must not change with the liquid, and the sentence must say what stays fixed.
+- assets/sims/fy4/fy4-17/sim.js:218-219 — Shrinking every arrow by one factor makes noste depend on the material in the picture. In Koe 1 (held, $1{,}0\,\text{dm}^3$, 390 px) pine and aluminium show the same $\overline{F}_\text{noste}$ arrow, but steel shows one under half as long, a stub almost hidden by the break mark, although noste is $9{,}81\,\text{N}$ for all. This supports the misconception that pred-1 and Koe 1 are meant to refute, and Käyttöohje tells the student to compare lengths when the volume is the same. — Keep noste at its true length for a given volume and cut only the arrows that do not fit (or use one scale where noste never shrinks); update the Käyttöohje sentence to match.
 
 ## Polish
-- content/fi-easy/FY4/fy4-17/inquiry.json:113 — The prompt is hard to follow. "Alumiinikuutiota pidetään tangolla kokonaan veden alla. Miten noste muuttuu, kun kuutiota työnnetään syvemmälle?"
-- assets/sims/fy4/fy4-17 (sim-t25) — The status says "uppoaa" while a floating birch cube only bobs downward ($F_\text{noste} > G$), against the theory's meaning of uppoaa. Use "liikkuu alas" / "liikkuu ylös".
-- content/fi-easy/FY4/fy4-17/lesson.md:58 — "Sitä sanotaan nimellä noste" → "Sitä kutsutaan nosteeksi".
-- content/fi-easy/FY4/fy4-17/inquiry.json:589 — Check 2 is close to the worked example (floating wooden cube, mass given, submerged volume). Asking the mass from the submerged volume would test more.
+- assets/sims/fy4/fy4-17/sim.js:227 — At 390 px the pine cube's $\overline{G}$ (floating: noste too) is only about 11 px long. Direction and equality can now be read from the arrowheads, so this is no longer Blocking as in my last report, but it is small. — Use a longer minimum scale (about 25 px).
+- content/fi-easy/FY4/fy4-17/inquiry.json:113 — "pidetään veden alla ... kunnes se on kokonaan veden alla" is hard to follow. — "Alumiinikuutiota pidetään tangolla kokonaan veden alla. Miten noste muuttuu, kun kuutiota työnnetään syvemmälle?"
+- assets/sims/fy4/fy4-17/sim.js:105 — Status "uppoaa" shows while a floating birch cube only bobs downward, against the theory's meaning of uppoaa. — "liikkuu alas" / "liikkuu ylös".
+- content/fi-easy/FY4/fy4-17/lesson.md:58 — Heavy wording. — "alapintaan kohdistuva voima on suurempi"; "ne kumoavat toisensa"; "Sitä kutsutaan nosteeksi".
+- content/fi-easy/FY4/fy4-17/inquiry.json:589 — Check 2 is close to the worked example (floating wooden cube, mass given). — Asking the mass from the submerged volume would test more.
 
 ## Checked
 - Path from pressure difference to Arkhimedes to floating; opening question answered; slot goals covered, air included.
-- Predictions precede the evidence; experiments can refute them; variables locked; option feedback repairs misconceptions.
-- Theory figures beside their text, legible; descriptions give the data.
+- Predictions precede the evidence; experiments can refute them; variables locked; feedback repairs misconceptions.
+- Simulation tried at 390 px from a fresh preview: pine, steel, aluminium, mercury, 2 dm³.
+- Theory figures beside their text, legible.
 - Worked example staged, symbolic first, force diagram before equations.
-- fbd plan: identify (check-1), equations, draw (check-3); each distractor has one error that its feedback names.
+- fbd plan: identify, equations, draw; each distractor has one error that its feedback names.
 - Exit ticket tests the core idea; workload fits one lesson.
-- Simulation tried in preview at 390 px (pine, steel, mercury, 2 dm³).
+- Files edited during the review were re-checked; review/shots predate the latest sim change.
 - Exercise set not judged (reviewed separately).

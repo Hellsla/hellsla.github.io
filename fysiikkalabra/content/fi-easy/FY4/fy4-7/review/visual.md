@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cc6232ce53b718a1
+CONTENT-HASH: 8d3daeda1bfcd7bc
 
 ## Blocking
 (none)
@@ -9,7 +9,8 @@ CONTENT-HASH: cc6232ce53b718a1
 - [Minor] inquiry.json howto: "Normaali on puolet hitaampi" is ambiguous — "Normaali näyttää liikkeen puolet hitaampana."
 
 ## Checked
-- batch delta review: sim-390, sim-t100-1280 (bars above the ramp, as the howto says), all figures at 390 px (darker orange labels legible), fig-row-1280, own 390 px crops of the pause question, E_p paragraph, feedback, howto, calc text and johtopäätös prompt.
+- Delta: the rewritten hook in stage-herata-390 (quantities render, paragraph flows, question block and retrieval card intact).
+- top-1280 (opening and Miksi question, consistent with the new hook).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: b3e35dd6cf6b7de8
+CONTENT-HASH: 9a3ccfd8b15856f4
 
 ## Blocking
-(none)
 
 ## Polish
-- content/en/FY4/fy4-17/inquiry.json:223 — exp-2 (tests prediction 2; the conclusion depends on it) is folded into "More to investigate" at 390 px, so it reads as extra — add "core": true.
-- content/en/FY4/fy4-17/inquiry.json:388 — exp-4 says record all three liquids, but its minimum is 2, so "A steel cube floats in mercury. Why?" can follow water and sea water only — set "min": 3.
-- assets/sims/fy4/fy4-17/sim.js:217 — the scale is set by the 76.5 N steel weight, so in water the arrows are tiny (about 5 and 11 px for pine at 390 px) and hard to compare — lengthen the diagram's reference arrow or scale by the chosen cube and liquid.
-- content/en/FY4/fy4-17/lesson.md:119 — "Sinks, floats or rises" is one paragraph of about 200 words (the two following theory paragraphs about floating and submerged bodies are also long) — split it: forces and release; rising to the surface and floating.
-- content/en/FY4/fy4-17/lesson.md:181 — the sentence lacks a verb for the buoyant force — "The weight $\overline{G}$ points down from the centre. The buoyant force $\overline{F}_\text{buoyancy}$ points up and ends at the bottom surface. The cube is at rest, so the arrows are equally long."
+- assets/sims/fy4/fy4-17/sim.js:227 — on a phone the free-body arrows of the main cases (pine, birch, 1.0 dm³) are about 10–15 px, mostly arrowhead, so the F = G comparison is hard to see although the panel has room — enlarge the force scale (D.len) where no arrow has to be broken.
+- content/en/FY4/fy4-17/lesson.md:181 — the sentence lacks a verb — "The weight starts from the centre and points down; the buoyant force points up and ends at the bottom surface. The cube is at rest, so the arrows are equally long."
+- content/en/FY4/fy4-17/lesson.md:119 — one paragraph of about 170 words — start a new paragraph at "The forces set the direction of the acceleration".
+- content/en/FY4/fy4-17/inquiry.json (check-2) — same density and fraction (640 kg/m³, 64.0 %) as the worked example, so the answer can be reused from it — use other data, e.g. a density of 720 kg/m³.
+- content/en/FY4/fy4-17/lesson.md:161 — "The buoyant force on the volume of 0.070 m³ of a person" is awkward — "A person has a volume of about 0.070 m³, so the buoyant force of the air on them is only about 0.9 N".
 
 ## Checked
-- Path: pressure retrieval, buoyant force, Archimedes, floating, submerged, air; opening question and slot goals answered.
-- Predictions 1-3 can each be refuted by their experiments; locked and varied parameters are sound.
-- No answer shown before commitment in the visible simulation or experiment text.
-- Worked example is staged and solves symbolically first; force diagram precedes equations.
-- fbd plan: identify (check 1), draw (check 3), equations (check 2, transfer); each wrong diagram has one error with matching feedback.
-- Check, transfer and exit-ticket solutions can be followed step by step.
-- Theory figures sit beside their paragraphs and are legible at 390 and 1280 px.
-- Core path fits one lesson; experiments 3-4, reflection and transfer are extras.
-- Exercise set not judged (reviewed apart).
+- Learning path goes from pressure differences to Archimedes, floating, submerged and air; the opening question is answered; slot goals only.
+- Predictions 1–3 come before the evidence, and experiments 1–3 can each refute their prediction, with controlled variables locked.
+- The buoyant force is computed from the displaced volume, and floating emerges from the motion.
+- Theory figures sit by their paragraphs and are legible at 390 and 1280 px.
+- The worked example is staged, symbolic first, with the force diagram before the equation.
+- Force-diagram plan: identify, draw and equations are practised; each distractor has one error that its feedback names; descriptions reveal nothing.
+- Solutions of the transfer task and checks draw the diagram first and can be followed.
+- The exit ticket tests the core ideas.
+- Workload fits one lesson (experiments 3–4 and transfer are optional).
+- Phone captures show nothing clipped; exercise set not judged here.

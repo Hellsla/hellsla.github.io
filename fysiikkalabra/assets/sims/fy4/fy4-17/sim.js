@@ -207,14 +207,15 @@ new p5((p) => {
     lab(name, x + 8 * U, y0 + len * 0.5 + fh * 0.36, 'l', fh, BLUE);
   }
 
-  // When the longest arrow does not fit, it is drawn D.room long. Forces up to 0,75 of that keep their true length; the longer
-  // ones share what is left, so that in equilibrium the arrows up and down still add up (in motion they keep their ratio to the longest).
-  function fitLengths(lens, equilibrium) {
-    const M = Math.max(...lens), room = D.room, R = 0.75 * room;
-    if (M <= room) return (x) => x;
-    const others = lens.slice(); others.splice(others.indexOf(M), 1);
-    const small = others.filter((x) => x <= R).reduce((a, x) => a + x, 0), big = others.filter((x) => x > R).reduce((a, x) => a + x, 0);
-    return (x) => x >= M * 0.999 ? room : equilibrium && big > 0 ? (x <= R ? x : (room - small) * x / big) : !equilibrium && x <= R ? x : room * x / M;
+  // Which drawn length each arrow gets (canvas units). Everything fits: true lengths. Only the weight (or the drag) does not fit: the
+  // buoyant force keeps its true length and the weight is D.room long; in equilibrium the third force is what is left, so the arrows
+  // still add up (in motion lengths stay in order). The buoyant force is over half of D.room (mercury): every arrow by the same factor.
+  // A shortened arrow gets a break mark.
+  function fitArrows(g1, fn, max, equilibrium) {
+    const room = D.room;
+    if (max <= room) return (x) => x;
+    if (fn > room / 2 || fn >= g1 || max > g1 * 1.001) return (x) => x * room / max;
+    return (x) => x >= g1 * 0.999 ? room : x <= fn * 1.001 ? x : equilibrium ? room - fn : fn + (room - fn) * (x - fn) / (g1 - fn);
   }
 
   // --- the force diagram: the cube as a plain rectangle, every force to one scale ---
@@ -225,7 +226,7 @@ new p5((p) => {
     else { p.rect(406, 0, 194, 400); p.stroke(220); p.strokeWeight(1); p.line(406, 0, 406, 400); }
     lab(__('voimakuvio'), narrow ? 10 : 414, fh + 4, 'l', fh, INKC);
     const S = D.len / (2700 * P.V * 1e-3 * g);                              // one scale for each volume, the same for every material and liquid (aluminium's weight is D.len long)
-    fit = fitLengths([G, b.Fn, Nfl, held ? Math.abs(Fp) : Math.abs(FvDrag)].map((f) => f * S), held || settled);   // arrows too long for the panel are shortened and get a break mark
+    fit = fitArrows(G * S, b.Fn * S, Math.max(G, b.Fn, Nfl, held ? Math.abs(Fp) : Math.abs(FvDrag)) * S, held || settled);
     p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h);
     const top = D.y - D.h / 2, bot = D.y + D.h / 2;
     arrow(D.x, D.y, G * S, 1, '$\\overline{G}$', fh, 'r', false, PH);
