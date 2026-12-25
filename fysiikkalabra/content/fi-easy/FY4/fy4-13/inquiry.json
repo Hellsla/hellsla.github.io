@@ -271,12 +271,12 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Selitä mittaustesi ja voimakuvioiden avulla, miksi langan jännitysvoima on pienempi kuin punnuksen paino. Selitä myös, miksi se lähestyy painoa, kun kärry on raskaampi.",
+      "prompt": "Selitä simulaation lukemien ja voimakuvioiden avulla, miksi langan jännitysvoima on pienempi kuin punnuksen paino. Selitä myös, miksi se lähestyy painoa, kun kärry on raskaampi.",
       "criteria": [
         "Vastaus kertoo, että punnus kiihtyy alas. Siksi sen kokonaisvoima $G_2 - T$ osoittaa alas ja $T < G_2$.",
         "Vastaus kertoo, että kärryyn vaikuttaa vaakasuunnassa vain lanka. Siksi $T = m_1 a$, ja raskaampi kärry kiihtyy vähemmän.",
         "Vastaus kertoo, että kun kiihtyvyys pienenee, punnuksen kokonaisvoima $G_2 - T = m_2 a$ pienenee. Silloin $T$ lähestyy painoa $G_2$.",
-        "Vastaus käyttää mittaustulosta, esimerkiksi jännitysvoimaa kahdella eri kärryn massalla."
+        "Vastaus käyttää simulaation lukemaa, esimerkiksi jännitysvoimaa kahdella eri kärryn massalla."
       ],
       "model": "Punnus kiihtyy alas, joten siihen vaikuttava kokonaisvoima $G_2 - T = m_2 a$ osoittaa alas. Siksi $T$ on pienempi kuin paino $G_2 = 4{,}9\\,\\text{N}$. Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Kun kärry on raskaampi, kiihtyvyys pienenee ja punnuksen kokonaisvoima $m_2 a$ pienenee. Silloin $T$ lähestyy painoa. Mallin arvoissa $T = 2{,}45\\,\\text{N}$ kärryn massalla $0{,}50\\,\\text{kg}$, $3{,}27\\,\\text{N}$ massalla $1{,}0\\,\\text{kg}$ ja $3{,}68\\,\\text{N}$ massalla $1{,}5\\,\\text{kg}$. Jännitysvoima olisi yhtä suuri kuin paino vasta, jos kappaleet eivät kiihtyisi. Näin on esimerkiksi silloin, kun kärryä pidetään paikallaan."
     },
@@ -328,7 +328,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mitä opit langan jännitysvoimasta? Palaa myös alun kärryyn. Mikä kärryä vetää, ja kuinka suuri sen voima on verrattuna punnuksen painoon? Miksi punnus laskee hitaammin kuin vapaasti putoava kappale?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mitä opit langan jännitysvoimasta? Palaa myös alun kärryyn. Mikä kärryä vetää, ja kuinka suuri sen voima on verrattuna punnuksen painoon? Miksi punnus laskee hitaammin kuin vapaasti putoava kappale?",
       "predictions": [
         "pred-1",
         "pred-2"

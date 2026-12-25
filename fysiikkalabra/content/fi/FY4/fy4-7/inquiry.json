@@ -68,7 +68,7 @@
         {
           "text": "Yhdeksän kertaa korkeammalle, koska nousukorkeus kasvaa nopeuden neliössä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: nopeuksilla $1{,}0$, $2{,}0$ ja $3{,}0\\,\\text{m/s}$ kärry nousee korkeuksille $0{,}051\\,\\text{m}$, $0{,}20\\,\\text{m}$ ja $0{,}46\\,\\text{m}$, eli suhteessa $1 : 4 : 9$. Nousuun tarvittava energia ja siis liike-energia kasvaa nopeuden neliössä."
+          "feedback": "Mallissa käy juuri näin: nopeuksilla $1{,}0$, $2{,}0$ ja $3{,}0\\,\\text{m/s}$ kärry nousee korkeuksille $0{,}051\\,\\text{m}$, $0{,}20\\,\\text{m}$ ja $0{,}46\\,\\text{m}$, eli suhteessa $1 : 4 : 9$. Nousuun tarvittava energia ja siis liike-energia kasvaa nopeuden neliössä."
         },
         {
           "text": "Alle kolme kertaa korkeammalle, koska ramppi hidastaa nopeaa kärryä voimakkaammin.",
@@ -99,7 +99,7 @@
         {
           "text": "Yhtä korkealle kummassakin, ja se palaa juurelle samalla nopeudella kuin lähti.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kärry nousee kummassakin rampissa korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$. Painovoiman potentiaalienergia riippuu vain korkeudesta, ja painovoima palauttaa energian kokonaan liike-energiaksi."
+          "feedback": "Mallissa käy juuri näin: kärry nousee kummassakin rampissa korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$. Painovoiman potentiaalienergia riippuu vain korkeudesta, ja painovoima palauttaa energian kokonaan liike-energiaksi."
         },
         {
           "text": "Yhtä korkealle kummassakin, mutta jyrkästä rampista se palaa nopeammin.",

@@ -96,7 +96,7 @@
         },
         {
           "text": "Koko kuutio, koska kuutio on tehty puusta, joka imee vettä.",
-          "feedback": "Mallissa kuutio ei ime itseensä vettä. Jos koko kuutio olisi veden alla, noste olisi $9{,}81\\,\\text{N}$, joka on suurempi kuin paino $4{,}41\\,\\text{N}$, ja kuutio nousisi pintaan. Se asettuu kellumaan vasta, kun noste on pienentynyt painon suuruiseksi."
+          "feedback": "Mallissa käy toisin. Mallissa kuutio ei ime itseensä vettä. Jos koko kuutio olisi veden alla, noste olisi $9{,}81\\,\\text{N}$, joka on suurempi kuin paino $4{,}41\\,\\text{N}$, ja kuutio nousisi pintaan. Se asettuu kellumaan vasta, kun noste on pienentynyt painon suuruiseksi."
         }
       ]
     },
@@ -480,11 +480,11 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä omien mittaustesi avulla, mistä noste riippuu, milloin kuutio kelluu ja mitä veden alla olevasta osuudesta voi päätellä.",
+      "prompt": "Selitä simulaation lukemien avulla, mistä noste riippuu, milloin kuutio kelluu ja mitä veden alla olevasta osuudesta voi päätellä.",
       "criteria": [
-        "Vastaus kertoo, että noste on syrjäytetyn veden paino ja riippuu syrjäytetystä tilavuudesta eikä kuution aineesta tai painosta; omana mittauksena esimerkiksi sama noste $9{,}81\\,\\text{N}$ männyllä ja teräksellä.",
+        "Vastaus kertoo, että noste on syrjäytetyn veden paino ja riippuu syrjäytetystä tilavuudesta eikä kuution aineesta tai painosta; omana lukemana esimerkiksi sama noste $9{,}81\\,\\text{N}$ männyllä ja teräksellä.",
         "Vastaus kertoo, että kelluvalla kuutiolla noste on yhtä suuri kuin paino ja kokonaisvoima on nolla.",
-        "Vastaus kertoo, että veden alla oleva osuus on kuution ja veden tiheyksien suhde, omalla mittauksella perusteltuna (männyllä $45{,}0\\,\\%$, jäällä $91{,}7\\,\\%$).",
+        "Vastaus kertoo, että veden alla oleva osuus on kuution ja veden tiheyksien suhde, omalla simulaation lukemalla perusteltuna (männyllä $45{,}0\\,\\%$, jäällä $91{,}7\\,\\%$).",
         "Vastaus selittää, miksi alumiinikuutio ei kellu: sen paino on suurempi kuin noste silloinkin, kun kuutio on kokonaan veden alla."
       ],
       "model": "Kokeessa 1 mäntykuution ja teräskuution noste oli molemmilla $9{,}81\\,\\text{N}$, vaikka paino oli $4{,}41\\,\\text{N}$ ja $76{,}5\\,\\text{N}$. Noste on syrjäytetyn veden paino, ja molemmat kuutiot syrjäyttivät saman $1{,}0\\,\\text{dm}^3$:n vesitilavuuden. Kokeessa 2 mänty ja jää asettuivat kellumaan, ja niillä noste oli yhtä suuri kuin paino, $4{,}41\\,\\text{N}$ ja $9{,}00\\,\\text{N}$, jolloin kokonaisvoima oli nolla. Veden alla oli männystä $45{,}0\\,\\%$ ja jäästä $91{,}7\\,\\%$, mikä on sama kuin tiheyksien suhde $\\dfrac{450}{1000}$ ja $\\dfrac{917}{1000}$. Alumiinikuutio ei kellunut: täysin veden alla sen noste $9{,}81\\,\\text{N}$ oli pienempi kuin paino $26{,}5\\,\\text{N}$, joten se upposi pohjaan, jossa lisäksi pohjan tukivoima kantoi erotuksen. Kelluminen vaatii siis, että kappaleen tiheys on pienempi kuin nesteen."
@@ -504,7 +504,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mikä yllätti eniten? Kirjoita omin sanoin, miksi raskaan laivan noste voi olla yhtä suuri kuin sen paino.",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mikä yllätti eniten? Kirjoita omin sanoin, miksi raskaan laivan noste voi olla yhtä suuri kuin sen paino.",
       "predictions": [
         "pred-1",
         "pred-2",

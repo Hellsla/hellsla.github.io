@@ -437,7 +437,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä omien mittaustesi avulla, miten pysähtymismatka riippuu nopeudesta ja miksi $10\\,\\text{km/h}$ suurempi nopeus voi muuttaa pysähtymisen törmäykseksi, jonka nopeus on yllättävän suuri.",
+      "prompt": "Selitä simulaation lukemien avulla, miten pysähtymismatka riippuu nopeudesta ja miksi $10\\,\\text{km/h}$ suurempi nopeus voi muuttaa pysähtymisen törmäykseksi, jonka nopeus on yllättävän suuri.",
       "criteria": [
         "Vastaus erottaa reaktiomatkan ja jarrutusmatkan ja kertoo, että reaktiomatka kaksinkertaistuu ja jarrutusmatka nelinkertaistuu, kun nopeus kaksinkertaistuu.",
         "Vastaus käyttää omia lukuja, esimerkiksi $s_\\text{j}$ $10{,}7\\,\\text{m}$ ja $42{,}9\\,\\text{m}$ nopeuksilla $50$ ja $100\\,\\text{km/h}$.",
@@ -461,7 +461,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin ja teoriaan. Mikä yllätti eniten? Kirjoita omin sanoin, miksi pieni nopeuden lisäys voi olla ratkaiseva ja miksi turvavyö pienentää voimaa, vaikka liikemäärän muutos on sama.",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Mikä yllätti eniten? Kirjoita omin sanoin, miksi pieni nopeuden lisäys voi olla ratkaiseva ja miksi turvavyö pienentää voimaa, vaikka liikemäärän muutos on sama.",
       "predictions": [
         "pred-1",
         "pred-2",

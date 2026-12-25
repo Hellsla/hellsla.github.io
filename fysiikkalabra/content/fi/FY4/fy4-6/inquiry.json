@@ -256,12 +256,12 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla, miksi laatikko pysyy loivalla lankulla paikallaan mutta lähtee jyrkemmällä liukumaan, ja miksi massa ei vaikuta kiihtyvyyteen.",
+      "prompt": "Selitä simulaation lukemien avulla, miksi laatikko pysyy loivalla lankulla paikallaan mutta lähtee jyrkemmällä liukumaan, ja miksi massa ei vaikuta kiihtyvyyteen.",
       "criteria": [
         "Vastaus kertoo, että levossa lepokitka on yhtä suuri kuin rinteen suuntainen komponentti $G_x = mg\\sin\\alpha$ ja kasvaa kulman mukana.",
         "Vastaus kertoo, että tukivoima $N = mg\\cos\\alpha$ ja siksi lepokitkan yläraja $\\mu_0 N$ pienenevät kulman kasvaessa, ja liukuminen alkaa, kun $G_x$ ylittää ylärajan.",
         "Vastaus kertoo, että sekä rinteen suuntainen komponentti että kitka ovat verrannollisia massaan, joten massa supistuu.",
-        "Vastaus käyttää mittaustuloksia, esimerkiksi kitkaa kahdella kulmalla tai kiihtyvyyttä kahdella massalla."
+        "Vastaus käyttää simulaation lukemia, esimerkiksi kitkaa kahdella kulmalla tai kiihtyvyyttä kahdella massalla."
       ],
       "model": "Levossa laatikkoon vaikuttava lepokitka on yhtä suuri kuin rinnettä alas vievä komponentti $G_x = mg\\sin\\alpha$, joten se kasvaa kulman mukana: mallin arvoissa $3{,}4\\,\\text{N}$ kulmalla $10^\\circ$ ja $8{,}6\\,\\text{N}$ kulmalla $26^\\circ$. Samalla tukivoima $N = mg\\cos\\alpha$ pienenee, ja sen mukana lepokitkan yläraja $\\mu_0 N$. Kun $G_x$ ylittää ylärajan, noin kulmalla $27^\\circ$, laatikko lähtee liukumaan, ja kitka putoaa liukukitkaksi $\\mu N$, mallin arvoissa $5{,}2\\,\\text{N}$. Sekä $G_x$ että kitka ovat verrannollisia massaan, joten massa supistuu, ja kulmalla $35^\\circ$ kiihtyvyys on $3{,}22\\,\\text{m/s}^2$ kaikilla massoilla, mikä näkyy koe 2:n taulukossa. Rajakulman riippumattomuus massasta seuraa ehdosta $\\tan\\alpha_0 = \\mu_0$, jossa massaa ei ole; sitä ei mitattu."
     },
@@ -308,7 +308,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mitä opit lepokitkan suuruudesta? Palaa myös alun laatikkoon: päättele ehdosta $\\tan\\alpha_0 = \\mu_0$, miksi tyhjä ja täyteen pakattu laatikko lähtevät liukumaan samalla sillan kulmalla.",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mitä opit lepokitkan suuruudesta? Palaa myös alun laatikkoon: päättele ehdosta $\\tan\\alpha_0 = \\mu_0$, miksi tyhjä ja täyteen pakattu laatikko lähtevät liukumaan samalla sillan kulmalla.",
       "predictions": [
         "pred-1",
         "pred-2"

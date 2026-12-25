@@ -256,12 +256,12 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your measurements, explain why the box stays in place on a gentle plank but starts to slide on a steeper one, and why the mass does not affect the acceleration.",
+      "prompt": "Using your simulation readings, explain why the box stays in place on a gentle plank but starts to slide on a steeper one, and why the mass does not affect the acceleration.",
       "criteria": [
         "The answer says that at rest the static friction equals the component along the slope $G_x = mg\\sin\\alpha$ and grows with the angle.",
         "The answer says that the normal force $N = mg\\cos\\alpha$ and therefore the upper limit $\\mu_0 N$ of static friction decrease as the angle grows, and sliding starts when $G_x$ exceeds the upper limit.",
         "The answer says that both the component along the slope and the friction are proportional to the mass, so the mass cancels.",
-        "The answer uses the measurement results, for example the friction at two angles or the acceleration at two masses."
+        "The answer uses the simulation readings, for example the friction at two angles or the acceleration at two masses."
       ],
       "model": "At rest the static friction acting on the box equals the component $G_x = mg\\sin\\alpha$ that pulls it down the slope, so it grows with the angle: in the model values $3.4\\,\\text{N}$ at $10^\\circ$ and $8.6\\,\\text{N}$ at $26^\\circ$. At the same time the normal force $N = mg\\cos\\alpha$ decreases, and with it the upper limit $\\mu_0 N$ of static friction. When $G_x$ exceeds the upper limit, at about $27^\\circ$, the box starts to slide, and the friction drops to the sliding friction $\\mu N$, in the model values $5.2\\,\\text{N}$. Both $G_x$ and the friction are proportional to the mass, so the mass cancels, and at $35^\\circ$ the acceleration is $3.22\\,\\text{m/s}^2$ for all masses, which shows in the table of experiment 2. That the limiting angle does not depend on the mass follows from the condition $\\tan\\alpha_0 = \\mu_0$, which contains no mass; this was not measured."
     },
@@ -308,7 +308,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What did you learn about the magnitude of static friction? Also return to the box at the start: from the condition $\\tan\\alpha_0 = \\mu_0$, deduce why an empty box and a box packed full start to slide at the same angle of the ramp.",
+      "prompt": "Compare your predictions with the simulation readings. What did you learn about the magnitude of static friction? Also return to the box at the start: from the condition $\\tan\\alpha_0 = \\mu_0$, deduce why an empty box and a box packed full start to slide at the same angle of the ramp.",
       "predictions": [
         "pred-1",
         "pred-2"

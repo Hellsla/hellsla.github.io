@@ -380,9 +380,9 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Use your measurements to explain what is conserved in all collisions and what only in an elastic collision. Then use Newton's third law to explain why the momentum that cart 1 loses is equal to the momentum that cart 2 gains.",
+      "prompt": "Use your simulation readings to explain what is conserved in all collisions and what only in an elastic collision. Then use Newton's third law to explain why the momentum that cart 1 loses is equal to the momentum that cart 2 gains.",
       "criteria": [
-        "Using the rows of their own measurements, the answer says that the total momentum was the same before and after in both experiments.",
+        "Using the rows of their own simulation readings, the answer says that the total momentum was the same before and after in both experiments.",
         "The answer says that kinetic energy was conserved in the elastic collision but decreased in the perfectly inelastic one, and says where the energy went.",
         "The answer justifies the conservation by the bumpers pushing the carts with equally large forces in opposite directions for the same time, so the impulses and the changes in momentum are equally large and opposite.",
         "The answer mentions the condition: the external forces do not change the momentum, because the weight and the normal force cancel each other and friction is neglected."

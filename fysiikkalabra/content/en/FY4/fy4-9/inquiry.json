@@ -332,9 +332,9 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your measurements, explain what determines how large an impulse the bumper gives the cart, and what determines the greatest force of the bumper. Use the numbers from your tables.",
+      "prompt": "Using your simulation readings, explain what determines how large an impulse the bumper gives the cart, and what determines the greatest force of the bumper. Use the numbers from your tables.",
       "criteria": [
-        "The answer says that in every measurement the impulse was equal to the change in the cart's momentum, and uses the student's own row of measurements.",
+        "The answer says that in every run the impulse was equal to the change in the cart's momentum, and uses the student's own row of simulation readings.",
         "The answer says that the hardness of the bumper did not change the impulse, because the change in momentum was the same.",
         "The answer says that the soft bumper lengthened the collision time and lowered the greatest force.",
         "The answer says that rebounding doubled the change in momentum and therefore also the impulse."

@@ -332,9 +332,9 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla kaksi asiaa. Mikä ratkaisee, kuinka suuren impulssin puskuri antaa kärrylle? Mikä ratkaisee puskurin suurimman voiman? Käytä taulukoiden lukuja.",
+      "prompt": "Selitä simulaation lukemien avulla kaksi asiaa. Mikä ratkaisee, kuinka suuren impulssin puskuri antaa kärrylle? Mikä ratkaisee puskurin suurimman voiman? Käytä taulukoiden lukuja.",
       "criteria": [
-        "Vastaus kertoo, että impulssi oli joka mittauksessa yhtä suuri kuin kärryn liikemäärän muutos. Vastaus käyttää omaa mittausriviä.",
+        "Vastaus kertoo, että impulssi oli joka ajossa yhtä suuri kuin kärryn liikemäärän muutos. Vastaus käyttää omaa simulaation lukemien riviä.",
         "Vastaus kertoo, että puskurin kovuus ei muuttanut impulssia, koska liikemäärän muutos oli sama.",
         "Vastaus kertoo, että pehmeä puskuri pidensi törmäysaikaa ja pienensi suurinta voimaa.",
         "Vastaus kertoo, että kimpoaminen kaksinkertaisti liikemäärän muutoksen ja siksi myös impulssin."

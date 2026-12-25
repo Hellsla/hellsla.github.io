@@ -323,10 +323,10 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Use your measurements to explain when the mechanical energy of the car is conserved and by how much it decreases when a resistive force acts. Then explain why an empty and a full car are equally fast at the bottom of the valley when there is no resistive force.",
+      "prompt": "Use your simulation readings to explain when the mechanical energy of the car is conserved and by how much it decreases when a resistive force acts. Then explain why an empty and a full car are equally fast at the bottom of the valley when there is no resistive force.",
       "criteria": [
         "The answer says that without a resistive force the car rose to the starting height, so the mechanical energy was conserved.",
-        "The answer says that with a resistive force the mechanical energy decreased by the product $F_\\text{res}\\,s$, and uses the student's own row of measurements.",
+        "The answer says that with a resistive force the mechanical energy decreased by the product $F_\\text{res}\\,s$, and uses the student's own row of simulation readings.",
         "The answer explains why the mass does not matter by saying that both the potential energy and the kinetic energy are proportional to the mass.",
         "The answer says that the lost mechanical energy turned into internal energy and did not disappear."
       ],

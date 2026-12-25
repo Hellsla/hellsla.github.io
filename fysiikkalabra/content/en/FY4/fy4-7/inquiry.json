@@ -68,7 +68,7 @@
         {
           "text": "Nine times as high, because the rise height grows with the square of the speed.",
           "correct": true,
-          "feedback": "The model's values support this: at speeds $1.0$, $2.0$ and $3.0\\,\\text{m/s}$ the cart rises to heights $0.051\\,\\text{m}$, $0.20\\,\\text{m}$ and $0.46\\,\\text{m}$, in the ratio $1 : 4 : 9$. The energy needed for the rise, and so the kinetic energy, grows with the square of the speed."
+          "feedback": "This is exactly what happens in the model: at speeds $1.0$, $2.0$ and $3.0\\,\\text{m/s}$ the cart rises to heights $0.051\\,\\text{m}$, $0.20\\,\\text{m}$ and $0.46\\,\\text{m}$, in the ratio $1 : 4 : 9$. The energy needed for the rise, and so the kinetic energy, grows with the square of the speed."
         },
         {
           "text": "Less than three times as high, because the ramp slows a fast cart down more strongly.",
@@ -99,7 +99,7 @@
         {
           "text": "Equally high on both, and it returns to the foot at the same speed at which it started.",
           "correct": true,
-          "feedback": "The model's values support this: the cart rises to $0.46\\,\\text{m}$ on both ramps and returns at $3.0\\,\\text{m/s}$. Gravitational potential energy depends only on height, and gravity returns the energy completely as kinetic energy."
+          "feedback": "This is exactly what happens in the model: the cart rises to $0.46\\,\\text{m}$ on both ramps and returns at $3.0\\,\\text{m/s}$. Gravitational potential energy depends only on height, and gravity returns the energy completely as kinetic energy."
         },
         {
           "text": "Equally high on both, but it returns faster from the steep ramp.",

@@ -323,10 +323,10 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla, milloin vaunun mekaaninen energia säilyy. Selitä myös, kuinka paljon se pienenee, kun vastusvoima vaikuttaa. Selitä sitten, miksi tyhjä ja täysi vaunu ovat laakson pohjalla yhtä nopeita, kun vastusvoimaa ei ole.",
+      "prompt": "Selitä simulaation lukemien avulla, milloin vaunun mekaaninen energia säilyy. Selitä myös, kuinka paljon se pienenee, kun vastusvoima vaikuttaa. Selitä sitten, miksi tyhjä ja täysi vaunu ovat laakson pohjalla yhtä nopeita, kun vastusvoimaa ei ole.",
       "criteria": [
         "Vastaus kertoo, että ilman vastusvoimaa vaunu nousi lähtökorkeudelle. Mekaaninen energia siis säilyi.",
-        "Vastaus kertoo, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran. Vastaus käyttää omaa mittausriviä.",
+        "Vastaus kertoo, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran. Vastaus käyttää omaa simulaation lukemien riviä.",
         "Vastaus selittää, miksi massalla ei ole väliä: sekä potentiaalienergia että liike-energia ovat verrannollisia massaan.",
         "Vastaus kertoo, että hävinnyt mekaaninen energia muuttui sisäenergiaksi eikä kadonnut."
       ],

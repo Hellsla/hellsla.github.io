@@ -437,7 +437,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your own measurements, explain how the stopping distance depends on speed and why a speed $10\\,\\text{km/h}$ higher can turn a stop into a collision at a surprisingly high speed.",
+      "prompt": "Using your simulation readings, explain how the stopping distance depends on speed and why a speed $10\\,\\text{km/h}$ higher can turn a stop into a collision at a surprisingly high speed.",
       "criteria": [
         "The answer separates the reaction distance and the braking distance and says that the reaction distance doubles and the braking distance quadruples when the speed doubles.",
         "The answer uses your own numbers, for example $s_\\text{b}$ $10.7\\,\\text{m}$ and $42.9\\,\\text{m}$ at the speeds $50$ and $100\\,\\text{km/h}$.",
@@ -461,7 +461,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements and the theory. What surprised you most? Write in your own words why a small increase in speed can be decisive and why the seat belt reduces the force even though the change in momentum is the same.",
+      "prompt": "Compare your predictions with the simulation readings and the theory. What surprised you most? Write in your own words why a small increase in speed can be decisive and why the seat belt reduces the force even though the change in momentum is the same.",
       "predictions": [
         "pred-1",
         "pred-2",

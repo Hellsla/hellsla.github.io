@@ -61,7 +61,7 @@
         {
           "text": "Molemmat suorat lähtevät origosta, ja B:n suora nousee jyrkemmin kuin A:n suora.",
           "figure": "fy4-1/opt-b-steeper",
-          "feedback": "Mallin arvot tukevat tätä: molemmat kärryt ovat hetkellä 0 paikassa $0$, mutta hetkellä $10\\,\\text{s}$ kärry A on paikassa $20\\,\\text{m}$ ja kärry B paikassa $40\\,\\text{m}$. Nopeus on kuvaajan kulmakerroin, joten nopeampi kärry saa jyrkemmän suoran.",
+          "feedback": "Mallissa käy juuri näin: molemmat kärryt ovat hetkellä 0 paikassa $0$, mutta hetkellä $10\\,\\text{s}$ kärry A on paikassa $20\\,\\text{m}$ ja kärry B paikassa $40\\,\\text{m}$. Nopeus on kuvaajan kulmakerroin, joten nopeampi kärry saa jyrkemmän suoran.",
           "correct": true
         },
         {
@@ -90,11 +90,11 @@
       "choices": [
         {
           "text": "C:n siirtymä on suurempi kuin A:n, koska C:n paikka on suurempi kuin A:n.",
-          "feedback": "Mallin arvoissa kumpikin kärry siirtyy saman matkan $10\\,\\text{s}$ aikana: $20\\,\\text{m}$. Siirtymä on paikan muutos, eikä se riipu siitä, missä kärry aloittaa."
+          "feedback": "Mallissa käy toisin. Mallin arvoissa kumpikin kärry siirtyy saman matkan $10\\,\\text{s}$ aikana: $20\\,\\text{m}$. Siirtymä on paikan muutos, eikä se riipu siitä, missä kärry aloittaa."
         },
         {
           "text": "A:n ja C:n siirtymät ovat yhtä suuret, ja C on koko ajan $20\\,\\text{m}$ A:n edellä positiiviseen suuntaan.",
-          "feedback": "Mallin arvot tukevat tätä: A siirtyy $20\\,\\text{m}$ ja C siirtyy $20\\,\\text{m}$, ja paikkojen erotus on joka hetki $20\\,\\text{m}$. Yhtä nopeilla kärryillä on yhtä jyrkät, yhdensuuntaiset suorat; ne eroavat vain alkupaikan $x_0$ verran.",
+          "feedback": "Mallissa käy juuri näin: A siirtyy $20\\,\\text{m}$ ja C siirtyy $20\\,\\text{m}$, ja paikkojen erotus on joka hetki $20\\,\\text{m}$. Yhtä nopeilla kärryillä on yhtä jyrkät, yhdensuuntaiset suorat; ne eroavat vain alkupaikan $x_0$ verran.",
           "correct": true
         },
         {
@@ -103,7 +103,7 @@
         },
         {
           "text": "C:n paikka pysyy kohdassa $20\\,\\text{m}$, koska $20\\,\\text{m}$ on C:n lähtöpaikka.",
-          "feedback": "Mallin arvoissa C:n paikka kasvaa joka sekunti. Luku $20\\,\\text{m}$ on vain alkupaikka; kun nopeus ei ole nolla, paikka muuttuu."
+          "feedback": "Mallissa käy toisin. Mallin arvoissa C:n paikka kasvaa joka sekunti. Luku $20\\,\\text{m}$ on vain alkupaikka; kun nopeus ei ole nolla, paikka muuttuu."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "choices": [
         {
           "text": "D:n suora nousee oikealle ylös, koska nopeus on aina positiivinen luku.",
-          "feedback": "Mallin arvoissa D:n paikka pienenee: hetkellä 0 se on $30\\,\\text{m}$:ssä ja hetkellä $10\\,\\text{s}$ paikassa 0. Kun paikka pienenee, kuvaaja laskee. Nopeuden etumerkki kertoo suunnan, ja negatiivinen nopeus on mahdollinen."
+          "feedback": "Mallissa käy toisin. Mallin arvoissa D:n paikka pienenee: hetkellä 0 se on $30\\,\\text{m}$:ssä ja hetkellä $10\\,\\text{s}$ paikassa 0. Kun paikka pienenee, kuvaaja laskee. Nopeuden etumerkki kertoo suunnan, ja negatiivinen nopeus on mahdollinen."
         },
         {
           "text": "D:n suora laskee oikealle alas eikä leikkaa A:n suoraa, koska kärryt ajavat eri suuntiin.",
@@ -129,12 +129,12 @@
         },
         {
           "text": "D:n suora laskee oikealle alas ja leikkaa A:n suoran, koska D tulee A:ta vastaan.",
-          "feedback": "Mallin arvot tukevat tätä: D:n paikka pienenee $30\\,\\text{m}$:stä nollaan, A:n paikka kasvaa nollasta $20\\,\\text{m}$:iin, ja ne ovat samassa paikassa hetkellä $6\\,\\text{s}$. Laskeva suora tarkoittaa negatiivista nopeutta.",
+          "feedback": "Mallissa käy juuri näin: D:n paikka pienenee $30\\,\\text{m}$:stä nollaan, A:n paikka kasvaa nollasta $20\\,\\text{m}$:iin, ja ne ovat samassa paikassa hetkellä $6\\,\\text{s}$. Laskeva suora tarkoittaa negatiivista nopeutta.",
           "correct": true
         },
         {
           "text": "D:n suora on vaakasuora, koska D on kauempana eikä lähde heti liikkeelle.",
-          "feedback": "Mallin arvoissa D:n paikka muuttuu heti alusta lähtien. Vaakasuora suora tarkoittaisi, että paikka ei muutu, eli kärry olisi paikallaan."
+          "feedback": "Mallissa käy toisin. Mallin arvoissa D:n paikka muuttuu heti alusta lähtien. Vaakasuora suora tarkoittaisi, että paikka ei muutu, eli kärry olisi paikallaan."
         }
       ]
     },

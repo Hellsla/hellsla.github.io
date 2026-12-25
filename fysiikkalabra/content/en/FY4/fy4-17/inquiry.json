@@ -96,7 +96,7 @@
         },
         {
           "text": "The whole cube, because the cube is made of wood, which absorbs water.",
-          "feedback": "In the model the cube does not absorb water. If the whole cube were under water, the buoyant force would be $9.81\\,\\text{N}$, which is greater than the weight $4.41\\,\\text{N}$, and the cube would rise to the surface. It settles to float only when the buoyant force has decreased to the magnitude of the weight."
+          "feedback": "Something different happens in the model. In the model the cube does not absorb water. If the whole cube were under water, the buoyant force would be $9.81\\,\\text{N}$, which is greater than the weight $4.41\\,\\text{N}$, and the cube would rise to the surface. It settles to float only when the buoyant force has decreased to the magnitude of the weight."
         }
       ]
     },
@@ -480,11 +480,11 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your own measurements, explain what the buoyant force depends on, when a cube floats and what can be concluded from the fraction under water.",
+      "prompt": "Using your simulation readings, explain what the buoyant force depends on, when a cube floats and what can be concluded from the fraction under water.",
       "criteria": [
-        "The answer says that the buoyant force is the weight of the displaced water and depends on the displaced volume, not on the substance or the weight of the cube; as your own measurement, for example the same buoyant force $9.81\\,\\text{N}$ for pine and steel.",
+        "The answer says that the buoyant force is the weight of the displaced water and depends on the displaced volume, not on the substance or the weight of the cube; as your own reading, for example the same buoyant force $9.81\\,\\text{N}$ for pine and steel.",
         "The answer says that for a floating cube the buoyant force equals the weight and the net force is zero.",
-        "The answer says that the fraction under water is the ratio of the densities of the cube and the water, justified with your own measurement (for pine $45.0\\,\\%$, for ice $91.7\\,\\%$).",
+        "The answer says that the fraction under water is the ratio of the densities of the cube and the water, justified with your own simulation reading (for pine $45.0\\,\\%$, for ice $91.7\\,\\%$).",
         "The answer explains why an aluminium cube does not float: its weight is greater than the buoyant force even when the cube is completely under water."
       ],
       "model": "In experiment 1 the buoyant force of the pine cube and the steel cube was $9.81\\,\\text{N}$ for both, although the weights were $4.41\\,\\text{N}$ and $76.5\\,\\text{N}$. The buoyant force is the weight of the displaced water, and both cubes displaced the same volume of water, $1.0\\,\\text{dm}^3$. In experiment 2 pine and ice settled to float, and for them the buoyant force equalled the weight, $4.41\\,\\text{N}$ and $9.00\\,\\text{N}$, so the net force was zero. $45.0\\,\\%$ of the pine and $91.7\\,\\%$ of the ice was under water, which is the same as the ratios of the densities, $\\dfrac{450}{1000}$ and $\\dfrac{917}{1000}$. The aluminium cube did not float: completely under water its buoyant force $9.81\\,\\text{N}$ was smaller than the weight $26.5\\,\\text{N}$, so it sank to the bottom, where the normal force of the bottom in addition carried the difference. So floating requires that the density of the body is smaller than that of the liquid."
@@ -504,7 +504,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What surprised you most? Write in your own words why the buoyant force of a heavy ship can be equal to its weight.",
+      "prompt": "Compare your predictions with the simulation readings. What surprised you most? Write in your own words why the buoyant force of a heavy ship can be equal to its weight.",
       "predictions": [
         "pred-1",
         "pred-2",

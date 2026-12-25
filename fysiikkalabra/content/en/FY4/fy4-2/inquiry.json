@@ -68,7 +68,7 @@
         {
           "text": "Five times as far, because the average velocity is five times as large.",
           "correct": true,
-          "feedback": "The model's values support this: the positions are $1.0\\,\\text{m}$, $4.0\\,\\text{m}$ and $9.0\\,\\text{m}$, so the distances in the seconds are $1.0\\,\\text{m}$, $3.0\\,\\text{m}$ and $5.0\\,\\text{m}$. The average velocity in the third second, $5.0\\,\\text{m/s}$, is five times the average velocity in the first second, $1.0\\,\\text{m/s}$."
+          "feedback": "This is exactly what happens in the model: the positions are $1.0\\,\\text{m}$, $4.0\\,\\text{m}$ and $9.0\\,\\text{m}$, so the distances in the seconds are $1.0\\,\\text{m}$, $3.0\\,\\text{m}$ and $5.0\\,\\text{m}$. The average velocity in the third second, $5.0\\,\\text{m/s}$, is five times the average velocity in the first second, $1.0\\,\\text{m/s}$."
         },
         {
           "text": "Nine times as far, because the distance grows with the square of the time.",
@@ -95,7 +95,7 @@
         {
           "text": "The acceleration is still $-2.0\\,\\text{m/s}^2$, and the cart starts to move backwards, faster and faster.",
           "correct": true,
-          "feedback": "The model's values support this: the velocity is $+2.0\\,\\text{m/s}$, $0$ and $-2.0\\,\\text{m/s}$ at $2.0\\,\\text{s}$, $3.0\\,\\text{s}$ and $4.0\\,\\text{s}$, and the position starts to decrease after $3.0\\,\\text{s}$. The acceleration stays the same, and the velocity changes sign."
+          "feedback": "This is exactly what happens in the model: the velocity is $+2.0\\,\\text{m/s}$, $0$ and $-2.0\\,\\text{m/s}$ at $2.0\\,\\text{s}$, $3.0\\,\\text{s}$ and $4.0\\,\\text{s}$, and the position starts to decrease after $3.0\\,\\text{s}$. The acceleration stays the same, and the velocity changes sign."
         },
         {
           "text": "The acceleration is still $-2.0\\,\\text{m/s}^2$, but the cart stays at rest because the braking ends.",

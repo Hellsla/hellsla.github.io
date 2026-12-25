@@ -271,12 +271,12 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Using your measurements and the free-body diagrams, explain why the tension in the string is smaller than the weight of the hanging mass and why it approaches the weight when the cart is heavier.",
+      "prompt": "Using your simulation readings and the free-body diagrams, explain why the tension in the string is smaller than the weight of the hanging mass and why it approaches the weight when the cart is heavier.",
       "criteria": [
         "The answer says that the hanging mass accelerates downward, so its net force $G_2 - T$ points down and $T < G_2$.",
         "The answer says that only the string acts on the cart horizontally, so $T = m_1 a$ and a heavier cart accelerates less.",
         "The answer says that as the acceleration decreases, the net force $G_2 - T = m_2 a$ on the hanging mass decreases, so $T$ approaches the weight $G_2$.",
-        "The answer uses a measurement result, for example the tension with two different cart masses."
+        "The answer uses a simulation reading, for example the tension with two different cart masses."
       ],
       "model": "The hanging mass accelerates downward, so the net force $G_2 - T = m_2 a$ on it points down and $T$ is smaller than the weight $G_2 = 4.9\\,\\text{N}$. Only the string acts on the cart horizontally, so $T = m_1 a$. When the cart is heavier, the acceleration decreases and the net force $m_2 a$ on the hanging mass decreases. Then $T$ approaches the weight: in the model's values $T = 2.45\\,\\text{N}$ with cart mass $0.50\\,\\text{kg}$, $3.27\\,\\text{N}$ with $1.0\\,\\text{kg}$ and $3.68\\,\\text{N}$ with $1.5\\,\\text{kg}$. The tension would equal the weight only if the bodies did not accelerate, for example when the cart is held still."
     },
@@ -328,7 +328,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What did you learn about the tension in the string? Also return to the cart at the beginning: what pulls the cart, and how large is its force compared with the weight of the mass? So why does the mass descend more slowly than a freely falling object?",
+      "prompt": "Compare your predictions with the simulation readings. What did you learn about the tension in the string? Also return to the cart at the beginning: what pulls the cart, and how large is its force compared with the weight of the mass? So why does the mass descend more slowly than a freely falling object?",
       "predictions": [
         "pred-1",
         "pred-2"
