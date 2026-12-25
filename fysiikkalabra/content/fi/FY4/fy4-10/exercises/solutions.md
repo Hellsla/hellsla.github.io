@@ -96,7 +96,7 @@
 (2) Heilahdus: palikkaan ja luotiin tekee työtä vain paino, koska narun voima on kohtisuorassa liikettä vastaan ja ilmanvastus jätetään huomiotta, joten mekaaninen energia säilyy. Liike-energiaa ei voi käyttää törmäyksen yli, koska törmäys on kimmoton.
 **Kaava:** Törmäyksessä $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja palikka on aluksi levossa, joten $mv = (m + M)\,v'$ ja $v' = \dfrac{mv}{m + M}$. Heilahduksessa mekaaninen energia säilyy: $E_\text{k,alku} + E_\text{p,alku}$ on sama kuin $E_\text{k,loppu} + E_\text{p,loppu}$, missä $E_\text{k} = \tfrac12 mv^2$ ja $E_\text{p} = mgh$, joten $\tfrac12 (m + M)\,v'^2 + 0$ on sama kuin $0 + (m + M)\,gh$ ja $h = \dfrac{v'^2}{2 \cdot g}$
 **Muunnokset:** $m = 10\,\text{g} = 0{,}010\,\text{kg}$, ja lopuksi $1\,\text{m} = 100\,\text{cm}$.
-**Sijoitus:** $v' = \dfrac{0{,}010\,\text{kg} \cdot 400\,\text{m/s}}{2{,}010\,\text{kg}} = 1{,}990\,\text{m/s}$ ja $h = \dfrac{(1{,}990\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 0{,}2018\,\text{m} = 20{,}19\,\text{cm}$
+**Sijoitus:** $v' = \dfrac{0{,}010\,\text{kg} \cdot 400\,\text{m/s}}{2{,}010\,\text{kg}} = 1{,}990\,\text{m/s}$ ja $h = \dfrac{(1{,}990\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 0{,}2018\,\text{m} = 20{,}18\,\text{cm}$
 **Vastaus:** $20\,\text{cm}$, kaksi merkitsevää numeroa kuten luodin massassa $10\,\text{g}$ ja palikan massassa $2{,}0\,\text{kg}$.
 **Järkevyys:** Palikan nopeus on noin $\tfrac{1}{200}$ luodin nopeudesta, koska massa on noin $200$-kertainen. Liike-energiaa jää vain $\tfrac{1}{201}$ luodin alkuperäisestä $800\,\text{J}$:sta, noin $4\,\text{J}$, ja se riittää nostamaan $2\,\text{kg}$:n palikkaa noin $\tfrac{4\,\text{J}}{20\,\text{N}} = 0{,}2\,\text{m}$. Muu energia muuttui puun ja luodin sisäenergiaksi.
 

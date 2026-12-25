@@ -364,10 +364,10 @@ def _steady(name, desc, mode):
     cx, cy, w, h = 130, 150, 64, 38
     kw = {"a": (0, 0)} if mode == "equal" else {}
     d = FBD(f, 0.085, body=(cx, cy, w, h), m=m, wrong=None if mode == "equal" else "a deliberate distractor of a choice", **kw)
-    d.force("G", (0, -G), (cx, cy), "gravity", lab=(22, -2))
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(0, 24) if mode == "extra" else (22, -2))
     fv = {"equal": 1.0, "weight": 0, "more": 1.5, "extra": 1.0}[mode]
     if fv: d.force("F_v", (0, fv * G), (cx - 16, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
-    if mode == "extra": d.force("F", (0, -0.6 * G), (cx + 26, cy + h / 2), "other", lab=(40, 34))
+    if mode == "extra": d.force("F", (0, -0.6 * G), (cx + 26, cy + h / 2), "other", lab=(24, -4))
     d.draw()
     d.motion(r"\overline{v}", (0, -1), (240, 100), 80)
     return f.svg()

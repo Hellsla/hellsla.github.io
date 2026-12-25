@@ -419,7 +419,7 @@ Siis $F = F_\mu$ ja $N = G$, joten vastakkaisten nuolten pitää olla yhtä pitk
 **Kysytty:** kappaleen kiihtyvyyden suuruus $a$ yksikössä $\text{m/s}^2$
 **Periaate:** Kappaleeseen vaikuttavien voimien vektorisumma eli kokonaisvoima määrää Newtonin toisen lain mukaan kiihtyvyyden. Pystysuunnassa paino ja jään tukivoima kumoavat toisensa, joten vain kuvan vaakasuorat voimat ratkaisevat.
 **Kuvaajan lukeminen:** Kumpikin nuoli alkaa kappaleen kulmasta ja päättyy ruudukon risteykseen, joten komponentit luetaan ruutujen määristä. $\overline{F}_1$ kulkee $5$ ruutua oikealle ja $6$ ruutua ylös, $\overline{F}_2$ kulkee $2$ ruutua vasemmalle ja $2$ ruutua alas. Yksi ruutu on $2{,}0\,\text{N}$.
-**Voimakuvio:** Kappale suorakulmiona ylhäältä katsottuna, $x$ oikealle ja $y$ ylös. Voimat $\overline{F}_1$ ja $\overline{F}_2$ lähtevät kappaleen kulmista kuvan mukaisesti.
+**Voimakuvio:** Kappale suorakulmiona ylhäältä katsottuna, $x$ oikealle ja $y$ ylös. Voimat $\overline{F}_1$ ja $\overline{F}_2$ on piirretty samoihin suuntiin ja samassa pituussuhteessa kuin tehtävänannon kuvassa.
 ```voimakuvio
 F_1 15,62 50,19
 F_2 5,657 225

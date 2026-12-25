@@ -168,10 +168,12 @@ a vasen
 G 706,3
 F_v 706,3 ylös työntö @ala
 a 0
+v alas
 ---
 G 706,3
 F_v 353,2 ylös työntö @ala
 a alas
+v alas
 ```
 **Formula:** Before the change $\Sigma F = 0$, so $mg - F_\text{v} = 0$ and $F_\text{v} = mg$; after the change $F_\text{v}' = \tfrac{1}{2}mg$. Newton's second law $\Sigma F = ma$ with $\Sigma F = mg - F_\text{v}'$ gives $mg - F_\text{v}' = ma$ and $a = \dfrac{mg - \tfrac{1}{2}mg}{m} = \dfrac{g}{2}$
 **Conversions:** The mass cancels out, so no conversions are needed.
@@ -188,10 +190,12 @@ a alas
 G 1,962
 F_v 0,6 alas työntö @ylä
 a alas
+v ylös
 ---
 G 1,962
 F_v 0,6 ylös työntö @ala
 a alas
+v alas
 ```
 **Formula:** Newton's second law $\Sigma F = ma$, positive direction down. On the way up the weight and the air resistance both point down: $\Sigma F = G + F_\text{v} = mg + F_\text{v}$, so $mg + F_\text{v} = ma_1$ and $a_1 = g + \dfrac{F_\text{v}}{m}$. On the way down the air resistance points up: $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, so $mg - F_\text{v} = ma_2$ and $a_2 = g - \dfrac{F_\text{v}}{m}$. The difference is $\Delta a = a_1 - a_2 = \dfrac{2F_\text{v}}{m}$
 **Conversions:** The quantities are in SI units, so no conversions are needed.

@@ -497,7 +497,7 @@ Katselmointeja (science, pedagogy, visual) ei ole vielä tehty: koordinaattorin 
 
 1. **Kokeen kattavuus (KOE-01).** Esimerkkikokeessa ei ole nostetta, tehoa, ilmanvastusta eikä kytkettyjä kappaleita. Muutin vain johdannon ("moduulin pääsisällöt"). Ehdotus: lisätäänkö yksi noste- ja yksi tehotehtävä (uusi tehtävä, päätös sinulle)?
 2. **Kuvamuutokset.** Korjataanko: fy4-5 käsitetestin 3 ratkaisukuvan tunnukset, 6-17 ratkaisukuva tehtävänannon mukaiseksi, fy4-14 käsitetehtävän F-nuoli (peittää G:n puhelimella), 10-18/19 otsikot ja nopeusnuolet?
-3. **10-14:n toleranssi** muutettu 0,03 → 0,05, jotta näytetty 0,11 N hyväksytään (vastaus itse 0,1125 N ennallaan). Käykö?
+3. **10-14:n toleranssi** muutettu 0,03 → 0,05, jotta näytetty 0,11 N hyväksytään (vastaus itse 0,1062 N ennallaan: 0,020 · (9,81 − 4,5)). Käykö?
 4. **Arvion "todennäköiset" kohdat** (ei korjattu ohjeen mukaan). Vastaukseen tai avaimeen voivat vaikuttaa: 16-22 b:n pyöristysraja, 9-15:n numerot, 17-13:n sovitus, 10-16/10-21:n aineisto ja laskuvarjomalli, 7-13/17/23:n sovitus, 7-18:n moottorioletus. Haluatko, että ne selvitetään erikseen?
 
 ## Jaettuihin tiedostoihin
@@ -514,3 +514,29 @@ Katselmointeja (science, pedagogy, visual) ei ole vielä tehty: koordinaattorin 
 - Suhteellinen liike vastusvoimassa myös korttiin fy4-valiaineen-vastus (fi, en; selkokielisiä kortteja ei ole erikseen).
 - "täsmälleen" poistettu fy4-8:n tehtäväpolusta; 9,18 kJ → ≈ 9,2 kJ (liite-a 2).
 - Liite-a kohta 42 (fy4-15 arviointikriteeri) kuuluu "todennäköisiin", ei muutettu.
+
+## Lisäkierros 2026-12-25 (koordinaattorin pyynnöt)
+
+Korjattu kolmella kielellä:
+
+| Kohta | NYT | UUSI |
+|---|---|---|
+| fy4-12-L3-05 | välitulokset 8,49; 7,24; 8,74 | 8,485 m/s; 7,243 s; 8,743 s (vastaus ennallaan) |
+| fy4-10-L3-01 | 20,19 cm | 20,18 cm |
+| 17-22 b (fy4-16-L3-05) | 2,21 kN, kolme merkitsevää numeroa | 2,2 kN, kaksi (v = 7,9 m/s) |
+| 17-13 (fy4-16-L2-05) | a = 0,400 m/s² | a = 0,40 m/s² (N = 633 N ennallaan) |
+| 9-15 (fy4-17-L2-07) | 11,11 kg, vastaus 9,11 kg | erotussääntö: 11,1 kg, vastaus 9,1 kg (myös `answer`) |
+| 7-17, 7-23 | "Pisteet ovat suoralla" | "lähes suoralla" (pienimmän neliösumman kerroin 1,953, sama kuin päätepisteistä) |
+| 7-18 (fy4-13-L3-01) | "Vastapaino laskee ja kori nousee." | "Moottori ja jarru on kytketty irti: vastapaino kiihtyy vapaasti alas ja kori ylös." |
+| 6-17 ratkaisu | "lähtevät kappaleen kulmista kuvan mukaisesti" | "on piirretty samoihin suuntiin ja samassa pituussuhteessa kuin tehtävänannon kuvassa" |
+| 10-18, 10-19 ratkaisukuvat | ei nopeusnuolia | nopeusnuoli molempiin tilanteisiin ([10-18](fy4-kuvat/1018a.png), [10-19](fy4-kuvat/1019a.png)) |
+| fy4-14 käsitetehtävä, vaihtoehto "lisävoima F" | F:n kärki G-tunnuksen päällä | G-tunnus alemmas, F-tunnus nuolen viereen ([kuva](fy4-kuvat/extra.png)) |
+
+Selvitetty, ei muutettu:
+- 7-13 (fy4-13-L2-05): origon kautta sovitettu kerroin on 19,5 (m/s²)/kg, g = 9,77 m/s²; ratkaisun 9,8 pitää ja tarkistin hyväksyy 9,7.
+- 10-16 ja 10-21: ristiriita on todellinen (täysin auennut varjo antaisi alussa noin 52- ja 80-kertaisen painon, taulukot noin 3,8- ja 4,5-kertaisen). Korjaava lause "varjo täyttyy vähitellen" odottaa opettajaa.
+
+Jaettuihin tiedostoihin (`scripts/fbdspec.py`, ei muutettu):
+- voimakuvioon mahdollisuus antaa voiman alkupiste kulmaan (6-17 ratkaisukuva tehtävänannon kuvan mukaiseksi)
+- fy4-5:n tarkistustehtävä 2:n kuviossa (käsitetestin kohta 3, kyltti) tunnus T_1y jää irralleen ja T_2y kahden nuolen väliin; tunnusten sijoittelu on jaetussa koodissa
+- 10-18/19:n otsikot "Kappale 1/2" tulevat jaetusta tekstivastineesta.

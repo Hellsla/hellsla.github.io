@@ -211,9 +211,9 @@ a 0
 ```
 **Formula:** $F_\text{buoyancy} - G = 0$, where $G = (m_0 + m_\text{He} + m)g$ and $m_\text{He} = \rho_\text{He} V$. The buoyant force is $\rho_\text{air} V g$, so $m = m_1 - m_0$, where $m_1 = (\rho_\text{air} - \rho_\text{He})V$
 **Conversions:** All the quantities are in SI units, so no conversions are needed. The acceleration of free fall $g$ cancels.
-**Substitution:** $m_1 = 1.111\,\text{kg/m}^3 \cdot 10.0\,\text{m}^3 = 11.11\,\text{kg}$ and $m = 11.11\,\text{kg} - 2.00\,\text{kg} = 9.11\,\text{kg}$
-**Answer:** $9.11\,\text{kg}$, three significant figures like the volume $10.0\,\text{m}^3$ and the mass of the shell.
-**Reasonableness:** Ten cubic metres of air weigh about $13\,\text{kg}$, and the helium weighs only about $1.8\,\text{kg}$ of that. So the balloon can lift about $11\,\text{kg}$, of which the shell takes $2\,\text{kg}$. A mass of the load of $9.11\,\text{kg}$ is of this order.
+**Substitution:** $m_1 = 1.11\,\text{kg/m}^3 \cdot 10.0\,\text{m}^3 = 11.1\,\text{kg}$ and $m = 11.1\,\text{kg} - 2.00\,\text{kg} = 9.1\,\text{kg}$
+**Answer:** $9.1\,\text{kg}$, one decimal, because the density of air $1.29\,\text{kg/m}^3$ is known to two decimals.
+**Reasonableness:** Ten cubic metres of air weigh about $13\,\text{kg}$, and the helium weighs only about $1.8\,\text{kg}$ of that. So the balloon can lift about $11\,\text{kg}$, of which the shell takes $2\,\text{kg}$. A mass of the load of $9.1\,\text{kg}$ is of this order.
 
 ## fy4-17-L3-01
 **Given:** $V = 1.00 \cdot 10^5\,\text{m}^3$, $\rho_\text{ice} = 917\,\text{kg/m}^3$, from the table $\rho_\text{sea} = 1.02 \cdot 10^3\,\text{kg/m}^3$

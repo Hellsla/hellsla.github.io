@@ -241,7 +241,7 @@
       "id": "fy4-17-L2-07",
       "level": 2,
       "text": "Heliumpallon kuoren massa on $2{,}00\\,\\text{kg}$ ja pallon tilavuus $10{,}0\\,\\text{m}^3$. Heliumin tiheys on $0{,}179\\,\\text{kg/m}^3$ ja ilman tiheys $1{,}29\\,\\text{kg/m}^3$. Pallo leijuu paikallaan ilmassa, kun siihen on kiinnitetty kuorma. Piirrä pallon ja kuorman voimakuvio yhtenä kappaleena. Kuinka suuri kuorman massa on? Vastaa kilogrammoina.",
-      "answer": 9.11,
+      "answer": 9.1,
       "unit": "kg",
       "tolerance": 0.02,
       "fbd": "equations"
