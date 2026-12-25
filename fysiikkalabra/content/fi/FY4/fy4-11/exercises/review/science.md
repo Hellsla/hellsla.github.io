@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dffa0b9c4c6e03ab
+CONTENT-HASH: 53b6ef06adfdc82f
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-11/exercises/solutions.md:240 (L3-04; carried from the previous report, not recomputed) — the speed at the obstacle is 51.5 km/h unrounded, so "about 51" comes from a rounded intermediate value — compute with unrounded values.
+- content/fi/FY4/fy4-11/exercises/solutions.md:282-283 (L1-09) — the substitution shows 31,5 m and the answer 31 m; from the shown value a student would round to 32 m — show 31,46 m (the unrounded value).
 
 ## Checked
-- Delta review: the changed lines were judged with their whole solutions and tasks; the other tasks stand on the previous PASS.
-- L2-10 d: μ₀ = a/g holds only when the braking uses the full grip (a = a_max); the new sentence states this condition, as the lesson brief does.
-- Recomputed: 9/9.81 = 0.917; 1.5/9.81 = 0.153; icy road 164.6 m + 22.2 m = 186.8 m; dry road 49.7 m; collision speed 69.4 km/h.
-- The later mentions of 0.92 and 0.15 in part d rest on the same stated condition.
+- Mode: delta. Judged: the changed lines of L3-04 and L1-09 with their whole tasks and solutions; the other tasks stand on the previous PASS.
+- L3-04, speed at the obstacle from 80 km/h: 14.31 m/s = 51.5 km/h with t_r = 1.2 s and a = 5.1 m/s², and 51.7 km/h with the unrounded fit (1.206 s; 5.097 m/s²). Both round to 52 km/h, so the new value is right; the earlier Polish item is fixed.
+- L3-04, the rest of the answer: v_max = 66.0 km/h, stopping distance from 80 km/h 75.1 m.
+- L1-09: 31.46 m with μ = 0.8 and 50.3 m with μ = 0.5. One figure in μ limits the result, so "noin 30 m" is justified, and 30 is inside the task's 5 % tolerance.
 - Captures not opened (text change). Hash the same at the start and the end.

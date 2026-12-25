@@ -175,12 +175,12 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös",
-      "prompt": "Selitä kuvaajan ja taulukon avulla kaksi asiaa. Mistä vaa'an lukema hississä riippuu? Miksi jyrkältä rinteeltä tuleva pulkka on juurella nopeampi, mutta pysähtyy silti yhtä kauas huipusta kuin loivalta rinteeltä tuleva? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
+      "prompt": "Selitä kuvaajan ja taulukon avulla kaksi asiaa. Mistä vaa'an lukema hississä riippuu? Miksi jyrkältä rinteeltä tuleva pulkka on juurella nopeampi, mutta pysähtyy silti yhtä kauas huipusta kuin loivalta rinteeltä tuleva? Kerro myös, ovatko taulukon luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Vastaus kertoo, että vaaka mittaa tukivoimaa. Lukema on painoa suurempi, kun kiihtyvyys osoittaa ylös, ja pienempi, kun se osoittaa alas. Tasaisella nopeudella lukema on sama kuin levossa.",
         "Vastaus käyttää kuvaajan lukuja, esimerkiksi $650\\,\\text{N}$ lähdössä ja noin $589\\,\\text{N}$ tasaisella nopeudella.",
         "Vastaus selittää, että jyrkässä rinteessä kitka tekee vähemmän negatiivista työtä. Syy on se, että tukivoima ja kitka ovat pienempiä ja matka on lyhyempi.",
-        "Vastaus toteaa taulukosta, että $x_1 + x_2$ on joka rivillä $60\\,\\text{m}$. Vastaus kertoo myös, että luvut ovat mallin arvoja."
+        "Vastaus toteaa taulukosta, että $x_1 + x_2$ on joka rivillä $60\\,\\text{m}$. Vastaus kertoo myös, että taulukon luvut ovat mallin arvoja."
       ],
       "model": "Vaaka mittaa tukivoimaa, jolla se työntää seisojaa. Kuvaajassa lukema on lähdössä $650\\,\\text{N}$ ja tasaisella nopeudella noin $589\\,\\text{N}$ kuten levossa. Pysähtyessä lukema on $550\\,\\text{N}$. Lukema on painoa suurempi, kun hissin kiihtyvyys osoittaa ylös. Lukema on painoa pienempi, kun kiihtyvyys osoittaa alas. Nopeus ei vaikuta lukemaan. Taulukossa jyrkältä rinteeltä tuleva pulkka on juurella nopein, $9{,}87\\,\\text{m/s}$. Jyrkässä rinteessä tukivoima ja kitka ovat pienempiä ja rinne on lyhyempi, joten kitka tekee vähemmän negatiivista työtä. Pulkka liukuu tasaisella pisimmälle, mutta sen rinteen vaakamatka on lyhyin. Mallin arvoissa $x_1 + x_2$ on joka rivillä $60{,}0\\,\\text{m}$. Kaltevuus ei siis vaikuta siihen, kuinka kauas huipusta pulkka pysähtyy."
     },

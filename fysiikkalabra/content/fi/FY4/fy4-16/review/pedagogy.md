@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d02f844e398e4009
+CONTENT-HASH: afede91828fa1921
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi/FY4/fy4-16/inquiry.json:286 (siirto, Voimakuvio) — "keskiarvona 45 kJ / 40 m" uses the energy before it has been calculated — write "Ilmanvastus on painoa suurempi" there and keep the average in Järkevyys.
-- content/fi/FY4/fy4-16/inquiry.json:156 — the aligned sum chain breaks mid-sum and reads as "10,4 + 49,6 = 16,5" — one sum per row.
-- content/fi/FY4/fy4-16/inquiry.json:251 — display maths is followed by ", kun paino on 177 N" — write "$T \approx 150\,\text{N}$, kun laukun paino on $177\,\text{N}$."
+- inquiry.json (johtopaatos) — the prompt asks whether the numbers are model values or measurements, but the lift graph is invented example data and the criterion and model answer label only the table. — Add to the model answer "kuvaajan luvut ovat keksittyä esimerkkiaineistoa, eivät mittauksia".
+- lesson.md (Tiivistelmä) — "kun rata on suorista osuuksista" is stiff. — "kun rata koostuu suorista osuuksista".
 
 ## Checked
-- Delta review (with the inquiry.json diff read from git, which the packet did not print).
-- Siirto at 40 m: prompt, answer, all four mistake values, solution and diagram agree; hints hold no numbers.
-- Siirto still needs the force diagram and a choice of tool; level and workload unchanged.
-- Hook no longer says that the steep-side sledge slides farther, so less is disclosed; the question is still clear and the experiments show it.
+batch delta review: the conclusion prompt, the energy solution with absolute values and the summary conditions; figures 4 and 5 captures are legible.

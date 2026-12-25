@@ -175,12 +175,12 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Conclusion",
-      "prompt": "Use the graph and the table to explain two things. What does the reading of a scale in a lift depend on? Why is the sled from the steep slope faster at the foot but still stops as far from the top as the sled from the gentle slope? Also say whether the numbers are model values or measured results.",
+      "prompt": "Use the graph and the table to explain two things. What does the reading of a scale in a lift depend on? Why is the sled from the steep slope faster at the foot but still stops as far from the top as the sled from the gentle slope? Also say whether the numbers in the table are model values or measured results.",
       "criteria": [
         "The answer says that a scale measures the normal force and that the reading is larger than the weight when the acceleration points up and smaller when it points down, but at a steady speed the same as at rest.",
         "The answer uses numbers from the graph, for example $650\\,\\text{N}$ at the start and about $589\\,\\text{N}$ at a steady speed.",
         "The answer explains that on a steep slope friction does less negative work, because the normal force and the friction are smaller and the distance is shorter.",
-        "The answer notes from the table that $x_1 + x_2$ is $60\\,\\text{m}$ in every row, and says that the numbers are values of a model."
+        "The answer notes from the table that $x_1 + x_2$ is $60\\,\\text{m}$ in every row, and says that the numbers in the table are values of a model."
       ],
       "model": "A scale measures the normal force with which it pushes the person standing on it. In the graph the reading is $650\\,\\text{N}$ at the start, about $589\\,\\text{N}$ at a steady speed, as at rest, and $550\\,\\text{N}$ when stopping. The reading is larger than the weight when the acceleration of the lift points up and smaller when it points down. The speed does not affect the reading. In the table the sled from the steep slope is fastest at the foot, $9.87\\,\\text{m/s}$, because on a steep slope the normal force and the friction are smaller and the slope is shorter, so friction does less negative work. It slides farthest on the flat, but the horizontal distance on its slope is the shortest. In the values of the model $x_1 + x_2$ is $60.0\\,\\text{m}$ in every row, so the inclination does not affect how far from the top the sled stops."
     },
