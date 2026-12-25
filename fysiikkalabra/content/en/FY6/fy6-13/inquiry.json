@@ -416,7 +416,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Write on the basis of your tables: how did the charge and the energy depend on the voltage, and how did the capacitance depend on the distance of the plates? What happened to the charge, the voltage and the energy when a dielectric was added to a disconnected capacitor?",
+      "prompt": "Write on the basis of your tables: how did the charge and the energy depend on the voltage, and how did the capacitance depend on the distance of the plates? What happened to the charge, the voltage and the energy when a dielectric was added to a disconnected capacitor? Also say whether the numbers are model values or measured results.",
       "model": "In experiment 1 the charge grew in the same proportion as the voltage: $Q : U$ was about $88.5\\,\\text{nC/kV}$ in every row, that is, the capacitance was $88.5\\,\\text{pF}$. The energy grew with the square of the voltage: a doubled voltage gave four times the energy, because $W = \\tfrac{1}{2} Q U$ and both $Q$ and $U$ doubled. In experiment 2 the capacitance halved when the distance doubled, so the capacitance is inversely proportional to the distance. In experiment 3 the charge stayed at $88.5\\,\\text{nC}$, because the charge of a disconnected capacitor cannot change. The dielectric increased the capacitance, so the voltage and the energy decreased: with glass the voltage was about $0.18\\,\\text{kV}$ and the energy about $7.9\\,\\mu\\text{J}$. The values are calculated by the model.",
       "criteria": [
         "The answer states with numbers from the table that $Q : U$ stayed constant, that is, the charge is proportional to the voltage.",

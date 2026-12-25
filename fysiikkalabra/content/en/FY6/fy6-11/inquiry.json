@@ -383,7 +383,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Write on the basis of your tables: does the force depend on the position of the ball between the plates? What does the quotient $F : q$ tell, and how does it depend on the distance of the plates when the voltage stays the same?",
+      "prompt": "Write on the basis of your tables: does the force depend on the position of the ball between the plates? What does the quotient $F : q$ tell, and how does it depend on the distance of the plates when the voltage stays the same? Also say whether the numbers are model values or measured results.",
       "model": "The force was $100\\,\\mu\\text{N}$ at every height from $0.5\\,\\text{cm}$ to $3.5\\,\\text{cm}$ and always pointed down, so the field between the plates is uniform: the same strength and direction everywhere between the plates. When the charge doubled or tripled, the force grew in the same proportion, and for a negative charge the force pointed up. The quotient $F : q = 5.0 \\cdot 10^{4}\\,\\text{N/C}$ was the same for all charges: it is the electric field strength, which does not depend on the test charge. When the distance doubled from $2.0\\,\\text{cm}$ to $4.0\\,\\text{cm}$, the force halved from $200\\,\\mu\\text{N}$ to $100\\,\\mu\\text{N}$, and the product $Ed$ was $2000\\,\\text{V}$ in every row, the voltage of the plates. So $E = U : d$. The values are calculated by the model, and the model holds between the plates far from the ends of the plates.",
       "criteria": [
         "The answer states that the force is the same at all heights between the plates, and justifies it with the numbers in the table.",

@@ -215,7 +215,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten levyjen väli vaikuttaa kenttään, kiihdytysaikaan ja liike-energiaan, kun jännite pysyy samana? Miten protonin, elektronin ja alfahiukkasen liike-energiat ja nopeudet eroavat, ja mistä erot johtuvat?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten levyjen väli vaikuttaa kenttään, kiihdytysaikaan ja liike-energiaan, kun jännite pysyy samana? Miten protonin, elektronin ja alfahiukkasen liike-energiat ja nopeudet eroavat, ja mistä erot johtuvat? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun levyjen väli kasvaa jännitteen pysyessä $500\\,\\text{V}$:ssa, kenttä heikkenee, esimerkiksi $20\\,000\\,\\text{V/m}$:stä $5000\\,\\text{V/m}$:iin, ja kiihdytys kestää kauemmin, mutta protonin liike-energia on perillä aina $500\\,\\text{eV}$. Heikompi voima vaikuttaa pidemmän matkan, joten työ $qEd = qU$ pysyy samana. Protoni ja elektroni saavat saman $500\\,\\text{eV}$, koska varausten suuruus on sama, mutta elektroni on perillä noin $13\\,000\\,\\text{km/s}$:n ja protoni noin $310\\,\\text{km/s}$:n nopeudella, koska elektronin massa on paljon pienempi. Alfahiukkanen saa $1000\\,\\text{eV}$, koska sen varaus on kaksinkertainen. Energian ratkaisevat varaus ja potentiaaliero, nopeuden lisäksi massa. Arvot ovat mallin laskemia.",
       "criteria": [
         "Vastaus kertoo, että liike-energia pysyy samana, kun vain levyjen väli muuttuu, ja perustelee sen taulukon luvuilla.",

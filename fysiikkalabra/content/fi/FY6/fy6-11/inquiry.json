@@ -383,7 +383,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: riippuuko voima pallon paikasta levyjen välissä? Mitä osamäärä $F : q$ kertoo, ja miten se riippuu levyjen etäisyydestä, kun jännite pysyy samana?",
+      "prompt": "Kirjoita taulukoidesi perusteella: riippuuko voima pallon paikasta levyjen välissä? Mitä osamäärä $F : q$ kertoo, ja miten se riippuu levyjen etäisyydestä, kun jännite pysyy samana? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Voima oli $100\\,\\mu\\text{N}$ jokaisella korkeudella $0{,}5\\,\\text{cm}$:stä $3{,}5\\,\\text{cm}$:iin ja osoitti aina alas, joten levyjen välinen kenttä on homogeeninen: sama voimakkuus ja suunta kaikkialla levyjen välissä. Kun varaus kaksinkertaistui tai kolminkertaistui, voima kasvoi samassa suhteessa, ja negatiiviseen varaukseen voima osoitti ylös. Osamäärä $F : q = 5{,}0 \\cdot 10^{4}\\,\\text{N/C}$ oli sama kaikilla varauksilla: se on sähkökentän voimakkuus, joka ei riipu testivarauksesta. Kun etäisyys kaksinkertaistui $2{,}0\\,\\text{cm}$:stä $4{,}0\\,\\text{cm}$:iin, voima puolittui $200\\,\\mu\\text{N}$:sta $100\\,\\mu\\text{N}$:iin, ja tulo $Ed$ oli joka rivillä $2000\\,\\text{V}$ eli levyjen jännite. Siis $E = U : d$. Arvot ovat mallin laskemia, ja malli pätee levyjen välissä kaukana levyjen päistä.",
       "criteria": [
         "Vastaus kertoo, että voima on sama kaikilla korkeuksilla levyjen välissä, ja perustelee sen taulukon luvuilla.",

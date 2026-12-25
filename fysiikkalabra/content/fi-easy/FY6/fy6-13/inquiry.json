@@ -416,7 +416,7 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella, miten varaus ja energia riippuivat jännitteestä. Kirjoita myös, miten kapasitanssi riippui levyjen etäisyydestä. Kerro lisäksi, mitä tapahtui varaukselle, jännitteelle ja energialle, kun eriste lisättiin irrotettuun kondensaattoriin.",
+      "prompt": "Kirjoita taulukoidesi perusteella, miten varaus ja energia riippuivat jännitteestä. Kirjoita myös, miten kapasitanssi riippui levyjen etäisyydestä. Kerro lisäksi, mitä tapahtui varaukselle, jännitteelle ja energialle, kun eriste lisättiin irrotettuun kondensaattoriin. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 varaus kasvoi samassa suhteessa kuin jännite. Suhde $Q : U$ oli joka rivillä noin $88{,}5\\,\\text{nC/kV}$ eli kapasitanssi oli $88{,}5\\,\\text{pF}$. Energia kasvoi jännitteen neliön mukaan. Kaksinkertainen jännite antoi nelinkertaisen energian, koska $W = \\tfrac{1}{2} Q U$ ja sekä $Q$ että $U$ kaksinkertaistuivat. Kokeessa 2 kapasitanssi puolittui, kun etäisyys kaksinkertaistui. Kapasitanssi on siis kääntäen verrannollinen etäisyyteen. Kokeessa 3 varaus pysyi $88{,}5\\,\\text{nC}$:ssa, koska irrotetun kondensaattorin varaus ei voi muuttua. Eriste kasvatti kapasitanssia, joten jännite ja energia pienenivät. Lasin kanssa jännite oli noin $0{,}18\\,\\text{kV}$ ja energia noin $7{,}9\\,\\mu\\text{J}$. Arvot ovat mallin laskemia.",
       "criteria": [
         "Vastaus kertoo taulukon luvuilla, että $Q : U$ pysyi vakiona eli varaus on verrannollinen jännitteeseen.",
