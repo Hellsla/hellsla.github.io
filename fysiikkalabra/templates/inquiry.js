@@ -512,6 +512,13 @@
         rows.push(row); append(row); announce();
         say(rows.length < min ? msg('exp_recorded_more', { n: rows.length, vary: varyName, left: min - rows.length }) : msg('exp_recorded_enough', { n: rows.length }));
       });
+      // an optional open task after the experiments asks the student to adjust freely (B 1038): opening its box releases
+      // every lock. The koe is disarmed, so its row is recorded again only after its own Alkutila; the table stays.
+      document.querySelectorAll('#tutki details.opt[data-type="explain"]').forEach((box) => box.addEventListener('toggle', () => {
+        if (!box.open) return;
+        Object.keys(A.params || {}).forEach((k) => A.lock(k, false));
+        if (armed) { armed = false; rec.disabled = true; status.textContent = ''; }
+      }));
       reset.addEventListener('click', () => {
         locked.forEach((k) => A.lock(k, false)); A.reset(); rows = []; armed = false; rec.disabled = true; render(); announce();   // render() also clears the stored table
         const t = ex.querySelector('.exp-export-text'); if (t) t.hidden = true;
