@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c6d15e31c5471798
+CONTENT-HASH: 36ce3341337e515a
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] solutions.md fy3-8-L3-05 b), 390 px: the two inline fractions on consecutive lines almost touch (0.2827 mm² against 77,8 mm) — put each calculation in its own $$ block.
+- [Minor] for science: fy3-8-L2-11 task says the factor limit is 3, its solution now says √10 ≈ 3.2 — state the same rule in both.
 
 ## Checked
-- Delta: own 390 and 1280 px captures of preview/en/fy3-8.html (all details open): the two reworded Principle paragraphs (kettlebell volume, gear hole) with their surroundings.
-- Text and formulas render, nothing clipped in the captured spots; page scroll width equals the viewport, no .katex-error. The rest of the set not re-captured.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L2-06, L2-08 changed paragraphs; L3-05 and L2-11 whole cards.
+- Exercise figures at 390 px: L2-04, L2-09 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 (English) · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5
