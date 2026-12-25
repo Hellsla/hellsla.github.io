@@ -64,7 +64,8 @@ def lesson_page(lang, d):
     strings = json.loads((ROOT / f"lang/{lang}.json").read_text(encoding="utf-8"))
     f = pathlib.Path(d) / f"fy3-4-{lang}.html"
     f.write_text(HEAD + '<main class="reading lesson"><section class="activity" id="exp-1">'
-                 '<section id="sim" class="sim-card"><h3>Simulaatio</h3><div id="sim-root"></div></section>' + experiment + "</section></main>"
+                 '<section id="sim" class="sim-card"><h3>Simulaatio</h3><div id="sim-root"></div></section>' + experiment + "</section>"
+                 '<section id="tutki"><details class="opt" data-type="explain"><summary>x</summary></details></section></main>'
                  + '<script id="fl-strings" type="application/json">' + json.dumps({"js": strings["js"], "format": strings["format"]}, ensure_ascii=False) + "</script>"
                  + "".join(f'<script src="{uri(s)}"></script>' for s in ("templates/vendor/katex/katex.min.js", "templates/vendor/katex/contrib/auto-render.min.js",
                                                                        "templates/vendor/p5.min.js", "templates/sim-embed.js"))
@@ -148,6 +149,21 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as d:
         check(f"{lang} CSV: named …-simulated", dl.value.suggested_filename == f"ruukkilabra-fy3-4-{lang}-koe1-{'simuloitu' if lang == 'fi' else 'simulated'}.csv", dl.value.suggested_filename)
         check(f"{lang}: no script error", not errors, str(errors))
         ctx.close()
+
+    # the optional open task after the experiments (B 1038): its box releases the locks, the table stays
+    f = lesson_page("fi", d)
+    pg = b.new_page(); errors = []
+    pg.on("pageerror", lambda e: errors.append(str(e)))
+    pg.goto(f.as_uri()); pg.wait_for_function("window.simAdapter && window.simState")
+    ex = pg.locator(".experiment"); locked = "document.querySelector('#sim-root input').disabled"
+    ex.locator(".exp-start").click(); pg.evaluate("window.simAdapter.set({ h: 2 })"); ex.locator(".exp-record").click()
+    pg.evaluate("window.simAdapter.lock('h', true)")   # as a koe's own locked list leaves it
+    pg.click("details.opt > summary"); pg.wait_for_timeout(100)
+    check("open task: its box releases the locks", pg.evaluate(locked) is False)
+    check("open task: the table stays and a new row waits for the koe's start state", ex.locator("tbody tr").count() == 1 and ex.locator(".exp-record").is_disabled())
+    ex.locator(".exp-start").click()
+    check("open task: the start state arms the koe again", not ex.locator(".exp-record").is_disabled())
+    check("open task: no script error", not errors, str(errors))
 
     # C) the demo mode
     f = lesson_page("fi", d)
