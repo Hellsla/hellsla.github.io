@@ -1,16 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: be09786ce44c0daa
+VERDICT: FAIL
+CONTENT-HASH: 62c90b336bba93f0
 
 ## Blocking
-None.
+- lessons/FY5/fy5-14/figures.py:254 (task "Lue FFT-spektri", inquiry.json:227; also the description at figures.py:250) — the spectrum's y-axis is labelled "korkeus". In this lesson "korkeus" means pitch (title, theory), and the task tests exactly the confusion "the tallest peak is the pitch", so the label feeds that misconception and is not a term for the quantity. Fix: `\text{voimakkuus}` (or "amplitudi (suht.)"), "piikin suhteellinen voimakkuus" in the description, regenerate, and the same in en and fi-easy.
 
 ## Polish
-1. content/fi/FY5/fy5-14/lesson.md:384 — the closed-pipe spacing is stated without its reason — "Toisesta päästä suljetussa putkessa soivat vain perustaajuuden parittomat monikerrat, joten väli on kaksi kertaa perustaajuus."
-2. content/fi/FY5/fy5-14/inquiry.json:212 (johtopaatos) — the prompt says before koe-2 is run that the two cases differ, part of prediction 2 — "Vertaa liikkuvan lähteen ja liikkuvan kuulijan taajuuksia samalla nopeudella. Ovatko ne samat? Perustele."
-3. lessons/FY5/fy5-14/figures.py:254 (spektri-tehtava) — the y-axis label "korkeus" reads as pitch in the task that asks for pitch — label it "voimakkuus" (alt text too; approved-figure rules apply).
+- content/fi/FY5/fy5-14/lesson.md:319 — "Kaikkien soittimien, kuten lyömäsoittimien, yläsävelet eivät ole harmonisia" can be read as "no instrument has harmonic overtones". Write: "Joidenkin soittimien, kuten monien lyömäsoittimien, yläsävelet eivät ole harmonisia."
+- content/fi/FY5/fy5-14/inquiry.json:158 — koe-2 (and with it the Johtopäätös) sits in the closed "Lisää tutkittavaa" box on a phone, although prediction 2 and the conclusion depend on it. Consider `"core": true` on koe-2.
+- content/fi/FY5/fy5-14/inquiry.json:116 — "(jokainen on pakollinen rivi, koska ennusteiden palaute käyttää niitä)" is author's reasoning. Write: "(kirjaa kaikki kolme)"; likewise at koe-2.
+- content/fi/FY5/fy5-14/exit-ticket.json:7 — neither exit question touches the Doppler effect, the lesson's opening question. Consider replacing the temperature question with a short one on the pitch at the moment of passing.
 
 ## Checked
-- Delta: the FFT paragraph now gives peak spacing = fundamental for a string or open pipe and twice it for a pipe closed at one end; correct and followable from the standing-wave prerequisite.
-- Removing "and the spacing of the peaks" from the third misconception avoids contradicting the closed-pipe case; the point (lowest, not strongest, peak) remains.
-- Theory example, FFT task feedback and self-assessment use string-like harmonic spectra; no contradiction with the new sentences.
-- No answer disclosed earlier than before; figures, inquiry sequence and workload unchanged.
+- Predictions come before the evidence; the hook, recap and simulation text disclose no answer.
+- Moved the sim at 102 m/s in both modes: fronts, arrows and readouts make sense (571/308 Hz, 520/280 Hz); both experiments can refute their predictions, with one variable changed.
+- Theory figures are beside their text and legible at 390 px; the sim's explanations are in closed boxes.
+- Worked example is staged in seven steps and can be followed; transfer task has hints and mistake feedback.
+- Checks test concepts with misconception-based options; explain criteria are observable.
+- The beats graph is needed to answer and is readable; the theory figure does not give the value.
+- Slot goals are covered, including FFT graph and speed-of-sound measurement; Doppler formulas are marked as extra.
+- Exercises were not judged (reviewed apart).

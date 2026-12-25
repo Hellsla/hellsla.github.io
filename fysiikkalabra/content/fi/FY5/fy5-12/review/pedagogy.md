@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ac62333b84d724f2
+CONTENT-HASH: d44dfb0480f17a0b
 
 ## Blocking
 
 ## Polish
-- inquiry.json:111 (howto) — the simulation now shows sliders for the line distance L and the phase difference of the sources, which the howto does not mention; the phase slider goes beyond the slot (sources in phase). — Add one sentence, e.g. "Viivan etäisyyttä L ja lähteiden vaihe-eroa voit säätää omissa kokeiluissasi; tässä luvussa lähteet ovat samassa vaiheessa."
+- content/fi/FY5/fy5-12/inquiry.json:113 (calc) — "amplitudi voi olla eri kohdissa $x$ ja $-x$" can read as "be in different places" — "amplitudi voi kohdissa $x$ ja $-x$ olla erisuuri, vaikka $\Delta s$ on sama."
+- content/fi/FY5/fy5-12/inquiry.json:110 (howto) — as before, the line distance and phase-difference sliders are not mentioned, although calc now discusses the phase difference — add one sentence: "Voit säätää myös viivan etäisyyttä $L$ ja lähteiden vaihe-eroa; tässä luvussa lähteet ovat samassa vaiheessa."
 
 ## Checked
-- Learning path, goals and opening question: answered through superposition and path difference; one lesson of work.
-- Predictions precede the evidence; experiment values match the feedback and model answer (preview: AP 2.0 / 0.09 / 2.0 / 0.06 / 2.0 mm; koe-2 2.0 / 2.0 / 0 mm).
-- Variable control: Alkutila resets L and phase difference and locks them, so changed sliders cannot spoil an experiment.
-- Figures beside their text and legible at 390 and 1280 px; worked example in seven stages.
-- Sim at 390 and 1280 px: nothing clipped, readout understandable, extra text behind closed boxes.
-- Checks and exit ticket test concepts with misconception-based distractors; solutions complete.
-- Finnish: glossary terms and case endings correct.
+- batch delta review: feedback openings, the unsigned $\Delta s$ note (closed box), the error-item prompt, the peitetty-kaiutin model answer and "lähimmät" matkaerot are clear and consistent; nothing disclosed early.
