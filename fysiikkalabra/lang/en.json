@@ -474,6 +474,9 @@
     "zoom_dialog": "Enlarged figure",
     "sim_expand_aria": "Enlarge the simulation",
     "sim_shrink_aria": "Shrink the simulation back into the page",
+    "sim_demo": "Demo mode",
+    "sim_demo_hide": "Hide readings",
+    "sim_demo_keys": "Space: start or pause · R: start state · H: readings · Esc: close",
     "sim_panel_graph": "Show graph",
     "sim_panel_picture": "Show picture",
     "ra_listen": "Listen",
@@ -505,6 +508,7 @@
     "exp_copy_text": "Measurement table as text",
     "export_tag": "simulated",
     "export_tag_noise": "simulated-scatter",
+    "csv_note": "Data produced by a simulation (Ruukkilabra, {{page}}, experiment {{n}}). Not measured data.",
     "ra_resume": "Continue",
     "ra_stop": "Stop listening",
     "ra_prev": "Previous sentence",
@@ -3663,7 +3667,12 @@
     "title": "Simulations",
     "lead": "The chapters that have a simulation, by module. A link opens the chapter's Investigate stage, where the simulation is.",
     "link": "Simulations: the chapters that have a simulation",
-    "kuva_alt": "Simulation: {{title}}"
+    "kuva_alt": "Simulation: {{title}}",
+    "filter_label": "Filter simulations",
+    "filter_search": "Search by topic or concept",
+    "filter_module": "Module",
+    "filter_none": "No simulation matches your choices. Change them or show all.",
+    "filter_count": "Showing {shown}/{total} simulations."
   },
   "booklets": {
     "lead": "Printable A5 booklets: the theory and worked examples of each course in parts, so that the printer can fold and staple them. Tasks, simulations and model solutions are online: every chapter starts with a QR code to its page.",

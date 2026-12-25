@@ -600,10 +600,10 @@ def experiment_html(a, md, lid):
                    f'<output aria-live="polite"></output></form>')
         result = '<p class="exp-predict-result" role="status" aria-live="polite" hidden></p>'
     q = f'<div class="exp-question" data-min="{a.get("min", 2)}">{question_html(a["question"], md, lid, a["id"])}</div>' if a.get("question") else ""
-    export_btn, export_attr = "", ""   # the CSV download (52.1): one icon button, its accessible name is the existing "Lataa CSV" (exp_csv)
-    if a.get("export"):
-        export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
-        export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\''
+    # the CSV download: one icon button, its accessible name is the existing "Lataa CSV" (exp_csv). Every experiment has it
+    # (work queue 111.5, B 1034); an `export` key (52.1) keeps its own Graphical Analysis format.
+    export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
+    export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\'' if a.get("export") else ""
     return (f'<div class="experiment" data-initial=\'{esc(json.dumps(a["initial"]))}\' data-locked=\'{esc(json.dumps(a["locked"]))}\' '
             f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\'{places_attr} data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
             f'<div class="intro">{md(a["intro"])}</div>'

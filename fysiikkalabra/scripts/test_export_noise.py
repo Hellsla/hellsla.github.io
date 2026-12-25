@@ -3,7 +3,7 @@ Usage: python scripts/test_export_noise.py
 
 1. No browser: the golden values of the plan (docs/audits/2026-12-05-mittausdatan-vienti-suunnitelma.md 7.3) from the Python mirror;
    the file's form (header `h (m),p (kPa)`, decimal point, no meta row, LF, trailing newline); validation of `export`; the rendered
-   button (one icon, `exp_csv` as its name, nothing without `export`).
+   button (one icon, `exp_csv` as its name, no data-export without `export`, the general CSV of 111.5 then).
 2. Browser, on a copy of fy3-4 with an `exp-3` that has an `export` (the real lesson gets its own in 52.2): the button is off until a row
    exists, a click downloads `ruukkilabra-fy3-4-koe3-simuloitu-hajonta.csv` whose content equals the Python mirror's, the file name follows
    the page's language, a table without scatter is named `…-simuloitu.csv`, and `window.flExport.noise` equals the Python value for EVERY
@@ -82,7 +82,7 @@ plain = inquiry.experiment_html({k: v for k, v in exp3().items() if k != "export
 check("markup: one disabled icon button named by exp_csv, the columns in data-export, no visible text",
       html.count('class="exp-export exp-icon"') == 1 and 'aria-label="Lataa CSV"' in html and "disabled><svg" in html.split('class="exp-export exp-icon"')[1] and "data-export='" in html
       and "</svg></button>" in html.split('class="exp-export exp-icon"')[1])
-check("markup: an experiment without export is unchanged", "exp-export " not in plain and "data-export" not in plain)
+check("markup: an experiment without export has the button and no data-export (111.5: the general CSV)", plain.count('class="exp-export exp-icon"') == 1 and "data-export" not in plain)
 
 # 2. the page
 from playwright.sync_api import sync_playwright
