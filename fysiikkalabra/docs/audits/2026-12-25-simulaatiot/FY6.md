@@ -399,3 +399,7 @@ Vain mainittu virke lisättiin; muu käyttöohje on ennallaan. NYT ja UUSI alkav
 ## Englanninkielisten palautteiden aloitukset (koordinaattorin yhtenäistys)
 
 NYT "In the model something else happens:" → UUSI "In the model, something different happens:"; NYT "In the model this is just what happens:" → UUSI "This is exactly what happens in the model:". Lauseiden jatko ennallaan; suomi ja selkosuomi ennallaan.
+
+## Jäljellä olevat kehitystarpeet (fy6-12, ei muutosta nyt; koordinaattori 2026-12-25)
+- Energiapylväät skaalataan jännitteen U mukaan: pylvään korkeus ei muutu jännitettä vaihdettaessa, vaikka luku muuttuu.
+- Kenttäviivojen määrä ei riipu kentänvoimakkuudesta E.
