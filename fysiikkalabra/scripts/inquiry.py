@@ -1059,7 +1059,7 @@ def render(folder, inquiry, parts, md):
             if kind:
                 tag, name = esc(kind), re.sub(rf"(^|:\s*){re.escape(esc(kind))}\s*:\s*(\S)", lambda m: m.group(1) + m.group(2).upper(), name, count=1)
             content = content.replace('class="fig-row side"', 'class="fig-row stack"')   # site.css stacks a figure unit inside a box; the class says what is rendered (build.py fig_rows; fy5-9, fy5-12)
-            return (f'<details class="opt{" fold" if a.get("fold") else ""}" data-type="{t}"><summary>' + (f'<span class="opt-tag">{tag}</span> ' if tag else "") + f'{name}</summary>'
+            return (f'<details class="opt{" fold" if a.get("fold") else ""}" data-type="{t}"><summary>' + (f'<span class="opt-tag">{tag}</span> ' if tag else "") + f'<span>{name}</span></summary>'   # one span: the summary is flex, a title's formula must not become a column of its own
                     f'<div class="activity act-{t}" id="{esc(aid)}" data-type="{t}">{content}{hints}</div></details>')
         card = " task-card" if t in CARD_TYPES else ""
         return f'<div class="activity act-{t}{card}" id="{esc(aid)}" data-type="{t}">{head}{content}{hints}</div>'
