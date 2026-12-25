@@ -83,7 +83,7 @@
         {
           "text": "Vastusvoiman ja koko kuljetun matkan tulon $F_\\text{vast}\\,s$ verran.",
           "correct": true,
-          "feedback": "Oikein. Mallin arvoissa vastusvoima on $200\\,\\text{N}$ ja kuljettu matka $45{,}9\\,\\text{m}$. Ne antavat työn $-9{,}19\\,\\text{kJ}$, ja mekaaninen energia pienenee täsmälleen $9{,}19\\,\\text{kJ}$. Vaunu nousee vain $7{,}66\\,\\text{m}$:n korkeudelle."
+          "feedback": "Oikein. Mallin arvoissa vastusvoima on $200\\,\\text{N}$ ja kuljettu matka $45{,}9\\,\\text{m}$. Ne antavat työn $-9{,}19\\,\\text{kJ}$, ja mekaaninen energia pienenee $9{,}19\\,\\text{kJ}$. Vaunu nousee vain $7{,}66\\,\\text{m}$:n korkeudelle."
         },
         {
           "text": "Vastusvoiman ja lähtökorkeuden tulon $F_\\text{vast}\\,h_1$ verran.",
@@ -250,7 +250,7 @@
           {
             "text": "$\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$: mekaaninen energia pienenee vastusvoiman työn verran.",
             "correct": true,
-            "feedback": "Oikein. Esimerkiksi mallin arvoilla $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m} = 9{,}19\\,\\text{kJ}$ ja $\\Delta E_\\text{mek} = -9{,}19\\,\\text{kJ}$. Tämä on energiaperiaate: $\\Delta E_\\text{mek} = W$."
+            "feedback": "Oikein. Esimerkiksi mallin arvoilla $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m} \\approx 9{,}2\\,\\text{kJ}$ ja $\\Delta E_\\text{mek} = -9{,}19\\,\\text{kJ}$. Tämä on energiaperiaate: $\\Delta E_\\text{mek} = W$."
           },
           {
             "text": "$\\Delta E_\\text{mek}$ on yhtä suuri kuin $-F_\\text{vast}\\,h_1$.",
@@ -330,7 +330,7 @@
         "Vastaus selittää, miksi massalla ei ole väliä: sekä potentiaalienergia että liike-energia ovat verrannollisia massaan.",
         "Vastaus kertoo, että hävinnyt mekaaninen energia muuttui sisäenergiaksi eikä kadonnut."
       ],
-      "model": "Kokeessa 1 vastusvoimaa ei ollut. Mallin arvoissa nopeus pohjalla oli $14{,}0\\,\\text{m/s}$ sekä $400\\,\\text{kg}$:n että $800\\,\\text{kg}$:n vaunulla. Vaunu nousi takaisin $10{,}0\\,\\text{m}$:n korkeuteen, joten mekaaninen energia säilyi. Massa ei vaikuta, koska yhtälön $mgh = \\tfrac{1}{2} mv^2$ molemmat puolet ovat verrannollisia massaan. Siitä saadaan $v = \\sqrt{2gh}$. Kokeessa 2 vastusvoima $200\\,\\text{N}$ vaikutti $45{,}9\\,\\text{m}$:n matkan. Mekaaninen energia pieneni $9{,}19\\,\\text{kJ}$, mikä on täsmälleen $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m}$. Vaunu nousi vain $7{,}66\\,\\text{m}$:n korkeuteen. Mekaaninen energia pienenee siis vastusvoiman tekemän työn verran, $\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$. Hävinnyt mekaaninen energia muuttui pyörien, kiskojen ja ilman sisäenergiaksi."
+      "model": "Kokeessa 1 vastusvoimaa ei ollut. Mallin arvoissa nopeus pohjalla oli $14{,}0\\,\\text{m/s}$ sekä $400\\,\\text{kg}$:n että $800\\,\\text{kg}$:n vaunulla. Vaunu nousi takaisin $10{,}0\\,\\text{m}$:n korkeuteen, joten mekaaninen energia säilyi. Massa ei vaikuta, koska yhtälön $mgh = \\tfrac{1}{2} mv^2$ molemmat puolet ovat verrannollisia massaan. Siitä saadaan $v = \\sqrt{2gh}$. Kokeessa 2 vastusvoima $200\\,\\text{N}$ vaikutti $45{,}9\\,\\text{m}$:n matkan. Mekaaninen energia pieneni $9{,}19\\,\\text{kJ}$, mikä sopii tuloon $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m} \\approx 9{,}2\\,\\text{kJ}$. Vaunu nousi vain $7{,}66\\,\\text{m}$:n korkeuteen. Mekaaninen energia pienenee siis vastusvoiman tekemän työn verran, $\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$. Hävinnyt mekaaninen energia muuttui pyörien, kiskojen ja ilman sisäenergiaksi."
     },
     {
       "id": "theory",

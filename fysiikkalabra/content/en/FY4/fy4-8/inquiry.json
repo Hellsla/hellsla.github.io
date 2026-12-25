@@ -83,7 +83,7 @@
         {
           "text": "By the product $F_\\text{res}\\,s$ of the resistive force and the whole distance travelled.",
           "correct": true,
-          "feedback": "Correct. With the values of the model, a resistive force of $200\\,\\text{N}$ and a distance of $45.9\\,\\text{m}$ give the work $-9.19\\,\\text{kJ}$, and the mechanical energy decreases by exactly $9.19\\,\\text{kJ}$. The car rises only to a height of $7.66\\,\\text{m}$."
+          "feedback": "Correct. With the values of the model, a resistive force of $200\\,\\text{N}$ and a distance of $45.9\\,\\text{m}$ give the work $-9.19\\,\\text{kJ}$, and the mechanical energy decreases by $9.19\\,\\text{kJ}$. The car rises only to a height of $7.66\\,\\text{m}$."
         },
         {
           "text": "By the product $F_\\text{res}\\,h_1$ of the resistive force and the starting height.",
@@ -250,7 +250,7 @@
           {
             "text": "$\\Delta E_\\text{mech} = -F_\\text{res}\\,s$: the mechanical energy decreases by the work done by the resistive force.",
             "correct": true,
-            "feedback": "Correct. For example, with the values of the model $200\\,\\text{N} \\cdot 45.9\\,\\text{m} = 9.19\\,\\text{kJ}$, and $\\Delta E_\\text{mech} = -9.19\\,\\text{kJ}$. This is the work–energy principle: $\\Delta E_\\text{mech} = W$."
+            "feedback": "Correct. For example, with the values of the model $200\\,\\text{N} \\cdot 45.9\\,\\text{m} \\approx 9.2\\,\\text{kJ}$, and $\\Delta E_\\text{mech} = -9.19\\,\\text{kJ}$. This is the work–energy principle: $\\Delta E_\\text{mech} = W$."
           },
           {
             "text": "$\\Delta E_\\text{mech}$ equals $-F_\\text{res}\\,h_1$.",
@@ -330,7 +330,7 @@
         "The answer explains why the mass does not matter by saying that both the potential energy and the kinetic energy are proportional to the mass.",
         "The answer says that the lost mechanical energy turned into internal energy and did not disappear."
       ],
-      "model": "In experiment 1 there was no resistive force. With the values of the model the speed at the bottom was $14.0\\,\\text{m/s}$ for both the $400\\,\\text{kg}$ and the $800\\,\\text{kg}$ car, and the car rose back to a height of $10.0\\,\\text{m}$: the mechanical energy was conserved. The mass does not matter, because both sides of the equation $mgh = \\tfrac{1}{2} mv^2$ are proportional to the mass, so $v = \\sqrt{2gh}$. In experiment 2 a resistive force of $200\\,\\text{N}$ acted over a distance of $45.9\\,\\text{m}$, and the mechanical energy decreased by $9.19\\,\\text{kJ}$, which is exactly $200\\,\\text{N} \\cdot 45.9\\,\\text{m}$. The car rose only to a height of $7.66\\,\\text{m}$. So the mechanical energy decreases by the work done by the resistive force, $\\Delta E_\\text{mech} = -F_\\text{res}\\,s$. The lost mechanical energy turned into internal energy of the wheels, the rails and the air."
+      "model": "In experiment 1 there was no resistive force. With the values of the model the speed at the bottom was $14.0\\,\\text{m/s}$ for both the $400\\,\\text{kg}$ and the $800\\,\\text{kg}$ car, and the car rose back to a height of $10.0\\,\\text{m}$: the mechanical energy was conserved. The mass does not matter, because both sides of the equation $mgh = \\tfrac{1}{2} mv^2$ are proportional to the mass, so $v = \\sqrt{2gh}$. In experiment 2 a resistive force of $200\\,\\text{N}$ acted over a distance of $45.9\\,\\text{m}$, and the mechanical energy decreased by $9.19\\,\\text{kJ}$, which agrees with $200\\,\\text{N} \\cdot 45.9\\,\\text{m} \\approx 9.2\\,\\text{kJ}$. The car rose only to a height of $7.66\\,\\text{m}$. So the mechanical energy decreases by the work done by the resistive force, $\\Delta E_\\text{mech} = -F_\\text{res}\\,s$. The lost mechanical energy turned into internal energy of the wheels, the rails and the air."
     },
     {
       "id": "theory",
