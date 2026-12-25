@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4ea3764b0920b225
+CONTENT-HASH: aafc51fd39cc10f8
 
 ## Blocking
 - none
@@ -8,5 +8,7 @@ CONTENT-HASH: 4ea3764b0920b225
 - none
 
 ## Checked
-- Prediction options (60, 30, 5 %) are now similar in length; each keeps one reason a student can argue.
-- Feedback still repairs the matching misconception; nothing is disclosed before the choice.
+- "Wasted energy", input energy and input/output power sit beside the terms they rename.
+- Heat-engine and heat-pump paragraph is qualitative and supports the at-most-100 % rule.
+- Light power is defined before use; the lumen remark is short.
+- No inquiry answer newly disclosed.

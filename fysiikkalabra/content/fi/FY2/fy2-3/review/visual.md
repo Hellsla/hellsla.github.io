@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a995a8239828398e
+CONTENT-HASH: 16c2b4dd8ec90326
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: stage-selita-390-1..4 (photo with new alt text, caption, electricity-bill paragraph), opened Tiivistelmä (own 390 px capture), contact-1.
-- The reworded model answer was judged from the diff.
+- Delta: opened exit-ticket answer at 390 px (the split sentence about the kettle), contact-2 of the new captures.
+- Own 390 px captures of the built preview page, details opened; page script: no KaTeX errors, page overflow or leaked markup.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

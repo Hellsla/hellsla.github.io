@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c9669d87c936d886
+CONTENT-HASH: 63ee87c00d9e7a2a
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta, own captures of the built preview/en page at 390 px (packet capture list not opened): every mistake hint of this set was triggered; all appear, no KaTeX errors, no horizontal overflow.
-- Hints checked by script; the set has no changed figure or calculation to re-view.
+- Delta: exercise cards 1-4, 1-5, 1-8, 1-11, 1-12, 1-13, 1-22 with answers and solutions open (the changed principle, answer-precision and order-of-magnitude sentences).
+- Own 390 px captures of the built preview page, details opened; page script: no KaTeX errors, page overflow or leaked markup.
+- All number-task mistake hints of the page submitted; each shows its own text.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

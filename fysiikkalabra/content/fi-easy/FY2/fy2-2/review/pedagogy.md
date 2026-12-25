@@ -1,13 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2121973ce5b5e19d
+CONTENT-HASH: a1311570b9b32237
 
 ## Blocking
+- none
 
 ## Polish
+- content/fi-easy/FY2/fy2-2/inquiry.json:314 — sulkulauseke '(lopulta kaikki lämpöenergiaa)' on vaikea S2-lukijalle. — 'Akun kemiallinen energia pienenee yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa. Lopulta kaikki on lämpöenergiaa.'
+- content/fi-easy/FY2/fy2-2/lesson.md:48 — 'Omena painaa noin $0{,}1\,\text{kg}$' on arkikieltä. — 'Omenan massa on noin $0{,}1\,\text{kg}$.'
 
 ## Checked
-- Delta: only the comparison sentences before the ladder figure changed.
-- The new wording states the comparison by one division and the same-unit condition; plain, short sentences suit the fi-easy reader.
-- "Samassa yksikössä" agrees with the preceding rule for adding energies and with the worked ratio 32 MJ : 10 MJ.
-- The paragraph still introduces the figure next to it; the ladder capture at 390 px is legible.
-- Finnish grammar is correct; no answer to a later task is disclosed.
+- Ennusteet edeltävät näyttöä; tikapuuarvot voivat kumota ne.
+- Simulaatio on perusteltu: opiskelija lukee ja vertaa arvoja logaritmiselta asteikolta.
+- Energiaketju- ja energiavirtakuva ovat oikeissa kohdissa ja luettavia.
+- Esimerkki on vaiheistettu; jokainen vaihe on yksi askel.
+- Alun kysymykset (mistä energia, mihin se menee) saavat vastauksen teoriassa.
+- Siirto- ja tarkistustehtävien vinkit ja virhepalautteet sopivat tyypillisiin virheisiin.
+- Työmäärä mahtuu tuntiin; lisätutkimukset ovat suljetussa laatikossa.
+- Tehtäväsarjaa ei arvioitu tässä.

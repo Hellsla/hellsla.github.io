@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c9669d87c936d886
+CONTENT-HASH: 63ee87c00d9e7a2a
 
 ## Blocking
 - none
@@ -8,5 +8,7 @@ CONTENT-HASH: c9669d87c936d886
 - none
 
 ## Checked
-- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
-- L1-11 feedback: added nearest power of ten agrees with the factor-3 rule.
+- Precision reasons for the subtraction and addition answers follow the data's last digit.
+- Order-of-magnitude limit (about 3) is now explained where used.
+- Hedged "in many real conversions" keeps the principle clear.
+- Added figure description translation matches the schematic and discloses no task answer.

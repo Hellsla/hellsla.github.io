@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1bac5004cacb91d4
+CONTENT-HASH: be8c569697bc3a83
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta, source only: the packet diff of the L2-05 mistake hint; "per $100\,\text{g}$" became "per hundred grams". Natural, unambiguous English; plain words, so no notation to render.
-- No captures opened or built: the caller ruled them unnecessary for this wording change.
+- Delta: cards 2-2, 2-9, 2-11, 2-12, 2-16, 2-17, 2-19 to 2-24 with solutions open; the approximate signs and reflowed chains align and wrap cleanly.
+- Own 390 px captures of the built preview page, details opened; page script: no KaTeX errors, page overflow or leaked markup.
+- All number-task mistake hints submitted; each shows its own text.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

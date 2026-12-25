@@ -1,23 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 351e395ee850e1db
+CONTENT-HASH: 110979ae22c4ae8f
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:111 — "the fuel must be mined or collected and transported" leaves out drilling, which line 124 now names for gas — "the fuel must be obtained and transported".
-- templates/inquiry.js (shared; carried over, not rechecked) — 420, 280, 420, 560 also opens the question without the 0 ppm row — count different values of the varied quantity.
+- lesson.md:111 — "the fuel must be mined or collected and transported" leaves out drilling, named for gas later — "obtained and transported" (C, repeated).
 
 ## Checked
-Re-read now (B 936), in this language:
-- lesson.md:107–136 and the activities perustele and tarkistus-1 of inquiry.json, whole.
-- Greenhouse effect: the escape of the ground's thermal radiation into space slows down: right.
-- Coal is mined, natural gas is extracted by drilling: right.
-- Wind power: emissions from manufacture, transport, building and dismantling, not from burning fuel in the plant: right.
-- Model answer recomputed: 1200 t, 49 000 t, ratio 41.
-- Word search (radiation, slowing, mining, drilling, burning, life cycle) over the lesson and exercise files; the sentences found were read. None says that radiation itself slows down or that wind power's emissions come only from building.
-
-Carried over from the earlier reports, not redone:
-- koe-1 and ennuste-1 open after four recorded levels; model values -18, 14, 16 and 17 °C agree with the feedback.
-- The CO2 graph's points were compared with the Mauna Loa means from memory, without opening the source.
-- The previous report was itself a delta; the rest of the lesson rests on reviews before it and was not read now.
+- Delta judged: two hydrogen sentences in lesson.md and the four prior sentences in meta.json.
+- Hydrogen burned in oxygen gives only water: right, and the condition is now stated.
+- Hydrogen burned in air: nitrogen oxides can form at high temperature: right; they form from the nitrogen and oxygen of the air.
+- Check answer: no carbon, so no CO2; hydrogen and oxygen react to form water. Agrees with the paragraph.
+- Prior sentences: chemical energy released as heat (FY2 wording), 1 kWh = 3.6 MJ, adjustability of plants, radiant energy from the Sun: right.
+- The rest of the lesson, the simulation and the figures rest on earlier reviews and were not judged again.
+- Hash the same at the start and at the end.

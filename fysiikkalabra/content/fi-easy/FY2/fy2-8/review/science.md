@@ -1,25 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 220018ef185df538
+CONTENT-HASH: 539b5995bb19a149
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:111 — "Polttoaine on kaivettava tai kerättävä ja kuljetettava." leaves out drilling, which line 124 now names for gas — "Polttoaine on hankittava ja kuljetettava.".
-- templates/inquiry.js (shared; carried over, not rechecked) — 420, 280, 420, 560 also opens the question without the 0 ppm row — count different values of the varied quantity.
+- lesson.md:111 — carried, still there: "Polttoaine on kaivettava tai kerättävä ja kuljetettava." leaves out drilling, which the text names later for gas — "Polttoaine on hankittava ja kuljetettava."
 
 ## Checked
-Re-read now, after the blocking sentence "Mitään ei polteta." was deleted:
-- inquiry.json activity perustele, whole. The finding is resolved: the plant burns no fuel, and the emissions come from manufacture, transport, building and dismantling. The numbers (1200 t, 49 000 t, ratio 41) and the criteria fit.
-- lesson.md:111: the polish item still stands.
-
-Carried over from my previous delta review (B 936), in this language:
-- lesson.md:107–136 and the activities perustele and tarkistus-1 of inquiry.json, whole.
-- Greenhouse effect: the escape of the ground's thermal radiation into space slows down: right.
-- Coal is mined, natural gas is extracted by drilling: right.
-- Word search (radiation, slowing, mining, drilling, burning, life cycle) over the lesson and exercise files; the sentences found were read. None says that radiation itself slows down or that wind power's emissions come only from building.
-
-Carried over from the earlier reports, not redone:
-- koe-1 and ennuste-1 open after four recorded levels; model values -18, 14, 16 and 17 °C agree with the feedback.
-- The CO2 graph's points were compared with the Mauna Loa means from memory, without opening the source.
-- The previous report was itself a delta; the rest of the lesson rests on reviews before it and was not read in either delta.
+- Delta judged: the hydrogen sentences of "Polttoaineet yhdistävät energian ja ilmaston" and its stop question, and the added `prior` lines of meta.json.
+- Hydrogen burning in oxygen gives only water; burning in air can also form nitrogen oxides, because the heat makes the air's nitrogen react: right, and the condition is now stated.
+- Stop question: hydrogen holds no carbon, so no carbon dioxide forms; water forms when hydrogen combines with oxygen: right, and it agrees with the paragraph.
+- Word search for hydrogen in inquiry.json, the exit ticket, exercises.json and solutions.md: only "hiilivedyillä" (hydrocarbons) was found, so nothing there contradicts the new wording.
+- meta.json prior lines: chemical energy released as heat, 1 kWh = 3.6 MJ, solar energy arriving as radiant energy: right.
+- The four lesson figures were looked at in the 390 px captures: greenhouse arrows, CO2 graph (317 to 414 ppm) and emission bars agree with the lesson's numbers.
+- The rest of the lesson and the simulation rest on earlier reviews and were not read again; the earlier polish item on templates/inquiry.js was not rechecked.
+- Hash the same at the start and at the end.

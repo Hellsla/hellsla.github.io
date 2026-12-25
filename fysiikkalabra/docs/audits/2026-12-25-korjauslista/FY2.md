@@ -412,6 +412,15 @@ Hain "vain vettä", "asiakkaille käytettiin", "kertaa pienemmäksi" ja "vety" c
 - fy2-7: ”400. osaan”, ”256. osaan” näyttävät virkkeen lopulta; ”parikymmentä gigajoulea (noin 16 GJ)” on väljä; sähköverkkokuvan suurennuspainike peittää ”0,4 kV” 390 px:llä.
 - fy2-8 lesson.md ~111: polttoaineen hankinnasta puuttuu kaasun poraus; fy2-5 exercises.json ~249 ”kuivan puun” → ”ilmakuivan”.
 
+Käännöskatselmointien huomiot:
+- fy2-6 inquiry.json ~266 (fi, en, selko): ”kolme merkitsevää numeroa kuten tehossa 1600 MW” ei perustele nollia (B 1027).
+- fy2-6 inquiry.json ~386: kriteeri vaatii ympäristövaikutuksen molemmista voimaloista, kysymys mainitsee sen vain esimerkkinä.
+- fy2-7 inquiry.json: molemmat ennusteet koskevat sähköä, mutta näyttö on ”Lisää tutkittavaa” -laatikossa (`jannite` ensimmäiseksi tai `core`); ~312 putkivertailusta puuttuu ”muuten samanlaiset”; en ~142 taulukko näyttää edeltävän tehtävän vastauksen 9,2 %.
+- fy2-8 lesson.md ~111: ”kaivettava tai kerättävä” jättää porauksen pois.
+- en fy2-2 lähtölippu: ”a day” puuttuu. en fy2-3: virhevastaus 13.2 pitäisi olla 13.3. en fy2-4 exercises.json ~98: ”9.0” / ”9”.
+- en fy2-5 vihjeet ”heating value” / tehtävät ”heat of combustion”; ”dry wood” → ”air-dried wood”. en fy2-6 vihjeet ”park” / tehtävät ”farm”.
+- selko fy2-4 lesson.md: ”300–400 %” katkeaa viivan jälkeen 390 px:llä (Minor).
+
 ## STYLE-FY1-4:n FY2-korjaukset (koordinaattorin pyyntö)
 | kohta | NYT | UUSI (fi; en ja selkosuomi vastaavasti) |
 |---|---|---|

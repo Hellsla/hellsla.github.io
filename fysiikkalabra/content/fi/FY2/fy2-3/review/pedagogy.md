@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a995a8239828398e
+CONTENT-HASH: 16c2b4dd8ec90326
 
 ## Blocking
+- none
 
 ## Polish
-- lesson.md:255 — "kattaa ... 12 h:ksi" is not idiomatic. Write: "Yksi kilowattitunti riittää $80\,\text{W}$:n televisiolle noin $12\,\text{h}$:ksi."
+- content/fi/FY2/fy2-3/lesson.md:255 — "kattaa ... 12 h:ksi" is not idiomatic (carried) — "Yksi kilowattitunti riittää $80\,\text{W}$:n televisiolle noin $12\,\text{h}$:ksi."
 
 ## Checked
-- Delta: "kulutuksesta riippuva osa" is consistent in theory, summary and model answer.
-- The added basic-fee and power-fee sentence is short, clear and does not disturb the path to the example price.
-- The photo's alternative text matches the caption's subject.
+- Exit-ticket answer now has its own sentence for the kettle, with a clear subject; numbers unchanged.

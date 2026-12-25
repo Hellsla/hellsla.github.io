@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: eda9d1583d72e7db
+CONTENT-HASH: 17b11d0d43aa4512
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy2-5-L1-01 hint — unit "MJ/kg" in plain text (older, unchanged) — write `$\text{MJ/kg}$` at the next text edit.
+- none
 
 ## Checked
-- Delta: the previous finding on E = Hm (L1-07) is fixed; the unit or formula is now LaTeX.
-- Own 390 px capture of the triggered mistake hint from a fresh preview build: KaTeX set, no error, no horizontal overflow.
-- Packet contact sheets not opened.
+- Delta: own 390 px capture of task 5-8 from the built page, solution open; revealed answer checked in the page source (40.0 kWh, matches the solution).
+- Fractions and units set correctly; no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

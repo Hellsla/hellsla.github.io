@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3de117e48ff84ce2
+CONTENT-HASH: 586f78f80a13d3ef
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] lesson.md, "Hyötysuhde kertoo hyödyn osuuden" at 390 px: the range "300–400 %" breaks after the dash, leaving "400 %" on the next line. Keep the range and unit together in one formula.
 
 ## Checked
-- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: Ennusta 2 card (three shortened options with their flow figures and feedback).
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- Delta. Own 390 px crops of the built fi-easy preview: Ydinajatus paragraph, new combustion-engine and heat-pump paragraph, symbol list (ottoenergia, antoteho, ottoteho), lamp model paragraph (valoteho, valovirta).
+- No page overflow, no KaTeX errors. inquiry/meta/prior teacher-approved text not shown in the diff and not re-reviewed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

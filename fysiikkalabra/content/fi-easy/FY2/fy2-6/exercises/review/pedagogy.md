@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cda1ade395d6557f
+CONTENT-HASH: 7e1d3de38d2c552c
 
 ## Blocking
 - none
 
 ## Polish
-- exercises/solutions.md: L2-09 (after L1-05), L2-10 (after L3-05) and L2-08 (last) are out of id order; move them under their own level.
+- content/fi-easy/FY2/fy2-6/exercises/exercises.json (fy2-6-L1-02 mistake) — "Ratkaise energia" does not repair the slip — "Jaoit tehon ajalla. Energia on teho kertaa aika."
+- content/fi-easy/FY2/fy2-6/exercises/solutions.md (fy2-6-L3-01, Vastaus) — "Desimaali näyttää, että tuulivoima antaa vielä 0,36 GW" is hard to follow — "Vastauksessa $7{,}1\,\text{GW}$ näkyy myös tuulivoiman pieni osuus $0{,}36\,\text{GW}$."
 
 ## Checked
-- Delta review: fy2-6-L2-07 (task, data table, solution, answer 1.705, tolerance) read; (820 - 45) g/kWh * 2.2e9 kWh = 1.705e12 g recomputed; 1.804 and 0.95 in the reasonableness line agree.
-- The box takes the one number of part a) in million t; b) stays written. Nuclear is still the best choice in b).
-- Short sentences and clear terms; same data, answer and steps as fi.
+- Delta: every new mistake value was recomputed from its task's data and matches the slip its hint names.
+- No new hint states the answer.
+- L1-07 wording "tasapainossa" agrees with its solution (production and imports cover consumption).
+- L2-06 uses "opiskelija" consistently in task and solution.
+- Revised solution sentences (L3-01, L3-04, full-load hours check) can be followed and agree with their numbers.

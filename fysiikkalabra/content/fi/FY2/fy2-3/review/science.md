@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a995a8239828398e
+CONTENT-HASH: 16c2b4dd8ec90326
 
 ## Blocking
 None.
@@ -8,9 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta judged: the bill in the theory, the summary and the `explain` model answer, and the photo's alt text.
-- "Kulutuksesta riippuva osa" = energy · unit price is right; base charges and a power charge by the largest power used are described correctly.
-- Theory, summary and model answer now say the same; the worked example asks only for the cost of energy, so 1,92 € stands.
-- "Suurimmasta käytetystä tehosta" uses power as the lesson defines it; no confusion with energy.
-- The photo file was opened: several turbines at sea at sunset, as the new alt text says.
-- The built page was not opened; figures approved by the teacher were not judged again.
+- Delta judged: one sentence of the exit ticket is split in two ("Keitin kuluttaa …"); no number changed.
+- Recomputed: 0,0050 kW · 8760 h = 43,8 kWh; 3,0 min · 365 = 18,25 h; 2,0 kW · 18,25 h = 36,5 kWh. The conclusion holds.
+- The subject of the calculation is now clear: the kettle, not the running time, uses the energy.
+- Hash the same at the start and the end.

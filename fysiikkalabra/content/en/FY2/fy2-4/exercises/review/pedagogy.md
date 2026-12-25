@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 461755be508f81a0
+CONTENT-HASH: 9313b045c23a4bc1
 
 ## Blocking
 - none
@@ -8,6 +8,8 @@ CONTENT-HASH: 461755be508f81a0
 - none
 
 ## Checked
-- Efficiency comparison: correct reason (smaller share of losses: 20 % vs 25 %) no longer gives away the values; the student has to compute them.
-- Distractors (larger useful power, equal loss power, cannot compare) keep one error each, and their feedback fits.
-- L2-08 task text: same data, clearer sentences.
+- All new mistake values match the slip their feedback describes (recomputed from task data).
+- Feedback names the error or asks a guiding question without giving the answer.
+- L3-01 hint points to comparing both pumps without giving the gain.
+- L1-07 "9 kJ" with its decimal-place reason is followable.
+- L3-04 "overall efficiency" and fluorescent "light power" wording are consistent with the lesson's terms.

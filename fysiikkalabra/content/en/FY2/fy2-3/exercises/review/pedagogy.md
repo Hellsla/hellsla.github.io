@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 47f990330d36cb80
+CONTENT-HASH: 94a8f1ff51cb0b7e
 
 ## Blocking
 - none
@@ -8,5 +8,5 @@ CONTENT-HASH: 47f990330d36cb80
 - none
 
 ## Checked
-- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
-- Reworded slope question is clear and reveals nothing.
+- Average-power principle no longer claims steady transformation; correct and followable.
+- Horsepower answer keeps its source; removed tolerance remark is not needed.

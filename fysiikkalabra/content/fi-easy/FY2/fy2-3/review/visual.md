@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f6d1402fe3e5ea86
+CONTENT-HASH: e0457f9a7ee9beac
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json howto (fy2-3 simulation) — "15 minuutin välein" is a plain quantity; "$15\,\text{min}$:n välein" matches the rest of the paragraph. Not blocking: the unit is a written word, not a symbol, and the meaning is clear.
+- none
 
 ## Checked
-- Now (delta B 936, HEAD 403c36aeb0): captured at 390 and 1280 px from the current built page, images viewed: task tarkistus-3 with the new prompt, a typed answer, model answer and criteria open. Wraps cleanly, no overflow or math errors, language and punctuation correct; the new sentence agrees with the model answer and criteria.
-- Carried over from the earlier report, not re-opened: simulation slider (390 px touch drags, one 1280 px check) and how-to text, model note, 13 W feedback, figures, theory. Not tested on a real phone.
+- Delta. Own 390 px capture of the wind-turbine photo (several turbines, agrees with the new alt text; caption and licence readable).
+- Own 390 px crops: electricity-bill paragraph, model answer, Tiivistelmä bullet with its aligned kWh chain; fig-2-390 and fig-row-1280.
+- No page overflow, no KaTeX errors. meta/prior teacher-approved text not shown in the diff and not re-reviewed.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5
