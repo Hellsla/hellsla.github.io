@@ -358,15 +358,15 @@
         },
         {
           "text": "The normal force should be smaller than the weight, because the cart accelerates and the motion makes the cart lighter.",
-          "feedback": "The cart does not accelerate vertically, so the normal force and the weight are equally large, as in the diagram. Horizontal motion does not change this. The error is the arrow $\\overline{G}_2$ pointing to the right."
+          "feedback": "The cart does not accelerate vertically, so the normal force and the weight are equally large, as in the diagram. Horizontal motion does not change this. For each arrow, check which interaction causes it on the cart."
         },
         {
           "text": "The velocity of the cart should also be drawn in the diagram as a force, because the cart is moving.",
-          "feedback": "Velocity is not a force and is not drawn in a free-body diagram. It can be drawn beside the body in its own colour. The error is the arrow $\\overline{G}_2$, which has no cause as far as the cart is concerned."
+          "feedback": "Velocity is not a force and is not drawn in a free-body diagram. It can be drawn beside the body in its own colour. For each arrow, check which interaction causes it on the cart."
         },
         {
           "text": "The diagram is missing the force of friction, because friction opposes the motion of the cart.",
-          "feedback": "Here friction is neglected, so no friction force is drawn. The error is the arrow $\\overline{G}_2$: the cart is not pulled by the weight of the mass but by the string."
+          "feedback": "Here friction is neglected, so no friction force is drawn."
         }
       ]
     },

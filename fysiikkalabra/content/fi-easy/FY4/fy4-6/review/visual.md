@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 22f1470a425431d4
+CONTENT-HASH: 270e7c3d8490c7c8
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md "Paino": "tasa-aineisella" and "mallisuorakulmiossa" are hard for S2 readers — "Jos kappale on tasa-aineinen (sama aine joka kohdassa) ja symmetrinen, painopiste on keskellä."
-- [Minor] lesson.md: "Ylös liukuessa kitka osoittaa alas rinnettä" uses a compressed form — "Kun kappale liukuu ylös, kitka osoittaa rinnettä alas. Kun se liukuu alas, kitka osoittaa rinnettä ylös."
-- [Minor] sim note and howto: "Rengas tarkoittaa liukumista" (the current-angle marker is ringed even at rest) — "Kuvaajan punainen rengas tarkoittaa liukumista"; "Normaali on puolet hitaampi" — "Normaali näyttää liikkeen puolet hitaampana."
+- [Minor] koe 1:n ratkaisu (inquiry.json) — "Kuvassa on rivi $m = 1{,}00\,\text{kg}$" on hämärä — "Kuva on piirretty taulukon riville $m = 1{,}00\,\text{kg}$."
+- [Minor] mittaustehtävän taulukko — pitkä otsikkosolu katkeaa 390 px:llä neljälle riville — lyhennä otsikoksi "$m$ (kg) yhteensä" ja selitä tekstissä, että massaan kuuluvat palikka ja punnukset.
 
 ## Checked
-- batch delta review: sim-390, own sliding-state captures at 390 and 1280 px (velocity arrow inside the picture at 1280), all figures at 390 px, fig-row-1280, own 390 px crops of the Paino and sliding-friction paragraphs, howto, "Suunnittele oma koe", johtopäätös, spring-scale solution and the rope task's model answer.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: sim-390, figs 1, 8–12, 14–18, fig-row-1280 (before a later inquiry.json-only edit); after it, own 390 px captures of the new table header and voimakuvio solution (nothing clipped).

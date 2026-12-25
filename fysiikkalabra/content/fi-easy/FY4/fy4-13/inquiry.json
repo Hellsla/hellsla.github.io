@@ -358,15 +358,15 @@
         },
         {
           "text": "Tukivoiman pitäisi olla painoa pienempi, koska kärry kiihtyy ja liike keventää kärryä.",
-          "feedback": "Kärry ei kiihdy pystysuunnassa, joten tukivoima ja paino ovat yhtä suuret, kuten kuviossa. Vaakasuuntainen liike ei muuta tätä. Virhe on oikealle osoittavassa nuolessa $\\overline{G}_2$."
+          "feedback": "Kärry ei kiihdy pystysuunnassa, joten tukivoima ja paino ovat yhtä suuret, kuten kuviossa. Vaakasuuntainen liike ei muuta tätä. Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn."
         },
         {
           "text": "Kuvioon pitäisi piirtää myös kärryn nopeus voimana, koska kärry liikkuu.",
-          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Virhe on nuolessa $\\overline{G}_2$. Mikään ei kohdista kärryyn tällaista voimaa."
+          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn."
         },
         {
           "text": "Kuviosta puuttuu kitkavoima, koska kitka vastustaa kärryn liikettä.",
-          "feedback": "Tässä kitka jätetään huomiotta, joten kitkavoimaa ei piirretä. Virhe on nuolessa $\\overline{G}_2$. Kärryä ei vedä punnuksen paino vaan lanka."
+          "feedback": "Tässä kitka jätetään huomiotta, joten kitkavoimaa ei piirretä."
         }
       ]
     },

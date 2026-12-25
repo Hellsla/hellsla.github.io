@@ -1,22 +1,23 @@
-VERDICT: PASS
-CONTENT-HASH: 32f4e88510087e50
+VERDICT: FAIL
+CONTENT-HASH: f220434b272c21cd
 
 ## Blocking
+- inquiry.json:361, 365, 369 — Etsi virhe allows a second try after a wrong choice, but all three wrong-option feedbacks name the answer (the error is arrow $\overline{G}_2$; line 369 adds that the string, not the weight, pulls the cart). The retry then needs no physics, and this is the lesson's error-finding task. — Keep each misconception repair and drop those sentences. End instead with "Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn." The repair of line 369 can be "Tässä kitka jätetään huomiotta, joten kitkavoimaa ei piirretä." The Finnish source (content/fi/FY4/fy4-13/inquiry.json) appears to share the pattern ("Virhe on" three times).
 
 ## Polish
-- content/fi-easy/FY4/fy4-13/inquiry.json:113 — the guide says *Alusta*, the button reads "Aloita alusta" — "*Aloita alusta* palauttaa kappaleet alkuun."
-- content/fi-easy/FY4/fy4-13/lesson.md:10 — "niiden kiihtyvyydet ovat yhtä suuret", although the directions differ — "Silloin niiden kiihtyvyydet ovat suuruudeltaan yhtä suuret, ja tätä suuruutta merkitään $a$."
-- content/fi-easy/FY4/fy4-13/lesson.md (stage "Kaava ratkaistuna") — the adding of the equations is not named — "Kuvioista luetaan kaksi liikeyhtälöä. Ne lasketaan puolittain yhteen, jolloin $T$ poistuu:"
-- content/fi-easy/FY4/fy4-13/exit-ticket.json (question 3) — "massa kasvaa enemmän kuin kiihtyvyys pienenee" is hard to follow — "Jännitysvoima kasvaa, koska kärryn massa kaksinkertaistuu, mutta kiihtyvyys ei pienene puoleen."
-- content/fi-easy/FY4/fy4-13/inquiry.json:361-369 — wrong-option feedback in Etsi virhe goes on to give the right answer — leave out the "Virhe on ..." sentence.
+- inquiry.json:420 and the other wrong options of check-1 — "Kiihtyvyyksien suuruus on sama" also gives away the retry. Explain the string constraint and leave the conclusion to the student.
+- inquiry.json:113 — howto says *Alusta*, but the button reads "Aloita alusta". Write "*Aloita alusta* palauttaa kappaleet alkuun."
+- lesson.md:10 — "ja merkitään niitä $a$" → "ja niitä merkitään kirjaimella $a$".
+- lesson.md:105 — "Tarkista etumerkit ja vertaa." does not say what to compare → "Tarkista etumerkit ja vertaa jännitysvoimaa riippuvan kappaleen painoon."
+- exit-ticket.json:13 — the reason why $T$ grows is hard to follow → "Punnuksen kiihtyvyys pienenee, joten sen kokonaisvoima $m_2 g - T = m_2 a$ pienenee. Siksi $T$ kasvaa."
 
 ## Checked
-- Learning path: prior knowledge, one body at a time, cart and weight, two hanging bodies, then two sleds; the slot's goals only.
-- Opening question is answered in Teoria; prediction comes before the investigation.
-- Experiment 1 varies only the cart mass and can refute both wrong predictions; optional tasks keep the work to one lesson.
-- New two-sled figure: beside its paragraph, legible at 390 px, F only on the front sled, equal tensions.
-- Theory figures at 390 and 1280 px sit with their text; descriptions match.
-- Force-diagram plan practised (error, draw, equations); the error figure has one error, named in feedback.
-- Worked example staged, diagram before equations, reasonableness checked.
-- Checks and exit ticket test T versus weight and the third-law confusion.
-- Phone captures of simulation and experiments: nothing clipped, readout understandable.
+- Path: phenomenon, prediction, experiment, theory, staged example, transfer, checks; the opening question is answered in Teoria and the reflection; slot goals covered, nothing beyond.
+- Prediction 1 can be argued before the evidence; Koe 1 varies only $m_1$, and its readings can refute the wrong options.
+- Feedback for predictions waits for the experiment.
+- Figures sit beside or under their paragraphs and are legible at 390 and 1280 px; situation picture and force diagrams are separate, colours backed by symbols.
+- Worked example is staged, symbolic first, force diagram before equations; inquiry solutions likewise.
+- fbd plan practised: error, equations, and one unaided draw task.
+- Simulation readable at 390 px and beside Koe 1 at 1280 px; extra text is in closed boxes.
+- Workload fits one lesson with optional parts marked.
+- Exercise set not judged.

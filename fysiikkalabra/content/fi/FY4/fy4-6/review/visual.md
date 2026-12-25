@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a51bf8ad15d16d3c
+CONTENT-HASH: 01823697171af99c
 
 ## Blocking
 
 ## Polish
-- [Minor] sim.js legend note — "rengas: liukuu" is telegraphic, and the current point has a dark ring even at rest — "kuvaajan rengas: laatikko liukuu".
-- [Minor] inquiry.json howto — "normaali on puolet hitaampi" is ambiguous Finnish — "normaali näyttää liikkeen puolet hitaampana".
-- [Minor] sim graph, 40° — the point's ring lies on the axis title "α (°)" — raise the title or extend the axis.
+- [Minor] inquiry.json, mittaustehtävän voimakuvio — teksti nimeää akselit ($x$ vedon suuntaan, $y$ ylös), mutta kuvassa ei ole akselimerkkiä, toisin kuin muissa kaltaisissa kuvioissa — lisää akselit määrittelyyn.
+- [Minor] sama ratkaisu — "Kuvassa on rivi $m = 1{,}00\,\text{kg}$." on kömpelö — "Kuva esittää taulukon riviä $m = 1{,}00\,\text{kg}$."
 
 ## Checked
-- batch delta review: contact-1,2,3,5, sim-390, fig-9-390, fig-row-1280, own 390 px renders of the sliding sim (40°) and the new task "Suunnittele oma koe" with model answer.
+- batch delta review: redone after a mid-review text edit: fresh captures; data table and solution with new voimakuvio at 390 px (own renders, check_layout 360 OK); compared with the other 19 diagrams, sim-390, fig-1, 8–12, 14–18, fig-row-1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

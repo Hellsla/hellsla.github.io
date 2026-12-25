@@ -1,20 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 42ac3c3bfb3a684f
+CONTENT-HASH: 91b8f82afbe08c7b
 
 ## Blocking
 
 ## Polish
-- lesson.md:12 — weight is defined as "the force with which the Earth pulls the object", but the same paragraph and the exit ticket give a weight on the Moon — write "the Earth (or another celestial body, such as the Moon)".
-- lesson.md, figure `kitka` — the label "static friction" crosses the red line near 30 N — move it left or below the line.
+- inquiry.json:275, 293 — weights are added on top of the block, but the table does not say what $m$ is, and the new diagram's object is "the block" with $G = N = 9.81\,\text{N}$. — Write "The block with its weights is drawn as one rectangle", and name $m$ in the task as the total mass of the block and the weights.
 
 ## Checked
-- Files on disk are newer than the packet: compared with it, lesson.md and inquiry.json differ only in "kinetic friction" → "sliding friction"; sim.js only in its language keys. Disk version judged; hash the same at start and end.
-- Every number of the text, worked example, feedback, hints, mistakes, solutions and model answers recomputed with my own formulas; all agree (worked example 48.0 N and 1.48 m/s²; tan 26.5° = 0.4986; data mean 0.3504; suitcase 20.31 N; tan 22° = 0.404; rope 113 N).
-- Simulation run in the built English page (built before the wording fix): G_x, N, F_μ, μ₀N and a match my values at ten settings (0–40°, three masses, three surfaces); slide from rest ends at v = 2.459 m/s, as √(2as) gives.
-- Experiments: exp-1 varies only α and slips between 26° and 27°; exp-2 varies only m and gives 3.22 m/s² for all three masses.
-- Conditions stated: N = mg cos α only with no other perpendicular force or acceleration; friction laws called approximate empirical models; air drag and buoyancy ignored.
-- Theory figures: `rinne` and `esimerkki` arrow lengths measured from the SVG are to scale, acceleration ratio 2.40; `kitka` 50 N and 35 N correct.
-- Force diagrams (theory, options, model diagram): right forces, directions and points of application; components dashed; v and a apart from the forces.
-- Wrong diagrams: `virhe` has only the vertical normal force wrong; options b, c and d each have the one error their feedback names.
-- Choices: exactly one correct option in each, distractors wrong for the reason given; check-3 criteria match its task and model answer.
-- Friction direction (truck bed, walking, conveyor belt) explained by relative sliding; the same in theory, summary, misconception and exit ticket. Scope stays within FY4.
+- batch delta review: the added force diagram of the spring-balance solution. Weight and normal force 1.00 · 9.81 = 9.81 N, pull and sliding friction 3.5 N (the table's row 1.00 kg), net force zero at constant velocity; ratios 0.347, 0.357, 0.347, 0.352 and mean 0.350 recomputed. Diagram rendered from its spec: four forces, right directions and points of application, no velocity or acceleration drawn as a force, different horizontal and vertical scales stated; names and equations match the text.

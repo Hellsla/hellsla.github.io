@@ -1,21 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: a51bf8ad15d16d3c
+VERDICT: FAIL
+CONTENT-HASH: fbcb4e4c9ce2f11f
 
 ## Blocking
+- inquiry.json, activity `aineisto` ("Mittaus jousivaa'alla"), solution step "Voimakuvio" — **B** — the step names the object "Palikka" but draws the row m = 1,00 kg, where the block has weights on it (the task: "He lisäävät palikan päälle punnuksia"). The four forces, with G = N = 9,81 N, are right only for the block and the weights taken as one body. For the block alone, G is smaller and the force of the weights pressing on it is missing. A student who chooses the object correctly would find the model diagram wrong. Fix the words, not the figure: "Palikka ja sen päällä olevat punnukset yhtenä suorakulmiona, $x$ vedon suuntaan ja $y$ ylös." Same change in every language version.
 
 ## Polish
-- lesson.md:84, pics/fy4/fy4-6-kalteva-ydin.webp — (carried) in the situation picture the plank's upper end touches nothing: it ends above and to the left of the post, though the box rests on it. The forces are right — let the post carry the plank, as in fy4-6-kalteva.webp.
-- lesson.md:255 — (carried) `\mu = F : mg` can be read as (F : m)·g — write it as a fraction, as the "Mittaus jousivaa'alla" task does.
-- inquiry.json:465 — the reasonableness check compares with "kirjan ja puun" friction, but the task does not say the table top is wood — say "puisen pöydän kannella" in the task, or drop "puun".
+- inquiry.json, same task — the table's m is not defined; "palikan ja punnusten yhteinen massa m" in the prompt would support the fix above.
 
 ## Checked
-- Mode: full. The packet was stale (hash 2e753bed888882f8). I compared it with the current files: the one content change is a sentence added to the `avoin-1` prompt (model values or measurements), read and judged here; sim.js differs only in interface strings, which match lang/fi.json. The verdict is for the current files.
-- All answers recomputed with own formulas: 48.0 N, 1.48 m/s²; μ₀ 0.499; mean μ 0.350; belt 20.3 N; 0.404; rope 113 N; Moon 97 N; every mistake value and `avoin-1` table value.
-- Simulation run in a fresh preview: 117 states at 1280 px and 13 at 390 px (angle, mass, surface) agree with own model for G_x, N, F_μ, a.
-- Last round's velocity-arrow finding is fixed: 21 px per m/s up to 3.23 m/s, tip inside the picture; v at the end equals √(2as).
-- Experiments: the locks isolate the varied parameter; 26° rests, 27° slides, both inside the tolerance.
-- `rinne` and `esimerkki` measured from coordinates: force lengths to scale, acceleration ratio 2.4.
-- Force-diagram checklist on the figures viewed: directions, starting points, dashed components, v and a beside the body; equations match.
-- Option diagrams: one right, each wrong one has only the error its feedback names; in "Etsi virhe" only N is wrong.
-- N = mg cos α carries its condition; static friction ≤ μ₀N throughout; terms follow the guardrails.
-- One right option per choice; feedback, criteria, model answers and exit ticket agree with the theory.
+batch delta review: diagram rendered and its coordinates read: G from the centre, N from the surface, F right, F_μ left from the bottom corner, each pair equal (zero net force, constant velocity); the separate horizontal scale is stated in the figure and in its text alternative; 1,00 kg gives G = 9,81 N and F = 3,5 N as in the table; μ recomputed 0,347, 0,357, 0,347, 0,352, mean 0,350; equations match the diagram.
