@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 35b55428254a0176
+CONTENT-HASH: 48e2e58aae7903b4
 
 ## Blocking
 
 ## Polish
+- inquiry.json:507 — "Kellon tarkkuus on 0,01 s": the smallest displayed step is the *resoluutio* (as the Finnish says), and the guardrails keep it apart from accuracy — write "Kello näyttää ajan 0,01 s:n välein (resoluutio)".
+- inquiry.json:103 — the pendulum's orange arrow is the total acceleration, so at the lowest point it points up along the string, while `calc` names only the tangential one (also in the Finnish) — add to `howto` that it includes normaalikiihtyvyys.
+- lesson.md:76 — T = 2π√(m/k) assumes a spring much lighter than the body; not stated at the formula (also in the Finnish) — add it in one short sentence.
+- lesson.md:146 — ½mv² + ½kx² with x from equilibrium is the horizontal case (also in the Finnish) — add "vaakasuoralla alustalla".
 
 ## Checked
-- Full review; T = 2,004 s, g = 9,83 m/s², siirto 73,76 kg, tarkistus-2 61,69 N/m, example 24,67 N/m recomputed.
-- Pendulum periods from the exact solution (AGM): 2,007, 2,010, 2,021, 2,069 and 2,153 s at 5, 10, 20, 40 and 60°; ratios 1,002 to 1,073 as in the table.
-- Spring sim T = 0,993 s and v_max 0,316 m/s; independent of A.
-- Small-angle condition stated at the formula, in the summary and in feedback.
-- Pendulum force diagram: only S and G act; components dashed; S = G_n at the turning point.
-- Uncertainties: ΔT 0,02 s, g 9,8 ± 0,2 m/s².
-- Script comparison with the Finnish text that just passed: no number, unit or figure label differs.
-- Figures: judged from the Finnish captures (same drawings; this version's own captures are stale) and the label texts here.
-- One correct option in every choice; hash the same at the start and the end.
+- Every changed sentence of lesson.md, and the inquiry's prompts, feedback and models, read against the Finnish: same physics, conditions and causes; the added definition of tasapainoasema is right.
+- Script comparison: no number, formula or unit in the three text files differs from the Finnish.
+- Recomputed: example 24,67 N/m; T = 2,004 ± 0,02 s; g = 9,830 (9,64–10,03) m/s²; astronaut 73,76 kg; graph 61,69 N/m; every mistake value.
+- Large angles by own quadrature: 2,007, 2,010, 2,021, 2,069 and 2,153 s; ratios 1,002, 1,008, 1,031 and 1,073.
+- Small-angle condition stated at the formula, in the summary, feedback and conclusion.
+- Pendulum diagram: only G and S are forces, components dashed, S = G_n at the turning point; drawings identical to the Finnish.
+- Simulation code read: T is measured from the integrated motion; pendulum equation exact. Not run here (no build); one capture of the Finnish page seen.
+- Experiments 1–5 isolate the varied parameter; values fit the sliders.
+- Same single correct option as the Finnish in all choice tasks.
+- Exercise set not judged.
