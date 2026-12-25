@@ -69,7 +69,7 @@
         {
           "text": "$200\\,\\text{kPa}$, eli paine kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $50\\,\\text{ml}$:ssa $p = 100\\,000\\,\\text{Pa}$ ja $25\\,\\text{ml}$:ssa $p = 200\\,000\\,\\text{Pa}$. Tulo $pV$ on molemmissa $5{,}00\\,\\text{J}$."
+          "feedback": "Mallissa käy juuri näin: $50\\,\\text{ml}$:ssa $p = 100\\,000\\,\\text{Pa}$ ja $25\\,\\text{ml}$:ssa $p = 200\\,000\\,\\text{Pa}$. Tulo $pV$ on molemmissa $5{,}00\\,\\text{J}$."
         },
         {
           "text": "$400\\,\\text{kPa}$, koska hiukkaset osuvat seiniin useammin ja myös kovempaa.",
@@ -96,7 +96,7 @@
         {
           "text": "Noin $60\\,\\text{ml}$, eli tilavuus kasvaa noin $20\\,\\%$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $20\\,{}^\\circ\\text{C}$:ssa ($293{,}15\\,\\text{K}$) $V = 50{,}0\\,\\text{ml}$ ja $80\\,{}^\\circ\\text{C}$:ssa ($353{,}15\\,\\text{K}$) $V \\approx 60{,}2\\,\\text{ml}$. Tilavuus kasvaa samassa suhteessa kuin kelvinlämpötila: $353/293 \\approx 1{,}20$. Suhde $V/T$ pysyy $0{,}171\\,\\text{ml/K}$:ssa."
+          "feedback": "Mallissa käy juuri näin: $20\\,{}^\\circ\\text{C}$:ssa ($293{,}15\\,\\text{K}$) $V = 50{,}0\\,\\text{ml}$ ja $80\\,{}^\\circ\\text{C}$:ssa ($353{,}15\\,\\text{K}$) $V \\approx 60{,}2\\,\\text{ml}$. Tilavuus kasvaa samassa suhteessa kuin kelvinlämpötila: $353/293 \\approx 1{,}20$. Suhde $V/T$ pysyy $0{,}171\\,\\text{ml/K}$:ssa."
         },
         {
           "text": "$50\\,\\text{ml}$, koska paine pysyy samana.",
@@ -128,7 +128,7 @@
         {
           "text": "Cem: laskeva kaari, joka loivenee ja lähestyy akseleita mutta ei koskaan kohtaa niitä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $25\\,\\text{ml}$ → $200\\,\\text{kPa}$, $50\\,\\text{ml}$ → $100\\,\\text{kPa}$, $100\\,\\text{ml}$ → $50\\,\\text{kPa}$. Pudotus pienenee tilavuuden kasvaessa. Simulaation kuvaajassa pisteet ovat kaarella. Suoran saa vasta, kun $p$ piirretään $1/V$:n funktiona. Simulaatio laskee paineen kaasulaista. Se näyttää lain seuraukset, mutta ei todista lakia. Todisteena ovat oikeat mittaukset. Ruiskukokeen esimerkkiarvot muistuttavat niitä."
+          "feedback": "Mallissa käy juuri näin: $25\\,\\text{ml}$ → $200\\,\\text{kPa}$, $50\\,\\text{ml}$ → $100\\,\\text{kPa}$, $100\\,\\text{ml}$ → $50\\,\\text{kPa}$. Pudotus pienenee tilavuuden kasvaessa. Simulaation kuvaajassa pisteet ovat kaarella. Suoran saa vasta, kun $p$ piirretään $1/V$:n funktiona. Simulaatio laskee paineen kaasulaista. Se näyttää lain seuraukset, mutta ei todista lakia. Todisteena ovat oikeat mittaukset. Ruiskukokeen esimerkkiarvot muistuttavat niitä."
         },
         {
           "text": "Bea: origon kautta kulkeva suora, koska $p$ ja $V$ ovat verrannollisia.",

@@ -55,20 +55,20 @@
       "choices": [
         {
           "text": "Paine ei muutu, koska lämpötila ja tilavuus pysyvät samoina.",
-          "feedback": "Mittauksissa paine kasvoi hiukkasmäärän mukana. Paine syntyy seiniin osuvista hiukkasista: kun hiukkasia on kaksi kertaa enemmän ja ne liikkuvat yhtä nopeasti, osumia on sekunnissa kaksi kertaa enemmän. Kaksinkertainen hiukkasmäärä antaa kaksinkertaisen paineen."
+          "feedback": "Simulaation lukemissa paine kasvoi hiukkasmäärän mukana. Paine syntyy seiniin osuvista hiukkasista: kun hiukkasia on kaksi kertaa enemmän ja ne liikkuvat yhtä nopeasti, osumia on sekunnissa kaksi kertaa enemmän. Kaksinkertainen hiukkasmäärä antaa kaksinkertaisen paineen."
         },
         {
           "text": "Paine kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mittaukset tukevat tätä: samassa lämpötilassa ja tilavuudessa paine on verrannollinen hiukkasmäärään. Kun hiukkasia on kaksi kertaa enemmän, seiniin osuu sekunnissa kaksi kertaa enemmän hiukkasia, ja jokainen osuma on samanlainen kuin ennen."
+          "feedback": "Mallissa käy juuri näin: samassa lämpötilassa ja tilavuudessa paine on verrannollinen hiukkasmäärään. Kun hiukkasia on kaksi kertaa enemmän, seiniin osuu sekunnissa kaksi kertaa enemmän hiukkasia, ja jokainen osuma on samanlainen kuin ennen."
         },
         {
           "text": "Paine kasvaa, mutta vähemmän kuin kaksinkertaiseksi, koska hiukkaset ovat toistensa tiellä.",
-          "feedback": "Mittauksissa paine kasvoi samassa suhteessa kuin hiukkasmäärä. Ideaalikaasun mallissa hiukkaset ovat pistemäisiä, eivätkä ne ole toistensa tiellä: jokainen hiukkanen osuu seiniin yhtä usein kuin ennenkin. Kaksinkertainen hiukkasmäärä antaa kaksinkertaisen paineen."
+          "feedback": "Simulaation lukemissa paine kasvoi samassa suhteessa kuin hiukkasmäärä. Ideaalikaasun mallissa hiukkaset ovat pistemäisiä, eivätkä ne ole toistensa tiellä: jokainen hiukkanen osuu seiniin yhtä usein kuin ennenkin. Kaksinkertainen hiukkasmäärä antaa kaksinkertaisen paineen."
         },
         {
           "text": "Paine nelinkertaistuu, koska hiukkaset törmäävät myös toisiinsa.",
-          "feedback": "Mittauksissa paine kaksinkertaistui. Simulaatiossa hiukkaset eivät törmää toisiinsa, eivätkä keskinäiset törmäykset ideaalikaasussa muuta painetta keskimäärin. Paine on verrannollinen hiukkasmäärään."
+          "feedback": "Simulaation lukemissa paine kaksinkertaistui. Simulaatiossa hiukkaset eivät törmää toisiinsa, eivätkä keskinäiset törmäykset ideaalikaasussa muuta painetta keskimäärin. Paine on verrannollinen hiukkasmäärään."
         }
       ]
     },
@@ -162,7 +162,7 @@
       "type": "sim",
       "text": "Simulaatio on ideaalikaasun hiukkasmalli: pistemäiset hiukkaset törmäävät vain seiniin, eivät toisiinsa. Kokeile vapaasti, miten välähdykset seinissä muuttuvat, kun muutat säätimiä.",
       "model": "Laatikko on tasomalli, jossa pinta-ala vastaa tilavuutta. Hiukkaset törmäävät vain seiniin, eivät toisiinsa. Tilavuuden muutos ei muuta hiukkasten nopeuksia, joten lämpötila pysyy samana.",
-      "calc": "Paine näytetään suhteessa vertailutilaan ($N = 100$, $T = 300\\,\\text{K}$, $V = 100\\,\\%$), jossa $p/p_\\text{ref} = 1{,}00$ (katkoviiva). *Mitattu paine* on simulaation mittaus: seiniin osuvien törmäysten liukuva keskiarvo noin $2\\,\\text{s}$:n ajalta (simuloitua aikaa), joten se heiluu hieman. Kun $N$ on noin $20$, vaihtelu on noin $\\pm 10\\,\\%$ (tilastollista vaihtelua). Välähdyksiä on yhtä monta kuin osumia seiniin.",
+      "calc": "Paine näytetään suhteessa vertailutilaan ($N = 100$, $T = 300\\,\\text{K}$, $V = 100\\,\\%$), jossa $p/p_\\text{ref} = 1{,}00$ (katkoviiva). *Mitattu paine* on simulaation lukema: seiniin osuvien törmäysten liukuva keskiarvo noin $2\\,\\text{s}$:n ajalta (simuloitua aikaa), joten se heiluu hieman. Kun $N$ on noin $20$, vaihtelu on noin $\\pm 10\\,\\%$ (tilastollista vaihtelua). Välähdyksiä on yhtä monta kuin osumia seiniin.",
       "howto": "Muuta hiukkasmäärää $N$, lämpötilaa $T$ ja tilavuutta $V$ liukusäätimillä. *Nollaa mittaus* aloittaa paineen keskiarvon laskennan alusta. Väri kertoo hiukkasen nopeuden: kuuma kaasu on oranssia. Seinän välähdys on yksi osuma. Paine luetaan numerona, koska pylvään asteikko mukautuu arvoon eikä pylväiden korkeuksia voi verrata eri tiloissa. *Nopeus* muuttaa vain animaation tahtia, ei mitattuja arvoja."
     },
     {

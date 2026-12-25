@@ -60,7 +60,7 @@
         {
           "text": "Bea: Mäntä tekee ilmaan työtä. Työ siirtää ilmaan energiaa, joten ilman sisäenergia kasvaa ja lämpötila nousee.",
           "correct": true,
-          "feedback": "Kokeet tukevat tätä. Eristetyssä sylinterissä männän työ $W \\approx +13{,}1\\,\\text{J}$ jäi kokonaan kaasuun ($\\Delta U = W$). Lämpötila nousi noin $37\\,\\text{K}$. Katso hiukkasta, joka osuu liikkuvaan mäntään: se kimpoaa nopeampana. Oikeassa pumpussa myös männän ja sylinterin välinen kitka lämmittää hieman. Simulaatiossa kitkaa ei ole."
+          "feedback": "Mallissa käy juuri näin. Eristetyssä sylinterissä männän työ $W \\approx +13{,}1\\,\\text{J}$ jäi kokonaan kaasuun ($\\Delta U = W$). Lämpötila nousi noin $37\\,\\text{K}$. Katso hiukkasta, joka osuu liikkuvaan mäntään: se kimpoaa nopeampana. Oikeassa pumpussa myös männän ja sylinterin välinen kitka lämmittää hieman. Simulaatiossa kitkaa ei ole."
         },
         {
           "text": "Cem: Ilmassa on tietty määrä lämpöä. Puristuksessa sama lämpö tiivistyy pienempään tilaan. Siksi ilma tuntuu kuumemmalta.",
@@ -99,7 +99,7 @@
         {
           "text": "Tehty työ: kaasu lämpenee enemmän sillä kerralla, jolla työtä tehdään enemmän.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä. Hitaalla työnnöllä $W = \\Delta U = +13{,}1\\,\\text{J}$ ja $\\Delta T$ on noin $37\\,\\text{K}$. Nopealla työnnöllä $W = \\Delta U = +19{,}1\\,\\text{J}$ ja $\\Delta T$ on noin $53\\,\\text{K}$. Nopeaan mäntään hiukkaset osuvat suuremmalla suhteellisella nopeudella. Siksi kaasu vastustaa sitä enemmän ja työ kasvaa. Lämpötilan nousu työtä kohden on kummallakin noin $2{,}8\\,\\text{K/J}$: nopeus vaikuttaa vain työn kautta."
+          "feedback": "Mallissa käy juuri näin. Hitaalla työnnöllä $W = \\Delta U = +13{,}1\\,\\text{J}$ ja $\\Delta T$ on noin $37\\,\\text{K}$. Nopealla työnnöllä $W = \\Delta U = +19{,}1\\,\\text{J}$ ja $\\Delta T$ on noin $53\\,\\text{K}$. Nopeaan mäntään hiukkaset osuvat suuremmalla suhteellisella nopeudella. Siksi kaasu vastustaa sitä enemmän ja työ kasvaa. Lämpötilan nousu työtä kohden on kummallakin noin $2{,}8\\,\\text{K/J}$: nopeus vaikuttaa vain työn kautta."
         },
         {
           "text": "Ei kumpikaan: lämpötila ei nouse kummallakaan kerralla, koska eristettyyn sylinteriin ei tule lämpöä.",
@@ -159,7 +159,7 @@
       "min": 2,
       "question": {
         "type": "choice",
-        "prompt": "Katso johtavan seinän mittausta ja pylväitä, kun lämpötila on palannut $293\\,\\text{K}$:iin. Mikä kuvaus sopii pylväisiin?",
+        "prompt": "Katso johtavan seinän simulaation lukemia ja pylväitä, kun lämpötila on palannut $293\\,\\text{K}$:iin. Mikä kuvaus sopii pylväisiin?",
         "choices": [
           {
             "text": "$W$ osoittaa ylöspäin, $Q$ on yhtä pitkä alaspäin, ja $\\Delta U$ on lähes nolla.",
@@ -224,12 +224,12 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella lyhyt johtopäätös. Vastaa kolmeen kysymykseen. Miten lämpötilan nousu riippui tehdystä työstä eristetyssä sylinterissä? Mihin työn tuoma energia joutui johtavassa sylinterissä? Minkä ennusteen 1 selityksistä mittauksesi kumoavat eli osoittavat vääräksi, ja millä lukemilla?",
+      "prompt": "Kirjoita taulukoidesi perusteella lyhyt johtopäätös. Vastaa kolmeen kysymykseen. Miten lämpötilan nousu riippui tehdystä työstä eristetyssä sylinterissä? Mihin työn tuoma energia joutui johtavassa sylinterissä? Mitkä ennusteen 1 selityksistä ovat ristiriidassa simulaation lukemien kanssa eli osoittautuvat vääriksi, ja millä lukemilla?",
       "model": "Eristetyssä sylinterissä lämpötila nousi sitä enemmän, mitä enemmän mäntä teki työtä. Hitaalla työnnöllä $W = +13{,}1\\,\\text{J}$ ja $\\Delta T \\approx 37\\,\\text{K}$. Nopealla työnnöllä $W = +19{,}1\\,\\text{J}$ ja $\\Delta T \\approx 53\\,\\text{K}$. Kummallakin lämpötila nousi noin $2{,}8\\,\\text{K}$ joulea kohden. Koko työ jäi kaasuun, $\\Delta U = W$. Näin suuri työero johtuu siitä, että mallin nopea mäntä liikkuu noin neljäsosalla hiukkasten nopeudesta. Oikeassa pumpussa mäntä on paljon hitaampi. Johtavassa sylinterissä sama puristus teki työn $W \\approx +12{,}4\\,\\text{J}$. Yhtä suuri energia lähti lämpönä seinien läpi, $Q \\approx -12{,}4\\,\\text{J}$. Lämpötila palasi $293\\,\\text{K}$:iin, vaikka paine jäi $1{,}33$-kertaiseksi. Siksi Ainon selitys (paine nostaa lämpötilan) ja Cemin selitys (lämpö tiivistyy) eivät pidä. Sama puristus antoi eri lämpötilan sen mukaan, jäikö energia kaasuun. Lukemat ovat mallin laskemia. Oikeasta pumpusta saman voisi mitata lämpömittarilla.",
       "criteria": [
         "Liitin lämpötilan nousun tehtyyn työhön lukujen avulla.",
         "Kerroin, että johtavassa sylinterissä työn tuoma energia lähti lämpönä ($Q \\approx -W$).",
-        "Perustelin mittauksella, miksi korkea paine tai \"tiivistyvä lämpö\" ei selitä lämpenemistä.",
+        "Perustelin simulaation lukemilla, miksi korkea paine tai \"tiivistyvä lämpö\" ei selitä lämpenemistä.",
         "Käytin käsitteitä työ, lämpö ja sisäenergia oikein."
       ]
     },

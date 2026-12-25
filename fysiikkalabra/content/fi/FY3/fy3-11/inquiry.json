@@ -61,7 +61,7 @@
         {
           "text": "$W_\\text{k} = 300\\,\\text{J}$",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kun lämpö $Q = 750\\,\\text{J}$ vie tilavuuden $1{,}0\\,\\textsf{l}$:stä $2{,}5\\,\\textsf{l}$:ään, malli antaa $W_\\text{k} = 300\\,\\text{J}$. $(V, p)$-kuvaajan oranssi suorakulmio on $200\\,\\text{kPa}$ korkea ja $1{,}5\\,\\textsf{l}$ leveä: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0{,}0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
+          "feedback": "Mallissa käy juuri näin: kun lämpö $Q = 750\\,\\text{J}$ vie tilavuuden $1{,}0\\,\\textsf{l}$:stä $2{,}5\\,\\textsf{l}$:ään, malli antaa $W_\\text{k} = 300\\,\\text{J}$. $(V, p)$-kuvaajan oranssi suorakulmio on $200\\,\\text{kPa}$ korkea ja $1{,}5\\,\\textsf{l}$ leveä: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0{,}0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
         },
         {
           "text": "$W_\\text{k} = 500\\,\\text{J}$",
@@ -142,7 +142,7 @@
             "feedback": "Tämä on koko lämpö $Q$. Kaasu lämpenee, joten osa lämmöstä jää sen sisäenergiaksi. Työ on vain $p\\,\\Delta V$."
           }
         ],
-        "solution": "**Annettu:** mittausrivi, jolla $Q = 1000\\,\\text{J}$ ja paine pysyy vakiona, $p = 200\\,\\text{kPa}$; taulukosta tilavuuden muutos $\\Delta V = 2{,}00\\,\\textsf{l}$\n\n**Kysytty:** kaasun tekemä työ $W_\\text{k}$ jouleina\n\n**Periaate:** Paine pysyy vakiona, koska punnukset eivät muutu, joten kaasun voima mäntään on koko laajenemisen ajan sama. Silloin työ on paine kertaa tilavuuden muutos, eli $(V, p)$-kuvaajan suorakulmion pinta-ala.\n\n**Kaava:** $W_\\text{k} = p\\,\\Delta V$\n\n**Muunnokset:** $200\\,\\text{kPa} = 200\\,000\\,\\text{Pa}$ ja $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$, joten $2{,}00\\,\\textsf{l} = 0{,}00200\\,\\text{m}^3$. Silloin $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Sijoitus:** $W_\\text{k} = 200\\,000\\,\\text{Pa} \\cdot 0{,}00200\\,\\text{m}^3 = 400\\,\\text{J}$\n\n**Vastaus:** $400\\,\\text{J}$, kolme merkitsevää numeroa. Rajoittava tieto on tilavuuden muutos $2{,}00\\,\\textsf{l}$ (kolme numeroa); paine $200\\,\\text{kPa}$ on simulaation asetusarvo, jota ei mitata, joten se ei rajoita.\n\n**Järkevyys:** Arvio: $$\\begin{aligned} &200\\,\\text{kPa} \\cdot 2\\,\\textsf{l} \\\\ &= 2 \\cdot 10^5\\,\\text{Pa} \\cdot 2 \\cdot 10^{-3}\\,\\text{m}^3 \\\\ &= 400\\,\\text{J} \\end{aligned}$$. Työ on pienempi kuin koko lämpö $Q = 1000\\,\\text{J}$, kuten pitääkin, koska osa lämmöstä jää sisäenergiaksi: rivillä $\\Delta U = 600\\,\\text{J}$ ja $\\Delta U + p\\,\\Delta V = 1000\\,\\text{J} = Q$. Mallin yksiatomiselle kaasulle työksi menee vakiopaineessa aina $\\tfrac{2}{5}$ lämmöstä."
+        "solution": "**Annettu:** simulaation lukemat riviltä, jolla $Q = 1000\\,\\text{J}$ ja paine pysyy vakiona, $p = 200\\,\\text{kPa}$; taulukosta tilavuuden muutos $\\Delta V = 2{,}00\\,\\textsf{l}$\n\n**Kysytty:** kaasun tekemä työ $W_\\text{k}$ jouleina\n\n**Periaate:** Paine pysyy vakiona, koska punnukset eivät muutu, joten kaasun voima mäntään on koko laajenemisen ajan sama. Silloin työ on paine kertaa tilavuuden muutos, eli $(V, p)$-kuvaajan suorakulmion pinta-ala.\n\n**Kaava:** $W_\\text{k} = p\\,\\Delta V$\n\n**Muunnokset:** $200\\,\\text{kPa} = 200\\,000\\,\\text{Pa}$ ja $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$, joten $2{,}00\\,\\textsf{l} = 0{,}00200\\,\\text{m}^3$. Silloin $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Sijoitus:** $W_\\text{k} = 200\\,000\\,\\text{Pa} \\cdot 0{,}00200\\,\\text{m}^3 = 400\\,\\text{J}$\n\n**Vastaus:** $400\\,\\text{J}$, kolme merkitsevää numeroa. Rajoittava tieto on tilavuuden muutos $2{,}00\\,\\textsf{l}$ (kolme numeroa); paine $200\\,\\text{kPa}$ on simulaation asetusarvo, jota ei mitata, joten se ei rajoita.\n\n**Järkevyys:** Arvio: $$\\begin{aligned} &200\\,\\text{kPa} \\cdot 2\\,\\textsf{l} \\\\ &= 2 \\cdot 10^5\\,\\text{Pa} \\cdot 2 \\cdot 10^{-3}\\,\\text{m}^3 \\\\ &= 400\\,\\text{J} \\end{aligned}$$. Työ on pienempi kuin koko lämpö $Q = 1000\\,\\text{J}$, kuten pitääkin, koska osa lämmöstä jää sisäenergiaksi: rivillä $\\Delta U = 600\\,\\text{J}$ ja $\\Delta U + p\\,\\Delta V = 1000\\,\\text{J} = Q$. Mallin yksiatomiselle kaasulle työksi menee vakiopaineessa aina $\\tfrac{2}{5}$ lämmöstä."
       }
     },
     {
@@ -160,12 +160,12 @@
       "choices": [
         {
           "text": "Aino: Kyllä. Kun mäntä painetaan heti takaisin alas samassa paineessa, sisäenergiaan mennyt lämpö palaa ja kaasun työ jää talteen.",
-          "feedback": "Kokeen paluutapa A kumoaa tämän: nettotyö on $W = 0$. Punnukset painavat männän alas samassa paineessa, joten palautukseen kuluu sama $200\\,\\text{J}$:n työ, jonka kaasu teki noustessaan, ja kaasu luovuttaa kylmään veteen koko lämmön $Q_2 = 500\\,\\text{J}$."
+          "feedback": "Mallissa käy toisin: paluutavassa A nettotyö on $W = 0$. Punnukset painavat männän alas samassa paineessa, joten palautukseen kuluu sama $200\\,\\text{J}$:n työ, jonka kaasu teki noustessaan, ja kaasu luovuttaa kylmään veteen koko lämmön $Q_2 = 500\\,\\text{J}$."
         },
         {
           "text": "Bea: Ei. Jotta mäntä saadaan alas pienemmällä työllä kuin se nousi, kaasu on ensin jäähdytettävä, ja jäähdytyksessä osa lämmöstä siirtyy kylmempään.",
           "correct": true,
-          "feedback": "Kokeen mallin arvot tukevat tätä: paluutapa B antaa nettotyön $W = 100\\,\\text{J}$, mutta kuumalta levyltä tulleesta lämmöstä $Q_1 = 650\\,\\text{J}$ siirtyy kylmään veteen $Q_2 = 550\\,\\text{J}$. Kummassakaan paluutavassa $Q_2$ ei ole nolla."
+          "feedback": "Mallissa käy juuri näin: paluutapa B antaa nettotyön $W = 100\\,\\text{J}$, mutta kuumalta levyltä tulleesta lämmöstä $Q_1 = 650\\,\\text{J}$ siirtyy kylmään veteen $Q_2 = 550\\,\\text{J}$. Kummassakaan paluutavassa $Q_2$ ei ole nolla."
         },
         {
           "text": "Cem: Kyllä, kunhan kitka poistetaan. Lämpöä menee hukkaan vain kitkan takia.",
@@ -240,6 +240,20 @@
           }
         ]
       }
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Miten hyötysuhdetta voi parantaa?",
+      "prompt": "Valitse *jäähdytä ensin* ja $Q = 500\\,\\text{J}$. Aja kierros, kun $p_2$ on $160\\,\\text{kPa}$, $100\\,\\text{kPa}$ ja $40\\,\\text{kPa}$, ja kirjaa $Q_1$, $Q_2$, $W$ ja $\\eta$. Miten hyötysuhde riippuu paineesta $p_2$? Kuinka kylmää kaasu on alhaalla ($V = 1{,}0\\,\\textsf{l}$) paineessa $40\\,\\text{kPa}$, jos sen lämpötila on alkutilassa $300\\,\\text{K}$? Mikä mallissa on epärealistista?",
+      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7{,}1\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ ja $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ ja $22\\,\\%$. Mitä pienempi $p_2$ on, sitä pienemmällä työllä mäntä palaa ja sitä suurempi hyötysuhde on. Kylmään veteen siirtyy silti aina lämpöä. Samassa tilavuudessa paine on verrannollinen kelvinlämpötilaan, joten $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Vesi ei ole nestettä näin kylmänä, joten hyötysuhdetta $22\\,\\%$ ei tällä kierroksella saa vedellä jäähdyttäen. Hyötysuhdetta rajoittaa se, kuinka kylmää jäähdytystä on tarjolla.",
+      "criteria": [
+        "Kirjasin kolmen paineen $Q_1$, $Q_2$, $W$ ja $\\eta$.",
+        "Perustelin lukemilla, että hyötysuhde kasvaa, kun $p_2$ pienenee.",
+        "Laskin kaasun lämpötilan alhaalla ja nimesin epärealistisen kohdan."
+      ]
     },
     {
       "id": "johtopaatos",

@@ -60,7 +60,7 @@
         {
           "text": "The weight triples.",
           "correct": true,
-          "feedback": "The values of the model support this: $10\\,\\text{kg}$ weighs $98.1\\,\\text{N}$ on Earth and $30\\,\\text{kg}$ weighs $294\\,\\text{N}$, that is, three times as much. In the same place, weight is directly proportional to mass."
+          "feedback": "This is just what happens in the model: $10\\,\\text{kg}$ weighs $98.1\\,\\text{N}$ on Earth and $30\\,\\text{kg}$ weighs $294\\,\\text{N}$, that is, three times as much. In the same place, weight is directly proportional to mass."
         },
         {
           "text": "The weight increases, but by less than a factor of three, because the spring gets stiffer as it stretches.",
@@ -92,7 +92,7 @@
         {
           "text": "The mass stays $10\\,\\text{kg}$, and the weight increases by a factor of about 2.5.",
           "correct": true,
-          "feedback": "The values of the model support this: the mass is $10\\,\\text{kg}$ everywhere, but the weight is $98.1\\,\\text{N}$ on Earth and $248\\,\\text{N}$ on Jupiter. Weight is the strength of the interaction between the object and the celestial body, and that interaction is stronger on Jupiter."
+          "feedback": "This is just what happens in the model: the mass is $10\\,\\text{kg}$ everywhere, but the weight is $98.1\\,\\text{N}$ on Earth and $248\\,\\text{N}$ on Jupiter. Weight is the strength of the interaction between the object and the celestial body, and that interaction is stronger on Jupiter."
         },
         {
           "text": "Both the mass and the weight increase by a factor of about 2.5.",

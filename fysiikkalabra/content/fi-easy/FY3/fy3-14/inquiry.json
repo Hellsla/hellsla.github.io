@@ -60,20 +60,20 @@
       "choices": [
         {
           "text": "Kaikki jää sulaa, ja veden lämpötila on $15\\,{}^\\circ\\text{C}$.",
-          "feedback": "Mallin arvot kumoavat tämän: jäätä jää $24{,}7\\,\\text{g}$ ja lämpötila on $0\\,{}^\\circ\\text{C}$. Tulos $15\\,{}^\\circ\\text{C}$ saataisiin vain, jos jää olisi pelkkää nollan asteen vettä ja sulaminen ei veisi energiaa. Jään sulaminen vie $33{,}4\\,\\text{kJ}$. Vesi voi kuitenkin jäähtyessään luovuttaa vain $25{,}1\\,\\text{kJ}$."
+          "feedback": "Mallissa käy toisin: jäätä jää $24{,}7\\,\\text{g}$ ja lämpötila on $0\\,{}^\\circ\\text{C}$. Tulos $15\\,{}^\\circ\\text{C}$ saataisiin vain, jos jää olisi pelkkää nollan asteen vettä ja sulaminen ei veisi energiaa. Jään sulaminen vie $33{,}4\\,\\text{kJ}$. Vesi voi kuitenkin jäähtyessään luovuttaa vain $25{,}1\\,\\text{kJ}$."
         },
         {
           "text": "Kaikki jää sulaa, ja lämpötila jää vain vähän $0\\,{}^\\circ\\text{C}$:n yläpuolelle.",
-          "feedback": "Mallin arvot kumoavat tämän: kaiken jään sulattaminen vaatisi $33{,}4\\,\\text{kJ}$. Vesi voi jäähtyessään $0\\,{}^\\circ\\text{C}$:seen luovuttaa vain $25{,}1\\,\\text{kJ}$. Vesi sulattaa $75{,}3\\,\\text{g}$ jäätä ja jäähtyy $0\\,{}^\\circ\\text{C}$:seen. Jäätä jää jäljelle $24{,}7\\,\\text{g}$."
+          "feedback": "Mallissa käy toisin: kaiken jään sulattaminen vaatisi $33{,}4\\,\\text{kJ}$. Vesi voi jäähtyessään $0\\,{}^\\circ\\text{C}$:seen luovuttaa vain $25{,}1\\,\\text{kJ}$. Vesi sulattaa $75{,}3\\,\\text{g}$ jäätä ja jäähtyy $0\\,{}^\\circ\\text{C}$:seen. Jäätä jää jäljelle $24{,}7\\,\\text{g}$."
         },
         {
           "text": "Jäätä jää jäljelle, ja lämpötila on $0\\,{}^\\circ\\text{C}$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: vesi luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:seen $25{,}1\\,\\text{kJ}$. Se riittää sulattamaan $75{,}3\\,\\text{g}$ jäätä. Jäätä jää jäljelle $24{,}7\\,\\text{g}$. Koska jäätä ja vettä on yhtä aikaa, lämpötila on $0\\,{}^\\circ\\text{C}$."
+          "feedback": "Mallissa käy juuri näin: vesi luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:seen $25{,}1\\,\\text{kJ}$. Se riittää sulattamaan $75{,}3\\,\\text{g}$ jäätä. Jäätä jää jäljelle $24{,}7\\,\\text{g}$. Koska jäätä ja vettä on yhtä aikaa, lämpötila on $0\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "Jäätä jää jäljelle, ja lämpötila on hieman alle $0\\,{}^\\circ\\text{C}$, koska jää viilentää vettä.",
-          "feedback": "Mallin arvot kumoavat tämän: lämpötila on tasan $0\\,{}^\\circ\\text{C}$. Jää on alussa $0\\,{}^\\circ\\text{C}$:ssa, joten se ei voi jäähdyttää vettä alle $0\\,{}^\\circ\\text{C}$:n. Niin kauan kuin astiassa on sekä jäätä että vettä, lämpötila on $0\\,{}^\\circ\\text{C}$."
+          "feedback": "Mallissa käy toisin: lämpötila on tasan $0\\,{}^\\circ\\text{C}$. Jää on alussa $0\\,{}^\\circ\\text{C}$:ssa, joten se ei voi jäähdyttää vettä alle $0\\,{}^\\circ\\text{C}$:n. Niin kauan kuin astiassa on sekä jäätä että vettä, lämpötila on $0\\,{}^\\circ\\text{C}$."
         }
       ]
     },
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "Ei yhtään enempää, koska sulamislämpö on sama jään lämpötilasta riippumatta.",
-          "feedback": "Mallin arvot kumoavat tämän: jäätä jää $12{,}6\\,\\text{g}$ enemmän. Sulamislämpö on todella sama. Mutta −20-asteinen jää on ensin lämmitettävä $0\\,{}^\\circ\\text{C}$:seen, ja se kuluttaa $4{,}2\\,\\text{kJ}$ veden luovuttamasta lämmöstä."
+          "feedback": "Mallissa käy toisin: jäätä jää $12{,}6\\,\\text{g}$ enemmän. Sulamislämpö on todella sama. Mutta −20-asteinen jää on ensin lämmitettävä $0\\,{}^\\circ\\text{C}$:seen, ja se kuluttaa $4{,}2\\,\\text{kJ}$ veden luovuttamasta lämmöstä."
         },
         {
           "text": "Noin $13\\,\\text{g}$ enemmän: jään lämmittäminen $0\\,{}^\\circ\\text{C}$:seen vie noin $4\\,\\text{kJ}$, ja sen verran vähemmän lämpöä jää sulattamiseen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: 0-asteista jäätä jää $5{,}9\\,\\text{g}$ ja −20-asteista $18{,}5\\,\\text{g}$. Ero on siis $12{,}6\\,\\text{g}$. Jään lämmittäminen $-20\\,{}^\\circ\\text{C}$:sta $0\\,{}^\\circ\\text{C}$:seen vie $4{,}2\\,\\text{kJ}$. Sen sulattaminen vie $33{,}4\\,\\text{kJ}$. Lämmitys on vain noin kahdeksasosa sulatuksesta."
+          "feedback": "Mallissa käy juuri näin: 0-asteista jäätä jää $5{,}9\\,\\text{g}$ ja −20-asteista $18{,}5\\,\\text{g}$. Ero on siis $12{,}6\\,\\text{g}$. Jään lämmittäminen $-20\\,{}^\\circ\\text{C}$:sta $0\\,{}^\\circ\\text{C}$:seen vie $4{,}2\\,\\text{kJ}$. Sen sulattaminen vie $33{,}4\\,\\text{kJ}$. Lämmitys on vain noin kahdeksasosa sulatuksesta."
         },
         {
           "text": "Paljon enemmän: jäätä on jäljellä yli puolet, koska $-20\\,{}^\\circ\\text{C}$ on paljon kylmempi kuin $0\\,{}^\\circ\\text{C}$.",
-          "feedback": "Mallin arvot kumoavat tämän: jäätä jää vain $18{,}5\\,\\text{g}$ sadasta. Jään lämmittäminen kuluttaa $4{,}2\\,\\text{kJ}$. Veden luovuttama lämpö on kuitenkin $31{,}4\\,\\text{kJ}$, ja suurin osa siitä sulattaa jäätä."
+          "feedback": "Mallissa käy toisin: jäätä jää vain $18{,}5\\,\\text{g}$ sadasta. Jään lämmittäminen kuluttaa $4{,}2\\,\\text{kJ}$. Veden luovuttama lämpö on kuitenkin $31{,}4\\,\\text{kJ}$, ja suurin osa siitä sulattaa jäätä."
         },
         {
           "text": "−20-asteinen jää ei sula lainkaan, koska se on kylmempää kuin $0\\,{}^\\circ\\text{C}$.",
-          "feedback": "Mallin arvot kumoavat tämän: jäätä sulaa $81{,}5\\,\\text{g}$. Lämmin vesi lämmittää jään ensin $0\\,{}^\\circ\\text{C}$:seen ja sulattaa sen sitten. Lämpöä riittää siihen, koska vesi voi luovuttaa $31{,}4\\,\\text{kJ}$."
+          "feedback": "Mallissa käy toisin: jäätä sulaa $81{,}5\\,\\text{g}$. Lämmin vesi lämmittää jään ensin $0\\,{}^\\circ\\text{C}$:seen ja sulattaa sen sitten. Lämpöä riittää siihen, koska vesi voi luovuttaa $31{,}4\\,\\text{kJ}$."
         }
       ],
       "optional": true

@@ -60,7 +60,7 @@
         {
           "text": "Työ kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10\\,\\text{m}$:n matkalla $W = 600\\,\\text{J}$ ja $20\\,\\text{m}$:n matkalla $W = 1200\\,\\text{J}$. Sama voima kaksinkertaisella matkalla tekee kaksinkertaisen työn, $W = Fs$."
+          "feedback": "Mallissa käy juuri näin: $10\\,\\text{m}$:n matkalla $W = 600\\,\\text{J}$ ja $20\\,\\text{m}$:n matkalla $W = 1200\\,\\text{J}$. Sama voima kaksinkertaisella matkalla tekee kaksinkertaisen työn, $W = Fs$."
         },
         {
           "text": "Työ nelinkertaistuu.",
@@ -87,7 +87,7 @@
         {
           "text": "Työ on sama, mutta teho pienenee neljäsosaan.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $W = 600\\,\\text{J}$ molemmissa, ja teho $P = W/t$ putoaa $120\\,\\text{W}$:sta $30\\,\\text{W}$:iin, kun aika nelinkertaistuu."
+          "feedback": "Mallissa käy juuri näin: $W = 600\\,\\text{J}$ molemmissa, ja teho $P = W/t$ putoaa $120\\,\\text{W}$:sta $30\\,\\text{W}$:iin, kun aika nelinkertaistuu."
         },
         {
           "text": "Työ ja teho pysyvät samoina.",

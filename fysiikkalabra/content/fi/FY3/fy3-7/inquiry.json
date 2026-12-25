@@ -59,7 +59,7 @@
           "text": "Lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa, mutta vesi kiehuu pois puolessa ajassa.",
           "figure": "fy3-7/opt-half",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kiehumisen kesto puolittuu $1130\\,\\text{s}$:sta $565\\,\\text{s}$:iin, ja animaatiossa vaakasuora osa on kummallakin teholla $100\\,{}^\\circ\\text{C}$:ssa. Höyrystämiseen tarvitaan aina sama energia, ja kaksinkertainen teho siirtää sen puolessa ajassa."
+          "feedback": "Mallissa käy juuri näin: kiehumisen kesto puolittuu $1130\\,\\text{s}$:sta $565\\,\\text{s}$:iin, ja animaatiossa vaakasuora osa on kummallakin teholla $100\\,{}^\\circ\\text{C}$:ssa. Höyrystämiseen tarvitaan aina sama energia, ja kaksinkertainen teho siirtää sen puolessa ajassa."
         },
         {
           "text": "Lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa, ja kiehuminen kestää yhtä kauan, koska vettä on yhtä paljon.",
@@ -92,7 +92,7 @@
         {
           "text": "Kiehuminen kestää noin seitsemän kertaa pidempään, ja suhde on sama kummallakin massalla.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $0{,}25\\,\\text{kg}$:lla kestot ovat noin $84\\,\\text{s}$ ja $565\\,\\text{s}$, $0{,}50\\,\\text{kg}$:lla $167\\,\\text{s}$ ja $1130\\,\\text{s}$. Kumpikin kesto kaksinkertaistuu massan mukana, joten suhde pysyy noin 6,8:ssa. Jokainen kilogramma tarvitsee sulaakseen ja höyrystyäkseen aina saman energian."
+          "feedback": "Mallissa käy juuri näin: $0{,}25\\,\\text{kg}$:lla kestot ovat noin $84\\,\\text{s}$ ja $565\\,\\text{s}$, $0{,}50\\,\\text{kg}$:lla $167\\,\\text{s}$ ja $1130\\,\\text{s}$. Kumpikin kesto kaksinkertaistuu massan mukana, joten suhde pysyy noin 6,8:ssa. Jokainen kilogramma tarvitsee sulaakseen ja höyrystyäkseen aina saman energian."
         },
         {
           "text": "Kiehuminen kestää pidempään, ja kiehumisen ja sulamisen kestojen suhde kasvaa, kun massa kasvaa.",
@@ -139,7 +139,7 @@
       "type": "sim",
       "text": "Simulaatiossa jäätä lämmitetään $-20\\,{}^\\circ\\text{C}$:sta vakioteholla normaalissa ilmanpaineessa, kunnes se on 130-asteista höyryä.",
       "howto": "Paina *Lämmitä* ja seuraa $(t, T)$-kuvaajaa: missä kohdissa lämpötila nousee ja missä se pysyy paikallaan?",
-      "model": "Malli olettaa, että kaikki kuumentimen energia siirtyy aineeseen ja paine pysyy normaalissa ilmanpaineessa $p = 101\\,\\text{kPa}$. Astiaa sulkee kevyt, vapaasti liikkuva mäntä, eikä höyry poistu astiasta vaan laajenee männän alla; kuva ei ole mittakaavassa, sillä höyryn tilavuus on noin 1700-kertainen veteen verrattuna. Siksi vesi kiehuu $100\\,{}^\\circ\\text{C}$:ssa, ja höyryn lämpenemiseen käytetään vakiopaineen ominaislämpökapasiteettia $2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Avoimessa kattilassa höyry karkaisi eikä lämpenisi $130\\,{}^\\circ\\text{C}$:seen. Suljetussa jäykässä astiassa paine kasvaisi höyryn muodostuessa, kiehumislämpötila nousisi, eikä käyrässä olisi vaakasuoraa osaa tasan $100\\,{}^\\circ\\text{C}$:ssa. Ruudun arvot ovat mallin laskemia, eivät mittauksia oikeasta astiasta."
+      "model": "Malli olettaa, että kaikki kuumentimen energia siirtyy aineeseen ja paine pysyy normaalissa ilmanpaineessa $p = 101\\,\\text{kPa}$. Astiaa sulkee kevyt, vapaasti liikkuva mäntä, eikä höyry poistu astiasta vaan laajenee männän alla. Kuvassa mäntä pysyy paikallaan, vaikka oikeasti se nousisi korkealle: höyryn tilavuus on noin 1700-kertainen veteen verrattuna. Siksi vesi kiehuu $100\\,{}^\\circ\\text{C}$:ssa, ja höyryn lämpenemiseen käytetään vakiopaineen ominaislämpökapasiteettia $2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Avoimessa kattilassa höyry karkaisi eikä lämpenisi $130\\,{}^\\circ\\text{C}$:seen. Suljetussa jäykässä astiassa paine kasvaisi höyryn muodostuessa, kiehumislämpötila nousisi, eikä käyrässä olisi vaakasuoraa osaa tasan $100\\,{}^\\circ\\text{C}$:ssa. Ruudun arvot ovat mallin laskemia, eivät mittauksia oikeasta astiasta."
     },
     {
       "id": "exp-1",
@@ -241,7 +241,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi mittauksiin ja malliin $Q = sm$, $Q = rm$. Palaa sitten alun kysymykseen: mihin levyn energia menee niinä hetkinä, kun lämpömittarin lukema ei muutu, ja miksi kiehuvan veden lämpötila pysyy noin $100\\,{}^\\circ\\text{C}$:ssa, vaikka kattilaan siirtyy koko ajan energiaa?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja malliin $Q = sm$, $Q = rm$. Palaa sitten alun kysymykseen: mihin levyn energia menee niinä hetkinä, kun lämpömittarin lukema ei muutu, ja miksi kiehuvan veden lämpötila pysyy noin $100\\,{}^\\circ\\text{C}$:ssa, vaikka kattilaan siirtyy koko ajan energiaa?",
       "predictions": [
         "pred-1",
         "pred-2",

@@ -56,7 +56,7 @@
         {
           "text": "Paino kolminkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10\\,\\text{kg}$ painaa Maassa $98{,}1\\,\\text{N}$ ja $30\\,\\text{kg}$ $294\\,\\text{N}$, eli kolme kertaa enemmän. Paino on suoraan verrannollinen massaan samassa paikassa."
+          "feedback": "Mallissa käy juuri näin: $10\\,\\text{kg}$ painaa Maassa $98{,}1\\,\\text{N}$ ja $30\\,\\text{kg}$ $294\\,\\text{N}$, eli kolme kertaa enemmän. Paino on suoraan verrannollinen massaan samassa paikassa."
         },
         {
           "text": "Paino kasvaa, mutta vähemmän kuin kolminkertaiseksi, koska jousi jäykistyy venyessään.",
@@ -88,7 +88,7 @@
         {
           "text": "Massa pysyy $10\\,\\text{kg}$:na, ja paino kasvaa noin 2,5-kertaiseksi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: massa on joka paikassa $10\\,\\text{kg}$, mutta paino on Maassa $98{,}1\\,\\text{N}$ ja Jupiterissa $248\\,\\text{N}$. Paino on kappaleen ja taivaankappaleen välisen vuorovaikutuksen voimakkuus, ja se vuorovaikutus on Jupiterissa voimakkaampi."
+          "feedback": "Mallissa käy juuri näin: massa on joka paikassa $10\\,\\text{kg}$, mutta paino on Maassa $98{,}1\\,\\text{N}$ ja Jupiterissa $248\\,\\text{N}$. Paino on kappaleen ja taivaankappaleen välisen vuorovaikutuksen voimakkuus, ja se vuorovaikutus on Jupiterissa voimakkaampi."
         },
         {
           "text": "Sekä massa että paino kasvavat noin 2,5-kertaisiksi.",

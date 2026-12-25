@@ -65,7 +65,7 @@
         {
           "text": "$W_\\text{g} = 300\\,\\text{J}$",
           "correct": true,
-          "feedback": "The values of the model support this: when the quantity of heat $Q = 750\\,\\text{J}$ takes the volume from $1.0\\,\\textsf{l}$ to $2.5\\,\\textsf{l}$, the model gives $W_\\text{g} = 300\\,\\text{J}$. The orange rectangle in the $(V, p)$ graph is $200\\,\\text{kPa}$ high and $1.5\\,\\textsf{l}$ wide: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0.0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
+          "feedback": "This is just what happens in the model: when the quantity of heat $Q = 750\\,\\text{J}$ takes the volume from $1.0\\,\\textsf{l}$ to $2.5\\,\\textsf{l}$, the model gives $W_\\text{g} = 300\\,\\text{J}$. The orange rectangle in the $(V, p)$ graph is $200\\,\\text{kPa}$ high and $1.5\\,\\textsf{l}$ wide: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0.0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
         },
         {
           "text": "$W_\\text{g} = 500\\,\\text{J}$",
@@ -146,7 +146,7 @@
             "feedback": "This is the whole quantity of heat $Q$. The gas warms up, so part of the heat stays as its internal energy. The work is only $p\\,\\Delta V$."
           }
         ],
-        "solution": "**Given:** the measurement row with $Q = 1000\\,\\text{J}$ and constant pressure, $p = 200\\,\\text{kPa}$; from the table the change in volume $\\Delta V = 2.00\\,\\textsf{l}$\n\n**Find:** the work done by the gas $W_\\text{g}$ in joules\n\n**Principle:** The pressure stays constant because the weights do not change, so the force of the gas on the piston is the same throughout the expansion. Then the work is the pressure times the change in volume, that is, the area of the rectangle in the $(V, p)$ graph.\n\n**Formula:** $W_\\text{g} = p\\,\\Delta V$\n\n**Conversions:** $200\\,\\text{kPa} = 200\\,000\\,\\text{Pa}$ and $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$, so $2.00\\,\\textsf{l} = 0.00200\\,\\text{m}^3$. Then $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Substitution:** $W_\\text{g} = 200\\,000\\,\\text{Pa} \\cdot 0.00200\\,\\text{m}^3 = 400\\,\\text{J}$\n\n**Answer:** $400\\,\\text{J}$, three significant figures. The limiting value is the change in volume $2.00\\,\\textsf{l}$ (three figures); the pressure $200\\,\\text{kPa}$ is a setting of the simulation that is not measured, so it does not limit the precision.\n\n**Reasonableness:** Estimate: $$\\begin{aligned} &200\\,\\text{kPa} \\cdot 2\\,\\textsf{l} \\\\ &= 2 \\cdot 10^5\\,\\text{Pa} \\cdot 2 \\cdot 10^{-3}\\,\\text{m}^3 \\\\ &= 400\\,\\text{J} \\end{aligned}$$. The work is smaller than the whole quantity of heat $Q = 1000\\,\\text{J}$, as it should be, because part of the heat stays as internal energy: on the row $\\Delta U = 600\\,\\text{J}$ and $\\Delta U + p\\,\\Delta V = 1000\\,\\text{J} = Q$. For the monatomic gas of the model, $\\tfrac{2}{5}$ of the heat always goes into work at constant pressure."
+        "solution": "**Given:** the simulation readings in the row with $Q = 1000\\,\\text{J}$ and constant pressure, $p = 200\\,\\text{kPa}$; from the table the change in volume $\\Delta V = 2.00\\,\\textsf{l}$\n\n**Find:** the work done by the gas $W_\\text{g}$ in joules\n\n**Principle:** The pressure stays constant because the weights do not change, so the force of the gas on the piston is the same throughout the expansion. Then the work is the pressure times the change in volume, that is, the area of the rectangle in the $(V, p)$ graph.\n\n**Formula:** $W_\\text{g} = p\\,\\Delta V$\n\n**Conversions:** $200\\,\\text{kPa} = 200\\,000\\,\\text{Pa}$ and $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$, so $2.00\\,\\textsf{l} = 0.00200\\,\\text{m}^3$. Then $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Substitution:** $W_\\text{g} = 200\\,000\\,\\text{Pa} \\cdot 0.00200\\,\\text{m}^3 = 400\\,\\text{J}$\n\n**Answer:** $400\\,\\text{J}$, three significant figures. The limiting value is the change in volume $2.00\\,\\textsf{l}$ (three figures); the pressure $200\\,\\text{kPa}$ is a setting of the simulation that is not measured, so it does not limit the precision.\n\n**Reasonableness:** Estimate: $$\\begin{aligned} &200\\,\\text{kPa} \\cdot 2\\,\\textsf{l} \\\\ &= 2 \\cdot 10^5\\,\\text{Pa} \\cdot 2 \\cdot 10^{-3}\\,\\text{m}^3 \\\\ &= 400\\,\\text{J} \\end{aligned}$$. The work is smaller than the whole quantity of heat $Q = 1000\\,\\text{J}$, as it should be, because part of the heat stays as internal energy: on the row $\\Delta U = 600\\,\\text{J}$ and $\\Delta U + p\\,\\Delta V = 1000\\,\\text{J} = Q$. For the monatomic gas of the model, $\\tfrac{2}{5}$ of the heat always goes into work at constant pressure."
       }
     },
     {
@@ -164,12 +164,12 @@
       "choices": [
         {
           "text": "Aino: Yes. If the piston is pressed straight back down at the same pressure, the heat that went into internal energy comes back and the work of the gas is saved.",
-          "feedback": "Return method A in the experiment refutes this: the net work is $W = 0$. The weights press the piston down at the same pressure, so returning it takes the same $200\\,\\text{J}$ of work that the gas did when it rose, and the gas gives up all the heat $Q_2 = 500\\,\\text{J}$ to the cold water."
+          "feedback": "In the model it goes differently: with return method A the net work is $W = 0$. The weights press the piston down at the same pressure, so returning it takes the same $200\\,\\text{J}$ of work that the gas did when it rose, and the gas gives up all the heat $Q_2 = 500\\,\\text{J}$ to the cold water."
         },
         {
           "text": "Bea: No. To bring the piston down with less work than it took to raise it, the gas must first be cooled, and in cooling part of the heat is transferred to something colder.",
           "correct": true,
-          "feedback": "The values of the model in the experiment support this: return method B gives a net work $W = 100\\,\\text{J}$, but of the heat $Q_1 = 650\\,\\text{J}$ received from the hot plate, $Q_2 = 550\\,\\text{J}$ goes to the cold water. In neither return method is $Q_2$ zero."
+          "feedback": "This is just what happens in the model: return method B gives a net work $W = 100\\,\\text{J}$, but of the heat $Q_1 = 650\\,\\text{J}$ received from the hot plate, $Q_2 = 550\\,\\text{J}$ goes to the cold water. In neither return method is $Q_2$ zero."
         },
         {
           "text": "Cem: Yes, as long as friction is removed. Heat is wasted only because of friction.",
@@ -244,6 +244,20 @@
           }
         ]
       }
+    },
+    {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "How can the efficiency be improved?",
+      "prompt": "Choose *cool first* and $Q = 500\\,\\text{J}$. Run the cycle when $p_2$ is $160\\,\\text{kPa}$, $100\\,\\text{kPa}$ and $40\\,\\text{kPa}$, and record $Q_1$, $Q_2$, $W$ and $\\eta$. How does the efficiency depend on the pressure $p_2$? How cold is the gas at the bottom ($V = 1.0\\,\\textsf{l}$) at the pressure $40\\,\\text{kPa}$, if its temperature in the initial state is $300\\,\\text{K}$? What is unrealistic in the model?",
+      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7.1\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ and $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ and $22\\,\\%$. The smaller $p_2$ is, the less work it takes to return the piston and the greater the efficiency. Some heat still always goes into the cold water. At the same volume the pressure is proportional to the temperature in kelvins, so $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Water is not a liquid at such a low temperature, so the efficiency $22\\,\\%$ cannot be reached in this cycle by cooling with water. The efficiency is limited by how cold the available cooling is.",
+      "criteria": [
+        "I recorded $Q_1$, $Q_2$, $W$ and $\\eta$ for the three pressures.",
+        "I used the readings to show that the efficiency increases as $p_2$ decreases.",
+        "I calculated the temperature of the gas at the bottom and named the unrealistic point."
+      ]
     },
     {
       "id": "johtopaatos",

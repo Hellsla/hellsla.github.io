@@ -56,7 +56,7 @@
         {
           "text": "Paine kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Kokeen tulokset tukevat tätä: teoria-arvo kasvaa 100:sta 200:aan, ja mitattu paine vaihtelee näiden ympärillä. Kelvineinä lämpötila kaksinkertaistuu, $300\\,\\text{K}$:stä $600\\,\\text{K}$:iin, ja paine kasvaa samassa suhteessa."
+          "feedback": "Mallissa käy juuri näin: teoria-arvo kasvaa 100:sta 200:aan, ja mitattu paine vaihtelee näiden ympärillä. Kelvineinä lämpötila kaksinkertaistuu, $300\\,\\text{K}$:stä $600\\,\\text{K}$:iin, ja paine kasvaa samassa suhteessa."
         },
         {
           "text": "Paine pysyy samana, koska astiaan ei tule lisää kaasua.",
@@ -87,7 +87,7 @@
         {
           "text": "Paine kaksinkertaistuu, koska hiukkaset osuvat seinään useammin.",
           "correct": true,
-          "feedback": "Kokeen tulokset tukevat tätä: teoria-arvo kasvaa 50:stä 100:aan, mutta keskinopeus pysyy lukemassa 1,00. Hiukkaset eivät osu seinään kovempaa, vaan useammin, koska niiden matka seinältä seinälle lyhenee."
+          "feedback": "Mallissa käy juuri näin: teoria-arvo kasvaa 50:stä 100:aan, mutta keskinopeus pysyy lukemassa 1,00. Hiukkaset eivät osu seinään kovempaa, vaan useammin, koska niiden matka seinältä seinälle lyhenee."
         },
         {
           "text": "Paine kaksinkertaistuu, koska ahtaassa tilassa hiukkaset liikkuvat nopeammin.",
@@ -120,7 +120,7 @@
         {
           "text": "Cem: Hiukkaset liikkuvat nopeammin, joten ne osuvat seinään useammin ja kovempaa.",
           "correct": true,
-          "feedback": "Kokeen tulokset tukevat tätä: hiukkasia on yhä 80 ja niiden koko on sama, mutta keskinopeus kasvaa lämpötilan mukana, ja paine kasvaa sen myötä."
+          "feedback": "Mallissa käy juuri näin: hiukkasia on yhä 80 ja niiden koko on sama, mutta keskinopeus kasvaa lämpötilan mukana, ja paine kasvaa sen myötä."
         },
         {
           "text": "Bea: Lämpö on ainetta, joka virtaa kaasuun ja lisää astiassa olevan aineen määrää.",
