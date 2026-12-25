@@ -163,7 +163,7 @@ Many people think that when a substance warms up, its particles themselves grow.
 
 ## Summary
 - When a substance warms up, the vibration of its particles gets stronger and their average distance grows, so the substance expands.
-- After a change in temperature the length is $l = l_0(1 + \alpha \Delta T)$ and the volume $V = V_0(1 + \gamma \Delta T)$. So the change in length is $\Delta l = \alpha l_0 \Delta T$ and the change in volume is $\Delta V = \gamma V_0 \Delta T$. For a solid $\gamma \approx 3\alpha$.
+- After a change in temperature the length is $l = l_0(1 + \alpha \Delta T)$ and the volume $V = V_0(1 + \gamma \Delta T)$. So the change in length is $\Delta l = \alpha l_0 \Delta T$ and the change in volume is $\Delta V = \gamma V_0 \Delta T$. For a solid that is the same in every direction $\gamma \approx 3\alpha$.
 - Liquids expand more than solids, and gases much more than liquids.
 - An object that warms evenly, is free to expand and is the same in every direction expands in all directions in the same proportion, so holes also get bigger.
 - Water is an exception: its density is greatest at about $4\,{}^\circ\text{C}$.

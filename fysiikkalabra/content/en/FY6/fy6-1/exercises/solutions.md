@@ -33,7 +33,7 @@ For comparison, the current $0.50\,\text{A}$ is a usual current of a small motor
 ## fy6-1-L1-04
 **Given:** battery voltage $U = 12\,\text{V}$, charge passing from the battery $Q = 150\,\text{C}$
 **Find:** the energy $E$ transferred from the battery to the motor, in $\text{J}$
-**Principle:** Voltage is the energy transferred per unit of charge. When we know how many joules each coulomb transfers and how many coulombs pass, the energy is obtained by solving it from the definition of voltage.
+**Principle:** Voltage is the energy transferred per unit of charge. When we know how many joules are transferred per coulomb and how many coulombs pass, the energy is obtained by solving it from the definition of voltage.
 **Formula:** $$\begin{aligned} U &= \dfrac{E}{Q} \\ E &= UQ \end{aligned}$$
 **Conversions:** The voltage is in volts and the charge in coulombs, so the energy comes in joules, because $1\,\text{V}\cdot\text{C} = 1\,\text{J}$.
 **Substitution:** $E = 12\,\text{V}\cdot 150\,\text{C} = 1800\,\text{J}$
@@ -110,7 +110,7 @@ In the graph each product $It$ is the area of a rectangle under the current line
 **Find:** the ratio of the energies, that is how many times greater the energy $E_1$ of the $9.0\,\text{V}$ battery is than the energy $E_2$ of the AA battery
 **Principle:** The energy transferred by a battery depends on both the charge and the voltage, because voltage tells the energy per unit of charge. We calculate the energy of each, $E = UQ$, and compare them with one division.
 
-A larger charge alone does not decide, because each coulomb of the AA battery transfers less energy.
+A larger charge alone does not decide, because the AA battery transfers less energy per coulomb.
 **Formula:** $$\begin{aligned} E_1 &= U_1 Q_1 \\ E_2 &= U_2 Q_2 \\ \dfrac{E_1}{E_2} &= \dfrac{U_1 Q_1}{U_2 Q_2} \end{aligned}$$
 **Conversions:** $0.50\,\text{Ah} = 0.50\,\text{A}\cdot 3600\,\text{s} = 1800\,\text{C}$ and $2.5\,\text{Ah} = 2.5\,\text{A}\cdot 3600\,\text{s} = 9000\,\text{C}$
 **Substitution:** $E_1 = 9.0\,\text{V}\cdot 1800\,\text{C} = 16\,200\,\text{J}$ and $E_2 = 1.5\,\text{V}\cdot 9000\,\text{C} = 13\,500\,\text{J}$, so $\dfrac{E_1}{E_2} = \dfrac{16\,200\,\text{J}}{13\,500\,\text{J}} = 1.2$

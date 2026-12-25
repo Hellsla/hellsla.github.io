@@ -64,7 +64,7 @@ $$
 ## fy3-8-L2-02
 **Annettu:** teräksinen kahvakuula, $V_0 = 2{,}0\,\text{dm}^3$, $T_0 = -22\,{}^\circ\text{C}$, $T = 20\,{}^\circ\text{C}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** tilavuuden kasvu $\Delta V$ kuutiosenttimetreinä
-**Periaate:** Kuula laajenee kaikkiin kolmeen suuntaan samassa suhteessa. Siksi tilavuus kasvaa suhteellisesti noin kolme kertaa niin paljon kuin pituus: $\gamma \approx 3\alpha$. Tämä pätee kiinteälle aineelle, jonka olomuoto ei muutu. Tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen.
+**Periaate:** Kuula laajenee kaikkiin kolmeen suuntaan samassa suhteessa. Siksi tilavuus kasvaa suhteellisesti noin kolme kertaa niin paljon kuin pituus: $\gamma \approx 3\alpha$. Tämä pätee joka suuntaan samanlaiselle kiinteälle aineelle, jonka olomuoto ei muutu. Tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen.
 **Kaava:** $$\begin{aligned} \Delta V &= \gamma V_0 \Delta T \\
 \gamma &\approx 3\alpha \\
 \Delta V &\approx 3\alpha V_0 \Delta T
