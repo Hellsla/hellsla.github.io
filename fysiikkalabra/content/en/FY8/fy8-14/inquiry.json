@@ -85,7 +85,7 @@
         {
           "text": "Tens, because only some of the segments pass through the tumour and the other segments intersect each other at random places.",
           "correct": true,
-          "feedback": "The values of the model support this: after $10$ coincidences the brightest spot was about $4.1\\,\\text{cm}$ from the tumour, after $20$ it was $1.0\\,\\text{cm}$, after $50$ $1.0\\,\\text{cm}$ and after $200$ it was $0\\,\\text{cm}$ away. Even with large values of $N$ only about a third of the segments passed through the tumour (when $N$ was $200$, $32\\,\\%$). With small values of $N$ the result varies by chance: with a different random order, the brightest spot could fall on the tumour already at $20$ or only at about $100$ coincidences."
+          "feedback": "The values of the model support this: after $10$ coincidences the brightest spot was about $4.1\\,\\text{cm}$ from the tumour, after $20$ it was $1.0\\,\\text{cm}$, after $50$ $1.0\\,\\text{cm}$ and after $200$ it was $0\\,\\text{cm}$ away. Even with large values of $N$ only a little over a quarter of the segments passed through the tumour ($N = 2000$: $28\\,\\%$). When $N$ was $200$, the share was $32\\,\\%$. With small values of $N$ the result varies by chance: with a different random order, the brightest spot could fall on the tumour already at $20$ or only at about $100$ coincidences."
         },
         {
           "text": "Two are enough, because two segments intersect at one point.",
@@ -93,7 +93,7 @@
         },
         {
           "text": "One is enough, because a segment always passes through the place where the most tracer has accumulated.",
-          "feedback": "The values of the model refute this: even with large values of $N$ only about a third of the segments passed through the tumour, and after $10$ coincidences the brightest spot was about $4.1\\,\\text{cm}$ from the tumour. A segment starts from the place where a single nucleus happened to decay, and that can be anywhere in the body."
+          "feedback": "The values of the model refute this: even with large values of $N$ only a little over a quarter of the segments passed through the tumour ($N = 2000$: $28\\,\\%$), and after $10$ coincidences the brightest spot was about $4.1\\,\\text{cm}$ from the tumour. A segment starts from the place where a single nucleus happened to decay, and that can be anywhere in the body."
         }
       ]
     },
@@ -188,7 +188,7 @@
         "koe-1"
       ],
       "prompt": "Write on the basis of your table: What does a single coincidence tell about the place of the source? How did the distance of the brightest spot from the tumour change as more coincidences accumulated, and why? What does this mean for the patient's dose?",
-      "model": "A single coincidence tells that the annihilation happened somewhere on the line segment between two detectors, because the photons leave in opposite directions; the model does not use the difference in arrival times. With the values of the model, the brightest spot of the image was about $4.1\\,\\text{cm}$ from the tumour after $10$ coincidences and $1.0\\,\\text{cm}$ after $20$, after $50$ $1.0\\,\\text{cm}$ and after $200$ it was $0\\,\\text{cm}$ away. With large values of $N$, about a third of the segments passed through the tumour, because there is tracer in the whole body. With few segments the random intersections are as bright as the tumour, and only after tens of segments do the segments that pass through the tumour stand out. With small values of $N$ the result varies by chance. A good image therefore needs many decays, that is, a sufficient activity. That is optimisation: the activity is chosen large enough for the image to answer the question, but no larger.",
+      "model": "A single coincidence tells that the annihilation happened somewhere on the line segment between two detectors, because the photons leave in opposite directions; the model does not use the difference in arrival times. With the values of the model, the brightest spot of the image was about $4.1\\,\\text{cm}$ from the tumour after $10$ coincidences and $1.0\\,\\text{cm}$ after $20$, after $50$ $1.0\\,\\text{cm}$ and after $200$ it was $0\\,\\text{cm}$ away. With large values of $N$, a little over a quarter of the segments passed through the tumour, because there is tracer in the whole body. With few segments the random intersections are as bright as the tumour, and only after tens of segments do the segments that pass through the tumour stand out. With small values of $N$ the result varies by chance. A good image therefore needs many decays, that is, a sufficient activity. That is optimisation: the activity is chosen large enough for the image to answer the question, but no larger.",
       "criteria": [
         "I say that a single coincidence limits the source to the line segment between two detectors, and I justify it with the photons leaving in opposite directions.",
         "Using the values of the model, I say that the brightest spot fell on the tumour only when there were tens of coincidences, and that the image becomes more accurate as the number of coincidences grows.",

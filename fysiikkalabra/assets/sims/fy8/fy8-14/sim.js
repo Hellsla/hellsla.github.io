@@ -252,8 +252,8 @@ new p5((p) => {
     p.noSmooth(); p.image(pg, IX, IY, G * IC, G * IC); p.smooth();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(IX, IY, G * IC, G * IC);
     const XI = (x) => IX + (x + 20.5) * IC, YI = (y) => IY + (20.5 - y) * IC;      // y up in the image
-    p.stroke(...INKC); p.strokeWeight(1.5);
     for (const v of [-15, 0, 15]) {
+      p.stroke(...INKC); p.strokeWeight(1.5);                       // lab() turns the stroke off
       p.line(XI(v), IY + G * IC, XI(v), IY + G * IC + 6 * sk); p.line(IX, YI(v), IX - 6 * sk, YI(v));
       lab('$' + (v < 0 ? '-' : '') + String(Math.abs(v)) + '$', XI(v), IY + G * IC + 6 * sk + 1.1 * fh, 'c', INKC);
       lab('$' + (v < 0 ? '-' : '') + String(Math.abs(v)) + '$', IX - 9 * sk, YI(v) + 0.35 * fh, 'r', INKC);

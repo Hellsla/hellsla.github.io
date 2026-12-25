@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "The share is exactly $90\\,\\%$ in every series, because the boundary is drawn at a probability of $90\\,\\%$.",
-          "feedback": "The values of the model refute this: in series of ten measurements, for example $8$, $9$, $9$ and $10$ measurements hit inside the boundary, that is $80$–$100\\,\\%$, and even in series of $1000$ measurements the share varied, for example from $90.1\\,\\%$ to $91.8\\,\\%$. The probability tells where the share settles after many measurements, not the exact result of one series."
+          "feedback": "The values of the model refute this: in series of ten measurements, for example $8$, $9$, $9$ and $10$ measurements hit inside the boundary, that is $80$–$100\\,\\%$, and even in series of $1000$ measurements the share varied, for example from $90.1\\,\\%$ to $92.0\\,\\%$. The probability tells where the share settles after many measurements, not the exact result of one series."
         },
         {
           "text": "All hits are inside the boundary, because the boundary is the surface of the orbital that the electron cannot cross.",
-          "feedback": "The values of the model refute this: in the first series of $1000$ measurements, $82$ measurements hit outside the boundary. The boundary is not a wall but an agreed threshold. Inside it the electron is detected with a probability of $90\\,\\%$, so on average every tenth hit is outside."
+          "feedback": "The values of the model refute this: in the first series of $1000$ measurements, $80$ measurements hit outside the boundary. The boundary is not a wall but an agreed threshold. Inside it the electron is detected with a probability of $90\\,\\%$, so on average every tenth hit is outside."
         },
         {
           "text": "In series of ten measurements the share varies clearly, but in series of $1000$ measurements it stays close to $90\\,\\%$.",
           "correct": true,
-          "feedback": "The values of the model support this: in series of ten measurements, for example $8$, $9$, $9$ and $10$ measurements hit inside the boundary, that is $80$–$100\\,\\%$, but in series of $1000$ measurements the share was, for example, $90.1$–$91.8\\,\\%$. The individual hits are random, and only after many measurements does the share settle close to the probability of the boundary, $90\\,\\%$."
+          "feedback": "The values of the model support this: in series of ten measurements, for example $8$, $9$, $9$ and $10$ measurements hit inside the boundary, that is $80$–$100\\,\\%$, but in series of $1000$ measurements the share was, for example, $90.1$–$92.0\\,\\%$. The individual hits are random, and only after many measurements does the share settle close to the probability of the boundary, $90\\,\\%$."
         },
         {
           "text": "In a larger series the share is smaller, because more distant hits have time to accumulate.",
