@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: d9572bfa524fcc21
+CONTENT-HASH: 42ac3c3bfb3a684f
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-6/sim.js:146 — (carried over; sim.js unchanged) the velocity arrow is capped at 70 px, reached at about 2.1 m/s; the printed v is right — choose a scale that covers about 3.3 m/s.
-- figure `kitka` — (carried over, not looked at again) the label "static friction" lies across the red line at 30 N — move it.
+- lesson.md:12 — weight is defined as "the force with which the Earth pulls the object", but the same paragraph and the exit ticket give a weight on the Moon — write "the Earth (or another celestial body, such as the Moon)".
+- lesson.md, figure `kitka` — the label "static friction" crosses the red line near 30 N — move it left or below the line.
 
 ## Checked
-- Delta only, with the git diff of inquiry.json since the last passed report; the rest stands on that report.
-- check-2 recomputed at 22°: tan = 0.4040 (answer 0.404, shown 0.40); mistakes sin 0.3746 and cos 0.9272 match their feedback; no 17° is left.
-- The page's own check function, run in Node: 0.40 and 0.404 accepted, 0.375 and 0.93 rejected (sin is 7.3 % off).
-- check-2 diagram: N 9.096 and F_μ 3.675 for G 9.81, sum zero; friction up the slope, components dashed.
-- exp-1 new text against sim.js: the point becomes a ring when sliding, F_μ falls from 8.60 N (26°) to 5.24 N (27°), and the start button shows the motion.
-- Option pictures a–d: one correct (G down, N perpendicular, friction up the slope); b, c and d each have the one error their feedback names; descriptions match.
-- Figures seen in a separate headless render of the built page's SVGs with plain letters instead of KaTeX; the whole page and the simulation were not run.
-- Hash the same at the start and the end.
+- Files on disk are newer than the packet: compared with it, lesson.md and inquiry.json differ only in "kinetic friction" → "sliding friction"; sim.js only in its language keys. Disk version judged; hash the same at start and end.
+- Every number of the text, worked example, feedback, hints, mistakes, solutions and model answers recomputed with my own formulas; all agree (worked example 48.0 N and 1.48 m/s²; tan 26.5° = 0.4986; data mean 0.3504; suitcase 20.31 N; tan 22° = 0.404; rope 113 N).
+- Simulation run in the built English page (built before the wording fix): G_x, N, F_μ, μ₀N and a match my values at ten settings (0–40°, three masses, three surfaces); slide from rest ends at v = 2.459 m/s, as √(2as) gives.
+- Experiments: exp-1 varies only α and slips between 26° and 27°; exp-2 varies only m and gives 3.22 m/s² for all three masses.
+- Conditions stated: N = mg cos α only with no other perpendicular force or acceleration; friction laws called approximate empirical models; air drag and buoyancy ignored.
+- Theory figures: `rinne` and `esimerkki` arrow lengths measured from the SVG are to scale, acceleration ratio 2.40; `kitka` 50 N and 35 N correct.
+- Force diagrams (theory, options, model diagram): right forces, directions and points of application; components dashed; v and a apart from the forces.
+- Wrong diagrams: `virhe` has only the vertical normal force wrong; options b, c and d each have the one error their feedback names.
+- Choices: exactly one correct option in each, distractors wrong for the reason given; check-3 criteria match its task and model answer.
+- Friction direction (truck bed, walking, conveyor belt) explained by relative sliding; the same in theory, summary, misconception and exit ticket. Scope stays within FY4.

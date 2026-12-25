@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "A skateboarder rolls along level ground and goes up a straight ramp until she stops for a moment and starts back down. Friction and air resistance are small. When her speed at the foot of the ramp is $3.0\\,\\text{m/s}$, she rises to a height of about $0.46\\,\\text{m}$. When the speed is doubled, $6.0\\,\\text{m/s}$, she rises to about $1.8\\,\\text{m}$, that is, four times as high.",
+      "text": "A skateboarder rolls along level ground and goes up a straight ramp until she stops for a moment and starts back down. Friction and air resistance are small. When her speed at the foot of the ramp is doubled from $3.0\\,\\text{m/s}$ to $6.0\\,\\text{m/s}$, she rises four times as high.",
       "question": "What grows so much in the skateboarder's motion that doubling the speed is enough for four times the rise?"
     },
     {

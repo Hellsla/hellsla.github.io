@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Rullalautailija ajaa tasaista maata ja nousee suoraa ramppia ylös, kunnes hän pysähtyy hetkeksi ja lähtee takaisin alas. Kitka ja ilmanvastus ovat pieniä. Kun hänen nopeutensa rampin juurella on $3{,}0\\,\\text{m/s}$, hän nousee noin $0{,}46\\,\\text{m}$:n korkeudelle. Kun nopeus on kaksinkertainen, $6{,}0\\,\\text{m/s}$, hän nousee noin $1{,}8\\,\\text{m}$:n korkeudelle eli neljä kertaa korkeammalle.",
+      "text": "Rullalautailija ajaa tasaista maata ja nousee suoraa ramppia ylös, kunnes hän pysähtyy hetkeksi ja lähtee takaisin alas. Kitka ja ilmanvastus ovat pieniä. Kun hänen nopeutensa rampin juurella kaksinkertaistuu arvosta $3{,}0\\,\\text{m/s}$ arvoon $6{,}0\\,\\text{m/s}$, hän nousee neljä kertaa korkeammalle.",
       "question": "Mikä lautailijan liikkeessä kasvaa niin paljon, että kaksinkertainen nopeus riittää nelinkertaiseen nousuun?"
     },
     {
