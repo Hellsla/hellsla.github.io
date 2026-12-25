@@ -219,7 +219,7 @@ $$
 
 **Answer:** about $8.9$, two significant figures like the half-value thicknesses $1.8\,\text{cm}$ and $0.27\,\text{cm}$.
 
-**Reasonableness:** The calcification is about $3.7$ half-value thicknesses, whereas soft tissue would have been about $0.56$, so beam B is halved about three more times: $2^3 = 8$. At low energy the contrast is large, and this is why even small calcifications show up in mammography.
+**Reasonableness:** The calcification is about $3.7$ half-value thicknesses, whereas soft tissue would have been about $0.56$, so beam B goes through about three more halvings than beam A: $2^3 = 8$. At low energy the contrast is large, and this is why even small calcifications show up in mammography.
 
 ## fy8-14-L3-03
 **Given:** half-value thickness of lead for photons of $511\,\text{keV}$ $d_{1/2} = 3.9\,\text{mm}$, share that gets through ${I : I_0} = 5.0\,\% = 0.050$

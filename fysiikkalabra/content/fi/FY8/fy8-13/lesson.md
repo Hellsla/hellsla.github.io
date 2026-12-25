@@ -11,7 +11,7 @@
 ### Annos mittaa kudokseen jäänyttä energiaa
 Ionisoiva säteily vahingoittaa soluja, koska se luovuttaa energiaansa irrottamalla elektroneja atomeista ja molekyyleistä (luku *Ionisoiva säteily ja elimistö*). Säteilyn haitan arvioinnin lähtökohta on siksi se, kuinka paljon energiaa kudokseen jää. **Absorboitunut annos** $D$ on kudoksen tai muun aineen absorboima säteilyenergia jaettuna sen massalla. Sen yksikkö on gray: $1\,\text{Gy} = 1\,\tfrac{\text{J}}{\text{kg}}$. Massalla jakaminen on tarpeen, koska sama energia pieneen kudosmäärään keskittyneenä vaurioittaa jokaista solua enemmän kuin suureen määrään levinneenä.
 
-Energiat ovat lämmön mittakaavassa pieniä. Annos $1\,\text{Gy}$ lämmittäisi vettä vain noin $0{,}0002\,\text{K}$, mutta saman annoksen saaminen kerralla koko keholle aiheuttaa jo säteilysairauden. Haitta ei siis johdu lämpenemisestä, vaan siitä, että energia tulee suurina paloina, jotka rikkovat yksittäisiä molekyylejä, kuten DNA:ta.
+Energiat ovat lämmön mittakaavassa pieniä. Annos $1\,\text{Gy}$ lämmittäisi vettä vain noin $0{,}0002\,\text{K}$, mutta noin $1\,\text{Gy}$:n annos kerralla koko keholle voi jo aiheuttaa säteilysairauden oireita. Haitta ei siis johdu lämpenemisestä, vaan siitä, että energia tulee suurina paloina, jotka rikkovat yksittäisiä molekyylejä, kuten DNA:ta.
 
 ```pysahdy
 Kaksi kudospalaa absorboi saman säteilyenergian, mutta toisen massa on kaksinkertainen. Kummalla on suurempi absorboitunut annos?

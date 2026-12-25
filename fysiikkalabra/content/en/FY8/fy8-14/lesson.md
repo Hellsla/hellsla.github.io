@@ -304,4 +304,4 @@ Another mistake is to think that radiation protection means the smallest possibl
 - PET: a positron and an electron annihilate into two photons going in nearly opposite directions, each with an energy of $E_\gamma = m_e c^2 = 511\,\text{keV}$; a coincidence gives a line of response, and a computer reconstructs the image of the tracer distribution from many such lines.
 - In radiotherapy the tumour is irradiated from several directions and with the treatment divided into parts, so that the tumour receives a large dose and healthy tissue a small one.
 - Radiation is also used in sterilisation, thickness gauges, smoke detectors and radiocarbon dating.
-- The principles for the use of radiation are justification, optimisation and dose limits; staff protect themselves with time, distance and shielding.
+- The principles for the use of radiation are justification, optimisation and dose limits; staff protect themselves with time, distance and shielding. Dose limits do not apply to the patient's dose; the patient is protected by justification and optimisation (with the help of reference levels).

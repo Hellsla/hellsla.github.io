@@ -338,4 +338,4 @@ Toinen virhe on ajatella, että säteilysuojelu tarkoittaa mahdollisimman pient�
 - PET: positroni ja elektroni annihiloituvat kahdeksi lähes vastakkaiseksi fotoniksi, joiden energia on $E_\gamma = m_e c^2 = 511\,\text{keV}$. Koinsidenssi antaa havaintolinjan. Tietokone laskee monista linjoista kuvan siitä, missä merkkiainetta on.
 - Sädehoidossa kasvainta säteilytetään useasta suunnasta ja moneen osaan jaettuna. Silloin kasvain saa suuren annoksen ja terve kudos pienen.
 - Säteilyä käytetään myös sterilointiin, paksuusmittareihin, savuilmaisimiin ja radiohiiliajoitukseen.
-- Säteilyn käytön periaatteet ovat oikeutus, optimointi ja annosrajat. Henkilökunta suojautuu ajalla, etäisyydellä ja suojalla.
+- Säteilyn käytön periaatteet ovat oikeutus, optimointi ja annosrajat. Henkilökunta suojautuu ajalla, etäisyydellä ja suojalla. Potilaan annokseen annosrajoja ei sovelleta, vaan häntä suojaavat oikeutus ja optimointi (vertailutasot apuna).

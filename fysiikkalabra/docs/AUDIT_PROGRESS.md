@@ -213,10 +213,10 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY8-22 | P1 | Fissio ja fuusio | korjattu | fy8-10, fy8-11: nikkeli-62 suurin, rauta-56 lähellä (tekstit ja tekstivastineet) | lint, i18n |
 | FY8-23 | P1 | Ionisoiva säteily | korjattu | fy8-12: väite koskee yksittäistä fotonia | lint, i18n |
 | FY8-24 | P1 | Vaimenemislaki | korjattu | fy8-12, kortit: kapea keila, aine ja fotonien energia | lint, i18n |
-| FY8-25 | P1 | Säteilyannos | vaatii päätöksen | annosväite, FY8.md kysymys 1; STUK ei tarkistettu | – |
+| FY8-25 | P1 | Säteilyannos | korjattu | fy8-13: 1 Gy -lause (B 1084; fi, en, selko) | lint, i18n |
 | FY8-26 | P1 | Säteilyannos | korjattu | koe k6, sovella s3 d, kortti: pieni lähde, ei vaimennusta; fy8-13 teoria jo kunnossa | luettu |
 | FY8-27 | P1 | Säteily lääketieteessä, PET | korjattu | fy8-14: havaintolinja ja laskennallinen rekonstruktio | lint, i18n |
-| FY8-28 | P1 | Säteily lääketieteessä | vaatii päätöksen | annosväite, FY8.md kysymys 2; STUK ei tarkistettu | – |
+| FY8-28 | P1 | Säteily lääketieteessä | korjattu | fy8-14: potilaan annos tiivistelmään (B 1084; fi, en, selko) | lint, i18n |
 | FY8-29 | P1 | Standardimalli | korjattu | fy8-15: valenssikvarkit, gluonit ja merikvarkit | lint, i18n |
 | FY8-30 | P1 | Standardimalli | korjattu | fy8-15: gravitaatio ei kuulu standardimalliin, gravitoni hypoteettinen | lint, i18n |
 | FY8-31 | P1 | Maailmankaikkeuden kehitys | korjattu | fy8-16: tavallisen (baryonisen) aineen massasta | lint, i18n |

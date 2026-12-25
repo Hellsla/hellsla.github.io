@@ -219,7 +219,7 @@ $$
 
 **Vastaus:** noin $8{,}9$, kaksi merkitsevää numeroa kuten puoliintumispaksuuksissa $1{,}8\,\text{cm}$ ja $0{,}27\,\text{cm}$.
 
-**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta, pehmytkudoksessa olisi ollut noin $0{,}56$, joten säde B puolittuu noin kolme kertaa enemmän kuin säde A: $2^3 = 8$. Pienellä energialla kontrasti on suuri, ja siksi pienetkin kalkkeumat näkyvät mammografiassa.
+**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta, pehmytkudoksessa olisi ollut noin $0{,}56$, joten säde B käy läpi noin kolme puoliintumista enemmän kuin säde A: $2^3 = 8$. Pienellä energialla kontrasti on suuri, ja siksi pienetkin kalkkeumat näkyvät mammografiassa.
 
 ## fy8-14-L3-03
 **Annettu:** lyijyn puoliintumispaksuus $511\,\text{keV}$:n fotoneille $d_{1/2} = 3{,}9\,\text{mm}$, läpi pääsevä osuus ${I : I_0} = 5{,}0\,\% = 0{,}050$

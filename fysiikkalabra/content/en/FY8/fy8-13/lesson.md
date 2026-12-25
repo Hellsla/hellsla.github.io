@@ -11,7 +11,7 @@
 ### Dose measures the energy left in tissue
 Ionising radiation damages cells because it gives up its energy by knocking electrons out of atoms and molecules (chapter *Ionising radiation and the body*). The starting point for assessing the harm of radiation is therefore how much energy is left in the tissue. The **absorbed dose** $D$ is the radiation energy absorbed by tissue or another material divided by its mass. Its unit is the gray: $1\,\text{Gy} = 1\,\tfrac{\text{J}}{\text{kg}}$. Dividing by mass is necessary because the same energy concentrated in a small amount of tissue damages every cell more than the same energy spread over a large amount.
 
-The energies are small on the scale of heat. A dose of $1\,\text{Gy}$ would warm water by only about $0.0002\,\text{K}$, yet receiving the same dose over the whole body at once already causes radiation sickness. The harm is therefore not caused by warming, but by the energy arriving in large packets that break individual molecules, such as DNA.
+The energies are small on the scale of heat. A dose of $1\,\text{Gy}$ would warm water by only about $0.0002\,\text{K}$, yet a dose of about $1\,\text{Gy}$ to the whole body at once can already cause symptoms of radiation sickness. The harm is therefore not caused by warming, but by the energy arriving in large packets that break individual molecules, such as DNA.
 
 ```pysahdy
 Two pieces of tissue absorb the same radiation energy, but one has twice the mass. Which one has the greater absorbed dose?
