@@ -61,12 +61,12 @@
       "choices": [
         {
           "text": "The water in the $4\\,\\Omega$ glass, because current passes more easily through a smaller resistance.",
-          "feedback": "In the model something else happens: in a series connection the same current $1.0\\,\\text{A}$ flows through both resistors. The power of the $4\\,\\Omega$ resistor is $4.0\\,\\text{W}$ and that of the $8\\,\\Omega$ resistor $8.0\\,\\text{W}$, so the $8\\,\\Omega$ glass warms up twice as fast."
+          "feedback": "In the model, something different happens: in a series connection the same current $1.0\\,\\text{A}$ flows through both resistors. The power of the $4\\,\\Omega$ resistor is $4.0\\,\\text{W}$ and that of the $8\\,\\Omega$ resistor $8.0\\,\\text{W}$, so the $8\\,\\Omega$ glass warms up twice as fast."
         },
         {
           "text": "The water in the $8\\,\\Omega$ glass, because the same current flows through both and a larger resistance gets a larger power.",
           "correct": true,
-          "feedback": "In the model this is just what happens: the current is $1.0\\,\\text{A}$ in both, but the voltage across the $8\\,\\Omega$ resistor is $8.0\\,\\text{V}$ and across the $4\\,\\Omega$ resistor $4.0\\,\\text{V}$. The powers are $8.0\\,\\text{W}$ and $4.0\\,\\text{W}$, so with the same current the power is proportional to the resistance."
+          "feedback": "This is exactly what happens in the model: the current is $1.0\\,\\text{A}$ in both, but the voltage across the $8\\,\\Omega$ resistor is $8.0\\,\\text{V}$ and across the $4\\,\\Omega$ resistor $4.0\\,\\text{V}$. The powers are $8.0\\,\\text{W}$ and $4.0\\,\\text{W}$, so with the same current the power is proportional to the resistance."
         },
         {
           "text": "The water in both glasses warms up equally fast, because the current is the same in both resistors.",
@@ -88,12 +88,12 @@
       "choices": [
         {
           "text": "The water in the $8\\,\\Omega$ glass, because a resistor with a larger resistance always heats up more.",
-          "feedback": "In the model something else happens: in a parallel connection the power of the $4\\,\\Omega$ resistor is $36\\,\\text{W}$ and that of the $8\\,\\Omega$ resistor only $18\\,\\text{W}$. The voltage across both is the same $12\\,\\text{V}$, so a larger resistance gets a smaller current and a smaller power."
+          "feedback": "In the model, something different happens: in a parallel connection the power of the $4\\,\\Omega$ resistor is $36\\,\\text{W}$ and that of the $8\\,\\Omega$ resistor only $18\\,\\text{W}$. The voltage across both is the same $12\\,\\text{V}$, so a larger resistance gets a smaller current and a smaller power."
         },
         {
           "text": "The water in the $4\\,\\Omega$ glass, because the voltage across both is the same and a larger current flows through the smaller resistance.",
           "correct": true,
-          "feedback": "In the model this is just what happens: $3.0\\,\\text{A}$ flows through the $4\\,\\Omega$ resistor and $1.5\\,\\text{A}$ through the $8\\,\\Omega$ resistor. The powers are $12\\,\\text{V} \\cdot 3.0\\,\\text{A} = 36\\,\\text{W}$ and $12\\,\\text{V} \\cdot 1.5\\,\\text{A} = 18\\,\\text{W}$, so the $4\\,\\Omega$ glass warms up twice as fast."
+          "feedback": "This is exactly what happens in the model: $3.0\\,\\text{A}$ flows through the $4\\,\\Omega$ resistor and $1.5\\,\\text{A}$ through the $8\\,\\Omega$ resistor. The powers are $12\\,\\text{V} \\cdot 3.0\\,\\text{A} = 36\\,\\text{W}$ and $12\\,\\text{V} \\cdot 1.5\\,\\text{A} = 18\\,\\text{W}$, so the $4\\,\\Omega$ glass warms up twice as fast."
         },
         {
           "text": "The water in both glasses warms up equally fast, because the voltage across both resistors is the same.",

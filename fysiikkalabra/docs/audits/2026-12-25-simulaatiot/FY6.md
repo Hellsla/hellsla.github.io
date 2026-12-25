@@ -395,3 +395,7 @@ Vain mainittu virke lisättiin; muu käyttöohje on ennallaan. NYT ja UUSI alkav
 | fy6-10 simulaatio, Käyttöohje (Suomi) | hyvin pitkä nuoli on katkaistu. | hyvin pitkä nuoli on katkaistu. Hyvin pieni voima piirretään lyhimmän nuolen pituisena. |
 | fy6-10 simulaatio, Käyttöohje (Selkosuomi) | Hyvin pitkä nuoli on katkaistu. | Hyvin pitkä nuoli on katkaistu. Hyvin pieni voima piirretään lyhimmän nuolen pituisena. |
 | fy6-10 simulaatio, Käyttöohje (Englanti) | a very long arrow is cut short. | a very long arrow is cut short. A very small force is drawn at the length of the shortest arrow. |
+
+## Englanninkielisten palautteiden aloitukset (koordinaattorin yhtenäistys)
+
+NYT "In the model something else happens:" → UUSI "In the model, something different happens:"; NYT "In the model this is just what happens:" → UUSI "This is exactly what happens in the model:". Lauseiden jatko ennallaan; suomi ja selkosuomi ennallaan.

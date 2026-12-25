@@ -57,7 +57,7 @@
         {
           "text": "The voltage of the LED stays almost the same, and the current more than doubles.",
           "correct": true,
-          "feedback": "In the model this is just what happens: the voltage of the LED rises only from $1.85\\,\\text{V}$ to $1.91\\,\\text{V}$, but the current rises from $3.5\\,\\text{mA}$ to $12.4\\,\\text{mA}$. Almost the whole increase in voltage appears across the resistor, and the voltage of the resistor more than triples."
+          "feedback": "This is exactly what happens in the model: the voltage of the LED rises only from $1.85\\,\\text{V}$ to $1.91\\,\\text{V}$, but the current rises from $3.5\\,\\text{mA}$ to $12.4\\,\\text{mA}$. Almost the whole increase in voltage appears across the resistor, and the voltage of the resistor more than triples."
         },
         {
           "text": "The voltage of the LED and the current both double, as with a resistor.",
@@ -88,7 +88,7 @@
         {
           "text": "At a medium resistance, where the voltage and the current are both fairly large.",
           "correct": true,
-          "feedback": "In the model this is just what happens: the power is zero in a short circuit, rises to about $0.92\\,\\text{W}$ when the resistance is about $27\\,\\Omega$, and then falls again: with $300\\,\\Omega$ it is only $0.12\\,\\text{W}$. The greatest power is at the knee of the curve."
+          "feedback": "This is exactly what happens in the model: the power is zero in a short circuit, rises to about $0.92\\,\\text{W}$ when the resistance is about $27\\,\\Omega$, and then falls again: with $300\\,\\Omega$ it is only $0.12\\,\\text{W}$. The greatest power is at the knee of the curve."
         },
         {
           "text": "At the smallest resistance, because the current of the panel is then greatest.",

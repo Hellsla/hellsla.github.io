@@ -55,13 +55,13 @@
       "choices": [
         {
           "text": "The force halves, because the distance doubles.",
-          "feedback": "In the model something else happens: at a distance of $3.0\\,\\text{cm}$ the force is $3.99\\,\\text{mN}$ and at $6.0\\,\\text{cm}$ only $0.999\\,\\text{mN}$, which is about a quarter and not a half. The force is inversely proportional to the square of the distance, so doubling the distance divides the force by four.",
+          "feedback": "In the model, something different happens: at a distance of $3.0\\,\\text{cm}$ the force is $3.99\\,\\text{mN}$ and at $6.0\\,\\text{cm}$ only $0.999\\,\\text{mN}$, which is about a quarter and not a half. The force is inversely proportional to the square of the distance, so doubling the distance divides the force by four.",
           "figure": "fy6-10/opt-half"
         },
         {
           "text": "The force becomes a quarter.",
           "correct": true,
-          "feedback": "In the model this is just what happens: the force drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, and at $12\\,\\text{cm}$ it is only $0.250\\,\\text{mN}$, a sixteenth. The force is inversely proportional to the square of the distance.",
+          "feedback": "This is exactly what happens in the model: the force drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, and at $12\\,\\text{cm}$ it is only $0.250\\,\\text{mN}$, a sixteenth. The force is inversely proportional to the square of the distance.",
           "figure": "fy6-10/opt-quarter"
         },
         {
@@ -91,7 +91,7 @@
       "choices": [
         {
           "text": "Only the force on sphere 2 grows, because its charge grew.",
-          "feedback": "In the model something else happens: the force on each sphere grows from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$. The spheres act on each other with a force and a reaction force, which are always equal."
+          "feedback": "In the model, something different happens: the force on each sphere grows from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$. The spheres act on each other with a force and a reaction force, which are always equal."
         },
         {
           "text": "Only the force on sphere 1 grows, because a larger charge acts on it more strongly.",
@@ -100,7 +100,7 @@
         {
           "text": "Both forces double and stay equal to each other.",
           "correct": true,
-          "feedback": "In the model this is just what happens: the force on each sphere grows from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$. The force is directly proportional to the product of the charges, and a force and its reaction force are always equal, even when the charges are different."
+          "feedback": "This is exactly what happens in the model: the force on each sphere grows from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$. The force is directly proportional to the product of the charges, and a force and its reaction force are always equal, even when the charges are different."
         },
         {
           "text": "Both forces become four times as large, because the formula has a square.",

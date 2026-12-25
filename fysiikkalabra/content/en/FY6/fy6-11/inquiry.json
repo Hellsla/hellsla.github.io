@@ -62,13 +62,13 @@
         {
           "text": "The force always increases when the ball moves closer to either plate, because the charges of the plate are then closer.",
           "figure": "fy6-11/opt-ushape",
-          "feedback": "In the model something else happens: the force is $100\\,\\mu\\text{N}$ both $0.5\\,\\text{cm}$ from the lower plate and $0.5\\,\\text{cm}$ from the upper plate. The dependence of Coulomb's law on distance applies to point charges. Near a large plate most of its charges are at the sides of the ball, and the sideways parts of their forces cancel each other."
+          "feedback": "In the model, something different happens: the force is $100\\,\\mu\\text{N}$ both $0.5\\,\\text{cm}$ from the lower plate and $0.5\\,\\text{cm}$ from the upper plate. The dependence of Coulomb's law on distance applies to point charges. Near a large plate most of its charges are at the sides of the ball, and the sideways parts of their forces cancel each other."
         },
         {
           "text": "The force stays the same everywhere between the plates and does not depend on the height of the ball.",
           "figure": "fy6-11/opt-const",
           "correct": true,
-          "feedback": "In the model this is just what happens: the force is $100\\,\\mu\\text{N}$ at every height from $0.5\\,\\text{cm}$ to $3.5\\,\\text{cm}$, and it always points straight down. The field between the plates is uniform: the same strength and direction everywhere between the plates."
+          "feedback": "This is exactly what happens in the model: the force is $100\\,\\mu\\text{N}$ at every height from $0.5\\,\\text{cm}$ to $3.5\\,\\text{cm}$, and it always points straight down. The field between the plates is uniform: the same strength and direction everywhere between the plates."
         },
         {
           "text": "The force is greatest halfway between the plates, because there both plates act on the ball equally.",
@@ -78,7 +78,7 @@
         {
           "text": "The force increases when the ball approaches the positive plate and decreases when it approaches the negative plate.",
           "figure": "fy6-11/opt-toward-plus",
-          "feedback": "In the model something else happens: the force is $100\\,\\mu\\text{N}$ near both plates. The push of the positive plate and the pull of the negative plate do not change with the distance, so their sum is the same at every height."
+          "feedback": "In the model, something different happens: the force is $100\\,\\mu\\text{N}$ near both plates. The push of the positive plate and the pull of the negative plate do not change with the distance, so their sum is the same at every height."
         }
       ]
     },
@@ -97,7 +97,7 @@
         {
           "text": "The force halves, because the same voltage is spread over a distance twice as long.",
           "correct": true,
-          "feedback": "In the model this is just what happens: with a voltage of $2.0\\,\\text{kV}$ the force is $200\\,\\mu\\text{N}$ when the distance is $2.0\\,\\text{cm}$ and $100\\,\\mu\\text{N}$ when the distance is $4.0\\,\\text{cm}$. The electric field strength is $E = U : d$, so a doubled distance halves the field and the force."
+          "feedback": "This is exactly what happens in the model: with a voltage of $2.0\\,\\text{kV}$ the force is $200\\,\\mu\\text{N}$ when the distance is $2.0\\,\\text{cm}$ and $100\\,\\mu\\text{N}$ when the distance is $4.0\\,\\text{cm}$. The electric field strength is $E = U : d$, so a doubled distance halves the field and the force."
         },
         {
           "text": "The force decreases to one quarter, because the electric force is inversely proportional to the square of the distance.",

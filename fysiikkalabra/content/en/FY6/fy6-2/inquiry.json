@@ -60,20 +60,20 @@
       "choices": [
         {
           "text": "After the lamp the reading is smaller, because the lamp uses part of the current for light.",
-          "feedback": "In the model something else happens: both places give $97.8\\,\\text{mA}$. The lamp changes electrical energy into light and internal energy of the filament, but no charge disappears: as much charge comes out of the lamp as goes in."
+          "feedback": "In the model, something different happens: both places give $97.8\\,\\text{mA}$. The lamp changes electrical energy into light and internal energy of the filament, but no charge disappears: as much charge comes out of the lamp as goes in."
         },
         {
           "text": "The readings are the same, because in a circuit without branches the same charge passes through all the components.",
           "correct": true,
-          "feedback": "In the model this is just what happens: both places give $97.8\\,\\text{mA}$. Charge neither disappears nor accumulates, so the same amount of charge passes through every cross-section in a second. An ammeter can therefore be connected at any point of a circuit without branches."
+          "feedback": "This is exactly what happens in the model: both places give $97.8\\,\\text{mA}$. Charge neither disappears nor accumulates, so the same amount of charge passes through every cross-section in a second. An ammeter can therefore be connected at any point of a circuit without branches."
         },
         {
           "text": "After the lamp the reading is larger, because the lamp accelerates the charge.",
-          "feedback": "In the model something else happens: both readings are $97.8\\,\\text{mA}$. The lamp does not add charge or current; it changes electrical energy into light and internal energy of the filament."
+          "feedback": "In the model, something different happens: both readings are $97.8\\,\\text{mA}$. The lamp does not add charge or current; it changes electrical energy into light and internal energy of the filament."
         },
         {
           "text": "Between the lamp and the resistor the current is zero, because the lamp has used it all up.",
-          "feedback": "In the model something else happens: also between the lamp and the resistor the current is $97.8\\,\\text{mA}$. If the current ended in the lamp, nothing would pass through the resistor, and the circuit would not be closed."
+          "feedback": "In the model, something different happens: also between the lamp and the resistor the current is $97.8\\,\\text{mA}$. If the current ended in the lamp, nothing would pass through the resistor, and the circuit would not be closed."
         }
       ]
     },
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "The lamp is lit as before, and the meter shows the voltage of the lamp.",
-          "feedback": "In the model something else happens: in series the meter shows $4.50\\,\\text{V}$, and the lamp goes out. In parallel with the lamp the voltage of the lamp is only $1.50\\,\\text{V}$. The large resistance of the voltmeter reduces the current to almost zero when all the current has to pass through it."
+          "feedback": "In the model, something different happens: in series the meter shows $4.50\\,\\text{V}$, and the lamp goes out. In parallel with the lamp the voltage of the lamp is only $1.50\\,\\text{V}$. The large resistance of the voltmeter reduces the current to almost zero when all the current has to pass through it."
         },
         {
           "text": "The lamp goes out, and the meter shows approximately the voltage of the battery.",
           "correct": true,
-          "feedback": "In the model this is just what happens: in series the meter shows $4.50\\,\\text{V}$ and the lamp is not lit, in parallel with the lamp $1.50\\,\\text{V}$ while the lamp is lit. The resistance of the voltmeter is so large that the current decreases to almost zero, and almost the whole voltage of the battery is left between the terminals of the meter."
+          "feedback": "This is exactly what happens in the model: in series the meter shows $4.50\\,\\text{V}$ and the lamp is not lit, in parallel with the lamp $1.50\\,\\text{V}$ while the lamp is lit. The resistance of the voltmeter is so large that the current decreases to almost zero, and almost the whole voltage of the battery is left between the terminals of the meter."
         },
         {
           "text": "The lamp is lit more brightly, because the meter adds voltage to the circuit.",
-          "feedback": "In the model something else happens: the lamp goes out. The meter is not a voltage source, and it does not add energy to the circuit; on the contrary, its large resistance reduces the current to almost zero."
+          "feedback": "In the model, something different happens: the lamp goes out. The meter is not a voltage source, and it does not add energy to the circuit; on the contrary, its large resistance reduces the current to almost zero."
         },
         {
           "text": "The fuse of the meter blows, because a large current passes through the meter.",
-          "feedback": "In the model something else happens: the fuse does not blow, and the meter shows $4.50\\,\\text{V}$. The large resistance of the voltmeter makes the current almost zero. A large current and a blown fuse belong to an ammeter that is wrongly connected in parallel."
+          "feedback": "In the model, something different happens: the fuse does not blow, and the meter shows $4.50\\,\\text{V}$. The large resistance of the voltmeter makes the current almost zero. A large current and a blown fuse belong to an ammeter that is wrongly connected in parallel."
         }
       ]
     },

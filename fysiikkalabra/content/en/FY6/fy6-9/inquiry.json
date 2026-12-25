@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "The current stays at $2.2\\,\\text{A}$ until the cell is full, because the voltage of the charger does not change.",
-          "feedback": "In the model something else happens: after half an hour the current is about $1.5\\,\\text{A}$ and after an hour about $1.0\\,\\text{A}$. The current is not set by the voltage of the charger alone but by the difference between the voltage of the charger and the source voltage of the cell, and the source voltage grows as the cell charges."
+          "feedback": "In the model, something different happens: after half an hour the current is about $1.5\\,\\text{A}$ and after an hour about $1.0\\,\\text{A}$. The current is not set by the voltage of the charger alone but by the difference between the voltage of the charger and the source voltage of the cell, and the source voltage grows as the cell charges."
         },
         {
           "text": "The current grows, because the filling cell takes in more and more charge and draws more current.",
@@ -69,7 +69,7 @@
         {
           "text": "The current decreases, because the source voltage of the cell grows and its difference from the voltage of the charger becomes smaller.",
           "correct": true,
-          "feedback": "In the model this is just what happens: the source voltage rises from $3.40\\,\\text{V}$ to about $4.0\\,\\text{V}$ in an hour, and the current decreases from $2.2\\,\\text{A}$ to about $1.0\\,\\text{A}$. The current is driven by the difference between the voltage of the charger and the source voltage, so when the difference becomes smaller, the current decreases."
+          "feedback": "This is exactly what happens in the model: the source voltage rises from $3.40\\,\\text{V}$ to about $4.0\\,\\text{V}$ in an hour, and the current decreases from $2.2\\,\\text{A}$ to about $1.0\\,\\text{A}$. The current is driven by the difference between the voltage of the charger and the source voltage, so when the difference becomes smaller, the current decreases."
         },
         {
           "text": "The current decreases, because the internal resistance of the cell grows quickly during charging.",
@@ -100,7 +100,7 @@
         {
           "text": "A current flows from the cell to the charger, and the cell discharges.",
           "correct": true,
-          "feedback": "In the model this is just what happens: the current is $-0.88\\,\\text{A}$, that is, in the opposite direction to charging, and the charge level falls. The source voltage of the cell, $4.04\\,\\text{V}$, is greater than that of the charger, $3.6\\,\\text{V}$, so the cell acts as a voltage source and the charger as a load."
+          "feedback": "This is exactly what happens in the model: the current is $-0.88\\,\\text{A}$, that is, in the opposite direction to charging, and the charge level falls. The source voltage of the cell, $4.04\\,\\text{V}$, is greater than that of the charger, $3.6\\,\\text{V}$, so the cell acts as a voltage source and the charger as a load."
         },
         {
           "text": "The cell charges as fast as before, because the current from a charger always goes into the battery.",
