@@ -740,7 +740,7 @@
        "text": "Laskin talteen saatavan lämmön kertomalla vuosienergian luvulla $0{,}70$.",
        "tag": "math",
        "points": 1,
-       "detail": "$0{,}70 \\cdot 175{,}2\\,\\text{GWh} \\approx 123\\,\\text{GWh}$ (pyöristetystä $180\\,\\text{GWh}$:sta $126\\,\\text{GWh}$)"
+       "detail": "$0{,}70 \\cdot 175{,}2\\,\\text{GWh}$ $\\approx 123\\,\\text{GWh}$ (pyöristetystä $180\\,\\text{GWh}$:sta $126\\,\\text{GWh}$)"
       },
       {
        "key": "units_precision",
