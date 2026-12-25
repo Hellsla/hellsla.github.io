@@ -55,6 +55,10 @@ en["site"]["name"] = "Physics Lab"; en["lesson"]["check"] = "Check"
 (T / "lang/en.json").write_text(json.dumps(en, ensure_ascii=False, indent=2) + "\n")
 fi_dir = T / "content/fi/FY3" / LESSON; en_dir = T / "content/en/FY3" / LESSON
 shutil.copytree(fi_dir, en_dir, ignore=shutil.ignore_patterns("review"))
+_rows = next(l for l in json.loads((T / "curriculum.json").read_text())["FY3"]["lessons"] if l["id"] == LESSON).get("prior", [])   # the Pohjatiedot rows are translated in the translation's own meta.json (work queue 48, B 590)
+if _rows:
+    _meta = json.loads((en_dir / "meta.json").read_text()); _meta["prior"] = {r["to"]: r["use"] for r in _rows}
+    (en_dir / "meta.json").write_text(json.dumps(_meta, ensure_ascii=False, indent=2) + "\n")
 code, out = run("check_i18n.py")
 expect("a language without courses.json or figure texts is incomplete", code == 1 and "courses.json: no title for FY3" in out and "figures.json has no translation" in out and "not translated yet" in out, out)
 
