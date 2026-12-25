@@ -59,7 +59,7 @@ new p5((p) => {
     lR.html(__('resistanssi', { R: tx(R, 1) }));
     lS.html(__('alku', { s: String(Math.round(start * 100)) }));
     readout.html(__('lukemat', { I: tx(S.I, 2), E: tx(S.E, 2), U: tx(S.Uterm, 2), soc: tx(S.soc, 0), dQ: tx(S.dQ, 2),
-                                 Wlat: tx(S.Wlat, 2), Wkem: tx(S.Wkem, 2), Whav: tx(S.Whav, 2), eta: tx(S.eta, 0) }));
+                                 Wlat: tx(S.Wlat, 2), Wkem: tx(S.Wkem, 2), Whav: tx(S.Whav, 2), eta: S.Wlat > 1e-9 ? tx(S.eta, 0) : '\\text{–}' }));
     window.simState = { Ulat: U, R, Rs: RS, alku: start * 100, t, I: S.I, E: S.E, U: S.Uterm, soc: S.soc, dQ: S.dQ, Wlat: S.Wlat,
                         Wkem: S.Wkem, Whav: S.Whav, Ws: S.Ws, eta: S.eta, tFull: S.tFull, state: state(S), labels: null };
     const cw = (p.canvas && p.canvas.parentElement && p.canvas.parentElement.clientWidth) || document.getElementById('sim-root').clientWidth || 600;

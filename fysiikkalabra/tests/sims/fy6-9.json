@@ -324,5 +324,12 @@
   "expected": 2.2,
   "tol": 0.01,
   "note": "back to the start: 2,2 A"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],4.0); I(R[1],3.2); I(R[2],0.4); I(R[3],100);",
+  "expr": "(() => { const t=window.simText(document.getElementById('sim-root')); return /\\\\eta = \\\\text\\{–\\}/.test(t) && window.simState.Wlat<0 ? 1 : 0; })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a discharging cell: no charging efficiency is shown (–), not 0 %"
  }
 ]

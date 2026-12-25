@@ -29,7 +29,20 @@ new p5((p) => {
     return { x: sg * (B + q * Math.cos(ANG)), y: q * Math.sin(ANG), sl: sg * Math.sin(ANG), ang: sg * ANG };
   }
   const restart = () => { const M = P(); u0 = -(B + rampLen(M.h1, M.rata)); u = u0; w = 0; t = 0; running = false; done = false; vpohja = null; h2 = null; };
+  function stepStraight(M, dt) {                                            // straight ramps: a is constant on each piece, so exact,
+    let rest = dt;                                                          // splitting the step at the bends and at the stop
+    while (rest > 1e-12) {
+      const seg = u < -B ? -1 : u < B ? 0 : 1, a = -g * seg * Math.sin(ANG) - M.F / M.m;
+      const edge = seg < 0 ? -B : B, disc = w * w + 2 * a * (edge - u);
+      const tEdge = seg > 0 || disc < 0 ? Infinity : Math.abs(a) < 1e-12 ? (edge - u) / w : (Math.sqrt(disc) - w) / a;
+      const tStop = a < 0 ? w / -a : Infinity, h = Math.min(rest, tEdge, tStop), u1 = h === tEdge ? edge : u + w * h + a * h * h / 2;
+      if (vpohja === null && u < 0 && u1 >= 0) vpohja = Math.sqrt(w * w + 2 * a * -u);
+      u = u1; w = h === tStop ? 0 : w + a * h; rest -= h;
+      if (h === tStop) { running = false; done = true; h2 = geo(u, M.rata).y; return; }
+    }
+  }
   function step(M, dt) {                                                    // one RK4 step; the car moves to the right during a run
+    if (M.rata === 'suora') return stepStraight(M, dt);
     const acc = (uu) => -g * geo(uu, M.rata).sl - M.F / M.m;
     const k1u = w, k1w = acc(u), k2u = w + dt / 2 * k1w, k2w = acc(u + dt / 2 * k1u);
     const k3u = w + dt / 2 * k2w, k3w = acc(u + dt / 2 * k2u), k4u = w + dt * k3w, k4w = acc(u + dt * k3u);
