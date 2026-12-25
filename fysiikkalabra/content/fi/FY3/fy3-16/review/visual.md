@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 171bc57a3e0f071f
+CONTENT-HASH: 0845eec90da732c1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: fig-1…5 and 8…11 at 390, fig-row-1280, theory-1280-3, stage-herata-390; changed calculation (6285 J/K), summary bullets and exit answer rendered at 390. The changed Pohjatiedot item read from the diff only.
+- batch delta review: fig-1–5 and 8–11-390, fig-row-1280, stage-tutki-390-2–3 (the changed prompt).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
