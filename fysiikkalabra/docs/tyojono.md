@@ -130,7 +130,6 @@ Tehty: 83.1 (#1352), 83.3 (#1422), 83.4 (#1424; 83.3 ja 83.4 mainin git login mu
 ## 110. Korjauslista ja ulkoinen arvio (opettaja 2026-12-25, B 1029; työtapa `docs/audits/2026-12-25-korjauslista/README.md`)
 Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PROGRESS.md`) ja ulkoisen arvion 392 varmaa virhettä (`docs/audits/2026-12-25-ulkoinen-arvio/`). Yksi tekijä ja yksi PR kurssia kohti. **Mitään ei julkaista ennen opettajan lupaa.**
 - 110.0 Pohja: listat, tilataulukko, työtapa ja säännöt B 1027–1028. **Varattu: claude/korjauslista-pohja**
-- 110.P0 Yksitoista P0-korjausta omana pakettina (B 1030): katselmoinnit ja tarkistukset. **Varattu: claude/korjauslista-p0**
 - 110.1–110.8 FY1–FY8: P0 ensin, sitten kurssin muut FYn-kohdat, arvion varmat virheet, YO, KOE, LOPS ja QA kurssin osalta. **Varattu: claude/korjauslista-fy1 … claude/korjauslista-fy8**
 - 110.9 Yhteiset: PED, STYLE, UX-10…15, QA-01, -02 ja -06; vastausruutu, joka näyttää a-kohdan c-kohdan sijasta (fy3-14-L3-04); sisäiset merkinnät ja tavutusvihjeet (arvion kohdat 28–29). **Varattu: claude/korjauslista-yhteiset**
 - 110.10 Selaintestaus: SIM-01…10 ja UX-01…09. **Varattu: claude/korjauslista-selain**
