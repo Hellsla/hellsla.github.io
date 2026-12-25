@@ -428,6 +428,8 @@ Todennäköiset ongelmat, jotka muuttaisivat vastausta, avainta tai opetettavaa 
 
 ## Jaettuihin tiedostoihin
 
+- `scripts/round.py` `IMPORT_NAMES`: paketin `zxing-cpp` moduuli on `zxingcpp`; kierros pysähtyy virheellisesti "missing package" (kierretty istunnossa apumoduulilla).
+
 
 **Osa A**
 
