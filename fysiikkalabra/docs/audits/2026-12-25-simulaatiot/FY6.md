@@ -221,13 +221,13 @@ Testit: `tests/sims/fy6-<n>.json`. "Vanha koodi" = sama testi ajettuna korjausta
 
 | Kohta | Mitä muuttui | Testi | Vanha koodi | Kuvapari | Tila |
 |---|---|---|---|---|---|
-| P0 fy6-12: hiukkanen ja tasapotentiaaliviivat | `fy6-12/sim.js:138-151`: hiukkasen keskipiste on kohdassa, jonka potentiaali on laskettu $E_\text{p}/q$; hiukkanen ja jälki pienempiä, merkki viereen; `simState.Vkuva` | piirretty potentiaali = laskettu (protoni alussa, lennossa, kaukainen levy, elektroni) | hylätty (10,7 % ja 8,3 % virhe; lennon puoliväli 0,3 % läpäisi) | fy6-12-potentiaali-alussa, -lennossa, -puhelin | korjattu |
+| P0 fy6-12: hiukkanen ja tasapotentiaaliviivat | `fy6-12/sim.js`: $U$:n ja $0\,\text{V}$:n tasot, katkoviivat ja $d$-mitta levyjen sisäpinnoilla (levyt piirretään niiden ulkopuolelle); hiukkasen keskipiste lähtee sisäpinnalta ja piirretään levyn päälle; säde 9–10 ja merkki sisällä; `simState.Vkuva, py, r, yU, y0` | piirretty potentiaali = $E_\text{p}/q$ alussa, lennossa ja perillä, protoni ja elektroni, leveä ja puhelin (360 px); tasot sisäpinnoilla; säde 9–10 | hylätty (alkuperäinen koodi 10,7 % ja 8,3 % virhe; ensimmäinen korjaus 1bf650abe9: 9/11 uutta väitettä hylätty, lennon puolivälin kaksi läpäisi) | fy6-12-potentiaali-alussa, -lennossa, -puhelin, -elektroni | korjattu |
 | P0 fy6-13: eriste ilman kenttää | `fy6-13/sim.js:134-148`: kun $E = 0$, molekyylit piirretään polarisoitumattomina; `simState.polar` | polar = 0, kun $U_0 = 0$ ja purkamisen jälkeen | hylätty | fy6-13-eriste-ilman-kenttaa | korjattu |
 | P1 fy6-3: merkityt pisteet eri langoilta | `fy6-3/sim.js:24-25, 33`: piste kuuluu vain sille langalle ($l$, $A$), jolla se merkittiin | 1,00 m:n langan piste ei näy 2,00 m:n eikä toisen poikkipinnan kuvaajassa | hylätty | fy6-3-merkityt-pisteet | korjattu |
 | B 1035–1041 fy6-3: ominaiskäyrä piilossa kolmeen pisteeseen asti | `fy6-3/sim.js:219-226, 61`: haalea käyrä piirretään vasta, kun komponentilla on kolme merkittyä pistettä; `simState.curve` | 2 pistettä: piilossa; 3: näkyy; toinen komponentti ja *Tyhjennä*: piilossa | hylätty (4 väitettä; 5. on tilan tarkistus) | fy6-3-kayra-piilossa | korjattu |
 | P1 fy6-5: virtojen desimaalit | `fy6-5/sim.js:152-154`: kankaan $I_1$–$I_3$ kolmella desimaalilla kuten lukemissa | kankaan arvo = lukema | hylätty | fy6-5-virtojen-desimaalit | korjattu |
 | P1 fy6-6: kello asetusta vaihdettaessa | `fy6-6/sim.js:37-38`: $U$, $R_1$, $R_2$ tai kytkennän muutos nollaa ajan ja energian | aika ja energia 0 muutoksen jälkeen | hylätty (3 väitettä) | fy6-6-kello-vaihdossa | korjattu |
-| P1 fy6-10: lyhyt nuoli | `fy6-10/sim.js:117-118`: nollasta poikkeavan voiman nuoli on vähintään 9 yksikköä; ei uutta tekstiä. Pituus ei ole silloin verrannollinen (käyttöohjeen lause sanoo pituuden olevan verrannollinen) | nuoli näkyy, kun $F > 0$ | hylätty | fy6-10-lyhyt-nuoli | korjattu |
+| P1 fy6-10: lyhyt nuoli | `fy6-10/sim.js:117-118`: nollasta poikkeavan voiman nuoli on vähintään 9 yksikköä; ei uutta tekstiä. Pituus ei ole silloin verrannollinen (käyttöohje sanoo nyt, että hyvin pieni voima piirretään lyhimmän nuolen pituisena) | nuoli näkyy, kun $F > 0$ | hylätty | fy6-10-lyhyt-nuoli | korjattu |
 | P1 fy6-10: $r$-akselin nimi puhelimessa | `fy6-10/sim.js:212-214`: kapealla näytöllä akselin nimi nuolenkärjen yläpuolella | nimi ei ole nuolenkärjen päällä (294 px) | hylätty | fy6-10-r-akseli-puhelin | korjattu |
 | P1 fy6-11: pallo ja levyt puhelimessa | `fy6-11/sim.js:203-205`: pallon säde 7,5 ja ohuempi reunaviiva kapealla | pallo reunoineen mahtuu levyjen väliin | hylätty | fy6-11-pallo-puhelin | korjattu (pallo on pieni) |
 | P1 fy6-11: suuri voima | `fy6-11/sim.js:210-220`: nuolen mittakaava 0,3 → 0,2 yksikköä/µN, pituus enintään 140, kärki pienenee lyhyellä nuolella; `simState.tip` | nuolen kärki pysyy kankaalla | hylätty | fy6-11-suuri-voima | korjattu; pitkä nuoli kulkee yhä levyn ja johdon yli |
@@ -379,6 +379,19 @@ Vain aloitus muuttui, muu palaute on ennallaan. Paikka: luku, aktiviteetti, vaih
 - ”Teoria tukee”, ”Taulukon laskut tukevat”, ”Laskut tukevat” (fy6-7, -15, -16) eivät ole simulaation lukemia, joten niitä ei muutettu. Myös ”näyttävät päinvastaista” ja ”poikkeavat tästä” jäivät.
 - ”tukevat tätä” vaihdettiin samoin kuin ”vahvistavat”: päätös nimeää ”kumoavat/vahvistavat”, ja raportin P2-rivi mainitsee myös ”tukee”. Tämä on tulkinta.
 - ”mittaus” jäi, kun se tarkoittaa toimintoa tai painiketta (*Mittaa*, *Kirjaa mittaus*, mittauksen kesto).
-- fy6-3: käyrä lasketaan komponenttikohtaisesti (langalla mitkä tahansa kolme pistettä). Käyttöliittymän selite ”Vaalea käyrä on komponentin ominaiskäyrä” (`lang/`) ja laskennan selitys eivät kerro kolmen pisteen ehtoa, eikä käyttöohje sano, että pisteet ovat lankakohtaisia. Niihin ei koskettu.
+- fy6-3: käyrä lasketaan komponenttikohtaisesti (langalla mitkä tahansa kolme pistettä). Käyttöliittymän selite ”Vaalea käyrä on komponentin ominaiskäyrä” (`lang/`) ja laskennan selitys eivät kerro kolmen pisteen ehtoa (käyttöohje kertoo), eikä käyttöohje sano, että pisteet ovat lankakohtaisia. Niihin ei koskettu.
 - Simulaatioiden esikatselukuvat (`assets/shared/sim-esikatselu/fy6-3, 5, 6, 9–13.webp` ja `manifest.json`) otettiin uudelleen, koska `sim_esikatselu.py check` vaatii sen. Pohjahaarassa on lisäksi 12 muun kurssin vanhentunutta kuvaa; niihin ei koskettu.
 - Sisällön muutokset vanhentavat lukujen arvioinnit (inquiry.json muuttui).
+
+#### Käyttöohjeiden lisäykset (koordinaattorin tarkistus)
+
+Vain mainittu virke lisättiin; muu käyttöohje on ennallaan. NYT ja UUSI alkavat lisäystä edeltävästä virkkeestä.
+
+| Paikka | NYT | UUSI |
+|---|---|---|
+| fy6-3 simulaatio, Käyttöohje (Suomi) | *Tyhjennä kuvaaja* poistaa ne. | *Tyhjennä kuvaaja* poistaa ne. Käyrä tulee näkyviin, kun olet merkinnyt kolme pistettä. |
+| fy6-3 simulaatio, Käyttöohje (Selkosuomi) | *Tyhjennä kuvaaja* poistaa ne. | *Tyhjennä kuvaaja* poistaa ne. Käyrä tulee näkyviin, kun olet merkinnyt kolme pistettä. |
+| fy6-3 simulaatio, Käyttöohje (Englanti) | *Clear graph* removes them. | *Clear graph* removes them. The curve appears when you have marked three points. |
+| fy6-10 simulaatio, Käyttöohje (Suomi) | hyvin pitkä nuoli on katkaistu. | hyvin pitkä nuoli on katkaistu. Hyvin pieni voima piirretään lyhimmän nuolen pituisena. |
+| fy6-10 simulaatio, Käyttöohje (Selkosuomi) | Hyvin pitkä nuoli on katkaistu. | Hyvin pitkä nuoli on katkaistu. Hyvin pieni voima piirretään lyhimmän nuolen pituisena. |
+| fy6-10 simulaatio, Käyttöohje (Englanti) | a very long arrow is cut short. | a very long arrow is cut short. A very small force is drawn at the length of the shortest arrow. |
