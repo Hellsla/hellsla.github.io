@@ -207,7 +207,7 @@
       ],
       "answer": 0.1062,
       "unit": "N",
-      "tolerance": 0.03,
+      "tolerance": 0.05,
       "fbd": "equations",
       "data": {
         "caption": "Speed of a dropped foam ball",

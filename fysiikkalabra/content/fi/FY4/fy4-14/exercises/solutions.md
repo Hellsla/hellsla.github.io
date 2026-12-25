@@ -233,7 +233,7 @@ v alas
 **Muunnokset:** Massa on kilogrammoina ja voima newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Sigma F = 60{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 - 1500\,\text{N} = 588{,}6\,\text{N} - 1500\,\text{N} = -911{,}4\,\text{N}$
 **Vastaus:** $911\,\text{N}$ ylöspäin (miinusmerkki kertoo suunnan, kun positiivinen suunta on alas), kolme merkitsevää numeroa kuten massassa $60{,}0\,\text{kg}$.
-**Järkevyys:** Ilmanvastus $1500\,\text{N}$ on noin $2{,}5$-kertainen paino $588{,}6\,\text{N}$, joten ylöspäin jää noin $1{,}5$ painon verran eli noin $900\,\text{N}$. Hyppääjä hidastuu mutta liikkuu yhä alas.
+**Järkevyys:** Ilmanvastus $1500\,\text{N}$ on noin $2{,}5$ kertaa painon $588{,}6\,\text{N}$ suuruinen, joten ylöspäin jää noin $1{,}5$ painon verran eli noin $900\,\text{N}$. Hyppääjä hidastuu mutta liikkuu yhä alas.
 
 ## fy4-14-L2-05
 **Annettu:** $m = 20{,}0\,\text{g}$; taulukosta $v_1 = 3{,}35\,\text{m/s}$ hetkellä $t_1 = 0{,}40\,\text{s}$ ja $v_2 = 5{,}15\,\text{m/s}$ hetkellä $t_2 = 0{,}80\,\text{s}$; $g = 9{,}81\,\text{m/s}^2$
@@ -249,7 +249,7 @@ a alas
 **Kaava:** $a = \dfrac{v_2 - v_1}{t_2 - t_1}$. Newtonin toinen laki: $\Sigma F = ma$, ja $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, joten $mg - F_\text{v} = ma$ ja $F_\text{v} = mg - ma = m(g - a)$
 **Muunnokset:** $m = 20{,}0\,\text{g} = 20{,}0 \cdot 10^{-3}\,\text{kg} = 0{,}0200\,\text{kg}$
 **Sijoitus:** $a = \dfrac{5{,}15\,\text{m/s} - 3{,}35\,\text{m/s}}{0{,}80\,\text{s} - 0{,}40\,\text{s}} = 4{,}50\,\text{m/s}^2$ ja $$\begin{aligned} &F_\text{v} \\ &= 0{,}0200\,\text{kg}\cdot(9{,}81\,\text{m/s}^2 \\ &- 4{,}50\,\text{m/s}^2) \\ &= 0{,}0200\,\text{kg}\cdot 5{,}31\,\text{m/s}^2 \\ &= 0{,}1062\,\text{N} \end{aligned}$$
-**Vastaus:** $0{,}106\,\text{N}$ ylöspäin, kolme merkitsevää numeroa kuten massassa $20{,}0\,\text{g}$ ja nopeuksissa.
+**Vastaus:** $0{,}11\,\text{N}$ ylöspäin, kaksi merkitsevää numeroa, koska kulmakerroin saadaan $0{,}40\,\text{s}$:n aikavälistä.
 **Järkevyys:** Pallon paino on $$\begin{aligned} &0{,}0200\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\ &= 0{,}196\,\text{N} \end{aligned}$$, ja ilmanvastus $0{,}106\,\text{N}$ on noin puolet siitä. Kiihtyvyys $4{,}50\,\text{m/s}^2$ on noin puolet putoamiskiihtyvyydestä, kuten pitää. Taulukon lopussa nopeus on lähes vakio, $5{,}8\,\text{m/s}$, jolloin ilmanvastus on lähellä painoa $0{,}196\,\text{N}$.
 
 ## fy4-14-L2-06
@@ -292,7 +292,7 @@ v alas
 **Kaava:** $a = \dfrac{v_2 - v_1}{t_2 - t_1}$. Newtonin toinen laki: $\Sigma F = ma$, ja $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, joten $mg - F_\text{v} = ma$ ja $F_\text{v} = mg - ma = m(g - a)$. Lopussa $a = 0$, joten $\Sigma F = 0$ ja $F_\text{v} = mg$.
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$, ajat sekunteina ja massa kilogrammoina, joten muunnoksia ei tarvita.
 **Sijoitus:** a) $a = \dfrac{15{,}5\,\text{m/s} - 33{,}0\,\text{m/s}}{1{,}5\,\text{s} - 0{,}5\,\text{s}} = -17{,}5\,\text{m/s}^2$ ja $$\begin{aligned} &F_\text{v} \\ &= 82{,}0\,\text{kg}\cdot(9{,}81\,\text{m/s}^2 \\ &+ 17{,}5\,\text{m/s}^2) \\ &= 82{,}0\,\text{kg}\cdot 27{,}31\,\text{m/s}^2 \\ &= 2239{,}42\,\text{N} \end{aligned}$$. b) $mg = 82{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 804{,}42\,\text{N}$, joten $F_\text{v} : mg = 2239{,}42\,\text{N} : 804{,}42\,\text{N} = 2{,}78$. c) $F_\text{v} = mg = 804{,}42\,\text{N}$.
-**Vastaus:** a) $2240\,\text{N}$ ylöspäin, kolme merkitsevää numeroa kuten massassa $82{,}0\,\text{kg}$. b) Ilmanvastus on noin $2{,}8$-kertainen paino. Kokonaisvoima $\Sigma F = mg - F_\text{v} = -1435\,\text{N}$ osoittaa ylös, koska kiihtyvyys on ylös. Hyppääjä ei nouse, koska kokonaisvoima pienentää vain alaspäin suuntautuvaa nopeutta: nopeus on kaikissa taulukon kohdissa positiivinen alas. c) Ilmanvastus on noin $804\,\text{N}$, painon suuruinen. Nopeus pysyy vakiona, koska paino ja ilmanvastus kumoavat toisensa ja kokonaisvoima on nolla.
+**Vastaus:** a) $2{,}2\,\text{kN}$ ylöspäin, kaksi merkitsevää numeroa, koska kiihtyvyys saadaan $1{,}0\,\text{s}$:n aikavälistä. b) Ilmanvastus on noin $2{,}8$ kertaa painon $804\,\text{N}$ suuruinen. Kokonaisvoima $\Sigma F = mg - F_\text{v} = -1435\,\text{N}$ osoittaa ylös, koska kiihtyvyys on ylös. Hyppääjä ei nouse, koska kokonaisvoima pienentää vain alaspäin suuntautuvaa nopeutta: nopeus on kaikissa taulukon kohdissa positiivinen alas. c) Ilmanvastus on noin $804\,\text{N}$, painon suuruinen. Nopeus pysyy vakiona, koska paino ja ilmanvastus kumoavat toisensa ja kokonaisvoima on nolla.
 **Järkevyys:** Ilmanvastus on kolmisen kertaa paino, joten kokonaisvoima on noin kaksi painoa ylöspäin ja kiihtyvyys noin $2g \approx 20\,\text{m/s}^2$. Laskettu $17{,}5\,\text{m/s}^2$ on tätä lähellä. Kun nopeus pienenee, ilmanvastus pienenee, kiihtyvyys lähestyy nollaa ja nopeus tasaantuu, kuten taulukon loppu näyttää.
 
 ## fy4-14-L3-05
@@ -327,7 +327,7 @@ $$\begin{aligned} &G = mg \\ &= 0{,}270\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \e
 ## fy4-14-L2-08
 **Annettu:** $m = 75{,}0\,\text{kg}$; kuvaajasta pisteet $(6{,}0\,\text{s};\, 40{,}4\,\text{m/s})$ ja $(10{,}0\,\text{s};\, 46{,}4\,\text{m/s})$; $g = 9{,}81\,\text{m/s}^2$; positiivinen suunta alas
 **Kysytty:** a) ilmanvastus $F_\text{v}$ hetkellä $t = 8{,}0\,\text{s}$ yksikössä $\text{N}$; b) ilmanvastus prosentteina painosta sekä nopeuden raja-arvo ja ilmanvastus silloin
-**Periaate:** Kiihtyvyys on $(t,v)$-kuvaajan kulmakerroin. Hetken $8{,}0\,\text{s}$ molemmin puolin olevat pisteet antavat kiihtyvyyden keskimäärin tällä välillä, ja se on hyvä arvio kiihtyvyydestä välin keskellä, koska käyrä on siinä lähes suora. Hyppääjään vaikuttavat vain paino ja ilmanvastus, joten Newtonin toinen laki antaa ilmanvastuksen.
+**Periaate:** Kiihtyvyys on $(t,v)$-kuvaajan kulmakerroin. Pisteet $6{,}0\,\text{s}$ ja $10{,}0\,\text{s}$ ovat yhtä kaukana hetkestä $8{,}0\,\text{s}$ sen molemmin puolin, joten niiden välinen keskikiihtyvyys on arvio kiihtyvyydestä tällä hetkellä. Hyppääjään vaikuttavat vain paino ja ilmanvastus, joten Newtonin toinen laki antaa ilmanvastuksen.
 **Voimakuvio:** Hyppääjä suorakulmiona, positiivinen suunta alas. Paino $\overline{G}$ keskipisteestä alas ja ilmanvastus $\overline{F}_\text{v}$ alhaalta ylös alapintaan asti, painoa lyhyempänä, koska nopeus kasvaa vielä.
 ```voimakuvio
 G 735,8
@@ -339,8 +339,8 @@ v alas
 **Kaava:** $a = \dfrac{v_2 - v_1}{t_2 - t_1}$. Newtonin toinen laki: $\Sigma F = ma$, ja $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, joten $mg - F_\text{v} = ma$ ja $F_\text{v} = mg - ma = m(g - a)$
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$, ajat sekunteina ja massa kilogrammoina, joten muunnoksia ei tarvita.
 **Sijoitus:** a) $a = \dfrac{46{,}4\,\text{m/s} - 40{,}4\,\text{m/s}}{10{,}0\,\text{s} - 6{,}0\,\text{s}} = 1{,}50\,\text{m/s}^2$ ja $$\begin{aligned} &F_\text{v} \\ &= 75{,}0\,\text{kg} \cdot (9{,}81\,\text{m/s}^2 \\ &- 1{,}50\,\text{m/s}^2) \\ &= 75{,}0\,\text{kg} \cdot 8{,}31\,\text{m/s}^2 \\ &= 623{,}25\,\text{N} \end{aligned}$$. b) Paino $G = mg = 75{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 735{,}75\,\text{N}$, joten $\dfrac{F_\text{v}}{G} = \dfrac{623{,}25\,\text{N}}{735{,}75\,\text{N}} = 0{,}847$
-**Vastaus:** a) $F_\text{v} \approx 623\,\text{N}$ ylöspäin, kolme merkitsevää numeroa kuten massassa $75{,}0\,\text{kg}$. b) Ilmanvastus on noin $85\,\%$ painosta. Kuvaajan pisteet tasaantuvat lähelle arvoa $48\,\text{m/s}$: viimeisellä kahden sekunnin välillä nopeus kasvaa enää $0{,}9\,\text{m/s}$. Kun nopeus ei enää muutu, kiihtyvyys on nolla, joten kokonaisvoima on nolla ja ilmanvastus on yhtä suuri kuin paino, noin $736\,\text{N}$.
-**Järkevyys:** Paino on noin $736\,\text{N}$, ja ilmanvastus $623\,\text{N}$ on sitä pienempi, kuten pitää, kun hyppääjä vielä kiihtyy alas.
+**Vastaus:** a) $F_\text{v} \approx 620\,\text{N}$ ylöspäin. Kuvaajasta saatu kiihtyvyys $1{,}5\,\text{m/s}^2$ on kahden numeron arvio, joten myös voima on arvio. b) Ilmanvastus on noin $85\,\%$ painosta. Kuvaajan pisteet tasaantuvat lähelle arvoa $48\,\text{m/s}$: viimeisellä kahden sekunnin välillä nopeus kasvaa enää $0{,}9\,\text{m/s}$. Kun nopeus ei enää muutu, kiihtyvyys on nolla, joten kokonaisvoima on nolla ja ilmanvastus on yhtä suuri kuin paino, noin $736\,\text{N}$.
+**Järkevyys:** Paino on noin $736\,\text{N}$, ja ilmanvastus noin $620\,\text{N}$ on sitä pienempi, kuten pitää, kun hyppääjä vielä kiihtyy alas.
 
 Kiihtyvyys $1{,}5\,\text{m/s}^2$ on selvästi pienempi kuin $g$, mutta ei vielä nolla, joten ilmanvastus on painoa hieman pienempi.
 
