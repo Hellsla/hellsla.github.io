@@ -130,7 +130,7 @@ The distance is $10\,\text{m}$ for the first time before the meeting and for the
 ## fy4-12-L1-06
 **Find:** what the intersection point of the $(t,v)$ graphs tells.
 **Principle:** A point of a $(t,v)$ graph tells the velocity of the object at the moment $t$. When two graphs intersect, both objects have the same velocity at that moment. The position is determined by all the earlier motion, that is, by the area under the velocity graph, not by a single value of the velocity.
-**Model answer:** The velocities of the cars are equal at the moment $4.0\,\text{s}$, but the positions may differ. A meeting cannot be read from this graph, because that needs a $(t,x)$ graph or a comparison of the position functions.
+**Model answer:** The velocities of the cars are equal at the moment $4.0\,\text{s}$, but the positions may differ. A meeting cannot be read from this graph, because the intersection is not a meeting. From velocity graphs a meeting can only be deduced from the areas and the starting positions.
 
 The claim that the cars are at the same place mixes up velocity and position. The claim of the same distance travelled does not hold, because the distance is an area and not a single value.
 
@@ -186,7 +186,7 @@ Then the car is at the place $4.0\,\text{m}$ and the cyclist at the place $20\,\
 **Formula:** A moves uniformly, $x_\text{A} = v_\text{A}\,t$, and B starts from rest with uniform acceleration, $x_\text{B} = \tfrac12\,a_\text{B}\,t^2$. The distance is $s = x_\text{A} - x_\text{B} = v_\text{A}\,t - \tfrac12\,a_\text{B}\,t^2$. It is greatest when the velocities are equal: $v_\text{A} = a_\text{B}\,t$, that is, $t = \dfrac{v_\text{A}}{a_\text{B}}$. Then $\tfrac12\,a_\text{B}\,t^2 = \tfrac12\,v_\text{A}\,t$, so $s_\text{max} = \tfrac12\,t\,v_\text{A}$, which is the area of the triangle between the graphs
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $t = \dfrac{v_\text{A}}{a_\text{B}} = \dfrac{12.0\,\text{m/s}}{2.0\,\text{m/s}^2} = 6.0\,\text{s}$ and $s_\text{max} = \tfrac12 \cdot 6.0\,\text{s} \cdot 12.0\,\text{m/s} = 36\,\text{m}$
-**Answer:** The greatest distance is $36\,\text{m}$, and it is at the moment $6.0\,\text{s}$. Two significant figures like the velocities.
+**Answer:** The greatest distance is $36\,\text{m}$, and it is at the moment $6.0\,\text{s}$. Two significant figures like the time $6.0\,\text{s}$ and the acceleration $2.0\,\text{m/s}^2$.
 **Reasonableness:** From the difference of the positions: A is at the place $12.0\,\text{m/s} \cdot 6.0\,\text{s} = 72\,\text{m}$ and B at the place $$\begin{aligned} &\tfrac12 \cdot 2.0\,\text{m/s}^2 \cdot (6.0\,\text{s})^2 \\ &= 36\,\text{m} \end{aligned}$$, so the difference is $36\,\text{m}$. At the moments $4.0\,\text{s}$ and $8.0\,\text{s}$ the difference is $32\,\text{m}$ in both, so $36\,\text{m}$ is the greatest.
 
 ## fy4-12-L2-08
@@ -260,7 +260,7 @@ Finally the velocity of the car is compared with the limit to see whether the mo
 $\tau = \dfrac{6.0\,\text{m/s} + 8.49\,\text{m/s}}{2.0\,\text{m/s}^2} = 7.24\,\text{s}$,
 $t = \tau + t_0 = 7.24\,\text{s} + 1.5\,\text{s} = 8.74\,\text{s}$.
 Place of passing:
-$x = v\,t = 6.0\,\text{m/s} \cdot 8.74\,\text{s} = 52.4\,\text{m}$.
+$x = v\,t = 6.0\,\text{m/s} \cdot 8.74\,\text{s} = 52.5\,\text{m}$.
 Velocity of the car at the passing: $v_\text{car} = a\,\tau = 2.0\,\text{m/s}^2 \cdot 7.24\,\text{s} = 14.5\,\text{m/s}$.
 **Answer:** The car passes the cyclist about $52\,\text{m}$ from the stop line, at the moment $t = 8.7\,\text{s}$; two significant figures like the velocity and the acceleration. The velocity of the car is then $14.5\,\text{m/s} \approx 52\,\text{km/h}$, which exceeds the limit $40\,\text{km/h}$. So the model does not obey the limit.
 **Model answer on the effect of the limit:** The model assumes that the car accelerates all the time with the same acceleration.
@@ -268,4 +268,4 @@ Velocity of the car at the passing: $v_\text{car} = a\,\tau = 2.0\,\text{m/s}^2 
 The limit $11.1\,\text{m/s}$ is reached already $5.6\,\text{s}$ after the start, before the calculated moment of passing, so the acceleration would end and the car would drive at a constant velocity.
 
 Then the passing would happen later and farther than the calculated $52\,\text{m}$, but the car is still faster than the cyclist ($11.1\,\text{m/s} > 6.0\,\text{m/s}$), so it finally passes.
-**Reasonableness:** The car has moved $$\begin{aligned} &\tfrac12 \cdot 2.0\,\text{m/s}^2 \cdot (7.24\,\text{s})^2 \\ &= 52.4\,\text{m} \end{aligned}$$, the same as the position of the cyclist, so the positions agree. The velocity of the car $14.5\,\text{m/s}$ is greater than that of the cyclist $6.0\,\text{m/s}$, as it should be at a passing.
+**Reasonableness:** The car has moved $$\begin{aligned} &\tfrac12 \cdot 2.0\,\text{m/s}^2 \cdot (7.24\,\text{s})^2 \\ &= 52.5\,\text{m} \end{aligned}$$, the same as the position of the cyclist, so the positions agree. The velocity of the car $14.5\,\text{m/s}$ is greater than that of the cyclist $6.0\,\text{m/s}$, as it should be at a passing.

@@ -26,7 +26,7 @@
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, ja $\text{m/s}^2 \cdot \text{s}^2 = \text{m}$. Muunnoksia ei tarvita.
 **Sijoitus:** $x = \tfrac12 \cdot 3{,}0\,\text{m/s}^2 \cdot (4{,}0\,\text{s})^2 = \tfrac12 \cdot 3{,}0\,\text{m/s}^2 \cdot 16\,\text{s}^2 = 24\,\text{m}$
 **Vastaus:** $24\,\text{m}$. Vastauksessa on kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Oletetaan, että auto kulkisi koko ajan loppunopeudellaan $3{,}0\,\text{m/s}^2 \cdot 4{,}0\,\text{s} = 12\,\text{m/s}$. Silloin se etenisi $48\,\text{m}$. Kiihtyvässä liikkeessä keskinopeus on puolet loppunopeudesta. Siksi matka on puolet siitä eli $24\,\text{m}$.
+**Järkevyys:** Oletetaan, että auto kulkisi koko ajan loppunopeudellaan $3{,}0\,\text{m/s}^2 \cdot 4{,}0\,\text{s} = 12\,\text{m/s}$. Silloin se etenisi $48\,\text{m}$. Levosta lähtevässä tasaisesti kiihtyvässä liikkeessä keskinopeus on puolet loppunopeudesta. Siksi matka on puolet siitä eli $24\,\text{m}$.
 
 ## fy4-12-L1-04
 **Annettu:** kuvaaja kärryjen paikoista: kärry A lähtee paikasta $0$ ja kärry B paikasta $40\,\text{m}$
@@ -126,7 +126,7 @@ Siksi ne kulkevat toisiaan kohti ja leikkaavat. Leikkauspiste kertoo hetken ja p
 ## fy4-12-L1-06
 **Kysytty:** mitä $(t,v)$-kuvaajien leikkauspiste kertoo.
 **Periaate:** $(t,v)$-kuvaajan piste kertoo kappaleen nopeuden hetkellä $t$. Kun kaksi kuvaajaa leikkaa, kummallakin kappaleella on silloin sama nopeus. Paikan määrää koko aiempi liike, eli nopeuskuvaajan alle jäävä pinta-ala. Yksi nopeuden arvo ei riitä.
-**Mallivastaus:** Autojen nopeudet ovat hetkellä $4{,}0\,\text{s}$ yhtä suuret, mutta paikat voivat olla eri. Kohtaamista ei voi lukea tästä kuvaajasta. Siihen tarvitaan $(t,x)$-kuvaaja tai paikkafunktioiden vertailu. Väite, että autot ovat samassa paikassa, sekoittaa nopeuden ja paikan. Väite samasta matkasta ei päde, koska matka on pinta-ala eikä yksi arvo.
+**Mallivastaus:** Autojen nopeudet ovat hetkellä $4{,}0\,\text{s}$ yhtä suuret, mutta paikat voivat olla eri. Kohtaamista ei voi lukea tästä kuvaajasta. Leikkauspiste ei ole kohtaaminen. Nopeuskuvaajista kohtaamisen voi päätellä vain pinta-alojen ja lähtöpaikkojen avulla. Väite, että autot ovat samassa paikassa, sekoittaa nopeuden ja paikan. Väite samasta matkasta ei päde, koska matka on pinta-ala eikä yksi arvo.
 
 Väite samoista kiihtyvyyksistä ei päde, koska kiihtyvyys on kulmakerroin. Leikkaavilla viivoilla kulmakertoimet ovat erilaiset.
 **Kuvaajan lukeminen:** Vaaka-akselilla on aika ja pystyakselilla nopeus. Leikkauspisteen pystykoordinaatti on kummankin auton yhteinen nopeus. Vaakakoordinaatti on hetki $4{,}0\,\text{s}$.
@@ -176,7 +176,7 @@ Väite samoista kiihtyvyyksistä ei päde, koska kiihtyvyys on kulmakerroin. Lei
 **Kaava:** A etenee tasaisesti, $x_\text{A} = v_\text{A}\,t$. B lähtee levosta ja kiihtyy tasaisesti, $x_\text{B} = \tfrac12\,a_\text{B}\,t^2$. Välimatka on $s = x_\text{A} - x_\text{B} = v_\text{A}\,t - \tfrac12\,a_\text{B}\,t^2$. Se on suurimmillaan, kun nopeudet ovat yhtä suuret: $v_\text{A} = a_\text{B}\,t$, eli $t = \dfrac{v_\text{A}}{a_\text{B}}$. Silloin $\tfrac12\,a_\text{B}\,t^2 = \tfrac12\,v_\text{A}\,t$, joten $s_\text{max} = \tfrac12\,t\,v_\text{A}$. Tämä on kuvaajien välisen kolmion pinta-ala
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $t = \dfrac{v_\text{A}}{a_\text{B}} = \dfrac{12{,}0\,\text{m/s}}{2{,}0\,\text{m/s}^2} = 6{,}0\,\text{s}$ ja $s_\text{max} = \tfrac12 \cdot 6{,}0\,\text{s} \cdot 12{,}0\,\text{m/s} = 36\,\text{m}$
-**Vastaus:** Suurin välimatka on $36\,\text{m}$, ja se on hetkellä $6{,}0\,\text{s}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeuksissa.
+**Vastaus:** Suurin välimatka on $36\,\text{m}$, ja se on hetkellä $6{,}0\,\text{s}$. Vastauksessa on kaksi merkitsevää numeroa kuten ajassa $6{,}0\,\text{s}$ ja kiihtyvyydessä $2{,}0\,\text{m/s}^2$.
 **Järkevyys:** Paikkojen erotuksesta: A on paikassa $12{,}0\,\text{m/s} \cdot 6{,}0\,\text{s} = 72\,\text{m}$. B on paikassa $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (6{,}0\,\text{s})^2 \\ &= 36\,\text{m} \end{aligned}$$. Ero on siis $36\,\text{m}$. Hetkillä $4{,}0\,\text{s}$ ja $8{,}0\,\text{s}$ ero on kummallakin $32\,\text{m}$, joten $36\,\text{m}$ on suurin.
 
 ## fy4-12-L2-08
@@ -238,8 +238,8 @@ Loppunopeus: $v = 20\,\text{m/s} + 1{,}5\,\text{m/s}^2 \cdot 6{,}0\,\text{s} = 2
 $\tau = \dfrac{6{,}0\,\text{m/s} + 8{,}49\,\text{m/s}}{2{,}0\,\text{m/s}^2} = 7{,}24\,\text{s}$,
 $t = \tau + t_0 = 7{,}24\,\text{s} + 1{,}5\,\text{s} = 8{,}74\,\text{s}$.
 Ohituspaikka:
-$x = v\,t = 6{,}0\,\text{m/s} \cdot 8{,}74\,\text{s} = 52{,}4\,\text{m}$.
+$x = v\,t = 6{,}0\,\text{m/s} \cdot 8{,}74\,\text{s} = 52{,}5\,\text{m}$.
 Auton nopeus ohituksessa: $v_\text{A} = a\,\tau = 2{,}0\,\text{m/s}^2 \cdot 7{,}24\,\text{s} = 14{,}5\,\text{m/s}$.
 **Vastaus:** Auto ohittaa pyöräilijän noin $52\,\text{m}$ päässä pysäytysviivasta, hetkellä $t = 8{,}7\,\text{s}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa ja kiihtyvyydessä. Auton nopeus on silloin $14{,}5\,\text{m/s} \approx 52\,\text{km/h}$. Se ylittää rajoituksen $40\,\text{km/h}$. Malli ei siis noudata rajoitusta.
 **Mallivastaus rajoituksen vaikutuksesta:** Malli olettaa, että auto kiihtyy koko ajan samalla kiihtyvyydellä. Rajoitus $11{,}1\,\text{m/s}$ saavutetaan jo $5{,}6\,\text{s}$ kuluttua lähdöstä, ennen laskettua ohitushetkeä. Silloin kiihdytys loppuisi ja auto ajaisi tasaisella nopeudella. Ohitus tapahtuisi myöhemmin ja kauempana kuin laskettu $52\,\text{m}$. Auto on silti pyöräilijää nopeampi ($11{,}1\,\text{m/s} > 6{,}0\,\text{m/s}$), joten se ohittaa lopulta.
-**Järkevyys:** Auto on liikkunut $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (7{,}24\,\text{s})^2 \\ &= 52{,}4\,\text{m} \end{aligned}$$. Se on sama kuin pyöräilijän paikka, joten paikat täsmäävät. Auton nopeus $14{,}5\,\text{m/s}$ on suurempi kuin pyöräilijän $6{,}0\,\text{m/s}$, kuten ohituksessa pitää.
+**Järkevyys:** Auto on liikkunut $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (7{,}24\,\text{s})^2 \\ &= 52{,}5\,\text{m} \end{aligned}$$. Se on sama kuin pyöräilijän paikka, joten paikat täsmäävät. Auton nopeus $14{,}5\,\text{m/s}$ on suurempi kuin pyöräilijän $6{,}0\,\text{m/s}$, kuten ohituksessa pitää.
