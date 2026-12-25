@@ -64,7 +64,7 @@
         {
           "text": "The hot water heats more.",
           "correct": true,
-          "feedback": "This is just what happens in the model: the hot water raises the water in the calorimeter to $44.0\\,{}^\\circ\\text{C}$ and gives out about $30\\,\\text{kJ}$, the sand only to $26.8\\,{}^\\circ\\text{C}$ and gives out about $8.5\\,\\text{kJ}$. The heat capacity of the object, $C = cm$, is $838\\,\\text{J/K}$ for the water and $160\\,\\text{J/K}$ for the sand."
+          "feedback": "This is exactly what happens in the model: the hot water raises the water in the calorimeter to $44.0\\,{}^\\circ\\text{C}$ and gives out about $30\\,\\text{kJ}$, the sand only to $26.8\\,{}^\\circ\\text{C}$ and gives out about $8.5\\,\\text{kJ}$. The heat capacity of the object, $C = cm$, is $838\\,\\text{J/K}$ for the water and $160\\,\\text{J/K}$ for the sand."
         },
         {
           "text": "The sand heats more, because sand heats up easily and therefore stores a lot of heat.",
@@ -91,7 +91,7 @@
         {
           "text": "Below $55\\,{}^\\circ\\text{C}$, closer to the temperature of the cold water.",
           "correct": true,
-          "feedback": "This is just what happens in the model: the final temperature is $40.0\\,{}^\\circ\\text{C}$. The hot water cools by $50\\,\\text{K}$ and the cold water warms by only $20\\,\\text{K}$, because there is 2.5 times as much cold water. When there is $0.50\\,\\text{kg}$ of hot water, the result is $55.0\\,{}^\\circ\\text{C}$, and when there is $0.80\\,\\text{kg}$, $63.1\\,{}^\\circ\\text{C}$."
+          "feedback": "This is exactly what happens in the model: the final temperature is $40.0\\,{}^\\circ\\text{C}$. The hot water cools by $50\\,\\text{K}$ and the cold water warms by only $20\\,\\text{K}$, because there is 2.5 times as much cold water. When there is $0.50\\,\\text{kg}$ of hot water, the result is $55.0\\,{}^\\circ\\text{C}$, and when there is $0.80\\,\\text{kg}$, $63.1\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "Above $55\\,{}^\\circ\\text{C}$, because the hot water is the active party that heats the cold.",

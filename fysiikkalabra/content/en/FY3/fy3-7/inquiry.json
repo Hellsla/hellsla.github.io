@@ -62,7 +62,7 @@
           "text": "The temperature stays at $100\\,{}^\\circ\\text{C}$, but the water boils away in half the time.",
           "figure": "fy3-7/opt-half",
           "correct": true,
-          "feedback": "This is just what happens in the model: the duration of boiling halves from $1130\\,\\text{s}$ to $565\\,\\text{s}$, and in the animation the horizontal part is at $100\\,{}^\\circ\\text{C}$ for both powers. Vaporising always needs the same energy, and double the power transfers it in half the time."
+          "feedback": "This is exactly what happens in the model: the duration of boiling halves from $1130\\,\\text{s}$ to $565\\,\\text{s}$, and in the animation the horizontal part is at $100\\,{}^\\circ\\text{C}$ for both powers. Vaporising always needs the same energy, and double the power transfers it in half the time."
         },
         {
           "text": "The temperature stays at $100\\,{}^\\circ\\text{C}$, and boiling lasts just as long, because there is the same amount of water.",
@@ -95,7 +95,7 @@
         {
           "text": "Boiling lasts about seven times as long, and the ratio is the same for both masses.",
           "correct": true,
-          "feedback": "This is just what happens in the model: for $0.25\\,\\text{kg}$ the durations are about $84\\,\\text{s}$ and $565\\,\\text{s}$, and for $0.50\\,\\text{kg}$ $167\\,\\text{s}$ and $1130\\,\\text{s}$. Both durations double with the mass, so the ratio stays at about 6.8. Every kilogram always needs the same energy to melt and to vaporise."
+          "feedback": "This is exactly what happens in the model: for $0.25\\,\\text{kg}$ the durations are about $84\\,\\text{s}$ and $565\\,\\text{s}$, and for $0.50\\,\\text{kg}$ $167\\,\\text{s}$ and $1130\\,\\text{s}$. Both durations double with the mass, so the ratio stays at about 6.8. Every kilogram always needs the same energy to melt and to vaporise."
         },
         {
           "text": "Boiling lasts longer, and the ratio of the boiling time to the melting time grows as the mass grows.",

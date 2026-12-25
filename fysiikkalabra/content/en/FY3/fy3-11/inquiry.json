@@ -65,7 +65,7 @@
         {
           "text": "$W_\\text{g} = 300\\,\\text{J}$",
           "correct": true,
-          "feedback": "This is just what happens in the model: when the quantity of heat $Q = 750\\,\\text{J}$ takes the volume from $1.0\\,\\textsf{l}$ to $2.5\\,\\textsf{l}$, the model gives $W_\\text{g} = 300\\,\\text{J}$. The orange rectangle in the $(V, p)$ graph is $200\\,\\text{kPa}$ high and $1.5\\,\\textsf{l}$ wide: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0.0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
+          "feedback": "This is exactly what happens in the model: when the quantity of heat $Q = 750\\,\\text{J}$ takes the volume from $1.0\\,\\textsf{l}$ to $2.5\\,\\textsf{l}$, the model gives $W_\\text{g} = 300\\,\\text{J}$. The orange rectangle in the $(V, p)$ graph is $200\\,\\text{kPa}$ high and $1.5\\,\\textsf{l}$ wide: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0.0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
         },
         {
           "text": "$W_\\text{g} = 500\\,\\text{J}$",
@@ -164,12 +164,12 @@
       "choices": [
         {
           "text": "Aino: Yes. If the piston is pressed straight back down at the same pressure, the heat that went into internal energy comes back and the work of the gas is saved.",
-          "feedback": "In the model it goes differently: with return method A the net work is $W = 0$. The weights press the piston down at the same pressure, so returning it takes the same $200\\,\\text{J}$ of work that the gas did when it rose, and the gas gives up all the heat $Q_2 = 500\\,\\text{J}$ to the cold water."
+          "feedback": "In the model, something different happens: with return method A the net work is $W = 0$. The weights press the piston down at the same pressure, so returning it takes the same $200\\,\\text{J}$ of work that the gas did when it rose, and the gas gives up all the heat $Q_2 = 500\\,\\text{J}$ to the cold water."
         },
         {
           "text": "Bea: No. To bring the piston down with less work than it took to raise it, the gas must first be cooled, and in cooling part of the heat is transferred to something colder.",
           "correct": true,
-          "feedback": "This is just what happens in the model: return method B gives a net work $W = 100\\,\\text{J}$, but of the heat $Q_1 = 650\\,\\text{J}$ received from the hot plate, $Q_2 = 550\\,\\text{J}$ goes to the cold water. In neither return method is $Q_2$ zero."
+          "feedback": "This is exactly what happens in the model: return method B gives a net work $W = 100\\,\\text{J}$, but of the heat $Q_1 = 650\\,\\text{J}$ received from the hot plate, $Q_2 = 550\\,\\text{J}$ goes to the cold water. In neither return method is $Q_2$ zero."
         },
         {
           "text": "Cem: Yes, as long as friction is removed. Heat is wasted only because of friction.",

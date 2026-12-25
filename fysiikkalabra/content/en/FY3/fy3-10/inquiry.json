@@ -64,7 +64,7 @@
         {
           "text": "The pressure doubles.",
           "correct": true,
-          "feedback": "This is just what happens in the model: at the same temperature and volume the pressure is proportional to the number of particles. When there are twice as many particles, twice as many particles hit the walls each second, and each hit is like before."
+          "feedback": "This is exactly what happens in the model: at the same temperature and volume the pressure is proportional to the number of particles. When there are twice as many particles, twice as many particles hit the walls each second, and each hit is like before."
         },
         {
           "text": "The pressure increases, but by less than a factor of two, because the particles get in each other's way.",

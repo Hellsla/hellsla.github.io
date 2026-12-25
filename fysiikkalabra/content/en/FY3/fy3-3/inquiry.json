@@ -60,7 +60,7 @@
         {
           "text": "The pressure doubles.",
           "correct": true,
-          "feedback": "This is just what happens in the model: the theoretical value increases from 100 to 200, and the measured pressure varies around these values. In kelvins the temperature doubles, from $300\\,\\text{K}$ to $600\\,\\text{K}$, and the pressure increases in the same proportion."
+          "feedback": "This is exactly what happens in the model: the theoretical value increases from 100 to 200, and the measured pressure varies around these values. In kelvins the temperature doubles, from $300\\,\\text{K}$ to $600\\,\\text{K}$, and the pressure increases in the same proportion."
         },
         {
           "text": "The pressure stays the same, because no more gas enters the container.",
@@ -91,7 +91,7 @@
         {
           "text": "The pressure doubles, because the particles hit the wall more often.",
           "correct": true,
-          "feedback": "This is just what happens in the model: the theoretical value increases from 50 to 100, but the mean speed stays at the reading 1.00. The particles do not hit the wall harder but more often, because the distance they travel from wall to wall becomes shorter."
+          "feedback": "This is exactly what happens in the model: the theoretical value increases from 50 to 100, but the mean speed stays at the reading 1.00. The particles do not hit the wall harder but more often, because the distance they travel from wall to wall becomes shorter."
         },
         {
           "text": "The pressure doubles, because the particles move faster in a cramped space.",
@@ -124,7 +124,7 @@
         {
           "text": "Cem: The particles move faster, so they hit the wall more often and harder.",
           "correct": true,
-          "feedback": "This is just what happens in the model: there are still 80 particles and their size is the same, but the mean speed increases with the temperature, and the pressure increases along with it."
+          "feedback": "This is exactly what happens in the model: there are still 80 particles and their size is the same, but the mean speed increases with the temperature, and the pressure increases along with it."
         },
         {
           "text": "Bea: Heat is a substance that flows into the gas and increases the amount of matter in the container.",

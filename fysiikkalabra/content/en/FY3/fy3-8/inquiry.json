@@ -64,7 +64,7 @@
         {
           "text": "Twice as large.",
           "correct": true,
-          "feedback": "This is just what happens in the model: at $70\\,{}^\\circ\\text{C}$ $\\Delta l = 6.00\\,\\text{mm}$ and at $120\\,{}^\\circ\\text{C}$ $12.0\\,\\text{mm}$. The change in temperature grew from $50\\,\\text{K}$ to $100\\,\\text{K}$, that is, it doubled, and so did the change in length."
+          "feedback": "This is exactly what happens in the model: at $70\\,{}^\\circ\\text{C}$ $\\Delta l = 6.00\\,\\text{mm}$ and at $120\\,{}^\\circ\\text{C}$ $12.0\\,\\text{mm}$. The change in temperature grew from $50\\,\\text{K}$ to $100\\,\\text{K}$, that is, it doubled, and so did the change in length."
         },
         {
           "text": "Less than twice as large, because the gaps between the particles of steel that has already warmed up do not grow as easily any more.",
@@ -95,7 +95,7 @@
         {
           "text": "Twice as large.",
           "correct": true,
-          "feedback": "This is just what happens in the model: A lengthens by $6.00\\,\\text{mm}$ and B by $12.0\\,\\text{mm}$, and the relative change $\\Delta l / l_0$ is the same $0.0600\\,\\%$ for both. A rod that is twice as long has twice as many gaps between particles, and they all grow by the same amount."
+          "feedback": "This is exactly what happens in the model: A lengthens by $6.00\\,\\text{mm}$ and B by $12.0\\,\\text{mm}$, and the relative change $\\Delta l / l_0$ is the same $0.0600\\,\\%$ for both. A rod that is twice as long has twice as many gaps between particles, and they all grow by the same amount."
         },
         {
           "text": "Half as large, because a long rod warms up more slowly.",

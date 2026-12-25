@@ -69,7 +69,7 @@
         {
           "text": "$200\\,\\text{kPa}$, that is, the pressure doubles.",
           "correct": true,
-          "feedback": "This is just what happens in the model: at $50\\,\\text{ml}$ $p = 100\\,000\\,\\text{Pa}$ and at $25\\,\\text{ml}$ $p = 200\\,000\\,\\text{Pa}$. The product $pV$ is $5.00\\,\\text{J}$ in both."
+          "feedback": "This is exactly what happens in the model: at $50\\,\\text{ml}$ $p = 100\\,000\\,\\text{Pa}$ and at $25\\,\\text{ml}$ $p = 200\\,000\\,\\text{Pa}$. The product $pV$ is $5.00\\,\\text{J}$ in both."
         },
         {
           "text": "$400\\,\\text{kPa}$, because the particles hit the walls more often and also harder.",
@@ -96,7 +96,7 @@
         {
           "text": "About $60\\,\\text{ml}$, that is, the volume increases by about $20\\,\\%$.",
           "correct": true,
-          "feedback": "This is just what happens in the model: at $20\\,{}^\\circ\\text{C}$ ($293.15\\,\\text{K}$) $V = 50.0\\,\\text{ml}$ and at $80\\,{}^\\circ\\text{C}$ ($353.15\\,\\text{K}$) $V \\approx 60.2\\,\\text{ml}$. The volume grows in the same proportion as the temperature in kelvins, $353/293 \\approx 1.20$, and $V/T$ stays at $0.171\\,\\text{ml/K}$."
+          "feedback": "This is exactly what happens in the model: at $20\\,{}^\\circ\\text{C}$ ($293.15\\,\\text{K}$) $V = 50.0\\,\\text{ml}$ and at $80\\,{}^\\circ\\text{C}$ ($353.15\\,\\text{K}$) $V \\approx 60.2\\,\\text{ml}$. The volume grows in the same proportion as the temperature in kelvins, $353/293 \\approx 1.20$, and $V/T$ stays at $0.171\\,\\text{ml/K}$."
         },
         {
           "text": "$50\\,\\text{ml}$, because the pressure stays the same.",
@@ -128,7 +128,7 @@
         {
           "text": "Cem: a falling curve that flattens and approaches the axes but never meets them.",
           "correct": true,
-          "feedback": "This is just what happens in the model: $25\\,\\text{ml}$ → $200\\,\\text{kPa}$, $50\\,\\text{ml}$ → $100\\,\\text{kPa}$, $100\\,\\text{ml}$ → $50\\,\\text{kPa}$. The drop gets smaller as the volume grows, and in the graph of the simulation the points are on a curve. A straight line is obtained only when $p$ is plotted as a function of $1/V$. The simulation calculates the pressure from the gas law, so it shows the consequences of the law but does not prove it; the proof is real measurements, which the example values of the syringe experiment resemble."
+          "feedback": "This is exactly what happens in the model: $25\\,\\text{ml}$ → $200\\,\\text{kPa}$, $50\\,\\text{ml}$ → $100\\,\\text{kPa}$, $100\\,\\text{ml}$ → $50\\,\\text{kPa}$. The drop gets smaller as the volume grows, and in the graph of the simulation the points are on a curve. A straight line is obtained only when $p$ is plotted as a function of $1/V$. The simulation calculates the pressure from the gas law, so it shows the consequences of the law but does not prove it; the proof is real measurements, which the example values of the syringe experiment resemble."
         },
         {
           "text": "Bea: a straight line through the origin, because $p$ and $V$ are proportional.",

@@ -64,7 +64,7 @@
         {
           "text": "The total pressure grows, but by less than a factor of two.",
           "correct": true,
-          "feedback": "This is just what happens in the model: at $5\\,\\text{m}$ the total pressure in the model is about $150\\,\\text{kPa}$ and at $10\\,\\text{m}$ about $199\\,\\text{kPa}$. The part caused by the water doubles ($49\\,\\text{kPa}$ → $98\\,\\text{kPa}$), but the atmospheric pressure of $101\\,\\text{kPa}$ stays the same as the constant term."
+          "feedback": "This is exactly what happens in the model: at $5\\,\\text{m}$ the total pressure in the model is about $150\\,\\text{kPa}$ and at $10\\,\\text{m}$ about $199\\,\\text{kPa}$. The part caused by the water doubles ($49\\,\\text{kPa}$ → $98\\,\\text{kPa}$), but the atmospheric pressure of $101\\,\\text{kPa}$ stays the same as the constant term."
         },
         {
           "text": "The pressure stays the same, because the water is the same all the way down.",
@@ -95,7 +95,7 @@
         {
           "text": "The pressure caused by the water grows by $24\\,\\%$, but the total pressure by less.",
           "correct": true,
-          "feedback": "This is just what happens in the model: the part caused by the water grows from about $98\\,\\text{kPa}$ to $122\\,\\text{kPa}$ ($24\\,\\%$), but the total pressure only from about $199\\,\\text{kPa}$ to $223\\,\\text{kPa}$ (about $12\\,\\%$), because the atmospheric pressure of $101\\,\\text{kPa}$ does not change."
+          "feedback": "This is exactly what happens in the model: the part caused by the water grows from about $98\\,\\text{kPa}$ to $122\\,\\text{kPa}$ ($24\\,\\%$), but the total pressure only from about $199\\,\\text{kPa}$ to $223\\,\\text{kPa}$ (about $12\\,\\%$), because the atmospheric pressure of $101\\,\\text{kPa}$ does not change."
         },
         {
           "text": "The total pressure grows by $24\\,\\%$, in the same proportion as the density.",

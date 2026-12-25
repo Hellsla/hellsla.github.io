@@ -64,7 +64,7 @@
         {
           "text": "The work doubles.",
           "correct": true,
-          "feedback": "This is just what happens in the model: over $10\\,\\text{m}$ $W = 600\\,\\text{J}$ and over $20\\,\\text{m}$ $W = 1200\\,\\text{J}$. The same force over twice the distance does twice the work, $W = Fs$."
+          "feedback": "This is exactly what happens in the model: over $10\\,\\text{m}$ $W = 600\\,\\text{J}$ and over $20\\,\\text{m}$ $W = 1200\\,\\text{J}$. The same force over twice the distance does twice the work, $W = Fs$."
         },
         {
           "text": "The work becomes four times as large.",
@@ -91,7 +91,7 @@
         {
           "text": "The work is the same, but the power falls to a quarter.",
           "correct": true,
-          "feedback": "This is just what happens in the model: $W = 600\\,\\text{J}$ in both, and the power $P = W/t$ drops from $120\\,\\text{W}$ to $30\\,\\text{W}$ when the time becomes four times as long."
+          "feedback": "This is exactly what happens in the model: $W = 600\\,\\text{J}$ in both, and the power $P = W/t$ drops from $120\\,\\text{W}$ to $30\\,\\text{W}$ when the time becomes four times as long."
         },
         {
           "text": "The work and the power stay the same.",
