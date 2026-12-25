@@ -15,7 +15,7 @@ new p5((p) => {
   const g = 9.81, H = 0.32, TEND = 8, DT = 0.001, ZETA = 0.7;
   const RED = [201, 42, 42], BLUE = [25, 113, 194], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128];
   const WOOD = [217, 178, 106], GRAINC = [169, 122, 53], ICEC = [165, 216, 255], ALU = [196, 204, 212], STEEL = [108, 117, 125];
-  const HN = { tank: 420, dia: 300 };                                   // panel heights when stacked on a phone (canvas 600 wide)
+  const HN = { tank: 420, dia: 340 };                                   // panel heights when stacked on a phone (canvas 600 wide)
   let laid = false, narrow = false, W = 406, TK = null, D = null;
   let btn, lSyv, selAine, selNeste, selV, selTila, selSyv, selSpeed, readout, labels = [], OY = 0, U = 1;
   let t = 0, y = 0, v = 0, running = false, done = false, settled = false, FvDrag = 0, Nfl = 0, aDown = 0;
@@ -124,8 +124,8 @@ new p5((p) => {
   function setLayout(nw) {
     if (nw === narrow && laid) return;
     laid = true; narrow = nw;
-    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 150, w: 90, h: 46, len: 100 }; p.resizeCanvas(600, HN.tank + HN.dia); }
-    else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 190, w: 76, h: 44, len: 130 }; p.resizeCanvas(600, 400); }
+    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 178, w: 90, h: 46, len: 130 }; p.resizeCanvas(600, HN.tank + HN.dia); }
+    else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 207, w: 76, h: 44, len: 160 }; p.resizeCanvas(600, 400); }
   }
 
   // --- the situation picture: the tank on a lab bench, the liquid, the cube (a rod holds it when held), the level line.
@@ -214,7 +214,7 @@ new p5((p) => {
     if (narrow) { p.rect(0, 0, 600, PH); p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0); }
     else { p.rect(406, 0, 194, 400); p.stroke(220); p.strokeWeight(1); p.line(406, 0, 406, 400); }
     lab(__('voimakuvio'), narrow ? 10 : 414, fh + 4, 'l', fh, INKC);
-    const S = D.len / Math.max(G, P.neste * P.V * 1e-3 * g);                // one scale: the longest possible arrow is D.len
+    const S = D.len / (Math.max(7800, P.neste) * P.V * 1e-3 * g);          // one scale, the same for every material: F_noste keeps its length when only the cube changes
     p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h);
     const top = D.y - D.h / 2, bot = D.y + D.h / 2;
     arrow(D.x, D.y, G * S, 1, '$\\overline{G}$', fh, 'r', false, PH);

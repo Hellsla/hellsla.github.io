@@ -115,11 +115,11 @@
         },
         {
           "text": "On the straight track, because a steep slope accelerates more.",
-          "feedback": "A steep slope accelerates more but over a shorter distance. The work done by the weight is $mgh$ whatever the path, so the kinetic energy at the bottom is the same. With the values of the model the car travels at $14.0\\,\\text{m/s}$ at the bottom on both tracks."
+          "feedback": "A steep slope accelerates more on average but over a shorter distance. The work done by the weight is $mgh$ whatever the path, so the kinetic energy at the bottom is the same. With the values of the model the car travels at $14.0\\,\\text{m/s}$ at the bottom on both tracks."
         },
         {
           "text": "On the curved track, because its slope is longer and the car accelerates for longer.",
-          "feedback": "A longer slope is also gentler, so the acceleration is smaller. The work done by the weight depends only on the difference in height, and with the values of the model the speed at the bottom is $14.0\\,\\text{m/s}$ on both tracks."
+          "feedback": "A longer slope is also gentler on average, so the acceleration is smaller on average. The work done by the weight depends only on the difference in height, and with the values of the model the speed at the bottom is $14.0\\,\\text{m/s}$ on both tracks."
         }
       ]
     },
@@ -323,7 +323,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Use your simulation readings to explain when the mechanical energy of the car is conserved and by how much it decreases when a resistive force acts. Then explain why an empty and a full car are equally fast at the bottom of the valley when there is no resistive force.",
+      "prompt": "Use your simulation readings to explain when the mechanical energy of the car is conserved and by how much it decreases when a resistive force acts. Then explain why an empty and a full car are equally fast at the bottom of the valley when there is no resistive force. Also say what the mechanical energy turns into when a resistive force acts.",
       "criteria": [
         "The answer says that without a resistive force the car rose to the starting height, so the mechanical energy was conserved.",
         "The answer says that with a resistive force the mechanical energy decreased by the product $F_\\text{res}\\,s$, and uses the student's own row of simulation readings.",

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 35c1d376f7c11d16
+CONTENT-HASH: 69cbb8a12e0bbc1b
 
 ## Blocking
 
 ## Polish
-- [Minor] content/fi lesson.md, figure sentence — "näkyvät ... voimat upotettuun kuutioon" is elliptical — "Kuvassa näkyvät voimat, jotka hydrostaattinen paine kohdistaa upotettuun kuutioon."
-- [Minor] sim at 390 px — carried over, not re-checked: force labels nearly touch in the free-body diagram.
+- [Minor] lesson.md, ”Uppoaa, kelluu tai nousee” — ”kokonaan veden alla oleva levossa oleva kappale” — ”Jos noste ja paino ovat yhtä suuret, levossa kokonaan veden alla oleva kappale pysyy paikallaan”.
+- [Minor] theory-1280-2 — väliotsikko ”Upoksissa oleva kappale” jää leveällä näytöllä irti tekstistään (väliin noin 70 px tyhjää) viereisen kuvan takia — korjaus yhteiseen kuvanasetteluun.
+- [Minor] sim-t50-390 — ”F_v”-tunnus näkyy, mutta hyvin lyhyt nuoli lähes häviää — jätä tunnus pois tai näytä nuoli, kun voima on näin pieni.
 
 ## Checked
-- Only the new theory figure fy4-17/noste and the new intro sentence were reviewed; the rest of the lesson was not re-inspected.
-- Own captures of the built preview (preview/, fi) at 360 and 1280 px: the sentence, the figure and surrounding text.
-- Arrows end on the cube faces; labels (translated where applicable) are legible, without overlap or clipping; no KaTeX errors or horizontal overflow.
-- Other changes since the last report (teacher-approved inquiry texts: check-2 in cm³, boat mass in the transfer task) were not captured or visually reviewed.
+- batch delta review: sim-390, sim-t50-390, sim-1280, fig-1…4, 25…28, fig-row, theory-1280-1…2, example-390-1.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

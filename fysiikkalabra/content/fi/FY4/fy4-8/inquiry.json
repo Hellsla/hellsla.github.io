@@ -115,11 +115,11 @@
     },
     {
      "text": "Suoralla radalla, koska jyrkkä rinne kiihdyttää enemmän.",
-     "feedback": "Jyrkkä rinne kiihdyttää enemmän mutta lyhyemmän matkan. Painon tekemä työ on $mgh$ reitistä riippumatta, joten liike-energia pohjalla on sama. Mallin arvoissa vaunu kulkee pohjalla $14{,}0\\,\\text{m/s}$ kummallakin radalla."
+     "feedback": "Jyrkkä rinne kiihdyttää keskimäärin enemmän mutta lyhyemmän matkan. Painon tekemä työ on $mgh$ reitistä riippumatta, joten liike-energia pohjalla on sama. Mallin arvoissa vaunu kulkee pohjalla $14{,}0\\,\\text{m/s}$ kummallakin radalla."
     },
     {
      "text": "Kaarevalla radalla, koska sen rinne on pidempi ja vaunu kiihtyy pidempään.",
-     "feedback": "Pidempi rinne on myös loivempi, joten kiihtyvyys on pienempi. Painon tekemä työ riippuu vain korkeuserosta, ja mallin arvoissa nopeus pohjalla on $14{,}0\\,\\text{m/s}$ kummallakin radalla."
+     "feedback": "Pidempi rinne on myös keskimäärin loivempi, joten kiihtyvyys on keskimäärin pienempi. Painon tekemä työ riippuu vain korkeuserosta, ja mallin arvoissa nopeus pohjalla on $14{,}0\\,\\text{m/s}$ kummallakin radalla."
     }
    ]
   },
@@ -323,7 +323,7 @@
     "exp-1",
     "exp-2"
    ],
-   "prompt": "Selitä simulaation lukemien avulla, milloin vaunun mekaaninen energia säilyy ja kuinka paljon se pienenee, kun vastusvoima vaikuttaa. Selitä sitten, miksi tyhjä ja täysi vaunu ovat laakson pohjalla yhtä nopeita, kun vastusvoimaa ei ole.",
+   "prompt": "Selitä simulaation lukemien avulla, milloin vaunun mekaaninen energia säilyy ja kuinka paljon se pienenee, kun vastusvoima vaikuttaa. Selitä sitten, miksi tyhjä ja täysi vaunu ovat laakson pohjalla yhtä nopeita, kun vastusvoimaa ei ole. Mainitse myös, mihin mekaaninen energia muuttuu vastusvoiman vaikuttaessa.",
    "criteria": [
     "Vastaus kertoo, että ilman vastusvoimaa vaunu nousi lähtökorkeudelle eli mekaaninen energia säilyi.",
     "Vastaus kertoo, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran, ja käyttää omaa simulaation lukemien riviä.",

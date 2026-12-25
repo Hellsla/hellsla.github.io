@@ -82,7 +82,7 @@ In the chapter *Kinetic energy, potential energy and mechanical energy* you lear
   <foreignObject x="46" y="319.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
 </svg>
 
-Not all the forces acting on the car change its energy. The weight does work when the car goes down or up, and it is exactly this work that turns potential energy into kinetic energy and back. The normal force of the track is perpendicular to the surface of the track and therefore also to the motion, so it does no work. That is why the mechanical energy is conserved when only the weight does work, however twisting the track is. The speed of the car at any point then depends only on how much lower it has descended from the starting point, not on the shape of the track or the mass of the car.
+Not all the forces acting on the car change its energy. The weight does work when the car goes down or up, and it is exactly this work that turns potential energy into kinetic energy and back. The normal force of the track is perpendicular to the surface of the track and therefore also to the motion, so it does no work. That is why the mechanical energy is conserved when only the weight does work, however twisting the track is. The speed of a car that started from rest then depends, at any point, only on how much lower it has descended from the starting point, not on the shape of the track or the mass of the car.
 
 ```pysahdy
 Two cars, one twice as heavy as the other, start from rest at the top of the same hill on a frictionless track. Which one is faster at the bottom of the valley?

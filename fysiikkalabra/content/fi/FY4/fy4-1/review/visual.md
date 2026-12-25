@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9990ffd1a81f5cd8
+CONTENT-HASH: cbf28aa8c5a9c1f4
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md Ydinajatus, second paragraph (selita-390-1, theory-1280-1) — it now holds two ideas (siirtymä vs. matka, and the change of notation from FY1) and is long on a phone. — Start a new paragraph at "FY1:n luvussa …".
-- [Minor] theory-1280-1 — inside the italic chapter name "Tasainen liike – nopeus, paikka ja kuvaajat" only "Tasainen liike" gets the glossary underline, so the name looks like two items. — Keep glossary links out of chapter names (shared build).
+- [Minor] inquiry.json choice feedback: "Mallissa käy toisin. Mallin arvoissa …" says the same thing twice in a row. Write "Mallissa käy toisin: …" and drop "Mallin arvoissa".
+- [Minor] inquiry.json common-mistake feedback for 1,9 m/s: "Virhe syntyy, koska nopeus on …" is clumsy. Write "Nopeus on siirtymä jaettuna ajalla, ei loppupaikka jaettuna ajalla."
+- [Minor] theory-1280-1, Ydinajatus second paragraph (carried over): two ideas in one long paragraph. Start a new one at "FY1:n luvussa".
 
 ## Checked
-- Delta: theory-1280-1 and stage-selita-390-1 (new FY1 notation sentences; maths renders, figures still beside or under their text, nothing clipped).
-- open-tarkista-1280-3: selitystehtävä 4 and layout. Its criteria are locked in the capture, so the changed criterion line was judged from the diff (plain text, matches the task's wording).
-- The one-word fix in the closed Yleinen virhekäsitys box ("toista edellä") was judged from the diff.
+- batch delta review: sim-390, sim-t100-390 (the vertical second marks match the new howto), fig-1…11, fig-row-1280, example-390-1/2, exp-exp-1-390-1; the closed feedback, hints and exit ticket were judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

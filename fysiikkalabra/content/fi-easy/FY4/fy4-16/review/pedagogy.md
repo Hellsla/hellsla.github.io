@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4d0c5fee09ccbc63
+CONTENT-HASH: 243250eeb517fca1
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY4/fy4-16/inquiry.json:286 (siirto, Voimakuvio) — "keskiarvona 45 kJ / 40 m" uses the energy before it has been calculated — write only "ilmanvastus on painoa suurempi" and keep the average in Järkevyys.
+- lesson.md (Tiivistelmä) — "Se pysähtyy vaakamatkan $h/\mu$ päähän huipusta, kun rata on suorista osuuksista, …" packs four conditions into one sentence, and "on suorista osuuksista" is odd — split it: "Näin käy, kun rata koostuu suorista osuuksista. Lisäksi …".
 
 ## Checked
-- Delta review: answers diff plus the inquiry.json diff read from git.
-- Siirto at 40 m: prompt, answer, four mistake values, solution and diagram agree; the mistake values do not overlap within tolerance.
-- Task still needs the force diagram and a choice of tool; level and workload unchanged.
-- Hook no longer says the steep-side sledge slides farther, so less is disclosed; the question remains clear.
-- Captures and preview not viewed.
+batch delta review: the Johtopäätös prompt as it stands on disk ("ovatko taulukon luvut mallin arvoja", correctly limited to the table, matches the criterion and model answer), the |ΔE_p|, |ΔE_k| signs in the skydiver solution (consistent with |ΔE_mek|), the summary conditions against the theory's assumptions, and captures of figures 1, 2, 4, 5 and the 1280 px row: legible, forces labelled.

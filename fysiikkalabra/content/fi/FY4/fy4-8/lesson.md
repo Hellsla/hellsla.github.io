@@ -82,7 +82,7 @@ Luvussa *Liike-energia, potentiaalienergia ja mekaaninen energia* opit, että ka
   <foreignObject x="46" y="319.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
 </svg>
 
-Kaikki vaunuun vaikuttavat voimat eivät muuta sen energiaa. Paino tekee työtä, kun vaunu laskee tai nousee, ja juuri tämä työ muuttaa potentiaalienergiaa liike-energiaksi ja takaisin. Radan tukivoima on kohtisuorassa radan pintaa ja siis myös liikettä vastaan, joten se ei tee työtä. Siksi mekaaninen energia säilyy, kun vain paino tekee työtä, olipa rata kuinka mutkainen tahansa. Vaunun nopeus missä tahansa kohdassa riippuu silloin vain siitä, kuinka paljon alemmas se on lähtökohdasta laskeutunut, eikä radan muodosta tai vaunun massasta.
+Kaikki vaunuun vaikuttavat voimat eivät muuta sen energiaa. Paino tekee työtä, kun vaunu laskee tai nousee, ja juuri tämä työ muuttaa potentiaalienergiaa liike-energiaksi ja takaisin. Radan tukivoima on kohtisuorassa radan pintaa ja siis myös liikettä vastaan, joten se ei tee työtä. Siksi mekaaninen energia säilyy, kun vain paino tekee työtä, olipa rata kuinka mutkainen tahansa. Levosta lähteneen vaunun nopeus missä tahansa kohdassa riippuu silloin vain siitä, kuinka paljon alemmas se on lähtökohdasta laskeutunut, eikä radan muodosta tai vaunun massasta.
 
 ```pysahdy
 Kaksi vaunua, joista toinen on kaksi kertaa raskaampi, lähtee levosta saman mäen huipulta kitkattomalle radalle. Kumpi on laakson pohjalla nopeampi?

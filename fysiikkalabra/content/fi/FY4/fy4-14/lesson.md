@@ -112,7 +112,7 @@ Rajanopeudella ilmanvastus on yhtä suuri kuin paino. Raskaamman hyppääjän pa
 Tästä saadaan vastaus alun kysymykseen. Paino vetää hyppääjää alas koko ajan, mutta nopeuden kasvaessa ilmanvastus kasvaa, kunnes se kumoaa painon. Sen jälkeen nopeus ei enää muutu. Ilman ilmanvastusta kaikki kappaleet putoaisivat samalla kiihtyvyydellä $g$. Ilmassa kevyt ja laaja kappale, kuten paperiarkki tai sulka, saavuttaa pienen rajanopeuden hyvin pian ja putoaa siksi hitaasti.
 
 ```pysahdy
-Miksi paperiarkki putoaa ilmassa hitaammin kuin saman painoinen, kokoon rutistettu paperipallo?
+Miksi paperiarkki putoaa ilmassa hitaammin kuin samanpainoinen, kokoon rutistettu paperipallo?
 ---
 Laaja arkki saa samalla nopeudella suuremman ilmanvastuksen, joten ilmanvastus kasvaa painon suuruiseksi jo pienellä nopeudella. Arkin rajanopeus on siksi pienempi.
 ```
@@ -264,7 +264,7 @@ Videoilla hyppääjä näyttää nousevan ylöspäin, kun hänen varjonsa aukeaa
 
 ## Tiivistelmä
 - Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa kappaleen ilman suhteen olevaa nopeutta vastaan ja kasvaa, kun tämä nopeus kasvaa. Se on suurempi suurella poikkipinta-alalla ja huonosti virtaviivaisella muodolla.
-- Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Kun ilman noste on mitätön ja muita voimia ei ole, rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona (noste: luku Noste).
+- Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Kun ilman noste on mitätön ja muita voimia ei ole, rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona (ks. luku *Noste*).
 - Samankokoisista ja samanmuotoisista kappaleista raskaammalla on suurempi rajanopeus. Laskuvarjo pienentää rajanopeuden turvalliseksi.
 - Liikeyhtälö on $\overline{G} + \overline{F}_\text{v} = m\overline{a}$. Nousevalla kappaleella ilmanvastus osoittaa alas painon kanssa, joten hidastuvuus on suurempi kuin $g$.
 - Varjon auetessa kokonaisvoima ja kiihtyvyys osoittavat ylös, vaikka hyppääjä liikkuu alas: kokonaisvoiman suunta voi erota liikkeen suunnasta.

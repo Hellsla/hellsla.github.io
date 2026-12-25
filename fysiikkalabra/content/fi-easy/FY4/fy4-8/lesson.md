@@ -89,7 +89,7 @@ Kaikki vaunuun vaikuttavat voimat eivät muuta sen energiaa. Paino tekee työtä
 ```pysahdy
 Kaksi vaunua lähtee levosta saman mäen huipulta kitkattomalle radalle. Toinen vaunu on kaksi kertaa raskaampi. Kumpi on laakson pohjalla nopeampi?
 ---
-Ne ovat yhtä nopeita. Nopeus riippuu vain siitä, kuinka paljon alemmas vaunu on laskeutunut. Massa tai radan muoto ei vaikuta siihen.
+Ne ovat yhtä nopeita. Vaunu lähtee levosta. Silloin nopeus riippuu vain siitä, kuinka paljon alemmas vaunu on laskeutunut. Massa tai radan muoto ei vaikuta siihen.
 ```
 
 ### Työ siirtää energiaa

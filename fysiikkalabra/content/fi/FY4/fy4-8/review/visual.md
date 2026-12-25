@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 474b8670a805cbb3
+CONTENT-HASH: 479a63751ebfcfc4
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md Yleinen virhekäsitys — carried over, not re-checked: the second paragraph holds several errors — start a new paragraph at "Neljäs virhe on".
+- [Minor] inquiry.json criterion: "käyttää omaa simulaation lukemien riviä" is awkward. Write "käyttää yhtä omaa lukemariviä simulaatiosta".
 
 ## Checked
-- Delta: commit bf6e2e4f03 text changes for this lesson and language.
-- fy4-8-stage-tutki-390-1: new simulation lead; no left/right wording remains (previous finding resolved), layout intact, nothing clipped.
+- batch delta review: sim-390, sim-t100-390 (orange, green and grey bars with labels match the figures), figs 1–4, fig-row-1280, theory-1280-1…3 (normal force and energy principle sentences), example-390-1/2, exp-exp-1-390-1; the closed summary, feedback and model text were judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

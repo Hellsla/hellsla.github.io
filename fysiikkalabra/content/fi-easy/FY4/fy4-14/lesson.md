@@ -112,7 +112,7 @@ Rajanopeudella ilmanvastus on yhtä suuri kuin paino. Raskaamman hyppääjän pa
 Tästä saadaan vastaus alun kysymykseen. Paino vetää hyppääjää alas koko ajan. Kun nopeus kasvaa, ilmanvastus kasvaa, kunnes se kumoaa painon. Sen jälkeen nopeus ei enää muutu. Jos ilmanvastusta ei olisi, kaikki kappaleet putoaisivat samalla kiihtyvyydellä $g$. Ilmassa kevyt ja laaja kappale, kuten paperiarkki tai sulka, saavuttaa pienen rajanopeuden hyvin pian. Siksi se putoaa hitaasti.
 
 ```pysahdy
-Miksi paperiarkki putoaa ilmassa hitaammin kuin saman painoinen, kokoon rutistettu paperipallo?
+Miksi paperiarkki putoaa ilmassa hitaammin kuin samanpainoinen, kokoon rutistettu paperipallo?
 ---
 Laaja arkki saa samalla nopeudella suuremman ilmanvastuksen. Ilmanvastus on siksi jo pienellä nopeudella yhtä suuri kuin paino. Arkin rajanopeus on pienempi.
 ```
