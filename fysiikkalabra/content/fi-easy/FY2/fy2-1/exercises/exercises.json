@@ -29,7 +29,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 100, "feedback": "Tämä on lämpö kohtaan B asti. Kysytään kohtaa C."},
+        {"value": 100, "feedback": "Tämä on lämpöenergia kohtaan B asti. Kysytään kohtaa C."},
         {"value": 500, "feedback": "Tämä on liike-energia kohdassa C. Minne muu energia meni?"}
       ]
     },
@@ -358,7 +358,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1200, "feedback": "Unohdit kitkan. Osa energiasta on jo lämpöä kohdassa B."},
+        {"value": 1200, "feedback": "Unohdit kitkan. Osa energiasta on jo lämpöenergiaa kohdassa B."},
         {"value": 600, "feedback": "Vähensit koko matkan kitkan. Kohdassa B on menty vain yksi osa."}
       ]
     },
