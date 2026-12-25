@@ -54,7 +54,7 @@ When a constant force is in the direction of motion, the work done by the force 
 ```kaavat
 work done by a force :: W = F s
 ```
-where $W$ is the work (J), $F$ is the magnitude of the force (N) and $s$ is the distance moved by the object (m). One joule is the work done by a force of one newton over a distance of one metre: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
+where $W$ is the work (J), $F$ is the magnitude of the force (N) and $s$ is the distance moved by the object (m). The work of a force that opposes the motion, such as friction, is negative: $W = -F s$. One joule is the work done by a force of one newton over a distance of one metre: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
 
 If the force changes during the motion, the work is the area between the force curve and the $s$-axis in an $(s,F)$ graph. For a constant force the area is a rectangle with area $F \cdot s$, so the same rule works in both cases. You can find the area of a complicated graph by dividing it into rectangles, triangles and trapeziums.
 

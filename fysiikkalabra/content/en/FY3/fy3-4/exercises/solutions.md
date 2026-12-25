@@ -203,23 +203,23 @@ so the error in depth is $20.0\,\text{m} - 19.988\,\text{m} = 0.012\,\text{m} = 
 **Answer:** $\delta p = 0.12\,\text{kPa}$, two significant figures like the difference in density $1000 - 998.2 = 1.8\,\text{kg/m}^3$. The difference in density between the layers therefore shows up in the pressure by only about $0.06\,\%$.
 
 It is smaller than the uncertainty of the gauge, $0.5\,\text{kPa}$, and the error in depth, $1.2\,\text{cm}$, is smaller than the $5.1\,\text{cm}$ corresponding to the uncertainty, so the difference is not visible in the reading of the gauge.
-**Reasonableness:** The density of water differs from $1000\,\text{kg/m}^3$ most in the top layer, by less than $0.2\,\%$ (the ratio $1.8 : 1000 = 0.0018$). The deviation concerns the top $15\,\text{m}$ of the water column, and in the middle layer it is only $0.03\,\%$, so the change in the total pressure is even smaller: the calculated difference is about $0.06\,\%$.
+**Reasonableness:** The density of water differs from $1000\,\text{kg/m}^3$ most in the top layer, by less than $0.2\,\%$ (the ratio $1.8 : 1000 = 0.0018$). The deviation concerns the top $15\,\text{m}$ of the water column, and in the middle layer it is only $0.03\,\%$, so the change in the hydrostatic pressure is even smaller: the calculated difference is about $0.06\,\%$.
 
 ## fy3-4-L3-05
-**Given:** height of the wall $H = 20.0\,\text{m}$ in four parts, each of height $5.0\,\text{m}$; width of the strip $w = 1.0\,\text{m}$; $\rho = 1000\,\text{kg/m}^3$, $g = 9.81\,\text{m/s}^2$
+**Given:** height of the wall $H = 20.0\,\text{m}$ in four equal parts, each of height $5.00\,\text{m}$; width of the strip $w = 1.0\,\text{m}$; $\rho = 1000\,\text{kg/m}^3$, $g = 9.81\,\text{m/s}^2$
 **Find:** a) the pressures at the edges of the parts; b) the forces on the top and bottom parts, $F_1$ and $F_4$, in kilonewtons; c) the sum of the forces and a check; d) why the wall is thicker at the bottom
 **Principle:** The water presses on the wall perpendicular to its surface, and the pressure is $\Delta p = \rho g h$. Atmospheric pressure acts on the wall on both sides and cancels itself, so only the gauge pressure is calculated.
 
 Because the pressure is a linear function of depth, the mean pressure of a part is the mean of the pressures at its top and bottom edges, and the force on the part is $F = p_{\text{mean}} A$.
-**Reading the table:** The depths $h_1$ and $h_2$ of the top and bottom edges of each part are read from the table. The height of each part is $h_2 - h_1 = 5.0\,\text{m}$, so the area of a part is $A = 5.0\,\text{m} \cdot 1.0\,\text{m} = 5.0\,\text{m}^2$.
+**Reading the table:** The depths $h_1$ and $h_2$ of the top and bottom edges of each part are read from the table. The wall is divided into four equally high parts, so each has height $H/4 = 5.00\,\text{m}$, and the area of a part is $A = 5.00\,\text{m} \cdot 1.0\,\text{m} = 5.00\,\text{m}^2$.
 **Formula:** a) $\Delta p = \rho g h$. b) $$\begin{aligned} p_{\text{mean}} &= \dfrac{\rho g h_1 + \rho g h_2}{2} \\ F &= p_{\text{mean}} A \end{aligned}$$ c) $$\begin{aligned} p_{\text{mean}} &= \dfrac{0 + \rho g H}{2} \\ A &= H w \\ F_{\text{tot}} &= p_{\text{mean}} A \\ &= \dfrac{0 + \rho g H}{2} \cdot H w \end{aligned}$$ d) compare the forces $F_4$ and $F_1$
 **Conversions:** All quantities are in SI units, so the pressures come in pascals and the forces in newtons. At the end $1\,\text{kN} = 1000\,\text{N}$.
-**Substitution:** a) $\rho g = 9810\,\text{Pa/m}$, so the pressures at the edges are $0$, $49.05$, $98.1$, $147.15$ and $196.2\,\text{kPa}$ at the depths $0$, $5.0$, $10.0$, $15.0$ and $20.0\,\text{m}$. b) The mean pressure of part 1 is $$\begin{aligned} &(0 + 49.05\,\text{kPa}) : 2 \\ &= 24.525\,\text{kPa} \end{aligned}$$, so $F_1 = 24.525\,\text{kPa} \cdot 5.0\,\text{m}^2 = 122.6\,\text{kN}$. The mean pressure of part 4 is $$\begin{aligned} &(147.15\,\text{kPa} + 196.2\,\text{kPa}) : 2 \\ &= 171.675\,\text{kPa} \end{aligned}$$, so
+**Substitution:** a) $\rho g = 9810\,\text{Pa/m}$, so the pressures at the edges are $0$, $49.05$, $98.1$, $147.15$ and $196.2\,\text{kPa}$ at the depths $0$, $5.0$, $10.0$, $15.0$ and $20.0\,\text{m}$. b) The mean pressure of part 1 is $$\begin{aligned} &(0 + 49.05\,\text{kPa}) : 2 \\ &= 24.525\,\text{kPa} \end{aligned}$$, so $F_1 = 24.525\,\text{kPa} \cdot 5.00\,\text{m}^2 = 122.6\,\text{kN}$. The mean pressure of part 4 is $$\begin{aligned} &(147.15\,\text{kPa} + 196.2\,\text{kPa}) : 2 \\ &= 171.675\,\text{kPa} \end{aligned}$$, so
 
-$$\begin{aligned} F_4 &= 171.675\,\text{kPa} \cdot 5.0\,\text{m}^2 \\ &= 858.375\,\text{kN} \end{aligned}$$
+$$\begin{aligned} F_4 &= 171.675\,\text{kPa} \cdot 5.00\,\text{m}^2 \\ &= 858.375\,\text{kN} \end{aligned}$$
 
 c) In the same way, parts 2 and 3 give $367.9\,\text{kN}$ and $613.1\,\text{kN}$. The sum is $$\begin{aligned} &122.6\,\text{kN} + 367.9\,\text{kN} \\ &+ 613.1\,\text{kN} + 858.4\,\text{kN} \\ &= 1962\,\text{kN} \end{aligned}$$. Check for the whole strip: $98.1\,\text{kPa} \cdot 20.0\,\text{m}^2 = 1962\,\text{kN}$. d) The ratio of the forces is $F_4 : F_1 = 858.4\,\text{kN} : 122.6\,\text{kN} = 7.0$.
-**Answer:** $F_4 = 858\,\text{kN}$, three significant figures, because the depths $15.0\,\text{m}$ and $20.0\,\text{m}$ are given to three figures and the width of the strip is exactly one metre.
+**Answer:** $F_4 = 858\,\text{kN}$, three significant figures, because the depth of the wall $20.0\,\text{m}$ is given to three figures, and the division into four parts and the one-metre width of the strip are exact.
 
 The force on the bottom part is seven times the force on the top part ($F_1 = 123\,\text{kN}$), because the pressure grows with depth. That is why the wall is made thicker at the bottom: the lower part has to withstand a much greater force than the upper part.
 **Reasonableness:** The forces on the parts grow in equal steps in the ratio $1 : 3 : 5 : 7$ ($122.6 \cdot 3 \approx 367.9$, $122.6 \cdot 5 \approx 613.1$, $122.6 \cdot 7 \approx 858.4$), which fits a linearly growing pressure.
@@ -276,7 +276,7 @@ The answer $10^{6}\,\text{Pa}$ corresponds to the depth $100\,\text{m}$ and the 
 
 **Estimate in the head.** $p \approx 10^{5}\,\text{Pa}$ and $A \approx 10^{-2}\,\text{m}^2$ give $F \approx 10^{3}\,\text{N}$.
 
-**More exact calculation.** $F = 1.01\cdot10^{5}\,\text{Pa}\cdot0.010\,\text{m}^2$, so $F = 1013\,\text{N}$, that is $1.0\cdot10^{3}\,\text{N}$. The factor $1.0$ is below $3$, so the order of magnitude is $10^{3}\,\text{N}$.
+**More exact calculation.** $F = 101\,325\,\text{Pa}\cdot0.010\,\text{m}^2$, so $F = 1013\,\text{N}$, that is $1.0\cdot10^{3}\,\text{N}$. The factor $1.0$ is below $3$, so the order of magnitude is $10^{3}\,\text{N}$.
 
 **Answer:** $10^{3}\,\text{N}$.
 

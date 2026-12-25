@@ -49,7 +49,7 @@
     {
       "id": "fy3-3-L1-04",
       "level": 1,
-      "text": "Veden lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $45\\,{}^\\circ\\text{C}$:een. Kuinka suuri lämpötilan muutos on kelvineinä?",
+      "text": "Veden lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $45\\,{}^\\circ\\text{C}$:seen. Kuinka suuri lämpötilan muutos on kelvineinä?",
       "answer": 25,
       "unit": "K",
       "tolerance": 0.02

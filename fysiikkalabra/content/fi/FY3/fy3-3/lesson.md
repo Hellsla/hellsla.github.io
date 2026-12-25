@@ -64,7 +64,7 @@ Absoluuttinen nollapiste on siis $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Ke
 ```pysahdy
 Lämpötila on $250\,\text{K}$. Mikä se on celsiusasteina?
 ---
-$\theta = 250 - 273{,}15 = -23{,}15$, eli $-23{,}15\,{}^\circ\text{C}$.
+$\theta = 250 - 273{,}15 = -23{,}15 \approx -23$, eli noin $-23\,{}^\circ\text{C}$.
 ```
 
 <svg data-fig="kelvin-scale" viewBox="0 0 600 250" role="img" aria-label="Kelvinasteikko ja celsiusasteikko rinnakkain mittakaavassa: 0 K on −273,15 °C (absoluuttinen nollapiste), 273,15 K on 0 °C (vesi jäätyy) ja 373,15 K on 100 °C (vesi kiehuu). Asteikkojen välit ovat yhtä suuret, ja kelvinlukema saadaan lisäämällä celsiuslukemaan 273,15." style="max-width:100%;font-size:24px">
@@ -83,7 +83,7 @@ $\theta = 250 - 273{,}15 = -23{,}15$, eli $-23{,}15\,{}^\circ\text{C}$.
   <foreignObject x="553" y="167.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\theta$</div></foreignObject>
 </svg>
 
-Kuva on piirretty mittakaavassa. Yläasteikko on kelvinasteikko ja ala-asteikko celsiusasteikko; väli $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:een on yhtä pitkä kuin väli $273{,}15\,\text{K}$:sta $373{,}15\,\text{K}$:iin.
+Kuva on piirretty mittakaavassa. Yläasteikko on kelvinasteikko ja ala-asteikko celsiusasteikko; väli $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen on yhtä pitkä kuin väli $273{,}15\,\text{K}$:stä $373{,}15\,\text{K}$:iin.
 
 ## Esimerkki
 Suljetussa jäykässä astiassa on kaasua, joten sen tilavuus ja aineen määrä pysyvät samoina. Kaasun paine mitataan eri lämpötiloissa:
@@ -203,7 +203,7 @@ Riippumaton tarkistus: jos paine on verrannollinen kelvinlämpötilaan, $p = 100
 Mikromallin mukaan nollapaineessa hiukkasten liike olisi niin vähäistä, ettei paine enää syntyisi. Todelliset kaasut nesteytyvät jo ennen tätä lämpötilaa, joten suoran jatke on vain malli ja kuvaa raja-arvoa.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että lämpötila kaksinkertaistuu, kun se nousee $10\,{}^\circ\text{C}$:sta $20\,{}^\circ\text{C}$:een. Fysikaalisesti oikea vertailu tehdään kelvineinä: $283\,\text{K}$:sta $293\,\text{K}$:iin. Lämpötilojen suhde on $293/283 \approx 1{,}035$, eli nousu on noin $3{,}5\,\%$. Siksi hiukkasten keskimääräinen liike-energia ei kaksinkertaistu. Toinen virhe on pitää $0\,{}^\circ\text{C}$:ta alimpana mahdollisena lämpötilana. Se on vain veden jäätymispiste, ja alin mahdollinen lämpötila on $0\,\text{K}$.
+Moni ajattelee, että lämpötila kaksinkertaistuu, kun se nousee $10\,{}^\circ\text{C}$:sta $20\,{}^\circ\text{C}$:seen. Fysikaalisesti oikea vertailu tehdään kelvineinä: $283\,\text{K}$:stä $293\,\text{K}$:iin. Lämpötilojen suhde on $293/283 \approx 1{,}035$, eli nousu on noin $3{,}5\,\%$. Siksi hiukkasten keskimääräinen liike-energia ei kaksinkertaistu. Toinen virhe on pitää $0\,{}^\circ\text{C}$:ta alimpana mahdollisena lämpötilana. Se on vain veden jäätymispiste, ja alin mahdollinen lämpötila on $0\,\text{K}$.
 
 ## Tiivistelmä
 - Termodynaaminen systeemi on rajattu osa maailmaa. Sen tilaa kuvaavat tilanmuuttujat: lämpötila, paine, tilavuus ja aineen määrä.

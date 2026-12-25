@@ -262,7 +262,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi mittauksiisi ja malliin $W = Fs$. Palaa myös alun kysymykseen. Miksi repun kantaminen tasaista käytävää pitkin ei ole fysiikan tarkoittamaa työtä, vaikka olkapäät väsyvät?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja malliin $W = Fs$. Palaa myös alun kysymykseen. Miksi repun kantaminen tasaista käytävää pitkin ei ole fysiikan tarkoittamaa työtä, vaikka olkapäät väsyvät?",
       "predictions": [
         "pred-1",
         "pred-2",

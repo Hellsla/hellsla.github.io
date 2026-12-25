@@ -278,7 +278,7 @@ Kuviosta A puuttuu mittarin voima $F$, vaikka mittari vetää kappaletta. Kuvios
 ## fy3-1-L2-08
 **Annettu:** kuvaajan mittauspisteet ruudukon risteyksissä; kappaleen massa $m = 12\,\text{kg}$
 **Kysytty:** kappaleen paino $G$ newtoneina samalla taivaankappaleella
-**Periaate:** Paino on suoraan verrannollinen massaan, $G = m g$, ja kerroin $g$ on saman taivaankappaleen pinnalla kaikille kappaleille sama. Kun $g$ määritetään kuvaajasta, sillä voi laskea myös massan $12\,\text{kg}$, joka on kuvaajan ulkopuolella.
+**Periaate:** Paino on suoraan verrannollinen massaan, $G = m g$, ja kerroin $g$ on saman taivaankappaleen pinnalla kaikille kappaleille sama. Kun $g$ määritetään kuvaajasta, sillä voi laskea myös $12\,\text{kg}$:n kappaleen painon, vaikka massa on kuvaajan alueen ulkopuolella.
 **Kuvaajan lukeminen:** Luetaan pisteet ruudukon risteyksistä: $(4\,\text{kg};\ 20\,\text{N})$ ja $(10\,\text{kg};\ 50\,\text{N})$. Molemmissa $g = G/m = 5{,}0\,\text{m/s}^2$, joten pisteet ovat samalla origon kautta kulkevalla suoralla. Massa $12\,\text{kg}$ on viimeisen pisteen $(10\,\text{kg};\ 50\,\text{N})$ oikealla puolella, joten paino on yli $50\,\text{N}$. Suoraa voi jatkaa silmällä, ja vastaus $58{,}2$–$61{,}8\,\text{N}$ ($60\,\text{N} \pm 3\,\%$) hyväksytään.
 **Kaava:** $$\begin{aligned} G_1 &= g\, m_1 \\
 g &= \dfrac{G_1}{m_1} \\

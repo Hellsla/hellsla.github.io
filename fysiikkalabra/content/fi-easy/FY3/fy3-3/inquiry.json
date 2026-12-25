@@ -46,7 +46,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 1: kaasu lämpenee",
-      "prompt": "Suljetussa astiassa olevan kaasun lämpötila nostetaan $27\\,{}^\\circ\\text{C}$:sta $327\\,{}^\\circ\\text{C}$:een. Astian tilavuus ja kaasun määrä pysyvät samoina. Mitä kaasun paineelle tapahtuu?",
+      "prompt": "Suljetussa astiassa olevan kaasun lämpötila nostetaan $27\\,{}^\\circ\\text{C}$:sta $327\\,{}^\\circ\\text{C}$:seen. Astian tilavuus ja kaasun määrä pysyvät samoina. Mitä kaasun paineelle tapahtuu?",
       "justify": true,
       "reveal": {
         "after": "exp-1",
@@ -60,7 +60,7 @@
         {
           "text": "Paine kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Kokeen tulokset tukevat tätä. Teoria-arvo kasvaa 100:sta 200:aan, ja mitattu paine vaihtelee näiden ympärillä. Kelvineinä lämpötila kaksinkertaistuu, $300\\,\\text{K}$:sta $600\\,\\text{K}$:iin. Paine kasvaa samassa suhteessa."
+          "feedback": "Kokeen tulokset tukevat tätä. Teoria-arvo kasvaa 100:sta 200:aan, ja mitattu paine vaihtelee näiden ympärillä. Kelvineinä lämpötila kaksinkertaistuu, $300\\,\\text{K}$:stä $600\\,\\text{K}$:iin. Paine kasvaa samassa suhteessa."
         },
         {
           "text": "Paine pysyy samana, koska astiaan ei tule lisää kaasua.",
@@ -77,7 +77,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: astia pienenee",
-      "prompt": "Kaasun lämpötila pysyy $300\\,\\text{K}$:ssa, ja astian tilavuus puolitetaan 2,0 dm³:stä 1,0 dm³:iin. Kaasun määrä ei muutu. Mitä paineelle tapahtuu? Miksi?",
+      "prompt": "Kaasun lämpötila pysyy $300\\,\\text{K}$:ssä, ja astian tilavuus puolitetaan 2,0 dm³:stä 1,0 dm³:iin. Kaasun määrä ei muutu. Mitä paineelle tapahtuu? Miksi?",
       "justify": true,
       "reveal": {
         "after": "exp-2",
@@ -86,7 +86,7 @@
       "choices": [
         {
           "text": "Paine pysyy samana, koska lämpötila ei muutu.",
-          "feedback": "Kokeessa teoria-arvo kasvaa 50:stä 100:aan, vaikka lämpötila pysyy $300\\,\\text{K}$:ssa. Lämpötila ei yksin määrää painetta. Kun tilaa on vähemmän, samat hiukkaset osuvat seinään useammin."
+          "feedback": "Kokeessa teoria-arvo kasvaa 50:stä 100:aan, vaikka lämpötila pysyy $300\\,\\text{K}$:ssä. Lämpötila ei yksin määrää painetta. Kun tilaa on vähemmän, samat hiukkaset osuvat seinään useammin."
         },
         {
           "text": "Paine kaksinkertaistuu, koska hiukkaset osuvat seinään useammin.",
@@ -347,7 +347,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Lämpötilan kasvu",
-      "prompt": "Ilman lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:een. Mitä hiukkasten keskimääräiselle liike-energialle tapahtuu?",
+      "prompt": "Ilman lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:seen. Mitä hiukkasten keskimääräiselle liike-energialle tapahtuu?",
       "choices": [
         {
           "text": "Se kaksinkertaistuu, koska lämpötilan lukuarvo kaksinkertaistuu.",
@@ -402,7 +402,7 @@
         "Perustelen, miksi suhde lasketaan kelvineinä: liike-energia ja paine ovat verrannollisia kelvinlämpötilaan.",
         "Käytän esimerkkiä tai lukuja oikein, esimerkiksi $10\\,{}^\\circ\\text{C}$ → $20\\,{}^\\circ\\text{C}$ on kelvineinä $283\\,\\text{K}$ → $293\\,\\text{K}$."
       ],
-      "model": "Kaasun mikromallissa lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta. Harvassa kaasussa liike-energia on suoraan verrannollinen kelvinlämpötilaan. Kelvinasteikon nolla on absoluuttinen nollapiste, jossa hiukkasten liike-energia on pienimmillään. Kylmempää ei voi olla, joten negatiivisia kelvinlämpötiloja ei ole. Celsiusasteikon nolla on vain veden jäätymispiste. Hiukkaset eivät ole siinä lähelläkään levossa. Siksi suhde lasketaan kelvineinä. Kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:een, se nousee $283\\,\\text{K}$:sta $293\\,\\text{K}$:iin, eli vain noin $3{,}5\\,\\%$. Hiukkasten keskimääräinen liike-energia ei siis kaksinkertaistu.",
+      "model": "Kaasun mikromallissa lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta. Harvassa kaasussa liike-energia on suoraan verrannollinen kelvinlämpötilaan. Kelvinasteikon nolla on absoluuttinen nollapiste, jossa hiukkasten liike-energia on pienimmillään. Kylmempää ei voi olla, joten negatiivisia kelvinlämpötiloja ei ole. Celsiusasteikon nolla on vain veden jäätymispiste. Hiukkaset eivät ole siinä lähelläkään levossa. Siksi suhde lasketaan kelvineinä. Kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:seen, se nousee $283\\,\\text{K}$:stä $293\\,\\text{K}$:iin, eli vain noin $3{,}5\\,\\%$. Hiukkasten keskimääräinen liike-energia ei siis kaksinkertaistu.",
       "optional": true
     },
     {

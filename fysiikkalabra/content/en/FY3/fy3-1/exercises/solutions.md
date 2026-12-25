@@ -300,7 +300,7 @@ Diagram D also has the force $F_\text{k}$, which is the force of the body on the
 ## fy3-1-L2-08
 **Given:** the measurement points of the graph at grid crossings; the mass of the object $m = 12\,\text{kg}$
 **Find:** the weight $G$ of the object in newtons on the same celestial body
-**Principle:** Weight is directly proportional to mass, $G = m g$, and the factor $g$ is the same for every object on the surface of the same celestial body. Once $g$ is found from the graph, it can also be used for the mass $12\,\text{kg}$, which is outside the graph.
+**Principle:** Weight is directly proportional to mass, $G = m g$, and the factor $g$ is the same for every object on the surface of the same celestial body. Once $g$ is found from the graph, it can also be used to find the weight of the $12\,\text{kg}$ object, although its mass is outside the range of the graph.
 **Reading the graph:** Read the points from the grid crossings: $(4\,\text{kg};\ 20\,\text{N})$ and $(10\,\text{kg};\ 50\,\text{N})$. In both, $g = G/m = 5.0\,\text{m/s}^2$, so the points lie on the same straight line through the origin.
 
 The mass $12\,\text{kg}$ is to the right of the last point $(10\,\text{kg};\ 50\,\text{N})$, so the weight is more than $50\,\text{N}$. The line can be extended by eye, and an answer of $58.2$–$61.8\,\text{N}$ ($60\,\text{N} \pm 3\,\%$) is accepted.

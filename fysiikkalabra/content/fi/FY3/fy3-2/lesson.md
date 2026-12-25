@@ -54,7 +54,7 @@ Kun vakiovoima on liikkeen suuntainen, voiman tekemä työ on voiman ja matkan t
 ```kaavat
 voiman tekemä työ :: W = F s
 ```
-missä $W$ on työ (J), $F$ voiman suuruus (N) ja $s$ kappaleen kulkema matka (m). Yksi joule on työ, jonka yhden newtonin voima tekee yhden metrin matkalla: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
+missä $W$ on työ (J), $F$ voiman suuruus (N) ja $s$ kappaleen kulkema matka (m). Liikettä vastustavan voiman, kuten kitkan, työ on negatiivinen: $W = -F s$. Yksi joule on työ, jonka yhden newtonin voima tekee yhden metrin matkalla: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
 
 Jos voima muuttuu matkan aikana, työ on $(s,F)$-kuvaajassa voimakäyrän ja $s$-akselin väliin jäävä pinta-ala. Vakiovoimalla pinta-ala on suorakulmio, jonka ala on $F \cdot s$, joten sama laskusääntö toimii molemmissa tapauksissa. Monimutkaisen kuvaajan pinta-alan voi laskea jakamalla se suorakulmioihin, kolmioihin ja puolisuunnikkaisiin.
 
