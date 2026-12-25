@@ -36,7 +36,7 @@
 **Conversions:** Not needed: the refractive indices have no unit, and the angle is in degrees.
 **Substitution:** $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 60.0^\circ}{1.52} = \dfrac{0.8660}{1.52} = 0.5698$, so $\alpha_2 = 34.73^\circ$
 **Answer:** $\alpha_2 \approx 34.7^\circ$, three significant figures like the angle of incidence $60.0^\circ$ and the refractive indices.
-**Reasonableness:** The angle of refraction is smaller than the angle of incidence, so the ray was refracted towards the normal, as it should be into an optically denser material. Check: $1.52 \cdot \sin 34.7^\circ \approx 0.866 = \sin 60.0^\circ$.
+**Reasonableness:** The angle of refraction is smaller than the angle of incidence, so the ray was refracted towards the normal, as it should be into an optically denser material. Check: $1.52 \cdot \sin 34.73^\circ \approx 0.866 = \sin 60.0^\circ$.
 
 ## fy7-10-L1-05
 **Given:** angle of incidence in water $\alpha_1 = 40.0^\circ$, refractive index of water $n_1 = 1.33$, refractive index of air $n_2 = 1.00$
@@ -163,7 +163,7 @@
 **Conversions:** Not needed: the refractive indices have no unit, and the angle is in degrees.
 **Substitution:** $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 50.0^\circ}{1.33} = \dfrac{0.7660}{1.33} = 0.5760$, so $\alpha_2 = 35.17^\circ$
 **Answer:** $\alpha_2 \approx 35.2^\circ$, three significant figures like the angle of incidence and the refractive indices.
-**Reasonableness:** The student's result does not satisfy the law of refraction: $1.33 \cdot \sin 37.6^\circ = 0.811$, but $1.00 \cdot \sin 50.0^\circ = 0.766$. With the correct angle $1.33 \cdot \sin 35.2^\circ = 0.766$, so the sines match.
+**Reasonableness:** The student's result does not satisfy the law of refraction: $1.33 \cdot \sin 37.6^\circ = 0.811$, but $1.00 \cdot \sin 50.0^\circ = 0.766$. With the correct angle $1.33 \cdot \sin 35.17^\circ = 0.766$, so the sines match.
 
 ## fy7-10-L2-07
 **Given:** angle of incidence $\alpha_1 = 45.0^\circ \pm 0.5^\circ$, angle of refraction $\alpha_2 = 28.0^\circ \pm 0.5^\circ$, refractive index of air $n_1 = 1.00$

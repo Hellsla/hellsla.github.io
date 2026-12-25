@@ -218,7 +218,7 @@ voltage induced in a coil :: e_\text{ka} = -N \frac{\Delta \Phi}{\Delta t}
 ```
 where $e_\text{ka}$ is the average induced voltage (V) in the time interval $\Delta t$, $N$ the number of turns of the loop, $\Delta\Phi$ the change in magnetic flux (Wb) and $\Delta t$ the time taken by the change (s). When the flux changes steadily, the voltage is constant, and it is written simply $e$. The minus sign tells us that the field of the induced current opposes the change in flux. The magnitude is calculated without the sign, and the direction is deduced from Lenz's law.
 
-Conservation of energy tells us where the energy of a falling magnet goes. When the magnet falls a height $h$, its potential energy decreases by $mgh$. Part of it is converted into kinetic energy, and the rest, through the eddy currents, into internal energy $Q$ of the tube (air resistance is ignored):
+Conservation of energy tells us where the energy of a falling magnet goes. When a magnet starting from rest falls a height $h$, its potential energy decreases by $mgh$. Part of it is converted into kinetic energy, and the rest, through the eddy currents, into internal energy $Q$ of the tube (air resistance and friction are ignored):
 ```latex
 \begin{aligned}
 &mgh = \tfrac{1}{2} m v^2 + Q \\
@@ -229,7 +229,7 @@ where $m$ is the mass of the magnet (kg), $g = 9.81\,\text{m/s}^2$, $h$ the heig
 ```kaavat
 instantaneous power :: P = F v
 ```
-where $P$ is the power (W), $F$ the braking force (N) and $v$ the speed (m/s). The same formula holds for every eddy-current brake: the braking force times the speed is the power at which mechanical energy is converted into internal energy.
+where $P$ is the power (W), $F$ the magnitude of the braking force (N) and $v$ the speed (m/s). The force acts against the motion, so $P$ is the absolute value of its mechanical power. The same formula holds for every eddy-current brake: the magnitude of the braking force times the speed is the power at which mechanical energy is converted into internal energy.
 
 <svg data-fig="energy" viewBox="0 0 600 360" role="img" aria-label="Bar chart to scale: the energies when a 20 g magnet has fallen through a tube one metre long. In the plastic tube the decrease of 196 mJ in potential energy has been converted entirely into kinetic energy, and no internal energy is produced. In the copper tube the potential energy decreases by the same amount, but the kinetic energy is only 0.2 mJ, so little that the bar cannot be seen, and almost all of it, 196 mJ, has been converted into internal energy of the tube." style="max-width:100%;font-size:24px">
   <line x1="100" y1="227.5" x2="560" y2="227.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -326,7 +326,7 @@ Many people think that a copper tube slows the magnet because the magnet sticks 
 
 ## Summary
 - Lenz's law: the magnetic field of the induced current opposes the change that induces the current. A ring repels an approaching magnet and attracts one that is moving away.
-- Lenz's law follows from conservation of energy. The work done in moving the magnet is converted into the electrical energy of the induced current and further into internal energy of the conductor: $Q = mgh - \tfrac{1}{2} m v^2$.
+- Lenz's law follows from conservation of energy. The work done in moving the magnet is converted into the electrical energy of the induced current and further into internal energy of the conductor. For a magnet falling from rest, $Q = mgh - \tfrac{1}{2} m v^2$ when air resistance and friction are ignored.
 - In a changing magnetic field, eddy currents appear in a piece of metal. At ordinary speeds they brake motion the more strongly, the greater the speed, and the power of the braking is $P = F v$.
 - Eddy currents are used in the induction brake, the induction hob and the metal detector. The iron core of a transformer or a motor is built from insulated laminations so that the eddy currents and their energy loss stay small.
 

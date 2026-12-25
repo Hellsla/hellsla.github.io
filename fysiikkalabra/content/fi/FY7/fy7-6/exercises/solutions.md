@@ -118,7 +118,7 @@ Vaihtoehto, jossa muovin keveys kasvattaa painovoimaa, on väärä, koska painov
 **Vastaus:** $27\,\text{mW}$, kaksi merkitsevää numeroa kuten massassa $20\,\text{g}$. Kohta a): $t_{\text{ka}} = 7{,}32\,\text{s}$ ja keskivauhti $0{,}14\,\text{m/s}$. Kohta b): $27\,\text{mW}$. Kohta c): paksuseinäinen putki jarruttaa samalla vauhdilla voimakkaammin, koska tasaisella vauhdilla voima on molemmissa putkissa sama, $m g$, mutta paksuseinäisessä putkessa vauhti on pienempi ($F : v$ on siellä suurempi).
 **Järkevyys:** Tasaisella vauhdilla jarruttava voima on molemmissa putkissa sama, $m g = 0{,}196\,\text{N}$. Ohutseinäisessä putkessa vauhti on $0{,}25\,\text{m/s}$, paksuseinäisessä vain $0{,}14\,\text{m/s}$, joten sama voima syntyy paksuseinäisessä putkessa pienemmällä vauhdilla. Voima vauhtia kohti $F : v$ on siellä noin $1{,}4\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$ ja ohutseinäisessä noin $0{,}78\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$: paksuseinäinen putki jarruttaa samalla vauhdilla voimakkaammin, koska siinä on enemmän johdetta pyörrevirroille.
 
-Putkien keskiaikojen ero $3{,}3\,\text{s}$ on paljon suurempi kuin yksittäisten aikojen vaihtelu, joten ero on todellinen.
+Putkien putoamisaikojen keskiarvojen ero $3{,}3\,\text{s}$ on paljon suurempi kuin yksittäisten aikojen vaihtelu, joten ero on todellinen.
 ## fy7-6-L2-06
 **Kysytty:** virhe opiskelijan päättelyssä, renkaan magneetin puoleiselle sivulle syntyvä napa ja se, miksi virheellinen sääntö rikkoisi energian säilymisen
 **Periaate:** Lenzin lain mukaan induktiovirran oma magneettikenttä vastustaa sitä vuon muutosta, joka virran synnyttää. Vuon kasvaessa kenttä pyrkii pienentämään vuota. Energian säilyminen vaatii, että magneetin liikuttaja tekee työn, josta induktiovirran energia tulee.
@@ -181,7 +181,7 @@ Pyörrevirrat muuttavat heilurin mekaanista energiaa levyn sisäenergiaksi, ja h
 Levyn paksuus rajaa virtasilmukan kokoa: ohuessa levyssä silmukan pinta-ala on pieni, joten vuon muutos ja induktiojännite ovat pieniä. Sydämen tilavuus ja raudan resistiivisyys pysyvät samoina, joten teho on verrannollinen levyyn indusoituvan sähkökentän neliöön. Kenttä on verrannollinen levyn paksuuteen, joten teho on verrannollinen paksuuden neliöön. Ohut levy vähentää siksi häviötä paljon.
 **Kaava:** $P = k d^2$, josta $k = \dfrac{P}{d^2}$
 **Muunnokset:** Ei tarvita: $k$ saadaan yksikössä $\tfrac{\text{W}}{\text{mm}^2}$.
-**Sijoitus:** Suhteet ovat $\dfrac{1{,}21}{1{,}00^2} = 1{,}21$, $\dfrac{0{,}76}{0{,}80^2} = 1{,}19$, $\dfrac{0{,}31}{0{,}50^2} = 1{,}24$ ja $\dfrac{0{,}073}{0{,}25^2} = 1{,}17$ yksikössä $\tfrac{\text{W}}{\text{mm}^2}$. Summa on $4{,}805\,\tfrac{\text{W}}{\text{mm}^2}$, joten $k = 1{,}201\,\tfrac{\text{W}}{\text{mm}^2}$ ja $P = 1{,}201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0{,}35\,\text{mm})^2 = 0{,}147\,\text{W}$
+**Sijoitus:** Suhteet ovat $\dfrac{1{,}21}{1{,}00^2} = 1{,}21$, $\dfrac{0{,}76}{0{,}80^2} = 1{,}19$, $\dfrac{0{,}31}{0{,}50^2} = 1{,}24$ ja $\dfrac{0{,}073}{0{,}25^2} = 1{,}17$ yksikössä $\tfrac{\text{W}}{\text{mm}^2}$. Summa on $4{,}806\,\tfrac{\text{W}}{\text{mm}^2}$, joten $k = 1{,}201\,\tfrac{\text{W}}{\text{mm}^2}$ ja $P = 1{,}201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0{,}35\,\text{mm})^2 = 0{,}147\,\text{W}$
 **Vastaus:** $0{,}15\,\text{W}$, kaksi merkitsevää numeroa kuten mittaustuloksissa. Suhde $P : d^2$ on vakio, joten $P$ on verrannollinen paksuuden neliöön. Kohta d): paksuudella $1{,}0\,\text{mm}$ häviö on noin $8{,}2$-kertainen verrattuna $0{,}35\,\text{mm}$:n levyihin.
 **Järkevyys:** Suhteet ovat välillä $1{,}17\ldots1{,}24\,\tfrac{\text{W}}{\text{mm}^2}$, korkeintaan noin $3\,\%$ keskiarvosta, joten neliöllinen riippuvuus sopii aineistoon. Paksuuden puolittaminen jakaa tehon neljällä: $1{,}21\,\text{W} : 4 = 0{,}30\,\text{W}$, mikä vastaa mitattua arvoa $0{,}31\,\text{W}$. Paksuuksien suhde on $\dfrac{1{,}0\,\text{mm}}{0{,}35\,\text{mm}} = 2{,}86$, joten häviöiden suhde on $2{,}86^2 = 8{,}2$; siksi rautasydän kootaan ohuista eristetyistä levyistä.
 
@@ -204,7 +204,7 @@ Jos induktiovirta vahvistaisi vuon kasvua, rengas ja käämi vetäisivät toisia
 **Kaava:** $P = F v$
 **Muunnokset:** $1\,\text{W} = 1000\,\text{mW}$
 **Sijoitus:** $P = 0{,}40\,\text{N} \cdot 0{,}25\,\text{m/s} = 0{,}100\,\text{W} = 100\,\text{mW}$
-**Vastaus:** $100\,\text{mW}$, kaksi merkitsevää numeroa kuten luetussa voimassa $0{,}40\,\text{N}$ ja vauhdissa $0{,}25\,\text{m/s}$.
+**Vastaus:** $1{,}0 \cdot 10^2\,\text{mW}$ eli $0{,}10\,\text{W}$, kaksi merkitsevää numeroa kuten luetussa voimassa $0{,}40\,\text{N}$ ja vauhdissa $0{,}25\,\text{m/s}$.
 **Järkevyys:** Voima kasvaa suoraan vauhdin mukana, joten teho kasvaa vauhdin neliön mukana: puolta pienemmällä vauhdilla $0{,}125\,\text{m/s}$ voima olisi $0{,}20\,\text{N}$ ja teho vain $25\,\text{mW}$. Kymmenesosa watista on pieni teho, joten putki ei tunnu lämpenevän.
 
 ## fy7-6-L3-06

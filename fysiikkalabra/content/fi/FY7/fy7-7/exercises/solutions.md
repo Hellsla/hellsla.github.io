@@ -35,7 +35,7 @@
 **Kaava:** $f = \dfrac{n}{t}$, missä $n$ on kierrosten lukumäärä ajassa $t$
 **Muunnokset:** $t = 1\,\text{min} = 60\,\text{s}$
 **Sijoitus:** $f = \dfrac{1500}{60\,\text{s}} = 25\,\tfrac{1}{\text{s}} = 25\,\text{Hz}$
-**Vastaus:** $25\,\text{Hz}$; lukema $1500$ kierrosta minuutissa on tarkka, joten tulos on täsmälleen $25\,\text{Hz}$.
+**Vastaus:** $25\,\text{Hz}$. Lukema $1500$ kierrosta minuutissa on tarkka, joten tulos on täsmälleen $25\,\text{Hz}$.
 **Järkevyys:** Verkon taajuus $50\,\text{Hz}$ vastaisi yhdellä magneettinapaparilla $3000$ kierrosta minuutissa. Puolet siitä antaa puolet taajuudesta, joten tällaisessa generaattorissa on kaksi napaparia, jotta jännitteen taajuus olisi $50\,\text{Hz}$.
 
 ## fy7-7-L1-05
@@ -81,7 +81,7 @@
 **Muunnokset:** $A = 6{,}0 \cdot 0{,}01\,\text{m} \cdot 8{,}0 \cdot 0{,}01\,\text{m} = 0{,}0048\,\text{m}^2$ ja $f = \dfrac{1200}{60\,\text{s}} = 20\,\text{Hz}$
 **Sijoitus:** $$\begin{aligned} e_0 &= 150 \cdot 0{,}25\,\text{T} \cdot 0{,}0048\,\text{m}^2 \\ &\cdot 2\pi \cdot 20\,\tfrac{1}{\text{s}} \\ &= 22{,}62\,\text{V} \end{aligned}$$
 **Vastaus:** $23\,\text{V}$, kaksi merkitsevää numeroa kuten käämin mitoissa ja magneettivuon tiheydessä.
-**Järkevyys:** Pyöreillä luvuilla $$\begin{aligned} &150 \cdot 0{,}25\,\text{T} \cdot 0{,}005\,\text{m}^2 \\ &\approx 0{,}19\,\text{Wb} \end{aligned}$$ ja $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, joten $e_0 \approx 23\,\text{V}$. Jos pyörimisnopeutta $1200\,\text{r/min}$ olisi käytetty hertseinä, tulos olisi $60$-kertainen.
+**Järkevyys:** Pyöreillä luvuilla $$\begin{aligned} &150 \cdot 0{,}25\,\text{T} \cdot 0{,}005\,\text{m}^2 \\ &\approx 0{,}19\,\text{Wb} \end{aligned}$$ ja $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, joten $e_0 \approx 24\,\text{V}$, samaa suuruusluokkaa kuin $23\,\text{V}$. Jos pyörimisnopeutta $1200\,\text{r/min}$ olisi käytetty hertseinä, tulos olisi $60$-kertainen.
 
 ## fy7-7-L2-02
 **Annettu:** kierroksia $N = 200$, pinta-ala $A = 30\,\text{cm}^2$, kuvaajasta luettu huippuarvo ja jaksonaika
@@ -118,7 +118,7 @@
 **Annettu:** taulukon $14$ mittapistettä, joissa jännite $e$ ajan $t$ funktiona; jännite on sinimuotoinen
 **Kysytty:** a) jaksonaika $T$ ja taajuus $f$, b) huippuarvo $e_0$, c) tehollinen arvo $U$ voltteina
 **Periaate:** Sinimuotoisen jännitteen jaksonaika on aika, jonka kuluttua jännite on samassa arvossa ja kulkee samaan suuntaan. Huippuarvo on jännitteen itseisarvon suurin arvo, ja tehollinen arvo on huippuarvo jaettuna luvulla $\sqrt{2}$.
-**Kuvaajan lukeminen:** Taulukossa jännite on nolla ja nousemassa hetkellä $0\,\text{ms}$ (arvo $0{,}1\,\text{V}$) ja uudelleen hetkellä $24\,\text{ms}$ (arvo $0{,}0\,\text{V}$), joten $T = 24\,\text{ms}$. Jännite on nolla myös hetkellä $12\,\text{ms}$ (arvo $-0{,}1\,\text{V}$) eli puolen jakson kohdalla. Suurin jännite on $8{,}4\,\text{V}$ hetkellä $6\,\text{ms}$ ja pienin $-8{,}4\,\text{V}$ hetkellä $18\,\text{ms}$, joten $e_0 = 8{,}4\,\text{V}$.
+**Taulukon lukeminen:** Taulukossa jännite on nolla ja nousemassa hetkellä $0\,\text{ms}$ (arvo $0{,}1\,\text{V}$) ja uudelleen hetkellä $24\,\text{ms}$ (arvo $0{,}0\,\text{V}$), joten $T = 24\,\text{ms}$. Jännite on nolla myös hetkellä $12\,\text{ms}$ (arvo $-0{,}1\,\text{V}$) eli puolen jakson kohdalla. Suurin jännite on $8{,}4\,\text{V}$ hetkellä $6\,\text{ms}$ ja pienin $-8{,}4\,\text{V}$ hetkellä $18\,\text{ms}$, joten $e_0 = 8{,}4\,\text{V}$.
 **Kaava:** $f = \dfrac{1}{T}$ ja $U = \dfrac{e_0}{\sqrt{2}}$
 **Muunnokset:** $T = 24\,\text{ms} = 24 \cdot 0{,}001\,\text{s} = 0{,}024\,\text{s}$
 **Sijoitus:** $f = \dfrac{1}{0{,}024\,\text{s}} = 41{,}7\,\text{Hz}$ ja $U = \dfrac{8{,}4\,\text{V}}{\sqrt{2}} = 5{,}94\,\text{V}$
@@ -233,5 +233,5 @@ Nopeassa liikkeessä sama vuon muutos tapahtuu lyhyemmässä ajassa, joten muuto
 **Kohta d):** Generaattorissa käämi pyörii magneettikentässä, joten käämin läpi kulkeva vuo $\Phi = BA\cos(2\pi f t)$ muuttuu koko ajan, vaikka kenttä pysyy samana. Vuo kasvaa ja pienenee vuorotellen, kuten simulaatiossa magneettia edestakaisin liikutettaessa. Siksi jännitteen merkki vaihtuu jaksollisesti ja syntyy vaihtojännite $e = e_0 \sin(2\pi f t)$. Nopeampi pyöriminen muuttaa vuota nopeammin ja kasvattaa huippuarvoa $e_0 = NBA \cdot 2\pi f$, kuten nopea magneetin liike simulaatiossa.
 
 Kun generaattoriin kytketään kuorma, esimerkiksi lamppu, käämissä kulkee induktiovirta. Magneettikenttä kohdistaa virralliseen käämiin voiman, joka Lenzin lain mukaan vastustaa pyörimistä. Käämin pyörittäjän, esimerkiksi turbiinin, on tehtävä työtä tätä voimaa vastaan. Tämä mekaaninen työ muuntuu sähköenergiaksi, jonka virta siirtää kuormaan. Ilman kuormaa jännite syntyy, mutta virtaa ei kulje eikä sähköenergiaa siirry.
-**Vastaus:** $2{,}0\,\text{mV}$ nopeassa työnnössä ja $0{,}50\,\text{mV}$ hitaassa. Tuloksissa on kaksi merkitsevää numeroa kuten vuon muutoksessa $0{,}25\,\text{mWb}$ ja ajoissa; kierrosten lukumäärä on tarkka arvo.
+**Vastaus:** Keskimääräinen jännite on $2{,}0\,\text{mV}$ nopeassa työnnössä ja $0{,}50\,\text{mV}$ hitaassa. Tuloksissa on kaksi merkitsevää numeroa kuten vuon muutoksessa $0{,}25\,\text{mWb}$ ja ajoissa; kierrosten lukumäärä on tarkka arvo.
 **Järkevyys:** Yksiköt sopivat: $1\,\tfrac{\text{Wb}}{\text{s}} = 1\,\text{V}$. Jännitteiden suhde on $2{,}0\,\text{mV} : 0{,}50\,\text{mV} = 4$, sama kuin aikojen suhde $2{,}0\,\text{s} : 0{,}50\,\text{s} = 4$, kuten käänteinen verrannollisuus vaatii. Millivolttien suuruusluokka on uskottava neljän kierroksen käämille. Generaattorin käämissä kierroksia on satoja ja vuo muuttuu kymmeniä kertoja sekunnissa, joten jännite on voltteja tai enemmän.

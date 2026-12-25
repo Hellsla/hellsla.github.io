@@ -184,7 +184,7 @@
 A: $\dfrac{1.48}{1.46} - 1 = 0.0137$,
 B: $\dfrac{1.50}{1.47} - 1 = 0.0204$ and
 C: $\dfrac{1.46}{1.45} - 1 = 0.0069$.
-**Answer:** The acceptance angle of fibre B is $17.3^\circ$, three significant figures like the refractive indices. The limit $17.37^\circ$ is rounded down, because light arriving at a larger angle does not stay in the core. The difference of the refractive indices $n_1 - n_2 = 0.03$ is a number of one significant figure, so the result is sensitive to the rounding of the refractive indices. For fibres A and C the acceptance angles are $14.0^\circ$ and $9.8^\circ$. For fibre B the difference of the refractive indices is the largest, and therefore both the acceptance angle and the delay ratio ($2.0\,\%$) are the largest: the fibre accepts the most light, but the pulse spreads the most. For fibre C both are the smallest.
+**Answer:** The acceptance angle of fibre B is $17.3^\circ$, three significant figures like the refractive indices. The limit $17.37^\circ$ is rounded down, because light arriving at a larger angle does not stay in the core. The difference of the refractive indices $n_1 - n_2 = 0.03$ is small, so the result is sensitive to the rounding of the refractive indices. For fibres A and C the acceptance angles are $14.0^\circ$ and $9.8^\circ$. For fibre B the difference of the refractive indices is the largest, and therefore both the acceptance angle and the delay ratio ($2.0\,\%$) are the largest: the fibre accepts the most light, but the pulse spreads the most. For fibre C both are the smallest.
 **Reasonableness:** Check for fibre B: when the ray in the core is at the angle $11.48^\circ$ to the axis, it meets the boundary at the angle $78.52^\circ$, that is exactly at the critical angle, and $1.50 \cdot \sin 11.48^\circ = 0.2985 = 1.00 \cdot \sin 17.37^\circ$. The acceptance angles are small because the refractive indices are almost equal. For fibre B the delay is $2.0\,\%$ and for fibre C only $0.69\,\%$, that is about a third.
 
 ## fy7-12-L3-05
@@ -197,7 +197,7 @@ C: $\dfrac{1.46}{1.45} - 1 = 0.0069$.
 **Formula:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \sin\alpha &= \frac{R - a}{R + a} \\ \alpha &= \alpha_\text{r} \\ \frac{R - a}{R + a} &= \frac{n_2}{n_1} \\ n_1 (R - a) &= n_2 (R + a) \\ R_\text{min} &= a\,\frac{n_1 + n_2}{n_1 - n_2} \end{aligned}$$
 **Conversions:** Not needed: $R_\text{min}$ comes out in the same unit as $a$, in millimetres.
 **Substitution:** $R_\text{min} = 0.50\,\text{mm} \cdot \dfrac{1.49 + 1.40}{1.49 - 1.40} = 0.50\,\text{mm} \cdot \dfrac{2.89}{0.09} = 0.50\,\text{mm} \cdot 32.11 = 16.06\,\text{mm}$
-**Answer:** $R_\text{min} \approx 16.1\,\text{mm}$. The accuracy is limited by the difference of the refractive indices $n_1 - n_2 = 0.09$. In a sharper bend some of the light leaks into the cladding.
+**Answer:** $R_\text{min} \approx 16.1\,\text{mm}$. The answer has three significant figures like the refractive indices, but the small difference $n_1 - n_2 = 0.09$ makes the result sensitive to their rounding. The limit is a minimum value, so it is rounded up. In a sharper bend some of the light leaks into the cladding.
 **Reasonableness:** Check: when $R = 16.06\,\text{mm}$, the ratio $(R - a) : (R + a)$ is $15.56 : 16.56 = 0.9396$. Likewise $1.40 : 1.49 = 0.9396$, so the angle of incidence is exactly the critical angle $\sin^{-1} 0.9396 = 70.0^\circ$. The table agrees with the result: at the radii $20.0\,\text{mm}$ and larger the power is at least $96\,\%$, but at the radii $15.0\,\text{mm}$ and $5.0\,\text{mm}$ it is only $88\,\%$ and $31\,\%$. The power does not drop to zero exactly at $R_\text{min}$, because below it at first only a thin part of the light travelling next to the inner edge leaks out, and the leaking share grows gradually as the radius gets smaller. Obliquely travelling rays leak already at slightly larger radii.
 
 ## fy7-12-L2-08
@@ -238,7 +238,7 @@ The reason is therefore that the angle of incidence $50.0^\circ$ is larger than 
 **Formula:** $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ (for the check), $v = \dfrac{c}{n_1}$
 **Conversions:** $1\,\text{m/s} = 10^{-3}\,\text{km/s}$, so $v = \dfrac{3.00 \cdot 10^8\,\text{m/s}}{n_1} = \dfrac{3.00 \cdot 10^5\,\text{km/s}}{n_1}$.
 **Substitution:** $v = \dfrac{3.00 \cdot 10^5\,\text{km/s}}{1.74} = 1.724 \cdot 10^5\,\text{km/s}$. Check from the formula: $n_1 = \dfrac{1.00}{\sin 35.0^\circ} = 1.743$.
-**Answer:** $1.72 \cdot 10^5\,\text{km/s}$, three significant figures like the critical angle and the speed of light. The refractive index is about $1.74$.
+**Answer:** about $1.7 \cdot 10^5\,\text{km/s}$, two significant figures, because the accuracy is limited by how accurately the graph can be read ($n_1 = 1.74 \pm 0.02$).
 **Reasonableness:** Light travels more slowly in a substance than in vacuum ($3.00 \cdot 10^5\,\text{km/s}$), and here the speed is about $57\,\%$ of it. The refractive index $1.74$ lies between glass ($1.50$) and diamond ($2.42$), so the speed must lie between the speed in glass ($2.00 \cdot 10^5\,\text{km/s}$) and in diamond ($1.24 \cdot 10^5\,\text{km/s}$).
 
 ## fy7-12-L2-10
@@ -252,7 +252,7 @@ The reason is therefore that the angle of incidence $50.0^\circ$ is larger than 
 
 **Estimate in your head.** $t \approx \dfrac{1.5\cdot10^{5}}{3\cdot10^{8}}\,\text{s} = 5\cdot10^{-4}\,\text{s}$, so about $10^{-3}\,\text{s}$.
 
-**Closer calculation.** $t = nL : c = 4.9\cdot10^{-4}\,\text{s}$. The factor 4.9 is above $3$, so the order of magnitude is $10^{-3}\,\text{s}$.
+**Closer calculation.** $t = nL : c = 4.9\cdot10^{-4}\,\text{s}$. The boundary between orders of magnitude is a factor of about $3$ (more precisely $\sqrt{10} \approx 3.2$), and $4.9$ is above it, so the order of magnitude is $10^{-3}\,\text{s}$ (chapter *Physics as a science and the scales of the universe*).
 
 **Answer:** $10^{-3}\,\text{s}$. Reasoning: $t = nL : c$ with the length in metres.
 

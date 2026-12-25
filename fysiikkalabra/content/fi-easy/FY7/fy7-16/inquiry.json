@@ -65,7 +65,7 @@
         {
           "text": "Noin viidesosa, koska yhä harvempi kenttäviiva yltää vastaanottimeen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: jännite pieneni arvosta $4{,}40\\,\\text{V}$ arvoon $0{,}869\\,\\text{V}$, eli jäljelle jäi $19{,}7\\,\\%$. Vuo vastaanottimen läpi pienenee jyrkästi, koska lähettimen kenttäviivat kääntyvät takaisin jo lähellä käämiä."
+          "feedback": "Mallin arvot tukevat tätä: jännite pieneni arvosta $4{,}404\\,\\text{V}$ arvoon $0{,}869\\,\\text{V}$, eli jäljelle jäi $19{,}7\\,\\%$. Vuo vastaanottimen läpi pienenee jyrkästi, koska lähettimen kenttäviivat kääntyvät takaisin jo lähellä käämiä."
         },
         {
           "text": "Ei mitään, koska induktio toimii vain, kun käämit koskettavat toisiaan.",
@@ -220,7 +220,7 @@
         "hints": [
           "Etsi taulukosta jännitteen huippuarvot etäisyyksillä $3\\,\\text{mm}$ ja $20\\,\\text{mm}$.",
           "Osuus on $e_0(20\\,\\text{mm}) : e_0(3\\,\\text{mm})$ kerrottuna sadalla.",
-          "$0{,}869\\,\\text{V} : 4{,}40\\,\\text{V}$ ja tulos prosentteina."
+          "$0{,}869\\,\\text{V} : 4{,}404\\,\\text{V}$ ja tulos prosentteina."
         ],
         "mistakes": [
           {
@@ -232,7 +232,7 @@
             "feedback": "Jaoit väärin päin. Jäljellä oleva osuus on pienempi kuin $100\\,\\%$: jaa $20\\,\\text{mm}$:n jännite $3\\,\\text{mm}$:n jännitteellä."
           }
         ],
-        "solution": "**Annettu:** simulaation lukemat lähetinkäämin säteellä $R_1 = 20\\,\\text{mm}$: $e_0 = 4{,}404\\,\\text{V}$ etäisyydellä $3\\,\\text{mm}$ ja $e_0 = 0{,}8692\\,\\text{V}$ etäisyydellä $20\\,\\text{mm}$\n\n**Kysytty:** jäljellä oleva osuus jännitteestä prosentteina\n\n**Periaate:** Lähetinkäämin virta pysyy samana, joten jännitteiden suhde kertoo, kuinka paljon vuo vastaanottimen läpi on pienentynyt. Jännite on verrannollinen vuohon, koska $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ ja $N_2$ ja $f$ pysyvät samoina.\n\n**Kaava:** osuus $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: kumpikin jännite on voltteina, ja yksikkö supistuu.\n\n**Sijoitus:** osuus $= \\dfrac{0{,}8692\\,\\text{V}}{4{,}404\\,\\text{V}} \\cdot 100\\,\\% = 19{,}74\\,\\%$\n\n**Vastaus:** noin $19{,}7\\,\\%$ eli noin viidesosa, kolmella merkitsevällä numerolla kuten lukemat.\n\n**Järkevyys:** Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\\,\\text{mm}$:n päässä kuusi kenttäviivaa ja $20\\,\\text{mm}$:n päässä vain yksi, mikä sopii noin viidesosaan."
+        "solution": "**Annettu:** simulaation lukemat lähetinkäämin säteellä $R_1 = 20\\,\\text{mm}$: $e_0 = 4{,}404\\,\\text{V}$ etäisyydellä $3\\,\\text{mm}$ ja $e_0 = 0{,}869\\,\\text{V}$ etäisyydellä $20\\,\\text{mm}$\n\n**Kysytty:** jäljellä oleva osuus jännitteestä prosentteina\n\n**Periaate:** Lähetinkäämin virta pysyy samana, joten jännitteiden suhde kertoo, kuinka paljon vuo vastaanottimen läpi on pienentynyt. Jännite on verrannollinen vuohon, koska $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ ja $N_2$ ja $f$ pysyvät samoina.\n\n**Kaava:** osuus $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: kumpikin jännite on voltteina, ja yksikkö supistuu.\n\n**Sijoitus:** osuus $= \\dfrac{0{,}869\\,\\text{V}}{4{,}404\\,\\text{V}} \\cdot 100\\,\\% = 19{,}73\\,\\%$\n\n**Vastaus:** noin $19{,}7\\,\\%$ eli noin viidesosa, kolmella merkitsevällä numerolla kuten lukemat.\n\n**Järkevyys:** Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\\,\\text{mm}$:n päässä kuusi kenttäviivaa ja $20\\,\\text{mm}$:n päässä vain yksi, mikä sopii noin viidesosaan."
       }
     },
     {

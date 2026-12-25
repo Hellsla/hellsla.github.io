@@ -48,7 +48,7 @@
    "luku": "fy7-4",
    "aihe": "fy7-magnetismi",
    "kasite": "Virtajohtimen voima",
-   "maaritelma": "Magneettikentässä olevaan virralliseen johtimeen kohdistuva voima.",
+   "maaritelma": "Tasaisessa magneettikentässä olevaan suoraan virralliseen johtimeen kohdistuva voima; $\\alpha$ on virran ja kentän välinen kulma.",
    "kaava": "F = IlB\\sin\\alpha",
    "kaava_puhe": "F on I kertaa l kertaa B kertaa sini alfa"
   },
@@ -68,7 +68,7 @@
    "luku": null,
    "aihe": "fy7-magnetismi",
    "kasite": "Solenoidi",
-   "maaritelma": "Käämi, jonka sisällä syntyy tasainen magneettikenttä virran kulkiessa."
+   "maaritelma": "Pitkä käämi, jonka sisällä syntyy lähes tasainen magneettikenttä virran kulkiessa."
   },
   {
    "id": "fy7-faradayn-induktiolaki",
@@ -224,7 +224,7 @@
    "luku": "fy7-3",
    "aihe": "fy7-magnetismi",
    "kasite": "Virtajohtimen magneettikenttä",
-   "maaritelma": "Sähkövirran synnyttämä kenttä, jonka kenttäviivat kiertävät suoraa johdinta samankeskisinä ympyröinä.",
+   "maaritelma": "Sähkövirran synnyttämä kenttä, jonka kenttäviivat kiertävät pitkää suoraa johdinta samankeskisinä ympyröinä.",
    "kaava": "B = \\dfrac{\\mu_0 I}{2\\pi r}",
    "kaava_puhe": "B on myy nolla kertaa I jaettuna kahdella pii r:llä"
   },
@@ -292,7 +292,7 @@
    "luku": "fy7-4",
    "aihe": "fy7-magnetismi",
    "kasite": "Johtimien välinen voima",
-   "maaritelma": "Kahden rinnakkaisen virtajohtimen magneettinen voima: samansuuntaiset virrat vetävät toisiaan puoleensa, vastakkaissuuntaiset hylkivät.",
+   "maaritelma": "Kahden pitkän, rinnakkaisen, suoran virtajohtimen magneettinen voima: samansuuntaiset virrat vetävät toisiaan puoleensa, vastakkaissuuntaiset hylkivät.",
    "kaava": "F = \\dfrac{\\mu_0 I_1 I_2 l}{2\\pi r}",
    "kaava_puhe": "F on myy nolla kertaa I yksi kertaa I kaksi kertaa l jaettuna kahdella pii r:llä"
   },

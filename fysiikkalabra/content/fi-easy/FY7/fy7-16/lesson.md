@@ -231,5 +231,5 @@ Kolmas virhe koskee desibelejä. Kun vaimennus desibeleinä kaksinkertaistuu, te
 ## Tiivistelmä
 - Langaton laturi on muuntaja ilman rautasydäntä. Lähetinkäämin vaihtovirran vuo indusoi vastaanotinkäämiin jännitteen $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Vuo ja jännite pienenevät jyrkästi, kun käämien väli kasvaa tai käämit siirtyvät sivuun.
 - Langattomassa latauksessa osa energiasta muuttuu käämien sisäenergiaksi. Eräässä laitevertailussa lataus vei noin $47\,\%$ enemmän energiaa kuin johdolla. Ero riippuu laitteista ja käämien kohdistuksesta.
-- Induktioliedessä kelan vaihtuva kenttä synnyttää kattilan pohjaan pyörrevirtoja, jotka lämmittävät pohjaa. Ferromagneettinen teräspohja kuumenee hyvin ja alumiini ja kupari huonosti. Sähköä johtamaton lasi ei kuumene itsestään lainkaan.
+- Induktioliedessä kelan vaihtuva kenttä synnyttää kattilan pohjaan pyörrevirtoja, jotka lämmittävät pohjaa. Tavallisella induktioliedellä ferromagneettinen teräspohja kuumenee hyvin ja alumiini ja kupari huonosti. Sähköä johtamaton lasi ei kuumene itsestään lainkaan.
 - Valokuidussa valo pysyy ytimessä kokonaisheijastumalla, mutta lasi vaimentaa sitä. Vaimennukselle pätee $A = aL$ ja $A = 10\,\text{dB} \cdot \lg (P_0 : P)$. Jokainen $10\,\text{dB}$ pienentää tehon kymmenesosaan.

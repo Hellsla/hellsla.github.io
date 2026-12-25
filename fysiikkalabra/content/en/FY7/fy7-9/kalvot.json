@@ -20,7 +20,7 @@
     {"type": "muistiinpano", "id": "aalto", "title": "Electromagnetic wave", "cols": "c46", "pen": true,
      "left": [
        {"p": "A changing magnetic field creates an electric field, and a changing electric field a magnetic field.", "f": false},
-       {"p": "$\\overline{E}$ and $\\overline{B}$ are perpendicular to each other and to the direction of travel."},
+       {"p": "In a free plane wave $\\overline{E}$ and $\\overline{B}$ are perpendicular to each other and to the direction of travel."},
        {"p": "The wave needs no medium. In a vacuum its speed is"},
        {"math": "c = 3.00 \\cdot 10^{8}\\,\\text{m/s}", "main": true}
      ],
@@ -47,7 +47,7 @@
     {"type": "teoria", "id": "spektri", "title": "The electromagnetic spectrum", "pen": false,
      "left": [
        {"fig": "kalvo/spektri", "f": false},
-       {"p": "The kinds differ only in **wavelength** and frequency. The boundaries are not sharp. The picture is not to scale."}
+       {"p": "The kinds differ in **wavelength** and frequency. The boundaries are not sharp: X-rays and gamma overlap. The picture is not to scale."}
      ],
      "notes": "Ask for one source or use for each region: antenna, microwave oven, thermal camera, the Sun, X-ray tube, atomic nuclei."},
 

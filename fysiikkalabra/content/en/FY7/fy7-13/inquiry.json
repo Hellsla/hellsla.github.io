@@ -82,7 +82,7 @@
       },
       "choices": [
         {
-          "text": "Blue, because blue light is bent the most in a prism, too.",
+          "text": "Blue, because blue light is refracted the most in a prism, too.",
           "feedback": "The values of the model disprove this: the maximum of blue is at $15.66^\\circ$ and that of red at $22.95^\\circ$. In a prism blue is refracted most, because the refractive index of glass is largest for it. In a grating the angle is decided by the path difference: a longer wavelength needs a larger path difference and therefore a larger angle."
         },
         {

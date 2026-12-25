@@ -48,7 +48,7 @@
    "luku": "fy7-4",
    "aihe": "fy7-magnetismi",
    "kasite": "Force on a current-carrying wire",
-   "maaritelma": "The force on a wire carrying a current in a magnetic field.",
+   "maaritelma": "The force on a straight wire carrying a current in a uniform magnetic field; $\\alpha$ is the angle between the current and the field.",
    "kaava": "F = IlB\\sin\\alpha",
    "kaava_puhe": "F equals I times l times B times sine alpha"
   },
@@ -68,7 +68,7 @@
    "luku": null,
    "aihe": "fy7-magnetismi",
    "kasite": "Solenoid",
-   "maaritelma": "A coil inside which a uniform magnetic field forms when a current flows."
+   "maaritelma": "A long coil inside which a nearly uniform magnetic field forms when a current flows."
   },
   {
    "id": "fy7-faradayn-induktiolaki",
@@ -224,7 +224,7 @@
    "luku": "fy7-3",
    "aihe": "fy7-magnetismi",
    "kasite": "Magnetic field of a current-carrying wire",
-   "maaritelma": "The field produced by an electric current; its field lines circle a straight wire as concentric circles.",
+   "maaritelma": "The field produced by an electric current; its field lines circle a long straight wire as concentric circles.",
    "kaava": "B = \\dfrac{\\mu_0 I}{2\\pi r}",
    "kaava_puhe": "B equals mu nought times I over two pi r"
   },
@@ -292,7 +292,7 @@
    "luku": "fy7-4",
    "aihe": "fy7-magnetismi",
    "kasite": "Force between wires",
-   "maaritelma": "The magnetic force between two parallel current-carrying wires: currents in the same direction attract, opposite currents repel.",
+   "maaritelma": "The magnetic force between two long, straight, parallel current-carrying wires: currents in the same direction attract, opposite currents repel.",
    "kaava": "F = \\dfrac{\\mu_0 I_1 I_2 l}{2\\pi r}",
    "kaava_puhe": "F equals mu nought times I one times I two times l over two pi r"
   },

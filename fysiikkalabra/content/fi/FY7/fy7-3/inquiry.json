@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pöydällä on kompassi, ja sen yläpuolella kulkee pohjois–eteläsuuntainen kuparijohdin. Kun johtimeen kytketään virta $3\\,\\text{A}$, neula kääntyy lähes poikittain johtimeen nähden, kun johdin on aivan neulan yläpuolella. Kun virran suunta vaihdetaan, neula kääntyy toiseen suuntaan, ja kun virta katkaistaan, neula palaa osoittamaan pohjoiseen. Kupari ei ole magneettista ainetta: kuparinaula ei tartu magneettiin.",
+      "text": "Pöydällä on kompassi, ja sen yläpuolella kulkee pohjois–etelä-suuntainen kuparijohdin. Kun johtimeen kytketään virta $3\\,\\text{A}$, neula kääntyy lähes poikittain johtimeen nähden, kun johdin on aivan neulan yläpuolella. Kun virran suunta vaihdetaan, neula kääntyy toiseen suuntaan, ja kun virta katkaistaan, neula palaa osoittamaan pohjoiseen. Kupari ei ole magneettista ainetta: kuparinaula ei tartu magneettiin.",
       "question": "Mistä kompassia kääntävä magneettikenttä tulee, ja miten saman ilmiön voi tehdä niin voimakkaaksi, että se nostaa autonromun?"
     },
     {

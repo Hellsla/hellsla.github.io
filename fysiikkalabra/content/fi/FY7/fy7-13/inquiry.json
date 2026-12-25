@@ -82,7 +82,7 @@
       },
       "choices": [
         {
-          "text": "Sinisen, koska sininen valo taipuu prismassakin eniten.",
+          "text": "Sinisen, koska sininen valo taittuu prismassakin eniten.",
           "feedback": "Mallin arvot kumoavat tämän: sinisen maksimi on $15{,}66^\\circ$:n ja punaisen $22{,}95^\\circ$:n kulmassa. Prismassa sininen taittuu eniten, koska lasin taitekerroin on sille suurin. Hilassa kulman määrää matkaero: pidempi aallonpituus vaatii suuremman matkaeron ja siksi suuremman kulman."
         },
         {

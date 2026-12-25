@@ -361,7 +361,7 @@ def prism_angles():
 
 # --- Kaava: the exit angle of a ray from a drop against the angle of incidence ---
 def theta_graph():
-    f = Fig("fy711-theta-graph", 350, "Kuvaaja mittakaavassa: punaisen valon (n = 1,332) säde lähtee vesipisarasta "
+    f = Fig("fy711-theta-graph", 350, "Kuvaaja mittakaavassa: punaisen valon (n = 1,3315) säde lähtee vesipisarasta "
             "kulmassa theeta vastapisteen suuntaan nähden. Vaaka-akselilla on tulokulma alfa 0–90 astetta ja "
             "pystyakselilla theeta 0–45 astetta. Käyrä nousee origosta, saavuttaa suurimman arvonsa 42,3 astetta, "
             "kun tulokulma on noin 59,5 astetta, ja laskee sitten noin 15 asteeseen. Huipun lähellä käyrä on "

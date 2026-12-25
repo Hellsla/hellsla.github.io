@@ -65,7 +65,7 @@
         {
           "text": "About a fifth, because fewer and fewer field lines reach the receiver.",
           "correct": true,
-          "feedback": "The model's values support this: the voltage fell from $4.40\\,\\text{V}$ to $0.869\\,\\text{V}$, so $19.7\\,\\%$ was left. The flux through the receiver falls steeply because the field lines of the transmitter turn back close to the coil."
+          "feedback": "The model's values support this: the voltage fell from $4.404\\,\\text{V}$ to $0.869\\,\\text{V}$, so $19.7\\,\\%$ was left. The flux through the receiver falls steeply because the field lines of the transmitter turn back close to the coil."
         },
         {
           "text": "None, because induction works only when the coils touch each other.",
@@ -220,7 +220,7 @@
         "hints": [
           "Find in the table the peak voltages at the distances $3\\,\\text{mm}$ and $20\\,\\text{mm}$.",
           "The share is $e_0(20\\,\\text{mm}) : e_0(3\\,\\text{mm})$ multiplied by one hundred.",
-          "$0.869\\,\\text{V} : 4.40\\,\\text{V}$ and the result as a percentage."
+          "$0.869\\,\\text{V} : 4.404\\,\\text{V}$ and the result as a percentage."
         ],
         "mistakes": [
           {
@@ -232,7 +232,7 @@
             "feedback": "You divided the wrong way round. The share that is left is smaller than $100\\,\\%$: divide the voltage at $20\\,\\text{mm}$ by the voltage at $3\\,\\text{mm}$."
           }
         ],
-        "solution": "**Given:** simulation readouts with a transmitter coil of radius $R_1 = 20\\,\\text{mm}$: $e_0 = 4.404\\,\\text{V}$ at a distance of $3\\,\\text{mm}$ and $e_0 = 0.8692\\,\\text{V}$ at a distance of $20\\,\\text{mm}$\n\n**Find:** the share of the voltage that is left, as a percentage\n\n**Principle:** The current in the transmitter coil stays the same, so the ratio of the voltages tells how much the flux through the receiver has decreased. The voltage is proportional to the flux, because $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ and $N_2$ and $f$ stay the same.\n\n**Formula:** share $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Conversions:** Not needed: both voltages are in volts, and the unit cancels.\n\n**Substitution:** share $= \\dfrac{0.8692\\,\\text{V}}{4.404\\,\\text{V}} \\cdot 100\\,\\% = 19.74\\,\\%$\n\n**Answer:** about $19.7\\,\\%$, that is about a fifth, to three significant figures like the readouts.\n\n**Reasonableness:** In the picture, six field lines on each side of the centre line pass through the receiver at $3\\,\\text{mm}$ and only one at $20\\,\\text{mm}$, which fits about a fifth."
+        "solution": "**Given:** simulation readouts with a transmitter coil of radius $R_1 = 20\\,\\text{mm}$: $e_0 = 4.404\\,\\text{V}$ at a distance of $3\\,\\text{mm}$ and $e_0 = 0.869\\,\\text{V}$ at a distance of $20\\,\\text{mm}$\n\n**Find:** the share of the voltage that is left, as a percentage\n\n**Principle:** The current in the transmitter coil stays the same, so the ratio of the voltages tells how much the flux through the receiver has decreased. The voltage is proportional to the flux, because $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ and $N_2$ and $f$ stay the same.\n\n**Formula:** share $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Conversions:** Not needed: both voltages are in volts, and the unit cancels.\n\n**Substitution:** share $= \\dfrac{0.869\\,\\text{V}}{4.404\\,\\text{V}} \\cdot 100\\,\\% = 19.73\\,\\%$\n\n**Answer:** about $19.7\\,\\%$, that is about a fifth, to three significant figures like the readouts.\n\n**Reasonableness:** In the picture, six field lines on each side of the centre line pass through the receiver at $3\\,\\text{mm}$ and only one at $20\\,\\text{mm}$, which fits about a fifth."
       }
     },
     {

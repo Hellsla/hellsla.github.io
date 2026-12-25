@@ -38,7 +38,7 @@ Yes. As the coil turns, the magnetic flux through it changes, and the change pro
 ```
 
 ### Magnetic flux
-The size of the change is measured with the **magnetic flux**. It tells how much magnetic field passes through a loop. When a uniform field is perpendicular to the plane of the loop, the magnetic flux is
+The voltage is induced by a change in the **magnetic flux**. The magnetic flux $\Phi$ tells how much magnetic field passes through a loop, whereas the magnetic flux density $B$ describes the strength of the field. When a uniform field is perpendicular to the plane of the loop, the magnetic flux is
 ```kaavat
 magnetic flux :: \Phi = BA
 ```

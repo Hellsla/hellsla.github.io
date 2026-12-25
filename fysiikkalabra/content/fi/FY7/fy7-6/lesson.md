@@ -219,7 +219,7 @@ käämiin indusoituva jännite :: e_\text{ka} = -N \frac{\Delta \Phi}{\Delta t}
 ```
 missä $e_\text{ka}$ on keskimääräinen induktiojännite (V) aikavälillä $\Delta t$, $N$ silmukan kierrosten lukumäärä, $\Delta\Phi$ magneettivuon muutos (Wb) ja $\Delta t$ muutokseen kulunut aika (s). Kun vuo muuttuu tasaisesti, jännite on vakio, ja merkitään lyhyesti $e$. Miinusmerkki kertoo, että induktiovirran kenttä vastustaa vuon muutosta. Suuruus lasketaan ilman merkkiä, ja suunta päätellään Lenzin laista.
 
-Energian säilyminen kertoo, mihin putoavan magneetin energia menee. Kun magneetti putoaa korkeuden $h$, sen potentiaalienergia pienenee määrän $mgh$. Osa muuttuu liike-energiaksi ja loput pyörrevirtojen kautta putken sisäenergiaksi $Q$ (ilmanvastus jätetään huomiotta):
+Energian säilyminen kertoo, mihin putoavan magneetin energia menee. Kun levosta lähtevä magneetti putoaa korkeuden $h$, sen potentiaalienergia pienenee määrän $mgh$. Osa muuttuu liike-energiaksi ja loput pyörrevirtojen kautta putken sisäenergiaksi $Q$ (ilmanvastus ja kitka jätetään huomiotta):
 ```latex
 \begin{aligned}
 &mgh = \tfrac{1}{2} m v^2 + Q \\
@@ -230,7 +230,7 @@ missä $m$ on magneetin massa (kg), $g = 9{,}81\,\text{m/s}^2$, $h$ pudotuskorke
 ```kaavat
 hetkellinen teho :: P = F v
 ```
-missä $P$ on teho (W), $F$ jarruttava voima (N) ja $v$ vauhti (m/s). Sama kaava pätee jokaiseen pyörrevirtajarruun: jarruttava voima kertaa vauhti on teho, jolla mekaaninen energia muuttuu sisäenergiaksi.
+missä $P$ on teho (W), $F$ jarruttavan voiman suuruus (N) ja $v$ vauhti (m/s). Voima on liikettä vastaan, joten $P$ on sen mekaanisen tehon itseisarvo. Sama kaava pätee jokaiseen pyörrevirtajarruun: jarruttavan voiman suuruus kertaa vauhti on teho, jolla mekaaninen energia muuttuu sisäenergiaksi.
 
 <svg data-fig="energy" viewBox="0 0 600 360" role="img" aria-label="Pylväskuvaaja mittakaavassa: energiat, kun 20 gramman magneetti on pudonnut metrin pituisen putken läpi. Muoviputkessa potentiaalienergian väheneminen 196 millijoulea on kokonaan muuttunut liike-energiaksi, eikä sisäenergiaa synny. Kupariputkessa potentiaalienergia vähenee yhtä paljon, mutta liike-energiaa on vain 0,2 millijoulea, niin vähän ettei pylväs näy, ja lähes kaikki, 196 millijoulea, on muuttunut putken sisäenergiaksi." style="max-width:100%;font-size:24px">
   <line x1="100" y1="227.5" x2="560" y2="227.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -329,7 +329,7 @@ Moni ajattelee, että kupariputki hidastaa magneettia, koska magneetti tarttuu k
 
 ## Tiivistelmä
 - Lenzin laki: induktiovirran oma magneettikenttä vastustaa sitä muutosta, joka induktiovirran synnyttää. Lähestyvää magneettia rengas hylkii, loittonevaa se vetää.
-- Lenzin laki seuraa energian säilymisestä. Työ, joka tehdään magneettia liikutettaessa, muuttuu induktiovirran sähköenergiaksi ja edelleen johtimen sisäenergiaksi: $Q = mgh - \tfrac{1}{2} m v^2$.
+- Lenzin laki seuraa energian säilymisestä. Työ, joka tehdään magneettia liikutettaessa, muuttuu induktiovirran sähköenergiaksi ja edelleen johtimen sisäenergiaksi. Levosta putoavalle magneetille $Q = mgh - \tfrac{1}{2} m v^2$, kun ilmanvastus ja kitka jätetään huomiotta.
 - Metallikappaleeseen syntyy muuttuvassa magneettikentässä pyörrevirtoja. Tavallisilla vauhdeilla ne jarruttavat liikettä sitä voimakkaammin, mitä suurempi vauhti on, ja jarrutuksen teho on $P = F v$.
 - Pyörrevirtoja hyödynnetään induktiojarrussa, induktioliedessä ja metallinilmaisimessa. Muuntajan ja moottorin rautasydän kootaan eristetyistä levyistä, jotta pyörrevirrat ja niiden energiahäviö jäävät pieniksi.
 

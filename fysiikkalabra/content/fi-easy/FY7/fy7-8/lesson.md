@@ -233,7 +233,7 @@ Oikea tapa on laskea ensin virta $I = P : U$ ja sitten häviöteho $P_\text{h} =
 Toinen virhe on ajatella, että jännitettä nostava muuntaja lisää tehoa. Ideaalisessa muuntajassa teho säilyy. Kun jännite kasvaa, virta pienenee. Kolmas virhe on olettaa, että muuntaja toimii myös akulla. Muuntaja tarvitsee muuttuvan magneettivuon, eli vaihtovirran.
 
 ## Tiivistelmä
-- Muuntajassa ensiökäämin vaihtovirta synnyttää rautasydämeen muuttuvan magneettivuon. Vuo indusoi toisiokäämiin vaihtojännitteen. Tasavirralla vuo ei muutu, eikä muuntaja toimi.
+- Muuntajassa ensiökäämin vaihtovirta synnyttää rautasydämeen muuttuvan magneettivuon. Vuo indusoi toisiokäämiin vaihtojännitteen. Vakiosuuruisella tasavirralla vuo ei muutu, eikä muuntaja toimi.
 - Ideaalisessa muuntajassa $U_1 : U_2 = N_1 : N_2 = I_2 : I_1$. Teho säilyy, joten samalla teholla suuremman jännitteen puolella virta on pienempi.
 - Siirtojohdon häviöteho on $P_\text{h} = R I^2$, missä $I = P : U$. Kaksinkertainen siirtojännite pienentää häviöt neljäsosaan.
 - Sähkö siirretään pitkiä matkoja suurjännitteellä. Suomen kantaverkon jännitteet ovat $400\,\text{kV}$, $220\,\text{kV}$ ja $110\,\text{kV}$. Muuntajat laskevat jännitteen vaiheittain pienjänniteverkon $400\,\text{V}$:iin ja $230\,\text{V}$:iin.
