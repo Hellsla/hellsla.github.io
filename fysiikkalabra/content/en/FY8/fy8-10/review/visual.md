@@ -1,17 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: 888605af78727951
+VERDICT: FAIL
+CONTENT-HASH: 3495390ff3163092
 
 ## Blocking
+- [Major] lesson.md "Reaction energy", beta decay (line 290) — "With the masses $M$ of neutral atoms the bookkeeping depends on the type of decay." The formulas and "where" sentence that follow now use $m(\text{X})$, $m(\text{Y})$, so $M$ is a symbol that appears in no equation — the student cannot tell whether $M$ and $m$ are different masses — write "With the masses $m$ of neutral atoms the bookkeeping depends on the type of decay."
 
 ## Polish
-- [Minor] sim-1280, left pan — the rim is cut flat at the canvas's left edge (not from this delta) — move the wide-layout balance a few px right.
-- [Minor] lesson.md, "Mass and energy" — the paragraph is now about 140 words; break it before "When protons and neutrons bind".
 
 ## Checked
-- Delta: balance pointer direction and the added rest-energy sentences.
-- fy8-10-sim-390 and sim-1280: with the left pan down the pointer (hanging below the pivot) swings right, as a rigid beam pointer should; labels, readout and graph unclipped, decimal sign right.
-- theory-1280-2 ("Massa ja energia" paragraph): new text reads naturally, symbols and 0.511 MeV set as LaTeX, figure beside it intact.
-- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
+- batch delta review: all eleven fy8-10 figure captures at 390 px, sim-390, fig-row-1280; changed lesson and inquiry text judged from the diff and source.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English text) 5 · accessibility 4
+illustrations 5 · typography 3 · Finnish 4 · accessibility 4

@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 44dc1a26e22cfce2
+CONTENT-HASH: 10340fc68736d39c
 
 ## Blocking
 
+
 ## Polish
+- solutions.md:37 (L1-02) — "Aallonpituus 1550 nm on annettu vähintään kolmella." stands twice — delete one.
 
 ## Checked
-- Delta review: the git diff since the last PASS is one line, the tolerance of L3-01, 0.02 → 0.03. Unchanged tasks stand on the earlier PASS.
-- L3-01 recomputed: 5,0 · 10¹⁸ photons of 3,6118 · 10⁻¹⁹ J, limit E = 1,8059 J.
-- The relative tolerance now accepts 1,799–1,911 J: the limit 1,81 J, the shown answer 1,9 J and also 1,80 J, which is 0,3 % under the limit and only a rounding of it. The caller says the teacher approved this range (B 903); I did not open the approval record.
-- The mistake value 3,612 J (all ions lifted) stays far outside the accepted range.
-- Key and tolerance are the same as in the Finnish set.
-- The answer check itself was not run this time; the range is computed from key and tolerance.
-- Hash read once, after the last change of the set.
+- Delta review; every hunk read in its context. Hash the same at start and end.
+- L2-06 recomputed: 2,039, 1,571, 1,636 and 1,973 ·10¹⁶ 1/s, order A, D, C, B, ratio 1,298. The new wording "fotonien määrä sekunnissa" says the same as before and part c) asks one clear ratio.
+- L1-02: 0,800 eV.
+- L3-01: the limit 1,81 J is rounded up to 1,9 J; 1,8 J is indeed under the limit.
+- Pump and laser photon energies 2,0353 and 1,8565 ·10⁻¹⁹ J, difference 1,788·10⁻²⁰ J: right.
+- L3 slope task: two figures because the points scatter: a right reason.
+- Coherence statement agrees with the lesson.
+- Every stored numeric answer agrees with answers.py within its tolerance.

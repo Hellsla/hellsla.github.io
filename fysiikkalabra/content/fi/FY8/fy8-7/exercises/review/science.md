@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3802afd5412ba948
+CONTENT-HASH: 3885b2a252cee62f
 
 ## Blocking
 
 ## Polish
-- exercises.json (L3-01) — the key 1.855 J is an offset between the limit and the rounded answer, not the computed value; keep the explaining comment in answers.py with it.
 
 ## Checked
-- Delta review: the only change is the tolerance of L3-01, 0.02 → 0.03. Unchanged tasks stand on the earlier PASS.
-- L3-01 recomputed: N/2 = 5,0 · 10¹⁸ ions, one 550 nm photon 3,6118 · 10⁻¹⁹ J, limit E = 1,8059 J.
-- The relative tolerance now accepts 1,799–1,911 J: the limit 1,81 J, the shown answer 1,9 J and also 1,80 J. The value 1,80 J is 0,3 % under the limit, a rounding of it and not a different physical result; the caller says the teacher approved this range (B 903). I did not open the approval record.
-- The solution still says why "vähintään" is rounded up to 1,9 J and gives the limit 1,81 J, so the rule is taught although 1,80 J passes.
-- The mistake value 3,612 J (all ions lifted) stays far outside the accepted range.
-- The answer check itself was not run this time; the range is computed from key and tolerance.
-- The figures `rate-task` and `rate-task2` are unchanged and were not looked at again.
-- Hash read once, after the last change of the set.
+- Delta review: only the diff judged; unchanged tasks stand on the earlier PASS.
+- True/false item on coherence: stimulated emission amplifies light in the same phase; the item is still true and its feedback right.
+- L2-06 reworded (photons per second): own rates 2,039, 1,571, 1,636 and 1,973 · 10¹⁶ 1/s, order A, D, C, B, ratio 1,298.
+- L2-07: photon energies 2,0353 and 1,8565 · 10⁻¹⁹ J, difference 1,788 · 10⁻²⁰ J; the corrected digits are right.
+- L3-01: limit 1,8059 J, so 1,8 J is not enough and 1,9 J is right.
+- L3-05: 0,398 · 1064/808 = 0,524, so 0,52; the new reason for two figures is right.
+- answers.py run: agrees with my values.
+- Hash the same at start and end.

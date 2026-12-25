@@ -1,16 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: d1e97e7957375745
+VERDICT: FAIL
+CONTENT-HASH: 68e26e58444bcaee
 
 ## Blocking
+- [Major] lesson.md:290 (stage-selita-390-6) — the text says "Neutraalien atomien massoilla $M$ kirjanpito riippuu hajoamislajista.", but the formulas and legend below now use $m(\text{X})$ and $m(\text{Y})$, and $M$ appears nowhere else — a student looks for a quantity $M$ that does not exist (inconsistent notation) — write "Neutraalien atomien massoilla $m$ kirjanpito riippuu hajoamislajista."
 
 ## Polish
-- [Minor] sim-1280, left pan — the rim is cut flat at the canvas's left edge (not from this delta) — move the wide-layout balance a few px right.
+- [Minor] lesson.md, inquiry pause and Yleinen virhekäsitys — "eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio)" — the parenthesis reads better inflected: "(esimerkiksi fissiossa, alfahajoamisessa sekä deuteriumin ja tritiumin fuusiossa)".
 
 ## Checked
-- Delta: balance pointer direction and the added rest-energy sentences.
-- fy8-10-sim-390 and sim-1280: with the left pan down the pointer (hanging below the pivot) swings right, as a rigid beam pointer should; labels, readout and graph unclipped, decimal sign right.
-- theory-1280-2 ("Massa ja energia" paragraph): new text reads naturally, symbols and 0.511 MeV set as LaTeX, figure beside it intact.
-- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: fig-1…9 and 12-390, sim-390, fig-row-1280, stage-selita-390-4…6, open-ennusta-1280-1, open-tarkista-1280-1.

@@ -1,13 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 13cb975a164ec2c9
+VERDICT: FAIL
+CONTENT-HASH: a4af25c9638c36a1
+
+Round: 1
 
 ## Blocking
+- content/fi-easy/FY8/fy8-12/inquiry.json:68 (valinta "Beeta- ja gammasäteilyn") — palaute alkaa rikkinäisellä lauseella "Mallissa käy toisin eli osoittavat sen vääräksi.", jota S2-opiskelija ei voi ymmärtää. — "Mallissa käy toisin."
 
 ## Polish
 
 ## Checked
-- Judged as the change since the last figure review (git diff of lesson.md and inquiry.json): the new three-interaction figure with its sentence, the GM-tube labels and the hero description.
-- The new figure is shared with the Finnish version and was viewed there at 390 px: legible, particles labelled.
-- Its description is in short plain sentences and matches the table above it.
-- The hero description no longer tells which shield stops which radiation before the prediction.
-- Unchanged text was not reread.
+- batch delta review: inquiry and lesson diff; figures 3 and 7 at 390 px are legible and labelled, colour not alone; other changed sentences are clear and consistent.

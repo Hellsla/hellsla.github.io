@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d9f4d0c209240542
+CONTENT-HASH: 964f4d2462546e9a
 
 ## Blocking
 (none)
@@ -8,8 +8,4 @@ CONTENT-HASH: d9f4d0c209240542
 (none)
 
 ## Checked
-- Delta: simulation graph curve now ends at the highest pump power used; own captures at 360 and 1280 px: start (0,5 W), 4 W then 2 W (curve to 4 W), two-level medium (curve restarts). Labels and marker unclipped, no page errors.
-- Changed "Käyttöohje" text at 360 px (h-0-360): matches the behaviour, fluent.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: fig-1…10-390, sim-390, fig-row-1280, stage-selita-390-2, -3, -7 (stimulated emission, population inversion and coherence paragraphs, orange sim text); feedback and solution wording judged from the diff.

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cf4dd39c54706019
+CONTENT-HASH: 157f227b8b673d26
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-11/lesson.md:304 — the binding energies 1174, 783 and 1784 MeV are named but their source is not (the example gives only masses). — Add "(taulukkoarvot)" or "(sidosenergia nukleonia kohti kertaa massaluku)".
+- inquiry.json `koe-2`: at 390 px it is in the closed box "Lisää tutkittavaa", although ennuste-2 reveals after it — add `"core": true`.
+- inquiry.json `koe-2.measure`: the column label "N₀kᵍ" is plain Unicode — use LaTeX `$N_0 k^g$`.
 
 ## Checked
-- Full packet read: hook, two predictions with their experiments, conclusion, theory, example, error item, debate task, checks and exit ticket follow one path on the slot's goals.
-- Both predictions can be refuted by the model readings; each option has its own feedback.
-- Theory figures (binding energy, fission, fusion, chain, scales, reactor, repository) viewed at 390 px: legible, colour supported by labels.
-- The graph task figure is needed; the grid allows the reading within the tolerance.
-- Simulation at 390 px: core, graph, controls and readout understandable.
-- Worked example staged, one step per stage.
+- Path hook, two predictions, two experiments, conclusion, theory, seven-stage example, error item, debate task, transfer, checks and exit ticket follows; the opening questions are answered.
+- Both predictions can be refuted by counts that emerge from random trials; variables locked and named.
+- Simulation at 390 and 1280 px: core, rods, graph and readout understandable.
+- Theory figures at 390 px legible and beside their paragraphs; colours labelled.
+- Check 2 needs its graph, readable at 360-390 px; theory figure does not give the answer.
+- Debate criteria are observable and separate physics from value judgements.

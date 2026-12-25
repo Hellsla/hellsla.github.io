@@ -1,18 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 49cedfcb442ecaa4
+VERDICT: FAIL
+CONTENT-HASH: 10340fc68736d39c
 
 ## Blocking
-(none)
+- [Major] solutions.md fy8-7-L1-02 (task 7-2), Vastaus — "Vastauksessa on kolme merkitsevää numeroa. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella." — the sentence is printed twice (visible in open-exercises-1280-3) — keep it once: "Vastauksessa on kolme merkitsevää numeroa. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella."
 
 ## Polish
-- [Minor] exercises.json fy8-7-L2-03 (task 7-13) feedback — "Pienen pisteen fotoneilla on enemmän energiaa" lacks the comparative — "Pienemmän pisteen fotoneilla on enemmän energiaa."
-- [Minor] task 7-18 graph at 360 px (figure unchanged) — tick numbers very small and the point's wavelength hard to read between 100 nm gridlines — widen the figure or add 20 nm minor ticks.
+- [Minor] solutions.md 7-16 Kysytty — "suurimman ja pienimmän fotonimäärän sekunnissa $\tfrac{N}{t}$ suhde" is heavy — "kuinka moninkertainen suurin fotonimäärä sekunnissa $\tfrac{N}{t}$ on pienimpään verrattuna".
 
 ## Checked
-- Delta only, own captures from preview/fi-easy at 360 and 1280 px: every new mistake feedback (tasks 7-11, 7-12, 7-13, 7-19, 7-20, 7-22), each typed in and checked.
-- Opened solution of 7-19 ("vähintään 1,9 J"); reworded task 7-18 with its graph; reworded part c of 7-22.
-- 7-19 field: 1,81 and 1,9 accepted, 1,8 gives "Melkein oikein".
-- No katex-error, no horizontal overflow, no page errors.
+- open-exercises-1280-1..11 (sheet), -3 full size; L2-1280-1 full size, L2-2..10 (sheet); L3-1280-1..11 (sheet).
+- 7-2, 7-9, 7-16, 7-19, 7-22, 7-23 changes seen; tolerance change has no visible text.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 3 · accessibility 4

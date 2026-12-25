@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 038330762100642d
+CONTENT-HASH: 69dcf0d24c1119a8
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md, Populaatioinversio — two consecutive paragraphs introduce a "yksinkertainen malli" ("Tässä luvussa käytetään yksinkertaista mallia" / "Ajatellaan yksinkertaista mallia"), which can read as the same model — open the second with "Ajatellaan nyt mallia, jossa on vain kaksi erillistä energiatasoa."
 
 ## Checked
-- Delta: simulation graph, own captures at 360 and 1280 px at start, after 4 W then 2 W, and with two levels: curve ends at the highest power used and restarts on a change; no page errors.
-- Changed fiber-laser task (cooling wording) at 360 px (t-0-360): short, clear sentences, no clipping. Usage-note wording judged from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: sim-390, fig-row-1280, open-ennusta-1280-1/-2, theory-1280-2, stage-selita-390-3/-4, fig-9-390, fig-10-390.

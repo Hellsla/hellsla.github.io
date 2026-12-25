@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dd9e242859e4ae6b
+CONTENT-HASH: f95e21acdd645cb3
+
+Round: 1
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY8/fy8-11/inquiry.json, koe-2 measure label — "N₀kᵍ" (plain Unicode) — "$N_0 k^g$".
 
 ## Checked
-- The lesson text, inquiry and exit ticket of this version show no change since the base of the last figure review (git diff), so their text was not reread.
-- The changed pictures (reactor water arrows, fusion velocity symbols) are shared with the Finnish version and were viewed there at 390 px: clearer flow directions, symbols legible.
-- Nothing in the pictures gives away a prediction or check answer.
+- Predictions come before evidence; both experiments can refute the wrong options.
+- Simulation at 390 and 1280 px: core, graph, readouts and controls understandable.
+- Figures legible at 390 px; reactor flow arrows and fusion velocity symbols clear.
+- Staged example, discussion task, transfer task, checks and exit ticket follow from the theory.

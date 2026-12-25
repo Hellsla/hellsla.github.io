@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b5f36875546d3b14
+CONTENT-HASH: 6dcf6cabdd2763ff
+
+Round: 1
 
 ## Blocking
-(none)
 
 ## Polish
-- glossary.json — the new bold term in lesson.md "Massa ja energia" (lepoenergia / rest energy) has no glossary entry; add it.
-- The earlier Polish items stand.
+- content/fi-easy/FY8/fy8-10/inquiry.json, siirto title — "Siirrä: alfahajoamisen energia" — "Sovella: alfahajoamisen energia".
+- Hero figure shows photons leaving the nucleus, which hints at the answer to the opening question before the student answers; teacher's call, as the figure is shared and approved.
+- Simulation at 390 px: the "Ydin" menu sits between the two buttons; menu first would read better.
 
 ## Checked
-- Judged the changes since the last PASS: the rest-energy sentences in lesson.md and the simulation's pointer.
-- The sentences follow the paragraph on mass-energy equivalence and give a concrete value (0.511 MeV); no jump, and the hook's answer is not disclosed earlier than before.
-- The paragraph stays one idea (equivalence, then binding energy) and passes the layout checks recorded for the Finnish page.
-- Pointer: the balance now shows it rigid with the beam (1280 px capture, Finnish page), so the picture supports the heavier-pan reading; the simulation is shared by the languages.
-- Predictions, experiments, feedback, worked example and exit ticket are unchanged.
+- Predictions come before evidence; the two experiments can refute every wrong option.
+- Simulation (390, 1280 px): balance, curve and readouts understandable.
+- Figures legible at 390 px; the check-task figure gives the values needed and names no reaction.
+- Staged example, transfer task, checks and exit ticket follow from the theory; workload one lesson.

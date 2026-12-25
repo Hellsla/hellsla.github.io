@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 1257d8e7e7abeaed
+CONTENT-HASH: 6eb608f9c6bed675
 
 ## Blocking
 
 ## Polish
-- exercises/exercises.json:447 — "Näytteessä on yhtä radionuklidia" reads incompletely — "Näytteessä on vain yhtä radionuklidia."
+- content/fi/FY8/fy8-11/exercises/solutions.md, moderator task, **Periaate** — "Hidastimen tehtävä on hidastaa neutroneja." is circular — "Hidastin siis pienentää neutronien nopeutta mutta ei niiden määrää."
 
 ## Checked
-- Delta review: read the whole fi packet (header, brief, previous report, diff, figure section).
-- Earlier polish: comma after E = Q and removal of internal task ids are in the diff.
-- L3-02 comment 8.94e37 agrees with the answer line in solutions.md.
-- Activity task: the added single-radionuclide sentence discloses neither half-life nor time; the figure description still gives the readings needed.
-- No captures viewed; lesson, inquiry and simulation not opened.
+- Delta: the rewritten moderator paragraph keeps moderator, control rods and coolant apart and agrees with the model answer.

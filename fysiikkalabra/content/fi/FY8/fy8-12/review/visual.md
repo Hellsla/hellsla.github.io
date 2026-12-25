@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 22fe0a249b83aca9
+CONTENT-HASH: d18c92edf737fe28
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure "vuorovaikutukset" at 1280 px — the lead sentence "Kuvassa näkyy …" is followed by a wide empty gap before the next paragraph — check the side-column placement.
-- [Minor] "gm" drawing, for science: the wire still crosses the right metal wall without an insulator — add a bushing at the next figure change.
+- [Minor] fig-row-1280, Ydinajatus first paragraph — the range "1,7–3,3 eV" wraps before the dash, leaving "1,7" at a line end — keep the range unbroken (shared component).
 
 ## Checked
-- Delta: new figure "vuorovaikutukset" at 360 and 1280 px (v-0): three processes distinct, charges and arrows right, matches the alt text, nothing clipped.
-- Redrawn hero and GM pictures (webp files; "gm" in context at 1280 px): the hero alt no longer claims stopping, matches the picture; window, wire and battery polarity consistent.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: fig-1…7 and 10-390, sim-390, fig-row-1280, stage-selita-390-5, -6, -10; summary and feedback wording judged from the diff.

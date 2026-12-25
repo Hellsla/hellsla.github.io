@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d1e97e7957375745
+CONTENT-HASH: 68e26e58444bcaee
 
 ## Blocking
-(none)
 
 ## Polish
-- glossary.json — the new bold term in lesson.md "Massa ja energia" (lepoenergia / rest energy) has no glossary entry; add it.
-- The earlier Polish items stand.
+- inquiry.json `koe-2`: at 390 px it is in the closed box "Lisää tutkittavaa", although ennuste-1 reveals after it — add `"core": true`.
+- lesson.md "Sidosenergia nukleonia kohti": the formula box says "Ytimen sidososuus", a word the text never uses — "Ytimien sidoksen lujuutta vertaillaan **sidosenergialla nukleonia kohti** eli sidososuudella".
 
 ## Checked
-- Judged the changes since the last PASS: the rest-energy sentences in lesson.md and the simulation's pointer.
-- The sentences follow the paragraph on mass-energy equivalence and give a concrete value (0.511 MeV); no jump, and the hook's answer is not disclosed earlier than before.
-- The paragraph stays one idea (equivalence, then binding energy) and passes the layout checks recorded for the Finnish page.
-- Pointer: the balance now shows it rigid with the beam (1280 px capture, Finnish page), so the picture supports the heavier-pan reading; the simulation is shared by the languages.
-- Predictions, experiments, feedback, worked example and exit ticket are unchanged.
+- Path hook, two predictions, two experiments, conclusion, theory, seven-stage example, error item, transfer, checks and exit ticket follows and answers the opening question; one lesson's workload.
+- Both predictions can be refuted by the sim's table values; options have their own feedback.
+- Sim captures at 390 px: scales, graph and readout understandable.
+- Theory figures legible at 390 px, beside their paragraphs, colours labelled.
+- Check 2 needs its graph; the choice is readable from the grid.
+- Solutions and criteria complete and observable.

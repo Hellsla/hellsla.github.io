@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 888605af78727951
+CONTENT-HASH: 3495390ff3163092
 
 ## Blocking
-(none)
 
 ## Polish
-- glossary.json — the new bold term in lesson.md "Massa ja energia" (lepoenergia / rest energy) has no glossary entry; add it.
-- The earlier Polish items stand.
+- content/en/FY8/fy8-10/lesson.md (Reaction energy) — one paragraph of about 150 words runs from "In a **nuclear reaction** nuclei change" to the uranium-238 value — break before "The formula counts the masses of all the particles on both sides."
+- glossary.json — the bold term "rest energy" has no entry — add it.
 
 ## Checked
-- Judged the changes since the last PASS: the rest-energy sentences in lesson.md and the simulation's pointer.
-- The sentences follow the paragraph on mass-energy equivalence and give a concrete value (0.511 MeV); no jump, and the hook's answer is not disclosed earlier than before.
-- The paragraph stays one idea (equivalence, then binding energy) and passes the layout checks recorded for the Finnish page.
-- Pointer: the balance now shows it rigid with the beam (1280 px capture, Finnish page), so the picture supports the heavier-pan reading; the simulation is shared by the languages.
-- Predictions, experiments, feedback, worked example and exit ticket are unchanged.
+- Prerequisites are enough; the opening question is answered in Mass defect and Mass and energy.
+- Both predictions can be refuted with the listed nuclides; prediction 2 uses experiment 1, prediction 1 experiment 2.
+- The student builds the binding energy curve; the conclusion separates total and per-nucleon binding energy.
+- The worked example is staged in seven steps with symbols before numbers.
+- Figures are legible and beside their text; the curve task needs its figure and does not print the answer.
+- Option feedback names each error; the explain criteria are observable.
+- Simulation, readouts and tables read well at 390 and 1280 px. Exercises: separate report. Hash unchanged.
