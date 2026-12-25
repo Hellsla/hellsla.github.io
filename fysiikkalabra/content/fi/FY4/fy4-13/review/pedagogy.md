@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 15a6f4dcd532f172
+CONTENT-HASH: 933ecd3fda426b86
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-13/lesson.md:38 — The inclined-plane apparatus photo shows a setup this chapter does not treat, and it interrupts the argument for T < G2 (on a phone it sits between the two). — Remove it, or move it after the argument.
-- content/fi/FY4/fy4-13/lesson.md:256 — The "Kaava ratkaistuna" stage starts at T = m1 a and does not say how the third row follows. — Start from ΣF = ma for each body and write "lasketaan yhtälöt puolittain yhteen".
-- content/fi/FY4/fy4-13/inquiry.json (check-3 "Piirrä itse") — The Atwood figure in Teoria already shows the diagrams the student is asked to draw, with other masses, so the task tests recall more than independent drawing. — A new arrangement would test transfer better, for example two connected bodies pulled upwards.
-- content/fi/FY4/fy4-13/lesson.md:295 — "Ne vaikuttavat eri kappaleisiin mutta kuuluvat eri vuorovaikutuksiin" has no contrast. — "Ne vaikuttavat eri kappaleisiin ja kuuluvat eri vuorovaikutuksiin: ..."
-- content/fi/FY4/fy4-13/exit-ticket.json:13 — "massa kasvaa enemmän kuin kiihtyvyys pienenee" compares unlike quantities. — "Jännitysvoima kasvaa, koska kärryn massa kaksinkertaistuu mutta kiihtyvyys pienenee vähemmän kuin puoleen."
+- content/fi/FY4/fy4-13/inquiry.json:375 — Kitkavoimavaihtoehdon palaute päättyy sääntöön ilman kehotusta jatkaa virheen etsimistä, toisin kuin kaksi muuta väärän vaihtoehdon palautetta. — Lisää: "Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn."
 
 ## Checked
-- Path: prerequisites suffice; the opening question (what pulls, T against G2, slower fall) is answered in theory and reflection; slot goals only.
-- Pred-1 comes before the evidence; exp-1 (only m1 varies) can refute each wrong option; the sim serves the question; core workload fits one lesson.
-- fbd plan: error, equations and a draw task present; the distractor diagram has one error, named in feedback; inspected solutions draw the diagram before equations.
-- Figures sit by their text and are legible; worked example is staged with one step per stage.
-- Checks use misconception-based distractors; explain criteria are observable; exit ticket tests the core idea.
-- 390 and 1280 px captures: controls and readout understandable. In the locked experiment view the "Tilanne" select text is slightly truncated (shared layout, meaning still clear).
+- Diff: the three wrong options' feedback in "Etsi virhe" no longer names the wrong arrow, so the answer is not disclosed before the student picks it.
+- Each wrong option's feedback still repairs its own misconception (normal force and vertical acceleration, velocity as a force, friction against the stated assumption).
+- The added prompt (check each arrow's interaction) guides toward the error without giving it away.
+- The correct option's feedback is unchanged and explains tension against G2.
+- fbd "error" task: one error in the distractor diagram, named in the correct option's feedback.

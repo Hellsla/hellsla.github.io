@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 15a6f4dcd532f172
+CONTENT-HASH: 933ecd3fda426b86
 
 ## Blocking
 
 ## Polish
-
+- [Minor] inquiry.json, virhe (wrong-option feedback, twice) — "mikä vuorovaikutus aiheuttaa sen kärryyn": "sen" refers to the arrow, and an interaction does not cause an arrow in the cart. — Suggested: "Tarkista jokaisesta nuolesta, mistä vuorovaikutuksesta sen kuvaama voima kärryyn aiheutuu."
 
 ## Checked
-- batch delta review: virhe picture (source webp: N arrow now equal to G1, starts at the contact edge), fig-9-390 (labels clear, unclipped), fig-5-390, sim-390, fig-row-1280, contact-3; changed feedback sentence from the diff (shown only after a wrong answer).
+- Delta: the three changed feedback sentences of Esimerkki 2, each opened and captured at 390 px (natural, inside the card, no clipping).
+- Fresh captures (they were stale): fy4-13-fig-9-390, fy4-13-stage-sovella-390-3, contact-3.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

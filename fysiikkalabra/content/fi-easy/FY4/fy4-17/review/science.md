@@ -1,18 +1,24 @@
-VERDICT: PASS
-CONTENT-HASH: 3b58db7f5cf560a8
+VERDICT: FAIL
+CONTENT-HASH: 953c44163dabd88f
 
 ## Blocking
+- lesson.md:230 — A (definition): "nesteen vastus eli neste, joka jarruttaa liikettä, on vielä nolla" says that the resistance is the liquid. It is a force, and the liquid is not zero. The Finnish original has no such gloss — fix: "nesteen vastus eli voima, jolla neste jarruttaa liikettä, on vielä nolla".
+- lesson.md:187 — A (definition): density "kertoo, kuinka paljon nesteen tai kaasun tietty tilavuus painaa (kg/m³)". Density is mass per volume. On this page "painaa" also means the weight in newtons (line 175: 1,0 dm³ "vettä painaa, eli noin 9,8 N"), so the student meets two meanings beside the formula that turns mass into weight with g. Earlier Polish, raised for this contradiction — fix: "Tiheys kertoo, kuinka suuri on yhden kuutiometrin massa (kg/m³)".
 
 ## Polish
-- lesson.md:64: "Jos noste on painoa pienempi, kappale uppoaa" holds for a fully submerged body; say so (carried over, still there).
-- lesson.md:150: density is described with "painaa", although its unit is kg/m³; "kuinka suuri massa on tietyllä tilavuudella" would be exact (carried over, still there).
+- inquiry.json:529 — the 282 kg holds when the load itself displaces no water; add "Kuorma on veden pinnan yläpuolella".
+- inquiry.json:37 — "alapinnan päällä on enemmän vettä": the cube is directly above its bottom face; "alapinta on syvemmällä" is enough.
+- inquiry.json:631 — "Kuviossa ei ole … vettä voimineen" can be read as forbidding the buoyant force, which is a force from the water; say "eikä vettä".
+- exit-ticket.json:9 — "pallon paino" should include the gas inside, as the lesson's helium balloon does.
+- lesson.md "Uppoaa, kelluu tai nousee" — "Jos noste on painoa pienempi, kappale uppoaa" is about a fully submerged body; a partly submerged one may sink only until it floats.
 
 ## Checked
-- Delta only. The packet names the inquiry.json, lesson.md and figures.json changes without showing them; they were read from git (12467e4402 to HEAD).
-- check-2 recomputed: 0,320 kg / 1000 kg/m³ = 320 cm³; above the surface 180 cm³; weight 3,139 N; share 64,0 %. Answer, unit, conversion 10⁶ and solution agree.
-- check-2 mistakes 500, 180 and 0,32 (dm³ left unconverted) each match their feedback and lie outside the 2 % tolerance.
-- siirto recomputed: buoyant force 2943 N, load 300 − 18,0 = 282 kg. Prompt, mistakes 300 and 18, diagram and solution agree; no 12,0 kg or 288 kg is left.
-- lesson-answers.py has the same values.
-- Key idea figure: the aluminium side 36 against wood 50 gives a volume ratio 0,373, so its buoyant force 37 against 100 for submerged wood is now to scale. F/G = 0,37 and the 60 % floating depth are right.
-- The figure was rendered from the lesson's SVG without label typesetting: arrows and bodies checked, label placement not.
-- Rest of the lesson and the simulation not reviewed again.
+- All numbers of the worked example, siirto, check-2, check-3, feedback and exit ticket recomputed with own formulas: they agree.
+- Simulation run in the browser at the settings of experiments 1–4: G, F_noste, F_p, N, V_syrj and share match the feedback and tables.
+- Own integration of the equation of motion gives the same end states; the resistance is zero above the liquid.
+- Simulation assertions: the recent changes in git add cases and tighten tolerances.
+- Each experiment varies one parameter and locks the others; the measured keys exist.
+- Figure noste: arrow lengths are linear in depth, and F_noste = F_ala − F_ylä.
+- Figures ydin, kaava, esimerkki and esimerkki-tulos: force ratios 0,37, 1 and 1,67 and depths 60 % and 64 % are to scale.
+- Check-1 options: one right diagram, one error in each of the others, feedback right.
+- Force diagrams: directions, names, points of application and equations agree; no third-law pairs.

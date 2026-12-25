@@ -11,12 +11,7 @@ CONTENT-HASH: 7917452b87047a46
 - lesson.md:293 — "act on different bodies but belong to different interactions" — "and belong".
 
 ## Checked
-- The hash changed during the review (ada942d2eea552d4 → 7917452b87047a46). Compared with the packet, only three wrong-option feedbacks of "Find the error" changed; the new texts are right.
-- Recomputed by solving the two equations numerically: example 2.80 m/s², 4.20 N, net 1.68 N; exp-1 T 2.45, 3.27, 3.68 N; exp-2 3.68 N, net 0.736 N; data task 3.27 N; transfer 0.307 kg; check-1 3.27 m/s²; check-2 3.36 N; check-3 3.27 m/s², 5.23 N; mistake values too. All agree.
-- Simulation run in the English preview at all 32 settings: a, T and both net forces match my values; s = ½at² during the run, which stops at 0.60 m.
-- Experiments lock the situation and m₂ and vary only m₁; simState gives every measured key.
-- Conditions stated: light inextensible string, light frictionless fixed pulley, no table friction or air resistance.
-- T₁ = T₂ is explained by the string and pulley, not the third law; reaction forces are right.
-- Atwood figure measured: T₁ = T₂, lengths fit 0.30 and 0.60 kg. Worked-example and sledge figures are to scale; F only on the front sledge.
-- "Find the error" figure: N = G₁, G₂ half of G₁; the only error is G₂ on the cart.
-- Every choice has exactly one right option; exit ticket, summary and theory agree.
+- Delta round with an empty diff: the content hash equals the version this review already passed (7917452b87047a46, same at start and end). The polish items above are carried from that report; none is new.
+- Re-read the last edit (three wrong-option feedbacks of "Find the error"): N = G₁ without vertical acceleration, velocity is not a force, friction neglected. All right, and exactly one option is correct.
+- Recomputed again with my own formulas: example 2.80 m/s², 4.20 N, net 1.68 N; exp-1 T 2.45, 3.27, 3.68 N; equal-ratio pulley cases 3.27 m/s², T 5.23 N for 0.40 and 0.80 kg. They agree with lesson-answers.py.
+- Not repeated this round, passed at this same hash earlier: simulation at 32 settings, experiment set-ups, figure measurements, stated conditions, third-law reasoning, exit ticket.

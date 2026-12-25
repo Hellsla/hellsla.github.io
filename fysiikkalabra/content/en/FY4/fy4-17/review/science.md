@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 7351e0245d70b480
+CONTENT-HASH: 603c71503208ccf5
 
 ## Blocking
 
 ## Polish
-- inquiry.json:95: "a lighter one less" should be "a less dense one less" (carried over, still there).
-- lesson.md:64 and the summary: "smaller than the weight, the body sinks" holds for a fully submerged body; say so (carried over, still there).
+- lang/en.json:2839 (`selite`, in the simulation's closed box) — "the forces are drawn to the same scale" has no exception, but sim.js now shortens long arrows (steel, mercury) and marks them with a break — add "except an arrow with a break mark", in every language; update the header comment of sim.js (lines 1–23) too.
+- assets/sims/fy4/fy4-17/sim.js:219–229 — steel at rest on the bottom at 1280 px: the label G lies on the shaft of N — move the label or N.
+- lesson.md:5 (hero) — by area about 22 % of the drawn iceberg is above the water, while the exit ticket says about 10 % — make the tip smaller.
+- lesson.md:101, figure "ydin" — acceleration arrows 40 (aluminium) and 36 (wood), but the values are 0.63g and 0.67g — make the wood arrow the longer.
+- exit-ticket.json:9 — "the weight of the balloon": say "the balloon and the gas in it", as the theory does.
 
 ## Checked
-- Delta only. The packet names the inquiry.json, lesson.md and figures.json changes without showing them; they were read from git (4291a5295d to HEAD).
-- check-2 recomputed: 0.320 kg / 1000 kg/m³ = 320 cm³; above the surface 180 cm³; weight 3.139 N; share 64.0 %. Answer, unit, conversion 10⁶ and solution agree.
-- check-2 mistakes 500, 180 and 0.32 (dm³ left unconverted) each match their feedback and lie outside the 2 % tolerance.
-- siirto recomputed: buoyant force 2943 N, load 300 − 18.0 = 282 kg. Prompt, mistakes 300 and 18, diagram and solution agree; no 12.0 kg or 288 kg is left.
-- lesson-answers.py has the same values.
-- "The fraction of the volume under water is given by the ratio of the densities" corrects the earlier "volume".
-- Key idea figure: the aluminium side 36 against wood 50 gives a volume ratio 0.373, so its buoyant force 37 against 100 for submerged wood is now to scale (weights 1.68 expected, 1.67 drawn). F/G = 0.37 and the 60 % floating depth are right.
-- The figure was rendered from the lesson's SVG without label typesetting: arrows and bodies checked, label placement not.
-- Rest of the lesson and the simulation not reviewed again.
+- The lesson was edited during the review (b3e35dd6cf6b7de8 to 603c71503208ccf5: arrow scale and break marks in sim.js, the sim's lead text). The diff was judged, the page rebuilt and my simulation runs repeated on the new version.
+- All numbers recomputed with own formulas: example 0.640 and 6.40 cm, siirto 282 kg, check-2 320 cm³, check-3 2.65, 0.981 and 1.67 N, person in air 0.89 N and 687 N, iceberg 0.90; mistake values agree.
+- Simulation, 45 combinations of substance, liquid and volume, held (15 cm) and released (0 cm): buoyant force, rod force, normal force and settled fraction match own model.
+- Experiments 1–4 run through Set up and Record: the tables give every number quoted in the feedback and model answers; only the intended parameter varies.
+- Moving cube: resistance opposes the velocity, and the net force agrees with the acceleration.
+- Break marks: equal forces stay equally long, the order of sizes is kept, unshortened arrows stay to scale, and the lead text explains the mark.
+- Pressure figure: arrows proportional to depth.
+- Force diagrams (theory, example, check-1 options, check-3 model): forces, directions, points of application and lengths right; each wrong option has one error, matching its feedback.
+- Archimedes' principle, floating condition, depth independence, release equation and added-mass caveat: conditions stated, inside FY4 scope.
+- Predictions, revision, conclusion and exit ticket: one correct option each, feedback physics right.

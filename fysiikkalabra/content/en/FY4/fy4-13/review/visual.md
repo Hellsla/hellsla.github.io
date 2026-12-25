@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ada942d2eea552d4
+CONTENT-HASH: 7917452b87047a46
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json, activity "virhe", two wrong-option feedbacks: "check which interaction causes it on the cart" reads loosely, since an interaction does not cause an arrow. Possible wording: "For each arrow, check which interaction on the cart it represents."
 
 ## Checked
-batch delta review: fig-9-390 (find-the-error picture: N now as long as G1, labels clear, the deliberate G2 error still reads), contact-1 with sim-390, fig-5, fig-6, fig-7-390, theory-1280-2, stage-sovella-390-2.
+- Delta: the three changed feedbacks of "Find the error". Each option was answered on the rebuilt page and captured at 390 px, plus the normal-force option at 1280 px. The text wraps inside its cards, nothing is clipped, and the correct option's G2/T1 notation renders.
+- The new feedbacks no longer name the wrong arrow before a second attempt.
+- fig-9-390 (the diagram the feedback refers to, labels clear) and contact-3 (Examples stage layout intact).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
