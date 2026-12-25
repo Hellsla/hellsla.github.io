@@ -186,7 +186,7 @@ v &= \frac{1{,}50\,\text{m}}{4{,}4 \cdot 10^{-3}\,\text{s}} \\
 &= 341\,\text{m/s}
 \end{aligned}
 ```
-**Vastaus:** $3{,}4 \cdot 10^{2}\,\text{m/s}$. Vastauksessa on kaksi merkitsevää numeroa, koska aikaerossa $\Delta t = 4{,}4\,\text{ms}$ on kaksi. Kulmakerroin on parempi kuin yhden rivin osamäärä kahdesta syystä. Mittarin mahdollinen vakiovirhe kumoutuu erotuksessa $\Delta t$. Lisäksi kulmakerroin käyttää koko mittausväliä: virhe $0{,}1\,\text{ms}$ on erotuksesta $4{,}4\,\text{ms}$ vain noin $2\,\%$.
+**Vastaus:** $3{,}4 \cdot 10^{2}\,\text{m/s}$. Vastauksessa on kaksi merkitsevää numeroa, koska aikaerossa $\Delta t = 4{,}4\,\text{ms}$ on kaksi. Kulmakerroin on parempi kuin yhden rivin osamäärä, koska mittarin mahdollinen vakiovirhe kumoutuu erotuksessa $\Delta t$.
 **Järkevyys:** Rivien osamäärät $d/t$ ovat noin $333\,\text{m/s}$, $345\,\text{m/s}$, $341\,\text{m/s}$ ja $339\,\text{m/s}$. Kulmakerroin on niiden joukossa. Tulos $3{,}4 \cdot 10^{2}\,\text{m/s}$ on lähellä huoneilman äänen nopeutta $343\,\text{m/s}$.
 
 ## fy5-10-L3-04
@@ -298,4 +298,4 @@ $v = f\lambda = 1{,}5\,\text{Hz} \cdot 1{,}2\,\text{m}$, eli $v = 1{,}8\,\text{m
 **Arvio päässä.** $v \approx 300\,\text{m/s}$ ja $f = 20\,\text{Hz}$ antavat $\lambda \approx 15\,\text{m}$, siis noin $10^{1}\,\text{m}$.
 **Tarkempi lasku.** $\lambda = \dfrac{343{,}4\,\text{m/s}}{20\,\text{Hz}} = 17\,\text{m}$, eli $1{,}7 \cdot 10^{1}\,\text{m}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{1}\,\text{m}$.
 **Vastaus:** $10^{1}\,\text{m}$.
-**Järkevyys:** Jos matalin taajuus on $16\,\text{Hz}$…$20\,\text{Hz}$ ja nopeus $331{,}5\,\text{m/s}$…$343{,}4\,\text{m/s}$, tulos on $17\,\text{m}$…$21\,\text{m}$, aina sama suuruusluokka. Tulos on järkevä: syvä basso tarvitsee kymmenen metrin pituisen aallon. Siksi pieni kaiutin ei pysty tuottamaan sitä. Pitkä aalto kiertää esteet. Siksi basso kuuluu esimerkiksi oven takaa, kun korkeat äänet vaimenevat.
+**Järkevyys:** Jos matalin taajuus on $16\,\text{Hz}$…$20\,\text{Hz}$ ja nopeus $331{,}5\,\text{m/s}$…$343{,}4\,\text{m/s}$, tulos on $17\,\text{m}$…$21\,\text{m}$, aina sama suuruusluokka.

@@ -339,7 +339,7 @@
   {
    "id": "fy5-3-L2-08",
    "level": 2,
-   "text": "Kuvan karuselli pyörii tasaisesti ja tekee $20\\,\\tfrac{1}{\\text{min}}$. Lue kuvasta, kuinka kaukana pisteet $A$ ja $B$ ovat keskipisteestä. Kuinka paljon suurempi on pisteen $B$ ratanopeus kuin pisteen $A$ ratanopeus?",
+   "text": "Kuvan karuselli pyörii tasaisesti ja tekee $20\\,\\tfrac{1}{\\text{min}}$. Lue kuvasta, kuinka kaukana pisteet $A$ ja $B$ ovat keskipisteestä. Kuinka monta metriä sekunnissa suurempi on pisteen $B$ ratanopeus kuin pisteen $A$ ratanopeus?",
    "answer": 2.513,
    "unit": "m/s",
    "tolerance": 0.02,

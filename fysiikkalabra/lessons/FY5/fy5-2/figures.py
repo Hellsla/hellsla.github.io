@@ -355,7 +355,7 @@ def components():
     f = Fig("fy52-komponentit", 290, "Kaavakuva: vaakasuora tanko on saranalla seinässä. Tangon uloimpaan päähän vaikuttaa voima F, joka "
             "osoittaa vinosti ylös kohti seinää ja muodostaa kulman alfa tangon kanssa. Voima on jaettu katkoviivanuolilla "
             "tangon suuntaiseen komponenttiin, joka kulkee saranan kautta eikä kierrä tankoa, ja tankoa vastaan kohtisuoraan "
-            "komponenttiin F sin alfa, joka antaa momentin saranan suhteen. Momentin varsi on tangon pituus r.")
+            "komponenttiin F sin alfa, joka antaa momentin saranan suhteen. Kohtisuoran komponentin varsi on tangon pituus d.")
     hx, hy, L, a = 90, 190, 340, 35                                       # hinge, rod length in px, angle
     ca, sa = math.cos(math.radians(a)), math.sin(math.radians(a))
     ex = hx + L
@@ -372,7 +372,7 @@ def components():
     f.tex(tx - 12, ty - 8, r"\overline{F}", "end", FORCE)
     f.tex(ex + 14, (hy + ty) / 2, r"F\sin\alpha", "start", FORCE)
     f.tex((tx + ex) / 2 - 20, hy + 40, r"F\cos\alpha", "middle", FORCE)
-    dim(f, hx, ex, 262, r"r", above=False)
+    dim(f, hx, ex, 262, r"d", above=False)
     f.tex(hx + 6, hy + 34, r"\text{sarana}", "start")
     return f.svg()
 

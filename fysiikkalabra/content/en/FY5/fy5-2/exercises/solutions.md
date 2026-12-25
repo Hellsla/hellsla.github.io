@@ -5,7 +5,7 @@
 
 In the free-body diagram the forces acting on the bar are the force of the hand $F_\text{h}$ downwards, the force of the nail $F_\text{n}$ downwards on the other side of the pivot and the force of the support upwards at the pivot; the lever arm of the support force is zero, so it does not appear in the moment condition.
 
-The bar is light, so its weight is neglected. The force of the hand rotates the bar in one direction and the force of the nail in the other.
+The bar is light, so its weight is neglected. In the figure the force of the hand rotates the bar clockwise and the force of the nail anticlockwise. In this solution clockwise is chosen as positive.
 **Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{h} r_\text{h} - F_\text{n} r_\text{n} &= 0 \\ F_\text{n} &= \dfrac{F_\text{h} r_\text{h}}{r_\text{n}} \end{aligned}$$
 **Conversions:** None needed: the force is in newtons and the lever arms in metres.
 **Substitution:** $F_\text{n} = \dfrac{80\,\text{N} \cdot 0.60\,\text{m}}{0.050\,\text{m}} = \dfrac{48\,\text{Nm}}{0.050\,\text{m}} = 960\,\text{N}$

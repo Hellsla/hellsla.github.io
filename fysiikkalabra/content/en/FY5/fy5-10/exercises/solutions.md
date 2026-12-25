@@ -200,7 +200,7 @@ v &= \frac{1.50\,\text{m}}{4.4 \cdot 10^{-3}\,\text{s}} \\
 ```
 **Answer:** $3.4 \cdot 10^{2}\,\text{m/s}$, two significant figures, because the time difference $\Delta t = 4.4\,\text{ms}$ is given with two figures.
 
-The slope is better than the quotient of a single row, because a possible constant error of the meter cancels in the difference $\Delta t$ and because the slope uses the whole measuring range: an error of $0.1\,\text{ms}$ is only about $2\,\%$ of the difference $4.4\,\text{ms}$.
+The slope is better than the quotient of a single row, because a possible constant error of the meter cancels in the difference $\Delta t$.
 **Reasonableness:** The quotients $d/t$ of the rows are about $333\,\text{m/s}$, $345\,\text{m/s}$, $341\,\text{m/s}$ and $339\,\text{m/s}$, and the slope is among them. The result $3.4 \cdot 10^{2}\,\text{m/s}$ is close to the speed of sound in room air, $343\,\text{m/s}$.
 
 ## fy5-10-L3-04
@@ -324,4 +324,4 @@ $v = f\lambda = 1.5\,\text{Hz} \cdot 1.2\,\text{m}$, that is, $v = 1.8\,\text{m/
 **Estimate in the head.** $v \approx 300\,\text{m/s}$ and $f = 20\,\text{Hz}$ give $\lambda \approx 15\,\text{m}$, so about $10^{1}\,\text{m}$.
 **Exact calculation.** $\lambda = \dfrac{343.4\,\text{m/s}}{20\,\text{Hz}} = 17\,\text{m}$, that is $1.7 \cdot 10^{1}\,\text{m}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{1}\,\text{m}$.
 **Answer:** $10^{1}\,\text{m}$.
-**Reasonableness:** If the lowest frequency is $16\,\text{Hz}$ to $20\,\text{Hz}$ and the speed $331.5\,\text{m/s}$ to $343.4\,\text{m/s}$, the result is $17\,\text{m}$ to $21\,\text{m}$, always the same order of magnitude. The result makes sense: a deep bass needs a wave ten metres long, which is why a small loudspeaker cannot make it. A long wave bends around obstacles, so bass is heard, for example, from behind a door while high sounds are muffled.
+**Reasonableness:** If the lowest frequency is $16\,\text{Hz}$ to $20\,\text{Hz}$ and the speed $331.5\,\text{m/s}$ to $343.4\,\text{m/s}$, the result is $17\,\text{m}$ to $21\,\text{m}$, always the same order of magnitude.

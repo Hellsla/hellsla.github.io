@@ -537,3 +537,15 @@ Laskettu itse: $\gamma M$ -ketjut (6-13, 6-16, 6-18, 6-19, kaukoputki), 7-20, he
 Laskettu: L3-05:n etäisyydet, L2-05:n (fy5-10) poikkeamat, raon puoliamplitudikulmat. Luettu: muut kohdat.
 Ajettu: lint_lesson, answers.py ja check_i18n (fy5-10…13), check_latex (12 kansiota), check_solutions; 0 virhettä
 (lintin varoitukset ovat ratkaisujen pituusvaroituksia). Vastauksia tai toleransseja ei muutettu.
+
+## Valtuutuksella B 910 tehdyt korjaukset (koordinaattorin pyyntö 2026-12-25)
+
+Korjattu kolmella kielellä, luvut laskettu uudelleen: osa A 1–6, 8, 10; osa B 1–10; osa C kuvat 1–2 ja todennäköisten
+ongelmien luettelo (fy5-10…13). Kuvaparit: `fy5/`. Ei tehty (opettajalle): A 7, A 9, B 11, C 3, vastakkaisvaiheisten
+lähteiden tehtävä, PED-08. Huomioita:
+
+- B 1 (5-24): 9,81 pidettiin ja sanotaan likiarvoksi, joten luvut eivät muutu.
+- B 8 (8-13): vastaus 24 N/m; B 10 (9-17 a): noin 7 %. Toleranssit ennallaan.
+- C: fy5-13:n putkikuvan uusi nimiö on "ilman siirtymä" (ehdotus oli "siirtymä").
+- fy5-11/diffraktio- ja fy5-13/putket-kuvien teacher-figure-hyväksynnät (`docs/teacher-figures.tsv`) on uusittava.
+- `glossary.json`: jaksonajan määritelmästä puuttuu yhä "lyhin" (jaettu tiedosto, ei muutettu).

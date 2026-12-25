@@ -364,7 +364,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.25, "feedback": "A closed pipe has only odd natural frequencies. How does the gap between neighbouring resonances compare with the fundamental?"}
+        {"value": 0.25, "feedback": "The natural frequencies of a closed pipe are only the odd multiples of the fundamental frequency. How does the gap between neighbouring resonances compare with the fundamental?"}
       ]
     },
     {

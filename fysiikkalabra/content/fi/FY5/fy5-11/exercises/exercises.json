@@ -54,7 +54,7 @@
       "kind": [
         "concept"
       ],
-      "text": "Köyden toinen pää on sidottu tiukasti seinään. Köyden vapaasta päästä lähetetään ylöspäin suuntautuva pulssi, joka etenee seinälle ja heijastuu siitä.\n\nMikä väite pulssin paluusta on oikein?",
+      "text": "Köyden toinen pää on sidottu tiukasti seinään. Köyden toisesta päästä lähetetään ylöspäin suuntautuva pulssi, joka etenee seinälle ja heijastuu siitä.\n\nMikä väite pulssin paluusta on oikein?",
       "answer": "Pulssi palaa alaspäin, koska seinä vetää köyden päätä alas.",
       "unit": "",
       "tolerance": 0.02,

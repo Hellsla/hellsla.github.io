@@ -61,7 +61,7 @@
         "after": "koe-1",
         "min": 3
       },
-      "prompt": "Kahdesta päästä kiinnitetty kieli on $0{,}60\\,\\text{m}$ pitkä. Kieli värähtelee voimakkaasti yhtenä silmukkana, kun täryttäjän taajuus on $100\\,\\text{Hz}$. Kielen kireys pysyy samana. Millä taajuudella kieleen syntyy seuraavaksi voimakas seisova aalto, jossa on kaksi silmukkaa?",
+      "prompt": "Kahdesta päästä kiinnitetty kieli on $0{,}60\\,\\text{m}$ pitkä. Kieli värähtelee voimakkaasti yhtenä silmukkana eli yhtenä kaarena päästä päähän, kun täryttäjän taajuus on $100\\,\\text{Hz}$. Kielen kireys pysyy samana. Millä taajuudella kieleen syntyy seuraavaksi voimakas seisova aalto, jossa on kaksi silmukkaa?",
       "choices": [
         {
           "text": "Taajuudella $200\\,\\text{Hz}$, joka on kaksinkertainen.",

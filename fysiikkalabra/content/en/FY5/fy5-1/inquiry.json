@@ -375,7 +375,7 @@
           "feedback": "Correct. The line of action passes through the axis of rotation, so the lever arm of the force is zero and $M = Fr = 0$, even though the force acts far from the hinges."
         },
         {
-          "text": "The force acts right next to the hinges, perpendicular to the door.",
+          "text": "The force acts $5\\,\\text{cm}$ from the hinges, perpendicular to the door.",
           "feedback": "The moment is then small but not zero, because the lever arm is a small distance from the hinges. It is zero only when the line of action passes through the hinges."
         },
         {

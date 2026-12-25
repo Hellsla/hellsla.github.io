@@ -1,7 +1,7 @@
 ## fy5-2-L1-01
 **Annettu:** käden voima $F_\text{k} = 80\,\text{N}$, varsi $r_\text{k} = 0{,}60\,\text{m}$ tukipisteestä; naulan varsi $r_\text{n} = 0{,}050\,\text{m}$ tukipisteestä; rauta on kevyt ja levossa
 **Kysytty:** voima $F_\text{n}$, jolla rauta vetää naulaa, newtoneina
-**Periaate:** Rauta pysyy levossa, joten momenttien summa tukipisteen suhteen on nolla. Voimakuviossa raudalla on käden voima $F_\text{k}$ alas, naulan voima $F_\text{n}$ alas toisella puolella tukipistettä ja tuen voima ylös tukipisteessä; tuen voiman varsi on nolla, joten se ei esiinny momenttiehdossa. Rauta on kevyt, joten sen painoa ei oteta huomioon. Käden voima kiertää rautaa yhteen suuntaan ja naulan voima toiseen.
+**Periaate:** Rauta pysyy levossa, joten momenttien summa tukipisteen suhteen on nolla. Voimakuviossa raudalla on käden voima $F_\text{k}$ alas, naulan voima $F_\text{n}$ alas toisella puolella tukipistettä ja tuen voima ylös tukipisteessä; tuen voiman varsi on nolla, joten se ei esiinny momenttiehdossa. Rauta on kevyt, joten sen painoa ei oteta huomioon. Kuvassa käden voima kiertää rautaa myötäpäivään ja naulan voima vastapäivään. Tässä ratkaisussa positiiviseksi valitaan myötäpäivä.
 **Kaava:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{k} r_\text{k} - F_\text{n} r_\text{n} &= 0 \\ F_\text{n} &= \dfrac{F_\text{k} r_\text{k}}{r_\text{n}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: voima on newtoneina ja varret metreinä.
 **Sijoitus:** $F_\text{n} = \dfrac{80\,\text{N} \cdot 0{,}60\,\text{m}}{0{,}050\,\text{m}} = \dfrac{48\,\text{Nm}}{0{,}050\,\text{m}} = 960\,\text{N}$

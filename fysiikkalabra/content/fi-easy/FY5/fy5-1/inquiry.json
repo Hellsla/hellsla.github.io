@@ -375,7 +375,7 @@
           "feedback": "Oikein. Vaikutussuora kulkee kiertoakselin kautta, joten voiman varsi on nolla ja $M = Fr = 0$, vaikka voima vaikuttaa kaukana saranoista."
         },
         {
-          "text": "Voima vaikuttaa aivan saranoiden vieressä kohtisuoraan ovea vastaan.",
+          "text": "Voima vaikuttaa $5\\,\\text{cm}$:n päässä saranoista kohtisuoraan ovea vastaan.",
           "feedback": "Momentti on silloin pieni mutta ei nolla, koska varsi on pieni etäisyys saranoista. Nolla se on vain, kun vaikutussuora kulkee saranoiden kautta."
         },
         {

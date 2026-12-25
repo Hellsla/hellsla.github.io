@@ -117,8 +117,6 @@ Etäisyys kaksinkertaistuu, joten voima pienenee neljäsosaan: $417\,\mu\text{N}
 Kappaleen paino $G = mg$ on Maan kappaleeseen kohdistama gravitaatiovoima. Maan massa on $M$ ja säde $R$. Gravitaatiolaki antaa saman voiman, joten $mg = \gamma \tfrac{Mm}{R^2}$. Kappaleen massa $m$ supistuu pois. Putoamiskiihtyvyydeksi jää $g = \gamma \tfrac{M}{R^2}$. Siksi kaikki kappaleet putoavat Maan pinnalla samalla kiihtyvyydellä, kun ilmanvastus jätetään huomiotta. Raskaampaan kappaleeseen vaikuttaa suurempi voima, mutta sitä on myös vaikeampi kiihdyttää.
 
 ### Gravitaatiokentän voimakkuus
-**Syventävä osio.** Gravitaatiokentän voimakkuus ei kuulu tämän kurssin keskeisiin sisältöihin. Siksi tämä alaluku ja seuraava alaluku *Kenttä eri taivaankappaleilla* ovat syventävää sisältöä eli lisätietoa. Ydinasiat ovat Newtonin gravitaatiolaki ja se, että kappaleen paino on gravitaatiovoima, joka vaikuttaa kappaleeseen Maan pinnalla.
-
 Maa muuttaa ympäristöään niin, että jokaisessa pisteessä on valmiina tietty veto. Siihen tuotuun kappaleeseen vaikuttaa voima $\overline{F} = m\overline{g}$. Tätä kutsutaan Maan **gravitaatiokentäksi**. Kentän voimakkuus etäisyydellä $r$ kappaleen keskipisteestä on
 
 ```latex
@@ -227,5 +225,5 @@ F = \gamma \frac{M m}{r^2}
 - Kahden kappaleen väliset gravitaatiovoimat ovat yhtä suuret ja vastakkaissuuntaiset. Kevyempi kappale kiihtyy enemmän.
 - Kun etäisyys kaksinkertaistuu, voima pienenee neljäsosaan.
 - Kappaleen paino on Maan pinnalla siihen vaikuttava gravitaatiovoima, $G = mg$.
-- Syventävä: gravitaatiokentän voimakkuus $g = \gamma \tfrac{M}{r^2}$ on vapaasti putoavan kappaleen kiihtyvyys, yksikkö $\text{m/s}^2$.
+- Gravitaatiokentän voimakkuus $g = \gamma \tfrac{M}{r^2}$ on vapaasti putoavan kappaleen kiihtyvyys, yksikkö $\text{m/s}^2$.
 - Gravitaatio on aina vetävä ja ulottuu kauas, joten se kokoaa ainetta tähdiksi, planeetoiksi ja galakseiksi.
