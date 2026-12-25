@@ -336,7 +336,7 @@ Neljäs virhe on kirjoittaa aina $F_\text{noste} = G$. Noste on yhtä suuri kuin
 
 ## Tiivistelmä
 - Noste $\overline{F}_\text{noste}$ on voima, jolla neste tai kaasu työntää kappaletta. Se osoittaa levossa olevassa nesteessä suoraan ylös. Noste syntyy, koska paine kasvaa syvyyden mukana.
-- Arkhimedeen laki: noste on yhtä suuri kuin syrjäytetyn nesteen tai kaasun paino, $F_\text{noste} = \rho_\text{neste} V_\text{syrj} g$. Noste ei riipu kappaleen aineesta. Se ei riipu syvyydestäkään, kun kappale on kokonaan nesteessä.
+- Arkhimedeen laki: noste on yhtä suuri kuin syrjäytetyn nesteen tai kaasun paino, $F_\text{noste} = \rho_\text{neste} V_\text{syrj} g$. Noste ei riipu kappaleen aineesta. Se ei riipu syvyydestäkään, kun kappale on kokonaan nesteessä ja nesteen tiheys ja $g$ ovat vakiot.
 - Kappale uppoaa, jos noste on painoa pienempi. Kappale nousee, jos noste on painoa suurempi. Kelluva kappale on levossa osittain veden alla, ja silloin $F_\text{noste} = G$.
 - Kelluvalla kappaleella $\tfrac{V_\text{syrj}}{V} = \tfrac{\rho_\text{kappale}}{\rho_\text{neste}}$. Kappale kelluu vain, jos sen tiheys on pienempi kuin nesteen tiheys. Laivan keskitiheys on pieni, koska runko on ontto.
 - Voimakuviossa paino osoittaa alas ja noste ylös. Noste lasketaan nesteen tiheydestä, ei kappaleen tiheydestä. Noste on olemassa myös ilmassa.

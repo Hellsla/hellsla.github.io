@@ -132,8 +132,8 @@ def kaava():
     volume V_syrj = 0,60 V is marked, and in the force diagram buoyancy equals the weight."""
     f = Fig("fy417-kaava", 370, "Vasemmalla vesiastia, jossa kelluu kuutio, jonka tiheys on 600 kg/m³: kuution korkeudesta 60 prosenttia on "
             "veden pinnan alla, mittakaavassa. Kuution koko tilavuutta V merkitsee pystysuora mitta kuution vasemmalla puolella ja veden alla "
-            "olevaa osaa V_syrj mitta oikealla puolella. Oikealla kuution voimakuvio: paino G keskipisteestä alas ja noste F_noste alapinnasta "
-            "ylös, yhtä pitkinä. Alla yhtälö V_syrj/V = ρ_kappale/ρ_neste = 0,60.", size=24)
+            "olevaa osaa V_syrj mitta oikealla puolella. Oikealla kuution voimakuvio: paino G keskipisteestä alas ja noste F_noste alhaalta ylös alapintaan "
+            "asti, yhtä pitkinä. Alla yhtälö V_syrj/V = ρ_kappale/ρ_neste = 0,60.", size=24)
     tank(f, 100, 40, 210, 250, 170, "fy417-kaava-w")
     sy = 120                                                              # the water surface
     block(f, 155, sy - 40, 100, 100, "wood")                              # 60 % of 100 is below the surface
