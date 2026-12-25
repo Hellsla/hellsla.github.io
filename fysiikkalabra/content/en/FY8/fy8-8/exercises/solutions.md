@@ -439,6 +439,6 @@ $$ and $$
 \end{aligned}
 $$
 
-**Answer:** $0.495\,\text{pm}$, three significant figures, the default precision of a final result. The levels are $1332.5$, $2158.6$ and $2505.7\,\text{keV}$ above the ground state, and the energy of the direct transition is $2505.7\,\text{keV}$.
+**Answer:** $0.495\,\text{pm}$, three significant figures. The energy levels are given to at least four figures, so three figures are reliable. The levels are $1332.5$, $2158.6$ and $2505.7\,\text{keV}$ above the ground state, and the energy of the direct transition is $2505.7\,\text{keV}$.
 
 **Reasonableness:** The energy of the direct transition is greater than either strong peak ($1332.5\,\text{keV}$ and $1173.2\,\text{keV}$), so the wavelength has to be shorter than theirs, $0.93\,\text{pm}$ and $1.06\,\text{pm}$. The result $0.495\,\text{pm}$ is shorter. Also $347.1 + 826.1 = 1173.2$, so the two routes from level C to level A give the same energy.

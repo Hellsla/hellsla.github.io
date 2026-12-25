@@ -402,6 +402,6 @@ $$ ja $$
 \end{aligned}
 $$
 
-**Vastaus:** $0{,}495\,\text{pm}$, kolme merkitsevää numeroa, koska se on lopputuloksen oletustarkkuus. Tasot ovat $1332{,}5$, $2158{,}6$ ja $2505{,}7\,\text{keV}$ perustilan yläpuolella, ja suoran siirtymän energia on $2505{,}7\,\text{keV}$.
+**Vastaus:** $0{,}495\,\text{pm}$, kolme merkitsevää numeroa. Energiatasot on annettu vähintään neljällä numerolla. Siksi kolme numeroa on luotettava. Tasot ovat $1332{,}5$, $2158{,}6$ ja $2505{,}7\,\text{keV}$ perustilan yläpuolella, ja suoran siirtymän energia on $2505{,}7\,\text{keV}$.
 
 **Järkevyys:** Suoran siirtymän energia on suurempi kuin kumpikaan vahvoista piikeistä ($1332{,}5\,\text{keV}$ ja $1173{,}2\,\text{keV}$), joten aallonpituuden pitää olla lyhyempi kuin niiden aallonpituudet $0{,}93\,\text{pm}$ ja $1{,}06\,\text{pm}$. Tulos $0{,}495\,\text{pm}$ on lyhyempi. Lisäksi $347{,}1 + 826{,}1 = 1173{,}2$, joten kaksi reittiä tasolta C tasolle A antavat saman energian.

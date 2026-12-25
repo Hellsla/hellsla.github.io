@@ -8,6 +8,12 @@ Koonnin jälkeen: B:n ja C:n ehdottamia jaettujen tiedostojen muutoksia ei ole (
 
 ## Muutokset
 
+### Koonnin jälkeen
+
+| kohta | NYT | UUSI | laskettu/luettu |
+|---|---|---|---|
+| arvion kohta 28 (fy8-8, koordinaattori) | ”kolme merkitsevää numeroa, koska se on lopputuloksen oletustarkkuus.” | fi: ”kolme merkitsevää numeroa. Energiatasot on annettu vähintään neljällä numerolla, joten kolme numeroa on luotettava.” (en ja selkosuomi vastaavasti) | luettu |
+
 ### Osa A
 
 Taulukon JSON-rivit näyttävät tiedoston raakatekstin (kenoviivat tuplana).
@@ -477,7 +483,7 @@ Ei löytynyt.
 6. **10-05:** lähtöarvo 2,224 → 2,225 MeV (2,22457 pyöristyy 2,225:een) ja vastaus 2,388 → 2,389. Toleranssi 2 % hyväksyy molemmat. Hyväksytkö?
 7. **10-25 b:** toleranssi ±15 % → ±25 %. Hyväksytkö?
 8. **Kuvamuutokset (ei tehty):** fy8-11 D–T-fuusion nuolet (liikemäärä); fy8-13 painotuskuvan ionisaatiopisteet; fy8-4 Compton-kuvan kursiivi p_e.
-9. **Sisältö (ei tehty):** fy8-16 tehtävä 16-6:ssa kaksi puolustettavaa vaihtoehtoa; fy8-5 5-23 b (kalium); fy8-8 8-22:n viiva 820,5/820,1 keV (suositus: ±0,5 keV tehtävänantoon) ja 8-23:n tarkkuusperustelu; fy8-6 testin laserdiodi; fy8-4 4-25:n 0,07476 → 0,07474 nm.
+9. **Sisältö (ei tehty):** fy8-16 tehtävä 16-6:ssa kaksi puolustettavaa vaihtoehtoa; fy8-5 5-23 b (kalium); fy8-8 8-22:n viiva 820,5/820,1 keV (suositus: ±0,5 keV tehtävänantoon); fy8-6 testin laserdiodi; fy8-4 4-25:n 0,07476 → 0,07474 nm.
 10. **Uudet tehtävät (ehdotus):** dualismi ja kosmologia esimerkkikokeeseen; koe k6 d:n pisteytys hyväksyy 31 mm, vaikka raja on 31,4 mm.
 
 ## Jaettuihin tiedostoihin
