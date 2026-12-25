@@ -5,6 +5,7 @@
 A) simulaatiot.html (scripts/simulaatiogalleria.py with templates/invfilter.js): the search and the two selects, the empty
    result, no script, a phone.
 B) the CSV of an experiment without an `export` key (templates/inquiry.js 3c'), in Finnish and English.
+C) the demo mode of the enlarged simulation (templates/sim-embed.js): keys, hidden readings, the ?demo link.
 D) one state everywhere: what the simulation holds (simState), the measurement table and the CSV say the same. A graph drawn
    by a sim.js on its canvas is not readable here; that belongs to the course's own tests."""
 import json, pathlib, sys, tempfile
@@ -147,6 +148,39 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as d:
         check(f"{lang}: no script error", not errors, str(errors))
         ctx.close()
 
+    # C) the demo mode
+    f = lesson_page("fi", d)
+    pg = b.new_page(viewport={"width": 1920, "height": 1080}); errors = []
+    pg.on("pageerror", lambda e: errors.append(str(e)))
+    pg.goto(f.as_uri()); pg.wait_for_function("window.simState")
+    size = "parseFloat(getComputedStyle(document.querySelector('#sim-root .readout')).fontSize)"
+    check("demo: its buttons are not on the card", not pg.locator(".sim-demo-on").is_visible())
+    pg.click(".sim-expand"); small = pg.evaluate(size)
+    check("demo: the enlarged card offers it, hiding only inside it", pg.locator(".sim-demo-on").is_visible() and not pg.locator(".sim-demo-hide").is_visible())
+    pg.click(".sim-demo-on"); pg.wait_for_timeout(300)
+    check("demo: the readings are larger and the address says ?demo", pg.evaluate(size) > small and "demo=1" in pg.url, f"{small} {pg.evaluate(size)}")
+    pg.keyboard.press("Space"); pg.wait_for_timeout(150); started = pg.evaluate("window.simState.running")
+    pg.keyboard.press("Space"); pg.wait_for_timeout(150)
+    check("demo: space starts and stops", started is True and pg.evaluate("window.simState.running") is False)
+    pg.evaluate("window.simAdapter.set({ h: 5 })"); pg.keyboard.press("r"); pg.wait_for_timeout(150)
+    check("demo: R puts the start state back", pg.evaluate("window.simState.h") == 0)
+    vis = "[...document.querySelectorAll('.sim-tex')].map((e) => [e.textContent.includes('kPa'), getComputedStyle(e).visibility])"
+    pg.keyboard.press("h"); pg.wait_for_timeout(150)
+    labels = pg.evaluate(vis)
+    check("demo: H hides the readout and the labels with a value, a bare tick stays",
+          not pg.locator("#sim-root .readout").is_visible() and all(v == ("hidden" if value else "visible") for value, v in labels) and len(labels) == 2, str(labels))
+    check("demo: the button now offers to show them", pg.inner_text(".sim-demo-hide") == "Näytä lukemat", pg.inner_text(".sim-demo-hide"))
+    pg.keyboard.press("h")
+    check("demo: H again shows them", pg.locator("#sim-root .readout").is_visible() and pg.inner_text(".sim-demo-hide") == "Piilota lukemat")
+    check("demo: a mouse and keyboard see the key help", pg.locator(".sim-demo-keys").is_visible())
+    touch = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True).new_page()
+    touch.goto(f.as_uri() + "?demo=1"); touch.wait_for_function("window.simState"); touch.wait_for_timeout(300)
+    check("demo: a touch screen gets no key help", touch.locator("#sim.sim-demo").count() == 1 and not touch.locator(".sim-demo-keys").is_visible())
+    pg.keyboard.press("Escape"); pg.wait_for_timeout(300)
+    check("demo: Esc leaves it and takes ?demo away", pg.evaluate("document.getElementById('sim').className").find("sim-demo") < 0 and "demo" not in pg.url)
+    check("demo: no script error", not errors, str(errors))
+    pg.goto(f.as_uri() + "?demo=1#exp-1"); pg.wait_for_function("window.simState"); pg.wait_for_timeout(300)
+    check("demo: a ?demo link opens it and keeps the anchor", pg.locator("#sim.sim-expanded.sim-demo").count() == 1 and pg.url.endswith("#exp-1"))
     b.close()
 
 print(f"{passed} passed, {failed} failed")
