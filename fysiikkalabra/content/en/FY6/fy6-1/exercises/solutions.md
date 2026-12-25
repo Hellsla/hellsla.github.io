@@ -75,7 +75,7 @@ If the hours were not changed into seconds, the result would be only $0.03\,\tex
 ## fy6-1-L2-03
 **Given:** battery voltage $U = 3.7\,\text{V}$, charge delivered by the battery $Q = 3000\,\text{mAh}$
 **Find:** the energy $E$ transferred by the battery, in kilojoules
-**Principle:** Voltage tells how much energy each coulomb transfers, so the energy is the product of voltage and charge. The charge is given in the unit $\text{mAh}$, which is current times time, so it is first changed into coulombs.
+**Principle:** Voltage tells how much energy is transferred per coulomb, so the energy is the product of voltage and charge. The charge is given in the unit $\text{mAh}$, which is current times time, so it is first changed into coulombs.
 **Formula:** $$\begin{aligned} U &= \dfrac{E}{Q} \\ E &= UQ \end{aligned}$$
 **Conversions:** $3000\,\text{mAh} = 3000 \cdot 0.001\,\text{A}\cdot 3600\,\text{s} = 10\,800\,\text{C}$; the answer is finally changed into kilojoules, $1\,\text{kJ} = 1000\,\text{J}$.
 **Substitution:** $E = 3.7\,\text{V}\cdot 10\,800\,\text{C} = 39\,960\,\text{J} = 39.96\,\text{kJ} \approx 40\,\text{kJ}$

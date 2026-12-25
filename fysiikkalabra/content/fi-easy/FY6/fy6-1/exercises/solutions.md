@@ -71,7 +71,7 @@
 ## fy6-1-L2-03
 **Annettu:** akun jännite $U = 3{,}7\,\text{V}$, akun luovuttama varaus $Q = 3000\,\text{mAh}$
 **Kysytty:** akun siirtämä energia $E$ kilojouleina
-**Periaate:** Jännite kertoo, kuinka paljon energiaa jokainen coulombi siirtää. Siksi energia on jännitteen ja varauksen tulo. Varaus on annettu yksikössä $\text{mAh}$, joka on virta kertaa aika. Se muutetaan ensin coulombeiksi.
+**Periaate:** Jännite kertoo, kuinka paljon energiaa siirtyy jokaista coulombia kohti. Siksi energia on jännitteen ja varauksen tulo. Varaus on annettu yksikössä $\text{mAh}$, joka on virta kertaa aika. Se muutetaan ensin coulombeiksi.
 **Kaava:** $$\begin{aligned} U &= \dfrac{E}{Q} \\ E &= UQ \end{aligned}$$
 **Muunnokset:** $3000\,\text{mAh} = 3000 \cdot 0{,}001\,\text{A}\cdot 3600\,\text{s} = 10\,800\,\text{C}$. Vastaus muutetaan lopuksi kilojouleiksi, $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E = 3{,}7\,\text{V}\cdot 10\,800\,\text{C} = 39\,960\,\text{J} = 39{,}96\,\text{kJ} \approx 40\,\text{kJ}$
