@@ -1,6 +1,6 @@
 # FY3-simulaatiot: NYT/UUSI ja kuvaparit (haara claude/sim-fy3)
 
-## 1. P0-tekstit: ODOTTAVAT HYVÄKSYNTÄÄ, ei vielä viety
+## 1. P0-tekstit: viety haaraan koordinaattorin korjauksin, opettajan vastaus odottaa
 
 ### fy3-11, inquiry.json, mallivastaus (η ≈ 15 %)
 
@@ -20,7 +20,7 @@
 
 **fi**
 - NYT: Pieni ero johtuu lähinnä siitä, että hiukkasia on vain $40$: toisella satunnaisella alkutilalla työ vaihtelisi noin $11$–$15\,\text{J}$.
-- UUSI: Pieni ero johtuu lähinnä siitä, että mallin hidaskin mäntä liikkuu noin viideskymmenesosan hiukkasten nopeudesta eikä äärettömän hitaasti. Lisäksi hiukkasia on vain $40$: toisella satunnaisella alkutilalla työ vaihtelisi hitaalla työnnöllä noin $11$–$15\,\text{J}$.
+- UUSI: Pieni ero johtuu lähinnä siitä, että mallin hidaskin mäntä liikkuu noin viideskymmenesosalla hiukkasten nopeudesta eikä äärettömän hitaasti. Lisäksi hiukkasia on vain $40$: toisella satunnaisella alkutilalla työ vaihtelisi hitaalla työnnöllä noin $11$–$15\,\text{J}$.
 
 **en**
 - NYT: The small difference is mainly because there are only $40$ particles: with another random initial state the work would vary by about $11$–$15\,\text{J}$.
