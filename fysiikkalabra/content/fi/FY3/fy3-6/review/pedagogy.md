@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 75826755168a683b
+CONTENT-HASH: 103019b7498e0ce4
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: new opening sentence about the hot beach sand; it reads naturally before "Tärkeä syy on" and matches the Miksi question.
+- batch delta review: "Mallissa käy" feedback stays gated and repairs; the added model-assumption request matches criterion and model answer; figures and simulation legible.

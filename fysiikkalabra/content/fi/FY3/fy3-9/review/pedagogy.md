@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 0b040c07265c82f7
+CONTENT-HASH: bd68635ae3a1a299
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: Celsius–Kelvin relation as a numerical-value equation and its symbol sentence; consistent with the lead sentence, the figures and the solutions' $273{,}15$.
+- batch delta review: "Mallissa käy" feedback and the model/measurement request (criterion and model answer match) are clear; figures and simulation legible.
