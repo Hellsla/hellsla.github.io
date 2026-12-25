@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Magneetin navat
-Magneetin vaikutus on voimakkain sen päissä. Magneetin päitä sanotaan navoiksi. Ripusta sauvamagneetti langasta niin, että se voi kääntyä vapaasti. Silloin se asettuu pohjois–eteläsuuntaan. Pohjoiseen kääntyvä pää on magneetin **pohjoisnapa** $\text{N}$. Etelään kääntyvä pää on **etelänapa** $\text{S}$.
+Magneetin vaikutus on voimakkain sen päissä. Magneetin päitä sanotaan navoiksi. Ripusta sauvamagneetti langasta niin, että se voi kääntyä vapaasti. Silloin se asettuu pohjois–etelä-suuntaan. Pohjoiseen kääntyvä pää on magneetin **pohjoisnapa** $\text{N}$. Etelään kääntyvä pää on **etelänapa** $\text{S}$.
 
 Kahden magneetin samannimiset navat hylkivät toisiaan. Erinimiset navat vetävät toisiaan puoleensa. Magneetit vaikuttavat toisiinsa myös silloin, kun ne eivät kosketa toisiaan. Vaikutus heikkenee nopeasti, kun magneetit siirtyvät kauemmas toisistaan.
 

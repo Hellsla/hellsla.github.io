@@ -38,7 +38,7 @@ Kyllä. Kun käämi kääntyy, sen läpi kulkeva magneettivuo muuttuu, ja muutos
 ```
 
 ### Magneettivuo
-Muutoksen suuruutta mitataan **magneettivuolla**. Se kertoo, kuinka paljon magneettikenttää kulkee silmukan läpi. Kun homogeeninen kenttä on kohtisuorassa silmukan tasoa vastaan, magneettivuo on
+Jännitteen synnyttää **magneettivuon** muutos. Magneettivuo $\Phi$ kertoo, kuinka paljon magneettikenttää kulkee silmukan läpi; magneettivuon tiheys $B$ taas kuvaa kentän voimakkuutta. Kun homogeeninen kenttä on kohtisuorassa silmukan tasoa vastaan, magneettivuo on
 ```kaavat
 magneettivuo :: \Phi = BA
 ```

@@ -58,17 +58,17 @@
           "text": "Se taittuu kohti normaalia. Taitekulma on pienempi kuin $40^\\circ$.",
           "figure": "fy7-10/opt-ray-toward",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: tulokulmalla $40^\\circ$ taitekulma on $28{,}9^\\circ$. Valo hidastuu vedessä, ja hidastuessaan se kääntyy lähemmäs normaalia. Vain kohtisuoraan tuleva säde, $\\alpha_1 = 0^\\circ$, ei muuta suuntaansa."
+          "feedback": "Mallissa käy juuri näin: tulokulmalla $40^\\circ$ taitekulma on $28{,}9^\\circ$. Valo hidastuu vedessä, ja hidastuessaan se kääntyy lähemmäs normaalia. Vain kohtisuoraan tuleva säde, $\\alpha_1 = 0^\\circ$, ei muuta suuntaansa."
         },
         {
           "text": "Se jatkaa suoraan, koska vesi on läpinäkyvää ja valo menee sen läpi.",
           "figure": "fy7-10/opt-ray-straight",
-          "feedback": "Mallin arvot kumoavat tämän: tulokulmalla $40^\\circ$ taitekulma on $28{,}9^\\circ$. Läpinäkyvyys tarkoittaa, että valo pääsee aineen läpi. Rajapinnassa valon nopeus kuitenkin muuttuu, ja vinosti tuleva säde muuttaa suuntaansa."
+          "feedback": "Mallissa käy toisin: tulokulmalla $40^\\circ$ taitekulma on $28{,}9^\\circ$. Läpinäkyvyys tarkoittaa, että valo pääsee aineen läpi. Rajapinnassa valon nopeus kuitenkin muuttuu, ja vinosti tuleva säde muuttaa suuntaansa."
         },
         {
           "text": "Se taittuu normaalista poispäin. Taitekulma on suurempi kuin $40^\\circ$.",
           "figure": "fy7-10/opt-ray-away",
-          "feedback": "Mallin arvot kumoavat tämän: taitekulma on $28{,}9^\\circ$. Valo taittuu normaalista poispäin, kun se siirtyy optisesti harvempaan aineeseen, esimerkiksi vedestä ilmaan. Ilmasta veteen valo hidastuu ja taittuu kohti normaalia."
+          "feedback": "Mallissa käy toisin: taitekulma on $28{,}9^\\circ$. Valo taittuu normaalista poispäin, kun se siirtyy optisesti harvempaan aineeseen, esimerkiksi vedestä ilmaan. Ilmasta veteen valo hidastuu ja taittuu kohti normaalia."
         },
         {
           "text": "Se heijastuu pinnasta takaisin ilmaan eikä mene veteen.",
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "Se kaksinkertaistuu, koska taitekulma on verrannollinen tulokulmaan.",
-          "feedback": "Mallin arvot kumoavat tämän: taitekulma kasvaa $22{,}1^\\circ$:sta $40{,}6^\\circ$:een, ei $44{,}2^\\circ$:een. Taittumislaki koskee kulmien sinejä. Suhde $\\sin\\alpha_1 : \\sin\\alpha_2$ pysyy samana, mutta kulmien suhde ei."
+          "feedback": "Mallissa käy toisin: taitekulma kasvaa $22{,}1^\\circ$:sta $40{,}6^\\circ$:een, ei $44{,}2^\\circ$:een. Taittumislaki koskee kulmien sinejä. Suhde $\\sin\\alpha_1 : \\sin\\alpha_2$ pysyy samana, mutta kulmien suhde ei."
         },
         {
           "text": "Se kasvaa, mutta vähemmän kuin kaksinkertaiseksi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: taitekulma kasvaa $22{,}1^\\circ$:sta $40{,}6^\\circ$:een eli noin $1{,}84$-kertaiseksi. Vakio on kulmien sinien suhde, $\\sin\\alpha_1 : \\sin\\alpha_2 = 1{,}33$. Sini kasvaa suurilla kulmilla yhä hitaammin."
+          "feedback": "Mallissa käy juuri näin: taitekulma kasvaa $22{,}1^\\circ$:sta $40{,}6^\\circ$:een eli noin $1{,}84$-kertaiseksi. Vakio on kulmien sinien suhde, $\\sin\\alpha_1 : \\sin\\alpha_2 = 1{,}33$. Sini kasvaa suurilla kulmilla yhä hitaammin."
         },
         {
           "text": "Se pysyy samana, koska aineet ja niiden taitekertoimet ovat samat.",
-          "feedback": "Mallin arvot kumoavat tämän: taitekulma kasvaa $22{,}1^\\circ$:sta $40{,}6^\\circ$:een. Taitekertoimet määräävät, kuinka paljon säde taittuu. Taitekulma riippuu kuitenkin myös tulokulmasta."
+          "feedback": "Mallissa käy toisin: taitekulma kasvaa $22{,}1^\\circ$:sta $40{,}6^\\circ$:een. Taitekertoimet määräävät, kuinka paljon säde taittuu. Taitekulma riippuu kuitenkin myös tulokulmasta."
         },
         {
           "text": "Se kasvaa yli kaksinkertaiseksi, koska säde taittuu jyrkemmin.",
-          "feedback": "Mallin arvot kumoavat tämän: taitekulma kasvaa $22{,}1^\\circ$:sta vain $40{,}6^\\circ$:een. Kun tulokulma kasvaa, taitekulma kasvaa yhä hitaammin. Suurimmillaankin se on vedessä vain $48{,}8^\\circ$."
+          "feedback": "Mallissa käy toisin: taitekulma kasvaa $22{,}1^\\circ$:sta vain $40{,}6^\\circ$:een. Kun tulokulma kasvaa, taitekulma kasvaa yhä hitaammin. Suurimmillaankin se on vedessä vain $48{,}8^\\circ$."
         }
       ]
     },

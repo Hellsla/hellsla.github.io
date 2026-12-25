@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: bbffe593660a98b3
+CONTENT-HASH: 614e37e888abdc46
 
 ## Blocking
 
 ## Polish
-- [Minor] tasks.json k1 j, correct option: "mutta takapinnalla ei" is elliptical; "mutta takapinnalla heijastuva ei".
+- [Minor] koe, Osa 2 task 2 b Järkevyys (page-390-18) and Osa 1 h (page-390-10) — the nested unit fraction and the inline fractions with powers of ten are very small on a phone — set them as display rows with \dfrac, or write the unit with a colon.
+- [Minor] shared exam template (page-390-15, -30, -46) — "Pisteytä oma vastauksesi · enintään 15 p" wraps so that "p" stands alone — keep the number and unit together with a no-break space.
+- [Minor] koe intro (page-390-1) — "Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä" appears twice on the first screen — drop the second.
+- [Minor] tables of tasks 2, 5 and 7 — the first data row (U, k, T) is in smaller header type than the second, so measured values look like labels — style both rows as data.
+- [Minor] Yleisiä virheitä — straight quotes (tasks 4, 5, 7) and ” quotes (task 3) are mixed — use ”…” throughout.
 
 ## Checked
-- Re-stamp: intro restored to the original sentence (diff only).
-- Changed items only (fi): intro, k1 e, f, j options and the k4 d criterion, read from tasks.json.
-- k4 graph from the figure render sheet c-koe-fy7-k4-sin.png: 2,5 V gridlines, labels every 5 V, origin 0, no overlap.
-- preview/FY7-koe shows the reviewed (old) version of a draft page, so no page capture of the new text was judged.
+- All 62 whole-page 390 px captures (page-390-1 to -62): all choices, rubrics and model answers open.
+- Figures fig-1 to fig-4: axes, units, ticks, points and fit lines legible; nothing clipped.
+- 1280 px: top-1280 and page-1280-1 to -45 (reduced montage, layout only); contact-1; enlarged crops of page-390-10 and -18.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

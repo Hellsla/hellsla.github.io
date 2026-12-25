@@ -52,7 +52,7 @@ new p5((p) => {
   p.draw = () => {
     const m = par();
     const s = `${m.N}|${m.B}|${m.f}`;
-    if (s !== sig) { if (sig) th0 += 2 * Math.PI * Number(sig.split('|')[2]) * t; t = 0; sig = s; }   // a new sweep from the angle reached
+    if (s !== sig) { th0 = 0; t = 0; sig = s; }                   // a new sweep from θ = 0 at t = 0
     if (running) {
       t += Math.min(p.deltaTime, 100) / 1000 * SLOW * (Number(selSpeed.value()) || 1);
       if (t >= TW) { th0 = th0 + 2 * Math.PI * m.f * TW; t -= TW; }
@@ -63,7 +63,8 @@ new p5((p) => {
     const deg = ((th * 180 / Math.PI) % 360 + 360) % 360;
     lB.html(__('kentta', { B: tx(m.B, 2) })); lF.html(__('taajuus', { f: tx(m.f, 1) }));
     readout.html(__('lukemat', { e0: tx(e0, 2), U: tx(U, 2), T: tx(T, 2), th: tx(deg, 0), phi: tx(phi * 1e3, 3), e: tx(e, 2) }));
-    window.simState = { N: m.N, B: m.B, f: m.f, A, e0, U, T, theta: deg, phi: phi * 1e3, e, t, running, speed: Number(selSpeed.value()), labels: null };
+    const eMax = e0 <= 8 ? 8 : 20;                             // V, the voltage axis ±eMax: a small voltage stays readable
+    window.simState = { eMax, N: m.N, B: m.B, f: m.f, A, e0, U, T, theta: deg, phi: phi * 1e3, e, t, running, speed: Number(selSpeed.value()), labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw);
     const narrow = cw < 500;
     const Hc = narrow ? 1190 : 400;
@@ -74,11 +75,11 @@ new p5((p) => {
     if (narrow) {
       panel(112, 0, 1.5, () => coil(m, th, e, e0, fhc / 1.5));
       p.stroke(220); p.strokeWeight(1.5); p.line(0, 604, 600, 604);
-      panel(45, 610, 1.5, () => graphs(m, phi, e, fhc / 1.5, k > 1.5));
+      panel(45, 610, 1.5, () => graphs(m, phi, e, eMax, fhc / 1.5, k > 1.5));
     } else {
       panel(0, 0, 1, () => coil(m, th, e, e0, fhc));
       p.stroke(220); p.strokeWeight(1); p.line(252, 0, 252, 400);
-      panel(256, 10, 1, () => graphs(m, phi, e, fhc, k > 1.5));
+      panel(256, 10, 1, () => graphs(m, phi, e, eMax, fhc, k > 1.5));
     }
     window.simState.labels = labels;
   };
@@ -119,11 +120,11 @@ new p5((p) => {
     else { p.noStroke(); p.fill(...VIOLET); p.circle(c[0], c[1], 6); }
   }
 
-  // --- Φ(t) and e(t) (local 340 × 380): Φ in mWb on ±0,6, e in V on ±20 ---
-  function graphs(m, phi, e, fh, sparse) {
+  // --- Φ(t) and e(t) (local 340 × 380): Φ in mWb on ±0,6, e in V on ±8 (e0 ≤ 8 V) or ±20 ---
+  function graphs(m, phi, e, eMax, fh, sparse) {
     const x0 = 58, x1 = 294;
     plot(m, 14, 160, x0, x1, 0.6, [0.3, 0.6], fh, sparse, '$\\Phi\\ (\\text{mWb})$', GREEN, (tau, th) => phiAt(m, th) * 1e3, phi * 1e3);
-    plot(m, 204, 350, x0, x1, 20, [10, 20], fh, sparse, '$e\\ (\\text{V})$', VIOLET, (tau) => eAt(m, tau), e);
+    plot(m, 204, 350, x0, x1, eMax, [eMax / 2, eMax], fh, sparse, '$e\\ (\\text{V})$', VIOLET, (tau) => eAt(m, tau), e);
   }
   function plot(m, yt, yb, x0, x1, ymax, ticks, fh, sparse, title, col, fn, now) {
     const ym = (yt + yb) / 2 + 8, hh = (yb - yt - 16) / 2;

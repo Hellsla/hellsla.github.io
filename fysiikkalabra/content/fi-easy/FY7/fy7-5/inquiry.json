@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "Suurimman jännitteen, koska koko käämi on silloin magneettikentässä.",
-          "feedback": "Mallin arvot kumoavat tämän. Kun käämi on kokonaan kentän sisällä, jännite on $0\\,\\text{mV}$, vaikka vuo on silloin suurimmillaan, $2{,}0\\,\\text{mWb}$. Jännite ei synny kentästä vaan vuon muutoksesta. Kentän sisällä käämin läpi kulkeva vuo ei muutu."
+          "feedback": "Mallissa käy toisin. Kun käämi on kokonaan kentän sisällä, jännite on $0\\,\\text{mV}$, vaikka vuo on silloin suurimmillaan, $2{,}0\\,\\text{mWb}$. Jännite ei synny kentästä vaan vuon muutoksesta. Kentän sisällä käämin läpi kulkeva vuo ei muutu."
         },
         {
           "text": "Nollan, koska käämin läpi kulkeva magneettivuo ei silloin muutu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Kentän sisällä jännite on $0\\,\\text{mV}$, ja vuon kuvaaja on vaakasuora arvossa $2{,}0\\,\\text{mWb}$. Jännite on $-20\\,\\text{mV}$ vain sisääntulon aikana ja $+20\\,\\text{mV}$ ulostulon aikana. Silloin käämin läpi kulkeva vuo muuttuu."
+          "feedback": "Mallissa käy juuri näin. Kentän sisällä jännite on $0\\,\\text{mV}$, ja vuon kuvaaja on vaakasuora arvossa $2{,}0\\,\\text{mWb}$. Jännite on $-20\\,\\text{mV}$ vain sisääntulon aikana ja $+20\\,\\text{mV}$ ulostulon aikana. Silloin käämin läpi kulkeva vuo muuttuu."
         },
         {
           "text": "Saman jännitteen kuin sisääntulossa, koska käämi liikkuu yhä samalla vauhdilla.",
-          "feedback": "Mallin arvot kumoavat tämän. Sisääntulossa jännite on $-20\\,\\text{mV}$, mutta kentän sisällä $0\\,\\text{mV}$. Pelkkä liike ei riitä. Jännite syntyy vain, kun käämin läpi kulkeva vuo muuttuu. Kentän sisällä käämin alueelle tulee yhtä paljon kenttää kuin sieltä lähtee."
+          "feedback": "Mallissa käy toisin. Sisääntulossa jännite on $-20\\,\\text{mV}$, mutta kentän sisällä $0\\,\\text{mV}$. Pelkkä liike ei riitä. Jännite syntyy vain, kun käämin läpi kulkeva vuo muuttuu. Kentän sisällä käämin alueelle tulee yhtä paljon kenttää kuin sieltä lähtee."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "Se pysyy samana, koska käämi ja kenttä ovat samat.",
-          "feedback": "Mallin arvot kumoavat tämän. Vauhdilla $0{,}10\\,\\text{m/s}$ jännite on $-20{,}0\\,\\text{mV}$ ja vauhdilla $0{,}20\\,\\text{m/s}$ se on $-40{,}0\\,\\text{mV}$. Vuon muutos on sama, $2{,}0\\,\\text{mWb}$. Se tapahtuu kuitenkin puolessa ajassa, joten muutosnopeus ja jännite kaksinkertaistuvat."
+          "feedback": "Mallissa käy toisin. Vauhdilla $0{,}10\\,\\text{m/s}$ jännite on $-20{,}0\\,\\text{mV}$ ja vauhdilla $0{,}20\\,\\text{m/s}$ se on $-40{,}0\\,\\text{mV}$. Vuon muutos on sama, $2{,}0\\,\\text{mWb}$. Se tapahtuu kuitenkin puolessa ajassa, joten muutosnopeus ja jännite kaksinkertaistuvat."
         },
         {
           "text": "Se kaksinkertaistuu, mutta sisääntulo kestää puolet lyhyemmän ajan.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Jännite muuttuu arvosta $-20{,}0\\,\\text{mV}$ arvoon $-40{,}0\\,\\text{mV}$. Sisääntulon kesto lyhenee ajasta $1{,}00\\,\\text{s}$ aikaan $0{,}50\\,\\text{s}$. Sama vuon muutos tapahtuu puolessa ajassa, joten muutosnopeus on kaksinkertainen."
+          "feedback": "Mallissa käy juuri näin. Jännite muuttuu arvosta $-20{,}0\\,\\text{mV}$ arvoon $-40{,}0\\,\\text{mV}$. Sisääntulon kesto lyhenee ajasta $1{,}00\\,\\text{s}$ aikaan $0{,}50\\,\\text{s}$. Sama vuon muutos tapahtuu puolessa ajassa, joten muutosnopeus on kaksinkertainen."
         },
         {
           "text": "Se puolittuu, koska käämi on kentän reunalla lyhyemmän ajan.",
-          "feedback": "Mallin arvot kumoavat tämän. Jännite kasvaa arvosta $-20{,}0\\,\\text{mV}$ arvoon $-40{,}0\\,\\text{mV}$. Lyhyempi aika ei pienennä jännitettä vaan suurentaa sitä, koska sama vuon muutos $2{,}0\\,\\text{mWb}$ tapahtuu nopeammin. Vain jännitepulssin kesto on lyhyempi."
+          "feedback": "Mallissa käy toisin. Jännite kasvaa arvosta $-20{,}0\\,\\text{mV}$ arvoon $-40{,}0\\,\\text{mV}$. Lyhyempi aika ei pienennä jännitettä vaan suurentaa sitä, koska sama vuon muutos $2{,}0\\,\\text{mWb}$ tapahtuu nopeammin. Vain jännitepulssin kesto on lyhyempi."
         }
       ]
     },

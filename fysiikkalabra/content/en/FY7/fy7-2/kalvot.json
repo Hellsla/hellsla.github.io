@@ -21,7 +21,7 @@
 
     {"type": "muistiinpano", "id": "voima", "title": "Magnetic force", "pen": true,
      "left": [
-       {"p": "A magnetic field acts only on a **moving** charge.", "f": false},
+       {"p": "A magnetic force acts only on a **moving** charge.", "f": false},
        {"math": "F_\\text{m} = |q| v B \\sin\\alpha", "main": true},
        {"p": "$|q|$\u2003magnitude of the charge ($\\text{C}$)", "f": "s"},
        {"p": "$v$\u2003speed ($\\text{m/s}$)", "f": "s"},
@@ -75,11 +75,11 @@
     {"type": "ratkaisu", "id": "ratk1", "title": "Solution: deuteron", "box": "Solution 1", "cols": "c64", "pen": false,
      "left": [
        {"h": "a) The velocity is perpendicular to the field"},
-       {"math": "F_\\text{m} = q v B \\sin 90^\\circ = q v B"},
+       {"math": "F_\\text{m} = |q| v B \\sin 90^\\circ = |q| v B"},
        {"math": "F_\\text{m} = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 8.0 \\cdot 10^{5}\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0.35\\,\\text{T}"},
        {"math": "F_\\text{m} \\approx {n:d_F14:2} \\cdot 10^{-14}\\,\\text{N}"},
        {"h": "b) The magnetic force is the centripetal force"},
-       {"math": "q v B = \\frac{m v^2}{r} \\;\\Rightarrow\\; r = \\frac{m v}{q B}", "main": true},
+       {"math": "|q| v B = \\frac{m v^2}{r} \\;\\Rightarrow\\; r = \\frac{m v}{|q| B}", "main": true},
        {"math": "r = \\frac{3.344 \\cdot 10^{-27}\\,\\text{kg} \\cdot 8.0 \\cdot 10^{5}\\,\\text{m/s}}{1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0.35\\,\\text{T}} \\approx {n:d_r:2}\\,\\text{cm}"},
        {"answer": "$F_\\text{m} \\approx {n:d_F14:2} \\cdot 10^{-14}\\,\\text{N}$ and $r \\approx {n:d_r:2}\\,\\text{cm}$"}
      ],
@@ -122,7 +122,7 @@
        {"h": "a) In the selector the forces cancel"},
        {"math": "v = \\frac{E}{B_1} = \\frac{7.50 \\cdot 10^{4}\\,\\text{V/m}}{0.250\\,\\text{T}} = {n:c_v5:3} \\cdot 10^{5}\\,\\text{m/s}"},
        {"h": "b) In field $B_2$ the force is centripetal, $r = d : 2$"},
-       {"math": "q v B_2 = \\frac{m v^2}{r} \\;\\Rightarrow\\; m = \\frac{q B_2 r}{v}", "main": true},
+       {"math": "|q| v B_2 = \\frac{m v^2}{r} \\;\\Rightarrow\\; m = \\frac{|q| B_2 r}{v}", "main": true},
        {"math": "m = \\frac{1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0.350\\,\\text{T} \\cdot 0.1065\\,\\text{m}}{3.00 \\cdot 10^{5}\\,\\text{m/s}}"},
        {"math": "m = {n:c_m26:3} \\cdot 10^{-26}\\,\\text{kg} \\approx {n:c_u:3}\\,\\text{u}"},
        {"answer": "$v = {n:c_v5:3} \\cdot 10^{5}\\,\\text{m/s}$ and $m \\approx {n:c_u:3}\\,\\text{u}$ $(\\text{C-12})$"}

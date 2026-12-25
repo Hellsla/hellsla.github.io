@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "Kirkkaalta, koska aaltojen matkaero on lähes nolla ja ne vahvistavat toisiaan.",
-          "feedback": "Mallin arvot kumoavat tämän: paksuudella $0\\,\\text{nm}$ heijastuva osuus on $0\\,\\%$ ja paksuudella $20\\,\\text{nm}$ vain $0{,}74\\,\\%$, kun paksuudella $103\\,\\text{nm}$ se on $7{,}71\\,\\%$. Matkaero on lähes nolla, mutta yläpinnasta heijastunut aalto on kääntynyt ja alapinnasta heijastunut ei, joten aallot kumoavat toisensa."
+          "feedback": "Mallissa käy toisin: paksuudella $0\\,\\text{nm}$ heijastuva osuus on $0\\,\\%$ ja paksuudella $20\\,\\text{nm}$ vain $0{,}74\\,\\%$, kun paksuudella $103\\,\\text{nm}$ se on $7{,}71\\,\\%$. Matkaero on lähes nolla, mutta yläpinnasta heijastunut aalto on kääntynyt ja alapinnasta heijastunut ei, joten aallot kumoavat toisensa."
         },
         {
           "text": "Lähes mustalta, koska kalvon kahdesta pinnasta heijastuneet aallot kumoavat toisensa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: paksuudella $0\\,\\text{nm}$ heijastuva osuus on $0\\,\\%$ ja paksuudella $20\\,\\text{nm}$ vain $0{,}74\\,\\%$, kun paksuudella $103\\,\\text{nm}$ se on $7{,}71\\,\\%$. Matkaero on lähes nolla, mutta vain yläpinnan heijastus kääntää aallon, joten aallot ovat vastakkaisessa vaiheessa."
+          "feedback": "Mallissa käy juuri näin: paksuudella $0\\,\\text{nm}$ heijastuva osuus on $0\\,\\%$ ja paksuudella $20\\,\\text{nm}$ vain $0{,}74\\,\\%$, kun paksuudella $103\\,\\text{nm}$ se on $7{,}71\\,\\%$. Matkaero on lähes nolla, mutta vain yläpinnan heijastus kääntää aallon, joten aallot ovat vastakkaisessa vaiheessa."
         },
         {
           "text": "Samalta kuin paksumpi kalvo, koska kalvon paksuus ei vaikuta heijastukseen.",
-          "feedback": "Mallin arvot kumoavat tämän: heijastuva osuus vaihtelee paksuuden mukana, $0\\,\\%$ paksuudella $0\\,\\text{nm}$, $7{,}71\\,\\%$ paksuudella $103\\,\\text{nm}$ ja taas lähes $0\\,\\%$ paksuudella $207\\,\\text{nm}$. Paksuus määrää matkaeron $2nd$ ja siksi sen, vahvistavatko aallot toisiaan vai heikentävätkö."
+          "feedback": "Mallissa käy toisin: heijastuva osuus vaihtelee paksuuden mukana, $0\\,\\%$ paksuudella $0\\,\\text{nm}$, $7{,}71\\,\\%$ paksuudella $103\\,\\text{nm}$ ja taas lähes $0\\,\\%$ paksuudella $207\\,\\text{nm}$. Paksuus määrää matkaeron $2nd$ ja siksi sen, vahvistavatko aallot toisiaan vai heikentävätkö."
         }
       ]
     },
@@ -83,16 +83,16 @@
       "choices": [
         {
           "text": "Enemmän, koska samalla ehdolla saippuakalvokin heijastaa voimakkaimmin.",
-          "feedback": "Mallin arvot kumoavat tämän: paljas lasi heijastaa $4{,}26\\,\\%$, mutta $100\\,\\text{nm}$:n kerroksella päällystetty vain $1{,}26\\,\\%$. Saippuakalvossa vain yläpinnan heijastus kääntää aallon, kerroksessa molemmat ($1{,}00 \\to 1{,}38 \\to 1{,}52$). Käännökset kumoavat toisensa, joten sama matkaero antaa nyt heikentävän interferenssin."
+          "feedback": "Mallissa käy toisin: paljas lasi heijastaa $4{,}26\\,\\%$, mutta $100\\,\\text{nm}$:n kerroksella päällystetty vain $1{,}26\\,\\%$. Saippuakalvossa vain yläpinnan heijastus kääntää aallon, kerroksessa molemmat ($1{,}00 \\to 1{,}38 \\to 1{,}52$). Käännökset kumoavat toisensa, joten sama matkaero antaa nyt heikentävän interferenssin."
         },
         {
           "text": "Vähemmän, koska kerroksen kummastakin pinnasta heijastunut aalto kääntyy.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: paljas lasi heijastaa $4{,}26\\,\\%$, mutta $100\\,\\text{nm}$:n kerroksella päällystetty vain $1{,}26\\,\\%$. Kumpikin heijastus tapahtuu aineeseen, jolla on suurempi taitekerroin, joten käännökset kumoavat toisensa, ja matkaero $\\tfrac{1}{2}\\lambda$ jättää aallot vastakkaiseen vaiheeseen."
+          "feedback": "Mallissa käy juuri näin: paljas lasi heijastaa $4{,}26\\,\\%$, mutta $100\\,\\text{nm}$:n kerroksella päällystetty vain $1{,}26\\,\\%$. Kumpikin heijastus tapahtuu aineeseen, jolla on suurempi taitekerroin, joten käännökset kumoavat toisensa, ja matkaero $\\tfrac{1}{2}\\lambda$ jättää aallot vastakkaiseen vaiheeseen."
         },
         {
           "text": "Yhtä paljon, koska ohut läpinäkyvä kerros ei muuta lasin heijastusta.",
-          "feedback": "Mallin arvot kumoavat tämän: paljas lasi heijastaa $4{,}26\\,\\%$, mutta $100\\,\\text{nm}$:n kerroksella päällystetty vain $1{,}26\\,\\%$. Kerroksen kahdesta pinnasta heijastuneet aallot interferoivat, ja tällä paksuudella ne heikentävät toisiaan. Yhtä paljon heijastaa vasta $199\\,\\text{nm}$:n kerros."
+          "feedback": "Mallissa käy toisin: paljas lasi heijastaa $4{,}26\\,\\%$, mutta $100\\,\\text{nm}$:n kerroksella päällystetty vain $1{,}26\\,\\%$. Kerroksen kahdesta pinnasta heijastuneet aallot interferoivat, ja tällä paksuudella ne heikentävät toisiaan. Yhtä paljon heijastaa vasta $199\\,\\text{nm}$:n kerros."
         }
       ]
     },

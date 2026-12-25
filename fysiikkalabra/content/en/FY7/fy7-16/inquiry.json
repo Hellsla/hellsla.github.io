@@ -56,20 +56,20 @@
       "choices": [
         {
           "text": "Almost all of it, because the magnetic field reaches far and air does not weaken it.",
-          "feedback": "The model's values refute this: the voltage fell from $4.40\\,\\text{V}$ to $0.869\\,\\text{V}$, about a fifth. Air does not weaken the field, but the field lines loop around the wires of the transmitter coil and turn back close to the coil, so less and less flux passes through the receiver."
+          "feedback": "In the model, something different happens: the voltage fell from $4.40\\,\\text{V}$ to $0.869\\,\\text{V}$, about a fifth. Air does not weaken the field, but the field lines loop around the wires of the transmitter coil and turn back close to the coil, so less and less flux passes through the receiver."
         },
         {
           "text": "About half, because the distance grows and the field weakens gradually.",
-          "feedback": "The model's values refute this: half of the voltage was left already at about $9\\,\\text{mm}$, and at $20\\,\\text{mm}$ only $19.7\\,\\%$ was left. The flux through the receiver falls steeply even at distances smaller than the radius of the coil."
+          "feedback": "In the model, something different happens: half of the voltage was left already at about $9\\,\\text{mm}$, and at $20\\,\\text{mm}$ only $19.7\\,\\%$ was left. The flux through the receiver falls steeply even at distances smaller than the radius of the coil."
         },
         {
           "text": "About a fifth, because fewer and fewer field lines reach the receiver.",
           "correct": true,
-          "feedback": "The model's values support this: the voltage fell from $4.40\\,\\text{V}$ to $0.869\\,\\text{V}$, so $19.7\\,\\%$ was left. The flux through the receiver falls steeply because the field lines of the transmitter turn back close to the coil."
+          "feedback": "This is exactly what happens in the model: the voltage fell from $4.404\\,\\text{V}$ to $0.869\\,\\text{V}$, so $19.7\\,\\%$ was left. The flux through the receiver falls steeply because the field lines of the transmitter turn back close to the coil."
         },
         {
           "text": "None, because induction works only when the coils touch each other.",
-          "feedback": "The model's values refute this: even at $20\\,\\text{mm}$ the voltage was $0.869\\,\\text{V}$. Induction does not need contact, only a changing flux. The flux just gets smaller as the distance grows."
+          "feedback": "In the model, something different happens: even at $20\\,\\text{mm}$ the voltage was $0.869\\,\\text{V}$. Induction does not need contact, only a changing flux. The flux just gets smaller as the distance grows."
         }
       ]
     },
@@ -87,20 +87,20 @@
       "choices": [
         {
           "text": "With the small coil, because it concentrates the field in a small region.",
-          "feedback": "The model's values refute this: with a coil of radius $10\\,\\text{mm}$ the voltage was only $0.285\\,\\text{V}$. The field lines of a small coil turn back very close to the coil, so little flux reaches as far as $20\\,\\text{mm}$."
+          "feedback": "In the model, something different happens: with a coil of radius $10\\,\\text{mm}$ the voltage was only $0.285\\,\\text{V}$. The field lines of a small coil turn back very close to the coil, so little flux reaches as far as $20\\,\\text{mm}$."
         },
         {
           "text": "With a coil the size of the receiver, because coils of the same size fit together best.",
-          "feedback": "This is true close up: at $3\\,\\text{mm}$ a coil of the same size gives the greatest voltage. The model's values at a distance of $20\\,\\text{mm}$ refute it, though: with radius $20\\,\\text{mm}$ the voltage was $0.869\\,\\text{V}$ and with radius $40\\,\\text{mm}$ it was $1.23\\,\\text{V}$."
+          "feedback": "This is true close up: at $3\\,\\text{mm}$ a coil of the same size gives the greatest voltage. At a distance of $20\\,\\text{mm}$, though, something different happens in the model: with radius $20\\,\\text{mm}$ the voltage was $0.869\\,\\text{V}$ and with radius $40\\,\\text{mm}$ it was $1.23\\,\\text{V}$."
         },
         {
           "text": "With the large coil, because its field reaches farther.",
           "correct": true,
-          "feedback": "The model's values support this: with a coil of radius $40\\,\\text{mm}$ the voltage was $1.23\\,\\text{V}$, while with a $20\\,\\text{mm}$ coil it was $0.869\\,\\text{V}$ and with a $10\\,\\text{mm}$ coil $0.285\\,\\text{V}$. The field lines of a large coil curve more widely and reach farther. The growth does not continue for ever, however: at radius $35\\,\\text{mm}$ the voltage is $1.25\\,\\text{V}$ and at radius $40\\,\\text{mm}$ already slightly smaller, so at each distance there is a best size of coil."
+          "feedback": "This is exactly what happens in the model: with a coil of radius $40\\,\\text{mm}$ the voltage was $1.23\\,\\text{V}$, while with a $20\\,\\text{mm}$ coil it was $0.869\\,\\text{V}$ and with a $10\\,\\text{mm}$ coil $0.285\\,\\text{V}$. The field lines of a large coil curve more widely and reach farther. The growth does not continue for ever, however: at radius $35\\,\\text{mm}$ the voltage is $1.25\\,\\text{V}$ and at radius $40\\,\\text{mm}$ already slightly smaller, so at each distance there is a best size of coil."
         },
         {
           "text": "The same for all of them, because the turns and the current are the same.",
-          "feedback": "The model's values refute this: the voltage varied from $0.285\\,\\text{V}$ to $1.23\\,\\text{V}$. The flux through the receiver depends on how the field is distributed in space, and that depends on the size of the coil."
+          "feedback": "In the model, something different happens: the voltage varied from $0.285\\,\\text{V}$ to $1.23\\,\\text{V}$. The flux through the receiver depends on how the field is distributed in space, and that depends on the size of the coil."
         }
       ]
     },
@@ -220,7 +220,7 @@
         "hints": [
           "Find in the table the peak voltages at the distances $3\\,\\text{mm}$ and $20\\,\\text{mm}$.",
           "The share is $e_0(20\\,\\text{mm}) : e_0(3\\,\\text{mm})$ multiplied by one hundred.",
-          "$0.869\\,\\text{V} : 4.40\\,\\text{V}$ and the result as a percentage."
+          "$0.869\\,\\text{V} : 4.404\\,\\text{V}$ and the result as a percentage."
         ],
         "mistakes": [
           {
@@ -232,7 +232,7 @@
             "feedback": "You divided the wrong way round. The share that is left is smaller than $100\\,\\%$: divide the voltage at $20\\,\\text{mm}$ by the voltage at $3\\,\\text{mm}$."
           }
         ],
-        "solution": "**Given:** simulation readouts with a transmitter coil of radius $R_1 = 20\\,\\text{mm}$: $e_0 = 4.404\\,\\text{V}$ at a distance of $3\\,\\text{mm}$ and $e_0 = 0.8692\\,\\text{V}$ at a distance of $20\\,\\text{mm}$\n\n**Find:** the share of the voltage that is left, as a percentage\n\n**Principle:** The current in the transmitter coil stays the same, so the ratio of the voltages tells how much the flux through the receiver has decreased. The voltage is proportional to the flux, because $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ and $N_2$ and $f$ stay the same.\n\n**Formula:** share $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Conversions:** Not needed: both voltages are in volts, and the unit cancels.\n\n**Substitution:** share $= \\dfrac{0.8692\\,\\text{V}}{4.404\\,\\text{V}} \\cdot 100\\,\\% = 19.74\\,\\%$\n\n**Answer:** about $19.7\\,\\%$, that is about a fifth, to three significant figures like the readouts.\n\n**Reasonableness:** In the picture, six field lines on each side of the centre line pass through the receiver at $3\\,\\text{mm}$ and only one at $20\\,\\text{mm}$, which fits about a fifth."
+        "solution": "**Given:** simulation readouts with a transmitter coil of radius $R_1 = 20\\,\\text{mm}$: $e_0 = 4.404\\,\\text{V}$ at a distance of $3\\,\\text{mm}$ and $e_0 = 0.869\\,\\text{V}$ at a distance of $20\\,\\text{mm}$\n\n**Find:** the share of the voltage that is left, as a percentage\n\n**Principle:** The current in the transmitter coil stays the same, so the ratio of the voltages tells how much the flux through the receiver has decreased. The voltage is proportional to the flux, because $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ and $N_2$ and $f$ stay the same.\n\n**Formula:** share $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Conversions:** Not needed: both voltages are in volts, and the unit cancels.\n\n**Substitution:** share $= \\dfrac{0.869\\,\\text{V}}{4.404\\,\\text{V}} \\cdot 100\\,\\% = 19.73\\,\\%$\n\n**Answer:** about $19.7\\,\\%$, that is about a fifth, to three significant figures like the readouts.\n\n**Reasonableness:** In the picture, six field lines on each side of the centre line pass through the receiver at $3\\,\\text{mm}$ and only one at $20\\,\\text{mm}$, which fits about a fifth."
       }
     },
     {
@@ -270,22 +270,35 @@
       "min": 3
     },
     {
+      "id": "johtopaatos-koko",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Conclusion: the size of the transmitter coil",
+      "after": [
+        "koe-2"
+      ],
+      "prompt": "On the basis of the table of experiment 2, write: how does the size of the transmitter coil affect the voltage of the receiver coil at $20\\,\\text{mm}$? Use the field lines to explain why.",
+      "model": "At $20\\,\\text{mm}$ the voltage grew as the radius of the transmitter coil grew up to about $35\\,\\text{mm}$ and then fell slightly: at radius $10\\,\\text{mm}$ $0.285\\,\\text{V}$, at $20\\,\\text{mm}$ $0.869\\,\\text{V}$, at $30\\,\\text{mm}$ $1.21\\,\\text{V}$, at $35\\,\\text{mm}$ $1.25\\,\\text{V}$ and at $40\\,\\text{mm}$ $1.23\\,\\text{V}$. The field lines of a large coil reach farther, but the field of a very large coil is weaker at its centre, so at each distance there is a best size of coil. Wireless charging therefore works well only when the gap between the coils is small compared with the size of the coils. The values are calculated by the model.",
+      "criteria": [
+        "I said that at 20 millimetres the voltage grew as the radius of the transmitter coil grew up to about 35 millimetres and then fell slightly.",
+        "I explained that the field lines of a large coil reach farther, but the field of a very large coil is weaker at its centre.",
+        "I stated that the gap between the coils must be small compared with the size of the coils."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "core": true,
       "stage": "tutki",
       "type": "explain",
       "title": "Conclusion: what limits wireless charging",
       "after": [
-        "koe-1",
-        "koe-2"
+        "koe-1"
       ],
-      "prompt": "On the basis of your tables, write: how does the voltage of the receiver coil change as the distance grows, and how does the size of the transmitter coil affect it at $20\\,\\text{mm}$? Use the field lines to explain why.",
-      "model": "When the radius of the transmitter coil was $20\\,\\text{mm}$, the voltage fell steeply as the distance grew: at $3\\,\\text{mm}$ it was $4.40\\,\\text{V}$, at $10\\,\\text{mm}$ $1.96\\,\\text{V}$, at $20\\,\\text{mm}$ $0.869\\,\\text{V}$ and at $30\\,\\text{mm}$ $0.445\\,\\text{V}$. The field lines of the transmitter loop around the wires of the coil and turn back close to the coil, so farther away fewer and fewer lines pass through the receiver and the flux decreases. At $20\\,\\text{mm}$ the voltage grew as the radius of the transmitter coil grew up to about $35\\,\\text{mm}$ and then fell slightly: at radius $10\\,\\text{mm}$ $0.285\\,\\text{V}$, at $20\\,\\text{mm}$ $0.869\\,\\text{V}$, at $30\\,\\text{mm}$ $1.21\\,\\text{V}$, at $35\\,\\text{mm}$ $1.25\\,\\text{V}$ and at $40\\,\\text{mm}$ $1.23\\,\\text{V}$. The field lines of a large coil reach farther, but the field of a very large coil is weaker at its centre, so at each distance there is a best size of coil. Wireless charging therefore works well only when the gap between the coils is small compared with the size of the coils. The values are calculated by the model.",
+      "prompt": "On the basis of the table of experiment 1, write: how does the voltage of the receiver coil change as the distance grows? Use the field lines to explain why.",
+      "model": "When the radius of the transmitter coil was $20\\,\\text{mm}$, the voltage fell steeply as the distance grew: at $3\\,\\text{mm}$ it was $4.40\\,\\text{V}$, at $10\\,\\text{mm}$ $1.96\\,\\text{V}$, at $20\\,\\text{mm}$ $0.869\\,\\text{V}$ and at $30\\,\\text{mm}$ $0.445\\,\\text{V}$. The field lines of the transmitter loop around the wires of the coil and turn back close to the coil, so farther away fewer and fewer lines pass through the receiver and the flux decreases. The values are calculated by the model.",
       "criteria": [
         "I said that the voltage fell steeply as the distance grew, and I used values from the table.",
-        "I explained that fewer and fewer field lines, and so less and less flux, pass through the receiver.",
-        "I said that at 20 millimetres the voltage grew as the radius of the transmitter coil grew up to about 35 millimetres and then fell slightly.",
-        "I stated that the gap between the coils must be small compared with the size of the coils."
+        "I explained that fewer and fewer field lines, and so less and less flux, pass through the receiver."
       ]
     },
     {

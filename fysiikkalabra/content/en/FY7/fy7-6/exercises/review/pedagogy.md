@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 574c3b0fd8089813
+CONTENT-HASH: 635d1057b6763fcf
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- solutions.md (fy7-6-L3-05, Principle) — "The field is proportional" can be read as the magnetic field, which is given as constant — write "The induced electric field is proportional to the thickness of the sheet, so ...".
+- none
 
 ## Checked
-- Mistake values (all added entries) match the error each feedback names; feedback points to the repair without stating the answer.
-- L2-04 and L2-05 reasonableness rewrites are correct and followable.
-- "Electric sauna heaters" and lowercase avg/sum fix the earlier Polish.
-- L3-05's E-field reasoning only backs the given quadratic relation; the calculation does not depend on it.
-- Language checked: en.
+- Delta: L3-06 "an aluminium tube" stands alone without the earlier task.
+- Earlier Polish (ambiguous "field") is fixed: "This electric field".
+- $m_\text{tube}$, the chord-slope explanation, 4.806 and $1.0 \cdot 10^2$ mW are clear and followable.
+- Language checked: en. Hash unchanged at start and end.

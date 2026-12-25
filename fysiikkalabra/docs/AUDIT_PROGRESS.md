@@ -159,31 +159,31 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY7-01 | P2 | Magneetit | kesken | | |
-| FY7-02 | P1 | Varattu hiukkanen kentässä | kesken | | |
-| FY7-03 | P1 | Varattu hiukkanen kentässä | kesken | | |
-| FY7-04 | P1 | Virtajohtimen magneettikenttä | kesken | | |
-| FY7-05 | P1 | Voima virtajohtimeen | kesken | | |
-| FY7-06 | P2 | Sähkömagneettinen induktio | kesken | | |
-| FY7-07 | P1 | Lenzin laki | kesken | | |
-| FY7-08 | P1 | Lenzin laki | kesken | | |
-| FY7-09 | P1 | Generaattori | kesken | | |
-| FY7-10 | P2 | Generaattori | kesken | | |
-| FY7-11 | P1 | Muuntaja | kesken | | |
-| FY7-12 | P2 | Sähköenergian siirto | kesken | | |
-| FY7-13 | P1 | Sähkömagneettinen säteily | kesken | | |
-| FY7-14 | P1 | Sähkömagneettinen säteily | kesken | | |
-| FY7-15 | P1 | Mustan kappaleen spektri | kesken | | |
-| FY7-16 | P1 | Valon taittuminen | kesken | | |
+| FY7-01 | P2 | Magneetit | jo kunnossa | fy7-1: navat erotettu johdonmukaisesti (luettu; kuvia ei katsottu selaimessa) | lint, check_solutions, check_i18n |
+| FY7-02 | P1 | Varattu hiukkanen kentässä | korjattu | fy7-2 lesson.md (3 kieltä), kalvot (fi, en): magneettinen voima, levossa oleva pistemäinen varaus | lint, check_solutions, check_i18n |
+| FY7-03 | P1 | Varattu hiukkanen kentässä | korjattu | ∣q∣ kaavoissa: fy7-2 inquiry, tehtävät, ratkaisut, kalvot; rutiini fy7-r-ympyrarata | lint, check_solutions, check_i18n |
+| FY7-04 | P1 | Virtajohtimen magneettikenttä | korjattu | fy7-3 teoria jo kunnossa; käsitekortit (kortit/fy7.json, en) sanovat nyt "pitkä" | lint, check_solutions, check_i18n |
+| FY7-05 | P1 | Voima virtajohtimeen | korjattu | fy7-4 teoria jo kunnossa; käsitekortti: suora johdin, tasainen kenttä, kulman määritelmä | lint, check_solutions, check_i18n |
+| FY7-06 | P2 | Sähkömagneettinen induktio | korjattu | fy7-5: vuo Φ ja vuon tiheys B erotettu | lint, check_solutions, check_i18n |
+| FY7-07 | P1 | Lenzin laki | korjattu | fy7-6: Q = mgh − ½mv² rajattu (lähtee levosta, muut häviöt pois) | lint, check_solutions, check_i18n |
+| FY7-08 | P1 | Lenzin laki | korjattu | fy7-6: P = Fv:n F ja P itseisarvoina | lint, check_solutions, check_i18n |
+| FY7-09 | P1 | Generaattori | korjattu | fy7-7: taajuus = pyörimistaajuus yhden napaparin mallissa, muuten p·f | lint, check_solutions, check_i18n |
+| FY7-10 | P2 | Generaattori | jo kunnossa | U = U0/√2 sinimuotoiselle (tiivistelmä, koe, rutiini) | lint, check_solutions, check_i18n |
+| FY7-11 | P1 | Muuntaja | korjattu | fy7-8 tiivistelmä ja kokeen k4 d: tasavirta, kytkentä- ja katkaisuhetki | lint, check_solutions, check_i18n |
+| FY7-12 | P2 | Sähköenergian siirto | jo kunnossa | yksinkertaistus sanottu (FY6-16:ta ei tarkistettu) | lint, check_solutions, check_i18n |
+| FY7-13 | P1 | Sähkömagneettinen säteily | korjattu | fy7-9: kohtisuoruus ja samavaiheisuus vapaasti etenevälle tasoaallolle | lint, check_solutions, check_i18n |
+| FY7-14 | P1 | Sähkömagneettinen säteily | korjattu | fy7-9: röntgen- ja gamma-alueet osittain päällekkäiset | lint, check_solutions, check_i18n |
+| FY7-15 | P1 | Mustan kappaleen spektri | korjattu | fy7-9: Wienin laki koskee aallonpituusspektrin huippua (FY8-16 yhteensopiva, vain luettu) | lint, check_solutions, check_i18n |
+| FY7-16 | P1 | Valon taittuminen | korjattu | fy7-10: n = c : v käyttää vaihenopeutta; fy7-12: pulssin huomautus | lint, check_solutions, check_i18n |
 | FY7-17 | P0 | Dispersio ja sateenkaari | korjattu | fy7-11 lesson tiivistelmä. 42 asteen ehto rajattu pääsateenkaareen tasaisella maalla (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
-| FY7-18 | P1 | Kokonaisheijastuminen ja valokuitu | kesken | | |
-| FY7-19 | P1 | Interferenssi ja diffraktio | kesken | | |
-| FY7-20 | P1 | Hilavakio | kesken | | |
-| FY7-21 | P1 | Ohuen kalvon interferenssi | kesken | | |
+| FY7-18 | P1 | Kokonaisheijastuminen ja valokuitu | korjattu | fy7-12 teoria ja kalvon muistiinpanot: t = ns/c yksinkertainen malli, ryhmänopeus ja pulssin venyminen | lint, check_solutions, check_i18n |
+| FY7-19 | P1 | Interferenssi ja diffraktio | jo kunnossa | fy7-13: kohtisuora tulo ja θ määritelty kaavan yhteydessä | lint, check_solutions, check_i18n |
+| FY7-20 | P1 | Hilavakio | korjattu | fy7-13 L2-10 ratkaisu: d = 1 mm : N, N viivaa/mm (3 kieltä) | lint, check_solutions, check_i18n |
+| FY7-21 | P1 | Ohuen kalvon interferenssi | jo kunnossa | fy7-14: amplitudiehto, vaiheenkäännökset ja aallonpituus ilmassa sanotaan | lint, check_solutions, check_i18n |
 | FY7-22 | P0 | Polarisaatio | korjattu | fy7-15 lesson, inquiry, kalvot. Äänen polarisoimattomuus rajattu ilmassa etenevään ääneen (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
-| FY7-23 | P1 | Polarisaatio | kesken | | |
-| FY7-24 | P1 | Induktioliesi | kesken | | |
-| FY7-25 | P1 | Langaton lataus | kesken | | |
+| FY7-23 | P1 | Polarisaatio | korjattu | fy7-15: läpinäkyvän aineen rajapinta (teoria, Brewsterin laki, tiivistelmä, kalvo, avainkäsite) | lint, check_solutions, check_i18n |
+| FY7-24 | P1 | Induktioliesi | korjattu | fy7-16 tiivistelmä: "tavallisella induktioliedellä" | lint, check_solutions, check_i18n |
+| FY7-25 | P1 | Langaton lataus | jo kunnossa | fy7-16: ferriittilevy kuvattu, simulaation oletus sanottu | lint, check_solutions, check_i18n |
 
 ## FY8 (32 kohtaa; tekijä: FY8)
 
@@ -300,7 +300,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | LOPS-04 | – | FY4: Liikkeen ja voimien kokeellinen tutkiminen ja säilymislakien soveltaminen. | kesken | | |
 | LOPS-05 | – | FY5: Jaksolliset ilmiöt, värähtely ja resonanssi sekä kokeellisuus. | kesken | | |
 | LOPS-06 | – | FY6: Todellisten virtapiirien rakentaminen, mittaaminen ja turvallinen työskentely. | kesken | | |
-| LOPS-07 | – | FY7: Induktion, magnetismin ja valon kokeellinen tutkiminen. | kesken | | |
+| LOPS-07 | – | FY7: Induktion, magnetismin ja valon kokeellinen tutkiminen. | vaatii päätöksen | matriisi tiedostossa docs/audits/2026-12-25-korjauslista/FY7.md; koesuunnittelutehtävä induktiosta/magnetismista puuttuu (ehdotus) | luettu avainsanoilla |
 | LOPS-08 | – | FY8: Modernin fysiikan mallit, säteilyturvallisuus ja teknologiset sovellukset. | kesken | | |
 
 ## STYLE (17 kohtaa; tekijä: J1)

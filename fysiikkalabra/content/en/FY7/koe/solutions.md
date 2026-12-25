@@ -249,7 +249,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
 ### d)
 **Find:** why a transformer works only with alternating current and why the transmission voltage is high
 **Principle:** A transformer works by electromagnetic induction, and in transmission the losses are proportional to the square of the current.
-**Model answer:** The current in the primary coil produces a magnetic flux in the iron core, and the secondary voltage is induced when the flux changes. The flux of an alternating current changes all the time, so there is a voltage in the secondary. Direct current gives a constant flux, so $\Delta\Phi/\Delta t = 0$ and no secondary voltage arises (only at the moment of switching on).
+**Model answer:** The current in the primary coil produces a magnetic flux in the iron core, and the secondary voltage is induced when the flux changes. The flux of an alternating current changes all the time, so there is a voltage in the secondary. Direct current gives a constant flux, so $\Delta\Phi/\Delta t = 0$ and no secondary voltage arises (only at the moments of switching on and off).
 
 At the same power $P = UI$ a higher voltage means a smaller current, and the power loss of the line, $P_\text{h} = RI^2$, decreases with the square of the current. For example, raising the voltage to ten times its value reduces the losses to one hundredth. With alternating current the voltage can be raised at the power plant and lowered near the consumer with a simple transformer.
 

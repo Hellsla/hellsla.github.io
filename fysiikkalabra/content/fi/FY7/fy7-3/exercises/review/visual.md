@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ef39a35f5a600895
+CONTENT-HASH: fd0faa1b04fcfd74
 
 ## Blocking
 
 ## Polish
-- [Minor] exercise 3-9 statement (untouched sentence) — "tiheys käämin sisällä on teslaa" reads oddly — write "… on tesloina", as fi-easy now does.
-- [Minor] exercise 3-23 data table at 390 px (not changed here) — the caption wraps into a very narrow column, one or two words per line — let the caption use the card width (shared table style).
+- none
 
 ## Checked
-Delta. Own 390 px render of the current preview (no listed capture shows these states): all 13 tasks' mistake feedbacks (22 wrong values), the two changed choice feedbacks, the compass task 3-23 statement; contact sheet 6 for layout.
-The changed text is natural and clear; pi, the angle and turn density render in KaTeX, no raw source, clipping or overflow in the feedback.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-3.html with the solutions open (changed steps only).
+- Cards: 3-9, 3-24, the 4,7 mT reasonableness card, 3-22 with figure task-two-wires.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

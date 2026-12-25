@@ -1,9 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b622f66e9a74d4cf
+CONTENT-HASH: 4380af0a82253315
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the round 1 finding is fixed: the uncertainty solution now has $\dfrac{\Delta k}{k} + \dfrac{\Delta l}{l}$, and a search of every formula in lesson.md, inquiry.json, exit-ticket.json and meta.json finds no slope $A$ left. The symbol $k$ has one meaning in the chapter, as the worked example's ratio is now $B : B$ (Earth) without a symbol of its own. Recomputed from the table: k = 2.465 mT/A, Δk = 0.012 mT/A, B₀ = 0.035 mT, µ₀ = 1.233e-6 Vs/(Am), 1.74 %, short-coil factor 0.983 giving 1.25e-6, B = 12.57 mT, ratio 251.3. Option figures read from the code that draws them: current out of the page with counterclockwise north ends; axis curves end at 1, 0.5, 0.05 and 1.4. Each figure matches its option text, and each of the two tasks has exactly one correct option with right feedback.
+- All numbers recomputed with my own script (field as a sum of 20 000 loops, own least-squares fit): B at the centre 4.67, 2.46, 1.66, 1.25 mT (l = 10, 20, 30, 40 cm); at x = 5, 10, 12, 15 cm 2.41, 1.25, 0.36, 0.09 mT; 92.8, 98.1, 99.5 % of the long-coil value.
+- Measurement: k = 2.465 mT/A, B0 = 0.035 mT, mu0 = 1.233e-6 Vs/(Am), 1.7 %; the short-coil factor 0.983 explains the gap (1.25e-6).
+- Worked example 12.57 mT and 251; compensation coil 0.265 A; cable 1.5 mT; every listed mistake value follows from its error.
+- Conditions stated: long wire, other wires far, long coil, air core, centre; ends about half.
+- Figures: wire field counterclockwise with current up; coil field right for top out, bottom in; coil-dims lead goes behind and down the front, so B points right; the graph passes 200, 100, 50 uT.
+- Option figures match their texts; one correct option each.
+- sim.js: finite-coil formula, poles and field direction follow the current; experiments vary one parameter, the rest are locked; keys B and n exist.
+- Compass hook: 3 A close above the needle exceeds Earth's horizontal field, so nearly crosswise is right.
+- Hash identical at the start and the end.

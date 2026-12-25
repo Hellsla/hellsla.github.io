@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6e60561b7c29adbb
+CONTENT-HASH: dd4546ff7e341bb7
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi-easy/FY7/fy7-13/lesson.md:181 — Case ending missing. Write "$2{,}00\,\text{m}$:n päässä hilasta" and "$79{,}2\,\text{cm}$:n päässä toisistaan".
-- content/fi-easy/FY7/fy7-13/lesson.md:117 — "tiheän ristikon läpi" adds a new word next to "hila". Write "Valo on kulkenut tiheän rakenteen läpi, joka toistuu kahteen suuntaan."
-- content/fi-easy/FY7/fy7-13/lesson.md:22 — "kirkas keskialue levenee eikä kapene" answers the Pysähdy question right after it. Move it into the answer.
-- content/fi-easy/FY7/fy7-13/inquiry.json:169 — On a phone Koe 2, the evidence for Ennuste 2, looks like an extra investigation. Add `"core": true`.
-- content/fi-easy/FY7/fy7-13/inquiry.json:104 — The howto does not mention the slit-mode sliders. Add: "Voit säätää raon leveyttä $b$. Kahdella raolla voit säätää myös rakojen väliä $d$."
+- content/fi-easy/FY7/fy7-13/inquiry.json:104 — käyttöohje ("Säädä kolmea asiaa: hilan viivatiheyttä ...") ei mainitse rakotilojen säätimiä — lisää: "Kun valitset raon, voit säätää myös raon leveyttä b (kahdella raolla myös rakojen väliä d)."
+- content/fi-easy/FY7/fy7-13/inquiry.json:294 — ennusteen 2 koe ja johtopäätös jäävät puhelimella laatikkoon "Lisää tutkittavaa" — merkitse johtopäätös tai koe 2 ydintehtäväksi ("core": true).
 
 ## Checked
-- Full text, inquiry and exit ticket read; sentences are short and clear, and hard words are explained.
-- Same physics and activity order as the Finnish source; the opening question is answered under Hila.
-- Predictions precede evidence; experiments can refute them; feedback repairs misconceptions.
-- Five key concepts in meta.json; worked example staged; solutions complete.
-- The packet has no captures and no layout run for this version, so layout was judged from the Finnish captures only.
-- Exercise set not judged.
+- Kertaus, ennusteet, kokeet, teoria, esimerkki ja siirto muodostavat seurattavan polun; alun kysymykseen vastataan hilalla.
+- Kokeet 1 ja 2 voivat kumota ennusteensa; vakioitavat suureet on lukittu.
+- Yhden raon tila (390 px) toimii: kuvaaja ja ensimmäisen tumman kohdan lukema vastaavat avoimen kokeen mallivastausta (34,4 cm).
+- Kuvat ovat luettavia ja selittävien kappaleiden yhteydessä; diffraktio, Young, hila ja mittausjärjestely kuvitettu.
+- Esimerkki on seitsemässä vaiheessa; mittaustehtävässä on aineisto ja epävarmuus perusteltu.
+- Distraktorit kohdistuvat todellisiin virhekäsityksiin ja palaute korjaa ne.
+- Exit ticket testaa hilavakiota ja koherenssia.

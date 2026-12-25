@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: eebc6c77e971c626
+CONTENT-HASH: 212a03bc4c82fdb7
 
 ## Blocking
 (none)
 
 ## Polish
-- lessons/FY7/fy7-9/figures.py `_opt_peak` — the lone stem may still read as a spectral line — mark it as the peak (huippu / peak).
+- lessons/FY7/fy7-9/figures.py `_opt_peak` — the lone stem in each option figure can read as a spectral line, and only the dashed 3000 K has a curve — label the stem "peak".
 - lessons/FY7/fy7-9/figures.py `_opt_peak` — y axis $I$, while the simulation and theory graph use $M_\lambda$ — use $M_\lambda$.
 
 ## Checked
-- Delta review of the changes since the previous PASS (delta for stale reviews relayed by the launching agent); the rest was not reread.
-- sim.js: English readout "under 0.01 %" now has a decimal point; no behaviour change.
-- Four option figures rendered: same original curve and stem height, only the claimed peak position differs; none favoured.
+- Path from induction to electromagnetic waves, spectrum and Wien's law has no jump; both opening questions are answered.
+- Predictions come before evidence; experiments 1 and 2 can refute every wrong option, each with its own feedback; option figures favour none.
+- Experiments lock the wavelength range and vary only temperature; conclusion covers both.
+- Simulation usable at 390 and 1280 px; wave, antenna, spectrum and curve figures legible and beside or after their text.
+- Worked example staged in seven steps; checks, error item and transfer target real misconceptions; exit ticket tests the core; one-lesson workload.

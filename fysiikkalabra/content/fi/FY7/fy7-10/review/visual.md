@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 7436d12fb7f5e8e2
+CONTENT-HASH: 21e75df646b8cc99
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fi fig-2…5-390 (the four answer options), stage-ennusta-390, open-ennusta-1280-1; option text matches drawing, labels legible, nothing clipped, grid at 1280 and column on phone work; changed theory sentence and removed periods after display chains read from the diff.
+- batch delta review: sim-390, listed figures, fig-row-1280, recaptioned photo at 390, sim with ilma–ilma at 390/1280; text from the diff.

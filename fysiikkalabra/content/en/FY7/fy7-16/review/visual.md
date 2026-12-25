@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5b010d4f410a3e25
+CONTENT-HASH: 154b8c9b797b5458
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] figure 3 (induction hob) at 390 px — the "e" of "eddy current" overlaps the pan wall — shift the label right.
 
 ## Checked
-- Delta only: moved theory subsection at 390 px (en): heading follows the wireless-charging losses text, formula and symbol list render, order reads well.
-- Words unchanged per diff; rest of the chapter not reread.
+- batch delta review: captures sim/figs/fig-row; own capture at z = 20 mm, R1 = 35 mm; new conclusion card.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

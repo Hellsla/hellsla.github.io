@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2fb70d3e59701e40
+CONTENT-HASH: 74f25b111f73d9a0
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md, 9-25 Järkevyys — "lämpötila $6{,}0 \cdot 10^{3}\,\text{K}$" now differs in precision from the answer's $6{,}04 \cdot 10^{3}\,\text{K}$ — write $6{,}04 \cdot 10^{3}\,\text{K}$.
+- [Minor] solutions.md card 9-16 — with the task reference removed, "pizzauunin holvin huippu" comes without context — add "(vrt. pizzauunin holvi)" after naming what it is, or drop the comparison.
 
 ## Checked
-- contact-5, contact-6, contact-7; open-exercises-L3-1280-5 and -6 (changed three-figure answers render and wrap cleanly).
-- New mistake feedbacks are not shown in captures; read from the diff.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-9.html with the solutions open (changed steps only).
+- Cards: 9-6, 9-16, 9-17, 9-25; wrong-option feedback rendered in 9-10.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

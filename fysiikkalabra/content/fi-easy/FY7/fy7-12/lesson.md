@@ -185,7 +185,7 @@ Tässä $c = 3{,}00 \cdot 10^8\,\text{m/s}$ on valon nopeus tyhjiössä.
 
 Kuidun lasissa $n \approx 1{,}47$. Valo etenee siinä nopeudella noin $2{,}04 \cdot 10^8\,\text{m/s}$. Se on noin kaksi kolmasosaa valon nopeudesta tyhjiössä.
 
-Kaava antaa kuidun akselin suuntaisen säteen kulkuajan. Siksakkia etenevä säde kulkee vähän pidemmän matkan ja tulee perille vähän myöhemmin.
+Kaava antaa kuidun akselin suuntaisen säteen kulkuajan. Siksakkia etenevä säde kulkee vähän pidemmän matkan ja tulee perille vähän myöhemmin. Kaava on yksinkertainen malli. Todellisen pulssin nopeus (ryhmänopeus) on vain suunnilleen $c : n$. Pulssi myös venyy matkalla, koska eri reitit ja aallonpituudet vievät eri ajan.
 
 ## Esimerkki
 Valokuidun ytimen taitekerroin on $1{,}48$ ja kuoren $1{,}46$. Kuinka suuri on rajakulma ytimen ja kuoren rajapinnassa? Ytimessä etenevä säde osuu rajapintaan tulokulmassa $83^\circ$. Pysyykö säde ytimessä?

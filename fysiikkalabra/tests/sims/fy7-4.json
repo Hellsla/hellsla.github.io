@@ -132,5 +132,12 @@
   "expected": 1,
   "tol": 0,
   "note": "the readout shows the reading 247,75 g"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'B'); I(L[1],'5'); I(R[1],90); I(R[0],-6);",
+  "expr": "(() => { const c=document.querySelector('#sim-root canvas'), k=c.width/600, b=window.simState.labels.find(q=>q.s.includes('overline{F}')); const d=c.getContext('2d').getImageData(Math.round((b.x0+0.5)*k), Math.round((b.y0+0.5)*k),1,1).data; return d[0]>235 && d[1]>235 && d[2]>235 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "magnet B, I = −6 A: the force tag over the dark yoke has a light backing"
  }
 ]

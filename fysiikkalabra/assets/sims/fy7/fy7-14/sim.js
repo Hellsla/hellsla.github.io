@@ -41,7 +41,7 @@ new p5((p) => {
   function state() {
     const t = selS.value() === 'pinnoite' ? 'pinnoite' : 'saippua', S = SIT[t];
     const d = Number(slD.value()), lam = Number(slL.value()), s = 2 * S.n * d, q = s / lam;
-    const shifts = t === 'saippua' ? 1 : 2;
+    const shifts = t === 'saippua' || d === 0 ? 1 : 2;              // bare glass: one surface, one inverting reflection
     const f = ((q + shifts / 2) % 1 + 1) % 1;
     let kind = Math.min(f, 1 - f) <= 0.05 ? 'vahvistava' : Math.abs(f - 0.5) <= 0.05 ? 'heikentava' : 'osittain';
     if (t === 'pinnoite' && d === 0) kind = 'paljas';
@@ -70,7 +70,7 @@ new p5((p) => {
   p.draw = () => {
     const st = state();
     lD.html(__('paksuus', { d: tx(st.d, 0) })); lL.html(__('aallonpituus', { l: tx(st.lam, 0) }));
-    readout.html(__('lukemat', { tila: __('tila_' + st.kind), s: tx(st.s, 1), q: tx(st.q, 2), m: String(st.shifts), R: tx(st.R, 2), l: tx(st.lam, 0) }));
+    readout.html(__(st.kind === 'paljas' ? 'lukemat_paljas' : 'lukemat', { tila: __('tila_' + st.kind), s: tx(st.s, 1), q: tx(st.q, 2), m: String(st.shifts), R: tx(st.R, 2), l: tx(st.lam, 0) }));
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw);
     const narrow = cw < 500, Hc = narrow ? 960 : 400;
     if (p.__H !== Hc) { p.__H = Hc; p.resizeCanvas(600, Hc); setTimeout(() => p.redraw(), 0); return; }
@@ -92,21 +92,24 @@ new p5((p) => {
     if (!narrow) { p.line(298, 14, 298, 236); p.line(12, 248, 588, 248); } else { p.line(12, 316, 588, 316); p.line(12, 564, 588, 564); }
     p.drawingContext.setLineDash([]);
     window.simState = { tilanne: st.tilanne, n: st.n, ns: st.ns, d: st.d, lam: st.lam, s: st.s, q: st.q, shifts: st.shifts,
-      R: st.R, kind: st.kind, rgb: st.rgb, labels };
+      R: st.R, kind: st.kind, rgb: st.rgb, nref: st.kind === 'paljas' ? 1 : 2, labels };   // nref: reflected waves drawn
   };
 
   // --- the film in cross-section with the two reflected rays ---
   function film(st, bx, by, bw, bh, fh) {
-    const ytop = by + bh * 0.42, th = 4 + st.d / 1000 * bh * 0.2, ybot = ytop + th;
+    const bare = st.kind === 'paljas';                                 // no coating: one air–glass surface, one reflected ray
+    const ytop = by + bh * 0.42, th = bare ? 0 : 4 + st.d / 1000 * bh * 0.2, ybot = ytop + th;
     const below = st.tilanne === 'saippua' ? AIRC : GLASSC;
     const c = p.drawingContext, tone = (col, k2) => `rgb(${col.map((q) => Math.min(255, Math.round(q * k2))).join(',')})`;
     c.save();
     if (st.tilanne !== 'saippua') { const gg = c.createLinearGradient(0, ybot, 0, by + bh); gg.addColorStop(0, tone(GLASSC, 1.03)); gg.addColorStop(1, tone(GLASSC, 0.92)); c.fillStyle = gg; }   // the glass deepens downwards
     else c.fillStyle = tone(below, 1);
     c.fillRect(bx, ybot, bw, by + bh - ybot);
+    if (!bare) {
     const fg = c.createLinearGradient(0, ytop, 0, ybot); fg.addColorStop(0, tone(FILM[st.tilanne], 1.04)); fg.addColorStop(1, tone(FILM[st.tilanne], 0.94));   // the film: lighter under its top surface
     c.fillStyle = fg; c.fillRect(bx, ytop, bw, th);
     if (th > 7) { c.fillStyle = 'rgba(255,255,255,0.5)'; c.fillRect(bx, ytop + 1.6, bw, 1.4); }
+    }
     c.restore();
     p.stroke(...INKC); p.strokeWeight(2); p.line(bx, ytop, bx + bw, ytop); p.line(bx, ybot, bx + bw, ybot);
     // rays: in at 20° from the normal (drawn slanted only so that they separate), out as rays 1 and 2
@@ -115,21 +118,24 @@ new p5((p) => {
     dashed(Ax, yr + fh * 0.4, Ax, ytop + th + 14);
     rayLine(Ax - up, yr, Ax, ytop, 3); arrowHead(Ax - up, yr, Ax, ytop);
     rayLine(Ax, ytop, Ax + up, yr, 3); arrowHead(Ax, ytop, Ax + up, yr);
-    rayLine(Ax, ytop, Bx, ybot, 2.5); rayLine(Bx, ybot, Cx, ytop, 2.5); rayLine(Cx, ytop, Cx + up, yr, 3); arrowHead(Cx, ytop, Cx + up, yr);
+    if (!bare) { rayLine(Ax, ytop, Bx, ybot, 2.5); rayLine(Bx, ybot, Cx, ytop, 2.5); rayLine(Cx, ytop, Cx + up, yr, 3); arrowHead(Cx, ytop, Cx + up, yr); }
     lab('$1$', Ax + up, yr - fh * 0.5, 'c', fh, INKC);
-    lab('$2$', Cx + up + fh * 0.7, yr + fh * 0.6, 'l', fh, INKC);
+    if (!bare) lab('$2$', Cx + up + fh * 0.7, yr + fh * 0.6, 'l', fh, INKC);
     // the half-wavelength shifts: at the top surface always, at the bottom surface only on glass
     lab('$\\tfrac{1}{2}\\lambda$', Ax - up * 0.35 - fh * 0.8, ytop - fh * 0.5, 'r', fh, RAYC);
     if (st.shifts === 2) lab('$\\tfrac{1}{2}\\lambda$', Bx - fh * 0.6, ybot + fh * 1.5, 'r', fh, RAYC);
     // thickness
     const xd = bx + bw * 0.16;
+    if (!bare) {
     p.stroke(...INKC); p.strokeWeight(1.5); p.line(xd, ytop - 16, xd, ytop); p.line(xd, ybot, xd, ybot + 16);
     p.noStroke(); p.fill(...INKC); p.triangle(xd, ytop, xd - 4, ytop - 8, xd + 4, ytop - 8); p.triangle(xd, ybot, xd - 4, ybot + 8, xd + 4, ybot + 8);
     lab('$d$', xd - 8, ytop + th / 2 + fh * 0.35, 'r', fh, INKC);
+    }
     // media
     const nf = tx(st.n, 2);
     lab(`$\\text{${__('ilma')}},\\ n = ${tx(1, 2)}$`, bx + bw - 4, by + fh * 1.2, 'r', fh, INKC);
-    lab(`$\\text{${__(st.tilanne === 'saippua' ? 'kalvo_s' : 'kalvo_p')}},\\ n = ${nf}$`, bx + bw - 4, ybot + fh * 1.4, 'r', fh, INKC);
+    lab(bare ? `$\\text{${__('ilma')}–${__('lasi')}}$` : `$\\text{${__(st.tilanne === 'saippua' ? 'kalvo_s' : 'kalvo_p')}},\\ n = ${nf}$`,
+      bx + bw - 4, ybot + fh * 1.4, 'r', fh, INKC);
     lab(st.tilanne === 'saippua' ? `$\\text{${__('ilma')}},\\ n = ${tx(1, 2)}$` : `$\\text{${__('lasi')}},\\ n = ${tx(1.52, 2)}$`, bx + bw - 4, by + bh - fh * 0.4, 'r', fh, INKC);
   }
 
@@ -139,16 +145,26 @@ new p5((p) => {
     const amp = bh * 0.085, A1 = r1 / m * amp, A2 = a2 / m * amp, del = 2 * Math.PI * st.q;
     const x0 = bx + fh * 3.6, x1 = bx + bw - 6, L = (x1 - x0) / 2.5, rows = [by + bh * 0.16, by + bh * 0.42, by + bh * 0.76];
     const wv = (x, i) => { const ph = 2 * Math.PI * (x - x0) / L; return i === 0 ? A1 * Math.sin(ph) : i === 1 ? A2 * Math.sin(ph - del) : A1 * Math.sin(ph) + A2 * Math.sin(ph - del); };
+    if (st.kind === 'paljas') {                                        // bare glass: only wave 1, inverted
+      p.stroke(...MUTEDC); p.strokeWeight(1); p.line(x0, rows[1], x1, rows[1]);
+      wave(x0, x1, rows[1], (x) => -amp * Math.sin(2 * Math.PI * (x - x0) / L), RAYC, 2.5);
+      lab('$1$', bx + 4, rows[1] + fh * 0.35, 'l', fh, INKC);
+      return;
+    }
     // a dashed line through a crest of wave 1, to compare the phases
     const xc = x0 + L * (A1 < 0 ? 0.75 : 0.25);
     dashed(xc, rows[0] - amp - 6, xc, rows[2] + 2 * amp + 4);
     for (let i = 0; i < 3; i++) {
       p.stroke(...MUTEDC); p.strokeWeight(1); p.line(x0, rows[i], x1, rows[i]);
-      for (const [al, extra] of [[36, 5.5], [255, 0]]) {                                         // a soft glow under each wave
-        p.noFill(); p.stroke(...(i < 2 ? RAYC : INKC), al); p.strokeWeight((i < 2 ? 2.5 : 3) + extra); p.strokeJoin(p.ROUND);
-        p.beginShape(); for (let x = x0; x <= x1 + 0.1; x += 2) p.vertex(x, rows[i] - wv(x, i)); p.endShape();
-      }
+      wave(x0, x1, rows[i], (x) => wv(x, i), i < 2 ? RAYC : INKC, i < 2 ? 2.5 : 3);
       lab(i === 0 ? '$1$' : i === 1 ? '$2$' : '$1 + 2$', bx + 4, rows[i] + fh * 0.35, 'l', fh, INKC);
+    }
+  }
+
+  function wave(x0, x1, y, f, col, w) {
+    for (const [al, extra] of [[36, 5.5], [255, 0]]) {                                           // a soft glow under each wave
+      p.noFill(); p.stroke(...col, al); p.strokeWeight(w + extra); p.strokeJoin(p.ROUND);
+      p.beginShape(); for (let x = x0; x <= x1 + 0.1; x += 2) p.vertex(x, y - f(x)); p.endShape();
     }
   }
 

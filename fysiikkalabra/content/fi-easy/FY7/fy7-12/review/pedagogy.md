@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c7e797a31cd69e28
+CONTENT-HASH: 8a261df993ce6f29
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- lesson.md, after the travel-time formula — "ryhmänopeus" is unexplained and "eri reitit ja aallonpituudet vievät eri ajan" is clumsy: "koska valo kulkee eri reittejä ja eri aallonpituudet etenevät eri nopeudella."
 
 ## Checked
-- Delta: 'jyrkemmin' for a steeper ray now matches the smaller incidence angle at the wall (the earlier wording contradicted it).
-- 'Mitä pienempi suhde n2:n1, sitä pienempi rajakulma' is correct and matches the graph (air outside, n1 rising).
-- Option feedback for air to glass and the unit-error feedback are accurate and repair the mistake.
-- Language checked: fi-easy.
+- batch delta review: the feedback openings read naturally; the added limitation of the simple model is consistent with the zigzag-path sentence before it; captures legible.

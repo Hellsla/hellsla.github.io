@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 30e50bac082394c6
+CONTENT-HASH: 1c9644a77593961d
 
 ## Blocking
-- none
 
 ## Polish
-- content/fi/FY7/fy7-13/exercises/exercises.json:388 — 'maksimista toiseen maksimiin reiän yli' does not say which maxima — 'Tarkista etäisyys $x$. Annettu väli on yhdestä ensimmäisen kertaluvun maksimista toiseen, reiän yli.'
+- content/fi/FY7/fy7-13/exercises/solutions.md (L3-05, Vastaus) — kaksi peräkkäistä sulkulauseketta — '…kuten etäisyydet L. Tarkempi välitulos on 0,737 µm.'
+- content/fi/FY7/fy7-13/exercises/solutions.md (L3-05, Kaava) — x:n määrittelevä rivi poistui — lisää Muunnoksiin 'x on puolet välimatkasta 2x.'
 
 ## Checked
-- Delta: symbols k and x are now in LaTeX in four mistake feedbacks; meaning unchanged.
-- "k = −1 … k = 1" feedback matches the task text of its exercise (full spacing between the first-order maxima).
-- L3-02 feedback: the new wording is grammatical; value 0.9777 µm still matches the named error (89 mm used as x).
-- The changed feedbacks disclose no answer.
-- Language checked: fi. Hash 30e50bac082394c6 unchanged at start and end.
+- Delta: N = 1 mm : d korjaa yksikön; 595 viivaa/mm vastaa vastausta 595,48.
+- Delta only; language checked: fi. Hash unchanged at start and end.

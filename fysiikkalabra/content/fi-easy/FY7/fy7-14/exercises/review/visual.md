@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1c50025f40d9d43f
+CONTENT-HASH: c37b18ed38d6f493
 
 ## Blocking
 
 ## Polish
+- [Minor] solutions.md 14-14, Vastaus — the range "1,27–1,36" breaks before the dash at 390 px — keep it in one formula, $1{,}27\ldots1{,}36$.
 
 ## Checked
-- open-exercises-1280-3…8: 14-8 with 1,50 and three significant figures; nothing clipped.
-- Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 14-14, 14-17, 14-20, 14-23.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

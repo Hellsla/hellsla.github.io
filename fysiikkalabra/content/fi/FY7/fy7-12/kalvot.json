@@ -97,7 +97,7 @@
        {"p": "Kaava koskee akselin suuntaista sädettä. Siksakkia kulkeva tulee hieman myöhemmin."}
      ],
      "right": [{"fig": "kalvo/pulse", "f": false}],
-     "notes": "Valona käytetään yleensä infrapunavaloa (noin $1550\\,\\text{nm}$), jota kuidun lasi vaimentaa vähiten."},
+     "notes": "Valona käytetään yleensä infrapunavaloa (noin $1550\\,\\text{nm}$), jota kuidun lasi vaimentaa vähiten. Todellisen pulssin nopeus (ryhmänopeus) on vain likimain $c : n$."},
 
     {"type": "esimerkki", "id": "esim2", "title": "Kuitu rakennusten välillä", "box": "Esimerkki 2", "cols": "c46", "pen": false,
      "left": [

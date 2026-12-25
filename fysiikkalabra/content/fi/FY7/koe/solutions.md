@@ -249,7 +249,7 @@ Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ mu
 ### d)
 **Kysytty:** miksi muuntaja toimii vain vaihtovirralla ja miksi siirtojännite on suuri
 **Periaate:** Muuntaja toimii sähkömagneettisen induktion avulla, ja siirrossa häviöt ovat virran neliöllisiä.
-**Mallivastaus:** Ensiökäämin virta synnyttää rautasydämeen magneettivuon, ja toisiojännite indusoituu vuon muuttuessa. Vaihtovirran vuo muuttuu jatkuvasti, joten toisiossa on jännite. Tasavirta antaa vakiovuon, jolloin $\Delta\Phi/\Delta t = 0$ eikä toisiojännitettä synny (vain kytkentähetkellä).
+**Mallivastaus:** Ensiökäämin virta synnyttää rautasydämeen magneettivuon, ja toisiojännite indusoituu vuon muuttuessa. Vaihtovirran vuo muuttuu jatkuvasti, joten toisiossa on jännite. Tasavirta antaa vakiovuon, jolloin $\Delta\Phi/\Delta t = 0$ eikä toisiojännitettä synny (vain kytkentä- ja katkaisuhetkellä).
 
 Samalla teholla $P = UI$ suuremman jännitteen virta on pienempi, ja johdon häviöteho $P_\text{h} = RI^2$ pienenee virran neliön mukaan. Esimerkiksi jännitteen kymmenkertaistaminen pienentää häviöt sadasosaan. Vaihtovirralla jännite voidaan muuntaa voimalaitoksella ylös ja kuluttajan lähellä alas yksinkertaisella muuntajalla.
 

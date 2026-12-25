@@ -12,7 +12,7 @@
     {
       "id": "fy7-2-L1-02",
       "level": 1,
-      "text": "In a school electron-beam tube, electrons of mass $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and charge $1.602 \\cdot 10^{-19}\\,\\text{C}$ fly at a speed of $2.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to a magnetic field. The magnetic flux density is $1.5\\,\\text{mT}$. How large is the radius of the circular path of the electrons? Give the answer in millimetres.",
+      "text": "In a school electron-beam tube, electrons of mass $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and charge of magnitude $1.602 \\cdot 10^{-19}\\,\\text{C}$ fly at a speed of $2.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to a magnetic field. The magnetic flux density is $1.5\\,\\text{mT}$. How large is the radius of the circular path of the electrons? Give the answer in millimetres.",
       "answer": 7.6,
       "unit": "mm",
       "tolerance": 0.02
@@ -75,14 +75,14 @@
         },
         {
           "text": "The kinetic energy increases if the field is strong enough, because a large force then does work.",
-          "feedback": "What matters is not the magnitude of the force but its direction. However strong the field is, a perpendicular force does no work. A strong field only bends the path into a smaller circle, $r = mv : (qB)$."
+          "feedback": "What matters is not the magnitude of the force but its direction. However strong the field is, a perpendicular force does no work. A strong field only bends the path into a smaller circle, $r = mv : (|q|B)$."
         }
       ]
     },
     {
       "id": "fy7-2-L1-07",
       "level": 1,
-      "text": "In an electron-beam tube, electrons of mass $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and charge $1.602 \\cdot 10^{-19}\\,\\text{C}$ fly at a speed of $3.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to a uniform magnetic field. The electrons are to go round a circular path whose radius is $4.0\\,\\text{cm}$. What magnetic flux density is needed? Give the answer in millitesla.",
+      "text": "In an electron-beam tube, electrons of mass $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and charge of magnitude $1.602 \\cdot 10^{-19}\\,\\text{C}$ fly at a speed of $3.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to a uniform magnetic field. The electrons are to go round a circular path whose radius is $4.0\\,\\text{cm}$. What magnetic flux density is needed? Give the answer in millitesla.",
       "answer": 0.43,
       "unit": "mT",
       "tolerance": 0.02
@@ -90,7 +90,7 @@
     {
       "id": "fy7-2-L1-08",
       "level": 1,
-      "text": "An electron of mass $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and charge $1.602 \\cdot 10^{-19}\\,\\text{C}$ flies at a speed of $5.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to a uniform magnetic field. The magnetic flux density is $0.020\\,\\text{T}$. How long does it take the electron to go once round the full circle? Give the answer in nanoseconds.",
+      "text": "An electron of mass $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and charge of magnitude $1.602 \\cdot 10^{-19}\\,\\text{C}$ flies at a speed of $5.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to a uniform magnetic field. The magnetic flux density is $0.020\\,\\text{T}$. How long does it take the electron to go once round the full circle? Give the answer in nanoseconds.",
       "answer": 1.8,
       "unit": "ns",
       "tolerance": 0.02,
@@ -248,7 +248,7 @@
         },
         {
           "text": "The radius decreases as the speed increases, because a greater force bends the path more tightly and the circumference gets shorter.",
-          "feedback": "The force $qvB$ does grow with the speed, but circular motion would require a centripetal force $mv^2 : r$, which grows as the square of the speed. That is why a faster particle curves more gently: the radius $r = mv : (qB)$ grows with the speed."
+          "feedback": "The force $|q|vB$ does grow with the speed, but circular motion would require a centripetal force $mv^2 : r$, which grows as the square of the speed. That is why a faster particle curves more gently: the radius $r = mv : (|q|B)$ grows with the speed."
         },
         {
           "text": "The radius grows faster than the speed, so the circumference gets longer by more and a revolution takes more time.",
@@ -256,7 +256,7 @@
         },
         {
           "text": "The radius grows in the same proportion as the speed, so the circumference gets longer by the same factor and the period stays the same.",
-          "feedback": "Correct: $r = mv : (qB)$, so double the speed gives double the radius and double the circumference. Double the distance is travelled at double the speed in the same time, and the period $T = 2\\pi m : (qB)$ does not depend on the speed.",
+          "feedback": "Correct: $r = mv : (|q|B)$, so double the speed gives double the radius and double the circumference. Double the distance is travelled at double the speed in the same time, and the period $T = 2\\pi m : (|q|B)$ does not depend on the speed.",
           "correct": true
         }
       ]

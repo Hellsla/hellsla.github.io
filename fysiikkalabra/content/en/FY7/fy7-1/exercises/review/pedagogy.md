@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a2344101bdba7278
+CONTENT-HASH: 4fe4ffc3ee151323
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- solutions.md:63 (fy7-1-L2-02) — the new values give a horizontal component of about 22 µT, the lesson says about 14 µT for southern Finland — add a sentence that a phone magnetometer is only indicative.
+- none
 
 ## Checked
-- Delta: L2-02 and L2-06 data, answers, mistake values and solutions recomputed; consistent.
-- Omitting one component stays outside the L2-02 tolerance.
+- Delta: the L2 ratio now shows 45.79 : 6.233 = 7.346 and rounds to 7.3; followable and consistent with the answer.
 - Language checked: en. Hash unchanged at start and end.

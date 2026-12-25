@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d3c1b285253a774b
+CONTENT-HASH: d89e7304914bd0b4
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: d3c1b285253a774b
 - none
 
 ## Checked
-- Delta: added mistake feedback; each value recomputed against its task and the message names that error.
-- No feedback prints the correct answer.
-- L2-07 tolerance 0,06 is about ±0,002 on Δn; the wording changes in L2-03 and the multiple-choice feedback are clear.
-- L2-05 solution now says read accuracy and three figures; still followable.
-- Language checked: fi-easy.
+- Delta (solutions only): more precise angles 34,73 and 35,17 degrees in the calculations.
+- "koko 26,0 mm:n paksuuden ilman suunnassa" is correct in the reasonableness check.
+- Tasks, levels and feedback unchanged.
+- Language checked: fi-easy. Hash unchanged at start and end.

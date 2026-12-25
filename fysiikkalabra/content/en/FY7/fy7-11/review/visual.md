@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7928055487d263c4
+CONTENT-HASH: 836ca147b7d8e722
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: fig 1-7 at 390, sim-390, the scene picture assets/pics/fy7/fy7-11-scene.webp itself; changed summary bullet read from the diff (closed box).
+- batch delta review: captures sim/figs/fig-row; own capture of the total-reflection state; new prediction 2 card at 390 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

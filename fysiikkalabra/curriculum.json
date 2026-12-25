@@ -3614,7 +3614,7 @@
           },
           {
             "to": "card:fy7-lenzin-laki",
-            "use": "Muuttuva magneettikenttä synnyttää metalliin pyörrevirtoja, jotka lämmittävät sitä."
+            "use": "Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa."
           },
           {
             "to": "card:fy6-sahkoteho",
@@ -3889,7 +3889,7 @@
           },
           {
             "to": "card:fy7-lenzin-laki",
-            "use": "Muuttuva kenttä synnyttää metalliin pyörrevirtoja, jotka lämmittävät sitä."
+            "use": "Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa."
           },
           {
             "to": "card:fy7-kokonaisheijastus",

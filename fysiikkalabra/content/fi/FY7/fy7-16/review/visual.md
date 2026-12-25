@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8fca09a1db39b033
+CONTENT-HASH: 2d2914b85c3954e6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: Ydinajatus subsection at 390 px (fi): heading follows the wireless-charging losses text, formula and symbol list render, order reads well.
-- Words unchanged per diff; rest of the chapter not reread.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: sim-390, figs 1-4, Tutki stage 390 (new and narrowed conclusion boxes); model text from the diff.

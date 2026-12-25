@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "Bright, because the path difference is almost zero and the waves strengthen each other.",
-          "feedback": "The values of the model refute this: at a thickness of $0\\,\\text{nm}$ the reflected fraction is $0\\,\\%$ and at $20\\,\\text{nm}$ only $0.74\\,\\%$, whereas at $103\\,\\text{nm}$ it is $7.71\\,\\%$. The path difference is almost zero, but the wave reflected from the upper surface has been inverted and the wave reflected from the lower surface has not, so the waves cancel each other."
+          "feedback": "In the model, something different happens: at a thickness of $0\\,\\text{nm}$ the reflected fraction is $0\\,\\%$ and at $20\\,\\text{nm}$ only $0.74\\,\\%$, whereas at $103\\,\\text{nm}$ it is $7.71\\,\\%$. The path difference is almost zero, but the wave reflected from the upper surface has been inverted and the wave reflected from the lower surface has not, so the waves cancel each other."
         },
         {
           "text": "Almost black, because the waves reflected from the two surfaces of the film cancel each other.",
           "correct": true,
-          "feedback": "The values of the model support this: at a thickness of $0\\,\\text{nm}$ the reflected fraction is $0\\,\\%$ and at $20\\,\\text{nm}$ only $0.74\\,\\%$, whereas at $103\\,\\text{nm}$ it is $7.71\\,\\%$. The path difference is almost zero, but only the reflection from the upper surface inverts the wave, so the waves are in opposite phase."
+          "feedback": "This is exactly what happens in the model: at a thickness of $0\\,\\text{nm}$ the reflected fraction is $0\\,\\%$ and at $20\\,\\text{nm}$ only $0.74\\,\\%$, whereas at $103\\,\\text{nm}$ it is $7.71\\,\\%$. The path difference is almost zero, but only the reflection from the upper surface inverts the wave, so the waves are in opposite phase."
         },
         {
           "text": "The same as a thicker film, because the thickness of the film does not affect the reflection.",
-          "feedback": "The values of the model refute this: the reflected fraction varies with the thickness, $0\\,\\%$ at $0\\,\\text{nm}$, $7.71\\,\\%$ at $103\\,\\text{nm}$ and again almost $0\\,\\%$ at $207\\,\\text{nm}$. The thickness determines the path difference $2nd$ and therefore whether the waves strengthen or weaken each other."
+          "feedback": "In the model, something different happens: the reflected fraction varies with the thickness, $0\\,\\%$ at $0\\,\\text{nm}$, $7.71\\,\\%$ at $103\\,\\text{nm}$ and again almost $0\\,\\%$ at $207\\,\\text{nm}$. The thickness determines the path difference $2nd$ and therefore whether the waves strengthen or weaken each other."
         }
       ]
     },
@@ -83,16 +83,16 @@
       "choices": [
         {
           "text": "More, because under the same condition a soap film also reflects most strongly.",
-          "feedback": "The values of the model refute this: bare glass reflects $4.26\\,\\%$, but glass coated with a $100\\,\\text{nm}$ layer only $1.26\\,\\%$. In a soap film only the reflection from the upper surface inverts the wave; in the layer both do ($1.00 \\to 1.38 \\to 1.52$). The inversions cancel each other, so the same path difference now gives destructive interference."
+          "feedback": "In the model, something different happens: bare glass reflects $4.26\\,\\%$, but glass coated with a $100\\,\\text{nm}$ layer only $1.26\\,\\%$. In a soap film only the reflection from the upper surface inverts the wave; in the layer both do ($1.00 \\to 1.38 \\to 1.52$). The inversions cancel each other, so the same path difference now gives destructive interference."
         },
         {
           "text": "Less, because the wave reflected from each surface of the layer is inverted.",
           "correct": true,
-          "feedback": "The values of the model support this: bare glass reflects $4.26\\,\\%$, but glass coated with a $100\\,\\text{nm}$ layer only $1.26\\,\\%$. Both reflections occur at a material of higher refractive index, so the inversions cancel each other, and the path difference $\\tfrac{1}{2}\\lambda$ leaves the waves in opposite phase."
+          "feedback": "This is exactly what happens in the model: bare glass reflects $4.26\\,\\%$, but glass coated with a $100\\,\\text{nm}$ layer only $1.26\\,\\%$. Both reflections occur at a material of higher refractive index, so the inversions cancel each other, and the path difference $\\tfrac{1}{2}\\lambda$ leaves the waves in opposite phase."
         },
         {
           "text": "The same, because a thin transparent layer does not change the reflection from glass.",
-          "feedback": "The values of the model refute this: bare glass reflects $4.26\\,\\%$, but glass coated with a $100\\,\\text{nm}$ layer only $1.26\\,\\%$. The waves reflected from the two surfaces of the layer interfere, and at this thickness they weaken each other. The reflection is the same as for bare glass only for a $199\\,\\text{nm}$ layer."
+          "feedback": "In the model, something different happens: bare glass reflects $4.26\\,\\%$, but glass coated with a $100\\,\\text{nm}$ layer only $1.26\\,\\%$. The waves reflected from the two surfaces of the layer interfere, and at this thickness they weaken each other. The reflection is the same as for bare glass only for a $199\\,\\text{nm}$ layer."
         }
       ]
     },

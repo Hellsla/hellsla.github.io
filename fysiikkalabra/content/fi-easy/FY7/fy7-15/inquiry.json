@@ -57,23 +57,23 @@
         {
           "text": "Se pienenee tasaisesti kulman mukana, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
           "figure": "fy7-15/opt-kierto-linear",
-          "feedback": "Mallin arvot kumoavat tämän. Jos intensiteetti pienenisi tasaisesti, kulmalla $30^\\circ$ analysaattorin läpi pääsisi kaksi kolmasosaa ensimmäisen kalvon läpi tulleesta valosta. Se on $33{,}3\\,\\%$ lampun valosta. Malli antaa kuitenkin $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti. Kulmalla $60^\\circ$ jäljellä on $12{,}5\\,\\%$."
+          "feedback": "Mallissa käy toisin. Jos intensiteetti pienenisi tasaisesti, kulmalla $30^\\circ$ analysaattorin läpi pääsisi kaksi kolmasosaa ensimmäisen kalvon läpi tulleesta valosta. Se on $33{,}3\\,\\%$ lampun valosta. Malli antaa kuitenkin $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti. Kulmalla $60^\\circ$ jäljellä on $12{,}5\\,\\%$."
         },
         {
           "text": "Se pienenee aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
           "figure": "fy7-15/opt-kierto-cos2",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Lampun valosta tulee läpi $50{,}0\\,\\%$ kulmalla $0^\\circ$, $46{,}7\\,\\%$ kulmalla $15^\\circ$, $37{,}5\\,\\%$ kulmalla $30^\\circ$, $12{,}5\\,\\%$ kulmalla $60^\\circ$ ja $0\\,\\%$ kulmalla $90^\\circ$. Ristissä olevien kalvojen läpi ei pääse valoa."
+          "feedback": "Mallissa käy juuri näin. Lampun valosta tulee läpi $50{,}0\\,\\%$ kulmalla $0^\\circ$, $46{,}7\\,\\%$ kulmalla $15^\\circ$, $37{,}5\\,\\%$ kulmalla $30^\\circ$, $12{,}5\\,\\%$ kulmalla $60^\\circ$ ja $0\\,\\%$ kulmalla $90^\\circ$. Ristissä olevien kalvojen läpi ei pääse valoa."
         },
         {
           "text": "Se ei muutu, koska ensimmäisen kalvon läpi päässyt valo pääsee myös toisen läpi.",
           "figure": "fy7-15/opt-kierto-const",
-          "feedback": "Mallin arvot kumoavat tämän. Kulmalla $60^\\circ$ läpi tulee enää $12{,}5\\,\\%$, ja kulmalla $90^\\circ$ ei mitään. Ensimmäisen kalvon jälkeen valo on polarisoitunutta, joten toisen kalvon asennolla on väliä."
+          "feedback": "Mallissa käy toisin. Kulmalla $60^\\circ$ läpi tulee enää $12{,}5\\,\\%$, ja kulmalla $90^\\circ$ ei mitään. Ensimmäisen kalvon jälkeen valo on polarisoitunutta, joten toisen kalvon asennolla on väliä."
         },
         {
           "text": "Se pienenee heti puoleen, kun kalvoa kierretään, ja pysyy sitten samana.",
           "figure": "fy7-15/opt-kierto-step",
-          "feedback": "Mallin arvot kumoavat tämän. Intensiteetti muuttuu koko ajan kulman mukana: se on $37{,}5\\,\\%$ kulmalla $30^\\circ$ ja nolla kulmalla $90^\\circ$. Puolittuminen tapahtuu vain ensimmäisessä kalvossa, johon tulee polarisoimatonta valoa."
+          "feedback": "Mallissa käy toisin. Intensiteetti muuttuu koko ajan kulman mukana: se on $37{,}5\\,\\%$ kulmalla $30^\\circ$ ja nolla kulmalla $90^\\circ$. Puolittuminen tapahtuu vain ensimmäisessä kalvossa, johon tulee polarisoimatonta valoa."
         }
       ]
     },
@@ -92,11 +92,11 @@
         {
           "text": "Noin puolet, mihin asentoon kalvo onkin käännetty.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Ensimmäisen kalvon jälkeen intensiteetti on $I_1 = 50{,}0\\,\\%$ joka rivillä. Polarisoimattomassa valossa kaikki värähtelysuunnat ovat yhtä yleisiä, joten kalvon läpäisysuuntaan osuu keskimäärin puolet. Voit kokeilla simulaatiossa, että $\\text{P}_1$:n kiertäminen ei muuta lukemaa $I_1$."
+          "feedback": "Mallissa käy juuri näin. Ensimmäisen kalvon jälkeen intensiteetti on $I_1 = 50{,}0\\,\\%$ joka rivillä. Polarisoimattomassa valossa kaikki värähtelysuunnat ovat yhtä yleisiä, joten kalvon läpäisysuuntaan osuu keskimäärin puolet. Voit kokeilla simulaatiossa, että $\\text{P}_1$:n kiertäminen ei muuta lukemaa $I_1$."
         },
         {
           "text": "Lähes kaikki, koska kalvo on läpinäkyvää muovia.",
-          "feedback": "Mallin arvot kumoavat tämän. Ensimmäisen kalvon jälkeen intensiteetti on vain $I_1 = 50{,}0\\,\\%$. Kalvo absorboi eli imee itseensä värähtelyn, joka on kohtisuorassa läpäisysuuntaa vastaan. Polarisoimattomassa valossa siihen suuntaan osuu puolet intensiteetistä."
+          "feedback": "Mallissa käy toisin. Ensimmäisen kalvon jälkeen intensiteetti on vain $I_1 = 50{,}0\\,\\%$. Kalvo absorboi eli imee itseensä värähtelyn, joka on kohtisuorassa läpäisysuuntaa vastaan. Polarisoimattomassa valossa siihen suuntaan osuu puolet intensiteetistä."
         },
         {
           "text": "Puolet, kun kalvon läpäisysuunta on pystysuora, mutta muissa asennoissa vähemmän.",
@@ -104,7 +104,7 @@
         },
         {
           "text": "Ei juuri mitään, koska lampun valossa ei ole yhteen suuntaan värähtelevää valoa.",
-          "feedback": "Mallin arvot kumoavat tämän. Ensimmäisen kalvon jälkeen intensiteetti on $I_1 = 50{,}0\\,\\%$. Jokaisella värähtelyllä on osa kalvon läpäisysuunnassa, ja se pääsee läpi. Keskimäärin puolet valosta pääsee siis läpi."
+          "feedback": "Mallissa käy toisin. Ensimmäisen kalvon jälkeen intensiteetti on $I_1 = 50{,}0\\,\\%$. Jokaisella värähtelyllä on osa kalvon läpäisysuunnassa, ja se pääsee läpi. Keskimäärin puolet valosta pääsee siis läpi."
         }
       ]
     },
@@ -122,16 +122,16 @@
       "choices": [
         {
           "text": "Edelleen pimeää, koska lisäkalvo voi vain absorboida lisää valoa.",
-          "feedback": "Mallin arvot kumoavat tämän. Kun keskimmäinen kalvo on kulmassa $45^\\circ$, läpi tulee $12{,}5\\,\\%$ lampun valosta. Keskimmäisen kalvon jälkeen valo on polarisoitunut kulmaan $45^\\circ$. Sillä on siksi komponentti viimeisen kalvon läpäisysuunnassa."
+          "feedback": "Mallissa käy toisin. Kun keskimmäinen kalvo on kulmassa $45^\\circ$, läpi tulee $12{,}5\\,\\%$ lampun valosta. Keskimmäisen kalvon jälkeen valo on polarisoitunut kulmaan $45^\\circ$. Sillä on siksi komponentti viimeisen kalvon läpäisysuunnassa."
         },
         {
           "text": "Vähän valoa: noin kahdeksasosa lampun valosta tulee läpi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Kun keskimmäinen kalvo on kulmassa $45^\\circ$, läpi tulee $12{,}5\\,\\%$ lampun valosta eli kahdeksasosa. Keskimmäisen kalvon jälkeen valo on polarisoitunut kulmaan $45^\\circ$. Sillä on siksi komponentti viimeisen kalvon läpäisysuunnassa. Kun keskimmäinen kalvo on samansuuntainen jommankumman ulomman kalvon kanssa, varjostin on taas pimeä."
+          "feedback": "Mallissa käy juuri näin. Kun keskimmäinen kalvo on kulmassa $45^\\circ$, läpi tulee $12{,}5\\,\\%$ lampun valosta eli kahdeksasosa. Keskimmäisen kalvon jälkeen valo on polarisoitunut kulmaan $45^\\circ$. Sillä on siksi komponentti viimeisen kalvon läpäisysuunnassa. Kun keskimmäinen kalvo on samansuuntainen jommankumman ulomman kalvon kanssa, varjostin on taas pimeä."
         },
         {
           "text": "Yhtä paljon valoa kuin ensimmäisen kalvon jälkeen, koska $45^\\circ$ on kalvojen puolivälissä.",
-          "feedback": "Mallin arvot kumoavat tämän. Läpi tulee $12{,}5\\,\\%$ lampun valosta, vaikka ensimmäisen kalvon jälkeen sitä on $50{,}0\\,\\%$. Keskimmäinen ja viimeinen kalvo ovat kumpikin kulmassa $45^\\circ$ niihin tulevan valon polarisaatioon nähden. Kumpikin päästää siksi läpi vain puolet saamastaan valosta."
+          "feedback": "Mallissa käy toisin. Läpi tulee $12{,}5\\,\\%$ lampun valosta, vaikka ensimmäisen kalvon jälkeen sitä on $50{,}0\\,\\%$. Keskimmäinen ja viimeinen kalvo ovat kumpikin kulmassa $45^\\circ$ niihin tulevan valon polarisaatioon nähden. Kumpikin päästää siksi läpi vain puolet saamastaan valosta."
         }
       ]
     },
@@ -140,7 +140,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Lampun valo kulkee kahden tai kolmen polarisaattorin läpi varjostimelle. Kierrä kalvoja ja seuraa, miten sähkökentän värähtelysuunta ja läpi tulevan valon intensiteetti muuttuvat.",
-      "howto": "Valitse, onko polarisaattoreita kaksi vai kolme. Säädä kunkin polarisaattorin läpäisysuuntaa liukusäätimellä. Kulmat $\\theta_1$, $\\theta_2$ ja $\\theta_3$ mitataan pystysuunnasta. Kuvassa polarisaattorit näkyvät vinosti sivulta. Kalvon viivoitus ja tumma viiva näyttävät läpäisysuunnan. Ruskea aalto on valon sähkökenttä, ja sen leveys kuvaa sähkökentän amplitudia. Alhaalla ympyrät näyttävät värähtelysuunnan säteen suunnasta katsottuna kunkin vaiheen jälkeen. Niiden alla on intensiteetti prosentteina lampun valon intensiteetistä $I_0$. Keskimmäinen $\\text{P}_2$ vaikuttaa vain, kun polarisaattoreita on kolme.",
+      "howto": "Valitse, onko polarisaattoreita kaksi vai kolme. Säädä kunkin polarisaattorin läpäisysuuntaa liukusäätimellä. Kulmat $\\theta_1$, $\\theta_2$ ja $\\theta_3$ mitataan pystysuunnasta. Kuvassa polarisaattorit näkyvät vinosti sivulta. Kalvon viivoitus ja tumma viiva näyttävät läpäisysuunnan. Ruskea aalto on valon sähkökenttä, ja sen leveys kuvaa sähkökentän amplitudia. Vaakasuuntainen ($90^\\circ$) värähtely näkyy sivulta viivana. Lue silloin amplitudi alhaalla olevista ympyröistä. Alhaalla ympyrät näyttävät värähtelysuunnan säteen suunnasta katsottuna kunkin vaiheen jälkeen. Niiden alla on intensiteetti prosentteina lampun valon intensiteetistä $I_0$. Keskimmäinen $\\text{P}_2$ vaikuttaa vain, kun polarisaattoreita on kolme.",
       "model": "Lampun valo on polarisoimatonta. Polarisaattorit ovat ihanteellisia. Ne päästävät läpi kaiken läpäisysuuntaisen värähtelyn ja absorboivat kaiken värähtelyn, joka on kohtisuorassa sitä vastaan. Todellinen kalvo päästää läpi hieman vähemmän. Kuva ei ole mittakaavassa, ja valon aallonpituus on piirretty paljon todellista suuremmaksi. Varjostimen valotäplän kirkkaus on vain havainnollistus. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Ensimmäinen polarisaattori päästää läpi puolet polarisoimattoman valon intensiteetistä:\n\n$$I_1 = \\tfrac{1}{2} I_0$$\n\nJokainen seuraava polarisaattori noudattaa Malusin lakia $I = I_\\text{ed} \\cos^2\\theta$. Tässä $I_\\text{ed}$ on edellisen vaiheen intensiteetti ja $\\theta$ on edellisen ja tämän polarisaattorin läpäisysuuntien välinen kulma. Kolmella polarisaattorilla $I_2 = I_1 \\cos^2(\\theta_2 - \\theta_1)$ ja $I_3 = I_2 \\cos^2(\\theta_3 - \\theta_2)$. Kahdella polarisaattorilla $I_3 = I_1 \\cos^2(\\theta_3 - \\theta_1)$. Sähkökentän amplitudi on piirretty verrannolliseksi intensiteetin neliöjuureen, koska intensiteetti on verrannollinen amplitudin neliöön."
     },
