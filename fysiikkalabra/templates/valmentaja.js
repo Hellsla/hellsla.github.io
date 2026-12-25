@@ -274,6 +274,59 @@
     return { diag: false, recs, cells: cs };
   };
 
+  // "Kolme tärkeintä ensin" (work queue 110, teacher 2026-12-25 "Toteuta A"; docs/audits/2026-12-25-valmentaja-kolme/LUONNOS.md): the skills (unit x competency)
+  // the revision should start from, at most three and one per unit. A skill is listed when its state is Harjoittele, or Kehittyy and the goal does not take that
+  // as enough, AND there is evidence of it: two or more misses among its last six first attempts (an automatic result under 1, an own assessment under 0.8), or
+  // the same mistake hit twice. The reason is the first that the log supports: the same mistake, the step the student marked hardest, first attempts wrong,
+  // own points under half, not yet right without help. The log holds no automatic mistake kind, so no reason names one. Links: the skill's tasks not touched in
+  // 7 days (no task of the diagnostic test), follow-ups of the misses first, then the easiest tier and the checked ones; the third only within 12 minutes.
+  // A skill with nothing to link is left out. Pure; nothing is stored.
+  const focus = (index, d, todayStr, opts) => {
+    opts = opts || {};
+    const log = d.log || [], goal = GOALS.includes(opts.goal) ? opts.goal : null, t0 = num(todayStr);
+    const view = within(index, opts.courses), cs = cells(log, view, todayStr, d.cells), ev = evidence(log, view), rep = repeated(log, view);
+    const byId = new Map(view.tasks.map((t) => [t.id, t])), order = new Map(view.units.map((u, i) => [u.id, i]));
+    const touched = new Map();
+    for (const r of log) { const day = dayOf(r[0]); if (day && (!touched.has(r[1]) || touched.get(r[1]) < day)) touched.set(r[1], day); }
+    const links = (unit, comp, missed) => {
+      const follow = new Set(missed.flatMap((e) => (byId.get(e.task) || {}).followups || []));
+      let pool = view.tasks.filter((t) => t.unit === unit && compsOf(t).includes(comp) && !t.id.startsWith(DIAG + '#testi-') && !(touched.has(t.id) && t0 - num(touched.get(t.id)) < 7));
+      if (goal === 'BA' && pool.some((t) => t.kind !== 'long')) pool = pool.filter((t) => t.kind !== 'long');
+      pool.sort((a, b) => follow.has(b.id) - follow.has(a.id) || tierOf(a) - tierOf(b) || (b.check === 'auto') - (a.check === 'auto'));
+      const tasks = []; let min = 0;
+      for (const t of pool) { if (tasks.length >= 3 || (tasks.length === 2 && min + t.min > 12)) break; tasks.push(t); min += t.min; }
+      return { tasks, min };
+    };
+    const cand = [];
+    for (const [cell, c] of Object.entries(cs)) {
+      const [unit, comp] = cell.split('|');
+      if (!(c.state === 'practise' || (c.state === 'growing' && !(goal && sufficient(goal, comp))))) continue;
+      const mine = ev.filter((e) => e.cell === cell).slice(-LAST), missed = mine.filter((e) => e.r < (e.auto ? 1 : 0.8));
+      const same = rep.find((h) => mine.some((e) => e.task === h.task));
+      if (missed.length < 2 && !same) continue;
+      cand.push({ cell, unit, comp, c, mine, missed, same });
+    }
+    cand.sort((a, b) => (b.c.state === 'practise') - (a.c.state === 'practise') || b.missed.length - a.missed.length || a.c.M - b.c.M || b.c.due - a.c.due || order.get(a.unit) - order.get(b.unit));
+    const reason = (x) => {
+      if (x.same) return { key: 'same', n: x.same.n, task: x.same.task };
+      const marked = hardSteps(d, view).map(([step, ids]) => [step, ids.filter((i) => byId.get(i).unit === x.unit).length]).find((s) => s[1] >= 2);
+      if (marked) return { key: 'step', step: marked[0], n: marked[1] };
+      const wrong = x.mine.filter((e) => e.r === 0).length;
+      if (wrong >= 2) return { key: 'wrong', n: wrong, m: x.mine.length };
+      const low = x.mine.filter((e) => !e.auto && e.r < 0.5).length;
+      if (low >= 2) return { key: 'low', n: low };
+      return { key: 'help', n: x.missed.length, m: x.mine.length };
+    };
+    const top = [];
+    for (const x of cand) {
+      if (top.length >= 3) break;
+      if (top.some((y) => y.unit === x.unit)) continue;
+      const L = links(x.unit, x.comp, x.missed);
+      if (L.tasks.length) top.push({ cell: x.cell, unit: x.unit, comp: x.comp, reason: reason(x), tasks: L.tasks, min: L.min });
+    }
+    return { top };
+  };
+
   // (69.3) difficulty ladders and one task at a time. Both are pure functions of the log, the index and a day; nothing here is stored and no key is new.
   // The tier of a task is 1 Rutiini, 2 Perus, 3 YO-tyyli (index field tier; a task with none is 2). A rung is five tasks of the tier answered right at the
   // first attempt (the log's first-attempt rows of an automatically checked task with the result ok); the ladder only says which tier is next, it locks nothing.
@@ -504,7 +557,7 @@
     }
     return { days: out, ended: false, end: str(e), start: p.start };
   };
-  window.flCoach = { cells, recommend, ladder, nextOne, tierOf, RUNG, compact, evidence, today, COMPS, readSet, writeSet, within, SET_KEY, GOALS, repeated, hardSteps, miniOrder, path, readPath, writePath, trainDays, pathEnd, PATH_KEY, validPath };
+  window.flCoach = { cells, recommend, focus, ladder, nextOne, tierOf, RUNG, compact, evidence, today, COMPS, readSet, writeSet, within, SET_KEY, GOALS, repeated, hardSteps, miniOrder, path, readPath, writePath, trainDays, pathEnd, PATH_KEY, validPath };
 
   // ---- (d) the views ----
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -534,7 +587,8 @@
     try { const o = JSON.parse(localStorage.getItem('ruukkilabra:fy9-koetila')); if (o && o.exams) live = miniOrder(index, st.goal).find((m) => o.exams[m.id] && o.exams[m.id].state === 'run') || null; } catch (e) { /* none */ }
     const res = recommend(index, d, today(), { goal: st.goal, courses: st.courses });
     const items = mine ? mine.items : [], pick = items.find((x) => x.task);
-    const first = pick ? pick.task : !res.diag && res.recs.length ? res.recs[0].task : null;
+    const lead = focus(index, d, today(), { goal: st.goal, courses: st.courses }).top[0];   // work queue 110: when the coach shows the three skills, the button goes to the first task of the first one
+    const first = lead ? lead.tasks[0] : pick ? pick.task : !res.diag && res.recs.length ? res.recs[0].task : null;
     if (!live && !first) return;   // a first visit: the diagnostic stays the main button
     let n = 0, m = 0;
     if (items.length) { n = items.length; m = mine.minutes; } else if (!res.diag && res.recs.length) { n = res.recs.length; m = Math.round(minutes(res.recs) / 5) * 5 || minutes(res.recs); }
@@ -600,12 +654,17 @@
   const showOne = () => {   // 78.2: the one recommendation of the Harjoittele view (nextOne): the topic and level, the minutes, the reason, one main button, Ohita as a quiet one
     if (!one) return;
     const body = one.querySelector('.coach-one-body'), res = nextOne(index, d, t, { goal: st.goal, courses: st.courses, skip: skipped });
+    const top = res.diag ? [] : focus(index, d, t, { goal: st.goal, courses: st.courses }).top;
+    const listed = res.diag || top.length > 0, plain = document.getElementById('coach-one-h');
+    one.classList.toggle('is-focus', top.length > 0); plain.hidden = listed; one.setAttribute('aria-labelledby', listed ? 'coach-focus-h' : 'coach-one-h');
+    if (top.length) { showFocus(body, top); one.hidden = false; return; }
     if (res.diag) {   // no evidence yet: the diagnostic is the one thing to do
       const card = el('div', 'coach-one-card'), go = el('a', 'coach-go', T.diag); go.href = page.dataset.diag || 'fy9-koe.html#testi-ohje';
-      const acts = el('div', 'coach-one-acts'); acts.append(go); card.append(acts);
+      const acts = el('div', 'coach-one-acts'); acts.append(go);
+      const h = el('h2', 'coach-focus-h', T.focus_h3); h.id = 'coach-focus-h'; card.append(h, el('p', 'coach-focus-goal', T.focus_empty), acts);
       body.replaceChildren(card); one.hidden = false; return;
     }
-    if (!res.rec) { one.hidden = true; body.replaceChildren(); return; }
+    if (!res.rec) { plain.hidden = false; one.hidden = true; body.replaceChildren(); return; }
     const r = res.rec, tk = r.task;
     const head = el('p', 'coach-one-head'), lab = el('span', 'coach-one-label', unitLabel(tk.unit) + ' · ' + T['tier_' + tierOf(tk)]);
     head.append(lab, el('span', 'coach-min', fmt(T.min, { n: tk.min })));
@@ -618,6 +677,37 @@
     card.append(acts);
     body.replaceChildren(card);
     one.hidden = false;
+  };
+  // work queue 110: the list of the skills to start from, in place of the one card; the first row is open and holds the one main button
+  const shown = (x) => {   // in this list only, a starting-level task is named by what it is about: "Lähtötaso 3: hissi pysähtyy" -> "Hissi pysähtyy"
+    if (!/#lt-\d+$/.test(x.id)) return named(x);
+    const s = x.title.replace(/^[^:]{0,40}?\d+\s*:\s*/, '');
+    return s ? s[0].toUpperCase() + s.slice(1) : x.title;
+  };
+  const skillName = (s) => ((T.heat_unit || {})[s.unit] || unitLabel(s.unit)) + ': ' + String((T.heat_comp || {})[s.comp] || s.comp).toLowerCase();
+  const why = (r) => fmt(T['focus_' + r.key], { n: r.n, m: r.m, step: (T.steps || {})[r.step] || r.step, task: r.task ? shown(taskById(r.task)) : '' });
+  const taskById = (id) => index.tasks.find((x) => x.id === id);
+  const showFocus = (body, top) => {
+    const card = el('div', 'coach-one-card coach-focus'), h = el('h2', 'coach-focus-h', T['focus_h' + top.length]); h.id = 'coach-focus-h';
+    const goal = el('p', 'coach-focus-goal', st.goal ? T['focus_goal_' + st.goal] + ' ' : ''), set_ = el('a', '', st.goal ? T.path_change : T.focus_set_goal);
+    set_.href = '#asetukset'; goal.append(set_);
+    const rows = el('ol', 'coach-focus-rows');
+    top.forEach((s, i) => {
+      const li = el('li'), det = el('details'), sum = el('summary'), u = index.units.find((x) => x.id === s.unit), tasks = el('ol', 'coach-focus-tasks');
+      det.open = i === 0;
+      sum.append(el('span', 'coach-focus-name', (i + 1) + '. ' + skillName(s)), el('span', 'coach-focus-why', why(s.reason)),
+        el('span', 'coach-focus-meta', (u && u.n ? fmt(T.chapter, { n: u.n }) + ' · ' : '') + fmt(T.min, { n: s.min })));
+      for (const x of s.tasks) { const q = el('li'), a = el('a', '', shown(x)); a.href = x.href; q.append(a, el('span', 'coach-min', fmt(T.min, { n: x.min }))); tasks.append(q); }
+      det.append(sum, tasks);
+      if (i === 0) { const go = el('a', 'coach-go', T.one_start); go.href = s.tasks[0].href; det.append(go); }
+      li.append(det); rows.append(li);
+    });
+    card.append(h, goal, rows);
+    if (top.length < 3) {   // fewer than three: the coach's one recommendation stays as a quiet row
+      const rec = nextOne(index, d, t, { goal: st.goal, courses: st.courses, skip: top.flatMap((s) => s.tasks.map((x) => x.id)) }).rec;
+      if (rec) { const p = el('p', 'coach-focus-next', T.focus_next + ' '), a = el('a', '', shown(rec.task)); a.href = rec.task.href; p.append(a, document.createTextNode(' · ' + fmt(T.min, { n: rec.task.min }))); card.append(p); }
+    }
+    body.replaceChildren(card);
   };
   // (69.3) the difficulty ladder of one topic: three tiers, a rung is five right at the first attempt; every tier can be opened at any time
   let ladderUnit = null;
