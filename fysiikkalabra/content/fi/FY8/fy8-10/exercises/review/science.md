@@ -1,17 +1,18 @@
 VERDICT: FAIL
-CONTENT-HASH: 97d844b9842e0829
+CONTENT-HASH: 337114b42ff3d4df
 
 ## Blocking
-- exercises/solutions.md:410 (L2-07) — class A: "Sekä kevyemmillä että raskaammilla ytimillä arvo on pienempi, joten raudalla nukleonit ovat lähes yhtä tiiviisti sidottuja kuin nikkeli-62:ssa." Nickel-62 is heavier than iron-56 and has the larger value, as the sentence before says, so the claim is false and contradicts it — "Selvästi kevyemmillä ja selvästi raskaammilla ytimillä arvo on pienempi, ja raudalla nukleonit ovat lähes yhtä tiiviisti sidottuja kuin nikkeli-62:ssa."
+- exercises/exercises.json:277 (L2-07, feedback of the option on chemical stability) — A: "Raudan ytimiä voidaan muuttaa ydinreaktioissa, mutta se vaatisi energiaa, ei vapauttaisi sitä." is false of iron's nuclear reactions in general and contradicts the same task: its right option's feedback and solution say that reactions with other nuclei can release energy (Fe-56 + He-4 → Ni-60, 6.3 MeV). Not in the diff; the earlier rounds missed it — "Raudan ytimiä voidaan muuttaa ydinreaktioissa. Rautaydinten yhdistäminen toisiinsa tai halkaiseminen vaatisi kuitenkin energiaa."
 
 ## Polish
+- exercises/exercises.json:113 (L1-08) — "Rauta ja nikkeli ovat siksi kuvaajan huipulla": the task now says nickel-62 is highest and iron-56 almost equal — "at or very near the peak".
+- exercises/solutions.md, L2-07 principle — energy per nucleon decides when protons and neutrons do not change into one another, as the lesson says — add the condition.
 
 ## Checked
-- Delta review: only the diff judged; unchanged tasks stand on the earlier PASS.
-- L1-05: 2,225/931,5 = 2,3886 · 10⁻³ u, so 2,389; answers.py and the stored key agree.
-- L1-08, L2-01 and L2-07 texts: nickel-62 8,795 MeV is the maximum and iron-56 8,790 MeV almost equal; right.
-- L2-05: U-238 mass defect 1,934203 u; right.
-- L3-04: 173,279 and 173,277 MeV; right.
-- L1-09: 0,002388183 u, 2,2246 MeV; L2-09: 238 · 7,6 = 1809, given as 1,8 · 10³ MeV; right.
-- L3-06: reading errors of 0,1 MeV give 0,7–1,1 MeV per nucleon, so 165–259 MeV; the tolerance 0,25 accepts 159–264 MeV and fits.
+- Round 2 delta review. The earlier Blocking item (L2-07: lighter and heavier nuclei) is fixed: "clearly lighter and clearly heavier" is right; own values Ni-62 8.7946, Fe-56 8.7904 MeV.
+- L1-05: 2.225 / 931.5 = 2.3886 · 10⁻³ u, 2.389; text, key, solution and answers.py agree.
+- L2-05: U-238 mass defect 1.934203 u with the table's 238.050787 u; 7.570 MeV.
+- L3-04: a) 173.279, b) 173.277 MeV, c) 7.11 · 10¹⁰ J. L1-09: 0.002388183 u, 2.2246 MeV.
+- L3-06: 211.5 MeV; 0.7–1.1 MeV gives 164–259 MeV, tolerance 25 % gives 159–264 MeV: fits. 238 · 7.6 MeV ≈ 1.8 · 10³ MeV.
+- Fe-56 + He-4 → Ni-60: 6.29 MeV. One correct option in L1-08 and L2-07.
 - Hash the same at start and end.

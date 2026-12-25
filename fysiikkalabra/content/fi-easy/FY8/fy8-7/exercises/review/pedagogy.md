@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 10340fc68736d39c
+CONTENT-HASH: 2ceef66be2223393
 
-Round: 1
+Round: 2
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY8/fy8-7/exercises/solutions.md:37 (L1-02) — the sentence "Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella." is printed twice, and the reason for three figures is gone. — "**Vastaus:** $0{,}800\,\text{eV}$. Vastauksessa on kolme merkitsevää numeroa, koska aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella."
 
 ## Checked
-- Delta: coherence statement, L2-06 reworded without "fotonivuo", L1 and L3 solution edits; the rest is clear and consistent with the task.
+- Delta: tolerance 0.027 accepts about 1.806–1.905 J (1.86 and 1.9 J pass) and rejects 1.8 J, which now agrees with the solution's statement that 1.8 J is not enough.
+- L1-02: the duplicated sentence is gone and the reason for three figures reads clearly.

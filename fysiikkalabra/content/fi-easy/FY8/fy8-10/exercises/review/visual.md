@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4cc56bc8d538aada
+CONTENT-HASH: 6de93b6080e4c226
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md 10-23 Järkevyys (unchanged) — a boxed formula sits between "(" and ")" and breaks the sentence — keep the product inline.
-- [Minor] solutions.md 10-14 Sijoitus (only one digit changed) — eight nuclides run in one paragraph, hard to follow at 390 px — put them in a small table.
+(none)
 
 ## Checked
-- open-exercises L1, L2, L3 1280 (sheets): 10-5, 10-16, 10-23, 10-25 changes visible, no clipping.
-- Own 390 px captures from preview/fi-easy of core tasks 10-8 and 10-14 with solutions open.
+- delta: own 390 px capture from preview of task 10-16 with answer and solution open; reworded model answer renders, no clipping.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

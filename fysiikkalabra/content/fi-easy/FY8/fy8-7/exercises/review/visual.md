@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 10340fc68736d39c
+VERDICT: PASS
+CONTENT-HASH: 2ceef66be2223393
 
 ## Blocking
-- [Major] solutions.md fy8-7-L1-02 (task 7-2), Vastaus — "Vastauksessa on kolme merkitsevää numeroa. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella." — the sentence is printed twice (visible in open-exercises-1280-3) — keep it once: "Vastauksessa on kolme merkitsevää numeroa. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella."
+(none)
 
 ## Polish
-- [Minor] solutions.md 7-16 Kysytty — "suurimman ja pienimmän fotonimäärän sekunnissa $\tfrac{N}{t}$ suhde" is heavy — "kuinka moninkertainen suurin fotonimäärä sekunnissa $\tfrac{N}{t}$ on pienimpään verrattuna".
+- [Minor] solutions.md 7-16 Kysytty — "suurimman ja pienimmän fotonimäärän sekunnissa $\tfrac{N}{t}$ suhde" is heavy — "kuinka moninkertainen suurin fotonien määrä sekunnissa on pienimpään verrattuna".
+- [Minor] exercises.json 7-16 a) at 390 px — "(" is left at a line end before $h = …$ — put the constants in their own sentence: "Käytä arvoja $h = …$ ja $c = …$."
 
 ## Checked
-- open-exercises-1280-1..11 (sheet), -3 full size; L2-1280-1 full size, L2-2..10 (sheet); L3-1280-1..11 (sheet).
-- 7-2, 7-9, 7-16, 7-19, 7-22, 7-23 changes seen; tolerance change has no visible text.
+- earlier duplicated sentence (7-2) fixed. Own 390 px captures from preview/fi-easy, solutions open: 7-2, 7-16, 7-9, L3-01, L3-04, L3-05.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

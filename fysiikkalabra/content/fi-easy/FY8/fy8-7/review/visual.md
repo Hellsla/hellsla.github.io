@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 69dcf0d24c1119a8
+CONTENT-HASH: b1b50ab5e1de0762
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md, Populaatioinversio — two consecutive paragraphs introduce a "yksinkertainen malli" ("Tässä luvussa käytetään yksinkertaista mallia" / "Ajatellaan yksinkertaista mallia"), which can read as the same model — open the second with "Ajatellaan nyt mallia, jossa on vain kaksi erillistä energiatasoa."
+(none)
 
 ## Checked
-- batch delta review: sim-390, fig-row-1280, open-ennusta-1280-1/-2, theory-1280-2, stage-selita-390-3/-4, fig-9-390, fig-10-390.
+- delta: reworded He–Ne caption at 390 px (stage-selita-390-5); layout around it intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

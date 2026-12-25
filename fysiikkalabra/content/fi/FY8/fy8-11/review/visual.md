@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 157f227b8b673d26
+CONTENT-HASH: 27dfd8534896421b
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 157f227b8b673d26
 (none)
 
 ## Checked
-batch delta review: fig-1…8 and 11-390, sim-390, fig-row-1280, stage-selita-390-3…5 (vety-ytimiin, reactor paragraph); feedback wording judged from the diff.
+- batch delta review: contact-1 (sim, figures), stage-selita-390-1, fig-row-1280 (reworded energy sentence renders well).

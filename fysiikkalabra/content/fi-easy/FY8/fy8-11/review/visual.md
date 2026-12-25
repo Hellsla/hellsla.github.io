@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f95e21acdd645cb3
+CONTENT-HASH: 319e390dcf7b7da6
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md, Ydinajatus — "Joskus protonit ja neutronit eivät muutu toisikseen. Silloin …" — "Joskus" sounds like chance — "Joissakin ydinreaktioissa protonit ja neutronit eivät muutu toisikseen. Silloin …".
 
 ## Checked
-- batch delta review: fig-row-1280, fig-2-390, fig-11-390, sim-390, open-ennusta-1280-1, theory-1280-3; the changed aria-label and exit-ticket wording read in the diff.
+- batch delta review: contact-1 (sim, figures), stage-selita-390-1, fig-row-1280.

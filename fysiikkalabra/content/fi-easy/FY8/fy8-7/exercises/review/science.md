@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 10340fc68736d39c
+CONTENT-HASH: 2ceef66be2223393
 
 ## Blocking
 
-
 ## Polish
-- solutions.md:37 (L1-02) — "Aallonpituus 1550 nm on annettu vähintään kolmella." stands twice — delete one.
 
 ## Checked
-- Delta review; every hunk read in its context. Hash the same at start and end.
-- L2-06 recomputed: 2,039, 1,571, 1,636 and 1,973 ·10¹⁶ 1/s, order A, D, C, B, ratio 1,298. The new wording "fotonien määrä sekunnissa" says the same as before and part c) asks one clear ratio.
-- L1-02: 0,800 eV.
-- L3-01: the limit 1,81 J is rounded up to 1,9 J; 1,8 J is indeed under the limit.
-- Pump and laser photon energies 2,0353 and 1,8565 ·10⁻¹⁹ J, difference 1,788·10⁻²⁰ J: right.
-- L3 slope task: two figures because the points scatter: a right reason.
-- Coherence statement agrees with the lesson.
-- Every stored numeric answer agrees with answers.py within its tolerance.
+- Round 2 delta review: only the diff judged.
+- L3-01: own limit 1.8059 J. Tolerance 0.027 accepts 1.805–1.905 J, so 1.9 and 1.81 J pass and 1.8 J, which is under the limit, no longer does; the page's half-unit rule (0.05 J) does not let it in either.
+- L1-02: the doubled sentence is gone; 0.800 eV and its three figures are right.
+- answers.py run: 1.855, as the key. Hash the same at start and end.

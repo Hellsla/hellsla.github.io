@@ -1,12 +1,12 @@
-VERDICT: FAIL
-CONTENT-HASH: a4af25c9638c36a1
+VERDICT: PASS
+CONTENT-HASH: 6435ebb517df6d2d
 
-Round: 1
+Round: 2
 
 ## Blocking
-- content/fi-easy/FY8/fy8-12/inquiry.json:68 (valinta "Beeta- ja gammasäteilyn") — palaute alkaa rikkinäisellä lauseella "Mallissa käy toisin eli osoittavat sen vääräksi.", jota S2-opiskelija ei voi ymmärtää. — "Mallissa käy toisin."
 
 ## Polish
+- content/fi-easy/FY8/fy8-12/lesson.md:189 — "kapeaa säteilykeilaa, jossa sironneita fotoneita ..." uses two words not yet explained — "kapeaa sädettä. Siinä mittariin ei juuri osu sironneita eli suuntaa muuttaneita fotoneita."
 
 ## Checked
-- batch delta review: inquiry and lesson diff; figures 3 and 7 at 390 px are legible and labelled, colour not alone; other changed sentences are clear and consistent.
+- batch delta review: the round 1 blocking sentence is fixed ("Mallissa käy toisin."); feedback wording and the narrow-beam and photon sentences are clear and consistent.
