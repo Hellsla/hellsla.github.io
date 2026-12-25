@@ -1,17 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: b65028e9a58493a2
+CONTENT-HASH: 8ea9b0ae9aa214e8
 
 ## Blocking
 
 ## Polish
-- inquiry.json check-c2, last option's feedback — temperature 'measures the mean kinetic energy of the particles' is said of a stone and water, while the theory says it only of a gas — say that it describes the strength of the particles' thermal motion.
-- inquiry.json pred-2, option 2 — 'Työntöjen määrä' means the hits on the piston, not the pushes — name the hits.
+- inquiry.json:365 — check-c2, last option's feedback: temperature 'measures' the particles' mean kinetic energy, said of a stone and water; the theory says this only of a gas — say it describes the strength of the particles' thermal motion.
+- inquiry.json:92 — pred-2, option 2: 'Työntöjen määrä' means the hits on the piston; there is one push — name the hits.
+- inquiry.json:293 — siirto: the outside air also pushes the piston in (about 0.4–0.8 J for a 0.5–1 cm² piston, against 6.0 J). The task excludes friction only — add that the work of the outside air is ignored (C, suits the level).
+- inquiry.json:117 — calc: C in ΔT = W/C is never named — name it (0.359 J/K).
+- lessons/FY3/fy3-5/lesson-answers.py — computes only the recap task, not the worked example, siirto, check-2 or exit ticket (all right when recomputed) — add them.
 
 ## Checked
-- Full review. Recomputed: recap 9.0 J; worked example 110 J; gas expansion -30 J; error task 160 J; transfer 5.4 J (mistakes 6.6 and 599.4); check-2 25 J (235 and 5); exit ticket 180 J. The numbers in this language version match the finnish ones (script), and its text was read through.
-- sim.js run in Node with a stubbed p5: insulated slow W = dU = 13.1 J, dT 37 K, T 330 K; insulated fast 19.1 J, 53 K; conducting slow W 12.4 J, Q -12.4 J, T 293 K, p 1.33 p0. All quoted values agree; quasi-static 329 K.
-- Experiments: koe-2 locks the piston speed and varies the walls, koe-1 the reverse; predictions point to the right experiment.
-- Every choice item has one correct option; the feedback follows dU = Q + W with W done on the system.
-- First law is stated with constant kinetic and potential energy; internal energy includes interaction energy; heat is a transfer. No energy 'into heat'.
-- Finnish figure captures viewed (two-ways, energy balance, work sign): directions and signs right.
+- Recomputed: recap 9.0 J; worked example 110 J; expansion -30 J; error task 160 J; siirto 5.4 J (mistakes 6.6, 599.4); check-2 25 J (235, 5); exit ticket 180 J.
+- sim.js run in Node, p5 stubbed: insulated slow W = ΔU = 13.1 J, 36.6 K, 330 K; fast 19.1 J, 53.1 K; conducting slow W 12.4 J, Q -12.4 J, 293 K, 1.33 p0. ΔU = Q + W to rounding error. Quoted values agree.
+- New slow-piston sentence (B 1052) holds: over random starts mean W is 13.2 J at the model's slow speed, 12.95 J at a quarter of it; quasi-static 12.8 J. Middle 90 % of slow pushes 11.7–14.6 J, so 'about 11–15 J' is fair.
+- Speed ratios 1/53 and 1/3.5 of the mean speed (1/4 of the rms speed): 'about a quarter' fits.
+- koe-2 varies only the walls, koe-1 only the piston speed; the measured keys exist in simState; reveals point to the right experiment.
+- One correct option in each choice item; distractor feedback right.
+- First law carries its kinetic/potential energy condition in theory and formula section; heat is a transfer throughout.
+- Figures viewed in the Finnish captures (same pictures; labels and aria texts read in this version): arrows and signs right.
+- Every number in inquiry.json and exit-ticket.json equals the Finnish one (script); this version's text read in full.
 - Hash the same at the start and the end.

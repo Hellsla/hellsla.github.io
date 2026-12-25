@@ -1,22 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: 25b9db7de7140e9e
+VERDICT: FAIL
+CONTENT-HASH: bdb230c383ba6f71
 
 ## Blocking
-None.
+- content/fi-easy/FY3/fy3-11/lesson.md:19 and :157 (lessons/FY3/fy3-11/figures.py:103, :69; aria-labels via :59, :80) — Both figures name the work done BY the gas `W` (`W = F Δs = pAΔs = pΔV`, `W = pΔV`), while the text beside them says `W_k` = pΔV and `W` = work done ON the gas, `W = -W_k`. A student reading the figure puts +pΔV into ΔU = Q + W, the very error that Find the mistake targets. — Label the gas's work `W_k` in both figures and their aria-labels, in every language, and regenerate.
 
 ## Polish
-- content/fi-easy/FY3/fy3-11/inquiry.json:185 — koe 2 (ennusteen 2 testi ja johtopäätöksen ehto) on suljetussa "Lisää tutkittavaa" -laatikossa ja näyttää valinnaiselta — lisää exp-2:lle "core": true.
-- lessons/FY3/fy3-11/sim.js:206 — tavassa A (myös kokeessa 1) kuvassa näkyy yksi punnus, vaikka teksti sanoo "Kaksi punnusta" — piirrä kaksi erottuvaa punnusta kummassakin tavassa.
-- content/fi-easy/FY3/fy3-11/lesson.md:67 — "Kiertoprosessien teoriaa ei tällä kurssilla käsitellä" sopii huonosti kierroskuvaan ja kokeeseen 2 — "Kiertoprosessia tutkitaan tässä vain yksinkertaisen esimerkin avulla."
-- content/fi-easy/FY3/fy3-11/lesson.md:108 — "Mistä loppu lämpö tulee?" — "Mistä loput lämmöstä tulevat?"
-- content/fi-easy/FY3/fy3-11/lesson.md:167 — kaavan nimi "suorituskyky" poikkeaa termistä — "lämpöpumpun lämpökerroin".
+- content/fi-easy/FY3/fy3-11/lesson.md:232 — "ikiliikkuja" is not explained. — "ikiliikkujana eli koneena, joka tuottaisi energiaa tyhjästä".
+- content/fi-easy/FY3/fy3-11/lesson.md:65 — "Työaine" is not explained. — "Työaine eli turbiinissa kiertävä vesi ja höyry kiertää samaa rataa yhä uudelleen."
+- content/fi-easy/FY3/fy3-11/inquiry.json:12 — The second sentence is a fragment. — "Työ on voima kertaa matka, ja $(s, F)$-kuvaajassa se on pinta-ala (luku *Työ ja energia*)."
 
 ## Checked
-- Full mode: lesson, inquiry and exit ticket in selkosuomi, read in full; exercises not judged.
-- Captures: contact sheets 1–5. Single full-size captures not opened.
-- Simulation run in Playwright on the Finnish preview only.
-- Selkosuomi: short sentences, terms match the glossary.
-- Opening question answered; learning path follows the prerequisites.
-- Prediction 2 is refuted by experiment 2; prediction 1 by the area and Q − ΔU.
-- No answer disclosed before commitment; option feedback repairs the misconceptions.
-- Figures legible at 390 px; worked example staged in seven steps.
+- Path from prerequisites to the opening question's answer; slot goals met.
+- Predictions come before the evidence; experiments can refute the wrong options.
+- Simulation run in the preview (cool-first cycle): picture, graph and readout consistent.
+- No answer disclosed before commitment; feedback repairs the misconceptions.
+- Worked example staged in seven steps; exit ticket tests the core idea.
+- Phone captures of the simulation and theory figures: legible, nothing clipped seen.
+- Exercise set not judged (reviewed apart).
+- Text and inquiry read against the packet; same structure as Finnish.

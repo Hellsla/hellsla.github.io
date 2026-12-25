@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6656191a8b1efdd2
+CONTENT-HASH: 53761fb6b993f134
 
 ## Blocking
 
-
 ## Polish
 
-
 ## Checked
-- Delta (principle lines): example-390-1 (rewritten principle renders, nothing clipped), open-tarkista-1280-2.
-- Changed inquiry solutions: judged from the diff.
+- batch delta review: sim-390, figures 1-5 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash). Re-shot after the mid-review commit added a sentence to the Johtopäätös prompt; new stage-tutki-390 and sim-390 opened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

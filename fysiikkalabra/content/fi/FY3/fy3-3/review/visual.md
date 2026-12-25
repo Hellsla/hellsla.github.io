@@ -1,14 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: 2437b44b64dcf2a7
+VERDICT: FAIL
+CONTENT-HASH: 1ee584481635a9d3
 
 ## Blocking
+- [Major] inquiry.json, Ennuste 2 prompt (edited string) — "2,0 dm³:stä 1,0 dm³:iin" is plain text beside LaTeX "$300\,\text{K}$:ssä" — house rule: no plain quantity in edited text (inconsistent typography) — write "$2{,}0\,\text{dm}^3$:stä $1{,}0\,\text{dm}^3$:iin".
 
 ## Polish
-- [Minor] check 4, "Taulukko ja ekstrapolointi" (open-tarkista-1280-2, untouched text) — "1,0 dm³" is plain text beside KaTeX quantities — "$1{,}0\,\text{dm}^3$".
 
 ## Checked
-- Delta: contact-1, contact-2 (Ennuste 3 choices with the renamed speakers, shuffled order, sim, theory), open-tarkista-1280-2 and -3 for surrounding layout.
-- "Etsi virhe" is collapsed in the captures: the shortened choice and the removed option judged from source; no other text refers to the swapped names.
+- batch delta review: sim-390, figures 1-4, 6 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

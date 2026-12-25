@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6096df8ec139ba33
+CONTENT-HASH: 5a1d7d89cd2c858f
 
 ## Blocking
 
 ## Polish
+- [Minor] inquiry.json, exp question — "Katso johtavan seinän simulaation lukemia" is awkward — "Katso simulaation lukemia ja pylväitä johtavilla seinillä, kun …".
+- [Minor] for science: the johtopäätös model says the fast piston moves at "noin neljäsosalla" of particle speed; Laskennan selitys says "noin 3,5 kertaa hitaammin" — align the two.
 
 ## Checked
-- Delta: fig-2-390, fig-4-390, theory-1280-1 and -2; stage-tutki-390-1 to -3 (reordered Koe 1/Koe 2); open-ennusta-1280-1; open-tarkista-1280-2, -3; stage-tarkista-390-2.
-- Optional numeric task (new 35 J / 25 J) is collapsed in the captures: judged from source. No stale experiment numbers in inquiry.json.
+- batch delta review: sim-390, figures 1-4 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

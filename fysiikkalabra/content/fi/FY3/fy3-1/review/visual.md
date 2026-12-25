@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 94f829d48c3c04a2
+CONTENT-HASH: ec848e16bbf54f0f
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, fy3-1-sim-390 — at small weights the red arrow is barely visible beside "G" — outline it, keeping the length honest.
 
 ## Checked
-- Delta: sim-390, exp-exp-1-390-1 (new intro), stage-tutki-390-1, example-390-1.
-- Captures are stamped d62c7e1a3bf15876. The content changed during this review (b32de680df: howto limit 70 N to 20 N, the only fi change); that line is in the collapsed Käyttöohje, shown in no capture, and was judged from the diff. preview/fy3-1.html still says 70 N, so no recapture (no build). Contact sheets not opened.
+- batch delta review: sim-390, figures 1-4 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

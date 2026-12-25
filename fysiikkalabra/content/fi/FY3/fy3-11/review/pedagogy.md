@@ -1,21 +1,18 @@
-VERDICT: PASS
-CONTENT-HASH: de6b4d14ecd8333d
+VERDICT: FAIL
+CONTENT-HASH: deccead06dc68024
 
 ## Blocking
-None.
+- content/fi/FY3/fy3-11/lesson.md:19 and :155 (lessons/FY3/fy3-11/figures.py:103, :69; aria-labels via :59, :80) — Both figures name the work done BY the gas `W` (`W = F Δs = pAΔs = pΔV`, `W = pΔV`), while the text beside them says `W_k` = pΔV and `W` = work done ON the gas, `W = -W_k`. A student reading the figure puts +pΔV into ΔU = Q + W, the very error that Find the mistake targets. — Label the gas's work `W_k` in both figures and their aria-labels, in every language, and regenerate.
 
 ## Polish
-- content/fi/FY3/fy3-11/inquiry.json:181 — koe 2 (ennusteen 2 testi ja johtopäätöksen ehto) on suljetussa "Lisää tutkittavaa" -laatikossa, joten sen voi ohittaa valinnaisena — lisää exp-2:lle "core": true.
-- lessons/FY3/fy3-11/sim.js:206 — tavassa A (myös kokeessa 1) kuvassa näkyy yksi punnus, vaikka teksti sanoo "kaksi punnusta" — piirrä kaksi erottuvaa punnusta kummassakin tavassa.
-- content/fi/FY3/fy3-11/lesson.md:65 — "Kiertoprosessien teoriaa ei tällä kurssilla käsitellä" on ristiriidassa kierroskuvan, kokeen 2 ja YO-viittausten kanssa — "Kiertoprosessia tarkastellaan tässä vain yksinkertaisen esimerkin avulla."
-- content/fi/FY3/fy3-11/inquiry.json:315 — "suunnittele" (kahden tuntemattoman yhtälöpari) on ydinpolulla ja raskas yhdelle tunnille — harkitse "optional": true.
-- content/fi/FY3/fy3-11/lesson.md:165 — kaavan nimi "suorituskyky" poikkeaa termistä — "lämpöpumpun lämpökerroin".
+- content/fi/FY3/fy3-11/inquiry.json:329 — This required design task needs two simultaneous equations, a heavy step for a one-hour core path. — Consider `"optional": true`.
+- content/fi/FY3/fy3-11/inquiry.json:404 — "paineistettua typpeä ... paineessa" says the same twice. — "Teräksisessä kaasupullossa on typpeä $20\,\text{MPa}$:n paineessa."
 
 ## Checked
-- Full mode: lesson, inquiry, exit ticket and sim spec from the packet, read in full; exercises not judged.
-- Captures: contact sheets 1, 2, 3, 5; sim 390; lab 1280; Tutki 390 (1–2); exp-2 390; theory 1280 (1–2); open Tarkista 1280 (part 1). Other captures not opened.
-- Sim run in Playwright: full cycle B (W = 100 J, Q1 = 650 J, Q2 = 550 J), pictures and readout make sense.
-- Opening question answered; learning path follows the prerequisites; slot goals met.
-- Prediction 2 is refuted by experiment 2; prediction 1 by the area and Q − ΔU.
-- No answer disclosed before commitment; option feedback repairs the misconceptions.
-- Figures legible at 390 px; worked example staged in seven steps.
+- Path from prerequisites to the opening question's answer; slot goals met.
+- Predictions come before the evidence; experiments can refute the wrong options.
+- Simulation run in the preview (cool-first cycle): picture, graph and readout consistent.
+- No answer disclosed before commitment; feedback repairs the misconceptions.
+- Worked example staged in seven steps; exit ticket tests the core idea.
+- Phone captures of the simulation and theory figures: legible, nothing clipped seen.
+- Exercise set not judged (reviewed apart).

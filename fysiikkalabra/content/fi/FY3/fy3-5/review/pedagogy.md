@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6096df8ec139ba33
+CONTENT-HASH: 5a1d7d89cd2c858f
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi/FY3/fy3-5/lesson.md:10 — the first Ydinajatus paragraph is a long block on a phone — split before "Lämpötila ja sisäenergia eivät silti ole sama asia".
+- content/fi/FY3/fy3-5/inquiry.json:216 — Johtopäätös (the core conclusion) sits in the closed box "Lisää tutkittavaa" with Koe 2, so a student on the core path may never write it — show it (`"core": true`) and let its core questions rest on Koe 1, the speed question as an extra.
+- content/fi/FY3/fy3-5/lesson.md:10 — the first Ydinajatus paragraph is about 130 words with several ideas — start a new paragraph at "Lämpötila kuvaa hiukkasten lämpöliikkeen…".
+- content/fi/FY3/fy3-5/inquiry.json:89 — "Työntöjen määrä" means the number of pushes, but the option is about hits — "Osumien määrä: …".
+- content/fi/FY3/fy3-5/inquiry.json:186 — "paina *Kirjaa mittaus*", while the button shown reads "Kirjaa" — "paina *Kirjaa*".
+- content/fi/FY3/fy3-5/inquiry.json:113 — "Laskennan selitys" and "Mallin oletukset" (closed) state the outcome of Koe 2 (faster push: more work) and the model temperature before the student has measured — describe the mechanism without the result.
 
 ## Checked
-- Opening question (where the energy comes from and goes) is held back until prediction and experiments; theory and example answer it.
-- Koe 1 (walls only) can refute the pressure and concentrated-heat explanations; Koe 2 (speed only) separates speed from work.
-- Variables locked correctly; conducting-wall run returns to 293 K within a few seconds of the push ending.
-- Sim legible at 390 px; bars labelled Q, W, ΔU and text gives the same values.
-- Theory figures sit with their paragraphs and are legible; sign convention carries labels, not colour alone.
-- Example staged in seven steps and followable.
-- Checks use misconception-based distractors; explain criteria observable; exit ticket tests signs and isolated system.
-- Core path fits one lesson; secondary experiment and tasks are folded or optional.
+- Opening question is answered (theory, reflect, check-1); content stays within the slot.
+- Predictions precede evidence; Koe 1 (walls) can refute the pressure and "condensed heat" explanations.
+- Ran the sim: slow 13,1 J / 330 K, fast 19,1 J / 346 K, conducting walls Q ≈ −W and T back near 293 K within seconds, matching the feedback.
+- One variable changes per experiment; the fast piston's exaggeration is stated.
+- Theory figures sit by their text and are legible at 390 and 1280 px.
+- Worked example staged in seven steps.
+- siirto and check solutions complete; hints progressive; exit ticket tests the core idea.
+- Phone captures: nothing clipped; controls and readout understandable.

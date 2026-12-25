@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 0bb1f00c2b501591
+CONTENT-HASH: c76525365b37ea3a
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:107 — "a force meter measures it regardless of what is under the meter" holds when the meter is held still — add that (repeated from the previous report).
+- inquiry.json:107 — "a force meter measures it regardless of what is under the meter" holds when the meter is held still (in free fall it reads zero, as the ISS caption implies) — "a force meter held still measures it …" (repeated from the previous report).
+- inquiry.json:367 — the scale reads the bottle and the water together, but the right option gives all $1.5\,\text{kg}$ to the water — "The mass of the bottle of water" in the options, or say that the bottle's own mass is negligible.
+- lesson.md:33 — the aria-label calls the points "measurement points", but they are the text's example values — "points".
+- lessons/FY3/fy3-1/sim.js:65 — the readout gives Jupiter's g as 24.80, one figure more than the table's 24.8 — show the value with the table's decimals.
 
 ## Checked
-- Delta review: read the packet, the changed `howto` and exp-1 `intro` with their neighbours, the formula section and most of sim.js. The rest of the lesson was not reread, and its unchanged exercises and checks were not recomputed.
-- The lesson was edited during this review: the packet's version said 70 N in `howto`, which was wrong; the version judged here says 20 N. That number is the only difference between the two (git diff), so the review was redone for it alone.
-- "Below 20 N not to scale" is right: only the 3 px floor (sim.js:112) breaks the proportion, at 3 · 750 N/110 = 20.5 N. Drawn lengths in the browser: 16.2 N → 3.00 px (floor), 22.3 N → 3.26 px, 37.1 N → 5.44 px, 98.1 N → 14.39 px, 744 N → 109.12 px; from 22.3 N up all 0.1467 px/N.
-- Simulation run on the built Finnish page (its sim.js is identical to the lesson's; the languages share it) at 12 settings, 1–30 kg on all four bodies: G = mg right at all of them.
-- "The bar height does not change": true; bars stay 14.4, 32.9, 87.0 and 220 px at every mass, because the scale is m · 24.8 m/s².
-- "Read the weight above the bar": each bar has its value above it (98.1 N at 10 kg on Earth in the capture).
-- exp-1 still locks the body, varies the mass and records G; 10, 20 and 30 kg lie on the slider.
-- Force meter figure's new alt text (G on the left, 2G on the right, twice as long) agrees with the figure.
-- Hash the same before and after writing this final version.
+- Every number of the theory, worked example, options, feedback, mistakes, hints, numeric solutions and exit ticket recomputed in one script with own formulas: all agree ($72.67\,\text{N}$, $8.8\,\text{m/s}^2$, $1177.2$ and $445.2\,\text{N}$ among them).
+- Each choice task has exactly one right option; the distractors are wrong for the reason the feedback gives.
+- Built page of this language run in the browser at 24 settings (1, 2, 5, 10, 20, 30 kg on all four bodies): G = mg, stretch, arrow and bars right at every one, no page error.
+- Arrow after the code change: total length still proportional to G; only the 3 px floor breaks it, below 20.5 N, as `howto` says (20 N).
+- exp-1 locks the body, exp-2 the mass; the recorded keys G, m and g exist in `simState`.
+- Graphs checked from their coordinates: the three points and the line of (F, x), and the Moon, Mars, Earth and Jupiter lines, are to scale.
+- Force meter figure: 2x and 2G are twice x and G. Backpack picture: extensions 1 : 6 when the unloaded spring is about 40 px of the 1000 px picture.
+- Scope: force as a measure of interaction only; the link to $g$ as an acceleration is pointed to FY4, not used.
+- Simplifications kept (C): "amount of matter" for mass, constant g at the surface, Jupiter's cloud-top level.
+- Hash the same at the start and at the end.
