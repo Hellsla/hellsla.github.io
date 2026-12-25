@@ -112,7 +112,7 @@ def body(T, mods, up=""):
         code, tiles = esc(m["code"]), ""
         for n, title, cid in m["tiles"]:
             theme, theme_title = m["themes"].get(cid, ("", ""))
-            words = search_words(T.lang, cid, (title, m["code"], m["title"], theme_title))
+            words = search_words(getattr(T, "lang", "fi"), cid, (title, m["code"], m["title"], theme_title))
             tiles += cardgrid.card(esc(T("site.chapter_n", n=n)), esc(title), f"{cid}.html#{ANCHOR}", svg=picture(T, cid, title, up), cls=" bank-item",
                                    attrs=f' data-topic="{code}" data-module="{code}" data-theme="{esc(theme)}" data-words="{esc(words)}"')
         secs += (f'<section class="kaava-moduuli sim-moduuli" id="{code}" data-topic-label="{code}" aria-labelledby="h-{code}">'

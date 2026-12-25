@@ -711,7 +711,7 @@ jobs:
       - name: the motion frames of a simulation in the reviewers' captures (sim_motion.py, screenshot.py; work queue 93, B 445)
         run: python scripts/test_sim_motion.py
       - name: the simulation measurements on a phone and the panel swap button (scripts/sim_mobile.py, sim-embed.js flSimPanels; work queue 53.2)
-        run: python scripts/test_sim_mobile.py && python scripts/test_sim_panel.py
+        run: python scripts/test_sim_mobile.py && python scripts/test_sim_panel.py && python scripts/test_sim_yhteiset.py   # test_sim_yhteiset.py (111.5): library filter, general CSV, demo mode
       - name: simulations on a phone, report only, never fails on a finding (scripts/sim_mobile.py; the plan's 12 pages; blocking is work queue 53.8)
         run: python scripts/sim_mobile.py fy4-13 fy6-14 fy6-9 fy8-3 fy6-13 fy7-4 fy5-7 fy6-12 fy5-9 fy6-5 fy6-6 fy1-2 --langs fi,en,fi-easy --jobs 2
       - name: the FY9 recognition chart in two layouts from the same rows, one column under 1024 px and in print, two from 1024 px (work queue 60, B 274 and B 279)
