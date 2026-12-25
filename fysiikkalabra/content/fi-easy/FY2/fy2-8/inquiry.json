@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe: kasvihuonekaasujen määrä",
-      "intro": "Testaa ennuste 1. Muuta kasvihuonekaasujen määrää ja kirjaa jokainen taso: ei kasvihuonekaasuja, esiteollinen, 2020-luvun alun ja kaksinkertainen hiilidioksidi. Tason $0\\,\\text{ppm}$ ilmakehästä on poistettu myös vesihöyry ja metaani. Odota jokaisella tasolla, kunnes lämpömittari on asettunut. Katso, mitä lämpösäteilylle tapahtuu ilmakehässä.",
+      "intro": "Vertaa ennustettasi 1 lähdearvoihin. Simulaatio ei laske lämpötiloja. Ne on annettu sille valmiina (lähteet: *Mallin oletukset*). Kuva näyttää, mitä lämpösäteilylle tapahtuu. Muuta kasvihuonekaasujen määrää ja kirjaa jokainen taso: ei kasvihuonekaasuja, esiteollinen, 2020-luvun alun ja kaksinkertainen hiilidioksidi. Tason $0\\,\\text{ppm}$ ilmakehästä on poistettu myös vesihöyry ja metaani. Odota jokaisella tasolla, kunnes lämpömittari on asettunut. Katso, mitä lämpösäteilylle tapahtuu ilmakehässä.",
       "initial": {
         "co2": "420"
       },

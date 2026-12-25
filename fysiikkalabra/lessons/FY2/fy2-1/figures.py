@@ -156,7 +156,7 @@ def _skater(f, x, y, ang, s=0.66):
             f'<rect x="-17" y="-9" width="34" height="4.2" rx="2.1" fill="{SAND}" stroke="{GRAIN}" stroke-width="1.5"/>'
             f'<circle cx="-10" cy="-3.4" r="3.4" fill="{INK}"/><circle cx="10" cy="-3.4" r="3.4" fill="{INK}"/>'
             f'<path d="M-8,-9.5 L-4,-19 L1,-28 M9,-9.5 L7,-19 L1,-28" fill="none" stroke="{IRON}" stroke-width="4.4"/>'
-            f'<path d="M1,-28 L4,-44" fill="none" stroke="{POT}" stroke-width="7"/>'
+            f'<path d="M1,-28 L4,-44" fill="none" stroke="{COLD}" stroke-width="7"/>'
             f'<path d="M4,-41 L-6,-34 M4,-41 L14,-36" fill="none" stroke="{SAND_DARK}" stroke-width="3.2"/>'
             f'<circle cx="6" cy="-51" r="6.4" fill="{SAND_DARK}"/>'
             f'<path d="M-0.4,-52 A6.4,6.4 0 0 1 12.4,-52 Z" fill="{INK}"/></g>')

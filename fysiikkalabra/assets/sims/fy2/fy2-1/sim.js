@@ -250,6 +250,8 @@ new p5((p) => {
     const rows = [[COL.p, __('e_p'), 70], [COL.k, __('e_k'), 110], [COL.th, __('e_lampo'), 150]];
     for (const [col, s, ly] of rows) {
       p.stroke(...COL.ink); p.strokeWeight(1.5); p.fill(...col); p.rect(BR.bx + BR.bw + 12, ly - 6, 12, 12);
+      if (col === COL.th) { const lx = BR.bx + BR.bw + 12; c.save(); c.beginPath(); c.rect(lx, ly - 6, 12, 12); c.clip(); c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineWidth = 2;
+        for (let d = -12; d < 12; d += 5) { c.beginPath(); c.moveTo(lx + d, ly + 6); c.lineTo(lx + d + 12, ly - 6); c.stroke(); } c.restore(); }
       lab(s, BR.bx + BR.bw + 30, ly + fh * 0.36, 'l', fh, COL.ink);
     }
     lab(__('kokonais', { e: tj(Etot) }), BR.ax + 10, BR.y0 + 10 + fh, 'l', fh, COL.ink);
@@ -273,12 +275,18 @@ new p5((p) => {
       p.endShape(p.CLOSE);
     };
     band(() => 0, (q) => q.Eth, COL.th); band((q) => q.Eth, (q) => q.Eth + q.Ek, COL.k); band((q) => q.Eth + q.Ek, (q) => q.Eth + q.Ek + q.Ep, COL.p);
-    const edge = (hi, col) => {                                      // a crisp upper edge on each band, in a darker tone of its own colour
+    if (pts.length > 1) {                                            // thermal energy is hatched here as in the bar: colour alone never names it
+      c.save(); c.beginPath(); c.moveTo(X(0), CH.y0); pts.forEach((i) => c.lineTo(X(i * DT), Y(at(i).Eth))); c.lineTo(X(pts[pts.length - 1] * DT), CH.y0); c.closePath(); c.clip();
+      c.strokeStyle = 'rgba(255,255,255,0.55)'; c.lineWidth = 2;
+      for (let d = CH.x0 - CH.h; d < CH.x1; d += 7) { c.beginPath(); c.moveTo(d, CH.y0); c.lineTo(d + CH.h, CH.y0 - CH.h); c.stroke(); }
+      c.restore();
+    }
+    const edge = (hi) => {                                           // a dark line between the bands, so neighbours differ by more than colour
       if (pts.length < 2) return;
-      p.noFill(); p.stroke(col[0] * 0.72, col[1] * 0.72, col[2] * 0.72, 200); p.strokeWeight(1.2); p.strokeJoin(p.ROUND); p.beginShape();
+      p.noFill(); p.stroke(...COL.ink); p.strokeWeight(1.5); p.strokeJoin(p.ROUND); p.beginShape();
       pts.forEach((i) => { const q = at(i); p.vertex(X(i * DT), Y(hi(q))); }); p.endShape();
     };
-    edge((q) => q.Eth, COL.th); edge((q) => q.Eth + q.Ek, COL.k);
+    edge((q) => q.Eth); edge((q) => q.Eth + q.Ek);
     // the total: a dashed level across the whole time axis
     p.stroke(...COL.ink); p.strokeWeight(1.5); c.setLineDash([6, 5]); p.line(CH.x0, Y(run.e0), CH.x1, Y(run.e0)); c.setLineDash([]);
     // the present moment
