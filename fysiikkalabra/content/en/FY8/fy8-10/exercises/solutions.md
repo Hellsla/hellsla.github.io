@@ -419,7 +419,7 @@ $$, which fits the binding energy graph of the lesson at lithium-6.
 
 **Principle:** A nuclear reaction releases energy when the total binding energy of the nuclei formed is greater than that of the original ones. The number of nucleons is conserved, so the binding energy per nucleon $\tfrac{E_\text{B}}{A}$ decides: energy is released when the nucleons move up along the binding energy curve.
 
-**Model answer:** Iron-56 is very close to the peak of the binding energy curve (the highest value is that of nickel-62), and its $\tfrac{E_\text{B}}{A}$ is about $8.8\,\text{MeV}$. For both lighter and heavier nuclei the value is smaller, so in iron the nucleons are bound almost as tightly as in nickel-62.
+**Model answer:** Iron-56 is very close to the peak of the binding energy curve (the highest value is that of nickel-62), and its $\tfrac{E_\text{B}}{A}$ is about $8.8\,\text{MeV}$. For clearly lighter and clearly heavier nuclei the value is smaller. In iron the nucleons are bound almost as tightly as in nickel-62.
 
 If an iron nucleus were combined with another iron nucleus or split, the nucleons in the nuclei formed would be on average more loosely bound, so the binding energy would decrease and the reaction would require energy. Chemical stability is irrelevant, because it concerns electrons and not nuclei.
 

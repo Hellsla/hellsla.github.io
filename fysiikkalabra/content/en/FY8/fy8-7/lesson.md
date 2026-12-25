@@ -97,7 +97,7 @@ So the colour of a semiconductor quantum dot can be chosen by its size, even tho
   <foreignObject x="455" y="303.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$hf = 2.00\,\text{eV}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/helium-neon-laser.webp" alt="A black box-shaped device labelled He-Ne LASER sits in a mount on a table; red light shines from its end, with a holder in front of it."><figcaption>A helium–neon laser in an optics set-up. An electric discharge pumps the gas in the tube, and the mirrors at the ends of the tube amplify the light into a narrow red beam with a wavelength of $633\,\text{nm}$.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/helium-neon-laser.webp" alt="A black box-shaped device labelled He-Ne LASER sits in a mount on a table; red light shines from its end, with a holder in front of it."><figcaption>A helium–neon laser in an optics set-up. An electric discharge pumps the gas in the tube, and the mirrors at the ends of the tube reflect the light back and forth through the gas, where it is amplified into a narrow red beam with a wavelength of $633\,\text{nm}$.</figcaption></figure>
 
 ```pysahdy
 A quantum dot made of cadmium selenide emits blue light of wavelength $450\,\text{nm}$. Use $hc = 1240\,\text{eV}\,\text{nm}$. Calculate the photon energy and decide whether the dot has a larger or smaller diameter than the $2.0\,\text{nm}$ dot. By how much does the dot's energy gap exceed the $1.74\,\text{eV}$ gap of a large crystal?

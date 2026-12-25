@@ -65,7 +65,7 @@
         },
         {
           "text": "Beeta- ja gammasäteilyn, koska kumpikin läpäisee paperin.",
-          "feedback": "Mallissa käy toisin eli osoittavat sen vääräksi. Beetalähteestä tuli alumiinin takana vain $4$ pulssia $10\\,\\text{s}$:ssa, saman verran kuin taustaa. Beetahiukkanen on varattu, joten se ionisoi koko matkansa ja menettää energiansa muutamassa millimetrissä alumiinia. Paperin se läpäisi lähes esteettä ($550$ pulssia)."
+          "feedback": "Mallissa käy toisin. Beetalähteestä tuli alumiinin takana vain $4$ pulssia $10\\,\\text{s}$:ssa, saman verran kuin taustaa. Beetahiukkanen on varattu, joten se ionisoi koko matkansa ja menettää energiansa muutamassa millimetrissä alumiinia. Paperin se läpäisi lähes esteettä ($550$ pulssia)."
         },
         {
           "text": "Kaikkien kolmen, koska metallilevy ei pysäytä säteilyä vaan vain heikentää sitä.",

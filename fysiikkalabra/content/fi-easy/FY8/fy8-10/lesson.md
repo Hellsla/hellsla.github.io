@@ -287,7 +287,7 @@ $$.
 </svg>
 
 ### Atomimassat beetahajoamisessa
-Beetahajoamisessa ytimen varausluku muuttuu. Siksi lähtöatomissa ja tytäratomissa on eri määrä elektroneja. Jos käytetään ydinmassoja, mukaan lasketaan syntyvän elektronin tai positronin massa. Neutraalien atomien massoja merkitään $M$. Niitä käytettäessä laskutapa riippuu hajoamislajista. Beeta miinus -hajoamisessa tytärytimessä on yksi protoni enemmän. Siksi tytäratomissa on yksi elektroni enemmän kuin lähtöatomissa. Tämä ylimääräinen elektroni vastaa massaltaan syntyvää beetahiukkasta. Elektronin massaa ei siis lisätä erikseen:
+Beetahajoamisessa ytimen varausluku muuttuu. Siksi lähtöatomissa ja tytäratomissa on eri määrä elektroneja. Jos käytetään ydinmassoja, mukaan lasketaan syntyvän elektronin tai positronin massa. Neutraalien atomien massoja merkitään $m$. Niitä käytettäessä laskutapa riippuu hajoamislajista. Beeta miinus -hajoamisessa tytärytimessä on yksi protoni enemmän. Siksi tytäratomissa on yksi elektroni enemmän kuin lähtöatomissa. Tämä ylimääräinen elektroni vastaa massaltaan syntyvää beetahiukkasta. Elektronin massaa ei siis lisätä erikseen:
 ```latex
 Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2
 ```

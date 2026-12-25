@@ -287,7 +287,7 @@ $$.
 </svg>
 
 ### Atomic masses in beta decay
-In beta decay the charge number of the nucleus changes, so the initial and daughter atoms have different numbers of electrons. If nuclear masses are used, the mass of the electron or positron formed is included. With the masses $M$ of neutral atoms the bookkeeping depends on the type of decay. In beta minus decay the daughter nucleus has one more proton, so the daughter atom has one more electron than the initial atom. This extra electron matches the mass of the beta particle formed, so the mass of the electron is not added separately:
+In beta decay the charge number of the nucleus changes, so the initial and daughter atoms have different numbers of electrons. If nuclear masses are used, the mass of the electron or positron formed is included. With the masses $m$ of neutral atoms the bookkeeping depends on the type of decay. In beta minus decay the daughter nucleus has one more proton, so the daughter atom has one more electron than the initial atom. This extra electron matches the mass of the beta particle formed, so the mass of the electron is not added separately:
 ```latex
 Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2
 ```

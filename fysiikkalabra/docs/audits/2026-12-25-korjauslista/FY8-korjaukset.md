@@ -12,3 +12,10 @@ Suomen lauseet; englanti ja selkosuomi muutettiin vastaavasti. Koordinaattori ta
 | fy8-9 avoimen tehtävän taulukko | yksi neljän sarakkeen taulukko | kaksi taulukkoa (sarjat 1–5; osuus ja poikkeama); luvut ja lauseet ennallaan | ulkoasu: puhelimessa ”7, 10” näytti desimaaliluvulta |
 | fy8-10 kaavaluettelo | $M(\text{X}) - M(\text{Y})$ | $m(\text{X}) - m(\text{Y})$, kuten luvussa | `test_kaavat.py` |
 | fy8-15 hajoamiskaava | nimetty kortti ”hajoamisessa vapautuva energia” | nimeämätön kaava; leipäteksti nimeää energian | nimi ei ole MAFYn nimi |
+| fy8-7 He–Ne-kuvan teksti | …putken päiden peilit vahvistavat valon kapeaksi punaiseksi säteeksi… | Putken päiden peilit heijastavat valoa edestakaisin kaasun läpi, ja kaasussa valo vahvistuu kapeaksi punaiseksi säteeksi… | virhe: peilit eivät vahvista valoa |
+| fy8-7 tehtävä 7-L3-01 | toleranssi 3 % (hyväksyi 1,8 J) | 2,7 % | ratkaisun mukaan 1,8 J ei riitä |
+| fy8-10 beetahajoaminen | massat $M$ | massat $m$ | kaavoissa on $m$ |
+| fy8-10 tehtävä L2-07, mallivastaus | Sekä kevyemmillä että raskaammilla ytimillä arvo on pienempi | Selvästi kevyemmillä ja selvästi raskaammilla ytimillä arvo on pienempi | virhe: nikkeli-62 on rautaa raskaampi |
+| fy8-11 luvun alku | Energiaa vapautuu aina, kun… tuotteiden nukleonit ovat tiukemmin sidottuja… | Energiaa vapautuu, kun protonit ja neutronit eivät muutu toisikseen ja… | virhe: ehto puuttui |
+| fy8-12 ja fy8-13 ennusteen palaute (vain selkosuomi) | Mallissa käy toisin eli osoittavat sen vääräksi | Mallissa käy toisin | rikkinäinen lause |
+| fy8-7 ratkaisu L1-02 (vain selkosuomi) | sama lause kahdesti | kerran | toisto |

@@ -60,7 +60,7 @@
         },
         {
           "text": "Noin $20\\,\\mu\\text{Sv/h}$, koska kaksinkertainen etäisyys puolittaa mittariin osuvan säteilyn.",
-          "feedback": "Mallissa käy toisin eli osoittavat sen vääräksi: $2{,}0\\,\\text{m}$:n kohdalla mittari näytti $10{,}0\\,\\mu\\text{Sv/h}$ eikä $20\\,\\mu\\text{Sv/h}$. Säteily leviää joka suuntaan, joten se jakautuu pallon pinnalle. Pallon pinta-ala kasvaa etäisyyden neliönä, ja kaksinkertaisella etäisyydellä ala on nelinkertainen."
+          "feedback": "Mallissa käy toisin: $2{,}0\\,\\text{m}$:n kohdalla mittari näytti $10{,}0\\,\\mu\\text{Sv/h}$ eikä $20\\,\\mu\\text{Sv/h}$. Säteily leviää joka suuntaan, joten se jakautuu pallon pinnalle. Pallon pinta-ala kasvaa etäisyyden neliönä, ja kaksinkertaisella etäisyydellä ala on nelinkertainen."
         },
         {
           "text": "Edelleen noin $40\\,\\mu\\text{Sv/h}$, koska ilma ei juuri vaimenna gammasäteilyä.",

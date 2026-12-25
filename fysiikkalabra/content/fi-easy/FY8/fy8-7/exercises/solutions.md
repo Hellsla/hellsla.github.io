@@ -34,7 +34,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$
-**Vastaus:** $0{,}800\,\text{eV}$. Vastauksessa on kolme merkitsevää numeroa. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella.
+**Vastaus:** $0{,}800\,\text{eV}$. Vastauksessa on kolme merkitsevää numeroa. Aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella.
 **Järkevyys:** Aallonpituus on yli kaksi kertaa näkyvän punaisen valon aallonpituus. Siksi energia on alle puolet punaisen fotonin energiasta, joka on noin $1{,}9\,\text{eV}$. Fotoni on infrapunaa. Sen energia on pienempi kuin näkyvän valon alaraja $1{,}7\,\text{eV}$, kuten pitääkin.
 
 ## fy8-7-L1-03

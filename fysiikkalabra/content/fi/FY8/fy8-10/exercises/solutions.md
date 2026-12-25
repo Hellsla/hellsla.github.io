@@ -407,7 +407,7 @@ $$, mikä sopii oppitunnin sidosenergiakuvaajaan litium-6:n kohdalla.
 
 **Periaate:** Ydinreaktio vapauttaa energiaa, kun syntyvien ytimien sidosenergia on yhteensä suurempi kuin alkuperäisten. Nukleonien määrä säilyy, joten ratkaisee sidosenergia nukleonia kohti $\tfrac{E_\text{B}}{A}$: energiaa vapautuu, kun nukleonit siirtyvät sidosenergiakäyrällä ylöspäin.
 
-**Mallivastaus:** Rauta-56 on aivan sidosenergiakäyrän huipun lähellä (suurin arvo on nikkeli-62:lla), ja sen $\tfrac{E_\text{B}}{A}$ on noin $8{,}8\,\text{MeV}$. Sekä kevyemmillä että raskaammilla ytimillä arvo on pienempi, joten raudalla nukleonit ovat lähes yhtä tiiviisti sidottuja kuin nikkeli-62:ssa. Jos rautaydin yhdistettäisiin toiseen rautaytimeen tai halkaistaisiin, syntyvissä ytimissä nukleonit olisivat keskimäärin löyhemmin sidottuja, joten sidosenergia pienenisi ja reaktio vaatisi energiaa.
+**Mallivastaus:** Rauta-56 on aivan sidosenergiakäyrän huipun lähellä (suurin arvo on nikkeli-62:lla), ja sen $\tfrac{E_\text{B}}{A}$ on noin $8{,}8\,\text{MeV}$. Selvästi kevyemmillä ja selvästi raskaammilla ytimillä arvo on pienempi, ja raudalla nukleonit ovat lähes yhtä tiiviisti sidottuja kuin nikkeli-62:ssa. Jos rautaydin yhdistettäisiin toiseen rautaytimeen tai halkaistaisiin, syntyvissä ytimissä nukleonit olisivat keskimäärin löyhemmin sidottuja, joten sidosenergia pienenisi ja reaktio vaatisi energiaa.
 
 Kemiallinen pysyvyys ei liity asiaan, koska se koskee elektroneja eikä ytimiä. Sähköinen hylkiminen vaikuttaa vain fuusion käynnistymiseen eikä energiataseeseen, ja rauta-56:ssa on $26$ protonia ja $30$ neutronia. Muiden ytimien kanssa reaktio voi silti vapauttaa energiaa: esimerkiksi rauta-56 ja helium-4 voivat muodostaa nikkeli-60:n ja vapauttaa noin $6{,}3\,\text{MeV}$.
 
