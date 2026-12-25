@@ -364,7 +364,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.25, "feedback": "Suljetussa putkessa ovat vain parittomat ominaistaajuudet. Mikä on peräkkäisten resonanssien väli perustaajuuteen verrattuna?"}
+        {"value": 0.25, "feedback": "Suljetun putken ominaistaajuudet ovat vain perustaajuuden parittomat monikerrat. Mikä on peräkkäisten resonanssien väli perustaajuuteen verrattuna?"}
       ]
     },
     {

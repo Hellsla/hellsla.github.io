@@ -102,7 +102,7 @@ Kun narun päätä heilutetaan tasaisesti, narua pitkin etenee aalto kohti narun
 ### Solmut ja kuvut
 Seisovan aallon kohtia, joissa poikkeama on joka hetki nolla, sanotaan **solmuiksi**. Niissä tuleva ja heijastunut aalto ovat aina vastakkaisessa vaiheessa ja kumoavat toisensa. Solmujen puolivälissä aallot ovat aina samassa vaiheessa ja vahvistavat toisiaan. Näissä **kuvuissa** värähtelyn amplitudi on suurin, kaksi kertaa yhden aallon amplitudi. Kahden vierekkäisen solmun etäisyys on puoli aallonpituutta $\tfrac{\lambda}{2}$, ja solmusta viereiseen kupuun on $\tfrac{\lambda}{4}$. Todellisuudessa heijastunut aalto on hieman tulevaa heikompi, joten solmutkin värähtelevät hiukan.
 
-Kahden solmun välinen osa narusta liikkuu kokonaisuutena samaan suuntaan, ja viereinen osa liikkuu aina vastakkaiseen suuntaan. Aaltohuippu ei siis etene mihinkään. Koska tuleva ja heijastunut aalto kuljettavat energiaa yhtä paljon kumpaankin suuntaan, seisova aalto ei siirrä energiaa pitkin narua.
+Kahden vierekkäisen solmun välistä osaa narusta sanotaan **silmukaksi**. Silmukka liikkuu kokonaisuutena samaan suuntaan, ja viereinen silmukka liikkuu aina vastakkaiseen suuntaan. Aaltohuippu ei siis etene mihinkään. Koska tuleva ja heijastunut aalto kuljettavat energiaa yhtä paljon kumpaankin suuntaan, seisova aalto ei siirrä energiaa pitkin narua.
 
 <svg data-fig="solmut" viewBox="0 0 600 338" role="img" aria-label="Kaavakuva seisovasta aallosta, ei mittakaavassa. Sininen yhtenäinen viiva on narun muoto yhdellä hetkellä ja sininen katkoviiva puolen jaksonajan päästä; vaalea alue niiden välissä on alue, jossa naru liikkuu. Mustat pisteet S ovat solmuja, joissa naru ei liiku. Niiden puolivälissä ovat kuvut K, joissa liike on suurin. Kahden vierekkäisen solmun etäisyys on merkitty puoleksi aallonpituudeksi ja solmun etäisyys viereisestä kuvusta neljännekseksi aallonpituudesta." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-13-solmut.webp" x="0" y="-1.2" width="600" height="346.2" preserveAspectRatio="none"/>
@@ -184,7 +184,7 @@ Kun putki on **toisesta päästä suljettu**, suljetussa päässä on solmu ja a
 &n = 1, 3, 5, \ldots
 \end{aligned}
 ```
-Suljetulla putkella on siis vain parittomat ominaistaajuudet $f_1$, $3f_1$, $5f_1$ ja niin edelleen. Sen perustaajuus $f_1 = \tfrac{v}{4L}$ on puolet yhtä pitkän avoimen putken perustaajuudesta, joten suljettu urkupilli soi oktaavia matalammalta kuin samanpituinen avoin pilli.
+Suljetun putken ominaistaajuudet ovat siis vain perustaajuuden parittomat monikerrat $f_1$, $3f_1$, $5f_1$ ja niin edelleen. Sen perustaajuus $f_1 = \tfrac{v}{4L}$ on puolet yhtä pitkän avoimen putken perustaajuudesta, joten suljettu urkupilli soi oktaavia matalammalta kuin samanpituinen avoin pilli.
 
 <svg data-fig="putket" viewBox="0 0 600 400" role="img" aria-label="Kaavakuva neljästä samanpituisesta putkesta, joiden pituus on L. Putkien sisään on piirretty ilman siirtymän seisova aalto: vaalea alue näyttää, kuinka paljon ilma liikkuu putken suunnassa kussakin kohdassa. Ylhäällä molemmista päistä avoin putki perustaajuudella, jolloin päissä on kuvut ja keskellä solmu, ja toisella ominaistaajuudella. Alhaalla toisesta päästä suljettu putki: suljetussa päässä on aina solmu ja avoimessa kupu. Perustaajuudella putkeen mahtuu neljännes aallonpituutta ja seuraavalla ominaistaajuudella kolme neljännestä. Oikealla kunkin putken ehto." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-13-putket.webp" x="23.6" y="28.3" width="566" height="383.3" preserveAspectRatio="none"/>
@@ -198,12 +198,13 @@ Suljetulla putkella on siis vain parittomat ominaistaajuudet $f_1$, $3f_1$, $5f_
   <foreignObject x="450" y="276.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L = \tfrac{\lambda}{4}$</div></foreignObject>
   <foreignObject x="30" y="346.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$f_3$</div></foreignObject>
   <foreignObject x="450" y="346.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L = \tfrac{3\lambda}{4}$</div></foreignObject>
+  <foreignObject x="170" y="5.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2f74b5">$\text{ilman siirtymä}$</div></foreignObject>
 </svg>
 
 ```pysahdy
 Toisesta päästä suljetun putken perustaajuus on $100\,\text{Hz}$. Onko seuraava ominaistaajuus $200\,\text{Hz}$?
 ---
-Ei ole. Suljetulla putkella on vain parittomat ominaistaajuudet, joten seuraava on $3 \cdot 100\,\text{Hz} = 300\,\text{Hz}$.
+Ei ole. Suljetun putken ominaistaajuudet ovat vain perustaajuuden parittomat monikerrat, joten seuraava on $3 \cdot 100\,\text{Hz} = 300\,\text{Hz}$.
 ```
 
 ## Esimerkki

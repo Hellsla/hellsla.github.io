@@ -394,7 +394,7 @@ $$
 
 Part c): the data support the law, because the points of the five planets lie on one straight line through the origin although $a^3$ grows more than $2000$-fold from Mercury to Jupiter. Five planets still do not prove the law in general.
 
-With NASA's values the ratio $\tfrac{T^2}{a^3}$ stays the same to within about $0.2\,\%$ from Mercury to Mars and for Jupiter, and in the table of five planets the ratios differ from each other by less than $0.4\,\%$.
+With NASA's values the ratio $\tfrac{T^2}{a^3}$ stays the same to within about $0.2\,\%$ from Mercury to Mars, and with Jupiter included, that is, in the table of five planets, the ratios differ from each other by less than $0.4\,\%$.
 
 For the outermost planets the ratio calculated from the table values deviates more, for Neptune by about $2.5\,\%$. This is not a deviation from Kepler's law: for these planets the mean distance and the orbital period in the table do not correspond exactly to each other.
 

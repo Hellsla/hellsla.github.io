@@ -61,7 +61,7 @@
         "after": "koe-1",
         "min": 3
       },
-      "prompt": "A string $0.60\\,\\text{m}$ long, fixed at both ends, vibrates strongly in one loop when the frequency of the vibrator is $100\\,\\text{Hz}$. The tension of the string stays the same. At what frequency does the next strong standing wave with two loops form in the string?",
+      "prompt": "A string $0.60\\,\\text{m}$ long, fixed at both ends, vibrates strongly in one loop (a single arc from end to end) when the frequency of the vibrator is $100\\,\\text{Hz}$. The tension of the string stays the same. At what frequency does the next strong standing wave with two loops form in the string?",
       "choices": [
         {
           "text": "At $200\\,\\text{Hz}$, which is twice as much.",

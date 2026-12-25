@@ -54,7 +54,7 @@
       "kind": [
         "concept"
       ],
-      "text": "One end of a rope is tied firmly to a wall. An upward pulse is sent from the free end of the rope; it travels to the wall and is reflected from it.\n\nWhich statement about the return of the pulse is correct?",
+      "text": "One end of a rope is tied firmly to a wall. An upward pulse is sent from the other end of the rope; it travels to the wall and is reflected from it.\n\nWhich statement about the return of the pulse is correct?",
       "answer": "The pulse returns downwards, because the wall pulls the end of the rope down.",
       "unit": "",
       "tolerance": 0.02,

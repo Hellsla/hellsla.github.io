@@ -267,7 +267,7 @@ $N = 1.5\,mg - mg$, that is, $N = 0.5\,mg$
 
 The support force points down and is half of the weight, as in diagram C. In diagram A the support force has been drawn upwards like that of a floor; then the net force would be $G - N = 0.5\,G$ and not $1.5\,G$.
 
-In diagram B the upward centrifugal force $\overline{F}_\text{cf}$ cancels the net force although the car accelerates, and no object acts with such a force. In diagram D the velocity has been drawn as a force, although no force acts on the car in the direction of motion.
+In diagram B the upward centrifugal force $\overline{F}_\text{cf}$ cancels the net force although the car accelerates, and no object acts with such a force. In diagram D there is a force $\overline{F}_\text{v}$ in the direction of the velocity, although no object pushes the car in the direction of motion: velocity is not a force.
 
 ## fy5-4-L2-09
 **Given:** the point of the graph $v = 15\,\text{m/s}$, $a_\text{n} = 3.0\,\text{m/s}^2$; uniform circular motion in a level bend

@@ -153,7 +153,7 @@ Voima $1{,}00\,\text{kN}$ on noin $\tfrac{1}{11{,}8}$ siitä, joten etäisyyden 
 **Periaate:** Luotaimen ollessa Maan ja Kuun välissä sen etäisyys Maan keskipisteestä on $x$ ja Kuun keskipisteestä $d - x$. Kummankin voima saadaan gravitaatiolaista, ja ne asetetaan yhtä suuriksi; luotaimen massa ja $\gamma$ supistuvat pois.
 **Kaava:** $$\begin{aligned} F_\text{Maa} &= F_\text{K} \\ \gamma\dfrac{M m}{x^2} &= \gamma\dfrac{m_\text{K} m}{(d - x)^2} \\ \dfrac{(d - x)^2}{x^2} &= \dfrac{m_\text{K}}{M} \\ \dfrac{d - x}{x} &= \sqrt{\dfrac{m_\text{K}}{M}} \\ \dfrac{d}{x} &= 1 + \sqrt{\dfrac{m_\text{K}}{M}} \\ x &= \dfrac{d}{1 + \sqrt{\tfrac{m_\text{K}}{M}}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: etäisyys voidaan pitää kilometreinä, koska vastaus pyydetään kilometreinä, ja massojen suhteessa yksikkö supistuu.
-**Sijoitus:** $\sqrt{\dfrac{7{,}35 \cdot 10^{22}\,\text{kg}}{5{,}97 \cdot 10^{24}\,\text{kg}}} = 0{,}11096$ ja $x = \dfrac{3{,}84 \cdot 10^{5}\,\text{km}}{1{,}11096} = 3{,}456 \cdot 10^{5}\,\text{km}$
+**Sijoitus:** $\sqrt{\dfrac{7{,}35 \cdot 10^{22}\,\text{kg}}{5{,}97 \cdot 10^{24}\,\text{kg}}} = 0{,}11096$ ja $x = \dfrac{3{,}84 \cdot 10^{5}\,\text{km}}{1{,}11096} = 3{,}456 \cdot 10^{5}\,\text{km}$. Yhtälöllä $\dfrac{d - x}{x} = -\sqrt{\tfrac{m_\text{K}}{M}}$ on toinenkin juuri, $x \approx 4{,}32 \cdot 10^{5}\,\text{km}$ Kuun takana, mutta se hylätään, koska luotain on Maan ja Kuun välissä.
 **Vastaus:** $346\,000\,\text{km}$ eli $3{,}46 \cdot 10^{5}\,\text{km}$, kolme merkitsevää numeroa kuten massoissa ja etäisyydessä.
 **Järkevyys:** Kohta on noin $90\,\%$ matkasta Kuuhun, mikä on järkevää, koska Maan massa on noin $81$-kertainen Kuun massaan verrattuna: voimat ovat yhtä suuret, kun Maahan on $\sqrt{81} = 9$ kertaa pidempi matka kuin Kuuhun. Tässä $\tfrac{345\,600}{38\,400} \approx 9{,}0$.
 
@@ -410,4 +410,4 @@ ja $21{,}1\,\text{kN} : 4 = 5{,}27\,\text{kN}$.
 
 **Vastaus:** $10^{0}\,\text{m/s}^2$.
 
-**Järkevyys:** Pyöristetyillä arvoilla ($M = 7{,}0\ldots7{,}4\cdot10^{22}\,\text{kg}$, $R = 1{,}7\ldots1{,}8\cdot10^{6}\,\text{m}$) tulos on $1{,}4\ldots1{,}7\,\text{m/s}^2$ eli aina sama suuruusluokka. Luku on järkevä: MAFY:n arvo $1{,}622\,\text{m/s}^2$ on noin kuudesosa Maan arvosta $9{,}81\,\text{m/s}^2$, ja Kuu on massaltaan sadasosa Maasta mutta sen säde on neljäsosa Maan säteestä.
+**Järkevyys:** Pyöristetyillä arvoilla ($M = 7{,}0\ldots7{,}4\cdot10^{22}\,\text{kg}$, $R = 1{,}7\ldots1{,}8\cdot10^{6}\,\text{m}$) tulos on $1{,}4\ldots1{,}7\,\text{m/s}^2$ eli aina sama suuruusluokka. Luku on järkevä: MAFY:n arvo $1{,}622\,\text{m/s}^2$ on noin kuudesosa Maan arvosta $9{,}81\,\text{m/s}^2$, ja Kuu on massaltaan noin kahdeksaskymmenesosa Maasta mutta sen säde on neljäsosa Maan säteestä.

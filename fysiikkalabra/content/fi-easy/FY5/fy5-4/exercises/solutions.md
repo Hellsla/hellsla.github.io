@@ -243,7 +243,7 @@ $G + N = m \cdot 1{,}5\,g$
 
 $N = 1{,}5\,mg - mg$, eli $N = 0{,}5\,mg$
 
-Tukivoima osoittaa alas ja on puolet painosta, kuten kuviossa C. Kuviossa A tukivoima on piirretty ylöspäin kuin lattian tukivoima. Silloin kokonaisvoima olisi $G - N = 0{,}5\,G$ eikä $1{,}5\,G$. Kuviossa B ylöspäin osoittava keskipakoisvoima $\overline{F}_\text{kp}$ kumoaa kokonaisvoiman, vaikka vaunu kiihtyy. Mikään kappale ei myöskään vaikuta tällä voimalla. Kuviossa D nopeus on piirretty voimaksi, vaikka vaunuun ei vaikuta liikkeen suuntaista voimaa.
+Tukivoima osoittaa alas ja on puolet painosta, kuten kuviossa C. Kuviossa A tukivoima on piirretty ylöspäin kuin lattian tukivoima. Silloin kokonaisvoima olisi $G - N = 0{,}5\,G$ eikä $1{,}5\,G$. Kuviossa B ylöspäin osoittava keskipakoisvoima $\overline{F}_\text{kp}$ kumoaa kokonaisvoiman, vaikka vaunu kiihtyy. Mikään kappale ei myöskään vaikuta tällä voimalla. Kuviossa D on nopeuden suuntainen voima $\overline{F}_\text{v}$. Mikään kappale ei kuitenkaan työnnä vaunua liikkeen suuntaan. Nopeus ei ole voima.
 
 ## fy5-4-L2-09
 **Annettu:** kuvaajan piste $v = 15\,\text{m/s}$, $a_\text{n} = 3{,}0\,\text{m/s}^2$; auto on tasaisessa ympyräliikkeessä vaakasuorassa kaarteessa

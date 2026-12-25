@@ -17,7 +17,7 @@ a["fy5-1-L1-05"] = 18 / 60                          # arm: r = M / F = 0,30 m
 a["fy5-1-L2-01"] = 40 * 0.75 * s(35)                # door pulled by a rope at 35° to the door: M = F d sin α = 17,2 Nm
 a["fy5-1-L2-02"] = 85 * (35 / 100)                  # 35 cm = 0,35 m: M = 29,75 Nm ≈ 30 Nm
 a["fy5-1-L2-03"] = 30 * 0.50 - 40 * 0.20            # ΣM = 15 Nm − 8,0 Nm = 7,0 Nm (counterclockwise)
-a["fy5-1-L2-04"] = round(50 / (0.25 * s(60)) / 0.979, 1)   # valve lever: F = M / (d sin α) = 230,9 N at least, rounded up to 2,4 · 10² N; key 235,9 so that 230,9…240,9 N is accepted and 230 N is not
+a["fy5-1-L2-04"] = round(50 / (0.25 * s(60)) / 0.979, 1)   # valve lever: F = M / (d sin α) = 230,9 N at least, rounded up to 2,4 · 10² N; key 235,9 so that with tolerance 0.025 the range 230,0…241,8 N accepts 230,9, 231 and 240 N and not 230 N
 # Level 3: reasoning
 a["fy5-1-L3-01"] = 500 * 0.175 * c(30)              # pedal 30° below the horizontal, force straight down: r = d cos 30° → 75,8 Nm (sin 30° would give 43,8 Nm)
 a["fy5-1-L3-02"] = (50 * 0.40) / 20                 # equal moments: r = F₁r₁ / F₂ = 1,0 m

@@ -111,15 +111,15 @@ In the figure the path is $4.0\,\text{m}$ in front of the loudspeakers; the numb
 A path difference of $3.5\,\text{m}$ would be greater than the distance between the loudspeakers, $3.0\,\text{m}$, which is impossible, so there cannot be a fourth quiet spot on either side.
 
 ## fy5-12-L3-02
-**Given:** wave speed $v = 24\,\text{cm/s}$, point T is at rest at the frequency $f_1 = 10\,\text{Hz}$ and next at the frequency $f_2 = 14\,\text{Hz}$
+**Given:** wave speed $v = 24\,\text{cm/s}$, point T is at rest at the frequency $f_1 = 10.0\,\text{Hz}$ and next at the frequency $f_2 = 14.0\,\text{Hz}$
 **Find:** the path difference $\Delta s$ at point T in centimetres
 **Principle:** The water is at rest when the interference is destructive, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. The point does not move, so the path difference is the same at both frequencies. When the frequency grows, the wavelength gets smaller and more wavelengths fit into the path difference.
 
-Since $14\,\text{Hz}$ is the next destructive frequency, exactly one more wavelength then fits into the path difference: $n$ grows by one.
+Since $14.0\,\text{Hz}$ is the next destructive frequency, exactly one more wavelength then fits into the path difference: $n$ grows by one.
 **Formula:** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ \dfrac{\Delta s}{\lambda_1} &= n + \tfrac{1}{2} \\ \dfrac{\Delta s}{\lambda_2} &= n + \tfrac{3}{2} \\ \dfrac{\Delta s}{\lambda_2} - \dfrac{\Delta s}{\lambda_1} &= 1 \\ \dfrac{\Delta s\,f_2}{v} - \dfrac{\Delta s\,f_1}{v} &= 1 \\ \Delta s &= \dfrac{v}{f_2 - f_1} \end{aligned}$$
 **Conversions:** None needed: the speed is in $\text{cm/s}$, so the wavelengths and the path difference come out in centimetres.
-**Substitution:** $\Delta s = \dfrac{24\,\text{cm/s}}{14\,\text{Hz} - 10\,\text{Hz}} = \dfrac{24\,\text{cm/s}}{4\,\text{Hz}} = 6.0\,\text{cm}$. For the check, the wavelengths: $\lambda_1 = \dfrac{24\,\text{cm/s}}{10\,\text{Hz}} = 2.4\,\text{cm}$ and $\lambda_2 = \dfrac{24\,\text{cm/s}}{14\,\text{Hz}} = 1.714\,\text{cm}$
-**Answer:** $6.0\,\text{cm}$, two significant figures like the frequencies $10\,\text{Hz}$ and $14\,\text{Hz}$ and the speed $24\,\text{cm/s}$.
+**Substitution:** $\Delta s = \dfrac{24\,\text{cm/s}}{14.0\,\text{Hz} - 10.0\,\text{Hz}} = \dfrac{24\,\text{cm/s}}{4.0\,\text{Hz}} = 6.0\,\text{cm}$. For the check, the wavelengths: $\lambda_1 = \dfrac{24\,\text{cm/s}}{10.0\,\text{Hz}} = 2.4\,\text{cm}$ and $\lambda_2 = \dfrac{24\,\text{cm/s}}{14.0\,\text{Hz}} = 1.714\,\text{cm}$
+**Answer:** $6.0\,\text{cm}$, two significant figures like the frequencies $10.0\,\text{Hz}$ and $14.0\,\text{Hz}$ and the speed $24\,\text{cm/s}$.
 **Reasonableness:** Check at both frequencies: $\tfrac{6.0\,\text{cm}}{2.4\,\text{cm}} = 2.5$ and $\tfrac{6.0\,\text{cm}}{1.714\,\text{cm}} = 3.5$, each a half, so the water is at rest. In between, for example at the frequency $12\,\text{Hz}$, the wavelength is $2.0\,\text{cm}$ and the ratio $3.0$, so the point vibrates strongly and is not at rest, as the word *next* requires: there is no other rest frequency in between.
 
 ## fy5-12-L3-03
@@ -211,7 +211,7 @@ In noise-cancelling headphones a microphone measures the noise, and a loudspeake
 **Find:** the frequency $f$ of the sound in hertz
 **Principle:** The distances of the listener from the loudspeakers follow from the Pythagorean theorem, and their difference is the path difference. At quiet points the interference is destructive, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$.
 
-On the perpendicular bisector $y = 0$ the path difference is zero and the sound is loud, and the path difference grows steadily as $y$ increases. So the first quiet point corresponds to $n = 0$ and the next to $n = 1$.
+On the perpendicular bisector $y = 0$ the path difference is zero and the sound is loud, and the path difference keeps increasing as $y$ increases. So the first quiet point corresponds to $n = 0$ and the next to $n = 1$.
 **Formula:** $$\begin{aligned} s_1 &= \sqrt{L^2 + (y + 0.50\,\text{m})^2} \\ s_2 &= \sqrt{L^2 + (y - 0.50\,\text{m})^2} \\ \Delta s &= s_1 - s_2 \\ \lambda &= 2\Delta s \\ f &= \dfrac{v}{\lambda} \\ f &= \dfrac{v}{2\Delta s} \end{aligned}$$
 **Conversions:** None needed: all lengths are in metres.
 **Substitution:** At the point $y_1 = 0.82\,\text{m}$: $s_1 = \sqrt{(4.00\,\text{m})^2 + (1.32\,\text{m})^2} = 4.2122\,\text{m}$ and $s_2 = \sqrt{(4.00\,\text{m})^2 + (0.32\,\text{m})^2} = 4.0128\,\text{m}$, so $\Delta s = 4.2122\,\text{m} - 4.0128\,\text{m} = 0.1994\,\text{m}$, $\lambda = 2 \cdot 0.1994\,\text{m} = 0.3988\,\text{m}$ and $f = \dfrac{340\,\text{m/s}}{0.3988\,\text{m}} = 852.6\,\text{Hz}$. Check at the point $y_2 = 3.01\,\text{m}$: $s_1 = 5.3217\,\text{m}$, $s_2 = 4.7223\,\text{m}$ and $\Delta s = 0.5994\,\text{m} = \tfrac{3}{2}\lambda$, so $\lambda = 0.3996\,\text{m}$ and $f = \dfrac{340\,\text{m/s}}{0.3996\,\text{m}} = 850.9\,\text{Hz}$.

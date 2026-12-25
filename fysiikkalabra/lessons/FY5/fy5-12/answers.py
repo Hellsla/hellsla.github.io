@@ -22,7 +22,7 @@ a["fy5-12-L2-04"] = 1.20 / (2 * 0.40)         # opposite pulses, centres 1,20 m 
 # Level 3: reasoning or an unfamiliar context
 lam3 = 340 / 340                              # λ = v/f = 340 m/s : 340 Hz = 1,0 m; Δs < d = 3,0 m on the whole line
 a["fy5-12-L3-01"] = 2 * sum(1 for n in range(10) if (n + 0.5) * lam3 < 3.0)   # Δs = 0,5; 1,5; 2,5 m on each side: 6
-v = 24.0                                      # cm/s; still at 10 Hz and next at 14 Hz: (n + ½) λ1 = (n + 1 + ½) λ2
+v = 24.0                                      # cm/s; still at 10,0 Hz and next at 14,0 Hz: (n + ½) λ1 = (n + 1 + ½) λ2
 l1, l2 = v / 10, v / 14
 n = round((1.5 * l2 - 0.5 * l1) / (l1 - l2))  # 2,4 n + 1,2 = 1,714 n + 2,571 -> n = 2
 a["fy5-12-L3-02"] = (n + 0.5) * l1            # Δs = 2,5 · 2,4 cm = 6,0 cm (check: 6,0 / 1,714 = 3,5)

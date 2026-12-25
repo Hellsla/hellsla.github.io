@@ -171,7 +171,7 @@ Varsi on suurin, kun kampi on vaakasuorassa ($r = d$). Varsi on nolla, kun kampi
 **Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\cos 30^\circ \\ M &= Fd\cos 30^\circ \end{aligned}$$
 **Muunnokset:** Voima on newtoneina ja etäisyys metreinä. Muunnoksia ei tarvita.
 **Sijoitus:** $M = 500\,\text{N}\cdot 0{,}175\,\text{m}\cdot\cos 30^\circ = 87{,}5\,\text{Nm}\cdot 0{,}8660 = 75{,}78\,\text{Nm}$
-**Vastaus:** $75{,}8\,\text{Nm}$. Vastauksessa on kolme merkitsevää numeroa, koska etäisyydessä $0{,}175\,\text{m}$ on kolme. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin. Momentti on nolla, kun kampi osoittaa suoraan alas tai ylös.
+**Vastaus:** $75{,}8\,\text{Nm}$. Vastauksessa on kolme merkitsevää numeroa, koska etäisyydessä $0{,}175\,\text{m}$ on kolme. Voima $500\,\text{N}$ luetaan tässä kolmella numerolla. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin. Momentti on nolla, kun kampi osoittaa suoraan alas tai ylös.
 **Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaava $r = d\sin\alpha$ antaa saman tuloksen. Voiman ja kammen jatkeen välinen kulma on $60^\circ$, ja $\sin 60^\circ = \cos 30^\circ$. Siksi sama pystysuora voima antaa suurimman momentin, kun kampi on edessä vaakasuorassa eli osoittaa ajosuuntaan.
 
 ## fy5-1-L3-02

@@ -360,7 +360,7 @@ $$
 
 Kohta c): aineisto tukee lakia. Viiden planeetan pisteet ovat samalla origon kautta kulkevalla suoralla, vaikka $a^3$ kasvaa Merkuriuksesta Jupiteriin yli $2000$-kertaiseksi. Viisi planeettaa ei silti todista lakia yleisesti.
 
-NASAn arvoilla suhde $\tfrac{T^2}{a^3}$ pysyy samana noin $0{,}2\,\%$:n tarkkuudella Merkuriuksesta Marsiin ja Jupiteriin. Viiden planeetan taulukossa suhteet eroavat toisistaan alle $0{,}4\,\%$. Uloimmilla planeetoilla taulukon luvuista laskettu suhde poikkeaa enemmän. Neptunuksella ero on noin $2{,}5\,\%$. Se ei ole poikkeama Keplerin laista. Näillä planeetoilla taulukon keskietäisyys ja kiertoaika eivät vastaa tarkasti toisiaan.
+NASAn arvoilla suhde $\tfrac{T^2}{a^3}$ pysyy samana noin $0{,}2\,\%$:n tarkkuudella Merkuriuksesta Marsiin. Kun Jupiter on mukana eli viiden planeetan taulukossa, suhteet eroavat toisistaan alle $0{,}4\,\%$. Uloimmilla planeetoilla taulukon luvuista laskettu suhde poikkeaa enemmän. Neptunuksella ero on noin $2{,}5\,\%$. Se ei ole poikkeama Keplerin laista. Näillä planeetoilla taulukon keskietäisyys ja kiertoaika eivät vastaa tarkasti toisiaan.
 
 Kohta d): NASAn arvo on $687{,}0\,\text{d}$, joten ero on $0{,}1\,\text{d}$ eli noin $0{,}02\,\%$.
 

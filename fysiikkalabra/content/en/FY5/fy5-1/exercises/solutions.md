@@ -195,7 +195,7 @@ It is greatest when the crank is horizontal ($r = d$) and zero when the crank is
 **Formula:** $$\begin{aligned} M &= Fr \\ r &= d\cos 30^\circ \\ M &= Fd\cos 30^\circ \end{aligned}$$
 **Conversions:** The force is in newtons and the distance in metres, so no conversions are needed.
 **Substitution:** $M = 500\,\text{N}\cdot 0.175\,\text{m}\cdot\cos 30^\circ = 87.5\,\text{Nm}\cdot 0.8660 = 75.78\,\text{Nm}$
-**Answer:** $75.8\,\text{Nm}$, three significant figures like the distance $0.175\,\text{m}$. The moment is greatest, $87.5\,\text{Nm}$, when the crank is horizontal pointing forwards, and zero when the crank points straight down or up.
+**Answer:** $75.8\,\text{Nm}$, three significant figures like the distance $0.175\,\text{m}$; the force $500\,\text{N}$ is read here as having three figures. The moment is greatest, $87.5\,\text{Nm}$, when the crank is horizontal pointing forwards, and zero when the crank points straight down or up.
 **Reasonableness:** The result lies between the moment of a horizontal crank, $87.5\,\text{Nm}$, and zero, as it should.
 
 The formula $r = d\sin\alpha$ gives the same: the angle between the force and the extension of the crank is $60^\circ$, and $\sin 60^\circ = \cos 30^\circ$. This is why the same vertical force gives the greatest moment when the crank is horizontal at the front, that is, pointing in the direction of travel.

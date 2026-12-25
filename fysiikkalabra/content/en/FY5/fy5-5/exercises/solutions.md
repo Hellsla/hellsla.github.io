@@ -155,7 +155,7 @@ The force $1.00\,\text{kN}$ is about $\tfrac{1}{11.8}$ of that, so the distance 
 **Principle:** When the probe is between the Earth and the Moon, its distance from the Earth's centre is $x$ and from the Moon's centre $d - x$. Each force is obtained from the law of gravitation, and they are set equal; the mass of the probe and $\gamma$ cancel.
 **Formula:** $$\begin{aligned} F_\text{E} &= F_\text{M} \\ \gamma\dfrac{M m}{x^2} &= \gamma\dfrac{m_\text{M} m}{(d - x)^2} \\ \dfrac{(d - x)^2}{x^2} &= \dfrac{m_\text{M}}{M} \\ \dfrac{d - x}{x} &= \sqrt{\dfrac{m_\text{M}}{M}} \\ \dfrac{d}{x} &= 1 + \sqrt{\dfrac{m_\text{M}}{M}} \\ x &= \dfrac{d}{1 + \sqrt{\tfrac{m_\text{M}}{M}}} \end{aligned}$$
 **Conversions:** None needed: the distance can be kept in kilometres, because the answer is asked in kilometres, and in the ratio of the masses the unit cancels.
-**Substitution:** $\sqrt{\dfrac{7.35 \cdot 10^{22}\,\text{kg}}{5.97 \cdot 10^{24}\,\text{kg}}} = 0.11096$ and $x = \dfrac{3.84 \cdot 10^{5}\,\text{km}}{1.11096} = 3.456 \cdot 10^{5}\,\text{km}$
+**Substitution:** $\sqrt{\dfrac{7.35 \cdot 10^{22}\,\text{kg}}{5.97 \cdot 10^{24}\,\text{kg}}} = 0.11096$ and $x = \dfrac{3.84 \cdot 10^{5}\,\text{km}}{1.11096} = 3.456 \cdot 10^{5}\,\text{km}$. The equation $\dfrac{d - x}{x} = -\sqrt{\tfrac{m_\text{K}}{M}}$ also has a second root, $x \approx 4.32 \cdot 10^{5}\,\text{km}$ beyond the Moon, but it is rejected because the probe is between the Earth and the Moon.
 **Answer:** $346\,000\,\text{km}$, that is, $3.46 \cdot 10^{5}\,\text{km}$, three significant figures as in the masses and the distance.
 **Reasonableness:** The point is about $90\,\%$ of the way to the Moon, which makes sense because the mass of the Earth is about $81$ times the mass of the Moon: the forces are equal when the distance to the Earth is $\sqrt{81} = 9$ times the distance to the Moon. Here $\tfrac{345\,600}{38\,400} \approx 9.0$.
 
@@ -430,4 +430,4 @@ and $21.1\,\text{kN} : 4 = 5.27\,\text{kN}$.
 
 **Answer:** $10^{0}\,\text{m/s}^2$.
 
-**Reasonableness:** With rounded values ($M = 7.0\ldots7.4\cdot10^{22}\,\text{kg}$, $R = 1.7\ldots1.8\cdot10^{6}\,\text{m}$) the result is $1.4\ldots1.7\,\text{m/s}^2$, always the same order of magnitude. The result is reasonable: the MAFY value $1.622\,\text{m/s}^2$ is about a sixth of the value on the Earth, $9.81\,\text{m/s}^2$, and the Moon has a hundredth of the mass of the Earth but a quarter of its radius.
+**Reasonableness:** With rounded values ($M = 7.0\ldots7.4\cdot10^{22}\,\text{kg}$, $R = 1.7\ldots1.8\cdot10^{6}\,\text{m}$) the result is $1.4\ldots1.7\,\text{m/s}^2$, always the same order of magnitude. The result is reasonable: the MAFY value $1.622\,\text{m/s}^2$ is about a sixth of the value on the Earth, $9.81\,\text{m/s}^2$, and the Moon has about one eightieth of the mass of the Earth but a quarter of its radius.
