@@ -500,6 +500,8 @@ def generic(lid):
         if n_opt:                                         # optional activities: closed, named boxes that open from the keyboard
             st = pg.evaluate("[...document.querySelectorAll('details.opt')].map((d) => [d.open, /Valinnainen|Syventävä|Lisätiedoksi/.test(d.querySelector('summary').textContent) || !d.querySelector('.opt-tag'), !!d.querySelector('.activity[id]')])")
             check("optional activities start closed, are named Valinnainen (or Syventävä, Lisätiedoksi: LOPS 2019 extension, teacher 2026-11-07) and keep their ids (closed required boxes carry no tag)", all(not o and v and i for o, v, i in st), str(st))
+            parts = pg.evaluate("[...document.querySelectorAll('details.opt:not(.kc-fold) > summary')].map((s) => [...s.childNodes].filter((n) => !n.classList?.contains('opt-tag') && n.textContent.trim()).map((n) => n.nodeName))")
+            check("an optional box's title is one element, so a formula in it cannot break into flex columns", all(p == ["SPAN"] for p in parts), str(parts))
             pg.locator("details.opt > summary").first.focus(); pg.keyboard.press("Enter")
             check("an optional box opens from the keyboard", pg.locator("details.opt").first.evaluate("(d) => d.open"))
             pg.evaluate("document.querySelectorAll('details.opt').forEach((d) => { d.open = true; })")   # the rest of the run treats them like the others
