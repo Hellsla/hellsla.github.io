@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b9060fb1aa971864
+CONTENT-HASH: beeeafe902ec35ab
 
 ## Blocking
 None.
@@ -8,8 +8,9 @@ None.
 None.
 
 ## Checked
-- Both earlier Blocking findings are gone: the hints with the wrong unit, 16 (L2-06) and -189.35 (L3-06), were removed.
-- Delta judged: the 16 mistake hints in the packet's diff, the LaTeX formula $m = eE$ in L2-03 included.
-- Every wrong value recomputed from the task data with the mistake its hint describes; all agree, and all equal the Finnish set's.
-- All answers recomputed; all within tolerance. No wrong value is within 5 % of its answer.
-- Hash the same at the start and at the end. The built page was not opened.
+- Delta judged: only the two mistake hints added back, L2-06 value 16 and L3-06 value -189.35.
+- L2-06: 61 Mt - 45 Mt = 16 Mt, a change in millions of tonnes as the hint says; the answer is 16 : 61 = 26.2 %.
+- L3-06: 57.47 - 246.82 = -189.35 g/kWh, as the hint says; the answer is -189.35 : 246.82 = -76.7 %.
+- The unit error found earlier in these two hints is corrected: Mt and g/kWh are now named as the units of the change.
+- Neither value is within the tolerance of its answer or equal to the other mistake value of its task.
+- Hash the same at the start and at the end. The rest of the set was not judged again; the built page was not opened.

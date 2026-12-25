@@ -269,6 +269,7 @@
         ]
       },
       "mistakes": [
+        {"value": 16, "feedback": "Tämä on muutos miljoonina tonneina. Kysytään prosentteja."},
         {"value": 35.5556, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."}
       ]
     },
@@ -734,7 +735,8 @@
         ]
       },
       "mistakes": [
-        {"value": -329.476, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."}
+        {"value": -329.476, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."},
+        {"value": -189.35, "feedback": "Tämä on muutos yksikössä g/kWh. Kysytään prosentteja."}
       ]
     }
   ]

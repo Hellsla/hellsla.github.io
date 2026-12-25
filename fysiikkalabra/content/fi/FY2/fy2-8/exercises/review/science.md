@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a8c41d132444ce9a
+CONTENT-HASH: a9c9bf0023a687aa
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta judged: the L2-03 hint's formula as LaTeX, and the hints for 16 (L2-06) and -189,35 (L3-06) removed.
-- L2-03: $m = eE$ is the lesson's formula; the wrong value 12 · 490 = 5880 fits the hint.
-- L2-06 and L3-06: the hints left are right, 16 : 45 = 35,6 % and -189,35 : 57,47 = -329,5 %, both against the final value.
-- All answers and wrong values recomputed from the task data; all agree.
-- Hash the same at the start and at the end. The built page was not opened.
+- Delta judged: only the two mistake hints added back, L2-06 value 16 and L3-06 value -189.35.
+- L2-06: 61 Mt - 45 Mt = 16 Mt, a change in millions of tonnes as the hint says; the answer is 16 : 61 = 26.2 %.
+- L3-06: 57.47 - 246.82 = -189.35 g/kWh, as the hint says; the answer is -189.35 : 246.82 = -76.7 %.
+- Neither value is within the tolerance of its answer or equal to the other mistake value of its task.
+- Hash the same at the start and at the end. The rest of the set was not judged again; the built page was not opened.
