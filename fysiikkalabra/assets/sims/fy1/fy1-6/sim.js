@@ -204,7 +204,7 @@ new p5((p) => {
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
-    p.noStroke(); p.fill(...(col || [35, 35, 35])); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === COL.A ? [179, 84, 0] : col || [35, 35, 35])); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
   }
   // gradient fill (raw canvas, inside save/restore so p5's own fill state is untouched) with a thin outline

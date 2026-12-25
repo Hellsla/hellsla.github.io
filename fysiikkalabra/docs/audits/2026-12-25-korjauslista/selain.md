@@ -130,17 +130,21 @@ Ehdotukset (ei muutettu), `selain/ehdotus-sim-*.png`: fy1-6 `#b35400`, fy7-14 `#
 fy6-2:n vaaleaa oranssia tekstiä harmaalla mittarilla ei korjaa tekstin väri (valkoinenkin on 4,49:1); mittarin pohjaa
 pitäisi tummentaa, ja oranssi korostus näyttää valitun mittausalueen, joten se kannattaa säilyttää.
 
+**Jatko (B 1037, ”Hyväksyn kaikki kuusi suositusten mukaan”):** fy5-4 ja fy8-14 `#a84300`, fy1-6 ”A” `#b35400`,
+fy3-5 vihreä W ja arvo `#237a34`, fy7-14 ½λ `#c2255c`; vain tekstit. Mitattu kolmella kielellä 1280 ja 360 px:llä:
+fy1-6 4,81, fy3-5 4,66, fy5-4 4,66, fy7-14 5,42, fy8-14 5,09 (pienimmät arvot). Yllä olevan taulukon kaksi alle
+4,5:1:n arvoa on näin korjattu. B 1037 on pohjahaarassa; ennen yhdistämistä sen on oltava `main`issa. Tämän jälkeen
+`sim.js`-muutokset kuuluvat kurssien tekijöille (haarat `claude/sim-fyN`).
+
 ## Kysymykset opettajalle
 
 1. **Puhelimen simulaationimiöt (UX-02):** 360 px:ssä canvas on 294 px leveä, ja pienimmät KaTeX-nimiöt ovat
    9,4–12,5 px (pienin fy3-1). Teoriakuvissa pienimmät: fy2-4 ja fy4-10 8,2 px, fy4-6 8,8 px, fy3-13 8,9 px. Suurentaminen muuttaa
    ulkoasua. Ehdotus: tavoite vähintään 12 px simulaatio kerrallaan, kuvaparit hyväksyttäväksi.
 2. **fy5-13:** korjaus näyttää 700 Hz:llä 36 solmupistettä (ennen 26). Hyväksytäänkö (kuvapari)?
-3. **fy5-4 ja fy8-14:** käytetäänkö näissä kahdessa tummempaa sävyä `#a84300`, jotta 4,5:1 täyttyy?
-4. **fy1-6, fy7-14, fy3-5:** hyväksytäänkö ehdotetut sävyt (kuvaparit)?
-5. **SIM-07, ehdotus:** lisätäänkö ”Tee mittaus oikeasti” -linkki näihin viiteen lukuun: fy4-6 → liukukitka,
+3. **SIM-07, ehdotus:** lisätäänkö ”Tee mittaus oikeasti” -linkki näihin viiteen lukuun: fy4-6 → liukukitka,
    fy4-10 → liikemäärä, fy5-9 → heiluri, fy5-13 → resonanssi, fy7-10 → taitekerroin?
-6. **SIM-04, ehdotus:** yksi avoin tehtävä (”valitse itse, mitä muutat, ja perustele johtopäätös”) lukuihin fy5-9
+4. **SIM-04, ehdotus:** yksi avoin tehtävä (”valitse itse, mitä muutat, ja perustele johtopäätös”) lukuihin fy5-9
    (mistä jaksonaika riippuu), fy4-6 (mistä kiihtyvyys riippuu) ja fy6-3 (mistä langan resistanssi riippuu)?
 
 ## Kohtien tila
@@ -150,10 +154,10 @@ pitäisi tummentaa, ja oranssi korostus näyttää valitun mittausalueen, joten 
 | SIM-01 | korjattu | Laskentamalli verrattu omaan arvoon jokaisessa simulaatiossa; 6 vikaa korjattu. Katselmoinnit puuttuvat. |
 | SIM-02 | vaatii päätöksen | Puutteet yllä (fy4-14, fy6-12, fy7-8, fy5-12). Muut mallilaatikot vain agenttien lukemina. |
 | SIM-03 | jo kunnossa | Luettu fy1-3, fy1-4, fy5-7, fy8-16: simuloitu tai esimerkkiaineisto nimetään. Ei kaikkia lukuja. |
-| SIM-04 | vaatii päätöksen | Ohjattuja kokeita 237, avointa muuttujan valintaa ei pyydetä; kysymys 6. |
+| SIM-04 | vaatii päätöksen | Ohjattuja kokeita 237, avointa muuttujan valintaa ei pyydetä; kysymys 4. |
 | SIM-05 | jo kunnossa | Kopioi taulukko jokaisessa koetaulukossa; CSV-latausta ei ole kytketty. |
 | SIM-06 | jo kunnossa | Ennuste ja oma johtopäätös tai tulkinta joka sivulla; mallivastauksia ei luettu kaikkia. |
-| SIM-07 | vaatii päätöksen | Linkki oikeaan tutkimukseen vain kahdesta luvusta; kysymys 5. |
+| SIM-07 | vaatii päätöksen | Linkki oikeaan tutkimukseen vain kahdesta luvusta; kysymys 3. |
 | SIM-08 | korjattu | Ääriarvot, nolla, reset, NaN, satunnaisuus: ks. ajot yllä. |
 | SIM-09 | jo kunnossa | Natiivit ohjaimet, nuolinäppäimet, napautukset; raahauskahvat `test_sims.py`. Oikealla laitteella ei testattu. |
 | SIM-10 | korjattu | fy5-6 ja fy8-5 (yllä). Kuvaajien pikselisijainteja ei verrattu kaikissa. |

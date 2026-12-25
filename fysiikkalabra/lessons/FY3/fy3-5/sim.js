@@ -44,6 +44,7 @@ new p5((p) => {
   const U = { hidas: 4, nopea: 60 };                                 // piston speed (px/s)
   const BAR = { ax: 432, x: [462, 516, 570], w: 32, y0: 72, y1: 318 };   // energy axis, bar centres, bar area
   const COL_W = [40, 150, 80], COL_Q = [205, 45, 60], COL_U = [125, 70, 190];
+  const COL_W_TEXT = [35, 122, 52];   // the green of W as text only, 4,5:1 on the light card (B 1037)
   const SLOW = [60, 130, 255], MID = [245, 215, 80], FAST = [255, 120, 30], VMAX = 480;
   const TAIL = 0.05, BOOST = 0.35, HN = 128, FL = 36;                // trail (s), speed-up shown (s), flashes, flash life (steps)
   const mix = (a, b, f) => a.map((x, i) => Math.round(x + (b[i] - x) * f));
@@ -248,7 +249,7 @@ new p5((p) => {
     if (move !== 0) {
       const ya = y0 + h / 2 - 34, xa = xp + PW + 14, L = 34;
       if (move < 0) arrow(xa + L, ya, xa, ya, COL_W, 4); else arrow(xa, ya, xa + L, ya, COL_W, 4);
-      p.fill(...COL_W); lab('$W$', xa + L / 2, ya - 10, p.CENTER);
+      p.fill(...COL_W_TEXT); lab('$W$', xa + L / 2, ya - 10, p.CENTER);
     }
     if (cond && Math.abs(qRate) > 0.2) {
       const L = 8 + 16 * Math.min(1, Math.sqrt(Math.abs(qRate) / 30)), out = qRate < 0, yt = y0 - WT - 4, yb = y0 + h + WT + 4;
@@ -290,7 +291,7 @@ new p5((p) => {
       if (hb > 2) { p.noStroke(); p.fill(31, 41, 51, 26); p.rect(bx + 2.5, vals[i] >= 0 ? y + 2 : y, BAR.w, hb - 2); }   // the bar's shadow on the card
       if (hb > 0.5) rect(bx, y, BAR.w, hb, grad(bx, 0, bx + BAR.w, 0, [[0, rgb(c, 0.9)], [0.35, rgb(mix(c, [255, 255, 255], 0.35))], [1, rgb(mix(c, [0, 0, 0], 0.25))]]));
       if (hb > 3) { frame(bx, y, BAR.w, hb, rgb(mix(c, [0, 0, 0], 0.45), 0.8)); line(bx + 1.5, vals[i] >= 0 ? y + 1.5 : y + hb - 1.5, bx + BAR.w - 1.5, vals[i] >= 0 ? y + 1.5 : y + hb - 1.5, 'rgba(255,255,255,0.6)'); }
-      p.fill(...c); p.textSize(ts(12));
+      p.fill(...(c === COL_W ? COL_W_TEXT : c)); p.textSize(ts(12));
       if (vals[i] >= 0) lab(`$${txs(vals[i], dec)}$`, BAR.x[i], yv - 5, p.CENTER); else lab(`$${txs(vals[i], dec)}$`, BAR.x[i], yv + 4 + ts(11), p.CENTER);
       p.textSize(ts(15)); p.textStyle(p.BOLD); lab(names[i], BAR.x[i], 352, p.CENTER); p.textStyle(p.NORMAL);
     }
