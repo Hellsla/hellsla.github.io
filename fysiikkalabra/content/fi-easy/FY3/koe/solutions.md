@@ -182,7 +182,7 @@ $W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
 **Järkevyys:** Työstä noin $6\,\text{J}$ nostaa mäntää ja punnusta ($117{,}7\,\text{N} \cdot 0{,}0512\,\text{m}$) ja noin $21\,\text{J}$ työntää ulkoilmaa pois tieltä. Pieni sylinteri tekee pienen työn.
 
 ### d)
-**Annettu:** $Q = 93\,\text{J}$ ja $W = 26{,}7\,\text{J}$
+**Annettu:** $Q = 93\,\text{J}$ ja ilman tekemä työ $26{,}7\,\text{J}$ (kohta c)
 **Kysytty:** sisäenergian muutos $\Delta U$ ja selitys
 **Periaate:** Energia säilyy. Ilman saama lämpö kuluu osaksi ilman tekemään työhön, ja loppu kasvattaa ilman sisäenergiaa.
 **Kaava:** $\Delta U = Q + W$. Tässä $W$ on ilmaan tehty työ. Ilma tekee c-kohdan työn, joten ilmaan tehty työ on $W = -26{,}7\,\text{J}$.

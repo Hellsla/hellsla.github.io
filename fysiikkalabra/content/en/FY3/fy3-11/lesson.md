@@ -117,7 +117,7 @@ where $W$ is the work done by the gas (J), $p$ the pressure of the gas (Pa) and 
 ```kaavat
 first law of thermodynamics :: \Delta U = Q + W
 ```
-where $Q$ is the quantity of heat transferred to the gas (J) and $W$ the work done on the gas (J), as in the chapter *Internal energy, heat and conservation of energy*. So in the first law $W$ is the work done on the gas. The work done by the gas is written $W_\text{g} = p\,\Delta V$: when the gas expands, the work done on it is $W = -W_\text{g}$, so $\Delta U = Q - W_\text{g} = Q - p\,\Delta V$.
+where $Q$ is the quantity of heat transferred to the gas (J) and $W$ the work done on the gas (J), as in the chapter *Internal energy, heat and conservation of energy*. So in the first law $W$ is the work done on the gas. When the same calculation needs both the work done by the gas and the work done on it, the work done by the gas is written $W_\text{g} = p\,\Delta V$: when the gas expands, the work done on it is $W = -W_\text{g}$, so $\Delta U = Q - W_\text{g} = Q - p\,\Delta V$.
 
 During one cycle of a heat engine, the work done and the efficiency are
 ```latex

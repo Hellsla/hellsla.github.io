@@ -117,7 +117,7 @@ missä $W$ on kaasun tekemä työ (J), $p$ kaasun paine (Pa) ja $\Delta V$ kaasu
 ```kaavat
 lämpöopin 1. pääsääntö :: \Delta U = Q + W
 ```
-missä $Q$ on kaasuun siirtynyt lämpö (J) ja $W$ kaasuun tehty työ (J), kuten luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Pääsäännössä $W$ on siis kaasuun tehty työ. Kaasun tekemälle työlle käytetään merkintää $W_\text{k} = p\,\Delta V$: kun kaasu laajenee, siihen tehty työ on $W = -W_\text{k}$, joten $\Delta U = Q - W_\text{k} = Q - p\,\Delta V$.
+missä $Q$ on kaasuun siirtynyt lämpö (J) ja $W$ kaasuun tehty työ (J), kuten luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Pääsäännössä $W$ on siis kaasuun tehty työ. Kun samassa laskussa tarvitaan sekä kaasun tekemä että kaasuun tehty työ, kaasun tekemälle työlle käytetään merkintää $W_\text{k} = p\,\Delta V$: kun kaasu laajenee, siihen tehty työ on $W = -W_\text{k}$, joten $\Delta U = Q - W_\text{k} = Q - p\,\Delta V$.
 
 Lämpövoimakoneen yhden kierroksen aikana tekemä työ ja hyötysuhde ovat
 ```latex

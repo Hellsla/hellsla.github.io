@@ -182,7 +182,7 @@ $W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
 **Reasonableness:** Of the work, about $6\,\text{J}$ lifts the piston and the mass ($117.7\,\text{N} \cdot 0.0512\,\text{m}$) and about $21\,\text{J}$ pushes the outside air out of the way. A small cylinder does a small amount of work.
 
 ### d)
-**Given:** $Q = 93\,\text{J}$ and $W = 26.7\,\text{J}$
+**Given:** $Q = 93\,\text{J}$ and the work done by the air $26.7\,\text{J}$ (part c)
 **Find:** the change in internal energy $\Delta U$ and an explanation
 **Principle:** Energy is conserved: part of the heat received by the air is used in the work done by the air, and the rest increases the internal energy of the air.
 **Formula:** $\Delta U = Q + W$, where $W$ is the work done on the air. The air does the work of part c, so the work done on the air is $W = -26.7\,\text{J}$.
