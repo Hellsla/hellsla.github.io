@@ -234,6 +234,20 @@
       "min": 2
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Design your own experiment",
+      "prompt": "Investigate what the acceleration of a sliding box depends on. Choose one quantity to change yourself: the angle, the mass or the surfaces. Decide which values you keep the same and which three values you try. Make sure that the box slides in every trial. Record the accelerations in a table. What can you conclude about the effect of the quantity you chose, and what can you not conclude from this experiment?",
+      "criteria": [
+        "The answer changes one quantity at a time and says which values are kept the same.",
+        "The answer chooses values so that the box slides in every trial and records three accelerations.",
+        "The answer says what can and cannot be concluded: the effect of the other quantities was not studied, and the numbers are values of the model."
+      ],
+      "model": "I change the angle and keep the mass ($2.0\\,\\text{kg}$) and the surfaces (wood on wood) the same. I choose the angles $30^\\circ$, $35^\\circ$ and $40^\\circ$, because the box only slides when the angle is at least $27^\\circ$.\n\n| $\\alpha$ | $30^\\circ$ | $35^\\circ$ | $40^\\circ$ |\n|---|---|---|---|\n| $a$ | $2.36\\,\\text{m/s}^2$ | $3.22\\,\\text{m/s}^2$ | $4.05\\,\\text{m/s}^2$ |\n\nThe acceleration grows as the angle grows. The equation of motion explains the result: $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$, and as the angle grows, $\\sin\\alpha$ grows and $\\cos\\alpha$ decreases.\n\nIf I change the mass at the angle $40^\\circ$, the acceleration is $4.05\\,\\text{m/s}^2$ with both $2.0\\,\\text{kg}$ and $4.0\\,\\text{kg}$. If I change the surfaces at the angle $40^\\circ$, the acceleration is $4.80\\,\\text{m/s}^2$ (plastic on wood), $4.05\\,\\text{m/s}^2$ (wood on wood) and $1.80\\,\\text{m/s}^2$ (rubber on wood): the larger the coefficient of kinetic friction, the smaller the acceleration.\n\nFrom one experiment you can conclude only the effect of the quantity I changed. The numbers are values of the model. They do not show that a real box would slide exactly like this, because in the model the coefficient of friction is constant and there is no air resistance."
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",

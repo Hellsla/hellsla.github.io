@@ -234,6 +234,20 @@
       "min": 2
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Suunnittele oma koe",
+      "prompt": "Tutki, mistä liukuvan laatikon kiihtyvyys riippuu. Valitse itse yksi suure, jota muutat: kulma, massa tai pinnat. Päätä, mitkä arvot pidät samoina ja mitkä kolme arvoa kokeilet. Huolehdi siitä, että laatikko liukuu jokaisessa kokeessa. Kirjaa kiihtyvyydet taulukkoon. Mitä voit päätellä valitsemasi suureen vaikutuksesta, ja mitä et voi päätellä tämän kokeen perusteella?",
+      "criteria": [
+        "Vastaus muuttaa yhtä suuretta kerrallaan ja kertoo, mitkä arvot pidetään samoina.",
+        "Vastaus valitsee arvot niin, että laatikko liukuu jokaisessa kokeessa, ja kirjaa kolme kiihtyvyyttä.",
+        "Vastaus kertoo, mitä kokeesta voi päätellä ja mitä ei: muiden suureiden vaikutusta ei tutkittu, ja luvut ovat mallin arvoja."
+      ],
+      "model": "Muutan kulmaa ja pidän samoina massan ($2{,}0\\,\\text{kg}$) ja pinnat (puu puulla). Valitsen kulmat $30^\\circ$, $35^\\circ$ ja $40^\\circ$, koska laatikko liukuu vasta, kun kulma on vähintään $27^\\circ$.\n\n| $\\alpha$ | $30^\\circ$ | $35^\\circ$ | $40^\\circ$ |\n|---|---|---|---|\n| $a$ | $2{,}36\\,\\text{m/s}^2$ | $3{,}22\\,\\text{m/s}^2$ | $4{,}05\\,\\text{m/s}^2$ |\n\nKiihtyvyys kasvaa, kun kulma kasvaa. Liikeyhtälö selittää tuloksen: $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$, ja kulman kasvaessa $\\sin\\alpha$ kasvaa ja $\\cos\\alpha$ pienenee.\n\nJos muutan massaa kulmalla $40^\\circ$, kiihtyvyys on $4{,}05\\,\\text{m/s}^2$ sekä massalla $2{,}0\\,\\text{kg}$ että massalla $4{,}0\\,\\text{kg}$. Jos muutan pintoja kulmalla $40^\\circ$, kiihtyvyys on $4{,}80\\,\\text{m/s}^2$ (muovi puulla), $4{,}05\\,\\text{m/s}^2$ (puu puulla) ja $1{,}80\\,\\text{m/s}^2$ (kumi puulla): mitä suurempi liukukitkakerroin, sitä pienempi kiihtyvyys.\n\nYhdestä kokeesta voi päätellä vain sen suureen vaikutuksen, jota muutin. Luvut ovat mallin arvoja. Ne eivät osoita, että oikea laatikko liukuisi täsmälleen näin, koska mallissa kitkakerroin on vakio eikä ilmanvastusta ole."
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
