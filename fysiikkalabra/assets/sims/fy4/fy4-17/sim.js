@@ -237,7 +237,9 @@ new p5((p) => {
     p.stroke(...RED); p.strokeWeight(3.5 * U); p.line(x, ya, x, y2 - dir * Hd * 0.8);
     p.noStroke(); p.fill(...RED); p.triangle(x, y2, x - Hd * 0.42, y2 - dir * Hd, x + Hd * 0.42, y2 - dir * Hd);
     const end = push ? ya : y2, below = push ? dir < 0 : dir > 0;           // the label at the free end, away from the body
-    const lx = side === 'r' ? x + 10 * U : x - 10 * U, ly = below ? end + fh * 0.9 : end - fh * 0.2;
+    const bot = D.y + D.h / 2, inEdge = !push && dir > 0 && end + 0.15 * fh < bot + 2 && end + 1.15 * fh > bot - 2;   // a short G: its label would sit on the box's lower edge, so it goes beside the arrow, inside the box
+    const lx = side === 'r' ? x + 10 * U : x - 10 * U, raw = inEdge ? D.y + fh * 0.25 : below ? end + fh * 0.9 : end - fh * 0.2;
+    const ly = push && dir > 0 ? Math.min(raw, D.y - D.h / 2 - fh * 0.4) : raw;   // a short push from above: its label stays clear of the box's upper edge
     lab(name, lx, ly, side === 'r' ? 'l' : 'r', fh, RED);
   }
 

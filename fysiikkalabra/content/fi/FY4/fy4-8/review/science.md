@@ -1,21 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 479a63751ebfcfc4
+VERDICT: PASS
+CONTENT-HASH: 73c909c685321706
 
 ## Blocking
-- inquiry.json:122 (pred-3, feedback of "Kaarevalla radalla") — **B**: "Pidempi rinne on myös loivempi, joten kiihtyvyys on pienempi" holds only on average. The simulation's curved track starts at 58° from 10 m and stays steeper than the 45° track down to 6.2 m, so the acceleration is at first larger there, and the picture shows it. — Write "keskimäärin loivempi, joten kiihtyvyys on keskimäärin pienempi". Likewise line 118: "Jyrkkä rinne kiihdyttää keskimäärin enemmän mutta lyhyemmän matkan".
-- inquiry.json:331 (johtopaatos, 4th criterion) — **A** (assessment): the criterion requires that the lost mechanical energy became internal energy, but the prompt (line 326) asks only when the energy is conserved, how much it decreases and why the mass does not matter. — Add the question to the prompt ("Mihin mekaaninen energia silloin muuttuu?") or remove the criterion.
 
 ## Polish
-- lesson.md:85 — "Vaunun nopeus … riippuu silloin vain siitä, kuinka paljon alemmas se on … laskeutunut" needs a start from rest; the context only implies it — "Levosta lähteneen vaunun nopeus …".
-- lesson-answers.py:889–897 — RK4 steps straight across the bends of the straight track (h2 8.3684 m, v 14.0099 m/s), while sim.js now splits the step exactly (8.3701 m, 14.0071 m/s); no published number changes — use the same splitting.
+- lesson.md:121 — "Kitkan ja ilmanvastuksen tekemä negatiivinen työ kasvaa jokaisella kuljetulla metrillä": a negative quantity that "grows" is ambiguous; the Kaava section already says it exactly ("sen itseisarvo kasvaa") — "Kitkan ja ilmanvastuksen tekemän negatiivisen työn itseisarvo kasvaa …".
+- lesson-answers.py:889–897 — RK4 steps straight across the bends of the straight track (v 14.0099 m/s), while sim.js splits the step exactly (14.0071 m/s); no published number changes — use the same splitting.
 
 ## Checked
-- All numbers of the worked example, the cart, virhe, siirto and check-2, with their mistake values, recomputed with own formulas: they agree.
-- Experiment values from an independent energy balance: v 14.007 m/s; 100 N: −4.737 kJ; 200 N: s 45.94 m, h2 7.659 m, −9.188 kJ.
-- Simulation run in the browser with nine settings (both tracks, F 0–300 N, h1 5–20 m, m 400–800 kg): v_pohja, h2, s and ΔE_mek = W agree with theory; straight track exact.
-- sim.js: Newton's second law along the track, energies from the state, W from −F s; bars to one scale.
-- Experiments 1–3 lock everything but the varied parameter; the measured keys exist in simState.
+- Both blocking items of the previous report are fixed: pred-3's feedback says "keskimäärin", and the conclusion's prompt now asks where the mechanical energy goes, as its 4th criterion requires. The start from rest is stated in the theory.
+- Worked example (924.16 − 1569.6 = −645.44 J; 9.90 m/s; 41 %; 27 N), cart (36 J, 6.0 m/s), virhe (43.6 J, 4.2 and 6.4 m/s), siirto 4.852 m/s and check-2 14.69 m/s with every mistake value: recomputed with own formulas, all agree.
+- Experiment values from an independent energy balance: v 14.007 m/s; 100 N: −4.737 kJ; 200 N: s 45.94 m, h2 7.659 m, −9.188 kJ: agree with the feedback and the model answer.
+- Simulation run in the browser with eight settings (both tracks, F 0–300 N, h1 5–20 m, 400 and 800 kg): v_pohja, h2 and s agree with theory to four decimals, ΔE_mek = W within 0.04 J.
+- sim.js: Newton's second law along the track, energies from the state, W from −F s; bars to one scale; the model's limits are stated. The simulation tests' changes add assertions and loosen none.
+- Experiments 1–3 lock everything but the varied parameter, and the measured keys exist in simState.
 - Derivation of the work–energy relation, signs of work, displacement against distance, and the two meanings of W: correct, conditions stated.
-- Figures: laakso (car 2 at h/2, speed arrows 1 : √2, equal bar sums), tyo (directions), palkit (160 − 64 = 96): correct.
-- Every choice has exactly one correct option; exit ticket and check-3 criteria agree with the theory.
+- Figures: laakso (car 2 at h/2, speeds 1 : √2, equal bar sums), tyo (directions, W signs), palkit (160 − 64 = 96), hero: correct.
+- Every choice has exactly one correct option with right feedback; exit ticket, check-3 criteria, summary and theory agree.
 - Scope within FY4; hash the same at start and end.

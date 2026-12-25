@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 1d960db08c84f55e
+CONTENT-HASH: c4f456385a4180cb
 
 ## Blocking
 
 ## Polish
-- lesson.md:80 — (carried over) "Joka kokeessa vaaditaan samaa" says every exam asks for this, but only some exams were checked — "yleensä" or "näissä kokeissa".
-- inquiry.json:123 — (carried over) "vetämällä sen kärkeä": in a push the grip is at the tail — "nuolen vapaata päätä".
-- Simulation, model box — (carried over, not looked up again) it does not say that the moving ground stops speeding up at 12 m/s and the v arrow stops growing at about 5.5 m/s while the printed v goes on — add one sentence.
+- lesson.md:80 — "Joka kokeessa vaaditaan samaa" speaks of every exam, but the evidence is five checked exams — "Näissä kokeissa" or "yleensä".
+- inquiry.json:123 — "vetämällä sen kärkeä": when the sled is pushed, the grip is at the tail of the arrow — "nuolen vapaata päätä".
+- inquiry.json:124 — the model box does not say that the run stops at 12 m/s, although the readout still shows a > 0 — add "Ajo pysähtyy, kun nopeus on 12 m/s".
+- sim.js, `situation()` — the v arrow stops growing at about 5.5 m/s (80 px limit), while v rises to 12 m/s; the code comment says both stop at VMAX — scale the arrow to 12 m/s.
 
 ## Checked
-- Delta empty: the hash equals the one passed, and the packet's diff has no lines. Nothing in the lesson was re-reviewed or recomputed this round.
-- The quoted wordings at lesson.md:80 and inquiry.json:123 are still on disk.
-- (earlier review) Full review: lesson, inquiry, exit ticket, sim-spec and sim.js read. Numbers compared with the Finnish version: no differences.
-- (earlier review) Own script: example a = 2.96 m/s², N = 71.8 N. Transfer tasks and checks: 4.89, 22.6, 51.2, 52.0 and 147.7 N; the mistake values match their feedback. All agree.
-- (earlier review) Experiments: N = 196.2/146.2/109.6 N (pull) and 196.2/246.2/282.8 N (push); a = 5.0/4.33/2.5 m/s². Only the angle varies, and simState gives these keys.
-- (earlier review) Condition: at the largest setting (150 N, 80°, 20 kg) N = 48.5 N > 0, so the box never lifts off.
-- (earlier review) The simulation was judged from its code, not run. Its build mode rejects a "force of motion", friction on the smooth floor and wrong directions or lengths.
-- (earlier review) Predictions, options and checks: exactly one is correct in each, and the feedback is right.
-- (earlier review) Figures viewed: the pictures of hero, tilanne, suunnat and komponentit, and the drawings of figures.py. Forces, contact points and directions are right; each wrong option shows the error its task means.
-- (earlier review) Solution diagrams rendered from their specs: they agree with the motion, and components are dashed.
+- Full review: lesson, inquiry, exit ticket, lesson-answers.py, sim-spec and sim.js read; hash the same at start and end.
+- Own script, worked example: a = 2.96 m/s², N = 71.8 N, T_x = 65.5 N, T_y = 45.9 N, G = 118 N, 5.5 m/s² without friction. All agree.
+- Own script, inquiry: 4.89 N, 22.62 N, 51.22 N, 52.0 N and 147.7 N; every common-mistake value matches its feedback.
+- Simulation run in the preview at 0°, 30° and 60°: N = 196.2/146.2/109.6 N (pull), 196.2/246.2/282.8 N (push); a = 5.0/4.33/2.5 m/s²; ΣF_y = 0. The experiments' measured keys agree, and only the angle varies.
+- Changed run: v rises at a, the run stops at 12 m/s, and Käynnistä then starts again from zero.
+- Build mode: an empty diagram fails all three criteria; three right forces in their starting directions pass only "voimat". The rest of the check was judged from code.
+- Limit: at 150 N, 80° and 20 kg N = 48.5 N > 0, so the sled never leaves the ice.
+- Figures viewed: hero, tilanne, suunnat, komponentit, virhe, the four tukivoima options and the four lift options. Forces, directions, contact points and relative lengths are right; each wrong option shows its intended error. Worked-example arrows are to scale (1.15 px/N, 35°).
+- Predictions, checks and choices: exactly one correct option each, feedback physics right. Glide option figures and malli-tyonto judged from their descriptions or code, not viewed.
+- Theory, summary, model answers, rubric and exit ticket agree; content stays inside FY4 scope.
