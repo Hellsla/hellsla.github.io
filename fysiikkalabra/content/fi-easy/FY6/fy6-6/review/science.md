@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f591e95766d0fda4
+CONTENT-HASH: ca3046d3b5cc156a
 
 ## Blocking
+None.
 
 ## Polish
-
+- inquiry.json, conclusion's model answer (not in this diff, still open from the last report) — "Siksi $P_2$ ei kasvanut koko ajan" suggests a rise first, but at the suggested values P₂ only falls: 9,0 → 8,0 → 5,76 W (R₂ = 4, 8, 16 Ω) — say that P₂ decreased.
 
 ## Checked
-batch delta review: recomputed 12 · 0.50 = 6.0 W; 230² : 900 = 58.8 Ω, 900 : 230 = 3.91 A, cord 0.77 W, ratio 1176 ≈ 1200; 4.0 W and 8.0 W at 1.0 A; per-coulomb wording agrees in prior, theory and feedback; Joule's law mechanism right; one correct option kept. Figure changes are listed as teacher-approved without a diff and were not judged again.
+- batch delta review: the prompt's new last sentence agrees with the last criterion and the model answer's end. Series 4,0 and 8,0 W and parallel 36 and 18 W recomputed, right. Simulation not rerun.

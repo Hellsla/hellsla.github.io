@@ -220,7 +220,7 @@ def car(f, x, yg, w=380):
 def hero():
     f = H.hero("fy616-hero", "Kuvitus: talvi-ilta ja punainen omakotitalo lumen keskellä. Talon ikkunoista loistaa valo, ja "
                "saunan piipusta nousee savua. Talon päätyseinällä on latausasema, josta kiemurteleva latauskaapeli kulkee "
-               "pihalla seisovan sinisen sähköauton etuoven alla olevaan latausliitäntään. Taustalla on kuusia ja sähkölinjan "
+               "pihalla seisovan sinisen sähköauton etulokasuojassa olevaan latausliitäntään. Taustalla on kuusia ja sähkölinjan "
                "pylväs, josta johdot tulevat talon katolle.")
     f.rect(0, 0, 1200, 600, H.grad(f, "fy616h-sky", COLD, ICE, y1=0, y2=470))
     for k in range(30):

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8487731a9ddeb434
+CONTENT-HASH: 1a4f2958e4d4e6b0
 
 ## Blocking
 None.
@@ -8,8 +8,4 @@ None.
 None.
 
 ## Checked
-- Full review: lesson text, inquiry, model part of the simulation code and all figures in the captures.
-- Changed description: D is below R3 and E below R2, the same as in both circuit figures, the simulation and the potential graph.
-- Recomputed: 0.30 A divides into 0.20 A and 0.10 A; potentials 9.0, 6.0 and 0 V; 1.92 mV between the feet of the bird; 3.0 V with the new zero point.
-- Potential graph: +9.0 V, −3.0 V, −6.0 V, sum zero.
-- Hash the same at the start and at the end.
+- batch delta review: the English prompt's new last sentence agrees with the last criterion and with the model answer's end (calculated by the model; wires and source without resistance). Currents 0.30 / 0.20 / 0.10 A recomputed, right. Simulation not rerun.

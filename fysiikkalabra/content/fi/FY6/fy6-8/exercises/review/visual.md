@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b449565b10148ff7
+CONTENT-HASH: e539f7b0eb4d0acd
 
 ## Blocking
--
+- none
 
 ## Polish
--
+- none
 
 ## Checked
-- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-8.html: L3-04. Contact sheets not reopened.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L2-02, L3-01, L3-03, L3-04 (first montage); no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
-illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

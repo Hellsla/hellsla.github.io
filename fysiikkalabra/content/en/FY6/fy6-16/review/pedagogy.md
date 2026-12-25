@@ -1,12 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 6ad66e9095847e20
+CONTENT-HASH: b779a51d006175d1
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY6/fy6-16/inquiry.json learn[2] — "explain with Joule's law a charging station's own circuit and residual current device, and why extension cords and loose joints heat up." (awkward; Joule's law does not explain the RCD) — "explain why a charging station has its own circuit and residual current device, and use Joule's law to explain why extension cords and loose joints heat up."
+- inquiry.json, ennuste-1 and ennuste-2 `pending` -- "Theory summary" is not the stage name, and the phase-current table sits in the closed "More to investigate" box -- "The feedback opens when the Theory stage is visible."
+- inquiry.json, tarkistus-1 -- the correct option is about twice as long as the distractors, which gives it away -- "A long, large load needs a supply sized for it and the required residual current protection."
+- lesson.md "The main fuse and simultaneous loads" -- why the remaining 3 A is not used is left out -- add "because charging a car needs a current of at least about $6\,\text{A}$".
+- lesson.md "One phase or three" -- "The same $40\,\text{kWh}$ charge" refers back to nothing -- "For example, a $40\,\text{kWh}$ charge takes ...".
 
 ## Checked
-- Redrawn home-wiring picture (kettle now on a socket) matches the one-phase text; moved charge-99 % label is a source diff only.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+- Learning path fits the slot and applies the module's ideas in a new setting; the opening question is answered in theory and conclusion.
+- Predictions precede the calculations, which can refute them; option feedback repairs the misconceptions.
+- Data tasks, the transfer task and the checks require the student to act; no answer is shown before commitment.
+- Worked example has seven stages with one step each; exit ticket tests P = 3UI and losses.
+- Contact sheet captures: figures and worked example legible at phone width; workload one lesson.
+- Exercise set not judged here.

@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: eb98705cd5d9fcfc
+CONTENT-HASH: dd5754066f9271de
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- exercises.json, fy6-6-L2-03 — carried over: a student who rounds normally to 16 V gets no explanation — add a mistake: value 16, "Raja-arvo pyöristetään alaspäin, jotta suurin sallittu teho ei ylity."
 
 ## Checked
-- Solution: voltage as electrical energy transformed per coulomb passing through is correct and followable.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: opiskelija wording, power explanation and the extra current digit read well and are consistent.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

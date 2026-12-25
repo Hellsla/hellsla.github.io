@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8859629a37a9d3e4
+CONTENT-HASH: f23ec5b69ec8fad9
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta: two solution texts.
-- L2-01: 1.0 Ω and 4.50 V recomputed; a flat-pack 4.5 V battery is the right description.
-- Task with the new and the aged battery: the lines 1.585 V − 0.25 Ω · I and 1.52 V − 1.1 Ω · I were compared with every table point; the greatest deviation is 0.01 V (aged, 0.40 A), so "on the line or at most 0.01 V from it" is right. The old text was not.
-- Share of the power heating the aged battery at 2.0 Ω: 35 %.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- Only the unit wording changed: all quantities in these tasks are in SI units, so no conversion is needed.
+- L2-01: flat 4.5 V pocket battery (3LR12), internal resistance of the order of an ohm: right.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
 - Hash the same at the start and at the end.

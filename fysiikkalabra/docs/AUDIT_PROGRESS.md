@@ -125,35 +125,35 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY6-01 | P1 | Virtapiiri | kesken | | |
-| FY6-02 | P1 | Virtapiiri | kesken | | |
-| FY6-03 | P1 | Mittaukset virtapiirissä | kesken | | |
-| FY6-04 | P1 | Mittaukset virtapiirissä | kesken | | |
-| FY6-05 | P1 | Resistanssi ja Ohmin laki | kesken | | |
-| FY6-06 | P2 | Resistanssi | kesken | | |
+| FY6-01 | P1 | Virtapiiri | korjattu | content/{fi,fi-easy,en}/FY6/fy6-1/lesson.md · kortit fi, en | lint, check_i18n, check_latex · concept_cards check ok |
+| FY6-02 | P1 | Virtapiiri | korjattu | fy6-1 lesson.md, exit-ticket.json, kalvot.json (fi, en) · content/*/FY6/fy6-10/lesson.md: "Eristeessä elektronit eivät pääse liikkumaan vapaasti paikasta toiseen, mutta jokaisen molekyylin varaukset siirtyvät hieman: molekyyli **polarisoituu**." fy6-1:n muotoilu (toinen ryhmä) yhtenäistettävä tähän | sama · luettu |
+| FY6-03 | P1 | Mittaukset virtapiirissä | korjattu | fy6-2 lesson.md, inquiry.json · kokeessa ja korteissa ei ristiriitaisia mittariväitteitä | sama · luettu |
+| FY6-04 | P1 | Mittaukset virtapiirissä | korjattu | fy6-2 lesson.md (tiivistelmä); teoria erottaa jo ihanteellisen ja todellisen mittarin; turvaohje ennallaan | sama |
+| FY6-05 | P1 | Resistanssi ja Ohmin laki | jo kunnossa | fy6-3 lesson.md: R = U : I on määritelmä jokaisessa pisteessä (Ominaiskäyrä-alaluku), Ohmin laki ehdolla "lämpötila pysyy samana", "Etsi virhe" erottaa tangentin; differentiaalista resistanssia ei lisätä | luettu |
+| FY6-06 | P2 | Resistanssi | jo kunnossa | fy6-3 inquiry.json koe-4 (valinnainen) tutkii poikkipinta-alan vaikutusta avoimella kysymyksellä, simulaatiossa A-säädin | luettu, simulaatiota ei ajettu |
 | FY6-07 | P0 | Sarjaankytkentä | korjattu | fy6-4 lesson, fy6-6 lesson, inquiry, meta, exercises, fy6-1 exercises ja inquiry. Jännite on energiaa varausyksikköä kohti (B 1030; fy6-1 B 1042). fy6-1:n luvulliset ”jokainen coulombi” -esimerkit pitävät paikkansa. | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
-| FY6-08 | P1 | Vastusten kytkennät, tehtävä 4-13 | kesken | | |
-| FY6-09 | P1 | Sekakytkennät | kesken | | |
-| FY6-10 | P1 | Kirchhoffin lait | kesken | | |
-| FY6-11 | P1 | Kirchhoffin lait | kesken | | |
-| FY6-12 | P1 | Sähköteho | kesken | | |
-| FY6-13 | P1 | Sähköteho | kesken | | |
-| FY6-14 | P1 | Sähköenergia kotona | kesken | | |
-| FY6-15 | P1 | Lähdejännite | kesken | | |
-| FY6-16 | P1 | Lähdejännite | kesken | | |
-| FY6-17 | P1 | Akut | kesken | | |
-| FY6-18 | P1 | Coulombin laki | kesken | | |
-| FY6-19 | P1 | Homogeeninen sähkökenttä | kesken | | |
-| FY6-20 | P1 | Potentiaalienergia | kesken | | |
-| FY6-21 | P1 | Potentiaalienergia | kesken | | |
-| FY6-22 | P1 | Kondensaattori | kesken | | |
-| FY6-23 | P1 | Kondensaattorin lataus | kesken | | |
-| FY6-24 | P1 | Puolijohteet ja diodi | kesken | | |
-| FY6-25 | P1 | Diodi, tiivistelmä | kesken | | |
-| FY6-26 | P1 | Sähköturvallisuus | kesken | | |
-| FY6-27 | P2 | Sähköturvallisuus | kesken | | |
-| FY6-28 | P1 | Sähköauto | kesken | | |
-| FY6-29 | P1 | Sähköauto | kesken | | |
+| FY6-08 | P1 | Vastusten kytkennät, tehtävä 4-13 | korjattu | fy6-4 exercises/solutions.md (3 kieltä), L2-05 | answers.py, lint, i18n, latex, check_solutions |
+| FY6-09 | P1 | Sekakytkennät | korjattu | fy6-4 lesson.md (teoria, tiivistelmä), solutions.md L2-08 (3 kieltä) | lint, i18n, latex |
+| FY6-10 | P1 | Kirchhoffin lait | jo kunnossa | fy6-5 teoria, kaavalaatikko (ΔV = 0 johtimessa) ja tiivistelmä sanovat, että resistanssittoman johtimen eri kohdissa on sama potentiaali | luettu |
+| FY6-11 | P1 | Kirchhoffin lait | korjattu | fy6-5/lesson.md, 3 kieltä; induktiota ei mainita | lint, i18n |
+| FY6-12 | P1 | Sähköteho | korjattu | fy6-6 lesson.md, kalvot.json; fy6-7 sanoo vakiotehon teoriassa, Ydinajatuksessa ja tiivistelmässä · koe, sovella, rutiinit | lint, i18n · luettu |
+| FY6-13 | P1 | Sähköteho | korjattu | fy6-6/lesson.md, 3 kieltä | lint, i18n |
+| FY6-14 | P1 | Sähköenergia kotona | korjattu | fy6-7/lesson.md, 3 kieltä; fy6-6 sanoo jo, että merkitty teho on teho nimellisjännitteellä · sama | lint, i18n · sama |
+| FY6-15 | P1 | Lähdejännite | jo kunnossa | content/*/FY6/fy6-8/lesson.md (Kaava: E ja Rs oletetaan vakioiksi, todellisella muuttuvat; oikosulkuvirtaa ei mitata) ja inquiry.json model; yhtään oikosulkukoetta ei ohjeisteta (haku tehtävistä, inquirysta) | haku |
+| FY6-16 | P1 | Lähdejännite | korjattu | lesson.md 3 kieltä; rinnankytkennän "vain samanlaisia ja yhtä täysiä" on jo teoriassa ja kalvoissa; valmistajan ohjeista ks. kysymys | lint, i18n, latex |
+| FY6-17 | P1 | Akut | korjattu | fy6-9 lesson.md 3 kieltä; kortti fy6-nimellisjannite jo "likiarvo"; valmistajan Wh-arvoa ei lisätty (ei välttämätön) | lint, i18n, latex |
+| FY6-18 | P1 | Coulombin laki | korjattu | fy6-10 lesson.md (3 kieltä), kalvot.json (fi, en) | lint 0 err, i18n 0 err, LaTeX ok |
+| FY6-19 | P1 | Homogeeninen sähkökenttä | korjattu | fy6-11 lesson.md (3 kieltä), kalvot.json (fi, en) | sama |
+| FY6-20 | P1 | Potentiaalienergia | korjattu | fy6-12 lesson.md (3 kieltä) | sama |
+| FY6-21 | P1 | Potentiaalienergia | korjattu | fy6-12 lesson.md (3 kieltä), kalvot.json (fi, en) | sama |
+| FY6-22 | P1 | Kondensaattori | jo kunnossa | content/*/FY6/fy6-13/lesson.md "Levykondensaattori": ehto (pieni etäisyys, homogeeninen kenttä, ei reunoja, eriste täyttää välin) on kaavan vieressä, samoin kalvoissa ja simulaation Mallin oletuksissa. Tiivistelmään ei lisätty (B: lukiotasolla ei johda väärään soveltamiseen). | luettu |
+| FY6-23 | P1 | Kondensaattorin lataus | korjattu | content/{fi,fi-easy,en}/FY6/fy6-13/lesson.md Tiivistelmä; teoriassa vastus jo mainittu | lint, i18n, latex |
+| FY6-24 | P1 | Puolijohteet ja diodi | korjattu | content/*/FY6/fy6-14/lesson.md teoria ja Tiivistelmä. FY8-6-yhtenäistys kuuluu FY8:lle. | lint, i18n, latex |
+| FY6-25 | P1 | Diodi, tiivistelmä | korjattu | content/*/FY6/fy6-14/lesson.md Tiivistelmä; teorian läpilyöntirajaus säilytetty | lint, i18n, latex |
+| FY6-26 | P1 | Sähköturvallisuus | korjattu | fy6-15 lesson.md Kaava: moottoreissa ja elektroniikassa todellinen virta voi olla suurempi kuin P:U; fy6-16 Kaava: teho lasketaan kuten tasajännitteellä · k1 j, rutiini sulake | luettu; ei muutosta · rutiini.py check ok |
+| FY6-27 | P2 | Sähköturvallisuus | vaatii testausta | Tukesin sivuja ei voitu lukea (WebFetch HTTP 403 2026-12-25: tukes.fi/-/lataa-sahkoautosi-turvallisesti, /kodin-sahkoturvallisuus/mita-sahkotoita-saan-tehda-itse, /kodin-sahkoturvallisuus/sahko-pihapiirissa-ja-ulkona, /-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia). Hakutulosten otteet eivät ole luettu lähde. Sivuja ei muutettu, tarkistuspäivää ei merkitty | ei testattu |
+| FY6-28 | P1 | Sähköauto | jo kunnossa | fy6-16 Kaava: tasainen kuorma, P = 3UI, U vaihe–nolla 230 V; 400 V -vaihtoehtokaavaa ei lisätty (ei tarvita soveltamiseen); kortti fy6-kolmivaihesahko mainitsee jo tehollisarvon ja tehokertoimen | luettu |
+| FY6-29 | P1 | Sähköauto | korjattu | fy6-16 lesson.md fi, fi-easy, en (yksi lause + tiivistelmän ehto) | check_i18n |
 
 ## FY7 (25 kohtaa; tekijä: FY7)
 

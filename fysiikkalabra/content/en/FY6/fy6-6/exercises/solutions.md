@@ -94,7 +94,7 @@
 **Find:** the power $P_{40}$ of the $40\,\text{W}$ bulb in watts in the series connection
 **Principle:** The marking of a bulb gives the power at the rated voltage, so the resistance is found from the formula $P = U^2 : R$. In a series connection the same current flows through both bulbs, and it is determined by the sum of the resistances. The power of each is $RI^2$.
 **Formula:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R &= \dfrac{U^2}{P} \\ U &= U_{40} + U_{100} \\ U &= (R_{40} + R_{100})I \\ I &= \dfrac{U}{R_{40} + R_{100}} \\ P_{40} &= R_{40} I^2 \end{aligned}$$
-**Conversions:** Not needed: all quantities are in base units.
+**Conversions:** Not needed: all quantities are already in SI units without prefixes.
 **Substitution:** $R_{40} = \dfrac{(230\,\text{V})^2}{40\,\text{W}} = 1322.5\,\Omega$, $R_{100} = \dfrac{(230\,\text{V})^2}{100\,\text{W}} = 529\,\Omega$, $I = \dfrac{230\,\text{V}}{1851.5\,\Omega} = 0.1242\,\text{A}$ and $P_{40} = 1322.5\,\Omega \cdot (0.1242\,\text{A})^2 = 20.4\,\text{W}$
 **Answer:** $20\,\text{W}$, two significant figures like the power $40\,\text{W}$.
 **Reasonableness:** The power of the $100\,\text{W}$ bulb is $$529\,\Omega \cdot (0.1242\,\text{A})^2 \approx 8.2\,\text{W}$$, so in series the $40\,\text{W}$ bulb shines brighter, because its resistance is larger and the current is the same. The power of each is smaller than the marked one, because across each there is only a part of the mains voltage.
@@ -172,7 +172,7 @@ When $P = 0$, $\Delta T = 0$, so the line passes through the origin.
 **Formula:** $$\begin{aligned} P_1 &= U_1 I_1 \\ P_2 &= U_2 I_2 \\ p &= \dfrac{P_2 - P_1}{P_1} \cdot 100\,\% \end{aligned}$$
 **Conversions:** Not needed: $\text{V} \cdot \text{A} = \text{W}$.
 **Substitution:** $P_1 = 3.0\,\text{V} \cdot 0.254\,\text{A} = 0.762\,\text{W}$ and $P_2 = 6.0\,\text{V} \cdot 0.346\,\text{A} = 2.076\,\text{W}$, so $p = \dfrac{2.076\,\text{W} - 0.762\,\text{W}}{0.762\,\text{W}} \cdot 100\,\% = 172\,\%$
-**Answer:** $172\,\%$, rounded $1.7 \cdot 10^{2}\,\%$ or about $170\,\%$, two significant figures like the measurements of the current and the voltage.
+**Answer:** $172\,\%$, rounded $1.7 \cdot 10^{2}\,\%$ or about $170\,\%$, two significant figures like the voltages.
 **Reasonableness:** The powers of the other rows are $0.049\,\text{W}$, $0.15\,\text{W}$, $0.424\,\text{W}$, $1.15\,\text{W}$ and $1.59\,\text{W}$, and the power grows on every row. The power does not grow as the square of the voltage because the resistance of the bulb is not constant: at the voltage $3.0\,\text{V}$ it is $3.0\,\text{V} : 0.254\,\text{A} = 11.8\,\Omega$ and at the voltage $6.0\,\text{V}$ already $6.0\,\text{V} : 0.346\,\text{A} = 17.3\,\Omega$.
 
 The bulb heats up, the resistance of the filament grows, and the current grows less than the voltage. So the power becomes only $2.7$ times as large and not $4$ times as large, as it would with a constant resistance $P = U^2 : R$ ($300\,\%$).
@@ -217,11 +217,11 @@ In parallel the full mains voltage $U'$ is across each resistor, so the power of
 According to Joule's law the power of the cord is $P = RI^2$.
 **Formula:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_\text{h} &= \dfrac{U_\text{n}^2}{P_\text{n}} \\ U &= U_\text{h} + U_\text{w} \\ U &= (R_\text{h} + R_\text{w})I \\ I &= \dfrac{U}{R_\text{h} + R_\text{w}} \\ P_\text{w} &= R_\text{w} I^2 \end{aligned}$$
 **Conversions:** $P_\text{n} = 2.0\,\text{kW} = 2000\,\text{W}$
-**Substitution:** $R_\text{h} = \dfrac{(230\,\text{V})^2}{2000\,\text{W}} = 26.45\,\Omega$. Thin cord: $I = \dfrac{230\,\text{V}}{26.45\,\Omega + 2.4\,\Omega} = 7.97\,\text{A}$ and $P_\text{thin} = 2.4\,\Omega \cdot (7.97\,\text{A})^2 = 152.5\,\text{W}$. Thick cord: $I = \dfrac{230\,\text{V}}{26.45\,\Omega + 0.71\,\Omega} = 8.47\,\text{A}$ and $P_\text{thick} = 0.71\,\Omega \cdot (8.47\,\text{A})^2 = 50.9\,\text{W}$
+**Substitution:** $R_\text{h} = \dfrac{(230\,\text{V})^2}{2000\,\text{W}} = 26.45\,\Omega$. Thin cord: $I = \dfrac{230\,\text{V}}{26.45\,\Omega + 2.4\,\Omega} = 7.972\,\text{A}$ and $P_\text{thin} = 2.4\,\Omega \cdot (7.972\,\text{A})^2 = 152.5\,\text{W}$. Thick cord: $I = \dfrac{230\,\text{V}}{26.45\,\Omega + 0.71\,\Omega} = 8.47\,\text{A}$ and $P_\text{thick} = 0.71\,\Omega \cdot (8.47\,\text{A})^2 = 50.9\,\text{W}$
 **Answer:** $152.5\,\text{W}$, rounded $1.5 \cdot 10^{2}\,\text{W}$ or about $150\,\text{W}$ in the thin cord and $51\,\text{W}$ in the thick one, two significant figures like the resistance $2.4\,\Omega$. The current is almost the same with both cords, $7.97\,\text{A}$ and $8.47\,\text{A}$, so the power $RI^2$ of the cord depends mainly on its resistance: the resistance of the thin cord is about $3.4$ times as large and the power about three times as large. A thin cord on a reel cools poorly, so it warms up. A loaded cord reel should be unwound, and the permitted current of the cord must not be exceeded. Less energy is transformed in the thick cord, so it stays cooler.
-**Reasonableness:** With the thin cord the power of the heater is $$\begin{aligned} &26.45\,\Omega \cdot (7.97\,\text{A})^2 \\ &= 1681\,\text{W} \end{aligned}$$, and together with the cord $$\begin{aligned} &1681\,\text{W} + 152.5\,\text{W} \\ &= 1834\,\text{W} \end{aligned}$$.
+**Reasonableness:** With the thin cord the power of the heater is $$\begin{aligned} &26.45\,\Omega \cdot (7.972\,\text{A})^2 \\ &= 1681\,\text{W} \end{aligned}$$, and together with the cord $$\begin{aligned} &1681\,\text{W} + 152.5\,\text{W} \\ &= 1834\,\text{W} \end{aligned}$$.
 
-This is the same as the power of the source $230\,\text{V} \cdot 7.97\,\text{A} = 1834\,\text{W}$. Because of the thin cord the heater thus gets about $1681\,\text{W}$ instead of the rated power $2000\,\text{W}$.
+This is the same as the power of the source $230\,\text{V} \cdot 7.972\,\text{A} = 1834\,\text{W}$. Because of the thin cord the heater thus gets about $1681\,\text{W}$ instead of the rated power $2000\,\text{W}$.
 
 ## fy6-6-L2-08
 **Find:** how the power of the resistor $R_1$ changes when an identical resistor $R_2$ is connected in series with it and the voltage of the source stays the same.

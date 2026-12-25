@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8a0e5eb922a0bb55
+CONTENT-HASH: 078d1e12bf65e2b9
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Solutions: 'energy per coulomb' wording is correct, followable and does not imply that a coulomb itself carries a fixed energy.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: in L1-04 and L3-02 the new wording (energy transferred per coulomb) is grammatical, matches the definition U = E/Q and keeps each principle easy to follow.
+- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.

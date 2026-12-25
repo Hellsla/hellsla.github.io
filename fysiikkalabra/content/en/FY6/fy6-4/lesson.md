@@ -217,7 +217,7 @@ By $R = \tfrac{R_1 R_2}{R_1 + R_2}$, $R = \tfrac{12\,\Omega \cdot 4.0\,\Omega}{1
 ```
 
 ### Mixed connection
-Many circuits have both resistors in series and resistors in parallel. The solution goes step by step, from the inside out:
+Many circuits have both resistors in series and resistors in parallel. The solution goes step by step, from the inside out: replace one part that is clearly in series or in parallel with a single resistor at a time (not every circuit can be simplified this way). In the circuit below:
 
 1. Replace the parallel resistors $R_2$ and $R_3$ with a single resistor $R_{23}$ using the formula for a parallel connection.
 2. The resistor $R_1$ is in series with it, so the total resistance is $R = R_1 + R_{23}$.
@@ -310,4 +310,4 @@ Another common mistake is to think that every added resistor increases the total
 - In a series connection the same current passes through every resistor, the voltages add up, $U = U_1 + U_2$, and the total resistance is $R = R_1 + R_2 + \dots$
 - In a parallel connection the same voltage is across every branch, the currents add up, $I = I_1 + I_2$, and $\tfrac{1}{R} = \tfrac{1}{R_1} + \tfrac{1}{R_2} + \dots$. The total resistance is smaller than the smallest of the branch resistances.
 - When a component connected in series breaks, the current stops in the whole circuit; when a parallel branch breaks, it stops only in that branch.
-- The total resistance of a mixed connection is calculated step by step: first the parallel parts, then those connected in series.
+- The total resistance of a mixed connection is calculated step by step: replace one part that is in series or in parallel with a single resistor at a time.

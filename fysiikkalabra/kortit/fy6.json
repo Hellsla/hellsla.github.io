@@ -60,9 +60,9 @@
    "luku": "fy6-1",
    "aihe": "fy6-varaus-ja-kentta",
    "kasite": "Jännite",
-   "maaritelma": "Kahden pisteen välinen sähköinen potentiaaliero.",
-   "kaava": "U = \\dfrac{W}{q}",
-   "kaava_puhe": "U on W jaettuna q:lla"
+   "maaritelma": "Kahden pisteen välillä siirtyvä energia varausyksikköä kohti.",
+   "kaava": "U = \\dfrac{E}{Q}",
+   "kaava_puhe": "U on E jaettuna Q:lla"
   },
   {
    "id": "fy6-varauksen-sailymislaki",
@@ -78,7 +78,7 @@
    "luku": "fy6-1",
    "aihe": "fy6-virtapiirit",
    "kasite": "Sähkövirta",
-   "maaritelma": "Varauksen kulkeutuminen aikayksikköä kohti.",
+   "maaritelma": "Johtimen poikkileikkauksen läpi aikayksikössä kulkeva varaus. Jos virta muuttuu, $Q : t$ on keskimääräinen virta.",
    "kaava": "I = \\dfrac{Q}{t}",
    "kaava_puhe": "I on Q jaettuna t:llä"
   },
@@ -98,7 +98,7 @@
    "luku": "fy6-3",
    "aihe": "fy6-virtapiirit",
    "kasite": "Ohmin laki",
-   "maaritelma": "Virta on suoraan verrannollinen jännitteeseen, kun resistanssi on vakio."
+   "maaritelma": "Metallijohtimen virta on suoraan verrannollinen jännitteeseen, kun johtimen lämpötila pysyy samana."
   },
   {
    "id": "fy6-resistiivisyys",
@@ -134,7 +134,7 @@
    "luku": "fy6-5",
    "aihe": "fy6-virtapiirit",
    "kasite": "Kirchhoffin virtalaki",
-   "maaritelma": "Solmuun tulevien virtojen summa on yhtä suuri kuin siitä lähtevien."
+   "maaritelma": "Haarautumispisteeseen tulevien virtojen summa on yhtä suuri kuin siitä lähtevien."
   },
   {
    "id": "fy6-kirchhoffin-jannitelaki",
@@ -142,7 +142,7 @@
    "luku": "fy6-5",
    "aihe": "fy6-virtapiirit",
    "kasite": "Kirchhoffin jännitelaki",
-   "maaritelma": "Suljetun silmukan jännitteiden summa on nolla."
+   "maaritelma": "Tasavirtapiirin suljetussa silmukassa potentiaalin nousujen ja laskujen summa on nolla."
   },
   {
    "id": "fy6-lahdejannite",
@@ -158,7 +158,7 @@
    "luku": "fy6-6",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Sähköteho",
-   "maaritelma": "Sähkövirran tekemä työ aikayksikössä.",
+   "maaritelma": "Sähköenergia, joka komponentissa muuttuu muihin muotoihin aikayksikössä.",
    "kaava": "P = UI",
    "kaava_puhe": "P on U kertaa I"
   },
@@ -168,7 +168,7 @@
    "luku": "fy6-6",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Joulen laki",
-   "maaritelma": "Resistanssissa kehittyvä lämpöteho.",
+   "maaritelma": "Vastuksessa sisäenergiaksi muuttuva teho.",
    "kaava": "P = RI^2",
    "kaava_puhe": "P on R kertaa I toiseen"
   },
@@ -204,7 +204,7 @@
    "luku": "fy6-14",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Diodi",
-   "maaritelma": "Komponentti, joka päästää virran kulkemaan vain toiseen suuntaan."
+   "maaritelma": "Komponentti, joka päästää virtaa kulkemaan käytännössä vain yhteen suuntaan."
   },
   {
    "id": "fy6-virtamittari",
@@ -266,7 +266,7 @@
    "luku": "fy6-7",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Nimellisteho",
-   "maaritelma": "Laitteen arvokilpeen merkitty teho, joka kertoo, kuinka nopeasti laite ottaa sähköenergiaa verkosta."
+   "maaritelma": "Laitteen arvokilpeen merkitty teho. Laitteen hetkellinen ottoteho verkosta voi poiketa siitä."
   },
   {
    "id": "fy6-paristo",
@@ -300,9 +300,9 @@
    "luku": "fy6-9",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Nimellisjännite",
-   "maaritelma": "Akkuun merkitty jännite, joka on akun keskimääräinen jännite purkautumisen aikana; sillä lasketaan akun energia.",
-   "kaava": "W = UQ",
-   "kaava_puhe": "W on U kertaa Q"
+   "maaritelma": "Akkuun merkitty jännite, joka on akun keskimääräinen jännite purkautumisen aikana; sillä lasketaan akun energian likiarvo.",
+   "kaava": "W \\approx UQ",
+   "kaava_puhe": "W on likimain U kertaa Q"
   },
   {
    "id": "fy6-latausvirta",
@@ -340,7 +340,7 @@
    "luku": "fy6-12",
    "aihe": "fy6-varaus-ja-kentta",
    "kasite": "Potentiaaliero",
-   "maaritelma": "Kahden kohdan potentiaalien erotus eli niiden välinen jännite; kenttä tekee varaukseen työn $qU$ reitistä riippumatta.",
+   "maaritelma": "Kahden kohdan potentiaalien erotus eli niiden välinen jännite; sähköstaattisessa kentässä kenttä tekee varaukseen työn $qU$ reitistä riippumatta.",
    "kaava": "W_{AB} = q(V_A - V_B) = qU_{AB}",
    "kaava_puhe": "W A B on q kertaa V A miinus V B, joka on q kertaa U A B"
   },
@@ -408,7 +408,7 @@
    "luku": "fy6-16",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Kolmivaihesähkö",
-   "maaritelma": "Sähkönsyöttö, jossa on kolme vaihejohdinta ja nollajohdin; tasaisella kuormalla teho on kolminkertainen yhteen vaiheeseen verrattuna.",
+   "maaritelma": "Sähkönsyöttö, jossa on kolme vaihejohdinta ja nollajohdin. Kun vaiheissa kulkee sama virta ja tehokerroin on noin 1, teho on $3UI$, missä $U$ on vaihejännitteen tehollisarvo.",
    "kaava": "P = 3UI",
    "kaava_puhe": "P on kolme kertaa U kertaa I"
   },

@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8487731a9ddeb434
+CONTENT-HASH: 1a4f2958e4d4e6b0
 
 ## Blocking
 None.
 
 ## Polish
-None.
 
 ## Checked
-- Circuit description now places D below R3 and E below R2, consistent with the potential-graph loop.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+batch delta review: read the diff; "Also say whether the numbers are model values or measured results" is clear and matches the model answer and the existing criterion; viewed the listed captures as one montage; simulation not operated.

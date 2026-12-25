@@ -1,5 +1,5 @@
 {
-  "intro": "Neljä tehtävää kokoaa moduulin asiat yhteen: pariston mittauksen, virtapiirin, sähkökentän ja kondensaattorin. Jokaisessa tehtävässä päätät itse, mitkä mallit sopivat tilanteeseen. Perustelet myös valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
+  "intro": "Neljä tehtävää kokoaa moduulin asiat yhteen: pariston mittauksen, virtapiirin, sähkökentän ja kondensaattorin. Jokaisessa tehtävässä päätät itse, mitkä mallit sopivat tilanteeseen. Perustelet myös valintasi.",
   "tasks": [
     {
       "id": "fy6-s1",

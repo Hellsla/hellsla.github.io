@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 37f99b3c5d55a394
+CONTENT-HASH: c0fb8bbf847d669d
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] answer boxes fy6-6 L2-06, L3-05 — the box shows more figures (172 %, 152.5 W) than the solution says are justified — match the stated rounding.
 
 ## Checked
-- Delta: own 390 and 1280 px captures of preview/en/fy6-6.html (all details open): the charger Principle and the resistor limit task's Substitution, Answer (15 V with the rounding-down reason) and Reasonableness.
-- Text and formulas render, nothing clipped; page scroll width equals the viewport, no .katex-error.
-- The new accepted range (exercises.json, answers.py) is not visible in a capture and the answer field was not triggered. The rest of the set not re-captured.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-6 L1-01, L2-03, L2-06, L3-01, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

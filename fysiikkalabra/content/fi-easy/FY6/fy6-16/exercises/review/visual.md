@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1c3e316ff7795fa6
+CONTENT-HASH: 08e1571b353a1cbd
 
 ## Blocking
-None.
+- none
 
 ## Polish
 - none
 
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L2-04, L3-02, L3-04), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-16 L2-05, L2-07, L2-09, L3-03.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

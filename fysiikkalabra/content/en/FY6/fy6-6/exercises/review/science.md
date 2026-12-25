@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 37f99b3c5d55a394
+CONTENT-HASH: c0fb8bbf847d669d
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY6/fy6-6/exercises/solutions.md:259, L2-09 — "three significant figures, because the values of the steps are read exactly" (carried) — two figures, 7.8 · 10² kJ, fit the durations.
-- content/en/FY6/fy6-6/exercises/exercises.json, L2-04, mistake 0.2983 — the hint mentions a current the task does not give — keep only "when the power is in watts".
+- exercises/solutions.md:259, L2-09 — "three significant figures, because the values of the steps are read exactly from the gridlines" — two figures (7.8 · 10² kJ) fit the durations better (carried over; the Finnish says the same).
 
 ## Checked
-- Judged: the diff since the last PASS, in the context of its tasks; unchanged solutions were not read again.
-- The reworded principle of the charger task: joules of electrical energy transformed per coulomb passing, times coulombs per second, is the power P = UI; right for any component. 5.0 V · 2.4 A = 12 W.
-- All 16 mistake values recomputed from the task texts; each is the error its hint names (for example 8.679 = U : R, 4 Ω = the parallel pair, 1200 kJ = axis times as durations, 28.57 W = the whole series circuit).
-- The keys of those tasks recomputed: 1.88 W, 1.996 kW, 5.0 Ω, 7.2 W, 3.2 W, 17.9 K, 780 kJ, 20.4 W, 287.5 Ω, 12 Ω.
-- L2-03: √250 V = 15.81 V, rounded down to 15 V (0.225 W); 16 V would give 0.256 W, over the limit. Accepted 14.94–15.86 V takes 15 and 15.8 and rejects 16; answers.py gives the same 15.4.
-- Content hash the same at the start and the end.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- L2-03: √250 = 15.8 V, rounded down to 15 V; the key accepts 14.94–15.86 V, so 15 and 15.8 pass and 16 does not.
+- Mistake values recomputed: 9.4, 8.679, 7.2 / 1.6 / 4.8, 0.298, 1200, 8.163 / 28.57, 5750, 4 match the errors their feedback names.
+- L3-05 with 7.972 A: 152.5 W, 50.9 W, 1681 W; L2-06: 172 %.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.

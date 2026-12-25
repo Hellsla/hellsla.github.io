@@ -417,7 +417,7 @@
      "f": false
     },
     {
-     "p": "**D.** Säästöt vuodessa: A ${n:save-standby-kWh:2}$, B ${n:save-kettle-kWh:2}$, C ${n:save-led-kWh:2}$ ja D ${n:save-sauna-kWh:3}\\,\\text{kWh}$."
+     "p": "**D.** Säästöt vuodessa: A ${n:save-standby-kWh:2}$, B ${n:save-kettle-kWh:2}$, C ${n:save-led-kWh:2}$ ja D ${n:save-sauna-kWh:2}\\,\\text{kWh}$."
     }
    ],
    "notes": "Esimerkkiaineiston oletukset: keitin 2,0 kW, valmiustila 21 h päivässä, lamput 3,0 h päivässä, kiuas 6,0 kW ja 1,5 h, 52 viikkoa."

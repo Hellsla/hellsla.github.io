@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 98346d1cfce6a68e
+CONTENT-HASH: c55447a4f87154ca
 
 ## Blocking
 None.
 
 ## Polish
-None.
 
 ## Checked
-- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
-- Changed figure(s) (hankaus: charge counts match -3e and +3e): geometry rendered from figures.py with raw LaTeX labels; label layout not judged. Packet captures predate the last figure fix and were not opened.
+batch delta review: read the diff; the added "Kerro myös" sentence matches the model answer and the existing criterion; Koe 2 is now core, so it stays visible for the conclusion (flag and inquiry.py checked, its capture not opened); viewed the listed captures as one montage; simulation not operated.

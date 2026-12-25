@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8859629a37a9d3e4
+CONTENT-HASH: f23ec5b69ec8fad9
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only: the graph-reading note (points on the line or within 0.01 V) is a clearer reading statement.
+- Delta: SI-unit wording and the battery remark are clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

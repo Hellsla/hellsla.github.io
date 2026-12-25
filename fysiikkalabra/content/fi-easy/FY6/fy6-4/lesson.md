@@ -217,7 +217,7 @@ Kaavan $R = \tfrac{R_1 R_2}{R_1 + R_2}$ mukaan $R = \tfrac{12\,\Omega \cdot 4{,}
 ```
 
 ### Sekakytkentä
-Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu etenee vaiheittain sisältä ulospäin:
+Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu etenee vaiheittain sisältä ulospäin. Korvaa kerrallaan yksi selvästi sarjaan tai rinnan kytketty osa yhdellä vastuksella. Kaikkia piirejä ei voi yksinkertaistaa näin. Alla olevassa kytkennässä:
 
 1. Korvaa rinnakkaiset vastukset $R_2$ ja $R_3$ yhdellä vastuksella $R_{23}$ rinnankytkennän kaavalla.
 2. Vastus $R_1$ on sarjassa sen kanssa, joten kokonaisresistanssi on $R = R_1 + R_{23}$.
@@ -312,4 +312,4 @@ Toinen yleinen virhe on ajatella, että jokainen lisätty vastus suurentaa kokon
 - Sarjaankytkennässä sama virta kulkee jokaisen vastuksen läpi. Jännitteet lasketaan yhteen, $U = U_1 + U_2$. Kokonaisresistanssi on $R = R_1 + R_2 + \dots$
 - Rinnankytkennässä jokaisen haaran yli on sama jännite. Virrat lasketaan yhteen, $I = I_1 + I_2$, ja $\tfrac{1}{R} = \tfrac{1}{R_1} + \tfrac{1}{R_2} + \dots$. Kokonaisresistanssi on pienempi kuin pienin haarojen resistansseista.
 - Kun sarjaan kytketty komponentti katkeaa, virta katkeaa koko piiristä. Kun rinnakkainen haara katkeaa, virta katkeaa vain siitä haarasta.
-- Sekakytkennän kokonaisresistanssi lasketaan vaiheittain: ensin rinnakkaiset osat, sitten sarjaan kytketyt.
+- Sekakytkennän kokonaisresistanssi lasketaan vaiheittain: korvaa kerrallaan yksi sarjaan tai rinnan kytketty osa yhdellä vastuksella.

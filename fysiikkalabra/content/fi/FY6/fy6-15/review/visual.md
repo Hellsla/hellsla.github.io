@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 947e1c91b26c0427
+CONTENT-HASH: 7f2e8430b4a50998
 
 ## Blocking
 -
@@ -8,4 +8,4 @@ CONTENT-HASH: 947e1c91b26c0427
 -
 
 ## Checked
-- batch delta review: listed fig-N-390 captures (montage at native width) and fig-row-1280 (no sim capture listed)
+- batch delta review: fig-1–8, 11–13-390, fig-row-1280 (opened); wording and 22,5 A changes judged from the packet diff; captures current.

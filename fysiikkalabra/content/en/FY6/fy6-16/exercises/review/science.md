@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 03265602b66e7a59
+CONTENT-HASH: 5db7939077a89648
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- L2-03: 9000 W : (3 · 230 V) = 13.04 A, so 11.96 A of the 25 A rating is left; the accepted range 11.0–11.96 A stays on the safe side.
-- Rated current of the main fuses is the right quantity in both tasks, and both hints ask for what is left of the rating.
-- The 60 kWh charging task: the efficiency gives the stored fraction of the energy from the grid, as in its formula.
+- Delta review: one unit changed in L2-09 (Answer), `snt/kWh` to `c/kWh`. It now matches the task and the rest of the solution; no `snt` is left in the set. The rest of the set was not read again.
+- L2-09 recomputed: (2 + 5 + 7 + 3) kW · 1.0 h = 17 kWh; 0.16 €/kWh · 17 kWh = 2.72 €, given as 2.7 €. Right.
+- Hash the same at the start and at the end.

@@ -3248,7 +3248,7 @@
           },
           {
             "to": "card:fy6-sahkoenergia",
-            "use": "Vakioteholla $E = Pt$, ja laitteen virta verkossa on $I = P : U$."
+            "use": "Vakioteholla $W = Pt$, ja laitteen virta verkossa on $I = P : U$."
           },
           {
             "to": "card:fy6-sulake",

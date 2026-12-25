@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a24ff412706e3c35
+CONTENT-HASH: ea4a322c08f2b35c
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] theory-1280-2 — the heading "Vastuksen lämpeneminen tasaantuu" sits apart from its paragraph beside the toaster photo — keep heading and paragraph together if the layout allows.
+- None.
 
 ## Checked
-- batch delta review: fig 1–5 and sim at 390, theory-1280 1–4, stage-selita-390-1, stage-herata-390; hidden feedback and model text read from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: the diff; fy6-6-sim-390, fig-1–5-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.

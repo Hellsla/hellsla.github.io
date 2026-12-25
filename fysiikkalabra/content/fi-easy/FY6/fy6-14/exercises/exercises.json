@@ -450,7 +450,7 @@
     {
       "id": "fy6-14-L3-05",
       "level": 3,
-      "text": "Vihreän LEDin ominaiskäyrä mitattiin pisteittäin (esimerkkiaineisto). LED kytketään $4{,}5\\,\\text{V}$:n paristoon $180\\,\\Omega$:n etuvastuksen kautta. LEDin suurin sallittu pysyvä virta on $25\\,\\text{mA}$.\n\na) Arvioi LEDin kynnysjännite. Jatka ominaiskäyrän jyrkkää suoraa osaa ($2{,}05$–$2{,}10\\,\\text{V}$) jänniteakselille asti.\n\nb) Määritä LEDin työpiste eli virta ja jännite piirissä. Vastaa virta milliampeereina.\n\nc) Kuinka paljon LEDin jännite muuttuu, kun virta kasvaa taulukossa arvosta $9{,}8\\,\\text{mA}$ arvoon $41\\,\\text{mA}$? Miksi LEDin jännitteenä voidaan käyttää etuvastusta mitoitettaessa vakioarvoa?\n\nKohdan b tulos kirjoitetaan vastauslaatikkoon.",
+      "text": "Vihreän LEDin ominaiskäyrä mitattiin pisteittäin (esimerkkiaineisto). LED kytketään $4{,}5\\,\\text{V}$:n paristoon $180\\,\\Omega$:n etuvastuksen kautta. LEDin suurin sallittu pysyvä virta on $25\\,\\text{mA}$.\n\na) Arvioi LEDin kynnysjännite. Jatka ominaiskäyrän jyrkkää suoraa osaa ($2{,}05$–$2{,}10\\,\\text{V}$) jänniteakselille asti.\n\nb) Määritä LEDin toimintapiste eli virta ja jännite piirissä. Vastaa virta milliampeereina.\n\nc) Kuinka paljon LEDin jännite muuttuu, kun virta kasvaa taulukossa arvosta $9{,}8\\,\\text{mA}$ arvoon $41\\,\\text{mA}$? Miksi LEDin jännitteenä voidaan käyttää etuvastusta mitoitettaessa vakioarvoa?\n\nKohdan b tulos kirjoitetaan vastauslaatikkoon.",
       "kind": [
         "data",
         "graph",

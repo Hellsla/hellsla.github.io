@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ae4e4a1fa0ecd0b8
+CONTENT-HASH: da2e76ea88f6fd02
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
 
 ## Checked
-- Learning path, activities, staged example and figures (captures) against the packet.
-- Feedback does not disclose answers before the student acts; Finnish (selkosuomi) readable.
+batch delta review: read the diff; the added "Kerro myös" sentence is clear and matches the model answer and the existing criterion; viewed the listed captures as one montage; simulation not operated.

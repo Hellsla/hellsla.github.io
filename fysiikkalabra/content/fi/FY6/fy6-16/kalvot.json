@@ -101,7 +101,7 @@
      "left": [
        {"p": "Kiuas $13{,}0\\,\\text{A}$ ja asema $16\\,\\text{A}$ joka vaiheessa, keitin $8{,}7\\,\\text{A}$ (L1).", "f": false},
        {"p": "L1: $37{,}7\\,\\text{A}$, L2 ja L3: $29{,}0\\,\\text{A}$"},
-       {"p": "**Kuormanhallinta** pienentää latausvirtaa: kiukaan kanssa autolle jää noin $12\\,\\text{A}$."},
+       {"p": "**Kuormanhallinta** pienentää latausvirtaa: kiukaan kanssa autolle jää $11\\,\\text{A}$."},
        {"p": "Keittimen kanssa L1:een jää vain noin $3\\,\\text{A}$: lataus keskeytyy hetkeksi."}
      ],
      "right": [{"fig": "fy6-16/vaiheet", "f": false}],

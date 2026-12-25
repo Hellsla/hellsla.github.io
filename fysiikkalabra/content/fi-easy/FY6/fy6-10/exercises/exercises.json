@@ -440,7 +440,7 @@
     {
       "id": "fy6-10-L3-04",
       "level": 3,
-      "text": "Esimerkkitilanne: $x$-akselilla on kaksi kiinnitettyä pistevarausta. Varaus $q_1 = +6{,}0\\,\\text{nC}$ on kohdassa $x = 0$ ja varaus $q_2 = -2{,}5\\,\\text{nC}$ kohdassa $x = 12\\,\\text{cm}$. Akselille tuodaan pieni positiivinen koevaraus. Siihen vaikuttavat vain nämä kaksi varausta.\n\na) Perustele voimien suuntien avulla, voiko koevaraukseen vaikuttava kokonaisvoima olla nolla. Tarkastele akselin kolmea aluetta ($x < 0$, $0 < x < 12\\,\\text{cm}$ ja $x > 12\\,\\text{cm}$) erikseen.\n\nb) Laske kohta, jossa kokonaisvoima on nolla. Vastaa senttimetreinä kohdasta $x = 0$.\n\nc) Selitä, miksi tulos ei riipu koevarauksen suuruudesta.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Esimerkkitilanne: $x$-akselilla on kaksi kiinnitettyä pistevarausta. Varaus $q_1 = +6{,}0\\,\\text{nC}$ on kohdassa $x = 0$ ja varaus $q_2 = -2{,}5\\,\\text{nC}$ kohdassa $x = 12\\,\\text{cm}$. Akselille tuodaan pieni positiivinen testivaraus. Siihen vaikuttavat vain nämä kaksi varausta.\n\na) Perustele voimien suuntien avulla, voiko testivaraukseen vaikuttava kokonaisvoima olla nolla. Tarkastele akselin kolmea aluetta ($x < 0$, $0 < x < 12\\,\\text{cm}$ ja $x > 12\\,\\text{cm}$) erikseen.\n\nb) Laske kohta, jossa kokonaisvoima on nolla. Vastaa senttimetreinä kohdasta $x = 0$.\n\nc) Selitä, miksi tulos ei riipu testivarauksen suuruudesta.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "reasoning",
         "model"

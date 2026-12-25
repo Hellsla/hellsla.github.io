@@ -61,7 +61,7 @@ Pienemmällä alueella näyttö näyttää enemmän desimaaleja. Alueella $20\,\
 ### Mittari vaikuttaa piiriin
 Jokaisella osalla on **resistanssi**. Resistanssi kertoo, kuinka voimakkaasti osa vastustaa sähkövirtaa. Sen yksikkö on ohmi ($\Omega$), ja $1\,\text{M}\Omega = 1\,000\,000\,\Omega$. Suureeseen palataan luvussa *Resistanssi ja Ohmin laki*. Sarjaan kytketyn virtamittarin resistanssi on hyvin pieni. Silloin mittari ei juuri pienennä virtaa, jota se mittaa. Rinnalle kytketyn jännitemittarin resistanssi on hyvin suuri, esimerkiksi $10\,\text{M}\Omega$. Silloin mittarin kautta ei juuri kulje virtaa osan ohi. Ihanteellinen mittari ei muuttaisi piiriä lainkaan. Oikea mittari muuttaa piiriä vähän. Se on yksi mittausepävarmuuden lähde.
 
-Väärin kytketty mittari muuttaa piiriä paljon. Oletetaan, että virtamittari kytketään lampun rinnalle. Silloin virta kulkee lähes kokonaan pienen resistanssin mittarin kautta lampun ohi. Lamppu sammuu. Virta voi kasvaa niin suureksi, että mittarin sulake palaa. Kun sulake on palanut, mittari on poissa piiristä. Silloin lamppu syttyy uudelleen. Tällaista virtatietä, joka ohittaa osan, sanotaan oikosuluksi. Virtamittaria ei saa kytkeä jännitelähteen napojen rinnalle. Koululaboratoriossa mittaukset tehdään turvallisilla pienjännitelähteillä. Opettaja neuvoo, miten niitä käytetään. Oletetaan sitten, että jännitemittari kytketään sarjaan. Silloin sen suuri resistanssi pienentää koko piirin virran lähes nollaan. Lamppu sammuu. Mittari näyttää suunnilleen pariston jännitteen.
+Väärin kytketty mittari muuttaa piiriä paljon. Oletetaan, että virtamittari kytketään lampun rinnalle. Silloin virta kulkee lähes kokonaan pienen resistanssin mittarin kautta lampun ohi. Lamppu sammuu. Virta voi kasvaa niin suureksi, että mittarin sulake palaa. Jos piirissä on vain paristo ja lamppu, lampun jännite putoaa, koska todellinen paristo ei pysty pitämään jännitettään näin suurella virralla. Kun sulake on palanut, mittari on poissa piiristä. Silloin lamppu syttyy uudelleen. Tällaista virtatietä, joka ohittaa osan, sanotaan oikosuluksi. Virtamittaria ei saa kytkeä jännitelähteen napojen rinnalle. Koululaboratoriossa mittaukset tehdään turvallisilla pienjännitelähteillä. Opettaja neuvoo, miten niitä käytetään. Oletetaan sitten, että jännitemittari kytketään sarjaan. Silloin sen suuri resistanssi pienentää koko piirin virran lähes nollaan. Lamppu sammuu. Mittari näyttää suunnilleen pariston jännitteen.
 
 <svg data-fig="wrong" viewBox="0 0 600 352" role="img" aria-label="Kaksi väärää kytkentää kuvana. Vasemmalla virtamittari A on kytketty lampun rinnalle. Virta kulkee lähes kokonaan pienen resistanssin virtamittarin kautta, mitä kuvaa paksu violetti nuoli: lamppu ei pala, ja virta on suuri. Oikealla jännitemittari V on sarjassa lampun kanssa. Mittarin suuri resistanssi pienentää virran lähes nollaan, joten lamppu ei pala eikä virtanuolia ole." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-2-wrong.webp" x="0" y="0" width="600" height="361.2" preserveAspectRatio="none"/>
@@ -84,7 +84,7 @@ Väärin kytketty mittari muuttaa piiriä paljon. Oletetaan, että virtamittari 
 ```pysahdy
 Virtamittari kytketään vahingossa lampun rinnalle. Mitä lampulle tapahtuu? Miksi?
 ---
-Lamppu sammuu. Virta kulkee lähes kokonaan pienen resistanssin mittarin kautta lampun ohi. Tätä sanotaan oikosuluksi.
+Lamppu sammuu. Virta kulkee pienen resistanssin mittarin kautta lampun ohi, ja lampun jännite putoaa lähes nollaan. Tätä sanotaan oikosuluksi.
 ```
 
 ## Kaava: Yleismittarin virheraja
@@ -108,7 +108,7 @@ Tässä $\Delta x$ on virheraja ja $x$ on lukema. Kirjain $p$ on valmistajan ilm
 ```latex
 \frac{\Delta x}{x}
 ```
-Se on pelkkä luku, jolla ei ole yksikköä. Se ilmoitetaan yleensä prosentteina.
+Se on pelkkä luku, jolla ei ole yksikköä. Se ilmoitetaan yleensä prosentteina. Virheraja pyöristetään vasta lopputulokseen. Suhteellinen virheraja sekä virherajojen suhde ja summa lasketaan siis pyöristämättömistä virherajoista.
 
 ```pysahdy
 Mittarin alueella $2\,\text{V}$ lukema on $0{,}100\,\text{V}$. Resoluutio on $0{,}001\,\text{V}$ ja virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$. Kumpi virherajan osa on suurempi, prosenttiosa vai numeroiden osa?
@@ -201,7 +201,7 @@ Kysytään virherajoja $\Delta U_{20}$ ja $\Delta U_2$.
 
 <!-- vaihe -->
 
-**Tulos.** Alueella $20\,\text{V}$ jännite on $1{,}50\,\text{V} \pm 0{,}03\,\text{V}$. Alueella $2\,\text{V}$ se on $1{,}500\,\text{V} \pm 0{,}010\,\text{V}$. Suhteelliset virherajat ovat $2\,\%$ ja $0{,}67\,\%$. Virheraja pyöristetään samalla tavalla kuin virhearvio: yhteen merkitsevään numeroon. Jos ensimmäinen numero on 1, se pyöristetään kahteen merkitsevään numeroon. Alue $2\,\text{V}$ kannattaa valita. Sen virheraja on noin kolmasosa.
+**Tulos.** Alueella $20\,\text{V}$ jännite on $1{,}50\,\text{V} \pm 0{,}03\,\text{V}$. Alueella $2\,\text{V}$ se on $1{,}500\,\text{V} \pm 0{,}010\,\text{V}$. Suhteelliset virherajat lasketaan pyöristämättömistä virherajoista. Ne ovat $1{,}8\,\%$ ja $0{,}63\,\%$. Virheraja pyöristetään samalla tavalla kuin virhearvio: yhteen merkitsevään numeroon. Jos ensimmäinen numero on 1, se pyöristetään kahteen merkitsevään numeroon. Alue $2\,\text{V}$ kannattaa valita. Sen virheraja on noin kolmasosa.
 
 <!-- vaihe -->
 
@@ -215,5 +215,5 @@ Moni ajattelee, että suurin mittausalue on aina paras. Perusteluna on, että si
 - Jännitemittari kytketään rinnalle eli niiden kahden pisteen väliin, joiden välinen jännite mitataan.
 - Yleismittarin valitsimella valitaan suure ja mittausalue. OL tarkoittaa, että arvo on yli alueen. Musta johto kuuluu liittimeen COM.
 - Mitataan pienimmällä alueella, jolle lukema mahtuu. Tuntemattoman arvon mittaus aloitetaan suurimmalta alueelta.
-- Virtamittarin resistanssi on hyvin pieni ja jännitemittarin hyvin suuri. Väärin kytkettynä virtamittari tekee oikosulun ja jännitemittari pysäyttää virran.
+- Virtamittarin resistanssi on hyvin pieni ja jännitemittarin hyvin suuri. Väärin kytkettynä virtamittari, jonka resistanssi on pieni, voi aiheuttaa käytännössä oikosulun. Väärin kytketty jännitemittari pienentää virran lähes nollaan.
 - Virheraja on $\Delta x = p \cdot x + n \cdot r$ ja suhteellinen virheraja on $\tfrac{\Delta x}{x}$.

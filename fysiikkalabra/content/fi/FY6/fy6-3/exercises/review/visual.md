@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 71f9066adcb82697
+CONTENT-HASH: a45ffee2b9afecb2
 
 ## Blocking
--
+- None.
 
 ## Polish
-- [Minor] exercise 3-15 (fy6-3-L2-05) — 'Opiskelija mittasi' while other sets now say 'oppilas' — 'Oppilas mittasi'.
+- None.
 
 ## Checked
-- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-3.html: L1-06, L2-05. Contact sheets not reopened.
+- Delta review of the diff.
+- Own 390 px element captures from a fresh preview build (all details opened): tasks 3-10, 3-12, 3-16, 3-18, 3-19 (changed sentences, options, feedback and opened solutions). Changed units, rounding and wording render correctly; nothing clipped.
 
 ## Scores
-illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

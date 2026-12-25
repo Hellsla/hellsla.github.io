@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a7382bd019f0a3e8
+CONTENT-HASH: f75dbb1550a7c001
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Solutions: 'energy per coulomb' wording is correct, followable and does not imply that a coulomb itself carries a fixed energy.
-- figures.json: the added descriptions state only the drawn parts.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: in L1-04 and L3-02 the "per coulomb" wording is clear, matches the definition of voltage and keeps each principle easy to follow.
+- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.

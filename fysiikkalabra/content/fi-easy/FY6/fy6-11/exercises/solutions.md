@@ -74,7 +74,7 @@
 
 **Vastaus:** $10^{4}\,\text{V}$.
 
-**Järkevyys:** Kun matka on $4\ldots6\,\text{mm}$, jännite on $12\ldots18\,\text{kV}$. Suuruusluokka pysyy samana. Taulukkoarvo koskee homogeenista kenttää. Terävän kohdan, esimerkiksi sormen tai langan, lähellä kenttä on paljon voimakkaampi. Silloin kipinä syntyy pienemmällä jännitteellä, joten luku on yläraja-arvio. Kymmeniä kilovoltteja on silti uskottava: kipinä tuntuu napsahdukselta, mutta sen energia on pieni.
+**Järkevyys:** Kun matka on $4\ldots6\,\text{mm}$, jännite on $12\ldots18\,\text{kV}$. Suuruusluokka pysyy samana. Taulukkoarvo koskee homogeenista kenttää. Terävän kohdan, esimerkiksi sormen tai langan, lähellä kenttä on paljon voimakkaampi. Silloin kipinä syntyy pienemmällä jännitteellä, joten luku on yläraja-arvio. Noin kymmenen kilovoltin luokka on silti uskottava: kipinä tuntuu napsahdukselta, mutta sen energia on pieni.
 
 ## fy6-11-L2-01
 **Annettu:** levyjen välinen jännite $U = 4{,}5\,\text{kV}$, levyjen etäisyys $d = 9{,}0\,\text{mm}$, pallon varaus $q = 4{,}0\,\text{nC}$

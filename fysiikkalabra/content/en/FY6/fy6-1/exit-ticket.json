@@ -1,7 +1,7 @@
 [
   {
     "q": "What is a conductor and what is an insulator? Give one example of each from an electric wire.",
-    "a": "In a conductor the charges are able to move, for example the free electrons in the copper of a wire. In an insulator the charges are not able to move; the plastic sheath of a wire is an insulator."
+    "a": "In a conductor the charges are able to move, for example the free electrons in the copper of a wire. In an insulator the charges are not able to move freely; the plastic sheath of a wire is an insulator."
   },
   {
     "q": "What does it mean that the voltage of a battery is $1.5\\,\\text{V}$? How much energy does the battery transfer when a charge of $4.0\\,\\text{C}$ passes through it?",

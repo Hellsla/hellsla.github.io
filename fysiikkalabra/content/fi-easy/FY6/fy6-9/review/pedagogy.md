@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 77b14978216f513b
+CONTENT-HASH: 6cdbef5c29358e7c
 
 ## Blocking
+None.
 
 ## Polish
-- none
 
 ## Checked
-batch delta review: the new intro question is clear plain Finnish and does not give the result away.
+batch delta review: read the diff; the added "Kerro myös" sentence is clear and matches the model answer and the existing criterion; viewed the listed captures as one montage; simulation not operated.

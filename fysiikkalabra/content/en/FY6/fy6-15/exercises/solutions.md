@@ -82,7 +82,7 @@ The statement about a watertight casing is wrong, because the protection class t
 **Conversions:** $d = 2.0\,\text{mm} = 2.0 \cdot 0.001\,\text{m} = 0.0020\,\text{m}$; $E_\text{max} = 3.0\,\text{MV/m} = 3.0 \cdot 1\,000\,000\,\text{V/m}$; the result $1\,\text{kV} = 1000\,\text{V}$.
 **Substitution:** $U_\text{max} = 3\,000\,000\,\text{V/m} \cdot 0.0020\,\text{m} = 6000\,\text{V} = 6.0\,\text{kV}$
 **Answer:** $6.0\,\text{kV}$, two significant figures like the dielectric strength $3.0\,\text{MV/m}$.
-**Reasonableness:** One megavolt per metre is one kilovolt per millimetre, so air withstands about $3\,\text{kV}$ per millimetre and a gap of two millimetres $2 \cdot 3\,\text{kV} = 6\,\text{kV}$. The $230\,\text{V}$ of a socket is far below this, but the voltages of lightning or a high-voltage line are thousands of times larger.
+**Reasonableness:** One megavolt per metre is one kilovolt per millimetre, so air withstands about $3\,\text{kV}$ per millimetre and a gap of two millimetres $2 \cdot 3\,\text{kV} = 6\,\text{kV}$. The $230\,\text{V}$ of a socket is far below this, but the voltages of lightning and of high-voltage lines exceed it.
 
 ## fy6-15-L1-09
 **Find:** the order of situations A–D by the current $I$ through the body, from the smallest to the greatest.
@@ -207,7 +207,7 @@ The current $115\,\text{mA}$ is over twice the limit for the danger of ventricul
 **Formula:** $I = \dfrac{P_\text{max}}{U}$
 **Conversions:** Not needed: $1\,\text{W} = 1\,\text{V} \cdot 1\,\text{A}$.
 **Substitution:** $I = \dfrac{4000\,\text{W}}{230\,\text{V}} = 17.39\,\text{A}$
-**Answer:** $I \approx 17\,\text{A}$, two significant figures like the rated current $16\,\text{A}$ and the value read from the graph. The current exceeds the rated current $16\,\text{A}$ slightly, so the circuit is overloaded during this time.
+**Answer:** $I \approx 17\,\text{A}$, two significant figures like the power $4000\,\text{W}$ read from the graph. The current exceeds the rated current $16\,\text{A}$ slightly, so the circuit is overloaded during this time.
 **Reasonableness:** The largest allowed power of the circuit is $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$. The steps $1000\,\text{W}$, $3000\,\text{W}$, $2000\,\text{W}$ and $3500\,\text{W}$ are below it, but $4000\,\text{W}$ is above, and $4000\,\text{W} : 230\,\text{V} \approx 17\,\text{A}$ is slightly over $16\,\text{A}$. The excess is short and small, so the fuse does not necessarily trip at once.
 
 ## fy6-15-L2-09
@@ -244,7 +244,7 @@ Being on sale therefore shows neither that the product has been checked nor that
 Neither follows from the product being sold. A consumer can check who is responsible for the product and whether an authority has warned about it.
 
 The CE marking is the manufacturer's own declaration that the product meets the requirements, not an approval given by an authority. Equipment that is connected to the fixed wiring of a building is installed by a qualified electrician.
-**Answer:** $3.48\,\text{A}$, three significant figures like the voltage $230\,\text{V}$. The current is small, but it comes into the circuit past the fuse, so about $19.5\,\text{A}$ can flow in a part of the circuit wiring although only $16\,\text{A}$ flows through the fuse.
+**Answer:** $3.5\,\text{A}$, two significant figures like the other currents calculated from device powers in this chapter. The current is small, but it comes into the circuit past the fuse, so about $19.5\,\text{A}$ can flow in a part of the circuit wiring although only $16\,\text{A}$ flows through the fuse.
 **Reasonableness:** Check: $230\,\text{V} \cdot 3.478\,\text{A} = 800\,\text{W}$. The estimate $800\,\text{W} : 200\,\text{V} = 4\,\text{A}$ is slightly larger, because the divisor is smaller. The current is less than a quarter of the rated current of the fuse $16\,\text{A}$, since $16\,\text{A} : 4 = 4\,\text{A}$.
 
 So the danger does not come from the size of the current but from the fact that the fuse does not notice the current of the panel.

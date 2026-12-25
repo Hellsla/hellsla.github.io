@@ -31,7 +31,7 @@
 ## fy6-11-L1-04
 **Annettu:** sähkökentän voimakkuus $E = 1{,}0 \cdot 10^{7}\,\text{V/m}$, kalvon paksuus $d = 7{,}0 \cdot 10^{-9}\,\text{m}$
 **Kysytty:** kalvon yli oleva jännite $U$ millivoltteina
-**Periaate:** Kalvon pinnoilla on vastakkaismerkkiset varaukset kuin levyillä, ja kalvon sisällä kenttä on likimain homogeeninen. Silloin sähkökentän voimakkuuden ja jännitteen yhteys $E = U : d$ pätee, ja jännite saadaan ratkaisemalla se.
+**Periaate:** Kalvon pinnoilla on vastakkaismerkkiset varaukset kuten levyilläkin, ja kalvon sisällä kenttä on likimain homogeeninen. Silloin sähkökentän voimakkuuden ja jännitteen yhteys $E = U : d$ pätee, ja jännite saadaan ratkaisemalla se.
 **Kaava:** $E = \dfrac{U}{d}$, josta $U = Ed$
 **Muunnokset:** Lopuksi $1\,\text{V} = 1000\,\text{mV}$.
 **Sijoitus:** $U = 1{,}0 \cdot 10^{7}\,\text{V/m} \cdot 7{,}0 \cdot 10^{-9}\,\text{m} = 0{,}070\,\text{V} = 70\,\text{mV}$
@@ -74,7 +74,7 @@
 
 **Vastaus:** $10^{4}\,\text{V}$.
 
-**Järkevyys:** Matkalla $4\ldots6\,\text{mm}$ jännite on $12\ldots18\,\text{kV}$, aina sama suuruusluokka. Taulukkoarvo koskee homogeenista kenttää. Terävien kohtien, kuten sormen tai langan, lähellä kenttä on paljon voimakkaampi, joten kipinä syntyy pienemmällä jännitteellä, ja luku on yläraja-arvio. Kymmeniä kilovoltteja on silti uskottava suuruus: kipinä tuntuu napsahdukselta, mutta energia on pieni.
+**Järkevyys:** Matkalla $4\ldots6\,\text{mm}$ jännite on $12\ldots18\,\text{kV}$, aina sama suuruusluokka. Taulukkoarvo koskee homogeenista kenttää. Terävien kohtien, kuten sormen tai langan, lähellä kenttä on paljon voimakkaampi, joten kipinä syntyy pienemmällä jännitteellä, ja luku on yläraja-arvio. Noin kymmenen kilovoltin luokka on silti uskottava: kipinä tuntuu napsahdukselta, mutta energia on pieni.
 
 ## fy6-11-L2-01
 **Annettu:** levyjen välinen jännite $U = 4{,}5\,\text{kV}$, levyjen etäisyys $d = 9{,}0\,\text{mm}$, pallon varaus $q = 4{,}0\,\text{nC}$

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bc118941b39ef4c5
+CONTENT-HASH: bdba80fa13fc14e3
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md Turvallinen toiminta: "valaisinliittimellä" has no gloss. "valaisinliittimellä (pienellä liittimellä, joka yhdistää johdot)".
+None.
 
 ## Checked
-- Scope: the changes since the previous passed version (git diff), not a re-read of the unchanged text.
-- Packet captures predate the figure fixes, so changed figures were rendered from the lesson source (labels as plain text, not KaTeX; 600 px).
-- Residual-current figure now shows the earthed neutral, which makes the return path of the fault current visible; labels do not collide.
-- Changed description, ajojohto, kammiovärinä and inquiry wording is clear.
+- batch delta review: the estimate 22,5 A with an equals sign is correct and still supports the comparison with 19,6 A.

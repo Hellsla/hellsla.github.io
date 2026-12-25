@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4a8aafda5034fd42
+CONTENT-HASH: af129394113e02e8
 
 ## Blocking
 None.
 
 ## Polish
-- Notation R_int, R_par, R_cable, I_sc differs from R_s, I_k in the English chapters and exam (R_int is defined where used).
+- Notation R_int, R_par, R_cable, I_sc differs from R_s, I_k in the English chapters and exam.
 - "creep of the reading" is unusual English: "slow drift of the reading".
 - s1-b asks what the values say about the battery, but no criterion covers it.
 - s2-d solution repeats the fuse point.
 
 ## Checked
-Read in English every task, rubric, solution, instruction, figure translations (figures.json) and figures.py. answers.py not re-read: identical to the Finnish packet's, which was read. No captures (none in this folder). Independent application, rising demand, no model named in prompts, fair rubrics, teaching solutions, real mistakes, fitting workload and variety.
+Previous PASS matched commit 1eda8571c5 exactly (hash recomputed there); judged the full diff since, the only change to the hashed texts in this folder, plus the task parts it touches. Unchanged tasks, figures and coverage carry the earlier full reading. No new captures. The removed intro sentence drops a general instruction; the reasonableness criterion remains visible in the rubric itself. Demand, rubrics and solutions are unchanged.
