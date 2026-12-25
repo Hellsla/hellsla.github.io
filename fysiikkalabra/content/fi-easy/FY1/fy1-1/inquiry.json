@@ -64,7 +64,7 @@
         {
           "text": "Noin viisi suuruusluokkaa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Vetyatomin suuruusluokka on $10^{-10}\\,\\text{m}$ ja protonin $10^{-15}\\,\\text{m}$, joten ero on $-10-(-15) = 5$. Atomi on siis kymmeniätuhansia kertoja ydintään suurempi. Jos atomi olisi jalkapallostadion, ydin olisi sen keskellä herneen kokoinen."
+          "feedback": "Mallissa käy juuri näin. Vetyatomin suuruusluokka on $10^{-10}\\,\\text{m}$ ja protonin $10^{-15}\\,\\text{m}$, joten ero on $-10-(-15) = 5$. Atomi on siis kymmeniätuhansia kertoja ydintään suurempi. Jos atomi olisi jalkapallostadion, ydin olisi sen keskellä herneen kokoinen."
         },
         {
           "text": "Noin kymmenen suuruusluokkaa.",
@@ -99,7 +99,7 @@
         {
           "text": "Noin kahdeksan suuruusluokkaa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Neptunuksen rata on suuruusluokkaa $10^{13}\\,\\text{m}$ ja Linnunrata $10^{21}\\,\\text{m}$, joten ero on $21-13 = 8$. Linnunrata on noin sata miljoonaa kertaa planeettojen aluetta suurempi."
+          "feedback": "Mallissa käy juuri näin. Neptunuksen rata on suuruusluokkaa $10^{13}\\,\\text{m}$ ja Linnunrata $10^{21}\\,\\text{m}$, joten ero on $21-13 = 8$. Linnunrata on noin sata miljoonaa kertaa planeettojen aluetta suurempi."
         },
         {
           "text": "Noin kuusitoista suuruusluokkaa.",

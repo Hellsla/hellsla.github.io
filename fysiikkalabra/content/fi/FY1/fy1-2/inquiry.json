@@ -59,20 +59,20 @@
       "choices": [
         {
           "text": "Noin 8 minuuttia, koska valo on niin nopea, ettei matka juuri vaikuta aikaan.",
-          "feedback": "Mallin arvot kumoavat tämän: päivänä 1.1.2026 Voyager 2 on mallin mukaan $142{,}2\\,\\text{AU}$:n päässä ja valon kulkuaika on $19{,}7\\,\\text{h}$. Valon nopeus on vakio, joten kulkuaika on suoraan verrannollinen matkaan, $t = s : c$: yli satakertainen matka vie yli satakertaisen ajan, vaikka nopeus on valtava."
+          "feedback": "Mallissa käy toisin: päivänä 1.1.2026 Voyager 2 on mallin mukaan $142{,}2\\,\\text{AU}$:n päässä ja valon kulkuaika on $19{,}7\\,\\text{h}$. Valon nopeus on vakio, joten kulkuaika on suoraan verrannollinen matkaan, $t = s : c$: yli satakertainen matka vie yli satakertaisen ajan, vaikka nopeus on valtava."
         },
         {
           "text": "Noin tunti.",
-          "feedback": "Mallin arvot kumoavat tämän: kulkuaika on $19{,}7\\,\\text{h}$. Tunnissa valo kulkee vain noin $7\\,\\text{AU}$, vähän vähemmän kuin matkan Auringosta Saturnukseen ($9{,}5\\,\\text{AU}$), kun Voyager 2 on yli $140\\,\\text{AU}$:n päässä."
+          "feedback": "Mallissa käy toisin: kulkuaika on $19{,}7\\,\\text{h}$. Tunnissa valo kulkee vain noin $7\\,\\text{AU}$, vähän vähemmän kuin matkan Auringosta Saturnukseen ($9{,}5\\,\\text{AU}$), kun Voyager 2 on yli $140\\,\\text{AU}$:n päässä."
         },
         {
           "text": "Noin vuorokausi eli kymmeniä tunteja.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: päivänä 1.1.2026 etäisyys on $142{,}2\\,\\text{AU}$ ja signaalin kulkuaika $19{,}7\\,\\text{h}$. Se on noin 142-kertainen aika yhden AU:n kulkuaikaan $8{,}32\\,\\text{min}$ verrattuna, kuten matkakin on 142-kertainen."
+          "feedback": "Mallissa käy juuri näin: päivänä 1.1.2026 etäisyys on $142{,}2\\,\\text{AU}$ ja signaalin kulkuaika $19{,}7\\,\\text{h}$. Se on noin 142-kertainen aika yhden AU:n kulkuaikaan $8{,}32\\,\\text{min}$ verrattuna, kuten matkakin on 142-kertainen."
         },
         {
           "text": "Useita viikkoja.",
-          "feedback": "Mallin arvot kumoavat tämän: kulkuaika on $19{,}7\\,\\text{h}$. Viikko olisi valolle yli $1200\\,\\text{AU}$:n matka. Voyager 2 on vasta noin $142\\,\\text{AU}$:n päässä, ja valovuodessa on noin $63\\,000\\,\\text{AU}$."
+          "feedback": "Mallissa käy toisin: kulkuaika on $19{,}7\\,\\text{h}$. Viikko olisi valolle yli $1200\\,\\text{AU}$:n matka. Voyager 2 on vasta noin $142\\,\\text{AU}$:n päässä, ja valovuodessa on noin $63\\,000\\,\\text{AU}$."
         }
       ]
     },
@@ -90,20 +90,20 @@
       "choices": [
         {
           "text": "Kilometreinä, koska kilometri on tavallinen etäisyyden yksikkö.",
-          "feedback": "Mallin arvot kumoavat tämän: kilometreinä lukuarvo on $10^{9}$, suurin kolmesta. Kilometri on pieni yksikkö tähtitieteessä, ja pieni yksikkö antaa suuren lukuarvon."
+          "feedback": "Mallissa käy toisin: kilometreinä lukuarvo on $10^{9}$, suurin kolmesta. Kilometri on pieni yksikkö tähtitieteessä, ja pieni yksikkö antaa suuren lukuarvon."
         },
         {
           "text": "Astronomisina yksikköinä, koska yksi AU on noin $1{,}5\\cdot10^{8}\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10^{9}\\,\\text{km}$ on $6{,}68\\,\\text{AU}$, kun valon kulkuaika on $3340\\,\\text{s}$ ja kilometreinä $10^{9}$. Suuri yksikkö antaa pienen lukuarvon, ja AU on näistä yksiköistä suurin."
+          "feedback": "Mallissa käy juuri näin: $10^{9}\\,\\text{km}$ on $6{,}68\\,\\text{AU}$, kun valon kulkuaika on $3340\\,\\text{s}$ ja kilometreinä $10^{9}$. Suuri yksikkö antaa pienen lukuarvon, ja AU on näistä yksiköistä suurin."
         },
         {
           "text": "Sekunteina, koska valo on niin nopea.",
-          "feedback": "Mallin arvot kumoavat tämän: valon kulkuaika on $3340\\,\\text{s}$, joten sekunteina luku on paljon suurempi kuin $6{,}68\\,\\text{AU}$:na. Valon nopeus on suuri, mutta sekunti on pieni yksikkö, joten lukuarvoksi tulee tuhansia."
+          "feedback": "Mallissa käy toisin: valon kulkuaika on $3340\\,\\text{s}$, joten sekunteina luku on paljon suurempi kuin $6{,}68\\,\\text{AU}$:na. Valon nopeus on suuri, mutta sekunti on pieni yksikkö, joten lukuarvoksi tulee tuhansia."
         },
         {
           "text": "Kaikissa sama, koska matka on sama.",
-          "feedback": "Mallin arvot kumoavat tämän: matka ja suure pysyvät samana, mutta lukuarvo muuttuu yksikön mukana ($10^{9}$, $6{,}68$ ja $3340$). Lukuarvo ilman yksikköä ei kerro matkaa."
+          "feedback": "Mallissa käy toisin: matka ja suure pysyvät samana, mutta lukuarvo muuttuu yksikön mukana ($10^{9}$, $6{,}68$ ja $3340$). Lukuarvo ilman yksikköä ei kerro matkaa."
         }
       ]
     },

@@ -272,5 +272,18 @@
   "expected": 1,
   "tol": 0,
   "note": "the green T line starts below the t̄ label row, so it cannot run through t̄ when the mean is on T (work queue 111, FY1 report: fy1-3 P1)"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], S=(i,v)=>{R[i].value=v; R[i].dispatchEvent(new Event('input',{bubbles:true}));}; S(1,0.15); S(2,0); S(0,40);",
+  "expr": "(() => { window.flSimRedraw(); const c=document.querySelector('#sim-root canvas'), q=c.width/600, d=c.getContext('2d').getImageData(Math.round(269*q), Math.round(198*q), Math.round(2*q), Math.round(30*q)).data; let g=0, k=0; for (let i=0;i<d.length;i+=4) { if (d[i+1]>d[i]+40 && d[i+1]>d[i+2]+20) g++; else if (d[i]<80 && d[i+1]<90 && d[i+2]<100) k++; } window.flBothLines=g>5 && k>5 && Math.abs(window.simState.mean-2.4)<0.001 ? 1 : 0; return 1 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "runs the check below and stores its result (reading the canvas is heavy: a frame over 100 ms here must not leave the judgement out)"
+ },
+ {
+  "expr": "window.flBothLines",
+  "expected": 1,
+  "tol": 0,
+  "note": "n = 40, no systematic error (mean on T): the green T dashes are drawn over the black mean line, both stay visible"
  }
 ]

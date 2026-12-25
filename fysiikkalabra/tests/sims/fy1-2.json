@@ -439,5 +439,11 @@
   "expected": 1,
   "tol": 0,
   "note": "at the Sun (load and after Alusta) the slider caption says d < 10^6 km, as the readout's d = 0 km; at n = 6 it says 10^6,00 (work queue 111, FY1 report: fy1-2 P1)"
+ },
+ {
+  "expr": "(() => { const q=(s)=>document.querySelector(s), J=(i)=>q('#sim-root .jumps').children[i].click(), D=(v)=>{const e=q('#sim-root input[type=date]'); e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true})); window.flSimRedraw();}; window.simAdapter.reset(); D('2026-01-01'); J(9); window.flSimRedraw(); D('2030-01-01'); const on=Math.abs(window.simState.x-window.simState.vx)<1 && window.simState.pvm==='2030-01-01'; J(3); window.flSimRedraw(); const x=window.simState.x; D('2027-01-01'); const off=window.simState.x===x && Math.abs(x-window.simState.vx)>1000; window.simAdapter.reset(); window.flSimRedraw(); return on && off ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a view on Voyager 2 follows the probe when the date changes; a view elsewhere (the Earth) stays put (work queue 111, FY1 report: fy1-2 P1)"
  }
 ]

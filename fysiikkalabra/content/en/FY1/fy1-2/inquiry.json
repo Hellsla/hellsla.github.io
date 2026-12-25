@@ -59,20 +59,20 @@
       "choices": [
         {
           "text": "About 8 minutes, because light is so fast that the distance hardly affects the time.",
-          "feedback": "The values of the model refute this: on 1 January 2026, according to the model, Voyager 2 is $142.2\\,\\text{AU}$ away and the travel time of light is $19.7\\,\\text{h}$. The speed of light is constant, so the travel time is directly proportional to the distance, $t = s : c$: a distance more than a hundred times greater takes more than a hundred times as long, even though the speed is enormous."
+          "feedback": "In the model, something else happens: on 1 January 2026, according to the model, Voyager 2 is $142.2\\,\\text{AU}$ away and the travel time of light is $19.7\\,\\text{h}$. The speed of light is constant, so the travel time is directly proportional to the distance, $t = s : c$: a distance more than a hundred times greater takes more than a hundred times as long, even though the speed is enormous."
         },
         {
           "text": "About an hour.",
-          "feedback": "The values of the model refute this: the travel time is $19.7\\,\\text{h}$. In an hour light travels only about $7\\,\\text{AU}$, a little less than the distance from the Sun to Saturn ($9.5\\,\\text{AU}$), while Voyager 2 is more than $140\\,\\text{AU}$ away."
+          "feedback": "In the model, something else happens: the travel time is $19.7\\,\\text{h}$. In an hour light travels only about $7\\,\\text{AU}$, a little less than the distance from the Sun to Saturn ($9.5\\,\\text{AU}$), while Voyager 2 is more than $140\\,\\text{AU}$ away."
         },
         {
           "text": "About a day, that is tens of hours.",
           "correct": true,
-          "feedback": "The values of the model support this: on 1 January 2026 the distance is $142.2\\,\\text{AU}$ and the travel time of the signal $19.7\\,\\text{h}$. That is about 142 times the travel time of one AU, $8.32\\,\\text{min}$, just as the distance is 142 times as great."
+          "feedback": "This is exactly what happens in the model: on 1 January 2026 the distance is $142.2\\,\\text{AU}$ and the travel time of the signal $19.7\\,\\text{h}$. That is about 142 times the travel time of one AU, $8.32\\,\\text{min}$, just as the distance is 142 times as great."
         },
         {
           "text": "Several weeks.",
-          "feedback": "The values of the model refute this: the travel time is $19.7\\,\\text{h}$. In a week light would travel more than $1200\\,\\text{AU}$. Voyager 2 is only about $142\\,\\text{AU}$ away, and a light-year is about $63\\,000\\,\\text{AU}$."
+          "feedback": "In the model, something else happens: the travel time is $19.7\\,\\text{h}$. In a week light would travel more than $1200\\,\\text{AU}$. Voyager 2 is only about $142\\,\\text{AU}$ away, and a light-year is about $63\\,000\\,\\text{AU}$."
         }
       ]
     },
@@ -90,20 +90,20 @@
       "choices": [
         {
           "text": "In kilometres, because the kilometre is the ordinary unit of distance.",
-          "feedback": "The values of the model refute this: in kilometres the value is $10^{9}$, the greatest of the three. The kilometre is a small unit in astronomy, and a small unit gives a large numerical value."
+          "feedback": "In the model, something else happens: in kilometres the value is $10^{9}$, the greatest of the three. The kilometre is a small unit in astronomy, and a small unit gives a large numerical value."
         },
         {
           "text": "In astronomical units, because one AU is about $1.5\\cdot10^{8}\\,\\text{km}$.",
           "correct": true,
-          "feedback": "The values of the model support this: $10^{9}\\,\\text{km}$ is $6.68\\,\\text{AU}$, while the light travel time is $3340\\,\\text{s}$ and in kilometres the value is $10^{9}$. A large unit gives a small numerical value, and the AU is the largest of these units."
+          "feedback": "This is exactly what happens in the model: $10^{9}\\,\\text{km}$ is $6.68\\,\\text{AU}$, while the light travel time is $3340\\,\\text{s}$ and in kilometres the value is $10^{9}$. A large unit gives a small numerical value, and the AU is the largest of these units."
         },
         {
           "text": "In seconds, because light is so fast.",
-          "feedback": "The values of the model refute this: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than in astronomical units ($6.68\\,\\text{AU}$). Light is fast, but the second is a small unit, so the value is thousands."
+          "feedback": "In the model, something else happens: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than in astronomical units ($6.68\\,\\text{AU}$). Light is fast, but the second is a small unit, so the value is thousands."
         },
         {
           "text": "The same in all, because the distance is the same.",
-          "feedback": "The values of the model refute this: the distance stays the same, but the numerical value changes with the unit ($10^{9}$, $6.68$ and $3340$). A number without a unit does not tell the distance."
+          "feedback": "In the model, something else happens: the distance stays the same, but the numerical value changes with the unit ($10^{9}$, $6.68$ and $3340$). A number without a unit does not tell the distance."
         }
       ]
     },

@@ -161,7 +161,10 @@ new p5((p) => {
       xc = trip.pos; if (trip.pos >= trip.end) trip.on = false;
     }
     xc = clamp(xc, 0, XMAX);
-    const iso = dateIso(); lastDate = iso;
+    const iso = dateIso();
+    // a date change moves the probe by hundreds of pixels a day: a view that was on the probe follows it
+    if (iso !== lastDate && !trip.on && Math.abs(xc - voyager(lastDate).x) < 1) { xc = voyager(iso).x; vel = 0; }
+    lastDate = iso;
     if (inDate.value() !== iso && /^\d{4}-\d{2}-\d{2}$/.test(inDate.value())) inDate.value(iso);
     const vz = voyager(iso), dKm = xc * MOON_KM, nView = dKm > 1 ? Math.log10(dKm) : 0;
     if (!sliderBusy) sl.value(clamp(nView, N_MIN, N_MAX));

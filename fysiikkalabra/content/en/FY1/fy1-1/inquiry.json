@@ -64,7 +64,7 @@
         {
           "text": "About five orders of magnitude.",
           "correct": true,
-          "feedback": "The values of the model support this: the order of magnitude of a hydrogen atom is $10^{-10}\\,\\text{m}$ and that of a proton $10^{-15}\\,\\text{m}$, so the difference is $-10-(-15) = 5$. So the atom is tens of thousands of times larger than its nucleus: if the atom were a football stadium, the nucleus at its centre would be the size of a pea."
+          "feedback": "This is exactly what happens in the model: the order of magnitude of a hydrogen atom is $10^{-10}\\,\\text{m}$ and that of a proton $10^{-15}\\,\\text{m}$, so the difference is $-10-(-15) = 5$. So the atom is tens of thousands of times larger than its nucleus: if the atom were a football stadium, the nucleus at its centre would be the size of a pea."
         },
         {
           "text": "About ten orders of magnitude.",
@@ -99,7 +99,7 @@
         {
           "text": "About eight orders of magnitude.",
           "correct": true,
-          "feedback": "The values of the model support this: the orbit of Neptune is of the order $10^{13}\\,\\text{m}$ and the Milky Way $10^{21}\\,\\text{m}$, so the difference is $21-13 = 8$. The Milky Way is about a hundred million times larger than the region of the planets."
+          "feedback": "This is exactly what happens in the model: the orbit of Neptune is of the order $10^{13}\\,\\text{m}$ and the Milky Way $10^{21}\\,\\text{m}$, so the difference is $21-13 = 8$. The Milky Way is about a hundred million times larger than the region of the planets."
         },
         {
           "text": "About sixteen orders of magnitude.",

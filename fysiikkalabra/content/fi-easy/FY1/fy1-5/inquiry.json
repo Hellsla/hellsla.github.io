@@ -52,23 +52,23 @@
         {
           "text": "Suoralla, joka leikkaa $s$-akselin kohdassa $s > 0$. Kärry on jo liikkeessä, kun aika alkaa.",
           "figure": "fy1-5/opt-offset",
-          "feedback": "Mallin arvot kumoavat eli osoittavat vääräksi tämän. Hetkellä $0$ kärry on nollakohdassa, joten $s = 0$ ja suora alkaa origosta. Se, että kärry liikkuu, näkyy suoran jyrkkyytenä eli nopeutena $2{,}0\\,\\text{m/s}$. Se ei näy alkupaikkana."
+          "feedback": "Mallissa käy toisin. Hetkellä $0$ kärry on nollakohdassa, joten $s = 0$ ja suora alkaa origosta. Se, että kärry liikkuu, näkyy suoran jyrkkyytenä eli nopeutena $2{,}0\\,\\text{m/s}$. Se ei näy alkupaikkana."
         },
         {
           "text": "Täsmälleen suoralla, joka kulkee origon kautta.",
           "figure": "fy1-5/opt-origin",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu. Siksi pisteet ovat suoralla, joka lähtee origosta. Oikean mittauksen pisteet poikkeaisivat suorasta hieman."
+          "feedback": "Mallissa käy juuri näin. Paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu. Siksi pisteet ovat suoralla, joka lähtee origosta. Oikean mittauksen pisteet poikkeaisivat suorasta hieman."
         },
         {
           "text": "Lähellä suoraa mutta ei täsmälleen sillä. Mittaus ei ole koskaan täydellinen.",
           "figure": "fy1-5/opt-scatter",
-          "feedback": "Mallin arvot kumoavat tämän. Malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa. Siitä on esimerkki Tutki-osassa."
+          "feedback": "Mallissa käy toisin. Malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa. Siitä on esimerkki Tutki-osassa."
         },
         {
           "text": "Käyrällä, joka lähtee origosta ja nousee sitä jyrkemmin, mitä pidemmälle aika kuluu, koska kärry kiihtyy.",
           "figure": "fy1-5/opt-curve",
-          "feedback": "Mallin arvot kumoavat tämän. Kärry liikkuu tasaisesti, joten se kulkee yhtä pitkän matkan joka sekunnissa. Aika kaksinkertaistuu ja paikka kaksinkertaistuu, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat suoralla eivätkä käyrällä. Käyrä kuvaisi kiihtyvää liikettä."
+          "feedback": "Mallissa käy toisin. Kärry liikkuu tasaisesti, joten se kulkee yhtä pitkän matkan joka sekunnissa. Aika kaksinkertaistuu ja paikka kaksinkertaistuu, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat suoralla eivätkä käyrällä. Käyrä kuvaisi kiihtyvää liikettä."
         }
       ],
       "justify": true,
@@ -86,16 +86,16 @@
       "choices": [
         {
           "text": "$20\\,\\text{m}$, koska aika kaksinkertaistuu ja paikka kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat tämän: hetkellä $4{,}0\\,\\text{s}$ paikka on $14\\,\\text{m}$. Vain matka $\\Delta s = vt$ on suoraan verrannollinen aikaan. Se kasvaa $4{,}0\\,\\text{m}$:stä $8{,}0\\,\\text{m}$:iin. Paikka ei kaksinkertaistu, koska liike alkoi kohdasta $6{,}0\\,\\text{m}$."
+          "feedback": "Mallissa käy toisin: hetkellä $4{,}0\\,\\text{s}$ paikka on $14\\,\\text{m}$. Vain matka $\\Delta s = vt$ on suoraan verrannollinen aikaan. Se kasvaa $4{,}0\\,\\text{m}$:stä $8{,}0\\,\\text{m}$:iin. Paikka ei kaksinkertaistu, koska liike alkoi kohdasta $6{,}0\\,\\text{m}$."
         },
         {
           "text": "$14\\,\\text{m}$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $$\\begin{aligned} s &= 6{,}0\\,\\text{m} \\\\ &+ 2{,}0\\,\\text{m/s} \\cdot 4{,}0\\,\\text{s} \\\\ &= 14\\,\\text{m} \\end{aligned}$$. Matka kaksinkertaistui ($4{,}0\\,\\text{m}$:stä $8{,}0\\,\\text{m}$:iin), mutta paikka ei. Alkupaikka $6{,}0\\,\\text{m}$ pysyy mukana."
+          "feedback": "Mallissa käy juuri näin: $$\\begin{aligned} s &= 6{,}0\\,\\text{m} \\\\ &+ 2{,}0\\,\\text{m/s} \\cdot 4{,}0\\,\\text{s} \\\\ &= 14\\,\\text{m} \\end{aligned}$$. Matka kaksinkertaistui ($4{,}0\\,\\text{m}$:stä $8{,}0\\,\\text{m}$:iin), mutta paikka ei. Alkupaikka $6{,}0\\,\\text{m}$ pysyy mukana."
         },
         {
           "text": "$12\\,\\text{m}$, koska nopeus on $2{,}0\\,\\text{m/s}$ ja paikka kasvaa siis $2{,}0\\,\\text{m}$.",
-          "feedback": "Mallin arvot kumoavat tämän. Nopeus $2{,}0\\,\\text{m/s}$ on matka yhdessä sekunnissa. Aikavälillä $2{,}0\\text{–}4{,}0\\,\\text{s}$ on kaksi sekuntia. Silloin kuljetaan $4{,}0\\,\\text{m}$ ja paikka on $10\\,\\text{m} + 4{,}0\\,\\text{m} = 14\\,\\text{m}$."
+          "feedback": "Mallissa käy toisin. Nopeus $2{,}0\\,\\text{m/s}$ on matka yhdessä sekunnissa. Aikavälillä $2{,}0\\text{–}4{,}0\\,\\text{s}$ on kaksi sekuntia. Silloin kuljetaan $4{,}0\\,\\text{m}$ ja paikka on $10\\,\\text{m} + 4{,}0\\,\\text{m} = 14\\,\\text{m}$."
         }
       ],
       "justify": true,
