@@ -16,7 +16,7 @@
   },
   "site": {
     "name": "Ruukkilabra",
-    "home_aria": "Ruukkilabra, etusivu",
+    "home_aria": "Ruukkilabra Lukion fysiikka, etusivu",
     "subtitle": "Lukion fysiikka",
     "logo": "ruukkilabra-logo-fi.svg",
     "main_menu": "Päävalikko",
@@ -474,6 +474,10 @@
     "zoom_dialog": "Iso kuva",
     "sim_expand_aria": "Näytä simulaatio isona",
     "sim_shrink_aria": "Palauta simulaatio sivulle",
+    "sim_demo": "Demotila",
+    "sim_demo_show": "Näytä lukemat",
+    "sim_demo_hide": "Piilota lukemat",
+    "sim_demo_keys": "Välilyönti: käynnistä tai pysäytä · R: alkuun · H: lukemat · Esc: sulje",
     "sim_panel_graph": "Näytä kuvaaja",
     "sim_panel_picture": "Näytä kuva",
     "ra_listen": "Kuuntele",
@@ -505,6 +509,7 @@
     "exp_copy_text": "Mittaustaulukko tekstinä",
     "export_tag": "simuloitu",
     "export_tag_noise": "simuloitu-hajonta",
+    "csv_note": "Tiedot ovat simulaatiosta (Ruukkilabra, {{page}}, koe {{n}}). Ne eivät ole oikeita mittauksia.",
     "ra_resume": "Jatka",
     "ra_stop": "Lopeta kuuntelu",
     "ra_prev": "Edellinen lause",
@@ -3663,7 +3668,12 @@
     "title": "Simulaatiot",
     "lead": "Tässä ovat luvut, joissa on simulaatio. Luvut on ryhmitelty opintojaksoittain. Linkistä pääset luvun Tutki-vaiheeseen, jossa simulaatio on.",
     "link": "Simulaatiot: kaikki luvut, joissa on simulaatio",
-    "kuva_alt": "Simulaatio: {{title}}"
+    "kuva_alt": "Simulaatio: {{title}}",
+    "filter_label": "Valitse simulaatioita",
+    "filter_search": "Hae aiheella tai käsitteellä",
+    "filter_module": "Moduuli",
+    "filter_none": "Yhtään simulaatiota ei löytynyt. Muuta valintoja tai näytä kaikki.",
+    "filter_count": "Näytetään {shown}/{total} simulaatiota."
   },
   "booklets": {
     "lead": "Täältä voit tulostaa vihkon. Vihko on jaettu osiin, jotta tulostin voi taittaa ja nitoa sen. Vihkossa on opintojakson teoria ja esimerkit. Tehtävät ja ratkaisut ovat verkossa. Luvun alussa on QR-koodi.",
