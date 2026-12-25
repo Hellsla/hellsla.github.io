@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b566df0bfe42f8c0
+CONTENT-HASH: 9724b6ad9399a90b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] section "Valo työntää pintaa", last sentence — the stacked inline fraction with units is small at 360 px — put the force calculation on its own display line.
+(none)
 
 ## Checked
-- Delta: redrawn hero (the webp itself and own captures at 360 and 1280 px): the screen stripes are now horizontal, matching the slits and the alt text.
-- New section "Valo työntää pintaa" (h-1-360, c-2): equation, symbol list and units render, nothing clipped.
-- Simulation at 360 px (s-0-360), initial state: sim.js change adds no visible element; no overflow.
+batch delta review: sim-390, fig-1…8, fig-row-1280, stage-selita-390, open-ennusta-1280; own 390 px shots of Yleinen virhekäsitys and Tiivistelmä. New sentences natural, ψ notation renders, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

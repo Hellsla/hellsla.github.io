@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0fb6c36fc724c57a
+CONTENT-HASH: db95ea4364b61e14
 
 ## Blocking
 
 ## Polish
-- lesson.md:5 — the hero picture, by its description, still shows the red lamp's result (leaves apart), which the hook asks — for the pedagogy and visual reviewers.
-- Earlier polish items (lesson.md:94, 186, 251, 320; the koe-3 solution) concern text this diff does not change and were not judged again.
+- lesson.md, Yleinen virhekäsitys — "saman värisen valon", elsewhere "samanvärinen" — write "samanvärisen".
 
 ## Checked
-- Delta review. Read: the diff, the previous report, Ennuste 2, and by search (long lines only in part) the passages on zinc and red light in lesson.md and inquiry.json. The rest of the lesson was not read again.
-- The previous blocking item is fixed: inquiry.json:19 now says "Sitten levy varataan uudelleen negatiiviseksi" before the red lamp, so both lamps start from separated leaves and "nopeammin" compares like with like.
-- Photon energies recomputed: 4.88 eV at 254 nm, 1.91 eV at 650 nm; zinc's threshold (4.34 eV) 286 nm. The leaves do not drop under the red lamp, and the feedback of the zinc question (inquiry.json:405–413) gives the right reason.
-- The new opening question is true as worded: release depends on the photon energy against the work function.
-- The new hook question names no cause, so it no longer repeats the correct option of Ennuste 2; the previous polish item is resolved.
-- The changed sentences say the same physics as the Finnish ones, and the reflection prompt repeats the opening question.
-- No screenshot opened, simulation not run: neither is in the diff.
-- Hash the same at the start and just before writing.
+- batch delta review: intensity as P/A through a perpendicular surface, the multiphoton limit, "sekunnissa" and "samanvärinen" conditions are right and agree in theory, summary, exit ticket and inquiry.
+- New task avoin-1 recomputed with the model of sim.js: 10,0 / 7,15 / 4,30 / 1,45 nA and twice that at 100 %; fitted slopes −14,3 and −28,5 nA/V, zero at 0,70 V = hf − W; the voltages can be set (step 0,05 V); the linear graph is said to be the model's assumption.
+- Experiment numbers now follow the page order and the "Testaa ennuste" texts; each prediction still has one correct option.

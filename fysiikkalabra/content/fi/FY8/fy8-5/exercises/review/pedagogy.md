@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2a9349ed748b4c9e
+CONTENT-HASH: f7951672c22b36e7
 
 ## Blocking
 
 ## Polish
+- solutions.md, L3 line-series Järkevyys — "Raja $364{,}70\,\text{nm}$ on pyöristetty alaspäin, kuten kuorelta $n = 2$ irrottavan fotonin suurin aallonpituus." is hard to follow — "Sama raja pyöristettiin alaspäin arvoon $364\,\text{nm}$, kun kysyttiin suurinta aallonpituutta, joka irrottaa elektronin kuorelta $n = 2$, joten se kirjoitetaan tässä samoin."
 
 ## Checked
-- Delta: "exact": true on the electron count (10, fy8-5-L2-08) and one rewritten sentence in the point-cloud model answer.
-- A count must match exactly.
-- The new sentence names the measurement-noise explanation and says why it fails; the Finnish is correct and the step can be followed.
+- Delta review: the added 365 nm remark explains why the value is rounded down.
+- "Bohrin mallin rataan verrattuna" and "ulko-osan" correct.
+- The string solution's wavelengths now carry two figures consistently; the frequencies still follow.

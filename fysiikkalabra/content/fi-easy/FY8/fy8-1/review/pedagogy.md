@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0fb6c36fc724c57a
+CONTENT-HASH: db95ea4364b61e14
 
 ## Blocking
 
 ## Polish
-- lesson.md:6 — the hero figure (unchanged, approved) shows the bright red lamp releasing no electrons, so it answers the hook's "Painuvatko lehdet nyt nopeammin?" and hints at the red-light prediction. — Teacher's call: if the figure is next revised, leave the red case's outcome open.
+- lesson.md:12 — "Yksikkö selitetään tarkemmin tämän luvun lopussa." points to the wrong place (the section ends Ydinajatus, not the chapter) — "Yksikkö selitetään tarkemmin kohdassa Elektronivoltti."
+- inquiry.json:431 (tarkistus-1) — "UV-C-lampulla irtoaa siis vähemmän elektroneja kuin suuritehoisella UV-lampulla, mutta niitä irtoaa." compares with a lamp the task does not have — "Heikko lamppu irrottaa sekunnissa vain vähän elektroneja, mutta se irrottaa niitä."
+- inquiry.json:19 (hook) — "Se säteilee monta kertaa enemmän valotehoa." — "Sen valoteho on monta kertaa suurempi."
 
 ## Checked
-- Delta review: read the fi-easy packet's diff, previous report and instructions; one grep of lesson.md for bright red light.
-- The earlier Blocking is resolved: lead, opening question and reflect prompt no longer say that colour decides.
-- The plate is recharged before the red lamp; the earlier Polish is fixed.
-- The theory still states that bright red light releases no electrons from zinc.
-- Predictions not re-read in fi-easy; they are not in the diff. The hero was judged from the Finnish description.
-- No captures opened.
+- Predictions come before the evidence; the three experiments can refute them and lock the other parameters.
+- Opening question is answered; slot goals covered; workload fits one lesson (avoin-1 and tarkistus-3 optional).
+- Figures sit by their paragraphs and are legible at 390 px; worked example staged.
+- Simulation at 390 px: controls and readout clear, explanations in closed boxes.
+- Check distractors rest on misconceptions; solutions and exit ticket can be followed.

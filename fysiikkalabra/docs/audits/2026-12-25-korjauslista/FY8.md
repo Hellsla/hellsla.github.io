@@ -20,7 +20,7 @@ Koordinaattorin pyynnöstä viety haaraan; yhtään tekstikorjausta ei hylätty.
 
 | Kohde | Muutos | Kielet |
 | --- | --- | --- |
-| fy8-1 inquiry.json | Kokeiden otsikot järjestyksessä Koe 1, Koe 2, Koe 3 (punaisen valon koe on 2, aallonpituuskoe 3). Muita viittauksia kokeiden numeroihin ei ole; pysyviä tunnuksia ei muutettu. | fi, fi-easy, en |
+| fy8-1 inquiry.json | Ei muutosta: kokeiden numerot pidetään kuten B 635:ssä (ydinkoe on Koe 2, valinnainen punaisen valon koe Koe 3, koska se näkyy sivulla viimeisenä). Aiempi vaihto peruttiin ulkoasukatselmoinnin jälkeen. | fi, fi-easy, en |
 | fy8-8 solutions.md (rivi 111) | ”Se on vähän pienempi” → ”Fotonin energia on vähän pienempi”. Selkokielessä ja englanniksi subjekti oli jo näkyvissä. | fi |
 | fy8-8 solutions.md (L2-09) | Vastaus $2158{,}6\,\text{keV}$ (sama kuin tehtävän vastausavain), perusteluna yhteenlaskun desimaalitarkkuus. | fi, fi-easy, en |
 | fy8-10 lesson.md (kolme kohtaa) | ”protonit ja neutronit eivät muutu toisikseen (esimerkiksi …)”: Auringon fuusiossa protoneja muuttuu neutroneiksi. | fi, fi-easy, en |

@@ -165,7 +165,7 @@
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Experiment 2: red light, only the intensity changes",
+      "title": "Experiment 3: red light, only the intensity changes",
       "intro": "Test prediction 2. A sodium plate is illuminated with red light, $\\lambda = 650\\,\\text{nm}$; change only the intensity. Record the readouts at at least two intensities, for example $20\\,\\%$ and $100\\,\\%$. Are electrons released at any intensity?",
       "initial": {
         "U": 0,
@@ -218,7 +218,7 @@
       "stage": "tutki",
       "type": "experiment",
       "core": true,
-      "title": "Experiment 3: only the wavelength changes",
+      "title": "Experiment 2: only the wavelength changes",
       "intro": "First guess: does the maximum kinetic energy increase or decrease when the wavelength gets shorter, that is when the frequency increases? The intensity is now $50\\,\\%$, so in the model the same number of photons arrives each second at every wavelength; change only the wavelength. Record the readouts at at least the wavelengths $300\\,\\text{nm}$, $400\\,\\text{nm}$ and $500\\,\\text{nm}$. Then find the wavelength at which the release of electrons stops, and record the readouts on both sides of it. Compare how much the photon energy and the maximum kinetic energy change between the measurements.",
       "initial": {
         "U": 0,
@@ -291,8 +291,8 @@
       "type": "explain",
       "optional": true,
       "title": "The stopping voltage from a current graph",
-      "prompt": "A sodium plate is illuminated with light of wavelength $405\\,\\text{nm}$. Do not use the reading of the stopping voltage before part c). a) Record the current at retarding voltages of $0\\,\\text{V}$, $0.20\\,\\text{V}$, $0.40\\,\\text{V}$ and $0.60\\,\\text{V}$ when the intensity is $50\\,\\%$. Draw the graph $(U, I)$ and determine the voltage at which the current stops. b) Repeat with an intensity of $100\\,\\%$. What changes and what does not? c) Compare the result with the photon energy $3.06\\,\\text{eV}$ and the work function $2.36\\,\\text{eV}$. d) Why is the graph of the model a straight line, and can you conclude from it that the graph of a real photocell is also a straight line?",
-      "model": "a) The currents are $10.0\\,\\text{nA}$, $7.1\\,\\text{nA}$, $4.3\\,\\text{nA}$ and $1.4\\,\\text{nA}$. The slope of the fitted line is $-14.3\\,\\tfrac{\\text{nA}}{\\text{V}}$, and the line crosses the voltage axis at $U_\\text{s} \\approx 0.70\\,\\text{V}$. b) The currents are $20.0\\,\\text{nA}$, $14.3\\,\\text{nA}$, $8.6\\,\\text{nA}$ and $2.9\\,\\text{nA}$, the slope is $-28.5\\,\\tfrac{\\text{nA}}{\\text{V}}$ and the crossing point is still $0.70\\,\\text{V}$. Twice as many photons give twice the current, but the energy of the fastest electrons does not change. c) $eU_\\text{s} = 0.70\\,\\text{eV}$ and $hf - W = 3.06\\,\\text{eV} - 2.36\\,\\text{eV}$ $= 0.70\\,\\text{eV}$, so the values are the same. d) The model assumes that the kinetic energies of the electrons are evenly spread from zero to the maximum value, so the current decreases evenly. The straight line is therefore an assumption of the model, not an experimental result. In a real cell the energies are spread differently and the graph is curved.",
+      "prompt": "A sodium plate is illuminated with light of wavelength $405\\,\\text{nm}$. Do not use the reading of the stopping voltage before part c).<br>a) Record the current at retarding voltages of $0\\,\\text{V}$, $0.20\\,\\text{V}$, $0.40\\,\\text{V}$ and $0.60\\,\\text{V}$ when the intensity is $50\\,\\%$. Draw the graph $(U, I)$ and determine the voltage at which the current stops.<br>b) Repeat with an intensity of $100\\,\\%$. What changes and what does not?<br>c) Compare the result with the photon energy $3.06\\,\\text{eV}$ and the work function $2.36\\,\\text{eV}$.<br>d) Why is the graph of the model a straight line, and can you conclude from it that the graph of a real photocell is also a straight line?",
+      "model": "a) The currents are $10.0\\,\\text{nA}$, $7.1\\,\\text{nA}$, $4.3\\,\\text{nA}$ and $1.4\\,\\text{nA}$. The slope of the fitted line is $-14.3\\,\\tfrac{\\text{nA}}{\\text{V}}$, and the line crosses the voltage axis at $U_\\text{s} \\approx 0.70\\,\\text{V}$.\n\nb) The currents are $20.0\\,\\text{nA}$, $14.3\\,\\text{nA}$, $8.6\\,\\text{nA}$ and $2.9\\,\\text{nA}$, the slope is $-28.5\\,\\tfrac{\\text{nA}}{\\text{V}}$ and the crossing point is still $0.70\\,\\text{V}$. Twice as many photons give twice the current, but the energy of the fastest electrons does not change.\n\nc) $eU_\\text{s} = 0.70\\,\\text{eV}$ and $hf - W = 3.06\\,\\text{eV} - 2.36\\,\\text{eV}$ $= 0.70\\,\\text{eV}$, so the values are the same.\n\nd) The model assumes that the kinetic energies of the electrons are evenly spread from zero to the maximum value, so the current decreases evenly. The straight line is therefore an assumption of the model, not an experimental result. In a real cell the energies are spread differently and the graph is curved.",
       "criteria": [
         "The currents have been recorded at four voltages at both intensities.",
         "The stopping voltage has been determined from the graph and compared with the difference of the photon energy and the work function.",

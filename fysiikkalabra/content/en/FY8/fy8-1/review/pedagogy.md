@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fd4551fe7767093e
+CONTENT-HASH: b901612446dd2bc3
 
 ## Blocking
 
 ## Polish
-- lesson.md:6 — the hero figure (unchanged, approved) shows the bright red lamp releasing no electrons, so it answers the hook's "Do the leaves now drop faster?" and hints at the red-light prediction. — Teacher's call: if the figure is next revised, leave the red case's outcome open.
+- inquiry.json `ennuste-2`, correct option: "at an intensity of $20\,\%$ the figure shows $8$ electrons released per second" points to a figure, but the value is the simulation's readout. Use "the simulation shows".
+- lesson.md "The photon: a quantum of light energy": one paragraph holds about 150 words. Break before "A photon gives all of its energy to one electron at once".
+- lesson.md: the photomultiplier photo follows the second stop-and-think, so on a wide screen it sits beside "The electronvolt". Move it up beside the photon or work-function text.
 
 ## Checked
-- Delta review: read the English packet's diff, previous report and instructions; one grep of lesson.md for "bright red".
-- The earlier Blocking is resolved: lead, opening question and reflect prompt no longer say that colour decides.
-- The plate is recharged before the red lamp; the earlier Polish is fixed.
-- The theory still states that bright red light releases no electrons from zinc.
-- Predictions not re-read in English; they are not in the diff. The hero was judged from the Finnish description.
-- No captures opened.
+- Path: the opening question is answered; slot goals only.
+- Predictions precede the experiments, which can refute every wrong option; one variable at a time.
+- Threshold wavelength, transfer and check solutions can be followed step by step.
+- Figures sit with their text and are legible at 390 px; worked example staged.
+- Simulation at 390 px usable; boxes hold the explanations.
