@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 06bd2b95ac3c3c20
+CONTENT-HASH: 58bfe8a0f36c585b
 
 ## Blocking
 
 ## Polish
-- inquiry.json, ennuste-3 `reveal.pending`: "Palaute avautuu, kun olet lukenut Teoriatiivistelmän kohdan Sädehoito." The stage is named Teoria. Fix: "Palaute avautuu, kun olet lukenut Teoria-vaiheen kohdan Sädehoito."
-- inquiry.json, tarkistus-2 "2. Laske annihilaatiofotonin taajuus": it rehearses $E = hf$ from an earlier chapter rather than this chapter's goals. A layer-attenuation or coincidence-reasoning calculation would test the lesson better.
+- inquiry.json, ennuste-3 `reveal.pending` — "lukenut Teoriatiivistelmän kohdan Sädehoito" uses the old stage name. — "Palaute avautuu, kun olet lukenut Teorian kohdan Sädehoito."
+- inquiry.json, tarkistus-1, correct option — "aktiivisuus pienenee pian pieneksi" repeats the word. — "Muutaman tunnin puoliintumisaika riittää kuvaukseen, ja sen jälkeen aktiivisuus on pian pieni."
+- inquiry.json, tarkistus-2 — it rehearses $E = hf$ from an earlier chapter rather than this chapter's goals. — A layer-attenuation or coincidence calculation would test the lesson better.
 
 ## Checked
-- Full review: path from fy8-13 to X-ray, tracer, PET, radiotherapy and safety is followable; both opening questions are answered.
-- Predictions precede evidence; koe-1 varies only N, and its recorded distance and share of lines can refute "one" or "two is enough".
-- Feedback and mistake values (transfer, frequency, error-spotting) repair the named errors.
-- Worked example staged, one step per stage.
-- Figures (X-ray, PET, radiotherapy, thickness gauge, attenuation graph) legible at 390 px with labels beside colour.
-- Simulation at 390 and 1280 px: picture, controls, readout and closed boxes usable; lead says what to do.
-- Table task data is sufficient and fits 360–390 px.
-- Selkeä suomi and glossary terms consistent; exit ticket tests the core ideas.
+- Since the last PASS only the simulation's narrow-screen image placement changed (git diff).
+- Simulation capture at 390 px: tick labels clear of the ring; image, labels and N unclipped.
+- Preview at 360 and 390 px, single-photon mode: "ei kuvaa" fits inside the smaller image.
+- Predictions precede evidence; koe-1 varies only N and can refute "one" or "two is enough".
+- Selkeä suomi, difficult words explained, both opening questions answered; staged example, checks and exit ticket hold.

@@ -1,16 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: d53501d25a96e407
+VERDICT: PASS
+CONTENT-HASH: 754036e97372002e
 
 ## Blocking
-- [Major] assets/sims/fy8/fy8-14/sim.js (picture()), captures sim-390, sim-t50-390, sim-t100-390 — the minus sign of the y-axis tick label "−15" (and its tick) lies on the grey detector ring — on a phone the axis reads 15, 0, 15, a wrong and ambiguous scale — on narrow screens (sk > 1) move the image right (larger IX) or reduce the ring radius so that the y labels clear the ring by a few px; 1280 px is fine.
 
 ## Polish
-- [Minor] inquiry.json "model" — "Todellinen laite … Todellinen laite kerää" opens two sentences running — "Se kerää myös kymmeniä miljoonia koinsidensseja."
-- [Minor] exit-ticket.json — "monista janoista" twice in successive sentences — end the answer "…joten tarvitaan silti monta janaa."
-- [Minor] lesson.md PET paragraph — "jana", "havaintolinja" and "linja" name the same thing — keep "jana" after introducing "havaintolinja".
+- [Minor] inquiry.json "model": "Todellinen laite … Todellinen laite kerää" opens two successive sentences. Write "Se kerää myös kymmeniä miljoonia koinsidensseja."
+- [Minor] exit-ticket.json answer: "monista janoista" ends two successive sentences. End with "…joten tarvitaan silti monta janaa."
+- [Minor] lesson.md PET paragraph: "jana", "havaintolinja" and "linja" name the same thing. Keep "jana" after introducing "havaintolinja".
 
 ## Checked
-- batch delta review: sim-390, sim-t50/-t100-390, sim-t100-1280, figs 1–6 at 390, fig-row-1280, theory-1280-1..3.
+- Previous Major (tick "−15" on the detector ring) is resolved: sim-390, sim-t100-390 and own captures at 360 and 390 px (N = 2000, and single photons with "ei kuvaa") show clear space; nothing clipped.
+- sim-1280, fig-3-390, theory-1280-1…3, open-ennusta-1280-1/2, open-exit-1280, stage-tutki-390-2/3.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 3
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
