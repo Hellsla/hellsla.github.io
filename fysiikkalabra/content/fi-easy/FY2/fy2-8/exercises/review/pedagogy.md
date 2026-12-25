@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5079c5168c345c4d
+CONTENT-HASH: beeeafe902ec35ab
 
 ## Blocking
 - none
@@ -8,6 +8,6 @@ CONTENT-HASH: 5079c5168c345c4d
 - none
 
 ## Checked
-- Delta review: fy2-8-L2-02 (rooftop PV 41 g/kWh): 779 g/kWh * 3600 kWh = 2 804 400 g = 2.8 t; 147 600 g and 5 % recomputed; task asks tonnes, one unambiguous number.
-- fy2-8-L3-04: box takes the increase 44 ppm; the last sentence of the task says so, and solution b) states 44 ppm and then 458 ppm; 414 + 44 = 458, whole-data 446. The box instruction is clear ("Kirjoita vastauskenttään, kuinka paljon pitoisuus kasvaa").
-- Short sentences; same data, answers and steps as fi.
+- L2-06 hint at 16: matches the absolute change 61 - 45 = 16 Mt, names the error (tonnes instead of per cent), does not give the answer.
+- L3-06 hint at -189.35: matches 57.47 - 246.82 g/kWh, names the error (absolute instead of relative change), does not give the answer.
+- Delta limited to these two hints; this closes the previous Polish note on them.

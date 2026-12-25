@@ -57,10 +57,13 @@ for lang in i18n.languages():
         if not m or "<li" not in m.group(1): continue
         items = re.findall(r'<li id="[^"]+"[^>]*>(?:<span class="ex-num"><span class="visually-hidden">[^<]*</span>[^<]*</span>)?(?:<span class="ex-core[^"]*">[^<]*</span>)*<p class="task"', m.group(1))   # the running number "6-3" first (build.py number_label)
         tasks = m.group(1).count('class="task"')
+        path = "-polku-" in f.name   # a theme path (scripts/polku.py, 88.6): chapter cards under the path's own headings and numbers 1-4
+        if path: items, tasks = [li for li in re.split(r'(?=<li id=")', m.group(1))[1:] if '<p class="task' in li and 'class="polku-h"' in li], 4   # polku.CARDS; an English card has "task scenario" and "task ask"
         if tasks: pages.setdefault(lang, []).append(f.relative_to(SITE).as_posix())
         if len(items) != tasks:
             expect(f"{lang} {f.name}: every exercise is an <li id> with its p.task", False, f"{len(items)} of {tasks}")
         nums = re.findall(r'<li id="[^"]+"[^>]*\bdata-num="([^"]+)"', m.group(1))   # running numbers "luku-tehtävä" (teacher 2026-11-04)
+        if path: expect(f"{lang} {f.name}: cards numbered 1 to {tasks}", nums == [str(k) for k in range(1, tasks + 1)], str(nums)); continue
         if tasks and f.stem.startswith("fy") and f.stem[2:].split("-")[0].isdigit():
             import courses as _c, json as _j
             slots = [l["id"] for l in _j.loads((SITE.parent / "curriculum.json").read_text())[_c.course_of(f.stem)]["lessons"]]

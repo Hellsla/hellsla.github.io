@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 26594d93c09e54c0
+CONTENT-HASH: 8ce8380f10c1ad1b
 
 ## Blocking
 - none
@@ -8,7 +8,9 @@ CONTENT-HASH: 26594d93c09e54c0
 - none
 
 ## Checked
-- Delta: L1-11 feedback (60 miljoonaa) and the model answer word "päätyy" (no capture: a short in-line text change that cannot affect layout; judged from the diff).
+- Delta. Own 390 px captures of the fi-easy preview built now: cards 1-12; choice 1-11 text from diff; mistake feedback visible, KaTeX set, no clipping.
+- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
+- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

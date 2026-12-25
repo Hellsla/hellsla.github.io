@@ -192,6 +192,7 @@
   },
   {
    "id": "fy2-k2",
+   "rasti": true,
    "title": "Sähköauton lataus",
    "source": "example",
    "text": "Sähköauton akkuun mahtuu $64\\,\\text{kWh}$ energiaa. Auto ladataan kotona latausasemalla, joka ottaa sähköverkosta tehon $11\\,\\text{kW}$. Akun varaus nousee $20\\,\\%$:sta $80\\,\\%$:iin. Latauksen hyötysuhde on $90\\,\\%$, eli verkosta otetusta energiasta $90\\,\\%$ päätyy akkuun. Sähkö maksaa $12$ senttiä kilowattitunnilta.",
@@ -217,7 +218,7 @@
      ],
      "criteria": [
       {
-       "text": "Akkuun ladataan $60\\,\\%$ sen kapasiteetista: $0{,}60 \\cdot 64\\,\\text{kWh}$.",
+       "text": "Kirjoitin akkuun ladattavan energian muodossa $0{,}60 \\cdot 64\\,\\text{kWh}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -228,8 +229,14 @@
       },
       {
        "key": "calculation",
-       "points": 2,
-       "detail": "$38{,}4\\,\\text{kWh}$ ja $42{,}7\\,\\text{kWh}$."
+       "points": 1,
+       "detail": "Akkuun $38{,}4\\,\\text{kWh}$."
+      },
+      {
+       "text": "Laskin verkosta otetun energian hyötysuhteen avulla.",
+       "tag": "math",
+       "points": 1,
+       "detail": "Verkosta $42{,}7\\,\\text{kWh}$."
       },
       {
        "key": "units_precision",
@@ -254,7 +261,7 @@
        "detail": "$P = \\tfrac{E}{t}$, josta $t = \\tfrac{E}{P}$; teho on verkosta otettu teho."
       },
       {
-       "text": "Käyttää verkosta otettua energiaa eikä akkuun ladattua.",
+       "text": "Käytin laskussa verkosta otettua energiaa enkä akkuun ladattua.",
        "tag": "concept",
        "points": 1
       },
@@ -281,7 +288,7 @@
      },
      "criteria": [
       {
-       "text": "Hinta lasketaan verkosta otetusta energiasta.",
+       "text": "Laskin hinnan verkosta otetusta energiasta.",
        "tag": "concept",
        "points": 1
       },
@@ -303,12 +310,12 @@
      "text": "Ladattaessa latausasema ja akku lämpenevät hieman. Mihin ”hävinnyt” energia on mennyt? Eikö energian pitäisi säilyä?",
      "criteria": [
       {
-       "text": "Noin $4{,}3\\,\\text{kWh}$ muuttuu lämmöksi latauslaitteessa, johdoissa ja akussa.",
+       "text": "Kirjoitin, että noin $4{,}3\\,\\text{kWh}$ muuttuu lämmöksi latauslaitteessa, johdoissa ja akussa.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Energia säilyy: hukka ei häviä vaan muuttuu vähemmän hyödylliseen muotoon ja siirtyy ympäristöön.",
+       "text": "Kirjoitin, että energia säilyy: hukka ei häviä vaan muuttuu vähemmän hyödylliseen muotoon ja siirtyy ympäristöön.",
        "tag": "concept",
        "points": 1
       },
@@ -334,6 +341,7 @@
   },
   {
    "id": "fy2-k3",
+   "rasti": true,
    "title": "Pellettiä vai öljyä?",
    "source": "example",
    "source_note": "Lämpöarvot ovat tyypillisiä taulukkoarvoja; talon lämmitystarve on esimerkki.",
@@ -351,9 +359,14 @@
      },
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "Polttoaineen energia $E = \\tfrac{E_\\text{hyöty}}{\\eta}$ ja $E = Hm$, josta $m = \\tfrac{E}{H}$."
+       "text": "Kirjoitin polttoaineen energian muodossa $E = \\tfrac{E_\\text{hyöty}}{\\eta}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Ratkaisin pellettien massan yhtälöstä $E = Hm$ muodossa $m = \\tfrac{E}{H}$.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -392,7 +405,7 @@
        "points": 1
       },
       {
-       "text": "Selittää eron pääosin lämpöarvoilla: öljyn lämpöarvo on noin $2{,}5$-kertainen; hyötysuhteiden ero on pieni.",
+       "text": "Kirjoitin, että massojen ero johtuu pääosin lämpöarvoista: öljyn lämpöarvo on noin $2{,}5$-kertainen ja hyötysuhteiden ero on pieni.",
        "tag": "concept",
        "points": 1
       }
@@ -442,19 +455,24 @@
      "text": "Pellettien palamisessa vapautuu c-kohdan mukaan enemmän hiilidioksidia kuin öljyn palamisessa. Millä edellytyksillä pellettilämmitys voi silti olla ilmaston kannalta öljylämmitystä parempi vaihtoehto? Perustele.",
      "criteria": [
       {
-       "text": "Erottaa hiilen alkuperän: pellettien hiili on peräisin ilmakehästä viime vuosikymmeninä kasvaneesta puusta, öljyn hiili miljoonia vuosia maassa olleesta fossiilisesta varastosta.",
+       "text": "Kirjoitin, että pellettien hiili on peräisin ilmakehästä viime vuosikymmeninä kasvaneesta puusta.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Kertoo, että etu edellyttää metsän kasvua: puun hiili voi sitoutua takaisin vain, jos hakatun tilalle kasvaa uutta puuta eikä metsän hiilivarasto pienene; fossiilisen hiilen vapauttaminen lisää ilmakehän hiilidioksidia pysyvästi.",
+       "text": "Kirjoitin, että öljyn hiili on ollut maassa miljoonia vuosia, joten sen poltto lisää ilmakehän hiilidioksidia pysyvästi.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että etu edellyttää uuden puun kasvua hakatun tilalle niin, ettei metsän hiilivarasto pienene.",
        "tag": "concept",
        "points": 1
       },
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Pohtii tarkastelujaksoa: sitoutuminen kestää vuosikymmeniä, joten lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn; etu voi syntyä vasta pitkällä aikavälillä. Johtopäätös voi olla kumpi tahansa, kun se on perusteltu, eikä puun uusiutuvuutta pidetä automaattisena ilmastohyötynä."
+       "detail": "Tarkastelujakso: sitoutuminen kestää vuosikymmeniä, joten lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Johtopäätös voi olla kumpi tahansa, kun syy on kirjoitettu; puun uusiutuvuus ei yksin ole ilmastohyöty."
       }
      ]
     }
@@ -473,6 +491,7 @@
   },
   {
    "id": "fy2-k4",
+   "rasti": true,
    "title": "Aurinkopaneelit katolla",
    "source": "example",
    "source_note": "Tuotantoluvut on laadittu esimerkiksi eteläsuomalaisen talon aurinkovoimalasta.",
@@ -490,12 +509,13 @@
        "detail": "Vaaka-akselilla kuukaudet, pystyakselilla energia yksikköineen."
       },
       {
-       "text": "Pylväskuvaaja (tai pisteet), jossa jokainen kuukausi on oikealla korkeudella.",
+       "text": "Piirsin pylväät tai pisteet niin, että kunkin kuukauden pylvään tai pisteen korkeus vastaa sen lukemaa.",
        "tag": "graph",
-       "points": 1
+       "points": 1,
+       "detail": "Vertaa korkeuksia tehtävän lukuihin."
       },
       {
-       "text": "Pylväskuvaajan valinta perustellaan: kuukaudet ovat erillisiä jaksoja, joten pisteitä ei yhdistetä eikä niihin sovitettu suora kerro mitään.",
+       "text": "Kirjoitin, että kuukaudet ovat erillisiä jaksoja, joten valitsin pylväät (tai erilliset pisteet) enkä yhdistänyt niitä.",
        "tag": "communication",
        "points": 1
       }
@@ -522,9 +542,15 @@
      ],
      "criteria": [
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "Vuosituotanto $5325\\,\\text{kWh}$ ja osuus $\\tfrac{5325}{15\\,000}$."
+       "text": "Laskin vuosituotannon ja sain $5325\\,\\text{kWh}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Jaoin paneelien vuosituotannon talon vuosikulutuksella.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$\\tfrac{5325}{15\\,000}$"
       },
       {
        "key": "units_precision",
@@ -576,12 +602,13 @@
      "text": "Selitä, miksi keskiteho on niin paljon huipputehoa pienempi. Arvioi tuotannon vuodenaikavaihtelun perusteella, voiko aurinkosähkö yksin korvata Suomessa fossiilisilla polttoaineilla tuotetun sähkön ilmastonmuutoksen hillitsemiseksi.",
      "criteria": [
       {
-       "text": "Huipputeho saavutetaan vain kirkkaana päivänä Auringon ollessa korkealla; yöllä tuotanto on nolla ja talvella päivät ovat lyhyitä, juuri silloin kun sähköä ja lämpöä tarvitaan eniten.",
+       "text": "Kirjoitin, että huipputeho saadaan vain kirkkaalla säällä Auringon ollessa korkealla, yöllä tuotanto on nolla ja talvella vähäistä.",
        "tag": "concept",
-       "points": 1
+       "points": 1,
+       "detail": "Talvella sähköä ja lämpöä tarvitaan eniten."
       },
       {
-       "text": "Aurinkosähkö on käytön aikana päästötöntä ja vähentää fossiilisen sähkön tarvetta kesällä.",
+       "text": "Kirjoitin, että aurinkosähkö on käytön aikana päästötöntä ja vähentää fossiilisen sähkön tarvetta kesällä.",
        "tag": "communication",
        "points": 1
       },
@@ -604,7 +631,7 @@
        "detail": "Lukemien epävarmuusvälit ovat $860\\ldots 900\\,\\text{kWh}$ ja $840\\ldots 880\\,\\text{kWh}$; erotuksen epävarmuus on enintään $40\\,\\text{kWh}$."
       },
       {
-       "text": "Kesä- ja heinäkuun ero $20\\,\\text{kWh}$ on pienempi kuin epävarmuus, joten eroa ei voi pitää todellisena.",
+       "text": "Vertasin kesä- ja heinäkuun eroa $20\\,\\text{kWh}$ epävarmuuteen ja kirjoitin, ettei eroa voi pitää todellisena.",
        "tag": "experiment",
        "points": 1
       },
@@ -633,6 +660,7 @@
   },
   {
    "id": "fy2-k5",
+   "rasti": true,
    "title": "Datakeskuksen hukkalämpö",
    "source": "example",
    "text": "Datakeskuksen palvelimet käyttävät sähköä keskimäärin teholla $20\\,\\text{MW}$ ympäri vuoden. Keskuksen hukkalämpö otetaan talteen ja siirretään kaukolämpöverkkoon. Oletetaan, että talteen saadaan lämpöä $70\\,\\%$:a palvelinten käyttämän sähköenergian määrästä. Omakotitalo tarvitsee lämpöä noin $15\\,000\\,\\text{kWh}$ vuodessa.",
@@ -654,9 +682,14 @@
        "detail": "$E = Pt$."
       },
       {
+       "text": "Muunsin yksiköt: $t = 8760\\,\\text{h}$ ja $\\text{MWh} \\to \\text{GWh}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
        "key": "units_precision",
-       "points": 2,
-       "detail": "$t = 8760\\,\\text{h}$; $\\text{MWh} \\to \\text{GWh}$; noin $180\\,\\text{GWh} = 1{,}8 \\cdot 10^{2}\\,\\text{GWh}$, kaksi merkitsevää numeroa, koska teho $20\\,\\text{MW}$ on annettu kahdella; myös laskettu $175{,}2\\,\\text{GWh}$ hyväksytään."
+       "points": 1,
+       "detail": "Noin $180\\,\\text{GWh}$ (kaksi merkitsevää numeroa, koska teho $20\\,\\text{MW}$ on annettu kahdella); myös $175{,}2\\,\\text{GWh}$ kelpaa."
       },
       {
        "key": "calculation",
@@ -671,17 +704,22 @@
      "text": "Mihin palvelinten käyttämä sähköenergia lopulta päätyy? Perustele energian säilymisellä. Miksi kaikkea ei saada talteen?",
      "criteria": [
       {
-       "text": "Lähes kaikki sähköenergia muuttuu lopulta lämmöksi; laskenta ei varastoi merkittävästi energiaa.",
+       "text": "Kirjoitin, että lähes kaikki sähköenergia muuttuu lopulta lämmöksi.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Perustelee energian säilymisellä: energia ei häviä, vaan se siirtyy palvelinten kautta ympäristöön lämpönä.",
+       "text": "Kirjoitin, ettei laskenta varastoi merkittävästi energiaa.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että energia ei häviä vaan siirtyy palvelinten kautta ympäristöön lämpönä.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "Osa lämmöstä karkaa ympäristöön, joten kaikkea ei saada talteen.",
+       "text": "Kirjoitin, että osa lämmöstä karkaa ympäristöön eikä kaikkea saada talteen.",
        "tag": "concept",
        "points": 1
       }
@@ -699,9 +737,10 @@
      },
      "criteria": [
       {
-       "text": "Talteen saatu lämpö on $0{,}70 \\cdot 175{,}2\\,\\text{GWh} \\approx 123\\,\\text{GWh}$ (tai pyöristetystä $180\\,\\text{GWh}$ saadaan $126\\,\\text{GWh}$).",
+       "text": "Laskin talteen saatavan lämmön kertomalla vuosienergian luvulla $0{,}70$.",
        "tag": "math",
-       "points": 1
+       "points": 1,
+       "detail": "$0{,}70 \\cdot 175{,}2\\,\\text{GWh}$ $\\approx 123\\,\\text{GWh}$ (pyöristetystä $180\\,\\text{GWh}$:sta $126\\,\\text{GWh}$)"
       },
       {
        "key": "units_precision",
@@ -726,19 +765,19 @@
      "text": "Arvioi väitettä: ”Koska hukkalämpö käytetään, datakeskus ei aiheuta lainkaan päästöjä.”",
      "criteria": [
       {
-       "text": "Päästöt riippuvat siitä, miten keskuksen käyttämä sähkö tuotetaan.",
+       "text": "Kirjoitin, että päästöt riippuvat siitä, miten keskuksen käyttämä sähkö tuotetaan.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Hukkalämmön käyttö korvaa muuta lämmöntuotantoa ja vähentää sen päästöjä, mutta ei poista sähköntuotannon päästöjä.",
+       "text": "Kirjoitin, että hukkalämpö korvaa muuta lämmöntuotantoa mutta ei poista sähköntuotannon päästöjä.",
        "tag": "communication",
        "points": 1
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Päättelee perustellusti, että väite on liioiteltu. Kumpi tahansa perustelu riittää: käyttösähkön tuotanto aiheuttaa päästöjä, ellei sähkö ole päästötöntä, tai hukkalämmön hyödyntäminen voi pienentää lämmitysjärjestelmän päästöjä, mutta datakeskuksen koko elinkaaren päästöt eivät välttämättä ole nolla edes silloin, kun käyttösähkö on hyvin vähäpäästöistä."
+       "detail": "Väite on liioiteltu. Kumpi tahansa syy riittää: käyttösähkön tuotanto aiheuttaa päästöjä, ellei sähkö ole päästötöntä, tai datakeskuksen koko elinkaaren päästöt eivät välttämättä ole nolla edes hyvin vähäpäästöisellä sähköllä."
       }
      ]
     }
@@ -757,6 +796,7 @@
   },
   {
    "id": "fy2-k6",
+   "rasti": true,
    "title": "Sähköä talvipäivänä",
    "source": "example",
    "source_note": "Tuntiluvut on laadittu esimerkiksi suomalaisen sähköjärjestelmän mittakaavasta, eivätkä ne ole yhden päivän tilastoja. Kapasiteetit ja osuudet ovat pyöristettyjä suuruusluokka-arvioita vuoden 2025 tilanteesta.",
@@ -783,7 +823,7 @@
      ],
      "criteria": [
       {
-       "text": "Laskee kotimaisen tuotannon summan: $13\\,700\\,\\text{MW}$ ja $11\\,600\\,\\text{MW}$.",
+       "text": "Laskin kotimaisen tuotannon summat: $13\\,700\\,\\text{MW}$ ja $11\\,600\\,\\text{MW}$.",
        "tag": "math",
        "points": 1
       },
@@ -797,7 +837,7 @@
        "points": 1
       },
       {
-       "text": "Kello $3$ tuotanto ylitti kulutuksen $3500\\,\\text{MW}$, joten sähköä vietiin.",
+       "text": "Kirjoitin, että kello $3$ tuotanto ylitti kulutuksen $3500\\,\\text{MW}$, joten sähköä vietiin.",
        "tag": "graph",
        "points": 1
       }
@@ -851,22 +891,27 @@
      "text": "Selitä taulukon avulla, miten sähköjärjestelmä sopeutui tuulen heikkenemiseen päivän aikana.",
      "criteria": [
       {
-       "text": "Tuulivoiman teho laski kello $3$:n $5600\\,\\text{MW}$:sta kello $18$:n $900\\,\\text{MW}$:iin samalla, kun kulutus kasvoi.",
+       "text": "Kirjoitin, että tuulivoiman teho laski $5600\\,\\text{MW}$:sta $900\\,\\text{MW}$:iin kello $3$–$18$ samalla, kun kulutus kasvoi.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Vesivoiman tuotanto yli kaksinkertaistui: vesivoimaa voidaan säätää nopeasti, koska vettä voidaan varastoida altaisiin.",
-       "tag": "concept",
-       "points": 2
-      },
-      {
-       "text": "Ydinvoiman teho pysyi samana: se tuottaa tasaista perusvoimaa eikä sitä säädetä tuulen mukaan.",
+       "text": "Kirjoitin, että vesivoiman tuotanto yli kaksinkertaistui.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Loppu vaje katettiin muulla tuotannolla ja tuonnilla: vienti kääntyi tuonniksi.",
+       "text": "Kirjoitin, että vesivoimaa voidaan säätää nopeasti, koska vettä voidaan varastoida altaisiin.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että ydinvoiman teho pysyi samana, koska se on perusvoimaa, jota ei säädetä tuulen mukaan.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että loppu vaje katettiin muulla tuotannolla ja tuonnilla, jolloin vienti kääntyi tuonniksi.",
        "tag": "communication",
        "points": 1
       }
@@ -893,9 +938,14 @@
      ],
      "criteria": [
       {
-       "text": "Erottaa tehon ja energian: väite vertaa tehoja, mutta korvaamiseen tarvitaan sama energia ja sopiva ajoitus.",
+       "text": "Kirjoitin, että väite vertaa tehoja, mutta ydinvoiman korvaamiseen tarvitaan sama energia.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että korvaamiseen tarvitaan myös sopiva ajoitus: sähköä on saatava silloin, kun sitä kulutetaan.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "equation",
@@ -913,7 +963,7 @@
        "detail": "$\\text{MWh} \\to \\text{TWh}$."
       },
       {
-       "text": "Toteaa, että tuuli ei tuota tasaisesti: tyynellä säällä tarvitaan säätövoimaa, varastointia tai tuontia.",
+       "text": "Kirjoitin, että tuuli ei tuota tasaisesti, joten tyynellä tarvitaan säätövoimaa, varastointia tai tuontia.",
        "tag": "transfer",
        "points": 1
       },
@@ -940,6 +990,7 @@
   },
   {
    "id": "fy2-k7",
+   "rasti": true,
    "title": "Lihasvoimaa vai sähköä?",
    "source": "example",
    "source_note": "Hyötysuhteet ovat tyypillisiä arvoja.",
@@ -952,19 +1003,20 @@
      "text": "Kuvaa energian muuntumiset tavallisessa pyöräilyssä ravinnosta alkaen. Mihin muotoihin energia lopulta päätyy?",
      "criteria": [
       {
-       "text": "Ravinnon kemiallinen energia muuttuu lihaksissa liike-energiaksi ja lämmöksi.",
+       "text": "Kirjoitin, että ravinnon kemiallinen energia muuttuu lihaksissa liike-energiaksi ja lämmöksi.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Pyörän liike-energia muuttuu ilmanvastuksen ja vierimisvastuksen takia lämmöksi; ylämäessä osa varastoituu potentiaalienergiaksi.",
+       "text": "Kirjoitin, että pyörän liike-energia muuttuu ilmanvastuksen ja vierimisvastuksen takia lämmöksi ja ylämäessä osin potentiaalienergiaksi.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Suurin osa ravinnon energiasta muuttuu jo lihaksissa lämmöksi (siksi pyöräilijälle tulee kuuma).",
+       "text": "Kirjoitin, että suurin osa ravinnon energiasta muuttuu jo lihaksissa lämmöksi.",
        "tag": "concept",
-       "points": 1
+       "points": 1,
+       "detail": "Siksi pyöräilijälle tulee kuuma."
       },
       {
        "key": "conclusion",
@@ -994,9 +1046,14 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "Hyötyenergia $E = Pt$ ja ravintoenergia $\\tfrac{E}{\\eta}$."
+       "text": "Kirjoitin hyötyenergian yhtälön $E = Pt$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin ravintoenergian muodossa $\\tfrac{E}{\\eta}$.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -1031,7 +1088,7 @@
        "detail": "$t = \\tfrac{\\eta E}{P}$."
       },
       {
-       "text": "Hyödyksi saadaan $0{,}80 \\cdot 500\\,\\text{Wh} = 400\\,\\text{Wh}$.",
+       "text": "Laskin hyödyksi saatavan energian $0{,}80 \\cdot 500\\,\\text{Wh} = 400\\,\\text{Wh}$.",
        "tag": "math",
        "points": 1
       },
@@ -1058,29 +1115,34 @@
      "text": "Kumpi on energian kannalta tehokkaampi tapa liikkua, lihasvoima vai sähkömoottori? Arvioi myös, mitä vertailusta jää huomaamatta, kun katsotaan vain lihasten ja moottorin hyötysuhteita.",
      "criteria": [
       {
-       "text": "Moottorin hyötysuhde $80\\,\\%$ on yli kolminkertainen lihasten $25\\,\\%$:iin verrattuna.",
+       "text": "Vertasin hyötysuhteita ja kirjoitin, että moottorin $80\\,\\%$ on yli kolminkertainen lihasten $25\\,\\%$:iin nähden.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Ravinnon ja sähkön tuotannossa on omat hyötysuhteensa ja päästönsä, joten koko ketju pitää ottaa huomioon.",
+       "text": "Kirjoitin, että ravinnon ja sähkön tuotannossa on omat hyötysuhteensa ja päästönsä.",
        "tag": "transfer",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Sähkön tuotantotapa ratkaisee sähköpyörän päästöt; ruoan tuotanto vaatii myös energiaa.",
+       "text": "Kirjoitin, että vertailussa pitää ottaa huomioon koko ketju, ei vain lihasten ja moottorin hyötysuhteita.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että sähkön tuotantotapa ratkaisee sähköpyörän päästöt ja että myös ruoan tuotanto vaatii energiaa.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Toteaa, että pyöräilijä syö joka tapauksessa, joten vertailun tulos riippuu siitä, mitä energiankulutukseen lasketaan.",
+       "text": "Kirjoitin, että pyöräilijä syö joka tapauksessa, joten tulos riippuu siitä, mitä energiankulutukseen lasketaan.",
        "tag": "communication",
        "points": 1
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Perusteltu kokonaisarvio, ei vain yhden luvun vertailu."
+       "detail": "Kokonaisarvio, jonka syyt on kirjoitettu, ei vain yhden luvun vertailu."
       }
      ]
     }

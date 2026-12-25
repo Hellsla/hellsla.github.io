@@ -1,26 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 4cd3eacf2a64073f
+CONTENT-HASH: 73c6ecb730333851
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] tasks.json k7 a criterion 4 — "suora" is unnamed in part a — "kun (N, d)-kuvaajan suora ei kulje origon kautta".
-- [Minor] k7 Common mistakes — the list has nothing on the new part a (air, zero mark); its first item belongs to the replaced design question — add one item on these errors.
-- [Minor] k7 b data table at 360 px — 16 px wider than its list item, reaches the card edge; readable, no page scroll — make it vertical.
-- [Minor] carried, unchanged: k1 d stacked fractions wrap tightly at 360 px (list them one per line); k6 d last substitution line sits left of the aligned rows (start it as "v ≈").
-
-## Known open items (rated Major in the audit; deferred by the coordinator)
-- lang/fi-easy.json "kaikki tehtävät eivät lasketa": open, handled separately; may wait because it is a shared file and the choose-two rule is also given in the part headings.
-- Self-assessment criteria mix first and third person (k7 a's new criteria are impersonal statements too): queued; may wait because each criterion's scoring content stays clear.
+- [Minor] koe fy1-k2 b), ticks 1 and 2 — both ask to write the points read from the line, so one act earns two ticks; narrow the first to choosing two far-apart points (needs teacher approval).
+- [Minor] koe fy1-k7 d), ticks 3 and 4 — the unit-and-rounding tick (with the final result) comes before the substitution tick; swap them so the order follows the solution (needs teacher approval).
 
 ## Checked
-- Delta over the full audit (review/audit-visual.md), limited to fix20.diff (fy1-k7 part a replaced).
-- Whole fy1-k7 card with solution and marking open, fi-easy, at 360 and 1280 px, own captures from the preview.
-- New task, model answer and four criteria read; language is natural.
-- No KaTeX errors or page errors; page scroll width equals viewport; graph, equations and controls unclipped (b table noted above).
-- Further delta (fix21.diff, 224bbdd230): rebuilt; 360 px model answer a and criteria 1 and 4 re-read; air error kind now stated; wraps cleanly, no KaTeX errors or new overflow; 1280 px re-measured, not re-viewed.
-- Not reopened: everything outside fy1-k7.
+- Delta: rubric point criteria turned into yes/no tick rows (diff against origin/main).
+- No stored captures; own 390 px rubric captures from preview/fi-easy/FY1-koe.html: fi-easy-koe-2 (k3), fi-easy-koe-3 (k4). Other rubrics: DOM checks only, texts read from tasks.json.
+- All rubrics of this page at 390 px: scroll width 390, no KaTeX errors, no formula outside its row, no page errors.
+- Ticks and points align; not reopened: unchanged tasks, solutions, figures.
+- Delta fy1-k7 (now tick rows, parts a–d): own 390 px captures of the open fy1-k7 rubric from preview/fi-easy/FY1-koe.html: fi-easy-1, fi-easy-2, fi-easy-3 (scratchpad k7shots).
+- fy1-k7 rows, points (4+6+5+5), detail lines and KaTeX are readable and nothing is clipped; scroll width 390, no KaTeX or page errors.
+- Delta fy1-k7 a, ticks 1 and 3 ("Kirjoitin myös, että …"): 390 px capture fi-easy-a-new (preview built before the edit; new sentences put into the loaded page); both rows wrap cleanly.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

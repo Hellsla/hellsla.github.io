@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 34532ee4b03b20d8
+CONTENT-HASH: 1bac5004cacb91d4
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 34532ee4b03b20d8
 - none
 
 ## Checked
-- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: L1-12 card with all option feedback (new phone-battery sentence).
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
-- "snt" kept as a known limitation.
+- Delta, source only: the packet diff of the L2-05 mistake hint; "per $100\,\text{g}$" became "per hundred grams". Natural, unambiguous English; plain words, so no notation to render.
+- No captures opened or built: the caller ruled them unnecessary for this wording change.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -17,5 +17,9 @@
     "putoamiskiihtyvyys"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-suoraan-verrannollisuus": "If quantities are directly proportional, the graph is a straight line through the origin.",
+    "card:fy1-kulmakerroin": "The slope of a line is calculated from two points on the line."
+  }
 }

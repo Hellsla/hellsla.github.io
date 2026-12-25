@@ -43,5 +43,11 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampomaara": "Kun olomuoto ei muutu, lämpömäärä on $Q = cm\\Delta T$.",
+    "card:fy3-lammitysteho": "Kun lämmitysteho on tasainen, siirtyy energia $Q = Pt$.",
+    "card:fy3-sisaenergia": "Sisäenergia on hiukkasten liike-energian ja vuorovaikutusenergian summa.",
+    "card:fy3-kaasun-paine": "Kaasun paine syntyy, kun hiukkaset törmäävät seinämiin."
+  }
 }

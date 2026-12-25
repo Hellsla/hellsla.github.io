@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b3f5230a8c8dfd33
+CONTENT-HASH: d888d1815926c3c7
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k7 b "must the line pass through the origin" faintly hints at a's zero-error detection. A student who, after a, answers "ideally yes, but a zero error would give an intercept" should clearly get the b point.
-- fy1-k7 a: the pressing criterion is tagged `math` (self-assessment then points to the maths skill); `experiment` fits. The common mistakes have nothing on a.
-- fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
-- Other audit points stand: k4 a accepts only miscounting; k3 c is heavy; the last k6 a criterion is not asked; Osa 1 lacks a compulsory fy1-4 or fy1-8 item; mixed rubric voice.
+- k5 b: the aluminium tick has the copper alternative only in the detail, so a student who justified copper must infer that the tick counts.
+- k5 d (bubbles and weighed dry) holds two acts; a student with only one has to guess.
+- k2 b: the new coordinates tick overlaps the graph_read tick, which already requires the points to be written or marked: one act earns 2 points.
+- k4 b: a student who in a keeps 16.8 s until the cause is confirmed still has no follow-through and cannot tick the leave-out item (carried over).
+- k7 a (ticks 1 and 3: effect and "systematic") and k7 b last tick (should pass through the origin, zero sheets, fits within uncertainty) hold several acts; a student with only part has to guess.
 
 ## Checked
-- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review. Read all of fy1-k7 (stem, parts a-d, rubric) and its solution.
-- The earlier blocking finding (b disclosing a) is resolved: b's stacks, graph and fit give away neither the air effect nor the error kinds; only the faint origin hint remains.
-- a discloses no answer to b: the zero-of-zero-sheets justification and the graph still need doing. Checked the data: free and origin fits both give 102 um/sheet with intercept 0.
-- Other polish carries over unchanged from the previous delta.
-- Second delta (commit 224bbdd230): k7 a model answer and criterion 1 now classify the air error as systematic, and criterion 4 accepts another justified way. The earlier polish on the air error's kind is resolved; no new disclosure or finding.
-- practice.py hash b3f5230a8c8dfd33.
+- Delta over origin/main: the point criteria became yes/no ticks. Not a new full review; earlier audit points not re-judged.
+- k7 delta: now yes/no ticks, 4+6+5+5 = 20 points as before; observable acts a 16–19-year-old can check, the new origin, middle-line, micrometre and uncertainty ticks included. The other-method sentence in a moved to detail.
+- Point totals per task are unchanged (script comparison). Texts are teacher-approved and were not edited.
+- The ticks are observable first-person acts a 16–19-year-old can check against their own answer.
+- k2 to k6 ticks and details read; in k5 two accept-sentences moved to detail.
+- practice.py hash d888d1815926c3c7.

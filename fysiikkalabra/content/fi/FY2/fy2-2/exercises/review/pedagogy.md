@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 43b40d7da8c78d50
+CONTENT-HASH: e6fd769751bf1428
 
 ## Blocking
 - none
@@ -8,5 +8,6 @@ CONTENT-HASH: 43b40d7da8c78d50
 - none
 
 ## Checked
-- L1-12 distractor feedback now compares 8,4e3 J with a phone battery (54 kJ): concrete, still names the kcal-as-cal error and repairs it.
-- Answer and other options unchanged; no new disclosure.
+- Kaikki väärät arvot laskettu uudelleen; vihjeet vastaavat virhettä eivätkä anna vastausta.
+- L2-05: lisätty E_100:n selitys selkeyttää tehtävää.
+- L2-06 ja L3-01: vihjeet osuvat oppilaan virheeseen ja alaspäin pyöristämiseen.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fb179a5af8d62bce
+CONTENT-HASH: 9d357add9b186268
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: fb179a5af8d62bce
 - none
 
 ## Checked
-- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L1-06 card (reworded option, feedback); Mallivastaus block with its aligned chain.
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- Delta: the previous finding on E = Hm (L1-07) is fixed; the unit or formula is now LaTeX.
+- Own 390 px capture of the triggered mistake hint from a fresh preview build: KaTeX set, no error, no horizontal overflow.
+- Packet contact sheets not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

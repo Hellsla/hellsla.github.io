@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 77a767338c00728f
+CONTENT-HASH: c9669d87c936d886
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 77a767338c00728f
 - none
 
 ## Checked
-- Delta: L1-11 feedback, "about 60 million joules" (no capture: a short in-line text change that cannot affect layout; judged from the diff).
+- Delta, own captures of the built preview/en page at 390 px (packet capture list not opened): every mistake hint of this set was triggered; all appear, no KaTeX errors, no horizontal overflow.
+- Hints checked by script; the set has no changed figure or calculation to re-view.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

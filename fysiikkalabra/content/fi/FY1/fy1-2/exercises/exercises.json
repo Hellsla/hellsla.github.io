@@ -41,7 +41,10 @@
       "text": "Kuun halkaisija on $3474\\,\\text{km}$, ja se piirretään kuvaan yhden kuvapisteen levyiseksi. Aurinkoa vastaava ympyrä piirretään samassa mittakaavassa. Auringon halkaisija on $1{,}392\\cdot10^{6}\\,\\text{km}$. Kuinka monta kuvapistettä leveä Aurinko on?",
       "answer": 400.7,
       "unit": "px",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.00249569, "feedback": "Aurinko on Kuuta suurempi, joten sen on oltava kuvassa yhtä pikseliä leveämpi. Tarkista jakolaskun järjestys."}
+      ]
     },
     {
       "id": "fy1-2-L1-06",
@@ -168,7 +171,10 @@
       "text": "Tietokoneen prosessorin kellotaajuus on $3{,}2\\,\\text{GHz}$ eli 3,2 miljardia jaksoa sekunnissa. Käytä arvoja $1\\,\\text{GHz} = 10^{9}\\,\\text{Hz}$ ja $1\\,\\text{Hz} = 1/\\text{s}$. Kuinka monta kellojaksoa prosessori ehtii suorittaa $5{,}0\\,\\text{ms}$:ssa?",
       "answer": 16000000,
       "unit": "kpl",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 640000000000, "feedback": "Jaoit taajuuden ajalla. Taajuus kertoo jaksojen määrän sekunnissa. Miten saat määrän lyhyemmässä ajassa?"}
+      ]
     },
     {
       "id": "fy1-2-L2-02",
@@ -289,7 +295,10 @@
       ],
       "answer": 1.0,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.4, "feedback": "Kerroit virtaaman tilavuudella. Tarkista, mikä yksikkö tulolle tulee. Sen pitäisi olla ajan yksikkö."}
+      ]
     },
     {
       "id": "fy1-2-L2-08",
@@ -371,7 +380,10 @@
       "text": "Näytön leveys on tarkalleen $1920\\,\\text{px}$. Kuvassa Kuun halkaisija, $3474\\,\\text{km}$, on yksi kuvapiste. Auringosta Neptunukseen on $30{,}07\\,\\text{AU}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$.\n\na) Kuinka moninkertainen Auringon ja Neptunuksen välinen etäisyys olisi tässä mittakaavassa yhden näytön leveyteen verrattuna?\n\nb) Oppilas väittää, että jos näyttöä vieritetään yksi näytön leveys sekunnissa, Neptunuksen etäisyyden voi vierittää läpi alle minuutissa. Arvioi väite laskemalla vierittämiseen kuluva aika, ja perustele, sopiiko tällainen mittakaavakuva etäisyyksien katsomiseen yhdellä silmäyksellä.\n\nVastauskenttään tulee kohdan a) tulos.",
       "answer": 674.4,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1294900, "feedback": "Tämä on etäisyys pikseleinä. Kysytään, moninkertainenko se on näytön leveyteen verrattuna."}
+      ]
     },
     {
       "id": "fy1-2-L3-03",
@@ -379,7 +391,10 @@
       "text": "Ohjauskeskus lähettää komennon Voyager 2:lle, kun luotain on $145\\,\\text{AU}$:n päässä. Komento kulkee valon nopeudella, ja luotain lähettää vahvistuksen heti takaisin. Käytä arvoja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$ ja $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$. Kuinka monta tuntia kuluu komennon lähettämisestä vahvistuksen saapumiseen?",
       "answer": 40.2,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20.0986, "feedback": "Tämä on kulkuaika yhteen suuntaan. Mitä tapahtuu, ennen kuin vahvistus on perillä?"}
+      ]
     },
     {
       "id": "fy1-2-L3-04",
@@ -395,6 +410,9 @@
       "hints": [
        "Kirjoita yhtälön molemmille puolille pelkät yksiköt: vasemmalla $\\text{s}$, oikealla $\\text{m}^{a} \\cdot (\\text{m/s}^2)^{b} \\cdot \\text{kg}^{c}$.",
        "Kilogramma on vain massassa, joten $c = 0$. Sekunti on vain $g$:ssä: vertaa sekunnin eksponentteja puolittain, sitten metrin."
+      ],
+      "mistakes": [
+        {"value": 4, "feedback": "Oletit, että jaksonaika on suoraan verrannollinen pituuteen. Mikä eksponentti pituudelle tuli yksiköistä?"}
       ]
     },
     {
@@ -433,7 +451,11 @@
             "$\\text{kW}$"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 7.64706, "feedback": "Tämä on yhden virtalähteen toiminta-aika. Kysytään, kuinka paljon kauemmin se toimii kuin toinen."},
+        {"value": 6.11111, "feedback": "Tämä on yhden virtalähteen toiminta-aika. Laske myös toinen ja vertaa."}
+      ]
     }
   ]
 }

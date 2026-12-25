@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a6d0ea5febd9794a
+CONTENT-HASH: d19c40c3ee18b4ff
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] 6-18 hint (untouched) — "Polttoaineiden LHV-lämpöarvoja" is the Finnish MAFY table name in an English text; fine as a proper name, but italic is already used, so no change needed beyond a gloss if the teacher wants one.
+- none
 
 ## Checked
-- Delta: exercises.json diff (L1-09, L1-10 became L2-09, L2-10; 8800 h), solutions.md headings and the 4.73 : 1.73 chain read as text.
-- Captures opened: L2-1280-10 (6-18: task, hint, Given to Answer), L3-1280-2 (6-20 with 2.7 result, formula and substitution blocks). Layout, thin-space units and boxed answers intact; the open-state captures show no clipping.
+- Delta, own captures of the built preview/en page at 390 px (packet capture list not opened): every mistake hint of this set was triggered; all appear, no KaTeX errors, no horizontal overflow.
+- Opened: the bar charts; the solar-power replacement solution.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

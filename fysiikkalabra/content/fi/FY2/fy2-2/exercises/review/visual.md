@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 43b40d7da8c78d50
+CONTENT-HASH: e6fd769751bf1428
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: 43b40d7da8c78d50
 - none
 
 ## Checked
-- Delta: L1-12 feedback for 10^4 J, opened on its choice at 390 px (all four options and the feedback: wraps cleanly, units upright, no overflow).
-- contact-1 of fresh captures (page layout).
+- Delta diff of exercises.json: added mistake hints, hidden until that wrong value is typed, so not in the standard captures.
+- open-exercises-L2-1280-2 (solutions, units, chain); own 390 px element capture of 2-7 card.
+- The hints, the L2-05 text addition and the solution wording changes were judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

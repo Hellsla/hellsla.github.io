@@ -21,5 +21,11 @@
     "kastepiste"
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampomaara": "When the state does not change, the amount of heat is $Q = cm\\Delta T$.",
+    "card:fy3-lammitysteho": "With constant heating power the energy transferred is $Q = Pt$.",
+    "card:fy3-sisaenergia": "Internal energy is the sum of the particles' motion and interaction energies.",
+    "card:fy3-kaasun-paine": "Gas pressure comes from particles colliding with the walls."
+  }
 }

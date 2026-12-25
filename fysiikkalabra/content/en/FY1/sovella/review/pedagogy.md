@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c66e8aef0a88d312
+CONTENT-HASH: 0cb1603e1d0bd689
 
 ## Blocking
 None.
 
 ## Polish
-- Audit points stand: s2 b hints at two weaknesses of a; model weaknesses 2 to 4 overlap; the s2 a rubric is generic; s1 and s2 share the ramp context.
+- "I named a first weakness…" does not say the weakness must be a relevant one, so an irrelevant one (the ramp length) can honestly be ticked, up to 8 of 15 points. The prompt and solution still carry the condition; a detail such as "only a relevant weakness counts" would restore it.
 
 ## Checked
-- Delta over the full audit (review/audit-pedagogy.md, PASS), not a new full review.
-- fy1-s2 solution, also-accepted line: "not clearly larger than the uncertainty" now matches the principle and the c rubric; the 'smaller than the uncertainty' statements elsewhere remain true for these data.
-- Tasks, rubrics and workload unchanged; practice.py hash c66e8aef0a88d312.
+- Delta over origin/main: the point criteria became yes/no ticks. Not a new full review; earlier audit points not re-judged.
+- Point totals per task are unchanged (script comparison). Texts are teacher-approved and were not edited.
+- The English ticks match the Finnish acts and read as checkable first-person statements.
+- s1 to s3 ticks and details read; generic keyed tick texts read from lang/.
+- practice.py hash 0cb1603e1d0bd689.

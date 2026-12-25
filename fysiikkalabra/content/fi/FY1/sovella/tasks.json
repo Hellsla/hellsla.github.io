@@ -3,6 +3,7 @@
   "tasks": [
     {
       "id": "fy1-s1",
+      "rasti": true,
       "title": "Vierivä pallo videolla",
       "source": "example",
       "source_note": "Aineisto on laadittu esimerkiksi tällaisesta mittauksesta, eikä se ole oikean mittauksen tulos.",
@@ -25,7 +26,7 @@
             {
               "key": "graph_fit",
               "points": 1,
-              "detail": "Malli on valittu ja sovitettu kuvaajaan näkyvästi. Pisteiden valinnan perustelu arvioidaan b-kohdassa."
+              "detail": "Malli on valittu ja sovitettu kuvaajaan näkyvästi. Pisteiden valinnan syy pisteytetään b-kohdassa."
             }
           ]
         },
@@ -40,7 +41,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, miksi nopeus määritetään lattialla otetuista pisteistä ($t \\geq 0{,}4\\,\\text{s}$ tai $t \\geq 0{,}6\\,\\text{s}$): rampilla vauhti vasta kasvaa.",
+              "text": "Valitsin nopeuden määrittämiseen vain pisteet, joissa pallo on jo lattialla ($t \\geq 0{,}4\\,\\text{s}$ tai $t \\geq 0{,}6\\,\\text{s}$), ja kirjoitin syyksi, että rampilla vauhti vasta kasvaa.",
               "tag": "transfer",
               "points": 1
             },
@@ -62,17 +63,17 @@
           "text": "Sovellus ilmoittaa paikat $0{,}1\\,\\text{mm}$:n tarkkuudella. Arvioi, kuinka tarkasti pallon paikka todella tunnetaan. Ilmoita b-kohdan nopeus perustellulla tarkkuudella.",
           "criteria": [
             {
-              "text": "Arvioi paikan epävarmuudeksi noin yhden kuvapisteen eli muutaman millimetrin ja perustelee arvion videon kuvapisteellä.",
+              "text": "Kirjoitin, että paikka tunnetaan noin yhden kuvapisteen eli muutaman millimetrin tarkkuudella videon kuvapisteiden vuoksi.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Selittää, että näytön desimaalit syntyvät laskennasta eivätkä kerro mittauksen tarkkuutta.",
+              "text": "Kirjoitin, että näytön desimaalit syntyvät laskennasta eivätkä kerro mittauksen tarkkuutta.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Ilmoittaa nopeuden kahdella tai kolmella merkitsevällä numerolla ja perustelee määrän paikan epävarmuudella ja pisteiden sironnalla.",
+              "text": "Annoin nopeuden kahdella tai kolmella merkitsevällä numerolla ja kirjoitin syyksi paikan epävarmuuden ja pisteiden sironnan.",
               "tag": "math",
               "points": 1
             }
@@ -85,17 +86,17 @@
           "text": "Opiskelijan pari jatkaa sovitettua suoraa ja päättelee, että pallo on $10\\,\\text{s}$:n kuluttua noin $7{,}8\\,\\text{m}$:n päässä lähtökohdasta. Arvioi päätelmää. Arvioi myös sovitetun suoran vakiotermiä: mitä se kertoo pallon liikkeestä?",
           "criteria": [
             {
-              "text": "Toteaa, että malli on testattu vain mittausvälillä $0{,}4\\text{–}2{,}0\\,\\text{s}$ ja että suoran jatkaminen $10\\,\\text{s}$:iin on epävarmaa.",
+              "text": "Kirjoitin, että malli on testattu vain välillä $0{,}4\\text{–}2{,}0\\,\\text{s}$, joten suoran jatkaminen $10\\,\\text{s}$:iin on epävarmaa.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Nimeää fysikaalisen syyn, miksi liike ei jatku samanlaisena, esimerkiksi vierimisvastus hidastaa tai lattia loppuu.",
+              "text": "Nimesin fysikaalisen syyn, miksi liike ei jatku samanlaisena, esimerkiksi vierimisvastuksen tai lattian loppumisen.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Selittää negatiivisen vakiotermin: rampilla pallo kulki lattianopeutta hitaammin, joten lattialiikkeen suora leikkaa $s$-akselin alapuolella.",
+              "text": "Kirjoitin, että negatiivinen vakiotermi johtuu rampista: siellä pallo kulki hitaammin kuin lattialla.",
               "tag": "concept",
               "points": 1
             }
@@ -112,6 +113,7 @@
     },
     {
       "id": "fy1-s2",
+      "rasti": true,
       "title": "Kahden kuulan kilpa",
       "source": "example",
       "source_note": "Työselostus ja mittaukset on laadittu esimerkiksi.",
@@ -124,42 +126,42 @@
           "text": "Arvioi ensimmäisen työselostuksen luotettavuutta. Nimeä neljä aiheellista puutetta ja kerro kunkin kohdalla, miksi se heikentää tutkimusta ja miten se korjataan.",
           "criteria": [
             {
-              "text": "Ensimmäinen aiheellinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
+              "text": "Nimesin ensimmäisen puutteen ja kirjoitin, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Ensimmäisen puutteen korjaus poistaa ongelman.",
+              "text": "Kirjoitin ensimmäisen puutteen korjauksen: mitä ryhmän pitää tehdä toisin, jotta ongelma poistuu.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Toinen aiheellinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
+              "text": "Nimesin toisen puutteen ja kirjoitin, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Toisen puutteen korjaus poistaa ongelman.",
+              "text": "Kirjoitin toisen puutteen korjauksen: mitä ryhmän pitää tehdä toisin, jotta ongelma poistuu.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Kolmas aiheellinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
+              "text": "Nimesin kolmannen puutteen ja kirjoitin, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Kolmannen puutteen korjaus poistaa ongelman.",
+              "text": "Kirjoitin kolmannen puutteen korjauksen: mitä ryhmän pitää tehdä toisin, jotta ongelma poistuu.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Neljäs aiheellinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
+              "text": "Nimesin neljännen puutteen ja kirjoitin, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Neljännen puutteen korjaus poistaa ongelman.",
+              "text": "Kirjoitin neljännen puutteen korjauksen: mitä ryhmän pitää tehdä toisin, jotta ongelma poistuu.",
               "tag": "experiment",
               "points": 1
             }
@@ -176,7 +178,7 @@
           },
           "criteria": [
             {
-              "text": "Keskiarvot oikein: teräs $2{,}37\\,\\text{s}$, muovi $2{,}40\\,\\text{s}$.",
+              "text": "Laskin keskiarvot ja sain teräskuulalle $2{,}37\\,\\text{s}$ ja muovikuulalle $2{,}40\\,\\text{s}$.",
               "tag": "math",
               "points": 1
             },
@@ -186,7 +188,7 @@
               "detail": "Esimerkiksi vaihteluvälin puolikas yksinkertaisena, varovaisena arviona: $\\Delta t \\approx 0{,}08\\,\\text{s}$ ja $0{,}07\\,\\text{s}$."
             },
             {
-              "text": "Vertaa keskiarvojen eroa $0{,}03\\,\\text{s}$ epävarmuuksiin ja päättelee, ettei eroa voi osoittaa, koska ero ei ole selvästi epävarmuuksia suurempi.",
+              "text": "Vertasin keskiarvojen eroa $0{,}03\\,\\text{s}$ epävarmuuksiin ja kirjoitin, ettei eroa voi osoittaa, koska se ei ole niitä selvästi suurempi.",
               "tag": "experiment",
               "points": 1
             },
@@ -209,12 +211,12 @@
               "detail": "Vastaa kysymykseen, vaikuttaako massa vierimisaikaan."
             },
             {
-              "text": "Kertoo tuloksen epävarmuuksineen: aikojen välillä ei havaittu eroa mittausepävarmuuden rajoissa.",
+              "text": "Kirjoitin tuloksen epävarmuuksineen: aikojen välillä ei havaittu eroa mittausepävarmuuden rajoissa.",
               "tag": "communication",
               "points": 1
             },
             {
-              "text": "Rajaa päätelmän tutkittuihin oloihin (samankokoiset umpinaiset kuulat, tämä ramppi) eikä yleistä sitä kaikkiin kappaleisiin.",
+              "text": "Rajasin johtopäätöksen tutkittuihin oloihin (samankokoiset umpinaiset kuulat, tämä ramppi) enkä yleistänyt sitä kaikkiin kappaleisiin.",
               "tag": "communication",
               "points": 1
             }
@@ -229,6 +231,7 @@
     },
     {
       "id": "fy1-s3",
+      "rasti": true,
       "kind": "own",
       "title": "Arvioi oma tutkimusraporttisi",
       "text": "Luvussa *Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi* suunnittelit ja teit oman kokeen ja kirjoitit siitä raportin. Ota raporttisi esiin ja arvioi se alla olevilla kriteereillä. Kriteerit kertovat myös, mitä hyvään tutkimusraporttiin kuuluu, joten voit käyttää niitä jo raporttia kirjoittaessasi.",
@@ -240,19 +243,34 @@
           "text": "Arvioi raporttisi.",
           "criteria": [
             {
-              "text": "Tutkimuskysymys koskee kahden mitattavan suureen yhteyttä, ja hypoteesi on perusteltu ennuste, jonka mittaus voi kumota.",
+              "text": "Kirjoitin tutkimuskysymyksen, joka koskee kahden mitattavan suureen yhteyttä.",
               "tag": "experiment",
-              "points": 2
+              "points": 1
             },
             {
-              "text": "Menetelmästä selviävät muutettava, mitattava ja vakiona pidetyt suureet, välineet ja mittausalue niin tarkasti, että toinen voisi toistaa kokeen.",
+              "text": "Kirjoitin hypoteesiksi ennusteen, jonka mittaus voi kumota, ja kerroin, mihin ennuste perustuu.",
               "tag": "experiment",
-              "points": 2
+              "points": 1
             },
             {
-              "text": "Mittaukset ovat taulukossa, jossa näkyvät suureet, yksiköt ja toistot.",
+              "text": "Kirjoitin menetelmään muutettavan, mitattavan ja vakiona pidetyt suureet.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin menetelmään välineet ja mittausalueen niin tarkasti, että toinen voisi toistaa kokeen.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin mittaukset taulukkoon, jonka sarakkeissa näkyvät suureet ja yksiköt.",
               "tag": "communication",
-              "points": 2
+              "points": 1
+            },
+            {
+              "text": "Merkitsin taulukkoon toistomittaukset.",
+              "tag": "communication",
+              "points": 1
             },
             {
               "key": "graph_axes",
@@ -263,19 +281,32 @@
               "points": 1
             },
             {
-              "text": "Tulos (esimerkiksi keskiarvo tai kulmakerroin) on laskettu oikein, ja sen epävarmuus on arvioitu.",
+              "text": "Laskin mittauksista tuloksen, esimerkiksi keskiarvon tai kulmakertoimen, ja kirjoitin sen yksikköineen.",
               "tag": "math",
-              "points": 2
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin tuloksen epävarmuudelle suuruuden.",
+              "tag": "math",
+              "points": 1
             },
             {
               "key": "conclusion",
-              "points": 2,
-              "detail": "Johtopäätös vertaa tulosta hypoteesiin eikä yleistä mittausalueen ulkopuolelle."
+              "points": 1
+            },
+            {
+              "text": "Vertasin johtopäätöksessä tulosta hypoteesiin enkä yleistänyt mittausalueen ulkopuolelle.",
+              "tag": "communication",
+              "points": 1
             },
             {
               "key": "error_sources",
-              "points": 2,
-              "detail": "Raportissa kerrotaan myös, miten koetta voisi parantaa."
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin raporttiin, miten koetta voisi parantaa.",
+              "tag": "experiment",
+              "points": 1
             }
           ]
         }

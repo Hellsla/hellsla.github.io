@@ -1,24 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: b3f5230a8c8dfd33
+CONTENT-HASH: d888d1815926c3c7
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k7 a, criterion 1: one point now covers both the direction and the kind of the air error. The rubric does not say what a student gets who gives only the direction.
-- fy1-k7 a, criterion 2: pressing the stack flat should be enough. The tag "math" no longer fits.
-- fy1-k7, common mistakes, item 1: no part now asks how to measure one sheet.
-- fy1-k4 b: the rubric does not say how to grade a student who keeps 16.8 s in part a and gets (1.5 ± 0.1) s.
-- fy1-k2 b, reading the graph: (0 min; 15,0 cm) is also a table measurement, so "eivät mittauspisteitä" is not exact.
-- fy1-k2 d: "yli kaksi kertaa mittausaikaa pidemmälle" is ambiguous.
-- fy1-k4 a, criterion 2: the task does not ask for the likely cause.
-- fy1-k7 d, last criterion: the detail includes a reason, though the task asks only for a comparison.
+- fy1-k3 b, tick 1: the solution also accepts the time from Aaro's start, but such a student cannot tick it literally; a `detail` could accept it. Ticks 1 and 2 also do not fit the accepted graph solution.
+- fy1-k2 b, ticks 1 and 2 overlap: the shared graph_read text already asks the student to write or mark the two points.
+- fy1-k4 a, tick 2: the task does not ask for the likely cause (as before).
+- fy1-k5 d: "another justified way" stands only at tick 3, though it applies to all three (as before).
+- fy1-k7 c, tick 4 names one method (1 mm divided by 500), though the task only asks to estimate the uncertainty. A justified estimate from the steepest and gentlest line cannot tick it literally; a `detail` could accept it, as in part a.
+- fy1-k7 b, last tick: needs both the zero-sheet reason and the fit within the uncertainty; the task says only "justify" (as before).
 
 ## Checked
-- This is a short delta over the previous science.md (FAIL, two items in fy1-k7 a). Only the model answer of k7 a and its criteria 1 and 4 changed since then; they were judged with the task text. The points below stand from that review. No page or capture was viewed.
-- Item 1 is resolved: the model answer and criterion 1 now say that the air error is systematic, with the right reason (it always makes the result too large). This fits the principle line.
-- Item 2 is resolved: criterion 4 accepts another justified way, for example checking the zero against another ruler, so a correct answer no longer loses the point. The model answer need not list it.
-- k7 a: the direction of the air error, the constant shift by a wrong zero, the line missing the origin and the difference of two readings are right physics.
-- a with b: no contradiction. A free fit gives slope 0.102 mm and intercept 0.0 mm, so the data show no zero error.
-- b–d: the line through the origin gives 0.102 mm per sheet, largest deviation 0.6 mm; (102 ± 2) µm; 784 kg/m³, uncertainty about 15, given as about 20.
-- Points: 4 + 6 + 5 + 5 = 20.
+- Delta review of k7's rubric only: k1-k6, the other fields of k7 and solutions.md are unchanged since the last PASS; the k2-k6 results below stand from it. No page or capture was viewed.
+- Points: every tick in k2-k7 is 1 point, each part has the same points as before; total 120, maximum 70 under the selection rules.
+- k2-k6, recomputed in the previous review: k2 110 min; k3 643 s, 2057 m; k4 (1.42 ± 0.03) s; k5 7.68 g/cm³; k6 9.7 m/s², 42 km/h. The ticks agree.
+- k7, recomputed now: slope 0.102 mm per sheet (least squares the same, residuals at most 0.6 mm); d_1 = (102 ± 2) µm; density 784, so 780 kg/m³. d_1 is one sheet and d the stack throughout. Both errors in part a are systematic; the ticks agree with the solution.

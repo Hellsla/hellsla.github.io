@@ -37,5 +37,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-kulmakerroin": "Suoran kulmakerroin $\\tfrac{\\Delta y}{\\Delta x}$ lasketaan kahdesta suoran pisteestä.",
+    "card:fy1-lineaarinen-malli": "Yhtälössä $y = kx + b$ luku $b$ kertoo, missä suora leikkaa $y$-akselin.",
+    "fy1-2": "Yksikön muunnat sijoittamalla, esimerkiksi $1\\,\\text{km} = 1000\\,\\text{m}$."
+  }
 }

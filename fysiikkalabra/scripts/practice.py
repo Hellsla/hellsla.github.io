@@ -437,7 +437,7 @@ def criterion_text(c, md):
     return md(text) + detail
 
 
-def rubric_html(task, md, parts=None, lead=None):
+def rubric_html(task, md, parts=None, lead=None, technique=""):
     """The shared rubric and self-assessment component: per part its criteria, each with point buttons 0..max (partial
     credit), the self-assessed total and, for a competency scored at most half, links to the chapters in the task's
     links (templates/selfassess.js). Works for any task of any course; every text but the criteria is lang "practice".
@@ -468,6 +468,7 @@ def rubric_html(task, md, parts=None, lead=None):
     return (f'<div class="rubric" data-id="{tid}" data-max="{mx}"' + (' data-rasti="1"' if rasti else "") + f'><p class="rubric-lead">{lead}</p>{rows}'
             f'<p class="rubric-total" aria-live="polite">{T("js.rubric_start", max=mx)}</p>'
             f'<p class="rubric-note">{T("practice.rubric_note")}</p>'
+            + (f'<p class="rubric-tech"><a href="{technique}">{T("practice.technique")}</a></p>' if technique else "")
             + (f'<div class="rubric-more" hidden><p>{T("practice.practise_more")}</p><ul>{links}</ul></div>' if links else "") + '</div>')
 
 
@@ -549,7 +550,7 @@ def long_check_html(task, p, a, body):
             + (f'<span class="unit">{unit}</span>' if unit else "") + f'<button type="submit">{T("lesson.check")}</button><output aria-live="polite"></output></form>')
 
 
-def _card(task, sols, md, solution_html, code=None):
+def _card(task, sols, md, solution_html, code=None, technique=""):
     """(badge, situation, parts, reveal, points label) of one task card, shared by the Sovella, unit and exam pages."""
     T = i18n.t; tid, own = task["id"], task.get("kind") == "own"
     inline = lambda s: re.sub(r"^<p>(.*)</p>$", r"\1", md(s).strip(), flags=re.S)
@@ -569,7 +570,7 @@ def _card(task, sols, md, solution_html, code=None):
     parts = "" if own else "<ol class=\"parts\">" + "".join(part_li(p) for p in task["parts"]) + "</ol>"
     if own:
         reveal = (f'<details class="reveal"><summary>{T("practice.own_reveal")}</summary><div class="reveal-body">'
-                  f'{rubric_html(task, md, lead=T("practice.rasti_own_lead" if task.get("rasti") else "practice.own_rubric_lead"))}</div></details>')
+                  f'{rubric_html(task, md, lead=T("practice.rasti_own_lead" if task.get("rasti") else "practice.own_rubric_lead"), technique=technique)}</div></details>')
     else:
         s = sols.get(tid, {"parts": {}, "extra": {}}); kinds = {p["id"]: p for p in task["parts"]}
         def head(pid):
@@ -580,13 +581,23 @@ def _card(task, sols, md, solution_html, code=None):
         sol = "".join(f'{head(pid)}<div class="steps">{_with_figures(solution_html, b)}</div>' for pid, b in s["parts"].items())
         extra = "".join(f'<h3>{T("practice.mistakes" if h == "Yleisiä virheitä" else "practice.also")}</h3>{md(b)}' for h, b in s["extra"].items())
         score = (f'<p class="mc-score" data-id="{tid}" data-max="{total(task)}" aria-live="polite"></p>' if is_choice(task)
-                 else f'<h3>{T("practice.rubric")}</h3>{rubric_html(task, md)}')
+                 else f'<h3>{T("practice.rubric")}</h3>{rubric_html(task, md, technique=technique)}')
         reveal = (f'<details class="reveal"><summary>{T("practice.reveal")}</summary>'
                   f'<div class="reveal-body">{score if is_choice(task) or task.get("rasti") else ""}<h3>{T("practice.solution")}</h3>{sol}{extra}{"" if is_choice(task) or task.get("rasti") else score}</div></details>')   # a rasti task: the ticks before the model answer (B 253 (5))
     pts = T("practice.points", n=total(task)) if not own else T("practice.kind_own")
     if not is_choice(task):     # the trust tick for a solution done on paper, beside the lock (B 247 (4), B 253 (7)); nothing is stored or sent
         reveal = f'<label class="paper-done"><input type="checkbox" class="paper-tick"><span>{T("practice.paper_done")}</span></label>' + reveal
     return badge, f'<div class="situation">{md(task["text"])}{fig(task)}</div>', parts, reveal, pts
+
+
+TECHNIQUE = "fy9-koe.html#selita"     # the Teoria of the chapter Ylioppilaskoe ja vastaustekniikka, same language folder
+
+
+def technique_href(lang):
+    """The link from a Sovella itsenäisesti rubric to the answering technique of the chapter fy9-koe (work queue 88.10); "" while that page is not built."""
+    import units
+    if not (units.folder("fy9-koe", lang) / "unit.json").is_file(): return ""   # a copy of the repository without the FY9 units (test_i18n.py)
+    return TECHNIQUE if units.status("fy9-koe", lang)["state"] == "reviewed" else ""
 
 
 def render(code, lang, md, solution_html, title, embedded=False, prefix=None):
@@ -600,9 +611,10 @@ def render(code, lang, md, solution_html, title, embedded=False, prefix=None):
             f'<p class="lead">{T("practice.lead")}</p>' + (md(data["intro"]) if data.get("intro") else "")
             + f'<p class="howto">{T("practice.howto")}</p></header>')
     toc = ""
+    technique = "" if embedded else technique_href(lang)
     for n, task in enumerate(data["tasks"], 1):
         tid = task["id"]
-        badge, situation, parts, reveal, pts = _card(task, sols, md, solution_html, code)
+        badge, situation, parts, reveal, pts = _card(task, sols, md, solution_html, code, technique)
         if embedded:
             body += (f'<div class="activity task-card practice-task" id="{tid}" data-type="practice" data-written="1" data-num="{number(n, prefix)}"><h3>{(f'<span class="ex-num"><span class="visually-hidden">{T("lesson.exercise_word")} </span>{number(n, prefix)}</span> ' if prefix else f"{n}. ")}{esc(task["title"])} <span class="pts">{pts}</span></h3>'
                      f'{badge}{situation}{parts}{skills_html(task)}{reveal}</div>')

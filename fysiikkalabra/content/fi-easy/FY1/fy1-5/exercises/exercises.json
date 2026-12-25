@@ -25,7 +25,10 @@
       "figure": "fy1-5/line-read",
       "answer": 60,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 375, "feedback": "Kerroit matkan ja nopeuden. Ratkaise aika kaavasta s = vt."}
+      ]
     },
     {
       "id": "fy1-5-L1-04",
@@ -33,7 +36,10 @@
       "text": "Kappale lähtee lähtöpisteestään ja liikkuu tasaisesti. Se kulkee ajassa $4{,}0\\,\\text{s}$ matkan $18\\,\\text{m}$. Kuinka pitkän matkan se kulkee ajassa $10\\,\\text{s}$?",
       "answer": 45,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24, "feedback": "Lisäsit sekunteja metreihin. Se ei käy. Mikä on nopeus?"}
+      ]
     },
     {
       "id": "fy1-5-L1-05",
@@ -82,7 +88,10 @@
       ],
       "answer": 9.6,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "Jaoit ajan nopeudella. Suorakulmion ala on sivujen tulo."}
+      ]
     },
     {
       "id": "fy1-5-L1-08",
@@ -93,7 +102,10 @@
       ],
       "answer": 2.5,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.15, "feedback": "Nopeutesi on kilometreinä minuutissa. Kysytään metrejä sekunnissa."}
+      ]
     },
     {
       "id": "fy1-5-L1-09",
@@ -115,7 +127,10 @@
       "text": "Auto ajaa tasaisella nopeudella $54\\,\\text{km/h}$. Kuinka pitkän matkan se kulkee $14\\,\\text{s}$:ssa? Vastaa metreinä.",
       "answer": 210,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 756, "feedback": "Kerroit km/h ja sekunnit. Muuta nopeus ensin yksikköön m/s."}
+      ]
     },
     {
       "id": "fy1-5-L2-02",
@@ -131,7 +146,11 @@
       "text": "Retkeilijä on $1{,}5\\,\\text{km}$:n päässä mökistä. Hän kävelee suoraa polkua mökistä poispäin. Hänen nopeutensa on tasainen $1{,}5\\,\\text{m/s}$. Kuinka kaukana mökistä hän on $10\\,\\text{min}$:n kuluttua? Vastaa kilometreinä.",
       "answer": 2.4,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9, "feedback": "Tämä on kävelty matka. Retkeilijä oli jo alussa kaukana mökistä."},
+        {"value": 1.515, "feedback": "Kerroit nopeuden minuuteilla. Tarkista ajan yksikkö."}
+      ]
     },
     {
       "id": "fy1-5-L2-04",
@@ -140,7 +159,10 @@
       "figure": "fy1-5/lightning",
       "answer": 1.7,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 68.6, "feedback": "Jaoit nopeuden ajalla. Mikä yksikkö siitä tulee?"}
+      ]
     },
     {
       "id": "fy1-5-L2-05",
@@ -200,7 +222,11 @@
       ],
       "answer": 17,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 33, "feedback": "Päättelit kuin opiskelija. Kolminkertaistuuko paikka vai kuljettu matka?"},
+        {"value": 9, "feedback": "Tämä on kuljettu matka. Kärry ei lähtenyt nollasta."}
+      ]
     },
     {
       "id": "fy1-5-L2-07",
@@ -212,7 +238,10 @@
       ],
       "answer": 8.0,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10, "feedback": "Tämä on aika sekunteina. Kysytään matkaa."}
+      ]
     },
     {
       "id": "fy1-5-L2-08",
@@ -308,7 +337,10 @@
       "text": "Tutkimusluotain on $40{,}0\\,\\text{AU}$:n päässä Auringosta. Se etenee siitä poispäin nopeudella $12{,}0\\,\\text{km/s}$. Oleta nopeus vakioksi.\n\nKuinka monen vuoden kuluttua luotain on mallin mukaan $60{,}0\\,\\text{AU}$:n päässä Auringosta? Käytä arvoja $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$ ja $1\\,\\text{a} = 31\\,557\\,600\\,\\text{s}$. Tulos on mallin arvo.",
       "answer": 7.9,
       "unit": "a",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 23.7024, "feedback": "Luotain on jo matkalla. Kuinka paljon matkaa on jäljellä?"}
+      ]
     },
     {
       "id": "fy1-5-L3-02",
@@ -316,7 +348,10 @@
       "text": "Oletetaan, että Voyager 2 on $150\\,\\text{AU}$:n etäisyydellä Maasta. Radiosignaali etenee tyhjiössä tasaisesti nopeudella $299\\,792\\,458\\,\\text{m/s}$.\n\nKomento lähtee Maasta luotaimelle. Luotain vastaa, ja vastaus saapuu Maahan. Kuinka monta tuntia tähän kuluu? Luotaimen liike ja sen käsittelyaika vastausta varten jätetään huomiotta. Käytä arvoa $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$. Perustele, miksi liikkeen voi jättää huomiotta.",
       "answer": 41.6,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20.7919, "feedback": "Tämä on aika yhteen suuntaan. Vastauksen pitää vielä tulla takaisin."}
+      ]
     },
     {
       "id": "fy1-5-L3-03",
@@ -325,7 +360,11 @@
       "figure": "fy1-5/two-friends",
       "answer": 90,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "Tämä on kävelijän etumatka. Kävelijä jatkaa vielä kävelyä."},
+        {"value": 180, "feedback": "Kirjoita molempien paikka ajan avulla. Merkitse ne yhtä suuriksi."}
+      ]
     },
     {
       "id": "fy1-5-L3-04",
@@ -375,7 +414,11 @@
             "60.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2, "feedback": "Laskit nopeuksien keskiarvon. Osat kestävät eri ajan."},
+        {"value": 1.57143, "feedback": "Väli ei ala nollasta. Käytä paikan ja ajan muutosta."}
+      ]
     },
     {
       "id": "fy1-5-L3-05",
@@ -414,7 +457,10 @@
             "11.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 366.667, "feedback": "Jaoit paikan ajalla. Alussa luoti ei ollut nollakohdassa."}
+      ]
     }
   ]
 }

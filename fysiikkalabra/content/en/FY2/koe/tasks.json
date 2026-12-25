@@ -192,6 +192,7 @@
   },
   {
    "id": "fy2-k2",
+   "rasti": true,
    "title": "Charging an electric car",
    "source": "example",
    "text": "The battery of an electric car can store $64\\,\\text{kWh}$ of energy. The car is charged at home at a charging point that takes a power of $11\\,\\text{kW}$ from the electricity grid. The charge of the battery rises from $20\\,\\%$ to $80\\,\\%$. The efficiency of charging is $90\\,\\%$, that is, $90\\,\\%$ of the energy taken from the grid ends up in the battery. Electricity costs $12$ cents per kilowatt-hour.",
@@ -217,7 +218,7 @@
      ],
      "criteria": [
       {
-       "text": "$60\\,\\%$ of the capacity is charged into the battery: $0.60 \\cdot 64\\,\\text{kWh}$.",
+       "text": "I wrote the energy charged into the battery as $0.60 \\cdot 64\\,\\text{kWh}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -228,8 +229,14 @@
       },
       {
        "key": "calculation",
-       "points": 2,
-       "detail": "$38.4\\,\\text{kWh}$ and $42.7\\,\\text{kWh}$."
+       "points": 1,
+       "detail": "Into the battery $38.4\\,\\text{kWh}$."
+      },
+      {
+       "text": "I calculated the energy taken from the grid using the efficiency.",
+       "tag": "math",
+       "points": 1,
+       "detail": "From the grid $42.7\\,\\text{kWh}$."
       },
       {
        "key": "units_precision",
@@ -254,7 +261,7 @@
        "detail": "$P = \\tfrac{E}{t}$, from which $t = \\tfrac{E}{P}$; the power is the power taken from the grid."
       },
       {
-       "text": "Uses the energy taken from the grid, not the energy charged into the battery.",
+       "text": "I used the energy taken from the grid, not the energy charged into the battery.",
        "tag": "concept",
        "points": 1
       },
@@ -281,7 +288,7 @@
      },
      "criteria": [
       {
-       "text": "The price is calculated from the energy taken from the grid.",
+       "text": "I calculated the price from the energy taken from the grid.",
        "tag": "concept",
        "points": 1
       },
@@ -303,12 +310,12 @@
      "text": "During charging the charging point and the battery warm up slightly. Where has the “lost” energy gone? Shouldn't energy be conserved?",
      "criteria": [
       {
-       "text": "About $4.3\\,\\text{kWh}$ becomes heat in the charger, the cables and the battery.",
+       "text": "I wrote that about $4.3\\,\\text{kWh}$ becomes heat in the charger, the cables and the battery.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Energy is conserved: the waste does not disappear but becomes a less useful form and is transferred to the surroundings.",
+       "text": "I wrote that energy is conserved: the waste does not disappear but becomes a less useful form and is transferred to the surroundings.",
        "tag": "concept",
        "points": 1
       },
@@ -334,6 +341,7 @@
   },
   {
    "id": "fy2-k3",
+   "rasti": true,
    "title": "Pellets or oil?",
    "source": "example",
    "source_note": "The heating values are typical table values; the heating need of the house is an example.",
@@ -351,9 +359,14 @@
      },
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "The energy of the fuel is $E = \\tfrac{E_\\text{useful}}{\\eta}$ and $E = Hm$, from which $m = \\tfrac{E}{H}$."
+       "text": "I wrote the energy of the fuel as $E = \\tfrac{E_\\text{useful}}{\\eta}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I solved the mass of the pellets from $E = Hm$ as $m = \\tfrac{E}{H}$.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -392,7 +405,7 @@
        "points": 1
       },
       {
-       "text": "Explains the difference mainly by the heating values: the heating value of oil is about $2.5$ times as large; the difference in efficiencies is small.",
+       "text": "I wrote that the difference in masses comes mainly from the heating values: that of oil is about $2.5$ times as large and the efficiencies differ little.",
        "tag": "concept",
        "points": 1
       }
@@ -442,19 +455,24 @@
      "text": "According to part c, burning pellets releases more carbon dioxide than burning oil. Under what conditions can pellet heating nevertheless be a better option for the climate than oil heating? Justify your answer.",
      "criteria": [
       {
-       "text": "Distinguishes the origin of the carbon: the carbon of pellets comes from wood that has grown over recent decades and taken its carbon from the atmosphere, the carbon of oil from a fossil store that has been underground for millions of years.",
+       "text": "I wrote that the carbon in pellets comes from wood that has grown from the atmosphere over recent decades.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "States that the benefit requires the forest to grow: the carbon of wood can be bound back only if new trees grow in place of those felled and the carbon store of the forest does not decrease; releasing fossil carbon increases the carbon dioxide of the atmosphere permanently.",
+       "text": "I wrote that the carbon in oil has been underground for millions of years, so burning it increases atmospheric carbon dioxide permanently.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the benefit requires new trees to grow in place of those felled so that the forest's carbon store does not decrease.",
        "tag": "concept",
        "points": 1
       },
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Considers the time span: binding takes decades, so in the short term burning pellets adds more carbon dioxide to the atmosphere than burning oil; the benefit may arise only in the long term. The conclusion may be either one when it is justified, and the renewability of wood is not taken as an automatic climate benefit."
+       "detail": "Time span: binding takes decades, so in the short term burning pellets adds more carbon dioxide than burning oil. Either conclusion is fine when the reason is written; renewability alone is not a climate benefit."
       }
      ]
     }
@@ -473,6 +491,7 @@
   },
   {
    "id": "fy2-k4",
+   "rasti": true,
    "title": "Solar panels on the roof",
    "source": "example",
    "source_note": "The production figures have been made up as an example of the solar power plant of a house in southern Finland.",
@@ -490,12 +509,13 @@
        "detail": "Months on the horizontal axis, energy with its unit on the vertical axis."
       },
       {
-       "text": "A bar chart (or points) where each month has the right height.",
+       "text": "I drew bars or points so that the height of each month's bar or point matches its reading.",
        "tag": "graph",
-       "points": 1
+       "points": 1,
+       "detail": "Compare the heights with the numbers in the task."
       },
       {
-       "text": "The choice of a bar chart is justified: the months are separate periods, so the points are not joined and a line fitted to them tells nothing.",
+       "text": "I wrote that the months are separate periods, so I chose bars (or separate points) and did not join them.",
        "tag": "communication",
        "points": 1
       }
@@ -522,9 +542,15 @@
      ],
      "criteria": [
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "The annual production is $5325\\,\\text{kWh}$ and the share is $\\tfrac{5325}{15\\,000}$."
+       "text": "I calculated the annual production and got $5325\\,\\text{kWh}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I divided the panels' annual production by the house's annual consumption.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$\\tfrac{5325}{15\\,000}$"
       },
       {
        "key": "units_precision",
@@ -576,12 +602,13 @@
      "text": "Explain why the average power is so much smaller than the peak power. Based on the seasonal variation of production, assess whether solar electricity alone could replace the electricity produced with fossil fuels in Finland in order to mitigate climate change.",
      "criteria": [
       {
-       "text": "The peak power is reached only on a clear day when the Sun is high; at night the production is zero, and in winter the days are short, just when the most electricity and heat are needed.",
+       "text": "I wrote that peak power is reached only on a clear day with the Sun high, production is zero at night and small in winter.",
        "tag": "concept",
-       "points": 1
+       "points": 1,
+       "detail": "In winter the most electricity and heat are needed."
       },
       {
-       "text": "Solar electricity produces no emissions during use and reduces the need for fossil electricity in summer.",
+       "text": "I wrote that solar electricity produces no emissions during use and reduces the need for fossil electricity in summer.",
        "tag": "communication",
        "points": 1
       },
@@ -604,7 +631,7 @@
        "detail": "The uncertainty ranges of the readings are $860\\ldots 900\\,\\text{kWh}$ and $840\\ldots 880\\,\\text{kWh}$; the uncertainty of the difference is at most $40\\,\\text{kWh}$."
       },
       {
-       "text": "The difference of $20\\,\\text{kWh}$ between June and July is smaller than the uncertainty, so the difference cannot be considered real.",
+       "text": "I compared the difference of $20\\,\\text{kWh}$ between June and July with the uncertainty and wrote that it cannot be considered real.",
        "tag": "experiment",
        "points": 1
       },
@@ -633,6 +660,7 @@
   },
   {
    "id": "fy2-k5",
+   "rasti": true,
    "title": "Waste heat of a data centre",
    "source": "example",
    "text": "The servers of a data centre use electricity at an average power of $20\\,\\text{MW}$ all year round. The waste heat of the centre is recovered and transferred to the district heating network. Assume that the heat recovered is $70\\,\\%$ of the electrical energy used by the servers. A detached house needs about $15\\,000\\,\\text{kWh}$ of heat per year.",
@@ -654,9 +682,14 @@
        "detail": "$E = Pt$."
       },
       {
+       "text": "I converted the units: $t = 8760\\,\\text{h}$ and $\\text{MWh} \\to \\text{GWh}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
        "key": "units_precision",
-       "points": 2,
-       "detail": "$t = 8760\\,\\text{h}$; $\\text{MWh} \\to \\text{GWh}$; about $180\\,\\text{GWh} = 1.8 \\cdot 10^{2}\\,\\text{GWh}$, two significant figures, because the power $20\\,\\text{MW}$ is given with two; the calculated $175.2\\,\\text{GWh}$ is also accepted."
+       "points": 1,
+       "detail": "About $180\\,\\text{GWh}$ (two significant figures, because $20\\,\\text{MW}$ is given with two); $175.2\\,\\text{GWh}$ is also accepted."
       },
       {
        "key": "calculation",
@@ -671,17 +704,22 @@
      "text": "Where does the electrical energy used by the servers finally end up? Justify your answer with conservation of energy. Why is it not possible to recover all of it?",
      "criteria": [
       {
-       "text": "Almost all of the electrical energy finally becomes heat; the computing does not store a significant amount of energy.",
+       "text": "I wrote that almost all of the electrical energy finally becomes heat.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Justifies it with conservation of energy: the energy does not disappear but is transferred through the servers to the surroundings as heat.",
+       "text": "I wrote that computing does not store a significant amount of energy.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that energy does not disappear but is transferred through the servers to the surroundings as heat.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "Part of the heat escapes to the surroundings, so not all of it can be recovered.",
+       "text": "I wrote that part of the heat escapes to the surroundings and not all of it can be recovered.",
        "tag": "concept",
        "points": 1
       }
@@ -699,9 +737,10 @@
      },
      "criteria": [
       {
-       "text": "The heat recovered is $0.70 \\cdot 175.2\\,\\text{GWh} \\approx 123\\,\\text{GWh}$ (or from the rounded $180\\,\\text{GWh}$ you get $126\\,\\text{GWh}$).",
+       "text": "I calculated the recoverable heat by multiplying the annual energy by $0.70$.",
        "tag": "math",
-       "points": 1
+       "points": 1,
+       "detail": "$0.70 \\cdot 175.2\\,\\text{GWh}$ $\\approx 123\\,\\text{GWh}$ (from the rounded $180\\,\\text{GWh}$: $126\\,\\text{GWh}$)"
       },
       {
        "key": "units_precision",
@@ -726,19 +765,19 @@
      "text": "Assess the claim: “Because the waste heat is used, the data centre causes no emissions at all.”",
      "criteria": [
       {
-       "text": "The emissions depend on how the electricity used by the centre is produced.",
+       "text": "I wrote that the emissions depend on how the electricity used by the centre is produced.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Using the waste heat replaces other heat production and reduces its emissions, but it does not remove the emissions of electricity production.",
+       "text": "I wrote that waste heat replaces other heat production but does not remove the emissions of electricity production.",
        "tag": "communication",
        "points": 1
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Concludes with justification that the claim is exaggerated. Either justification is enough: producing the electricity used causes emissions unless the electricity is emission-free, or using the waste heat can reduce the emissions of the heating system, but the emissions of the whole life cycle of the data centre are not necessarily zero even when the electricity used is very low in emissions."
+       "detail": "The claim is exaggerated. Either reason is enough: producing the electricity causes emissions unless it is emission-free, or the whole life-cycle emissions of the data centre are not necessarily zero even with very low-emission electricity."
       }
      ]
     }
@@ -757,6 +796,7 @@
   },
   {
    "id": "fy2-k6",
+   "rasti": true,
    "title": "Electricity on a winter day",
    "source": "example",
    "source_note": "The hourly figures have been made up to illustrate the scale of the Finnish electricity system, and they are not statistics of a single day. The capacities and shares are rounded orders of magnitude from the situation in 2025.",
@@ -783,7 +823,7 @@
      ],
      "criteria": [
       {
-       "text": "Calculates the sum of domestic production: $13\\,700\\,\\text{MW}$ and $11\\,600\\,\\text{MW}$.",
+       "text": "I calculated the sums of domestic production: $13\\,700\\,\\text{MW}$ and $11\\,600\\,\\text{MW}$.",
        "tag": "math",
        "points": 1
       },
@@ -797,7 +837,7 @@
        "points": 1
       },
       {
-       "text": "At $3$ o'clock production exceeded consumption by $3500\\,\\text{MW}$, so electricity was exported.",
+       "text": "I wrote that at $3$ o'clock production exceeded consumption by $3500\\,\\text{MW}$, so electricity was exported.",
        "tag": "graph",
        "points": 1
       }
@@ -851,22 +891,27 @@
      "text": "Using the table, explain how the electricity system adjusted to the weakening of the wind during the day.",
      "criteria": [
       {
-       "text": "The power of wind power fell from $5600\\,\\text{MW}$ at $3$ o'clock to $900\\,\\text{MW}$ at $18$ o'clock while consumption grew.",
+       "text": "I wrote that wind power fell from $5600\\,\\text{MW}$ to $900\\,\\text{MW}$ between $3$ and $18$ o'clock while consumption grew.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "The production of hydropower more than doubled: hydropower can be regulated quickly because water can be stored in reservoirs.",
-       "tag": "concept",
-       "points": 2
-      },
-      {
-       "text": "The power of nuclear power stayed the same: it produces steady base load power and is not regulated according to the wind.",
+       "text": "I wrote that hydropower production more than doubled.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "The remaining shortfall was covered by other production and imports: exports turned into imports.",
+       "text": "I wrote that hydropower can be regulated quickly because water can be stored in reservoirs.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that nuclear power stayed the same because it is base load power that is not regulated according to the wind.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the remaining shortfall was covered by other production and imports, so exports turned into imports.",
        "tag": "communication",
        "points": 1
       }
@@ -893,9 +938,14 @@
      ],
      "criteria": [
       {
-       "text": "Distinguishes power from energy: the claim compares powers, but replacing requires the same energy and suitable timing.",
+       "text": "I wrote that the claim compares powers, but replacing nuclear power requires the same energy.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that replacement also needs suitable timing: electricity must be available when it is used.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "equation",
@@ -913,7 +963,7 @@
        "detail": "$\\text{MWh} \\to \\text{TWh}$."
       },
       {
-       "text": "States that wind does not produce steadily: in calm weather regulating power, storage or imports are needed.",
+       "text": "I wrote that wind does not produce steadily, so in calm weather regulating power, storage or imports are needed.",
        "tag": "transfer",
        "points": 1
       },
@@ -940,6 +990,7 @@
   },
   {
    "id": "fy2-k7",
+   "rasti": true,
    "title": "Muscle power or electricity?",
    "source": "example",
    "source_note": "The efficiencies are typical values.",
@@ -952,19 +1003,20 @@
      "text": "Describe the energy transformations in ordinary cycling, starting from the food. In what forms does the energy finally end up?",
      "criteria": [
       {
-       "text": "The chemical energy of food becomes kinetic energy and heat in the muscles.",
+       "text": "I wrote that the chemical energy of food becomes kinetic energy and heat in the muscles.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "The kinetic energy of the bicycle becomes heat because of air resistance and rolling resistance; uphill, part of it is stored as potential energy.",
+       "text": "I wrote that the bicycle's kinetic energy becomes heat through air and rolling resistance, and uphill partly potential energy.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Most of the energy of the food already becomes heat in the muscles (which is why the cyclist gets hot).",
+       "text": "I wrote that most of the food energy already becomes heat in the muscles.",
        "tag": "concept",
-       "points": 1
+       "points": 1,
+       "detail": "That is why the cyclist gets hot."
       },
       {
        "key": "conclusion",
@@ -994,9 +1046,14 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "The useful energy is $E = Pt$ and the food energy is $\\tfrac{E}{\\eta}$."
+       "text": "I wrote the equation of the useful energy, $E = Pt$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote the food energy as $\\tfrac{E}{\\eta}$.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -1031,7 +1088,7 @@
        "detail": "$t = \\tfrac{\\eta E}{P}$."
       },
       {
-       "text": "The useful energy obtained is $0.80 \\cdot 500\\,\\text{Wh} = 400\\,\\text{Wh}$.",
+       "text": "I calculated the useful energy $0.80 \\cdot 500\\,\\text{Wh} = 400\\,\\text{Wh}$.",
        "tag": "math",
        "points": 1
       },
@@ -1058,29 +1115,34 @@
      "text": "Which is the more efficient way of moving in terms of energy, muscle power or an electric motor? Also assess what the comparison fails to notice when only the efficiencies of the muscles and the motor are looked at.",
      "criteria": [
       {
-       "text": "The efficiency of the motor, $80\\,\\%$, is more than three times that of the muscles, $25\\,\\%$.",
+       "text": "I compared the efficiencies and wrote that the motor's $80\\,\\%$ is more than three times the muscles' $25\\,\\%$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "The production of food and of electricity have their own efficiencies and emissions, so the whole chain must be taken into account.",
+       "text": "I wrote that producing food and producing electricity have their own efficiencies and emissions.",
        "tag": "transfer",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "The way the electricity is produced decides the emissions of the electric bicycle; producing food also needs energy.",
+       "text": "I wrote that the comparison must take the whole chain into account, not only the efficiencies of the muscles and the motor.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the way electricity is produced decides the e-bike's emissions, and that producing food also needs energy.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Notes that the cyclist eats anyway, so the result of the comparison depends on what is counted as energy consumption.",
+       "text": "I wrote that the cyclist eats anyway, so the result depends on what is counted as energy consumption.",
        "tag": "communication",
        "points": 1
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "A justified overall assessment, not just a comparison of one number."
+       "detail": "An overall assessment with its reasons written, not just a comparison of one number."
       }
      ]
     }

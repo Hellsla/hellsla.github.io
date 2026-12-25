@@ -7,7 +7,10 @@
       "text": "A ball is released from rest, and air resistance is ignored. What is the speed of the ball when $3.0\\,\\text{s}$ have passed since the start of the fall?",
       "answer": 29.43,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.27, "feedback": "You divided the acceleration by the time. How does the speed change as time passes?"}
+      ]
     },
     {
       "id": "fy1-6-L1-02",
@@ -16,7 +19,10 @@
       "figure": "fy1-6/apple",
       "answer": 7.848,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.1392, "feedback": "This is the height of the fall. The question asks for the speed."}
+      ]
     },
     {
       "id": "fy1-6-L1-03",
@@ -24,7 +30,11 @@
       "text": "On the surface of the Moon the acceleration of free fall is $1.62\\,\\text{m/s}^2$. An astronaut drops a stone, which falls from rest for $4.0\\,\\text{s}$. What is the speed of the stone after this time?",
       "answer": 6.48,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 39.24, "feedback": "You used the Earth's gravitational acceleration. Where is the stone falling?"},
+        {"value": 12.96, "feedback": "This is the distance the stone has fallen. The question asks for the speed."}
+      ]
     },
     {
       "id": "fy1-6-L1-04",
@@ -40,7 +50,11 @@
       "text": "On Mars the acceleration of free fall is $3.71\\,\\text{m/s}^2$. An object falls on Mars from rest for $6.0\\,\\text{s}$, and air resistance is ignored. What is the speed of the object?",
       "answer": 22.26,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 58.86, "feedback": "You used the Earth's gravitational acceleration. This task is on Mars."},
+        {"value": 66.78, "feedback": "This is the distance fallen. The question asks for the speed."}
+      ]
     },
     {
       "id": "fy1-6-L1-06",
@@ -116,7 +130,10 @@
       ],
       "answer": 35.316,
       "unit": "km/h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.725, "feedback": "You converted the unit the wrong way. Is the number in km/h larger or smaller than the number in m/s?"}
+      ]
     },
     {
       "id": "fy1-6-L1-09",
@@ -170,7 +187,11 @@
       "text": "A ball is released from rest and hits the ground at a speed of $12.0\\,\\text{m/s}$. Air resistance is ignored. How long did the ball fall?",
       "answer": 1.223242,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 117.72, "feedback": "You multiplied the speed by the acceleration. Solve v = gt for the time."},
+        {"value": 0.8175, "feedback": "You divided the wrong way round. Check the unit of the result."}
+      ]
     },
     {
       "id": "fy1-6-L2-02",
@@ -179,7 +200,11 @@
       "figure": "fy1-6/two-planets",
       "answer": 2.5,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 5, "feedback": "The planets have different accelerations. First read A's speed, then find the same speed on B's line."},
+        {"value": 10, "feedback": "You turned the ratio upside down. On which planet does the body reach the same speed sooner?"}
+      ]
     },
     {
       "id": "fy1-6-L2-03",
@@ -187,7 +212,10 @@
       "text": "The speed of a falling object is $12.0\\,\\text{m/s}$ at some moment, and there is no air resistance. How large is the speed $1.50\\,\\text{s}$ later?",
       "answer": 26.715,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 14.715, "feedback": "This is the change in speed. The body already had a speed."}
+      ]
     },
     {
       "id": "fy1-6-L2-04",
@@ -320,7 +348,10 @@
             "0.575"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 7.83392, "feedback": "You divided the speed at one gate by the clock reading. The release time is unknown, so use differences between the two gates."}
+      ]
     },
     {
       "id": "fy1-6-L2-08",
@@ -389,7 +420,10 @@
       "text": "An unknown planet has no atmosphere. There the speed of a stone dropped from rest is $14.8\\,\\text{m/s}$ after $4.0\\,\\text{s}$. After how many seconds from the start of the fall is the speed of the stone $30.0\\,\\text{m/s}$?",
       "answer": 8.108108,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.0581, "feedback": "You used the Earth's gravitational acceleration. Find this planet's acceleration from the data."}
+      ]
     },
     {
       "id": "fy1-6-L3-03",
@@ -397,7 +431,10 @@
       "text": "A ball is dropped from rest in air, and its speed is measured to be $25.0\\,\\text{m/s}$ after $3.00\\,\\text{s}$. By how many $\\text{m/s}$ is the speed smaller than the speed the ball would have in free fall without air resistance?",
       "answer": 4.43,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 29.43, "feedback": "This is the speed without air resistance. The question asks how much smaller the measured speed is."}
+      ]
     },
     {
       "id": "fy1-6-L3-04",
@@ -455,7 +492,11 @@
             "1.50"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 37.9135, "feedback": "This tells what share of the model speed the paper has. The question asks how much smaller it is."},
+        {"value": 163.758, "feedback": "You compared the difference with the paper's speed. Which value is the reference in “smaller than”?"}
+      ]
     },
     {
       "id": "fy1-6-L3-05",
@@ -489,7 +530,10 @@
             "24.5"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.5, "feedback": "This is how long the body had been falling at the first measurement. Compare it with the clock reading."}
+      ]
     }
   ]
 }

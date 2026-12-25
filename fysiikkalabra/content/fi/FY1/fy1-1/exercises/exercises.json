@@ -203,7 +203,11 @@
       "text": "Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Pallon tilavuus on suoraan verrannollinen halkaisijan kolmanteen potenssiin. Kuinka monta kertaa suurempi Auringon tilavuus on kuin Maan tilavuus? Anna vastaus miljoonina.",
       "answer": 1.31,
       "unit": "miljoonaa kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 109.449, "feedback": "Tämä on halkaisijoiden suhde. Miten tilavuus riippuu halkaisijasta?"},
+        {"value": 328.346, "feedback": "Kerroit suhteen kolmella. Kolmas potenssi tarkoittaa jotain muuta: mitä?"}
+      ]
     },
     {
       "id": "fy1-1-L2-05",
@@ -373,7 +377,10 @@
       "text": "Elektronimikroskoopilla otetussa kuvassa virus, jonka halkaisija on $1{,}0\\cdot10^{-7}\\,\\text{m}$, näkyy $5{,}0\\,\\text{cm}$ leveänä. Kuvaa ei muuteta mitenkään. Kuinka leveänä samassa kuvassa näkyisi punasolu, jonka halkaisija on $7{,}5\\cdot10^{-6}\\,\\text{m}$? Anna vastaus senttimetreinä.",
       "answer": 375,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.0666667, "feedback": "Punasolu on virusta suurempi. Voiko se näkyä samassa kuvassa kapeampana? Tarkista, miten päin muodostit suhteen."}
+      ]
     },
     {
       "id": "fy1-1-L3-04",

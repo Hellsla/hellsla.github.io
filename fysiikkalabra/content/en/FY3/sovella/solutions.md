@@ -183,8 +183,8 @@ Energy is conserved: the energy needed for the vaporisation comes from the cooli
 Tens of litres of hot steam and boiling splashes are released at once, and steam burns worse as it condenses than water at the same temperature. So a pressure cooker may be opened only after the pressure has dropped.
 
 ### Hyväksytään myös
-- In parts c and d the value $r \approx 2.21 \cdot 10^6\,\text{J/kg}$ for $117\,{}^\circ\text{C}$ can be used; the results do not change.
-- If the boiling temperature in part a is read slightly differently (for example $116$–$118\,{}^\circ\text{C}$), part d is marked using that value.
+- In parts c and d the value $r \approx 2.21 \cdot 10^6\,\text{J/kg}$ for $117\,{}^\circ\text{C}$ can be used; the results do not change. This fills the tick *I wrote the energy conservation equation …* in part d.
+- If the boiling temperature in part a is read slightly differently (for example $116$–$118\,{}^\circ\text{C}$), part d is marked using that value. This fills the tick *I read the boiling temperature …* in part a.
 
 ### Yleisiä virheitä
 - The temperature corresponding to the gauge pressure $80\,\text{kPa}$ is read from the table, even though the boiling temperature depends on the total pressure.

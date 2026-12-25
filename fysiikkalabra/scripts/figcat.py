@@ -82,7 +82,7 @@ def _owner(oid):
     m = re.match(r"^([a-z]+\d+)-(sovella|koe)$", oid)
     if m and not (ROOT / "lessons" / "units" / oid / "figures.py").is_file():   # the unit fy9-koe has the form of a course exam's id: a unit's own figures.py goes first (B 869)
         code, sub = m.group(1).upper(), m.group(2); return ROOT / "lessons" / code / sub, ROOT / "content" / i18n.SOURCE / code / sub
-    for d in ("units", "tutkimukset"):                  # a course unit (fy14-plasma) or an investigation (fy10-heiluri): scripts/figimage.py, work queue 24 parts 9-11
+    for d in ("units", "tutkimukset", "polut"):         # a course unit (fy14-plasma), an investigation (fy10-heiluri): scripts/figimage.py, work queue 24 parts 9-11; a theme path (scripts/polku.py)
         if (ROOT / "lessons" / d / oid / "figures.py").is_file(): return ROOT / "lessons" / d / oid, ROOT / "content" / i18n.SOURCE / d / oid
     lid = courses.LESSON_ID.match(oid)
     if not lid: return None

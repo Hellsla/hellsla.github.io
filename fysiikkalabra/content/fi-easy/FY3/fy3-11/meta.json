@@ -46,5 +46,12 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-termodynamiikan-ensimmainen-paasaanto": "$\\Delta U = Q + W$. Tässä $W$ on kaasuun tehty työ.",
+    "card:fy3-mekaaninen-tyo": "Työ $W = Fs$ näkyy myös $(s, F)$-kuvaajan alle jäävänä pinta-alana.",
+    "card:fy3-paine": "Paine aiheuttaa pintaan voiman $F = pA$.",
+    "card:fy2-lampoarvo": "Polttoaineen energia on $E = Hm$. Siinä $H$ on lämpöarvo.",
+    "card:fy2-kilowattitunti": "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$."
+  }
 }

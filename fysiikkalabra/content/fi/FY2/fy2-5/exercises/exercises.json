@@ -7,7 +7,10 @@
       "text": "Moottorisahaan ostettiin huoltoasemalta $2{,}0\\,\\text{kg}$ bensiiniä. Bensiinin lämpöarvo on $43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kuinka paljon energiaa bensiinin palaessa vapautuu? Anna vastaus megajouleina.",
       "answer": 86,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.5, "feedback": "Jaoit lämpöarvon massalla. Mitä lämpöarvon yksikkö MJ/kg kertoo?"}
+      ]
     },
     {
       "id": "fy2-5-L1-02",
@@ -16,7 +19,10 @@
       "figure": "fy2-5/lampoarvot",
       "answer": 96,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 86, "feedback": "Luit väärää pylvästä. Kattilassa poltetaan maakaasua."}
+      ]
     },
     {
       "id": "fy2-5-L1-03",
@@ -24,7 +30,10 @@
       "text": "Kivihiilivoimalaitos polttaa tunnissa $12\\,000\\,\\text{kg}$ kivihiiltä, jonka lämpöarvo on $26\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kuinka paljon energiaa kivihiilestä vapautuu tunnissa? Anna vastaus megajouleina.",
       "answer": 310000,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 461.538, "feedback": "Jaoit massan lämpöarvolla. Tarkista yksiköt: tuloksen pitää olla megajouleja."}
+      ]
     },
     {
       "id": "fy2-5-L1-04",
@@ -82,7 +91,10 @@
       ],
       "answer": 15,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4335, "feedback": "Kerroit energian lämpöarvolla. Ratkaise massa yhtälöstä $E = Hm$."}
+      ]
     },
     {
       "id": "fy2-5-L1-08",
@@ -93,7 +105,10 @@
       ],
       "answer": 40,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 518.4, "feedback": "Kerroit muuntokertoimella. Onko kilowattitunti suurempi vai pienempi yksikkö kuin megajoule?"}
+      ]
     },
     {
       "id": "fy2-5-L1-09",
@@ -154,7 +169,10 @@
       "text": "Työmaan dieselgeneraattorin pitää saada polttoaineesta vapautumaan energiaa $1{,}8\\,\\text{GJ}$. Dieselin lämpöarvo on $43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kuinka monta kilogrammaa dieseliä on poltettava? Anna vastaus kilogrammoina.",
       "answer": 42,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 23.8889, "feedback": "Jaoit lämpöarvon energialla. Tarkista, mikä yksikkö tulokselle tulee."}
+      ]
     },
     {
       "id": "fy2-5-L2-03",
@@ -163,7 +181,11 @@
       "text": "Omakotitalon pelletinpolttimessa poltetaan $40\\,\\text{kg}$ puupellettejä, joiden lämpöarvo on $17\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kattilan hyötysuhde on $85\\,\\%$. Kuinka paljon pelleteistä saadaan talon lämmitykseen hyötyenergiaa? Anna vastaus megajouleina.",
       "answer": 580,
       "unit": "MJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 680, "feedback": "Tämä on polttoaineesta vapautuva energia. Kattila ei saa sitä kaikkea hyödyksi."},
+        {"value": 800, "feedback": "Jaoit hyötysuhteella. Voiko hyötyenergia olla suurempi kuin vapautunut energia?"}
+      ]
     },
     {
       "id": "fy2-5-L2-04",
@@ -171,7 +193,11 @@
       "text": "Henkilöauto tarvitsee $100\\,\\text{km}$:n ajamiseen hyötyenergiaa $48\\,\\text{MJ}$. Moottorin hyötysuhde on $25\\,\\%$. Bensiinin lämpöarvo on $43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kuinka monta kilogrammaa bensiiniä $100\\,\\text{km}$:n matkalla kuluu? Anna vastaus kilogrammoina.",
       "answer": 4.5,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.11628, "feedback": "Jätit hyötysuhteen huomiotta. Moottori tarvitsee enemmän polttoaine-energiaa kuin hyötyenergiaa."},
+        {"value": 0.27907, "feedback": "Kerroit hyötysuhteella. Kumpi on suurempi, polttoaineen energia vai hyötyenergia?"}
+      ]
     },
     {
       "id": "fy2-5-L2-05",
@@ -217,7 +243,11 @@
             "8.3"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 19.2308, "feedback": "Tämä on kostean puun massa. Kysyttiin, kuinka paljon enemmän sitä tarvitaan."},
+        {"value": 13.6054, "feedback": "Tämä on kuivan puun massa. Laske myös kostean ja vertaa."}
+      ]
     },
     {
       "id": "fy2-5-L2-06",
@@ -326,7 +356,11 @@
       "figure": "fy2-5/lampoarvot",
       "answer": 34.4,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 516, "feedback": "Tämä on bensiinistä vapautuva energia megajouleina. Kysyttiin puun massaa."},
+        {"value": 4.18605, "feedback": "Käänsit lämpöarvojen suhteen. Tarvitaanko puuta enemmän vai vähemmän kuin bensiiniä?"}
+      ]
     }
   ],
   "level3": [
@@ -336,7 +370,10 @@
       "text": "Mökin lämmitykseen polttoaineesta pitää vapautua energiaa $120\\,\\text{MJ}$. Energia voidaan saada joko ilmakuivasta polttopuusta ($15\\,\\tfrac{\\text{MJ}}{\\text{kg}}$) tai kevyestä polttoöljystä ($40{,}6\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, MAFY-taulukko). Laske kummankin polttoaineen tarvittava massa ja kerro, kuinka monta kilogrammaa enemmän puuta kuin öljyä tarvitaan. Selitä myös, miksi puuta tarvitaan enemmän. Anna vastaus kilogrammoina.",
       "answer": 5.0,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8, "feedback": "Tämä on puun massa. Kysyttiin, kuinka paljon enemmän puuta kuin öljyä tarvitaan."}
+      ]
     },
     {
       "id": "fy2-5-L3-02",
@@ -344,7 +381,10 @@
       "text": "Vaeltaja kantaa mukanaan ruokaa, jonka energiasisältö on $18\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (esimerkkiarvo). Ruokaa on $2{,}4\\,\\text{kg}$, ja hän tarvitsee päivässä ruoasta energiaa $12\\,\\text{MJ}$. Montako päivän annosta ruoasta saadaan? Anna vastaus desimaalilukuna ja perustele laskusi.",
       "answer": 3.6,
       "unit": "päivän annosta",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 43.2, "feedback": "Tämä on ruoan energia megajouleina. Montako päivän annosta se on?"}
+      ]
     },
     {
       "id": "fy2-5-L3-03",
@@ -352,7 +392,10 @@
       "text": "Turvevoimalaitos polttaa tunnissa $36\\,\\text{t}$ jyrsinturvetta, jonka lämpöarvo on $10\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Laitoksen hyötysuhde sähköntuotannossa on $35\\,\\%$. Kuinka suuri on voimalaitoksen sähköteho? Anna vastaus megawatteina. Muista: $1\\,\\text{W} = 1\\,\\text{J/s}$ ja yksi tunti on $3600\\,\\text{s}$.",
       "answer": 35,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "Tämä on polttoaineesta vapautuva teho. Kaikki ei muutu sähköksi."}
+      ]
     },
     {
       "id": "fy2-5-L3-04",
@@ -422,7 +465,11 @@
             "2000"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2816.47, "feedback": "Jätit kattilan hyötysuhteen huomiotta."},
+        {"value": 2394, "feedback": "Kerroit hyötysuhteella. Pelletistä pitää vapautua enemmän energiaa kuin talo saa."}
+      ]
     },
     {
       "id": "fy2-5-L3-05",
@@ -460,7 +507,10 @@
             "90"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 282.353, "feedback": "Jätit kattiloiden hyötysuhteet huomiotta. Ne ovat erilaiset."}
+      ]
     }
   ]
 }

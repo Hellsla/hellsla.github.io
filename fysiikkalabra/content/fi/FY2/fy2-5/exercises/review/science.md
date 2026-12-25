@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 4969eabe7e823409
+CONTENT-HASH: 8daaf717b29aca1f
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:249 (L2-05 hint for 13,6054) — "kuivan puun massa": the value is for air-dry wood (20 %), and the table also has a 0 % row (C; the contrast with "kostean" is still clear) — "ilmakuivan puun massa".
 
 ## Checked
-- Delta: the correct option and `answer` of fy2-5-L1-06, its Mallivastaus, and the task text of L2-04.
-- L1-06: "Kilogrammasta bensiiniä vapautuu 43 MJ" keeps the meaning (one kilogram); `answer`, option and model answer agree. The three distractors are false; exactly one option is correct.
-- L2-04: dropping "liikkumiseen" changes no data; 48 MJ / (0,25 · 43 MJ/kg) = 4,47 kg → 4,5 kg, as the answer and solution say.
-- Hash 4969eabe7e823409 at the start and at the end.
+- Delta judged: the mistake hints of 15 tasks, the L1-10 task text, the L3-05 tolerance and two solution lines.
+- Every wrong value recomputed from the task data with the mistake its hint describes; all agree.
+- L2-02: 23,89 is 43 : 1,8 (GJ unconverted), a heating value divided by an energy, as the hint says.
+- L2-04: 1,116 kg without the efficiency, 0,279 kg multiplied by it; L3-04: 2816 kg and 2394 kg the same way.
+- L3-03: 36 t/h · 10 MJ/kg = 100 MW released.
+- L1-10: 37,5 kg · 43,4 MJ/kg = 1,6·10^3 MJ; under the stated rule (factor over 3) only 10^3 MJ is correct.
+- L3-05: 3428,6 - 2491,3 = 937 kg → 940 kg; the 2 % tolerance accepts 937 and 940 and rejects 900. Without efficiencies 282 kg.
+- No wrong value is inside its answer's tolerance, and no two of one task overlap.
+- Hash the same at the start and at the end. The built page was not opened.

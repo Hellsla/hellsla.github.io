@@ -42,5 +42,11 @@
     }
   ],
   "sim": true,
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-paino": "Vaakapinnalla paikallaan oleva kappale painaa pintaa painollaan $G = mg$.",
+    "card:fy1-tiheys": "Tiheys on $\\rho = m/V$. Siksi massa on $m = \\rho V$.",
+    "card:fy3-kaasun-paine": "Kaasun paine syntyy, kun hiukkaset törmäävät pintaan.",
+    "card:fy1-kulmakerroin": "Suoran kulmakerroin kertoo muutoksen yhtä syvyysyksikköä kohti."
+  }
 }

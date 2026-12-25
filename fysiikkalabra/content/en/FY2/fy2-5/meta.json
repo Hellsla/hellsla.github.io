@@ -16,5 +16,11 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-energian-sailymislaki": "In burning, chemical energy changes into other forms; no energy is created.",
+    "card:fy2-joule": "Energy is measured in joules, and $1\\,\\text{MJ} = 1000\\,\\text{kJ}$.",
+    "card:fy2-kilowattitunti": "Energy can be given in kilowatt-hours: $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$.",
+    "card:fy2-hyotysuhde": "Efficiency tells what share of the energy from burning is put to use."
+  }
 }

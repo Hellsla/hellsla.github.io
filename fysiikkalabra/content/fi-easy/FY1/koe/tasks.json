@@ -193,6 +193,7 @@
   },
   {
    "id": "fy1-k2",
+   "rasti": true,
    "title": "Palava kynttilä",
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia.",
@@ -214,8 +215,12 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "Suora kulkee pisteiden joukon keskeltä koko mittausalueella."
+       "points": 1
+      },
+      {
+       "text": "Piirsin suoran koko mittausalueelle. Se kulkee pisteiden joukon keskeltä.",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -232,8 +237,13 @@
      "criteria": [
       {
        "key": "graph_read",
-       "points": 2,
+       "points": 1,
        "detail": "Kulmakerroin lasketaan suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan. Kahta vierekkäistä mittauspistettä ei käytetä."
+      },
+      {
+       "text": "Luin suoralta kaksi pistettä. Kirjoitin niiden koordinaatit ja yksiköt näkyviin.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -245,7 +255,7 @@
        "detail": "Noin $0{,}12\\,\\text{cm/min}$."
       },
       {
-       "text": "Kirjoittaa mallin $L = -0{,}12\\,\\tfrac{\\text{cm}}{\\text{min}} \\cdot t + 15{,}0\\,\\text{cm}$ ja selittää, että kulmakerroin on negatiivinen, koska kynttilä lyhenee.",
+       "text": "Kirjoitin mallin $L = -0{,}12\\,\\tfrac{\\text{cm}}{\\text{min}} \\cdot t + 15{,}0\\,\\text{cm}$. Kulmakerroin on negatiivinen, koska kynttilä lyhenee.",
        "tag": "graph",
        "points": 1
       }
@@ -285,12 +295,12 @@
      "text": "Kuinka luotettava c-kohdan ennuste on? Perustele vastauksesi.",
      "criteria": [
       {
-       "text": "Toteaa, että ennuste on mittausalueen ulkopuolella (ekstrapolointi eli kuvaajan jatkaminen mitatun alueen yli). Silloin mittaukset eivät osoita, että malli pätee siellä.",
+       "text": "Kirjoitin, että ennuste on mittausalueen ulkopuolella (ekstrapolointi). Mittaukset eivät osoita, että malli pätee siellä.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Nimeää ainakin yhden syyn, miksi palaminen voi muuttua. Syy voi olla esimerkiksi kynttilän paksuus, sydämen pituus tai vedon muutos.",
+       "text": "Nimesin ainakin yhden syyn, miksi palaminen voi muuttua. Syy voi olla kynttilän paksuus, sydämen pituus tai veto.",
        "tag": "experiment",
        "points": 1
       },
@@ -314,6 +324,7 @@
   },
   {
    "id": "fy1-k3",
+   "rasti": true,
    "title": "Juoksija ja pyöräilijä",
    "source": "example",
    "text": "Elina lähtee kotiovelta juoksemaan suoraa rantareittiä tasaisella nopeudella $3{,}2\\,\\text{m/s}$. Aaro lähtee samasta paikasta samaan suuntaan pyörällä $5{,}0\\,\\text{min}$ myöhemmin. Hän ajaa tasaisella nopeudella $6{,}0\\,\\text{m/s}$. Aika $t$ mitataan Elinan lähdöstä ja paikka $s$ kotiovelta.",
@@ -329,17 +340,17 @@
        "points": 1
       },
       {
-       "text": "Elinan kuvaaja on origosta alkava suora, jonka kulmakerroin on $3{,}2\\,\\text{m/s}$.",
+       "text": "Piirsin Elinan kuvaajaksi suoran, joka alkaa origosta. Sen kulmakerroin on $3{,}2\\,\\text{m/s}$.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Aaron kuvaaja alkaa kohdasta $(5{,}0\\,\\text{min};\\ 0\\,\\text{m})$, ja se on jyrkempi suora.",
+       "text": "Piirsin Aaron suoran alkamaan kohdasta $(5{,}0\\,\\text{min};\\ 0\\,\\text{m})$. Se on jyrkempi kuin Elinan suora.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "Leikkauspiste on merkitty. Vastauksessa selitetään, että se on hetki, jolloin Aaro saavuttaa Elinan.",
+       "text": "Merkitsin leikkauspisteen. Kirjoitin, että silloin Aaro saavuttaa Elinan.",
        "tag": "communication",
        "points": 1
       }
@@ -366,12 +377,17 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "Paikat ovat $s_\\text{E} = v_\\text{E}t$ ja $s_\\text{A} = v_\\text{A}(t - t_0)$, kun $t_0 = 300\\,\\text{s}$."
+       "text": "Kirjoitin yhtälöt $s_\\text{E} = v_\\text{E}t$ ja $s_\\text{A} = v_\\text{A}(t - t_0)$. Siinä $t_0 = 300\\,\\text{s}$.",
+       "tag": "math",
+       "points": 1
       },
       {
-       "text": "Käyttää ehtoa, että saavutushetkellä molemmat ovat samassa paikassa.",
+       "text": "Ratkaisin ajan $t$ kirjaimilla ennen kuin sijoitin lukuarvot.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Merkitsin, että saavutushetkellä Elinan ja Aaron paikat ovat yhtä suuret.",
        "tag": "transfer",
        "points": 1
       },
@@ -398,19 +414,31 @@
      "text": "Elinan nopeus tunnetaan vain epätarkasti: se on $(3{,}2 \\pm 0{,}2)\\,\\text{m/s}$. Arvioi, kuinka tarkasti kohtaamispaikka voidaan ennustaa. Vertaa kohtaamispaikan suhteellista epävarmuutta Elinan nopeuden suhteelliseen epävarmuuteen. Selitä, miksi ne eroavat.",
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Laskee kohtaamispaikan nopeuden ääriarvoilla $3{,}0\\,\\text{m/s}$ ja $3{,}4\\,\\text{m/s}$. Tulokset ovat noin $1{,}8\\,\\text{km}$ ja $2{,}4\\,\\text{km}$."
+       "text": "Laskin kohtaamispaikan Elinan pienimmällä nopeudella $3{,}0\\,\\text{m/s}$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Noin $1{,}8\\,\\text{km}$."
       },
       {
-       "text": "Ilmoittaa tuloksen muodossa $s \\approx (2{,}1 \\pm 0{,}3)\\,\\text{km}$.",
+       "text": "Laskin kohtaamispaikan Elinan suurimmalla nopeudella $3{,}4\\,\\text{m/s}$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Noin $2{,}4\\,\\text{km}$."
+      },
+      {
+       "text": "Kirjoitin tuloksen muodossa $s \\approx (2{,}1 \\pm 0{,}3)\\,\\text{km}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Toteaa, että kohtaamispaikan suhteellinen epävarmuus (noin $14\\,\\%$) on yli kaksinkertainen Elinan nopeuden suhteelliseen epävarmuuteen ($6\\,\\%$) verrattuna. Selittää syyn: suurempi nopeus pidentää Elinan etumatkaa ja pienentää erotusnopeutta, joten vaikutukset summautuvat eli ne lasketaan yhteen.",
+       "text": "Vertasin kohtaamispaikan suhteellista epävarmuutta (noin $14\\,\\%$) nopeuden suhteelliseen epävarmuuteen ($6\\,\\%$). Kirjoitin, että se on yli kaksinkertainen.",
        "tag": "communication",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin syyn: jos Elina on nopeampi, etumatka pitenee ja erotusnopeus pienenee.",
+       "tag": "communication",
+       "points": 1
       }
      ]
     }
@@ -429,6 +457,7 @@
   },
   {
    "id": "fy1-k4",
+   "rasti": true,
    "title": "Heilurin heilahdukset",
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi.",
@@ -441,17 +470,17 @@
      "text": "Mitä tulokselle $16{,}8\\,\\text{s}$ pitää tehdä? Perustele vastauksesi.",
      "criteria": [
       {
-       "text": "Tunnistaa tuloksen karkeaksi virheeksi eli yksittäiseksi erehdykseksi, koska se poikkeaa selvästi muista.",
+       "text": "Kirjoitin, että tulos $16{,}8\\,\\text{s}$ on karkea virhe eli yksittäinen erehdys. Se poikkeaa selvästi muista.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Esittää todennäköisen syyn: $16{,}8\\,\\text{s}$ vastaa noin $12$ heilahdusta, joten heilahduksia on laskettu väärin.",
+       "text": "Kirjoitin todennäköisen syyn: $16{,}8\\,\\text{s}$ vastaa noin $12$ heilahdusta. Heilahdukset on siis laskettu väärin.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Toteaa, että tulos jätetään pois vasta, kun syy on varmistettu. Poisjättö ja sen perustelu kirjataan.",
+       "text": "Kirjoitin, että tulos jätetään pois vasta, kun syy on varmistettu. Poisjättö ja sen syy kirjataan.",
        "tag": "communication",
        "points": 1
       }
@@ -484,18 +513,30 @@
       },
       {
        "key": "uncertainty",
-       "points": 2,
+       "points": 1,
        "detail": "Epävarmuus on vaihteluvälin puolikas: $\\Delta t_{10} = \\tfrac{14{,}5\\,\\text{s} - 13{,}9\\,\\text{s}}{2} = 0{,}3\\,\\text{s}$."
       },
       {
-       "text": "Jakaa sekä keskiarvon että epävarmuuden kymmenellä: $T = \\tfrac{t_{10}}{10}$.",
+       "text": "Jätin tuloksen $16{,}8\\,\\text{s}$ pois keskiarvosta ja epävarmuudesta.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Jaoin sekä keskiarvon että epävarmuuden kymmenellä.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$T = \\tfrac{t_{10}}{10}$"
+      },
+      {
+       "text": "Kirjoitin epävarmuuden yhdellä merkitsevällä numerolla.",
        "tag": "math",
        "points": 1
       },
       {
-       "key": "units_precision",
-       "points": 2,
-       "detail": "$T = (1{,}42 \\pm 0{,}03)\\,\\text{s}$: epävarmuus on yhdellä merkitsevällä numerolla, ja tulos on pyöristetty samaan desimaaliin."
+       "text": "Pyöristin tuloksen samaan desimaaliin kuin epävarmuuden. Kirjoitin myös yksikön.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$T = (1{,}42 \\pm 0{,}03)\\,\\text{s}$"
       }
      ]
     },
@@ -506,17 +547,17 @@
      "text": "Miksi kannattaa mitata kymmenen heilahduksen kesto eikä yhden heilahduksen kestoa?",
      "criteria": [
       {
-       "text": "Ajanoton suurin virhelähde on reaktioaika eli viive, jolla ihminen käynnistää ja pysäyttää kellon.",
+       "text": "Kirjoitin, että suurin virhelähde on reaktioaika. Se on viive, kun käynnistän ja pysäytän kellon.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Reaktioajan aiheuttama virhe on suunnilleen yhtä suuri, mitattiinpa yksi tai kymmenen heilahdusta.",
+       "text": "Kirjoitin, että reaktioajan virhe on suunnilleen sama, mitattiinpa yksi tai kymmenen heilahdusta.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Kun pidempi aika jaetaan kymmenellä, virhe yhtä heilahdusta kohti pienenee kymmenesosaan.",
+       "text": "Kirjoitin, että kun aika jaetaan kymmenellä, virhe yhtä heilahdusta kohti pienenee kymmenesosaan.",
        "tag": "math",
        "points": 1
       }
@@ -529,17 +570,17 @@
      "text": "Eräs opiskelija huomasi pysäyttäneensä kellon jokaisella kerralla hieman myöhässä. Millainen virhe tämä on? Paljastuuko virhe, kun mittaus toistetaan? Miten virheen voisi huomata?",
      "criteria": [
       {
-       "text": "Virhe on systemaattinen, koska se siirtää kaikkia tuloksia samaan suuntaan.",
+       "text": "Kirjoitin, että virhe on systemaattinen. Se siirtää kaikkia tuloksia samaan suuntaan.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Toistaminen ei paljasta eikä poista virhettä, koska tulosten hajonta ei kasva.",
+       "text": "Kirjoitin, että toistaminen ei paljasta eikä poista virhettä. Tulosten hajonta ei kasva.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Virhe huomataan vertaamalla toiseen menetelmään tai vertailuarvoon, esimerkiksi videolta mitattuun aikaan.",
+       "text": "Kirjoitin, että virhe huomataan vertaamalla toiseen menetelmään tai vertailuarvoon, esimerkiksi videolta mitattuun aikaan.",
        "tag": "experiment",
        "points": 1
       }
@@ -558,6 +599,7 @@
   },
   {
    "id": "fy1-k5",
+   "rasti": true,
    "title": "Mistä ruuvit on tehty?",
    "source": "example",
    "text": "Opiskelija haluaa selvittää, mistä metallista samanlaiset ruuvit on tehty. Kahdenkymmenen ruuvin yhteismassa on $96\\,\\text{g}$. Mittalasissa on vettä $50{,}0\\,\\text{ml}$. Kun ruuvit upotetaan veteen, veden pinta nousee lukemaan $62{,}5\\,\\text{ml}$. Kummankin lukeman epävarmuus on $0{,}5\\,\\text{ml}$.\n\n| aine | $\\rho\\ (\\text{g/cm}^3)$ |\n|---|---|\n| alumiini | $2{,}70$ |\n| teräs | $7{,}85$ |\n| messinki | $8{,}5$ |\n| kupari | $8{,}96$ |",
@@ -579,9 +621,14 @@
        "detail": "$\\rho = \\tfrac{m}{V}$, ja ruuvien tilavuus on lukemien erotus."
       },
       {
+       "text": "Muunsin tilavuuden yksikön: $1\\,\\text{ml} = 1\\,\\text{cm}^3$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
        "key": "units_precision",
-       "points": 2,
-       "detail": "$1\\,\\text{ml} = 1\\,\\text{cm}^3$, ja $\\rho \\approx 7{,}7\\,\\text{g/cm}^3$."
+       "points": 1,
+       "detail": "$\\rho \\approx 7{,}7\\,\\text{g/cm}^3$"
       },
       {
        "key": "calculation",
@@ -601,17 +648,18 @@
      "text": "Mistä metallista ruuvit todennäköisimmin on tehty? Minkä taulukon metallin voit sulkea pois varmasti? Perustele.",
      "criteria": [
       {
-       "text": "Päättelee, että ruuvit ovat todennäköisimmin terästä.",
+       "text": "Kirjoitin, että ruuvit ovat todennäköisimmin terästä.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Perustelee vertaamalla tulosta taulukon arvoihin: teräksen tiheys on lähimpänä.",
+       "text": "Vertasin tulosta taulukon arvoihin. Kirjoitin, että teräksen tiheys on lähimpänä.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "Toteaa, että alumiini on selvästi poissuljettu eli se ei käy, koska sen tiheys on noin kolmasosa. Myös kupari hyväksytään, jos se perustellaan mittauksen epävarmuudella.",
+       "text": "Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa.",
+       "detail": "Myös kupari hyväksytään, jos se perustellaan mittauksen epävarmuudella.",
        "tag": "math",
        "points": 1
       }
@@ -638,9 +686,14 @@
      ],
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Tilavuuden epävarmuus on kahden lukeman epävarmuuksien summa $1{,}0\\,\\text{ml}$, joten $V$ on $11{,}5$–$13{,}5\\,\\text{cm}^3$."
+       "text": "Laskin tilavuuden epävarmuuden. Se on kahden lukeman epävarmuuksien summa $1{,}0\\,\\text{ml}$.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että tilavuus on välillä $11{,}5$–$13{,}5\\,\\text{cm}^3$.",
+       "tag": "experiment",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -661,17 +714,18 @@
      "text": "Kerro kolme tapaa parantaa mittausta ja perustele ne.",
      "criteria": [
       {
-       "text": "Käytetään enemmän ruuveja. Silloin tilavuuden muutos on suurempi ja sen suhteellinen epävarmuus pienempi.",
+       "text": "Ehdotin, että käytetään enemmän ruuveja. Silloin tilavuuden suhteellinen epävarmuus pienenee.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Käytetään kapeampaa mittalasia, jossa on tiheämpi asteikko.",
+       "text": "Ehdotin kapeampaa mittalasia, jossa on tiheämpi asteikko.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Huolehditaan, ettei ruuveihin jää ilmakuplia ja että ruuvit punnitaan kuivina. Myös muu perusteltu tapa hyväksytään.",
+       "text": "Kirjoitin, että ruuveihin ei saa jäädä ilmakuplia. Ruuvit punnitaan kuivina.",
+       "detail": "Myös muu perusteltu tapa hyväksytään.",
        "tag": "experiment",
        "points": 1
       }
@@ -691,6 +745,7 @@
   },
   {
    "id": "fy1-k6",
+   "rasti": true,
    "title": "Pallo ja kahvinsuodatin",
    "source": "example",
    "source_note": "Aineisto on keksitty esimerkiksi tällaisesta videoanalyysistä.",
@@ -708,16 +763,25 @@
       },
       {
        "key": "graph_points",
-       "points": 2,
-       "detail": "Kahden kappaleen pisteet on erotettu toisistaan värillä tai merkillä."
+       "points": 1
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "Pallon pisteisiin on sovitettu origon kautta kulkeva suora. Suodattimen pisteisiin on sovitettu kaareva käyrä eikä suora."
+       "text": "Erotin pallon ja suodattimen pisteet värillä tai merkillä.",
+       "tag": "graph",
+       "points": 1
       },
       {
-       "text": "Kuvaajasta näkyy, että suodattimen nopeuden kasvu hidastuu ja nopeus lähestyy vakioarvoa.",
+       "text": "Sovitin pallon pisteisiin suoran, joka kulkee origon kautta.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Sovitin suodattimen pisteisiin kaarevan käyrän. En piirtänyt suoraa enkä murtoviivaa.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Piirsin suodattimen käyrän: nopeuden kasvu hidastuu, ja nopeus lähestyy vakioarvoa.",
        "tag": "graph",
        "points": 1
       }
@@ -767,22 +831,22 @@
      "text": "Selitä, miksi kahvinsuodattimen kuvaaja poikkeaa pallon kuvaajasta.",
      "criteria": [
       {
-       "text": "Syy on ilmanvastus.",
+       "text": "Kirjoitin, että ero johtuu ilmanvastuksesta.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Suodatin on kevyt ja leveä, joten ilmanvastus vaikuttaa siihen paljon enemmän kuin palloon. Vastaus voi sanoa myös, että suodatin on kevyt pinta-alaansa nähden.",
+       "text": "Kirjoitin, että suodatin on kevyt ja leveä, joten ilmanvastus vaikuttaa siihen paljon enemmän kuin palloon. Tai: se on kevyt pinta-alaansa nähden.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Alussa nopeus on pieni ja kappaleet kiihtyvät lähes samoin. Kun nopeus kasvaa, ilmanvastus kasvaa, ja suodattimen nopeuden kasvu hidastuu.",
+       "text": "Kirjoitin, että alussa kappaleet kiihtyvät lähes samoin. Kun nopeus kasvaa, ilmanvastus kasvaa ja suodatin kiihtyy vähemmän.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "Suodattimen nopeus lähestyy vakioarvoa noin $1{,}5\\,\\text{m/s}$, eikä malli $v = gt$ kuvaa sen liikettä.",
+       "text": "Kirjoitin, että suodattimen nopeus lähestyy arvoa noin $1{,}5\\,\\text{m/s}$. Malli $v = gt$ ei kuvaa sen liikettä.",
        "tag": "graph",
        "points": 1
       }
@@ -815,8 +879,13 @@
       },
       {
        "key": "assumptions",
-       "points": 2,
-       "detail": "Ennuste on mittausalueen ulkopuolella: kolminkertaisella nopeudella ilmanvastus on pallollekin suurempi, joten todellinen nopeus on jonkin verran pienempi."
+       "points": 1,
+       "detail": "Kolminkertaisella nopeudella ilmanvastus on pallollekin suurempi. Siksi todellinen nopeus on jonkin verran pienempi."
+      },
+      {
+       "text": "Kirjoitin, että ennuste on mitatun alueen ulkopuolella.",
+       "tag": "transfer",
+       "points": 1
       }
      ]
     }
@@ -835,6 +904,7 @@
   },
   {
    "id": "fy1-k7",
+   "rasti": true,
    "title": "Paperiarkin paksuus",
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi.",
@@ -847,24 +917,25 @@
      "text": "Kun mittaat pinoa, arkkien väliin voi jäädä ilmaa. Viivoittimen nollakohta voi myös olla väärässä kohdassa. Miten kumpikin asia vaikuttaa mitattuun paksuuteen? Millainen virhe se on? Miten se huomataan tai vältetään?",
      "criteria": [
       {
-       "text": "Arkkien väliin jäävä ilma kasvattaa mitattua paksuutta: virhe on systemaattinen.",
+       "text": "Kirjoitin, että arkkien väliin jäävä ilma kasvattaa mitattua paksuutta. Kirjoitin myös, että virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Ilman vaikutusta pienennetään, kun pino puristetaan joka kerta samalla tavalla.",
+       "text": "Kirjoitin, että ilman vaikutusta pienennetään, kun pino puristetaan joka kerta samalla tavalla.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Väärä nollakohta siirtää kaikkia tuloksia yhtä paljon. Virhe on systemaattinen.",
+       "text": "Kirjoitin, että väärä nollakohta siirtää kaikkia tuloksia yhtä paljon. Kirjoitin myös, että virhe on systemaattinen.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Nollakohdan virhe huomataan, kun suora ei kulje origon kautta. Tai virhe vältetään, kun paksuus lasketaan kahden lukeman erotuksena. Myös muu perusteltu tapa, esimerkiksi nollakohdan tarkistaminen toisella viivoittimella, hyväksytään.",
+       "text": "Kirjoitin, että nollakohdan virhe huomataan, kun suora ei kulje origon kautta. Tai virhe vältetään, kun paksuus lasketaan kahden lukeman erotuksena.",
        "tag": "experiment",
-       "points": 1
+       "points": 1,
+       "detail": "Myös muu perusteltu tapa, esimerkiksi nollakohdan tarkistaminen toisella viivoittimella, hyväksytään."
       }
      ]
     },
@@ -880,15 +951,24 @@
       },
       {
        "key": "graph_points",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Aloitin molemmat akselit nollasta. Origo näkyy kuvaajassa.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "Suora kulkee pisteiden joukon keskeltä."
+       "points": 1
       },
       {
-       "text": "Perustelee, että suoran kuuluu kulkea origon kautta: nollan arkin pino on nollan paksuinen. Toteaa, että pisteet sopivat tähän epävarmuuden rajoissa.",
+       "text": "Piirsin suoran pisteiden joukon keskeltä. Pisteet ovat suoralla tai sen molemmin puolin.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että suora kulkee origon kautta. Nollan arkin pinon paksuus on nolla, ja pisteet sopivat tähän epävarmuuden rajoissa.",
        "tag": "concept",
        "points": 1
       }
@@ -920,14 +1000,26 @@
        "detail": "Kulmakerroin luetaan origosta ja suoran pisteestä, joka on kaukana origosta. Esimerkiksi $\\tfrac{51\\,\\text{mm}}{500}$."
       },
       {
-       "key": "units_precision",
-       "points": 2,
-       "detail": "$0{,}102\\,\\text{mm} = 102\\,\\mu\\text{m}$."
+       "text": "Muunsin tuloksen mikrometreiksi.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$0{,}102\\,\\text{mm} = 102\\,\\mu\\text{m}$"
       },
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Annettu lukeman epävarmuus $1\\,\\text{mm}$ jaetaan $500$ arkilla, jolloin saadaan $2\\,\\mu\\text{m}$. Tulos on $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "key": "units_precision",
+       "points": 1
+      },
+      {
+       "text": "Jaoin lukeman epävarmuuden $1\\,\\text{mm}$ arkkien määrällä $500$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$2\\,\\mu\\text{m}$"
+      },
+      {
+       "text": "Kirjoitin yhden arkin paksuuden epävarmuuksineen muodossa $d_1 \\pm \\Delta d_1$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$d_1 = (102 \\pm 2)\\,\\mu\\text{m}$"
       }
      ]
     },
@@ -943,7 +1035,7 @@
      },
      "criteria": [
       {
-       "text": "Yhden neliömetrin kokoisen arkin tilavuus on $V = 1\\,\\text{m}^2 \\cdot d_1$.",
+       "text": "Kirjoitin yhden neliömetrin arkin tilavuudeksi $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },

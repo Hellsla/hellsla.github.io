@@ -15,5 +15,12 @@
   "glossary": [],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy3-lampomaara": "When the state does not change, the amount of heat is $Q = cm\\Delta T$.",
+    "card:fy3-ominaissulamislampo": "Melting needs $Q = sm$, and a pure substance stays at the same temperature.",
+    "card:fy3-ominaishoyrystymislampo": "Vaporising needs $Q = rm$.",
+    "fy3-12": "The power through a wall is $P = UA\\Delta T$ when the temperatures stay constant.",
+    "card:fy2-kilowattitunti": "$1\\,\\text{kWh} = 3.6\\,\\text{MJ}$."
+  }
 }

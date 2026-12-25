@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 43b40d7da8c78d50
+CONTENT-HASH: e6fd769751bf1428
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:219 (L2-03 hint) — "lämmöksi", while the task says "lämpöenergiaksi" (C; the FY3–FY9 ban does not cover FY2) — "lämpöenergiaksi".
 
 ## Checked
-- Delta: feedback of the 10^4 J option in fy2-2-L1-12, and one Periaate wording in solutions.md.
-- L1-12 recomputed: 2000 cal = 8,4 · 10^3 J, which is less than the phone battery's 54 kJ (the value of the set's own first task), so the comparison is right and is a real check.
-- L1-12: 2000 kcal = 8,37 · 10^6 J → 10^7 J; exactly one option is correct, the others and their feedback are unchanged.
-- Periaate: 0,85 MJ and 1200 kJ are "not in the same unit" is right; the earlier "not of the same size class" was wrong (850 kJ and 1200 kJ).
-- Hash 43b40d7da8c78d50 at the start and at the end.
+- Delta judged: the mistake hints of nine tasks, the L2-05 task text, `exact` on L3-01 and two solution lines.
+- Every wrong value recomputed from the task data with the mistake its hint describes; all agree (0,44; 5; 4800; 802,2; 4,5; 4,045; 1,65085; 5; 5138,89 and 1944,44).
+- L2-05: the new sentence defines E_100 as the table uses it; 1610 kJ : 220 kJ/km = 7,3 km.
+- L3-01: 790 : 140 = 5,64, so at least 6; `exact` fits a whole-number count.
+- L3-02: 230 TJ goes to the sea; the hints separate 370 TJ and 140 TJ correctly.
+- solutions.md: 1000 · 1000 J = 1 000 000 J is right (the old line had kJ); the reworded light sentence is right.
+- No wrong value is inside its answer's tolerance, and no two of one task overlap.
+- Hash the same at the start and at the end. The built page was not opened.

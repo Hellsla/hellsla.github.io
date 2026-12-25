@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1f73c08e0f2b63a1
+CONTENT-HASH: acf17ad6aa892ec0
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json, reasoning option "vuoden sekunneilla 3,2·10^7 s" — slightly clipped — "vuoden sekuntimäärällä".
+- none
 
 ## Checked
-- 390 px: the reasoning fieldset with all four reworded options (two commits, feedback open), formulas and units wrap without overflow.
-- 390 px: the reworded task text ("Suuren asunnon") and the two reworded loss feedbacks.
-- contact-1 (page layout).
+- Delta diff of exercises.json: added mistake hints, hidden until that wrong value is typed, so not in the standard captures.
+- Own 390 px capture of 7-3 with the 104,167 hint triggered: $100\,\%$ renders in KaTeX.
+- open-exercises-L3-1280-3, -4 (solutions, chains).
+- The new 20 % wording of L3-04 and its solution judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
