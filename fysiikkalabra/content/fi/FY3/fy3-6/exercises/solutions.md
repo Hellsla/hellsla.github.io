@@ -146,10 +146,10 @@ $$
 **Järkevyys:** Veden lämpökapasiteetti on noin 7,5-kertainen kauhan lämpökapasiteettiin verrattuna, joten kauha jäähtyy noin $68\,\text{K}$ mutta vesi lämpenee vain noin $9\,\text{K}$. Lämpötilojen keskiarvo $56{,}5\,{}^\circ\text{C}$ olisi väärin.
 
 ## fy3-6-L2-05
-**Annettu:** $m = 0{,}50\,\text{kg}$, $P = 100\,\text{W}$; suoran päät $(0\,\text{s};\ 20{,}0\,{}^\circ\text{C})$ ja $(300\,\text{s};\ 34{,}5\,{}^\circ\text{C})$; kaikki vastuksen energia siirtyy nesteeseen
+**Annettu:** $m = 0{,}50\,\text{kg}$, $P = 100\,\text{W}$; suoran päät $(0\,\text{s};\ 20{,}0\,{}^\circ\text{C})$ ja $(300\,\text{s};\ 34{,}2\,{}^\circ\text{C})$; kaikki vastuksen energia siirtyy nesteeseen
 **Kysytty:** nesteen ominaislämpökapasiteetti $c$ yksikössä $\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Periaate:** Vakioteholla nesteeseen siirtyvä lämpömäärä on $Q = P t$. Kun olomuoto ei muutu, $Q = c m \Delta T$, joten $P t = c m \Delta T$.
-**Kuvaajan lukeminen:** Pisteet ovat suoran lomassa: suora antaa ajalla $120\,\text{s}$ arvon $25{,}8\,{}^\circ\text{C}$ ja ajalla $240\,\text{s}$ arvon $31{,}6\,{}^\circ\text{C}$, kuten taulukossa. Suoran päät antavat lämpötilan muutoksen $\Delta T = 34{,}5\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 14{,}5\,\text{K}$ ajassa $\Delta t = 300\,\text{s}$, joten kulmakerroin on $\dfrac{\Delta T}{\Delta t} = \dfrac{14{,}5\,\text{K}}{300\,\text{s}} = 0{,}04833\,\tfrac{\text{K}}{\text{s}}$.
+**Kuvaajan lukeminen:** Pisteet ovat suoran lomassa: suora antaa ajalla $120\,\text{s}$ arvon $25{,}7\,{}^\circ\text{C}$ ja ajalla $240\,\text{s}$ arvon $31{,}4\,{}^\circ\text{C}$, ja taulukossa ovat $25{,}6\,{}^\circ\text{C}$ ja $31{,}3\,{}^\circ\text{C}$. Suoran päät antavat lämpötilan muutoksen $\Delta T = 34{,}2\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 14{,}2\,\text{K}$ ajassa $\Delta t = 300\,\text{s}$, joten kulmakerroin on $\dfrac{\Delta T}{\Delta t} = \dfrac{14{,}2\,\text{K}}{300\,\text{s}} = 0{,}04733\,\tfrac{\text{K}}{\text{s}}$.
 **Kaava:** $$\begin{aligned} E &= P \Delta t \\
 Q &= c m \Delta T \\
 Q &= E \\
@@ -159,13 +159,13 @@ c &= \dfrac{P \Delta t}{m \Delta T} \\
 \end{aligned}
 $$
 **Muunnokset:** Teho $100\,\text{W} = 100\,\tfrac{\text{J}}{\text{s}}$ ja aika sekunteina ovat SI-yksiköissä, joten muunnoksia ei tarvita. Lämpötilan muutos on sama celsiusasteina ja kelvineinä.
-**Sijoitus:** $c = \dfrac{100\,\tfrac{\text{J}}{\text{s}}}{0{,}50\,\text{kg} \cdot 0{,}04833\,\tfrac{\text{K}}{\text{s}}} = 4138\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
-**Vastaus:** $4100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, kaksi merkitsevää numeroa kuten massassa $0{,}50\,\text{kg}$.
+**Sijoitus:** $c = \dfrac{100\,\tfrac{\text{J}}{\text{s}}}{0{,}50\,\text{kg} \cdot 0{,}04733\,\tfrac{\text{K}}{\text{s}}} = 4225\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
+**Vastaus:** $4200\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, kaksi merkitsevää numeroa kuten massassa $0{,}50\,\text{kg}$.
 
 b) Neste on vettä, koska taulukon arvo $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ poikkeaa tuloksesta vain noin $1\,\%$ eikä muiden taulukon aineiden arvo ($2100$ tai pienempi) tule lähelle.
 
 c) Lämpöhäviöitä voi pienentää kalorimetrin eristyksellä ja kannella: silloin lämpöä ei karkaa ympäristöön eikä nestettä haihdu, joten suurempi osa vastuksen energiasta nostaa nesteen lämpötilaa ja $c$ ei tule laskettua liian suureksi.
-**Järkevyys:** Energiatase: vastus antaa $100\,\text{W} \cdot 300\,\text{s} = 30\,000\,\text{J}$, ja neste vastaanottaa $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}50\,\text{kg} \cdot 14{,}5\,\text{K} = 30\,378\,\text{J}$. Luvut eroavat noin $1\,\%$, mikä on mittaushajonnan suuruinen, joten häviöt ovat tällä välillä pienet.
+**Järkevyys:** Energiatase: vastus antaa $100\,\text{W} \cdot 300\,\text{s} = 30\,000\,\text{J}$, ja neste vastaanottaa $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}50\,\text{kg} \cdot 14{,}2\,\text{K} = 29\,749\,\text{J}$. Erotus on noin $1\,\%$, joten häviöt ovat tällä välillä pienet, ja laskettu $c$ on hieman taulukkoarvoa suurempi.
 
 ## fy3-6-L2-06
 **Annettu:** kummassakin $m = 0{,}40\,\text{kg}$, sama teho $P$ ja sama aika; ajassa $120\,\text{s}$ nesteen A lämpötila nousee $20{,}0\,{}^\circ\text{C}$:sta $38{,}1\,{}^\circ\text{C}$:seen ja nesteen B $20{,}0\,{}^\circ\text{C}$:sta $29{,}0\,{}^\circ\text{C}$:seen; taulukosta veden $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
@@ -197,7 +197,7 @@ T &= \dfrac{\begin{array}{c} c_\text{k} m_\text{k} T_\text{k} \\ + c_\text{v} m_
 \end{aligned}
 $$
 **Muunnokset:** Lämpökapasiteetit ovat $c_\text{k} m_\text{k} = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}20\,\text{kg} = 77\,\tfrac{\text{J}}{\text{K}}$ ja $c_\text{v} m_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}50\,\text{kg} = 2095\,\tfrac{\text{J}}{\text{K}}$. Lämpötilat voi sijoittaa celsiusasteina, koska tulos on painotettu keskiarvo.
-**Sijoitus:** Osoittaja on $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\text{J}$ ja nimittäjä $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, joten $T = \dfrac{49\,600\,\text{J}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22{,}84\,{}^\circ\text{C}$
+**Sijoitus:** Osoittaja on $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}$ ja nimittäjä $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, joten $T = \dfrac{49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22{,}84\,{}^\circ\text{C}$
 **Vastaus:** $23\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten massassa $0{,}20\,\text{kg}$ ja lämpötilassa $20\,{}^\circ\text{C}$.
 **Järkevyys:** Tulos on alkulämpötilojen välissä ja vain noin $2{,}8\,\text{K}$ veden alkulämpötilan yläpuolella. Energiatase: kupari luovuttaa $77\,\tfrac{\text{J}}{\text{K}} \cdot 77{,}2\,\text{K} \approx 5{,}9\,\text{kJ}$ ja vesi vastaanottaa $2095\,\tfrac{\text{J}}{\text{K}} \cdot 2{,}84\,\text{K} \approx 5{,}9\,\text{kJ}$. Oppilaan $60\,{}^\circ\text{C}$ vaatisi veden vastaanottavan $2095\,\tfrac{\text{J}}{\text{K}} \cdot 40\,\text{K} = 84\,\text{kJ}$, mutta kupari voi luovuttaa enintään $77\,\tfrac{\text{J}}{\text{K}} \cdot 80\,\text{K} \approx 6\,\text{kJ}$.
 

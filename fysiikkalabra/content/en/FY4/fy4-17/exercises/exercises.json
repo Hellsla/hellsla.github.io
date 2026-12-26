@@ -277,7 +277,7 @@
     {
       "id": "fy4-17-L3-03",
       "level": 3,
-      "text": "A raft is made of eight pine logs. The volume of each log is $0.150\\,\\text{m}^3$ and its density $520\\,\\text{kg/m}^3$. The raft floats in fresh water. Draw the free-body diagram of the raft when it is just barely completely under water with its load. How large a mass can be loaded onto the raft? Answer in kilograms.",
+      "text": "A raft is made of eight pine logs. The volume of each log is $0.150\\,\\text{m}^3$ and its density $520\\,\\text{kg/m}^3$. The raft floats in fresh water. Draw the free-body diagram of the raft and the load as one body when the raft is just barely completely under water. How large a mass can be loaded onto the raft? Answer in kilograms.",
       "kind": [
         "model",
         "reasoning"

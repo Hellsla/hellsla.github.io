@@ -275,7 +275,7 @@ b)
 
 $$\begin{aligned} \Delta\theta &= \dfrac{1.0\,\text{kPa}}{0.3660\,\text{kPa}/{}^\circ\text{C}} \\ &= 2.73\,{}^\circ\text{C} \end{aligned}$$
 
-**Answer:** $-17.5\,{}^\circ\text{C}$ with an uncertainty of about $2.7\,{}^\circ\text{C}$, so the result is $-17.5 \pm 2.7\,{}^\circ\text{C}$. The limiting piece of data is the pressure difference $94.0 - 100.4 = -6.4\,\text{kPa}$ (two figures), so in its simplest form the result is $-17 \pm 3\,{}^\circ\text{C}$; the decimal is given so that the result matches the value in the answer field.
+**Answer:** $-17.5\,{}^\circ\text{C}$ with an uncertainty of about $2.7\,{}^\circ\text{C}$, so the result is $-17.5 \pm 2.7\,{}^\circ\text{C}$. The limiting piece of data is the pressure difference $94.0 - 100.4 = -6.4\,\text{kPa}$ (two figures), so in its simplest form the result is $-17 \pm 3\,{}^\circ\text{C}$; the decimal is given when the uncertainty is also stated to a tenth of a degree ($2.7\,{}^\circ\text{C}$).
 **Model answer (c):** The temperature of the freezer is outside the calibrated range $0\ldots 100\,{}^\circ\text{C}$, so the line is extended beyond the measured range and the result is extrapolation, which assumes that the pressure stays linear.
 
 The extension is, however, only about $17.5\,{}^\circ\text{C}$ long, whereas in determining absolute zero the line is extended over $270\,{}^\circ\text{C}$. The uncertainty of the slope of the calibration line affects the result only over the length of the extension, so its effect is only a fraction of a degree.
@@ -320,7 +320,7 @@ The kelvin scale starts at absolute zero, so there is no negative kelvin tempera
 **Principle:** In a rigid closed container the amount of gas and the volume stay the same, so the pressure depends only on the temperature. The points are almost on a straight line, so the line can be continued outside the measured range, that is, extrapolated, until the pressure is zero.
 **Reading the graph:** The first point is at a crossing of the grid, $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$. The last point is slightly above the $100\,\text{kPa}$ line, at $102.5\,\text{kPa}$, at the temperature $100\,{}^\circ\text{C}$. From these two points the slope of the line is calculated.
 
-The horizontal axis of the graph does not reach the zero-pressure point, so the zero point cannot be read from the graph but is calculated from the slope. The calculated value is accepted within a $5\,\%$ tolerance.
+The horizontal axis of the graph does not reach the zero-pressure point, so the zero point cannot be read from the graph but is calculated from the slope. The calculated value is accepted within an $8\,\%$ tolerance.
 **Formula:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \end{aligned}$$
 **Conversions:** No conversions are needed: the pressures are in kilopascals and the temperatures in degrees Celsius.
 **Substitution:** $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, and $\theta_0 = 0\,{}^\circ\text{C} - \dfrac{75\,\text{kPa}}{0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -272.7\,{}^\circ\text{C}$

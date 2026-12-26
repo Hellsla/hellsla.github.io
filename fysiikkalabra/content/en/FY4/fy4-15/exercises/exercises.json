@@ -95,7 +95,7 @@
       "lookup": "MAFY",
       "answer": 1117.4223,
       "unit": "kW",
-      "tolerance": 0.04,
+      "tolerance": 0.02,
       "hints": [
         "The density is in the MAFY table *Tiheyksiä: Kaasujen tiheyksiä* (Densities: densities of gases)."
       ]

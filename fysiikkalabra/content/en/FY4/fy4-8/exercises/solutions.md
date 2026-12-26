@@ -157,7 +157,7 @@ The frictional force points against the motion all the way, so the work of frict
 The height difference belongs to the work of the weight, that is the change in potential energy, not to the work of friction.
 **Model answer:** The student has multiplied the frictional force by the height difference between the ends of the plank, although the work of friction needs the distance the box travels along the plank.
 
-The frictional force acts along the whole length of the plank, so the correct work is $W = -8.0\,\text{N} \cdot 5.0\,\text{m} = -40\,\text{J}$. The sign $-$ was correct, because friction opposes the motion; only the distance was wrong. The student's result $-12\,\text{J}$ is too small.
+The frictional force acts along the whole length of the plank, so the correct work is $W = -8.0\,\text{N} \cdot 5.0\,\text{m} = -40\,\text{J}$. The sign $-$ was correct, because friction opposes the motion; only the distance was wrong. The student's result $-12\,\text{J}$ is too small in absolute value.
 
 ## fy4-8-L2-05
 **Given:** the height $h$ of the bob from the lowest point and the speed $v$ at the lowest point in six measurements of the table; initial speed $0$; friction and air resistance are ignored

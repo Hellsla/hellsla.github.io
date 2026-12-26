@@ -75,14 +75,14 @@ In the vertical direction the weight and the normal force of the road cancel eac
 
 The weight $\overline{G}$ from the centre down and the normal force of the road $\overline{N}$ from the bottom surface up, equally long.
 
-The friction force of the road $\overline{F}$ from the bottom surface of the driving wheel forward, the air resistance $\overline{F}_\text{v}$ and the rolling resistance $\overline{F}_\text{r}$ backward.
+The friction force of the road $\overline{F}$ from the bottom surface of the driving wheel forward, the air resistance $\overline{F}_\text{v}$ from the front backward, ending at the front surface, and the rolling resistance $\overline{F}_\text{r}$ from the bottom surface backward.
 ```voimakuvio
 pinta 0
 G 784,8
 N 784,8
 F 24 oikea kitka
-F_v 18 vasen
-F_r 6,0 vasen
+F_v 18 vasen työntö @oikea
+F_r 6,0 vasen kitka
 a 0
 ```
 **Formula:** $\Sigma F = ma$ and $a = 0$, so $\Sigma F = 0$. With forwards as positive, $\Sigma F = F - F_\text{v} - F_\text{r} = 0$ and $F = F_\text{v} + F_\text{r}$
@@ -144,13 +144,13 @@ v ylös
 **Given:** $m = 1200\,\text{kg}$, air resistance $F_\text{v} = 450\,\text{N}$, rolling resistance $F_\text{r} = 180\,\text{N}$, the engine is not driving; speed $100\,\text{km/h}$ (not needed)
 **Find:** the deceleration, that is the magnitude of the acceleration $a$, in $\text{m/s}^2$
 **Principle:** When the engine no longer drives, there is no force forward. In the horizontal direction only the resistive forces backward remain, and by Newton's second law they give the car an acceleration backward. Right after the clutch is pressed the air resistance is the same as before, because the speed has not yet had time to change.
-**Free-body diagram:** The car as a rectangle, positive direction in the direction of motion. The weight $\overline{G}$ from the centre down and the normal force of the road $\overline{N}$ from the bottom surface up, equally long. The air resistance $\overline{F}_\text{v}$ and the rolling resistance $\overline{F}_\text{r}$ backward. There is no force forward.
+**Free-body diagram:** The car as a rectangle, positive direction in the direction of motion. The weight $\overline{G}$ from the centre down and the normal force of the road $\overline{N}$ from the bottom surface up, equally long. The air resistance $\overline{F}_\text{v}$ from the front backward, ending at the front surface, and the rolling resistance $\overline{F}_\text{r}$ from the bottom surface backward. There is no force forward.
 ```voimakuvio
 pinta 0
 G 11772
 N 11772
-F_v 450 vasen
-F_r 180 vasen
+F_v 450 vasen työntö @oikea
+F_r 180 vasen kitka
 a vasen
 ```
 **Formula:** $\Sigma F = ma$ and $\Sigma F = -F_\text{v} - F_\text{r}$ (positive direction forwards), so $-F_\text{v} - F_\text{r} = ma$ and $a = -\dfrac{F_\text{v} + F_\text{r}}{m}$

@@ -168,7 +168,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Taulukossa on $1{,}000\\,\\text{kg}$ veden tilavuus eri lämpötiloissa. Tilavuus on annettu kuudella merkitsevällä numerolla, koska muutokset ovat pieniä.\n\na) Missä taulukon lämpötilassa vesi vie vähiten tilaa? Mitä se kertoo veden tiheydestä siinä lämpötilassa?\n\nb) Laske veden tilavuuden lämpötilakerroin $\\gamma$ lämpötilavälillä $4\\,{}^\\circ\\text{C} \\ldots 10\\,{}^\\circ\\text{C}$ yksikössä $10^{-6}\\,\\tfrac{1}{\\text{K}}$. Käytä alkutilavuutena tilavuutta lämpötilassa $4\\,{}^\\circ\\text{C}$.\n\nc) Vertaa tulosta arvoon $\\gamma = 210 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$, joka pätee lämpötilassa $20\\,{}^\\circ\\text{C}$. Selitä, miksi vesi poikkeaa muista nesteistä lämpötilavälillä $0\\,{}^\\circ\\text{C} \\ldots 4\\,{}^\\circ\\text{C}$. Selitä myös, miksi syvän järven pohjalla veden lämpötila on talvella noin $4\\,{}^\\circ\\text{C}$.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Taulukossa on $1{,}000\\,\\text{kg}$ veden tilavuus eri lämpötiloissa. Tilavuus on annettu kuudella merkitsevällä numerolla, koska muutokset ovat pieniä.\n\na) Missä taulukon lämpötilassa vesi vie vähiten tilaa? Mitä se kertoo veden tiheydestä siinä lämpötilassa?\n\nb) Laske veden tilavuuden lämpötilakerroin $\\gamma$ lämpötilavälillä $4\\,{}^\\circ\\text{C} \\ldots 10\\,{}^\\circ\\text{C}$ yksikössä $10^{-6}\\,\\tfrac{1}{\\text{K}}$. Käytä alkutilavuutena tilavuutta lämpötilassa $4\\,{}^\\circ\\text{C}$.\n\nc) Vertaa tulosta arvoon $\\gamma = 210 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$, joka pätee lämpötilassa $20\\,{}^\\circ\\text{C}$. Selitä, miten vesi poikkeaa muista nesteistä lämpötilavälillä $0\\,{}^\\circ\\text{C} \\ldots 4\\,{}^\\circ\\text{C}$. Selitä myös, miksi syvän järven pohjalla veden lämpötila on talvella noin $4\\,{}^\\circ\\text{C}$.\n\nVastauskenttään tulee kohdan b) tulos.",
       "answer": 45,
       "unit": "10⁻⁶ 1/K",
       "tolerance": 0.04,
@@ -335,7 +335,7 @@
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, jos $\\Delta T$ jää pois: $\\alpha l_0 = 0{,}012\\,\\text{m}$. Muutos on verrannollinen myös lämpötilan muutokseen."
+          "feedback": "Tämä syntyy, jos $\\Delta T$ jää pois: $\\alpha l_0 = 0{,}012\\,\\tfrac{\\text{m}}{\\text{K}}$. Se on pidennys yhtä kelviniä kohti. Muutos on verrannollinen myös lämpötilan muutokseen."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",

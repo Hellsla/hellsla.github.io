@@ -109,7 +109,7 @@ From these two points the slope of the line is calculated, and the line is conti
 **Formula:** $k = \dfrac{p_2 - p_1}{\theta_2 - \theta_1}$ and $p = p_1 + k(\theta - \theta_1)$
 **Conversions:** No conversions are needed: the pressures are in kilopascals, and the temperature differences are the same in degrees Celsius and in kelvins.
 **Substitution:** $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, and $$\begin{aligned} p &= 75\,\text{kPa} \\ &+ 0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot (-100 - 0)\,{}^\circ\text{C} \\ &= 75\,\text{kPa} - 27.5\,\text{kPa} \\ &= 47.5\,\text{kPa} \end{aligned}$$
-**Answer:** $p \approx 48\,\text{kPa}$, two significant figures, because the pressure difference $27.5\,\text{kPa}$ read from the graph is a three-figure value but the reading accuracy is about $1\,\text{kPa}$.
+**Answer:** $p \approx 48\,\text{kPa}$, two significant figures, because the pressure difference $27.5\,\text{kPa}$ read from the graph is a three-figure value but the reading accuracy is about $2\,\text{kPa}$.
 **Reasonableness:** The temperature is below the measured range, so the pressure must be lower than the lowest measured value, $75\,\text{kPa}$, but clearly above zero. An independent check: if the pressure is proportional to the temperature in kelvins, $p \approx 75\,\text{kPa} \cdot \dfrac{173.15\,\text{K}}{273.15\,\text{K}} = 47.5\,\text{kPa}$, which is the same.
 
 ## fy3-3-L2-04
@@ -212,7 +212,7 @@ T_2 &= \dfrac{T_1}{2} \\
 
 ## fy3-3-L3-04
 **Given:** the readings of five measurements (example data): ear thermometer $36.9$, $37.1$, $36.8$, $37.0$, $37.2$; forehead thermometer $36.2$, $36.7$, $36.0$, $36.5$, $36.6$; mouth thermometer (reference) $37.0$, $37.0$, $37.1$, $36.9$, $37.0$, all in degrees Celsius; fever limit $37.5\,{}^\circ\text{C}$ and a mouth measurement of $37.6\,{}^\circ\text{C}$
-**Find:** the difference between the mean of the forehead thermometer and the reference method, $\Delta\theta = \theta_\text{mouth,avg} - \theta_\text{forehead,avg}$, in kelvins (part b)
+**Find:** how much lower the mean of the forehead thermometer is than the mean of the reference method, $\Delta\theta = \theta_\text{mouth,avg} - \theta_\text{forehead,avg}$, in kelvins (part b)
 **Principle:** The mean is calculated from the repeated measurements. The difference to the reference method shows the direction and size of the error of the method, and the spread of the readings shows the order of magnitude of the random variation.
 
 If the difference is larger than the spread and all the readings deviate in the same direction, the error is systematic. A simple estimate of the spread is half of the range.
@@ -319,5 +319,5 @@ Check: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, so $c\,T$ is 
 \end{aligned}$$
 **Conversions:** No conversions are needed: the pressure is in kilopascals and the temperature in degrees Celsius.
 **Substitution:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0.275\,\text{kPa}/{}^\circ\text{C}} = 90.9\,{}^\circ\text{C}$
-**Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about one kilopascal. Because of the reading error, a value within $5\,\%$, $87$ to $95\,{}^\circ\text{C}$, is accepted.
+**Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about two kilopascals. Because of the reading error, a value within $8\,\%$, $84$ to $98\,{}^\circ\text{C}$, is accepted.
 **Reasonableness:** The pressure $100\,\text{kPa}$ lies between the points $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ and $(100\,{}^\circ\text{C};\ 102.5\,\text{kPa})$, closer to the latter, so the temperature must be between $75$ and $100\,{}^\circ\text{C}$, nearer the upper end. Check: $$\begin{aligned} &75\,\text{kPa} + 0.275\,\text{kPa}/{}^\circ\text{C} \cdot 90.9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.

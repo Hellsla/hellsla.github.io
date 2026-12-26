@@ -483,7 +483,7 @@
     "reasoning"
    ],
    "text": "Opiskelija kuvasi videolle koripallon, jonka massa on $0{,}60\\,\\text{kg}$. Pallo irrotettiin levosta. Se putosi lattiaan, kimposi ja nousi ylimpään kohtaansa. Videoanalyysin ajat ovat taulukossa, joka on esimerkkiaineisto. Ilmanvastus jätetään huomiotta. Ilmassa pallon kiihtyvyys on putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Laske pallon nopeus juuri ennen lattiaan osumista ja heti kimpoamisen jälkeen. Valitse positiiviseksi suunnaksi ylös.\n\nb) Laske lattian palloon kohdistama keskimääräinen voima. Muista, että kosketuksen aikana palloon vaikuttaa lattian voiman lisäksi paino.\n\nc) Laske vertailuksi lattian keskimääräinen voima, jos pallo osuisi lattiaan samalla nopeudella mutta jäisi lattialle ja pysähtyisi samassa ajassa. Selitä lyhyesti, miksi kimpoavan pallon voima on suurempi.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
-   "answer": 447.34,
+   "answer": 270.76,
    "unit": "N",
    "tolerance": 0.02,
    "data": {
@@ -503,11 +503,11 @@
      ],
      [
       "Pallo lähtee lattiasta",
-      "0.512"
+      "0.520"
      ],
      [
       "Pallo on ylimmässä kohdassa",
-      "0.912"
+      "0.920"
      ]
     ]
    }
