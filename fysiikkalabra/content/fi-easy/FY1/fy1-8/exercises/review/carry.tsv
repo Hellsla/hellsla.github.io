@@ -31,3 +31,6 @@ date	reviewer	from	to	base	categories
 2026-12-24	pedagogy	3e12dfb60be5676a	32b980846b85b72f	454c0c1536c5	teacher-text
 2026-12-24	visual	e3af0eb1893916e1	32b980846b85b72f	49016453952d	answers,teacher-text
 2026-12-25	visual	69a903dcb2a9a0aa	6d06eeab04bc0a7a	f0c4af40aaf1	answers
+2026-12-26	science	9967a208e0e631d9	be597f76345c4136	-	translation-of-passed
+2026-12-26	pedagogy	6d06eeab04bc0a7a	be597f76345c4136	4171f95f6070	teacher-figure
+2026-12-26	visual	69a903dcb2a9a0aa	be597f76345c4136	f0c4af40aaf1	answers,teacher-figure
