@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9118936eab94cac0
+CONTENT-HASH: ddd0f17136a77dc3
+
+Round: 1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta, mammography Järkevyys: "käy läpi noin kolme puoliintumista enemmän" removes the old "kolme kertaa enemmän" ambiguity.
-- The step follows from the stated counts: $3{,}7 - 0{,}56$ is about 3, and $2^3 = 8$ agrees with the answer of about $8{,}9$.
+- Delta, L2-08 and L2-09: the wider tolerances (±0,18 cm; ±16 min) fit the stated reading precision of the graphs and do not admit a listed mistake value.
+- Delta, mammography count-rate solution: the recalculated intermediate values lead to the same 12,11 mm.
+- Delta, FDG answer: two significant figures, justified by the reading precision, can be followed.
+- Hash identical at start and end.

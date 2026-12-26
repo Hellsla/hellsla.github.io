@@ -421,7 +421,7 @@ $$
 
 **Conversions:** Not needed: the thicknesses are in millimetres, and the ratio of the count rates is a pure number.
 
-**Substitution:** b) $d_{1/2} = \dfrac{20.0\,\text{mm} \cdot 0.69315}{\ln (1006 : 221)} = \dfrac{13.863\,\text{mm}}{1.5157} = 9.147\,\text{mm}$. c) $d_x = 9.147\,\text{mm} \cdot \dfrac{\ln (1006 : 402)}{0.69315} = 9.147\,\text{mm} \cdot \dfrac{0.9174}{0.69315} = 9.147\,\text{mm} \cdot 1.3236 = 12.11\,\text{mm}$
+**Substitution:** b) $d_{1/2} = \dfrac{20.0\,\text{mm} \cdot 0.69315}{\ln (1006 : 221)} = \dfrac{13.863\,\text{mm}}{1.5156} = 9.147\,\text{mm}$. c) $d_x = 9.147\,\text{mm} \cdot \dfrac{\ln (1006 : 402)}{0.69315} = 9.147\,\text{mm} \cdot \dfrac{0.9173}{0.69315} = 9.147\,\text{mm} \cdot 1.3234 = 12.11\,\text{mm}$
 
 **Answer:** c) $12\,\text{mm}$, two significant figures, because the half-value thickness $d_{1/2}$ has been determined from a calibration in which the random variation of the measurements limits the precision to about two figures (ratios $0.68 \pm 0.01$). In part b) the half-value thickness of aluminium is $9.1\,\text{mm}$.
 
@@ -501,6 +501,6 @@ $$
 \end{aligned}
 $$
 
-**Answer:** b) $t = 330\,\text{min}$, that is $5.5\,\text{h}$, three significant figures like the half-life read from the graph. In part c) the curve is at $60\,\text{MBq}$ at $t = 330\,\text{min}$ (three half-lives: $480 \to 240 \to 120 \to 60$), so the results agree.
+**Answer:** b) $t \approx 330\,\text{min}$, that is about $5.5\,\text{h}$, two significant figures, because the half-life is read to about $5\,\text{min}$. In part c) the curve is at $60\,\text{MBq}$ at $t = 330\,\text{min}$ (three half-lives: $480 \to 240 \to 120 \to 60$), so the results agree.
 
 **Reasonableness:** The activity falls to the ratio $60 : 480 = 1 : 8 = \left(\tfrac{1}{2}\right)^3$, so three half-lives are needed. The time $330\,\text{min}$ is three times $110\,\text{min}$.

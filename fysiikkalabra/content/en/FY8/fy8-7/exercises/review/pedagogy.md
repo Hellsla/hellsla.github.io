@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f8948f13d53df236
-
-Round: 2
+CONTENT-HASH: 358cc6bead871f4d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: tolerance 0.027 accepts about 1.806–1.905 J (1.86 and 1.9 J pass) and rejects 1.8 J, which now agrees with the solution's statement that 1.8 J is not enough.
+- Delta review of the changed lines only; no captures opened (plain prose changes).
+- Correct-option feedback now compares the upper and lower laser levels, matching the option text and the lesson condition N2 > N1; it repairs the earlier "ground state" wording, which is wrong for a four-level laser.
+- No answer disclosed early and the task demand is unchanged.

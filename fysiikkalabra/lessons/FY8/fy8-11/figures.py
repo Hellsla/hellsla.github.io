@@ -35,7 +35,7 @@ semf = LA.semf                                       # the smooth trend of E_B/A
 
 
 NAMED = [("H-2", r"{}^{2}\text{H}", "start", 10, 0), ("He-4", r"{}^{4}\text{He}", "start", 10, 28),
-         ("C-12", r"{}^{12}\text{C}", "start", 10, -24), ("Fe-56", r"{}^{56}\text{Fe}", "middle", 0, -28),
+         ("C-12", r"{}^{12}\text{C}", "start", 18, 12), ("Fe-56", r"{}^{56}\text{Fe}", "middle", 0, -28),
          ("Kr-92", r"{}^{92}\text{Kr}", "middle", 0, 30), ("Ba-141", r"{}^{141}\text{Ba}", "middle", 0, 30),
          ("U-235", r"{}^{235}\text{U}", "end", -10, -26)]
 

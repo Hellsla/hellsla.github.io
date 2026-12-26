@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7666c70fc572cab8
+CONTENT-HASH: dbb974f2247c97bf
 
 ## Blocking
 
 ## Polish
+- exercises.json (L3-06, table caption) — "orders of magnitude from the attenuation coefficients" undersells the data, which are the XCOM shares rounded to a whole per cent — "calculated from the attenuation coefficients of the NIST XCOM database".
 
 ## Checked
-- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
-- Microwave photon recomputed: 1.6234·10⁻²⁴ J, 1.0134·10⁻⁵ eV, ratio 1.243·10⁶. The claim now concerns one photon and a water molecule, and "in this model" gives the condition that photons do not combine their energies: right and the same as in the lesson.
-- "The radiation heats matter, when the energy of the photons is transferred to the motion of the molecules": right wording.
-- Pulse count: √48.4 / 48.4 = 14.37 %, divided by 3.162 gives 4.5 %, the same as 22/484.
-- answers.py run: every numeric answer within its tolerance, and the same key as in the Finnish set.
+- Round: 1.
+- Delta review: the table rows of L3-06 and the changed lines of L2-08, L2-09 and L3-06 judged; unchanged tasks stand on the earlier PASS.
+- L3-06, shares recomputed from NIST XCOM queried now, coherent scattering left out. Water 0.05 MeV: 13.1 / 86.9 / 0 %; water 5 MeV: 0 / 91.6 / 8.4 %; lead 0.05 MeV: 98.7 / 1.3 / 0 %; lead 5 MeV: 3.0 / 46.4 / 50.6 %. The new rows are right and each adds up to 100.
+- The solution reads the same 87 % as the table; the most likely interaction in all four situations is unchanged.
+- L2-08: 14.48 µeV; ionization energy "of the order of 10 eV" now agrees with the task text.
+- L2-09: 800 · (1/2)^2.5 = 141.4 per minute, so 140 min⁻¹ with two figures; the unit equals the task's, and 140 is inside the 2 % tolerance.
+- Hash the same at start and end.

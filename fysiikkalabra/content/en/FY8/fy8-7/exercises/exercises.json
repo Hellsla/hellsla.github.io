@@ -97,7 +97,7 @@
         },
         {
           "text": "There are more atoms on the upper laser level than on the lower, so more stimulated emissions than absorptions take place.",
-          "feedback": "Correct: when $N_2 > N_1$, an incoming photon hits an excited atom more often than an atom in the ground state. Then more photons are produced than are absorbed, and the light is amplified.",
+          "feedback": "Correct: when $N_2 > N_1$, an incoming photon hits an atom on the upper laser level more often than an atom on the lower one. Then more photons are produced than are absorbed, and the light is amplified.",
           "correct": true
         },
         {
