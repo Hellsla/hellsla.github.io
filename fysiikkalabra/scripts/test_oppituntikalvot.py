@@ -131,6 +131,23 @@ def bilingual_static(p):
     check(f"{name} en-fi: the key terms are marked", page.count('class="key-term"') >= 4, page.count('class="key-term"'))
 
 
+def bilingual_exceptions():
+    """The two exceptions of kalvot_enfi.json (116.3), on a slide of two lines: "same" accepts a place only while the
+    sources still differ there, and a null drops the Finnish block that holds the line."""
+    def deck(left): return {"id": "koe", "title": "Koe", "slides": [{"id": "a", "type": "teoria", "title": "T", "left": left}]}
+    en = [{"p": "Because $F = ma$."}]
+    fi = [{"p": "Koska:"}, {"math": "F = ma"}]
+    def built(a, b, own):
+        try: return parit.merge(deck(a), deck(b), {"slides": {"a": own}} if own else {"slides": {}}, lambda s, l: "")
+        except ValueError as e: return str(e)
+    check("en-fi: a formula on a line of its own does not pair by itself", "do not pair" in str(built(en, fi, {})))
+    drop = {"F = ma": None, "Koska:": "Koska niin."}
+    check("en-fi: dropping it is not enough while the formulas differ", "do not pair" in str(built(en, fi, {"fi": drop})))
+    got = built(en, fi, {"fi": drop, "same": {"left 1": "the formula is in the English sentence"}})
+    check("en-fi: a dropped block and an accepted difference pair", not isinstance(got, str) and got["slides"][0]["left"][0]["p"].fi == "Koska niin.", got)
+    check("en-fi: an accepted difference that is gone is an error", "no longer differ" in str(built(en, en, {"same": {"left 1": "x"}})))
+
+
 def bilingual_browser(b, base, name):
     """The three pages of one chapter side by side: the same steps and pictures, and the switch keeps the place."""
     urls = {m: f"{base}/kalvot/{name}{'' if m == 'fi' else '-' + m}.html" for m in ok.MODES}
@@ -193,6 +210,7 @@ def main():
 def together():
     """What is checked of all decks together, without a browser."""
     english()
+    bilingual_exceptions()
     linked = [f.relative_to(ROOT).as_posix() for d in ("templates", "content", "assets/shared/esitykset") for f in (ROOT / d).rglob("*")
               if f.suffix in (".html", ".js", ".md") and f.is_file() and "vendor" not in f.parts and re.search(r"""["'(/]kalvot/[a-z]+\d*-\d+""", f.read_text(errors="ignore"))]
     check("no page or the presentations' catalogue links a deck", not linked, linked[:3])
