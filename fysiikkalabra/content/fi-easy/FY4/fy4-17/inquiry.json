@@ -9,7 +9,7 @@
   "prior": [
     "Paine kasvaa nesteessä syvyyden mukana: $p = p_0 + \\rho g h$ (luku *Paine ja hydrostaattinen paine*)",
     "Kappaleen massa $m = \\rho V$ (luku *Tiheys*)",
-    "Kun kappale on levossa, siihen vaikuttavat voimat kumoavat toisensa eli ovat yhtä suuret ja vastakkaiset. Paino on $G = mg$ (luku *Paino, kitka ja kalteva taso*)"
+    "Kun kappale on levossa, siihen vaikuttavat voimat kumoavat toisensa eli kokonaisvoima on nolla. Paino on $G = mg$ (luku *Paino, kitka ja kalteva taso*)"
   ],
   "activities": [
     {

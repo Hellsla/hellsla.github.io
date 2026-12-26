@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 94363f4067335893
+CONTENT-HASH: d61aa01846a18e69
 
 ## Blocking
 
 ## Polish
-- inquiry.json:530 (siirto) — 282 kg holds when the load itself displaces no water — add "Kuorma on veden pinnan yläpuolella".
-- inquiry.json:37 — "alapinnan päällä on enemmän vettä … korkeampi vesipatsas": the cube, not only water, is above its bottom face; the conclusion is right — keep only "Alapinta on syvemmällä, joten siellä paine on suurempi".
-- lesson.md:98 — "Se riippuu siitä, kuinka suuren tilavuuden kappale syrjäyttää" leaves out the liquid's density, which the formula and experiment 4 have — add "ja nesteen tiheydestä".
-- lesson.md:101, 340 — "Jos noste on painoa pienempi, kappale uppoaa" is about a fully submerged body; a partly submerged one may sink only until it floats — add "kokonaan veden alla oleva".
-- exit-ticket.json:7 — the balloon's weight must include the gas inside — "pallon ja sen sisällä olevan kaasun paino".
+- inquiry.json (`siirto`, prompt) — 282 kg holds when the load itself displaces no water — add "Kuorma on veden pinnan yläpuolella".
+- inquiry.json (`kertaus`, second option's feedback) — "alapinnan päällä on enemmän vettä … korkeampi vesipatsas": directly above the bottom face is the cube; the conclusion is right — keep only "Alapinta on syvemmällä, joten siellä paine on suurempi".
+- inquiry.json (`simulaatio`, howto) — "Lue ne siksi, kun kuutio on asettunut" does not say when to read — "Lue ne vasta, kun kuutio on asettunut".
+- lesson.md (Arkhimedeen laki, last sentence) — "Se riippuu siitä, kuinka suuren tilavuuden kappale syrjäyttää" leaves out the liquid's density, which the formula and experiment 4 show — add "ja nesteen tiheydestä".
+- exit-ticket.json (question 2) — the balloon's weight includes the gas inside — "pallon ja sen sisällä olevan kaasun paino".
 
 ## Checked
-- The previous blocking item ("SI-yksiköissä eli perusyksiköissä") is corrected.
-- Worked example (0,640; 6,40 cm), siirto (282 kg), check-2 (320 cm³), check-3 (T = 1,67 N), the person in air and the iceberg share recomputed with own formulas: they agree.
-- sim.js run in a browser at the settings of experiments 1–4: G, F_noste, F_p, N, V_syrj and the share equal the numbers in the feedback and model answers.
-- A release from 30 cm in mercury and 2,0 dm³ steel in water settle at the right share and N = G − F_noste.
-- Shortened arrows (steel in water and in mercury at rest): F_noste + N equals G as drawn, G = F_noste when floating, break marks shown and explained in the Käyttöohje; no text now claims one common scale.
-- Each experiment varies one parameter and locks the others; every measured key exists in simState.
+- Hash the same at the start and the end.
+- Previous Blocking item: `prior` item 3 now says "kumoavat toisensa eli kokonaisvoima on nolla", true for any number of forces; the only "yhtä suuret ja vastakkaiset" left in the lesson text is about the side forces on the cube, where it is right.
+- Recomputed with own formulas: worked example (0,640; 6,40 cm), siirto (282 kg), check-2 (320 cm³), check-3 (2,65; 0,981; 1,67 N), person in air (0,89 N; 687 N), iceberg (0,90): agree.
+- G, F_noste, F_p, N and share for all 5 materials × 3 liquids: every number in the feedback and model answers of experiments 1–4 agrees.
+- The simulation's equation of motion re-implemented and run for all materials, liquids, volumes and three release depths: every run settles before 8 s at the density ratio or on the bottom (this round no browser run; code read).
+- Experiments: one varied parameter each, measured keys exist in simState, submerged at 15 cm in experiment 1.
 - Model limits (drag, co-moving water, wide tank, no air buoyancy) are stated and match the code.
-- Figures noste, ydin, kaava and esimerkki-tulos: arrow ratios and submerged shares are to scale.
-- Check-1: one right diagram, one error in each of the others, feedback right; check-3's model diagram has T + F_noste = G to scale.
-- Buoyancy's cause, independence of depth and the F_noste = G condition agree in theory, misconceptions, summary and feedback.
+- Figures noste, ydin, kaava, esimerkki, esimerkki-tulos: arrow ratios and submerged shares to scale.
+- Check-1 captures: one right diagram, one error in each other, feedback right; check-3's equation follows from its model forces.
+- Predictions and experiment questions: exactly one correct option, distractors wrong, feedback physics right.
