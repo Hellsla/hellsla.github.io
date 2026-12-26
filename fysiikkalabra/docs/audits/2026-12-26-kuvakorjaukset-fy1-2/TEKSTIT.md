@@ -148,7 +148,7 @@ Arkki pienistä kuvamuutoksista: `arkki-4-tarkistus-p2.png`.
 | U2 | fy1-1 `scale-axis`, en | ”Earth” Auringon katkoviivan päällä | ”Earth” vasemmalle (fi ennallaan) |
 | U3 | fy2-6 `week`, kaikki | ”ydinvoima” leikkautui alareunasta | kuva 8 yksikköä korkeampi |
 | U4 | fy2-7 `grid`, en | ”transformer” kiinni piipussa | 10 yksikköä oikealle |
-| U5 | fy1-1 `interactions`, kaikki | kiertorata F-tunnuksen läpi | F nuolen alapuolelle |
+| U5 | fy1-1 `interactions`, kaikki | kiertorata F-tunnuksen läpi; + ja − sivussa ytimessä ja elektronissa (koordinaattori) | F nuolen alapuolelle; + ja − keskelle |
 | U6 | fy2-2 `ketju`, kaikki | nuolten kärjet kauran ja etupyörän päällä | nuolet 10 yksikköä lyhyempiä, peittyneet kohdat piirretty |
 | U7 | fy2-4 `grid`, kaikki | ”sähkö”-tausta peitti tulonuolen reunaa | teksti 8 yksikköä alemmas |
 | U8 | fy2-3 `bars`, kaikki | koristekatkoviiva näytti mittaviivalta | poistettu |

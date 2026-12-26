@@ -295,9 +295,9 @@ def interactions():
     # electromagnetic: a nucleus (+) and an electron (−) attract
     x, y = 12 + W + g, 12
     nx, ny = x + 92, y + 92
-    f.circle(nx, ny, 18, HOT, INK, 2); f.tex(nx, ny, r"+", "middle", WHITE, w=24)
+    f.circle(nx, ny, 18, HOT, INK, 2); f.tex(nx - 3, ny + 4, r"+", "middle", WHITE, w=24)
     ex = x + 210
-    f.circle(ex, ny, 11, COLD, INK, 2); f.tex(ex, ny, r"-", "middle", WHITE, w=20)
+    f.circle(ex, ny, 11, COLD, INK, 2); f.tex(ex - 5, ny + 4, r"-", "middle", WHITE, w=20)
     f.arrow(ex - 10, ny, ex - 52, ny, HOT, 3, 12); f.arrow(nx + 17, ny, nx + 59, ny, HOT, 3, 12)
     f.tex(nx, ny + 38, r"\text{ydin}", "middle"); f.tex(ex, ny + 36, r"\text{elektroni}", "middle")
     f.tex(x + W / 2, y + 176, r"\text{atomi pysyy koossa}", "middle")
