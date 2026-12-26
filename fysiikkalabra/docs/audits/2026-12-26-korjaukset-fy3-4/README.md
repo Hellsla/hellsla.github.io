@@ -21,7 +21,7 @@ Kuvaparit (vasen NYT, oikea UUSI; leveydet 1280 ja 390 px, deviceScaleFactor 2):
 - Epävarmoiksi merkityt havainnot (3A kohdat 3 ja 6, 3D F9, F10 ja K1, 4B kohdat 3 ja 4, 4C kohta 6).
 - Yhteisiin tiedostoihin (`scripts/fbdspec.py`) kuuluvat: 4A kohta 2 (fy4-4, tarkistuskysymyksen kiihtyvyysnuoli) ja
   4B kohta 5 (fy4-5, T_1y ja T_2y).
-- Opettajan päätettävät: englannin ilmanvastuksen ja nosteen symbolit (5-3) ja fy4-10 vuorovaikutus.
+- fy4-10 vuorovaikutus pysyy ennallaan (opettajan päätös koordinaattorin ilmoituksen mukaan, B 1111). Englannin tunnukset (5-3) on tehty, ks. alla.
 - fy3-15 sankey (K5): raportin mukaan erillistä korjausta ei tarvita.
 - fy3-16 (K3, T_ulko-laatta): renderöidyssä kuvassa ei näy vikaa.
 - fy3-13-L2-09: valinnaista lisäystä ("mahdollisimman kauas toisistaan") ei tehty.
@@ -33,3 +33,7 @@ tehtävät, ratkaisut, vihjeet, koontilaput, kalvot, rutiinit, Sovella, kuvien n
 Voimakuvioiden määrittelyt (`F_v 2100 ylös`) pysyvät ennallaan; sivu näyttää ne `figures.json`:n avaimen mukaan.
 Simulaatioiden kolme tekstiä (`lang/en.json`) on muutettu koordinaattorin pyynnöstä omassa commitissaan
 (haaran claude/en-tunnukset valmis korjaustiedosto, pull request #2164).
+
+## fy3-4 exp-1 (B 1103)
+
+Tulostetun vastauksen yksikkö vastaa nyt kysymystä ja kentän yksikköä kPa: "Paine kasvaa 9,8 kPa jokaista metriä kohti" (fi, en, fi-easy). Ratkaisun välivaiheiden Δp/Δh on edelleen kPa/m.
