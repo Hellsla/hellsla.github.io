@@ -35,12 +35,10 @@ Opettajalle: tekstimuutos tarvitaan, koska suora näkyy nyt vasta Tulos-vaiheess
 
 ## 2. Harhaanjohtavat
 
-Arkit: isommat uudelleenpiirrot NYT / UUSI `arkki-2c-isot.png`; kaikki tämän kohdan kuvat `arkki-2-harhaanjohtavat.png` ja
-`arkki-2b-simulaatio.png` (lyijy-ydin). Yhdeksäs löydös (20 kV:n johto kotiin) on kohdassa 1. Mitään ei ollut korjattu `main`issa.
+Arkit: isommat uudelleenpiirrot NYT / UUSI `arkki-2c-isot.png`; kaikki tämän kohdan kuvat `arkki-2-harhaanjohtavat.png`. Yhdeksäs löydös (20 kV:n johto kotiin) on kohdassa 1. Mitään ei ollut korjattu `main`issa.
 
 | Kuva | Mikä johti harhaan | Mitä muutettiin | Kalvot, joilla sama kuva |
 | --- | --- | --- | --- |
-| fy1-1 simulaatio, lyijy-ydin | protonit ja neutronit näyttivät olevan eri puolilla ydintä | sekaisin | simulaatiokalvosto näyttää simulaation itsensä |
 | fy1-3 `paper-stack` | katkoviivan kohta ei ollut pinon korkeus | viiva etureunan yläkulmasta, nolla pöydän pinnassa | ei |
 | fy1-4 `scatter` | poikkeama näytti katkoviivalta, ja nimi oli pisteessä, jossa poikkeamaa ei näy | yhtenäiset janat, nimi näkyvän poikkeaman viereen | ei |
 | fy1-6 `light-gates` | portit sivulta: valo ei kulkenut putoamisradan poikki, ja kappale näytti osuvan porttiin | portin puoliskot edestä, kumpikin omassa telineessään; putoamisradalla ei ole mitään; nimet porttien vieressä | ei |
@@ -84,13 +82,10 @@ Arkki: `arkki-3-pienet.png`, simulaatiot `arkki-3b-simulaatiot.png`.
 | --- | --- | --- |
 | fy1-1 `eclipse` | protuberanssi Kuun takana | — |
 | fy1-1 `object-types` | — | ”jokainen askel on kymmenkertainen koko” → ”yksi asteikkoväli tarkoittaa satakertaista kokoa” |
-| fy1-1 simulaatio, DNA ja valas | DNA oikeakätinen; vedenpinta ylemmäs | — |
 | fy1-2 `tap-bucket` | suihku vedenpintaan asti | — |
 | fy1-3 `hero` | — | ”viisarit ovat pysähtyneet hieman eri kohtiin” → ”ovat hieman eri kohdissa” |
-| fy1-3 simulaatio | pitkät asteikkoviivat lukujen kohdalle | — |
 | fy1-4 `spring-masses` | varapunnukset pöydällä | — |
 | fy1-6 `free-fall` | mittatangon luvut viivojen kohdalle (ASETTELU.tsv) | — |
-| fy1-6 simulaatio | Tauko pysäyttää tasan näytettyyn kymmenesosaan | — |
 | fy1-7 `cylinders-read` | kappale 10 ml:n kokoinen | — |
 | fy1-7 `sinker` | koho pois, siima suoraan | koho poistuu tekstistä, ”pisaranmuotoinen” → ”soikea” |
 | fy1-7 `gold-bar` | — | ”kultaharkko pöydällä, harkon mitat” → ”kultaharkko, jonka mitat” |
@@ -125,7 +120,6 @@ Arkki: `arkki-3-pienet.png`, simulaatiot `arkki-3b-simulaatiot.png`.
 
 | Löydös | Syy |
 | --- | --- |
-| fy1-1 simulaation Magellanin pilvi | vaatii uuden piirroksen |
 | fy1-2 `hero` Maa ja FY1-etusivun Saturnus | koristekuva; maalatun planeetan siirto |
 | fy1-3 `hero` kuulan paikka | haamukuvallisen kuvan uudelleenmaalaus |
 | fy1-5 `two-friends` pyöräilijä jalan | vaatii uuden pyöräilijäpiirroksen |
@@ -144,7 +138,6 @@ Arkki pienistä kuvamuutoksista: `arkki-4-tarkistus-p2.png`.
 
 | Nro | Paikka | NYT | UUSI |
 | --- | --- | --- | --- |
-| U1 (P1) | FY2-koe 2 b, fi ja fi-easy (en: Formula) | **Kaava:** $P = \dfrac{E}{t} \Rightarrow t = \dfrac{E}{P}$ | **Kaava:** kaksi tasattua riviä $P = \dfrac{E}{t}$ ja $t = \dfrac{E}{P}$ |
 | U2 | fy1-1 `scale-axis`, en | ”Earth” Auringon katkoviivan päällä | ”Earth” vasemmalle (fi ennallaan) |
 | U3 | fy2-6 `week`, kaikki | ”ydinvoima” leikkautui alareunasta | kuva 8 yksikköä korkeampi |
 | U4 | fy2-7 `grid`, en | ”transformer” kiinni piipussa | 10 yksikköä oikealle |
@@ -167,3 +160,10 @@ Ei tehty (raportin ”epävarmat”): fy2-7 `district` ”paluuvesi”; beiget l
 ennustekuvien ”heat loss” (en); akselien desimaalit (fy1-3-L1-03, fy1-8).
 FY9, ei muutettu: sama ”⇔”-katkeaminen on tiedostoissa `content/fi/FY9/pankki/fy9-voimat.json:36` ja
 `content/en/FY9/pankki/fy9-voimat.json:36`.
+
+## Siirretty pois tästä pull requestista (koordinaattorin päätös 2026-12-26)
+
+- Simulaatioiden fy1-1 (lyijy-ydin, DNA, valas, Suuri Magellanin pilvi), fy1-3 (asteikkoviivat) ja fy1-6 (Tauko)
+  muutokset: haara `claude/simulaatiot-fy1-piirto`, oma työjonon kohta ja oma katselmointikierros. `arkki-3b-simulaatiot.png`
+  näyttää myös nämä; tähän pull requestiin siitä kuuluu vain fy2-8:n lämpömittari.
+- FY2-kokeen tehtävän 2 b kaava kahdelle riville (U1, P1): työjonon kohta 117.9. Kokeen katselmoinnit pysyvät voimassa.

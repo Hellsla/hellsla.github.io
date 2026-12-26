@@ -41,3 +41,4 @@ Vain nämä; muut tekstit ja vaihtotekstit eivät muutu.
 
 - Kohta 6: kirjoja on nyt kaksi (ennen kolme). Toinen tapa olisi kolme kirjaa ja jyrkempi rinne.
 - Kohta 1 muuttaa simulaation piirtoa (`sim.js`); ennen yhdistämistä se tarvitsee simulaatiomuutoksen hyväksynnän.
+- Kohta 1 on siirretty haaraan `claude/simulaatiot-fy1-piirto` (koordinaattorin päätös 2026-12-26).
