@@ -72,7 +72,6 @@ def thomson():
             "of the scattered light against wavelength, with both curves centred on the laser wavelength 694 nanometres. The "
             "cooler plasma gives a tall, narrow curve; the hotter plasma gives a low, wide curve, twice as wide.",
             width=600, size=28)
-    f.rect(0, 0, 600, 720, WHITE)
     # --- the measurement
     f.add(f'<ellipse cx="300" cy="230" rx="150" ry="110" fill="{RULE_LIGHT}" stroke="{METAL_EDGE}" stroke-width="3"/>')
     f.line(10, 230, 590, 230, RUBY, 10)

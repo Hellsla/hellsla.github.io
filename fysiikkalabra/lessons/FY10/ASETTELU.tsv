@@ -11,7 +11,7 @@ fy10-hitausmomentti/setup	diagram	fy10-hitausmomentti-setup.webp	0	-1.2	600	406.
 fy10-hiuksen-paksuus/geometry	diagram	fy10-hiuksen-paksuus-geometry.webp	0	-1.2	600	337.5		
 fy10-hiuksen-paksuus/hero	illustration	fy10-hiuksen-paksuus-hero.webp						
 fy10-hiuksen-paksuus/pattern	diagram	fy10-hiuksen-paksuus-pattern.webp	8.5	1.2	582.5	262.1		
-fy10-hyppy/forces	diagram	fy10-hyppy-forces.webp	1.2	0	597	345.8	{"1":[-16,0],"2":[6,0],"4":[-14,0]}	
+fy10-hyppy/forces	diagram	fy10-hyppy-forces.webp	1.2	0	597	345.8	{"1":[6,0],"2":[6,0],"4":[1,0]}	
 fy10-induktio/flux	diagram	fy10-induktio-flux.webp	13.5	4.9	588.2	330.9		[4]
 fy10-induktio/hero	illustration	fy10-induktio-hero.webp						
 fy10-induktio/setup	diagram	fy10-induktio-setup.webp	1.2	1.2	597	471.4		

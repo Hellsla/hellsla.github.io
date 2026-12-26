@@ -97,7 +97,6 @@ def budget():
     f = Fig("fy14bm-budget", 420, "Bar chart of the yearly US government budget for fusion research, in millions of dollars of "
             "the time: 40 in 1973, 332 in 1978 and 469 in 1984. The 1978 bar is about eight times as tall as the 1973 bar.",
             width=600, size=28)
-    f.rect(0, 0, 600, 420, WHITE)
     x0, yb, top, vmax = 110, 350, 104, 500
     Y = lambda v: yb - (yb - top) * v / vmax
     for v in (0, 100, 200, 300, 400, 500):
