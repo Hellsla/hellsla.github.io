@@ -55,7 +55,7 @@ Kuvat on renderöity erillisellä testisivulla, joka käyttää sivuston CSS:ä�
 | `fy5-6/radat` | K4 | [fi](fy5-6_radat-fi.webp) |
 | `fy5-9/jousi` | P1-2: jousivoiman nuolet koskettavat kappaletta; WebP tehty uudelleen, ASETTELU.tsv-rivi päivitetty | [fi](fy5-9_jousi-fi.webp) |
 | `fy5-9/xt` | K7 | [fi](fy5-9_xt-fi.webp) |
-| `fy5-13/kuvio-tehtava` | K9 | [fi](fy5-13_kuvio-tehtava-fi.webp) |
+| `fy5-13/kuvio-tehtava` | K9; lisäksi viivain korkeammaksi, jotta luvut mahtuvat sen sisään (B 1107) | [fi](fy5-13_kuvio-tehtava-fi.webp) |
 | `fy5-14/alueet` | K12 | [fi](fy5-14_alueet-fi.webp) |
 | `fy5-14/huojunta` | K10 | [fi](fy5-14_huojunta-fi.webp) |
 | `fy5-14/doppler` | K11 | [fi](fy5-14_doppler-fi.webp) |

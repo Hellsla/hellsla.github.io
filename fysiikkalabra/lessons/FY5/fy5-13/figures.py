@@ -191,7 +191,7 @@ def task_string():
     for m in range(5): f.circle(x0 + (x1 - x0) * m / 4, yc, 5.5, INK, WHITE, 1.5)
     # ruler
     ry = 196
-    f.rect(x0 - 16, ry - 4, x1 - x0 + 44, 34, SAND_LIGHT, INK, 2, 3)
+    f.rect(x0 - 16, ry - 4, x1 - x0 + 44, 42, SAND_LIGHT, INK, 2, 3)
     per = (x1 - x0) / 1.20
     for i in range(13):
         x = x0 + per * 0.1 * i
