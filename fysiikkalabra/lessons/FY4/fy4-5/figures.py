@@ -235,7 +235,7 @@ def esimerkki():
     d.component("T_x", "T", (1, 0), lab=(0, 24)); d.component("T_y", "T", (0, 1), lab=(-4, -16))
     d.draw()
     f.path(f"M{P[0] + 40},{P[1]} A40,40 0 0 0 {P[0] + 40 * math.cos(al):.1f},{P[1] - 40 * math.sin(al):.1f}", "none", MUTED, 1.5)
-    f.tex(P[0] + 48, P[1] - 14, r"35^\circ", "start", MUTED)
+    f.tex(P[0] + 46, P[1] - 18, r"35^\circ", "start", MUTED)
     axes_hint(f, 70, 320)
     return f.svg()
 

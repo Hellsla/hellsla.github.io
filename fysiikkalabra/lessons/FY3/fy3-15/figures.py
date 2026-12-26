@@ -124,7 +124,7 @@ def sankey():
     f.tex(450, 228, r"\text{ja muuntaja}", "start", w=145)
     f.tex(450, 260, r"12\,\text{MW}", "start", w=110)
     f.path("M410,400 H450 M410,392 V408 M450,392 V408", stroke=INK, w=2.5)
-    f.tex(468, 400, r"= 100\,\text{MW}", "start", w=110)
+    f.tex(460, 400, r"= 100\,\text{MW}", "start", w=110)
     return f.svg()
 
 # sankey() is drawn and approved by the teacher (2026-11-12) but not yet placed: the lesson still shows the hand-made SVG
