@@ -83,8 +83,13 @@ check("the date is written as the reader's own format", esitykset.date_text("202
 shutil.rmtree(g)
 d = dict(by["flare"], updated="2026-12-15", preview={"fi": "esikatselu/flare-fi.webp", "en": "esikatselu/flare-en.webp"})
 c = esitykset.card(d)
-check("a card with a preview and a date", c.count("<img") == 2 and "15.12.2026" in c and "15 Dec 2026" in c and 'src="esikatselu/flare-fi.webp"' in c)
-check("a card without them has neither", "<img" not in esitykset.card(by["flare"]) and "päivitetty" not in esitykset.card(by["flare"]))
+check("a card with a preview", c.count("<img") == 2 and 'src="esikatselu/flare-fi.webp"' in c)
+check("a card without a preview has no picture", "<img" not in esitykset.card(by["flare"]))
+# work queue 87.21 (teacher 2026-12-25): a short card
+check("the card has no text of the card, no date and no row of languages", 'class="d"' not in c and d["kortti"]["fi"] not in c and "15.12.2026" not in c and "FI · EN" not in c)
+check("the card's row: minutes, slides, audience", c.count("<li>") == 3 and f'n. {d["minutes"]} min' in c and f'about {d["minutes"]} min' in c and "(arvio)" not in c and "≈" not in c)
+check("the buttons say what they open", ">Avaa esitys<" in c and ">Open presentation<" in c and ">Lue tekstinä<" in c and ">Read as text<" in c)
+check("a missing language is said on the card", "<li>FI</li>" in esitykset.card(dict(d, langs=["fi"])))
 
 # --- the previews in a browser
 try: import playwright, PIL; have = True

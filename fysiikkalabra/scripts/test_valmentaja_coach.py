@@ -258,6 +258,50 @@ with sync_playwright() as pw:
     expect("the count of today's tasks counts first attempts of the student's own day and nothing else", nx(D(rt(["fy9-a#r1", "fy9-a#r2"]) + rt(["fy9-a#r3"], first=0) + [row("2026-11-19", "fy9-a#r4")]), "2026-11-20")["done"] == 2)
     expect("the ladder and the one-at-a-time functions write nothing", ev("() => { const k = 'ruukkilabra:fy9-valmentaja'; return localStorage.getItem(k) === null; }") is True)
 
+    # ---- work queue 110: "Kolme tärkeintä ensin": golden logs for the choice, each reason, each state and the links ----
+    def nt(u, k, tier=2, minutes=4, **kw): return task(f"{u}#n{k}", u, "numeric", ["math"], minutes, tier=tier, **kw)
+    def ct(u, k, tier=2): return task(f"{u}#c{k}", u, "choice", ["concept"], 2, tier=tier)
+    FOC = {"units": [unit("fy9-a", 1, 1), unit("fy9-b", 2, 2), unit("fy9-c", 3), unit("fy9-d", 4)], "tasks":
+           [task("fy9-koe#testi-1", "fy9-a", "numeric", ["math"], 4, tier=1), nt("fy9-a", 1), nt("fy9-a", 2), nt("fy9-a", 3, 1), nt("fy9-a", 4, followups=[]), nt("fy9-a", 5, 3), task("fy9-a-s1", "fy9-a", "long", {"math": 6}, 30, tier=3),
+            ct("fy9-b", 1), ct("fy9-b", 2), ct("fy9-b", 3), ct("fy9-b", 4, 1),
+            task("fy9-c-s1", "fy9-c", "long", {"communication": 5}, 30), task("fy9-c-s2", "fy9-c", "long", {"communication": 5}, 30), task("fy9-c-s3", "fy9-c", "long", {"communication": 5}, 30), task("fy9-c-s4", "fy9-c", "long", {"communication": 5}, 30),
+            nt("fy9-d", 1), nt("fy9-d", 2), nt("fy9-d", 3)]}
+    fo = lambda d, o=None, today="2026-11-23", ix=None: ev("([i, d, t, o]) => window.flCoach.focus(i, d, t, o)", ix or FOC, d, today, o)["top"]
+    wr = lambda ids_, day="2026-11-20", **kw: [row(day, i, result="no", **kw) for i in ids_]
+    A, B_ = ["fy9-a#n1", "fy9-a#n2"], ["fy9-b#c1", "fy9-b#c2", "fy9-b#c3"]
+    expect("focus: an empty log lists nothing", fo(D([])) == [])
+    expect("focus: one miss does not list a skill", fo(D(wr(A[:1]))) == [])
+    t = fo(D(wr(A)))
+    expect("focus: two first attempts wrong list the skill, reason wrong 2/2", [x["cell"] for x in t] == ["fy9-a|math"] and t[0]["reason"] == {"key": "wrong", "n": 2, "m": 2}, t)
+    expect("focus: links: easiest tier first, no diagnostic task, nothing touched in 7 days, the third only within 12 minutes", [x["id"] for x in t[0]["tasks"]] == ["fy9-a#n3", "fy9-a#n4", "fy9-a#n5"] and t[0]["min"] == 12, t)
+    expect("focus: a week later the tried tasks can be linked again", "fy9-a#n1" in [x["id"] for x in fo(D(wr(A)), today="2026-11-28", ix={**FOC, "tasks": FOC["tasks"][:3]})[0]["tasks"]])
+    fu = {**FOC, "tasks": [dict(x, followups=["fy9-a#n5"]) if x["id"] == "fy9-a#n1" else x for x in FOC["tasks"]]}
+    expect("focus: the follow-up of a missed task is the first link", fo(D(wr(A)), ix=fu)[0]["tasks"][0]["id"] == "fy9-a#n5")
+    t = fo(D(wr(A) + wr(B_) + [row("2026-11-20", "fy9-c-s1", "s", 0.3), row("2026-11-20", "fy9-c-s2", "s", 0.3)]))
+    expect("focus: at most three, one per unit, the most misses first, then the course's order", [x["cell"] for x in t] == ["fy9-b|concept", "fy9-a|math", "fy9-c|communication"], [x["cell"] for x in t])
+    expect("focus: own points under half: reason low", t[2]["reason"] == {"key": "low", "n": 2}, t[2]["reason"])
+    expect("focus: two long tasks give two links (a third would pass 12 minutes)", len(t[2]["tasks"]) == 2 and t[2]["min"] == 60, t[2])
+    expect("focus: four weak skills: three are listed", len(fo(D(wr(A) + wr(B_) + wr(["fy9-d#n1", "fy9-d#n2"]) + [row("2026-11-20", i, "s", 0.3) for i in ("fy9-c-s1", "fy9-c-s2")]))) == 3)
+    t = fo(D(wr(["fy9-a#n1"], mistake=1) + wr(["fy9-a#n1"], mistake=1, first=0, hour="11:00")))
+    expect("focus: the same mistake twice lists the skill even with one miss, reason same", [x["reason"] for x in t] == [{"key": "same", "n": 2, "task": "fy9-a#n1"}], t)
+    d = D(wr(A)); d["steps"] = {"fy9-a#n1": ["muunnokset"], "fy9-a#n2": ["muunnokset"]}
+    expect("focus: the step the student marked on two tasks: reason step", fo(d)[0]["reason"] == {"key": "step", "step": "muunnokset", "n": 2})
+    d["steps"] = {"fy9-a#n1": ["muunnokset"]}
+    expect("focus: a step marked once is no reason", fo(d)[0]["reason"]["key"] == "wrong")
+    t = fo(D([row("2026-11-20", i, result="close") for i in A]))
+    expect("focus: two near misses: Kehittyy, listed with no goal, reason help", t and t[0]["reason"] == {"key": "help", "n": 2, "m": 2}, t)
+    hi = [row("2026-11-20", i, hints=1) for i in A]
+    expect("focus: right only after a hint counts as a miss", fo(D(hi))[0]["reason"]["key"] == "help")
+    grow = D([row("2026-11-20", i, "s", 0.6) for i in ("fy9-c-s1", "fy9-c-s2", "fy9-c-s3", "fy9-c-s4")])
+    expect("focus: a developing skill: listed for L-E and no goal; M-C takes it as enough outside concepts, maths and graphs; B-A always", [len(fo(grow, {"goal": g}, "2026-11-28")) for g in (None, "LE", "MC", "BA")] == [1, 1, 0, 0], [len(fo(grow, {"goal": g}, "2026-11-28")) for g in (None, "LE", "MC", "BA")])
+    expect("focus: B-A keeps a skill marked Harjoittele", len(fo(D(wr(A)), {"goal": "BA"})) == 1)
+    expect("focus: B-A links no long task while short ones are left", all(x["kind"] != "long" for x in fo(D(wr(A)), {"goal": "BA"})[0]["tasks"]))
+    expect("focus: a course not ticked is not listed", [x["cell"] for x in fo(D(wr(A) + wr(B_)), {"courses": [1]})] == ["fy9-a|math"])
+    expect("focus: a skill with nothing to link is left out", fo(D(wr(A)), ix={**FOC, "tasks": FOC["tasks"][1:3]}) == [])
+    old = {"v": 1, "log": wr(A), "cells": {"fy9-a|math": {"next": "2026-11-25", "step": 1, "ev": [["2026-10-01", 0, 1, 1]]}}}
+    expect("focus: a log with folded cells and no steps field works", [x["cell"] for x in fo(old)] == ["fy9-a|math"])
+    expect("focus: deterministic and writes nothing", fo(D(wr(A))) == fo(D(wr(A))) and ev("() => localStorage.getItem('ruukkilabra:fy9-valmentaja') === null"))
+
     ctx3.close()
     ctx.close()
 
@@ -298,8 +342,8 @@ with sync_playwright() as pw:
             log = [row(f"2026-11-{10 + k % 6:02d}", t["id"], result=("ok", "no", "ok", "close")[k % 4], mistake=0 if k % 4 == 1 else None) for k, t in enumerate(auto)]
             p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": log}])
             p.reload()
-            expect(f"{lang} {w}px: with a log there is ONE recommendation (78.2): no second list of competing ones", p.locator("li.coach-rec").count() == 0 and p.locator("#coach-one a.coach-go").count() == 1
-                   and p.locator("#coach-one .coach-why").inner_text() in {T["why_wrong"], T["why_new"], T["why_more"]} | {re.sub(r"\{n\}", str(i), T["why_stale"]) for i in range(0, 400)})
+            expect(f"{lang} {w}px: with a log that lists skills there is one main button and no second card", p.locator("li.coach-rec").count() == 0 and p.locator("#coach-one a.coach-go").count() == 1
+                   and p.locator("#coach-one .coach-one-head").count() == 0 and 1 <= p.locator(".coach-focus-rows>li").count() <= 3, p.locator("#coach-one").inner_text()[:200])
             views(p, "know")
             rows = p.locator("#coach-sum li")
             words = {T["sum_none"], T["state_practise"], T["state_growing"], T["state_strong"]}
@@ -352,6 +396,8 @@ with sync_playwright() as pw:
                    and p.evaluate("() => [...document.querySelectorAll('[role=tab]')].every((t) => document.getElementById(t.getAttribute('aria-controls')))"))
             expect(f"{lang} {w}px: the heat map and its pack do not overflow the page", p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth") <= 1)
             # 69.3: the ladder of a topic and the one-at-a-time card
+            # a log with one miss only: no skill is listed, so the one card with Ohita stays (work queue 110)
+            p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": log[1:2]}]); p.reload()
             views(p, "train")
             one = p.locator("#coach-one")
             expect(f"{lang} {w}px: the one card shows the recommendation: the topic and tier, the time, the title, one reason, a quiet Ohita and one main button '{T['one_start']}'",
@@ -364,6 +410,8 @@ with sync_playwright() as pw:
             expect(f"{lang} {w}px: Ohita shows another task, stores nothing, makes no request, and the focus stays on the card's controls",
                    one.locator("a.coach-go").get_attribute("href") != first_task and p.evaluate("(k) => localStorage.getItem(k)", KEY) == before and len(reqs) == nreq2 and p.evaluate("() => document.activeElement.closest('#coach-one') !== null"), one.inner_text()[:120])
             p.reload(); expect(f"{lang} {w}px: a skip is not remembered (it is the page's memory only)", p.locator("#coach-one a.coach-go").get_attribute("href") == first_task)
+            p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": log}]); p.reload()
+            before = p.evaluate("(k) => localStorage.getItem(k)", KEY)
             views(p, "know")
             lad_ = p.locator("#coach-ladder .coach-ladder")
             expect(f"{lang} {w}px: the ladder has a topic choice and a card for every tier the topic has, in the order Rutiini, Perus, YO-tyyli, with the dots as text and one current",
@@ -382,6 +430,57 @@ with sync_playwright() as pw:
                 expect(f"{lang} {w}px: on a phone the three tiers stand one under the other", cols == 1, cols)
             if lang == "fi" and w == 360: p.screenshot(path="/tmp/coach-360.png", full_page=True)
             if lang == "fi" and w == 1280: p.screenshot(path="/tmp/coach-1280.png", full_page=True)
+            # work queue 110: the three skills on the real index, in this language
+            auto1 = {t["id"]: t for t in idx["tasks"]}
+            three = wr(["fy9-voimat#lt-4", "fy9-voimat#lt-6", "fy9-voimat#tarkistus-1"]) + wr(["fy9-energia#pelletti", "fy9-energia#hissi"], mistake=1) + wr(["fy9-energia#pelletti"], mistake=1, first=0, hour="11:00") + wr(["fy9-tasavirta#keitin", "fy9-tasavirta#kaynnistys"])
+            fd = {"v": 1, "log": three, "steps": {"fy9-tasavirta#keitin": ["muunnokset"], "fy9-tasavirta#kaynnistys": ["muunnokset"]}}
+            p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, fd]); p.goto(base + "FY9-valmentaja.html")
+            fc = p.locator("#coach-one .coach-focus"); det = fc.locator("details")
+            expect(f"{lang} {w}px: three skills, the first open, the heading names them", det.count() == 3 and det.nth(0).get_attribute("open") is not None and det.nth(1).get_attribute("open") is None and fc.locator("h2").inner_text() == T["focus_h3"], fc.inner_text()[:300])
+            whys = fc.locator(".coach-focus-why").all_inner_texts()
+            pat = lambda k: re.sub(r"\\\{(n|m|task|step)\\\}", ".+", re.escape(T[k]))
+            expect(f"{lang} {w}px: each reason is one of the fixed sentences, no unfilled field", all(any(re.fullmatch(pat(k), x) for k in ("focus_same", "focus_same2", "focus_step", "focus_wrong", "focus_low", "focus_help")) and "{" not in x for x in whys)
+                   and any(re.fullmatch(pat("focus_same"), x) or re.fullmatch(pat("focus_same2"), x) for x in whys) and any(re.fullmatch(pat("focus_step"), x) for x in whys), whys)
+            names = fc.locator(".coach-focus-tasks a").all_text_contents()
+            expect(f"{lang} {w}px: no task name in the list starts with the starting level's prefix, and each starts with a capital", names and all(not re.match(r"^(Lähtötaso|Starting (level|point))\s*\d", x) and x[0] == x[0].upper() for x in names), names)
+            hrefs = [det.nth(i).locator(".coach-focus-tasks a").first.get_attribute("href") for i in range(3)]
+            go = fc.locator("a.coach-go")
+            expect(f"{lang} {w}px: one main button '{T['one_start']}', in the first skill, to its first task", go.count() == 1 and go.inner_text() == T["one_start"] and det.nth(0).locator("a.coach-go").count() == 1 and go.get_attribute("href") == hrefs[0], hrefs)
+            expect(f"{lang} {w}px: the list is named for a screen reader by its own heading and each row's summary by the skill and its reason",
+                   p.locator("#coach-one").get_attribute("aria-labelledby") == "coach-focus-h" and not p.locator("#coach-one-h").is_visible() and whys[1].rstrip(".") in det.nth(1).locator("summary").aria_snapshot(), det.nth(1).locator("summary").aria_snapshot())
+            det.nth(1).locator("summary").focus(); p.keyboard.press("Enter")
+            opened = det.nth(1).get_attribute("open") is not None
+            p.keyboard.press("Space")
+            expect(f"{lang} {w}px: a row opens with Enter and closes with Space, and Tab goes on to the next control", opened and det.nth(1).get_attribute("open") is None and (p.keyboard.press("Tab") or p.evaluate("() => document.activeElement.closest('#coach-one') !== null")), opened)
+            det.nth(1).locator("summary").click()
+            sizes = p.evaluate("() => [...document.querySelectorAll('#coach-one a, #coach-one summary, .coach-more a')].filter((e) => e.checkVisibility() && !e.closest('p') && e.getBoundingClientRect().height < 40).map((e) => e.textContent.slice(0, 30))")
+            expect(f"{lang} {w}px: the list's controls are 40 px or more and nothing overflows", not sizes and p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth") <= 1, sizes)
+            deco = p.evaluate("() => [...document.querySelectorAll('.coach-one.is-focus~.coach-more>li>a')].map((a) => [getComputedStyle(a).textDecorationLine, getComputedStyle(a).color !== getComputedStyle(document.body).color])")
+            expect(f"{lang} {w}px: the free practice and mix links look like links (underline and link colour)", deco and all(d == "underline" and c for d, c in deco), deco)
+            expect(f"{lang} {w}px: a clear gap between the main button and the line below", p.evaluate("() => { const g = document.querySelector('#coach-one a.coach-go'), li = g.closest('.coach-focus-rows>li'); return li.getBoundingClientRect().bottom - g.getBoundingClientRect().bottom; }") >= 16)
+            again = lambda h: wr(["fy9-energia#pelletti"], mistake=1, first=0, hour=h)
+            for k, log_ in ((2, wr(["fy9-energia#pelletti"], mistake=1) + again("11:00")), (3, wr(["fy9-energia#pelletti"], mistake=1) + again("11:00") + again("12:00"))):
+                p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": log_}]); p.goto(base + "FY9-valmentaja.html")
+                got = p.locator("#coach-one .coach-focus-why").all_inner_texts()
+                want = T["focus_same2"] if k == 2 else T["focus_same"].replace("{n}", str(k))
+                expect(f"{lang} {w}px: the repeated-mistake sentence for {k} times", any(re.fullmatch(re.escape(want).replace(re.escape("{task}"), ".+"), x) for x in got), got)
+            p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, fd]); p.goto(base + "FY9-valmentaja.html")
+            det.nth(1).locator("summary").click()
+            p.locator(".coach-more #coach-mini summary").click()
+            expect(f"{lang} {w}px: the mock exams still open from the row of links", p.locator("#coach-mini .coach-mini-item").first.is_visible() and p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth") <= 1)
+            if lang == "fi" or w == 360: p.screenshot(path=f"/tmp/focus-{lang}-{w}.png", full_page=True)
+            p.goto(base + "FY9.html")
+            expect(f"{lang} {w}px: the course page's main button goes to the first task of the list", p.locator("#fy9-main").get_attribute("href") == hrefs[0], (p.locator("#fy9-main").get_attribute("href"), hrefs[0]))
+            p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": wr(["fy9-voimat#lt-4", "fy9-voimat#lt-6"])}]); p.goto(base + "FY9-valmentaja.html")
+            expect(f"{lang} {w}px: one skill: its own heading, and the coach's one recommendation stays as a row", fc.locator("h2").inner_text() == T["focus_h1"] and det.count() == 1 and fc.locator(".coach-focus-next a").count() == 1 and p.locator("#coach-one a.coach-go").count() == 1, fc.inner_text())
+            p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": wr(["fy9-voimat#lt-4", "fy9-voimat#lt-6", "fy9-liike#lt-1", "fy9-liike#lt-2"])}]); p.reload()
+            expect(f"{lang} {w}px: two skills: its own heading", fc.locator("h2").inner_text() == T["focus_h2"] and det.count() == 2, fc.inner_text())
+            p.evaluate("([k, t]) => localStorage.setItem(k, JSON.stringify({v: 1, goal: 'MC', courses: []}))", ["ruukkilabra:fy9-tavoite", None]); p.reload()
+            expect(f"{lang} {w}px: the goal line says what the goal does and leads to the settings", T["focus_goal_MC"] in fc.locator(".coach-focus-goal").inner_text() and fc.locator(".coach-focus-goal a").get_attribute("href") == "#asetukset")
+            p.evaluate("() => localStorage.removeItem('ruukkilabra:fy9-tavoite')")
+            p.evaluate("(k) => localStorage.removeItem(k)", KEY); p.reload()
+            expect(f"{lang} {w}px: no data: the diagnostic card with the heading and one line", p.locator("#coach-one h2.coach-focus-h").inner_text() == T["focus_h3"] and p.locator("#coach-one .coach-focus-goal").inner_text() == T["focus_empty"] and p.locator("#coach-one a.coach-go").count() == 1)
+            p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": log}])
             # PR 4b: the settings on the page
             SK = "ruukkilabra:fy9-tavoite"
             p.evaluate("(k) => localStorage.removeItem(k)", SK); p.goto(base + "FY9-valmentaja.html#asetukset")
