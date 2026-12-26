@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 395527065e03dcdc
+CONTENT-HASH: b03c31dc191141ba
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-3/exercises/exercises.json:348 — L2-08:n kysymys ei ole viimeisenä — "... Pisteiden arvot luetaan kuvaajasta. Ruudukon väli on 25 °C ja 25 kPa. Missä lämpötilassa paine on 100 kPa?"
-- content/fi-easy/FY3/fy3-3/exercises/solutions.md:296 — "Luentavirheen takia $5\,\%$ sisällä oleva arvo" — "Lukemisvirheen takia $5\,\%$:n sisällä oleva arvo, noin 86–95 °C, hyväksytään."
+- content/fi-easy/FY3/fy3-3/exercises/solutions.md:296 — L2-08: sijapääte puuttuu — "Luentavirheen takia $7\,\%$:n sisällä oleva arvo ...".
 
 ## Checked
-- Koko sarja: tasot ja määrät täyttyvät (10 + 8 + 5); mikään ei toista lämpötilaan nolla ekstrapoloivaa esimerkkiä.
-- Kuvaaja fy3-3/extrapolation-points on luettava, sen kuvaus antaa samat pisteet eikä paljasta vastauksia.
-- Ratkaisut ovat seurattavia; lukuarvot tarkistettu pistokokein.
-- Kuvakaappaukset: L2-kuvaajatehtävät (1280) ja Tehtävät-vaihe (390); ei leikkautumista niissä.
+- L2-08: tolerance 7 % (84.5–97.3 °C) agrees with the stated 85–97 °C and the 2 kPa reading accuracy, and still rejects p ∝ θ (97.6 °C).
+- L2-03: the reading accuracy now matches L2-08.
+- L3-04 b): "how much lower" wording fixes the sign of the difference; question and solution agree.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

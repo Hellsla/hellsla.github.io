@@ -35,7 +35,7 @@ def water_sand():
         assert hits == 1, value
     svg, hits = re.subn(r'<foreignObject x="307" y="168.5" width="70"', '<foreignObject x="227" y="168.5" width="150"', svg)
     assert hits == 1
-    svg, hits = re.subn(r'<line x1="300" y1="56" [^>]*/>', "", svg)      # the divider would run through "≈ 5 ΔT"
+    svg, hits = re.subn(r'<line x1="284" y1="56" [^>]*/>', "", svg)      # the divider would run through "≈ 5 ΔT"
     assert hits == 1
     return crop(svg, -6, 0, 650, 384)
 

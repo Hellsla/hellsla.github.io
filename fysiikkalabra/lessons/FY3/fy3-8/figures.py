@@ -109,8 +109,8 @@ def length_graph():
     """Task figure: the elongation of a 5,00 m metal beam against its temperature, a straight line from (20 °C; 0 mm) to (70 °C; 3,0 mm).
     No alpha, no material: the student reads the grid points and works out alpha = Δl/(l₀ΔT)."""
     f = Fig("fy38-length-graph", 330, "Kuvaaja mittakaavassa: metallipalkin pituuden muutos Δl millimetreinä lämpötilan T funktiona celsiusasteina. "
-            "Mittaus alkaa lämpötilassa 20 °C, jolloin Δl on 0 mm, ja päättyy lämpötilaan 70 °C, jolloin Δl on 3,0 mm. Mittauspisteet "
-            "ovat suoralla. Ruudukon väli on 10 °C ja 0,5 mm.")
+            "Mittaus alkaa lämpötilassa 20 °C, jolloin Δl on 0 mm, ja päättyy lämpötilaan 70 °C, jolloin Δl on 3,0 mm. Kuvaaja on "
+            "suora. Ruudukon väli on 10 °C ja 0,5 mm.")
     ax = Axes(f, (96, 280), (470, 56), x=(0, 80), y=(0, 3.5), xticks=[10, 20, 30, 40, 50, 60, 70, 80],
               yticks=[0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5], xlabel=r"T\ ({}^\circ\text{C})", ylabel=r"\Delta l\ (\text{mm})",
               xfmt=lambda v: fi(v), yfmt=lambda v: fi(v, 1))

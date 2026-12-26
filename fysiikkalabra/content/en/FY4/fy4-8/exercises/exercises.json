@@ -174,11 +174,11 @@
         },
         {
           "text": "$10^{2}\\,\\text{m/s}$",
-          "feedback": "This comes from forgetting the square root: $gh = 9.81 \\cdot 5.0 \\approx 49\\,\\text{m/s}$. That would be about $180\\,\\text{km/h}$. The energy equation gives $v^2 = 2gh$, and the speed is its square root."
+          "feedback": "This comes from forgetting the square root: $2gh = 2 \\cdot 9.81 \\cdot 5.0 \\approx 98$. As a speed, $98\\,\\text{m/s}$ would be about $350\\,\\text{km/h}$. The energy equation gives $v^2 = 2gh$, and the speed is its square root."
         },
         {
           "text": "$10^{4}\\,\\text{m/s}$",
-          "feedback": "There are two mistakes here: the height is substituted in centimetres, $h = 500$, and the square root is forgotten, $gh = 9.81 \\cdot 500 \\approx 4.9\\cdot10^{3}$. Units must be converted before calculating, and the speed is $v = \\sqrt{2gh}$."
+          "feedback": "There are two mistakes here: the height is substituted in centimetres, $h = 500$, and the square root is forgotten, $2gh = 2 \\cdot 9.81 \\cdot 500 \\approx 9.8\\cdot10^{3}$. Units must be converted before calculating, and the speed is $v = \\sqrt{2gh}$."
         }
       ]
     }

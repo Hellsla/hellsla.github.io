@@ -176,7 +176,7 @@ def tormays():
     ax.line([(0, v), (0.10, 0)], COLD, 3.5)
     ax.line([(0, v), (0.09, v), (0.10, 0)], COPPER, 3.5)
     f.tex(ax.X(0.005), ax.Y(15.3), r"\text{ilman vyötä: }\Delta t = 0{,}010\,\text{s}", "start", COPPER, bg=True)
-    f.tex(ax.X(0.012), ax.Y(2.4), r"\text{vyössä: }\Delta t = 0{,}10\,\text{s}", "start", COLD, bg=True)
+    f.tex(ax.X(0.004), ax.Y(2.0), r"\text{vyössä: }\Delta t = 0{,}10\,\text{s}", "start", COLD, bg=True)
     return f.svg()
 
 

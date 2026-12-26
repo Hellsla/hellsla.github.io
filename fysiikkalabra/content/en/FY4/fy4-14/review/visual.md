@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b42e4e191d32033e
+CONTENT-HASH: 9bf6d598af762158
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim at 390 px (sim-t25-390): at a = 1,6 m/s² the orange arrow is only about a head long and reads as a chevron; give the shaft a little more length or scale.
-- [Minor] lesson.md Summary: "chapter Buoyancy" sets the chapter name without the italics used for chapter names; write "chapter *Buoyancy*".
+- [Minor] theory-1280-2: the subheading "When the parachute opens" is left beside the rising/falling figure, with a clear gap before its paragraph below — keep the heading with its paragraph (shared figure-flow layout).
+- [Minor] lesson.md Summary: "chapter Buoyancy" — write "chapter *Buoyancy*".
 
 ## Checked
-batch delta review: contacts 1-2, sim-t25-390, sim-t100-390, fig-8 and fig-9-390 (figs 11-14, 36-39 on contact-2), fig-row-1280, theory-1280-2/3.
+- Round 2: sim-t25, -t50 and -t100 at 390 and 1280 px: the free-body diagram labels $F_\text{d}$, matching the readout; labels clear. Both arrow calls in sim.js take `F_vastus` (en $F_\text{d}$, fi and fi-easy $F_\text{v}$).
+- From round 1, the text and figures unchanged since: contact-1, -2, -5; example-390-1; theory-1280-2; figs 2–9, 11–14, 36–39 on the contact sheets; own render of the 20 solution voimakuvio diagrams (all $F_\text{d}$).
+
+## Scores
+illustrations 4 · typography 5 · Finnish (English) 5 · accessibility 4

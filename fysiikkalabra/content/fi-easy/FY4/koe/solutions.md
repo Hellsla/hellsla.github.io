@@ -391,7 +391,7 @@ Kun käyrä on painon viivan yläpuolella, kokonaisvoima osoittaa ylös ja opisk
 **Kaava:** $I = \Sigma F\,\Delta t = \Delta p$ ja $\Sigma F = F - G$, joten $A - G\,\Delta t = mv - 0$ $\quad\Rightarrow\quad v = \dfrac{A - G\,\Delta t}{m}$, missä $A$ on käyrän alle jäävä pinta-ala
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $A = 8944\,\text{N} \cdot 0{,}05\,\text{s} \approx 447\,\text{N}\cdot\text{s}$ ja $G\,\Delta t = 687\,\text{N} \cdot 0{,}40\,\text{s} \approx 275\,\text{N}\cdot\text{s}$, joten $I = 447\,\text{N}\cdot\text{s} - 275\,\text{N}\cdot\text{s} = 172\,\text{N}\cdot\text{s}$ ja $v = \dfrac{172\,\text{N}\cdot\text{s}}{70{,}0\,\text{kg}} \approx 2{,}46\,\tfrac{\text{m}}{\text{s}}$
-**Vastaus:** Opiskelijan nopeus irtoamishetkellä on noin $2{,}5\,\text{m/s}$ ylöspäin. Kaksi merkitsevää numeroa riittää, koska pinta-ala on arvio ja impulssi on kahden lähes yhtä suuren luvun erotus.
+**Vastaus:** Opiskelijan nopeus irtoamishetkellä on noin $2{,}5\,\text{m/s}$ ylöspäin. Kaksi merkitsevää numeroa riittää, koska pinta-ala on arvio ja impulssi on kahden suuren luvun erotus.
 **Järkevyys:** Ponnistuksen aikana kokonaisvoima on keskimäärin $\tfrac{172\,\text{N}\cdot\text{s}}{0{,}40\,\text{s}} = 430\,\text{N}$. Keskimääräinen kiihtyvyys on siis noin $6\,\text{m/s}^2$, ja $0{,}40\,\text{s}$:ssa nopeus kasvaa noin $2{,}5\,\text{m/s}$. Tulos sopii.
 
 ### d)

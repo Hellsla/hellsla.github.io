@@ -171,12 +171,12 @@
       "id": "fy3-6-L2-05",
       "level": 2,
       "core": true,
-      "text": "In a calorimeter, $0.50\\,\\text{kg}$ of an unknown liquid is heated with an electric resistor at a constant power of $100\\,\\text{W}$. The temperature is measured at one-minute intervals, and the results are in the table (example data). Assume that all the energy of the resistor is transferred to the liquid.\n\na) In the temperature–time graph, draw a straight line that fits the points. The line passes approximately through the points $(0\\,\\text{s};\\ 20.0\\,{}^\\circ\\text{C})$ and $(300\\,\\text{s};\\ 34.5\\,{}^\\circ\\text{C})$. Use the slope of the line to calculate the specific heat capacity of the liquid.\n\nb) Which liquid is it? Justify your answer with the $c$ values of the table.\n\nc) Name one way to reduce heat losses in an experiment like this and justify why it improves the result.\n\nGive the result of part a) in the answer box.",
+      "text": "In a calorimeter, $0.50\\,\\text{kg}$ of an unknown liquid is heated with an electric resistor at a constant power of $100\\,\\text{W}$. The temperature is measured at one-minute intervals, and the results are in the table (example data). Assume that all the energy of the resistor is transferred to the liquid.\n\na) In the temperature–time graph, draw a straight line that fits the points. The line passes approximately through the points $(0\\,\\text{s};\\ 20.0\\,{}^\\circ\\text{C})$ and $(300\\,\\text{s};\\ 34.2\\,{}^\\circ\\text{C})$. Use the slope of the line to calculate the specific heat capacity of the liquid.\n\nb) Which liquid is it? Justify your answer with the $c$ values of the table.\n\nc) Name one way to reduce heat losses in an experiment like this and justify why it improves the result.\n\nGive the result of part a) in the answer box.",
       "kind": [
         "data",
         "experiment"
       ],
-      "answer": 4100,
+      "answer": 4200,
       "unit": "J/(kg·K)",
       "tolerance": 0.03,
       "data": {
@@ -192,23 +192,23 @@
           ],
           [
             "60",
-            "22.8"
+            "22.9"
           ],
           [
             "120",
-            "25.8"
+            "25.6"
           ],
           [
             "180",
-            "28.9"
+            "28.6"
           ],
           [
             "240",
-            "31.6"
+            "31.3"
           ],
           [
             "300",
-            "34.5"
+            "34.2"
           ]
         ]
       }

@@ -97,8 +97,8 @@ def piston_work():
     f.tex(66, 130, r"A", "end", bg=True)
     # delta s below
     ys = 226
-    f.line(p1, bot + 8, p1, ys + 8, MUTED, 1.5); f.line(p2, bot + 8, p2, ys + 8, MUTED, 1.5)
-    f.arrow(335 - 24, ys, p1 + 1, ys, INK, 2, 12); f.arrow(335 + 24, ys, p2 - 1, ys, INK, 2, 12)
+    f.line(p1, bot + 8, p1, ys + 8, MUTED, 1.5); f.line(p2 - 7, bot + 8, p2 - 7, ys + 8, MUTED, 1.5)
+    f.arrow(335 - 24, ys, p1 + 1, ys, INK, 2, 12); f.arrow(335 + 24, ys, p2 - 8, ys, INK, 2, 12)
     f.tex(335, ys, r"\Delta s", "middle")
     f.tex(300, 290, r"W_\text{k} = F\,\Delta s = pA\,\Delta s = p\,\Delta V", "middle")
     return f.svg()

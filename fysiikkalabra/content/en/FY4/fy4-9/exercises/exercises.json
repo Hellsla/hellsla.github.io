@@ -483,7 +483,7 @@
     "reasoning"
    ],
    "text": "A student filmed a basketball of mass $0.60\\,\\text{kg}$. The ball was released from rest, fell to the floor, bounced and rose to its highest point. The times from the video analysis are in the table, which is example data. Air resistance is neglected, and in the air the acceleration of the ball is the acceleration of free fall $g = 9.81\\,\\text{m/s}^2$.\n\na) Calculate the velocity of the ball just before it hits the floor and right after it bounces. Choose up as the positive direction.\n\nb) Calculate the average force of the floor on the ball. Remember that during the contact the weight acts on the ball in addition to the force of the floor.\n\nc) For comparison, calculate the average force of the floor if the ball hit the floor at the same velocity but stayed on the floor and stopped in the same time. Explain briefly why the force on the rebounding ball is greater.\n\nEnter the result of part b in the answer box.",
-   "answer": 447.34,
+   "answer": 270.76,
    "unit": "N",
    "tolerance": 0.02,
    "data": {
@@ -503,11 +503,11 @@
      ],
      [
       "The ball leaves the floor",
-      "0.512"
+      "0.520"
      ],
      [
       "The ball is at its highest point",
-      "0.912"
+      "0.920"
      ]
     ]
    }

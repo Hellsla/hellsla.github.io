@@ -140,7 +140,7 @@ def two_liquids():
               xfmt=lambda v: fi(v) if v % 2 == 0 else "", yfmt=lambda v: fi(v) if v % 50 == 0 else "")
     for pts, col, name in [([(0, 100), (10, 200)], WATER, "A"), ([(0, 100), (10, 250)], COPPER, "B")]:
         ax.line(pts, col, 3.5)
-        f.tex(ax.X(10) + 14, ax.Y(pts[1][1]), r"\text{" + name + "}", "start", col)
+        f.tex(ax.X(10) + 14, ax.Y(pts[1][1]) - 12, r"\text{" + name + "}", "start", col)
     for h, p in [(0, 100), (5, 150), (10, 200)]:
         ax.point(h, p, WATER)
     for h, p in [(5, 175), (10, 250)]:

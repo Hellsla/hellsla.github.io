@@ -185,8 +185,8 @@ new p5((p) => {
     lab(__('voimakuvio'), narrow ? 10 : 414, fh + 4, 'l', fh, INKC);
     p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h);
     arrow(D.x, D.y, G * S, 1, '$\\overline{G}$', fh, 'r');
-    if (open > 0) arrow(D.x - 16, D.y - D.h / 2, Fv * S, -1, '$\\overline{F}_\\text{v}$', fh, 'l', false);   // the canopy pulls up from above
-    else arrow(D.x - 16, D.y + D.h / 2, Fv * S, -1, '$\\overline{F}_\\text{v}$', fh, 'l', true);           // the air presses on the lower face
+    if (open > 0) arrow(D.x - 16, D.y - D.h / 2, Fv * S, -1, __('F_vastus'), fh, 'l', false);   // the canopy pulls up from above
+    else arrow(D.x - 16, D.y + D.h / 2, Fv * S, -1, __('F_vastus'), fh, 'l', true);           // the air presses on the lower face
   }
   function arrow(x, y0, len, dir, name, fh, side, push) {                 // dir 1 = down, −1 = up; push: the arrow ends at y0, coming from outside
     if (len < 1) return;

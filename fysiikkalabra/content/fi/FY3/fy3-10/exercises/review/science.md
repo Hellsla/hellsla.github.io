@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b86da5e4be228edf
+CONTENT-HASH: 8aba3a2ce1fe1411
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises/solutions.md:188 (fy3-10-L2-07) — 'paineen pieneneminen tilavuuden kasvaessa ei kerro lämpötilasta' sits loosely beside the new feedback, which says that from the same volume the pressure falls faster in the warmer gas — write 'pelkkä paineen pieneneminen ei kerro lämpötilasta'.
 
 ## Checked
-- Delta review of the changed lines with their whole tasks and solutions, and answers.py.
-- L1-07: V₂ = 2,50 l · (101/98) · (264,15/294,15) = 2,3138 l; the key is now unrounded, the solution's 2,3 l is 0,6 % away and inside the 2 % tolerance.
-- L3-04: n₁ = 12,2868, n₃ = 5,3183, Δn = 6,9685 mol, m = 27,87 g, 33,7 and 21,7 balloons. The extra digits now make the difference reproducible.
-- L3-05: n = 105,45 mol, V₁₀ = 7,379 m³, V₁₅ = 15,69 m³, h = 12,8 km.
-- L1-09: n = 12,516 mol, p = 3,047 MPa.
-- answers.py: only comments changed.
+- Delta review: the changed feedbacks of L2-07 and L2-10, read with their tasks and data; other tasks not re-read.
+- L2-07: pV is 243–244 kPa·l in series A and 304,5–306 kPa·l in series B. At constant T the slope is −pV/V², so from the same volume the pressure falls faster where pV is larger; the new feedback is right and states its condition. One option is correct.
+- L2-10: 56 m³ gives 2,3·10³ mol and 168 m³ gives 6,9·10³ mol; the added sentence follows the task's own rule (factor over 3, next power), so 10⁴ mol stays the only right option.
+- L2-10: 293/20 = 14,65, so 'noin 15-kertainen' is right.
 - Hash the same at the start and the end.
