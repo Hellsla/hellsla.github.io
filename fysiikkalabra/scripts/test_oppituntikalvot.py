@@ -164,7 +164,9 @@ def bilingual_browser(b, base, name):
     slide = next(i for i, x in enumerate(shape["fi"]) if x[1] >= 2)          # a slide with steps, one of them shown
     for query in ("", "?tila=lue"):
         pg.goto(urls["fi"] + query); pg.wait_for_function("window.kalvot")
-        if query:
+        if query:       # reading: the current slide is the last one starting in the top 40 % of the window, so a short one hands over to the next
+            tall = pg.evaluate("[...document.querySelectorAll('.slide')].map(s => s.getBoundingClientRect().height > innerHeight * .45)")
+            slide = next(i for i, x in enumerate(shape["fi"]) if x[1] >= 2 and tall[i])
             pg.evaluate(f"document.querySelectorAll('.slide')[{slide}].scrollIntoView()"); pg.wait_for_timeout(500)
         else:
             pg.evaluate(f"kalvot.show({slide}); kalvot.next()"); pg.wait_for_timeout(300)
