@@ -1,7 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f3cb689c90c2d19b
-
-Delta over the previous PASS (3278e44370f6ba2f): the intro now says the exam covers the main content of the module, not the whole module.
+CONTENT-HASH: c03bd3af76396c5e
 
 ## Blocking
 None.
@@ -15,5 +13,5 @@ None.
 - content/fi-easy/FY4/koe/tasks.json (fy4-k1 j) — the added definition of impulse (force times time) hands the key relation to the item, unlike the standard version — keep only the definition of momentum.
 
 ## Checked
-- The new wording is accurate to the items (resolves the over-claim), and the topic list reads correctly after it. No task, rubric or solution changed.
-- Rest of the exam not rejudged; polish carried over.
+- Change since my previous PASS judged by git diff (translations corrected after a check report); tasks.json unchanged, so prompts, demand, rubric and points stand. Rest not rejudged; polish carried over.
+- Force-plate c: "kahden suuren luvun erotus" replaces the "almost equal" wording; 447 and 275 N·s are not almost equal, so the correction is right, and it matches the Finnish text. The calculation (172 N·s, 2.5 m/s) is unchanged.

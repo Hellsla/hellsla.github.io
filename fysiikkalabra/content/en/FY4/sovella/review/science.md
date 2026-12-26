@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3a0aacaec7e65d45
+CONTENT-HASH: 58040b1d8acc938f
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:435 (s3 e) — the calculated value is called a lower limit; that holds only if the friction coefficient and the locked wheels are as given (the next two bullets) — say "for this assumption alone".
-- solutions.md:420 (s3 d, Principle) — "only when a force acts" — more exact: "only when the net force is not zero".
-- solutions.md:404 (s3 b) — kinetic energy "goes into" crumpling — say that it becomes mainly internal energy.
+- solutions.md, s2 a, Substitution: "17.2 · 3.6 km/h = 61.8 km/h" gives 61.9 with the rounded speed; 61.8 comes from the unrounded 17.16 m/s. The answer, 62 km/h, is right.
+- solutions.md, s3 e: the calculated value is called a lower limit; true for this assumption alone, since the next two bullets can lower it. Stands from the previous report.
+- solutions.md, s3 d, Principle: "only when a force acts" would be more exact as "only when the net force is not zero". Stands from the previous report.
+- solutions.md, s3 b: say that the kinetic energy used in crumpling becomes mainly internal energy. Stands from the previous report.
 
 ## Checked
-- Full reading, not a delta: every task, rubric and solution in this language, on the text of this hash.
-- Own script: all 10 answers lie inside their tolerances. s1 μ 0.030 and 0.045 (own least-squares slopes 0.390 and 0.245 m/s²), a₀ 0.449 m/s², μ 0.024; s2 17.2 m/s, 29.1 N, 13.6 m/s; s3 7.86 m/s, 13.6 m/s (49 km/h), 4455 N = 6.7 times the weight.
-- s1: the two tables fit together: integrating a = 0.449 − 0.00432v² from 2.10 m/s gives 5.19 m/s at 8 s (table 5.23), so the correction of 0.006 is sound. Air resistance overestimates A more than B, so the conclusion stands; repeating does not remove a systematic error.
-- s2 d: the true speed lies between 11.2 and 13.6 m/s when only a part of the resistance grows with mass; the text gives neither value as a safe maximum.
-- s3: friction during the collision at most 2600 N·s (11 %), v_B at most 15.2 m/s; under 40 km/h would need μ below 0.50; energy 158 → 91 kJ (42 %).
-- Rubrics: points 19 + 14 + 16 = 49, criteria sum to each part and ask only what the task gives and asks. Other methods are accepted. Invented and simulated data are marked.
-- Figures drawn from the code and the collision picture opened: skier's G, N, friction, components and a are right; momentum arrows equal, velocity ratio 0.58 to scale. I did not open the built page.
-- Scope: FY4 only. practice.py check OK. Hash the same at the start and the end.
+- Whole English set read: tasks, criteria, solutions, accepted methods and common mistakes.
+- Change since the last full review (git): the G_x label position and the air-resistance symbol F_v → F_d in the accepted methods of s1. No F_v is left in the English texts of the set.
+- Own script from the task data: all 10 answers inside their tolerances. s1 μ 0.0301 and 0.0449 (least squares), a₀ 0.449 m/s² (fit in v²), μ 0.0241; s2 17.2 m/s, 29.1 N, 13.6 m/s; s3 7.86 m/s, 13.6 m/s, 4455 N; kinetic energy 158 → 91 kJ. Criteria sum to each part, 19 + 14 + 16 = 49.
+- s1 free-body diagram: opened as a drawing, with the label formulas untypeset. Only the G_x label moved, to the tip side of its dashed arrow; G, N, sliding friction up the slope, the components and a keep their directions and starting points. Label clearance on the built page was not checked (visual reviewer).
+- Scope: FY4 only; simulated and made-up data are marked as such.
+- practice.py check OK. Hash the same at the start and the end.
