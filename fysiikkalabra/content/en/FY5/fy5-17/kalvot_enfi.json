@@ -4,7 +4,12 @@
    "cols": "c64"
   },
   "aallot": {
-   "cols": "c64"
+   "cols": "c28",
+   "class": "tight"
+  },
+  "tsunami": {
+   "cols": "c28",
+   "class": "tight"
   }
  }
 }
