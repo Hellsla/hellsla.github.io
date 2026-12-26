@@ -328,7 +328,7 @@ def _opt_shift(fid, label, layers, marks, fill3):
             f.circle(cx, py, 34, WHITE, INK, 2.5)
             f.tex(cx, py, r"\lambda/2", "middle", size=26, w=64)
     for y, t in zip((60, 135, 228), layers):
-        f.tex(392, y, t, "end")
+        f.tex(382, y, t, "end")                     # 6 units inside the frame
     return f.svg()
 
 

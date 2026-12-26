@@ -189,7 +189,7 @@ def levels_n4():
         f.line(ax - 6, Y(E), ax, Y(E), INK, 2)
         f.tex(ax - 10, Y(E) + dy, lab, "end", w=80)
     bw, gap = 16, 3
-    xs = {"s": 150, "p": 230, "d": 322, "f": 454}
+    xs = {"s": 150, "p": 220, "d": 340, "f": 466}
     cnt = {"s": 1, "p": 3, "d": 5, "f": 7}
     boxes = {}
     for nq, E in ((1, -13.6), (2, -3.40), (3, -1.511), (4, -0.85)):
@@ -198,7 +198,8 @@ def levels_n4():
             if sub == "f" and nq < 4:
                 continue
             x = xs[sub]
-            f.tex(x - 4, y + {4: -9, 3: 9}.get(nq, 0), r"\text{" + f"{nq}{sub}" + "}", "end", w=34)
+            right = (nq, sub) == (3, "p")          # the 4s -> 2p arrow runs where the label of 3p would be on the left
+            f.tex(x + cnt[sub] * (bw + gap) + 1 if right else x - 4, y + {4: -9, 3: 9}.get(nq, 0), r"\text{" + f"{nq}{sub}" + "}", "start" if right else "end", w=34)
             for j in range(cnt[sub]):
                 bx = x + j * (bw + gap)
                 f.rect(bx, y - 6, bw, 12, WHITE, INK, 2, 2)

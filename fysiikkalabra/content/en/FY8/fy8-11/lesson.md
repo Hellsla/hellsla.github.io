@@ -58,7 +58,7 @@ In the chapter *Mass defect and nuclear binding energy*, the binding energy of a
   <circle cx="102.5" cy="144" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="112.5" y="157.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{4}\text{He}$</div></foreignObject>
   <circle cx="116" cy="129" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="126" y="90.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{12}\text{C}$</div></foreignObject>
+  <foreignObject x="134" y="134.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{12}\text{C}$</div></foreignObject>
   <circle cx="190.5" cy="102" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="161.5" y="59.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{56}\text{Fe}$</div></foreignObject>
   <circle cx="251" cy="108.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
