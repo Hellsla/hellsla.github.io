@@ -118,7 +118,7 @@ s &= \dfrac{c_\text{w}}{m_\text{i}} \\
 
 $$\begin{aligned} s &= \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 3.975\,\text{kg}\cdot\text{K}}{0.0500\,\text{kg}} \\ &= 333\,105\,\tfrac{\text{J}}{\text{kg}} \\ &= 333.1\,\tfrac{\text{kJ}}{\text{kg}} \end{aligned}$$
 
-**Answer:** $333\,\tfrac{\text{kJ}}{\text{kg}}$, three significant figures, because the mass of the ice $0.0500\,\text{kg}$, the mass of the water $0.200\,\text{kg}$ and the temperature difference $30.0\,{}^\circ\text{C} - 8.1\,{}^\circ\text{C} = 21.9\,\text{K}$ have three figures.
+**Answer:** $333\,\tfrac{\text{kJ}}{\text{kg}}$, three significant figures, because the mass of the ice $0.0500\,\text{kg}$, the mass of the water $0.200\,\text{kg}$ and the temperature difference $30.0\,{}^\circ\text{C} - 8.1\,{}^\circ\text{C} = 21.9\,\text{K}$ have three figures. The temperature $8.1\,{}^\circ\text{C}$ has two figures, but otherwise it affects only the small term $m_\text{i} T$, so it does not limit the result.
 **Reasonableness:** The result is close to the table value $334\,\tfrac{\text{kJ}}{\text{kg}}$ (a difference of less than $0.3\,\%$).
 
 The small difference is already within the limits of the reading precision of the temperature ($0.1\,\text{K}$), and in a real experiment the heat capacity of the calorimeter and heat losses would also have an effect: a reading of $8.0\,{}^\circ\text{C}$ would give about $335\,\tfrac{\text{kJ}}{\text{kg}}$. The result is positive, as a latent heat of fusion should be.
@@ -312,7 +312,7 @@ $$\begin{aligned} s_2' &= \dfrac{4190 \cdot 4.45\,\text{J} - 1890\,\text{J}}{0.0
 
 b) The reason is that warming the ice taken from the freezer to $0\,{}^\circ\text{C}$ took part of the heat given out by the water, but the calculation counted it as heat of melting, so $s$ came out too large.
 
-c) The corrected latent heat of fusion is $335\,\tfrac{\text{kJ}}{\text{kg}}$, three significant figures like the masses and temperatures; it differs from the table value by less than $1\,\%$.
+c) The corrected latent heat of fusion is $335\,\tfrac{\text{kJ}}{\text{kg}}$, three significant figures like the masses and the temperature difference $23.8\,\text{K}$; it differs from the table value by less than $1\,\%$.
 
 **Reasonableness:** The correction is of the right order of magnitude: warming the ice needs $1890\,\text{J}$ and melting it $$\begin{aligned} &0.0500 \cdot 334\,000\,\text{J} \\ &= 16\,700\,\text{J} \end{aligned}$$, so the warming is about $11\,\%$ of the heat of melting, and the error $373 - 335 = 38\,\tfrac{\text{kJ}}{\text{kg}}$ is about that much.
 
@@ -353,7 +353,7 @@ c) $\Delta T_\text{w,min} = \dfrac{36\,704.4\,\text{J}}{4190\,\tfrac{\text{J}}{\
 
 b) The temperature of the ice was about $-16\,{}^\circ\text{C}$.
 
-c) The lowest initial temperature of the water is $29\,{}^\circ\text{C}$, two significant figures, because the measured $T = 8.1\,{}^\circ\text{C}$ and the masses have two or three figures.
+c) The lowest initial temperature of the water is $29\,{}^\circ\text{C}$, two significant figures, because the initial temperature of the water $40\,{}^\circ\text{C}$ is given to the nearest degree.
 
 The table agrees: at $20\,{}^\circ\text{C} < 29\,{}^\circ\text{C}$ ice is left, and at $30\,{}^\circ\text{C} > 29\,{}^\circ\text{C}$ all the ice melts with a small surplus ($T = 0.6\,{}^\circ\text{C}$).
 

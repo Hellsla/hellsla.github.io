@@ -14,5 +14,7 @@
  "Tilannekuva: puukuutio, jonka sivu on 10,0 senttimetriä, kelluu vedessä. Alapinnan syvyys h on kysytty.": "Situation: a wooden cube with a side of 10.0 centimetres floats in water. The depth h of the bottom surface is asked.",
  "Voimakuvio: paino G alas ja noste F noste ylös, yhtä pitkinä.": "Free-body diagram: the weight G down and the buoyant force F buoyancy up, equally long.",
  "Heliumpallo painuu kattoa vasten. Voimakuviossa noste ylös on yhtä suuri kuin paino ja katon tukivoima yhteensä.": "A helium balloon presses against the ceiling. In the free-body diagram the upward buoyant force equals the weight and the normal force of the ceiling together.",
- "Kivi roikkuu langassa kokonaan veden alla levossa. Voimakuviossa jännitysvoima ja noste ylös ovat yhteensä yhtä pitkät kuin paino alas.": "A stone hangs on a string, at rest completely under water. In the free-body diagram the tension and the buoyant force upward are together as long as the weight downward."
+ "Kivi roikkuu langassa kokonaan veden alla levossa. Voimakuviossa jännitysvoima ja noste ylös ovat yhteensä yhtä pitkät kuin paino alas.": "A stone hangs on a string, at rest completely under water. In the free-body diagram the tension and the buoyant force upward are together as long as the weight downward.",
+ "v": "d",
+ "noste": "b"
 }

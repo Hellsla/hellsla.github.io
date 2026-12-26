@@ -141,7 +141,7 @@
     {
       "id": "fy3-14-L2-02",
       "level": 2,
-      "text": "Jääkaapista otetulla jäällä, jonka lämpötila on $0\\,{}^\\circ\\text{C}$, halutaan jäähdyttää $0{,}30\\,\\text{kg}$ vettä $18\\,{}^\\circ\\text{C}$:sta $0\\,{}^\\circ\\text{C}$:seen. Kuinka monta grammaa jäätä on sulatettava? Oleta, ettei lämpöä siirry ympäristöön. Anna vastaus grammoina. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
+      "text": "Sulavalla jäällä, jonka lämpötila on $0\\,{}^\\circ\\text{C}$, halutaan jäähdyttää $0{,}30\\,\\text{kg}$ vettä $18\\,{}^\\circ\\text{C}$:sta $0\\,{}^\\circ\\text{C}$:seen. Kuinka monta grammaa jäätä on sulatettava? Oleta, ettei lämpöä siirry ympäristöön. Anna vastaus grammoina. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 68,
       "unit": "g",
       "tolerance": 0.02

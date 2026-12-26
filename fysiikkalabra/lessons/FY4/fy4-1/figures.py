@@ -237,7 +237,8 @@ def _pair_option(fid, label, a, b, a_end, b_end, tag):
     if tag == "both":
         f.tex(ax.X(a_end) + 12, ax.Y(a * a_end), r"\text{A, B}", "start")
     else:
-        f.tex(ax.X(a_end) + 12, ax.Y(a * a_end), r"\text{A}", "start")
+        under = 22 if a == b and a_end < b_end else 0                # A ends on the line of B: its letter goes below the line
+        f.tex(ax.X(a_end) + 12, ax.Y(a * a_end) + under, r"\text{A}", "start")
         f.tex(ax.X(b_end) + 12, ax.Y(b * b_end), r"\text{B}", "start")
     return f.svg()
 

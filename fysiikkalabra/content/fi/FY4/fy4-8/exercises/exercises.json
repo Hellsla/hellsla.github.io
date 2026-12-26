@@ -174,11 +174,11 @@
     },
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "Tämä syntyy, jos neliöjuuri unohtuu: $gh = 9{,}81 \\cdot 5{,}0 \\approx 49\\,\\text{m/s}$. Se olisi noin $180\\,\\text{km/h}$. Energiayhtälöstä saadaan $v^2 = 2gh$, ja nopeus on sen neliöjuuri."
+     "feedback": "Tämä syntyy, jos neliöjuuri unohtuu: $2gh = 2 \\cdot 9{,}81 \\cdot 5{,}0 \\approx 98$. Nopeutena $98\\,\\text{m/s}$ olisi noin $350\\,\\text{km/h}$. Energiayhtälöstä saadaan $v^2 = 2gh$, ja nopeus on sen neliöjuuri."
     },
     {
      "text": "$10^{4}\\,\\text{m/s}$",
-     "feedback": "Tässä on kaksi virhettä: korkeus on sijoitettu senttimetreinä, $h = 500$, ja neliöjuuri on unohtunut, $gh = 9{,}81 \\cdot 500 \\approx 4{,}9\\cdot10^{3}$. Yksiköt on muunnettava ennen laskua, ja nopeus on $v = \\sqrt{2gh}$."
+     "feedback": "Tässä on kaksi virhettä: korkeus on sijoitettu senttimetreinä, $h = 500$, ja neliöjuuri on unohtunut, $2gh = 2 \\cdot 9{,}81 \\cdot 500 \\approx 9{,}8\\cdot10^{3}$. Yksiköt on muunnettava ennen laskua, ja nopeus on $v = \\sqrt{2gh}$."
     }
    ]
   }

@@ -103,7 +103,7 @@ p &= p_1 + k\theta \quad (\theta_1 = 0\,{}^\circ\text{C}) \\
 **Kaava:** $k = \dfrac{p_2 - p_1}{\theta_2 - \theta_1}$ ja $p = p_1 + k(\theta - \theta_1)$
 **Muunnokset:** Muunnoksia ei tarvita: paineet ovat kilopascaleina, ja lämpötilaerot ovat samat celsiusasteina ja kelvineinä.
 **Sijoitus:** $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, ja $$\begin{aligned} p &= 75\,\text{kPa} \\ &+ 0{,}275\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot (-100 - 0)\,{}^\circ\text{C} \\ &= 75\,\text{kPa} - 27{,}5\,\text{kPa} \\ &= 47{,}5\,\text{kPa} \end{aligned}$$
-**Vastaus:** $p \approx 48\,\text{kPa}$, kaksi merkitsevää numeroa, koska kuvaajasta luettu paine-ero $27{,}5\,\text{kPa}$ on kolmen numeron arvo mutta lukutarkkuus on noin $1\,\text{kPa}$.
+**Vastaus:** $p \approx 48\,\text{kPa}$, kaksi merkitsevää numeroa, koska kuvaajasta luettu paine-ero $27{,}5\,\text{kPa}$ on kolmen numeron arvo mutta lukutarkkuus on noin $2\,\text{kPa}$.
 **Järkevyys:** Lämpötila on mittausalueen alapuolella, joten paineen pitää olla pienempi kuin pienin mitattu $75\,\text{kPa}$, mutta selvästi yli nollan. Riippumaton tarkistus: jos paine on verrannollinen kelvinlämpötilaan, $p \approx 75\,\text{kPa} \cdot \dfrac{173{,}15\,\text{K}}{273{,}15\,\text{K}} = 47{,}5\,\text{kPa}$, mikä on sama.
 
 ## fy3-3-L2-04
@@ -200,7 +200,7 @@ T_2 &= \dfrac{T_1}{2} \\
 
 ## fy3-3-L3-04
 **Annettu:** viiden mittauksen lukemat (esimerkkiaineisto): korvamittari $36{,}9$, $37{,}1$, $36{,}8$, $37{,}0$, $37{,}2$; otsamittari $36{,}2$, $36{,}7$, $36{,}0$, $36{,}5$, $36{,}6$; suumittari (viite) $37{,}0$, $37{,}0$, $37{,}1$, $36{,}9$, $37{,}0$, kaikki celsiusasteina; kuumeen raja $37{,}5\,{}^\circ\text{C}$ ja suumittarilla mitattu $37{,}6\,{}^\circ\text{C}$
-**Kysytty:** otsamittarin keskiarvon ero viitemenetelmään, $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$, kelvineinä (kohta b)
+**Kysytty:** kuinka paljon pienempi otsamittarin keskiarvo on kuin viitemenetelmän keskiarvo, $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$, kelvineinä (kohta b)
 **Periaate:** Toistetuista mittauksista lasketaan keskiarvo. Ero viitemenetelmään kertoo menetelmän virheen suunnan ja suuruuden, ja lukemien hajonta kertoo satunnaisen vaihtelun suuruusluokan. Jos ero on suurempi kuin hajonta ja kaikki lukemat poikkeavat samaan suuntaan, virhe on systemaattinen. Hajonnan yksinkertainen arvio on vaihteluvälin puolikas.
 **Kaava:** $\theta_\text{ka} = \dfrac{\sum \theta_i}{n}$, hajonnan arvio $s = \dfrac{\theta_\text{max} - \theta_\text{min}}{2}$ ja $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$
 **Muunnokset:** Muunnoksia ei tarvita, koska lämpötilaero on sama celsiusasteina ja kelvineinä.
@@ -291,5 +291,5 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 \end{aligned}$$
 **Muunnokset:** Muunnoksia ei tarvita. Paine on kilopascaleina ja lämpötila celsiusasteina.
 **Sijoitus:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0{,}275\,\text{kPa}/{}^\circ\text{C}} = 90{,}9\,{}^\circ\text{C}$
-**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $5\,\%$ sisällä oleva arvo $87$–$95\,{}^\circ\text{C}$ hyväksytään.
+**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Luentavirheen takia $8\,\%$ sisällä oleva arvo $84$–$98\,{}^\circ\text{C}$ hyväksytään.
 **Järkevyys:** Paine $100\,\text{kPa}$ on pisteiden $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$ välissä, lähempänä jälkimmäistä. Lämpötilan pitää siis olla välillä $75$–$100\,{}^\circ\text{C}$, lähempänä sataa. Tarkistus: $$\begin{aligned} &75\,\text{kPa} + 0{,}275\,\text{kPa}/{}^\circ\text{C} \cdot 90{,}9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.

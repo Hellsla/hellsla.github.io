@@ -210,7 +210,7 @@ def _chute(f, ox, title, Fv_k, vlen, stage):
     if stage == 1:
         d.motion(r"\overline{a}", (0, 1), (ox + 146, 322), 56, lab=(20, 4))
         d.net((ox + 178, 470), lab=(0, -20))
-    else: f.tex(ox + 160, 372, r"a = 0", "middle", MUTED)
+    else: f.tex(ox + 150, 322, r"a = 0", "middle", MUTED)
 
 
 def varjo():
@@ -353,7 +353,7 @@ def _pred_option(name, desc, f_of_x):
 
 def pred_levels(): return _pred_option("levels", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Käyrä alkaa origosta, nousee aluksi jyrkästi ja loivenee vähitellen vaakasuoraksi.", lambda x: 0.8 * math.tanh(4 * x))
 def pred_line(): return _pred_option("line", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Suora alkaa origosta ja nousee tasaisesti kuvaajan oikeaan yläreunaan.", lambda x: 0.95 * x)
-def pred_peak(): return _pred_option("peak", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Käyrä alkaa origosta, nousee huippuun vaaka-akselin keskivaiheilla (noin kahden viidenneksen kohdalla) ja laskee sitten lähes nollaan.", lambda x: 0.8 * math.sin(math.pi * x ** 0.75 * 0.97) if x < 1 else 0)
+def pred_peak(): return _pred_option("peak", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Käyrä alkaa origosta, nousee huippuun vaaka-akselin keskivaiheilla (noin kahden viidenneksen kohdalla) ja laskee sitten lähes nollaan.", lambda x: 0.8 * math.sin(math.pi * x ** 0.75 * 0.97))
 def pred_flat(): return _pred_option("flat", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Vaakasuora viiva alkaa pystyakselilta keskikorkeudelta ja jatkuu samalla korkeudella oikealle.", lambda x: 0.6)
 
 

@@ -349,7 +349,7 @@
       "figure": "fy3-3/extrapolation-points",
       "answer": 90.9,
       "unit": "°C",
-      "tolerance": 0.05
+      "tolerance": 0.08
     }
   ],
   "level3": [
@@ -380,7 +380,7 @@
     {
       "id": "fy3-3-L3-04",
       "level": 3,
-      "text": "The body temperature of a person was measured five times with three methods in a short time. A digital thermometer placed in the mouth is the reference method here. The table is example data.\n\na) Calculate the mean of the readings of each method. Write the sum before dividing. Check the other parts against the solution.\n\nb) Calculate the difference between the mean of the forehead thermometer and the mean of the reference method, $\\theta_\\text{mouth} - \\theta_\\text{forehead}$, in kelvins.\n\nc) Estimate the spread of each method by half of the range of its readings. Is the difference of the forehead thermometer a systematic or a random error? Justify. A systematic error deviates in the same direction in every measurement, a random error varies in both directions.\n\nd) The person's temperature measured in the mouth is $37.6\\,{}^\\circ\\text{C}$, and the limit for a fever is $37.5\\,{}^\\circ\\text{C}$. Assume that the difference of the forehead thermometer is always the same. What would the forehead thermometer show on average, and would the fever be detected?\n\nEnter the result of part b) in the answer box.",
+      "text": "The body temperature of a person was measured five times with three methods in a short time. A digital thermometer placed in the mouth is the reference method here. The table is example data.\n\na) Calculate the mean of the readings of each method. Write the sum before dividing. Check the other parts against the solution.\n\nb) Calculate how much lower the mean of the forehead thermometer is than the mean of the reference method, $\\theta_\\text{mouth} - \\theta_\\text{forehead}$, in kelvins.\n\nc) Estimate the spread of each method by half of the range of its readings. Is the difference of the forehead thermometer a systematic or a random error? Justify. A systematic error deviates in the same direction in every measurement, a random error varies in both directions.\n\nd) The person's temperature measured in the mouth is $37.6\\,{}^\\circ\\text{C}$, and the limit for a fever is $37.5\\,{}^\\circ\\text{C}$. Assume that the difference of the forehead thermometer is always the same. What would the forehead thermometer show on average, and would the fever be detected?\n\nEnter the result of part b) in the answer box.",
       "kind": [
         "data",
         "error",

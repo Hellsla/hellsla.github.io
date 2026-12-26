@@ -344,7 +344,7 @@
     {
       "id": "fy3-15-L3-03",
       "level": 3,
-      "text": "Talon lämmittämiseen tarvitaan $100\\,\\text{kWh}$ lämpöä.\n\nSähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400. Voimajohdoissa ja muuntajissa menetetään $5{,}0\\,\\%$. Talon sähkömittariin tulee siis $0{,}950 \\cdot 0{,}400 = 0{,}380$ osa polttoaineen energiasta. Talossa on ilmalämpöpumppu, jonka lämpökerroin on 3,00.\n\nKuinka paljon polttoaineen energiaa pumpun lämmitys vaatii voimalaitoksessa? Anna vastaus kilowattitunteina.\n\nVertaa tulosta suoraan sähkölämmitykseen ja öljykattilaan (hyötysuhde 0,900). Päättele, mikä tavoista säästää polttoainetta eniten.",
+      "text": "Talon lämmittämiseen tarvitaan $100\\,\\text{kWh}$ lämpöä.\n\nSähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400. Voimajohdoissa ja muuntajissa menetetään $5{,}0\\,\\%$. Talon sähkömittariin tulee siis $0{,}950 \\cdot 0{,}400 = 0{,}380$ osa polttoaineen energiasta. Talossa on ilmalämpöpumppu, jonka lämpökerroin on 3,00.\n\nKuinka paljon polttoaineen energiaa pumpun lämmitys vaatii voimalaitoksessa? Anna vastaus kilowattitunteina.\n\nVertaa tulosta öljykattilaan (hyötysuhde 0,900). Vertaa sitä myös suoraan sähkölämmitykseen, jossa ei ole lämpöpumppua. Päättele, mikä tavoista säästää polttoainetta eniten.",
       "answer": 87.7,
       "unit": "kWh",
       "tolerance": 0.02

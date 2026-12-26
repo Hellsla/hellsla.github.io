@@ -67,14 +67,14 @@ v ylös
 **Annettu:** nopeus on vakio, ilmanvastus $F_\text{v} = 18\,\text{N}$, vierimisvastus (renkaiden ja tien aiheuttama vastus) $F_\text{r} = 6{,}0\,\text{N}$
 **Kysytty:** tien kitkavoima $F$, joka työntää vetävää pyörää eteenpäin, yksikössä $\text{N}$
 **Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla, joten Newtonin toisen lain mukaan kokonaisvoima on nolla. Vaakasuunnassa tien kitkavoiman, jolla tie työntää vetävää pyörää eteenpäin, on kumottava molemmat vastusvoimat; vierimisvastus on tässä erillinen vastusvoima. Pystysuunnassa paino ja tien tukivoima kumoavat toisensa.
-**Voimakuvio:** Pyöräilijä ja pyörä yhtenä suorakulmiona, positiivinen suunta eteenpäin. Paino $\overline{G}$ keskipisteestä alas ja tien tukivoima $\overline{N}$ alapinnasta ylös, yhtä pitkinä. Tien kitkavoima $\overline{F}$ vetävän pyörän alapinnasta eteenpäin, ilmanvastus $\overline{F}_\text{v}$ ja vierimisvastus $\overline{F}_\text{r}$ taaksepäin.
+**Voimakuvio:** Pyöräilijä ja pyörä yhtenä suorakulmiona, positiivinen suunta eteenpäin. Paino $\overline{G}$ keskipisteestä alas ja tien tukivoima $\overline{N}$ alapinnasta ylös, yhtä pitkinä. Tien kitkavoima $\overline{F}$ vetävän pyörän alapinnasta eteenpäin, ilmanvastus $\overline{F}_\text{v}$ edestä taaksepäin etupintaan asti ja vierimisvastus $\overline{F}_\text{r}$ alapinnasta taaksepäin.
 ```voimakuvio
 pinta 0
 G 784,8
 N 784,8
 F 24 oikea kitka
-F_v 18 vasen
-F_r 6,0 vasen
+F_v 18 vasen työntö @oikea
+F_r 6,0 vasen kitka
 a 0
 ```
 **Kaava:** $\Sigma F = ma$ ja $a = 0$, joten $\Sigma F = 0$. Eteenpäin positiiviseksi valittuna $\Sigma F = F - F_\text{v} - F_\text{r} = 0$ ja $F = F_\text{v} + F_\text{r}$
@@ -136,13 +136,13 @@ v ylös
 **Annettu:** $m = 1200\,\text{kg}$, ilmanvastus $F_\text{v} = 450\,\text{N}$, vierimisvastus $F_\text{r} = 180\,\text{N}$, moottori ei vedä; nopeus $100\,\text{km/h}$ (ei tarvita)
 **Kysytty:** hidastuvuus eli kiihtyvyyden suuruus $a$ yksikössä $\text{m/s}^2$
 **Periaate:** Kun moottori ei enää vedä, eteenpäin vievää voimaa ei ole. Vaakasuunnassa jäävät vain vastusvoimat taaksepäin, ja Newtonin toisen lain mukaan ne antavat autolle kiihtyvyyden taaksepäin. Ilmanvastus on heti kytkimen painamisen jälkeen sama kuin ennen, koska nopeus ei ole vielä ehtinyt muuttua.
-**Voimakuvio:** Auto suorakulmiona, positiivinen suunta liikkeen suuntaan. Paino $\overline{G}$ keskipisteestä alas ja tien tukivoima $\overline{N}$ alapinnasta ylös, yhtä pitkinä. Ilmanvastus $\overline{F}_\text{v}$ ja vierimisvastus $\overline{F}_\text{r}$ taaksepäin. Eteenpäin vievää voimaa ei ole.
+**Voimakuvio:** Auto suorakulmiona, positiivinen suunta liikkeen suuntaan. Paino $\overline{G}$ keskipisteestä alas ja tien tukivoima $\overline{N}$ alapinnasta ylös, yhtä pitkinä. Ilmanvastus $\overline{F}_\text{v}$ edestä taaksepäin etupintaan asti ja vierimisvastus $\overline{F}_\text{r}$ alapinnasta taaksepäin. Eteenpäin vievää voimaa ei ole.
 ```voimakuvio
 pinta 0
 G 11772
 N 11772
-F_v 450 vasen
-F_r 180 vasen
+F_v 450 vasen työntö @oikea
+F_r 180 vasen kitka
 a vasen
 ```
 **Kaava:** $\Sigma F = ma$ ja $\Sigma F = -F_\text{v} - F_\text{r}$ (positiivinen suunta eteenpäin), joten $-F_\text{v} - F_\text{r} = ma$ ja $a = -\dfrac{F_\text{v} + F_\text{r}}{m}$

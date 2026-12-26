@@ -49,7 +49,7 @@ Water vapour, carbon dioxide and methane in the atmosphere let sunlight mostly t
   <foreignObject x="302" y="37.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{reflected}$</div></foreignObject>
   <foreignObject x="370" y="235.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{heat radiation}$</div></foreignObject>
   <foreignObject x="427.5" y="63.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{CO}_2$</div></foreignObject>
-  <foreignObject x="396" y="177.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{back}$</div></foreignObject>
+  <foreignObject x="386" y="177.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{back}$</div></foreignObject>
 </svg>
 
 ```pysahdy

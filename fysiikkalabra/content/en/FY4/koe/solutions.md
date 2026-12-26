@@ -391,7 +391,7 @@ Where the curve is above the line of the weight, the net force points up and the
 **Formula:** $I = \Sigma F\,\Delta t = \Delta p$ and $\Sigma F = F - G$, so $A - G\,\Delta t = mv - 0$ $\quad\Rightarrow\quad v = \dfrac{A - G\,\Delta t}{m}$, where $A$ is the area under the curve
 **Conversions:** Not needed.
 **Substitution:** $A = 8944\,\text{N} \cdot 0.05\,\text{s} \approx 447\,\text{N}\cdot\text{s}$ and $G\,\Delta t = 687\,\text{N} \cdot 0.40\,\text{s} \approx 275\,\text{N}\cdot\text{s}$, so $I = 447\,\text{N}\cdot\text{s} - 275\,\text{N}\cdot\text{s} = 172\,\text{N}\cdot\text{s}$ and $v = \dfrac{172\,\text{N}\cdot\text{s}}{70.0\,\text{kg}} \approx 2.46\,\tfrac{\text{m}}{\text{s}}$
-**Answer:** The speed of the student at the moment of leaving the plate is about $2.5\,\text{m/s}$ upwards. Two significant figures are enough, because the area is an estimate and the impulse is the difference of two almost equal numbers.
+**Answer:** The speed of the student at the moment of leaving the plate is about $2.5\,\text{m/s}$ upwards. Two significant figures are enough, because the area is an estimate and the impulse is the difference of two large numbers.
 **Reasonableness:** During the push-off the average net force is $\tfrac{172\,\text{N}\cdot\text{s}}{0.40\,\text{s}} = 430\,\text{N}$, so the average acceleration is about $6\,\text{m/s}^2$, and in $0.40\,\text{s}$ the speed increases by about $2.5\,\text{m/s}$. The result fits.
 
 ### d)

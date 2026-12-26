@@ -349,7 +349,7 @@
       "figure": "fy3-3/extrapolation-points",
       "answer": 90.9,
       "unit": "°C",
-      "tolerance": 0.05
+      "tolerance": 0.08
     }
   ],
   "level3": [
@@ -380,7 +380,7 @@
     {
       "id": "fy3-3-L3-04",
       "level": 3,
-      "text": "Henkilön kehon lämpötilaa mitattiin viisi kertaa kolmella menetelmällä lyhyessä ajassa. Suuhun asetettava digitaalinen lämpömittari on tässä viitemenetelmä. Taulukko on esimerkkiaineistoa.\n\na) Laske kunkin menetelmän lukemien keskiarvo. Kirjoita summa ennen jakamista. Muut kohdat tarkistat ratkaisusta.\n\nb) Laske otsamittarin keskiarvon ero viitemenetelmän keskiarvoon, $\\theta_\\text{suu} - \\theta_\\text{otsa}$, kelvineinä.\n\nc) Arvioi kunkin menetelmän hajontaa lukemien vaihteluvälin puolikkaalla. Onko otsamittarin ero systemaattista vai satunnaista virhettä? Perustele. Systemaattinen virhe poikkeaa joka mittauksessa samaan suuntaan, satunnainen virhe vaihtelee suuntaan ja toiseen.\n\nd) Henkilön lämpötila on suuhun mitattuna $37{,}6\\,{}^\\circ\\text{C}$, ja kuumeen raja on $37{,}5\\,{}^\\circ\\text{C}$. Oleta, että otsamittarin ero on aina sama. Mitä otsamittari näyttäisi keskimäärin, ja havaittaisiinko kuume?\n\nSyötä vastauslaatikkoon kohdan b) tulos.",
+      "text": "Henkilön kehon lämpötilaa mitattiin viisi kertaa kolmella menetelmällä lyhyessä ajassa. Suuhun asetettava digitaalinen lämpömittari on tässä viitemenetelmä. Taulukko on esimerkkiaineistoa.\n\na) Laske kunkin menetelmän lukemien keskiarvo. Kirjoita summa ennen jakamista. Muut kohdat tarkistat ratkaisusta.\n\nb) Laske, kuinka paljon pienempi otsamittarin keskiarvo on kuin viitemenetelmän keskiarvo, $\\theta_\\text{suu} - \\theta_\\text{otsa}$, kelvineinä.\n\nc) Arvioi kunkin menetelmän hajontaa lukemien vaihteluvälin puolikkaalla. Onko otsamittarin ero systemaattista vai satunnaista virhettä? Perustele. Systemaattinen virhe poikkeaa joka mittauksessa samaan suuntaan, satunnainen virhe vaihtelee suuntaan ja toiseen.\n\nd) Henkilön lämpötila on suuhun mitattuna $37{,}6\\,{}^\\circ\\text{C}$, ja kuumeen raja on $37{,}5\\,{}^\\circ\\text{C}$. Oleta, että otsamittarin ero on aina sama. Mitä otsamittari näyttäisi keskimäärin, ja havaittaisiinko kuume?\n\nSyötä vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "error",

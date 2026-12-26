@@ -124,7 +124,7 @@ def wax_fbd():
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(24, 2))
     d.force("N", (N * nrm[0], N * nrm[1]), (bc[0] - 20 * tdn[0], bc[1] + 20 * tdn[1]), "normal", surface=-deg, lab=(16, -6))
     d.force("F_mu", (-Fmu * tdn[0], -Fmu * tdn[1]), upc, "friction", surface=-deg, lab=(-6, -24))
-    d.component("G_x", "G", tdn, lab=(16, 18))
+    d.component("G_x", "G", tdn, lab=(26, 2))
     d.component("G_y", "G", (-nrm[0], -nrm[1]), lab=(-26, 2))
     d.draw()
     d.motion(r"\overline{a}", tdn, (346, 330), 60)

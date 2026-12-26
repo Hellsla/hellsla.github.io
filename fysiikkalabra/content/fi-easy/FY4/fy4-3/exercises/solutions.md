@@ -59,8 +59,8 @@ erikseen
 G 12000
 N 12000
 F 620 oikea
-F_i 380 vasen
-F_r 240 vasen
+F_i 380 vasen työntö
+F_r 240 vasen kitka
 a 0
 ```
 **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = F - F_\text{i} - F_\text{r} = 0$, joten $F_\text{r} = F - F_\text{i}$
@@ -112,8 +112,8 @@ a 0
 ```voimakuvio
 G 720
 F_n 720 ylös
-F_VU 65 oikea
-F_v 65 vasen
+F_VU 65 oikea työntö
+F_v 65 vasen työntö
 a 0
 ```
 **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = F_{\text{VU}} - F_\text{v} = 0$ ja $F_{\text{VU}} = F_{\text{UV}}$, joten $F_\text{v} = F_{\text{UV}}$
@@ -164,7 +164,7 @@ a 0
 ```voimakuvio
 G 4620
 F_n 4350 ylös
-F_v 270 ylös
+F_v 270 ylös työntö @ala
 a 0
 v alas
 ```

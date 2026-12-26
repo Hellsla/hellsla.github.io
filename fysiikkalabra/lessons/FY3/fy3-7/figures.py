@@ -68,7 +68,8 @@ def phase_diagram():
         T = g(p)
         ax.guide(T, p)
         ax.point(T, p, HOT)
-        f.tex(ax.X(T) + 14, ax.Y(p) + 8, name, "start")
+        if p == p1: f.tex(ax.X(T) - 10, ax.Y(p) - 14, name, "end")    # left of its point: the 100 °C line is on the right
+        else: f.tex(ax.X(T) + 14, ax.Y(p) + 8, name, "start")
     f.tex(ax.X(g(p0)), ax.y0 + 24, r"100\,{}^\circ\text{C}", "middle", w=100)
     ax.point(*tp, INK)
     f.line(ax.X(tp[0]), ax.Y(tp[1]), ax.X(tp[0]), ax.y0, MUTED, 1.5, "6 5")
@@ -234,9 +235,9 @@ def _vapour_option(name, desc, mode):
             _h2o(f, x, y, 1.0, r)
             a = math.radians(r + 40); f.arrow(x, y, x + math.cos(a) * 17, y + math.sin(a) * 17, MUTED, 2.5, 7)
     elif mode == "split":
-        for ox, oy in [(222, 82), (290, 90), (225, 160), (292, 164)]:
+        for ox, oy in [(224, 82), (288, 90), (226, 160), (288, 164)]:
             f.circle(ox, oy, 11, COLD_LIGHT, INK, 2)
-            for k, (dx, dy) in enumerate([(-24, -4), (22, 12)]):
+            for k, (dx, dy) in enumerate([(-19, -9), (16, 14)]):
                 f.circle(ox + dx, oy + dy, 6.5, WHITE, INK, 2)
             f.arrow(ox, oy, ox + 12, oy - 14, MUTED, 2.5, 7)
     elif mode == "bigger":

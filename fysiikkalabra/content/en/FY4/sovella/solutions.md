@@ -286,7 +286,7 @@ In the slower run B air resistance has a smaller effect, so wax A glides better 
 
 ### Hyväksytään myös
 - In part c the slope can also be obtained from a straight-line fit by a calculator or spreadsheet ($0.390$ and $0.245\,\text{m/s}^2$) or from two other points of the line far from each other. Slopes of $0.37\text{–}0.41\,\text{m/s}^2$ and $0.23\text{–}0.26\,\text{m/s}^2$ are accepted. This fills the tick *I read the slope …* in part c.
-- In part b the air resistance $\overline{F}_\text{v}$ may be drawn up the slope when it is named, but the problem does not require it. The tick *I drew every force …* in part b can still be earned.
+- In part b the air resistance $\overline{F}_\text{d}$ may be drawn up the slope when it is named, but the problem does not require it. The tick *I drew every force …* in part b can still be earned.
 - In part e, $a_0 = 0.43\text{–}0.47\,\text{m/s}^2$ is accepted as the point where the curve meets the vertical axis, and the $\mu_\text{A} \approx 0.022\text{–}0.026$ calculated from it. This fills the ticks *I extended the curve …* and *Using $a_0$ I …* in part e.
 
 ### Yleisiä virheitä

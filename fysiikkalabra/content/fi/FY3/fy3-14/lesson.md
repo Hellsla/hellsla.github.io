@@ -186,7 +186,7 @@ Jäljelle jäävän jään massa on $m_\text{j} - m_\text{s}$. Kuvaaja näyttä�
   <line x1="252.8" y1="310.0" x2="252.8" y2="70" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
   <circle cx="252.8" cy="310.0" r="6.5" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
   <circle cx="215.0" cy="310.0" r="6.5" fill="#1f2933"/>
-  <foreignObject x="246.78440731901352" y="62" width="150" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$26{,}6\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="257" y="68" width="150" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$26{,}6\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="108" y="76" width="128" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$\text{jäätä jää}$</div></foreignObject>
   <foreignObject x="108" y="110" width="128" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="350" y="256.0" width="220" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$\text{kaikki jää sulaa}$</div></foreignObject>

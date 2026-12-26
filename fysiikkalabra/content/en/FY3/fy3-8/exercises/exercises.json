@@ -168,7 +168,7 @@
         "data",
         "reasoning"
       ],
-      "text": "The table gives the volume of $1.000\\,\\text{kg}$ of water at different temperatures. The volume calculated from a density table is given to six significant figures, because the changes are small.\n\na) At which temperature in the table does water take up the least space, and what does that tell you about the density of water at that temperature?\n\nb) Calculate the temperature coefficient of the volume of water $\\gamma$ over the temperature range $4\\,{}^\\circ\\text{C} \\ldots 10\\,{}^\\circ\\text{C}$ in the unit $10^{-6}\\,\\tfrac{1}{\\text{K}}$. Use the volume at $4\\,{}^\\circ\\text{C}$ as the initial volume.\n\nc) Compare the result with the value $\\gamma = 210 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ valid at $20\\,{}^\\circ\\text{C}$ and explain why water differs from other liquids over the temperature range $0\\,{}^\\circ\\text{C} \\ldots 4\\,{}^\\circ\\text{C}$ and why the temperature of the water at the bottom of a deep lake in winter is about $4\\,{}^\\circ\\text{C}$.\n\nThe answer field takes the result of part b).",
+      "text": "The table gives the volume of $1.000\\,\\text{kg}$ of water at different temperatures. The volume calculated from a density table is given to six significant figures, because the changes are small.\n\na) At which temperature in the table does water take up the least space, and what does that tell you about the density of water at that temperature?\n\nb) Calculate the temperature coefficient of the volume of water $\\gamma$ over the temperature range $4\\,{}^\\circ\\text{C} \\ldots 10\\,{}^\\circ\\text{C}$ in the unit $10^{-6}\\,\\tfrac{1}{\\text{K}}$. Use the volume at $4\\,{}^\\circ\\text{C}$ as the initial volume.\n\nc) Compare the result with the value $\\gamma = 210 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ valid at $20\\,{}^\\circ\\text{C}$ and explain how water differs from other liquids over the temperature range $0\\,{}^\\circ\\text{C} \\ldots 4\\,{}^\\circ\\text{C}$ and why the temperature of the water at the bottom of a deep lake in winter is about $4\\,{}^\\circ\\text{C}$.\n\nThe answer field takes the result of part b).",
       "answer": 45,
       "unit": "10⁻⁶ 1/K",
       "tolerance": 0.04,
@@ -335,7 +335,7 @@
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "This comes from leaving $\\Delta T$ out: $\\alpha l_0 = 0.012\\,\\text{m}$. The change is also proportional to the change in temperature."
+          "feedback": "This comes from leaving $\\Delta T$ out: $\\alpha l_0 = 0.012\\,\\tfrac{\\text{m}}{\\text{K}}$. That is the elongation per kelvin. The change is also proportional to the change in temperature."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",

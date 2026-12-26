@@ -131,7 +131,9 @@ def ilmalierio():
     f.add(f'<ellipse cx="150" cy="170" rx="24" ry="100" fill="{COLD_LIGHT}" stroke="{COLD}" stroke-width="2"/>')
     f.line(150, 70, 420, 70, COLD, 2, "8 6"); f.line(150, 270, 420, 270, COLD, 2, "8 6")
     for k in range(18):                                                    # air parcels
-        f.circle(180 + 190 * rnd(k, 3), 90 + 160 * rnd(k, 8), 3, WHITE, COLD, 1.5)
+        x, y = 180 + 190 * rnd(k, 3), 90 + 160 * rnd(k, 8)
+        if not (236 < x < 334 and 150 < y < 190):                           # none under the label m = ρAvt
+            f.circle(x, y, 3, WHITE, COLD, 1.5)
     # the tower, nacelle and the rotor seen from the side
     f.path("M434,182 L428,340 H452 L446,182 Z", WHITE, INK, 2)
     f.add(f'<ellipse cx="420" cy="170" rx="10" ry="100" fill="none" stroke="{COLD}" stroke-width="2" stroke-dasharray="8 6"/>')

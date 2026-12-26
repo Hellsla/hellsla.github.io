@@ -207,9 +207,9 @@ So the table value $210 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ cannot be used over 
 
 Unlike most liquids, water shrinks when it warms up over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$.
 
-In winter the surface water of a lake cools, becomes denser and sinks until all the water is at about $4\,{}^\circ\text{C}$.
+In autumn the surface water of a lake cools, becomes denser and sinks until all the water is at about $4\,{}^\circ\text{C}$.
 
-After that the colder water is lighter and stays at the surface, so the water at the bottom stays at about $4\,{}^\circ\text{C}$ and the lake freezes from the surface.
+After that the colder water is less dense and stays at the surface, so even in winter the water at the bottom stays at about $4\,{}^\circ\text{C}$ and the lake freezes from the surface.
 
 **Reasonableness:** The coefficient $45 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is clearly smaller than the comparison value of part c), about a fifth of it, because $\gamma$ grows with temperature. Over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ the volume decreases, so the coefficient there is negative.
 
@@ -324,7 +324,7 @@ That is less than a fifth of the rise of the ethanol, so the scale marks would b
 ## fy3-8-L2-09
 **Given:** change in length $\Delta l = 2.0\,\text{mm}$ from the starting temperature $20\,{}^\circ\text{C}$; the $(T,\Delta l)$ graph
 **Find:** the temperature $T$ at which $\Delta l = 2.0\,\text{mm}$
-**Principle:** The measurement points lie on a line, so the change in length is directly proportional to the change in temperature: $\Delta l = k\,\Delta T$. The slope $k$ comes from the end points of the graph, and it is used to solve $\Delta T$.
+**Principle:** The graph is a straight line, so the change in length is directly proportional to the change in temperature: $\Delta l = k\,\Delta T$. The slope $k$ comes from the end points of the graph, and it is used to solve $\Delta T$.
 **Reading the graph:** The line starts at the grid intersection $(20\,{}^\circ\text{C};\ 0\,\text{mm})$ and ends at the intersection $(70\,{}^\circ\text{C};\ 3.0\,\text{mm})$. So $\Delta T_\text{whole} = 70\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 50\,\text{K}$ and $\Delta l_\text{whole} = 3.0\,\text{mm}$.
 **Formula:** $$\begin{aligned} \Delta l_\text{whole} &= k\,\Delta T_\text{whole} \\
 k &= \dfrac{\Delta l_\text{whole}}{\Delta T_\text{whole}} \\
@@ -335,7 +335,7 @@ T &= 20\,{}^\circ\text{C} + \Delta T
 $$
 **Conversions:** None needed: all lengths are in millimetres and the temperature changes in kelvins.
 **Substitution:** $k = \dfrac{3.0\,\text{mm}}{50\,\text{K}} = 0.060\,\dfrac{\text{mm}}{\text{K}}$, so $\Delta T = \dfrac{2.0\,\text{mm}}{0.060\,\text{mm/K}} = 33.3\,\text{K}$ and $T = 20\,{}^\circ\text{C} + 33.3\,\text{K} = 53.3\,{}^\circ\text{C}$
-**Answer:** $53\,{}^\circ\text{C}$, two significant figures, like the datum $2.0\,\text{mm}$. The values are read from grid intersections, so $51.7\ldots54.9\,{}^\circ\text{C}$ is accepted.
+**Answer:** $53\,{}^\circ\text{C}$, two significant figures, like the datum $2.0\,\text{mm}$. The temperature can also be read directly from the graph at the height $2.0\,\text{mm}$. Because of the reading accuracy, $51.7\ldots54.9\,{}^\circ\text{C}$ is accepted.
 **Reasonableness:** The change in length $2.0\,\text{mm}$ is two thirds of the whole change $3.0\,\text{mm}$, so the temperature must be two thirds of the way from $20\,{}^\circ\text{C}$ to $70\,{}^\circ\text{C}$: $20 + \dfrac{2}{3} \cdot 50 \approx 53\,{}^\circ\text{C}$. The result is inside the measured range $20\ldots70\,{}^\circ\text{C}$.
 
 ## fy3-8-L2-10

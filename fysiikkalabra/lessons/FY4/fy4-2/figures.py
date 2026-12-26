@@ -160,9 +160,9 @@ def strobe():
             f.arrow(x - 18 * adir, yroad + 30, x + 18 * adir, yroad + 30, A_COL, 4, 13)
         i_v = max(range(4), key=lambda i: vs[i])
         f.tex(xs[i_v] + 25 * vs[i_v] / 2, yroad - 84, r"\overline{v}", "middle", V_COL)
-        xa = xs[-1] + 26 if adir > 0 else xs[0] + 26
+        xa = xs[-1] + 26 if adir > 0 else xs[0] + 34
         f.tex(xa, yroad + 30, r"\overline{a}", "start", A_COL)
-    f.line(24, 196, 576, 196, MUTED, 1.5, "8 6")
+    f.line(24, 187, 576, 187, MUTED, 1.5, "8 6")
     return f.svg()
 
 
