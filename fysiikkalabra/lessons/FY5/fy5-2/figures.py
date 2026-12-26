@@ -253,9 +253,8 @@ def log_fbd():
     dim(f, X(3.0), X(4.0), 106, r"1{,}00\,\text{m}")
     f.circle(X(0.0), cy, 5, INK)
     f.tex(X(0.0) - 14, cy, r"\text{A}", "end")
-    f.tex(X(3.0) + 30, cy + 40, r"\text{B}", "start")
-    turn_arrow(f, X(0.0) + 34, 284, 26, -60, 200)
-    f.tex(X(0.0) + 76, 284, r"+", "start")
+    f.tex(X(3.0) + 14, cy + 40, r"\text{B}", "start")
+    turn_arrow(f, X(0.0) + 34, 284, 26, -60, 200)      # the "+" beside it is in the picture
     return f.svg()
 
 

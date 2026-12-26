@@ -232,7 +232,7 @@ $$\begin{aligned}
 &\phantom{E} = 0{,}060\,\text{kWh}
 \end{aligned}$$
 
-Uuni käyttää noin $0{,}060\,\text{kWh}$ eli $60\,\text{Wh}$ sähköenergiaa. Suuruusluokka on siis sadasosia kilowattitunnista. Väärät vaihtoehdot syntyvät yksikkövirheistä: minuuttien jakaminen luvulla $3600$ antaa $0{,}0010\,\text{kWh}$, minuuttien sijoittaminen tunteina $3{,}6\,\text{kWh}$, wattien sijoittaminen kilowatteina $60\,\text{kWh}$ ja wattien ja minuuttien tulo $3600\,\text{kWh}$. Järkevyys: yhden kilowatin laite käyttää tunnissa $1\,\text{kWh}$, ja kolme minuuttia on vain $\tfrac{1}{20}$ tunnista.
+Uuni käyttää noin $0{,}060\,\text{kWh}$ eli $60\,\text{Wh}$ sähköenergiaa. Energia on siis kuusi sadasosaa kilowattitunnista. Väärät vaihtoehdot syntyvät yksikkövirheistä: minuuttien jakaminen luvulla $3600$ antaa $0{,}0010\,\text{kWh}$, minuuttien sijoittaminen tunteina $3{,}6\,\text{kWh}$, wattien sijoittaminen kilowatteina $60\,\text{kWh}$ ja wattien ja minuuttien tulo $3600\,\text{kWh}$. Järkevyys: yhden kilowatin laite käyttää tunnissa $1\,\text{kWh}$, ja kolme minuuttia on vain $\tfrac{1}{20}$ tunnista.
 
 ## fy6-7-L1-10
 **Annettu:** teho $P = 1{,}5\,\text{kW}$, aika $t = 2{,}0\,\text{h}$; muunnos MAFY-taulukosta (Yksikkömuunnoksia, energia/työ, kilowattitunti) $1\,\text{kWh} = 3{,}6 \cdot 10^{6}\,\text{J}$

@@ -23,7 +23,6 @@ def resistor(f, cx, cy, vertical=False, w=76, h=28):
 
 def battery(f, cx, cy):
     """A battery on a vertical wire: the long thin plate (+) above, the short thick plate (−) below, with signs."""
-    f.rect(cx - 30, cy - 14, 60, 28, WHITE)                    # gap in the wire
     f.line(cx - 28, cy - 8, cx + 28, cy - 8, INK, 3)
     f.line(cx - 13, cy + 8, cx + 13, cy + 8, INK, 8)
     f.tex(cx - 36, cy - 22, "+", "end")

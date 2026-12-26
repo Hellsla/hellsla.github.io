@@ -193,7 +193,7 @@ The slope is read from two points of the fitted line that are far apart, the ori
 **Formula:** $$\begin{aligned} C &= \dfrac{Q}{U} \\ W &= \tfrac{1}{2} Q U \\ Q &= C U \\ W &= \tfrac{1}{2} C U^2 \end{aligned}$$
 **Conversions:** $C = 47.2\,\tfrac{\mu\text{C}}{\text{V}} = 47.2\,\mu\text{F} = 47.2 \cdot 10^{-6}\,\text{F}$
 **Substitution:** $W = \tfrac{1}{2} \cdot 47.2 \cdot 10^{-6}\,\text{F} \cdot (12\,\text{V})^2 = 3.40 \cdot 10^{-3}\,\text{J} = 3.40\,\text{mJ}$
-**Answer:** $3.4\,\text{mJ}$, two significant figures like the voltage and the slope. Fitting by eye varies, so about $3.3\text{–}3.5\,\text{mJ}$ is a good answer.
+**Answer:** $3.4\,\text{mJ}$, two significant figures like the voltage $12\,\text{V}$. Fitting by eye varies, so about $3.3\text{–}3.5\,\text{mJ}$ is a good answer.
 **Reasonableness:** The area of the triangle is $\tfrac{1}{2} \cdot 567\,\mu\text{C} \cdot 12\,\text{V} = 3402\,\mu\text{J} \approx 3.4\,\text{mJ}$, the same result. The capacitance $47\,\mu\text{F}$ is an ordinary value for an electrolytic capacitor.
 
 ## fy6-13-L2-06
@@ -255,9 +255,9 @@ For glass $U = 350\,\text{V}$, $C = 9.92\,\text{nF}$ and $W = \tfrac{1}{2} \cdot
 **Answer:** $6.9$, two significant figures like the values of the table. The ratio is a pure number with no unit.
 **Model answer c):** Substituting $C$ and $U$ into the formula of the energy gives $W = \tfrac{1}{8} \varepsilon_0 \varepsilon_\text{r} E_\text{max}^2 A d$, so with the same dimensions the energy is proportional to the quantity $\varepsilon_\text{r} E_\text{max}^2$.
 
-The relative permittivity of glass is $\tfrac{5.6}{2.1} = 2.7$ times that of Teflon, but the dielectric strength of Teflon is $\tfrac{60}{14} = 4.3$ times that of glass, and it enters the formula as a square: $4.3^2 = 18.4$.
+The relative permittivity of glass is $\tfrac{5.6}{2.1} \approx 2.67$ times that of Teflon, but the dielectric strength of Teflon is $\tfrac{60}{14} = 4.3$ times that of glass, and it enters the formula as a square: $\left(\tfrac{60}{14}\right)^2 \approx 18.4$.
 
-The ratio is $\tfrac{18.4}{2.7} \approx 6.9$: Teflon withstands a much greater voltage and therefore stores more energy, even though the capacitance of glass is greater.
+The ratio is $\tfrac{18.4}{2.67} \approx 6.9$: Teflon withstands a much greater voltage and therefore stores more energy, even though the capacitance of glass is greater.
 **Reasonableness:** For Teflon the voltage is $1500\,\text{V}$ and for glass $350\,\text{V}$, and the capacitances are $3.72\,\text{nF}$ and $9.92\,\text{nF}$. The ratio is obtained from these too: $\tfrac{3.72}{9.92} \cdot \left(\tfrac{1500}{350}\right)^2 = 0.375 \cdot 18.4 = 6.9$.
 
 ## fy6-13-L1-10

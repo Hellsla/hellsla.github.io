@@ -191,7 +191,7 @@ def task_string():
     for m in range(5): f.circle(x0 + (x1 - x0) * m / 4, yc, 5.5, INK, WHITE, 1.5)
     # ruler
     ry = 196
-    f.rect(x0 - 16, ry - 4, x1 - x0 + 32, 34, SAND_LIGHT, INK, 2, 3)
+    f.rect(x0 - 16, ry - 4, x1 - x0 + 44, 34, SAND_LIGHT, INK, 2, 3)
     per = (x1 - x0) / 1.20
     for i in range(13):
         x = x0 + per * 0.1 * i
@@ -200,7 +200,7 @@ def task_string():
         f.tex(x0 + per * v, ry + 22, s, "middle", size=20)
     for v, s in ((0.2, "0{,}20"), (0.6, "0{,}60"), (1.0, "1{,}00")):
         f.tex(x0 + per * v, ry + 22, s, "middle", size=20)
-    f.tex(x1 + 26, 248, r"x\ (\text{m})", "end", size=20)
+    f.tex(x1 - 4, 252, r"x\ (\text{m})", "end", size=20)
     return f.svg()
 
 

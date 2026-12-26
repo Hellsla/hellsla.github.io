@@ -56,11 +56,11 @@ The voltage between the terminals of a battery is called the **terminal voltage*
   <path d="M96,38 L102,51 L90,51 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="508" y="265.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{place}$</div></foreignObject>
   <foreignObject x="86" y="7.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V$</div></foreignObject>
-  <rect x="139.5" y="64" width="21.5" height="216" fill="#eef5f9"/>
+  <rect x="139.5" y="64" width="21.5" height="214.5" fill="#eef5f9"/>
   <foreignObject x="128.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E$</div></foreignObject>
-  <rect x="204.5" y="64" width="54.5" height="216" fill="#eef5f9"/>
+  <rect x="204.5" y="64" width="54.5" height="214.5" fill="#eef5f9"/>
   <foreignObject x="209.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
-  <rect x="367.5" y="64" width="54.5" height="216" fill="#eef5f9"/>
+  <rect x="367.5" y="64" width="54.5" height="214.5" fill="#eef5f9"/>
   <foreignObject x="372.5" y="65.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R$</div></foreignObject>
   <foreignObject x="64" y="259.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <line x1="96" y1="100" x2="150.5" y2="100" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>

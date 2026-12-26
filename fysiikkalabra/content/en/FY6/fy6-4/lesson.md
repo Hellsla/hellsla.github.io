@@ -42,7 +42,6 @@ In a parallel connection the resistors are in separate branches between the same
 <svg data-fig="parallel" viewBox="0 0 600 404" role="img" aria-label="Circuit diagram, not to scale: a battery and two resistors R1 and R2 in parallel. The current I leaving the positive terminal of the battery divides at a branching point into two branches carrying the currents I1 and I2, and the currents join again at the second branching point. The same voltage U as between the terminals of the battery is across both resistors." style="max-width:100%;font-size:24px">
   <path d="M86,182 L86,86 L476,86 L476,306 L86,306 L86,210" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M236,86 L236,196 L476,196" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="56" y="182" width="60" height="28" fill="#ffffff"/>
   <line x1="58" y1="188" x2="114" y2="188" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <line x1="73" y1="204" x2="99" y2="204" stroke="#1f2933" stroke-width="8" stroke-linecap="butt"/>
   <foreignObject x="30" y="159.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$+$</div></foreignObject>
