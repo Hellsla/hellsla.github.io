@@ -94,7 +94,7 @@ def tyo():
         f.rect(x0 + 14, fy, 172, 10, SAND_LIGHT); f.line(x0 + 14, fy, x0 + 186, fy, INK, 2)
         f.rect(cx - 36, fy - 56, 72, 56, SAND, INK, 2.5, 3)
         f.line(cx - 36, fy - 28, cx + 36, fy - 28, INK, 1.5)
-        f.arrow(cx - 34, 62, cx + 34, 62, BLUE, 3, 12); f.tex(cx + 40, 62, r"\overline{v}", "start", BLUE)
+        f.arrow(cx - 34, 62, cx + 34, 62, BLUE, 3, 12); f.tex(cx + 48, 62, r"\overline{v}", "start", BLUE)
         if k == 0:
             f.arrow(cx + 36, fy - 28, cx + 92, fy - 28, RED, 4, 15); f.tex(cx + 74, fy - 56, r"\overline{F}", "middle", RED)
             f.tex(cx, 262, r"W > 0", "middle")

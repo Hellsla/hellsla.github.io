@@ -266,7 +266,7 @@ def _lift(name, N_over_G, desc, wrong=None, v_force=False):
     G = 70.0
     d = FBD(f, 1.15, body=(cx, cy, w, h), a_dir=(0, 1) if not wrong else None, wrong=wrong)
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(20, -4))
-    d.force("N", (0, G * N_over_G), (cx - 12, cy + h / 2), "normal", surface=0, lab=(-22, 6))
+    d.force("N", (0, G * N_over_G), (cx - 12, cy + h / 2), "normal", surface=0, lab=(-34, 6))
     d.draw()
     if v_force:                                                    # the error: the velocity drawn as one more red force arrow
         (FBD(f, 1.15, body=(cx, cy, w, h), draw_body=False, wrong="velocity as a force")

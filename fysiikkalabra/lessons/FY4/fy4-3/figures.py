@@ -187,7 +187,7 @@ def luistelijat():
     ax, ay, aw, ah = 160, 330, 70, 60
     a = FBD(f, s, body=(ax, ay, aw, ah), a_dir=(-1, 0))
     a.force("G_A", (0, -SK["GA"]), (ax, ay), "gravity", tex=r"\overline{G}_A", lab=(-26, -6))
-    a.force("N_A", (0, SK["GA"]), (ax + 16, ay + ah / 2), "normal", surface=0, tex=r"\overline{N}_A", lab=(26, 4))
+    a.force("N_A", (0, SK["GA"]), (ax + 16, ay + ah / 2), "normal", surface=0, tex=r"\overline{N}_A", lab=(34, 4))
     a.force("F_BA", (-SK["F"], 0), (ax + aw / 2, ay - 14), "applied", push=True, tex=r"\overline{F}_{BA}", lab=(6, -22))
     a.draw()
     bx, by, bw, bh = 455, 345, 56, 40
@@ -337,8 +337,8 @@ def anturit():
         pts = " ".join(f"{n(X(r[0]))},{n(Y(r[idx]))}" for r in rows)
         f.add(f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>')
         for r in rows: f.circle(X(r[0]), Y(r[idx]), 5.5, col, WHITE, 2)
-    f.tex(X(0.10) + 18, Y(-PEAK) + 4, r"F_A\ (\text{kärry A})", "start", INK)
-    f.tex(X(0.10) + 18, Y(PEAK) - 4, r"F_B\ (\text{kärry B})", "start", HOT)
+    f.tex(X(0.11) + 14, Y(-PEAK) + 4, r"F_A\ (\text{kärry A})", "start", INK)
+    f.tex(X(0.11) + 14, Y(PEAK) - 4, r"F_B\ (\text{kärry B})", "start", HOT)
     return f.svg()
 
 
@@ -419,12 +419,12 @@ def _crate_option(fid, label, kind):
     d.force("G", (0, -90), (cx, cy), "gravity", lab=(22, -6))
     d.force("N", (0, 90), (cx + 30, cy + h / 2), "normal", surface=0, lab=(24, 6))
     if kind == "fwd":
-        d.force("F_mu", (60, 0), (cx + w / 2, cy + h / 2), "friction", surface=0, lab=(18, 16))
+        d.force("F_mu", (60, 0), (cx + w / 2, cy + h / 2), "friction", surface=0, lab=(18, 34))
     if kind == "back":
-        d.force("F_mu", (-60, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-18, 16))
+        d.force("F_mu", (-60, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-18, 34))
     if kind == "both":
-        d.force("F_mu1", (60, 0), (cx + w / 2, cy + h / 2), "friction", surface=0, lab=(18, 16), tex=r"\overline{F}_{\mu 1}")
-        d.force("F_mu2", (-60, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-18, 16), tex=r"\overline{F}_{\mu 2}")
+        d.force("F_mu1", (60, 0), (cx + w / 2, cy + h / 2), "friction", surface=0, lab=(18, 34), tex=r"\overline{F}_{\mu 1}")
+        d.force("F_mu2", (-60, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-18, 34), tex=r"\overline{F}_{\mu 2}")
     d.draw()
     return f.svg()
 

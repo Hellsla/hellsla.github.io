@@ -122,8 +122,8 @@ def ramppi():
         xs = foot + hk / math.tan(ang)
         _cart(f, x0 + 56, yfl, 0)
         _cart(f, xs + 4, yfl - hk - 3, -50, op=0.55)
-        f.arrow(x0 + 42, yfl - 46, x0 + 42 + 30 * k, yfl - 46, V_COL, 4, 13)
-        f.tex(x0 + 42 + 15 * k, yfl - 72, tag, "middle", V_COL)
+        f.arrow(x0 + 42, yfl - (60 if k == 1 else 46), x0 + 42 + 30 * k, yfl - (60 if k == 1 else 46), V_COL, 4, 13)
+        f.tex(x0 + 42 + 15 * k, yfl - (86 if k == 1 else 72), tag, "middle", V_COL)
         f.line(x0 + 24, yfl - hk, xs - 2, yfl - hk, MUTED, 1.5, "7 6")
         f.line(x0 + 24, yfl, x0 + 24, yfl - hk, INK, 2)
         f.line(x0 + 18, yfl - hk, x0 + 30, yfl - hk, INK, 2)
@@ -150,7 +150,7 @@ def polut():
     f.line(58, ytop + 30, 58, yfl - 50, MUTED, 1.5, "6 6")
     f.circle(58, yfl - 14, 11, HOT, INK, 2)
     f.arrow(86, yfl - 84, 86, yfl - 84 + L, V_COL, 4, 13)
-    f.tex(96, yfl - 60, r"\overline{v}", "start", V_COL)
+    f.tex(104, yfl - 60, r"\overline{v}", "start", V_COL)
     # the ramps: a tower each, the ramp to the floor, the cart at the foot with its arrow above it
     for tx0, foot, gid in ((120, 200, "fy47-ps"), (296, 470, "fy47-pg")):
         f.rect(tx0, ytop, 18, yfl - ytop, SAND_DARK, INK, 2)

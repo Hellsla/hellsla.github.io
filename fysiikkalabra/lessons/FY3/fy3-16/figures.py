@@ -94,7 +94,7 @@ def cooling_circuit():
     f.tex(455, 270, '\\text{jäähdytin}', 'middle', w=137)
     f.add('<path d="M106,172.8 H137.0 V164.0 L168,180 L137.0,196.0 V187.2 H106 Z" fill="url(#fy316c-heat)"/>')
     f.add('<path d="M510,164.8 H541.0 V156.0 L572,172 L541.0,188.0 V179.2 H510 Z" fill="url(#fy316c-heat)"/>')
-    f.tex(112, 218, 'P', 'start', w=50)
+    f.tex(112, 218, 'P', 'start', color='#ffffff', w=50)
     f.tex(520, 138, 'P', 'start', w=50)
     f.tex(299, 100, 'T_2', 'middle', color='#c92a2a', w=110)
     f.tex(271, 258, 'T_1', 'middle', color='#1971c2', w=70)
