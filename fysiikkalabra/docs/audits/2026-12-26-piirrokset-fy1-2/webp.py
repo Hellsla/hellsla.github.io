@@ -257,6 +257,70 @@ def two_friends():
     save(res.convert("RGB"), path)
 
 
+def hero_fy16():
+    """The hammer and the feather leave the astronaut's two hands at the same height: the hanging arm is stretched out
+    like the other one and the feather falls under it. The same moments are shown as before, at the same heights."""
+    path = "assets/pics/fy1/fy1-6-hero.webp"
+    im = original(path); src = im.load()
+    out = im.copy(); px = out.load()
+    axis = 601                                                                  # the middle of the astronaut
+    ghosts = im.crop((878, 290, 944, 632))                                     # the three feathers, as painted
+    sky = Image.new("RGB", ghosts.size); q = sky.load()
+    for y in range(sky.height):                                                # the sky and ground behind them, level by level
+        l, r = src[874, 290 + y], src[950, 290 + y]
+        if 312 <= y <= 326: l, r = src[874, 290 + 328], src[950, 290 + 328]
+        for x in range(sky.width):
+            t = (878 + x - 874) / 76
+            q[x, y] = tuple(round(l[i] * (1 - t) + r[i] * t) for i in range(3))
+    keep = ImageChops.difference(ghosts, sky).convert("L").point(lambda v: 255 if v > 9 else 0)
+    k = keep.load()
+    for y in range(312, 326):                                                  # not the dashed line
+        for x in range(keep.width):
+            if not 36 <= x <= 45: k[x, y] = 0
+    for y in range(195, keep.height):                                          # the third feather stands on the ground
+        for x in range(keep.width):
+            if not 6 <= x <= 58: k[x, y] = 0
+    for y in range(224, 252):                                                  # no trace of the horizon's edge beside it
+        for x in range(keep.width):
+            if not 7 <= x <= (46 if 232 <= y <= 244 else 56): k[x, y] = 0
+    keep = keep.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(0.6))
+    out.paste(sky, (878, 290))
+    ImageDraw.Draw(out).rectangle((874, 600, 980, 615), fill=src[985, 608])
+    ImageDraw.Draw(out).rectangle((876, 616, 946, 632), fill=src[985, 624])
+    out.paste(ghosts, (362, 290), keep)
+    # the hanging arm goes: backpack, sky and the suit's side are drawn where it was
+    for y in range(232, 432):
+        for x in range(486, 527): px[x, y] = src[462, y]
+    def pack(d, s):
+        d.rounded_rectangle(s(488, 247, 562, 418), radius=15 * SS, fill=src[500, 408] + (255,))
+        d.rounded_rectangle(s(488, 247, 505, 418), radius=8 * SS, fill=(189, 197, 207, 255))
+    out = over(out, pack)
+    suit = src[560, 390]
+    ImageDraw.Draw(out).rectangle((527, 270, 562, 432), fill=suit)
+    def side_line(d, s): d.line(s(527, 270, 527, 432), fill=INK, width=4 * SS); d.line(s(527, 432, 564, 432), fill=INK, width=4 * SS)
+    out = over(out, side_line)
+    # the other arm, mirrored
+    box = (636, 246, 812, 294)
+    def arm(d, s): d.rounded_rectangle(s(636.5, 248, 812, 290.5), radius=21 * SS, fill=255)
+    m = mask_of(im.size, arm).crop(box).transpose(Image.FLIP_LEFT_RIGHT)
+    out.paste(im.crop(box).transpose(Image.FLIP_LEFT_RIGHT), (2 * axis - box[2], box[1]), m)
+    for y in range(244, 296):                                                  # the knob at the end of the old arm
+        for x in range(797, 842): px[x, y] = src[862, y]
+    # two gloved hands, open: thumb and fingers
+    def glove(x0, y0, mirror):
+        def cap(a, b): return (f'<path d="M{a[0]},{a[1]} L{b[0]},{b[1]}" stroke="#1e2732" stroke-width="12" stroke-linecap="round"/>'
+                               f'<path d="M{a[0]},{a[1]} L{b[0]},{b[1]}" stroke="#c3d0dc" stroke-width="5.5" stroke-linecap="round"/>')
+        body = (cap((8, 6), (5, 19)) + cap((17, 5), (20, 20)) + cap((25, 0), (33, 15)) + cap((28, -8), (40, 3))
+                + '<path d="M0,-19 Q22,-24 31,-12 Q37,-2 27,6 Q18,12 0,13 Z" fill="#c3d0dc" stroke="#1e2732" stroke-width="3.6" stroke-linejoin="round"/>'
+                + '<rect x="-9" y="-22" width="12" height="44" rx="5" fill="#9aa8b6" stroke="#1e2732" stroke-width="3.6"/>')
+        return f'<g transform="translate({x0},{y0}) scale({mirror},1)">{body}</g>'
+    res = out.convert("RGBA")
+    res.alpha_composite(svg_layer(im.size, glove(800, 265, 1) + glove(2 * axis - 800, 265, -1)
+                        + '<rect x="508" y="253" width="21" height="31" rx="3" fill="#d2232a" stroke="#1e2732" stroke-width="3"/>'
+                        + '<path d="M335,608 H458 M868,608 H872" stroke="#f4f6f9" stroke-width="3.5" stroke-dasharray="12 7"/>'))
+    save(res.convert("RGB"), path)
+
+
 if __name__ == "__main__":
-    for name in sys.argv[1:] or ["ramp_ball", "two_balls", "hero_fy12", "hero_fy13", "two_friends"]:
+    for name in sys.argv[1:] or ["ramp_ball", "two_balls", "hero_fy12", "hero_fy13", "two_friends", "hero_fy16"]:
         globals()[name]()
