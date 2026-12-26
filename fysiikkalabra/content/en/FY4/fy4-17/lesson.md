@@ -55,7 +55,7 @@
 ## Key idea
 
 ### A liquid pushes a body upwards
-When a body is in a liquid or a gas, the surrounding substance presses on it from every side. The pressure is greater deeper down (chapter *Pressure and hydrostatic pressure*), so the force on the bottom surface of the body is greater than the force on its top surface. The forces on the sides cancel each other. What is left is an upward force, the **buoyant force** $\overline{F}_\text{buoyancy}$. The buoyant force is one of the forces acting on the body, like the weight $\overline{G}$, and it is caused by the liquid or gas around the body. When the liquid is at rest, the buoyant force points straight up. The figure shows the forces that hydrostatic pressure exerts on a submerged cube.
+When a body is in a liquid or a gas, the surrounding substance presses on it from every side. The pressure is greater deeper down (chapter *Pressure and hydrostatic pressure*), so the force on the bottom surface of the body is greater than the force on its top surface. The forces on the sides cancel each other. What is left is an upward force, the **buoyant force** $\overline{F}_\text{b}$. The buoyant force is one of the forces acting on the body, like the weight $\overline{G}$, and it is caused by the liquid or gas around the body. When the liquid is at rest, the buoyant force points straight up. The figure shows the forces that hydrostatic pressure exerts on a submerged cube.
 
 <svg data-fig="noste" viewBox="0 0 600 420" role="img" aria-label="A cube completely submerged in a container of water, and the pressure forces that the water exerts on it as red arrows; the length of an arrow is proportional to the depth. A short downward force acts on the top face and a longer upward force on the bottom face. On each side two arrows point towards the cube, the lower ones longer, and opposite arrows are equally long. Three arrows are drawn on the top face and on the bottom face. On the right, the buoyant force upwards: its length is the difference between one arrow of the bottom face and one arrow of the top face." style="max-width:100%;font-size:24px">
   <rect x="14" y="30" width="382" height="376" fill="#eef5f9"/>
@@ -89,7 +89,7 @@ When a body is in a liquid or a gas, the surrounding substance presses on it fro
   <foreignObject x="456.5" y="135.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{total:}$</div></foreignObject>
   <line x1="498" y1="278" x2="498" y2="241" stroke="#c92a2a" stroke-width="5" stroke-linecap="butt"/>
   <path d="M498,224 L506,242 L490,242 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="431.5" y="183.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
+  <foreignObject x="475.5" y="183.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{b}$</div></foreignObject>
   <foreignObject x="431.5" y="297.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{side forces}$</div></foreignObject>
   <foreignObject x="438" y="327.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{cancel out}$</div></foreignObject>
 </svg>
@@ -102,7 +102,7 @@ Besides the weight and the buoyant force, a body in a liquid may be acted on by 
 
 For a body released from rest: if the buoyant force is smaller than the weight, the body sinks. If it is greater than the weight, a body completely under water rises towards the surface. If the two are equal, a completely submerged body stays where it is; its average density equals that of the liquid. The forces set the direction of the acceleration, not always the direction of the motion at that instant. Once at the surface, the body sticks partly out of the water, so the displaced volume and the buoyant force decrease. When the buoyant force equals the weight, the body **floats** at rest, partly submerged.
 
-<svg data-fig="ydin" viewBox="0 0 600 450" role="img" aria-label="Three situations in water, forces to scale. At the top a vessel of water and a body, below the free-body diagram of the body, in which the body is a rectangle. On the left an aluminium body, smaller than the wooden body, is completely under water: a blue velocity arrow down, the weight G from the centre down and the buoyant force F_buoyancy pointing up and ending at the bottom surface, about 37 per cent of the weight, and an orange acceleration arrow down. In the middle a wooden body floats partly under water at rest: the weight down and the buoyant force up, equally long, the acceleration is zero. On the right a released wooden body is completely under water near the bottom: just after the release the buoyant force up is longer than the weight (the density of wood is 600 kg/m³), and an orange acceleration arrow points up." style="max-width:100%;font-size:30px">
+<svg data-fig="ydin" viewBox="0 0 600 450" role="img" aria-label="Three situations in water, forces to scale. At the top a vessel of water and a body, below the free-body diagram of the body, in which the body is a rectangle. On the left an aluminium body, smaller than the wooden body, is completely under water: a blue velocity arrow down, the weight G from the centre down and the buoyant force F_b pointing up and ending at the bottom surface, about 37 per cent of the weight, and an orange acceleration arrow down. In the middle a wooden body floats partly under water at rest: the weight down and the buoyant force up, equally long, the acceleration is zero. On the right a released wooden body is completely under water near the bottom: just after the release the buoyant force up is longer than the weight (the density of wood is 600 kg/m³), and an orange acceleration arrow points up." style="max-width:100%;font-size:30px">
   <defs><linearGradient id="fy417-t0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t200" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t400" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
   <line x1="14" y1="190" x2="586" y2="190" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <line x1="200" y1="36" x2="200" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
@@ -123,11 +123,11 @@ For a body released from rest: if the buoyant force is smaller than the weight, 
   <foreignObject x="136.5" y="324.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="72" y1="311.5" x2="72" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M72,282 L80,300 L64,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="-5.5" y="362" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
+  <foreignObject x="41.5" y="362" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{b}$</div></foreignObject>
   <line x1="160" y1="236" x2="160" y2="274" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M153.5,263 L160,276 L166.5,263" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="140.5" y="276" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
-  <foreignObject x="6" y="406" width="180" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{buoyancy} < G$</div></foreignObject>
+  <foreignObject x="61" y="406" width="70" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{b} < G$</div></foreignObject>
   <foreignObject x="254.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{floats}$</div></foreignObject>
   <rect x="210" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="211" y="78" width="127.5" height="89" fill="url(#fy417-t200)" stroke="none" stroke-width="0"/>
@@ -143,9 +143,9 @@ For a body released from rest: if the buoyant force is smaller than the weight, 
   <foreignObject x="322.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="272" y1="330" x2="272" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M272,282 L280,300 L264,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="190.5" y="336.5" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
+  <foreignObject x="237.5" y="336.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{b}$</div></foreignObject>
   <foreignObject x="332.5" y="196" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#6b7480">$a = 0$</div></foreignObject>
-  <foreignObject x="206" y="406" width="180" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{buoyancy} = G$</div></foreignObject>
+  <foreignObject x="261" y="406" width="70" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{b} = G$</div></foreignObject>
   <foreignObject x="461" y="7.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{rises}$</div></foreignObject>
   <rect x="410" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="411" y="78" width="127.5" height="89" fill="url(#fy417-t400)" stroke="none" stroke-width="0"/>
@@ -164,11 +164,11 @@ For a body released from rest: if the buoyant force is smaller than the weight, 
   <foreignObject x="522.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="472" y1="362" x2="472" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M472,282 L480,300 L464,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="390.5" y="368.5" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
+  <foreignObject x="437.5" y="368.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{b}$</div></foreignObject>
   <line x1="560" y1="266" x2="560" y2="232" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M566.5,243 L560,230 L553.5,243" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="540.5" y="186" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
-  <foreignObject x="406" y="406" width="180" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{buoyancy} > G$</div></foreignObject>
+  <foreignObject x="461" y="406" width="70" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{b} > G$</div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -181,25 +181,25 @@ Yes: the buoyant force is the weight of $1.0\,\text{dm}^3$ of water, about $9.8\
 The buoyant force is the weight of the displaced liquid. Its mass is the density times the displaced volume, and the weight is the mass times $g$:
 ```latex
 \begin{aligned}
-F_\text{buoyancy} &= G_\text{disp} \\
+F_\text{b} &= G_\text{disp} \\
 &= m_\text{disp}\,g \\
 &= \rho_\text{liquid}\,V_\text{disp}\,g
 \end{aligned}
 ```
-where $F_\text{buoyancy}$ is the buoyant force ($\text{N}$), $\rho_\text{liquid}$ the density of the liquid or gas ($\text{kg/m}^3$), $V_\text{disp}$ the displaced volume, that is, the volume of the part of the body inside the liquid ($\text{m}^3$), and $g = 9.81\,\text{m/s}^2$. The density of water is $1000\,\text{kg/m}^3$, of sea water $1.02 \cdot 10^3\,\text{kg/m}^3$ and of air $1.29\,\text{kg/m}^3$.
+where $F_\text{b}$ is the buoyant force ($\text{N}$), $\rho_\text{liquid}$ the density of the liquid or gas ($\text{kg/m}^3$), $V_\text{disp}$ the displaced volume, that is, the volume of the part of the body inside the liquid ($\text{m}^3$), and $g = 9.81\,\text{m/s}^2$. The density of water is $1000\,\text{kg/m}^3$, of sea water $1.02 \cdot 10^3\,\text{kg/m}^3$ and of air $1.29\,\text{kg/m}^3$.
 
 ### A floating body
 When a body floats at rest, the net force is zero, so the buoyant force equals the weight. The weight of the body is its density times its volume times $g$. When these are set equal, $g$ cancels:
 ```latex
 \begin{aligned}
-&F_\text{buoyancy} = G \\
+&F_\text{b} = G \\
 &\rho_\text{liquid}\,V_\text{disp}\,g = \rho_\text{body}\,V\,g \\
 &\frac{V_\text{disp}}{V} = \frac{\rho_\text{body}}{\rho_\text{liquid}}
 \end{aligned}
 ```
 So the fraction of the volume of the body that is under water is given by the ratio of the densities of the body and the liquid. The body in the figure is wood with a density of $600\,\text{kg/m}^3$, so $60\,\%$ of its volume is under water. Floating is possible only if the density of the body is smaller than the density of the liquid, because the fraction cannot be more than $1$.
 
-<svg data-fig="kaava" viewBox="0 0 600 370" role="img" aria-label="On the left a vessel of water in which a cube with a density of 600 kg/m³ floats: 60 per cent of the height of the cube is below the water surface, to scale. A vertical dimension line on the left of the cube marks the whole volume V of the cube, and one on the right marks the part under water, V_disp. On the right the free-body diagram of the cube: the weight G from the centre down and the buoyant force F_buoyancy pointing up and ending at the bottom surface, equally long. Below, the equation V_disp/V = ρ_body/ρ_liquid = 0.60." style="max-width:100%;font-size:24px">
+<svg data-fig="kaava" viewBox="0 0 600 370" role="img" aria-label="On the left a vessel of water in which a cube with a density of 600 kg/m³ floats: 60 per cent of the height of the cube is below the water surface, to scale. A vertical dimension line on the left of the cube marks the whole volume V of the cube, and one on the right marks the part under water, V_disp. On the right the free-body diagram of the cube: the weight G from the centre down and the buoyant force F_b pointing up and ending at the bottom surface, equally long. Below, the equation V_disp/V = ρ_body/ρ_liquid = 0.60." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="fy417-kaava-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
   <rect x="100" y="40" width="210" height="250" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="101" y="120" width="207.5" height="169" fill="url(#fy417-kaava-w)" stroke="none" stroke-width="0"/>
@@ -224,15 +224,15 @@ So the fraction of the volume of the body that is under water is given by the ra
   <foreignObject x="507.5" y="233.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="476" y1="275" x2="476" y2="192" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M476,175 L484,193 L468,193 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="375.5" y="280.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
-  <foreignObject x="427.5" y="311.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_\text{buoyancy} = G$</div></foreignObject>
+  <foreignObject x="419.5" y="280.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{b}$</div></foreignObject>
+  <foreignObject x="471" y="311.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_\text{b} = G$</div></foreignObject>
 </svg>
 
 ### A submerged body
-When a body is completely inside a liquid, $V_\text{disp} = V$ and the buoyant force is $\rho_\text{liquid} V g$. The buoyant force does not depend on the depth as long as the density of the liquid, the displaced volume and $g$ stay the same. If the body is at rest hanging on a string, the string and the buoyant force act upwards and the weight downwards: $T + F_\text{buoyancy} = G$. So a spring scale shows a reading smaller than the weight. If the body is released, the equation of motion at the moment of release, when the resistance of the liquid is still zero, is $F_\text{buoyancy} - G = ma$ with the positive direction up: a body denser than the liquid sinks and a less dense one rises. The equation ignores the motion of the surrounding liquid. In reality the acceleration is smaller, because some of the liquid must also be set in motion.
+When a body is completely inside a liquid, $V_\text{disp} = V$ and the buoyant force is $\rho_\text{liquid} V g$. The buoyant force does not depend on the depth as long as the density of the liquid, the displaced volume and $g$ stay the same. If the body is at rest hanging on a string, the string and the buoyant force act upwards and the weight downwards: $T + F_\text{b} = G$. So a spring scale shows a reading smaller than the weight. If the body is released, the equation of motion at the moment of release, when the resistance of the liquid is still zero, is $F_\text{b} - G = ma$ with the positive direction up: a body denser than the liquid sinks and a less dense one rises. The equation ignores the motion of the surrounding liquid. In reality the acceleration is smaller, because some of the liquid must also be set in motion.
 
 ### Buoyant force in air
-Air is a gas, so it also produces a buoyant force $\rho_\text{air} V g$ on every body. The buoyant force on the volume of $0.070\,\text{m}^3$ of a person is only about $0.9\,\text{N}$, while the weight of the person is about $690\,\text{N}$, so it goes unnoticed. In a helium balloon the buoyant force is greater than the weight of the balloon and the helium together, and the balloon rises. If the balloon is pressed against the ceiling, the ceiling pushes it down with the normal force $\overline{N}$, and in equilibrium $F_\text{buoyancy} = G + N$.
+Air is a gas, so it also produces a buoyant force $\rho_\text{air} V g$ on every body. The buoyant force on the volume of $0.070\,\text{m}^3$ of a person is only about $0.9\,\text{N}$, while the weight of the person is about $690\,\text{N}$, so it goes unnoticed. In a helium balloon the buoyant force is greater than the weight of the balloon and the helium together, and the balloon rises. If the balloon is pressed against the ceiling, the ceiling pushes it down with the normal force $\overline{N}$, and in equilibrium $F_\text{b} = G + N$.
 
 ### Why does a steel ship float?
 Steel is denser than water, but the hull of a ship is hollow and full of air. The ship displaces such a large volume of water that the weight of that water equals the weight of the ship with its cargo. The mean density of the ship, that is, its mass divided by the whole volume of the hull including the air spaces, is smaller than the density of water. A steel ball is solid and its density is greater than that of water, so it sinks.
@@ -252,16 +252,16 @@ We want the fraction $\tfrac{V_\text{disp}}{V}$ and the depth $h$.
 
 <!-- vaihe -->
 
-**Free-body diagram.** In the free-body diagram the cube is a rectangle. The weight $\overline{G}$ starts at the centre and points down. The buoyant force $\overline{F}_\text{buoyancy}$ points up and ends at the bottom surface. The cube is at rest, so the arrows are equally long. The positive direction is up.
+**Free-body diagram.** In the free-body diagram the cube is a rectangle. The weight $\overline{G}$ starts at the centre and points down. The buoyant force $\overline{F}_\text{b}$ points up and ends at the bottom surface. The cube is at rest, so the arrows are equally long. The positive direction is up.
 
-<svg data-fig="esimerkki" viewBox="0 0 600 300" role="img" aria-label="The free-body diagram of the floating cube of the example, the cube as a rectangle: the weight G from the centre down and the buoyant force F_buoyancy pointing up and ending at the bottom surface, equally long. On the right a small arrow y pointing up: the positive direction is up." style="max-width:100%;font-size:24px">
+<svg data-fig="esimerkki" viewBox="0 0 600 300" role="img" aria-label="The free-body diagram of the floating cube of the example, the cube as a rectangle: the weight G from the centre down and the buoyant force F_b pointing up and ending at the bottom surface, equally long. On the right a small arrow y pointing up: the positive direction is up." style="max-width:100%;font-size:24px">
   <rect x="245" y="88" width="90" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="290" y1="110" x2="290" y2="168.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M290,185.5 L282,167.5 L298,167.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="299.5" y="167" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="264" y1="207.5" x2="264" y2="149" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M264,132 L272,150 L256,150 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="163.5" y="219" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
+  <foreignObject x="207.5" y="219" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{b}$</div></foreignObject>
   <line x1="470" y1="190" x2="470" y2="133" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <path d="M470,124 L474.5,134 L465.5,134 Z" fill="#6b7480" stroke-linejoin="round"/>
   <foreignObject x="460" y="91.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$y$</div></foreignObject>
@@ -272,7 +272,7 @@ We want the fraction $\tfrac{V_\text{disp}}{V}$ and the depth $h$.
 **Formula solved.** From the diagram we write the net force and solve the displaced volume, the fraction and the depth:
 ```latex
 \begin{aligned}
-&F_\text{buoyancy} - G = 0 \\
+&F_\text{b} - G = 0 \\
 &\rho g V_\text{disp} = mg \\
 &V_\text{disp} = \frac{m}{\rho} \\
 &\frac{V_\text{disp}}{V} = \frac{m}{\rho L^3} \\
@@ -328,11 +328,11 @@ h &= \frac{V_\text{disp}}{L^2} \\
 **Reasonableness.** The density of the cube is $\rho_\text{body} = 0.640\,\text{kg} : (1.00 \cdot 10^{-3}\,\text{m}^3) = 640\,\text{kg/m}^3$, which is smaller than the density of water, so the cube should indeed float. The ratio of the densities $640 : 1000 = 0.640$ is the same as the fraction. Because the cube has a uniform cross-section, the fraction of the volume equals the fraction of the height: $0.640 \cdot 10.0\,\text{cm} = 6.40\,\text{cm}$.
 
 ## Common misconception
-It is often thought that a light body floats and a heavy one sinks. What decides, however, is the density: a big ship is enormously heavy but floats, and a small steel ball sinks. Another mistake is to think that the buoyant force is greater deeper down. When a body is completely in the liquid, the buoyant force does not change with depth, because the displaced volume stays the same. A third mistake is to claim that no buoyant force acts on a sinking body. The reading of a spring scale in water is smaller than in air, even if the body sinks. A fourth mistake is to always write $F_\text{buoyancy} = G$: the buoyant force equals the weight only when the body has no vertical acceleration and no other vertical force (a string, a rod or the bottom) acts on it, as for a floating body.
+It is often thought that a light body floats and a heavy one sinks. What decides, however, is the density: a big ship is enormously heavy but floats, and a small steel ball sinks. Another mistake is to think that the buoyant force is greater deeper down. When a body is completely in the liquid, the buoyant force does not change with depth, because the displaced volume stays the same. A third mistake is to claim that no buoyant force acts on a sinking body. The reading of a spring scale in water is smaller than in air, even if the body sinks. A fourth mistake is to always write $F_\text{b} = G$: the buoyant force equals the weight only when the body has no vertical acceleration and no other vertical force (a string, a rod or the bottom) acts on it, as for a floating body.
 
 ## Summary
-- The buoyant force $\overline{F}_\text{buoyancy}$ is the force that a liquid or gas exerts on a body. In a liquid at rest it points straight up, and it arises because pressure increases with depth.
-- Archimedes' principle: the buoyant force equals the weight of the displaced liquid or gas, $F_\text{buoyancy} = \rho_\text{liquid} V_\text{disp} g$. It does not depend on the substance of the body, nor on the depth when the body is completely in the liquid and the density of the liquid and $g$ are constant.
-- A body sinks if the buoyant force is smaller than the weight and rises if it is greater. A floating body is at rest partly submerged, and then $F_\text{buoyancy} = G$.
+- The buoyant force $\overline{F}_\text{b}$ is the force that a liquid or gas exerts on a body. In a liquid at rest it points straight up, and it arises because pressure increases with depth.
+- Archimedes' principle: the buoyant force equals the weight of the displaced liquid or gas, $F_\text{b} = \rho_\text{liquid} V_\text{disp} g$. It does not depend on the substance of the body, nor on the depth when the body is completely in the liquid and the density of the liquid and $g$ are constant.
+- A body sinks if the buoyant force is smaller than the weight and rises if it is greater. A floating body is at rest partly submerged, and then $F_\text{b} = G$.
 - For a floating body $\tfrac{V_\text{disp}}{V} = \tfrac{\rho_\text{body}}{\rho_\text{liquid}}$. A body floats only if its density is smaller than the density of the liquid; the mean density of a ship is small because the hull is hollow.
 - In a free-body diagram the weight points down and the buoyant force up. The buoyant force is calculated from the density of the liquid, not of the body, and it exists in air too.

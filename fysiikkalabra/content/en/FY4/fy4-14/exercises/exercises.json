@@ -111,7 +111,7 @@
     {
       "id": "fy4-14-L1-08",
       "level": 1,
-      "text": "The mass of a skydiver with equipment is $60.0\\,\\text{kg}$. When the parachute opens, the skydiver is still moving downward, and the air resistance is $1500\\,\\text{N}$.\n\nA student solved the magnitude of the net force like this: “The skydiver moves down, so the net force points down and its magnitude is $mg + F_\\text{v} = 2089\\,\\text{N}$.”\n\nFind the error in the student's thinking and calculate the magnitude of the net force correctly. The answer box takes the correct magnitude of the net force.",
+      "text": "The mass of a skydiver with equipment is $60.0\\,\\text{kg}$. When the parachute opens, the skydiver is still moving downward, and the air resistance is $1500\\,\\text{N}$.\n\nA student solved the magnitude of the net force like this: “The skydiver moves down, so the net force points down and its magnitude is $mg + F_\\text{d} = 2089\\,\\text{N}$.”\n\nFind the error in the student's thinking and calculate the magnitude of the net force correctly. The answer box takes the correct magnitude of the net force.",
       "kind": [
         "error"
       ],
@@ -144,7 +144,7 @@
         {
           "text": "During the fall, the acceleration of the ball decreases as its speed increases.",
           "true": true,
-          "feedback": "True: air resistance increases as the speed increases, so the net force $mg - F_\\text{v}$ and the acceleration decrease until they are zero at the terminal speed."
+          "feedback": "True: air resistance increases as the speed increases, so the net force $mg - F_\\text{d}$ and the acceleration decrease until they are zero at the terminal speed."
         },
         {
           "text": "At the terminal speed, the air resistance is greater than $2.65\\,\\text{N}$.",

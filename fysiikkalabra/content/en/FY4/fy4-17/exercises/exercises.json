@@ -138,7 +138,7 @@
     {
       "id": "fy4-17-L1-08",
       "level": 1,
-      "text": "The volume of a body is $2.00\\,\\text{dm}^3$, and it floats in water so that exactly half of its volume is under water.\n\nA student calculated the buoyant force like this: \"The buoyant force is the weight of the displaced water, so $F_\\text{buoyancy} = \\rho V g = 19.6\\,\\text{N}$.\"\n\nFind the student's error in thinking and calculate the buoyant force correctly. The answer box takes the correct buoyant force.",
+      "text": "The volume of a body is $2.00\\,\\text{dm}^3$, and it floats in water so that exactly half of its volume is under water.\n\nA student calculated the buoyant force like this: \"The buoyant force is the weight of the displaced water, so $F_\\text{b} = \\rho V g = 19.6\\,\\text{N}$.\"\n\nFind the student's error in thinking and calculate the buoyant force correctly. The answer box takes the correct buoyant force.",
       "kind": [
         "error"
       ],

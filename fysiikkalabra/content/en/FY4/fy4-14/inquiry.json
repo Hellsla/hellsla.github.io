@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Air resistance is included in the free-body diagram and the equation of motion as a qualitative force opposing the velocity: from the jumps in the simulation we see that the speed of a falling object settles at a terminal velocity when $F_\\text{v} = G$, that a heavier object has a greater terminal velocity and that when the parachute opens the net force points up even though the motion is down.",
+  "contribution": "Air resistance is included in the free-body diagram and the equation of motion as a qualitative force opposing the velocity: from the jumps in the simulation we see that the speed of a falling object settles at a terminal velocity when $F_\\text{d} = G$, that a heavier object has a greater terminal velocity and that when the parachute opens the net force points up even though the motion is down.",
   "learn": [
     "explain with forces how the speed of a falling object changes and how mass and shape affect it.",
     "draw the free-body diagram of a falling and a rising object when air resistance is not ignored.",
@@ -138,8 +138,8 @@
       "type": "sim",
       "text": "In the simulation a skydiver falls from an aeroplane. On the left are the situation picture and the graph of the speed, on the right the free-body diagram of the skydiver, in which the weight and the air resistance are in the same scale.",
       "howto": "Choose the mass of the skydiver with equipment, the position and whether the parachute is opened at $20\\,\\text{s}$. Press *Start*. The jump lasts $40\\,\\text{s}$ of model time; *Pause* stops it and *Resume* continues. When the jump has ended, the readings show the speed at the end of the jump and the greatest air resistance of the jump. *Reset* returns the skydiver to the door of the plane. *Speed* slows down or speeds up only the presentation, not the readings: choose *slow* when you want to follow the opening of the parachute. If a force arrow does not fit in the free-body diagram, it is cut with two slashes, and its value is shown in the readings.",
-      "model": "The values are model values calculated by the simulation. Only the weight $\\overline{G}$ and the air resistance $\\overline{F}_\\text{v}$ act on the skydiver. The skydiver starts from rest relative to the air (the speed of the plane is ignored). The air is still, and its density in the model is the same at all heights; the buoyancy in air is not taken into account. Air resistance is calculated from the model $F_\\text{v} = kv^2$, in which the constant $k$ depends on the position and the parachute: belly down $0.26\\,\\text{kg/m}$, head first $0.10\\,\\text{kg/m}$ and with the parachute open $30\\,\\text{kg/m}$. The parachute opens in $3.0\\,\\text{s}$. You do not need to know this model: in the chapter air resistance is treated qualitatively. In the fall before the parachute is opened, the arrow of the air resistance ends at the bottom surface, on which the air presses; after the parachute has opened, it starts from the top surface, because the parachute pulls the skydiver from above.",
-      "calc": "The positive direction is down. The net force is $\\Sigma F = G - F_\\text{v}$, where $G = mg$ and $g = 9.81\\,\\text{m/s}^2$, and the acceleration is $a = \\dfrac{\\Sigma F}{m}$. A negative $\\Sigma F$ or $a$ points up. The simulation calculates the motion in steps of $2\\,\\text{ms}$: at every step the speed changes by the product of the acceleration and the length of the step. The speed is plotted in the graph at intervals of $0.5\\,\\text{s}$."
+      "model": "The values are model values calculated by the simulation. Only the weight $\\overline{G}$ and the air resistance $\\overline{F}_\\text{d}$ act on the skydiver. The skydiver starts from rest relative to the air (the speed of the plane is ignored). The air is still, and its density in the model is the same at all heights; the buoyancy in air is not taken into account. Air resistance is calculated from the model $F_\\text{d} = kv^2$, in which the constant $k$ depends on the position and the parachute: belly down $0.26\\,\\text{kg/m}$, head first $0.10\\,\\text{kg/m}$ and with the parachute open $30\\,\\text{kg/m}$. The parachute opens in $3.0\\,\\text{s}$. You do not need to know this model: in the chapter air resistance is treated qualitatively. In the fall before the parachute is opened, the arrow of the air resistance ends at the bottom surface, on which the air presses; after the parachute has opened, it starts from the top surface, because the parachute pulls the skydiver from above.",
+      "calc": "The positive direction is down. The net force is $\\Sigma F = G - F_\\text{d}$, where $G = mg$ and $g = 9.81\\,\\text{m/s}^2$, and the acceleration is $a = \\dfrac{\\Sigma F}{m}$. A negative $\\Sigma F$ or $a$ points up. The simulation calculates the motion in steps of $2\\,\\text{ms}$: at every step the speed changes by the product of the acceleration and the length of the step. The speed is plotted in the graph at intervals of $0.5\\,\\text{s}$."
     },
     {
       "id": "exp-1",
@@ -187,7 +187,7 @@
         },
         {
           "key": "Fv",
-          "label": "$F_\\text{v}$ at the end (N)"
+          "label": "$F_\\text{d}$ at the end (N)"
         }
       ],
       "min": 2,
@@ -198,7 +198,7 @@
           {
             "text": "They are equal, so the net force is zero and the speed stays constant.",
             "correct": true,
-            "feedback": "Correct. With both masses $F_\\text{v} = G$ at the end of the jump. The speed is then the terminal velocity: the acceleration is zero although the skydiver is moving fast."
+            "feedback": "Correct. With both masses $F_\\text{d} = G$ at the end of the jump. The speed is then the terminal velocity: the acceleration is zero although the skydiver is moving fast."
           },
           {
             "text": "Air resistance is greater than the weight, otherwise the speed would still be growing.",
@@ -254,7 +254,7 @@
         },
         {
           "key": "FvMax",
-          "label": "greatest $F_\\text{v}$ (N)"
+          "label": "greatest $F_\\text{d}$ (N)"
         },
         {
           "key": "G",
@@ -326,7 +326,7 @@
         },
         {
           "key": "Fv",
-          "label": "$F_\\text{v}$ at the end (N)"
+          "label": "$F_\\text{d}$ at the end (N)"
         }
       ],
       "min": 2
@@ -343,7 +343,7 @@
       "prompt": "Using your simulation readings, explain why the speed of the skydiver stops growing, why the final speed of a heavier skydiver is greater and what happens to the forces when the parachute opens.",
       "criteria": [
         "The answer says that air resistance grows as the speed grows until it is equal to the weight, and then the net force is zero.",
-        "The answer uses your own simulation readings: at the end of the jump $F_\\text{v} = G$, and the final speed of the $100\\,\\text{kg}$ skydiver is greater than that of the $60\\,\\text{kg}$ skydiver.",
+        "The answer uses your own simulation readings: at the end of the jump $F_\\text{d} = G$, and the final speed of the $100\\,\\text{kg}$ skydiver is greater than that of the $60\\,\\text{kg}$ skydiver.",
         "The answer explains the greater final speed by the greater weight, which requires a greater air resistance to cancel it and therefore a greater speed.",
         "The answer says that when the parachute opens, air resistance is greater than the weight, so the net force points up and the skydiver slows down while still moving down."
       ],
@@ -424,13 +424,13 @@
       "tolerance": 0.02,
       "hints": [
         "What is the net force when the speed is constant? Which forces act along the slope?",
-        "Choose the downhill direction as positive. Along the slope act the component of the weight $mg\\sin\\alpha$ downhill and friction and air resistance uphill: $mg\\sin\\alpha - F_\\mu - F_\\text{v} = 0$.",
+        "Choose the downhill direction as positive. Along the slope act the component of the weight $mg\\sin\\alpha$ downhill and friction and air resistance uphill: $mg\\sin\\alpha - F_\\mu - F_\\text{d} = 0$.",
         "$$\\begin{aligned} &mg\\sin\\alpha \\\\ &= 75.0\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot\\sin 30.0^\\circ \\\\ &\\approx 368\\,\\text{N} \\end{aligned}$$. Subtract the friction force from it."
       ],
       "mistakes": [
         {
           "value": 367.875,
-          "feedback": "This is the component of the weight along the slope. Friction also opposes sliding, so air resistance only needs to cancel part of it: $F_\\text{v} = mg\\sin\\alpha - F_\\mu$."
+          "feedback": "This is the component of the weight along the slope. Friction also opposes sliding, so air resistance only needs to cancel part of it: $F_\\text{d} = mg\\sin\\alpha - F_\\mu$."
         },
         {
           "value": 573.18,
@@ -442,10 +442,10 @@
         },
         {
           "value": 735.75,
-          "feedback": "This is the weight of the snowboarder. In a vertical fall at terminal velocity $F_\\text{v} = G$, but on a slope air resistance cancels only part of the component of the weight along the slope, because friction also opposes the motion."
+          "feedback": "This is the weight of the snowboarder. In a vertical fall at terminal velocity $F_\\text{d} = G$, but on a slope air resistance cancels only part of the component of the weight along the slope, because friction also opposes the motion."
         }
       ],
-      "solution": "**Given:** $m = 75.0\\,\\text{kg}$, angle of the slope $\\alpha = 30.0^\\circ$, friction force $F_\\mu = 64.0\\,\\text{N}$, the speed is constant; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the air resistance $F_\\text{v}$ in $\\text{N}$\n\n**Principle:** The speed is constant, so by Newton's second law the net force is zero both along the slope and perpendicular to it. Along the slope the component of the weight takes the snowboarder downhill, and friction and air resistance oppose the motion. Terminal velocity is the speed at which these cancel each other.\n\n**Free-body diagram:** The snowboarder as a rectangle along the slope, positive $x$-direction downhill. The weight $\\overline{G}$ from the centre straight down, the normal force of the snow $\\overline{N}$ from the bottom surface perpendicular to the slope, the friction force $\\overline{F}_\\mu$ from the edge of the bottom surface uphill and the air resistance $\\overline{F}_\\text{v}$ uphill. The components of the weight with dashed lines.\n```voimakuvio\npinta -30\nG 735,75\nN 637,2\nF_mu 64,0 ylös\nF_v 303,875 150\na 0\nakselit -30\nkomponentit G\n```\n\n**Formula:** $mg\\sin\\alpha - F_\\mu - F_\\text{v} = 0$, so $F_\\text{v} = mg\\sin\\alpha - F_\\mu$\n\n**Conversions:** The quantities are in SI units, and the angle is in degrees with the calculator in degree mode, so no conversions are needed.\n\n**Substitution:** $$\\begin{aligned} &F_\\text{v} \\\\ &= 75.0\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot\\sin 30.0^\\circ \\\\ &- 64.0\\,\\text{N} \\\\ &= 367.875\\,\\text{N} - 64.0\\,\\text{N} \\\\ &= 303.875\\,\\text{N} \\end{aligned}$$\n\n**Answer:** $304\\,\\text{N}$ uphill, three significant figures like the mass $75.0\\,\\text{kg}$, the angle $30.0^\\circ$ and the friction force $64.0\\,\\text{N}$.\n\n**Reasonableness:** Since $\\sin 30^\\circ = 0.5$, the component of the weight along the slope is half of the weight $736\\,\\text{N}$, or about $370\\,\\text{N}$. Air resistance cancels the part of it that friction does not cancel, and is therefore much smaller than the weight. Without friction the air resistance at terminal velocity would be $368\\,\\text{N}$."
+      "solution": "**Given:** $m = 75.0\\,\\text{kg}$, angle of the slope $\\alpha = 30.0^\\circ$, friction force $F_\\mu = 64.0\\,\\text{N}$, the speed is constant; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the air resistance $F_\\text{d}$ in $\\text{N}$\n\n**Principle:** The speed is constant, so by Newton's second law the net force is zero both along the slope and perpendicular to it. Along the slope the component of the weight takes the snowboarder downhill, and friction and air resistance oppose the motion. Terminal velocity is the speed at which these cancel each other.\n\n**Free-body diagram:** The snowboarder as a rectangle along the slope, positive $x$-direction downhill. The weight $\\overline{G}$ from the centre straight down, the normal force of the snow $\\overline{N}$ from the bottom surface perpendicular to the slope, the friction force $\\overline{F}_\\mu$ from the edge of the bottom surface uphill and the air resistance $\\overline{F}_\\text{d}$ uphill. The components of the weight with dashed lines.\n```voimakuvio\npinta -30\nG 735,75\nN 637,2\nF_mu 64,0 ylös\nF_v 303,875 150\na 0\nakselit -30\nkomponentit G\n```\n\n**Formula:** $mg\\sin\\alpha - F_\\mu - F_\\text{d} = 0$, so $F_\\text{d} = mg\\sin\\alpha - F_\\mu$\n\n**Conversions:** The quantities are in SI units, and the angle is in degrees with the calculator in degree mode, so no conversions are needed.\n\n**Substitution:** $$\\begin{aligned} &F_\\text{d} \\\\ &= 75.0\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot\\sin 30.0^\\circ \\\\ &- 64.0\\,\\text{N} \\\\ &= 367.875\\,\\text{N} - 64.0\\,\\text{N} \\\\ &= 303.875\\,\\text{N} \\end{aligned}$$\n\n**Answer:** $304\\,\\text{N}$ uphill, three significant figures like the mass $75.0\\,\\text{kg}$, the angle $30.0^\\circ$ and the friction force $64.0\\,\\text{N}$.\n\n**Reasonableness:** Since $\\sin 30^\\circ = 0.5$, the component of the weight along the slope is half of the weight $736\\,\\text{N}$, or about $370\\,\\text{N}$. Air resistance cancels the part of it that friction does not cancel, and is therefore much smaller than the weight. Without friction the air resistance at terminal velocity would be $368\\,\\text{N}$."
     },
     {
       "id": "tehtavat",
@@ -497,8 +497,8 @@
       "tolerance": 0.02,
       "hints": [
         "What is the acceleration when the speed is constant? What does it tell about the net force?",
-        "Draw the free-body diagram: the weight down and the air resistance up. When the positive direction is down, $mg - F_\\text{v} = 0$.",
-        "The speed $5.5\\,\\text{m/s}$ is not needed: $F_\\text{v} = mg$."
+        "Draw the free-body diagram: the weight down and the air resistance up. When the positive direction is down, $mg - F_\\text{d} = 0$.",
+        "The speed $5.5\\,\\text{m/s}$ is not needed: $F_\\text{d} = mg$."
       ],
       "mistakes": [
         {
@@ -510,7 +510,7 @@
           "feedback": "Mass is not a force. The air resistance is equal to the weight $mg$, so multiply the mass by the free-fall acceleration."
         }
       ],
-      "solution": "**Given:** $m = 64.0\\,\\text{kg}$, the speed is constant $5.5\\,\\text{m/s}$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the air resistance $F_\\text{v}$ in $\\text{N}$\n\n**Principle:** The speed is constant, so the acceleration is zero and by Newton's second law the net force is zero. The skydiver falls at a new, small terminal velocity at which air resistance cancels the weight.\n\n**Free-body diagram:** The skydiver with the parachute as a rectangle, positive direction down. The weight $\\overline{G}$ from the centre down and the air resistance $\\overline{F}_\\text{v}$ from the top surface up, equally long. The velocity down is marked separately and not as a force.\n```voimakuvio\nG 627,84\nF_v 627,84 ylös @ylä\na 0\nv alas\n```\n\n**Formula:** $mg - F_\\text{v} = 0$, so $F_\\text{v} = mg$\n\n**Conversions:** The mass is in kilograms. The speed is not needed, so it is not converted.\n\n**Substitution:** $F_\\text{v} = 64.0\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2 = 627.84\\,\\text{N}$\n\n**Answer:** $628\\,\\text{N}$ upward, three significant figures like the mass $64.0\\,\\text{kg}$.\n\n**Reasonableness:** The air resistance is equal to that in the fall before the parachute is opened at terminal velocity, about $630\\,\\text{N}$, although the speed is only about a ninth of it. The large area of the parachute produces the same force at a much smaller speed. The weight of a kilogram is about $10\\,\\text{N}$, so $64\\,\\text{kg}$ corresponds to about $640\\,\\text{N}$."
+      "solution": "**Given:** $m = 64.0\\,\\text{kg}$, the speed is constant $5.5\\,\\text{m/s}$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the air resistance $F_\\text{d}$ in $\\text{N}$\n\n**Principle:** The speed is constant, so the acceleration is zero and by Newton's second law the net force is zero. The skydiver falls at a new, small terminal velocity at which air resistance cancels the weight.\n\n**Free-body diagram:** The skydiver with the parachute as a rectangle, positive direction down. The weight $\\overline{G}$ from the centre down and the air resistance $\\overline{F}_\\text{d}$ from the top surface up, equally long. The velocity down is marked separately and not as a force.\n```voimakuvio\nG 627,84\nF_v 627,84 ylös @ylä\na 0\nv alas\n```\n\n**Formula:** $mg - F_\\text{d} = 0$, so $F_\\text{d} = mg$\n\n**Conversions:** The mass is in kilograms. The speed is not needed, so it is not converted.\n\n**Substitution:** $F_\\text{d} = 64.0\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2 = 627.84\\,\\text{N}$\n\n**Answer:** $628\\,\\text{N}$ upward, three significant figures like the mass $64.0\\,\\text{kg}$.\n\n**Reasonableness:** The air resistance is equal to that in the fall before the parachute is opened at terminal velocity, about $630\\,\\text{N}$, although the speed is only about a ninth of it. The large area of the parachute produces the same force at a much smaller speed. The weight of a kilogram is about $10\\,\\text{N}$, so $64\\,\\text{kg}$ corresponds to about $640\\,\\text{N}$."
     },
     {
       "id": "check-3",
@@ -544,10 +544,10 @@
         },
         {
           "key": "fbd_equations",
-          "detail": "$mg - F_\\text{v} = ma$, where $a < 0$, because $F_\\text{v} > mg$: the acceleration points up."
+          "detail": "$mg - F_\\text{d} = ma$, where $a < 0$, because $F_\\text{d} > mg$: the acceleration points up."
         }
       ],
-      "model": "Only the Earth (weight $\\overline{G}$) and the air (air resistance $\\overline{F}_\\text{v}$) act on the ball. The hand no longer touches the ball, so there is no force of the throw. The ball moves down, so air resistance points up. The ball slows down, so its acceleration points up, against the velocity, and the net force must point up: air resistance is greater than the weight. When the positive direction is down, the equation of motion is $mg - F_\\text{v} = ma$, and $a$ is negative. As the speed decreases, air resistance decreases until at terminal velocity $F_\\text{v} = mg$ and the ball falls at a steady speed."
+      "model": "Only the Earth (weight $\\overline{G}$) and the air (air resistance $\\overline{F}_\\text{d}$) act on the ball. The hand no longer touches the ball, so there is no force of the throw. The ball moves down, so air resistance points up. The ball slows down, so its acceleration points up, against the velocity, and the net force must point up: air resistance is greater than the weight. When the positive direction is down, the equation of motion is $mg - F_\\text{d} = ma$, and $a$ is negative. As the speed decreases, air resistance decreases until at terminal velocity $F_\\text{d} = mg$ and the ball falls at a steady speed."
     },
     {
       "id": "lahtolippu",

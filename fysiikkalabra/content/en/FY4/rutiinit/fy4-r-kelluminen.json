@@ -13,7 +13,7 @@
    "ratkaisu": [
     "**Given and asked.** Given: $V={{V}}\\,\\text{dm}^{3}$, $\\rho={{r}}\\,\\text{kg/m}^{3}$, $\\rho_\\text{water}=1.00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Asked: the submerged volume $V_\\text{sub}$.",
     "**Principle.** A floating object is in equilibrium, $\\Sigma\\overline{F}=\\overline{0}$: the buoyant force and the weight are equal. By Archimedes' principle, the buoyant force is the weight of the displaced water.",
-    "**Formula.** $F_\\text{buoyancy}=G$, that is $\\rho_\\text{water}V_\\text{sub}g=\\rho Vg$. Cancelling $g$ gives $V_\\text{sub}=\\dfrac{\\rho}{\\rho_\\text{water}}\\,V$.",
+    "**Formula.** $F_\\text{b}=G$, that is $\\rho_\\text{water}V_\\text{sub}g=\\rho Vg$. Cancelling $g$ gives $V_\\text{sub}=\\dfrac{\\rho}{\\rho_\\text{water}}\\,V$.",
     "**Conversions.** None needed: the density units cancel, so the volume comes out in $\\text{dm}^{3}$.",
     "**Substitution.** $V_\\text{sub}=\\dfrac{ {{r}}\\,\\text{kg/m}^{3} }{1.00\\cdot10^{3}\\,\\text{kg/m}^{3}}\\cdot{{V}}\\,\\text{dm}^{3}$",
     "**Answer.** $V_\\text{sub}={{a}}\\,\\text{dm}^{3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
@@ -31,7 +31,7 @@
    "ratkaisu": [
     "**Given and asked.** Given: $V_\\text{sub}={{vu}}\\,\\text{dm}^{3}$, $\\rho={{r}}\\,\\text{kg/m}^{3}$, $\\rho_\\text{water}=1.00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Asked: the whole volume $V$.",
     "**Principle.** A floating object is in equilibrium, $\\Sigma\\overline{F}=\\overline{0}$: the buoyant force and the weight are equal. By Archimedes' principle, the buoyant force is the weight of the displaced water.",
-    "**Formula.** $F_\\text{buoyancy}=G$, that is $\\rho_\\text{water}V_\\text{sub}g=\\rho Vg$. Cancelling $g$ gives $V=\\dfrac{\\rho_\\text{water}}{\\rho}\\,V_\\text{sub}$.",
+    "**Formula.** $F_\\text{b}=G$, that is $\\rho_\\text{water}V_\\text{sub}g=\\rho Vg$. Cancelling $g$ gives $V=\\dfrac{\\rho_\\text{water}}{\\rho}\\,V_\\text{sub}$.",
     "**Conversions.** None needed: the density units cancel, so the volume comes out in $\\text{dm}^{3}$.",
     "**Substitution.** $V=\\dfrac{1.00\\cdot10^{3}\\,\\text{kg/m}^{3}}{ {{r}}\\,\\text{kg/m}^{3} }\\cdot{{vu}}\\,\\text{dm}^{3}$",
     "**Answer.** $V={{a}}\\,\\text{dm}^{3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
