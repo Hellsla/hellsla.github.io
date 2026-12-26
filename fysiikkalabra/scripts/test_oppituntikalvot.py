@@ -559,7 +559,10 @@ def presenter(pg, where):
     before = pg.evaluate("location.hash")
     win.keyboard.press("ArrowRight"); pg.wait_for_timeout(200)
     check(f"{where}: an arrow in the notes window moves the deck", pg.evaluate("location.hash") != before, before)
-    pg.keyboard.press("n"); pg.wait_for_timeout(300)
+    pg.keyboard.press("n")
+    for _ in range(50):     # up to 5 s: on a loaded machine the window's closing takes longer than a fixed 300 ms
+        if win.is_closed(): break
+        pg.wait_for_timeout(100)
     check(f"{where}: N closes the window", win.is_closed())
     pg.evaluate("window.open = () => null"); pg.keyboard.press("n"); pg.wait_for_timeout(200)
     check(f"{where}: a blocked window gets a short line and no note", pg.locator(".kv-hint").is_visible() and not pg.evaluate(NOTE_ON_SCREEN))
