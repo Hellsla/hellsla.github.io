@@ -5,6 +5,14 @@
   },
   "yhteenveto": {
    "cols": "c73"
+  },
+  "putket": {
+   "cols": "c55"
+  },
+  "ratk1": {
+   "fi": {
+    "$v = {n:esim-v:3}\\,\\text{m/s}$ ja $L' = {n:esim-L2:3}\\,\\text{m}$": ""
+   }
   }
  }
 }
