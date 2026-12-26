@@ -40,8 +40,8 @@ def greenhouse():
     f = Fig("fy28-gh", 440, "Periaatekuva, ei mittakaavassa: kasvihuoneilmiö. Auringon säteily (oranssi nuoli), näkyvä valo ja "
             "lähi-infrapuna, kulkee suurelta osin ilmakehän läpi ja lämmittää maanpinnan. Lämmin maanpinta lähettää "
             "lämpösäteilyä ylöspäin (punaiset nuolet), ja ilmakehän kasvihuonekaasut imevät sen. Kaasut säteilevät energian "
-            "uudelleen: osa palaa takaisin alas maanpinnalle ja osa karkaa avaruuteen. Nuolten paksuus havainnollistaa suuntaa, "
-            "ei tarkkoja energioita.")
+            "uudelleen: osa palaa takaisin alas maanpinnalle ja osa karkaa avaruuteen. Nuolten paksuudet "
+            "eivät ole mittakaavassa.")
     f.defs_add(f'<linearGradient id="fy28-heat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HEAT_LIGHT}"/><stop offset="1" stop-color="{HEAT}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy28-ir" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HOT_LIGHT}"/><stop offset="1" stop-color="{HOT}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy28-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{SAND_LIGHT}"/><stop offset="1" stop-color="{SAND}"/></linearGradient>')
@@ -74,12 +74,12 @@ def greenhouse():
 
 
 def emissions():
-    f = Fig("fy28-em", 450, "Vaakapylväskaavio sähköntuotannon elinkaaren päästökertoimista yksikössä g hiilidioksidiekvivalenttia "
+    f = Fig("fy28-em", 480, "Vaakapylväskaavio sähköntuotannon elinkaaren päästökertoimista yksikössä g hiilidioksidiekvivalenttia "
             "kilowattituntia kohti (IPCC AR5, työryhmä III, liite III, pyöristetyt mediaanit): kivihiili 820, maakaasu 490, "
             "biomassa 230, aurinkosähkö 41–48, vesivoima 24, ydinvoima 12 ja tuulivoima 11–12. Pylväiden pituudet ovat "
             "mittakaavassa: kivihiilen pylväs on noin 70 kertaa ydinvoiman pylvään pituinen. Fossiilisten polttoaineiden "
             "pylväät ovat tummanharmaita, muiden tuotantotapojen vaaleanharmaita; selite on kuvan alla.")
-    f.tex(150, 24, r"e\ \left(\text{g}\ \text{CO}_2\text{-ekv.}/\text{kWh}\right)", "start", w=360)
+    f.tex(542, 414, r"e\ \left(\text{g}\ \text{CO}_2\text{-ekv.}/\text{kWh}\right)", "end", w=360)     # the quantity of the horizontal axis
     x0, per = 150, 0.44
     for t in (200, 400, 600, 800):
         f.line(x0 + t * per, 52, x0 + t * per, 352, RULE_LIGHT, 1.5)
@@ -99,10 +99,10 @@ def emissions():
         if t: f.line(x0 + t * per, 352, x0 + t * per, 359, INK, 2)
         f.tex(x0 + t * per, 380, str(t), "middle", MUTED, w=60)
     # legend: what the two shades mean
-    f.rect(150, 413, 28, 22, IRON, None, 1.5, 2)
-    f.tex(186, 424, r"\text{fossiilinen}", "start", w=140)
-    f.rect(350, 413, 28, 22, ALUMINIUM, METAL_EDGE, 1.5, 2)
-    f.tex(386, 424, r"\text{muu}", "start", w=60)
+    f.rect(150, 443, 28, 22, IRON, None, 1.5, 2)
+    f.tex(186, 454, r"\text{fossiilinen}", "start", w=140)
+    f.rect(350, 443, 28, 22, ALUMINIUM, METAL_EDGE, 1.5, 2)
+    f.tex(386, 454, r"\text{muu}", "start", w=60)
     return f.svg()
 
 

@@ -157,13 +157,13 @@ def tap_bucket():
     f.rect(136, 52, 22, 50, metal, S.dark(metal, 0.4), S.W_OBJ, 4)
     f.path("M290,62 h40 a12,12 0 0 1 12,12 v34 h-26 v-20 h-26 Z", metal, S.dark(metal, 0.4), S.W_OBJ)            # spout
     f.rect(296, 40, 30, 12, "#c92a2a", S.dark("#c92a2a", 0.4), S.W_OBJ, 4); f.line(311, 52, 311, 62, S.dark(metal, 0.4), 4)
-    f.add(f'<path d="M318,108 C318,170 322,210 324,236 h10 C332,210 334,170 336,108 Z" fill="{WATER_LIGHT}" opacity="0.85"/>')
-    f.add(f'<path d="M322,120 C322,170 325,206 327,230" stroke="#ffffff" stroke-width="2" opacity="0.7" fill="none"/>')
     bx, by, bw, bh = 330, 196, 150, 100                                                                        # bucket
     f.path(f"M{bx - bw / 2},{by} L{bx - bw / 2 + 16},{by + bh} H{bx + bw / 2 - 16} L{bx + bw / 2},{by} Z", "#c8d0d8", S.dark("#c8d0d8", 0.4), S.W_OBJ)
     f.path(f"M{bx - bw / 2 + 8},{by + 34} L{bx - bw / 2 + 16},{by + bh - 2} H{bx + bw / 2 - 16} L{bx + bw / 2 - 8},{by + 34} Z", S.light(WATER, 0.3), None)
     f.add(f'<ellipse cx="{bx}" cy="{by + 34}" rx="{bw / 2 - 8}" ry="9" fill="{S.light(WATER, 0.5)}"/>')
     f.add(f'<ellipse cx="{bx}" cy="{by}" rx="{bw / 2}" ry="12" fill="none" stroke="{S.dark("#c8d0d8", 0.4)}" stroke-width="{S.W_OBJ}"/>')
+    f.add(f'<path d="M318,108 C318,170 322,210 324,236 h10 C332,210 334,170 336,108 Z" fill="{WATER_LIGHT}" opacity="0.85"/>')     # the stream down to the surface
+    f.add(f'<path d="M322,120 C322,170 325,206 327,230" stroke="#ffffff" stroke-width="2" opacity="0.7" fill="none"/>')
     f.path(f"M{bx + bw / 2 - 30},{by + 6} L{bx + bw / 2 - 22},{by + bh - 4}", stroke="#ffffff", w=5, extra='opacity="0.5" stroke-linecap="round"')
     f.path(f"M{bx - bw / 2},{by} C{bx - bw / 2 + 10},{by - 70} {bx + bw / 2 - 10},{by - 70} {bx + bw / 2},{by}", stroke="#7b8591", w=3)
     for dx in (-12, 0, 12): f.add(f'<circle cx="{bx + dx + 5}" cy="{by + 30}" r="3" fill="#ffffff" opacity="0.8"/>')

@@ -347,7 +347,7 @@
       "unit": "GWh",
       "tolerance": 0.02,
       "data": {
-        "caption": "Fingrid: Sähköjärjestelmän tila, luettu 16.11.2026 klo 10.48",
+        "caption": "Fingrid: Sähköjärjestelmän tila, luettu 16.11.2026 klo 10:48",
         "columns": [
           "Suure",
           "Teho $P\\,(\\text{MW})$"

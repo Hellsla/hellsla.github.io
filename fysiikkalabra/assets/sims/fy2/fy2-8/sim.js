@@ -265,7 +265,7 @@ new p5((p) => {
     c.restore();
     p.stroke(...COL.ink); p.strokeWeight(1.5);
     for (let t = TMIN; t <= TMAX; t += 10) p.line(TX + 8, Y(t), TX + 16, Y(t));
-    for (const t of [-18, 0, 15]) { p.strokeWeight(2); p.line(TX - 16, Y(t), TX - 8, Y(t)); lab(`$${fT(t)}$`, TX - 20, Y(t) + 0.35 * fh, 'r', fh); }
+    for (const t of [-18, 0, 15]) { p.stroke(...COL.ink); p.strokeWeight(2); p.line(TX - 16, Y(t), TX - 8, Y(t)); lab(`$${fT(t)}$`, TX - 20, Y(t) + 0.35 * fh, 'r', fh); }
     lab(`$${fT(Math.round(T))}$`, (XR + 600) / 2, 74 + 0.95 * fh, 'c', fh, [201, 42, 42]);
   }
 
