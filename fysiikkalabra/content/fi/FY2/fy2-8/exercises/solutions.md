@@ -356,7 +356,7 @@ c) Tuulivoimalassa ei polteta polttoainetta, joten sen käytönaikainen pääst�
 
 ## fy2-8-L3-06
 **Annettu:** päästökertoimet $e$ vuosina $2000$ ja $2025$: Suomi $246{,}82$ ja $57{,}47\,\text{g/kWh}$, Puola $954{,}6$ ja $588{,}6\,\text{g/kWh}$, Tanska $627{,}89$ ja $114{,}41\,\text{g/kWh}$, sekä hiilen, ydinvoiman ja tuulivoiman osuudet (taulukosta, Our World in Data / Ember, luettu 16. marraskuuta 2026)
-**Kysytty:** a) muutos $\Delta e$ yksikössä $\text{g/kWh}$ kussakin maassa; b) suhteellinen muutos prosentteina (vastauskenttään Suomi); c) selitys tuotantoosuuksien avulla; d) mitä elinkaaren päästöt tarkoittavat ja miksi pelkkä voimalaitoksen päästö johtaa harhaan; e) väitteen arviointi
+**Kysytty:** a) muutos $\Delta e$ yksikössä $\text{g/kWh}$ kussakin maassa; b) suhteellinen muutos prosentteina (vastauskenttään Suomi); c) selitys tuotanto-osuuksien avulla; d) mitä elinkaaren päästöt tarkoittavat ja miksi pelkkä voimalaitoksen päästö johtaa harhaan; e) väitteen arviointi
 **Periaate:** Muutos on loppuarvo miinus alkuarvo, $\Delta e = e_{2025} - e_{2000}$. Suhteellinen muutos jakaa muutoksen alkuarvolla, joten se kertoo muutoksen alkutasoon nähden: sama $\text{g/kWh}$-muutos on suuri, kun alkutaso on pieni, ja pieni, kun alkutaso on suuri. Siksi maita vertaillaan suhteellisella muutoksella.
 **Kaava:** $\Delta e = e_{2025} - e_{2000}$ ja suhteellinen muutos $= \dfrac{\Delta e}{e_{2000}} \cdot 100\,\%$
 **Muunnokset:** Kaikki arvot ovat samassa yksikössä $\text{g/kWh}$, joten muunnoksia ei tarvita. Suhde muutetaan prosenteiksi kertomalla luvulla $100$.

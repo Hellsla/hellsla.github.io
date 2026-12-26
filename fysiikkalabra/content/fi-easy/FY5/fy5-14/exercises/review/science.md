@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ead44b3d5141e891
+CONTENT-HASH: efb08087c0e156a0
 
 ## Blocking
-None.
 
 ## Polish
-- exercises.json:202 (L1-11) — the feedback calls 0,17 m "muutama kymmenen senttimetriä", but it is under two tens — "noin 17 cm".
-- solutions.md (L2-09) — the difference 1,44 cm keeps three figures although the subtraction of three-figure wavelengths supports about 1,4 cm; the reason given concerns the wavelengths — say why the third figure is shown.
+- exercises/exercises.json:202 (L1-11) — the feedback calls 0,17 m "muutama kymmenen senttimetriä" — "noin 17 cm" (carried over).
+- exercises/solutions.md:245 (L2-09) — the difference 1,44 cm keeps three figures, but the reason given concerns the wavelengths — say why the third is shown (carried over).
 
 ## Checked
-- Full review: exercises.json, solutions.md, answers.py and figure code read; parts identical to the English packet were read there.
-- All 18 numeric answers recomputed in a script with my own formulas: every one within its tolerance.
-- L2-08, whose solution differs from the Finnish one in form: beat period 0,25 s, 4 Hz, wax lowers the frequency and the beats speed up, so 519 Hz; right.
-- Doppler: moving source and moving listener kept apart, signs right, still air stated.
-- L3-04: two shifts, 0,475 m/s; L3-05: v = 2Lf₁ = 255 m/s.
-- The spectrum and beat figures were viewed in the English captures and judged from their code here: values match the tasks.
-- Choice tasks: one correct option, distractor feedback right.
-- Answers, tolerances, mistake values and option order equal the Finnish set in a script comparison.
-- Hash the same at the start and the end.
+- Delta review: only the packet's diff was judged (korkeus → voimakkuus in the L2-06 solution (Annettu, Vastaus)), in the context of the task, table and solution.
+- The word is right: the table gives the peaks' relative strengths, and timbre depends on the strengths of the overtones; it is no longer mixed up with pitch.
+- Task text, table caption and solution of L2-06 now use the same word. This settles the earlier Polish item on L2-06.
+- The third peak (785 Hz) is 0.08 for the flute and 0.80 for the violin in the table, as the answer says; "the violin is brighter" follows.
+- Recomputed: 524/2 = 262.0, 785/3 = 261.7, 1047/4 = 261.75, 1309/5 = 261.8 Hz, so 262 Hz; answers.py, answer and unit agree.
+- No number, unit, formula or answer changed in the diff.
+- Hash efb08087c0e156a0 at the start and the end.

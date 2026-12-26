@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b552e6c0a6903a72
+CONTENT-HASH: 3c3b990be946bccd
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Recomputed: 0,30 A, 0,20 A, 0,10 A; potentials 9,0 V, 6,0 V, 0 V; example and transfer.
-- Corrected description of the question circuit (D below R3, E below R2) matches the rendered figure, the solved circuit and the simulation.
-- Potential graph: +9,0 V, −3,0 V, −6,0 V sum to zero over the loop.
-- Bird on a line: safe only because the feet are almost at the same potential; the text says a person cannot be compared with it and the line must not be approached.
-- Content hash the same at the start and at the end.
+- batch delta review: the prompt's new last sentence agrees with the last criterion and with the model answer's end ("Arvot ovat mallin laskemia", no resistance in wires or source). Currents 0,30 / 0,20 / 0,10 A recomputed, right. Simulation not rerun.

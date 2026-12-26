@@ -118,17 +118,17 @@
    "cols": "c46",
    "left": [
     {
-     "math": "F = pA, \\quad W = F\\,\\Delta s = pA\\,\\Delta s",
+     "math": "F = pA, \\quad W_\\text{k} = F\\,\\Delta s = pA\\,\\Delta s",
      "f": false
     },
     {
-     "math": "W = p\\,\\Delta V",
+     "math": "W_\\text{k} = p\\,\\Delta V",
      "main": true
     },
     {
      "symbols": [
       [
-       "$W$",
+       "$W_\\text{k}$",
        "kaasun tekemä työ (J)"
       ],
       [
@@ -166,11 +166,11 @@
      "f": false
     },
     {
-     "math": "W_\\text{A} = 200\\,000\\,\\text{Pa} \\cdot 0{,}0010\\,\\text{m}^3 = {n:WA:2}\\,\\text{J}",
+     "math": "W_\\text{k,A} = 200\\,000\\,\\text{Pa} \\cdot 0{,}0010\\,\\text{m}^3 = {n:WA:2}\\,\\text{J}",
      "f": "r"
     },
     {
-     "math": "W_\\text{B} = 100\\,000\\,\\text{Pa} \\cdot 0{,}0030\\,\\text{m}^3 = {n:WB:2}\\,\\text{J}",
+     "math": "W_\\text{k,B} = 100\\,000\\,\\text{Pa} \\cdot 0{,}0030\\,\\text{m}^3 = {n:WB:2}\\,\\text{J}",
      "f": "r"
     },
     {
@@ -215,7 +215,7 @@
      "f": false
     }
    ],
-   "notes": "Huomaa merkit: kaavassa $W = p\\,\\Delta V$ työ on kaasun tekemä, pääsäännössä kaasuun tehty."
+   "notes": "Huomaa merkit: kaavassa $W_\\text{k} = p\\,\\Delta V$ työ on kaasun tekemä, pääsäännössä kaasuun tehty."
   },
   {
    "type": "pohdi",
@@ -471,7 +471,7 @@
    "left": [
     {
      "list": [
-      "Vakiopaineessa $W = p\\,\\Delta V$: pinta-ala $(V, p)$-kuvaajassa.",
+      "Vakiopaineessa $W_\\text{k} = p\\,\\Delta V$: pinta-ala $(V, p)$-kuvaajassa.",
       "Lämpövoimakone luovuttaa **aina** osan lämmöstä kylmempään.",
       "$\\eta = W/Q_1$. Lämpöpumpun $\\varepsilon$ on eri asia."
      ]

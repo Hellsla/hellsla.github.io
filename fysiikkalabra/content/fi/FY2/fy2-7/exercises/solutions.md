@@ -252,16 +252,16 @@ $$.
 **Annettu:** siirretty teho $100\,\text{MW}$; häviöteho jännitteillä $20$, $40$, $80$ ja $160\,\text{kV}$ on $16$, $4{,}0$, $1{,}0$ ja $0{,}25\,\text{MW}$
 **Kysytty:** häviöteho $P_\text{häviö}$ jännitteellä $320\,\text{kV}$ megawatteina ja perustelu
 **Periaate:** Taulukosta etsitään säännönmukaisuus: verrataan häviötehoja peräkkäisillä jännitteillä, jotka ovat aina kaksinkertaisia edelliseen nähden. Oletetaan, että sama voimalinja ja sama siirretty teho $100\,\text{MW}$ pysyvät samoina, jolloin sama kuvio jatkuu ja seuraava arvo voidaan arvioida.
-**Kaava:** Häviöteho pienenee $k$-kertaiseksi jännitteen kaksinkertaistuessa: $k = \dfrac{P_\text{häviö,edellinen}}{P_\text{häviö,seuraava}}$, ja arvio on $P_\text{häviö,320} = \dfrac{P_\text{häviö,160}}{k}$
+**Kaava:** Kun jännite kaksinkertaistuu, häviöteho jaetaan luvulla $k$: $k = \dfrac{P_\text{häviö,edellinen}}{P_\text{häviö,seuraava}}$, ja arvio on $P_\text{häviö,320} = \dfrac{P_\text{häviö,160}}{k}$
 **Muunnokset:** Ei tarvita: jännitteet ovat kilovoltteina ja tehot megawatteina. Jännite $320\,\text{kV}$ on kaksinkertainen jännitteeseen $160\,\text{kV}$ verrattuna.
 **Sijoitus:** $k = \dfrac{16\,\text{MW}}{4{,}0\,\text{MW}} = \dfrac{4{,}0\,\text{MW}}{1{,}0\,\text{MW}} = \dfrac{1{,}0\,\text{MW}}{0{,}25\,\text{MW}} = 4{,}0$, joten $P_\text{häviö,320} = \dfrac{0{,}25\,\text{MW}}{4{,}0} = 0{,}0625\,\text{MW}$
-**Vastaus:** noin $0{,}063\,\text{MW}$, kaksi merkitsevää numeroa kuten taulukon arvossa $0{,}25\,\text{MW}$. Kun jännite kaksinkertaistetaan, häviöteho on neljäsosa. Taulukon arvot ovat idealisoituja mallin arvoja, joissa häviöteho on kääntäen verrannollinen jännitteen neliöön. Perustelu: suuremmalla jännitteellä sama teho siirtyy pienemmällä virralla, ja pienempi virta lämmittää johtimia vähemmän. Kun jännite kaksinkertaistuu, virta puolittuu, ja häviö pienenee virtaa nopeammin: puolet pienempi virta antaa neljäsosan häviöstä.
-**Järkevyys:** Jännite kasvaa välillä $20\,\text{kV}$–$320\,\text{kV}$ kuusitoistakertaiseksi, ja häviöteho pienenee $$
+**Vastaus:** noin $0{,}063\,\text{MW}$, kaksi merkitsevää numeroa kuten taulukon arvossa $0{,}25\,\text{MW}$. Kun jännite kaksinkertaistetaan, häviöteho on neljäsosa. Taulukon arvot ovat idealisoituja mallin arvoja, joissa häviöteho on kääntäen verrannollinen jännitteen neliöön. Perustelu: suuremmalla jännitteellä sama teho siirtyy pienemmällä virralla, ja pienempi virta lämmittää johtimia vähemmän. Kun jännite kaksinkertaistuu, virta puolittuu, ja häviö pienenee virtaa nopeammin: puolet virrasta antaa neljäsosan häviöstä.
+**Järkevyys:** Jännite kasvaa välillä $20\,\text{kV}$–$320\,\text{kV}$ kuusitoistakertaiseksi, ja häviöteho pienenee $256$. osaan, sillä $$
 \begin{aligned}
 &16\,\text{MW} : 0{,}0625\,\text{MW} \\
 &= 256
 \end{aligned}
-$$-kertaiseksi. Tulos on pienempi kuin $0{,}25\,\text{MW}$ mutta positiivinen, kuten pitääkin, ja se jatkaa taulukon kuviota.
+$$. Tulos on pienempi kuin $0{,}25\,\text{MW}$ mutta positiivinen, kuten pitääkin, ja se jatkaa taulukon kuviota.
 
 ## fy2-7-L2-07
 **Kysytty:** mikä vastaus korjaa väitteen ”sähkö kulkee valon nopeudella, joten häviöitä ei ole”.
@@ -358,7 +358,7 @@ $$ vastaa summaa $42{,}09\,\text{MWh}$.
 $$\begin{aligned} E &= 11\,603\,\text{MW} \cdot 1\,\text{h} \\ &= 11\,603\,\text{MWh} \\ &= 11{,}603\,\text{GWh} \end{aligned}$$
 
 a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$, ja nettotuonti on $210\,\text{MW}$. c) Tuulivoima $p = 5571\,\text{MW} : 11\,341\,\text{MW} = 0{,}491$ ja ydinvoima $p = 2594\,\text{MW} : 11\,341\,\text{MW} = 0{,}229$.
-**Vastaus:** b) $E \approx 11{,}6\,\text{GWh}$, kolme merkitsevää numeroa. Aika $1\,\text{h}$ on tarkka, mutta reaaliaikaisten mittausten pieni epätarkkuus näkyy kohdan a) erona $262\,\text{MW} - 210\,\text{MW} = 52\,\text{MW}$ eli noin $0{,}45\,\%$ kulutuksesta, joten useampaan numeroon luotettaminen ei ole perusteltua.
+**Vastaus:** b) $E \approx 11{,}6\,\text{GWh}$, kolme merkitsevää numeroa. Aika $1\,\text{h}$ on tarkka, mutta reaaliaikaisten mittausten pieni epätarkkuus näkyy kohdan a) erona $262\,\text{MW} - 210\,\text{MW} = 52\,\text{MW}$ eli noin $0{,}45\,\%$ kulutuksesta, joten useampaan numeroon luottaminen ei ole perusteltua.
 
 Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ tuotantoa suurempi. Nettotuonti $210\,\text{MW}$ on lähes yhtä suuri kuin tämä erotus; jäljelle jäävä $52\,\text{MW}$ on reaaliaikaisten mittausten pieniä eroja. c) Tuulivoiman osuus on noin $49\,\%$ ja ydinvoiman noin $23\,\%$ tuotannosta. Nämä ovat yhden hetken osuuksia, eivät vuoden keskiarvoja.
 **Järkevyys:** Tulos on $11\,603\,\text{MWh}$, ja $1\,\text{GWh} = 1000\,\text{MWh}$, joten yksikkömuunnos on oikein. Osuuksien $0{,}491$ ja $0{,}229$ summa on alle $1$, kuten pitää, koska muita tuotantomuotoja on lisäksi. Malli olettaa, että teho pysyy tunnin ajan samana, mutta kulutus muuttuu koko ajan, joten tulos on arvio.
@@ -382,4 +382,4 @@ Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ tuotantoa suurempi
 
 **Vastaus:** $10^{10}\,\text{J}$.
 
-**Järkevyys:** Ääriarvoilla $0{,}25\ldots0{,}9\,\text{kW}$ energia on $7{,}9\cdot10^{9}\ldots2{,}8\cdot10^{10}\,\text{J}$ eli aina sama suuruusluokka $10^{10}\,\text{J}$. Tulos $4380\,\text{kWh}$ on joitakin tuhansia kilowattitunteja, mikä sopii suureen asuntoon. Joule on pieni yksikkö: $1\,\text{kWh}$ on jo $3{,}6\,\text{MJ}$, joten vuodessa tarvitaan kymmeniä gigajoulea.
+**Järkevyys:** Ääriarvoilla $0{,}25\ldots0{,}9\,\text{kW}$ energia on $7{,}9\cdot10^{9}\ldots2{,}8\cdot10^{10}\,\text{J}$ eli aina sama suuruusluokka $10^{10}\,\text{J}$. Tulos $4380\,\text{kWh}$ on joitakin tuhansia kilowattitunteja, mikä sopii suureen asuntoon. Joule on pieni yksikkö: $1\,\text{kWh}$ on jo $3{,}6\,\text{MJ}$, joten vuodessa kertyy parikymmentä gigajoulea (noin $16\,\text{GJ}$).

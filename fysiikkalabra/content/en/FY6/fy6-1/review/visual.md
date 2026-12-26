@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 995edc99d3f159a4
+CONTENT-HASH: dd5e768be985472d
 
 ## Blocking
+- None.
 
 ## Polish
+- None.
 
 ## Checked
-- batch delta review: fig 1-9 and 13-15 at 390, sim-390, fig-row-1280, open-tarkista-1280-2/3; the changed per-coulomb feedback and solution sentences read from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: the diff; fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Conclusion card and of Example 3 with the 12000 feedback, hints and solution open.

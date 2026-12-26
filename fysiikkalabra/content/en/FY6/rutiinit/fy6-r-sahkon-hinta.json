@@ -20,7 +20,7 @@
    "kysymys": "How much does a year of this electricity cost? Answer in euros.",
    "ratkaisu": [
     "**Given and asked.** Given: $W={{W}}\\,\\text{kWh}$ and the price ${{c}}\\,\\text{snt/kWh}$. Asked: the cost of a year.",
-    "**Principle.** Electricity is charged by the energy used.",
+    "**Principle.** The energy used is charged at the price per kilowatt-hour. Fixed charges are not included here.",
     "**Formula.** The cost is $W$ times the price of a kilowatt hour.",
     "**Conversion.** $100\\,\\text{snt}=1\\,\\text{€}$.",
     "**Substitution.** The cost is ${{W}}\\,\\text{kWh}\\cdot {{c}}\\,\\text{snt/kWh}$.",

@@ -423,7 +423,7 @@
    "luku": "fy4-14",
    "aihe": "fy4-kitka-ja-vastusvoimat",
    "kasite": "Drag of the medium",
-   "maaritelma": "A gas or liquid exerts a force on a moving object that opposes its motion."
+   "maaritelma": "A gas or liquid exerts a force on a moving object that opposes its motion relative to the medium."
   },
   {
    "id": "fy4-ilmanvastus",
@@ -577,7 +577,7 @@
    "luku": "fy4-9",
    "aihe": "fy4-liikemaara-ja-tormaykset",
    "kasite": "Force–time graph",
-   "maaritelma": "The area between the graph and the time axis gives the impulse the object receives."
+   "maaritelma": "The signed area between the $(t, F)$ graph of a force and the time axis gives the impulse of that force; when the force is the net force, the impulse equals the change in the object's momentum."
   },
   {
    "id": "fy4-liikemaaran-sailyminen",
@@ -671,7 +671,7 @@
    "luku": "fy4-11",
    "aihe": "fy4-kiihtyva-liike",
    "kasite": "Deceleration",
-   "maaritelma": "The magnitude of the acceleration when braking; on a level road its greatest value is set by the coefficient of static friction between tyres and road.",
+   "maaritelma": "The magnitude of the acceleration when braking; on a level road, when other horizontal forces are neglected, its greatest value is set by the coefficient of static friction between tyres and road.",
    "kaava": "a_\\text{max} = \\mu_0 g",
    "kaava_puhe": "a max equals mu zero times g"
   },
@@ -787,7 +787,7 @@
    "luku": "fy4-15",
    "aihe": "fy4-tyo-ja-mekaaninen-energia",
    "kasite": "Rated power",
-   "maaritelma": "The largest electrical power a plant is designed for; in stronger wind the power of a wind turbine no longer grows."
+   "maaritelma": "The largest electrical power a plant is designed for; once the wind is strong enough for a wind turbine to reach this power, its power no longer grows as the wind gets stronger."
   },
   {
    "id": "fy4-nollataso",
@@ -803,7 +803,7 @@
    "luku": "fy4-8",
    "aihe": "fy4-tyo-ja-mekaaninen-energia",
    "kasite": "Work done by friction",
-   "maaritelma": "The negative work done by sliding friction; on a straight surface it depends on the horizontal length $x$ of the path.",
+   "maaritelma": "The negative work done by sliding friction; when the surface is straight, the coefficient of friction is the same all the way and only the weight and the normal force act perpendicular to the surface, it depends on the horizontal length $x$ of the path.",
    "kaava": "W_\\mu = -\\mu m g x",
    "kaava_puhe": "W mu equals minus mu times m times g times x"
   }

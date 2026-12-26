@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 038330762100642d
+CONTENT-HASH: b1b50ab5e1de0762
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: 038330762100642d
 (none)
 
 ## Checked
-- Delta: simulation graph, own captures at 360 and 1280 px at start, after 4 W then 2 W, and with two levels: curve ends at the highest power used and restarts on a change; no page errors.
-- Changed fiber-laser task (cooling wording) at 360 px (t-0-360): short, clear sentences, no clipping. Usage-note wording judged from the diff.
+- delta: reworded He–Ne caption at 390 px (stage-selita-390-5); layout around it intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

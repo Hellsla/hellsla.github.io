@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 914c0fed77ec5fa4
+CONTENT-HASH: 667e765ed2a31e7d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals.
-- L3 wave-model task: the collecting area 1.0e-20 m² is now "about a tenth" of an atom's cross-section. Sodium radius 0.186 nm gives 1.09e-19 m², ratio 0.09: right.
-- t = 2.36 eV / (1.0e-6 W/m² · 1.0e-20 m²) = 3.78e7 s = 437.6 d; the answer 440 d is unchanged. The solution makes no other claim about the atom's size.
+- Delta review: L1-06 option, answer key and distractor now say "sekunnissa", as the lesson does; the task fixes the frequency, so exactly one option is right.
+- L1-07 hint: the unit J s contains the joule and W is given in eV; 2,29/6,626 · 10⁻³⁴ = 3,456 · 10³³ is that error.
+- Hint for 5,586 eV: part of the photon energy goes to the work function; right.
+- No number, answer or tolerance changed. Hash the same at start and end.

@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 11340ebbda04904b
+CONTENT-HASH: c18a9c5524a09a67
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md, k1 c — "absorboivat vain fotoneja, joiden energia on täsmälleen…" has no ionisation condition, while k5 b now has it. It holds in the item's setting (white light cannot ionise a cold gas), so it is no error — optionally add the same words.
-- tasks.json, k2 c — the tolerance 0.33 means 0.40–0.80 · 10⁻³⁴ J s, while "Hyväksytään myös" accepts 0.5–0.8 (carried).
-- solutions.md, k3 d — Kysytty does not mention the comparison with √N that the task asks for; the answer makes it (carried).
+- k2 c, tasks.json (carried): the tolerance 0.33 means 0.40–0.80 · 10⁻³⁴ J s, while the accepted answers say 0.5–0.8.
+- k3 d, solutions.md (carried): the "asked" line does not mention the comparison with √N that the task asks for; the answer makes it.
+- k1 c (carried): "absorb only photons whose energy …" lacks the ionisation exception that k5 b states; no error in the item's setting.
 
 ## Checked
-- Every line of the packet read; docs/physics-guardrails.md read. Hash the same at the start and the end.
-- The change, k5 b: the condition "ellei fotoni ionisoi atomia" is right in the criterion, Periaate and Vastaus. Ionising from the ground state needs 13.6 eV (at most 91 nm), so 122 nm stays the longest absorbed wavelength and visible light gives no lines.
-- One own script recomputed every task. k1: 3.71e-19 J, 5.4, 2.74 V, 20 h, 5e7; one correct option in each item.
-- k2: fitted h 6.81e-34 J s; own search of lines inside the five bars 7.37 and 6.18, Δh 0.60, intercepts −0.32 and +0.11 V.
-- k3: 3.18 min, 0.218 1/min, 30.5, 3.5 %. k4: 28.30, 7.07, 17.59 MeV, 3.37e14 J/kg; D 1.11 and T 2.83 MeV.
-- k5: 656.5 nm, 121.6 nm, 2.80 eV, limit 365 nm. k6: 7.9 1/s, 0.1137 1/mm, 6.10 mm, 31.4 mm, 3.9 %.
-- k7: 0.321, 1540 MBq, 511 keV, 2.43 pm, 5.32 mSv, 90 %, C-11 0.0022 and 2.7 TBq.
-- Rubric sums match every part; 20 + 4 · 15 + 2 · 20 = 120. Criteria ask what the tasks give; made-up data are said to be made up.
-- Figures judged from figures.py (to scale from the task data); images not opened this time.
+- Delta review: only the lines changed since 11340ebbda04904b, and the task, options and criteria they touch. The rest rests on the earlier report.
+- k1 a: electrons per second double with the photons per second; right.
+- k1 f: the emitted photon also has the same polarisation; right. The correct option names frequency, direction and phase, which stays true; still one correct option.
+- k2 LED: emission starts at roughly the gap energy, below the peak photon energy; agrees with the criterion detail.
+- k3 half-life: half of the nuclei decay on average, so the activity halves; the reading 3.2 min is unchanged and agrees.
+- k4 criterion: only the formula was split; 28.3 > 2.2 + 8.5 MeV holds, difference 17.6 MeV.
+- k5 d: wave function, |ψ|² as probability density; agrees with the criterion that names the wave function.
+- k6: the point-like source and negligible air attenuation are the conditions of the inverse-square step in part d. Recomputed: μ = 0.1137 1/mm, 160/9 = 17.8 and 0.5 µSv/h, d = 31.4 mm, so 32 mm.
+- Intro: "central topics" instead of the whole module; no physics changed.
+- Figure: only the grey of the extrapolation label changed, judged from the code and the SVG diff; not rendered.
+- practice.py check: OK (120 points). Hash the same at the start and the end.

@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: cbe8e5f55ad47734
+CONTENT-HASH: 9eb3d4ea59a84750
 
 ## Blocking
 
 ## Polish
-- lesson.md:26, photo caption — "like a convex mirror" explains only the upright image from the front of the bubble; the photo also shows an inverted image (the alt text names it), which comes from the back surface acting as a concave mirror — add that, in every language.
+- lesson.md:361, Järkevyys — "ohuemmassa vähemmän ja paksummassa enemmän" is only the trend: at 400 nm just one visible wavelength is strengthened (426 nm), at 380 nm two — write "selvästi ohuemmassa … selvästi paksummassa" (same in Finnish).
+- inquiry.json:339, oil film — "puuttuu oranssi valo": with n = 1,47 on water the minimum is about 2,0 % (maximum 5,7 %), not zero — "oranssi valo heijastuu heikoimmin" would be exact.
 
 ## Checked
-- Full review (sim.js changed). The change only holds the colour strip at its 680 nm red up to 700 nm; model, readouts and film colour untouched.
-- Simulation run on the Selkeä suomi page at 18 settings; R matches my own single-layer formula. Soap 550 nm, d = 0/20/50/103/150/207 nm: 0/0.74/3.81/7.71/4.60/0.00 %. Coating 0/50/100/150/199 nm: 4.26/2.77/1.26/2.81/4.26 %. State texts and labels right.
-- Experiment 3 at 200 nm: 5.83 % (400), 0 (532), 3.77 % (700); the film is purple. Each experiment varies one parameter and locks the others.
-- Inversion rule, optical path 2nd and both pairs of conditions right, with their cases and normal incidence stated.
-- Worked example 673.9 and 404.3 nm, cancelled 505 nm; oil film 204.1 nm; check 2 443.3 nm; all mistake values right.
-- Coating 99.6 nm, 4.3 → 1.3 %, √1.52 = 1.23; a 5 µm film has 14 constructive wavelengths.
-- Choice items: one correct option each, distractors wrong, feedback right.
-- Figures viewed: shifts, phases, colour strip, graph (2.2, 1.26, 1.6 %) and option drawings right.
-- Model limits (no dispersion or absorption, glass back face, exaggerated thickness, scaled brightness) stated.
-- The simplified sentences keep every condition and cause; key_concepts and the split of the two cases (one or two inversions) are right. Hash the same at the start and at the end.
+- Reflectances recomputed with a transfer matrix. Soap, 550 nm, d = 0/20/50/103/150/207 nm: 0/0,74/3,81/7,71/4,60/0,00 %. Coating 0/100/199 nm: 4,26/1,26/4,26 %.
+- Experiment 3 at 200 nm: 5,83 % (400), 0 (532), 3,77 % (700).
+- Thicknesses and wavelengths: 103,4; 99,6; 204,1; 443,3; 673,9; 404,3 nm; pausing task 665 nm; 14 strengthened wavelengths in a 5 µm film; all mistake values.
+- Inversion rule, optical path 2nd and both pairs of conditions right; normal incidence and the number of inversions stated each time.
+- Energy: the coating does not absorb; less reflected means more transmitted.
+- Simulation code: exact single-layer formula, shifts and state texts right, bare glass handled; experiments vary one parameter; simState gives q and R. Limits stated.
+- Figures viewed: shifts, phases, colour strip, coating graph (2,2 / 1,26 / 1,6 %), the four option drawings.
+- Choices: one correct option each, feedback right; criteria match their prompts.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4f74e970734eccf7
+CONTENT-HASH: 847d484dbe9c377c
 
 ## Blocking
 (none)
@@ -8,6 +8,8 @@ CONTENT-HASH: 4f74e970734eccf7
 (none)
 
 ## Checked
-- Delta: tolerance 0.02 on the percentage task still accepts the rounded 2,4 %.
-- Feedback now says the plane of the coil is perpendicular, which is correct.
+- Delta: the 2π feedback now names the formula and defines f; repairs the confusion without giving the value.
+- The added 24 V in the reasonableness check completes the comparison with 23 V.
+- Significant-figure sentence is simpler; "Taulukon lukeminen" fits the data.
+- "Keskimääräinen jännite on" makes the answer a full sentence.
 - Language checked: fi-easy. Hash unchanged at start and end.

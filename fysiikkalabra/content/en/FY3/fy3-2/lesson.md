@@ -54,7 +54,7 @@ When a constant force is in the direction of motion, the work done by the force 
 ```kaavat
 work done by a force :: W = F s
 ```
-where $W$ is the work (J), $F$ is the magnitude of the force (N) and $s$ is the distance moved by the object (m). One joule is the work done by a force of one newton over a distance of one metre: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
+where $W$ is the work (J), $F$ is the magnitude of the force (N) and $s$ is the distance moved by the object (m). The work of a force that opposes the motion, such as friction, is negative: $W = -F s$. One joule is the work done by a force of one newton over a distance of one metre: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
 
 If the force changes during the motion, the work is the area between the force curve and the $s$-axis in an $(s,F)$ graph. For a constant force the area is a rectangle with area $F \cdot s$, so the same rule works in both cases. You can find the area of a complicated graph by dividing it into rectangles, triangles and trapeziums.
 
@@ -238,4 +238,4 @@ Work is not the same thing as effort: getting tired does not mean you have done 
 - A constant force in the direction of motion does the work $W = F s$. For a varying force, the work is the area under the $(s,F)$ graph.
 - A force perpendicular to the motion does no work. That is why carrying something horizontally at a steady speed is not work done by the carrier's force.
 - Work transfers energy: it can raise the energy of an object ($W = m g h$), stretch a spring or increase the internal energy of surfaces through friction. Joule's experiment showed that work and heat are two ways of transferring energy.
-- Power is work per unit time: $P = W/t = F v$. Units: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$ and $1\,\text{W} = 1\,\text{J/s}$.
+- Power is work per unit time: $P = W/t$. In uniform motion, when the force is in the direction of motion, $P = Fv$. Units: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$ and $1\,\text{W} = 1\,\text{J/s}$.

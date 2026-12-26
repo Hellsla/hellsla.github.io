@@ -1,25 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 220018ef185df538
+CONTENT-HASH: 289d87956b6d5e10
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:111 — "Polttoaine on kaivettava tai kerättävä ja kuljetettava." leaves out drilling, which line 124 now names for gas — "Polttoaine on hankittava ja kuljetettava.".
-- templates/inquiry.js (shared; carried over, not rechecked) — 420, 280, 420, 560 also opens the question without the 0 ppm row — count different values of the varied quantity.
+- inquiry.json:146 — the experiment table shows the source values as −18,0 and so on, with one decimal, though the model box calls them rounded "about" values — show them as whole degrees (C).
+- lesson.md:111 — "Polttoaine on kaivettava tai kerättävä" leaves out drilling, named for gas later — "hankittava" (C, repeated).
+- inquiry.json:36 — "Kemiallinen energia muuttuu lämmöksi"; the correct option of the same task says "lämpöenergiaksi" — use that here too (C).
+- lesson.md:111 and 116 — the life cycle is explained as the plant's age only, while the text around it rightly counts materials and fuel too — "kaikki vaiheet materiaaleista ja polttoaineesta purkamiseen" (C).
+- inquiry.json:120 — from +16 °C to −18 °C the reading says −18 °C but stays "jäähtyy" until about 20 s at normal speed, and the student is told to wait for settling — mention the fast speed or widen the sim's 0.05 °C limit (C).
 
 ## Checked
-Re-read now, after the blocking sentence "Mitään ei polteta." was deleted:
-- inquiry.json activity perustele, whole. The finding is resolved: the plant burns no fuel, and the emissions come from manufacture, transport, building and dismantling. The numbers (1200 t, 49 000 t, ratio 41) and the criteria fit.
-- lesson.md:111: the polish item still stands.
-
-Carried over from my previous delta review (B 936), in this language:
-- lesson.md:107–136 and the activities perustele and tarkistus-1 of inquiry.json, whole.
-- Greenhouse effect: the escape of the ground's thermal radiation into space slows down: right.
-- Coal is mined, natural gas is extracted by drilling: right.
-- Word search (radiation, slowing, mining, drilling, burning, life cycle) over the lesson and exercise files; the sentences found were read. None says that radiation itself slows down or that wind power's emissions come only from building.
-
-Carried over from the earlier reports, not redone:
-- koe-1 and ennuste-1 open after four recorded levels; model values -18, 14, 16 and 17 °C agree with the feedback.
-- The CO2 graph's points were compared with the Mauna Loa means from memory, without opening the source.
-- The previous report was itself a delta; the rest of the lesson rests on reviews before it and was not read in either delta.
+- Full review: lesson.md, inquiry.json, lesson-answers.py, exit ticket, sim-spec and sim.js read.
+- Numbers recomputed in one script from the task data: example 2.352 t, wind 57.6 kg, ratios 40.8 and 68.3, 820 kg, 43.2 kg, 49 000 t, 1200 t, 15.9 kg, 120 g; all agree, as do the mistake values.
+- Radiative balance gives about −18 °C (albedo 0.29); the text says what the value is and that it is no exact prediction.
+- Settled temperatures: 14 + 3·log2(c/280) gives 15.8 °C at 420 ppm and 17 °C at 560 ppm, as in the sim (+16, +17).
+- Simulation run in the preview: four levels settle at −18, +14, +16 and +17 °C; half the difference goes in about 2 s; the initial-state button restarts at +15 °C.
+- The experiment varies only the gas level; that level 0 also removes water vapour and methane is said, and that the sim does not calculate temperatures.
+- Mechanism (absorption, re-emission in all directions, slower escape) is the same in theory, options, feedback, model answers and sim.
+- CO2 graph points agree with NOAA annual means (from memory, not looked up) within 0.6 ppm; emission bars are to scale.
+- Every choice has exactly one right option; biomass accounting and its limits agree throughout.
+- Hash the same at the start and at the end.

@@ -46,7 +46,7 @@
 **Formula:** $$\dfrac{E_2}{E_1} = \dfrac{T_2}{T_1}$$
 **Conversions:** $T_1 = (27 + 273.15)\,\text{K} = 300.15\,\text{K}$ and $T_2 = (327 + 273.15)\,\text{K} = 600.15\,\text{K}$
 **Substitution:** $\dfrac{E_2}{E_1} = \dfrac{600.15\,\text{K}}{300.15\,\text{K}} \approx 2.00$
-**Answer:** by a factor of $2.0$, two significant figures like the temperature $27\,{}^\circ\text{C}$.
+**Answer:** by a factor of $2.00$, three significant figures because the kelvin temperatures $300\,\text{K}$ and $600\,\text{K}$ are known to the nearest kelvin.
 **Reasonableness:** The kelvin temperature roughly doubles ($300\,\text{K} \to 600\,\text{K}$). The ratio of the Celsius numbers $327/27 \approx 12$ would give a wrong result, because the zero of the Celsius scale is not absolute zero.
 
 ## fy3-3-L1-06
@@ -307,7 +307,7 @@ Check: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, so $c\,T$ is 
 **Conversions:** The Celsius reading is substituted as a number: $\theta = -196$, and the result is in kelvins.
 **Substitution:** $T = (-196 + 273.15)\,\text{K} = 77.15\,\text{K}$
 **Answer:** $T \approx 77\,\text{K}$, two significant figures, because the table value $-196\,{}^\circ\text{C}$ is given in whole degrees. The value $-196\,{}^\circ\text{C}$ is from the MAFY table *Aineiden olomuodon muutokset: Kaasut*; tables differ slightly, and an answer within about $\pm 4\,\%$ is accepted.
-**Reasonableness:** The kelvin reading is positive, as it must be: the kelvin scale has no negative readings. The temperature is close to absolute zero, only about $77\,\text{K}$ above it, so the nitrogen is really cold. Check: $$\begin{aligned} &77.15\,\text{K} - 273.15\,\text{K} \\ &= -196\,{}^\circ\text{C} \end{aligned}$$.
+**Reasonableness:** The kelvin reading is positive, as it must be: the kelvin scale has no negative readings. The temperature is close to absolute zero, only about $77\,\text{K}$ above it, so the nitrogen is really cold. Check: $$\begin{aligned} &77.15 - 273.15 \\ &= -196 \end{aligned}$$, that is, the temperature is $-196\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-08
 **Given:** points read from the graph: the first point $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ is at a grid crossing, and the last point, at $100\,{}^\circ\text{C}$, is a little above the grid line $100\,\text{kPa}$, about $102.5\,\text{kPa}$. The pressure is $p = 100\,\text{kPa}$.

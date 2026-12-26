@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 31fe111c7441bb99
+CONTENT-HASH: 4636a59a5302afef
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the Moon text now gives the missing atmosphere, missing seas and slow rotation as causes, which is right; Aino/Bea labels swapped, balance claim still correct; temperature-difference error task (one correct option left, the remaining distractors and their feedback are right), ΔT = 30 K and 45 W. Hash the same at the start and the end.
+batch delta review: only the prompt's request to say whether the numbers are model values changed; the model answer's last sentence and criterion 4 answer it; 3,6/1,2 = 3,0 K.

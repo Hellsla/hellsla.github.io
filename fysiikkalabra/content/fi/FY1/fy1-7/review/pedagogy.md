@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 574a953bb4b4a9a3
+CONTENT-HASH: caf8f392b2168b7a
 
 ## Blocking
 
 ## Polish
-- lesson.md:201: the calculate-twice instruction comes before the paragraph that says where the uncertainty comes from, and "tulos" has no referent yet. Move it after "Mittalasin lukemassa on epävarmuutta ..." (needs the teacher's approval of the text).
+- inquiry.json, pine cube solution: under fy1-2's new trailing-zero rule a reader may count one figure in 500 kg/m^3; the stated reason (table value 0,50 g/cm^3) covers it, but "taulukosta rho = 0,50 g/cm^3" in Annettu would make it clearer.
 
 ## Checked
-batch delta review: the min/max sentence is understandable to the target reader and fits the worst-case reasoning that follows.
+batch delta review: the answer's precision (4,0 kg) and its reason are clear and agree with the task and hint.

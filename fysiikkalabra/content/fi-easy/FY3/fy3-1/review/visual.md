@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 861e966bb618aa24
+CONTENT-HASH: 47d68225ef076c85
 
 ## Blocking
 
 ## Polish
+- [Minor] sim (sim-390, sim-1280): at 10 kg the short red G arrow sits on the "10 kg" label and touches the letters. Move the label left or the arrow to the weight's right edge.
 
 ## Checked
-- Delta: sim-390, exp-exp-1-390-1, exp-exp-2-390-1, example-390-1.
-- New Käyttöohje text read from the diff; its limit changed 70 to 20 N during this review.
-- Captures and preview predate that edit (not rebuilt); collapsed text, layout unaffected.
-- Contact sheets were not opened.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: sim-390, sim-1280, weight zoom, fig 1-4, fig-row-1280, exp-1/exp-2 390; diff text and G decimals.

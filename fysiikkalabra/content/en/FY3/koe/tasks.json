@@ -435,7 +435,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$W = Fs$, with $F = pA$ and $s = \\Delta h$, that is, $W = p\\,\\Delta V$."
+       "detail": "$W_\\text{g} = Fs$, with $F = pA$ and $s = \\Delta h$, that is, $W_\\text{g} = p\\,\\Delta V$."
       },
       {
        "key": "calculation",
@@ -444,7 +444,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$W \\approx 27\\,\\text{J}$."
+       "detail": "$W_\\text{g} \\approx 27\\,\\text{J}$."
       }
      ]
     },
@@ -462,7 +462,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$\\Delta U = Q - W$, where $W$ is the work done by the air."
+       "detail": "$\\Delta U = Q + W$, where $W$ is the work done on the air. The air does the work $W_\\text{g}$, so $W = -W_\\text{g} = -p\\,\\Delta V$."
       },
       {
        "key": "units_precision",
@@ -541,7 +541,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Calculate the efficiency of the stove.",
+     "text": "Calculate the efficiency of the stove. Where does the rest of the energy go?",
      "answer": {
       "value": 47.7,
       "unit": "%",
@@ -714,7 +714,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "The network extends to a hill where the pipe is $35.0\\,\\text{m}$ higher than the pumping station. What is the pressure of the water there when the water is at rest?",
+     "text": "The network extends to a hill where the pipe is $35.0\\,\\text{m}$ higher than the pumping station. What is the pressure of the water there when the water is at rest? Does the water boil there?",
      "answer": {
       "value": 325,
       "unit": "kPa",
@@ -996,7 +996,7 @@
        "detail": "$P \\approx 2.4\\,\\text{kW}$."
       },
       {
-       "text": "I wrote that the walls conduct the most heat but the windows almost as much, since their U-value is five times larger although their area is only a seventh.",
+       "text": "I wrote that the most heat is conducted through the outer walls.",
        "tag": "communication",
        "points": 1
       }
@@ -1151,7 +1151,7 @@
        "points": 1
       },
       {
-       "text": "I also wrote that most electricity in Finland comes from nuclear, hydro and wind power, so the heat pump's real emissions are much lower.",
+       "text": "I wrote that the emissions are almost the same because the heat pump gets most of the heat from the ground, which makes up for the large waste heat of the condensing power plant.",
        "tag": "communication",
        "points": 1
       }

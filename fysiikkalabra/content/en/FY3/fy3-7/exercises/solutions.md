@@ -403,13 +403,13 @@ Steam that hits the skin condenses on the surface of the skin and gives this lar
 **Principle:** The ice is at its melting point $0\,{}^\circ\text{C}$, so its temperature does not change and the quantity of heat needed is $Q = sm$. For an order of magnitude it is enough that the mass and the specific heat of fusion have the right power of ten and unit.
 **Model answer:** First estimate in your head, then check with a more accurate calculation.
 
-**Assumptions.** The mass of the ice is $m = 2.0\,\text{kg}$ (given) and the specific heat of fusion is $s = 333\,\text{kJ/kg}$ (MAFY table, *Aineiden olomuodon muutokset: Nesteet*, water). The ice is already at its melting point, so it does not have to be warmed.
+**Assumptions.** The mass of the ice is $m = 2.0\,\text{kg}$ (given) and the specific heat of fusion is $s = 333\,\text{kJ/kg}$ (MAFY table, *Aineiden olomuodon muutokset: Nesteet*, water; the other calculations of this chapter use the rounded table value $334\,\text{kJ/kg}$, and the difference does not affect the estimate). The ice is already at its melting point, so it does not have to be warmed.
 
 **Formula in symbols.** $Q = sm$.
 
 **Estimate in the head.** $s \approx 300\,\text{kJ/kg}$ and $m = 2\,\text{kg}$ give $Q \approx 600\,\text{kJ}$, that is $6 \cdot 10^{5}\,\text{J}$, so about $10^{6}\,\text{J}$.
 
-**More accurate calculation.** $Q = 333\,\text{kJ/kg} \cdot 2.0\,\text{kg}$. The result is $666\,\text{kJ}$, that is $6.7 \cdot 10^{5}\,\text{J}$. The factor $6.7$ is over $3$, so the order of magnitude is $10^{6}\,\text{J}$.
+**More accurate calculation.** $Q = 333\,\text{kJ/kg} \cdot 2.0\,\text{kg}$. The result is $666\,\text{kJ}$, that is $6.7 \cdot 10^{5}\,\text{J}$. The factor $6.7$ is over the limit $\sqrt{10} \approx 3.2$ (chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{6}\,\text{J}$.
 
 **Answer:** $10^{6}\,\text{J}$.
 

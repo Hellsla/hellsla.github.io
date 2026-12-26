@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 39acfa5241300545
+CONTENT-HASH: a21262e2c948e85f
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only: E_cons and E_month consistent in task, table header and solution.
+- Delta: reverse-direction check and the load-line explanation state the physics clearly.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

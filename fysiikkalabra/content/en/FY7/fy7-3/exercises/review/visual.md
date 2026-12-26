@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 018f559f04b3ff40
+CONTENT-HASH: 0d8ba8d80dad4243
 
 ## Blocking
 
 ## Polish
-- [Minor] exercise 3-23 data table at 390 px (not changed here) — the caption wraps into a very narrow column, one or two words per line — let the caption use the card width (shared table style).
+- [Minor] solutions.md fy7-3-L1-09, "Estimate in your head" (not changed here), 390 px — the display-size fraction NI/l sits tight against the line above — write it as a colon or display maths.
 
 ## Checked
-Delta. Own 390 px render of the current preview (no listed capture shows these states): all 13 tasks' mistake feedbacks (22 wrong values), the two changed choice feedbacks, the compass task 3-23 statement; contact sheet 7 for layout; the packet marks the captures stale for this exercise hash (only the sheet's layout relied on them).
-The changed text is natural and clear; pi, the angle and turn density render in KaTeX, no raw source, clipping or overflow in the feedback.
+- Delta: own 390 px renders of the current preview, solutions open: 3-7 (1.88 mT), 3-9 (added chapter sentence), 3-24 (substitution split into paragraphs).
+- Chapter name in italics, part b) now on its own paragraph, chains aligned, nothing clipped, no KaTeX errors.
+- The changed figures.json entry is an alt text, read in the diff.
 
 ## Scores
-illustrations 4 · typography 5 · language 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4b85c157034b04f4
+CONTENT-HASH: 10093922b13e7aeb
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] koe-2 initial state (seen in the Finnish capture) — an extra dark graph point at r = 4 m, a distance not yet visited — clear the graph after the preset has set all sliders.
+- none
 
 ## Checked
-- Delta: per-experiment force scale, howto wording, figure descriptions and graph-reading sentence.
-- sim-390: force arrows readable, scale bar labelled, layout intact.
-- fig-4-390 intact; changed English sentences read in the diff, natural.
+- Delta: contact-1 (top, sim-390, fig-1 to fig-10), sim-390 at full size, open-ennusta-1280.
+- Figures and English labels legible at 390 px, nothing clipped.
+- Changed feedback and summary-prompt sentences read in the diff, natural.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 87da14503c95dafd
+CONTENT-HASH: 3d2fbd67f275bfea
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Task 10-14 solution, "The others in the same way" — seven nuclides with three values each as one running line is hard to follow at 360 px — a small table (nuclide, Δm, E_B, E_B/A).
+(none)
 
 ## Checked
-- Changed cards at 360 and 1280 px: 10-8 (reworded "total binding energy" option, a wrong option answered, feedback fits), 10-14 solution open (table and uranium value), 10-22 solution open (subscript c_w in every step).
-- Formula rows aligned, nuclide notation intact, no clipping; scrollWidth equals viewport.
+- delta: own 390 px captures from preview of task 10-16 (changed option selected, answered, feedback open; also answer and solution open); feedback renders inside the card, no clipping.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

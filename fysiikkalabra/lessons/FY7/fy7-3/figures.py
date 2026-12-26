@@ -238,7 +238,7 @@ def coil_fit():
 def hero():
     """The chapter's opening illustration: a scrapyard crane's electromagnet lifting a scrapped car."""
     f = H.hero("fy73-hero", "Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä, harmaa "
-               "sähkömagneetti, joka pitää ruosteista autonromua kiinni pohjassaan ja nostaa sen irti romukasan päältä. Taustalla on romukasoja ja "
+               "sähkömagneetti, joka pitää vaaleanpunaista henkilöautoa kiinni pohjassaan ja nostaa sen ilmaan hiekkamaan yläpuolelle. Taustalla on romukasoja ja "
                "taivas.")
     f.rect(0, 0, 1200, 600, H.grad(f, "fy73h-sky", ICE, GLASS))
     H.cloud(f, 220, 110, 1.0)

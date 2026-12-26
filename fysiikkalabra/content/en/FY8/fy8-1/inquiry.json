@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "Twice as many electrons are released, and the kinetic energy of the fastest electrons doubles.",
-          "feedback": "The values of the model refute part of this: the number of electrons doubles, but the maximum kinetic energy stays at $0.70\\,\\text{eV}$. One electron always receives the energy of one photon, and the photon energy depends only on the wavelength."
+          "feedback": "In the model, this is only partly what happens: the number of electrons doubles, but the maximum kinetic energy stays at $0.70\\,\\text{eV}$. One electron always receives the energy of one photon, and the photon energy depends only on the wavelength."
         },
         {
           "text": "Twice as many electrons are released, but the kinetic energy of the fastest electrons stays the same.",
           "correct": true,
-          "feedback": "The values of the model support this: at an intensity of $20\\,\\%$ the figure shows $8$ electrons released per second and at $40\\,\\%$ $16$, but the maximum kinetic energy is $0.70\\,\\text{eV}$ every time. Brighter light brings more photons of the same kind."
+          "feedback": "This is exactly what happens in the model: at an intensity of $20\\,\\%$ the figure shows $8$ electrons released per second and at $40\\,\\%$ $16$, but the maximum kinetic energy is $0.70\\,\\text{eV}$ every time. Brighter light brings more photons of the same kind."
         },
         {
           "text": "The same number of electrons is released, but they are faster, because brighter light brings more energy.",
-          "feedback": "The values of the model refute this: the maximum kinetic energy stays at $0.70\\,\\text{eV}$, and twice as many electrons are released. The extra energy comes as more photons, each of which releases at most one electron."
+          "feedback": "In the model, something different happens: the maximum kinetic energy stays at $0.70\\,\\text{eV}$, and twice as many electrons are released. The extra energy comes as more photons, each of which releases at most one electron."
         },
         {
           "text": "Nothing changes, because the colour of the light is the same.",
@@ -87,16 +87,16 @@
       "choices": [
         {
           "text": "Electrons start to be released when the light is bright enough, because more energy arrives at the plate each second.",
-          "feedback": "The values of the model refute this: at a wavelength of $650\\,\\text{nm}$ the number of released electrons is $0$ at any intensity. Brighter light does bring more energy, but it comes as more photons, each of which has an energy of only $1.91\\,\\text{eV}$. That is not enough for the work function of sodium, $2.36\\,\\text{eV}$."
+          "feedback": "In the model, something different happens: at a wavelength of $650\\,\\text{nm}$ the number of released electrons is $0$ at any intensity. Brighter light does bring more energy, but it comes as more photons, each of which has an energy of only $1.91\\,\\text{eV}$. That is not enough for the work function of sodium, $2.36\\,\\text{eV}$."
         },
         {
           "text": "No electrons are released at any intensity, because the colour of the light decides whether electrons are released.",
           "correct": true,
-          "feedback": "The values of the model support this: at a wavelength of $650\\,\\text{nm}$ no electrons at all are released, even at an intensity of $100\\,\\%$. The energy of one photon is $1.91\\,\\text{eV}$, which is smaller than the work function of sodium, $2.36\\,\\text{eV}$. The intensity changes only the number of photons."
+          "feedback": "This is exactly what happens in the model: at a wavelength of $650\\,\\text{nm}$ no electrons at all are released, even at an intensity of $100\\,\\%$. The energy of one photon is $1.91\\,\\text{eV}$, which is smaller than the work function of sodium, $2.36\\,\\text{eV}$. The intensity changes only the number of photons."
         },
         {
           "text": "Electrons start to be released after a while, when they have had time to collect enough energy.",
-          "feedback": "The values of the model refute this: no electrons are released even if the illumination continues. An electron does not collect energy from many photons but receives the energy of one photon at once, $1.91\\,\\text{eV}$, which is not enough for the work function $2.36\\,\\text{eV}$."
+          "feedback": "In the model, something different happens: no electrons are released even if the illumination continues. An electron does not collect energy from many photons but receives the energy of one photon at once, $1.91\\,\\text{eV}$, which is not enough for the work function $2.36\\,\\text{eV}$."
         }
       ]
     },
@@ -286,6 +286,20 @@
       }
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "The stopping voltage from a current graph",
+      "prompt": "A sodium plate is illuminated with light of wavelength $405\\,\\text{nm}$. Do not use the reading of the stopping voltage before part c).<br>a) Record the current at retarding voltages of $0\\,\\text{V}$, $0.20\\,\\text{V}$, $0.40\\,\\text{V}$ and $0.60\\,\\text{V}$ when the intensity is $50\\,\\%$. Draw the graph $(U, I)$ and determine the voltage at which the current stops.<br>b) Repeat with an intensity of $100\\,\\%$. What changes and what does not?<br>c) Compare the result with the photon energy $3.06\\,\\text{eV}$ and the work function $2.36\\,\\text{eV}$.<br>d) Why is the graph of the model a straight line, and can you conclude from it that the graph of a real photocell is also a straight line?",
+      "model": "a) The currents are $10.0\\,\\text{nA}$, $7.1\\,\\text{nA}$, $4.3\\,\\text{nA}$ and $1.4\\,\\text{nA}$. The slope of the fitted line is $-14.3\\,\\tfrac{\\text{nA}}{\\text{V}}$, and the line crosses the voltage axis at $U_\\text{s} \\approx 0.70\\,\\text{V}$.\n\nb) The currents are $20.0\\,\\text{nA}$, $14.3\\,\\text{nA}$, $8.6\\,\\text{nA}$ and $2.9\\,\\text{nA}$, the slope is $-28.5\\,\\tfrac{\\text{nA}}{\\text{V}}$ and the crossing point is still $0.70\\,\\text{V}$. Twice as many photons give twice the current, but the energy of the fastest electrons does not change.\n\nc) $eU_\\text{s} = 0.70\\,\\text{eV}$ and $hf - W = 3.06\\,\\text{eV} - 2.36\\,\\text{eV}$ $= 0.70\\,\\text{eV}$, so the values are the same.\n\nd) The model assumes that the kinetic energies of the electrons are evenly spread from zero to the maximum value, so the current decreases evenly. The straight line is therefore an assumption of the model, not an experimental result. In a real cell the energies are spread differently and the graph is curved.",
+      "criteria": [
+        "The currents have been recorded at four voltages at both intensities.",
+        "The stopping voltage has been determined from the graph and compared with the difference of the photon energy and the work function.",
+        "The straight graph is explained as an assumption of the model, not treated as an experimental result."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -450,8 +464,7 @@
       "criteria": [
         "I say that brighter light brings more photons each second, but the energy $hf$ of each photon stays the same.",
         "I explain that one electron receives the energy of one photon, so the maximum kinetic energy $hf - W$ does not change.",
-        "I conclude that the intensity increases the number of released electrons, not their maximum speed.",
-        "I say that faster electrons are obtained with a shorter wavelength, that is a higher frequency."
+        "I conclude that the intensity increases the number of electrons released per second, not their maximum speed."
       ],
       "model": "The claim does not hold. Brighter light does bring more energy per second, but it comes as more photons, each of which still has the energy $hf$, because the colour of the light, that is its frequency, does not change. One photon gives its energy to one electron, so the maximum kinetic energy of an electron is always $E_\\text{k,max} = hf - W$ and does not depend on the intensity. Brighter light therefore releases more electrons per second, and the current they form grows, but the fastest electrons fly as fast as before. Faster electrons are obtained only with a higher frequency, for example with violet or ultraviolet light."
     },

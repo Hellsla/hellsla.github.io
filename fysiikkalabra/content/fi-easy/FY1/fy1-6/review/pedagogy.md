@@ -1,19 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 36b4a17e376c88f2
-
+CONTENT-HASH: 228c438076ec70b8
 ## Blocking
-None.
 
 ## Polish
-- Major, not fully resolved (hero / prediction 2): the text no longer states the Moon result, but the hero picture still shows it. Hammer and feather fall side by side to one dashed line, and the alt text says they are at the same height at every moment. A student who knows the Moon has no air can read off "same speed" before predicting. I hold this below Blocking: it takes reading the picture and carrying it over to two balls of 1 kg and 8 kg. The image is teacher-approved and unchanged; a later version could show only the moment of release, with matching alt text.
-- Minor: the hero's growing gaps (also in the alt text) hint that the speed increases, though not that it does so steadily (prediction 1).
-- Earlier point stands: experiments 2 and 3 (the mass comparison) are behind "more to explore" on a phone.
-- Earlier point stands: the start-state box names the parameter differently from the control ("environment").
-- No home test; "tyhjiö" unexplained; the exit ticket does not test the mass idea and gives $6{,}06$.
+- `inquiry.json` johtopäätöksen mallivastaus: "Kokeiden 1 ja 2 luvut ovat simulaation mallin arvoja" kannattaisi koskea kaikkia kolmea koetta, koska kysymys kysyy nyt luvuista yleisesti.
 
 ## Checked
-- Delta review over the previous PASS (06e3a1dc5d32d86c): the opening question and the hook text, not a new full review.
-- Hook, opening question and review question (pr-matka) no longer state that hammer and feather land together.
-- Hero image viewed; its alt text read.
-- Later text still fits: the conclusion prompt does not refer to the opening; the reflect prompt returns to the hammer and feather after the experiments and theory, where "equally fast on the Moon" is established.
-- reviews.py hash 36b4a17e376c88f2.
+Full review asked because sim.js changed. `git diff 9f879606ef` (previous PASS) shows one line in `assets/sims/fy1/fy1-6/sim.js`: the caption of ball A is drawn in [179, 84, 0] instead of [232, 118, 28]; no lesson file changed. Contrast on white rises from 3.0 to 5.0, level with ball B (4.9). In the 390 px capture (fi) the A stays orange, matches the ball and legend, and is told apart by its letter, not by colour alone. No effect on the learning path, activities or disclosure. The rest carries over from the previous report.

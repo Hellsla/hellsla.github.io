@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9a4e2085bc6b5584
+CONTENT-HASH: 7e493ab6ae348aeb
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json howto (fy2-3 simulation) — "steps of 15 minutes" is a plain quantity; "steps of $15\,\text{min}$" matches the rest of the paragraph. Not blocking: the unit is a written word, not a symbol, and the meaning is clear.
 
 ## Checked
-- Now (delta B 936, HEAD 403c36aeb0): captured at 390 and 1280 px from the current built page, images viewed: task tarkistus-3 with the new prompt, a typed answer, model answer and criteria open. Wraps cleanly, no overflow or math errors, language and punctuation correct; the new sentence agrees with the model answer and criteria.
-- Carried over from the earlier report, not re-opened: simulation slider (390 px touch drags, one 1280 px check) and how-to text, model note, 13 W feedback, figures, theory. Not tested on a real phone.
+- Delta: fy2-3-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
+- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

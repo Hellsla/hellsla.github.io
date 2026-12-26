@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d5b0fe46552c94e8
+CONTENT-HASH: f8f70579fcb12966
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- L1-09 now introduces dielectric strength before asking for it.
+- Delta: order-of-magnitude feedback and check agree with 15 kV; new field-line description is clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

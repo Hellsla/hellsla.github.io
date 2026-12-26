@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3882c23fce3b0096
+CONTENT-HASH: a1404d2fcbb53940
 
 ## Blocking
 
 ## Polish
-- content/fi/FY6/fy6-11/exercises/exercises.json:117 — L1-09 uses MAFY's "läpilyöntikestävyys"; the course's own term in fy6-13 and fy6-15 is "läpilyöntilujuus" — "Rajaa kutsutaan läpilyöntikestävyydeksi eli läpilyöntilujuudeksi."
 
 ## Checked
-- Delta only: the two sentences added to L1-09.
-- The definition is right: a limit of field strength, not of voltage; a spark forms when it is exceeded.
-- It gives no number, so the look-up is still needed.
-- Recomputed: 3,0 kV/mm · 2,5 mm = 7,5 kV.
-- Content hash the same at the start and the end.
+- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
+- 3,0 kV/mm · 5 mm = 15 kV, order of magnitude 10⁴ V; 4–6 mm gives 12–18 kV: agree, and exactly one option is right.
+- The upper-estimate remark (stronger field near sharp points) is kept and right.
+- Cell membrane: opposite charges on its two surfaces, near-uniform field: right.
+- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).

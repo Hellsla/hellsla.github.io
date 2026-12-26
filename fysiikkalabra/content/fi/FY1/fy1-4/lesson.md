@@ -216,9 +216,11 @@ Kuvaajaan kuuluvat akselit, joiden päähän on kirjoitettu suure ja sen yksikk�
 </svg>
 
 ### Suora sovitetaan, pisteitä ei yhdistetä
-Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden, erityisesti satunnaisvirheen, vuoksi (luku *Mittaaminen ja mittauksen luotettavuus*). Pisteitä ei siksi yhdistetä murtoviivaksi, sillä viiva seuraisi myös virheitä. Pisteisiin sovitetaan sen sijaan yksi suora, joka kulkee pisteiden joukon keskeltä.
+Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden, erityisesti satunnaisvirheen, vuoksi (luku *Mittaaminen ja mittauksen luotettavuus*). Kun pisteisiin sovitetaan fysikaalista mallia, niitä ei siksi yhdistetä murtoviivaksi, sillä viiva seuraisi myös virheitä. Pisteisiin sovitetaan sen sijaan yksi suora, joka kulkee pisteiden joukon keskeltä.
 
-Hyvä sovitus on lähellä kaikkia pisteitä, eikä se painotu yhden pisteen mukaan. Pisteitä on suoran molemmin puolin suunnilleen yhtä monta, ja ylä- ja alapuolen poikkeamat suunnilleen kumoavat toisensa. Suoran ei tarvitse kulkea yhdenkään pisteen kautta. Jos jokin piste on selvästi muita kauempana suorasta, sen syy kannattaa selvittää, eikä pistettä suljeta automaattisesti pois.
+Pelkkien havaintojen näyttämisessä pisteet voidaan kuitenkin yhdistää, esimerkiksi lämpötilan muuttumisessa tunnista toiseen. Silloin väliltä voi arvioida arvon pala kerrallaan, mutta murtoviiva ei ole malli eikä kerro, miksi suure muuttuu.
+
+Hyvä sovitus on lähellä kaikkia pisteitä, eikä se painotu yhden pisteen mukaan. Pelkkä pisteiden määrä suoran kummallakin puolella ei riitä: myös poikkeamien suuruudella on väliä. Ohjelma valitsee suoran niin, että pisteiden pystysuorien poikkeamien neliöiden summa on mahdollisimman pieni (pienimmän neliösumman menetelmä), joten suuri poikkeama painaa paljon enemmän kuin pieni. Suoran ei tarvitse kulkea yhdenkään pisteen kautta. Jos jokin piste on selvästi muita kauempana suorasta, sen syy kannattaa selvittää, eikä pistettä suljeta automaattisesti pois.
 
 ```pysahdy
 Kuudesta mittauspisteestä viisi asettuu hyvin suoralle, mutta yksi on selvästi kauempana. Poistatko sen heti sovituksesta?
@@ -431,15 +433,15 @@ t &= \frac{T - b}{k} \\
 **Järkevyys.** Vakiotermi $20\,{}^\circ\text{C}$ on mallin mukainen veden lämpötila lämmityksen alkaessa, ja se on huoneenlämmön luokkaa. Kulmakerroin $8{,}0\,\tfrac{{}^\circ\text{C}}{\text{min}}$ kertoo lämpenemisvauhdin. Mittaustaulukossa $40\,{}^\circ\text{C}$ ylittyy kolmannen ja neljännen mittauksen välissä, kun $T$ on $36{,}5\,{}^\circ\text{C}$ kahden minuutin ja $43{,}8\,{}^\circ\text{C}$ kolmen minuutin kohdalla, joten $2{,}5\,\text{min}$ on oikealla välillä. Pisteet poikkeavat suorasta enintään noin yhden asteen.
 
 ## Yleinen virhekäsitys
-Moni yhdistää mittauspisteet toisiinsa viivalla tai pakottaa suoran kulkemaan jonkin mittauspisteen kautta, vaikka siinäkin pisteessä on mittausepävarmuutta. Suora sovitetaan koko pistejoukkoon; se voi kulkea jonkin pisteen kautta, mutta sen ei tarvitse.
+Moni yhdistää mittauspisteet toisiinsa viivalla, kun pitäisi sovittaa malli, tai pakottaa suoran kulkemaan jonkin mittauspisteen kautta, vaikka siinäkin pisteessä on mittausepävarmuutta. Suora sovitetaan koko pistejoukkoon; se voi kulkea jonkin pisteen kautta, mutta sen ei tarvitse.
 
 Toinen virhe on laskea kulmakerroin kahdesta mittauspisteestä. Tällöin kummankin pisteen virhe vaikuttaa tulokseen, ja jos pisteet ovat vielä lähellä toisiaan, tulos on epävarma. Pisteet luetaan sovitetulta suoralta ja kauas toisistaan.
 
 Kolmas virhe on olettaa, että suora kulkee aina origon kautta. Jos vakiotermi ei ole nolla, suureet eivät ole suoraan verrannolliset, ja $b$ kertoo, mitä $y$ on silloin, kun $x$ on nolla.
 
 ## Tiivistelmä
-- Kuvaajan akseleilla ovat suureet yksikköineen ja tasavälinen asteikko. Mittauspisteitä ei yhdistetä toisiinsa.
-- Mittauspisteisiin sovitetaan suora, joka kulkee pisteiden joukon keskeltä: pisteitä on sen molemmin puolin suunnilleen yhtä monta.
+- Kuvaajan akseleilla ovat suureet yksikköineen ja tasavälinen asteikko. Kun mallia sovitetaan, mittauspisteitä ei yhdistetä toisiinsa.
+- Mittauspisteisiin sovitetaan suora, joka kulkee pisteiden joukon keskeltä: poikkeamat sen ylä- ja alapuolella tasaavat toisensa, eivätkä suuret poikkeamat jää huomiotta.
 - Lineaarisen mallin yhtälö on $y = kx + b$. Kulmakerroin on $k = \tfrac{\Delta y}{\Delta x}$, ja se lasketaan suoran kahdesta kaukana toisistaan olevasta pisteestä.
 - Vakiotermi $b$ on suoran ja pystyakselin leikkauskohta. Jos $b = 0$, suureet ovat suoraan verrannolliset.
 - Jos pisteet kaareutuvat systemaattisesti, lineaarinen malli ei sovi.

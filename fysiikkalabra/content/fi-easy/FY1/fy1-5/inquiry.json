@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Voyager 2 -luotain lähti Maasta vuonna 1977. Marraskuussa 2018 se ylitti heliopaussin. Heliopaussi on raja, jonka ulkopuolella aurinkotuuli ei enää hallitse avaruutta. Mittausten mukaan luotain oli silloin $119{,}0\\,\\text{AU}$:n päässä Auringosta (Burlaga ym. 2019). Se eteni poispäin nopeudella $15{,}341\\,\\text{km/s}$ (NASA/JPL). Tähtitieteellinen yksikkö AU on suunnilleen Maan ja Auringon etäisyys. Luotaimen viereen ei voi ojentaa viivainta. Sen etäisyyden voi silti ilmoittaa mille tahansa päivälle.",
+      "text": "Voyager 2 -luotain lähti Maasta vuonna 1977. Marraskuussa 2018 se ylitti heliopaussin. Heliopaussi on raja, jonka ulkopuolella aurinkotuuli ei enää hallitse avaruutta. Mittausten mukaan luotain oli silloin $119{,}0\\,\\text{AU}$:n päässä Auringosta (Burlaga ym. 2019). Se eteni poispäin nopeudella $15{,}341\\,\\text{km/s}$ (NASA/JPL). Astronominen yksikkö AU on suunnilleen Maan ja Auringon etäisyys. Luotaimen viereen ei voi ojentaa viivainta. Sen etäisyyden voi silti ilmoittaa mille tahansa päivälle.",
       "question": "Mitä tietoja tarvitset, jos haluat laskea luotaimen etäisyyden Auringosta esimerkiksi vuoden päästä? Mitä oletat luotaimen nopeudesta?"
     },
     {
@@ -52,23 +52,23 @@
         {
           "text": "Suoralla, joka leikkaa $s$-akselin kohdassa $s > 0$. Kärry on jo liikkeessä, kun aika alkaa.",
           "figure": "fy1-5/opt-offset",
-          "feedback": "Mallin arvot kumoavat eli osoittavat vääräksi tämän. Hetkellä $0$ kärry on nollakohdassa, joten $s = 0$ ja suora alkaa origosta. Se, että kärry liikkuu, näkyy suoran jyrkkyytenä eli nopeutena $2{,}0\\,\\text{m/s}$. Se ei näy alkupaikkana."
+          "feedback": "Mallissa käy toisin. Hetkellä $0$ kärry on nollakohdassa, joten $s = 0$ ja suora alkaa origosta. Se, että kärry liikkuu, näkyy suoran jyrkkyytenä eli nopeutena $2{,}0\\,\\text{m/s}$. Se ei näy alkupaikkana."
         },
         {
           "text": "Täsmälleen suoralla, joka kulkee origon kautta.",
           "figure": "fy1-5/opt-origin",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu. Siksi pisteet ovat suoralla, joka lähtee origosta. Oikean mittauksen pisteet poikkeaisivat suorasta hieman."
+          "feedback": "Mallissa käy juuri näin. Paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu. Siksi pisteet ovat suoralla, joka lähtee origosta. Oikean mittauksen pisteet poikkeaisivat suorasta hieman."
         },
         {
           "text": "Lähellä suoraa mutta ei täsmälleen sillä. Mittaus ei ole koskaan täydellinen.",
           "figure": "fy1-5/opt-scatter",
-          "feedback": "Mallin arvot kumoavat tämän. Malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa. Siitä on esimerkki Tutki-osassa."
+          "feedback": "Mallissa käy toisin. Malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa. Siitä on esimerkki Tutki-osassa."
         },
         {
           "text": "Käyrällä, joka lähtee origosta ja nousee sitä jyrkemmin, mitä pidemmälle aika kuluu, koska kärry kiihtyy.",
           "figure": "fy1-5/opt-curve",
-          "feedback": "Mallin arvot kumoavat tämän. Kärry liikkuu tasaisesti, joten se kulkee yhtä pitkän matkan joka sekunnissa. Aika kaksinkertaistuu ja paikka kaksinkertaistuu, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat suoralla eivätkä käyrällä. Käyrä kuvaisi kiihtyvää liikettä."
+          "feedback": "Mallissa käy toisin. Kärry liikkuu tasaisesti, joten se kulkee yhtä pitkän matkan joka sekunnissa. Aika kaksinkertaistuu ja paikka kaksinkertaistuu, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat suoralla eivätkä käyrällä. Käyrä kuvaisi kiihtyvää liikettä."
         }
       ],
       "justify": true,
@@ -86,16 +86,16 @@
       "choices": [
         {
           "text": "$20\\,\\text{m}$, koska aika kaksinkertaistuu ja paikka kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat tämän: hetkellä $4{,}0\\,\\text{s}$ paikka on $14\\,\\text{m}$. Vain matka $\\Delta s = vt$ on suoraan verrannollinen aikaan. Se kasvaa $4{,}0\\,\\text{m}$:stä $8{,}0\\,\\text{m}$:iin. Paikka ei kaksinkertaistu, koska liike alkoi kohdasta $6{,}0\\,\\text{m}$."
+          "feedback": "Mallissa käy toisin: hetkellä $4{,}0\\,\\text{s}$ paikka on $14\\,\\text{m}$. Vain matka $\\Delta s = vt$ on suoraan verrannollinen aikaan. Se kasvaa $4{,}0\\,\\text{m}$:stä $8{,}0\\,\\text{m}$:iin. Paikka ei kaksinkertaistu, koska liike alkoi kohdasta $6{,}0\\,\\text{m}$."
         },
         {
           "text": "$14\\,\\text{m}$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $$\\begin{aligned} s &= 6{,}0\\,\\text{m} \\\\ &+ 2{,}0\\,\\text{m/s} \\cdot 4{,}0\\,\\text{s} \\\\ &= 14\\,\\text{m} \\end{aligned}$$. Matka kaksinkertaistui ($4{,}0\\,\\text{m}$:stä $8{,}0\\,\\text{m}$:iin), mutta paikka ei. Alkupaikka $6{,}0\\,\\text{m}$ pysyy mukana."
+          "feedback": "Mallissa käy juuri näin: $$\\begin{aligned} s &= 6{,}0\\,\\text{m} \\\\ &+ 2{,}0\\,\\text{m/s} \\cdot 4{,}0\\,\\text{s} \\\\ &= 14\\,\\text{m} \\end{aligned}$$. Matka kaksinkertaistui ($4{,}0\\,\\text{m}$:stä $8{,}0\\,\\text{m}$:iin), mutta paikka ei. Alkupaikka $6{,}0\\,\\text{m}$ pysyy mukana."
         },
         {
           "text": "$12\\,\\text{m}$, koska nopeus on $2{,}0\\,\\text{m/s}$ ja paikka kasvaa siis $2{,}0\\,\\text{m}$.",
-          "feedback": "Mallin arvot kumoavat tämän. Nopeus $2{,}0\\,\\text{m/s}$ on matka yhdessä sekunnissa. Aikavälillä $2{,}0\\text{–}4{,}0\\,\\text{s}$ on kaksi sekuntia. Silloin kuljetaan $4{,}0\\,\\text{m}$ ja paikka on $10\\,\\text{m} + 4{,}0\\,\\text{m} = 14\\,\\text{m}$."
+          "feedback": "Mallissa käy toisin. Nopeus $2{,}0\\,\\text{m/s}$ on matka yhdessä sekunnissa. Aikavälillä $2{,}0\\text{–}4{,}0\\,\\text{s}$ on kaksi sekuntia. Silloin kuljetaan $4{,}0\\,\\text{m}$ ja paikka on $10\\,\\text{m} + 4{,}0\\,\\text{m} = 14\\,\\text{m}$."
         }
       ],
       "justify": true,
@@ -232,7 +232,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella. Milloin paikka on suoraan verrannollinen aikaan? Milloin vain matka on suoraan verrannollinen aikaan? Mitä osamäärä $\\Delta s : t$ kertoo liikkeestä?",
+      "prompt": "Kirjoita taulukoidesi perusteella. Milloin paikka on suoraan verrannollinen aikaan? Milloin vain matka on suoraan verrannollinen aikaan? Mitä osamäärä $\\Delta s : t$ kertoo liikkeestä? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 alkupaikka oli nolla. Paikan ja ajan osamäärä $s : t$ oli joka rivillä $2{,}0\\,\\text{m/s}$ eli nopeus. Paikka oli siis suoraan verrannollinen aikaan. Kokeessa 2 alkupaikka oli $6{,}0\\,\\text{m}$. Paikan osamäärä muuttui, esimerkiksi $10\\,\\text{m} : 2{,}0\\,\\text{s} = 5{,}0\\,\\text{m/s}$ ja $14\\,\\text{m} : 4{,}0\\,\\text{s} = 3{,}5\\,\\text{m/s}$. Matkan osamäärä $\\Delta s : t$ oli kuitenkin joka rivillä $2{,}0\\,\\text{m/s}$. Kuljettu matka on siis aina suoraan verrannollinen aikaan. Paikka on verrannollinen vain silloin, kun alkupaikka on nolla. Osamäärä $\\Delta s : t$ on nopeus. Arvot ovat mallin laskemia arvoja. Malli olettaa vakionopeuden eikä kitkaa.",
       "criteria": [
         "Sanoin, että paikka on verrannollinen aikaan vain, kun alkupaikka on nolla.",
@@ -367,9 +367,9 @@
           "feedback": "Jos suure on suoraan verrannollinen aikaan, sen kuvaaja kulkee origon kautta. Silloin suhde $s : t$ on vakio. Tässä suora alkaa kohdasta $s_0 \\neq 0$. Siksi suhde $s : t$ muuttuu ajan mukana."
         },
         {
-          "text": "Kuljettu matka $\\Delta s = s - s_0$ on suoraan verrannollinen aikaan $t$.",
+          "text": "Paikan muutos $\\Delta s = s - s_0$ on suoraan verrannollinen aikaan $t$.",
           "correct": true,
-          "feedback": "Oikein. Suora on joka kohdassa yhtä jyrkkä. Siksi $\\Delta s = vt$ ja suhde $\\Delta s : t = v$ on vakio. Paikasta $s$ vähennetään alkupaikka $s_0$. Jäljelle jäävä matka on verrannollinen aikaan."
+          "feedback": "Oikein. Suora on joka kohdassa yhtä jyrkkä. Siksi $\\Delta s = vt$ ja suhde $\\Delta s : t = v$ on vakio. Paikasta $s$ vähennetään alkupaikka $s_0$. Jäljelle jäävä paikan muutos on verrannollinen aikaan."
         },
         {
           "text": "Kappale ei liiku tasaisesti, koska suora ei kulje origon kautta.",

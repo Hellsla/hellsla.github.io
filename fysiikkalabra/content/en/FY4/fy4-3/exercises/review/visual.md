@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 42562ddaf06692ab
+CONTENT-HASH: 2bcdc8149a3d267d
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 4-3 (L1-03) Given — "skater on the board" beside "towards the boards" — "on the boards".
-- [Minor] 4-10 (L2-01) — Sijoitus ends in $13\,\text{N}$ while Vastaus now says $13.0\,\text{N}$ with three significant figures — write $13.0\,\text{N}$ in Sijoitus too.
-- [Minor] 4-23 Answer a) — "from the moment … that is, from the moment" repeats — "…, that is, from $t = 4.0\,\text{s}$ on".
-- [Minor] 4-22 figure at 360 px — the two-panel labels are small, subscripts about 6–7 px — enlarge the labels if the figure is next edited.
+- [Minor] solutions.md, stacked-books task, Answer: "$13.0\,\text{N}$ Downwards." — the boxed value splits the sentence and the remainder starts with a capital fragment; if next edited, write "The force points downwards."
+- [Minor] solutions.md, table-and-floor model answer: the closing sentence "The weight of the table is the force of the Earth on the table." hangs after the point; "(The weight of the table, in turn, is …)" would link it.
 
 ## Checked
-- Own captures from preview/en (screenshot.py not run).
-- 4-3, 4-22, 4-23 solutions at 390; 4-4 and 4-10 solution parts at 390; diagrams of 4-14, 4-22, 4-23 at 360 px, 2x (F_W, F_av, F_f render).
-- 360 and 390: no .katex-error or overflow. The 4-9 choice feedback was read in the diff only; 1280 px not captured.
+- Own element captures from the current preview/en/fy4-3.html, all details open (no build or screenshot.py run); no .katex-error, page width equals viewport at 390 and 1280.
+- 390: stacked-books solution (with diagram), floating-magnets solution (with diagram), table-and-floor model answer, the choice list with the new option.
+- 1280: stacked-books solution. The changed choice feedback was judged from the diff (not opened in a capture).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

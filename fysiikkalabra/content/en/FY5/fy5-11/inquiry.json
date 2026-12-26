@@ -54,20 +54,20 @@
       "choices": [
         {
           "text": "The angle of reflection is $30^\\circ$ from the normal.",
-          "feedback": "The values of the model refute this. When the angle of incidence is set to $\\alpha = 60^\\circ$ from the normal, the angle between the ray and the surface is $30^\\circ$, and the simulation shows the angle of reflection $\\beta = 60^\\circ$. The given $30^\\circ$ was measured from the surface. The angle measured from the normal is $90^\\circ - 30^\\circ = 60^\\circ$."
+          "feedback": "In the model, something different happens. When the angle of incidence is set to $\\alpha = 60^\\circ$ from the normal, the angle between the ray and the surface is $30^\\circ$, and the simulation shows the angle of reflection $\\beta = 60^\\circ$. The given $30^\\circ$ was measured from the surface. The angle measured from the normal is $90^\\circ - 30^\\circ = 60^\\circ$."
         },
         {
           "text": "The angle of reflection is $60^\\circ$ from the normal.",
           "correct": true,
-          "feedback": "The values of the model support this. The angle of incidence from the normal is $90^\\circ - 30^\\circ = 60^\\circ$, and when $\\alpha = 60^\\circ$ is set in the simulation, the angle of reflection is $\\beta = 60^\\circ$. The reflected ray also makes an angle of $30^\\circ$ with the surface of the wall."
+          "feedback": "This is exactly what happens in the model. The angle of incidence from the normal is $90^\\circ - 30^\\circ = 60^\\circ$, and when $\\alpha = 60^\\circ$ is set in the simulation, the angle of reflection is $\\beta = 60^\\circ$. The reflected ray also makes an angle of $30^\\circ$ with the surface of the wall."
         },
         {
           "text": "The angle of reflection is $120^\\circ$, because the wave turns back.",
-          "feedback": "The values of the model refute this: when $\\alpha = 60^\\circ$, the angle of reflection is $\\beta = 60^\\circ$. The angle of reflection is measured from the normal to the reflected ray, so it is always between $0^\\circ$ and $90^\\circ$. The turning back of the wave shows in that the reflected ray is on the other side of the normal."
+          "feedback": "In the model, something different happens: when $\\alpha = 60^\\circ$, the angle of reflection is $\\beta = 60^\\circ$. The angle of reflection is measured from the normal to the reflected ray, so it is always between $0^\\circ$ and $90^\\circ$. The turning back of the wave shows in that the reflected ray is on the other side of the normal."
         },
         {
           "text": "The angle of reflection depends on the wavelength.",
-          "feedback": "The values of the model refute this: in the simulation the angle of reflection is $\\beta = 60^\\circ$ when $\\alpha = 60^\\circ$, at any wavelength. The wavelength changes the spacing of the crests but not the direction of travel, when the wall is straight and the speed of the wave is the same."
+          "feedback": "In the model, something different happens: in the simulation the angle of reflection is $\\beta = 60^\\circ$ when $\\alpha = 60^\\circ$, at any wavelength. The wavelength changes the spacing of the crests but not the direction of travel, when the wall is straight and the speed of the wave is the same."
         }
       ]
     },
@@ -85,16 +85,16 @@
       "choices": [
         {
           "text": "An upward pulse, like the one that left.",
-          "feedback": "The values of the model refute this for a fixed end: the displacement of the reflected pulse is $y_\\text{r} = -3.0\\,\\text{cm}$, downwards. An upward pulse returns only from a free end ($+3.0\\,\\text{cm}$). A fixed end does not move, and the wall pulls the rope down when the pulse pulls it up."
+          "feedback": "In the model, something different happens at a fixed end: the displacement of the reflected pulse is $y_\\text{r} = -3.0\\,\\text{cm}$, downwards. An upward pulse returns only from a free end ($+3.0\\,\\text{cm}$). A fixed end does not move, and the wall pulls the rope down when the pulse pulls it up."
         },
         {
           "text": "A downward pulse.",
           "correct": true,
-          "feedback": "The values of the model support this: the displacement of a pulse reflected from a fixed end is $y_\\text{r} = -3.0\\,\\text{cm}$, from a free end $+3.0\\,\\text{cm}$. A fixed end stays in place, and the wall pulls the rope down with a force as great as the pulse pulls the fastening up. That is why the pulse is inverted."
+          "feedback": "This is exactly what happens in the model: the displacement of a pulse reflected from a fixed end is $y_\\text{r} = -3.0\\,\\text{cm}$, from a free end $+3.0\\,\\text{cm}$. A fixed end stays in place, and the wall pulls the rope down with a force as great as the pulse pulls the fastening up. That is why the pulse is inverted."
         },
         {
           "text": "No pulse returns, because the wall damps it.",
-          "feedback": "The values of the model refute this: an equally large pulse returns from a fixed end, $y_\\text{r} = -3.0\\,\\text{cm}$, but inverted. A rigid wall does not take up the energy of the pulse, because the end does not move and so no work is done on the wall."
+          "feedback": "In the model, something different happens: an equally large pulse returns from a fixed end, $y_\\text{r} = -3.0\\,\\text{cm}$, but inverted. A rigid wall does not take up the energy of the pulse, because the end does not move and so no work is done on the wall."
         }
       ]
     },
@@ -112,16 +112,16 @@
       "choices": [
         {
           "text": "The wave still travels as a narrower straight band, because the slit limits it.",
-          "feedback": "The values of the model refute this: the spreading angle increases from $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$ to $90^\\circ$ when $b = 1.0\\,\\text{cm}$. The slit does not limit the wave like a beam of light: the wavelets from the points at the slit spread sideways, and the narrower the slit, the more the wave spreads."
+          "feedback": "In the model, something different happens: the spreading angle increases from $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$ to $90^\\circ$ when $b = 1.0\\,\\text{cm}$. The slit does not limit the wave like a beam of light: the wavelets from the points at the slit spread sideways, and the narrower the slit, the more the wave spreads."
         },
         {
           "text": "The wave spreads over a wider and wider area behind the slit.",
           "correct": true,
-          "feedback": "The values of the model support this: the spreading angle is $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$, $17.6^\\circ$ when $b = 4.0\\,\\text{cm}$, and $90^\\circ$, the whole area behind the slit, when $b = 1.0\\,\\text{cm}$. When the slit is clearly narrower than the wavelength ($b < \\lambda$), the points at the slit act like one source of wavelets. Already when $b \\approx \\lambda$, the spreading is large."
+          "feedback": "This is exactly what happens in the model: the spreading angle is $8.7^\\circ$ when $b = 8.0\\,\\text{cm}$, $17.6^\\circ$ when $b = 4.0\\,\\text{cm}$, and $90^\\circ$, the whole area behind the slit, when $b = 1.0\\,\\text{cm}$. When the slit is less than about half the wavelength wide, the points at the slit act like one source of wavelets. Already when $b \\approx \\lambda$, the spreading is large."
         },
         {
           "text": "The slit does not affect the direction of the wave, only the amount of wave that gets through.",
-          "feedback": "The values of the model refute this: the spreading angle changes from $8.7^\\circ$ to $90^\\circ$ when the slit is narrowed. Less energy gets through a narrow slit, but the directions change too: the wave bends behind the edges of the slit."
+          "feedback": "In the model, something different happens: the spreading angle changes from $8.7^\\circ$ to $90^\\circ$ when the slit is narrowed. Less energy gets through a narrow slit, but the directions change too: the wave bends behind the edges of the slit."
         }
       ]
     },
@@ -299,8 +299,8 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Write on the basis of your tables: how does the angle of reflection depend on the angle of incidence when both are measured from the normal? How is a pulse reflected from a fixed and from a free end? How does the spreading of a wave behind a slit depend on the width of the slit?",
-      "model": "The angle of reflection was equal to the angle of incidence every time, for example $\\alpha = 30^\\circ$ and $\\beta = 30^\\circ$ as well as $\\alpha = 60^\\circ$ and $\\beta = 60^\\circ$. The angle measured from the surface was $90^\\circ - \\beta$, so the angle measured from the surface cannot be used as the angle of incidence. From the fixed end the pulse returned inverted, $y_\\text{r} = -3.0\\,\\text{cm}$, and from the free end not inverted, $+3.0\\,\\text{cm}$. When the wavelength was $2.0\\,\\text{cm}$, the spreading angle grew from $8.7^\\circ$ to $90^\\circ$ as the slit narrowed from $8.0\\,\\text{cm}$ to $1.0\\,\\text{cm}$: when the slit is clearly narrower than the wavelength ($b < \\lambda$), the wave spreads over the whole area behind the slit, and already when $b \\approx \\lambda$, the spreading is large. The values are calculated by the model.",
+      "prompt": "Write on the basis of your tables: how does the angle of reflection depend on the angle of incidence when both are measured from the normal? How is a pulse reflected from a fixed and from a free end? How does the spreading of a wave behind a slit depend on the width of the slit? Also say whether the numbers are model values or measured results.",
+      "model": "The angle of reflection was equal to the angle of incidence every time, for example $\\alpha = 30^\\circ$ and $\\beta = 30^\\circ$ as well as $\\alpha = 60^\\circ$ and $\\beta = 60^\\circ$. The angle measured from the surface was $90^\\circ - \\beta$, so the angle measured from the surface cannot be used as the angle of incidence. From the fixed end the pulse returned inverted, $y_\\text{r} = -3.0\\,\\text{cm}$, and from the free end not inverted, $+3.0\\,\\text{cm}$. When the wavelength was $2.0\\,\\text{cm}$, the spreading angle grew from $8.7^\\circ$ to $90^\\circ$ as the slit narrowed from $8.0\\,\\text{cm}$ to $1.0\\,\\text{cm}$: when the slit is less than about half the wavelength wide, the wave spreads over the whole area behind the slit, and already when $b \\approx \\lambda$, the spreading is large. The values are calculated by the model.",
       "criteria": [
         "On the basis of the numbers I stated that the angle of reflection is equal to the angle of incidence when the angles are measured from the normal.",
         "I distinguished the fixed and the free end: from a fixed end the pulse returns inverted, from a free end not inverted.",
@@ -343,12 +343,12 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Find the error",
-      "prompt": "A student argues: “The wavelength in a ripple tank is $2.0\\,\\text{cm}$. When the width of the slit is $10\\,\\text{cm}$, the wave bends strongly behind the slit, because a lot of wave gets through a wide slit. If the slit is narrowed to $1.0\\,\\text{cm}$, little wave gets through, so it hardly bends.” What is wrong in the argument?",
+      "prompt": "A student argues: “The wavelength in a ripple tank is $2.0\\,\\text{cm}$. When the width of the slit is $10\\,\\text{cm}$, the wave bends strongly behind the slit, because a lot of wave gets through a wide slit. If the slit is narrowed to $1.0\\,\\text{cm}$, little wave gets through, so it hardly bends.” The argument contains an error. What is it?",
       "choices": [
         {
           "text": "Bending depends on the ratio $b/\\lambda$: at a slit of $10\\,\\text{cm}$ the wave bends only a little, at a narrow slit the most.",
           "correct": true,
-          "feedback": "Correct. The student mixed up two things: the amount of wave that gets through and how much the wave spreads. When $b = 1.0\\,\\text{cm}$ and $\\lambda = 2.0\\,\\text{cm}$, that is $b < \\lambda$, the points at the slit act like one source of wavelets, and the wave spreads over the whole area behind the slit, even though its amplitude is smaller."
+          "feedback": "Correct. The student mixed up two things: the amount of wave that gets through and how much the wave spreads. When $b = 1.0\\,\\text{cm}$ and $\\lambda = 2.0\\,\\text{cm}$, that is, the slit is only half the wavelength wide, the points at the slit act like one source of wavelets, and the wave spreads over the whole area behind the slit, even though its amplitude is smaller."
         },
         {
           "text": "The error is in the wavelength: water waves are always longer than the slit, so they bend equally much at every slit.",
@@ -402,7 +402,7 @@
         {
           "text": "Narrowing the gap",
           "correct": true,
-          "feedback": "Correct. Diffraction becomes stronger when the width of the gap decreases relative to the wavelength. When the gap is clearly narrower than the wavelength ($b < \\lambda$), the wave spreads over the whole basin, and already when $b \\approx \\lambda$, the spreading is large."
+          "feedback": "Correct. Diffraction becomes stronger when the width of the gap decreases relative to the wavelength. When the gap is less than about half the wavelength wide, the wave spreads over the whole basin, and already when $b \\approx \\lambda$, the spreading is large."
         },
         {
           "text": "Widening the gap",
@@ -451,11 +451,11 @@
       "title": "3. Explain with Huygens' principle",
       "optional": true,
       "prompt": "Use Huygens' principle to explain why a plane wave spreads as a semicircle behind a narrow slit but continues almost straight at a wide slit.",
-      "model": "By Huygens' principle every point of a wavefront is a source of wavelets, and the new front touches the wavelets. At a wide slit there are many sources side by side, and the envelope of their wavelets is a straight line, so the front continues straight. Only the wavelets of the outermost sources spread sideways, so the front curves at its edges. When the slit is clearly narrower than the wavelength, there is in effect only one source, and its wavelet spreads as a semicircle over the whole area behind the slit. Already when the slit is about one wavelength wide, the spreading is large.",
+      "model": "By Huygens' principle every point of a wavefront is a source of wavelets, and the new front touches the wavelets. At a wide slit there are many sources side by side, and the envelope of their wavelets is a straight line, so the front continues straight. Only the wavelets of the outermost sources spread sideways, so the front curves at its edges. When the slit is less than about half the wavelength wide, there is in effect only one source, and its wavelet spreads as a semicircle over the whole area behind the slit. Already when the slit is about one wavelength wide, the spreading is large.",
       "criteria": [
         "I stated that in Huygens' principle every point of the front is a source of wavelets and the new front touches the wavelets.",
         "I explained why at a wide slit the envelope is straight and only the edges curve.",
-        "I compared the width of the slit with the wavelength: when the slit is clearly narrower than the wavelength ($b < \\lambda$), it acts like one source."
+        "I compared the width of the slit with the wavelength: when the slit is less than about half the wavelength wide, it acts like one source."
       ]
     },
     {

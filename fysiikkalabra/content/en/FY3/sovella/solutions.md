@@ -176,7 +176,7 @@ Energy is conserved: the energy needed for the vaporisation comes from the cooli
 
 **Formula:** $$\begin{aligned} Q_\text{released} &= Q_\text{received} \\ Q_\text{released} &= c m \Delta T \\ Q_\text{received} &= r m_\text{v} \\ c m \Delta T &= r m_\text{v} \\ \dfrac{m_\text{v}}{m} &= \dfrac{c \Delta T}{r} \end{aligned}$$
 **Conversions:** $\Delta T = 117\,{}^\circ\text{C} - 100\,{}^\circ\text{C} = 17\,\text{K}$ and $r = 2.26 \cdot 10^6\,\text{J/kg}$
-**Substitution:** $\dfrac{m_\text{v}}{m} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 17\,\text{K}}{2.26 \cdot 10^6\,\text{J/kg}} = 0.031$
+**Substitution:** $\dfrac{m_\text{v}}{m} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 17\,\text{K}}{2.26 \cdot 10^6\,\text{J/kg}} = 0.032$
 **Answer:** about $3\,\%$ of the water vaporises in an instant. One significant figure is enough, because the heat of the potatoes and the cooker was left out of the calculation. They also cool down and vaporise more water, so the real fraction is slightly larger.
 **Reasonableness:** After part c there is about $1.4\,\text{kg}$ of water, and about $40\,\text{g}$ of it vaporises. That is about $2.4\,\text{mol}$, and as an ideal gas at $100\,{}^\circ\text{C}$ and a pressure of $101\,\text{kPa}$ it takes up a volume of $V = \dfrac{nRT}{p} \approx 70\,\textsf{l}$.
 
@@ -221,7 +221,7 @@ While rising, you must never hold your breath: you breathe normally throughout t
 **Reasonableness:** The volume grows in the same ratio as the bubble in part a, except for the share due to warming: the temperature of the lungs does not change.
 
 ### c)
-**Given:** volume of the tank $V_\text{tank} = 12.0\,\textsf{l}$, gauge readings $200\,\text{bar}$ and $50\,\text{bar}$ of gauge pressure, consumption $q = 20\,\text{l/min}$ at the pressure of the depth $p = 248\,\text{kPa}$
+**Given:** volume of the tank $V_\text{tank} = 12.0\,\textsf{l}$, gauge readings $200\,\text{bar}$ and $50\,\text{bar}$ of gauge pressure, consumption $q = 20\,\textsf{l}/\text{min}$ at the pressure of the depth $p = 248\,\text{kPa}$
 **Find:** the time $t$ the diver can stay at a depth of $15.0\,\text{m}$
 **Principle:** According to the problem, the temperature of the air is the same in the tank and in the lungs (part d) estimates the effect of warming), so the amount of air is proportional to the product of pressure and volume (Boyle's law).
 
@@ -229,8 +229,8 @@ The air used from the tank takes up, at the pressure of the depth, the volume th
 
 **Formula:** $$\begin{aligned} p_1 V_\text{tank} &= n_1 RT \\ p_2 V_\text{tank} &= n_2 RT \\ \Delta p_\text{tank} &= p_1 - p_2 \\ \Delta n &= n_1 - n_2 \\ \Delta p_\text{tank} V_\text{tank} &= \Delta n\,RT \\ pV &= \Delta n\,RT \\ V &= \dfrac{\Delta p_\text{tank} V_\text{tank}}{p} \\ t &= \dfrac{V}{q} \end{aligned}$$
 **Conversions:** $\Delta p_\text{tank} = 200\,\text{bar} - 50\,\text{bar} = 150\,\text{bar} = 150 \cdot 100\,\text{kPa} = 15\,000\,\text{kPa}$. The volumes can stay in litres.
-**Substitution:** $V = \dfrac{15\,000\,\text{kPa} \cdot 12.0\,\textsf{l}}{248\,\text{kPa}} = 725\,\textsf{l}$ and $t = \dfrac{725\,\textsf{l}}{20\,\text{l/min}} = 36\,\text{min}$
-**Answer:** $t \approx 36\,\text{min}$, two significant figures as in the consumption $20\,\text{l/min}$.
+**Substitution:** $V = \dfrac{15\,000\,\text{kPa} \cdot 12.0\,\textsf{l}}{248\,\text{kPa}} = 725\,\textsf{l}$ and $t = \dfrac{725\,\textsf{l}}{20\,\textsf{l}/\text{min}} = 36\,\text{min}$
+**Answer:** $t \approx 36\,\text{min}$, two significant figures as in the consumption $20\,\textsf{l}/\text{min}$.
 **Reasonableness:** At the surface the same air would last $2.5$ times longer, about $89\,\text{min}$, because each breath takes $2.5$ times the amount of air at depth. A dive of about half an hour matches ordinary recreational dives.
 
 ### d)
@@ -240,7 +240,7 @@ The air used from the tank takes up, at the pressure of the depth, the volume th
 
 - *The consumption is steady.* Exertion, cold water and nervousness increase breathing, so the real time is often shorter.
 - *The whole time is spent at a depth of $15.0\,\text{m}$.* Some of the air is already used during the descent, so the time spent at $15.0\,\text{m}$ is slightly shorter than calculated (the whole dive may last longer).
-- *The temperature stays the same.* The air in the tank is at the temperature of the water, but the consumption $20\,\text{l/min}$ is measured in the lungs at body temperature. When it warms up, the same amount of air takes up about $10\,\%$ more space, so less of the tank air is used per minute and the time is about $10\,\%$ longer. An additional note: at very high pressure air is no longer exactly an ideal gas, and the tank contains slightly less air than the model gives. This is not required in upper secondary school. The calculated time is a rough estimate, not a guarantee. A dive is planned so that some air is left in reserve, and the ascent is started by the reading of the gauge and not by the clock.
+- *The temperature stays the same.* The air in the tank is at the temperature of the water, but the consumption $20\,\textsf{l}/\text{min}$ is measured in the lungs at body temperature. When it warms up, the same amount of air takes up about $10\,\%$ more space, so less of the tank air is used per minute and the time is about $10\,\%$ longer. An additional note: at very high pressure air is no longer exactly an ideal gas, and the tank contains slightly less air than the model gives. This is not required in upper secondary school. The calculated time is a rough estimate, not a guarantee. A dive is planned so that some air is left in reserve, and the ascent is started by the reading of the gauge and not by the clock.
 
 ### Yleisiä virheitä
 - Only the hydrostatic pressure $\rho g h \approx 147\,\text{kPa}$ is used as the pressure, without the atmospheric pressure.

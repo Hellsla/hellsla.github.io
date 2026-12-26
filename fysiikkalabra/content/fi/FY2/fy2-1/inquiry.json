@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pomppiva pallo pudotetaan lattialle. Ensimmäinen pomppu nousee melkein yhtä korkealle kuin mistä pallo pudotettiin, seuraava pomppu on matalampi ja seuraava vielä matalampi. Lopulta pallo makaa lattialla paikallaan. Alussa pallolla oli korkealla paljon energiaa, mutta lopussa se ei ole korkealla eikä liiku.",
+      "text": "Pomppiva pallo pudotetaan lattialle. Ensimmäinen pomppu nousee selvästi matalammalle kuin mistä pallo pudotettiin, seuraava pomppu on matalampi ja seuraava vielä matalampi. Lopulta pallo makaa lattialla paikallaan. Alussa pallolla oli korkealla paljon energiaa, mutta lopussa se ei ole korkealla eikä liiku.",
       "question": "Minne pallon energia meni?"
     },
     {
@@ -60,7 +60,7 @@
         {
           "text": "Potentiaalienergia on nolla ja liike-energia on $981\\,\\text{J}$.",
           "figure": "fy2-1/opt-ek-all",
-          "feedback": "Mallin arvot tukevat tätä: kitkattomassa half-pipessä potentiaalienergia muuttuu pohjalla kokonaan liike-energiaksi, ja summa $E_\\text{p} + E_\\text{k}$ pysyy $981\\,\\text{J}$:na.",
+          "feedback": "Mallissa käy juuri näin: kitkattomassa half-pipessä potentiaalienergia muuttuu pohjalla kokonaan liike-energiaksi, ja summa $E_\\text{p} + E_\\text{k}$ pysyy $981\\,\\text{J}$:na.",
           "correct": true
         },
         {
@@ -99,7 +99,7 @@
         },
         {
           "text": "Kitka muuttaa mekaanista energiaa lämpöenergiaksi, ja kokonaisenergia pysyy samana.",
-          "feedback": "Mallin arvot tukevat tätä: kuvaajassa punainen lämpöenergia kasvaa juuri sen verran kuin sininen ja oranssi yhdessä pienenevät, ja yläreuna pysyy vaakasuorana.",
+          "feedback": "Mallissa käy juuri näin: kuvaajassa punainen lämpöenergia kasvaa juuri sen verran kuin vihreä ja oranssi yhdessä pienenevät, ja yläreuna pysyy vaakasuorana.",
           "correct": true
         },
         {
@@ -117,7 +117,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Simulaatiossa $50\\,\\text{kg}$:n skeittari lähtee levosta korkeudelta $h_0$ half-pipen seinältä. Pylväs ja kuvaaja näyttävät jouleina potentiaalienergian, liike-energian ja lämpöenergian.",
-      "howto": "Paina *Aloita* ja katso skeittarin liikettä ja energioita. Voit myös vetää *Hetki $t$* -liukusäädintä ja pysäyttää kuvan haluamaasi hetkeen. Valitse *Kitka* (ei kitkaa, pieni tai suuri) sekä *Alkukorkeus $h_0$* ja *Nopeus*. Pylvään sininen osa on $E_\\text{p}$, oranssi osa $E_\\text{k}$ ja punainen viivoitettu osa $E_\\text{lämpö}$. Pylvään vieressä oleva katkoviiva näyttää kokonaisenergian.",
+      "howto": "Paina *Aloita* ja katso skeittarin liikettä ja energioita. Voit myös vetää *Hetki $t$* -liukusäädintä ja pysäyttää kuvan haluamaasi hetkeen. Valitse *Kitka* (ei kitkaa, pieni tai suuri) sekä *Alkukorkeus $h_0$* ja *Nopeus*. Pylvään vihreä osa on $E_\\text{p}$, oranssi osa $E_\\text{k}$ ja punainen viivoitettu osa $E_\\text{lämpö}$. Pylvään vieressä oleva katkoviiva näyttää kokonaisenergian.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja, eivät mittauksia. Skeittarin massa on $50\\,\\text{kg}$, ja hän lähtee levosta korkeudelta $h_0$ half-pipen seinältä. Half-pipen reunat ovat $3{,}0\\,\\text{m}$ korkealla, ja nollataso on pohja. Ilmanvastus jätetään huomiotta. Kitka muuttaa jokaisella liukumetrillä yhtä paljon liikkeen energiaa lämpöenergiaksi, joten lämpöenergiaksi muuttuu sitä enemmän energiaa, mitä pidemmän matkan skeittari liukuu.",
       "calc": "Simulaatio laskee skeittarin liikkeen pienin aika-askelin. Potentiaalienergia lasketaan korkeudesta, liike-energia nopeudesta ja lämpöenergia siitä, kuinka paljon kitka on muuttanut liikkeen energiaa matkan varrella. Näiden kaavoja ei tarvita tässä luvussa. Kolme energiaa lasketaan erikseen ja lasketaan vasta sitten yhteen, joten summan pysyminen samana on laskennan tulos eikä oletus. Näytetyt luvut pyöristetään kokonaisiksi jouleiksi."
     },
@@ -198,6 +198,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Koe 2: kitka mukana",
       "intro": "Testaa ennuste 2. Alkutila valitsee pienen kitkan ja alkukorkeuden $2{,}0\\,\\text{m}$ ja asettaa kellon nollaan. Siirrä *Hetki $t$* -liukusäädintä ja kirjaa energiat vähintään kolmella hetkellä, esimerkiksi $t = 0\\,\\text{s}$, $t = 8{,}0\\,\\text{s}$ ja $t = 16{,}0\\,\\text{s}$. Energiat ovat jouleina, ja sarake $E$ on kolmen energian summa. Vertaa mekaanista energiaa $E_\\text{p} + E_\\text{k}$ ja lämpöenergiaa riveillä.",
       "initial": {
@@ -268,6 +269,20 @@
       }
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Kuinka suuri osa energiasta ehtii muuttua?",
+      "prompt": "Valitse *pieni kitka*. Tutki, vaikuttaako alkukorkeus siihen, kuinka suuri osa alkuenergiasta on muuttunut lämpöenergiaksi kahdeksassa sekunnissa. Päätä itse, mitkä alkukorkeudet valitset (vähintään kolme), laske osuus $E_\\text{lämpö} : E$ prosentteina ja selitä tulos sen avulla, mitä *Mallin oletukset* kertoo kitkasta.",
+      "model": "Pidin kitkan ja ajan $t = 8{,}0\\,\\text{s}$ samoina ja muutin vain alkukorkeutta. Kun $h_0 = 1{,}0\\,\\text{m}$, lämpöenergiaa oli $337\\,\\text{J}$ ja kokonaisenergiaa $491\\,\\text{J}$, joten osuus oli noin $69\\,\\%$. Kun $h_0 = 2{,}0\\,\\text{m}$, luvut olivat $512\\,\\text{J}$ ja $981\\,\\text{J}$ eli noin $52\\,\\%$. Kun $h_0 = 3{,}0\\,\\text{m}$, luvut olivat $613\\,\\text{J}$ ja $1472\\,\\text{J}$ eli noin $42\\,\\%$. Korkeammalta lähtevä skeittari tuottaa enemmän lämpöenergiaa, mutta sen osuus alkuenergiasta on pienempi. Mallissa kitka muuttaa jokaisella metrillä yhtä paljon energiaa lämpöenergiaksi, joten lämpöenergia kertoo kuljetun matkan. Kun alkuenergia kolminkertaistuu, matka kasvaa samassa ajassa vain noin $1{,}8$-kertaiseksi ($613 : 337$). Luvut ovat mallin arvoja, eivät mittauksia.",
+      "criteria": [
+        "Muutin vain alkukorkeutta ja pidin kitkan ja ajan samoina.",
+        "Laskin osuuden $E_\\text{lämpö} : E$ vähintään kolmella alkukorkeudella.",
+        "Selitin tuloksen sillä, että kitka muuttaa jokaisella metrillä yhtä paljon energiaa lämpöenergiaksi."
+      ]
+    },
+    {
       "id": "data",
       "stage": "tutki",
       "type": "interpret",
@@ -311,7 +326,7 @@
         "exp-2"
       ],
       "title": "Johtopäätös kokeista",
-      "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Mitä tapahtui potentiaalienergialle ja liike-energialle? Mitä kitka muutti? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja.",
+      "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Mitä tapahtui potentiaalienergialle ja liike-energialle? Mitä kitka muutti? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Sanon, että ilman kitkaa potentiaalienergia ja liike-energia muuttuvat toisikseen ja niiden summa pysyy samana.",
         "Sanon, että kitkan kanssa mekaaninen energia pienenee ja lämpöenergia kasvaa saman verran.",

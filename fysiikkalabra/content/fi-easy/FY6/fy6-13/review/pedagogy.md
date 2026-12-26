@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 511566562e50fa23
+CONTENT-HASH: 65c9e1defcc8962a
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- lesson.md, energia sähkökentässä: "Se lataa kondensaattorin hitaasti ... Siksi lataaminen kestää sekunteja." toistaa itseään. "Se lataa kondensaattorin $300\,\text{V}$:iin. Teho on pieni, joten lataaminen kestää sekunteja."
 
 ## Checked
-- Delta packet read: previous report and diff.
-- The added sentence (a professional discharges the capacitor and verifies by measuring) sits in the paragraph it qualifies and teaches safe conduct; no activity or answer changes.
-- No captures or simulation opened.
+batch delta review: read the diff; the short new sentences explain how batteries reach the worked example's $300\,\text{V}$; the added conclusion request matches the model answer and criterion; viewed the listed captures as one montage (none shows the changed paragraph); simulation not operated.

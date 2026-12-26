@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 61a2062324579270
+CONTENT-HASH: 1af64f3a7d37ed2d
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] sähköverkko figure at 390 px (carried, not re-checked) — the enlarge button covers the "0,4 kV" label — reserve room above the figure.
 
 ## Checked
-- 390 px: the third-mistake paragraph (rendered into the preview page's paragraph); natural Finnish, no overflow or KaTeX errors.
+- Delta: fy2-7-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; the changed criterion (hidden until opened) read in the diff.
+- The new sentence is fluent, asks a clear distinction (model values vs. statistics), sits inside the card and wraps without clipping; the choices, text field and button around it keep their layout.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

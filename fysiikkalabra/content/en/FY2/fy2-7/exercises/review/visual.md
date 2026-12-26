@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 03e44b4d09d3df77
+CONTENT-HASH: 1fe253a02bd45eae
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 03e44b4d09d3df77
 - none
 
 ## Checked
-- Delta, own captures of the built preview/en page at 390 px (packet capture list not opened): every mistake hint of this set was triggered; all appear, no KaTeX errors, no horizontal overflow.
-- Opened: the energy-flow figures (9 % matches the tasks that use them); the insulation solution (20 %, 7.5 MWh).
+- Delta: own 390 px captures of the built page: the 320 kV solution (formula sentence, reasonableness chain) and the household-energy solution (16 GJ line).
+- Chains wrap as aligned rows; no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

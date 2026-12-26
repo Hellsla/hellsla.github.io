@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 22ae2b22c38f14ac
+CONTENT-HASH: 0d4d0604b2e4484c
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta: the reworded opening in 1 solution Principle paragraph(s).
-- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
-- Natural wording, terms and maths render correctly; no clipping.
-- Hash run at start and end, unchanged.
+- Delta: cards 2-20, 2-22, 2-23 at 390 px, solutions open; 2-23 also at 1280 px.
+- "punnus" consistent; new ≈ rows in the crane chain aligned, nothing clipped.
+- Own captures from the current preview page (packet contact sheets not opened). Hash same at start and end.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

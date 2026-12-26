@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 38345b0bf2e8caa2
+CONTENT-HASH: 534b428f1e892616
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: `exact` added to L2-08 and one sentence changed in the solution of L1-07; earlier checks stand.
-- L2-08: the subshells 1s, 2s and 2p hold 2 + 2 + 6 = 10 electrons. A count, so `exact` is right. The task states that there are three 2p orbitals and two electrons in each.
-- L1-07: the solution now rejects measurement noise, which is the wrong option the task really offers; the reason (every dot is an equally valid result) is right and agrees with that option's feedback. The old sentence answered an option that is not in the task.
-- The Finnish solution says the same.
-- Numbers, tolerances and `exact` marks of the whole set compared with the Finnish by script: the same; only the words for the counting units differ.
+- Delta review: L2-04 limit recomputed as 364.70 nm; 365 nm gives 3.397 eV, below 3.40 eV, so rounding down and its reason are right.
+- L2-04 stored key 357.8 with 2 % is deliberate (comment in answers.py): it accepts 364 and 364.7 and rejects 365. Not in the diff.
+- L2-06: wavelengths 1.6, 0.80 and 0.53 m have two figures like 0.80 m; the unrounded 0.5333 m is used for 120 Hz. Right.
+- L3-04: the series limit is now 364 nm, the same number as in L2-04; 397.1 nm for n = 7 recomputed.
+- Stored numbers compared with answers.py and the Finnish set by script: the same. The rest of the set was not read again. Hash the same at the start and the end.

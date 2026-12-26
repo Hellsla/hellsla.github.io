@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2169a94803eae92d
+CONTENT-HASH: 8c1023ece666bb68
 
 ## Blocking
+- none
 
 ## Polish
-- None.
+- [Minor] inquiry.json `johtopaatos` prompt — ”Mainitse myös, ovatko … mittaustuloksia, ja yksi mallin oletus” joins a question and an object — ”… mittaustuloksia, ja nimeä yksi mallin oletus.”
+- [Minor] sim-t50-390 — the $\overline{F}$ label sits on the dashed $x = 0$ line near equilibrium — offset the label from the line.
 
 ## Checked
-- Delta: contact-1, theory-1280-3, stage-selita-390-5/-6, open-exit-1280; own capture of the damping figure (closed optional box, opened). Envelope and curve clear, nothing clipped.
+- batch delta review: fig-1–5 and 9, fig-row, sim-390, sim-t25/50/100-390, stage-tutki-390-3/4, exp-koe-3/4-390-1 (pendulum at start); avoin-1 table checked in preview HTML source only (closed box).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

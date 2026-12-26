@@ -55,7 +55,7 @@
      {"p": "Power bank:", "f": "a"},
      {"math": "W = 3.7\\,\\text{V} \\cdot 10.0\\,\\text{Ah} = {n:mis-pb:2}\\,\\text{Wh}", "f": "a"},
      {"p": "Laptop:", "f": "a"},
-     {"math": "W = 11.4\\,\\text{V} \\cdot 4.0\\,\\text{Ah} = {n:mis-laptop:3}\\,\\text{Wh}", "f": "a"},
+     {"math": "W = 11.4\\,\\text{V} \\cdot 4.0\\,\\text{Ah} = {n:mis-laptop:2}\\,\\text{Wh}", "f": "a"},
      {"answer": "**The laptop battery.**", "f": "a"},
      {"p": "The ampere-hour is a unit of charge, not of energy.", "f": "a"}
    ],

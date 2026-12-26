@@ -128,7 +128,7 @@
           "feedback": "False: here the danger of laser light is mistaken for a great energy of the photon. The energy of a photon depends only on the wavelength, so the energy of both $650\\,\\text{nm}$ photons is $1.91\\,\\text{eV}$. A laser is dangerous because the whole power travels in a narrow beam."
         },
         {
-          "text": "Laser light is coherent, because every stimulated photon copies the phase of the photon that caused it.",
+          "text": "Laser light is coherent, because stimulated emission amplifies light in the same phase.",
           "true": true,
           "feedback": "True: a photon produced in stimulated emission has the energy, direction and phase of the incoming photon, so the waves stay in step. The phases of photons produced spontaneously are random."
         },
@@ -259,7 +259,7 @@
         "data",
         "reasoning"
       ],
-      "text": "The data of the laser diodes of a research laboratory are in the table. Each diode emits one wavelength.\n\na) Calculate the number of photons emitted per second by each diode ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$).\n\nb) Arrange the diodes in order of photon flux from the greatest to the smallest and explain why the order is different from the order of the powers.\n\nc) How many times greater is the photon flux of the diode with the greatest photon flux than that of the diode with the smallest photon flux?\n\nEnter the result of part c) in the answer box.",
+      "text": "The data of the laser diodes of a research laboratory are in the table. Each diode emits one wavelength.\n\na) Calculate the number of photons emitted per second by each diode ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$).\n\nb) Arrange the diodes in order of the number of photons per second from the greatest to the smallest and explain why the order is different from the order of the powers.\n\nc) How many times more photons per second does the diode with the most photons emit than the diode with the fewest?\n\nEnter the result of part c) in the answer box.",
       "answer": 1.3,
       "unit": "",
       "tolerance": 0.03,
@@ -347,7 +347,7 @@
       "text": "The rod of a ruby laser has $1.0 \\cdot 10^{19}$ chromium ions, and the laser transition ends in the ground state. The wavelength of the green light of the pump lamp is $550\\,\\text{nm}$, and each absorbed pump photon lifts one ion to the upper laser level.\n\nEstimate how much energy of the pump light the ions must absorb at least for a population inversion to appear. Assume that the ions do not have time to decay during the pumping. Give the answer in joules ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$).",
       "answer": 1.855,
       "unit": "J",
-      "tolerance": 0.03,
+      "tolerance": 0.027,
       "mistakes": [
         {"value": 3.612, "feedback": "A population inversion does not need every ion excited. What share is enough?"}
       ]

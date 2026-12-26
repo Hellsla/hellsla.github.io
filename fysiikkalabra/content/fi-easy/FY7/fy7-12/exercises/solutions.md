@@ -186,7 +186,7 @@ b) Valo taittuu normaalia kohti, ja taitekulma saadaan taittumislaista.
 A: $\dfrac{1{,}48}{1{,}46} - 1 = 0{,}0137$,
 B: $\dfrac{1{,}50}{1{,}47} - 1 = 0{,}0204$ ja
 C: $\dfrac{1{,}46}{1{,}45} - 1 = 0{,}0069$.
-**Vastaus:** Kuidun B vastaanottokulma on $17{,}3^\circ$, kolme merkitsevää numeroa kuten taitekertoimet. Raja $17{,}37^\circ$ pyöristetään alaspäin, koska suuremmassa kulmassa tuleva valo ei pysy ytimessä. Taitekertoimien erotus $n_1 - n_2 = 0{,}03$ on yhden merkitsevän numeron luku, joten tulos on herkkä taitekertoimien pyöristykselle. Kuiduille A ja C vastaanottokulmat ovat $14{,}0^\circ$ ja $9{,}8^\circ$.
+**Vastaus:** Kuidun B vastaanottokulma on $17{,}3^\circ$, kolme merkitsevää numeroa kuten taitekertoimet. Raja $17{,}37^\circ$ pyöristetään alaspäin, koska suuremmassa kulmassa tuleva valo ei pysy ytimessä. Taitekertoimien erotus $n_1 - n_2 = 0{,}03$ on pieni, joten tulos on herkkä taitekertoimien pyöristykselle. Kuiduille A ja C vastaanottokulmat ovat $14{,}0^\circ$ ja $9{,}8^\circ$.
 
 Kuidulla B taitekertoimien ero on suurin. Siksi sekä vastaanottokulma että viiveluku ($2{,}0\,\%$) ovat suurimmat: kuitu ottaa vastaan eniten valoa, mutta pulssi leviää eniten. Kuidulla C molemmat ovat pienimmät.
 **Järkevyys:** Tarkistus kuidulle B: kun säde on ytimessä kulmassa $11{,}48^\circ$ akseliin nähden, se osuu rajapintaan kulmassa $78{,}52^\circ$ eli juuri rajakulmassa. Lisäksi $1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985 = 1{,}00 \cdot \sin 17{,}37^\circ$. Vastaanottokulmat ovat pieniä, koska taitekertoimet ovat lähes yhtä suuret. Kuidulla B viive on $2{,}0\,\%$ ja kuidulla C vain $0{,}69\,\%$, eli noin kolmasosa.
@@ -203,7 +203,7 @@ Suorakulmaisessa kolmiossa hypotenuusa on ulkoreunan säde $R + a$. Tulokulman $
 **Kaava:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \sin\alpha &= \frac{R - a}{R + a} \\ \alpha &= \alpha_\text{r} \\ \frac{R - a}{R + a} &= \frac{n_2}{n_1} \\ n_1 (R - a) &= n_2 (R + a) \\ R_\text{min} &= a\,\frac{n_1 + n_2}{n_1 - n_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $R_\text{min}$ saadaan samassa yksikössä kuin $a$, millimetreinä.
 **Sijoitus:** $R_\text{min} = 0{,}50\,\text{mm} \cdot \dfrac{1{,}49 + 1{,}40}{1{,}49 - 1{,}40} = 0{,}50\,\text{mm} \cdot \dfrac{2{,}89}{0{,}09} = 0{,}50\,\text{mm} \cdot 32{,}11 = 16{,}06\,\text{mm}$
-**Vastaus:** $R_\text{min} \approx 16{,}1\,\text{mm}$. Tarkkuutta rajoittaa taitekertoimien erotus $n_1 - n_2 = 0{,}09$. Jyrkemmässä mutkassa osa valosta vuotaa kuoreen.
+**Vastaus:** $R_\text{min} \approx 16{,}1\,\text{mm}$. Vastauksessa on kolme merkitsevää numeroa, kuten taitekertoimissa. Pieni erotus $n_1 - n_2 = 0{,}09$ tekee kuitenkin tuloksen herkäksi niiden pyöristykselle. Raja on pienin sallittu arvo, joten se pyöristetään ylöspäin. Jyrkemmässä mutkassa osa valosta vuotaa kuoreen.
 **Järkevyys:** Tarkistus: kun $R = 16{,}06\,\text{mm}$, suhde $(R - a) : (R + a)$ on $15{,}56 : 16{,}56 = 0{,}9396$. Myös $1{,}40 : 1{,}49 = 0{,}9396$, joten tulokulma on juuri rajakulma $\sin^{-1} 0{,}9396 = 70{,}0^\circ$. Taulukko sopii tulokseen: säteillä $20{,}0\,\text{mm}$ ja suuremmilla teho on vähintään $96\,\%$, mutta säteillä $15{,}0\,\text{mm}$ ja $5{,}0\,\text{mm}$ se on vain $88\,\%$ ja $31\,\%$.
 
 Teho ei putoa nollaan täsmälleen kohdassa $R_\text{min}$. Sen alapuolella vuotaa ensin vain ohut osa valosta, joka kulkee sisäreunan vierestä. Vuotava osuus kasvaa vähitellen, kun säde pienenee. Vinosti kulkevat säteet vuotavat jo hieman suuremmilla säteillä.
@@ -248,7 +248,7 @@ Jos taitekertoimet vaihtavat paikkaa, rajakulman siniksi tulee $1{,}33$, ja näy
 **Kaava:** $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ (tarkistukseen), $v = \dfrac{c}{n_1}$
 **Muunnokset:** $1\,\text{m/s} = 10^{-3}\,\text{km/s}$, joten $v = \dfrac{3{,}00 \cdot 10^8\,\text{m/s}}{n_1} = \dfrac{3{,}00 \cdot 10^5\,\text{km/s}}{n_1}$.
 **Sijoitus:** $v = \dfrac{3{,}00 \cdot 10^5\,\text{km/s}}{1{,}74} = 1{,}724 \cdot 10^5\,\text{km/s}$. Tarkistus kaavasta: $n_1 = \dfrac{1{,}00}{\sin 35{,}0^\circ} = 1{,}743$.
-**Vastaus:** $1{,}72 \cdot 10^5\,\text{km/s}$, kolme merkitsevää numeroa kuten rajakulma ja valon nopeus. Taitekerroin on noin $1{,}74$.
+**Vastaus:** noin $1{,}7 \cdot 10^5\,\text{km/s}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajaa ei voi lukea tarkemmin ($n_1 = 1{,}74 \pm 0{,}02$).
 **Järkevyys:** Valo kulkee aineessa hitaammin kuin tyhjiössä ($3{,}00 \cdot 10^5\,\text{km/s}$). Tässä nopeus on noin $57\,\%$ siitä. Taitekerroin $1{,}74$ on lasin ($1{,}50$) ja timantin ($2{,}42$) välissä, joten nopeuden pitää olla lasin nopeuden ($2{,}00 \cdot 10^5\,\text{km/s}$) ja timantin nopeuden ($1{,}24 \cdot 10^5\,\text{km/s}$) välissä.
 
 ## fy7-12-L2-10
@@ -262,8 +262,8 @@ Jos taitekertoimet vaihtavat paikkaa, rajakulman siniksi tulee $1{,}33$, ja näy
 
 **Arvio päässä.** $t \approx \dfrac{1{,}5\cdot10^{5}}{3\cdot10^{8}}\,\text{s} = 5\cdot10^{-4}\,\text{s}$. Se on noin $10^{-3}\,\text{s}$.
 
-**Tarkempi lasku.** $t = nL : c = 4{,}9\cdot10^{-4}\,\text{s}$. Luku 4,9 on yli $3$, joten suuruusluokka on $10^{-3}\,\text{s}$.
+**Tarkempi lasku.** $t = nL : c = 4{,}9\cdot10^{-4}\,\text{s}$. Suuruusluokkien raja on kerroin noin $3$ (tarkemmin $\sqrt{10} \approx 3{,}2$). Luku $4{,}9$ on rajan yli, joten suuruusluokka on $10^{-3}\,\text{s}$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*).
 
 **Vastaus:** $10^{-3}\,\text{s}$. Perustelu: $t = nL : c$ ja pituus metreinä.
 
-**Järkevyys:** Taitekertoimilla $1{,}45\ldots1{,}50$ aika on $4{,}8\cdot10^{-4}\ldots5{,}0\cdot10^{-4}\,\text{s}$. Suuruusluokka on aina $10^{-3}\,\text{s}$. Tyhjiössä sama matka veisi ajan $3{,}3\cdot10^{-4}\,\text{s}$. Kuidussa aika on $1{,}47$-kertainen, koska valo hidastuu nopeuteen $2{,}0\cdot10^{8}\,\text{m/s}$. Puolen millisekunnin viive sadan kilometrin matkalla sopii kaukoyhteyksien viiveisiin.
+**Järkevyys:** Taitekertoimilla $1{,}45\ldots1{,}50$ aika on $4{,}8\cdot10^{-4}\ldots5{,}0\cdot10^{-4}\,\text{s}$. Suuruusluokka on aina $10^{-3}\,\text{s}$. Tyhjiössä samaan matkaan kuluisi aika $3{,}3\cdot10^{-4}\,\text{s}$. Kuidussa aika on $1{,}47$-kertainen, koska valo hidastuu nopeuteen $2{,}0\cdot10^{8}\,\text{m/s}$. Puolen millisekunnin viive sadan kilometrin matkalla sopii kaukoyhteyksien viiveisiin.

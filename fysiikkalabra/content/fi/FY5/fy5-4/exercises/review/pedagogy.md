@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 543c6c1251bcd680
+CONTENT-HASH: 53ade21a33222f80
 
 ## Blocking
+none
 
 ## Polish
+none
 
 ## Checked
-- Delta only: the two force-diagram notes (L3-01 and L3-06 area) now give the friction magnitude as a share of the weight and say the horizontal direction has its own scale; a student can follow it, Finnish correct.
-- The values (a tenth, a quarter) agree with the voimakuvio source (10 and 25 against 100) and with the coefficients in the tasks.
+- Delta only: L2-08 stem, option D feedback and solution consistently name the invented force F along the motion; pick-nopeus picture shows G, N and a sideways arrow as described.
+- Option D feedback repairs the misconception (no body pushes the car; velocity is not a force).
+- L2-04 check now links 0,92 g to the needed friction coefficient, followable and realistic.
+- L3-04 principle limits the centre-directed acceleration to the top and bottom points, which is clearer; 4gr = 545,4 agrees with r = 13,90 m.

@@ -170,7 +170,7 @@ Piste jää suoran alapuolelle, koska jousta on venytetty yli lineaarisen alueen
 **Kaava:** $k = \dfrac{\Delta F_\text{v}}{\Delta x}$
 **Muunnokset:** $F_\text{v} = mg$, esimerkiksi $300\,\text{g} = 0{,}300\,\text{kg}$; venymä $x = 12{,}1\,\text{cm} = 0{,}121\,\text{m}$.
 **Sijoitus:** $k = \dfrac{2{,}44\,\text{N} - 1{,}22\,\text{N}}{0{,}100\,\text{m} - 0{,}050\,\text{m}} = \dfrac{1{,}22\,\text{N}}{0{,}050\,\text{m}} = 24{,}4\,\text{N/m}$
-**Vastaus:** a) pisteet $100\,\text{g}$–$400\,\text{g}$ ovat lineaarisella alueella, piste $500\,\text{g}$ ei. b) $24{,}4\,\text{N/m}$, kolme merkitsevää numeroa kuten voimissa $F_\text{v}$; mittauspisteiden hajonta suoran ympärillä on kuitenkin noin $\pm 2\,\%$, joten tulos $24\,\text{N/m}$ kelpaa myös.
+**Vastaus:** a) pisteet $100\,\text{g}$–$400\,\text{g}$ ovat lineaarisella alueella, piste $500\,\text{g}$ ei. b) $24\,\text{N/m}$, kaksi merkitsevää numeroa, koska pienimmät venymät $4{,}1\,\text{cm}$ ja $7{,}9\,\text{cm}$ on annettu kahdella numerolla ja mittauspisteet hajoavat suoran ympärillä noin $\pm 2\,\%$.
 **Järkevyys:** Yksittäinen piste $300\,\text{g}$ antaa
 ```latex
 \dfrac{2{,}943\,\text{N}}{0{,}121\,\text{m}} = 24{,}3\,\text{N/m}
@@ -233,16 +233,16 @@ E_\text{p} &= \tfrac{1}{2}kx^2 \\
 ```latex
 \dfrac{0{,}255\,\text{J}}{0{,}12\,\text{m}} = 2{,}1\,\text{N}
 ```
-noin puolet loppuvoimasta $4{,}0\,\text{N}$, kuten kuvaajan alle jäävän alan pitääkin olla.
+eli lähellä puolta loppuvoimasta $4{,}0\,\text{N}$. Työ $0{,}255\,\text{J}$ on hieman suurempi kuin kolmion $\tfrac{1}{2}\cdot 4{,}0\,\text{N}\cdot 0{,}12\,\text{m} = 0{,}24\,\text{J}$ ja selvästi pienempi kuin suorakulmion $4{,}0\,\text{N}\cdot 0{,}12\,\text{m} = 0{,}48\,\text{J}$, kuten pitääkin, kun kuvaaja kulkee pääosin näiden välissä.
 
 ## fy5-8-L3-05
 **Annettu:** vetomatka $x$ ja vetovoima $F_\text{v}$ taulukosta (viimeinen piste $0{,}50\,\text{m}$, $151\,\text{N}$), nuolen massa $m = 25\,\text{g}$, lähtönopeus $v = 47{,}0\,\text{m/s}$
 **Kysytty:** a) jousivakio $k$ ja varastoitunut energia $E_\text{p}$, b) nuolen liike-energia $E_\text{k}$ ja c) hyötysuhde $\eta = \tfrac{E_\text{k}}{E_\text{p}}$ prosentteina
-**Periaate:** Jousipyssy noudattaa mitatulla alueella harmonista voimaa, joten sen jousivakio on $(x, F_\text{v})$-kuvaajan sovitetun suoran kulmakerroin ja varastoitunut energia on kolmion pinta-ala $\tfrac{1}{2}kx^2$. Nuoli lähtee levosta, joten sen liike-energia lähdössä on $\tfrac{1}{2}mv^2$. Energian säilyessä sen pitäisi olla yhtä suuri kuin varastoitunut energia; erotus on häviö.
-**Kuvaajan lukeminen:** Pisteet ovat lähellä origon kautta kulkevaa suoraa, joka kulkee pisteen $(0{,}50\,\text{m};\ 151\,\text{N})$ kautta. Osamäärät $\tfrac{F_\text{v}}{x}$ ovat $295$, $307$, $303$ ja $302\,\text{N/m}$, eli ne ovat likimain vakiot ja harmoninen voima kelpaa. Kulmakerroin luetaan sovitetun suoran kahdesta pisteestä, joita ovat origo ja piste $(0{,}50\,\text{m};\ 151\,\text{N})$.
+**Periaate:** Jousipyssy noudattaa mitatulla alueella harmonista voimaa, joten sen jousivakio on $(x, F_\text{v})$-kuvaajan sovitetun suoran kulmakerroin ja varastoitunut energia on kolmion pinta-ala $\tfrac{1}{2}kx^2$. Nuoli lähtee levosta, joten sen liike-energia lähdössä on $\tfrac{1}{2}mv^2$. Jos kaikki varastoitunut energia muuttuisi nuolen liike-energiaksi, liike-energia olisi yhtä suuri kuin varastoitunut energia; erotus on häviö.
+**Kuvaajan lukeminen:** Pisteet ovat lähellä origon kautta kulkevaa suoraa, joka kulkee pisteen $(0{,}50\,\text{m};\ 151\,\text{N})$ kautta. Osamäärät $\tfrac{F_\text{v}}{x}$ ovat $295$, $307$, $303$ ja $302\,\text{N/m}$, eli ne ovat likimain vakiot ja harmoninen voima kelpaa. Kulmakerroin luetaan kahdesta sovitetun suoran pisteestä, origosta ja kohdasta $(0{,}25\,\text{m};\ 75{,}5\,\text{N})$, joka ei ole mittauspiste.
 **Kaava:** $$\begin{aligned} F_\text{v} &= kx \\ k &= \dfrac{F_\text{v}}{x} \\ E_\text{p} &= \tfrac{1}{2}kx^2 \\ E_\text{k} &= \tfrac{1}{2}mv^2 \\ \eta &= \dfrac{E_\text{k}}{E_\text{p}} \end{aligned}$$
 **Muunnokset:** $x = 50\,\text{cm} = 50 \cdot 0{,}01\,\text{m} = 0{,}50\,\text{m}$ ja $m = 25\,\text{g} = 25 \cdot 0{,}001\,\text{kg} = 0{,}025\,\text{kg}$
-**Sijoitus:** $k = \dfrac{151\,\text{N}}{0{,}50\,\text{m}} = 302\,\text{N/m}$, ja energia on
+**Sijoitus:** $k = \dfrac{75{,}5\,\text{N}}{0{,}25\,\text{m}} = 302\,\text{N/m}$, ja energia on
 ```latex
 \begin{aligned}
 E_\text{p} &= \tfrac{1}{2}\cdot 302\,\tfrac{\text{N}}{\text{m}}\cdot(0{,}50\,\text{m})^2 \\

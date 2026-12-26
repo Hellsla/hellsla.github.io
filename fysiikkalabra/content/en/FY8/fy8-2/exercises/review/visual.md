@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 25ee71bcdeb03532
+CONTENT-HASH: eaed7ec67ba26c20
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] L3-02: $1240\,\text{eV nm}$ should be $1240\,\text{eV}\,\text{nm}$; the ranges $0.08$–$0.5\,\text{eV}$ and $1.7$–$3.3\,\text{eV}$ are two formulas each and can break at the dash.
-- [Minor] L3-02 model answer: use curly quotes around “the photon fits” (already so in the source; check that it renders so).
+- [Minor] solutions.md, 2-13 reasonableness (carried): "1240 eV nm" reads better with a thin space, $1240\,\text{eV}\,\text{nm}$.
 
 ## Checked
-Delta. English exercise captures are in the lesson's review/shots; I opened the Finnish and Selkeä-suomi renderings of the same changed exercises (the three-row aligned block, L1-01 card) and judged the English text and solutions from the diff, which is cut exactly like the Finnish one. Decimal points, units and the one-inline-chain rule are all in order.
+- Delta: own 360 px captures with solutions open of fy8-2-L2-07 (172 nm), L3-04 (partner sentence) and L3-05 (Find line), plus L2-05 for layout.
+- Calculation rows, tables and answer boxes are intact; no KaTeX errors or clipping.
+- The English fluorescence figure description was read from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 (English) · accessibility 5

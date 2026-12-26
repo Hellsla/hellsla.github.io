@@ -401,7 +401,7 @@ $$
 
 **Principle:** The neutrons produced in fission are very fast, but a uranium-235 nucleus is more likely to capture a slow neutron than a fast one. The moderator is a material whose light nuclei the neutrons collide with and lose kinetic energy.
 
-The moderator neither removes neutrons nor transfers heat: the former is the job of the control rods and the latter that of the coolant.
+The job of the moderator is to slow down neutrons. Removing neutrons is the job of the control rods. In a light-water reactor the same water is also the coolant, but carrying away heat is not the reason why the neutrons are slowed down.
 
 **Model answer:** The moderator slows down the fast neutrons produced in fissions, because slow neutrons are more likely than fast ones to cause fissions of uranium-235. In this way the chain reaction keeps going.
 

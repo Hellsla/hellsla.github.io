@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Ionisoiva säteily irrottaa elektroneja
-Säteily on **ionisoivaa**, kun sen yksittäinen hiukkanen tai fotoni pystyy irrottamaan elektronin atomista tai molekyylistä. Silloin syntyy **ionipari**: positiivinen ioni ja vapaa elektroni. Tähän tarvitaan atomin tai molekyylin **ionisaatioenergia**, esimerkiksi vesimolekyylille $12{,}6\,\text{eV}$. Fotonin energia on $E = hf$ (luku *Valosähköinen ilmiö ja fotoni*), joten ratkaisevaa on fotonin taajuus eikä säteilyn kokonaisteho. Näkyvän valon fotonin energia on vain $1{,}7$–$3{,}3\,\text{eV}$, joten kirkaskaan valo ei ionisoi vettä. Röntgen- ja gammafotonin energia on tuhansia tai miljoonia elektronivoltteja.
+Säteily on **ionisoivaa**, kun sen yksittäinen hiukkanen tai fotoni pystyy irrottamaan elektronin atomista tai molekyylistä. Silloin syntyy **ionipari**: positiivinen ioni ja vapaa elektroni. Tähän tarvitaan atomin tai molekyylin **ionisaatioenergia**, esimerkiksi vesimolekyylille $12{,}6\,\text{eV}$. Fotonin energia on $E = hf$ (luku *Valosähköinen ilmiö ja fotoni*), joten ratkaisevaa on fotonin taajuus eikä säteilyn kokonaisteho. Näkyvän valon fotonin energia on vain $1{,}7$–$3{,}3\,\text{eV}$, joten yksittäinen näkyvän valon fotoni ei pysty ionisoimaan vesimolekyyliä, vaikka valo olisi kirkasta. Röntgen- ja gammafotonin energia on tuhansia tai miljoonia elektronivoltteja.
 
 <svg data-fig="energia" viewBox="0 0 600 300" role="img" aria-label="Fotonin energia logaritmisella asteikolla sadasosaelektronivoltista kymmeneen miljoonaan elektronivolttiin, jokainen jakoväli kymmenkertainen. Näkyvän valon fotonien energia on 1,7–3,3 elektronivolttia. Pystysuora katkoviiva 12,6 elektronivoltin kohdalla on veden ionisaatioenergia: sitä suuremman energian fotonit ovat ionisoivia, ja alue on varjostettu. Ionisoivalla alueella on merkitty röntgenfotoni 60 kiloelektronivolttia ja cesium-137:n gammafotoni 662 kiloelektronivolttia." style="max-width:100%;font-size:24px">
   <rect x="185" y="58" width="295" height="142" fill="#f2a69c" fill-opacity="0.35"/>
@@ -158,7 +158,7 @@ Säteilyn vaimeneminen voidaan kirjoittaa myös eksponenttifunktiolla, jossa on 
 ```kaavat
 heikennyslaki :: I = I_0 e^{-\mu d}
 ```
-missä $\mu$ on vaimennuskerroin, jonka yksikkö on $\text{m}^{-1}$ tai $\text{cm}^{-1}$, ja $d$ on esteen paksuus samassa pituusyksikössä. Kun $d = d_{1/2}$, intensiteetti on puolittunut:
+missä $\mu$ on vaimennuskerroin, jonka yksikkö on $\text{m}^{-1}$ tai $\text{cm}^{-1}$, ja $d$ on esteen paksuus samassa pituusyksikössä. Yhtälö kuvaa kapeaa säteilykeilaa, jossa sironneita fotoneita ei juuri osu mittariin, ja $\mu$ on vakio tietylle aineelle ja fotonien energialle. Kun $d = d_{1/2}$, intensiteetti on puolittunut:
 ```latex
 \frac{I}{I_0} = \frac{1}{2} = e^{-\mu d_{1/2}}
 ```
@@ -361,9 +361,9 @@ Moni ajattelee, että säteilytetty esine tai ruoka muuttuu itse radioaktiivisek
 Toinen virhe on ajatella, että kaksi puoliintumispaksuutta pysäyttää kaiken gammasäteilyn. Toinen kerros vaimentaa puolet siitä säteilystä, joka *pääsi ensimmäisen läpi*, joten läpi pääsee neljäsosa.
 
 ## Tiivistelmä
-- Säteily on ionisoivaa, kun sen hiukkanen tai fotoni pystyy irrottamaan atomista elektronin. Fotonille ratkaisee energia $E = hf$: näkyvä valo ei ionisoi, röntgen- ja gammasäteily ionisoivat.
+- Säteily on ionisoivaa, kun sen hiukkanen tai fotoni pystyy irrottamaan atomista elektronin. Fotonille ratkaisee energia $E = hf$: näkyvän valon fotoni ei ionisoi, röntgen- ja gammafotonit ionisoivat.
 - Ionisaatio siirtää säteilyn energiaa aineeseen; ilmassa ionipari vie keskimäärin $34\,\text{eV}$, joten ioniparien määrä on $n_\text{i} = \tfrac{E}{W}$.
-- Alfasäteily ionisoi tiheimmin ja pysähtyy paperiin, beetasäteily pysähtyy muutamaan millimetriin alumiinia, ja gammasäteily vaimenee lyijyssä ja betonissa yhtälön $I = I_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$ mukaan. Sama voidaan kirjoittaa muodossa $I = I_0 e^{-\mu d}$, missä $\mu = \tfrac{\ln 2}{d_{1/2}}$ on vaimennuskerroin.
+- Alfasäteily ionisoi tiheimmin ja pysähtyy paperiin, beetasäteily pysähtyy muutamaan millimetriin alumiinia, ja kapea gammasäde vaimenee lyijyssä ja betonissa yhtälön $I = I_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$ mukaan. Sama voidaan kirjoittaa muodossa $I = I_0 e^{-\mu d}$, missä $\mu = \tfrac{\ln 2}{d_{1/2}}$ on vaimennuskerroin.
 - Fotoni vuorovaikuttaa aineen kanssa valosähköisellä absorptiolla (pienet energiat, suuri järjestysluku), Comptonin sironnalla (keskisuuret energiat) tai parinmuodostuksella (yli $1{,}022\,\text{MeV}$, suuret energiat).
 - GM-putki laskee ionisoivia tapahtumia elektronivyöryjen avulla, mutta se ei erota säteilylajeja. Mittaukseen sisältyy aina taustasäteily.
 - Säteily vaurioittaa soluja ionisoimalla DNA:ta suoraan ja veden radikaalien kautta. Alfasäteilijä on erityisen haitallinen elimistön sisällä, koska se luovuttaa energiansa muutaman solun matkalle. Kokonaisriski riippuu myös aineen määrästä, kertymispaikasta ja poistumisesta elimistöstä.

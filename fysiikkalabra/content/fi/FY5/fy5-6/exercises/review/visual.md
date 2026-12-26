@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dca935b6432cce5d
+CONTENT-HASH: 81c9f6bf3214e8d6
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: voima-maa-astronautti (L2-04), Finnish, standalone captures at 360 and 1280 px: label F ≈ 650 N without overline, clear of arrows, nothing clipped.
-- Contact sheet 7 of fresh screenshots (opened solutions, levels 1–2, 1280 px): the force diagrams sit after Periaate, layout intact.
+- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
+- 1280: 6-12, 6-13, 6-16, 6-18, 6-19, 6-21; 390: end of 6-21. Longer γM value wraps cleanly; diagrams intact.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

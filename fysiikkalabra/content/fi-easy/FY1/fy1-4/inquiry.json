@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: etsi kulmakerroin",
-      "intro": "Testaa ennuste 1. Aineisto on kärryn mittaus. Suora kulkee origon kautta ($b = 0$). Muuta vain kulmakerrointa $k$. Kirjaa vähintään kolme mittausta: yksi, jossa suora on mielestäsi parhaimmillaan, ja yksi sen kummallakin puolella. Katso samalla, miten punaiset janat lyhenevät ja pitenevät.",
+      "intro": "Testaa ennuste 1. Aineisto on kärryn mittaus. Suora kulkee origon kautta ($b = 0$). Muuta vain kulmakerrointa $k$. Kirjaa simulaation lukemat vähintään kolme kertaa: kerran, kun suora on mielestäsi parhaimmillaan, ja kerran sen kummallakin puolella. Katso samalla, miten punaiset janat lyhenevät ja pitenevät.",
       "initial": {
         "aineisto": "1",
         "k": 0.3,
@@ -152,7 +152,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: etsi vakiotermi",
-      "intro": "Testaa ennuste 2. Aineisto on mittalasin ja nesteen yhteismassa. Kulmakerroin on lukittu arvoon $0{,}80\\,\\text{g/ml}$. Suora lähtee origosta ($b = 0$). Muuta vain vakiotermiä $b$. Kirjaa vähintään kolme mittausta. Yhdessä niistä pitää olla pienin löytämäsi poikkeama $d$.",
+      "intro": "Testaa ennuste 2. Aineisto on mittalasin ja nesteen yhteismassa. Kulmakerroin on lukittu arvoon $0{,}80\\,\\text{g/ml}$. Suora lähtee origosta ($b = 0$). Muuta vain vakiotermiä $b$. Kirjaa simulaation lukemat vähintään kolme kertaa. Yhdessä niistä pitää olla pienin löytämäsi poikkeama $d$.",
       "initial": {
         "aineisto": "2",
         "k": 0.8,
@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: kahvi jäähtyy",
-      "intro": "Tässä aineistossa kahvikupin lämpötila on mitattu ajan funktiona. Vakiotermi on lukittu arvoon $80\\,{}^\\circ\\text{C}$. Muuta kulmakerrointa. Kirjaa vähintään kolme mittausta. Yhdessä niistä pitää olla pienin löytämäsi poikkeama $d$. Laita myös valintaruutu päälle. Katso, missä kohdissa pisteet ovat parhaan suoran ylä- ja alapuolella.",
+      "intro": "Tässä aineistossa kahvikupin lämpötila on mitattu ajan funktiona. Vakiotermi on lukittu arvoon $80\\,{}^\\circ\\text{C}$. Muuta kulmakerrointa. Kirjaa simulaation lukemat vähintään kolme kertaa. Yhdessä niistä pitää olla pienin löytämäsi poikkeama $d$. Laita myös valintaruutu päälle. Katso, missä kohdissa pisteet ovat parhaan suoran ylä- ja alapuolella.",
       "initial": {
         "aineisto": "3",
         "k": -1,
@@ -254,7 +254,7 @@
         "Ilmoitin, millä kulmakertoimella ja vakiotermillä $d$ oli pienin, ja annoin luvut.",
         "Selitin, että poikkeama kasvaa, kun suora siirtyy pois pisteiden joukon keskeltä.",
         "Tulkitsin kulmakertoimen (nopeus) ja vakiotermin (tyhjän lasin massa) fysikaalisesti.",
-        "Totesin, että suora ei kulje jokaisen pisteen kautta mutta sovitus on silti hyvä, koska pisteitä on suunnilleen yhtä monta suoran ylä- ja alapuolella pienimmällä $d$:n arvolla.",
+        "Totesin, että suora ei kulje jokaisen pisteen kautta mutta sovitus on silti hyvä, koska pienimmällä $d$:n arvolla poikkeamat ovat pieniä. Ylä- ja alapuolen poikkeamat suunnilleen kumoavat toisensa.",
         "Kokeen 3 osalta totesin, että suora ei sovi, kun poikkeamat ovat systemaattisia (päissä ylä-, keskellä alapuolella tai päinvastoin), vaikka $d$ olisi pienin."
       ]
     },

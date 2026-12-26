@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 98346d1cfce6a68e
+CONTENT-HASH: c55447a4f87154ca
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- none
+- None.
 
 ## Checked
-batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, sim-390, the text diff.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff; fy6-10-sim-390, fig-1–15, 18-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Koe 2 with its Ydintehtävä tag, outside the closed box.

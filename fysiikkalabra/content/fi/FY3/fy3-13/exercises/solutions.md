@@ -128,11 +128,11 @@
 **Annettu:** typen kiehumispiste $\theta = -195{,}8\,{}^\circ\text{C}$
 **Kysytty:** sama lämpötila kelvineinä, $T$
 **Periaate:** Celsius- ja kelvinasteikon asteen koko on sama, mutta nollakohdat eroavat: kelvinasteikon nolla on absoluuttinen nollapiste. Muunnos on siis pelkkä siirto.
-**Kaava:** $T = \theta + 273{,}15$
+**Kaava:** $T/\text{K} = \theta/{}^\circ\text{C} + 273{,}15$
 **Muunnokset:** Lämpötila $0\,{}^\circ\text{C}$ on $273{,}15\,\text{K}$, joten celsiusarvoon lisätään $273{,}15$ ja yksiköksi tulee kelvin.
 **Sijoitus:** $T = (-195{,}8 + 273{,}15)\,\text{K} = 77{,}35\,\text{K} \approx 77{,}4\,\text{K}$
 **Vastaus:** $77{,}4\,\text{K}$, kymmenesosan tarkkuudella kuten $-195{,}8\,{}^\circ\text{C}$; tarkka $273{,}15$ ei rajoita.
-**Järkevyys:** Tulos on positiivinen, kuten kelvinlämpötilan kuuluukin, ja se on selvästi alle veden jäätymispisteen $273{,}15\,\text{K}$. Tarkistus takaisin: $77{,}4\,\text{K} - 273{,}15\,\text{K} = -195{,}75\,{}^\circ\text{C} \approx -195{,}8\,{}^\circ\text{C}$.
+**Järkevyys:** Tulos on positiivinen, kuten kelvinlämpötilan kuuluukin, ja se on selvästi alle veden jäätymispisteen $273{,}15\,\text{K}$. Tarkistus takaisin: $77{,}4 - 273{,}15 = -195{,}75$, eli $\theta = -195{,}75\,{}^\circ\text{C} \approx -195{,}8\,{}^\circ\text{C}$.
 
 ## fy3-13-L1-08
 **Kysytty:** mitä ekstrapolointi tarkoittaa, kun mittauspisteisiin sovitettua suoraa jatketaan kohtaan $p = 0$.
@@ -222,11 +222,12 @@ $$\begin{aligned} k &= \dfrac{(180{,}5 - 109{,}0)\,\text{kPa}}{(225 - 25)\,{}^\c
 
 $$\begin{aligned} \Delta\theta_{0,\text{B}} &= \dfrac{(-258{,}44 + 279{,}90)\,{}^\circ\text{C}}{2} \\ &= 10{,}73\,{}^\circ\text{C} \end{aligned}$$
 
-**Vastaus:** Sarjan B epävarmuus on $10{,}7\,{}^\circ\text{C}$; kolme merkitsevää numeroa, koska paineet on annettu neljällä ja ääriarvojen erotus $21{,}46\,{}^\circ\text{C}$ tunnetaan kolmella. Sarjan A epävarmuus on noin $30\,{}^\circ\text{C}$. Tulokset ovat $\theta_{0,\text{A}} = -272 \pm 30\,{}^\circ\text{C}$ ja $\theta_{0,\text{B}} = -269 \pm 11\,{}^\circ\text{C}$.
+Tulokseksi ilmoitetaan parhaan suoran antama arvo. Kahden pisteen paras suora kulkee mitattujen paineiden kautta: sarjassa A $\theta_0 = 25\,{}^\circ\text{C} - \dfrac{108{,}0\,\text{kPa}}{22{,}0\,\text{kPa}/60\,{}^\circ\text{C}} = -269{,}5\,{}^\circ\text{C}$ ja sarjassa B $\theta_0 = 25\,{}^\circ\text{C} - \dfrac{108{,}0\,\text{kPa}}{73{,}5\,\text{kPa}/200\,{}^\circ\text{C}} = -268{,}9\,{}^\circ\text{C}$.
+**Vastaus:** Sarjan B epävarmuus on $11\,{}^\circ\text{C}$ (tarkemmin $10{,}73\,{}^\circ\text{C}$), sillä epävarmuus ilmoitetaan kahdella merkitsevällä numerolla. Sarjan A epävarmuus on noin $30\,{}^\circ\text{C}$. Tulokset ovat $\theta_{0,\text{A}} = -270 \pm 30\,{}^\circ\text{C}$ ja $\theta_{0,\text{B}} = -269 \pm 11\,{}^\circ\text{C}$.
 **Mallivastaus (b):** Sarjan B mittausalue on $200\,{}^\circ\text{C}$ leveä ja sarjan A $60\,{}^\circ\text{C}$, ja B:n epävarmuus on vain noin kolmasosa A:n epävarmuudesta. Sama paineen epävarmuus $\pm 1{,}0\,\text{kPa}$ vaikuttaa kulmakertoimeen sitä vähemmän, mitä pidemmältä väliltä se lasketaan, ja pieni kulmakertoimen virhe kasvaa ekstrapoloitaessa. Leveämpi mittausalue siis pienentää epävarmuutta.
 
 Kummankin sarjan väli sisältää arvon $-273{,}15\,{}^\circ\text{C}$ (A: $-302\ldots -243\,{}^\circ\text{C}$, B: $-280\ldots -258\,{}^\circ\text{C}$), joten tulokset sopivat yhteen hyväksytyn arvon kanssa. Väli on arvio, ja se olettaa, että paine pysyy lineaarisena myös mitatun alueen ulkopuolella.
-**Järkevyys:** Alueiden leveyksien suhde on $200:60 \approx 3{,}3$ ja epävarmuuksien suhde $29{,}75:10{,}73 \approx 2{,}8$, eli epävarmuus pienenee suunnilleen leveyden kasvun mukana. Sarjojen välien keskikohdat $-272\,{}^\circ\text{C}$ ja $-269\,{}^\circ\text{C}$ ovat lähellä toisiaan ja lähellä arvoa $-273{,}15\,{}^\circ\text{C}$.
+**Järkevyys:** Alueiden leveyksien suhde on $200:60 \approx 3{,}3$ ja epävarmuuksien suhde $29{,}75:10{,}73 \approx 2{,}8$, eli epävarmuus pienenee suunnilleen leveyden kasvun mukana. Parhaiden suorien arvot $-269{,}5\,{}^\circ\text{C}$ ja $-268{,}9\,{}^\circ\text{C}$ ovat lähellä toisiaan ja lähellä arvoa $-273{,}15\,{}^\circ\text{C}$.
 
 ## fy3-13-L3-05
 **Annettu:** kalibrointipisteet taulukosta, ensimmäinen $(\theta_1, p_1) = (0\,{}^\circ\text{C};\ 100{,}4\,\text{kPa})$ ja viimeinen $(\theta_2, p_2) = (100\,{}^\circ\text{C};\ 137{,}0\,\text{kPa})$; pakastimessa luettu paine $p = 94{,}0\,\text{kPa}$ ja sen epävarmuus $\Delta p = 1{,}0\,\text{kPa}$
@@ -296,7 +297,7 @@ Tulos on järkevä: paineen kasvu lämpötilan mukana sopii suljettuun jäykkä�
 **Kysytty:** paine $p$ lämpötilassa $200\,\text{K}$ kilopascaleina
 **Periaate:** Jäykässä suljetussa astiassa kaasun määrä ja tilavuus pysyvät samoina, joten paine riippuu vain lämpötilasta. Pisteet ovat lähes suoralla, joten suoraa voidaan jatkaa mittausalueen ulkopuolelle. Kuvaajan lämpötila on celsiusasteina, joten kelvinlämpötila on ensin muunnettava celsiusasteiksi.
 **Kuvaajan lukeminen:** Ensimmäinen piste on ruudukon risteyksessä $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ ja viimeinen hieman $100\,\text{kPa}$:n viivan yläpuolella, $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$. Näistä lasketaan suoran kulmakerroin, ja suoraa jatketaan vasemmalle. Silmämääräisesti piirtämällä saa arvon $53$–$57\,\text{kPa}$, joka hyväksytään.
-**Kaava:** $$\begin{aligned} \theta &= T - 273{,}15\,\text{K} \\ k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ p &= p_1 + k(\theta - \theta_1) \end{aligned}$$
+**Kaava:** $$\begin{aligned} \theta/{}^\circ\text{C} &= T/\text{K} - 273{,}15 \\ k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ p &= p_1 + k(\theta - \theta_1) \end{aligned}$$
 **Muunnokset:** $\theta = 200 - 273{,}15 = -73{,}15\,{}^\circ\text{C}$
 **Sijoitus:** $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, ja $$\begin{aligned} p &= 75\,\text{kPa} \\ &+ 0{,}275\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot (-73{,}15 - 0)\,{}^\circ\text{C} \\ &= 75\,\text{kPa} - 20{,}1\,\text{kPa} \\ &= 54{,}9\,\text{kPa} \end{aligned}$$
 **Vastaus:** $p \approx 55\,\text{kPa}$, kaksi merkitsevää numeroa, koska kuvaajasta luettu paine on noin $1\,\text{kPa}$:n tarkkuudella.

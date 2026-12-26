@@ -48,6 +48,23 @@ L = fbdspec.LENGTHS; svg = fbdspec.draw(GOOD["a curling stone slowing down"], "t
 ok("eri mittakaavassa" in svg and "pitemmiksi" not in svg and abs(L["F_mu"] - fbdspec.SPLIT * L["G"]) < 1e-6,
    "a level surface with a weak horizontal axis gets its own scale by itself")
 
+def alt(spec, lang="fi"):
+    i18n.set_lang(lang); s = re.search(r'aria-label="([^"]*)"', fbdspec.draw(spec, "t"))[1]; i18n.set_lang("fi"); return s
+
+# the text alternative (external review, FY4 list 2026-12-25)
+for lang in ("fi", "en", "fi-easy"):
+    a = alt("G 153,0\nF_noste 19,62 ylös työntö @ala\na alas\n", lang)
+    ok("mittakaavassa" not in a and "to scale:" not in a and "oikeassa suhteessa" not in a, f"no claim of scale in the lead ({lang})")
+    ok("F noste" in a and "Fnoste" not in a, f"a word subscript is read apart from its symbol ({lang})")
+    a = alt("pinta 0\nG 392\nN 332\nT 120 30\nF_mu 104 vasen\na 0\nakselit 0\nkomponentit T\n", lang)
+    ok(";." not in a and not a.endswith(";") and ";;" not in a and a.endswith("."), f"no stray semicolon ({lang}): {a}")
+a = alt("G 10\nT 20 30\nF_v 17,32 180\n")
+ok("vastusvoima" in a and "ilmanvastus" not in a and "köyden" not in a, "resistance and tension name no medium and no rope")
+ok("oikealle yläviistoon, 30 astetta vaakatasosta" in a, "a slanted direction says which way: " + a)
+ok("vasemmalle alaviistoon, 45 astetta" in alt("G 10\nF 10 225\n"), "down and to the left")
+a = alt("pinta 0\nG 392\nN 332\nT 120 30\nF_mu 104 vasen\na 0\nakselit 0\nkomponentit T\n")
+ok("akselit" in a and "komponentteihin" in a and "katkoviivat" in a, "axes and dashed components are said: " + a)
+
 L = fbdspec.LENGTHS
 fbdspec.draw("pinta 30\nG 81,6\nN 70,7\nF_mu 25,8 ylös\na alas\nakselit 30\nkomponentit G\n", "t")
 ok(L["F_mu"] < L["G_x"] and abs(L["N"] - L["G_y"]) < 0.1, "one scale for forces and components: friction shorter than G_x, N equal to G_y")

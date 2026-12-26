@@ -59,14 +59,14 @@ The short-circuit current was not measured but is obtained by extending the line
 **Conversions:** Not needed: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 **Substitution:** $R_\text{s} = \dfrac{4.30\,\text{V} - 3.70\,\text{V}}{0.80\,\text{A} - 0.20\,\text{A}} = \dfrac{0.60\,\text{V}}{0.60\,\text{A}} = 1.0\,\Omega$
 **Answer:** $1.0\,\Omega$, two significant figures like the differences $0.60\,\text{V}$ and $0.60\,\text{A}$.
-**Reasonableness:** The source voltage is $E = 4.30\,\text{V} + 1.0\,\Omega \cdot 0.20\,\text{A} = 4.50\,\text{V}$, and the second measurement gives the same: $$\begin{aligned} &3.70\,\text{V} + 1.0\,\Omega \cdot 0.80\,\text{A} \\ &= 4.50\,\text{V} \end{aligned}$$. It may be a flat-pack $4.5\,\text{V}$ battery, whose internal resistance is of the order of an ohm.
+**Reasonableness:** The source voltage is $E = 4.30\,\text{V} + 1.0\,\Omega \cdot 0.20\,\text{A} = 4.50\,\text{V}$, and the second measurement gives the same: $$\begin{aligned} &3.70\,\text{V} + 1.0\,\Omega \cdot 0.80\,\text{A} \\ &= 4.50\,\text{V} \end{aligned}$$. It may be a flat $4.5\,\text{V}$ pocket battery (3LR12), whose internal resistance is of the order of an ohm.
 
 ## fy6-8-L2-02
 **Given:** source voltage $E = 6.0\,\text{V}$, internal resistance $R_\text{s} = 0.50\,\Omega$, load resistance $R = 5.5\,\Omega$
 **Find:** the terminal voltage $U$ in volts
 **Principle:** The internal resistance and the load resistor are in series in the same loop, so Kirchhoff's voltage law $E - R_\text{s} I - RI = 0$ gives the current. The terminal voltage is the voltage of the load resistor, because the resistor is connected directly to the terminals of the source.
 **Formula:** $$\begin{aligned} E - R_\text{s} I - RI &= 0 \\ I &= \dfrac{E}{R + R_\text{s}} \\ U &= RI \\ &= \dfrac{RE}{R + R_\text{s}} \end{aligned}$$
-**Conversions:** Not needed: all the quantities are in base units.
+**Conversions:** Not needed: all the quantities are in SI units.
 **Substitution:** $I = \dfrac{6.0\,\text{V}}{5.5\,\Omega + 0.50\,\Omega} = 1.0\,\text{A}$ and $U = 5.5\,\Omega \cdot 1.0\,\text{A} = 5.5\,\text{V}$
 **Answer:** $5.5\,\text{V}$, two significant figures like the given data.
 **Reasonableness:** The equation of the terminal voltage gives the same: $U = 6.0\,\text{V} - 0.50\,\Omega \cdot 1.0\,\text{A} = 5.5\,\text{V}$. The internal resistance is only about a tenth of the load, so the terminal voltage is only a little smaller than the source voltage.
@@ -98,7 +98,7 @@ The short-circuit current was not measured but is obtained by extending the line
 
 The group and the lamp form a loop whose current comes from the voltage law. The batteries are identical, so by the current law the total current is shared equally between them.
 **Formula:** $$\begin{aligned} \dfrac{1}{R_\text{s}} &= \dfrac{1}{R_{\text{s}1}} + \dfrac{1}{R_{\text{s}1}} \\ R_\text{s} &= \dfrac{R_{\text{s}1}}{2} \\ E_1 - R_\text{s} I - RI &= 0 \\ I &= \dfrac{E_1}{R + R_\text{s}} \\ I &= I_1 + I_1 \\ I_1 &= \dfrac{I}{2} \end{aligned}$$
-**Conversions:** Not needed: all the quantities are in base units.
+**Conversions:** Not needed: all the quantities are in SI units.
 **Substitution:** $R_\text{s} = \dfrac{0.40\,\Omega}{2} = 0.20\,\Omega$, $I = \dfrac{1.5\,\text{V}}{0.80\,\Omega + 0.20\,\Omega} = 1.5\,\text{A}$ and $I_1 = \dfrac{1.5\,\text{A}}{2} = 0.75\,\text{A}$
 **Answer:** $0.75\,\text{A}$, two significant figures like the given data.
 **Reasonableness:** The terminal voltage is $0.80\,\Omega \cdot 1.5\,\text{A} = 1.2\,\text{V}$. Across each battery it is $$\begin{aligned} &1.5\,\text{V} - 0.40\,\Omega \cdot 0.75\,\text{A} \\ &= 1.2\,\text{V} \end{aligned}$$, so both branches give the same voltage. One battery alone would give only $1.5\,\text{V} : 1.20\,\Omega = 1.25\,\text{A}$ and would have to give all of it itself.
@@ -122,7 +122,7 @@ The internal resistance of all three is still in the same loop one after the oth
 
 From the two equations the internal resistance is solved first and then the source voltage.
 **Formula:** $$\begin{aligned} I_1 &= \dfrac{U_1}{R_1} \\ I_2 &= \dfrac{U_2}{R_2} \\ U_1 &= E - R_\text{s} I_1 \\ U_2 &= E - R_\text{s} I_2 \\ U_2 - U_1 &= R_\text{s}(I_1 - I_2) \\ R_\text{s} &= \dfrac{U_2 - U_1}{I_1 - I_2} \\ E &= U_1 + R_\text{s} I_1 \end{aligned}$$
-**Conversions:** Not needed: all the quantities are in base units.
+**Conversions:** Not needed: all the quantities are in SI units.
 **Substitution:** $I_1 = \dfrac{1.20\,\text{V}}{2.0\,\Omega} = 0.60\,\text{A}$, $I_2 = \dfrac{1.44\,\text{V}}{6.0\,\Omega} = 0.24\,\text{A}$, $R_\text{s} = \dfrac{1.44\,\text{V} - 1.20\,\text{V}}{0.60\,\text{A} - 0.24\,\text{A}} = 0.667\,\Omega$ and $E = 1.20\,\text{V} + 0.667\,\Omega \cdot 0.60\,\text{A} = 1.60\,\text{V}$
 **Answer:** $1.60\,\text{V}$, to a hundredth of a volt like the measured terminal voltages.
 **Reasonableness:** The second measurement gives the same: $$\begin{aligned} &1.44\,\text{V} + 0.667\,\Omega \cdot 0.24\,\text{A} \\ &= 1.60\,\text{V} \end{aligned}$$. The source voltage is greater than either terminal voltage, as it should be, and $1.60\,\text{V}$ is a typical source voltage for a new AA battery.
@@ -212,7 +212,7 @@ $$\begin{aligned} E - R_\text{s} I - RI &= 0 \\ I &= \dfrac{E}{R + R_\text{s}} \
 $\text{share} = \dfrac{R_\text{s} I^2}{EI} = \dfrac{R_\text{s}}{R + R_\text{s}}$
 
 $P = RI^2 = \dfrac{E^2 R}{(R + R_\text{s})^2}$
-**Conversions:** Not needed: all quantities are in base units.
+**Conversions:** Not needed: all quantities are in SI units.
 **Substitution:** a) New: $R_\text{s} = \dfrac{0.10\,\text{V}}{0.40\,\text{A}} = 0.25\,\Omega$ and $E = 1.56\,\text{V} + 0.25\,\Omega \cdot 0.10\,\text{A} = 1.58\,\text{V}$. Aged: $R_\text{s} = \dfrac{1.41\,\text{V} - 0.97\,\text{V}}{0.40\,\text{A}} = 1.10\,\Omega$ and $E = 1.41\,\text{V} + 1.10\,\Omega \cdot 0.10\,\text{A} = 1.52\,\text{V}$.
 b) Aged: $I = \dfrac{1.52\,\text{V}}{2.0\,\Omega + 1.10\,\Omega} = 0.490\,\text{A}$, the power produced is $EI = 1.52\,\text{V} \cdot 0.490\,\text{A} = 0.745\,\text{W}$ and the power remaining in the battery is $R_\text{s} I^2 = 1.10\,\Omega \cdot (0.490\,\text{A})^2 = 0.264\,\text{W}$. The share is $\dfrac{0.264\,\text{W}}{0.745\,\text{W}} = \dfrac{1.10\,\Omega}{3.10\,\Omega} = 0.355$. New battery: $\dfrac{0.25\,\Omega}{2.0\,\Omega + 0.25\,\Omega} = 0.11$.
 c) For the aged battery ($E = 1.52\,\text{V}$, $R_\text{s} = 1.10\,\Omega$): $R = 0.55\,\Omega$: $P = \dfrac{(1.52\,\text{V})^2 \cdot 0.55\,\Omega}{(1.65\,\Omega)^2} = 0.47\,\text{W}$; $R = 1.1\,\Omega$: $P = \dfrac{(1.52\,\text{V})^2 \cdot 1.1\,\Omega}{(2.2\,\Omega)^2} = 0.53\,\text{W}$; $R = 2.2\,\Omega$: $P = 0.47\,\text{W}$; $R = 4.4\,\Omega$: $P = 0.34\,\text{W}$.

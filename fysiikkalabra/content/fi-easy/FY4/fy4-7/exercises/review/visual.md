@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ee76d2f6ecb56777
+CONTENT-HASH: 87257b89bcb3eb99
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, tennis-ball task (11-23) d) — uses 0,56898 N while a) shows 0,569 N, with no word about the unrounded value — add "pyöristämättömällä arvolla" / "with the unrounded value".
-(Polish lines carried from the previous report; not re-checked.)
+(none)
 
 ## Checked
-- Delta: own 390 px element captures from the built preview of the changed spots, details opened: "sen neliöjuurella" and "Myös keskinopeus".
-- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
+- Delta: own 390 px element capture from the built preview of 11-14 (fy4-7-L2-05), solution open.
+- 1,002 J agrees in the calculation and the table, sum 7,062 J renders; no KaTeX errors, page width 390 px.
+- 1280 px not re-opened (digits only).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

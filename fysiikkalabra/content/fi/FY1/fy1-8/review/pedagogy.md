@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c38ab2b621a84d36
+CONTENT-HASH: 6af944847e3f3efd
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-batch delta review: "sitä pitää verrata ennusteeseen" is correct Finnish and matches the prompt and criteria.
+- batch delta review: the note that 17 % is a calculator value used only for comparing with the limit is clear and keeps the worked example's conclusion; the other figures and text of stage seven stay consistent.

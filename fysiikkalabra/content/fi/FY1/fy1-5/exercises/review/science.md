@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 0c10337e9c99bdd1
+CONTENT-HASH: ecc39f07bd566df5
 
 ## Blocking
+(none)
 
 ## Polish
-- exercises.json (fy1-5-L2-09, option $10^{4}\,\text{s}$): the feedback names "auton vauhti otettu kävelyvauhdiksi". That error can be named, but students are unlikely to make it. A unit slip such as $5\,\text{km/h}$ read as $50$ would be likelier. Optional.
+(none)
 
 ## Checked
-- Both round-2 blocking findings are fixed. exercises.json:279: the $10^{7}$ feedback now gives $0{,}08\,\text{km/h}$. Recomputed: $180\,\text{km} : (7{,}776\cdot10^{6}\,\text{s} = 2160\,\text{h}) = 0{,}083\,\text{km/h}$.
-- exercises.json:299: the $5\,\text{m/s}$ reason no longer says it "johtaisi" to $10^{4}$. $18\,\text{km/h}$ gives $10\,\text{h} = 3{,}6\cdot10^{4}\,\text{s}$, which is 0,28 of 36 h, so "alle kolmasosa" is right. The clause "vaikka tulos sattuisi pyöristymään samaan kymmenpotenssiin" is right: mantissa 3,6 ≥ 3 gives $10^{5}$.
-- Recomputed reference: $t = s/v = 36\,\text{h} = 1{,}296\cdot10^{5}\,\text{s}$, so $10^{5}$. R1 holds (mantissa 1,3).
-- R2 holds: the extremes $6$ and $4\,\text{km/h}$ give $1{,}08\cdot10^{5}$ and $1{,}62\cdot10^{5}\,\text{s}$. The assert in answers.py runs and passes.
-- Every wrong option names a reasoning error and computes its result. $10^{3}$: ×60 instead of ×3600 gives $2160\,\text{s}$, and $10^{3}\,\text{s}$ would need $648\,\text{km/h}$. $10^{4}$: $50\,\text{km/h}$ gives $1{,}3\cdot10^{4}\,\text{s}$. $10^{7}$: ×3600×60 gives $7{,}8\cdot10^{6}\,\text{s}$.
-- Reasons: exactly one is correct. The unit argument ($\text{km}^2/\text{h}$) and the "÷ gives hours" feedback are right.
-- solutions.md L2-09: complete, solved symbolically before substituting. The walking-speed range $4\ldots6\,\text{km/h}$ is defensible, and the reasonableness check is a real check.
-- L1-08 and L1-09: in the diff, only the units became LaTeX.
-- The content hash is the same at the start and the end.
+- Delta review of the diff in the packet; every answer and mistake value it touches was recomputed from the task text.
+- Level 1: L1-03 (60; 375), L1-04 (45; 24), L1-07 (9,6; 15), L1-08 (2,5; 0,15 km/min) match, and each feedback names the right error.
+- Level 2: L2-01 (210; 756), L2-03 (2,4; 0,9; 1,515), L2-04 (1,7; 68,6), L2-06 (17; 33; 9), L2-07 (8,0; 10) match. In L2-06 the distance does triple (3 m to 9 m) while the position does not.
+- L3-01: 20,0 AU takes 7,90 a, the whole 60,0 AU 23,70 a. L3-02: 20,79 h one way, 41,6 h both ways.
+- L3-03 (cyclist changed to a runner): t = 4,5 · 40 : 3,0 = 60 s, s = 90 m; 4,5 m/s is a realistic running speed; task, solution and figure agree. Mistakes 60 m and 180 m are right.
+- L3-04: 40 m : 30 s = 1,33 m/s; mistakes 2 and 55 : 35 = 1,571; the new reason for two figures (35 s) is right.
+- L3-05: 300 m/s; 11 m : 0,030 s = 366,7.
+- L2-09: 36 h is exactly 1,5 days, so "puolitoista vuorokautta" is right; 1,3·10^5 s is of the order 10^5 s.
+- Hash the same at the start and the end.

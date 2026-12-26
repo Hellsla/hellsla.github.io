@@ -34,7 +34,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$
-**Vastaus:** $0{,}800\,\text{eV}$, kolme merkitsevää numeroa kuten vakioissa; aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella.
+**Vastaus:** $0{,}800\,\text{eV}$, kolme merkitsevää numeroa: aallonpituus $1550\,\text{nm}$ on annettu vähintään kolmella.
 **Järkevyys:** Aallonpituus on yli kaksi kertaa näkyvän punaisen valon aallonpituus, joten energia on alle puolet punaisen fotonin noin $1{,}9\,\text{eV}$:sta. Fotoni on infrapunaa, ja sen energia on pienempi kuin näkyvän valon alaraja $1{,}7\,\text{eV}$, kuten pitää.
 
 ## fy8-7-L1-03
@@ -181,7 +181,7 @@ E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}
 $$
 **Muunnokset:** $\lambda = 550\,\text{nm} = 550 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $E = \dfrac{1{,}0 \cdot 10^{19}}{2} \cdot \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5{,}0 \cdot 10^{18} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 1{,}8059\,\text{J}$
-**Vastaus:** vähintään $1{,}9\,\text{J}$, kaksi merkitsevää numeroa kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Raja $1{,}81\,\text{J}$ pyöristetään ylöspäin, koska pienempi energia ei riitä inversioon.
+**Vastaus:** vähintään $1{,}9\,\text{J}$, kaksi merkitsevää numeroa kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Raja $1{,}81\,\text{J}$ pyöristetään ylöspäin, koska pienempi energia, esimerkiksi $1{,}8\,\text{J}$, ei riitä inversioon.
 **Järkevyys:** Arvio on alaraja: todellisuudessa ionit purkautuvat jo pumppauksen aikana ja salamalampun valosta vain pieni osa absorboituu, joten lampun on tuotettava paljon enemmän energiaa. Tästä syystä kolmitasoinen rubiinilaser tarvitsee voimakkaan salamalampun. Yksi pumppausfotoni, $3{,}6 \cdot 10^{-19}\,\text{J}$ eli $2{,}25\,\text{eV}$, on vihreää valoa, kuten pitää.
 
 ## fy8-7-L3-02
@@ -316,8 +316,8 @@ c) $\Delta E = 2{,}5514\,\text{eV} - 2{,}0097\,\text{eV} = 0{,}5417\,\text{eV}$
 
 ## fy8-7-L2-06
 **Annettu:** diodien aallonpituudet ja tehot (taulukko): A $405\,\text{nm}$, $10\,\text{mW}$; B $520\,\text{nm}$, $6{,}0\,\text{mW}$; C $650\,\text{nm}$, $5{,}0\,\text{mW}$; D $980\,\text{nm}$, $4{,}0\,\text{mW}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
-**Kysytty:** suurimman ja pienimmän fotonivuon $\tfrac{N}{t}$ suhde
-**Periaate:** Jokaisen diodin fotonit ovat samanlaisia, joten teho on fotonien määrä sekunnissa kerrottuna fotonin energialla $\tfrac{hc}{\lambda}$. Fotonivuo riippuu siis sekä tehosta että aallonpituudesta.
+**Kysytty:** suurimman ja pienimmän fotonimäärän sekunnissa $\tfrac{N}{t}$ suhde
+**Periaate:** Jokaisen diodin fotonit ovat samanlaisia, joten teho on fotonien määrä sekunnissa kerrottuna fotonin energialla $\tfrac{hc}{\lambda}$. Fotonien määrä sekunnissa riippuu siis sekä tehosta että aallonpituudesta.
 **Kuvaajan lukeminen:** Taulukosta: diodien aallonpituudet kasvavat A:sta D:hen ja tehot pienenevät A:sta D:hen.
 **Kaava:** $$\begin{aligned} P &= \dfrac{N}{t} \cdot hf \\
 f &= \dfrac{c}{\lambda} \\
@@ -327,13 +327,13 @@ $$
 **Muunnokset:** $P = 10\,\text{mW} = 10 \cdot 10^{-3}\,\text{W}$ ja niin edelleen; $\lambda = 405\,\text{nm} = 405 \cdot 10^{-9}\,\text{m}$ ja niin edelleen.
 **Sijoitus:** a) $hc = 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}$. Diodi A: $\tfrac{N}{t} = \dfrac{10 \cdot 10^{-3}\,\text{W} \cdot 405 \cdot 10^{-9}\,\text{m}}{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}} = 2{,}039 \cdot 10^{16}\,\tfrac{1}{\text{s}}$. Samalla tavalla diodille B $1{,}571 \cdot 10^{16}\,\tfrac{1}{\text{s}}$, diodille C $1{,}636 \cdot 10^{16}\,\tfrac{1}{\text{s}}$ ja diodille D $1{,}973 \cdot 10^{16}\,\tfrac{1}{\text{s}}$.
 
-b) Järjestys fotonivuon mukaan on A, D, C, B, mutta tehon mukaan A, B, C, D. Diodi B on tehokkaampi kuin C ja D, mutta sen fotonit kantavat enemmän energiaa kuin C:n ja D:n fotonit, joten sama teho riittää vähemmälle määrälle fotoneja.
+b) Järjestys sekunnissa lähtevien fotonien määrän mukaan on A, D, C, B, mutta tehon mukaan A, B, C, D. Diodi B on tehokkaampi kuin C ja D, mutta sen fotonit kantavat enemmän energiaa kuin C:n ja D:n fotonit, joten sama teho riittää vähemmälle määrälle fotoneja.
 
-c) Suurin fotonivuo on diodilla A ja pienin diodilla B, joten suhde on $\dfrac{2{,}039 \cdot 10^{16}\,\tfrac{1}{\text{s}}}{1{,}571 \cdot 10^{16}\,\tfrac{1}{\text{s}}} = 1{,}298$
+c) Eniten fotoneja sekunnissa lähettää diodi A ja vähiten diodi B, joten suhde on $\dfrac{2{,}039 \cdot 10^{16}\,\tfrac{1}{\text{s}}}{1{,}571 \cdot 10^{16}\,\tfrac{1}{\text{s}}} = 1{,}298$
 
-**Vastaus:** $1{,}3$, eli diodin A fotonivuo on noin $1{,}3$-kertainen diodin B fotonivuoon verrattuna; kaksi merkitsevää numeroa kuten tehojen $6{,}0$, $5{,}0$ ja $4{,}0\,\text{mW}$ arvoissa.
+**Vastaus:** $1{,}3$, eli diodi A lähettää sekunnissa noin $1{,}3$-kertaisen määrän fotoneja diodiin B verrattuna; kaksi merkitsevää numeroa kuten tehojen $6{,}0$, $5{,}0$ ja $4{,}0\,\text{mW}$ arvoissa.
 
-**Järkevyys:** Suhde on yli yksi, koska A on suurimman fotonivuon diodi. Tehojen suhde on $\tfrac{10}{6{,}0} = 1{,}67$ ja aallonpituuksien suhde $\tfrac{405}{520} = 0{,}779$, ja $1{,}67 \cdot 0{,}779 = 1{,}3$, kuten pitää. Yksikkö kumoutuu, joten tulos on pelkkä luku.
+**Järkevyys:** Suhde on yli yksi, koska A lähettää eniten fotoneja sekunnissa. Tehojen suhde on $\tfrac{10}{6{,}0} = 1{,}67$ ja aallonpituuksien suhde $\tfrac{405}{520} = 0{,}779$, ja $1{,}67 \cdot 0{,}779 = 1{,}3$, kuten pitää. Yksikkö kumoutuu, joten tulos on pelkkä luku.
 
 ## fy8-7-L2-07
 **Kysytty:** mikä oppilaan päättelyssä on virheellistä
@@ -365,8 +365,8 @@ b) $\eta_\text{q} = \dfrac{8{,}080 \cdot 10^{19}\,\tfrac{1}{\text{s}}}{9{,}826 \
 
 c) Lämpöteho on $20{,}0\,\text{W} - 15{,}0\,\text{W} = 5{,}0\,\text{W}$. Fotonin energiaero on $$
 \begin{aligned}
-\dfrac{hc}{\lambda_\text{p}} - \dfrac{hc}{\lambda_\text{L}} &= 2{,}0354 \cdot 10^{-19}\,\text{J} \\
-&- 1{,}8566 \cdot 10^{-19}\,\text{J} \\
+\dfrac{hc}{\lambda_\text{p}} - \dfrac{hc}{\lambda_\text{L}} &= 2{,}0353 \cdot 10^{-19}\,\text{J} \\
+&- 1{,}8565 \cdot 10^{-19}\,\text{J} \\
 &= 1{,}788 \cdot 10^{-20}\,\text{J}
 \end{aligned}
 $$, joten pakollinen osa on $$
@@ -407,7 +407,7 @@ d) Neodyymilaserissa alempi lasertaso tyhjenee heti, joten inversio syntyy jo pi
 
 Kynnyksellä vahvistus on yhtä suuri kuin häviöt, ja kynnyksen yläpuolella lisäpumppaus muuttuu laservaloksi.
 
-**Vastaus:** $0{,}52$ laserfotonia lisäpumppausfotonia kohti, kaksi merkitsevää numeroa, koska sovituksen hajonta (toleranssi $6\,\%$) ei tue useampaa. Kynnysteho $25\,\text{mW}$ ja kulmakerroin $0{,}40$ eivät ole vastauslaatikkoon.
+**Vastaus:** $0{,}52$ laserfotonia lisäpumppausfotonia kohti, kaksi merkitsevää numeroa, koska pisteiden hajonnan vuoksi sovitetun suoran kulmakerroin tunnetaan vain noin kahden numeron tarkkuudella. Kynnysteho $25\,\text{mW}$ ja kulmakerroin $0{,}40$ eivät kuulu vastauslaatikkoon.
 
 **Järkevyys:** Luku on alle yksi, koska kukin pumppausfotoni tuottaa enintään yhden laserfotonin, joten arvo $0{,}52$ on mahdollinen. Kulmakertoimen enimmäisarvo olisi $\tfrac{808}{1064} = 0{,}76$, ja todellinen $0{,}40$ on sen alla; $0{,}52 \cdot 0{,}76 = 0{,}40$, kuten pitää.
 

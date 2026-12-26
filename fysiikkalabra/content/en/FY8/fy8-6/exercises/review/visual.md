@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3f49a6b0bbd26c03
+CONTENT-HASH: 76f13e17a8a72c61
 
 ## Blocking
 
 ## Polish
-- [Minor] task 6-13 solution, Reasonableness — "2.30 V − 27.3 : 61.5 V" puts the unit only after the divisor — write 27.3 mA : 61.5 mA/V (for science).
+- [Minor] task 6-16 (fy8-6-L2-08), Model answer — for science: $(6.38 \pm 0.34)$ is followed by the interval $6.04$–$6.71$, but the shown figures give $6.72$ as the upper limit — state that the limits come from unrounded values, or make them agree.
 
 ## Checked
-- Delta: the reworded Substitution sentence of task 6-13 (tolerance change is not visible) and the corrected points of the group-measurement graph.
-- Opened task 6-13 at 1280 px with its solution (preview page), and fy8-6/ryhma at 1280 and 360 px.
-- "Mean point of these five points" reads clearly; calculation rows aligned; graph points follow the six wavelengths; no clipping, KaTeX errors or horizontal overflow at 360 and 1280 px.
+- Delta: tasks 6-6, 6-9 and 6-16 at 390 px with options, feedback and solutions open (own captures of the built preview).
+- The new "in large numbers" wording and the threshold-model task text read clearly; maths renders, no clipping or horizontal overflow (page width 390).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

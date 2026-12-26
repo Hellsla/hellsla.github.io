@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49afe4218c1d6d44
+CONTENT-HASH: 468c81a63fedd000
 
 ## Blocking
 None.
@@ -11,4 +11,4 @@ None.
 - s2-d solution repeats the fuse point.
 
 ## Checked
-Read in selkeä suomi every task, rubric, solution, instruction and figures.json. Header framework as in the Finnish packet; answers.py and figures.py code identical to the Finnish one. No captures (none in this folder). Same physics and demand as the Finnish set, shorter sentences, key difficult words explained, clear instructions; independent application is kept.
+Previous PASS matched commit 1eda8571c5 exactly (hash recomputed there); judged the full diff since, the only change to the hashed texts in this folder, plus the task parts it touches. Unchanged tasks, figures and coverage carry the earlier full reading. No new captures. The removed intro sentence drops a general instruction; the reasonableness criterion remains visible in the rubric itself. Demand, rubrics and solutions are unchanged.

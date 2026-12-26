@@ -71,7 +71,7 @@
         {
           "text": "Positroni annihiloituu kahdeksi vastakkaiseksi fotoniksi, joiden yhdistävä jana kulkee lähteen kautta.",
           "correct": true,
-          "feedback": "Oikein: annihilaatiossa syntyy kaksi samanenergista fotonia vastakkaisiin suuntiin. Kun ilmaisin havaitsee ne yhtä aikaa, lähde on niiden yhdistävällä janalla, ja monen janan leikkauskohta paljastaa merkkiaineen paikan."
+          "feedback": "Oikein: annihilaatiossa syntyy kaksi samanenergista fotonia vastakkaisiin suuntiin. Kun ilmaisin havaitsee ne yhtä aikaa, lähde on niiden yhdistävällä janalla, ja monista janoista laskettu kuva paljastaa merkkiaineen paikan."
         }
       ]
     },

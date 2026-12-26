@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5e3c0817841d125f
+CONTENT-HASH: eb9766ae48eaa590
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 5e3c0817841d125f
 - none
 
 ## Checked
-- Delta. Own 390 px captures of the fi-easy preview built now: cards 2-7, 2-10, 2-12, 2-22; mistake feedback visible, KaTeX set, no clipping.
-- Script: every numeric exercise mistake value of the set typed in at 390 px; each showed its own feedback.
-- Other changed strings judged from the diff. Packet contact sheets not opened; unchanged page not re-reviewed.
+- Delta. Own 390 px crops of the built fi-easy preview, solutions opened: pellet boiler task text, unit-ranking solution (64,8 GJ), order-of-magnitude paragraph, tea and calorie checks, meal-energy chain, slope answer.
+- Other "≈" replacements judged from the diff. No page overflow, no KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

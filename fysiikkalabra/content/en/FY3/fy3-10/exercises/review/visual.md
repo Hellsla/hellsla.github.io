@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c0e8c9bc56dece84
+CONTENT-HASH: fec89d76dff534dc
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md fy3-10-L3-04: c) still subtracts from 5.318 mol while b) now shows 5.3183 mol — show the same digits.
 
 ## Checked
-- Delta: only the changed sentence in the task text of fy3-10-L2-10: "The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than 3, choose the next larger power of ten."
-- Opened en-fy3-10-L2-10-390.png and -1280.png: wrapping, maths typography and language are fine; no clipping.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L3-04, L3-05 whole cards; other changed paragraphs.
+- Exercise figures at 390 px: L2-04, L2-09 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

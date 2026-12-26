@@ -39,11 +39,11 @@ Tehdään kaksoisrakokoe niin heikolla valolla, että laitteessa on keskimääri
 ```pysahdy
 Aaltomallin mukaan yksittäinen osuma tulee tietyn kirkkaan raidan kohdalle todennäköisyydellä $0{,}040$. Montako osumaa tähän kohtaan odotetaan, kun osumia kertyy yhteensä $5000$? Entä kun osumia on $50\,000$? Kumpi tulos on suhteellisesti tasaisempi?
 ---
-Odotettu osumien määrä on todennäköisyys kertaa osumien määrä. Se on $0{,}040 \cdot 5000 = 200$ ja $0{,}040 \cdot 50\,000 = 2000$. Todellinen lukumäärä vaihtelee satunnaisesti. Vaihtelu on suunnilleen odotetun määrän neliöjuuri: $\sqrt{200} \approx 14$ ($7\,\%$ luvusta $200$) ja $\sqrt{2000} \approx 44$ ($2\,\%$ luvusta $2000$). Suuremmassa kokeessa osumien osuus on siis lähempänä $4\,\%$.
+Odotettu osumien määrä on todennäköisyys kertaa osumien määrä. Se on $0{,}040 \cdot 5000 = 200$ ja $0{,}040 \cdot 50\,000 = 2000$. Todellinen lukumäärä vaihtelee satunnaisesti. Vaihtelu on suunnilleen odotetun määrän neliöjuuri: $\sqrt{200} \approx 14$ ($7\,\%$ luvusta $200$) ja $\sqrt{2000} \approx 45$ ($2\,\%$ luvusta $2000$). Suuremmassa kokeessa osumien osuus on siis lähempänä $4\,\%$.
 ```
 
 ### Aalto kertoo todennäköisyyden
-Aaltomalli ei kerro, mihin yksittäinen fotoni tai elektroni osuu. Se kertoo todennäköisyyden, jolla kvantti havaitaan kussakin kohdassa. Missä aallon intensiteetti on suuri, osumia tulee paljon. Tummissa raidoissa osumia ei juuri tule. Kun vain toinen rako on auki, raidat katoavat. Kun molemmat raot ovat auki, tummiin raitoihin tulee vähemmän osumia kuin yhden raon kanssa. Toisen raon avaaminen siis vähentää osumia näissä kohdissa. Sitä ei voi selittää niin, että jokainen kvantti kulkisi pienen kuulan tavoin vain toisen raon kautta. Jos kokeessa mitataan, kumman raon kautta kukin kvantti kulkee, raitakuvio häviää. Silloin jakauma on kahden yhden raon kuvion summa.
+Aaltomalli ei kerro, mihin yksittäinen fotoni tai elektroni osuu. Se kertoo todennäköisyyden, jolla kvantti havaitaan kussakin kohdassa. Missä aallon intensiteetti on suuri, osumia tulee paljon. Tummissa raidoissa osumia ei juuri tule. Valolla kyse on sähkömagneettisen aallon intensiteetistä. Elektronia kuvaa aaltofunktio $\psi$. Todennäköisyyden antaa sen itseisarvon neliö $|\psi|^2$, ei aaltofunktio itse. Kun vain toinen rako on auki, raidat katoavat. Kun molemmat raot ovat auki, tummiin raitoihin tulee vähemmän osumia kuin yhden raon kanssa. Toisen raon avaaminen siis vähentää osumia näissä kohdissa. Sitä ei voi selittää niin, että jokainen kvantti kulkisi pienen kuulan tavoin vain toisen raon kautta. Jos kokeessa mitataan, kumman raon kautta kukin kvantti kulkee, raitakuvio häviää. Silloin jakauma on kahden yhden raon kuvion summa.
 
 <svg data-fig="patterns" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva kolmesta osumajakaumasta samalla varjostimella. Vasemmalla vain yksi rako on auki. Kuvassa on yksi leveä huippu ilman raitoja. Keskellä molemmat raot ovat auki. Kuvassa on raitakuvio. Sen tummissa kohdissa osumia ei juuri ole, vaikka yhden raon kuviossa niissä on paljon osumia. Oikealla molemmat raot ovat auki, mutta kulkureitti mitataan. Raidat katoavat, ja jakauma on kahden yhden raon kuvion summa. Pystyakselit näyttävät osumien määrän. Osumien kokonaismäärä on kaikissa kuvissa sama. Akseleilla ei ole lukuarvoja." style="max-width:100%;font-size:24px">
   <foreignObject x="16" y="21.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{yksi rako}$</div></foreignObject>
@@ -110,7 +110,7 @@ Fotonin A liikemäärä on kaksinkertainen. Kaavassa $p = \tfrac{h}{\lambda}$ aa
 ```
 
 ### Comptonin ilmiö
-Arthur Compton suuntasi vuonna 1923 röntgensäteilyä grafiittiin. Hän mittasi sironneen säteilyn aallonpituuden. Sironnut säteily on säteilyä, joka on muuttanut suuntaansa osuessaan aineeseen. Sironneen säteilyn aallonpituus oli pidempi kuin tulevan säteilyn. Ero kasvoi, kun sirontakulma kasvoi. Tätä kutsutaan **Comptonin ilmiöksi**. Aaltomalli ei selitä sitä. Aallon tahdissa värähtelevät elektronit säteilisivät samalla taajuudella kuin tuleva säteily. Fotonimallissa ilmiö on törmäys. Fotoni luovuttaa osan energiastaan ja liikemäärästään lähes vapaalle elektronille, ja elektroni lähtee liikkeelle. Energia säilyy:
+Arthur Compton suuntasi vuonna 1923 röntgensäteilyä grafiittiin. Hän mittasi sironneen säteilyn aallonpituuden. Sironnut säteily on säteilyä, joka on muuttanut suuntaansa osuessaan aineeseen. Sironneen säteilyn aallonpituus oli pidempi kuin tulevan säteilyn. Ero kasvoi, kun sirontakulma kasvoi. Tätä kutsutaan **Comptonin ilmiöksi**. Aaltomalli ei selitä sitä. Aallon tahdissa värähtelevät elektronit säteilisivät samalla taajuudella kuin tuleva säteily. Fotonimallissa ilmiö on törmäys. Fotoni luovuttaa osan energiastaan ja liikemäärästään lähes vapaalle elektronille. Mallissa elektroni on aluksi levossa. Törmäyksessä se lähtee liikkeelle. Energia säilyy:
 ```latex
 hf = hf' + E_\text{k}
 ```
@@ -133,7 +133,7 @@ Kaavassa $hf$ on tulevan fotonin energia, $hf'$ on sironneen fotonin energia ja 
 </svg>
 
 ### Fotonivirta
-Valon teho $P$ kertoo, kuinka paljon energiaa valo kuljettaa sekunnissa. Jokainen fotoni tuo energian $hf$. Siksi sekunnissa kulkevien fotonien lukumäärä on
+Valon teho $P$ kertoo, kuinka paljon energiaa valo kuljettaa sekunnissa. Oletetaan, että kaikilla fotoneilla on sama taajuus. Laserin valossa näin on likimain. Silloin jokainen fotoni tuo energian $hf$. Sekunnissa kulkevien fotonien lukumäärä keskimääräisellä teholla $P$ on
 ```latex
 \frac{N}{t} = \frac{P}{hf}
 ```

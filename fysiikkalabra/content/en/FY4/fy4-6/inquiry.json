@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "A box is on a plank whose slope you can change. You see a snapshot, a graph of the friction force and the free-body diagram of the box, to scale.",
-      "howto": "Adjust the angle $\\alpha$ of the plank with the slider. Choose the *Mass* and the *Surfaces*. The free-body diagram and the readings update at once. If the box slides, press *Start* to see the sliding, and *Reset* to return the box to the start. The graph marks the friction force at every angle you have tried. The box *Show the components of the weight* shows the components as dashed lines. *Speed* slows down or speeds up the motion without changing the readings.",
+      "howto": "Adjust the angle $\\alpha$ of the plank with the slider. Choose the *Mass* and the *Surfaces*. The free-body diagram and the readings update at once. If the box slides, press *Start* to see the sliding, and *Reset* to return the box to the start. The graph marks the friction force at every angle you have tried. The box *Show the components of the weight* shows the components as dashed lines. *Speed* changes only the pace of the animation: *fast* is real time, and *normal* is half as fast.",
       "model": "The values are model values calculated by the simulation. The box is at rest at first. It stays in place if the static friction needed is at most $\\mu_0 N$; otherwise it slides, and sliding friction $\\mu N$ acts on it. The coefficients of friction are model values: wood on wood $\\mu_0 = 0.50$ and $\\mu = 0.30$, plastic on wood $\\mu_0 = 0.30$ and $\\mu = 0.20$, rubber on wood $\\mu_0 = 0.80$ and $\\mu = 0.60$. Air drag is ignored. The blue arrow of the velocity is in the snapshot, not in the free-body diagram, because velocity is not a force.",
       "calc": "The components of the weight are $G_x = mg\\sin\\alpha$ down the slope and $G_y = mg\\cos\\alpha$ toward the surface, and $g = 9.81\\,\\text{m/s}^2$. In the direction perpendicular to the surface the box does not accelerate, so $N = mg\\cos\\alpha$. If $G_x \\le \\mu_0 N$, the box stays in place, the static friction is $F_\\mu = G_x$ and $a = 0$. Otherwise $F_\\mu = \\mu N$ and along the slope $G_x - F_\\mu = ma$, so $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$."
     },
@@ -234,6 +234,20 @@
       "min": 2
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Design your own experiment",
+      "prompt": "Investigate what the acceleration of a sliding box depends on. Choose one quantity to change yourself: the angle, the mass or the surfaces. Decide which values you keep the same and which three values you try. Make sure that the box slides in every trial. Record the accelerations in a table. What can you conclude about the effect of the quantity you chose, and what can you not conclude from this experiment? Also say whether the numbers are model values or measured results.",
+      "criteria": [
+        "The answer changes one quantity at a time and says which values are kept the same.",
+        "The answer chooses values so that the box slides in every trial and records three accelerations.",
+        "The answer says what can and cannot be concluded: the effect of the other quantities was not studied, and the numbers are values of the model."
+      ],
+      "model": "I change the angle and keep the mass ($2.0\\,\\text{kg}$) and the surfaces (wood on wood) the same. I choose the angles $30^\\circ$, $35^\\circ$ and $40^\\circ$, because the box only slides when the angle is at least $27^\\circ$.\n\n| $\\alpha$ | $30^\\circ$ | $35^\\circ$ | $40^\\circ$ |\n|---|---|---|---|\n| $a$ | $2.36\\,\\text{m/s}^2$ | $3.22\\,\\text{m/s}^2$ | $4.05\\,\\text{m/s}^2$ |\n\nThe acceleration grows as the angle grows. The equation of motion explains the result: $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$, and as the angle grows, $\\sin\\alpha$ grows and $\\cos\\alpha$ decreases.\n\nIf I change the mass at the angle $40^\\circ$, the acceleration is $4.05\\,\\text{m/s}^2$ with both $2.0\\,\\text{kg}$ and $4.0\\,\\text{kg}$. If I change the surfaces at the angle $40^\\circ$, the acceleration is $4.80\\,\\text{m/s}^2$ (plastic on wood), $4.05\\,\\text{m/s}^2$ (wood on wood) and $1.80\\,\\text{m/s}^2$ (rubber on wood): the larger the coefficient of sliding friction, the smaller the acceleration.\n\nFrom one experiment you can conclude only the effect of the quantity I changed. The numbers are values of the model. They do not show that a real box would slide exactly like this, because in the model the coefficient of friction is constant and there is no air resistance."
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -242,12 +256,12 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your measurements, explain why the box stays in place on a gentle plank but starts to slide on a steeper one, and why the mass does not affect the acceleration.",
+      "prompt": "Using your simulation readings, explain why the box stays in place on a gentle plank but starts to slide on a steeper one, and why the mass does not affect the acceleration.",
       "criteria": [
         "The answer says that at rest the static friction equals the component along the slope $G_x = mg\\sin\\alpha$ and grows with the angle.",
         "The answer says that the normal force $N = mg\\cos\\alpha$ and therefore the upper limit $\\mu_0 N$ of static friction decrease as the angle grows, and sliding starts when $G_x$ exceeds the upper limit.",
         "The answer says that both the component along the slope and the friction are proportional to the mass, so the mass cancels.",
-        "The answer uses the measurement results, for example the friction at two angles or the acceleration at two masses."
+        "The answer uses the simulation readings, for example the friction at two angles or the acceleration at two masses."
       ],
       "model": "At rest the static friction acting on the box equals the component $G_x = mg\\sin\\alpha$ that pulls it down the slope, so it grows with the angle: in the model values $3.4\\,\\text{N}$ at $10^\\circ$ and $8.6\\,\\text{N}$ at $26^\\circ$. At the same time the normal force $N = mg\\cos\\alpha$ decreases, and with it the upper limit $\\mu_0 N$ of static friction. When $G_x$ exceeds the upper limit, at about $27^\\circ$, the box starts to slide, and the friction drops to the sliding friction $\\mu N$, in the model values $5.2\\,\\text{N}$. Both $G_x$ and the friction are proportional to the mass, so the mass cancels, and at $35^\\circ$ the acceleration is $3.22\\,\\text{m/s}^2$ for all masses, which shows in the table of experiment 2. That the limiting angle does not depend on the mass follows from the condition $\\tan\\alpha_0 = \\mu_0$, which contains no mass; this was not measured."
     },
@@ -258,7 +272,7 @@
       "title": "Measurement with a spring balance",
       "optional": true,
       "source": "example",
-      "text": "Students pull a wooden block on a horizontal table with a spring balance, horizontally and at a constant velocity. They add weights on top of the block and record the reading of the balance.\n\n| $m$ (kg) | $0.50$ | $1.00$ | $1.50$ | $2.00$ |\n|---|---|---|---|---|\n| $F$ (N) | $1.7$ | $3.5$ | $5.1$ | $6.9$ |",
+      "text": "Students pull a wooden block on a horizontal table with a spring balance, horizontally and at a constant velocity. They add weights on top of the block and record the reading of the balance.\n\n| $m$ (kg), block and weights together | $0.50$ | $1.00$ | $1.50$ | $2.00$ |\n|---|---|---|---|---|\n| $F$ (N) | $1.7$ | $3.5$ | $5.1$ | $6.9$ |",
       "question": {
         "type": "numeric",
         "prompt": "Determine the coefficient of sliding friction $\\mu$ between the block and the table as the mean of the measurements.",
@@ -276,7 +290,7 @@
             "feedback": "You divided the force by the mass. The coefficient of friction is the ratio of the friction force to the *normal force*, and the normal force is $N = mg$ in newtons."
           }
         ],
-        "solution": "**Given:** the masses in the table $0.50$–$2.00\\,\\text{kg}$ and the balance readings $1.7$–$6.9\\,\\text{N}$; the block moves horizontally at a constant velocity; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the coefficient of sliding friction $\\mu$ (no unit)\n\n**Principle:** The block moves at a constant velocity, so the sum of the forces is zero: in the horizontal direction the force of the balance equals the sliding friction and in the vertical direction the normal force equals the weight. The sliding friction is $F_\\mu = \\mu N$.\n\n**Formula:** $F - \\mu N = 0$ and $N - mg = 0$, so $\\mu = \\dfrac{F}{mg}$\n\n**Conversions:** The masses are in kilograms and the forces in newtons, so no conversions are needed.\n\n**Substitution:** $\\mu_1 = \\dfrac{1.7\\,\\text{N}}{0.50\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2} = 0.347$, similarly $\\mu_2 = 0.357$, $\\mu_3 = 0.347$ and $\\mu_4 = 0.352$; the mean $$\\begin{aligned} &\\mu \\\\ &= (0.347 + 0.357 \\\\ &+ 0.347 + 0.352) : 4 \\\\ &= 0.350 \\end{aligned}$$\n\n**Answer:** $0.35$, two significant figures like the balance readings, for example $1.7\\,\\text{N}$.\n\n**Reasonableness:** All four ratios are close to each other, so the friction really is proportional to the normal force. When the mass becomes four times as great, the reading grows from $1.7\\,\\text{N}$ to $6.9\\,\\text{N}$, that is about four times as great. The coefficient of friction of wood on wood is typically $0.3$–$0.6$."
+        "solution": "**Given:** the masses in the table $0.50$–$2.00\\,\\text{kg}$ and the balance readings $1.7$–$6.9\\,\\text{N}$; the block moves horizontally at a constant velocity; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the coefficient of sliding friction $\\mu$ (no unit)\n\n**Principle:** The block moves at a constant velocity, so the sum of the forces is zero: in the horizontal direction the force of the balance equals the sliding friction and in the vertical direction the normal force equals the weight. The sliding friction is $F_\\mu = \\mu N$.\n\n**Free-body diagram:** The block and the weights on it are drawn as one rectangle, $x$ along the pull and $y$ upwards. The weight $\\overline{G}$ points down, the normal force $\\overline{N}$ up, the pull of the spring balance $\\overline{F}$ forwards and the sliding friction $\\overline{F}_\\mu$ backwards. The diagram shows the row $m = 1.00\\,\\text{kg}$.\n```voimakuvio\npinta 0\nG 9,81\nN 9,81\nF 3,5 oikea veto\nF_mu 3,5 vasen\na 0\n```\n\n**Formula:** $F - \\mu N = 0$ and $N - mg = 0$, so $\\mu = \\dfrac{F}{mg}$\n\n**Conversions:** The masses are in kilograms and the forces in newtons, so no conversions are needed.\n\n**Substitution:** $\\mu_1 = \\dfrac{1.7\\,\\text{N}}{0.50\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2} = 0.347$, similarly $\\mu_2 = 0.357$, $\\mu_3 = 0.347$ and $\\mu_4 = 0.352$; the mean $$\\begin{aligned} &\\mu \\\\ &= (0.347 + 0.357 \\\\ &+ 0.347 + 0.352) : 4 \\\\ &= 0.350 \\end{aligned}$$\n\n**Answer:** $0.35$, two significant figures like the balance readings, for example $1.7\\,\\text{N}$.\n\n**Reasonableness:** All four ratios are close to each other, so in these data the friction is approximately proportional to the normal force. When the mass becomes four times as great, the reading grows from $1.7\\,\\text{N}$ to $6.9\\,\\text{N}$, that is about four times as great. The coefficient of friction of wood on wood is typically $0.3$–$0.6$."
       }
     },
     {
@@ -294,7 +308,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What did you learn about the magnitude of static friction? Also return to the box at the start: from the condition $\\tan\\alpha_0 = \\mu_0$, deduce why an empty box and a box packed full start to slide at the same angle of the ramp.",
+      "prompt": "Compare your predictions with the simulation readings. What did you learn about the magnitude of static friction? Also return to the box at the start: from the condition $\\tan\\alpha_0 = \\mu_0$, deduce why an empty box and a box packed full start to slide at the same angle of the ramp.",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -482,10 +496,10 @@
         },
         {
           "key": "fbd_equations",
-          "detail": "$y$: $N - mg\\cos 20^\\circ = 0$ and $x$ up the slope: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, so $T \\approx 113\\,\\text{N}$."
+          "detail": "$y$: $N - mg\\cos 20^\\circ = 0$ and $x$ up the slope: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, so $T \\approx 1.1 \\cdot 10^2\\,\\text{N}$."
         }
       ],
-      "model": "The Earth, the slope and the rope act on the box. The weight $\\overline{G}$ points straight down from the center. The slope acts from the lower surface with two forces: the normal force $\\overline{N}$ points perpendicular to the surface, outward, and the sliding friction $\\overline{F}_\\mu$ down the slope, because the box slides up. The tension $\\overline{T}$ of the rope points up the slope. The box moves at a constant velocity, so the net force is zero. When $x$ points up the slope and $y$ out of the surface: $y$: $N - mg\\cos 20^\\circ = 0$, so $N = 20\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot\\cos 20^\\circ$ $\\approx 184\\,\\text{N}$ and $F_\\mu = \\mu N \\approx 46\\,\\text{N}$. $x$: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, so $$\\begin{aligned} &T = mg\\sin 20^\\circ \\\\ &+ \\mu mg\\cos 20^\\circ \\\\ &\\approx 67\\,\\text{N} + 46\\,\\text{N} \\\\ &\\approx 113\\,\\text{N} \\end{aligned}$$. The rope has to overcome both the component of the weight along the slope and the friction."
+      "model": "The Earth, the slope and the rope act on the box. The weight $\\overline{G}$ points straight down from the center. The slope acts from the lower surface with two forces: the normal force $\\overline{N}$ points perpendicular to the surface, outward, and the sliding friction $\\overline{F}_\\mu$ down the slope, because the box slides up. The tension $\\overline{T}$ of the rope points up the slope. The box moves at a constant velocity, so the net force is zero. When $x$ points up the slope and $y$ out of the surface: $y$: $N - mg\\cos 20^\\circ = 0$, so $N = 20\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot\\cos 20^\\circ$ $\\approx 184\\,\\text{N}$ and $F_\\mu = \\mu N \\approx 46\\,\\text{N}$. $x$: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, so $$\\begin{aligned} &T = mg\\sin 20^\\circ \\\\ &+ \\mu mg\\cos 20^\\circ \\\\ &\\approx 67\\,\\text{N} + 46\\,\\text{N} \\\\ &\\approx 1.1 \\cdot 10^2\\,\\text{N} \\end{aligned}$$. The rope has to overcome both the component of the weight along the slope and the friction."
     },
     {
       "id": "lahtolippu",

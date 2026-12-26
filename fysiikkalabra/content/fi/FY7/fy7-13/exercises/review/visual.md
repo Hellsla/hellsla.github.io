@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1615a6d2691e0df5
+CONTENT-HASH: 1c9644a77593961d
 
 ## Blocking
-- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta: fy7-13 (fi) open-exercises captures at 1280 px (montage 13-9 to 13-13): 13-10 order-of-magnitude feedback and solution legible, chains aligned.
-- Captures predate only the `$…$` wrapping of hidden feedback strings (stamp equals the HEAD hash; git diff shows nothing else).
-- Other feedback strings read in the packet diff: natural Finnish.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-13.html with the solutions open (changed steps only).
+- Cards: 13-13, 13-20 (figure), 13-25.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

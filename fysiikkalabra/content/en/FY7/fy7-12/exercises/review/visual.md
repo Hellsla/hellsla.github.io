@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a9808f15d3c38cf2
+CONTENT-HASH: ef94714fb315495c
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] lessons/FY7/fy7-12/figures.py `kuitu` (12-24) — the label $R+a$ lies across the inner core and cladding lines, which strike through the "+". Move it to the upper left of line OP's midpoint (anchor end).
-- [Minor] solutions.md 12-23, Answer — the prose starts in lower case ("the acceptance angle of fibre B …"). Capitalise it.
+- [Minor] solutions.md fy7-12-L3-04, delay ratios A, B, C (card 12-23) — the fractions no longer overlap, but the three rows stand very close — an aligned display block would give them more air.
 
 ## Checked
-- Delta only: 12-10, 12-21, 12-23 and 12-24 (changed numbers, texts, solutions and the bent-fibre figure with its English labels), every box open, at 390 and 1280 px, own captures of the current preview build.
-- Maths renders with decimal points, no KaTeX errors, no horizontal overflow in these tasks.
+- Round 2 delta on own renders of a fresh preview build (the packet's shots folder was absent), solutions open, 390 px: 12-7, 12-8, 12-18 (with graph), 12-19, 12-20, 12-23, 12-24 (with figure).
+- 1280 px: the 12-23 delay ratios and the start of the answer.
+- Previous Major (overlapping fractions) is resolved: digits are separate and readable at both widths.
+- Changed feedback answered at 390 px (12-19): renders cleanly; the other changed sentences read well; nothing clipped.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish n/a (English: 5) · accessibility 4

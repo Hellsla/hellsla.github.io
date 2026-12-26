@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d9707a8fe3ecf0e9
+CONTENT-HASH: c8bae7cad0d6174a
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md:272 (fy2-6-L3-01) — the page boxes "7,1 GW" and leaves the next paragraph starting "Eli noin 7 GW.", a fragment — begin it "Tulos on siis noin $7\,\text{GW}$."
 
 ## Checked
-- Delta diff of exercises.json: added mistake hints, hidden until that wrong value is typed, so not in the standard captures.
-- Own 390 px capture of 6-15 (new 2,2 TWh / solar text and table: wraps, no clipping).
-- open-exercises-L2-1280-8, -9 (solutions, choice feedback); contact-4.
+- Delta: own 390 px captures with solutions open: fy2-6-L1-07 (6-7), L2-06 (6-14, "opiskelija" consistent, table and chains fit), L3-01 (6-19); no overflow or KaTeX errors.
+- The L2-02 check, L3-04 wording judged from the diff (natural Finnish).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

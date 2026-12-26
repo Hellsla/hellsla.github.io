@@ -182,5 +182,17 @@
   "expected": 1,
   "tol": 0,
   "note": "with the four traces the curve labels do not overlap each other or anything else"
+ },
+ {
+  "expr": "(window.fy76bars||[]).join('/')==='43,138,62/232,89,12/201,42,42' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "energy bar colours: lost potential energy green, kinetic energy orange, internal energy red"
+ },
+ {
+  "expr": "(() => { const g=document.querySelector('svg[data-fig=\"energy\"]'); const n=(c)=>g.querySelectorAll('rect[fill=\"'+c+'\"]').length; return n('#2b8a3e')===2 && n('#e8590c')===1 && n('#c92a2a')===1 && n('#1971c2')===0 && n('#6b7480')===0 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "theory figure: E_p green, E_k orange, Q red"
  }
 ]

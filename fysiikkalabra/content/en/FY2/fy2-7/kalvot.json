@@ -208,7 +208,7 @@
      "f": false
     }
    ],
-   "notes": "In the loss share of electricity, electricity consumption is used as the energy sent.",
+   "notes": "In the loss share of electricity, electricity consumption, which also includes the losses, is used as the energy sent.",
    "pen": true
   },
   {
@@ -290,7 +290,7 @@
      "p": "**Heat store:** hot water in an insulated tank."
     },
     {
-     "p": "In every conversion part of the energy turns into thermal energy."
+     "p": "In real conversions part of the energy turns into thermal energy."
     }
    ],
    "right": [

@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d5b0fe46552c94e8
+CONTENT-HASH: f8f70579fcb12966
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-Own 390 px captures of the current preview/en page, answers, solutions and option feedback opened: fy6-11-L1-09 (longer task text). Clear and unclipped.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-11 L1-10.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

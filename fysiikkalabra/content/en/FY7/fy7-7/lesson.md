@@ -140,7 +140,7 @@ When a coil with $N$ turns and area $A$ rotates steadily in a uniform magnetic f
 sinusoidal alternating voltage as a function of time :: e = e_0 \sin(2\pi f t)
 e_0 = NBA \cdot 2\pi f
 ```
-where $\Phi$ is the magnetic flux through one turn ($\text{Wb}$), $e$ the instantaneous value of the voltage ($\text{V}$), $e_0$ the peak value of the voltage ($\text{V}$), $N$ the number of turns, $B$ the magnetic flux density ($\text{T}$), $A$ the area of the coil ($\text{m}^2$) and $f$ the rotation frequency ($\text{Hz}$). The frequency of the voltage is the same as the rotation frequency, and the period is $T = 1 : f$. The flux changes unevenly during the rotation, so $e$ is the instantaneous voltage: it is greatest when the flux is zero and changes fastest, and zero when the flux is at its greatest.
+where $\Phi$ is the magnetic flux through one turn ($\text{Wb}$), $e$ the instantaneous value of the voltage ($\text{V}$), $e_0$ the peak value of the voltage ($\text{V}$), $N$ the number of turns, $B$ the magnetic flux density ($\text{T}$), $A$ the area of the coil ($\text{m}^2$) and $f$ the rotation frequency ($\text{Hz}$). In this model with one pair of magnetic poles, the frequency of the voltage is the same as the rotation frequency, and the period is $T = 1 : f$. If the generator has $p$ pole pairs, the frequency of the voltage is $pf$. The flux changes unevenly during the rotation, so $e$ is the instantaneous voltage: it is greatest when the flux is zero and changes fastest, and zero when the flux is at its greatest.
 
 ```pysahdy
 The coil of a generator rotates steadily $20$ turns per second. What are the frequency and the period of the voltage produced?
@@ -261,7 +261,7 @@ Many think that the voltage is greatest when the most field lines pass through t
 ## Summary
 - In a generator a coil rotates in a magnetic field (or a magnet rotates inside a coil), and the flux through the coil, $\Phi = BA\cos(2\pi f t)$, varies continuously.
 - The induced voltage depends on the rate of change of the flux: it is zero when the flux is at its greatest, and greatest when the plane of the coil is parallel to the field and the flux is zero.
-- A sinusoidal alternating voltage $e = e_0 \sin(2\pi f t)$ arises, with peak value $e_0 = NBA \cdot 2\pi f$ and the same frequency as the rotation frequency.
+- A sinusoidal alternating voltage $e = e_0 \sin(2\pi f t)$ arises, with peak value $e_0 = NBA \cdot 2\pi f$ and, in the model with one pole pair, the same frequency as the rotation frequency.
 - The rms value of a sinusoidal alternating voltage is $U = U_0 : \sqrt{2}$ and $I = I_0 : \sqrt{2}$, and the average power of a resistive load is $P = UI$. The peak value of the mains voltage $230\,\text{V}$ is about $325\,\text{V}$ and its frequency is $50\,\text{Hz}$.
 - The rotor of a wind turbine turns the generator, and a frequency converter matches the voltage to the frequency of the grid.
 

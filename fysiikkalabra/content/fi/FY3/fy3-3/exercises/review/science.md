@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: fdc8dc07f60d3c78
+CONTENT-HASH: d7f777e5ac044f5c
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: three solution passages, the answers.py comment and the tolerance of fy3-3-L2-08 (0.08 to 0.05).
-- L2-08 recomputed: k = 0.275 kPa/°C, θ = 90.9 °C. 5 % is 86.4–95.4 °C, stated as 87–95 °C; readings of 102–103 kPa give 92.6–89.3 °C, inside.
-- The tolerance now rejects p ∝ θ in Celsius (97.6 °C), a real error the old one accepted.
-- 'Paine p₀ lämpötilassa 0 °C' replaces 'pystyakselin leikkauspiste': right, because the figure's vertical axis stands at −150 °C.
-- Cooling task: 10.1/5.8 = 1.74, 10.1/60.0 and 5.8/34.4 both 0.17; 'ei jäähdy sitä kylmemmäksi' is right.
-- All 19 numeric answers agree with answers.py within tolerance. Hash the same at the start and the end.
+- Full review of the set (exercises.json, solutions.md, answers.py, figure code).
+- All 19 numeric answers recomputed from the task texts: among them 101,55 kPa, 47,5 kPa, 90,9 °C, ratio 3,996, 1,74, 320,8 kPa, 127,05 °C, −126,6 °C, 145,5 °C; all inside tolerance.
+- L1-05: the ratio 2,00 with three figures is right, since both kelvin temperatures are known to a kelvin.
+- L1-10: the check is now done with plain numbers, so no kelvin difference is set equal to a Celsius temperature.
+- Conditions stated where used: rigid closed vessel, total pressure (not gauge) proportional to T, thin gas for the mean kinetic energy.
+- Multiple choice: exactly one correct option in each, every distractor wrong and its feedback right.
+- Systematic and random error, half range as a scatter estimate, and 'repeating does not remove a systematic error' follow the guardrails.
+- Figure extrapolation-points: only its description's wording changed; its five points give what L2-03 and L2-08 need and do not disclose the answers.
+- Hash the same at the start and the end.

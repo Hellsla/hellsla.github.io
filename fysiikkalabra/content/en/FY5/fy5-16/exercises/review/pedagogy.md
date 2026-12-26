@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d499830091e2707a
+CONTENT-HASH: 625866f9974e31b5
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the source task's description of the action values, the matching part c) answer, two answer sentences and figure descriptions.
-- Task text and model answer now agree on what "reached or exceeded" and "exceeded" require; part c) stays answerable.
-- The figure descriptions give the same data as the figures to a reader who cannot see them.
+- Delta only: the lower action value sentence in the level 3 source task (exercises.json), judged in the task text.
+- The sentence now separates informing (at the lower action value) from protectors and hearing tests (above it); it reads clearly and parallels the upper action value sentence that follows.
+- Parts a to d and the answer do not depend on the changed wording; the solutions do not contradict it.

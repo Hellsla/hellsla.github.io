@@ -124,7 +124,7 @@
         },
         {
           "text": "$10^{-5}\\,\\text{m}$",
-          "feedback": "Oikein: $\\lambda_\\text{max} = b : T$, eli $\\lambda_\\text{max} = b : T = 9{,}3 \\cdot 10^{-6}\\,\\text{m}$. Se on lähes $10^{-5}\\,\\text{m}$, infrapunaa.",
+          "feedback": "Oikein: $\\lambda_\\text{max} = b : T = 9{,}3 \\cdot 10^{-6}\\,\\text{m}$. Se on lähes $10^{-5}\\,\\text{m}$, infrapunaa.",
           "correct": true
         },
         {

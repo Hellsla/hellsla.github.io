@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 309f6aa93f5981d3
+CONTENT-HASH: 933ecd3fda426b86
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-13/inquiry.json:123 — "Testaa ennuste." although there are two predictions — "Testaa ensimmäinen ennuste."
-- content/fi/FY4/fy4-13/lesson.md:176 — the step from two equations to m2 g = (m1 + m2) a is not named — "Kuvioista luetaan kaksi liikeyhtälöä. Lasketaan ne puolittain yhteen, jolloin $T$ supistuu pois:"
-- content/fi/FY4/fy4-13/inquiry.json:361-369 (Etsi virhe) — wrong-option feedback goes on to give the right answer — end each after the repair and drop the "Virhe on ..." sentence.
+- content/fi/FY4/fy4-13/inquiry.json:375 — Kitkavoimavaihtoehdon palaute päättyy sääntöön ilman kehotusta jatkaa virheen etsimistä, toisin kuin kaksi muuta väärän vaihtoehdon palautetta. — Lisää: "Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn."
 
 ## Checked
-- Read in full: lesson.md, inquiry.json, exit ticket, sim spec (from the packet). Captures: contact sheets 2–3, lab, theory, two example shots, one check solution; not the exercise sheets. Packet captures predate the readout change.
-- Built page opened at 390 and 1280 px: the readout shows weights, tension, a, v and t but no net forces, in both situations; experiment answers must be calculated.
-- Prediction before investigation; experiment 1 varies only the cart mass and can refute both wrong options.
-- Force-diagram plan practised (error, draw, equations); the error figure has one error and its feedback names it; solutions draw before equations.
-- The opening question is answered after the predictions; checks and exit ticket test T versus weight and the third-law confusion.
-- Worked example staged; optional second prediction, experiment and data task keep the work to one lesson.
+- Diff: the three wrong options' feedback in "Etsi virhe" no longer names the wrong arrow, so the answer is not disclosed before the student picks it.
+- Each wrong option's feedback still repairs its own misconception (normal force and vertical acceleration, velocity as a force, friction against the stated assumption).
+- The added prompt (check each arrow's interaction) guides toward the error without giving it away.
+- The correct option's feedback is unchanged and explains tension against G2.
+- fbd "error" task: one error in the distractor diagram, named in the correct option's feedback.

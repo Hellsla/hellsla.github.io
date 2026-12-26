@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9ec892d07dc99ef6
+CONTENT-HASH: 912c159ac6f2df97
 
 ## Blocking
 
 ## Polish
+- solutions.md:332, fy8-3-L3-04 — 1,5111 · 1,602·10⁻¹⁹ J is 2,4208·10⁻¹⁹ J, not 2,4209 (written twice); the frequency 365,3 THz does not change.
 
 ## Checked
-- Delta review: the git diff since the last PASS is one added line, `"exact": true`, on the level 2 graph task whose answer is the count 3. The rest of the set stands on the earlier PASS and was not read again.
-- The answer is a whole number without a unit, so an exact check is right; the tolerance 0,02 never accepted another whole number, so no right answer is lost.
-- The change is the same as in the Finnish set.
-- The figure `levels-task` is unchanged; it was not looked at again.
-- Hash read once, after the last change of the set.
+- Round: 1. Delta only.
+- The threshold recomputed: 13,6 eV / 9 divided by h gives 365,35 THz. 365 THz is below it, so the added sentence "Taajuus 365 THz ei vielä riittäisi" is right, and 366 THz is the safe side for a smallest sufficient value.
+- The new figure description: levels −13,6; −3,40; −1,51; −0,85 eV and the two series right.
+- Hash the same at the start and at the end.

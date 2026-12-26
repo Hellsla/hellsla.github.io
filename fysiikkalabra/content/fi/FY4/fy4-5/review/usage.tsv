@@ -18,3 +18,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-18T12:48Z	fy4-5	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	1066378	30	6523	968217	91608	91884	15	1677	16		0.7823	transcript	05bd0fe04cdf
 2026-12-18T12:48Z	fy4-5	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	311414	16	2369	238098	70931	71265	7	1628	9		0.2487	transcript	8ee7f2e5ef96
 2026-12-18T12:48Z	fy4-5	FY4	orchestrator	orchestrate	claude-fable-5-2		session	1	37936783	248	121415	37432979	382141	456110	122	10112	147		23.0743	transcript	e5be01b6cdcc
+2026-12-26T02:35Z	fy4-5	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				1416579	32	9873	1282677	123997	130960	15	360	30		0.6653	transcript	1d17e93b65ac
+2026-12-26T02:35Z	fy4-5	FY4	science-reviewer	review	claude-opus-5-6				804384	14	8934	651210	144226	144917	7	121	12		1.0301	transcript	341d48260764
+2026-12-26T02:35Z	fy4-5	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	998292	24	8877	870577	118814	125671	11	88	19		0.5600	transcript	f76d8e583069
+2026-12-26T02:35Z	fy4-5	FY4	science-reviewer	review	claude-opus-5-6		batch/2	1	51620	4	728	17024	33864	37318	3	17	7		0.1873	transcript	b0001976f6f4
+2026-12-26T02:35Z	fy4-5	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6		batch/6	1	268033	6	2409	241578	24040	24177	16	178	37		0.1325	transcript	87844d38ae9b
+2026-12-26T02:35Z	fy4-5	FY4	science-reviewer	review	claude-opus-5-6				775362	14	10168	620103	145077	145902	7	195	13		1.0528	transcript	783347c6cf9b
+2026-12-26T02:35Z	fy4-5	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				844639	18	7231	727886	109504	116301	9	266	19		0.4917	transcript	c2ef592afb78
+2026-12-26T02:35Z	fy4-5	FY4	science-reviewer	review	claude-opus-5-6		full	1	1254898	24	13307	1106179	135388	136077	11	198	16		1.1644	transcript	496b372ce88e
+2026-12-26T02:35Z	fy4-5	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/17	1	34185	1	83	24393	9708	9925	6	7829	9		0.0300	transcript	b872859ce48f
+2026-12-26T02:35Z	fy4-5	FY4	orchestrator	orchestrate	claude-sonnet-5-6		session		250525286	1967	588105	247021784	2913430	363706	982	64715	1139		66.9431	transcript	12d9f4c66004

@@ -5,7 +5,7 @@
 **Formula:** Definition of efficiency $\eta = \dfrac{E_\text{a}}{E_\text{o}}$; the unknown $\eta$ is already alone, so no rearranging is needed
 **Conversions:** Not needed: both energies are in joules, so the units cancel. The result is converted to a percentage by substituting $1 = 100\,\%$.
 **Substitution:** $\eta = \dfrac{340\,\text{J}}{400\,\text{J}} = 0.85 = 0.85 \cdot 100\,\% = 85\,\%$
-**Answer:** $85\,\%$, two significant figures, because the energies were given to two figures.
+**Answer:** $85\,\%$. At least two digits of the energies $400\,\text{J}$ and $340\,\text{J}$ are taken as significant, so the answer is given to two figures.
 **Reasonableness:** The result is below $100\,\%$, as it should be for a motor, because part of the energy becomes heat in friction and in the windings. The losses are $400\,\text{J} - 340\,\text{J} = 60\,\text{J}$, that is, $60 : 400 = 15\,\%$, and $85\,\% + 15\,\% = 100\,\%$. The typical efficiency of an electric motor is about $90\,\%$, so the result fits.
 
 ## fy2-4-L1-02
@@ -144,9 +144,9 @@ Efficiency is at most $100\,\%$. In real devices it is usually below $100\,\%$, 
 **Principle:** Energy is conserved, so the energy taken by the device is divided into useful energy and losses. The losses are found by subtracting the useful energy from the energy taken.
 **Formula:** Conservation of energy $E_\text{o} = E_\text{a} + E_\text{h}$, so $E_\text{h} = E_\text{o} - E_\text{a}$
 **Conversions:** Not needed: both energies are in kilojoules.
-**Substitution:** $E_\text{h} = 36\,\text{kJ} - 27\,\text{kJ} = 9.0\,\text{kJ}$
-**Answer:** $9.0\,\text{kJ}$, two significant figures, as in the given energies.
-**Reasonableness:** The losses are $9.0 : 36 = 0.25 = 25\,\%$ of the energy taken, so the efficiency is $27 : 36 = 75\,\%$ and $75\,\% + 25\,\% = 100\,\%$. The losses are smaller than the energy taken, as they should be, and they are mostly heat.
+**Substitution:** $E_\text{h} = 36\,\text{kJ} - 27\,\text{kJ} = 9\,\text{kJ}$
+**Answer:** $9\,\text{kJ}$. In a subtraction the precision follows the decimal places, and both energies are given to the nearest kilojoule.
+**Reasonableness:** The losses are $9 : 36 = 0.25 = 25\,\%$ of the energy taken, so the efficiency is $27 : 36 = 75\,\%$ and $75\,\% + 25\,\% = 100\,\%$. The losses are smaller than the energy taken, as they should be, and they are mostly heat.
 
 ## fy2-4-L1-08
 **Given:** efficiency $\eta = 90\,\%$ and useful power (electrical power) $P_\text{a} = 180\,\text{kW}$
@@ -175,7 +175,7 @@ $$, that is, $10\,\%$ of the power taken.
 
 For the light power $2.7\,\text{W}$ the LED needs only $9.0\,\text{W}$, while a halogen lamp would need $2.7\,\text{W} : 0.070 = 39\,\text{W}$ to give the same light power, and $39 : 9.0 = 4.3$.
 
-Note that the fluorescent lamp gives the most light ($3.6\,\text{W}$), but it does not have the best efficiency: a large useful power does not mean a high efficiency.
+Note that the fluorescent lamp has the greatest light power ($3.6\,\text{W}$), but it does not have the best efficiency: a large useful power does not mean a high efficiency.
 
 ## fy2-4-L2-06
 **Given:** from the table, the electrical energy $E_\text{o}$ taken by the motor and the kinetic energy $E_\text{a}$ given by the motor as a function of time $t$; on the last row $t = 40\,\text{s}$, $E_\text{o} = 120\,\text{kJ}$ and $E_\text{a} = 95\,\text{kJ}$
@@ -280,7 +280,7 @@ Check: an efficiency of $167\,\%$ would be over $100\,\%$, and the correct resul
 **Formula:** Energy released in burning $E_\text{o} = Hm$; definition of efficiency $\eta = \dfrac{E_\text{a}}{E_\text{o}}$, already solved for the unknown
 **Conversions:** All energies are in megajoules, so no conversions are needed. As a percentage $\eta \cdot 100\,\%$.
 **Substitution:** $E_\text{o} = 40.6\,\dfrac{\text{MJ}}{\text{kg}} \cdot 2.5\,\text{kg} = 101.5\,\text{MJ}$ and $\eta = \dfrac{80\,\text{MJ}}{101.5\,\text{MJ}} = 0.788 = 78.8\,\%$
-**Answer:** The efficiency of the boiler is about $79\,\%$. The heating value $H = 40.6\,\text{MJ/kg}$ is from the MAFY table (heating values of fuels, light fuel oil); the task uses this MAFY value, and an answer within about $\pm 4\,\%$ is accepted.
+**Answer:** The efficiency of the boiler is about $79\,\%$. The heating value $H = 40.6\,\text{MJ/kg}$ is from the MAFY table (heating values of fuels, light fuel oil); the task uses this MAFY value.
 **Reasonableness:** The efficiency is below $100\,\%$, as it must be. A rough estimate: $40 \cdot 2.5 = 100\,\text{MJ}$ taken in, and $80 : 100 = 0.80$. The remaining $21\,\text{MJ}$ or so goes to losses, for example with the flue gases.
 
 ## fy2-4-L2-09

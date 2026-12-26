@@ -84,7 +84,7 @@ A **report** describes the investigation so that someone else can repeat it and 
 A conclusion is only as strong as the data. If the measurements agree with the prediction within the uncertainty, the hypothesis has gained support, but it has not been proved.
 
 ## Formula: Relative uncertainty and choosing the measuring range
-The uncertainty $\Delta t$ of a time measured by hand comes mainly from reaction time, and it is almost the same in a short and a long measurement. Here $\Delta t$ is the uncertainty of the time, as in the chapter *Measuring and the reliability of a measurement*, not a time interval as in the chapters on motion. The quality of a measurement is therefore described by the **relative uncertainty**, the uncertainty compared with the measured value. To keep it at most $\varepsilon_\text{max}$, the measured time must be at least
+The uncertainty $\Delta t$ of a time measured by hand comes mainly from reaction time, and it is almost the same in a short and a long measurement. Here $\Delta t$ is the uncertainty of the time, as in the chapter *Measuring and the reliability of a measurement*, not a time interval as in the chapters on motion. The quality of a measurement is therefore described by the **relative uncertainty**, the uncertainty compared with the measured value. It is given with the same number of significant figures as the uncertainty it is calculated from: one figure, or two if the first figure of the uncertainty is 1. To keep it at most $\varepsilon_\text{max}$, the measured time must be at least
 ```latex
 \begin{aligned}
 \varepsilon &= \frac{\Delta t}{t} \\
@@ -192,7 +192,7 @@ s_\text{min} &= v\, t_\text{min} \\
 
 <!-- vaihe -->
 
-**Reasonableness.** Over $1.7\,\text{m}$ the travel time of the car is about $1.7\,\text{m} : 0.42\,\text{m/s} \approx 4.05\,\text{s}$, so $\varepsilon = 0.2\,\text{s} : 4.05\,\text{s} \approx 4.9\,\%$, which is just within the limit. Over $0.50\,\text{m}$ the time would be only $1.2\,\text{s}$ and the uncertainty about $17\,\%$, which is why the short distance would be a poor choice.
+**Reasonableness.** Over $1.7\,\text{m}$ the travel time of the car is about $1.7\,\text{m} : 0.42\,\text{m/s} \approx 4.05\,\text{s}$, so $\varepsilon = 0.2\,\text{s} : 4.05\,\text{s} \approx 4.9\,\%$, which is just within the limit. Over $0.50\,\text{m}$ the time would be only $1.2\,\text{s}$ and the uncertainty about $17\,\%$ (calculator values, used for comparing with the limit), which is why the short distance would be a poor choice.
 
 ## Common misconception
 Many people think an investigation has failed if the measurement does not support the hypothesis. This is not so: if a measurement disproves the hypothesis, the investigator knows something they did not know before. A failed investigation is one from which nothing can be concluded, because the variables were not controlled or the measurements are too uncertain.

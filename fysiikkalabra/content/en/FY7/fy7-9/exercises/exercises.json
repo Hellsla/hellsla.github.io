@@ -124,7 +124,7 @@
         },
         {
           "text": "$10^{-5}\\,\\text{m}$",
-          "feedback": "Correct: $\\lambda_\\text{max} = b : T$, so $\\lambda_\\text{max} = b : T = 9.3 \\cdot 10^{-6}\\,\\text{m}$. It is close to $10^{-5}\\,\\text{m}$, infrared.",
+          "feedback": "Correct: $\\lambda_\\text{max} = b : T = 9.3 \\cdot 10^{-6}\\,\\text{m}$. It is close to $10^{-5}\\,\\text{m}$, infrared.",
           "correct": true
         },
         {

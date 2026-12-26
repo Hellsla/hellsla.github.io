@@ -92,7 +92,7 @@ Aallon energia ei vaikuta taipumisen voimakkuuteen. Myöskään raon leveys yksi
 **Kaava:** $$\begin{aligned} s &= vt \\ s &= 2d \\ d &= \dfrac{vt}{2} \\ D &= d_1 + d_2 \\ &= \dfrac{v(t_1 + t_2)}{2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeus on yksikössä m/s ja ajat sekunteina.
 **Sijoitus:** $D = \dfrac{343\,\text{m/s} \cdot (0{,}40\,\text{s} + 0{,}70\,\text{s})}{2} = \dfrac{343\,\text{m/s} \cdot 1{,}10\,\text{s}}{2} = 188{,}65\,\text{m}$
-**Vastaus:** $190\,\text{m}$ eli $1{,}9 \cdot 10^2\,\text{m}$, kaksi merkitsevää numeroa kuten viiveissä $0{,}40\,\text{s}$ ja $0{,}70\,\text{s}$.
+**Vastaus:** $190\,\text{m}$ eli $1{,}9 \cdot 10^2\,\text{m}$, kaksi merkitsevää numeroa kuten viiveissä $0{,}40\,\text{s}$ ja $0{,}70\,\text{s}$. Viiveiden summa on $1{,}10\,\text{s}$. Yhteenlaskun säännön mukaan vastauksessa voisi olla kolme numeroa ($189\,\text{m}$). Kaiun kuulumishetkeä ei kuitenkaan voi havaita niin tarkasti.
 **Järkevyys:** Seinät ovat $68{,}6\,\text{m}$:n ja $120\,\text{m}$:n päässä. Kauempi antaa myöhemmän kaiun, kuten pitää. Ilman puolitusta saisi noin $380\,\text{m}$. Se olisi äänen koko edestakainen matka eikä seinien väli.
 
 ## fy5-11-L2-04
@@ -120,7 +120,7 @@ v &= \frac{2 \cdot (80{,}0 - 20{,}0)\,\text{m}}{(0{,}507 - 0{,}157)\,\text{s}} \
 \end{aligned}
 $$
 **Vastaus:** $343\,\text{m/s}$, kolme merkitsevää numeroa kuten ajoissa.
-**Järkevyys:** Vakioviive on $t_0 = 0{,}157\,\text{s} - \tfrac{40{,}0\,\text{m}}{342{,}86\,\text{m/s}} \approx 0{,}040\,\text{s}$. Se on uskottava viive puhelimen äänentoistolle. Jos nopeus laskettaisiin yhdestä mittauksesta kaavalla $\tfrac{2d}{t}$, viimeisestä saataisiin $\tfrac{160\,\text{m}}{0{,}507\,\text{s}} \approx 316\,\text{m/s}$. Se on liian pieni, koska aika sisältää vakioviiveen. Välimittaus sopii malliin: $\tfrac{80{,}0\,\text{m}}{342{,}86\,\text{m/s}} + 0{,}040\,\text{s} = 0{,}273\,\text{s}$, kun mitattu aika on $0{,}274\,\text{s}$.
+**Järkevyys:** Vakioviive on $t_0 = 0{,}157\,\text{s} - \tfrac{40{,}0\,\text{m}}{342{,}86\,\text{m/s}} \approx 0{,}040\,\text{s}$. Se on uskottava viive puhelimen äänentoistolle. Jos nopeus laskettaisiin yhdestä mittauksesta kaavalla $\tfrac{2d}{t}$, viimeisestä saataisiin $\tfrac{160\,\text{m}}{0{,}507\,\text{s}} \approx 316\,\text{m/s}$. Se on liian pieni, koska aika sisältää vakioviiveen. Välimittaus sopii malliin: $\tfrac{80{,}0\,\text{m}}{342{,}86\,\text{m/s}} + 0{,}040\,\text{s} = 0{,}273\,\text{s}$, kun mitattu aika on $0{,}274\,\text{s}$. Kaikkiin neljään pisteeseen sovitettu suora antaa saman nopeuden $343\,\text{m/s}$. Siksi ensimmäinen ja viimeinen mittaus riittävät tässä.
 
 ## fy5-11-L2-06
 **Annettu:** taajuus $f = 12\,\text{Hz}$, nopeus $v = 0{,}216\,\text{m/s}$; rakoleveydet taulukossa, lähes suora keila raolla $b = 14{,}4\,\text{cm}$
@@ -136,10 +136,10 @@ $$
 \frac{b}{\lambda} &= \frac{14{,}4\,\text{cm}}{1{,}8\,\text{cm}} = 8{,}0
 \end{aligned}
 $$
-**Vastaus:** a) $\lambda = 1{,}8\,\text{cm}$. b) Rako on $8{,}0$ kertaa aallonpituuden levyinen, kaksi merkitsevää numeroa kuten taajuudessa ja nopeudessa. c) Aalto taipuu voimakkaasti, kun $\tfrac{b}{\lambda}$ on enintään noin $2$. Aalto taipuu vähän, kun suhde on selvästi suurempi.
-**Järkevyys:** Muiden rakojen suhteet ovat $\tfrac{b}{\lambda} = 0{,}5$; $1{,}0$; $2{,}0$ ja $4{,}0$. Aalto leviää joka suuntaan, kun $\tfrac{b}{\lambda} \leq 1$. Se taipuu selvästi, kun suhde on $2{,}0$. Se taipuu vain vähän, kun suhde on $4{,}0$ tai suurempi.
+**Vastaus:** a) $\lambda = 1{,}8\,\text{cm}$. b) Rako on $8{,}0$ kertaa aallonpituuden levyinen, kaksi merkitsevää numeroa kuten taajuudessa $12\,\text{Hz}$. c) Aalto taipuu voimakkaasti, kun $\tfrac{b}{\lambda}$ on enintään noin $2$. Aalto taipuu vähän, kun suhde on selvästi suurempi.
+**Järkevyys:** Muiden rakojen suhteet ovat $\tfrac{b}{\lambda} = 0{,}5$; $1{,}0$; $2{,}0$ ja $4{,}0$. Aalto leviää joka suuntaan, kun $\tfrac{b}{\lambda} = 0{,}5$. Kun $\tfrac{b}{\lambda} = 1{,}0$, se leviää laajalle mutta heikkenee sivuille. Se taipuu selvästi, kun suhde on $2{,}0$. Se taipuu vain vähän, kun suhde on $4{,}0$ tai suurempi.
 
-c) Suhteet $0{,}5$; $1{,}0$; $2{,}0$; $4{,}0$ ja $8{,}0$ vastaavat havaintoja ”joka suuntaan”, ”joka suuntaan”, ”leviää selvästi”, ”vähän taipumista” ja ”lähes suora keila”.
+c) Suhteet $0{,}5$; $1{,}0$; $2{,}0$; $4{,}0$ ja $8{,}0$ vastaavat havaintoja ”joka suuntaan”, ”leviää laajalle, heikkenee sivuille”, ”leviää selvästi”, ”vähän taipumista” ja ”lähes suora keila”.
 
 Taulukon havainnot noudattavat siis sääntöä: mitä leveämpi rako on aallonpituuteen verrattuna, sitä vähemmän aalto taipuu.
 
@@ -189,18 +189,20 @@ Symbaalin aallonpituus on $\lambda = \tfrac{343\,\text{m/s}}{5000\,\text{Hz}} \a
 **Sijoitus:** a) Syvyys on $d = \tfrac{1480\,\text{m/s} \cdot t}{2} = 740\,\text{m/s} \cdot t$. Syvyydet ovat
 $$
 \begin{aligned}
-d_{0} &= 740\,\text{m/s} \cdot 0{,}054\,\text{s} = 40{,}0\,\text{m} \\
-d_{20} &= 740\,\text{m/s} \cdot 0{,}060\,\text{s} = 44{,}4\,\text{m} \\
-d_{40} &= 740\,\text{m/s} \cdot 0{,}071\,\text{s} = 52{,}5\,\text{m} \\
-d_{60} &= 740\,\text{m/s} \cdot 0{,}090\,\text{s} = 66{,}6\,\text{m} \\
-d_{80} &= 740\,\text{m/s} \cdot 0{,}097\,\text{s} = 71{,}8\,\text{m} \\
-d_{100} &= 740\,\text{m/s} \cdot 0{,}085\,\text{s} = 62{,}9\,\text{m}
+d_{0} &= 740\,\text{m/s} \cdot 0{,}054\,\text{s} = 39{,}96\,\text{m} \\
+d_{20} &= 740\,\text{m/s} \cdot 0{,}060\,\text{s} = 44{,}40\,\text{m} \\
+d_{40} &= 740\,\text{m/s} \cdot 0{,}071\,\text{s} = 52{,}54\,\text{m} \\
+d_{60} &= 740\,\text{m/s} \cdot 0{,}090\,\text{s} = 66{,}60\,\text{m} \\
+d_{80} &= 740\,\text{m/s} \cdot 0{,}097\,\text{s} = 71{,}78\,\text{m} \\
+d_{100} &= 740\,\text{m/s} \cdot 0{,}085\,\text{s} = 62{,}90\,\text{m}
 \end{aligned}
 $$
+Viiveissä on kaksi merkitsevää numeroa. Siksi syvyydet ovat $40$, $44$, $53$, $67$, $72$ ja $63\,\text{m}$.
+
 b) Syvyyden muutokset pisteiden välillä ovat $4{,}4\,\text{m}$; $8{,}1\,\text{m}$; $14{,}1\,\text{m}$; $5{,}2\,\text{m}$ ja $-8{,}9\,\text{m}$. Suurin muutos on pisteiden $x = 40\,\text{m}$ ja $x = 60\,\text{m}$ välillä:
 $$
 \begin{aligned}
-\Delta d &= 66{,}6\,\text{m} - 52{,}5\,\text{m} \\
+\Delta d &= 66{,}60\,\text{m} - 52{,}54\,\text{m} \\
 &= 14{,}06\,\text{m} \\
 \theta &= \tan^{-1}\frac{14{,}06\,\text{m}}{20{,}0\,\text{m}} \\
 &= \tan^{-1} 0{,}703 = 35{,}1^\circ

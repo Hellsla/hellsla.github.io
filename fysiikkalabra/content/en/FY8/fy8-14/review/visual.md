@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bc68d2c8b2b3390b
+CONTENT-HASH: aa92c98addb78e1d
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] simulation at 360 px (not changed by this delta) — the y-axis tick "−15" overlaps the detector ring, its "1" drawn on the ring — move the image panel a little right or shrink the ring on narrow screens.
-- [Minor] figure sadehoito — for science: the beams are wider than the tumour, so they also overlap just around it, while the description says they intersect only at the tumour.
+- [Minor] lesson.md "Safety of patients and staff" — the paragraph is now about 138 words and dense on a phone — if wished, start a new paragraph before **Dose limits:**.
 
 ## Checked
-- Delta: radiotherapy picture with the narrower body outline (compared with the previous picture) and the simulation after the sim.js change.
-- Opened sade-1280, sade-360, sim-360 (with a crop) and sim-1280 (preview page, idle state).
-- All five sources are now outside the body; leader lines and dose labels are clear; no KaTeX errors or horizontal overflow.
+- Delta (wording only): the added reference-level sentence and "diagnostic reference levels" in the summary.
+- Own captures at 390 and 1280 px of the safety paragraph and the opened Tiivistelmä bullet: sentence rendered, no overflow, no KaTeX or page errors.
+- Packet capture theory-1280-5: surrounding layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

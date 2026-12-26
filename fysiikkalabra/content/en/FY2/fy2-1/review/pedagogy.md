@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bd4831cc9e64f634
+CONTENT-HASH: 58c31d7d3b10a593
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json exp-1 — the new correct choice is much longer than the three distractors, so length hints at it; shorten it or lengthen one distractor.
+- content/en/FY2/fy2-1/inquiry.json:277 — cites *Model assumptions*, but the box is "Assumptions of the model" (carried). — Use the box name.
+- content/en/FY2/fy2-1/inquiry.json:460 — "A skater slides down" although the lesson says skateboarder (carried). — "A skateboarder slides down".
 
 ## Checked
-- batch delta review: the reworded sum choice is clear and matches its feedback; "half-pipe with little friction" fits the numbers; approved figures (390 px captures of forms, torch, half-pipe bars, hero) are legible, colour backed by labels and hatching.
+- Delta only: the conclusion prompt now asks whether the numbers are model values or measurements.
+- Criterion 4 and the model answer already answer it, so the prompt now matches both.
+- Nothing is disclosed before commitment; no extra workload of note.
+- exp-2 is now `core`: the earlier finding is resolved.

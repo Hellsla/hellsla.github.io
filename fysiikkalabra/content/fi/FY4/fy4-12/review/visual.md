@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2cfd9f365489a94e
+CONTENT-HASH: 24c081b7a7d78ce1
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, root paragraph — "kaksi positiivista juurta voi olla kaksi kohtaamista" reads awkwardly — "kaksi positiivista juurta voi merkitä kahta kohtaamista".
-- [Minor] lesson.md, same paragraph — "yhtälö kirjoitetaan uudelleen auton pysähtymispaikalla" is stiff — "yhtälö kirjoitetaan uudelleen käyttäen auton paikkana pysähtymispaikkaa".
+- none
 
 ## Checked
-- batch delta review: fig 1–10, 12 and sim at 390, theory-1280 1–3, stage-selita-390-4; summary (collapsed) read from the diff.
+- batch delta review: contact-1, contact-2, sim-390, fig-row-1280; feedback wording read from the diff (sim change affects only simState).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

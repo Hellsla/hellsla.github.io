@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5acbc47e86e743f7
+CONTENT-HASH: ca3884cb0f3d69a2
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- open-exercises-L2-1280-4…8 and L3-1280-1…5: solutions, table, graph; nothing clipped.
-- The diff adds feedback and rewords the antisolar point sentence. Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 11-13, 11-17, 11-18, 11-19, 11-20; figures.json alt-text change read in the diff.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

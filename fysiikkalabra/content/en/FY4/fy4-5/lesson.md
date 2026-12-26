@@ -43,7 +43,7 @@ A free-body diagram is always drawn with the same eight steps. They are worth go
     - Air drag is drawn only when the situation and its assumptions call for it.
 4. **Name the forces.** Give each force its own symbol. Two similar forces are told apart with subscripts, for example $\overline{T}_1$ and $\overline{T}_2$.
 5. **Think about the magnitudes.** At rest and in uniform motion the net force is zero, so the arrows cancel each other. In accelerating motion the net force points in the direction of the acceleration, which is not always the direction of the velocity. Do not invent exact lengths if the data does not fix them.
-6. **Only forces.** Velocity, acceleration and displacement are not forces. If they are needed, they are drawn beside the object as thin arrows in different colours: in this course forces are red, velocity is blue and acceleration is orange. The net force is not one more force.
+6. **Only forces.** Velocity, acceleration and displacement are not forces. If they are needed, they are drawn beside the object as thin arrows labelled $\overline{v}$ and $\overline{a}$, in different colours: in this course forces are red, velocity is blue and acceleration is orange. The net force is not one more force.
 7. **Components are not new forces.** When a force is split into components, the components together replace the force in the calculation. They are drawn with a dashed line so that they are not mistaken for forces.
 8. **Equation of motion.** Only now are the axes chosen and Newton's second law written component by component from the forces and signs of the diagram.
 
@@ -73,7 +73,7 @@ A box stays at rest on a sloping hill. Does the normal force point straight up, 
 No. The normal force is perpendicular to the slope. The friction force pointing up along the slope holds the box in place.
 ```
 
-In a free-body diagram the object is always a simplified rectangle, and each force starts from its point of action: the weight from the centre, the normal force and friction from the contact surface, and the tension from where the rope is attached. The arrow of a pushing force may also end at the point where the push acts. In the situation diagram objects are drawn as they look, but in the free-body diagram only the rectangle and the forces are drawn.
+In a free-body diagram the object is always a simplified rectangle, and each force starts from its point of action: the weight from the centre of mass (the middle of the model rectangle), the normal force and friction from the contact surface, and the tension from where the rope is attached. The arrow of a pushing force may also end at the point where the push acts. In the situation diagram objects are drawn as they look, but in the free-body diagram only the rectangle and the forces are drawn.
 
 The marking instructions of the matriculation examinations give task-specific points for the free-body diagram. For example, in the spring 2025 helium-balloon task a missing, extra or wrongly directed force cost all the points of the diagram, and so did drawing velocity or acceleration as a force on the balloon. In the autumn 2025 examination a missing name cost one point. The exact scoring varies from task to task, but every examination requires the same things: all the forces, no invented forces, correct directions and unambiguous names.
 

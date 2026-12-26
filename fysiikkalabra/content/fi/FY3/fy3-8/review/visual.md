@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 728282d70336fd24
+CONTENT-HASH: 1b1fb52c63f92435
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: fig 1–4, 8–11 and sim at 390, theory-1280 1–3, stage-selita-390-4; summary and pause-box answer (collapsed) read from the diff.
+- batch delta review: sim-390, figures 1-4, 8-11 at 390 px, fig-row-1280, stage-tutki-390 (1-3); re-shot after the mid-review merge (sim, figures 2-4, fig-row, tutki-2 reopened; the model-answer chain split and the Tiivistelmä line judged from the diff); other changed text judged from the diff (captures match the hash).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

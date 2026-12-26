@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 66a254872a807024
+CONTENT-HASH: 8d0e735746d04f39
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-8/exercises/solutions.md:118 (L2-03, not in the diff) — "lämpötila nousee kolminkertaisesti" can be read as the temperature itself tripling; the temperature change is three times as large — write "lämpötilan muutos on kolminkertainen" (the English version is already corrected).
-- content/fi-easy/FY3/fy3-8/exercises/solutions.md:254 (L2-07, carried over, not in the diff) — the check uses 10,4 m while the answer is 10,5 m — use the unrounded limit 10,42 m.
+- solutions.md:254 (L2-07, not in the diff) — the check uses 10,4 m, just below the limit 10,42 m — use 10,42 m.
+- solutions.md:389 (L2-11, not in the diff) — the solution uses the limit √10 ≈ 3,2, while the task text and the correct option's feedback use 3. Same result (4,8); use one limit.
 
 ## Checked
-- Delta review: the changed lines were judged with their whole solutions and tasks; the other tasks stand on the previous PASS.
-- L2-02: γ ≈ 3α now has its condition (the same in every direction), as in the lesson brief; 36·10⁻⁶ · 2000 cm³ · 42 K = 3.024 cm³.
-- L3-01: even heating is the right condition for the hole to grow in the same proportion as the gear; 0.090 mm / (12·10⁻⁶ · 75.000 mm) = 100 K, T = 120 °C.
-- Captures not opened (text change). Hash the same at the start and the end.
+- Delta review: the one changed sentence, in L2-08 (my previous report called it L2-03 by mistake), with its task, options and whole solution.
+- 'lämpötilan muutos on kolminkertainen' is right: 30 K against 10 K; same wording as the Finnish set and the options' feedback.
+- L2-08 recomputed: 0,48 mm and 0,72 mm, ratio 0,5 · 3 = 1,5; one correct option.
+- answers.py: 21 numeric answers recomputed with my own formulas, no difference.
+- Captures not opened (wording change). Hash the same at the start and the end.

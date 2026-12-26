@@ -85,6 +85,8 @@ new p5((p) => {
       params: { co2: { input: sel.elt, unit: 'ppm' } },
       reset, step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
+    // an experiment's Alkutila sets the level only (adapter.set), so it also starts the temperature over; a change of level does not
+    document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.exp-start')) { T = T_NOW; ph = []; rings = []; } });
   };
 
   function reset() { sel.selected(INIT); selSp.selected('1'); T = T_NOW; ph = []; rings = []; }

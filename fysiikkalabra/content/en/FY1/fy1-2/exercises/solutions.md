@@ -180,7 +180,7 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 **Principle:** The picture is drawn to scale, so kilometres become pixels when divided by the diameter of the Moon. The ratio $N$ is the number of pixels divided by the width of one screen.
 **Formula:** $$\begin{aligned} N &= \dfrac{a}{D}\cdot\dfrac{1\,\text{px}}{W} \end{aligned}$$
 **Conversions:** The distance in kilometres: $a = 30.07\,\text{AU} = 30.07\cdot 1.496\cdot10^{8}\,\text{km} = 4.498\cdot10^{9}\,\text{km}$. Every $3474\,\text{km}$ is one pixel, so the number of pixels is $$\begin{aligned} &4.498\cdot10^{9}\,\text{km} : 3474\,\text{km} \\ &= 1.295\cdot10^{6} \end{aligned}$$.
-**Substitution:** $N = \dfrac{1.295\cdot10^{6}\,\text{px}}{1920\,\text{px}} = 674.4$
+**Substitution:** $N = \dfrac{1.2949\cdot10^{6}\,\text{px}}{1920\,\text{px}} = 674.4$
 **Answer:** about $674.4$ times, that is $674.4$ screen widths, four significant figures like the data $30.07\,\text{AU}$, $1.496\cdot10^{8}\,\text{km}$ and $3474\,\text{km}$; the screen width $1920\,\text{px}$ is an exact number and does not limit the precision.
 **Reasonableness:** Neptune is about 1.3 million pixels away, and 1.3 million divided by two thousand is about 650. The result is of the same order of magnitude. So the distance cannot be seen in the picture at a glance: it has to be scrolled through hundreds of screen widths.
 
@@ -312,7 +312,7 @@ Such small differences do not show in everyday measurements, but in the most pre
 
 **Estimate in your head.** $c \approx 3\cdot10^{8}\,\text{m/s}$ and $f \approx 3\cdot10^{9}\,\text{1/s}$ give $s \approx 10^{-1}\,\text{m}$.
 
-**More exact calculation.** $t = \tfrac{1}{f} = 3.125\cdot10^{-10}\,\text{s}$ and $s = \dfrac{2.998\cdot10^{8}\,\text{m/s}}{3.2\cdot10^{9}\,\text{1/s}}$, that is $s = 0.0937\,\text{m}$, so $9.4\cdot10^{-2}\,\text{m}$. The factor 9.4 is over 3, so the order of magnitude is $10^{-1}\,\text{m}$.
+**More exact calculation.** The boundary of an order of magnitude is about 3 (chapter *Physics as a science and the scales of the universe*). $t = \tfrac{1}{f} = 3.125\cdot10^{-10}\,\text{s}$ and $s = \dfrac{2.998\cdot10^{8}\,\text{m/s}}{3.2\cdot10^{9}\,\text{1/s}}$, that is $s = 0.0937\,\text{m}$, so $9.4\cdot10^{-2}\,\text{m}$. The factor 9.4 is over 3, so the order of magnitude is $10^{-1}\,\text{m}$.
 
 **Answer:** $10^{-1}\,\text{m}$.
 

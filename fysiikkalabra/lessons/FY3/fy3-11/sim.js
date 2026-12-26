@@ -94,6 +94,8 @@ new p5((p) => {
     });
   };
 
+  let onPiston = 1;                                             // weights drawn on the piston in the current frame
+
   p.draw = () => {
     const P = par(), speed = Number(sV.value());
     advance(Math.min(p.deltaTime, 100) / 1000 * speed, P);
@@ -130,7 +132,7 @@ new p5((p) => {
         : __(`nettotyo_tahan_asti`, {w: J(W)}));
     }
     readout.html(lines.join('<br>'));
-    window.simState = { paluu: sel.value(), Qin: P.Q, p1: P1, p2: P.p2, V1, V2: P.V2, phase, u, done: done ? 1 : 0, pending: done ? [] : ['Q1', 'Q2', 'W', 'eta'].concat(phase === 'alku' || phase === 'lammitys' ? ['dV', 'dU'] : []), V, p: pr,
+    window.simState = { paluu: sel.value(), Qin: P.Q, p1: P1, p2: P.p2, V1, V2: P.V2, phase, u, done: done ? 1 : 0, pending: done ? [] : ['Q1', 'Q2', 'W', 'eta'].concat(phase === 'alku' || phase === 'lammitys' ? ['dV', 'dU'] : []), V, p: pr, onPiston,
       dV: dVh, Q: Qh, dU, Wk, Q1, Q2, W, dUcycle: 1.5 * (pr * V - P1 * V1), areaWk: area.wk, areaNet: area.net, speed, labels };
     if (done) window.simState.eta = eta;                                // η only for a finished cycle, so no row can record an interim value
     window.simDebug = { finish: () => advance(1e6, par()), go, restart };
@@ -203,9 +205,11 @@ new p5((p) => {
       p.stroke(255, 255, 255, 120); p.strokeWeight(1); p.line(x0 + 1, gt - pist - 13, x0 + 7.5, gt - pist - 6.5); p.line(x1 - 1, gt - pist - 13, x1 - 7.5, gt - pist - 6.5);
     }
     // weights: lower block (p₂ in B, the whole p₁ in A) and the upper block (p₁ − p₂) that B moves between shelves
-    const hLow = (P.B ? P.p2 : P1) * bpk, hUp = (P1 - P.p2) * bpk, bw = 56;
+    const hLow = P.p2 * bpk, hUp = (P1 - P.p2) * bpk, bw = 56;
     const yLow = plat - 6 - hLow;
     block(cx, yLow, bw, hLow, [70, 75, 85]);
+    onPiston = 1;
+    if (!P.B) { block(cx, yLow - hUp, bw, hUp, [150, 110, 60]); onPiston = 2; }   // the same two weights, both riding the piston
     if (P.B) {
       const platHi = yb - P.V2 * pxl - pist - rod, yHi = platHi - 6 - hLow - hUp;          // upper block level at the top
       const platLo = yb - V1 * pxl - pist - rod, yLo = platLo - 6 - hLow - hUp;            // fresh block level at the bottom

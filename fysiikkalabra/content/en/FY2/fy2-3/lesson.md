@@ -33,7 +33,7 @@ Device A runs for $1\,\text{h}$ at $100\,\text{W}$ and device B for $1\,\text{mi
 Device A. Its energy is $100\,\text{W} \cdot 3600\,\text{s} = 360\,\text{kJ}$, while device B transforms only $2000\,\text{W} \cdot 60\,\text{s} = 120\,\text{kJ}$.
 ```
 
-<figure class="unit-photo"><img src="pics/fy2/offshore-wind-sunset.webp" alt="Four wind turbines at sea on the horizon against an orange sunset sky."><figcaption>Offshore wind turbines at sunset. A turbine's power tells how fast it produces electrical energy. The energy produced in a day also depends on how long and how strongly the wind blows.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy2/offshore-wind-sunset.webp" alt="Several wind turbines at sea on the horizon against an orange sunset sky."><figcaption>Offshore wind turbines at sunset. A turbine's power tells how fast it produces electrical energy. The energy produced in a day also depends on how long and how strongly the wind blows.</figcaption></figure>
 
 ## Formula: Power
 Power is the quotient of the energy transformed or transferred and the time it takes:
@@ -195,7 +195,7 @@ The table shows typical powers of household appliances, rounded from the typical
 
 Many appliances use energy even when they seem to be switched off. The standby power is typically from less than a watt to a few watts per appliance. This is small, but standby lasts all $8760\,\text{h}$ of the year.
 
-An electricity bill is the energy consumed times the unit price. In this chapter we use the round example price $20\,\text{c/kWh}$, that is $0.20\,\text{€/kWh}$. This is the order of magnitude of the total price of household electricity in 2025 (Statistics Finland 2025: about $18\,\text{c/kWh}$ as a total price, when energy, transmission and taxes are added together); the example price is rounded up. The real price varies with the contract and the time of year.
+The part of an electricity bill that depends on consumption is the energy consumed times the unit price. A bill usually also has basic fees, which do not depend on consumption, and in some contracts a power charge, which depends on the highest power used. In this chapter we use the round example price $20\,\text{c/kWh}$, that is $0.20\,\text{€/kWh}$. This is the order of magnitude of the total price of household electricity in 2025 (Statistics Finland 2025: about $18\,\text{c/kWh}$ as a total price, when energy, transmission and taxes are added together); the example price is rounded up. The real price varies with the contract and the time of year.
 
 ## Worked example
 The power of a television is $80\,\text{W}$, and it is on for $4.0\,\text{h}$ a day for $30\,\text{days}$. How much does watching television cost in a month when the price of electricity is $20\,\text{c/kWh}$?
@@ -260,5 +260,5 @@ Many people think that a high power means high energy consumption. Power only te
 ## Summary
 - Power tells how fast energy is transformed or transferred: $P = \tfrac{\Delta E}{\Delta t}$. The unit is the watt, $1\,\text{W} = 1\,\text{J/s}$.
 - At steady power $E = P\,t$ and $t = E : P$. In an energy–time graph the slope of the line is the power.
-- $$ \begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3.6\,\text{MJ} \end{aligned} $$. The kilowatt-hour is a unit of energy, and an electricity bill is the energy in kWh times the unit price.
+- $$ \begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3.6\,\text{MJ} \end{aligned} $$. The kilowatt-hour is a unit of energy, and the consumption-based part of an electricity bill is the energy in kWh times the unit price.
 - A high power for a short time and a low power for a long time can use the same amount of energy; standby consumes energy all the time.

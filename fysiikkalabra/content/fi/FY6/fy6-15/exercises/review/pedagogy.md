@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9240f101ac27c16a
+CONTENT-HASH: b34de39a9f4a9fef
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- fy6-15/exercises/solutions.md L3-02 - 'Raja on suuntaa antava' follows two limits, so it is unclear which is meant - 'Rajat ovat suuntaa antavia, ja joillakin ihmisillä ne ovat pienempiä.'
+- solutions.md, the solar-panel current task (Vastaus) — "kuten muissakin luvun laitteiden ... virroissa" justifies the figures by habit, not by the data — name the datum that limits them, "tehossa $800\,\text{W}$".
 
 ## Checked
-- Delta section of the packet read (previous report, diff, figure list); the whole packet for this language.
-- The added caveat in L3-02 keeps the conclusion that shoes are not protection and does not alter the answer.
-- No captures opened.
+- Delta: the other reworded answers and checks and "virtatiensä" are clear.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

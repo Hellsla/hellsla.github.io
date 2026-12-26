@@ -64,7 +64,7 @@
      "p": "**Spontaani emissio:** viritetty atomi lähettää fotonin itsestään satunnaiseen suuntaan."
     },
     {
-     "p": "**Stimuloitu emissio:** saapuva fotoni, $hf = E_2 - E_1$, saa viritetyn atomin lähettämään toisen fotonin, jolla on **sama energia, suunta ja vaihe**."
+     "p": "**Stimuloitu emissio:** saapuva fotoni, $hf = E_2 - E_1$, saa viritetyn atomin lähettämään toisen fotonin, jolla on **sama energia, suunta, polarisaatio ja vaihe**."
     }
    ],
    "right": [
@@ -469,7 +469,7 @@
      "f": false
     },
     {
-     "p": "Fotonit syntyvät **samassa siirtymässä**: lähes yksi väri.",
+     "p": "Fotonit syntyvät **samassa siirtymässä** ja sama valoaalto vahvistuu: lähes yksi väri.",
      "f": "b"
     },
     {

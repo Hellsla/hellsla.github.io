@@ -168,10 +168,12 @@ a vasen
 G 706,3
 F_v 706,3 ylös työntö @ala
 a 0
+v alas
 ---
 G 706,3
 F_v 353,2 ylös työntö @ala
 a alas
+v alas
 ```
 **Formula:** Before the change $\Sigma F = 0$, so $mg - F_\text{v} = 0$ and $F_\text{v} = mg$; after the change $F_\text{v}' = \tfrac{1}{2}mg$. Newton's second law $\Sigma F = ma$ with $\Sigma F = mg - F_\text{v}'$ gives $mg - F_\text{v}' = ma$ and $a = \dfrac{mg - \tfrac{1}{2}mg}{m} = \dfrac{g}{2}$
 **Conversions:** The mass cancels out, so no conversions are needed.
@@ -188,10 +190,12 @@ a alas
 G 1,962
 F_v 0,6 alas työntö @ylä
 a alas
+v ylös
 ---
 G 1,962
 F_v 0,6 ylös työntö @ala
 a alas
+v alas
 ```
 **Formula:** Newton's second law $\Sigma F = ma$, positive direction down. On the way up the weight and the air resistance both point down: $\Sigma F = G + F_\text{v} = mg + F_\text{v}$, so $mg + F_\text{v} = ma_1$ and $a_1 = g + \dfrac{F_\text{v}}{m}$. On the way down the air resistance points up: $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, so $mg - F_\text{v} = ma_2$ and $a_2 = g - \dfrac{F_\text{v}}{m}$. The difference is $\Delta a = a_1 - a_2 = \dfrac{2F_\text{v}}{m}$
 **Conversions:** The quantities are in SI units, so no conversions are needed.
@@ -275,7 +279,7 @@ a alas
 **Formula:** $a = \dfrac{v_2 - v_1}{t_2 - t_1}$. Newton's second law: $\Sigma F = ma$, and $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, so $mg - F_\text{v} = ma$ and $F_\text{v} = mg - ma = m(g - a)$
 **Conversions:** $m = 20.0\,\text{g} = 20.0 \cdot 10^{-3}\,\text{kg} = 0.0200\,\text{kg}$
 **Substitution:** $a = \dfrac{5.15\,\text{m/s} - 3.35\,\text{m/s}}{0.80\,\text{s} - 0.40\,\text{s}} = 4.50\,\text{m/s}^2$ and $$\begin{aligned} &F_\text{v} \\ &= 0.0200\,\text{kg}\cdot(9.81\,\text{m/s}^2 \\ &- 4.50\,\text{m/s}^2) \\ &= 0.0200\,\text{kg}\cdot 5.31\,\text{m/s}^2 \\ &= 0.1062\,\text{N} \end{aligned}$$
-**Answer:** $0.106\,\text{N}$ upward, three significant figures like the mass $20.0\,\text{g}$ and the speeds.
+**Answer:** $0.11\,\text{N}$ upward, two significant figures, because the slope is taken over a $0.40\,\text{s}$ interval.
 **Reasonableness:** The weight of the ball is $$\begin{aligned} &0.0200\,\text{kg}\cdot 9.81\,\text{m/s}^2 \\ &= 0.196\,\text{N} \end{aligned}$$, and the air resistance $0.106\,\text{N}$ is about half of it. The acceleration $4.50\,\text{m/s}^2$ is about half of the free-fall acceleration, as it should be. At the end of the table the speed is almost constant, $5.8\,\text{m/s}$, and then the air resistance is close to the weight $0.196\,\text{N}$.
 
 ## fy4-14-L2-06
@@ -322,7 +326,7 @@ v alas
 **Formula:** $a = \dfrac{v_2 - v_1}{t_2 - t_1}$. Newton's second law: $\Sigma F = ma$, and $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, so $mg - F_\text{v} = ma$ and $F_\text{v} = mg - ma = m(g - a)$. At the end $a = 0$, so $\Sigma F = 0$ and $F_\text{v} = mg$.
 **Conversions:** The speeds are in $\text{m/s}$, the times in seconds and the mass in kilograms, so no conversions are needed.
 **Substitution:** a) $a = \dfrac{15.5\,\text{m/s} - 33.0\,\text{m/s}}{1.5\,\text{s} - 0.5\,\text{s}} = -17.5\,\text{m/s}^2$ and $$\begin{aligned} &F_\text{v} \\ &= 82.0\,\text{kg}\cdot(9.81\,\text{m/s}^2 \\ &+ 17.5\,\text{m/s}^2) \\ &= 82.0\,\text{kg}\cdot 27.31\,\text{m/s}^2 \\ &= 2239.42\,\text{N} \end{aligned}$$. b) $mg = 82.0\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 804.42\,\text{N}$, so $F_\text{v} : mg = 2239.42\,\text{N} : 804.42\,\text{N} = 2.78$. c) $F_\text{v} = mg = 804.42\,\text{N}$.
-**Answer:** a) $2240\,\text{N}$ upward, three significant figures like the mass $82.0\,\text{kg}$. b) The air resistance is about $2.8$ times the weight. The net force $\Sigma F = mg - F_\text{v} = -1435\,\text{N}$ points up, because the acceleration is up. The skydiver does not rise, because the net force only decreases the downward speed: the speed is positive downward at every point of the table. c) The air resistance is about $804\,\text{N}$, the size of the weight. The speed stays constant, because the weight and the air resistance cancel each other and the net force is zero.
+**Answer:** a) $2.2 \cdot 10^3\,\text{N}$ upward, two significant figures, because the acceleration comes from a $1.0\,\text{s}$ interval. b) The air resistance is about $2.8$ times the weight $804\,\text{N}$. The net force $\Sigma F = mg - F_\text{v} = -1435\,\text{N}$ points up, because the acceleration is up. The skydiver does not rise, because the net force only decreases the downward speed: the speed is positive downward at every point of the table. c) The air resistance is about $804\,\text{N}$, the size of the weight. The speed stays constant, because the weight and the air resistance cancel each other and the net force is zero.
 **Reasonableness:** The air resistance is about three times the weight, so the net force is about two weights upward and the acceleration is about $2g \approx 20\,\text{m/s}^2$. The calculated $17.5\,\text{m/s}^2$ is close to this. As the speed decreases, the air resistance decreases, the acceleration approaches zero and the speed levels off, as the end of the table shows.
 
 ## fy4-14-L3-05
@@ -359,7 +363,7 @@ $$\begin{aligned} &G = mg \\ &= 0.270\,\text{kg} \cdot 9.81\,\text{m/s}^2 \end{a
 ## fy4-14-L2-08
 **Given:** $m = 75.0\,\text{kg}$; from the graph the points $(6.0\,\text{s};\, 40.4\,\text{m/s})$ and $(10.0\,\text{s};\, 46.4\,\text{m/s})$; $g = 9.81\,\text{m/s}^2$; positive direction down
 **Find:** a) the air resistance $F_\text{v}$ at the moment $t = 8.0\,\text{s}$ in $\text{N}$; b) the air resistance as a percentage of the weight, and the value the speed approaches and the air resistance then
-**Principle:** The acceleration is the slope of the $(t,v)$ graph.
+**Principle:** The acceleration is the slope of the $(t,v)$ graph. The points $6.0\,\text{s}$ and $10.0\,\text{s}$ are equally far on either side of that moment, so the average acceleration between them is an estimate of the acceleration at that moment.
 
 The points on either side of the moment $8.0\,\text{s}$ give the average acceleration over that interval, which is a good estimate of the acceleration at the middle of the interval because the curve is almost straight there.
 
@@ -375,8 +379,8 @@ v alas
 **Formula:** $a = \dfrac{v_2 - v_1}{t_2 - t_1}$. Newton's second law: $\Sigma F = ma$, and $\Sigma F = G - F_\text{v} = mg - F_\text{v}$, so $mg - F_\text{v} = ma$ and $F_\text{v} = mg - ma = m(g - a)$
 **Conversions:** The speeds are in $\text{m/s}$, the times in seconds and the mass in kilograms, so no conversions are needed.
 **Substitution:** a) $a = \dfrac{46.4\,\text{m/s} - 40.4\,\text{m/s}}{10.0\,\text{s} - 6.0\,\text{s}} = 1.50\,\text{m/s}^2$ and $$\begin{aligned} &F_\text{v} \\ &= 75.0\,\text{kg} \cdot (9.81\,\text{m/s}^2 \\ &- 1.50\,\text{m/s}^2) \\ &= 75.0\,\text{kg} \cdot 8.31\,\text{m/s}^2 \\ &= 623.25\,\text{N} \end{aligned}$$. b) The weight is $G = mg = 75.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 735.75\,\text{N}$, so $\dfrac{F_\text{v}}{G} = \dfrac{623.25\,\text{N}}{735.75\,\text{N}} = 0.847$
-**Answer:** a) $F_\text{v} \approx 623\,\text{N}$ upward, three significant figures like the mass $75.0\,\text{kg}$. b) The air resistance is about $85\,\%$ of the weight. The points of the graph level off near $48\,\text{m/s}$: over the last two seconds the speed increases by only $0.9\,\text{m/s}$. When the speed no longer changes, the acceleration is zero, so the net force is zero and the air resistance equals the weight, about $736\,\text{N}$.
-**Reasonableness:** The weight is about $736\,\text{N}$, and the air resistance $623\,\text{N}$ is smaller, as it must be while the skydiver is still accelerating downward.
+**Answer:** a) $F_\text{v} \approx 620\,\text{N}$ upward. The acceleration $1.5\,\text{m/s}^2$ read from the graph is a two-figure estimate, so the force is an estimate too. b) The air resistance is about $85\,\%$ of the weight. The points of the graph level off near $48\,\text{m/s}$: over the last two seconds the speed increases by only $0.9\,\text{m/s}$. When the speed no longer changes, the acceleration is zero, so the net force is zero and the air resistance equals the weight, about $736\,\text{N}$.
+**Reasonableness:** The weight is about $736\,\text{N}$, and the air resistance of about $620\,\text{N}$ is smaller, as it must be while the skydiver is still accelerating downward.
 
 The acceleration $1.5\,\text{m/s}^2$ is clearly smaller than $g$ but not yet zero, so the air resistance is a little smaller than the weight.
 

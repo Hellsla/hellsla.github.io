@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6ae4cd34f5979f28
+CONTENT-HASH: 2328b165ecb5d33f
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-5-L2-09 "Model answer" is still a bare sentence ("the steps are below"); optional.
+- [Minor] L2-03 wrong-answer feedback: the bare unit "m/s" is plain text; set $\text{m/s}$ as the L1 feedback now does.
+- [Minor] for science: card 5-17 feedback for Graph B says its axis shows the velocity, while the solution calls the same axis the speed; align.
 
 ## Checked
-- content/en/FY1/fy1-5/review/shots/fy1-5-open-exercises-L2-1280-8.png (task 5-18, options, feedback 0.08 km/h and the 5 m/s reason) and -9 (rest of reasons, solution, reasonableness). Hash matches at start.
-- Changed feedback is plain 2-4 line text at 664 px, so fits 360 px; KaTeX clean, upright units, no clipping. 180 km / 7.8e6 s is about 0.08 km/h and 10 h is under a third of 36 h, so the new numbers agree with the text.
-- Reasonableness line now reads "fits a 180 km walk without breaks or sleep": fixed.
+- Fixed: card 5-3 feedback now sets $s = vt$ as maths.
+- Renders with solutions open and feedback triggered: cards 5-3, 5-17, 5-22 (390, 360 for 5-22), 5-12, 5-21 (360), 5-16 (390).
+- No overflow or KaTeX errors at 360/390.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

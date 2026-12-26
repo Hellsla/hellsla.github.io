@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8fca09a1db39b033
+CONTENT-HASH: f67a95da12671f34
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- assets/sims/fy7/fy7-16/sim.js — the graph shows the whole $e_0(z)$ curve before anything is recorded — draw only visited points, or reveal the curve after Koe 1.
+- content/fi/FY7/fy7-16/inquiry.json (koe-1 intro) — the nested field lines at 3 mm are hard to count on a phone — ask to compare 10 mm and 20 mm.
 
 ## Checked
-Voltage-of-a-wireless-charger subsection moved into the core-idea section, words unchanged: it now follows the wireless-charging discussion, before the hob, uses only symbols it defines and points back to the generator chapter; the attenuation formula box stands alone. No inquiry answer newly disclosed. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
+- Diff: the added last sentence of johtopaatos-koko now asks for what its third criterion and model answer assess; the earlier mismatch is fixed.
+- The box opens only after Koe 2, so nothing is disclosed before the student acts.
+- The inference is within reach: Koe 2 (size at a fixed gap) together with Koe 1 (gap at a fixed size).
+- Finnish of the new sentence is correct; the added workload is one sentence in a non-core box.

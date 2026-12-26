@@ -12,12 +12,12 @@ Fysiikka on kokeellinen tiede. Fysikaalisia väitteitä arvioidaan havaintojen j
 <figure class="unit-photo"><img src="pics/fy1/ligo-scientists-laser-room.webp" alt="Kaksi suojapukuista tutkijaa seisoo valkoisessa puhdastilassa laserlaitteiston äärellä ja katsoo sitä mietteliäänä."><figcaption>Tutkijat tarkastelevat LIGO-gravitaatioaaltoilmaisimen laserlaitteistoa puhdastilassa Hanfordissa Yhdysvalloissa vuonna 2019.</figcaption></figure>
 
 ### Tutkimuskysymys ja hypoteesi
-Tutkimuskysymys on kysymys, johon mittaus voi vastata: "Miten leluauton kulkuaika riippuu ajomatkan pituudesta?" Kysymys "Mikä auto on paras?" ei kelpaa, koska sitä ei voi mitata.
+Tutkimuskysymys on kysymys, johon mittaus voi vastata: ”Miten leluauton kulkuaika riippuu ajomatkan pituudesta?” Kysymys ”Mikä auto on paras?” ei kelpaa, koska sitä ei voi mitata.
 
-**Hypoteesi** on perusteltu ja testattava ennuste, joka vastaa tutkimuskysymykseen. Esimerkiksi: "Auto liikkuu radalla vakionopeudella, joten sen kulkema matka on suoraan verrannollinen aikaan, $s = vt$." Hypoteesista pitää seurata jotain mitattavaa, joka voi osoittautua vääräksi. Ennuste "auto kulkee jotenkin" ei ole hypoteesi, koska mikään mittaus ei kumoa sitä.
+**Hypoteesi** on perusteltu ja testattava ennuste, joka vastaa tutkimuskysymykseen. Esimerkiksi: ”Auto liikkuu radalla vakionopeudella, joten sen kulkema matka on suoraan verrannollinen aikaan, $s = vt$.” Hypoteesista pitää seurata jotain mitattavaa, joka voi osoittautua vääräksi. Ennuste ”auto kulkee jotenkin” ei ole hypoteesi, koska mikään mittaus ei kumoa sitä.
 
 ```pysahdy
-Ennuste on: "Jos matka kaksinkertaistuu, kulkuaika kaksinkertaistuu." Kelpaako se hypoteesiksi, ja miksi?
+Ennuste on: ”Jos matka kaksinkertaistuu, kulkuaika kaksinkertaistuu.” Kelpaako se hypoteesiksi, ja miksi?
 ---
 Kelpaa. Siitä seuraa mitattava asia, ja mittaus voi näyttää sen vääräksi, jos aika ei kaksinkertaistu.
 ```
@@ -62,7 +62,7 @@ Taustatietoa ilmiöstä ja menetelmistä hankitaan ennen suunnittelua lähdekrii
 Valitse mittausalue niin, että mitattava suure on selvästi suurempi kuin mittauksen epävarmuus (ks. kohta *Suhteellinen epävarmuus ja mittausalueen valinta*). Valitse useita arvoja tasavälein, koska yhdestä tai kahdesta pisteestä ei näe, ovatko pisteet suoralla.
 
 ### Mittauspöytäkirja
-**Mittauspöytäkirja** on kirjaus, joka tehdään kokeen aikana, ei muistista jälkikäteen. Siihen kirjataan tutkimuskysymys, päivämäärä, välineet ja niiden tarkkuus, vakioidut asiat, mittaukset taulukkona yksikköineen sekä havainnot, esimerkiksi "auto kääntyi sivuun".
+**Mittauspöytäkirja** on kirjaus, joka tehdään kokeen aikana, ei muistista jälkikäteen. Siihen kirjataan tutkimuskysymys, päivämäärä, välineet ja niiden tarkkuus, vakioidut asiat, mittaukset taulukkona yksikköineen sekä havainnot, esimerkiksi ”auto kääntyi sivuun”.
 
 Kirjaa lukemat sellaisenaan, jotta kirjaus pysyy objektiivisena eikä muutu omien odotusten mukaiseksi. Älä poista tai korjaa outoa mittausta kertomatta siitä: merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
 
@@ -84,7 +84,7 @@ Kirjaa lukemat sellaisenaan, jotta kirjaus pysyy objektiivisena eikä muutu omie
 Johtopäätös on vain niin vahva kuin aineisto. Jos mittaukset vastaavat ennustetta epävarmuuden rajoissa, hypoteesi on saanut tukea, mutta sitä ei ole todistettu.
 
 ## Kaava: Suhteellinen epävarmuus ja mittausalueen valinta
-Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta, ja se on lähes sama lyhyessä ja pitkässä mittauksessa. Tässä $\Delta t$ on ajan epävarmuus kuten luvussa *Mittaaminen ja mittauksen luotettavuus*, ei aikaväli kuten liikkeen luvuissa. Mittauksen laatua kuvaa siksi **suhteellinen epävarmuus**, epävarmuus suhteessa mitattuun arvoon. Jotta se ei ylitä arvoa $\varepsilon_\text{max}$, mitattavan ajan pitää olla vähintään
+Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta, ja se on lähes sama lyhyessä ja pitkässä mittauksessa. Tässä $\Delta t$ on ajan epävarmuus kuten luvussa *Mittaaminen ja mittauksen luotettavuus*, ei aikaväli kuten liikkeen luvuissa. Mittauksen laatua kuvaa siksi **suhteellinen epävarmuus**, epävarmuus suhteessa mitattuun arvoon. Se ilmoitetaan samalla merkitsevien numeroiden määrällä kuin epävarmuus, josta se lasketaan: yhdellä numerolla, tai kahdella, jos epävarmuuden ensimmäinen numero on 1. Jotta se ei ylitä arvoa $\varepsilon_\text{max}$, mitattavan ajan pitää olla vähintään
 ```latex
 \begin{aligned}
 \varepsilon &= \frac{\Delta t}{t} \\
@@ -192,7 +192,7 @@ s_\text{min} &= v\, t_\text{min} \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Matkalla $1{,}7\,\text{m}$ auton kulkuaika on noin $1{,}7\,\text{m} : 0{,}42\,\text{m/s} \approx 4{,}05\,\text{s}$, jolloin $\varepsilon = 0{,}2\,\text{s} : 4{,}05\,\text{s} \approx 4{,}9\,\%$ eli juuri ja juuri rajan sisällä. Matkalla $0{,}50\,\text{m}$ aika olisi vain $1{,}2\,\text{s}$ ja epävarmuus noin $17\,\%$, ja siksi lyhyt matka olisi huono valinta.
+**Järkevyys.** Matkalla $1{,}7\,\text{m}$ auton kulkuaika on noin $1{,}7\,\text{m} : 0{,}42\,\text{m/s} \approx 4{,}05\,\text{s}$, jolloin $\varepsilon = 0{,}2\,\text{s} : 4{,}05\,\text{s} \approx 4{,}9\,\%$ eli juuri ja juuri rajan sisällä. Matkalla $0{,}50\,\text{m}$ aika olisi vain $1{,}2\,\text{s}$ ja epävarmuus noin $17\,\%$ (laskimen arvoja, joita käytetään rajaan vertaamiseen), ja siksi lyhyt matka olisi huono valinta.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että tutkimus on epäonnistunut, jos mittaus ei tue hypoteesia. Näin ei ole: jos mittaus kumoaa hypoteesin, tutkija tietää jotakin, mitä hän ei aiemmin tiennyt. Epäonnistunut tutkimus on sellainen, josta ei voi päätellä mitään, koska muuttujia ei ole hallittu tai mittaukset ovat liian epävarmoja.

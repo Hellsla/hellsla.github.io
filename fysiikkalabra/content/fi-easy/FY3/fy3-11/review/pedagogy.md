@@ -1,22 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 25b9db7de7140e9e
+CONTENT-HASH: ad200f6805f6db5a
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-11/inquiry.json:185 — koe 2 (ennusteen 2 testi ja johtopäätöksen ehto) on suljetussa "Lisää tutkittavaa" -laatikossa ja näyttää valinnaiselta — lisää exp-2:lle "core": true.
-- lessons/FY3/fy3-11/sim.js:206 — tavassa A (myös kokeessa 1) kuvassa näkyy yksi punnus, vaikka teksti sanoo "Kaksi punnusta" — piirrä kaksi erottuvaa punnusta kummassakin tavassa.
-- content/fi-easy/FY3/fy3-11/lesson.md:67 — "Kiertoprosessien teoriaa ei tällä kurssilla käsitellä" sopii huonosti kierroskuvaan ja kokeeseen 2 — "Kiertoprosessia tutkitaan tässä vain yksinkertaisen esimerkin avulla."
-- content/fi-easy/FY3/fy3-11/lesson.md:108 — "Mistä loppu lämpö tulee?" — "Mistä loput lämmöstä tulevat?"
-- content/fi-easy/FY3/fy3-11/lesson.md:167 — kaavan nimi "suorituskyky" poikkeaa termistä — "lämpöpumpun lämpökerroin".
+- content/fi-easy/FY3/fy3-11/lesson.md:232 — 'ikiliikkujana' jää selittämättä. — 'ikiliikkujana eli koneena, joka tuottaisi energiaa tyhjästä'.
+- content/fi-easy/FY3/fy3-11/lesson.md:65 — 'Työaine' jää selittämättä. — 'Työaine eli turbiinissa kiertävä vesi ja höyry kiertää samaa rataa yhä uudelleen.'
 
 ## Checked
-- Full mode: lesson, inquiry and exit ticket in selkosuomi, read in full; exercises not judged.
-- Captures: contact sheets 1–5. Single full-size captures not opened.
-- Simulation run in Playwright on the Finnish preview only.
-- Selkosuomi: short sentences, terms match the glossary.
-- Opening question answered; learning path follows the prerequisites.
-- Prediction 2 is refuted by experiment 2; prediction 1 by the area and Q − ΔU.
-- No answer disclosed before commitment; option feedback repairs the misconceptions.
-- Figures legible at 390 px; worked example staged in seven steps.
+- Earlier blocking finding fixed: both figures, their aria-labels and captures label the gas's work W_k; Δs matches the text.
+- Changes since that report (Δs, 'kaasu tekee työtä', one decimal dropped, summary wording) read well.
+- Path from prerequisites to the opening question; slot goals met.
+- Predictions precede evidence; both experiments can refute wrong options; locked variables are sensible.
+- Simulation and experiment captures at 390 px: controls and readout understandable.
+- Feedback repairs misconceptions; explain criteria observable; exit ticket tests the core idea.
+- Worked example staged; workload fits one lesson.
+- Exercise set not judged (reviewed apart).

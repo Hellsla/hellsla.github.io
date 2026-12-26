@@ -141,7 +141,8 @@ def _dir_words(deg):
     deg %= 360
     for d, k in ((0, "right"), (90, "up"), (180, "left"), (270, "down"), (360, "right")):
         if abs(deg - d) < 1: return T(f"fbd.dir_{k}")
-    return T("fbd.dir_deg", deg=f"{round(deg)}")
+    acute = round(min(deg % 180, 180 - deg % 180))                            # from the horizontal, with the quadrant said
+    return T("fbd.dir_" + ("up" if deg < 180 else "down") + ("_right" if deg < 90 or deg > 270 else "_left"), deg=f"{acute}")
 
 
 SIDES = {"@ala": (0, -1), "@ylä": (0, 1), "@vasen": (-1, 0), "@oikea": (1, 0)}                                          # a face of the body, in its own frame
@@ -542,7 +543,7 @@ def draw(spec, fid, _frame=None):
             ys += [oy - 60, oy + 40]; xs += [ox - 40, ox + 60]
         d.draw()
         for j, (sym_, dir_, st) in enumerate(motion): d.motion(sym_, dir_, st, 56, lab=offs[len(offs) - len(motion) + j])
-        words.append((surf, [(k.replace("2", ""), sym, math.degrees(math.atan2(vec[1], vec[0]))) for sym, vec, _, _, k, _ in forces], b["a"], b["v"]))
+        words.append((surf, [(k.replace("2", ""), sym, math.degrees(math.atan2(vec[1], vec[0]))) for sym, vec, _, _, k, _ in forces], b["a"], b["v"], b["comps"] if b["axes"] is not None else [], b["axes"]))
     if split:                                                                      # said on the figure too, not only to a screen reader
         nx = (min(xs) + max(xs)) / 2; ny = max(ys) + 22
         note = r"\text{" + i18n.t("fbd.split_note") + "}"; half = (figlib.visible_len(note) * 18 * 0.52 + 8) / 2 + 4
@@ -560,20 +561,24 @@ def draw(spec, fid, _frame=None):
 def _plain(sym):
     """F_mu -> Fμ, T_1 -> T1: a symbol for a screen reader."""
     base, _, sub = SYMBOLS.get(sym, sym).partition("_")
-    return base + {"mu": "μ"}.get(sub, sub)
+    if sub in ("mu", "μ"): return base + "μ"
+    return base + (" " if len(sub) > 1 and sub.isalpha() else "") + sub       # "F noste", never "Fnoste"
 
 
 def describe(words, two, approx=False, split=False):
     """The figure's text alternative in the page language, from the spec."""
     T = i18n.t; out = [T("fbd.lead_two") if two else T("fbd.lead")] + ([T("fbd.approx")] if approx else []) + ([T("fbd.split")] if split else [])
-    for i, (surf, desc, a, v) in enumerate(words):
-        part = [T("fbd.body_n", n=i + 1)] if two else []
+    for i, (surf, desc, a, v, comps, axes) in enumerate(words):
+        part = []                                                                  # the phrases of one body, one sentence
         if surf not in (None, 0): part.append(T("fbd.slope", deg=f"{abs(round(surf))}"))
         for k, sym, deg in desc:
             part.append(T(f"fbd.kind_{k}", sym=_plain(sym), dir=_dir_words(deg)))
         if v not in (None, "0", "nolla", "none"): part.append(T("fbd.velocity", dir=_dir_words(along(v, surf))))
         if a not in (None, "0", "nolla", "none"): part.append(T("fbd.accel", dir=_dir_words(along(a, surf))))
-        out.append(" ".join(part))
+        if axes is not None: part.append(T("fbd.axes", dir=_dir_words(axes)))
+        part += [T("fbd.components", sym=_plain(sym)) for sym in comps]
+        said = "; ".join(part) + "."
+        out.append(T("fbd.body_n", n=i + 1) + " " + said if two else said[:1].upper() + said[1:])
     return " ".join(out)
 
 

@@ -16,7 +16,7 @@
 **Conversions:** The quantities are in SI units, so the energy comes out in joules; finally $1\,\text{kJ} = 1000\,\text{J}$.
 **Substitution:** $E_\text{p} = 1000\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 24.0\,\text{m} = 235\,440\,\text{J} \approx 235\,\text{kJ}$
 **Answer:** $235\,\text{kJ}$, three significant figures like the height difference $24.0\,\text{m}$.
-**Reasonableness:** The estimate $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ is close to the result. If hundreds of cubic metres fall every second, the power is hundreds of times $235\,\text{kW}$, that is tens or hundreds of megawatts, as in large hydropower plants.
+**Reasonableness:** The estimate $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ is close to the result. If hundreds of cubic metres fall every second, the power is hundreds of times $235\,\text{kW}$, that is tens of megawatts or even over a hundred megawatts, as in large hydropower plants.
 
 ## fy4-15-L1-03
 **Given:** power of the water flowing into the turbine $P_\text{o} = 50.0\,\text{MW}$, electric power $P_\text{a} = 46.0\,\text{MW}$
@@ -324,7 +324,7 @@ In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the 
 
 **Estimate in your head.** $v \approx 14\,\text{m/s}$ and $v^3 \approx 2700\,\text{m}^3/\text{s}^3$, so $P \approx 1.8\cdot10^{3}\,\text{W}$, about $10^{3}\,\text{W}$.
 
-**Closer calculation.** $$\begin{aligned} &P \\ &= 0.5 \cdot 1.29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13.9\,\text{m/s})^3 \\ &\approx 1.7\cdot10^{3}\,\text{W} \end{aligned}$$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\,\text{W}$.
+**Closer calculation.** $$\begin{aligned} &P \\ &= 0.5 \cdot 1.29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13.9\,\text{m/s})^3 \\ &\approx 1.7\cdot10^{3}\,\text{W} \end{aligned}$$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\,\text{W}$. The limit is about $3$ ($\sqrt{10} \approx 3.2$; see the FY1 chapter Physics as a science and the scales of the universe).
 
 **Answer:** $10^{3}\,\text{W}$. Reasoning: $P = \tfrac{1}{2}\rho A v^3$ and $50\,\text{km/h} = 13.9\,\text{m/s}$.
 

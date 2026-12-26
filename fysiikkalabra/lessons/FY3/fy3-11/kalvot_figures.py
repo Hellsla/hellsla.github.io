@@ -33,6 +33,7 @@ def _page(name):
 
 def _widen(svg, tex, width, shift=0, dy=0):
     """The label box holding `tex` made `width` units wide about its old centre (moved by shift, dy), so it stays on one line."""
+    tex = figlib.translate(tex)
     for m in re.finditer(r'<foreignObject x="([\d.]+)" y="([\d.]+)" width="([\d.]+)"((?:(?!</foreignObject>).)*)</foreignObject>', svg, re.S):
         if "$" + tex + "$" in m[4]:
             x, y, w = float(m[1]), float(m[2]), float(m[3])
@@ -43,11 +44,11 @@ def _widen(svg, tex, width, shift=0, dy=0):
 
 def piston_work():
     svg = _widen(_page("piston-work"), r"F = pA", 120)
-    return _widen(svg, r"W = F\,\Delta s = pA\,\Delta s = p\,\Delta V", 480)
+    return _widen(svg, r"W_\text{k} = F\,\Delta s = pA\,\Delta s = p\,\Delta V", 480)
 
 
 def pv_work():
-    return _widen(_page("pv-work"), r"W = p\,\Delta V", 150)
+    return _widen(_page("pv-work"), r"W_\text{k} = p\,\Delta V", 150)
 
 
 def title():

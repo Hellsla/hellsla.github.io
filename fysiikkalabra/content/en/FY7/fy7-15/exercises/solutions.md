@@ -208,8 +208,8 @@ In real series of measurements the points do not usually lie exactly on one line
 **Formula:** $$\begin{aligned} I &= I_0 \cos^2\theta \\ \cos^2\theta &= \frac{I}{I_0} \\ \theta &= \cos^{-1}\sqrt{\frac{I}{I_0}} \end{aligned}$$
 **Conversions:** Not needed: the share $40\,\% = 0.40$ is a ratio, and the angle comes out in degrees.
 **Substitution:** $\theta = \cos^{-1}\sqrt{0.40} = \cos^{-1} 0.6325 = 50.77^\circ$
-**Answer:** $50.8^\circ$, three significant figures like the angles of the measured points. About $51^\circ$ read from the curve is a good answer.
-**Reasonableness:** At $45^\circ$ the share is $0.50$ and at $60^\circ$ it is $0.25$, so the share $0.40$ must lie between these, closer to $45^\circ$. The result $50.8^\circ$ lies between them. Check: $\cos^2 50.8^\circ = 0.40$.
+**Answer:** $51^\circ$, two significant figures like the measured values and the share $40\,\%$. The check with Malus's law gives $50.8^\circ$.
+**Reasonableness:** At $45^\circ$ the share is $0.50$ and at $60^\circ$ it is $0.25$, so the share $0.40$ must lie between these, closer to $45^\circ$. The result $51^\circ$ lies between them. Check: $\cos^2 50.8^\circ = 0.40$.
 
 ## fy7-15-L2-07
 **Given:** refractive index of air $1.00$ and of ethanol $1.36$, the light comes from air; the student's result $36.3^\circ$

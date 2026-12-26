@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 99864ece67c5d46f
+CONTENT-HASH: 0883a56bb994ede1
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (L2-03) — the formula step ends in v = c sin α_r : n₂, but the substitution goes through n (carried over).
-- solutions.md (L3-05, answer) — 16.1 mm has three figures, though n₁ − n₂ = 0.09 limits the accuracy (carried over).
+- solutions.md:206 (L3-05, answer) — three figures are justified by the refractive indices, but the core diameter 1,0 mm has two — say that 16,1 mm is the limit calculated from the given values, or give the diameter as 1,00 mm.
 
 ## Checked
-- Scope: the delta only (two task texts, layout and wording of the L3-04 solution).
-- L3-04 recomputed: θ_max = 17.37° (B), 14.03° (A), 9.82° (C); delay numbers 0.0204, 0.0137, 0.0069.
-- L3-04: the task now says that the maximum is rounded down; 17.3° follows, and the key 17.04 with 2 % accepts 16.70-17.38°, so 17.4 is refused consistently with the text.
-- L3-05: R measured to the centre line agrees with sin α = (R − a) : (R + a); R_min = 0.50 · 2.89/0.09 = 16.06 mm.
-- Hash the same at the start and the end.
+- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
+- L3-05: 0.50 · 2.89 : 0.09 = 16.06 mm; a least allowed radius is rounded up, right.
+- L3-04: 17.37° rounded down to 17.3°; the difference 0.03 is small, so the result is sensitive: right.
+- L2-09: n₁ = 1.74 ± 0.02 gives 1.70–1.74 · 10⁵ km/s, so two figures are right; the tolerance 0.03 accepts 1.7 · 10⁵.
+- Travel time: 4.9 · 10⁻⁴ s, above √10, so 10⁻³ s; feedback and solution give the same boundary. Vacuum 3.3 · 10⁻⁴ s.

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 3faccb5c467d84eb
+CONTENT-HASH: 3fc376da4d08e817
 
 ## Blocking
 
 ## Polish
-- Ennuste 2, feedback of 'Ensimmäisen mittauspisteen kohdalle': '78,5 g - 16 g eli noin 61-63 g' reads oddly, since the difference is one number; e.g. '... eli noin 63 g, lähellä sovituksen arvoa 61 g'.
+- content/fi/FY1/fy1-4/inquiry.json:134,154,188 — the intros now say "kirjaa simulaation lukemat", but the button is still "Kirjaa mittaus" (shared lang file) — a student will find it; align the wording if the label is ever revised.
 
 ## Checked
-batch delta review: shortened options and their feedback are consistent; lesson.md change is teacher-approved text.
+- batch delta review: the three experiment intros stay clear (what to vary, record three times, include the smallest d); nothing disclosed; consistent with the commit order.

@@ -150,5 +150,11 @@
   "expected": 1,
   "tol": 0,
   "note": "the checkbox hides the earlier places and velocities"
+ },
+ {
+  "expr": "(async () => { const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const B=[...document.querySelectorAll('#sim-root button')]; const W=(ms)=>new Promise(r=>setTimeout(r,ms)); const run=async(r)=>{ I(R[0],r); await W(300); return window.simState.vPx/window.simState.v }; const a=await run(0.5), b=await run(1.0); return Math.abs(a-b)<0.01*b ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the velocity arrow is to scale at r = 0,5 as at r = 1,0 (no minimum length)"
  }
 ]

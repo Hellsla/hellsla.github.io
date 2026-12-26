@@ -68,7 +68,7 @@
         {
           "text": "Five times as far, because the average velocity is five times as large.",
           "correct": true,
-          "feedback": "The model's values support this: the positions are $1.0\\,\\text{m}$, $4.0\\,\\text{m}$ and $9.0\\,\\text{m}$, so the distances in the seconds are $1.0\\,\\text{m}$, $3.0\\,\\text{m}$ and $5.0\\,\\text{m}$. The average velocity in the third second, $5.0\\,\\text{m/s}$, is five times the average velocity in the first second, $1.0\\,\\text{m/s}$."
+          "feedback": "This is exactly what happens in the model: the positions are $1.0\\,\\text{m}$, $4.0\\,\\text{m}$ and $9.0\\,\\text{m}$, so the distances in the seconds are $1.0\\,\\text{m}$, $3.0\\,\\text{m}$ and $5.0\\,\\text{m}$. The average velocity in the third second, $5.0\\,\\text{m/s}$, is five times the average velocity in the first second, $1.0\\,\\text{m/s}$."
         },
         {
           "text": "Nine times as far, because the distance grows with the square of the time.",
@@ -95,7 +95,7 @@
         {
           "text": "The acceleration is still $-2.0\\,\\text{m/s}^2$, and the cart starts to move backwards, faster and faster.",
           "correct": true,
-          "feedback": "The model's values support this: the velocity is $+2.0\\,\\text{m/s}$, $0$ and $-2.0\\,\\text{m/s}$ at $2.0\\,\\text{s}$, $3.0\\,\\text{s}$ and $4.0\\,\\text{s}$, and the position starts to decrease after $3.0\\,\\text{s}$. The acceleration stays the same, and the velocity changes sign."
+          "feedback": "This is exactly what happens in the model: the velocity is $+2.0\\,\\text{m/s}$, $0$ and $-2.0\\,\\text{m/s}$ at $2.0\\,\\text{s}$, $3.0\\,\\text{s}$ and $4.0\\,\\text{s}$, and the position starts to decrease after $3.0\\,\\text{s}$. The acceleration stays the same, and the velocity changes sign."
         },
         {
           "text": "The acceleration is still $-2.0\\,\\text{m/s}^2$, but the cart stays at rest because the braking ends.",
@@ -304,7 +304,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Write a conclusion from experiments 1 and 2: what does acceleration tell you about velocity, why does a cart accelerating from rest travel a longer distance every second, and what happens at the moment when the velocity is zero?",
+      "prompt": "Write a conclusion from experiments 1 and 2: what does acceleration tell you about velocity, why does a cart accelerating from rest travel a longer distance every second, and what happens at the moment when the velocity is zero? Also say whether the numbers are model values or measured results.",
       "criteria": [
         "I say that acceleration is the change in velocity per second and that in the tables the velocity changed by the same amount every second.",
         "I explain the longer distances by the average velocity being greater during a later second, and I mention the distances $1.0\\,\\text{m}$, $3.0\\,\\text{m}$ and $5.0\\,\\text{m}$ or their ratio.",
@@ -423,7 +423,7 @@
           "feedback": "You divided the velocity by the distance. The result is not an acceleration: its unit is $\\tfrac{1}{\\text{s}}$. Write the equations $v = a\\,t$ and $\\Delta x = \\tfrac{1}{2}\\,a\\,t^2$ and eliminate the time from them."
         }
       ],
-      "solution": "**Given:** initial velocity $v_0 = 0$, take-off speed $v = 75\\,\\text{m/s}$, runway length $\\Delta x = 1500\\,\\text{m}$; the acceleration is constant\n\n**Find:** the least acceleration $a$, in $\\text{m/s}^2$\n\n**Principle:** The plane accelerates uniformly from rest, so $v = a\\,t$ and $\\Delta x = \\tfrac{1}{2}\\,a\\,t^2$. The least acceleration is the one with which the speed $75\\,\\text{m/s}$ is reached just at the end of the runway. The time is not known, so it is eliminated from the equations.\n\n**Formula:** From the first equation $t = \\tfrac{v}{a}$. Substituting into the second: $\\Delta x = \\tfrac{1}{2}\\,a \\left(\\tfrac{v}{a}\\right)^2 = \\tfrac{v^2}{2a}$, so $a = \\dfrac{v^2}{2\\,\\Delta x}$\n\n**Conversions:** The speed is in $\\text{m/s}$ and the distance in metres, so $\\tfrac{\\text{m}^2/\\text{s}^2}{\\text{m}} = \\text{m/s}^2$. No conversions are needed.\n\n**Substitution:** $a = \\dfrac{(75\\,\\text{m/s})^2}{2 \\cdot 1500\\,\\text{m}} = \\dfrac{5625\\,\\text{m}^2/\\text{s}^2}{3000\\,\\text{m}} \\approx 1.875\\,\\text{m/s}^2$\n\n**Answer:** $1.9\\,\\text{m/s}^2$, two significant figures like the speed $75\\,\\text{m/s}$.\n\n**Reasonableness:** With the acceleration $1.875\\,\\text{m/s}^2$ the speed $75\\,\\text{m/s}$ is reached in the time $t = 75\\,\\text{m/s} : 1.875\\,\\text{m/s}^2 = 40\\,\\text{s}$. The average velocity is $37.5\\,\\text{m/s}$, and $37.5\\,\\text{m/s} \\cdot 40\\,\\text{s} = 1500\\,\\text{m}$, exactly the length of the runway. A take-off run of about $40\\,\\text{s}$ and an acceleration of about $0.2\\,g$ match what passengers of an airliner experience."
+      "solution": "**Given:** initial velocity $v_0 = 0$, take-off speed $v = 75\\,\\text{m/s}$, runway length $\\Delta x = 1500\\,\\text{m}$; the acceleration is constant\n\n**Find:** the least acceleration $a$, in $\\text{m/s}^2$\n\n**Principle:** The plane accelerates uniformly from rest, so $v = a\\,t$ and $\\Delta x = \\tfrac{1}{2}\\,a\\,t^2$. The least acceleration is the one with which the speed $75\\,\\text{m/s}$ is reached just at the end of the runway. The time is not known, so it is eliminated from the equations.\n\n**Formula:** From the first equation $t = \\tfrac{v}{a}$. Substituting into the second: $\\Delta x = \\tfrac{1}{2}\\,a \\left(\\tfrac{v}{a}\\right)^2 = \\tfrac{v^2}{2a}$, so $a = \\dfrac{v^2}{2\\,\\Delta x}$\n\n**Conversions:** The speed is in $\\text{m/s}$ and the distance in metres, so $\\tfrac{\\text{m}^2/\\text{s}^2}{\\text{m}} = \\text{m/s}^2$. No conversions are needed.\n\n**Substitution:** $a = \\dfrac{(75\\,\\text{m/s})^2}{2 \\cdot 1500\\,\\text{m}} = \\dfrac{5625\\,\\text{m}^2/\\text{s}^2}{3000\\,\\text{m}} = 1.875\\,\\text{m/s}^2$\n\n**Answer:** $1.9\\,\\text{m/s}^2$, two significant figures like the speed $75\\,\\text{m/s}$.\n\n**Reasonableness:** With the acceleration $1.875\\,\\text{m/s}^2$ the speed $75\\,\\text{m/s}$ is reached in the time $t = 75\\,\\text{m/s} : 1.875\\,\\text{m/s}^2 = 40\\,\\text{s}$. The average velocity is $37.5\\,\\text{m/s}$, and $37.5\\,\\text{m/s} \\cdot 40\\,\\text{s} = 1500\\,\\text{m}$, exactly the length of the runway. A take-off run of about $40\\,\\text{s}$ and an acceleration of about $0.2\\,g$ match what passengers of an airliner experience."
     },
     {
       "id": "tehtavat",

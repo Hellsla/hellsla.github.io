@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 43a5a0304f45d6a2
+CONTENT-HASH: fdb8792937283a66
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:26, photo caption — "like a convex mirror" explains only the upright image from the front of the bubble; the photo also shows an inverted image (the alt text names it), which comes from the back surface acting as a concave mirror — add that, in every language.
+- inquiry.json:95 — "the same as for bare glass only for a 199 nm layer" is not strictly true: 398 nm and other multiples give 4.26 % too, and the slider reaches them — "for example for a 199 nm layer".
+- lesson.md:66 and inquiry.json:274 — the 200 nm film is called magenta, but the simulation's colour box shows purple (RGB 133, 0, 159) — "purple" would match what the student sees.
 
 ## Checked
-- Full review (sim.js changed). The change only holds the colour strip at its 680 nm red up to 700 nm; model, readouts and film colour untouched.
-- Simulation run on the English page at 18 settings; R matches my own single-layer formula. Soap 550 nm, d = 0/20/50/103/150/207 nm: 0/0.74/3.81/7.71/4.60/0.00 %. Coating 0/50/100/150/199 nm: 4.26/2.77/1.26/2.81/4.26 %. State texts and labels right.
-- Experiment 3 at 200 nm: 5.83 % (400), 0 (532), 3.77 % (700); the film is purple. Each experiment varies one parameter and locks the others.
-- Inversion rule, optical path 2nd and both pairs of conditions right, with their cases and normal incidence stated.
-- Worked example 673.9 and 404.3 nm, cancelled 505 nm; oil film 204.1 nm; check 2 443.3 nm; all mistake values right.
-- Coating 99.6 nm, 4.3 → 1.3 %, √1.52 = 1.23; a 5 µm film has 14 constructive wavelengths.
-- Choice items: one correct option each, distractors wrong, feedback right.
-- Figures viewed: shifts, phases, colour strip, graph (2.2, 1.26, 1.6 %) and option drawings right.
-- Model limits (no dispersion or absorption, glass back face, exaggerated thickness, scaled brightness) stated.
-- The English says the same physics as the Finnish: every condition, cause and number is there. Hash the same at the start and at the end.
+- Reflected fractions recomputed with a transfer matrix: soap film 0, 0.74, 3.81, 7.71, 4.60, 0.00 %; coating 4.26, 1.26, 4.26 %.
+- Coating graph: 2.2 % at 400 nm, 1.26 % at 550 nm, 1.6 % at 700 nm.
+- Worked example (674 and 404 nm, cancelled 505 nm), oil film 204 nm, 250 nm film 443 nm, 14 strengthened wavelengths at 5 µm.
+- Inversion rule and conditions for one, two and no inversions; the oil on water and water on glass cases.
+- Simulation driven in the browser: ratio, R, number of inversions and state are right for both situations.
+- Experiments lock the situation and the other quantity.
+- Figures: reflections, phases, colour strip and the four option pictures; exactly one option is correct.
+- Energy: less reflection means more transmission, no absorption claimed.
+- The restriction to normal incidence and air as the reference for λ are stated.

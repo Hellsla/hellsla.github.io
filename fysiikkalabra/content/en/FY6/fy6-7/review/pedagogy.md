@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 67a5514eba61f262
+CONTENT-HASH: 910c0666b1f1ec31
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY6/fy6-7/inquiry.json ennuste-2, kettle option — "The shortening of the time is not small" answers a claim nobody made — "The kettle saves hours too: ..."
+None.
 
 ## Checked
-- Added dashed television line in the power-time figure (source diff only) clarifies that the television is on from t = 0.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+- batch delta review: rounded savings (470, 120 kWh) agree across feedback, solution and model answer; money answer to the cent and the new stove-thermostat assumption are clear.

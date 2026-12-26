@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 44dc1a26e22cfce2
+CONTENT-HASH: 2ceef66be2223393
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: the git diff since the last PASS is one line, the tolerance of L3-01, 0.02 → 0.03. Unchanged tasks stand on the earlier PASS.
-- L3-01 recomputed: 5,0 · 10¹⁸ photons of 3,6118 · 10⁻¹⁹ J, limit E = 1,8059 J.
-- The relative tolerance now accepts 1,799–1,911 J: the limit 1,81 J, the shown answer 1,9 J and also 1,80 J, which is 0,3 % under the limit and only a rounding of it. The caller says the teacher approved this range (B 903); I did not open the approval record.
-- The mistake value 3,612 J (all ions lifted) stays far outside the accepted range.
-- Key and tolerance are the same as in the Finnish set.
-- The answer check itself was not run this time; the range is computed from key and tolerance.
-- Hash read once, after the last change of the set.
+- Round 2 delta review: only the diff judged.
+- L3-01: own limit 1.8059 J. Tolerance 0.027 accepts 1.805–1.905 J, so 1.9 and 1.81 J pass and 1.8 J, which is under the limit, no longer does; the page's half-unit rule (0.05 J) does not let it in either.
+- L1-02: the doubled sentence is gone; 0.800 eV and its three figures are right.
+- answers.py run: 1.855, as the key. Hash the same at start and end.

@@ -35,7 +35,7 @@
 **Formula:** $$\begin{aligned} \Delta x &= \dfrac{x_\text{max} - x_\text{min}}{2} \end{aligned}$$
 **Conversions:** All lengths are in centimetres, so no conversions are needed.
 **Substitution:** $\Delta x = \dfrac{24.4\,\text{cm} - 24.0\,\text{cm}}{2} = \dfrac{0.4\,\text{cm}}{2} = 0.2\,\text{cm}$
-**Answer:** $0.2\,\text{cm}$, one significant figure, because the uncertainty is given with one figure.
+**Answer:** $0.2\,\text{cm}$, one significant figure (two if the first digit is 1), because the uncertainty is given with one figure.
 **Reasonableness:** The uncertainty is two millimetres, which suits a measurement made with a ruler whose smallest scale division is a millimetre. The largest deviation of the measurements from the mean $24.2\,\text{cm}$ is $0.2\,\text{cm}$.
 
 ## fy1-8-L1-05
@@ -55,7 +55,7 @@
 **Formula:** $$\begin{aligned} \bar{t} &= \dfrac{\sum t_i}{5} \\ \Delta t &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ \varepsilon &= \dfrac{\Delta t}{\bar{t}} \end{aligned}$$
 **Conversions:** All times are in seconds, so no conversions are needed. The quotient is multiplied by one hundred to get a percentage.
 **Substitution:** $\bar{t} = \dfrac{40.0\,\text{s}}{5} = 8.0\,\text{s}$ and $\Delta t = \dfrac{8.2\,\text{s} - 7.8\,\text{s}}{2} = 0.2\,\text{s}$, so $\varepsilon = \dfrac{0.2\,\text{s}}{8.0\,\text{s}} = 0.025 = 2.5\,\%$
-**Answer:** $2.5\,\%$ (calculator value). The uncertainty $0.2\,\text{s}$ is a rough estimate with one figure, so in a report it is enough to round the relative uncertainty to one significant figure, about $3\,\%$. The answer field accepts both.
+**Answer:** $2.5\,\%$ (calculator value). The uncertainty $0.2\,\text{s}$ is a rough estimate with one figure, so in a report it is enough to round the relative uncertainty to one significant figure, about $3\,\%$.
 **Reasonableness:** Eight seconds is 40 times the uncertainty $0.2\,\text{s}$, so the fraction is about $\tfrac{1}{40} = 2.5\,\%$. It is smaller than the $5.0\,\%$ of the $4.0\,\text{s}$ measurement, as it should be for a longer time.
 
 ## fy1-8-L2-02
@@ -95,7 +95,7 @@
 **Formula:** $$\begin{aligned} v &= \dfrac{v_\text{max} + v_\text{min}}{2} \\ \Delta v &= \dfrac{v_\text{max} - v_\text{min}}{2} \end{aligned}$$
 **Conversions:** The slopes are already in the same unit, $\text{m/s}$, so no conversions are needed.
 **Substitution:** $\Delta v = \dfrac{0.463\,\text{m/s} - 0.397\,\text{m/s}}{2} = \dfrac{0.066\,\text{m/s}}{2} = 0.033\,\text{m/s}$
-**Answer:** $0.033\,\text{m/s}$ (calculated value; the difference $0.066\,\text{m/s}$ is a two-figure number). As a stated uncertainty it is rounded to one significant figure, so the speed is $v = 0.43\,\text{m/s} \pm 0.03\,\text{m/s}$. The answer field accepts both.
+**Answer:** $0.033\,\text{m/s}$ (calculated value; the difference $0.066\,\text{m/s}$ is a two-figure number). As a stated uncertainty it is rounded to one significant figure, so the speed is $v = 0.43\,\text{m/s} \pm 0.03\,\text{m/s}$.
 **Reasonableness:** The uncertainty is about $\tfrac{0.033}{0.430} \approx 8\,\%$ of the speed, which suits motion measured with a hand stopwatch. If the hypothesis predicted $0.50\,\text{m/s}$, it would be more than two uncertainties above the measured value: the interval is $0.397$–$0.463\,\text{m/s}$, and the prediction does not fit in it.
 
 ## fy1-8-L3-02
@@ -180,7 +180,7 @@ Repeats and a more accurate clock reduce random error and the uncertainty of the
 
 The student swapped the axes: when distance is on the horizontal axis, the slope is $(t_2 - t_1) : (s_2 - s_1) = 1 : v$, the reciprocal of the speed.
 
-In addition, the axes lacked quantities and units, so no meaning can be given to the number $3.3$.
+In addition, the axes lacked quantities and units, so from the reading $3.3$ you cannot see what it describes before the axes are named.
 **Reading the graph:** The points lie almost on a line through the origin. The fitted line passes, for example, through the points $(2.0\,\text{s};\,0.60\,\text{m})$ and $(8.0\,\text{s};\,2.40\,\text{m})$. The slope is read from two points of the line, not from two adjacent measurement points.
 **Formula:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Conversions:** The distance is in metres and the time in seconds, so no conversions are needed.
@@ -201,7 +201,7 @@ An experiment is not said to prove a hypothesis for certain, and the sentence �
 **Formula:** $$\begin{aligned} d &= \bar{t}_{50} - \bar{t}_{200} \\ k &= \dfrac{\Delta t_\text{hand}}{d} \end{aligned}$$
 **Conversions:** All times are in seconds, so no conversions are needed.
 **Substitution:** $d = 3.12\,\text{s} - 3.08\,\text{s} = 0.04\,\text{s}$, so $k = \dfrac{0.15\,\text{s}}{0.04\,\text{s}} = 3.75 \approx 3.8$. The intervals are $3.08$–$3.16\,\text{s}$ and $3.04$–$3.12\,\text{s}$, and they overlap in the interval $3.08$–$3.12\,\text{s}$.
-**Answer:** about $3.8$ times.
+**Answer:** about $3.8$ times. The difference has only one significant figure, so the ratio is rough.
 
 The data does not support the claim “the hypothesis was correct”, because the difference $0.04\,\text{s}$ is as large as the uncertainty $0.04\,\text{s}$ and the intervals overlap; a smaller mean alone is not enough.
 
@@ -240,6 +240,6 @@ In reality cooling slows down (compare the earlier cooling exercise), and in the
 **Principle:** The relative uncertainty is $\Delta t : t$, and it must be at most $\varepsilon_\text{max}$. So the measured time must be at least $\Delta t : \varepsilon_\text{max}$. Sound travels at a constant speed, so the distance for this time is $s = vt$.
 **Formula:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta t}{t} \\ \varepsilon &\le \varepsilon_\text{max} \\ t &\ge \dfrac{\Delta t}{\varepsilon_\text{max}} \\ t_\text{min} &= \dfrac{\Delta t}{\varepsilon_\text{max}} \\ s &= v\,t_\text{min} \end{aligned}$$
 **Conversions:** $1\,\text{km} = 1000\,\text{m}$, so $s$ is converted from metres to kilometres by dividing by $1000$.
-**Substitution:** $t_\text{min} = \dfrac{0.2\,\text{s}}{0.05} = 4.0\,\text{s}$ and $s = 343.4\,\tfrac{\text{m}}{\text{s}} \cdot 4.0\,\text{s} = 1373.6\,\text{m} = 1.3736\,\text{km}$
-**Answer:** $1.4\,\text{km}$ (more precisely $1.37\,\text{km}$), a design estimate given to practical precision and rounded up so that the $5\,\%$ limit is surely met. The answer is accepted within about $\pm 4\,\%$.
+**Substitution:** $t_\text{min} = \dfrac{0.2\,\text{s}}{0.05} = 4\,\text{s}$ and $s = 343.4\,\tfrac{\text{m}}{\text{s}} \cdot 4\,\text{s} = 1373.6\,\text{m} = 1.3736\,\text{km}$
+**Answer:** $1.4\,\text{km}$ (more precisely $1.37\,\text{km}$), a design estimate given to practical precision and rounded up so that the $5\,\%$ limit is surely met.
 **Reasonableness:** Check backwards: $0.2\,\text{s} : 4.0\,\text{s} = 0.05 = 5\,\%$. Sound travels about $1.4\,\text{km}$ in four seconds, so with hand timing the distance has to be long.

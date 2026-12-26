@@ -188,7 +188,7 @@
     {
       "id": "fy1-3-L2-05",
       "level": 2,
-      "text": "The time of ten revolutions of a record on a turntable was measured eight times with a hand-held stopwatch, and the results are in the table. Take half of the range as the error estimate of the time of 10 revolutions and round the mean to the precision of the error estimate. Give the time of one revolution in the form $\\bar{T} \\pm \\Delta T$. In the answer box, enter only the mean in seconds.",
+      "text": "The time of ten revolutions of a record on a turntable was measured eight times with a hand-held stopwatch, and the results are in the table. Take half of the range as the error estimate of the time of 10 revolutions and round the mean to the precision of the error estimate. Give the time of one revolution in the form $\\bar{T} \\pm \\Delta T$. In the answer box, enter only the mean time of one revolution in seconds.",
       "kind": [
         "data",
         "reasoning"

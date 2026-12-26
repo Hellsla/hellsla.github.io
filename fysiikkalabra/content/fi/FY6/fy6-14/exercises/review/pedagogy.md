@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 73c9cc0d5a08c2df
+CONTENT-HASH: 21aeeb7cf0237109
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Commit 91f30cc2 only: 9 hints in 7 tasks; other packet differences belong to the base pull request and were not reviewed.
-- Each hint value traces to a plausible student slip that the hint addresses.
-- No hint states the answer; each points to a quantity, unit, step or relation to check.
-- No hint value is close to the accepted answer or collides with a different hint.
-- Finnish is understandable for upper secondary students.
+- Delta: toimintapiste matches the lesson's term, kuormasuora is now explained before use, and the reverse-bias check states the physics clearly.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

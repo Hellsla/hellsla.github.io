@@ -55,20 +55,20 @@
       "choices": [
         {
           "text": "Osuus on jokaisessa sarjassa tasan $90\\,\\%$, koska raja on piirretty $90\\,\\%$:n todennäköisyydellä.",
-          "feedback": "Mallin arvot kumoavat tämän: kymmenen mittauksen sarjoissa rajan sisälle osui esimerkiksi $8$, $9$, $9$ ja $10$ mittausta eli $80$–$100\\,\\%$, ja $1000$ mittauksen sarjoissakin osuus vaihteli esimerkiksi $90{,}1\\,\\%$:sta $91{,}8\\,\\%$:iin. Todennäköisyys kertoo, mihin osuus asettuu monen mittauksen jälkeen, ei tarkkaa tulosta yhdessä sarjassa."
+          "feedback": "Mallissa käy toisin: kymmenen mittauksen sarjoissa rajan sisälle osui esimerkiksi $8$, $9$, $9$ ja $10$ mittausta eli $80$–$100\\,\\%$, ja $1000$ mittauksen sarjoissakin osuus vaihteli esimerkiksi $90{,}1\\,\\%$:sta $92{,}0\\,\\%$:iin. Todennäköisyys kertoo, mihin osuus asettuu monen mittauksen jälkeen, ei tarkkaa tulosta yhdessä sarjassa."
         },
         {
           "text": "Kaikki osumat ovat rajan sisällä, koska raja on orbitaalin pinta, jota elektroni ei voi ylittää.",
-          "feedback": "Mallin arvot kumoavat tämän: ensimmäisessä $1000$ mittauksen sarjassa rajan ulkopuolelle osui $82$ mittausta. Raja ei ole seinä vaan sovittu kynnys. Sen sisällä elektroni havaitaan $90\\,\\%$:n todennäköisyydellä, joten keskimäärin joka kymmenes osuma on ulkopuolella."
+          "feedback": "Mallissa käy toisin: ensimmäisessä $1000$ mittauksen sarjassa rajan ulkopuolelle osui $80$ mittausta. Raja ei ole seinä vaan sovittu kynnys. Sen sisällä elektroni havaitaan $90\\,\\%$:n todennäköisyydellä, joten keskimäärin joka kymmenes osuma on ulkopuolella."
         },
         {
           "text": "Kymmenen mittauksen sarjoissa osuus vaihtelee selvästi, mutta $1000$ mittauksen sarjoissa se pysyy lähellä $90\\,\\%$:a.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kymmenen mittauksen sarjoissa rajan sisälle osui esimerkiksi $8$, $9$, $9$ ja $10$ mittausta eli $80$–$100\\,\\%$, mutta $1000$ mittauksen sarjoissa osuus oli esimerkiksi $90{,}1$–$91{,}8\\,\\%$. Yksittäiset osumat ovat satunnaisia, ja vasta monesta mittauksesta osuus asettuu lähelle rajan todennäköisyyttä $90\\,\\%$."
+          "feedback": "Mallissa käy juuri näin: kymmenen mittauksen sarjoissa rajan sisälle osui esimerkiksi $8$, $9$, $9$ ja $10$ mittausta eli $80$–$100\\,\\%$, mutta $1000$ mittauksen sarjoissa osuus oli esimerkiksi $90{,}1$–$92{,}0\\,\\%$. Yksittäiset osumat ovat satunnaisia, ja vasta monesta mittauksesta osuus asettuu lähelle rajan todennäköisyyttä $90\\,\\%$."
         },
         {
           "text": "Suuremmassa sarjassa osuus on pienempi, koska kaukaisia osumia ehtii kertyä silloin enemmän.",
-          "feedback": "Mallin arvot kumoavat tämän: $1000$ mittauksen sarjoissa osuus pysyi lähellä $90\\,\\%$:a. Jokainen mittaus osuu rajan ulkopuolelle samalla todennäköisyydellä $0{,}10$, joten ulkopuolisten osumien määrä kasvaa samassa suhteessa kuin $N$, mutta niiden osuus ei kasva."
+          "feedback": "Mallissa käy toisin: $1000$ mittauksen sarjoissa osuus pysyi lähellä $90\\,\\%$:a. Jokainen mittaus osuu rajan ulkopuolelle samalla todennäköisyydellä $0{,}10$, joten ulkopuolisten osumien määrä kasvaa samassa suhteessa kuin $N$, mutta niiden osuus ei kasva."
         }
       ]
     },
@@ -88,23 +88,23 @@
         {
           "text": "Kaikki etäisyydet ovat samat, yhtä suuret kuin Bohrin radan säde.",
           "figure": "fy8-5/opt-piikki",
-          "feedback": "Mallin arvot kumoavat tämän: etäisyydet vaihtelevat lähes nollasta yli $0{,}2\\,\\text{nm}$:iin. Elektronilla ei ole rataa, ja $0{,}053\\,\\text{nm}$ on vain yleisin etäisyys."
+          "feedback": "Mallissa käy toisin: etäisyydet vaihtelevat lähes nollasta yli $0{,}2\\,\\text{nm}$:iin. Elektronilla ei ole rataa, ja $0{,}053\\,\\text{nm}$ on vain yleisin etäisyys."
         },
         {
           "text": "Etäisyydet vaihtelevat, ja yleisin niistä on noin $0{,}05\\,\\text{nm}$.",
           "figure": "fy8-5/opt-kumpu",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: histogrammin korkein pylväs on noin $0{,}05\\,\\text{nm}$:n kohdalla, mutta osumia on paljon myös lähempänä ja kauempana. Bohrin radan säde $0{,}053\\,\\text{nm}$ on aaltomallissa yleisin etäisyys, ei kulkureitti."
+          "feedback": "Mallissa käy juuri näin: histogrammin korkein pylväs on noin $0{,}05\\,\\text{nm}$:n kohdalla, mutta osumia on paljon myös lähempänä ja kauempana. Bohrin radan säde $0{,}053\\,\\text{nm}$ on aaltomallissa yleisin etäisyys, ei kulkureitti."
         },
         {
           "text": "Yleisin etäisyys on lähes nolla, koska pilvi on tihein ytimen kohdalla.",
           "figure": "fy8-5/opt-laskeva",
-          "feedback": "Mallin arvot kumoavat tämän: aivan ytimen lähellä osumia on vähän. Pilvi on tihein ytimen kohdalla, mutta pieneen palloon ytimen ympärillä mahtuu vähän tilavuutta. Kauempana oleviin pallokuoriin mahtuu enemmän, joten yleisin etäisyys on noin $0{,}05\\,\\text{nm}$."
+          "feedback": "Mallissa käy toisin: aivan ytimen lähellä osumia on vähän. Pilvi on tihein ytimen kohdalla, mutta pieneen palloon ytimen ympärillä mahtuu vähän tilavuutta. Kauempana oleviin pallokuoriin mahtuu enemmän, joten yleisin etäisyys on noin $0{,}05\\,\\text{nm}$."
         },
         {
           "text": "Etäisyydet jakautuvat tasaisesti nollan ja suurimman mitatun etäisyyden välille.",
           "figure": "fy8-5/opt-tasainen",
-          "feedback": "Mallin arvot kumoavat tämän: histogrammissa on selvä huippu noin $0{,}05\\,\\text{nm}$:n kohdalla, ja kauempana osumia on yhä vähemmän."
+          "feedback": "Mallissa käy toisin: histogrammissa on selvä huippu noin $0{,}05\\,\\text{nm}$:n kohdalla, ja kauempana osumia on yhä vähemmän."
         }
       ]
     },

@@ -169,21 +169,21 @@ new p5((p) => {
     for (let v = 10; v <= 40; v += 10) p.line(G.x0, GY(v), G.x1, GY(v));
     // the law v = g t, faint and dashed
     p.stroke(120); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 6]); p.line(GX(0), GY(0), GX(T), GY(g * T)); p.drawingContext.setLineDash([]);
-    for (const [c, m, sq] of [[COL.A, mA, true], [COL.B, mB, false]]) {
-      p.noFill(); p.strokeJoin(p.ROUND);
-      for (const [w, al] of [[9, 46], [3.2, 255]]) {                      // a soft glow under the line, then the line
-      p.stroke(...c, al); p.strokeWeight(w);
-      if (tmax > 0) { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.05) p.vertex(GX(s), GY(speed(m, s, air))); p.vertex(GX(tmax), GY(speed(m, tmax, air))); p.endShape(); }
-      }
+    // A is drawn wider and with larger dots underneath B, so both stay visible when the curves coincide (vacuum)
+    p.noFill(); p.strokeJoin(p.ROUND);
+    const curve = (m) => { if (tmax > 0) { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.05) p.vertex(GX(s), GY(speed(m, s, air))); p.vertex(GX(tmax), GY(speed(m, tmax, air))); p.endShape(); } };
+    for (const [c, m, w] of [[COL.A, mA, 13], [COL.B, mB, 9]]) { p.stroke(...c, 46); p.strokeWeight(w); curve(m); }   // soft glows under both lines
+    for (const [c, m, w, circle] of [[COL.A, mA, 7, true], [COL.B, mB, 3.2, false]]) {
+      p.noFill(); p.stroke(...c); p.strokeWeight(w); curve(m);
       p.stroke(255); p.strokeWeight(1.5); p.fill(...c);
-      for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (sq) p.circle(GX(s), GY(speed(m, s, air)), 8); else p.rect(GX(s) - 4, GY(speed(m, s, air)) - 4, 8, 8, 1.5); }
+      for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (circle) p.circle(GX(s), GY(speed(m, s, air)), 14); else p.rect(GX(s) - 4, GY(speed(m, s, air)) - 4, 8, 8, 1.5); }
     }
     // the present moment: a dashed vertical line and a ring on each line
     p.stroke(90); p.strokeWeight(1.2); p.drawingContext.setLineDash([5, 5]); p.line(GX(tau), G.y0, GX(tau), G.y1); p.drawingContext.setLineDash([]);
-    for (const [c, m] of [[COL.A, mA], [COL.B, mB]]) { const px = GX(tau), py = GY(speed(m, tau, air));
+    for (const [c, m, d] of [[COL.A, mA, 20], [COL.B, mB, 12]]) { const px = GX(tau), py = GY(speed(m, tau, air));
       p.noStroke(); p.fill(...c, 50); p.circle(px, py, 24);                                                // halo: this is now
       if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(...c, 150 * (1 - q)); p.strokeWeight(2); p.circle(px, py, 14 + 26 * q); }   // a ring spreads from it while the clock runs
-      p.fill(255); p.stroke(...c); p.strokeWeight(3); p.circle(px, py, 12); }
+      p.fill(255); p.stroke(...c); p.strokeWeight(3); p.circle(px, py, d); }
     // axes
     p.stroke(60); p.strokeWeight(1.5); p.noFill(); p.line(G.x0, G.y0, G.x1 + 8, G.y0); p.line(G.x0, G.y0, G.x0, G.y1 - 8);
     p.noStroke(); p.fill(60);
@@ -194,7 +194,7 @@ new p5((p) => {
     lab('$v\\ (\\text{m/s})$', G.x0 - 8, G.y1 - 24, 'r', fh);
     // legend: the same colours and markers as in the scene and the graph
     const lx = G.x0 + 14, ly = G.y1 + 18;
-    p.stroke(...COL.A); p.strokeWeight(3.2); p.line(lx, ly, lx + 26, ly); p.fill(...COL.A); p.stroke(255); p.strokeWeight(1.5); p.circle(lx + 13, ly, 8);
+    p.stroke(...COL.A); p.strokeWeight(7); p.line(lx, ly, lx + 26, ly); p.fill(...COL.A); p.stroke(255); p.strokeWeight(1.5); p.circle(lx + 13, ly, 14);
     p.stroke(...COL.B); p.strokeWeight(3.2); p.line(lx, ly + ts(24), lx + 26, ly + ts(24)); p.fill(...COL.B); p.stroke(255); p.strokeWeight(1.5); p.rect(lx + 9, ly + ts(24) - 4, 8, 8, 1.5);
     lab('$\\text{A}$', lx + 34, ly + fh * 0.36, 'l', fh);
     lab('$\\text{B}$', lx + 34, ly + ts(24) + fh * 0.36, 'l', fh);
@@ -204,7 +204,7 @@ new p5((p) => {
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
-    p.noStroke(); p.fill(...(col || [35, 35, 35])); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === COL.A ? [179, 84, 0] : col || [35, 35, 35])); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
   }
   // gradient fill (raw canvas, inside save/restore so p5's own fill state is untouched) with a thin outline

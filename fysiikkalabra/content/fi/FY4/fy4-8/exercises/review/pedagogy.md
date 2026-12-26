@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 37f7b83c673600f4
+CONTENT-HASH: 4dad9e4fa77f273f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/fi/FY4/fy4-8/exercises/solutions.md:234 — luvun nimi on ilman kursiivia — "ks. FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*".
 
 ## Checked
-- Judged only the diff since c6e8d1d572; unchanged content rests on the previous PASS. No captures opened (text and number changes only).
-- L3-02 at 6.0 m/s: 33.165 m, rounded down to 33.1 m with a reason; the speed term (1.8 m) now exceeds the 2 % tolerance, so omitting it is no longer accepted.
-- Text, answer and solution agree.
+- L2-09: "oranssi palkki" now matches the figure source (kinetic energy bar in the orange HEAT colour) and the figure description.
+- L2-09: each bar is also identified by its label, value and position, so colour is not the only cue.
+- L2-09: the graph reading, the energy principle and the check remain followable; the figure does not give the friction force away.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened.

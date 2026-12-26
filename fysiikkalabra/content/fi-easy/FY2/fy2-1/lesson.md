@@ -34,7 +34,7 @@ Kuuma kahvikuppi jäähtyy pöydällä. Mitä fysiikan sana lämpö tarkoittaa t
 Lämpö on energiaa, joka siirtyy kupista viileämpään ilmaan. Syynä on lämpötilaero eli se, että kuppi on lämpimämpi kuin ilma. Kupin lämpöenergia pienenee.
 ```
 
-<svg data-fig="energialajit" viewBox="0 0 600 396" role="img" aria-label="Kaavakuva: energialajit ja esimerkki jokaisesta. Mekaaninen energia on potentiaalienergiaa ja liike-energiaa. Potentiaalienergian esimerkki on pallo kallion reunalla. Liike-energian esimerkki on vierivä pallo. Kuvassa ovat myös lämpöenergia (kuuma kahvikuppi), kemiallinen energia (paristo), säteilyenergia (Aurinko), sähköenergia (salama) ja ydinenergia (atomiydin). Kuva on kaavamainen. Se ei ole mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="energialajit" viewBox="0 0 600 396" role="img" aria-label="Kaavakuva: energialajit ja esimerkki jokaisesta. Mekaaninen energia on potentiaalienergiaa ja liike-energiaa. Potentiaalienergian esimerkki on pallo korokkeen päällä. Liike-energian esimerkki on vierivä pallo. Kuvassa ovat myös lämpöenergia (kuuma kahvikuppi), kemiallinen energia (paristo), säteilyenergia (Aurinko), sähköenergia (salama) ja ydinenergia (atomiydin). Kuva on kaavamainen. Se ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-1-energialajit.webp" x="0" y="-1.2" width="600" height="401.2" preserveAspectRatio="none"/>
   <foreignObject x="40" y="5.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{mekaaninen energia}$</div></foreignObject>
   <foreignObject x="99" y="67.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
@@ -99,18 +99,18 @@ Lämpöenergia kasvaa $50\,\text{J}$. Kokonaisenergia pysyy samana, koska energi
   <path d="M410,38 L420,38 Q500,146 580,38 L590,38 L590,106 L410,106 Z" fill="#c4ccd4" stroke-linejoin="round"/>
   <path d="M410,38 L420,38 Q500,146 580,38 L590,38" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <g transform="translate(20,37) rotate(53.5) scale(0.66)" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-9" width="34" height="4.2" rx="2.1" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/><circle cx="-10" cy="-3.4" r="3.4" fill="#1f2933"/><circle cx="10" cy="-3.4" r="3.4" fill="#1f2933"/><path d="M-8,-9.5 L-4,-19 L1,-28 M9,-9.5 L7,-19 L1,-28" fill="none" stroke="#6c757d" stroke-width="4.4"/><path d="M1,-28 L4,-44" fill="none" stroke="#1971c2" stroke-width="7"/><path d="M4,-41 L-6,-34 M4,-41 L14,-36" fill="none" stroke="#e9c98a" stroke-width="3.2"/><circle cx="6" cy="-51" r="6.4" fill="#e9c98a"/><path d="M-0.4,-52 A6.4,6.4 0 0 1 12.4,-52 Z" fill="#1f2933"/></g>
-  <rect x="45" y="164" width="44" height="128" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
+  <rect x="45" y="164" width="44" height="128" fill="#2b8a3e" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="99" y="213.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$800\,\text{J}$</div></foreignObject>
   <g transform="translate(251,71) rotate(39.6) scale(0.66)" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-9" width="34" height="4.2" rx="2.1" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/><circle cx="-10" cy="-3.4" r="3.4" fill="#1f2933"/><circle cx="10" cy="-3.4" r="3.4" fill="#1f2933"/><path d="M-8,-9.5 L-4,-19 L1,-28 M9,-9.5 L7,-19 L1,-28" fill="none" stroke="#6c757d" stroke-width="4.4"/><path d="M1,-28 L4,-44" fill="none" stroke="#1971c2" stroke-width="7"/><path d="M4,-41 L-6,-34 M4,-41 L14,-36" fill="none" stroke="#e9c98a" stroke-width="3.2"/><circle cx="6" cy="-51" r="6.4" fill="#e9c98a"/><path d="M-0.4,-52 A6.4,6.4 0 0 1 12.4,-52 Z" fill="#1f2933"/></g>
   <rect x="245" y="284" width="44" height="8" fill="url(#fy21-hatch)" stroke="#1f2933" stroke-width="2"/>
-  <rect x="245" y="212" width="44" height="72" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
-  <rect x="245" y="164" width="44" height="48" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
+  <rect x="245" y="212" width="44" height="72" fill="#e8590c" stroke="#1f2933" stroke-width="2"/>
+  <rect x="245" y="164" width="44" height="48" fill="#2b8a3e" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="299" y="262.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$50\,\text{J}$</div></foreignObject>
   <foreignObject x="299" y="233.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$450\,\text{J}$</div></foreignObject>
   <foreignObject x="299" y="173.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$300\,\text{J}$</div></foreignObject>
   <g transform="translate(500,91) rotate(0.0) scale(0.66)" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-9" width="34" height="4.2" rx="2.1" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/><circle cx="-10" cy="-3.4" r="3.4" fill="#1f2933"/><circle cx="10" cy="-3.4" r="3.4" fill="#1f2933"/><path d="M-8,-9.5 L-4,-19 L1,-28 M9,-9.5 L7,-19 L1,-28" fill="none" stroke="#6c757d" stroke-width="4.4"/><path d="M1,-28 L4,-44" fill="none" stroke="#1971c2" stroke-width="7"/><path d="M4,-41 L-6,-34 M4,-41 L14,-36" fill="none" stroke="#e9c98a" stroke-width="3.2"/><circle cx="6" cy="-51" r="6.4" fill="#e9c98a"/><path d="M-0.4,-52 A6.4,6.4 0 0 1 12.4,-52 Z" fill="#1f2933"/></g>
   <rect x="445" y="276" width="44" height="16" fill="url(#fy21-hatch)" stroke="#1f2933" stroke-width="2"/>
-  <rect x="445" y="164" width="44" height="112" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <rect x="445" y="164" width="44" height="112" fill="#e8590c" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="499" y="262.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$100\,\text{J}$</div></foreignObject>
   <foreignObject x="499" y="205.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$700\,\text{J}$</div></foreignObject>
   <foreignObject x="58.5" y="303.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alussa}$</div></foreignObject>
@@ -119,9 +119,9 @@ Lämpöenergia kasvaa $50\,\text{J}$. Kokonaisenergia pysyy samana, koska energi
   <line x1="24" y1="164" x2="576" y2="164" stroke="#1f2933" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
   <foreignObject x="158.5" y="129.5" width="283" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kokonaisenergia } E = 800\,\text{J}$</div></foreignObject>
   <line x1="30" y1="292" x2="570" y2="292" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <rect x="120" y="348" width="20" height="20" fill="#1971c2" stroke="#1f2933" stroke-width="2"/>
+  <rect x="120" y="348" width="20" height="20" fill="#2b8a3e" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="150" y="343.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E_\text{p}$</div></foreignObject>
-  <rect x="270" y="348" width="20" height="20" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <rect x="270" y="348" width="20" height="20" fill="#e8590c" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="300" y="343.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E_\text{k}$</div></foreignObject>
   <rect x="420" y="348" width="20" height="20" fill="url(#fy21-hatch)" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="450" y="343.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E_\text{lämpö}$</div></foreignObject>
@@ -147,7 +147,7 @@ Liike-energia on nolla, koska skeittari on levossa.
 
 Pohjalla potentiaalienergia on nolla ja liike-energia on $E_\text{k} = 0{,}72\,\text{kJ}$.
 
-Kysytään sitä mekaanista energiaa $E_\text{lämpö}$, jonka kitka muuttaa laskun aikana lämpöenergiaksi.
+Kysytään lämpöenergiaa $E_\text{lämpö}$. Kitka muuttaa laskun aikana mekaanista energiaa lämpöenergiaksi.
 
 <!-- vaihe -->
 

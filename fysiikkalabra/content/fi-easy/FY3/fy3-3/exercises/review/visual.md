@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 81a24b6f88bc8bd1
+CONTENT-HASH: 395527065e03dcdc
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] solutions.md (thermos task, open-exercises-L2-1280-6) — the answer box shows "1,7" and the next line starts "Kertaa." — write "$1{,}7$. Lasku oli siis $1{,}7$ kertaa suurempi."
+- [Minor] figures.json (lesson), description of fy3-3/extrapolation-points: "−150 °C:een" — write "−150 °C:seen", as the Finnish source does.
 
 ## Checked
-- Delta: open-exercises 1280 (L1, L2, L3 parts): "kerroin" task text, thermos explanation, graph task (p0 sentence, 5 %, 87–95 °C), otsa formula.
-- Maths, decimal commas and units render; boxes not clipped.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L1-05 answer; L1-10 whole card; L2-08 graph-reading paragraph.
+- Exercise figures at 390 px: L2-03, L2-08 point graphs (axis at −150 °C as the text says).
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

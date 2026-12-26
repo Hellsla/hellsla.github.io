@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 82eb3e27bdf5999b
+CONTENT-HASH: 475bee4871d16b71
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- content/en/FY2/fy2-7/inquiry.json:210 — The model answer never says outright that $4\,\%$ and $9\,\%$ are statistics, not model values. — Add: "The losses in the $10\,\text{MW}$ table are model values. The $4\,\%$ and $9\,\%$ are statistics (Finnish Energy)."
+- content/en/FY2/fy2-7/lesson.md:228 — Still open: $245\,\text{MWh}$ is used as arriving energy, but in the worked example it is the energy sent. — Use $300\,\text{MWh}$.
 
 ## Checked
-- Loss options are short and parallel; the correct one no longer stands out.
-- Each distractor has one misconception (disappears, stored, returns), and its feedback repairs it.
-- Teacher-approved text, figure and drawing changes not re-judged.
+- Delta only: the prompt now asks which numbers are model values and which are statistics; answerable from the material.
+- The model answer marks the 10 MW figures as the model's example and credits 4 % and 9 % to a named statistics source.
+- Criterion 4 matches both parts of the new question.
+- No new disclosure: the model answer and criteria are unchanged in this respect from what opens after commitment.

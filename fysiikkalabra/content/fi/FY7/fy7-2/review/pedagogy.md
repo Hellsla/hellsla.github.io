@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5d86a7dc3181094d
+CONTENT-HASH: 6ef5330d3241dcfe
 
 ## Blocking
-None.
 
 ## Polish
-None.
+
 
 ## Checked
-Cyclotron figure (diff and before/after sheet, fi): blue path now matches the velocity colour, green B the field colour; legible, discloses nothing. Simulation readout strings (diff): F_m is labelled as computed at launch speed, so it is not read as the force at the current speed; Finnish fi/fi-easy lukemat and the slit term (raon) read correctly. Simulation not rerun. Judged only the changes against origin/claude/yhteisjuna-9 (coordinator's brief), with their context; unchanged material was not re-reviewed.
-Second delta: lesson.md regenerated; only the q > 0 label moved, legible and clear of the path (comparison sheet).
+- batch delta review: the conclusion prompt now asks whether the values are model or measured values, matching the model answer and the fourth criterion; clear Finnish.

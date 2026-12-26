@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6e20aae391a1b628
+CONTENT-HASH: 171e70eaaae2e8bb
 
 ## Blocking
 - None.
@@ -8,7 +8,8 @@ CONTENT-HASH: 6e20aae391a1b628
 - None.
 
 ## Checked
-- Delta review (en): own 390 px captures from preview/en of the full cards L2-10 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
+- Delta review of the diff.
+- Own 390 px element captures from a fresh preview build (all details opened): tasks 2-21 and 2-23 opened, the changed 2-3/error-limit paragraphs and the choice figures fig-6–9-390. Changed units, rounding and wording render correctly; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 (English text) · accessibility 4

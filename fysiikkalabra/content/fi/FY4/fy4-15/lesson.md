@@ -24,12 +24,12 @@ Vesi- ja tuulivoimala eivät tuota energiaa tyhjästä. Ne muuntavat veden tai i
 </svg>
 
 ### Teho kertoo energiaa sekunnissa
-Voimalaa kuvataan teholla: kuinka paljon energiaa se muuntaa sekunnissa. Kun yksi kuutiometri vettä eli $1000\,\text{kg}$ putoaa Imatran putouskorkeuden $24\,\text{m}$, sen potentiaalienergiaa vapautuu $mgh \approx 235\,\text{kJ}$. Jos turbiinien läpi virtaa sekunnissa satoja kuutiometrejä, teho on satoja megawatteja. Teho kasvaa siis kahdesta syystä: kun sekunnissa putoavaa vettä on enemmän ja kun se putoaa korkeammalta. Vuoksen vesi virtaa ensin Tainionkosken ja sitten Imatran voimalaitoksen läpi, joten virtaama on molemmissa sama. Imatran putouskorkeus on noin kolme kertaa suurempi, ja niin on sen tehokin.
+Voimalaa kuvataan teholla: kuinka paljon energiaa se muuntaa sekunnissa. Kun yksi kuutiometri vettä eli $1000\,\text{kg}$ putoaa Imatran putouskorkeuden $24\,\text{m}$, sen potentiaalienergiaa vapautuu $mgh \approx 235\,\text{kJ}$. Jos turbiinien läpi virtaa sekunnissa satoja kuutiometrejä, teho on kymmeniä megawatteja tai jopa yli sata megawattia. Teho kasvaa siis kahdesta syystä: kun sekunnissa putoavaa vettä on enemmän ja kun se putoaa korkeammalta. Vuoksen vesi virtaa ensin Tainionkosken ja sitten Imatran voimalaitoksen läpi, joten virtaama on molemmissa sama. Imatran putouskorkeus on noin kolme kertaa suurempi, ja niin on sen tehokin.
 
 ```pysahdy
 Kaksi voimalaa saa saman virtaaman, mutta toisen putouskorkeus on kaksinkertainen. Kumman teho on suurempi ja kuinka paljon?
 ---
-Kaksinkertaisen putouskorkeuden voimalan teho on kaksinkertainen, koska jokaisen sekunnissa putoavan kuutiometrin potentiaalienergia $mgh$ on kaksinkertainen.
+Kaksinkertaisen putouskorkeuden voimalan teho on kaksinkertainen, kun virtaama ja hyötysuhde ovat samat, koska jokaisen sekunnissa putoavan kuutiometrin potentiaalienergia $mgh$ on kaksinkertainen.
 ```
 
 ### Hyötysuhde
@@ -228,4 +228,4 @@ Usein ajatellaan, että voimala tuottaa energiaa. Voimala muuntaa energiaa: vesi
 - Hyötysuhde $\eta = \tfrac{P_\text{a}}{P_\text{o}}$ on enintään $100\,\%$; suuren vesivoimalan hyötysuhde on noin $90\,\%$ ja tuulivoimalan alle $50\,\%$.
 - Vesivoimalan teho on $P = \eta\rho Q g h$: se on verrannollinen virtaamaan ja putouskorkeuteen.
 - Tuulivoimalan teho on $P = \tfrac{1}{2}\eta\rho A v^3$: kun hyötysuhde pysyy likimain vakiona, kaksinkertainen tuulen nopeus antaa noin kahdeksankertaisen tehon, kunnes voimala saavuttaa nimellistehonsa. Hyvin voimakkaassa tuulessa voimala pysäytetään.
-- Energia on teho kertaa aika, $E = Pt$.
+- Energia on teho kertaa aika, $E = Pt$, kun teho on vakio tai $P$ on ajan keskiteho.

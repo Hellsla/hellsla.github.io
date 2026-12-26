@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: c9a5120d4faa9088
+CONTENT-HASH: f34a3c0a528e51cf
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY5/fy5-3/inquiry.json:20 (and lesson.md:3) — "why does the edge move faster" tells the student before Prediction 2 that the "equal speeds" option is wrong; only the ratio is left open. — Ask the hook as "Do Aino and Eetu move equally fast, and in which direction does the one who loses their grip go?"
-- content/en/FY5/fy5-3/lesson.md:64 — the formula name is "rotational frequency", while the text, glossary use and tasks say "rotation frequency". — Use one term.
-- content/en/FY5/fy5-3/lesson.md:27 — "counterclockwise" here, "anticlockwise" elsewhere. — "anticlockwise".
-- content/en/FY5/fy5-3/inquiry.json:160 — Experiment 2 records s and t but never says what to do with them, and the speed is read straight from the readout. — Ask the student to stop timing at any moment and check v = s/t against the formula.
+- lessons/FY5/fy5-3/figures.py:28 — opening illustration: both children stand at about the same distance from the pole, although the question and the description contrast edge and centre. — Move one child to the rim and one beside the pole (teacher-approved figure: needs new approval).
+- content/en/FY5/fy5-3/inquiry.json:20 — "why does the edge move faster" rules out "equal speeds" before Prediction 2. — "Do Aino and Eetu move equally fast, and in which direction does the one who loses their grip go?"
+- content/en/FY5/fy5-3/inquiry.json:156 — Experiment 2 (the only test of Prediction 2) is folded under "More to investigate"; its s and t columns are never used. — Add "core": true and ask to check v = s/t.
+- content/en/FY5/fy5-3/lesson.md:64 — "rotational frequency" here, "rotation frequency" elsewhere; line 27 "counterclockwise" against "anticlockwise". — Use "rotation frequency" and "anticlockwise".
+- itsearvio/en.json:53 — "orbital speed" is not the chapter's term. — "I can calculate the speed on a circular path."
 
 ## Checked
-- Read the whole packet (lesson.md, inquiry.json, exit ticket, sim spec; exercises not in scope); viewed contact sheets 1 and 2; sim.js arrow scaling.
-- Path follows from the prerequisites; both halves of the opening question are answered; no angular quantities.
-- Prediction 1 option figures match their texts (up-right is the tangent) and experiment 1 can refute the others.
-- Option feedback repairs radial-flight, equal-speed, area-scaling and diameter-for-radius errors.
-- Blue arrow length scales with v, so experiment 2's visual comparison works.
-- Figures legible at 390 px; worked example staged in seven steps; hints progressive; simulation controls and readout clear on a phone.
-- Workload fits one lesson; experiment 3 and transfer optional.
+- Path follows from the prerequisites; both halves of the opening question answered; no angular quantities.
+- Prediction 1 option figures match their texts; the cut-string experiment can refute the wrong ones.
+- Feedback repairs radial-flight, equal-speed, area-scaling and diameter-for-radius errors.
+- Theory figures beside their paragraphs at 1280 px, legible at 390 px.
+- Worked example: seven stages.
+- Simulation controls, velocity panel and readout clear on phone and desktop.
+- Captures made with screenshot.py --no-build from the existing preview.
+- Workload fits one lesson.

@@ -1,0 +1,6 @@
+# Numeric exercises whose shown answer is not a rounding of the checked value and is right anyway (scripts/answers_shown.py).
+# id<TAB>reason. Delete a row when the script says it no longer differs.
+fy7-12-L3-04	Turvapyöristys alaspäin (17,37° → 17,3°, B 1028); avain 17,04 on siirretty, jotta 17,4° ei kelpaa.
+fy8-3-L3-04	Turvapyöristys ylöspäin (365,3 → 366 THz, B 1028); avain 372,6 on siirretty.
+fy8-5-L2-04	Turvapyöristys alaspäin (364,70 → 364 nm, B 1028); avain 357,8 on siirretty.
+fy8-15-L3-05	Ratkaisu näyttää 218,471 MeV, avain on sama luku pyöristettynä (218,5).

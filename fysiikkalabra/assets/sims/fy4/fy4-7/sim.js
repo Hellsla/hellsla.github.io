@@ -85,6 +85,7 @@ new p5((p) => {
     OY = 0; p.push(); scene(st, h, hmax, fh); p.pop();
     OY = narrow ? SH : 0; p.push(); p.translate(0, OY); bars(Ek, Ep, Emek, Ek0, fh); p.pop();
     window.simState.labels = labels;
+    window.simState.energiavarit = [EK_C, EP_C, EM_C];   // [E_k, E_p, E_mek] as drawn (B 1039: orange, green, grey)
   };
 
   // wide screen: the energy bars in a band across the top, the ramp under them at the full width; phone (the sim's box under
@@ -210,7 +211,7 @@ new p5((p) => {
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
-    p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === EK_C ? [184, 71, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #b84700, 4,5:1 on light (B 1032)
     labels.push({ s, x0, y0: OY + y - 0.75 * size, x1: x0 + w, y1: OY + y + 0.25 * size });
   }
   function grect(x, y, w, h, stops, r = 4) {

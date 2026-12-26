@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1beb241a2eae9769
+CONTENT-HASH: 5e799f898d592908
 
 ## Blocking
+None.
 
 ## Polish
-- exercises/solutions.md (fy3-9-L3-03, Kaava) — the row $p_\text{raja} = p_0 + \rho g h$ repeats the first row $p = p_0 + \rho g h$ with a new subscript; correct, but one row "$p_\text{raja} = p_0 + \rho g h$ → $h = \dots$" would be enough. Optional.
-- exercises/solutions.md (fy3-9-L2-10, Mallivastaus b) — earlier polish still stands: "mittausepävarmuuden rajoissa" next to the first point 51 kPa above the line (beyond ±30 kPa); the outlier sentence handles it.
+- exercises/solutions.md (fy3-9-L3-04, Vastaus) — the reason 'tulos ilmoitetaan kokonaisina asteina' only repeats the choice — say that T = 349 K has three figures, so the result is known to whole degrees.
 
 ## Checked
-- Every changed Kaava starts from the basic law of the stated process (Boyle $p_1V_1 = p_2V_2$; isobaric $V_1/T_1 = V_2/T_2$; isochoric $p_1/T_1 = p_2/T_2$) and solves the asked quantity symbolically before Sijoitus; each final row is the form substituted into.
-- L2-06 (hose volume): the expansion $p_1V_1 + p_1V_\text{h} = p_4V_4 + p_4V_\text{h}$ → $V_\text{h} = (p_4V_4 - p_1V_1)/(p_1 - p_4)$ re-derived; signs right; with the data 284/142,9 = 1,99 ml.
-- Absolute-zero task: $0 = p_1 + k(\theta_0 - \theta_1)$ → $\theta_0 = \theta_1 - p_1/k$ correct.
-- Tyre (L3-02): total pressure $p_1 = \Delta p_1 + p_0$ first, proportionality on total pressure, gauge reading $p_2 - p_0$ last: right model (351 → 303,1 → 202 kPa).
-- Bicycle pump: $p_1AL_1 = p_2AL_2$ → $L_2 = p_1L_1/p_2$, $s = L_1 - L_2$; 10,07 cm and 29,9 cm recomputed.
-- Bubble: $p_1 = p_0 + \rho g h$ then Boyle; 297,2 kPa and 5,89 cm³ recomputed; the safety sentence keeps the guardrail wording after the paragraph split.
-- Fast compression two-stage Kaava (isothermal then isochoric, $\theta_2 = T_2 - 273{,}15\,\text{K}$) correct.
-- L2-10: $p_2/p_1 = kT_2/(kT_1) = T_2/T_1 = 1{,}50$; k cancels.
-- Other diff hunks only split paragraphs; numbers, Sijoitus and answers unchanged against the previous PASS.
-- Hash the same at start and end.
+- Delta review: L2-01, L2-07, L2-09, L3-04, L3-05, L1-07 and the bubble task, read with their data; other tasks not re-read. The option figures are teacher-approved and were not re-judged.
+- L1-07: 151,5/240 = 0,63125 l, shown as 0,6313 l; answer 0,63 l; answers.py unchanged in value.
+- L2-07: least-squares fit gives k = 0,3625 kPa/°C and −276,2 °C; the residuals of the two named points are 0,04 kPa and the largest is 0,26 kPa, so 'noin 0,04' and 'alle 0,3' are right.
+- L3-04: 349,0 K, 75,9 °C, answer 76 °C. L3-05: 30,4 m, ratios 4,0 and 4,0; the new Kysytty matches part c).
+- L2-09: (100 + 273,15) K = 373,15 K, 149,3 kPa. L2-01: 2,02 m³.
+- Bubble task: 10 m of water adds 98 kPa; the new wording is right and the breathing sentence keeps the guardrail wording.
+- Hash the same at the start and the end.

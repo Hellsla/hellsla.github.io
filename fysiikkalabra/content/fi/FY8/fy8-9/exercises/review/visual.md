@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c286fc176bd43388
+CONTENT-HASH: e3cdcd4e56e6c837
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: c286fc176bd43388
 (none)
 
 ## Checked
-- Own 390 px captures of the built preview, solutions opened: L3-05 task text and Periaate with the new exponential product (fits one line), full card.
-- Changed text, maths and card layout intact; no clipping, overflow or KaTeX errors. Packet captures and 1280 px not opened.
+- Delta: own 390 px captures of preview/fy8-9.html (?ratkaisut=1), solution open: tasks 9-4, 9-10, 9-16, 9-20 and 9-25 (all changed task texts and solution sentences). No KaTeX errors, page width 390, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

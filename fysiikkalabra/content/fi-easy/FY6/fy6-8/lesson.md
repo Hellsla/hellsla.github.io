@@ -252,7 +252,7 @@ Kysytään sisäistä resistanssia $R_\text{s}$ ja oikosulkuvirtaa $I_\text{k}$.
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Ei tarvita. Kaikki suureet ovat perusyksiköissä, ja $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
+**Yksikkömuunnokset.** Ei tarvita. Kaikki suureet ovat SI-yksiköissä, ja $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 
 <!-- vaihe -->
 
@@ -287,4 +287,4 @@ Toinen virhekäsitys on, että pariston jännite on aina siihen painettu $1{,}5\
 - Napajännite on $U = E - R_\text{s} I$. Se pienenee virran kasvaessa. Ilman virtaa napajännite on lähdejännite.
 - Kuormitusvastuksen kanssa virta on $I = E : (R + R_\text{s})$. Oikosulkuvirta $I_\text{k} = E : R_\text{s}$ on suurin mahdollinen virta. Oikosulku on vaarallinen.
 - Pariston $(I, U)$-kuvaaja on laskeva suora. Se leikkaa pystyakselin lähdejännitteen kohdalla, ja sen kulmakerroin on $-R_\text{s}$.
-- Sarjaan kytkettyjen paristojen lähdejännitteet ja sisäiset resistanssit summautuvat. Rinnan kytkettyjen samanlaisten paristojen lähdejännite on sama kuin yhden, ja sisäinen resistanssi on $R_{\text{s}1} : n$.
+- Kun sarjaan kytketyt paristot ovat samoin päin, niiden lähdejännitteet summautuvat. Väärin päin olevan pariston lähdejännite vähennetään. Sisäiset resistanssit summautuvat aina. Rinnan kytkettyjen samanlaisten paristojen lähdejännite on sama kuin yhden, ja sisäinen resistanssi on $R_{\text{s}1} : n$.

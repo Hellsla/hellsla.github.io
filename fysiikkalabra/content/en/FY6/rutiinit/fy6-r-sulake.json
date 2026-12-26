@@ -7,7 +7,7 @@
    "kysymys": "What current flows through the fuse?",
    "ratkaisu": [
     "**Given and asked.** Given: powers ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ and ${{p3}}\\,\\text{W}$ and $U=230\\,\\text{V}$. Asked: the current of the branch circuit.",
-    "**Principle.** The devices are in parallel, so their currents add in the fuse.",
+    "**Principle.** The devices are in parallel, so their currents add in the fuse. In this model the current is $I=P:U$, as for heating devices.",
     "**Formula.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Conversion.** The powers are already in watts.",
     "**Substitution.** $I=\\dfrac{ {{p1}}\\,\\text{W}+{{p2}}\\,\\text{W}+{{p3}}\\,\\text{W} }{230\\,\\text{V}}$",
@@ -26,7 +26,7 @@
    "kuva_alt": "Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3.",
    "ratkaisu": [
     "**Given and asked.** Given: powers ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ and ${{p3}}\\,\\text{kW}$ and $U=230\\,\\text{V}$. Asked: the current of the branch circuit.",
-    "**Principle.** The devices are in parallel, so their currents add in the fuse.",
+    "**Principle.** The devices are in parallel, so their currents add in the fuse. In this model the current is $I=P:U$, as for heating devices.",
     "**Formula.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Conversion.** With the voltage in kilovolts, $U=0.230\\,\\text{kV}$, the powers can stay in kilowatts.",
     "**Substitution.** The total power of the devices is $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Compare it with the power at which the current is $16\\,\\text{A}$: $P_\\text{max}=UI=0.230\\,\\text{kV}\\cdot16\\,\\text{A}=3.68\\,\\text{kW}$.",
@@ -44,7 +44,7 @@
    "kuva_alt": "Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3.",
    "ratkaisu": [
     "**Given and asked.** Given: powers ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ and ${{p3}}\\,\\text{kW}$ and $U=230\\,\\text{V}$. Asked: the current of the branch circuit.",
-    "**Principle.** The devices are in parallel, so their currents add in the fuse.",
+    "**Principle.** The devices are in parallel, so their currents add in the fuse. In this model the current is $I=P:U$, as for heating devices.",
     "**Formula.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Conversion.** With the voltage in kilovolts, $U=0.230\\,\\text{kV}$, the powers can stay in kilowatts.",
     "**Substitution.** The total power of the devices is $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Compare it with the power at which the current is $16\\,\\text{A}$: $P_\\text{max}=UI=0.230\\,\\text{kV}\\cdot16\\,\\text{A}=3.68\\,\\text{kW}$.",

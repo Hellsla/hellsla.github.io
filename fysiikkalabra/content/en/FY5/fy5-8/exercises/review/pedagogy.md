@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0999cf6e4543450a
+CONTENT-HASH: 75cce22eed2cc9c8
 
 ## Blocking
 none
@@ -8,6 +8,8 @@ none
 none
 
 ## Checked
-- Delta only: L3-04 stem, "forces of different sizes" to "different weights".
-- More concrete set-up; F_v is still defined as the stretching force in the next sentence.
-- Parts a–c unchanged; nothing disclosed; no captures needed.
+- Delta: L2 answer 24 N/m with tolerance 0.03 still accepts 24.4; the two-figure reason is stated.
+- Crossbow "bow" versus "string" wording is now correct in stem and solution.
+- Slope is read from a point of the line that is not a measured point.
+- Work-area check against the triangle and rectangle is followable.
+- figures.json description of the student's diagram gives no verdict away.

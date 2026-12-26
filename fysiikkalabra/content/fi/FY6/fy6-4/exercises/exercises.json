@@ -379,12 +379,12 @@
         "error",
         "reasoning"
       ],
-      "text": "Piirilevyllä vastus $R_1 = 70\\,\\Omega$ on sarjassa kahden rinnan kytketyn vastuksen $R_2 = 110\\,\\Omega$ ja $R_3 = 110\\,\\Omega$ kanssa. Levyn kokonaisresistanssiksi mitataan ohmimittarilla $180\\,\\Omega$, vaikka piirikaavion mukaan sen pitäisi olla toinen. Levyyn kytketään $9{,}0\\,\\text{V}$:n paristo, ja ampeerimittarit antavat taulukon lukemat (esimerkkiaineisto). Kytkentävirhe voi olla vastuksen irtoaminen johtimesta, mutta mittarit ja vastusten arvot ovat kunnossa.\n\na) Laske kokonaisresistanssi, joka levyllä pitäisi olla, kun kytkentä on oikein.\n\nb) Laske kokonaisresistanssi, jos rinnakkaisosasta puuttuu toinen haara (vastus on irti johtimesta). Päättele taulukon lukemista, kumpi vastuksista $R_2$ ja $R_3$ on irti.\n\nc) Laske, kuinka suuri virta kulkisi vastuksen $R_3$ läpi, kun vika on korjattu ja levy on kytketty samaan paristoon.\n\nVastauslaatikkoon tulee c-kohdan virta.",
+      "text": "Piirilevyllä vastus $R_1 = 70\\,\\Omega$ on sarjassa kahden rinnan kytketyn vastuksen $R_2 = 110\\,\\Omega$ ja $R_3 = 110\\,\\Omega$ kanssa. Levyn kokonaisresistanssiksi mitataan yleismittarilla $180\\,\\Omega$, vaikka piirikaavion mukaan sen pitäisi olla toinen. Levyyn kytketään $9{,}0\\,\\text{V}$:n paristo, ja virtamittarit antavat taulukon lukemat (esimerkkiaineisto). Kytkentävirhe voi olla vastuksen irtoaminen johtimesta, mutta mittarit ja vastusten arvot ovat kunnossa.\n\na) Laske kokonaisresistanssi, joka levyllä pitäisi olla, kun kytkentä on oikein.\n\nb) Laske kokonaisresistanssi, jos rinnakkaisosasta puuttuu toinen haara (vastus on irti johtimesta). Päättele taulukon lukemista, kumpi vastuksista $R_2$ ja $R_3$ on irti.\n\nc) Laske, kuinka suuri virta kulkisi vastuksen $R_3$ läpi, kun vika on korjattu ja levy on kytketty samaan paristoon.\n\nVastauslaatikkoon tulee c-kohdan virta.",
       "answer": 36,
       "unit": "mA",
       "tolerance": 0.03,
       "data": {
-        "caption": "Ampeerimittarien lukemat",
+        "caption": "Virtamittarien lukemat",
         "columns": [
           "Mittauskohta",
           "$I\\,(\\text{mA})$"

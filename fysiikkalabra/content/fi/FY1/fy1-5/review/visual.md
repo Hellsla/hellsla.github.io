@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ac590c308e91f948
+CONTENT-HASH: 95133873ad100433
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: fig-1…9-390, fig-row-1280, sim-390, open-exit-1280, stage-selita-390-1.
+batch delta review: added sentence "Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia." seen in the conclusion card at 390 px (stage-tutki-390, last two segments): natural wording, consistent with the model answer's terms, wraps cleanly, nothing clipped; captures current (stamp matches hash); packet captures opened as montages (sim, fig 1-9, fig-row), no visible regressions.

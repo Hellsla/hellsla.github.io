@@ -61,13 +61,13 @@
       "choices": [
         {
           "text": "The terminal voltage stays the same, because the voltage of a battery is always the voltage marked on it.",
-          "feedback": "The readings of the model refute this: the terminal voltage is $1.561\\,\\text{V}$ at a current of $0.195\\,\\text{A}$ but only $1.333\\,\\text{V}$ at $1.333\\,\\text{A}$. The marking on a battery gives the source voltage only approximately, and the larger the current, the more of it is left across the internal resistance of the battery itself.",
+          "feedback": "In the model, something different happens: the terminal voltage is $1.561\\,\\text{V}$ at a current of $0.195\\,\\text{A}$ but only $1.333\\,\\text{V}$ at $1.333\\,\\text{A}$. The marking on a battery gives the source voltage only approximately, and the larger the current, the more of it is left across the internal resistance of the battery itself.",
           "figure": "fy6-8/opt-flat"
         },
         {
           "text": "The terminal voltage decreases, and the $(I, U)$ points lie on a descending straight line.",
           "correct": true,
-          "feedback": "The readings of the model support this: when the current grows from $0.195\\,\\text{A}$ to $1.333\\,\\text{A}$, the terminal voltage decreases from $1.561\\,\\text{V}$ to $1.333\\,\\text{V}$, and the points lie on the same straight line. Every ampere reduces the terminal voltage by the same amount, because the voltage $R_\\text{s} I$ across the internal resistance of the battery is proportional to the current.",
+          "feedback": "This is exactly what happens in the model: when the current grows from $0.195\\,\\text{A}$ to $1.333\\,\\text{A}$, the terminal voltage decreases from $1.561\\,\\text{V}$ to $1.333\\,\\text{V}$, and the points lie on the same straight line. Every ampere reduces the terminal voltage by the same amount, because the voltage $R_\\text{s} I$ across the internal resistance of the battery is proportional to the current.",
           "figure": "fy6-8/opt-line-down"
         },
         {
@@ -96,7 +96,7 @@
       "choices": [
         {
           "text": "The terminal voltage doubles, because there are two batteries.",
-          "feedback": "The readings of the model refute this: with one battery the terminal voltage is $1.333\\,\\text{V}$ and with two in parallel $1.455\\,\\text{V}$, not double. The rises of potential of batteries in parallel are not added, because each charge passes through only one battery. A series connection gives a doubled source voltage."
+          "feedback": "In the model, something different happens: with one battery the terminal voltage is $1.333\\,\\text{V}$ and with two in parallel $1.455\\,\\text{V}$, not double. The rises of potential of batteries in parallel are not added, because each charge passes through only one battery. A series connection gives a doubled source voltage."
         },
         {
           "text": "The terminal voltage stays exactly the same, because in a parallel connection the source voltage is the same as for one battery.",
@@ -105,7 +105,7 @@
         {
           "text": "The terminal voltage grows slightly, because the internal resistances of the two batteries are in parallel.",
           "correct": true,
-          "feedback": "The readings of the model support this: the terminal voltage grows from $1.333\\,\\text{V}$ to $1.455\\,\\text{V}$. The source voltage is the same as for one battery, but the internal resistance is halved, so less voltage is left across the internal resistance. Connected in series, the same batteries would give a terminal voltage of $2.286\\,\\text{V}$."
+          "feedback": "This is exactly what happens in the model: the terminal voltage grows from $1.333\\,\\text{V}$ to $1.455\\,\\text{V}$. The source voltage is the same as for one battery, but the internal resistance is halved, so less voltage is left across the internal resistance. Connected in series, the same batteries would give a terminal voltage of $2.286\\,\\text{V}$."
         },
         {
           "text": "The terminal voltage decreases, because the current is shared between two batteries and each gives less.",
@@ -322,13 +322,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "On the basis of your tables, write: how does the terminal voltage depend on the current, and where on the graph can the source voltage and the internal resistance be found? What did the series and parallel connections do to the terminal voltage with a load of $1.0\\,\\Omega$?",
+      "prompt": "On the basis of your tables, write: how does the terminal voltage depend on the current, and where on the graph can the source voltage and the internal resistance be found? What did the series and parallel connections do to the terminal voltage with a load of $1.0\\,\\Omega$? Also say whether the numbers are model values or measured results.",
       "model": "The terminal voltage of the new battery decreased steadily as the current grew: at a current of $0.195\\,\\text{A}$ it was $1.561\\,\\text{V}$ and at $1.333\\,\\text{A}$ only $1.333\\,\\text{V}$, and the points lay on a descending straight line. The line meets the vertical axis at the source voltage $1.60\\,\\text{V}$, because without a current the terminal voltage is the source voltage. The slope of the line gives the internal resistance: $0.191\\,\\text{V} : 0.952\\,\\text{A} \\approx 0.20\\,\\Omega$. With a load of $1.0\\,\\Omega$ the terminal voltage of one battery was $1.333\\,\\text{V}$, of two in series $2.286\\,\\text{V}$ and of two in parallel $1.455\\,\\text{V}$. The series connection doubles the source voltage, but also the internal resistance. The parallel connection keeps the source voltage the same and halves the internal resistance, so the terminal voltage grows only a little. The values are calculated by the model: in the model the source voltage and the internal resistance are constants.",
       "criteria": [
         "The answer says that the terminal voltage decreases as the current grows so that the $(I, U)$ points lie on a descending straight line, and justifies it with numbers from the table.",
         "The answer says that the source voltage is where the line meets the vertical axis, that is the terminal voltage without a current.",
         "The answer says that the internal resistance is obtained from the ratio of the change of the terminal voltage to the change of the current, that is from the slope of the line.",
-        "The answer compares the connections with numbers: the series connection gives the largest terminal voltage, and the parallel connection raises it only a little, because the internal resistance decreases but the source voltage does not change."
+        "The answer compares the connections with numbers: the series connection gives the largest terminal voltage, and the parallel connection raises it only a little, because the internal resistance decreases but the source voltage does not change.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {
@@ -482,7 +483,7 @@
       "title": "3. Explain the connections",
       "optional": true,
       "prompt": "Using the model of a battery, explain why two identical batteries give a doubled source voltage when connected in series but the same source voltage as one battery when connected in parallel. When is the parallel connection useful?",
-      "model": "In a series connection the charge passes through both batteries one after the other. In each ideal source the potential rises by $E$, so the rises are added and the source voltage is $2E$. At the same time both internal resistances are in the same loop one after the other, so the internal resistance is $2R_\\text{s}$. In a parallel connection the batteries are parallel branches between the same two points. Each charge passes through only one battery, so the potential rises by only $E$. The current is shared between two branches, so only half of the voltage is left across each internal resistance, and the internal resistance is $R_\\text{s} : 2$. The parallel connection is useful when a large current or a long operating time is needed at the same voltage: the terminal voltage drops less, and each battery gives only part of the current.",
+      "model": "In a series connection the charge passes through both batteries one after the other. In each ideal source the potential rises by $E$, so the rises are added and the source voltage is $2E$. At the same time both internal resistances are in the same loop one after the other, so the internal resistance is $2R_\\text{s}$. In a parallel connection the batteries are parallel branches between the same two points. Each charge passes through only one battery, so the potential rises by only $E$. The current is shared between two branches, so for the same total current only half of the voltage that would be across the internal resistance of a single battery is left across each internal resistance, and the internal resistance of the combination is $R_\\text{s} : 2$. The parallel connection is useful when a large current or a long operating time is needed at the same voltage: the terminal voltage drops less, and each battery gives only part of the current.",
       "criteria": [
         "The answer justifies the source voltage $2E$ of the series connection by the charge passing through both sources and the rises being added.",
         "The answer justifies the source voltage $E$ of the parallel connection by each charge passing through only one battery.",

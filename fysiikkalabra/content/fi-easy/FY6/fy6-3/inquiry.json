@@ -60,13 +60,13 @@
       "choices": [
         {
           "text": "Virta kaksinkertaistuu, koska virta on suoraan verrannollinen jännitteeseen.",
-          "feedback": "Mallin arvot kumoavat tämän. Virta kasvaa $0{,}182\\,\\text{A}$:sta vain $0{,}250\\,\\text{A}$:iin, noin 1,4-kertaiseksi. Suora verrannollisuus pätee vain, jos resistanssi pysyy samana. Lampun lanka kuumenee, kun jännite kasvaa, ja kuuman langan resistanssi on suurempi. Suhde $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin.",
+          "feedback": "Mallissa käy toisin. Virta kasvaa $0{,}182\\,\\text{A}$:sta vain $0{,}250\\,\\text{A}$:iin, noin 1,4-kertaiseksi. Suora verrannollisuus pätee vain, jos resistanssi pysyy samana. Lampun lanka kuumenee, kun jännite kasvaa, ja kuuman langan resistanssi on suurempi. Suhde $U : I$ kasvaa $8{,}2\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin.",
           "figure": "fy6-3/opt-double"
         },
         {
           "text": "Virta kasvaa, mutta alle kaksinkertaiseksi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Virta kasvaa $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin eli noin 1,4-kertaiseksi. Suhde $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin. Lanka kuumenee, ja kuuman metallin resistanssi on suurempi.",
+          "feedback": "Mallissa käy juuri näin. Virta kasvaa $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin eli noin 1,4-kertaiseksi. Suhde $U : I$ kasvaa $8{,}2\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin. Lanka kuumenee, ja kuuman metallin resistanssi on suurempi.",
           "figure": "fy6-3/opt-less"
         },
         {
@@ -95,12 +95,12 @@
       "choices": [
         {
           "text": "Resistanssi pysyy samana, koska lanka on samaa ainetta.",
-          "feedback": "Mallin arvot kumoavat tämän. Langan, jonka pituus on $1{,}00\\,\\text{m}$, resistanssi on $2{,}50\\,\\Omega$. Langan, jonka pituus on $2{,}00\\,\\text{m}$, resistanssi on $5{,}00\\,\\Omega$. Aine määrää resistiivisyyden, mutta resistanssi riippuu myös langan mitoista. Pitkässä langassa elektronit törmäilevät ioneihin pidemmän matkan."
+          "feedback": "Mallissa käy toisin. Langan, jonka pituus on $1{,}00\\,\\text{m}$, resistanssi on $2{,}50\\,\\Omega$. Langan, jonka pituus on $2{,}00\\,\\text{m}$, resistanssi on $5{,}00\\,\\Omega$. Aine määrää resistiivisyyden, mutta resistanssi riippuu myös langan mitoista. Pitkässä langassa elektronit törmäilevät ioneihin pidemmän matkan."
         },
         {
           "text": "Resistanssi kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Langassa, jonka pituus on $1{,}00\\,\\text{m}$, virta on $0{,}600\\,\\text{A}$ ja $U : I = 2{,}50\\,\\Omega$. Langassa, jonka pituus on $2{,}00\\,\\text{m}$, virta on $0{,}300\\,\\text{A}$ ja resistanssi $5{,}00\\,\\Omega$. Kaksi kertaa pidempi lanka on kuin kaksi lyhyttä lankaa peräkkäin."
+          "feedback": "Mallissa käy juuri näin. Langassa, jonka pituus on $1{,}00\\,\\text{m}$, virta on $0{,}600\\,\\text{A}$ ja $U : I = 2{,}50\\,\\Omega$. Langassa, jonka pituus on $2{,}00\\,\\text{m}$, virta on $0{,}300\\,\\text{A}$ ja resistanssi $5{,}00\\,\\Omega$. Kaksi kertaa pidempi lanka on kuin kaksi lyhyttä lankaa peräkkäin."
         },
         {
           "text": "Resistanssi puolittuu, koska pidemmässä langassa on enemmän elektroneja kuljettamassa virtaa.",
@@ -108,7 +108,7 @@
         },
         {
           "text": "Resistanssi nelinkertaistuu, koska sekä matka että törmäykset kaksinkertaistuvat.",
-          "feedback": "Mallin arvot kumoavat tämän. Resistanssit ovat $2{,}50\\,\\Omega$ ja $5{,}00\\,\\Omega$, eli resistanssi kaksinkertaistuu. Törmäysten määrä kasvaa samassa suhteessa kuin matka. Ne eivät ole kaksi eri tekijää."
+          "feedback": "Mallissa käy toisin. Resistanssit ovat $2{,}50\\,\\Omega$ ja $5{,}00\\,\\Omega$, eli resistanssi kaksinkertaistuu. Törmäysten määrä kasvaa samassa suhteessa kuin matka. Ne eivät ole kaksi eri tekijää."
         }
       ]
     },
@@ -117,7 +117,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse komponentti, säädä jännitettä ja lue mittarit. Merkitse lukemat kuvaajaan. Katso, millainen komponentin ominaiskäyrä tulee.",
-      "howto": "Valitse *Komponentti*: vastus, hehkulamppu tai konstantaanilanka. Säädä jännitelähteen jännitettä $U$. Jännitemittari näyttää komponentin jännitteen. Virtamittari näyttää komponentin läpi kulkevan virran. *Merkitse piste* lisää lukemat $(I, U)$-kuvaajaan. Kuvaaja näyttää valitun komponentin pisteet. *Tyhjennä kuvaaja* poistaa ne. Langan pituus ja poikkipinta-ala vaikuttavat vain konstantaanilankaan. Lanka on piirretty mittakaavassa. Violetit pisteet näyttävät sovitun virran suunnan plusnavasta miinusnapaan. Ne liikkuvat sitä nopeammin, mitä suurempi virta on. *Nopeus* muuttaa vain niiden tahtia.",
+      "howto": "Valitse *Komponentti*: vastus, hehkulamppu tai konstantaanilanka. Säädä jännitelähteen jännitettä $U$. Jännitemittari näyttää komponentin jännitteen. Virtamittari näyttää komponentin läpi kulkevan virran. *Merkitse piste* lisää lukemat $(I, U)$-kuvaajaan. Kuvaaja näyttää valitun komponentin pisteet. *Tyhjennä kuvaaja* poistaa ne. Käyrä tulee näkyviin, kun olet merkinnyt kolme pistettä. Langan pituus ja poikkipinta-ala vaikuttavat vain konstantaanilankaan. Lanka on piirretty mittakaavassa. Violetit pisteet näyttävät sovitun virran suunnan plusnavasta miinusnapaan. Ne liikkuvat sitä nopeammin, mitä suurempi virta on. *Nopeus* muuttaa vain niiden tahtia.",
       "model": "Mittarit ovat ihanteellisia. Virtamittarin resistanssi on nolla, eikä jännitemittarin läpi kulje virtaa. Mittarit eivät siis muuta piiriä. Vastuksen ja konstantaanilangan lämpötila pysyy samana, joten niiden resistanssi ei muutu jännitteen mukana. Konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän. Hehkulampun malli jäljittelee tavallisen $3\\,\\text{V}$:n lampun toimintaa. Lanka kuumenee, kun jännite kasvaa, ja sen resistanssi kasvaa kylmän lampun arvosta $1{,}0\\,\\Omega$ arvoon $12{,}0\\,\\Omega$. Lukemat ovat mallin arvoja. Ne eivät ole mittauksia.",
       "calc": "Mittarit näyttävät jännitteen $U$ ja virran $I = U : R$. Vastuksen resistanssi on $R = 10\\,\\Omega$. Langan resistanssi on $R = \\rho l : A$. Konstantaanin resistiivisyys on $\\rho = 5{,}0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$. Poikkipinta-ala $A$ muutetaan neliömetreiksi, $1\\,\\text{mm}^2 = 10^{-6}\\,\\text{m}^2$. Lampun resistanssi riippuu jännitteestä:\n\n$$R = R_\\text{k} + (R_\\text{n} - R_\\text{k}) \\left(\\frac{U}{U_\\text{n}}\\right)^{0{,}6}$$\n\nTässä $R_\\text{k} = 1{,}0\\,\\Omega$, $R_\\text{n} = 12{,}0\\,\\Omega$ ja $U_\\text{n} = 3{,}0\\,\\text{V}$. Kaava on malli, joka jäljittelee oikean lampun toimintaa. Se ei ole fysiikan laki. Haalea käyrä on laskettu samoilla kaavoilla jännitteillä 0–$3{,}0\\,\\text{V}$."
     },
@@ -319,8 +319,8 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: millä komponentilla suhde $U : I$ pysyi samana jännitteestä riippumatta? Millä komponentilla se muuttui? Miksi lampun suhde muuttui? Miten langan resistanssi riippui sen pituudesta?",
-      "model": "Vastuksella $U : I$ oli joka jännitteellä $10\\,\\Omega$, esimerkiksi $1{,}50\\,\\text{V} : 0{,}150\\,\\text{A} = 10{,}0\\,\\Omega$. Virta on siis suoraan verrannollinen jännitteeseen, ja vastus noudattaa Ohmin lakia. Sen ominaiskäyrä on suora, joka kulkee origon kautta. Lampulla suhde kasvoi jännitteen mukana: $1{,}5\\,\\text{V}$:lla se oli $8{,}3\\,\\Omega$ ja $3{,}0\\,\\text{V}$:lla $12{,}0\\,\\Omega$. Ominaiskäyrä kaartuu. Mitä suurempi jännite on, sitä kuumemmaksi lanka kuumenee. Kuuman metallin resistanssi on suurempi. Konstantaanilangan resistanssi kaksinkertaistui, kun pituus kaksinkertaistui: $1{,}00\\,\\text{m}$:llä se oli $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:llä $5{,}00\\,\\Omega$. Arvot ovat mallin arvoja. Mallissa mittarit ovat ihanteellisia, ja vastuksen ja langan lämpötila pysyy samana.",
+      "prompt": "Kirjoita taulukoidesi perusteella: millä komponentilla suhde $U : I$ pysyi samana jännitteestä riippumatta? Millä komponentilla se muuttui? Miksi lampun suhde muuttui? Miten langan resistanssi riippui sen pituudesta? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
+      "model": "Vastuksella $U : I$ oli joka jännitteellä $10\\,\\Omega$, esimerkiksi $1{,}50\\,\\text{V} : 0{,}150\\,\\text{A} = 10{,}0\\,\\Omega$. Virta on siis suoraan verrannollinen jännitteeseen, ja vastus noudattaa Ohmin lakia. Sen ominaiskäyrä on suora, joka kulkee origon kautta. Lampulla suhde kasvoi jännitteen mukana: $1{,}5\\,\\text{V}$:lla se oli $8{,}2\\,\\Omega$ ja $3{,}0\\,\\text{V}$:lla $12{,}0\\,\\Omega$. Ominaiskäyrä kaartuu. Mitä suurempi jännite on, sitä kuumemmaksi lanka kuumenee. Kuuman metallin resistanssi on suurempi. Konstantaanilangan resistanssi kaksinkertaistui, kun pituus kaksinkertaistui: $1{,}00\\,\\text{m}$:llä se oli $2{,}50\\,\\Omega$ ja $2{,}00\\,\\text{m}$:llä $5{,}00\\,\\Omega$. Arvot ovat mallin arvoja. Mallissa mittarit ovat ihanteellisia, ja vastuksen ja langan lämpötila pysyy samana.",
       "criteria": [
         "Laskin suhteen $U : I$ ja totesin sen vakioksi vastuksella.",
         "Totesin lampun suhteen kasvavan jännitteen mukana ja selitin sen langan kuumenemisella.",

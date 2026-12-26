@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1ad970466911dfdb
+CONTENT-HASH: 5de17972a3019d08
 
 ## Blocking
 - None.
@@ -9,4 +9,4 @@ CONTENT-HASH: 1ad970466911dfdb
 - A money answer with three significant figures (0,300 €) reads oddly.
 
 ## Checked
-Round 2: regenerated rows (first, middle, last per variant), error formulas against raw values, fi texts, ranges. Cents and forgot-30-days values now match their feedback; one skill, fits fy6-7.
+Previous PASS matched its commit exactly (hash recomputed there); judged the whole diff of the template since (fi; the en and fi-easy sentence changes read too), with the packet's row ranges. The new principle sentence is correct and says that fixed charges are left out; no answer is disclosed; one skill, fits fy6-7.

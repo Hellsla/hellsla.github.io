@@ -7,7 +7,7 @@
    "kysymys": "Kuinka suuri virta kulkee sulakkeen läpi?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: tehot ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ ja ${{p3}}\\,\\text{W}$ sekä $U=230\\,\\text{V}$. Kysytty: ryhmäjohdon virta.",
-    "**Periaate.** Laitteet ovat rinnan, joten niiden virrat lasketaan yhteen sulakkeessa.",
+    "**Periaate.** Laitteet ovat rinnan, joten niiden virrat lasketaan yhteen sulakkeessa. Tässä mallissa virta on $I=P:U$, kuten lämmittävissä laitteissa.",
     "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Muunnos.** Tehot ovat jo watteina.",
     "**Sijoitus.** $I=\\dfrac{ {{p1}}\\,\\text{W}+{{p2}}\\,\\text{W}+{{p3}}\\,\\text{W} }{230\\,\\text{V}}$",
@@ -26,7 +26,7 @@
    "kuva_alt": "Kytkentäkaavio: vaihtojännitelähde, sulake ja kolme rinnankytkettyä laitetta, joiden tehot ovat P1, P2 ja P3.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: tehot ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$ sekä $U=230\\,\\text{V}$. Kysytty: ryhmäjohdon virta.",
-    "**Periaate.** Laitteet ovat rinnan, joten niiden virrat lasketaan yhteen sulakkeessa.",
+    "**Periaate.** Laitteet ovat rinnan, joten niiden virrat lasketaan yhteen sulakkeessa. Tässä mallissa virta on $I=P:U$, kuten lämmittävissä laitteissa.",
     "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Muunnos.** Kun jännite ilmoitetaan kilovoltteina, $U=0{,}230\\,\\text{kV}$, tehot voi pitää kilowatteina.",
     "**Sijoitus.** Laitteiden yhteisteho on $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Sitä verrataan tehoon, jolla virta on $16\\,\\text{A}$: $P_\\text{max}=UI=0{,}230\\,\\text{kV}\\cdot16\\,\\text{A}=3{,}68\\,\\text{kW}$.",
@@ -44,7 +44,7 @@
    "kuva_alt": "Kytkentäkaavio: vaihtojännitelähde, sulake ja kolme rinnankytkettyä laitetta, joiden tehot ovat P1, P2 ja P3.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: tehot ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$ sekä $U=230\\,\\text{V}$. Kysytty: ryhmäjohdon virta.",
-    "**Periaate.** Laitteet ovat rinnan, joten niiden virrat lasketaan yhteen sulakkeessa.",
+    "**Periaate.** Laitteet ovat rinnan, joten niiden virrat lasketaan yhteen sulakkeessa. Tässä mallissa virta on $I=P:U$, kuten lämmittävissä laitteissa.",
     "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
     "**Muunnos.** Kun jännite ilmoitetaan kilovoltteina, $U=0{,}230\\,\\text{kV}$, tehot voi pitää kilowatteina.",
     "**Sijoitus.** Laitteiden yhteisteho on $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Sitä verrataan tehoon, jolla virta on $16\\,\\text{A}$: $P_\\text{max}=UI=0{,}230\\,\\text{kV}\\cdot16\\,\\text{A}=3{,}68\\,\\text{kW}$.",

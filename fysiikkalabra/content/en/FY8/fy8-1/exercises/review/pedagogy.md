@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 03f9fbe5d2834594
+CONTENT-HASH: f376700413511986
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review of the changed text (last commit, end-of-course corrections).
-- L-task with the wave-model estimate: the collecting area is now stated as about a tenth of an atom's cross-section, which matches the area 1.0e-20 m^2; data, answer and solution are consistent.
+- Delta: fy8-1-L1-06 answer and options now say "released per second", consistent with its feedback and solution.
+- Delta: fy8-1-L1-07 mistake feedback now names the joule and electronvolt mismatch and matches the value it catches (work function left in eV).

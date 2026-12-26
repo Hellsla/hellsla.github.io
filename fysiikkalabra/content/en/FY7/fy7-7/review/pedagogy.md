@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 14c5173659204019
+CONTENT-HASH: 320a77a733d28c90
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md — the new paragraph calls the coil's angle $\varphi$, the peak-value derivation uses $\theta$ (velocity to field) — add there that $\theta$ equals the turning angle $\varphi$.
-- lesson.md, first Key idea paragraph is now over 200 words — start new paragraphs at "When the plane of the coil" and at "The flux in the positions in between".
+- lesson.md "Why the voltage is sinusoidal"/"Where the peak value comes from" — the coil's turning angle is $\varphi$ in the Key idea but $\theta$ (velocity to field) in the derivation and the simulation — add in the derivation that $\theta$ equals the turning angle $\varphi$.
+- inquiry.json koe-1 `intro` — pausing exactly at the voltage peak is hard at normal speed — add "set the animation speed to slow".
 
 ## Checked
-batch delta review: added flux derivation $\Phi=BA\cos\varphi$ and reason for $\sqrt{2}$; no jump, matches the formula section and figures, prediction not pre-empted; recoloured figures read well.
+- Opening question is answered (change of flux reverses every half turn; 50 Hz); slot goals including sinusoidal justification and wind power covered.
+- Both predictions are arguable beforehand and refuted or confirmed by experiment 1; theory comes after.
+- Simulation captures: position, flux and voltage consistent (θ = 90° gives Φ = 0, e = 2.51 V); controls and readout usable at 390 and 1280 px.
+- Figures sit with their text and are legible at 366 px; worked example staged, seven steps.
+- Checks, transfer hints and mistake feedback address real misconceptions; exit ticket tests the core idea; workload one lesson.

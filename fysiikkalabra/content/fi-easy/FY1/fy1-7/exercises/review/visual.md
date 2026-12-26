@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a023e933704b6d93
+CONTENT-HASH: a0f516482d1a093e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy1-7-L1-10 Mallivastaus — only says the estimate is made first — give its content (about $2\cdot10^{2}\,\text{kg}$).
+- [Minor] 7-25 solution: the sentences before say the mass is exact, so mark the alternative reading as a contrast: "Jos $520\,\text{g}$ kuitenkin luetaan mittausarvoksi, …".
 
 ## Checked
-- Delta: fy1-7-L1-07 with the three changed options and the opened solution at 390 px (own capture from preview/fi-easy/fy1-7.html): options distinct, Finnish natural, nothing clipped; 1280 px captured, not opened.
-- fi-easy-fy1-7-L1-10-390.png.
+- Own 360 px renders of the current preview, hints/solutions open: card 7-25 (task and solution); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

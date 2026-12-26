@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a9c9bf0023a687aa
+CONTENT-HASH: 8e0732f0b5b9a9db
 
 ## Blocking
 None.
@@ -8,8 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta judged: only the two mistake hints added back, L2-06 value 16 and L3-06 value -189.35.
-- L2-06: 61 Mt - 45 Mt = 16 Mt, a change in millions of tonnes as the hint says; the answer is 16 : 61 = 26.2 %.
-- L3-06: 57.47 - 246.82 = -189.35 g/kWh, as the hint says; the answer is -189.35 : 246.82 = -76.7 %.
-- Neither value is within the tolerance of its answer or equal to the other mistake value of its task.
-- Hash the same at the start and at the end. The rest of the set was not judged again; the built page was not opened.
+- Delta judged: L3-06, the hyphen in "tuotanto-osuuksien" in the task and its solution; no physics changed.
+- L3-06 recomputed: Finland -189.35 g/kWh, -76.7 %; Poland -366.0, -38.3 %; Denmark -513.48, -81.8 %.
+- The rest of the set was not judged again.
+- Hash the same at the start and at the end.

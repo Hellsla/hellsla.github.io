@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 82eb3e27bdf5999b
+CONTENT-HASH: 475bee4871d16b71
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] lesson.md, "Transmission loss" (carried, not re-checked) — paragraph of about 175 words — split before "About $36\,\text{TWh}$".
+- [Minor] lesson.md:32 (carried, not re-checked) — paragraph of about 165 words — split before "The same power can be transferred".
 
 ## Checked
-- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: check-c2 card (four shortened options, feedback).
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- Delta: fy2-7-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; the changed criterion (hidden until opened) read in the diff.
+- The new sentence is idiomatic and clear, sits inside the card and wraps without clipping; the surrounding layout holds.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

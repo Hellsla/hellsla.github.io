@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7bba268e3481139f
+CONTENT-HASH: 67a42dd947e186b4
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta only, in its context. Hash the same at the start and at the end.
-- L2-04: 0.45 mN at constant voltage; the hint for 1.35 rightly rules out the inverse-square law.
-- L3-01: 337.5 V; the hint now says the mass stays the same.
-- E · d = 408, 393, 408, 390, 408, 394 V: no systematic growth or fall, mean 400 V.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- 3.0 kV/mm · 5 mm = 15 kV, factor 1.5 below the limit, so 10⁴ V; feedback, solution and answer now agree.
+- Description of the field-line figure: twelve lines, denser near the charges, equal numbers leave and arrive.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.

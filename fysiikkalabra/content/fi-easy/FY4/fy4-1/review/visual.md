@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b43fb60cb590589a
+CONTENT-HASH: f9ed59543ac4c9fc
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md Ydinajatus, paragraph 2 — about 130 words after the FY1 notation sentences were added, a long wall at 390 px; the notation is a separate idea and now sits between the cyclist text and the cyclist figure — give "FY1:n luvussa …  = x_0 + vt$." its own paragraph after the figures.
+- [Minor] inquiry.json, choice feedbacks of the further predictions — "Mallissa käy toisin. Mallin arvoissa …" says the same opening twice in a row, which sounds mechanical — drop "Mallin arvoissa" after the new first sentence, e.g. "Mallissa käy toisin: kumpikin kärry siirtyy $10\,\text{s}$ aikana $20\,\text{m}$."
 
 ## Checked
-- fy4-1-stage-selita-390-1, fy4-1-theory-1280-1 and -2: the new sentences read well, formulas are typeset, figures intact.
-- fy4-1-stage-tarkista-390-2, fy4-1-open-tarkista-1280-3: Selitystehtävä asks for paikka, siirtymä ja nopeus, which matches the new criterion.
-- The criterion (locked model answer) and the closed Yleinen virhekäsitys wording ("toista edellä") were judged from the diff; neither has maths.
+- Contact sheets 1 and 5; fy4-1-open-exit-1280 ("Yksi nousee …" reads well); example-390-1 and -2 ("yksikköineen", typesetting intact).
+- sim-t100-390: the "pystyviivat" of the Käyttöohje match the lane marks. intro-1280, stage-tutki-390-3 (data figure and task card intact).
+- Own captures at 390 px of the opened Pohjatiedot box and Käyttöohje from the fi-easy preview: clear, formulas typeset, nothing clipped.
+- The changed choice feedbacks and the mistake feedback (locked until answering) were judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

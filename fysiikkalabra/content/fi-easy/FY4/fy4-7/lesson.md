@@ -30,7 +30,7 @@ Liikkuvalla kappaleella on **liike-energiaa**. Kun kärry ajaa kitkatonta ramppi
 Nopeuden neliö näkyy liikenteessä. Kun auton nopeus kasvaa $50\,\text{km/h}$:sta $70\,\text{km/h}$:iin, liike-energia kasvaa kertoimella $\left(\tfrac{70}{50}\right)^2 \approx 2{,}0$. Se on lähes kaksinkertainen. Jarrutuksessa tai törmäyksessä tämä energia pitää muuttaa muuksi energiaksi.
 
 ```pysahdy
-Auton nopeus kolminkertaistuu. Moninkertaiseksi sen liike-energia muuttuu?
+Auton nopeus kolminkertaistuu. Kuinka moninkertaiseksi sen liike-energia muuttuu?
 ---
 Yhdeksänkertaiseksi. Liike-energia on verrannollinen nopeuden neliöön, ja $3^2 = 9$.
 ```
@@ -69,7 +69,7 @@ Painovoiman potentiaalienergia on
 ```kaavat
 painovoimaan liittyvä potentiaalienergia maanpinnalla :: E_\text{p} = m g h
 ```
-Tässä $E_\text{p}$ on potentiaalienergia ($\text{J}$), $m$ on massa ($\text{kg}$), $g = 9{,}81\,\text{m/s}^2$ on putoamiskiihtyvyys ja $h$ on korkeus valitusta nollatasosta ($\text{m}$). Kaava pätee Maan pinnan lähellä, missä $g$ on vakio. Nollatason alapuolella $h < 0$, joten potentiaalienergia on negatiivinen. Yksikkö on $\text{kg} \cdot \text{m/s}^2 \cdot \text{m} = \text{N} \cdot \text{m} = \text{J}$.
+Tässä $E_\text{p}$ on potentiaalienergia ($\text{J}$), $m$ on massa ($\text{kg}$), $g = 9{,}81\,\text{m/s}^2$ on putoamiskiihtyvyys ja $h$ on korkeus valitusta nollatasosta ($\text{m}$). Kaava pätee Maan pinnan lähellä, missä $g$ on likimain vakio. Kauempana Maasta painovoima heikkenee. Siitä kerrotaan FY5:n gravitaatiossa. Nollatason alapuolella $h < 0$, joten potentiaalienergia on negatiivinen. Yksikkö on $\text{kg} \cdot \text{m/s}^2 \cdot \text{m} = \text{N} \cdot \text{m} = \text{J}$.
 
 Liike-energia on
 ```kaavat
@@ -126,9 +126,9 @@ Tässä $E_\text{k}$ on liike-energia ($\text{J}$), $m$ on massa ($\text{kg}$) j
   <line x1="428" y1="101.5" x2="428" y2="304" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="90" y1="101.5" x2="428" y2="101.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <circle cx="428" cy="101.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="177" y="217" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2{,}0\,\text{J}$</span></div></foreignObject>
-  <foreignObject x="346" y="65" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$8{,}0\,\text{J}$</span></div></foreignObject>
-  <foreignObject x="458" y="71.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$E_\text{k}$</div></foreignObject>
+  <foreignObject x="177" y="217" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#b84700"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2{,}0\,\text{J}$</span></div></foreignObject>
+  <foreignObject x="346" y="65" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#b84700"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$8{,}0\,\text{J}$</span></div></foreignObject>
+  <foreignObject x="458" y="71.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
 </svg>
 
 ### Nollataso valitaan

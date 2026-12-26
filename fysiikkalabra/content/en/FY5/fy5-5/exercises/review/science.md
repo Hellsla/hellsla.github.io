@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6867cbc5f8f46aaa
+CONTENT-HASH: 95cf2d7cf05c3b80
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY5/fy5-5/exercises/solutions.md:433 (L2-10 Reasonableness) — "the Moon has a hundredth of the mass of the Earth": the ratio is 1/81 (1.2 %). The one-sixth argument still holds. — Write "about 1/81 of the mass" (carried over).
+None.
 
 ## Checked
-- Judged the diff only. The hash was the same at the start and the end.
-- Every new `mistakes` value recomputed from the task text with my own formulas in one script; all 14 tasks agree to within rounding, and so do their answers. Examples: L2-01 √(Fr/γ) = 59,97 kg; L2-02 8,87/9,81 = 0,904 and the inverted ratio 1,226; L2-03 r = 21 866 km; L3-01 linear balance 379 330 km and the distance from the Moon 38 352 km; L3-02 g/4 and 8g; L3-03 69 312.
-- Each feedback names the error that really gives its number and does not give the answer.
-- No mistake value lies in the accepted or "near" range of its answer.
-- The approved text change in solutions.md changes no number: every number in every solution is the same as in the Finnish set.
-- Script comparison: answers, units, tolerances, mistake values and correct options are the same as in the Finnish set.
+- Round 1 blocking item fixed: solutions.md:158 now writes m_M, as Given and Formula do; no m_K is left in the exercise files.
+- L3-01: √(m_M/M) = 0.11096; roots 3.456·10⁵ km and 4.319·10⁵ km; the second is rightly rejected.
+- L3-05: g without the rotation effect is stated; a_n = 0.03373 and 0.5397 m/s², N = 606.1 and 574.8 N.
+- L1-08: 6778/400 = 16.9, squared 287: "many times" fits.
+- L2-10: 5/3 = 1.7; exact 1.62 m/s²; the √10 limit and the mass ratio of about 1/80 are right.
+- Graph text: F = γm²/r² gives 1670, 417, 185, 104 and 66.7 µN.
+- "Reading the table" is right: both tasks give tables. The other wording changes keep the physics.
+- Hash the same at the start and the end.

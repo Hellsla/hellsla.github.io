@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 74c7f875ccfdb4df
+CONTENT-HASH: e97931d511304fbe
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim spectrum strip — the visible zone now ends at 750 nm but the last tick is 700 — optional: a tick at 750.
+- [Minor] lesson.md, absorption paragraph: "Se tarkoittaa kahden tason erotusta." reads loosely; write "Siirtymän energiaero on kahden tason erotus."
 
 ## Checked
-- Delta (sim.js: visible zone of the spectrum strip 380–750 nm).
-- Opened sim-t50-390 (mid-transition), sim-1280.
-- Strip, ticks 400–700, the 656,5 nm marker, level diagram, orbits and the photon wave are clear at 390 and 1280 px; nothing clipped or overlapping; labels LaTeX with decimal commas; legend note visible.
+- Round 2 delta: own captures of the absorption paragraph at 390 and 1280 px (390 opened); existing theory-1280-3 for layout. The new sentence reads clearly; nothing shifted.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

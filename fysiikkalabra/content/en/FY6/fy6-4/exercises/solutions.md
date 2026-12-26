@@ -12,7 +12,7 @@
 **Given:** resistors in parallel $R_1 = 40\,\Omega$ and $R_2 = 60\,\Omega$
 **Find:** the total resistance $R$ in ohms
 **Principle:** In a parallel connection the same voltage is across both resistors and the branch currents add up. So the reciprocal of the total resistance is the sum of the reciprocals of the branch resistances.
-**Formula:** $$\begin{aligned} I &= I_1 + I_2 \\ U &= RI \Rightarrow \dfrac{U}{R} = \dfrac{U}{R_1} + \dfrac{U}{R_2} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
+**Formula:** $$\begin{aligned} I &= I_1 + I_2 \\ I &= \dfrac{U}{R}, \; I_1 = \dfrac{U}{R_1}, \; I_2 = \dfrac{U}{R_2} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_2} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
 **Conversions:** Not needed, both resistances are in ohms.
 **Substitution:** $R = \dfrac{40\,\Omega \cdot 60\,\Omega}{40\,\Omega + 60\,\Omega} = \dfrac{2400\,\Omega^2}{100\,\Omega} = 24\,\Omega$
 **Answer:** $24\,\Omega$, two significant figures like the values of the resistors.
@@ -42,7 +42,7 @@
 **Given:** three resistors in parallel, each $R_1 = 330\,\Omega$
 **Find:** the total resistance $R$ in ohms
 **Principle:** In a parallel connection the same voltage is across every resistor and the branch currents add up, so the reciprocal of the total resistance is the sum of the reciprocals of the branches. When the resistors are equal, the sum is three times one reciprocal.
-**Formula:** $$\begin{aligned} I &= 3I_1 \\ U &= RI \Rightarrow \dfrac{U}{R} = 3\cdot\dfrac{U}{R_1} \\ \dfrac{1}{R} &= \dfrac{3}{R_1} \\ R &= \dfrac{R_1}{3} \end{aligned}$$
+**Formula:** $$\begin{aligned} I &= 3I_1 \\ I &= \dfrac{U}{R}, \; I_1 = \dfrac{U}{R_1} \\ \dfrac{U}{R} &= 3\cdot\dfrac{U}{R_1} \\ \dfrac{1}{R} &= \dfrac{3}{R_1} \\ R &= \dfrac{R_1}{3} \end{aligned}$$
 **Conversions:** Not needed, the resistance is in ohms.
 **Substitution:** $R = \dfrac{330\,\Omega}{3} = 110\,\Omega$
 **Answer:** $110\,\Omega$, three significant figures like the resistance $330\,\Omega$.
@@ -82,7 +82,7 @@
 **Given:** resistors in parallel $R_1 = 2.2\,\text{k}\Omega$ and $R_2 = 3.3\,\text{k}\Omega$
 **Find:** the total resistance $R$ in kilohms
 **Principle:** In a parallel connection the same voltage is across both resistors and the branch currents add up, so the reciprocal of the total resistance is the sum of the reciprocals. For two resistors it can be solved in advance.
-**Formula:** $$\begin{aligned} I &= I_1 + I_2 \\ U &= RI \Rightarrow \dfrac{U}{R} = \dfrac{U}{R_1} + \dfrac{U}{R_2} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
+**Formula:** $$\begin{aligned} I &= I_1 + I_2 \\ I &= \dfrac{U}{R}, \; I_1 = \dfrac{U}{R_1}, \; I_2 = \dfrac{U}{R_2} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_2} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
 **Conversions:** $R_1 = 2.2 \cdot 1000\,\Omega = 2200\,\Omega$ and $R_2 = 3.3 \cdot 1000\,\Omega = 3300\,\Omega$. At the end $1\,\text{k}\Omega = 1000\,\Omega$.
 **Substitution:** $R = \dfrac{2200\,\Omega \cdot 3300\,\Omega}{2200\,\Omega + 3300\,\Omega} = \dfrac{7\,260\,000\,\Omega^2}{5500\,\Omega} = 1320\,\Omega = 1.32\,\text{k}\Omega$
 **Answer:** $1.3\,\text{k}\Omega$, two significant figures like the values of the resistors.
@@ -145,7 +145,7 @@ Adding resistors increases the total resistance only in a series connection.
 **Given:** resistors in parallel $R_1 = 90\,\Omega$ and an unknown $R_x$, total resistance $R = 36\,\Omega$
 **Find:** the resistance $R_x$ of the unknown resistor
 **Principle:** In a parallel connection the reciprocal of the total resistance is the sum of the reciprocals of the branches. When the total resistance and one branch are known, the reciprocal of the unknown branch is obtained by subtraction, and finally it is inverted.
-**Formula:** $$\begin{aligned} I &= I_1 + I_x \\ U &= RI \Rightarrow \dfrac{U}{R} = \dfrac{U}{R_1} + \dfrac{U}{R_x} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_x} \\ \dfrac{1}{R_x} &= \dfrac{1}{R} - \dfrac{1}{R_1} \end{aligned}$$
+**Formula:** $$\begin{aligned} I &= I_1 + I_x \\ I &= \dfrac{U}{R}, \; I_1 = \dfrac{U}{R_1}, \; I_x = \dfrac{U}{R_x} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_x} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_x} \\ \dfrac{1}{R_x} &= \dfrac{1}{R} - \dfrac{1}{R_1} \end{aligned}$$
 **Conversions:** Not needed, all the resistances are in ohms.
 **Substitution:** $\dfrac{1}{R_x} = \dfrac{1}{36\,\Omega} - \dfrac{1}{90\,\Omega} = \dfrac{5 - 2}{180\,\Omega} = \dfrac{1}{60\,\Omega}$, so $R_x = 60\,\Omega$
 **Answer:** $60\,\Omega$, two significant figures like the given values.
@@ -154,14 +154,13 @@ Adding resistors increases the total resistance only in a series connection.
 ## fy6-4-L2-05
 **Given:** from the table the individual resistances $R_1 = 217\,\Omega$, $R_2 = 328\,\Omega$ and $R_3 = 468\,\Omega$, the measured series connection $1009\,\Omega$ and the measured parallel connection $101.4\,\Omega$; error limit of the meter $\pm 1.5\,\%$ of the reading
 **Find:** the calculated total resistance of the parallel connection $R_\text{parallel}$ and whether the difference from the measured value is within the error limit
-**Principle:** The formulas of the connections predict the total resistance from the individual resistances. In a series connection the resistances add up, in a parallel connection the reciprocals do. The calculated and measured values are compared by relating the difference to the measured value and comparing it with the error limit.
-**Reading the graph:** No graph; the values are read from the table.
+**Principle:** The formulas of the connections predict the total resistance from the individual resistances. In a series connection the resistances add up, in a parallel connection the reciprocals do. The calculated and measured values are compared by relating the difference to the measured value and comparing it with the error limit. The comparison is only indicative: the calculated value also has a measurement uncertainty, and the errors of readings from the same meter cannot be treated as independent.
 **Formula:** $$\begin{aligned} U &= U_1 + U_2 + U_3 \\ R_\text{series} &= R_1 + R_2 + R_3 \\ I &= I_1 + I_2 + I_3 \\ \dfrac{1}{R_\text{parallel}} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dfrac{1}{R_3} \end{aligned}$$
 **Conversions:** Not needed, all the resistances are in ohms.
 **Substitution:** a) $R_\text{series} = 217\,\Omega + 328\,\Omega + 468\,\Omega = 1013\,\Omega$. The difference from the measured value is $1013\,\Omega - 1009\,\Omega = 4\,\Omega$, that is, $\dfrac{4\,\Omega}{1009\,\Omega} \approx 0.4\,\%$, which is smaller than $1.5\,\%$.
 
 b) $\dfrac{1}{R_\text{parallel}} = \dfrac{1}{217\,\Omega} + \dfrac{1}{328\,\Omega} + \dfrac{1}{468\,\Omega} = 0.009\,794\,\dfrac{1}{\Omega}$, so $R_\text{parallel} = 102.1\,\Omega$. The difference from the measured value is $102.1\,\Omega - 101.4\,\Omega = 0.7\,\Omega$, that is, $\dfrac{0.7\,\Omega}{101.4\,\Omega} \approx 0.7\,\%$.
-**Answer:** $102\,\Omega$, three significant figures like the measurement results. The difference for the series connection is about $0.4\,\%$ and for the parallel connection about $0.7\,\%$, both within the error limit of $1.5\,\%$, so the measurement supports the formulas of the connections.
+**Answer:** $102\,\Omega$, three significant figures like the measurement results. The difference for the series connection is about $0.4\,\%$ and for the parallel connection about $0.7\,\%$, both within the error limit of $1.5\,\%$, so the measurement does not contradict the formulas of the connections.
 **Reasonableness:** The calculated parallel connection is smaller than the smallest individual resistance, $217\,\Omega$, and the series connection is larger than the largest, $468\,\Omega$, as they should be. With rounded numbers $\tfrac{1}{200} + \tfrac{1}{300} + \tfrac{1}{500} = 0.010$, so $R \approx 100\,\Omega$.
 
 ## fy6-4-L2-06
@@ -170,7 +169,6 @@ b) $\dfrac{1}{R_\text{parallel}} = \dfrac{1}{217\,\Omega} + \dfrac{1}{328\,\Omeg
 **Principle:** The parallel part is in series with resistor $R_1$, so the current $I$ leaving the battery passes through it. By Ohm's law the resistance of the parallel part is its voltage divided by the current.
 
 The result is compared with the value that the formula of the parallel connection gives for the resistors $200\,\Omega$ and $200\,\Omega$.
-**Reading the graph:** No graph; the values are read from the table.
 **Formula:** $$\begin{aligned} U_{23} &= R_{23} I \Rightarrow R_{23} = \dfrac{U_{23}}{I} \\ \dfrac{U_{23}}{R_{23}} &= \dfrac{U_{23}}{R_2} + \dfrac{U_{23}}{R_3} \\ R_{23} &= \dfrac{R_2 R_3}{R_2 + R_3} \;\text{(correct wiring)} \end{aligned}$$
 **Conversions:** $I = 30.2\,\text{mA} = 30.2 \cdot 0.001\,\text{A} = 0.0302\,\text{A}$.
 **Substitution:** $R_{23} = \dfrac{5.98\,\text{V}}{0.0302\,\text{A}} = 198\,\Omega$. In a correctly wired circuit $R_{23} = \dfrac{200\,\Omega \cdot 200\,\Omega}{400\,\Omega} = 100\,\Omega$. The resistance of resistor $R_1$ from the meter readings is $\dfrac{3.02\,\text{V}}{0.0302\,\text{A}} = 100\,\Omega$, so $R_1$ is fine.
@@ -183,12 +181,11 @@ The result is compared with the value that the formula of the parallel connectio
 **Principle:** From the point of view of the source, the parallel connection behaves as one resistor whose resistance is obtained from Ohm's law $R = U : I$.
 
 The mean of the series of measurements reduces the scatter of a single measurement. When the total resistance and one branch are known, the unknown branch is obtained from the formula of the parallel connection.
-**Reading the graph:** No graph; the values are read from the table. If the points were plotted in an $(I;\ U)$ coordinate system, they would lie on a straight line through the origin whose slope is the total resistance.
 **Formula:** $$\begin{aligned} U &= RI \Rightarrow R = \dfrac{U}{I} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_x} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_x} \\ \dfrac{1}{R_x} &= \dfrac{1}{R} - \dfrac{1}{R_1} \end{aligned}$$
 **Conversions:** $83\,\text{mA} = 83 \cdot 0.001\,\text{A} = 0.083\,\text{A}$, and similarly the other currents.
 **Substitution:** a) The ratios $U : I$ are $24.1\,\Omega$, $24.1\,\Omega$, $24.3\,\Omega$, $24.0\,\Omega$ and $24.2\,\Omega$. Their sum is $120.7\,\Omega$, so the mean is $R_\text{avg} = \dfrac{120.7\,\Omega}{5} = 24.13\,\Omega$. b) $\dfrac{1}{R_x} = \dfrac{1}{24.13\,\Omega} - \dfrac{1}{60\,\Omega} = 0.02477\,\dfrac{1}{\Omega}$, so $R_x = 40.4\,\Omega$.
-**Answer:** $40\,\Omega$, two significant figures like the voltages and currents; in the calculation one more digit is kept, $40.4\,\Omega$. The ratios vary only between $24.0\,\Omega$ and $24.3\,\Omega$, so the total resistance $24.1\,\Omega$ is reliable.
-**Reasonableness:** The total resistance $24.1\,\Omega$ is smaller than either branch, $60\,\Omega$ and $40.4\,\Omega$, as it should be in a parallel connection. Check: $\dfrac{60\,\Omega \cdot 40.4\,\Omega}{100.4\,\Omega} = 24.1\,\Omega$.
+**Answer:** $40\,\Omega$, two significant figures like the voltage $2.0\,\text{V}$ and the current $83\,\text{mA}$; in the calculation one more digit is kept, $40.4\,\Omega$. The ratios vary only between $24.0\,\Omega$ and $24.3\,\Omega$, so the total resistance $24.1\,\Omega$ is reliable.
+**Reasonableness:** The total resistance $24.1\,\Omega$ is smaller than either branch, $60\,\Omega$ and $40.4\,\Omega$, as it should be in a parallel connection. Check: $\dfrac{60\,\Omega \cdot 40.4\,\Omega}{100.4\,\Omega} = 24.1\,\Omega$. If the points were plotted in an $(I;\ U)$ coordinate system, they would lie on a straight line through the origin whose slope is the total resistance.
 
 ## fy6-4-L3-04
 **Given:** $R_1 = 70\,\Omega$ in series with $R_2 = 110\,\Omega$ and $R_3 = 110\,\Omega$ in parallel; measured total resistance $180\,\Omega$; battery $U = 9.0\,\text{V}$; ammeter readings: battery current $49.8\,\text{mA}$, current of $R_2$ $49.7\,\text{mA}$ and current of $R_3$ $0.0\,\text{mA}$
@@ -198,7 +195,6 @@ The mean of the series of measurements reduces the scatter of a single measureme
 The measured $180\,\Omega$ is compared with the value for the correct wiring and with the value for a candidate fault. The current meters tell in which branch no current passes.
 
 In the repaired circuit the voltage of the parallel part is obtained from Ohm's law and divided by the resistance of resistor $R_3$.
-**Reading the graph:** No graph; the values are read from the table.
 **Formula:** $$\begin{aligned} \dfrac{U_{23}}{R_{23}} &= \dfrac{U_{23}}{R_2} + \dfrac{U_{23}}{R_3} \\ R_{23} &= \dfrac{R_2 R_3}{R_2 + R_3} \\ U &= R_1 I + R_{23} I \\ R &= R_1 + R_{23} \\ I &= \dfrac{U}{R} \\ U_{23} &= R_{23} I \\ I_3 &= \dfrac{U_{23}}{R_3} = \dfrac{R_{23} U}{R_3 R} \end{aligned}$$
 **Conversions:** Not needed during the calculation. At the end $1\,\text{A} = 1000\,\text{mA}$.
 **Substitution:** a) $R_{23} = \dfrac{110\,\Omega \cdot 110\,\Omega}{220\,\Omega} = 55\,\Omega$ and $R = 70\,\Omega + 55\,\Omega = 125\,\Omega$.
@@ -215,14 +211,13 @@ c) In the repaired circuit $I = \dfrac{9.0\,\text{V}}{125\,\Omega} = 0.072\,\tex
 **Principle:** The result of a series connection is larger than either resistor and that of a parallel connection smaller than either. This narrows down the candidates before calculating.
 
 Only small resistors suit a series connection and only large ones a parallel connection. The total resistances of the candidates are calculated and the deviations $\dfrac{|R - R_\text{target}|}{R_\text{target}}$ are compared.
-**Reading the graph:** No graph; the values are read from the task.
 **Formula:** $$\begin{aligned} R_\text{series} &= R_a + R_b \\ \dfrac{1}{R_\text{parallel}} &= \dfrac{1}{R_a} + \dfrac{1}{R_b} \\ R_\text{parallel} &= \dfrac{R_a R_b}{R_a + R_b} \\ p &= \dfrac{|R - R_\text{target}|}{R_\text{target}} \cdot 100\,\% \end{aligned}$$
 **Conversions:** $1.2\,\text{k}\Omega = 1200\,\Omega$, $1.5\,\text{k}\Omega = 1500\,\Omega$, $2.7\,\text{k}\Omega = 2700\,\Omega$ and $5.6\,\text{k}\Omega = 5600\,\Omega$.
 **Substitution:** Series connection: the only resistors smaller than the target $470\,\Omega$ are $100\,\Omega$ and $390\,\Omega$, and their sum is $490\,\Omega$ (deviation $4.3\,\%$). Any other series connection is at least $100\,\Omega + 560\,\Omega = 660\,\Omega$ and worse.
 
 Parallel connection: the result is smaller than the smaller resistor, so the smaller resistor must be over $470\,\Omega$, which leaves the resistors $560\,\Omega$, $1200\,\Omega$, $1500\,\Omega$, $2700\,\Omega$ and $5600\,\Omega$.
 
-The pairs with $560\,\Omega$ give $382\,\Omega$, $408\,\Omega$, $\dfrac{560 \cdot 2700}{3260}\,\Omega = 463.8\,\Omega$ and $509\,\Omega$. In the other pairs the smaller resistor is at least $1200\,\Omega$, so the result is larger than $\dfrac{1200 \cdot 1500}{2700}\,\Omega = 667\,\Omega$.
+The pairs with $560\,\Omega$ give $382\,\Omega$, $408\,\Omega$, $\dfrac{560 \cdot 2700}{3260}\,\Omega = 463.8\,\Omega$ and $509\,\Omega$. In the other pairs the smaller resistor is at least $1200\,\Omega$, so the result is at least $\dfrac{1200 \cdot 1500}{2700}\,\Omega \approx 667\,\Omega$.
 
 So the best is $560\,\Omega$ in parallel with $2700\,\Omega$: $R = 463.8\,\Omega$, and $p = \dfrac{470 - 463.8}{470} \cdot 100\,\% = 1.32\,\%$
 **Answer:** $1.3\,\%$, two significant figures. The connection is $560\,\Omega$ in parallel with $2700\,\Omega$, total resistance $464\,\Omega$. The best series connection ($100\,\Omega + 390\,\Omega$) deviates by $4.3\,\%$, so the parallel connection is over three times as accurate.
@@ -234,7 +229,7 @@ So the best is $560\,\Omega$ in parallel with $2700\,\Omega$: $R = 463.8\,\Omega
 
 In a parallel connection $\tfrac{1}{R} = \tfrac{1}{R_1} + \tfrac{1}{R_2} + \dots$, and at the end the number is inverted; the total resistance is smaller than the smallest resistance of a branch.
 
-In a mixed circuit the parallel part is calculated first and then the resistors in series.
+In the mixed circuit D the parallel part is calculated first and then the resistor in series.
 **Model answer:** Circuit A is a series connection:
 
 $R_\text{A} = 220\,\Omega + 330\,\Omega = 550\,\Omega$
@@ -264,7 +259,7 @@ The resistance of circuit B is smaller than that of a single $150\,\Omega$ resis
 **Find:** the total current $I$ leaving the battery in milliamperes
 **Principle:** The resistors are between the same two branching points, so the battery voltage $U$ is across both. The current leaving the battery is the sum of the branch currents. It can also be found by replacing the parallel resistors with one total resistance $R$ and using Ohm's law.
 **Reading the figure:** From the figure we read the values $9.0\,\text{V}$, $R_1 = 30\,\Omega$ and $R_2 = 45\,\Omega$. Each resistor is in its own branch, and the branches start and end at the same points, so the connection is a parallel connection.
-**Formula:** $$\begin{aligned} I &= I_1 + I_2 \\ I &= \dfrac{U}{R_1} + \dfrac{U}{R_2} = U \cdot \dfrac{R_1 + R_2}{R_1 R_2} \\ U &= RI \Rightarrow R = \dfrac{R_1 R_2}{R_1 + R_2} \\ I &= \dfrac{U}{R} \end{aligned}$$
+**Formula:** $$\begin{aligned} I &= I_1 + I_2 \\ I &= \dfrac{U}{R_1} + \dfrac{U}{R_2} = U \cdot \dfrac{R_1 + R_2}{R_1 R_2} \\ I &= \dfrac{U}{R} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
 **Conversions:** Not needed during the calculation. At the end $1\,\text{A} = 1000\,\text{mA}$.
 **Substitution:** $R = \dfrac{30\,\Omega \cdot 45\,\Omega}{30\,\Omega + 45\,\Omega} = \dfrac{1350\,\Omega^2}{75\,\Omega} = 18\,\Omega$ and $I = \dfrac{9.0\,\text{V}}{18\,\Omega} = 0.50\,\text{A} = 500\,\text{mA}$
 **Answer:** $500\,\text{mA}$, two significant figures like the voltage $9.0\,\text{V}$.

@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ddbf3c59b8595d4a
+CONTENT-HASH: eaed7ec67ba26c20
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review of the changed text (last commit, end-of-course corrections).
-- L2-05: line 435.7 nm is now called blue; the identification still rests on the three wavelengths, so the task's demand and level are unchanged.
+- Delta review of solutions.md: L3-03 measuring range now 172 nm; the reasoning is unchanged.
+- L3-04 "its partner ... has been measured without it" is clearer than the previous wording.
+- L3-05 "Find" line now reads naturally; the asked quantity is unchanged.
+- No captures opened.

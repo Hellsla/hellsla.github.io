@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 33a62c5a406d1dbf
+CONTENT-HASH: 26f8fb28326511d5
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Delta: the reworded opening in 2 solution Principle paragraph(s).
-- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
-- Natural wording, terms and maths render correctly; no clipping.
+- Delta; own element captures of the preview page at 390 px, everything opened: 7-10, 7-15, 7-16, 7-19, 7-21, 7-24: task texts and open solutions (new Taulukon/Kuvaajan lukeminen headings, √10 sentence, 0,04833, reworded 7-24 b).
+- 1280: 7-24.
+- Changed text and maths render; no clipping or overflow seen.
 - Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

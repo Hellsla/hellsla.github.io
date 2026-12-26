@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "A skateboarder rolls along level ground and goes up a straight ramp until she stops for a moment and starts back down. Friction and air resistance are small. When her speed at the foot of the ramp is $3.0\\,\\text{m/s}$, she rises to a height of about $0.46\\,\\text{m}$. When the speed is doubled, $6.0\\,\\text{m/s}$, she rises to about $1.8\\,\\text{m}$, that is, four times as high.",
+      "text": "A skateboarder rolls along level ground and goes up a straight ramp until she stops for a moment and starts back down. Friction and air resistance are small. When her speed at the foot of the ramp is doubled from $3.0\\,\\text{m/s}$ to $6.0\\,\\text{m/s}$, she rises four times as high.",
       "question": "What grows so much in the skateboarder's motion that doubling the speed is enough for four times the rise?"
     },
     {
@@ -68,7 +68,7 @@
         {
           "text": "Nine times as high, because the rise height grows with the square of the speed.",
           "correct": true,
-          "feedback": "The model's values support this: at speeds $1.0$, $2.0$ and $3.0\\,\\text{m/s}$ the cart rises to heights $0.051\\,\\text{m}$, $0.20\\,\\text{m}$ and $0.46\\,\\text{m}$, in the ratio $1 : 4 : 9$. The energy needed for the rise, and so the kinetic energy, grows with the square of the speed."
+          "feedback": "This is exactly what happens in the model: at speeds $1.0$, $2.0$ and $3.0\\,\\text{m/s}$ the cart rises to heights $0.051\\,\\text{m}$, $0.20\\,\\text{m}$ and $0.46\\,\\text{m}$, in the ratio $1 : 4 : 9$. The energy needed for the rise, and so the kinetic energy, grows with the square of the speed."
         },
         {
           "text": "Less than three times as high, because the ramp slows a fast cart down more strongly.",
@@ -99,7 +99,7 @@
         {
           "text": "Equally high on both, and it returns to the foot at the same speed at which it started.",
           "correct": true,
-          "feedback": "The model's values support this: the cart rises to $0.46\\,\\text{m}$ on both ramps and returns at $3.0\\,\\text{m/s}$. Gravitational potential energy depends only on height, and gravity returns the energy completely as kinetic energy."
+          "feedback": "This is exactly what happens in the model: the cart rises to $0.46\\,\\text{m}$ on both ramps and returns at $3.0\\,\\text{m/s}$. Gravitational potential energy depends only on height, and gravity returns the energy completely as kinetic energy."
         },
         {
           "text": "Equally high on both, but it returns faster from the steep ramp.",
@@ -112,9 +112,9 @@
       "stage": "tutki",
       "type": "sim",
       "text": "The cart starts up the ramp at a chosen speed, stops for a moment and returns. The bars show its kinetic, potential and mechanical energy.",
-      "howto": "Choose the initial speed $v_0$, the mass of the cart, the steepness of the ramp and the friction. Press *Start* and let the cart rise and return to the foot of the ramp; the run ends there. The blue arrow is the speed of the cart, and the dashed line marks the highest point $h_\\text{max}$. On the right (on a phone, below) the orange bar is the kinetic energy $E_\\text{k}$, the green one the potential energy $E_\\text{p}$ and the grey one their sum, the mechanical energy $E_\\text{mech}$. The bars have a fixed scale, so the bars of different runs can be compared with each other. The *Speed* option changes only the pace of the animation.",
+      "howto": "Choose the initial speed $v_0$, the mass of the cart, the steepness of the ramp and the friction. Press *Start* and let the cart rise and return to the foot of the ramp; the run ends there. The blue arrow is the speed of the cart, and the dashed line marks the highest point $h_\\text{max}$. Above the ramp (on a phone, below) the orange bar is the kinetic energy $E_\\text{k}$, the green one the potential energy $E_\\text{p}$ and the grey one their sum, the mechanical energy $E_\\text{mech}$. The bars have a fixed scale, so the bars of different runs can be compared with each other. The *Speed* option changes only the pace of the animation: *fast* is real time, and *normal* is half as fast.",
       "model": "The values are model values calculated by the simulation, not measurements. The cart is a point mass, and the ramp is straight: the angle of the gentle ramp is $25^\\circ$ and that of the steep one $50^\\circ$. The zero level is the foot of the ramp ($h = 0$), and $g = 9.81\\,\\text{m/s}^2$. There is no air resistance. When friction is selected, the motion is opposed by a friction force with coefficient of friction $\\mu = 0.10$; otherwise there is no friction.",
-      "calc": "On the ramp the acceleration of the cart is $g(\\sin\\alpha + \\mu\\cos\\alpha)$ when going up and $g(\\sin\\alpha - \\mu\\cos\\alpha)$ when coming down, in the direction down along the ramp. The height is $h = s\\sin\\alpha$, where $s$ is the distance travelled along the surface of the ramp. The energies are calculated at every moment: $E_\\text{k} = \\tfrac{1}{2}\\,m v^2$, $E_\\text{p} = m g h$ and $E_\\text{mech} = E_\\text{k} + E_\\text{p}$. $h_\\text{max}$ is the highest point and $v_\\text{return}$ the speed when the cart has returned to the foot of the ramp."
+      "calc": "On the ramp the acceleration of the cart is $g(\\sin\\alpha + \\mu\\cos\\alpha)$ when going up and $g(\\sin\\alpha - \\mu\\cos\\alpha)$ when coming down, in the direction down along the ramp. The height is $h = s\\sin\\alpha$, where $s$ is the distance of the cart from the foot of the ramp along the surface of the ramp. The energies are calculated at every moment: $E_\\text{k} = \\tfrac{1}{2}\\,m v^2$, $E_\\text{p} = m g h$ and $E_\\text{mech} = E_\\text{k} + E_\\text{p}$. $h_\\text{max}$ is the highest point and $v_\\text{return}$ the speed when the cart has returned to the foot of the ramp."
     },
     {
       "id": "exp-1",
@@ -400,7 +400,7 @@
         "exp-2",
         "exp-3"
       ],
-      "prompt": "Write a conclusion from experiments 1–3: how do the rise height and the kinetic energy depend on the speed, what did the steepness of the ramp change and what did friction change?",
+      "prompt": "Write a conclusion from experiments 1–3: how do the rise height and the kinetic energy depend on the speed, what did the steepness of the ramp change and what did friction change? Also say whether the numbers are model values or measured results.",
       "criteria": [
         "I say that at triple the speed the cart rose nine times as high, that is, the rise height and the kinetic energy grow with the square of the speed.",
         "I say that on the gentle and the steep ramp the rise height and the return speed were the same, so gravitational potential energy depends only on height.",

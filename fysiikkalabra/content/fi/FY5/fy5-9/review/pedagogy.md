@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 2169a94803eae92d
+CONTENT-HASH: 8c1023ece666bb68
 
 ## Blocking
 
 ## Polish
-- inquiry.json:229 — on a phone only Koe 1 is in view; Koe 3 (which reveals Ennuste 2) and Johtopäätös sit in "Lisää tutkittavaa". Add `"core": true` to Koe 3 or Johtopäätös so the second prediction or the conclusion stays visible.
-- inquiry.json:555 — four experiments, a conclusion, long theory and three application tasks exceed one hour. Mark `siirto` `optional`, as the core path does.
-- lesson.md:74 — the paragraph mixes symbols, mass and stiffness, and the vertical spring. Start a new paragraph at "Kaava pätee myös pystysuoraan riippuvaan jouseen."
-- lesson.md:82 — the circular-motion derivation is one dense paragraph. Split it at "Kappaleen varjo ..." and at "Jousen varassa ...", ideally with a small figure of the shadow.
-- lang/fi.json:1770 — the legend speaks only of the spring ("Jousella ..."), also when the pendulum is shown. Suggest "Punainen nuoli on voima, sininen nopeus ja oranssi kiihtyvyys."
+- content/fi/FY5/fy5-9/inquiry.json (johtopaatos) — only Koe 1 stays in view in Tutki; the conclusion (and Koe 3, which reveals Ennuste 2) sit in "Lisää tutkittavaa" at every width, so a student can miss them. Add `"core": true` to `johtopaatos`.
+- content/fi/FY5/fy5-9/inquiry.json (siirto) — six Esimerkit boxes on top of four experiments is heavy for one hour. Mark `siirto` `"optional": true`, as the core path does.
+- content/fi/FY5/fy5-9/lesson.md:82 — the circular-motion derivation is one dense paragraph with no picture. Split it at "Kappaleen varjo" and at "Jousen varassa", ideally with a small figure of the shadow.
+- content/fi/FY5/fy5-9/lesson.md:74 — symbols, mass, stiffness and the vertical spring share one long paragraph. Start a new one at "Kaava pätee myös pystysuoraan riippuvaan jouseen."
+- lang/fi.json (sims.fy5-9 legend) — "Jousella punainen nuoli on voima, …" also shows under the pendulum. Suggest "Punainen nuoli on voima, sininen nopeus ja oranssi kiihtyvyys."
 
 ## Checked
-- Read the whole packet (all 1072 lines): lesson text, inquiry, exit ticket, sim spec, capture list.
-- Captures opened: contact sheets 1 and 2, lab 1280, theory 1280 part 2, Tarkista 1280 part 2, Koe 1 390 part 1.
-- The opening question is answered; period factors, energy, pendulum measurement and optional damping match the slot.
-- Predictions can be refuted by the experiments; wrong-option feedback repairs the misconceptions.
+- Opening question answered; period factors, pendulum timing, energy and optional damping match the slot.
+- Predictions precede evidence; Koe 1 and Koe 3 can refute them; wrong-option feedback repairs the misconception.
 - Koe 1–4 vary one quantity with the others locked.
-- Worked example staged in seven steps.
-- The graph task needs its figure and the figure is legible; the check and exit ticket distractors are conceptual.
+- Simulation run at 390 and 1280 px (spring), 390 px (pendulum): usable, model values, assumptions in closed boxes.
+- Theory figures legible at 390 px; hero recognisable.
+- Worked example staged in seven steps with a reasonableness check.
+- Tarkista graph is needed and legible; its description gives the data without k.
+- T = 2,004 s reused by the g task sits in a closed optional box.
+- Check distractors and exit ticket test concepts.
+- Finnish and glossary terms consistent.

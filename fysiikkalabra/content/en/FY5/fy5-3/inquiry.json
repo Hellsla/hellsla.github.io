@@ -58,23 +58,23 @@
         {
           "text": "Straight along the tangent of the path.",
           "figure": "fy5-3/opt-tangent",
-          "feedback": "The values of the model support this: the path of the puck after the break makes an angle of $90.0^\\circ$ with the direction of the string, and the speed after the break is the same as the speed before it, for example $3.14\\,\\text{m/s}$. When the string no longer pulls, no force acts on the puck horizontally, so it continues with the velocity it had at the moment of the break, and that velocity was along the tangent.",
+          "feedback": "This is exactly what happens in the model: the path of the puck after the break makes an angle of $90.0^\\circ$ with the direction of the string, and the speed after the break is the same as the speed before it, for example $3.14\\,\\text{m/s}$. When the string no longer pulls, no force acts on the puck horizontally, so it continues with the velocity it had at the moment of the break, and that velocity was along the tangent.",
           "correct": true
         },
         {
           "text": "Straight away from the peg, in the direction of the string.",
           "figure": "fy5-3/opt-radial",
-          "feedback": "The values of the model refute this: the path makes an angle of $90.0^\\circ$ with the direction of the string, not $0^\\circ$. No force pushes the puck outwards. Before the break the velocity of the puck pointed along the tangent of the path, and without a force the velocity stays that way."
+          "feedback": "In the model, something different happens: the path makes an angle of $90.0^\\circ$ with the direction of the string, not $0^\\circ$. No force pushes the puck outwards. Before the break the velocity of the puck pointed along the tangent of the path, and without a force the velocity stays that way."
         },
         {
           "text": "It still follows the same circular path for some distance.",
           "figure": "fy5-3/opt-curve",
-          "feedback": "The values of the model refute this: the puck sets off straight away in a straight line, at an angle of $90.0^\\circ$ to the string. Curving would require the direction of the velocity to change, and that takes a force. The puck does not remember its path; when the string breaks, the change of direction ends at the same moment."
+          "feedback": "In the model, something different happens: the puck sets off straight away in a straight line, at an angle of $90.0^\\circ$ to the string. Curving would require the direction of the velocity to change, and that takes a force. The puck does not remember its path; when the string breaks, the change of direction ends at the same moment."
         },
         {
           "text": "Diagonally, between the tangent and the direction of the string.",
           "figure": "fy5-3/opt-between",
-          "feedback": "The values of the model refute this: the angle to the string is $90.0^\\circ$, not about $45^\\circ$. No outward motion arises, because nothing pushes the puck away from the peg. The puck continues with exactly the velocity it had, and that was along the tangent."
+          "feedback": "In the model, something different happens: the angle to the string is $90.0^\\circ$, not about $45^\\circ$. No outward motion arises, because nothing pushes the puck away from the peg. The puck continues with exactly the velocity it had, and that was along the tangent."
         }
       ]
     },
@@ -92,16 +92,16 @@
       "choices": [
         {
           "text": "Equal to Eetu's, because both go round in the same time.",
-          "feedback": "The values of the model refute this: at the radius $1.0\\,\\text{m}$ the speed is $1.57\\,\\text{m/s}$, at the radius $2.0\\,\\text{m}$ it is $3.14\\,\\text{m/s}$. The same period means that they make the same number of turns, but at the edge one turn is a longer distance."
+          "feedback": "In the model, something different happens: at the radius $1.0\\,\\text{m}$ the speed is $1.57\\,\\text{m/s}$, at the radius $2.0\\,\\text{m}$ it is $3.14\\,\\text{m/s}$. The same period means that they make the same number of turns, but at the edge one turn is a longer distance."
         },
         {
           "text": "Twice as great, because Aino travels twice the distance in the same time.",
           "correct": true,
-          "feedback": "The values of the model support this: $1.57\\,\\text{m/s}$ and $3.14\\,\\text{m/s}$, ratio $2.0$. The circumference $2\\pi r$ grows in the same ratio as the radius, and the time is the same."
+          "feedback": "This is exactly what happens in the model: $1.57\\,\\text{m/s}$ and $3.14\\,\\text{m/s}$, ratio $2.0$. The circumference $2\\pi r$ grows in the same ratio as the radius, and the time is the same."
         },
         {
           "text": "Four times as great, because the size of a circle grows with the square of the radius.",
-          "feedback": "The values of the model refute this: the ratio is $3.14 : 1.57 = 2.0$. The *area* of a circle grows as the square of the radius, but the distance travelled is the circumference $2\\pi r$, which grows in direct proportion to the radius."
+          "feedback": "In the model, something different happens: the ratio is $3.14 : 1.57 = 2.0$. The *area* of a circle grows as the square of the radius, but the distance travelled is the circumference $2\\pi r$, which grows in direct proportion to the radius."
         }
       ]
     },
@@ -112,14 +112,14 @@
       "text": "Spin a puck tied to a string on the ice, cut the string and compare the velocity vectors. The panel on the right or below shows how the velocity changes.",
       "howto": "Adjust the radius $r$ of the path and the period $T$ and press *Start*. The blue arrow at the puck is the velocity $\\overline{v}$. The option *Show earlier velocities* leaves in the picture the positions and velocities of the puck at twelve equal time intervals over the last lap. While the puck circles, the same button changes into *Cut the string*, which releases the puck; the puck stops at the side of the rink, and the readout shows the angle $\\alpha$ between the path and the direction of the string and the speed $v_\\text{cut}$ after the break. The panel *Change of velocity* draws the velocity $\\overline{v}_1$ from one twelfth of a lap ago and the present velocity $\\overline{v}_2$ from the same point; the black arrow is the change of velocity $\\Delta\\overline{v}$. When you change a control, the puck returns to the start. *Animation speed* changes only the pace of the animation, not any reading; a slow pace helps in choosing the point of the cut.",
       "model": "The puck slides on horizontal ice without friction and air resistance. The string keeps the puck on a circular path, and the speed stays the same: the motion is uniform circular motion. When the string breaks, no force acts on the puck horizontally, so it continues in a straight line at constant velocity. The vertical forces, the weight and the support force of the ice, cancel each other and are not drawn. The arrows in the panel *Change of velocity* have a scale of their own: the velocity vector is always drawn equally long, so the panel shows the change of direction relative to the speed. All numbers are values of the model.",
-      "calc": "The rotation frequency is $f = \\tfrac{1}{T}$ and the speed $v = \\tfrac{2\\pi r}{T}$. At every moment the position of the puck is calculated on a circle of radius $r$ so that one turn takes the time $T$. The distance travelled is $s = v t$, and $N$ is the number of full turns before the break. After the break the position is the point of the break plus $\\overline{v}\\,\\Delta t$. The angle $\\alpha$ is calculated from the real displacement of the puck after the break and the direction of the string at the moment of the break, and $v_\\text{cut}$ is the length of the displacement divided by the elapsed time. In the panel, $|\\Delta\\overline{v}|$ is the length of the vector $\\overline{v}_2 - \\overline{v}_1$ when the velocities are $\\Delta t = \\tfrac{T}{12}$ apart."
+      "calc": "The rotation frequency is $f = \\tfrac{1}{T}$ and the speed $v = \\tfrac{2\\pi r}{T}$. At every moment the position of the puck is calculated on a circle of radius $r$ so that one turn takes the time $T$. The distance travelled is $s = v t$, and $N$ is the number of full turns before the break. After the break the position is the point of the break plus $\\overline{v}\\,\\Delta t$. The angle $\\alpha$ is calculated from the real displacement of the puck after the break and the direction of the string at the moment of the break, and $v_\\text{cut}$ is the length of the displacement divided by the elapsed time. In the panel, $|\\Delta\\overline{v}|$ is the length of the vector $\\overline{v}_2 - \\overline{v}_1$ when the velocities are $\\Delta t = \\tfrac{T}{12}$ apart. After the break, $\\overline{v}_1$ is at the earliest the velocity at the moment of the break, so the change is zero at once."
     },
     {
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the string breaks",
-      "intro": "Test prediction 1. The period stays constant. Choose a radius, press *Start* and then, at the point you want, press the same button, which now says *Cut the string*. Cut the string at clearly different points of the path, for example when the puck is at the top and at the left of the path, and observe in which direction the puck leaves at each point. When the puck has stopped at the side, record the measurement: the table gets the angle $\\alpha$ between the path and the direction of the string, the speed $v$ before the break and the speed $v_\\text{cut}$ after it. Measure at different cutting points with at least two different radii to see whether the direction of departure depends on the cutting point or on the radius; changing the radius returns the puck to the start.",
+      "intro": "Test prediction 1. The period stays constant. Choose a radius, press *Start* and then, at the point you want, press the same button, which now says *Cut the string*. Cut the string at clearly different points of the path, for example when the puck is at the top and at the left of the path, and observe in which direction the puck leaves at each point. When the puck has stopped at the side, record the measurement: the table gets the angle $\\alpha$ between the path and the direction of the string, the speed $v$ before the break and the speed $v_\\text{cut}$ after it. Repeat at different cutting points with at least two different radii to see whether the direction of departure depends on the cutting point or on the radius; changing the radius returns the puck to the start.",
       "initial": {
         "r": 2,
         "T": 4
@@ -234,7 +234,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "On the basis of your tables, write: in which direction did the puck leave when the string broke, and did its speed change? How did the speed depend on the radius when the period stayed the same? Why does the velocity of the puck change on a circular path even though the speed is constant?",
+      "prompt": "On the basis of your tables, write: in which direction did the puck leave when the string broke, and did its speed change? How did the speed depend on the radius when the period stayed the same? Why does the velocity of the puck change on a circular path even though the speed is constant? Also say whether the numbers are model values or measured results.",
       "model": "Wherever the string broke, the path of the puck made an angle of $90.0^\\circ$ with the direction of the string: the puck left along the tangent of the path, and its speed stayed the same as the speed before the break, for example $3.14\\,\\text{m/s}$ at the radius $2.0\\,\\text{m}$. When the period was $4.0\\,\\text{s}$, the speed was $1.57\\,\\text{m/s}$ at the radius $1.0\\,\\text{m}$ and $3.14\\,\\text{m/s}$ at the radius $2.0\\,\\text{m}$: a doubled radius gave a doubled speed, because the circumference $2\\pi r$ doubles and the time is the same. On a circular path the direction of the velocity turns all the time, so the velocity changes ($|\\Delta\\overline{v}|$ is not zero) even though the speed is constant; after the break $\\Delta\\overline{v}$ was zero. The numbers are values of the model, and in the model there is no friction on the ice.",
       "criteria": [
         "I said that the puck left along the tangent of the path, that is, perpendicular to the string, and I justified it with the angle $\\alpha$.",

@@ -177,7 +177,7 @@
             "feedback": "You divided the force by the distance. A longer lever arm makes the force a more effective rotator, so the moment is the product $M = Fr$."
           }
         ],
-        "solution": "**Given:** from the table, point of application $d = 0.20\\,\\text{m}$ and smallest loosening force $F = 150\\,\\text{N}$ (a model value); angle $\\alpha = 90^\\circ$\n\n**Find:** moment $M$ required by the nut, in the unit $\\text{Nm}$\n\n**Principle:** The nut rotates about its axis, so whether it comes loose is decided by the moment of the force $M = Fr$. At the smallest loosening force the moment is exactly the one that the nut requires. The force is perpendicular to the handle, so the lever arm is the whole distance $d$.\n\n**Formula:** $M = Fr$ and $r = d\\sin 90^\\circ = d$, so $M = Fd$\n\n**Conversions:** The force is in newtons and the distance in metres, so no conversions are needed.\n\n**Substitution:** $M = 150\\,\\text{N}\\cdot 0.20\\,\\text{m} = 30\\,\\text{Nm}$\n\n**Answer:** $30\\,\\text{Nm}$, two significant figures like the distance $0.20\\,\\text{m}$.\n\n**Reasonableness:** The other rows give the same product: $300\\,\\text{N}\\cdot 0.10\\,\\text{m} = 30\\,\\text{Nm}$ and $100\\,\\text{N}\\cdot 0.30\\,\\text{m} = 30\\,\\text{Nm}$. So the nut really does require a certain moment. On the graph the green boundary points lie on the curve on which $Fr$ is constant."
+        "solution": "**Given:** from the table, point of application $d = 0.20\\,\\text{m}$ and smallest loosening force $F = 150\\,\\text{N}$ (a model value); angle $\\alpha = 90^\\circ$\n\n**Find:** moment $M$ required by the nut, in the unit $\\text{Nm}$\n\n**Principle:** The nut rotates about its axis, so whether it comes loose is decided by the moment of the force $M = Fr$. At the smallest loosening force the moment is exactly the one that the nut requires. The force is perpendicular to the handle, so the lever arm is the whole distance $d$.\n\n**Formula:** $M = Fr$ and $r = d\\sin 90^\\circ = d$, so $M = Fd$\n\n**Conversions:** The force is in newtons and the distance in metres, so no conversions are needed.\n\n**Substitution:** $M = 150\\,\\text{N}\\cdot 0.20\\,\\text{m} = 30\\,\\text{Nm}$\n\n**Answer:** $30\\,\\text{Nm}$, two significant figures like the distance $0.20\\,\\text{m}$.\n\n**Reasonableness:** The other rows give the same product: $300\\,\\text{N}\\cdot 0.10\\,\\text{m} = 30\\,\\text{Nm}$ and $100\\,\\text{N}\\cdot 0.30\\,\\text{m} = 30\\,\\text{Nm}$. So the nut of the model requires a certain moment, not a certain force. On the graph the green boundary points lie on the curve on which $Fr$ is constant."
       }
     },
     {
@@ -262,7 +262,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your measurements, explain what decides whether the nut comes loose. Use the words force, lever arm and moment, and explain why the angle of the pull affects the result.",
+      "prompt": "Using the readings of the simulation, explain what decides whether the nut comes loose. Use the words force, lever arm and moment, and explain why the angle of the pull affects the result.",
       "criteria": [
         "The answer says that the nut comes loose when the moment $M = Fr$ reaches a certain value, not when the force reaches a certain value.",
         "The answer uses the results of experiment 1: the smallest loosening force is halved when the distance doubles, and the product $Fd$ is about $30\\,\\text{Nm}$ in every row.",
@@ -286,7 +286,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What did you learn about what makes a force an effective rotator? Return also to the nut at the beginning: why does a long spanner help, even though the force of the hand does not grow?",
+      "prompt": "Compare your predictions with the readings of the simulation. What did you learn about what makes a force an effective rotator? Return also to the nut at the beginning: why does a long spanner help, even though the force of the hand does not grow?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -375,7 +375,7 @@
           "feedback": "Correct. The line of action passes through the axis of rotation, so the lever arm of the force is zero and $M = Fr = 0$, even though the force acts far from the hinges."
         },
         {
-          "text": "The force acts right next to the hinges, perpendicular to the door.",
+          "text": "The force acts $5\\,\\text{cm}$ from the hinges, perpendicular to the door.",
           "feedback": "The moment is then small but not zero, because the lever arm is a small distance from the hinges. It is zero only when the line of action passes through the hinges."
         },
         {

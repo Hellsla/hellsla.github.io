@@ -87,7 +87,7 @@
      "p": "**Continuous spectrum:** a hot solid, e.g. a filament. All colours as one unbroken band."
     },
     {
-     "p": "**Emission spectrum:** a hot, thin gas. Separate bright lines."
+     "p": "**Emission spectrum:** a hot, thin gas of atoms. Separate bright lines."
     },
     {
      "p": "**Absorption spectrum:** continuous light passes through a gas that is cooler than the source (it can still be hot). Dark lines."
@@ -326,14 +326,14 @@
    "cols": "c46",
    "left": [
     {
-     "p": "**Fluorescence:** a substance absorbs short-wavelength light and at once emits longer-wavelength visible light.",
+     "p": "**Fluorescence:** a substance absorbs short-wavelength light and usually at once emits longer-wavelength visible light.",
      "f": false
     },
     {
      "p": "Part of the energy is turned into internal energy of the molecule."
     },
     {
-     "p": "The energy of the emitted photon is smaller, so the wavelength is **longer**."
+     "p": "The energy of the emitted photon is usually smaller, so the wavelength is **longer**."
     }
    ],
    "right": [

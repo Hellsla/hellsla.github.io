@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5fee7fb190f180b6
+CONTENT-HASH: bba40c308eef4ff7
 
 ## Blocking
 
 ## Polish
-- [Minor] stage-tutki-390-3, figure of the two limit lines — the enlarge button covers the end of the label "jyrkin suora" — move the label left or down.
-- [Minor] inquiry.json tarkistus-1 choice — "juuri $18\,{}^\circ\text{C}$" lacks the case — "… $18\,{}^\circ\text{C}$:n verran".
+- [Minor] lesson.md, after the Δθ₀ formula — "Tämä sopii … suurempaa poikkeamaa siitä": "Tämä" and "siitä" have loose referents — "Puoliväliin perustuva epävarmuus sopii, kun parhaan suoran arvo on lähellä välin keskikohtaa; muuten käytä epävarmuutena parhaan suoran arvon suurempaa poikkeamaa välin päistä."
 
 ## Checked
-- Delta: top-390, intro-1280 (new hero, learning goal), stage-tutki-390-2 to -4 (graphs, texts).
-- Changed solution and aria-label sit in locked or collapsed parts: judged from the diff. Contact sheets not opened.
+- batch delta review: fig-1…4 and 6…8 at 390, fig-row-1280, theory-1280-1; changed paragraph, choice and feedback rendered at 390.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

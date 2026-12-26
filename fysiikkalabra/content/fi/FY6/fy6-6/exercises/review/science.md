@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: eb98705cd5d9fcfc
+CONTENT-HASH: dd5754066f9271de
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Judged: the one changed sentence in its context; unchanged solutions were not read again.
-- The reworded principle of the charger task: joules of electrical energy transformed per coulomb passing, times coulombs per second, is the power P = UI; right for any component. 5.0 V · 2.4 A = 12 W.
-- It agrees with the lesson's definition of electric power.
-- Content hash the same at the start and the end.
+- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
+- Voltage as energy converted for each coulomb that passes: right.
+- L3-05: 230 V : 28,85 Ω = 7,972 A, 152,5 W, 1681 W, 1834 W: agree with the four-figure current.
+- 172 % ≈ 170 %: the voltages (3,0 and 6,0 V) are the limiting data, as now said.
+- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).

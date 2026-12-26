@@ -584,7 +584,7 @@ E &\approx 6\,\text{J/kg} \cdot 70\,\text{kg} \\
 &\approx 4\cdot10^{2}\,\text{J}
 \end{aligned}$$
 
-So about $10^{3}\,\text{J}$.
+The factor 4 is above the limit $\sqrt{10} \approx 3.2$, so the order of magnitude is about $10^{3}\,\text{J}$.
 
 **Closer calculation.** $$\begin{aligned}
 E &= Dm \\
@@ -593,7 +593,7 @@ E &= Dm \\
 &= 4.2\cdot10^{2}\,\text{J}
 \end{aligned}$$
 
-The factor 4.2 is above $3$, so the order of magnitude is $10^{3}\,\text{J}$.
+The factor 4.2 is above about $3$, so the order of magnitude is $10^{3}\,\text{J}$. The limit is $\sqrt{10} \approx 3.2$ (chapter *Physics as a science and the scales of the universe*).
 
 **Answer:** $10^{3}\,\text{J}$. Reasoning: $E = Dm$ and $1\,\text{Gy} = 1\,\text{J/kg}$.
 

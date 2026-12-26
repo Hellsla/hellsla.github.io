@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: eff179880a88aacb
+CONTENT-HASH: 3defce1bb6335497
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json (L1-08) — the hint speaks of "the measured time", but here the time is asked for — "what distance does the sound travel before the echo is heard?" (carried over).
+- exercises.json:156 (L1-08) — the hint says "measured time", but the time is asked for — "what distance does the sound travel before the echo is heard?" (carried over).
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- Side by side with answers.py: all 18 numbers agree; mistake values recomputed as well.
-- L2-05: the constant delay cancels in the difference, 120 m / 0.350 s = 343 m/s; about 0.040 s fits the middle rows.
-- L2-08 order D, A, C, B follows from λ : b = 0.25, 0.50, 1.3, 2.5.
-- L3-04 depths and slopes: steepest 35.1° between 40 and 60 m; the reason why the model underestimates the depth on a slope is right.
-- L3-05: b/λ = 1.8, 200 and 1200; the comparison with the mountain's width is limited to diffraction at its edges.
-- Figures: wavefronts on gridlines 1 and 5, gap between lines 1 and 7, 64° between the rays; the answers are not shown.
-- One correct option in L1-06 and L1-07, and every wrong option's feedback is right.
+- Delta, round 1: the packet's diff judged in the context of its tasks.
+- Fixed-end pulse: "the other end" is right (the hand's end is not a free end).
+- Two walls: 343 · 1.10/2 = 188.65 m; the note on the third figure is right.
+- L2-05: slope of the four-point fit gives 343.05 m/s, first and last 342.86 m/s.
+- L2-06: b/λ = 0.5, 1.0, 2.0, 4.0, 8.0; at b = λ the first minimum is at 90°, so "spreads widely, weakens to the sides" is better physics; table, solution and rule c) agree.
+- L3-04: depths 39.96, 44.40, 52.54, 66.60, 71.78, 62.90 m; rounded values right; steepest 14.06 m/20 m → 35.1°.
+- Answers, tolerances, mistake values and correct options equal the Finnish set (script comparison).
 - Hash the same at the start and the end.

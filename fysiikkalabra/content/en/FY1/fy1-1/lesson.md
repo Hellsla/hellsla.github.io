@@ -237,6 +237,8 @@ The Sun is one of the hundreds of billions of stars in the Milky Way. The **Milk
 
 The Solar System has no single sharp edge. Particles flow out from the Sun, the **solar wind**, which blows a bubble around it, the **heliosphere**. Its boundary, the heliopause, is about $120\,\text{AU}$ from the Sun, and the Voyager probes have crossed it. However, the Sun's gravity dominates much farther away. From the orbits of long-period comets we conclude that a swarm of comets, the Oort cloud, orbits the Sun far away, about $2000$–$100\,000\,\text{AU}$ from it. So the Voyagers are in interstellar space but still within the reach of the Sun's gravity.
 
+The key point of this part is the order of the size classes and structures; the details of the heliosphere, the Oort cloud and the different types of objects are extra information.
+
 ### Types of objects, not steps
 
 Not all astronomical objects are steps in the same nested series. Nebulae, neutron stars and black holes are types of objects found inside galaxies, among the stars. A **nebula** is a cloud of gas and dust; for example, new stars are forming in the Orion Nebula. A **neutron star** is the remnant of the explosion of a massive star. Its mass is usually greater than that of the Sun, but its diameter is only about $20$–$25\,\text{km}$, because the matter has been squeezed into almost pure neutrons.

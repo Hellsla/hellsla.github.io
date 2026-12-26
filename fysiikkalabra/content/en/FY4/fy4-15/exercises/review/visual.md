@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1850b7fef6d55780
+CONTENT-HASH: 12dddaca4b53577b
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] exercises.json, task 13-18 wrong-unit feedback — "megawatt hours" but the task says "megawatt-hours" — use the hyphen.
+- [Minor] solutions.md, 13-20 Closer calculation: "The limit is about $3$" does not say which limit, and the chapter name runs into the sentence unmarked — "The rounding limit between two powers of ten is $\sqrt{10} \approx 3.2$ (see the FY1 chapter *Physics as a science and the scales of the universe*)."
 
 ## Checked
-- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/15-en-*.png).
-- Tasks 13-10, 13-18, 13-19 and 13-25: new values and wording (solve for), answer chips agree, graphs and table legible.
-- 1280 px not re-captured for this delta.
+- Delta, own 390 px element captures of preview/en/fy4-15.html with solutions open: 13-2 (L1-02), 13-20 (L2-11), 13-24 (L3-04).
+- The three changed sentences (tens of megawatts, checking a doubling, rounding limit) render and read in place.
+- No .katex-error, no horizontal overflow; 1280 px not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

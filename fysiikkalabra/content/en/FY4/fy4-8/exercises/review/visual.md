@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c36b6d1456810001
+CONTENT-HASH: 64bd83fe58f79fed
 
 ## Blocking
+None.
 
 ## Polish
+- [Minor] solutions.md, order-of-magnitude task 12-10 (last sentence) — the chapter name runs into the sentence: "see the FY1 chapter Physics as a science and the scales of the universe" — set the name in italics.
 
 ## Checked
-- Own 390 px captures of the built en page: cards 12-18 and 12-19 (changed statement) with solutions open.
-- All 7 new mistake values entered and checked: each shows its own feedback inside the card; no KaTeX errors, page width 390 px.
+- Delta. open-exercises 1280 px: 12-10 (√10 sentence), 12-19 (green and orange energy bars, labels, "orange bar" reading), 12-22 (6.0 m/s statement, substitution 1.835 m and 33.165 m, "at most 33.1 m", reasonableness), with neighbouring cards.
+- Bar figure clear and matches the text; maths aligned, nothing clipped. No 390 px capture of the changed cards.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

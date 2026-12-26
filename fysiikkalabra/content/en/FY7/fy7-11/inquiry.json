@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "Red, because it has the longest wavelength.",
-          "feedback": "The model's values refute this: with an apex angle of $60^\\circ$ and an angle of incidence of $50^\\circ$, red is deviated by $38.4^\\circ$ and violet by $39.8^\\circ$. A long wavelength does not mean strong refraction: in glass the refractive index of red, $1.5143$, is the smallest, so red is refracted the least."
+          "feedback": "In the model, something different happens: with an apex angle of $60^\\circ$ and an angle of incidence of $50^\\circ$, red is deviated by $38.4^\\circ$ and violet by $39.8^\\circ$. A long wavelength does not mean strong refraction: in glass the refractive index of red, $1.5143$, is the smallest, so red is refracted the least."
         },
         {
           "text": "Violet, because its refractive index in glass is the greatest.",
           "correct": true,
-          "feedback": "The model's values support this: at every apex angle the angle of deviation of violet is greater than that of red, for example $39.8^\\circ$ and $38.4^\\circ$ when the apex angle is $60^\\circ$. The refractive index of violet, $1.5302$, is greater than that of red, $1.5143$, so violet is refracted the most at both surfaces."
+          "feedback": "This is exactly what happens in the model: at every apex angle the angle of deviation of violet is greater than that of red, for example $39.8^\\circ$ and $38.4^\\circ$ when the apex angle is $60^\\circ$. The refractive index of violet, $1.5302$, is greater than that of red, $1.5143$, so violet is refracted the most at both surfaces."
         },
         {
           "text": "All colours are deviated equally; the prism only colours the edges of the light.",
-          "feedback": "The model's values refute this: the angles of deviation of red and violet differ, and the difference grows with the apex angle from $0.53^\\circ$ to $4.4^\\circ$. The prism does not colour the light but separates the colours already present in white light, because the refractive index is different for different colours."
+          "feedback": "In the model, something different happens: the angles of deviation of red and violet differ, and the difference grows with the apex angle from $0.53^\\circ$ to $4.4^\\circ$. The prism does not colour the light but separates the colours already present in white light, because the refractive index is different for different colours."
         }
       ]
     },
@@ -72,8 +72,8 @@
       "id": "ennuste-kaari",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Prediction 2: where do you look for a rainbow?",
-      "prompt": "It is afternoon, the sun is shining low in the west, and it is raining somewhere nearby. Which way should you look to see a rainbow?",
+      "title": "Prediction 2: the sun is setting",
+      "prompt": "In the evening the sun is slowly sinking towards the horizon, and a rainbow is visible all the time. What happens to the top of the bow?",
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
@@ -81,17 +81,17 @@
       },
       "choices": [
         {
-          "text": "East, with your back to the sun, towards the rain.",
+          "text": "It rises higher.",
           "correct": true,
-          "feedback": "Correct. In the droplets, light is reflected from the back surface and returns towards the sun at an angle of about $42^\\circ$ to the direction from which the light came. A rainbow therefore appears as a circle around the antisolar point, the shadow of your own head, on the side opposite the sun."
+          "feedback": "Correct. The bow is a circle around the antisolar point, on the side opposite the sun. As the sun sinks, the antisolar point rises towards the horizon. The top of the red arc is at a height of $42^\\circ - h$, where $h$ is the height of the sun, so the top rises."
         },
         {
-          "text": "West, around the sun, because the light comes from there.",
-          "feedback": "In the droplets, light is reflected from the back surface and returns towards the sun. When you look towards the sun, the light reflected by the droplets goes away from you. A rainbow appears around the antisolar point, with your back to the sun."
+          "text": "It sinks along with the sun.",
+          "feedback": "The centre of the bow is not the sun but the antisolar point, on the side opposite the sun. As the sun sinks, the antisolar point rises, and the top at a height of $42^\\circ - h$ rises with it."
         },
         {
-          "text": "Straight up, because the droplets fall from above.",
-          "feedback": "The direction of a rainbow does not depend on where the droplets fall from but on the direction of the sun. The droplets send out their brightest light at about $42^\\circ$ from the antisolar point, which is opposite the sun, below the horizon."
+          "text": "It stays at the same height.",
+          "feedback": "The angle of about $42^\\circ$ stays the same, but it is measured from the antisolar point, not from the horizon. As the height $h$ of the sun decreases, the antisolar point rises and the height of the top, $42^\\circ - h$, increases."
         }
       ]
     },
@@ -101,7 +101,7 @@
       "type": "sim",
       "text": "A narrow beam of white light hits a prism in a darkened room. Adjust the apex angle, the angle of incidence and the material, and follow how much each colour is deviated.",
       "howto": "Adjust the apex angle $A$ of the prism and the angle of incidence $\\alpha_1$, and choose the material. The white ray arrives from the left and splits in the prism into seven coloured rays, which look white where they overlap. The spectrum falls on the screen on the right. The dashed lines are the normals of the surfaces and the extension of the incident ray: the angle between a coloured ray and the extension is the angle of deviation. The readings row shows the angles of deviation of red ($656\\,\\text{nm}$) and violet ($405\\,\\text{nm}$), their difference and the refractive indices.",
-      "model": "The model treats light as rays: a narrow beam hits the middle of the left side of the prism, and the direction of each colour is calculated from the law of refraction $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ at both surfaces. The prism is in air, and the refractive index of air is $1$. The refractive index comes from a curve fitted to the tabulated values of the material: the values for red and violet in crown glass and water are those in the table of the chapter. The part of the light reflected at the surfaces is not drawn. If a colour cannot leave through the second surface, its ray is drawn reflected back into the glass. The readings are values calculated by the model, not measurements.",
+      "model": "The model treats light as rays: a narrow beam hits the middle of the left side of the prism, and the direction of each colour is calculated from the law of refraction $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ at both surfaces. The prism is in air, and the refractive index of air is $1$. The refractive index comes from a curve fitted to the tabulated values of the material: the values for red and violet in crown glass and water are those in the table of the chapter. The part of the light reflected at the surfaces is not drawn. If a colour cannot leave through the second surface, its ray is drawn reflected back into the prism. The readings are values calculated by the model, not measurements.",
       "calc": "At the first surface $\\sin\\alpha_2 = \\sin\\alpha_1 : n$. Inside the glass $\\alpha_3 = A - \\alpha_2$, and at the second surface $\\sin\\alpha_4 = n \\sin\\alpha_3$. The angle of deviation is\n\n$$\\delta = \\alpha_1 + \\alpha_4 - A$$\n\nand the difference between the colours is $\\Delta\\delta = \\delta_\\text{v} - \\delta_\\text{r}$. If $n \\sin\\alpha_3 > 1$, the colour cannot leave the prism."
     },
     {
@@ -202,11 +202,11 @@
           },
           {
             "text": "It increases all the time in the same proportion as the angle of incidence increases.",
-            "feedback": "The model's values refute this: from an angle of incidence of $40^\\circ$ to $50^\\circ$ the angle of deviation decreases from $40.0^\\circ$ to $38.4^\\circ$ and only then increases. The angle of deviation has a minimum value."
+            "feedback": "In the model, something different happens: from an angle of incidence of $40^\\circ$ to $50^\\circ$ the angle of deviation decreases from $40.0^\\circ$ to $38.4^\\circ$ and only then increases. The angle of deviation has a minimum value."
           },
           {
             "text": "It stays the same, because the prism and its material do not change.",
-            "feedback": "The model's values refute this: $\\delta_\\text{r}$ varies between $38.4^\\circ$ and $50.3^\\circ$. When the angle of incidence changes, $\\alpha_2$, $\\alpha_3$ and $\\alpha_4$ change too, and with them $\\delta = \\alpha_1 + \\alpha_4 - A$."
+            "feedback": "In the model, something different happens: $\\delta_\\text{r}$ varies between $38.4^\\circ$ and $50.3^\\circ$. When the angle of incidence changes, $\\alpha_2$, $\\alpha_3$ and $\\alpha_4$ change too, and with them $\\delta = \\alpha_1 + \\alpha_4 - A$."
           }
         ]
       },

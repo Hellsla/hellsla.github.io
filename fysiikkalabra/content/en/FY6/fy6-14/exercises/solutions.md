@@ -57,7 +57,7 @@
 **Conversions:** None needed: the current is zero, so the value of the resistor does not need converting.
 **Substitution:** $U_\text{D} = 9.0\,\text{V} - 470\,\Omega \cdot 0\,\text{A} = 9.0\,\text{V}$
 **Answer:** $9.0\,\text{V}$, two significant figures like the voltage of the battery.
-**Reasonableness:** The series resistor does not protect an LED in the reverse direction, because there is no voltage across the resistor. An ordinary LED often withstands only about $5\,\text{V}$ in the reverse direction, so $9.0\,\text{V}$ can break it; this is why the polarity is checked before connecting.
+**Reasonableness:** The resistor does not reduce the reverse voltage across the LED, because no current flows. An ordinary LED often withstands only about $5\,\text{V}$ in the reverse direction, so $9.0\,\text{V}$ can break it. If a breakdown happens, the resistor limits the current, but the LED can still be damaged. This is why the polarity is checked before connecting.
 
 ## fy6-14-L2-02
 **Given:** voltage of the battery $U = 9.0\,\text{V}$, two LEDs in series, the voltage of each $U_\text{D} = 2.0\,\text{V}$, current $I = 20\,\text{mA}$
@@ -241,7 +241,7 @@ So at least this share is bought from the grid, although the degree of self-suff
 **Find:** a) the threshold voltage, b) the current at the operating point in milliamperes, c) the change in the voltage of the LED as the current grows, and the justification for a constant voltage
 **Principle:** In a series circuit the same current flows through the resistor and the LED, and $U = U_R + U_\text{D}$. The current coming through the resistor is $I = \dfrac{U - U_\text{D}}{R}$ at each voltage of the LED, and the current of the LED is obtained from the characteristic curve.
 
-The operating point is the voltage at which these two currents are equal: the intersection of the load line and the characteristic curve.
+The operating point is the voltage at which these two currents are equal. The graph of the current through the resistor against $U_\text{D}$ is a straight line, called the load line, and the operating point is where it crosses the characteristic curve.
 **Reading the graph:** a) The steep straight part of the characteristic curve lies between the last two points of the table: the current grows from $20\,\text{mA}$ to $41\,\text{mA}$ when the voltage grows from $2.05\,\text{V}$ to $2.10\,\text{V}$, so the slope of the line is $\dfrac{41\,\text{mA} - 20\,\text{mA}}{2.10\,\text{V} - 2.05\,\text{V}} = 420\,\tfrac{\text{mA}}{\text{V}}$.
 
 The line meets the voltage axis at $2.05\,\text{V} - \dfrac{20\,\text{mA}}{420\,\text{mA/V}} = 2.05\,\text{V} - 0.048\,\text{V} = 2.00\,\text{V}$. The threshold voltage is about $2.0\,\text{V}$.

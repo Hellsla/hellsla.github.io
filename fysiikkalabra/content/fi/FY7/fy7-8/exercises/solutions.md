@@ -36,7 +36,7 @@
 **Muunnokset:** Lopuksi $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** $P_\text{h} = 2{,}5\,\Omega \cdot (120\,\text{A})^2 = 2{,}5\,\Omega \cdot 14\,400\,\text{A}^2 = 36\,000\,\text{W} = 36\,\text{kW}$
 **Vastaus:** $36\,\text{kW}$, kaksi merkitsevää numeroa kuten resistanssissa $2{,}5\,\Omega$.
-**Järkevyys:** Yksiköt: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. Häviö vastaa noin viiden sähkökiukaan tehoa; jakelujohdossa sellainen teho voi kulkea, kun virta on yli sata ampeeria.
+**Järkevyys:** Yksiköt: $\Omega \cdot \text{A}^2 = \tfrac{\text{V}}{\text{A}} \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$. Häviö vastaa noin viiden sähkökiukaan tehoa; näin suuri häviö on jakelujohdossa mahdollinen, kun virta on yli sata ampeeria.
 
 ## fy7-8-L1-05
 **Annettu:** kolmivaihejohdon pääjännite $U = 400\,\text{kV}$, vaihejohtimen virta $I = 800\,\text{A}$, tehokerroin $\cos\varphi = 1$
@@ -122,7 +122,7 @@ $$, mikä sopii mittauspisteiden $3{,}1\,\text{W}$ ($2{,}0\,\text{A}$) ja $7{,}4
 **Muunnokset:** Ei tarvita: jännitteiden suhteessa kilovoltit supistuvat.
 **Sijoitus:** $\dfrac{P_2}{P_1} = \dfrac{(400\,\text{kV})^2}{(220\,\text{kV})^2} = (1{,}818)^2 = 3{,}306$
 **Vastaus:** noin $3{,}3$-kertainen teho, kaksi merkitsevää numeroa kuten jännitteessä $220\,\text{kV}$.
-**Järkevyys:** Jännite kasvaa vajaaseen kaksinkertaiseen, joten teho voi kasvaa vajaaseen nelinkertaiseen. Esimerkiksi tehot $100\,\text{MW}$ ja $331\,\text{MW}$ antavat virrat $455\,\text{A}$ ja $826\,\text{A}$, ja häviöiden osuus $R I : U$ on kummassakin sama. Sama suhde $(400 : 220)^2$ saadaan myös todellisessa kolmivaiheverkossa, koska siinäkin häviön osuus on verrannollinen tehoon ja kääntäen verrannollinen jännitteen neliöön.
+**Järkevyys:** Jännite kasvaa vajaaseen kaksinkertaiseen, joten teho voi kasvaa vajaaseen nelinkertaiseen. Esimerkiksi tehot $100\,\text{MW}$ ja $330{,}6\,\text{MW}$ antavat virrat $455\,\text{A}$ ja $826\,\text{A}$, ja häviöiden osuus $R I : U$ on kummassakin sama. Sama suhde $(400 : 220)^2$ saadaan myös todellisessa kolmivaiheverkossa, koska siinäkin häviön osuus on verrannollinen tehoon ja kääntäen verrannollinen jännitteen neliöön.
 
 ## fy7-8-L1-06
 **Kysytty:** miksi muuntaja ei anna toisiokäämiin jännitettä, kun ensiökäämi on kytketty tasajännitteeseen.
@@ -136,7 +136,7 @@ $$, mikä sopii mittauspisteiden $3{,}1\,\text{W}$ ($2{,}0\,\text{A}$) ja $7{,}4
 **Kaava:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ &= \frac{R P^2}{U^2} \\ P_\text{h,1} &= \frac{R P^2}{U_1^2} \\ P_\text{h,2} &= \frac{R P^2}{U_2^2} \\ \frac{P_\text{h,2}}{P_\text{h,1}} &= \frac{U_1^2}{U_2^2} \\ P_\text{h,2} &= P_\text{h,1} \cdot \frac{U_1^2}{U_2^2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: häviöteho on kilowatteina, ja jännitteiden suhde on yksikötön.
 **Sijoitus:** $P_\text{h,2} = 840\,\text{kW} \cdot \dfrac{U_1^2}{(2U_1)^2} = 840\,\text{kW} \cdot \dfrac{1}{4} = 210\,\text{kW}$
-**Vastaus:** $210\,\text{kW}$, kaksi merkitsevää numeroa kuten häviötehossa $840\,\text{kW}$.
+**Vastaus:** $210\,\text{kW}$, sama tarkkuus kuin häviöteholla $840\,\text{kW}$, koska kerroin $1 : 4$ on tarkka.
 **Järkevyys:** Virta puolittuu, joten virran neliö on neljäsosa: $840\,\text{kW} : 4 = 210\,\text{kW}$. Häviö pienenee, mutta ei puoleen, koska se riippuu virran neliöstä.
 
 ## fy7-8-L1-08
@@ -152,7 +152,7 @@ $$, mikä sopii mittauspisteiden $3{,}1\,\text{W}$ ($2{,}0\,\text{A}$) ja $7{,}4
 ## fy7-8-L2-05
 **Annettu:** ensiöjännite $U_1 = 6{,}00\,\text{V}$, taulukon mittauspisteet $N_2 \to U_2$: ${100 \to 1{,}22\,\text{V}}$, ${200 \to 2{,}53\,\text{V}}$, ${300 \to 3{,}70\,\text{V}}$, ${400 \to 4{,}93\,\text{V}}$, ${600 \to 7{,}41\,\text{V}}$ ja ${800 \to 9{,}88\,\text{V}}$, ideaalinen muuntaja
 **Kysytty:** ensiökäämin kierrosten lukumäärä $N_1$
-**Periaate:** Ideaalisessa muuntajassa $U_2 : U_1 = N_2 : N_1$, joten $U_2 = \dfrac{U_1}{N_1} \cdot N_2$. Kun $U_1$ on vakio, $U_2$ on kierrosluvun $N_2$ suora verrannollisuus, ja kulmakerroin $k = U_1 : N_1$ sisältää tuntemattoman $N_1$:n. Mittauksissa on pientä hajontaa, joten kulmakerroin määritetään koko aineistosta eikä yhdestä pisteestä.
+**Periaate:** Ideaalisessa muuntajassa $U_2 : U_1 = N_2 : N_1$, joten $U_2 = \dfrac{U_1}{N_1} \cdot N_2$. Kun $U_1$ on vakio, $U_2$ on suoraan verrannollinen kierrosten lukumäärään $N_2$, ja kulmakerroin $k = U_1 : N_1$ sisältää tuntemattoman $N_1$:n. Mittauksissa on pientä hajontaa, joten kulmakerroin määritetään koko aineistosta eikä yhdestä pisteestä.
 **Kuvaajan lukeminen:** Taulukon pisteet asettuvat origon kautta kulkevalle suoralle, ja suhteet $U_2 : N_2$ ovat $0{,}01220$, $0{,}01265$, $0{,}01233$, $0{,}01233$, $0{,}01235$ ja $0{,}01235\,\tfrac{\text{V}}{\text{kierros}}$. Origon kautta sovitetun suoran kulmakerroin on $k = 0{,}012354\,\tfrac{\text{V}}{\text{kierros}}$.
 **Kaava:** $k = \dfrac{U_1}{N_1}$, josta $N_1 = \dfrac{U_1}{k}$
 **Muunnokset:** Ei tarvita: jännite on voltteina, ja $k$ on voltteina kierrosta kohti.
@@ -189,7 +189,7 @@ Pienellä kuormalla lähes vakio häviö on suuri osa ensiötehosta, suurella ku
 **Kaava:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ &= \frac{R P^2}{U^2} \\ E &= P_\text{h} t = \frac{R P^2 t}{U^2} \\ \text{säästö} &= (E_\text{A} - E_\text{B}) \cdot \text{hinta} \\ &= R P^2 t \left(\frac{1}{U_\text{A}^2} - \frac{1}{U_\text{B}^2}\right) \cdot \text{hinta} \end{aligned}$$
 **Muunnokset:** $P = 200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $U_\text{A} = 220 \cdot 10^{3}\,\text{V}$ ja $U_\text{B} = 400 \cdot 10^{3}\,\text{V}$. Häviöteho muutetaan lopuksi megawateiksi, $1\,\text{MW} = 10^{6}\,\text{W}$.
 **Sijoitus:** a) $R = 0{,}040\,\tfrac{\Omega}{\text{km}} \cdot 150\,\text{km} = 6{,}0\,\Omega$, $I_\text{A} = \dfrac{200 \cdot 10^{6}\,\text{W}}{220 \cdot 10^{3}\,\text{V}} = 909{,}1\,\text{A}$ ja $I_\text{B} = \dfrac{200 \cdot 10^{6}\,\text{W}}{400 \cdot 10^{3}\,\text{V}} = 500\,\text{A}$. b) $P_\text{h,A} = 6{,}0\,\Omega \cdot (909{,}1\,\text{A})^2 = 4{,}959\,\text{MW}$ ja $P_\text{h,B} = 6{,}0\,\Omega \cdot (500\,\text{A})^2 = 1{,}500\,\text{MW}$, joten $E_\text{A} = 4{,}959\,\text{MW} \cdot 8760\,\text{h} = 43\,440\,\text{MWh}$ ja $E_\text{B} = 1{,}500\,\text{MW} \cdot 8760\,\text{h} = 13\,140\,\text{MWh}$. c) Säästö $$\begin{aligned} &= (43\,440\,\text{MWh} - 13\,140\,\text{MWh}) \\ &\cdot 50\,\tfrac{\text{€}}{\text{MWh}} \\ &= 30\,300\,\text{MWh} \cdot 50\,\tfrac{\text{€}}{\text{MWh}} \\ &= 1{,}515 \cdot 10^{6}\,\text{€} \end{aligned}$$
-**Vastaus:** noin $1{,}5\,\text{milj. €}$ vuodessa, kaksi merkitsevää numeroa kuten tehossa $200\,\text{MW}$. Perustelu: siirrettävä teho on sama, mutta korkeammalla jännitteellä virta on pienempi ($500\,\text{A}$ eikä $909\,\text{A}$). Häviöteho riippuu virran neliöstä, joten se pienenee noin kolmasosaan, vaikka resistanssi on sama. Kantaverkon korkea jännite on siksi taloudellinen.
+**Vastaus:** noin $1{,}5\,\text{milj. €}$ vuodessa, kaksi merkitsevää numeroa kuten resistanssissa $0{,}040\,\Omega$ kilometriä kohti. Perustelu: siirrettävä teho on sama, mutta korkeammalla jännitteellä virta on pienempi ($500\,\text{A}$ eikä $909\,\text{A}$). Häviöteho riippuu virran neliöstä, joten se pienenee noin kolmasosaan, vaikka resistanssi on sama. Kantaverkon korkea jännite on siksi taloudellinen.
 **Järkevyys:** Jännitteiden suhde on $400 : 220 = 1{,}82$, ja häviöiden suhde on sen neliö $3{,}3$: $$\begin{aligned} &4{,}959\,\text{MW} : 1{,}500\,\text{MW} \\ &= 3{,}3 \end{aligned}$$. Häviö on vaihtoehdossa B $$\begin{aligned} &1{,}5\,\text{MW} : 200\,\text{MW} \\ &= 0{,}75\,\% \end{aligned}$$ ja vaihtoehdossa A $2{,}5\,\%$, kantaverkon suuruusluokkaa.
 
 ## fy7-8-L3-05
@@ -200,9 +200,9 @@ Pienellä kuormalla lähes vakio häviö on suuri osa ensiötehosta, suurella ku
 Hyötysuhde on suurin, kun häviön osuus ulostehosta on pienin. Tehtävässä annettu ehto (vakiohäviö ja kuormasta riippuva häviö ovat yhtä suuret) saadaan tästä derivoimalla, mutta sitä ei johdeta tässä.
 **Kaava:** $P_\text{h} = P_\text{sisään} - P_\text{ulos}$, $\eta = \dfrac{P_\text{ulos}}{P_\text{sisään}}$, $P_0 = P_\text{h}(0)$, $a = \dfrac{P_\text{h} - P_0}{P_\text{ulos}^2}$ ja ehdosta $P_0 = a P_\text{ulos}^2$ saadaan $P_\text{ulos} = \sqrt{\dfrac{P_0}{a}}$
 **Muunnokset:** Ei tarvita: kaikki tehot ovat kilowatteina, ja $a$ saa yksikön $\text{kW}^{-1}$.
-**Sijoitus:** a) Häviötehot ovat $0{,}6$; $0{,}6$; $0{,}7$; $0{,}9$; $1{,}3$ ja $1{,}9\,\text{kW}$ ja hyötysuhteet rivillä $10\text{–}80\,\text{kW}$ ovat $94{,}3$; $96{,}6$; $97{,}8$; $97{,}9$ ja $97{,}7\,\%$. b) Tyhjäkäynnillä $P_0 = 0{,}6\,\text{kW}$. Suurimmalla kuormalla on pienin suhteellinen lukuvirhe, joten $a = \dfrac{1{,}9\,\text{kW} - 0{,}6\,\text{kW}}{(80{,}0\,\text{kW})^2} = 2{,}03 \cdot 10^{-4}\,\text{kW}^{-1}$. c) $P_\text{ulos} = \sqrt{\dfrac{0{,}6\,\text{kW}}{2{,}03 \cdot 10^{-4}\,\text{kW}^{-1}}} = \sqrt{2954\,\text{kW}^2} = 54{,}35\,\text{kW}$
+**Sijoitus:** a) Häviötehot ovat $0{,}6$; $0{,}6$; $0{,}7$; $0{,}9$; $1{,}3$ ja $1{,}9\,\text{kW}$ ja hyötysuhteet riveillä $10\text{–}80\,\text{kW}$ ovat $94{,}3$; $96{,}6$; $97{,}8$; $97{,}9$ ja $97{,}7\,\%$. b) Tyhjäkäynnillä $P_0 = 0{,}6\,\text{kW}$. Suurimmalla kuormalla on pienin suhteellinen lukuvirhe, joten $a = \dfrac{1{,}9\,\text{kW} - 0{,}6\,\text{kW}}{(80{,}0\,\text{kW})^2} = 2{,}031 \cdot 10^{-4}\,\text{kW}^{-1}$. c) $P_\text{ulos} = \sqrt{\dfrac{0{,}6\,\text{kW}}{2{,}031 \cdot 10^{-4}\,\text{kW}^{-1}}} = \sqrt{2954\,\text{kW}^2} = 54{,}35\,\text{kW}$
 **Vastaus:** noin $54\,\text{kW}$, kaksi merkitsevää numeroa, koska häviöiden erotus $1{,}9\,\text{kW} - 0{,}6\,\text{kW} = 1{,}3\,\text{kW}$ on kahden merkitsevän numeron tarkkuudella. Riveiltä $20$–$60\,\text{kW}$ määritetty $a$ antaisi arvoja $49$–$57\,\text{kW}$, joten tulos on epätarkka.
-**Järkevyys:** Taulukon hyötysuhde on suurin rivillä $60\,\text{kW}$ ($97{,}9\,\%$), lähellä tulosta $54\,\text{kW}$. Tuloksella mallin mukainen häviö on $$\begin{aligned} &0{,}6\,\text{kW} \\ &+ 2{,}03 \cdot 10^{-4}\,\text{kW}^{-1} \\ &\cdot (54{,}35\,\text{kW})^2 \\ &= 1{,}2\,\text{kW} \end{aligned}$$, ja hyötysuhde $\dfrac{54{,}35}{54{,}35 + 1{,}2} = 97{,}8\,\%$. Kaksi häviön osaa ovat tässä kumpikin $0{,}6\,\text{kW}$.
+**Järkevyys:** Taulukon hyötysuhde on suurin rivillä $60\,\text{kW}$ ($97{,}9\,\%$), lähellä tulosta $54\,\text{kW}$. Tuloksella mallin mukainen häviö on $$\begin{aligned} &0{,}6\,\text{kW} \\ &+ 2{,}031 \cdot 10^{-4}\,\text{kW}^{-1} \\ &\cdot (54{,}35\,\text{kW})^2 \\ &= 1{,}2\,\text{kW} \end{aligned}$$, ja hyötysuhde $\dfrac{54{,}35}{54{,}35 + 1{,}2} = 97{,}8\,\%$. Kaksi häviön osaa ovat tässä kumpikin $0{,}6\,\text{kW}$.
 
 ## fy7-8-L2-08
 **Kysytty:** tuulivoimalan kaapelissa sisäenergiaksi muuttuvan häviötehon $P_\text{h}$ suuruusluokka.
@@ -236,7 +236,7 @@ $I = \dfrac{200 \cdot 10^{6}\,\text{W}}{200 \cdot 10^{3}\,\text{V}} = 1000\,\tex
 
 $R = \dfrac{4{,}0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 4{,}0\,\Omega$
 **Vastaus:** $4{,}0\,\Omega$, kaksi merkitsevää numeroa kuten kuvaajalta luettu osuus $2{,}0\,\%$.
-**Järkevyys:** Tarkistus toisella käyrän pisteellä: jos jännite puolitetaan arvoon $100\,\text{kV}$, virta kaksinkertaistuu ja häviöteho nelinkertaistuu, joten osuus on $4 \cdot 2{,}0\,\% = 8{,}0\,\%$. Juuri tämän arvon käyrä antaa kohdassa $100\,\text{kV}$. Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle.
+**Järkevyys:** Tarkistus toisella käyrän pisteellä: jos jännite puolitetaan arvoon $100\,\text{kV}$, virta kaksinkertaistuu ja häviöteho nelinkertaistuu, joten osuus on $4 \cdot 2{,}0\,\% = 8{,}0\,\%$. Juuri tämän arvon käyrä antaa kohdassa $100\,\text{kV}$. Muutaman ohmin resistanssi sopii noin sadan kilometrin voimajohdolle.
 
 ## fy7-8-L2-10
 **Annettu:** aineistosta ([Fingrid – Suomen sähköjärjestelmä](https://www.fingrid.fi/kantaverkko/kehittaminen/suomen-sahkojarjestelma/), luettu 16. marraskuuta 2026) kantaverkon voimajohtojen jännitetasot ja pituudet sekä jakeluverkkojen jännitetasot; tehtävästä pätöteho $P = 200\,\text{MW}$, tehokerroin $\cos\varphi = 1$, pääjännitteet $U_{110} = 110\,\text{kV}$ ja $U_{400} = 400\,\text{kV}$ sekä yhden vaihejohtimen resistanssi $R = 4{,}0\,\Omega$
@@ -275,7 +275,7 @@ Toinen: tehokertoimeksi oletettiin $1$. Pienemmällä tehokertoimella sama pät�
 Kolmas: teho oletettiin vakioksi ja kuormitus tasaiseksi. Todellinen siirrettävä teho vaihtelee, ja koska häviöteho riippuu tehon neliöstä, se vaihtelee vielä enemmän. Neljäs: malli sisältää vain johtimien resistanssin häviöt. Jännitteen nostamiseen ja laskemiseen tarvitaan muuntajia, joissa on omat häviönsä, ja suurempi jännite vaatii johdolta paremman eristyksen.
 
 Siksi jännitettä ei kasvateta rajatta, ja pienille tehoille ja lyhyille matkoille riittää pienempi jännite, kuten aineiston jakeluverkoissa. Johtopäätös pysyy silti samana: suuri siirtojännite pienentää virtaa ja resistanssista johtuvia häviöitä. Yksinkertaistukset vaikuttavat vain lukuarvoihin.
-**Vastaus:** $13\,\text{MW}$ on häviöteho pääjännitteellä $110\,\text{kV}$ (tarkemmin $13{,}2\,\text{MW}$). Pääjännitteellä $400\,\text{kV}$ häviöteho on $1{,}0\,\text{MW}$. Virrat ovat $1050\,\text{A}$ ja $289\,\text{A}$. Häviötehoissa on kaksi merkitsevää numeroa kuten resistanssissa $4{,}0\,\Omega$ ja virroissa kolme kuten tehossa $200\,\text{MW}$ ja jännitteissä.
+**Vastaus:** $13\,\text{MW}$ on häviöteho pääjännitteellä $110\,\text{kV}$ (tarkemmin $13{,}2\,\text{MW}$). Pääjännitteellä $400\,\text{kV}$ häviöteho on $1{,}0\,\text{MW}$. Virrat ovat $1050\,\text{A}$ ja $289\,\text{A}$. Häviötehoissa on kaksi merkitsevää numeroa kuten resistanssissa $4{,}0\,\Omega$. Virrat on annettu kolmella numerolla, koska niitä käytetään kohdassa c).
 **Järkevyys:** Samat häviötehot saadaan kohdan b) virroista tehtävän yhtälöllä $P_\text{h} = 3RI^2$:
 
 $P_{\text{h},110} = 3 \cdot 4{,}0\,\Omega \cdot (1049{,}7\,\text{A})^2 = 13{,}22\,\text{MW}$

@@ -129,7 +129,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$ ja sitten $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}4468 \cdot 10^{-19}\,\text{J}} = 3{,}6470 \cdot 10^{-7}\,\text{m} = 364{,}70\,\text{nm}$
-**Vastaus:** $364\,\text{nm}$. Kysytään suurinta kelpaavaa aallonpituutta, joten $364{,}70\,\text{nm}$ pyöristetään alaspäin. Kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
+**Vastaus:** $364\,\text{nm}$. Kysytään suurinta kelpaavaa aallonpituutta, joten $364{,}70\,\text{nm}$ pyöristetään alaspäin: esimerkiksi $365\,\text{nm}$:n fotonin energia ei enää riittäisi. Kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
 **Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman yli violetin valon fotonin energian, joten aallonpituus on juuri näkyvän alueen ulkopuolella, ultraviolettialueella (UVA). Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
 
 ## fy8-5-L3-01
@@ -172,7 +172,7 @@ $$, fotonin energia on $\tfrac{hc}{\lambda} = \tfrac{1{,}9865 \cdot 10^{-25}\,\t
 ## fy8-5-L3-03
 **Annettu:** mittauksia $N = 5000$; orbitaalin raja $90\,\%$; solmupallon sisäpuolelle osuu $5{,}3\,\%$ mittauksista, ja tämä sisäosa kuuluu käytännössä kokonaan orbitaalin alueeseen
 **Kysytty:** orbitaalin alueeseen solmupallon ulkopuolelle osuvien mittausten odotettu määrä $k$
-**Periaate:** Orbitaalin alueen todennäköisyys $0{,}90$ jakautuu kahteen osaan: solmupallon sisäosaan ja solmupallon ulkopuoliseen kuoreen. Koska sisäosa kuuluu alueeseen kokonaan, ulkoosan todennäköisyys on erotus $0{,}90 - 0{,}053$. Monessa mittauksessa alueeseen osuvien osuus on likimain alueen todennäköisyys.
+**Periaate:** Orbitaalin alueen todennäköisyys $0{,}90$ jakautuu kahteen osaan: solmupallon sisäosaan ja solmupallon ulkopuoliseen kuoreen. Koska sisäosa kuuluu alueeseen kokonaan, ulko-osan todennäköisyys on erotus $0{,}90 - 0{,}053$. Monessa mittauksessa alueeseen osuvien osuus on likimain alueen todennäköisyys.
 **Kaava:** $$\begin{aligned} P &= p - p_\text{sisä} \\
 k &= PN \\
 &= (p - p_\text{sisä})\,N
@@ -184,7 +184,7 @@ $$
 **Järkevyys:** Alueeseen osuu kaikkiaan noin $0{,}90 \cdot 5000 = 4500$ mittausta, ja solmupallon sisään niistä noin $0{,}053 \cdot 5000 = 265$; erotus $4235$ on selvästi suurin osa. Se sopii siihen, että $2\text{s}$-elektronin yleisin etäisyys on solmupallon ulkopuolella.
 
 ## fy8-5-L1-06
-**Kysytty:** mikä on aaltomekaanisen atomimallin orbitaalin olennainen ero Bohrin malliin radan verrattuna.
+**Kysytty:** mikä on aaltomekaanisen atomimallin orbitaalin olennainen ero Bohrin mallin rataan verrattuna.
 **Periaate:** Aaltomallissa elektronin tilaa kuvaa ytimen ympärille levittäytyvä seisova aalto, ja aalto kertoo, kuinka todennäköisesti elektroni havaitaan kussakin kohdassa. Orbitaali piirretään alueena, jonka sisällä elektroni havaitaan valitulla todennäköisyydellä, tavallisesti $90\,\%$.
 **Mallivastaus:** Orbitaali ei ole rata vaan alue, jonka sisällä elektroni havaitaan valitulla todennäköisyydellä, eikä elektronille voi piirtää reittiä. Bohrin mallissa elektronilla on tarkka rata, mutta aaltomallissa mittaus antaa aina yhden pisteen ja orbitaali kuvaa vasta monen mittauksen jakaumaa. Väite, että orbitaali olisi epätarkka rata, on väärä, koska rataa ei ole lainkaan.
 
@@ -264,14 +264,14 @@ f &= \frac{v}{\lambda}
 \end{aligned}
 $$
 **Muunnokset:** Ei tarvita, koska pituus on metreinä ja nopeus yksikössä $\text{m/s}$.
-**Sijoitus:** a) Tilassa $m = 1$ aallonpituus $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{1} = 1{,}60\,\text{m}$, tilassa $m = 2$ aallonpituus $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{2} = 0{,}80\,\text{m}$ ja tilassa $m = 3$ aallonpituus $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{3} = 0{,}533\,\text{m}$. b) Tilassa $m = 1$ taajuus $f_1 = \dfrac{64\,\text{m/s}}{1{,}60\,\text{m}} = 40\,\text{Hz}$, tilassa $m = 2$ taajuus $f_2 = \dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$ ja tilassa $m = 3$ (kaksi solmua) $f_3 = \dfrac{64\,\text{m/s}}{0{,}5333\,\text{m}} = 120\,\text{Hz}$.
+**Sijoitus:** a) Tilassa $m = 1$ aallonpituus $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{1} = 1{,}6\,\text{m}$, tilassa $m = 2$ aallonpituus $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{2} = 0{,}80\,\text{m}$ ja tilassa $m = 3$ aallonpituus $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{3} = 0{,}53\,\text{m}$. b) Tilassa $m = 1$ taajuus $f_1 = \dfrac{64\,\text{m/s}}{1{,}6\,\text{m}} = 40\,\text{Hz}$, tilassa $m = 2$ taajuus $f_2 = \dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$ ja tilassa $m = 3$ (kaksi solmua) $f_3 = \dfrac{64\,\text{m/s}}{0{,}5333\,\text{m}} = 120\,\text{Hz}$.
 **Vastaus:** kahden solmun tilan taajuus on $120\,\text{Hz}$, kaksi merkitsevää numeroa kuten nopeudessa $64\,\text{m/s}$.
 
-a) Aallonpituudet ovat $1{,}60\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}533\,\text{m}$.
+a) Aallonpituudet ovat $1{,}6\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}53\,\text{m}$.
 
 b) Taajuudet ovat $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$.
 
-c) Solmujen lisääntyessä kupuja mahtuu kieleen enemmän, joten aallonpituus lyhenee ja taajuus kasvaa: aallonpituudet $1{,}60\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}533\,\text{m}$ antavat taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$. Atomin elektronin tilaa kuvaa myös seisova aalto, joten vain tietyt aallon muodot ovat mahdollisia ja energia on kvantittunut.
+c) Solmujen lisääntyessä kupuja mahtuu kieleen enemmän, joten aallonpituus lyhenee ja taajuus kasvaa: aallonpituudet $1{,}6\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}53\,\text{m}$ antavat taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$. Atomin elektronin tilaa kuvaa myös seisova aalto, joten vain tietyt aallon muodot ovat mahdollisia ja energia on kvantittunut.
 
 Vetyatomissa mitä enemmän solmuja, sitä suurempi energia, aivan kuten kielellä mitä enemmän solmuja, sitä suurempi taajuus.
 
@@ -320,7 +320,7 @@ d) Kuoresta $n = 7$ lähtevän fotonin energia on $13{,}6\,\text{eV} \cdot \left
 
 **Vastaus:** a) $1{,}887\,\text{eV}$, $2{,}555\,\text{eV}$, $2{,}860\,\text{eV}$ ja $3{,}020\,\text{eV}$; b) alkukuoret ovat $n = 3, 4, 5$ ja $6$, koska $n$ on kuoren numero ja siksi kokonaisluku, ja lasketut arvot $3{,}00$, $4{,}01$, $5{,}02$ ja $5{,}98$ poikkeavat kokonaisluvuista vain mittausepävarmuuden verran; c) kulmakerroin on $13{,}6\,\text{eV}$, ja se on energiatasokaavan vakio eli vetyatomin perustilan energian itseisarvo; d) noin $397\,\text{nm}$.
 
-**Järkevyys:** Kulmakerroin $13{,}6\,\text{eV}$ on sama kuin energiatasokaavan vakio, ja suora kulkee origon kautta, kuten $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ edellyttää. Ennustettu aallonpituus $397\,\text{nm}$ on lyhyempi kuin neljännen viivan $410{,}6\,\text{nm}$, ja viivat tihenevät kohti rajaa, jossa $n \to \infty$: tällöin $E_\text{f} = \tfrac{13{,}6\,\text{eV}}{4} = 3{,}40\,\text{eV}$ ja $\lambda = 365\,\text{nm}$. Viivat ovat erillisiä, koska elektronin sallitut tilat ovat seisovia aaltoja ja energia on kvantittunut.
+**Järkevyys:** Kulmakerroin $13{,}6\,\text{eV}$ on sama kuin energiatasokaavan vakio, ja suora kulkee origon kautta, kuten $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ edellyttää. Ennustettu aallonpituus $397\,\text{nm}$ on lyhyempi kuin neljännen viivan $410{,}6\,\text{nm}$, ja viivat tihenevät kohti rajaa, jossa $n \to \infty$: tällöin $E_\text{f} = \tfrac{13{,}6\,\text{eV}}{4} = 3{,}40\,\text{eV}$ ja $\lambda = 364\,\text{nm}$. Raja $364{,}70\,\text{nm}$ on pyöristetty alaspäin, kuten kuorelta $n = 2$ irrottavan fotonin suurin aallonpituus. Viivat ovat erillisiä, koska elektronin sallitut tilat ovat seisovia aaltoja ja energia on kvantittunut.
 
 ## fy8-5-L3-05
 **Annettu:** $Z = 11$; ionisaatioenergiat $E_\text{i}$ (NIST Atomic Spectra Database): Li $5{,}39\,\text{eV}$ ($n = 2$), Na $5{,}14\,\text{eV}$ ($n = 3$), K $4{,}34\,\text{eV}$ ($n = 4$); siirtymän $3\text{s} \to 3\text{p}$ energia $\Delta E = 2{,}10\,\text{eV}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$

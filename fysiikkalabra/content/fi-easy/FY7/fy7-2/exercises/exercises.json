@@ -12,7 +12,7 @@
     {
       "id": "fy7-2-L1-02",
       "level": 1,
-      "text": "Koulun elektronisuihkuputkessa elektronit lentävät vauhdilla $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan magneettikenttää vastaan. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Magneettivuon tiheys on $1{,}5\\,\\text{mT}$. Kuinka suuri on elektronien ympyräradan säde? Anna vastaus millimetreinä.",
+      "text": "Koulun elektronisuihkuputkessa elektronit lentävät vauhdilla $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan magneettikenttää vastaan. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Magneettivuon tiheys on $1{,}5\\,\\text{mT}$. Kuinka suuri on elektronien ympyräradan säde? Anna vastaus millimetreinä.",
       "answer": 7.6,
       "unit": "mm",
       "tolerance": 0.02
@@ -75,14 +75,14 @@
         },
         {
           "text": "Liike-energia kasvaa, jos kenttä on riittävän voimakas, koska suuri voima tekee silloin työtä.",
-          "feedback": "Ratkaisevaa ei ole voiman suuruus vaan sen suunta. Kohtisuora voima ei tee työtä, vaikka kenttä olisi kuinka voimakas. Voimakas kenttä taivuttaa radan vain pienemmäksi ympyräksi, $r = mv : (qB)$."
+          "feedback": "Ratkaisevaa ei ole voiman suuruus vaan sen suunta. Kohtisuora voima ei tee työtä, vaikka kenttä olisi kuinka voimakas. Voimakas kenttä taivuttaa radan vain pienemmäksi ympyräksi, $r = mv : (|q|B)$."
         }
       ]
     },
     {
       "id": "fy7-2-L1-07",
       "level": 1,
-      "text": "Elektronisuihkuputkessa elektronit lentävät vauhdilla $3{,}0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan tasaista magneettikenttää vastaan. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Elektronien halutaan kiertävän ympyrärataa, jonka säde on $4{,}0\\,\\text{cm}$. Kuinka suuri magneettivuon tiheys tarvitaan? Anna vastaus millitesloina.",
+      "text": "Elektronisuihkuputkessa elektronit lentävät vauhdilla $3{,}0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan tasaista magneettikenttää vastaan. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Elektronien halutaan kiertävän ympyrärataa, jonka säde on $4{,}0\\,\\text{cm}$. Kuinka suuri magneettivuon tiheys tarvitaan? Anna vastaus millitesloina.",
       "answer": 0.43,
       "unit": "mT",
       "tolerance": 0.02
@@ -90,7 +90,7 @@
     {
       "id": "fy7-2-L1-08",
       "level": 1,
-      "text": "Elektroni lentää vauhdilla $5{,}0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan tasaista magneettikenttää vastaan. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Magneettivuon tiheys on $0{,}020\\,\\text{T}$. Kuinka kauan elektronilta kuluu yhteen täyteen kierrokseen? Anna vastaus nanosekunteina.",
+      "text": "Elektroni lentää vauhdilla $5{,}0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan tasaista magneettikenttää vastaan. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Magneettivuon tiheys on $0{,}020\\,\\text{T}$. Kuinka kauan elektronilta kuluu yhteen täyteen kierrokseen? Anna vastaus nanosekunteina.",
       "answer": 1.8,
       "unit": "ns",
       "tolerance": 0.02,
@@ -248,7 +248,7 @@
         },
         {
           "text": "Säde pienenee vauhdin kasvaessa, koska suurempi voima kaartaa rataa tiukemmin ja kehä lyhenee.",
-          "feedback": "Voima $qvB$ kasvaa kyllä vauhdin mukana. Ympyräliike vaatisi kuitenkin keskeisvoiman $mv^2 : r$, joka kasvaa vauhdin neliönä. Siksi nopeampi hiukkanen kaartuu loivemmin: säde $r = mv : (qB)$ kasvaa vauhdin mukana."
+          "feedback": "Voima $|q|vB$ kasvaa kyllä vauhdin mukana. Ympyräliike vaatisi kuitenkin keskeisvoiman $mv^2 : r$, joka kasvaa vauhdin neliönä. Siksi nopeampi hiukkanen kaartuu loivemmin: säde $r = mv : (|q|B)$ kasvaa vauhdin mukana."
         },
         {
           "text": "Säde kasvaa vauhtia nopeammin, joten kehä pitenee enemmän ja kierrokseen kuluu enemmän aikaa.",
@@ -256,7 +256,7 @@
         },
         {
           "text": "Säde kasvaa samassa suhteessa kuin vauhti, joten kehä pitenee yhtä paljon ja kierrosaika pysyy samana.",
-          "feedback": "Oikein: $r = mv : (qB)$, joten kaksinkertainen vauhti antaa kaksinkertaisen säteen ja kaksinkertaisen kehän. Kaksinkertainen matka kuljetaan kaksinkertaisella vauhdilla samassa ajassa. Kierrosaika $T = 2\\pi m : (qB)$ ei riipu vauhdista.",
+          "feedback": "Oikein: $r = mv : (|q|B)$, joten kaksinkertainen vauhti antaa kaksinkertaisen säteen ja kaksinkertaisen kehän. Kaksinkertainen matka kuljetaan kaksinkertaisella vauhdilla samassa ajassa. Kierrosaika $T = 2\\pi m : (|q|B)$ ei riipu vauhdista.",
           "correct": true
         }
       ]

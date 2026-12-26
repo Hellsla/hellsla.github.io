@@ -27,6 +27,8 @@ for m in (0.20, 0.50, 0.80, 2.00):
     a[f"koe2-T-{m}"] = T_spring(m, 20)                    # 0,628 · 0,993 · 1,257 · 1,987 s: four times the mass, twice T
 # Koe 3: pendulum l = 1,00 m, α0 = 10°, mass varied: the mass cancels from α'' = −(g/l) sin α
 a["koe3-T"] = T_pend(1.00, 10)                            # 2,0099 s for 0,10 · 0,50 · 1,00 kg
+# the optional open task (avoin-1): spring constant 20, 40, 80 N/m at m = 0,50 kg: 0,993 · 0,702 · 0,497 s
+for k in (20, 40, 80): a[f"avoin-T-{k}"] = T_spring(0.50, k)
 a["koe3-T0"] = 2 * pi * math.sqrt(1.00 / g)               # small-swing formula 2,0061 s (0,2 % less)
 for m in (0.10, 0.50, 1.00):
     a[f"koe3-E-{m}"] = m * g * 1.00 * (1 - math.cos(math.radians(10)))   # E = mgl(1 − cos α0): 0,0149 · 0,0745 · 0,149 J

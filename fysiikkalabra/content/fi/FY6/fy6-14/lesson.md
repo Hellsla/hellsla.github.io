@@ -14,7 +14,7 @@ Metallit johtavat sähköä hyvin, ja eristeet, kuten muovi ja lasi, eivät juur
 ### Diodi päästää virran vain yhteen suuntaan
 **Diodissa** on kaksi erilaista puolijohdekerrosta, ja niiden rajapinta päästää virran läpi vain yhteen suuntaan. Diodin piirrosmerkki on kolmio ja poikkiviiva: kolmio osoittaa suuntaan, johon virta pääsee kulkemaan. Kolmion puoleinen napa on **anodi** ja poikkiviivan puoleinen napa **katodi**, joka on komponenttiin yleensä merkitty renkaalla.
 
-Kun anodi on kytketty lähteen plusnavan puolelle, diodi on **päästösuunnassa**, ja virta kulkee. Kun diodi käännetään toisin päin, se on **estosuunnassa**: virtaa ei käytännössä kulje, ja koko lähteen jännite on diodin yli, kunhan jännite pysyy alle diodin läpilyöntijännitteen. Siksi LED palaa vain oikein päin kytkettynä. Hehkulampun metallilanka johtaa kumpaankin suuntaan, joten lamppu palaa kummin päin tahansa. Lampun langan resistanssi kasvaa sen kuumetessa, joten lamppu rajoittaa itse virtaansa.
+Kun anodi on kytketty lähteen plusnavan puolelle, diodi on **päästösuunnassa**, ja virta kulkee. Kun diodi käännetään toisin päin, se on **estosuunnassa**: virtaa ei käytännössä kulje, ja koko lähteen jännite on diodin yli, kunhan jännite pysyy alle diodin läpilyöntijännitteen. Siksi LED palaa vain oikein päin kytkettynä. Hehkulampun metallilanka johtaa kumpaankin suuntaan, joten lamppu palaa kummin päin tahansa.
 
 <svg data-fig="suunnat" viewBox="0 0 600 352" role="img" aria-label="Kaksi kytkentäkaaviota vierekkäin, ei mittakaavassa. Kummassakin jännitelähde U, etuvastus R ja punainen LED ovat sarjassa, ja lähteen plusnapa on ylhäällä. Vasemmalla LEDin kolmio osoittaa alaspäin eli virran kulkusuuntaan: LEDin anodi on yläpuolella kohti lähteen plusnapaa ja katodi eli poikkiviiva alapuolella. LED palaa, ja violetit nuolet näyttävät virran I kulkevan plusnavalta vastuksen ja LEDin kautta miinusnavalle. Tämä on päästösuunta. Oikealla sama LED on käännetty toisin päin, kolmio osoittaa ylöspäin. LED ei pala, eikä piirissä kulje virtaa: I = 0. Tämä on estosuunta." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-14-suunnat.webp" x="0" y="0" width="600" height="362.5" preserveAspectRatio="none"/>
@@ -33,7 +33,7 @@ Kun anodi on kytketty lähteen plusnavan puolelle, diodi on **päästösuunnassa
 </svg>
 
 ### Kynnysjännite ja ominaiskäyrä
-Diodi ei noudata Ohmin lakia. Päästösuunnassakin virta on lähes nolla, kunnes diodin jännite saavuttaa **kynnysjännitteen**. Sen jälkeen pieni jännitteen lisäys kasvattaa virtaa paljon. Piidiodin kynnysjännite on noin $0{,}6$–$0{,}7\,\text{V}$.
+Diodi ei noudata Ohmin lakia. Päästösuunnassakin virta on lähes nolla, kunnes diodin jännite saavuttaa **kynnysjännitteen**. Sen jälkeen pieni jännitteen lisäys kasvattaa virtaa paljon. Virran kasvu on kuitenkin jatkuvaa, joten kynnysjännite on likimääräinen arvo eikä tarkka raja. Piidiodin kynnysjännite on noin $0{,}6$–$0{,}7\,\text{V}$.
 
 Diodin ominaiskäyrä piirretään yleensä niin, että jännite $U_\text{D}$ on vaaka-akselilla ja virta $I$ pystyakselilla, toisin päin kuin luvussa *Resistanssi ja Ohmin laki*. Tällaisesta $(U, I)$-kuvaajasta näkee suoraan, millä jännitteellä virta alkaa kulkea. Kuvaajan negatiivinen jännite tarkoittaa estosuuntaa, ja siellä virta on nolla.
 
@@ -364,7 +364,7 @@ Toinen virhe on ajatella, että diodi on vastus, jolla on vakioresistanssi. Diod
 
 ## Tiivistelmä
 - Puolijohteet, kuten pii, johtavat sähköä huonommin kuin metallit ja paremmin kuin eristeet. Niistä valmistetaan diodit, LEDit ja aurinkokennot.
-- Diodi päästää virran vain yhteen suuntaan. Päästösuunnassa anodi on lähteen plusnavan puolella ja virta kulkee, estosuunnassa virtaa ei kulje ja koko lähteen jännite on diodin yli.
-- Virta alkaa kulkea, kun diodin jännite saavuttaa kynnysjännitteen: piidiodilla noin $0{,}6$–$0{,}7\,\text{V}$, LEDeillä värin mukaan noin $1{,}8$–$3{,}3\,\text{V}$. Diodi ei noudata Ohmin lakia.
+- Diodi päästää virran vain yhteen suuntaan. Päästösuunnassa anodi on lähteen plusnavan puolella ja virta kulkee, estosuunnassa virta on hyvin pieni, ja koko lähteen jännite on käytännössä diodin yli, kunhan jännite pysyy alle läpilyöntijännitteen.
+- Virta kasvaa merkittäväksi, kun diodin jännite on noin kynnysjännitteen suuruinen: piidiodilla noin $0{,}6$–$0{,}7\,\text{V}$, LEDeillä värin mukaan noin $1{,}8$–$3{,}3\,\text{V}$. Diodi ei noudata Ohmin lakia.
 - LEDin virtaa on rajoitettava. Yksinkertaisessa vakiojännitelähteeseen kytketyssä piirissä LEDin kanssa kytketään sarjaan etuvastus: $R = \tfrac{U - U_\text{D}}{I}$. LED-laitteissa virtaa voi ohjata myös vakiovirtalähde.
 - Aurinkokenno on tasajännitelähde. Oikosulkuvirta on suoraan verrannollinen irradianssiin, tyhjäkäyntijännite muuttuu vain vähän. Teho $P = UI$ on suurin maksimitehopisteessä, ja hyötysuhde on $\eta = \tfrac{P}{GA}$.

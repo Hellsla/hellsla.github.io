@@ -36,7 +36,7 @@
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksikköttömiä, ja kulma on asteina.
 **Sijoitus:** $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 60{,}0^\circ}{1{,}52} = \dfrac{0{,}8660}{1{,}52} = 0{,}5698$, joten $\alpha_2 = 34{,}73^\circ$
 **Vastaus:** $\alpha_2 \approx 34{,}7^\circ$, kolme merkitsevää numeroa kuten tulokulmassa $60{,}0^\circ$ ja taitekertoimissa.
-**Järkevyys:** Taitekulma on pienempi kuin tulokulma, joten säde taittui kohti normaalia, kuten optisesti tiheämpään aineeseen pitää. Tarkistus: $1{,}52 \cdot \sin 34{,}7^\circ \approx 0{,}866 = \sin 60{,}0^\circ$.
+**Järkevyys:** Taitekulma on pienempi kuin tulokulma, joten säde taittui kohti normaalia, kuten optisesti tiheämpään aineeseen pitää. Tarkistus: $1{,}52 \cdot \sin 34{,}73^\circ \approx 0{,}866 = \sin 60{,}0^\circ$.
 
 ## fy7-10-L1-05
 **Annettu:** tulokulma vedessä $\alpha_1 = 40{,}0^\circ$, veden taitekerroin $n_1 = 1{,}33$, ilman taitekerroin $n_2 = 1{,}00$
@@ -165,7 +165,7 @@ Vaihtoehto, jonka mukaan säde jatkaa samaan suuntaan, perustuu oikeaan väittee
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksikköttömiä, ja kulma on asteina.
 **Sijoitus:** $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 50{,}0^\circ}{1{,}33} = \dfrac{0{,}7660}{1{,}33} = 0{,}5760$, joten $\alpha_2 = 35{,}17^\circ$
 **Vastaus:** $\alpha_2 \approx 35{,}2^\circ$, kolme merkitsevää numeroa kuten tulokulmassa ja taitekertoimessa.
-**Järkevyys:** Opiskelijan tulos ei toteuta taittumislakia: $1{,}33 \cdot \sin 37{,}6^\circ = 0{,}811$, mutta $1{,}00 \cdot \sin 50{,}0^\circ = 0{,}766$. Oikealla kulmalla $1{,}33 \cdot \sin 35{,}2^\circ = 0{,}766$, joten sinit täsmäävät.
+**Järkevyys:** Opiskelijan tulos ei toteuta taittumislakia: $1{,}33 \cdot \sin 37{,}6^\circ = 0{,}811$, mutta $1{,}00 \cdot \sin 50{,}0^\circ = 0{,}766$. Oikealla kulmalla $1{,}33 \cdot \sin 35{,}17^\circ = 0{,}766$, joten sinit täsmäävät.
 
 ## fy7-10-L2-07
 **Annettu:** tulokulma $\alpha_1 = 45{,}0^\circ \pm 0{,}5^\circ$, taitekulma $\alpha_2 = 28{,}0^\circ \pm 0{,}5^\circ$, ilman taitekerroin $n_1 = 1{,}00$

@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 04130725f75d8bcb
+CONTENT-HASH: d32e99fb7d77d896
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/exercises.json:310 (fy4-4-L2-10) — the order-of-magnitude rule is only in the solution, so the student meets it after answering (carried from the previous report). — Add before the question: "Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi."
+- content/fi/FY4/fy4-4/exercises/exercises.json:214 — L2-06: vajaa lause — "Vastauslaatikkoon tulee vetävän voiman suuruus."
+- content/fi/FY4/fy4-4/exercises/solutions.md:319 — L2-10: rajasääntö sanotaan kahdesti, ja luvun nimi on ilman kursiivia — "Raja on noin $3$, koska $\sqrt{10} \approx 3{,}2$ (ks. FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*)."
+- content/fi/FY4/fy4-4/exercises/exercises.json:310 — L2-10: suuruusluokan rajasääntö on vain ratkaisussa ja palautteessa (aiempi) — lisää se tehtävänantoon ennen kysymystä.
 
 ## Checked
-- Delta review (packet mode: delta): the diff is empty and the hash equals the previously passed one.
-- No captures opened; no content changed, so the previous judgement stands.
+- L1-02 reasonableness sentence is clearer.
+- L1-07 three-figure values are consistent through solution and check.
+- L2-06 'vertailukelpoisia' is correct Finnish and asks the same thing.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

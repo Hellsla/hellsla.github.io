@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6ea1543f28f0644e
+CONTENT-HASH: 83e699ec44005c4a
 
 ## Blocking
 None.
 
 ## Polish
-- Minor, k7 d: "suuri energia, jonka oikosulku vapauttaa hetkessä": at about 330 kW, 10 kWh takes about 2 min. Better: "jota oikosulku vapauttaa hyvin suurella teholla".
-- Minor, k7 d Järkevyys: "Arvio on yläraja" holds for the nominal 51.2 V; at full charge (58 V) the current would be larger. Add "nimellisjännitteellä laskettuna".
-- Minor, k3 d Hyväksytään myös: "virran vaihtelulla ja tehon kulutuksella", but the criterion accepts either: "tai".
-- Minor, k5 a: the criteria calculation and units_precision have the same detail.
+- content/fi-easy/FY6/koe/solutions.md, fy6-k7 d — "voi vapauttaa suuren osan siitä valokaarena ja lämpönä" and "vapauttaa hetkessä": at 51.2 V · 6.4 kA ≈ 330 kW, 10 kWh would take about two minutes, and the same answer says most of the energy becomes internal energy of the cells — say the energy is released very fast, mostly inside the cells, partly in the arc.
 
 ## Checked
-- FULL review of this language: read every task, rubric and solution and the figure labels (figures.json). The wording carries the same physics as the Finnish text; numbers, points, correct options and criterion keys were also compared by script.
-- answers.py and figures.py are the same files as for Finnish and were read there.
-- Not seen: this language's figures as rendered (no captures); only the Finnish captures were looked at, all correct.
-- Recomputed from the task data with my own script; every value agrees. k2: 18.0 ohm, 8.9 and 20 ohm, 0.19 A, 2.6 V. k3: 200 ohm, 13.6 mA, 13.55 +/- 0.84 mA, 136 and 73.5 mW, 40 and 80 %, 11.8-17.6 and 13.2-14.1 mA. k4: 1.375e6 V/m, 2.20e-13 N, 40.2 km/s, 1.10e19 1/s, 0.207 kg, 1936 W. k5: 2.115 C, 4.76 J, 3.82 J, 255 s, 3.33 and 7.5 mA, 411 and 542 s. k6: 2.24 mN, slope 5.62e-6, 25.0 nC, deviation 12 % (plausible for conducting spheres). k7: 10.24 kWh, 7.58 kWh, 97.7 A, 114 W, 6400 A, 391 A, 610 W, 76 W; exact 467 A, 874 W, 109 W.
-- k1 a-j: exactly one correct option each; the justifications are right. Rubrics: k2-k5 15 p, k6-k7 20 p.
-- practice.py check: OK. Content hash the same at the start and at the end.
+- Changes since the last PASS judged one by one: I = P : U given in k1 j; 14 mA accepted in k3 a (two-figure data); 0.14 W and 0.074 W in k3 c; "energy … at a power of" in k7 c and d; k7 d now takes the voltage from part a. All correct, and task, criteria and solution agree.
+- The reasonableness request left the intro; no exam criterion asks for it.
+- All answers recomputed from the task data with my own formulas: k2 18.0 Ω, 8.9 and 20 Ω, 0.189 A and 2.6 V; k3 200 Ω, 13.6 mA, (13.5 ± 0.8) mA, 40 and 80 %; k4 1.38 MV/m, 2.2e-13 N, 40.2 km/s, 0.207 kg, 1936 W; k5 2.1 C, 4.76 J, 255 s, 411 and 542 s; k6 2.24 mN, 25 nC, 12 %; k7 10.24 and 7.58 kWh, 114 W, 6.4 kA, 391 A, 610 and 76 W. All agree.
+- Osa 1: exactly one correct option in each item; j: 9.1, 7.6, 9.3 and 13.5 A.
+- k6 total uncertainty 3.6–4.4 % for 5–12 cm, 6.8 % at 3 cm: the 12 % shortfall is real, and charge moving on conductors is the right cause.
+- Example data are marked as invented; scope kept. Figures: code unchanged since the last PASS, captures not opened.
+- Every number in tasks.json and solutions.md, every key, tolerance, correct option and criterion weight compared with the Finnish version by script: no difference. Task texts and solution prose read as well (not the formula and substitution lines, which were compared by number).
+- Hash the same at the start and at the end.

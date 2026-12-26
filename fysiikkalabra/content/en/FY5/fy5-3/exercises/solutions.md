@@ -213,7 +213,7 @@ v_{\text{geo}} &= \frac{2\pi \cdot 42.16 \cdot 10^{6}\,\text{m}}{86\,160\,\text{
 &= 3074.5\,\text{m/s}
 \end{aligned}
 ```
-**Answer:** a) The speeds are $7.59\,\text{km/s}$, $3.87\,\text{km/s}$ and, for the geostationary satellite, $3.07\,\text{km/s}$, three significant figures like the values in the table. b) The satellite farther away is slower: the radius of the orbit grows from top to bottom in the table, but the speed decreases. The answer box gets $3.07\,\text{km/s}$.
+**Answer:** a) The speeds are $7.59\,\text{km/s}$, $3.87\,\text{km/s}$ and, for the geostationary satellite, $3.07\,\text{km/s}$, three significant figures like the least precise values in the table (the low orbit). b) The satellite farther away is slower: the radius of the orbit grows from top to bottom in the table, but the speed decreases. The answer box gets $3.07\,\text{km/s}$.
 **Reasonableness:** The period of the geostationary satellite, $1436\,\text{min} = 23.9\,\text{h}$, is almost a day, as it should be when the satellite stays in place in the sky with the rotation of the Earth.
 
 The circumference is $$\begin{aligned} &2\pi \cdot 42.16 \cdot 10^{6}\,\text{m} \\ &= 2.649 \cdot 10^{8}\,\text{m} \end{aligned}$$, and $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2.649 \cdot 10^{8}\,\text{m} \end{aligned}$$.
@@ -265,7 +265,7 @@ The difference and the share of the speed in low orbit:
 \frac{462.7\,\text{m/s}}{7700\,\text{m/s}} &= 0.060 = 6.0\,\%
 \end{aligned}
 ```
-**Answer:** a) The speeds are $463\,\text{m/s}$, $408\,\text{m/s}$ and $213\,\text{m/s}$. b) Kourou gives a speed greater by $250\,\text{m/s}$ than Plesetsk, two significant figures, because the latitude $5.2\,{}^\circ$ is given with two digits. c) The speed from Kourou is about $6.0\,\%$ of the speed in low orbit.
+**Answer:** a) The speeds are $463\,\text{m/s}$, $408\,\text{m/s}$ and $213\,\text{m/s}$. b) Kourou gives a speed greater by $250\,\text{m/s}$ than Plesetsk, rounded to $1\,\text{m/s}$, like the subtracted speeds $463\,\text{m/s}$ and $213\,\text{m/s}$. c) The speed from Kourou is about $6.0\,\%$ of the speed in low orbit.
 
 The speeds of the places differ because all of them make a revolution in the same time $T$, but a place nearer the pole goes round a smaller circle of latitude and travels a shorter distance in a revolution. The answer box gets $250\,\text{m/s}$.
 **Reasonableness:** At the equator the speed is $\dfrac{2\pi \cdot 6.371 \cdot 10^{6}\,\text{m}}{86\,164\,\text{s}} = 464.6\,\text{m/s}$, and Kourou is close to it, $462.7\,\text{m/s}$. The speed of Plesetsk is $\cos 62.7\,{}^\circ = 0.459$ times that at the equator: $$0.459 \cdot 464.6\,\text{m/s} = 213\,\text{m/s}$$.
@@ -356,7 +356,7 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 
 **Estimate in your head.** $$\begin{aligned}2\pi r &\approx 6 \cdot 6.4\cdot10^{6}\,\text{m} \\ &\approx 4\cdot10^{7}\,\text{m} \\ T &\approx 9\cdot10^{4}\,\text{s} \\ v &\approx 4.4\cdot10^{2}\,\text{m/s}\end{aligned}$$ The order of magnitude is therefore about $10^{3}\,\text{m/s}$.
 
-**Closer calculation.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6.378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ So $v = 4.6\cdot10^{2}\,\text{m/s}$. The factor $4.6$ is above $3$, so the order of magnitude is $10^{3}\,\text{m/s}$.
+**Closer calculation.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6.378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ So $v = 4.6\cdot10^{2}\,\text{m/s}$. The factor $4.6$ is above the order-of-magnitude limit $\sqrt{10} \approx 3.2$, so the order of magnitude is $10^{3}\,\text{m/s}$ (chapter *Physics as a science and the scales of the universe*).
 
 **Answer:** $10^{3}\,\text{m/s}$.
 

@@ -17,7 +17,7 @@ out["fy2-k2-c"] = round(E_grid * price, 2)
 out["k2-d-loss"] = round(E_grid - E_bat, 1)
 # fy2-k3: pellets and oil
 need = 18000.0                              # kWh delivered to the house in a year
-Hp, Ho, ep, eo = 17e6, 42.7e6, 0.85, 0.90   # J/kg
+Hp, Ho, ep, eo = 17e6, 40.6e6, 0.85, 0.90   # J/kg
 kWh = 3.6e6
 out["fy2-k3-a"] = round(need / ep * kWh / Hp, 0)
 out["fy2-k3-b"] = round(need / eo * kWh / Ho, 0)

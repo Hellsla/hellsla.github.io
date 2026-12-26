@@ -1,19 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 93011bc22b52dc6f
+CONTENT-HASH: 56c6bc0151ad768e
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-13/inquiry.json:113 — the guide says *Alusta*, the button reads "Aloita alusta" — "*Aloita alusta* palauttaa kappaleet alkuun."
-- content/fi-easy/FY4/fy4-13/lesson.md:10 — "kiihtyvyydet ovat yhtä suuret" although the directions differ — "niiden kiihtyvyyksien suuruudet ovat yhtä suuret".
-- content/fi-easy/FY4/fy4-13/inquiry.json:123 — two predictions — "Testaa ensimmäinen ennuste."
-- content/fi-easy/FY4/fy4-13/lesson.md:176 — the adding of the equations is not named — "Lasketaan yhtälöt puolittain yhteen, jolloin $T$ poistuu:"
-- content/fi-easy/FY4/fy4-13/inquiry.json:361-369 — wrong-option feedback goes on to give the right answer — drop the "Virhe on ..." sentence.
+- inquiry.json:420 and the other wrong options of check-1 — "Kiihtyvyyksien suuruus on sama" gives away a retry. Explain the string constraint and leave the conclusion to the student.
+- inquiry.json:113 — howto says *Alusta*, but the button reads "Aloita alusta" → "*Aloita alusta* palauttaa kappaleet alkuun."
+- lesson.md:10 — "ja merkitään niitä $a$" → "ja niitä merkitään kirjaimella $a$".
+- lesson.md (Menetelmä, step 5) — "Tarkista etumerkit ja vertaa." does not say what to compare → "Tarkista etumerkit ja vertaa jännitysvoimaa riippuvan kappaleen painoon."
+- exit-ticket.json:13 — why $T$ grows is hard to follow → "Punnuksen kiihtyvyys pienenee, joten sen kokonaisvoima $m_2 g - T = m_2 a$ pienenee. Siksi $T$ kasvaa."
 
 ## Checked
-- Read in full: lesson.md, the student-facing strings of inquiry.json, exit ticket. Built page: simulation at both widths; figure descriptions; no fi-easy page captures.
-- Built page opened at 390 and 1280 px: the readout shows weights, tension, a, v and t but no net forces, in both situations; experiment answers must be calculated.
-- Prediction before investigation; experiment 1 varies only the cart mass and can refute both wrong options.
-- Force-diagram plan practised (error, draw, equations); the error figure has one error and its feedback names it; solutions draw before equations.
-- The opening question is answered after the predictions; checks and exit ticket test T versus weight and the third-law confusion.
-- Worked example staged; optional second prediction, experiment and data task keep the work to one lesson.
+- Earlier blocking finding fixed: the wrong-option feedbacks of Etsi virhe repair the misconception without naming the error.
+- Path: phenomenon, prediction, experiment, theory, staged example, transfer, checks; the opening question is answered; slot goals only.
+- Prediction 1 can be argued before the evidence; Koe 1 varies only $m_1$ and can refute the wrong options.
+- Theory figure sits beside its paragraph at 1280 px; situation picture and force diagrams are separate and legible.
+- Simulation beside Koe 1 is readable; extra text is in closed boxes.
+- Worked example is staged, symbolic first; solutions draw the force diagram before equations.
+- fbd plan practised: error, equations, one unaided draw task.
+- Workload fits one lesson with optional parts marked.
+- Exercise set not judged.

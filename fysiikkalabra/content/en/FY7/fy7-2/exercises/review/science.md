@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 48f095db05f44b4f
+CONTENT-HASH: 0b0fe2839612388d
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- solutions.md:195 (L3-04, principle) — $v = qBr : m$ is left where the formula step has $|q|Br : m$ — write $|q|$.
+- solutions.md:122 (L2-05, given) — $q = 1.602 · 10^{-19}$ C is given for all three ions, though path 2 is negative — write $|q|$ (unchanged text).
 
 ## Checked
-- Delta review: only the diff in exercises.json and solutions.md was judged; the rest stands as approved earlier.
-- L1-06 and L2-07 (feedback and solutions): the magnetic force does no work and does not change the speed, it only turns the velocity. Right, and consistent with $qvB = mv^2 : r$ in the same solutions. The options stay wrong; one correct option each.
-- Searched the set for other accelerate/brake wordings: what is left is in wrong options, about an electric field or voltage, or names a force drawn along the velocity (L2-08). None denies the normal acceleration.
-- Hash identical at the start and the end.
+- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
+- `q` → `|q|` in the force, radius, period and selector formulas: right for a charge of either sign, and the same as the lesson's $r = mv : (|q|B)$. Electron tasks now give the magnitude of the charge, which is exact.
+- Recomputed: 7.58 mm, 0.426 mT, 1.786 ns (r = 1.4215 mm), 6.46 cm, 3449 km/s, 2.05 mm/s, 22.86 MHz, 1.025 · 10⁻⁸ kg/C, 22.8 u, 1.915 · 10⁷ m/s, 3.07 · 10⁻¹³ J, 31.9 gap crossings: all agree.
+- Accelerating work stays $qU$ for positive ions: consistent.
+- Order-of-magnitude task: v = 1.027 · 10⁷ m/s, r = 5.84 cm; above √10, so 10⁻¹ m.

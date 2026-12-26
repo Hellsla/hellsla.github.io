@@ -154,7 +154,7 @@ E_\text{k} &= \tfrac{1}{2} \cdot 0{,}057\,\text{kg} \cdot (2{,}91\,\text{m/s})^2
 E_\text{p} &= 0{,}057\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}36\,\text{m} \\
 &= 0{,}760\,\text{J} \\
 E_\text{mek} &= 0{,}241\,\text{J} + 0{,}760\,\text{J} \\
-&= 1{,}001\,\text{J}
+&= 1{,}002\,\text{J}
 \end{aligned}
 ```
 Samoin muille hetkille (jouleina):
@@ -164,14 +164,14 @@ t\,(\text{s}) & E_\text{k} & E_\text{p} & E_\text{mek} \\ \hline
 0{,}0 & 0{,}000 & 1{,}007 & 1{,}007 \\
 0{,}1 & 0{,}027 & 0{,}979 & 1{,}006 \\
 0{,}2 & 0{,}113 & 0{,}895 & 1{,}008 \\
-0{,}3 & 0{,}241 & 0{,}760 & 1{,}001 \\
+0{,}3 & 0{,}241 & 0{,}760 & 1{,}002 \\
 0{,}4 & 0{,}445 & 0{,}570 & 1{,}015 \\
 0{,}5 & 0{,}679 & 0{,}324 & 1{,}003 \\
 0{,}6 & 0{,}999 & 0{,}022 & 1{,}021
 \end{array}
 ```
 Kohta b): liike-energia kasvaa melkein nollasta noin yhteen jouleen. Potentiaalienergia pienenee yhtä paljon. Niiden summa eli mekaaninen energia pysyy lähes samana. Se vaihtelee alle $1{,}5\,\%$ keskiarvosta. Se on mittausvirheen suuruinen.
-Kohta c): mekaanisten energioiden summa on $7{,}061\,\text{J}$, joten $E_{\text{mek,ka}} = 7{,}061\,\text{J} : 7 \approx 1{,}009\,\text{J}$.
+Kohta c): mekaanisten energioiden summa on $7{,}062\,\text{J}$, joten $E_{\text{mek,ka}} = 7{,}062\,\text{J} : 7 \approx 1{,}009\,\text{J}$.
 **Vastaus:** $1{,}0\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa kuten massassa $0{,}057\,\text{kg}$.
 **Järkevyys:** Alussa pallo on levossa korkeudella $1{,}80\,\text{m}$. Silloin $$\begin{aligned} &E_\text{mek} = m g h \\ &= 0{,}057\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\cdot 1{,}80\,\text{m} \\ &\approx 1{,}01\,\text{J} \end{aligned}$$. Se on sama kuin keskiarvo. Viimeisellä hetkellä pallo on melkein lattiassa, ja lähes kaikki energia on liike-energiaa.
 

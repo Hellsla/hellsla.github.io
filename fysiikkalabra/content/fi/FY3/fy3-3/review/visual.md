@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2437b44b64dcf2a7
+CONTENT-HASH: 6d7e592893cf8120
 
 ## Blocking
 
 ## Polish
-- [Minor] check 4, "Taulukko ja ekstrapolointi" (open-tarkista-1280-2, untouched text) — "1,0 dm³" is plain text beside KaTeX quantities — "$1{,}0\,\text{dm}^3$".
+- [Minor] inquiry.json, simulation `calc` (edited string) — "viimeisen 1,5 sekunnin ajalta" is beside LaTeX quantities — write "viimeisten $1{,}5\,\text{s}$:n ajalta".
+- [Minor] exp captures, Alkutila line — "$1\,\text{dm}^3$" and "$2\,\text{dm}^3$" while the task text has "$1{,}0$" and "$2{,}0$" — show one decimal there (shared initial-state formatting).
 
 ## Checked
-- Delta: contact-1, contact-2 (Ennuste 3 choices with the renamed speakers, shuffled order, sim, theory), open-tarkista-1280-2 and -3 for surrounding layout.
-- "Etsi virhe" is collapsed in the captures: the shortened choice and the removed option judged from source; no other text refers to the swapped names.
+- batch delta review: previous Major (plain dm³ in Ennuste 2) is fixed in the source; sim-390, fig-1–4 and 6-390, fig-row-1280, open-ennusta-1280-1–2, exp-1/2-390, open-tarkista-1280-1–4.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 3c39b17ea78b0ab5
+CONTENT-HASH: 4382f64601fbcdb3
 
 ## Blocking
-(none)
 
 ## Polish
-- `lesson.md:93` — the text does not say how I ≈ 0,18 A is found from the curves. Lisää: ”Virta haetaan kuvaajasta niin, että vastuksen ja lampun jännitteiden summa on $5{,}0\,\text{V}$.”
-- `inquiry.json:350` (siirto) — same topology as the worked example, so "uusi tilanne" is only new numbers; put the single resistor after the parallel group or ask for a branch current in a new layout.
+- lang/fi.json, sims.fy6-4.samavirta — the series circuit is labelled "sama virta" on the canvas, stating Koe 1's finding before the student compares $I_1$ and $I_2$ — drop the label; the readings show it.
+- lesson.md:93 — the lamp-and-resistor load-line graph gives no way to find $I \approx 0{,}18\,\text{A}$, a step beyond the chapter's formulas — add "Virta on se arvo, jolla kahden jännitteen summa on $5{,}0\,\text{V}$; se etsitään kuvaajasta kokeilemalla."
+- inquiry.json:285 — the Johtopäätös prompt packs five questions and a disclaimer into one paragraph — number three: virta ja jännite sarjassa; rinnan; kokonaisresistanssi.
+- inquiry.json:20 — "mihin kaikkiin lamppuihin virta lakkaa kulkemasta" — "mitkä lamput jäävät ilman virtaa".
 
 ## Checked
-- Path from Ohm's law to series, parallel and mixed connections; opening question answered in the series and parallel paragraphs.
-- Both predictions precede the evidence and their experiments can refute them; option feedback names each misconception.
-- Seven-stage worked example; transfer figure legible and needed; its solution is complete.
-- Checks test concepts; exit ticket tests the core idea.
-- Captures at 390 and 1280 px (sim, figures, stages): nothing clipped.
-- Hash unchanged at the end; exercises not judged.
+- Packet read (lesson, inquiry, exit ticket, sim spec); both halves of the Miksi question are answered in Sarjaankytkentä and Rinnankytkentä.
+- Contact sheets 1–4 at three-quarter size, 5–7 (exercise solutions) at half size only.
+- Full size: simulation 390, Tutki 1280, theory 1280 parts 1–2.
+- Each prediction has its own experiment with locked variables and can be refuted; wrong-option feedback repairs the current-consumption and fixed-current ideas.
+- Figures sit with their paragraphs and are legible; worked example has seven stages and differs from the transfer task's values.
+- Not checked: simulation operated in a browser; exercises; theory 1280 parts 3–4 at full size.

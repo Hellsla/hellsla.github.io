@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c2ddf84f08b98545
+CONTENT-HASH: 58587c8d954bc709
 
 ## Blocking
+None.
 
 ## Polish
+- lesson.md:96 — the opening question asks what happens to the americium nucleus, but the page never names the product (only the optional reflection asks, with no model answer) — after "… ja savuilmaisimen americiumille." add "Americium-241-ydin ${}^{241}_{95}\text{Am}$ muuttuu alfahajoamisessa neptunium-237-ytimeksi ${}^{237}_{93}\text{Np}$, joka jää yleensä viritystilaan ja lähettää sitten gammafotonin."
+- lesson.md:171 (figure `shifts`) — it follows the Uraani-238 pause box, away from the equations it pictures — move it directly after the decay equations and their symbol paragraph, before the box.
 
 ## Checked
-- Delta: the conclusion's model answer, the gamma solution's reasonableness check, the Co-60 paragraph, the misconception box and the summary.
-- "kaksi ruutua alas ja kaksi vasemmalle" now states the alpha step on the chart unambiguously and matches Z − 2, N − 2.
-- "kahden fotonin lähtiessä": the recoil figure 0,03 keV is the sum for both photons, as the sentence now says.
-- "elektroninsieppaus" is used consistently in the lesson.
-- No answer disclosed earlier than before; no new jump for the student.
-- figures change is teacher-approved; not rejudged.
+- Path: nucleus, isotopes, stability, decay types, level diagram, equations; slot goals, no more.
+- Both predictions precede Koe 1; the recorded series rows (database values) can refute every wrong option.
+- Gamma-spectrum task needs the figure and asks a real inference; its values are legible.
+- Simulation at 390/1280 px: map, nucleus, readout, legend and boxes understandable.
+- Figures legible; seven-stage example; feedback repairs misconceptions; exit ticket tests the core; workload about one lesson.
+- Round: 1.

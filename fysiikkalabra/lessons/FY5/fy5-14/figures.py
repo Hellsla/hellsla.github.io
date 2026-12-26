@@ -247,11 +247,11 @@ def spectrum_task():
     """The spectrum of an unknown tone: peaks at 200, 400, 600, 800 and 1000 Hz, the strongest at 400 Hz (lesson-answers
     spektri-*). No fundamental is written: the student reads it."""
     f = Fig("fy514-spek", 330, "Kuvaaja: äänen FFT-spektri. Vaaka-akselilla taajuus f hertseinä nollasta 1200 hertsiin, apuviivat "
-            "sadan hertsin välein ja lukuarvot kahdensadan hertsin välein. Pystyakselilla piikin suhteellinen korkeus nollasta "
-            "yhteen. Spektrissä on viisi kapeaa piikkiä 200, 400, 600, 800 ja 1000 hertsin kohdalla. Piikkien korkeudet ovat "
-            "noin 0,6, 1,0, 0,45, 0,3 ja 0,15; korkein piikki on 400 hertsin kohdalla.")
+            "sadan hertsin välein ja lukuarvot kahdensadan hertsin välein. Pystyakselilla piikin suhteellinen voimakkuus nollasta "
+            "yhteen. Spektrissä on viisi kapeaa piikkiä 200, 400, 600, 800 ja 1000 hertsin kohdalla. Piikkien voimakkuudet ovat "
+            "noin 0,6, 1,0, 0,45, 0,3 ja 0,15; voimakkain piikki on 400 hertsin kohdalla.")
     ax = Axes(f, (96, 280), (480, 52), x=(0, 1200), y=(0, 1.0), xticks=[100 * k for k in range(1, 13)], yticks=[0.25, 0.5, 0.75, 1.0],
-              xlabel=r"f\ (\text{Hz})", ylabel=r"\text{korkeus}", xfmt=lambda v: (str(int(v)) if v % 200 == 0 and v < 1200 else ""),
+              xlabel=r"f\ (\text{Hz})", ylabel=r"\text{voimakkuus}", xfmt=lambda v: (str(int(v)) if v % 200 == 0 and v < 1200 else ""),
               yfmt=lambda v: ("0{,}5" if v == 0.5 else "1" if v == 1.0 else ""))
     heights = (0.6, 1.0, 0.45, 0.3, 0.15)
     def spec(x):

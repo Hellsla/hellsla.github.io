@@ -149,9 +149,9 @@ Ytimien sidoksen lujuutta vertaillaan **sidosenergialla nukleonia kohti**:
 ```kaavat
 ytimen sidososuus :: \frac{E_\text{B}}{A}
 ```
-Tässä $A$ on massaluku eli nukleonien määrä. Kuvaajassa suure on laskettu atomimassoista $32$ ytimelle. Kevyillä ytimillä arvo kasvaa jyrkästi, koska jokaisella nukleonilla on yhä enemmän naapureita, joihin vahva vuorovaikutus sitoo sen. Helium-4 on poikkeuksellisen tiiviisti sidottu. Arvo on suurin, noin $8{,}8\,\text{MeV}$, rauta-56:n ja nikkeli-62:n kohdalla. Raskaammilla ytimillä arvo pienenee loivasti. Vahva vuorovaikutus vaikuttaa vain lähinaapureiden välillä. Protonien sähköinen hylkiminen sen sijaan ulottuu koko ytimen yli.
+Tässä $A$ on massaluku eli nukleonien määrä. Kuvaajassa suure on laskettu atomimassoista $32$ ytimelle. Kevyillä ytimillä arvo kasvaa jyrkästi, koska jokaisella nukleonilla on yhä enemmän naapureita, joihin vahva vuorovaikutus sitoo sen. Helium-4 on poikkeuksellisen tiiviisti sidottu. Arvo on suurin nikkeli-62:lla, noin $8{,}8\,\text{MeV}$. Rauta-56 on aivan huipun lähellä. Raskaammilla ytimillä arvo pienenee loivasti. Vahva vuorovaikutus vaikuttaa vain lähinaapureiden välillä. Protonien sähköinen hylkiminen sen sijaan ulottuu koko ytimen yli.
 
-<svg data-fig="kayra" viewBox="0 0 600 350" role="img" aria-label="Kuvaaja mittakaavassa: sidosenergia nukleonia kohti megaelektronivoltteina massaluvun A funktiona. Massaluku A on nollasta 250:een ja pystyakseli nollasta 10 megaelektronivolttiin. Pisteet ovat 32 ytimen arvoja, jotka on laskettu atomimassoista. Deuteriumilla arvo on 1,11 MeV. Helium-4:llä arvo on 7,07 MeV, ja se on selvästi naapureitaan suurempi. Arvo nousee jyrkästi kevyillä ytimillä. Se on suurin, noin 8,8 MeV, rauta-56:n ja nikkeli-62:n kohdalla. Sitten se pienenee loivasti raskaita ytimiä kohti: uraani-238:lla se on 7,57 MeV. Vasemmalla on oranssi nuoli ylöspäin oikealle: fuusio eli kevyiden ytimien yhtyminen. Oikealla on oranssi nuoli vasemmalle kohti huippua: fissio eli raskaan ytimen halkeaminen." style="max-width:100%;font-size:24px">
+<svg data-fig="kayra" viewBox="0 0 600 350" role="img" aria-label="Kuvaaja mittakaavassa: sidosenergia nukleonia kohti megaelektronivoltteina massaluvun A funktiona. Massaluku A on nollasta 250:een ja pystyakseli nollasta 10 megaelektronivolttiin. Pisteet ovat 32 ytimen arvoja, jotka on laskettu atomimassoista. Deuteriumilla arvo on 1,11 MeV. Helium-4:llä arvo on 7,07 MeV, ja se on selvästi naapureitaan suurempi. Arvo nousee jyrkästi kevyillä ytimillä. Se on suurin, noin 8,8 MeV, nikkeli-62:lla. Rauta-56 on aivan lähellä. Sitten se pienenee loivasti raskaita ytimiä kohti: uraani-238:lla se on 7,57 MeV. Vasemmalla on oranssi nuoli ylöspäin oikealle: fuusio eli kevyiden ytimien yhtyminen. Oikealla on oranssi nuoli vasemmalle kohti huippua: fissio eli raskaan ytimen halkeaminen." style="max-width:100%;font-size:24px">
   <line x1="212" y1="300" x2="212" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="294" y1="300" x2="294" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="376" y1="300" x2="376" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -233,10 +233,10 @@ Tässä $A$ on massaluku eli nukleonien määrä. Kuvaajassa suure on laskettu a
   <foreignObject x="147.5" y="255" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{2}\text{H}$</div></foreignObject>
 </svg>
 
-Kuvaajasta näkee, milloin ydinreaktio vapauttaa energiaa. Jos protonien ja neutronien lukumäärät eivät muutu (fissio, fuusio, alfahajoaminen) ja syntyvät ytimet ovat tiiviimmin sidottuja kuin alkuperäiset, sidosenergia kasvaa ja ero vapautuu. Kevyiden ytimien yhtyminen eli **fuusio** siirtää nukleoneja kohti kuvaajan huippua. Samoin tekee raskaan ytimen halkeaminen eli **fissio**. Niitä tarkastellaan luvussa *Fissio, fuusio ja ydinvoima*.
+Kuvaajasta näkee, milloin ydinreaktio vapauttaa energiaa. Jos protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio) ja syntyvät ytimet ovat tiiviimmin sidottuja kuin alkuperäiset, sidosenergia kasvaa ja ero vapautuu. Kevyiden ytimien yhtyminen eli **fuusio** siirtää nukleoneja kohti kuvaajan huippua. Samoin tekee raskaan ytimen halkeaminen eli **fissio**. Niitä tarkastellaan luvussa *Fissio, fuusio ja ydinvoima*.
 
 ```pysahdy
-Ydinreaktiossa protonien ja neutronien lukumäärät eivät muutu (fissio, fuusio, alfahajoaminen). Nukleoneja on siis yhtä monta molemmin puolin. Lähtöytimien sidosenergia on yhteensä $1800\,\text{MeV}$ ja tuotteiden $1805\,\text{MeV}$. Vapautuuko energiaa vai tarvitaanko sitä? Kuinka paljon? Miten massa muuttuu?
+Ydinreaktiossa protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio). Nukleoneja on siis yhtä monta molemmin puolin. Lähtöytimien sidosenergia on yhteensä $1800\,\text{MeV}$ ja tuotteiden $1805\,\text{MeV}$. Vapautuuko energiaa vai tarvitaanko sitä? Kuinka paljon? Miten massa muuttuu?
 ---
 Energiaa vapautuu. Tuotteet ovat tiukemmin sidottuja, joten erotus $1805\,\text{MeV} - 1800\,\text{MeV} = 5\,\text{MeV}$ vapautuu tuotteiden liike-energiaksi. Kokonaismassa pienenee määrällä $\tfrac{5\,\text{MeV}}{c^2}$.
 ```
@@ -287,15 +287,15 @@ $$.
 </svg>
 
 ### Atomimassat beetahajoamisessa
-Beetahajoamisessa ytimen varausluku muuttuu. Siksi lähtöatomissa ja tytäratomissa on eri määrä elektroneja. Jos käytetään ydinmassoja, mukaan lasketaan syntyvän elektronin tai positronin massa. Neutraalien atomien massoja merkitään $M$. Niitä käytettäessä laskutapa riippuu hajoamislajista. Beeta miinus -hajoamisessa tytärytimessä on yksi protoni enemmän. Siksi tytäratomissa on yksi elektroni enemmän kuin lähtöatomissa. Tämä ylimääräinen elektroni vastaa massaltaan syntyvää beetahiukkasta. Elektronin massaa ei siis lisätä erikseen:
+Beetahajoamisessa ytimen varausluku muuttuu. Siksi lähtöatomissa ja tytäratomissa on eri määrä elektroneja. Jos käytetään ydinmassoja, mukaan lasketaan syntyvän elektronin tai positronin massa. Neutraalien atomien massoja merkitään $m$. Niitä käytettäessä laskutapa riippuu hajoamislajista. Beeta miinus -hajoamisessa tytärytimessä on yksi protoni enemmän. Siksi tytäratomissa on yksi elektroni enemmän kuin lähtöatomissa. Tämä ylimääräinen elektroni vastaa massaltaan syntyvää beetahiukkasta. Elektronin massaa ei siis lisätä erikseen:
 ```latex
-Q(\beta^-) = [M(\text{X}) - M(\text{Y})]\,c^2
+Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2
 ```
-Tässä $M(\text{X})$ on lähtöatomin massa ja $M(\text{Y})$ tytäratomin massa. Beeta plus -hajoamisessa tytäratomissa on yksi elektroni vähemmän kuin lähtöatomissa. Lisäksi syntyy positroni, jonka massa on sama kuin elektronin. Siksi kahden elektronin massa vähennetään:
+Tässä $m(\text{X})$ on lähtöatomin massa ja $m(\text{Y})$ tytäratomin massa. Beeta plus -hajoamisessa tytäratomissa on yksi elektroni vähemmän kuin lähtöatomissa. Lisäksi syntyy positroni, jonka massa on sama kuin elektronin. Siksi kahden elektronin massa vähennetään:
 ```latex
-Q(\beta^+) = [M(\text{X}) - M(\text{Y}) - 2m_e]\,c^2
+Q(\beta^+) = [m(\text{X}) - m(\text{Y}) - 2m_\text{e}]\,c^2
 ```
-Tässä $m_e = 0{,}000549\,\text{u}$ on elektronin massa. Malli jättää huomiotta atomin elektronien sidosenergiat. Ne ovat tällä tarkkuudella niin pieniä, ettei niillä ole merkitystä.
+Tässä $m_\text{e} = 0{,}000549\,\text{u}$ on elektronin massa. Malli jättää huomiotta atomin elektronien sidosenergiat. Ne ovat tällä tarkkuudella niin pieniä, ettei niillä ole merkitystä.
 
 ## Esimerkki
 Laske helium-4-ytimen ${}^{4}_{2}\text{He}$ sidosenergia ja sidosenergia nukleonia kohti. Käytä atomimassoja $m({}^{4}\text{He}) = 4{,}002603\,\text{u}$, $m_\text{H} = 1{,}007825\,\text{u}$ ja $m_\text{n} = 1{,}008665\,\text{u}$ (AME2020). Käytä myös arvoa $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$.
@@ -345,7 +345,7 @@ Kysytään sidosenergiaa $E_\text{B}$ ja sidosenergiaa nukleonia kohti $\tfrac{E
 **Järkevyys.** Pyöristetyillä luvuilla $\Delta m \approx 0{,}03\,\text{u}$ ja $0{,}03 \cdot 900\,\text{MeV} = 27\,\text{MeV}$. Se on lähellä tulosta. Massavaje on noin $0{,}8\,\%$ atomin massasta, kuten ytimillä yleensä. Arvo $7{,}07\,\text{MeV}$ nukleonia kohti on kuvaajan helium-4:n piste, ja se on selvästi naapureitaan suurempi.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että sidosenergia on ytimeen varastoitunutta energiaa, joka vapautuu, kun ydin hajotetaan osiin. Asia on päinvastoin. Sidosenergia *vapautui*, kun ydin muodostui. Saman verran energiaa *tarvitaan*, jotta ydin saadaan hajotettua erillisiksi nukleoneiksi. Siksi ydin on kevyempi kuin sen osat. Suuri sidosenergia nukleonia kohti tarkoittaa tiiviisti sidottua, pysyvää ydintä. Se ei tarkoita energiavarastoa. Ydinreaktiossa energiaa vapautuu, kun protonien ja neutronien lukumäärät eivät muutu (fissio, fuusio, alfahajoaminen) ja syntyvien ytimien sidosenergia on yhteensä *suurempi* kuin alkuperäisten ytimien.
+Moni ajattelee, että sidosenergia on ytimeen varastoitunutta energiaa, joka vapautuu, kun ydin hajotetaan osiin. Asia on päinvastoin. Sidosenergia *vapautui*, kun ydin muodostui. Saman verran energiaa *tarvitaan*, jotta ydin saadaan hajotettua erillisiksi nukleoneiksi. Siksi ydin on kevyempi kuin sen osat. Suuri sidosenergia nukleonia kohti tarkoittaa tiiviisti sidottua, pysyvää ydintä. Se ei tarkoita energiavarastoa. Ydinreaktiossa energiaa vapautuu, kun protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio) ja syntyvien ytimien sidosenergia on yhteensä *suurempi* kuin alkuperäisten ytimien.
 
 Toinen virhe on ajatella, että massa säilyy ydinreaktiossa kuten kemiassa. Ydinreaktiossa säilyvät massaluku eli nukleonien määrä ja varausluku. Massa muuttuu vapautuvan energian verran: $\Delta m = \tfrac{Q}{c^2}$.
 
@@ -357,4 +357,4 @@ Toinen virhe on ajatella, että massa säilyy ydinreaktiossa kuten kemiassa. Ydi
 
 - Sidosenergia $E_\text{B} = \Delta m\,c^2$ tarvitaan ytimen hajottamiseen nukleoneiksi, ja se vapautuu ytimen muodostuessa. Kun sijoitetaan $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$, energia tulee megaelektronivoltteina.
 - Sidosenergia nukleonia kohti on suurin, noin $8{,}8\,\text{MeV}$, raudan ja nikkelin kohdalla. Fuusio ja fissio vapauttavat energiaa, koska ne siirtävät nukleoneja tiiviimmin sidottuihin ytimiin.
-- Reaktioenergia on $Q = (m_\text{alku} - m_\text{loppu})\,c^2$. Massa ei säily ydinreaktiossa, vaikka massaluku ja varausluku säilyvät. Atomimassoilla beeta miinus -hajoamisessa $Q(\beta^-) = [M(\text{X}) - M(\text{Y})]\,c^2$. Beeta plus -hajoamisessa vähennetään lisäksi $2m_e$.
+- Reaktioenergia on $Q = (m_\text{alku} - m_\text{loppu})\,c^2$. Massa ei säily ydinreaktiossa, vaikka massaluku ja varausluku säilyvät. Atomimassoilla beeta miinus -hajoamisessa $Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2$. Beeta plus -hajoamisessa vähennetään lisäksi $2m_\text{e}$.

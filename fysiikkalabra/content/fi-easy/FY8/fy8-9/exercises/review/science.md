@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c666cd9e44d48b4b
+CONTENT-HASH: 1151e1cae102f440
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY8/fy8-9/exercises/exercises.json, L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs only the K-40 nuclei — say so, or use another symbol (carried).
+- exercises.json:433, fy8-9-L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs the K-40 nuclei only — say that the formula gives the number of potassium atoms, or use another symbol (carried).
 
 ## Checked
-- Judged: L3-05, its text and solution; the other tasks are unchanged and were not read again.
-- Independent processes: the remaining fractions multiply, so the exponents and the constants add; right, and the independence is stated. The solution's principle says the same as the task.
-- The formula follows from the lesson's N = N0 e^(-λt); no later-course physics, and it does not give the asked half-lives away.
-- Recomputed: T_eff = 3.065 d, T_bio = 4.96 d, 50.1 % by decay alone against 16.4 % measured, λ_bio = 0.140 1/d > λ_phys = 0.0864 1/d; all agree with the solution and the key.
-- The product of the two fractions gives 254, 162, 103 and 65.5 MBq; the table has 256, 161, 104 and 65.5 MBq.
-- Content hash the same at the start and the end.
+- Round: 1. Delta only.
+- λ as probability per unit time, with 1/s stated for decays per second: right.
+- Iodine check: 1 − e^(−0,0864) = 0,083 and 0,917⁸ = 0,50; the old 9 % and 0,47 were inexact.
+- L2-07: √340 = 18,4, 5,4 %, 1,8 1/s; standard deviation √N named rightly for a random count.
+- L3-05: the remaining fractions multiply, so the constants add: right mechanism; 3,065 d, 4,96 d, 50,1 % and 16,4 % hold.
+- L2-11: 4,4 is over √10 ≈ 3,2, so 10⁴ Bq; the options' feedback agrees.
+- Hash the same at the start and at the end.

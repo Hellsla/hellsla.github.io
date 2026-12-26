@@ -48,7 +48,7 @@
    "luku": "fy7-4",
    "aihe": "fy7-magnetismi",
    "kasite": "Virtajohtimen voima",
-   "maaritelma": "Magneettikentässä olevaan virralliseen johtimeen kohdistuva voima.",
+   "maaritelma": "Tasaisessa magneettikentässä olevaan suoraan virralliseen johtimeen kohdistuva voima; $\\alpha$ on virran ja kentän välinen kulma.",
    "kaava": "F = IlB\\sin\\alpha",
    "kaava_puhe": "F on I kertaa l kertaa B kertaa sini alfa"
   },
@@ -58,7 +58,7 @@
    "luku": "fy7-5",
    "aihe": "fy7-magnetismi",
    "kasite": "Magneettivuo",
-   "maaritelma": "Pinnan läpi kulkeva magneettikentän määrä, kun kenttä on kohtisuorassa pintaa vastaan.",
+   "maaritelma": "Pinnan läpi kulkeva magneettikentän määrä; kaava $\\Phi = BA$ pätee, kun kenttä on kohtisuorassa pintaa vastaan.",
    "kaava": "\\Phi = BA",
    "kaava_puhe": "fii on B kertaa A"
   },
@@ -68,7 +68,7 @@
    "luku": null,
    "aihe": "fy7-magnetismi",
    "kasite": "Solenoidi",
-   "maaritelma": "Käämi, jonka sisällä syntyy tasainen magneettikenttä virran kulkiessa."
+   "maaritelma": "Pitkä käämi, jonka sisällä syntyy lähes tasainen magneettikenttä virran kulkiessa."
   },
   {
    "id": "fy7-faradayn-induktiolaki",
@@ -76,7 +76,7 @@
    "luku": "fy7-5",
    "aihe": "fy7-induktio",
    "kasite": "Faradayn induktiolaki",
-   "maaritelma": "Muuttuva magneettivuo synnyttää jännitteen.",
+   "maaritelma": "Muuttuva magneettivuo synnyttää jännitteen; kaava antaa keskimääräisen jännitteen ajalla $\\Delta t$ ($N$ = kierrosten lukumäärä).",
    "kaava": "e = -N \\cdot \\dfrac{\\Delta\\Phi}{\\Delta t}",
    "kaava_puhe": "e on miinus N kertaa delta fii jaettuna delta t:llä"
   },
@@ -164,7 +164,7 @@
    "luku": "fy7-12",
    "aihe": "fy7-valo",
    "kasite": "Kokonaisheijastus",
-   "maaritelma": "Ilmiö, jossa valo heijastuu kokonaan takaisin tiheämmästä aineesta rajakulman ylittyessä."
+   "maaritelma": "Ilmiö, jossa optisesti tiheämmässä aineessa etenevä valo heijastuu rajapinnasta kokonaan takaisin, kun tulokulma on suurempi kuin rajakulma."
   },
   {
    "id": "fy7-hila",
@@ -214,7 +214,7 @@
    "luku": "fy7-2",
    "aihe": "fy7-magnetismi",
    "kasite": "Massaspektrometri",
-   "maaritelma": "Laite, joka erottaa samanvauhtiset ionit massan mukaan, koska magneettikentässä radan säde on verrannollinen massaan.",
+   "maaritelma": "Laite, joka erottaa massan mukaan samanvauhtiset ionit, joilla on yhtä suuri varaus; magneettikentässä radan säde on silloin verrannollinen massaan.",
    "kaava": "m = \\dfrac{|q| B_2 r}{v}",
    "kaava_puhe": "m on q:n itseisarvo kertaa B kaksi kertaa r jaettuna v:llä"
   },
@@ -224,7 +224,7 @@
    "luku": "fy7-3",
    "aihe": "fy7-magnetismi",
    "kasite": "Virtajohtimen magneettikenttä",
-   "maaritelma": "Sähkövirran synnyttämä kenttä, jonka kenttäviivat kiertävät suoraa johdinta samankeskisinä ympyröinä.",
+   "maaritelma": "Sähkövirran synnyttämä kenttä, jonka kenttäviivat kiertävät pitkää suoraa johdinta samankeskisinä ympyröinä.",
    "kaava": "B = \\dfrac{\\mu_0 I}{2\\pi r}",
    "kaava_puhe": "B on myy nolla kertaa I jaettuna kahdella pii r:llä"
   },
@@ -292,7 +292,7 @@
    "luku": "fy7-4",
    "aihe": "fy7-magnetismi",
    "kasite": "Johtimien välinen voima",
-   "maaritelma": "Kahden rinnakkaisen virtajohtimen magneettinen voima: samansuuntaiset virrat vetävät toisiaan puoleensa, vastakkaissuuntaiset hylkivät.",
+   "maaritelma": "Kahden pitkän, rinnakkaisen, suoran virtajohtimen magneettinen voima: samansuuntaiset virrat vetävät toisiaan puoleensa, vastakkaissuuntaiset hylkivät.",
    "kaava": "F = \\dfrac{\\mu_0 I_1 I_2 l}{2\\pi r}",
    "kaava_puhe": "F on myy nolla kertaa I yksi kertaa I kaksi kertaa l jaettuna kahdella pii r:llä"
   },
@@ -352,7 +352,7 @@
    "luku": "fy7-14",
    "aihe": "fy7-valo",
    "kasite": "Optinen matkaero",
-   "maaritelma": "Kalvon pinnoista heijastuneiden aaltojen matkaero, kun kalvossa kuljettu lisämatka kerrotaan kalvon taitekertoimella.",
+   "maaritelma": "Kalvon pinnoista heijastuneiden aaltojen matkaero, kun valo tulee kohtisuoraan kalvoon: kalvossa kuljettu lisämatka $2d$ kerrotaan kalvon taitekertoimella.",
    "kaava": "\\Delta s = 2nd",
    "kaava_puhe": "delta s on kaksi kertaa n kertaa d"
   },

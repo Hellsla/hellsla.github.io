@@ -2,7 +2,7 @@
 
 > **Why** can the magnet of a scrapyard crane lift a tonne of scrap car into the air and drop it at the press of a button, when a fridge magnet never lets go?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a scrapyard crane. From the end of the boom of the crane a round grey electromagnet hangs on chains; it holds a rusty scrap car against its underside and lifts it off a heap of scrap. In the background are heaps of scrap and the sky." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a scrapyard crane. From the end of the boom of the crane a round grey electromagnet hangs on chains; it holds a pink car against its underside and lifts it into the air above the sandy ground. In the background are heaps of scrap and the sky." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

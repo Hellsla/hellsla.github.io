@@ -62,17 +62,17 @@
       "kind": [
         "concept"
       ],
-      "answer": "More electrons are released, but their maximum kinetic energy stays the same, because the energy of one photon does not change.",
+      "answer": "More electrons are released per second, but their maximum kinetic energy stays the same, because the energy of one photon does not change.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "More electrons are released, but their maximum kinetic energy stays the same, because the energy of one photon does not change.",
+          "text": "More electrons are released per second, but their maximum kinetic energy stays the same, because the energy of one photon does not change.",
           "correct": true,
           "feedback": "Correct: brighter light brings more photons per second to the surface, and each photon can release one electron, so more electrons are released. The energy $hf$ of one photon depends only on the frequency, so the maximum kinetic energy $E_\\text{k,max} = hf - W$ does not change."
         },
         {
-          "text": "More electrons are released and their maximum kinetic energy increases, because an electron receives energy from all the photons of the light.",
+          "text": "More electrons are released per second and their maximum kinetic energy increases, because an electron receives energy from all the photons of the light.",
           "feedback": "This is a mistake of the wave model. One electron absorbs one photon at a time and does not collect energy from other photons, so the amount of light does not increase its kinetic energy. The maximum kinetic energy increases only if the frequency increases."
         },
         {

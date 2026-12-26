@@ -40,6 +40,8 @@ def zero(th1, p1, th2, p2):                             # zero-pressure temperat
 a_max, a_min = zero(25, 107.0, 85, 131.0), zero(25, 109.0, 85, 129.0)      # series A: −242,5 and −302,0 °C
 b_max, b_min = zero(25, 107.0, 225, 182.5), zero(25, 109.0, 225, 180.5)    # series B: −258,44 and −279,90 °C
 a["fy3-13-L3-04"] = (b_max - b_min) / 2                 # Δθ0 of series B = 10,73 °C (series A: 29,75 °C)
+best_a, best_b = zero(25, 108.0, 85, 130.0), zero(25, 108.0, 225, 181.5)  # best lines through the measured pressures: −269,5 and −268,9 °C
+assert round(best_a, 1) == -269.5 and round(best_b, 1) == -268.9
 kc = (137.0 - 100.4) / 100.0                            # calibration slope 0,366 kPa/°C from the end points
 a["fy3-13-L3-05"] = 0.0 + (94.0 - 100.4) / kc           # θ = θ1 + (p − p1)/k = −17,49 °C (Δθ = 1,0/0,366 = 2,73 °C)
 a["fy3-13-L1-09"] = 0.0 - 273.15                      # MAFY: 0 °C = 273,15 K; T = θ + 273,15 = 0 gives θ0 = −273,15 °C

@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9f9d02aacdad69a5
+CONTENT-HASH: 5ef73e2510d66c4e
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- inquiry.json, `rajapinnat`: the prompt asks which information in the table explains the shadow, but the correct option's second sentence (bone attenuates) is not in the table — for example "Which explanation fits the table best?". The option is right and agrees with the theory.
 
 ## Checked
-- Full review: lesson, inquiry, exit ticket and the exercise material in the packet read.
-- Recomputed in a script: layer B–C 3.08 cm (mistakes 6.16, 6.93), P-wave speed 105 km / 12.5 s = 8.4 km/s, tsunami 2.80 h (mistakes 88.7 h, 168 min, 10096 s), eye 2.40 cm (mistake 4.81); all agree.
-- Echo depth d = vt/2, λ = v/f and the distance from the S–P time difference are used under their conditions.
-- Tsunami v = √(gh) is used with the long-wave condition; 198 m/s at 4000 m and 99 m/s at 1000 m.
-- Seismic waves: S waves do not travel in the liquid outer core; the shadow-zone limit 103° and the question at 145° agree.
-- Figures 2–10 viewed as captures: travel-time graph 17.5 and 30 s at 105 km, wavelengths 200, 100 and 20 km, echo times and shadow zone match the text.
-- One correct option in each choice; feedback physics right.
+- Basis: the packet's diff is empty (its base is already this hash), so the English changes were read from git against the pass of 9f9d02aacdad69a5 (de4a208ec1): one option in inquiry.json.
+- The new option is right: 40 % reflected gives the bright line, but about 60 % passes, so the shadow also needs the attenuation in bone. The old wording ("only a little sound gets behind the bone") left that cause out.
+- It agrees with its own feedback, the feedback of the speed option and the theory (lesson.md:34).
+- Exactly one option is right: a higher speed only shifts the drawn depth, and the third option contradicts the table (40 % against 1 %).
 - Hash the same at the start and the end.

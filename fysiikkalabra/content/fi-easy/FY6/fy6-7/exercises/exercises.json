@@ -83,7 +83,7 @@
     {
       "id": "fy6-7-L1-08",
       "level": 1,
-      "text": "Oppilas laskee, kuinka kauan $1{,}0\\,\\text{kWh}$ energiaa riittää pöytätuulettimelle. Tuulettimen teho on $40\\,\\text{W}$.\n\nOppilaan ratkaisu on: ”Aika on energian ja tehon tulo, $t = E \\cdot P = 1{,}0 \\cdot 40 = 40$. Tuuletin toimii siis $40$ tuntia.”\n\nEtsi oppilaan virhe. Laske oikea aika tunteina.",
+      "text": "Opiskelija laskee, kuinka kauan $1{,}0\\,\\text{kWh}$ energiaa riittää pöytätuulettimelle. Tuulettimen teho on $40\\,\\text{W}$.\n\nOpiskelijan ratkaisu on: ”Aika on energian ja tehon tulo, $t = E \\cdot P = 1{,}0 \\cdot 40 = 40$. Tuuletin toimii siis $40$ tuntia.”\n\nEtsi opiskelijan virhe. Laske oikea aika tunteina.",
       "kind": [
         "error",
         "reasoning"
@@ -286,7 +286,7 @@
     {
       "id": "fy6-7-L2-07",
       "level": 2,
-      "text": "Oppilas mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla. Mittari oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$. Se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja. Sovita pisteisiin suora, joka kulkee origon kautta. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi jääkaapin energia vuodessa ($365$ vuorokautta). Oleta, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
+      "text": "Opiskelija mittasi vanhan jääkaapin sähkönkulutuksen energiamittarilla. Mittari oli kytketty pistorasian ja jääkaapin väliin. Mittarin lukema oli alussa $0{,}00\\,\\text{kWh}$. Se luettiin $12\\,\\text{h}$:n välein $48\\,\\text{h}$:n ajan (esimerkkiaineisto).\n\na) Piirrä lukemista kuvaaja. Sovita pisteisiin suora, joka kulkee origon kautta. Lue suoralta energia $48\\,\\text{h}$:n kohdalla.\n\nb) Arvioi jääkaapin energia vuodessa ($365$ vuorokautta). Oleta, että kulutus on koko ajan sama kuin mittauksessa.\n\nc) Mainitse kaksi tekijää, jotka voivat tehdä vuosiarviosta epätarkan.\n\nVastauskenttään tulee kohdan b) tulos.",
       "kind": [
         "experiment",
         "data",

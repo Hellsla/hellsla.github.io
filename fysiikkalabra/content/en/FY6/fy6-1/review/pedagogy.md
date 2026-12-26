@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 995edc99d3f159a4
+CONTENT-HASH: dd5e768be985472d
 
 ## Blocking
+None.
 
 ## Polish
+- inquiry.json `johtopaatos` model: it only says "in the model's values", while the prompt and criterion ask whether the numbers are measured. Add "The numbers are values of the model, not measured results."
 
 ## Checked
-batch delta review: "per coulomb" wording in mistake feedback and solution; clear, solution steps unchanged.
+batch delta review: read the diff; compared the new prompt sentence with the full model answer and the model-values criterion (now asked for in the prompt); "is transferred per coulomb" is clear in feedback and solution; viewed the listed captures as one montage; simulation not operated.

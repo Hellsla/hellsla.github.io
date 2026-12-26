@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 145b13c71e84040d
+CONTENT-HASH: 8f6304fbae49cbf9
 
 ## Blocking
 
 ## Polish
-- lessons/FY5/fy5-1/figures.py (ovi) — the dashed arc has no arrowhead, although the description says it shows which way the door opens; add an arrowhead at its upper end.
-- inquiry.json:161 (exp-1 question) — the prompt asks for "momentti, jonka mutteri vaatii"; add to the first hint "Pienimmällä avaavalla voimalla momentti on juuri se, jonka mutteri vaatii."
+- inquiry.json:85 — Ennuste 2 asks about "momentti" (options: "voiman varsi") before either is defined; pred-1 uses only force and distance. — Prompt: "Momentti kertoo, kuinka voimakkaasti voima kiertää mutteria. Mitä momentille tapahtuu, jos …?"
+- inquiry.json:184 — At 390 px Koe 2 (the only evidence for Ennuste 2) and Johtopäätös sit in the box "Lisää tutkittavaa", which reads as extra although both are on the core path. — Mark one `"core": true`, preferably `exp-2`.
+- inquiry.json:116 — "Toista ainakin etäisyyksillä" asks to repeat before any distance has been measured. — "Tee mittaus ainakin etäisyyksillä $0{,}10\,\text{m}$, …"
+- inquiry.json:419 — Selitystehtävä's second part (push toward the hinges) repeats Käsitetehtävä's correct option (line 366) and the theory's door paragraph. — Ask about a new case instead, e.g. why an oblique push at the handle opens the door less easily.
 
 ## Checked
-- Full packet read: lesson, inquiry, exit ticket.
-- New door figure (390 px): three equally long red arrows, F1 at the handle, F2 near the hinge, F3 along the door; hinge, wall and handle recognisable; it shows what the paragraph says.
-- The figure gives away no answer that an activity asks the student to work out.
-- Opening question answered by both experiments, the conclusion and the theory.
-- Both predictions can be refuted by their experiments; feedback repairs each misconception.
-- Worked example is staged and symbolic before numbers.
-- Checks and exit ticket test the core idea.
+- Path goes from phenomenon to predictions, two experiments, theory, example, transfer and checks; the opening question is answered (Johtopäätös, Palaa ennusteisiin, Yleinen virhekäsitys).
+- Both predictions can be refuted by their experiment; controlled variables are locked; in Koe 1 the code veils M in the readout, so the numeric question is not given away.
+- Option and mistake feedback addresses the misconception behind each wrong answer.
+- Worked example: seven stages, one step each, symbolic before numbers.
+- Theory figures sit beside or under their paragraphs and are legible at 390 and 1280 px; force is red and labelled.
+- Opening illustration is recognisable and matches the Miksi question's situation.
+- Simulation at 390 px: controls and readout unclipped; usage, assumptions and computation in closed boxes.
+- Exit ticket tests unit and definition, comparison of moments and sign convention.
+- Workload fits one lesson; no blocking Finnish or glossary errors seen.
+- Exercise set not judged (reviewed separately).

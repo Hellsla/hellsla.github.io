@@ -56,15 +56,15 @@
         {
           "text": "$A = 6{,}0\\,\\text{cm}$, tasapainoasemasta ääriasemaan.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kun $A = 6{,}0\\,\\text{cm}$, sovitusvirhe on vain $d = 0{,}13\\,\\text{cm}$, mutta arvolla $12\\,\\text{cm}$ se on $3{,}70\\,\\text{cm}$ ja arvolla $3{,}0\\,\\text{cm}$ $1{,}85\\,\\text{cm}$. Sinifunktio saa arvot $-1$:stä $1$:een, joten $A \\sin(\\ldots)$ vaihtelee $-A$:sta $A$:han: luku $A$ on suurin poikkeama tasapainoasemasta."
+          "feedback": "Mallissa käy juuri näin: kun $A = 6{,}0\\,\\text{cm}$, sovitusvirhe on vain $d = 0{,}13\\,\\text{cm}$, mutta arvolla $12\\,\\text{cm}$ se on $3{,}70\\,\\text{cm}$ ja arvolla $3{,}0\\,\\text{cm}$ $1{,}85\\,\\text{cm}$. Sinifunktio saa arvot $-1$:stä $1$:een, joten $A \\sin(\\ldots)$ vaihtelee $-A$:sta $A$:han: luku $A$ on suurin poikkeama tasapainoasemasta."
         },
         {
           "text": "$A = 12\\,\\text{cm}$, ääriasemasta toiseen.",
-          "feedback": "Mallin arvot kumoavat tämän: arvolla $A = 12\\,\\text{cm}$ sovitusvirhe on $d = 3{,}70\\,\\text{cm}$, ja käyrä käy pisteiden yli ja ali kaksinkertaisena. Koska sinin arvot ovat $-1$:n ja $1$:n välillä, käyrä $A \\sin(\\ldots)$ ulottuu $A$:n verran kumpaankin suuntaan, yhteensä $2A$. Ääriasemien väli $12\\,\\text{cm}$ on siis $2A$, ja $A = 6{,}0\\,\\text{cm}$ antaa pienimmän sovitusvirheen $0{,}13\\,\\text{cm}$."
+          "feedback": "Mallissa käy toisin: arvolla $A = 12\\,\\text{cm}$ sovitusvirhe on $d = 3{,}70\\,\\text{cm}$, ja käyrä käy pisteiden yli ja ali kaksinkertaisena. Koska sinin arvot ovat $-1$:n ja $1$:n välillä, käyrä $A \\sin(\\ldots)$ ulottuu $A$:n verran kumpaankin suuntaan, yhteensä $2A$. Ääriasemien väli $12\\,\\text{cm}$ on siis $2A$, ja $A = 6{,}0\\,\\text{cm}$ antaa pienimmän sovitusvirheen $0{,}13\\,\\text{cm}$."
         },
         {
           "text": "$A = 3{,}0\\,\\text{cm}$, puolet tasapainoaseman ja ääriaseman välistä.",
-          "feedback": "Mallin arvot kumoavat tämän: arvolla $A = 3{,}0\\,\\text{cm}$ käyrä jää pisteiden huippujen alle, ja sovitusvirhe on $d = 1{,}85\\,\\text{cm}$. Sinin suurin arvo on $1$, joten käyrän huippu on korkeudella $A$. Huippujen pitää osua noin $6\\,\\text{cm}$:iin, joten $A = 6{,}0\\,\\text{cm}$; se antaa sovitusvirheen $0{,}13\\,\\text{cm}$."
+          "feedback": "Mallissa käy toisin: arvolla $A = 3{,}0\\,\\text{cm}$ käyrä jää pisteiden huippujen alle, ja sovitusvirhe on $d = 1{,}85\\,\\text{cm}$. Sinin suurin arvo on $1$, joten käyrän huippu on korkeudella $A$. Huippujen pitää osua noin $6\\,\\text{cm}$:iin, joten $A = 6{,}0\\,\\text{cm}$; se antaa sovitusvirheen $0{,}13\\,\\text{cm}$."
         }
       ]
     },
@@ -85,17 +85,17 @@
           "text": "Huiput harvenevat: täysiä värähdyksiä mahtuu väliin puolet vähemmän.",
           "figure": "fy5-7/opt-slow",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: arvolla $T = 0{,}80\\,\\text{s}$ väliin mahtuu $N = 6$ täyttä värähdystä ja taajuus on $1{,}25\\,\\text{Hz}$, arvolla $T = 1{,}60\\,\\text{s}$ vain $N = 3$ ja taajuus $0{,}625\\,\\text{Hz}$. Yksi värähdys kestää kaksi kertaa kauemmin, joten käyrä venyy vaakasuunnassa ja taajuus $f = \\tfrac{1}{T}$ puolittuu."
+          "feedback": "Mallissa käy juuri näin: arvolla $T = 0{,}80\\,\\text{s}$ väliin mahtuu $N = 6$ täyttä värähdystä ja taajuus on $1{,}25\\,\\text{Hz}$, arvolla $T = 1{,}60\\,\\text{s}$ vain $N = 3$ ja taajuus $0{,}625\\,\\text{Hz}$. Yksi värähdys kestää kaksi kertaa kauemmin, joten käyrä venyy vaakasuunnassa ja taajuus $f = \\tfrac{1}{T}$ puolittuu."
         },
         {
           "text": "Huiput tihenevät: täysiä värähdyksiä mahtuu väliin kaksi kertaa enemmän.",
           "figure": "fy5-7/opt-fast",
-          "feedback": "Mallin arvot kumoavat tämän: värähdyksiä on $N = 6$ arvolla $T = 0{,}80\\,\\text{s}$ mutta vain $N = 3$ arvolla $T = 1{,}60\\,\\text{s}$. Suurempi jaksonaika tarkoittaa, että yksi värähdys kestää kauemmin, joten niitä mahtuu samaan aikaan vähemmän. Tihenemisen saisi aikaan suurempi taajuus eli pienempi jaksonaika."
+          "feedback": "Mallissa käy toisin: värähdyksiä on $N = 6$ arvolla $T = 0{,}80\\,\\text{s}$ mutta vain $N = 3$ arvolla $T = 1{,}60\\,\\text{s}$. Suurempi jaksonaika tarkoittaa, että yksi värähdys kestää kauemmin, joten niitä mahtuu samaan aikaan vähemmän. Tihenemisen saisi aikaan suurempi taajuus eli pienempi jaksonaika."
         },
         {
           "text": "Huiput nousevat kaksi kertaa korkeammalle, ja värähdyksiä on yhtä monta.",
           "figure": "fy5-7/opt-high",
-          "feedback": "Mallin arvot kumoavat tämän: huippujen korkeus on koko ajan sama, koska amplitudi ei muuttunut, mutta värähdyksiä on $N = 6$:n sijaan $N = 3$. Jaksonaika muuttaa käyrää vaakasuunnassa eli ajan suunnassa, amplitudi pystysuunnassa."
+          "feedback": "Mallissa käy toisin: huippujen korkeus on koko ajan sama, koska amplitudi ei muuttunut, mutta värähdyksiä on $N = 6$:n sijaan $N = 3$. Jaksonaika muuttaa käyrää vaakasuunnassa eli ajan suunnassa, amplitudi pystysuunnassa."
         },
         {
           "text": "Huiput madaltuvat puoleen korkeuteen, ja värähdyksiä on yhtä monta.",
@@ -262,7 +262,7 @@
             "feedback": "Tämä on taajuus $f = \\tfrac{1}{T}$ hertseinä. Kysytty on jaksonaika eli yhden värähdyksen kesto sekunteina."
           }
         ],
-        "solution": "**Annettu:** aineiston 3 simuloidut mittauspisteet ja omat sovitusyritykset taulukossa, malli $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$\n\n**Kysytty:** aineiston jaksonaika $T$ sekunteina\n\n**Periaate:** Malli sopii aineistoon sitä paremmin, mitä pienempi sovitusvirhe $d$ on. Paras sovitus on se mallin jaksonaika, jolla $d$ on pienin, kun amplitudikin on säädetty sopivaksi.\n\n**Kuvaajan lukeminen:** Pisteet ohittavat tasapainoaseman ylöspäin hetkellä $0$ ja seuraavan kerran noin hetkellä $2{,}2\\,\\text{s}$, ja huiput ovat noin $8{,}5\\,\\text{cm}$:ssä. Kun malliin asetetaan $A = 8{,}5\\,\\text{cm}$ ja jaksonaikaa säädetään, $d$ pienenee jyrkästi arvon $2{,}20\\,\\text{s}$ kohdalla.\n\n**Kaava:** Ei laskukaavaa: jaksonaika luetaan suoraan parhaan sovituksen riviltä, $T = T_\\text{paras}$.\n\n**Muunnokset:** Ei tarvita: säädin näyttää jaksonajan sekunteina.\n\n**Sijoitus:** Paras rivi: $A = 8{,}5\\,\\text{cm}$, $T = 2{,}20\\,\\text{s}$, $f = 0{,}455\\,\\text{Hz}$ ja $d = 0{,}13\\,\\text{cm}$, joten $T = 2{,}20\\,\\text{s}$.\n\n**Vastaus:** $2{,}2\\,\\text{s}$, kahden merkitsevän numeron tarkkuudella, koska säätimen askel $0{,}05\\,\\text{s}$ ja pisteiden hajonta rajaavat tarkkuuden.\n\n**Järkevyys:** Välille $0$–$5\\,\\text{s}$ mahtuu $\\tfrac{5{,}0\\,\\text{s}}{2{,}2\\,\\text{s}} \\approx 2{,}3$ värähdystä, eli kaksi täyttä huippua ja vähän päälle, kuten kuvaajassa. Sovitusvirhe $d = 0{,}13\\,\\text{cm}$ on samaa suuruusluokkaa kuin pisteiden virhe, enintään $0{,}25\\,\\text{cm}$, joten parempaa sovitusta ei voi odottaa. Luvut ovat simulaation arvoja."
+        "solution": "**Annettu:** aineiston 3 simuloidut mittauspisteet ja omat sovitusyritykset taulukossa, malli $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$\n\n**Kysytty:** aineiston jaksonaika $T$ sekunteina\n\n**Periaate:** Malli sopii aineistoon sitä paremmin, mitä pienempi sovitusvirhe $d$ on. Paras sovitus on se mallin jaksonaika, jolla $d$ on pienin, kun amplitudikin on säädetty sopivaksi.\n\n**Kuvaajan lukeminen:** Pisteet ohittavat tasapainoaseman ylöspäin hetkellä $0$ ja seuraavan kerran noin hetkellä $2{,}2\\,\\text{s}$, ja huiput ovat noin $8{,}5\\,\\text{cm}$:ssä. Kun malliin asetetaan $A = 8{,}5\\,\\text{cm}$ ja jaksonaikaa säädetään, $d$ pienenee jyrkästi arvon $2{,}20\\,\\text{s}$ kohdalla.\n\n**Kaava:** Ei laskukaavaa: jaksonaika luetaan suoraan parhaan sovituksen riviltä, $T = T_\\text{paras}$.\n\n**Muunnokset:** Ei tarvita: säädin näyttää jaksonajan sekunteina.\n\n**Sijoitus:** Paras rivi: $A = 8{,}5\\,\\text{cm}$, $T = 2{,}20\\,\\text{s}$, $f = 0{,}455\\,\\text{Hz}$ ja $d = 0{,}13\\,\\text{cm}$, joten $T = 2{,}20\\,\\text{s}$.\n\n**Vastaus:** $2{,}2\\,\\text{s}$, kahden merkitsevän numeron tarkkuudella, koska säätimen askel $0{,}05\\,\\text{s}$ ja pisteiden hajonta rajaavat tarkkuuden.\n\n**Järkevyys:** Välille $0$–$5\\,\\text{s}$ mahtuu $\\tfrac{5{,}0\\,\\text{s}}{2{,}2\\,\\text{s}} \\approx 2{,}3$ värähdystä, eli kaksi täyttä värähdystä ja vähän yli neljäsosa kolmannesta, joten kolmas huippu on aivan kuvaajan oikeassa reunassa. Sovitusvirhe $d = 0{,}13\\,\\text{cm}$ on samaa suuruusluokkaa kuin pisteiden virhe, enintään $0{,}25\\,\\text{cm}$, joten parempaa sovitusta ei voi odottaa. Luvut ovat simulaation arvoja."
       }
     },
     {

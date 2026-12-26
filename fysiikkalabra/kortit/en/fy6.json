@@ -60,9 +60,9 @@
    "luku": "fy6-1",
    "aihe": "fy6-varaus-ja-kentta",
    "kasite": "Voltage",
-   "maaritelma": "The electric potential difference between two points.",
-   "kaava": "U = \\dfrac{W}{q}",
-   "kaava_puhe": "U is W divided by q"
+   "maaritelma": "The energy transferred between two points per unit of charge.",
+   "kaava": "U = \\dfrac{E}{Q}",
+   "kaava_puhe": "U is E divided by Q"
   },
   {
    "id": "fy6-varauksen-sailymislaki",
@@ -78,7 +78,7 @@
    "luku": "fy6-1",
    "aihe": "fy6-virtapiirit",
    "kasite": "Electric current",
-   "maaritelma": "The charge that passes a point per unit of time.",
+   "maaritelma": "The charge that passes through the cross-section of a conductor per unit of time. If the current changes, $Q : t$ is the average current.",
    "kaava": "I = \\dfrac{Q}{t}",
    "kaava_puhe": "I is Q divided by t"
   },
@@ -98,7 +98,7 @@
    "luku": "fy6-3",
    "aihe": "fy6-virtapiirit",
    "kasite": "Ohm's law",
-   "maaritelma": "Current is directly proportional to voltage when the resistance is constant."
+   "maaritelma": "The current in a metal conductor is directly proportional to the voltage when the temperature of the conductor stays the same."
   },
   {
    "id": "fy6-resistiivisyys",
@@ -142,7 +142,7 @@
    "luku": "fy6-5",
    "aihe": "fy6-virtapiirit",
    "kasite": "Kirchhoff's voltage law",
-   "maaritelma": "The sum of the rises and drops of potential around a closed loop is zero."
+   "maaritelma": "In a closed loop of a direct-current circuit, the sum of the rises and drops of potential is zero."
   },
   {
    "id": "fy6-lahdejannite",
@@ -158,7 +158,7 @@
    "luku": "fy6-6",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Electric power",
-   "maaritelma": "The work done by the electric current per unit of time.",
+   "maaritelma": "The electrical energy that is converted into other forms in a component per unit of time.",
    "kaava": "P = UI",
    "kaava_puhe": "P is U times I"
   },
@@ -168,7 +168,7 @@
    "luku": "fy6-6",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Joule's law",
-   "maaritelma": "The thermal power produced in a resistance.",
+   "maaritelma": "The power at which electrical energy is converted into internal energy in a resistor.",
    "kaava": "P = RI^2",
    "kaava_puhe": "P is R times I squared"
   },
@@ -204,7 +204,7 @@
    "luku": "fy6-14",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Diode",
-   "maaritelma": "A component that lets current pass in one direction only."
+   "maaritelma": "A component that lets current pass in practice in one direction only."
   },
   {
    "id": "fy6-virtamittari",
@@ -266,7 +266,7 @@
    "luku": "fy6-7",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Rated power",
-   "maaritelma": "The power marked on a device's rating plate, which tells how fast the device takes electrical energy from the mains."
+   "maaritelma": "The power marked on a device's rating plate. The power the device takes from the mains at a given moment may differ from it."
   },
   {
    "id": "fy6-paristo",
@@ -300,9 +300,9 @@
    "luku": "fy6-9",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Nominal voltage",
-   "maaritelma": "The voltage marked on a battery, which is its average voltage during discharge; it is used to calculate the battery's energy.",
-   "kaava": "W = UQ",
-   "kaava_puhe": "W is U times Q"
+   "maaritelma": "The voltage marked on a battery, which is its average voltage during discharge; it gives an approximate value of the battery's energy.",
+   "kaava": "W \\approx UQ",
+   "kaava_puhe": "W is approximately U times Q"
   },
   {
    "id": "fy6-latausvirta",
@@ -340,7 +340,7 @@
    "luku": "fy6-12",
    "aihe": "fy6-varaus-ja-kentta",
    "kasite": "Potential difference",
-   "maaritelma": "The difference between the potentials of two points, that is, the voltage between them; the field does work $qU$ on a charge regardless of the path.",
+   "maaritelma": "The difference between the potentials of two points, that is, the voltage between them; in an electrostatic field the field does work $qU$ on a charge regardless of the path.",
    "kaava": "W_{AB} = q(V_A - V_B) = qU_{AB}",
    "kaava_puhe": "W A B is q times the difference V A minus V B, which is q times U A B"
   },
@@ -408,7 +408,7 @@
    "luku": "fy6-16",
    "aihe": "fy6-sahkoenergia-ja-komponentit",
    "kasite": "Three-phase",
-   "maaritelma": "A supply with three phase conductors and a neutral conductor; with a balanced load the power is three times that of a single phase.",
+   "maaritelma": "A supply with three phase conductors and a neutral conductor. When the phases carry the same current and the power factor is about 1, the power is $3UI$, where $U$ is the RMS value of the phase voltage.",
    "kaava": "P = 3UI",
    "kaava_puhe": "P is 3 times U times I"
   },

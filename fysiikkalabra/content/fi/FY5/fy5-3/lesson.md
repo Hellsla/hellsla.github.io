@@ -59,7 +59,7 @@ Ei ole. Vauhti pysyy samana, mutta nopeuden suunta muuttuu koko ajan, joten nope
 ```
 
 ## Kaava: Ratanopeus
-Tasaista ympyräliikettä kuvaa **kierrosaika** $T$, joka on aika, jossa kappale kiertää radan kerran. Sen käänteisluku on **pyörimistaajuus** $f$, joka kertoo, kuinka monta kierrosta kappale tekee aikayksikössä:
+Tasaista ympyräliikettä kuvaa **kierrosaika** eli jaksonaika $T$, joka on aika, jossa kappale kiertää radan kerran. Sen käänteisluku on **pyörimistaajuus** eli kierrostaajuus $f$, joka kertoo, kuinka monta kierrosta kappale tekee aikayksikössä:
 ```kaavat
 kierrostaajuus :: f = \frac{1}{T}
 ```

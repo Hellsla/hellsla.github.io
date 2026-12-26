@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f72e5039da082070
+CONTENT-HASH: cb66240ba08d1be6
 
 ## Blocking
-- none
 
 ## Polish
-- content/fi/FY7/fy7-14/inquiry.json (koe-2) — the experiment that tests prediction 2, and the conclusion, sit in the closed box 'Lisää tutkittavaa' at 390 px — add "core": true to koe-2 so it stays in view.
-- content/fi/FY7/fy7-14/inquiry.json (ennuste-pinnoite prompt) — 'jonka paksuudella $2nd = \tfrac{1}{2}\lambda$' is awkward — 'jonka paksuus toteuttaa ehdon $2nd = \tfrac{1}{2}\lambda$, kun $\lambda = 550\,\text{nm}$'.
+- content/fi/FY7/fy7-14/inquiry.json (koe-2) — on a phone prediction 2's experiment sits in closed "Lisää tutkittavaa" — mark it "core": true.
+- content/fi/FY7/fy7-14/inquiry.json:113 — listing 103 nm among the thicknesses nearly answers the question below — "Kirjaa ainakin 0, 20, 50 ja 150 nm ja etsi paksuus, jolla R on suurin."
+- content/fi/FY7/fy7-14/exit-ticket.json:7 — repeats the theory's "Pysähdy ja mieti" — ask why the bubble's bands move.
+- content/fi/FY7/fy7-14/lesson.md:363 — "Heijastuksen estävässä pinnoitteessa" differs from the glossary-style term used in the text — "Heijastuksenestopinnoitteessa".
+- content/fi/FY7/fy7-14/lesson.md ("Matkaero kalvossa") — the $2nd$ argument is told twice — drop the repeated sentence, keep the term "optinen matkaero".
 
 ## Checked
-- Path follows from the prior chapter: two reflections, path difference, phase flip, soap film, coating; the opening question is answered; slot goals only.
-- Both predictions are arguable before the evidence and the model can refute them; sim values at 0, 20, 103, 207 nm, bare glass, 100 and 199 nm match the feedback.
-- Experiments vary one quantity with the others locked; the colour experiment follows from the sim.
-- Figures sit beside their paragraphs and are legible; option figures carry no verdict.
-- Worked example is staged and symbolic first; transfer mistakes repair distinct misconceptions; exit ticket tests the core idea.
-- Simulation at 390 px: controls and readout understandable, explanations behind closed boxes; the sim.js change only fixes the colour above 680 nm.
-- Workload fits one lesson; secondary items are optional or folded.
-- Language checked: fi. Hash unchanged at start and end.
+- Simulation code change: picture, controls and readout are clear and consistent at 390 px.
+- Predictions precede evidence; both refutable by the model's R readings.
+- Opening question answered; slot goals covered.
+- Worked example staged, symbols before numbers; transfer and check solutions can be followed.
+- Option feedback repairs misconceptions; criteria observable; workload one lesson.

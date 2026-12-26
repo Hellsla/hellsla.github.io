@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: cf9135ab3ae5975a
+CONTENT-HASH: 485159f27e3d2ff0
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json fy3-1-L2-02: the answer is 6,1 eggs, not a whole number; ”Kuinka moninkertainen määrä kananmunia Kuussa painaa saman verran kuin yksi muna Maassa?” reads better.
+None.
 
 ## Checked
-- Delta: L2-02 now a Moon/Earth ratio; mass cancels, solved symbolically, one step plus reasoning fits level 2.
-- Solution follows from the lesson's G = mg; the Earth value of g is named as a table value.
-- Answer 6,1 matches answers.py; captures not opened.
+- Delta: one solution sentence now says the weight of a 12 kg body is computed although the mass lies outside the graph; correct Finnish and clearer than before.
+- Consistent with the reading step and the accepted range; no answer or task text changed.
+- Judged from the packet diff; captures not opened.

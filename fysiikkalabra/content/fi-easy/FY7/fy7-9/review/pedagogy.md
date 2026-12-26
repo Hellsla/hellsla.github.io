@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 55b07b1dcc927721
+CONTENT-HASH: 03a0fa2b9a73ee6d
 
 ## Blocking
 (none)
 
 ## Polish
-1. content/fi-easy/FY7/fy7-9/inquiry.json:60 (lessons/FY7/fy7-9/figures.py `_opt_peak`) — the 6000 K claim is a lone solid stem with a dot, so a sighted student may read it as a single spectral line; only the description says the new curve's shape is not drawn — draw a short peak arc around the dot, or mark it as the peak (huippu / peak).
-2. lessons/FY7/fy7-9/figures.py `_opt_peak` — the y axis is $I$, while the simulation and the theory graph use $M_\lambda$ — use $M_\lambda$.
+- content/fi-easy/FY7/fy7-9/inquiry.json:60 (lessons/FY7/fy7-9/figures.py:271) — in the option figures the 6000 K claim is a lone stem with a dot and can read as a single spectral line — draw a short peak arc around the dot, or label it "huippu".
+- lessons/FY7/fy7-9/figures.py:271 — the option figures' y axis is $I$, the simulation and theory graph use $M_\lambda$ — use $M_\lambda$.
+- content/fi-easy/FY7/fy7-9/inquiry.json:315 — the page shows "Laskutehtävä: Laske: laavan lämpötila" — title "2. Laavan lämpötila".
+- content/fi-easy/FY7/fy7-9/inquiry.json:179 — Koe 2 records only $\lambda_\text{max}$, while prediction 2 is about visible light — also record the visible share.
 
 ## Checked
-- Option figures (390 px; fi also 1280 px): same grey 3000 K curve and same stem height in all four, only the peak position differs; no option is marked or favoured; legible, colour not alone (solid/dashed).
-- Each figure matches its option text, and koe-1 (966 and 483 nm) can refute the three wrong ones; feedback names the evidence or repairs the misconception.
-- Exit-ticket answer now says "speed $c = f\lambda$": correct.
-- selkeä suomi: since the previous PASS only the option figures and the exit-ticket phrase changed (git diff; lesson.md unchanged); option texts and feedback match the Finnish; learning path judged on the Finnish packet.
-- Exercise set not judged here (reviewed apart).
+- Path: fields, wave, spectrum, sources, effects, black body, Wien; both opening questions answered; slot goals only.
+- Koe 1 can refute the three wrong peak options; Koe 2 readout shows share and glow colour.
+- Predictions precede evidence; no answer disclosed before commitment.
+- Theory figures and spectrum table sit beside their text, legible at 390 px.
+- Simulation readout and controls clear at 390 and 1280 px.
+- Worked example staged in seven steps; checks and exit ticket test core ideas with repairing feedback.

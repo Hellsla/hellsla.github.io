@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 133ddd16c64356a9
+CONTENT-HASH: b3c09b84ead01b04
 
 ## Blocking
 
 ## Polish
-- content/en/FY5/fy5-12/exercises/exercises.json:11 — feedback says "rope" where the task says "string" — "on the same side of the string".
-- content/en/FY5/fy5-12/exercises/exercises.json:23 — same — "on opposite sides of the string".
 
 ## Checked
-- Full packet read; levels follow the rubric.
-- Situations precede questions; the data needed are given.
-- Solutions can be followed step by step.
-- New solution figure fy5-12/matkaero-ratkaisu (L3-01): legible at 360 px, has a description, agrees with the solution.
-- The figure appears only in the solution, so it discloses nothing before the student answers.
+- Delta only, judged from the diff and the files it touches.
+- L3-02: $10.0$ and $14.0\,\text{Hz}$ match the two-figure answer; the new check explains why "next" matters.
+- Loudspeaker-line, path-difference wording and added decimals: same results, easier to follow.
+- answers.py change is a comment only.

@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0114b3e13c1db6ce
+CONTENT-HASH: 80258ed44cb56ac6
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 4-23 (L3-05) Kuvaajan lukeminen — "hetkistä $t = 4{,}0\,\text{s}$ alkaen" occurs twice — write "hetkestä".
-- [Minor] 4-10 (L2-01) — Sijoitus ends in $13\,\text{N}$ while Vastaus now says $13{,}0\,\text{N}$ with three significant figures — write $13{,}0\,\text{N}$ in Sijoitus too.
-- [Minor] 4-23 Vastaus a) — "siitä alkaen … alkaen" repeats — "… eli hetkestä $t = 4{,}0\,\text{s}$ lähtien".
+- [Minor] 4-7 (L1-07) Mallivastaus — the last sentence "Pöydän paino on Maan voima pöytään." stands unconnected — "Pöydän paino taas on Maan voima pöytään."
+- [Minor] 4-10 (L2-01) Järkevyys — "voima alemman kirjan kautta voimaparien ketjuna" is hard to parse — "… voima, joka välittyy alemman kirjan kautta voimaparien ketjuna."
 
 ## Checked
-- Own captures from preview/ (packet captures stale; screenshot.py not run).
-- New diagrams of 4-14 and 4-23 and the 4-22 figure at 360 px, 2x; solutions of 4-14 (360) and 4-23 (390) read.
-- 360 and 390 px, details open: no .katex-error, no horizontal overflow. 1280 px not captured.
+- Delta: own 390 px captures from preview/ of 4-10 (L2-01), 4-20 (L3-02), 4-7 (L1-07), solutions open.
+- Changed Sijoitus $13{,}0\,\text{N}$, both Järkevyys, the option and Mallivastaus render; force diagrams unchanged and legible; no .katex-error or overflow (390 and 1280 px measured).
+- Choice feedback text read in the diff only.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

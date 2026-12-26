@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 19d1a9997853c80e
+CONTENT-HASH: 5706573d7f5a6062
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/en/FY7/fy7-9/exercises/solutions.md:183 — "the vault of the pizza oven" now points to another task without saying so — "a pizza oven vault at $723\,\text{K}$".
 
 ## Checked
-- Delta only: L3-04 reasonableness now gives star B's temperature as $6.04 \cdot 10^{3}\,\text{K}$, matching the substitution (6038 K) and the answer line.
-- L2-10 reasonableness: "the grouping in part a)" refers clearly to which bands are visible and which infrared; "division" could have been read as arithmetic.
-- No screenshots needed: one number and one word changed.
-- Hash 19d1a9997853c80e at start and end.
+- Delta: L1-06 model answer now matches the choice "Only the electric field oscillates".
+- The duplicated formula in the order-of-magnitude feedback is removed.
+- The reason for three figures in $b_\text{mean}$ is understandable.
+- Language checked: en. Hash unchanged at start and end.

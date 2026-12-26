@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a24ff412706e3c35
+CONTENT-HASH: ea4a322c08f2b35c
 
 ## Blocking
+None.
 
 ## Polish
-- "Kuinka paljon sähköenergiaa muuttuu komponentissa kutakin sen läpi kulkenutta varausyksikköä kohti" on raskas; "jokaista sen läpi kulkevaa coulombia kohti" riittää.
 
 ## Checked
-batch delta review: jännitteen merkitys "coulombia kohti" pohjatiedoissa, teoriassa ja palautteessa yhtenäinen; paahtimen 230 V lisätty; muut sanamuutokset selkeitä.
+batch delta review: read the diff; the added request about model values or measurements matches the model answer ("Arvot ovat mallin laskemia") and the existing criterion; viewed the listed captures as one montage; simulation not operated.

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 076c530cefa3994b
+CONTENT-HASH: 493a2442fd3e9510
 
 ## Blocking
 
 ## Polish
-- lessons/FY8/fy8-14/answers.py:3 — the docstring says "Data as in lesson-answers.py", but lesson-answers.py:10 and :80 still use Am-241 432.2 a, while the set uses 433 a — use 433 a there too (no answer changes).
-- exercises.json fy8-14-L2-08 — tolerance 0.06 rejects 1.8 cm, which comes from a bone half-value layer read as 1.2 cm, within the stated 0.1 cm reading accuracy — widen it to about 0.11 (carried over).
-- exercises/solutions.md:504 (L2-09) — three significant figures from a half-life read to about ±5 min — give 330 min ± 15 min (carried over).
+- exercises.json (L2-08) — tolerance 0.06 rejects 1,8 cm, a result within the reading accuracy of the graph — about 0.13 (carried over; 0,2 : 1,6 = 0,125).
 
 ## Checked
-- The delta is one docstring line, 432.2 a → 433 a. It now matches the code (line 15), the task text and the solution of L1-05.
-- L1-05: 100/433 = 0.23095, factor 0.85208, A = 31.53 kBq → 32 kBq.
-- All 20 numeric answers recomputed with own formulas: they agree with answers.py, and answers and tolerances are the same as in the Finnish set.
-- No 432 a is left in the task texts or solutions.
+- Delta review: the reasonableness check of L3-02; the rest stands on the earlier PASS.
+- Recomputed: 1.0/0.27 = 3.704, 1.0/1.8 = 0.556, difference 3.148, ratio 2^3.148 = 8.87, answer 8.9.
+- The sentence now states a difference of about three halvings, which is what 2³ = 8 needs; it can no longer be read as a ratio (that would be 6.7).
+- The approximate check 8 agrees with 8.9 and beam B is the weaker one, as in the task.
 - Hash the same at the start and the end.

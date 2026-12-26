@@ -1,15 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5aabd616e9de8fb4
+CONTENT-HASH: 103019b7498e0ce4
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta review: the heat-balance paragraph, the principle of the worked example and the calorimeter figure; the rest of the lesson was not re-read and the simulation not run again.
-- Insulation and the ignored heat capacity of the container are now the conditions for heat given out = heat received; conservation of energy itself is no longer made to depend on them. Correct.
-- Recomputed: worked example 374,6 J/(kg·K); copper would give 24,62 °C.
-- Calorimeter figure viewed (picture and 390 px capture): the Q arrow between the hanging metal and the water is gone, which is right as they do not touch; labels and description agree with the worked example.
-- Hash the same at the start and the end.
+batch delta review: recomputed 26,8 and 44,0 °C (8,5 and 30 kJ, 160 and 838 J/K), 40,0, 55,0 and 63,1 °C; feedback wording is right for model values, one correct option each; the added request for a model assumption matches the model answer and criterion 4.

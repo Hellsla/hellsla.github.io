@@ -343,7 +343,7 @@ $$ ja $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}8427 \c
 **Kaava:** $E_\gamma = E_\text{ylempi} - E_\text{alempi}$, josta $E_\text{X} = E_1 + E_\gamma$
 **Muunnokset:** Ei tarvita, koska kaikki energiat ovat kiloelektronivoltteina.
 **Sijoitus:** $E_\text{X} = E_1 + E_\gamma = 1332{,}5\,\text{keV} + 826{,}1\,\text{keV} = 2158{,}6\,\text{keV}$. Tasokaaviossa perustila on alhaalla, sen yläpuolella taso $1332{,}5\,\text{keV}$ ja ylimpänä taso X $2158{,}6\,\text{keV}$. Nuolet: X $\to$ alin viritystaso ($826{,}1\,\text{keV}$) ja alin viritystaso $\to$ perustila ($1332{,}5\,\text{keV}$).
-**Vastaus:** $2159\,\text{keV}$ eli $2{,}159\,\text{MeV}$ perustilan yläpuolella, neljä merkitsevää numeroa. Annetuissa energioissa $1332{,}5$ ja $826{,}1\,\text{keV}$ on viisi ja neljä numeroa, joten tarkempi $2158{,}6\,\text{keV}$ on yhtä oikein.
+**Vastaus:** $2158{,}6\,\text{keV}$ eli noin $2{,}159\,\text{MeV}$ perustilan yläpuolella. Yhteenlaskun tulos ilmoitetaan yhden desimaalin tarkkuudella, kuten annetut energiat.
 **Järkevyys:** Taso X on alinta viritystasoa ylempänä, kuten pitää. Se on myös alempana kuin ylin taso, jolta vahvat piikit lähtevät: $$
 \begin{aligned}
 1332{,}5\,\text{keV} \\
@@ -402,6 +402,6 @@ $$ ja $$
 \end{aligned}
 $$
 
-**Vastaus:** $0{,}495\,\text{pm}$, kolme merkitsevää numeroa, koska se on lopputuloksen oletustarkkuus. Tasot ovat $1332{,}5$, $2158{,}6$ ja $2505{,}7\,\text{keV}$ perustilan yläpuolella, ja suoran siirtymän energia on $2505{,}7\,\text{keV}$.
+**Vastaus:** $0{,}495\,\text{pm}$, kolme merkitsevää numeroa. Energiatasot on annettu vähintään neljällä numerolla. Siksi kolme numeroa on luotettava. Tasot ovat $1332{,}5$, $2158{,}6$ ja $2505{,}7\,\text{keV}$ perustilan yläpuolella, ja suoran siirtymän energia on $2505{,}7\,\text{keV}$.
 
 **Järkevyys:** Suoran siirtymän energia on suurempi kuin kumpikaan vahvoista piikeistä ($1332{,}5\,\text{keV}$ ja $1173{,}2\,\text{keV}$), joten aallonpituuden pitää olla lyhyempi kuin niiden aallonpituudet $0{,}93\,\text{pm}$ ja $1{,}06\,\text{pm}$. Tulos $0{,}495\,\text{pm}$ on lyhyempi. Lisäksi $347{,}1 + 826{,}1 = 1173{,}2$, joten kaksi reittiä tasolta C tasolle A antavat saman energian.

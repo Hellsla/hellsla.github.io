@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5acbc47e86e743f7
+CONTENT-HASH: ca3884cb0f3d69a2
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 5acbc47e86e743f7
 - none
 
 ## Checked
-- Delta: mistake values recomputed (sine omitted, inverted ratio, missing apex angle, deviation vs antisolar angle, one time vs difference); messages fit.
-- Messages give a next step, not the answer.
-- Reworded antisolar-point definition (head's shadow) is clearer and consistent with the lesson.
-- Language checked: fi-easy.
+- Delta: L3-01 "Älä pyöristä välituloksia" is a clearer instruction; answer 0,9659 matches the solution's 0,97.
+- Solution chain with three-decimal angles is consistent and followable.
+- Red edge 42,2 degrees (n = 1,332) used consistently in the changed lines.
+- Figure description split into short sentences; same data.
+- Language checked: fi-easy. Hash unchanged at start and end.

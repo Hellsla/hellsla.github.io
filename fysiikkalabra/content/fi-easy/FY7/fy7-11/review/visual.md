@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4ab653801e4d595f
+CONTENT-HASH: 4422f90ea1d7f498
 
 ## Blocking
+None.
 
 ## Polish
+- [Minor] sim, total reflection (e.g. $\alpha_1 = 20^\circ$) — the white beam crosses the label $\alpha_1$ — place the label clear of the beam
+- [Minor] inquiry.json ennuste-kaari "pending" — "Teoriatiivistelmän" — the stage is "Teoria": "… lukenut Teorian kohdan Ydinajatus."
 
 ## Checked
-- batch delta review: sim-390, fig-1..7-390, fig-row-1280, theory-1280-4, the approved scene picture (assets webp), text diff (closed summary from source).
+- batch delta review: figure and row captures, sim-390, own capture of total reflection, and the packet diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,6 +1,6 @@
 # Uniform motion: speed, position and graphs
 
-> **Why** can the position of the Voyager 2 probe be calculated in advance for any day, even though it is more than 20 billion kilometres from the Sun?
+> **Why** can the position of the Voyager 2 probe be predicted years ahead, even though it is more than 20 billion kilometres from the Sun?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: the Sun and the orbits of the planets on the left, the Voyager 2 probe far away in space on the right. Behind the probe, marks of its earlier positions lie evenly spaced on a straight track, one for each equal time step; the next positions continue ahead as a dashed line." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -27,7 +27,7 @@ Uniform motion is motion along a straight line at constant speed: in equal inter
 <figure class="unit-photo"><img src="pics/fy1/city-highway-light-trails.webp" alt="A city motorway at night: white streaks of light on the left lanes and red ones on the right, street lamps along the road and tall buildings behind."><figcaption>With a long exposure the lights of cars draw lines in the picture: the white ones are headlights and the red ones rear lights. The photo records the path of the motion, but it does not show whether the motion was uniform.</figcaption></figure>
 
 ### Direct proportionality
-Two quantities are directly proportional if their ratio is always the same. When uniform motion starts from the zero point, the position $s$, which here equals the distance travelled, and the time $t$ are directly proportional: double the time gives double the distance, and the ratio $s : t$ is the speed $v$. In a $(t, s)$ graph this shows as a straight line through the origin.
+Two quantities are directly proportional if their ratio is always the same. When uniform motion starts from the zero point and goes in the positive direction, the position $s$, which here equals the distance travelled, and the time $t$ are directly proportional: double the time gives double the distance, and the ratio $s : t$ is the speed $v$. In a $(t, s)$ graph this shows as a straight line through the origin.
 
 ```pysahdy
 A trolley starts from the zero point and travels $6\,\text{m}$ in $3\,\text{s}$. How far does it travel in $9\,\text{s}$ at the same speed?

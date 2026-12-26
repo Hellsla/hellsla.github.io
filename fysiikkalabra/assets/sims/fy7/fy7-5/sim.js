@@ -31,6 +31,8 @@ new p5((p) => {
   let slV, slB, selN, selSpeed, lV, lB, btn, readout;
   let t = 0, running = false, done = false, res = null;
   const VMAX = 0.5, TAU = 0.05, KEYSTEP = 0.01;                          // m/s, s, m
+  const VPX = 400;                                                        // canvas px of the velocity arrow per m/s
+  const arrowPx = (vel) => (Math.abs(vel) > 0.004 ? Math.abs(vel) * VPX : 0);   // moved by hand: no arrow at rest
   let selLiike, hand = { x: X0, target: X0, lim: VMAX, v: 0, t: 0, held: false, hist: [] };
   const manual = () => !!selLiike && selLiike.value() === 'itse';
   const slope = (x) => (x > 0 && x < L ? 1 : x > D && x < D + L ? -1 : 0);          // d(overlap)/dx
@@ -136,7 +138,7 @@ new p5((p) => {
     readout.html(__('lukemat', { e: tx(e, 1), Phi: tx(phi, 2), t: tx(tNow, 2) }) +
       (own ? '' : res ? __('tulos', { e1: tx(res.e_tulo, 1), dt: tx(res.t_tulo, 2), e2: tx(res.e_sisalla, 1) }) : __('odottaa')));
     window.simState = { v: S.v, B: S.B, N: S.N, t: tNow, x, Phi: phi, e, Phi_max: S.B * L * L * 1e3, T, running: (own ? handActive() : running) ? 1 : 0,
-                        liike: own ? 'itse' : 'vakio', v_k: own ? hand.v : null,
+                        liike: own ? 'itse' : 'vakio', v_k: own ? hand.v : null, vNuoli: arrowPx(own ? hand.v : S.v),
                         e_tulo: res ? res.e_tulo : null, t_tulo: res ? res.t_tulo : null, e_sisalla: res ? res.e_sisalla : null, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     const narrow = cw < 500, k = Math.max(1, 600 / cw);
@@ -184,8 +186,9 @@ new p5((p) => {
     }
     // the velocity arrow inside the coil
     const ay = yc + 14 * sk, dir = vel < 0 ? -1 : 1;
-    if (Math.abs(vel) > 0.004) {                                            // moved by hand: no arrow at rest, the arrow turns with the motion
-      arrow(x1 - h - 26 * dir, ay, x1 - h + 26 * dir, ay, VEL, 3 * sk, 11 * sk);
+    const len = arrowPx(vel);
+    if (len > 0) {                                                          // the arrow turns with the motion
+      arrow(x1 - h - len / 2 * dir, ay, x1 - h + len / 2 * dir, ay, VEL, 3 * sk, Math.min(11 * sk, 0.6 * len));
       lab('$\\overline{v}$', x1 - h, ay - 10 * sk, 'c', VEL);
     }
   }

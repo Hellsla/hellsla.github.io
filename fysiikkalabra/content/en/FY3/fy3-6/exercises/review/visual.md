@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 260d639e895a70df
+CONTENT-HASH: 333d0a28918faef7
 
 ## Blocking
 
 ## Polish
+- [Minor] solutions.md fy3-6-L2-06, Reading the table — "ΔT_A = 38.1 °C − 20.0 °C that is 18.1 K" (and ΔT_B) reads as a broken sentence — write "…, that is, 18.1 K" with both commas.
+- [Minor] solutions.md fy3-6-L3-04, part b) — "heats almost entirely the water" is unidiomatic — "goes almost entirely into heating the water".
 
 ## Checked
-- Delta: the reworded opening in 2 solution Principle paragraph(s).
-- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
-- Natural wording, terms and maths render correctly; no clipping.
+- Delta: the changed tasks and solutions L2-05, L2-06, L3-04 (task and solution), L1-10.
+- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L2-06 also at 1280 px.
+- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
 - Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 4

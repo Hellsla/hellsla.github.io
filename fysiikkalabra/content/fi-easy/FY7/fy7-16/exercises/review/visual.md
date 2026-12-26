@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5e4b3ec546c161ed
+CONTENT-HASH: 8029bfa3331dbba3
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Re-stamp: charger-points at 390 px after the title and receiver-label move; titles and labels clearly apart, nothing clipped.
-- Delta only: charger-points figure (fi-easy) rendered in the task card at 390 px: enlarged labels readable, colon spacing fixed, nothing clipped. Moved receiver-coil label judged from c2-syklotroni-laturi.png: clear of the figure, leader line reads.
-- Task and solution text unchanged, not reread.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 16-17 (with figure), 16-21.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

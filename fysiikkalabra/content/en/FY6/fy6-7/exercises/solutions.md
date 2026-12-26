@@ -25,7 +25,7 @@
 **Formula:** $P = UI$, so $I = \dfrac{P}{U}$
 **Conversions:** Not needed: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Substitution:** $I = \dfrac{1200\,\text{W}}{230\,\text{V}} = 5.217\,\text{A}$
-**Answer:** $5.22\,\text{A}$, three significant figures like the voltage $230\,\text{V}$, which is a value with three significant figures.
+**Answer:** $5.2\,\text{A}$, two significant figures like the power $1200\,\text{W}$.
 **Reasonableness:** The estimate $1200\,\text{W} : 200\,\text{V} = 6\,\text{A}$ is a little larger, because the divisor is smaller. The current is under $10\,\text{A}$, so the iron suits a circuit protected by a $10\,\text{A}$ or $16\,\text{A}$ fuse when no other high-power devices are on at the same time.
 
 ## fy6-7-L1-04
@@ -163,7 +163,7 @@ A check of the units reveals the error.
 **Substitution:** Lighting $0.090\,\text{kW} \cdot 5.0\,\text{h} = 0.45\,\text{kWh}$; television $0.110\,\text{kW} \cdot 4.0\,\text{h} = 0.44\,\text{kWh}$; computer $0.060\,\text{kW} \cdot 6.0\,\text{h} = 0.36\,\text{kWh}$; vacuum cleaner $1.200\,\text{kW} \cdot 0.50\,\text{h} = 0.60\,\text{kWh}$; toaster $0.800\,\text{kW} \cdot 0.20\,\text{h} = 0.16\,\text{kWh}$. The sum is $2.01\,\text{kWh}$ per day, so $E_\text{year} = 365 \cdot 2.01\,\text{kWh} = 733.65\,\text{kWh}$.
 **Answer:** In the answer box: $7.3 \cdot 10^{2}\,\text{kWh}$. a) The vacuum cleaner uses the most energy, even though it is on for only half an hour.
 
-b) $7.3 \cdot 10^{2}\,\text{kWh}$, two significant figures. The limiting data are the powers $90\,\text{W}$ and $60\,\text{W}$ and the usage times; the powers $110\,\text{W}$, $800\,\text{W}$ and $1200\,\text{W}$ have more figures.
+b) $7.3 \cdot 10^{2}\,\text{kWh}$, two significant figures. The limiting data are the powers $90\,\text{W}$ and $60\,\text{W}$ and the usage times.
 
 c) Lighting is a suitable target for saving, because it is the second largest item and its power can be reduced by changing the lamps to LED lamps, whereas the time of use of the vacuum cleaner cannot be shortened without the cleaning suffering.
 **Reasonableness:** With the energy of a day, $2.01\,\text{kWh}$, the average power is $2.01\,\text{kWh} : 24\,\text{h} = 0.084\,\text{kW} = 84\,\text{W}$, which is reasonable for the appliances of evenings at home.
@@ -280,7 +280,7 @@ Reasonableness: a device of one kilowatt uses $1\,\text{kWh}$ in an hour, and th
 **Formula:** $$\begin{aligned} E_i &= P_i t_i \\ E &= E_1 + E_2 + E_3 \\ E &= P_1 t_1 + P_2 t_2 + P_3 t_3 \\ K &= aE \end{aligned}$$
 **Conversions:** $a = 18\,\text{c/kWh} = 0.18\,\text{€/kWh}$
 **Substitution:** $$\begin{aligned} E &= 2.4\,\text{kW} \cdot 0.5\,\text{h} \\ &+ 1.2\,\text{kW} \cdot 1.0\,\text{h} \\ &+ 0.2\,\text{kW} \cdot 0.5\,\text{h} \\ &= 1.2\,\text{kWh} + 1.2\,\text{kWh} \\ &+ 0.10\,\text{kWh} \\ &= 2.5\,\text{kWh} \end{aligned}$$ and $K = 0.18\,\tfrac{\text{€}}{\text{kWh}} \cdot 2.5\,\text{kWh} = 0.45\,\text{€}$
-**Answer:** $0.45\,\text{€}$, two significant figures, because the values are read from the grid lines of $0.4\,\text{kW}$ and $0.25\,\text{h}$.
+**Answer:** $0.45\,\text{€}$, two significant figures, because the values are read from the graph; the cooling power $0.2\,\text{kW}$ is read halfway between two grid lines.
 **Reasonableness:** A two-hour program at an average power of about $1.25\,\text{kW}$ would give $2.5\,\text{kWh}$. This costs about $2.5 \cdot 18\,\text{c} = 45\,\text{c}$, less than a euro.
 
 ## fy6-7-L2-09
@@ -335,7 +335,7 @@ The real cost differs from this, because the energy use in a home depends on the
 
 **Estimate in your head.** $E \approx 8\,\text{kW} \cdot 2\,\text{h} = 16\,\text{kWh}$ and $16 \cdot 3.6\cdot10^{6}\,\text{J} \approx 6\cdot10^{7}\,\text{J}$, so about $10^{8}\,\text{J}$.
 
-**Closer calculation.** $E = 8.0\,\text{kW} \cdot 2.0\,\text{h} = 16\,\text{kWh}$ and $16 \cdot 3.6\cdot10^{6}\,\text{J} = 5.76\cdot10^{7}\,\text{J}$, that is about $5.8\cdot10^{7}\,\text{J}$. The factor 5.8 is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
+**Closer calculation.** $E = 8.0\,\text{kW} \cdot 2.0\,\text{h} = 16\,\text{kWh}$ and $16 \cdot 3.6\cdot10^{6}\,\text{J} = 5.76\cdot10^{7}\,\text{J}$, that is about $5.8\cdot10^{7}\,\text{J}$. The factor 5.8 is above about $3$ ($\sqrt{10} \approx 3.2$, chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{8}\,\text{J}$.
 
 **Answer:** $10^{8}\,\text{J}$. Reasoning: $E = Pt$ and $1\,\text{kWh} = 3.6\cdot10^{6}\,\text{J}$.
 

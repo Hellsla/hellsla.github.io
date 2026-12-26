@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 87fbc103f4f00f1e
+CONTENT-HASH: b5a8d1d7a3c374af
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json (glass-and-liquid question, correct option) — "ei ole suoraan verrannollinen" no longer says to what — add "tilavuuteen".
+None.
 
 ## Checked
-- batch delta review: ratios $m:V$, slope $63{,}0:80=0{,}79\,\text{g/cm}^3$, $0{,}675\,\text{kg}$, oil $5{,}4\cdot10^{-4}\,\text{m}^3$ right; one correct option in each changed choice; the difference's uncertainty $0{,}5+0{,}5=1{,}0\,\text{ml}$ is right as the stated worst case, and the max/min method is sound; hash the same at start and end.
+- batch delta review: Recomputed: 500 kg/m³ · (0,200 m)³ = 4,00 kg; answer 4,0 kg with two figures agrees with the table (500; 0,50 g/cm³) and the trailing-zero rule; answer field 4.0 and tolerance unchanged. (10^-2)³ = 10^-6 is right. The ratios 2,68-2,72 show no trend, so "ei näy säännöllistä suuntaa" and the single correct option hold.

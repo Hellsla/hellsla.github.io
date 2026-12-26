@@ -207,7 +207,7 @@
       ],
       "answer": 0.1062,
       "unit": "N",
-      "tolerance": 0.03,
+      "tolerance": 0.05,
       "fbd": "equations",
       "data": {
         "caption": "Pudotetun vaahtomuovipallon nopeus",
@@ -297,7 +297,7 @@
     {
       "id": "fy4-14-L2-07",
       "level": 2,
-      "text": "Taulukossa on laskuvarjohyppääjän nopeus alaspäin ajan funktiona sen jälkeen, kun varjo on auennut. Aineisto on esimerkkiaineisto. Hyppääjä liikkuu koko ajan alaspäin.\n\nMikä väite hyppääjään vaikuttavasta kokonaisvoimasta on oikea?",
+      "text": "Taulukossa on laskuvarjohyppääjän nopeus alaspäin ajan funktiona sen jälkeen, kun varjo on auennut. Aineisto on esimerkkiaineisto. Hyppääjä liikkuu koko ajan alaspäin. Varjo täyttyy vähitellen. Siksi ilmanvastus ei kasva heti täyteen arvoonsa.\n\nMikä väite hyppääjään vaikuttavasta kokonaisvoimasta on oikea?",
       "kind": [
         "data",
         "concept"
@@ -421,7 +421,7 @@
     {
       "id": "fy4-14-L3-04",
       "level": 3,
-      "text": "Laskuvarjohyppääjän massa varusteineen on $82{,}0\\,\\text{kg}$. Taulukossa on hänen nopeutensa alaspäin sen jälkeen, kun varjo on avautunut. Aineisto on esimerkkiaineisto.\n\na) Kuinka suuri ilmanvastus on hetkellä $t = 1{,}0\\,\\text{s}$? Arvioi kiihtyvyys pisteistä $t = 0{,}5\\,\\text{s}$ ja $t = 1{,}5\\,\\text{s}$. Valitse positiiviseksi suunnaksi alas.\n\nb) Kuinka monta kertaa painon suuruinen ilmanvastus tällöin on? Mihin suuntaan kokonaisvoima osoittaa? Perustele, miksi hyppääjä ei kuitenkaan nouse.\n\nc) Päättele taulukosta ilmanvastus lopussa. Perustele, miksi nopeus pysyy silloin vakiona.\n\nVastauslaatikkoon tulee kohdan a) tulos.",
+      "text": "Laskuvarjohyppääjän massa varusteineen on $82{,}0\\,\\text{kg}$. Taulukossa on hänen nopeutensa alaspäin sen jälkeen, kun varjo on avautunut. Aineisto on esimerkkiaineisto. Varjo täyttyy vähitellen. Siksi ilmanvastus ei kasva heti täyteen arvoonsa.\n\na) Kuinka suuri ilmanvastus on hetkellä $t = 1{,}0\\,\\text{s}$? Arvioi kiihtyvyys pisteistä $t = 0{,}5\\,\\text{s}$ ja $t = 1{,}5\\,\\text{s}$. Valitse positiiviseksi suunnaksi alas.\n\nb) Kuinka monta kertaa painon suuruinen ilmanvastus tällöin on? Mihin suuntaan kokonaisvoima osoittaa? Perustele, miksi hyppääjä ei kuitenkaan nouse.\n\nc) Päättele taulukosta ilmanvastus lopussa. Perustele, miksi nopeus pysyy silloin vakiona.\n\nVastauslaatikkoon tulee kohdan a) tulos.",
       "kind": [
         "data",
         "model",

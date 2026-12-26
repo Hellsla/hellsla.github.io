@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9f393ce1d5b2a000
+CONTENT-HASH: 062c153cdc4ec000
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY5/fy5-12/exercises/solutions.md:151 — 'etumerkillinen matkaero' on S2-lukijalle vaikea ja selittämätön — 'Vierekkäisten kohtien välillä lauseke $d - 2x$ (matkaero etumerkkeineen) muuttuu yhden aallonpituuden verran.'
 
 ## Checked
-- Full packet read; levels follow the rubric.
-- Situations precede questions; the data needed are given; plain Finnish is consistent.
-- Solutions can be followed step by step.
-- New solution figure fy5-12/matkaero-ratkaisu (L3-01): legible at 360 px, has a description, agrees with the solution.
-- The figure appears only in the solution, so it discloses nothing before the student answers.
+- Delta: 10,0 Hz ja 14,0 Hz yhtenäiset; lisätty 'seuraavan'-selitys auttaa oppilasta.
+- Välitulosten tarkennukset eivät muuta vastauksia; ei kuvakaappauksia.

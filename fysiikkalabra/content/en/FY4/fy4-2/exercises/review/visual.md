@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1c3cf0f0bf76f542
+CONTENT-HASH: 8cf210c7eace69e6
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, acceleration-table task, Answer — a) and b) run as one long paragraph, now longer on a phone — start b) on its own paragraph when next edited.
+- [Minor] solutions.md, runway estimate, Closer calculation: the chapter name runs into the sentence "see the FY1 chapter Physics as a science and the scales of the universe" — italicise the name (*Physics as a science and the scales of the universe*).
 
 ## Checked
-- Delta: own 390 and 1280 px captures of preview/en/fy4-2.html (all details open): the reworded Answer b) (chord below the curve, stated as an assumption) with Substitution and Reasonableness around it.
-- Text and formulas render, nothing clipped; page scroll width equals the viewport, no .katex-error. The rest of the set not re-captured.
-- The figures.json change in the packet is the lesson's teacher-approved text, not part of this set's captures.
+- Own element captures from the current preview/en/fy4-2.html, all details open (no build or screenshot.py run); no .katex-error, page width equals viewport at 390 and 1280.
+- 390: line-fit solution (changed Reasonableness, $2.73\,\text{m/s}$) and runway estimate (added sentence on the limit $3$).
+- 1280: runway estimate. Formulas render, lines wrap cleanly.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

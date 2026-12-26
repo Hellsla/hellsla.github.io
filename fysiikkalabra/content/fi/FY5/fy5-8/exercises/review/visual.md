@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c0d0b070e730b701
+CONTENT-HASH: 5f2d446460cc3c08
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] exercises.json fy5-8-L3-04 (8-20) — "eri painoisia" is one compound — write "eripainoisia".
-- [Minor] exercises.json, "Yksi neliö näyttää jääneen pois" — "neliö" can read as a shape — "Neliöön korottaminen näyttää unohtuneen."
+- [Minor] solutions.md fy5-8-L3-05 (8-21), Vastaus (unchanged line) — the leading $73\,\%$ is boxed, so the sentence below starts "Varastoituneesta energiasta muuttui …" without its amount — write "$73\,\%$. Näin suuri osa varastoituneesta energiasta muuttui nuolen liike-energiaksi, …".
 
 ## Checked
-- Delta: feedback texts and the 8-20 wording. Opened fy5-8-open-exercises-L3-1280-5.png (8-20 task, table, answer field) and a reduced montage of L3-1280-4…9: layout intact.
-- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
+- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
+- 1280: 8-13, 8-20 ("eripainoisia"), 8-21; 390: end of 8-20.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

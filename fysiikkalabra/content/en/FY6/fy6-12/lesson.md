@@ -27,7 +27,7 @@ In a uniform electric field the same force $\overline{F} = q\overline{E}$ acts o
 <figure class="unit-photo"><img src="pics/fy6/lightning-dallas.webp" alt="A blue night sky and a thundercloud from which a branching lightning bolt runs sideways through the cloud and down to a mast on the ground."><figcaption>Lightning strikes a mast in Dallas. The potential difference between a thundercloud and the ground can be tens or hundreds of millions of volts. When charge is discharged across it, electric potential energy turns into light, sound and internal energy of the air, which is transferred to the surroundings as heat.</figcaption></figure>
 
 ### Electric potential energy
-The electric force is conservative like gravity: the work it does depends only on the initial and final points, not on the path. So a charge in a field has **potential energy** $E_\text{p}$, which depends on its position. When the field does positive work, the potential energy decreases by the same amount. When a charge is moved against the force of the field, the potential energy increases. The zero level of the potential energy is chosen freely, like the zero level of height: often it is the negative plate or an earthed point. Only the changes of the potential energy matter, and they do not depend on the choice of the zero level.
+In the field of charges at rest the electric force is conservative like gravity: the work it does depends only on the initial and final points, not on the path. So a charge in a field has **potential energy** $E_\text{p}$, which depends on its position. When the field does positive work, the potential energy decreases by the same amount. When a charge is moved against the force of the field, the potential energy increases. The zero level of the potential energy is chosen freely, like the zero level of height: often it is the negative plate or an earthed point. Only the changes of the potential energy matter, and they do not depend on the choice of the zero level.
 
 ```pysahdy
 Does the choice of the zero level affect how much work the field does when a charge moves from one point to another?
@@ -119,7 +119,7 @@ When a charge moves from point $A$ to point $B$, the electric force does the wor
 ```kaavat
 work done by an electric field :: W_{AB} = q(V_A - V_B) = qU_{AB}
 ```
-where $W_{AB}$ is the work ($\text{J}$) and $U_{AB} = V_A - V_B$ is the potential difference, or voltage, of the points ($\text{V}$). The work equals the decrease of the potential energy $E_{\text{p},A} - E_{\text{p},B}$, and it does not depend on the path. In a uniform field the voltage between the plates is $U = Ed$ (chapter *Uniform electric field*), so the field does the work $qU = qEd$ on a charge travelling from one plate to the other in the direction of the field.
+where $W_{AB}$ is the work ($\text{J}$) and $U_{AB} = V_A - V_B$ is the potential difference, or voltage, of the points ($\text{V}$). The work equals the decrease of the potential energy $E_{\text{p},A} - E_{\text{p},B}$, and it does not depend on the path. The change in potential energy is therefore $\Delta E_\text{p} = -W_{AB}$. In a uniform field the voltage between the plates is $U = Ed$ (chapter *Uniform electric field*), so the field does the work $qU = qEd$ on a charge travelling from one plate to the other in the direction of the field.
 
 ```pysahdy
 A charge of $2.0\,\text{nC}$ moves from a point at potential $90\,\text{V}$ to a point at potential $40\,\text{V}$. How much work does the electric force do?
@@ -178,7 +178,7 @@ When only the electric force does work, the sum of the kinetic energy and the po
 ```latex
 \frac{1}{2}mv^2 = |q|U
 ```
-where $m$ is the mass of the particle ($\text{kg}$), $v$ its speed ($\text{m/s}$) and $|q|$ the magnitude of the charge ($\text{C}$). Gravity is ignored: for example, the weight of a proton in the field of the figure is tens of billions of times smaller than the electric force. The unit of energy of particles, the electronvolt, is
+where $m$ is the mass of the particle ($\text{kg}$), $v$ its speed ($\text{m/s}$) and $|q|$ the magnitude of the charge ($\text{C}$). Here $U$ is the magnitude of the potential difference, a positive number, unlike the signed $U_{AB}$. The expression $\tfrac{1}{2}mv^2$ holds when the speed is much smaller than the speed of light. Gravity is ignored: for example, the weight of a proton in the field of the figure is tens of billions of times smaller than the electric force. The unit of energy of particles, the electronvolt, is
 ```latex
 1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}
 ```
@@ -238,9 +238,9 @@ Potential and potential energy are not the same thing. Potential is a property o
 Many also think that a longer acceleration distance gives a particle more energy. If the voltage between the plates stays the same, a larger plate separation makes the field weaker, $E = U : d$, and the work $qEd = qU$ is the same. What matters is the potential difference, not the distance. The distance affects only how long the acceleration takes.
 
 ## Summary
-- The electric force is conservative, so a charge in a field has potential energy $E_\text{p} = qV$. The work done by the field is the decrease of the potential energy.
+- In the field of charges at rest the electric force is conservative, so a charge in a field has potential energy $E_\text{p} = qV$. The work done by the field is the decrease of the potential energy.
 - Potential $V$ is potential energy per unit charge, $1\,\text{V} = 1\,\text{J/C}$. It is a property of a point in the field, and the potential difference of two points is the voltage between them.
 - In a uniform field the potential changes steadily, $V = Ex$, when the negative plate is the zero of potential and $x$ is the distance from it. The field points from a higher potential to a lower one. Equipotential surfaces are parallel to the plates, and the field lines are perpendicular to them.
-- When a charge travels through a potential difference $U$, the field does the work $qU$ regardless of the distance and the path. A particle that starts from rest gets the kinetic energy $\tfrac{1}{2}mv^2 = |q|U$.
+- When a charge moves from point $A$ to point $B$, the field does the work $W_{AB} = qU_{AB}$, where $U_{AB} = V_A - V_B$, regardless of the path, and $\Delta E_\text{p} = -W_{AB}$. When a particle starting from rest travels through an accelerating potential difference and no other force does work, its kinetic energy is $\tfrac{1}{2}mv^2 = |q|U$, where $U$ is the magnitude of the potential difference and $v$ is much smaller than the speed of light.
 - A positive charge starts moving toward a lower potential and a negative charge toward a higher one; the potential energy of each decreases.
 - The electronvolt is a unit of energy for particles: $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$.

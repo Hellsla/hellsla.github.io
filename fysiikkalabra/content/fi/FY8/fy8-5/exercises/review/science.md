@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2a9349ed748b4c9e
+CONTENT-HASH: f7951672c22b36e7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: the changes are `"exact": true` on L2-08 (10 electrons) and one sentence of the L1-07 model answer. Unchanged tasks stand on the earlier PASS.
-- L2-08: 1s, 2s and 2p hold 2 + 2 + 6 = 10 electrons, a count, so the exact check is right.
-- L1-07 model answer: the old sentence refuted a "blurring" option that the task does not have. The new one refutes measurement noise, which is the reason given in the wrong option about the exact place. The options and the solution now agree.
-- L1-07 physics: each point is one equally valid result, and the cloud is the distribution of the results, not a path or a broken electron. This is the probability interpretation the course uses.
-- L1-07 has exactly one correct option.
-- The expected counts (300, 960 and 4240) are not exact, which is right for expected values.
-- Hash read once, after the last change of the set.
+- Delta review: L2-04 limit recomputed 364,705 nm; a 365 nm photon has 3,397 eV < 3,40 eV, so rounding down and the added reason are right.
+- L3-04 series limit is the same 364,70 nm and is now given as 364 nm with its reason, the same number as in L2-04 (rule B 1028).
+- String task: wavelengths 1,6, 0,80 and 0,53 m have two figures like 0,80 m and 64 m/s; the unrounded 0,5333 m is used for 120 Hz. Frequencies 40, 80 and 120 Hz recomputed.
+- 2s task: 0,90 − 0,053 of 5000 = 4235; the inner part (r < 0,106 nm) lies in the region except for the thin gap from 0,096 nm, so "käytännössä kokonaan" holds.
+- L1-06 wording only. No answer or tolerance changed. Hash the same at start and end.

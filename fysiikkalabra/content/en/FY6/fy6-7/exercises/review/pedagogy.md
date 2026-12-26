@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c1774847a110016f
+CONTENT-HASH: 52bc2169a414b470
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/en/FY6/fy6-7/exercises/solutions.md:131 — "a price is obtained only by multiplying the energy by a price" explains a price by a price (pre-existing) — "a cost is obtained only by multiplying the energy by the price per kilowatt-hour."
+- exercises/solutions.md:131 (carried over) -- "a price is obtained only by multiplying the energy by a price" -- "a cost is obtained only by multiplying the energy by the price per kilowatt-hour."
 
 ## Checked
-- The changed sentence "a unit of energy" is correct and matches the price-option feedback of L1-06 ("a unit of energy, not of money").
-- Delta only: unchanged exercises not re-read.
+- Delta: two-figure current, graph-reading justification, order-of-magnitude limit and shortened limiting-data sentence are clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

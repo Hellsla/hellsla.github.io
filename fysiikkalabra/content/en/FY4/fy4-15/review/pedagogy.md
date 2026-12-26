@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cd6c1a5e3b105178
+CONTENT-HASH: 8e85730d2ef2706d
 
 ## Blocking
 (none)
@@ -8,7 +8,8 @@ CONTENT-HASH: cd6c1a5e3b105178
 (none)
 
 ## Checked
-- Delta: the hint's product is split between two math spans; the factors are unchanged.
-- The learning objective now says the power depends strongly on the wind speed; it no longer states the third-power law in advance.
-- The feedback for the 'eight times' option still repairs the error (speed is squared) and now ties it to one cubic metre of air, without revealing the third power.
-- Read the packet diff, the first question's feedback and the latest lesson.md wording changes in git; no captures, so the line breaks were not viewed.
+- Delta: "tens of megawatts or even over a hundred" follows from 235 kJ per cubic metre at hundreds of cubic metres per second, and agrees with the Imatra figure (192 MW) used in the inquiry.
+- The stop-question answer now states the condition (same flow rate and efficiency) that makes "twice the power" true; the question stays answerable.
+- The summary bullet now says when E = Pt applies (constant or average power); the wording is followable at this level.
+- Searched lesson.md, inquiry.json and exit-ticket.json for a remaining "hundreds of megawatts" claim: none found.
+- No captures opened: the changes are prose only.

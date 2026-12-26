@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: be09786ce44c0daa
+CONTENT-HASH: ee6c52d4f514bccc
 
 ## Blocking
 None.
 
 ## Polish
-1. content/fi/FY5/fy5-14/lesson.md:384 — the closed-pipe spacing is stated without its reason — "Toisesta päästä suljetussa putkessa soivat vain perustaajuuden parittomat monikerrat, joten väli on kaksi kertaa perustaajuus."
-2. content/fi/FY5/fy5-14/inquiry.json:212 (johtopaatos) — the prompt says before koe-2 is run that the two cases differ, part of prediction 2 — "Vertaa liikkuvan lähteen ja liikkuvan kuulijan taajuuksia samalla nopeudella. Ovatko ne samat? Perustele."
-3. lessons/FY5/fy5-14/figures.py:254 (spektri-tehtava) — the y-axis label "korkeus" reads as pitch in the task that asks for pitch — label it "voimakkuus" (alt text too; approved-figure rules apply).
+- content/fi/FY5/fy5-14/inquiry.json (koe-2) — puhelimella koe 2 ja sen johtopäätös ovat suljetussa Lisää tutkittavaa -laatikossa, vaikka ennuste 2 tarvitsee ne — lisää "core": true.
+- content/fi/FY5/fy5-14/exit-ticket.json:7 — kumpikaan lopetuskysymys ei koske Dopplerin ilmiötä — vaihda lämpötilakysymys ohiajavaa sireeniä koskevaan.
 
 ## Checked
-- Delta: the FFT paragraph now gives peak spacing = fundamental for a string or open pipe and twice it for a pipe closed at one end; correct and followable from the standing-wave prerequisite.
-- Removing "and the spacing of the peaks" from the third misconception avoids contradicting the closed-pipe case; the point (lowest, not strongest, peak) remains.
-- Theory example, FFT task feedback and self-assessment use string-like harmonic spectra; no contradiction with the new sentences.
-- No answer disclosed earlier than before; figures, inquiry sequence and workload unchanged.
+- Delta: "Joidenkin soittimien, kuten monien lyömäsoittimien, yläsävelet eivät ole harmonisia" on yksiselitteinen ja oikeaa suomea.
+- Virke sopii kappaleeseen: harmoninen sarja on määritelty juuri ennen sitä.

@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fceaef7a66eca0e9
+CONTENT-HASH: 270e7c3d8490c7c8
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-6/sim.js:146 — (carried over; sim.js unchanged) the velocity arrow is capped at 70 px, reached at about 2.1 m/s; the printed v is right — choose a scale that covers about 3.3 m/s.
 
 ## Checked
-- Delta only, with the git diff of inquiry.json since the last passed report; the rest stands on that report.
-- check-2 recomputed at 22°: tan = 0.4040 (answer 0.404, shown 0.40); mistakes sin 0.3746 and cos 0.9272 match their feedback; no 17° is left.
-- The page's own check function, run in Node: 0.40 and 0.404 accepted, 0.375 and 0.93 rejected (sin is 7.3 % off).
-- check-2 diagram: N 9.096 and F_μ 3.675 for G 9.81, sum zero; friction up the slope, components dashed.
-- exp-1 new text against sim.js: the point becomes a ring when sliding, F_μ falls from 8.60 N (26°) to 5.24 N (27°), and the start button shows the motion.
-- Option pictures a–d: one correct (G down, N perpendicular, friction up the slope); b, c and d each have the one error their feedback names; descriptions match.
-- lesson.md: "maan lepokitka työntää jalkaa eteenpäin" is right (the foot does not slip) and matches the theory paragraph above it; "yksikköineen" changes no physics.
-- Figures seen in a separate headless render of the built page's SVGs with plain letters instead of KaTeX; the whole page and the simulation were not run.
-- Hash the same at the start and the end.
+- delta, inquiry.json:275 (table head): the mass row is now said to be the block and the weights together; this is the mass that N = mg and μ = F/(mg) need, so the change removes an ambiguity in the data.
+- delta, inquiry.json:293 (Voimakuvio): the object is the block and the weights on it as one rectangle. The contact force between them is then internal and rightly not drawn; the diagram's G = N = 9.81 N is the whole 1.00 kg, F = F_μ = 3.5 N, net force zero, a = 0.
+- Recomputed: μ = 0.347, 0.357, 0.347, 0.352, mean 0.350; the stored answer 0.3504, the hints and the solution agree with the clarified mass.
+- Same meaning as the Finnish original. No other text, number or figure changed.

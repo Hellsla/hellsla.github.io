@@ -13,7 +13,7 @@ new p5((p) => {
   const CURC = [112, 72, 232], PAPERC = [246, 241, 230], ALU = [196, 204, 212], IRONC = [108, 117, 125], GRIDC = [227, 220, 203];
   const SC = 3.4, CX = 178, Y0 = 300;                      // scene: px per mm, axis x, transmitter plane y
   const GX0 = 418, GX1 = 572, GY0 = 300, GY1 = 92;         // graph plot area
-  let slZ, slR, lZ, lR, readout, labels = [], cacheR = null, lines = [];
+  let slZ, slR, lZ, lR, readout, labels = [], cacheR = null, lines = [], fieldErr = 0, arrows = [];
 
   function ke(k) {                                          // complete elliptic integrals K(k), E(k)
     let a = 1, b = Math.sqrt(1 - k * k), s = k * k / 2, w = 0.5;
@@ -34,12 +34,11 @@ new p5((p) => {
   // one field line around the wire at (R, 0): along each ray from the wire, the point where the flux equals lv
   function fieldLine(R, lv) {
     const pts = [];
-    for (let i = 0; i <= 96; i++) {
-      const ph = 2 * Math.PI * i / 96, c = Math.cos(ph), s = Math.sin(ph);
-      let lo = 0.6, hi = c >= 0 ? 70 : Math.min(70, R / -c);
-      if (phi1(R, R + lo * c, lo * s) < lv) continue;
-      if (phi1(R, R + hi * c, hi * s) > lv) { pts.push([R + hi * c, hi * s]); continue; }
-      for (let j = 0; j < 30; j++) { const m = (lo + hi) / 2; if (phi1(R, R + m * c, m * s) > lv) lo = m; else hi = m; }
+    for (let i = 0; i <= 192; i++) {
+      const ph = 2 * Math.PI * i / 192, c = Math.cos(ph), s = Math.sin(ph);
+      let lo = 0.6, hi = c >= 0 ? 1000 : Math.min(1000, R / -c);     // far enough that every line closes on its own flux
+      if (phi1(R, R + lo * c, lo * s) < lv || phi1(R, R + hi * c, hi * s) > lv) continue;
+      for (let j = 0; j < 36; j++) { const m = (lo + hi) / 2; if (phi1(R, R + m * c, m * s) > lv) lo = m; else hi = m; }
       pts.push([R + lo * c, lo * s]);
     }
     return pts;
@@ -48,6 +47,17 @@ new p5((p) => {
     if (cacheR === R) return;
     cacheR = R; lines = [];
     for (let k = 1; k <= 16; k++) lines.push({ lv: k * STEP, pts: fieldLine(R, k * STEP) });
+    fieldErr = 0;                                            // largest relative flux error of a point in the picture
+    for (const L of lines) for (const [r, z] of L.pts)
+      if (r * SC <= 188 && z <= 76 && z >= -12) fieldErr = Math.max(fieldErr, Math.abs(phi1(R, r, z) / L.lv - 1));
+    // direction arrowheads: where a line crosses the transmitter plane inside the winding (the field points up there),
+    // left out where it would be closer than 24 px to the previous one
+    arrows = [];
+    let last = 0;
+    for (const L of lines) {
+      const q = L.pts.find(([r, z]) => r < R && Math.abs(z) < 1e-9);
+      if (q && q[0] * SC >= 7 && q[0] * SC - last >= 24) { last = q[0] * SC; arrows.push({ r: q[0], lv: L.lv }); }
+    }
   }
 
   const state = () => {
@@ -84,7 +94,8 @@ new p5((p) => {
     ensureLines(s.R1);
     scene(s, fh);
     graph(s, fh);
-    window.simState = { z: s.z, R1: s.R1, R2: s.R2, N1: s.N1, N2: s.N2, f: s.f, I0: s.I0, phi0: s.phi0, e0: s.e0, osuus: s.osuus, lines: s.lines, labels };
+    window.simState = { z: s.z, R1: s.R1, R2: s.R2, N1: s.N1, N2: s.N2, f: s.f, I0: s.I0, phi0: s.phi0, e0: s.e0, osuus: s.osuus, lines: s.lines,
+      fieldErr, arrows: arrows.flatMap((a) => [1, -1].map((sg) => ({ x: CX + sg * a.r * SC, y: Y0 }))), labels };
   };
 
   // --- the pad, the phone, the coils and the field lines, side view in cross-section ---
@@ -116,9 +127,13 @@ new p5((p) => {
         for (const sg of [1, -1]) { p.beginShape(); for (const [r, z] of L.pts) p.vertex(CX + sg * r * SC, Y(z)); p.endShape(); }
       }
     }
+    // arrowheads on the lines: the field points up through the middle at this instant
+    p.noStroke();
+    for (const a of arrows) {
+      p.fill(...FIELDC, a.lv < phiRx ? 255 : 150);
+      for (const sg of [1, -1]) { const x = X(sg * a.r); p.triangle(x, Y0 - 5, x - 4.5, Y0 + 4, x + 4.5, Y0 + 4); }
+    }
     p.drawingContext.restore();
-    // upward arrowhead on the axis line: the field points up through the middle at this instant
-    p.noStroke(); p.fill(...FIELDC); p.triangle(CX, Y0 - 46, CX - 7, Y0 - 33, CX + 7, Y0 - 33);
     // transmitter coil: current into the page on the right (×), out of it on the left (•)
     wire(X(s.R1), Y0, true); wire(X(-s.R1), Y0, false);
     for (const wx of [X(R2), X(-R2)]) copper(wx, yr, 5.5);

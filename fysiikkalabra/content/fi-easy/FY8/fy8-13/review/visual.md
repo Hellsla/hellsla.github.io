@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e5724eecfe643b23
+CONTENT-HASH: 978b54c68e966f34
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: e5724eecfe643b23
 (none)
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built fi-easy page (details and choices opened; scratchpad snip-les13-fi-easy); no KaTeX errors, page width 390.
+- Delta (wording only). Own captures at 390 and 1280 px of the changed 1 Gy paragraph and the text around it (no overflow, no KaTeX errors).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

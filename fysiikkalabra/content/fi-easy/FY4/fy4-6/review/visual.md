@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fceaef7a66eca0e9
+CONTENT-HASH: 270e7c3d8490c7c8
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json exp-1 intro / sim graph — "piste muuttuu renkaaksi" relies on a very small difference at 390 px (solid dot versus small ring, both inside a dark circle) — also name the readout "laatikko liukuu", or enlarge the ring.
-- [Minor] sim boxes (untouched) — "Mallin oletukset ja selitys" sits above a separate "Mallin oletukset" — rename or merge.
+- [Minor] koe 1:n ratkaisu (inquiry.json) — "Kuvassa on rivi $m = 1{,}00\,\text{kg}$" on hämärä — "Kuva on piirretty taulukon riville $m = 1{,}00\,\text{kg}$."
+- [Minor] mittaustehtävän taulukko — pitkä otsikkosolu katkeaa 390 px:llä neljälle riville — lyhennä otsikoksi "$m$ (kg) yhteensä" ja selitä tekstissä, että massaan kuuluvat palikka ja punnukset.
 
 ## Checked
-- Delta, fresh captures: contact-1 (figures 13–16, the replaced "Valitse" pictures, at about 274 px), contact-2, contact-5.
-- stage-tutki-390-1 and -2 (new exp-1 intro), exp-exp-2-390-1 (ring while sliding, enlarged crop).
-- example-390-2 ("yksikköineen", layout intact), open-tarkista-1280-3 (22° solution and diagram).
-- The "lepokitka" walking answer was not opened on screen (collapsed; one word, judged from the diff). Wrong-answer feedback not captured.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: sim-390, figs 1, 8–12, 14–18, fig-row-1280 (before a later inquiry.json-only edit); after it, own 390 px captures of the new table header and voimakuvio solution (nothing clipped).

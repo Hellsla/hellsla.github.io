@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fff273831cb4ef69
+CONTENT-HASH: 883ce92defb72082
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- None.
 
 ## Checked
-- Delta: calorimetry theory sentence and example Periaate give the insulation condition first, then conservation of energy, then the heat equality; no step lost.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
-- Judged from the packet diff; captures not opened.
+- batch delta review: feedback wording; the added prompt to name a model assumption matches the criterion and model answer.

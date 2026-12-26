@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f37b2e4989310e9f
+CONTENT-HASH: a52372b9140f6ecf
 
 ## Blocking
 
 ## Polish
+- lesson.md:30 — the stop question gives equal flow but not equal efficiency; the answer (line 32) now states both — add "ja hyötysuhde on sama" to the question.
 
 ## Checked
-- Read: this packet, the word diff since the last pass (inquiry.json and lesson.md) and the lines around each change; the rest of the lesson was not reviewed again.
-- Hydropower hint: split over two formulas, same factors; 0.85·1000·12·9.81·8.0 W = 800.5 kW = the answer.
-- Goal, changed wording: power depends strongly on wind speed; true, and the lesson still teaches the cube with its conditions.
-- Retrieval feedback, changed wording: one cubic metre of air has the same mass in both winds, so the factor is 2² = 4; matches the question and refutes the option.
-- Worked example's check, changed wording: the larger (120 m) rotor has (120/82)² = 2.14 times the area; 2.14·1.02 = 2.18 MW, reference power 5.15 MW.
-- Hash f37b2e4989310e9f at start and end.
+- Read: this packet, the lesson.md diff, the prose around each change, and the matching power, flow and energy lines of inquiry.json and exit-ticket.json; the rest of the lesson was not reviewed again.
+- Energy of 1 m³ over 24 m: 1000·9.81·24 J = 235.4 kJ, matches 235 kJ.
+- Changed magnitude claim: at h = 24 m and η = 0.90, 200, 500 and 900 m³/s give 42, 106 and 191 MW, so "tens of MW or even over 100 MW" is right; it fits Imatra's 192 MW at about 900 m³/s in inquiry.json.
+- Stop answer: P = ηρQgh doubles with h only at equal Q and η; the condition is now stated and right.
+- Imatra/Tainionkoski: 24/7.8 = 3.08 and 192/62 = 3.10, so "about three times" holds.
+- Summary: E = Pt for constant or mean power is right and as the guardrails word it.
+- Hash a52372b9140f6ecf at start and end.

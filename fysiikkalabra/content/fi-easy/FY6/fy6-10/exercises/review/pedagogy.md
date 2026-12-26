@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4880eba7c2053960
+CONTENT-HASH: 7c77b58fa1142c67
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- 'suuruudeltaan' and 'itseisarvoltaan' wording is correct; L2-10 reading instruction is unambiguous; solution steps are followable.
+- Delta: test charge wording where changed, graph reading, rounding and the two-sphere principle are consistent and followable.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

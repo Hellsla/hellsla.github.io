@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2d9bbfb503f9187c
+CONTENT-HASH: d7532108a399365e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md "I = P/A": P and A are not named, which an S2 reader needs; add "(P on teho ja A pinta-ala)".
+- [Minor] content/fi-easy/FY8/fy8-1/lesson.md — "Kaavassa $P$ on teho ja $A$ on pinta-ala." comes two sentences after the formula — move it right after the sentence with $I = P/A$.
 
 ## Checked
-- batch delta review: sim-390, fig-1..5-390, fig-row-1280, theory-1280-1, stage-selita-390-1, text diff.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: fig-1 to fig-5 and sim at 390 px, fig-row at 1280 px, stage-selita-390-1 (changed sentence on P and A): renders, nothing clipped, labels legible.

@@ -210,5 +210,11 @@
   "expected": 1,
   "tol": 0,
   "note": "the speed select changes only the arcs' pace; the readings stay"
+ },
+ {
+  "expr": "(async () => { const W=(ms)=>new Promise(r=>setTimeout(r,ms)); const b=((t)=>[...document.querySelectorAll('#sim-root button')].find(b=>b.textContent===t))('Tauko'); if (!b) return 0; b.click(); await W(200); const a=window.simState.phase; await W(500); const stopped=window.simState.phase===a && b.textContent==='Käynnistä'; b.click(); await W(400); return stopped && window.simState.phase!==a && b.textContent==='Tauko' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Tauko stops the arcs and Käynnistä resumes it (WCAG 2.2.2)"
  }
 ]

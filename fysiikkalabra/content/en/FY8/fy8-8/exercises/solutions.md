@@ -377,7 +377,7 @@ The photon of lower energy is emitted first and the photon of higher energy take
 
 **Substitution:** $E_\text{X} = E_1 + E_\gamma = 1332.5\,\text{keV} + 826.1\,\text{keV} = 2158.6\,\text{keV}$. In the level diagram the ground state is at the bottom, above it is the level $1332.5\,\text{keV}$ and at the top level X, $2158.6\,\text{keV}$. The arrows are X $\to$ lowest excited level ($826.1\,\text{keV}$) and lowest excited level $\to$ ground state ($1332.5\,\text{keV}$).
 
-**Answer:** $2159\,\text{keV}$ or $2.159\,\text{MeV}$ above the ground state, four significant figures; the given energies $1332.5$ and $826.1\,\text{keV}$ have five and four figures, so the more exact $2158.6\,\text{keV}$ is just as correct.
+**Answer:** $2158.6\,\text{keV}$ or about $2.159\,\text{MeV}$ above the ground state; the sum is given to one decimal place, like the given energies.
 
 **Reasonableness:** Level X is above the lowest excited level, as it should be. It is also below the top level from which the strong peaks start: $$
 \begin{aligned}
@@ -439,6 +439,6 @@ $$ and $$
 \end{aligned}
 $$
 
-**Answer:** $0.495\,\text{pm}$, three significant figures, the default precision of a final result. The levels are $1332.5$, $2158.6$ and $2505.7\,\text{keV}$ above the ground state, and the energy of the direct transition is $2505.7\,\text{keV}$.
+**Answer:** $0.495\,\text{pm}$, three significant figures. The energy levels are given to at least four figures, so three figures are reliable. The levels are $1332.5$, $2158.6$ and $2505.7\,\text{keV}$ above the ground state, and the energy of the direct transition is $2505.7\,\text{keV}$.
 
 **Reasonableness:** The energy of the direct transition is greater than either strong peak ($1332.5\,\text{keV}$ and $1173.2\,\text{keV}$), so the wavelength has to be shorter than theirs, $0.93\,\text{pm}$ and $1.06\,\text{pm}$. The result $0.495\,\text{pm}$ is shorter. Also $347.1 + 826.1 = 1173.2$, so the two routes from level C to level A give the same energy.

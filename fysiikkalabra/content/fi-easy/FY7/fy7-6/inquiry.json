@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "Putoamisaika on kaikissa putkissa sama, koska magneetti ei vedä kuparia eikä alumiinia puoleensa.",
-          "feedback": "Mallin arvot kumoavat tämän. Muoviputkessa putoamisaika on $0{,}45\\,\\text{s}$, alumiiniputkessa $4{,}24\\,\\text{s}$ ja kupariputkessa $6{,}68\\,\\text{s}$. Magneetti ei vedä metallia puoleensa. Liikkuva magneetti kuitenkin muuttaa putken poikkileikkauksen läpi kulkevaa vuota, ja seinään syntyvät pyörrevirrat jarruttavat sitä."
+          "feedback": "Mallissa käy toisin. Muoviputkessa putoamisaika on $0{,}45\\,\\text{s}$, alumiiniputkessa $4{,}24\\,\\text{s}$ ja kupariputkessa $6{,}68\\,\\text{s}$. Magneetti ei vedä metallia puoleensa. Liikkuva magneetti kuitenkin muuttaa putken poikkileikkauksen läpi kulkevaa vuota, ja seinään syntyvät pyörrevirrat jarruttavat sitä."
         },
         {
           "text": "Metalliputkissa magneetti putoaa hitaammin kuin muoviputkessa, ja kupariputkessa hitaimmin.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: muoviputkessa $0{,}45\\,\\text{s}$, alumiiniputkessa $4{,}24\\,\\text{s}$ ja kupariputkessa $6{,}68\\,\\text{s}$. Metalliputkien seinään syntyy pyörrevirtoja, jotka jarruttavat magneettia. Kupari johtaa sähköä paremmin, joten siinä virrat ja jarrutus ovat suurempia."
+          "feedback": "Mallissa käy juuri näin: muoviputkessa $0{,}45\\,\\text{s}$, alumiiniputkessa $4{,}24\\,\\text{s}$ ja kupariputkessa $6{,}68\\,\\text{s}$. Metalliputkien seinään syntyy pyörrevirtoja, jotka jarruttavat magneettia. Kupari johtaa sähköä paremmin, joten siinä virrat ja jarrutus ovat suurempia."
         },
         {
           "text": "Metalliputkissa magneetti putoaa hitaammin kuin muoviputkessa, ja alumiiniputkessa hitaimmin, koska alumiini on kevyempää.",
-          "feedback": "Mallin arvot kumoavat tämän. Alumiiniputkessa putoamisaika on $4{,}24\\,\\text{s}$ ja kupariputkessa pidempi, $6{,}68\\,\\text{s}$. Putken massa ei jarruta magneettia, vaan seinään syntyvät pyörrevirrat. Kupari johtaa sähköä paremmin, joten siinä virrat ja jarrutus ovat suurempia."
+          "feedback": "Mallissa käy toisin. Alumiiniputkessa putoamisaika on $4{,}24\\,\\text{s}$ ja kupariputkessa pidempi, $6{,}68\\,\\text{s}$. Putken massa ei jarruta magneettia, vaan seinään syntyvät pyörrevirrat. Kupari johtaa sähköä paremmin, joten siinä virrat ja jarrutus ovat suurempia."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "Se ei juuri muutu, koska putkessa on yhä lähes yhtä paljon kuparia.",
-          "feedback": "Mallin arvot kumoavat tämän. Ehjässä kupariputkessa putoamisaika on $6{,}68\\,\\text{s}$ ja rakoputkessa vain $0{,}82\\,\\text{s}$. Pyörrevirrat kiertävät putken ympäri, ja rako katkaisee niiden radan. Ratkaisevaa ei ole kuparin määrä. Ratkaisevaa on, voiko virta kiertää suljetun silmukan."
+          "feedback": "Mallissa käy toisin. Ehjässä kupariputkessa putoamisaika on $6{,}68\\,\\text{s}$ ja rakoputkessa vain $0{,}82\\,\\text{s}$. Pyörrevirrat kiertävät putken ympäri, ja rako katkaisee niiden radan. Ratkaisevaa ei ole kuparin määrä. Ratkaisevaa on, voiko virta kiertää suljetun silmukan."
         },
         {
           "text": "Se lyhenee paljon, koska rako katkaisee putken ympäri kiertävät virrat.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Putoamisaika lyhenee $6{,}68\\,\\text{s}$:sta $0{,}82\\,\\text{s}$:iin. Se on kuitenkin yhä noin kaksinkertainen muoviputken aikaan $0{,}45\\,\\text{s}$ verrattuna, koska pienemmät pyörrevirrat kiertävät yhä seinässä raon ympäri. Pyörrevirta tarvitsee suljetun silmukan. Samasta syystä muuntajan rautasydän kootaan eristetyistä levyistä."
+          "feedback": "Mallissa käy juuri näin. Putoamisaika lyhenee $6{,}68\\,\\text{s}$:sta $0{,}82\\,\\text{s}$:iin. Se on kuitenkin yhä noin kaksinkertainen muoviputken aikaan $0{,}45\\,\\text{s}$ verrattuna, koska pienemmät pyörrevirrat kiertävät yhä raon ympärillä olevassa seinässä. Pyörrevirta tarvitsee suljetun silmukan. Samasta syystä muuntajan rautasydän kootaan eristetyistä levyistä."
         },
         {
           "text": "Se pitenee, koska raon reunoihin syntyy lisää virtoja, jotka jarruttavat magneettia.",
-          "feedback": "Mallin arvot kumoavat tämän. Putoamisaika lyhenee $6{,}68\\,\\text{s}$:sta $0{,}82\\,\\text{s}$:iin. Raon reunoilla kiertää vain pieniä virtoja. Putken ympäri kiertävä suuri pyörrevirta katkeaa, koska virta ei pääse raon yli."
+          "feedback": "Mallissa käy toisin. Putoamisaika lyhenee $6{,}68\\,\\text{s}$:sta $0{,}82\\,\\text{s}$:iin. Raon reunoilla kiertää vain pieniä virtoja. Putken ympäri kiertävä suuri pyörrevirta katkeaa, koska virta ei pääse raon yli."
         }
       ]
     },
@@ -100,7 +100,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Pudota kappale metrin pituiseen pystysuoraan putkeen. Vaihda putken materiaalia ja kappaletta. Vertaa putoamisaikoja, kuvaajaa ja energiapylväitä.",
-      "howto": "Valitse putki ja kappale ja paina *Pudota*. Vasemmalla näet putken pituussuunnassa leikattuna. Kun magneetti putoaa metalliputkessa, sen ala- ja yläpuolella näkyy violetteja pyörrevirtarenkaita. Renkaan paksuus kuvaa jarruttavan voiman suuruutta. Raollisessa putkessa pyörrevirrat näkyvät pieninä silmukoina, eivät renkaina. Myös silmukoiden viiva paksunee, kun jarruttava voima kasvaa. Punaiset nuolet ovat paino $\\overline{G}$ ja jarruttava voima $\\overline{F}_\\text{j}$ samassa mittakaavassa. Kuvaajassa on pudonnut matka $y$ ajan $t$ funktiona. Kunkin putken viimeisin magneetin pudotus jää kuvaajaan näkyviin. Energiapylväät näyttävät kolme energiaa: potentiaalienergian vähenemisen $\\Delta E_\\text{p}$, liike-energian $E_\\text{k}$ ja putken sisäenergiaksi muuttuneen energian $Q$. Kirjaa mittaus vasta, kun lukemissa lukee, että kappale on pudonnut putken läpi.",
+      "howto": "Valitse putki ja kappale ja paina *Pudota*. Vasemmalla näet putken pituussuunnassa leikattuna. Kun magneetti putoaa metalliputkessa, sen ala- ja yläpuolella näkyy violetteja pyörrevirtarenkaita. Renkaan paksuus kuvaa jarruttavan voiman suuruutta. Raollisessa putkessa pyörrevirrat näkyvät pieninä silmukoina, eivät renkaina. Myös silmukoiden viiva paksunee, kun jarruttava voima kasvaa. Punaiset nuolet ovat paino $\\overline{G}$ ja jarruttava voima $\\overline{F}_\\text{j}$ samassa mittakaavassa. Kuvaajassa on pudonnut matka $y$ ajan $t$ funktiona. Kunkin putken viimeisin magneetin pudotus jää kuvaajaan näkyviin. Energiapylväät näyttävät kolme energiaa: potentiaalienergian vähenemisen $\\Delta E_\\text{p}$, liike-energian $E_\\text{k}$ ja putken sisäenergiaksi muuttuneen energian $Q$. Kirjaa tulos vasta, kun lukemissa lukee, että kappale on pudonnut putken läpi.",
       "model": "Magneetin massa on $20\\,\\text{g}$ ja putken pituus $1{,}00\\,\\text{m}$. Magneetti lähtee levosta putken yläpäästä. Aika mitataan, kunnes magneetti on pudonnut putken pituuden verran. Kuvan magneetti ei ole mittakaavassa. Mallissa ei ole ilmanvastusta eikä kitkaa seinää vasten, eikä putken päiden vaikutusta oteta huomioon. Metalliputkessa jarruttava voima on mallissa verrannollinen vauhtiin: $F_\\text{j} = k v$. Kerroin $k$ on valittu niin, että kupariputkessa magneetin tasainen loppuvauhti on $0{,}15\\,\\text{m/s}$. Tämä on samaa suuruusluokkaa kuin koulun pudotuskokeissa. Alumiinin sähkönjohtavuus on noin $63\\,\\%$ kuparin johtavuudesta, joten alumiiniputken $k$ on $0{,}63$-kertainen. Rakoputkessa mallin $k$ on arviolta kymmenesosa ehjän kupariputken arvosta. Muoviputki ja magnetoimaton teräskappale eivät jarrutu. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Magneettiin vaikuttavat paino $G = mg$ alaspäin ja jarruttava voima $F_\\text{j} = k v$ ylöspäin. Kun vauhti kasvaa, jarruttava voima kasvaa. Lopulta se on yhtä suuri kuin paino. Silloin magneetti putoaa tasaisella loppuvauhdilla\n\n$$v_\\text{t} = \\frac{mg}{k}$$\n\nEnergiat lasketaan pudonneesta matkasta $y$ ja vauhdista $v$. Potentiaalienergian väheneminen on $\\Delta E_\\text{p} = m g y$ ja liike-energia on $E_\\text{k} = \\tfrac{1}{2} m v^2$. Putken sisäenergiaksi muuttunut energia on $Q = \\Delta E_\\text{p} - E_\\text{k}$. Muoviputkessa kappale putoaa vapaasti: $y = \\tfrac{1}{2} g t^2$ ja $v = g t$."
     },

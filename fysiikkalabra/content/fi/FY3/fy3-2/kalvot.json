@@ -192,11 +192,11 @@
    ],
    "right": [
     {
-     "p": "Putoava paino pyörittää siipipyörää. Vesi lämpenee, vaikka sitä ei lämmitetä.",
+     "p": "Putoava punnus pyörittää siipipyörää. Vesi lämpenee, vaikka sitä ei lämmitetä.",
      "f": false
     },
     {
-     "p": "Painon tekemä **työ** kasvattaa veden **sisäenergiaa**.",
+     "p": "Punnuksen painon tekemä **työ** kasvattaa veden **sisäenergiaa**.",
      "f": "g1"
     },
     {

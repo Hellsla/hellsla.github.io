@@ -1,14 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 067271016e2d6a0d
+CONTENT-HASH: 07113ef43fc4d79d
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: figures at 390 px, fig-row-1280, error-analysis feedback opened at 390 px; other inquiry wording from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+- batch delta review: worked-example Reasonableness step with the new parenthesis rendered at 390; fig-1..5-390, fig-row-1280.

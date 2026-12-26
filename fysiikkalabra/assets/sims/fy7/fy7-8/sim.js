@@ -209,7 +209,9 @@ new p5((p) => {
     // under the ground line: the generator side and town side voltages and the line current
     lab(`$${UG}\\,\\text{kV}$`, 120, yl, 'c', fh, INKC);
     lab(`$I = ${tx(s.I, 0)}\\,\\text{A}$`, 300, yl, 'c', fh, s.mahdoton ? HOT : INKC);
-    lab(`$${UG}\\,\\text{kV}$`, 480, yl, 'c', fh, INKC);
+    // the town transformer's ratio is fixed, so the line's voltage drop R I shows on the town side too
+    const Ut = s.mahdoton ? 0 : UG * (1 - s.R * s.I / (s.U * 1e3));
+    lab(`$${tx(Ut, Ut < UG - 0.05 ? 1 : 0)}\\,\\text{kV}$`, 480, yl, 'c', fh, INKC);
   }
 
   function trafo(x, y) {
@@ -264,14 +266,14 @@ new p5((p) => {
     // the sent power P as a dashed outline behind the delivered bar
     p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 4]); p.rect(xb, ya - 3, s.P * sc, bh + 6, 2); p.drawingContext.setLineDash([]);
     lab(s.mahdoton ? '$0\\,\\text{MW}$' : `$${mw(s.perille)}\\,\\text{MW}$`, xb + Math.max(wa, s.P * sc) + 8, ya + bh * 0.5 + fh * 0.35, 'l', fh, INKC);
-    lab(s.mahdoton ? '$P_\\text{h} > P$' : `$${mw(s.Ph)}\\,\\text{MW}$`, xb + Math.min(wb, wmax) + 8, yb + bh * 0.5 + fh * 0.35, 'l', fh, s.mahdoton ? HOT : INKC);
+    lab(s.mahdoton ? '$P_\\text{h} \\ge P$' : `$${mw(s.Ph)}\\,\\text{MW}$`, xb + Math.min(wb, wmax) + 8, yb + bh * 0.5 + fh * 0.35, 'l', fh, s.mahdoton ? HOT : INKC);
   }
 
   // every canvas text: drawn and its ink box pushed to simState.labels (canvas coordinates)
   function lab(str, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const w = p.textWidth(str), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
-    p.noStroke(); p.fill(...(col || INKC)); p.text(str, x0, y);
+    p.noStroke(); p.fill(...(col === HEATC ? [184, 71, 0] : col || INKC)); p.text(str, x0, y);   // orange as text only: #b84700, 4,5:1 on light (B 1032)
     labels.push({ s: str, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
   }
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (e) { return '{,}'; } })();

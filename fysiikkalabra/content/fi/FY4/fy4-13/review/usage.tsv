@@ -9,3 +9,26 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-18T14:00Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	683804	22	6240	594909	82633	89607	11	74	13		0.6570	transcript	56b4c413164d
 2026-12-18T14:00Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	798635	24	6093	715751	76767	83887	12	75	14		0.6489	transcript	552826ff25cd
 2026-12-18T14:00Z	fy4-13	FY4	orchestrator	orchestrate	claude-fable-5-2		session	1	37542803	234	142466	36978805	421298	496618	120	14409	187		24.7963	transcript	8d38a3bbaccb
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	463096	12	5262	366764	91058	98002	6	48	21		0.3536	transcript	d5bc61d60bac
+2026-12-26T02:36Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-6		full	1	875090	16	9855	742417	122802	129805	8	124	23		0.9597	transcript	06d15391e6a6
+2026-12-26T02:36Z	fy4-13	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6				358166	18	3612	292492	62044	66197	8	515	13		0.2498	transcript	9404447c6a22
+2026-12-26T02:36Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-6		full	1	666655	12	7830	524459	134354	141412	6	80	12		0.9333	transcript	e3720db2c4be
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				603504	16	8362	489386	105740	112683	8	4063	19		0.4459	transcript	b556fb05ac01
+2026-12-26T02:36Z	fy4-13	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6				471899	20	4120	401284	66475	70966	9	522	18		0.2877	transcript	a0f71cd8fb81
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				249448	16	2587	196823	50022	56825	7	335	7		0.1903	transcript	27084589b937
+2026-12-26T02:36Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-6				1192976	20	10246	1046727	135983	143063	10	4198	20		1.0943	transcript	a0f722ec5634
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				881716	24	9113	764028	108551	115440	11	4070	23		0.5154	transcript	4e8bbdc12c95
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				684496	20	5928	583093	95455	102252	9	4048	21		0.4146	transcript	9fce94d94ce8
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				205558	10	1896	154834	48818	55584	5	327	6		0.1720	transcript	e535122365c3
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	641653	16	6026	522412	113199	120092	8	61	19		0.4478	transcript	8d77f94bba8f
+2026-12-26T02:36Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-6				233553	10	2508	178792	52243	59205	5	338	6		0.3472	transcript	54a8db599c45
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	547124	18	7198	435802	104106	110993	8	64	19		0.4194	transcript	ed2c91c3f674
+2026-12-26T02:36Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-6				1467707	24	12532	1317030	138121	145158	12	4221	24		1.2047	transcript	e74ad5cdf217
+2026-12-26T02:36Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-6				515106	10	7160	381155	126781	133828	5	4062	15		0.8534	transcript	a8e4a611f9ff
+2026-12-26T02:36Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-6				237501	10	2902	183064	51525	58449	5	337	8		0.3523	transcript	184b4bd9d6f0
+2026-12-26T02:36Z	fy4-13	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6		batch/7	1	217594	4	2461	190880	24249	24390	13	130	63		0.1234	transcript	5d4ae49bfc5b
+2026-12-26T02:36Z	fy4-13	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/17	1	34185	1	83	24393	9708	9925	6	7829	9		0.0300	transcript	b872859ce48f
+2026-12-26T02:36Z	fy4-13	FY4	science-reviewer	review	claude-opus-5-6		full	1	922818	16	10116	779615	133071	140127	8	167	18		1.0237	transcript	ca72d4b7f169
+2026-12-26T02:36Z	fy4-13	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6				584786	26	4433	514267	66060	70029	12	555	16		0.3124	transcript	65b4ab19fcc7
+2026-12-26T02:36Z	fy4-13	FY4	pedagogy-reviewer	review	claude-sonnet-5-6				401247	16	3640	306303	91288	98127	7	345	13		0.3259	transcript	824b2de7c251
+2026-12-26T02:36Z	fy4-13	FY4	orchestrator	orchestrate	claude-sonnet-5-6		session		250525286	1967	588105	247021784	2913430	363706	982	64715	1139		66.9431	transcript	696628bd860e

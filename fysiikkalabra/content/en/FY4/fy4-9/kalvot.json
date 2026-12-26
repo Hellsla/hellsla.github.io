@@ -207,7 +207,7 @@
      "f": false
     },
     {
-     "p": "The **average force** would give the same impulse in the same time. Its magnitude:"
+     "p": "The **average net force** would give the same impulse in the same time. Its magnitude:"
     },
     {
      "math": "F_\\text{avg} = \\frac{|\\Delta p|}{\\Delta t}",

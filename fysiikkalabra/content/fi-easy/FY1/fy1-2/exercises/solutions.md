@@ -172,7 +172,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 **Periaate:** Kuva on mittakaavassa, joten kilometrit muuttuvat kuvapisteiksi, kun ne jaetaan Kuun halkaisijalla. Suhde $N$ on kuvapisteiden määrä jaettuna yhden näytön leveydellä.
 **Kaava:** $$\begin{aligned} N &= \dfrac{a}{D}\cdot\dfrac{1\,\text{px}}{W} \end{aligned}$$
 **Muunnokset:** Matka kilometreinä: $a = 30{,}07\,\text{AU} = 30{,}07\cdot 1{,}496\cdot10^{8}\,\text{km} = 4{,}498\cdot10^{9}\,\text{km}$. Jokainen $3474\,\text{km}$ on yksi kuvapiste, joten kuvapisteitä on $$\begin{aligned} &4{,}498\cdot10^{9}\,\text{km} : 3474\,\text{km} \\ &= 1{,}295\cdot10^{6} \end{aligned}$$.
-**Sijoitus:** $N = \dfrac{1{,}295\cdot10^{6}\,\text{px}}{1920\,\text{px}} = 674{,}4$
+**Sijoitus:** $N = \dfrac{1{,}2949\cdot10^{6}\,\text{px}}{1920\,\text{px}} = 674{,}4$
 **Vastaus:** noin $674{,}4$-kertainen eli $674{,}4$ näytön leveyttä, neljä merkitsevää numeroa kuten tiedoissa $30{,}07\,\text{AU}$, $1{,}496\cdot10^{8}\,\text{km}$ ja $3474\,\text{km}$; näytön leveys $1920\,\text{px}$ on tarkka luku eikä rajoita.
 **Järkevyys:** Neptunus on noin 1,3 miljoonan kuvapisteen päässä. Luku 1,3 miljoonaa jaettuna kahdella tuhannella on noin 650. Tulos on samaa suuruusluokkaa. Matkaa ei siis näe kuvassa yhdellä vilkaisulla. Sitä täytyy vierittää satojen näytönleveyksien verran.
 
@@ -292,7 +292,7 @@ $$\begin{aligned}
 
 **Arvio päässä.** $c \approx 3\cdot10^{8}\,\text{m/s}$ ja $f \approx 3\cdot10^{9}\,\text{1/s}$ antavat $s \approx 10^{-1}\,\text{m}$.
 
-**Tarkempi lasku.** $t = \tfrac{1}{f} = 3{,}125\cdot10^{-10}\,\text{s}$ ja $s = \dfrac{2{,}998\cdot10^{8}\,\text{m/s}}{3{,}2\cdot10^{9}\,\text{1/s}}$, eli $s = 0{,}0937\,\text{m}$, siis $9{,}4\cdot10^{-2}\,\text{m}$. Kerroin 9,4 on yli 3, joten suuruusluokka on $10^{-1}\,\text{m}$.
+**Tarkempi lasku.** Suuruusluokan raja on noin 3 (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). $t = \tfrac{1}{f} = 3{,}125\cdot10^{-10}\,\text{s}$ ja $s = \dfrac{2{,}998\cdot10^{8}\,\text{m/s}}{3{,}2\cdot10^{9}\,\text{1/s}}$, eli $s = 0{,}0937\,\text{m}$, siis $9{,}4\cdot10^{-2}\,\text{m}$. Kerroin 9,4 on yli 3, joten suuruusluokka on $10^{-1}\,\text{m}$.
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 

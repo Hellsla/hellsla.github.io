@@ -107,7 +107,7 @@ Aineen taitekerroin on valon nopeuden suhde tyhjiössä ja aineessa:
 ```kaavat
 taitekerroin sähkömagneettiselle aaltoliikkeelle (valolle) :: n = \frac{c}{v}
 ```
-missä $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$ on valon nopeus tyhjiössä ja $v$ valon nopeus aineessa (m/s). Taitekerroin on yksikötön. Näkyvälle valolle läpinäkyvissä aineissa se on aina suurempi kuin $1$.
+missä $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$ on valon nopeus tyhjiössä ja $v$ valon nopeus aineessa (m/s). Tarkasti sanottuna $v$ on aallon vaihenopeus eli nopeus, jolla aallon harjat etenevät. Taitekerroin on yksikötön. Näkyvälle valolle läpinäkyvissä aineissa se on aina suurempi kuin $1$.
 
 ```pysahdy
 Valon nopeus tyhjiössä on $3{,}00 \cdot 10^{8}\,\text{m/s}$. Timantin taitekerroin on $2{,}42$. Kuinka nopeasti valo etenee timantissa?

@@ -119,7 +119,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{J}$",
-          "feedback": "Correct: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, so $E = Dm = 420\\,\\text{J}$. The factor 4.2 is above $3$, so the order of magnitude is $10^{3}\\,\\text{J}$.",
+          "feedback": "Correct: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, so $E = Dm = 420\\,\\text{J}$. The factor 4.2 is above about $3$ ($\\sqrt{10} \\approx 3.2$), so the order of magnitude is $10^{3}\\,\\text{J}$.",
           "correct": true
         },
         {

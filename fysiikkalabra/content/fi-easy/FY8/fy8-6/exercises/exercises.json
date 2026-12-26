@@ -58,26 +58,26 @@
       "kind": [
         "concept"
       ],
-      "answer": "Fotoni voi syntyä vasta, kun elektronin saama energia $eU$ on likimain fotonin energian $hf$ suuruinen.",
+      "answer": "Fotoneja syntyy paljon vasta, kun elektronin saama energia $eU$ on likimain fotonin energian $hf$ suuruinen.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
           "text": "Valo syntyy lämpenemisestä: LED alkaa hehkua vasta, kun jännite $U$ on lämmittänyt puolijohteen tarpeeksi kuumaksi.",
-          "feedback": "Lämpeneminen ei ole syy. LEDin valo ei ole kuuman kappaleen hehkua. Valo syntyy, kun elektroni putoaa johtavuusvyöltä valenssivyön aukkoon ja antaa energiansa fotonina. Fotoni voi syntyä vasta, kun elektronin energia $eU$ riittää."
+          "feedback": "Lämpeneminen ei ole syy. LEDin valo ei ole kuuman kappaleen hehkua. Valo syntyy, kun elektroni putoaa johtavuusvyöltä valenssivyön aukkoon ja antaa energiansa fotonina. Fotoneja syntyy paljon vasta, kun elektronin energia $eU$ riittää."
         },
         {
           "text": "Fotoneja syntyy jo pienellä jännitteellä $U$, mutta ne ovat infrapunaa. Kun jännite kasvaa, niiden taajuus nousee ja valo muuttuu punaiseksi.",
           "feedback": "Tämä on yleinen virhekäsitys. Fotonin energian määrää puolijohteen energia-aukko, ei jännite. Siksi saman LEDin valon väri ei muutu, vaikka jännitettä muutetaan. Kun jännite on kynnyksen yli ja sitä kasvatetaan, virta kasvaa ja fotoneja syntyy enemmän."
         },
         {
-          "text": "Fotoni voi syntyä vasta, kun elektronin saama energia $eU$ on likimain fotonin energian $hf$ suuruinen.",
+          "text": "Fotoneja syntyy paljon vasta, kun elektronin saama energia $eU$ on likimain fotonin energian $hf$ suuruinen.",
           "correct": true,
-          "feedback": "Oikein. Yhden fotonin energia on likimain $hf$, ja se tulee yhdeltä elektronilta. Jos energia $eU$ on pienempi, fotonia ei synny. Kynnysjännitteellä $eU_\\text{k} \\approx hf$. Sen jälkeen virta ja valon määrä kasvavat jyrkästi."
+          "feedback": "Oikein. Yhden fotonin energia on likimain $hf$, ja se tulee yhdeltä elektronilta. Jos energia $eU$ on selvästi pienempi, fotoneja syntyy hyvin vähän. Kynnysjännitteellä $eU_\\text{k} \\approx hf$. Sen jälkeen virta ja valon määrä kasvavat jyrkästi."
         },
         {
           "text": "Fotoneja syntyy jo pienellä jännitteellä $U$, mutta LEDin kuori imee ne itseensä, kunnes virta on tarpeeksi suuri.",
-          "feedback": "Kuori ei imi valoa tällä tavalla. Kynnysjännitettä pienemmällä jännitteellä elektronit eivät saa tarpeeksi energiaa, joten fotoneja ei synny lainkaan. Kynnysjännite on ehto fotonin syntymiselle. Se ei ole kuoren ominaisuus."
+          "feedback": "Kuori ei imi valoa tällä tavalla. Jos jännite on selvästi kynnysjännitettä pienempi, elektronit eivät saa tarpeeksi energiaa. Silloin fotoneja ei juuri synny. Kynnysjännite on ehto fotonin syntymiselle. Se ei ole kuoren ominaisuus."
         }
       ]
     },
@@ -103,7 +103,7 @@
     {
       "id": "fy8-6-L2-01",
       "level": 2,
-      "text": "Sinisen LEDin spektrin huippu on aallonpituudella $470\\,\\text{nm}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Arvioi, kuinka suuri jännite LEDiin on vähintään kytkettävä, jotta se alkaa säteillä. Anna vastaus voltteina.",
+      "text": "Sinisen LEDin spektrin huippu on aallonpituudella $470\\,\\text{nm}$. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Arvioi LEDin kynnysjännite mallilla $eU_\\text{k} = \\tfrac{hc}{\\lambda}$. Anna vastaus voltteina.",
       "answer": 2.64,
       "unit": "V",
       "tolerance": 0.02
@@ -299,7 +299,7 @@
     {
       "id": "fy8-6-L2-08",
       "level": 2,
-      "text": "Ryhmä mittasi viiden eri värisen LEDin kynnysjännitteet $U_\\text{k}$. Ryhmä laski valon taajuudet $f$ LEDien huippuaallonpituuksista (taulukko, esimerkkiaineisto). Jännitteiden mittausepävarmuus on $\\pm 0{,}05\\,\\text{V}$.\n\nPisteisiin $(f, U_\\text{k})$ sovitetun suoran kulmakerroin on $k = 3{,}98 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$. Kulmakertoimen epävarmuus on $\\Delta k = 0{,}21 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$. Suora leikkaa pystyakselin kohdassa $-0{,}07\\,\\text{V}$.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja Planckin vakion hyväksyttyä arvoa $6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$.\n\nMikä johtopäätös aineistosta on perusteltu?",
+      "text": "Ryhmä mittasi viiden erivärisen LEDin kynnysjännitteet $U_\\text{k}$. Ryhmä laski valon taajuudet $f$ LEDien huippuaallonpituuksista (taulukko, esimerkkiaineisto). Jännitteiden mittausepävarmuus on $\\pm 0{,}05\\,\\text{V}$.\n\nPisteisiin $(f, U_\\text{k})$ sovitetun suoran kulmakerroin on $k = 3{,}98 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$. Kulmakertoimen epävarmuus on $\\Delta k = 0{,}21 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$. Suora leikkaa pystyakselin kohdassa $-0{,}07\\,\\text{V}$.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja Planckin vakion hyväksyttyä arvoa $6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$.\n\nMikä johtopäätös aineistosta on perusteltu?",
       "kind": [
         "data",
         "experiment",

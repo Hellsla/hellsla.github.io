@@ -48,6 +48,7 @@ else:
     SITE.mkdir(exist_ok=True)                         # preview/ is shared by agents building at the same time, so it is never wiped
 TPL = ROOT / "templates"
 for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js"): shutil.copy(TPL / f, SITE / f)
+(SITE / "kortit.js").write_text((TPL / "kortit.js").read_text().replace("/*FL_JOINTS*/", ",".join(json.dumps(f"{t[:n]}|{t[n:]}", ensure_ascii=False) for t, n in tablefit.JOINTS)))   # the cards hyphenate as tablefit.py does
 card_files = concept_cards.publish(SITE)   # site/kortit/<module>.json, read by Käsitetakomo (scripts/concept_cards.py)
 # p5 + KaTeX, no CDN needed. The read-aloud model and onnxruntime-web are not part of the site (teacher 2026-11-04,
 # UI fix 3): they are in the repository Hellsla/ruukkilabra-models, copied into the published site's models/ folder
@@ -1021,7 +1022,7 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
     if numeric and solution_html:                                                  # the solution's own rounded answer
         label = T("lesson.solution_answer_step")
         step = re.search(rf'<p class="sol-label">{re.escape(label)}</p>(.*?)</div>', solution_html, re.S)
-        tex = answers_shown.shown(f"**{label}:** " + step.group(1).replace("\n", " "), label, e["answer"], e.get("tolerance", 0.02)) if step else None
+        tex = answers_shown.shown(f"**{label}:** " + step.group(1).replace("\n", " "), label, e["answer"], e.get("tolerance", 0.02), subpart.asked(e["text"])) if step else None
         if tex: ans = f"${tex}$"
     check = ""
     if numeric:

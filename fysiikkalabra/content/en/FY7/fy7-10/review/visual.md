@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5ab1a713e4442e1d
+CONTENT-HASH: 105359e6d29b4af6
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-batch delta review: en fig-2…5-390 (the four answer options), stage-ennusta-390; option text matches drawing, labels legible, nothing clipped, grid at 1280 and column on phone work; changed theory sentence and removed periods after display chains read from the diff.
+- batch delta review: captures sim/figs/fig-row/theory-1280 with photo; own capture of water–water (no reflected ray or β).
+
+## Scores
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 4

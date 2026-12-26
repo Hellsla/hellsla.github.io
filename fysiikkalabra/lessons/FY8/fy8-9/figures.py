@@ -8,6 +8,7 @@ import herolib as H
 _spec = importlib.util.spec_from_file_location("fy89_answers", pathlib.Path(__file__).with_name("lesson-answers.py"))
 LA = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(LA)
 LN2 = math.log(2)
+HEAT_TEXT = "#b84700"                                     # orange TEXT, darker than the curves (B 1032)
 
 
 def nucleus(f, x, y, r, alive=True):
@@ -33,7 +34,7 @@ def ydin():
             cx, cy = x0 + (i % 10 + 0.5) * cell, 64 + (i // 10 + 0.5) * cell
             nucleus(f, cx, cy, 5.5, life[i] > k)
         f.tex(x0 + side / 2, 30, title, "middle")
-        f.tex(x0 + side / 2, 252, "N = " + str(counts[p]), "middle", HEAT)
+        f.tex(x0 + side / 2, 252, "N = " + str(counts[p]), "middle", HEAT_TEXT)
         if p < 2: f.line(x0 + side + 25, 62, x0 + side + 25, 222, RULE, 2, "6 6")
     f.tex(300, 300, r"\text{oranssi: hajoamaton,\ harmaa: hajonnut}", "middle", MUTED)
     return f.svg()
@@ -41,21 +42,20 @@ def ydin():
 
 def kuvaaja():
     """Kaava: N against t in half-lives: N0, N0/2, N0/4, N0/8 at 0, 1, 2, 3 half-lives, guides at each."""
-    f = Fig("fy89-kuvaaja", 380, "Kuvaaja mittakaavassa: hajoamattomien ytimien määrä N ajan funktiona. Vaaka-akselilla aika "
+    f = Fig("fy89-kuvaaja", 400, "Kuvaaja mittakaavassa: hajoamattomien ytimien määrä N ajan funktiona. Vaaka-akselilla aika "
             "puoliintumisaikoina nollasta viiteen, pystyakselilla N, merkittyinä neljäsosa, puolet ja alkumäärä N nolla. Käyrä "
             "alkaa arvosta N nolla ja laskee yhä loivemmin. Katkoviivat näyttävät, että yhden puoliintumisajan kohdalla "
             "jäljellä on puolet, kahden kohdalla neljäsosa ja kolmen kohdalla kahdeksasosa alkumäärästä. Käyrä ei koskaan "
             "saavuta nollaa.")
-    yl = {0.25: r"\tfrac{1}{4}N_0", 0.5: r"\tfrac{1}{2}N_0", 1: "N_0"}
+    yl = {0.125: r"\tfrac{1}{8}N_0", 0.25: r"\tfrac{1}{4}N_0", 0.5: r"\tfrac{1}{2}N_0", 1: "N_0"}
     xl = {1: "T_{1/2}", 2: "2T_{1/2}", 3: "3T_{1/2}", 4: "4T_{1/2}", 5: "5T_{1/2}"}
-    ax = Axes(f, (100, 312), (530, 58), x=(0, 5.5), y=(0, 1.08), xticks=[1, 2, 3, 4, 5], yticks=[0.25, 0.5, 1],
+    ax = Axes(f, (100, 332), (530, 58), x=(0, 5.5), y=(0, 1.08), xticks=[1, 2, 3, 4, 5], yticks=[0.125, 0.25, 0.5, 1],
               xlabel="t", ylabel="N", xfmt=lambda v: xl[v], yfmt=lambda v: yl[v])
     ax.curve(lambda v: 0.5 ** v, 0, 5.5, HEAT, 3)
     for k in (1, 2, 3):
         ax.guide(k, 0.5 ** k); ax.point(k, 0.5 ** k, HEAT)
     ax.point(0, 1, HEAT)
-    f.tex(ax.X(3) + 22, ax.Y(0.125) - 32, r"\tfrac{1}{8}N_0", "start", MUTED)
-    f.tex(ax.X(1.45), ax.Y(0.9), r"N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}", "start", HEAT, bg=True)
+    f.tex(ax.X(1.45), ax.Y(0.9), r"N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}", "start", HEAT_TEXT, bg=True)
     return f.svg()
 
 

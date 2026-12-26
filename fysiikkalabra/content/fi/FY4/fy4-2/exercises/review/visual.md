@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 01f2359fe4b41939
+CONTENT-HASH: 97697cfee2d20008
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, L3-04 Periaate (untouched, carried over): "kun nopeus oletetaan muuttuvan tasaisesti" is ungrammatical; write "kun nopeuden oletetaan muuttuvan tasaisesti".
+- [Minor] solutions.md L1-10: the chapter name in "ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet" runs into the sentence; italicise it.
+- [Minor] solutions.md L3-04 Periaate (untouched): "kun nopeus oletetaan muuttuvan tasaisesti" → "kun nopeuden oletetaan muuttuvan tasaisesti".
 
 ## Checked
-- Own 390 px captures of the built preview, solutions opened: L3-04 Vastaus, L1-09 Järkevyys, both full cards.
-- Changed text, maths and card layout intact; no clipping, overflow or KaTeX errors. Packet captures and 1280 px not opened.
+- Own 390 px captures from preview/ (built after the edit), solutions opened: L2-05 (changed Järkevyys) and L1-10 (changed Tarkempi lasku), whole cards.
+- Packet 1280 capture open-exercises-L2-1280-5 for layout. No clipping, KaTeX errors or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

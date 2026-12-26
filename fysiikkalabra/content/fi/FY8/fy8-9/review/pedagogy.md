@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ad8810f2feec3ab1
+CONTENT-HASH: aa5029d0537dcf91
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:5 — carried over, not re-read: "puoliintuu aina samassa ajassa" on the first screen hints at Ennuste 1. — "selittämään, miten satunnaisesti hajoavista ytimistä muodostuu säännöllinen hajoamislaki."
-- inquiry.json (sovitus) — carried over: a non-optional task needs Graphical Analysis Pro. — "Jos ohjelmaa ei ole, avaa vihje 3."
-- inquiry.json — carried over: the workload fills a whole hour. — Mark "virhe" optional.
+- content/fi/FY8/fy8-9/inquiry.json:268 — the series table no longer says what its cells are (the old header had $N$) — add before it "Taulukossa on jäljellä olevien ytimien määrä $N$ kussakin sarjassa."
+- content/fi/FY8/fy8-9/inquiry.json:378 — the answer no longer says why three figures — "**Vastaus:** $68{,}4\,\text{s}$, kolme merkitsevää numeroa kuten pulssimäärissä. Viimeiset numerot eivät ole varmoja: …".
 
 ## Checked
-- Delta review: read the packet's header, previous report, diff, capture list and instructions only.
-- "näin säännöllisesti" is now "niin säännöllisesti" in the lead and the reflect prompt; correct Finnish, discloses nothing.
-- The rest rests on the earlier PASS; not re-read. No captures opened.
+- Delta only: decay sentence now separates alpha/beta from gamma decay; unpredictability and probability follow as before.
+- Model answer: the series table and the summary table agree with the former single table (all 20 counts).
+- Sovitus solution: "several per cent" uncertainty agrees with the 1.6 % difference from the literature value.

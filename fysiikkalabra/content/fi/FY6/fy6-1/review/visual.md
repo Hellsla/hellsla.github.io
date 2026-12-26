@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c3e3ca917bcc5298
+CONTENT-HASH: 0b8d25c3f8db29aa
 
 ## Blocking
+- None.
 
 ## Polish
-- none
+- None.
 
 ## Checked
-- batch delta review: fig 1–9, 13–15 and sim at 390, open-exercises-L2 5–8 and base 5–8; the changed hidden feedback and solution wording read from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: the diff; fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Esimerkki 3 with the 12000 feedback, hints and solution open.

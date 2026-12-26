@@ -61,12 +61,12 @@
       "choices": [
         {
           "text": "$4\\,\\Omega$:n lasin vesi, koska pienemmän resistanssin läpi virta kulkee helpommin.",
-          "feedback": "Mallin arvot kumoavat tämän. Sarjaankytkennässä molempien vastusten läpi kulkee sama virta $1{,}0\\,\\text{A}$. Vastuksen $4\\,\\Omega$ teho on $4{,}0\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ teho $8{,}0\\,\\text{W}$. Siksi $8\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
+          "feedback": "Mallissa käy toisin. Sarjaankytkennässä molempien vastusten läpi kulkee sama virta $1{,}0\\,\\text{A}$. Vastuksen $4\\,\\Omega$ teho on $4{,}0\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ teho $8{,}0\\,\\text{W}$. Siksi $8\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
         },
         {
           "text": "$8\\,\\Omega$:n lasin vesi, koska molempien läpi kulkee sama virta ja suurempi resistanssi saa suuremman tehon.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Virta on molemmissa $1{,}0\\,\\text{A}$. Vastuksen $8\\,\\Omega$ yli on $8{,}0\\,\\text{V}$ ja vastuksen $4\\,\\Omega$ yli $4{,}0\\,\\text{V}$. Tehot ovat $8{,}0\\,\\text{W}$ ja $4{,}0\\,\\text{W}$. Kun virta on sama, teho on verrannollinen resistanssiin."
+          "feedback": "Mallissa käy juuri näin. Virta on molemmissa $1{,}0\\,\\text{A}$. Vastuksen $8\\,\\Omega$ yli on $8{,}0\\,\\text{V}$ ja vastuksen $4\\,\\Omega$ yli $4{,}0\\,\\text{V}$. Tehot ovat $8{,}0\\,\\text{W}$ ja $4{,}0\\,\\text{W}$. Kun virta on sama, teho on verrannollinen resistanssiin."
         },
         {
           "text": "Molempien lasien vesi lämpenee yhtä nopeasti, koska molemmissa vastuksissa on sama virta.",
@@ -88,12 +88,12 @@
       "choices": [
         {
           "text": "$8\\,\\Omega$:n lasin vesi, koska suuremman resistanssin vastus lämpenee aina enemmän.",
-          "feedback": "Mallin arvot kumoavat tämän. Rinnankytkennässä vastuksen $4\\,\\Omega$ teho on $36\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ vain $18\\,\\text{W}$. Molempien yli on sama jännite $12\\,\\text{V}$. Suurempi resistanssi saa pienemmän virran ja pienemmän tehon."
+          "feedback": "Mallissa käy toisin. Rinnankytkennässä vastuksen $4\\,\\Omega$ teho on $36\\,\\text{W}$ ja vastuksen $8\\,\\Omega$ vain $18\\,\\text{W}$. Molempien yli on sama jännite $12\\,\\text{V}$. Suurempi resistanssi saa pienemmän virran ja pienemmän tehon."
         },
         {
           "text": "$4\\,\\Omega$:n lasin vesi, koska molempien yli on sama jännite ja pienemmän resistanssin läpi kulkee suurempi virta.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Vastuksen $4\\,\\Omega$ läpi kulkee $3{,}0\\,\\text{A}$ ja vastuksen $8\\,\\Omega$ läpi $1{,}5\\,\\text{A}$. Tehot ovat $12\\,\\text{V} \\cdot 3{,}0\\,\\text{A} = 36\\,\\text{W}$ ja $12\\,\\text{V} \\cdot 1{,}5\\,\\text{A} = 18\\,\\text{W}$. Siksi $4\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
+          "feedback": "Mallissa käy juuri näin. Vastuksen $4\\,\\Omega$ läpi kulkee $3{,}0\\,\\text{A}$ ja vastuksen $8\\,\\Omega$ läpi $1{,}5\\,\\text{A}$. Tehot ovat $12\\,\\text{V} \\cdot 3{,}0\\,\\text{A} = 36\\,\\text{W}$ ja $12\\,\\text{V} \\cdot 1{,}5\\,\\text{A} = 18\\,\\text{W}$. Siksi $4\\,\\Omega$:n lasi lämpenee kaksi kertaa nopeammin."
         },
         {
           "text": "Molempien lasien vesi lämpenee yhtä nopeasti, koska molempien vastusten yli on sama jännite.",
@@ -106,7 +106,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse kytkentä. Säädä jännitettä ja vastuksia. Käynnistä sitten kello. Seuraa vastusten tehoja ja veden lämpötilaa kummassakin lasissa.",
-      "howto": "Liukusäätimillä asetetaan lähteen jännite $U$ sekä vastukset $R_1$ ja $R_2$. *Kytkentä* valitsee, ovatko vastukset sarjassa vai rinnan. *Käynnistä* käynnistää kellon ja *Tauko* pysäyttää sen. *Alusta* palauttaa ajan nollaan ja veden lämpötilaksi $20{,}0\\,{}^\\circ\\text{C}$. *Nopeus* muuttaa vain sitä, kuinka nopeasti simuloitu aika kuluu. Violetit nuolet ovat virtaa sovitussa suunnassa plusnavalta miinusnavalle. Kierukka hehkuu sitä kirkkaammin, mitä suurempi sen teho on. Oranssi palkki lasin alla näyttää tehon: täysi palkki on $72\\,\\text{W}$. Lämpömittarin punainen pylväs ja veden sävy näyttävät lämpötilan. Ajo pysähtyy, kun jomman kumman lasin vesi on $80\\,{}^\\circ\\text{C}$.",
+      "howto": "Liukusäätimillä asetetaan lähteen jännite $U$ sekä vastukset $R_1$ ja $R_2$. *Kytkentä* valitsee, ovatko vastukset sarjassa vai rinnan. *Käynnistä* käynnistää kellon ja *Tauko* pysäyttää sen. *Alusta* palauttaa ajan nollaan ja veden lämpötilaksi $20{,}0\\,{}^\\circ\\text{C}$. *Nopeus* muuttaa vain sitä, kuinka nopeasti simuloitu aika kuluu. Violetit nuolet ovat virtaa sovitussa suunnassa plusnavalta miinusnavalle. Kierukka hehkuu sitä kirkkaammin, mitä suurempi sen teho on. Oranssi palkki lasin alla näyttää tehon: täysi palkki on $72\\,\\text{W}$. Lämpömittarin punainen pylväs ja veden sävy näyttävät lämpötilan. Ajo pysähtyy, kun jommankumman lasin vesi on $80\\,{}^\\circ\\text{C}$.",
       "model": "Jännitelähde on ideaalinen. Sen napojen välinen jännite on aina $U$, eikä johtimilla ole resistanssia. Vastusten resistanssit pysyvät vakioina, vaikka vastukset lämpenevät. Kummassakin lasissa on $0{,}10\\,\\text{kg}$ vettä. Koko vastuksen sähköenergia lämmittää vettä. Lämpöhäviöt ympäristöön sekä lasin ja kierukan lämpeneminen jätetään huomiotta. Siksi lämpötila nousee tasaisesti. Todellisessa lasissa nousu hidastuisi, kun vesi lämpenee ja luovuttaa enemmän lämpöä ympäristöön. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Sarjaankytkennässä virta on $I = U : (R_1 + R_2)$. Vastusten jännitteet ovat $U_1 = R_1 I$ ja $U_2 = R_2 I$. Rinnankytkennässä kummankin vastuksen yli on $U$. Virrat ovat $I_1 = U : R_1$ ja $I_2 = U : R_2$, ja lähteen virta on $I = I_1 + I_2$. Kummankin vastuksen teho on sen jännite kertaa virta, $P_1 = U_1 I_1$. Lähteen teho on $P = UI$. Kun kello käy ajan $\\Delta t$, lasin veden lämpötila nousee\n\n$$\\Delta T = \\frac{P_1 \\Delta t}{c m}$$\n\nmissä $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$ ja $m = 0{,}10\\,\\text{kg}$. Energia on $E_1 = P_1 t$."
     },
@@ -237,13 +237,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: kumpi vastus sai suuremman tehon sarjaankytkennässä ja kumpi rinnankytkennässä? Mikä suure oli kummassakin kytkennässä vastuksille yhteinen? Miten se selittää tuloksen? Miten vastusten tehot liittyvät lähteen tehoon?",
+      "prompt": "Kirjoita taulukoidesi perusteella: kumpi vastus sai suuremman tehon sarjaankytkennässä ja kumpi rinnankytkennässä? Mikä suure oli kummassakin kytkennässä vastuksille yhteinen? Miten se selittää tuloksen? Miten vastusten tehot liittyvät lähteen tehoon? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Sarjaankytkennässä suurempi resistanssi sai suuremman tehon. Kun $R_2 = 8\\,\\Omega$, virta oli molemmissa $1{,}0\\,\\text{A}$ ja tehot olivat $P_1 = 4{,}0\\,\\text{W}$ ja $P_2 = 8{,}0\\,\\text{W}$. Yhteinen suure oli virta. Samalla virralla suuremman resistanssin vastus sai suuremman tehon $P = RI^2$ ($P_2 > P_1$ joka rivillä, jossa $R_2 > R_1$), ja sen yli oli suurempi jännite. Kun $R_2$ kasvoi, koko piirin resistanssi kasvoi ja yhteinen virta pieneni. Siksi $P_2$ ei kasvanut koko ajan. Rinnankytkennässä pienempi resistanssi sai suuremman tehon. Kun $R_2 = 8\\,\\Omega$, tehot olivat $P_1 = 36\\,\\text{W}$ ja $P_2 = 18\\,\\text{W}$. Yhteinen suure oli jännite $12\\,\\text{V}$. Pienempi resistanssi sai suuremman virran, ja teho $P = U^2 : R$ pieneni resistanssin kasvaessa. Kummassakin kytkennässä vastusten tehot olivat yhteensä lähteen teho, esimerkiksi $36\\,\\text{W} + 18\\,\\text{W} = 54\\,\\text{W}$. Arvot ovat mallin laskemia. Mallissa lähteellä ja johtimilla ei ole resistanssia.",
       "criteria": [
         "Vastaus kertoo, että sarjaankytkennässä suuremman resistanssin vastus sai suuremman tehon. Vastaus perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että rinnankytkennässä pienemmän resistanssin vastus sai suuremman tehon. Vastaus perustelee sen taulukon luvuilla.",
         "Vastaus nimeää yhteisen suureen: sarjaankytkennässä virran ja rinnankytkennässä jännitteen.",
-        "Vastaus kertoo, että vastusten tehot ovat yhteensä lähteen teho."
+        "Vastaus kertoo, että vastusten tehot ovat yhteensä lähteen teho.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

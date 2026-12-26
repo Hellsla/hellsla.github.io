@@ -9,7 +9,7 @@
 ## Key idea
 
 ### Ionising radiation removes electrons
-Radiation is **ionising** when a single particle or photon of it can remove an electron from an atom or molecule. This produces an **ion pair**: a positive ion and a free electron. For this the **ionisation energy** of the atom or molecule is needed, for example $12.6\,\text{eV}$ for a water molecule. The energy of a photon is $E = hf$ (chapter *The photoelectric effect and the photon*), so what matters is the frequency of the photon, not the total power of the radiation. The energy of a visible-light photon is only $1.7$–$3.3\,\text{eV}$, so even bright light does not ionise water. The energy of an X-ray or gamma photon is thousands or millions of electronvolts.
+Radiation is **ionising** when a single particle or photon of it can remove an electron from an atom or molecule. This produces an **ion pair**: a positive ion and a free electron. For this the **ionisation energy** of the atom or molecule is needed, for example $12.6\,\text{eV}$ for a water molecule. The energy of a photon is $E = hf$ (chapter *The photoelectric effect and the photon*), so what matters is the frequency of the photon, not the total power of the radiation. The energy of a visible-light photon is only $1.7$–$3.3\,\text{eV}$, so a single visible-light photon cannot ionise a water molecule, even if the light is bright. The energy of an X-ray or gamma photon is thousands or millions of electronvolts.
 
 <svg data-fig="energia" viewBox="0 0 600 300" role="img" aria-label="Photon energy on a logarithmic scale from one hundredth of an electronvolt to ten million electronvolts, each division ten times the previous one. The energy of visible-light photons is 1.7–3.3 electronvolts. The vertical dashed line at 12.6 electronvolts is the ionisation energy of water: photons with a greater energy are ionising, and that region is shaded. In the ionising region an X-ray photon of 60 kiloelectronvolts and a gamma photon of caesium-137 of 662 kiloelectronvolts are marked." style="max-width:100%;font-size:24px">
   <rect x="185" y="58" width="295" height="142" fill="#f2a69c" fill-opacity="0.35"/>
@@ -158,7 +158,7 @@ The attenuation of radiation can also be written with an exponential function th
 ```kaavat
 attenuation law :: I = I_0 e^{-\mu d}
 ```
-where $\mu$ is the attenuation coefficient, with the unit $\text{m}^{-1}$ or $\text{cm}^{-1}$, and $d$ is the thickness of the barrier in the same length unit. When $d = d_{1/2}$ the intensity has halved:
+where $\mu$ is the attenuation coefficient, with the unit $\text{m}^{-1}$ or $\text{cm}^{-1}$, and $d$ is the thickness of the barrier in the same length unit. The equation describes a narrow beam, where hardly any scattered photons reach the meter, and $\mu$ is constant for a given material and photon energy. When $d = d_{1/2}$ the intensity has halved:
 ```latex
 \frac{I}{I_0} = \frac{1}{2} = e^{-\mu d_{1/2}}
 ```
@@ -359,9 +359,9 @@ Many people think that an irradiated object or food itself becomes radioactive. 
 Another mistake is to think that two half-value thicknesses stop all the gamma radiation. The second layer attenuates half of the radiation that *got through the first*, so a quarter gets through.
 
 ## Summary
-- Radiation is ionising when its particle or photon can remove an electron from an atom. For a photon the energy $E = hf$ decides: visible light does not ionise, X-rays and gamma radiation do.
+- Radiation is ionising when its particle or photon can remove an electron from an atom. For a photon the energy $E = hf$ decides: a visible-light photon does not ionise, X-ray and gamma photons do.
 - Ionisation transfers the energy of radiation to matter; in air an ion pair takes on average $34\,\text{eV}$, so the number of ion pairs is $n_\text{i} = \tfrac{E}{W}$.
-- Alpha radiation ionises most densely and stops in paper, beta radiation stops in a few millimetres of aluminium, and gamma radiation is attenuated in lead and concrete according to $I = I_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$. The same can be written $I = I_0 e^{-\mu d}$, where $\mu = \tfrac{\ln 2}{d_{1/2}}$ is the attenuation coefficient.
+- Alpha radiation ionises most densely and stops in paper, beta radiation stops in a few millimetres of aluminium, and a narrow gamma beam is attenuated in lead and concrete according to $I = I_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$. The same can be written $I = I_0 e^{-\mu d}$, where $\mu = \tfrac{\ln 2}{d_{1/2}}$ is the attenuation coefficient.
 - A GM tube counts ionising events with the help of electron avalanches, but it cannot distinguish the types of radiation. Background radiation is always included in a measurement.
 - A photon interacts with matter by photoelectric absorption (low energies, high atomic number), Compton scattering (medium energies) or pair production (above $1.022\,\text{MeV}$, high energies).
 - Radiation damages cells by ionising DNA directly and through the radicals of water. An alpha emitter is especially harmful inside the body, because it gives up its energy within a few cells. The total risk also depends on the amount of the substance, where it accumulates and how it is removed from the body.

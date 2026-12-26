@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d6a54267122ce0c2
+CONTENT-HASH: a5f2f12731400af8
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- lesson.md:110, :153 ja inquiry.json:93, 103, 247, 266 — 'teravattitunti' on väärin kirjoitettu — 'terawattitunti' (carried).
+- lesson.md:333 — 'yli kolmesataa tuulivoimalan nimellistehoa' on kömpelö — 'Olkiluoto 3:n nimellisteho on yli kolmesataakertainen tuulivoimalan nimellistehoon verrattuna.'
 
 ## Checked
-- Koko tutkimusosa luettu lähdetiedostoista (lesson.md, inquiry.json, exit-ticket.json); sivukuvia ei ole, joten kuvia, vaiheistusta ruudulla ja 390/1280 px -asettelua ei katsottu.
-- Perjantain kysymys: vastaus 7,3, vihjeet, kolme virhearvoa, ratkaisu ja lesson-answers.py vastaavat taulukkoa.
-- Viikkokuva (figures.py) näkyy vain ratkaisussa opiskelijan vastauksen jälkeen; jokaisen päivän luku on merkitty.
-- Ennusteet ennen aineistoa; jokaisella vaihtoehdolla oma palaute.
-- Esimerkki on vaiheistettu; Exit ticket testaa ydinajatuksen; työmäärä yhden tunnin, lisäosat valinnaisia.
-- Yhden tuulivoimalan vuosienergiaa koskeva virke vastaa 1,0 MW:n tehtävää.
-- B 886:n jälkeen tarkistettu vain muutos: 8,4 GW:n palaute mainitsee nyt torstain rivin; ratkaisun viimeinen virke vertaa perjantaita maanantaihin ja sopii lukuihin 0,6 ja 7,3 GW.
+- Delta: the summary bullet now says E = Pt holds at constant power and P is the average power otherwise; it matches the formula section.
+- Rest of the lesson as approved earlier; not re-read.

@@ -85,7 +85,7 @@
 **Principle:** At the surface of the droplet light is refracted according to the law of refraction, and the refractive index of air is rounded to $1$. The ray turns in two refractions and one reflection, so violet light is seen at the angle $\theta = 4\beta - 2\alpha$ from the direction of the antisolar point. The antisolar point is as far below the horizon as the sun is above it, so the top of the arc is at the height $\theta - h$.
 **Formula:** $\sin\alpha = n \sin\beta$, so $\sin\beta = \dfrac{\sin\alpha}{n}$, $\theta = 4\beta - 2\alpha$ and $h_\text{v} = \theta - h$
 **Conversions:** Not needed: the angles are in degrees.
-**Substitution:** $\sin\beta = \dfrac{\sin 58.8^\circ}{1.343} = 0.63691$, so $\beta = 39.56^\circ$; $\theta = 4 \cdot 39.56^\circ - 2 \cdot 58.8^\circ = 158.25^\circ - 117.60^\circ = 40.65^\circ$ and $h_\text{v} = 40.65^\circ - 25.0^\circ = 15.65^\circ$
+**Substitution:** $\sin\beta = \dfrac{\sin 58.8^\circ}{1.343} = 0.63691$, so $\beta = 39.5615^\circ$; $\theta = 4 \cdot 39.5615^\circ - 2 \cdot 58.8^\circ = 158.246^\circ - 117.600^\circ = 40.646^\circ$ and $h_\text{v} = 40.646^\circ - 25.0^\circ = 15.646^\circ$
 **Answer:** $15.6^\circ$, to one decimal like the height of the sun $25.0^\circ$.
 **Reasonableness:** The angle of violet, $40.6^\circ$, is smaller than that of red, $42^\circ$, so the violet edge is lower than the red one, whose top is at a height of about $17^\circ$. If the sun were higher than $40.6^\circ$, the top of the violet arc would be below the horizon.
 
@@ -95,19 +95,19 @@
 **Principle:** Each colour is refracted at both surfaces with its own refractive index, because the refractive index depends on wavelength. Both colours arrive from the same direction, so the angle between the emerging rays is the difference of the angles of deviation. From the geometry of the prism $\alpha_2 + \alpha_3 = A$ and $\delta = \alpha_1 + \alpha_4 - A$.
 **Formula:** $$\begin{aligned} \sin\alpha_2 &= \frac{\sin\alpha_1}{n} \\ \alpha_3 &= A - \alpha_2 \\ \sin\alpha_4 &= n \sin\alpha_3 \\ \delta &= \alpha_1 + \alpha_4 - A \\ \Delta\delta &= \delta_\text{v} - \delta_\text{r} \\ &= \alpha_{4,\text{v}} - \alpha_{4,\text{r}} \end{aligned}$$
 **Conversions:** Not needed: the angles are in degrees, and the refractive indices have no unit.
-**Substitution:** Red: $\sin\alpha_2 = \dfrac{\sin 45.0^\circ}{1.5143} = 0.46695$, $\alpha_2 = 27.84^\circ$, $\alpha_3 = 50.0^\circ - 27.84^\circ = 22.16^\circ$, $\sin\alpha_4 = 1.5143 \cdot \sin 22.16^\circ = 0.57119$, $\alpha_4 = 34.83^\circ$. Violet: $\sin\alpha_2 = \dfrac{\sin 45.0^\circ}{1.5302} = 0.46210$, $\alpha_2 = 27.52^\circ$, $\alpha_3 = 22.48^\circ$, $\sin\alpha_4 = 1.5302 \cdot \sin 22.48^\circ = 0.58509$, $\alpha_4 = 35.81^\circ$. $\Delta\delta = 35.81^\circ - 34.83^\circ = 0.98^\circ$
-**Answer:** $0.98^\circ$ with the intermediate angles rounded to hundredths of a degree (with accurate intermediate values $0.966^\circ \approx 0.97^\circ$), two significant figures, because the result is the difference of two almost equal angles.
-**Reasonableness:** The angles of deviation are $\delta_\text{r} = 29.83^\circ$ and $\delta_\text{v} = 30.81^\circ$, and violet is deviated more, as it should be. The difference is greater than at one surface of glass of uniform thickness (about $0.3^\circ$), because the second surface of the prism increases it.
+**Substitution:** Red: $\sin\alpha_2 = \dfrac{\sin 45.0^\circ}{1.5143} = 0.46695$, $\alpha_2 = 27.837^\circ$, $\alpha_3 = 50.0^\circ - 27.837^\circ = 22.163^\circ$, $\sin\alpha_4 = 1.5143 \cdot \sin 22.163^\circ = 0.57127$, $\alpha_4 = 34.839^\circ$. Violet: $\sin\alpha_2 = \dfrac{\sin 45.0^\circ}{1.5302} = 0.46210$, $\alpha_2 = 27.523^\circ$, $\alpha_3 = 22.477^\circ$, $\sin\alpha_4 = 1.5302 \cdot \sin 22.477^\circ = 0.58502$, $\alpha_4 = 35.804^\circ$. $\Delta\delta = 35.804^\circ - 34.839^\circ = 0.966^\circ$ (from the unrounded angles)
+**Answer:** $0.97^\circ$, two significant figures, because the result is the difference of two almost equal angles.
+**Reasonableness:** The angles of deviation are $\delta_\text{r} = 29.84^\circ$ and $\delta_\text{v} = 30.80^\circ$, and violet is deviated more, as it should be. The difference is greater than at one surface of glass of uniform thickness (about $0.3^\circ$), because the second surface of the prism increases it.
 
 ## fy7-11-L3-02
 **Given:** angle of incidence $\alpha = 80.0^\circ$, refractive index of water for red light $n = 1.332$, one reflection from the back surface of the droplet
-**Find:** angle $\theta$ from the direction of the antisolar point in degrees, and its comparison with the angle of the red edge, $42.3^\circ$
+**Find:** angle $\theta$ from the direction of the antisolar point in degrees, and its comparison with the angle of the red edge, $42.2^\circ$ (for the refractive index $1.332$)
 **Principle:** At the surface of the droplet light is refracted according to the law of refraction, and the refractive index of air is rounded to $1$. The ray turns in two refractions and one reflection, so the angle of the emerging light from the direction of the antisolar point is $\theta = 4\beta - 2\alpha$. The red edge of a rainbow is at an angle that no red ray exceeds.
 **Formula:** $\sin\alpha = n \sin\beta$, so $\sin\beta = \dfrac{\sin\alpha}{n}$, and $\theta = 4\beta - 2\alpha$
 **Conversions:** Not needed: the angles are in degrees.
 **Substitution:** $\sin\beta = \dfrac{\sin 80.0^\circ}{1.332} = 0.73935$, so $\beta = 47.676^\circ$, and $\theta = 4 \cdot 47.676^\circ - 2 \cdot 80.0^\circ = 190.70^\circ - 160.0^\circ = 30.70^\circ$
-**Answer:** $30.7^\circ$, three significant figures like the angle of incidence $80.0^\circ$. The angle is smaller than the angle of the red edge, $42.3^\circ$, so the light is seen inside the arc.
-**Reasonableness:** The angle of red light cannot exceed $42.3^\circ$, and the result is smaller than that. Rays that hit near the edge like this light the sky inside the arc, which is therefore brighter than the sky outside the arc.
+**Answer:** $30.7^\circ$, three significant figures like the angle of incidence $80.0^\circ$. The angle is smaller than the angle of the red edge, $42.2^\circ$, so the light is seen inside the arc.
+**Reasonableness:** The angle of red light cannot exceed $42.2^\circ$, and the result is smaller than that. Rays that hit near the edge like this light the sky inside the arc, which is therefore brighter than the sky outside the arc.
 
 ## fy7-11-L3-03
 **Given:** red edge: angle of incidence $\alpha_\text{r} = 59.5^\circ$, refractive index $n_\text{r} = 1.3315$; violet edge: $\alpha_\text{v} = 58.8^\circ$, $n_\text{v} = 1.3431$; one reflection from the back surface of the droplet
