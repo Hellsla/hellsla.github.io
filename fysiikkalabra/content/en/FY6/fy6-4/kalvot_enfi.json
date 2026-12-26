@@ -1,0 +1,13 @@
+{
+ "slides": {
+  "ennuste1": {
+   "cols": "c64"
+  },
+  "kuvaaja": {
+   "cols": "c64"
+  },
+  "ratk": {
+   "cols": "c64"
+  }
+ }
+}

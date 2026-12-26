@@ -1,0 +1,16 @@
+{
+ "slides": {
+  "akku": {
+   "cols": "c64"
+  },
+  "potentiaali": {
+   "cols": "c55"
+  },
+  "ennuste2": {
+   "cols": "c73"
+  },
+  "energia": {
+   "cols": "c55"
+  }
+ }
+}

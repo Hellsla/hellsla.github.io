@@ -1,0 +1,16 @@
+{
+ "slides": {
+  "reaktori": {
+   "cols": "c64"
+  },
+  "reaktioenergia": {
+   "cols": "c64"
+  },
+  "suomi": {
+   "cols": "c64"
+  },
+  "loppu": {
+   "cols": "c64"
+  }
+ }
+}

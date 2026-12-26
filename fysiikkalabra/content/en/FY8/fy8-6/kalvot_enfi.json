@@ -8,7 +8,20 @@
   "spektrit": {
    "same": {
     "right 1": "The same picture from another figure file."
-   }
+   },
+   "cols": "c64"
+  },
+  "ennuste1": {
+   "cols": "c73"
+  },
+  "vari": {
+   "cols": "c64"
+  },
+  "planck": {
+   "cols": "c64"
+  },
+  "lopuksi": {
+   "cols": "c64"
   }
  }
 }

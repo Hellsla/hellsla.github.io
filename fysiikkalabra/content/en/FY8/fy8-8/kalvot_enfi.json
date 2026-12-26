@@ -7,6 +7,15 @@
    "en": {
     "A **neutron** of the nucleus **changes into a proton** (weak interaction).": "A **neutron** of the nucleus changes into a proton (weak interaction)."
    }
+  },
+  "ennuste2": {
+   "cols": "c64"
+  },
+  "spektri": {
+   "cols": "c64"
+  },
+  "tasot": {
+   "cols": "c64"
   }
  }
 }

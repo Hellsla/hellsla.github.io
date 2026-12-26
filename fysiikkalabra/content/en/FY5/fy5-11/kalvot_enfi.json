@@ -4,7 +4,11 @@
    "same": {
     "left 3": "EN writes b >> λ, FI says it in words.",
     "left 5": "FI says wavelength in words, EN λ."
-   }
+   },
+   "cols": "c64"
+  },
+  "ratk2": {
+   "cols": "c64"
   }
  }
 }

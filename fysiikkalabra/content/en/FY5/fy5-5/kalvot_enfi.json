@@ -7,6 +7,9 @@
    "fi": {
     "Sama voima, noin ${n:omena-F:3}\\,\\text{N}$, vaikuttaa $0{,}20\\,\\text{kg}$:n omenaan ja Maahan.": "Sama voima, noin ${n:omena-F:2}\\,\\text{N}$, vaikuttaa $0{,}20\\,\\text{kg}$:n omenaan ja Maahan."
    }
+  },
+  "neliolaki": {
+   "cols": "c64"
   }
  }
 }

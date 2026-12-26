@@ -5,6 +5,12 @@
     "P = UI \\quad\\text{(yksi vaihe)}": "yksi vaihe",
     "P = 3UI \\quad\\text{(kolme vaihetta)}": "kolme vaihetta"
    }
+  },
+  "kayra": {
+   "cols": "c64"
+  },
+  "jatkojohto": {
+   "cols": "c73"
   }
  }
 }

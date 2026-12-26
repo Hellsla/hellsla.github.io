@@ -4,6 +4,18 @@
    "same": {
     "left 1": "EN also names P_a, P_o and W in the sentence; the formula below is the same."
    }
+  },
+  "ketju": {
+   "cols": "c64"
+  },
+  "ennuste": {
+   "cols": "c73"
+  },
+  "lierio": {
+   "cols": "c64"
+  },
+  "tehokayra": {
+   "cols": "c64"
   }
  }
 }

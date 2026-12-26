@@ -4,6 +4,9 @@
    "same": {
     "left 4": "EN writes f ≠ f0, FI says the frequency differs."
    }
+  },
+  "seisova": {
+   "cols": "c64"
   }
  }
 }
