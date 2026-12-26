@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ce331746f909bdb4
+CONTENT-HASH: d68b2caed2e51d56
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: ce331746f909bdb4
 - none
 
 ## Checked
-- Delta: mistake values recomputed (wrong function, order k, inverted sides, sin vs tan, halved distance, one edge vs width, rounding the order up); messages fit.
-- Multiple-choice order-of-magnitude feedback now explains the rounding of 6,3 to 10^-2, the step students miss.
-- No message discloses the answer.
-- Language checked: fi-easy.
+- Delta: L2-03 now N = 1 mm / d, unit-consistent; answer 595 matches the task's 595,5.
+- Removed the empty step x = 2x/2; nothing needed is lost.
+- DVD solution: figure count now tied to the distances L.
+- "viivojen määrä millimetrillä" is plainer.
+- Language checked: fi-easy. Hash unchanged at start and end.

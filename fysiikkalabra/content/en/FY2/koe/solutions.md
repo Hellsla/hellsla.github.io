@@ -108,7 +108,7 @@ $$
 **Reasonableness:** About $12\,\text{kg}$ per day is of the order of a few sacks of pellets per week, which is plausible for a detached house.
 
 ### b)
-**Given:** $E_\text{useful} = 18\,000\,\text{kWh}$, $\eta = 0.90$, $H = 42.7\,\text{MJ/kg}$
+**Given:** $E_\text{useful} = 18\,000\,\text{kWh}$, $\eta = 0.90$, $H = 40.6\,\text{MJ/kg}$
 **Find:** the mass of oil and an explanation of the difference in the masses
 **Principle:** The same principle as in part a.
 **Formula:** $$
@@ -119,9 +119,9 @@ m &= \dfrac{E_\text{useful}}{\eta H}
 \end{aligned}
 $$
 **Conversions:** $E_\text{useful} = 18\,000 \cdot 3.6\,\text{MJ} = 64\,800\,\text{MJ}$
-**Substitution:** $m = \dfrac{64\,800\,\text{MJ}}{0.90 \cdot 42.7\,\tfrac{\text{MJ}}{\text{kg}}} \approx 1690\,\text{kg}$
-**Answer:** About $1700\,\text{kg}$ of oil is needed per year. Less than half the mass of pellets is needed mainly because the heating value of oil is about $2.5$ times that of pellets. The difference in the efficiencies ($90\,\%$ and $85\,\%$) has an effect of only about $6\,\%$.
-**Reasonableness:** The ratio of the masses $\tfrac{4480}{1690} \approx 2.7$ is close to the ratio of the heating values, $2.5$, as it should be.
+**Substitution:** $m = \dfrac{64\,800\,\text{MJ}}{0.90 \cdot 40.6\,\tfrac{\text{MJ}}{\text{kg}}} \approx 1770\,\text{kg}$
+**Answer:** About $1800\,\text{kg}$ of oil is needed per year. Less than half the mass of pellets is needed mainly because the heating value of oil is about $2.4$ times that of pellets. The difference in the efficiencies ($90\,\%$ and $85\,\%$) has an effect of only about $6\,\%$.
+**Reasonableness:** The ratio of the masses $\tfrac{4480}{1770} \approx 2.5$ is close to the ratio of the heating values, $2.4$, as it should be.
 
 ### c)
 **Given:** heat demand of the house $E_\text{useful} = 18\,000\,\text{kWh}$, efficiencies $\eta_\text{p} = 0.85$ and $\eta_\text{o} = 0.90$; emission factors $e_\text{p} = 112\,\text{g/MJ}$ and $e_\text{o} = 74\,\text{g/MJ}$
@@ -367,14 +367,11 @@ $$
 - The share is calculated from consumption, although domestic production is asked.
 - The situation at $3$ o'clock is interpreted as an import, because consumption is smaller than production.
 
-### Hyväksytään myös
-- Calculating the share from consumption, when this is stated clearly (about $55\,\%$ at $3$ o'clock, about $7\,\%$ at $18$ o'clock).
-
 ## fy2-k7
 
 ### a)
 **Find:** the energy transformations in cycling and the final form of the energy
-**Principle:** Energy is conserved and changes from one form to another. In every transformation part of the energy becomes heat.
+**Principle:** Energy is conserved and changes from one form to another. In every transformation of this chain part of the energy becomes heat.
 **Model answer:** In the muscles, the chemical energy of food becomes kinetic energy that turns the pedals, but most of it, about three quarters, already becomes heat in the muscles; this is why the cyclist gets hot. The kinetic energy of the bicycle and the cyclist becomes heat in the air, the tyres and the road because of air resistance, rolling resistance and the friction of the transmission. Uphill, part of the energy is stored as potential energy, which becomes kinetic energy again downhill. Finally all the energy ends up as heat in the surroundings, but the total energy is conserved.
 
 ### b)

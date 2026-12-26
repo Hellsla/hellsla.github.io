@@ -115,7 +115,7 @@ $$\begin{aligned} t &= \dfrac{90\,\text{m} - 0}{1.5\,\text{m/s} - (-1.2\,\text{m
 
 $$\begin{aligned} x &= 0 + 1.5\,\text{m/s} \cdot 33.33\ldots\,\text{s} \\ &= 50\,\text{m} \end{aligned}$$
 **Answer:** $50\,\text{m}$ or $5.0 \cdot 10^1\,\text{m}$, two significant figures, because the velocities $1.5\,\text{m/s}$ and $-1.2\,\text{m/s}$ have two figures and so does their difference $2.7\,\text{m/s}$.
-**Reasonableness:** Eeva walks $1.2\,\text{m/s} \cdot 33.33\,\text{s} = 40\,\text{m}$, so her position is $90\,\text{m} - 40\,\text{m} = 50\,\text{m}$, the same as Aino's. The position is between the starting and finishing points, and because Aino is faster, the meeting is closer to Eeva's starting position than halfway ($45\,\text{m}$).
+**Reasonableness:** Eeva walks $1.2\,\text{m/s} \cdot 33.33\,\text{s} = 40\,\text{m}$, so her position is $90\,\text{m} - 40\,\text{m} = 50\,\text{m}$, the same as Aino's. The position is between the starting and finishing points, and because Aino is faster, the meeting point, $50\,\text{m}$, is closer to Eeva's starting position than the halfway point ($45\,\text{m}$) is.
 
 ## fy4-1-L3-03
 **Given:** parts of the $(t, x)$ graph: $x = 0$ at $0\,\text{s}$, $x = 30\,\text{m}$ at $10\,\text{s}$, $x = 30\,\text{m}$ at $20\,\text{s}$ and $x = 10\,\text{m}$ at $40\,\text{s}$
@@ -161,16 +161,16 @@ The velocity is not the sum of the positions divided by the sum of the times, be
 **Given:** the points $(t;\, x)$ of the table, starting from $(0.0\,\text{s};\, 0.48\,\text{m})$ and ending at $(5.0\,\text{s};\, 3.53\,\text{m})$; the motion is uniform
 **Find:** the velocity $v$ in the unit $\text{m/s}$, the initial position $x_0$ and the position as a function of time
 **Principle:** In uniform motion the $(t, x)$ points lie on a line. The measurements contain small errors, so the line is fitted through the points so that the points are evenly on both sides of it. The velocity is the slope of the line, and the initial position is the intercept of the line on the position axis.
-**Reading the graph:** The time axis is $t = 0 \ldots 5.0\,\text{s}$ and the position axis $0 \ldots 4\,\text{m}$. The points are marked and the line is drawn through them. The line passes close to the points $(0.0\,\text{s};\, 0.49\,\text{m})$ and $(5.0\,\text{s};\, 3.54\,\text{m})$. The slope is calculated from these points of the line that are far apart, not from adjacent measurement points.
+**Reading the graph:** The time axis is $t = 0 \ldots 5.0\,\text{s}$ and the position axis $0 \ldots 4\,\text{m}$. The points are marked and the line is drawn through them. The line passes close to the points $(0.0\,\text{s};\, 0.49\,\text{m})$ and $(5.0\,\text{s};\, 3.52\,\text{m})$. The slope is calculated from these points of the line that are far apart, not from adjacent measurement points.
 **Formula:** $v = \dfrac{x_2 - x_1}{t_2 - t_1}$ and $x = x_0 + v\,t$
 **Conversions:** The positions are in metres and the times in seconds, so no conversions are needed.
 **Substitution:**
 
-$$\begin{aligned} v &= \dfrac{3.54\,\text{m} - 0.49\,\text{m}}{5.0\,\text{s} - 0.0\,\text{s}} \\ &= 0.61\,\text{m/s} \end{aligned}$$
+$$\begin{aligned} v &= \dfrac{3.52\,\text{m} - 0.49\,\text{m}}{5.0\,\text{s} - 0.0\,\text{s}} \\ &= 0.61\,\text{m/s} \end{aligned}$$
 
 The initial position is read from the intercept of the line: $x_0 \approx 0.49\,\text{m}$. So the position is $x = 0.49\,\text{m} + 0.61\,\text{m/s} \cdot t$.
 **Answer:** $0.61\,\text{m/s}$, two significant figures, because the positions of the table are given to two decimals and the fitting of the line limits the accuracy. The reading of the line can vary by a few per cent.
-**Reasonableness:** Check with the middle point: $$\begin{aligned} &0.49\,\text{m} + 0.61\,\text{m/s} \cdot 2.0\,\text{s} \\ &= 1.71\,\text{m} \end{aligned}$$, while the table has $1.67\,\text{m}$, so the difference is small. The position increases, so the velocity is positive. The velocity $0.61\,\text{m/s}$ suits a small cart.
+**Reasonableness:** Check with the middle point: $$\begin{aligned} &0.49\,\text{m} + 0.605\,\text{m/s} \cdot 2.0\,\text{s} \\ &= 1.70\,\text{m} \end{aligned}$$, while the table has $1.67\,\text{m}$, so the difference is small. The position increases, so the velocity is positive. The velocity $0.61\,\text{m/s}$ suits a small cart.
 
 ## fy4-1-L2-06
 **Given:** the positions in the table for carts A and B at the moments $0.0\,\text{s} \ldots 8.0\,\text{s}$; the motions are uniform
@@ -281,18 +281,18 @@ Check: the car moves for $4.0\,\text{s}$ at $1.0\,\text{m}$ per second in the ne
 
 ## fy4-1-L2-08
 **Given:** the $(t, x)$ graph of a cart with corner points $(0\,\text{s};\, 4\,\text{m})$, $(4\,\text{s};\, 16\,\text{m})$, $(6\,\text{s};\, 16\,\text{m})$ and $(10\,\text{s};\, 8\,\text{m})$; total time $\Delta t = 10\,\text{s}$
-**Find:** the average speed $v_\text{sp}$ in the unit $\text{m/s}$
+**Find:** the average speed $v_\text{speed}$ in the unit $\text{m/s}$
 **Principle:** Average speed is the distance travelled $s$ divided by the elapsed time. The distance is the sum of the absolute values of the changes in position of all the parts, because the cart returns part of the way and the distance grows then too. The displacement would not do: it would subtract the return with a minus sign.
 **Reading the graph:** The graph has three straight parts. During $0\ldots4\,\text{s}$ it rises from $4\,\text{m}$ to $16\,\text{m}$, so $\Delta x_1 = 16\,\text{m} - 4\,\text{m} = 12\,\text{m}$. During $4\ldots6\,\text{s}$ it is horizontal ($16\,\text{m}$), so $\Delta x_2 = 0$. During $6\ldots10\,\text{s}$ it falls from $16\,\text{m}$ to $8\,\text{m}$, so $\Delta x_3 = 8\,\text{m} - 16\,\text{m} = -8\,\text{m}$.
-**Formula:** $s = |\Delta x_1| + |\Delta x_2| + |\Delta x_3|$ and $v_\text{sp} = \dfrac{s}{\Delta t}$
+**Formula:** $s = |\Delta x_1| + |\Delta x_2| + |\Delta x_3|$ and $v_\text{speed} = \dfrac{s}{\Delta t}$
 **Conversions:** The positions are in metres and the times in seconds, so no conversions are needed.
 **Substitution:**
 
 $$\begin{aligned} s &= 12\,\text{m} + 0 + 8\,\text{m} \\ &= 20\,\text{m} \end{aligned}$$
 
-$$\begin{aligned} v_\text{sp} &= \dfrac{20\,\text{m}}{10\,\text{s}} \\ &= 2.0\,\text{m/s} \end{aligned}$$
-**Answer:** $2.0\,\text{m/s}$, two significant figures, because the values of the graph are read as whole metres and seconds.
-**Reasonableness:** At the end the cart is at $8\,\text{m}$, only $4\,\text{m}$ from the starting position, but it has travelled $20\,\text{m}$. The average velocity from the displacement would be $\dfrac{4\,\text{m}}{10\,\text{s}} = 0.4\,\text{m/s}$, and the average speed is greater than this, as it should be. A speed of $2.0\,\text{m/s}$ is a walking pace, which suits a cart.
+$$\begin{aligned} v_\text{speed} &= \dfrac{20\,\text{m}}{10\,\text{s}} \\ &= 2.0\,\text{m/s} \end{aligned}$$
+**Answer:** $2.0\,\text{m/s}$, two significant figures. The values of the graph are at grid intersections, so reading them does not limit the accuracy any further.
+**Reasonableness:** At the end the cart is at $8\,\text{m}$, only $4\,\text{m}$ from the starting position, but it has travelled $20\,\text{m}$. The average velocity from the displacement would be $\dfrac{4\,\text{m}}{10\,\text{s}} = 0.40\,\text{m/s}$, and the average speed is greater than this, as it should be. A speed of $2.0\,\text{m/s}$ is a walking pace, which suits a cart.
 
 ## fy4-1-L2-09
 **Given:** the lines of the $(t, x)$ graph: body A passes through the points $(0\,\text{s};\, 4\,\text{m})$ and $(8\,\text{s};\, 20\,\text{m})$, body B through $(0\,\text{s};\, 20\,\text{m})$ and $(8\,\text{s};\, 4\,\text{m})$; the motions are uniform; $t = 6.0\,\text{s}$

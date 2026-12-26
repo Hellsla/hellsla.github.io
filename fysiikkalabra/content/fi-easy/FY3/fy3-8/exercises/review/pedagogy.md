@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d51a88448bf98301
+CONTENT-HASH: 8d0e735746d04f39
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
-- Task text, data, answer and unit unchanged in the diff.
-- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.
+- Delta: "lämpötilan muutos on kolminkertainen" on selkeä ja vastaa suhdetta 30 K : 10 K = 3 samassa ratkaisussa.
+- Judged from the packet diff and the surrounding solution; captures not opened.

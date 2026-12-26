@@ -388,7 +388,7 @@
     {
       "id": "fy5-12-L3-02",
       "level": 3,
-      "text": "Aaltoaltaan kahden samassa vaiheessa olevan lähteen taajuutta voi säätää. Aallon nopeus altaassa on $24\\,\\text{cm/s}$.\n\nAltaassa on merkitty piste T. Kun taajuus on $10\\,\\text{Hz}$, vesi pysyy pisteessä T levossa. Kun taajuutta nostetaan, vesi on pisteessä T seuraavan kerran levossa taajuudella $14\\,\\text{Hz}$.\n\nKuinka suuri on matkaero pisteessä T? Anna vastaus senttimetreinä.",
+      "text": "Aaltoaltaan kahden samassa vaiheessa olevan lähteen taajuutta voi säätää. Aallon nopeus altaassa on $24\\,\\text{cm/s}$.\n\nAltaassa on merkitty piste T. Kun taajuus on $10{,}0\\,\\text{Hz}$, vesi pysyy pisteessä T levossa. Kun taajuutta nostetaan, vesi on pisteessä T seuraavan kerran levossa taajuudella $14{,}0\\,\\text{Hz}$.\n\nKuinka suuri on matkaero pisteessä T? Anna vastaus senttimetreinä.",
       "answer": 6.0,
       "unit": "cm",
       "tolerance": 0.02

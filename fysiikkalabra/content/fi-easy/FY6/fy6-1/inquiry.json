@@ -211,7 +211,7 @@
       "min": 2,
       "question": {
         "type": "choice",
-        "prompt": "Mitä kahden lampun mittaus osoittaa virrasta?",
+        "prompt": "Mitä kahden lampun simulaation lukemat osoittavat virrasta?",
         "choices": [
           {
             "text": "Virta on pienempi kuin yhden lampun piirissä, mutta sama kohdissa $A$ ja $B$.",
@@ -238,12 +238,13 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia. Kerro myös, mikä vaikutti virran suuruuteen.",
+      "prompt": "Selitä simulaation lukemien avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia. Kerro myös, mikä vaikutti virran suuruuteen. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
-        "Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki joka mittauksessa yhtä suuri varaus. Siksi virta on sama lampun molemmin puolin.",
+        "Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki simulaation lukemissa joka kerta yhtä suuri varaus. Siksi virta on sama lampun molemmin puolin.",
         "Vastaus kertoo, että lamppu ei kuluta varausta vaan muuttaa sähköisen energian valoksi ja hehkulangan sisäenergiaksi.",
-        "Vastaus laskee tai mainitsee virran $I = \\tfrac{Q}{t}$ jostakin mittauksesta.",
-        "Vastaus kertoo, että paristojen lisääminen suurensi virtaa ja toinen lamppu pienensi sitä koko silmukassa."
+        "Vastaus laskee tai mainitsee virran $I = \\tfrac{Q}{t}$ jostakin simulaation lukemasta.",
+        "Vastaus kertoo, että paristojen lisääminen suurensi virtaa ja toinen lamppu pienensi sitä koko silmukassa.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ],
       "model": "Kokeessa 1 kohtien $A$ ja $B$ läpi kulki mallin arvoissa joka rivillä sama varaus ajassa $10{,}0\\,\\text{s}$: yhdellä paristolla $1{,}00\\,\\text{C}$, kahdella $2{,}00\\,\\text{C}$ ja kolmella $3{,}00\\,\\text{C}$. Virta $I = \\tfrac{Q}{t}$ oli siis esimerkiksi kahdella paristolla $0{,}200\\,\\text{A}$ lampun molemmin puolin. Sähkövirta ei kulu lampussa. Jokainen lamppuun tuleva elektroni lähtee siitä ja palaa paristoon. Lampussa muuttuu energian muoto: varauksen tuoma sähköinen energia muuttuu valoksi ja hehkulangan sisäenergiaksi. Sisäenergia siirtyy lämpönä ympäristöön. Suurempi jännite antoi suuremman virran. Kokeessa 2 toinen lamppu samassa silmukassa pienensi varauksen arvoon $1{,}00\\,\\text{C}$ sekä kohdassa $A$ että kohdassa $B$. Virta pieneni siis koko silmukassa yhtä paljon."
     },
@@ -262,7 +263,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Muuttuiko käsityksesi siitä, mitä lampussa kuluu? Palaa myös alun taskulamppuun: mikä paristosta kuluu, kun lamppu palaa monta iltaa?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Muuttuiko käsityksesi siitä, mitä lampussa kuluu? Palaa myös alun taskulamppuun: mikä paristosta kuluu, kun lamppu palaa monta iltaa?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -324,10 +325,10 @@
         },
         {
           "value": 12000,
-          "feedback": "Tämä on moottorin läpi kulkenut varaus $Q = 12\\,000\\,\\text{C}$. Energian saat, kun kerrot varauksen jännitteellä: jokainen coulombi siirtää $36\\,\\text{J}$."
+          "feedback": "Tämä on moottorin läpi kulkenut varaus $Q = 12\\,000\\,\\text{C}$. Energian saat, kun kerrot varauksen jännitteellä: jokaista coulombia kohti siirtyy $36\\,\\text{J}$."
         }
       ],
-      "solution": "**Annettu:** akun jännite $U = 36\\,\\text{V}$, virta $I = 8{,}0\\,\\text{A}$, aika $t = 25\\,\\text{min}$\n\n**Kysytty:** akusta moottorille siirtynyt energia $E$ kilojouleina\n\n**Periaate:** Virta pysyy keskimäärin samana, joten moottorin läpi kulkenut varaus on $Q = It$. Jännite kertoo, kuinka paljon energiaa jokainen coulombi siirtää. Siksi energia on jännitteen ja varauksen tulo $E = UQ$.\n\n**Kaava:** $Q = It$ ja $E = UQ$, joten $E = UIt$\n\n**Muunnokset:** $25\\,\\text{min} = 25 \\cdot 60\\,\\text{s} = 1500\\,\\text{s}$; lopuksi $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:** $E = 36\\,\\text{V}\\cdot 8{,}0\\,\\text{A}\\cdot 1500\\,\\text{s} = 36\\,\\text{V}\\cdot 12\\,000\\,\\text{C} = 432\\,000\\,\\text{J} = 432\\,\\text{kJ}$\n\n**Vastaus:** $4{,}3 \\cdot 10^{2}\\,\\text{kJ}$. Vastauksessa on kaksi merkitsevää numeroa, koska virrassa $8{,}0\\,\\text{A}$, jännitteessä $36\\,\\text{V}$ ja ajassa $25\\,\\text{min}$ on kaksi.\n\n**Järkevyys:** Arvio pyöreillä luvuilla: noin $300\\,\\text{J}$ sekunnissa ($36 \\cdot 8 \\approx 300$) ja noin $1500\\,\\text{s}$ antaa noin $450\\,000\\,\\text{J}$. Tulos on samaa suuruusluokkaa. Se on noin $0{,}12\\,\\text{kWh}$. Se sopii potkulaudan akulle, jonka energia on muutamia satoja wattitunteja."
+      "solution": "**Annettu:** akun jännite $U = 36\\,\\text{V}$, virta $I = 8{,}0\\,\\text{A}$, aika $t = 25\\,\\text{min}$\n\n**Kysytty:** akusta moottorille siirtynyt energia $E$ kilojouleina\n\n**Periaate:** Virta pysyy keskimäärin samana, joten moottorin läpi kulkenut varaus on $Q = It$. Jännite kertoo, kuinka paljon energiaa siirtyy jokaista coulombia kohti. Siksi energia on jännitteen ja varauksen tulo $E = UQ$.\n\n**Kaava:** $Q = It$ ja $E = UQ$, joten $E = UIt$\n\n**Muunnokset:** $25\\,\\text{min} = 25 \\cdot 60\\,\\text{s} = 1500\\,\\text{s}$; lopuksi $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:** $E = 36\\,\\text{V}\\cdot 8{,}0\\,\\text{A}\\cdot 1500\\,\\text{s} = 36\\,\\text{V}\\cdot 12\\,000\\,\\text{C} = 432\\,000\\,\\text{J} = 432\\,\\text{kJ}$\n\n**Vastaus:** $4{,}3 \\cdot 10^{2}\\,\\text{kJ}$. Vastauksessa on kaksi merkitsevää numeroa, koska virrassa $8{,}0\\,\\text{A}$, jännitteessä $36\\,\\text{V}$ ja ajassa $25\\,\\text{min}$ on kaksi.\n\n**Järkevyys:** Arvio pyöreillä luvuilla: noin $300\\,\\text{J}$ sekunnissa ($36 \\cdot 8 \\approx 300$) ja noin $1500\\,\\text{s}$ antaa noin $450\\,000\\,\\text{J}$. Tulos on samaa suuruusluokkaa. Se on noin $0{,}12\\,\\text{kWh}$. Se sopii potkulaudan akulle, jonka energia on muutamia satoja wattitunteja."
     },
     {
       "id": "tehtavat",
@@ -385,7 +386,7 @@
           "feedback": "Jaoit ajan virralla. Varaus on virran ja ajan tulo, $Q = It$."
         }
       ],
-      "solution": "**Annettu:** virta $I = 2{,}0\\,\\text{A}$, aika $t = 45\\,\\text{min}$\n\n**Kysytty:** latausjohdon läpi kulkenut varaus $Q$ yksikössä $\\text{C}$\n\n**Periaate:** Virta pysyy samana koko latauksen ajan. Kulkenut varaus saadaan siis virran määritelmästä: virta on varaus aikayksikössä.\n\n**Kaava:** $I = \\dfrac{Q}{t}$, josta $Q = It$\n\n**Muunnokset:** $45\\,\\text{min} = 45 \\cdot 60\\,\\text{s} = 2700\\,\\text{s}$\n\n**Sijoitus:** $Q = 2{,}0\\,\\text{A}\\cdot 2700\\,\\text{s} = 5400\\,\\text{C}$\n\n**Vastaus:** $5{,}4 \\cdot 10^{3}\\,\\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska virrassa $2{,}0\\,\\text{A}$ ja ajassa $45\\,\\text{min}$ on kaksi.\n\n**Järkevyys:** Joka sekunti kulkee $2\\,\\text{C}$, ja $45$ minuutissa on $2700$ sekuntia. Varaus on siis kaksinkertainen sekuntimäärä. Ampeeritunteina se on $5400\\,\\text{C} : 3600\\,\\text{s} = 1{,}5\\,\\text{Ah} = 1500\\,\\text{mAh}$. Se on noin kolmasosa tavallisen puhelimen akun varauksesta.",
+      "solution": "**Annettu:** virta $I = 2{,}0\\,\\text{A}$, aika $t = 45\\,\\text{min}$\n\n**Kysytty:** latausjohdon läpi kulkenut varaus $Q$ yksikössä $\\text{C}$\n\n**Periaate:** Virta pysyy samana koko latauksen ajan. Kulkenut varaus saadaan siis virran määritelmästä: virta on varaus aikayksikössä.\n\n**Kaava:** $I = \\dfrac{Q}{t}$, josta $Q = It$\n\n**Muunnokset:** $45\\,\\text{min} = 45 \\cdot 60\\,\\text{s} = 2700\\,\\text{s}$\n\n**Sijoitus:** $Q = 2{,}0\\,\\text{A}\\cdot 2700\\,\\text{s} = 5400\\,\\text{C}$\n\n**Vastaus:** $5{,}4 \\cdot 10^{3}\\,\\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska virrassa $2{,}0\\,\\text{A}$ ja ajassa $45\\,\\text{min}$ on kaksi.\n\n**Järkevyys:** Joka sekunti kulkee $2\\,\\text{C}$, ja $45$ minuutissa on $2700$ sekuntia. Varaus on siis kaksinkertainen sekuntimäärä. Ampeeritunteina se on $5400\\,\\text{C} = 5400\\,\\text{As}$ eli $5400\\,\\text{As} : 3600\\,\\text{s/h} = 1{,}5\\,\\text{Ah} = 1500\\,\\text{mAh}$. Se on noin kolmasosa tavallisen puhelimen akun varauksesta.",
       "practice": "Harjoittele yksikkömuunnoksia tason 2 tehtävissä."
     },
     {

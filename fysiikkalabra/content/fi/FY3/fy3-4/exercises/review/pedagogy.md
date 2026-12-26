@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 265cacc52f973511
+CONTENT-HASH: 08a77b6cd7d53fe5
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi/FY3/fy3-4/exercises/exercises.json:115 — L1-09:n kysymys ei kerro kerroinsääntöä, jota suuruusluvun valinta tarvitsee — lisää sama lause kuin L2-09:ssä.
+- content/fi/FY3/fy3-4/exercises/solutions.md:219 and :257 — the order-of-magnitude rule is given as "yli 3" / "alle 3", while other FY3 solutions use the limit √10; a student sees two rules — "Kerroin $9{,}81$ on yli rajan $\sqrt{10} \approx 3{,}2$" and "Kerroin $1{,}0$ on alle rajan $\sqrt{10} \approx 3{,}2$".
 
 ## Checked
-- Delta: L2-06:n taulukossa alas ja ylös levenevän astian tilavuudet vaihdettu; suunta on nyt uskottavampi.
-- L2-06:n ratkaisu (väli 0,8–2,4 l, kolminkertainen määrä, erot 0,04 ja 0,06 kPa) pitää edelleen paikkansa.
-- Luettu diffi, L2-06:n tehtävä ja ratkaisu sekä L1-09; muuta tehtäväsarjaa ja kuvakaappauksia ei avattu.
+- Delta: L3-05 now states that the four parts are equally high and derives the height as H/4 = 5,00 m before the area, so the step can be followed.
+- The three-figure justification of F4 follows from 20,0 m, the exact division and the one-metre strip in the task text.
+- Atmospheric pressure 101 325 Pa gives 1013 N as written; conclusion unchanged.
+- "paikanpitäjiä" and "hydrostaattisen paineen muutos" are correct wording.
+- Judged from the diff and the task texts; captures not opened.

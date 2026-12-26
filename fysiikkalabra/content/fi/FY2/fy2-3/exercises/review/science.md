@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5625f814887098ed
+CONTENT-HASH: 0c80927c227cb204
 
 ## Blocking
 None.
@@ -8,13 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta judged: the mistake hints of 15 tasks and the L2-05 tolerance.
-- Every wrong value recomputed from the task data with the mistake its hint describes; all agree.
-- Unit mistakes: 3,6 MJ : 2,0 min = 1,8; 6,0 · 150 · 0,20 = 180; 15 · 60 = 900; 0,40 · 20 = 8. The hints name the right cause.
-- L1-04 and L1-10: line A 1500 W, B 500 W from the figure; 500 and 1/3 are the misreadings described.
-- L3-04: deficit 2800 MWh; with the surplus hours included 2000 MWh = 2 GWh.
-- L3-05: compressor always on 149,2 €; the old refrigerator's bill 69,20 €; saving 43,2 €.
-- L3-06: +15 snt/kWh · 8,0 kWh = 120 snt.
-- L2-05: 0,80 + 0,28 + 0,30 + 0,40 + 0,18 = 1,96 kWh; the 3 % tolerance also accepts 2,0 (two figures).
-- No wrong value is inside its answer's tolerance, and no two of one task overlap.
-- Hash the same at the start and at the end. The built page was not opened.
+- Delta judged: one principle line (3,6 MJ in 2,0 min) and the L1-09 answer line.
+- 3,6 · 10^6 J : 120 s = 30 kW. The new principle is right: average power needs no steady conversion.
+- L1-09: 5,0 · 735,5 W · 1800 s = 6 619 500 J ≈ 6,6 MJ, 1,84 kWh; the removed tolerance remark was not physics.
+- Both principles agree with the lesson's "kaava antaa aikavälin keskitehon".
+- Figure `graph-ab`: A 1500 W, B 500 W; description and code agree, no powers shown.
+- The built page was not opened.

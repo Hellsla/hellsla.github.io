@@ -57,7 +57,7 @@ Koska $E_\text{g} \approx hf = \tfrac{hc}{\lambda}$, energia-aukko on kääntäe
 ```
 
 ### Kynnysjännite
-Kun elektroni kulkee jännitteen $U$ yli, sähkökenttä tekee siihen työn $eU$, missä $e$ on alkeisvaraus. Juuri näin määriteltiin elektronivoltti luvussa *Valosähköinen ilmiö ja fotoni*. Jotta elektroni voisi synnyttää fotonin, jonka energia on $E_\text{g}$, sen on saatava jännitelähteeltä vähintään likimain tämä energia. Siksi LED ei pienellä jännitteellä juuri johda virtaa eikä säteile. Virta alkaa kasvaa jyrkästi, kun jännite saavuttaa LEDin **kynnysjännitteen** $U_\text{k}$, jolle $eU_\text{k} \approx E_\text{g} \approx hf$. Sinisen valon fotoni tarvitsee enemmän energiaa kuin punaisen, joten sinisen LEDin kynnysjännite on suurempi.
+Kun elektroni kulkee jännitteen $U$ yli, sähkökenttä tekee siihen työn $eU$, missä $e$ on alkeisvaraus. Juuri näin määriteltiin elektronivoltti luvussa *Valosähköinen ilmiö ja fotoni*. Jotta elektroni voisi synnyttää fotonin, jonka energia on $E_\text{g}$, sen on saatava jännitelähteeltä vähintään likimain tämä energia. Siksi LED ei pienellä jännitteellä juuri johda virtaa eikä säteile. Kynnys ei ole tarkka raja: hieman sen alapuolellakin kulkee pieni virta, ja LED voi hehkua heikosti. Virta alkaa kasvaa jyrkästi, kun jännite saavuttaa LEDin **kynnysjännitteen** $U_\text{k}$, jolle $eU_\text{k} \approx E_\text{g} \approx hf$. Sinisen valon fotoni tarvitsee enemmän energiaa kuin punaisen, joten sinisen LEDin kynnysjännite on suurempi.
 
 Kynnysjännitettä suurempi jännite kasvattaa virtaa, eli LEDin läpi kulkee sekunnissa enemmän elektroneja ja syntyy enemmän fotoneja. Yksittäisen fotonin energia ei kuitenkaan kasva, koska sen määrää energia-aukko. Ylimääräinen energia muuttuu LEDissä sisäenergiaksi, joka siirtyy lämpönä ympäristöön. LEDin väri pysyy siis samana, kun jännite kasvaa; vain valon kirkkaus kasvaa.
 
@@ -193,7 +193,7 @@ Yksinkertaistetussa mallissa $eU_\text{k} \approx hf$, joten kynnysjännite on l
 ```latex
 U_\text{k} \approx \frac{h}{e}\,f
 ```
-Kun usean eri värisen LEDin kynnysjännitteet piirretään kuvaajaksi $(f, U_\text{k})$, pisteet ovat likimain suoralla, jonka kulmakerroin on mallin mukaan noin $\tfrac{h}{e}$. Planckin vakiota arvioidaan kulmakertoimesta:
+Kun usean erivärisen LEDin kynnysjännitteet piirretään kuvaajaksi $(f, U_\text{k})$, pisteet ovat likimain suoralla, jonka kulmakerroin on mallin mukaan noin $\tfrac{h}{e}$. Planckin vakiota arvioidaan kulmakertoimesta:
 ```latex
 h \approx ek
 ```
@@ -278,7 +278,7 @@ Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälle
 Jos ero olisi kaikille LEDeille sama, se vain siirtäisi suoraa. Koska se vaihtelee LEDistä toiseen, kokeellinen kulmakerroin voi poiketa arvosta $\tfrac{h}{e}$, ja mittaus antaa Planckin vakiolle arvion, jolla on epävarmuutensa. Siksi Planckin vakio määritetään monen LEDin suorasta eikä yhdestä LEDistä. Epävarmuutta tuo myös LEDin spektrin leveys: huipun aallonpituus tunnetaan vain muutaman nanometrin tarkkuudella.
 
 ## Esimerkki
-Ryhmä mittasi viiden eri värisen LEDin kynnysjännitteet ja sovitti pisteisiin $(f, U_\text{k})$ suoran. Sovitettu suora kulkee pisteiden $(4{,}50 \cdot 10^{14}\,\text{Hz};\ 1{,}74\,\text{V})$ ja $(7{,}50 \cdot 10^{14}\,\text{Hz};\ 2{,}96\,\text{V})$ kautta. Alkeisvaraus on $e = 1{,}602 \cdot 10^{-19}\,\text{C}$. Minkä arvon ryhmä sai Planckin vakiolle?
+Ryhmä mittasi viiden erivärisen LEDin kynnysjännitteet ja sovitti pisteisiin $(f, U_\text{k})$ suoran. Sovitettu suora kulkee pisteiden $(4{,}50 \cdot 10^{14}\,\text{Hz};\ 1{,}74\,\text{V})$ ja $(7{,}50 \cdot 10^{14}\,\text{Hz};\ 2{,}96\,\text{V})$ kautta. Alkeisvaraus on $e = 1{,}602 \cdot 10^{-19}\,\text{C}$. Minkä arvon ryhmä sai Planckin vakiolle?
 
 <!-- vaihe -->
 
@@ -327,7 +327,7 @@ Toinen virhe on luulla, että mittaus on epäonnistunut, jos kuvaajan $(f, U_\te
 
 ## Tiivistelmä
 - LEDissä elektroni putoaa puolijohteen johtavuusvyöstä valenssivyön aukkoon ja synnyttää yhden fotonin, jonka energia on likimain energia-aukon suuruinen: $hf \approx E_\text{g}$.
-- LED alkaa johtaa ja säteillä, kun jännite saavuttaa kynnysjännitteen: $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$. Lyhyemmän aallonpituuden LED tarvitsee suuremman kynnysjännitteen.
+- LEDin virta ja valo kasvavat jyrkästi, kun jännite saavuttaa kynnysjännitteen (raja ei ole tarkka): $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$. Lyhyemmän aallonpituuden LED tarvitsee suuremman kynnysjännitteen.
 - Kynnysjännite saadaan jatkamalla $(U, I)$-kuvaajan suora osa jänniteakselille.
 - Mallissa kuvaajan $(f, U_\text{k})$ kulmakerroin on noin $\tfrac{h}{e}$, joten Planckin vakiota arvioidaan kulmakertoimesta: $h \approx ek$. Suoran ei tarvitse kulkea origon kautta, ja kokeellinen kulmakerroin voi poiketa arvosta $\tfrac{h}{e}$.
 - Hehkulampun spektri on jatkuva, LEDin spektri kapea kaista ja laserdiodin spektri hyvin kapea viiva.

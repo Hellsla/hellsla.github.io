@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 25ee71bcdeb03532
+CONTENT-HASH: eaed7ec67ba26c20
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta only: L1-01 (replaced), L3-02 (turned into a reasoning task) and answers.py. The hash was 25ee71bcdeb03532 at both the start and the end.
-- I recomputed both tasks in one script (scratchpad rc.py):
-  - L1-01: 4.50e-19 J / 1.602e-19 J/eV = 2.809 eV, rounded to 2.81 eV. answers.py also gives 2.808989.
-  - Three significant figures is right, and tolerance 0.02 is fine.
-  - The photon is at 441 nm, so the "visible" claim in the reasonableness check is right.
-- L3-02 numbers:
-  - hc/λ = 0.0827 eV (82.7 meV), which lies inside the given 0.08–0.5 eV.
-  - 1.7/0.5 = 3.4 supports "more than three times".
-  - The ratio check holds: 1.7/0.083 ≈ 20.6 and 15 000/730 ≈ 20.5.
-- L3-02 physics: it uses the exact-match absorption condition of the lesson. "No vibrational gap matches a visible photon" is a fair simplification (C). The task gives every datum the model answer uses.
-- The text-task fields (unit "", tolerance 0.02) follow the set's pattern, and answers.py rightly gives no number.
-- The numbers and claims are the same as in the Finnish set.
+- Delta review: three wording changes in solutions.md; exercises.json and figures.json changes are teacher-approved.
+- L2-07: 577.0 − 404.7 = 172.3 nm, so the range 172 nm is right; my fit gives 12.01 nm/mm, 299.6 nm and a largest deviation of 0.76 nm, and 496.6 nm at 16.4 mm.
+- L3-04: the pairs E₁ + (E₃ − E₁) and E₂ + (E₃ − E₂) both give E₃; the new wording says so correctly.
+- L3-05: the share is internal energy divided by the absorbed photon's energy, as computed.
+- Hash the same at start and end.

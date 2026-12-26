@@ -187,7 +187,7 @@
       "id": "fy8-15-L2-02",
       "level": 2,
       "text": "The lambda baryon $\\Lambda^0$ decays by the reaction $\\Lambda^0 \\to p + \\pi^-$. How much energy is released in the decay? The masses are $m_\\Lambda = 1115.683\\,\\tfrac{\\text{MeV}}{c^2}$, $m_p = 938.272\\,\\tfrac{\\text{MeV}}{c^2}$ and $m_\\pi = 139.570\\,\\tfrac{\\text{MeV}}{c^2}$ (Particle Data Group 2024). Answer in megaelectronvolts.",
-      "answer": 37.84,
+      "answer": 37.841,
       "unit": "MeV",
       "tolerance": 0.005,
       "mistakes": [

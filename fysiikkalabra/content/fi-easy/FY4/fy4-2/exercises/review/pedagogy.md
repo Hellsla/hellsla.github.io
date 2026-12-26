@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e6551c10e0121e64
+CONTENT-HASH: 1f0ebf44234a60c4
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy4-2-L3-04 — neljä kiihtyvyyttä kahdessa näyttölohkossa, välissä yksinäinen "ja" (aiempi) — samaan aligned-lohkoon.
+- solutions.md:247 — ”ks.” on selkokielessä vaikea, ja luvun nimi ei erotu — ”(Katso FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*.)”.
 
 ## Checked
-- The new sentence explains why the acceleration and braking terms are subtracted, which improves followability.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).
+- L2-05-järkevyys: suoran arvo 2,73 m/s on sama kuin kulmakertoimen laskussa käytetty piste.
+- Suuruusluokan rajan perustelu (√10 ≈ 3,2) auttaa opiskelijaa; vastaus ei muutu.
+- Delta: vain muuttuneet rivit; muu nojaa aiempaan PASS-raporttiin. Kuvakaappauksia ei avattu.

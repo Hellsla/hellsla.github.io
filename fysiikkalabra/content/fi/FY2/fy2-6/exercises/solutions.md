@@ -66,7 +66,7 @@ Tuuli on uusiutuva mutta sääriippuvainen, joten uusiutuva ei tarkoita aina saa
 
 ## fy2-6-L1-07
 **Kysytty:** mitä säätövoimalla tarkoitetaan
-**Periaate:** Sähköverkossa tuotannon on oltava joka hetki yhtä suuri kuin kulutuksen. Säätövoima on tuotantoa, jonka tehoa voi nostaa ja laskea tarpeen mukaan. Perusvoima tuottaa tasaisesti, ja sääriippuvaisen tuotannon teho vaihtelee ilman, että sitä voi päättää.
+**Periaate:** Sähköverkossa tuotannon ja tuonnin on joka hetki katettava kulutus. Säätövoima on tuotantoa, jonka tehoa voi nostaa ja laskea tarpeen mukaan. Perusvoima tuottaa tasaisesti, ja sääriippuvaisen tuotannon teho vaihtelee ilman, että sitä voi päättää.
 **Mallivastaus:** Säätövoimaa on voimalaitos, jonka tehoa voi muuttaa nopeasti kulutuksen mukaan, kuten vesivoimala.
 
 Tasaisesti koko vuoden tuottava ydinvoimala on perusvoimaa, ei säätövoimaa.
@@ -127,7 +127,7 @@ Se on väärin, koska tuuli ei puhalla koko ajan, joten energia lasketaan keskit
 **Muunnokset:** $14\,\text{TWh} = 14 \cdot 10^{9}\,\text{kWh}$ ja $1{,}6\,\text{GW} = 1{,}6 \cdot 10^{6}\,\text{kW}$.
 **Sijoitus:** $t = 14 \cdot 10^{9}\,\text{kWh} : (1{,}6 \cdot 10^{6}\,\text{kW}) = 8750\,\text{h}$
 **Vastaus:** $8800\,\text{h}$ eli $8{,}8 \cdot 10^{3}\,\text{h}$, kaksi merkitsevää numeroa kuten tehossa $1{,}6\,\text{GW}$.
-**Järkevyys:** Vuodessa on $8760\,\text{h}$, joten tulos on lähes koko vuosi: yksi suuri ydinvoimala tuottaisi täydellä teholla koko Suomen vesivoiman vuosienergian.
+**Järkevyys:** Vuodessa on $8760\,\text{h}$, ja laskettu arvo $8750\,\text{h}$ on lähes koko vuosi. Pyöristetty $8800\,\text{h}$ on vuotta pidempi vain siksi, että lähtötiedot on annettu kahden numeron tarkkuudella. Yksi suuri ydinvoimala tuottaisi siis täydellä teholla vuodessa suunnilleen saman energian kuin Suomen vesivoima.
 
 ## fy2-6-L2-03
 **Annettu:** ydinvoiman energia $31\,\text{TWh}$, yhden tuulivoimalan vuosienergia $12\,\text{GWh}$
@@ -210,7 +210,7 @@ $$. Tuulivoiman energia kasvoi $20{,}0 : 1{,}5 \approx 13$-kertaiseksi, joten os
 
 ## fy2-6-L2-06
 **Annettu:** puistot A $30\,\text{MW}$, $84\,\text{GWh}$; B $60\,\text{MW}$, $150\,\text{GWh}$; C $12\,\text{MW}$, $35\,\text{GWh}$; vuosi $8760\,\text{h}$
-**Kysytty:** keskitehon osuus nimellistehosta jokaiselle puistolle, ja onko oppilaan väite oikein
+**Kysytty:** keskitehon osuus nimellistehosta jokaiselle puistolle, ja onko opiskelijan väite oikein
 **Periaate:** Keskiteho on vuosienergia jaettuna vuoden tuntimäärällä, $P_\text{ka} = E : t$. Sen osuus nimellistehosta kertoo nimellistehon hyödyntämisen. Vuosienergia riippuu myös nimellistehon suuruudesta, joten suurin vuosienergia ei kerro osuutta.
 **Kaava:** $E = P_\text{ka}\, t$, josta $P_\text{ka} = \dfrac{E}{t}$, ja $o = \dfrac{P_\text{ka}}{P_\text{nim}}$
 **Muunnokset:** $E_\text{A} = 84\,\text{GWh} = 84\,000\,\text{MWh}$, $E_\text{B} = 150\,000\,\text{MWh}$ ja $E_\text{C} = 35\,000\,\text{MWh}$.
@@ -228,7 +228,7 @@ P_\text{C} &= 35\,000\,\text{MWh} : 8760\,\text{h} \\
 o_\text{C} &= 4{,}0\,\text{MW} : 12\,\text{MW} = 0{,}33
 \end{aligned}
 ```
-**Vastaus:** Oppilas ei ole oikeassa. Puisto B tuottaa eniten energiaa, koska sen nimellisteho on suurin, mutta se hyödyntää nimellistehoaan huonoiten ($29\,\%$). Virhe on sekoittaa vuosienergia ja nimellistehon hyödyntäminen: energia kasvaa nimellistehon mukana, joten osuus on laskettava jakamalla keskiteho nimellisteholla. Paras on puisto C, jonka keskiteho on $33\,\%$ nimellistehosta, kaksi merkitsevää numeroa kuten nimellistehoissa.
+**Vastaus:** Opiskelija ei ole oikeassa. Puisto B tuottaa eniten energiaa, koska sen nimellisteho on suurin, mutta se hyödyntää nimellistehoaan huonoiten ($29\,\%$). Virhe on sekoittaa vuosienergia ja nimellistehon hyödyntäminen: energia kasvaa nimellistehon mukana, joten osuus on laskettava jakamalla keskiteho nimellisteholla. Paras on puisto C, jonka keskiteho on $33\,\%$ nimellistehosta, kaksi merkitsevää numeroa kuten nimellistehoissa.
 **Järkevyys:** Jos puisto B toimisi koko vuoden nimellisteholla, se tuottaisi $60\,\text{MW} \cdot 8760\,\text{h} = 525\,600\,\text{MWh} \approx 526\,\text{GWh}$, ja $150 : 526 = 0{,}29$. Kaikki osuudet ovat alle yksi ja noin kolmasosan luokkaa, kuten tuulivoimalle on tyypillistä, koska tuuli vaihtelee.
 
 ## fy2-6-L2-07
@@ -257,7 +257,7 @@ Taulukko ei kerro tehon säädettävyyttä, kustannuksia, sääriippuvuutta, maa
 ## fy2-6-L3-01
 **Annettu:** kulutus $11\,\text{GW}$, ydinvoima $3{,}5\,\text{GW}$, tuulivoiman nimellisteho $9{,}0\,\text{GW}$ ja toteutunut teho $4{,}0\,\%$ siitä
 **Kysytty:** muiden voimaloiden ja tuonnin tuotettava teho $P_\text{muut}$ gigawatteina
-**Periaate:** Sähköverkossa tuotannon ja kulutuksen on oltava yhtä suuret joka hetki, joten puuttuva teho on kulutus miinus sääriippuvan ja tasaisen tuotannon teho.
+**Periaate:** Sähköverkossa tuotannon ja tuonnin on yhdessä katettava kulutus joka hetki, joten puuttuva teho on kulutus miinus sääriippuvaisen ja tasaisen tuotannon teho.
 **Kaava:** $P_\text{kulutus} = P_\text{ydin} + P_\text{tuuli} + P_\text{muut}$ ja $P_\text{tuuli} = 0{,}040 \cdot P_\text{tuuli,nim}$, joten $$ \begin{aligned} P_\text{muut} &= P_\text{kulutus} - P_\text{ydin} \\ &- 0{,}040 \cdot P_\text{tuuli,nim} \end{aligned} $$
 **Muunnokset:** Ei tarvita: kaikki tehot ovat gigawatteina. Prosentti on $4{,}0\,\% = 0{,}040$.
 **Sijoitus:** $$
@@ -269,7 +269,7 @@ P_\text{muut} &= 11\,\text{GW} - 3{,}5\,\text{GW} \\
 &= 7{,}14\,\text{GW}
 \end{aligned}
 $$
-**Vastaus:** $7{,}1\,\text{GW}$, kaksi merkitsevää numeroa kuten tuulivoiman nimellistehossa $9{,}0\,\text{GW}$.
+**Vastaus:** $7{,}1\,\text{GW}$ eli noin $7\,\text{GW}$. Kulutus $11\,\text{GW}$ on annettu gigawatin tarkkuudella, joten erotus on yhtä karkea. Desimaali näyttää, että tuulivoima antaa vielä $0{,}36\,\text{GW}$.
 **Järkevyys:** Tuulivoima kattaa heikolla tuulella vain noin $0{,}36 : 11 \approx 3\,\%$ kulutuksesta, joten suurin osa puuttuvasta tehosta on tuotettava säädettävästi: vesivoimalla, polttoaineilla tai tuonnilla. Siksi sääriippuvainen tuotanto tarvitsee rinnalleen säädettävää.
 
 ## fy2-6-L3-02
@@ -309,7 +309,7 @@ Sama vuosienergia ei siis tarkoita, että voimala korvaa toisen joka hetki.
 ## fy2-6-L3-04
 **Annettu:** tuulivoiman nimellisteho $P_\text{nim} = 9{,}0\,\text{GW}$, ydinvoima $P_\text{ydin} = 3{,}5\,\text{GW}$ koko viikon, päiväkohtaiset $P_\text{tuuli}$ ja $P_\text{kulutus}$ taulukosta, viikko $168\,\text{h}$
 **Kysytty:** a) tuulivoiman viikon energia ja keskiteho osuutena nimellistehosta; b) muiden voimaloiden ja tuonnin päiväkohtainen teho, sen suurin arvo; c) mitä vaihtelu vaatii järjestelmältä
-**Periaate:** Verkossa tuotannon on vastattava kulutusta joka hetki, joten muiden on tuotettava kulutus miinus ydin- ja tuulivoima. Tuulivoiman viikon energia on päivien tehojen summa kerrottuna vuorokauden pituudella, koska teho on kunakin päivänä keskimäärin vakio.
+**Periaate:** Verkossa tuotannon ja tuonnin on vastattava kulutusta joka hetki, joten muiden on tuotettava kulutus miinus ydin- ja tuulivoima. Tuulivoiman viikon energia on päivien tehojen summa kerrottuna vuorokauden pituudella, koska teho on kunakin päivänä keskimäärin vakio.
 **Kaava:** $E = P t$ kunakin päivänä, joten $E_\text{tuuli} = \left(\sum P_\text{tuuli}\right) \Delta t_\text{päivä}$. Keskiteho on $P_\text{ka} = \dfrac{E_\text{tuuli}}{\Delta t_\text{viikko}}$. Teho on tasapainossa: $$ \begin{aligned} P_\text{kulutus} &= P_\text{ydin} + P_\text{tuuli} \\ &+ P_\text{muut} \end{aligned} $$ joten $$ \begin{aligned} P_\text{muut} &= P_\text{kulutus} \\ &- P_\text{ydin} - P_\text{tuuli} \end{aligned} $$
 **Muunnokset:** Ei tarvita: tehot ovat gigawatteina ja energia lasketaan gigawattitunteina. Viikossa on $7 \cdot 24\,\text{h} = 168\,\text{h}$.
 **Sijoitus:** a) Tuulivoiman päiväkohtaisten tehojen summa on $$
@@ -336,7 +336,7 @@ P_\text{la} &= 8{,}7 - 3{,}5 - 4{,}2 = 1{,}0 \\
 P_\text{su} &= 8{,}4 - 3{,}5 - 5{,}4 = -0{,}5
 \end{aligned}
 ```
-**Vastaus:** a) $490\,\text{GWh}$ ja $32\,\%$ nimellistehosta. b) Suurin tarve on torstaina, $6{,}7\,\text{GW}$, kaksi merkitsevää numeroa kuten tuulivoiman nimellistehossa $9{,}0\,\text{GW}$. c) Muun järjestelmän tehon on vaihdeltava suuresti: tarve oli $6{,}7\,\text{GW}$ torstaina ja vain $1{,}0\,\text{GW}$ lauantaina, eli arkipäivien ja lauantain välillä vaihtelu on $5{,}7\,\text{GW}$, ja sunnuntai mukaan lukien ($-0{,}5\,\text{GW}$) peräti $7{,}2\,\text{GW}$ muutamassa päivässä. Keskiviikosta torstaihin tuuli tuotti vain noin $0{,}4$–$0{,}6\,\text{GW}$, vaikka nimellisteho on $9{,}0\,\text{GW}$, joten nimellisteho ei takaa tuotantoa. Tarvitaan säädettävää tuotantoa (esimerkiksi vesivoimaa), tuontia tai energiavarastoja heikon tuulen päiviksi. Sunnuntaina tuotanto ylittää kulutuksen $0{,}5\,\text{GW}$:lla, joten ylimääräinen sähkö on vietävä, varastoitava tai tuotantoa on vähennettävä.
+**Vastaus:** a) $490\,\text{GWh}$ ja $32\,\%$ nimellistehosta. b) Suurin tarve on torstaina, $6{,}7\,\text{GW}$, yhden desimaalin tarkkuudella kuten taulukon tehot. c) Muun järjestelmän tehon on vaihdeltava suuresti: tarve oli $6{,}7\,\text{GW}$ torstaina ja vain $1{,}0\,\text{GW}$ lauantaina, eli arkipäivien ja lauantain välillä vaihtelu on $5{,}7\,\text{GW}$, ja sunnuntai mukaan lukien ($-0{,}5\,\text{GW}$) peräti $7{,}2\,\text{GW}$ muutamassa päivässä. Keskiviikosta torstaihin tuuli tuotti vain noin $0{,}4$–$0{,}6\,\text{GW}$, vaikka nimellisteho on $9{,}0\,\text{GW}$, joten nimellisteho ei takaa tuotantoa. Tarvitaan säädettävää tuotantoa (esimerkiksi vesivoimaa), tuontia tai energiavarastoja heikon tuulen päiviksi. Sunnuntaina tuotanto ylittää kulutuksen $0{,}5\,\text{GW}$:lla, joten ylimääräinen sähkö on vietävä, varastoitava tai tuotantoa on vähennettävä.
 **Järkevyys:** Päiväkohtaisten kulutustehojen summa $$
 \begin{aligned}
 &9{,}5 + 9{,}8 + 10{,}2 + 10{,}6 \\

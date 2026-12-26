@@ -569,5 +569,6 @@
   "expected": 0,
   "tol": 0,
   "note": "no label overlaps when the piston is up (B, Q = 1000 J)"
- }
+ },
+ {"expr": "window.simState.paluu === 'sama paine' && window.simState.onPiston === 2 ? 1 : 0", "setup": "const s=document.querySelector('#sim-root select'); s.value='sama paine'; s.dispatchEvent(new Event('change',{bubbles:true}));", "expected": 1, "tol": 0, "note": "both return ways show the same two weights on the piston"}
 ]

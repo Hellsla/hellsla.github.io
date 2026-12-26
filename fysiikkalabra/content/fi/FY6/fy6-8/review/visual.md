@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 099cfae485e31029
+CONTENT-HASH: d1ccd7e10d2327ae
 
 ## Blocking
 - None.
@@ -8,8 +8,4 @@ CONTENT-HASH: 099cfae485e31029
 - None.
 
 ## Checked
-- Delta review of the diff (table precision in the three experiments).
-- Own 390 px captures from preview (details open, hidden parts revealed; page width 390 px, no KaTeX errors): experiment 1 after "Aseta alkutila" and one recorded row: I and U show three decimals with a decimal comma, table fits. Experiments 2 and 3 use the same setting and were not recorded.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff; fy6-8-sim-390, fig-1–9, 13-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.

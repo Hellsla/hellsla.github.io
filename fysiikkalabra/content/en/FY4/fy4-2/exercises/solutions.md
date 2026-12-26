@@ -158,7 +158,7 @@ The depth of the well is therefore about $20\,\text{m}$. The mass is not needed,
 **Conversions:** The velocities are in $\text{m/s}$ and the times in seconds, so the slope is in $\text{m/s}^2$. No conversions are needed.
 **Substitution:** The slope is obtained from two points of the line far from each other: $a = \dfrac{2.73\,\text{m/s} - 0.22\,\text{m/s}}{3.0\,\text{s} - 0\,\text{s}} \approx 0.84\,\text{m/s}^2$. Check with the end points of the data: $\dfrac{2.71\,\text{m/s} - 0.21\,\text{m/s}}{3.0\,\text{s}} \approx 0.83\,\text{m/s}^2$.
 **Answer:** $0.84\,\text{m/s}^2$, two significant figures, because the velocities of the measurements are given to two decimal places and the points scatter slightly.
-**Reasonableness:** The initial velocity $0.22\,\text{m/s}$ is close to the measured $0.21\,\text{m/s}$, and the value of the fit at $3.0\,\text{s}$ is $0.22\,\text{m/s} + 0.84\,\text{m/s}^2 \cdot 3.0\,\text{s} \approx 2.74\,\text{m/s}$, close to the measured $2.71\,\text{m/s}$. The acceleration is small compared with $g = 9.81\,\text{m/s}^2$, as it should be on a gentle slope.
+**Reasonableness:** The initial velocity $0.22\,\text{m/s}$ is close to the measured $0.21\,\text{m/s}$, and the value of the fit at $3.0\,\text{s}$ is $2.73\,\text{m/s}$, close to the measured $2.71\,\text{m/s}$. The acceleration is small compared with $g = 9.81\,\text{m/s}^2$, as it should be on a gentle slope.
 
 ## fy4-2-L2-06
 **Given:** the $(t,x)$ points of the table, six measurements in the range $0 \ldots 2.0\,\text{s}$; the cart starts from rest at the position $x_0 = 0$
@@ -192,7 +192,7 @@ The distance is the area under the $(t,v)$ graph, and when the velocity is assum
 **Formula:** The acceleration is $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v_2 - v_1}{t_2 - t_1}$. The distance is the area under the $(t,v)$ graph: in an interval a rectangle $v_1\,\Delta t$ and a triangle $\tfrac{1}{2}\,(v_2 - v_1)\,\Delta t$, so $\Delta s = \dfrac{v_1 + v_2}{2} \cdot \Delta t$; the total distance is the sum of the distances of the intervals
 **Conversions:** Convert the velocities to $\text{m/s}$: $v = \dfrac{v_{\text{km/h}}}{3.6}$. The values are $0$, $10.0$, $17.2$, $23.1$ and $27.8\,\text{m/s}$.
 **Substitution:** a) The accelerations are ($\text{m/s}^2$) $$\begin{aligned} \dfrac{10.0 - 0}{2.0} &= 5.0, \\ \dfrac{17.2 - 10.0}{2.0} &= 3.6, \\ \dfrac{23.1 - 17.2}{2.0} &\approx 2.9 \end{aligned}$$ and $$\dfrac{27.8 - 23.1}{2.0} \approx 2.4$$ (calculated with unrounded velocities). b) The distances of the intervals are $10.0\,\text{m}$, $27.2\,\text{m}$, $40.3\,\text{m}$ and $50.8\,\text{m}$. Their sum is $128.3\,\text{m}$.
-**Answer:** a) The acceleration is not constant: it decreases in every interval from $5.0\,\text{m/s}^2$ to $2.4\,\text{m/s}^2$, so the $(t,v)$ graph curves towards a gentler slope and is not a straight line. The change is much larger than the inaccuracy of the reading. b) The distance is about $130\,\text{m}$, two significant figures, because the velocities and times are given with two figures. The graph is convex upwards, so the straight chord of each interval runs below the curve and the real distance is slightly greater than the calculated one.
+**Answer:** a) The acceleration is not constant: it decreases in every interval from $5.0\,\text{m/s}^2$ to $2.4\,\text{m/s}^2$, so the $(t,v)$ graph curves towards a gentler slope and is not a straight line. The change is much larger than the inaccuracy of the reading. b) The distance is about $130\,\text{m}$, two significant figures, because the velocities and times are given with two figures. If the speed also curves towards a gentler slope within each interval, the straight chord of the interval runs below the curve and the real distance is slightly greater than the calculated one. This is an assumption: five measured points alone do not show how the speed changed between them.
 **Reasonableness:** If the acceleration were on average $27.8\,\text{m/s} : 8.0\,\text{s} \approx 3.5\,\text{m/s}^2$ the whole time, the distance would be $\tfrac{1}{2} \cdot 27.8\,\text{m/s} \cdot 8.0\,\text{s} \approx 111\,\text{m}$. The calculated distance is greater, because the car reaches a high speed early.
 
 The result is below the $222\,\text{m}$ that would be travelled at the final velocity $27.8\,\text{m/s}$ the whole time, as it should be, and an acceleration of $5\,\text{m/s}^2$ is about half of $g$, which is a usual initial acceleration for a car.
@@ -270,7 +270,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, that is $s_2 = 16\,\text{m}$
 
 **Estimate in your head.** The average speed is about $35\,\text{m/s}$ and the time about $25\,\text{s}$, so $s \approx 35 \cdot 25 \approx 900\,\text{m}$, about $10^{3}\,\text{m}$.
 
-**Closer calculation.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, that is $8.8\cdot10^{2}\,\text{m}$. The factor $8.8$ is above $3$, so the order of magnitude is $10^{3}\,\text{m}$.
+**Closer calculation.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, that is $8.8\cdot10^{2}\,\text{m}$. The factor $8.8$ is above $3$, so the order of magnitude is $10^{3}\,\text{m}$. The limit is about $3$ ($\sqrt{10} \approx 3.2$; see the FY1 chapter Physics as a science and the scales of the universe).
 
 **Answer:** $10^{3}\,\text{m}$.
 

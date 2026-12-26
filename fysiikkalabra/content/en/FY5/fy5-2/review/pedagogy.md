@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: cdf001fe863fad19
+CONTENT-HASH: 73979df7dea921ed
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY5/fy5-2/inquiry.json:295 — the prompt asks in which direction the bolt "pull[s]" the board; with the bolt below the board, "pull" nearly gives away "down". — "In which direction is the force of the bolt on the board?"
-- content/en/FY5/fy5-2/lesson.md:64 — "Choosing the reference point" is one paragraph of well over 120 words. — Split after "does not appear in the moment condition" and before the figure's explanation.
+- content/en/FY5/fy5-2/lesson.md:66 — a 218-word paragraph — break at "If a force is not perpendicular".
+- content/en/FY5/fy5-2/inquiry.json (koe-2) — on a phone Experiment 2, the only test of Prediction 2, is folded under "More to investigate" — add "core": true.
 
 ## Checked
-- Read the whole packet (lesson.md, inquiry.json, exercises, solutions, exit ticket, sim spec); viewed contact sheets 1, 2 and the 1280 px simulation capture; docs/force-diagrams.md rules and checklist.
-- Path from moment to two conditions, centre of mass and toppling answers the opening question; slot goals only.
-- Both predictions are refutable by their experiments (values checked: 147/49 N; topple at 3.5 m); controls locked correctly.
-- Option feedback repairs each misconception with model values.
-- Force diagrams: error, draw and equations tasks present; lesson solutions show the diagram before the equations.
-- Figures legible at 390 px; worked example staged in seven steps.
-- Workload fits a lesson; transfer task optional with progressive hints.
+- Delta: the feedback of the correct option in Prediction 2 now compares the box's moment with the moment of the plank's own weight about support 2; correct (equal at 3.5 m) and followable.
+- It still names the evidence (N1 = 0, common centre of mass at support 2) and matches the Finnish text.

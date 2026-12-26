@@ -1,6 +1,3 @@
 # Formulas that were clipped on a phone (360 or 390 px, solutions open) when check_layout.py learned to see them (teacher 2026-11-15, work queue 5b).
 # page<TAB>formula. A page may keep them until its text changes; any other clipped formula fails the check. Rows are only ever removed
 # (fix the formula and delete its row; the file with its last row); written by `check_layout.py --write-known`, never by hand.
-en/fy4-11	\sqrt{(22.22\,\text{m/s})^2 - 2 \cdot 5.1\,\text{m/s}^2 \cdot (55 - 26
-fi-easy/fy4-11	\sqrt{(22{,}22\,\text{m/s})^2 - 2 \cdot 5{,}1\,\text{m/s}^2 \cdot (55 
-fy4-11	\sqrt{(22{,}22\,\text{m/s})^2 - 2 \cdot 5{,}1\,\text{m/s}^2 \cdot (55 

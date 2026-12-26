@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c75e88dbe4b07d14
+CONTENT-HASH: ed62a63495a9d5b6
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Recomputed: lamp 8,3 Ω at 1,5 V and 12 Ω at 3,0 V, tangent about 27 Ω, wire 4,8 m, transfer 0,408 Ω, table 22 Ω.
-- Changed picture (inside the metal): more collisions in the hot wire, electrons opposite to I; seen rendered.
-- Characteristic curves: R read as U : I, not as the slope; the resistor and lamp curves cross near 2,1 V, 0,21 A.
-- Resistivity law: R grows with l, falls with A; the drawn wires say the same.
-- Content hash the same at the start and at the end.
+- batch delta review: the prompt's new last sentence ("Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia") agrees with the last criterion, and the model answer's last two sentences answer it with the assumptions. No number changed; simulation not rerun.

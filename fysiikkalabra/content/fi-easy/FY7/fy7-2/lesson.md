@@ -69,7 +69,7 @@ Liike-energia on $|q|U$, joten se kaksinkertaistuu. Koska $\tfrac{1}{2}mv^2$ kak
 ```
 
 ### Magneettikenttä kääntää liikkuvaa varausta
-Magneettikenttä $\overline{B}$ (luku *Magneetit, magneettinen dipoli ja magneettikenttä*) ei vaikuta varaukseen, joka on levossa. Liikkuvaan varattuun hiukkaseen se vaikuttaa **magneettisella voimalla**. Tämä voima on kohtisuorassa sekä hiukkasen nopeutta $\overline{v}$ että kenttää $\overline{B}$ vastaan. Kohtisuorassa tarkoittaa suoraa kulmaa, kuten seinän ja lattian välillä.
+Magneettikenttä $\overline{B}$ (luku *Magneetit, magneettinen dipoli ja magneettikenttä*) ei kohdista voimaa pistemäiseen varaukseen, joka on levossa. Liikkuvaan varattuun hiukkaseen se vaikuttaa **magneettisella voimalla**. Tämä voima on kohtisuorassa sekä hiukkasen nopeutta $\overline{v}$ että kenttää $\overline{B}$ vastaan. Kohtisuorassa tarkoittaa suoraa kulmaa, kuten seinän ja lattian välillä.
 
 Voiman suunnan positiiviselle varaukselle antaa **oikean käden sääntö**. Ojenna oikea käsi niin, että peukalo osoittaa nopeuden suuntaan ja muut sormet osoittavat kentän suuntaan. Kämmen työntää silloin voiman suuntaan. Negatiiviseen varaukseen voima vaikuttaa vastakkaiseen suuntaan. Kun hiukkanen liikkuu kentän suuntaisesti, voima on nolla.
 

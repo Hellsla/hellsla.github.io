@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 030474959333df55
+CONTENT-HASH: ac9b7ed48b5b4218
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json, prism mistake feedback — "Toisen pinnan normaali on eri suuntaan" — write "Toisen pinnan normaali osoittaa eri suuntaan".
+- none
 
 ## Checked
-- contact-5 of the lesson's shots (exercise level 1 and start of level 2: layout intact).
-- The only changes are mistake feedbacks, which no capture shows; read from the diff: no plain quantities or symbols.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-11.html with the solutions open (changed steps only).
+- Cards: 11-13, 11-17, 11-18 (more decimals in the chains).
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

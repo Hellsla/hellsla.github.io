@@ -11,7 +11,7 @@
 ### Valo on poikittaista aaltoa
 Luvussa *Sähkömagneettinen säteily ja mustan kappaleen spektri* nähtiin, että valo on sähkömagneettista aaltoa. Sähkökenttä ja magneettikenttä värähtelevät kohtisuorassa toisiaan vastaan. Ne värähtelevät kohtisuorassa myös aallon etenemissuuntaa vastaan. Valo on siis poikittaista aaltoa, kuten aalto narussa (luku *Aaltojen synty ja eteneminen*). Poikittaisessa aallossa on tärkeää, mihin suuntaan värähtely tapahtuu. Valon **polarisaatiosuunta** on se suunta, jossa sähkökenttä värähtelee.
 
-Ääni on pitkittäistä aaltoa. Siinä väliaine värähtelee etenemissuunnassa, eikä värähtelylle jää muita suuntia. Siksi ääntä ei voi polarisoida. Valon voi polarisoida, ja se osoittaa, että valo on poikittaista aaltoa.
+Ilmassa etenevä ääni on pitkittäistä aaltoa. Siinä väliaine värähtelee etenemissuunnassa, eikä värähtelylle jää muita suuntia. Siksi ilmassa etenevää ääntä ei voi polarisoida. Valon voi polarisoida, ja se osoittaa, että valo on poikittaista aaltoa.
 
 ### Polarisoimaton ja polarisoitunut valo
 Auringon, kynttilän ja hehkulampun valo on **polarisoimatonta**. Sitä lähettävät valtavan monet atomit toisistaan riippumatta. Sähkökentän värähtelysuunta vaihtelee siksi satunnaisesti ja nopeasti. Kaikki suunnat, jotka ovat kohtisuorassa etenemissuuntaa vastaan, ovat keskimäärin yhtä yleisiä.
@@ -267,7 +267,7 @@ Seuraavassa kuvassa on kolme kalvoa. Keskimmäinen kalvo on vinossa. Jokaisen ka
 ### Heijastunut valo on osittain polarisoitunutta
 Eriste on aine, joka ei johda sähköä. Esimerkki on lasi. Kun polarisoimaton valo heijastuu eristeen pinnasta, pinnan suuntainen värähtely heijastuu voimakkaammin kuin muut värähtelyt. Heijastunut valo on siksi **osittain polarisoitunutta** pinnan suuntaisesti. Vaakasuorasta pinnasta heijastunut häikäisy on siis polarisoitunut enimmäkseen vaakasuunnassa. Näin käy myös veden ja märän asfaltin pinnassa.
 
-Polarisaation määrä riippuu tulokulmasta. Tietyssä kulmassa, Brewsterin kulmassa, heijastunut valo on täysin polarisoitunutta. Metallipinnasta heijastunut valo ei polarisoidu samalla tavalla.
+Polarisaation määrä riippuu tulokulmasta. Läpinäkyvän aineen, esimerkiksi veden tai lasin, pinnasta heijastunut valo on tietyssä kulmassa täysin polarisoitunutta. Tämä on Brewsterin kulma. Metallipinnasta heijastunut valo ei polarisoidu samalla tavalla.
 
 ### Polaroidut aurinkolasit
 **Polaroitujen aurinkolasien** linsseissä on polarisaattorikalvo, jonka läpäisysuunta on pystysuora. Kalvo absorboi järven tai tien pinnasta heijastuneen häikäisyn vaakasuuntaisen värähtelyn. Häikäisy himmenee siksi paljon. Muualta tuleva polarisoimaton valo himmenee vain puoleen, joten maisema näkyy hyvin.
@@ -388,7 +388,7 @@ Anturi mittaa valaistusvoimakkuutta $E$ luksiyksikössä ($\text{lx}$). Se on ve
 Huoneen taustavalo nostaa kaikkia lukemia saman verran, joten suora ei kulje origon kautta. Suoran vakiotermi on taustavalon osuus. Kulmakerroin on lukema, jonka näytön polarisoitunut valo antaa yksinään, kun kalvo on näytön polarisaation suuntainen. Kulman epävarmuus $\Delta\theta$ on muutaman asteen luokkaa, koska kalvon läpäisysuuntaa ei tiedetä tarkasti. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä ole täsmälleen samalla suoralla, koska mittauksissa on epävarmuutta.
 
 ### Brewsterin laki
-Valo tulee aineesta, jonka taitekerroin on $n_1$, aineeseen, jonka taitekerroin on $n_2$. Heijastunut valo on täysin polarisoitunutta yhdellä tulokulmalla. Tätä kulmaa sanotaan **Brewsterin kulmaksi** $\alpha_\text{B}$.
+Valo tulee läpinäkyvästä aineesta, jonka taitekerroin on $n_1$, toiseen läpinäkyvään aineeseen, jonka taitekerroin on $n_2$. Heijastunut valo on täysin polarisoitunutta yhdellä tulokulmalla. Tätä kulmaa sanotaan **Brewsterin kulmaksi** $\alpha_\text{B}$.
 
 Silloin heijastunut ja taittunut säde ovat kohtisuorassa toisiaan vastaan. Taitekulma on siis $\alpha_2 = 90^\circ - \alpha_\text{B}$, ja $\sin\alpha_2 = \cos\alpha_\text{B}$. Sijoitetaan tämä taittumislakiin (luku *Valon heijastuminen ja taittuminen*):
 ```kaavat
@@ -467,10 +467,10 @@ Toinen virhe on unohtaa, että polarisoimattoman valon intensiteetti puolittuu e
 Kolmas virhe on ajatella, että lisäkalvo voi vain vähentää läpi tulevaa valoa. Oletetaan, että kaksi polarisaattoria on ristissä. Kun niiden väliin laitetaan kolmas polarisaattori $45^\circ$:n kulmaan, läpi pääsee taas valoa. Keskimmäisen kalvon läpi tullut valo on polarisoitunut $45^\circ$:n kulmaan. Sillä on siksi komponentti myös viimeisen kalvon läpäisysuunnassa.
 
 ## Tiivistelmä
-- Valo on poikittaista aaltoa, joten se voidaan polarisoida. Polarisaatiosuunta on sähkökentän värähtelysuunta. Ääntä ei voi polarisoida, koska se on pitkittäistä aaltoa.
+- Valo on poikittaista aaltoa, joten se voidaan polarisoida. Polarisaatiosuunta on sähkökentän värähtelysuunta. Ilmassa etenevää ääntä ei voi polarisoida, koska se on pitkittäistä aaltoa.
 - Ihanteellinen polarisaattori päästää läpi puolet polarisoimattoman valon intensiteetistä. Läpi tullut valo on polarisoitunutta läpäisysuuntaan.
 - Kun polarisoitunut valo tulee toiseen polarisaattoriin eli analysaattoriin, läpi tulevan valon intensiteetti riippuu läpäisysuuntien välisestä kulmasta. Jos läpäisysuunnat ovat samat, kaikki ensimmäisen polarisaattorin läpi tullut valo pääsee läpi. Ristissä olevien polarisaattorien läpi ei pääse valoa. Jos niiden väliin asetetaan vinoon kolmas polarisaattori, valoa pääsee taas läpi.
-- Eristeen pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaisesti. Brewsterin kulmassa se on täysin polarisoitunutta. Polaroidut aurinkolasit, nestekidenäytöt ja 3D-lasit käyttävät polarisaatiota hyväksi.
+- Eristeen pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaisesti. Läpinäkyvän aineen pinnasta Brewsterin kulmassa heijastunut valo on täysin polarisoitunutta. Polaroidut aurinkolasit, nestekidenäytöt ja 3D-lasit käyttävät polarisaatiota hyväksi.
 - Syventävä: polarisoituneen valon intensiteetti analysaattorin jälkeen on $I = I_0 \cos^2\theta$ (Malusin laki). Brewsterin kulmalle pätee $\tan\alpha_\text{B} = n_2 : n_1$ (Brewsterin laki).
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: pöydällä on puhelin, jonka näyttö loistaa kirkkaana. Näytön päälle on asetettu vinosti neliön muotoinen harmaa polarisaattorikalvo. Kalvon alle jäävä osa näytöstä näyttää lähes mustalta. Kalvon kulma, joka on näytön ulkopuolella, näyttää vain vähän harmaalta." style="max-width:100%;font-size:24px">

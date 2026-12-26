@@ -2,7 +2,7 @@
 **Given:** proton, $q = 1.602 \cdot 10^{-19}\,\text{C}$, $v = 3.0 \cdot 10^{5}\,\text{m/s}$, $B = 0.25\,\text{T}$, velocity perpendicular to the field
 **Find:** the magnetic force $F_\text{m}$ on the proton in the form $\ldots \cdot 10^{-14}\,\text{N}$
 **Principle:** A charged particle moving in a magnetic field is acted on by a magnetic force. When the velocity is perpendicular to the field, $\sin 90^\circ = 1$ and the force is greatest.
-**Formula:** $F_\text{m} = qvB \sin\alpha$, when $\alpha = 90^\circ$: $F_\text{m} = qvB$
+**Formula:** $F_\text{m} = |q|vB \sin\alpha$, when $\alpha = 90^\circ$: $F_\text{m} = |q|vB$
 **Conversions:** Not needed: all quantities are in SI units, and $1\,\text{C} \cdot 1\,\tfrac{\text{m}}{\text{s}} \cdot 1\,\text{T} = 1\,\text{N}$.
 **Substitution:** $$\begin{aligned} F_\text{m} &= 1.602 \cdot 10^{-19}\,\text{C} \\ &\cdot 3.0 \cdot 10^{5}\,\tfrac{\text{m}}{\text{s}} \cdot 0.25\,\text{T} \\ &= 1.2015 \cdot 10^{-14}\,\text{N} \end{aligned}$$
 **Answer:** $1.2 \cdot 10^{-14}\,\text{N}$, two significant figures like the speed $3.0 \cdot 10^{5}\,\text{m/s}$ and the field $0.25\,\text{T}$.
@@ -21,12 +21,12 @@
 ## fy7-2-L1-03
 **Given:** $E = 4.0 \cdot 10^{4}\,\text{V/m}$, $B = 0.080\,\text{T}$, fields perpendicular to each other
 **Find:** the speed $v$ at which ions pass straight through, in kilometres per second
-**Principle:** An ion passing straight through the selector is acted on by an electric force $qE$ and a magnetic force $qvB$ that are equal and opposite, so the net force is zero and the path does not curve.
-**Formula:** $$\begin{aligned} \Sigma F &= 0 \\ F_\text{s} &= F_\text{m} \\ qE &= qvB \\ v &= \dfrac{E}{B} \end{aligned}$$
+**Principle:** An ion passing straight through the selector is acted on by an electric force $|q|E$ and a magnetic force $|q|vB$ that are equal and opposite, so the net force is zero and the path does not curve.
+**Formula:** $$\begin{aligned} \Sigma F &= 0 \\ F_\text{s} &= F_\text{m} \\ |q|E &= |q|vB \\ v &= \dfrac{E}{B} \end{aligned}$$
 **Conversions:** $\tfrac{\text{V/m}}{\text{T}} = \tfrac{\text{m}}{\text{s}}$; finally $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Substitution:** $v = \dfrac{4.0 \cdot 10^{4}\,\text{V/m}}{0.080\,\text{T}} = 5.0 \cdot 10^{5}\,\text{m/s} = 500\,\text{km/s}$
 **Answer:** $5.0 \cdot 10^{2}\,\text{km/s}$, or $500\,\text{km/s}$, two significant figures like the fields.
-**Reasonableness:** The result does not depend on the mass or the charge of the ion. The speed is about $0.2\,\%$ of the speed of light, a usual speed for an ion beam. Check: $qvB = q \cdot 5.0 \cdot 10^{5} \cdot 0.080 = q \cdot 4.0 \cdot 10^{4} = qE$.
+**Reasonableness:** The result does not depend on the mass or the charge of the ion. The speed is about $0.2\,\%$ of the speed of light, a usual speed for an ion beam. Check: $|q|vB = |q| \cdot 5.0 \cdot 10^{5} \cdot 0.080 = |q| \cdot 4.0 \cdot 10^{4} = |q|E$.
 
 ## fy7-2-L1-04
 **Given:** alpha particle, $q = 3.204 \cdot 10^{-19}\,\text{C}$, accelerating voltage $U = 1.5\,\text{kV}$, starts from rest
@@ -42,7 +42,7 @@
 **Given:** proton, $q = 1.602 \cdot 10^{-19}\,\text{C}$, $v = 5.0 \cdot 10^{6}\,\text{m/s}$, $B = 0.40\,\text{T}$, angle between the velocity and the field $\alpha = 30^\circ$
 **Find:** the magnetic force $F_\text{m}$ in the form $\ldots \cdot 10^{-13}\,\text{N}$
 **Principle:** The magnetic force depends on the angle between the velocity and the field: only the part $v \sin\alpha$ of the velocity that is perpendicular to the field causes a force.
-**Formula:** $F_\text{m} = qvB \sin\alpha$
+**Formula:** $F_\text{m} = |q|vB \sin\alpha$
 **Conversions:** Not needed: the quantities are in SI units, and $\sin 30^\circ = 0.5$.
 **Substitution:** $$\begin{aligned} F_\text{m} &= 1.602 \cdot 10^{-19}\,\text{C} \\ &\cdot 5.0 \cdot 10^{6}\,\tfrac{\text{m}}{\text{s}} \cdot 0.40\,\text{T} \cdot 0.5 \\ &= 1.602 \cdot 10^{-13}\,\text{N} \end{aligned}$$
 **Answer:** $1.6 \cdot 10^{-13}\,\text{N}$, two significant figures like the speed and the field.
@@ -50,36 +50,36 @@
 
 ## fy7-2-L1-06
 **Find:** what happens to the kinetic energy of a proton as it travels in a magnetic field perpendicular to the field.
-**Principle:** Kinetic energy changes only if the force acting on the particle does work. The magnetic force $qvB$ is always perpendicular to the velocity, so it does no work and does not change the speed. It only turns the direction of motion and acts as the centripetal force of the circular path. Only an electric field can change the speed.
+**Principle:** Kinetic energy changes only if the force acting on the particle does work. The magnetic force $|q|vB$ is always perpendicular to the velocity, so it does no work and does not change the speed. It only turns the direction of motion and acts as the centripetal force of the circular path. Only an electric field can change the speed.
 **Model answer:** The kinetic energy stays the same. The proton goes round a circular path at a constant speed, because the force is perpendicular to the velocity all the time and does no work.
 
 The field neither speeds up nor slows down the proton, and the force is not in the direction of the field but perpendicular to both the field and the velocity. A strong field does not change this: it only bends the path into a smaller circle.
 
 ## fy7-2-L1-07
-**Given:** electron, $m = 9.109 \cdot 10^{-31}\,\text{kg}$, $q = 1.602 \cdot 10^{-19}\,\text{C}$, $v = 3.0 \cdot 10^{6}\,\text{m/s}$ perpendicular to the field, radius of the circular path $r = 4.0\,\text{cm}$
+**Given:** electron, $m = 9.109 \cdot 10^{-31}\,\text{kg}$, magnitude of the charge $|q| = 1.602 \cdot 10^{-19}\,\text{C}$, $v = 3.0 \cdot 10^{6}\,\text{m/s}$ perpendicular to the field, radius of the circular path $r = 4.0\,\text{cm}$
 **Find:** the magnetic flux density $B$ in millitesla
 **Principle:** The magnetic force is perpendicular to the velocity and constant in magnitude, so it is the centripetal force of the circular motion of the electron.
-**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ B &= \dfrac{mv}{qr} \end{aligned}$$
+**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ B &= \dfrac{mv}{|q|r} \end{aligned}$$
 **Conversions:** $r = 4.0\,\text{cm} = 4.0 \cdot 0.01\,\text{m} = 0.040\,\text{m}$; finally $1\,\text{T} = 1000\,\text{mT}$.
 **Substitution:** $$\begin{aligned} &B \\ &= \dfrac{9.109 \cdot 10^{-31}\,\text{kg} \cdot 3.0 \cdot 10^{6}\,\text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.040\,\text{m}} \\ &= 4.264 \cdot 10^{-4}\,\text{T} \\ &= 0.4264\,\text{mT} \end{aligned}$$
 **Answer:** $0.43\,\text{mT}$, two significant figures like the speed and the radius.
-**Reasonableness:** The field is about 8.5 times the magnetic field of the Earth ($0.05\,\text{mT}$), so a small coil easily produces it. Calculating back, $r = \dfrac{mv}{qB} = \dfrac{9.109 \cdot 10^{-31}\,\text{kg} \cdot 3.0 \cdot 10^{6}\,\text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 4.264 \cdot 10^{-4}\,\text{T}} = 0.040\,\text{m}$.
+**Reasonableness:** The field is about 8.5 times the magnetic field of the Earth ($0.05\,\text{mT}$), so a small coil easily produces it. Calculating back, $r = \dfrac{mv}{|q|B} = \dfrac{9.109 \cdot 10^{-31}\,\text{kg} \cdot 3.0 \cdot 10^{6}\,\text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 4.264 \cdot 10^{-4}\,\text{T}} = 0.040\,\text{m}$.
 
 ## fy7-2-L1-08
-**Given:** electron, $m = 9.109 \cdot 10^{-31}\,\text{kg}$, $q = 1.602 \cdot 10^{-19}\,\text{C}$, $v = 5.0 \cdot 10^{6}\,\text{m/s}$ perpendicular to the field, $B = 0.020\,\text{T}$
+**Given:** electron, $m = 9.109 \cdot 10^{-31}\,\text{kg}$, magnitude of the charge $|q| = 1.602 \cdot 10^{-19}\,\text{C}$, $v = 5.0 \cdot 10^{6}\,\text{m/s}$ perpendicular to the field, $B = 0.020\,\text{T}$
 **Find:** the time taken by one revolution, the period $T$, in nanoseconds
 **Principle:** On a circular path the period is the length of the path divided by the speed. The magnetic force is the centripetal force, so the radius follows from it, and the speed cancels from the expression for the period.
-**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{qB} \\ T &= \dfrac{2\pi r}{v} \\ &= \dfrac{2\pi m}{qB} \end{aligned}$$
+**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \\ T &= \dfrac{2\pi r}{v} \\ &= \dfrac{2\pi m}{|q|B} \end{aligned}$$
 **Conversions:** Not needed: the quantities are in SI units. Finally $1\,\text{s} = 10^{9}\,\text{ns}$.
 **Substitution:** $T = \dfrac{2\pi \cdot 9.109 \cdot 10^{-31}\,\text{kg}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.020\,\text{T}} = 1.786 \cdot 10^{-9}\,\text{s} = 1.786\,\text{ns}$
 **Answer:** $1.8\,\text{ns}$, two significant figures like the field $0.020\,\text{T}$. The speed $5.0 \cdot 10^{6}\,\text{m/s}$ does not affect the result.
-**Reasonableness:** Through the radius: $r = \dfrac{mv}{qB} = 1.42 \cdot 10^{-3}\,\text{m}$ and $T = \dfrac{2\pi r}{v} = \dfrac{2\pi \cdot 1.42 \cdot 10^{-3}\,\text{m}}{5.0 \cdot 10^{6}\,\text{m/s}} = 1.79 \cdot 10^{-9}\,\text{s}$, the same result. If the speed were doubled, the radius and the circumference would double, and the period would stay the same.
+**Reasonableness:** Through the radius: $r = \dfrac{mv}{|q|B} = 1.4215 \cdot 10^{-3}\,\text{m}$ and $T = \dfrac{2\pi r}{v} = \dfrac{2\pi \cdot 1.4215 \cdot 10^{-3}\,\text{m}}{5.0 \cdot 10^{6}\,\text{m/s}} = 1.786 \cdot 10^{-9}\,\text{s}$, the same result. If the speed were doubled, the radius and the circumference would double, and the period would stay the same.
 
 ## fy7-2-L2-01
 **Given:** proton, $m = 1.673 \cdot 10^{-27}\,\text{kg}$, $q = 1.602 \cdot 10^{-19}\,\text{C}$, accelerating voltage $U = 500\,\text{V}$, starts from rest; $B = 0.050\,\text{T}$ perpendicular to the velocity
 **Find:** the radius $r$ of the circular path in centimetres
-**Principle:** In the acceleration the work $qU$ done by the electric field becomes the kinetic energy of the proton, because the proton starts from rest in a vacuum. In the magnetic field the magnetic force $qvB$ is the centripetal force of the circular path and does not change the speed.
-**Formula:** $$\begin{aligned} W &= \Delta E_\text{k} \\ qU &= \tfrac{1}{2}mv^2 \\ v &= \sqrt{\dfrac{2qU}{m}} \\ \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{qB} \end{aligned}$$
+**Principle:** In the acceleration the work $qU$ done by the electric field becomes the kinetic energy of the proton, because the proton starts from rest in a vacuum. In the magnetic field the magnetic force $|q|vB$ is the centripetal force of the circular path and does not change the speed.
+**Formula:** $$\begin{aligned} W &= \Delta E_\text{k} \\ qU &= \tfrac{1}{2}mv^2 \\ v &= \sqrt{\dfrac{2qU}{m}} \\ \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \end{aligned}$$
 **Conversions:** Not needed: the quantities are in SI units. Finally $1\,\text{m} = 100\,\text{cm}$.
 **Substitution:** $v = \sqrt{\dfrac{2 \cdot 1.602 \cdot 10^{-19}\,\text{C} \cdot 500\,\text{V}}{1.673 \cdot 10^{-27}\,\text{kg}}} = 3.0945 \cdot 10^{5}\,\text{m/s}$ and
 $$\begin{aligned} r &= \dfrac{1.673 \cdot 10^{-27}\,\text{kg}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.050\,\text{T}} \\ &\quad \cdot 3.0945 \cdot 10^{5}\,\text{m/s} \\ &= 0.06463\,\text{m} = 6.463\,\text{cm} \end{aligned}$$
@@ -89,20 +89,20 @@ $$\begin{aligned} r &= \dfrac{1.673 \cdot 10^{-27}\,\text{kg}}{1.602 \cdot 10^{-
 ## fy7-2-L2-02
 **Given:** deuteron, $m = 3.344 \cdot 10^{-27}\,\text{kg}$, $q = 1.602 \cdot 10^{-19}\,\text{C}$, radius of the path $r = 12\,\text{cm}$, $B = 0.60\,\text{T}$
 **Find:** the speed $v$ of the deuteron in kilometres per second
-**Principle:** The deuteron goes round a circle because the magnetic force $qvB$ is perpendicular to the velocity and acts as the centripetal force.
-**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ v &= \dfrac{qBr}{m} \end{aligned}$$
+**Principle:** The deuteron goes round a circle because the magnetic force $|q|vB$ is perpendicular to the velocity and acts as the centripetal force.
+**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ v &= \dfrac{|q|Br}{m} \end{aligned}$$
 **Conversions:** $r = 12\,\text{cm} = 12 \cdot 0.01\,\text{m} = 0.12\,\text{m}$; finally $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Substitution:** $v = \dfrac{\begin{aligned}1.602 \cdot 10^{-19}\,\text{C} \cdot 0.60\,\text{T} \\ \cdot 0.12\,\text{m}\end{aligned}}{3.344 \cdot 10^{-27}\,\text{kg}}$
 $= 3.449 \cdot 10^{6}\,\text{m/s}$
 $= 3449\,\text{km/s}$
 **Answer:** $3.4 \cdot 10^{3}\,\text{km/s}$, two significant figures like the radius $12\,\text{cm}$ and the field $0.60\,\text{T}$.
-**Reasonableness:** The speed is about $1\,\%$ of the speed of light, so the classical formula still holds. Calculating back, $$\begin{aligned} r &= mv : (qB) \\ &= 3.344 \cdot 10^{-27} \cdot 3.449 \cdot 10^{6} \\ &: (1.602 \cdot 10^{-19} \cdot 0.60)\,\text{m} \\ &= 0.12\,\text{m} \end{aligned}$$.
+**Reasonableness:** The speed is about $1\,\%$ of the speed of light, so the classical formula still holds. Calculating back, $$\begin{aligned} r &= mv : (|q|B) \\ &= 3.344 \cdot 10^{-27} \cdot 3.449 \cdot 10^{6} \\ &: (1.602 \cdot 10^{-19} \cdot 0.60)\,\text{m} \\ &= 0.12\,\text{m} \end{aligned}$$.
 
 ## fy7-2-L2-03
 **Given:** distance between the plates $d = 2.0\,\text{cm}$, voltage between the plates $U = 600\,\text{V}$, magnetic flux density $B = 0.15\,\text{T}$ perpendicular to the electric field
 **Find:** the speed $v$ at which ions pass straight through, in kilometres per second
 **Principle:** The field between the plates is uniform, so its strength is the voltage divided by the distance between the plates (chapter *Uniform electric field*). On an ion passing straight through, the electric and magnetic forces are equal and opposite.
-**Formula:** $$\begin{aligned} \Sigma F &= 0 \\ qE &= qvB \\ v &= \dfrac{E}{B} \\ E &= \dfrac{U}{d} \\ v &= \dfrac{U}{dB} \end{aligned}$$
+**Formula:** $$\begin{aligned} \Sigma F &= 0 \\ |q|E &= |q|vB \\ v &= \dfrac{E}{B} \\ E &= \dfrac{U}{d} \\ v &= \dfrac{U}{dB} \end{aligned}$$
 **Conversions:** $d = 2.0\,\text{cm} = 2.0 \cdot 0.01\,\text{m} = 0.020\,\text{m}$; finally $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Substitution:** $E = \dfrac{600\,\text{V}}{0.020\,\text{m}} = 3.0 \cdot 10^{4}\,\text{V/m}$ and $v = \dfrac{3.0 \cdot 10^{4}\,\text{V/m}}{0.15\,\text{T}} = 2.0 \cdot 10^{5}\,\text{m/s} = 200\,\text{km/s}$
 **Answer:** $2.0 \cdot 10^{2}\,\text{km/s}$, or $200\,\text{km/s}$, two significant figures like the distance $2.0\,\text{cm}$ and the field $0.15\,\text{T}$.
@@ -111,8 +111,8 @@ $= 3449\,\text{km/s}$
 ## fy7-2-L2-04
 **Given:** the Earth's magnetic field $B = 50\,\mu\text{T}$, proton $m = 1.673 \cdot 10^{-27}\,\text{kg}$, $q = 1.602 \cdot 10^{-19}\,\text{C}$, velocity perpendicular to the field; $g = 9.81\,\text{m/s}^2$
 **Find:** the speed $v$ at which the magnetic force equals the weight of the proton, in millimetres per second
-**Principle:** In a perpendicular field the magnetic force is $qvB$ and the weight is $mg$. The speed asked for is found by setting these equal.
-**Formula:** $$\begin{aligned} F_\text{m} &= G \\ qvB &= mg \\ v &= \dfrac{mg}{qB} \end{aligned}$$
+**Principle:** In a perpendicular field the magnetic force is $|q|vB$ and the weight is $mg$. The speed asked for is found by setting these equal.
+**Formula:** $$\begin{aligned} F_\text{m} &= G \\ |q|vB &= mg \\ v &= \dfrac{mg}{|q|B} \end{aligned}$$
 **Conversions:** $B = 50\,\mu\text{T} = 50 \cdot 10^{-6}\,\text{T} = 5.0 \cdot 10^{-5}\,\text{T}$; finally $1\,\text{m/s} = 1000\,\text{mm/s}$.
 **Substitution:** $v = \dfrac{1.673 \cdot 10^{-27}\,\text{kg} \cdot 9.81\,\text{m/s}^2}{1.602 \cdot 10^{-19}\,\text{C} \cdot 5.0 \cdot 10^{-5}\,\text{T}} = 2.049 \cdot 10^{-3}\,\text{m/s} = 2.049\,\text{mm/s}$
 **Answer:** $2.0\,\text{mm/s}$, two significant figures like the field $50\,\mu\text{T}$.
@@ -125,11 +125,11 @@ $= 3449\,\text{km/s}$
 
 So a positive charge is acted on by a force upwards and a negative charge by a force downwards. The path curves in the direction of the force.
 
-b) The magnetic force is the centripetal force, $qvB = mv^2 : r$, so $m : q$ follows from the radius when the speed and the field are known.
+b) The magnetic force is the centripetal force, $|q|vB = mv^2 : r$, so $m : q$ follows from the radius when the speed and the field are known.
 
 c) At the same speed and field $m : q = rB : v$ is proportional to the radius, so the ratio of the ratios is the ratio of the radii.
 **Reading the graph:** From the table: paths 1 and 3 curve up, path 2 down. The radii are $4.1\,\text{cm}$, $4.2\,\text{cm}$ and $8.4\,\text{cm}$.
-**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{qB} \\ \dfrac{m}{q} &= \dfrac{rB}{v} \end{aligned}$$
+**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \\ \dfrac{m}{q} &= \dfrac{rB}{v} \end{aligned}$$
 **Conversions:** $r_1 = 4.1\,\text{cm} = 4.1 \cdot 0.01\,\text{m} = 0.041\,\text{m}$; $\tfrac{\text{m} \cdot \text{T}}{\text{m/s}} = \tfrac{\text{kg}}{\text{C}}$.
 **Substitution:** a) Paths 1 and 3: positive charge; path 2: negative charge. b) $\dfrac{m}{q} = \dfrac{0.041\,\text{m} \cdot 0.050\,\text{T}}{2.0 \cdot 10^{5}\,\text{m/s}} = 1.025 \cdot 10^{-8}\,\text{kg/C}$. For a proton $\dfrac{m_\text{p}}{e} = \dfrac{1.673 \cdot 10^{-27}\,\text{kg}}{1.602 \cdot 10^{-19}\,\text{C}} = 1.044 \cdot 10^{-8}\,\text{kg/C}$. c) $\dfrac{m_3 : q_3}{m_1 : q_1} = \dfrac{r_3}{r_1} = \dfrac{8.4\,\text{cm}}{4.1\,\text{cm}} = 2.05$
 **Answer:** a) Paths 1 and 3 are of positive particles, path 2 of a negative particle. b) $1.0 \cdot 10^{-8}\,\text{kg/C}$, two significant figures like the speed and the field; the value agrees with that of the proton, so the particle on path 1 can be a proton (an H$^+$ ion). c) About double, $2.0$ times.
@@ -142,9 +142,9 @@ The $m : q = 2.1 \cdot 10^{-8}\,\text{kg/C}$ of the ion on path 3 is double, for
 ## fy7-2-L2-06
 **Given:** points of impact A, B and C at distances $d_\text{A} = 19.2\,\text{cm}$, $d_\text{B} = 20.1\,\text{cm}$ and $d_\text{C} = 20.7\,\text{cm}$, hits $N_\text{A} = 7890$, $N_\text{B} = 1000$ and $N_\text{C} = 1110$; $m_\text{A} = 24.0\,\text{u}$; the same charge, speed and field
 **Find:** a) the masses of ions B and C in atomic mass units, b) the share of the ions that hit A as a percentage
-**Principle:** The ions travel a semicircle, so $d = 2r$. Since $r = mv : (qB)$ and $q$, $v$ and $B$ are the same, the distance $d$ of the point of impact is proportional to the mass. The number of hits is proportional to the share of the isotope in the ion source.
+**Principle:** The ions travel a semicircle, so $d = 2r$. Since $r = mv : (|q|B)$ and $q$, $v$ and $B$ are the same, the distance $d$ of the point of impact is proportional to the mass. The number of hits is proportional to the share of the isotope in the ion source.
 **Reading the graph:** From the table: the lightest ion hits closest to the slit and clearly the most of them hit there.
-**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{qB} \\ d &= 2r \\ &= \dfrac{2v}{qB}\,m \\ \dfrac{m}{m_\text{A}} &= \dfrac{d}{d_\text{A}} \\ m &= m_\text{A} \cdot \dfrac{d}{d_\text{A}} \\ p_\text{A} &= \dfrac{N_\text{A}}{N_\text{A} + N_\text{B} + N_\text{C}} \\ &\cdot 100\,\% \end{aligned}$$
+**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \\ d &= 2r \\ &= \dfrac{2v}{|q|B}\,m \\ \dfrac{m}{m_\text{A}} &= \dfrac{d}{d_\text{A}} \\ m &= m_\text{A} \cdot \dfrac{d}{d_\text{A}} \\ p_\text{A} &= \dfrac{N_\text{A}}{N_\text{A} + N_\text{B} + N_\text{C}} \\ &\cdot 100\,\% \end{aligned}$$
 **Conversions:** Not needed: the distances are in the same unit and cancel. The sum of the hits is $7890 + 1000 + 1110 = 10000$.
 **Substitution:** a) $m_\text{B} = 24.0\,\text{u} \cdot \dfrac{20.1\,\text{cm}}{19.2\,\text{cm}} = 25.1\,\text{u}$ and $m_\text{C} = 24.0\,\text{u} \cdot \dfrac{20.7\,\text{cm}}{19.2\,\text{cm}} = 25.9\,\text{u}$. b) The sum is $10000$, so $p_\text{A} = \dfrac{7890}{10000} \cdot 100\,\% = 78.9\,\%$
 **Answer:** a) $25.1\,\text{u}$ and $25.9\,\text{u}$, so the mass numbers of the isotopes are $24$, $25$ and $26$. b) $78.9\,\%$, three significant figures like the numbers of hits.
@@ -152,7 +152,7 @@ The $m : q = 2.1 \cdot 10^{-8}\,\text{kg/C}$ of the ion on path 3 is double, for
 
 ## fy7-2-L2-07
 **Find:** what is the error in the reasoning of the student who claims that a faster particle completes a revolution faster.
-**Principle:** The period is the length of the path divided by the speed, $T = 2\pi r : v$. The student treats the circumference as constant, but in a magnetic field the radius $r = mv : (qB)$ grows with the speed. Substituting the radius gives $T = 2\pi m : (qB)$, which does not contain the speed.
+**Principle:** The period is the length of the path divided by the speed, $T = 2\pi r : v$. The student treats the circumference as constant, but in a magnetic field the radius $r = mv : (|q|B)$ grows with the speed. Substituting the radius gives $T = 2\pi m : (|q|B)$, which does not contain the speed.
 **Model answer:** The student forgets that the radius does not stay the same. Double the speed gives double the radius and so double the circumference, and double the distance is travelled at double the speed in the same time as before. The period depends only on the mass and the charge of the particle and on the field.
 
 Nor does the magnetic force increase the speed of the particle, because it is perpendicular to the velocity, and the radius does not decrease as the speed increases. The radius does not grow more steeply than the speed either: it is directly proportional to the speed.
@@ -160,10 +160,10 @@ Nor does the magnetic force increase the speed of the particle, because it is pe
 ## fy7-2-L3-01
 **Given:** carbon-12 and carbon-14 ions, the same charge $q$, the same accelerating voltage $U$ from rest, the same magnetic field $B$; $m_{12} = 12.0\,\text{u}$, $m_{14} = 14.0\,\text{u}$, $r_{12} = 25.0\,\text{cm}$; the ions travel along a semicircle
 **Find:** the distance $\Delta d$ between the points of impact in centimetres
-**Principle:** In the acceleration $qU = \tfrac{1}{2}mv^2$, so a heavier ion gets a smaller speed. In the field the magnetic force is the centripetal force, $r = mv : (qB)$.
+**Principle:** In the acceleration $qU = \tfrac{1}{2}mv^2$, so a heavier ion gets a smaller speed. In the field the magnetic force is the centripetal force, $r = mv : (|q|B)$.
 
 When the speed is substituted, the radius is $r = \tfrac{1}{B}\sqrt{\tfrac{2mU}{q}}$, so with the same $U$, $q$ and $B$ the radius is proportional to the square root of the mass. The distance of the point of impact from the slit is the diameter $2r$.
-**Formula:** $$\begin{aligned} qU &= \tfrac{1}{2}mv^2 \\ v &= \sqrt{\dfrac{2qU}{m}} \\ \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{qB} \\ &= \dfrac{1}{B}\sqrt{\dfrac{2mU}{q}} \\ \dfrac{r_{14}}{r_{12}} &= \sqrt{\dfrac{m_{14}}{m_{12}}} \\ r_{14} &= r_{12}\sqrt{\dfrac{m_{14}}{m_{12}}} \\ \Delta d &= 2r_{14} - 2r_{12} \\ &= 2\left(r_{14} - r_{12}\right) \end{aligned}$$
+**Formula:** $$\begin{aligned} qU &= \tfrac{1}{2}mv^2 \\ v &= \sqrt{\dfrac{2qU}{m}} \\ \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \\ &= \dfrac{1}{B}\sqrt{\dfrac{2mU}{q}} \\ \dfrac{r_{14}}{r_{12}} &= \sqrt{\dfrac{m_{14}}{m_{12}}} \\ r_{14} &= r_{12}\sqrt{\dfrac{m_{14}}{m_{12}}} \\ \Delta d &= 2r_{14} - 2r_{12} \\ &= 2\left(r_{14} - r_{12}\right) \end{aligned}$$
 **Conversions:** Not needed: the masses are in the same unit and cancel, and the radius stays in centimetres.
 **Substitution:** $r_{14} = 25.0\,\text{cm} \cdot \sqrt{\dfrac{14.0\,\text{u}}{12.0\,\text{u}}} = 27.003\,\text{cm}$ and $\Delta d = 2 \cdot (27.003\,\text{cm} - 25.0\,\text{cm}) = 4.006\,\text{cm}$
 **Answer:** $4.0\,\text{cm}$, two significant figures, because the precision of the difference $27.0\,\text{cm} - 25.0\,\text{cm}$ is a tenth of a centimetre.
@@ -172,8 +172,8 @@ When the speed is substituted, the radius is $r = \tfrac{1}{B}\sqrt{\tfrac{2mU}{
 ## fy7-2-L3-02
 **Given:** proton, $m = 1.673 \cdot 10^{-27}\,\text{kg}$, $q = 1.602 \cdot 10^{-19}\,\text{C}$, $B = 1.50\,\text{T}$
 **Find:** a justification that the period of revolution does not depend on the speed, and the frequency of revolution $f$ in megahertz
-**Principle:** The proton goes round a circle because the magnetic force $qvB$ is the centripetal force. In uniform circular motion the period is the length of the path divided by the speed (chapter *Moving in a circle: period and speed*), and the frequency is the reciprocal of the period.
-**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{qB} \\ T &= \dfrac{2\pi r}{v} \\ &= \dfrac{2\pi m}{qB} \\ f &= \dfrac{1}{T} \\ &= \dfrac{qB}{2\pi m} \end{aligned}$$ The speed $v$ cancels, so $T$ does not depend on the speed.
+**Principle:** The proton goes round a circle because the magnetic force $|q|vB$ is the centripetal force. In uniform circular motion the period is the length of the path divided by the speed (chapter *Moving in a circle: period and speed*), and the frequency is the reciprocal of the period.
+**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \\ T &= \dfrac{2\pi r}{v} \\ &= \dfrac{2\pi m}{|q|B} \\ f &= \dfrac{1}{T} \\ &= \dfrac{|q|B}{2\pi m} \end{aligned}$$ The speed $v$ cancels, so $T$ does not depend on the speed.
 **Conversions:** Not needed: the quantities are in SI units, and $\tfrac{\text{C} \cdot \text{T}}{\text{kg}} = \tfrac{1}{\text{s}}$. Finally $1\,\text{MHz} = 10^{6}\,\text{Hz}$.
 **Substitution:** $f = \dfrac{1.602 \cdot 10^{-19}\,\text{C} \cdot 1.50\,\text{T}}{2\pi \cdot 1.673 \cdot 10^{-27}\,\text{kg}} = 2.286 \cdot 10^{7}\,\text{Hz} = 22.86\,\text{MHz}$
 **Answer:** $22.9\,\text{MHz}$, three significant figures like the field $1.50\,\text{T}$.
@@ -182,8 +182,8 @@ When the speed is substituted, the radius is $r = \tfrac{1}{B}\sqrt{\tfrac{2mU}{
 ## fy7-2-L3-03
 **Given:** proton $m_\text{p} = 1.673 \cdot 10^{-27}\,\text{kg}$, charge $e$; alpha particle $m_\alpha = 6.645 \cdot 10^{-27}\,\text{kg}$, charge $2e$; the same accelerating voltage $U$ from rest and the same field $B$
 **Find:** the ratio of the radii $r_\alpha : r_\text{p}$
-**Principle:** In the acceleration $qU = \tfrac{1}{2}mv^2$, so $v = \sqrt{2qU : m}$. In the field the magnetic force is the centripetal force and $r = mv : (qB)$. Substituting the speed gives $r = \tfrac{1}{B}\sqrt{\tfrac{2mU}{q}}$: with the same $U$ and $B$ the radius is proportional to $\sqrt{m : q}$.
-**Formula:** $$\begin{aligned} qU &= \tfrac{1}{2}mv^2 \\ \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ r &= \dfrac{1}{B}\sqrt{\dfrac{2mU}{q}} \\ \dfrac{r_\alpha}{r_\text{p}} &= \sqrt{\dfrac{m_\alpha : q_\alpha}{m_\text{p} : q_\text{p}}} \\ &= \sqrt{\dfrac{m_\alpha \, q_\text{p}}{m_\text{p} \, q_\alpha}} \end{aligned}$$
+**Principle:** In the acceleration $qU = \tfrac{1}{2}mv^2$, so $v = \sqrt{2qU : m}$. In the field the magnetic force is the centripetal force and $r = mv : (|q|B)$. Substituting the speed gives $r = \tfrac{1}{B}\sqrt{\tfrac{2mU}{q}}$: with the same $U$ and $B$ the radius is proportional to $\sqrt{m : q}$.
+**Formula:** $$\begin{aligned} qU &= \tfrac{1}{2}mv^2 \\ \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{1}{B}\sqrt{\dfrac{2mU}{q}} \\ \dfrac{r_\alpha}{r_\text{p}} &= \sqrt{\dfrac{m_\alpha : q_\alpha}{m_\text{p} : q_\text{p}}} \\ &= \sqrt{\dfrac{m_\alpha \, q_\text{p}}{m_\text{p} \, q_\alpha}} \end{aligned}$$
 **Conversions:** Not needed: the masses and charges cancel in the ratio when they are in the same units; $q_\text{p} : q_\alpha = e : 2e = 1 : 2$.
 **Substitution:** $\dfrac{r_\alpha}{r_\text{p}} = \sqrt{\dfrac{6.645 \cdot 10^{-27}\,\text{kg} \cdot e}{1.673 \cdot 10^{-27}\,\text{kg} \cdot 2e}} = \sqrt{1.986} = 1.409$
 **Answer:** $1.41$ times, three significant figures; the result is almost exactly $\sqrt{2}$.
@@ -192,11 +192,11 @@ When the speed is substituted, the radius is $r = \tfrac{1}{B}\sqrt{\tfrac{2mU}{
 ## fy7-2-L3-04
 **Given:** ions $q = e = 1.602 \cdot 10^{-19}\,\text{C}$, accelerated from rest by a voltage $U$, $B = 0.200\,\text{T}$; measurements $(U;\ r)$: $(200\,\text{V};\ 4.9\,\text{cm})$, $(400\,\text{V};\ 6.8\,\text{cm})$, $(600\,\text{V};\ 8.5\,\text{cm})$, $(800\,\text{V};\ 9.8\,\text{cm})$ and $(1000\,\text{V};\ 10.8\,\text{cm})$; $1\,\text{u} = 1.661 \cdot 10^{-27}\,\text{kg}$; options lithium-7, sodium-23 and potassium-39
 **Find:** a) $r^2$ as a function of the voltage $U$, b) the mass $m$ of the ion in atomic mass units, c) the identification of the ion and why the line passes through the origin
-**Principle:** In the acceleration the work $qU$ of the electric field becomes the kinetic energy of the ion, $qU = \tfrac{1}{2}mv^2$. In the magnetic field the magnetic force is the centripetal force, $qvB = mv^2 : r$, from which $v = qBr : m$. Substituting the speed into the acceleration equation gives a line $r^2 = kU$, whose slope $k$ tells the mass.
+**Principle:** In the acceleration the work $qU$ of the electric field becomes the kinetic energy of the ion, $qU = \tfrac{1}{2}mv^2$. In the magnetic field the magnetic force is the centripetal force, $|q|vB = mv^2 : r$, from which $v = qBr : m$. Substituting the speed into the acceleration equation gives a line $r^2 = kU$, whose slope $k$ tells the mass.
 **Reading the graph:** We calculate $r^2$: $24.0$, $46.2$, $72.3$, $96.0$ and $116.6\,\text{cm}^2$. When these are plotted as a function of the voltage, the points lie around a line through the origin; the quotient $r^2 : U$ is about $0.12\,\text{cm}^2/\text{V}$ at every point.
 
 The slope of the line fitted to the points is $k = 0.118\,\dfrac{\text{cm}^2}{\text{V}}$ (a least-squares fit through the origin; a well-drawn line gives the same slope).
-**Formula:** a) $$\begin{aligned} qU &= \tfrac{1}{2}mv^2 \\ qvB &= m\dfrac{v^2}{r} \\ v &= \dfrac{qBr}{m} \\ qU &= \dfrac{q^2B^2r^2}{2m} \\ r^2 &= \dfrac{2m}{qB^2}\,U \end{aligned}$$ b) $$\begin{aligned} k &= \dfrac{2m}{qB^2} \\ m &= \dfrac{qB^2k}{2} \end{aligned}$$
+**Formula:** a) $$\begin{aligned} qU &= \tfrac{1}{2}mv^2 \\ |q|vB &= m\dfrac{v^2}{r} \\ v &= \dfrac{|q|Br}{m} \\ qU &= \dfrac{q^2B^2r^2}{2m} \\ r^2 &= \dfrac{2m}{qB^2}\,U \end{aligned}$$ b) $$\begin{aligned} k &= \dfrac{2m}{qB^2} \\ m &= \dfrac{qB^2k}{2} \end{aligned}$$
 **Conversions:** $k = 0.118\,\dfrac{\text{cm}^2}{\text{V}} = 0.118 \cdot 10^{-4}\,\dfrac{\text{m}^2}{\text{V}} = 1.18 \cdot 10^{-5}\,\dfrac{\text{m}^2}{\text{V}}$; finally $m$ is divided by the atomic mass unit.
 **Substitution:** $$\begin{aligned} &m \\ &= \dfrac{1.602 \cdot 10^{-19}\,\text{C} \cdot (0.200\,\text{T})^2}{2} \\ &\cdot 1.18 \cdot 10^{-5}\,\text{m}^2/\text{V} \\ &= 3.78 \cdot 10^{-26}\,\text{kg} \end{aligned}$$, that is in atomic mass units $\dfrac{3.78 \cdot 10^{-26}\,\text{kg}}{1.661 \cdot 10^{-27}\,\text{kg}} = 22.8\,\text{u}$
 **Answer:** a) $r^2 = \dfrac{2m}{qB^2}\,U$, a line through the origin. b) about $23\,\text{u}$ ($22.8\,\text{u}$); the precision is limited by the two significant figures of the radii, so for a line fitted by hand $22\text{–}23\,\text{u}$ is a good answer. c) The ion is sodium-23, whose mass is about $23\,\text{u}$. The line must pass through the origin, because when $U = 0$ the ion gains no kinetic energy and has no path, $r = 0$.
@@ -207,18 +207,18 @@ For sodium-23 the formula $r^2 = 2mU : (qB^2)$ gives at the voltage $U = 400\,\t
 ## fy7-2-L3-05
 **Given:** $B = 1.00\,\text{T}$, accelerating voltage of a gap crossing $U = 60.0\,\text{kV}$, two crossings per revolution, extraction radius $r = 0.200\,\text{m}$, $m = 1.673 \cdot 10^{-27}\,\text{kg}$, $q = 1.602 \cdot 10^{-19}\,\text{C}$, $c = 3.00 \cdot 10^{8}\,\text{m/s}$; the proton starts practically from rest
 **Find:** a) the speed and the kinetic energy at the moment of extraction, b) the number of gap crossings and revolutions and the acceleration time $t$ in microseconds, c) the ratio of the speed to the speed of light and an assessment of the classical treatment
-**Principle:** The magnetic field does not change the speed but bends the path, so the speed follows from the extraction radius by the formula $r = mv : (qB)$.
+**Principle:** The magnetic field does not change the speed but bends the path, so the speed follows from the extraction radius by the formula $r = mv : (|q|B)$.
 
-All the kinetic energy is given by the electric field: each gap crossing gives the energy $qU$. The period $T = 2\pi m : (qB)$ depends neither on the speed nor on the radius, so the acceleration time is the number of revolutions times $T$.
-**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ qvB &= m\dfrac{v^2}{r} \\ v &= \dfrac{qBr}{m} \\ E_\text{k} &= \tfrac{1}{2}mv^2 \\ E_\text{k} &= n\,qU \\ n &= \dfrac{E_\text{k}}{qU} \\ T &= \dfrac{2\pi r}{v} \\ &= \dfrac{2\pi m}{qB} \\ t &= \dfrac{n}{2}\,T \end{aligned}$$
+All the kinetic energy is given by the electric field: each gap crossing gives the energy $qU$. The period $T = 2\pi m : (|q|B)$ depends neither on the speed nor on the radius, so the acceleration time is the number of revolutions times $T$.
+**Formula:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ v &= \dfrac{|q|Br}{m} \\ E_\text{k} &= \tfrac{1}{2}mv^2 \\ E_\text{k} &= n\,qU \\ n &= \dfrac{E_\text{k}}{qU} \\ T &= \dfrac{2\pi r}{v} \\ &= \dfrac{2\pi m}{|q|B} \\ t &= \dfrac{n}{2}\,T \end{aligned}$$
 **Conversions:** $U = 60.0\,\text{kV} = 60.0 \cdot 1000\,\text{V} = 6.00 \cdot 10^{4}\,\text{V}$; finally $1\,\mu\text{s} = 10^{-6}\,\text{s}$.
-**Substitution:** a) $$\begin{aligned} &v \\ &= \dfrac{1.602 \cdot 10^{-19}\,\text{C} \cdot 1.00\,\text{T} \cdot 0.200\,\text{m}}{1.673 \cdot 10^{-27}\,\text{kg}} \\ &= 1.92 \cdot 10^{7}\,\text{m/s} \end{aligned}$$ and $$\begin{aligned} E_\text{k} &= \tfrac{1}{2} \cdot 1.673 \cdot 10^{-27}\,\text{kg} \\ &\cdot (1.92 \cdot 10^{7}\,\text{m/s})^2 \\ &= 3.07 \cdot 10^{-13}\,\text{J} \end{aligned}$$.
+**Substitution:** a) $$\begin{aligned} &v \\ &= \dfrac{1.602 \cdot 10^{-19}\,\text{C} \cdot 1.00\,\text{T} \cdot 0.200\,\text{m}}{1.673 \cdot 10^{-27}\,\text{kg}} \\ &= 1.915 \cdot 10^{7}\,\text{m/s} \end{aligned}$$ and $$\begin{aligned} E_\text{k} &= \tfrac{1}{2} \cdot 1.673 \cdot 10^{-27}\,\text{kg} \\ &\cdot (1.915 \cdot 10^{7}\,\text{m/s})^2 \\ &= 3.07 \cdot 10^{-13}\,\text{J} \end{aligned}$$.
 
 b) In one crossing the energy increases by $qU = 1.602 \cdot 10^{-19}\,\text{C} \cdot 6.00 \cdot 10^{4}\,\text{V} = 9.61 \cdot 10^{-15}\,\text{J}$, so $n = \dfrac{3.07 \cdot 10^{-13}\,\text{J}}{9.61 \cdot 10^{-15}\,\text{J}} = 31.9 \approx 32$ crossings, that is $16$ revolutions. The period is $T = \dfrac{2\pi \cdot 1.673 \cdot 10^{-27}\,\text{kg}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 1.00\,\text{T}} = 6.56 \cdot 10^{-8}\,\text{s}$, so $t = 16 \cdot 6.56 \cdot 10^{-8}\,\text{s} = 1.05 \cdot 10^{-6}\,\text{s} = 1.05\,\mu\text{s}$.
 
-c) $\dfrac{v}{c} = \dfrac{1.92 \cdot 10^{7}\,\text{m/s}}{3.00 \cdot 10^{8}\,\text{m/s}} = 0.064$
+c) $\dfrac{v}{c} = \dfrac{1.915 \cdot 10^{7}\,\text{m/s}}{3.00 \cdot 10^{8}\,\text{m/s}} = 0.064$
 **Answer:** a) $1.92 \cdot 10^{7}\,\text{m/s}$ and $3.07 \cdot 10^{-13}\,\text{J}$ (about $1.9\,\text{MeV}$). b) About $32$ crossings and $16$ revolutions; the acceleration takes $1.05\,\mu\text{s}$, three significant figures like the field and the radius. c) The speed is about $6\,\%$ of the speed of light, so the relativistic correction to the kinetic energy is of the order of $\tfrac{3}{4}(v : c)^2 \approx 0.3\,\%$. The classical treatment is valid here; at greater energies the period would begin to grow, and the switching rate of the accelerating voltage would not stay constant.
-**Reasonableness:** The period at the extraction radius: $\dfrac{2\pi r}{v} = \dfrac{2\pi \cdot 0.200\,\text{m}}{1.92 \cdot 10^{7}\,\text{m/s}} = 6.56 \cdot 10^{-8}\,\text{s}$, the same as with the formula $T = 2\pi m : (qB)$. Checking the energy: $$\begin{aligned} &32 \cdot 9.61 \cdot 10^{-15}\,\text{J} \\ &= 3.08 \cdot 10^{-13}\,\text{J} \end{aligned}$$, the same as $E_\text{k}$.
+**Reasonableness:** The period at the extraction radius: $\dfrac{2\pi r}{v} = \dfrac{2\pi \cdot 0.200\,\text{m}}{1.915 \cdot 10^{7}\,\text{m/s}} = 6.56 \cdot 10^{-8}\,\text{s}$, the same as with the formula $T = 2\pi m : (|q|B)$. Checking the energy: $$\begin{aligned} &32 \cdot 9.61 \cdot 10^{-15}\,\text{J} \\ &= 3.08 \cdot 10^{-13}\,\text{J} \end{aligned}$$, almost the same as $E_\text{k}$.
 
 ## fy7-2-L2-08
 **Find:** which of the four force diagrams correctly shows the forces acting on an electron that moves upwards in a magnetic field pointing out of the page.
@@ -344,7 +344,7 @@ At the rate of change $0.60\,\text{nT/s}$ the field changes in a minute by at mo
 
 **Estimate in your head.** Now $2eU \approx 10^{-16}\,\text{J}$ and $v^2 \approx 10^{14}\,\text{m}^2/\text{s}^2$, so $v \approx 10^{7}\,\text{m/s}$. Then $mv \approx 9\cdot10^{-24}$ and $eB \approx 1.6\cdot10^{-22}$ (in SI units), so $r \approx 0.06\,\text{m}$, about $10^{-1}\,\text{m}$.
 
-**Closer calculation.** The speed is $v = \sqrt{\dfrac{9.612\cdot10^{-17}\,\text{J}}{9.109\cdot10^{-31}\,\text{kg}}}$, that is $v = 1.027\cdot10^{7}\,\text{m/s}$. The radius is $r = \dfrac{9.357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}}{1.602\cdot10^{-22}\,\text{C}\cdot\text{T}}$, that is $r = 5.8\cdot10^{-2}\,\text{m}$, with $mv = 9.357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}$ and $eB = 1.602\cdot10^{-22}\,\text{C}\cdot\text{T}$. The factor $5.8$ is above $3$, so the order of magnitude is $10^{-1}\,\text{m}$.
+**Closer calculation.** The speed is $v = \sqrt{\dfrac{9.612\cdot10^{-17}\,\text{J}}{9.109\cdot10^{-31}\,\text{kg}}}$, that is $v = 1.027\cdot10^{7}\,\text{m/s}$. The radius is $r = \dfrac{9.357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}}{1.602\cdot10^{-22}\,\text{C}\cdot\text{T}}$, that is $r = 5.8\cdot10^{-2}\,\text{m}$, with $mv = 9.357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}$ and $eB = 1.602\cdot10^{-22}\,\text{C}\cdot\text{T}$. The factor $5.8$ is above $3$, so the order of magnitude is $10^{-1}\,\text{m}$. The boundary is about $3$ ($\sqrt{10} \approx 3.2$), see the chapter *Physics as a science and the scales of the universe*.
 
 **Answer:** $10^{-1}\,\text{m}$. Reasoning: $eU = \tfrac{1}{2}mv^2$ and $r = mv : (eB)$ with $B$ in teslas.
 

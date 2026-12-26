@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 30cb012ab6a1fe45
+CONTENT-HASH: 759724dcf2fc1e5c
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: 0.010 V : 0.03 V is a third, and the relative limits 2 % and 0.67 % agree with it.
+- batch delta review: the changed lines read; error limits recomputed (1.8 % and 0.63 %), meter connections and the battery-voltage explanation right.

@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 38bb1e0698ba1287
+CONTENT-HASH: 1bea8633ad1bac8f
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] review/shots/fy3-8-exp-exp-2-390-2.png: in the narrow extra-experiment column the readout row ΔT = T − 20 °C = … = 50 K runs to the card's border; let it wrap.
 
 ## Checked
-- sim-390, sim-1280, sim-t100-390, sim-t50-1280: on the phone the bond graph now starts clear of the spacing text; no overlap or clipping at either width.
-- Delta review; hash run at start and end, unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5
+batch delta review: sim-390, all figures (390), both experiments (390), opened Summary and the new optional task with model answer.

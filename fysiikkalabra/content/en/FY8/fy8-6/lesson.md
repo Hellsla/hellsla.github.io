@@ -57,7 +57,7 @@ Since $E_\text{g} \approx hf = \tfrac{hc}{\lambda}$, the energy gap is inversely
 ```
 
 ### Threshold voltage
-When an electron passes across a voltage $U$, the electric field does work $eU$ on it, where $e$ is the elementary charge. This is exactly how the electronvolt was defined in the chapter *The photoelectric effect and the photon*. For an electron to be able to create a photon whose energy is $E_\text{g}$, it must receive at least approximately this energy from the voltage source. This is why an LED hardly conducts a current or emits light at a small voltage. The current starts to grow steeply when the voltage reaches the **threshold voltage** $U_\text{k}$ of the LED, for which $eU_\text{k} \approx E_\text{g} \approx hf$. The photon of blue light needs more energy than that of red light, so the threshold voltage of a blue LED is greater.
+When an electron passes across a voltage $U$, the electric field does work $eU$ on it, where $e$ is the elementary charge. This is exactly how the electronvolt was defined in the chapter *The photoelectric effect and the photon*. For an electron to be able to create a photon whose energy is $E_\text{g}$, it must receive at least approximately this energy from the voltage source. This is why an LED hardly conducts a current or emits light at a small voltage. The threshold is not a sharp limit: a small current flows already a little below it, and the LED may glow faintly. The current starts to grow steeply when the voltage reaches the **threshold voltage** $U_\text{k}$ of the LED, for which $eU_\text{k} \approx E_\text{g} \approx hf$. The photon of blue light needs more energy than that of red light, so the threshold voltage of a blue LED is greater.
 
 A voltage greater than the threshold voltage increases the current, that is, more electrons pass through the LED every second and more photons are created. The energy of a single photon does not grow, however, because it is decided by the energy gap. The extra energy turns into internal energy in the LED, which is transferred to the surroundings as heat. So the colour of an LED stays the same when the voltage grows; only the brightness of the light grows.
 
@@ -325,7 +325,7 @@ Another mistake is to think that the measurement has failed if the line of the g
 
 ## Summary
 - In an LED an electron falls from the conduction band of the semiconductor into a hole of the valence band and creates one photon whose energy is approximately equal to the energy gap: $hf \approx E_\text{g}$.
-- An LED starts to conduct and emit light when the voltage reaches the threshold voltage: $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$. An LED of a shorter wavelength needs a greater threshold voltage.
+- The current and light of an LED grow steeply when the voltage reaches the threshold voltage (the limit is not sharp): $eU_\text{k} \approx hf = \tfrac{hc}{\lambda}$. An LED of a shorter wavelength needs a greater threshold voltage.
 - The threshold voltage is obtained by extending the straight part of the $(U, I)$ graph to the voltage axis.
 - In the model the slope of the graph $(f, U_\text{k})$ is about $\tfrac{h}{e}$, so the Planck constant is estimated from the slope: $h \approx ek$. The line does not have to pass through the origin, and the experimental slope can differ from $\tfrac{h}{e}$.
 - The spectrum of an incandescent lamp is continuous, that of an LED a narrow band and that of a laser diode a very narrow line.

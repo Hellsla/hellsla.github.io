@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ada64ee7b714a929
+CONTENT-HASH: a31b6ac2d560acf9
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- None.
 
 ## Checked
-- top-390, top-1280, intro-1280, stage-herata-390: new driving question and hook question.
-- open-tarkista-1280-1..5 (task 4 with -18 degrees, hints and solution); theory-1280-1/2 (coolant wording).
-- Delta review; hash run at start and end, unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5
+batch delta review: figures 1–5 and 8–11 (390), opened conclusion (390).

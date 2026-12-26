@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 59818c4376d4fed2
+CONTENT-HASH: 62b6322139637438
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta review: the changed Periaate of fy3-2-L3-04, read with its task and whole solution. The rest of the set was not re-read.
-- The reasoning is right: no losses is stated first as the model's assumption, then conservation of energy gives stretching work = lifting work, W = mgh. "Hitaasti" keeps the lifting force equal to the weight.
-- Recomputed: W = 0,5 · 10,0 N · 0,100 m = 0,500 J; h = 0,500 J / (0,20 kg · 9,81 m/s²) = 25,5 cm, answer 25 cm (3 % tolerance). The trapezium sum of the table gives the same 0,50 J.
-- All 20 stored numeric answers agree with the answers.py output within tolerance.
+- Delta review: L3-02 "punnus" for "paino" (the falling object, not the force), the same in task and solution; 20 · 2,0 · 9,81 · 1,5 = 588,6 J, answer 590 J.
+- L3-04: h = 25,48 cm before rounding, now the same in the substitution and the answer.
+- L3-05: 3598 W, 28 780 J and 28 690 J recomputed; ≈ is right for the rounded values.
+- Numbers in exercises.json and solutions.md match the Finnish set.
 - Hash the same at the start and the end.

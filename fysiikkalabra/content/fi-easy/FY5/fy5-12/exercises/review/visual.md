@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9f393ce1d5b2a000
+CONTENT-HASH: 062c153cdc4ec000
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] figure fy5-12/matkaero-ratkaisu (360 px) — the muted grey fraction labels of λ are small — set them in ink or slightly larger.
+- [Minor] matkaero graph in solution 12-19 (open-exercises-L3-1280-1) — the grey λ fraction labels are small — set them in ink or slightly larger.
 
 ## Checked
-- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px, selkeä suomi page: axes, legend and points readable, nothing clipped; new sentences read in the source.
+- open-exercises-L3-1280-1…11 (10,0 Hz and 14,0 Hz task and solution, 12-23 four-decimal chain and rewritten Periaate).
+- open-exercises-L2-1280-4…9 (12-13 Periaate and Vastaus). All render cleanly, nothing clipped; answers.py change is a comment.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

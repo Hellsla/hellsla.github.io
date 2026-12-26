@@ -499,8 +499,8 @@ $$
 **Conversions:** None needed: the nanometres cancel in the redshift, and the speed is in kilometres per second and $H_0$ in $\tfrac{\text{km/s}}{\text{Mpc}}$, so the distance comes out in megaparsecs.
 
 **Substitution:**
-a) $z = \dfrac{449.3\,\text{nm} - 434.0\,\text{nm}}{434.0\,\text{nm}} = \dfrac{15.3\,\text{nm}}{434.0\,\text{nm}} = 0.03525$
-a) $v = c\,z = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.03525 = 10\,569\,\text{km/s}$
+a) $z = \dfrac{449.3\,\text{nm} - 434.0\,\text{nm}}{434.0\,\text{nm}} = \dfrac{15.3\,\text{nm}}{434.0\,\text{nm}} = 0.035253$
+$v = c\,z = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.035253 = 10\,569\,\text{km/s}$
 b) $H_0 = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 c) $d = \dfrac{v}{H_0} = \dfrac{10\,569\,\text{km/s}}{72.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 146.8\,\text{Mpc}$
 
@@ -530,7 +530,7 @@ $$
 **Substitution:**
 a) $H_0 = \dfrac{18\,000\,\text{km/s}}{250\,\text{Mpc}} = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 b) $v = 0.10 \cdot 2.998 \cdot 10^{5}\,\text{km/s} = 2.998 \cdot 10^{4}\,\text{km/s}$
-b) $d = \dfrac{v}{H_0} = \dfrac{2.998 \cdot 10^{4}\,\text{km/s}}{72.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416.4\,\text{Mpc}$
+$d = \dfrac{v}{H_0} = \dfrac{2.998 \cdot 10^{4}\,\text{km/s}}{72.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 416.4\,\text{Mpc}$
 
 **Answer:** b) $4.2 \cdot 10^{2}\,\text{Mpc}$, about $416\,\text{Mpc}$; a) $72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$. Two significant figures in b), because the speed $0.10\,c$ is given with two figures; $H_0$ comes from the grid point with three figures.
 

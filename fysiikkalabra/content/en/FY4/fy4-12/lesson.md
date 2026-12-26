@@ -259,7 +259,7 @@ Why must the car reach twice the velocity? The reason can be seen in the $(t,v)$
   <foreignObject x="312" y="168.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-9\,\text{m}$</div></foreignObject>
 </svg>
 
-If the cyclist is a distance $x_{0\text{B}}$ ahead at the start, the equation is $\tfrac12 a t^2 = x_{0\text{B}} + v\,t$. It is solved with the quadratic formula, and the time of the meeting is the positive root. A negative root would describe a moment before the start and does not belong to the situation; two positive roots would mean two meetings. If there is no positive root, the bodies do not meet.
+If the cyclist is a distance $x_{0\text{B}}$ ahead at the start, the equation is $\tfrac12 a t^2 = x_{0\text{B}} + v\,t$. It is solved with the quadratic formula, and the time of the meeting is the positive root. A negative root would describe a moment before the start and does not belong to the situation; two positive roots can mean two meetings. Even a positive root counts only if both position functions still apply at that moment. If, for example, a braking car has already stopped, it stays where it is, and the equation is written again with the car's stopping position. If no root qualifies, the bodies do not meet.
 
 <figure class="unit-photo"><img src="pics/fy4/helsinki-trams.webp" alt="Two white trams side by side on a street, with old stone buildings behind them."><figcaption>Two trams in Helsinki in July 2026.</figcaption></figure>
 
@@ -371,11 +371,11 @@ The most common mistake is to think that the bodies have the same velocity at th
 
 A second mistake is to solve the time of the meeting by setting the velocities equal. That finds the moment when the lead is greatest or smallest, not the moment when the bodies are at the same place. In a meeting, the positions are equal.
 
-A third mistake is to read the intersection of a $(t,v)$ graph as a meeting. There the lines intersect when the velocities are equal. A meeting can be seen only in the $(t,x)$ graph.
+A third mistake is to read the intersection of a $(t,v)$ graph as a meeting. There the lines intersect when the velocities are equal. A meeting shows as the intersection in a $(t,x)$ graph; from a $(t,v)$ graph it can only be deduced from the areas and the starting positions.
 
 ## Summary
 - The positions of two bodies are measured in the same coordinate system: the same origin, the same positive direction and the same clock.
 - The bodies meet when $x_\text{A}(t) = x_\text{B}(t)$. The equation gives the time of the meeting, and substituting it into a position function gives the place.
 - In a $(t,x)$ graph the meeting is the intersection of the lines. At a meeting the velocities are usually different.
-- When one motion is uniformly accelerated, the equation is quadratic. Every positive root is a meeting (there can be two), and a negative root is before the start and does not belong to the situation.
+- When one motion is uniformly accelerated, the equation is quadratic. A positive root is a meeting if both position functions still apply then (there can be two roots); a negative root is before the start and does not belong to the situation.
 - When the one behind starts slower and eventually becomes faster, the lead is greatest when the velocities are equal, and that is not the moment of meeting.

@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2121973ce5b5e19d
+CONTENT-HASH: 44e65a4f3604d803
 
 ## Blocking
+- none
 
 ## Polish
+- content/fi-easy/FY2/fy2-2/inquiry.json:314 — sulkulauseke "(lopulta kaikki lämpöenergiaa)" on S2-lukijalle vaikea — "Lopulta myös valo ja ääni muuttuvat lämpöenergiaksi."
+- content/fi-easy/FY2/fy2-2/lesson.md:48 — "Omena painaa noin $0{,}1\,\text{kg}$" on arkikieltä — "Omenan massa on noin $0{,}1\,\text{kg}$."
+- content/fi-easy/FY2/fy2-2/inquiry.json:59 — päivän ruoka on simulaatiossa arvio, ei taulukkoarvo — "Lukuarvot kumoavat tämän: …"
 
 ## Checked
-- Delta: only the comparison sentences before the ladder figure changed.
-- The new wording states the comparison by one division and the same-unit condition; plain, short sentences suit the fi-easy reader.
-- "Samassa yksikössä" agrees with the preceding rule for adding energies and with the worked ratio 32 MJ : 10 MJ.
-- The paragraph still introduces the figure next to it; the ladder capture at 390 px is legible.
-- Finnish grammar is correct; no answer to a later task is disclosed.
+- Ennusteet edeltävät näyttöä; tikapuiden arvot voivat kumota väärät vaihtoehdot.
+- Painikkeet siirtävät tarkasti yhden kymmenpotenssin; lukema on luettava 390 px:ssä.
+- Kuvat ovat selittämiensä kappaleiden vieressä; esimerkki on vaiheistettu.
+- Selkeä suomi: lyhyet lauseet, käsitteet selitetty (systeemi, energiaketju).
+- Alun kysymykseen vastataan; tehtäväsarjaa ei arvioitu.

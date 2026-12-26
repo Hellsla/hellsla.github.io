@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a32bada8732ac3b7
+CONTENT-HASH: 1b1fb52c63f92435
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fig-2-390, sim-390 (lowered bond graph clear of the spacing text), sim-1280, example-390-2.
+- batch delta review: sim-390, figures 1-4, 8-11 at 390 px, fig-row-1280, stage-tutki-390 (1-3); re-shot after the mid-review merge (sim, figures 2-4, fig-row, tutki-2 reopened; the model-answer chain split and the Tiivistelmä line judged from the diff); other changed text judged from the diff (captures match the hash).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

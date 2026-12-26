@@ -60,6 +60,7 @@ new p5((p) => {
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { material: { input: sel.elt, unit: '' }, L0: { input: sL.elt, unit: 'm' }, T: { input: sT.elt, unit: '°C' } },
       reset: () => { sel.selected('teräs'); sL.value(10); sT.value(T_REF); tAnim = 0; running = true; btn.html(__('pysayta_varahtely')); },
+      get: () => Object.assign({}, window.simState, { dLmm: window.simState.dL * 1000, relPct: window.simState.rel * 100 }),   // the table's units are the readout's (mm, %)
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };

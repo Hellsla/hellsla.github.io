@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e1e3c19b04b4bb66
+CONTENT-HASH: 0f9fdcc03b510873
 
 ## Blocking
 None.
 
 ## Polish
-- Overload solutions, step 7: a small overload (rows from 18.0 A) can last long before the fuse opens. The chapter says so ("Pieni ylikuorma voi jatkua pitkäänkin"); the step could too.
-- Overload solutions, step 1 names the current as asked, though the question is whether the circuit is overloaded.
-- Picture: the dashed grey line under the circuit has no meaning.
+- Both overload variants, Järkevyys/Check (three languages) — a small overload can last long before the fuse opens (rows start at 18.0 A, 1.13 times the rating) — add "pieni ylikuorma voi jatkua pitkään".
+- Both overload variants, step 1 — the current is named as asked, though the question is whether the circuit is overloaded.
 
 ## Checked
-- Round 2. All 779 generated rows (`rutiini.py review`) and every hand test recomputed from my own formulas with exact decimals (`/tmp/claude-0/s/042844630343/scratchpad/sciA/recomp2full.py`): 0 mismatches in answers, keys, significant figures or error values.
-- `physics_phrases.py` on fi, en and fi-easy: 0 findings.
-- Earlier Blocking item fixed: the question no longer asks whether the fuse blows but whether the current exceeds 16 A. Question, options, feedback and solution agree in the three languages, and the chapter uses "ylikuormitettu" the same way.
-- `ylikuorma-ei`: 179 rows, 12.6–14.0 A; `ylikuorma-kylla`: 300 rows, 18.0–24.1 A. Exactly one correct option in each, far from the limit.
-- P_max = 0.230 kV · 16 A = 3.68 kW is right, and P < P_max is equivalent to I < 16 A at constant U.
-- `virta`: 4.97–9.12 A, three figures; the error value is the first device alone, as described.
-- P = UI for mains devices assumes a power factor near one; the chapter states this.
-- Picture: fuse in series in the common wire, three loads in parallel, arrows consistent.
-- Hash e1e3c19b04b4bb66 at the start and the end.
+- Change since the last PASS (Principle, all variants): "In this model the current is I = P : U, as for heating devices." This states the condition of the formula (power factor near one); right, and the same in the three languages.
+- All 779 rows recomputed with exact decimals: answers, rounding, keys and error values agree. All 12 hand tests agree.
+- virta: 4.97–9.12 A; the error value is the first device alone, as its feedback says.
+- ylikuorma-ei 12.6–14.0 A (179 rows), ylikuorma-kylla 18.0–24.1 A (300 rows): exactly one correct option in each, clear of the limit.
+- 0.230 kV · 16 A = 3.68 kW; comparing powers is equivalent to comparing currents at 230 V.
+- Picture unchanged since the last PASS; not opened again.
+- Hash the same at the start and at the end.

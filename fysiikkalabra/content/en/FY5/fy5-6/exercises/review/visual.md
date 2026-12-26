@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 18cc95f4d7bc04bb
+CONTENT-HASH: d552034ed0025679
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md 6-13 (reasonableness) and 6-24 (substitution) — still use γM = 3.984·10^14 while the other solutions now show 3.98438·10^14 — for science: use one value.
 
 ## Checked
-- Delta: voima-maa-astronautti (L2-04), English, standalone captures at 360 and 1280 px: label F ≈ 650 N without overline; translated labels (astronaut, radial direction, centre of the Earth) clear and unclipped.
-- Air-resistance sentence and figure descriptions read in the diff.
+- Delta: open-exercises-1280-1…15, -L2-1280-1…14, -L3-1280-1…11 (all parts). Captures viewed five to a sheet at 60 % scale.
+- Changed 6-12, 6-13, 6-16, 6-18, 6-19, 6-21: new γM value and sentences wrap cleanly, force diagrams intact, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -216,7 +216,7 @@
           ]
         ]
       },
-      "answer": 24.4,
+      "answer": 24,
       "unit": "N/m",
       "tolerance": 0.03
     },
@@ -352,7 +352,7 @@
     {
       "id": "fy5-8-L3-04",
       "level": 3,
-      "text": "Kuminauhan venyttämistä tutkittiin ripustamalla siihen eri painoisia punnuksia ja mittaamalla nauhan venymä. Taulukossa on esimerkkiaineisto; voima $F_\\text{v}$ on nauhaa venyttävä voima ja kuvaajan piste $(0;\\ 0)$ kuuluu mittaukseen.\n\na) Laske osamäärä $\\dfrac{F_\\text{v}}{x}$ jokaiselle muulle mittauspisteelle kuin origolle ja perustele sen avulla, voidaanko kuminauhaa kuvata harmonisella voimalla $F_\\text{v} = kx$ ja yhdellä jousivakiolla.\n\nb) Arvioi nauhaa venyttävän voiman tekemä työ venymällä $12\\,\\text{cm}$ laskemalla $(x, F_\\text{v})$-kuvaajan ja $x$-akselin väliin jäävä pinta-ala. Jaa ala mittauspisteiden välisiin puolisuunnikkaisiin: puolisuunnikkaan pinta-ala on välin leveys kertaa välin päiden voimien keskiarvo.\n\nc) Vertaa tulosta energiaan, jonka saisit kaavalla $E_\\text{p} = \\tfrac{1}{2}kx^2$, kun $k$ lasketaan ensimmäisestä mittauspisteestä.\n\nAnna kohdan b) tulos vastauslaatikkoon.",
+      "text": "Kuminauhan venyttämistä tutkittiin ripustamalla siihen eripainoisia punnuksia ja mittaamalla nauhan venymä. Taulukossa on esimerkkiaineisto; voima $F_\\text{v}$ on nauhaa venyttävä voima ja kuvaajan piste $(0;\\ 0)$ kuuluu mittaukseen.\n\na) Laske osamäärä $\\dfrac{F_\\text{v}}{x}$ jokaiselle muulle mittauspisteelle kuin origolle ja perustele sen avulla, voidaanko kuminauhaa kuvata harmonisella voimalla $F_\\text{v} = kx$ ja yhdellä jousivakiolla.\n\nb) Arvioi nauhaa venyttävän voiman tekemä työ venymällä $12\\,\\text{cm}$ laskemalla $(x, F_\\text{v})$-kuvaajan ja $x$-akselin väliin jäävä pinta-ala. Jaa ala mittauspisteiden välisiin puolisuunnikkaisiin: puolisuunnikkaan pinta-ala on välin leveys kertaa välin päiden voimien keskiarvo.\n\nc) Vertaa tulosta energiaan, jonka saisit kaavalla $E_\\text{p} = \\tfrac{1}{2}kx^2$, kun $k$ lasketaan ensimmäisestä mittauspisteestä.\n\nAnna kohdan b) tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "graph",

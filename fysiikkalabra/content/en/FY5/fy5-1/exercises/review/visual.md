@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f556c289abff577c
+CONTENT-HASH: 0de2aece0840688f
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solutions.md, door and string at 35° — "the extension of this line" has no antecedent (no line is named before it) — write "the angle between the force and the extension of the line from the hinges to the handle".
 
 ## Checked
-- Delta; captures current for this hash.
-- contact-5 (tarkista, exit ticket, level 1 parts 1-7: tasks 1-2 to 1-9); open-exercises-1280-7 (1-7 changed wording, ex-mutteri with "nut" and "grip point").
-- preview/en/fy5-1.html figure labels and aria-labels: English. Previous blocker fixed.
-- New wrong-answer feedback judged from the diff (hidden in captures).
+- Delta, round 1. Captures current for this hash.
+- open-exercises-1280-4 (rod reasonableness), -5; L2-1280-1, -3 (valve: smallest force, 2.4·10² N); L3-1280-1, -2 (pedal at 30°). Layout and maths intact.
+- The 35° door sentence (not in an opened capture), wrong-answer feedback and the translated figure description judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · language 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 4

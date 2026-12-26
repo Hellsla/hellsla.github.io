@@ -83,7 +83,7 @@
         {
           "text": "By the product $F_\\text{res}\\,s$ of the resistive force and the whole distance travelled.",
           "correct": true,
-          "feedback": "Correct. With the values of the model, a resistive force of $200\\,\\text{N}$ and a distance of $45.9\\,\\text{m}$ give the work $-9.19\\,\\text{kJ}$, and the mechanical energy decreases by exactly $9.19\\,\\text{kJ}$. The car rises only to a height of $7.66\\,\\text{m}$."
+          "feedback": "Correct. With the values of the model, a resistive force of $200\\,\\text{N}$ and a distance of $45.9\\,\\text{m}$ give the work $-9.19\\,\\text{kJ}$, and the mechanical energy decreases by $9.19\\,\\text{kJ}$. The car rises only to a height of $7.66\\,\\text{m}$."
         },
         {
           "text": "By the product $F_\\text{res}\\,h_1$ of the resistive force and the starting height.",
@@ -115,11 +115,11 @@
         },
         {
           "text": "On the straight track, because a steep slope accelerates more.",
-          "feedback": "A steep slope accelerates more but over a shorter distance. The work done by the weight is $mgh$ whatever the path, so the kinetic energy at the bottom is the same. With the values of the model the car travels at $14.0\\,\\text{m/s}$ at the bottom on both tracks."
+          "feedback": "A steep slope accelerates more on average but over a shorter distance. The work done by the weight is $mgh$ whatever the path, so the kinetic energy at the bottom is the same. With the values of the model the car travels at $14.0\\,\\text{m/s}$ at the bottom on both tracks."
         },
         {
           "text": "On the curved track, because its slope is longer and the car accelerates for longer.",
-          "feedback": "A longer slope is also gentler, so the acceleration is smaller. The work done by the weight depends only on the difference in height, and with the values of the model the speed at the bottom is $14.0\\,\\text{m/s}$ on both tracks."
+          "feedback": "A longer slope is also gentler on average, so the acceleration is smaller on average. The work done by the weight depends only on the difference in height, and with the values of the model the speed at the bottom is $14.0\\,\\text{m/s}$ on both tracks."
         }
       ]
     },
@@ -250,7 +250,7 @@
           {
             "text": "$\\Delta E_\\text{mech} = -F_\\text{res}\\,s$: the mechanical energy decreases by the work done by the resistive force.",
             "correct": true,
-            "feedback": "Correct. For example, with the values of the model $200\\,\\text{N} \\cdot 45.9\\,\\text{m} = 9.19\\,\\text{kJ}$, and $\\Delta E_\\text{mech} = -9.19\\,\\text{kJ}$. This is the work–energy principle: $\\Delta E_\\text{mech} = W$."
+            "feedback": "Correct. For example, with the values of the model $200\\,\\text{N} \\cdot 45.9\\,\\text{m} \\approx 9.2\\,\\text{kJ}$, and $\\Delta E_\\text{mech} = -9.19\\,\\text{kJ}$. This is the work–energy principle: $\\Delta E_\\text{mech} = W$."
           },
           {
             "text": "$\\Delta E_\\text{mech}$ equals $-F_\\text{res}\\,h_1$.",
@@ -323,14 +323,14 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Use your measurements to explain when the mechanical energy of the car is conserved and by how much it decreases when a resistive force acts. Then explain why an empty and a full car are equally fast at the bottom of the valley when there is no resistive force.",
+      "prompt": "Use your simulation readings to explain when the mechanical energy of the car is conserved and by how much it decreases when a resistive force acts. Then explain why an empty and a full car are equally fast at the bottom of the valley when there is no resistive force. Also say what the mechanical energy turns into when a resistive force acts.",
       "criteria": [
         "The answer says that without a resistive force the car rose to the starting height, so the mechanical energy was conserved.",
-        "The answer says that with a resistive force the mechanical energy decreased by the product $F_\\text{res}\\,s$, and uses the student's own row of measurements.",
+        "The answer says that with a resistive force the mechanical energy decreased by the product $F_\\text{res}\\,s$, and uses the student's own row of simulation readings.",
         "The answer explains why the mass does not matter by saying that both the potential energy and the kinetic energy are proportional to the mass.",
         "The answer says that the lost mechanical energy turned into internal energy and did not disappear."
       ],
-      "model": "In experiment 1 there was no resistive force. With the values of the model the speed at the bottom was $14.0\\,\\text{m/s}$ for both the $400\\,\\text{kg}$ and the $800\\,\\text{kg}$ car, and the car rose back to a height of $10.0\\,\\text{m}$: the mechanical energy was conserved. The mass does not matter, because both sides of the equation $mgh = \\tfrac{1}{2} mv^2$ are proportional to the mass, so $v = \\sqrt{2gh}$. In experiment 2 a resistive force of $200\\,\\text{N}$ acted over a distance of $45.9\\,\\text{m}$, and the mechanical energy decreased by $9.19\\,\\text{kJ}$, which is exactly $200\\,\\text{N} \\cdot 45.9\\,\\text{m}$. The car rose only to a height of $7.66\\,\\text{m}$. So the mechanical energy decreases by the work done by the resistive force, $\\Delta E_\\text{mech} = -F_\\text{res}\\,s$. The lost mechanical energy turned into internal energy of the wheels, the rails and the air."
+      "model": "In experiment 1 there was no resistive force. With the values of the model the speed at the bottom was $14.0\\,\\text{m/s}$ for both the $400\\,\\text{kg}$ and the $800\\,\\text{kg}$ car, and the car rose back to a height of $10.0\\,\\text{m}$: the mechanical energy was conserved. The mass does not matter, because both sides of the equation $mgh = \\tfrac{1}{2} mv^2$ are proportional to the mass, so $v = \\sqrt{2gh}$. In experiment 2 a resistive force of $200\\,\\text{N}$ acted over a distance of $45.9\\,\\text{m}$, and the mechanical energy decreased by $9.19\\,\\text{kJ}$, which agrees with $200\\,\\text{N} \\cdot 45.9\\,\\text{m} \\approx 9.2\\,\\text{kJ}$. The car rose only to a height of $7.66\\,\\text{m}$. So the mechanical energy decreases by the work done by the resistive force, $\\Delta E_\\text{mech} = -F_\\text{res}\\,s$. The lost mechanical energy turned into internal energy of the wheels, the rails and the air."
     },
     {
       "id": "theory",

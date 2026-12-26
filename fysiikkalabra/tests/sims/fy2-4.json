@@ -330,5 +330,12 @@
   "expected": 200,
   "tol": 1e-09,
   "note": "speed does not change the physics: panel 1000 W, P_a = 200 W"
+ },
+ {
+  "setup": "const r=document.getElementById('sim-root'); r.style.width='229px'; const s=r.querySelector('select'); s.value='auto'; s.dispatchEvent(new Event('change',{bubbles:true})); window.simAdapter.get();",
+  "expr": "(() => { const l=window.simState.labels.find(a=>a.s.startsWith('$P_\\\\text{o}')); document.getElementById('sim-root').style.width=''; return l && (l.x1<=170 || l.y1<=86) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "on a narrow sim (229 px) the P_o label does not run into the device box (x 170…270, y 85…225)"
  }
 ]

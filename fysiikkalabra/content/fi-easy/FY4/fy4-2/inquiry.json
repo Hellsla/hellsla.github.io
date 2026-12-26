@@ -68,7 +68,7 @@
         {
           "text": "Viisi kertaa pidemmän matkan, koska keskinopeus on viisinkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Paikat ovat $1{,}0\\,\\text{m}$, $4{,}0\\,\\text{m}$ ja $9{,}0\\,\\text{m}$, joten sekuntien matkat ovat $1{,}0\\,\\text{m}$, $3{,}0\\,\\text{m}$ ja $5{,}0\\,\\text{m}$. Kolmannen sekunnin keskinopeus $5{,}0\\,\\text{m/s}$ on viisinkertainen ensimmäisen sekunnin keskinopeuteen $1{,}0\\,\\text{m/s}$ verrattuna."
+          "feedback": "Mallissa käy juuri näin. Paikat ovat $1{,}0\\,\\text{m}$, $4{,}0\\,\\text{m}$ ja $9{,}0\\,\\text{m}$, joten sekuntien matkat ovat $1{,}0\\,\\text{m}$, $3{,}0\\,\\text{m}$ ja $5{,}0\\,\\text{m}$. Kolmannen sekunnin keskinopeus $5{,}0\\,\\text{m/s}$ on viisinkertainen ensimmäisen sekunnin keskinopeuteen $1{,}0\\,\\text{m/s}$ verrattuna."
         },
         {
           "text": "Yhdeksän kertaa pidemmän matkan, koska matka kasvaa ajan neliössä.",
@@ -95,7 +95,7 @@
         {
           "text": "Kiihtyvyys on yhä $-2{,}0\\,\\text{m/s}^2$, ja kärry lähtee liikkumaan taaksepäin yhä nopeammin.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Nopeus on $+2{,}0\\,\\text{m/s}$, $0$ ja $-2{,}0\\,\\text{m/s}$ hetkillä $2{,}0\\,\\text{s}$, $3{,}0\\,\\text{s}$ ja $4{,}0\\,\\text{s}$. Paikka alkaa pienentyä hetken $3{,}0\\,\\text{s}$ jälkeen. Kiihtyvyys pysyy samana, ja nopeus vaihtaa etumerkkiä."
+          "feedback": "Mallissa käy juuri näin. Nopeus on $+2{,}0\\,\\text{m/s}$, $0$ ja $-2{,}0\\,\\text{m/s}$ hetkillä $2{,}0\\,\\text{s}$, $3{,}0\\,\\text{s}$ ja $4{,}0\\,\\text{s}$. Paikka alkaa pienentyä hetken $3{,}0\\,\\text{s}$ jälkeen. Kiihtyvyys pysyy samana, ja nopeus vaihtaa etumerkkiä."
         },
         {
           "text": "Kiihtyvyys on yhä $-2{,}0\\,\\text{m/s}^2$, mutta kärry jää paikalleen, koska jarrutus päättyy.",
@@ -304,7 +304,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Kirjoita johtopäätös kokeista 1 ja 2. Mitä kiihtyvyys kertoo nopeudesta? Miksi levosta kiihtyvä kärry kulkee joka sekunti pidemmän matkan? Mitä tapahtuu hetkellä, jolloin nopeus on nolla?",
+      "prompt": "Kirjoita johtopäätös kokeista 1 ja 2. Mitä kiihtyvyys kertoo nopeudesta? Miksi levosta kiihtyvä kärry kulkee joka sekunti pidemmän matkan? Mitä tapahtuu hetkellä, jolloin nopeus on nolla? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Kerron, että kiihtyvyys on nopeuden muutos sekunnissa ja että taulukoissa nopeus muuttui joka sekunti saman verran.",
         "Selitän pidemmät matkat sillä, että myöhemmän sekunnin aikana keskinopeus on suurempi. Mainitsen matkat $1{,}0\\,\\text{m}$, $3{,}0\\,\\text{m}$ ja $5{,}0\\,\\text{m}$ tai niiden suhteen.",
@@ -423,7 +423,7 @@
           "feedback": "Jaoit nopeuden matkalla. Tulos ei ole kiihtyvyys, sillä sen yksikkö on $\\tfrac{1}{\\text{s}}$. Kirjoita yhtälöt $v = a\\,t$ ja $\\Delta x = \\tfrac{1}{2}\\,a\\,t^2$ ja poista niistä aika."
         }
       ],
-      "solution": "**Annettu:** alkunopeus $v_0 = 0$, irtoamisnopeus $v = 75\\,\\text{m/s}$, kiitotien pituus $\\Delta x = 1500\\,\\text{m}$; kiihtyvyys on vakio\n\n**Kysytty:** pienin kiihtyvyys $a$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Kone kiihtyy tasaisesti levosta, joten $v = a\\,t$ ja $\\Delta x = \\tfrac{1}{2}\\,a\\,t^2$. Pienin kiihtyvyys on se, jolla nopeus $75\\,\\text{m/s}$ saavutetaan juuri kiitotien lopussa. Aikaa ei tunneta, joten se poistetaan yhtälöistä.\n\n**Kaava:** Ensimmäisestä yhtälöstä $t = \\tfrac{v}{a}$. Sijoitus toiseen: $\\Delta x = \\tfrac{1}{2}\\,a \\left(\\tfrac{v}{a}\\right)^2 = \\tfrac{v^2}{2a}$, joten $a = \\dfrac{v^2}{2\\,\\Delta x}$\n\n**Muunnokset:** Nopeus on yksikössä $\\text{m/s}$ ja matka metreinä, joten $\\tfrac{\\text{m}^2/\\text{s}^2}{\\text{m}} = \\text{m/s}^2$. Muunnoksia ei tarvita.\n\n**Sijoitus:** $a = \\dfrac{(75\\,\\text{m/s})^2}{2 \\cdot 1500\\,\\text{m}} = \\dfrac{5625\\,\\text{m}^2/\\text{s}^2}{3000\\,\\text{m}} \\approx 1{,}875\\,\\text{m/s}^2$\n\n**Vastaus:** $1{,}9\\,\\text{m/s}^2$, kaksi merkitsevää numeroa kuten nopeudessa $75\\,\\text{m/s}$.\n\n**Järkevyys:** Kiihtyvyydellä $1{,}875\\,\\text{m/s}^2$ nopeus $75\\,\\text{m/s}$ saavutetaan ajassa $t = 75\\,\\text{m/s} : 1{,}875\\,\\text{m/s}^2 = 40\\,\\text{s}$. Keskinopeus on $37{,}5\\,\\text{m/s}$, ja $37{,}5\\,\\text{m/s} \\cdot 40\\,\\text{s} = 1500\\,\\text{m}$. Tämä on juuri kiitotien pituus. Noin $40\\,\\text{s}$:n lentoonlähtö ja kiihtyvyys noin $0{,}2\\,g$ vastaavat sitä, mitä matkustajakoneessa koetaan."
+      "solution": "**Annettu:** alkunopeus $v_0 = 0$, irtoamisnopeus $v = 75\\,\\text{m/s}$, kiitotien pituus $\\Delta x = 1500\\,\\text{m}$; kiihtyvyys on vakio\n\n**Kysytty:** pienin kiihtyvyys $a$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Kone kiihtyy tasaisesti levosta, joten $v = a\\,t$ ja $\\Delta x = \\tfrac{1}{2}\\,a\\,t^2$. Pienin kiihtyvyys on se, jolla nopeus $75\\,\\text{m/s}$ saavutetaan juuri kiitotien lopussa. Aikaa ei tunneta, joten se poistetaan yhtälöistä.\n\n**Kaava:** Ensimmäisestä yhtälöstä $t = \\tfrac{v}{a}$. Sijoitus toiseen: $\\Delta x = \\tfrac{1}{2}\\,a \\left(\\tfrac{v}{a}\\right)^2 = \\tfrac{v^2}{2a}$, joten $a = \\dfrac{v^2}{2\\,\\Delta x}$\n\n**Muunnokset:** Nopeus on yksikössä $\\text{m/s}$ ja matka metreinä, joten $\\tfrac{\\text{m}^2/\\text{s}^2}{\\text{m}} = \\text{m/s}^2$. Muunnoksia ei tarvita.\n\n**Sijoitus:** $a = \\dfrac{(75\\,\\text{m/s})^2}{2 \\cdot 1500\\,\\text{m}} = \\dfrac{5625\\,\\text{m}^2/\\text{s}^2}{3000\\,\\text{m}} = 1{,}875\\,\\text{m/s}^2$\n\n**Vastaus:** $1{,}9\\,\\text{m/s}^2$, kaksi merkitsevää numeroa kuten nopeudessa $75\\,\\text{m/s}$.\n\n**Järkevyys:** Kiihtyvyydellä $1{,}875\\,\\text{m/s}^2$ nopeus $75\\,\\text{m/s}$ saavutetaan ajassa $t = 75\\,\\text{m/s} : 1{,}875\\,\\text{m/s}^2 = 40\\,\\text{s}$. Keskinopeus on $37{,}5\\,\\text{m/s}$, ja $37{,}5\\,\\text{m/s} \\cdot 40\\,\\text{s} = 1500\\,\\text{m}$. Tämä on juuri kiitotien pituus. Noin $40\\,\\text{s}$:n lentoonlähtö ja kiihtyvyys noin $0{,}2\\,g$ vastaavat sitä, mitä matkustajakoneessa koetaan."
     },
     {
       "id": "tehtavat",

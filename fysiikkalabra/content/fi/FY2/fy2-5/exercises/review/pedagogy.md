@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8daaf717b29aca1f
+CONTENT-HASH: e96915dd6946c1ab
 
 ## Blocking
 - none
@@ -8,5 +8,6 @@ CONTENT-HASH: 8daaf717b29aca1f
 - none
 
 ## Checked
-- Kaikki väärät arvot laskettu uudelleen; vihjeet vastaavat virhettä eivätkä anna vastausta.
-- Bensiinitankin suuruusluokkatehtävän pyöristyssääntö on selvä eikä paljasta vastausta.
+- L1-08 solution: 144 MJ : 3,6 MJ/kWh = 40,0 kWh; the note that the gas mass is not needed is clear; the reasonableness check holds.
+- The answer 40 kWh and its mistake feedback still match.
+- Mistake feedback change is notation only (E = Hm in LaTeX).

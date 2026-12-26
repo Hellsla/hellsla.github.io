@@ -54,6 +54,12 @@ _h = lambda w: tablefit.hyphenate_card(w).replace(tablefit.SHY, "-")
 check("card title: syllables", _h("Liukukitkakertoimen") == "Liu-ku-kit-ka-ker-toi-men", _h("Liukukitkakertoimen"))
 for _w, _want in (("Potentiaalienergia", "Po-ten-tiaa-li-ener-gia"), ("puoliintumisaika", "puo-liin-tu-mis-ai-ka"), ("desibeliasteikko", "de-si-be-li-as-teik-ko"), ("mikroaaltouunilla", "mik-ro-aal-to-uu-nil-la")):
     check(f"card title: the joint of the compound {_w}", _h(_w) == _want, _h(_w))
+# compound joints the syllable rule gets wrong (scripts/hyphen_joints.txt; external review 2026-12-25, item 29)
+for _w, _want in (("pätevyysalue", "pä-te-vyys-alue"), ("atomiydin", "ato-mi-ydin"), ("tilavuusyksikköä", "ti-la-vuus-yk-sik-köä"),
+                  ("latausasema", "la-taus-ase-ma"), ("perusilmiöitä", "pe-rus-il-miöi-tä"), ("rakenneosa", "ra-ken-ne-osa"),
+                  ("ylöskvarkkeja", "ylös-kvark-ke-ja"), ("pääasiassa", "pää-asias-sa"), ("mittausalue", "mit-taus-alue"),
+                  ("Massaspektrometri", "Mas-sa-spekt-ro-met-ri"), ("kuvaajasta", "ku-vaa-jas-ta")):
+    check(f"hyphenation: {_w}", _h(_w) == _want, _h(_w))
 _card = '<li><div class="ch-box"><span class="l-num">1</span><a href="a.html">Liukukitkakertoimen määrittäminen $F_\\text{kitkakerroinkitkakerroin}$</a></div></li>'
 _out = tablefit.cards(_card, True)
 check("card title: only the very long word gets soft hyphens, a formula and the link are left alone", _out.replace(tablefit.SHY, "") == _card and _out.count(tablefit.SHY) == 6 and "määrittäminen $F" in _out, _out.replace(tablefit.SHY, "-"))

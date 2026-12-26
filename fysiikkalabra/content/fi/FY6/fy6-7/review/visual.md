@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9caefac1b7a05ff4
+CONTENT-HASH: 2149115c77e4dcb7
 
 ## Blocking
 -
@@ -8,4 +8,4 @@ CONTENT-HASH: 9caefac1b7a05ff4
 -
 
 ## Checked
-- batch delta review: listed fig-N-390 captures (montage at native width) and fig-row-1280 (no sim capture listed)
+- batch delta review: fig-1–3-390, fig-row-1280 (opened); text diff (468→470, 122→120, thermostat sentence, bill answer) judged from the packet diff; captures current.

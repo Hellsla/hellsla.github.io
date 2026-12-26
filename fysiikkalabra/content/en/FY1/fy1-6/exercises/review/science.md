@@ -1,12 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 62d4cdaecd172da6
+CONTENT-HASH: 6444361d3e3ff0c6
 
 ## Blocking
+(none)
 
 ## Polish
-- exercises.json:147 (fy1-6-L1-10, option $10^{-1}$) — $t/g$ does not have the unit of speed (repeated) — say that $2.0 : 9.81 \approx 0.2$ and that the unit would not be m/s.
+- solutions.md:200 (L3-04) — the deviation at 0,10 s is written "≈ 5 %", but the criterion is "more than 5 %" and the answer says it is exceeded — write 5,2 % (0,981 and 0,93 m/s; with the rounded 0,98 it is 5,1 %), so that the reader sees the limit crossed.
+- exercises.json:497 (L3-04), from the earlier report — the mistake values 37,9135 and 163,758 use the ball's 3,93 m/s; the model's 3,924 m/s gives 37,97 and 163,4. The tolerance covers both.
 
 ## Checked
-- Level 2 two-tier task: v = 9.81 · 2.0 = 19.62 m/s; "In a vacuum g is the same for all objects" keeps the condition, and exactly one reason explains the answer.
-- L1-06: "their speeds are equal at every moment" is right (same g, released from rest together) and agrees with the feedback wording elsewhere in the set.
+- Delta review of the English diff (L1-07 option, L2-01 and L3-05 typesetting, L3-04 criterion).
+- L3-04: the 5 % criterion is now in the task, so the question has one answer. Deviations from 9,81 m/s² · t: paper 0,1 % at 0,05 s, 5,2 % at 0,10 s, 17,8 % at 0,15 s and growing; ball at most 0,6 % in every row.
+- L3-04: (3,924 − 1,49) : 3,924 = 62,0 %.
+- L1-07: the old option (9,8 m farther each second) was a true statement about the distances of successive seconds; the new one (9,8 m every second) is plainly wrong, and its feedback fits. One correct option.
+- L2-01: 12,0 : 9,81 = 1,22 s; the product is 117,72.
+- L3-05: 7,5, 8,9, 9,2 and 9,8 m/s², t₀ = 0,15 s, unchanged.
 - Hash the same at the start and the end.

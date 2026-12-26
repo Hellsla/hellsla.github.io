@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5e8bbaca27a5a33c
+CONTENT-HASH: 60bf1923ef2f011a
 
 ## Blocking
-- none
 
 ## Polish
-- inquiry.json:144 — "syytä" no longer says of what — "Siksi nopeuden muutoksen syytä ei voi päätellä."
 
 ## Checked
-- batch delta review: the reworded fair-experiment, percentage-error and hypothesis options and feedback are clear, consistent with their stems and keep one error per distractor.
+- batch delta review: the note that 17 % is a calculator value used only for comparing with the limit is clear and keeps the worked example's conclusion; the other figures and text of stage seven stay consistent.

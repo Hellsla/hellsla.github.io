@@ -128,7 +128,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Simulaatiossa naru vetää laboratoriokärryä vaakasuoralla radalla. Ylhäällä on tilannekuva, oikealla kärryn voimakuvio ja alhaalla nopeuden kuvaaja. Kuvaajan kulmakerroin on kiihtyvyys.",
-      "howto": "Säädä vetävää voimaa $F$ ja massaa $m$. Valitse, onko kärry alussa levossa vai liikkeessä oikealle, ja kumpaan suuntaan naru vetää. Paina *Käynnistä*. Ajo kestää $1{,}0\\,\\text{s}$ tai loppuu ennen radan päätä. Ajon jälkeen kuvaajaan piirtyy oranssi suora, ja sen kulmakerroin $a_x$ näkyy lukemissa. *Alusta* palauttaa kärryn alkuun. *Nopeus* hidastaa tai nopeuttaa liikettä, mutta lukemat eivät muutu.",
+      "howto": "Säädä vetävää voimaa $F$ ja massaa $m$. Valitse, onko kärry alussa levossa vai liikkeessä oikealle, ja kumpaan suuntaan naru vetää. Paina *Käynnistä*. Ajo kestää $1{,}0\\,\\text{s}$ tai loppuu ennen radan päätä. Ajon jälkeen kuvaajaan piirtyy oranssi suora, ja sen kulmakerroin $a_x$ näkyy lukemissa. *Alusta* palauttaa kärryn alkuun. *Nopeus* muuttaa vain animaation vauhtia. *Nopea* on todellinen vauhti. *Tavallinen* on hidastettu: $1{,}0\\,\\text{s}$ näkyy $2{,}5\\,\\text{s}$:ssa.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Rata on vaakasuora, eikä kitkaa tai ilmanvastusta oteta huomioon. Kärryyn vaikuttavat paino $\\overline{G}$, radan tukivoima $\\overline{N}$ ja narun voima $\\overline{F}$. Paino ja tukivoima kumoavat toisensa, joten kokonaisvoima on narun voima. Narun voima pysyy vakiona koko ajon ajan. Voimakuvion nuolet on piirretty samaan mittakaavaan, joten vetävä voima näyttää lyhyeltä painon rinnalla.",
       "calc": "Positiivinen suunta on oikealle. Kärryn nopeus $v_x$ kirjataan kuvaajaan $0{,}05\\,\\text{s}$:n välein. Kiihtyvyys $a_x$ on pisteisiin sovitetun suoran kulmakerroin $\\dfrac{\\Delta v_x}{\\Delta t}$. Lukemissa $\\Sigma F_x$ on narun voima etumerkkeineen ja $G = mg$, kun $g = 9{,}81\\,\\text{m/s}^2$."
     },
@@ -318,11 +318,11 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla, miten kärryn kiihtyvyys riippuu kokonaisvoimasta ja massasta. Selitä sitten, miksi lastattu kuorma-auto kiihtyy hitaammin kuin tyhjä auto, kun tien voima renkaisiin on sama.",
+      "prompt": "Selitä simulaation lukemien avulla, miten kärryn kiihtyvyys riippuu kokonaisvoimasta ja massasta. Selitä sitten, miksi lastattu kuorma-auto kiihtyy hitaammin kuin tyhjä auto, kun tien voima renkaisiin on sama.",
       "criteria": [
         "Vastaus kertoo, että kiihtyvyys kaksinkertaistuu, kun kokonaisvoima kaksinkertaistuu ja massa pysyy samana.",
         "Vastaus kertoo, että kiihtyvyys puolittuu, kun massa kaksinkertaistuu ja voima pysyy samana.",
-        "Vastaus käyttää omia mittaustuloksia, esimerkiksi kahta kiihtyvyyttä ja niiden suhdetta.",
+        "Vastaus käyttää omia simulaation lukemia, esimerkiksi kahta kiihtyvyyttä ja niiden suhdetta.",
         "Vastaus selittää kuorma-auton hitaamman kiihtymisen suurella massalla eikä painolla, jonka tien tukivoima kumoaa."
       ],
       "model": "Kokeessa 1 massa oli $1{,}0\\,\\text{kg}$. Mallin arvoissa kiihtyvyys oli $1{,}0\\,\\text{m/s}^2$ voimalla $1{,}0\\,\\text{N}$ ja $2{,}0\\,\\text{m/s}^2$ voimalla $2{,}0\\,\\text{N}$. Kaksinkertainen kokonaisvoima antoi siis kaksinkertaisen kiihtyvyyden. Kokeessa 2 voima oli $1{,}0\\,\\text{N}$. Kiihtyvyys oli $2{,}0\\,\\text{m/s}^2$ massalla $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{m/s}^2$ massalla $1{,}0\\,\\text{kg}$. Kaksinkertainen massa puolitti siis kiihtyvyyden. Kiihtyvyys on verrannollinen kokonaisvoimaan ja kääntäen verrannollinen massaan, $a = \\dfrac{\\Sigma F}{m}$. Lastatun kuorma-auton massa on moninkertainen tyhjään autoon verrattuna. Kun tien voima renkaisiin on sama, kiihtyvyys on yhtä monta kertaa pienempi. Lastin paino ei vedä autoa taaksepäin, koska tien tukivoima kumoaa sen."
@@ -342,7 +342,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mikä yllätti eniten? Kirjoita omin sanoin, mitä kokonaisvoiman suunta kertoo ja mitä se ei kerro.",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mikä yllätti eniten? Kirjoita omin sanoin, mitä kokonaisvoiman suunta kertoo ja mitä se ei kerro.",
       "predictions": [
         "pred-1",
         "pred-2",

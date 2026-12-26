@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1c7a7a687e234da0
+CONTENT-HASH: 6444f277a4bc65a7
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] exercises/solutions.md and task 14-16 — "Oppilaan ratkaisu" here, while the FY3 energy chapter's set now says "Opiskelijan" — use "opiskelija" when next edited.
 
 ## Checked
-- open-exercises-L2-1280-4, -5, -6 (14-14: table 2022 = 2550, new ratios) and L3-1280-1, -2 (14-20 Periaate).
-- Numbers agree between table and solution; wording and fractions render.
+- Delta; own element captures of the preview page at 390 px, everything opened: 14-3, 14-5, 14-13, 14-16, 14-24: task texts and open solutions (intensiteetti, precision sentence, Taulukon lukeminen).
+- 1280: 14-5.
+- Changed text and maths render; no clipping or overflow seen.
+- Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

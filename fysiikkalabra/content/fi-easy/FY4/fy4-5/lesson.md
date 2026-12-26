@@ -45,7 +45,7 @@ Voimakuvio piirretään aina samoilla kahdeksalla vaiheella. Käy ne läpi joka 
     - Ilmanvastus piirretään vain, jos tilanne ja sen oletukset vaativat sen.
 4. **Nimeä voimat.** Anna jokaiselle voimalle oma tunnus. Kaksi samanlaista voimaa erotetaan alaindekseillä, esimerkiksi $\overline{T}_1$ ja $\overline{T}_2$.
 5. **Mieti suuruudet.** Levossa ja tasaisessa liikkeessä kokonaisvoima on nolla. Silloin nuolet kumoavat toisensa. Kiihtyvässä liikkeessä kokonaisvoima osoittaa kiihtyvyyden suuntaan. Kiihtyvyyden suunta ei aina ole nopeuden suunta. Älä keksi tarkkoja pituuksia, jos tiedot eivät määrää niitä.
-6. **Vain voimat.** Nopeus, kiihtyvyys ja siirtymä eivät ole voimia. Jos niitä tarvitaan, piirrä ne kappaleen viereen ohuina nuolina ja eri värein. Tässä kurssissa voimat ovat punaisia, nopeus on sininen ja kiihtyvyys oranssi. Kokonaisvoima ei ole yksi voima lisää.
+6. **Vain voimat.** Nopeus, kiihtyvyys ja siirtymä eivät ole voimia. Jos niitä tarvitaan, piirrä ne kappaleen viereen ohuina nuolina. Merkitse niihin tunnukset $\overline{v}$ ja $\overline{a}$ ja käytä eri väriä. Tässä kurssissa voimat ovat punaisia, nopeus on sininen ja kiihtyvyys oranssi. Kokonaisvoima ei ole yksi voima lisää.
 7. **Komponentit eivät ole uusia voimia.** Komponentti on voiman osa jonkin akselin suunnassa. Kun voima jaetaan komponentteihin, laskussa käytetään komponentteja voiman sijasta. Piirrä ne katkoviivalla. Silloin niitä ei sekoiteta voimiin.
 8. **Liikeyhtälö.** Vasta nyt valitaan akselit. Sitten kirjoitetaan Newtonin toinen laki komponenteittain. Käytä kuvion voimia ja etumerkkejä.
 
@@ -75,7 +75,7 @@ Laatikko on paikallaan kaltevalla rinteellä. Osoittaako tukivoima pystysuoraan 
 Ei osoita. Tukivoima on kohtisuorassa rinnettä vastaan. Rinteen suuntainen kitkavoima osoittaa ylös, ja se pitää laatikon paikallaan.
 ```
 
-Voimakuviossa kappale on aina yksinkertainen suorakulmio. Jokainen voima lähtee omasta vaikutuskohdastaan. Paino lähtee keskipisteestä. Tukivoima ja kitka lähtevät kosketuspinnasta. Jännitysvoima lähtee narun kiinnityskohdasta. Työntävän voiman nuoli voi myös päättyä siihen kohtaan, johon työntö kohdistuu. Tilannekuvassa kappaleet piirretään sellaisina kuin ne näyttävät. Voimakuvioon piirretään vain suorakulmio ja voimat.
+Voimakuviossa kappale on aina yksinkertainen suorakulmio. Jokainen voima lähtee omasta vaikutuskohdastaan. Paino lähtee painopisteestä. Mallisuorakulmiossa se on keskipiste. Tukivoima ja kitka lähtevät kosketuspinnasta. Jännitysvoima lähtee narun kiinnityskohdasta. Työntävän voiman nuoli voi myös päättyä siihen kohtaan, johon työntö kohdistuu. Tilannekuvassa kappaleet piirretään sellaisina kuin ne näyttävät. Voimakuvioon piirretään vain suorakulmio ja voimat.
 
 Ylioppilaskokeiden arviointiohjeissa voimakuviosta saa tehtäväkohtaisia pisteitä. Kevään 2025 heliumpallotehtävässä puuttuva, ylimääräinen tai väärään suuntaan piirretty voima vei kaikki voimakuvion pisteet. Samoin kävi, jos pallon voimaksi piirrettiin nopeus tai kiihtyvyys. Syksyn 2025 kokeessa puuttuvasta nimestä vähennettiin piste. Tarkka pisteytys vaihtelee tehtävästä toiseen. Joka kokeessa vaaditaan samaa: kaikki voimat, ei keksittyjä voimia, oikeat suunnat ja yksiselitteiset nimet.
 

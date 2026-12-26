@@ -109,7 +109,7 @@ $$
 **Reasonableness:** By estimation $10^{-3} \cdot (3 \cdot 10^{8})^2 = 9 \cdot 10^{13}$. The energy is enormous: since $1\,\text{GWh} = 10^{9}\,\text{W} \cdot 3600\,\text{s} = 3.6 \cdot 10^{12}\,\text{J}$, it is about $25\,\text{GWh}$, so a nuclear power plant unit with an electric power of $1600\,\text{MW}$ produces it as electricity in about $16\,\text{h}$.
 
 ## fy8-10-L1-05
-**Given:** the binding energy of the deuterium nucleus $E_\text{B} = 2.224\,\text{MeV}$, $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$
+**Given:** the binding energy of the deuterium nucleus $E_\text{B} = 2.225\,\text{MeV}$, $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$
 
 **Asked:** the mass defect $\Delta m$ in the unit $10^{-3}\,\text{u}$
 
@@ -119,17 +119,17 @@ $$
 
 **Unit conversions:** $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$, that is, $1\,\tfrac{\text{MeV}}{c^2} = \tfrac{1}{931.5}\,\text{u}$; finally $1\,\text{u} = 1000 \cdot 10^{-3}\,\text{u}$.
 
-**Substitution:** $\Delta m = \dfrac{2.224\,\text{MeV}}{c^2} = 2.224 \cdot \tfrac{1}{931.5}\,\text{u} = 0.0023876\,\text{u} = 2.3876 \cdot 10^{-3}\,\text{u}$
+**Substitution:** $\Delta m = \dfrac{2.225\,\text{MeV}}{c^2} = 2.225 \cdot \tfrac{1}{931.5}\,\text{u} = 0.0023886\,\text{u} = 2.3886 \cdot 10^{-3}\,\text{u}$
 
-**Answer:** $2.388 \cdot 10^{-3}\,\text{u}$, four significant figures like the binding energy and the conversion factor.
+**Answer:** $2.389 \cdot 10^{-3}\,\text{u}$, four significant figures like the binding energy and the conversion factor.
 
 **Reasonableness:** Deuterium has only two nucleons, so the mass defect is small: about $0.12\,\%$ of the atomic mass $2.014\,\text{u}$, much less than for heavier nuclei. Check: $$
 
 \begin{aligned}
 
-&0.002388 \cdot 931.5\,\text{MeV} \\
+&0.002389 \cdot 931.5\,\text{MeV} \\
 
-&= 2.224\,\text{MeV}
+&= 2.225\,\text{MeV}
 
 \end{aligned}
 
@@ -172,11 +172,11 @@ So a nucleus cannot be thought of as an energy store from which energy would be 
 $$. The mass of the electron is thousandths of an atomic mass unit, so the energy is less than one megaelectronvolt, whereas the binding energies of nuclei range from megaelectronvolts to almost two thousand megaelectronvolts.
 
 ## fy8-10-L1-08
-**Asked:** what the greatest value of the binding energy per nucleon, at iron-56 and nickel-62, tells us.
+**Asked:** what the greatest value of the binding energy per nucleon (nickel-62, iron-56 almost as great) tells us.
 
 **Principle:** The binding energy per nucleon $\tfrac{E_\text{B}}{A}$ tells how tightly the nucleons are bound on average: the greater the value, the more energy is needed to remove a nucleon. The binding energy of the whole nucleus $E_\text{B} = A \cdot \tfrac{E_\text{B}}{A}$ also grows with the mass number.
 
-**Model answer:** In the nuclei of iron-56 and nickel-62 the nucleons are on average bound more tightly than in other nuclei, about $8.8\,\text{MeV}$ per nucleon, and so these nuclei are especially stable.
+**Model answer:** In the nuclei of nickel-62, and almost as much in iron-56, the nucleons are on average bound more tightly than in other nuclei, about $8.8\,\text{MeV}$ per nucleon, and so these nuclei are especially stable.
 
 This does not mean the greatest binding energy of the whole nucleus, because heavy nuclei have more nucleons: for uranium-238 $E_\text{B}$ is about $1800\,\text{MeV}$ and for iron-56 about $490\,\text{MeV}$. Nor does it mean an energy store, because a tight bond means stability: breaking up a nucleus takes energy, it does not release any.
 
@@ -217,7 +217,7 @@ $$, so $\dfrac{E_\text{B}}{A} = \dfrac{0.528464 \cdot 931.5\,\text{MeV}}{56} = \
 
 **Answer:** $8.790\,\text{MeV}$, four significant figures like the conversion factor $931.5\,\tfrac{\text{MeV}}{c^2}$.
 
-**Reasonableness:** Iron-56 is at the peak of the binding energy graph, about $8.8\,\text{MeV}$, which agrees. Estimate: $\Delta m \approx 0.53\,\text{u}$ and $0.53 \cdot 930 : 56 \approx 8.8$.
+**Reasonableness:** Iron-56 is very close to the peak of the binding energy graph, about $8.8\,\text{MeV}$, which agrees. Estimate: $\Delta m \approx 0.53\,\text{u}$ and $0.53 \cdot 930 : 56 \approx 8.8$.
 
 ## fy8-10-L2-02
 **Given:** $m({}^{226}\text{Ra}) = 226.025410\,\text{u}$, $m({}^{222}\text{Rn}) = 222.017578\,\text{u}$, $m({}^{4}\text{He}) = 4.002603\,\text{u}$, $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$
@@ -419,7 +419,7 @@ $$, which fits the binding energy graph of the lesson at lithium-6.
 
 **Principle:** A nuclear reaction releases energy when the total binding energy of the nuclei formed is greater than that of the original ones. The number of nucleons is conserved, so the binding energy per nucleon $\tfrac{E_\text{B}}{A}$ decides: energy is released when the nucleons move up along the binding energy curve.
 
-**Model answer:** Iron-56 is at the peak of the binding energy curve together with nickel-62, and $\tfrac{E_\text{B}}{A}$ is about $8.8\,\text{MeV}$. For both lighter and heavier nuclei the value is smaller, so in iron the nucleons are bound almost as tightly as in the most tightly bound nuclei at the peak.
+**Model answer:** Iron-56 is very close to the peak of the binding energy curve (the highest value is that of nickel-62), and its $\tfrac{E_\text{B}}{A}$ is about $8.8\,\text{MeV}$. For clearly lighter and clearly heavier nuclei the value is smaller. In iron the nucleons are bound almost as tightly as in nickel-62.
 
 If an iron nucleus were combined with another iron nucleus or split, the nucleons in the nuclei formed would be on average more loosely bound, so the binding energy would decrease and the reaction would require energy. Chemical stability is irrelevant, because it concerns electrons and not nuclei.
 
@@ -628,7 +628,7 @@ $$ and $1.00\,\text{g} = 1.00 \cdot 10^{-3}\,\text{kg}$.
 
 \end{aligned}
 
-$$, so $Q = 0.186022 \cdot 931.5\,\text{MeV} = 173.28\,\text{MeV}$. b) $$
+$$, so $Q = 0.186022 \cdot 931.5\,\text{MeV} = 173.279\,\text{MeV}$. b) $$
 
 \begin{aligned}
 
@@ -638,13 +638,13 @@ Q &= 141 \cdot 8.326\,\text{MeV} \\
 
 &- 235 \cdot 7.591\,\text{MeV} \\
 
-&= 1173.97\,\text{MeV} \\
+&= 1173.966\,\text{MeV} \\
 
-&+ 783.20\,\text{MeV} \\
+&+ 783.196\,\text{MeV} \\
 
-&- 1783.89\,\text{MeV} \\
+&- 1783.885\,\text{MeV} \\
 
-&= 173.28\,\text{MeV}
+&= 173.277\,\text{MeV}
 
 \end{aligned}
 
@@ -662,7 +662,7 @@ E &= 2.562 \cdot 10^{21} \cdot 173.28 \\
 
 $$
 
-**Answer:** $7.11 \cdot 10^{10}\,\text{J}$, three significant figures like the mass of the sample $1.00\,\text{g}$. The reaction energy is $173.3\,\text{MeV}$ both ways.
+**Answer:** $7.11 \cdot 10^{10}\,\text{J}$, three significant figures like the mass of the sample $1.00\,\text{g}$. The reaction energy is $173.3\,\text{MeV}$ both ways. In the third decimal the results differ: a) $173.279\,\text{MeV}$ and b) $173.277\,\text{MeV}$.
 
 **Reasonableness:** The results a) and b) differ by less than $0.01\,\text{MeV}$, because the $\tfrac{E_\text{B}}{A}$ values of the table are rounded to thousandths and are multiplied by the mass numbers, so the rounding error can grow to at most about $0.2\,\text{MeV}$ ($$
 
@@ -820,7 +820,7 @@ $$
 
 &\quad - 2.013553200\,\text{u} \\
 
-&= 0.002388182\,\text{u}
+&= 0.002388183\,\text{u}
 
 \end{aligned}
 
@@ -834,7 +834,7 @@ $$
 
 &E_\text{B} = \Delta m\,c^2 \\
 
-&= 0.002388182 \cdot 931.5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 \\
+&= 0.002388183 \cdot 931.5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 \\
 
 &= 2.2246\,\text{MeV}
 
@@ -877,7 +877,7 @@ $$
 
 $$
 
-For comparison, the nucleus $A = 238$: $E_\text{B} = 238 \cdot 7.6\,\text{MeV} = 1809\,\text{MeV}$.
+For comparison, the nucleus $A = 238$: $E_\text{B} = 238 \cdot 7.6\,\text{MeV} \approx 1.8 \cdot 10^{3}\,\text{MeV}$.
 
 **Answer:** b) $E_\text{B} \approx 1.0 \cdot 10^{3}\,\text{MeV}$ (calculated $1020\,\text{MeV}$), two significant figures as in the value $8.5\,\text{MeV}$ read from the graph. The answer is accepted to about $\pm 5\,\%$, because the reading is $\pm 0.1\,\text{MeV}$.
 
@@ -932,7 +932,7 @@ $$
 
 $$
 
-**Answer:** b) $Q \approx 2.1 \cdot 10^{2}\,\text{MeV}$ (calculated $211.5\,\text{MeV}$), two significant figures, because the difference $8.5 - 7.6 = 0.9\,\text{MeV}$ per nucleon is read from the graph. The answer is accepted to about $\pm 15\,\%$, because the error of $\pm 0.1\,\text{MeV}$ in each reading affects the difference.
+**Answer:** b) $Q \approx 2.1 \cdot 10^{2}\,\text{MeV}$ (calculated $211.5\,\text{MeV}$), two significant figures, because the difference $8.5 - 7.6 = 0.9\,\text{MeV}$ per nucleon is read from the graph. The answer is accepted to about $\pm 25\,\%$, because the error of $\pm 0.1\,\text{MeV}$ in each reading can put the difference anywhere in $0.7$–$1.1\,\text{MeV}$, that is, $Q$ in $160$–$260\,\text{MeV}$.
 
 **Model answer c):** The binding energy per nucleon of the heavy uranium nucleus ($7.6\,\text{MeV}$) is smaller than that of medium-heavy nuclei ($8.5\,\text{MeV}$), because the graph falls after the peak.
 

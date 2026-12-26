@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6717636076b545ec
+CONTENT-HASH: 36ce3341337e515a
 
 ## Blocking
+- none
 
 ## Polish
-
+- [Minor] solutions.md fy3-8-L3-05 b), 390 px: the two inline fractions on consecutive lines almost touch (0.2827 mm² against 77,8 mm) — put each calculation in its own $$ block.
+- [Minor] for science: fy3-8-L2-11 task says the factor limit is 3, its solution now says √10 ≈ 3.2 — state the same rule in both.
 
 ## Checked
-- open-exercises-L2-1280-9..12: exercise 10-19 source link renders as a named link, layout intact.
-- The changed address cannot be judged from a capture; own request: .../sea-leve/ answers 200, .../sea-level/ 404.
-- Disclosure: a repository search for the address also printed one line of the Finnish pedagogy report; the status codes above are my own check.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L2-06, L2-08 changed paragraphs; L3-05 and L2-11 whole cards.
+- Exercise figures at 390 px: L2-04, L2-09 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

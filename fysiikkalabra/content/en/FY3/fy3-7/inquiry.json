@@ -62,7 +62,7 @@
           "text": "The temperature stays at $100\\,{}^\\circ\\text{C}$, but the water boils away in half the time.",
           "figure": "fy3-7/opt-half",
           "correct": true,
-          "feedback": "The values from the model support this: the duration of boiling halves from $1130\\,\\text{s}$ to $565\\,\\text{s}$, and in the animation the horizontal part is at $100\\,{}^\\circ\\text{C}$ for both powers. Vaporising always needs the same energy, and double the power transfers it in half the time."
+          "feedback": "This is exactly what happens in the model: the duration of boiling halves from $1130\\,\\text{s}$ to $565\\,\\text{s}$, and in the animation the horizontal part is at $100\\,{}^\\circ\\text{C}$ for both powers. Vaporising always needs the same energy, and double the power transfers it in half the time."
         },
         {
           "text": "The temperature stays at $100\\,{}^\\circ\\text{C}$, and boiling lasts just as long, because there is the same amount of water.",
@@ -95,7 +95,7 @@
         {
           "text": "Boiling lasts about seven times as long, and the ratio is the same for both masses.",
           "correct": true,
-          "feedback": "The values from the model support this: for $0.25\\,\\text{kg}$ the durations are about $84\\,\\text{s}$ and $565\\,\\text{s}$, and for $0.50\\,\\text{kg}$ $167\\,\\text{s}$ and $1130\\,\\text{s}$. Both durations double with the mass, so the ratio stays at about 6.8. Every kilogram always needs the same energy to melt and to vaporise."
+          "feedback": "This is exactly what happens in the model: for $0.25\\,\\text{kg}$ the durations are about $84\\,\\text{s}$ and $565\\,\\text{s}$, and for $0.50\\,\\text{kg}$ $167\\,\\text{s}$ and $1130\\,\\text{s}$. Both durations double with the mass, so the ratio stays at about 6.8. Every kilogram always needs the same energy to melt and to vaporise."
         },
         {
           "text": "Boiling lasts longer, and the ratio of the boiling time to the melting time grows as the mass grows.",
@@ -142,7 +142,7 @@
       "type": "sim",
       "text": "In the simulation, ice is heated from $-20\\,{}^\\circ\\text{C}$ at constant power at normal atmospheric pressure until it is 130-degree steam.",
       "howto": "Press *Heat* and follow the $(t, T)$ graph: where does the temperature rise and where does it stay in place?",
-      "model": "The model assumes that all the energy from the heater is transferred to the substance and that the pressure stays at normal atmospheric pressure $p = 101\\,\\text{kPa}$. The vessel is closed by a light, freely moving piston, and the steam does not leave the vessel but expands under the piston; the picture is not to scale, since the volume of the steam is about 1700 times that of the water. That is why the water boils at $100\\,{}^\\circ\\text{C}$, and the specific heat capacity at constant pressure, $2.0\\,\\text{kJ/(kg}\\cdot\\text{K)}$, is used for warming the steam. In an open pan the steam would escape and would not warm up to $130\\,{}^\\circ\\text{C}$. In a closed rigid vessel the pressure would rise as the steam formed, the boiling temperature would rise, and the curve would have no horizontal part at exactly $100\\,{}^\\circ\\text{C}$. The values on the screen are calculated by the model, not measurements from a real vessel."
+      "model": "The model assumes that all the energy from the heater is transferred to the substance and that the pressure stays at normal atmospheric pressure $p = 101\\,\\text{kPa}$. The vessel is closed by a light, freely moving piston, and the steam does not leave the vessel but expands under the piston. In the picture the piston stays in place, although in reality it would rise high: the volume of the steam is about 1700 times that of the water. At normal atmospheric pressure the water boils at $100\\,{}^\\circ\\text{C}$, and the specific heat capacity at constant pressure, $2.0\\,\\text{kJ/(kg}\\cdot\\text{K)}$, is used for warming the steam. In an open pan the steam would escape and would not warm up to $130\\,{}^\\circ\\text{C}$. In a closed rigid vessel the pressure would rise as the steam formed, the boiling temperature would rise, and the curve would have no horizontal part at exactly $100\\,{}^\\circ\\text{C}$. The values on the screen are calculated by the model, not measurements from a real vessel."
     },
     {
       "id": "exp-1",
@@ -221,7 +221,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Write a short conclusion based on the graph and your tables. At what temperature was the horizontal part for boiling at different powers? How did the durations of melting and boiling depend on the mass and the power, and what does that tell you about the energy needed for a change of state? Whose explanation in prediction 3 fits this?",
+      "prompt": "Write a short conclusion based on the graph and your tables. At what temperature was the horizontal part for boiling at different powers? How did the durations of melting and boiling depend on the mass and the power, and what does that tell you about the energy needed for a change of state? Whose explanation in prediction 3 fits this? Also say whether the numbers are model values or measured results.",
       "model": "The horizontal part for boiling was at $100\\,{}^\\circ\\text{C}$ for both powers; a greater power only made it shorter ($0.50\\,\\text{kg}$: $1130\\,\\text{s}$ at $1000\\,\\text{W}$ and $565\\,\\text{s}$ at $2000\\,\\text{W}$). The durations doubled with the mass, so the energy needed, $Q = Pt$, is directly proportional to the mass: $Q = sm$ and $Q = rm$. Boiling lasted about $6.8$ times as long as melting, because $r/s \\approx 6.8$. On the plateau the temperature stays constant, so the average kinetic energy of the particles does not increase; the energy transferred changes the interactions between the particles and increases the interaction energy between them (Bea's explanation). In vaporisation a small part of the energy is also used for work, as the steam expands and pushes a piston. The simulation calculates the durations from the table values $s$ and $r$, so it illustrates the model but does not measure them. In a real experiment $r$ is determined by measuring, for example, the decrease in the mass of boiling water on a balance.",
       "criteria": [
         "I said that the plateau stayed at $100\\,{}^\\circ\\text{C}$ regardless of the power.",
@@ -244,7 +244,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Return to your predictions",
-      "prompt": "Compare your predictions with the measurements and the model $Q = sm$, $Q = rm$. Then return to the opening question: where does the energy from the hotplate go at the moments when the thermometer reading does not change, and why does the temperature of boiling water stay at about $100\\,{}^\\circ\\text{C}$ even though energy keeps flowing into the pan?",
+      "prompt": "Compare your predictions with the simulation readings and the model $Q = sm$, $Q = rm$. Then return to the opening question: where does the energy from the hotplate go at the moments when the thermometer reading does not change, and why does the temperature of boiling water stay at about $100\\,{}^\\circ\\text{C}$ even though energy keeps flowing into the pan?",
       "predictions": [
         "pred-1",
         "pred-2",

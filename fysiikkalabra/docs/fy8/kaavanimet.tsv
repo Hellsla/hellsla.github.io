@@ -134,8 +134,8 @@ fy8-10	178	= 9{,}3149 \cdot 10^{8}\,\text{eV}	= 9.3149 \cdot 10^{8}\,\text{eV}
 fy8-10	178	\approx 931{,}5\,\text{MeV}	\approx 931.5\,\text{MeV}					
 fy8-10	193	\frac{E_\text{B}}{A}	\frac{E_\text{B}}{A}	ytimen sidososuus	binding energy per nucleon	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	MAFY: b = E_b/A = Δm c²/A; tunnin lauseke E_B/A ilman tunnusta b
 fy8-10	284	Q = (m_\text{alku} - m_\text{loppu})\,c^2	Q = (m_\text{initial} - m_\text{final})\,c^2	ydinreaktiossa vapautuva energia	energy released in a nuclear reaction	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	MAFY: E = Δm c², Δm = m_lähtöaineet − m_tuotteet (ydinreaktion massaero); tunnin muoto Q = (m_alku − m_loppu)c² yhdistää nämä, sama laki
-fy8-10	323	Q(\beta^-) = [M(\text{X}) - M(\text{Y})]\,c^2	Q(\beta^-) = [M(\text{X}) - M(\text{Y})]\,c^2					
-fy8-10	327	Q(\beta^+) = [M(\text{X}) - M(\text{Y}) - 2m_e]\,c^2	Q(\beta^+) = [M(\text{X}) - M(\text{Y}) - 2m_e]\,c^2					
+fy8-10	323	Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2	Q(\beta^-) = [m(\text{X}) - m(\text{Y})]\,c^2					
+fy8-10	327	Q(\beta^+) = [m(\text{X}) - m(\text{Y}) - 2m_\text{e}]\,c^2	Q(\beta^+) = [m(\text{X}) - m(\text{Y}) - 2m_\text{e}]\,c^2					
 fy8-10	346	\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}	\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atom}					
 fy8-10	346	E_\text{B} = \Delta m\,c^2	E_\text{B} = \Delta m\,c^2					
 fy8-10	346	\frac{E_\text{B}}{A} = \frac{\Delta m\,c^2}{A}	\frac{E_\text{B}}{A} = \frac{\Delta m\,c^2}{A}					
@@ -197,7 +197,7 @@ fy8-15	327	q_\text{alku} = q_\text{loppu}	q_\text{initial} = q_\text{final}
 fy8-15	331	B = \frac{n_\text{q} - n_{\bar{\text{q}}}}{3}	B = \frac{n_\text{q} - n_{\bar{\text{q}}}}{3}					
 fy8-15	335	B_\text{alku} = B_\text{loppu}	B_\text{initial} = B_\text{final}					
 fy8-15	339	L_\text{alku} = L_\text{loppu}	L_\text{initial} = L_\text{final}					
-fy8-15	362	Q = (m_\text{alku} - m_\text{loppu})\,c^2	Q = (m_\text{initial} - m_\text{final})\,c^2	ydinreaktiossa vapautuva energia	energy released in a nuclear reaction	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	MAFY: E = Δm c², Δm = m_lähtöaineet − m_tuotteet; tunnin muoto Q = (m_alku − m_loppu)c² (hiukkasen hajoaminen), sama laki
+fy8-15	362	Q = (m_\text{alku} - m_\text{loppu})\,c^2	Q = (m_\text{initial} - m_\text{final})\,c^2					Hiukkasen hajoaminen: MAFYn nimi "ydinreaktiossa vapautuva energia" ei sovi tähän, joten kaava on tässä nimeämätön (110.8).
 fy8-15	371	d \to u + W^-	d \to u + W^-					
 fy8-15	371	W^- \to e^- + \bar{\nu}_e	W^- \to e^- + \bar{\nu}_e					
 fy8-15	431	q_n = q_p + q_e + q_{\bar{\nu}}	q_n = q_p + q_e + q_{\bar{\nu}}					

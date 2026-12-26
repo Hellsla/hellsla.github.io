@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: deec96c7270e9314
+CONTENT-HASH: 2e3e1f5e8e014d06
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- batch delta review: ratios 2.68–2.72 g/cm³, mean 2.70, all within 0.9 %; increases 15.8, 15.6, 16.1, 15.5 g, slope 0.79 g/cm³, intercept 42.1 g; 0.675 kg; oil 5.4·10^-4 m³ against water 5.0·10^-4 m³ (equal masses stated in the prompt); worst-case difference 0.5 + 0.5 = 1.0 ml is right and stated as a worst case. One correct option in each changed choice. Hash unchanged at start and end.
+batch delta review: 500 kg/m3 x (0.200 m)^3 = 4.00 kg recomputed; answer 4.0 kg to two figures is right, since the pine density is a typical value (0.50 g/cm3 in the lesson's table) and limits the result, not the edge 20.0 cm; reasonableness check agrees.

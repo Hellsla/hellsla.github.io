@@ -45,7 +45,7 @@ Varausta ei synny eikä häviä. Eristetyn systeemin kokonaisvaraus eli sen kaik
 Kappale voidaan varata kolmella tavalla.
 
 - **Hankaus.** Kaksi eri ainetta hangataan toisiaan vasten, ja elektroneja siirtyy aineesta, joka pitää niistä heikommin kiinni, toiseen aineeseen. Kappaleet varautuvat yhtä suuresti ja vastakkaismerkkisesti.
-- **Kosketus.** Varattu kappale koskettaa johdetta, ja osa varauksesta siirtyy johteeseen. Kaksi samanlaista metallipalloa jakaa kosketuksessa yhteisen varauksensa tasan: jos varaukset ovat ensin $+12\,\text{nC}$ ja $0\,\text{nC}$, kummankin varaus on kosketuksen jälkeen $+6\,\text{nC}$.
+- **Kosketus.** Varattu kappale koskettaa johdetta, ja osa varauksesta siirtyy johteeseen. Kaksi samanlaista metallipalloa jakaa kosketuksessa yhteisen varauksensa tasan, kun lähellä ei ole muita varauksia, jotka muuttaisivat jakaumaa: jos varaukset ovat ensin $+12\,\text{nC}$ ja $0\,\text{nC}$, kummankin varaus on kosketuksen jälkeen $+6\,\text{nC}$.
 - **Influenssi.** Varattu kappale tuodaan johteen lähelle koskematta siihen. Johteen vapaat elektronit siirtyvät, joten johteen lähipuolelle syntyy vastakkaismerkkinen ja kaukaiselle puolelle samanmerkkinen varaus. Johteen kokonaisvaraus ei muutu. Jos johde kuitenkin yhdistetään hetkeksi maahan johtimella, osa elektroneista siirtyy maahan tai maasta johteeseen. Kun johdin irrotetaan ensin ja varattu kappale viedään pois vasta sen jälkeen, johde jää varatuksi.
 
 ### Miksi varattu kappale vetää neutraalia kappaletta
@@ -285,7 +285,7 @@ Toinen virhe on ajatella, että neutraaliin kappaleeseen ei vaikuta sähköinen 
 
 ## Tiivistelmä
 - Varaus on alkeisvarauksen monikerta, $Q = ne$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$. Samanmerkkiset varaukset hylkivät ja erimerkkiset vetävät toisiaan puoleensa.
-- Varaus säilyy: hankauksessa ja kosketuksessa elektroneja vain siirtyy kappaleesta toiseen. Kaksi samanlaista metallipalloa jakaa kosketuksessa yhteisen varauksensa tasan.
+- Varaus säilyy: hankauksessa ja kosketuksessa elektroneja vain siirtyy kappaleesta toiseen. Kaksi samanlaista metallipalloa jakaa kosketuksessa yhteisen varauksensa tasan, kun muut varaukset eivät muuta jakaumaa.
 - Influenssissa varattu kappale siirtää johteen varauksia ja eristeessä polarisoi molekyylit, joten varattu kappale vetää neutraalia kappaletta puoleensa.
 - Sähkövirta on varauksen siirtymistä, $I = Q : t$.
 - Pistevarauksen kenttäviivat ovat säteittäisiä: positiivisesta ulospäin ja negatiiviseen sisäänpäin, ja kenttä heikkenee etäisyyden kasvaessa.

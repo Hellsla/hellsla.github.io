@@ -171,7 +171,7 @@
       "id": "fy4-6-L2-01",
       "level": 2,
       "core": true,
-      "text": "Pulkka lähtee levossa liukumaan $20^\\circ$:n kaltevuuskulman mäessä ja saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $8{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
+      "text": "Pulkka lähtee levosta liukumaan $20^\\circ$:n kaltevuuskulman mäessä ja saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $8{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
       "answer": 0.14701,
       "unit": "",
       "tolerance": 0.02,
@@ -202,7 +202,7 @@
     {
       "id": "fy4-6-L2-04",
       "level": 2,
-      "text": "Muuttolaatikko, jonka massa on $10\\,\\text{kg}$, asetetaan levossa lankulle, joka on $35^\\circ$:n kulmassa vaakatasoon nähden. Laatikon ja lankun välinen lepokitkakerroin on $0{,}60$.\n\nLaske täysin kehittynyt lepokitka eli lähtökitka ja vertaa sitä painon rinteen suuntaiseen komponenttiin. Kuinka monta newtonia komponentti ylittää lähtökitkan? (Jos luku olisi negatiivinen, laatikko pysyisi paikallaan.)",
+      "text": "Muuttolaatikko, jonka massa on $10\\,\\text{kg}$, asetetaan lankulle, joka on $35^\\circ$:n kulmassa vaakatasoon nähden, ja päästetään levosta. Laatikon ja lankun välinen lepokitkakerroin on $0{,}60$.\n\nLaske täysin kehittynyt lepokitka eli lähtökitka ja vertaa sitä painon rinteen suuntaiseen komponenttiin. Kuinka monta newtonia komponentti ylittää lähtökitkan? (Jos luku olisi negatiivinen, laatikko pysyisi paikallaan.)",
       "answer": 8.1,
       "unit": "N",
       "tolerance": 0.04,
@@ -464,7 +464,7 @@
         "error",
         "model"
       ],
-      "text": "Laatikko, jonka massa on $20\\,\\text{kg}$, lähtee levossa liukumaan $30^\\circ$:n rinnettä alas. Laatikon ja rinteen välinen liukukitkakerroin on $0{,}35$, ja ilmanvastus jätetään huomiotta.\n\nOppilas ratkaisi tehtävän näin: ”Tukivoima on painon suuruinen, $N = mg$. Liikeyhtälö rinteen suuntaan on $mg\\sin\\alpha - \\mu mg = ma$, joten $a = g(\\sin\\alpha - \\mu) \\approx 1{,}5\\,\\text{m/s}^2$.”\n\na) Selitä oppilaan virhe ja piirrä laatikon voimakuvio.\n\nb) Laske laatikon oikea kiihtyvyys.\n\nc) Kuinka pitkän matkan laatikko liukuu ensimmäisten $3{,}0\\,\\text{s}$:n aikana?\n\nKirjoita vastauslaatikkoon kohdan c) matka.",
+      "text": "Laatikko, jonka massa on $20\\,\\text{kg}$, lähtee levosta liukumaan $30^\\circ$:n rinnettä alas. Laatikon ja rinteen välinen liukukitkakerroin on $0{,}35$, ja ilmanvastus jätetään huomiotta.\n\nOppilas ratkaisi tehtävän näin: ”Tukivoima on painon suuruinen, $N = mg$. Liikeyhtälö rinteen suuntaan on $mg\\sin\\alpha - \\mu mg = ma$, joten $a = g(\\sin\\alpha - \\mu) \\approx 1{,}5\\,\\text{m/s}^2$.”\n\na) Selitä oppilaan virhe ja piirrä laatikon voimakuvio.\n\nb) Laske laatikon oikea kiihtyvyys.\n\nc) Kuinka pitkän matkan laatikko liukuu ensimmäisten $3{,}0\\,\\text{s}$:n aikana?\n\nKirjoita vastauslaatikkoon kohdan c) matka.",
       "answer": 8.7,
       "unit": "m",
       "tolerance": 0.03,

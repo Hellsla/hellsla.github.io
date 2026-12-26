@@ -154,14 +154,14 @@ $$. The heat of combustion does not tell the temperature of the flame, and it do
 **Reasonableness:** One kilogram gives $17\,\text{MJ}$, so $15\,\text{kg}$ gives $15 \cdot 17\,\text{MJ} = 255\,\text{MJ}$, which is the energy in the problem.
 
 ## fy2-5-L1-08
-**Given:** mass of natural gas $m = 3.0\,\text{kg}$ and energy released $E = 144\,\text{MJ}$
+**Given:** energy released from the natural gas $E = 144\,\text{MJ}$ (the mass of the gas is not needed)
 **Find:** the energy $E$ in kilowatt-hours
 **Principle:** Megajoules and kilowatt-hours are units of the same quantity, energy. The conversion is done by substituting the unit relation $1\,\text{kWh} = 3.6\,\text{MJ}$, so the value of the energy does not change, only its unit.
 **Formula:** $E$ in kilowatt-hours: $E = \dfrac{144\,\text{MJ}}{3.6\,\text{MJ/kWh}}$
 **Conversions:** $1\,\text{kWh} = 3.6\,\text{MJ}$, so $1\,\text{MJ} = 1\,\text{kWh} : 3.6$.
-**Substitution:** $E = \dfrac{144\,\text{MJ}}{3.6\,\text{MJ/kWh}} = 40\,\text{kWh}$
-**Answer:** $40\,\text{kWh}$, two significant figures like the energy $144\,\text{MJ}$ (the conversion factor $3.6$ is exact).
-**Reasonableness:** One kilowatt-hour is $3.6\,\text{MJ}$, so $40\,\text{kWh}$ is $40 \cdot 3.6\,\text{MJ} = 144\,\text{MJ}$, as in the problem. The number of kilowatt-hours is smaller than the number of megajoules, because one kilowatt-hour is a larger amount of energy than one megajoule.
+**Substitution:** $E = \dfrac{144\,\text{MJ}}{3.6\,\text{MJ/kWh}} = 40.0\,\text{kWh}$
+**Answer:** $40.0\,\text{kWh}$, three significant figures like the energy $144\,\text{MJ}$ (the conversion factor $3.6$ is exact).
+**Reasonableness:** One kilowatt-hour is $3.6\,\text{MJ}$, so $40.0\,\text{kWh}$ is $40.0 \cdot 3.6\,\text{MJ} = 144\,\text{MJ}$, as in the problem. The number of kilowatt-hours is smaller than the number of megajoules, because one kilowatt-hour is a larger amount of energy than one megajoule.
 
 ## fy2-5-L2-05
 **Given:** the energy needed $E = 200\,\text{MJ}$; from the table the heat of combustion $H_{20} = 14.7\,\tfrac{\text{MJ}}{\text{kg}}$ at moisture content $20\,\%$ and $H_{40} = 10.4\,\tfrac{\text{MJ}}{\text{kg}}$ at $40\,\%$

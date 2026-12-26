@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 28091f8adfd339f9
+CONTENT-HASH: 1151e1cae102f440
 
 ## Blocking
 
 ## Polish
-- exercises.json:431, fy8-9-L2-11 — the given formula calls the number of all potassium atoms $N$, while $A = \lambda N$ needs the K-40 nuclei only — say that the formula gives the number of potassium atoms, or use $N_\text{K}$ (carried).
+- exercises.json:433, fy8-9-L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs the K-40 nuclei only — say that the formula gives the number of potassium atoms, or use another symbol (carried).
 
 ## Checked
-- Every line of the exercise set in the packet read, also the passages equal to the Finnish set. Hash the same at the start and the end.
-- All 22 numeric answers (L1, L2, L3) recomputed with an own script from the task data; they agree with answers.py and this language's exercises.json.
-- L2-11: 4433 Bq, so 10^4 Bq is the right order of magnitude.
-- Mistake values recomputed by hand and right; the table of L2-07 sums to 80.
-- L1-09: the figure code read; only graph C is right.
-- The simplified sentences keep the conditions of the decay law and the randomness of a single decay.
+- Round: 1. Delta only.
+- λ as probability per unit time, with 1/s stated for decays per second: right.
+- Iodine check: 1 − e^(−0,0864) = 0,083 and 0,917⁸ = 0,50; the old 9 % and 0,47 were inexact.
+- L2-07: √340 = 18,4, 5,4 %, 1,8 1/s; standard deviation √N named rightly for a random count.
+- L3-05: the remaining fractions multiply, so the constants add: right mechanism; 3,065 d, 4,96 d, 50,1 % and 16,4 % hold.
+- L2-11: 4,4 is over √10 ≈ 3,2, so 10⁴ Bq; the options' feedback agrees.
+- Hash the same at the start and at the end.

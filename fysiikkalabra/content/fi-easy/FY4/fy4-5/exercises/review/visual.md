@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f44f44bee0b105e5
+CONTENT-HASH: 40196fbe310db2ff
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md — a long Kaava step runs several equations in one paragraph (earlier polish); splitting is optional.
+(none)
 
 ## Checked
-- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the Järkevyys and Kaava sentences. The figure description change (figures.json) was found in the HTML; it is not visible text.
-- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
+- Delta at 1280 px: contact-7, contact-8, open-exercises-L2-1280-11 (6-17 Voimakuvio sentence and diagram), open-exercises-L3-1280-7 (6-21 d) answer).
+- Both changed sentences read naturally; maths renders; nothing clipped. 390 px not re-captured for this wording-only change.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

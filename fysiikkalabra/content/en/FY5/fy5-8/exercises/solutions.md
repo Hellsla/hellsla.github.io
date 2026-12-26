@@ -188,7 +188,7 @@ A line through the origin fitted by hand to the first four points (or a calculat
 **Formula:** $k = \dfrac{\Delta F_\text{v}}{\Delta x}$
 **Conversions:** $F_\text{v} = mg$, for example $300\,\text{g} = 0.300\,\text{kg}$; extension $x = 12.1\,\text{cm} = 0.121\,\text{m}$.
 **Substitution:** $k = \dfrac{2.44\,\text{N} - 1.22\,\text{N}}{0.100\,\text{m} - 0.050\,\text{m}} = \dfrac{1.22\,\text{N}}{0.050\,\text{m}} = 24.4\,\text{N/m}$
-**Answer:** a) the points $100\,\text{g}$–$400\,\text{g}$ are in the linear range, the point $500\,\text{g}$ is not. b) $24.4\,\text{N/m}$, three significant figures like the forces $F_\text{v}$; the scatter of the measurement points around the line is, however, about $\pm 2\,\%$, so the result $24\,\text{N/m}$ is also acceptable.
+**Answer:** a) the points $100\,\text{g}$–$400\,\text{g}$ are in the linear range, the point $500\,\text{g}$ is not. b) $24\,\text{N/m}$, two significant figures, because the smallest extensions $4.1\,\text{cm}$ and $7.9\,\text{cm}$ are given with two figures and the measurement points scatter around the line by about $\pm 2\,\%$.
 **Reasonableness:** The single point $300\,\text{g}$ gives
 ```latex
 \dfrac{2.943\,\text{N}}{0.121\,\text{m}} = 24.3\,\text{N/m}
@@ -255,20 +255,20 @@ E_\text{p} &= \tfrac{1}{2}kx^2 \\
 ```latex
 \dfrac{0.255\,\text{J}}{0.12\,\text{m}} = 2.1\,\text{N}
 ```
-about half of the final force $4.0\,\text{N}$, as the area under the graph should be.
+that is, close to half of the final force $4.0\,\text{N}$. The work $0.255\,\text{J}$ is slightly greater than the triangle $\tfrac{1}{2}\cdot 4.0\,\text{N}\cdot 0.12\,\text{m} = 0.24\,\text{J}$ and clearly smaller than the rectangle $4.0\,\text{N}\cdot 0.12\,\text{m} = 0.48\,\text{J}$, as it should be when the graph runs mostly between these.
 
 ## fy5-8-L3-05
 **Given:** draw distance $x$ and pull force $F_\text{v}$ from the table (last point $0.50\,\text{m}$, $151\,\text{N}$), mass of the arrow $m = 25\,\text{g}$, launch speed $v = 47.0\,\text{m/s}$
 **Find:** a) the spring constant $k$ and the stored energy $E_\text{p}$, b) the kinetic energy $E_\text{k}$ of the arrow and c) the efficiency $\eta = \tfrac{E_\text{k}}{E_\text{p}}$ as a percentage
 **Principle:** A crossbow follows the harmonic force over the measured range, so its spring constant is the slope of the fitted line of the $(x, F_\text{v})$ graph and the stored energy is the area of the triangle $\tfrac{1}{2}kx^2$.
 
-The arrow starts from rest, so its kinetic energy at launch is $\tfrac{1}{2}mv^2$. If energy were conserved, it should equal the stored energy; the difference is a loss.
+The arrow starts from rest, so its kinetic energy at launch is $\tfrac{1}{2}mv^2$. If all the stored energy became kinetic energy of the arrow, the kinetic energy would equal the stored energy; the difference is a loss.
 **Reading the graph:** The points are close to a line through the origin that passes through the point $(0.50\,\text{m};\ 151\,\text{N})$.
 
-The quotients $\tfrac{F_\text{v}}{x}$ are $295$, $307$, $303$ and $302\,\text{N/m}$, so they are approximately constant and the harmonic force is acceptable. The slope is read from two points of the fitted line: the origin and the point $(0.50\,\text{m};\ 151\,\text{N})$.
+The quotients $\tfrac{F_\text{v}}{x}$ are $295$, $307$, $303$ and $302\,\text{N/m}$, so they are approximately constant and the harmonic force is acceptable. The slope is read from two points of the fitted line: the origin and $(0.25\,\text{m};\ 75.5\,\text{N})$, which is not a measured point.
 **Formula:** $$\begin{aligned} F_\text{v} &= kx \\ k &= \dfrac{F_\text{v}}{x} \\ E_\text{p} &= \tfrac{1}{2}kx^2 \\ E_\text{k} &= \tfrac{1}{2}mv^2 \\ \eta &= \dfrac{E_\text{k}}{E_\text{p}} \end{aligned}$$
 **Conversions:** $x = 50\,\text{cm} = 50 \cdot 0.01\,\text{m} = 0.50\,\text{m}$ and $m = 25\,\text{g} = 25 \cdot 0.001\,\text{kg} = 0.025\,\text{kg}$
-**Substitution:** $k = \dfrac{151\,\text{N}}{0.50\,\text{m}} = 302\,\text{N/m}$, and the energy is
+**Substitution:** $k = \dfrac{75.5\,\text{N}}{0.25\,\text{m}} = 302\,\text{N/m}$, and the energy is
 ```latex
 \begin{aligned}
 E_\text{p} &= \tfrac{1}{2}\cdot 302\,\tfrac{\text{N}}{\text{m}}\cdot(0.50\,\text{m})^2 \\

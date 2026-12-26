@@ -17,7 +17,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Illalla puhelimen akussa on jäljellä $10\\,\\%$. Puhelin kytketään laturiin. Puolessa tunnissa varaustaso nousee noin puoleen. Viimeiset kymmenen prosenttia kestävät melkein yhtä kauan kuin koko alkuosa. Puhelin tuntuu latauksen aikana lämpimältä. Laturi on koko ajan sama.",
-      "question": "Mikä muuttuu latauksen aikana niin, että akkuun menevä virta pienenee, vaikka laturi pysyy samana?"
+      "question": "Mikä muuttuu latauksen aikana niin, että lataus hidastuu loppua kohti, vaikka laturi pysyy samana?"
     },
     {
       "id": "kertaus",
@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "Virta pysyy $2{,}2\\,\\text{A}$:ssa, kunnes kenno on täynnä, koska laturin jännite ei muutu.",
-          "feedback": "Mallin arvot näyttävät, että näin ei käy: puolen tunnin kuluttua virta on noin $1{,}5\\,\\text{A}$ ja tunnin kuluttua noin $1{,}0\\,\\text{A}$. Pelkkä laturin jännite ei määrää virtaa. Virran määrää laturin jännitteen ja kennon lähdejännitteen erotus. Lähdejännite kasvaa, kun kenno latautuu."
+          "feedback": "Mallissa käy toisin: puolen tunnin kuluttua virta on noin $1{,}5\\,\\text{A}$ ja tunnin kuluttua noin $1{,}0\\,\\text{A}$. Pelkkä laturin jännite ei määrää virtaa. Virran määrää laturin jännitteen ja kennon lähdejännitteen erotus. Lähdejännite kasvaa, kun kenno latautuu."
         },
         {
           "text": "Virta kasvaa, koska täyttyvä kenno ottaa vastaan yhä enemmän varausta ja vetää virtaa.",
@@ -69,7 +69,7 @@
         {
           "text": "Virta pienenee, koska kennon lähdejännite kasvaa ja sen ero laturin jännitteeseen pienenee.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: lähdejännite nousee $3{,}40\\,\\text{V}$:sta noin $4{,}0\\,\\text{V}$:iin tunnissa, ja virta pienenee $2{,}2\\,\\text{A}$:sta noin $1{,}0\\,\\text{A}$:iin. Virtaa ajaa laturin jännitteen ja lähdejännitteen erotus. Kun erotus pienenee, virta pienenee."
+          "feedback": "Mallissa käy juuri näin: lähdejännite nousee $3{,}40\\,\\text{V}$:sta noin $4{,}0\\,\\text{V}$:iin tunnissa, ja virta pienenee $2{,}2\\,\\text{A}$:sta noin $1{,}0\\,\\text{A}$:iin. Virtaa ajaa laturin jännitteen ja lähdejännitteen erotus. Kun erotus pienenee, virta pienenee."
         },
         {
           "text": "Virta pienenee, koska kennon sisäinen resistanssi kasvaa nopeasti latauksen aikana.",
@@ -100,7 +100,7 @@
         {
           "text": "Virta kulkee kennosta laturiin, ja kenno purkautuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: virta on $-0{,}88\\,\\text{A}$ eli toiseen suuntaan kuin latauksessa, ja varaustaso laskee. Kennon lähdejännite $4{,}04\\,\\text{V}$ on suurempi kuin laturin $3{,}6\\,\\text{V}$. Siksi kenno toimii jännitelähteenä ja laturi kuormana."
+          "feedback": "Mallissa käy juuri näin: virta on $-0{,}88\\,\\text{A}$ eli toiseen suuntaan kuin latauksessa, ja varaustaso laskee. Kennon lähdejännite $4{,}04\\,\\text{V}$ on suurempi kuin laturin $3{,}6\\,\\text{V}$. Siksi kenno toimii jännitelähteenä ja laturi kuormana."
         },
         {
           "text": "Kenno latautuu yhtä nopeasti kuin ennenkin, koska laturista virta kulkee aina akkuun.",
@@ -165,6 +165,7 @@
     },
     {
       "id": "koe-2",
+      "core": true,
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: liian pieni laturin jännite",
@@ -253,6 +254,21 @@
       "min": 2
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Selittääkö malli puhelimen latauksen?",
+      "prompt": "Luvun alussa puhelimen varaustaso nousi puolessa tunnissa $10\\,\\%$:sta noin $50\\,\\%$:iin. Viimeiset kymmenen prosenttia kestivät kuitenkin lähes yhtä kauan.\n\na) Aseta laturin jännitteeksi $4{,}5\\,\\text{V}$ ja resistanssiksi $0{,}4\\,\\Omega$. Etsi simulaatiolla, kuinka kauan lataus kestää $10\\,\\%$:sta noin $50\\,\\%$:iin. Etsi myös, kuinka kauan se kestää $90\\,\\%$:sta täyteen. Kumpi alun väitteistä toteutuu mallissa?\n\nb) Muuta vain laturin jännitettä. Säädä se niin, että viimeiset kymmenen prosenttia kestävät vähintään yhtä kauan kuin lataus $10\\,\\%$:sta $50\\,\\%$:iin. Selitä jännitelain avulla, miksi muutos vaikuttaa enemmän latauksen loppuun kuin alkuun.\n\nc) Nimeä yksi asia, jossa malli eroaa oikeasta puhelimen laturista. Mitä mittaisit oikeasta puhelimesta, jotta voisit tarkistaa mallin?",
+      "model": "a) Kun varaustaso on alussa $10\\,\\%$, se on $0{,}5\\,\\text{h}$:n kuluttua $52\\,\\%$. Kun alku on $90\\,\\%$, varaustaso on $0{,}2\\,\\text{h}$:n kuluttua $97\\,\\%$. Kohdassa $0{,}3\\,\\text{h}$ kenno on täynnä. Ensimmäinen väite toteutuu, toinen ei. Viimeiset kymmenen prosenttia kestävät noin $0{,}3\\,\\text{h}$. Se on selvästi vähemmän kuin $0{,}5\\,\\text{h}$.\n\nb) Esimerkiksi jännitteellä $4{,}3\\,\\text{V}$ lataus $10\\,\\%$:sta $50\\,\\%$:iin kestää vähän yli $0{,}6\\,\\text{h}$ (kohdassa $0{,}6\\,\\text{h}$ on $49\\,\\%$). Viimeiset kymmenen prosenttia kestävät $0{,}7$–$0{,}8\\,\\text{h}$. Virta on $I = (U_\\text{lat} - E) : (R + R_\\text{s})$. Lopussa lähdejännite on lähellä $4{,}2\\,\\text{V}$:a, joten erotus $U_\\text{lat} - E$ on pieni. Täydessä kennossa se on $4{,}5\\,\\text{V}$:n laturilla $0{,}3\\,\\text{V}$ ja $4{,}3\\,\\text{V}$:n laturilla vain $0{,}1\\,\\text{V}$. Virta pienenee siis lopussa kolmasosaan. Alussa erotus on suuri, $1{,}02\\,\\text{V}$ tai $0{,}82\\,\\text{V}$. Siksi sama $0{,}2\\,\\text{V}$:n muutos vaikuttaa alussa vähän.\n\nc) Esimerkiksi: malli pitää laturin jännitteen koko ajan vakiona. Oikea laturi lataa ensin vakiovirralla ja vasta lopussa vakiojännitteellä. Lisäksi mallin kennon lähdejännite kasvaa tasaisesti, mutta oikean kennon ei. Tarkistaisin mallin näin: kirjaisin puhelimen varaustason esimerkiksi viiden minuutin välein ja piirtäisin sen ajan funktiona. Simulaation luvut ovat mallin arvoja. Vasta mittaus kertoo, kuinka hyvin malli kuvaa puhelinta.",
+      "criteria": [
+        "Luin molemmat latausajat simulaatiosta ja vertasin niitä alun väitteisiin.",
+        "Löysin jännitteen, jolla loppu kestää vähintään yhtä kauan.",
+        "Perustelin muutoksen erotuksella $U_\\text{lat} - E$.",
+        "Nimesin mallin rajan ja mittauksen, jolla sen voi tarkistaa."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -261,13 +277,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten latausvirta ja kennon lähdejännite muuttuivat latauksen aikana, ja miksi virta pieneni? Millä ehdolla kenno latautuu, ja mitä tapahtui, kun ehto ei täyttynyt?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten latausvirta ja kennon lähdejännite muuttuivat latauksen aikana, ja miksi virta pieneni? Millä ehdolla kenno latautuu, ja mitä tapahtui, kun ehto ei täyttynyt? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Latauksen aikana kennon lähdejännite kasvoi $3{,}40\\,\\text{V}$:sta noin $4{,}17\\,\\text{V}$:iin puolessatoista tunnissa. Samalla virta pieneni $2{,}2\\,\\text{A}$:sta noin $0{,}66\\,\\text{A}$:iin. Laturin jännite pysyi $4{,}5\\,\\text{V}$:ssa. Siksi laturin jännitteen ja lähdejännitteen erotus pieneni, ja virta pieneni sen mukana. Tämän takia lataus hidastuu loppua kohti. Kokeessa 2 kenno latautui vain, kun laturin jännite oli suurempi kuin kennon lähdejännite $4{,}04\\,\\text{V}$. Kun laturin jännite oli pienempi, virta muuttui negatiiviseksi, esimerkiksi $-0{,}88\\,\\text{A}$ jännitteellä $3{,}6\\,\\text{V}$, ja kenno purkautui laturiin. Arvot ovat yksinkertaistetun mallin laskemia: mallin kennon lähdejännite kasvaa tasaisesti varaustason mukana. Todellisen litiumioniakun latausta ohjaa lisäksi elektroniikka. Se pitää ensin virran likimain vakiona ja lopuksi jännitteen likimain vakiona.",
       "criteria": [
         "Vastaus kertoo taulukon luvuilla, että virta pieneni ja lähdejännite kasvoi latauksen aikana.",
         "Vastaus selittää virran pienenemisen sillä, että laturin jännitteen ja lähdejännitteen erotus pienenee.",
         "Vastaus kertoo, että kenno latautuu vain, kun laturin jännite on suurempi kuin kennon lähdejännite.",
-        "Vastaus kertoo, että liian pienellä laturin jännitteellä virta kääntyy ja kenno purkautuu."
+        "Vastaus kertoo, että liian pienellä laturin jännitteellä virta kääntyy ja kenno purkautuu.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {

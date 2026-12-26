@@ -7,7 +7,7 @@
     "ratkaisemaan arjen lämpöilmiöihin liittyviä monivaiheisia tehtäviä."
   ],
   "prior": [
-    "Lämpömäärä lämmittäessä on $Q = cm\\Delta T$ (luku Aineen lämpeneminen ja jäähtyminen: $Q = cm\\Delta T$)",
+    "Lämmittämiseen tarvittava lämpömäärä on $Q = cm\\Delta T$ (luku Aineen lämpeneminen ja jäähtyminen: $Q = cm\\Delta T$)",
     "Sulaminen ja höyrystyminen vaativat energiaa (jäätyminen ja tiivistyminen vapauttavat sitä), mutta lämpötila ei muutu, $Q = sm$ ja $Q = rm$ (luku Olomuodon muutokset)",
     "Rakennusosan läpi johtuva teho on $P = UA\\Delta T$ (luku Lämmön siirtyminen, energiatasapaino ja ilmastonmuutos)"
   ],
@@ -163,7 +163,7 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: mikä määrää, kauanko jää kestää?",
-      "prompt": "Kirjoita kuvaajan ja taulukon perusteella lyhyesti kolme asiaa. Miksi lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa niin kauan? Mihin seinän läpi tullut energia kuluu? Miten kestoaika riippuu lämpötilaerosta?",
+      "prompt": "Kirjoita kuvaajan ja taulukon perusteella lyhyesti kolme asiaa. Miksi lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa niin kauan? Mihin seinän läpi tullut energia kuluu? Miten kestoaika riippuu lämpötilaerosta? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Niin kauan kuin jäätä on, sisälämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa. Seinän läpi tuleva energia kuluu jään sulattamiseen eikä nosta lämpötilaa. Tasanteen aikana energiaa tulee $Pt \\approx 334\\,\\text{kJ}$. Se on $1{,}0\\,\\text{kg}$:n jään sulamislämpö $sm$. Taulukon jokaisella rivillä $Pt$ on sama, joten $t = \\dfrac{sm}{UA\\,\\Delta T}$. Kestoaika on siis kääntäen verrannollinen lämpötilaeroon. Kun $\\Delta T$ kolminkertaistuu ($12\\,\\text{K} \\to 36\\,\\text{K}$), aika kolmannestuu ($8{,}6\\,\\text{h} \\to 2{,}9\\,\\text{h}$). Arvot on laskettu mallilla, joka olettaa sisälämpötilan tasaiseksi. Oikeassa laukussa jää sulaisi epätasaisesti ja kansi vuotaisi enemmän.",
       "criteria": [
         "Selitin tasanteen: energia kuluu sulamiseen, ei lämpötilan nostoon.",

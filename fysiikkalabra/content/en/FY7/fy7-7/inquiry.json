@@ -56,16 +56,16 @@
       "choices": [
         {
           "text": "When the plane of the coil is perpendicular to the field and the flux is greatest.",
-          "feedback": "The graphs of the model refute this: when the flux is greatest, $\\Phi = BA$, the voltage is $e = 0$. The flux is then at its turning point and hardly changes for a moment, and the voltage depends on the rate of change of the flux, not on the size of the flux."
+          "feedback": "In the model, something different happens: when the flux is greatest, $\\Phi = BA$, the voltage is $e = 0$. The flux is then at its turning point and hardly changes for a moment, and the voltage depends on the rate of change of the flux, not on the size of the flux."
         },
         {
           "text": "When the plane of the coil is parallel to the field and the flux is zero.",
           "correct": true,
-          "feedback": "The graphs of the model support this: when $\\Phi = 0$, the voltage is at its peak value $e_0$, for example $2.51\\,\\text{V}$ when $f = 2.0\\,\\text{Hz}$. The sides of the coil then move perpendicular to the field lines, and the flux changes fastest."
+          "feedback": "This is exactly what happens in the model: when $\\Phi = 0$, the voltage is at its peak value $e_0$, for example $2.51\\,\\text{V}$ when $f = 2.0\\,\\text{Hz}$. The sides of the coil then move perpendicular to the field lines, and the flux changes fastest."
         },
         {
           "text": "The voltage is equally large in every position, because the coil rotates steadily.",
-          "feedback": "The graphs of the model refute this: the voltage varies sinusoidally between $-e_0$ and $e_0$ and passes through zero twice in each revolution. The rotation is steady, but the flux changes at a different rate in different positions."
+          "feedback": "In the model, something different happens: the voltage varies sinusoidally between $-e_0$ and $e_0$ and passes through zero twice in each revolution. The rotation is steady, but the flux changes at a different rate in different positions."
         }
       ]
     },
@@ -83,16 +83,16 @@
       "choices": [
         {
           "text": "It stays the same; only the frequency of the voltage doubles.",
-          "feedback": "The values of the model refute this: at $1.0\\,\\text{Hz}$ the peak value is $1.26\\,\\text{V}$ and at $2.0\\,\\text{Hz}$ it is $2.51\\,\\text{V}$. The same change in flux takes place in half the time, so the rate of change and the voltage double."
+          "feedback": "In the model, something different happens: at $1.0\\,\\text{Hz}$ the peak value is $1.26\\,\\text{V}$ and at $2.0\\,\\text{Hz}$ it is $2.51\\,\\text{V}$. The same change in flux takes place in half the time, so the rate of change and the voltage double."
         },
         {
           "text": "It doubles, and the frequency of the voltage also doubles.",
           "correct": true,
-          "feedback": "The values of the model support this: the peak value rises from $1.26\\,\\text{V}$ to $2.51\\,\\text{V}$, and the period shortens from $1.0\\,\\text{s}$ to $0.50\\,\\text{s}$. The flux changes by the same amount in half the time, so $\\Delta\\Phi : \\Delta t$ doubles."
+          "feedback": "This is exactly what happens in the model: the peak value rises from $1.26\\,\\text{V}$ to $2.51\\,\\text{V}$, and the period shortens from $1.0\\,\\text{s}$ to $0.50\\,\\text{s}$. The flux changes by the same amount in half the time, so $\\Delta\\Phi : \\Delta t$ doubles."
         },
         {
           "text": "It quadruples, because both the change in flux and its speed double.",
-          "feedback": "The values of the model refute this: the peak value rises from $1.26\\,\\text{V}$ to $2.51\\,\\text{V}$, so it only doubles. The change in flux in one revolution is the same, from $BA$ to $-BA$; only the time in which it happens is halved."
+          "feedback": "In the model, something different happens: the peak value rises from $1.26\\,\\text{V}$ to $2.51\\,\\text{V}$, so it only doubles. The change in flux in one revolution is the same, from $BA$ to $-BA$; only the time in which it happens is halved."
         }
       ]
     },
@@ -103,7 +103,7 @@
       "text": "The coil rotates in the magnetic field, and the graphs of the flux $\\Phi$ and the voltage $e$ are drawn at the same time. Pause the picture when you want to look more closely at the position of the coil.",
       "howto": "The coil is seen along its axis: the copper line is the plane of the coil, and the circles at its ends are the sides of the coil. A cross (into the paper) and a dot (out of the paper) show the direction in which the induced voltage would drive a current in a side if a load were connected to the coil. The blue arrows are the velocities of the sides. Choose the number of turns $N$ and adjust the magnetic flux density $B$ and the rotation frequency $f$. The graphs are drawn in sweeps of $2.0\\,\\text{s}$, and they start again from the beginning whenever you change a control. *Pause* freezes the picture; the *Now* values in the readout row are the values at the moment it was paused. The animation speed changes only the pace of the display, not the rotation frequency.",
       "model": "The field is uniform, and the coil is rectangular, with area $A = 4.0\\,\\text{cm} \\cdot 5.0\\,\\text{cm} = 20\\,\\text{cm}^2$. The coil rotates steadily. No load is connected to the coil, so no current flows in it and no force is needed to turn it; the crosses and dots show only the direction of the induced voltage. The readings are values calculated by the model, not measurements.",
-      "calc": "The angle $\\theta$ is the angle between the normal of the plane of the coil and the field, and at the moment $t = 0$ it is zero. The flux through one turn is $\\Phi = BA\\cos\\theta$, where $\\theta = 2\\pi f t$. The voltage is calculated from the flux with the law of induction\\n\\n$$e = -N\\,\\frac{\\Delta\\Phi}{\\Delta t}$$\\n\\nover a very short time interval $\\Delta t$. The peak voltage $e_0$ is the greatest value of the voltage during one revolution, the rms value is $U = e_0 : \\sqrt{2}$ and the period is $T = 1 : f$. The simulation does not use the formula for the peak value; the formula is found from its results."
+      "calc": "The angle $\\theta$ is the angle between the normal of the plane of the coil and the field, and at the moment $t = 0$ it is zero. The flux through one turn is $\\Phi = BA\\cos\\theta$, where $\\theta = 2\\pi f t$. The voltage is calculated from the flux with the law of induction\n\n$$e = -N\\,\\frac{\\Delta\\Phi}{\\Delta t}$$\n\nover a very short time interval $\\Delta t$. The peak voltage $e_0$ is the greatest value of the voltage during one revolution, the rms value is $U = e_0 : \\sqrt{2}$ and the period is $T = 1 : f$. The simulation does not use the formula for the peak value; the formula is found from its results."
     },
     {
       "id": "koe-1",

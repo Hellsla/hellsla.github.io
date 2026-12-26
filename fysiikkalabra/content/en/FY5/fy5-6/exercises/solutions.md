@@ -66,7 +66,7 @@
 
 **Formula:** $$\begin{aligned} \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v^2 &= \dfrac{\gamma M}{r} \\ r &= \dfrac{\gamma M}{v^2} \\ h &= r - R \end{aligned}$$
 **Conversions:** $v = 5.00\,\text{km/s} = 5000\,\text{m/s}$, $R = 6371\,\text{km} = 6.371 \cdot 10^{6}\,\text{m}$
-**Substitution:** $$\begin{aligned} \gamma M &= 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5.97 \cdot 10^{24}\,\text{kg} \\ &= 3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, so $r = \dfrac{3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{(5000\,\text{m/s})^2} = 1.5938 \cdot 10^{7}\,\text{m}$, so $h = 1.5938 \cdot 10^{7}\,\text{m} - 6.371 \cdot 10^{6}\,\text{m} = 9.567 \cdot 10^{6}\,\text{m} = 9567\,\text{km}$
+**Substitution:** $$\begin{aligned} \gamma M &= 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5.97 \cdot 10^{24}\,\text{kg} \\ &= 3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, so $r = \dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{(5000\,\text{m/s})^2} = 1.5938 \cdot 10^{7}\,\text{m}$, so $h = 1.5938 \cdot 10^{7}\,\text{m} - 6.371 \cdot 10^{6}\,\text{m} = 9.567 \cdot 10^{6}\,\text{m} = 9567\,\text{km}$
 **Answer:** $9.57 \cdot 10^{3}\,\text{km}$, that is, about $9570\,\text{km}$, three significant figures as in the speed $5.00\,\text{km/s}$.
 **Reasonableness:** The speed $5.00\,\text{km/s}$ lies between the $7.66\,\text{km/s}$ of the ISS and the $3.87\,\text{km/s}$ of a GPS satellite, and so does the orbital radius $15\,900\,\text{km}$ ($6790\,\text{km}$ and $26\,560\,\text{km}$). Check: $\sqrt{\tfrac{\gamma M}{r}} = \sqrt{\tfrac{3.984 \cdot 10^{14}}{1.594 \cdot 10^{7}}}\,\text{m/s} \approx 5000\,\text{m/s}$.
 
@@ -105,7 +105,7 @@
 
 **Formula:** $F = \gamma \dfrac{M m}{r^2}$, where $r = R + h$
 **Conversions:** $r = 6371\,\text{km} + 410\,\text{km} = 6781\,\text{km} = 6.781 \cdot 10^{6}\,\text{m}$
-**Substitution:** $$\begin{aligned} \gamma M &= 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5.97 \cdot 10^{24}\,\text{kg} \\ &= 3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, so $F = \dfrac{3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 75\,\text{kg}}{(6.781 \cdot 10^{6}\,\text{m})^2} = 649.9\,\text{N}$
+**Substitution:** $$\begin{aligned} \gamma M &= 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \\ &\quad \cdot 5.97 \cdot 10^{24}\,\text{kg} \\ &= 3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$, so $F = \dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 75\,\text{kg}}{(6.781 \cdot 10^{6}\,\text{m})^2} = 649.9\,\text{N}$
 **Answer:** $650\,\text{N}$, that is, $6.5 \cdot 10^{2}\,\text{N}$, two significant figures as in the mass $75\,\text{kg}$.
 **Reasonableness:** At the surface of the Earth the same astronaut weighs $75\,\text{kg} \cdot 9.81\,\text{m/s}^2 \approx 736\,\text{N}$. On the station the force is about $88\,\%$ of this, because the distance from the centre is only about $6\,\%$ greater: $\left(\tfrac{6371}{6781}\right)^2 \approx 0.88$.
 
@@ -216,7 +216,7 @@ This is the formula $v = \sqrt{\tfrac{\gamma M}{r}}$ of the lesson combined with
 
 **Formula:** $$\begin{aligned} r &= R + h \\ \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v^2 &= \dfrac{\gamma M}{r} \\ v &= \sqrt{\dfrac{\gamma M}{R + h}} \end{aligned}$$
 **Conversions:** $r = R + h$ is $6771\,\text{km}$, $7571\,\text{km}$, $25\,471\,\text{km}$ and $42\,157\,\text{km}$ for the rows, and these are converted to metres, for example $7571\,\text{km} = 7.571 \cdot 10^{6}\,\text{m}$; finally $1\,\text{km/s} = 1000\,\text{m/s}$.
-**Substitution:** $\gamma M = 3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. The speeds of the rows are A: $7.67\,\text{km/s}$, C: $3.96\,\text{km/s}$ and D: $3.07\,\text{km/s}$, and they agree with the table. For row B, $v = \sqrt{\dfrac{3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7.571 \cdot 10^{6}\,\text{m}}} = 7254\,\text{m/s} = 7.254\,\text{km/s}$, whereas the table has $7.52\,\text{km/s}$.
+**Substitution:** $\gamma M = 3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. The speeds of the rows are A: $7.67\,\text{km/s}$, C: $3.96\,\text{km/s}$ and D: $3.07\,\text{km/s}$, and they agree with the table. For row B, $v = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7.571 \cdot 10^{6}\,\text{m}}} = 7254\,\text{m/s} = 7.254\,\text{km/s}$, whereas the table has $7.52\,\text{km/s}$.
 **Answer:** the speed of satellite B is $7.25\,\text{km/s}$, three significant figures as in the mass of the Earth $5.97 \cdot 10^{24}\,\text{kg}$ and the speeds of the table. In the table two digits have swapped places ($7.52$ and $7.25$).
 **Reasonableness:** The radius of B is $7571 : 6771 \approx 1.118$ times the radius of A, so the speed is $\tfrac{7.67\,\text{km/s}}{\sqrt{1.118}} \approx 7.25\,\text{km/s}$. The speed decreases as the altitude increases, and the correct value of B fits between the values of A and C.
 
@@ -231,7 +231,7 @@ A greater force really does act on the heavier satellite, but its mass is also g
 
 **Formula:** $$\begin{aligned} r &= R + h \\ F &= \gamma\dfrac{Mm}{r^2} \\ F &= m\dfrac{v^2}{r} \\ v^2 &= \dfrac{\gamma M}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \end{aligned}$$
 **Conversions:** $r = 6371\,\text{km} + 800\,\text{km} = 7171\,\text{km} = 7.171 \cdot 10^{6}\,\text{m}$; finally $1\,\text{km/s} = 1000\,\text{m/s}$.
-**Substitution:** $\gamma M = 3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. a) $F_1 = \dfrac{3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 500\,\text{kg}}{(7.171 \cdot 10^{6}\,\text{m})^2} = 3874\,\text{N}$ and $F_2 = \dfrac{3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 2000\,\text{kg}}{(7.171 \cdot 10^{6}\,\text{m})^2} = 15\,496\,\text{N}$. b) $v = \sqrt{\dfrac{3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7.171 \cdot 10^{6}\,\text{m}}} = 7454\,\text{m/s} = 7.454\,\text{km/s}$
+**Substitution:** $\gamma M = 3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. a) $F_1 = \dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 500\,\text{kg}}{(7.171 \cdot 10^{6}\,\text{m})^2} = 3874\,\text{N}$ and $F_2 = \dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 2000\,\text{kg}}{(7.171 \cdot 10^{6}\,\text{m})^2} = 15\,496\,\text{N}$. b) $v = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7.171 \cdot 10^{6}\,\text{m}}} = 7454\,\text{m/s} = 7.454\,\text{km/s}$
 **Answer:** the orbital speed of the heavier satellite is $7.45\,\text{km/s}$, three significant figures as in the mass of the Earth. The forces are $3.87\,\text{kN}$ and $15.5\,\text{kN}$, so the force is four times as great on the heavier satellite.
 
 The error: the student takes into account only the increase in the force but not that the mass to be accelerated also becomes four times as great. The orbital speed of the lighter satellite is the same $7.45\,\text{km/s}$.
@@ -394,7 +394,7 @@ $$
 
 Part c): the data support the law, because the points of the five planets lie on one straight line through the origin although $a^3$ grows more than $2000$-fold from Mercury to Jupiter. Five planets still do not prove the law in general.
 
-With NASA's values the ratio $\tfrac{T^2}{a^3}$ stays the same to within about $0.2\,\%$ from Mercury to Mars and for Jupiter, and in the table of five planets the ratios differ from each other by less than $0.4\,\%$.
+With NASA's values the ratio $\tfrac{T^2}{a^3}$ stays the same to within about $0.2\,\%$ from Mercury to Mars, and with Jupiter included, that is, in the table of five planets, the ratios differ from each other by less than $0.4\,\%$.
 
 For the outermost planets the ratio calculated from the table values deviates more, for Neptune by about $2.5\,\%$. This is not a deviation from Kepler's law: for these planets the mean distance and the orbital period in the table do not correspond exactly to each other.
 
@@ -425,7 +425,7 @@ The slope fits the model too. In SI units $k = 0.0398 \cdot \dfrac{(8.64 \cdot 1
 
 $$\begin{aligned} F &= mg \\ &= 7.346 \cdot 10^{22}\,\text{kg} \cdot 2.696 \cdot 10^{-3}\,\text{m/s}^2 \\ &= 1.98 \cdot 10^{20}\,\text{N} \end{aligned}$$
 
-The factor $1.98$ is below $3$, so the order of magnitude is $10^{20}\,\text{N}$.
+The factor $1.98$ is below about $3$ ($\sqrt{10} \approx 3.2$; chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{20}\,\text{N}$.
 
 **Answer:** $10^{20}\,\text{N}$.
 

@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 076c530cefa3994b
+CONTENT-HASH: 493a2442fd3e9510
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md, aluminium-plate count-rate task — carried over: the lead-in names the logarithm step but the rows skip it; show the ln rows.
 
 ## Checked
-- Judged the delta: L1-05 half-life 432 a to 433 a in the task, solution and answers.py.
-- Task and solution agree: (1/2)^(100/433) = 0.852, A = 31.5 kBq, answer 32 kBq unchanged.
-- It matches the lesson's smoke-detector paragraph; level, wording and solution steps are otherwise unchanged.
+- Delta, mammography Järkevyys: "goes through about three more halvings than beam A" is clear and names the comparison.
+- The step follows from the stated counts: $3.7 - 0.56$ is about 3, and $2^3 = 8$ agrees with the answer of about $8.9$.

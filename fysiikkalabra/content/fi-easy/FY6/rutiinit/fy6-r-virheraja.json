@@ -11,7 +11,7 @@
     "**Kaava.** $\\Delta x=p\\cdot x+2\\cdot r$, missä $x$ on lukema.",
     "**Yksiköt.** Kirjoita prosentti desimaalilukuna.",
     "**Sijoita.** $\\Delta x={{p}}\\,\\%\\cdot {{U}}\\,\\text{V}+2\\cdot {{r}}\\,\\text{V}$",
-    "**Vastaus.** $\\Delta x={{a}}\\,\\text{V}$. Virheraja pyöristetään yhteen merkitsevään numeroon.",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{V}$. Virheraja pyöristetään yhteen merkitsevään numeroon. Jos ensimmäinen numero on 1, se pyöristetään kahteen merkitsevään numeroon.",
     "**Tarkista.** Virheraja on paljon pienempi kuin lukema."
    ]
   },
@@ -24,7 +24,7 @@
     "**Kaava.** $\\Delta x=p\\cdot x+2\\cdot r$, missä $x$ on lukema.",
     "**Yksiköt.** Kirjoita prosentti desimaalilukuna.",
     "**Sijoita.** $\\Delta x={{p}}\\,\\%\\cdot {{I}}\\,\\text{mA}+2\\cdot {{r}}\\,\\text{mA}$",
-    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mA}$. Virheraja pyöristetään yhteen merkitsevään numeroon.",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mA}$. Virheraja pyöristetään yhteen merkitsevään numeroon. Jos ensimmäinen numero on 1, se pyöristetään kahteen merkitsevään numeroon.",
     "**Tarkista.** Virheraja on paljon pienempi kuin lukema."
    ]
   }

@@ -20,7 +20,7 @@
     {"type": "muistiinpano", "id": "aalto", "title": "Sähkömagneettinen aalto", "cols": "c46", "pen": true,
      "left": [
        {"p": "Muuttuva magneettikenttä synnyttää sähkökentän, ja muuttuva sähkökenttä magneettikentän.", "f": false},
-       {"p": "$\\overline{E}$ ja $\\overline{B}$ ovat kohtisuorassa toisiaan ja etenemissuuntaa vastaan."},
+       {"p": "Vapaassa tasoaallossa $\\overline{E}$ ja $\\overline{B}$ ovat kohtisuorassa toisiaan ja etenemissuuntaa vastaan."},
        {"p": "Aalto ei tarvitse väliainetta. Tyhjiössä sen nopeus on"},
        {"math": "c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}", "main": true}
      ],
@@ -47,7 +47,7 @@
     {"type": "teoria", "id": "spektri", "title": "Sähkömagneettinen spektri", "pen": false,
      "left": [
        {"fig": "kalvo/spektri", "f": false},
-       {"p": "Lajit eroavat vain **aallonpituudeltaan** ja taajuudeltaan. Rajat eivät ole jyrkkiä. Kuva ei ole mittakaavassa."}
+       {"p": "Lajit eroavat **aallonpituudeltaan** ja taajuudeltaan. Rajat eivät ole jyrkkiä: röntgen ja gamma limittyvät. Kuva ei ole mittakaavassa."}
      ],
      "notes": "Kysy jokaisesta alueesta yksi lähde tai käyttö: antenni, mikroaaltouuni, lämpökamera, Aurinko, röntgenputki, atomiytimet."},
 

@@ -268,5 +268,18 @@
   "tol": 0,
   "note": "canvas text is at least 16 px high on the page (17 px font)"
  },
- {"setup": "{ const s=document.querySelector('#sim-root select'); s.value='litra bensiiniä'; s.dispatchEvent(new Event('change')); [...document.querySelectorAll('#sim-root .controls button')].find(b=>b.textContent.startsWith('▲')).click(); }", "expr": "window.simState.L", "expected": 9, "tol": 0, "note": "Yksi ylös / alas work with the keyboard (a click event, no mouse press): start from bensiini 7,5 -> ylös"}
+ {
+  "setup": "{ const s=document.querySelector('#sim-root select'); s.value='litra bensiiniä'; s.dispatchEvent(new Event('change')); [...document.querySelectorAll('#sim-root .controls button')].find(b=>b.textContent.startsWith('▲')).click(); }",
+  "expr": "window.simState.L",
+  "expected": 8.5,
+  "tol": 0,
+  "note": "Yksi ylös / alas work with the keyboard (a click event, no mouse press): start from bensiini 7,5 -> ylös"
+ },
+ {
+  "setup": "{ [...document.querySelectorAll('#sim-root .controls button')].find(b=>b.textContent.startsWith('▼')).click(); }",
+  "expr": "window.simState.L",
+  "expected": 7.5,
+  "tol": 0,
+  "note": "one press up and one down is exactly a factor of 10 each way: back at bensiini 10^7,5 J"
+ }
 ]

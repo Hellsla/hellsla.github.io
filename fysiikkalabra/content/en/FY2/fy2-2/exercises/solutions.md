@@ -14,7 +14,7 @@
 **Principle:** Every bar has the same energy, so the number is obtained by dividing the energy of a day's food by the energy of one bar. The energies are in the same unit, so they can be divided directly.
 **Formula:** $N \cdot E_\text{chocolate} = E_\text{food}$, so $N = E_\text{food} : E_\text{chocolate}$
 **Conversions:** Not needed: both energies are given in megajoules, and the unit cancels.
-**Substitution:** $N = 10\,\text{MJ} : 4.4\,\text{MJ} = 2.27$
+**Substitution:** $N = 10\,\text{MJ} : 4.4\,\text{MJ} \approx 2.27$
 **Answer:** About $2.3$ chocolate bars, two significant figures as in the data $4.4\,\text{MJ}$ and $10\,\text{MJ}$.
 **Reasonableness:** Estimate with round numbers: $10 : 5 = 2$, so a little over two bars is the right order of magnitude. Two bars ($8.8\,\text{MJ}$) fall slightly short of a day's food, and three ($13.2\,\text{MJ}$) go over it.
 
@@ -90,7 +90,7 @@ $$. The energy of lightning is large, but it is released in an instant; the same
 **Principle:** Every bar has the same energy, so the number is obtained by dividing the energy of a tonne of TNT by the energy of one bar, when both are in the same unit.
 **Formula:** $N \cdot E_\text{chocolate} = E_\text{TNT}$, so $N = E_\text{TNT} : E_\text{chocolate}$
 **Conversions:** Replace the prefix giga with its value: $4.2\,\text{GJ} = 4.2 \cdot 1000\,\text{MJ} = 4200\,\text{MJ}$
-**Substitution:** $N = 4200\,\text{MJ} : 4.4\,\text{MJ} = 954.5$
+**Substitution:** $N = 4200\,\text{MJ} : 4.4\,\text{MJ} \approx 954.5$
 **Answer:** About $950$ chocolate bars, two significant figures as in the data $4.2\,\text{GJ}$ and $4.4\,\text{MJ}$.
 **Reasonableness:** A gigajoule is a thousand megajoules, and the energy of a bar is roughly the same number as the gigajoules of a tonne of TNT ($4.4$ and $4.2$), so the ratio is a little under a thousand. An explosive does not contain an especially large amount of energy, but it releases it very quickly.
 
@@ -100,7 +100,7 @@ $$. The energy of lightning is large, but it is released in an instant; the same
 **Principle:** Identical units together produce the number of units times the energy of one unit. The output must be at least as large as the consumption, so the result of the division is rounded up to the next whole number: less than a whole unit is not enough.
 **Formula:** At the limit the output equals the consumption, $N \cdot E_\text{unit} = E_\text{Finland}$, so $N = E_\text{Finland} : E_\text{unit}$
 **Conversions:** Not needed: both energies are given in terajoules, and the unit cancels.
-**Substitution:** $N = 790\,\text{TJ} : 140\,\text{TJ} = 5.64$, so at least the next whole number of units is needed.
+**Substitution:** $N = 790\,\text{TJ} : 140\,\text{TJ} \approx 5.64$, so at least the next whole number of units is needed.
 **Answer:** At least $6$ units. Five units would produce only $5 \cdot 140\,\text{TJ} = 700\,\text{TJ}$, which is less than the consumption; six produce $6 \cdot 140\,\text{TJ} = 840\,\text{TJ}$. The number is a whole number, so rounding to significant figures does not apply to it.
 **Reasonableness:** Estimate: $800 : 150 \approx 5.3$, so a little over five are needed, that is, six units. One Olkiluoto 3 therefore covers about a sixth of Finland's electricity, which is a realistic share for one large power plant unit. Six units suffice only on average: because of peak demand and maintenance outages, more would be needed in practice.
 
@@ -110,7 +110,7 @@ $$. The energy of lightning is large, but it is released in an instant; the same
 **Principle:** First conservation of energy: the energy of the reactor is divided into electricity and the heat that goes to the sea, so the energy going to the sea is their difference. Then the comparison: the number is obtained by dividing the energy going to the sea by the yearly heating energy of one house, in the same unit.
 **Formula:** $E_\text{reactor} = E_\text{electric} + E_\text{sea}$, so $E_\text{sea} = E_\text{reactor} - E_\text{electric}$, and $N = E_\text{sea} : E_\text{house}$
 **Conversions:** Replace the prefix tera with its value: $230\,\text{TJ} = 230 \cdot 1000\,\text{GJ} = 230\,000\,\text{GJ}$
-**Substitution:** $E_\text{sea} = 370\,\text{TJ} - 140\,\text{TJ} = 230\,\text{TJ} = 230\,000\,\text{GJ}$, and $N = 230\,000\,\text{GJ} : 72\,\text{GJ} = 3194$
+**Substitution:** $E_\text{sea} = 370\,\text{TJ} - 140\,\text{TJ} = 230\,\text{TJ} = 230\,000\,\text{GJ}$, and $N = 230\,000\,\text{GJ} : 72\,\text{GJ} \approx 3194$
 **Answer:** About $3200$ detached houses, two significant figures as in the data $72\,\text{GJ}$, $140\,\text{TJ}$ and $370\,\text{TJ}$.
 **Reasonableness:** More energy goes to the sea than into electricity, as is usual in power plants that run on heat: $140\,\text{TJ} + 230\,\text{TJ} = 370\,\text{TJ}$.
 
@@ -124,7 +124,7 @@ This amount of energy therefore corresponds to heating a small town for a year, 
 **Principle:** Every litre of petrol gives the same energy, so the number of litres that gives the same energy is obtained by dividing the total energy by the energy of one litre. The energies must first be given in the same unit.
 **Formula:** $E = V \cdot E_\text{litre}$, so $V = E : E_\text{litre}$
 **Conversions:** Replace the prefixes with their values: $370\,\text{TJ} = 370 \cdot 1000\,\text{GJ} = 370 \cdot 1000 \cdot 1000\,\text{MJ} = 3.7 \cdot 10^{8}\,\text{MJ}$
-**Substitution:** $V = 3.7 \cdot 10^{8}\,\text{MJ} : 32\,\text{MJ}/\textsf{l} = 1.16 \cdot 10^{7}\,\textsf{l}$
+**Substitution:** $V = 3.7 \cdot 10^{8}\,\text{MJ} : 32\,\text{MJ}/\textsf{l} \approx 1.16 \cdot 10^{7}\,\textsf{l}$
 **Answer:** About $1.2 \cdot 10^{7}\,\textsf{l}$, that is, about $12$ million litres of petrol, two significant figures as in the data $370\,\text{TJ}$ and $32\,\text{MJ}/\textsf{l}$. Comparison: only about $4.5\,\text{kg}$ of uranium-235 gives the same energy in a day, which fits in the palm of a hand, whereas the petrol would fill hundreds of tanker lorries.
 **Reasonableness:** Estimate: $$
 \begin{aligned}
@@ -184,7 +184,7 @@ E &= E_\text{porridge} + E_\text{banana} \\
 \end{aligned}
 $$ and $E = s \cdot E_\text{km}$, so $s = E : E_\text{km}$
 **Conversions:** Calculate in kilojoules and convert at the end: $1\,\text{MJ} = 1000\,\text{kJ}$.
-**Substitution:** $E_\text{porridge} = 2.5 \cdot 300\,\text{kJ} = 750\,\text{kJ}$, $E_\text{banana} = 1.2 \cdot 400\,\text{kJ} = 480\,\text{kJ}$ and $E_\text{juice} = 2.0 \cdot 190\,\text{kJ} = 380\,\text{kJ}$. The sum is $1610\,\text{kJ} = 1.6\,\text{MJ}$, so $s = 1610\,\text{kJ} : 220\,\text{kJ/km} = 7.3\,\text{km}$.
+**Substitution:** $E_\text{porridge} = 2.5 \cdot 300\,\text{kJ} = 750\,\text{kJ}$, $E_\text{banana} = 1.2 \cdot 400\,\text{kJ} = 480\,\text{kJ}$ and $E_\text{juice} = 2.0 \cdot 190\,\text{kJ} = 380\,\text{kJ}$. The sum is $1610\,\text{kJ} \approx 1.6\,\text{MJ}$, so $s = 1610\,\text{kJ} : 220\,\text{kJ/km} \approx 7.3\,\text{km}$.
 **Answer:** The walking distance is about $7.3\,\text{km}$ and the energy of the breakfast about $1.6\,\text{MJ}$, two significant figures as in the data.
 **Reasonableness:** The breakfast is about a sixth of the $10\,\text{MJ}$ of a day's food, which is a usual share. Estimate: $1600 : 200 = 8$, so about seven kilometres is the right order of magnitude.
 
@@ -208,7 +208,7 @@ $$
 **Reading the graph:** The points lie on a rising straight line with points on both sides of it. Draw a line through the points on paper or with a graphing program. The fitted line passes approximately through the points $(0\,\text{km};\ 8\,\text{kJ})$ and $(5.0\,\text{km};\ 1260\,\text{kJ})$. These two points are taken from the drawn line, and they are chosen far apart.
 **Formula:** $k = \dfrac{\Delta E}{\Delta s} = \dfrac{E_2 - E_1}{s_2 - s_1}$ and $E = k \cdot s$, so $s = E : k$
 **Conversions:** Energy of the chocolate bar in kilojoules: $1.5\,\text{MJ} = 1.5 \cdot 1000\,\text{kJ} = 1500\,\text{kJ}$.
-**Substitution:** $k = \dfrac{1260\,\text{kJ} - 8\,\text{kJ}}{5.0\,\text{km} - 0\,\text{km}} = 250\,\dfrac{\text{kJ}}{\text{km}}$, and $s = 1500\,\text{kJ} : 250\,\text{kJ/km} = 6.0\,\text{km}$.
+**Substitution:** $k = \dfrac{1260\,\text{kJ} - 8\,\text{kJ}}{5.0\,\text{km} - 0\,\text{km}} \approx 250\,\dfrac{\text{kJ}}{\text{km}}$, and $s = 1500\,\text{kJ} : 250\,\text{kJ/km} = 6.0\,\text{km}$.
 **Answer:** The slope is about $250\,\text{kJ/km}$ and the energy of the chocolate bar corresponds to a walk of about $6.0\,\text{km}$. Fitting by eye varies, so $5.8\text{–}6.2\,\text{km}$ is a good answer. The slope tells that every kilometre walked uses about $250\,\text{kJ}$ of energy.
 **Reasonableness:** The line passes almost through the origin, as it should: no energy is used over a distance of zero kilometres. Estimate: $1500 : 250 = 6$, so six kilometres is the right order of magnitude.
 
@@ -218,12 +218,12 @@ $$
 **Principle:** Energies can be compared only in a common unit. Each given unit is a fixed number of gigajoules, so the energy of each is obtained by multiplying the number by the size of the unit. The ratio is obtained by dividing the greatest energy by the smallest.
 **Formula:** $E = \text{value} \cdot E_\text{unit}$ and $N = E_\text{greatest} : E_\text{smallest}$
 **Conversions:** Use the given relations: $1\,\text{MWh} = 3.6\,\text{GJ}$, $1\,\text{toe} = 42\,\text{GJ}$ and $1\,\text{PJ} = 1\,000\,000\,\text{GJ}$.
-**Substitution:** Detached house: $18 \cdot 3.6\,\text{GJ} = 65\,\text{GJ}$. Farm oil: $12 \cdot 42\,\text{GJ} = 504\,\text{GJ}$. Hydropower plant: $1200 \cdot 3.6\,\text{GJ} = 4320\,\text{GJ}$. District heating: $$
+**Substitution:** Detached house: $18 \cdot 3.6\,\text{GJ} = 64.8\,\text{GJ}$. Farm oil: $12 \cdot 42\,\text{GJ} = 504\,\text{GJ}$. Hydropower plant: $1200 \cdot 3.6\,\text{GJ} = 4320\,\text{GJ}$. District heating: $$
 \begin{aligned}
 &3.2 \cdot 1\,000\,000\,\text{GJ} \\
 &= 3\,200\,000\,\text{GJ}
 \end{aligned}
-$$. Order from smallest to greatest: detached house, farm, hydropower plant, district heating. The ratio is $N = 3\,200\,000\,\text{GJ} : 65\,\text{GJ} = 49\,000$.
+$$. Order from smallest to greatest: detached house, farm, hydropower plant, district heating. The ratio is $N = 3\,200\,000\,\text{GJ} : 64.8\,\text{GJ} \approx 49\,000$.
 **Answer:** The greatest energy is about $49\,000$ times the smallest (two significant figures as in the data). The numbers of the table give a misleading picture because the units are of different sizes: $\text{PJ}$ is a million gigajoules, $\text{toe}$ is $42\,\text{GJ}$ and $\text{MWh}$ is only $3.6\,\text{GJ}$.
 
 That is why the smallest number of the table, the $3.2$ of district heating, is the greatest in energy, and the number $1200$ of the hydropower plant does not make it the greatest.
@@ -246,9 +246,9 @@ $$ houses), and energies are not compared by their numbers; the units must be co
 &+ 0.90 \\
 &= 10.35
 \end{aligned}
-$$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\text{MJ} + 1.25\,\text{MJ} = 11.45\,\text{MJ}$. The deficit is $\Delta E = 11.45\,\text{MJ} - 10.35\,\text{MJ} = 1.10\,\text{MJ}$ per day. The deficit of thirty days is $30 \cdot 1.10\,\text{MJ} = 33\,\text{MJ}$, and $m = 33\,\text{MJ} : 37\,\text{MJ/kg} = 0.89\,\text{kg}$.
+$$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\text{MJ} + 1.25\,\text{MJ} = 11.45\,\text{MJ}$. The deficit is $\Delta E = 11.45\,\text{MJ} - 10.35\,\text{MJ} = 1.10\,\text{MJ}$ per day. The deficit of thirty days is $30 \cdot 1.10\,\text{MJ} = 33\,\text{MJ}$, and $m = 33\,\text{MJ} : 37\,\text{MJ/kg} \approx 0.89\,\text{kg}$.
 **Answer:** About $0.89\,\text{kg}$ of fat is used up in a month. The chemical energy of the fat does not disappear: it turns into the motion of the muscles and mostly into thermal energy, which is transferred to the surroundings as heat. Two significant figures as in the data.
-**Reasonableness:** The deficit is only about $10\,\%$ of the day's energy, so losing a little under a kilogram in a month is believable. Estimate: $30 \cdot 1 : 37 \approx 0.8$. The tolerance of five percent covers the rounding of the deficit $1.10\,\text{MJ}$.
+**Reasonableness:** The deficit is only about $10\,\%$ of the day's energy, so losing a little under a kilogram in a month is believable. Estimate: $30 \cdot 1 : 37 \approx 0.8$.
 
 ## fy2-2-L1-10
 **Given:** energy $E = 180\,\text{kcal}$; from the table (MAFY table, unit conversions, energy/work, calorie) $1\,\text{cal} = 4.1868\,\text{J}$
@@ -269,7 +269,7 @@ $$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\tex
 **Conversions:** The value read is directly in kilojoules, so no conversions are needed. Check in joules: $100\,\text{kJ} = 100 \cdot 1000\,\text{J} = 10^{5}\,\text{J}$.
 **Substitution:** $E = 1\,\text{kJ} \cdot 10 \cdot 10 = 100\,\text{kJ}$
 **Answer:** Boiling the tea water takes about $100\,\text{kJ}$. The result is an order of magnitude, because the energies in the figure are orders of magnitude.
-**Reasonableness:** A cup of tea is about $0.25\,\text{kg}$ of water. Heating it from room temperature to boiling takes about $90\,\text{kJ}$, so $100\,\text{kJ}$ is the right order of magnitude.
+**Reasonableness:** A cup of tea is about $0.25\,\text{kg}$ of water. Heating it from room temperature to boiling takes about $80\,\text{kJ}$, so $100\,\text{kJ}$ is the right order of magnitude.
 
 ## fy2-2-L1-12
 **Asked:** the order of magnitude of the energy $E$ of a day's food in joules.
@@ -280,10 +280,10 @@ $$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\tex
 
 **Formula in symbols.** $E = N \cdot 1\,\text{cal}$, where $N = 1000 \cdot N_\text{kcal}$.
 
-**Estimate in your head.** $N \approx 2\cdot10^{6}$ and $1\,\text{cal} \approx 4\,\text{J}$ give $E \approx 8\cdot10^{6}\,\text{J}$. The factor $8$ is above $3$, so the order of magnitude is $10^{7}\,\text{J}$.
+**Estimate in your head.** $N \approx 2\cdot10^{6}$ and $1\,\text{cal} \approx 4\,\text{J}$ give $E \approx 8\cdot10^{6}\,\text{J}$. The limit for the order of magnitude is about $3$ ($\sqrt{10} \approx 3.2$): a larger factor moves to the next power of ten (chapter *Physics as a science and the scales of the universe*). The factor $8$ is above $3$, so the order of magnitude is $10^{7}\,\text{J}$.
 
 **Closer calculation.** The number of calories is $N = 2\,000\,000$. The energy is $E = N \cdot 4.1868\,\text{J}$, so $E = 8.37\cdot10^{6}\,\text{J}$, that is $8.4\cdot10^{6}\,\text{J}$. The factor $8.4$ is above $3$, so the order of magnitude is $10^{7}\,\text{J}$.
 
 **Answer:** $10^{7}\,\text{J}$.
 
-**Reasonableness:** With other reasonable assumptions ($1800\ldots2500\,\text{kcal}$) the result is $7.5\cdot10^{6}\ldots1.05\cdot10^{7}\,\text{J}$, always the same order of magnitude. The number is sensible: it is about $8\,\text{MJ}$, and according to the chapter *Energy transformations and the joule* a day's food is about $10\,\text{MJ}$.
+**Reasonableness:** With other reasonable assumptions ($1800\ldots2500\,\text{kcal}$) the result is $7.5\cdot10^{6}\ldots1.05\cdot10^{7}\,\text{J}$, always the same order of magnitude. The number is sensible: it is about $8\,\text{MJ}$, and according to this chapter a day's food is about $10\,\text{MJ}$.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4f74e970734eccf7
+CONTENT-HASH: 847d484dbe9c377c
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json, feedback for value 0.3689 (unchanged) — "Tämä on tehtävän väärä ratkaisu." can read as a wrong solution to the task — "Tämä on tehtävässä annettu väärä ratkaisu."
 
 ## Checked
-- Delta: one feedback string ("käämin taso") and one tolerance.
-- Own 390 px renders (scratch copy): all 19 mistake values entered; no KaTeX errors or overflow. Viewed feedback for L1-01, L2-01, L2-02, L2-03, L2-07, L2-08, L3-01 (the changed one: reads well, maths renders, inside the card).
-- Unchanged text and figures rely on the last PASS.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 7-1, 7-10, 7-12, 7-13, 7-14, 7-17; one changed feedback entered and rendered.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

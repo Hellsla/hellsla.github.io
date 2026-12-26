@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e6551c10e0121e64
+CONTENT-HASH: 1f0ebf44234a60c4
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY4/fy4-2/exercises/solutions.md:181 (L3-04, carried over) — "Se pienenee joka välillä" can be read as a fall inside each interval, which the last sentence says the data cannot show — "Se pienenee väliltä toiselle".
 
 ## Checked
-- L3-02: in uniform acceleration from or to rest the train covers half of the distance at full speed: 150 of 300 m and 112.5 of 225 m. The new sentence is right.
-- Own script for the numbers that the changed lines carry or rest on; 1425 − 262.5 = 1162.5 m, equal to the answer.
-- Hash the same at start and end. Delta only; captures not opened (text change).
+- L2-05: least squares of the seven points gives 0.8371 m/s² and 0.2171 m/s, so the line is at 2.729 m/s at 3.0 s; the new 2.73 m/s is right and agrees with the point used for the slope. 2.51/3.0 = 0.837 → 0.84 m/s²; key 0.84.
+- L1-10, added sentence on the limit: √10 = 3.162, so "noin 3" and "≈ 3,2" are right; ½·70·25 = 875 m = 8.8·10² m, coefficient over the limit → 10³ m, the keyed option. The task states the same rule. The FY1 chapter it refers to was not opened.
+- Delta only; the unchanged tasks rest on the previous PASS. Hash the same at the start and the end; captures not opened (text change).

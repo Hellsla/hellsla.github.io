@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a108a57ca5d6c78b
+CONTENT-HASH: 35d97df422f0a77f
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy5-10 10-L2 wavelength order of magnitude, Järkevyys — ranges with a bare ellipsis (16 Hz…20 Hz) read cramped and wrap after "331,5 m/s…" — use an en dash (still open from before).
+- [Minor] solutions.md fy5-10-L3 wavelength task (10-19), Järkevyys — bare ellipsis ranges read cramped and wrap after "331,5 m/s…" — use an en dash (still open).
+- [Minor] exercises.json fy5-10-L2-06 (10-16), 1280 px — a line starts "-kuvaajassa", split from $(x, y)$ — keep formula and suffix together (shared wrapping fix).
 
 ## Checked
-- Delta: new common-mistake feedback. Entered every mistake value in preview/fy5-10.html at 390 px: all 22 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
-- Opened fy5-10-open-exercises-L2-1280-10.png (changed Järkevyys sentence on diffraction): wraps cleanly, units upright, no clipping.
-- Figure-description translation is non-visual text (read in the diff).
+- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
+- 1280: 10-6, 10-12, 10-15, 10-16, 10-17 (table header t, coordinates (t; d), consistent), 10-19.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

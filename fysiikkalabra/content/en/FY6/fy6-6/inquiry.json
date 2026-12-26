@@ -8,7 +8,7 @@
   ],
   "prior": [
     "Power tells how much energy is transformed from one form to another per second (chapter *Power*)",
-    "Voltage tells how many joules of energy one coulomb of charge gives up in a component (chapter *Circuit, electric current and voltage*)",
+    "Voltage tells how many joules of electrical energy are transformed in a component per coulomb of charge (chapter *Circuit, electric current and voltage*)",
     "The voltage of a resistor is $U = RI$ (chapter *Resistance and Ohm's law*)",
     "The same current flows through resistors in series, and resistors in parallel have the same voltage (chapter *Resistors in series and in parallel*)"
   ],
@@ -61,16 +61,16 @@
       "choices": [
         {
           "text": "The water in the $4\\,\\Omega$ glass, because current passes more easily through a smaller resistance.",
-          "feedback": "The values of the model refute this: in a series connection the same current $1.0\\,\\text{A}$ flows through both resistors. The power of the $4\\,\\Omega$ resistor is $4.0\\,\\text{W}$ and that of the $8\\,\\Omega$ resistor $8.0\\,\\text{W}$, so the $8\\,\\Omega$ glass warms up twice as fast."
+          "feedback": "In the model, something different happens: in a series connection the same current $1.0\\,\\text{A}$ flows through both resistors. The power of the $4\\,\\Omega$ resistor is $4.0\\,\\text{W}$ and that of the $8\\,\\Omega$ resistor $8.0\\,\\text{W}$, so the $8\\,\\Omega$ glass warms up twice as fast."
         },
         {
           "text": "The water in the $8\\,\\Omega$ glass, because the same current flows through both and a larger resistance gets a larger power.",
           "correct": true,
-          "feedback": "The values of the model support this: the current is $1.0\\,\\text{A}$ in both, but the voltage across the $8\\,\\Omega$ resistor is $8.0\\,\\text{V}$ and across the $4\\,\\Omega$ resistor $4.0\\,\\text{V}$. The powers are $8.0\\,\\text{W}$ and $4.0\\,\\text{W}$, so with the same current the power is proportional to the resistance."
+          "feedback": "This is exactly what happens in the model: the current is $1.0\\,\\text{A}$ in both, but the voltage across the $8\\,\\Omega$ resistor is $8.0\\,\\text{V}$ and across the $4\\,\\Omega$ resistor $4.0\\,\\text{V}$. The powers are $8.0\\,\\text{W}$ and $4.0\\,\\text{W}$, so with the same current the power is proportional to the resistance."
         },
         {
           "text": "The water in both glasses warms up equally fast, because the current is the same in both resistors.",
-          "feedback": "The current really is the same, $1.0\\,\\text{A}$, but the powers in the model differ: $4.0\\,\\text{W}$ and $8.0\\,\\text{W}$. The power is $P = UI$, and the voltage across the $8\\,\\Omega$ resistor is twice as large, so each coulomb gives up twice as much energy in it."
+          "feedback": "The current really is the same, $1.0\\,\\text{A}$, but the powers in the model differ: $4.0\\,\\text{W}$ and $8.0\\,\\text{W}$. The power is $P = UI$, and the voltage across the $8\\,\\Omega$ resistor is twice as large, so twice as much energy is transformed in it per coulomb."
         }
       ]
     },
@@ -88,12 +88,12 @@
       "choices": [
         {
           "text": "The water in the $8\\,\\Omega$ glass, because a resistor with a larger resistance always heats up more.",
-          "feedback": "The values of the model refute this: in a parallel connection the power of the $4\\,\\Omega$ resistor is $36\\,\\text{W}$ and that of the $8\\,\\Omega$ resistor only $18\\,\\text{W}$. The voltage across both is the same $12\\,\\text{V}$, so a larger resistance gets a smaller current and a smaller power."
+          "feedback": "In the model, something different happens: in a parallel connection the power of the $4\\,\\Omega$ resistor is $36\\,\\text{W}$ and that of the $8\\,\\Omega$ resistor only $18\\,\\text{W}$. The voltage across both is the same $12\\,\\text{V}$, so a larger resistance gets a smaller current and a smaller power."
         },
         {
           "text": "The water in the $4\\,\\Omega$ glass, because the voltage across both is the same and a larger current flows through the smaller resistance.",
           "correct": true,
-          "feedback": "The values of the model support this: $3.0\\,\\text{A}$ flows through the $4\\,\\Omega$ resistor and $1.5\\,\\text{A}$ through the $8\\,\\Omega$ resistor. The powers are $12\\,\\text{V} \\cdot 3.0\\,\\text{A} = 36\\,\\text{W}$ and $12\\,\\text{V} \\cdot 1.5\\,\\text{A} = 18\\,\\text{W}$, so the $4\\,\\Omega$ glass warms up twice as fast."
+          "feedback": "This is exactly what happens in the model: $3.0\\,\\text{A}$ flows through the $4\\,\\Omega$ resistor and $1.5\\,\\text{A}$ through the $8\\,\\Omega$ resistor. The powers are $12\\,\\text{V} \\cdot 3.0\\,\\text{A} = 36\\,\\text{W}$ and $12\\,\\text{V} \\cdot 1.5\\,\\text{A} = 18\\,\\text{W}$, so the $4\\,\\Omega$ glass warms up twice as fast."
         },
         {
           "text": "The water in both glasses warms up equally fast, because the voltage across both resistors is the same.",
@@ -237,13 +237,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write, on the basis of your tables: which resistor got the larger power in the series connection and which in the parallel connection? Which quantity was the same for the resistors in each connection, and how does it explain the result? How are the powers of the resistors related to the power of the source?",
+      "prompt": "Write, on the basis of your tables: which resistor got the larger power in the series connection and which in the parallel connection? Which quantity was the same for the resistors in each connection, and how does it explain the result? How are the powers of the resistors related to the power of the source? Also say whether the numbers are model values or measured results.",
       "model": "In the series connection the larger resistance got the larger power: when $R_2 = 8\\,\\Omega$, the current was $1.0\\,\\text{A}$ in both and the powers were $P_1 = 4.0\\,\\text{W}$ and $P_2 = 8.0\\,\\text{W}$. The common quantity was the current, so with the same current the resistor with the larger resistance got the larger power $P = RI^2$ ($P_2 > P_1$ on every row where $R_2 > R_1$), and the voltage across it was larger. When $R_2$ grew, the resistance of the whole circuit grew and the common current decreased, so $P_2$ did not keep growing. In the parallel connection the smaller resistance got the larger power: when $R_2 = 8\\,\\Omega$, the powers were $P_1 = 36\\,\\text{W}$ and $P_2 = 18\\,\\text{W}$. The common quantity was the voltage $12\\,\\text{V}$, so the smaller resistance got the larger current, and the power $P = U^2 : R$ decreased as the resistance grew. In both connections the powers of the resistors added up to the power of the source, for example $36\\,\\text{W} + 18\\,\\text{W} = 54\\,\\text{W}$. The values are calculated by the model: in the model the source and the wires have no resistance.",
       "criteria": [
         "The answer says that in the series connection the resistor with the larger resistance got the larger power, and supports it with numbers from the table.",
         "The answer says that in the parallel connection the resistor with the smaller resistance got the larger power, and supports it with numbers from the table.",
         "The answer names the common quantity: the current in the series connection and the voltage in the parallel connection.",
-        "The answer says that the powers of the resistors add up to the power of the source."
+        "The answer says that the powers of the resistors add up to the power of the source.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {

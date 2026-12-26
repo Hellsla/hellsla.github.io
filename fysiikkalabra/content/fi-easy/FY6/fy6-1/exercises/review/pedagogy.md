@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0e0fcb2db4ebb029
+CONTENT-HASH: ee4012b7a9c79f53
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta only (packet diff).
-- L1-L2 mistake feedback now names the missing area and energy per coulomb without giving the answer; L3-05 electron wording is precise.
+- Delta: in L1-04 and L3-02 the new wording (energy transferred per coulomb) is plain, matches U = E/Q and keeps each principle easy to follow.
+- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.

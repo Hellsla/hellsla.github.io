@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7ddff47220dada08
+CONTENT-HASH: 1357fd7d1d9e7296
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-6/exercises/solutions.md:82,101 — ehto ja seuraus ovat nyt erillisinä lauseina ilman sidesanaa — aloita jälkimmäinen lause: "Siksi energian säilymislain mukaan ..."
+None.
 
 ## Checked
-- Delta: each justification now gives the isolation condition first, then conservation of energy, then the heat (or energy) equality.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
+- Delta: L3-04 b) now asks why the temperature rise slows; question, "Kysytty", reasoning and model answer agree, and the table suffices to answer it.
+- "Taulukon lukeminen" fits the two table-based solutions.
+- Slope 0,04833 K/s is shown with enough digits for 4138 J/(kg·K).
+- The order-of-magnitude limit √10 is now stated and its chapter named.
+- "300 °C:seen" is correct.
 - Judged from the packet diff; captures not opened.

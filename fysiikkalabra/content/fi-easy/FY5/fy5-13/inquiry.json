@@ -61,24 +61,24 @@
         "after": "koe-1",
         "min": 3
       },
-      "prompt": "Kahdesta päästä kiinnitetty kieli on $0{,}60\\,\\text{m}$ pitkä. Kieli värähtelee voimakkaasti yhtenä silmukkana, kun täryttäjän taajuus on $100\\,\\text{Hz}$. Kielen kireys pysyy samana. Millä taajuudella kieleen syntyy seuraavaksi voimakas seisova aalto, jossa on kaksi silmukkaa?",
+      "prompt": "Kahdesta päästä kiinnitetty kieli on $0{,}60\\,\\text{m}$ pitkä. Kieli värähtelee voimakkaasti yhtenä silmukkana eli yhtenä kaarena päästä päähän, kun täryttäjän taajuus on $100\\,\\text{Hz}$. Kielen kireys pysyy samana. Millä taajuudella kieleen syntyy seuraavaksi voimakas seisova aalto, jossa on kaksi silmukkaa?",
       "choices": [
         {
           "text": "Taajuudella $200\\,\\text{Hz}$, joka on kaksinkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Suurin poikkeama oli $200\\,\\text{Hz}$:llä noin $16{,}7\\,\\text{mm}$, ja solmuja oli kolme. Taajuudella $150\\,\\text{Hz}$ poikkeama oli vain noin $1{,}0\\,\\text{mm}$. Kahteen silmukkaan tarvitaan puolet lyhyempi aallonpituus. Aallon nopeus on sama, joten taajuuden on oltava kaksinkertainen."
+          "feedback": "Mallissa käy juuri näin. Suurin poikkeama oli $200\\,\\text{Hz}$:llä noin $16{,}7\\,\\text{mm}$, ja solmuja oli kolme. Taajuudella $150\\,\\text{Hz}$ poikkeama oli vain noin $1{,}0\\,\\text{mm}$. Kahteen silmukkaan tarvitaan puolet lyhyempi aallonpituus. Aallon nopeus on sama, joten taajuuden on oltava kaksinkertainen."
         },
         {
           "text": "Taajuudella $50\\,\\text{Hz}$, koska kaksi silmukkaa vaatii pidemmän aallon.",
-          "feedback": "Mallin arvot kumoavat tämän. Taajuudella $50\\,\\text{Hz}$ poikkeama oli vain noin $1{,}0\\,\\text{mm}$. Kaksi silmukkaa tarkoittaa, että kieleen mahtuu kokonainen aallonpituus. Aallon on siis oltava *lyhyempi* kuin yhden silmukan tapauksessa. Lyhyempi aalto samalla nopeudella vaatii suuremman taajuuden. Yhtälön $v = f\\lambda$ mukaan taajuus on $200\\,\\text{Hz}$."
+          "feedback": "Mallissa käy toisin. Taajuudella $50\\,\\text{Hz}$ poikkeama oli vain noin $1{,}0\\,\\text{mm}$. Kaksi silmukkaa tarkoittaa, että kieleen mahtuu kokonainen aallonpituus. Aallon on siis oltava *lyhyempi* kuin yhden silmukan tapauksessa. Lyhyempi aalto samalla nopeudella vaatii suuremman taajuuden. Yhtälön $v = f\\lambda$ mukaan taajuus on $200\\,\\text{Hz}$."
         },
         {
           "text": "Taajuudella $150\\,\\text{Hz}$, joka on puolet suurempi.",
-          "feedback": "Mallin arvot kumoavat tämän. Taajuudella $150\\,\\text{Hz}$ poikkeama oli vain noin $1{,}0\\,\\text{mm}$, eikä kuvio ollut voimakas. Silmukoiden määrä kasvaa yhdellä kerrallaan, ja jokainen silmukka on puolikas aallonpituutta. Kahdella silmukalla aallonpituus puolittuu, joten taajuus kaksinkertaistuu $200\\,\\text{Hz}$:iin."
+          "feedback": "Mallissa käy toisin. Taajuudella $150\\,\\text{Hz}$ poikkeama oli vain noin $1{,}0\\,\\text{mm}$, eikä kuvio ollut voimakas. Silmukoiden määrä kasvaa yhdellä kerrallaan, ja jokainen silmukka on puolikas aallonpituutta. Kahdella silmukalla aallonpituus puolittuu, joten taajuus kaksinkertaistuu $200\\,\\text{Hz}$:iin."
         },
         {
           "text": "Millä tahansa taajuudella yli $100\\,\\text{Hz}$, kunhan heilutus on voimakkaampi.",
-          "feedback": "Mallin arvot kumoavat tämän. Kun taajuutta nostettiin, poikkeama pieneni ensin noin $1\\,\\text{mm}$:iin. Se kasvoi uudelleen noin $16{,}7\\,\\text{mm}$:iin vasta taajuudella $200\\,\\text{Hz}$. Seisova aalto voimistuu vain taajuuksilla, joilla kielen pituudelle mahtuu kokonainen määrä puolikkaita aallonpituuksia."
+          "feedback": "Mallissa käy toisin. Kun taajuutta nostettiin, poikkeama pieneni ensin noin $1\\,\\text{mm}$:iin. Se kasvoi uudelleen noin $16{,}7\\,\\text{mm}$:iin vasta taajuudella $200\\,\\text{Hz}$. Seisova aalto voimistuu vain taajuuksilla, joilla kielen pituudelle mahtuu kokonainen määrä puolikkaita aallonpituuksia."
         }
       ]
     },
@@ -96,20 +96,20 @@
       "choices": [
         {
           "text": "$200\\,\\text{Hz}$, kuten kielellä kaksinkertainen.",
-          "feedback": "Mallin arvot kumoavat tämän. Taajuudella $200\\,\\text{Hz}$ poikkeama jäi noin $1{,}0\\,\\text{mm}$:iin. Kielessä kummassakin päässä on solmu. Suljetussa putkessa solmu on vain suljetussa päässä, ja avoimessa päässä on kupu. Siksi putkeen mahtuu vain pariton määrä neljänneksiä aallonpituudesta."
+          "feedback": "Mallissa käy toisin. Taajuudella $200\\,\\text{Hz}$ poikkeama jäi noin $1{,}0\\,\\text{mm}$:iin. Kielessä kummassakin päässä on solmu. Suljetussa putkessa solmu on vain suljetussa päässä, ja avoimessa päässä on kupu. Siksi putkeen mahtuu vain pariton määrä neljänneksiä aallonpituudesta."
         },
         {
           "text": "$300\\,\\text{Hz}$, joka on kolminkertainen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Poikkeama oli noin $16{,}7\\,\\text{mm}$ taajuuksilla $100\\,\\text{Hz}$, $300\\,\\text{Hz}$ ja $500\\,\\text{Hz}$. Taajuuksilla $200\\,\\text{Hz}$ ja $400\\,\\text{Hz}$ se oli vain noin $1{,}0\\,\\text{mm}$. Suljetussa päässä on solmu ja avoimessa kupu, joten putken pituus on $\\tfrac{\\lambda}{4}$, $\\tfrac{3\\lambda}{4}$ tai $\\tfrac{5\\lambda}{4}$."
+          "feedback": "Mallissa käy juuri näin. Poikkeama oli noin $16{,}7\\,\\text{mm}$ taajuuksilla $100\\,\\text{Hz}$, $300\\,\\text{Hz}$ ja $500\\,\\text{Hz}$. Taajuuksilla $200\\,\\text{Hz}$ ja $400\\,\\text{Hz}$ se oli vain noin $1{,}0\\,\\text{mm}$. Suljetussa päässä on solmu ja avoimessa kupu, joten putken pituus on $\\tfrac{\\lambda}{4}$, $\\tfrac{3\\lambda}{4}$ tai $\\tfrac{5\\lambda}{4}$."
         },
         {
           "text": "$150\\,\\text{Hz}$, puolitoistakertainen.",
-          "feedback": "Mallin arvot kumoavat tämän. Taajuudella $150\\,\\text{Hz}$ poikkeama oli vain noin $1{,}4\\,\\text{mm}$. Putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä. Siksi ominaistaajuudet ovat perustaajuuden parittomia kertoja, eivät puolitoistakertaisia."
+          "feedback": "Mallissa käy toisin. Taajuudella $150\\,\\text{Hz}$ poikkeama oli vain noin $1{,}4\\,\\text{mm}$. Putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä. Siksi ominaistaajuudet ovat perustaajuuden parittomia kertoja, eivät puolitoistakertaisia."
         },
         {
           "text": "$400\\,\\text{Hz}$, koska suljettu pää kaksinkertaistaa taajuuden.",
-          "feedback": "Mallin arvot kumoavat tämän. Taajuudella $400\\,\\text{Hz}$ poikkeama jäi noin $1{,}0\\,\\text{mm}$:iin. Suljettu pää ei kerro taajuutta millään vakiolla. Se pakottaa putken päähän solmun. Seuraava ominaistaajuus on se, jolla putkeen mahtuu kolme neljännestä aallonpituudesta."
+          "feedback": "Mallissa käy toisin. Taajuudella $400\\,\\text{Hz}$ poikkeama jäi noin $1{,}0\\,\\text{mm}$:iin. Suljettu pää ei kerro taajuutta millään vakiolla. Se pakottaa putken päähän solmun. Seuraava ominaistaajuus on se, jolla putkeen mahtuu kolme neljännestä aallonpituudesta."
         }
       ]
     },
@@ -119,7 +119,7 @@
       "type": "sim",
       "text": "Valitse kieli tai putki. Muuta herätteen taajuutta ja seuraa, millä taajuuksilla poikkeama kasvaa suureksi. Jokainen kokeilemasi taajuus jää pisteeksi kuvaajaan.",
       "howto": "Valitse *Tilanne*: kieli, jonka kumpikin pää on kiinni, molemmista päistä avoin putki tai toisesta päästä suljettu putki. Kielen vasemmassa päässä on täryttäjä. Putken vasemmassa, avoimessa päässä on kaiutin. Säädä herätteen taajuutta $f$ liukusäätimellä. Nuolinäppäimet muuttavat sitä $5\\,\\text{Hz}$:n askelin. Kuvassa sininen viiva on poikkeama tällä hetkellä. Katkoviivat ovat ääriasennot, joiden välissä naru tai ilma liikkuu. Putkessa siniset pisterivit ovat ilmaa, joka liikkuu putken suunnassa. Putken alle on piirretty sama siirtymä kuvaajana. Solmut on merkitty kirjaimella S ja kuvut kirjaimella K, kun niille on tilaa. Alla olevaan kuvaajaan jää piste jokaisesta kokeilemastasi taajuudesta. Pisteet nollautuvat, kun vaihdat tilannetta, pituutta tai nopeutta. Kielen aallon nopeus $v$ kasvaa, kun kieltä kiristetään. Kuvassa tämä näkyy niin, että kieltä kiristävä punnus on suurempi. *Nopeus* muuttaa vain liikkeen tahtia.",
-      "model": "Kuva näyttää pysyvän tilan, joka syntyy, kun heräte on jatkunut pitkään. Oikeaan päähän etenevä aalto ja sen heijastus ovat silloin summautuneet. Liike on piirretty voimakkaasti hidastettuna, koska todellinen taajuus on satoja hertsejä. Poikkeamat on suurennettu. Herätteen oma amplitudi on mallissa kielessä $1{,}0\\,\\text{mm}$. Pieni vaimennus rajoittaa suurimman poikkeaman noin $17\\,\\text{mm}$:iin. Todellisissa soittimissa suhde riippuu materiaaleista. Putkessa poikkeama tarkoittaa ilman siirtymää putken suunnassa. Solmut ja kuvut ovat siis siirtymän solmuja ja kupuja. Putken avoimessa päässä kupu on ominaistaajuuksilla mallissa täsmälleen putken suulla, koska pääkorjausta ei ole. Äänen nopeus ilmassa on $340\\,\\text{m/s}$. Kaikki luvut ovat mallin laskemia arvoja, eivät mittauksia.",
+      "model": "Kuva näyttää pysyvän tilan, joka syntyy, kun heräte on jatkunut pitkään. Oikeaan päähän etenevä aalto ja sen heijastus ovat silloin summautuneet. Liike on piirretty voimakkaasti hidastettuna, koska todellinen taajuus on satoja hertsejä. Poikkeamat on suurennettu. Herätteen oma amplitudi on mallissa kielessä $1{,}0\\,\\text{mm}$. Pieni vaimennus rajoittaa suurimman poikkeaman noin $17\\,\\text{mm}$:iin. Todellisissa soittimissa suhde riippuu materiaaleista. Putkessa poikkeama tarkoittaa ilman siirtymää putken suunnassa. Solmut ja kuvut ovat siis siirtymän solmuja ja kupuja. Putken avoimessa päässä kupu on ominaistaajuuksilla mallissa täsmälleen putken suulla, koska päätykorjausta ei ole. Äänen nopeus ilmassa on $340\\,\\text{m/s}$. Kaikki luvut ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Aallonpituus on $\\lambda = \\tfrac{v}{f}$. Olkoon $s = L - x$ etäisyys oikeasta päästä. Olkoon $k = \\tfrac{2\\pi f}{v} - i\\alpha$ aaltoluku pienellä vaimennuksella $\\alpha = \\tfrac{0{,}06}{L}$. Silloin poikkeaman amplitudi kohdassa $x$ on kielelle $U = a\\tfrac{\\sin ks}{\\sin kL}$, avoimelle putkelle $U = a\\tfrac{\\cos ks}{\\sin kL}$ ja suljetulle putkelle $U = a\\tfrac{\\sin ks}{\\cos kL}$. Tässä $a = 1{,}0\\,\\text{mm}$. Nämä täyttävät päiden ehdot: kiinteässä ja suljetussa päässä poikkeama on nolla, ja avoimessa päässä se on suurin ominaistaajuuksilla. Suurin poikkeama $A$ on suurin arvo $|U|$:sta kielen tai putken matkalla. Solmuja ovat kohdat, joissa $|U|$ on pienimmillään ja alle $15\\,\\%$ $A$:sta. Kuvuja ovat kohdat, joissa se on suurimmillaan ja yli $85\\,\\%$ $A$:sta. Ominaistaajuuksia ei ole syötetty malliin. Poikkeama kasvaa suureksi itsestään, kun nimittäjä $\\sin kL$ tai $\\cos kL$ on lähes nolla."
     },
     {
@@ -274,7 +274,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella, millä taajuuksilla kieleen ja suljettuun putkeen syntyi voimakas seisova aalto. Miten nämä taajuudet liittyvät alimpaan niistä? Miten kielen pituus ja aallonpituus liittyivät toisiinsa huippujen kohdalla? Miksi suljetun putken taajuudet ovat erilaiset kuin kielen?",
+      "prompt": "Kirjoita taulukoidesi perusteella, millä taajuuksilla kieleen ja suljettuun putkeen syntyi voimakas seisova aalto. Miten nämä taajuudet liittyvät alimpaan niistä? Miten kielen pituus ja aallonpituus liittyivät toisiinsa huippujen kohdalla? Miksi suljetun putken taajuudet ovat erilaiset kuin kielen? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kielessä ($L = 0{,}60\\,\\text{m}$, $v = 120\\,\\text{m/s}$) suurin poikkeama kasvoi noin $16{,}7\\,\\text{mm}$:iin vain taajuuksilla $100\\,\\text{Hz}$, $200\\,\\text{Hz}$ ja $300\\,\\text{Hz}$. Niiden välissä, esimerkiksi $150\\,\\text{Hz}$:llä, poikkeama oli vain noin $1{,}0\\,\\text{mm}$. Taajuudet ovat alimman taajuuden $100\\,\\text{Hz}$ kokonaislukukertoja. Huipuissa solmuja oli $2$, $3$ ja $4$. Aallonpituudet olivat $1{,}20\\,\\text{m}$, $0{,}60\\,\\text{m}$ ja $0{,}40\\,\\text{m}$. Kielelle mahtui siis yksi, kaksi tai kolme puolikasta aallonpituutta. Suljetussa putkessa ($L = 0{,}85\\,\\text{m}$) huiput olivat $100\\,\\text{Hz}$:llä, $300\\,\\text{Hz}$:llä ja $500\\,\\text{Hz}$:llä. Taajuuksilla $200\\,\\text{Hz}$ ja $400\\,\\text{Hz}$ poikkeama oli vain noin $1{,}0\\,\\text{mm}$. Huipuissa suljetussa päässä oli aina solmu ja avoimessa päässä kupu. Putkeen mahtui siis vain pariton määrä aallonpituuden neljänneksiä. Arvot ovat mallin laskemia.",
       "criteria": [
         "Nimesin huipputaajuudet kummastakin kokeesta lukuina.",

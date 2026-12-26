@@ -305,7 +305,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Jälkikaiunta",
-      "prompt": "Koulun ruokalassa on betoniseinät, laattalattia ja suuret ikkunat. Puheensorina on korvia huumaavaa. Mikä toimenpide lyhentää jälkikaiunta-aikaa tehokkaimmin?",
+      "prompt": "Koulun ruokalassa on betoniseinät, laattalattia ja suuret ikkunat. Puheensorina on korviahuumaavaa. Mikä toimenpide lyhentää jälkikaiunta-aikaa tehokkaimmin?",
       "choices": [
         {
           "text": "Ääntä vaimentavien levyjen asentaminen kattoon ja seinille.",

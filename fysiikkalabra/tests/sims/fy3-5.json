@@ -294,5 +294,6 @@
   "expected": 1,
   "tol": 0,
   "note": "back to normaali (1×)"
- }
+ },
+ {"expr": "Math.abs(window.simAdapter.get().dT - window.simState.dT) <= 0.0501 ? 1 : 0", "setup": "document.querySelector('#sim-root button').click(); window.simAdvance(20);", "expected": 1, "tol": 0, "note": "the experiment table's temperature change keeps one decimal of the model's value"}
 ]

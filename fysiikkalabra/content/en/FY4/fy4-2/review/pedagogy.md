@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 51fb8c2274bc82ba
+CONTENT-HASH: 791360b9a2f1f229
 
 ## Blocking
 None.
 
 ## Polish
-- lang/en.json:1152 (sim legend) — at 390 px the colour and faint-cart legend is folded into a box titled "Assumptions of the model and explanation", above a second "Assumptions of the model". — Shorten it so it stays visible: "Blue arrow: velocity, orange: acceleration. Faint carts: whole seconds."
-- inquiry.json:65 (pred-1) — no student would reason "because the third second is the third". — "Three times as far, because the velocity is three times as large at the end of the third second."
-- inquiry.json:280 (exp-3) — "Use the points you read from the graph" although the points are given. — "Use these two points to find the slope of the tangent."
-- lesson.md (figure "strobe") — the dashed divider cuts the top of the "decelerating motion" label. — Move the label down.
-- lesson.md:158 (gull photo) — the text gives the student nothing to read from it. — Place it by the acceleration paragraph and point to the spacing of the birds.
+- Common misconception figure (lesson.md, data-fig="heitto"): the upper (t, v) graph has no time numbers; only the lower (t, a) graph has them, so the zero crossing of v is read indirectly. Teacher-approved figure, so change only with a new approval.
+- inquiry.json (exp-3): "Use the points you read from the graph" although the points are given.
 
 ## Checked
-- Full review: lesson text, inquiry and exit ticket read in full in the packet; English reads clearly.
-- Captures: contact-1 only (first screen, simulation, figures).
-- Predictions are refutable and gated; path goes from retrieval through experiments to theory and checks.
-- Example is staged in the source; its capture was not opened for this language.
+batch delta review: the two model feedbacks, the conclusion prompt (matches its model-value criterion), the plane solution's equals sign and the added sentence on the positive direction are clear and consistent; the thrown-ball figure with its English labels reads well beside its paragraph (rendered at 360 px with plain-text labels).

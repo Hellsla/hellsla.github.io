@@ -52,6 +52,8 @@ new p5((p) => {
     const disc = v0 * v0 - 2 * dec * d;
     return disc < 0 ? Infinity : (v0 - Math.sqrt(disc)) / dec;
   }
+  // the run's length (s): only the frictionless box can outlast the 6 s axis (run-up 1/v0 s, lane 12/v0 s)
+  const tEndRun = () => { const P = params(); return P.Fmu === 0 ? (2 * RUNUP + LANE) / P.v0 : 0; };
   function finish() { phase = 'loppu'; running = false; result = { s: x, tl: tRel, vl: v }; }
 
   p.setup = () => {
@@ -91,7 +93,7 @@ new p5((p) => {
     readout.html(__('lukemat', { F: tx(F, 0), Fmu: tx(Fmu, 0), sx: tx(sumFx, 0), G: tx(G, 1), N: tx(G, 1),
       v: tx(v, 2), s: tx(Math.max(0, x), 2), t: tx(tRel, 2) }));
     window.simState = { pinta: P.pinta, v0: P.v0, m: M, F, Fmu, sumFx, G, N: G, v, x, t, tRel, phase, running,
-      s: result ? result.s : null, tl: result ? result.tl : null, vl: result ? result.vl : null, labels: null };
+      s: result ? result.s : null, tl: result ? result.tl : null, vl: result ? result.vl : null, gtmax: GRW.tmax, vTip: null, vArrow: null, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;
     const k = Math.max(1, 600 / cw);
@@ -133,10 +135,11 @@ new p5((p) => {
     crate(bx, by, bw, bh);
     // the velocity: beside (above) the box, thin, blue, open head on a white edge; not a force
     if (v > 0.02) {
-      const len = 12 + v * 18, cx = bx + bw / 2, yv = by - 22;
+      const len = Math.max(8, 22 * v), cx = Math.min(bx + bw / 2, 596 - len / 2 - fh - 8), yv = by - 22;   // proportional to v; shifted in, never cut at the lane's end
       const shaft = () => { p.line(cx - len / 2, yv, cx + len / 2, yv); p.line(cx + len / 2, yv, cx + len / 2 - 8, yv - 5); p.line(cx + len / 2, yv, cx + len / 2 - 8, yv + 5); };
       p.stroke(255, 255, 255, 215); p.strokeWeight(5.5); shaft(); p.stroke(...BLUE); p.strokeWeight(2.5); shaft();
       lab('$\\overline{v}$', Math.min(cx + len / 2 + 6, 590 - fh), yv + fh * 0.36, 'l', fh, BLUE);
+      window.simState.vTip = cx + len / 2; window.simState.vArrow = len;
     }
     lab(__('tilannekuva'), 10, narrow ? 12 + fh : 20, 'l', fh, INKC);
   }
@@ -228,23 +231,24 @@ new p5((p) => {
       p.noStroke(); p.fill(255); p.rect(...cd, 10 * sk);
     }
     if (narrow) { p.stroke(220); p.strokeWeight(1 * sk); p.line(14, 462, 586, 462); }
-    const TX = (tt) => GR.x0 + tt / GR.tmax * (GR.x1 - GR.x0), VY = (vv) => GR.y0 - vv / GR.vmax * (GR.y0 - GR.y1);
+    const tm = tEndRun() > GR.tmax ? 14 : GR.tmax; window.simState.gtmax = tm;
+    const TX = (tt) => GR.x0 + tt / tm * (GR.x1 - GR.x0), VY = (vv) => GR.y0 - vv / GR.vmax * (GR.y0 - GR.y1);
     p.stroke(227, 220, 203); p.strokeWeight(1);
-    for (let i = 1; i <= GR.tmax; i++) p.line(TX(i), GR.y0, TX(i), GR.y1);
+    for (let i = 1; i <= tm; i++) p.line(TX(i), GR.y0, TX(i), GR.y1);
     for (let j = 1; j <= 3; j++) p.line(GR.x0, VY(j), GR.x1, VY(j));
     p.stroke(...INKC); p.strokeWeight(2 * sk); p.line(GR.x0, GR.y0, GR.x1 + 14, GR.y0); p.line(GR.x0, GR.y0, GR.x0, GR.y1 - 14);
     p.noStroke(); p.fill(...INKC);
     p.triangle(GR.x1 + 20, GR.y0, GR.x1 + 10, GR.y0 - 4 * sk, GR.x1 + 10, GR.y0 + 4 * sk);
     p.triangle(GR.x0, GR.y1 - 20, GR.x0 - 4 * sk, GR.y1 - 10, GR.x0 + 4 * sk, GR.y1 - 10);
-    for (let i = 1; i <= GR.tmax; i++) if (k <= 1.5 || i % 2 === 0) lab(`$${i}$`, TX(i), GR.y0 + 6 + fh, 'c', fh, MUTEDC);
+    for (let i = 1; i <= tm; i++) if ((k <= 1.5 && tm === GR.tmax) || i % (tm > GR.tmax && k > 1.5 ? 4 : 2) === 0) lab(`$${i}$`, TX(i), GR.y0 + 6 + fh, 'c', fh, MUTEDC);
     for (let j = 1; j <= 3; j++) lab(`$${j}$`, GR.x0 - 6, VY(j) + fh * 0.36, 'r', fh, MUTEDC);
     lab('$0$', GR.x0 - 6, GR.y0 + 6 + fh * 0.6, 'r', fh, MUTEDC);
     lab('$v\\ (\\text{m/s})$', GR.x0 + 8, GR.y1 - 14, 'l', fh, INKC);
     lab('$t\\ (\\text{s})$', GR.x1 + 24, GR.y0 - fh * 0.9, 'r', fh, INKC);
-    const curve = () => { p.beginShape(); for (const [tt, vv] of trace) { if (tt > GR.tmax) break; p.vertex(TX(tt), VY(vv)); } p.endShape(); };
+    const curve = () => { p.beginShape(); for (const [tt, vv] of trace) { if (tt > tm) break; p.vertex(TX(tt), VY(vv)); } p.endShape(); };
     p.noFill(); p.strokeJoin(p.ROUND); p.stroke(...BLUE, 34); p.strokeWeight(9 * sk); curve();          // a soft glow under the line
     p.stroke(...BLUE); p.strokeWeight(3 * sk); curve();
-    if (t <= GR.tmax) {                                                 // the present moment: a halo, and a ring that spreads while the clock runs
+    if (t <= tm) {                                                 // the present moment: a halo, and a ring that spreads while the clock runs
       const px = TX(t), py = VY(v);
       p.noStroke(); p.fill(...BLUE, 44); p.circle(px, py, 22 * sk);
       if (running) { const u = (p.millis() % 900) / 900; p.noFill(); p.stroke(...BLUE, 150 * (1 - u)); p.strokeWeight(2 * sk); p.circle(px, py, (12 + 22 * u) * sk); }

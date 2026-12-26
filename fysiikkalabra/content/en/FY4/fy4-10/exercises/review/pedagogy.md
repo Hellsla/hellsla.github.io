@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b276032396e3f3db
+CONTENT-HASH: cf0e7028a4fd0b99
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises.json fy4-10-L3-06, mistake 0.018 — the value is the correct energy after the collision, but the feedback opens with 'Check the speed after the collision'; replace the first sentence with: 'This is the kinetic energy after the collision.'
+(none)
 
 ## Checked
-- Delta: the first substitution in solutions.md is only split into aligned lines; the numbers and the result 0.050 kg·m/s are unchanged.
-- exercises.json changed only in presentation (reflow).
-- The second wording change (astronaut, gravity and free fall) is clear and discloses nothing new before an attempt.
-- Read the packet diff and the L3-06 feedback; no captures, so the rendering of the aligned lines was not viewed.
+- Delta: the ballistic pendulum height 20.18 cm follows from the shown rounded speed 1.990 m/s; the answer 20 cm and the tolerance are unaffected.
+- answers.py comment matches the solution; the computed answer is unchanged.
+- 1.958 m/s² makes the friction product 1.175 N visibly consistent.
+- "Model answer" is a clearer label than "Model answer on the error"; the text under it is unchanged.
+- Delta only (packet diff, brief, previous report); no captures opened.

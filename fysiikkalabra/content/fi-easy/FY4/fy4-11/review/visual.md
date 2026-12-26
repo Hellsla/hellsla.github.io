@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 18c8869929ad0571
+CONTENT-HASH: 20cf22a4234d4d1e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Pohjatiedot, Kitka — writes $a = \mu g$, the lesson text $\mu_0$ — align at a later edit (for science: which is meant).
+- [Minor] sim-390 (pre-existing): the start-point ring covers the tick label 15 — draw the label clear of the marker.
 
 ## Checked
-- Own 390 px Playwright captures of the built preview/ page (not rebuilt; packet captures stale, not used).
-- #kertaus: question, all three options and all three feedbacks, correct one included: KaTeX renders, the calculation breaks before the second equals sign, no overflow.
-- Opened prior-knowledge box.
-- Side-impact crash-test photo and its corrected caption: legible, caption matches the picture.
-- Delta: recall question, caption, prior lines. Other figures and theory not reopened (unchanged).
+- batch delta review: sim-390, all figures at 390 px (darker orange and brown labels legible), fig-row-1280, own 390 px crops of the two revised prompts and the summary bullet on braking.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

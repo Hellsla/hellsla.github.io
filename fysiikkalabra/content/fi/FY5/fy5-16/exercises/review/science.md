@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 66e73c3b621adec0
+CONTENT-HASH: b0053ffb6acd5295
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: only the packet's diff (two sentences of one solution) was judged, in the context of that whole solution; the rest of the set was not reviewed again.
-- Part c, new wording: hearing protectors must be used when exposure reaches or exceeds the upper action value 85 dB; the noise-control programme and the marking of areas follow when it is exceeded. This separates "reaches" from "exceeds" correctly and agrees with the later sentence that an exposure equal to 85 dB(A) already makes protectors compulsory. Judged from general knowledge of the noise decree; the linked source was not opened.
-- The rest of the solution is consistent with it: 94 − 87 = 7 dB, 94 − 85 = 9 dB.
-- Recomputed: 10^0.9 = 7.943, 8 h / 7.943 = 1.007 h, so 1.0 h with two figures; the three-step rule gives 1 h.
-- The time is called a computed reference value, not a safe time, as the lesson says.
+- Delta: only the packet's diff (the Järkevyys line of L3-05) was judged, in the context of that whole task and solution; the rest of the set was not reviewed again.
+- Recomputed: 8 h / 2^(7/3) = 1,587 h; 1,587 h / 0,25 h = 6,35; 2^(8/3) = 6,35. The new line is right, and the earlier mismatch (6,3 against 6,35) is gone.
+- 1,587 h is the unrounded form of the 1,59 h in the Sijoitus step, and the answer 1,6 h agrees with the key.
+- The rest of the solution is consistent with it: dose 3,0 h / 1,59 h = 1,89 (190 %); at 16 m 86 dB, 6,35 h and 47 %.
+- The check is a real one: 8 dB of attenuation lengthens the reference time by 2^(8/3), independently of the level.
 - Hash the same at the start and the end.

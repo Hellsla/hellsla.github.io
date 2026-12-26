@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 769e1a0f63924cc4
+CONTENT-HASH: 6099efd2e9f82136
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-14…17 (opt-wire) — needles drawn as rectangle plus triangle, unlike the diamond needles of the theory figure and fy7-1; use one needle shape.
-- [Minor] example step 3 — the second row is a bare B / B_Earth with nothing it equals; acceptable after its lead sentence, a named ratio would be clearer.
-- [Minor] fig-2…5 — the axis title has a tinted box, visible on the white figure; drop the background.
+- [Minor] inquiry.json, Mittaus text — "Ryhmä määritti sen mittaamalla. Ryhmä mittasi …" repeats the subject and reads stiffly — "Ryhmä määritti sen mittaamalla magneettivuon tiheyttä käämin keskeltä magneettikenttäanturilla."
 
 ## Checked
-batch delta review: fig-2…6, fig-14…17-390; stage-ennusta-390, stage-tarkista-390, example-390, stage-selita-390-3…5 (en, fi-easy: -4, -5), sim-390 (fi, en); open-ennusta/tarkista-1280 (fi). Slope symbol k consistent, needle directions match texts, nothing clipped.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- batch delta review: sim-390, figs 1-11 and 15-18, tutki and Esimerkit stages 390.

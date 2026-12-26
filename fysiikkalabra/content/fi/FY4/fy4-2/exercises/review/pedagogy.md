@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fdfc0ed93afdf0a3
+CONTENT-HASH: 97697cfee2d20008
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:180 (fy4-2-L3-04) — neljä kiihtyvyyttä on jaettu kahteen näyttölohkoon, joiden väliin jää yksinäinen "ja" — kaikki neljä riviä samaan aligned-lohkoon.
-- exercises.json:155 (fy4-2-L1-10, oikea vaihtoehto; myös solutions.md:247) — sääntöä "yli 3" ei selitetä — "Kerroin $8{,}8$ on suurempi kuin $\sqrt{10} \approx 3{,}2$, joten lähin kymmenpotenssi on $10^{3}\,\text{m}$."
-- exercises.json:138 (fy4-2-L1-10) — "Arvioi ensin päässä" lupaa toisen vaiheen, jota ei tule — "Arvioi päässä, minkä suuruusluokan matkan kone kulkee kiitotiellä."
+None.
 
 ## Checked
-- L3-04 substitution: same numbers, signs, units and order as before; only the line layout changed.
-- The display rows read step by step, one acceleration per row; the note on unrounded velocities still follows them.
-- fi L3 capture at 1280 px: nothing clipped or overlapping.
+- L-diff: the fit value 2,73 m/s matches the line point used in Sijoitus, so the check reads straight from the graph.
+- The added note on the limit 3 explains the order-of-magnitude rule and names the chapter, not an id.
+- Delta only (diff, brief, previous report); no captures opened; unchanged content rests on the previous PASS.

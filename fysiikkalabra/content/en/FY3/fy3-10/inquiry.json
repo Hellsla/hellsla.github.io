@@ -59,20 +59,20 @@
       "choices": [
         {
           "text": "The pressure does not change, because the temperature and the volume stay the same.",
-          "feedback": "In measurements the pressure grew with the number of particles. Pressure comes from particles hitting the walls: when there are twice as many particles and they move at the same speed, there are twice as many hits per second. Twice the number of particles gives twice the pressure."
+          "feedback": "In the simulation readings the pressure grew with the number of particles. Pressure comes from particles hitting the walls: when there are twice as many particles and they move at the same speed, there are twice as many hits per second. Twice the number of particles gives twice the pressure."
         },
         {
           "text": "The pressure doubles.",
           "correct": true,
-          "feedback": "Measurements support this: at the same temperature and volume the pressure is proportional to the number of particles. When there are twice as many particles, twice as many particles hit the walls each second, and each hit is like before."
+          "feedback": "This is exactly what happens in the model: at the same temperature and volume the pressure is proportional to the number of particles. When there are twice as many particles, twice as many particles hit the walls each second, and each hit is like before."
         },
         {
           "text": "The pressure increases, but by less than a factor of two, because the particles get in each other's way.",
-          "feedback": "In measurements the pressure grew in the same proportion as the number of particles. In the ideal gas model the particles are points and do not get in each other's way: each particle hits the walls as often as before. Twice the number of particles gives twice the pressure."
+          "feedback": "In the simulation readings the pressure grew in the same proportion as the number of particles. In the ideal gas model the particles are points and do not get in each other's way: each particle hits the walls as often as before. Twice the number of particles gives twice the pressure."
         },
         {
           "text": "The pressure becomes four times greater, because the particles also collide with each other.",
-          "feedback": "In measurements the pressure doubled. In the simulation the particles do not collide with each other, and collisions between particles in an ideal gas do not change the pressure on average. The pressure is proportional to the number of particles."
+          "feedback": "In the simulation readings the pressure doubled. In the simulation the particles do not collide with each other, and collisions between particles in an ideal gas do not change the pressure on average. The pressure is proportional to the number of particles."
         }
       ]
     },
@@ -166,7 +166,7 @@
       "type": "sim",
       "text": "The simulation is a particle model of an ideal gas: point-like particles collide only with the walls, not with each other. Try freely how the flashes at the walls change when you change the controls.",
       "model": "The box is a flat model in which area corresponds to volume. The particles collide only with the walls, not with each other. A change in volume does not change the speeds of the particles, so the temperature stays the same.",
-      "calc": "The pressure is shown relative to the reference state ($N = 100$, $T = 300\\,\\text{K}$, $V = 100\\,\\%$), in which $p/p_\\text{ref} = 1.00$ (dashed line). The *measured pressure* is a measurement of the simulation: a moving average of the collisions with the walls over about $2\\,\\text{s}$ (simulated time), so it fluctuates a little. When $N$ is about $20$, the variation is about $\\pm 10\\,\\%$ (statistical variation). There are as many flashes as there are hits on the walls.",
+      "calc": "The pressure is shown relative to the reference state ($N = 100$, $T = 300\\,\\text{K}$, $V = 100\\,\\%$), in which $p/p_\\text{ref} = 1.00$ (dashed line). The *measured pressure* is a reading of the simulation: a moving average of the collisions with the walls over about $2\\,\\text{s}$ (simulated time), so it fluctuates a little. When $N$ is about $20$, the variation is about $\\pm 10\\,\\%$ (statistical variation). There are as many flashes as there are hits on the walls.",
       "howto": "Change the number of particles $N$, the temperature $T$ and the volume $V$ with the sliders. *Reset measurement* starts calculating the average of the pressure from the beginning. The colour tells the speed of a particle: hot gas is orange. A flash at the wall is one hit. The pressure is read as a number, because the scale of the bar adjusts to the value and the heights of the bars cannot be compared between states. *Speed* changes only the pace of the animation, not the measured values."
     },
     {

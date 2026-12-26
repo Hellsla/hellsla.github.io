@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 15d081b558112512
+CONTENT-HASH: 4382f64601fbcdb3
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- lang/fi.json, sims.fy6-4.samavirta — the series circuit is labelled "sama virta" on the canvas, stating Koe 1's finding before the student compares $I_1$ and $I_2$ — drop the label; the readings show it.
+- lesson.md:93 — the lamp-and-resistor load-line graph gives no way to find $I \approx 0{,}18\,\text{A}$, a step beyond the chapter's formulas — add "Virta on se arvo, jolla kahden jännitteen summa on $5{,}0\,\text{V}$; se etsitään kuvaajasta kokeilemalla."
+- inquiry.json:285 — the Johtopäätös prompt packs five questions and a disclaimer into one paragraph — number three: virta ja jännite sarjassa; rinnan; kokonaisresistanssi.
+- inquiry.json:20 — "mihin kaikkiin lamppuihin virta lakkaa kulkemasta" — "mitkä lamput jäävät ilman virtaa".
 
 ## Checked
-- Read in full from the packet: lesson.md, inquiry.json, exercises.json, solutions.md, exit ticket, sim-spec.
-- Predictions before the evidence; experiments can refute them; feedback names each misconception.
-- Seven-stage example; transfer with hints and mistake feedback; checks and exit ticket test concepts; exercise levels fit.
-- Delta since the last passing report: junction dots only where three wires meet; correct.
-- Seen as renders (390 px): mixed, siirto-mixed, task-mixed. Other figures judged from their descriptions only.
-- Not opened: the packet's page captures, the simulation.
+- Packet read (lesson, inquiry, exit ticket, sim spec); both halves of the Miksi question are answered in Sarjaankytkentä and Rinnankytkentä.
+- Contact sheets 1–4 at three-quarter size, 5–7 (exercise solutions) at half size only.
+- Full size: simulation 390, Tutki 1280, theory 1280 parts 1–2.
+- Each prediction has its own experiment with locked variables and can be refuted; wrong-option feedback repairs the current-consumption and fixed-current ideas.
+- Figures sit with their paragraphs and are legible; worked example has seven stages and differs from the transfer task's values.
+- Not checked: simulation operated in a browser; exercises; theory 1280 parts 3–4 at full size.

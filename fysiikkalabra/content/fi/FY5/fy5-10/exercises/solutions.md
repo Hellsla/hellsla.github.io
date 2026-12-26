@@ -65,7 +65,7 @@
 **Periaate:** Narun jokainen kohta värähtelee käden taajuudella, joten aallon taajuus on käden heilahdusten määrä sekunnissa. Nopeus saadaan sitten perusyhtälöstä, koska yhden jakson aikana aalto etenee yhden aallonpituuden.
 **Kaava:** $$\begin{aligned} f &= \dfrac{N}{t} \\ v &= f\lambda \\ v &= \dfrac{N\lambda}{t} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $\text{s}^{-1} = \text{Hz}$ ja $\text{Hz} \cdot \text{m} = \text{m/s}$.
-**Sijoitus:** $f = \dfrac{18}{12{,}0\,\text{s}} = 1{,}5\,\text{Hz}$ ja $v = 1{,}5\,\text{s}^{-1} \cdot 1{,}40\,\text{m} = 2{,}10\,\text{m/s}$
+**Sijoitus:** $f = \dfrac{18}{12{,}0\,\text{s}} = 1{,}50\,\text{Hz}$ ja $v = 1{,}50\,\text{s}^{-1} \cdot 1{,}40\,\text{m} = 2{,}10\,\text{m/s}$
 **Vastaus:** $2{,}10\,\text{m/s}$, kolme merkitsevää numeroa kuten ajassa $12{,}0\,\text{s}$ ja aallonpituudessa $1{,}40\,\text{m}$; heilahdusten määrä $18$ on laskettu lukumäärä, joten se ei rajoita merkitseviä numeroita.
 **Järkevyys:** Jaksonaika on $T = \tfrac{12{,}0\,\text{s}}{18} = 0{,}667\,\text{s}$, ja $\tfrac{1{,}40\,\text{m}}{0{,}667\,\text{s}} = 2{,}10\,\text{m/s}$. Yksikkökin täsmää: $\text{s}^{-1} \cdot \text{m} = \text{m/s}$, ja muutama metri sekunnissa on hyppynarulle tavallinen nopeus.
 
@@ -148,7 +148,7 @@ Väite nopeuden kaksinkertaistumisesta on yleinen virhekäsitys, koska tiheämpi
 **Annettu:** taulukon pisteet $(t;\ x)$: $(0{,}00\,\text{s};\ 0{,}10\,\text{m})$, $(0{,}20\,\text{s};\ 0{,}62\,\text{m})$, $(0{,}40\,\text{s};\ 1{,}13\,\text{m})$, $(0{,}60\,\text{s};\ 1{,}66\,\text{m})$, $(0{,}80\,\text{s};\ 2{,}17\,\text{m})$ ja $(1{,}00\,\text{s};\ 2{,}70\,\text{m})$
 **Kysytty:** pulssin nopeus $v$ suoran kulmakertoimena
 **Periaate:** Pulssi etenee väliaineessa tasaisella nopeudella, joten $(t, x)$-kuvaajan pisteet asettuvat suoralle, ja suoran kulmakerroin on pulssin nopeus. Pulssi oli alussa jo hieman nollakohdan ohi, joten suora ei kulje origon kautta, eikä nopeutta saa laskea osamäärällä $x/t$. Nopeus saadaan paikan muutoksesta jaettuna ajan muutoksella.
-**Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, jonka molemmille puolille jää pisteitä. Sovitettu suora kulkee likimain pisteiden $(0{,}00\,\text{s};\ 0{,}10\,\text{m})$ ja $(1{,}00\,\text{s};\ 2{,}70\,\text{m})$ kautta, ja ne luetaan suoralta kaukana toisistaan.
+**Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle. Sovitettu suora kulkee likimain pisteiden $(0{,}00\,\text{s};\ 0{,}10\,\text{m})$ ja $(1{,}00\,\text{s};\ 2{,}70\,\text{m})$ kautta, ja ne luetaan suoralta kaukana toisistaan.
 **Kaava:** $v = \dfrac{\Delta x}{\Delta t} = \dfrac{x_2 - x_1}{t_2 - t_1}$
 **Muunnokset:** Ei tarvita: paikka on metreinä ja aika sekunteina.
 **Sijoitus:** $v = \dfrac{2{,}70\,\text{m} - 0{,}10\,\text{m}}{1{,}00\,\text{s} - 0{,}00\,\text{s}} = \dfrac{2{,}60\,\text{m}}{1{,}00\,\text{s}} = 2{,}6\,\text{m/s}$
@@ -173,10 +173,10 @@ v &= \frac{\lambda}{T} \\
 **Järkevyys:** Opiskelijan tuloksessa yksiköt ovat jo ristiriidassa: aika ei voi olla metreinä eikä matka sekunteina. Taajuus on $f = \tfrac{1}{0{,}50\,\text{s}} = 2{,}0\,\text{Hz}$ ja $f\lambda = 2{,}0\,\text{Hz} \cdot 1{,}5\,\text{m} = 3{,}0\,\text{m/s}$, mikä vahvistaa tuloksen.
 
 ## fy5-10-L2-07
-**Annettu:** taulukon pisteet $(d;\ \Delta t)$: $(0{,}50\,\text{m};\ 1{,}5\,\text{ms})$, $(1{,}00\,\text{m};\ 2{,}9\,\text{ms})$, $(1{,}50\,\text{m};\ 4{,}4\,\text{ms})$ ja $(2{,}00\,\text{m};\ 5{,}9\,\text{ms})$
+**Annettu:** taulukon pisteet $(t;\ d)$: $(1{,}5\,\text{ms};\ 0{,}50\,\text{m})$, $(2{,}9\,\text{ms};\ 1{,}00\,\text{m})$, $(4{,}4\,\text{ms};\ 1{,}50\,\text{m})$ ja $(5{,}9\,\text{ms};\ 2{,}00\,\text{m})$
 **Kysytty:** äänen nopeus $v$ pisteiden $d = 0{,}50\,\text{m}$ ja $d = 2{,}00\,\text{m}$ kautta kulkevan suoran kulmakertoimena sekä perustelu, miksi kulmakerroin on parempi kuin yhden rivin osamäärä
 **Periaate:** Ääni etenee ilmassa tasaisella nopeudella, joten mikrofonien välinen kulkuaika kasvaa tasaisesti etäisyyden mukana. Suoran kulmakerroin $\Delta d / \Delta t$ on äänen nopeus.
-**Kuvaajan lukeminen:** Pisteet asettuvat likimain nousevalle suoralle. Luetaan suoralta pisteet $(0{,}50\,\text{m};\ 1{,}5\,\text{ms})$ ja $(2{,}00\,\text{m};\ 5{,}9\,\text{ms})$, jotka ovat kaukana toisistaan.
+**Kuvaajan lukeminen:** Pisteet asettuvat likimain nousevalle suoralle. Luetaan suoralta pisteet $(1{,}5\,\text{ms};\ 0{,}50\,\text{m})$ ja $(5{,}9\,\text{ms};\ 2{,}00\,\text{m})$, jotka ovat kaukana toisistaan.
 **Kaava:** $v = \dfrac{\Delta d}{\Delta t} = \dfrac{d_2 - d_1}{t_2 - t_1}$
 **Muunnokset:** $1\,\text{ms} = 10^{-3}\,\text{s}$, joten $\Delta t = 5{,}9\,\text{ms} - 1{,}5\,\text{ms} = 4{,}4\,\text{ms} = 4{,}4 \cdot 10^{-3}\,\text{s}$.
 **Sijoitus:** Matkan muutos on $\Delta d = 2{,}00\,\text{m} - 0{,}50\,\text{m} = 1{,}50\,\text{m}$, ja siis
@@ -186,8 +186,8 @@ v &= \frac{1{,}50\,\text{m}}{4{,}4 \cdot 10^{-3}\,\text{s}} \\
 &= 341\,\text{m/s}
 \end{aligned}
 ```
-**Vastaus:** $3{,}4 \cdot 10^{2}\,\text{m/s}$, kaksi merkitsevää numeroa, koska aikaero $\Delta t = 4{,}4\,\text{ms}$ on annettu kahdella numerolla. Kulmakerroin on parempi kuin yhden rivin osamäärä, koska mittarin mahdollinen vakiovirhe kumoutuu erotuksessa $\Delta t$ ja koska kulmakerroin käyttää koko mittausväliä: virhe $0{,}1\,\text{ms}$ on erotuksesta $4{,}4\,\text{ms}$ vain noin $2\,\%$. 
-**Järkevyys:** Rivien osamäärät $d/\Delta t$ ovat noin $333\,\text{m/s}$, $345\,\text{m/s}$, $341\,\text{m/s}$ ja $339\,\text{m/s}$, ja kulmakerroin on niiden joukossa. Tulos $3{,}4 \cdot 10^{2}\,\text{m/s}$ on lähellä huoneilman äänen nopeutta $343\,\text{m/s}$.
+**Vastaus:** $3{,}4 \cdot 10^{2}\,\text{m/s}$, kaksi merkitsevää numeroa, koska aikaero $\Delta t = 4{,}4\,\text{ms}$ on annettu kahdella numerolla. Kulmakerroin on parempi kuin yhden rivin osamäärä, koska mittarin mahdollinen vakiovirhe kumoutuu erotuksessa $\Delta t$. 
+**Järkevyys:** Rivien osamäärät $d/t$ ovat noin $333\,\text{m/s}$, $345\,\text{m/s}$, $341\,\text{m/s}$ ja $339\,\text{m/s}$, ja kulmakerroin on niiden joukossa. Tulos $3{,}4 \cdot 10^{2}\,\text{m/s}$ on lähellä huoneilman äänen nopeutta $343\,\text{m/s}$.
 
 ## fy5-10-L3-04
 **Annettu:** narun pituus $L = 12{,}0\,\text{m}$, jännityksen $F$ ja pulssin kulkuajan $t$ pisteet $(5{,}0\,\text{N};\ 1{,}15\,\text{s})$, $(10{,}0\,\text{N};\ 0{,}800\,\text{s})$, $(20{,}0\,\text{N};\ 0{,}570\,\text{s})$ ja $(40{,}0\,\text{N};\ 0{,}410\,\text{s})$, taajuus $f = 5{,}0\,\text{Hz}$ ja jännitys $F = 30\,\text{N}$ heilutettaessa
@@ -298,4 +298,4 @@ $v = f\lambda = 1{,}5\,\text{Hz} \cdot 1{,}2\,\text{m}$, eli $v = 1{,}8\,\text{m
 **Arvio päässä.** $v \approx 300\,\text{m/s}$ ja $f = 20\,\text{Hz}$ antavat $\lambda \approx 15\,\text{m}$, siis noin $10^{1}\,\text{m}$.
 **Tarkempi lasku.** $\lambda = \dfrac{343{,}4\,\text{m/s}}{20\,\text{Hz}} = 17\,\text{m}$, eli $1{,}7 \cdot 10^{1}\,\text{m}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{1}\,\text{m}$.
 **Vastaus:** $10^{1}\,\text{m}$.
-**Järkevyys:** Jos matalin taajuus on $16\,\text{Hz}$…$20\,\text{Hz}$ ja nopeus $331{,}5\,\text{m/s}$…$343{,}4\,\text{m/s}$, tulos on $17\,\text{m}$…$21\,\text{m}$, aina sama suuruusluokka. Tulos on järkevä: syvä basso tarvitsee kymmenmetrisen aallon, ja siksi sitä ei saa pienestä kaiuttimesta. Pitkä aalto kiertää esteet, joten basso kuuluu esimerkiksi oven takaa, kun korkeat äänet vaimenevat.
+**Järkevyys:** Jos matalin taajuus on $16\,\text{Hz}$…$20\,\text{Hz}$ ja nopeus $331{,}5\,\text{m/s}$…$343{,}4\,\text{m/s}$, tulos on $17\,\text{m}$…$21\,\text{m}$, aina sama suuruusluokka.

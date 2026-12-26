@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4f9657e793b3afc1
+CONTENT-HASH: 8e51a4f90339a31c
 
 ## Blocking
 
 ## Polish
-- [Minor] fig fy4-15 ilmalierio (carried, not re-checked) — an air-particle circle sits on the ρ of "m = ρAvt" — move that particle clear of the label.
+- [Minor] lesson.md, Tiivistelmä — ”ajan keskiteho” on epäselvä — ”kun teho on vakio tai $P$ on kyseisen aikavälin keskiteho”.
 
 ## Checked
-- Own 390 px capture of the built preview page: inquiry check "2", hint 3 opened; the product wraps after a multiplication dot, 9.81 · 8.0 W stays together, inside the hint box.
-- No KaTeX errors, page width 390 px. Delta only: figures and the rest of the page not re-captured.
+- batch delta review: fig-1…5, fig-row, theory-1280-1, stage-selita-1.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 28091f8adfd339f9
+CONTENT-HASH: 1151e1cae102f440
 
 ## Blocking
 (none)
@@ -8,9 +8,7 @@ CONTENT-HASH: 28091f8adfd339f9
 (none)
 
 ## Checked
-- Delta (figure `aktiivisuus`, used by exercise 9-19: curve readings added to its description; teacher-approved text not re-judged).
-- Own captures of preview/fi-easy/fy8-9.html: exercise 9-19 with answer and solution open at 390 and 1280 px; the plain-Finnish description read from the DOM.
-- Graph legible, unchanged; no KaTeX errors or page overflow. Other exercises not recaptured.
+- Delta, round 1: own 390 px captures of the changed task texts (keskihajonta, effective half-life) and solutions (decay per day, order-of-magnitude limit); exponents legible, nothing clipped. The short changes to the first Periaate and the pulse-rate sentence judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3610f5633f14ac4b
+CONTENT-HASH: f75dbb1550a7c001
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- [Minor] open solutions, tasks 1-4 and 1-19 (shared component, not this diff) — the "Reasonableness" block lacks the accented box that "Järkevyys" has on the Finnish page — give it the same style in every language.
 
 ## Checked
-- Delta review (en): own 390 px captures from preview/en of the full cards L2-01, L2-05 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
+- Delta: changed wording read in the diff and in the 1280 px captures open-exercises-1280-2 (task 1-4) and open-exercises-L3-1280-2 (task 1-20); "per coulomb" reads naturally in both, no layout break.
+- No 390 px capture of these solutions was opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

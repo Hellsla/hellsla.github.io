@@ -238,7 +238,7 @@
       "id": "fy5-10-L2-06",
       "level": 2,
       "core": true,
-      "text": "Opiskelija tutkii kireässä narussa etenevää aaltoa. Narun yhden kohdan $(t, y)$-kuvaajassa peräkkäisten huippujen väli on $0{,}50\\,\\text{s}$. Narun valokuvassa eli $(x, y)$-kuvaajassa peräkkäisten harjojen väli on $1{,}5\\,\\text{m}$.\n\nOpiskelija ratkaisee: ”Huippujen väli on aallonpituus, eli $\\lambda = 0{,}50\\,\\text{m}$. Harjojen väli on jaksonaika, eli $T = 1{,}5\\,\\text{s}$. Siis $v = \\lambda/T = 0{,}33\\,\\text{m/s}$.\"\n\nMikä opiskelijan ratkaisussa on virheellistä? Laske aallon oikea nopeus.",
+      "text": "Opiskelija tutkii kireässä narussa etenevää aaltoa. Narun yhden kohdan $(t, y)$-kuvaajassa peräkkäisten huippujen väli on $0{,}50\\,\\text{s}$. Narun valokuvassa eli $(x, y)$-kuvaajassa peräkkäisten harjojen väli on $1{,}5\\,\\text{m}$.\n\nOpiskelija ratkaisee: ”Huippujen väli on aallonpituus, eli $\\lambda = 0{,}50\\,\\text{m}$. Harjojen väli on jaksonaika, eli $T = 1{,}5\\,\\text{s}$. Siis $v = \\lambda/T = 0{,}33\\,\\text{m/s}$.”\n\nMikä opiskelijan ratkaisussa on virheellistä? Laske aallon oikea nopeus.",
       "kind": [
         "error"
       ],
@@ -252,7 +252,7 @@
     {
       "id": "fy5-10-L2-07",
       "level": 2,
-      "text": "Äänen nopeutta mitataan kahdella mikrofonilla, jotka ovat samalla suoralla kaiuttimen kanssa. Kaiutin antaa lyhyen napsahduksen, ja mittari näyttää ajan, jonka napsahdus tarvitsee kulkeakseen mikrofonien välin.\n\nEsimerkkiaineisto on taulukossa. Etäisyys $d$ on mikrofonien väli ja $\\Delta t$ äänen kulkuaika niiden välillä.\n\nMääritä äänen nopeus laskemalla pisteiden $d = 0{,}50\\,\\text{m}$ ja $d = 2{,}00\\,\\text{m}$ kautta kulkevan suoran kulmakerroin. Perustele, miksi kulmakerroin on parempi kuin yhden rivin osamäärä.",
+      "text": "Äänen nopeutta mitataan kahdella mikrofonilla, jotka ovat samalla suoralla kaiuttimen kanssa. Kaiutin antaa lyhyen napsahduksen, ja mittari näyttää ajan, jonka napsahdus tarvitsee kulkeakseen mikrofonien välin.\n\nEsimerkkiaineisto on taulukossa. Etäisyys $d$ on mikrofonien väli ja $t$ äänen kulkuaika niiden välillä.\n\nMääritä äänen nopeus laskemalla pisteiden $d = 0{,}50\\,\\text{m}$ ja $d = 2{,}00\\,\\text{m}$ kautta kulkevan suoran kulmakerroin $(t, d)$-koordinaatistossa. Perustele, miksi kulmakerroin on parempi kuin yhden rivin osamäärä.",
       "kind": [
         "data",
         "experiment"
@@ -264,7 +264,7 @@
         "caption": "Mikrofonien väli ja kulkuaika",
         "columns": [
           "$d\\,(\\text{m})$",
-          "$\\Delta t\\,(\\text{ms})$"
+          "$t\\,(\\text{ms})$"
         ],
         "rows": [
           [

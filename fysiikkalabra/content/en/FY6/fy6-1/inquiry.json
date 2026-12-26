@@ -211,7 +211,7 @@
       "min": 2,
       "question": {
         "type": "choice",
-        "prompt": "What does the two-lamp measurement show about the current?",
+        "prompt": "What do the simulation readings with two lamps show about the current?",
         "choices": [
           {
             "text": "The current is smaller than in the one-lamp circuit but the same at $A$ and $B$.",
@@ -238,12 +238,13 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Use your measurements to explain whether electric current is used up in a lamp. Use the words charge, electric current and energy, and tell what affected the size of the current.",
+      "prompt": "Use the simulation readings to explain whether electric current is used up in a lamp. Use the words charge, electric current and energy, and tell what affected the size of the current. Also say whether the numbers are model values or measured results.",
       "criteria": [
-        "The answer says that an equal charge passed through points $A$ and $B$ in every measurement, so the current is the same on both sides of the lamp.",
+        "The answer says that an equal charge passed through points $A$ and $B$ every time in the simulation readings, so the current is the same on both sides of the lamp.",
         "The answer says that the lamp does not use up charge but changes electrical energy into light and internal energy of the filament.",
-        "The answer calculates or mentions the current $I = \\tfrac{Q}{t}$ from some measurement.",
-        "The answer says that adding batteries increased the current and a second lamp decreased it in the whole loop."
+        "The answer calculates or mentions the current $I = \\tfrac{Q}{t}$ from one of the simulation readings.",
+        "The answer says that adding batteries increased the current and a second lamp decreased it in the whole loop.",
+        "The answer says that the numbers are values of a model and not measurements."
       ],
       "model": "In experiment 1 the same charge passed through points $A$ and $B$ in every row in the model's values: $1.00\\,\\text{C}$ with one battery, $2.00\\,\\text{C}$ with two and $3.00\\,\\text{C}$ with three in the time $10.0\\,\\text{s}$. The current $I = \\tfrac{Q}{t}$ was therefore, for example, $0.200\\,\\text{A}$ with two batteries on both sides of the lamp. Electric current is not used up in the lamp: every electron that enters the lamp leaves it and returns to the battery. In the lamp the form of energy changes, when the electrical energy brought by the charge changes into light and internal energy of the filament, which is transferred to the surroundings as heat. A higher voltage gave a larger current. In experiment 2 a second lamp in the same loop decreased the charge to $1.00\\,\\text{C}$ both at $A$ and at $B$, so the current decreased by the same amount in the whole loop."
     },
@@ -262,7 +263,7 @@
       "type": "reflect",
       "title": "Back to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. Did your idea of what is used up in the lamp change? Also return to the torch at the start: what is used up from the battery when the lamp is lit for many evenings?",
+      "prompt": "Compare your predictions with the simulation readings. Did your idea of what is used up in the lamp change? Also return to the torch at the start: what is used up from the battery when the lamp is lit for many evenings?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -324,10 +325,10 @@
         },
         {
           "value": 12000,
-          "feedback": "This is the charge that passed through the motor, $Q = 12\\,000\\,\\text{C}$. The energy is obtained by multiplying the charge by the voltage: every coulomb transfers $36\\,\\text{J}$."
+          "feedback": "This is the charge that passed through the motor, $Q = 12\\,000\\,\\text{C}$. The energy is obtained by multiplying the charge by the voltage: $36\\,\\text{J}$ is transferred per coulomb."
         }
       ],
-      "solution": "**Given:** battery voltage $U = 36\\,\\text{V}$, current $I = 8.0\\,\\text{A}$, time $t = 25\\,\\text{min}$\n\n**Find:** the energy $E$ transferred from the battery to the motor, in kilojoules\n\n**Principle:** The current stays the same on average, so the charge that passed through the motor is $Q = It$. Voltage tells how much energy each coulomb transfers, so the energy is the product of voltage and charge, $E = UQ$.\n\n**Formula:** $Q = It$ and $E = UQ$, so $E = UIt$\n\n**Conversions:** $25\\,\\text{min} = 25 \\cdot 60\\,\\text{s} = 1500\\,\\text{s}$; finally $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Substitution:** $E = 36\\,\\text{V}\\cdot 8.0\\,\\text{A}\\cdot 1500\\,\\text{s} = 36\\,\\text{V}\\cdot 12\\,000\\,\\text{C} = 432\\,000\\,\\text{J} = 432\\,\\text{kJ}$\n\n**Answer:** $4.3 \\cdot 10^{2}\\,\\text{kJ}$, two significant figures like the current $8.0\\,\\text{A}$, the voltage $36\\,\\text{V}$ and the time $25\\,\\text{min}$.\n\n**Reasonableness:** An estimate with round numbers: about $300\\,\\text{J}$ per second ($36 \\cdot 8 \\approx 300$) and about $1500\\,\\text{s}$ gives about $450\\,000\\,\\text{J}$. The result is of the same order of magnitude. It is about $0.12\\,\\text{kWh}$, which suits the battery of a scooter, whose energy is a few hundred watt-hours."
+      "solution": "**Given:** battery voltage $U = 36\\,\\text{V}$, current $I = 8.0\\,\\text{A}$, time $t = 25\\,\\text{min}$\n\n**Find:** the energy $E$ transferred from the battery to the motor, in kilojoules\n\n**Principle:** The current stays the same on average, so the charge that passed through the motor is $Q = It$. Voltage tells how much energy is transferred per coulomb, so the energy is the product of voltage and charge, $E = UQ$.\n\n**Formula:** $Q = It$ and $E = UQ$, so $E = UIt$\n\n**Conversions:** $25\\,\\text{min} = 25 \\cdot 60\\,\\text{s} = 1500\\,\\text{s}$; finally $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Substitution:** $E = 36\\,\\text{V}\\cdot 8.0\\,\\text{A}\\cdot 1500\\,\\text{s} = 36\\,\\text{V}\\cdot 12\\,000\\,\\text{C} = 432\\,000\\,\\text{J} = 432\\,\\text{kJ}$\n\n**Answer:** $4.3 \\cdot 10^{2}\\,\\text{kJ}$, two significant figures like the current $8.0\\,\\text{A}$, the voltage $36\\,\\text{V}$ and the time $25\\,\\text{min}$.\n\n**Reasonableness:** An estimate with round numbers: about $300\\,\\text{J}$ per second ($36 \\cdot 8 \\approx 300$) and about $1500\\,\\text{s}$ gives about $450\\,000\\,\\text{J}$. The result is of the same order of magnitude. It is about $0.12\\,\\text{kWh}$, which suits the battery of a scooter, whose energy is a few hundred watt-hours."
     },
     {
       "id": "tehtavat",
@@ -385,7 +386,7 @@
           "feedback": "You divided the time by the current. Charge is the product of current and time, $Q = It$."
         }
       ],
-      "solution": "**Given:** current $I = 2.0\\,\\text{A}$, time $t = 45\\,\\text{min}$\n\n**Find:** the charge $Q$ that passed through the charging cable, in $\\text{C}$\n\n**Principle:** The current stays the same throughout the charging, so the charge that has passed is obtained from the definition of current: current is charge per unit time.\n\n**Formula:** $I = \\dfrac{Q}{t}$, so $Q = It$\n\n**Conversions:** $45\\,\\text{min} = 45 \\cdot 60\\,\\text{s} = 2700\\,\\text{s}$\n\n**Substitution:** $Q = 2.0\\,\\text{A}\\cdot 2700\\,\\text{s} = 5400\\,\\text{C}$\n\n**Answer:** $5.4 \\cdot 10^{3}\\,\\text{C}$, two significant figures like the current $2.0\\,\\text{A}$ and the time $45\\,\\text{min}$.\n\n**Reasonableness:** Every second $2\\,\\text{C}$ passes, and $45$ minutes contain $2700$ seconds, so the charge is twice the number of seconds. In ampere-hours it is $5400\\,\\text{C} : 3600\\,\\text{s} = 1.5\\,\\text{Ah} = 1500\\,\\text{mAh}$, about a third of the charge of the battery of an ordinary phone.",
+      "solution": "**Given:** current $I = 2.0\\,\\text{A}$, time $t = 45\\,\\text{min}$\n\n**Find:** the charge $Q$ that passed through the charging cable, in $\\text{C}$\n\n**Principle:** The current stays the same throughout the charging, so the charge that has passed is obtained from the definition of current: current is charge per unit time.\n\n**Formula:** $I = \\dfrac{Q}{t}$, so $Q = It$\n\n**Conversions:** $45\\,\\text{min} = 45 \\cdot 60\\,\\text{s} = 2700\\,\\text{s}$\n\n**Substitution:** $Q = 2.0\\,\\text{A}\\cdot 2700\\,\\text{s} = 5400\\,\\text{C}$\n\n**Answer:** $5.4 \\cdot 10^{3}\\,\\text{C}$, two significant figures like the current $2.0\\,\\text{A}$ and the time $45\\,\\text{min}$.\n\n**Reasonableness:** Every second $2\\,\\text{C}$ passes, and $45$ minutes contain $2700$ seconds, so the charge is twice the number of seconds. In ampere-hours it is $5400\\,\\text{C} = 5400\\,\\text{As}$, that is $5400\\,\\text{As} : 3600\\,\\text{s/h} = 1.5\\,\\text{Ah} = 1500\\,\\text{mAh}$, about a third of the charge of the battery of an ordinary phone.",
       "practice": "Practise unit conversions in the level 2 tasks."
     },
     {

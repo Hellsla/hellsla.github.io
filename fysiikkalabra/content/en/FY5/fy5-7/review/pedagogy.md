@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: edecddd998ba7e50
+CONTENT-HASH: 97bed50a99a1391b
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY5/fy5-7/lesson.md:372 — the Graphical Analysis paragraph is about 150 words on five constants. — Split before the constant C (phase).
-- content/en/FY5/fy5-7/lesson.md:204 — the circular-motion paragraph is long for a phone. — Split before "At the time t = T/4".
-- content/en/FY5/fy5-7/inquiry.json:201 — experiment 3 lists only the period under "Varied" although the student must adjust the amplitude too. — Say in the intro that the amplitude is also free and is recorded in the table.
+- content/en/FY5/fy5-7/lesson.md:372 — the Graphical Analysis paragraph is about 150 words on five constants — split before the constant C (phase).
+- content/en/FY5/fy5-7/lesson.md:204 — the circular-motion paragraph is long for a phone — split before "At the time t = T/4".
+- content/en/FY5/fy5-7/inquiry.json:214 — experiment 3 lists only the period as "Varied" although the student must adjust the amplitude too — say in the intro that the amplitude is also free.
+- shared exam-question box — task descriptions are Finnish on the English page — translate at the source.
 
 ## Checked
-- Read the whole packet (lesson.md, inquiry.json, exit ticket, sim spec, exercises); viewed contact sheets 1–3 and 6.
-- Path from periodic motion to period, frequency, amplitude, graph, sine model and fitting is followable; radians are introduced; the opening questions are answered.
-- Both predictions are committed before the evidence and the fit error can refute each wrong option.
-- Experiments lock the right controls; experiment 3 makes the student fit an unknown set.
-- Option and mistake feedback repairs amplitude, half-period and degree-mode errors; values checked.
+- Full review: lesson, inquiry, exit ticket, sim spec; the path to period, frequency, amplitude, graph, sine model and fitting is followable; radians introduced.
+- Both opening questions answered; slot goals covered.
+- Predictions precede evidence; the fit error and N can refute each wrong option.
+- Experiment 3 makes the student fit an unknown set.
+- Feedback repairs amplitude, half-period and degree-mode errors.
 - Worked example staged in seven steps.
-- Figures legible at 390 px; simulation readout understandable.
-- Exit ticket and checks test the core ideas.
-- Workload fits one lesson, with secondary tasks optional or folded.
+- Captures (contact sheets 1-3, sim 1280): figures and option graphs legible; graph-task description gives the data without the answer.
+- Exit ticket and checks test the core ideas; workload one lesson.

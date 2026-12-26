@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 91a3f1dbd88fd737
+CONTENT-HASH: 587e332674934274
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta only: common-mistake feedback added to exercises; values match the described slips.
-- Feedback repairs the misconception (sines not angles, antisolar point, second face normal) without stating the answer.
-- Mistake values do not fall within any answer tolerance.
-- Language checked: en. Hash 91a3f1dbd88fd737 at start and end.
+- Delta: "Do not round intermediate results" is clear; 0.97° follows, and the tolerance also accepts 0.98°.
+- Three-decimal substitution chains recomputed for L3-01.
+- Red edge 42.2° for n = 1.332 is explained beside the value.
+- $\delta_\text{t}$ rename is consistent.
+- Language checked: en. Hash unchanged at start and end.

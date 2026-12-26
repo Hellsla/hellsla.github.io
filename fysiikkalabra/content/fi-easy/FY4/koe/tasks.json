@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: tasaisen ja tasaisesti kiihtyvän liikkeen, Newtonin lait, voimakuvion ja liikeyhtälön, painon ja kitkan, mekaanisen energian ja energiaperiaatteen sekä liikemäärän, impulssin ja törmäykset. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Pisteytyksessä sama virhe vähentää pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket myöhemmät vaiheet oikein, saat niistä pisteet. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
+ "intro": "Koe kattaa moduulin pääsisällöt: tasaisen ja tasaisesti kiihtyvän liikkeen, Newtonin lait, voimakuvion ja liikeyhtälön, painon ja kitkan, mekaanisen energian ja energiaperiaatteen sekä liikemäärän, impulssin ja törmäykset. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Pisteytyksessä sama virhe vähentää pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket myöhemmät vaiheet oikein, saat niistä pisteet.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -71,7 +71,7 @@
      "options": [
       "$F_1 = F_2$ koko törmäyksen ajan.",
       "$F_1 > F_2$, koska kuorma-auton massa on suurempi.",
-      "$F_1 > F_2$, koska henkilöauto vaurioituu enemmän.",
+      "$F_1 > F_2$, koska henkilöauton nopeus muuttuu enemmän.",
       "$F_1 < F_2$, jos henkilöauton nopeus on suurempi."
      ],
      "correct": 0,

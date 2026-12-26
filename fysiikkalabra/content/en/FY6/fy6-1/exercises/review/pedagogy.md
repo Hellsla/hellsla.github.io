@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 09b111b4ccd5ac03
+CONTENT-HASH: f75dbb1550a7c001
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta only: Feedback no longer mentions power; L2-05 "a lamp powered by a worn-out battery" is accurate.
+- Delta: in L1-04 and L3-02 the "per coulomb" wording is clear, matches the definition of voltage and keeps each principle easy to follow.
+- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.

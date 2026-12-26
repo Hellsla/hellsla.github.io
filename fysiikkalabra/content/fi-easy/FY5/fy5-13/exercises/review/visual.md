@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: de2ec0c7232e180d
+CONTENT-HASH: 4d6f557e0500b562
 
 ## Blocking
 
 ## Polish
-
+- [Minor] ruler figure (13-13, 13-18) — tick numbers cross the ruler's lower edge and "1,20" runs into the wooden post — raise the numbers and end the ruler clear of the post.
 
 ## Checked
-- Delta: read all changed wrong-answer feedback strings in the diff (the only change); wording clear, no plain symbols or units.
-- Opened all open-exercises-1280 captures of level 1 (parts 1 to 7, as one montage): cards, aligned steps, boxed answers intact, nothing clipped.
-- Not opened: L2/L3 captures. The new feedback shows only after a matching wrong value, so no capture shows it; judged from source.
+- stage-exercises-390-1…3 (resonance-tube task), open-exercises-1280-1…7, open-exercises-L2-1280-2…6 and 8…11, open-exercises-L3-1280-1 and 4…7: päätykorjaus wording, cards and solutions render, nothing clipped.
+- The core resonance-tube solution ("0,5 cm") and the 0,25 wrong-value feedback are in no opened capture; judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

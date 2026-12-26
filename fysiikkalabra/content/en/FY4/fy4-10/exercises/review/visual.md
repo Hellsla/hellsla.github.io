@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b276032396e3f3db
+CONTENT-HASH: cf0e7028a4fd0b99
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] exercises/solutions.md, first task (15-13 set, fy4-10-L1-01) Sijoitus — the fixed row breaks split the bracket on wide screens too (seen in source, 1280 px not captured) — accept, or let the build wrap it only on a phone.
+(none)
 
 ## Checked
-- Own 390 px captures of the built preview page, details opened: first task's Sijoitus (four aligned rows, bracket breaks before +, = in one column, inside its box).
-- "Find the error" task (L2-07) student solution: wraps before the final =, fraction and unit intact.
-- No KaTeX errors, page width 390 px. Delta only.
+- Delta only. Own 390 px element captures from preview/en/fy4-10.html, details opened: the bullet-and-block solution (0.2018 m = 20.18 cm), the skidding-cars solution with its "Model answer" label, the cart-friction solution (1.958 m/s²).
+- 390 and 1280 px: page scroll width equals the viewport, no .katex-error. The 1280 px crops and contact sheets were not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

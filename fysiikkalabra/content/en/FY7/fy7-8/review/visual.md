@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 277c8c172a6fb87f
+CONTENT-HASH: ffe8c8fa356e7217
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] figure 3 (distribution network) at 390 px — the "local substation" label touches the house roof — move the label right or up.
 
 ## Checked
-- Delta: fy7-8 contact-3.png and theory-1280-2.png: the reworded transmission-loss paragraph sits beside its grid figure, photo and next figure intact.
+- batch delta review: captures sim/figs/fig-row; own capture of the impossible-transmission state; new open task.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

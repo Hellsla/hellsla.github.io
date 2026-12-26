@@ -75,13 +75,13 @@
 
     {"type": "muistiinpano", "id": "energia", "title": "Minne energia menee?", "pen": true,
      "left": [
-       {"p": "Potentiaalienergia muuttuu liike-energiaksi ja putken sisäenergiaksi (ilmanvastus jätetään huomiotta):", "f": false},
+       {"p": "Levosta lähtevän magneetin potentiaalienergia muuttuu liike-energiaksi ja putken sisäenergiaksi (ilmanvastus ja kitka jätetään huomiotta):", "f": false},
        {"math": "mgh = \\tfrac{1}{2} m v^2 + Q", "f": "q"},
        {"math": "Q = mgh - \\tfrac{1}{2} m v^2", "main": true, "f": "q"},
        {"p": "Tasaisella vauhdilla $F = mg$, ja jarrutuksen teho on", "f": "p"},
        {"math": "P = F v", "main": true, "f": "p"},
        {"p": "$Q$ sisäenergian kasvu ($\\text{J}$)", "f": "p"},
-       {"p": "$F$ voima ($\\text{N}$), $v$ vauhti ($\\text{m/s}$)", "f": "p"}
+       {"p": "$F$ voiman suuruus ($\\text{N}$), $v$ vauhti ($\\text{m/s}$)", "f": "p"}
      ],
      "right": [{"fig": "fy7-6/energy", "f": false}],
      "notes": "Kuvaajan lähtötiedot: magneetin massa $20\\,\\text{g}$, putken pituus $1{,}00\\,\\text{m}$."},

@@ -512,7 +512,7 @@
    "luku": "fy1-5",
    "aihe": "fy1-tiheys-ja-liike",
    "kasite": "Keskinopeus",
-   "maaritelma": "Siirtymä jaettuna siihen kuluneella ajalla. Kun kappale liikkuu yhteen suuntaan, siirtymä on sama kuin kuljettu matka."
+   "maaritelma": "Siirtymä jaettuna siihen kuluneella ajalla. Kun kappale liikkuu suoraa pitkin yhteen suuntaan, siirtymän suuruus on sama kuin kuljettu matka."
   },
   {
    "id": "fy1-kiihtyvyys",

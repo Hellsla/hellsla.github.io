@@ -332,7 +332,7 @@ $$\begin{aligned} I &\approx \dfrac{10^{-3}\,\text{W}}{10^{3}\,\text{m}^2} \\ &=
 
 $$\begin{aligned} I &= \dfrac{P}{4\pi r^2} \\ &= \dfrac{1{,}0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} \\ &= 7{,}96\cdot10^{-7}\,\text{W/m}^2 \end{aligned}$$
 
-Kerroin $7{,}96$ on yli $3$. Luku on siis lähempänä potenssia $10^{-6}$ kuin potenssia $10^{-7}$. Suuruusluokka on $10^{-6}\,\text{W/m}^2$.
+Kerroin $7{,}96$ on yli noin $3$. Raja on $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Luku on siis lähempänä potenssia $10^{-6}$ kuin potenssia $10^{-7}$. Suuruusluokka on $10^{-6}\,\text{W/m}^2$.
 
 **Vastaus:** $10^{-6}\,\text{W/m}^2$. Perustelu: teho leviää pallon pinnalle, $I = P/(4\pi r^2)$. Etäisyys sijoitetaan metreinä.
 

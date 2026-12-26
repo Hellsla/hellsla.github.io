@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 252d29ceb033cf63
+CONTENT-HASH: be52dba1fe610217
 
-Delta over the previous PASS (5223fd401f7c640b): only the fy2-k5 tick detail in tasks.json changed (one formula split into two $...$ parts before ≈ so it wraps on a phone; no number or word changed), checked with git diff. No new captures; the caller reports check_layout.py passing at 360 and 390 px. Checked and Scores below are from the previous review.
+Delta over the previous PASS (2f0eb3d4f571bed8): only the energy-chain (cycling) a) principle sentence now reads "Tämän ketjun jokaisessa muuntumisessa …".
 
 ## Blocking
 - none
@@ -10,9 +10,8 @@ Delta over the previous PASS (5223fd401f7c640b): only the fy2-k5 tick detail in 
 - [Minor] tasks.json fy2-k6 c tick row (carried) — "loppu vaje" is a split compound — "loppuvaje".
 
 ## Checked
-- Tick criteria (rasti) for k2–k7: contact-1, -2, -3, -4 (390 px), page-390-16 at full size: rows and boxes consistent, no clipping or overflow.
-- fig-1-390 (monthly bar graph).
-- Not opened: contact-5 to -12 (incl. 1280 px).
+- Own Playwright captures of preview/ at 360 and 1280 px, solutions open: the cycling a) Find, Principle and start of the model answer. Sentence clear and idiomatic, wraps cleanly; no page overflow, no KaTeX or page errors. The packet's screenshot.py captures are marked stale and were not used.
+- The rest of the exam was not re-viewed.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

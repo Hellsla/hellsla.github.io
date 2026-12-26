@@ -172,7 +172,7 @@ Vihreää heijastuu vain $1{,}26\,\%$. Violettia heijastuu siis noin $1{,}5$-ker
 **Muunnokset:** Ei tarvita. Molemmat osuudet luetaan prosentteina, ja suhteella ei ole yksikköä.
 **Sijoitus:** $\text{poistuva osuus} = 1 - \dfrac{R_\text{pinn}}{R_0} = 1 - \dfrac{1{,}3\,\%}{4{,}3\,\%} = 1 - 0{,}302 = 0{,}698 = 69{,}8\,\%$
 **Vastaus:** noin $70\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvasta luetut arvot ovat kahden numeron tarkkuudella. Lukemisen epätarkkuus vaikuttaa kolmanteen numeroon.
-**Järkevyys:** Pinnoite vähentää heijastusta yli puoleen, kuten luvussa: heijastus pienenee noin $4{,}3\,\%$:sta noin $1{,}3\,\%$:iin. Tulos on alle $100\,\%$, joten pinnoite ei poista heijastusta kokonaan edes sillä aallonpituudella, jolla se toimii parhaiten.
+**Järkevyys:** Pinnoite vähentää heijastusta yli puolella, kuten luvussa: heijastus pienenee noin $4{,}3\,\%$:sta noin $1{,}3\,\%$:iin. Tulos on alle $100\,\%$, joten pinnoite ei poista heijastusta kokonaan edes sillä aallonpituudella, jolla se toimii parhaiten.
 
 Se on odotettua. $\text{MgF}_2$:n taitekerroin $1{,}38$ on suurempi kuin $\sqrt{1{,}52} \approx 1{,}23$. Siksi pinnoitteen kahdesta pinnasta heijastuneet aallot eivät ole yhtä voimakkaat, eivätkä ne kumoa toisiaan täysin.
 

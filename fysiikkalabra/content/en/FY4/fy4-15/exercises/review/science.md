@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1850b7fef6d55780
+CONTENT-HASH: 12dddaca4b53577b
 
 ## Blocking
 
 ## Polish
-- L2-11: the order-of-magnitude rule used is not in the text (optional).
 
 ## Checked
-- Delta: L2-09 and L2-10 keys, tolerances, solutions; answers.py agrees.
-- L2-09: 0.51 MW times 120 h = 61.2, answer 61 MWh; reading 511 kW gives 61.32 and is accepted (5 %).
-- L2-10: 1640/1020 = 1.608, answer 1.6; 1637/1017 = 1.610 is accepted.
-- Two significant figures suit a graph reading; the reason given is right.
-- Cubic model (12/9)³ = 2.37 differs because the curve bends towards rated power 1650 kW.
-- Mistakes 61320, 2.555, 511, 2.37, 1.333, 0.6213, 620 match their feedback and lie outside the tolerances.
-- Hash 1850b7fef6d55780 at start and end.
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.
+- Mode: delta. Read the diff and the whole tasks and solutions of L1-02, L2-11 and L3-04; the other tasks rest on the previous PASS.
+- L1-02: 235 kJ per cubic metre gives 23.5 MW at 100 m³/s and over 100 MW from about 425 m³/s, so "tens of megawatts or even over a hundred" is right.
+- L3-04: 650/80 = 8.125 and 2³ = 8; the changed wording says rightly that this only supports the result. Ratios 1.239–1.273, mean 1.252, η = 39.9 %, model 2751 kW at 13 m/s.
+- L2-11: P = 1728 W, factor 1.7. The limit √10 ≈ 3.2 is the right rounding limit for an order of magnitude and agrees with "below 3" in the feedback. This fixes the previous Polish item.
+- L2-11, range 45–55 km/h: 1.26–2.30 kW, the same order of magnitude.
+- The name of the FY1 chapter was not checked, because other lessons are not opened in this review.
+- Captures not opened (the change is text and numbers). Hash the same at the start and the end.

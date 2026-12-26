@@ -128,7 +128,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "In the simulation a string pulls a laboratory cart on a horizontal track. At the top is the situation picture, on the right the free-body diagram of the cart and at the bottom the velocity graph, whose slope is the acceleration.",
-      "howto": "Adjust the pulling force $F$ and the mass $m$. Choose whether the cart is at rest or moving to the right at the start, and which way the string pulls. Press *Start*. The run lasts $1.0\\,\\text{s}$ or ends before the end of the track. After the run an orange straight line is drawn in the graph, and its slope $a_x$ is shown in the readouts. *Reset* returns the cart to the start. *Speed* slows down or speeds up the motion without changing the readouts.",
+      "howto": "Adjust the pulling force $F$ and the mass $m$. Choose whether the cart is at rest or moving to the right at the start, and which way the string pulls. Press *Start*. The run lasts $1.0\\,\\text{s}$ or ends before the end of the track. After the run an orange straight line is drawn in the graph, and its slope $a_x$ is shown in the readouts. *Reset* returns the cart to the start. *Speed* changes only the pace of the animation: *fast* is real time, and *normal* is slowed down ($1.0\\,\\text{s}$ is shown in $2.5\\,\\text{s}$).",
       "model": "The values are model values calculated by the simulation. The track is horizontal, and friction and air resistance are not taken into account. The weight $\\overline{G}$, the normal force $\\overline{N}$ from the track and the force $\\overline{F}$ of the string act on the cart. The weight and the normal force cancel each other, so the net force is the force of the string. The force of the string stays constant throughout the run. The arrows in the free-body diagram are on one scale, so the pulling force looks short next to the weight.",
       "calc": "The positive direction is to the right. The velocity $v_x$ of the cart is recorded in the graph every $0.05\\,\\text{s}$. The acceleration $a_x$ is the slope $\\dfrac{\\Delta v_x}{\\Delta t}$ of the straight line fitted to the points. In the readouts $\\Sigma F_x$ is the force of the string with its sign and $G = mg$, where $g = 9.81\\,\\text{m/s}^2$."
     },
@@ -318,11 +318,11 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your measurements, explain how the acceleration of the cart depends on the net force and the mass. Then explain why a loaded truck accelerates more slowly than an empty one when the force of the road on the tyres is the same.",
+      "prompt": "Using your simulation readings, explain how the acceleration of the cart depends on the net force and the mass. Then explain why a loaded truck accelerates more slowly than an empty one when the force of the road on the tyres is the same.",
       "criteria": [
         "The answer says that the acceleration doubles when the net force doubles and the mass stays the same.",
         "The answer says that the acceleration is halved when the mass doubles and the force stays the same.",
-        "The answer uses your own measurement results, for example two accelerations and their ratio.",
+        "The answer uses your own simulation readings, for example two accelerations and their ratio.",
         "The answer explains the slower acceleration of the truck by its greater mass and not by the weight, which the normal force from the road cancels."
       ],
       "model": "In experiment 1 the mass was $1.0\\,\\text{kg}$. In the values of the model the acceleration was $1.0\\,\\text{m/s}^2$ with a force of $1.0\\,\\text{N}$ and $2.0\\,\\text{m/s}^2$ with a force of $2.0\\,\\text{N}$: a doubled net force gave a doubled acceleration. In experiment 2 the force was $1.0\\,\\text{N}$. The acceleration was $2.0\\,\\text{m/s}^2$ with a mass of $0.50\\,\\text{kg}$ and $1.0\\,\\text{m/s}^2$ with a mass of $1.0\\,\\text{kg}$: a doubled mass halved the acceleration. So the acceleration is proportional to the net force and inversely proportional to the mass, $a = \\dfrac{\\Sigma F}{m}$. The mass of a loaded truck is many times that of an empty one. When the force of the road on the tyres is the same, the acceleration is that many times smaller. The weight of the load does not pull the truck backward, because the normal force from the road cancels it."
@@ -342,7 +342,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What surprised you most? Write in your own words what the direction of the net force tells you and what it does not tell you.",
+      "prompt": "Compare your predictions with the simulation readings. What surprised you most? Write in your own words what the direction of the net force tells you and what it does not tell you.",
       "predictions": [
         "pred-1",
         "pred-2",

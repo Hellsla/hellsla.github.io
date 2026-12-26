@@ -397,7 +397,7 @@ $$
 ## fy8-11-L1-06
 **Kysytty:** mikä on ydinreaktorin hidastimen tehtävä.
 
-**Periaate:** Fissiossa syntyvät neutronit ovat hyvin nopeita, mutta uraani-235-ydin kaappaa hitaan neutronin todennäköisemmin kuin nopean. Hidastin on aine, jonka kevyisiin ytimiin neutronit törmäävät ja menettävät liike-energiaa. Hidastin ei poista neutroneja eikä siirrä lämpöä: ensin mainittu on säätösauvojen ja jälkimmäinen jäähdytteen tehtävä.
+**Periaate:** Fissiossa syntyvät neutronit ovat hyvin nopeita, mutta uraani-235-ydin kaappaa hitaan neutronin todennäköisemmin kuin nopean. Hidastin on aine, jonka kevyisiin ytimiin neutronit törmäävät ja menettävät liike-energiaa. Hidastimen tehtävä on hidastaa neutroneja. Neutronien poistaminen on säätösauvojen tehtävä. Kevytvesireaktorissa sama vesi toimii myös jäähdytteenä, mutta lämmön siirto ei ole syy siihen, että neutroneja hidastetaan.
 
 **Mallivastaus:** Hidastin hidastaa fissioissa syntyneet nopeat neutronit, koska hitaat neutronit aiheuttavat uraani-235:n fissioita todennäköisemmin kuin nopeat. Näin ketjureaktio pysyy käynnissä. Neutronien määrää ja kasvukerrointa säädetään säätösauvoilla, jotka sitovat neutroneja, ja lämmön siirtää turbiinille jäähdyte. Neutroni ei jakaudu osiin hidastuessaan, vaan se menettää liike-energiaa törmäyksissä.
 

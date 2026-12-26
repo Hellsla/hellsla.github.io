@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cf15fdf07b2a7245
+CONTENT-HASH: 09582d5fb1105b73
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta only, in its context. Hash the same at the start and at the end.
-- L1-07: too large a current breaks the LED: right in the feedback and the solution.
-- L2-08: anode and cathode are terms of the lesson; only branch 1 is forward biased, so only LED A is lit.
-- L3-01: 0.9 V : 2.5 V = 36 %; 56.25 % is taken from the final value, as the hint says.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- Reverse direction: no current, so no voltage over the resistor and 9.0 V over the LED; the resistor limits the current only after a breakdown: right.
+- Operating point: the resistor's current against U_D is a straight line (load line) and crosses the curve at 2.02 V, 13.8 mA.
+- 95 Ω, 8.3 mA, 250 Ω, 387 Ω, 36 %, 25 %, 4683 kWh and 87.7 %; the mistake values match the errors they name.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.

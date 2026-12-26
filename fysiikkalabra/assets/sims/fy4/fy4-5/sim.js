@@ -75,6 +75,7 @@ new p5((p) => {
     const N = G - Fy;                                                    // vertical: N + F_y − G = 0
     return { F, al, m, push, G, Fx, Fy, N, sumFx: Fx, a: Fx / m };
   };
+  const VMAX = 12;
   const restart = () => { v = 0; scroll = 0; running = false; };
 
   p.setup = () => {
@@ -82,7 +83,7 @@ new p5((p) => {
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
     btn = p.createButton(__('kaynnista')).parent(controls);
-    btn.elt.addEventListener('click', () => { running = !running; });
+    btn.elt.addEventListener('click', () => { if (v >= VMAX) restart(); running = !running; });
     const bR = p.createButton(__('alusta')).parent(controls); bR.elt.addEventListener('click', restart);
     const lt = p.createElement('label').parent(controls); p.createSpan(__('tapa')).parent(lt); selTapa = p.createSelect().parent(lt);
     selTapa.option(__('veto'), 'veto'); selTapa.option(__('tyonto'), 'tyonto');
@@ -141,7 +142,7 @@ new p5((p) => {
     const want = (document.getElementById('sim-root').clientWidth || 600) < 520 ? STACK : WIDE;
     if (want !== G_) { G_ = want; S = G_.s; D = G_.d; SLED.x = G_.sled; p.resizeCanvas(600, G_.h); }
     const f = forces();
-    if (running) { const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()); v += f.a * dt; scroll = (scroll + Math.min(v, 12) * dt * 40) % 60; }   // only the drawn ground has a top speed: the readout keeps ΣF = ma
+    if (running) { const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()); v = Math.min(VMAX, v + f.a * dt); scroll = (scroll + v * dt * 40) % 60; if (v >= VMAX) running = false; }   // the run ends at VMAX: the picture's arrow and ground stop growing there
     lF.html(__('voima', { F: tx(f.F, 0) })); lA.html(__('kulma', { a: tx(f.al * 180 / Math.PI, 0) }));
     const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     readout.html(__('lukemat', { G: tx(f.G, 0), N: tx(f.N, 0), Fx: tx(f.Fx, 0), Fy: !answered && [slF, slA, selM, selTapa].some((e) => e.elt.disabled) ? '?' : tx(Math.abs(f.Fy), 0), sx: tx(f.sumFx, 0), a: tx(f.a, 2), v: tx(v, 1) }));

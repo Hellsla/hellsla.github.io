@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 888c466401bf04cb
+CONTENT-HASH: 287297a41a88066c
+
+Delta over the previous PASS (888c466401bf04cb): solutions only (ordinary-intensity condition in s1, significant figures from the fuel mass only in s2, air-attenuation condition in s3 c).
 
 ## Blocking
 None.
@@ -11,8 +13,5 @@ None.
 - fy8-s3 b, tick 4: the detail describes only the reading from the fitted line, not the accepted count-rate ratio.
 
 ## Checked
-- Read the whole fi packet (tasks, solutions, answers.py, figures.py) and the staged diff; full pass, not only the delta.
-- Delta: the figure fy8-s3-gm restored in fy8-s3 b. Viewed its capture at 360 px: source, window, tube, detection point, r, d and r + d are distinct and labelled (small but legible), no overflow; "ei mittakaavassa" is stated.
-- The figure shows what d is, gives no value of d, and adds nothing beyond what b's own text already says (sensitive volume behind the window, r + d), so it discloses neither b's answer nor more of a's conclusion than that text. Its description gives the same content without the answer.
-- The five tasks demand independent application with rising demand; earlier findings on unchanged text stand.
-- Not viewed: 1280 px.
+- Each added condition is correct, short and in the worked solution only, so it discloses nothing; the significant-figures sentence now rests on the fuel mass alone and still justifies two figures.
+- Tasks, rubrics and figures unchanged; rest not rejudged, polish carried over.

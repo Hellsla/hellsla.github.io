@@ -212,3 +212,194 @@ fy6-13:ssa ja E = F : q fy6-11:ssä, joten tehtävä ei sovi fy6-10:een sellaise
 3. Piilotetaanko fy6-3:n haalea ominaiskäyrä, kunnes pisteitä on kolme? Suositus: kyllä.
 4. Otetaanko avoimet tehtävät fy6-9 ja fy6-10 käyttöön, ja lisätäänkö fy6-10:n mallilaatikkoon lause varauksen
    purkautumisesta? Suositus: fy6-9 kyllä, fy6-10 syventäväksi fy6-13:n jälkeen.
+
+## Korjaukset (2026-12-25, haara claude/sim-fy6)
+
+Testit: `tests/sims/fy6-<n>.json`. "Vanha koodi" = sama testi ajettuna korjausta edeltävää `sim.js`-tiedostoa vastaan (vertailuun tarvitut uudet `simState`-kentät lisätty vanhaan koodiin pelkkää lukemista varten). Kuvaparit ovat kansiossa `fy6-kuvat/` (`-nyt` ja `-uusi`, deviceScaleFactor 2).
+
+### Simulaatiot (`assets/sims/fy6/<id>/sim.js`)
+
+| Kohta | Mitä muuttui | Testi | Vanha koodi | Kuvapari | Tila |
+|---|---|---|---|---|---|
+| P0 fy6-12: hiukkanen ja tasapotentiaaliviivat | `fy6-12/sim.js`: $U$:n ja $0\,\text{V}$:n tasot, katkoviivat ja $d$-mitta levyjen sisäpinnoilla (levyt piirretään niiden ulkopuolelle); hiukkasen keskipiste lähtee sisäpinnalta ja piirretään levyn päälle; säde 9–10 ja merkki sisällä; `simState.Vkuva, py, r, yU, y0` | piirretty potentiaali = $E_\text{p}/q$ alussa, lennossa ja perillä, protoni ja elektroni, leveä ja puhelin (360 px); tasot sisäpinnoilla; säde 9–10 | hylätty (alkuperäinen koodi 10,7 % ja 8,3 % virhe; ensimmäinen korjaus 1bf650abe9: 9/11 uutta väitettä hylätty, lennon puolivälin kaksi läpäisi) | fy6-12-potentiaali-alussa, -lennossa, -puhelin, -elektroni | korjattu |
+| P0 fy6-13: eriste ilman kenttää | `fy6-13/sim.js:134-148`: kun $E = 0$, molekyylit piirretään polarisoitumattomina; `simState.polar` | polar = 0, kun $U_0 = 0$ ja purkamisen jälkeen | hylätty | fy6-13-eriste-ilman-kenttaa | korjattu |
+| P1 fy6-3: merkityt pisteet eri langoilta | `fy6-3/sim.js:24-25, 33`: piste kuuluu vain sille langalle ($l$, $A$), jolla se merkittiin | 1,00 m:n langan piste ei näy 2,00 m:n eikä toisen poikkipinnan kuvaajassa | hylätty | fy6-3-merkityt-pisteet | korjattu |
+| B 1035–1041 fy6-3: ominaiskäyrä piilossa kolmeen pisteeseen asti | `fy6-3/sim.js:219-226, 61`: haalea käyrä piirretään vasta, kun komponentilla on kolme merkittyä pistettä; `simState.curve` | 2 pistettä: piilossa; 3: näkyy; toinen komponentti ja *Tyhjennä*: piilossa | hylätty (4 väitettä; 5. on tilan tarkistus) | fy6-3-kayra-piilossa | korjattu |
+| P1 fy6-5: virtojen desimaalit | `fy6-5/sim.js:152-154`: kankaan $I_1$–$I_3$ kolmella desimaalilla kuten lukemissa | kankaan arvo = lukema | hylätty | fy6-5-virtojen-desimaalit | korjattu |
+| P1 fy6-6: kello asetusta vaihdettaessa | `fy6-6/sim.js:37-38`: $U$, $R_1$, $R_2$ tai kytkennän muutos nollaa ajan ja energian | aika ja energia 0 muutoksen jälkeen | hylätty (3 väitettä) | fy6-6-kello-vaihdossa | korjattu |
+| P1 fy6-10: lyhyt nuoli | `fy6-10/sim.js:117-118`: nollasta poikkeavan voiman nuoli on vähintään 9 yksikköä; ei uutta tekstiä. Pituus ei ole silloin verrannollinen (käyttöohje sanoo nyt, että hyvin pieni voima piirretään lyhimmän nuolen pituisena) | nuoli näkyy, kun $F > 0$ | hylätty | fy6-10-lyhyt-nuoli | korjattu |
+| P1 fy6-10: $r$-akselin nimi puhelimessa | `fy6-10/sim.js:212-214`: kapealla näytöllä akselin nimi nuolenkärjen yläpuolella | nimi ei ole nuolenkärjen päällä (294 px) | hylätty | fy6-10-r-akseli-puhelin | korjattu |
+| P1 fy6-11: pallo ja levyt puhelimessa | `fy6-11/sim.js:203-205`: pallon säde 7,5 ja ohuempi reunaviiva kapealla | pallo reunoineen mahtuu levyjen väliin | hylätty | fy6-11-pallo-puhelin | korjattu (pallo on pieni) |
+| P1 fy6-11: suuri voima | `fy6-11/sim.js:210-220`: nuolen mittakaava 0,3 → 0,2 yksikköä/µN, pituus enintään 140, kärki pienenee lyhyellä nuolella; `simState.tip` | nuolen kärki pysyy kankaalla | hylätty | fy6-11-suuri-voima | korjattu; pitkä nuoli kulkee yhä levyn ja johdon yli |
+
+### Tekstit (B 1035–1041)
+
+Kuvaparit: fy6-3-palaute, fy6-1-selitys-ja-kriteerit, fy6-10-mallin-oletukset (`-nyt`, `-uusi`), fy6-9-avoin-tehtava ja -puhelin (vain `-uusi`, uusi tehtävä).
+
+Avoimen tehtävän luvut on ajettu simulaatiossa ($R = 0{,}4\,\Omega$): $4{,}5\,\text{V}$: alusta $10\,\%$ $52\,\%$ ($0{,}5\,\text{h}$), alusta $90\,\%$ $97\,\%$ ($0{,}2\,\text{h}$), täynnä $0{,}3\,\text{h}$; $4{,}3\,\text{V}$: $49\,\%$ ($0{,}6\,\text{h}$), alusta $90\,\%$ $99{,}6\,\%$ ($0{,}7\,\text{h}$), täynnä $0{,}8\,\text{h}$.
+
+#### Suomi: palautteiden aloitukset
+
+Vain aloitus muuttui, muu palaute on ennallaan. Paikka: luku, aktiviteetti, vaihtoehto (v).
+
+| NYT | UUSI | Paikat |
+|---|---|---|
+| Mallin lukemat kumoavat tämän: | Mallissa käy toisin: | fy6-2 ennuste-1 v1, fy6-2 ennuste-1 v3, fy6-2 ennuste-1 v4, fy6-2 ennuste-2 v1, fy6-2 ennuste-2 v3, fy6-2 ennuste-2 v4, fy6-8 ennuste-1 v1, fy6-8 ennuste-2 v1, fy6-10 ennuste-1 v1, fy6-10 ennuste-2 v1, fy6-11 ennuste-1 v1, fy6-11 ennuste-1 v4 |
+| Mallin lukemat tukevat tätä: | Mallissa käy juuri näin: | fy6-2 ennuste-1 v2, fy6-2 ennuste-2 v2, fy6-8 ennuste-1 v2, fy6-8 ennuste-2 v3, fy6-10 ennuste-1 v2, fy6-10 ennuste-2 v3, fy6-11 ennuste-1 v2, fy6-11 ennuste-2 v1 |
+| Mallin arvot kumoavat tämän: | Mallissa käy toisin: | fy6-3 ennuste-1 v1, fy6-3 ennuste-2 v1, fy6-3 ennuste-2 v4, fy6-4 ennuste-1 v2, fy6-4 ennuste-1 v4, fy6-4 ennuste-2 v1, fy6-4 ennuste-2 v2, fy6-5 ennuste-1 v1, fy6-5 ennuste-2 v4, fy6-6 ennuste-1 v1, fy6-6 ennuste-2 v1, fy6-9 ennuste-1 v1, fy6-12 ennuste-1 v1, fy6-12 ennuste-2 v1, fy6-13 ennuste-1 v1 |
+| Mallin arvot tukevat tätä: | Mallissa käy juuri näin: | fy6-3 ennuste-1 v2, fy6-3 ennuste-2 v2, fy6-4 ennuste-1 v1, fy6-4 ennuste-2 v3, fy6-5 ennuste-1 v3, fy6-6 ennuste-1 v2, fy6-6 ennuste-2 v2, fy6-9 ennuste-1 v3, fy6-9 ennuste-2 v3, fy6-12 ennuste-1 v3, fy6-12 ennuste-2 v3, fy6-13 ennuste-1 v2, fy6-13 ennuste-2 v1, fy6-14 ennuste-1 v1, fy6-14 ennuste-2 v1 |
+| Mallin lukemat eivät tue tätä: | Mallissa käy toisin: | fy6-5 ennuste-2 v1 |
+| Mallin lukemat vahvistavat tämän: | Mallissa käy juuri näin: | fy6-5 ennuste-2 v2 |
+
+#### Suomi: muut tekstit
+
+| Paikka | NYT | UUSI |
+|---|---|---|
+| fy6-1 exp-2 question.prompt | Mitä kahden lampun mittaus osoittaa virrasta? | Mitä kahden lampun simulaation lukemat osoittavat virrasta? |
+| fy6-1 johtopaatos prompt | Selitä mittaustesi avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia, ja kerro, mikä virran suuruuteen vaikutti. | Selitä simulaation lukemien avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia, ja kerro, mikä virran suuruuteen vaikutti. |
+| fy6-1 johtopaatos criteria.0 | Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki joka mittauksessa yhtä suuri varaus, joten virta on sama lampun molemmin puolin. | Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki simulaation lukemissa joka kerta yhtä suuri varaus, joten virta on sama lampun molemmin puolin. |
+| fy6-1 johtopaatos criteria.2 | Vastaus laskee tai mainitsee virran $I = \tfrac{Q}{t}$ jostakin mittauksesta. | Vastaus laskee tai mainitsee virran $I = \tfrac{Q}{t}$ jostakin simulaation lukemasta. |
+| fy6-1 reflect prompt | Vertaa ennusteitasi mittauksiin. Muuttuiko käsityksesi siitä, mitä lampussa kuluu? Palaa myös alun taskulamppuun: mikä paristosta kuluu, kun lamppu palaa monta iltaa? | Vertaa ennusteitasi simulaation lukemiin. Muuttuiko käsityksesi siitä, mitä lampussa kuluu? Palaa myös alun taskulamppuun: mikä paristosta kuluu, kun lamppu palaa monta iltaa? |
+| fy6-1 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-5 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-6 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-8 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-9 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-9 avoin-1 title | (ei ollut) | Selittääkö malli puhelimen latauksen? |
+| fy6-9 avoin-1 prompt | (ei ollut) | Luvun alun puhelimessa varaustaso nousi $10\,\%$:sta noin $50\,\%$:iin puolessa tunnissa, mutta viimeiset kymmenen prosenttia kestivät lähes yhtä kauan.<br>a) Aseta laturin jännitteeksi $4{,}5\,\text{V}$ ja resistanssiksi $0{,}4\,\Omega$. Etsi simulaatiolla, kuinka kauan lataus $10\,\%$:sta noin $50\,\%$:iin kestää ja kuinka kauan $90\,\%$:sta täyteen. Kumpi alun väitteistä toteutuu mallissa?<br>b) Muuta vain laturin jännitettä niin, että viimeiset kymmenen prosenttia kestävät vähintään yhtä kauan kuin lataus $10\,\%$:sta $50\,\%$:iin. Selitä jännitelain avulla, miksi muutos vaikuttaa enemmän latauksen loppuun kuin alkuun.<br>c) Nimeä yksi asia, jossa malli eroaa oikeasta puhelimen laturista. Mitä mittaisit oikeasta puhelimesta, jotta voisit tarkistaa mallin? |
+| fy6-9 avoin-1 model | (ei ollut) | a) Kun varaustaso alussa on $10\,\%$, se on $0{,}5\,\text{h}$:n kuluttua $52\,\%$. Kun alku on $90\,\%$, varaustaso on $0{,}2\,\text{h}$:n kuluttua $97\,\%$, ja $0{,}3\,\text{h}$:n kohdalla kenno on täynnä. Ensimmäinen väite toteutuu, toinen ei: viimeiset kymmenen prosenttia kestävät noin $0{,}3\,\text{h}$ eli selvästi vähemmän kuin $0{,}5\,\text{h}$.<br>b) Esimerkiksi jännitteellä $4{,}3\,\text{V}$ lataus $10\,\%$:sta $50\,\%$:iin kestää hieman yli $0{,}6\,\text{h}$ ($0{,}6\,\text{h}$:n kohdalla $49\,\%$), ja viimeiset kymmenen prosenttia kestävät $0{,}7$–$0{,}8\,\text{h}$. Virta on $I = (U_\text{lat} - E) : (R + R_\text{s})$. Lopussa lähdejännite on lähellä $4{,}2\,\text{V}$:a, joten erotus $U_\text{lat} - E$ on pieni: $4{,}5\,\text{V}$:n laturilla se on täydessä kennossa $0{,}3\,\text{V}$ ja $4{,}3\,\text{V}$:n laturilla vain $0{,}1\,\text{V}$. Virta pienenee siis lopussa kolmasosaan. Alussa erotus on suuri, $1{,}02\,\text{V}$ tai $0{,}82\,\text{V}$, joten sama $0{,}2\,\text{V}$:n muutos vaikuttaa vähän.<br>c) Esimerkiksi: malli pitää laturin jännitteen vakiona koko ajan, mutta oikea laturi lataa ensin vakiovirralla ja vasta lopussa vakiojännitteellä. Mallin kennon lähdejännite kasvaa myös tasaisesti, oikean ei. Tarkistusta varten kirjaisin puhelimen varaustason esimerkiksi viiden minuutin välein ja piirtäisin sen ajan funktiona. Simulaation luvut ovat mallin arvoja, joten vasta mittaus kertoo, kuinka hyvin malli kuvaa puhelinta. |
+| fy6-9 avoin-1 kriteeri 1 | (ei ollut) | Luin molemmat latausajat simulaatiosta ja vertasin niitä alun väitteisiin. |
+| fy6-9 avoin-1 kriteeri 2 | (ei ollut) | Löysin jännitteen, jolla loppu kestää vähintään yhtä kauan. |
+| fy6-9 avoin-1 kriteeri 3 | (ei ollut) | Perustelin muutoksen erotuksella $U_\text{lat} - E$. |
+| fy6-9 avoin-1 kriteeri 4 | (ei ollut) | Nimesin mallin rajan ja mittauksen, jolla sen voi tarkistaa. |
+| fy6-10 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-10 simulaatio, Mallin oletukset | Pallot ovat pieniä verrattuna niiden etäisyyteen, joten mallissa ne ovat pistevarauksia ilmassa, ja niiden varaukset pysyvät paikallaan. Todellisissa palloissa varaus siirtyy lähellä toisiaan hieman pallojen pinnalla influenssin vuoksi, joten aivan lähekkäin voima poikkeaa mallin arvosta. Mallissa ei myöskään ole influenssia: kun toisen pallon varaus on nolla, voimaa ei ole, vaikka todellinen varaukseton metallipallo vetäytyisi varattua palloa kohti. Luvut ovat mallin laskemia arvoja, eivät mittauksia. | Pallot ovat pieniä verrattuna niiden etäisyyteen, joten mallissa ne ovat pistevarauksia ilmassa, ja niiden varaukset pysyvät paikallaan. Todellisissa palloissa varaus siirtyy lähellä toisiaan hieman pallojen pinnalla influenssin vuoksi, joten aivan lähekkäin voima poikkeaa mallin arvosta. Mallissa ei myöskään ole influenssia: kun toisen pallon varaus on nolla, voimaa ei ole, vaikka todellinen varaukseton metallipallo vetäytyisi varattua palloa kohti. Todellisesta näin pienestä pallosta varaus purkautuisi ilmaan jo noin $10\,\text{nC}$:n varauksella. Luvut ovat mallin laskemia arvoja, eivät mittauksia. |
+| fy6-11 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-12 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-13 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-14 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+
+#### Englanti: palautteiden aloitukset
+
+Vain aloitus muuttui, muu palaute on ennallaan. Paikka: luku, aktiviteetti, vaihtoehto (v).
+
+| NYT | UUSI | Paikat |
+|---|---|---|
+| The readings of the model refute this: | In the model something else happens: | fy6-2 ennuste-1 v1, fy6-2 ennuste-1 v3, fy6-2 ennuste-1 v4, fy6-2 ennuste-2 v1, fy6-2 ennuste-2 v3, fy6-2 ennuste-2 v4, fy6-8 ennuste-1 v1, fy6-8 ennuste-2 v1, fy6-11 ennuste-1 v1, fy6-11 ennuste-1 v4 |
+| The readings of the model support this: | In the model this is just what happens: | fy6-2 ennuste-1 v2, fy6-2 ennuste-2 v2, fy6-8 ennuste-1 v2, fy6-8 ennuste-2 v3, fy6-11 ennuste-1 v2, fy6-11 ennuste-2 v1 |
+| The model's values refute this: | In the model something else happens: | fy6-3 ennuste-1 v1, fy6-3 ennuste-2 v1, fy6-3 ennuste-2 v4, fy6-4 ennuste-1 v2, fy6-4 ennuste-1 v4, fy6-4 ennuste-2 v1, fy6-4 ennuste-2 v2 |
+| The model's values support this: | In the model this is just what happens: | fy6-3 ennuste-1 v2, fy6-3 ennuste-2 v2, fy6-4 ennuste-1 v1, fy6-4 ennuste-2 v3 |
+| The values of the model refute this: | In the model something else happens: | fy6-5 ennuste-1 v1, fy6-5 ennuste-2 v4, fy6-6 ennuste-1 v1, fy6-6 ennuste-2 v1, fy6-9 ennuste-1 v1, fy6-12 ennuste-1 v1, fy6-12 ennuste-2 v1 |
+| The values of the model support this: | In the model this is just what happens: | fy6-5 ennuste-1 v3, fy6-6 ennuste-1 v2, fy6-6 ennuste-2 v2, fy6-9 ennuste-1 v3, fy6-9 ennuste-2 v3, fy6-12 ennuste-1 v3, fy6-12 ennuste-2 v3, fy6-13 ennuste-1 v2, fy6-13 ennuste-2 v1, fy6-14 ennuste-1 v1, fy6-14 ennuste-2 v1 |
+| The readings of the model do not support this: | In the model something else happens: | fy6-5 ennuste-2 v1 |
+| The readings of the model confirm this: | In the model this is just what happens: | fy6-5 ennuste-2 v2 |
+| The model's readings disprove this: | In the model something else happens: | fy6-10 ennuste-1 v1, fy6-10 ennuste-2 v1 |
+| The model's readings support this: | In the model this is just what happens: | fy6-10 ennuste-1 v2, fy6-10 ennuste-2 v3 |
+| The values of the model contradict this: | In the model something else happens: | fy6-13 ennuste-1 v1 |
+
+#### Englanti: muut tekstit
+
+| Paikka | NYT | UUSI |
+|---|---|---|
+| fy6-1 exp-2 question.prompt | What does the two-lamp measurement show about the current? | What do the simulation readings with two lamps show about the current? |
+| fy6-1 johtopaatos prompt | Use your measurements to explain whether electric current is used up in a lamp. Use the words charge, electric current and energy, and tell what affected the size of the current. | Use the simulation readings to explain whether electric current is used up in a lamp. Use the words charge, electric current and energy, and tell what affected the size of the current. |
+| fy6-1 johtopaatos criteria.0 | The answer says that an equal charge passed through points $A$ and $B$ in every measurement, so the current is the same on both sides of the lamp. | The answer says that an equal charge passed through points $A$ and $B$ every time in the simulation readings, so the current is the same on both sides of the lamp. |
+| fy6-1 johtopaatos criteria.2 | The answer calculates or mentions the current $I = \tfrac{Q}{t}$ from some measurement. | The answer calculates or mentions the current $I = \tfrac{Q}{t}$ from one of the simulation readings. |
+| fy6-1 reflect prompt | Compare your predictions with the measurements. Did your idea of what is used up in the lamp change? Also return to the torch at the start: what is used up from the battery when the lamp is lit for many evenings? | Compare your predictions with the simulation readings. Did your idea of what is used up in the lamp change? Also return to the torch at the start: what is used up from the battery when the lamp is lit for many evenings? |
+| fy6-1 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-5 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-6 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-8 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-9 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-9 avoin-1 title | (ei ollut) | Does the model explain the charging of a phone? |
+| fy6-9 avoin-1 prompt | (ei ollut) | In the phone at the start of the chapter the charge level rose from $10\,\%$ to about $50\,\%$ in half an hour, but the last ten percent took almost as long.<br>a) Set the charger voltage to $4.5\,\text{V}$ and the resistance to $0.4\,\Omega$. Use the simulation to find how long charging takes from $10\,\%$ to about $50\,\%$ and how long from $90\,\%$ to full. Which of the two claims at the start holds in the model?<br>b) Change only the charger voltage so that the last ten percent take at least as long as charging from $10\,\%$ to $50\,\%$. Use the voltage law to explain why the change affects the end of charging more than the start.<br>c) Name one way in which the model differs from a real phone charger. What would you measure on a real phone to check the model? |
+| fy6-9 avoin-1 model | (ei ollut) | a) When the charge level at the start is $10\,\%$, it is $52\,\%$ after $0.5\,\text{h}$. When the start is $90\,\%$, the charge level is $97\,\%$ after $0.2\,\text{h}$, and at $0.3\,\text{h}$ the cell is full. The first claim holds and the second does not: the last ten percent take about $0.3\,\text{h}$, which is clearly less than $0.5\,\text{h}$.<br>b) For example, at $4.3\,\text{V}$ charging from $10\,\%$ to $50\,\%$ takes slightly over $0.6\,\text{h}$ ($49\,\%$ at $0.6\,\text{h}$), and the last ten percent take $0.7$–$0.8\,\text{h}$. The current is $I = (U_\text{ch} - E) : (R + R_\text{s})$. At the end the source voltage is close to $4.2\,\text{V}$, so the difference $U_\text{ch} - E$ is small: with a $4.5\,\text{V}$ charger it is $0.3\,\text{V}$ in a full cell, and with a $4.3\,\text{V}$ charger only $0.1\,\text{V}$. So the current at the end falls to a third. At the start the difference is large, $1.02\,\text{V}$ or $0.82\,\text{V}$, so the same change of $0.2\,\text{V}$ has little effect.<br>c) For example: the model keeps the charger voltage constant all the time, but a real charger first charges with a constant current and only at the end with a constant voltage. The source voltage of the cell in the model also grows steadily, which a real one does not. To check the model I would record the charge level of a phone, for example every five minutes, and plot it as a function of time. The numbers of the simulation are values of a model, so only a measurement tells how well the model describes the phone. |
+| fy6-9 avoin-1 kriteeri 1 | (ei ollut) | I read both charging times from the simulation and compared them with the claims at the start. |
+| fy6-9 avoin-1 kriteeri 2 | (ei ollut) | I found a voltage at which the end takes at least as long. |
+| fy6-9 avoin-1 kriteeri 3 | (ei ollut) | I justified the change with the difference $U_\text{ch} - E$. |
+| fy6-9 avoin-1 kriteeri 4 | (ei ollut) | I named a limit of the model and a measurement that can check it. |
+| fy6-10 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-10 simulaatio, Mallin oletukset | The spheres are small compared with their distance, so in the model they are point charges in air, and their charges stay in place. In real spheres the charge shifts slightly on the surface when they are close together because of induction, so at very short distances the force differs from the model's value. The model also has no induction: when the charge of one sphere is zero, there is no force, although a real uncharged metal sphere would move towards a charged one. The numbers are values calculated by the model, not measurements. | The spheres are small compared with their distance, so in the model they are point charges in air, and their charges stay in place. In real spheres the charge shifts slightly on the surface when they are close together because of induction, so at very short distances the force differs from the model's value. The model also has no induction: when the charge of one sphere is zero, there is no force, although a real uncharged metal sphere would move towards a charged one. A real sphere this small would already discharge into the air at a charge of about $10\,\text{nC}$. The numbers are values calculated by the model, not measurements. |
+| fy6-11 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-12 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-13 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+| fy6-14 johtopaatos, uusi kriteeri | (ei ollut) | The answer says that the numbers are values of a model and not measurements. |
+
+#### Selkosuomi: palautteiden aloitukset
+
+Vain aloitus muuttui, muu palaute on ennallaan. Paikka: luku, aktiviteetti, vaihtoehto (v).
+
+| NYT | UUSI | Paikat |
+|---|---|---|
+| Mallin lukemat kumoavat tämän: | Mallissa käy toisin: | fy6-2 ennuste-1 v1, fy6-2 ennuste-1 v3, fy6-2 ennuste-1 v4, fy6-2 ennuste-2 v1, fy6-2 ennuste-2 v3, fy6-2 ennuste-2 v4 |
+| Mallin lukemat tukevat tätä: | Mallissa käy juuri näin: | fy6-2 ennuste-1 v2, fy6-2 ennuste-2 v2 |
+| Mallin arvot kumoavat tämän. | Mallissa käy toisin. | fy6-3 ennuste-1 v1, fy6-3 ennuste-2 v1, fy6-3 ennuste-2 v4, fy6-6 ennuste-1 v1, fy6-6 ennuste-2 v1, fy6-13 ennuste-1 v1 |
+| Mallin arvot tukevat tätä. | Mallissa käy juuri näin. | fy6-3 ennuste-1 v2, fy6-3 ennuste-2 v2, fy6-4 ennuste-1 v1, fy6-5 ennuste-1 v3, fy6-6 ennuste-1 v2, fy6-6 ennuste-2 v2, fy6-13 ennuste-1 v2, fy6-13 ennuste-2 v1, fy6-14 ennuste-1 v1, fy6-14 ennuste-2 v1 |
+| Mallin arvot kumoavat tämän: | Mallissa käy toisin: | fy6-4 ennuste-1 v2, fy6-4 ennuste-1 v4, fy6-4 ennuste-2 v1, fy6-4 ennuste-2 v2 |
+| Mallin arvot tukevat tätä: | Mallissa käy juuri näin: | fy6-4 ennuste-2 v3, fy6-9 ennuste-1 v3, fy6-9 ennuste-2 v3, fy6-12 ennuste-1 v3, fy6-12 ennuste-2 v3 |
+| Mallin arvot osoittavat tämän vääräksi. | Mallissa käy toisin. | fy6-5 ennuste-1 v1, fy6-5 ennuste-2 v4 |
+| Mallin lukemat eivät tue tätä. | Mallissa käy toisin. | fy6-5 ennuste-2 v1 |
+| Mallin lukemat vahvistavat tämän. | Mallissa käy juuri näin. | fy6-5 ennuste-2 v2 |
+| Mallin lukemat osoittavat tämän vääräksi. | Mallissa käy toisin. | fy6-8 ennuste-1 v1, fy6-8 ennuste-2 v1 |
+| Mallin lukemat tukevat tätä. | Mallissa käy juuri näin. | fy6-8 ennuste-1 v2, fy6-8 ennuste-2 v3, fy6-10 ennuste-1 v2, fy6-10 ennuste-2 v3, fy6-11 ennuste-1 v2, fy6-11 ennuste-2 v1 |
+| Mallin lukemat kumoavat tämän. | Mallissa käy toisin. | fy6-10 ennuste-1 v1, fy6-10 ennuste-2 v1, fy6-11 ennuste-1 v1, fy6-11 ennuste-1 v4 |
+| Mallin arvot osoittavat tämän vääräksi: | Mallissa käy toisin: | fy6-12 ennuste-1 v1, fy6-12 ennuste-2 v1 |
+| Mallin arvot näyttävät, että näin ei käy: | Mallissa käy toisin: | fy6-9 ennuste-1 v1 |
+
+#### Selkosuomi: muut tekstit
+
+| Paikka | NYT | UUSI |
+|---|---|---|
+| fy6-1 exp-2 question.prompt | Mitä kahden lampun mittaus osoittaa virrasta? | Mitä kahden lampun simulaation lukemat osoittavat virrasta? |
+| fy6-1 johtopaatos prompt | Selitä mittaustesi avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia. Kerro myös, mikä vaikutti virran suuruuteen. | Selitä simulaation lukemien avulla, kuluuko sähkövirta lampussa. Käytä sanoja varaus, sähkövirta ja energia. Kerro myös, mikä vaikutti virran suuruuteen. |
+| fy6-1 johtopaatos criteria.0 | Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki joka mittauksessa yhtä suuri varaus. Siksi virta on sama lampun molemmin puolin. | Vastaus kertoo, että kohtien $A$ ja $B$ läpi kulki simulaation lukemissa joka kerta yhtä suuri varaus. Siksi virta on sama lampun molemmin puolin. |
+| fy6-1 johtopaatos criteria.2 | Vastaus laskee tai mainitsee virran $I = \tfrac{Q}{t}$ jostakin mittauksesta. | Vastaus laskee tai mainitsee virran $I = \tfrac{Q}{t}$ jostakin simulaation lukemasta. |
+| fy6-1 reflect prompt | Vertaa ennusteitasi mittauksiin. Muuttuiko käsityksesi siitä, mitä lampussa kuluu? Palaa myös alun taskulamppuun: mikä paristosta kuluu, kun lamppu palaa monta iltaa? | Vertaa ennusteitasi simulaation lukemiin. Muuttuiko käsityksesi siitä, mitä lampussa kuluu? Palaa myös alun taskulamppuun: mikä paristosta kuluu, kun lamppu palaa monta iltaa? |
+| fy6-1 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-5 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-6 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-8 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-9 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-9 avoin-1 title | (ei ollut) | Selittääkö malli puhelimen latauksen? |
+| fy6-9 avoin-1 prompt | (ei ollut) | Luvun alussa puhelimen varaustaso nousi puolessa tunnissa $10\,\%$:sta noin $50\,\%$:iin. Viimeiset kymmenen prosenttia kestivät kuitenkin lähes yhtä kauan.<br>a) Aseta laturin jännitteeksi $4{,}5\,\text{V}$ ja resistanssiksi $0{,}4\,\Omega$. Etsi simulaatiolla, kuinka kauan lataus kestää $10\,\%$:sta noin $50\,\%$:iin. Etsi myös, kuinka kauan se kestää $90\,\%$:sta täyteen. Kumpi alun väitteistä toteutuu mallissa?<br>b) Muuta vain laturin jännitettä. Säädä se niin, että viimeiset kymmenen prosenttia kestävät vähintään yhtä kauan kuin lataus $10\,\%$:sta $50\,\%$:iin. Selitä jännitelain avulla, miksi muutos vaikuttaa enemmän latauksen loppuun kuin alkuun.<br>c) Nimeä yksi asia, jossa malli eroaa oikeasta puhelimen laturista. Mitä mittaisit oikeasta puhelimesta, jotta voisit tarkistaa mallin? |
+| fy6-9 avoin-1 model | (ei ollut) | a) Kun varaustaso on alussa $10\,\%$, se on $0{,}5\,\text{h}$:n kuluttua $52\,\%$. Kun alku on $90\,\%$, varaustaso on $0{,}2\,\text{h}$:n kuluttua $97\,\%$. Kohdassa $0{,}3\,\text{h}$ kenno on täynnä. Ensimmäinen väite toteutuu, toinen ei. Viimeiset kymmenen prosenttia kestävät noin $0{,}3\,\text{h}$. Se on selvästi vähemmän kuin $0{,}5\,\text{h}$.<br>b) Esimerkiksi jännitteellä $4{,}3\,\text{V}$ lataus $10\,\%$:sta $50\,\%$:iin kestää vähän yli $0{,}6\,\text{h}$ (kohdassa $0{,}6\,\text{h}$ on $49\,\%$). Viimeiset kymmenen prosenttia kestävät $0{,}7$–$0{,}8\,\text{h}$. Virta on $I = (U_\text{lat} - E) : (R + R_\text{s})$. Lopussa lähdejännite on lähellä $4{,}2\,\text{V}$:a, joten erotus $U_\text{lat} - E$ on pieni. Täydessä kennossa se on $4{,}5\,\text{V}$:n laturilla $0{,}3\,\text{V}$ ja $4{,}3\,\text{V}$:n laturilla vain $0{,}1\,\text{V}$. Virta pienenee siis lopussa kolmasosaan. Alussa erotus on suuri, $1{,}02\,\text{V}$ tai $0{,}82\,\text{V}$. Siksi sama $0{,}2\,\text{V}$:n muutos vaikuttaa alussa vähän.<br>c) Esimerkiksi: malli pitää laturin jännitteen koko ajan vakiona. Oikea laturi lataa ensin vakiovirralla ja vasta lopussa vakiojännitteellä. Lisäksi mallin kennon lähdejännite kasvaa tasaisesti, mutta oikean kennon ei. Tarkistaisin mallin näin: kirjaisin puhelimen varaustason esimerkiksi viiden minuutin välein ja piirtäisin sen ajan funktiona. Simulaation luvut ovat mallin arvoja. Vasta mittaus kertoo, kuinka hyvin malli kuvaa puhelinta. |
+| fy6-9 avoin-1 kriteeri 1 | (ei ollut) | Luin molemmat latausajat simulaatiosta ja vertasin niitä alun väitteisiin. |
+| fy6-9 avoin-1 kriteeri 2 | (ei ollut) | Löysin jännitteen, jolla loppu kestää vähintään yhtä kauan. |
+| fy6-9 avoin-1 kriteeri 3 | (ei ollut) | Perustelin muutoksen erotuksella $U_\text{lat} - E$. |
+| fy6-9 avoin-1 kriteeri 4 | (ei ollut) | Nimesin mallin rajan ja mittauksen, jolla sen voi tarkistaa. |
+| fy6-10 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-10 simulaatio, Mallin oletukset | Pallot ovat pieniä verrattuna niiden etäisyyteen. Siksi ne ovat mallissa pistevarauksia ilmassa, ja niiden varaukset pysyvät paikallaan. Todellisissa palloissa varaus siirtyy lähellä toisiaan hieman pallojen pinnalla influenssin vuoksi. Siksi aivan lähekkäin voima poikkeaa mallin arvosta. Mallissa ei ole influenssia. Kun toisen pallon varaus on nolla, voimaa ei ole. Todellinen varaukseton metallipallo vetäytyisi kuitenkin varattua palloa kohti. Luvut ovat mallin laskemia arvoja, eivät mittauksia. | Pallot ovat pieniä verrattuna niiden etäisyyteen. Siksi ne ovat mallissa pistevarauksia ilmassa, ja niiden varaukset pysyvät paikallaan. Todellisissa palloissa varaus siirtyy lähellä toisiaan hieman pallojen pinnalla influenssin vuoksi. Siksi aivan lähekkäin voima poikkeaa mallin arvosta. Mallissa ei ole influenssia. Kun toisen pallon varaus on nolla, voimaa ei ole. Todellinen varaukseton metallipallo vetäytyisi kuitenkin varattua palloa kohti. Näin pienestä oikeasta pallosta varaus purkautuisi ilmaan jo noin $10\,\text{nC}$:n varauksella. Luvut ovat mallin laskemia arvoja, eivät mittauksia. |
+| fy6-11 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-12 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-13 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+| fy6-14 johtopaatos, uusi kriteeri | (ei ollut) | Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia. |
+
+### Ennalleen jätetyt ja huomiot
+
+- ”Teoria tukee”, ”Taulukon laskut tukevat”, ”Laskut tukevat” (fy6-7, -15, -16) eivät ole simulaation lukemia, joten niitä ei muutettu. Myös ”näyttävät päinvastaista” ja ”poikkeavat tästä” jäivät.
+- ”tukevat tätä” vaihdettiin samoin kuin ”vahvistavat”: päätös nimeää ”kumoavat/vahvistavat”, ja raportin P2-rivi mainitsee myös ”tukee”. Tämä on tulkinta.
+- ”mittaus” jäi, kun se tarkoittaa toimintoa tai painiketta (*Mittaa*, *Kirjaa mittaus*, mittauksen kesto).
+- fy6-3: käyrä lasketaan komponenttikohtaisesti (langalla mitkä tahansa kolme pistettä). Käyttöliittymän selite ”Vaalea käyrä on komponentin ominaiskäyrä” (`lang/`) ja laskennan selitys eivät kerro kolmen pisteen ehtoa (käyttöohje kertoo), eikä käyttöohje sano, että pisteet ovat lankakohtaisia. Niihin ei koskettu.
+- Simulaatioiden esikatselukuvat (`assets/shared/sim-esikatselu/fy6-3, 5, 6, 9–13.webp` ja `manifest.json`) otettiin uudelleen, koska `sim_esikatselu.py check` vaatii sen. Pohjahaarassa on lisäksi 12 muun kurssin vanhentunutta kuvaa; niihin ei koskettu.
+- Sisällön muutokset vanhentavat lukujen arvioinnit (inquiry.json muuttui).
+
+#### Käyttöohjeiden lisäykset (koordinaattorin tarkistus)
+
+Vain mainittu virke lisättiin; muu käyttöohje on ennallaan. NYT ja UUSI alkavat lisäystä edeltävästä virkkeestä.
+
+| Paikka | NYT | UUSI |
+|---|---|---|
+| fy6-3 simulaatio, Käyttöohje (Suomi) | *Tyhjennä kuvaaja* poistaa ne. | *Tyhjennä kuvaaja* poistaa ne. Käyrä tulee näkyviin, kun olet merkinnyt kolme pistettä. |
+| fy6-3 simulaatio, Käyttöohje (Selkosuomi) | *Tyhjennä kuvaaja* poistaa ne. | *Tyhjennä kuvaaja* poistaa ne. Käyrä tulee näkyviin, kun olet merkinnyt kolme pistettä. |
+| fy6-3 simulaatio, Käyttöohje (Englanti) | *Clear graph* removes them. | *Clear graph* removes them. The curve appears when you have marked three points. |
+| fy6-10 simulaatio, Käyttöohje (Suomi) | hyvin pitkä nuoli on katkaistu. | hyvin pitkä nuoli on katkaistu. Hyvin pieni voima piirretään lyhimmän nuolen pituisena. |
+| fy6-10 simulaatio, Käyttöohje (Selkosuomi) | Hyvin pitkä nuoli on katkaistu. | Hyvin pitkä nuoli on katkaistu. Hyvin pieni voima piirretään lyhimmän nuolen pituisena. |
+| fy6-10 simulaatio, Käyttöohje (Englanti) | a very long arrow is cut short. | a very long arrow is cut short. A very small force is drawn at the length of the shortest arrow. |
+
+## Englanninkielisten palautteiden aloitukset (koordinaattorin yhtenäistys)
+
+NYT "In the model something else happens:" → UUSI "In the model, something different happens:"; NYT "In the model this is just what happens:" → UUSI "This is exactly what happens in the model:". Lauseiden jatko ennallaan; suomi ja selkosuomi ennallaan.
+
+## Jäljellä olevat kehitystarpeet (fy6-12, ei muutosta nyt; koordinaattori 2026-12-25)
+- Energiapylväät skaalataan jännitteen U mukaan: pylvään korkeus ei muutu jännitettä vaihdettaessa, vaikka luku muuttuu.
+- Kenttäviivojen määrä ei riipu kentänvoimakkuudesta E.

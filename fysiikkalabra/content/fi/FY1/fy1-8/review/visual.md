@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c38ab2b621a84d36
+CONTENT-HASH: 6af944847e3f3efd
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: c38ab2b621a84d36
 - none
 
 ## Checked
-- batch delta review: fig-1…5-390, fig-row-1280; the reworded model answer judged from the diff (it sits behind a locked button).
+- batch delta review: contact-1 sheet and own 390 px render of the changed Järkevyys step (laskimen arvoja): natural, calculation aligned, nothing clipped.

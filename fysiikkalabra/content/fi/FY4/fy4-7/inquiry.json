@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Rullalautailija ajaa tasaista maata ja nousee suoraa ramppia ylös, kunnes hän pysähtyy hetkeksi ja lähtee takaisin alas. Kitka ja ilmanvastus ovat pieniä. Kun hänen nopeutensa rampin juurella on $3{,}0\\,\\text{m/s}$, hän nousee noin $0{,}46\\,\\text{m}$:n korkeudelle. Kun nopeus on kaksinkertainen, $6{,}0\\,\\text{m/s}$, hän nousee noin $1{,}8\\,\\text{m}$:n korkeudelle eli neljä kertaa korkeammalle.",
+      "text": "Rullalautailija ajaa tasaista maata ja nousee suoraa ramppia ylös, kunnes hän pysähtyy hetkeksi ja lähtee takaisin alas. Kitka ja ilmanvastus ovat pieniä. Kun hänen nopeutensa rampin juurella kaksinkertaistuu arvosta $3{,}0\\,\\text{m/s}$ arvoon $6{,}0\\,\\text{m/s}$, hän nousee neljä kertaa korkeammalle.",
       "question": "Mikä lautailijan liikkeessä kasvaa niin paljon, että kaksinkertainen nopeus riittää nelinkertaiseen nousuun?"
     },
     {
@@ -68,7 +68,7 @@
         {
           "text": "Yhdeksän kertaa korkeammalle, koska nousukorkeus kasvaa nopeuden neliössä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: nopeuksilla $1{,}0$, $2{,}0$ ja $3{,}0\\,\\text{m/s}$ kärry nousee korkeuksille $0{,}051\\,\\text{m}$, $0{,}20\\,\\text{m}$ ja $0{,}46\\,\\text{m}$, eli suhteessa $1 : 4 : 9$. Nousuun tarvittava energia ja siis liike-energia kasvaa nopeuden neliössä."
+          "feedback": "Mallissa käy juuri näin: nopeuksilla $1{,}0$, $2{,}0$ ja $3{,}0\\,\\text{m/s}$ kärry nousee korkeuksille $0{,}051\\,\\text{m}$, $0{,}20\\,\\text{m}$ ja $0{,}46\\,\\text{m}$, eli suhteessa $1 : 4 : 9$. Nousuun tarvittava energia ja siis liike-energia kasvaa nopeuden neliössä."
         },
         {
           "text": "Alle kolme kertaa korkeammalle, koska ramppi hidastaa nopeaa kärryä voimakkaammin.",
@@ -99,7 +99,7 @@
         {
           "text": "Yhtä korkealle kummassakin, ja se palaa juurelle samalla nopeudella kuin lähti.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kärry nousee kummassakin rampissa korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$. Painovoiman potentiaalienergia riippuu vain korkeudesta, ja painovoima palauttaa energian kokonaan liike-energiaksi."
+          "feedback": "Mallissa käy juuri näin: kärry nousee kummassakin rampissa korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$. Painovoiman potentiaalienergia riippuu vain korkeudesta, ja painovoima palauttaa energian kokonaan liike-energiaksi."
         },
         {
           "text": "Yhtä korkealle kummassakin, mutta jyrkästä rampista se palaa nopeammin.",
@@ -112,9 +112,9 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Kärry lähtee rampin juurelta ylös valitulla nopeudella, pysähtyy hetkeksi ja palaa. Pylväät näyttävät sen liike-energian, potentiaalienergian ja mekaanisen energian.",
-      "howto": "Valitse alkunopeus $v_0$, kärryn massa, rampin jyrkkyys ja kitka. Paina *Käynnistä*, ja anna kärryn nousta ja palata rampin juurelle; ajo päättyy siihen. Sininen nuoli on kärryn nopeus, ja katkoviiva merkitsee korkeimman kohdan $h_\\text{max}$. Oikealla (puhelimessa alla) oranssi pylväs on liike-energia $E_\\text{k}$, vihreä potentiaalienergia $E_\\text{p}$ ja harmaa niiden summa eli mekaaninen energia $E_\\text{mek}$. Pylväillä on kiinteä asteikko, joten eri ajojen pylväitä voi verrata keskenään. *Nopeus*-valinta muuttaa vain animaation tahtia.",
+      "howto": "Valitse alkunopeus $v_0$, kärryn massa, rampin jyrkkyys ja kitka. Paina *Käynnistä*, ja anna kärryn nousta ja palata rampin juurelle; ajo päättyy siihen. Sininen nuoli on kärryn nopeus, ja katkoviiva merkitsee korkeimman kohdan $h_\\text{max}$. Rampin yläpuolella (puhelimessa alla) oranssi pylväs on liike-energia $E_\\text{k}$, vihreä potentiaalienergia $E_\\text{p}$ ja harmaa niiden summa eli mekaaninen energia $E_\\text{mek}$. Pylväillä on kiinteä asteikko, joten eri ajojen pylväitä voi verrata keskenään. *Nopeus*-valinta muuttaa vain animaation tahtia: *nopea* on todellinen tahti, ja *normaali* on puolet hitaampi.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja, eivät mittauksia. Kärry on pistemäinen, ja ramppi on suora: loivan rampin kaltevuuskulma on $25^\\circ$ ja jyrkän $50^\\circ$. Nollataso on rampin juuri ($h = 0$), ja $g = 9{,}81\\,\\text{m/s}^2$. Ilmanvastusta ei ole. Kun kitka on valittu, liikettä vastustaa kitkavoima, jonka kitkakerroin on $\\mu = 0{,}10$; muuten kitkaa ei ole.",
-      "calc": "Rampilla kärryn kiihtyvyys on ylös noustessa $g(\\sin\\alpha + \\mu\\cos\\alpha)$ ja alas tullessa $g(\\sin\\alpha - \\mu\\cos\\alpha)$ rampin suuntaan alaspäin. Korkeus on $h = s\\sin\\alpha$, missä $s$ on kuljettu matka rampin pintaa pitkin. Energiat lasketaan joka hetki: $E_\\text{k} = \\tfrac{1}{2}\\,m v^2$, $E_\\text{p} = m g h$ ja $E_\\text{mek} = E_\\text{k} + E_\\text{p}$. $h_\\text{max}$ on korkein kohta ja $v_\\text{paluu}$ nopeus, kun kärry on palannut rampin juurelle."
+      "calc": "Rampilla kärryn kiihtyvyys on ylös noustessa $g(\\sin\\alpha + \\mu\\cos\\alpha)$ ja alas tullessa $g(\\sin\\alpha - \\mu\\cos\\alpha)$ rampin suuntaan alaspäin. Korkeus on $h = s\\sin\\alpha$, missä $s$ on kärryn etäisyys rampin juuresta rampin pintaa pitkin. Energiat lasketaan joka hetki: $E_\\text{k} = \\tfrac{1}{2}\\,m v^2$, $E_\\text{p} = m g h$ ja $E_\\text{mek} = E_\\text{k} + E_\\text{p}$. $h_\\text{max}$ on korkein kohta ja $v_\\text{paluu}$ nopeus, kun kärry on palannut rampin juurelle."
     },
     {
       "id": "exp-1",
@@ -400,7 +400,7 @@
         "exp-2",
         "exp-3"
       ],
-      "prompt": "Kirjoita johtopäätös kokeista 1–3: miten nousukorkeus ja liike-energia riippuvat nopeudesta, mitä rampin jyrkkyys muutti ja mitä kitka muutti?",
+      "prompt": "Kirjoita johtopäätös kokeista 1–3: miten nousukorkeus ja liike-energia riippuvat nopeudesta, mitä rampin jyrkkyys muutti ja mitä kitka muutti? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Kerron, että kolminkertaisella nopeudella kärry nousi yhdeksän kertaa korkeammalle, eli nousukorkeus ja liike-energia kasvavat nopeuden neliössä.",
         "Kerron, että loivassa ja jyrkässä rampissa nousukorkeus ja paluunopeus olivat samat, joten painovoiman potentiaalienergia riippuu vain korkeudesta.",

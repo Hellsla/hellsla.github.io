@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "When a gas expands it does work $W = p\\,\\Delta V$, which shows up as an area in the $(V, p)$ graph. A piston engine that repeats its motion can turn heat into work only by giving up part of the heat to something colder. This limits the efficiency $\\eta = W/Q_1$ and makes combined heat and power production and heat pumps worthwhile.",
+  "contribution": "When a gas expands it does work $W_\\text{g} = p\\,\\Delta V$, which shows up as an area in the $(V, p)$ graph. A piston engine that repeats its motion can turn heat into work only by giving up part of the heat to something colder. This limits the efficiency $\\eta = W/Q_1$ and makes combined heat and power production and heat pumps worthwhile.",
   "learn": [
     "calculate the work done by an expanding gas and interpret it as an area in the pressure–volume graph.",
     "explain why a heat engine turns heat into work only by releasing part of it to something colder.",
@@ -51,7 +51,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Prediction 1: work done by a gas",
-      "prompt": "A gas in a cylinder is heated. Weights keep the pressure at $200\\,\\text{kPa}$, and the volume of the gas grows from $1.0\\,\\text{l}$ to $2.5\\,\\text{l}$. How much work $W$ does the gas do when it lifts the piston? ($1\\,\\text{l} = 0.001\\,\\text{m}^3$)",
+      "prompt": "A gas in a cylinder is heated. Weights keep the pressure at $200\\,\\text{kPa}$, and the volume of the gas grows from $1.0\\,\\text{l}$ to $2.5\\,\\text{l}$. How much work $W_\\text{g}$ does the gas do when it lifts the piston? ($1\\,\\text{l} = 0.001\\,\\text{m}^3$)",
       "justify": true,
       "reveal": {
         "after": "exp-1",
@@ -59,21 +59,21 @@
       },
       "choices": [
         {
-          "text": "$W = 200\\,\\text{J}$, because the work is determined by the pressure, which stays at $200\\,\\text{kPa}$.",
-          "feedback": "In the experiment the pressure is $200\\,\\text{kPa}$ on every row, but in the model $W$ grows with the change in volume: $\\Delta V = 1.00\\,\\text{l}$ gives $200\\,\\text{J}$ and $\\Delta V = 1.50\\,\\text{l}$ gives $300\\,\\text{J}$. Pressure alone does no work; the piston does work only when it moves."
+          "text": "$W_\\text{g} = 200\\,\\text{J}$, because the work is determined by the pressure, which stays at $200\\,\\text{kPa}$.",
+          "feedback": "In the experiment the pressure is $200\\,\\text{kPa}$ on every row, but in the model $W_\\text{g}$ grows with the change in volume: $\\Delta V = 1.00\\,\\text{l}$ gives $200\\,\\text{J}$ and $\\Delta V = 1.50\\,\\text{l}$ gives $300\\,\\text{J}$. Pressure alone does no work; the gas does work only when the piston moves."
         },
         {
-          "text": "$W = 300\\,\\text{J}$",
+          "text": "$W_\\text{g} = 300\\,\\text{J}$",
           "correct": true,
-          "feedback": "The values of the model support this: when the quantity of heat $Q = 750\\,\\text{J}$ takes the volume from $1.0\\,\\textsf{l}$ to $2.5\\,\\textsf{l}$, the model gives $W = 300\\,\\text{J}$. The orange rectangle in the $(V, p)$ graph is $200\\,\\text{kPa}$ high and $1.5\\,\\textsf{l}$ wide: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0.0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
+          "feedback": "This is exactly what happens in the model: when the quantity of heat $Q = 750\\,\\text{J}$ takes the volume from $1.0\\,\\textsf{l}$ to $2.5\\,\\textsf{l}$, the model gives $W_\\text{g} = 300\\,\\text{J}$. The orange rectangle in the $(V, p)$ graph is $200\\,\\text{kPa}$ high and $1.5\\,\\textsf{l}$ wide: $$\\begin{aligned} &200\\,000\\,\\text{Pa} \\cdot 0.0015\\,\\text{m}^3 \\\\ &= 300\\,\\text{J} \\end{aligned}$$."
         },
         {
-          "text": "$W = 500\\,\\text{J}$",
-          "feedback": "This is the pressure times the final volume $2.5\\,\\textsf{l}$. In the experiment the orange rectangle in the $(V, p)$ graph starts at $1.0\\,\\textsf{l}$, because work is done only during the expansion. Its width is $\\Delta V = 1.5\\,\\text{l}$, and the model gives $W = 300\\,\\text{J}$."
+          "text": "$W_\\text{g} = 500\\,\\text{J}$",
+          "feedback": "This is the pressure times the final volume $2.5\\,\\textsf{l}$. In the experiment the orange rectangle in the $(V, p)$ graph starts at $1.0\\,\\textsf{l}$, because work is done only during the expansion. Its width is $\\Delta V = 1.5\\,\\text{l}$, and the model gives $W_\\text{g} = 300\\,\\text{J}$."
         },
         {
-          "text": "$W = 300\\,000\\,\\text{J}$",
-          "feedback": "Here the pascals have been multiplied by litres. In the experiment the model gives $W = 300\\,\\text{J}$ for an expansion of $1.5\\,\\textsf{l}$: the volume must be converted to cubic metres, $1.5\\,\\text{l} = 0.0015\\,\\text{m}^3$."
+          "text": "$W_\\text{g} = 300\\,000\\,\\text{J}$",
+          "feedback": "Here the pascals have been multiplied by litres. In the experiment the model gives $W_\\text{g} = 300\\,\\text{J}$ for an expansion of $1.5\\,\\textsf{l}$: the volume must be converted to cubic metres, $1.5\\,\\text{l} = 0.0015\\,\\text{m}^3$."
         }
       ]
     },
@@ -84,7 +84,7 @@
       "text": "In the simulation a gas is heated in a cylinder whose piston is pressed down by two weights; the pressure of the gas is $200\\,\\text{kPa}$.",
       "howto": "Choose the heat $Q$ and press *Heat*: the piston rises, and the work done by the gas fills in the $(V, p)$ graph. Then press *Return the piston*. With the choice *at the same pressure* the weights push the piston back; with the choice *cool first* the gas first cools to the pressure $p_2$ (slider). *Speed* changes only the pace, not the results. The orange area is the work $p\\,\\Delta V$ done by the gas, and the blue area is the work done on the gas; in the bars the same colour means the same energy.",
       "model": "The readings are values of the model: the cylinder contains a monatomic ideal gas. The piston is frictionless and weightless, and there is no air above it, so the pressure is caused by the weights: $200\\,\\text{kPa}$ with two weights, and the lower weight alone gives the pressure $p_2$. The hot plate is always hotter than the gas and the cold water colder. No heat escapes elsewhere. The initial volume is $V_1 = 1.00\\,\\text{l}$.",
-      "calc": "The change in internal energy is $\\Delta U = \\tfrac{3}{2}nR\\Delta T = \\tfrac{3}{2}\\Delta(pV)$. At constant pressure $p_1$ the work done by the gas is $p_1\\Delta V$, so the work done on the gas is $W = -p_1\\Delta V$ and from the first law $$\\begin{aligned} Q &= \\Delta U - W \\\\ &= \\Delta U + p_1\\Delta V \\\\ &= \\tfrac{5}{2}p_1\\Delta V \\end{aligned}$$, so $\\Delta V = \\dfrac{2Q}{5p_1}$. In the option *cool first* the upper weight is moved up onto a shelf and a new one is taken from below; when the piston is locked, the volume does not change. The net work of the cycle $W = (p_1 - p_2)\\Delta V$ is the energy used to lift the weight, and $Q_1 - Q_2 = W$. The efficiency is $\\eta = \\dfrac{W}{Q_1}$."
+      "calc": "The change in internal energy is $\\Delta U = \\tfrac{3}{2}nR\\Delta T = \\tfrac{3}{2}\\Delta(pV)$. At constant pressure $p_1$ the work done by the gas is $W_\\text{g} = p_1\\Delta V$, so the work done on the gas is $W = -W_\\text{g}$ and from the first law $$\\begin{aligned} Q &= \\Delta U - W \\\\ &= \\Delta U + p_1\\Delta V \\\\ &= \\tfrac{5}{2}p_1\\Delta V \\end{aligned}$$, so $\\Delta V = \\dfrac{2Q}{5p_1}$. In the option *cool first* the upper weight is moved up onto a shelf and a new one is taken from below; when the piston is locked, the volume does not change. The net work of the cycle $W = (p_1 - p_2)\\Delta V$ is the energy used to lift the weight, and $Q_1 - Q_2 = W$. The efficiency is $\\eta = \\dfrac{W}{Q_1}$."
     },
     {
       "id": "exp-1",
@@ -123,7 +123,7 @@
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "From the change in volume on the row $Q = 1000\\,\\text{J}$, calculate the work done by the gas $W = p\\,\\Delta V$ when $p = 200\\,\\text{kPa}$. Give the answer in joules.",
+        "prompt": "From the change in volume on the row $Q = 1000\\,\\text{J}$, calculate the work done by the gas $W_\\text{g} = p\\,\\Delta V$ when $p = 200\\,\\text{kPa}$. Give the answer in joules.",
         "answer": 400,
         "unit": "J",
         "tolerance": 0.02,
@@ -146,7 +146,7 @@
             "feedback": "This is the whole quantity of heat $Q$. The gas warms up, so part of the heat stays as its internal energy. The work is only $p\\,\\Delta V$."
           }
         ],
-        "solution": "**Given:** the measurement row with $Q = 1000\\,\\text{J}$ and constant pressure, $p = 200\\,\\text{kPa}$; from the table the change in volume $\\Delta V = 2.00\\,\\textsf{l}$\n\n**Find:** the work done by the gas $W$ in joules\n\n**Principle:** The pressure stays constant because the weights do not change, so the force of the gas on the piston is the same throughout the expansion. Then the work is the pressure times the change in volume, that is, the area of the rectangle in the $(V, p)$ graph.\n\n**Formula:** $W = p\\,\\Delta V$\n\n**Conversions:** $200\\,\\text{kPa} = 200\\,000\\,\\text{Pa}$ and $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$, so $2.00\\,\\textsf{l} = 0.00200\\,\\text{m}^3$. Then $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Substitution:** $W = 200\\,000\\,\\text{Pa} \\cdot 0.00200\\,\\text{m}^3 = 400\\,\\text{J}$\n\n**Answer:** $400\\,\\text{J}$, three significant figures. The limiting value is the change in volume $2.00\\,\\textsf{l}$ (three figures); the pressure $200\\,\\text{kPa}$ is a setting of the simulation that is not measured, so it does not limit the precision.\n\n**Reasonableness:** Estimate: $$\\begin{aligned} &200\\,\\text{kPa} \\cdot 2\\,\\textsf{l} \\\\ &= 2 \\cdot 10^5\\,\\text{Pa} \\cdot 2 \\cdot 10^{-3}\\,\\text{m}^3 \\\\ &= 400\\,\\text{J} \\end{aligned}$$. The work is smaller than the whole quantity of heat $Q = 1000\\,\\text{J}$, as it should be, because part of the heat stays as internal energy: on the row $\\Delta U = 600\\,\\text{J}$ and $\\Delta U + p\\,\\Delta V = 1000\\,\\text{J} = Q$. For the monatomic gas of the model, $\\tfrac{2}{5}$ of the heat always goes into work at constant pressure."
+        "solution": "**Given:** the simulation readings in the row with $Q = 1000\\,\\text{J}$ and constant pressure, $p = 200\\,\\text{kPa}$; from the table the change in volume $\\Delta V = 2.00\\,\\textsf{l}$\n\n**Find:** the work done by the gas $W_\\text{g}$ in joules\n\n**Principle:** The pressure stays constant because the weights do not change, so the force of the gas on the piston is the same throughout the expansion. Then the work is the pressure times the change in volume, that is, the area of the rectangle in the $(V, p)$ graph.\n\n**Formula:** $W_\\text{g} = p\\,\\Delta V$\n\n**Conversions:** $200\\,\\text{kPa} = 200\\,000\\,\\text{Pa}$ and $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$, so $2.00\\,\\textsf{l} = 0.00200\\,\\text{m}^3$. Then $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Substitution:** $W_\\text{g} = 200\\,000\\,\\text{Pa} \\cdot 0.00200\\,\\text{m}^3 = 400\\,\\text{J}$\n\n**Answer:** $400\\,\\text{J}$, three significant figures. The limiting value is the change in volume $2.00\\,\\textsf{l}$ (three figures); the pressure $200\\,\\text{kPa}$ is a setting of the simulation that is not measured, so it does not limit the precision.\n\n**Reasonableness:** Estimate: $$\\begin{aligned} &200\\,\\text{kPa} \\cdot 2\\,\\textsf{l} \\\\ &= 2 \\cdot 10^5\\,\\text{Pa} \\cdot 2 \\cdot 10^{-3}\\,\\text{m}^3 \\\\ &= 400\\,\\text{J} \\end{aligned}$$. The work is smaller than the whole quantity of heat $Q = 1000\\,\\text{J}$, as it should be, because part of the heat stays as internal energy: on the row $\\Delta U = 600\\,\\text{J}$ and $\\Delta U + p\\,\\Delta V = 1000\\,\\text{J} = Q$. For the monatomic gas of the model, $\\tfrac{2}{5}$ of the heat always goes into work at constant pressure."
       }
     },
     {
@@ -164,12 +164,12 @@
       "choices": [
         {
           "text": "Aino: Yes. If the piston is pressed straight back down at the same pressure, the heat that went into internal energy comes back and the work of the gas is saved.",
-          "feedback": "Return method A in the experiment refutes this: the net work is $W = 0$. The weights press the piston down at the same pressure, so returning it takes the same $200\\,\\text{J}$ of work that the gas did when it rose, and the gas gives up all the heat $Q_2 = 500\\,\\text{J}$ to the cold water."
+          "feedback": "In the model, something different happens: with return method A the net work is $W = 0$. The weights press the piston down at the same pressure, so returning it takes the same $200\\,\\text{J}$ of work that the gas did when it rose, and the gas gives up all the heat $Q_2 = 500\\,\\text{J}$ to the cold water."
         },
         {
           "text": "Bea: No. To bring the piston down with less work than it took to raise it, the gas must first be cooled, and in cooling part of the heat is transferred to something colder.",
           "correct": true,
-          "feedback": "The values of the model in the experiment support this: return method B gives a net work $W = 100\\,\\text{J}$, but of the heat $Q_1 = 650\\,\\text{J}$ received from the hot plate, $Q_2 = 550\\,\\text{J}$ goes to the cold water. In neither return method is $Q_2$ zero."
+          "feedback": "This is exactly what happens in the model: return method B gives a net work $W = 100\\,\\text{J}$, but of the heat $Q_1 = 650\\,\\text{J}$ received from the hot plate, $Q_2 = 550\\,\\text{J}$ goes to the cold water. In neither return method is $Q_2$ zero."
         },
         {
           "text": "Cem: Yes, as long as friction is removed. Heat is wasted only because of friction.",
@@ -246,6 +246,20 @@
       }
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "How can the efficiency be improved?",
+      "prompt": "Choose *cool first* and $Q = 500\\,\\text{J}$. Run the cycle when $p_2$ is $160\\,\\text{kPa}$, $100\\,\\text{kPa}$ and $40\\,\\text{kPa}$, and record $Q_1$, $Q_2$, $W$ and $\\eta$. How does the efficiency depend on the pressure $p_2$? How cold is the gas at the bottom ($V = 1.0\\,\\textsf{l}$) at the pressure $40\\,\\text{kPa}$, if its temperature in the initial state is $300\\,\\text{K}$? What is unrealistic in the model?",
+      "model": "$p_2 = 160\\,\\text{kPa}$: $Q_1 = 560\\,\\text{J}$, $Q_2 = 520\\,\\text{J}$, $W = 40\\,\\text{J}$, $\\eta = 7\\,\\%$. $p_2 = 100\\,\\text{kPa}$: $650\\,\\text{J}$, $550\\,\\text{J}$, $100\\,\\text{J}$ and $15\\,\\%$. $p_2 = 40\\,\\text{kPa}$: $740\\,\\text{J}$, $580\\,\\text{J}$, $160\\,\\text{J}$ and $22\\,\\%$. The smaller $p_2$ is, the less work it takes to return the piston and the greater the efficiency. Some heat still always goes into the cold water. At the same volume the pressure is proportional to the temperature in kelvins, so $T = 300\\,\\text{K} \\cdot 40/200 = 60\\,\\text{K}$. Water is not a liquid at such a low temperature, so the efficiency $22\\,\\%$ cannot be reached in this cycle by cooling with water. The efficiency is limited by how cold the available cooling is.",
+      "criteria": [
+        "I recorded $Q_1$, $Q_2$, $W$ and $\\eta$ for the three pressures.",
+        "I used the readings to show that the efficiency increases as $p_2$ decreases.",
+        "I calculated the temperature of the gas at the bottom and named the unrealistic point."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -255,7 +269,7 @@
         "exp-2"
       ],
       "prompt": "Use your own tables. Write briefly: (1) how the heat $Q$ of experiment 1 was divided, (2) which return method gave net work and why, and (3) whether a machine can turn all the heat it receives from the hot plate into work.",
-      "model": "In experiment 1 only part of the heat became work: for example, on the row $Q = 1000\\,\\text{J}$ the volume grew by $2.0\\,\\text{l}$, so the gas did the work $p\\,\\Delta V = 400\\,\\text{J}$, and the remaining $600\\,\\text{J}$ stayed as internal energy ($\\Delta U$). In experiment 2, method A returned the piston at the same pressure: the net work was $W = 0$, and all the heat went to the cold water. Method B cooled the gas first, so the piston came down at a lower pressure and the net work was $100\\,\\text{J}$; even then $Q_2 = 550\\,\\text{J}$ of the heat $Q_1 = 650\\,\\text{J}$ was transferred to the cold water, so $\\eta = 100/650 \\approx 15\\,\\%$. So a machine that works repeatedly cannot turn all the heat into work, even though energy is conserved: $Q_1 = W + Q_2$. The numbers are values of the simulation model; the model is frictionless, so the efficiency of a real machine is lower.",
+      "model": "In experiment 1 only part of the heat became work: for example, on the row $Q = 1000\\,\\text{J}$ the volume grew by $2.0\\,\\text{l}$, so the gas did the work $W_\\text{g} = p\\,\\Delta V = 400\\,\\text{J}$, and the remaining $600\\,\\text{J}$ stayed as internal energy ($\\Delta U$). In experiment 2, method A returned the piston at the same pressure: the net work was $W = 0$, and all the heat went to the cold water. Method B cooled the gas first, so the piston came down at a lower pressure and the net work was $100\\,\\text{J}$; even then $Q_2 = 550\\,\\text{J}$ of the heat $Q_1 = 650\\,\\text{J}$ was transferred to the cold water, so $\\eta = 100/650 \\approx 15\\,\\%$. So a machine that works repeatedly cannot turn all the heat into work, even though energy is conserved: $Q_1 = W + Q_2$. The numbers are values of the simulation model. The model is frictionless, so the efficiency of a similar real cycle would be lower. A different kind of cycle can have a higher efficiency: in a condensing power station it is about $40\\,\\%$.",
       "criteria": [
         "I used my own readings (e.g. $\\Delta V$, $Q_1$, $Q_2$, $W$).",
         "I said that only part of the heat becomes work and the rest is internal energy or is transferred to something cold.",
@@ -277,7 +291,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Go back to your predictions",
-      "prompt": "Compare your predictions with the values of the model in the experiments and with the formulas $W = p\\,\\Delta V$, $W = Q_1 - Q_2$ and $\\eta = W/Q_1$. Then return to the opening question: where does the part of the fuel's energy that does not become electricity go, why can even better technology not turn all of it into electricity, and how can it still be put to use?",
+      "prompt": "Compare your predictions with the values of the model in the experiments and with the formulas $W_\\text{g} = p\\,\\Delta V$, $W = Q_1 - Q_2$ and $\\eta = W/Q_1$. Then return to the opening question: where does the part of the fuel's energy that does not become electricity go, why can even better technology not turn all of it into electricity, and how can it still be put to use?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -320,7 +334,7 @@
       "stage": "sovella",
       "type": "interpret",
       "title": "Design the energy production of a city",
-      "text": "A city needs $300\\,\\text{MW}$ of electricity and $500\\,\\text{MW}$ of district heating. Compare three options by how much fuel power each one needs. Assumptions:\n\n- **Condensing power plant:** electricity is $40\\,\\%$ of the fuel power.\n- **Electric heating:** $1\\,\\text{MW}$ of electricity gives $1\\,\\text{MW}$ of heat.\n- **Combined heat and power plant:** electricity is $45\\,\\%$ and district heat $40\\,\\%$ of the fuel power.\n- **Heat pump:** coefficient of performance 3.0.\n\nThe options:\n\n1. **Condensing power plant and electric heating.** The condensing power plant produces all the electricity, including that used for heating.\n2. **Combined heat and power.** The combined heat and power plant produces all the district heating, and at the same time more electricity is produced than the city needs.\n3. **Combined heat and power and a heat pump.** Part of the plant's electricity is used in a heat pump, which takes heat from purified waste water. The plant is sized so that the city gets exactly the electricity and heat it needs.\n\nThe assumption for the combined heat and power plant corresponds to a plant that burns natural gas; in a plant that burns wood the share of electricity is smaller, as in the Worked example.",
+      "text": "A city needs $300\\,\\text{MW}$ of electricity and $500\\,\\text{MW}$ of district heating. Compare three options by how much fuel power each one needs. Assumptions:\n\n- **Condensing power plant:** electricity is $40\\,\\%$ of the fuel power.\n- **Electric heating:** $1\\,\\text{MW}$ of electricity gives $1\\,\\text{MW}$ of heat.\n- **Combined heat and power plant:** electricity is $45\\,\\%$ and district heat $40\\,\\%$ of the fuel power.\n- **Heat pump:** coefficient of performance 3.0.\n\nThe options:\n\n1. **Condensing power plant and electric heating.** The condensing power plant produces all the electricity, including that used for heating.\n2. **Combined heat and power.** The combined heat and power plant produces all the district heating, and at the same time more electricity is produced than the city needs.\n3. **Combined heat and power and a heat pump.** Part of the plant's electricity is used in a heat pump, which takes heat from purified waste water. The plant is sized so that the city gets exactly the electricity and heat it needs.\n\nThe assumption for the combined heat and power plant corresponds to a plant that burns natural gas; in a plant that burns wood the share of electricity is smaller, as in Worked example 1.",
       "question": {
         "type": "numeric",
         "prompt": "First calculate the fuel power of options 1 and 2. How much fuel power does option 3 need? Give the answer in megawatts.",
@@ -395,12 +409,12 @@
       "choices": [
         {
           "text": "A lot of work, because the pressure is high and acts on the walls of the cylinder for the whole year.",
-          "feedback": "Pressure produces a force, but work is done only when the object the force acts on moves. The walls of the cylinder do not move and the volume of the gas does not change, so $W = p\\,\\Delta V = 0$."
+          "feedback": "Pressure produces a force, but work is done only when the object the force acts on moves. The walls of the cylinder do not move and the volume of the gas does not change, so $W_\\text{g} = p\\,\\Delta V = 0$."
         },
         {
           "text": "No work at all, because the volume of the gas does not change.",
           "correct": true,
-          "feedback": "Correct. The work done by a gas is $W = p\\,\\Delta V$, and here $\\Delta V = 0$. The pressure only tells you that the gas could do work if it were allowed to expand."
+          "feedback": "Correct. The work done by a gas is $W_\\text{g} = p\\,\\Delta V$, and here $\\Delta V = 0$. The pressure only tells you that the gas could do work if it were allowed to expand."
         },
         {
           "text": "Work equal to the internal energy of the gas.",
@@ -439,13 +453,13 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Graph and calculation",
-      "prompt": "The $(V, p)$ graph of a gas is a horizontal line segment at the height $p = 150\\,\\text{kPa}$, starting at $V = 2.0\\,\\text{l}$ and ending at $V = 5.0\\,\\text{l}$. How much work $W$ does the gas do? Give the answer in joules.",
+      "prompt": "The $(V, p)$ graph of a gas is a horizontal line segment at the height $p = 150\\,\\text{kPa}$, starting at $V = 2.0\\,\\text{l}$ and ending at $V = 5.0\\,\\text{l}$. How much work $W_\\text{g}$ does the gas do? Give the answer in joules.",
       "answer": 450,
       "unit": "J",
       "tolerance": 0.02,
       "hints": [
         "What does the area between the line segment and the $V$ axis mean, and what shape is it?",
-        "The area of the rectangle is $W = p\\,\\Delta V$, where $\\Delta V = V_2 - V_1$.",
+        "The area of the rectangle is $W_\\text{g} = p\\,\\Delta V$, where $\\Delta V = V_2 - V_1$.",
         "$\\Delta V = 5.0\\,\\text{l} - 2.0\\,\\text{l} = 3.0\\,\\text{l} = 0.0030\\,\\text{m}^3$."
       ],
       "mistakes": [
@@ -458,7 +472,7 @@
           "feedback": "You used the final volume $5.0\\,\\text{l}$. The work is the area only during the expansion, so the width is the change in volume $\\Delta V = 3.0\\,\\text{l}$."
         }
       ],
-      "solution": "**Given:** the $(V, p)$ graph is a horizontal line segment with $p = 150\\,\\text{kPa}$, initial volume $V_1 = 2.0\\,\\textsf{l}$ and final volume $V_2 = 5.0\\,\\textsf{l}$\n\n**Find:** the work done by the gas $W$ in joules\n\n**Principle:** The work done by a gas is the area between the $(V, p)$ graph and the $V$ axis. The pressure stays constant because the line segment is horizontal, so the region is a rectangle and the work is the pressure times the change in volume.\n\n**Reading the graph:** The height of the rectangle is the height of the line segment, $p = 150\\,\\text{kPa}$, and the width is the distance between the start and end points of the segment, $V_2 - V_1 = 5.0\\,\\textsf{l} - 2.0\\,\\textsf{l} = 3.0\\,\\textsf{l}$. The values of the start and end points are not multiplied together; their difference is the width.\n\n**Formula:** $W = p\\,\\Delta V$, where $\\Delta V = V_2 - V_1$\n\n**Conversions:** $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$ and $\\Delta V = 3.0\\,\\textsf{l} = 3.0 \\cdot 10^{-3}\\,\\text{m}^3 = 0.0030\\,\\text{m}^3$. Then $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Substitution:** $W = 150\\,000\\,\\text{Pa} \\cdot 0.0030\\,\\text{m}^3 = 450\\,\\text{J}$\n\n**Answer:** $450\\,\\text{J}$, two significant figures. The limiting value is the change in volume $\\Delta V = 5.0\\,\\textsf{l} - 2.0\\,\\textsf{l} = 3.0\\,\\textsf{l}$ (the difference of the readings has one decimal and two figures); the pressure $150\\,\\text{kPa}$ has at least two figures.\n\n**Reasonableness:** The work is positive because the volume grows. Estimate: $1.5 \\cdot 10^5\\,\\text{Pa} \\cdot 3 \\cdot 10^{-3}\\,\\text{m}^3 \\approx 450\\,\\text{J}$. If the final volume $5.0\\,\\textsf{l}$ had been used, the result would be $750\\,\\text{J}$, which would correspond to the whole rectangle from zero volume. During the expansion work is done only between $2.0$ and $5.0\\,\\textsf{l}$."
+      "solution": "**Given:** the $(V, p)$ graph is a horizontal line segment with $p = 150\\,\\text{kPa}$, initial volume $V_1 = 2.0\\,\\textsf{l}$ and final volume $V_2 = 5.0\\,\\textsf{l}$\n\n**Find:** the work done by the gas $W_\\text{g}$ in joules\n\n**Principle:** The work done by a gas is the area between the $(V, p)$ graph and the $V$ axis. The pressure stays constant because the line segment is horizontal, so the region is a rectangle and the work is the pressure times the change in volume.\n\n**Reading the graph:** The height of the rectangle is the height of the line segment, $p = 150\\,\\text{kPa}$, and the width is the distance between the start and end points of the segment, $V_2 - V_1 = 5.0\\,\\textsf{l} - 2.0\\,\\textsf{l} = 3.0\\,\\textsf{l}$. The values of the start and end points are not multiplied together; their difference is the width.\n\n**Formula:** $W_\\text{g} = p\\,\\Delta V$, where $\\Delta V = V_2 - V_1$\n\n**Conversions:** $150\\,\\text{kPa} = 150\\,000\\,\\text{Pa}$ and $\\Delta V = 3.0\\,\\textsf{l} = 3.0 \\cdot 10^{-3}\\,\\text{m}^3 = 0.0030\\,\\text{m}^3$. Then $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$.\n\n**Substitution:** $W_\\text{g} = 150\\,000\\,\\text{Pa} \\cdot 0.0030\\,\\text{m}^3 = 450\\,\\text{J}$\n\n**Answer:** $450\\,\\text{J}$, two significant figures. The limiting value is the change in volume $\\Delta V = 5.0\\,\\textsf{l} - 2.0\\,\\textsf{l} = 3.0\\,\\textsf{l}$ (the difference of the readings has one decimal and two figures); the pressure $150\\,\\text{kPa}$ has at least two figures.\n\n**Reasonableness:** The work is positive because the volume grows. Estimate: $1.5 \\cdot 10^5\\,\\text{Pa} \\cdot 3 \\cdot 10^{-3}\\,\\text{m}^3 \\approx 450\\,\\text{J}$. If the final volume $5.0\\,\\textsf{l}$ had been used, the result would be $750\\,\\text{J}$, which would correspond to the whole rectangle from zero volume. During the expansion work is done only between $2.0$ and $5.0\\,\\textsf{l}$."
     },
     {
       "id": "check-3",

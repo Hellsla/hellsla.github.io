@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 407a7d22b293177a
+CONTENT-HASH: 8bca069fb3aadb39
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-Carried over from the previous round (outside this diff, not rechecked):
-- assets/sims/fy2/fy2-2/sim.js — decimal commas in computed energies on the English page — use a decimal point for English.
-- assets/sims/fy2/fy2-2/sim.js — the default view (32 MJ above 10 MJ) shows the outcome of prediction 1 unanswered — start on the apple.
-- content/en/FY2/fy2-2/inquiry.json ennuste-1, first option feedback — "The table values refute this" — "The values in the simulation refute this".
-- content/en/FY2/fy2-2/lesson.md hero and figure "ketju" — bread shown, porridge told; extra "heat to the surroundings" arrow on "Surroundings" — draw porridge, drop the arrow.
-- content/en/FY2/fy2-2/exit-ticket.json item 1 — "a household uses $50\,\text{MJ}$" lacks "a day" — "a household uses $50\,\text{MJ}$ a day. How many households' daily need does this cover?"
+- content/en/FY2/fy2-2/exit-ticket.json:3 — "a household uses $50\,\text{MJ}$" lacks the period — "a household uses $50\,\text{MJ}$ a day".
+- content/en/FY2/fy2-2/inquiry.json:314 — "(in the end all of it thermal energy)" is hard to parse — "In the end the light and sound also turn into thermal energy."
+- content/en/FY2/fy2-2/inquiry.json:59 — the simulation marks the day's food as an estimate — "These values refute this: …"
+- content/en/FY2/fy2-2/lesson.md:11 — the list "mechanical, chemical, electrical, thermal energy, radiation and nuclear energy" is uneven — "mechanical, chemical, electrical, thermal and nuclear energy, and radiation".
 
 ## Checked
-- Changed sentence (lesson.md, before figure "tikapuut") states the right condition for comparing by division (same unit), and the example in MJ illustrates it.
-- The new wording removes the mismatch of the old one ("very different orders of magnitude" illustrated by a ratio of about 3).
-- It agrees with the unit-conversion paragraph above and still leads into the scale figure.
-- No new term, no answer disclosed, no added reading load.
+- Predictions precede evidence; ladder values can refute each wrong option.
+- Simulation buttons move exactly one power of ten; labels and readout legible at 390 px.
+- Figures and example match the Finnish lesson; example staged, one step per stage.
+- Checks have misconception-based distractors and repairing feedback.
+- Opening question is answered; no extra content beyond the slot; exercise set not judged.

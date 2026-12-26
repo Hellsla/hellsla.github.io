@@ -1,14 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 64ff5926fdb11e08
+CONTENT-HASH: 081b9961c12e51d6
 
 ## Blocking
 
 ## Polish
-- lesson.md, *Kaiutin* — "joten kelaa ei työntäisi mikään" is looser than the model answer: the forces on the parts still act, only their sum is zero — "joten kelaan ei kohdistuisi kokonaisvoimaa" (C).
+- lesson.md:114 — the former ampere definition gives "virta on 1 A" without saying that both wires carry the same current — "kun kummassakin johtimessa kulkee sama virta".
+- lesson.md:187 — the summary gives B₁ = μ₀I₁ : (2πr) without its condition, which the theory now states — add "pitkien suorien johtimien".
+- inquiry.json:104 — "Vain johtimen vaakasuora alaosa on kentässä", but the side view draws the leads' lower ends between the poles — say that forces on the leads are horizontal wherever they are in the field.
+- inquiry.json:18 — a mains table fan usually has an AC motor whose field comes from coils — "magneetti tai sähkömagneetti" would be exact.
 
 ## Checked
-- Delta: `decimals: 2` for `lukema` in both experiments. Recomputed with m = m0 + IlB sin α / g (magnet A 0.080 T, 5.0 cm): 246.52 g at 3.0 A, 247.75 g at 6.0 A, 244.08 and 242.85 g at the negative currents, 246.52 g at 30°, 245.30 g at 0°.
-- Two decimals are needed: with three significant digits the table would show 247 and 248 g and hide the change; they agree with the balance's stated 0.01 g step, the readout, and the 1.22 g, 2.45 g, 0.0240 N and 0.080 T of the model answer.
-- The table code of this branch does not read `decimals` for measured keys yet (templates/inquiry.js); the shared change that reads it (0a268700e6) must be merged for the fix to show.
-- Pictures swing, motor and speaker (webp and label positions in the source) recomputed as I × B: force left; right-hand panel force down; motor × side down, • side up, anticlockwise; speaker force to the cone on both sides. All right.
-- Hash identical at the start and the end.
+- Last round's Blocking item is fixed: long, straight, parallel wires, r much smaller than the length, and "hyvin pitkien suorien johtimien" in the ampere sentence.
+- Worked example with own formulas: l = 4,90 m, F = 6,98 N ≈ 7,0 N, 71 times the weight of a 10 g cone.
+- Simulation run in the browser at 8 settings: 245,30; 246,52; 247,75; 244,08; 242,85 g, and at 60°, 30°, 0° 247,42; 246,52; 245,30 g. Every feedback and the conclusion (B = 0,080 T) agree.
+- Simulation code: F = IlB sin α, force direction the same in both views, reading rises when the wire is pushed up (third law).
+- Experiments 1 and 2 vary only I and only α.
+- Jumper cables 2,0 mT, 0,60 N; mistake values 0,006, 3,77 and 0,30 N; check 2 0,20 N (0,346, 0,40).
+- Figures viewed: forces in swing, hand rule, motor, loudspeaker, angle and both wire cases follow the direction of I × B.
+- Motor: dead position, commutator timing, oscillation without it; loudspeaker: radial against homogeneous field.
+- Choice tasks: one correct option each, feedback right; exit ticket 0,30 N, and east with north gives up.
+- Hash the same at the start and the end.

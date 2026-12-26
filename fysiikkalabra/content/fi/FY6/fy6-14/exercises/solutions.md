@@ -57,7 +57,7 @@
 **Muunnokset:** Ei tarvita: virta on nolla, joten vastuksen arvoa ei tarvitse muuntaa.
 **Sijoitus:** $U_\text{D} = 9{,}0\,\text{V} - 470\,\Omega \cdot 0\,\text{A} = 9{,}0\,\text{V}$
 **Vastaus:** $9{,}0\,\text{V}$, kaksi merkitsevää numeroa kuten pariston jännitteessä.
-**Järkevyys:** Etuvastus ei suojaa estosuunnassa olevaa LEDiä, koska vastuksen yli ei ole jännitettä. Tavallinen LED kestää estosuunnassa usein vain noin $5\,\text{V}$, joten $9{,}0\,\text{V}$ voi rikkoa sen; siksi napaisuus tarkistetaan ennen kytkemistä.
+**Järkevyys:** Vastus ei pienennä LEDin yli olevaa estojännitettä, koska virtaa ei kulje. Tavallinen LED kestää estosuunnassa usein vain noin $5\,\text{V}$, joten $9{,}0\,\text{V}$ voi rikkoa sen. Jos tapahtuu läpilyönti, vastus rajoittaa virtaa, mutta LED voi silti vaurioitua. Siksi napaisuus tarkistetaan ennen kytkemistä.
 
 ## fy6-14-L2-02
 **Annettu:** pariston jännite $U = 9{,}0\,\text{V}$, kaksi LEDiä sarjassa, kummankin jännite $U_\text{D} = 2{,}0\,\text{V}$, virta $I = 20\,\text{mA}$
@@ -198,18 +198,18 @@ c) Kuukausituotanto on $E_\text{kk} = 0{,}19 \cdot 24\,\text{m}^2 \cdot H = 4{,}
 
 ## fy6-14-L3-05
 **Annettu:** LEDin ominaiskäyrän mittauspisteet $(U_\text{D};\ I)$, pariston jännite $U = 4{,}5\,\text{V}$, etuvastus $R = 180\,\Omega$, suurin sallittu virta $25\,\text{mA}$
-**Kysytty:** a) kynnysjännite, b) työpisteen virta milliampeereina, c) LEDin jännitteen muutos virran kasvaessa ja vakiojännitteen perustelu
-**Periaate:** Sarjapiirissä sama virta kulkee vastuksen ja LEDin läpi, ja $U = U_R + U_\text{D}$. Vastuksen kautta tuleva virta on $I = \dfrac{U - U_\text{D}}{R}$ kullakin LEDin jännitteellä, ja LEDin virta saadaan ominaiskäyrästä. Työpiste on se jännite, jolla nämä kaksi virtaa ovat yhtä suuret: kuormasuoran ja ominaiskäyrän leikkauspiste.
+**Kysytty:** a) kynnysjännite, b) toimintapisteen virta milliampeereina, c) LEDin jännitteen muutos virran kasvaessa ja vakiojännitteen perustelu
+**Periaate:** Sarjapiirissä sama virta kulkee vastuksen ja LEDin läpi, ja $U = U_R + U_\text{D}$. Vastuksen kautta tuleva virta on $I = \dfrac{U - U_\text{D}}{R}$ kullakin LEDin jännitteellä, ja LEDin virta saadaan ominaiskäyrästä. Toimintapiste on se jännite, jolla nämä kaksi virtaa ovat yhtä suuret. Vastuksen kautta tulevan virran kuvaaja jännitteen $U_\text{D}$ funktiona on suora, jota kutsutaan kuormasuoraksi, ja toimintapiste on sen ja ominaiskäyrän leikkauspiste.
 **Kuvaajan lukeminen:** a) Ominaiskäyrän jyrkkä suora osa on taulukon kahden viimeisen pisteen välissä: virta kasvaa $20\,\text{mA}$:sta $41\,\text{mA}$:iin, kun jännite kasvaa $2{,}05\,\text{V}$:sta $2{,}10\,\text{V}$:iin, joten suoran kulmakerroin on $\dfrac{41\,\text{mA} - 20\,\text{mA}}{2{,}10\,\text{V} - 2{,}05\,\text{V}} = 420\,\tfrac{\text{mA}}{\text{V}}$. Suora leikkaa jänniteakselin kohdassa $2{,}05\,\text{V} - \dfrac{20\,\text{mA}}{420\,\text{mA/V}} = 2{,}05\,\text{V} - 0{,}048\,\text{V} = 2{,}00\,\text{V}$. Kynnysjännite on noin $2{,}0\,\text{V}$.
 **Kaava:** $$\begin{aligned} U &= U_R + U_\text{D} \\ U_R &= RI \\ I &= \dfrac{U - U_\text{D}}{R} \\ I_\text{LED} &= f(U_\text{D}) \text{ (taulukko)} \end{aligned}$$
 **Muunnokset:** Ei tarvita: jännitteet ovat voltteina ja resistanssi ohmeina, ja tulos $\text{V} : \Omega = \text{A}$ muutetaan milliampeereiksi kertomalla luvulla $1000$.
 **Sijoitus:** Vastuksen kautta tuleva virta on jännitteellä $2{,}00\,\text{V}$ $\dfrac{4{,}5\,\text{V} - 2{,}00\,\text{V}}{180\,\Omega} = 13{,}9\,\text{mA}$ ja jännitteellä $2{,}05\,\text{V}$ $\dfrac{4{,}5\,\text{V} - 2{,}05\,\text{V}}{180\,\Omega} = 13{,}6\,\text{mA}$. LEDin virta on näillä jännitteillä $9{,}8\,\text{mA}$ ja $20\,\text{mA}$. Jännitteellä $2{,}00\,\text{V}$ vastuksen kautta tuleva virta on LEDin virtaa suurempi, jännitteellä $2{,}05\,\text{V}$ pienempi, joten leikkaus on välillä. Suorina kuvattuna leikkaus on kohdassa $U_\text{D} \approx 2{,}02\,\text{V}$ ja $I \approx 13{,}8\,\text{mA}$. Tarkistus: $\dfrac{4{,}5\,\text{V} - 2{,}02\,\text{V}}{180\,\Omega} = 13{,}8\,\text{mA}$.
 
 c) Kun virta kasvaa arvosta $9{,}8\,\text{mA}$ arvoon $41\,\text{mA}$, eli yli nelinkertaiseksi, jännite muuttuu arvosta $2{,}00\,\text{V}$ arvoon $2{,}10\,\text{V}$ eli $0{,}10\,\text{V}$.
-**Vastaus:** $14\,\text{mA}$, kaksi merkitsevää numeroa, koska taulukon pisteiden väli on karkea ja tulos on luettu kahden pisteen väliltä. Työpisteen jännite on noin $2{,}0\,\text{V}$. Virta on sallittua pienempi kuin $25\,\text{mA}$.
+**Vastaus:** $14\,\text{mA}$, kaksi merkitsevää numeroa, koska taulukon pisteiden väli on karkea ja tulos on luettu kahden pisteen väliltä. Toimintapisteen jännite on noin $2{,}0\,\text{V}$. Virta on sallittua pienempi kuin $25\,\text{mA}$.
 **Järkevyys:** Virta $13{,}8\,\text{mA}$ on pienempi kuin sallittu $25\,\text{mA}$, joten LED kestää.
 
-Jännite $2{,}02\,\text{V}$ on vihreän LEDin tavallisella alueella, ja työpisteen jännite on hieman kynnysjännitettä $2{,}0\,\text{V}$ suurempi, kuten jyrkällä käyrällä kuuluukin.
+Jännite $2{,}02\,\text{V}$ on vihreän LEDin tavallisella alueella, ja toimintapisteen jännite on hieman kynnysjännitettä $2{,}0\,\text{V}$ suurempi, kuten jyrkällä käyrällä kuuluukin.
 
 Perustelu c): jännite muuttuu vain $0{,}10\,\text{V}$ eli noin $5\,\%$, vaikka virta kasvaa yli nelinkertaiseksi.
 

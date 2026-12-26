@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6717636076b545ec
+CONTENT-HASH: 36ce3341337e515a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
-- Task text, data, answer and unit unchanged in the diff.
-- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.
+- Delta: "its temperature change is three times as large" is clear and matches the ratio 30 K : 10 K = 3 in the same solution.
+- Judged from the packet diff and the surrounding solution; captures not opened.

@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 001b1f777f5bea43
+CONTENT-HASH: d8dc06454d52df71
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] sim graph, frictionless with v0 = 1.0 (14 s axis, own capture at 360 px) — the end marker's halo touches the "t (s)" label; still legible — raise the label slightly or place it further right.
+- [Minor] lesson.md, Newton's first law paragraph — the two new inertial-frame sentences make a long paragraph with a second idea — give them a paragraph of their own.
+- [Minor] lesson.md, same place — "hold as such" is unidiomatic — "Newton's laws hold as stated in a frame of reference that does not itself accelerate".
 
 ## Checked
-- Own captures from preview/en (screenshot.py not run).
-- Experiment 1 intro at 390 ("Speed: slow" matches the control); skaters' figure and force diagrams at 390; passenger aircraft figure (worked example) at 360 and 390.
-- Page text: the chapter title *Acceleration and uniformly accelerated motion* and "three significant figures like the given forces" render; 390 px: no .katex-error or overflow.
-- Hidden lesson.md/meta.json/prior changes only partly viewed (figures above); sim drawing and 1280 px not re-captured.
+- sim-390, sim-t25-390, sim-t100-390, sim-t25-1280; exp-exp-1-390-1/2.
+- stage-tutki-390-2/3 (conclusion wording, cart graph), stage-selita-390-1/2, theory-1280-1.
+- Own runs from preview/en: all four surfaces at 390 and 1280 (recorded table at 390: translated surface names, 3-decimal s), frictionless v0 = 3.0 and v0 = 1.0 (360, 1280): velocity arrow inside the lane, 14 s axis ticks readable.
+- Delta only: other figures and exercises not reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -7,22 +7,22 @@
 </svg>
 
 ## Key idea
-When a gas expands and pushes a piston, it does work. The gas pushes the piston with a force $F = pA$, where $A$ is the area of the piston. If the piston moves a distance $s$ and the pressure stays the same, the work done by the gas is force times distance, $pAs$. The product $As$ is the change in the volume of the gas $\Delta V$, so the work done by the gas is $W = p\,\Delta V$. In the ($V$, $p$) graph it is the area between the graph and the $V$ axis, just like the work in an ($s$, $F$) graph. When the gas is compressed, the surroundings do compression work on the gas, and its size is calculated with the same formula. A gas that does work gives up energy, so its internal energy grows less than the heat brought to it.
+When a gas expands and pushes a piston, it does work. The gas pushes the piston with a force $F = pA$, where $A$ is the area of the piston. If the piston moves a distance $\Delta s$ and the pressure stays the same, the work done by the gas is force times distance, $pA\,\Delta s$. The product $A\,\Delta s$ is the change in the volume of the gas $\Delta V$, so the work done by the gas is $W_\text{g} = p\,\Delta V$. In the ($V$, $p$) graph it is the area between the graph and the $V$ axis, just like the work in an ($s$, $F$) graph. When the gas is compressed, the surroundings do compression work on the gas, and its size is calculated with the same formula. A gas that does work gives up energy, so its internal energy grows less than the heat brought to it.
 
-<svg data-fig="piston-work" viewBox="0 0 600 330" role="img" aria-label="Principle drawing of the work done by a gas on a piston. The cross-sectional area of the cylinder is A. The pressure p of the gas pushes the piston with a force F = pA, and the piston moves a distance Δs to the right. The volume of the gas grows by the shaded part, ΔV = AΔs. The work is W = FΔs = pAΔs = pΔV. The picture is not to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="piston-work" viewBox="0 0 600 330" role="img" aria-label="Principle drawing of the work done by a gas on a piston. The cross-sectional area of the cylinder is A. The pressure p of the gas pushes the piston with a force F = pA, and the piston moves a distance Δs to the right. The volume of the gas grows by the shaded part, ΔV = AΔs. The work is W_g = FΔs = pAΔs = pΔV. The picture is not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-piston-work.webp" x="1.2" y="0" width="597" height="339.6" preserveAspectRatio="none"/>
   <foreignObject x="321" y="156.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$F = pA$</span></div></foreignObject>
   <foreignObject x="143" y="115.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{gas},\ p$</div></foreignObject>
   <foreignObject x="318.5" y="85.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta V$</span></div></foreignObject>
   <foreignObject x="46" y="115.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$A$</div></foreignObject>
   <foreignObject x="318.5" y="228.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta s$</div></foreignObject>
-  <foreignObject x="190" y="275.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = F\,\Delta s = pA\,\Delta s = p\,\Delta V$</div></foreignObject>
+  <foreignObject x="183.5" y="275.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W_\text{g} = F\,\Delta s = pA\,\Delta s = p\,\Delta V$</div></foreignObject>
 </svg>
 
 ```pysahdy
 The pressure of a gas is $100\,\text{kPa}$, and it expands by a volume of $0.010\,\text{m}^3$. The pressure stays constant. How much work does the gas do?
 ---
-$W = p\,\Delta V$, so $W = 1.0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0.010\,\text{m}^3$).
+$W_\text{g} = p\,\Delta V$, so $W_\text{g} = 1.0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0.010\,\text{m}^3$).
 ```
 
 ### A heat engine repeats its motion
@@ -111,13 +111,13 @@ It gives out $3\,\text{kWh}$ of heat indoors. The electricity is $1\,\text{kWh}$
 ## Formula: Work done by a gas and efficiency
 When the pressure of a gas stays constant, the work done by the gas in expanding is
 ```kaavat
-work done by a gas in expansion / on a gas in compression :: W = p\,\Delta V
+work done by a gas in expansion / on a gas in compression :: W_\text{g} = p\,\Delta V
 ```
-where $W$ is the work done by the gas (J), $p$ the pressure of the gas (Pa) and $\Delta V$ the change in the volume of the gas (m³). When the gas is compressed, the same formula gives the magnitude of the compression work done on the gas by the surroundings. The change in the internal energy of the gas is given by the first law of thermodynamics
+where $W_\text{g}$ is the work done by the gas (J), $p$ the pressure of the gas (Pa) and $\Delta V$ the change in the volume of the gas (m³). When the gas is compressed, the same product gives the magnitude of the compression work done on the gas by the surroundings. The change in the internal energy of the gas is given by the first law of thermodynamics
 ```kaavat
 first law of thermodynamics :: \Delta U = Q + W
 ```
-where $Q$ is the quantity of heat transferred to the gas (J) and $W$ the work done on the gas (J), as in the chapter *Internal energy, heat and conservation of energy*. So in the first law $W$ is the work done on the gas: when the gas expands and does the work $p\,\Delta V$, the work done on it is $W = -p\,\Delta V$, so $\Delta U = Q - p\,\Delta V$.
+where $Q$ is the quantity of heat transferred to the gas (J) and $W$ the work done on the gas (J), as in the chapter *Internal energy, heat and conservation of energy*. So in the first law $W$ is the work done on the gas. The work done by the gas is $W_\text{g}$: when the gas expands, the work done on it is $W = -W_\text{g}$, so $\Delta U = Q - W_\text{g} = Q - p\,\Delta V$.
 
 During one cycle of a heat engine, the work done and the efficiency are
 ```latex
@@ -128,7 +128,7 @@ efficiency of a heat engine :: \eta = \frac{W}{Q_1} = \frac{Q_1 - Q_2}{Q_1}
 ```
 where $Q_1$ is the heat transferred to the engine from the hot source (J), $Q_2$ the heat given up to the colder environment (J), $W$ the work done by the engine during the cycle (J) and $\eta$ the efficiency, which is often given as a percentage. Efficiency can be calculated in the same way from powers, for example the electric power divided by the fuel power.
 
-<svg data-fig="pv-work" viewBox="0 0 600 330" role="img" aria-label="(V, p) graph of a gas expanding at constant pressure: the pressure p stays constant while the volume grows from V_1 to V_2, so the graph is a horizontal line segment, and an arrow shows the direction of the expansion. The shaded rectangle between the segment and the V axis, whose width is the change in volume ΔV and whose height is p, is the work done by the gas W = p ΔV. Schematic diagram." style="max-width:100%;font-size:24px">
+<svg data-fig="pv-work" viewBox="0 0 600 330" role="img" aria-label="(V, p) graph of a gas expanding at constant pressure: the pressure p stays constant while the volume grows from V_1 to V_2, so the graph is a horizontal line segment, and an arrow shows the direction of the expansion. The shaded rectangle between the segment and the V axis, whose width is the change in volume ΔV and whose height is p, is the work done by the gas W_g = p ΔV. Schematic diagram." style="max-width:100%;font-size:24px">
   <line x1="203" y1="270" x2="203" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="363" y1="270" x2="363" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="96" y1="112.5" x2="470" y2="112.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -152,7 +152,7 @@ where $Q_1$ is the heat transferred to the engine from the hot source (J), $Q_2$
   <line x1="269" y1="112.5" x2="278" y2="112.5" stroke="#1f2933" stroke-width="4.5" stroke-linecap="butt"/>
   <path d="M297,112.5 L277,121.5 L277,103.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="216.5" y="72" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{gas expands}$</div></foreignObject>
-  <foreignObject x="241.5" y="156" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = p\,\Delta V$</div></foreignObject>
+  <foreignObject x="235.5" y="156" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W_\text{g} = p\,\Delta V$</div></foreignObject>
   <line x1="257" y1="228" x2="218" y2="228" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <path d="M206,228 L219,222 L219,234 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="309" y1="228" x2="348" y2="228" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -238,8 +238,8 @@ Many people think that better technology could make a heat engine almost perfect
 Another mistake is to think of a heat pump as a perpetual motion machine, because it gives out more heat than it uses electricity. The extra heat comes from the outdoor air, and energy is not created out of nothing. A third mistake is to think that a pressurised gas does work just because its pressure is high. Work is done only when the volume changes and the piston moves.
 
 ## Summary
-- A gas that expands at constant pressure does the work $W = p\,\Delta V$, which is the area under the ($V$, $p$) graph. In the first law $\Delta U = Q + W$ the work $W$ is the work done on the gas, so for an expanding gas $\Delta U = Q - p\,\Delta V$.
-- A piston machine can repeat its work only if the gas is cooled before the piston is returned; then heat is transferred to something colder.
+- A gas that expands at constant pressure does the work $W_\text{g} = p\,\Delta V$, which is the area under the ($V$, $p$) graph. In the first law $\Delta U = Q + W$ the work $W$ is the work done on the gas, so for an expanding gas $W = -W_\text{g}$ and $\Delta U = Q - p\,\Delta V$.
+- A piston machine can repeat its work only if the gas is cooled before the piston is returned or while it is returning; then heat is transferred to something colder.
 - A heat engine takes heat $Q_1$ from a hot source, does work $W$ and gives up heat $Q_2$ to a colder environment: $W = Q_1 - Q_2$.
 - Efficiency is $\eta = W/Q_1 = (Q_1 - Q_2)/Q_1$. A heat engine cannot turn all the heat into work.
 - The efficiency of electricity production of a condensing power plant is about $40\,\%$. In combined production of electricity and heat the heat of the condenser is used as district heating, so the overall efficiency, in which electricity and heat both count as useful, is 85–$90\,\%$.

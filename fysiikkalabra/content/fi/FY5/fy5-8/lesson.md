@@ -93,7 +93,7 @@ Koska jousen voima osoittaa aina kohti tasapainoasemaa. Kun kappale on poikkeama
 ```
 
 ### Harmoninen voima
-Kun jousta ei venytetä eikä puristeta liikaa, jousen voiman suuruus on suoraan verrannollinen poikkeamaan: kaksinkertainen poikkeama antaa kaksinkertaisen voiman. Voimaa, jonka suuruus on suoraan verrannollinen kappaleen poikkeamaan tasapainoasemasta ja joka osoittaa aina kohti tasapainoasemaa, kutsutaan **harmoniseksi voimaksi**. Jousen voima on sen tavallisin esimerkki. Myös heilurin palauttava voima on pienillä heilahduksilla likimain harmoninen. Luvussa *Jousivärähtelijä ja heiluri* nähdään, millaista liikettä harmoninen voima saa aikaan.
+Kun jousta ei venytetä eikä puristeta liikaa, jousen voiman suuruus on suoraan verrannollinen poikkeamaan: kaksinkertainen poikkeama antaa kaksinkertaisen voiman. Voimaa, jonka suuruus on suoraan verrannollinen kappaleen poikkeamaan tasapainoasemasta ja joka osoittaa aina kohti tasapainoasemaa, kutsutaan **harmoniseksi voimaksi**. Jousen voima on sen tavallisin esimerkki. Riippuvassa jousessa tasapainoasema ei ole lepopituuden kohta, joten siellä palauttava voima on jousen voiman ja painon summa, ei pelkkä jousen voima. Myös heilurin palauttava voima on pienillä heilahduksilla likimain harmoninen. Luvussa *Jousivärähtelijä ja heiluri* nähdään, millaista liikettä harmoninen voima saa aikaan.
 
 ### Jousen voima ja jousta venyttävä voima
 Kun käsi venyttää jousta, kaksi kappaletta vaikuttaa toisiinsa: käsi vetää jousta, ja jousi vetää kättä. Newtonin kolmannen lain mukaan nämä voimat ovat yhtä suuret ja vastakkaissuuntaiset, mutta ne vaikuttavat eri kappaleisiin. Jousta venyttävä voima $\overline{F}_\text{v}$ vaikuttaa jouseen. Jousen voima $\overline{F}$ vaikuttaa käteen tai jousen päässä olevaan kappaleeseen. Siksi kappaleen voimakuvioon piirretään vain jousen voima.
@@ -188,7 +188,7 @@ harmonisen värähtelijän potentiaalienergia :: E_\text{p} = \frac{1}{2}kx^2
 ```
 missä $E_\text{p}$ on jousen potentiaalienergia ($\text{J}$), $k$ jousivakio ($\text{N/m}$) ja $x$ venymä tai puristuma ($\text{m}$). Lepopituudessa jousen potentiaalienergia on nolla.
 
-<svg data-fig="pinta-ala" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva ilman lukuarvoja: suora F v = kx origosta ylös. Vaaka-akselilla venymät x ja 2x, pystyakselilla voimat kx ja 2kx. Venymää x vastaava kolmio suoran alla on väritetty oranssiksi ja merkitty E p:llä: sen kanta on x ja korkeus kx. Venymää 2x vastaava suurempi kolmio on jaettu katkoviivoilla neljään samanlaiseen kolmioon, joista yksi on väritetty, joten sen pinta-ala on 4 E p." style="max-width:100%;font-size:24px">
+<svg data-fig="pinta-ala" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva ilman lukuarvoja: suora F v = kx origosta ylös. Vaaka-akselilla venymät x ja 2x, pystyakselilla voimat kx ja 2kx. Venymää x vastaava kolmio suoran alla on väritetty vihreäksi ja merkitty E p:llä: sen kanta on x ja korkeus kx. Venymää 2x vastaava suurempi kolmio on jaettu katkoviivoilla neljään samanlaiseen kolmioon, joista yksi on väritetty, joten sen pinta-ala on 4 E p." style="max-width:100%;font-size:24px">
   <line x1="99" y1="306" x2="454" y2="306" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M466,306 L453,312 L453,300 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="100" y1="307" x2="100" y2="50" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -204,18 +204,18 @@ missä $E_\text{p}$ on jousen potentiaalienergia ($\text{J}$), $k$ jousivakio ($
   <foreignObject x="70" y="311.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="472" y="291.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$x$</div></foreignObject>
   <foreignObject x="90" y="7.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F_\text{v}$</div></foreignObject>
-  <polygon points="248,306 395.5,306 395.5,95.5 248,201" fill="#ffc078" fill-opacity="0.3"/>
-  <polygon points="100,306 248,306 248,201" fill="#ffc078" fill-opacity="0.95"/>
+  <polygon points="248,306 395.5,306 395.5,95.5 248,201" fill="#b2f2bb" fill-opacity="0.35"/>
+  <polygon points="100,306 248,306 248,201" fill="#b2f2bb" fill-opacity="0.95"/>
   <line x1="248" y1="306" x2="248" y2="201" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="248" y1="201" x2="395.5" y2="201" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="248" y1="306" x2="395.5" y2="201" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="395.5" y1="306" x2="395.5" y2="95.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <polyline points="100,306 425,74.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <foreignObject x="184" y="260" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E_\text{p}$</div></foreignObject>
-  <path d="M100,306 L395.5,306 V95.5 Z" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round"/>
-  <line x1="407.5" y1="248" x2="297" y2="236" stroke="#e8590c" stroke-width="1.5" stroke-linecap="butt"/>
-  <circle cx="297" cy="236" r="4" fill="#e8590c"/>
-  <foreignObject x="411.5" y="233.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$4E_\text{p}$</div></foreignObject>
+  <path d="M100,306 L395.5,306 V95.5 Z" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="407.5" y1="248" x2="297" y2="236" stroke="#2b8a3e" stroke-width="1.5" stroke-linecap="butt"/>
+  <circle cx="297" cy="236" r="4" fill="#2b8a3e"/>
+  <foreignObject x="411.5" y="233.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$4E_\text{p}$</div></foreignObject>
   <foreignObject x="200" y="65.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$F_\text{v} = kx$</div></foreignObject>
 </svg>
 

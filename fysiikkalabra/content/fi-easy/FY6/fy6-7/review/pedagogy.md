@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 002441f145688541
+CONTENT-HASH: bc4aa259b75f3b8a
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
-- Changed figure(s) (power-time: television line continues behind the kettle area): geometry rendered from figures.py with raw LaTeX labels; label layout not judged. Packet captures predate the last figure fix and were not opened.
+- batch delta review: rounded savings (470, 120 kWh) agree across feedback, solution and model answer; money answer to the cent and the new stove-thermostat assumption are clear, plain Finnish.

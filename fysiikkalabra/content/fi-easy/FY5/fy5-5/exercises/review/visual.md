@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b375ef39876d37c2
+CONTENT-HASH: 7328ac36a5a3bfb7
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] exercises.json fy5-5-L2-10 text (L2-1280-12) — the rule "kerroin kymmenpotenssin edessä" is abstract for an S2 reader — add an example: "Esimerkiksi luvussa $5\cdot10^{2}$ kerroin on $5$, joten valitse $10^{3}$."
-- [Minor] exercises.json fy5-5-L2-10 text — the instruction "Valitse suuruusluokka" comes before the definition, so the task does not end with what to do — move "Valitse suuruusluokka." to the end.
+- [Minor] solutions.md L3 first task (open-exercises-L3-1280-2) — "Yhtälöllä [formula card] on toinenkin juuri" breaks the sentence around a card — put the remark in its own paragraph and keep the formula inline, or write "Myös miinusmerkkinen neliöjuuri antaa ratkaisun, $x \approx 4{,}32\cdot10^{5}\,\text{km}$."
+- [Minor] solutions.md order-of-magnitude solution — "alle noin $3$" is awkward Finnish — "Kerroin $1{,}6$ on pienempi kuin raja $\sqrt{10}\approx 3{,}2$".
+- [Minor] exercises.json, same task (5-19) — "Valitse suuruusluokka." still precedes the definition — move it to the end.
 
 ## Checked
-- Delta: fy5-5-L2-10 task text, choices, shown feedback and full solution in fy5-5-open-exercises-L2-1280-12, -13, -14 (current for this hash): LaTeX renders, decimal commas, units upright, text inside the card; the solution's "alle 3" matches the new instruction.
-- fy5-5-stage-exercises-390-2, -3: the exercise list and option figures keep their layout at 390 px (L2-10 itself sits in the closed level 2 box there).
+- contact-6, -7, -8 (all open cards: L1–L3, task 5-19 texts and feedback), open-exercises-L3-1280-2 at full size.
+- Changed sentences and descriptions read in the diff; "Taulukon lukeminen" headings render.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

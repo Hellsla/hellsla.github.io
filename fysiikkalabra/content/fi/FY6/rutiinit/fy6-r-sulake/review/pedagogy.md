@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e1e3c19b04b4bb66
+CONTENT-HASH: 0f9fdcc03b510873
 
 ## Blocking
-- Ei.
+- None.
 
 ## Polish
-- Ylikuorma-variantit: tehojen summaa P ei lasketa näkyviin (vain summalauseke ja raja 3,68 kW); näytä summan arvo, jos generaattori sallii.
-- Kaava-kohta on I = ΣP:U, mutta Sijoitus vertaa tehoja; sano kaavassa myös P_max = UI.
-- ylikuorma-ei: Järkevyys puhuu ylikuormitetusta sulakkeesta, vaikka johto ei ylikuormitu.
+- "Tässä mallissa virta on $I=P:U$, kuten lämmittävissä laitteissa" could be plainer: "Laitteet oletetaan lämmittävien laitteiden kaltaisiksi, joten $I=P:U$."
+- Ylikuorma variants: the total power P is not shown as a number before the comparison.
+- Kaava says I = ΣP:U but Sijoitus compares powers; name P_max = UI in Kaava.
+- ylikuorma-ei: Järkevyys talks about an overloaded fuse although nothing is overloaded.
 
 ## Checked
-Aiempi Blocking korjattu: ratkaisu näyttää nyt vertailun rajaan (P_max = 3,68 kW) ja johtopäätöksen I < tai > 16 A kolmella kielellä. Uudet variantit ylikuorma-ei/-kyllä: kumpikin vastaus esiintyy, rajan läheiset rivit rajattu pois (enintään 14 A tai vähintään 18 A), väärän valinnan palaute ei paljasta vastausta. Paketin OTOS-rivit.
+Previous PASS matched its commit exactly (hash recomputed there); judged the whole diff of the template since (fi; the en and fi-easy sentence changes read too), with the packet's row ranges. The added sentence states the model assumption inside the solution, so nothing is disclosed before the answer; variants and feedback unchanged.

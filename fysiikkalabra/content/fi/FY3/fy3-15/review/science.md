@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 3a513dd3674b95b5
+CONTENT-HASH: ad33d606fa91640c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: one goal and one sentence of the CHP solution.
-- The new goal is what the table and tasks do: 0,40 → 0,88 total, 160 → 120 MW electricity.
-- Recomputed: 160 − 0,75 · 40 = 130 MW; (130 + 174)/400 = 0,76.
-- Hash the same at the start and the end.
+- batch delta review: a product of factors at most 1 is at most the smallest factor, and smaller when the others are below 1: the new summary line is right and agrees with the formula section and the worked example (0.910 · 0.440 · 0.950 = 0.380 < 0.440). Hash the same at the start and the end.

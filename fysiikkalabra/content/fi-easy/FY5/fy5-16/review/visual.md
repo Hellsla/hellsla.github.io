@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9ad91d1e98bb60e6
+CONTENT-HASH: 199ad85e47dd841f
 
 ## Blocking
 
 ## Polish
-- [Minor] meta.json Pohjatiedot "Diffraktio" — "Pidempi aallonpituus taipuu enemmän": a wavelength does not bend — write "Pidempiaaltoinen aalto taipuu enemmän."
+- [Minor] lesson.md, "Työmelu laissa" (mostly older text) — one very long paragraph, more than a phone screen — split it before "Altistuksen raja-arvo on".
 
 ## Checked
-- Delta review of the fi-easy lesson since the previous visual report (source diff read).
-- all fig-*-390 captures (one montage); changed pictures (control, transducers) with their labels.
-- Pohjatiedot opened at 390; changed text re-rendered at 390.
+- Delta (noise-decree sentences). Opened: stage-selita-390-2 and theory-1280-1.
+- The split lower-action-value sentences read clearly, quantities render in KaTeX, the figure and surrounding layout are intact.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

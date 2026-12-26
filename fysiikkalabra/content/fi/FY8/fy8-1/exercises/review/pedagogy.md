@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 914c0fed77ec5fa4
+CONTENT-HASH: 667e765ed2a31e7d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review of the changed text (last commit, end-of-course corrections).
-- L-task with the wave-model estimate: the collecting area is now stated as about a tenth of an atom's cross-section, which matches the area 1.0e-20 m^2; data, answer and solution are consistent.
+- Delta review: "sekunnissa" in the intensity choice makes the claim precise, the same in answer and options.
+- The two rewritten mistake feedbacks name the unit mismatch and the unused irrotustyö without giving the answer; the Finnish is correct.

@@ -340,10 +340,10 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Using your own measurements, explain why the speed of the skydiver stops growing, why the final speed of a heavier skydiver is greater and what happens to the forces when the parachute opens.",
+      "prompt": "Using your simulation readings, explain why the speed of the skydiver stops growing, why the final speed of a heavier skydiver is greater and what happens to the forces when the parachute opens.",
       "criteria": [
         "The answer says that air resistance grows as the speed grows until it is equal to the weight, and then the net force is zero.",
-        "The answer uses your own measurement results: at the end of the jump $F_\\text{v} = G$, and the final speed of the $100\\,\\text{kg}$ skydiver is greater than that of the $60\\,\\text{kg}$ skydiver.",
+        "The answer uses your own simulation readings: at the end of the jump $F_\\text{v} = G$, and the final speed of the $100\\,\\text{kg}$ skydiver is greater than that of the $60\\,\\text{kg}$ skydiver.",
         "The answer explains the greater final speed by the greater weight, which requires a greater air resistance to cancel it and therefore a greater speed.",
         "The answer says that when the parachute opens, air resistance is greater than the weight, so the net force points up and the skydiver slows down while still moving down."
       ],
@@ -364,7 +364,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What surprised you most? Write in your own words why the net force can point up although the skydiver is moving down.",
+      "prompt": "Compare your predictions with the simulation readings. What surprised you most? Write in your own words why the net force can point up although the skydiver is moving down.",
       "predictions": [
         "pred-1",
         "pred-2",

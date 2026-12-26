@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d3c1b285253a774b
+CONTENT-HASH: d89e7304914bd0b4
 
 ## Blocking
 
 ## Polish
-- [Minor] 10-18 solution (open-exercises-L2-1280-9, -10) — the answer box shows n₂ although α₂ is asked, and the next sentence starts "Ja α₂" (older wording) — put α₂ first: "$\alpha_2 \approx 22{,}5^\circ$, kun $n_2 \approx 1{,}50$."
-- [Minor] exercises.json mistakes (value 37,59) — "Tämä on tehtävän väärä ratkaisu." — "Sait saman tuloksen kuin tehtävän virheellisessä ratkaisussa."
 
 ## Checked
-- open-exercises-L2-1280-1…3 and 8…10, L3-1280-7…8: reworded 10-12, protractor and graph figures, new accuracy sentence; nothing clipped.
-- Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 10-4, 10-15, 10-23.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

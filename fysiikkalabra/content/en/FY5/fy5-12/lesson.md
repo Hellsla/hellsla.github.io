@@ -204,7 +204,7 @@ We are asked whether the interference at the listener is constructive or destruc
 
 <!-- vaihe -->
 
-**Reasonableness.** The wavelength is $0.500\,\text{m}$, so the path differences for constructive interference are $1.00\,\text{m}$ and $1.50\,\text{m}$. The path difference $1.25\,\text{m}$ is exactly halfway between them, where destructive interference has to be. The sound does not practically vanish completely, because the sound from farther away is slightly weaker and sound is also reflected from walls and the ground.
+**Reasonableness.** The wavelength is $0.500\,\text{m}$, so the nearest path differences for constructive interference are $1.00\,\text{m}$ and $1.50\,\text{m}$. The path difference $1.25\,\text{m}$ is exactly halfway between them, where destructive interference has to be. The sound does not practically vanish completely, because the sound from farther away is slightly weaker and sound is also reflected from walls and the ground.
 
 ## Common misconception
 Many think that waves that meet collide and bounce back or destroy each other. Waves, however, pass through each other: while they meet, the displacements are added, and afterwards each wave continues unchanged. When opposite pulses cancel each other, the string is straight for a moment, but it is moving, and the pulses reappear.

@@ -9,9 +9,9 @@
 ## Key idea
 
 ### Power: how fast electrical energy is transformed
-Power tells how much energy is transformed from one form to another per second (chapter *Power: $P = \Delta E/\Delta t$*). In a circuit it can be found from the voltage and the current. Voltage tells how much energy one coulomb of charge gives up as it passes through a component: $12\,\text{V}$ means $12\,\text{J}$ per coulomb (chapter *Circuit, electric current and voltage*). Current tells how many coulombs pass through the component per second. Multiplying the two gives the electrical energy transformed in the component per second, the **electric power** $P = UI$.
+Power tells how much energy is transformed from one form to another per second (chapter *Power: $P = \Delta E/\Delta t$*). In a circuit it can be found from the voltage and the current. Voltage tells how much electrical energy is transformed in a component per unit of charge passing through it: $12\,\text{V}$ means $12\,\text{J}$ per coulomb (chapter *Circuit, electric current and voltage*). Current tells how many coulombs pass through the component per second. Multiplying the two gives the electrical energy transformed in the component per second, the **electric power** $P = UI$.
 
-In the resistor in the figure, $0.50\,\text{C}$ passes through every second, and each coulomb gives up $12\,\text{J}$ in it. So $6.0\,\text{J}$ of electrical energy is transformed per second, and the power of the resistor is $6.0\,\text{W}$. The unit of power is the watt: $1\,\text{W} = 1\,\text{J/s} = 1\,\text{V} \cdot 1\,\text{A}$.
+In the resistor in the figure, $0.50\,\text{C}$ passes through every second, and $12\,\text{J}$ of electrical energy is transformed in it per coulomb. So $6.0\,\text{J}$ of electrical energy is transformed per second, and the power of the resistor is $6.0\,\text{W}$. The unit of power is the watt: $1\,\text{W} = 1\,\text{J/s} = 1\,\text{V} \cdot 1\,\text{A}$.
 
 <svg data-fig="energia" viewBox="0 0 600 340" role="img" aria-label="Circuit diagram, not to scale: a voltage source U = 12 V and a resistor R in the same loop. Purple arrows show the direction of the current I = 0.50 A from the positive terminal through the resistor to the negative terminal. An orange energy-flow arrow leaves the resistor, with 6.0 J per second marked beside it. Below is the calculation: 12 J per coulomb times 0.50 C per second is 6.0 J per second, that is 6.0 W." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-6-energia.webp" x="0" y="-2.5" width="600" height="347.5" preserveAspectRatio="none"/>
@@ -45,7 +45,7 @@ The power is $P = RI^2$, and the current is squared. The power grows by a factor
 ### How power is shared in a circuit
 The same current flows through resistors in series (chapter *Resistors in series and in parallel*), so by Joule's law $P = RI^2$ a larger resistance gets a larger power. Resistors in parallel have the same voltage. Then it is best to calculate the power from the voltage: when $I = U : R$, the power is $P = U^2 : R$, and a smaller resistance gets a larger power.
 
-In the figure, the same $4\,\Omega$ and $8\,\Omega$ resistors are connected to a $12\,\text{V}$ source, first in series and then in parallel. In both connections the powers of the resistors add up to the power $UI$ given by the source, because energy is conserved. In the series connection $4.0\,\text{W} + 8.0\,\text{W} = 12\,\text{W}$, and the power of the source is $12\,\text{V} \cdot 1.0\,\text{A} = 12\,\text{W}$.
+In the figure, the same $4\,\Omega$ and $8\,\Omega$ resistors are connected to a $12\,\text{V}$ source, first in series and then in parallel. In both connections the powers of the resistors add up to the power $UI$ given by the source, because energy is conserved and the resistances of the wires and the source are neglected. In the series connection $4.0\,\text{W} + 8.0\,\text{W} = 12\,\text{W}$, and the power of the source is $12\,\text{V} \cdot 1.0\,\text{A} = 12\,\text{W}$.
 
 <svg data-fig="jako" viewBox="0 0 600 380" role="img" aria-label="Horizontal bar graph to scale: the powers P in watts of resistors of 4 ohms and 8 ohms connected to a 12 volt voltage source. At the top the series connection, where the same current 1.0 A flows through both: the power of the 4 ohm resistor is 4.0 W and that of the 8 ohm resistor 8.0 W, so the larger resistance gets the larger power. At the bottom the parallel connection, where the same voltage 12 V is across both: the power of the 4 ohm resistor is 36 W and that of the 8 ohm resistor 18 W, so the smaller resistance gets the larger power." style="max-width:100%;font-size:24px">
   <line x1="247.5" y1="318" x2="247.5" y2="24" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -125,7 +125,7 @@ The resistance of a resistor is $20\,\Omega$ and its voltage is $10\,\text{V}$. 
 The voltage is known, so $P = U^2 : R$. So $P = (10\,\text{V})^2 : 20\,\Omega$, so $P = 5.0\,\text{W}$.
 ```
 
-The electrical energy transformed in a component in a time $t$ is
+When the power stays constant, the electrical energy transformed in a component in a time $t$ is
 ```latex
 E = Pt
 ```
@@ -240,4 +240,4 @@ Another common mistake is to calculate the power of a resistor in series with th
 - The electric power $P = UI$ tells how many joules of electrical energy are transformed in a component per second. The unit is $1\,\text{W} = 1\,\text{V} \cdot 1\,\text{A}$.
 - Joule's law: the power transformed into internal energy in a resistor is $P = RI^2 = U^2 : R$. When the current through the same resistor doubles and its resistance stays the same, the power becomes four times larger.
 - In a series connection a larger resistance gets a larger power, in a parallel connection a smaller one. The powers of the components add up to the power of the source.
-- The energy is $E = Pt$. A resistor warms up until heat is transferred from it to the surroundings as fast as electrical energy arrives.
+- With constant power the energy is $E = Pt$. A resistor warms up until heat is transferred from it to the surroundings as fast as electrical energy arrives.

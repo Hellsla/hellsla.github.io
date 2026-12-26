@@ -409,7 +409,7 @@
     },
     {
      "text": "$10^{0}\\,\\Omega$",
-     "feedback": "Oikein: kaavalla $R = \\rho l : A$ ja arvoilla $\\rho \\approx 1{,}7\\cdot10^{-8}\\,\\Omega\\text{m}$, $l = 100\\,\\text{m}$, $A = 1{,}5\\cdot10^{-6}\\,\\text{m}^2$ saadaan $R \\approx 1\\,\\Omega$.",
+     "feedback": "Oikein: kaavalla $R = \\rho l : A$ ja arvoilla $\\rho \\approx 1{,}7\\cdot10^{-8}\\,\\Omega\\cdot\\text{m}$, $l = 100\\,\\text{m}$, $A = 1{,}5\\cdot10^{-6}\\,\\text{m}^2$ saadaan $R \\approx 1\\,\\Omega$.",
      "correct": true
     },
     {
@@ -425,10 +425,10 @@
    "reasons": [
     {
      "text": "Metallin resistanssi on aina yhtä suuri kuin sen resistiivisyys $\\rho$, joten $R \\approx 10^{-8}\\,\\Omega$.",
-     "feedback": "Resistiivisyys $\\rho$ on aineen ominaisuus, ja sen yksikkö on $\\Omega\\text{m}$. Johtimen resistanssi on $R = \\rho l : A$, joten se riippuu myös pituudesta ja poikkipinta-alasta."
+     "feedback": "Resistiivisyys $\\rho$ on aineen ominaisuus, ja sen yksikkö on $\\Omega\\cdot\\text{m}$. Johtimen resistanssi on $R = \\rho l : A$, joten se riippuu myös pituudesta ja poikkipinta-alasta."
     },
     {
-     "text": "Resistanssi on $R = \\rho l : A$, ja alan $1{,}5\\,\\text{mm}^2 = 1{,}5\\cdot10^{-6}\\,\\text{m}^2$ muunnos metreiksi tehdään ennen laskua.",
+     "text": "Resistanssi on $R = \\rho l : A$, ja alan $1{,}5\\,\\text{mm}^2 = 1{,}5\\cdot10^{-6}\\,\\text{m}^2$ muunnos neliömetreiksi tehdään ennen laskua.",
      "feedback": "Oikein: kaava $R = \\rho l : A$ ja ala neliömetreinä antavat suuruusluokan $10^{0}\\,\\Omega$.",
      "correct": true
     },

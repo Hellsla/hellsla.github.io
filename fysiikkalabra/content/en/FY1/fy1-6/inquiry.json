@@ -66,7 +66,7 @@
         },
         {
           "text": "About $30\\,\\text{m/s}$, because the speed increases by the same amount every second.",
-          "feedback": "The values of the model support this: in the table the speed increases by about $9.81\\,\\text{m/s}$ every second, so in three seconds it is about $29.4\\,\\text{m/s}$.",
+          "feedback": "This is exactly what happens in the model: in the table the speed increases by about $9.81\\,\\text{m/s}$ every second, so in three seconds it is about $29.4\\,\\text{m/s}$.",
           "correct": true
         },
         {
@@ -98,7 +98,7 @@
         },
         {
           "text": "The speeds of the balls are equal.",
-          "feedback": "The values of the model support this: when the mass $m_\\text{B}$ changes, the speed of ball B does not change and is the same as the speed of ball A, about $29.4\\,\\text{m/s}$.",
+          "feedback": "This is exactly what happens in the model: when the mass $m_\\text{B}$ changes, the speed of ball B does not change and is the same as the speed of ball A, about $29.4\\,\\text{m/s}$.",
           "correct": true
         },
         {
@@ -312,6 +312,20 @@
       }
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "How long does the formula $v = g\\,t$ hold in air?",
+      "prompt": "Choose air as the environment and set the masses to $m_\\text{A} = 1.0\\,\\text{kg}$ and $m_\\text{B} = 10\\,\\text{kg}$. Let us agree that the formula $v = g\\,t$ holds when the speed of the ball is at most $5\\,\\%$ smaller than $g\\,t$. Read the speeds every half second. Up to which moment does the formula hold for each ball? Why is the limit different although the balls are the same size?",
+      "model": "At $1.0\\,\\text{s}$ the speed of ball A is $9.5\\,\\text{m/s}$, while $g\\,t = 9.8\\,\\text{m/s}$: the difference is about $3\\,\\%$. At $1.5\\,\\text{s}$ the speed is $13.8\\,\\text{m/s}$ and $g\\,t = 14.7\\,\\text{m/s}$: the difference is about $6\\,\\%$. So the formula holds for ball A for about one second. The speed of ball B is still $37.5\\,\\text{m/s}$ at $4.0\\,\\text{s}$, while $g\\,t = 39.2\\,\\text{m/s}$: the difference is about $4\\,\\%$, so the formula holds for the whole time studied. Air resistance depends on the size and speed of the ball, so for balls of the same size it is equally large at the same speed. It slows the light ball more than the heavy one, so the light ball reaches the limit earlier. The numbers are values of the model, not measurements.",
+      "criteria": [
+        "I say that the formula holds for ball A for about $1.0\\,\\text{s}$ and for ball B for the whole time studied, $4.0\\,\\text{s}$, and I justify this with the speeds.",
+        "I say that for balls of the same size the air resistance is equally large at the same speed, but it slows the light ball more, so the light ball reaches the limit earlier.",
+        "I say that the numbers are values from the simulation model, not measurements."
+      ]
+    },
+    {
       "id": "data",
       "stage": "tutki",
       "type": "interpret",
@@ -349,7 +363,7 @@
         "exp-3"
       ],
       "title": "Conclusion from the experiments",
-      "prompt": "Write a conclusion based on your experiments: How does the speed of a falling object change in a vacuum? Does mass affect it? What does air change? Use the numbers from your tables.",
+      "prompt": "Write a conclusion based on your experiments: How does the speed of a falling object change in a vacuum? Does mass affect it? What does air change? Use the numbers from your tables. Also say whether the numbers are model values or measured results.",
       "criteria": [
         "I say that in a vacuum the speed increases by the same amount every second, about $9.81\\,\\text{m/s}$, and I name this the acceleration of free fall $g$.",
         "I use the numbers in the table to say that in a vacuum the speeds of balls with different masses are the same.",
@@ -545,7 +559,7 @@
       "prompt": "Explain in your own words why a feather falls more slowly than a hammer in air but equally fast in a vacuum, and how the acceleration of free fall can be read from a $(t, v)$ graph.",
       "criteria": [
         "I say that in a vacuum all objects have the same acceleration of free fall $g$ regardless of mass.",
-        "I say that air resistance slows the fall more the smaller the mass is for objects of the same size at the same speed, and that a feather has a large surface and a small mass, so it falls more slowly in air.",
+        "I say that air resistance slows the fall more the smaller the mass is for objects of the same shape and size at the same speed, and that a feather has a large surface and a small mass, so it falls more slowly in air.",
         "I say that the acceleration of free fall is the slope $\\dfrac{\\Delta v}{\\Delta t}$ of the line on the $(t, v)$ graph.",
         "I use the units correctly: speed in $\\text{m/s}$ and acceleration in $\\text{m/s}^2$."
       ],

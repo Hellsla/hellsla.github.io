@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: dc15fb6524535ded
+CONTENT-HASH: e0426bf0b1afdaaa
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] L2-05 Järkevyys — for science: the check uses $0{,}605\,\text{m/s}$, Sijoitus and Vastaus show $0{,}61\,\text{m/s}$, and $3{,}03 : 5{,}0$ is $0{,}606$; the third value appears unexplained — use one value or say where $0{,}605$ comes from.
+- [Minor] L2-08 Vastaus — "ei rajoita tarkkuutta tätä enempää" is hard for an S2 reader — e.g. "Kuvaajan arvot ovat ruudukon risteyksissä, joten ne voi lukea näin tarkasti."
 
 ## Checked
-- Changed spots at 390 px: 'yhtä suuri kuin siirtymä' and 'kertautuvat' (hidden blocks, LaTeX unrendered in the capture: wording only). The alt-text changes in figures.json are not visual.
-- Own captures from the current preview/ build; 1280 px not captured.
+- Own element captures from preview/fi-easy (screenshot.py and build.py not run), solutions opened, 390 px: L2-05, L2-08, L3-01, L3-02; 1280 px: L2-05.
+- v_vauhti, the fraction rows, the 3,52 reading and the new Järkevyys sentences render; no .katex-error, page width 390 and 1280.
+- The sticky stage bar across a capture is a capture artefact. Packet captures not opened; other unchanged content not re-judged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

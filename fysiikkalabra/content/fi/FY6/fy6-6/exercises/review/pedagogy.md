@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a6112170d6291997
+CONTENT-HASH: dd5754066f9271de
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises/exercises.json:142 — a student who rounds normally gets no explanation for 16 V — add a mistake: value 16, ”Raja-arvo pyöristetään alaspäin, jotta suurin sallittu teho ei ylity.”
+- exercises.json, fy6-6-L2-03 — carried over: a student who rounds normally to 16 V gets no explanation — add a mistake: value 16, "Raja-arvo pyöristetään alaspäin, jotta suurin sallittu teho ei ylity."
 
 ## Checked
-- L2-03: the shown answer is 15 V (limit rounded down, explained in the solution); the check accepts 15 and 15,8 V and rejects 16 V.
-- The mistake hint (250) still fits.
+- Delta: opiskelija wording, power explanation and the extra current digit read well and are consistent.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

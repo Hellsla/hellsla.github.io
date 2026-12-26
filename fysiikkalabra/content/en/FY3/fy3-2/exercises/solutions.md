@@ -217,7 +217,7 @@ Because the force grows steadily from zero, the graph is a straight line through
 **Substitution:**
 
 $$\begin{aligned} W &= 0.5 \cdot 10.0\,\text{N} \cdot 0.100\,\text{m} \\ &= 0.500\,\text{J} \\ h &= \dfrac{0.500\,\text{J}}{0.20\,\text{kg} \cdot 9.81\,\dfrac{\text{m}}{\text{s}^2}} = 0.2548\,\text{m} \\ &= 25.48\,\text{cm} \end{aligned}$$
-**Answer:** a) the force is approximately proportional to the extension, $F \approx 1.0\,\tfrac{\text{N}}{\text{cm}} \cdot s$; b) $W = 0.50\,\text{J}$; c) $25\,\text{cm}$ ($25.5\,\text{cm}$ before rounding), two significant figures like the mass $0.20\,\text{kg}$.
+**Answer:** a) the force is approximately proportional to the extension, $F \approx 1.0\,\tfrac{\text{N}}{\text{cm}} \cdot s$; b) $W = 0.50\,\text{J}$; c) $25\,\text{cm}$ ($25.48\,\text{cm}$ before rounding), two significant figures like the mass $0.20\,\text{kg}$.
 **Reasonableness:** If the force were $10.0\,\text{N}$ over the whole distance, the work would be $10.0\,\text{N} \cdot 0.100\,\text{m} = 1.0\,\text{J}$; the work of the triangle is half of this, because the average force is $5.0\,\text{N}$. The trapezium sum of the measured points gives the same: $0.020\,\text{m} \cdot 25.0\,\text{N} = 0.50\,\text{J}$. The weight of the object is $0.20\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \approx 2.0\,\text{N}$, and $2.0\,\text{N} \cdot 0.25\,\text{m} \approx 0.50\,\text{J}$.
 
 ## fy3-2-L3-05
@@ -233,7 +233,7 @@ From the line $h = 6.52\,\text{m}$ is read at $t = 8.0\,\text{s}$, so the slope 
 **Conversions:** All quantities are in SI units. Finally $1\,\text{kW} = 1000\,\text{W}$.
 **Substitution:**
 
-$$\begin{aligned} G &= 450\,\text{kg} \cdot 9.81\,\dfrac{\text{m}}{\text{s}^2} \\ &= 4414.5\,\text{N} \\ P &= 4414.5\,\text{N} \cdot 0.815\,\dfrac{\text{m}}{\text{s}} = 3598\,\text{W} \\ &= 3.598\,\text{kW} \\ P t &= 3598\,\text{W} \cdot 8.0\,\text{s} \\ &= 28\,780\,\text{J} \\ m g h &= 4414.5\,\text{N} \cdot 6.5\,\text{m} \\ &= 28\,690\,\text{J} \end{aligned}$$
+$$\begin{aligned} G &= 450\,\text{kg} \cdot 9.81\,\dfrac{\text{m}}{\text{s}^2} \\ &= 4414.5\,\text{N} \\ P &= 4414.5\,\text{N} \cdot 0.815\,\dfrac{\text{m}}{\text{s}} \approx 3598\,\text{W} \\ &= 3.598\,\text{kW} \\ P t &= 3598\,\text{W} \cdot 8.0\,\text{s} \\ &\approx 28\,780\,\text{J} \\ m g h &= 4414.5\,\text{N} \cdot 6.5\,\text{m} \\ &\approx 28\,690\,\text{J} \end{aligned}$$
 **Answer:** $3.6\,\text{kW}$, two significant figures like the mass and the height measurements.
 
 Justifications: a) the height grows steadily, so the velocity is approximately constant, $v \approx 0.82\,\text{m/s}$; b) as the lesson says, at constant velocity the lifting force is equal to the weight, as in the derivation of the formula $W = m g h$; d) the works are $28.8\,\text{kJ}$ and $28.7\,\text{kJ}$, that is, they differ by less than one percent.

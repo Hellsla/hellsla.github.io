@@ -208,7 +208,7 @@
    "luku": "fy4-2",
    "aihe": "fy4-kiihtyva-liike",
    "kasite": "Tasaisesti kiihtyvän liikkeen nopeus",
-   "maaritelma": "Nopeus kasvaa tasaisesti ajan mukana.",
+   "maaritelma": "Nopeus muuttuu tasaisesti ajan mukana.",
    "kaava": "v = v_0 + at",
    "kaava_puhe": "v on v nolla plus a kertaa t"
   },
@@ -423,7 +423,7 @@
    "luku": "fy4-14",
    "aihe": "fy4-kitka-ja-vastusvoimat",
    "kasite": "Väliaineen vastus",
-   "maaritelma": "Kaasu tai neste kohdistaa liikkuvaan kappaleeseen liikkeen suuntaa vastustavan voiman."
+   "maaritelma": "Kaasu tai neste kohdistaa liikkuvaan kappaleeseen voiman, joka vastustaa liikettä väliaineen suhteen."
   },
   {
    "id": "fy4-ilmanvastus",
@@ -577,7 +577,7 @@
    "luku": "fy4-9",
    "aihe": "fy4-liikemaara-ja-tormaykset",
    "kasite": "Voima-aikakuvaaja",
-   "maaritelma": "Kuvaajan ja aika-akselin välinen pinta-ala antaa kappaleen saaman impulssin."
+   "maaritelma": "Voiman $(t, F)$-kuvaajan ja aika-akselin välinen etumerkillinen pinta-ala antaa voiman impulssin; kun voima on kokonaisvoima, impulssi on yhtä suuri kuin kappaleen liikemäärän muutos."
   },
   {
    "id": "fy4-liikemaaran-sailyminen",
@@ -671,9 +671,9 @@
    "luku": "fy4-11",
    "aihe": "fy4-kiihtyva-liike",
    "kasite": "Hidastuvuus",
-   "maaritelma": "Jarrutuksen kiihtyvyyden suuruus; vaakasuoralla tiellä täysjarrutuksessa sen määrää renkaiden ja tien välinen lepokitkakerroin.",
-   "kaava": "a = \\mu_0 g",
-   "kaava_puhe": "a on myy nolla kertaa g"
+   "maaritelma": "Jarrutuksen kiihtyvyyden suuruus; vaakasuoralla tiellä, kun muut vaakavoimat jätetään huomiotta, sen suurimman arvon määrää renkaiden ja tien välinen lepokitkakerroin.",
+   "kaava": "a_\\text{max} = \\mu_0 g",
+   "kaava_puhe": "a max on myy nolla kertaa g"
   },
   {
    "id": "fy4-kohtaaminen",
@@ -787,7 +787,7 @@
    "luku": "fy4-15",
    "aihe": "fy4-tyo-ja-mekaaninen-energia",
    "kasite": "Nimellisteho",
-   "maaritelma": "Suurin sähköteho, jolle voimala on mitoitettu; sitä kovemmassa tuulessa tuulivoimalan teho ei enää kasva."
+   "maaritelma": "Suurin sähköteho, jolle voimala on mitoitettu; kun tuuli on niin kova, että tämä teho saavutetaan, tuulivoimalan teho ei enää kasva tuulen voimistuessa."
   },
   {
    "id": "fy4-nollataso",
@@ -803,7 +803,7 @@
    "luku": "fy4-8",
    "aihe": "fy4-tyo-ja-mekaaninen-energia",
    "kasite": "Kitkan työ",
-   "maaritelma": "Liukukitkan tekemä negatiivinen työ; suoralla pinnalla se riippuu kuljetun matkan vaakasuorasta pituudesta $x$.",
+   "maaritelma": "Liukukitkan tekemä negatiivinen työ; kun pinta on suora, kitkakerroin sama koko matkalla ja pintaa vastaan kohtisuorassa vaikuttavat vain paino ja tukivoima, se riippuu matkan vaakasuorasta pituudesta $x$.",
    "kaava": "W_\\mu = -\\mu m g x",
    "kaava_puhe": "W myy on miinus myy kertaa m kertaa g kertaa x"
   }

@@ -10,7 +10,7 @@
 An electric circuit often has more than one resistor or lamp. Two resistors can be connected to a battery in two ways: one after the other in the same loop, that is, in series, or in separate branches between the same two points, that is, in parallel. The way they are connected decides how the current and the voltage are shared between the resistors and how large a current leaves the battery. In this chapter the battery is ideal, that is, the voltage between its terminals does not depend on the current, and the resistance of the wires is ignored.
 
 ### Series connection
-In a series connection the resistors are one after the other, and the charges have only one route. So the same current $I$ passes through every resistor. Current is not used up in a resistor: charge does not vanish or pile up anywhere in the circuit. The voltage across a resistor tells how much of the electrical energy of each charge is transformed into internal energy of the resistor, which is transferred to the surroundings as heat. The battery voltage is shared between the resistors, $U = U_1 + U_2$. By Ohm's law $U_1 = R_1 I$ and $U_2 = R_2 I$, so the larger voltage is across the larger resistance.
+In a series connection the resistors are one after the other, and the charges have only one route. So the same current $I$ passes through every resistor. Current is not used up in a resistor: charge does not vanish or pile up anywhere in the circuit. The voltage across a resistor tells how much electrical energy is transformed in it into internal energy per unit of charge passing through. The internal energy is transferred to the surroundings as heat. The battery voltage is shared between the resistors, $U = U_1 + U_2$. By Ohm's law $U_1 = R_1 I$ and $U_2 = R_2 I$, so the larger voltage is across the larger resistance.
 
 <svg data-fig="series" viewBox="0 0 600 344" role="img" aria-label="Circuit diagram, not to scale: a battery and two resistors R1 and R2 in series in the same loop. Purple current arrows run from the positive terminal of the battery through R1 and R2 and back to the negative terminal, and the label of every arrow is the same, I. The voltages U1 and U2, marked with blue brackets, are across the resistors, and the battery voltage is U." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-4-series.webp" x="0" y="0" width="600" height="355" preserveAspectRatio="none"/>
@@ -217,7 +217,7 @@ By $R = \tfrac{R_1 R_2}{R_1 + R_2}$, $R = \tfrac{12\,\Omega \cdot 4.0\,\Omega}{1
 ```
 
 ### Mixed connection
-Many circuits have both resistors in series and resistors in parallel. The solution goes step by step, from the inside out:
+Many circuits have both resistors in series and resistors in parallel. The solution goes step by step, from the inside out: replace one part that is clearly in series or in parallel with a single resistor at a time (not every circuit can be simplified this way). In the circuit below:
 
 1. Replace the parallel resistors $R_2$ and $R_3$ with a single resistor $R_{23}$ using the formula for a parallel connection.
 2. The resistor $R_1$ is in series with it, so the total resistance is $R = R_1 + R_{23}$.
@@ -310,4 +310,4 @@ Another common mistake is to think that every added resistor increases the total
 - In a series connection the same current passes through every resistor, the voltages add up, $U = U_1 + U_2$, and the total resistance is $R = R_1 + R_2 + \dots$
 - In a parallel connection the same voltage is across every branch, the currents add up, $I = I_1 + I_2$, and $\tfrac{1}{R} = \tfrac{1}{R_1} + \tfrac{1}{R_2} + \dots$. The total resistance is smaller than the smallest of the branch resistances.
 - When a component connected in series breaks, the current stops in the whole circuit; when a parallel branch breaks, it stops only in that branch.
-- The total resistance of a mixed connection is calculated step by step: first the parallel parts, then those connected in series.
+- The total resistance of a mixed connection is calculated step by step: replace one part that is in series or in parallel with a single resistor at a time.

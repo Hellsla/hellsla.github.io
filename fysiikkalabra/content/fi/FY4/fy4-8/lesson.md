@@ -11,7 +11,7 @@
 ### Mekaaninen energia vaihtaa muotoaan
 Luvussa *Liike-energia, potentiaalienergia ja mekaaninen energia* opit, että kappaleen mekaaninen energia on sen liike-energian ja potentiaalienergian summa, $E_\text{mek} = E_\text{k} + E_\text{p}$. Kun vuoristoradan vaunu rullaa laaksoon, sen korkeus pienenee ja nopeus kasvaa: potentiaalienergiaa muuttuu liike-energiaksi. Kun vaunu nousee vastakkaista rinnettä, liike-energiaa muuttuu takaisin potentiaalienergiaksi. Jos kitkaa ja ilmanvastusta ei ole, vaunu nousee täsmälleen lähtökorkeudelleen ja pysähtyy siellä hetkeksi. Mekaaninen energia on silloin joka hetki yhtä suuri, vaikka sen muoto vaihtuu. Tätä sanotaan **mekaanisen energian säilymiseksi**.
 
-<svg data-fig="laakso" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: vuoristoradan vaunu kaarevassa laaksossa ilman kitkaa ja ilmanvastusta. Vaunu lähtee levosta vasemmalta korkeudelta h (kohta 1), ohittaa puolen korkeuden (kohta 2) ja laakson pohjan (kohta 3) ja pysähtyy oikealla samalle korkeudelle h (kohta 4). Siniset nuolet ovat vaunun nopeus, pohjalla suurin. Alla kunkin kohdan energiapalkit: vihreä potentiaalienergia ja sininen liike-energia. Kohdassa 1 ja 4 on vain potentiaalienergiaa, kohdassa 3 vain liike-energiaa ja kohdassa 2 puolet kumpaakin. Palkkien summa on joka kohdassa yhtä suuri." style="max-width:100%;font-size:24px">
+<svg data-fig="laakso" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: vuoristoradan vaunu kaarevassa laaksossa ilman kitkaa ja ilmanvastusta. Vaunu lähtee levosta vasemmalta korkeudelta h (kohta 1), ohittaa puolen korkeuden (kohta 2) ja laakson pohjan (kohta 3) ja pysähtyy oikealla samalle korkeudelle h (kohta 4). Siniset nuolet ovat vaunun nopeus, pohjalla suurin. Alla kunkin kohdan energiapalkit: vihreä potentiaalienergia ja oranssi liike-energia. Kohdassa 1 ja 4 on vain potentiaalienergiaa, kohdassa 3 vain liike-energiaa ja kohdassa 2 puolet kumpaakin. Palkkien summa on joka kohdassa yhtä suuri." style="max-width:100%;font-size:24px">
   <rect x="14" y="236" width="572" height="10" fill="#f1dfb5"/>
   <line x1="227.5" y1="225.5" x2="227.5" y2="236" stroke="#c4ccd4" stroke-width="3" stroke-linecap="butt"/>
   <line x1="372.5" y1="225.5" x2="372.5" y2="236" stroke="#c4ccd4" stroke-width="3" stroke-linecap="butt"/>
@@ -70,19 +70,19 @@ Luvussa *Liike-energia, potentiaalienergia ja mekaaninen energia* opit, että ka
   <rect x="108" y="282" width="20" height="70" fill="#2b8a3e"/>
   <foreignObject x="120" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1$</div></foreignObject>
   <rect x="228" y="317" width="20" height="35" fill="#2b8a3e"/>
-  <rect x="252" y="317" width="20" height="35" fill="#1971c2"/>
+  <rect x="252" y="317" width="20" height="35" fill="#e8590c"/>
   <foreignObject x="240" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
-  <rect x="372" y="282" width="20" height="70" fill="#1971c2"/>
+  <rect x="372" y="282" width="20" height="70" fill="#e8590c"/>
   <foreignObject x="360" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3$</div></foreignObject>
   <rect x="468" y="282" width="20" height="70" fill="#2b8a3e"/>
   <foreignObject x="480" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
   <rect x="24" y="290" width="16" height="16" fill="#2b8a3e"/>
   <foreignObject x="46" y="283.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$E_\text{p}$</div></foreignObject>
-  <rect x="24" y="326" width="16" height="16" fill="#1971c2"/>
-  <foreignObject x="46" y="319.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$E_\text{k}$</div></foreignObject>
+  <rect x="24" y="326" width="16" height="16" fill="#e8590c"/>
+  <foreignObject x="46" y="319.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
 </svg>
 
-Kaikki vaunuun vaikuttavat voimat eivät muuta sen energiaa. Paino tekee työtä, kun vaunu laskee tai nousee, ja juuri tämä työ muuttaa potentiaalienergiaa liike-energiaksi ja takaisin. Radan tukivoima on kohtisuorassa radan pintaa ja siis myös liikettä vastaan, joten se ei tee työtä. Siksi mekaaninen energia säilyy, kun vain paino tekee työtä, olipa rata kuinka mutkainen tahansa. Vaunun nopeus missä tahansa kohdassa riippuu silloin vain siitä, kuinka paljon alemmas se on lähtökohdasta laskeutunut, eikä radan muodosta tai vaunun massasta.
+Kaikki vaunuun vaikuttavat voimat eivät muuta sen energiaa. Paino tekee työtä, kun vaunu laskee tai nousee, ja juuri tämä työ muuttaa potentiaalienergiaa liike-energiaksi ja takaisin. Radan tukivoima on kohtisuorassa radan pintaa ja siis myös liikettä vastaan, joten se ei tee työtä. Siksi mekaaninen energia säilyy, kun vain paino tekee työtä, olipa rata kuinka mutkainen tahansa. Levosta lähteneen vaunun nopeus missä tahansa kohdassa riippuu silloin vain siitä, kuinka paljon alemmas se on lähtökohdasta laskeutunut, eikä radan muodosta tai vaunun massasta.
 
 ```pysahdy
 Kaksi vaunua, joista toinen on kaksi kertaa raskaampi, lähtee levosta saman mäen huipulta kitkattomalle radalle. Kumpi on laakson pohjalla nopeampi?
@@ -91,7 +91,7 @@ Ne ovat yhtä nopeita. Nopeus riippuu vain siitä, kuinka paljon alemmas vaunu o
 ```
 
 ### Työ siirtää energiaa
-Luvussa *Työ ja energia* opit, että voima tekee työtä, kun kappale liikkuu voiman suuntaan. Nyt tarvitaan myös työn etumerkki. Voima tekee positiivista työtä, kun sillä on liikkeen suuntainen komponentti: se lisää kappaleen energiaa. Liikettä vastustava voima, kuten kitka, tekee negatiivista työtä: se vähentää kappaleen energiaa. Liikettä vastaan kohtisuora voima, kuten tukivoima, ei tee työtä lainkaan. Työn yksikkö on sama kuin energian, joule.
+Luvussa *Työ ja energia* opit, että voima tekee työtä, kun kappale liikkuu voiman suuntaan. Nyt tarvitaan myös työn etumerkki. Voima tekee positiivista työtä, kun sillä on liikkeen suuntainen komponentti: se lisää kappaleen energiaa. Liikettä vastustava voima, kuten kitka, tekee negatiivista työtä: se vähentää kappaleen energiaa. Liikettä vastaan kohtisuora voima, kuten paikallaan olevan pinnan tukivoima, ei tee työtä lainkaan. Liikkuva alusta, kuten hissin lattia, voi tehdä tukivoimallaan työtä. Työn yksikkö on sama kuin energian, joule.
 
 <svg data-fig="tyo" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva kolmesta tilanteesta, joissa laatikko liikkuu lattialla oikealle; sininen nuoli on laatikon nopeus. Vasemmalla laatikkoa vedetään liikkeen suuntaan voimalla F, joten voima tekee positiivista työtä, W &gt; 0. Keskellä kitkavoima F_μ vaikuttaa lattian pinnasta liikettä vastaan, joten se tekee negatiivista työtä, W &lt; 0. Oikealla lattian tukivoima N on kohtisuorassa liikettä vastaan, joten se ei tee työtä, W = 0." style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-8-tyo.webp" x="1.2" y="0" width="597" height="338.3" preserveAspectRatio="none"/>
@@ -158,30 +158,30 @@ Kokonaistyö jaetaan kahteen osaan: painon tekemään työhön $W_G$ ja kaikkien
 ```kaavat
 mekaniikan energiaperiaate :: E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}
 ```
-missä indeksi $0$ tarkoittaa alkutilannetta ja suure ilman indeksiä lopputilannetta, $E_\text{k} = \tfrac{1}{2} mv^2$ on liike-energia, $E_\text{p} = mgh$ potentiaalienergia korkeudella $h$ valitusta nollatasosta ja $W$ muiden voimien kuin painon tekemä työ ($\text{J}$). Sanoin: mekaanisen energian muutos on yhtä suuri kuin muiden voimien kuin painon tekemä työ, $\Delta E_\text{mek} = W$. Nollatason saa valita vapaasti, esimerkiksi tilanteen alimpaan kohtaan, koska vain korkeuden muutos vaikuttaa tulokseen.
+missä indeksi $0$ tarkoittaa alkutilannetta ja suure ilman indeksiä lopputilannetta, $E_\text{k} = \tfrac{1}{2} mv^2$ on liike-energia, $E_\text{p} = mgh$ potentiaalienergia korkeudella $h$ valitusta nollatasosta ja $W$ muiden voimien kuin painon tekemä työ ($\text{J}$). Sanoin: mekaanisen energian muutos on yhtä suuri kuin muiden voimien kuin painon tekemä työ, $\Delta E_\text{mek} = W$. Yleisesti muutos on niiden voimien työ, joiden potentiaalienergiaa ei ole laskettu mekaaniseen energiaan. Tässä mukana on vain painon potentiaalienergia. Nollatason saa valita vapaasti, esimerkiksi tilanteen alimpaan kohtaan, koska vain korkeuden muutos vaikuttaa tulokseen.
 
 <svg data-fig="palkit" viewBox="0 0 600 360" role="img" aria-label="Energiapalkit, kaavakuva mittakaavassa: alussa kappaleella on vain potentiaalienergiaa E_p0, liike-energia E_k0 on nolla. Kitka tekee negatiivisen työn W, jonka palkki osoittaa nollatasosta alaspäin. Lopussa kappaleella on vain liike-energiaa E_k ja potentiaalienergia E_p on nolla. Katkoviiva alun mekaanisen energian korkeudella näyttää, että loppuenergia on alkuenergiaa pienempi juuri kitkan työn verran." style="max-width:100%;font-size:24px">
   <foreignObject x="78.5" y="11.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alussa}$</div></foreignObject>
   <foreignObject x="432.5" y="11.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lopussa}$</div></foreignObject>
   <line x1="30" y1="232" x2="570" y2="232" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <rect x="140" y="72" width="40" height="160" fill="#2b8a3e"/>
-  <rect x="280" y="232" width="40" height="64" fill="#e8590c"/>
-  <rect x="420" y="136" width="40" height="96" fill="#1971c2"/>
+  <rect x="280" y="232" width="40" height="64" fill="#7048e8"/>
+  <rect x="420" y="136" width="40" height="96" fill="#e8590c"/>
   <foreignObject x="220" y="135.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
   <foreignObject x="360" y="135.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$=$</div></foreignObject>
   <line x1="180" y1="72" x2="540" y2="72" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <path d="M470,72 h8 V136 h-8" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
-  <foreignObject x="486" y="89.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$|W|$</div></foreignObject>
-  <foreignObject x="57.5" y="317.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$E_{\text{k}0}$</div></foreignObject>
+  <path d="M470,72 h8 V136 h-8" fill="none" stroke="#7048e8" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="486" y="89.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$|W|$</div></foreignObject>
+  <foreignObject x="57.5" y="317.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$E_{\text{k}0}$</div></foreignObject>
   <foreignObject x="137.5" y="317.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$E_{\text{p}0}$</div></foreignObject>
-  <foreignObject x="290" y="317.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$W$</div></foreignObject>
-  <foreignObject x="423.5" y="317.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$E_\text{k}$</div></foreignObject>
+  <foreignObject x="290" y="317.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$W$</div></foreignObject>
+  <foreignObject x="423.5" y="317.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
   <foreignObject x="503.5" y="317.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$E_\text{p}$</div></foreignObject>
   <foreignObject x="70" y="199.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
   <foreignObject x="510" y="199.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
 </svg>
 
-Kun kappale liikkuu paikallaan olevaa alustaa tai ilmaa vasten, kitka ja ilmanvastus vastustavat liikettä ja tekevät negatiivista työtä, joten ne pienentävät mekaanista energiaa. (Liikkuva alusta tai tuuli voi tehdä myös positiivista työtä, esimerkiksi kuljetinhihna kantaa laatikkoa.) Vetävä köysi tai moottori voi tehdä positiivista työtä ja kasvattaa sitä, kuten ketjuhissi, joka nostaa junaa. Jos muut voimat eivät tee työtä, $W = 0$, ja energiaperiaatteesta tulee **mekaanisen energian säilymislaki**:
+Kun kappale liukuu paikallaan olevaa alustaa pitkin tai liikkuu paikallaan olevassa ilmassa, liukukitka ja ilmanvastus vastustavat liikettä ja tekevät negatiivista työtä, joten ne pienentävät mekaanista energiaa. (Liikkuva alusta tai tuuli voi tehdä myös positiivista työtä, esimerkiksi kuljetinhihna kantaa laatikkoa.) Vetävä köysi tai moottori voi tehdä positiivista työtä ja kasvattaa sitä, kuten ketjuhissi, joka nostaa junaa. Jos muut voimat eivät tee työtä, $W = 0$, ja energiaperiaatteesta tulee **mekaanisen energian säilymislaki**:
 ```kaavat
 mekaanisen energian säilymislaki :: E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}
 ```
@@ -245,7 +245,7 @@ Moni ajattelee, että raskaampi kappale on mäen alla nopeampi. Kun kitka ja ilm
 Toinen virhe on sanoa, että kitka hävittää energiaa. Kitka pienentää mekaanista energiaa, mutta yhtä suuri määrä energiaa siirtyy sisäenergiaksi, ja kokonaisenergia säilyy. Kolmas virhe on laskea kitkan työ korkeuserosta. Kitkan työ on kitkavoima kertaa kuljettu matka pitkin rataa. Kun vastusvoima on yhtä suuri, pitkällä loivalla radalla mekaanista energiaa muuttuu sisäenergiaksi enemmän kuin lyhyellä jyrkällä, vaikka korkeusero olisi sama. Neljäs virhe on laskea painon työ kahteen kertaan. Energiaperiaatteessa painon työ on jo mukana potentiaalienergian muutoksena, joten työhön $W$ kuuluvat vain muut voimat, kuten kitka, ilmanvastus tai vetävä köysi. Jos kirjoitat $mgh$:n sekä potentiaalienergiaksi että työksi, tulos on väärä.
 
 ## Tiivistelmä
-- Mekaaninen energia $E_\text{mek} = E_\text{k} + E_\text{p}$ säilyy, kun vain paino tekee työtä eli kitkan ja ilmanvastuksen voi jättää huomiotta eikä mikään vedä tai työnnä. Tukivoima ei tee työtä, koska se on kohtisuorassa liikettä vastaan.
+- Mekaaninen energia $E_\text{mek} = E_\text{k} + E_\text{p}$ säilyy, kun vain paino tekee työtä eli kitkan ja ilmanvastuksen voi jättää huomiotta eikä mikään vedä tai työnnä. Paikallaan olevan radan tukivoima ei tee työtä, koska se on kohtisuorassa liikettä vastaan.
 - Voima tekee työtä liikkeen suuntaisella komponentillaan, $W = F s$, kun kappale liikkuu yhteen suuntaan: positiivista liikkeen suuntaan ja negatiivista liikettä vastaan.
 - Kokonaisvoiman tekemä työ on yhtä suuri kuin liike-energian muutos, $W = \Delta E_\text{k}$.
 - Energiaperiaate: mekaanisen energian muutos on muiden voimien kuin painon tekemä työ, $\Delta E_\text{mek} = W$. Kitka ja ilmanvastus muuttavat mekaanista energiaa sisäenergiaksi, ja kokonaisenergia säilyy.

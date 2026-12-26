@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9beb18720bc8c263
+CONTENT-HASH: 8b2a9ab7d41ccea6
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- potential hints checked against L1-08, L2-02 and L3-01; each points to the path from the zero point without the answer; L3-03 and L3-05 wording is clear.
+- Delta: SI-unit wording, voltage wording, current-law labels and the new circuit description are clear and give no answer away.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

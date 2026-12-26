@@ -2,7 +2,7 @@
 
 > **Miksi** pudonnut omena syöksyy Maata kohti, mutta Maa ei näytä liikahtavankaan omenaa kohti?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: omenapuu kesäillan hämärässä niityllä. Yksi omena on irronnut oksasta ja on puolivälissä matkalla maahan; sen perässä on liikeviivoja. Taivaalla, puun oikealla puolella, paistaa täysikuu." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: omenapuu syyskuun illan hämärässä niityllä. Yksi omena on irronnut oksasta ja on puolivälissä matkalla maahan; sen perässä on liikeviivoja. Taivaalla, puun oikealla puolella, paistaa täysikuu." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

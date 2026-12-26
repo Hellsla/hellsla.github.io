@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: aa32f5bea7a1b257
+CONTENT-HASH: 5eb3cb28184e121c
 
 ## Blocking
 None.
@@ -8,9 +8,4 @@ None.
 None.
 
 ## Checked
-- Recomputed: 4.806e-16 J, 3.248e7 m/s (11 % of c), 5 keV about 4.2e7 m/s, 42.0 km/s, 300 eV, 1.0e-7 J, 500 eV: proton 310 km/s, electron 13 000 km/s, ratio 43.
-- Equipotential figure (rendered with labels): 50 V and 1.0 cm between neighbouring lines, field lines evenly spaced and perpendicular to them, 5000 V/m.
-- Figure of gravity and field: mg and qE start at the body and point down; the work expressions match.
-- Signs: E_p = qV, the potential energy of an electron falls at a higher potential; options, feedback and summary agree.
-- Simulation judged from its code: constant acceleration, energy computed from the speed; the drawing change moved only the start of the force arrow.
-- The non-relativistic expression is justified in the example and in the model text.
+- batch delta review: the prompt's new last sentence agrees with the criterion on model values and the model answer's end. Experiment 2 is now core: the criteria on particle, speed and double charge rest on it; U and d are locked and only the particle varies, so it isolates the charge and mass. Recomputed 309 and 13 262 km/s, 500 and 1000 eV, 20 000 and 5000 V/m, right. Simulation not rerun.

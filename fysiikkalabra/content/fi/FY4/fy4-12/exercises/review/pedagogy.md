@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 55b7c15a652a370d
+CONTENT-HASH: 4aa765f99b6163b6
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md, L2-07 — "Taulukon ajan A on edellä, kun B lähtee …" is a reason: "koska B lähtee …" would read more clearly.
-- solutions.md, L3-04 — carried over: the answer is about 270 m but the margin is 33 m (from the unrounded 267 m); write "(300 m − 267 m)".
-- L3-04 solution — the figure already shows 147, 120 and 267 m before the Formula and Substitution steps compute them; it could stand after the substitution. Figure approved as drawn; no change asked.
+- content/fi/FY4/fy4-12/exercises/solutions.md (L2 model answer on the speed graph) — "koska leikkauspiste ei ole kohtaaminen" repeats the claim as its own reason — "koska leikkauspiste kertoo vain, että nopeudet ovat yhtä suuret."
+- content/fi/FY4/fy4-12/exercises/solutions.md (fy4-12-L3-05) — x = 52,5 m is followed by the answer 52 m, which looks like wrong rounding — show x = 52,46 m.
+- content/fi/FY4/fy4-12/exercises/solutions.md (fy4-12-L2-07, Vastaus) — 6,0 s is itself a result, so it cannot justify the two figures — "kuten taulukon ajoissa."
+- content/fi/FY4/fy4-12/exercises/solutions.md (fy4-12-L2-07, Periaate) — "Taulukon ajan A on edellä, kun B lähtee" reads oddly — "Taulukon ajan A on edellä, koska B lähtee samasta paikasta hitaampana."
 
 ## Checked
-- Changes since the report commit c136763753 (git diff): solutions.md only, the L2-07 principle sentence and the figure line in L3-04.
-- "Taulukon ajan A on edellä" is now correct: B catches A only at 12 s, beyond the table's 10 s.
-- The new figure fy4-12/ohitus in the L3-04 solution (approved by the teacher as drawn): captured at 360 px from the existing preview/ page in this language. Two scale drawings (truck frame 10 + 12 + 5,0 = 27 m; road 147 m + 120 m = 267 m) agree with the text, sit after the principle paragraphs and show what they explain; labels are legible, and the vehicles differ in size as well as colour. It is inside the solution, so it discloses nothing before the student acts.
-- Delta review: only these changes were read (with the surrounding task and solution); the rest of the set was not reread and rests on the earlier PASS.
+- L1-03: the half-of-final-speed rule is now rightly limited to motion from rest.
+- L3-05: the added decimals make the chain 8,485 to 7,243 to 8,743 s followable; the answer 52 m is unchanged.
+- Delta only; no captures opened.

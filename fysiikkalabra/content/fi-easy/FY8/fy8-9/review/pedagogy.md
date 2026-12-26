@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e9730de29572413d
+CONTENT-HASH: fd8ff4f9564a9041
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:5 — carried over, not re-read: "puolittuu aina samassa ajassa" on the first screen hints at Ennuste 1. — "selittämään, miten satunnaisesti hajoavista ytimistä syntyy säännöllinen hajoamislaki."
-- lesson.md:136 — carried over: broken sentence. — "Aktiivisuus on $A = \lambda N$, ja $\lambda$ on vakio."
-- lesson.md:11 — carried over: "Ei voi ennustaa, mikä ydin hajoaa seuraavaksi."
-- inquiry.json (sovitus) — carried over: a non-optional task needs Graphical Analysis Pro. — "Jos ohjelmaa ei ole, avaa vihje 3."
-- inquiry.json — carried over: the workload fills a whole hour. — Mark "virhe" optional.
+- content/fi-easy/FY8/fy8-9/inquiry.json:268 — the series table no longer says what its cells are — add before it "Taulukossa on jäljellä olevien ytimien määrä $N$."
+- content/fi-easy/FY8/fy8-9/inquiry.json:378 — the answer no longer says why three figures — "Vastauksessa on kolme merkitsevää numeroa, kuten pulssimäärissä."
+- content/fi-easy/FY8/fy8-9/lesson.md:14 — "nuklidiksi" is a hard word with no explanation — add "Nuklidi on ydinlaji, jossa on tietty määrä protoneja ja neutroneja."
 
 ## Checked
-- Delta review: read the packet's header, previous report, diff and instructions only.
-- "näin säännöllisesti" is now "niin säännöllisesti" in the lead and the reflect prompt; correct Finnish, discloses nothing.
-- The rest rests on the earlier PASS; not re-read. No captures opened.
+- Delta only: decay sentence now separates alpha/beta from gamma decay; unpredictability and probability follow as before.
+- Model answer: the series table and the summary table agree with the former single table (all 20 counts).
+- Sovitus solution: "several per cent" uncertainty agrees with the 1.6 % difference from the literature value.

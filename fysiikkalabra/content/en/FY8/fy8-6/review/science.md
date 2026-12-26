@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e004e6a8fb79f15b
+CONTENT-HASH: f0edfc9cf231a300
 
 ## Blocking
 
 ## Polish
-- The three polish items of the previous report (exit ticket "threshold"; "about 0.1 V lower"; "as in real LEDs") concern text this diff does not change.
+- content/en/FY8/fy8-6/inquiry.json:226 — "the electron creates a photon only when this energy is approximately the energy of the photon" is stricter than the new wording elsewhere (the threshold is not sharp) — write "photons are created in large numbers only when …", as in line 416.
+- content/en/FY8/fy8-6/inquiry.json:346 — "An LED starts to emit radiation when …" has the same sharp threshold — write "The current and light of an LED grow steeply when …".
 
 ## Checked
-- Delta review. Read: the diff, the previous report, the start of the theory, and by search the reflection prompt and the threshold-voltage passages of lesson.md. The rest of the lesson was not read again.
-- The new question "why do LEDs of different colours light up at different voltages" is true in the lesson's model: colour sets hf ≈ E_g, and eU_k ≈ hf, so the threshold voltage differs. The theory and the summary answer it.
-- It no longer says which colour needs the higher voltage; the summary still teaches the direction (shorter wavelength, greater threshold voltage).
-- The reflection prompt repeats the same question, and both say the same as the Finnish.
-- No number, formula, option or experiment is in the diff. No screenshot opened.
-- Hash the same at the start and the end.
+- batch delta review: the threshold is now a steep rise and not a sharp limit, which is right (thermal energy of the carriers) and agrees between theory, summary, feedback and the last model answer; the slope 5.6 mA per 0.10 V fits 6.7 to 28.9 mA from 2.00 to 2.40 V. Photon energies 1.97 eV (630 nm) and 2.64 eV (470 nm) recomputed. One correct option in each changed prediction. Hash unchanged at start and end.

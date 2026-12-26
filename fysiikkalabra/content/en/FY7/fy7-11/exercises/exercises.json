@@ -271,7 +271,7 @@
     {
       "id": "fy7-11-L3-01",
       "level": 3,
-      "text": "The apex angle of a crown-glass prism is $50.0^\\circ$. A narrow beam of white light enters the prism from air at an angle of incidence of $45.0^\\circ$. The refractive index of the glass is $1.5143$ for red light and $1.5302$ for violet. What is the angle between the red and violet rays leaving the prism? Calculate the angles of the intermediate steps to the nearest hundredth of a degree.",
+      "text": "The apex angle of a crown-glass prism is $50.0^\\circ$. A narrow beam of white light enters the prism from air at an angle of incidence of $45.0^\\circ$. The refractive index of the glass is $1.5143$ for red light and $1.5302$ for violet. What is the angle between the red and violet rays leaving the prism? Do not round intermediate results.",
       "answer": 0.9659,
       "unit": "°",
       "tolerance": 0.02

@@ -78,7 +78,7 @@
      "p": "**Linearly polarised** light: oscillation in the same direction all the time."
     },
     {
-     "p": "Sound is a longitudinal wave, so it cannot be polarised."
+     "p": "Sound in air is a longitudinal wave, so it cannot be polarised."
     }
    ],
    "right": [
@@ -325,7 +325,7 @@
    "cols": "",
    "left": [
     {
-     "p": "At **Brewster's angle** the reflected light is **completely** polarised, and $\\alpha_2 = 90^\\circ - \\alpha_\\text{B}$.",
+     "p": "At **Brewster's angle** the light reflected from a transparent substance is **completely** polarised, and $\\alpha_2 = 90^\\circ - \\alpha_\\text{B}$.",
      "f": false
     },
     {

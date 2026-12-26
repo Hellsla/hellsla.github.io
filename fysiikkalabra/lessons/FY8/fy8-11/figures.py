@@ -45,7 +45,7 @@ def sidosenergia():
     f = Fig("fy811-bpn", 380, "Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina massaluvun "
             "funktiona, massaluku nollasta 240:een. Pisteet on laskettu atomimassoista: deuterium 1,1, helium-4 7,1, "
             "hiili-12 7,7, rauta-56 8,8, krypton-92 8,5, barium-141 8,3 ja uraani-235 7,6 megaelektronivolttia. Käyrä "
-            "nousee jyrkästi kevyillä ytimillä, on korkeimmillaan raudan kohdalla ja laskee loivasti raskaita ytimiä kohti. "
+            "nousee jyrkästi kevyillä ytimillä, on korkeimmillaan raudan ja nikkelin kohdalla ja laskee loivasti raskaita ytimiä kohti. "
             "Vasemmalla nuoli kevyistä ytimistä viistosti oikealle ylöspäin kohti huippua: fuusio. Oikealla nuoli uraanista "
             "viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio.")
     ax = Axes(f, (96, 318), (500, 72), x=(0, 240), y=(0, 10), xticks=[40, 80, 120, 160, 200, 240], yticks=[2, 4, 6, 8, 10],

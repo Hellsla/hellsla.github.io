@@ -25,7 +25,8 @@ a["koe1-R-mistake-IU"] = (1.5 / R_RES) / 1.5          # mistake: I : U = 0,10 (1
 # koe 2 (lamp) and prediction 1: U 1,5 V -> 3,0 V
 a["lamp-R-0.5"] = lamp_R(0.5); a["lamp-I-0.5"] = 0.5 / lamp_R(0.5)     # 4,75 Ω, 0,105 A
 a["lamp-R-1.0"] = lamp_R(1.0); a["lamp-I-1.0"] = 1.0 / lamp_R(1.0)     # 6,69 Ω, 0,149 A
-a["lamp-R-1.5"] = lamp_R(1.5); a["lamp-I-1.5"] = 1.5 / lamp_R(1.5)     # 8,26 Ω, 0,182 A
+a["lamp-I-1.5"] = 1.5 / lamp_R(1.5)                              # 0,182 A
+a["lamp-R-1.5"] = 1.5 / round(a["lamp-I-1.5"], 3)                # from the table: 1,50 V : 0,182 A = 8,2 Ω
 a["lamp-R-3.0"] = lamp_R(3.0); a["lamp-I-3.0"] = 3.0 / lamp_R(3.0)     # 12,0 Ω, 0,250 A
 a["lamp-ratio"] = a["lamp-I-3.0"] / a["lamp-I-1.5"]   # the current grows 1,38-fold when U doubles
 # where the lamp and the 10 Ω resistor carry the same current: lamp_R(U) = 10 Ω

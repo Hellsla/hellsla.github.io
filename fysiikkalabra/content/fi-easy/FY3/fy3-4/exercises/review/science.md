@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0f99745bcdc6246d
+CONTENT-HASH: 029f8c88e8f8ce09
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:257 (fy3-4-L2-09) — the row substitutes 1,01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1,013·10⁵ Pa or F ≈ 1010 N. Repeated; not part of this delta.
+None.
 
 ## Checked
-- Delta review: L2-06 table (volumes of the two widening vessels swapped) and the changed texts in figures.json.
-- L2-06: at the same water height and with bases of similar size, "alas levenevä" holds less than the straight vessel (0,8 l < 1,5 l) and "ylös levenevä" more (2,4 l > 1,5 l); the new order is right, the old one was not.
-- L2-06 solution still agrees: range 0,8…2,4 l, ratio 2,4 : 0,8 = 3, gauge pressures 2,9, 3,0, 3,0, 2,9 kPa in table order.
-- L2-06 recomputed: ρgh = 1000 · 9,81 · 0,300 = 2943 Pa = 2,94 kPa; differences 0,04 and 0,06 kPa, inside ±0,1 kPa.
-- figures.json: the water-column text now gives Δp = G/A = ρgh as the pressure caused by the water, consistent with p = p₀ + ρgh in the brief; no exercise shows this figure.
-- The texts of the two task figures (two-liquids, manometer) are unchanged by the edit.
+- Delta review: L2-09 now substitutes 101 325 Pa · 0,010 m² = 1013 N, which corrects my earlier remark.
+- L3-05: four equal parts of 5,00 m are an exact division, so three figures from 20,0 m are justified; forces 122,6, 367,9, 613,1 and 858,4 kN, sum 1962 kN, recomputed.
+- L3-04: the reasonableness check now speaks of the hydrostatic pressure, which is right since the air pressure is left out.
+- The order-of-magnitude explanations added to two tasks (over 3 → next power of ten) agree with the solutions; other numbers match the Finnish set.
 - Hash the same at the start and the end.

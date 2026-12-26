@@ -82,7 +82,7 @@ Polarization creates charges on the insulator's surfaces: next to each plate is 
 ```
 
 ### The energy is in the electric field
-Moving charge from one plate to the other requires work, because the positive plate attracts electrons and the negative plate repels them. This work is stored as energy in the electric field between the plates, and when it discharges, the capacitor gives the energy back. The batteries of a flash unit can deliver only a small power, so charging the capacitor takes seconds. The capacitor discharges through the flash tube in a millisecond, and the same energy is released at a power thousands of times greater.
+Moving charge from one plate to the other requires work, because the positive plate attracts electrons and the negative plate repels them. This work is stored as energy in the electric field between the plates, and when it discharges, the capacitor gives the energy back. The batteries of a flash unit can deliver only a small power. The camera's electronics raise the voltage of the batteries and charge the capacitor slowly to $300\,\text{V}$, so charging takes seconds. The capacitor discharges through the flash tube in a millisecond, and the same energy is released at a power thousands of times greater.
 
 <figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="An electrical substation from above: groups of capacitors on frames topped with grey insulators stand on fenced gravel, joined by conductors."><figcaption>A capacitor bank at a substation. The dielectrics of capacitors working at high voltage must withstand a strong electric field. The area is fenced because a charged capacitor can be dangerous even after it has been disconnected.</figcaption></figure>
 
@@ -243,7 +243,7 @@ Another mistake is to think that current passes through the capacitor. Between t
 
 ## Summary
 - A capacitor has two conducting plates with an insulator between them. When charged, the charges of the plates are $+Q$ and $-Q$, and between the plates there is a uniform field $E = \tfrac{U}{d}$.
-- In charging and discharging the current is greatest at the start and decreases gradually to zero, and the voltage of the capacitor changes ever more slowly.
+- When a capacitor is charged from a constant-voltage source through a resistor, or discharged through a resistor, the current is greatest at the start and decreases gradually to zero, and the voltage of the capacitor changes ever more slowly.
 - The capacitance is $C = \tfrac{Q}{U}$, with the unit farad. For a parallel-plate capacitor $C = \tfrac{\varepsilon_0 \varepsilon_\text{r} A}{d}$: large plates, a small distance and a dielectric increase the capacitance.
 - The energy of a capacitor is $W = \tfrac{1}{2} Q U = \tfrac{1}{2} C U^2$, and it is in the electric field between the plates.
 - A dielectric withstands a field of at most its dielectric strength $E_\text{max}$, so the greatest allowed voltage is $U_\text{max} = E_\text{max} d$. A large capacitor can be dangerous even in a disconnected device.

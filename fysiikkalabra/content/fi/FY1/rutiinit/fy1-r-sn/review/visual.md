@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 281ff5135a1744cf
+CONTENT-HASH: ee7aadffa02e5030
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] rsn-{fi,en,fi-easy}-area.png, Muunnokset — the inline $\text{m}\cdot\text{m}=\text{m}^{2}$ renders as a boxed display block and its full stop drops alone onto the next line — outside this delta, probably the shared formula wrapping; keep the stop with the formula.
-- [Minor] content/fi/.../fy1-r-sn.json, area "Järkevyys" — optional: "…alaspäin ja sitten ylöspäin, ja laske molemmat tulot päässä" separates the chained "ja" clauses.
-- [Minor] content/fi-easy/.../fy1-r-sn.json, quotient "Onko järkevä?" — "sopii … sopii" repeats (outside this delta).
+- none
 
 ## Checked
-- Delta: the area variant's "Järkevyys" sentence. Opened rsn-fi-area, rsn-en-area, rsn-fi-easy-area (360 px, solution open): sentence complete, natural, consistent across languages, no clipping or overflow.
-- Also opened rsn-fi-quot, rsn-en-quot, rsn-fi-easy-quot for layout; despite the names, the fi and en ones show rounding variants, fi-easy the quotient.
+- Delta: the quotient variant's conditions now also exclude s = 200…600 m, and one test input changed from 600 to 601. Only number rows are removed; layout and texts are unchanged.
+- Judged from the diff: no new rendering or captures this time. The layout was last rendered at 360 px (fi, en, fi-easy) in the previous delta review.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

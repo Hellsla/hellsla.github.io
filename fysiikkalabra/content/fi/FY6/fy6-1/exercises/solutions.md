@@ -31,7 +31,7 @@
 ## fy6-1-L1-04
 **Annettu:** akun jännite $U = 12\,\text{V}$, akusta kulkeva varaus $Q = 150\,\text{C}$
 **Kysytty:** akusta moottorille siirtynyt energia $E$ yksikössä $\text{J}$
-**Periaate:** Jännite on siirtynyt energia varausyksikköä kohti. Kun tiedetään, kuinka monta joulea jokainen coulombi siirtää ja kuinka monta coulombia kulkee, energia saadaan ratkaisemalla jännitteen määritelmästä.
+**Periaate:** Jännite on siirtynyt energia varausyksikköä kohti. Kun tiedetään, kuinka monta joulea siirtyy jokaista coulombia kohti ja kuinka monta coulombia kulkee, energia saadaan ratkaisemalla jännitteen määritelmästä.
 **Kaava:** $$\begin{aligned} U &= \dfrac{E}{Q} \\ E &= UQ \end{aligned}$$
 **Muunnokset:** Jännite on voltteina ja varaus coulombeina, joten energia saadaan jouleina, koska $1\,\text{V}\cdot\text{C} = 1\,\text{J}$.
 **Sijoitus:** $E = 12\,\text{V}\cdot 150\,\text{C} = 1800\,\text{J}$
@@ -71,7 +71,7 @@
 ## fy6-1-L2-03
 **Annettu:** akun jännite $U = 3{,}7\,\text{V}$, akun luovuttama varaus $Q = 3000\,\text{mAh}$
 **Kysytty:** akun siirtämä energia $E$ kilojouleina
-**Periaate:** Jännite kertoo, kuinka paljon energiaa jokainen coulombi siirtää, joten energia on jännitteen ja varauksen tulo. Varaus on annettu yksikössä $\text{mAh}$, joka on virta kertaa aika, joten se muutetaan ensin coulombeiksi.
+**Periaate:** Jännite kertoo, kuinka paljon energiaa siirtyy jokaista coulombia kohti, joten energia on jännitteen ja varauksen tulo. Varaus on annettu yksikössä $\text{mAh}$, joka on virta kertaa aika, joten se muutetaan ensin coulombeiksi.
 **Kaava:** $$\begin{aligned} U &= \dfrac{E}{Q} \\ E &= UQ \end{aligned}$$
 **Muunnokset:** $3000\,\text{mAh} = 3000 \cdot 0{,}001\,\text{A}\cdot 3600\,\text{s} = 10\,800\,\text{C}$; vastaus muutetaan lopuksi kilojouleiksi, $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E = 3{,}7\,\text{V}\cdot 10\,800\,\text{C} = 39\,960\,\text{J} = 39{,}96\,\text{kJ} \approx 40\,\text{kJ}$
@@ -102,7 +102,7 @@
 ## fy6-1-L3-02
 **Annettu:** $9{,}0\,\text{V}$:n paristo: $U_1 = 9{,}0\,\text{V}$, $Q_1 = 0{,}50\,\text{Ah}$; AA-paristo: $U_2 = 1{,}5\,\text{V}$, $Q_2 = 2{,}5\,\text{Ah}$
 **Kysytty:** energioiden suhde, eli kuinka monta kertaa suurempi on $9{,}0\,\text{V}$:n pariston energia $E_1$ kuin AA-pariston energia $E_2$
-**Periaate:** Pariston siirtämä energia riippuu sekä varauksesta että jännitteestä, koska jännite kertoo energian jokaista varausyksikköä kohti. Lasketaan kummankin energia $E = UQ$ ja verrataan niitä yhdellä jakolaskulla. Suurempi varaus ei yksin ratkaise, koska AA-pariston jokainen coulombi siirtää vähemmän energiaa.
+**Periaate:** Pariston siirtämä energia riippuu sekä varauksesta että jännitteestä, koska jännite kertoo energian jokaista varausyksikköä kohti. Lasketaan kummankin energia $E = UQ$ ja verrataan niitä yhdellä jakolaskulla. Suurempi varaus ei yksin ratkaise, koska AA-paristosta siirtyy jokaista coulombia kohti vähemmän energiaa.
 **Kaava:** $$\begin{aligned} E_1 &= U_1 Q_1 \\ E_2 &= U_2 Q_2 \\ \dfrac{E_1}{E_2} &= \dfrac{U_1 Q_1}{U_2 Q_2} \end{aligned}$$
 **Muunnokset:** $0{,}50\,\text{Ah} = 0{,}50\,\text{A}\cdot 3600\,\text{s} = 1800\,\text{C}$ ja $2{,}5\,\text{Ah} = 2{,}5\,\text{A}\cdot 3600\,\text{s} = 9000\,\text{C}$
 **Sijoitus:** $E_1 = 9{,}0\,\text{V}\cdot 1800\,\text{C} = 16\,200\,\text{J}$ ja $E_2 = 1{,}5\,\text{V}\cdot 9000\,\text{C} = 13\,500\,\text{J}$, joten $\dfrac{E_1}{E_2} = \dfrac{16\,200\,\text{J}}{13\,500\,\text{J}} = 1{,}2$
@@ -200,9 +200,9 @@ c) Keskiarvojen ero on $0{,}004\,\text{A}$, mikä on pienempi kuin mittarin reso
 **Periaate:** Virta kertoo, kuinka suuri varaus kulkee poikkileikkauksen läpi sekunnissa, ja varaus on elektronien lukumäärä kertaa $e$. Kun elektronit liikkuvat nopeudella $v$, sekunnissa poikkileikkauksen läpi kulkevat johdon matkalla $v \cdot 1\,\text{s}$ olevat elektronit. Niiden lukumäärä on $n v \cdot 1\,\text{s}$. Tästä saadaan nopeus. Matkan kulkemiseen kuluva aika on matka jaettuna nopeudella.
 **Kaava:** $$\begin{aligned} I &= \dfrac{Ne}{t} \\ \dfrac{N}{t} &= \dfrac{I}{e} \\ \dfrac{N}{t} &= n v \\ v &= \dfrac{I}{n e} \\ t &= \dfrac{s}{v} \end{aligned}$$
 **Muunnokset:** Nopeus lasketaan ensin yksikössä $\text{m/s}$ ja muutetaan: $1\,\text{m/s} = 1000\,\text{mm/s}$. Aika sekunneista tunneiksi: $1\,\text{h} = 3600\,\text{s}$.
-**Sijoitus:** Sekunnissa kulkee $\dfrac{N}{t} = \dfrac{0{,}40\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 2{,}50 \cdot 10^{18}\,\text{1/s}$ elektronia, joten $v = \dfrac{2{,}50 \cdot 10^{18}\,\text{1/s}}{1{,}3 \cdot 10^{23}\,\text{1/m}} = 1{,}92 \cdot 10^{-5}\,\text{m/s} = 1{,}92 \cdot 10^{-2}\,\text{mm/s}$. Aika on $t = \dfrac{1{,}0\,\text{m}}{1{,}92 \cdot 10^{-5}\,\text{m/s}} = 5{,}2065 \cdot 10^{4}\,\text{s} = \dfrac{5{,}2065 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} = 14{,}46\,\text{h}$.
+**Sijoitus:** Sekunnissa kulkee $\dfrac{N}{t} = \dfrac{0{,}40\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 2{,}50 \cdot 10^{18}\,\text{1/s}$ elektronia, joten $v = \dfrac{2{,}50 \cdot 10^{18}\,\text{1/s}}{1{,}3 \cdot 10^{23}\,\text{1/m}} = 1{,}92 \cdot 10^{-5}\,\text{m/s} = 1{,}92 \cdot 10^{-2}\,\text{mm/s}$. Aika on $t = \dfrac{1{,}0\,\text{m}}{1{,}92 \cdot 10^{-5}\,\text{m/s}} \approx 5{,}21 \cdot 10^{4}\,\text{s} = \dfrac{5{,}21 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} \approx 14{,}5\,\text{h}$.
 **Vastaus:** a) $0{,}019\,\text{mm/s}$, kaksi merkitsevää numeroa kuten virrassa $0{,}40\,\text{A}$ ja elektronien tiheydessä. b) Matkan $1{,}0\,\text{m}$ kulkemiseen kuluu noin $14\,\text{h}$. c) Lamppu syttyy lähes heti, koska johto on valmiiksi täynnä vapaita elektroneja. Kytkentämuutos etenee piirissä hyvin nopeasti mutta rajallisella nopeudella, joten elektronit lähtevät liikkeelle koko piirissä lähes heti. Energiaa siirtyy lamppuun, vaikka kukin elektroni etenee hitaasti, koska lampun oman hehkulangan elektronit alkavat liikkua eikä lamppu odota pariston elektroneja.
-**Järkevyys:** Nopeus $0{,}019\,\text{mm/s}$ tarkoittaa noin $$\begin{aligned} &0{,}019\,\text{mm/s}\cdot 3600\,\text{s} \\ &\approx 69\,\text{mm} \end{aligned}$$ tunnissa, joten metriin kuluu noin $14\,\text{h}$ kuten laskettiin. Sekunnissa kulkeva $2{,}5 \cdot 10^{18}$ elektronia on mitättömän pieni osa johdon $1{,}3 \cdot 10^{23}$ elektronista metriä kohti, mikä sopii hitaaseen etenemiseen. Virta $0{,}40\,\text{A}$ tarkoittaa joka sekunti varausta $0{,}40\,\text{C}$, joka vastaa noin $2{,}5 \cdot 10^{18}$ elektronia.
+**Järkevyys:** Nopeus $0{,}019\,\text{mm/s}$ tarkoittaa noin $$\begin{aligned} &0{,}0192\,\text{mm/s}\cdot 3600\,\text{s} \\ &\approx 69\,\text{mm} \end{aligned}$$ tunnissa, joten metriin kuluu noin $14\,\text{h}$ kuten laskettiin. Sekunnissa kulkeva $2{,}5 \cdot 10^{18}$ elektronia on mitättömän pieni osa johdon $1{,}3 \cdot 10^{23}$ elektronista metriä kohti, mikä sopii hitaaseen etenemiseen. Virta $0{,}40\,\text{A}$ tarkoittaa joka sekunti varausta $0{,}40\,\text{C}$, joka vastaa noin $2{,}5 \cdot 10^{18}$ elektronia.
 
 ## fy6-1-L1-09
 **Kysytty:** mitkä viidestä väitteestä taskulampun virrasta, varauksesta ja energiasta ovat tosia.
@@ -241,6 +241,6 @@ $E = UQ = 3{,}0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Oletukset.** Virta on $I = 10\,\text{mA} = 0{,}010\,\text{A}$ ja aika $t = 1{,}0\,\text{s}$ (annettu). Alkeisvaraus on $e = 1{,}602\cdot10^{-19}\,\text{C}$ (MAFY). Pienen LED-lampun virta voi olla $9{,}5\ldots10{,}5\,\text{mA}$.
 **Kaava symbolein.** $Q = It$ ja $Q = Ne$, joten $N = \dfrac{It}{e}$.
 **Arvio päässä.** $Q \approx 10^{-2}\,\text{A}\cdot1\,\text{s} = 10^{-2}\,\text{C}$ ja $e \approx 1{,}6\cdot10^{-19}\,\text{C}$ antavat $N \approx 10^{-2} : 10^{-19} \approx 10^{17}$.
-**Tarkempi lasku.** $Q = 0{,}010\,\text{A}\cdot1{,}0\,\text{s} = 0{,}010\,\text{C}$ ja $N = Q : e = 6{,}2\cdot10^{16}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{17}$.
+**Tarkempi lasku.** $Q = 0{,}010\,\text{A}\cdot1{,}0\,\text{s} = 0{,}010\,\text{C}$ ja $N = Q : e = 6{,}2\cdot10^{16}$. Suuruusluokan raja on noin $3$ (tarkemmin $\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kerroin $6{,}2$ on rajaa suurempi, joten suuruusluokka on $10^{17}$.
 **Vastaus:** $10^{17}$.
 **Järkevyys:** Virralla $9{,}5\ldots10{,}5\,\text{mA}$ lukumäärä on $5{,}9\cdot10^{16}\ldots6{,}6\cdot10^{16}$ eli aina sama suuruusluokka. Luku on valtava: siksi virtaa ei mitata elektroneina vaan ampeereina, jossa yksi $\text{A}$ on jo noin $6{,}2\cdot10^{18}$ elektronia sekunnissa.

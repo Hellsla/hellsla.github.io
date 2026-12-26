@@ -68,7 +68,7 @@ Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan. 
 **Muunnokset:** $d = 2{,}0\,\text{mm} = 2{,}0 \cdot 0{,}001\,\text{m} = 0{,}0020\,\text{m}$; $E_\text{max} = 3{,}0\,\text{MV/m} = 3{,}0 \cdot 1\,000\,000\,\text{V/m}$; tulos $1\,\text{kV} = 1000\,\text{V}$.
 **Sijoitus:** $U_\text{max} = 3\,000\,000\,\text{V/m} \cdot 0{,}0020\,\text{m} = 6000\,\text{V} = 6{,}0\,\text{kV}$
 **Vastaus:** $6{,}0\,\text{kV}$, kaksi merkitsevää numeroa kuten läpilyöntilujuudessa $3{,}0\,\text{MV/m}$.
-**Järkevyys:** Yksi megavoltti metriä kohti on yksi kilovoltti millimetriä kohti. Ilma kestää siis noin $3\,\text{kV}$ jokaista millimetriä kohti. Kahden millimetrin välillä se on $2 \cdot 3\,\text{kV} = 6\,\text{kV}$. Pistorasian $230\,\text{V}$ on tästä kaukana alle. Salaman tai suurjännitejohdon jännitteet ovat kuitenkin tuhansia kertoja suurempia.
+**Järkevyys:** Yksi megavoltti metriä kohti on yksi kilovoltti millimetriä kohti. Ilma kestää siis noin $3\,\text{kV}$ jokaista millimetriä kohti. Kahden millimetrin välillä se on $2 \cdot 3\,\text{kV} = 6\,\text{kV}$. Pistorasian $230\,\text{V}$ on tästä kaukana alle. Salaman ja suurjännitejohtojen jännitteet ovat kuitenkin sitä suurempia.
 
 ## fy6-15-L1-09
 **Kysytty:** tilanteiden A–D järjestys kehon läpi kulkevan virran $I$ mukaan pienimmästä suurimpaan.
@@ -169,7 +169,7 @@ Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$. Til
 **Kaava:** $I = \dfrac{P_\text{max}}{U}$
 **Muunnokset:** Ei tarvita: $1\,\text{W} = 1\,\text{V} \cdot 1\,\text{A}$.
 **Sijoitus:** $I = \dfrac{4000\,\text{W}}{230\,\text{V}} = 17{,}39\,\text{A}$
-**Vastaus:** $I \approx 17\,\text{A}$, kaksi merkitsevää numeroa kuten sulakkeen nimellisvirrassa $16\,\text{A}$ ja kuvaajan luvussa. Virta on hieman suurempi kuin nimellisvirta $16\,\text{A}$. Ryhmä on siis tänä aikana ylikuormitettu.
+**Vastaus:** $I \approx 17\,\text{A}$, kaksi merkitsevää numeroa kuten kuvaajasta luetussa tehossa $4000\,\text{W}$. Virta on hieman suurempi kuin nimellisvirta $16\,\text{A}$. Ryhmä on siis tänä aikana ylikuormitettu.
 **Järkevyys:** Ryhmän suurin sallittu teho on $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$. Portaat $1000\,\text{W}$, $3000\,\text{W}$, $2000\,\text{W}$ ja $3500\,\text{W}$ jäävät sen alle. Porras $4000\,\text{W}$ menee sen yli, ja $4000\,\text{W} : 230\,\text{V} \approx 17\,\text{A}$ on vähän yli $16\,\text{A}$. Ylitys on lyhyt ja pieni, joten sulake ei välttämättä laukea heti.
 
 ## fy6-15-L2-09
@@ -194,7 +194,7 @@ Jos vaihtosuuntaaja ei lopeta syöttöä heti, kun pistotulppa irrotetaan, nasto
 Väitteessä on kaksi eri asiaa: turvallinen ja sallittu. Kumpikaan ei seuraa siitä, että tuotetta myydään. Kuluttaja voi tarkistaa, kuka tuotteesta vastaa ja onko viranomainen varoittanut siitä. CE-merkintä on valmistajan oma vakuutus siitä, että tuote täyttää vaatimukset. Se ei ole viranomaisen antama hyväksyntä.
 
 Rakennuksen kiinteään sähköverkkoon liitettävän laitteiston asentaa sähköalan ammattilainen.
-**Vastaus:** $3{,}48\,\text{A}$, kolme merkitsevää numeroa kuten jännitteessä $230\,\text{V}$. Virta on pieni, mutta se tulee ryhmään sulakkeen ohi. Siksi ryhmäjohdon osassa voi kulkea noin $19{,}5\,\text{A}$, vaikka sulakkeen läpi kulkee vain $16\,\text{A}$.
+**Vastaus:** $3{,}5\,\text{A}$. Vastauksessa on kaksi merkitsevää numeroa, kuten luvun muissakin laitteiden tehoista lasketuissa virroissa. Virta on pieni, mutta se tulee ryhmään sulakkeen ohi. Siksi ryhmäjohdon osassa voi kulkea noin $19{,}5\,\text{A}$, vaikka sulakkeen läpi kulkee vain $16\,\text{A}$.
 **Järkevyys:** Tarkistus: $230\,\text{V} \cdot 3{,}478\,\text{A} = 800\,\text{W}$. Arvio $800\,\text{W} : 200\,\text{V} = 4\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Virta on alle neljäsosa sulakkeen nimellisvirrasta $16\,\text{A}$, sillä $16\,\text{A} : 4 = 4\,\text{A}$. Vaara ei siis synny siitä, että virta olisi suuri. Vaara syntyy siitä, että sulake ei huomaa paneelin virtaa.
 
 ## fy6-15-L3-01

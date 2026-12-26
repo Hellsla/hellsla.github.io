@@ -65,7 +65,7 @@
 **Principle:** Every point of the rope vibrates with the frequency of the hand, so the frequency of the wave is the number of swings of the hand per second. The speed then follows from the fundamental equation, because during one period the wave travels one wavelength.
 **Formula:** $$\begin{aligned} f &= \dfrac{N}{t} \\ v &= f\lambda \\ v &= \dfrac{N\lambda}{t} \end{aligned}$$
 **Conversions:** Not needed: $\text{s}^{-1} = \text{Hz}$ and $\text{Hz} \cdot \text{m} = \text{m/s}$.
-**Substitution:** $f = \dfrac{18}{12.0\,\text{s}} = 1.5\,\text{Hz}$ and $v = 1.5\,\text{s}^{-1} \cdot 1.40\,\text{m} = 2.10\,\text{m/s}$
+**Substitution:** $f = \dfrac{18}{12.0\,\text{s}} = 1.50\,\text{Hz}$ and $v = 1.50\,\text{s}^{-1} \cdot 1.40\,\text{m} = 2.10\,\text{m/s}$
 **Answer:** $2.10\,\text{m/s}$, three significant figures like the time $12.0\,\text{s}$ and the wavelength $1.40\,\text{m}$; the number of swings $18$ is a counted number, so it does not limit the significant figures.
 **Reasonableness:** The period is $T = \tfrac{12.0\,\text{s}}{18} = 0.667\,\text{s}$, and $\tfrac{1.40\,\text{m}}{0.667\,\text{s}} = 2.10\,\text{m/s}$. The unit also agrees: $\text{s}^{-1} \cdot \text{m} = \text{m/s}$, and a few metres per second is a typical speed for a skipping rope.
 
@@ -160,7 +160,7 @@ The statement that the speed doubles is a common misconception, because shaking 
 **Principle:** The pulse travels in the medium at a steady speed, so the points of the $(t, x)$ graph lie on a straight line, and the slope of the line is the speed of the pulse.
 
 At the start the pulse was already slightly past the zero mark, so the line does not pass through the origin, and the speed must not be calculated with the quotient $x/t$. The speed is obtained from the change in position divided by the change in time.
-**Reading the graph:** The points lie on a rising straight line with points on both sides of it. The fitted line passes approximately through the points $(0.00\,\text{s};\ 0.10\,\text{m})$ and $(1.00\,\text{s};\ 2.70\,\text{m})$, and they are read from the line far apart from each other.
+**Reading the graph:** The points lie on a rising straight line. The fitted line passes approximately through the points $(0.00\,\text{s};\ 0.10\,\text{m})$ and $(1.00\,\text{s};\ 2.70\,\text{m})$, and they are read from the line far apart from each other.
 **Formula:** $v = \dfrac{\Delta x}{\Delta t} = \dfrac{x_2 - x_1}{t_2 - t_1}$
 **Conversions:** Not needed: the position is in metres and the time in seconds.
 **Substitution:** $v = \dfrac{2.70\,\text{m} - 0.10\,\text{m}}{1.00\,\text{s} - 0.00\,\text{s}} = \dfrac{2.60\,\text{m}}{1.00\,\text{s}} = 2.6\,\text{m/s}$
@@ -185,10 +185,10 @@ v &= \frac{\lambda}{T} \\
 **Reasonableness:** In the student's result the units already contradict each other: a time cannot be in metres, nor a distance in seconds. The frequency is $f = \tfrac{1}{0.50\,\text{s}} = 2.0\,\text{Hz}$ and $f\lambda = 2.0\,\text{Hz} \cdot 1.5\,\text{m} = 3.0\,\text{m/s}$, which confirms the result.
 
 ## fy5-10-L2-07
-**Given:** the points of the table $(d;\ \Delta t)$: $(0.50\,\text{m};\ 1.5\,\text{ms})$, $(1.00\,\text{m};\ 2.9\,\text{ms})$, $(1.50\,\text{m};\ 4.4\,\text{ms})$ and $(2.00\,\text{m};\ 5.9\,\text{ms})$
+**Given:** the points of the table $(t;\ d)$: $(1.5\,\text{ms};\ 0.50\,\text{m})$, $(2.9\,\text{ms};\ 1.00\,\text{m})$, $(4.4\,\text{ms};\ 1.50\,\text{m})$ and $(5.9\,\text{ms};\ 2.00\,\text{m})$
 **Find:** the speed of sound $v$ as the slope of the line through the points $d = 0.50\,\text{m}$ and $d = 2.00\,\text{m}$, and a justification why the slope is better than the quotient of a single row
 **Principle:** Sound travels in air at a steady speed, so the travel time between the microphones grows steadily with the distance. The slope $\Delta d / \Delta t$ of the line is the speed of sound.
-**Reading the graph:** The points lie approximately on a rising straight line. The points $(0.50\,\text{m};\ 1.5\,\text{ms})$ and $(2.00\,\text{m};\ 5.9\,\text{ms})$ are read from the line; they are far apart from each other.
+**Reading the graph:** The points lie approximately on a rising straight line. The points $(1.5\,\text{ms};\ 0.50\,\text{m})$ and $(5.9\,\text{ms};\ 2.00\,\text{m})$ are read from the line; they are far apart from each other.
 **Formula:** $v = \dfrac{\Delta d}{\Delta t} = \dfrac{d_2 - d_1}{t_2 - t_1}$
 **Conversions:** $1\,\text{ms} = 10^{-3}\,\text{s}$, so $\Delta t = 5.9\,\text{ms} - 1.5\,\text{ms} = 4.4\,\text{ms} = 4.4 \cdot 10^{-3}\,\text{s}$.
 **Substitution:** The change in distance is $\Delta d = 2.00\,\text{m} - 0.50\,\text{m} = 1.50\,\text{m}$, and so
@@ -200,8 +200,8 @@ v &= \frac{1.50\,\text{m}}{4.4 \cdot 10^{-3}\,\text{s}} \\
 ```
 **Answer:** $3.4 \cdot 10^{2}\,\text{m/s}$, two significant figures, because the time difference $\Delta t = 4.4\,\text{ms}$ is given with two figures.
 
-The slope is better than the quotient of a single row, because a possible constant error of the meter cancels in the difference $\Delta t$ and because the slope uses the whole measuring range: an error of $0.1\,\text{ms}$ is only about $2\,\%$ of the difference $4.4\,\text{ms}$.
-**Reasonableness:** The quotients $d/\Delta t$ of the rows are about $333\,\text{m/s}$, $345\,\text{m/s}$, $341\,\text{m/s}$ and $339\,\text{m/s}$, and the slope is among them. The result $3.4 \cdot 10^{2}\,\text{m/s}$ is close to the speed of sound in room air, $343\,\text{m/s}$.
+The slope is better than the quotient of a single row, because a possible constant error of the meter cancels in the difference $\Delta t$.
+**Reasonableness:** The quotients $d/t$ of the rows are about $333\,\text{m/s}$, $345\,\text{m/s}$, $341\,\text{m/s}$ and $339\,\text{m/s}$, and the slope is among them. The result $3.4 \cdot 10^{2}\,\text{m/s}$ is close to the speed of sound in room air, $343\,\text{m/s}$.
 
 ## fy5-10-L3-04
 **Given:** length of the rope $L = 12.0\,\text{m}$, points of the tension $F$ and the travel time of the pulse $t$: $(5.0\,\text{N};\ 1.15\,\text{s})$, $(10.0\,\text{N};\ 0.800\,\text{s})$, $(20.0\,\text{N};\ 0.570\,\text{s})$ and $(40.0\,\text{N};\ 0.410\,\text{s})$, frequency $f = 5.0\,\text{Hz}$ and tension $F = 30\,\text{N}$ when shaking
@@ -324,4 +324,4 @@ $v = f\lambda = 1.5\,\text{Hz} \cdot 1.2\,\text{m}$, that is, $v = 1.8\,\text{m/
 **Estimate in the head.** $v \approx 300\,\text{m/s}$ and $f = 20\,\text{Hz}$ give $\lambda \approx 15\,\text{m}$, so about $10^{1}\,\text{m}$.
 **Exact calculation.** $\lambda = \dfrac{343.4\,\text{m/s}}{20\,\text{Hz}} = 17\,\text{m}$, that is $1.7 \cdot 10^{1}\,\text{m}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{1}\,\text{m}$.
 **Answer:** $10^{1}\,\text{m}$.
-**Reasonableness:** If the lowest frequency is $16\,\text{Hz}$ to $20\,\text{Hz}$ and the speed $331.5\,\text{m/s}$ to $343.4\,\text{m/s}$, the result is $17\,\text{m}$ to $21\,\text{m}$, always the same order of magnitude. The result makes sense: a deep bass needs a wave ten metres long, which is why a small loudspeaker cannot make it. A long wave bends around obstacles, so bass is heard, for example, from behind a door while high sounds are muffled.
+**Reasonableness:** If the lowest frequency is $16\,\text{Hz}$ to $20\,\text{Hz}$ and the speed $331.5\,\text{m/s}$ to $343.4\,\text{m/s}$, the result is $17\,\text{m}$ to $21\,\text{m}$, always the same order of magnitude.

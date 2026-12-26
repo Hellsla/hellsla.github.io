@@ -1,17 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 506df3569a2ee7b4
+CONTENT-HASH: 9f02ec56156dffbf
 
 ## Blocking
 
 ## Polish
-- inquiry.json, "kertaus" and `prior` — the previous report's optional item ("vain" and ionising photons) concerns text this diff does not change.
 
 ## Checked
-- Delta review. Read: the diff (one sentence, the opening question), the previous report, the hook, the reflection prompt, and by search the passages on Hubble's law in lesson.md. The rest of the lesson was not read again.
-- The new question is sound: "miten siirtymä riippuu galaksin etäisyydestä" has one answer in the lesson: the farther, the larger, with v = H₀d and v = cz for a small z.
-- The theory answers both halves in words and as a formula, and the worked example uses the same relation.
-- The question no longer gives the direction of the dependence before the theory, and the hook does not state it either.
-- The sentence is identical to the Finnish one.
-- The reflection prompt returns to the hook's own question, which did not change; no contradiction.
-- No screenshot opened: no figure is in the diff.
-- Hash the same at the start and the end.
+- batch delta review: feedback, model answer, tarkistus solution and the two helium sentences. Recomputed: 0,0635/0,0060 = 10,6 ("yli kymmenkertainen"); c·z gives 1800 and 19 030 km/s; H₀d = 3150, 7700 and 19 250 km/s, so the galaxies lie 140–310 km/s off the 70 line ("muutamia satoja"); 18 000/250 = 72,0; 1/H₀ = 13,6 and 14,0 billion years. Three figures fit a line through a grid point and match exercise L3-05/L3-06. "Tavallisen aineen massasta" is the right condition for 25 % helium (n:p = 1:7), the same in theory and summary. One correct option, the other feedbacks right. Hash the same at the start and the end.

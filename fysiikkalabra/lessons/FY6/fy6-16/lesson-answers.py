@@ -41,6 +41,8 @@ a["total-W"] = 9000 + 2000 + 11040                           # 22,0 kW > 17 kW
 a["car-max-A"] = 25 - a["I-sauna"]                           # with the sauna on: 11,96 A per phase
 a["car-max-W"] = 3 * U * a["car-max-A"]                      # 8,25 kW
 a["L1-left-A"] = 25 - a["I-sauna"] - a["I-kettle"]           # with the kettle too: 3,26 A on L1 (below the 6 A minimum)
+a["car-max-A-shown"] = math.floor(a["car-max-A"])            # the limit in the text, rounded down (B 1028): 11 A
+a["car-max-W-shown"] = 3 * U * a["car-max-A-shown"]          # 7590 W, about 7,6 kW
 
 # --- Ydinajatus: cable and contact heating ---
 R_reel = RHO * 2 * 25 / 1.5e-6                               # extension reel 25 m, 1,5 mm^2: 0,567 ohm

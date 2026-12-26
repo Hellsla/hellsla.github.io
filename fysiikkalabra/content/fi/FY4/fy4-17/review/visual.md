@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 35c1d376f7c11d16
+CONTENT-HASH: c0a96dcc358ff4c1
 
 ## Blocking
 
 ## Polish
-- [Minor] content/fi lesson.md, figure sentence — "näkyvät ... voimat upotettuun kuutioon" is elliptical — "Kuvassa näkyvät voimat, jotka hydrostaattinen paine kohdistaa upotettuun kuutioon."
-- [Minor] sim at 390 px — carried over, not re-checked: force labels nearly touch in the free-body diagram.
+- [Minor] sim.js, pieni F_v (sim-t25-390, sim-t50-390, leveä näyttö: jää nousemassa) — näkyy vain pisteenä ja tunnuksena — piirrä lyhyt nuoli, jonka kärki erottuu, tai jätä tunnus pois.
 
 ## Checked
-- Only the new theory figure fy4-17/noste and the new intro sentence were reviewed; the rest of the lesson was not re-inspected.
-- Own captures of the built preview (preview/, fi) at 360 and 1280 px: the sentence, the figure and surrounding text.
-- Arrows end on the cube faces; labels (translated where applicable) are legible, without overlap or clipping; no KaTeX errors or horizontal overflow.
-- Other changes since the last report (teacher-approved inquiry texts: check-2 in cm³, boat mass in the transfer task) were not captured or visually reviewed.
+- Delta (vastusnuoli sivummalle, simulaation johdanto): contact-1 (#1–#12), sim-390, sim-t25-390, sim-t50-390, sim-1280, lab-1280.
+- Omat kaappaukset valmiista preview-sivusta 360, 390 ja 1280 px: alumiini, jää, teräs ja koivu vajoamassa tai nousemassa, teräs pohjassa, mänty ja teräs elohopeassa.
+- Vajotessa F_v- ja G-tunnukset eivät osu toisiinsa; N ja F_noste erottuvat; mikään ei leikkaannu.
+- "Näkyvillä ovat astia ja kuution voimakuvio." on sujuva ja pitää paikkansa molemmissa asetteluissa.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

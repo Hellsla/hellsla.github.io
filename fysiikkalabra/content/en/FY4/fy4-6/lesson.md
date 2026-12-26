@@ -9,7 +9,7 @@
 ## Key idea
 
 ### Weight
-The **weight** $\overline{G}$ of an object is the force with which the Earth pulls the object. It always points straight down, also on a slope, and in a free-body diagram it is drawn from the center of the object. The magnitude of the weight is the product of the mass and the acceleration of free fall, $mg$. Mass describes the inertia of an object, that is how hard it is to change its state of motion, and it is the same everywhere. Weight, on the other hand, depends on the place: on the surface of the Moon $g = 1.62\,\text{m/s}^2$, so the weight of a $60\,\text{kg}$ person there is about $97\,\text{N}$, whereas on Earth it is about $590\,\text{N}$.
+The **weight** $\overline{G}$ of an object is the force with which the Earth pulls the object. It always points straight down, also on a slope, and in a free-body diagram it is drawn from the centre of mass of the object (for a uniform, symmetric object and the model rectangle this is its centre). The magnitude of the weight is the product of the mass and the acceleration of free fall, $mg$. Mass describes the inertia of an object, that is how hard it is to change its state of motion, and it is the same everywhere. Weight, on the other hand, depends on the place: on the surface of the Moon $g = 1.62\,\text{m/s}^2$, so the weight of a $60\,\text{kg}$ person there is about $97\,\text{N}$, whereas on Earth it is about $590\,\text{N}$.
 
 ```pysahdy
 An astronaut whose mass is $80\,\text{kg}$ moves to the Moon. Does the astronaut's mass change, the weight, or both?
@@ -102,9 +102,9 @@ Why does a box start to slide when the slope is steep enough?
 As the slope gets steeper, the component of the weight along the slope grows, and the normal force and the maximum static friction become smaller. When the component exceeds the maximum static friction, the box starts to move.
 ```
 
-When a body slides on a slope, kinetic friction opposes the motion: it points down the slope when the body slides up and up the slope when the body slides down. The weight and the normal force are the same in both cases.
+When a body slides on a slope, sliding friction opposes the motion: it points down the slope when the body slides up and up the slope when the body slides down. The weight and the normal force are the same in both cases.
 
-<svg data-fig="rinne" viewBox="0 0 600 390" role="img" aria-label="The same body on a 20-degree slope in two situations, with the forces drawn to scale (coefficient of kinetic friction 0.15). On the left the body slides up: friction points down the slope. On the right it slides down: friction points up the slope. The weight and the normal force are the same in both, and the friction is equally large. The blue velocity arrow shows the direction of motion, and the orange acceleration arrow points down the slope in both; when sliding up it is about 2.4 times as long." style="max-width:100%;font-size:24px">
+<svg data-fig="rinne" viewBox="0 0 600 390" role="img" aria-label="The same body on a 20-degree slope in two situations, with the forces drawn to scale (coefficient of sliding friction 0.15). On the left the body slides up: friction points down the slope. On the right it slides down: friction points up the slope. The weight and the normal force are the same in both, and the friction is equally large. The blue velocity arrow shows the direction of motion, and the orange acceleration arrow points down the slope in both; when sliding up it is about 2.4 times as long." style="max-width:100%;font-size:24px">
   <line x1="300" y1="34" x2="300" y2="376" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <foreignObject x="96" y="7.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{slides up}$</div></foreignObject>
   <line x1="20" y1="290" x2="284" y2="194" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
@@ -209,7 +209,7 @@ weight of a body at the Earth's surface :: G = mg
 ```
 where $G$ is the weight (N), $m$ the mass (kg) and $g$ the acceleration of free fall, $9.81\,\text{m/s}^2$ on the surface of the Earth.
 
-Sliding friction is proportional to the normal force:
+In the friction model, sliding friction is proportional to the normal force:
 ```kaavat
 sliding friction :: F_\mu = \mu N
 ```
@@ -221,7 +221,7 @@ where $F_{\mu 0}$ is the magnitude of the static friction (N). The static fricti
 ```kaavat
 limiting static friction :: F_{\mu 0} = \mu_0 N
 ```
-The coefficients of friction depend on the materials and the condition of the surfaces, and usually $\mu < \mu_0$. The formulas are empirical models that describe dry surfaces well. In them the friction does not depend on the area of contact or on the sliding speed.
+The coefficients of friction depend on the materials and the condition of the surfaces, and usually $\mu < \mu_0$. The formulas are approximate empirical models that usually describe dry surfaces well. In them the friction does not depend on the area of contact or on the sliding speed.
 
 On an inclined plane whose angle of inclination is $\alpha$, the $x$-axis is chosen along the slope and the $y$-axis perpendicular to the surface. The components of the weight are
 ```latex

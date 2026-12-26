@@ -33,7 +33,7 @@ For comparison, the current $0.50\,\text{A}$ is a usual current of a small motor
 ## fy6-1-L1-04
 **Given:** battery voltage $U = 12\,\text{V}$, charge passing from the battery $Q = 150\,\text{C}$
 **Find:** the energy $E$ transferred from the battery to the motor, in $\text{J}$
-**Principle:** Voltage is the energy transferred per unit of charge. When we know how many joules each coulomb transfers and how many coulombs pass, the energy is obtained by solving it from the definition of voltage.
+**Principle:** Voltage is the energy transferred per unit of charge. When we know how many joules are transferred per coulomb and how many coulombs pass, the energy is obtained by solving it from the definition of voltage.
 **Formula:** $$\begin{aligned} U &= \dfrac{E}{Q} \\ E &= UQ \end{aligned}$$
 **Conversions:** The voltage is in volts and the charge in coulombs, so the energy comes in joules, because $1\,\text{V}\cdot\text{C} = 1\,\text{J}$.
 **Substitution:** $E = 12\,\text{V}\cdot 150\,\text{C} = 1800\,\text{J}$
@@ -75,7 +75,7 @@ If the hours were not changed into seconds, the result would be only $0.03\,\tex
 ## fy6-1-L2-03
 **Given:** battery voltage $U = 3.7\,\text{V}$, charge delivered by the battery $Q = 3000\,\text{mAh}$
 **Find:** the energy $E$ transferred by the battery, in kilojoules
-**Principle:** Voltage tells how much energy each coulomb transfers, so the energy is the product of voltage and charge. The charge is given in the unit $\text{mAh}$, which is current times time, so it is first changed into coulombs.
+**Principle:** Voltage tells how much energy is transferred per coulomb, so the energy is the product of voltage and charge. The charge is given in the unit $\text{mAh}$, which is current times time, so it is first changed into coulombs.
 **Formula:** $$\begin{aligned} U &= \dfrac{E}{Q} \\ E &= UQ \end{aligned}$$
 **Conversions:** $3000\,\text{mAh} = 3000 \cdot 0.001\,\text{A}\cdot 3600\,\text{s} = 10\,800\,\text{C}$; the answer is finally changed into kilojoules, $1\,\text{kJ} = 1000\,\text{J}$.
 **Substitution:** $E = 3.7\,\text{V}\cdot 10\,800\,\text{C} = 39\,960\,\text{J} = 39.96\,\text{kJ} \approx 40\,\text{kJ}$
@@ -110,7 +110,7 @@ In the graph each product $It$ is the area of a rectangle under the current line
 **Find:** the ratio of the energies, that is how many times greater the energy $E_1$ of the $9.0\,\text{V}$ battery is than the energy $E_2$ of the AA battery
 **Principle:** The energy transferred by a battery depends on both the charge and the voltage, because voltage tells the energy per unit of charge. We calculate the energy of each, $E = UQ$, and compare them with one division.
 
-A larger charge alone does not decide, because each coulomb of the AA battery transfers less energy.
+A larger charge alone does not decide, because the AA battery transfers less energy per coulomb.
 **Formula:** $$\begin{aligned} E_1 &= U_1 Q_1 \\ E_2 &= U_2 Q_2 \\ \dfrac{E_1}{E_2} &= \dfrac{U_1 Q_1}{U_2 Q_2} \end{aligned}$$
 **Conversions:** $0.50\,\text{Ah} = 0.50\,\text{A}\cdot 3600\,\text{s} = 1800\,\text{C}$ and $2.5\,\text{Ah} = 2.5\,\text{A}\cdot 3600\,\text{s} = 9000\,\text{C}$
 **Substitution:** $E_1 = 9.0\,\text{V}\cdot 1800\,\text{C} = 16\,200\,\text{J}$ and $E_2 = 1.5\,\text{V}\cdot 9000\,\text{C} = 13\,500\,\text{J}$, so $\dfrac{E_1}{E_2} = \dfrac{16\,200\,\text{J}}{13\,500\,\text{J}} = 1.2$
@@ -218,9 +218,9 @@ The estimate is $E_{\text{estimate}} = 4.0\,\text{V}\cdot 3.35\,\text{Ah} = 13.4
 Their number is $n v \cdot 1\,\text{s}$. From this we get the speed. The time needed to move a distance is the distance divided by the speed.
 **Formula:** $$\begin{aligned} I &= \dfrac{Ne}{t} \\ \dfrac{N}{t} &= \dfrac{I}{e} \\ \dfrac{N}{t} &= n v \\ v &= \dfrac{I}{n e} \\ t &= \dfrac{s}{v} \end{aligned}$$
 **Conversions:** The speed is first calculated in $\text{m/s}$ and converted: $1\,\text{m/s} = 1000\,\text{mm/s}$. Time from seconds to hours: $1\,\text{h} = 3600\,\text{s}$.
-**Substitution:** In a second $\dfrac{N}{t} = \dfrac{0.40\,\text{A}}{1.602 \cdot 10^{-19}\,\text{C}} = 2.50 \cdot 10^{18}\,\text{1/s}$ electrons pass, so $v = \dfrac{2.50 \cdot 10^{18}\,\text{1/s}}{1.3 \cdot 10^{23}\,\text{1/m}} = 1.92 \cdot 10^{-5}\,\text{m/s} = 1.92 \cdot 10^{-2}\,\text{mm/s}$. The time is $t = \dfrac{1.0\,\text{m}}{1.92 \cdot 10^{-5}\,\text{m/s}} = 5.2065 \cdot 10^{4}\,\text{s} = \dfrac{5.2065 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} = 14.46\,\text{h}$.
+**Substitution:** In a second $\dfrac{N}{t} = \dfrac{0.40\,\text{A}}{1.602 \cdot 10^{-19}\,\text{C}} = 2.50 \cdot 10^{18}\,\text{1/s}$ electrons pass, so $v = \dfrac{2.50 \cdot 10^{18}\,\text{1/s}}{1.3 \cdot 10^{23}\,\text{1/m}} = 1.92 \cdot 10^{-5}\,\text{m/s} = 1.92 \cdot 10^{-2}\,\text{mm/s}$. The time is $t = \dfrac{1.0\,\text{m}}{1.92 \cdot 10^{-5}\,\text{m/s}} \approx 5.21 \cdot 10^{4}\,\text{s} = \dfrac{5.21 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} \approx 14.5\,\text{h}$.
 **Answer:** a) $0.019\,\text{mm/s}$, two significant figures like the current $0.40\,\text{A}$ and the density of the electrons. b) Moving a distance of $1.0\,\text{m}$ takes about $14\,\text{h}$. c) The lamp lights up almost immediately, because the wire is already full of free electrons. The change caused by switching propagates through the circuit very quickly but at a finite speed, so the electrons start to move throughout the circuit almost immediately. Energy is transferred to the lamp although each electron advances slowly, because the electrons of the filament of the lamp itself start to move and the lamp does not wait for the electrons of the battery.
-**Reasonableness:** The speed $0.019\,\text{mm/s}$ means about $$\begin{aligned} &0.019\,\text{mm/s}\cdot 3600\,\text{s} \\ &\approx 69\,\text{mm} \end{aligned}$$ in an hour, so a metre takes about $14\,\text{h}$ as calculated. The $2.5 \cdot 10^{18}$ electrons passing in a second are a negligibly small part of the $1.3 \cdot 10^{23}$ electrons of the wire per metre, which fits slow advance.
+**Reasonableness:** The speed $0.019\,\text{mm/s}$ means about $$\begin{aligned} &0.0192\,\text{mm/s}\cdot 3600\,\text{s} \\ &\approx 69\,\text{mm} \end{aligned}$$ in an hour, so a metre takes about $14\,\text{h}$ as calculated. The $2.5 \cdot 10^{18}$ electrons passing in a second are a negligibly small part of the $1.3 \cdot 10^{23}$ electrons of the wire per metre, which fits slow advance.
 
 A current of $0.40\,\text{A}$ means a charge of $0.40\,\text{C}$ every second, which corresponds to about $2.5 \cdot 10^{18}$ electrons.
 
@@ -263,6 +263,6 @@ $E = UQ = 3.0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Assumptions.** The current is $I = 10\,\text{mA} = 0.010\,\text{A}$ and the time $t = 1.0\,\text{s}$ (given). The elementary charge is $e = 1.602\cdot10^{-19}\,\text{C}$ (MAFY). The current of a small LED can be $9.5\ldots10.5\,\text{mA}$.
 **Formula in symbols.** $Q = It$ and $Q = Ne$, so $N = \dfrac{It}{e}$.
 **Estimate in your head.** $Q \approx 10^{-2}\,\text{A}\cdot1\,\text{s} = 10^{-2}\,\text{C}$ and $e \approx 1.6\cdot10^{-19}\,\text{C}$ give $N \approx 10^{-2} : 10^{-19} \approx 10^{17}$.
-**More exact calculation.** $Q = 0.010\,\text{A}\cdot1.0\,\text{s} = 0.010\,\text{C}$ and $N = Q : e = 6.2\cdot10^{16}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{17}$.
+**More exact calculation.** $Q = 0.010\,\text{A}\cdot1.0\,\text{s} = 0.010\,\text{C}$ and $N = Q : e = 6.2\cdot10^{16}$. The limit between orders of magnitude is about $3$ (more exactly $\sqrt{10} \approx 3.2$; chapter *Physics as a science and the scales of the universe*). The factor $6.2$ is above the limit, so the order of magnitude is $10^{17}$.
 **Answer:** $10^{17}$.
 **Reasonableness:** With a current of $9.5\ldots10.5\,\text{mA}$ the number is $5.9\cdot10^{16}\ldots6.6\cdot10^{16}$, always the same order of magnitude. The number is huge: that is why current is measured in amperes, not in electrons, and one $\text{A}$ is already about $6.2\cdot10^{18}$ electrons per second.

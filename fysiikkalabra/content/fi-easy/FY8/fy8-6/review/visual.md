@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 43a0ffc0611292c9
+CONTENT-HASH: f87827ceae7fe5d5
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md Kynnysjännite "Kynnys ei ole tarkka raja. Jo hieman sen alapuolella …" — "Kynnys" comes before kynnysjännite is named — "Jännitteellä ei ole tarkkaa rajaa, jonka alla virtaa ei kulje lainkaan."
 
 ## Checked
-- Delta: opening question and reflection prompt.
-- Own Playwright captures of preview/fi-easy/fy8-6.html at 360 and 1280 px (top, reflection), viewed as contact sheets (1280 scaled down).
-- The question is plain and matches the opening illustration; no clipping or horizontal overflow. Nothing else reopened.
+- batch delta review: theory-1280-1, -2, -4, sim-390, fig-8-390, stage-herata-390; changed sentences and erivärinen spelling read well, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

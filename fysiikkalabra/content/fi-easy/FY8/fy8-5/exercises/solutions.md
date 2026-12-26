@@ -129,7 +129,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$. Sitten $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}4468 \cdot 10^{-19}\,\text{J}} = 3{,}6470 \cdot 10^{-7}\,\text{m} = 364{,}70\,\text{nm}$
-**Vastaus:** $364\,\text{nm}$. Kysytään suurinta aallonpituutta, joka vielä riittää. Siksi $364{,}70\,\text{nm}$ pyöristetään alaspäin. Vastauksessa on kolme merkitsevää numeroa, koska energiassa $13{,}6\,\text{eV}$ on kolme.
+**Vastaus:** $364\,\text{nm}$. Kysytään suurinta aallonpituutta, joka vielä riittää. Siksi $364{,}70\,\text{nm}$ pyöristetään alaspäin. Esimerkiksi $365\,\text{nm}$:n fotonin energia ei enää riittäisi. Vastauksessa on kolme merkitsevää numeroa, koska energiassa $13{,}6\,\text{eV}$ on kolme.
 **Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman yli violetin valon fotonin energian. Aallonpituus on siis ultraviolettia, juuri näkyvän alueen ulkopuolella. Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
 
 ## fy8-5-L3-01
@@ -266,14 +266,14 @@ f &= \frac{v}{\lambda}
 \end{aligned}
 $$
 **Muunnokset:** Ei tarvita, koska pituus on metreinä ja nopeus yksikössä $\text{m/s}$.
-**Sijoitus:** a) Tilassa $m = 1$ aallonpituus on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{1} = 1{,}60\,\text{m}$. Tilassa $m = 2$ se on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{2} = 0{,}80\,\text{m}$. Tilassa $m = 3$ se on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{3} = 0{,}533\,\text{m}$. b) Tilassa $m = 1$ taajuus on $f_1 = \dfrac{64\,\text{m/s}}{1{,}60\,\text{m}} = 40\,\text{Hz}$. Tilassa $m = 2$ se on $f_2 = \dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$. Tilassa $m = 3$ (kaksi solmua) se on $f_3 = \dfrac{64\,\text{m/s}}{0{,}5333\,\text{m}} = 120\,\text{Hz}$.
+**Sijoitus:** a) Tilassa $m = 1$ aallonpituus on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{1} = 1{,}6\,\text{m}$. Tilassa $m = 2$ se on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{2} = 0{,}80\,\text{m}$. Tilassa $m = 3$ se on $\lambda = \dfrac{2 \cdot 0{,}80\,\text{m}}{3} = 0{,}53\,\text{m}$. b) Tilassa $m = 1$ taajuus on $f_1 = \dfrac{64\,\text{m/s}}{1{,}6\,\text{m}} = 40\,\text{Hz}$. Tilassa $m = 2$ se on $f_2 = \dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$. Tilassa $m = 3$ (kaksi solmua) se on $f_3 = \dfrac{64\,\text{m/s}}{0{,}5333\,\text{m}} = 120\,\text{Hz}$.
 **Vastaus:** kahden solmun tilan taajuus on $120\,\text{Hz}$. Vastauksessa on kaksi merkitsevää numeroa, kuten nopeudessa $64\,\text{m/s}$.
 
-a) Aallonpituudet ovat $1{,}60\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}533\,\text{m}$.
+a) Aallonpituudet ovat $1{,}6\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}53\,\text{m}$.
 
 b) Taajuudet ovat $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$.
 
-c) Kun solmuja on enemmän, kieleen mahtuu enemmän kupuja. Silloin aallonpituus lyhenee ja taajuus kasvaa. Aallonpituudet $1{,}60\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}533\,\text{m}$ antavat taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$. Atomin elektronin tilaa kuvaa myös seisova aalto. Siksi vain tietyt aallon muodot ovat mahdollisia ja energia on kvantittunut (energia voi saada vain tiettyjä arvoja).
+c) Kun solmuja on enemmän, kieleen mahtuu enemmän kupuja. Silloin aallonpituus lyhenee ja taajuus kasvaa. Aallonpituudet $1{,}6\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}53\,\text{m}$ antavat taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$. Atomin elektronin tilaa kuvaa myös seisova aalto. Siksi vain tietyt aallon muodot ovat mahdollisia ja energia on kvantittunut (energia voi saada vain tiettyjä arvoja).
 
 Vetyatomissa mitä enemmän solmuja, sitä suurempi energia. Kielellä mitä enemmän solmuja, sitä suurempi taajuus.
 
@@ -326,7 +326,7 @@ c) Kulmakerroin on $13{,}6\,\text{eV}$. Se on energiatasokaavan vakio eli vetyat
 
 d) Aallonpituus on noin $397\,\text{nm}$.
 
-**Järkevyys:** Kulmakerroin $13{,}6\,\text{eV}$ on sama kuin energiatasokaavan vakio. Suora kulkee origon kautta, kuten yhtälö $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ vaatii. Ennustettu aallonpituus $397\,\text{nm}$ on lyhyempi kuin neljännen viivan $410{,}6\,\text{nm}$. Viivat tihenevät kohti rajaa, jossa $n \to \infty$. Silloin $E_\text{f} = \tfrac{13{,}6\,\text{eV}}{4} = 3{,}40\,\text{eV}$ ja $\lambda = 365\,\text{nm}$. Viivat ovat erillisiä, koska elektronin sallitut tilat ovat seisovia aaltoja ja energia on kvantittunut.
+**Järkevyys:** Kulmakerroin $13{,}6\,\text{eV}$ on sama kuin energiatasokaavan vakio. Suora kulkee origon kautta, kuten yhtälö $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ vaatii. Ennustettu aallonpituus $397\,\text{nm}$ on lyhyempi kuin neljännen viivan $410{,}6\,\text{nm}$. Viivat tihenevät kohti rajaa, jossa $n \to \infty$. Silloin $E_\text{f} = \tfrac{13{,}6\,\text{eV}}{4} = 3{,}40\,\text{eV}$ ja $\lambda = 364\,\text{nm}$. Raja $364{,}70\,\text{nm}$ on pyöristetty alaspäin. Sama luku on kuorelta $n = 2$ irrottavan fotonin suurin aallonpituus. Viivat ovat erillisiä, koska elektronin sallitut tilat ovat seisovia aaltoja ja energia on kvantittunut.
 
 ## fy8-5-L3-05
 **Annettu:** $Z = 11$. Ionisaatioenergiat $E_\text{i}$ (NIST Atomic Spectra Database): Li $5{,}39\,\text{eV}$ ($n = 2$), Na $5{,}14\,\text{eV}$ ($n = 3$), K $4{,}34\,\text{eV}$ ($n = 4$). Siirtymän $3\text{s} \to 3\text{p}$ energia on $\Delta E = 2{,}10\,\text{eV}$. Lisäksi $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ ja $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.

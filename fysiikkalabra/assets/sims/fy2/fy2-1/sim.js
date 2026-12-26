@@ -5,12 +5,12 @@
 // done in total along the path travelled so far. The three are added up from their own values (nothing is subtracted from a total), so the
 // constant sum is a result of the motion. The motion is computed once for the chosen h0 and friction (RK4, step 2 ms, 16 s) and played back in
 // simulated time (time · speed), so the speed select changes only the pace and the "Hetki t" slider scrubs the same run.
-// Colour carries meaning: blue = potential, orange = kinetic, red (hatched) = thermal energy, in the scene, the bar, the chart and the legend.
+// Colour carries meaning: green = potential, orange = kinetic, red (hatched) = thermal energy, in the scene, the bar, the chart and the legend.
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const g = 9.81, M = 50, HR = 3.0, LR = 4.5, A = 2 * HR / (LR * LR), DT = 0.002, T = 16, N = Math.round(T / DT);
   const MU = [0, 0.04, 0.10];
-  const COL = { p: [25, 113, 194], k: [255, 192, 120], th: [201, 42, 42], ink: [31, 41, 51], muted: [107, 116, 128] };
+  const COL = { p: [43, 138, 62], k: [232, 89, 12], th: [201, 42, 42], ink: [31, 41, 51], muted: [107, 116, 128] };
   const SC = { x: 6, y: 6, w: 376, h: 252 }, SX = (xm) => 194 + 38 * xm, SY = (hm) => 212 - 38 * hm;      // scene panel, pixels per metre 38
   const BR = { x: 388, y: 6, w: 206, h: 252, ax: 444, y0: 226, per: 170 / 1500, bx: 452, bw: 36 };           // energy panel: axis, bar, 0…1500 J
   const CH = { x: 6, y: 266, w: 588, h: 128, x0: 60, x1: 490, y0: 360, per: 64 / 1500 };                    // chart panel: t 0…16 s, E 0…1500 J
@@ -60,7 +60,8 @@ new p5((p) => {
   };
   const idx = (t) => Math.max(0, Math.min(N, Math.round(t / DT)));
   function whole(a) {                                              // whole joules that add up to the whole-joule total (largest remainder)
-    const tot = Math.round(a[0] + a[1] + a[2]), fl = a.map(Math.floor);
+    // the total is that of the start energy, not of the integrated sum, which can sit 0,003 J either side of a half joule
+    const tot = Math.round(Math.round(run.e0 * 1000) / 1000), fl = a.map(Math.floor);
     let rest = tot - fl[0] - fl[1] - fl[2];
     a.map((v, i) => [v - fl[i], i]).sort((u, v) => v[0] - u[0]).forEach(([, i]) => { if (rest > 0) { fl[i]++; rest--; } });
     return fl;
@@ -249,6 +250,8 @@ new p5((p) => {
     const rows = [[COL.p, __('e_p'), 70], [COL.k, __('e_k'), 110], [COL.th, __('e_lampo'), 150]];
     for (const [col, s, ly] of rows) {
       p.stroke(...COL.ink); p.strokeWeight(1.5); p.fill(...col); p.rect(BR.bx + BR.bw + 12, ly - 6, 12, 12);
+      if (col === COL.th) { const lx = BR.bx + BR.bw + 12; c.save(); c.beginPath(); c.rect(lx, ly - 6, 12, 12); c.clip(); c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineWidth = 2;
+        for (let d = -12; d < 12; d += 5) { c.beginPath(); c.moveTo(lx + d, ly + 6); c.lineTo(lx + d + 12, ly - 6); c.stroke(); } c.restore(); }
       lab(s, BR.bx + BR.bw + 30, ly + fh * 0.36, 'l', fh, COL.ink);
     }
     lab(__('kokonais', { e: tj(Etot) }), BR.ax + 10, BR.y0 + 10 + fh, 'l', fh, COL.ink);
@@ -272,12 +275,18 @@ new p5((p) => {
       p.endShape(p.CLOSE);
     };
     band(() => 0, (q) => q.Eth, COL.th); band((q) => q.Eth, (q) => q.Eth + q.Ek, COL.k); band((q) => q.Eth + q.Ek, (q) => q.Eth + q.Ek + q.Ep, COL.p);
-    const edge = (hi, col) => {                                      // a crisp upper edge on each band, in a darker tone of its own colour
+    if (pts.length > 1) {                                            // thermal energy is hatched here as in the bar: colour alone never names it
+      c.save(); c.beginPath(); c.moveTo(X(0), CH.y0); pts.forEach((i) => c.lineTo(X(i * DT), Y(at(i).Eth))); c.lineTo(X(pts[pts.length - 1] * DT), CH.y0); c.closePath(); c.clip();
+      c.strokeStyle = 'rgba(255,255,255,0.55)'; c.lineWidth = 2;
+      for (let d = CH.x0 - CH.h; d < CH.x1; d += 7) { c.beginPath(); c.moveTo(d, CH.y0); c.lineTo(d + CH.h, CH.y0 - CH.h); c.stroke(); }
+      c.restore();
+    }
+    const edge = (hi) => {                                           // a dark line between the bands, so neighbours differ by more than colour
       if (pts.length < 2) return;
-      p.noFill(); p.stroke(col[0] * 0.72, col[1] * 0.72, col[2] * 0.72, 200); p.strokeWeight(1.2); p.strokeJoin(p.ROUND); p.beginShape();
+      p.noFill(); p.stroke(...COL.ink); p.strokeWeight(1.5); p.strokeJoin(p.ROUND); p.beginShape();
       pts.forEach((i) => { const q = at(i); p.vertex(X(i * DT), Y(hi(q))); }); p.endShape();
     };
-    edge((q) => q.Eth, COL.th); edge((q) => q.Eth + q.Ek, COL.k);
+    edge((q) => q.Eth); edge((q) => q.Eth + q.Ek);
     // the total: a dashed level across the whole time axis
     p.stroke(...COL.ink); p.strokeWeight(1.5); c.setLineDash([6, 5]); p.line(CH.x0, Y(run.e0), CH.x1, Y(run.e0)); c.setLineDash([]);
     // the present moment

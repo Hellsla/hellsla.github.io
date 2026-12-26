@@ -60,7 +60,7 @@
         {
           "text": "Työ kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10\\,\\text{m}$:n matkalla $W = 600\\,\\text{J}$ ja $20\\,\\text{m}$:n matkalla $W = 1200\\,\\text{J}$. Sama voima kaksinkertaisella matkalla tekee kaksinkertaisen työn, $W = Fs$."
+          "feedback": "Mallissa käy juuri näin: $10\\,\\text{m}$:n matkalla $W = 600\\,\\text{J}$ ja $20\\,\\text{m}$:n matkalla $W = 1200\\,\\text{J}$. Sama voima kaksinkertaisella matkalla tekee kaksinkertaisen työn, $W = Fs$."
         },
         {
           "text": "Työ nelinkertaistuu.",
@@ -87,7 +87,7 @@
         {
           "text": "Työ on sama, mutta teho pienenee neljäsosaan.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $W = 600\\,\\text{J}$ molemmissa, ja teho $P = W/t$ putoaa $120\\,\\text{W}$:sta $30\\,\\text{W}$:iin, kun aika nelinkertaistuu."
+          "feedback": "Mallissa käy juuri näin: $W = 600\\,\\text{J}$ molemmissa, ja teho $P = W/t$ putoaa $120\\,\\text{W}$:sta $30\\,\\text{W}$:iin, kun aika nelinkertaistuu."
         },
         {
           "text": "Työ ja teho pysyvät samoina.",
@@ -105,7 +105,7 @@
       "type": "choice",
       "layout": "models",
       "title": "Ennuste 3: reppu käytävällä",
-      "prompt": "Kannat $98\\,\\text{N}$ painoista reppua $20\\,\\text{m}$ vaakasuoraa käytävää tasaisella vauhdilla. Kolme opiskelijaa selittää, kuinka suuren työn kannatteleva voimasi tekee reppuun. Kuka on oikeassa? Simulaatio ei testaa tätä, sillä siinä voima on aina liikkeen suuntainen; vertaa ennustettasi Teoriatiivistelmän malliin ja kuvaan.",
+      "prompt": "Kannat $98\\,\\text{N}$ painavaa reppua $20\\,\\text{m}$ vaakasuoraa käytävää tasaisella vauhdilla. Kolme opiskelijaa selittää, kuinka suuren työn kannatteleva voimasi tekee reppuun. Kuka on oikeassa? Simulaatio ei testaa tätä, sillä siinä voima on aina liikkeen suuntainen; vertaa ennustettasi Teoriatiivistelmän malliin ja kuvaan.",
       "justify": true,
       "choices": [
         {
@@ -115,7 +115,7 @@
         {
           "text": "Aino: $W = 0$, koska voima on kohtisuorassa liikettä vastaan eikä reppuun siirry energiaa.",
           "correct": true,
-          "feedback": "Juuri näin: liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa voiman ylläpitoon, mutta se ei ole reppuun tehtyä työtä. Todiste on Teoriatiivistelmän kuvassa ja mallissa: työ lasketaan vain liikkeen suuntaisesta voimasta, ja kannattelevalla voimalla sitä ei ole."
+          "feedback": "Juuri näin: liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa voiman ylläpitoon, mutta se ei ole reppuun tehtyä työtä. Todiste on Teorian kuvassa ja mallissa: työ lasketaan vain liikkeen suuntaisesta voimasta, ja kannattelevalla voimalla sitä ei ole."
         },
         {
           "text": "Cem: Työ on jotain nollan ja $2{,}0\\,\\text{kJ}$:n väliltä, koska osa voimasta on liikkeen suuntainen.",
@@ -203,7 +203,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Kirjoita kahdella tai kolmella lauseella, mitä taulukoistasi voi päätellä: miten työ riippui matkasta ja ajasta, ja miten teho riippui ajasta? Tukivatko tulokset ennustettasi 2? Mieti lopuksi, miksi simulaation lukemat eivät yksin todista kaavaa $W = Fs$ oikeaksi.",
+      "prompt": "Kirjoita kahdella tai kolmella lauseella, mitä taulukoistasi voi päätellä: miten työ riippui matkasta ja ajasta, ja miten teho riippui ajasta? Tukivatko tulokset ennustettasi 2? Mieti lopuksi, miksi simulaation lukemat eivät yksin todista kaavaa $W = Fs$ oikeaksi. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun vain matka kaksinkertaistui, myös työ kaksinkertaistui (esimerkiksi $600\\,\\text{J} \\to 1200\\,\\text{J}$): työ on suoraan verrannollinen matkaan. Kun vain aika muuttui, työ pysyi $600\\,\\text{J}$:ssa, mutta teho pieneni ($5\\,\\text{s}$: $120\\,\\text{W}$, $20\\,\\text{s}$: $30\\,\\text{W}$): työ ei riipu ajasta, teho riippuu. Simulaatio laskee lukemansa kaavasta $W = Fs$, joten se näyttää, mitä malli ennustaa, mutta ei todista mallia. Kokeellinen perustelu tulee oikeista mittauksista, kuten Joulen kokeesta alla.",
       "criteria": [
         "Kerroin, miten työ muuttui matkan muuttuessa ja että se pysyi samana ajan muuttuessa.",
@@ -217,10 +217,10 @@
       "stage": "tutki",
       "type": "interpret",
       "title": "Joulen koe: mihin työ menee?",
-      "text": "Joulen kokeessa putoava paino pyörittää siipipyörää vesiastiassa. Paino tekee työn, siivet hämmentävät vettä, ja veden lämpötila nousee, vaikka vettä ei lämmitetä. Taulukossa on painon tekemä työ $W = Gh$ ja veden sisäenergian kasvu $\\Delta U$, joka laskettiin veden lämpötilan noususta.\n\n| Pudotuksia | $W$ (J) | $\\Delta U$ (J) |\n|---|---|---|\n| 10 | 196 | 194 |\n| 20 | 392 | 389 |\n| 30 | 588 | 583 |",
+      "text": "Joulen kokeessa putoava punnus pyörittää siipipyörää vesiastiassa. Punnuksen paino tekee työn, siivet hämmentävät vettä, ja veden lämpötila nousee, vaikka vettä ei lämmitetä. Taulukossa on punnuksen painon tekemä työ $W = Gh$ ja veden sisäenergian kasvu $\\Delta U$, joka laskettiin veden lämpötilan noususta.\n\n| Pudotuksia | $W$ (J) | $\\Delta U$ (J) |\n|---|---|---|\n| 10 | 196 | 194 |\n| 20 | 392 | 389 |\n| 30 | 588 | 583 |",
       "question": {
         "type": "choice",
-        "prompt": "Mitä taulukko kertoo painon tekemästä työstä ja veden sisäenergiasta?",
+        "prompt": "Mitä taulukko kertoo punnuksen painon tekemästä työstä ja veden sisäenergiasta?",
         "choices": [
           {
             "text": "Veden sisäenergia kasvaa aina yhtä paljon riippumatta tehdystä työstä.",
@@ -233,7 +233,7 @@
           },
           {
             "text": "Työ muuttuu veteen lämmöksi, ja vesi varastoi tämän lämmön.",
-            "feedback": "Lämpö ei ole veteen varastoituvaa ainetta. Lämpö tarkoittaa energian siirtymistä lämpötilaeron vuoksi, eikä tässä kokeessa vettä lämmitetty lainkaan. Painon tekemä työ kasvatti veden sisäenergiaa, ja siksi lämpötila nousi."
+            "feedback": "Lämpö ei ole veteen varastoituvaa ainetta. Lämpö tarkoittaa energian siirtymistä lämpötilaeron vuoksi, eikä tässä kokeessa vettä lämmitetty lainkaan. Punnuksen painon tekemä työ kasvatti veden sisäenergiaa, ja siksi lämpötila nousi."
           },
           {
             "text": "Noin puolet työstä päätyy veteen.",
@@ -258,7 +258,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi mittauksiisi ja malliin $W = Fs$. Palaa myös alun kysymykseen: miksi repun kantaminen tasaista käytävää pitkin ei ole fysiikan tarkoittamaa työtä, vaikka olkapäät väsyvät?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja malliin $W = Fs$. Palaa myös alun kysymykseen: miksi repun kantaminen tasaista käytävää pitkin ei ole fysiikan tarkoittamaa työtä, vaikka olkapäät väsyvät?",
       "predictions": [
         "pred-1",
         "pred-2",

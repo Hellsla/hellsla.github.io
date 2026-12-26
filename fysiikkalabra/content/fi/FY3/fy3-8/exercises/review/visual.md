@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0471c4206702f700
+CONTENT-HASH: 4a61b8954d0f0fcc
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta (10-19 source link): open-exercises-L2-1280-12, -13; also -9 to -11 for layout.
-- Link text intact and layout unchanged; the address itself is not visible in a capture (diff: "sea-leve/", recorded as NASA's own spelling in docs/hyvaksynnat.md row 922). Contact sheets not opened.
+- Delta: the one edited solution ("lämpötilan muutos on kolminkertainen"), opened at 390 px in an own capture of the current preview page. Natural Finnish, fractions and units render, nothing clipped, card layout intact.
+- Packet contact sheets not opened. Hash same at start and end.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -153,18 +153,19 @@ new p5((p) => {
     for (let i = 0; i < nb; i++) { const bx = cx - 15 + (i % 2) * 16, by = top - 10 - Math.floor(i / 2) * 10;
       grect(bx, by, 14, 9, [[206, 212, 218], [150, 157, 164], [98, 104, 110]], 1); p.stroke(255, 255, 255, 170); p.strokeWeight(1); p.line(bx + 2, by + 2, bx + 12, by + 2); }
     motion(cx, 86, v, 18, BLUE, '$\\overline{v}$', fh);
-    if (t > 0) motion(cx, 58, M.a, 12, ORANGE, '$\\overline{a}$', fh);
+    if (t > 0) motion(cx, 58, M.a, 24, ORANGE, '$\\overline{a}$', fh);
     const ty = narrow ? fh + 2 : 22;
     lab(__('tilannekuva'), 10, ty, 'l', fh, INKC);
     lab(`$t = ${tx(t, 2)}\\,\\text{s}$`, W - 8, ty, 'r', fh, INKC);
   }
   function motion(x0, y, val, scale, col, name, fh) {                      // a thin arrow with an open head beside the cart
     if (Math.abs(val) < 0.02) return;
-    const dir = Math.sign(val), L = dir * Math.max(10, Math.abs(val) * scale);
+    const dir = Math.sign(val), L = dir * Math.max(scale === 24 ? 4 : 10, Math.abs(val) * scale), head = Math.min(8 * U, Math.abs(L) * 0.8);   // a (24 px per m/s²) is proportional down to 0,17 m/s²; a small head for a short arrow
     x0 = dir > 0 ? Math.min(x0, W - 8 - L) : Math.max(x0, 6 - L);               // near the edge the tail moves, the length stays
     const x2 = x0 + L;
-    const shaft = () => { p.line(x0, y, x2, y); p.line(x2, y, x2 - dir * 8 * U, y - 5 * U); p.line(x2, y, x2 - dir * 8 * U, y + 5 * U); };
+    const shaft = () => { p.line(x0, y, x2, y); p.line(x2, y, x2 - dir * head, y - head * 0.62); p.line(x2, y, x2 - dir * head, y + head * 0.62); };
     p.stroke(255, 255, 255, 215); p.strokeWeight(5.5 * U); shaft(); p.stroke(...col); p.strokeWeight(2.5 * U); shaft();   // on a white edge
+    if (scale === 24) window.simState.aArrow = L;
     p.textSize(fh); const w = p.textWidth(name);
     if (dir > 0 ? x2 + 6 + w < W - 6 : x2 - 6 - w > 0) lab(name, x2 + dir * 6, y + fh * 0.36, dir > 0 ? 'l' : 'r', fh, col);
     else lab(name, x0 - dir * 6, y + fh * 0.36, dir > 0 ? 'r' : 'l', fh, col);

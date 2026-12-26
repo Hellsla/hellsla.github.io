@@ -61,7 +61,7 @@ On a smaller range the display shows more decimals. On the range $20\,\text{V}$ 
 ### The meter affects the circuit
 Every component has a **resistance**, which describes how strongly it opposes an electric current. Its unit is the ohm ($\Omega$), and $1\,\text{M}\Omega = 1\,000\,000\,\Omega$. The quantity is made more precise in the chapter *Resistance and Ohm's law*. The resistance of an ammeter connected in series is very small, so that the meter hardly decreases the current that it measures. The resistance of a voltmeter connected in parallel is very large, for example $10\,\text{M}\Omega$, so that hardly any current passes through the meter past the component. An ideal meter would not change the circuit at all; a real one changes it a little, which is one source of measurement uncertainty.
 
-A wrongly connected meter changes the circuit a lot. If an ammeter is connected in parallel with a lamp, the current passes almost entirely through the meter of small resistance past the lamp: the lamp goes out, and the current can grow so large that the fuse of the meter blows. When the fuse has blown, the meter is out of the circuit and the lamp lights up again. A current path that bypasses a component like this is called a short circuit. An ammeter must not be connected across the terminals of a voltage source. In the school laboratory, measurements are made with safe low-voltage sources as instructed by the teacher. If, on the other hand, a voltmeter is connected in series, its large resistance decreases the current of the whole circuit to almost zero: the lamp goes out, and the meter shows approximately the voltage of the battery.
+A wrongly connected meter changes the circuit a lot. If an ammeter is connected in parallel with a lamp, the current passes almost entirely through the meter of small resistance past the lamp: the lamp goes out, and the current can grow so large that the fuse of the meter blows. If the circuit has only a battery and a lamp, the voltage of the lamp drops because a real battery cannot keep up its voltage at such a large current. When the fuse has blown, the meter is out of the circuit and the lamp lights up again. A current path that bypasses a component like this is called a short circuit. An ammeter must not be connected across the terminals of a voltage source. In the school laboratory, measurements are made with safe low-voltage sources as instructed by the teacher. If, on the other hand, a voltmeter is connected in series, its large resistance decreases the current of the whole circuit to almost zero: the lamp goes out, and the meter shows approximately the voltage of the battery.
 
 <svg data-fig="wrong" viewBox="0 0 600 352" role="img" aria-label="Two wrong connections. On the left the ammeter A is connected in parallel with the lamp. The current passes almost entirely through the ammeter of small resistance, which is shown by the thick purple arrow: the lamp is not lit, and the current is large. On the right the voltmeter V is in series with the lamp. The large resistance of the meter decreases the current to almost zero, so the lamp is not lit and there are no current arrows." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-2-wrong.webp" x="0" y="0" width="600" height="361.2" preserveAspectRatio="none"/>
@@ -84,7 +84,7 @@ A wrongly connected meter changes the circuit a lot. If an ammeter is connected 
 ```pysahdy
 An ammeter is connected across a lamp by mistake. What happens to the lamp, and why?
 ---
-The lamp goes out, because almost all the current goes through the low-resistance meter and bypasses the lamp. This is a short circuit.
+The lamp goes out, because the current goes through the low-resistance meter and bypasses the lamp, and the voltage of the lamp drops to almost zero. This is a short circuit.
 ```
 
 ## Formula: Error limit of a multimeter
@@ -108,7 +108,7 @@ where $\Delta x$ is the error limit, $x$ the reading, $p$ the percentage given b
 ```latex
 \frac{\Delta x}{x}
 ```
-which is a pure number and is usually given as a percentage.
+which is a pure number and is usually given as a percentage. An error limit is rounded only in the final result: the relative error limit and the ratio and sum of error limits are calculated from the unrounded error limits.
 
 ```pysahdy
 On the $2\,\text{V}$ range the reading is $0.100\,\text{V}$. The resolution is $0.001\,\text{V}$ and the error limit is $\pm(0.5\,\% + 2\ \text{digits})$. Which part of the error limit is larger, the percentage part or the digit part?
@@ -199,7 +199,7 @@ The voltage of a lamp is measured twice with a multimeter. On the range $20\,\te
 
 <!-- vaihe -->
 
-**Result.** On the range $20\,\text{V}$ the voltage is $1.50\,\text{V} \pm 0.03\,\text{V}$ and on the range $2\,\text{V}$ $1.500\,\text{V} \pm 0.010\,\text{V}$. The relative error limits are $2\,\%$ and $0.67\,\%$. Like an error estimate, an error limit is rounded to one significant figure, or to two if the first figure is 1. The range $2\,\text{V}$ should be chosen: its error limit is only about a third as large.
+**Result.** On the range $20\,\text{V}$ the voltage is $1.50\,\text{V} \pm 0.03\,\text{V}$ and on the range $2\,\text{V}$ $1.500\,\text{V} \pm 0.010\,\text{V}$. Calculated from the unrounded error limits, the relative error limits are $1.8\,\%$ and $0.63\,\%$. Like an error estimate, an error limit is rounded to one significant figure, or to two if the first figure is 1. The range $2\,\text{V}$ should be chosen: its error limit is only about a third as large.
 
 <!-- vaihe -->
 
@@ -213,5 +213,5 @@ Many people think that the largest measuring range is always the best, because o
 - A voltmeter is connected in parallel, that is between the two points whose voltage is measured.
 - The selector of a multimeter chooses the quantity and the measuring range; OL means that the value is over the range. The black lead belongs in the jack COM.
 - We measure on the smallest range on which the reading fits; the measurement of an unknown value is started from the largest range.
-- The resistance of an ammeter is very small and that of a voltmeter very large. Wrongly connected, an ammeter makes a short circuit and a voltmeter stops the current.
+- The resistance of an ammeter is very small and that of a voltmeter very large. Wrongly connected, a low-resistance ammeter can in practice cause a short circuit, and a voltmeter reduces the current to almost zero.
 - The error limit is $\Delta x = p \cdot x + n \cdot r$ and the relative error limit is $\tfrac{\Delta x}{x}$.

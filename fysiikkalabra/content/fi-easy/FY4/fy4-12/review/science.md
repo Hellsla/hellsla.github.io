@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8a16a3650b97c396
+CONTENT-HASH: 761f17606231282d
 
 ## Blocking
 
 ## Polish
-- inquiry.json:27 (`pr-paikka`) — "Matka on auton siirtymä" reads as a definition, while fy4-1 keeps distance and displacement apart; here they are equal because the car moves only forward (C) — ask for the siirtymä, or give that reason.
-- lesson.md:214 and inquiry.json:3 (`contribution`) — "Kun takana oleva lähtee hitaampana, etumatka on suurimmillaan…" lacks the summary's "ja tulee lopulta nopeammaksi" (C) — repeat the condition.
-- lesson.md:376 — "Kohtaamisen näkee vain (t,x)-kuvaajasta" is stricter than the theory, which finds the overtaking from equal areas in the (t,v) graph — e.g. "Leikkauspiste on kohtaaminen vain (t,x)-kuvaajassa".
-- inquiry.json (`check-2.solution`) — "Siksi 30 m kuluu ajassa 6,0 s" is unclear — "Siksi 30 metrin välimatka kuluu umpeen ajassa 6,0 s".
-- assets/sims/fy4/fy4-12/sim.js:168 — the comment about the cyclist stands above `busShape` — move it to `cycleShape`.
+- lesson.md:374 — "Kappaleet eivät silloin ole samassa paikassa" is stated without exception, but in the limiting case where the follower only just reaches the leader (the curves touch) equal speeds and equal positions coincide; the Finnish text does not claim this — write "Kappaleet eivät silloin yleensä ole samassa paikassa."
 
 ## Checked
-- Simulation diff: only the arrows changed; lengths are now 3.6 px per m/s and 19 px per m/s², proportional to the value (the old constant offset is gone), so they agree with "the length of the arrow tells the magnitude". `pos`, `vel`, `meetings`, `simState` and the adapter are unchanged.
-- This language's preview driven at 1280 px: case 1 meets at 10 s, 50 m; case 2 at 5 s, 35 m; case 3 gap 16, 25, 0 m at 0, 3, 8 s, meeting at 64 m with 16 and 6 m/s; case 4 no meeting; case 5 gap −5, 1, 1, −1.5 m at 0, 2, 6, 7 s with 0, 1, 1, 2 meetings.
-- Recomputed with own formulas: 12 s, 36 m; 6.0 s, 36 m; 8.0 s and −2.0 s, 64 m; 10 s, 50 m; −10 s; 1.55 and 6.45 s; 8.0 s, 24 m/s; check-2 6.0 s; the mistake values.
-- Read in full: lesson text, inquiry.json, exit ticket, lesson-answers.py, sim.js. Figures judged from labels and descriptions, not looked at as pictures.
-- Worked example symbolic first; straight line and constant acceleration stated; "higher line = larger position" as the guardrail asks.
-- Each choice has one correct option and right feedback; the experiments lock the case and vary only t.
-- Hash the same at the start and the end.
-- Screen captures seen: case 5 at 6 s at 390 px; positions, ring, arrows and readout agree.
+- All numbers recomputed with own formulas, equal to lesson-answers.py: figure 12 s/36 m; same start 6,0 s/36 m, gap 9 m at 3,0 s; example 8,0 s/64 m, 16 m/s, other root −2,0 s, gap 25 m.
+- Inquiry: case 1 10 s/50 m, case 4 −10 s, case 5 1,55 s and 6,45 s, transfer 8,0 s/96 m/24 m/s, check 6,0 s/12 m; every mistake value comes from the error its feedback names.
+- Conditions stated: straight line, constant acceleration, roots valid only while both position functions hold, greatest lead at equal speeds only when the follower starts slower.
+- "Higher line = larger position"; "ahead" tied to the direction of motion, as in the guardrails.
+- Simulation run in the browser in all five cases: positions, velocities, gap and meeting count match my values at every suggested experiment time; graph rings at the meetings; model limits stated.
+- Experiments lock the case and vary only t; the measured keys exist in simState.
+- Predictions, checks and error-spotting: exactly one correct option each, distractors wrong, feedback right.
+- Figures: crossing points, end points and areas (+9 m, −9 m) to scale; the four lead curves match their options (peak 25 m at 3 s).
+- Exit ticket, summary, key concepts and model answers agree with the theory.

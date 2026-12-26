@@ -243,7 +243,7 @@
      "p": "Hyötysuhteet: $5\\,\\%$ ja $30\\,\\%$."
     }
    ],
-   "notes": "Näkyvä säteilyenergia on tässä mallissa lampun hyöty."
+   "notes": "Näkyvä säteilyenergia on tässä mallissa lampun hyöty. Sama valovirta (lm) ei välttämättä tarkoita samaa näkyvän valon tehoa."
   },
   {
    "type": "tilanne",

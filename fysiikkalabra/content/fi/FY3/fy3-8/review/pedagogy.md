@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a32bada8732ac3b7
+CONTENT-HASH: 1b1fb52c63f92435
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY3/fy3-8/inquiry.json:180 — the tables record Δl in metres while the model answer speaks of millimetres (also line 218) — label and record in mm if the sim offers it, or add "0,0060 m = 6,0 mm" to the model answer.
-- content/fi/FY3/fy3-8/inquiry.json:312 — "Oikein. … Oikein $$" repeats the word — write "Oikea lasku on".
+- content/fi/FY3/fy3-8/lesson.md:35 — "Muutos on pieni mutta voimakas" is unclear — "Muutos on pieni, mutta jos se estetään, syntyy suuri voima."
+- content/fi/FY3/fy3-8/lesson.md:102 — the rod figure explaining $\Delta l$ sits after the volume text and both tables — place it right after the paragraph on $\Delta l$
+- content/fi/FY3/fy3-8/lesson.md:63 — "Taulukon luku 12" points to a table shown much later — "Alempana olevan taulukon luku 12 tarkoittaa, ..."
+- content/fi/FY3/fy3-8/inquiry.json:402 — the hole check repeats the theory's pause question, so it tests recall — ask a transfer case, e.g. what happens to the gap of a cut steel ring when it is heated
+- content/fi/FY3/fy3-8/inquiry.json:273 — the correct option of the three states item is far longer than the distractors — cut it after "sitä enemmän lämpötilan nousu loitontaa niitä"
 
 ## Checked
-- Opening question (why steel changes length) is predicted first and answered by the experiment, theory and example.
-- Koe 1 and the optional length study vary one quantity with the others locked; the model answer says the sim computes from the formula.
-- Moved the sim to -40 and 120 °C: rod, lattice, Δl graph and mean distance in the potential curve move consistently.
-- Sim legible at 390 px; the potential-energy curve supports the asymmetry explanation in words and picture.
-- pred-3 feedback waits for the theory, which the simulation cannot test.
-- Theory figures legible beside their text; hole options distinct and each distractor has its own feedback.
-- Example staged in seven steps; exit ticket tests Δl = αl0ΔT.
-- Core workload fits one lesson.
+- Predictions 1 and 3 are committed before evidence and each wrong option's feedback repairs its misconception.
+- Experiment varies one quantity; model values are labelled, and the conclusion names the measurement needed.
+- Simulation checked at 390 px and at 120 °C: lattice, rod and graph respond sensibly; no page errors.
+- Worked example staged in seven steps, including the rounding of the minimum value.
+- Hole option figures legible and not disclosing; numeric checks have hints and mistake feedback.
+- Phone captures show no clipping; exercise set not judged (reviewed apart).

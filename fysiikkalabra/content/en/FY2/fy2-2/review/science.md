@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 407a7d22b293177a
+CONTENT-HASH: 8bca069fb3aadb39
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:284 — unchanged from the previous round: a student who forgets to convert 0.300 TJ gets 360 − 9 − 0.3 = 350.7, which is within 2 % of the mistake value 351 (tolerance as read earlier from templates/inquiry.js, not run) and is told "You subtracted only the heat of the grid", which is not what they did — word the feedback for both errors, e.g. "Either the consumers' energy is missing or 0.300 TJ was subtracted without converting it: 0.300 TJ = 300 GJ."
-- lesson.md:15 — unchanged from the previous round: in the chain figure the third downward arrow leads from "Surroundings, heat" to "heat to the surroundings", so heat already in the surroundings seems to go there again — drop that arrow when the picture is next redrawn.
+- assets/sims/fy2/fy2-2/sim.js:79 (`tx`) — the English canvas and readout show a decimal comma ("E = 3,2 · 10^7 J", "6,2 · 10^20 J") beside "0.75 kg/l" and the text's 3.2 — take the decimal sign from the page language, as fy2-4's `DEC` does.
+- inquiry.json:204 (`johtopaatos`, model answer) — "In an energy chain, energy is conserved and is transformed at every step" — in the grid row of the table electricity stays electricity (40 MJ → 38 MJ) — "is transformed from one form to another along the chain". Not blocking: 2 MJ does change form there and the heat claim is limited.
 
 ## Checked
-- Delta only (one sentence, lesson.md:72); the rest stands as approved in the previous round.
-- The new condition is right: one division gives the ratio of two energies when both are in the same unit. The old condition (very different orders of magnitude) did not fit its own example, whose ratio is about 3.
-- 32 MJ : 10 MJ = 3.2, given as ≈ 3; agrees with inquiry.json:63 (3.2) and :204 (3).
-- Consistent with the same-unit rule in lesson.md:64, :123, :151, :175 and :181 and in inquiry.json:328, :332, :354 and :368.
-- The figure the sentence introduces (390 px capture) agrees with it: small step 10 times, marked step 1000 times, and the dots at their log values.
-- The Finnish version (lesson.md:72) makes the same claim with the same numbers.
-- Scope: no new quantity, formula or law.
+- Full review: lesson, inquiry, exit ticket, lesson-answers.py, sim-spec, sim.js and the sim's source texts.
+- Recomputed in one script: 340 kJ, 380 kJ, 66 MJ (60 + 2 + 4), 51 GJ, 100, 160, 7,3, 2800 and the mistake values 60, 351 (350,7), 51 000, 0,1, 0,01.
+- Sun on the Earth: 1361 W/m² · πR² · 3600 s = 6,2 · 10^20 J = 620 EJ; a thousand years of use is 41 days of sunlight.
+- Simulation data recomputed from the stated sources (photon, AA, petrol, gas, flight, U-235, OL3, Finland, tanker, M 9): all agree.
+- Changed code run in the built page: one press moves the view exactly one power of ten up and back (7,5 → 8,5 → 7,5).
+- Experiments: simState gives 10 and 32 MJ, 620 and 620 EJ, as the predictions' feedback says.
+- The replaced assertion (9 → 8,5) follows the corrected behaviour; it is not weaker.
+- Figures: power-of-ten points at the right places; the 200 and 600 kJ branches look proportional.
+- One correct option in every choice item; scope without power, kWh or energy formulas.
+- Hash the same at the start and the end.

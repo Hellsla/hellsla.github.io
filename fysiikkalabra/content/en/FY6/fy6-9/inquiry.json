@@ -17,7 +17,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "In the evening a phone battery has $10\\,\\%$ left. When the phone is connected to a charger, the charge level rises to about half in half an hour. The last ten percent, however, take almost as long as the whole first part, and the phone feels warm while charging. The charger is the same all the time.",
-      "question": "What changes during charging so that the current into the battery decreases even though the charger stays the same?"
+      "question": "What changes during charging so that charging slows down towards the end even though the charger stays the same?"
     },
     {
       "id": "kertaus",
@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "The current stays at $2.2\\,\\text{A}$ until the cell is full, because the voltage of the charger does not change.",
-          "feedback": "The values of the model refute this: after half an hour the current is about $1.5\\,\\text{A}$ and after an hour about $1.0\\,\\text{A}$. The current is not set by the voltage of the charger alone but by the difference between the voltage of the charger and the source voltage of the cell, and the source voltage grows as the cell charges."
+          "feedback": "In the model, something different happens: after half an hour the current is about $1.5\\,\\text{A}$ and after an hour about $1.0\\,\\text{A}$. The current is not set by the voltage of the charger alone but by the difference between the voltage of the charger and the source voltage of the cell, and the source voltage grows as the cell charges."
         },
         {
           "text": "The current grows, because the filling cell takes in more and more charge and draws more current.",
@@ -69,7 +69,7 @@
         {
           "text": "The current decreases, because the source voltage of the cell grows and its difference from the voltage of the charger becomes smaller.",
           "correct": true,
-          "feedback": "The values of the model support this: the source voltage rises from $3.40\\,\\text{V}$ to about $4.0\\,\\text{V}$ in an hour, and the current decreases from $2.2\\,\\text{A}$ to about $1.0\\,\\text{A}$. The current is driven by the difference between the voltage of the charger and the source voltage, so when the difference becomes smaller, the current decreases."
+          "feedback": "This is exactly what happens in the model: the source voltage rises from $3.40\\,\\text{V}$ to about $4.0\\,\\text{V}$ in an hour, and the current decreases from $2.2\\,\\text{A}$ to about $1.0\\,\\text{A}$. The current is driven by the difference between the voltage of the charger and the source voltage, so when the difference becomes smaller, the current decreases."
         },
         {
           "text": "The current decreases, because the internal resistance of the cell grows quickly during charging.",
@@ -100,7 +100,7 @@
         {
           "text": "A current flows from the cell to the charger, and the cell discharges.",
           "correct": true,
-          "feedback": "The values of the model support this: the current is $-0.88\\,\\text{A}$, that is, in the opposite direction to charging, and the charge level falls. The source voltage of the cell, $4.04\\,\\text{V}$, is greater than that of the charger, $3.6\\,\\text{V}$, so the cell acts as a voltage source and the charger as a load."
+          "feedback": "This is exactly what happens in the model: the current is $-0.88\\,\\text{A}$, that is, in the opposite direction to charging, and the charge level falls. The source voltage of the cell, $4.04\\,\\text{V}$, is greater than that of the charger, $3.6\\,\\text{V}$, so the cell acts as a voltage source and the charger as a load."
         },
         {
           "text": "The cell charges as fast as before, because the current from a charger always goes into the battery.",
@@ -165,6 +165,7 @@
     },
     {
       "id": "koe-2",
+      "core": true,
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: a charger voltage that is too small",
@@ -253,6 +254,21 @@
       "min": 2
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Does the model explain the charging of a phone?",
+      "prompt": "In the phone at the start of the chapter the charge level rose from $10\\,\\%$ to about $50\\,\\%$ in half an hour, but the last ten percent took almost as long.\n\na) Set the charger voltage to $4.5\\,\\text{V}$ and the resistance to $0.4\\,\\Omega$. Use the simulation to find how long charging takes from $10\\,\\%$ to about $50\\,\\%$ and how long from $90\\,\\%$ to full. Which of the two claims at the start holds in the model?\n\nb) Change only the charger voltage so that the last ten percent take at least as long as charging from $10\\,\\%$ to $50\\,\\%$. Use the voltage law to explain why the change affects the end of charging more than the start.\n\nc) Name one way in which the model differs from a real phone charger. What would you measure on a real phone to check the model?",
+      "model": "a) When the charge level at the start is $10\\,\\%$, it is $52\\,\\%$ after $0.5\\,\\text{h}$. When the start is $90\\,\\%$, the charge level is $97\\,\\%$ after $0.2\\,\\text{h}$, and at $0.3\\,\\text{h}$ the cell is full. The first claim holds and the second does not: the last ten percent take about $0.3\\,\\text{h}$, which is clearly less than $0.5\\,\\text{h}$.\n\nb) For example, at $4.3\\,\\text{V}$ charging from $10\\,\\%$ to $50\\,\\%$ takes slightly over $0.6\\,\\text{h}$ ($49\\,\\%$ at $0.6\\,\\text{h}$), and the last ten percent take $0.7$–$0.8\\,\\text{h}$. The current is $I = (U_\\text{ch} - E) : (R + R_\\text{s})$. At the end the source voltage is close to $4.2\\,\\text{V}$, so the difference $U_\\text{ch} - E$ is small: with a $4.5\\,\\text{V}$ charger it is $0.3\\,\\text{V}$ in a full cell, and with a $4.3\\,\\text{V}$ charger only $0.1\\,\\text{V}$. So the current at the end falls to a third. At the start the difference is large, $1.02\\,\\text{V}$ or $0.82\\,\\text{V}$, so the same change of $0.2\\,\\text{V}$ has little effect.\n\nc) For example: the model keeps the charger voltage constant all the time, but a real charger first charges with a constant current and only at the end with a constant voltage. The source voltage of the cell in the model also grows steadily, which a real one does not. To check the model I would record the charge level of a phone, for example every five minutes, and plot it as a function of time. The numbers of the simulation are values of a model, so only a measurement tells how well the model describes the phone.",
+      "criteria": [
+        "I read both charging times from the simulation and compared them with the claims at the start.",
+        "I found a voltage at which the end takes at least as long.",
+        "I justified the change with the difference $U_\\text{ch} - E$.",
+        "I named a limit of the model and a measurement that can check it."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -261,13 +277,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write on the basis of your tables: how did the charging current and the source voltage of the cell change during charging, and why did the current decrease? Under what condition does the cell charge, and what happened when the condition was not met?",
+      "prompt": "Write on the basis of your tables: how did the charging current and the source voltage of the cell change during charging, and why did the current decrease? Under what condition does the cell charge, and what happened when the condition was not met? Also say whether the numbers are model values or measured results.",
       "model": "During charging the source voltage of the cell grew from $3.40\\,\\text{V}$ to about $4.17\\,\\text{V}$ in an hour and a half, and at the same time the current decreased from $2.2\\,\\text{A}$ to about $0.66\\,\\text{A}$. The voltage of the charger stayed at $4.5\\,\\text{V}$, so the difference between the voltage of the charger and the source voltage became smaller, and the current decreased with it. This is why charging slows down towards the end. In experiment 2 the cell charged only when the voltage of the charger was greater than the source voltage of the cell, $4.04\\,\\text{V}$. When the voltage of the charger was smaller, the current became negative, for example $-0.88\\,\\text{A}$ at $3.6\\,\\text{V}$, and the cell discharged into the charger. The values are calculated by a simplified model: the source voltage of the cell in the model grows steadily with the charge level. The charging of a real Li-ion battery is in addition controlled by charging electronics, which keep first the current and finally the voltage approximately constant.",
       "criteria": [
         "The answer states with the numbers of the table that the current decreased and the source voltage grew during charging.",
         "The answer explains the decrease of the current by the decrease of the difference between the voltage of the charger and the source voltage.",
         "The answer states that the cell charges only when the voltage of the charger is greater than the source voltage of the cell.",
-        "The answer states that with a charger voltage that is too small the current reverses and the cell discharges."
+        "The answer states that with a charger voltage that is too small the current reverses and the cell discharges.",
+        "The answer says that the numbers are values of a model and not measurements."
       ]
     },
     {

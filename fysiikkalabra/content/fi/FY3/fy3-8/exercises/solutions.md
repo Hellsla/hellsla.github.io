@@ -64,7 +64,7 @@ $$
 ## fy3-8-L2-02
 **Annettu:** teräksinen kahvakuula, $V_0 = 2{,}0\,\text{dm}^3$, $T_0 = -22\,{}^\circ\text{C}$, $T = 20\,{}^\circ\text{C}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** tilavuuden kasvu $\Delta V$ kuutiosenttimetreinä
-**Periaate:** Kuula laajenee kaikkiin kolmeen suuntaan samassa suhteessa, joten tilavuus kasvaa suhteellisesti noin kolme kertaa niin paljon kuin pituus: $\gamma \approx 3\alpha$. Tämä pätee kiinteälle aineelle, jonka olomuoto ei muutu. Tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen.
+**Periaate:** Kuula laajenee kaikkiin kolmeen suuntaan samassa suhteessa, joten tilavuus kasvaa suhteellisesti noin kolme kertaa niin paljon kuin pituus: $\gamma \approx 3\alpha$. Tämä pätee joka suuntaan samanlaiselle kiinteälle aineelle, jonka olomuoto ei muutu. Tilavuuden muutos on verrannollinen alkutilavuuteen ja lämpötilan muutokseen.
 **Kaava:** $$\begin{aligned} \Delta V &= \gamma V_0 \Delta T \\
 \gamma &\approx 3\alpha \\
 \Delta V &\approx 3\alpha V_0 \Delta T
@@ -114,12 +114,12 @@ Lämpötilan muutosten suhde on $\Delta T_\text{B} : \Delta T_\text{A} = 30\,\te
 
 Siis $\Delta l_\text{B} : \Delta l_\text{A} = 0{,}5 \cdot 3 = 1{,}5$, eli pituuden muutos kasvaa $1{,}5$-kertaiseksi.
 
-Arvio: jos kerroin on noin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, sauva A pitenee noin $0{,}5\,\text{mm}$ ja sauva B noin $0{,}7\,\text{mm}$. Lyhyempi sauva pitenee enemmän, koska sen lämpötila nousee kolminkertaisesti, vaikka sen alkupituus on vain puolet. Kolminkertainen muutos saataisiin vain, jos sauvat olisivat yhtä pitkiä.
+Arvio: jos kerroin on noin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, sauva A pitenee noin $0{,}5\,\text{mm}$ ja sauva B noin $0{,}7\,\text{mm}$. Lyhyempi sauva pitenee enemmän, koska sen lämpötilan muutos on kolminkertainen, vaikka sen alkupituus on vain puolet. Kolminkertainen muutos saataisiin vain, jos sauvat olisivat yhtä pitkiä.
 
 ## fy3-8-L3-01
 **Annettu:** teräksinen hammaspyörä, reiän halkaisija $d_0 = 75{,}000\,\text{mm}$ lämpötilassa $T_0 = 20\,{}^\circ\text{C}$, akselin halkaisija $d = 75{,}090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** pienin lämpötila $T$, jossa reikä on vähintään akselin kokoinen
-**Periaate:** Kappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa, myös reikä. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa $\Delta d = \alpha d_0 \Delta T$ kuin pituuden. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$, mutta akseli on tiellä, ja pyörä puristuu kiinni.
+**Periaate:** Tasaisesti lämpenevä metallikappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa, myös reikä. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa $\Delta d = \alpha d_0 \Delta T$ kuin pituuden. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$, mutta akseli on tiellä, ja pyörä puristuu kiinni.
 **Kaava:** $$\begin{aligned} \Delta d &= \alpha d_0 \Delta T \\
 \Delta T &= \dfrac{\Delta d}{\alpha d_0} \\
 T &= T_0 + \Delta T
@@ -228,13 +228,13 @@ $$
 
 **Sijoitus:** $\alpha = \dfrac{0{,}00110\,\text{m}}{0{,}800\,\text{m} \cdot 60\,\text{K}} = \dfrac{0{,}00110}{48}\,\tfrac{1}{\text{K}} = 22{,}9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$
 
-**Vastaus:** a) $\alpha \approx 22{,}9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, kolme merkitsevää numeroa, koska pituuden muutos $1{,}10\,\text{mm}$ on annettu kolmella numerolla.
+**Vastaus:** a) $\alpha \approx 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (laskettu $22{,}9$), kaksi merkitsevää numeroa, koska lämpötilaero $60\,\text{K}$ on kokonaisasteiden erotuksena kahden numeron arvo.
 
 Mallivastaus b): kerroin on lähimpänä alumiinin arvoa $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, joten sauva on alumiinia. Teräksen arvo $12$ ja kuparin $17$ ovat selvästi kauempana.
 
 Mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi: jokaisella lukemalla on mittausepävarmuus ja sauva ei lämpene täysin tasaisesti.
 
-Siksi askelten $0{,}17\ldots 0{,}20\,\text{mm}$ vaihtelu on odotettua, ja kaikkien pisteiden kautta sovitettu suora antaa saman kulmakertoimen kuin päätepisteet, $\alpha \approx 22{,}9 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$.
+Siksi askelten $0{,}17\ldots 0{,}20\,\text{mm}$ vaihtelu on odotettua, ja kaikkien pisteiden kautta sovitettu suora antaa saman kulmakertoimen kuin päätepisteet, $\alpha \approx 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$.
 **Järkevyys:** Alumiinisauvan odotettu pituuden muutos koko välillä on $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 0{,}800\,\text{m} \cdot 60\,\text{K} = 1{,}10\,\text{mm}$, mikä vastaa mitattua. Teräkselle tulisi $0{,}58\,\text{mm}$ ja kuparille $0{,}82\,\text{mm}$, jotka poikkeavat mitatusta selvästi enemmän kuin mittakellon tarkkuus $0{,}01\,\text{mm}$.
 
 ## fy3-8-L2-07
@@ -297,12 +297,12 @@ h &= \dfrac{\Delta V_\text{etanoli} - \Delta V_\text{pallo}}{A} \\
 &= \dfrac{\Delta V_\text{etanoli} - \Delta V_\text{pallo}}{\pi r^2}
 \end{aligned}
 $$
-**Muunnokset:** $V_0 = 1{,}00\,\text{cm}^3 = 1000\,\text{mm}^3$, jotta tilavuudet ja kapillaarin ala ovat samassa yksikössä, ja $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. Kapillaarin ala on $A = \pi \cdot (0{,}30\,\text{mm})^2 = 0{,}283\,\text{mm}^2$.
+**Muunnokset:** $V_0 = 1{,}00\,\text{cm}^3 = 1000\,\text{mm}^3$, jotta tilavuudet ja kapillaarin ala ovat samassa yksikössä, ja $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. Kapillaarin ala on $A = \pi \cdot (0{,}30\,\text{mm})^2 = 0{,}2827\,\text{mm}^2$.
 **Sijoitus:** $$\begin{aligned} \Delta V_\text{etanoli} &= 1{,}1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 22{,}0\,\text{mm}^3 \end{aligned}$$ ja $$\begin{aligned} \Delta V_\text{pallo} &= 3 \cdot 9{,}0 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 0{,}54\,\text{mm}^3 \end{aligned}$$. Siis
-$h = \dfrac{22{,}0\,\text{mm}^3 - 0{,}54\,\text{mm}^3}{0{,}283\,\text{mm}^2} = 75{,}9\,\text{mm}$
+$h = \dfrac{22{,}0\,\text{mm}^3 - 0{,}54\,\text{mm}^3}{0{,}2827\,\text{mm}^2} = 75{,}9\,\text{mm}$
 **Vastaus:** a) $h \approx 75{,}9\,\text{mm}$, kolme merkitsevää numeroa laskettuna; kertoimet $1{,}1 \cdot 10^{-3}$ ja $9{,}0 \cdot 10^{-6}$ ovat kahden numeron arvoja, joten käytännössä nousu on noin $76\,\text{mm}$.
 
-Mallivastaus b): ilman pallon laajenemista nousu olisi $\dfrac{22{,}0\,\text{mm}^3}{0{,}283\,\text{mm}^2} = 77{,}8\,\text{mm}$, eli $\dfrac{77{,}8\,\text{mm} - 75{,}9\,\text{mm}}{75{,}9\,\text{mm}} = 2{,}5\,\%$ suurempi.
+Mallivastaus b): ilman pallon laajenemista nousu olisi $\dfrac{22{,}0\,\text{mm}^3}{0{,}2827\,\text{mm}^2} = 77{,}8\,\text{mm}$, eli $\dfrac{77{,}8\,\text{mm} - 75{,}9\,\text{mm}}{75{,}9\,\text{mm}} = 2{,}5\,\%$ suurempi.
 
 Pallon laajeneminen on siis pieni mutta ei mitätön korjaus.
 
@@ -388,7 +388,7 @@ Kohdassa a) viimeisimmän mittauksen epävarmuus $\pm 4{,}0\,\text{mm}$ vastaa n
 
 **Arvio päässä.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ ja $\Delta T = 4\cdot10^{1}\,\text{K} \approx 10^{2}\,\text{K}$ antavat $\Delta l \approx 10^{-5+3+2}\,\text{m} = 10^{0}\,\text{m}$. Tarkempi lasku varmistaa tuloksen.
 
-**Tarkempi lasku.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0{,}48\,\text{m} \end{aligned}$$, siis $4{,}8 \cdot 10^{-1}\,\text{m}$. Kerroin $4{,}8$ on yli $3$, joten suuruusluokka on $10^{0}\,\text{m}$.
+**Tarkempi lasku.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0{,}48\,\text{m} \end{aligned}$$, siis $4{,}8 \cdot 10^{-1}\,\text{m}$. Kerroin $4{,}8$ on yli rajan $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{0}\,\text{m}$.
 
 **Vastaus:** $10^{0}\,\text{m}$.
 

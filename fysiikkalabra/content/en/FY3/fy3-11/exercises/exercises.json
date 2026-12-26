@@ -64,7 +64,7 @@
         },
         {
           "text": "The work is the area of the rectangle between the segment and the volume axis, because the height is the pressure and the width is the change in volume.",
-          "feedback": "Correct: $W = p\\,\\Delta V$ is the product of the height $p$ and the width $\\Delta V$, so the work is the area of the rectangle. The unit $\\text{Pa}\\cdot\\text{m}^3$ is the joule.",
+          "feedback": "Correct: $W_\\text{g} = p\\,\\Delta V$ is the product of the height $p$ and the width $\\Delta V$, so the work is the area of the rectangle. The unit $\\text{Pa}\\cdot\\text{m}^3$ is the joule.",
           "correct": true
         },
         {
@@ -426,7 +426,7 @@
     {
       "id": "fy3-11-L3-05",
       "level": 3,
-      "text": "In a vertical cylinder there is air enclosed by a freely moving piston. The cross-sectional area of the cylinder is $A = 200\\,\\text{cm}^2$, and according to the measurements the pressure of the air stays constant at $p = 125\\,\\text{kPa}$. The air is heated with an electric resistor whose power is $260\\,\\text{W}$. Assume that all the energy given out by the resistor is transferred to the air as heat. The table gives the height $h$ of the piston, measured from the bottom of the cylinder, during the heating.\n\na) Calculate the heat $Q$ transferred to the air in four seconds and the work $W$ done by the air, using the first and last values of the table.\n\nb) Calculate the change in the internal energy of the air $\\Delta U$.\n\nc) Calculate what share of the heat turned into work, and justify why a single expansion like this is not yet a heat engine.\n\nWrite the result of part b) in kilojoules in the answer box.",
+      "text": "In a vertical cylinder there is air enclosed by a freely moving piston. The cross-sectional area of the cylinder is $A = 200\\,\\text{cm}^2$, and according to the measurements the pressure of the air stays constant at $p = 125\\,\\text{kPa}$. The air is heated with an electric resistor whose power is $260\\,\\text{W}$. Assume that all the energy given out by the resistor is transferred to the air as heat. The table gives the height $h$ of the piston, measured from the bottom of the cylinder, during the heating.\n\na) Calculate the heat $Q$ transferred to the air in four seconds and the work $W_\\text{g}$ done by the air, using the first and last values of the table.\n\nb) Calculate the change in the internal energy of the air $\\Delta U$.\n\nc) Calculate what share of the heat turned into work, and justify why a single expansion like this is not yet a heat engine.\n\nWrite the result of part b) in kilojoules in the answer box.",
       "kind": [
         "data",
         "model"

@@ -35,5 +35,12 @@
  {"setup": "", "expr": "window.simState.M0", "expected": 60, "tol": 0, "note": "the rusty nut needs 60 Nm (not shown to the student)"},
  {"setup": "document.querySelectorAll('#sim-root button')[1].click();", "expr": "window.simState.yrityksia + (window.simState.tulos===null ? 0 : 100)", "expected": 0, "tol": 0, "note": "Alusta clears the chart and the result"},
  {"setup": "const c=document.querySelector('#sim-root input[type=checkbox]'); c.checked=false; c.dispatchEvent(new Event('change',{bubbles:true})); c.dispatchEvent(new Event('input',{bubbles:true}));",
-  "expr": "window.simState.varsi ? 0 : 1", "expected": 1, "tol": 0, "note": "the arm checkbox reaches simState"}
+  "expr": "window.simState.varsi ? 0 : 1", "expected": 1, "tol": 0, "note": "the arm checkbox reaches simState"},
+ {
+  "setup": "const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const B=[...document.querySelectorAll('#sim-root button')]; window.scrollTo(0,window.scrollY);",
+  "expr": "(() => { const c=document.querySelector('#sim-root canvas').getBoundingClientRect(), r=document.querySelector('#sim .sim-expand').getBoundingClientRect(), k=c.width/600; return window.simState.labels.length>0 && !window.simState.labels.some(a=>c.left+a.x0*k<r.right && c.left+a.x1*k>r.left && c.top+a.y0*k<r.bottom && c.top+a.y1*k>r.top) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the chart title is clear of the expand button"
+ }
 ]

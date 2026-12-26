@@ -36,7 +36,7 @@ P &= \eta P_\text{o} \\
 $$
 **Muunnokset:** Yksiköt kulkevat mukana: $\tfrac{\text{kW}}{\text{m}^2} \cdot \text{m}^2 = \text{kW}$, joten tulos tulee suoraan kilowatteina eikä muunnoksia tarvita.
 **Sijoitus:** $P = 0{,}210 \cdot 1{,}00\,\tfrac{\text{kW}}{\text{m}^2} \cdot 20{,}0\,\text{m}^2 = 0{,}210 \cdot 20{,}0\,\text{kW} = 4{,}20\,\text{kW}$
-**Vastaus:** $4{,}20\,\text{kW}$, kolme merkitsevää numeroa, koska pinta-ala $20{,}0\,\text{m}^2$, säteilyteho $1{,}00\,\tfrac{\text{kW}}{\text{m}^2}$ ja hyötysuhde $0{,}210$ ovat kaikki kolmella numerolla.
+**Vastaus:** $4{,}20\,\text{kW}$, kolme merkitsevää numeroa, koska pinta-ala $20{,}0\,\text{m}^2$, intensiteetti $1{,}00\,\tfrac{\text{kW}}{\text{m}^2}$ ja hyötysuhde $0{,}210$ ovat kaikki kolmella numerolla.
 **Järkevyys:** Paneeliin osuu säteilyä $20{,}0\,\text{kW}$, josta noin viidennes ($0{,}210 \approx 0{,}2$) on $\approx 4\,\text{kW}$. Loput $$\begin{aligned} &20{,}0\,\text{kW} - 4{,}20\,\text{kW} \\ &= 15{,}8\,\text{kW} \end{aligned}$$ lämmittää paneelia tai heijastuu pois. Pientalon katolla $4\,\text{kW}$ on tavallinen huipputeho kirkkaalla säällä.
 
 ## fy3-15-L1-04
@@ -61,7 +61,7 @@ $$ Vaiheessa $P_\text{o}$ on vaiheeseen tuleva ottoteho ja $P_\text{a}$ siitä l
 **Kaava:** $\eta_\text{kok} = \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}$
 **Muunnokset:** Kaikki tehot ovat megawatteina ja yksiköt supistuvat. Tulos kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\eta_\text{kok} = \dfrac{75{,}0\,\text{MW} + 150\,\text{MW}}{250\,\text{MW}} = \dfrac{225\,\text{MW}}{250\,\text{MW}} = 0{,}900 = 90{,}0\,\%$
-**Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa, koska kaikki tehot on annettu megawatin tarkkuudella ja summa $75{,}0 + 150 = 225\,\text{MW}$ säilyttää saman tarkkuuden; osamäärässä $225/250$ on siis kolme numeroa.
+**Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa, koska sähköteho on annettu $0{,}1\,\text{MW}$:n ja muut tehot megawatin tarkkuudella ja summa $75{,}0 + 150 = 225\,\text{MW}$ säilyttää saman tarkkuuden; osamäärässä $225/250$ on siis kolme numeroa.
 **Järkevyys:** Tulos on yhteistuotannon tavallisella välillä 85–$90\,\%$. Hukkalämmön teho on $$\begin{aligned} &250\,\text{MW} - 225\,\text{MW} \\ &= 25\,\text{MW} \end{aligned}$$, ja $225 + 25 = 250$ eli tase täsmää. Sähkön osuus on vain $\dfrac{75{,}0\,\text{MW}}{250\,\text{MW}} = 30\,\%$, joten sähköhyötysuhde on pienempi kuin lauhdevoimalaitoksessa.
 
 ## fy3-15-L1-06
@@ -147,7 +147,7 @@ $$
 **Muunnokset:** $270\,\text{MW} = 270 \cdot 10^6\,\text{W}$ ja $1\,\text{W} = 1\,\tfrac{\text{J}}{\text{s}}$. Lämpötilan muutos $9{,}00\,\text{K}$ on sama kelvineinä ja celsiusasteina. Lopuksi $1\,\text{t} = 1000\,\text{kg}$.
 **Sijoitus:** $q_m = \dfrac{270 \cdot 10^6\,\text{W}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 9{,}00\,\text{K}} = 7159{,}9\,\tfrac{\text{kg}}{\text{s}} = 7{,}1599\,\tfrac{\text{t}}{\text{s}}$
 **Vastaus:** $7{,}16\,\tfrac{\text{t}}{\text{s}}$, kolme merkitsevää numeroa, koska lämpötilan muutos $9{,}00\,\text{K}$ ja ominaislämpökapasiteetti $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ovat kolmella numerolla ja teho $270\,\text{MW}$ on annettu megawatin tarkkuudella.
-**Järkevyys:** Tarkistus: $$\begin{aligned} &4190 \cdot 7160 \cdot 9{,}00\,\text{W} \\ &= 2{,}70 \cdot 10^8\,\text{W} \end{aligned}$$. Vesivirta vastaa noin $7\,\tfrac{\text{m}^3}{\text{s}}$, mikä on pienen joen virtaama. Lauhdevoimalaitos tarvitsee rannalle suuren määrän jäähdytysvettä, ja siksi ne rakennetaan merenrannalle tai joen varteen.
+**Järkevyys:** Tarkistus: $$\begin{aligned} &4190 \cdot 7160 \cdot 9{,}00\,\text{W} \\ &= 2{,}70 \cdot 10^8\,\text{W} \end{aligned}$$. Vesivirta vastaa noin $7\,\tfrac{\text{m}^3}{\text{s}}$, mikä on pienen joen virtaama. Lauhdevoimalaitokset tarvitsevat suuren määrän jäähdytysvettä, ja siksi ne rakennetaan merenrannalle tai joen varteen.
 
 ## fy3-15-L2-05
 **Annettu:** taulukosta vuonna 2023 polttoaineen energia $E_\text{o} = 2450\,\text{GWh}$, sähkö $E_\text{s} = 735\,\text{GWh}$ ja kaukolämpö $E_\text{k} = 1470\,\text{GWh}$; vuosien 2021 ja 2022 arvot ovat taulukossa
@@ -192,7 +192,7 @@ $$
 **Muunnokset:** Hyötysuhteet ovat dimensiottomia lukuja, joten muunnoksia ei tarvita. Lopuksi tulos kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\eta = 0{,}920 \cdot 0{,}410 \cdot 0{,}970 = 0{,}3659 = 36{,}6\,\%$
 **Vastaus:** $36{,}6\,\%$, kolme merkitsevää numeroa kuten annetuissa hyötysuhteissa.
-**Järkevyys:** Oppilaan virhe: hyötysuhteiden summa $230\,\%$ olisi yli $100\,\%$, mikä on mahdotonta, koska laitos ei voi tuottaa enemmän sähköä kuin polttoaineessa on energiaa. Jokainen vaihe pienentää jäljellä olevaa tehoa, joten hyötysuhteet kerrotaan eikä lasketa yhteen. Tulo $0{,}366$ on pienempi kuin heikoin vaihe $0{,}410$, kuten pitääkin, kun kaikki tekijät ovat alle 1. Arvio: $0{,}9 \cdot 0{,}4 \cdot 1{,}0 = 0{,}36$. Hukkalämpöä on $100\,\% - 36{,}6\,\% = 63{,}4\,\%$ polttoaineteholle.
+**Järkevyys:** Oppilaan virhe: hyötysuhteiden summa $230\,\%$ olisi yli $100\,\%$, mikä on mahdotonta, koska laitos ei voi tuottaa enemmän sähköä kuin polttoaineessa on energiaa. Jokainen vaihe pienentää jäljellä olevaa tehoa, joten hyötysuhteet kerrotaan eikä lasketa yhteen. Tulo $0{,}366$ on pienempi kuin heikoin vaihe $0{,}410$, kuten pitääkin, kun kaikki tekijät ovat alle 1. Arvio: $0{,}9 \cdot 0{,}4 \cdot 1{,}0 = 0{,}36$. Hukkalämpöä on $100\,\% - 36{,}6\,\% = 63{,}4\,\%$ polttoainetehosta.
 
 ## fy3-15-L2-08
 **Annettu:** polttoaineteho $P_\text{o} = 1200\,\text{MW}$, vesivirta $12\,\tfrac{\text{m}^3}{\text{s}}$, veden lämpötila $8\,{}^\circ\text{C} \to 18\,{}^\circ\text{C}$, $\rho = 1000\,\tfrac{\text{kg}}{\text{m}^3}$ ja $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
@@ -285,7 +285,7 @@ $$
 **Annettu:** $P_\text{o} = 2700\,\text{MW}$, $P_\text{s} = 900\,\text{MW}$, vesivirta $q_m = 38{,}0\,\text{t/s}$ ja $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; taulukosta lämpötilat sisään ja ulos tammikuussa $1{,}2\,{}^\circ\text{C}$ ja $12{,}1\,{}^\circ\text{C}$, huhtikuussa $3{,}5\,{}^\circ\text{C}$ ja $14{,}2\,{}^\circ\text{C}$, heinäkuussa $17{,}8\,{}^\circ\text{C}$ ja $28{,}4\,{}^\circ\text{C}$ sekä syyskuussa $12{,}3\,{}^\circ\text{C}$ ja $23{,}2\,{}^\circ\text{C}$
 **Kysytty:** lauhduttimeen siirtyvä lämpöteho $P_\text{L}$ megawatteina
 **Periaate:** Lauhduttimen lämpö lämmittää jäähdytysvettä, ja lämpömäärä on $Q = cm\,\Delta T$, kun vesi pysyy nesteenä. Teho on lämpömäärä aikayksikköä kohti, joten $P_\text{L} = c\,q_m\,\Delta T$. Lämpötilan nousu vaihtelee kuukausittain hieman, joten käytetään keskiarvoa.
-**Kuvaajan lukeminen:** Taulukosta lasketaan nousu $\Delta T = T_\text{ulos} - T_\text{sisään}$ kunakin kuukautena: tammikuu $10{,}9\,\text{K}$, huhtikuu $10{,}7\,\text{K}$, heinäkuu $10{,}6\,\text{K}$ ja syyskuu $10{,}9\,\text{K}$. Lämpötilaero on sama celsius- ja kelvinasteikolla.
+**Taulukon lukeminen:** Taulukosta lasketaan nousu $\Delta T = T_\text{ulos} - T_\text{sisään}$ kunakin kuukautena: tammikuu $10{,}9\,\text{K}$, huhtikuu $10{,}7\,\text{K}$, heinäkuu $10{,}6\,\text{K}$ ja syyskuu $10{,}9\,\text{K}$. Lämpötilaero on sama celsius- ja kelvinasteikolla.
 **Kaava:** $$\begin{aligned} \Delta T_\text{ka} &= \dfrac{\Sigma\,\Delta T}{4} \\
 Q &= c m \Delta T_\text{ka} \\
 P_\text{L} &= \dfrac{Q}{t} \\

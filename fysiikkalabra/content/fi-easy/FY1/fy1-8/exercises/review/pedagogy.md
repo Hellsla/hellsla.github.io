@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 3e12dfb60be5676a
+CONTENT-HASH: 6d06eeab04bc0a7a
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-- Delta only: L2-03 positions 110 cm and 362 cm, exact flag on the repeat count.
-- L2-03: slope still 0,42 m/s; the solution is followable, and the clear intercept 0,26 m now shows why s2 : t2 gives the wrong speed.
-- Exact matching suits the whole number of repeats (4).
-- The reworded uncertainty sentence in the cooling task is clearer plain Finnish.
+- Delta only: tolerances 0.04 (toy car, 0.3 m/s) and 0.07 (ratio 3.75, so 4 is accepted) allow sensible graph readings and rounding.
+- No listed mistake value falls inside the widened ranges.

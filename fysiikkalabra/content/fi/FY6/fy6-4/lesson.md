@@ -10,7 +10,7 @@
 Virtapiirissä on usein useampi kuin yksi vastus tai lamppu. Kaksi vastusta voidaan kytkeä paristoon kahdella tavalla: peräkkäin samaan silmukkaan eli sarjaan tai eri haaroihin samojen kahden pisteen väliin eli rinnan. Kytkentätapa ratkaisee, miten virta ja jännite jakautuvat vastusten kesken ja kuinka suuri virta paristosta lähtee. Tässä luvussa paristo on ihanteellinen eli sen napojen välinen jännite ei riipu virrasta, ja johtimien resistanssi jätetään huomiotta.
 
 ### Sarjaankytkentä
-Sarjaankytkennässä vastukset ovat peräkkäin, ja varauksilla on vain yksi kulkureitti. Siksi sama virta $I$ kulkee jokaisen vastuksen läpi. Virta ei kulu vastuksessa: varausta ei katoa eikä kasaannu mihinkään piirin kohtaan. Vastuksen jännite kertoo, kuinka paljon kunkin varauksen sähköistä energiaa muuttuu siinä vastuksen sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Pariston jännite jakautuu vastusten kesken, $U = U_1 + U_2$. Ohmin lain mukaan $U_1 = R_1 I$ ja $U_2 = R_2 I$, joten suuremman resistanssin yli on suurempi jännite.
+Sarjaankytkennässä vastukset ovat peräkkäin, ja varauksilla on vain yksi kulkureitti. Siksi sama virta $I$ kulkee jokaisen vastuksen läpi. Virta ei kulu vastuksessa: varausta ei katoa eikä kasaannu mihinkään piirin kohtaan. Vastuksen jännite kertoo, kuinka paljon sähköenergiaa muuttuu siinä vastuksen sisäenergiaksi kutakin kulkenutta varausyksikköä kohti. Sisäenergia siirtyy lämpönä ympäristöön. Pariston jännite jakautuu vastusten kesken, $U = U_1 + U_2$. Ohmin lain mukaan $U_1 = R_1 I$ ja $U_2 = R_2 I$, joten suuremman resistanssin yli on suurempi jännite.
 
 <svg data-fig="series" viewBox="0 0 600 344" role="img" aria-label="Kytkentäkaavio, ei mittakaavassa: paristo ja kaksi vastusta R1 ja R2 sarjassa samassa silmukassa. Violetit virtanuolet kulkevat pariston plusnavasta R1:n ja R2:n kautta takaisin miinusnapaan, ja jokaisen nuolen merkintä on sama I. Sinisillä hakasilla merkityt jännitteet U1 ja U2 ovat vastusten yli, ja pariston jännite on U." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-4-series.webp" x="0" y="0" width="600" height="355" preserveAspectRatio="none"/>
@@ -31,7 +31,7 @@ Sarjaankytkennässä vastukset ovat peräkkäin, ja varauksilla on vain yksi kul
 Jos sarjaan kytketty komponentti katkeaa, esimerkiksi lampun hehkulanka palaa poikki, ainoa kulkureitti aukeaa ja virta lakkaa kulkemasta koko piirissä. Siksi vanhanmallisen jouluvalosarjan kaikki lamput sammuvat, kun yksi niistä rikkoutuu.
 
 ```pysahdy
-Sarjaankytketyistä vastuksista ensimmäisen läpi kulkee $0{,}20\,\text{A}$. Kuinka suuri virta kulkee toisen vastuksen läpi ja miksi?
+Sarjaan kytketyistä vastuksista ensimmäisen läpi kulkee $0{,}20\,\text{A}$. Kuinka suuri virta kulkee toisen vastuksen läpi ja miksi?
 ---
 Yhtä suuri, $0{,}20\,\text{A}$. Kulkureittejä on vain yksi, eikä varausta katoa tai kasaannu mihinkään.
 ```
@@ -217,7 +217,7 @@ Kaavan $R = \tfrac{R_1 R_2}{R_1 + R_2}$ mukaan $R = \tfrac{12\,\Omega \cdot 4{,}
 ```
 
 ### Sekakytkentä
-Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu etenee vaiheittain, sisältä ulospäin:
+Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu etenee vaiheittain, sisältä ulospäin: korvataan kerrallaan yksi selvästi sarjaan tai rinnan kytketty osa yhdellä vastuksella (kaikki piirit eivät yksinkertaistu näin). Alla olevassa kytkennässä:
 
 1. Korvaa rinnakkaiset vastukset $R_2$ ja $R_3$ yhdellä vastuksella $R_{23}$ rinnankytkennän kaavalla.
 2. Vastus $R_1$ on sarjassa sen kanssa, joten kokonaisresistanssi on $R = R_1 + R_{23}$.
@@ -310,4 +310,4 @@ Toinen yleinen virhe on ajatella, että jokainen lisätty vastus suurentaa kokon
 - Sarjaankytkennässä sama virta kulkee jokaisen vastuksen läpi, jännitteet summautuvat, $U = U_1 + U_2$, ja kokonaisresistanssi on $R = R_1 + R_2 + \dots$
 - Rinnankytkennässä jokaisen haaran yli on sama jännite, virrat summautuvat, $I = I_1 + I_2$, ja $\tfrac{1}{R} = \tfrac{1}{R_1} + \tfrac{1}{R_2} + \dots$. Kokonaisresistanssi on pienempi kuin pienin haarojen resistansseista.
 - Sarjaan kytketyn komponentin katkeaminen katkaisee virran koko piiristä, rinnakkaisen haaran katkeaminen vain siitä haarasta.
-- Sekakytkennän kokonaisresistanssi lasketaan vaiheittain: ensin rinnakkaiset osat, sitten sarjaan kytketyt.
+- Sekakytkennän kokonaisresistanssi lasketaan vaiheittain: korvaa kerrallaan yksi sarjaan tai rinnan kytketty osa yhdellä vastuksella.

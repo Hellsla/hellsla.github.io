@@ -140,7 +140,7 @@ $$
 $r = 2260\,\tfrac{\text{kJ}}{\text{kg}} = 2\,260\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Substitution:** $c_\text{v}\,\Delta T_\text{v} = 4190 \cdot 80\,\tfrac{\text{J}}{\text{kg}} = 335\,200\,\tfrac{\text{J}}{\text{kg}}$, $$\begin{aligned} Q_\text{v} &= 0.20\,\text{kg} \\ &\cdot (335\,200 + 2\,260\,000)\,\tfrac{\text{J}}{\text{kg}} \\ &= 519\,040\,\text{J} \end{aligned}$$ and $\Delta T_\text{k} = \dfrac{519\,040\,\text{J}}{800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 25\,\text{kg}} = 25.95\,\text{K}$
 **Answer:** $26\,\text{K}$, two significant figures like the masses $0.20\,\text{kg}$ and $25\,\text{kg}$.
-**Reasonableness:** Vaporisation takes $452\,\text{kJ}$, which is $87\,\%$ of the energy, and warming alone would lower the temperature of the stones by only about $3.4\,\text{K}$. The drop in the stones is small compared with their temperature of $300\,{}^\circ\text{C}$, because there are a lot of stones.
+**Reasonableness:** Vaporisation takes $452\,\text{kJ}$, which is $87\,\%$ of the energy, and warming alone would lower the temperature of the stones by only about $3.4\,\text{K}$. The drop is small because there are a lot of stones.
 
 Warming the steam would make the drop slightly larger, and a stove that keeps heating the stones would make it smaller; $26\,\text{K}$ is the drop without heating by the stove.
 
@@ -344,7 +344,7 @@ Electricity: $C_\text{A} = \dfrac{5443\,\text{kWh}}{1.00} \cdot 0.15\,\tfrac{\te
 Wood: mass $= \dfrac{5443\,\text{kWh}}{0.70 \cdot 4.167\,\tfrac{\text{kWh}}{\text{kg}}} = 1866\,\text{kg}$, so $C_\text{B} = 1866\,\text{kg} \cdot 0.18\,\tfrac{\text{€}}{\text{kg}} = 335.9\,\text{€}$
 Saving: $C_\text{A} - C_\text{B} = 816.5\,\text{€} - 335.9\,\text{€} = 480.6\,\text{€}$
 **Answer:** about $480\,\text{€}$ ($480.6\,\text{€}$): by this model, heating with wood is about $480\,\text{€}$ cheaper; two significant figures, because $U = 0.50$ and $A = 120\,\text{m}^2$ are known to two figures.
-**Reasonableness:** The energy of the season, $5443\,\text{kWh} \approx 19.6\,\text{GJ}$, and the energy content of the wood, $1866\,\text{kg} \cdot 15\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0.70 \approx 19.6\,\text{GJ}$, agree. The price of one useful kilowatt-hour is $0.15\,\tfrac{\text{€}}{\text{kWh}}$ for electricity and $\dfrac{0.18}{0.70 \cdot 4.167}\,\tfrac{\text{€}}{\text{kWh}} \approx 0.062\,\tfrac{\text{€}}{\text{kWh}}$ for wood, so electricity is about $2.4$ times as expensive, and the cost ratio $816.5 : 335.9 \approx 2.4$ is the same.
+**Reasonableness:** The energy of the season, $5443\,\text{kWh} \approx 19.6\,\text{GJ}$, and the useful energy obtained from the wood, $1866\,\text{kg} \cdot 15\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0.70 \approx 19.6\,\text{GJ}$, agree. The price of one useful kilowatt-hour is $0.15\,\tfrac{\text{€}}{\text{kWh}}$ for electricity and $\dfrac{0.18}{0.70 \cdot 4.167}\,\tfrac{\text{€}}{\text{kWh}} \approx 0.062\,\tfrac{\text{€}}{\text{kWh}}$ for wood, so electricity is about $2.4$ times as expensive, and the cost ratio $816.5 : 335.9 \approx 2.4$ is the same.
 **Model answer for part c):** heating with wood is cheaper. The conclusion depends on the prices and efficiencies: if the price of wood were above about $0.44\,\tfrac{\text{€}}{\text{kg}}$, electricity would be cheaper.
 
 The model assumes a constant indoor temperature, the monthly mean temperatures, and that only $UA$ describes the losses; ventilation, the effort of using a fireplace and the storage of wood are not in the calculation. The prices and temperatures of the sample data are made up.

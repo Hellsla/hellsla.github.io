@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 70baf49a5c3ce643
+CONTENT-HASH: d13917f0d7512def
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- Outside this diff, seen in the simulation capture: the English page has two boxes, "Assumptions of the model and explanation" and "Assumptions of the model", and the colour legend the Finnish page shows openly is not visible. Probably the legend in lang/en.json exceeds the fold limit; shorten it.
 
 ## Checked
-- Redrawn micro picture: the electron path turns at ions and the hot panel shows more collisions, matching the text.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+batch delta review: read the diff; the added request "model values or measured results" matches the model answer and the existing criterion and is clear; viewed the listed captures as one montage; simulation not operated.

@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 88ae4d407ba8dae1
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography,wording from 7520b3a6aa4c65ec base b5600a6
+CONTENT-HASH: c0fb8bbf847d669d
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- exercises/solutions.md fy6-6-L2-09 Answer — still reads "three significant figures, because the values are read exactly from the gridlines" (raised last round) — "780 kJ ≈ 7.8 · 10² kJ, two significant figures like the durations" fits the data better.
+- exercises/solutions.md:259, L2-09 — "three significant figures, because the values of the steps are read exactly from the gridlines" — two figures (7.8 · 10² kJ) fit the durations better (carried over; the Finnish says the same).
 
 ## Checked
-- Every new Formula block (aligned rows on disk) starts from P = UI and U = RI (or E = Pt, Q = cmΔT, P = P1 + P2, U = U1 + U2) and derives the asked form; each row is a correct equation and the last row is the one substituted into.
-- Series derivations (L2 series pair, 40 W/100 W bulbs, extension cord): U = U1 + U2 → U = (R1 + R2)I → I → P = RI²; correct for series.
-- Parallel L2: P = P1 + P2, P1 = U²/R1, P2 = U²/R2 → R2 = U²/P2; correct (energy conservation).
-- Water heater: E = Pt, Q = cmΔT, E = Q; the condition "state of matter does not change, all energy heats the water" stays in Principle.
-- Bulb U–I task: P1 = U1I1, P2 = U2I2, no constant-R assumption; correct for a non-ohmic bulb.
-- Recomputed in one script: 1.996 kW, 5.0 Ω, 7.83 A, 3.2 W, 15.8 V, 17.9 K, 20.4 W, 287.5 Ω, 12 Ω, 48.09/77.86 Ω with 1331/822 W, 152.5/50.9 W, 780 kJ: all match; no number changed.
-- Paragraph splits in Principle, Model answer and Reasonableness change no physics or reasoning order.
-- Content hash checked at start and end.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- L2-03: √250 = 15.8 V, rounded down to 15 V; the key accepts 14.94–15.86 V, so 15 and 15.8 pass and 16 does not.
+- Mistake values recomputed: 9.4, 8.679, 7.2 / 1.6 / 4.8, 0.298, 1200, 8.163 / 28.57, 5750, 4 match the errors their feedback names.
+- L3-05 with 7.972 A: 152.5 W, 50.9 W, 1681 W; L2-06: 172 %.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.

@@ -56,20 +56,20 @@
       "choices": [
         {
           "text": "Kaikki jää sulaa, ja veden lämpötila on $15\\,{}^\\circ\\text{C}$.",
-          "feedback": "Mallin arvot kumoavat tämän: jäätä jää $24{,}7\\,\\text{g}$ ja lämpötila on $0\\,{}^\\circ\\text{C}$. Tulos $15\\,{}^\\circ\\text{C}$ saataisiin vain, jos jää olisi pelkkää nollan asteen vettä ja sulaminen ei veisi energiaa. Jään sulaminen vie $33{,}4\\,\\text{kJ}$, mutta vesi voi jäähtyessään luovuttaa vain $25{,}1\\,\\text{kJ}$."
+          "feedback": "Mallissa käy toisin: jäätä jää $24{,}7\\,\\text{g}$ ja lämpötila on $0\\,{}^\\circ\\text{C}$. Tulos $15\\,{}^\\circ\\text{C}$ saataisiin vain, jos jää olisi pelkkää nollan asteen vettä ja sulaminen ei veisi energiaa. Jään sulaminen vie $33{,}4\\,\\text{kJ}$, mutta vesi voi jäähtyessään luovuttaa vain $25{,}1\\,\\text{kJ}$."
         },
         {
           "text": "Kaikki jää sulaa, ja lämpötila jää vain vähän $0\\,{}^\\circ\\text{C}$:n yläpuolelle.",
-          "feedback": "Mallin arvot kumoavat tämän: kaiken jään sulattaminen vaatisi $33{,}4\\,\\text{kJ}$, mutta vesi voi jäähtyessään $0\\,{}^\\circ\\text{C}$:seen luovuttaa vain $25{,}1\\,\\text{kJ}$. Vesi sulattaa $75{,}3\\,\\text{g}$ jäätä ja jäähtyy $0\\,{}^\\circ\\text{C}$:seen, ja jäätä jää jäljelle $24{,}7\\,\\text{g}$."
+          "feedback": "Mallissa käy toisin: kaiken jään sulattaminen vaatisi $33{,}4\\,\\text{kJ}$, mutta vesi voi jäähtyessään $0\\,{}^\\circ\\text{C}$:seen luovuttaa vain $25{,}1\\,\\text{kJ}$. Vesi sulattaa $75{,}3\\,\\text{g}$ jäätä ja jäähtyy $0\\,{}^\\circ\\text{C}$:seen, ja jäätä jää jäljelle $24{,}7\\,\\text{g}$."
         },
         {
           "text": "Jäätä jää jäljelle, ja lämpötila on $0\\,{}^\\circ\\text{C}$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: vesi luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:seen $25{,}1\\,\\text{kJ}$, mikä riittää sulattamaan $75{,}3\\,\\text{g}$ jäätä. Jäätä jää jäljelle $24{,}7\\,\\text{g}$, ja koska jäätä ja vettä on yhtä aikaa, lämpötila on $0\\,{}^\\circ\\text{C}$."
+          "feedback": "Mallissa käy juuri näin: vesi luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:seen $25{,}1\\,\\text{kJ}$, mikä riittää sulattamaan $75{,}3\\,\\text{g}$ jäätä. Jäätä jää jäljelle $24{,}7\\,\\text{g}$, ja koska jäätä ja vettä on yhtä aikaa, lämpötila on $0\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "Jäätä jää jäljelle, ja lämpötila on hieman alle $0\\,{}^\\circ\\text{C}$, koska jää viilentää vettä.",
-          "feedback": "Mallin arvot kumoavat tämän: lämpötila on tasan $0\\,{}^\\circ\\text{C}$. Jää on alussa $0\\,{}^\\circ\\text{C}$:ssa, joten se ei voi jäähdyttää vettä alle $0\\,{}^\\circ\\text{C}$:n. Niin kauan kuin astiassa on sekä jäätä että vettä, lämpötila on $0\\,{}^\\circ\\text{C}$."
+          "feedback": "Mallissa käy toisin: lämpötila on tasan $0\\,{}^\\circ\\text{C}$. Jää on alussa $0\\,{}^\\circ\\text{C}$:ssa, joten se ei voi jäähdyttää vettä alle $0\\,{}^\\circ\\text{C}$:n. Niin kauan kuin astiassa on sekä jäätä että vettä, lämpötila on $0\\,{}^\\circ\\text{C}$."
         }
       ]
     },
@@ -87,20 +87,20 @@
       "choices": [
         {
           "text": "Ei yhtään enempää, koska sulamislämpö on sama jään lämpötilasta riippumatta.",
-          "feedback": "Mallin arvot kumoavat tämän: jäätä jää $12{,}6\\,\\text{g}$ enemmän. Sulamislämpö on todella sama, mutta −20-asteinen jää on ensin lämmitettävä $0\\,{}^\\circ\\text{C}$:seen, ja se kuluttaa $4{,}2\\,\\text{kJ}$ veden luovuttamasta lämmöstä."
+          "feedback": "Mallissa käy toisin: jäätä jää $12{,}6\\,\\text{g}$ enemmän. Sulamislämpö on todella sama, mutta −20-asteinen jää on ensin lämmitettävä $0\\,{}^\\circ\\text{C}$:seen, ja se kuluttaa $4{,}2\\,\\text{kJ}$ veden luovuttamasta lämmöstä."
         },
         {
           "text": "Noin $13\\,\\text{g}$ enemmän: jään lämmittäminen $0\\,{}^\\circ\\text{C}$:seen vie noin $4\\,\\text{kJ}$, ja sen verran vähemmän lämpöä jää sulattamiseen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: 0-asteista jäätä jää $5{,}9\\,\\text{g}$ ja −20-asteista $18{,}5\\,\\text{g}$, eli ero on $12{,}6\\,\\text{g}$. Jään lämmittäminen $-20\\,{}^\\circ\\text{C}$:sta $0\\,{}^\\circ\\text{C}$:seen vie $4{,}2\\,\\text{kJ}$, kun sen sulattaminen vie $33{,}4\\,\\text{kJ}$: lämmitys on vain noin kahdeksasosa sulatuksesta."
+          "feedback": "Mallissa käy juuri näin: 0-asteista jäätä jää $5{,}9\\,\\text{g}$ ja −20-asteista $18{,}5\\,\\text{g}$, eli ero on $12{,}6\\,\\text{g}$. Jään lämmittäminen $-20\\,{}^\\circ\\text{C}$:sta $0\\,{}^\\circ\\text{C}$:seen vie $4{,}2\\,\\text{kJ}$, kun sen sulattaminen vie $33{,}4\\,\\text{kJ}$: lämmitys on vain noin kahdeksasosa sulatuksesta."
         },
         {
           "text": "Paljon enemmän: jäätä on jäljellä yli puolet, koska $-20\\,{}^\\circ\\text{C}$ on paljon kylmempi kuin $0\\,{}^\\circ\\text{C}$.",
-          "feedback": "Mallin arvot kumoavat tämän: jäätä jää vain $18{,}5\\,\\text{g}$ sadasta. Jään lämmittäminen kuluttaa $4{,}2\\,\\text{kJ}$, mutta veden luovuttama lämpö on $31{,}4\\,\\text{kJ}$, ja suurin osa siitä sulattaa jäätä."
+          "feedback": "Mallissa käy toisin: jäätä jää vain $18{,}5\\,\\text{g}$ sadasta. Jään lämmittäminen kuluttaa $4{,}2\\,\\text{kJ}$, mutta veden luovuttama lämpö on $31{,}4\\,\\text{kJ}$, ja suurin osa siitä sulattaa jäätä."
         },
         {
           "text": "−20-asteinen jää ei sula lainkaan, koska se on kylmempää kuin $0\\,{}^\\circ\\text{C}$.",
-          "feedback": "Mallin arvot kumoavat tämän: jäätä sulaa $81{,}5\\,\\text{g}$. Lämmin vesi lämmittää jään ensin $0\\,{}^\\circ\\text{C}$:seen ja sulattaa sen sitten; lämpöä riittää siihen, koska vesi voi luovuttaa $31{,}4\\,\\text{kJ}$."
+          "feedback": "Mallissa käy toisin: jäätä sulaa $81{,}5\\,\\text{g}$. Lämmin vesi lämmittää jään ensin $0\\,{}^\\circ\\text{C}$:seen ja sulattaa sen sitten; lämpöä riittää siihen, koska vesi voi luovuttaa $31{,}4\\,\\text{kJ}$."
         }
       ],
       "optional": true
@@ -110,9 +110,9 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Pudota jäätä veteen kalorimetrissä. Palkit oikealla näyttävät, paljonko lämpöä vesi voi luovuttaa ja paljonko jää tarvitsee lämmetäkseen ja sulaakseen.",
-      "howto": "Säädä veden massa ja lämpötila sekä jään massa ja lämpötila ja paina *Sekoita*. Jääkuutiot putoavat veteen ja sulavat; kuvassa näkyvät veden ja jään lämpötilat ja jään massa. Oranssi palkki on veden luovuttama lämpömäärä, tumma sininen jään lämmitys $0\\,{}^\\circ\\text{C}$:seen ja vaalea sininen kaiken jään sulatus. Palkin osa, joka ylittää oranssin palkin korkeuden, on piirretty himmeänä: vesi ei luovuta sitä jäähtyessään $0\\,{}^\\circ\\text{C}$:seen. Jos himmeä osa on sulatusta, vastaava jää jää sulamatta. Jos himmeänä on osa lämmityksestä, sen lämmön antaa jäätyvä vesi. Kun muutat jotakin arvoa, jää nousee pois vedestä ja koe alkaa alusta. *Nopeus* muuttaa vain animaation tahtia, ei tuloksia. Lämpömittarit näyttävät tilan juuri nyt: kun kaikki vesi on jäätynyt, vesimittarin tilalla lukee ”jäätyi”, ja kun kaikki jää on sulanut, jäämittarin tilalla ”ei jäljellä” ja vesimittari näyttää sekoitetun veden lämpötilan. Lopputila kertoo neljästä tapauksesta yhden: kaikki jää sulaa ja seos on vähintään $0\\,{}^\\circ\\text{C}$; vesi ei riitä sulattamaan kaikkea jäätä ja seos on $0\\,{}^\\circ\\text{C}$:ssa; kylmä jää jäädyttää osan vedestä ja seos pysyy $0\\,{}^\\circ\\text{C}$:ssa; tai kaikki vesi jäätyy ja seos jäähtyy alle $0\\,{}^\\circ\\text{C}$:n.",
+      "howto": "Säädä veden massa ja lämpötila sekä jään massa ja lämpötila ja paina *Sekoita*. Jääkuutiot putoavat veteen ja sulavat; kuvassa näkyvät veden ja jään lämpötilat ja jään massa. Oranssi palkki on veden luovuttama lämpömäärä, tumma sininen jään lämmitys $0\\,{}^\\circ\\text{C}$:seen ja vaalea sininen kaiken jään sulatus. Palkin osa, joka ylittää oranssin palkin korkeuden, on piirretty himmeänä: vesi ei luovuta sitä jäähtyessään $0\\,{}^\\circ\\text{C}$:seen. Jos himmeä osa on sulatusta, vastaava jää jää sulamatta. Jos himmeänä on osa lämmityksestä, sen lämmön antaa jäätyvä vesi, jos vettä riittää. Kun muutat jotakin arvoa, jää nousee pois vedestä ja koe alkaa alusta. *Nopeus* muuttaa vain animaation tahtia, ei tuloksia. Lämpömittarit näyttävät tilan juuri nyt: kun kaikki vesi on jäätynyt, vesimittarin tilalla lukee ”jäätyi”, ja kun kaikki jää on sulanut, jäämittarin tilalla ”ei jäljellä” ja vesimittari näyttää sekoitetun veden lämpötilan. Lopputila kertoo neljästä tapauksesta yhden: kaikki jää sulaa ja seos on vähintään $0\\,{}^\\circ\\text{C}$; vesi ei riitä sulattamaan kaikkea jäätä ja seos on $0\\,{}^\\circ\\text{C}$:ssa; kylmä jää jäädyttää osan vedestä ja seos pysyy $0\\,{}^\\circ\\text{C}$:ssa; tai kaikki vesi jäätyy ja seos jäähtyy alle $0\\,{}^\\circ\\text{C}$:n.",
       "model": "Astia on täysin eristetty: lämpöä ei siirry ympäristöön eikä astiaan, joten veden luovuttama lämpömäärä on yhtä suuri kuin jään vastaanottama. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, jään $2100\\,\\text{J/(kg}\\cdot\\text{K)}$ ja jään ominaissulamislämpö $334\\,\\text{kJ/kg}$. Jäätä ja vettä on yhtä aikaa vain lämpötilassa $0\\,{}^\\circ\\text{C}$. Lopputila, lämpömäärät ja massat ovat mallin laskemia arvoja, eivät mittauksia. Lähestymisen nopeus (aikavakio $1{,}8\\,\\text{s}$) on vain havainnollistus, ei fysikaalinen malli: todellisuudessa se riippuu sekoittamisesta ja jääkuutioiden koosta.",
-      "calc": "Veden luovuttama lämpömäärä jäähtyessä $0\\,{}^\\circ\\text{C}$:seen on $Q_\\text{v} = c_\\text{v} m_\\text{v} \\Delta T_\\text{v}$. Jään tarvitsema lämpömäärä on lämmitykseen $c_\\text{j} m_\\text{j} \\Delta T_\\text{j}$ ja kaiken jään sulatukseen $s m_\\text{j}$. Jos $Q_\\text{v}$ on niiden summa tai suurempi, kaikki jää sulaa ja\n\n$$T = \\frac{Q_\\text{v} - c_\\text{j} m_\\text{j} \\Delta T_\\text{j} - s m_\\text{j}}{c_\\text{v} (m_\\text{v} + m_\\text{j})}$$\n\nMuuten jäätä jää ja lämpötila on $0\\,{}^\\circ\\text{C}$. Jos $Q_\\text{v} \\ge c_\\text{j} m_\\text{j} \\Delta T_\\text{j}$, sulaneen jään massa on $m_\\text{s} = \\dfrac{Q_\\text{v} - c_\\text{j} m_\\text{j} \\Delta T_\\text{j}}{s}$. Jos $Q_\\text{v}$ ei riitä jään lämmittämiseen, osa vedestä jäätyy; kun kaikki vesi jäätyy, lämpötila ratkaistaan energiataseesta. Palkkien asteikko on 0–50, 0–100 tai 0–$250\\,\\text{kJ}$: pienin, johon molemmat palkit mahtuvat."
+      "calc": "Veden luovuttama lämpömäärä jäähtyessä $0\\,{}^\\circ\\text{C}$:seen on $Q_\\text{v} = c_\\text{v} m_\\text{v} \\Delta T_\\text{v}$. Jään tarvitsema lämpömäärä on lämmitykseen $c_\\text{j} m_\\text{j} \\Delta T_\\text{j}$ ja kaiken jään sulatukseen $s m_\\text{j}$. Jos $Q_\\text{v}$ on niiden summa tai suurempi, kaikki jää sulaa ja\n\n$$T = \\frac{Q_\\text{v} - c_\\text{j} m_\\text{j} \\Delta T_\\text{j} - s m_\\text{j}}{c_\\text{v} (m_\\text{v} + m_\\text{j})}$$\n\nMuuten jäätä jää ja lämpötila on $0\\,{}^\\circ\\text{C}$, ellei kaikki vesi jäädy. Jos $Q_\\text{v} \\ge c_\\text{j} m_\\text{j} \\Delta T_\\text{j}$, sulaneen jään massa on $m_\\text{s} = \\dfrac{Q_\\text{v} - c_\\text{j} m_\\text{j} \\Delta T_\\text{j}}{s}$. Jos $Q_\\text{v}$ ei riitä jään lämmittämiseen, osa vedestä jäätyy; kun kaikki vesi jäätyy, lämpötila ratkaistaan energiataseesta. Palkkien asteikko on 0–50, 0–100 tai 0–$250\\,\\text{kJ}$: pienin, johon molemmat palkit mahtuvat."
     },
     {
       "id": "koe-1",
@@ -186,7 +186,7 @@
       "after": [
         "koe-1"
       ],
-      "prompt": "Käytä taulukkoasi. Kirjoita lyhyesti, mikä oli lopputilan lämpötila niillä riveillä, joilla jäätä jäi jäljelle, ja miksi. Mistä lämpötilasta alkaen kaikki jää sulaa, ja miten sen voi perustella energialla?",
+      "prompt": "Käytä taulukkoasi. Kirjoita lyhyesti, mikä oli lopputilan lämpötila niillä riveillä, joilla jäätä jäi jäljelle, ja miksi. Mistä lämpötilasta alkaen kaikki jää sulaa, ja miten sen voi perustella energialla? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun jäätä jäi jäljelle (esimerkiksi $10\\,{}^\\circ\\text{C}$: $62{,}4\\,\\text{g}$, $20\\,{}^\\circ\\text{C}$: $24{,}7\\,\\text{g}$), lopputilan lämpötila oli aina $0\\,{}^\\circ\\text{C}$: jää ja vesi ovat tasapainossa vain sulamispisteessä. Lämpimämpi vesi sulatti enemmän jäätä, koska se luovutti jäähtyessään $0\\,{}^\\circ\\text{C}$:seen enemmän energiaa. Kaikki jää sulaa, kun $c_\\text{v} m_\\text{v} \\Delta T_\\text{v} \\geq s m_\\text{j}$ eli kun $T_\\text{v} \\geq 26{,}6\\,{}^\\circ\\text{C}$. Sen yläpuolella lämpötila nousee yli nollan, esimerkiksi $40\\,{}^\\circ\\text{C}$:sta $10{,}1\\,{}^\\circ\\text{C}$:seen. Simulaatio laskee nämä energian säilymisestä; oikeassa kalorimetrissä osa energiasta menisi astiaan ja ympäristöön.",
       "criteria": [
         "Käytin omia lukemiani.",
@@ -243,7 +243,7 @@
         "unit": "g",
         "tolerance": 0.05,
         "hints": [
-          "Vertaa taulukon kahta jäljelle jäävän jään massaa: toinen on mitattu $0\\,{}^\\circ\\text{C}$:ssa ja toinen $-20\\,{}^\\circ\\text{C}$:ssa.",
+          "Vertaa taulukon kahta jäljelle jäävän jään massaa: toinen on kirjattu $0\\,{}^\\circ\\text{C}$:ssa ja toinen $-20\\,{}^\\circ\\text{C}$:ssa.",
           "Erotus on se jää, jonka sulattamiseen tarvittava lämpö kului jään lämmittämiseen: $\\dfrac{c_\\text{j} m_\\text{j} \\Delta T_\\text{j}}{s}$."
         ],
         "mistakes": [

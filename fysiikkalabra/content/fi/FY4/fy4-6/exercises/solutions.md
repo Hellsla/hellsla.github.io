@@ -97,7 +97,7 @@ komponentit G
 **Järkevyys:** Kulmalla $30^\circ$ sini on tasan $0{,}5$, joten rinteen suuntainen komponentti on puolet painosta $118\,\text{N}$. Komponentti on aina pienempi kuin paino itse.
 
 ## fy4-6-L2-01
-**Annettu:** $\alpha = 20^\circ$, pulkka lähtee levossa, $v = 8{,}0\,\text{m/s}$ ajassa $t = 4{,}0\,\text{s}$, kiihtyvyys vakio, ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $\alpha = 20^\circ$, pulkka lähtee levosta, $v = 8{,}0\,\text{m/s}$ ajassa $t = 4{,}0\,\text{s}$, kiihtyvyys vakio, ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** liukukitkakerroin $\mu$ (ei yksikköä)
 **Periaate:** Kiihtyvyys saadaan nopeuden muutoksesta, ja Newtonin toinen laki rinteen suuntaan antaa kitkan. Pulkka liukuu, joten siihen vaikuttaa liukukitka $F_\mu = \mu N$. Kohtisuorassa suunnassa pulkka ei kiihdy.
 **Voimakuvio:** Pulkka suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ suoraan alas ja sen komponentit katkoviivoin, tukivoima $\overline{N}$ kohtisuoraan pinnasta ulos ja liukukitka $\overline{F}_\mu$ rinnettä ylös. Kiihtyvyys $\overline{a}$ piirretään erikseen oranssina nuolena rinnettä alas.
@@ -149,7 +149,7 @@ akselit 0
 **Järkevyys:** Yksittäisistä pisteistä saadaan suhteet $0{,}21$–$0{,}22$, esimerkiksi $4{,}2\,\text{N} : 20\,\text{N} = 0{,}21$, joten sovitetun suoran kulmakerroin osuu niiden väliin. Kerroin on yksikötön, kuten kahden voiman suhteen pitää olla.
 
 ## fy4-6-L2-04
-**Annettu:** $m = 10\,\text{kg}$, $\alpha = 35^\circ$, $\mu_0 = 0{,}60$, laatikko asetetaan levossa; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $m = 10\,\text{kg}$, $\alpha = 35^\circ$, $\mu_0 = 0{,}60$, laatikko asetetaan lankulle ja päästetään levosta; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** erotus $G_x - F_\text{max}$ yksikössä $\text{N}$, missä $F_\text{max}$ on täysin kehittynyt lepokitka eli lähtökitka; erotuksen etumerkki kertoo, pysyykö laatikko paikallaan
 **Periaate:** Lepokitka on enintään $\mu_0 N$. Laatikko pysyy paikallaan vain, jos tämä yläraja riittää kumoamaan painon rinteen suuntaisen komponentin. Kohtisuorassa suunnassa laatikko ei kiihdy, joten $N = mg\cos\alpha$.
 **Voimakuvio:** Laatikko suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ suoraan alas ja sen komponentit $mg\sin\alpha$ ja $mg\cos\alpha$ katkoviivoin, tukivoima $\overline{N}$ kohtisuoraan pinnasta ulos ja kitka $\overline{F}_\mu$ rinnettä ylös.
@@ -270,14 +270,14 @@ Väite, jonka mukaan tukivoima ja paino ovat aina vastakkaiset ja yhtä suuret, 
 **Kaava:** Tasaisella nopeudella $F = F_\mu$ ja $N = mg$. Liukukitka on $F_\mu = \mu N$, joten $(N, F_\mu)$-suoran kulmakerroin on $\mu = \dfrac{\Delta F_\mu}{\Delta N}$, kun $\Delta F_\mu$ ja $\Delta N$ luetaan sovitetulta suoralta
 **Muunnokset:** Molemmat akselit ovat newtoneina, joten yksiköt supistuvat. Massat ovat kilogrammoina, joten muunnoksia ei tarvita.
 **Sijoitus:** $\mu = \dfrac{4{,}1\,\text{N} - 0\,\text{N}}{9{,}81\,\text{N} - 0\,\text{N}} = 0{,}418$
-**Vastaus:** $0{,}42$, kaksi merkitsevää numeroa, koska vetovoimat on mitattu kolmen numeron tarkkuudella mutta suora piirretään käsin.
+**Vastaus:** $0{,}42$, kaksi merkitsevää numeroa, koska suora piirretään käsin.
 **Järkevyys:** Yksittäisistä pisteistä saadaan suhteet $F : N$ väliltä $0{,}41$–$0{,}43$, esimerkiksi $4{,}02\,\text{N} : 9{,}81\,\text{N} = 0{,}41$, joten sovitetun suoran kulmakerroin osuu niiden väliin. Kerroin on yksikötön ja puun ja pöydän välille tavallista suuruusluokkaa.
 
 ## fy4-6-L2-06
 **Annettu:** $m = 0{,}75\,\text{kg}$, esimerkkiaineiston vetovoima $F$ ajan $t$ funktiona; suurin lukema $3{,}3\,\text{N}$ hetkellä $t = 2{,}5\,\text{s}$, tasaisen liikkeen lukemat $2{,}2\,\text{N}$, $2{,}1\,\text{N}$ ja $2{,}2\,\text{N}$ hetkillä $3{,}5\,\text{s}$–$4{,}5\,\text{s}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** liukukitkakerroin $\mu$ (ei yksikköä) sekä lepokitkakerroin $\mu_0$
 **Periaate:** Ennen liikkeellelähtöä veto kasvaa ja lepokitka kasvaa sen mukana. Kun veto ylittää lähtökitkan $\mu_0 N$, palikka lähtee liikkeelle, ja kuvaajan huippu on lähtökitka. Tasaisella nopeudella voimien summa on nolla, joten veto on yhtä suuri kuin liukukitka $\mu N$. Vaakasuoralla pöydällä $N = mg$.
-**Kuvaajan lukeminen:** Veto kasvaa suoraviivaisesti hetkeen $t = 2{,}5\,\text{s}$ asti, jossa on kuvaajan huippu $3{,}3\,\text{N}$. Huipun jälkeen veto putoaa ja pysyy lähes vakiona, noin $2{,}2\,\text{N}$, kun palikka liikkuu tasaisella nopeudella. Vakiovedon lukemien summa on $2{,}2\,\text{N} + 2{,}1\,\text{N} + 2{,}2\,\text{N} = 6{,}5\,\text{N}$, joten niiden keskiarvo on $6{,}5\,\text{N} : 3 = 2{,}17\,\text{N}$.
+**Kuvaajan lukeminen:** Veto kasvaa suoraviivaisesti hetkeen $t = 2{,}0\,\text{s}$ asti, ja kuvaajan huippu $3{,}3\,\text{N}$ on hetkellä $t = 2{,}5\,\text{s}$. Huipun jälkeen veto putoaa ja pysyy lähes vakiona, noin $2{,}2\,\text{N}$, kun palikka liikkuu tasaisella nopeudella. Vakiovedon lukemien summa on $2{,}2\,\text{N} + 2{,}1\,\text{N} + 2{,}2\,\text{N} = 6{,}5\,\text{N}$, joten niiden keskiarvo on $6{,}5\,\text{N} : 3 = 2{,}17\,\text{N}$.
 **Kaava:** $\Sigma\overline{F} = m\overline{a}$, $y$: $N - mg = 0$, joten $N = mg$. Huipulla veto on yhtä suuri kuin lähtökitka $\mu_0 N$, joten $\mu_0 = \dfrac{F_{\text{huippu}}}{N}$. Tasaisella nopeudella $a = 0$ ja veto on yhtä suuri kuin liukukitka $\mu N$, joten $\mu = \dfrac{F_{\text{tasainen}}}{N}$
 **Muunnokset:** Massa on kilogrammoina ja voimat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $N = 0{,}75\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 7{,}36\,\text{N}$, $\mu_0 = \dfrac{3{,}3\,\text{N}}{7{,}36\,\text{N}} = 0{,}449$ ja $\mu = \dfrac{2{,}167\,\text{N}}{7{,}36\,\text{N}} \approx 0{,}294$
@@ -309,7 +309,7 @@ a ylös
 akselit -6
 komponentit G
 ```
-**Kaava:** $\Sigma\overline{F} = m\overline{a}$, kun $a$ on hidastuvuuden suuruus. Vaakasuoralla $y$: $N - mg = 0$, joten $N = mg$, ja $x$: $F_\mu = ma$ kun $F_\mu = \mu N = \mu mg$, joten $\mu mg = ma$ ja $a = \mu g$. Alamäessä $y$: $N = mg\cos\alpha$ ja $x$ (rinnettä ylös positiivinen): $F_\mu - mg\sin\alpha = ma$, kun $F_\mu = \mu mg\cos\alpha$, joten $\mu mg\cos\alpha - mg\sin\alpha = ma$ ja $a = g(\mu\cos\alpha - \sin\alpha)$. Liikeyhtälöstä $v^2 = v_0^2 - 2as$ ja ehdosta $v = 0$ saadaan matka $s = \dfrac{v_0^2}{2a}$
+**Kaava:** $\Sigma\overline{F} = m\overline{a}$, kun $a$ on hidastuvuuden suuruus. Vaakasuoralla $y$: $N - mg = 0$, joten $N = mg$, ja $x$: $F_\mu = ma$ kun $F_\mu = \mu N = \mu mg$, joten $\mu mg = ma$ ja $a = \mu g$. Alamäessä $y$: $N = mg\cos\alpha$ ja $x$ (rinnettä alas positiivinen, kuten kuviossa): $mg\sin\alpha - F_\mu = -ma$, kun $F_\mu = \mu mg\cos\alpha$, joten $\mu mg\cos\alpha - mg\sin\alpha = ma$ ja $a = g(\mu\cos\alpha - \sin\alpha)$. Liikeyhtälöstä $v^2 = v_0^2 - 2as$ ja ehdosta $v = 0$ saadaan matka $s = \dfrac{v_0^2}{2a}$
 **Muunnokset:** $v_0 = 80\,\text{km/h} = 80 : 3{,}6\,\text{m/s} = 22{,}22\,\text{m/s}$, ja $v_0^2 = 493{,}8\,\text{m}^2/\text{s}^2$.
 **Sijoitus:** Kohta a): $a_a = 0{,}75\cdot 9{,}81\,\text{m/s}^2 = 7{,}358\,\text{m/s}^2$ ja $s_a = \dfrac{493{,}8\,\text{m}^2/\text{s}^2}{2\cdot 7{,}358\,\text{m/s}^2} = 33{,}6\,\text{m}$. Kohdat b) ja c):
 ```latex
@@ -326,7 +326,7 @@ s_c &= \frac{493{,}8\,\text{m}^2/\text{s}^2}{2 \cdot 3{,}365\,\text{m/s}^2} = 73
 **Järkevyys:** Märällä tiellä matka on $55{,}9 : 33{,}6 = 1{,}66$-kertainen kuivaan verrattuna, ja sama suhde saadaan kitkakertoimista $0{,}75 : 0{,}45 = 1{,}67$. Alamäessä matka on pidempi kuin vaakasuoralla märällä tiellä, $73\,\text{m} > 56\,\text{m}$, koska painon komponentti rinnettä alas pienentää hidastuvuutta. Hidastuvuus $3{,}365\,\text{m/s}^2$ on silti positiivinen, koska $\mu = 0{,}45 > \tan 6{,}0^\circ = 0{,}11$.
 
 ## fy4-6-L3-05
-**Annettu:** $m = 20\,\text{kg}$, $\alpha = 30^\circ$, $\mu = 0{,}35$, laatikko lähtee levossa, $t = 3{,}0\,\text{s}$; oppilaan ratkaisussa $N = mg$ ja tulos $1{,}5\,\text{m/s}^2$; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $m = 20\,\text{kg}$, $\alpha = 30^\circ$, $\mu = 0{,}35$, laatikko lähtee levosta, $t = 3{,}0\,\text{s}$; oppilaan ratkaisussa $N = mg$ ja tulos $1{,}5\,\text{m/s}^2$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** oppilaan virhe, oikea kiihtyvyys $a$ ja matka $s$ ajassa $3{,}0\,\text{s}$ yksikössä $\text{m}$
 **Periaate:** Oppilas käytti tukivoimana koko painoa, $N = mg$. Rinteellä pintaa vastaan kohtisuorassa vaikuttavat vain paino ja tukivoima, ja laatikko ei kiihdy siinä suunnassa, joten $N = mg\cos\alpha$, painoa pienempi. Oppilaan kitka $\mu mg$ on siksi liian suuri ja kiihtyvyys liian pieni. Oikea kiihtyvyys saadaan Newtonin toisesta laista rinteen suuntaan, ja matka tasaisesti kiihtyvän liikkeen yhtälöstä lähtönopeudella nolla.
 **Voimakuvio:** Laatikko suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ suoraan alas ja sen komponentit katkoviivoin, tukivoima $\overline{N}$ kohtisuoraan pinnasta ulos ja painoa lyhyempi, liukukitka $\overline{F}_\mu$ rinnettä ylös. Kiihtyvyys piirretään erikseen rinnettä alas.
@@ -416,7 +416,7 @@ akselit 0
 
 **Arvio päässä.** Paino on noin $1000\,\text{N}$ ja puolet siitä on noin $500\,\text{N}$, siis noin $10^{3}\,\text{N}$.
 
-**Tarkempi lasku.** $$\begin{aligned} &F \\ &= 0{,}5 \cdot 100\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\approx 490\,\text{N} \end{aligned}$$, eli $4{,}9\cdot10^{2}\,\text{N}$. Kerroin $4{,}9$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{N}$.
+**Tarkempi lasku.** $$\begin{aligned} &F \\ &= 0{,}5 \cdot 100\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\approx 490\,\text{N} \end{aligned}$$, eli $4{,}9\cdot10^{2}\,\text{N}$. Kerroin $4{,}9$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{N}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{3}\,\text{N}$.
 

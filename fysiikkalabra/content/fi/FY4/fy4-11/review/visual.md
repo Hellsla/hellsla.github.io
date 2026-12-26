@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 47b1c0974edfbb86
+CONTENT-HASH: 81d0ee2d0e9d0bb0
 
 ## Blocking
 
 ## Polish
-- [Minor] Pohjatiedot, Kitka — writes $a = \mu g$, the lesson text $\mu_0$ — align at a later edit (for science: which is meant).
+- [Minor] figures 4 and 6 — time ticks mix "0,08", "0,1", "0,12" — use "0,10".
 
 ## Checked
-- Own 390 px Playwright captures of the built preview/ page (not rebuilt; packet captures stale, not used).
-- #kertaus: question, all three options and all three feedbacks, correct one included: KaTeX renders, the calculation breaks before the second equals sign, no overflow.
-- Opened prior-knowledge box.
-- Delta: recall question and prior line. Figures and theory not reopened (unchanged).
+- batch delta review: contact-1, fig-3-390, fig-4-390, fig-6-390, fig-row-1280, sim-390; prompts and summary sentence read from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dde5dad3823bd546
+CONTENT-HASH: e46c435ffd66cfc8
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: fi-easy fig-2…5-390 (the four answer options), stage-ennusta-390; option text matches drawing, labels legible, nothing clipped, grid at 1280 and column on phone work; changed theory sentence and removed periods after display chains read from the diff.
+- batch delta review: figure and row captures, sim-390, theory 1280 (new photo and caption), own captures of equal-media and other sim states, and the packet diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

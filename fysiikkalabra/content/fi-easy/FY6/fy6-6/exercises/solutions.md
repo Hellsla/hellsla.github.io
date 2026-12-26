@@ -1,7 +1,7 @@
 ## fy6-6-L1-01
 **Annettu:** jännite $U = 5{,}0\,\text{V}$, virta $I = 2{,}4\,\text{A}$
 **Kysytty:** latausteho $P$ watteina
-**Periaate:** Sähköteho on jännitteen ja virran tulo. Jännite kertoo, montako joulea yksi coulombi luovuttaa. Virta kertoo, montako coulombia kulkee sekunnissa. Kaava toimii kaikille laitteille, myös laturille.
+**Periaate:** Sähköteho on jännitteen ja virran tulo. Jännite kertoo, montako joulea sähköenergiaa muuttuu jokaista kulkevaa coulombia kohti. Virta kertoo, montako coulombia kulkee sekunnissa. Kaava toimii kaikille laitteille, myös laturille.
 **Kaava:** $P = UI$
 **Muunnokset:** Ei tarvita: $1\,\text{V} \cdot 1\,\text{A} = 1\,\text{W}$.
 **Sijoitus:** $P = 5{,}0\,\text{V} \cdot 2{,}4\,\text{A} = 12\,\text{W}$
@@ -94,7 +94,7 @@
 **Kysytty:** $40\,\text{W}$:n lampun teho $P_{40}$ watteina sarjaankytkennässä
 **Periaate:** Lampun merkintä kertoo tehon nimellisjännitteellä. Nimellisjännite on jännite, jolle lamppu on tehty. Resistanssi saadaan kaavasta $P = U^2 : R$. Sarjaankytkennässä molempien lamppujen läpi kulkee sama virta. Sen määrää resistanssien summa. Kummankin teho on $RI^2$.
 **Kaava:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R &= \dfrac{U^2}{P} \\ U &= U_{40} + U_{100} \\ U &= (R_{40} + R_{100})I \\ I &= \dfrac{U}{R_{40} + R_{100}} \\ P_{40} &= R_{40} I^2 \end{aligned}$$
-**Muunnokset:** Ei tarvita: kaikki suureet ovat perusyksiköissä.
+**Muunnokset:** Ei tarvita: kaikki suureet ovat jo SI-yksiköissä ilman etuliitteitä.
 **Sijoitus:** $R_{40} = \dfrac{(230\,\text{V})^2}{40\,\text{W}} = 1322{,}5\,\Omega$, $R_{100} = \dfrac{(230\,\text{V})^2}{100\,\text{W}} = 529\,\Omega$, $I = \dfrac{230\,\text{V}}{1851{,}5\,\Omega} = 0{,}1242\,\text{A}$ ja $P_{40} = 1322{,}5\,\Omega \cdot (0{,}1242\,\text{A})^2 = 20{,}4\,\text{W}$
 **Vastaus:** $20\,\text{W}$. Vastaus on annettu kahdella merkitsevällä numerolla kuten tehossa $40\,\text{W}$.
 **Järkevyys:** $100\,\text{W}$:n lampun teho on $$529\,\Omega \cdot (0{,}1242\,\text{A})^2 \approx 8{,}2\,\text{W}$$, joten sarjassa $40\,\text{W}$:n lamppu palaa kirkkaammin, koska sen resistanssi on suurempi ja virta on sama. Kummankin teho on pienempi kuin merkitty, koska kummankin yli on vain osa verkkojännitteestä.
@@ -162,15 +162,15 @@
 **Kaava:** $$\begin{aligned} P_1 &= U_1 I_1 \\ P_2 &= U_2 I_2 \\ p &= \dfrac{P_2 - P_1}{P_1} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Ei tarvita: $\text{V} \cdot \text{A} = \text{W}$.
 **Sijoitus:** $P_1 = 3{,}0\,\text{V} \cdot 0{,}254\,\text{A} = 0{,}762\,\text{W}$ ja $P_2 = 6{,}0\,\text{V} \cdot 0{,}346\,\text{A} = 2{,}076\,\text{W}$, joten $p = \dfrac{2{,}076\,\text{W} - 0{,}762\,\text{W}}{0{,}762\,\text{W}} \cdot 100\,\% = 172\,\%$
-**Vastaus:** $172\,\%$, pyöristettynä $1{,}7 \cdot 10^{2}\,\%$ eli noin $170\,\%$. Vastaus on annettu kahdella merkitsevällä numerolla kuten virran ja jännitteen mittauksissa.
+**Vastaus:** $172\,\%$, pyöristettynä $1{,}7 \cdot 10^{2}\,\%$ eli noin $170\,\%$. Vastaus on annettu kahdella merkitsevällä numerolla kuten jännitteet.
 **Järkevyys:** Muiden rivien tehot ovat $0{,}049\,\text{W}$, $0{,}15\,\text{W}$, $0{,}424\,\text{W}$, $1{,}15\,\text{W}$ ja $1{,}59\,\text{W}$. Teho kasvaa jokaisella rivillä. Teho ei kasva jännitteen neliönä, koska lampun resistanssi ei ole vakio. Jännitteellä $3{,}0\,\text{V}$ resistanssi on $3{,}0\,\text{V} : 0{,}254\,\text{A} = 11{,}8\,\Omega$. Jännitteellä $6{,}0\,\text{V}$ se on jo $6{,}0\,\text{V} : 0{,}346\,\text{A} = 17{,}3\,\Omega$.
 
 Lamppu kuumenee ja hehkulangan resistanssi kasvaa. Siksi virta kasvaa vähemmän kuin jännite. Teho kasvaa vain $2{,}7$-kertaiseksi eikä $4$-kertaiseksi. Vakioresistanssilla $P = U^2 : R$ teho kasvaisi $4$-kertaiseksi ($300\,\%$).
 
 ## fy6-6-L2-07
 **Annettu:** sarjassa lamppu A: $U_\text{A} = 9{,}0\,\text{V}$, lamppu B: $U_\text{B} = 3{,}0\,\text{V}$, virta $I = 0{,}50\,\text{A}$ molemmissa
-**Kysytty:** tehojen erotus $P_\text{A} - P_\text{B}$ watteina sekä oppilaan päättelyn virhe
-**Periaate:** Sarjaankytkennässä komponentit ovat samassa silmukassa. Siksi sama virta kulkee niiden kaikkien läpi, eikä virta kulu lampussa. Oppilaan väite, että kirkkaampi lamppu kuluttaa vähemmän virtaa, on väärä. Taulukon mukaan virta on $0{,}50\,\text{A}$ molemmissa. Teho riippuu virran lisäksi komponentin jännitteestä, $P = UI$. Kirkkaampi lamppu A on se, jonka yli on suurempi jännite. Sen teho on siis suurempi, ei pienempi.
+**Kysytty:** tehojen erotus $P_\text{A} - P_\text{B}$ watteina sekä opiskelijan päättelyn virhe
+**Periaate:** Sarjaankytkennässä komponentit ovat samassa silmukassa. Siksi sama virta kulkee niiden kaikkien läpi, eikä virta kulu lampussa. Opiskelijan väite, että kirkkaampi lamppu kuluttaa vähemmän virtaa, on väärä. Taulukon mukaan virta on $0{,}50\,\text{A}$ molemmissa. Teho riippuu virran lisäksi komponentin jännitteestä, $P = UI$. Kirkkaampi lamppu A on se, jonka yli on suurempi jännite. Sen teho on siis suurempi, ei pienempi.
 **Kaava:** $$\begin{aligned} P_\text{A} &= U_\text{A} I \\ P_\text{B} &= U_\text{B} I \\ P_\text{A} - P_\text{B} &= (U_\text{A} - U_\text{B})\,I \end{aligned}$$
 **Muunnokset:** Ei tarvita: $\text{V} \cdot \text{A} = \text{W}$.
 **Sijoitus:** $P_\text{A} = 9{,}0\,\text{V} \cdot 0{,}50\,\text{A} = 4{,}5\,\text{W}$ ja $P_\text{B} = 3{,}0\,\text{V} \cdot 0{,}50\,\text{A} = 1{,}5\,\text{W}$, joten $P_\text{A} - P_\text{B} = 3{,}0\,\text{W}$
@@ -195,11 +195,11 @@ Vastuksen $R_1$ teho $1331\,\text{W}$ jää alle rajan $1400\,\text{W}$. Vastuks
 **Periaate:** Lämmittimen resistanssi lasketaan nimellisarvoista kaavalla $P = U^2 : R$. Nimellisarvot ovat laitteeseen merkityt arvot. Jatkojohto on sarjassa lämmittimen kanssa. Kokonaisresistanssi on lämmittimen ja johdon resistanssien summa, ja virta on sama molemmissa. Johdon teho on Joulen lain mukaan $P = RI^2$.
 **Kaava:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_\text{L} &= \dfrac{U_\text{n}^2}{P_\text{n}} \\ U &= U_\text{L} + U_\text{j} \\ U &= (R_\text{L} + R_\text{j})I \\ I &= \dfrac{U}{R_\text{L} + R_\text{j}} \\ P_\text{j} &= R_\text{j} I^2 \end{aligned}$$
 **Muunnokset:** $P_\text{n} = 2{,}0\,\text{kW} = 2000\,\text{W}$
-**Sijoitus:** $R_\text{L} = \dfrac{(230\,\text{V})^2}{2000\,\text{W}} = 26{,}45\,\Omega$. Ohut johto: $I = \dfrac{230\,\text{V}}{26{,}45\,\Omega + 2{,}4\,\Omega} = 7{,}97\,\text{A}$ ja $P_\text{o} = 2{,}4\,\Omega \cdot (7{,}97\,\text{A})^2 = 152{,}5\,\text{W}$. Paksu johto: $I = \dfrac{230\,\text{V}}{26{,}45\,\Omega + 0{,}71\,\Omega} = 8{,}47\,\text{A}$ ja $P_\text{p} = 0{,}71\,\Omega \cdot (8{,}47\,\text{A})^2 = 50{,}9\,\text{W}$
+**Sijoitus:** $R_\text{L} = \dfrac{(230\,\text{V})^2}{2000\,\text{W}} = 26{,}45\,\Omega$. Ohut johto: $I = \dfrac{230\,\text{V}}{26{,}45\,\Omega + 2{,}4\,\Omega} = 7{,}972\,\text{A}$ ja $P_\text{o} = 2{,}4\,\Omega \cdot (7{,}972\,\text{A})^2 = 152{,}5\,\text{W}$. Paksu johto: $I = \dfrac{230\,\text{V}}{26{,}45\,\Omega + 0{,}71\,\Omega} = 8{,}47\,\text{A}$ ja $P_\text{p} = 0{,}71\,\Omega \cdot (8{,}47\,\text{A})^2 = 50{,}9\,\text{W}$
 **Vastaus:** $152{,}5\,\text{W}$, pyöristettynä $1{,}5 \cdot 10^{2}\,\text{W}$ eli noin $150\,\text{W}$ ohuessa johdossa ja $51\,\text{W}$ paksussa. Vastaus on annettu kahdella merkitsevällä numerolla kuten resistanssissa $2{,}4\,\Omega$. Virta on molemmilla johdoilla lähes sama, $7{,}97\,\text{A}$ ja $8{,}47\,\text{A}$. Siksi johdon teho $RI^2$ riippuu lähinnä johdon resistanssista.
 
 Ohuen johdon resistanssi on noin $3{,}4$-kertainen ja teho noin kolminkertainen. Rullalla oleva ohut johto jäähtyy huonosti, joten se lämpenee. Kun rullalla olevaa johtoa käytetään, se kannattaa kelata kokonaan pois rullalta. Johdon sallittua virtaa ei saa ylittää. Paksussa johdossa muuttuu vähemmän energiaa, joten se pysyy viileämpänä.
-**Järkevyys:** Ohuen johdon kanssa lämmittimen teho on $$\begin{aligned} &26{,}45\,\Omega \cdot (7{,}97\,\text{A})^2 \\ &= 1681\,\text{W} \end{aligned}$$. Yhdessä johdon kanssa teho on $$\begin{aligned} &1681\,\text{W} + 152{,}5\,\text{W} \\ &= 1834\,\text{W} \end{aligned}$$. Tämä on sama kuin lähteen teho $230\,\text{V} \cdot 7{,}97\,\text{A} = 1834\,\text{W}$. Lämmitin saa siis ohuen johdon takia noin $1681\,\text{W}$ nimellistehon $2000\,\text{W}$ sijaan.
+**Järkevyys:** Ohuen johdon kanssa lämmittimen teho on $$\begin{aligned} &26{,}45\,\Omega \cdot (7{,}972\,\text{A})^2 \\ &= 1681\,\text{W} \end{aligned}$$. Yhdessä johdon kanssa teho on $$\begin{aligned} &1681\,\text{W} + 152{,}5\,\text{W} \\ &= 1834\,\text{W} \end{aligned}$$. Tämä on sama kuin lähteen teho $230\,\text{V} \cdot 7{,}972\,\text{A} = 1834\,\text{W}$. Lämmitin saa siis ohuen johdon takia noin $1681\,\text{W}$ nimellistehon $2000\,\text{W}$ sijaan.
 
 ## fy6-6-L2-08
 **Kysytty:** miten vastuksen $R_1$ teho muuttuu, kun sen kanssa kytketään sarjaan samanlainen vastus $R_2$ ja lähteen jännite pysyy samana.

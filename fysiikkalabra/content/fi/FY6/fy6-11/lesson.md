@@ -39,7 +39,7 @@ Ei muutu. Voima kaksinkertaistuu, mutta $E = F : q$ pysyy samana, koska varaus k
 </svg>
 
 ### Kenttäviivat
-Kenttää havainnollistetaan **kenttäviivoilla**. Kenttäviivan suunta kussakin kohdassa on kentän suunta, eli nuoli näyttää, mihin suuntaan positiiviseen varaukseen kohdistuva voima osoittaa. Kenttäviivat lähtevät positiivisista varauksista ja päättyvät negatiivisiin varauksiin. Missä viivat ovat tiheässä, kenttä on voimakas, ja missä ne ovat harvassa, kenttä on heikko. Kaksi kenttäviivaa ei koskaan leikkaa toisiaan, koska kentällä on jokaisessa kohdassa vain yksi suunta. Kenttäviiva ei ole varauksen rata: se näyttää voiman suunnan, ei sitä, mihin suuntaan varaus liikkuu.
+Kenttää havainnollistetaan **kenttäviivoilla**. Kenttäviivan suunta kussakin kohdassa on kentän suunta, eli nuoli näyttää, mihin suuntaan positiiviseen varaukseen kohdistuva voima osoittaa. Kenttäviivat lähtevät positiivisista varauksista ja päättyvät negatiivisiin varauksiin. Viiva voi myös jatkua tarkasteltavan alueen ulkopuolelle, jopa äärettömän kauas, tai tulla sieltä. Missä viivat ovat tiheässä, kenttä on voimakas, ja missä ne ovat harvassa, kenttä on heikko. Kaksi kenttäviivaa ei koskaan leikkaa toisiaan, koska kentällä on jokaisessa kohdassa vain yksi suunta. Kenttäviiva ei ole varauksen rata: se näyttää voiman suunnan, ei sitä, mihin suuntaan varaus liikkuu.
 
 Pistevarauksen kenttäviivat ovat säteittäisiä suoria, ja ne harvenevat kauempana varauksesta, koska kenttä heikkenee etäisyyden kasvaessa kuten Coulombin laki kertoo. Kahden erimerkkisen varauksen kenttäviivat kaartuvat positiivisesta varauksesta negatiiviseen.
 
@@ -236,6 +236,6 @@ Toinen virhekäsitys on, että kenttäviiva on varauksen kulkema rata tai että 
 ## Tiivistelmä
 - Varaus muuttaa ympäröivää tilaa: sähkökenttä vaikuttaa jokaiseen siellä olevaan varaukseen sähköisellä voimalla.
 - Sähkökentän voimakkuus on testivaraukseen kohdistuva voima jaettuna varauksella, $\overline{E} = \overline{F} : q$, yksikkö $\text{N/C} = \text{V/m}$. Varaukseen kohdistuva voima on $\overline{F} = q\overline{E}$: positiiviseen kentän suuntaan, negatiiviseen kenttää vastaan.
-- Kenttäviivat lähtevät positiivisista ja päättyvät negatiivisiin varauksiin, eivät leikkaa toisiaan, ja niiden tiheys kertoo kentän voimakkuuden.
+- Kenttäviivat lähtevät positiivisista ja päättyvät negatiivisiin varauksiin tai jatkuvat äärettömän kauas (tai tulevat sieltä), eivät leikkaa toisiaan, ja niiden tiheys kertoo kentän voimakkuuden.
 - Yhdensuuntaisten levyjen välissä kenttä on homogeeninen: sama voimakkuus ja suunta kaikkialla levyjen välissä, kun levyjen päistä ollaan kaukana.
 - Homogeenisen kentän voimakkuus on $E = U : d$. Varattuun hiukkaseen kohdistuu siinä vakiovoima, joten sen kiihtyvyys on vakio tyhjiössä, kun muut voimat ovat pieniä.

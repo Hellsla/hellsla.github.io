@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d9572bfa524fcc21
+CONTENT-HASH: dd4b3f09103cd8d8
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-6/sim.js:146 — (carried over; sim.js unchanged) the velocity arrow is capped at 70 px, reached at about 2.1 m/s; the printed v is right — choose a scale that covers about 3.3 m/s.
-- figure `kitka` — (carried over, not looked at again) the label "static friction" lies across the red line at 30 N — move it.
 
 ## Checked
-- Delta only, with the git diff of inquiry.json since the last passed report; the rest stands on that report.
-- check-2 recomputed at 22°: tan = 0.4040 (answer 0.404, shown 0.40); mistakes sin 0.3746 and cos 0.9272 match their feedback; no 17° is left.
-- The page's own check function, run in Node: 0.40 and 0.404 accepted, 0.375 and 0.93 rejected (sin is 7.3 % off).
-- check-2 diagram: N 9.096 and F_μ 3.675 for G 9.81, sum zero; friction up the slope, components dashed.
-- exp-1 new text against sim.js: the point becomes a ring when sliding, F_μ falls from 8.60 N (26°) to 5.24 N (27°), and the start button shows the motion.
-- Option pictures a–d: one correct (G down, N perpendicular, friction up the slope); b, c and d each have the one error their feedback names; descriptions match.
-- Figures seen in a separate headless render of the built page's SVGs with plain letters instead of KaTeX; the whole page and the simulation were not run.
-- Hash the same at the start and the end.
+- delta review of the `aineisto` task: the table now defines $m$ as the total mass of the block and the weights, which is the mass that $N = mg$ needs; it settles the previous polish item.
+- solution's free-body diagram: the object is now the block with its weights as one rectangle, consistent with $G = N = 1.00 \cdot 9.81 = 9.81\,\text{N}$; the force between block and weights is internal and rightly absent. Pull and sliding friction $3.5\,\text{N}$ each, net force zero at constant velocity; equations match.
+- ratios 0.347, 0.357, 0.347, 0.352 and mean 0.350 recomputed; answer 0.3504 and the common-mistake value 3.4375 (mean of $F/m$) are right.
+- "Free-body diagram" agrees with the term in the rest of the lesson; no "force diagram" is left in its text files.
+- the Finnish table header says the same (block and weights together).

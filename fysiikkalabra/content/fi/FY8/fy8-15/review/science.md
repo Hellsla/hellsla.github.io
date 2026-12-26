@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 51d12e41de1df952
+CONTENT-HASH: b68d03f31daa4a66
 
 ## Blocking
-(none)
 
 ## Polish
-- Figure skaalat (assets/pics/fy8/fy8-15-skaalat.webp) — a faint outline of the removed sixth electron remains at the lower left of the atom; no wrong physics — clean the picture (carried).
+- lesson.md:319 — "annihilaatiossa ... massa muuttuu kokonaan säteilyn energiaksi" holds for an electron and a positron nearly at rest, not for example for a proton and an antiproton; the theory says "esimerkiksi fotoneiksi" — add "elektronin ja positronin".
+- inquiry.json:290 — "Elektroni on lepton" — "leptoni".
 
 ## Checked
-- Whole lesson read; the changes since the last PASS are the pictures of the hero and `skaalat`.
-- Hero viewed: detector end view with curved tracks from the collision point and a person for size; agrees with its alt text.
-- `skaalat` viewed: five electrons and five protons, so the atom is neutral; proton uud; sizes 10⁻¹⁰, 10⁻¹⁴ and 10⁻¹⁵ m right.
-- `taulukko`, `hadronit`, `annihilaatio`, `valittaja`, `beeta` viewed: charges, 511 keV, 1,022 MeV, nucleus in pair production, W⁻ carries the charge away: right.
-- Recomputed: neutron decay 0,782 MeV and 1,293 MeV; pion decay 33,912 MeV (mistakes 245,2 and 139,6), 43 times the neutron's; muon/electron 207; electric/gravitational force 1,2·10³⁶; quark masses 1 % of the proton's; 1,7·10³⁴ protons in 50 000 t of water; 878 s = 14,6 min.
-- q, B and L summed for every reaction of the table, the electron capture and the exit ticket: as stated.
-- u charge 0,667 e from Δ⁺⁺, D⁺ charge +1 e; the wrong models of ennuste 1 give the charges in the feedback.
-- Conditions stated: conservation laws necessary, not sufficient; B and L as a model; proton decay not observed, not impossible.
-- One right option in each choice.
-- Hash the same at the start and the end. Not checked from sources: PDG values, the proton lifetime limit.
+- Whole Finnish lesson, inquiry and exit ticket read; the lesson has no simulation.
+- Recomputed: neutron decay 0,782 MeV, mass difference 1,293 MeV/c², pion decay 33,912 MeV and its mistake values 245,2 and 139,6; hadron and D⁺ charges from the quarks.
+- q, B and L summed for all seven reactions of the table, electron capture and the exit-ticket reaction: each verdict in the texts is right.
+- Conservation of B and total L is presented as an experimentally well-kept rule, separate lepton numbers are not claimed conserved, and the conditions are called necessary, not sufficient, everywhere.
+- The proton's stability is argued from baryon number and lightest baryon; the 10³⁴ a limit is tied to one decay channel.
+- Gravity is kept outside the Standard Model and the graviton called hypothetical in theory, table, check and summary.
+- Figures viewed: scales, particle table with charges, hadrons, annihilation and pair production, photon exchange and beta decay; charges, labels and vertices are right.
+- Every choice has one correct option; every wrong option's feedback is right.
+- Hash the same at the start and the end.

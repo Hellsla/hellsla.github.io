@@ -188,8 +188,8 @@ Jos kerroin $\cos\theta$ otettaisiin ilman neliötä, tilanteen A intensiteetiks
 **Kaava:** $$\begin{aligned} I &= I_0 \cos^2\theta \\ \cos^2\theta &= \frac{I}{I_0} \\ \theta &= \cos^{-1}\sqrt{\frac{I}{I_0}} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita: osuus $40\,\% = 0{,}40$ on suhdeluku, ja kulma saadaan asteina.
 **Sijoitus:** $\theta = \cos^{-1}\sqrt{0{,}40} = \cos^{-1} 0{,}6325 = 50{,}77^\circ$
-**Vastaus:** $50{,}8^\circ$. Vastauksessa on kolme merkitsevää numeroa, kuten mittauspisteiden kulmissa. Käyrältä luettu noin $51^\circ$ on hyvä vastaus.
-**Järkevyys:** Kulmalla $45^\circ$ osuus on $0{,}50$ ja kulmalla $60^\circ$ se on $0{,}25$. Osuuden $0{,}40$ pitää siis olla näiden kulmien välissä, lähempänä kulmaa $45^\circ$. Tulos $50{,}8^\circ$ on näiden välissä. Tarkistus: $\cos^2 50{,}8^\circ = 0{,}40$.
+**Vastaus:** $51^\circ$. Vastauksessa on kaksi merkitsevää numeroa, kuten mittausarvoissa ja osuudessa $40\,\%$. Malusin lain tarkistus antaa $50{,}8^\circ$.
+**Järkevyys:** Kulmalla $45^\circ$ osuus on $0{,}50$ ja kulmalla $60^\circ$ se on $0{,}25$. Osuuden $0{,}40$ pitää siis olla näiden kulmien välissä, lähempänä kulmaa $45^\circ$. Tulos $51^\circ$ on näiden välissä. Tarkistus: $\cos^2 50{,}8^\circ = 0{,}40$.
 
 ## fy7-15-L2-07
 **Annettu:** ilman taitekerroin $1{,}00$ ja etanolin taitekerroin $1{,}36$, valo tulee ilmasta; opiskelijan tulos $36{,}3^\circ$

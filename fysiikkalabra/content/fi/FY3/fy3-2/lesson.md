@@ -29,18 +29,18 @@ Ei tee. Kirja ei siirry, joten voimalla ei ole siirtymää, eikä mekaanista ty�
   <foreignObject x="415" y="291.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = F\,s$</div></foreignObject>
 </svg>
 
-Työ on tapa siirtää energiaa. Tämän osoitti James Prescott Joule 1840-luvulla antamalla putoavan painon pyörittää siipipyörää vedessä. Paino teki työn, ja vesi lämpeni mitattavan verran, vaikka sitä ei lämmitetty: työ kasvatti veden sisäenergiaa. Sisäenergia on aineen hiukkasten energiaa; FY2:n luvussa *Energialajit ja energian säilyminen* sitä kutsuttiin lämpöenergiaksi, ja siihen palataan luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Kokeissa veden lämpeneminen osoittautui verrannolliseksi painon ja pudotusmatkan tuloon eli voiman ja matkan tuloon. Tämä kokeellinen tulos perustelee työn määritelmän $W = Fs$ (kaava alla). Sama lämpeneminen saadaan aikaan myös lämmittämällä, joten työ ja lämpö ovat kaksi tapaa siirtää energiaa, ja molemmat mitataan samalla yksiköllä, joulella.
+Työ on tapa siirtää energiaa. Tämän osoitti James Prescott Joule 1840-luvulla antamalla putoavan punnuksen pyörittää siipipyörää vedessä. Punnuksen paino teki työn, ja vesi lämpeni mitattavan verran, vaikka sitä ei lämmitetty: työ kasvatti veden sisäenergiaa. Sisäenergia on aineen hiukkasten energiaa; FY2:n luvussa *Energialajit ja energian säilyminen* sitä kutsuttiin lämpöenergiaksi, ja siihen palataan luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Kokeissa veden lämpeneminen osoittautui verrannolliseksi painon ja pudotusmatkan tuloon eli voiman ja matkan tuloon. Tämä kokeellinen tulos perustelee työn määritelmän $W = Fs$ (kaava alla). Sama lämpeneminen saadaan aikaan myös lämmittämällä, joten työ ja lämpö ovat kaksi tapaa siirtää energiaa, ja molemmat mitataan samalla yksiköllä, joulella.
 
 ```pysahdy
 Joulen kokeessa vettä ei lämmitetty, mutta se lämpeni. Mistä lämpeneminen johtui?
 ---
-Putoavan painon tekemä työ pyöritti siipipyörää ja kasvatti veden sisäenergiaa.
+Putoavan punnuksen painon tekemä työ pyöritti siipipyörää ja kasvatti veden sisäenergiaa.
 ```
 
-<svg data-fig="joule" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva Joulen kokeesta. Putoava paino vetää narua, joka kulkee väkipyörän yli ja pyörittää vesiastiassa olevaa siipipyörää. Painon voima tekee työn pudotusmatkalla h, ja siipipyörä lämmittää vettä: työ kasvattaa veden sisäenergiaa." style="max-width:100%;font-size:24px">
+<svg data-fig="joule" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva Joulen kokeesta. Putoava punnus vetää narua, joka kulkee väkipyörän yli ja pyörittää vesiastiassa olevaa siipipyörää. Punnuksen paino tekee työn pudotusmatkalla h, ja siipipyörä lämmittää vettä: työ kasvattaa veden sisäenergiaa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-2-joule.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
   <foreignObject x="152.5" y="15.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{työ} \to \text{sisäenergia}$</div></foreignObject>
-  <foreignObject x="304" y="165.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{paino}$</div></foreignObject>
+  <foreignObject x="291" y="165.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{punnus}$</div></foreignObject>
   <foreignObject x="500" y="185.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
   <foreignObject x="81" y="289.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesi lämpenee}$</div></foreignObject>
 </svg>
@@ -54,7 +54,7 @@ Kun vakiovoima on liikkeen suuntainen, voiman tekemä työ on voiman ja matkan t
 ```kaavat
 voiman tekemä työ :: W = F s
 ```
-missä $W$ on työ (J), $F$ voiman suuruus (N) ja $s$ kappaleen kulkema matka (m). Yksi joule on työ, jonka yhden newtonin voima tekee yhden metrin matkalla: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
+missä $W$ on työ (J), $F$ voiman suuruus (N) ja $s$ kappaleen kulkema matka (m). Liikettä vastustavan voiman, kuten kitkan, työ on negatiivinen: $W = -F s$. Yksi joule on työ, jonka yhden newtonin voima tekee yhden metrin matkalla: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$.
 
 Jos voima muuttuu matkan aikana, työ on $(s,F)$-kuvaajassa voimakäyrän ja $s$-akselin väliin jäävä pinta-ala. Vakiovoimalla pinta-ala on suorakulmio, jonka ala on $F \cdot s$, joten sama laskusääntö toimii molemmissa tapauksissa. Monimutkaisen kuvaajan pinta-alan voi laskea jakamalla se suorakulmioihin, kolmioihin ja puolisuunnikkaisiin.
 
@@ -238,4 +238,4 @@ Työ ei ole sama asia kuin ponnistelu: väsyminen ei tarkoita, että olisit tehn
 - Liikkeen suuntainen vakiovoima tekee työn $W = F s$. Muuttuvalla voimalla työ on $(s,F)$-kuvaajan pinta-ala.
 - Liikettä vastaan kohtisuora voima ei tee työtä. Siksi vaakasuora kantaminen tasaisella vauhdilla ei ole kantajan voiman tekemää työtä.
 - Työ siirtää energiaa: se voi nostaa kappaleen energiaa ($W = m g h$), venyttää jousta tai kasvattaa kitkassa pintojen sisäenergiaa. Joulen koe osoitti, että työ ja lämpö ovat kaksi tapaa siirtää energiaa.
-- Teho on työ aikayksikössä: $P = W/t = F v$. Yksiköt: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$ ja $1\,\text{W} = 1\,\text{J/s}$.
+- Teho on työ aikayksikössä: $P = W/t$. Tasaisessa liikkeessä, kun voima on liikkeen suuntainen, $P = Fv$. Yksiköt: $1\,\text{J} = 1\,\text{N} \cdot \text{m}$ ja $1\,\text{W} = 1\,\text{J/s}$.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 33a62c5a406d1dbf
+CONTENT-HASH: 26f8fb28326511d5
 
 ## Blocking
 None.
@@ -8,8 +8,10 @@ None.
 None.
 
 ## Checked
-- Delta review: principles of L2-01 and L2-02 and the exercises.json change (tolerance of L3-04 from 0,04 to 0,02); other tasks not re-read.
-- L2-01 and L2-02: the no-loss conditions are assumptions the task texts state; they now justify the energy balance, not conservation itself. Correct.
-- Recomputed: L2-01 77,6 °C (78); L2-02 900 J/(kg·K).
-- L3-04 c): 200 W − 4190 · 0,50 · 6,8 / 120 W = 81,3 W; the answer 81 W with tolerance 2 % accepts the unrounded value.
+- Delta review: L2-05, L2-06, L3-01, L3-04, L1-10 and the c-bars task, each read with its task text and data; other tasks not re-read.
+- L2-05: slope 14,5/300 = 0,04833 K/s and c = 4138 J/(kg·K); the substitution now gives the printed result.
+- L2-06: 18,1 K and 9,0 K from the table; oil 4190 · 9,0/18,1 = 2083 J/(kg·K), answer 2100.
+- L3-04: the task has a table and no graph, so 'lämpötilan nousu hidastuu' and 'Taulukon lukeminen' fit; 5,6 K to 3,4 K per minute, a) 4286 J/(kg·K), c) 81,3 W recomputed.
+- L3-01: only a case ending changed; 12,1 kg recomputed.
+- L1-10: 4,182 · 150 · 28 = 17 564 kJ; the limit √10 ≈ 3,2 is right, 1,8 is below it, and exactly one option is right.
 - Hash the same at the start and the end.

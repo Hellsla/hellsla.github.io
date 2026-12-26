@@ -94,8 +94,8 @@ $$. In a measurement based on threshold voltages a difference of a few per cent 
 
 ## fy8-6-L2-01
 **Given:** wavelength $\lambda = 470\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
-**Asked:** the smallest voltage, that is the threshold voltage $U_\text{k}$, in volts
-**Principle:** An LED emits light only when each electron receives from the voltage source at least approximately the energy of one photon. At the threshold voltage the energy $eU_\text{k}$ of an electron is equal to the energy $\tfrac{hc}{\lambda}$ of a photon.
+**Asked:** the threshold voltage $U_\text{k}$, in volts
+**Principle:** The current and light of an LED grow steeply when each electron receives from the voltage source approximately the energy of one photon. At the threshold voltage the energy $eU_\text{k}$ of an electron is equal to the energy $\tfrac{hc}{\lambda}$ of a photon.
 **Formula:** At the threshold voltage the electron's energy is one photon's energy, $eU_\text{k} = E$, and $E = hf$, $c = f\lambda$, so $$
 \begin{aligned}
 eU_\text{k} &= hf \\
@@ -267,7 +267,7 @@ $$, so if every electron created a photon, the radiated power would be about $3.
 ## fy8-6-L1-06
 **Find:** why an LED lights up only at the threshold voltage
 **Principle:** In an LED an electron drops from the conduction band into a hole in the valence band and gives up its energy as one photon whose energy is approximately $hf \approx E_\text{g}$. The electron receives the energy $eU$ from the voltage source, and at the threshold voltage $eU_\text{k} \approx hf$.
-**Model answer:** A photon can be produced only when the energy $eU$ received by the electron is approximately equal to the energy $hf$ of the photon. At a smaller voltage the energy is not enough, so no photons are produced and the LED stays dark.
+**Model answer:** Photons are produced in large numbers only when the energy $eU$ received by the electron is approximately equal to the energy $hf$ of the photon. At a clearly smaller voltage the energy is usually not enough, so very few photons are produced and the LED looks dark.
 
 After the threshold voltage the current increases steeply and more photons are produced, so the LED shines brighter.
 
@@ -426,7 +426,7 @@ $$\begin{aligned}
 &= 0.336 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}$$
 
-The result of the group is $h = (6.4 \pm 0.3) \cdot 10^{-34}\,\text{J}\,\text{s}$, that is, the interval is $(6.04\text{–}6.71) \cdot 10^{-34}\,\text{J}\,\text{s}$. The difference from the accepted value is
+The result of the group is $h = (6.38 \pm 0.34) \cdot 10^{-34}\,\text{J}\,\text{s}$, that is, the interval is $(6.04\text{–}6.71) \cdot 10^{-34}\,\text{J}\,\text{s}$. The difference from the accepted value is
 
 $$\begin{aligned}
 &6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\

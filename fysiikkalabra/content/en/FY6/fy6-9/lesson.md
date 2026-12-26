@@ -84,9 +84,9 @@ The **capacity of a battery** tells how large a charge a fully charged battery c
 <figure class="unit-photo"><img src="pics/fy6/ev-battery-cells.webp" alt="Rows of large, flat, light-coloured battery cells with bolted terminals at their ends; the side of a cell reads 60Ah and SB Limotive Co., Ltd."><figcaption>Cells from an electric car battery. Each cell has a capacity of $60\,\text{Ah}$. With a nominal voltage of about $3.7\,\text{V}$, one cell stores about $3.7\,\text{V} \cdot 60\,\text{Ah} \approx 220\,\text{Wh}$ of energy. A car battery contains dozens of such cells.</figcaption></figure>
 
 ### Charge alone does not tell the energy
-Voltage tells how much energy per unit of charge is changed from one form to another (chapter *Circuit, electric current and voltage*). The energy of a battery is therefore voltage times charge, and its unit is the watt-hour: $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh} = 3600\,\text{J}$. The voltage used is the **nominal voltage** marked on the battery, which is the average voltage of the battery during discharging. In this chapter energy is denoted by $W$, because $E$ is the source voltage.
+Voltage tells how much energy per unit of charge is changed from one form to another (chapter *Circuit, electric current and voltage*). The energy of a battery is therefore voltage times charge, and its unit is the watt-hour: $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh} = 3600\,\text{J}$. The voltage used is the **nominal voltage** marked on the battery, which is the average voltage of the battery during discharging. Because the voltage varies during discharging, the energy calculated this way is an approximation. In this chapter energy is denoted by $W$, because $E$ is the source voltage.
 
-A phone battery with a capacity of $5000\,\text{mAh}$ and a nominal voltage of $3.85\,\text{V}$ stores the energy $3.85\,\text{V} \cdot 5.0\,\text{Ah} \approx 19.3\,\text{Wh}$. Batteries with different voltages can be compared only by energy: with the same number of ampere-hours, a $12\,\text{V}$ battery holds more than three times as much energy as a $3.7\,\text{V}$ battery.
+A phone battery with a capacity of $5000\,\text{mAh}$ and a nominal voltage of $3.85\,\text{V}$ stores the energy $3.85\,\text{V} \cdot 5.0\,\text{Ah} \approx 19\,\text{Wh}$. Batteries with different voltages can be compared only by energy: with the same number of ampere-hours, a $12\,\text{V}$ battery holds more than three times as much energy as a $3.7\,\text{V}$ battery.
 
 ### Why charging slows down at the end
 The source voltage of a battery is not constant: it grows as the battery charges. The charging current is driven by the difference between the voltage of the charger and the source voltage of the battery, so when the source voltage grows, the current decreases. This is the simplified circuit model of this chapter. The charging of a real Li-ion battery is controlled by charging electronics. In the first phase of charging the current can be kept roughly constant. When the voltage of the battery reaches the permitted upper limit, the control keeps the voltage constant and the charging current gradually decreases. That is why charging the last few percent takes more time, and finally the control circuit cuts off the current. The battery also warms up in charging, because the current passes through its internal resistance.
@@ -347,7 +347,7 @@ The source voltage of a battery cell is $3.70\,\text{V}$ and its internal resist
 
 <!-- vaihe -->
 
-**Conversions.** Not needed: all the quantities are in base units, and $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
+**Conversions.** Not needed: all the quantities are in SI units, and $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
 
 <!-- vaihe -->
 
@@ -373,11 +373,11 @@ The source voltage of a battery cell is $3.70\,\text{V}$ and its internal resist
 ## Common misconception
 Many people think that electric charge is put into the battery in charging and that the charge has run out of an empty battery. But the battery is electrically neutral all the time. In charging, chemical energy is stored in it, and the capacity tells how large a charge can pass through the battery when it discharges.
 
-Another mistake is to compare batteries only by milliampere-hours. The ampere-hour is a unit of charge, not of energy. A power bank with $10\,000\,\text{mAh}$ at a voltage of $3.7\,\text{V}$ holds less energy than a laptop battery with $4000\,\text{mAh}$ at a voltage of $11.4\,\text{V}$: $37\,\text{Wh}$ and $45.6\,\text{Wh}$. A third mistake is to calculate the charging current from the voltage of the charger alone. The current is driven by the difference between the voltage of the charger and the source voltage of the battery.
+Another mistake is to compare batteries only by milliampere-hours. The ampere-hour is a unit of charge, not of energy. A power bank with $10\,000\,\text{mAh}$ at a voltage of $3.7\,\text{V}$ holds less energy than a laptop battery with $4000\,\text{mAh}$ at a voltage of $11.4\,\text{V}$: $37\,\text{Wh}$ and $46\,\text{Wh}$. A third mistake is to calculate the charging current from the voltage of the charger alone. The current is driven by the difference between the voltage of the charger and the source voltage of the battery.
 
 ## Summary
 - A disposable battery is single-use and a rechargeable battery can be charged. Both change chemical energy into electrical energy; a rechargeable battery stores not charge but chemical energy.
-- The capacity of a battery is the charge $Q = It$, usually in ampere-hours: $1\,\text{Ah} = 3600\,\text{C}$. The energy of a battery is $W = UQ$ in watt-hours, $1\,\text{Wh} = 3600\,\text{J}$, and batteries are compared by energy.
+- The capacity of a battery is the charge $Q = It$, usually in ampere-hours: $1\,\text{Ah} = 3600\,\text{C}$. The energy of a battery is approximately $W = UQ$ in watt-hours, $1\,\text{Wh} = 3600\,\text{J}$, and batteries are compared by energy.
 - In charging the current passes through the battery from the positive terminal to the negative terminal. The charging current is $I = \tfrac{U_\text{ch} - E}{R + R_\text{s}}$, so a battery charges only when the voltage of the charger is greater than the source voltage of the battery. The terminal voltage in charging is $U = E + R_\text{s} I$.
 - The source voltage grows as the battery charges, so in the simplified model with a constant-voltage charger the current decreases and charging slows down towards the end. The charging of a real Li-ion battery is controlled by charging electronics: first the current is roughly constant, and at the upper voltage limit the current gradually decreases.
 - Part of the energy of the charger becomes internal energy of the resistances, so the efficiency of charging is below $100\,\%$.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b3e1a2cb07ae1c0b
+CONTENT-HASH: 836ca147b7d8e722
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: b3e1a2cb07ae1c0b
 - none
 
 ## Checked
-- Delta: contact-1.png, fy7-11-sim-390.png, theory-1280-2, open-ennusta-1280, lab-1280: figures, rainbow text and simulation readout legible, nothing clipped.
-- The changed inquiry feedback and model answer are hidden in the captures; read in the packet diff.
+- batch delta review: captures sim/figs/fig-row; own capture of the total-reflection state; new prediction 2 card at 390 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

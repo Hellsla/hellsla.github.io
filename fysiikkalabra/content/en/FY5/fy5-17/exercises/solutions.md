@@ -193,7 +193,7 @@ The thickness of the layer is the difference of two depths, so it is also obtain
 **Principle:** The pulse travels from the probe to the plate and back, so during the travel time it covers a distance $2L$ at a constant speed. Each measurement gives its own speed, and the random variation of the measurements is evened out by taking their mean.
 **Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2L \\ v_i &= \dfrac{2L_i}{t_i} \\ v_\text{mean} &= \dfrac{v_1 + v_2 + v_3 + v_4}{4} \end{aligned}$$
 **Conversions:** $L = 0.200$; $0.300$; $0.400$ and $0.500\,\text{m}$; $t = 270 \cdot 10^{-6}\,\text{s}$ etc.
-**Substitution:** $v_1 = \dfrac{2 \cdot 0.200\,\text{m}}{270 \cdot 10^{-6}\,\text{s}} = 1481\,\text{m/s}$, $v_2 = 1474\,\text{m/s}$, $v_3 = 1481\,\text{m/s}$ and $v_4 = 1477\,\text{m/s}$. The sum is $5914\,\text{m/s}$, so $v_\text{mean} = 5914\,\text{m/s} : 4 = 1478.6\,\text{m/s}$.
+**Substitution:** $v_1 = \dfrac{2 \cdot 0.200\,\text{m}}{270 \cdot 10^{-6}\,\text{s}} = 1481.5\,\text{m/s}$, $v_2 = 1474.2\,\text{m/s}$, $v_3 = 1481.5\,\text{m/s}$ and $v_4 = 1477.1\,\text{m/s}$. The sum is $5914.3\,\text{m/s}$, so $v_\text{mean} = 5914.3\,\text{m/s} : 4 = 1478.6\,\text{m/s}$.
 **Answer:** $1480\,\text{m/s}$, three significant figures like the travel times. The individual speeds differ from the mean by at most $0.5\,\%$.
 **Reasonableness:** According to the chapter, sound travels in water at about $1400\text{–}1500\,\text{m/s}$, and the result is in this range. A long distance and a long time grow in the same proportion, so the speed stays approximately the same on every row, as it should at a constant speed.
 

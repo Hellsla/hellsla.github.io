@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1c3e316ff7795fa6
+CONTENT-HASH: 08e1571b353a1cbd
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- hints and the solution's precision reason are clear.
+- Delta: time-interval conversion, table-reading step, figure-count reasons and figure descriptions are clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

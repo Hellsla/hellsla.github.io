@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fdfc0ed93afdf0a3
+CONTENT-HASH: 97697cfee2d20008
 
 ## Blocking
 
 ## Polish
-- (carried from the previous report, not re-checked) solutions.md L2-05, Annettu: "kärry kiihtyy tasaisesti" is listed as given, but the task does not say it. — Take it from the points lying close to a line.
-- (carried, not re-checked) exercises.json L1-06, option "Ylöspäin": "painon vastavoima" is a wrong name for the road's support force. — Name the support force in the feedback.
-- (carried, not re-checked) exercises.json L2-07: the feedback of "portit mittaavat nopeuden suoraan" does not correct that claim. — Add that the gates measure a time.
+- content/fi/FY4/fy4-2/exercises/solutions.md:181 (L3-04; carried over, still there) — "se pienenee joka välillä" can be read as a fall inside each interval, which the data cannot show — "se pienenee väliltä toiselle".
+- content/fi/FY4/fy4-2/exercises/solutions.md:145 (L2-05; carried over, still there) — "kärry kiihtyy tasaisesti" is listed as given, but the task does not say it — take it from the points lying close to a line.
+- content/fi/FY4/fy4-2/exercises/exercises.json L1-06 and L2-07 (carried over, not re-judged) — the option texts "painon vastavoima" and "portit mittaavat nopeuden suoraan" were reported as uncorrected in their feedback — correct them there.
 
 ## Checked
-- Delta only: the Substitution row of L3-04 a is split into display rows. The four fractions, their results, the = and ≈ signs and the unit are the same as before the split.
-- Recomputed from the task table with unrounded velocities: 5.00; 3.61; 2.92; 2.36 m/s², which round to the values shown.
-- The same script: interval distances 10.0; 27.2; 40.3; 50.8 m, sum 128.3 m = the answer; the tolerance is unchanged.
-- Captures opened: none (the row's layout belongs to the visual review).
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.
+- Mode: delta. Judged: the two changed lines (L2-05, L1-10) with their whole solutions; the other tasks stand on the previous PASS.
+- L2-05: least-squares fit from the task's table gives a = 0.8371 m/s² and v₀ = 0.2171 m/s, so the line's value at 3.0 s is 2.729 m/s. The new 2.73 m/s is right and agrees with the slope calculation; the old 2.74 came from rounded coefficients.
+- L1-10: ½ · 70 m/s · 25 s = 875 m; 8.8 is above √10 ≈ 3.2, so the order of magnitude is 10³ m. The stated limit is right.
+- Captures not opened (text change). Hash the same at the start and the end.

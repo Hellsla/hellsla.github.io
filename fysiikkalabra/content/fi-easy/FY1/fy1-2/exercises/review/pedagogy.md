@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 79dd361826e3499d
+CONTENT-HASH: 90f6c71dc591cbe9
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- exercises/exercises.json:330 — "Virhe: ... Virhe on, että ..." repeats "virhe" and is heavy for S2 — write "Tulosta ei muutettu kilometreistä metreiksi."
 
 ## Checked
-- solutions.md speed task: 70,376 km/h and 19,549 m/s are consistent with the answer 19,5 m/s and can be followed.
-- Delta only; hash unchanged from start to end.
+- New mistake feedbacks match their wrong values and name the error without the answer.
+- L2-09: the factor-3 rule is consistent in task and solution and agrees with the lesson.
+- L3-02 and L3-05 solution wording changes are followable.
+- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.

@@ -177,7 +177,7 @@
     {
      "list": [
       "Suunta on positiiviseen varaukseen kohdistuvan voiman suunta.",
-      "Viivat lähtevät **positiivisista** varauksista ja päättyvät **negatiivisiin**.",
+      "Viivat lähtevät **positiivisista** varauksista ja päättyvät **negatiivisiin** tai jatkuvat äärettömän kauas.",
       "Tiheässä kohdassa kenttä on voimakas.",
       "Viivat eivät leikkaa toisiaan."
      ]

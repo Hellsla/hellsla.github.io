@@ -162,7 +162,7 @@ ja gammahajoaminen
 ```latex
 {}^{A}_{Z}\text{X}^{\ast} \to {}^{A}_{Z}\text{X} + \gamma
 ```
-Yhtälöissä X on hajoava emoydin ja Y syntyvä tytärydin. $A$ on massaluku ja $Z$ järjestysluku. $\bar{\nu}$ on antineutriino, $\nu$ neutriino ja $\gamma$ gammafotoni. Tyttärytimen alkuaineen näet jaksollisesta järjestelmästä sen järjestysluvun avulla.
+Yhtälöissä X on hajoava emoydin ja Y syntyvä tytärydin. $A$ on massaluku ja $Z$ järjestysluku. $\bar{\nu}$ on antineutriino, $\nu$ neutriino ja $\gamma$ gammafotoni. Tytärytimen alkuaineen näet jaksollisesta järjestelmästä sen järjestysluvun avulla.
 
 ```pysahdy
 Uraani-238 ${}^{238}_{92}\text{U}$ hajoaa alfahajoamisella. Mikä on tytärytimen massaluku ja järjestysluku?

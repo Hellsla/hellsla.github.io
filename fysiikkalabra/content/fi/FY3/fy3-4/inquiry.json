@@ -60,7 +60,7 @@
         {
           "text": "Kokonaispaine kasvaa, mutta vähemmän kuin kaksinkertaiseksi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $5\\,\\text{m}$:ssä mallin kokonaispaine on noin $150\\,\\text{kPa}$ ja $10\\,\\text{m}$:ssä noin $199\\,\\text{kPa}$. Veden aiheuttama osa kaksinkertaistuu ($49\\,\\text{kPa}$ → $98\\,\\text{kPa}$), mutta ilmanpaine $101\\,\\text{kPa}$ pysyy samana vakioterminä."
+          "feedback": "Mallissa käy juuri näin: $5\\,\\text{m}$:ssä mallin kokonaispaine on noin $150\\,\\text{kPa}$ ja $10\\,\\text{m}$:ssä noin $199\\,\\text{kPa}$. Veden aiheuttama osa kaksinkertaistuu ($49\\,\\text{kPa}$ → $98\\,\\text{kPa}$), mutta ilmanpaine $101\\,\\text{kPa}$ pysyy samana vakioterminä."
         },
         {
           "text": "Paine pysyy samana, koska vesi on samaa koko syvyydeltä.",
@@ -91,7 +91,7 @@
         {
           "text": "Veden aiheuttama paine kasvaa $24\\,\\%$, mutta kokonaispaine vähemmän.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: veden aiheuttama osa kasvaa noin $98\\,\\text{kPa}$:sta $122\\,\\text{kPa}$:iin ($24\\,\\%$), mutta kokonaispaine vain noin $199\\,\\text{kPa}$:sta $223\\,\\text{kPa}$:iin (noin $12\\,\\%$), koska ilmanpaine $101\\,\\text{kPa}$ ei muutu."
+          "feedback": "Mallissa käy juuri näin: veden aiheuttama osa kasvaa noin $98\\,\\text{kPa}$:sta $122\\,\\text{kPa}$:iin ($24\\,\\%$), mutta kokonaispaine vain noin $199\\,\\text{kPa}$:sta $223\\,\\text{kPa}$:iin (noin $12\\,\\%$), koska ilmanpaine $101\\,\\text{kPa}$ ei muutu."
         },
         {
           "text": "Kokonaispaine kasvaa $24\\,\\%$, samassa suhteessa kuin tiheys.",
@@ -154,17 +154,19 @@
       "measure": [
         {
           "key": "pOver",
-          "label": "ρgh (kPa)"
+          "label": "ρgh (kPa)",
+          "decimals": 1
         },
         {
           "key": "pTotal",
-          "label": "p (kPa)"
+          "label": "p (kPa)",
+          "decimals": 1
         }
       ],
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "Kuinka monta kilopascalia paine vedessä kasvaa jokaista syvyysmetriä kohti? Lue se mittauksistasi.",
+        "prompt": "Kuinka monta kilopascalia paine vedessä kasvaa jokaista syvyysmetriä kohti? Lue se simulaation lukemista.",
         "answer": 9.81,
         "unit": "kPa",
         "tolerance": 0.02,
@@ -182,7 +184,7 @@
             "feedback": "Tämä on kasvu viiden metrin matkalla. Kysyttiin kasvua yhtä metriä kohti: jaa paineen kasvu syvyyden muutoksella, $49\\,\\text{kPa} / 5\\,\\text{m}$."
           }
         ],
-        "solution": "**Annettu:** vesi, $\\rho = 1000\\,\\text{kg/m}^3$ vakiona; mittaukset kahdella syvyydellä, joiden välillä $\\Delta h = 10{,}0\\,\\text{m} - 5{,}0\\,\\text{m} = 5{,}0\\,\\text{m}$: syvyydellä $5{,}0\\,\\text{m}$ kokonaispaine $p_1 = 150{,}1\\,\\text{kPa}$ ja syvyydellä $10{,}0\\,\\text{m}$ paine $p_2 = 199{,}1\\,\\text{kPa}$\n\n**Kysytty:** paineen kasvu syvyysmetriä kohti, $\\dfrac{\\Delta p}{\\Delta h}$, yksikössä $\\text{kPa/m}$\n\n**Periaate:** Nesteessä $p = p_0 + \\rho g h$, ja koska vain syvyys muuttuu ($\\rho$ ja $p_0$ pysyvät samoina), paine kasvaa tasaisesti: kasvu metriä kohti on aina sama luku $\\rho g$. Ilmanpaine $p_0$ ei muutu syvyyden mukana, joten se supistuu pois, kun lasketaan kahden syvyyden paineiden erotus.\n\n**Kaava:** $p_2 - p_1 = \\rho g (h_2 - h_1)$, joten\n\n$$\\frac{\\Delta p}{\\Delta h} = \\frac{p_2 - p_1}{h_2 - h_1} \\;(= \\rho g)$$\n\n**Muunnokset:** Paineet ovat jo kilopascaleina ja syvyydet metreinä, joten tulos tulee suoraan yksikössä $\\text{kPa/m}$ eikä muunnoksia tarvita. Vertailuksi $\\rho g = 1000 \\cdot 9{,}81\\,\\text{Pa/m} = 9{,}81\\,\\text{kPa/m}$.\n\n**Sijoitus:** $\\dfrac{\\Delta p}{\\Delta h} = \\dfrac{199{,}1\\,\\text{kPa} - 150{,}1\\,\\text{kPa}}{10{,}0\\,\\text{m} - 5{,}0\\,\\text{m}} = \\dfrac{49{,}0\\,\\text{kPa}}{5{,}0\\,\\text{m}} = 9{,}80\\,\\tfrac{\\text{kPa}}{\\text{m}}$\n\n**Vastaus:** $9{,}8\\,\\text{kPa/m}$ (lukemistasi), kaksi merkitsevää numeroa, koska syvyysero $5{,}0\\,\\text{m}$ tunnetaan kahden numeron tarkkuudella, vaikka paine-ero $49{,}0\\,\\text{kPa}$ on kolmen. Mallin arvo on $\\rho g = 9{,}81\\,\\text{kPa/m}$.\n\n**Järkevyys:** Kasvu on noin $10\\,\\text{kPa}$ metriä kohti, mikä sopii siihen, että $10\\,\\text{m}$ vettä lisää noin yhden ilmanpaineen ($101\\,\\text{kPa}$). Paine kasvaa samassa suhteessa syvyyden kanssa vain ylipaineella: $5\\,\\text{m}$ antaa $49\\,\\text{kPa}$ ja $10\\,\\text{m}$ antaa $98\\,\\text{kPa}$, eli kaksinkertaisen. Kokonaispaine ei kaksinkertaistu ($150 \\to 199\\,\\text{kPa}$), koska $101\\,\\text{kPa}$ on mukana molemmissa."
+        "solution": "**Annettu:** vesi, $\\rho = 1000\\,\\text{kg/m}^3$ vakiona; simulaation lukemat kahdella syvyydellä, joiden välillä $\\Delta h = 10{,}0\\,\\text{m} - 5{,}0\\,\\text{m} = 5{,}0\\,\\text{m}$: syvyydellä $5{,}0\\,\\text{m}$ kokonaispaine $p_1 = 150{,}1\\,\\text{kPa}$ ja syvyydellä $10{,}0\\,\\text{m}$ paine $p_2 = 199{,}1\\,\\text{kPa}$\n\n**Kysytty:** paineen kasvu syvyysmetriä kohti, $\\dfrac{\\Delta p}{\\Delta h}$, yksikössä $\\text{kPa/m}$\n\n**Periaate:** Nesteessä $p = p_0 + \\rho g h$, ja koska vain syvyys muuttuu ($\\rho$ ja $p_0$ pysyvät samoina), paine kasvaa tasaisesti: kasvu metriä kohti on aina sama luku $\\rho g$. Ilmanpaine $p_0$ ei muutu syvyyden mukana, joten se supistuu pois, kun lasketaan kahden syvyyden paineiden erotus.\n\n**Kaava:** $p_2 - p_1 = \\rho g (h_2 - h_1)$, joten\n\n$$\\frac{\\Delta p}{\\Delta h} = \\frac{p_2 - p_1}{h_2 - h_1} \\;(= \\rho g)$$\n\n**Muunnokset:** Paineet ovat jo kilopascaleina ja syvyydet metreinä, joten tulos tulee suoraan yksikössä $\\text{kPa/m}$ eikä muunnoksia tarvita. Vertailuksi $\\rho g = 1000 \\cdot 9{,}81\\,\\text{Pa/m} = 9{,}81\\,\\text{kPa/m}$.\n\n**Sijoitus:** $\\dfrac{\\Delta p}{\\Delta h} = \\dfrac{199{,}1\\,\\text{kPa} - 150{,}1\\,\\text{kPa}}{10{,}0\\,\\text{m} - 5{,}0\\,\\text{m}} = \\dfrac{49{,}0\\,\\text{kPa}}{5{,}0\\,\\text{m}} = 9{,}80\\,\\tfrac{\\text{kPa}}{\\text{m}}$\n\n**Vastaus:** $9{,}8\\,\\text{kPa/m}$ (lukemistasi), kaksi merkitsevää numeroa, koska syvyysero $5{,}0\\,\\text{m}$ tunnetaan kahden numeron tarkkuudella, vaikka paine-ero $49{,}0\\,\\text{kPa}$ on kolmen. Mallin arvo on $\\rho g = 9{,}81\\,\\text{kPa/m}$.\n\n**Järkevyys:** Kasvu on noin $10\\,\\text{kPa}$ metriä kohti, mikä sopii siihen, että $10\\,\\text{m}$ vettä lisää noin yhden ilmanpaineen ($101\\,\\text{kPa}$). Paine kasvaa samassa suhteessa syvyyden kanssa vain ylipaineella: $5\\,\\text{m}$ antaa $49\\,\\text{kPa}$ ja $10\\,\\text{m}$ antaa $98\\,\\text{kPa}$, eli kaksinkertaisen. Kokonaispaine ei kaksinkertaistu ($150 \\to 199\\,\\text{kPa}$), koska $101\\,\\text{kPa}$ on mukana molemmissa."
       },
       "names": {
         "h": "syvyys h",
@@ -210,11 +212,13 @@
       "measure": [
         {
           "key": "pOver",
-          "label": "ρgh (kPa)"
+          "label": "ρgh (kPa)",
+          "decimals": 1
         },
         {
           "key": "pTotal",
-          "label": "p (kPa)"
+          "label": "p (kPa)",
+          "decimals": 1
         }
       ],
       "min": 2,
@@ -232,7 +236,7 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Kirjoita mittaustesi perusteella, miten ylipaine $\\rho g h$ ja kokonaispaine $p$ riippuivat syvyydestä. Kaksinkertaistuiko kokonaispaine, kun syvyys kaksinkertaistui? Mitä $(h, p)$-kuvaajan suoran kulmakerroin ja leikkauskohta pystyakselilla kertovat?",
+      "prompt": "Kirjoita simulaation lukemien perusteella, miten ylipaine $\\rho g h$ ja kokonaispaine $p$ riippuivat syvyydestä. Kaksinkertaistuiko kokonaispaine, kun syvyys kaksinkertaistui? Mitä $(h, p)$-kuvaajan suoran kulmakerroin ja leikkauskohta pystyakselilla kertovat? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Ylipaine kasvoi suoraan verrannollisesti syvyyteen: $5\\,\\text{m}$:ssä noin $49\\,\\text{kPa}$ ja $10\\,\\text{m}$:ssä noin $98\\,\\text{kPa}$, eli noin $9{,}8\\,\\text{kPa}$ jokaista metriä kohti. Kokonaispaine kasvoi $150\\,\\text{kPa}$:sta $199\\,\\text{kPa}$:iin eikä kaksinkertaistunut, koska siihen sisältyy pinnan ilmanpaine $p_0 = 101\\,\\text{kPa}$, joka ei riipu syvyydestä. $(h, p)$-kuvaaja on suora, jonka kulmakerroin on $\\rho g$ ja joka leikkaa pystyakselin kohdassa $p_0$. Simulaatio laskee paineen kaavasta, joten se näyttää mallin; oikeat syvyysmittarit ja sukeltajien kokemus (noin yksi ilmakehän paine lisää jokaista $10\\,\\text{m}$ kohti) tukevat sitä.",
       "criteria": [
         "Kerroin, miten ylipaine riippui syvyydestä, ja käytin lukuja.",
@@ -255,7 +259,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi mittauksiisi ja malliin $p = p_0 + \\rho g h$. Mikä termi selittää, ettei kokonaispaine kaksinkertaistu syvyyden mukana? Palaa myös alun kysymykseen: miten paine muuttuu syvemmälle mentäessä, ja miksi padon muurin on oltava pohjalta paksuin?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja malliin $p = p_0 + \\rho g h$. Mikä termi selittää, ettei kokonaispaine kaksinkertaistu syvyyden mukana? Palaa myös alun kysymykseen: miten paine muuttuu syvemmälle mentäessä, ja miksi padon muurin on oltava pohjalta paksuin?",
       "predictions": [
         "pred-1",
         "pred-2",

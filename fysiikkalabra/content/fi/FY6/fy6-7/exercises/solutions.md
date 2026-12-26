@@ -25,7 +25,7 @@
 **Kaava:** $P = UI$, josta $I = \dfrac{P}{U}$
 **Muunnokset:** Ei tarvita: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Sijoitus:** $I = \dfrac{1200\,\text{W}}{230\,\text{V}} = 5{,}217\,\text{A}$
-**Vastaus:** $5{,}22\,\text{A}$, kolme merkitsevää numeroa kuten jännitteessä $230\,\text{V}$, joka on kolmen merkitsevän numeron arvo.
+**Vastaus:** $5{,}2\,\text{A}$, kaksi merkitsevää numeroa kuten tehossa $1200\,\text{W}$.
 **Järkevyys:** Arvio $1200\,\text{W} : 200\,\text{V} = 6\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Virta on alle $10\,\text{A}$, joten silitysrauta sopii $10\,\text{A}$:n tai $16\,\text{A}$:n sulakkeella suojattuun virtapiiriin, kun muita suuritehoisia laitteita ei ole samaan aikaan päällä.
 
 ## fy6-7-L1-04
@@ -136,8 +136,8 @@
 
 ## fy6-7-L1-08
 **Annettu:** energia $E = 1{,}0\,\text{kWh}$, teho $P = 40\,\text{W}$
-**Kysytty:** oppilaan virhe ja oikea aika $t$ tunteina
-**Periaate:** Energia on teho kertaa aika, $E = Pt$, joten aika saadaan jakamalla energia teholla. Oppilas kertoi energian ja tehon keskenään. Tulon yksikkö olisi $\text{kWh} \cdot \text{W}$, joka ei ole ajan yksikkö, eikä luvulle $40$ voi antaa yksikköä tunti. Yksikkötarkastelu paljastaa virheen.
+**Kysytty:** opiskelijan virhe ja oikea aika $t$ tunteina
+**Periaate:** Energia on teho kertaa aika, $E = Pt$, joten aika saadaan jakamalla energia teholla. Opiskelija kertoi energian ja tehon keskenään. Tulon yksikkö olisi $\text{kWh} \cdot \text{W}$, joka ei ole ajan yksikkö, eikä luvulle $40$ voi antaa yksikköä tunti. Yksikkötarkastelu paljastaa virheen.
 **Kaava:** $E = Pt$, josta $t = \dfrac{E}{P}$
 **Muunnokset:** $P = 40\,\text{W} = 40 \cdot 0{,}001\,\text{kW} = 0{,}040\,\text{kW}$
 **Sijoitus:** $t = \dfrac{1{,}0\,\text{kWh}}{0{,}040\,\text{kW}} = 25\,\text{h}$
@@ -153,7 +153,7 @@
 **Sijoitus:** Valaistus $0{,}090\,\text{kW} \cdot 5{,}0\,\text{h} = 0{,}45\,\text{kWh}$; televisio $0{,}110\,\text{kW} \cdot 4{,}0\,\text{h} = 0{,}44\,\text{kWh}$; tietokone $0{,}060\,\text{kW} \cdot 6{,}0\,\text{h} = 0{,}36\,\text{kWh}$; pölynimuri $1{,}200\,\text{kW} \cdot 0{,}50\,\text{h} = 0{,}60\,\text{kWh}$; leivänpaahdin $0{,}800\,\text{kW} \cdot 0{,}20\,\text{h} = 0{,}16\,\text{kWh}$. Summa on $2{,}01\,\text{kWh}$ vuorokaudessa, joten $E_\text{vuosi} = 365 \cdot 2{,}01\,\text{kWh} = 733{,}65\,\text{kWh}$.
 **Vastaus:** Vastauslaatikkoon $7{,}3 \cdot 10^{2}\,\text{kWh}$. a) Eniten energiaa käyttää pölynimuri, vaikka se on päällä vain puoli tuntia.
 
-b) $7{,}3 \cdot 10^{2}\,\text{kWh}$, kaksi merkitsevää numeroa. Rajoittavat lähtötiedot ovat tehot $90\,\text{W}$ ja $60\,\text{W}$ sekä käyttöajat; tehoissa $110\,\text{W}$, $800\,\text{W}$ ja $1200\,\text{W}$ on enemmän numeroita.
+b) $7{,}3 \cdot 10^{2}\,\text{kWh}$, kaksi merkitsevää numeroa. Rajoittavat lähtötiedot ovat tehot $90\,\text{W}$ ja $60\,\text{W}$ sekä käyttöajat.
 
 c) Säästökohteeksi sopii valaistus, koska se on toiseksi suurin erä ja sen tehoa voi pienentää vaihtamalla lamput LED-lamppuihin, kun taas pölynimurin käyttöaikaa ei voi lyhentää ilman, että siivous kärsii.
 **Järkevyys:** Vuorokauden energialla $2{,}01\,\text{kWh}$ keskiteho on $2{,}01\,\text{kWh} : 24\,\text{h} = 0{,}084\,\text{kW} = 84\,\text{W}$, mikä on kohtuullinen koti-iltojen laitteille. Vuodessa $$\begin{aligned} &365 \cdot 2\,\text{kWh} \\ &= 7{,}3 \cdot 10^{2}\,\text{kWh} \end{aligned}$$ täsmää tulokseen. Pölynimuri käyttää enemmän kuin valaistus, koska sen teho on $13$-kertainen ($1200\,\text{W} : 90\,\text{W}$) mutta aika vain kymmenesosa.
@@ -252,7 +252,7 @@ Uuni käyttää noin $0{,}060\,\text{kWh}$ eli $60\,\text{Wh}$ sähköenergiaa. 
 **Kaava:** $$\begin{aligned} E_i &= P_i t_i \\ E &= E_1 + E_2 + E_3 \\ E &= P_1 t_1 + P_2 t_2 + P_3 t_3 \\ K &= aE \end{aligned}$$
 **Muunnokset:** $a = 18\,\text{snt/kWh} = 0{,}18\,\text{€/kWh}$
 **Sijoitus:** $$\begin{aligned} E &= 2{,}4\,\text{kW} \cdot 0{,}5\,\text{h} \\ &+ 1{,}2\,\text{kW} \cdot 1{,}0\,\text{h} \\ &+ 0{,}2\,\text{kW} \cdot 0{,}5\,\text{h} \\ &= 1{,}2\,\text{kWh} + 1{,}2\,\text{kWh} \\ &+ 0{,}10\,\text{kWh} \\ &= 2{,}5\,\text{kWh} \end{aligned}$$ ja $K = 0{,}18\,\tfrac{\text{€}}{\text{kWh}} \cdot 2{,}5\,\text{kWh} = 0{,}45\,\text{€}$
-**Vastaus:** $0{,}45\,\text{€}$, kaksi merkitsevää numeroa, koska arvot luetaan $0{,}4\,\text{kW}$:n ja $0{,}25\,\text{h}$:n ruudukkoviivoilta.
+**Vastaus:** $0{,}45\,\text{€}$, kaksi merkitsevää numeroa, koska arvot luetaan kuvaajasta; jäähdytysvaiheen teho $0{,}2\,\text{kW}$ luetaan ruutuvälin puolivälistä.
 **Järkevyys:** Kahden tunnin ohjelma keskimäärin noin $1{,}25\,\text{kW}$:n teholla antaisi $2{,}5\,\text{kWh}$. Tämä maksaa noin $2{,}5 \cdot 18\,\text{snt} = 45\,\text{snt}$, eli alle euron.
 
 ## fy6-7-L2-09
@@ -307,7 +307,7 @@ d) Kompressori käy jaksoissa, joten sen ottoteho käynnin aikana on keskitehoa 
 
 **Arvio päässä.** $E \approx 8\,\text{kW} \cdot 2\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} \approx 6\cdot10^{7}\,\text{J}$, siis noin $10^{8}\,\text{J}$.
 
-**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
+**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli noin $3$ ($\sqrt{10} \approx 3{,}2$, luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{8}\,\text{J}$.
 
 **Vastaus:** $10^{8}\,\text{J}$. Perustelu: $E = Pt$ ja $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$.
 

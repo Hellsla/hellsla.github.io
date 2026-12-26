@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a227f493c04dec92
+CONTENT-HASH: 8cf210c7eace69e6
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 2-22 Substitution a) — stacked fraction rows are tight — add \\[6pt] when next edited.
+- [Minor] solutions.md, runway estimate, Closer calculation: the chapter name runs into the sentence "see the FY1 chapter Physics as a science and the scales of the universe" — italicise the name (*Physics as a science and the scales of the universe*).
 
 ## Checked
-- Delta: "instant of turning" (2-23) and 2.53 / 1.59 (2-9). Fresh captures at this hash.
-- open-exercises-1280 parts 7-9 (2-9 solution: root and quotient render correctly).
-- open-exercises-L3-1280 parts 1-9, reduced to half size (2-19 to 2-23): new wording in place, cards and formulas intact.
-- The figures.json change was not traced to a particular figure.
+- Own element captures from the current preview/en/fy4-2.html, all details open (no build or screenshot.py run); no .katex-error, page width equals viewport at 390 and 1280.
+- 390: line-fit solution (changed Reasonableness, $2.73\,\text{m/s}$) and runway estimate (added sentence on the limit $3$).
+- 1280: runway estimate. Formulas render, lines wrap cleanly.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

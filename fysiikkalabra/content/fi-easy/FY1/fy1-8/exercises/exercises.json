@@ -337,7 +337,7 @@
       ],
       "answer": 0.3,
       "unit": "m/s",
-      "tolerance": 0.02,
+      "tolerance": 0.04,
       "data": {
         "caption": "Leluauton paikka",
         "columns": [
@@ -416,7 +416,7 @@
       ],
       "answer": 3.75,
       "unit": "",
-      "tolerance": 0.02,
+      "tolerance": 0.07,
       "data": {
         "caption": "Kevyen ja raskaan pallon kulkuajan keskiarvot",
         "columns": [

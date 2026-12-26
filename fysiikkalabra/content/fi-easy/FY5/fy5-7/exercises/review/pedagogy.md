@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7199a38f1d6714dd
+CONTENT-HASH: c8e54008eedd2746
 
 ## Blocking
 none
 
 ## Polish
-- content/fi-easy/FY5/fy5-7/exercises/exercises.json:190 — 'Vertaa sinifunktion lausekkeeseen' lacks an object — 'Vertaa sitä sinifunktion lausekkeeseen'.
+- content/fi-easy/FY5/fy5-7/exercises/solutions.md:74 — after the rewrite, "Se ei myöskään kasva" has no clear subject — "Jaksonaika ei myöskään kasva sen takia, että värähdyksiä on enemmän."
+- content/fi-easy/FY5/fy5-7/exercises/solutions.md:189 — p changes from the frequency formula to a time ratio without a reason — add "Koska $f = \tfrac{6}{t_6}$, taajuuksien suhde on $\tfrac{4{,}96\,\text{s}}{2{,}77\,\text{s}}$."
 
 ## Checked
-- Scope: changes since the passed version only; unchanged tasks not re-read, although the regenerated packet says full (a figure changed).
-- L2-06 b now asks to divide half the range by ten; it matches the solution (0,03 s).
-- l1-kuvaaja rendered at 360 px: axis labels -2 to 3 match the corrected description; no answer added.
-- B typeset as a symbol; solution wording changes are consistent.
+- Delta only.
+- The new option feedback repairs the misconception (T and f change together).
+- (4,96 : 2,77 − 1) gives 79,06 %.
+- "$0{,}37\,\text{s}$:n päässä" has the correct case ending.

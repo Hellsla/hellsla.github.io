@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 5ff755fb95f10bcf
+CONTENT-HASH: 4422f90ea1d7f498
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- content/fi-easy/FY7/fy7-11/lesson.md:36 — "absorboi" on selkeässä suomessa vaikea eikä sitä selitetä — "Aine absorboi eli imee itseensä ultraviolettivaloa voimakkaasti."
+- content/fi-easy/FY7/fy7-11/lesson.md:308 — "optisesti tiheämpään" selittämätön — "kun se tulee aineeseen, jonka taitekerroin on suurempi."
+- content/fi-easy/FY7/fy7-11/lesson.md:56 — "valo kasautuu" on kuvakielinen — "Silti eniten valoa lähtee yhteen suuntaan."
 
 ## Checked
-- Delta: rainbow feedback now states the 42° angle against the incoming direction; correct and clearer.
-- Conclusion model answer now uses n sin α3 approaching 1, a criterion the student can check from the law of refraction.
-- No new disclosure before commitment; activities and order unchanged.
-- Language checked: fi-easy.
+- Polku kertauksesta ennusteisiin, kokeeseen, teoriaan ja esimerkkiin on seurattavissa; alun kysymykseen vastataan.
+- Koe 1 voi kumota ennusteen 1; mallin arvot nimetään mallin arvoiksi.
+- Ennuste 2:n palaute avautuu vasta teorian jälkeen.
+- Kuvat ovat tekstinsä vieressä ja luettavia 390 ja 1280 px:ssä; varit on myös nimetty.
+- Esimerkki on seitsemässä vaiheessa; siirtotehtävän ja tarkistusten ratkaisut seurattavia.
+- Exit ticket testaa ydinajatusta.
+- Puhelimessa simulaation säätimet ja lukemat ovat ymmärrettäviä.

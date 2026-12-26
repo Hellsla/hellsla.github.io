@@ -62,22 +62,22 @@
           "text": "Ne kasvavat suoraan verrannollisesti etäisyyteen: kun etäisyys on kaksi kertaa suurempi, nopeus on kaksi kertaa suurempi.",
           "figure": "fy8-16/opt-suora",
           "correct": true,
-          "feedback": "Oikein. Mallin arvot tukevat tätä. Galaksi 2 on $45\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $2840\\,\\text{km/s}$. Galaksi 4 on $110\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $7560\\,\\text{km/s}$. Galaksi 8 on $275\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä suoraa, joka kulkee origon kautta."
+          "feedback": "Oikein. Mallissa käy juuri näin. Galaksi 2 on $45\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $2840\\,\\text{km/s}$. Galaksi 4 on $110\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $7560\\,\\text{km/s}$. Galaksi 8 on $275\\,\\text{Mpc}$:n päässä ja loittonee nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä suoraa, joka kulkee origon kautta."
         },
         {
           "text": "Kaikilla galakseilla on suunnilleen sama punasiirtymä, koska ne loittonevat yhtä nopeasti.",
           "figure": "fy8-16/opt-vaakasuora",
-          "feedback": "Mallin arvot osoittavat, että tämä ei pidä paikkaansa. Galaksin 1 punasiirtymä on $0{,}0060$ ja galaksin 8 punasiirtymä $0{,}0635$, eli yli kymmenkertainen. Kaukaisempi galaksi loittonee nopeammin, koska avaruuden laajeneminen kasvattaa suurta etäisyyttä enemmän kuin pientä."
+          "feedback": "Mallissa käy toisin. Galaksin 1 punasiirtymä on $0{,}0060$ ja galaksin 8 punasiirtymä $0{,}0635$, eli yli kymmenkertainen. Kaukaisempi galaksi loittonee nopeammin, koska avaruuden laajeneminen kasvattaa suurta etäisyyttä enemmän kuin pientä."
         },
         {
           "text": "Lähimmillä galakseilla on suurin punasiirtymä, ja kaukaiset galaksit loittonevat hitaammin.",
           "figure": "fy8-16/opt-laskeva",
-          "feedback": "Mallin arvot osoittavat, että tämä ei pidä paikkaansa. Lähin galaksi 1 loittonee nopeudella $1800\\,\\text{km/s}$ ja kaukaisin galaksi 8 nopeudella $19\\,030\\,\\text{km/s}$. Nopeus kasvaa etäisyyden mukana eikä pienene."
+          "feedback": "Mallissa käy toisin. Lähin galaksi 1 loittonee nopeudella $1800\\,\\text{km/s}$ ja kaukaisin galaksi 8 nopeudella $19\\,030\\,\\text{km/s}$. Nopeus kasvaa etäisyyden mukana eikä pienene."
         },
         {
           "text": "Punasiirtymällä ja etäisyydellä ei ole yhteyttä, koska galaksit liikkuvat satunnaisesti.",
           "figure": "fy8-16/opt-hajonta",
-          "feedback": "Mallin arvot osoittavat, että tämä ei pidä paikkaansa. Pisteet nousevat selvästi etäisyyden mukana. Galakseilla on myös omaa liikettä, muutamia satoja kilometrejä sekunnissa. Se hajottaa pisteitä hieman suoran ympärille. Kaukaisilla galakseilla laajeneminen on kuitenkin paljon suurempi."
+          "feedback": "Mallissa käy toisin. Pisteet nousevat selvästi etäisyyden mukana. Galakseilla on myös omaa liikettä, muutamia satoja kilometrejä sekunnissa. Se hajottaa pisteitä hieman suoran ympärille. Kaukaisilla galakseilla laajeneminen on kuitenkin paljon suurempi."
         }
       ]
     },
@@ -201,7 +201,7 @@
         "koe-1"
       ],
       "prompt": "Kirjoita taulukkosi ja kuvaajan perusteella vastaus kolmeen kysymykseen. Miten galaksin nopeus riippuu sen etäisyydestä? Miksi pisteet eivät ole täsmälleen suoralla? Mitä sovittamasi suoran kulmakerroin $H_0$ kertoo maailmankaikkeudesta?",
-      "model": "Mallin arvoissa nopeus kasvaa suoraan verrannollisesti etäisyyteen. Galaksi 2 ($45\\,\\text{Mpc}$) loittonee nopeudella $2840\\,\\text{km/s}$, galaksi 4 ($110\\,\\text{Mpc}$) nopeudella $7560\\,\\text{km/s}$ ja galaksi 8 ($275\\,\\text{Mpc}$) nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä suoraa $v = H_0\\,d$, joka kulkee origon kautta. Suoran kulmakerroin on noin $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Pisteet poikkeavat suorasta muutamia satoja kilometrejä sekunnissa, koska galakseilla on myös omaa liikettä. Kaukaisilla galakseilla oma liike on pieni verrattuna laajenemisnopeuteen. Suoraan verrannollisuus tarkoittaa, että kaikki etäisyydet kasvavat samassa suhteessa eli avaruus laajenee. Syventävä lisähuomio: jos laajenemisnopeus olisi pysynyt samana, kaikki galaksit olisivat olleet samassa paikassa ajan $\\tfrac{1}{H_0} \\approx 14$ miljardia vuotta sitten.",
+      "model": "Mallin arvoissa nopeus kasvaa suoraan verrannollisesti etäisyyteen. Galaksi 2 ($45\\,\\text{Mpc}$) loittonee nopeudella $2840\\,\\text{km/s}$, galaksi 4 ($110\\,\\text{Mpc}$) nopeudella $7560\\,\\text{km/s}$ ja galaksi 8 ($275\\,\\text{Mpc}$) nopeudella $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä suoraa $v = H_0\\,d$, joka kulkee origon kautta. Suoran kulmakerroin on noin $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Pisteet poikkeavat suorasta muutamia satoja kilometrejä sekunnissa, koska galakseilla on myös omaa liikettä. Kaukaisilla galakseilla oma liike on pieni verrattuna laajenemisnopeuteen. Suora verrannollisuus tarkoittaa, että kaikki etäisyydet kasvavat samassa suhteessa eli avaruus laajenee. Syventävä lisähuomio: jos laajenemisnopeus olisi pysynyt samana, kaikki galaksit olisivat olleet samassa paikassa ajan $\\tfrac{1}{H_0} \\approx 14$ miljardia vuotta sitten.",
       "criteria": [
         "Kuvaan mallin arvoilla, että nopeus on suoraan verrannollinen etäisyyteen ja pisteet ovat lähellä suoraa, joka kulkee origon kautta.",
         "Selitän pisteiden hajonnan galaksien omalla liikkeellä.",
@@ -349,7 +349,7 @@
         }
       ],
       "practice": "Harjoittele tason 1 tehtävissä, joissa käytetään Hubblen ja Lemaîtren lakia.",
-      "solution": "**Annettu:** kuvaaja galaksien nopeudesta $v$ etäisyyden $d$ funktiona ja pisteisiin sovitettu suora, joka kulkee origon kautta\n\n**Kysytty:** Hubblen vakio $H_0$ yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$\n\n**Periaate:** Hubblen ja Lemaîtren lain $v = H_0\\,d$ mukaan Hubblen vakio on $(d, v)$-kuvaajan suoran kulmakerroin. Suora kulkee origon kautta. Galaksien oma liike hajottaa pisteitä. Siksi kulmakerroin luetaan sovitetulta suoralta eikä yksittäisestä pisteestä.\n\n**Kuvaajan lukeminen:** Suora kulkee origon ja ruudukon pisteen $d = 250\\,\\text{Mpc}$, $v = 18\\,000\\,\\text{km/s}$ kautta. Origossa $v = 0$, joten kulmakerroin on näiden lukemien suhde.\n\n**Kaava:** $v = H_0\\,d$, joten $H_0 = \\dfrac{v}{d}$\n\n**Muunnokset:** Niitä ei tarvita. Nopeus on kilometreinä sekunnissa ja etäisyys megaparsekeina, kuten kysytyssä yksikössä.\n\n**Sijoitus:** $H_0 = \\dfrac{18\\,000\\,\\text{km/s}}{250\\,\\text{Mpc}} = 72\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$\n\n**Vastaus:** $72\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea vain niin tarkasti.\n\n**Järkevyys:** Suoran toinen piste, $d = 125\\,\\text{Mpc}$ ja $v = 9000\\,\\text{km/s}$, antaa saman kulmakertoimen. Arvo on lähellä tunnettua arvoa $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Sitä vastaava ikäarvio $\\tfrac{1}{H_0}$ on noin $13{,}6$ miljardia vuotta."
+      "solution": "**Annettu:** kuvaaja galaksien nopeudesta $v$ etäisyyden $d$ funktiona ja pisteisiin sovitettu suora, joka kulkee origon kautta\n\n**Kysytty:** Hubblen vakio $H_0$ yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$\n\n**Periaate:** Hubblen ja Lemaîtren lain $v = H_0\\,d$ mukaan Hubblen vakio on $(d, v)$-kuvaajan suoran kulmakerroin. Suora kulkee origon kautta. Galaksien oma liike hajottaa pisteitä. Siksi kulmakerroin luetaan sovitetulta suoralta eikä yksittäisestä pisteestä.\n\n**Kuvaajan lukeminen:** Suora kulkee origon ja ruudukon pisteen $d = 250\\,\\text{Mpc}$, $v = 18\\,000\\,\\text{km/s}$ kautta. Origossa $v = 0$, joten kulmakerroin on näiden lukemien suhde.\n\n**Kaava:** $v = H_0\\,d$, joten $H_0 = \\dfrac{v}{d}$\n\n**Muunnokset:** Niitä ei tarvita. Nopeus on kilometreinä sekunnissa ja etäisyys megaparsekeina, kuten kysytyssä yksikössä.\n\n**Sijoitus:** $H_0 = \\dfrac{18\\,000\\,\\text{km/s}}{250\\,\\text{Mpc}} = 72{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$\n\n**Vastaus:** $72{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Vastauksessa on kolme merkitsevää numeroa, koska suora kulkee ruudukon pisteen $(250\\,\\text{Mpc};\\ 18\\,000\\,\\text{km/s})$ kautta.\n\n**Järkevyys:** Suoran toinen piste, $d = 125\\,\\text{Mpc}$ ja $v = 9000\\,\\text{km/s}$, antaa saman kulmakertoimen. Arvo on lähellä tunnettua arvoa $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Sitä vastaava ikäarvio $\\tfrac{1}{H_0}$ on noin $13{,}6$ miljardia vuotta."
     },
     {
       "id": "tarkistus-3",

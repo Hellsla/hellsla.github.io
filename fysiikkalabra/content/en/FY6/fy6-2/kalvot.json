@@ -139,7 +139,7 @@
      "f": false
     },
     {
-     "p": "The lamp **goes out**: almost all the current goes through the low-resistance meter and bypasses the lamp. This is a **short circuit**.",
+     "p": "The lamp **goes out**: the current goes through the low-resistance meter and bypasses the lamp, and the voltage of the lamp drops to almost zero. This is a **short circuit**.",
      "f": "v"
     }
    ],
@@ -362,7 +362,7 @@
      "p": "Range $2\\,\\text{V}$: the error limit is about **a third**."
     },
     {
-     "answer": "$1.50\\,\\text{V} \\pm {n:ex-d20-r:1}\\,\\text{V}$ and $1.500\\,\\text{V} \\pm {n:ex-d2-r:2}\\,\\text{V}$; choose $2\\,\\text{V}$"
+     "answer": "$1.50\\,\\text{V} \\pm 0.03\\,\\text{V}$ and $1.500\\,\\text{V} \\pm 0.010\\,\\text{V}$; choose $2\\,\\text{V}$"
     }
    ],
    "right": [
@@ -372,7 +372,7 @@
      "f": "kuva"
     }
    ],
-   "notes": "The relative error limits from the rounded values are {n:ex-rel20-r:1} % and {n:ex-rel2-r:2} %. The percentage part is {n:ex-check:2} V on both; the difference comes from the share of the digits."
+   "notes": "The relative error limits from the unrounded error limits are {n:ex-rel20:2} % and {n:ex-rel2:2} %. The percentage part is {n:ex-check:2} V on both; the difference comes from the share of the digits."
   },
   {
    "type": "pohdi",

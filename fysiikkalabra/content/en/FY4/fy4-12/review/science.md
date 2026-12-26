@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e5052d2a750a67aa
+CONTENT-HASH: 8c6a4a3aa32895c5
 
 ## Blocking
 
 ## Polish
-- lesson.md:214 and inquiry.json:3 (`contribution`) — "When the one behind starts slower, the lead is greatest…" lacks the summary's "and eventually becomes faster" (C, the context supplies it) — repeat the condition.
-- lesson.md:374 — "A meeting can be seen only in the (t,x) graph" is stricter than the theory, which finds the overtaking from equal areas in the (t,v) graph — e.g. "An intersection is a meeting only in the (t,x) graph".
-- inquiry.json (`simulaatio.howto`) — names the slider "Time t"; the simulation shows "Moment t" — use the same label.
-- assets/sims/fy4/fy4-12/sim.js:168 — the comment about the cyclist stands above `busShape` — move it to `cycleShape`.
+- inquiry.json:629 — the usage text names the *Time $t$* slider, but the simulation's own label reads "Moment $t$" — use the same word in both.
+- inquiry.json:698 — "at least three different moments, for example" is followed by four moments (0, 3.0, 8.0 and 12 s) — say "for example" of all four without the count, or drop one.
 
 ## Checked
-- Simulation diff: only the arrows changed; lengths are now 3.6 px per m/s and 19 px per m/s², proportional to the value (the old constant offset is gone), so they agree with "the length of the arrow tells the magnitude". `pos`, `vel`, `meetings`, `simState` and the adapter are unchanged.
-- This language's preview driven at 1280 px: case 1 meets at 10 s, 50 m; case 2 at 5 s, 35 m; case 3 gap 16, 25, 0 m at 0, 3, 8 s, meeting at 64 m with 16 and 6 m/s; case 4 no meeting; case 5 gap −5, 1, 1, −1.5 m at 0, 2, 6, 7 s with 0, 1, 1, 2 meetings.
-- Recomputed with own formulas: 12 s, 36 m; 6.0 s, 36 m; 8.0 s and −2.0 s, 64 m; 10 s, 50 m; −10 s; 1.55 and 6.45 s; 8.0 s, 24 m/s; check-2 6.0 s; the mistake values.
-- Read in full: lesson text, inquiry.json, exit ticket, lesson-answers.py, sim.js. Figures judged from labels and descriptions, not looked at as pictures.
-- Worked example symbolic first; straight line and constant acceleration stated; "higher line = larger position" as the guardrail asks.
-- Each choice has one correct option and right feedback; the experiments lock the case and vary only t.
-- Hash the same at the start and the end.
-- Screen captures seen: case 3 at 8 s at 1280 px; markers, ring, arrows and readout agree.
+- All meetings recomputed from the task data with an independent script: 12 s / 36 m, 6.0 s / 36 m, 8.0 s / 64 m (other root −2.0 s), 10 s / 50 m, −10 s, 1.55 s and 6.45 s, 8.0 s / 96 m / 24 m/s, 6.0 s / 12 m; all agree with the text.
+- Lead in the 16 m case: 16 m, greatest 25 m at 3.0 s, 0 at 8.0 s; same-place case 9 m; theory, feedback and model answers agree.
+- Conditions stated: straight line, constant acceleration, a root counts only while both position functions apply, "ahead" tied to the direction of motion, greatest lead tied to the one behind starting slower.
+- Worked example: symbolic first, right root, units under the root, a real check with the other position function.
+- Choice items: exactly one correct option each, distractors wrong, feedback physics right; numeric mistakes 40, 10, 6.0, 64, 12, 96, 8, 15, 30, 10 have the stated causes.
+- Experiments: case locked, only t varied, simState gives the measured keys; runner and bus gap −5.0, 1.0, 1.0, −1.5 m at 0, 2, 6, 7 s.
+- Simulation run at 1280 and 390 px: positions, velocities and gap right in cases 1–5; the meeting count follows the shown moment (case 5: 2 at 7 s, back to 1 at 2 s); arrows proportional; limits stated in the model box.
+- Simulation test diff: the latest change adds an assertion for the count; none loosened in it.
+- Figures 2–10 to scale: intersections, areas ±9 m, four lead curves and the non-meeting lines match their data.
+- Exit ticket and summary agree with the theory.

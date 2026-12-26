@@ -57,23 +57,23 @@
         {
           "text": "It decreases steadily with the angle, and at $90^\\circ$ no light passes through.",
           "figure": "fy7-15/opt-kierto-linear",
-          "feedback": "The values of the model refute this: if it decreased steadily, at $30^\\circ$ two thirds would remain, that is $33.3\\,\\%$ of the light of the lamp, but the model gives $37.5\\,\\%$. The intensity first decreases slowly and only then quickly: at $60^\\circ$ $12.5\\,\\%$ remains."
+          "feedback": "In the model, something different happens: if it decreased steadily, at $30^\\circ$ the analyser would let through two thirds of the light that came through the first film, that is $33.3\\,\\%$ of the light of the lamp, but the model gives $37.5\\,\\%$. The intensity first decreases slowly and only then quickly: at $60^\\circ$ $12.5\\,\\%$ remains."
         },
         {
           "text": "It decreases slowly at first, then faster, and finally more slowly again, and at $90^\\circ$ no light passes through.",
           "figure": "fy7-15/opt-kierto-cos2",
           "correct": true,
-          "feedback": "The values of the model support this: of the light of the lamp $50.0\\,\\%$ passes through at $0^\\circ$, $46.7\\,\\%$ at $15^\\circ$, $37.5\\,\\%$ at $30^\\circ$, $12.5\\,\\%$ at $60^\\circ$ and $0\\,\\%$ at $90^\\circ$. No light passes through crossed films."
+          "feedback": "This is exactly what happens in the model: of the light of the lamp $50.0\\,\\%$ passes through at $0^\\circ$, $46.7\\,\\%$ at $15^\\circ$, $37.5\\,\\%$ at $30^\\circ$, $12.5\\,\\%$ at $60^\\circ$ and $0\\,\\%$ at $90^\\circ$. No light passes through crossed films."
         },
         {
           "text": "It does not change, because the light that passed through the first film also passes through the second.",
           "figure": "fy7-15/opt-kierto-const",
-          "feedback": "The values of the model refute this: at $60^\\circ$ only $12.5\\,\\%$ passes through, and at $90^\\circ$ nothing. After the first film the light is polarised, so the position of the second film matters."
+          "feedback": "In the model, something different happens: at $60^\\circ$ only $12.5\\,\\%$ passes through, and at $90^\\circ$ nothing. After the first film the light is polarised, so the position of the second film matters."
         },
         {
           "text": "It drops to a half as soon as the film is turned, and then stays the same.",
           "figure": "fy7-15/opt-kierto-step",
-          "feedback": "The values of the model refute this: the intensity changes continuously with the angle, from $37.5\\,\\%$ at $30^\\circ$ to zero at $90^\\circ$. The halving happens only in the first film, where unpolarised light arrives."
+          "feedback": "In the model, something different happens: the intensity changes continuously with the angle, from $37.5\\,\\%$ at $30^\\circ$ to zero at $90^\\circ$. The halving happens only in the first film, where unpolarised light arrives."
         }
       ]
     },
@@ -92,11 +92,11 @@
         {
           "text": "About half, whatever position the film is turned to.",
           "correct": true,
-          "feedback": "The values of the model support this: after the first film the intensity is $I_1 = 50.0\\,\\%$ on every row. In unpolarised light all directions of oscillation are equally common, so on average half falls on the transmission axis of the film. You can try in the simulation that turning $\\text{P}_1$ does not change the reading $I_1$."
+          "feedback": "This is exactly what happens in the model: after the first film the intensity is $I_1 = 50.0\\,\\%$ on every row. In unpolarised light all directions of oscillation are equally common, so on average half falls on the transmission axis of the film. You can try in the simulation that turning $\\text{P}_1$ does not change the reading $I_1$."
         },
         {
           "text": "Almost all of it, because the film is transparent plastic.",
-          "feedback": "The values of the model refute this: after the first film the intensity is only $I_1 = 50.0\\,\\%$. The film absorbs the oscillation perpendicular to the transmission axis, and in unpolarised light half of the intensity falls on that direction."
+          "feedback": "In the model, something different happens: after the first film the intensity is only $I_1 = 50.0\\,\\%$. The film absorbs the oscillation perpendicular to the transmission axis, and in unpolarised light half of the intensity falls on that direction."
         },
         {
           "text": "Half when the transmission axis of the film is vertical, but less in other positions.",
@@ -104,7 +104,7 @@
         },
         {
           "text": "Hardly any, because the light of a lamp has no light that oscillates in one direction.",
-          "feedback": "The values of the model refute this: after the first film the intensity is $I_1 = 50.0\\,\\%$. Every oscillation has a component along the transmission axis of the film, and that component passes through, so on average half of the light passes through."
+          "feedback": "In the model, something different happens: after the first film the intensity is $I_1 = 50.0\\,\\%$. Every oscillation has a component along the transmission axis of the film, and that component passes through, so on average half of the light passes through."
         }
       ]
     },
@@ -122,16 +122,16 @@
       "choices": [
         {
           "text": "Still dark, because an extra film can only absorb more light.",
-          "feedback": "The values of the model refute this: when the middle film is at $45^\\circ$, $12.5\\,\\%$ of the light of the lamp passes through. After the middle film the light is polarised at an angle of $45^\\circ$, so it has a component along the transmission axis of the last film."
+          "feedback": "In the model, something different happens: when the middle film is at $45^\\circ$, $12.5\\,\\%$ of the light of the lamp passes through. After the middle film the light is polarised at an angle of $45^\\circ$, so it has a component along the transmission axis of the last film."
         },
         {
           "text": "A little light: about an eighth of the light of the lamp passes through.",
           "correct": true,
-          "feedback": "The values of the model support this: when the middle film is at $45^\\circ$, $12.5\\,\\%$ of the light of the lamp, that is, an eighth, passes through. After the middle film the light is polarised at an angle of $45^\\circ$, so it has a component along the transmission axis of the last film. When the middle film is parallel to one of the outer ones, the screen is dark again."
+          "feedback": "This is exactly what happens in the model: when the middle film is at $45^\\circ$, $12.5\\,\\%$ of the light of the lamp, that is, an eighth, passes through. After the middle film the light is polarised at an angle of $45^\\circ$, so it has a component along the transmission axis of the last film. When the middle film is parallel to one of the outer ones, the screen is dark again."
         },
         {
           "text": "As much light as after the first film, because $45^\\circ$ is halfway between the films.",
-          "feedback": "The values of the model refute this: $12.5\\,\\%$ of the light of the lamp passes through, whereas after the first film there is $50.0\\,\\%$. Each film whose transmission axis is at an angle of $45^\\circ$ to the polarisation of the incoming light lets through only half of what it receives."
+          "feedback": "In the model, something different happens: $12.5\\,\\%$ of the light of the lamp passes through, whereas after the first film there is $50.0\\,\\%$. Each film whose transmission axis is at an angle of $45^\\circ$ to the polarisation of the incoming light lets through only half of what it receives."
         }
       ]
     },
@@ -140,7 +140,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "The light of a lamp passes through two or three polarisers to a screen. Turn the films and follow how the direction of oscillation of the electric field and the intensity of the transmitted light change.",
-      "howto": "Choose whether there are two or three polarisers, and set the transmission axis of each with a slider. The angles $\\theta_1$, $\\theta_2$ and $\\theta_3$ are measured from the vertical. In the picture the polarisers are seen obliquely from the side: the hatching of the film and the dark line show the transmission axis. The brown wave is the electric field of the light, and its width shows the amplitude of the electric field. At the bottom, circles show the direction of oscillation seen along the ray after each stage, and below them is the intensity as a percentage of the intensity $I_0$ of the light of the lamp. The middle one, $\\text{P}_2$, has an effect only when there are three polarisers.",
+      "howto": "Choose whether there are two or three polarisers, and set the transmission axis of each with a slider. The angles $\\theta_1$, $\\theta_2$ and $\\theta_3$ are measured from the vertical. In the picture the polarisers are seen obliquely from the side: the hatching of the film and the dark line show the transmission axis. The brown wave is the electric field of the light, and its width shows the amplitude of the electric field. Horizontal ($90^\\circ$) oscillation is seen from the side as a line; read the amplitude from the circles at the bottom. At the bottom, circles show the direction of oscillation seen along the ray after each stage, and below them is the intensity as a percentage of the intensity $I_0$ of the light of the lamp. The middle one, $\\text{P}_2$, has an effect only when there are three polarisers.",
       "model": "The light of the lamp is unpolarised. The polarisers are ideal: they let through all oscillation along the transmission axis and absorb all oscillation perpendicular to it. A real film lets through slightly less. The picture is not to scale, and the wavelength of the light has been drawn much larger than in reality. The brightness of the light spot on the screen is only an illustration. The readings are values calculated by the model, not measurements.",
       "calc": "The first polariser lets through half of the intensity of the unpolarised light:\n\n$$I_1 = \\tfrac{1}{2} I_0$$\n\nEach following polariser obeys Malus's law $I = I_\\text{prev} \\cos^2\\theta$, where $I_\\text{prev}$ is the intensity of the previous stage and $\\theta$ is the angle between the transmission axes of the previous and the present polariser. With three polarisers $I_2 = I_1 \\cos^2(\\theta_2 - \\theta_1)$ and $I_3 = I_2 \\cos^2(\\theta_3 - \\theta_2)$; with two, $I_3 = I_1 \\cos^2(\\theta_3 - \\theta_1)$. The amplitude of the electric field is drawn proportional to the square root of the intensity, because the intensity is proportional to the square of the amplitude."
     },
@@ -528,7 +528,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Concept: what polarisation tells us",
-      "prompt": "Light can be polarised, but sound cannot. What does this difference tell us about waves?",
+      "prompt": "Light can be polarised, but sound in air cannot. What does this difference tell us about waves?",
       "choices": [
         {
           "text": "Light is a transverse wave, sound a longitudinal wave.",

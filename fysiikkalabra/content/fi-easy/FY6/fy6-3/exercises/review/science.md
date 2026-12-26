@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 35c6cf87d1133eca
+CONTENT-HASH: 09b5a7a6e1d5f13d
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta only, in its context. Content hash the same at the start and at the end.
-- The added graph reading is right: U on the vertical and I on the horizontal axis, so the slope of the line through the origin is U : I = R.
+- Delta review: the diff and the tasks it touches read; hash the same at the start and the end.
+- Changed exercise numbers recomputed with my own formulas; they agree with solutions.md and answers.py.
+- Mistake values are the results of the errors their feedback names.
+- Answers, tolerances, units and mistake values compared by script in fi, fi-easy and en: identical.
+- answers.py run; answers of tasks outside the diff were printed, not recomputed.

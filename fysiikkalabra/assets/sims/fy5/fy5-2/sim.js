@@ -129,8 +129,9 @@ new p5((p) => {
       p.stroke(255, 240, 204, 170); p.strokeWeight(1 * U); p.line(bx - bw / 2 + 3, yb - TH - bh + 2 * U, bx + bw / 2 - 3, yb - TH - bh + 2 * U);
     }
     p.pop();
-    // the plumb line through the common centre of mass, down to the floor
-    if (!M.tip) {
+    // the plumb line through the common centre of mass, down to the floor (also when the plank tips: the red dot is what
+    // the instructions tell the student to look for)
+    {
       const xp = X(M.xpp), top = narrow ? fh * 2.6 : fh * 2.2;
       p.stroke(...INKC); p.strokeWeight(1.5 * U); p.drawingContext.setLineDash([5 * U, 4 * U]); p.line(xp, top + fh * 0.5, xp, FLOOR); p.drawingContext.setLineDash([]);
       p.noStroke(); p.fill(...(M.xpp >= M.x1 && M.xpp <= M.x2 ? GOODC : HOTC)); p.circle(xp, FLOOR, 8 * U);

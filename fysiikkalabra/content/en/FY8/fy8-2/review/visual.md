@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 1edd099a53c0411d
+CONTENT-HASH: ed88a53df688fa17
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] figure 8 (fluorescence) — for science: the arrows are still labelled "heat", while the edited text now says the energy goes in small steps to the vibrations of the molecule — relabel to match, if the teacher approves a figure change.
+- [Minor] lesson.md, "Continuous spectrum and line spectrum": after the parenthesis about molecules, "Its spectrum is a line spectrum" seems to refer to the molecular gas. Move "(the spectrum of a gas of molecules can also have broader bands)" after the sentence that ends "on a dark background."
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built en page (details and choices opened; scratchpad snip-les2-en); no KaTeX errors, page width 390.
-- fig-6, fig-7, fig-8, fig-9 captures at 390 px; translated aria-labels read.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: contact-1, stage-selita-390-1 and -6, open-ennusta-1280-1; nine-flame alt text, new feedback and howto wording read from the diff.

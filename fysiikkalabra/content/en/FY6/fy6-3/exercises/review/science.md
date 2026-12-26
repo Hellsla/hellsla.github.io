@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3b0b7b2a326db955
+CONTENT-HASH: 0e95ce067bb18cf7
 
 ## Blocking
 None.
@@ -8,4 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta, L1-06: the Principle is now whole (proportionality, constant ratio U : I, slope = resistance) and the step Reading the graph follows it, as in Finnish; the physics is right and no number changed.
+- Delta review: the diff and the tasks it touches read; hash the same at the start and the end.
+- Changed exercise numbers recomputed with my own formulas; they agree with solutions.md and answers.py.
+- Mistake values are the results of the errors their feedback names.
+- Answers, tolerances, units and mistake values compared by script in fi, fi-easy and en: identical.
+- answers.py run; answers of tasks outside the diff were printed, not recomputed.

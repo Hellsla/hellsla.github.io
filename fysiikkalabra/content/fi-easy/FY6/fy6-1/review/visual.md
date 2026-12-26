@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 99415e4faacf118e
+CONTENT-HASH: 9c31ca8a32fa3a56
 
 ## Blocking
 - None.
 
 ## Polish
-- None.
+- [Minor] inquiry.json Johtopäätös — two sentences in a row start “Kerro myös” — write the new one as “Kerro lisäksi, ovatko luvut mallin arvoja vai mittaustuloksia.”
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px captures from preview/fi-easy (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed "Pysähdy" box with its answer and worked-example step 5.
-- No simulation capture reopened: the sim.js change adds only a state field.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff; fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Esimerkki 3 with the 12000 feedback, hints and solution open.

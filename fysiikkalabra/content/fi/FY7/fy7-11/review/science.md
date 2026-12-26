@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 654d5b6aaf98c946
+CONTENT-HASH: 9ef1e9a5e42c4007
 
 ## Blocking
 
 ## Polish
+- lesson.md:75 — "koko kaari jää horisontin alapuolelle" holds for the primary bow only; the context is the primary bow, but "koko pääkaari" would be exact.
+- inquiry.json:104 — the flint fit uses 486–656 nm, so its violet index is extrapolated: 1,6499, while SCHOTT F2 gives 1,6506 (difference 3,9° against 4,0°) — fit through 405 nm as for the other materials, or say the flint violet value is approximate.
 
 ## Checked
-- Scope: the two changed sentences of inquiry.json, judged in their context.
-- Prediction feedback: the light returns towards the sun at about $42^\circ$ to the direction it came from. Right: the total turning is about $138^\circ$ and $180^\circ - 138^\circ = 42^\circ$. The old "kääntyneenä noin $42^\circ$" was wrong; this closes my earlier polish item.
-- Conclusion model answer: "kun $n\sin\alpha_3$ lähestyy ykköstä" is the right condition for $\alpha_4 \to 90^\circ$, and it needs no idea from a later chapter.
-- Recomputed for $\alpha_1 = 50^\circ$: $n\sin\alpha_3$ (violet) is $0{,}764$ at $A = 60^\circ$ and $0{,}983$ at $A = 70^\circ$, so the steep growth is explained rightly.
-- Differences recomputed: $0{,}53^\circ$, $1{,}40^\circ$ and $4{,}45^\circ$ ($4{,}446^\circ$, given as $4{,}4^\circ$); deviations $39{,}8^\circ$ and $38{,}4^\circ$ at $60^\circ$.
+- Last round's Blocking item is fixed: the exit ticket's question and answer now say "pääsateenkaari".
+- N-BK7 table and graph points recomputed from the published dispersion formula: all agree.
+- Worked example 34,88°, 34,47°, 0,41°; crown glass 198 000 and 196 000 km/s.
+- Rainbow by scanning the angle of incidence: primary 42,30° (at 59,5°) and 40,63°, secondary 50,5° and 53,5°.
+- Koe 1 differences 0,53; 0,70; 0,94; 1,40; 4,45°; Koe 2: 40,0°, smallest 38,4° near 49°, 50,3°; each varies one parameter.
+- Simulation run in the browser at 7 settings with all three materials: deviations, 3,92° for flint, 0,85° for water and total reflection agree with my formulas.
+- Pool 25,4 mm (mistakes 0,0254; 11,2; 3464); speed difference 1946 km/s and its mistakes.
+- Figures viewed: ray order in prism and drop, prism angles, observer's parallel sunlight and missed colours, reversed secondary bow.
+- One correct option in each choice task; mechanism of dispersion and prism equations with their condition right.
 - Hash the same at the start and the end.

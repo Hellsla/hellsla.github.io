@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a6112170d6291997
+CONTENT-HASH: dd5754066f9271de
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: L2-03, its key, tolerance and answers.py line.
-- U = √(0,25 W · 1000 Ω) = 15,81 V. A largest permitted voltage is rounded down: 15 V gives 0,225 W, 16 V would give 0,256 W, over the limit.
-- Accepted range 14,94–15,86 V: takes 15 and 15,8, rejects 16.
-- The key 15,4 is only the middle of that range; the solution gives 15,8 V and 15 V. answers.py gives the same 15,4.
-- Content hash the same at the start and the end.
+- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
+- Voltage as energy converted for each coulomb that passes: right.
+- L3-05: 230 V : 28,85 Ω = 7,972 A, 152,5 W, 1681 W, 1834 W: agree with the four-figure current.
+- 172 % ≈ 170 %: the voltages (3,0 and 6,0 V) are the limiting data, as now said.
+- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).

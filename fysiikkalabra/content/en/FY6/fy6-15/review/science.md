@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5db94fac4923e6ad
+CONTENT-HASH: f740dec34e9c48d5
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: 1800 W : 230 V = 7.8 A; circuit cable is the term of the formula section too.
+batch delta review: 4500 W : 200 V = 22.5 A is exact; device currents 9.6 + 4.3 + 5.7 = 19.6 A agree with the worked example; the divisor argument is right.

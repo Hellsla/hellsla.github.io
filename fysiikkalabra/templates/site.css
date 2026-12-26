@@ -1020,7 +1020,7 @@ textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border
 @media (max-width:30rem){.exp-controls button{padding:0 .8rem}.exp-controls{gap:.4rem}}
 .exp-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.7rem 0 .9rem}
 /* five buttons with the CSV export (52.1): one row on a 360 px phone too (teacher 2026-11-13); only the experiments that export are tighter */
-@media (max-width:30rem){.experiment[data-export] .exp-controls,.experiment[data-export] .exp-icons{gap:.25rem}.experiment[data-export] .exp-controls button:not(.exp-icon){padding:0 .35rem}}
+@media (max-width:30rem){.experiment .exp-controls,.experiment .exp-icons{gap:.25rem}.experiment .exp-controls button:not(.exp-icon){padding:0 .35rem}}
 .exp-controls .exp-reset,.exp-controls .exp-copy,.exp-controls .exp-export,.choice-actions .copy-notes{background:var(--surface);color:var(--accent-deep)}
 .exp-controls .exp-reset:hover:not(:disabled),.exp-controls .exp-copy:hover:not(:disabled),.exp-controls .exp-export:hover:not(:disabled){background:var(--accent-soft);color:var(--accent-deep)}
 .exp-export-status{align-self:center;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}
@@ -1473,6 +1473,7 @@ article .zoom-btn svg,article .sim-expand svg,.sim-expand svg{flex:none;width:20
 .zoom-btn:focus-visible,.zoom-close:focus-visible,.sim-expand:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (hover:none){.zoom-btn{opacity:0;pointer-events:none}}   /* a phone: the figure itself is the target, no icon over its labels */
 html.zoom-open,html.sim-open{overflow:hidden}
+html.sim-open :is(.lab-side,.kr-sim){position:static}   /* a sticky column would keep the fixed layer (no Fullscreen API: a direct ?demo link, an iPad) under the page's own text and stage bar (111.5) */
 dialog.zoom-dlg{box-sizing:border-box;width:fit-content;max-width:min(96vw,1240px);max-height:96vh;margin:auto;padding:.6rem .8rem .8rem;border:0;border-radius:14px;background:var(--surface);color:var(--ink);box-shadow:0 18px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden}
 dialog.zoom-dlg:not([open]){display:none}
 dialog.zoom-dlg::backdrop{background:rgba(14,17,22,.78)}
@@ -1503,6 +1504,20 @@ dialog.zoom-dlg::backdrop{background:rgba(14,17,22,.78)}
   #sim.sim-expanded #sim-root>:not(.sim-canvas){grid-column:2}
   #sim.sim-expanded #sim-root .controls>label{flex-basis:100%}
 }
+/* demo mode of the enlarged simulation (work queue 111.5, sim-embed.js): the bar shows only there */
+.sim-demo-bar{display:none}
+#sim.sim-expanded>.sim-demo-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:0 0 .5rem}
+.simpage #sim>.sim-demo-bar{display:none}   /* a slide's simulation frame: no demo mode bar, the frame has no room for it */
+.sim-demo-bar button{min-height:40px;padding:.4rem 1rem;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep);background:var(--surface);border:1px solid var(--accent-deep);border-radius:999px;cursor:pointer}
+.sim-demo-bar button[aria-pressed="true"]{color:var(--surface);background:var(--accent-deep)}
+.sim-demo-bar button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sim-demo-keys{margin:0;font-size:var(--fs-small);color:var(--ink-2)}
+#sim:not(.sim-demo)>.sim-demo-bar>:is(.sim-demo-hide,.sim-demo-keys){display:none}
+@media (pointer:coarse){#sim>.sim-demo-bar>.sim-demo-keys{display:none}}   /* no keyboard: no key help */
+#sim.sim-expanded.sim-demo{--fs-ui:clamp(1rem,.5rem + .9vw,1.9rem);--fs-small:clamp(.9375rem,.45rem + .75vw,1.6rem)}
+#sim.sim-expanded.sim-demo #sim-root .readout{font-size:clamp(1.15rem,.6rem + 1.2vw,2.4rem);line-height:1.45}
+#sim.sim-demo.sim-hide #sim-root .readout,#sim.sim-demo.sim-hide .sim-tex.sim-tex-value{visibility:hidden}
+@media (min-width:62rem){#sim.sim-expanded.sim-demo #sim-root:has(>.sim-canvas){grid-template-columns:minmax(0,1fr) clamp(22rem,28vw,42rem)}}
 @media print{.zoom-btn,.sim-expand,dialog.zoom-dlg{display:none!important}}
 /* Animated figures (work queue 8f, pilot fy3-8; figlib Fig(anim=True), vibrate()). The drawing is the still; a group
    .fa-vib moves only while lesson.js part 7b has marked its figure .is-playing: on screen, not paused with the button
@@ -2963,6 +2978,10 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .study-sec>.study-more{max-width:var(--measure)}   /* a line of links is a paragraph too: never wider than the reading column (nain-opiskelet, check_layout line length, 2026-11-28) */
 
 /* Simulaatiogalleria (work queue 17f PR 2; pictures 86.7): simulaatiot.html, chapter tiles with the simulation's 3:2 preview above the text */
+/* the gallery's filter (work queue 111.5): the investigation bank's form; its selects side by side only from 30rem */
+.sim-page .bank-filter{grid-template-columns:minmax(0,1fr)}
+@media (min-width:30rem){.sim-page .bank-filter{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sim-page li.ch-card.bank-item[hidden]{display:none}
 .sim-page ol.lessons li.ch-card.live>.ch-box{grid-template-columns:minmax(0,1fr);grid-template-areas:"img" "num" "title";grid-template-rows:auto auto 1fr;padding:0 0 .9rem;overflow:hidden}
 .sim-page ol.lessons li.ch-card.live>.ch-box>*{margin-inline:0}
 .sim-page ol.lessons li.ch-card.live>.ch-box>*:not(.ch-img){margin-inline:1rem}
@@ -3262,6 +3281,32 @@ body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:check
 .coach-ladder{margin:.4rem 0 0}
 .coach-pathsum{margin:0 0 .8rem;font-weight:600}
 .coach-pathtoday{margin:1.1rem 0 .3rem;font:700 var(--fs-ui) var(--sans)}
+/* work queue 110: "Kolme tärkeintä ensin" in place of the one card; the other ways to practise become one row of links under it */
+.coach-one-card .coach-focus-h{margin:0 0 .3rem;font:700 1.25rem/1.3 var(--sans)}
+.coach-focus-goal{margin:0 0 .5rem;font-size:var(--fs-ui);color:var(--ink-2)}
+.coach-focus .coach-focus-rows,.coach-focus .coach-focus-tasks{list-style:none;margin:0;padding:0}
+.coach-focus .coach-focus-rows>li{margin:0;padding:.45rem 0;border-top:1px solid var(--line)}
+.coach-focus details{margin:0;padding:0;border:0;background:none}
+.coach-focus details>summary{display:block;position:relative;margin:0;min-height:44px;padding:0 1.6rem 0 0;list-style:none;cursor:pointer;font-weight:400}
+.coach-focus details>summary::-webkit-details-marker{display:none}
+.coach-focus details>summary::before{content:none}
+.coach-focus details>summary::after{content:"▸";position:absolute;top:0;right:.1rem;color:var(--ink-2)}
+.coach-focus details[open]>summary::after{content:"▾"}
+.coach-focus-name,.coach-focus-why,.coach-focus-meta{display:block}
+.coach-focus-name{font:600 1.06rem/1.35 var(--sans)}
+.coach-focus-why{font-size:var(--fs-ui);line-height:1.4}
+.coach-focus-meta{font-size:var(--fs-ui);color:var(--ink-2)}
+.coach-focus .coach-focus-tasks>li{display:flex;justify-content:space-between;align-items:center;gap:.75rem;margin:0;line-height:1.35}
+.coach-focus-tasks a{display:flex;align-items:center;min-height:44px}
+.coach-focus .coach-focus-tasks .coach-min{align-self:center;margin:0;white-space:nowrap}
+.coach-focus .coach-go{margin:.3rem 0 .7rem}
+.coach-focus-next{margin:0;padding:.6rem 0 0;border-top:1px solid var(--line);font-size:var(--fs-ui);color:var(--ink-2)}
+.coach-one.is-focus~.coach-more{display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:1.4rem;border-top:0}
+.coach-one.is-focus~.coach-more .coach-mini-box{margin:0;padding:0;border:0;background:none}
+.coach-one.is-focus~.coach-more>li{border:0}
+.coach-one.is-focus~.coach-more>li>a::after{content:none}
+.coach-one.is-focus~.coach-more>li>a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:.18em}
+.coach-one.is-focus~.coach-more>li:has(details[open]){flex-basis:100%}
 button.coach-go{border:0;cursor:pointer}
 .coach-pathedit{min-height:44px;padding:0 .4rem;border:0;background:none;color:var(--accent-deep);font:600 var(--fs-ui) var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
 .coach-pathacts{align-items:center}

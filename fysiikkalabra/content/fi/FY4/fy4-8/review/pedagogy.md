@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 474b8670a805cbb3
+CONTENT-HASH: 73c909c685321706
 
 ## Blocking
 None.
@@ -8,7 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta only; unchanged content rests on the previous PASS.
-- No captures opened: text-only change.
-- The simulation intro no longer states left/right positions, so it is true on phone and desktop; it still names the snapshot, measuring posts and energy bars.
-- The how-to reads on from it; no answer disclosed.
+batch delta review: the "Levosta lähteneen" condition and "keskimäärin" in the pred-3 feedback are clear and accurate; the added explain sentence matches the fourth criterion and the model answer; the viewed theory figure reads well.

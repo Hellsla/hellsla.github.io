@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 03f9fbe5d2834594
+CONTENT-HASH: f376700413511986
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals.
-- L3 wave-model task: the collecting area 1.0e-20 m² is now "about a tenth" of an atom's cross-section. Sodium radius 0.186 nm gives 1.09e-19 m², ratio 0.09: right.
-- t = 2.36 eV / (1.0e-6 W/m² · 1.0e-20 m²) = 3.78e7 s = 437.6 d; the answer 440 d is unchanged. The solution makes no other claim about the atom's size.
-- The changed lines say the same as the Finnish ones, with the same numbers.
+- Delta review: "more electrons are released per second" is the exact claim for light of one frequency; the task (L1-06) still has one correct option, and its answer field repeats that option.
+- L1-07 mistake value 3.456·10³³ = 2.29 / 6.626·10⁻³⁴: it comes from leaving the work function in electronvolts, as the new feedback says.
+- Stored numbers compared with answers.py and the Finnish set by script: the same (L2-02 is stored rounded, inside its tolerance).
+- The rest of the set was not read again. Hash the same at the start and the end.

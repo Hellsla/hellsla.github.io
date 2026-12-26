@@ -236,7 +236,7 @@ I &= \frac{P_1 + P_2 + P_3}{U} \\
 
 <!-- vaihe -->
 
-**Reasonableness.** The currents of the devices are $9.6\,\text{A}$, $4.3\,\text{A}$ and $5.7\,\text{A}$, and their sum is the same $19.6\,\text{A}$. The estimate $4500\,\text{W} : 200\,\text{V} \approx 22\,\text{A}$ is slightly larger, because the divisor is smaller. No single device exceeds $16\,\text{A}$ alone; only the common current does.
+**Reasonableness.** The currents of the devices are $9.6\,\text{A}$, $4.3\,\text{A}$ and $5.7\,\text{A}$, and their sum is the same $19.6\,\text{A}$. The estimate $4500\,\text{W} : 200\,\text{V} = 22.5\,\text{A}$ is slightly larger, because the divisor is smaller. No single device exceeds $16\,\text{A}$ alone; only the common current does.
 
 ## Common misconception
 Many people think that a fuse protects a person from electric shock. A fuse protects the cables: its rated current is $10\,\text{A}$ or $16\,\text{A}$, whereas a current of only about $50\,\text{mA}$ through the body can cause ventricular fibrillation of the heart. A fuse does not notice so small a current through a person at all. It protects a person only together with protective earthing: in a frame fault, a large fault current flows along the protective conductor back to the supply, and the fuse cuts it off. The small current through a person is cut off by the residual current device (RCD), which trips at a fault current of about $30\,\text{mA}$.

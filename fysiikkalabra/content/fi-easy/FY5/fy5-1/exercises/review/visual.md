@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 13c2241389cff1b7
+CONTENT-HASH: 6b728bfc12d3e2d8
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta. Captures current for this hash.
-- open-exercises-1280-5/-7 (1-7 text, 1-9 with the approved fy5-1/ex-mutteri drawing), L3-1280-2 (1-18 changed reasonableness sentence) for fi-easy; the drawing is clear.
-- New wrong-answer feedback texts judged from the diff (not in captures).
+- Delta, captures (lesson review/shots, stamped with this exercise hash): open-exercises-L2-1280-3 and -4 (1-14: "vähintään", answer 2,4 · 10² N, the rounding-up reason).
+- open-exercises-L3-1280-1 and -2 (1-18 at 30°: task, chains, Vastaus, Järkevyys). Rows aligned, nothing clipped, Finnish clear.
+- Figure description in figures.json judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

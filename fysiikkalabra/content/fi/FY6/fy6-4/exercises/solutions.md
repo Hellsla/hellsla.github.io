@@ -12,7 +12,7 @@
 **Annettu:** rinnan kytketyt vastukset $R_1 = 40\,\Omega$ ja $R_2 = 60\,\Omega$
 **Kysytty:** kokonaisresistanssi $R$ ohmeina
 **Periaate:** Rinnankytkennässä kummankin vastuksen yli on sama jännite ja haaravirrat summautuvat. Siksi kokonaisresistanssin käänteisluku on haarojen resistanssien käänteislukujen summa.
-**Kaava:** $$\begin{aligned} I &= I_1 + I_2 \\ U &= RI \Rightarrow \dfrac{U}{R} = \dfrac{U}{R_1} + \dfrac{U}{R_2} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
+**Kaava:** $$\begin{aligned} I &= I_1 + I_2 \\ I &= \dfrac{U}{R}, \; I_1 = \dfrac{U}{R_1}, \; I_2 = \dfrac{U}{R_2} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_2} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita, molemmat resistanssit ovat ohmeina.
 **Sijoitus:** $R = \dfrac{40\,\Omega \cdot 60\,\Omega}{40\,\Omega + 60\,\Omega} = \dfrac{2400\,\Omega^2}{100\,\Omega} = 24\,\Omega$
 **Vastaus:** $24\,\Omega$, kaksi merkitsevää numeroa kuten vastusten arvoissa.
@@ -42,7 +42,7 @@
 **Annettu:** kolme rinnan kytkettyä vastusta, kukin $R_1 = 330\,\Omega$
 **Kysytty:** kokonaisresistanssi $R$ ohmeina
 **Periaate:** Rinnankytkennässä jokaisen vastuksen yli on sama jännite ja haaravirrat summautuvat, joten kokonaisresistanssin käänteisluku on haarojen käänteislukujen summa. Kun vastukset ovat yhtä suuret, summa on kolme kertaa yksi käänteisluku.
-**Kaava:** $$\begin{aligned} I &= 3I_1 \\ U &= RI \Rightarrow \dfrac{U}{R} = 3\cdot\dfrac{U}{R_1} \\ \dfrac{1}{R} &= \dfrac{3}{R_1} \\ R &= \dfrac{R_1}{3} \end{aligned}$$
+**Kaava:** $$\begin{aligned} I &= 3I_1 \\ I &= \dfrac{U}{R}, \; I_1 = \dfrac{U}{R_1} \\ \dfrac{U}{R} &= 3\cdot\dfrac{U}{R_1} \\ \dfrac{1}{R} &= \dfrac{3}{R_1} \\ R &= \dfrac{R_1}{3} \end{aligned}$$
 **Muunnokset:** Ei tarvita, resistanssi on ohmeina.
 **Sijoitus:** $R = \dfrac{330\,\Omega}{3} = 110\,\Omega$
 **Vastaus:** $110\,\Omega$, kolme merkitsevää numeroa kuten resistanssissa $330\,\Omega$.
@@ -82,7 +82,7 @@
 **Annettu:** rinnan kytketyt vastukset $R_1 = 2{,}2\,\text{k}\Omega$ ja $R_2 = 3{,}3\,\text{k}\Omega$
 **Kysytty:** kokonaisresistanssi $R$ kilo-ohmeina
 **Periaate:** Rinnankytkennässä kummankin vastuksen yli on sama jännite ja haaravirrat summautuvat, joten kokonaisresistanssin käänteisluku on käänteislukujen summa. Kahdelle vastukselle se voidaan ratkaista valmiiksi.
-**Kaava:** $$\begin{aligned} I &= I_1 + I_2 \\ U &= RI \Rightarrow \dfrac{U}{R} = \dfrac{U}{R_1} + \dfrac{U}{R_2} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
+**Kaava:** $$\begin{aligned} I &= I_1 + I_2 \\ I &= \dfrac{U}{R}, \; I_1 = \dfrac{U}{R_1}, \; I_2 = \dfrac{U}{R_2} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_2} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
 **Muunnokset:** $R_1 = 2{,}2 \cdot 1000\,\Omega = 2200\,\Omega$ ja $R_2 = 3{,}3 \cdot 1000\,\Omega = 3300\,\Omega$. Lopuksi $1\,\text{k}\Omega = 1000\,\Omega$.
 **Sijoitus:** $R = \dfrac{2200\,\Omega \cdot 3300\,\Omega}{2200\,\Omega + 3300\,\Omega} = \dfrac{7\,260\,000\,\Omega^2}{5500\,\Omega} = 1320\,\Omega = 1{,}32\,\text{k}\Omega$
 **Vastaus:** $1{,}3\,\text{k}\Omega$, kaksi merkitsevää numeroa kuten vastusten arvoissa.
@@ -133,7 +133,7 @@
 **Annettu:** rinnan kytketyt vastukset $R_1 = 90\,\Omega$ ja tuntematon $R_x$, kokonaisresistanssi $R = 36\,\Omega$
 **Kysytty:** tuntemattoman vastuksen resistanssi $R_x$
 **Periaate:** Rinnankytkennässä kokonaisresistanssin käänteisluku on haarojen käänteislukujen summa. Kun kokonaisresistanssi ja toinen haara tunnetaan, tuntemattoman haaran käänteisluku saadaan vähennyslaskulla, ja lopuksi se käännetään.
-**Kaava:** $$\begin{aligned} I &= I_1 + I_x \\ U &= RI \Rightarrow \dfrac{U}{R} = \dfrac{U}{R_1} + \dfrac{U}{R_x} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_x} \\ \dfrac{1}{R_x} &= \dfrac{1}{R} - \dfrac{1}{R_1} \end{aligned}$$
+**Kaava:** $$\begin{aligned} I &= I_1 + I_x \\ I &= \dfrac{U}{R}, \; I_1 = \dfrac{U}{R_1}, \; I_x = \dfrac{U}{R_x} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_x} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_x} \\ \dfrac{1}{R_x} &= \dfrac{1}{R} - \dfrac{1}{R_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita, kaikki resistanssit ovat ohmeina.
 **Sijoitus:** $\dfrac{1}{R_x} = \dfrac{1}{36\,\Omega} - \dfrac{1}{90\,\Omega} = \dfrac{5 - 2}{180\,\Omega} = \dfrac{1}{60\,\Omega}$, joten $R_x = 60\,\Omega$
 **Vastaus:** $60\,\Omega$, kaksi merkitsevää numeroa kuten annetuissa arvoissa.
@@ -142,19 +142,17 @@
 ## fy6-4-L2-05
 **Annettu:** taulukosta yksittäiset resistanssit $R_1 = 217\,\Omega$, $R_2 = 328\,\Omega$ ja $R_3 = 468\,\Omega$, mitattu sarjaankytkentä $1009\,\Omega$ ja mitattu rinnankytkentä $101{,}4\,\Omega$; mittarin virheraja $\pm 1{,}5\,\%$ lukemasta
 **Kysytty:** rinnankytkennän laskettu kokonaisresistanssi $R_\text{rinnan}$ ja onko ero mitattuun virherajan sisällä
-**Periaate:** Kytkentöjen kaavat ennustavat kokonaisresistanssin yksittäisistä resistansseista. Sarjaankytkennässä resistanssit summautuvat, rinnankytkennässä käänteisluvut. Laskettua ja mitattua arvoa verrataan niin, että ero suhteutetaan mitattuun arvoon ja verrataan virherajaan.
-**Kuvaajan lukeminen:** Ei kuvaajaa; arvot luetaan taulukosta.
+**Periaate:** Kytkentöjen kaavat ennustavat kokonaisresistanssin yksittäisistä resistansseista. Sarjaankytkennässä resistanssit summautuvat, rinnankytkennässä käänteisluvut. Laskettua ja mitattua arvoa verrataan niin, että ero suhteutetaan mitattuun arvoon ja verrataan virherajaan. Vertailu on suuntaa antava: myös lasketussa arvossa on mittausepävarmuutta, eikä saman mittarin lukemien virheitä voi pitää toisistaan riippumattomina.
 **Kaava:** $$\begin{aligned} U &= U_1 + U_2 + U_3 \\ R_\text{sarja} &= R_1 + R_2 + R_3 \\ I &= I_1 + I_2 + I_3 \\ \dfrac{1}{R_\text{rinnan}} &= \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dfrac{1}{R_3} \end{aligned}$$
 **Muunnokset:** Ei tarvita, kaikki resistanssit ovat ohmeina.
 **Sijoitus:** a) $R_\text{sarja} = 217\,\Omega + 328\,\Omega + 468\,\Omega = 1013\,\Omega$. Ero mitattuun on $1013\,\Omega - 1009\,\Omega = 4\,\Omega$ eli $\dfrac{4\,\Omega}{1009\,\Omega} \approx 0{,}4\,\%$, mikä on pienempi kuin $1{,}5\,\%$. b) $\dfrac{1}{R_\text{rinnan}} = \dfrac{1}{217\,\Omega} + \dfrac{1}{328\,\Omega} + \dfrac{1}{468\,\Omega} = 0{,}009\,794\,\dfrac{1}{\Omega}$, joten $R_\text{rinnan} = 102{,}1\,\Omega$. Ero mitattuun on $102{,}1\,\Omega - 101{,}4\,\Omega = 0{,}7\,\Omega$ eli $\dfrac{0{,}7\,\Omega}{101{,}4\,\Omega} \approx 0{,}7\,\%$.
-**Vastaus:** $102\,\Omega$, kolme merkitsevää numeroa kuten mittaustuloksissa. Sarjaankytkennän ero on noin $0{,}4\,\%$ ja rinnankytkennän noin $0{,}7\,\%$, kumpikin virherajan $1{,}5\,\%$ sisällä, joten mittaus tukee kytkentöjen kaavoja.
+**Vastaus:** $102\,\Omega$, kolme merkitsevää numeroa kuten mittaustuloksissa. Sarjaankytkennän ero on noin $0{,}4\,\%$ ja rinnankytkennän noin $0{,}7\,\%$, kumpikin virherajan $1{,}5\,\%$ sisällä, joten mittaus ei ole ristiriidassa kytkentöjen kaavojen kanssa.
 **Järkevyys:** Laskettu rinnankytkentä on pienempi kuin pienin yksittäinen resistanssi $217\,\Omega$, ja sarjaankytkentä on suurempi kuin suurin, $468\,\Omega$, kuten pitää. Pyöristetyillä luvuilla $\tfrac{1}{200} + \tfrac{1}{300} + \tfrac{1}{500} = 0{,}010$, joten $R \approx 100\,\Omega$.
 
 ## fy6-4-L2-06
 **Annettu:** paristo $U = 9{,}0\,\text{V}$, $R_1 = 100\,\Omega$ sarjassa rinnakkaisten $R_2 = R_3 = 200\,\Omega$ kanssa; mittarilukemat $I = 30{,}2\,\text{mA}$, $U_1 = 3{,}02\,\text{V}$ ja $U_{23} = 5{,}98\,\text{V}$
 **Kysytty:** rinnakkaisosan resistanssi $R_{23}$ mittarilukemista ja kytkentävirheen syy
 **Periaate:** Rinnakkaisosa on sarjassa vastuksen $R_1$ kanssa, joten paristosta lähtevä virta $I$ kulkee sen läpi. Ohmin lain mukaan rinnakkaisosan resistanssi on sen jännite jaettuna virralla. Tulosta verrataan arvoon, jonka rinnankytkennän kaava antaa vastuksille $200\,\Omega$ ja $200\,\Omega$.
-**Kuvaajan lukeminen:** Ei kuvaajaa; arvot luetaan taulukosta.
 **Kaava:** $$\begin{aligned} U_{23} &= R_{23} I \Rightarrow R_{23} = \dfrac{U_{23}}{I} \\ \dfrac{U_{23}}{R_{23}} &= \dfrac{U_{23}}{R_2} + \dfrac{U_{23}}{R_3} \\ R_{23} &= \dfrac{R_2 R_3}{R_2 + R_3} \;\text{(oikea kytkentä)} \end{aligned}$$
 **Muunnokset:** $I = 30{,}2\,\text{mA} = 30{,}2 \cdot 0{,}001\,\text{A} = 0{,}0302\,\text{A}$.
 **Sijoitus:** $R_{23} = \dfrac{5{,}98\,\text{V}}{0{,}0302\,\text{A}} = 198\,\Omega$. Oikein kytketyllä piirillä $R_{23} = \dfrac{200\,\Omega \cdot 200\,\Omega}{400\,\Omega} = 100\,\Omega$. Vastuksen $R_1$ resistanssi mittarilukemista on $\dfrac{3{,}02\,\text{V}}{0{,}0302\,\text{A}} = 100\,\Omega$, joten $R_1$ on kunnossa.
@@ -165,18 +163,16 @@
 **Annettu:** tunnettu vastus $R_1 = 60\,\Omega$ rinnan tuntemattoman $R_x$:n kanssa; mittaukset $(U;\ I)$: $(2{,}0\,\text{V};\ 83\,\text{mA})$, $(4{,}0\,\text{V};\ 166\,\text{mA})$, $(6{,}0\,\text{V};\ 247\,\text{mA})$, $(8{,}0\,\text{V};\ 333\,\text{mA})$ ja $(10{,}0\,\text{V};\ 414\,\text{mA})$
 **Kysytty:** tuntemattoman vastuksen resistanssi $R_x$
 **Periaate:** Rinnankytkentä käyttäytyy lähteen kannalta yhtenä vastuksena, jonka resistanssi saadaan Ohmin laista $R = U : I$. Mittaussarjan keskiarvo vähentää yksittäisen mittauksen hajontaa. Kun kokonaisresistanssi ja toinen haara tunnetaan, tuntematon haara saadaan rinnankytkennän kaavasta.
-**Kuvaajan lukeminen:** Ei kuvaajaa; arvot luetaan taulukosta. Jos pisteet piirrettäisiin $(I;\ U)$-koordinaatistoon, ne asettuisivat origon kautta kulkevalle suoralle, jonka kulmakerroin on kokonaisresistanssi.
 **Kaava:** $$\begin{aligned} U &= RI \Rightarrow R = \dfrac{U}{I} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_x} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_x} \\ \dfrac{1}{R_x} &= \dfrac{1}{R} - \dfrac{1}{R_1} \end{aligned}$$
 **Muunnokset:** $83\,\text{mA} = 83 \cdot 0{,}001\,\text{A} = 0{,}083\,\text{A}$, ja vastaavasti muut virrat.
 **Sijoitus:** a) Suhteet $U : I$ ovat $24{,}1\,\Omega$, $24{,}1\,\Omega$, $24{,}3\,\Omega$, $24{,}0\,\Omega$ ja $24{,}2\,\Omega$. Niiden summa on $120{,}7\,\Omega$, joten keskiarvo on $R_\text{ka} = \dfrac{120{,}7\,\Omega}{5} = 24{,}13\,\Omega$. b) $\dfrac{1}{R_x} = \dfrac{1}{24{,}13\,\Omega} - \dfrac{1}{60\,\Omega} = 0{,}02477\,\dfrac{1}{\Omega}$, joten $R_x = 40{,}4\,\Omega$.
-**Vastaus:** $40\,\Omega$, kaksi merkitsevää numeroa kuten jännitteissä ja virroissa; laskennassa pidetään yksi numero enemmän, $40{,}4\,\Omega$. Suhteet vaihtelevat vain välillä $24{,}0\,\Omega$ ja $24{,}3\,\Omega$, joten kokonaisresistanssi $24{,}1\,\Omega$ on luotettava.
-**Järkevyys:** Kokonaisresistanssi $24{,}1\,\Omega$ on pienempi kuin kumpikaan haara, $60\,\Omega$ ja $40{,}4\,\Omega$, kuten rinnankytkennässä pitää. Tarkistus: $\dfrac{60\,\Omega \cdot 40{,}4\,\Omega}{100{,}4\,\Omega} = 24{,}1\,\Omega$.
+**Vastaus:** $40\,\Omega$, kaksi merkitsevää numeroa kuten jännitteessä $2{,}0\,\text{V}$ ja virrassa $83\,\text{mA}$; laskennassa pidetään yksi numero enemmän, $40{,}4\,\Omega$. Suhteet vaihtelevat vain välillä $24{,}0\,\Omega$ ja $24{,}3\,\Omega$, joten kokonaisresistanssi $24{,}1\,\Omega$ on luotettava.
+**Järkevyys:** Kokonaisresistanssi $24{,}1\,\Omega$ on pienempi kuin kumpikaan haara, $60\,\Omega$ ja $40{,}4\,\Omega$, kuten rinnankytkennässä pitää. Tarkistus: $\dfrac{60\,\Omega \cdot 40{,}4\,\Omega}{100{,}4\,\Omega} = 24{,}1\,\Omega$. Jos pisteet piirrettäisiin $(I;\ U)$-koordinaatistoon, ne asettuisivat origon kautta kulkevalle suoralle, jonka kulmakerroin on kokonaisresistanssi.
 
 ## fy6-4-L3-04
-**Annettu:** $R_1 = 70\,\Omega$ sarjassa rinnakkaisten $R_2 = 110\,\Omega$ ja $R_3 = 110\,\Omega$ kanssa; mitattu kokonaisresistanssi $180\,\Omega$; paristo $U = 9{,}0\,\text{V}$; ampeerimittarien lukemat: pariston virta $49{,}8\,\text{mA}$, $R_2$:n virta $49{,}7\,\text{mA}$ ja $R_3$:n virta $0{,}0\,\text{mA}$
+**Annettu:** $R_1 = 70\,\Omega$ sarjassa rinnakkaisten $R_2 = 110\,\Omega$ ja $R_3 = 110\,\Omega$ kanssa; mitattu kokonaisresistanssi $180\,\Omega$; paristo $U = 9{,}0\,\text{V}$; virtamittarien lukemat: pariston virta $49{,}8\,\text{mA}$, $R_2$:n virta $49{,}7\,\text{mA}$ ja $R_3$:n virta $0{,}0\,\text{mA}$
 **Kysytty:** a) oikein kytketyn levyn kokonaisresistanssi, b) vikaa selittävä kytkentä ja c) vastuksen $R_3$ virta $I_3$ korjatussa piirissä milliampeereina
 **Periaate:** Oikein kytketty levy on sekakytkentä: rinnakkaiset $R_2$ ja $R_3$ korvataan yhdellä vastuksella $R_{23}$, joka on sarjassa vastuksen $R_1$ kanssa. Mitattua $180\,\Omega$ verrataan oikean kytkennän arvoon ja vian ehdokkaan arvoon. Virtamittarit kertovat, missä haarassa virtaa ei kulje. Korjatussa piirissä rinnakkaisosan jännite saadaan Ohmin laista ja jaetaan vastuksen $R_3$ resistanssilla.
-**Kuvaajan lukeminen:** Ei kuvaajaa; arvot luetaan taulukosta.
 **Kaava:** $$\begin{aligned} \dfrac{U_{23}}{R_{23}} &= \dfrac{U_{23}}{R_2} + \dfrac{U_{23}}{R_3} \\ R_{23} &= \dfrac{R_2 R_3}{R_2 + R_3} \\ U &= R_1 I + R_{23} I \\ R &= R_1 + R_{23} \\ I &= \dfrac{U}{R} \\ U_{23} &= R_{23} I \\ I_3 &= \dfrac{U_{23}}{R_3} = \dfrac{R_{23} U}{R_3 R} \end{aligned}$$
 **Muunnokset:** Ei tarvita laskun aikana. Lopuksi $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** a) $R_{23} = \dfrac{110\,\Omega \cdot 110\,\Omega}{220\,\Omega} = 55\,\Omega$ ja $R = 70\,\Omega + 55\,\Omega = 125\,\Omega$. b) Jos toinen haara on irti, jäljellä on vain yksi $110\,\Omega$:n vastus, ja $R = 70\,\Omega + 110\,\Omega = 180\,\Omega$, mikä vastaa mittausta. Virta $R_3$:n johdossa on $0{,}0\,\text{mA}$ ja $R_2$:n virta on yhtä suuri kuin pariston virta, joten irti on $R_3$. c) Korjatussa piirissä $I = \dfrac{9{,}0\,\text{V}}{125\,\Omega} = 0{,}072\,\text{A}$, $U_{23} = 55\,\Omega \cdot 0{,}072\,\text{A} = 3{,}96\,\text{V}$ ja $I_3 = \dfrac{3{,}96\,\text{V}}{110\,\Omega} = 0{,}036\,\text{A} = 36\,\text{mA}$
@@ -187,10 +183,9 @@
 **Annettu:** tavoite $R_\text{tav} = 470\,\Omega$; varaston vastukset $100\,\Omega$, $390\,\Omega$, $560\,\Omega$, $1200\,\Omega$, $1500\,\Omega$, $2700\,\Omega$ ja $5600\,\Omega$, yksi kutakin
 **Kysytty:** parhaan kahden vastuksen kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\,\Omega$ prosentteina
 **Periaate:** Sarjaankytkennän tulos on suurempi kuin kumpikaan vastuksista ja rinnankytkennän pienempi kuin kumpikaan. Tämä rajaa ehdokkaat ennen laskemista. Sarjaan sopivat vain pienet vastukset, rinnan vain suuret. Ehdokkaiden kokonaisresistanssit lasketaan ja poikkeama $\dfrac{|R - R_\text{tav}|}{R_\text{tav}}$ vertaillaan.
-**Kuvaajan lukeminen:** Ei kuvaajaa; arvot luetaan tehtävästä.
 **Kaava:** $$\begin{aligned} R_\text{sarja} &= R_a + R_b \\ \dfrac{1}{R_\text{rinnan}} &= \dfrac{1}{R_a} + \dfrac{1}{R_b} \\ R_\text{rinnan} &= \dfrac{R_a R_b}{R_a + R_b} \\ p &= \dfrac{|R - R_\text{tav}|}{R_\text{tav}} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** $1{,}2\,\text{k}\Omega = 1200\,\Omega$, $1{,}5\,\text{k}\Omega = 1500\,\Omega$, $2{,}7\,\text{k}\Omega = 2700\,\Omega$ ja $5{,}6\,\text{k}\Omega = 5600\,\Omega$.
-**Sijoitus:** Sarjaankytkentä: tavoitetta $470\,\Omega$ pienempi vastus on vain $100\,\Omega$ ja $390\,\Omega$, ja niiden summa on $490\,\Omega$ (poikkeama $4{,}3\,\%$).
+**Sijoitus:** Sarjaankytkentä: tavoitetta $470\,\Omega$ pienempiä vastuksia ovat vain $100\,\Omega$ ja $390\,\Omega$, ja niiden summa on $490\,\Omega$ (poikkeama $4{,}3\,\%$).
 
 Mikä tahansa muu sarjaankytkentä on vähintään $100\,\Omega + 560\,\Omega = 660\,\Omega$ ja huonompi.
 
@@ -198,7 +193,7 @@ Rinnankytkentä: tulos on pienempi kuin pienempi vastus, joten pienemmän vastuk
 
 Parit, joissa on $560\,\Omega$, antavat $382\,\Omega$, $408\,\Omega$, $\dfrac{560 \cdot 2700}{3260}\,\Omega = 463{,}8\,\Omega$ ja $509\,\Omega$.
 
-Muissa pareissa on pienempi vastus vähintään $1200\,\Omega$, joten tulos on suurempi kuin $\dfrac{1200 \cdot 1500}{2700}\,\Omega = 667\,\Omega$.
+Muissa pareissa on pienempi vastus vähintään $1200\,\Omega$, joten tulos on vähintään $\dfrac{1200 \cdot 1500}{2700}\,\Omega \approx 667\,\Omega$.
 
 Paras on siis $560\,\Omega$ rinnan $2700\,\Omega$:n kanssa: $R = 463{,}8\,\Omega$, ja $p = \dfrac{470 - 463{,}8}{470} \cdot 100\,\% = 1{,}32\,\%$
 **Vastaus:** $1{,}3\,\%$, kaksi merkitsevää numeroa. Kytkentä on $560\,\Omega$ rinnan $2700\,\Omega$:n kanssa, kokonaisresistanssi $464\,\Omega$. Paras sarjaankytkentä ($100\,\Omega + 390\,\Omega$) poikkeaa $4{,}3\,\%$, joten rinnankytkentä on yli kolme kertaa tarkempi.
@@ -206,7 +201,7 @@ Paras on siis $560\,\Omega$ rinnan $2700\,\Omega$:n kanssa: $R = 463{,}8\,\Omega
 
 ## fy6-4-L2-08
 **Kysytty:** viiden vastuskytkennän järjestys kokonaisresistanssin $R$ mukaan pienimmästä suurimpaan.
-**Periaate:** Sarjaankytkennässä resistanssit lasketaan yhteen, $R = R_1 + R_2 + \dots$, joten kokonaisresistanssi on suurempi kuin yksikään vastuksista. Rinnankytkennässä $\tfrac{1}{R} = \tfrac{1}{R_1} + \tfrac{1}{R_2} + \dots$, ja lopuksi luku käännetään; kokonaisresistanssi on pienempi kuin pienin haaran resistanssi. Sekakytkennässä lasketaan ensin rinnakkainen osa ja sitten sarjaan kytketyt.
+**Periaate:** Sarjaankytkennässä resistanssit lasketaan yhteen, $R = R_1 + R_2 + \dots$, joten kokonaisresistanssi on suurempi kuin yksikään vastuksista. Rinnankytkennässä $\tfrac{1}{R} = \tfrac{1}{R_1} + \tfrac{1}{R_2} + \dots$, ja lopuksi luku käännetään; kokonaisresistanssi on pienempi kuin pienin haaran resistanssi. Kytkennän D sekakytkennässä lasketaan ensin rinnakkainen osa ja sitten sarjaan kytketty vastus.
 **Mallivastaus:** Kytkentä A on sarjaankytkentä:
 
 $R_\text{A} = 220\,\Omega + 330\,\Omega = 550\,\Omega$
@@ -240,7 +235,7 @@ Jos rinnankytkennässä unohtaa kääntää luvun $\tfrac{1}{R}$, kytkennän B l
 **Kysytty:** paristosta lähtevä kokonaisvirta $I$ milliampeereina
 **Periaate:** Vastukset ovat samojen kahden haarautumispisteen välissä, joten kummankin yli on pariston jännite $U$. Paristosta lähtevä virta on haaravirtojen summa. Sen saa myös korvaamalla rinnakkaiset vastukset yhdellä kokonaisresistanssilla $R$ ja käyttämällä Ohmin lakia.
 **Kuvan lukeminen:** Kuvasta luetaan arvot $9{,}0\,\text{V}$, $R_1 = 30\,\Omega$ ja $R_2 = 45\,\Omega$. Kumpikin vastus on omassa haarassaan, ja haarat alkavat ja päättyvät samoihin pisteisiin, joten kytkentä on rinnankytkentä.
-**Kaava:** $$\begin{aligned} I &= I_1 + I_2 \\ I &= \dfrac{U}{R_1} + \dfrac{U}{R_2} = U \cdot \dfrac{R_1 + R_2}{R_1 R_2} \\ U &= RI \Rightarrow R = \dfrac{R_1 R_2}{R_1 + R_2} \\ I &= \dfrac{U}{R} \end{aligned}$$
+**Kaava:** $$\begin{aligned} I &= I_1 + I_2 \\ I &= \dfrac{U}{R_1} + \dfrac{U}{R_2} = U \cdot \dfrac{R_1 + R_2}{R_1 R_2} \\ I &= \dfrac{U}{R} \\ R &= \dfrac{R_1 R_2}{R_1 + R_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita laskun aikana. Lopuksi $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $R = \dfrac{30\,\Omega \cdot 45\,\Omega}{30\,\Omega + 45\,\Omega} = \dfrac{1350\,\Omega^2}{75\,\Omega} = 18\,\Omega$ ja $I = \dfrac{9{,}0\,\text{V}}{18\,\Omega} = 0{,}50\,\text{A} = 500\,\text{mA}$
 **Vastaus:** $500\,\text{mA}$, kaksi merkitsevää numeroa kuten jännitteessä $9{,}0\,\text{V}$.

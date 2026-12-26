@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8be9501ca4a91a47
+CONTENT-HASH: 7990bc4a3ca7413c
 
 ## Blocking
-None.
-
-## Polish
 - none
 
+## Polish
+- [Minor] answer boxes fy6-6-L3-05 and related — the box shows more figures (152,5 W) than the solution says are justified — match the stated rounding.
+
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L1-05, L3-05), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-6 L1-01, L2-06, L2-07, L3-01, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

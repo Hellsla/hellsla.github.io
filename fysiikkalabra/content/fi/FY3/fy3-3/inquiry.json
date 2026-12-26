@@ -42,7 +42,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 1: kaasu lämpenee",
-      "prompt": "Suljetussa astiassa olevan kaasun lämpötila nostetaan $27\\,{}^\\circ\\text{C}$:sta $327\\,{}^\\circ\\text{C}$:een. Astian tilavuus ja kaasun määrä pysyvät samoina. Mitä kaasun paineelle tapahtuu?",
+      "prompt": "Suljetussa astiassa olevan kaasun lämpötila nostetaan $27\\,{}^\\circ\\text{C}$:sta $327\\,{}^\\circ\\text{C}$:seen. Astian tilavuus ja kaasun määrä pysyvät samoina. Mitä kaasun paineelle tapahtuu?",
       "justify": true,
       "reveal": {
         "after": "exp-1",
@@ -56,7 +56,7 @@
         {
           "text": "Paine kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Kokeen tulokset tukevat tätä: teoria-arvo kasvaa 100:sta 200:aan, ja mitattu paine vaihtelee näiden ympärillä. Kelvineinä lämpötila kaksinkertaistuu, $300\\,\\text{K}$:sta $600\\,\\text{K}$:iin, ja paine kasvaa samassa suhteessa."
+          "feedback": "Mallissa käy juuri näin: teoria-arvo kasvaa 100:sta 200:aan, ja mitattu paine vaihtelee näiden ympärillä. Kelvineinä lämpötila kaksinkertaistuu, $300\\,\\text{K}$:stä $600\\,\\text{K}$:iin, ja paine kasvaa samassa suhteessa."
         },
         {
           "text": "Paine pysyy samana, koska astiaan ei tule lisää kaasua.",
@@ -73,7 +73,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: astia pienenee",
-      "prompt": "Kaasun lämpötila pysyy $300\\,\\text{K}$:ssa, ja astian tilavuus puolitetaan 2,0 dm³:stä 1,0 dm³:iin. Kaasun määrä ei muutu. Mitä paineelle tapahtuu, ja miksi?",
+      "prompt": "Kaasun lämpötila pysyy $300\\,\\text{K}$:ssä, ja astian tilavuus puolitetaan $2{,}0\\,\\text{dm}^3$:stä $1{,}0\\,\\text{dm}^3$:iin. Kaasun määrä ei muutu. Mitä paineelle tapahtuu, ja miksi?",
       "justify": true,
       "reveal": {
         "after": "exp-2",
@@ -82,12 +82,12 @@
       "choices": [
         {
           "text": "Paine pysyy samana, koska lämpötila ei muutu.",
-          "feedback": "Kokeessa teoria-arvo kasvaa 50:stä 100:aan, vaikka lämpötila pysyy $300\\,\\text{K}$:ssa. Lämpötila ei yksin määrää painetta: kun tilaa on vähemmän, samat hiukkaset osuvat seinään useammin."
+          "feedback": "Kokeessa teoria-arvo kasvaa 50:stä 100:aan, vaikka lämpötila pysyy $300\\,\\text{K}$:ssä. Lämpötila ei yksin määrää painetta: kun tilaa on vähemmän, samat hiukkaset osuvat seinään useammin."
         },
         {
           "text": "Paine kaksinkertaistuu, koska hiukkaset osuvat seinään useammin.",
           "correct": true,
-          "feedback": "Kokeen tulokset tukevat tätä: teoria-arvo kasvaa 50:stä 100:aan, mutta keskinopeus pysyy lukemassa 1,00. Hiukkaset eivät osu seinään kovempaa, vaan useammin, koska niiden matka seinältä seinälle lyhenee."
+          "feedback": "Mallissa käy juuri näin: teoria-arvo kasvaa 50:stä 100:aan, mutta keskinopeus pysyy lukemassa 1,00. Hiukkaset eivät osu seinään kovempaa, vaan useammin, koska niiden matka seinältä seinälle lyhenee."
         },
         {
           "text": "Paine kaksinkertaistuu, koska ahtaassa tilassa hiukkaset liikkuvat nopeammin.",
@@ -120,7 +120,7 @@
         {
           "text": "Cem: Hiukkaset liikkuvat nopeammin, joten ne osuvat seinään useammin ja kovempaa.",
           "correct": true,
-          "feedback": "Kokeen tulokset tukevat tätä: hiukkasia on yhä 80 ja niiden koko on sama, mutta keskinopeus kasvaa lämpötilan mukana, ja paine kasvaa sen myötä."
+          "feedback": "Mallissa käy juuri näin: hiukkasia on yhä 80 ja niiden koko on sama, mutta keskinopeus kasvaa lämpötilan mukana, ja paine kasvaa sen myötä."
         },
         {
           "text": "Bea: Lämpö on ainetta, joka virtaa kaasuun ja lisää astiassa olevan aineen määrää.",
@@ -134,14 +134,14 @@
       "type": "sim",
       "text": "Simulaatio on kaasun mikromalli: astiassa liikkuu 80 hiukkasta, jotka kimpoavat seinistä. Kokeile vapaasti, mitä lämpötila ja tilavuus tekevät hiukkasille ja paineelle.",
       "model": "Malli on yksinkertaistettu: se on kaksiulotteinen, eivätkä hiukkaset törmää toisiinsa. Niillä on eri nopeudet, ja keskinopeus määräytyy lämpötilasta. Kun hiukkaset liikkuvat nopeammin, ne osuvat seinään useammin ja kovempaa. Kun astia on pienempi, ne osuvat seinään useammin. Molemmissa tapauksissa paine kasvaa. Mitattu paine vaihtelee hieman teoria-arvon ympärillä.",
-      "calc": "Paine on suhteellinen luku (100 = $300\\,\\text{K}$ ja 1,0 dm³). *Mitattu* paine lasketaan hiukkasten törmäyksistä seinään viimeisen 1,5 sekunnin ajalta, joten se vaihtelee hieman; *teoria* on mallin laskema arvo. *Nopeus* muuttaa vain animaation tahtia: paine lasketaan simuloidun ajan mukaan, joten se ei muuta mitattua arvoa."
+      "calc": "Paine on suhteellinen luku (100 = $300\\,\\text{K}$ ja $1{,}0\\,\\text{dm}^3$). *Mitattu* paine lasketaan hiukkasten törmäyksistä seinään viimeisen 1,5 sekunnin ajalta, joten se vaihtelee hieman; *teoria* on mallin laskema arvo. *Nopeus* muuttaa vain animaation tahtia: paine lasketaan simuloidun ajan mukaan, joten se ei muuta mitattua arvoa."
     },
     {
       "id": "exp-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain lämpötila muuttuu",
-      "intro": "Testaa ennusteet 1 ja 3. Tilavuus on lukittu 1,0 dm³:iin, ja vain lämpötila muuttuu. Kirjaa paine ja hiukkasten keskinopeus $v$ (suhteessa $300\\,\\text{K}$:n keskinopeuteen) ainakin kahdessa lämpötilassa, esimerkiksi $150\\,\\text{K}$, $300\\,\\text{K}$ ja $600\\,\\text{K}$. Odota säädön jälkeen pari sekuntia, jotta mitattu paine ehtii asettua uuteen arvoonsa. Vertaa kelvinlämpötilojen suhdetta paineiden suhteeseen.",
+      "intro": "Testaa ennusteet 1 ja 3. Tilavuus on lukittu $1{,}0\\,\\text{dm}^3$:iin, ja vain lämpötila muuttuu. Kirjaa paine ja hiukkasten keskinopeus $v$ (suhteessa $300\\,\\text{K}$:n keskinopeuteen) ainakin kahdessa lämpötilassa, esimerkiksi $150\\,\\text{K}$, $300\\,\\text{K}$ ja $600\\,\\text{K}$. Odota säädön jälkeen pari sekuntia, jotta mitattu paine ehtii asettua uuteen arvoonsa. Vertaa kelvinlämpötilojen suhdetta paineiden suhteeseen.",
       "initial": {
         "T": 300,
         "V": 1
@@ -179,7 +179,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Lisätutkimus: vain tilavuus muuttuu",
-      "intro": "Testaa ennuste 2. Lämpötila on lukittu $300\\,\\text{K}$:iin, ja vain tilavuus muuttuu. Kirjaa paine ja hiukkasten keskinopeus $v$ (suhteessa $300\\,\\text{K}$:n keskinopeuteen) ainakin kahdella tilavuudella, esimerkiksi 2,0 dm³ ja 1,0 dm³. Odota säädön jälkeen pari sekuntia ennen kirjaamista. Muuttuuko hiukkasten nopeus? Mikä silloin kasvattaa painetta?",
+      "intro": "Testaa ennuste 2. Lämpötila on lukittu $300\\,\\text{K}$:iin, ja vain tilavuus muuttuu. Kirjaa paine ja hiukkasten keskinopeus $v$ (suhteessa $300\\,\\text{K}$:n keskinopeuteen) ainakin kahdella tilavuudella, esimerkiksi $2{,}0\\,\\text{dm}^3$ ja $1{,}0\\,\\text{dm}^3$. Odota säädön jälkeen pari sekuntia ennen kirjaamista. Muuttuuko hiukkasten nopeus? Mikä silloin kasvattaa painetta?",
       "initial": {
         "T": 300,
         "V": 2
@@ -343,7 +343,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Lämpötilan kasvu",
-      "prompt": "Ilman lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:een. Mitä tapahtuu hiukkasten keskimääräiselle liike-energialle?",
+      "prompt": "Ilman lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:seen. Mitä tapahtuu hiukkasten keskimääräiselle liike-energialle?",
       "choices": [
         {
           "text": "Se kaksinkertaistuu, koska lämpötilan lukuarvo kaksinkertaistuu.",
@@ -365,7 +365,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Taulukko ja ekstrapolointi",
-      "prompt": "Taulukossa ovat simulaation teoria-arvot paineelle (suhteellinen luku), kun tilavuus on 1,0 dm³. Ne ovat mallin arvoja, eivät mittauksia.\n\n| $\\theta$ (°C) | −123 | 27 | 177 |\n|---|---|---|---|\n| $p$ (suht.) | 50 | 100 | 150 |\n\nPisteet ovat samalla suoralla. Jatka suoraa ja määritä lämpötila, jossa paine olisi nolla. Vastaa celsiusasteina.",
+      "prompt": "Taulukossa ovat simulaation teoria-arvot paineelle (suhteellinen luku), kun tilavuus on $1{,}0\\,\\text{dm}^3$. Ne ovat mallin arvoja, eivät mittauksia.\n\n| $\\theta$ (°C) | −123 | 27 | 177 |\n|---|---|---|---|\n| $p$ (suht.) | 50 | 100 | 150 |\n\nPisteet ovat samalla suoralla. Jatka suoraa ja määritä lämpötila, jossa paine olisi nolla. Vastaa celsiusasteina.",
       "answer": -273,
       "unit": "°C",
       "tolerance": 0.02,
@@ -398,7 +398,7 @@
         "Perustelen, miksi suhde lasketaan kelvineinä: liike-energia ja paine ovat verrannollisia kelvinlämpötilaan.",
         "Käytän esimerkkiä tai lukuja oikein, esimerkiksi $10\\,{}^\\circ\\text{C}$ → $20\\,{}^\\circ\\text{C}$ on kelvineinä $283\\,\\text{K}$ → $293\\,\\text{K}$."
       ],
-      "model": "Kaasun mikromallissa lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta, ja harvassa kaasussa liike-energia on suoraan verrannollinen kelvinlämpötilaan. Kelvinasteikon nolla on absoluuttinen nollapiste, jossa hiukkasten liike-energia on pienimmillään; kylmempää ei voi olla, joten negatiivisia kelvinlämpötiloja ei ole. Celsiusasteikon nolla on vain veden jäätymispiste, eivätkä hiukkaset ole siinä lähelläkään levossa. Siksi suhde lasketaan kelvineinä: kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:een, se nousee $283\\,\\text{K}$:sta $293\\,\\text{K}$:iin, eli vain noin $3{,}5\\,\\%$, eikä hiukkasten keskimääräinen liike-energia kaksinkertaistu.",
+      "model": "Kaasun mikromallissa lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta, ja harvassa kaasussa liike-energia on suoraan verrannollinen kelvinlämpötilaan. Kelvinasteikon nolla on absoluuttinen nollapiste, jossa hiukkasten liike-energia on pienimmillään; kylmempää ei voi olla, joten negatiivisia kelvinlämpötiloja ei ole. Celsiusasteikon nolla on vain veden jäätymispiste, eivätkä hiukkaset ole siinä lähelläkään levossa. Siksi suhde lasketaan kelvineinä: kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:seen, se nousee $283\\,\\text{K}$:stä $293\\,\\text{K}$:iin, eli vain noin $3{,}5\\,\\%$, eikä hiukkasten keskimääräinen liike-energia kaksinkertaistu.",
       "optional": true
     },
     {

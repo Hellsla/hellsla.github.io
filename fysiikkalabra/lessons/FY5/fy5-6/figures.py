@@ -444,7 +444,7 @@ def _opt_iss(fid, label, kind):
 
 
 def opt_iss_in():
-    return _opt_iss("fy56-opt-in", "Vaihtoehto: Maa ja sen ympärillä ympyrärata, jota avaruusasema kiertää vastapäivään. Asemasta lähtee kokonaisvoiman nuoli kohti Maan keskipistä.", "in")
+    return _opt_iss("fy56-opt-in", "Vaihtoehto: Maa ja sen ympärillä ympyrärata, jota avaruusasema kiertää vastapäivään. Asemasta lähtee kokonaisvoiman nuoli kohti Maan keskipistettä.", "in")
 
 
 def opt_iss_tan():

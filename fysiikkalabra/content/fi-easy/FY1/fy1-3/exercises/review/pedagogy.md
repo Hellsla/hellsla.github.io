@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a1c1194c4279a408
+CONTENT-HASH: fa47c7fc68082ad2
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- solutions.md fy1-3-L1-10: the rule now sits inside the "Kysytty" line, and the following "Esimerkiksi 10^2 kg on sata kiloa" reads like an example of the rule although it only explains a power of ten; move the rule to Periaate or drop the example.
+- none
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L1-10: factor 1.5 < 3 gives 10^2 kg; the task text already states the same rule, so task and solution agree.
-- Hash the same at start and end.
+- New mistake values recomputed (L1-03, L1-04, L2-01, L2-03, L2-07, L3-01, L3-02, L3-05): each is the named slip and the feedback fits it.
+- L3-06 now states the 60 ns deviation that part b needs.
+- L2-05 answer-field sentence says clearly what to enter.
+- Solution wording changes are followable.
+- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.

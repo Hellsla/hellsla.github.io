@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 951ad66b04fd607b
+CONTENT-HASH: 2d340e00d33e1ccb
 
 ## Blocking
 - none
@@ -8,7 +8,9 @@ CONTENT-HASH: 951ad66b04fd607b
 - none
 
 ## Checked
-- Delta: door figure (ovi), own element captures at 360 px (2x) and 1280 px, English page: the three arrows come from outside and touch the handle, the door and the door end; English labels clear, nothing clipped.
+- Delta: contact-1 (top, sim-390 and motion, fig-1 to fig-5, worked example), contact-4 (sim-1280 and motion, lab, intro, theory).
+- Full size: sim-390, theory-1280-1 (changed lever-arm sentence), exp-exp-2-390-1, open-tarkista-1280-1 and -2 (5 cm option).
+- "Attempts" label clear at both widths, nothing clipped; changed English sentences read in the diff, natural.
 
 ## Scores
-illustrations 5 · typography 5 · English 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

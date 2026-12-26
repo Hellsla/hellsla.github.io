@@ -1,21 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 837398d213aee07c
+CONTENT-HASH: 2bcdc8149a3d267d
 
 ## Blocking
-- None. The L1-07 finding of the FAIL report on 42562ddaf06692ab is fixed.
 
 ## Polish
-- solutions.md:251 (L1-08) — "against the child" is unclear: the rope pulls the child towards the sled — drop the words.
-- solutions.md:265 (L2-05; L1-02 likewise) — the text says a long rectangle, but the drawn body is the ordinary 120 × 70 box — draw it longer or drop the word.
-- solutions.md:65 (L1-04) — the road's force F is drawn from the middle of the front side; in L3-04 the road's force is at the road surface — draw it at the surface.
-- exercises.json (L1-03, first-law reason) — the feedback does not say that the skater starts to move — add it.
-- All four are carried over from the FAIL report.
 
 ## Checked
-- Mode: delta. Only the change since the FAIL on 42562ddaf06692ab was read; the rest of the set was not re-read. By script, commit 940521c5ca has the FAIL hash, and since then only three places in solutions.md and one option with its feedback in exercises.json changed.
-- L1-07 solution: the force on the floor is now called the force of the table, and the weight of the table is the force of the Earth on the table. Both are right.
-- L1-07 third option (force of the table on the floor): still wrong, since it is another interaction. Its feedback says so and agrees with the solution. Exactly one option is correct.
-- L2-01 and L3-02, reasonableness: a force equal to the weight now acts on the table (through the lower book, through the magnetic pair). True because everything is at rest, as both tasks say. It agrees with the sums 13.0 N and 0.60 N.
-- Every sentence with "weight" listed by script: no other force on a surface is called a weight.
-- From the earlier reading, not repeated now: all 19 numeric answers recomputed, the numbers and diagram specs compared across the three languages, and the force diagrams viewed in the preview. The change touches no number, tolerance or diagram. That reading was full: exercises.json, solutions.md and answers.py.
-- Hash the same at the start and the end.
+- L2-01 recomputed: 8.0 N + 5.0 N = 13.0 N. The substitution now has the same precision as the answer line and its reason (tenths of a newton, three figures).
+- The forces on the lower book balance: G1 8.0 and F2 5.0 down, N 13 up in the diagram's data; the force on the table is the third-law pair of N. Unchanged and right.
+- exercises.json and answers.py give 13 N; agrees. Captures not opened (the diagram did not change).
+- Only the diff and the tasks it touches were judged; the rest stands on the previous PASS. Hash the same at the start and the end.

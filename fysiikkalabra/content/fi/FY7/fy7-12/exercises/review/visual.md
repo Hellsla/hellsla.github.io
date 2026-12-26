@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3a8bde0bd1e49ba8
+CONTENT-HASH: 7261a0d6adb11a49
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] lessons/FY7/fy7-12/figures.py `kuitu` (12-24) — the label $R+a$ lies across the inner core and cladding lines, which strike through the "+". Move it to the upper left of line OP's midpoint (anchor end).
-- [Minor] solutions.md 12-23, "Viiveluvut" — at 390 px the stacked fractions of lines B and C nearly touch. Put A, B and C on their own lines.
-- [Minor] solutions.md 12-23, Vastaus — the prose starts in lower case ("kuidun B …"). Write "Kuidun B …".
+- [Minor] card 12-23 — the three Viiveluvut fractions (A, B, C) stack with almost no line space at 390 px — set them as separate display rows. The changed feedback with √10 was read in the diff, not triggered.
 
 ## Checked
-- Delta only: 12-10, 12-21, 12-23 and 12-24 (changed numbers, texts, solutions and the bent-fibre figure), every box open, at 390 and 1280 px, own captures of the current preview build.
-- Wrong-answer state of 12-23 (input 17.4): "Lähellä" message reads well.
-- Maths renders, no KaTeX errors, no horizontal overflow in these tasks.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-12.html with the solutions open (changed steps only).
+- Cards: 12-19, 12-23, 12-24, the graph task with the 1,7·10^5 km/s answer.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

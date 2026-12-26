@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 77647a2627897a3c
+CONTENT-HASH: 0ae0240a57cb3a5d
 
 ## Blocking
 None.
 
 ## Polish
-- Pienillä erotuksilla (esim. 1,25 − 1,05 = 0,200) kolmas numero on lähtöarvoja tarkempi.
+- Aiemmasta raportista, muutoksen ulkopuolella: pienillä erotuksilla (esim. 1,25 − 1,05 = 0,200) kolmas numero on lähtöarvoja tarkempi.
 
 ## Checked
-- Kierros 3 (delta kierroksesta 2). `rutiini-hash` alussa ja lopussa sama.
-- Kierroksen 2 Blocking 1 korjattu kolmella kielellä: kysytty on ΔU, Q annetaan tekstissä, ja kuvasta luetaan p = 250 kPa ja ΔV = 3,0 l.
-- Blocking 2 korjattu kolmella kielellä: konteksti on nyt kuorma-auton dieselmoottorin sylinteri. Puristustyö 0,50–5,0 kJ on noin 2 litran (ahdetulle) sylinterille oikeaa suuruusluokkaa.
-- Rivit eivät muuttuneet. 12 testiä ja 900 riviä (1800 virhearvoa) täsmäävät omiin kaavoihini. `kuva`: Q ≥ 1,90 kJ, joten yhtään mahdotonta riviä ei ole. ΔU ≥ 0,200 kJ joka rivillä.
-- Merkkisääntö ΔU = Q + W on sama kaikissa varianteissa ja kielissä.
+- Delta edellisestä PASSista (77647a2627897a3c). Ainoa muutos on variantin `kuva` rivi Muunnokset: kaasun tekemälle työlle on annettu tunnus (fi ja fi-easy W_k, en W_g), ja kaasuun tehty työ on W = −W_k. Luettu kaikilla kolmella kielellä.
+- Laskettu uudelleen: W_k = 250 kPa · 3,0 l = 750 J, joten W = −0,750 kJ. Paine on vakio, joten W_k = pΔV pätee. Kaasu laajenee, joten W_k on positiivinen ja W negatiivinen.
+- Tunnus on nimetty rivillä ("Kaasun tekemä työ on", "Kaasu tekee työn", "The work done by the gas is"). Se on sama kuin FY3:n luvuissa: W_k = pΔV luvussa fy3-11 ja W_g englanniksi. Kaavassa ΔU = Q + W tunnus W on edelleen kaasuun tehty työ, joten tunnukset eivät sekoitu.
+- Kaava, sijoitus, vastaus ja järkevyys sopivat uuteen riviin. 12 testiä täsmää omiin kaavoihini.
+- `rutiini.py check`: ok, 3 varianttia, 900 ilmentymää. Malli, lukuarvot ja virhepalautteet eivät muuttuneet.

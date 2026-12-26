@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 384bd74652268c72
+CONTENT-HASH: 299656ef039a77db
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] solutions.md fy3-1-L2-02 (open-exercises-L2-1280-2) — the answer box shows only "6,1" and the next line starts "Kananmunaa, …" — write "$6{,}1$. Kananmunia tarvitaan siis noin kuusi."
+- none
 
 ## Checked
-- Delta: open-exercises captures (all parts, side by side): Mars "Järkevyys" and the voimamittari "Mallivastaus a)" render, nothing clipped.
-- fy3-1-L1-07 (core task) has no opened solution capture: its two-word wording change was read from the diff only.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L2-08 principle paragraph; L3-05 task paragraphs.
+- Exercise figures at 390 px: L1-04, L1-09 (four options), L2-08 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

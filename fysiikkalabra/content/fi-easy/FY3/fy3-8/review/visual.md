@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 3b24b269afacee34
+CONTENT-HASH: 088e85bef03a6191
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] inquiry.json avoin-1 model: $l_1$ and $l_2$ are not named. Add "missä $l_1$ on terässauvan ja $l_2$ alumiinisauvan pituus".
 
 ## Checked
-- sim-390, sim-1280, sim-t100-390, sim-t50-1280: bond graph clear of the spacing text, no overlap.
-- example-390-1/2: 'yksikköineen'.
-- Delta review; hash run at start and end, unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: sim-390, sim-1280, figs 1-4 and 8-11, fig-row-1280, exp-1/exp-2 390 (mm and % columns), stage-tutki-390; new closed task judged from diff.

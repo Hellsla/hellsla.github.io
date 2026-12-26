@@ -140,7 +140,7 @@ Kun käämi, jossa on $N$ kierrosta ja jonka pinta-ala on $A$, pyörii tasaisest
 sinimuotoinen vaihtojännite ajan funktiona :: e = e_0 \sin(2\pi f t)
 e_0 = NBA \cdot 2\pi f
 ```
-missä $\Phi$ on magneettivuo yhden kierroksen läpi ($\text{Wb}$), $e$ jännitteen hetkellinen arvo ($\text{V}$), $e_0$ jännitteen huippuarvo ($\text{V}$), $N$ kierrosten lukumäärä, $B$ magneettivuon tiheys ($\text{T}$), $A$ käämin pinta-ala ($\text{m}^2$) ja $f$ pyörimistaajuus ($\text{Hz}$). Jännitteen taajuus on sama kuin pyörimistaajuus, ja jaksonaika on $T = 1 : f$. Vuo muuttuu pyöriessä epätasaisesti, joten $e$ on hetkellinen jännite: se on suurin, kun vuo on nolla ja muuttuu nopeimmin, ja nolla, kun vuo on suurimmillaan.
+missä $\Phi$ on magneettivuo yhden kierroksen läpi ($\text{Wb}$), $e$ jännitteen hetkellinen arvo ($\text{V}$), $e_0$ jännitteen huippuarvo ($\text{V}$), $N$ kierrosten lukumäärä, $B$ magneettivuon tiheys ($\text{T}$), $A$ käämin pinta-ala ($\text{m}^2$) ja $f$ pyörimistaajuus ($\text{Hz}$). Tässä yhden magneettinapaparin mallissa jännitteen taajuus on sama kuin pyörimistaajuus, ja jaksonaika on $T = 1 : f$. Jos generaattorissa on $p$ napaparia, jännitteen taajuus on $pf$. Vuo muuttuu pyöriessä epätasaisesti, joten $e$ on hetkellinen jännite: se on suurin, kun vuo on nolla ja muuttuu nopeimmin, ja nolla, kun vuo on suurimmillaan.
 
 ```pysahdy
 Generaattorin käämi pyörii tasaisesti $20$ kierrosta sekunnissa. Mikä on syntyvän jännitteen taajuus ja jaksonaika?
@@ -261,7 +261,7 @@ Moni ajattelee, että jännite on suurin silloin, kun käämin läpi kulkee enit
 ## Tiivistelmä
 - Generaattorissa käämi pyörii magneettikentässä (tai magneetti käämin sisällä), ja käämin läpi kulkeva vuo $\Phi = BA\cos(2\pi f t)$ vaihtelee jatkuvasti.
 - Induktiojännite riippuu vuon muutosnopeudesta: se on nolla, kun vuo on suurin, ja suurin, kun käämin taso on kentän suuntainen ja vuo on nolla.
-- Syntyy sinimuotoinen vaihtojännite $e = e_0 \sin(2\pi f t)$, jonka huippuarvo on $e_0 = NBA \cdot 2\pi f$ ja taajuus sama kuin pyörimistaajuus.
+- Syntyy sinimuotoinen vaihtojännite $e = e_0 \sin(2\pi f t)$, jonka huippuarvo on $e_0 = NBA \cdot 2\pi f$ ja taajuus yhden napaparin mallissa sama kuin pyörimistaajuus.
 - Sinimuotoisen vaihtojännitteen tehollinen arvo on $U = U_0 : \sqrt{2}$ ja $I = I_0 : \sqrt{2}$, ja resistiivisen kuorman keskimääräinen teho on $P = UI$. Verkkojännitteen $230\,\text{V}$ huippuarvo on noin $325\,\text{V}$ ja taajuus $50\,\text{Hz}$.
 - Tuulivoimalan roottori pyörittää generaattoria, ja taajuusmuuttaja sovittaa jännitteen verkon taajuuteen.
 

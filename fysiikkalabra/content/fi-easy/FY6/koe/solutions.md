@@ -258,7 +258,7 @@ Laitteiden määrä ei ratkaise vaan niiden yhteinen teho.
 **Kaava:** $$\begin{aligned} U - U_R - U_\text{D} &= 0 \\ U_R &= RI \\ R &= \dfrac{U - U_\text{D}}{I} \\ I &= \dfrac{U - U_\text{D}}{R} \end{aligned}$$
 **Muunnokset:** $15\,\text{mA} = 0{,}015\,\text{A}$
 **Sijoitus:** $R = \dfrac{5{,}0\,\text{V} - 2{,}0\,\text{V}}{0{,}015\,\text{A}} = 200\,\Omega$ ja $I = \dfrac{3{,}0\,\text{V}}{220\,\Omega} \approx 0{,}0136\,\text{A}$
-**Vastaus:** Etuvastukseksi tarvitaan $200\,\Omega$. $220\,\Omega$:n vastuksella LEDin virta on noin $13{,}6\,\text{mA}$.
+**Vastaus:** Etuvastukseksi tarvitaan $200\,\Omega$. $220\,\Omega$:n vastuksella LEDin virta on noin $13{,}6\,\text{mA}$. Lähtöarvoissa on kaksi merkitsevää numeroa. Siksi myös $14\,\text{mA}$ kelpaa.
 **Järkevyys:** Suurempi vastus antaa pienemmän virran. Virta $13{,}6\,\text{mA}$ on yhä välillä $10\text{–}20\,\text{mA}$, jolla LEDin jännite on $2{,}0\,\text{V}$. Laskun oletus pitää siis paikkansa.
 
 ### b)
@@ -278,7 +278,7 @@ Laitteiden määrä ei ratkaise vaan niiden yhteinen teho.
 **Kaava:** $$\begin{aligned} I_1 &= I_\text{D} + I_\text{D} = 2I_\text{D} \\ U - 2U_\text{D} - RI_2 &= 0 \\ I_2 &= \dfrac{U - 2U_\text{D}}{R} \\ P &= UI \\ \text{osuus} &= \dfrac{2U_\text{D} I_\text{D}}{UI} \end{aligned}$$
 **Muunnokset:** $13{,}6\,\text{mA} = 0{,}0136\,\text{A}$
 **Sijoitus:** Kytkentä 1: $I_1 = 2 \cdot 0{,}0136\,\text{A} \approx 0{,}0273\,\text{A}$ ja $P_1 = 5{,}0\,\text{V} \cdot 0{,}0273\,\text{A} \approx 0{,}136\,\text{W}$. LEDit saavat $$\begin{aligned} &2 \cdot 2{,}0\,\text{V} \cdot 0{,}0136\,\text{A} \\ &\approx 0{,}055\,\text{W} \end{aligned}$$, eli $40\,\%$. Kytkentä 2: $I_2 = \dfrac{5{,}0\,\text{V} - 4{,}0\,\text{V}}{68\,\Omega} \approx 0{,}0147\,\text{A}$ ja $P_2 = 5{,}0\,\text{V} \cdot 0{,}0147\,\text{A} \approx 0{,}074\,\text{W}$. LEDit saavat $4{,}0\,\text{V} \cdot 0{,}0147\,\text{A} \approx 0{,}059\,\text{W}$, eli $80\,\%$.
-**Vastaus:** Kytkennässä 1 lähteestä otetaan noin $27\,\text{mA}$, ja lähde antaa noin $136\,\text{mW}$. Siitä LEDeihin siirtyy $40\,\%$. Kytkennässä 2 lähteestä otetaan noin $14{,}7\,\text{mA}$, ja lähde antaa noin $74\,\text{mW}$. Siitä LEDeihin siirtyy $80\,\%$. Loput muuttuvat vastusten sisäenergiaksi.
+**Vastaus:** Kytkennässä 1 lähteestä otetaan noin $27\,\text{mA}$, ja lähde antaa noin $136\,\text{mW}$. Siitä LEDeihin siirtyy $40\,\%$. Kytkennässä 2 lähteestä otetaan noin $14{,}7\,\text{mA}$, ja lähde antaa noin $74\,\text{mW}$. Siitä LEDeihin siirtyy $80\,\%$. Loput muuttuvat vastusten sisäenergiaksi. Kahden merkitsevän numeron tarkkuudella tehot ovat $0{,}14\,\text{W}$ ja $0{,}074\,\text{W}$.
 **Järkevyys:** Osuus on sama kuin LEDien jännitteen osuus lähteen jännitteestä: $2{,}0\,\text{V} : 5{,}0\,\text{V} = 0{,}40$ ja $4{,}0\,\text{V} : 5{,}0\,\text{V} = 0{,}80$. Syy on, että sama virta kulkee LEDin ja sen vastuksen läpi.
 
 ### d)
@@ -584,7 +584,7 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{s} &= 16\,R_1 \\ R &= R_\text{s} + R_\text{k} \\ P_\text{h} &= RI^2 \end{aligned}$$
 **Muunnokset:** $5{,}0\,\text{kW} = 5000\,\text{W}$; $R_\text{s} = 16 \cdot 0{,}50\,\text{m}\Omega = 8{,}0\,\text{m}\Omega$, joten $R_\text{s} + R_\text{k} = 12\,\text{m}\Omega = 0{,}012\,\Omega$
 **Sijoitus:** $I = \dfrac{5000\,\text{W}}{51{,}2\,\text{V}} \approx 97{,}7\,\text{A}$ ja $P_\text{h} = 0{,}012\,\Omega \cdot (97{,}7\,\text{A})^2 \approx 114\,\text{W}$
-**Vastaus:** Akuston virta on noin $98\,\text{A}$, ja sisäenergiaksi muuttuu noin $110\,\text{W}$. Noin $76\,\text{W}$ siitä syntyy akustossa ja $38\,\text{W}$ kaapelissa. Se on noin $2\,\%$ siirrettävästä tehosta.
+**Vastaus:** Akuston virta on noin $98\,\text{A}$, ja energiaa muuttuu sisäenergiaksi noin $110\,\text{W}$:n teholla. Tästä tehosta noin $76\,\text{W}$ on akustossa ja $38\,\text{W}$ kaapelissa. Se on noin $2\,\%$ siirrettävästä tehosta.
 **Järkevyys:** Resistansseissa jännite pienenee $0{,}012\,\Omega \cdot 98\,\text{A} \approx 1{,}2\,\text{V}$. Vaihtosuuntaajalle tulee siis hieman nimellisjännitettä pienempi jännite, ja todellinen virta on muutaman prosentin suurempi, noin $100\,\text{A}$. Virta on alle sulakkeen nimellisvirran $125\,\text{A}$.
 
 ### d)
@@ -596,9 +596,9 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 **Sijoitus:** $I_\text{k} = \dfrac{51{,}2\,\text{V}}{0{,}0080\,\Omega} = 6400\,\text{A}$
 **Vastaus:** Oikosulkuvirta voi olla noin $6{,}4\,\text{kA}$ (myös noin $6\,\text{kA}$ käy arvioksi), noin $50$ kertaa sulakkeen nimellisvirta.
 
-Sisäenergiaksi muuttuu satoja kilowatteja, enimmäkseen kennojen sisäisessä resistanssissa.
+Energiaa muuttuu sisäenergiaksi satojen kilowattien teholla, enimmäkseen kennojen sisäisessä resistanssissa.
 
-Kiloampeerien virralla myös jakoavaimen ja liitosten pieneen resistanssiin muuttuu kilowatteja. Jakoavain ja navat kuumenevat hetkessä hehkuviksi. Syntyy valokaari, sulaa metallia roiskuu, ja palovammojen ja tulipalon vaara on suuri.
+Kiloampeerien virralla myös jakoavaimen ja liitosten pieneen resistanssiin energiaa muuttuu sisäenergiaksi kilowattien teholla. Jakoavain ja navat kuumenevat hetkessä hehkuviksi. Syntyy valokaari, sulaa metallia roiskuu, ja palovammojen ja tulipalon vaara on suuri.
 
 Siksi sulake asennetaan aivan akuston navan viereen, ja akuston lähellä käytetään eristettyjä työkaluja.
 

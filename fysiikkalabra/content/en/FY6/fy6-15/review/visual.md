@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5db94fac4923e6ad
+CONTENT-HASH: f740dec34e9c48d5
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- batch delta review (en): montage of the packet's listed figure captures at 390 px; diff as given in the batch packet.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: fig-1..8-390, fig-11..13-390, fig-row-1280, own 390 px capture of the changed reasonableness check.

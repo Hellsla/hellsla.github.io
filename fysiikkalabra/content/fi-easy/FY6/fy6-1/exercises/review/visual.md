@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: da670b80d68dcb9d
+CONTENT-HASH: ee4012b7a9c79f53
 
 ## Blocking
-None.
+- none
 
 ## Polish
 - none
 
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L2-08, L3-05), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- Delta: changed wording read in the diff and in the 1280 px captures open-exercises-1280-2 (task 1-4) and open-exercises-L3-1280-2 (task 1-20); "siirtyy jokaista coulombia kohti" is clear, no layout break.
+- No 390 px capture of these solutions was opened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

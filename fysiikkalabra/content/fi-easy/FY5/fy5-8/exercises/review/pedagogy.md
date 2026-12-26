@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 66285e9d8e7b3171
+CONTENT-HASH: 15a544add692a893
 
 ## Blocking
-none
+None.
 
 ## Polish
-- content/fi-easy/FY5/fy5-8/exercises/exercises.json:415 — "eri painoisia punnuksia" — "Nauhaan ripustettiin eripainoisia punnuksia ja mitattiin nauhan venymä."
+None.
 
 ## Checked
-- Delta only: L3-04 stem, weights instead of forces.
-- Concrete and clearer for S2 readers; F_v is still defined in its own sentence.
-- Parts a–c unchanged; nothing disclosed; no captures needed.
+- Delta: L3-04:n järkevyystarkastelun virke "Se on lähellä puolta loppuvoimasta 4,0 N" on nyt kokonainen ja selkeä.
+- Keskimääräinen voima 2,1 N ja puolet loppuvoimasta 2,0 N vastaavat väitettä; kolmion ja suorakulmion rajat seuraavat loogisesti.

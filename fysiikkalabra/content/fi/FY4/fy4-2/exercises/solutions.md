@@ -150,7 +150,7 @@
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$ ja ajat sekunteina, joten kulmakerroin on yksikössä $\text{m/s}^2$. Muunnoksia ei tarvita.
 **Sijoitus:** Kulmakerroin saadaan suoran kahdesta kaukana toisistaan olevasta pisteestä: $a = \dfrac{2{,}73\,\text{m/s} - 0{,}22\,\text{m/s}}{3{,}0\,\text{s} - 0\,\text{s}} \approx 0{,}84\,\text{m/s}^2$. Tarkistus aineiston päätepisteillä: $\dfrac{2{,}71\,\text{m/s} - 0{,}21\,\text{m/s}}{3{,}0\,\text{s}} \approx 0{,}83\,\text{m/s}^2$.
 **Vastaus:** $0{,}84\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska mittausten nopeudet on annettu kahden desimaalin tarkkuudella ja pisteet hajoavat hieman.
-**Järkevyys:** Alkunopeus $0{,}22\,\text{m/s}$ on lähellä mitattua $0{,}21\,\text{m/s}$, ja sovituksen arvo hetkellä $3{,}0\,\text{s}$ on $0{,}22\,\text{m/s} + 0{,}84\,\text{m/s}^2 \cdot 3{,}0\,\text{s} \approx 2{,}74\,\text{m/s}$, lähellä mitattua $2{,}71\,\text{m/s}$. Kiihtyvyys on pieni verrattuna arvoon $g = 9{,}81\,\text{m/s}^2$, kuten loivalla tasolla pitääkin.
+**Järkevyys:** Alkunopeus $0{,}22\,\text{m/s}$ on lähellä mitattua $0{,}21\,\text{m/s}$, ja sovituksen arvo hetkellä $3{,}0\,\text{s}$ on $2{,}73\,\text{m/s}$, lähellä mitattua $2{,}71\,\text{m/s}$. Kiihtyvyys on pieni verrattuna arvoon $g = 9{,}81\,\text{m/s}^2$, kuten loivalla tasolla pitääkin.
 
 ## fy4-2-L2-06
 **Annettu:** taulukon $(t,x)$-pisteet, kuusi mittausta välillä $0 \ldots 2{,}0\,\text{s}$; kärry lähtee levosta paikasta $x_0 = 0$
@@ -178,7 +178,7 @@ Kiihtyvyyttä ei voi myöskään olettaa vakioksi, koska juuri se tutkitaan. Val
 **Kaava:** Kiihtyvyys $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v_2 - v_1}{t_2 - t_1}$. Matka on $(t,v)$-kuvaajan ala: välillä suorakulmio $v_1\,\Delta t$ ja kolmio $\tfrac{1}{2}\,(v_2 - v_1)\,\Delta t$, joten $\Delta s = \dfrac{v_1 + v_2}{2} \cdot \Delta t$; kokonaismatka on välien matkojen summa
 **Muunnokset:** Muunnetaan nopeudet yksikköön $\text{m/s}$: $v = \dfrac{v_{\text{km/h}}}{3{,}6}$. Arvot ovat $0$, $10{,}0$, $17{,}2$, $23{,}1$ ja $27{,}8\,\text{m/s}$.
 **Sijoitus:** a) Kiihtyvyydet ovat ($\text{m/s}^2$) $$\begin{aligned} \dfrac{10{,}0 - 0}{2{,}0} &= 5{,}0, \\ \dfrac{17{,}2 - 10{,}0}{2{,}0} &= 3{,}6, \\ \dfrac{23{,}1 - 17{,}2}{2{,}0} &\approx 2{,}9 \end{aligned}$$ ja $$\dfrac{27{,}8 - 23{,}1}{2{,}0} \approx 2{,}4$$ (laskettu pyöristämättömillä nopeuksilla). b) Välien matkat ovat $10{,}0\,\text{m}$, $27{,}2\,\text{m}$, $40{,}3\,\text{m}$ ja $50{,}8\,\text{m}$. Niiden summa on $128{,}3\,\text{m}$.
-**Vastaus:** a) Kiihtyvyys ei ole vakio: se pienenee joka välillä arvosta $5{,}0\,\text{m/s}^2$ arvoon $2{,}4\,\text{m/s}^2$, joten $(t,v)$-kuvaaja kaartuu loivemmaksi eikä ole suora. Muutos on paljon suurempi kuin lukemisen epätarkkuus. b) Matka on noin $130\,\text{m}$, kaksi merkitsevää numeroa, koska nopeudet ja ajat on annettu kahden numeron tarkkuudella. Kuvaaja on ylöspäin kupera, joten kunkin välin suora jänne kulkee käyrän alapuolella ja todellinen matka on hieman suurempi kuin laskettu.
+**Vastaus:** a) Kiihtyvyys ei ole vakio: se pienenee joka välillä arvosta $5{,}0\,\text{m/s}^2$ arvoon $2{,}4\,\text{m/s}^2$, joten $(t,v)$-kuvaaja kaartuu loivemmaksi eikä ole suora. Muutos on paljon suurempi kuin lukemisen epätarkkuus. b) Matka on noin $130\,\text{m}$, kaksi merkitsevää numeroa, koska nopeudet ja ajat on annettu kahden numeron tarkkuudella. Jos nopeus kaartuu loivemmaksi myös kunkin välin sisällä, välin suora jänne kulkee käyrän alapuolella ja todellinen matka on hieman suurempi kuin laskettu. Tämä on oletus: pelkistä viidestä mittauspisteestä ei voi päätellä, miten nopeus muuttui pisteiden välillä.
 **Järkevyys:** Jos kiihtyvyys olisi koko ajan keskimäärin $27{,}8\,\text{m/s} : 8{,}0\,\text{s} \approx 3{,}5\,\text{m/s}^2$, matka olisi $\tfrac{1}{2} \cdot 27{,}8\,\text{m/s} \cdot 8{,}0\,\text{s} \approx 111\,\text{m}$. Laskettu matka on suurempi, koska auto saavuttaa suuren nopeuden jo aikaisin. Tulos on alle loppunopeudella $27{,}8\,\text{m/s}$ koko ajan kuljettavan $222\,\text{m}$, kuten pitääkin, ja kiihtyvyys $5\,\text{m/s}^2$ vastaa noin puolta $g$:stä, mikä on tavallinen auton alkukiihtyvyys.
 
 ## fy4-2-L3-05
@@ -244,7 +244,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, eli $s_2 = 16\,\text{m}$
 
 **Arvio päässä.** Keskinopeus on noin $35\,\text{m/s}$ ja aika noin $25\,\text{s}$, joten $s \approx 35 \cdot 25 \approx 900\,\text{m}$, siis noin $10^{3}\,\text{m}$.
 
-**Tarkempi lasku.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, eli $8{,}8\cdot10^{2}\,\text{m}$. Kerroin $8{,}8$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m}$.
+**Tarkempi lasku.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, eli $8{,}8\cdot10^{2}\,\text{m}$. Kerroin $8{,}8$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{3}\,\text{m}$.
 

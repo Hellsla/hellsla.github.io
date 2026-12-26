@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 2121973ce5b5e19d
+CONTENT-HASH: 44e65a4f3604d803
 
 ## Blocking
 None.
 
 ## Polish
-- lang/fi-easy.json:663 (s_salama; shared with the other languages if they say the same) — the average flash is 1,0 GJ, but the stated range "noin 1–5 GJ" puts the average at its lowest value — give a range on both sides of the average, or say only that the energy varies a lot.
-- exit-ticket.json:3 — "Kotitalous käyttää 50 MJ" gives no time; the day appears only in the question that follows — write "Kotitalous käyttää vuorokaudessa 50 MJ".
+- inquiry.json:204 (`johtopaatos`, model answer) — "Energia muuttuu kuitenkin joka vaiheessa toiseen muotoon" — taulukon verkkovaiheessa sähkö pysyy sähkönä (40 MJ → 38 MJ) — "Energia muuttuu ketjussa muodosta toiseen". Not blocking: 2 MJ does change form there and the heat claim is limited.
 
 ## Checked
-- Delta only: lesson.md:72, the paragraph before the scale figure; the rest stands as passed in the previous report.
-- The new text is right: a ratio of two energies takes one division, and the condition (same unit) is now stated where it is used. The removed condition (very different magnitudes) was not needed and did not fit the example, whose ratio is about 3.
-- Recomputed: 32 MJ : 10 MJ = 3,2 ≈ 3; the self-check after the figure 1600 MJ : 10 MJ = 160.
-- Consistent with the self-check, the summary, the conclusion's model answer, the 2,2 MJ : 300 kJ check and the transfer task, which all convert to one unit before dividing.
-- Same claim as the Finnish lesson's paragraph.
+- Full review: lesson, inquiry, exit ticket, lesson-answers.py, sim-spec, sim.js and the sim's source texts.
+- Recomputed in one script: 340 kJ, 380 kJ, 66 MJ (60 + 2 + 4), 51 GJ, 100, 160, 7,3, 2800 and the mistake values 60, 351 (350,7), 51 000, 0,1, 0,01.
+- Sun on the Earth: 1361 W/m² · πR² · 3600 s = 6,2 · 10^20 J = 620 EJ; a thousand years of use is 41 days of sunlight.
+- Simulation data recomputed from the stated sources (photon, AA, petrol, gas, flight, U-235, OL3, Finland, tanker, M 9): all agree.
+- Changed code run in the built page: one press moves the view exactly one power of ten up and back (7,5 → 8,5 → 7,5).
+- Experiments: simState gives 10 and 32 MJ, 620 and 620 EJ, as the predictions' feedback says.
+- The replaced assertion (9 → 8,5) follows the corrected behaviour; it is not weaker.
+- Figures: power-of-ten points at the right places; the 200 and 600 kJ branches look proportional.
+- One correct option in every choice item; scope without power, kWh or energy formulas.
 - Hash the same at the start and the end.

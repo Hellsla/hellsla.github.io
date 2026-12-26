@@ -18,7 +18,7 @@ The brakes slow the rotation of the wheels, but it is the road that slows the ca
   <image href="pics/fy4/fy4-11-jarrutus.webp" x="1.2" y="1.2" width="597" height="338.3" preserveAspectRatio="none"/>
   <foreignObject x="90" y="9.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{situation}$</div></foreignObject>
   <foreignObject x="205.5" y="91.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
-  <foreignObject x="97.5" y="47.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="97.5" y="47.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$\overline{a}$</div></foreignObject>
   <foreignObject x="371" y="9.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{force diagram}$</div></foreignObject>
   <foreignObject x="475.5" y="230" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <foreignObject x="503.5" y="107" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
@@ -59,7 +59,7 @@ The reaction distance is directly proportional to the speed: at double the speed
   <rect x="60" y="124" width="90.5" height="12" fill="#2b8a3e" stroke="#1f2933" stroke-width="1.5"/>
   <rect x="150.5" y="124" width="69.5" height="12" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
   <foreignObject x="88.5" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$s_\text{r}$</div></foreignObject>
-  <foreignObject x="168.5" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b8622d">$s_\text{b}$</div></foreignObject>
+  <foreignObject x="168.5" y="139.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#9c4f22">$s_\text{b}$</div></foreignObject>
   <foreignObject x="16" y="181.5" width="311" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v_0 = 100\,\text{km/h}:\ s_\text{stop} = 70.6\,\text{m}$</div></foreignObject>
   <rect x="16" y="260" width="568" height="24" fill="#6c757d"/>
   <line x1="16" y1="260" x2="584" y2="260" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -81,7 +81,7 @@ The reaction distance is directly proportional to the speed: at double the speed
   <rect x="60" y="294" width="180.5" height="12" fill="#2b8a3e" stroke="#1f2933" stroke-width="1.5"/>
   <rect x="240.5" y="294" width="278.5" height="12" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
   <foreignObject x="134" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$s_\text{r}$</div></foreignObject>
-  <foreignObject x="363.5" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b8622d">$s_\text{b}$</div></foreignObject>
+  <foreignObject x="363.5" y="309.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#9c4f22">$s_\text{b}$</div></foreignObject>
   <line x1="60" y1="364" x2="547.5" y2="364" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="60" y1="364" x2="60" y2="356" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="50" y="367.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
@@ -153,7 +153,7 @@ If the obstacle is closer than the stopping distance, the car collides with it. 
   <foreignObject x="70" y="3.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v\ (\text{m/s})$</div></foreignObject>
   <polyline points="80,90.5 405,290" fill="none" stroke="#1971c2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
   <polyline points="80,90.5 372.5,90.5 405,290" fill="none" stroke="#b8622d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <foreignObject x="96" y="55.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b8622d"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{no belt: }\Delta t = 0.010\,\text{s}$</span></div></foreignObject>
+  <foreignObject x="96" y="55.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#9c4f22"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{no belt: }\Delta t = 0.010\,\text{s}$</span></div></foreignObject>
   <foreignObject x="119" y="241" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{with belt: }\Delta t = 0.10\,\text{s}$</span></div></foreignObject>
 </svg>
 
@@ -220,9 +220,9 @@ s_\text{stop} = v_0\,t_\text{r} + \frac{v_0^2}{2a}
 where $s_\text{stop}$ is the stopping distance ($\text{m}$). The model assumes that the road is horizontal, the deceleration is constant during braking and air resistance is neglected. The speed is substituted in $\text{m/s}$.
 
 ### Deceleration from friction
-On a horizontal road the car does not accelerate vertically, so the normal force equals the weight, $N = mg$. When braking as hard as the grip allows, the friction is the maximum static friction $F_{\mu 0} = \mu_0 N$, where $\mu_0$ is the coefficient of static friction between the tyres and the road. By Newton's second law $\mu_0 mg = ma$, and the mass cancels:
+On a horizontal road the car does not accelerate vertically, so the normal force equals the weight, $N = mg$. When braking as hard as the grip allows, the friction is the maximum static friction $F_{\mu 0} = \mu_0 N$, where $\mu_0$ is the coefficient of static friction between the tyres and the road. By Newton's second law $\mu_0 mg = ma_\text{max}$, and the mass cancels. This gives the greatest possible deceleration; when braking more gently, $a$ is smaller:
 ```latex
-a = \mu_0 g
+a_\text{max} = \mu_0 g
 ```
 where $\mu_0$ is the coefficient of static friction (no unit) and $g = 9.81\,\text{m/s}^2$. The $9.0\,\text{m/s}^2$ of dry asphalt corresponds to a coefficient of static friction of $0.92$. In this model the braking distance does not depend on the mass of the car. The braking distance of a heavy lorry is still often longer, because its brakes and tyres cannot always use all of the grip.
 
@@ -282,7 +282,7 @@ where $F_\text{avg}$ is the average force ($\text{N}$), $m$ is the passenger's m
   <polygon points="372.5,310 372.5,101.5 405,101.5 405,310" fill="#b8622d" fill-opacity="0.6"/>
   <polyline points="372.5,310 372.5,101.5 405,101.5 405,310" fill="none" stroke="#b8622d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <foreignObject x="96" y="256.5" width="245" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{with belt: } F_\text{avg} \approx 10\,\text{kN}$</span></div></foreignObject>
-  <foreignObject x="133" y="103.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#b8622d"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{no belt: } F_\text{avg} \approx 100\,\text{kN}$</span></div></foreignObject>
+  <foreignObject x="133" y="103.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#9c4f22"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{no belt: } F_\text{avg} \approx 100\,\text{kN}$</span></div></foreignObject>
 </svg>
 
 The areas of the rectangles in the graph are equal, because each is the same change in momentum $m\,\Delta v$. In reality the force varies during the collision, and the greatest force is larger than the average.
@@ -341,6 +341,6 @@ Many people think that double the speed means double the stopping distance. The 
 ## Summary
 - The stopping distance is the reaction distance $s_\text{r} = v_0\,t_\text{r}$ plus the braking distance $s_\text{b} = \tfrac{v_0^2}{2a}$, when the deceleration is constant.
 - The reaction distance is proportional to the speed and the braking distance to the square of the speed: double the speed gives four times the braking distance.
-- In braking, the friction between the tyres and the road slows the car. On a horizontal road $a = \mu_0 g$, so a slippery road multiplies the braking distance.
+- In braking, the friction between the tyres and the road slows the car. On a horizontal road, when other horizontal forces (such as air resistance) are neglected, the greatest possible deceleration is $a_\text{max} = \mu_0 g$, so a slippery road multiplies the braking distance.
 - When the passenger stops from the same initial velocity to the same final velocity, their change in momentum is the same with and without a belt. The seat belt and the airbag lengthen the collision time, so the average force $F_\text{avg} = \tfrac{m\,\Delta v}{\Delta t}$ is smaller.
 - The airbag spreads the force over a large area and works together with the seat belt, not instead of it.

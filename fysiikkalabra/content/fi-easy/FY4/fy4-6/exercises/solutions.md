@@ -277,7 +277,7 @@ Väite, että tukivoima ja paino ovat aina vastakkaiset ja yhtä suuret, pätee 
 **Annettu:** $m = 0{,}75\,\text{kg}$, esimerkkiaineiston vetovoima $F$ ajan $t$ funktiona; suurin lukema $3{,}3\,\text{N}$ hetkellä $t = 2{,}5\,\text{s}$, tasaisen liikkeen lukemat $2{,}2\,\text{N}$, $2{,}1\,\text{N}$ ja $2{,}2\,\text{N}$ hetkillä $3{,}5\,\text{s}$–$4{,}5\,\text{s}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** liukukitkakerroin $\mu$ (ei yksikköä) ja lepokitkakerroin $\mu_0$
 **Periaate:** Ennen liikkeellelähtöä veto kasvaa, ja lepokitka kasvaa sen mukana. Kun veto ylittää lähtökitkan $\mu_0 N$, palikka lähtee liikkeelle. Kuvaajan huippu on lähtökitka. Tasaisella nopeudella voimien summa on nolla, joten veto on yhtä suuri kuin liukukitka $\mu N$. Vaakasuoralla pöydällä $N = mg$.
-**Kuvaajan lukeminen:** Veto kasvaa suoraviivaisesti hetkeen $t = 2{,}5\,\text{s}$ asti. Siinä on kuvaajan huippu $3{,}3\,\text{N}$. Huipun jälkeen veto putoaa ja pysyy lähes vakiona, noin $2{,}2\,\text{N}$, kun palikka liikkuu tasaisella nopeudella. Vakiovedon lukemien summa on $2{,}2\,\text{N} + 2{,}1\,\text{N} + 2{,}2\,\text{N} = 6{,}5\,\text{N}$, joten niiden keskiarvo on $6{,}5\,\text{N} : 3 = 2{,}17\,\text{N}$.
+**Kuvaajan lukeminen:** Veto kasvaa suoraviivaisesti hetkeen $t = 2{,}0\,\text{s}$ asti. Hetkellä $t = 2{,}5\,\text{s}$ on kuvaajan huippu $3{,}3\,\text{N}$. Huipun jälkeen veto putoaa ja pysyy lähes vakiona, noin $2{,}2\,\text{N}$, kun palikka liikkuu tasaisella nopeudella. Vakiovedon lukemien summa on $2{,}2\,\text{N} + 2{,}1\,\text{N} + 2{,}2\,\text{N} = 6{,}5\,\text{N}$, joten niiden keskiarvo on $6{,}5\,\text{N} : 3 = 2{,}17\,\text{N}$.
 **Kaava:** $\Sigma\overline{F} = m\overline{a}$, $y$: $N - mg = 0$, joten $N = mg$. Huipulla veto on yhtä suuri kuin lähtökitka $\mu_0 N$, joten $\mu_0 = \dfrac{F_{\text{huippu}}}{N}$. Tasaisella nopeudella $a = 0$ ja veto on yhtä suuri kuin liukukitka $\mu N$, joten $\mu = \dfrac{F_{\text{tasainen}}}{N}$
 **Muunnokset:** Massa on kilogrammoina ja voimat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $N = 0{,}75\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 7{,}36\,\text{N}$, $\mu_0 = \dfrac{3{,}3\,\text{N}}{7{,}36\,\text{N}} = 0{,}449$ ja $\mu = \dfrac{2{,}167\,\text{N}}{7{,}36\,\text{N}} \approx 0{,}294$
@@ -309,7 +309,7 @@ a ylös
 akselit -6
 komponentit G
 ```
-**Kaava:** $\Sigma\overline{F} = m\overline{a}$, kun $a$ on hidastuvuuden suuruus. Vaakasuoralla $y$: $N - mg = 0$, joten $N = mg$, ja $x$: $F_\mu = ma$ kun $F_\mu = \mu N = \mu mg$, joten $\mu mg = ma$ ja $a = \mu g$. Alamäessä $y$: $N = mg\cos\alpha$ ja $x$ (rinnettä ylös positiivinen): $F_\mu - mg\sin\alpha = ma$, kun $F_\mu = \mu mg\cos\alpha$, joten $\mu mg\cos\alpha - mg\sin\alpha = ma$ ja $a = g(\mu\cos\alpha - \sin\alpha)$. Liikeyhtälöstä $v^2 = v_0^2 - 2as$ ja ehdosta $v = 0$ saadaan matka $s = \dfrac{v_0^2}{2a}$
+**Kaava:** $\Sigma\overline{F} = m\overline{a}$, kun $a$ on hidastuvuuden suuruus. Vaakasuoralla $y$: $N - mg = 0$, joten $N = mg$, ja $x$: $F_\mu = ma$ kun $F_\mu = \mu N = \mu mg$, joten $\mu mg = ma$ ja $a = \mu g$. Alamäessä $y$: $N = mg\cos\alpha$ ja $x$ (rinnettä alas positiivinen, kuten kuviossa): $mg\sin\alpha - F_\mu = -ma$, kun $F_\mu = \mu mg\cos\alpha$, joten $\mu mg\cos\alpha - mg\sin\alpha = ma$ ja $a = g(\mu\cos\alpha - \sin\alpha)$. Liikeyhtälöstä $v^2 = v_0^2 - 2as$ ja ehdosta $v = 0$ saadaan matka $s = \dfrac{v_0^2}{2a}$
 **Muunnokset:** $v_0 = 80\,\text{km/h} = 80 : 3{,}6\,\text{m/s} = 22{,}22\,\text{m/s}$, ja $v_0^2 = 493{,}8\,\text{m}^2/\text{s}^2$.
 **Sijoitus:** Kohta a): $a_a = 0{,}75\cdot 9{,}81\,\text{m/s}^2 = 7{,}358\,\text{m/s}^2$ ja $s_a = \dfrac{493{,}8\,\text{m}^2/\text{s}^2}{2\cdot 7{,}358\,\text{m/s}^2} = 33{,}6\,\text{m}$. Kohdat b) ja c):
 ```latex
@@ -416,7 +416,7 @@ akselit 0
 
 **Arvio päässä.** Paino on noin $1000\,\text{N}$ ja puolet siitä on noin $500\,\text{N}$. Suuruusluokka on noin $10^{3}\,\text{N}$.
 
-**Tarkempi lasku.** $$\begin{aligned} &F \\ &= 0{,}5 \cdot 100\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\approx 490\,\text{N} \end{aligned}$$, eli $4{,}9\cdot10^{2}\,\text{N}$. Kerroin $4{,}9$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{N}$.
+**Tarkempi lasku.** $$\begin{aligned} &F \\ &= 0{,}5 \cdot 100\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\approx 490\,\text{N} \end{aligned}$$, eli $4{,}9\cdot10^{2}\,\text{N}$. Kerroin $4{,}9$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{N}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{3}\,\text{N}$.
 

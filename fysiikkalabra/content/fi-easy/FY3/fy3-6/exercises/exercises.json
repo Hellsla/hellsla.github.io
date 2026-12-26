@@ -333,7 +333,7 @@
     {
       "id": "fy3-6-L3-01",
       "level": 3,
-      "text": "Ennen vanhaan savusaunan pesuvesi lämmitettiin pudottamalla kiukaan kuumia kiviä puusaaviin.\n\nSaavissa on $20\\,\\text{kg}$ järvivettä, jonka lämpötila on $10\\,{}^\\circ\\text{C}$. Kiuas on kuumentanut kivet $300\\,{}^\\circ\\text{C}$:een.\n\nKuinka monta kilogrammaa kiviä saaviin on pudotettava, jotta veden lämpötila nousee $40\\,{}^\\circ\\text{C}$:seen? Kivien ominaislämpökapasiteetti on $800\\,\\text{J/(kg}\\cdot\\text{K)}$. Oleta, ettei lämpöä siirry saaviin eikä ilmaan. Oleta myös, ettei vettä höyrysty. Perustele, mikä on kivien loppulämpötila. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+      "text": "Ennen vanhaan savusaunan pesuvesi lämmitettiin pudottamalla kiukaan kuumia kiviä puusaaviin.\n\nSaavissa on $20\\,\\text{kg}$ järvivettä, jonka lämpötila on $10\\,{}^\\circ\\text{C}$. Kiuas on kuumentanut kivet $300\\,{}^\\circ\\text{C}$:seen.\n\nKuinka monta kilogrammaa kiviä saaviin on pudotettava, jotta veden lämpötila nousee $40\\,{}^\\circ\\text{C}$:seen? Kivien ominaislämpökapasiteetti on $800\\,\\text{J/(kg}\\cdot\\text{K)}$. Oleta, ettei lämpöä siirry saaviin eikä ilmaan. Oleta myös, ettei vettä höyrysty. Perustele, mikä on kivien loppulämpötila. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 12,
       "unit": "kg",
       "tolerance": 0.02
@@ -357,7 +357,7 @@
     {
       "id": "fy3-6-L3-04",
       "level": 3,
-      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ vettä. Teho on koko ajan sama, $200\\,\\text{W}$. Veden lämpötila mitataan minuutin välein (esimerkkiaineisto). Huoneen lämpötila on $20\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Laske veden ominaislämpökapasiteetti ensimmäisen minuutin mittauksesta. Oleta, että lämpöhäviöt ovat vielä mitättömiä. Vertaa tulosta taulukkoarvoon.\n\nb) Selitä, miksi kuvaaja kaartuu, vaikka teho on vakio. Perustele, miksi ominaislämpökapasiteetti kannattaa määrittää kuvaajan alkuosasta.\n\nc) Käytä veden taulukkoarvoa ja laske, kuinka suuri keskimääräinen lämpöhäviön teho on välillä $480\\text{–}600\\,\\text{s}$. Anna c)-kohdan tulos watteina vastauslaatikkoon.",
+      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ vettä. Teho on koko ajan sama, $200\\,\\text{W}$. Veden lämpötila mitataan minuutin välein (esimerkkiaineisto). Huoneen lämpötila on $20\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Laske veden ominaislämpökapasiteetti ensimmäisen minuutin mittauksesta. Oleta, että lämpöhäviöt ovat vielä mitättömiä. Vertaa tulosta taulukkoarvoon.\n\nb) Selitä, miksi lämpötilan nousu hidastuu, vaikka teho on vakio. Perustele, miksi ominaislämpökapasiteetti kannattaa määrittää mittauksen alkuosasta.\n\nc) Käytä veden taulukkoarvoa ja laske, kuinka suuri keskimääräinen lämpöhäviön teho on välillä $480\\text{–}600\\,\\text{s}$. Anna c)-kohdan tulos watteina vastauslaatikkoon.",
       "kind": [
         "data",
         "experiment",

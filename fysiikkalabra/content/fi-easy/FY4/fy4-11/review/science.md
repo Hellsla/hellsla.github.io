@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 18c8869929ad0571
+CONTENT-HASH: 20cf22a4234d4d1e
 
 ## Blocking
 
 ## Polish
-- inquiry.json:31 (and the three feedbacks) — the data have two significant figures, but 300 N reads as three by the house rule — could be written $3{,}0 \cdot 10^2\,\text{N}$.
+
 
 ## Checked
-- Delta review: only the packet and its diff were read, not the rest of the lesson. The files the packet marks "text change approved by the teacher" were not opened.
-- New recall item: the wall stops the ball, so |Δp| = 3.0 kg·m/s and F = |Δp|/Δt = 3.0/0.010 = 300 N; the unit kg·m/s² = N is right. "Average force" and "stops" are stated, so the model's condition is there.
-- Exactly one option is correct. 0.030 N is the product 3.0 · 0.010 and 3.0 N is the bare momentum change; both feedbacks name that mistake correctly.
-- The item agrees with the impulse law in the prerequisite list and stays inside FY4's scope.
+batch delta review: μ₀mg = ma_max gives a_max = μ₀g only with no other horizontal force; the summary now says so, as lesson.md:15 and :218 do. Recomputed for the tasks the diff touches: s_r 13.9 and 27.8 m, s_j 10.7 and 42.9 m, s_p 24.6 and 70.6 m, impact speed 40.7 km/h at 60 km/h with 25 m. "Simulaation lukemat" and the new prompt sentence match the criterion and the model answer. The five figure lines change only a label colour (read in the source; captures not opened). Hash the same at the start and the end.

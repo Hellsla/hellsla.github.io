@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ce3948d5dd093ac9
+CONTENT-HASH: 669e068422fb8e9c
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi/FY4/fy4-7/lesson.md:78 — '9,81 m/s' ei kytkeydy g:hen ennen t = v/g (earlier item) — add 'eli putoamiskiihtyvyyden g verran'.
-- content/fi/FY4/fy4-7/inquiry.json (pr-nousu) — the worked h = v²/2g still hints at prediction 1 (older than this diff) — consider giving only the number and time there.
+- inquiry.json:19 — "nopeutensa ... kaksinkertaistuu" can be read as the speed growing during one ride. — "Kun hän ajaa rampin juurelle kaksinkertaisella nopeudella ($6{,}0\,\text{m/s}$ eikä $3{,}0\,\text{m/s}$), hän nousee neljä kertaa korkeammalle."
+- inquiry.json:394 — Johtopäätös requires exp-1–3 but sits with exp-3 in the closed "Lisää tutkittavaa" box, so the core conclusion reads as extra. — Add `"core": true` to `johtopaatos`, or conclude from the core experiments only.
+- lesson.md:78 — The E_k derivation is one dense paragraph: throw, ramp distance, energy. — Split into three, with the ramp chain in display form.
+- lesson.md:250 — Tiivistelmä's "tee työtä" uses work, which the lesson never introduces. — "Kun kitkaa, ilmanvastusta tai muita ulkoisia työntöjä ja vetoja ei ole, mekaaninen energia pysyy samana."
+- lesson.md:188 — The roller-coaster caption "... aurinkoisena päivänä" teaches nothing. — "Silmukan huipulla vaunun potentiaalienergia on suurempi ja liike-energia pienempi kuin silmukan alaosassa."
 
 ## Checked
-- Judged only the diff since c6e8d1d572; unchanged content rests on the previous PASS. No captures opened (text and number changes only).
-- Sovella now uses 60 km/h: 14.2 m (14 m, about the fifth storey), mistake values 183.5 and 28.32 recomputed; hints and solution consistent, answer not shown before acting.
-- The pr-nousu feedback no longer states the square dependence in words before prediction 1, and it leads on to the cart task.
+- Delta: hook (inquiry.json) no longer states 0,46 m and 1,8 m, so the retrieval item's answer is no longer disclosed before the student commits.
+- Hook still gives the phenomenon (2× speed, 4× height) that the opening question, reflection and final explain task refer back to; none of them needs the removed heights.
+- Finnish of the new sentence is grammatical; unit markup correct.
+- 390 px capture of Pohdinta: text, question and retrieval card legible, nothing clipped.
+- Rest of the lesson as approved earlier; exercise set not judged.

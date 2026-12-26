@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: dca935b6432cce5d
+CONTENT-HASH: 81c9f6bf3214e8d6
 
 ## Blocking
+none
 
 ## Polish
-- content/fi/FY5/fy5-6/exercises/solutions.md — several Periaate paragraphs state the equation before the diagram below them (e.g. L1-01) — place the `<svg>` before the sentence with the equation.
+- content/fi/FY5/fy5-6/exercises/solutions.md:359 — 'Kun Jupiter on mukana eli viiden planeetan taulukossa' reads awkwardly — 'Viiden planeetan taulukossa, jossa myös Jupiter on mukana, suhteet eroavat toisistaan alle $0{,}4\,\%$.'
 
 ## Checked
-- Read all exercises and solutions (in the lesson packet), plus the later L3-02 addition.
-- Counts and levels above the minimums; no task copies the worked example's calculation.
-- New diagrams (rendered): one gravitational force towards the named centre, v and a_n beside the body, nothing clipped; right body and central body in each.
-- L2-07 diagram draws F1 and F2 in ratio 1:4 with equal a_n, which supports the error analysis.
-- Diagrams are only in solutions, so no task is given away.
-- L3-02 now explains why air resistance is left out of the diagram.
-- Solutions are stepwise and followable.
+- Delta only: γM = 3,98438·10¹⁴ m³/s² used consistently; r, 649,9 N and F₂ = 15 496 N agree with it.
+- Kepler paragraph now separates the 0,2 % (Mercury–Mars) and 0,4 % (with Jupiter) statements.
+- Order-of-magnitude limit √10 ≈ 3,2 stated and applied correctly.

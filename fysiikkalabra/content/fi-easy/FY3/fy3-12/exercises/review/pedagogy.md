@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ccbf3ffec03ab969
+CONTENT-HASH: 1f28a48406bc3eb6
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-12/exercises/solutions.md:95 — ehto ja seuraus ovat nyt erillisinä lauseina ilman sidesanaa — aloita jälkimmäinen lause: "Siksi energian säilymislain mukaan ..."
+None.
 
 ## Checked
-- Delta: flask task: conservation of energy now leads directly to the equality of the coffee's energy decrease and Pt.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
-- Judged from the packet diff; captures not opened.
+- Delta: "säteilyn intensiteetti (teho pinta-alaa kohti)" explains the new term at first use in the solution and is used consistently after it.
+- "osuus a heijastuu pois" is clearer than the earlier wording.
+- L3-01: c is given in the task text, so "Annettu" without "taulukosta" is right.
+- Judged from the packet diff and the two task texts; captures not opened.

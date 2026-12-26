@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8ead52ac2ddde5bd
+CONTENT-HASH: 7c1461617d1e5b57
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
-- New figure task-lamps (L3-03), seen rendered: 12 V source, 20 Ω from the plus terminal to the junction, two 60 Ω lamps in parallel back to the minus terminal, which is marked 0 V. It shows the circuit before a lamp is removed, with no unknown potential or current given away. The render was made before the 12 V label moved 12 units right; that move was checked in the code. Its description says the same.
-- L3-03 recomputed with the junction law: 7,2 V with two lamps, 9,0 V with one, change +1,8 V. The task's hint value 9 is the new potential, as its feedback says.
-- One script recomputed all 18 numeric answers (the values read from the graph and figures taken from answers.py); exercises.json and answers.py agree. L3-04: 0,20, 0,30 and 0,10 A, 3,3 W on both sides.
-- Content hash the same at the start and the end.
+- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
+- "SI-yksiköissä ilman etuliitteitä" is right for volts, ohms and amperes.
+- L2-07: potential −3,0 V, sign and reason right; only the word opiskelija changed.
+- L3-04: 630 : 2100 = 0,30 A, 0,20 A and 0,10 A; 2,4 + 0,90 = 1,2 + 1,8 + 0,30 = 3,3 W.
+- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).

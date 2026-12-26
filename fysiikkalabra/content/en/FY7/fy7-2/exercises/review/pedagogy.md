@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 48f095db05f44b4f
+CONTENT-HASH: 0b0fe2839612388d
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/en/FY7/fy7-2/exercises/solutions.md (Given lines of proton and deuteron tasks, L3 cyclotron) — Given says $q$ while the formulas use $|q|$ (and $qU$, $q^2$) — add once "for a positive ion $|q| = q$".
 
 ## Checked
-- Delta only: the diff read in context; screenshots not needed (wording only).
-- The new wording says the magnetic force leaves the speed unchanged and turns the direction; it no longer suggests there is no acceleration.
-- Feedback still names the misconception and repairs it; nothing new is disclosed early.
-- Solutions L1-06 and the period task still explain the principle; other changes in the diff (math markup, small wording) read correctly.
-- No remaining "does not accelerate" wording about the magnetic force in the fy7-2 files (grep).
-- Hash identical at start and end.
+- Delta: $|q|$ notation in texts, feedback and solutions matches the lesson formula and glossary.
+- Added digits (1.4215, 1.915) recomputed; chains are consistent.
+- "Magnitude of the charge" wording is clear; no new trap for electrons.
+- Order-of-magnitude note explains the boundary; no answer disclosed early.
+- Language checked: en. Hash unchanged at start and end.

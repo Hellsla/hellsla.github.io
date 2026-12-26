@@ -496,14 +496,14 @@
    "luku": "fy8-2",
    "aihe": "fy8-kvantti-ilmioiden-sovellukset",
    "kasite": "Fluoresenssi",
-   "maaritelma": "Absorboidun energian jälkeen valo syntyy nopeasti viritystilan purkautuessa."
+   "maaritelma": "Aine absorboi energiaa ja lähettää lähes heti valoa, kun viritystila purkautuu."
   },
   {
    "id": "fy8-fosforenssi",
    "moduuli": "FY8",
    "luku": null,
    "aihe": "fy8-kvantti-ilmioiden-sovellukset",
-   "kasite": "Fosforenssi",
+   "kasite": "Fosforesenssi",
    "maaritelma": "Viritystila purkautuu hitaasti, joten aine voi lähettää valoa vielä virityksen päätyttyä."
   },
   {
@@ -512,7 +512,7 @@
    "luku": "fy8-7",
    "aihe": "fy8-kvantti-ilmioiden-sovellukset",
    "kasite": "Stimuloitu emissio",
-   "maaritelma": "Fotoni saa virittyneen atomin emittoimaan toisen samanenergisen fotonin."
+   "maaritelma": "Fotoni saa virittyneen atomin emittoimaan toisen fotonin, jolla on sama energia, suunta, vaihe ja polarisaatio."
   },
   {
    "id": "fy8-laser",
@@ -752,7 +752,7 @@
    "luku": "fy8-8",
    "aihe": "fy8-radioaktiivisuus",
    "kasite": "Radioaktiivisuus",
-   "maaritelma": "Epästabiili atomiydin muuttuu itsestään toiseksi ytimeksi ja lähettää samalla säteilyä."
+   "maaritelma": "Epästabiili atomiydin hajoaa itsestään ja lähettää samalla säteilyä. Alfa- ja beetahajoamisessa syntyy toinen ydinlaji, gammahajoamisessa ydinlaji pysyy samana."
   },
   {
    "id": "fy8-emoydin",
@@ -864,7 +864,7 @@
    "luku": "fy8-9",
    "aihe": "fy8-hajoamislaki",
    "kasite": "Hajoamisvakio",
-   "maaritelma": "Kuvaa yksittäisen radioaktiivisen ytimen hajoamisen todennäköisyyttä aikayksikössä."
+   "maaritelma": "Kuvaa yksittäisen radioaktiivisen ytimen hajoamistodennäköisyyttä aikayksikköä kohti."
   },
   {
    "id": "fy8-puoliintumisaika",
@@ -872,7 +872,7 @@
    "luku": "fy8-9",
    "aihe": "fy8-hajoamislaki",
    "kasite": "Puoliintumisaika",
-   "maaritelma": "Aika, jossa radioaktiivisten ydinten lukumäärä ja näytteen aktiivisuus pienenevät puoleen."
+   "maaritelma": "Aika, jossa radioaktiivisten ydinten lukumäärä ja näytteen aktiivisuus pienenevät keskimäärin puoleen."
   },
   {
    "id": "fy8-hajoamislaki",
@@ -916,7 +916,7 @@
    "luku": "fy8-12",
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Säteilyn vaimeneminen",
-   "maaritelma": "Gammasäteilyn intensiteetti pienenee aineessa eksponentiaalisesti esteen paksuuden $d$ kasvaessa.",
+   "maaritelma": "Kapean gammasäteilykeilan intensiteetti pienenee aineessa eksponentiaalisesti esteen paksuuden $d$ kasvaessa, kun sironnut säteily ei juuri pääse ilmaisimeen.",
    "kaava": "I = I_0 e^{-\\mu d}",
    "kaava_puhe": "I on I nolla kertaa e potenssiin miinus myy d"
   },
@@ -936,7 +936,7 @@
    "luku": "fy8-12",
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Puoliintumispaksuus",
-   "maaritelma": "Ainekerroksen paksuus, joka pienentää säteilyn intensiteetin puoleen."
+   "maaritelma": "Ainekerroksen paksuus, joka pienentää säteilyn intensiteetin puoleen. Se riippuu aineesta ja fotonien energiasta."
   },
   {
    "id": "fy8-etaisyyden-nelion-laki",
@@ -944,7 +944,7 @@
    "luku": null,
    "aihe": "fy8-sateilyn-vaimeneminen",
    "kasite": "Etäisyyden neliön laki",
-   "maaritelma": "Pistemäisen lähteen säteilyn intensiteetti on kääntäen verrannollinen etäisyyden neliöön.",
+   "maaritelma": "Pistemäisen lähteen säteilyn intensiteetti on kääntäen verrannollinen etäisyyden neliöön, kun väliaine ei juuri vaimenna eikä sirota säteilyä.",
    "kaava": "I \\propto \\dfrac{1}{r^2}",
    "kaava_puhe": "I on verrannollinen yksi per r toiseen"
   },
@@ -1228,7 +1228,7 @@
    "luku": "fy8-16",
    "aihe": "fy8-maailmankaikkeus",
    "kasite": "Kosminen inflaatio",
-   "maaritelma": "Varhaisen maailmankaikkeuden erittäin nopea laajenemisvaihe."
+   "maaritelma": "Hypoteesin mukainen erittäin nopea laajenemisvaihe aivan maailmankaikkeuden alussa; sitä ei ole suoraan havaittu."
   },
   {
    "id": "fy8-nukleosynteesi",

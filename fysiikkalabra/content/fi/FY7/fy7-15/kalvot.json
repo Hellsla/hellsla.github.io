@@ -78,7 +78,7 @@
      "p": "**Lineaarisesti polarisoitunut** valo: värähtely koko ajan samassa suunnassa."
     },
     {
-     "p": "Ääni on pitkittäistä aaltoa, joten sitä ei voi polarisoida."
+     "p": "Ilmassa etenevä ääni on pitkittäistä aaltoa, joten sitä ei voi polarisoida."
     }
    ],
    "right": [
@@ -325,7 +325,7 @@
    "cols": "",
    "left": [
     {
-     "p": "**Brewsterin kulmassa** heijastunut valo on **täysin** polarisoitunutta, ja $\\alpha_2 = 90^\\circ - \\alpha_\\text{B}$.",
+     "p": "**Brewsterin kulmassa** läpinäkyvän aineen pinnasta heijastunut valo on **täysin** polarisoitunutta, ja $\\alpha_2 = 90^\\circ - \\alpha_\\text{B}$.",
      "f": false
     },
     {

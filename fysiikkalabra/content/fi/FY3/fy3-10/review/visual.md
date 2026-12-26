@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: dddee7e133db666d
+CONTENT-HASH: 4cd40d018dfaa612
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: top-390, fig-1-390, intro-1280 (new hero picture), example-390-1.
-- The corrected word "yksikköineen" lies below example part 1: judged from the diff. Contact sheets not opened.
+- batch delta review: sim-390, figures 1-4 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

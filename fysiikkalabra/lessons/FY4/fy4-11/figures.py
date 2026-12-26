@@ -4,6 +4,7 @@ assumptions t_r = 1,0 s and a = 9,0 m/s² on a dry road; lesson-answers.py compu
 figures use rounded example values (a 75 kg occupant, 50 km/h, Δt 0,10 s with the belt, 0,010 s without), labelled as
 such. Velocity is blue, acceleration orange and forces red (FBD.motion, FBD.force); the reaction distance is green and
 the braking distance copper in every figure and in the simulation."""
+import functools
 import math
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, COPPER, ICE, GLASS,
                     COLD, COLD_LIGHT, HOT, HOT_LIGHT, HEAT, HEAT_LIGHT, GOOD, GOOD_LIGHT, IRON, ALUMINIUM, METAL_EDGE, n, fi)
@@ -244,6 +245,22 @@ def ex_tv_tyyny():
     f.tex(ax.X(0.03) - 26, ax.Y(7.5) - 4, r"\text{A}", "middle", COPPER)
     f.tex(ax.X(0.09) + 10, ax.Y(6.0) - 14, r"\text{B}", "middle", COLD)
     return f.svg()
+
+
+TEXT_DARK = {"#b8622d": "#9c4f22", "#e8590c": "#b84700"}   # B 1032: figure texts only; arrows, lines and fills unchanged
+
+
+def _dark(fn):
+    @functools.wraps(fn)
+    def figure():
+        svg = fn()
+        for old, new in TEXT_DARK.items():
+            svg = svg.replace(f"color:{old}", f"color:{new}")
+        return svg
+    return figure
+
+
+pysahtyminen, jarrutus, tormays, tF, ex_tv_tyyny = map(_dark, (pysahtyminen, jarrutus, tormays, tF, ex_tv_tyyny))
 
 
 FIGURES = {"hero": hero, "pysahtyminen": pysahtyminen, "jarrutus": jarrutus, "tormays": tormays, "tv": tv, "tF": tF,

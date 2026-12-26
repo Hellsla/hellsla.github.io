@@ -358,7 +358,7 @@ N &= 25\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\
 &= 185\,\text{N}
 \end{aligned}
 ```
-**Vastaus:** a) Voimakuvio ja yhtälöt ovat yllä. b) $a \approx 0{,}80\,\text{m/s}^2$. c) $F_\mu \approx 84\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, koska massassa ja kulmassa on kaksi numeroa. d) $N \approx 185\,\text{N} \approx 1{,}9\cdot 10^2\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa kuten massassa ja kulmassa. Tukivoima on painoa $245\,\text{N}$ pienempi. Syy on, että köyden pystykomponentti $T\sin\alpha = 60\,\text{N}$ kannattelee osan painosta. Lattian tarvitsee tukea vain loppuosa: $N + T\sin\alpha = mg$.
+**Vastaus:** a) Voimakuvio ja yhtälöt ovat yllä. b) $a \approx 0{,}80\,\text{m/s}^2$. c) $F_\mu \approx 84\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, koska massassa ja kulmassa on kaksi numeroa. d) $N \approx 185\,\text{N} \approx 1{,}9\cdot 10^2\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa kuten massassa ja kulmassa. Tukivoima on pienempi kuin paino $245\,\text{N}$. Syy on, että köyden pystykomponentti $T\sin\alpha = 60\,\text{N}$ kannattelee osan painosta. Lattian tarvitsee tukea vain loppuosa: $N + T\sin\alpha = mg$.
 **Järkevyys:** Köyden vaakakomponentti $104\,\text{N}$ on suurempi kuin kitka $84\,\text{N}$. Siksi kokonaisvoima $20\,\text{N}$ osoittaa eteenpäin ja laatikko kiihtyy, kuten taulukko näyttää. Kokonaisvoima $ma = 20\,\text{N}$ on noin viidennes vaakakomponentista. Tarkistus pystysuunnassa: $185\,\text{N} + 60\,\text{N} = 245\,\text{N} = mg$.
 
 ## fy4-5-L3-05
@@ -418,7 +418,7 @@ Siis $F = F_\mu$ ja $N = G$, joten vastakkaisten nuolten pitää olla yhtä pitk
 **Kysytty:** kappaleen kiihtyvyyden suuruus $a$ yksikössä $\text{m/s}^2$. Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu.
 **Periaate:** Kokonaisvoima on kaikkien voimien vektorisumma. Newtonin toisen lain mukaan kokonaisvoima määrää kiihtyvyyden. Pystysuunnassa paino ja jään tukivoima kumoavat toisensa. Siksi vain kuvan vaakasuorat voimat ratkaisevat.
 **Kuvaajan lukeminen:** Kumpikin nuoli alkaa kappaleen kulmasta ja päättyy ruudukon risteykseen. Komponentit luetaan ruutujen määristä. Nuoli $\overline{F}_1$ kulkee $5$ ruutua oikealle ja $6$ ruutua ylös. Nuoli $\overline{F}_2$ kulkee $2$ ruutua vasemmalle ja $2$ ruutua alas. Yksi ruutu on $2{,}0\,\text{N}$.
-**Voimakuvio:** Kappale on suorakulmio ylhäältä katsottuna. Akseli $x$ osoittaa oikealle ja $y$ ylös. Voimat $\overline{F}_1$ ja $\overline{F}_2$ lähtevät kappaleen kulmista kuten kuvassa.
+**Voimakuvio:** Kappale on suorakulmio ylhäältä katsottuna. Akseli $x$ osoittaa oikealle ja $y$ ylös. Voimat $\overline{F}_1$ ja $\overline{F}_2$ on piirretty samoihin suuntiin kuin tehtävän kuvassa. Niiden pituudet ovat samassa suhteessa.
 ```voimakuvio
 F_1 15,62 50,19
 F_2 5,657 225

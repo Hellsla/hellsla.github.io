@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4806674ded57777e
+CONTENT-HASH: b9bb10d7ec1ada62
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json hissi-data, Vastaus — carried over, not re-checked: "koska tulos on erotus" is a thin reason.
+- [Minor] inquiry.json transfer solution — "45 kJ/40 m" (twice) writes a division in text with a slash — use a colon, "$45\,\text{kJ} : 40\,\text{m}$".
 
 ## Checked
-- The packet diff is empty and the hash equals the version passed before; fy4-16 contact-1 (current captures) shows the opening, figures and first stages intact.
+- batch delta review: contact-1,2,3, stage-sovella-390-3, fig-row-1280, own 390 px renders of the transfer solution with force diagram and of the Johtopäätös prompt (redone after the "taulukon" edit).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 15d081b558112512
+CONTENT-HASH: 4382f64601fbcdb3
 
 ## Blocking
--
+- None.
 
 ## Polish
--
+- None.
 
 ## Checked
-- batch delta review: listed fig-N-390 captures (montage at native width), sim-390 and fig-row-1280 of this lesson
+- batch delta review: the diff, plus fy6-4-sim-390, fig-1–7-390, fig-row-1280, theory-1280 (fi) (current captures; fig and row captures viewed together on one sheet).

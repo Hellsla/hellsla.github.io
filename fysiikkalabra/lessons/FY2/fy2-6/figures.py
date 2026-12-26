@@ -172,7 +172,7 @@ def _plant_frame(fid, label, name):
 
 
 def opt_wind():
-    f = _plant_frame("fy26-o-wind", "Vaihtoehto: tuulivoimala. Kaksi tuulivoimalaa, joiden roottorit pyörivät, vihreällä maalla.", "tuulivoimala")
+    f = _plant_frame("fy26-o-wind", "Vaihtoehto: tuulivoimala. Kaksi tuulivoimalaa, joiden roottorit pyörivät.", "tuulivoimala")
     H.wind_turbine(f, 220, 232, 150, 0.5, 1.35)
     H.wind_turbine(f, 410, 232, 120, 1.7, 1.1)
     return f.svg()
