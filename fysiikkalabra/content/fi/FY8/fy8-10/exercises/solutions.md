@@ -167,7 +167,7 @@ $$.
 
 \end{aligned}
 
-$$. Elektronin massa on tuhannesosia atomimassayksiköstä, joten energia on alle yksi megaelektronivoltti, kun taas ytimien sidosenergiat ovat megaelektronivolteista lähes kahteen tuhanteen megaelektronivolttiin.
+$$. Elektronin massa on noin puoli tuhannesosaa atomimassayksiköstä, joten energia on alle yksi megaelektronivoltti, kun taas ytimien sidosenergiat ovat megaelektronivolteista lähes kahteen tuhanteen megaelektronivolttiin.
 
 ## fy8-10-L1-08
 **Kysytty:** mitä sidosenergian nukleonia kohti suurin arvo (nikkeli-62, rauta-56 lähes yhtä suuri) kertoo.
@@ -445,7 +445,7 @@ Sidosenergia on noin $1560\,\text{MeV}$, joten lähin vaihtoehto on noin $1600\,
 Järkevyys: sidosenergia nukleonia kohti $7{,}9\,\text{MeV}$ sopii raskaille ytimille, joilla se on hieman pienempi kuin raudan noin $8{,}8\,\text{MeV}$, ja massavaje $1{,}674\,\text{u}$ on noin $0{,}8\,\%$ atomin massasta.
 
 ## fy8-10-L3-01
-**Annettu:** $m({}^{4}\text{He}) = 4{,}002603\,\text{u}$, $m({}^{3}\text{He}) = 3{,}016029\,\text{u}$, $m_\text{n} = 1{,}008665\,\text{u}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$, vertailuarvo $\tfrac{E_\text{B}}{A} = 7{,}07\,\text{MeV}$
+**Annettu:** $m({}^{4}\text{He}) = 4{,}002603\,\text{u}$, $m({}^{3}\text{He}) = 3{,}016029\,\text{u}$, $m_\text{n} = 1{,}008665\,\text{u}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$
 
 **Kysytty:** neutronin irrottamiseen tarvittava energia $E$ megaelektronivoltteina
 
@@ -535,7 +535,7 @@ $$. Energiaa vapautuu, koska helium-4 on sidosenergiakäyrällä paljon ylempän
 
 **Vastaus:** $2{,}80 \cdot 10^{-12}\,\text{kg}$, kolme merkitsevää numeroa kuten massassa, ominaislämpökapasiteetissa ja lämpötilan muutoksessa.
 
-**Järkevyys:** Massan muutos on noin kolme biljoonasosaa veden massasta, paljon alle minkään vaa'an tarkkuuden. Siksi massan ja energian ekvivalenssi näkyy käytännössä vain ydinreaktioissa, joissa massavaje on lähes prosentti.
+**Järkevyys:** Massan muutos on noin kolme biljoonasosaa veden massasta, paljon alle minkään vaa'an tarkkuuden. Siksi massan muutos havaitaan käytännössä vasta ydinreaktioissa: uraanin fissiossa massa pienenee noin $0{,}1\,\%$ ja vedyn fuusiossa heliumiksi noin $0{,}7\,\%$.
 
 ## fy8-10-L3-04
 **Annettu:** taulukon atomimassat ja $\tfrac{E_\text{B}}{A}$-arvot, $m_\text{n} = 1{,}008665\,\text{u}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$, $1\,\text{u} = 1{,}66054 \cdot 10^{-27}\,\text{kg}$, $1\,\text{MeV} = 1{,}602177 \cdot 10^{-13}\,\text{J}$, näytteen massa $m = 1{,}00\,\text{g}$
@@ -763,7 +763,7 @@ $$, joten osuus on $\dfrac{4{,}9 \cdot 10^{29}\,\text{kg}}{1{,}4 \cdot 10^{31}\,
 
 **Järkevyys:** Tähden teho on noin $26$ Aurinkoa ($3{,}83 \cdot 10^{26}\,\text{W}$), ja Aurinko muuttaa heliumiksi noin $6 \cdot 10^{11}\,\text{kg}$ vetyä sekunnissa eli noin $1{,}9 \cdot 10^{19}\,\text{kg}$ vuodessa; kertomalla tämä $26$:lla saadaan noin $5 \cdot 10^{20}\,\text{kg}$, mikä täsmää tulokseen. Oletetaan, että koko vety on käytettävissä (todellisuudessa vain ydin fuusioituu, joten osuus ytimen vedystä on suurempi).
 
-Vetyä kuluu miljardissa vuodessa vain $3{,}5\,\%$ varastosta, joten teho ei muutu vedyn vähenemisen vuoksi paljon ja vakiotehon oletus on tällä aikavälillä kohtuullinen. Massan väheneminen säteilyn vuoksi, $3{,}5 \cdot 10^{18}\,\text{kg}$, on vain $1{,}8 \cdot 10^{-13}$ tähden massasta.
+Vetyä kuluu miljardissa vuodessa vain $3{,}5\,\%$ koko varastosta. Jos kaikki vety olisi käytettävissä, vakiotehon oletus olisi kohtuullinen. Jos fuusioon osallistuu vain ydin, esimerkiksi kymmenesosa tähden massasta, ytimen vedystä kuluu samassa ajassa noin $35\,\%$. Silloin teho ei todennäköisesti pysy samana, joten oletus on vain karkea arvio. Massan väheneminen säteilyn vuoksi, $3{,}5 \cdot 10^{18}\,\text{kg}$, on vain $1{,}8 \cdot 10^{-13}$ tähden massasta.
 
 ## fy8-10-L1-09
 **Annettu:** MAFY-taulukosta (*Hiukkasten ominaisuuksia*) $m_\text{p} = 1{,}007\,276\,466\,621\,\text{u}$, $m_\text{n} = 1{,}008\,664\,915\,95\,\text{u}$ ja $m_\text{d} = 2{,}013\,553\,2001\,\text{u}$; $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$

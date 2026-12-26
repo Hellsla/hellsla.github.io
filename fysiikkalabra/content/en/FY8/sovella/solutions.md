@@ -89,7 +89,7 @@ Atomic masses include the electrons: a plutonium atom has $94$ electrons, a uran
 **Formula:** $$\begin{aligned} P &= AQ \\ A &= \dfrac{P}{Q} \\ A &= \lambda N \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \\ N &= \dfrac{A}{\lambda} \\ m &= N m_\text{Pu} \end{aligned}$$
 **Conversions:** $Q = 5.594 \cdot 10^{6} \cdot 1.602 \cdot 10^{-19}\,\text{J} = 8.961 \cdot 10^{-13}\,\text{J}$. $T_{1/2} = 87.7 \cdot 365.25 \cdot 24 \cdot 3600\,\text{s} = 2.768 \cdot 10^{9}\,\text{s}$. $$\begin{aligned} m_\text{Pu} &= 238.049560 \\ &\cdot 1.66054 \cdot 10^{-27}\,\text{kg} \\ &= 3.953 \cdot 10^{-25}\,\text{kg} \end{aligned}$$.
 **Substitution:** $A = \dfrac{2000\,\text{W}}{8.961 \cdot 10^{-13}\,\text{J}} = 2.232 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, $\lambda = \dfrac{0.6931}{2.768 \cdot 10^{9}\,\text{s}} = 2.505 \cdot 10^{-10}\,\tfrac{1}{\text{s}}$, $N = \dfrac{2.232 \cdot 10^{15}\,\tfrac{1}{\text{s}}}{2.505 \cdot 10^{-10}\,\tfrac{1}{\text{s}}} = 8.911 \cdot 10^{24}$ and $m = 8.911 \cdot 10^{24} \cdot 3.953 \cdot 10^{-25}\,\text{kg} = 3.52\,\text{kg}$. The plutonium in the plutonium dioxide is $4.8\,\text{kg} \cdot \dfrac{238}{238 + 2 \cdot 16} = 4.23\,\text{kg}$, so the fraction is $3.52\,\text{kg} : 4.23\,\text{kg} = 0.83$.
-**Answer:** The generator must contain about $m \approx 3.5\,\text{kg}$ of plutonium-238, two significant figures like the mass of the fuel. This is about $83\,\%$ of the plutonium of the generator.
+**Answer:** The generator must contain about $m \approx 3.5\,\text{kg}$ of plutonium-238, two significant figures, because the thermal power is given as an approximate value. This is about $83\,\%$ of the plutonium of the generator.
 **Reasonableness:** The fraction is below $100\,\%$, as it should be: in production other isotopes of plutonium come along with plutonium-238, and part of the plutonium-238 has decayed before the launch. The result also agrees with the known figure: plutonium-238 produces heat at about $2000\,\text{W} : 3520\,\text{g} \approx 0.57\,\tfrac{\text{W}}{\text{g}}$.
 
 ### c)
@@ -115,7 +115,7 @@ Plutonium is, however, very dangerous if it gets into the body, for example as i
 **Principle:** The thermal power is proportional to the activity, and the activity is proportional to the number of undecayed nuclei. So the thermal power decreases in the same way as the number of nuclei, according to the decay law. If the efficiency stays the same, the electrical power decreases in the same proportion.
 **Formula:** $P = P_0 \left(\tfrac{1}{2}\right)^{t / T_{1/2}}$
 **Conversions:** Not needed, because $t$ and $T_{1/2}$ are in the same unit.
-**Substitution:** $P = 2000\,\text{W} \cdot \left(\tfrac{1}{2}\right)^{14\,\text{a} / 87.7\,\text{a}} = 2000\,\text{W} \cdot 0.8953 = 1791\,\text{W}$ and the electrical power $110\,\text{W} \cdot 0.8953 = 98.5\,\text{W}$
+**Substitution:** $P = 2000\,\text{W} \cdot \left(\tfrac{1}{2}\right)^{14\,\text{a} / 87.7\,\text{a}} = 2000\,\text{W} \cdot 0.8953 = 1791\,\text{W}$ and the electrical power $110\,\text{W} \cdot 0.8953 = 98.48\,\text{W}$
 **Answer:** The thermal power is about $P \approx 1790\,\text{W}$, and with the same efficiency the electrical power would be about $98\,\text{W}$. The real electrical power decreases faster, because the thermocouples age and the efficiency decreases. The decay law therefore gives only an upper limit for the electrical power.
 **Reasonableness:** $14$ years is about a sixth of a half-life, so about $10\,\%$ of the power has been lost, clearly less than half. The generator is thus enough for a flight of decades.
 

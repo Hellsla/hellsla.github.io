@@ -624,7 +624,7 @@ In part c) about $1.5$ million tonnes of coal would be needed: in nuclear reacti
 
 **Answer:** $160\,\text{MeV}$. The readings are at the grid precision, so the result is an estimate with an uncertainty of about $\pm 20\,\text{MeV}$, and two significant figures are enough.
 
-**Reasonableness:** If no neutrons were released when uranium-235 splits, the binding energy per nucleon would increase by about $0.9\,\text{MeV}$, so $0.9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, which is close to $200\,\text{MeV}$. In the split of a lighter nucleus the increase is smaller and the energy a little less. The energy is positive and of the order of hundreds of millions of electronvolts, as in nuclear reactions.
+**Reasonableness:** If no neutrons were released when uranium-235 splits, the binding energy per nucleon would increase by about $0.9\,\text{MeV}$, so $0.9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, which is close to $200\,\text{MeV}$. In the split of a lighter nucleus the increase is smaller and the energy a little less. The energy is positive and of the order of hundreds of millions of electronvolts, as in the fission of heavy nuclei.
 
 ## fy8-11-L3-06
 **Given:** graph of the activity as a function of time, initial activity $A_0 = 720\,\text{kBq}$, target $A = 0.1\,\%\,A_0$

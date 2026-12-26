@@ -429,7 +429,7 @@ Pieni riipus ei voi pysäyttää radioaaltoja, jotka tulevat joka suunnasta koko
 
 **Vastaus:** $14\,\mu\text{eV}$, kaksi merkitsevää numeroa. Taajuudessa $3{,}5\,\text{GHz}$ on kaksi merkitsevää numeroa. Laatikko hyväksyy myös arvon $14{,}5\,\mu\text{eV}$. Radioaaltofotonin energia on noin miljoona kertaa pienempi kuin elektronin irrottamiseen tarvittava energia. Siksi radioaallot eivät ionisoi, vaikka intensiteetti olisi suuri. Gammafotonit ionisoivat, koska niiden energia on yli $10^{5}\,\text{eV}$.
 
-**Järkevyys:** Suuruusluokka: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$. Kun jaetaan luvulla $1{,}6 \cdot 10^{-19}$, saadaan noin $1{,}5 \cdot 10^{-5}\,\text{eV}$, kuten laskettiin. Radioaaltofotonin energia on miljoonasosia elektronivoltista. Ionisaatioon tarvitaan $10\,\text{eV}$ tai enemmän, joten ero on valtava.
+**Järkevyys:** Suuruusluokka: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$. Kun jaetaan luvulla $1{,}6 \cdot 10^{-19}$, saadaan noin $1{,}5 \cdot 10^{-5}\,\text{eV}$, kuten laskettiin. Radioaaltofotonin energia on miljoonasosia elektronivoltista. Ionisaatioon tarvitaan suuruusluokkaa $10\,\text{eV}$, joten ero on valtava.
 
 ## fy8-12-L3-04
 **Annettu:** lähde cesium-137 ($662\,\text{keV}$), paksuudet $d = 0$, $6$, $12$, $18$, $24$ ja $30\,\text{mm}$ ja pulssit $60\,\text{s}$:ssa $2640$, $1895$, $1330$, $950$, $685$ ja $495$; tausta $N_\text{t} = 40$; taulukon puoliintumispaksuudet lyijy $5{,}5\,\text{mm}$, rauta $12\,\text{mm}$, alumiini $34\,\text{mm}$, betoni $39\,\text{mm}$, vesi $81\,\text{mm}$
@@ -500,7 +500,7 @@ $$, kuten mitattiin. Kohdan d) perustelu: GM-putki havaitsee gammafotoneista vai
 
 **Periaate:** Todennäköisin vuorovaikutus on se, jonka osuus on taulukossa suurin. Jos energia on rivien välissä, katsotaan lähimpiä rivejä. Valosähköisen absorption todennäköisyys kasvaa voimakkaasti järjestysluvun mukana ja pienenee, kun energia kasvaa. Parinmuodostuksessa fotonin energia muuttuu kahden hiukkasen lepoenergiaksi ja liike-energiaksi. Energian säilymisen mukaan fotonin energian on siis oltava vähintään kahden elektronin lepoenergia.
 
-**Kuvaajan lukeminen:** (1) Vesi, $0{,}05\,\text{MeV}$: Compton $84\,\%$. (2) Lyijy, $0{,}05\,\text{MeV}$: valosähköinen $99\,\%$. (3) $662\,\text{keV}$ on rivien $0{,}5$ ja $1{,}0\,\text{MeV}$ välissä. Vedessä Comptonin osuus on molemmilla riveillä $100\,\%$. (4) Lyijy, $20\,\text{MeV}$: pari $88\,\%$.
+**Kuvaajan lukeminen:** (1) Vesi, $0{,}05\,\text{MeV}$: Compton $87\,\%$. (2) Lyijy, $0{,}05\,\text{MeV}$: valosähköinen $99\,\%$. (3) $662\,\text{keV}$ on rivien $0{,}5$ ja $1{,}0\,\text{MeV}$ välissä. Vedessä Comptonin osuus on molemmilla riveillä $100\,\%$. (4) Lyijy, $20\,\text{MeV}$: pari $88\,\%$.
 
 **Kaava:** $E_\gamma = 2m_ec^2 + E_\text{k}$, josta $E_\text{k} = E_\gamma - 2m_ec^2$
 
