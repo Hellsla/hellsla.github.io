@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: ab283da8c118e479
+VERDICT: PASS
+CONTENT-HASH: 4dad9e4fa77f273f
 
 ## Blocking
-- solutions.md:255 (L2-09, "Kuvaajan lukeminen") — A, internal consistency: the solution reads 25 J from the "sininen palkki", but the redrawn figure fy4-8/palkit-asteikko has no blue bar: the kinetic energy bar is now orange, and the figure's description says "oranssi palkki". — Write "oranssi palkki" (the numbers stay).
 
 ## Polish
 
 ## Checked
-- Mode: delta. Only the diff (L1-10 text, the redrawn bar figure) and the tasks it touches were judged. The figure was judged from its code and description, not from a capture.
-- L2-09 figure: bars at 40 J and 25 J on a scale with a tick every 5 J; the description gives the same values and the zero energies; the 15 J of friction work is not drawn. (40 J − 25 J) / 6.0 m = 2.5 N, key and solution agree.
-- L1-10: √(2·9.81·5.0) = 9.90 m/s; √10 = 3.162, so the stated limit "noin 3" is right and the order is 10¹ m/s.
-- The English solution of L2-09 (content/en, solutions.md:289) also says "blue bar"; it has its own review, but needs the same correction.
+- Mode: delta after a FAIL. Judged: the earlier Blocking item, the diff (L1-10, L2-09) and those two tasks with their options, feedback, solutions and answers.py lines; the other tasks stand on the earlier PASS.
+- Earlier Blocking item (L2-09, "sininen palkki") is fixed: solutions.md:255 says "oranssi palkki", as the figure's code and description do; no "sininen" is left in the Finnish exercise set.
+- L2-09 recomputed: W = 25 J − 40 J = −15 J, F = 15 J / 6.0 m = 2.5 N; key, solution and figure (bars at 40 J and 25 J) agree, and the friction work is not drawn.
+- L1-10 recomputed: √(2 · 9.81 · 5.0) = 9.90 m/s; 9.4–10.4 m/s for 4.5–5.5 m; √10 = 3.16, so "noin 3" is a right limit and 10¹ m/s is the only correct option.
+- The figure was judged from its code and description, not from a capture. The FY1 chapter name cited in L1-10 was not checked.
 - Hash the same at the start and the end.

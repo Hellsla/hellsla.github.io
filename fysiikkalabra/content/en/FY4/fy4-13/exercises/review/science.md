@@ -1,23 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 025693d7727420e1
+CONTENT-HASH: e9e46a4d3eb1bbb6
 
 ## Blocking
 
 ## Polish
-- solutions.md:191 (L3-01) — F is defined as the rope's force on the axle (down), but the wheel's diagram and equation use the axle's force on the wheel (up). 2T is right — say that the two are equal and opposite by the third law.
-- solutions.md:207 (L3-01) — the axle force is below the total weight "because the counterweight accelerates down", yet the cabin accelerates up — say that the heavier body accelerates down.
-- exercises.json:90, 337, 346 (L1-08, L3-02, L3-03) — air resistance is not said to be neglected, as in most tasks — add it.
-- exercises.json:50 (L1-06) — the pulley is light but not said to be frictionless, while the feedback uses one T for both bodies — add it. T < G₂ holds anyway.
-- figure malli-ketju (L2-01) — the crane's rope hangs from a hatched, fixed ceiling although the crates accelerate up — draw a crane hook instead.
+- exercises/solutions.md:191, 193 (L3-01) — F_axle is defined as the rope's force on the axle (down), but the wheel's diagram and equation use the axle's force on the wheel (up). 2T is right — say that the two are equal and opposite by the third law.
+- exercises/solutions.md:207 (L3-01) — the axle force is below the total weight "because the counterweight accelerates downward", yet the cabin accelerates up — say that the heavier body accelerates down.
 
 ## Checked
-- Mode: full. All 23 tasks and solutions read in full; every formula and number compared by script with the Finnish version: only the subscript F_axle differs.
-- Every numeric answer recomputed from the task text with own equations (each pair solved as a linear system): all agree within tolerance.
-- L2-05: slope 9.77 m/s². L2-06: 3.41 and 3.49 N. L2-07: 1.96 m/s². L2-08: T = 3.14 N in both. L3-01: 18.8 kN. L3-02: 0.4405 kg, rounded to the safe side.
-- L3-04: 0.50 m/s²; 15, 6.0, 27 kN; reordered 21 kN. L3-05: 0.920, 0.930, 0.877, 0.907 kg, mean 0.909 kg; 1.67 m/s. L3-06: 1.21 kg.
-- L3-04 now explains the equal coupling forces by the light coupling, not by the third law: right.
-- Mistake values of L2-09 and L3-06 match their feedback and lie outside the tolerance.
-- Each choice has one right option (L2-08 also one right reason); the feedback is right.
-- Figures viewed as rendered in the preview: crate and wagon arrows agree with 881, 491, 330, 294 N and 27, 15, 6 kN; the graph points and masses match the tasks; none gives its answer away.
-- Not opened: the packet's captures, and the small diagrams drawn from the solutions' data (I judged the data).
-- Hash the same at the start and the end.
+- Mode: delta. Read the diff and the whole tasks and solutions of L3-01, L2-09 and L3-06; the other tasks rest on the previous PASS, and its Polish items on them were not looked at again.
+- L3-01, new wording: with the motor and the brake disconnected only the weights and the rope act, so the 1200 kg counterweight accelerates down and the cabin up. This gives the reason for the free acceleration that the solution uses.
+- L3-01 recomputed: T = 9418 N, 2T = 18 835 N; the key is unchanged and right.
+- L2-09 and L3-06: the points are 0, 1.0, 2.0, 2.9 and 3.9 m/s at 0.5 s steps, so "almost on a straight line" is right. a = 1.95 m/s², T = 1.56 N, m₁ = 1.209 kg, all within the tolerances.
+- figures.json: since the last report only the texts of a two-sledge figure were added; no task or solution of this set shows that figure.
+- Captures not opened (the change is text). Hash the same at the start and the end.

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1850b7fef6d55780
+CONTENT-HASH: 12dddaca4b53577b
 
 ## Blocking
 (none)
 
 ## Polish
-- content/en/FY4/fy4-15/exercises/solutions.md, fy4-15-L2-10 — the readings are written 1020 and 1640 kW but justified as 'about two figures' — say the readings are accurate to about 20 kW, so the ratio is given to two figures.
+- content/en/FY4/fy4-15/exercises/solutions.md:327 — "The limit is about $3$" does not say which limit, and the chapter name is not italic — write "The dividing line between orders of magnitude is $\sqrt{10} \approx 3.2$ (chapter *Physics as a science and the scales of the universe*)."
 
 ## Checked
-- Delta: graph-reading tasks now 61 MWh and 1.6 with tolerance 0.05, which accepts reasonable readings.
-- Solutions use the same rounded readings and explain the precision.
-- Mistake feedback (unit, time unit, power instead of energy, cube ratio, speed ratio, difference) does not overlap the answers and repairs the step.
+- "Tens of megawatts or even over a hundred" matches hundreds of times 235 kW.
+- The order-of-magnitude rule is now justified and refers to the FY1 chapter by name.
+- The doubling sentence is clear.
+- Delta only (diff, brief, previous report); no captures opened.

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b056ccb6049c6936
+CONTENT-HASH: 64bd83fe58f79fed
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- L3-02 recomputed: 35.0 + 6.0²/(2·9.81) − 150·120/(500·9.81) = 35.0 + 1.835 − 3.670 = 33.165 m; key, answers.py and solution agree.
-- Rounding down to 33.1 m is right for an upper limit and is explained; 33.1 is inside the 2 % band.
-- Leaving out the first speed gives 31.33 m, now outside the band (32.5–33.8 m).
-- Model: normal force does no work, W = −Fs, speed just zero at the top; stated. Reasonableness 18 kJ ↔ 3.7 m and +1.8 m holds, and the hill is still lower than the first.
-- No old value (2.0 m/s, 0.204 m, 31.5 m) is left in the task or solution.
-- Only the changes since the last PASS were judged; the rest stands on that report. Hash the same at the start and the end.
+- L1-10: √(2 · 9.81 · 5.0) = 9.90 m/s; 9.9 is above √10 = 3.16, so 10¹ m/s; heights 4.5–5.5 m give 9.4–10.4 m/s, the same order. The added limit agrees with the options' feedback.
+- L2-09: the kinetic-energy bar is orange (#e8590c) in the drawing code, in its description and now in the solution; no "blue bar" is left in the set.
+- L2-09 bars: 40 J and 25 J by the code, on a 0–50 J scale with 5 J lines; W = −15 J, Fμ = 15/6.0 = 2.5 N; agrees with the key and answers.py.
+- L2-09 figure still gives all the data needed and neither the lost energy nor the force.
+- The figure was judged from its code; captures not opened.
+- Only the diff and the tasks it touches were judged; the rest stands on the previous PASS. Hash the same at the start and the end.

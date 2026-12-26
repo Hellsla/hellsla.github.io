@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c4ab3672cf1cbf1d
+CONTENT-HASH: 08b8c763c221f213
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY4/fy4-9/exercises/exercises.json, feedback for value 2.5 — does not say a full rectangle is too large (earlier finding) — add that the sloped ends are triangles.
+- content/en/FY4/fy4-9/exercises/solutions.md:160 — the subscript $v_\text{ka}$ is Finnish (keskiarvo) beside $\Delta t_\text{avg}$ and $F_\text{avg}$ — write $v_\text{avg}$.
+- content/en/FY4/fy4-9/exercises/solutions.md:111 — the answer no longer says why it has two significant figures — add "two significant figures like the mass $75\,\text{kg}$ and the time $0.12\,\text{s}$".
+- content/en/FY4/fy4-9/exercises/exercises.json:399 — the answer box ($57.6$, tolerance $2\,\%$) also accepts $58\,\text{km/h}$, which the solution rules out as over the limit — use answer $57$ with tolerance $0.01$ (all language versions).
 
 ## Checked
-- "The ball that stays on the floor" replaces "clay ball" consistently in part c, which keeps it apart from the clay ball of the other task; net force now named as support force plus weight.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).
+- L3-02: rounding the limit down is explained and clear.
+- Order-of-magnitude estimate now uses $3\cdot10^{2}$ consistently.
+- L-task $2.9\,\text{m/s}$ figure reason is now correct.
+- Delta only; unchanged content rests on the previous PASS. No captures opened.
