@@ -135,6 +135,7 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 - 110.9 Yhteiset: PED, STYLE, UX-10…15, QA-01, -02 ja -06; vastausruutu, joka näyttää a-kohdan c-kohdan sijasta (fy3-14-L3-04); sisäiset merkinnät ja tavutusvihjeet (arvion kohdat 28–29). **Varattu: claude/korjauslista-yhteiset**
 - 110.10 Selaintestaus: SIM-01…10 ja UX-01…09. **Varattu: claude/korjauslista-selain**
 - 110.11 Arvion todennäköisistä ongelmista opettajalle lista niistä, jotka muuttaisivat vastausta tai opetettavaa sisältöä; ei korjauksia ennen hyväksyntää.
+- 114 Kuvarivien tyhjät välit pois (opettaja 2026-12-25 "pääseekö näistä ylimääräisistä rivivaihdoista eroon"; jaettu): teksti jatkuu leveällä näytöllä kuvan vieressä. **Varattu: claude/tyhjat-valit**
 
 ## 111. Simulaatioiden viimeistely FY1–FY8 (opettaja 2026-12-25, B 1034; ohje `docs/audits/2026-12-25-simulaatiot/README.md`)
 
