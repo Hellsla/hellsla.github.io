@@ -137,3 +137,33 @@ Arkki: `arkki-3-pienet.png`, simulaatiot `arkki-3b-simulaatiot.png`.
 | fy2-6 ydinvoimalan jäähdytystorni | sisältövalinta ja uusi piirros |
 | fy2-6 `hero` voimajohtojen päät | pieniä maalattuja pätkiä koristekuvassa |
 | FY1-koe (1), FY1-sovella (2), FY2-rutiinit (3 tekstiä) | kokeen, Sovellan ja rutiinien omat katselmointiportit; rutiinien akselikuvien PNG:t (`assets/pics/fy2/rutiini-*.png`) ovat ennallaan |
+
+## 4. Tarkistusraportin P1 ja P2 (117.1, U1–U13; B 910 -korjauksia, koordinaattorin hyväksyttäväksi)
+
+Arkki pienistä kuvamuutoksista: `arkki-4-tarkistus-p2.png`.
+
+| Nro | Paikka | NYT | UUSI |
+| --- | --- | --- | --- |
+| U1 (P1) | FY2-koe 2 b, fi ja fi-easy (en: Formula) | **Kaava:** $P = \dfrac{E}{t} \Rightarrow t = \dfrac{E}{P}$ | **Kaava:** kaksi tasattua riviä $P = \dfrac{E}{t}$ ja $t = \dfrac{E}{P}$ |
+| U2 | fy1-1 `scale-axis`, en | ”Earth” Auringon katkoviivan päällä | ”Earth” vasemmalle (fi ennallaan) |
+| U3 | fy2-6 `week`, kaikki | ”ydinvoima” leikkautui alareunasta | kuva 8 yksikköä korkeampi |
+| U4 | fy2-7 `grid`, en | ”transformer” kiinni piipussa | 10 yksikköä oikealle |
+| U5 | fy1-1 `interactions`, kaikki | kiertorata F-tunnuksen läpi | F nuolen alapuolelle |
+| U6 | fy2-2 `ketju`, kaikki | nuolten kärjet kauran ja etupyörän päällä | nuolet 10 yksikköä lyhyempiä, peittyneet kohdat piirretty |
+| U7 | fy2-4 `grid`, kaikki | ”sähkö”-tausta peitti tulonuolen reunaa | teksti 8 yksikköä alemmas |
+| U8 | fy2-3 `bars`, kaikki | koristekatkoviiva näytti mittaviivalta | poistettu |
+| U9 | fy2-5 tehtävän palaute, fi ja fi-easy | …eli tuhansia megajoulea. | …eli yli tuhat megajoulea. |
+| U9 | sama, en | …that is thousands of megajoules. | …that is over a thousand megajoules. |
+| U10 | fy2-8, fi ja fi-easy | aamulla pakkasta $-10\,{}^\circ\text{C}$ | aamulla pakkasta $10\,{}^\circ\text{C}$ |
+| U10 | sama, en | a frost of $-10\,{}^\circ\text{C}$ | a frost of $10\,{}^\circ\text{C}$ |
+| U11 | fy2-7, en (tehtävä, kuvateksti, ratkaisu) | 16.11.2026 at 10.48 | 16 November 2026 at 10:48 |
+| U12 | fy2-7 kuvateksti, fi ja fi-easy | klo 10.48 | klo 10:48 (kuten samassa tehtävässä ja ratkaisussa) |
+| U13 | fy2-8, en | ”lifecycle…, ”Today”, ”According…; Calculate the calculated emission (2 kohtaa) | “lifecycle…, “Today”, “According…; Calculate the estimated emission |
+
+Poikkeamat raportista: U12:n ehdotus ”klo 10.48” kaatuu lintiin (desimaalipiste), joten yhtenäistetty muotoon 10:48;
+fy2-8-L2-11:n ”klo 10:00” ennallaan. U10 en: raportin lause antaisi eri kaavan kuin suomi (check_i18n), joten ”frost of 10 °C”.
+
+Ei tehty (raportin ”epävarmat”): fy2-7 `district` ”paluuvesi”; beiget laatikot valkoisilla vaihtoehtokorteilla; fy2-7:n
+ennustekuvien ”heat loss” (en); akselien desimaalit (fy1-3-L1-03, fy1-8).
+FY9, ei muutettu: sama ”⇔”-katkeaminen on tiedostoissa `content/fi/FY9/pankki/fy9-voimat.json:36` ja
+`content/en/FY9/pankki/fy9-voimat.json:36`.

@@ -108,7 +108,7 @@ def grid():
     f.tex(245, 62, r"110\text{–}400\,\text{kV}", "middle", w=170)
     f.tex(476, 116, r"20\,\text{kV}", "middle", w=100)
     f.tex(556, 62, r"0{,}4\,\text{kV}", "middle", w=100)
-    if longer(r"\text{muuntaja}"): f.tex(122, 100.5, r"\text{muuntaja}", "middle", size=20, w=110)
+    if longer(r"\text{muuntaja}"): f.tex(132, 100.5, r"\text{muuntaja}", "middle", size=20, w=110)
     else: f.tex(130, 100.5, r"\text{muuntaja}", "middle", w=90)
     f.line(130, 118, 130, 171, MUTED, 1.5, "4 4")
     f.line(556, 82, 556, 130, RULE, 1.5, "5 5")

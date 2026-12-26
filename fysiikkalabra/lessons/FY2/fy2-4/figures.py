@@ -148,7 +148,7 @@ def sankey_grid():
     f.tex(250, 228, r"\text{moottori}", "middle", w=120)
     f.tex(30, 20, r"\text{sähkömoottori}", "start", w=200)
     f.tex(36, 54, r"E_\text{o} = 240\,\text{J}", "start", w=180, bg=True)
-    f.tex(36, 258, r"\text{sähkö}", "start", MUTED, w=90, bg=True)
+    f.tex(36, 266, r"\text{sähkö}", "start", MUTED, w=90, bg=True)
     f.tex(430, 50, r"\text{liike-energia}", "middle", GOOD, w=190, bg=True)
     f.tex(430, 352, r"\text{lämpö (häviöt)}", "middle", w=210, bg=True)
     return f.svg()

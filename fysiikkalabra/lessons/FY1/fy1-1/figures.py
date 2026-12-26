@@ -1,7 +1,7 @@
 """Figures of this lesson (scripts/figlib.py); `python scripts/figures.py fy1-1` writes them into lesson.md."""
 import math
 from figlib import (Fig, INK, MUTED, RULE_LIGHT, WHITE, GLASS, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, ALUMINIUM, GOOD, GOOD_LIGHT,
-                    WATER, WATER_LIGHT, ICE, SAND, SAND_LIGHT, IRON, PAPER, fi, n)
+                    WATER, WATER_LIGHT, ICE, SAND, SAND_LIGHT, IRON, PAPER, fi, n, translate, visible_len)
 import herolib as H
 from figstyle import Fig, Axes            # the house illustration style (docs/illustration-style.md)
 import figstyle as S
@@ -92,7 +92,7 @@ def scale_axis():
         f.tex(X(n), y0 + 30, rf"10^{{{n}}}" if n else "10^{0}", "middle", MUTED)
     f.tex(584, y0 + 66, r"d\ (\text{m})", "end")
     marks = [(-15, 1, "protoni", "middle", 62), (-10, 3, "vetyatomi", "middle", 120), (-4, 1, "hius", "middle", 184),
-             (0, 2, "ihminen", "middle", 232), (7, 1, "Maa", "middle", X(7)), (9, 2, "Aurinko", "middle", 352),
+             (0, 2, "ihminen", "middle", 232), (7, 1, "Maa", "middle", X(7) - (12 if visible_len(translate(r"\text{Maa}")) > 3 else 0)), (9, 2, "Aurinko", "middle", 352),
              (21, 1, "Linnunrata", "middle", X(21)), (27, 3, "havaittava maailmankaikkeus", "end", 586)]
     rows = {1: 188, 2: 138, 3: 88}
     for n, r, name, anchor, lx in marks:
@@ -290,7 +290,7 @@ def interactions():
     ex, ey = sx + 96, sy
     f.circle(ex, ey, 10, WATER, INK, 2)
     f.arrow(ex - 9, ey, sx + 32, sy, HOT, 3, 12)
-    f.tex(sx + 66, sy - 22, r"\overline{F}", "middle", HOT, w=30)
+    f.tex(sx + 66, sy + 24, r"\overline{F}", "middle", HOT, w=30)
     f.tex(x + W / 2, y + 176, r"\text{Maa kiertää Aurinkoa}", "middle")
     # electromagnetic: a nucleus (+) and an electron (−) attract
     x, y = 12 + W + g, 12

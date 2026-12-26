@@ -2,7 +2,7 @@
 each picture stays as it was. Run from fysiikkalabra/ on the pictures of origin/main: `python <this file> <name> …`."""
 import io
 import math, subprocess, sys
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageChops
 
 SS = 4                                   # lines are drawn four times larger and scaled down (antialiasing)
 INK = (30, 39, 50)
@@ -344,10 +344,26 @@ def ramp_ball():
 
 
 def ketju():
-    """The surroundings are the end of the chain: no heat arrow from them to them."""
+    """The surroundings are the end of the chain: no heat arrow from them to them. The energy arrows stop before the oats and the wheel."""
     im = original("assets/pics/fy2/fy2-2-ketju.webp")
-    ImageDraw.Draw(im).rectangle((1320, 610, 1420, 800), fill=im.getpixel((1480, 700)))
-    return im
+    bg, colour = im.getpixel((1480, 700)), im.getpixel((390, 281))
+    d = ImageDraw.Draw(im)
+    d.rectangle((1320, 610, 1420, 800), fill=bg)
+    arrow = lambda x0, x1: (x0, 263, x1 - 58, 263, x1 - 58, 242, x1, 281.5, x1 - 58, 321, x1 - 58, 300, x0, 300)
+    starts = (355, 741, 1127)
+    for x0 in starts:
+        old = arrow(x0, x0 + 124)
+        d.polygon(old, fill=bg)
+        d.line(old + old[:2], fill=bg, width=5)
+    d.rectangle((450, 250, 479, 327), fill=bg)
+    box = (457, 249, 484, 318)                                     # the left ear the arrow lay over: the same as the one above it
+    im.paste(ImageChops.darker(im.crop(box), im.crop((457, 186, 484, 255))), box[:2])
+    d.arc((838, 241, 982, 385), 95, 265, fill=bg, width=20)        # the rear wheel's left half, drawn again in one piece
+    def paint(dr, s):
+        dr.arc(s(842.5, 245.5, 977.5, 380), 93, 267, fill=(16, 30, 42), width=9 * SS)     # the rear wheel behind the old tip
+        for x0 in starts:
+            dr.polygon(s(*arrow(x0, x0 + 97)), fill=colour)
+    return draw(im, paint)
 
 
 def heating_pipes():

@@ -66,7 +66,6 @@ def bars():
         f.tex(30, y, rf"\text{{{name}}},\ P = {p}\,\text{{W}}", "start")
         f.rect(30, y + 18, p * scale, 32, HEAT_LIGHT, HEAT, 1.5, 3)   # one flat colour, as fy2-6/fi-bars (teacher 2026-11-11)
         f.tex(30 + p * scale + 12, y + 34, rf"{p}\,\text{{J}}", "start")
-    f.line(30, 306, 570, 306, "#c9c2b2", 1.5, "6 5")
     return f.svg()
 
 

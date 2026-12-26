@@ -273,7 +273,7 @@ KUL = [11.3, 11.9, 12.6, 13.1, 12.7, 11.4, 10.8]; YDIN = 4.3; TUULI = [6.4, 5.1,
 KUL = [11.3, 11.9, 12.6, 13.1, 12.7, 11.4, 10.8]; YDIN = 4.3; TUULI = [6.4, 5.1, 2.2, 0.4, 1.1, 3.6, 5.8]
 MUU = [round(k - YDIN - t, 1) for k, t in zip(KUL, TUULI)]
 def week():
-    f = _fl.Fig("d2-week", 520, "Pinottu pylväskuva mittakaavassa: keksitty tammikuinen esimerkkiviikko, vuorokauden keskitehot gigawatteina. Jokaisen "
+    f = _fl.Fig("d2-week", 528, "Pinottu pylväskuva mittakaavassa: keksitty tammikuinen esimerkkiviikko, vuorokauden keskitehot gigawatteina. Jokaisen "
             "päivän pylvään korkeus on kulutus, ja se jakautuu ydinvoimaan (4,3 GW joka päivä), tuulivoimaan ja muulla "
             "tuotannolla katettavaan osaan. Muu tuotanto: ma 0,6, ti 2,5, ke 6,1, to 8,4, pe 7,3, la 3,5 ja su 0,7 GW. "
             "Torstaina tuulta on vähän ja muun tuotannon osuus suurin.")

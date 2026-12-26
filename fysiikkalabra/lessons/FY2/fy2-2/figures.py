@@ -88,7 +88,7 @@ def ketju():
     xs = [75, 225, 375, 525]
     sun(f, xs[0], 100); porridge(f, xs[1] + 4, 108); bike(f, xs[2], 98); thermo(f, xs[3], 96)
     for x in (130, 280, 430):
-        f.block_arrow(x, 100, x + 50, 100, HEAT_LIGHT, shaft=14, head=30, headlen=22)
+        f.block_arrow(x, 100, x + 40, 100, HEAT_LIGHT, shaft=14, head=30, headlen=22)
     names = [r"\text{Aurinko}", r"\text{Puuro}", r"\text{Pyöräily}", r"\text{Ympäristö}"]
     forms = [r"\text{säteily}", r"\text{kemiallinen}", r"\text{liike}", r"\text{lämpö}"]
     f.tex(xs[1] - 44, 44, r"\text{kasvi}", "middle", w=90)
