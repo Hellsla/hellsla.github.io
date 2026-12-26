@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1d4410a27a78bf1f
+CONTENT-HASH: e562d46cd20bac8b
 
 ## Blocking
 None.
@@ -13,4 +13,4 @@ None.
 - (carried over) Theory sections are about 730 words (guide: about 500).
 
 ## Checked
-Delta review of commit 17749dc609, not a full review. Read the misconception paragraph ("Both conclusions are wrong") and looked at the ionisation figure at 390 px: the four electron arrows in the plasma panel are now inside the panel and clear. Open polish items re-checked by text search.
+Delta review of this change only: the answer field's unit label 's', now plain text. Seen at 390 and 1280 px: legible, beside the field, Check button on the same row. The prompt and label together make clear what to type (a number in that unit). The rest of the unit was not re-judged.

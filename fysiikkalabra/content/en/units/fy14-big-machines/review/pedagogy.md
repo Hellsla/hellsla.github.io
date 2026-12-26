@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ac9d49c4a61d5146
+CONTENT-HASH: c053c50d23bab0e5
 
 ## Blocking
 None.
 
 ## Polish
-1. hero aria-label: the tall grey block that the two left pipes lead to is not named. Replace 'and two pipes on the left' with 'and two pipes to a tall grey block on the left'.
+1. (carried over) hero aria-label: the tall grey block that the two left pipes lead to is not named. Replace 'and two pipes on the left' with 'and two pipes to a tall grey block on the left'.
 
 ## Checked
-Delta review of commit bf0cff288 only (one aria-label). The whole hero label was read against the picture: hall, crane, ring vessel, blue coils around the tube, central column, pipes, box on legs on the right and five small people match; 'D-shaped' is gone and the language is clear. The picture file is unchanged since it was viewed as PNG for the previous review. Not rendered in a browser or heard with a screen reader.
+Delta review of this change only: the answer field's unit label '· 10⁶ m/s', now plain text. Seen at 390 and 1280 px: legible, beside the field, Check button on the same row. The prompt and label together make clear what to type (the coefficient only; the prompt gives a typed example). The rest of the unit was not re-judged.

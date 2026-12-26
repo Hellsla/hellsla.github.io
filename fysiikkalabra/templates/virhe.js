@@ -17,8 +17,12 @@
     const near = (x, target) => Math.abs(x - target) <= Math.max(rel * Math.abs(target), half) * (1 + 1e-9);   // the check's own width, scaled to the target
     const u = String(unit || '').replace(/[\s\u00a0\u2009]/g, '');
     if (near(v, -a)) return 'sign';
-    if ((u === 'K' || u === '°C' || u === '℃') && Math.abs(Math.abs(v - a) - 273.15) <= Math.max(0.02 * 273.15, half)) return 'kelvin';
     const r = Math.abs(v / a);
+    // a value that is the answer times a power of ten can also differ from it by about 273: that is an order of magnitude, not kelvin,
+    // unless the difference is 273,15 itself (work queue 117.2)
+    const power = Math.sign(v) === Math.sign(a) && [1, 2, 3, 4, 5, 6, 7, 8, 9].some((k) => Math.abs(r / 10 ** k - 1) <= rel || Math.abs(r * 10 ** k - 1) <= rel);
+    const off = Math.abs(Math.abs(v - a) - 273.15);
+    if ((u === 'K' || u === '°C' || u === '℃') && off <= Math.max(0.02 * 273.15, half) && (!power || off <= Math.max(0.5, half))) return 'kelvin';
     if (Math.sign(v) === Math.sign(a)) {
       for (let k = 1; k <= 9; k++) for (const s of [1, -1]) if (Math.abs(r / Math.pow(10, s * k) - 1) <= rel) return 'magnitude';
       if (TIME_UNIT.test(u)) for (const t of RATIOS) if (Math.abs(r / t - 1) <= rel || Math.abs(r * t - 1) <= rel) return 'time';

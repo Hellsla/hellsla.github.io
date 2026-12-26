@@ -364,7 +364,7 @@
    "title": "Apply: can the plasma hold its alpha particles?",
    "prompt": "Each deuterium–tritium reaction makes an alpha particle (a helium-4 nucleus) with a kinetic energy of $3.5\\ \\text{MeV}$. Its mass is $6.645 \\cdot 10^{-27}\\ \\text{kg}$ and its charge $2e$. Calculate the radius of its circle in ITER's field $B = 5.3\\ \\text{T}$, assuming that it moves perpendicular to the field. Give the answer in centimetres.",
    "answer": 5.08,
-   "unit": "$\\text{cm}$",
+   "unit": "cm",
    "tolerance": 0.03,
    "hints": [
     "First find the speed from $E_\\text{k} = \\frac{1}{2}mv^2$. Change $3.5\\ \\text{MeV}$ into joules.",

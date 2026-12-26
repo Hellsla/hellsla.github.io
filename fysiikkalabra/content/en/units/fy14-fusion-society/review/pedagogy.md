@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 34940afbe24b33c0
+CONTENT-HASH: c8147e9d32e180f6
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta review (git diff origin/main HEAD of this unit and the shared fy14 assets it uses); judged from the source and diff, no page captures.
-- ITER draws 110 to 620 MW, the same as Inside ITER and fusion-debate card G; long-lived fission waste wording.
+Delta review of this change only: the answer field's unit label 'kg', now plain text. Seen at 390 and 1280 px: legible, beside the field, Check button on the same row. The prompt and label together make clear what to type (a number in that unit). The rest of the unit was not re-judged.

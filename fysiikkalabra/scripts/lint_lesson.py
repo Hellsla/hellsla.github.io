@@ -445,6 +445,8 @@ def check_exercises(L, folder):
                 for msg in exercise_choice_errors(e): L.err("exercises.json", line, f"{eid}: {msg}")
             elif "reasons" in e or "reason_prompt" in e:
                 for msg in reason_errors(e): L.err("exercises.json", line, f"{eid}: {msg}")
+            import inquiry
+            if inquiry.unit_error(e.get("unit")): L.err("exercises.json", line, f"{eid}: unit: {inquiry.unit_error(e['unit'])}")
             if "data" in e:
                 for msg in data_errors(e["data"]): L.err("exercises.json", line, f"{eid}: data: {msg}")
             tol = e.get("tolerance")

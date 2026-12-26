@@ -256,7 +256,7 @@ check("site: makes the grading page before the upload", "palautus_tasks.py" in S
 check("site: needs mode and plan, runs unless a draft", set(needs_of(J["site"]) or []) == {"mode", "plan"} and any("mode != 'draft'" in l for l in J["site"] if l.startswith("    if:")))
 
 # 83.4b: who opens what. site/ readers wait for plan, download it and verify it before their first check; preview/ readers the same with build-preview
-SITE_READERS = {"checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "figrow", "layout"}
+SITE_READERS = {"vastauskentat", "checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "figrow", "layout"}
 PREVIEW_READERS = {"checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "sims", "simtext"}
 for n in sorted(SITE_READERS | PREVIEW_READERS):
     cs, L = commands(J[n]), "\n".join(J[n])
