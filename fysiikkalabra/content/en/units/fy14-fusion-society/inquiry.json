@@ -324,7 +324,7 @@
    "title": "How much tritium does a power plant burn?",
    "prompt": "A fusion power plant releases a fusion power of $1.0\\ \\text{GW}$ for one year, $3.156 \\cdot 10^{7}\\ \\text{s}$. Each D–T reaction releases $17.6\\ \\text{MeV}$ and burns one tritium atom of atomic mass $3.016\\ \\text{u}$. How many kilograms of tritium does the plant burn in a year? Compare your answer with the world's civilian stock of about $25\\ \\text{kg}$ (2024).",
    "answer": 56.1,
-   "unit": "$\\text{kg}$",
+   "unit": "kg",
    "tolerance": 0.03,
    "hints": [
     "First find the energy released in a year: $E = Pt$.",

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1b5f9e90c1f458b9
+CONTENT-HASH: a0b71205816b5348
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-Delta review: only the changes since the previous PASS (`git diff origin/main`) and the text around them; not a full review. The page was not opened in a browser.
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
 
-Intensity note (`inquiry.json:130`, `:269`): agrees with the definition in `unit.md` (energy per square metre per second); for one colour it is proportional to the photon number. Planck solution: 1.602e-19 · 1.12 = 1.794e-19 J; divided by 2.72e14 Hz = 6.596e-34 J s, answer 6.60 unchanged. Laser model answer: 1240 : 650 = 1.9 eV, 1240 : 4.3 = 288 nm; "practically always" and "ordinary laser" are right (multiphoton absorption needs very intense pulses). The `{}\cdot` edit changes no value.
+- h = e·1.12 V / (2.72·10^14 Hz) = 6.596·10^-34 J·s; answer 6.6 with the label "· 10⁻³⁴ J·s" is right, including the negative exponent, and agrees with the prompt and the solution.
+- Built page: 6.6 and 6.6·10^-34 J·s are accepted; the listed mistake 4.12 gets its own feedback. The label is readable in the 390 px screenshot.

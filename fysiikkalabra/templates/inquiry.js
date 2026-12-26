@@ -535,9 +535,11 @@
     const input = form.querySelector('input'), out = form.querySelector('output'), tol = form.dataset.exact === '1' ? 0 : Number(form.dataset.tol);   // an exact task's feedback value is matched exactly
     form.addEventListener('submit', () => {
       const v = window.flParse ? window.flParse(input.value) : NaN;   // the same reading as the answer check (lesson.js part 1)
-      if (!Number.isFinite(v) || out.dataset.state === 'ok' || out.dataset.state === 'close') return;
+      if (!Number.isFinite(v) || out.dataset.state === 'ok') return;
       const m = mistakes.find((x) => Math.abs(v - x.value) <= (x.value === 0 ? tol : tol * Math.abs(x.value)));
-      if (m) { if (form.flLast) form.flLast.mistake = mistakes.indexOf(m);   // for the evidence log (valmentaja.js)
+      // a listed mistake 2-5 % from the answer keeps its own feedback in the "Lähellä" band when the input is nearer to it than to the answer (work queue 117.2)
+      const ans = Number(form.dataset.answer);   // never a listed value that is itself accepted (within 2 % or the task's own tolerance)
+      if (m && (out.dataset.state !== 'close' || (Math.abs(m.value - ans) > Math.max(0.02, tol) * Math.abs(ans) && Math.abs(v - m.value) < Math.abs(v - ans)))) { if (form.flLast) form.flLast.mistake = mistakes.indexOf(m);   // for the evidence log (valmentaja.js)
         if (m.html) out.innerHTML = m.html; else out.textContent = m.feedback; out.dataset.state = 'no'; if (m.feedback.includes('$')) typeset(out); }
     });
   });

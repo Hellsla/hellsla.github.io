@@ -1004,8 +1004,34 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "report-layout-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
+  vastauskentat:   # work queue 117.2 (QA-05): every numeric answer field of every published page is tried in a browser. Only the nightly and a manual run, never a pull request or a push
+    name: answer fields ${{ matrix.shard }} (scripts/vastauskentat.py)
+    needs: [mode, plan]
+    if: needs.mode.outputs.mode == 'full' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    strategy: { fail-fast: false, matrix: { shard: ["1/8", "2/8", "3/8", "4/8", "5/8", "6/8", "7/8", "8/8"] } }
+    runs-on: ubuntu-latest
+    container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0, filter: 'blob:limit=100k' }
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+        working-directory: .
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt
+      - uses: ./.github/actions/download-built   # the site as the plan job built it
+        with: { name: built-site, path: fysiikkalabra }
+      - name: the downloaded site is exactly the files the build job (the plan job for site/) listed
+        run: python scripts/ci_built.py verify site
+      - name: every numeric answer field answers as it should (scripts/vastauskentat.py)
+        run: python scripts/vastauskentat.py --shard "${{ matrix.shard }}" --jobs 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "vastauskentat-${{ strategy.job-index }}", path: "fysiikkalabra/preview/vastauskentat", if-no-files-found: ignore, retention-days: 14 }
+
   qa:   # the required check of a pull request, and the run ruukkilabra-deploy.yml waits for on main
-    needs: [mode, light, build-site-b, build-preview, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-16, checks-17, figrow, sims, simtext, inquiry, layout]
+    needs: [mode, light, build-site-b, build-preview, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-16, checks-17, figrow, sims, simtext, inquiry, layout, vastauskentat]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -1057,7 +1083,7 @@ jobs:
         run: python scripts/ci_built.py same "${{ runner.temp }}/manifests/manifest-build-site/site.manifest" "${{ runner.temp }}/manifests/manifest-build-site-b/site.manifest"
       - name: every job passed (a browser job is skipped only when no page changed; in a docs run only mode, plan, site and light ran, in a reuse run only mode, plan and site; scripts/ci_reuse.py verdict)
         if: always()
-        env: { NEEDS: "${{ toJSON(needs) }}", PAGES: "${{ needs.plan.outputs.pages }}", MODE: "${{ steps.mode.outputs.mode }}" }
+        env: { NEEDS: "${{ toJSON(needs) }}", PAGES: "${{ needs.plan.outputs.pages }}", MODE: "${{ steps.mode.outputs.mode }}", EVENT: "${{ github.event_name }}" }
         run: python scripts/ci_reuse.py verdict
       - name: this exact tree was tested whole and passed (work queue 83.8a; a push to main with the same tree is then a reuse run)
         id: tested

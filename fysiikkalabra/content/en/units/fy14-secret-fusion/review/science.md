@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7de2d2bc469be2d1
+CONTENT-HASH: ca3edd276dee9ec3
 
 ## Blocking
 None.
 
 ## Polish
-None. The old item (find-error feedback) is fixed.
+- The stored answer 430.9 should be 431.0 (1.381·10^-23 · 5.0·10^6 / 1.602·10^-19 = 431.02). Not changed by this delta, and well inside the 2 % tolerance.
 
 ## Checked
-Delta review of commit 7cf42db1bc, not a full review: only the changed places and the text, question or table around them were judged.
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
 
-- find-error, right option: "even fusion in a hot plasma would not have been 'fusion power': ZETA used much more energy than it released" is right, and no longer suggests that the neutrons did not come from fusion reactions.
-- ZETA table: only the line breaking of the headers and of "reversed" changed; words, numbers (2.6 and 2.3 MeV) and units are the same.
+- E = k_B·T = 431 eV; the label "eV" is right for the answer and is the unit the prompt asks for.
+- Built page: 430, 431 eV and 0.431 keV are accepted; 0.431 without a unit gets its own feedback (kiloelectronvolts).
