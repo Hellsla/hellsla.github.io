@@ -156,7 +156,7 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
 - 117.1 Tarkistukset loppuun, vain raportit (QA-03, QA-04, KOE-05): FY1–FY2, FY3–FY4, FY5–FY6, FY7–FY8. **Varattu: claude/tarkistus-fy1-2, -fy3-4, -fy5-6, -fy7-8**
 - 117.2 Numeeristen vastauskenttien selaintesti kaikille kentille (QA-05). **Varattu: claude/vastauskentat**
-- 117.3 Löydösten korjaukset kurssi kerrallaan 117.1:n ja 117.2:n raporteista. FY3–FY4 raportista #2155: **Varattu: claude/korjaukset-fy3-4** · FY7–FY8 raportista #2156: **Varattu: claude/korjaukset-fy7-8**
+- 117.3 Löydösten korjaukset kurssi kerrallaan 117.1:n ja 117.2:n raporteista. FY3–FY4 raportista #2155: **Varattu: claude/korjaukset-fy3-4** · FY7–FY8 raportista #2156: **Varattu: claude/korjaukset-fy7-8** · FY5–FY6 raportista #2157: **Varattu: claude/korjaukset-fy5-6**. Jaetut jäljelle: nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18) ja kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4)
 - 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; ehdotukset opettajalle pieninä erinä.
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
