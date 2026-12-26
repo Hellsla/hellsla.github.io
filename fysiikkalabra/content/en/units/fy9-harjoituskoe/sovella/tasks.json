@@ -1115,7 +1115,7 @@
             {
               "key": "fbd_forces",
               "points": 1,
-              "detail": "The forces on the stack are the weight $\\overline{G}$ down and the air resistance $\\overline{F}_\\text{v}$ up."
+              "detail": "The forces on the stack are the weight $\\overline{G}$ down and the air resistance $\\overline{F}_\\text{d}$ up."
             },
             {
               "text": "At first the speed and the air resistance are small, so the net force and the acceleration point down and the speed increases.",
@@ -1148,12 +1148,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "At constant speed $F_\\text{v} = G = Nmg$."
+              "detail": "At constant speed $F_\\text{d} = G = Nmg$."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$F_\\text{v} \\approx 47.1\\,\\text{mN}$."
+              "detail": "$F_\\text{d} \\approx 47.1\\,\\text{mN}$."
             }
           ]
         },
@@ -1164,14 +1164,14 @@
           "text": "Draw a graph of the data from which you can conclude which model describes the measurements better. Justify your choice.",
           "criteria": [
             {
-              "text": "Calculates for each stack the air resistance $F_\\text{v} = Nmg$ and the square of the speed $v^2$.",
+              "text": "Calculates for each stack the air resistance $F_\\text{d} = Nmg$ and the square of the speed $v^2$.",
               "tag": "graph",
               "points": 1
             },
             {
               "key": "graph_axes",
               "points": 1,
-              "detail": "$F_\\text{v}$ on the vertical axis, $v^2$ (or $v$) on the horizontal axis, units."
+              "detail": "$F_\\text{d}$ on the vertical axis, $v^2$ (or $v$) on the horizontal axis, units."
             },
             {
               "key": "graph_points",
@@ -1183,7 +1183,7 @@
               "detail": "A line through the origin, because the air resistance is zero at rest."
             },
             {
-              "text": "Compares the models: the $(v, F_\\text{v})$ points curve upwards, and a line fitted to them crosses the speed axis at about $0.8\\,\\text{m/s}$; the $(v^2, F_\\text{v})$ points lie on a line through the origin.",
+              "text": "Compares the models: the $(v, F_\\text{d})$ points curve upwards, and a line fitted to them crosses the speed axis at about $0.8\\,\\text{m/s}$; the $(v^2, F_\\text{d})$ points lie on a line through the origin.",
               "tag": "graph",
               "points": 2
             },

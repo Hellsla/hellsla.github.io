@@ -177,7 +177,7 @@
         "hints": [
           "What does the curve look like at $25\\,\\text{s}$? What does that tell about the acceleration?",
           "When the velocity does not change, the net force is zero. Which two forces act on the skydiver?",
-          "The air resistance is as large as the weight: $F_\\text{v} = mg$."
+          "The air resistance is as large as the weight: $F_\\text{d} = mg$."
         ],
         "mistakes": [
           {
@@ -190,10 +190,10 @@
           },
           {
             "value": 6100,
-            "feedback": "You multiplied the mass by the velocity. The air resistance comes from the balance of forces: at terminal velocity $F_\\text{v} = mg$."
+            "feedback": "You multiplied the mass by the velocity. The air resistance comes from the balance of forces: at terminal velocity $F_\\text{d} = mg$."
           }
         ],
-        "solution": "**Given:** mass $m = 100.0\\,\\text{kg}$; from the graph the velocity of the heavier skydiver is about $61\\,\\text{m/s}$ at $25\\,\\text{s}$ and the curve is horizontal; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the air resistance $F_\\text{v}$ in newtons\n\n**Principle:** The acceleration is the steepness of the $(t, v)$ curve. When the curve is horizontal, the velocity does not change, so the acceleration and, by Newton's second law, the net force are zero. Only the weight downwards and the air resistance upwards act on the skydiver, so they are equal (chapter *Air resistance and falling through air*).\n\n**Reading the graph:** The $100\\,\\text{kg}$ curve has levelled off at about $61\\,\\text{m/s}$ already before $25\\,\\text{s}$, so it is horizontal there: the skydiver falls at terminal velocity.\n\n**Free-body diagram:** The skydiver as a rectangle, positive direction downwards. The weight $\\overline{G}$ from the centre downwards and the air resistance $\\overline{F}_\\text{v}$ equally long upwards. The downward velocity is marked separately, the acceleration is zero.\n```voimakuvio\nG 981\nF_v 981 ylös\na 0\nv alas\n```\n\n**Formula:** $mg - F_\\text{v} = ma = 0$, so $F_\\text{v} = mg$\n\n**Conversions:** None needed, the quantities are in base units.\n\n**Substitution:** $F_\\text{v} = 100.0\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 = 981\\,\\text{N}$\n\n**Answer:** $981\\,\\text{N}$, three significant figures like the acceleration of free fall $9.81\\,\\text{m/s}^2$.\n\n**Reasonableness:** The velocity does not affect the result directly: at terminal velocity the air resistance is always as large as the weight. The air resistance on the lighter skydiver at terminal velocity is $588.6\\,\\text{N}$, and that is why that skydiver's terminal velocity is smaller, about $48\\,\\text{m/s}$. At the start of the jump, at $t = 0$, the air resistance is zero and the curves are as steep as the dashed line, $a = g$."
+        "solution": "**Given:** mass $m = 100.0\\,\\text{kg}$; from the graph the velocity of the heavier skydiver is about $61\\,\\text{m/s}$ at $25\\,\\text{s}$ and the curve is horizontal; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the air resistance $F_\\text{d}$ in newtons\n\n**Principle:** The acceleration is the steepness of the $(t, v)$ curve. When the curve is horizontal, the velocity does not change, so the acceleration and, by Newton's second law, the net force are zero. Only the weight downwards and the air resistance upwards act on the skydiver, so they are equal (chapter *Air resistance and falling through air*).\n\n**Reading the graph:** The $100\\,\\text{kg}$ curve has levelled off at about $61\\,\\text{m/s}$ already before $25\\,\\text{s}$, so it is horizontal there: the skydiver falls at terminal velocity.\n\n**Free-body diagram:** The skydiver as a rectangle, positive direction downwards. The weight $\\overline{G}$ from the centre downwards and the air resistance $\\overline{F}_\\text{d}$ equally long upwards. The downward velocity is marked separately, the acceleration is zero.\n```voimakuvio\nG 981\nF_v 981 ylös\na 0\nv alas\n```\n\n**Formula:** $mg - F_\\text{d} = ma = 0$, so $F_\\text{d} = mg$\n\n**Conversions:** None needed, the quantities are in base units.\n\n**Substitution:** $F_\\text{d} = 100.0\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 = 981\\,\\text{N}$\n\n**Answer:** $981\\,\\text{N}$, three significant figures like the acceleration of free fall $9.81\\,\\text{m/s}^2$.\n\n**Reasonableness:** The velocity does not affect the result directly: at terminal velocity the air resistance is always as large as the weight. The air resistance on the lighter skydiver at terminal velocity is $588.6\\,\\text{N}$, and that is why that skydiver's terminal velocity is smaller, about $48\\,\\text{m/s}$. At the start of the jump, at $t = 0$, the air resistance is zero and the curves are as steep as the dashed line, $a = g$."
       }
     },
     {
@@ -421,8 +421,8 @@
       "tolerance": 0.02,
       "hints": [
         "In which direction does the air resistance point when the ball rises?",
-        "The weight and the air resistance both point downwards. Choose downwards as the positive direction: $mg + F_\\text{v} = ma$.",
-        "$a = g + \\dfrac{F_\\text{v}}{m}$, with the mass in kilograms."
+        "The weight and the air resistance both point downwards. Choose downwards as the positive direction: $mg + F_\\text{d} = ma$.",
+        "$a = g + \\dfrac{F_\\text{d}}{m}$, with the mass in kilograms."
       ],
       "mistakes": [
         {
@@ -431,14 +431,14 @@
         },
         {
           "value": 2.2222,
-          "feedback": "You calculated only the part due to air resistance. The weight also accelerates the ball downwards: $a = g + F_\\text{v} : m$."
+          "feedback": "You calculated only the part due to air resistance. The weight also accelerates the ball downwards: $a = g + F_\\text{d} : m$."
         },
         {
           "value": 9.81222,
           "feedback": "The mass must be converted into kilograms: $270\\,\\text{g} = 0.270\\,\\text{kg}$."
         }
       ],
-      "solution": "**Given:** mass $m = 270\\,\\text{g}$, air resistance $F_\\text{v} = 0.60\\,\\text{N}$, the ball rises, $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the acceleration $a$ of the ball\n\n**Principle:** After the hit only the Earth (weight) and the air (air resistance) act on the ball. Air resistance points against the velocity, so for a rising ball it points downwards together with the weight. The net force and the acceleration point downwards (chapter *Air resistance and falling through air*).\n\n**Free-body diagram:** The ball as a rectangle, positive direction downwards. The weight $\\overline{G}$ from the centre downwards and the air resistance $\\overline{F}_\\text{v}$ downwards. The upward velocity and the downward acceleration are marked separately.\n```voimakuvio\nG 2,6487\nF_v 0,60 alas työntö @ylä\na alas\nv ylös\n```\n\n**Formula:** $mg + F_\\text{v} = ma$, so $a = g + \\dfrac{F_\\text{v}}{m}$\n\n**Conversions:** $270\\,\\text{g} = 270 \\cdot 0.001\\,\\text{kg} = 0.270\\,\\text{kg}$\n\n**Substitution:** $a = 9.81\\,\\text{m/s}^2 + \\dfrac{0.60\\,\\text{N}}{0.270\\,\\text{kg}} = 9.81\\,\\text{m/s}^2 + 2.222\\,\\text{m/s}^2 = 12.03\\,\\text{m/s}^2$\n\n**Answer:** $a \\approx 12\\,\\text{m/s}^2$ downwards, two significant figures like the air resistance $0.60\\,\\text{N}$.\n\n**Reasonableness:** The acceleration is larger than $g$, because both forces slow the rise: the ball stops sooner than without air resistance. The air resistance is about a fifth of the weight $2.65\\,\\text{N}$, which suits a light ball hit hard."
+      "solution": "**Given:** mass $m = 270\\,\\text{g}$, air resistance $F_\\text{d} = 0.60\\,\\text{N}$, the ball rises, $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the acceleration $a$ of the ball\n\n**Principle:** After the hit only the Earth (weight) and the air (air resistance) act on the ball. Air resistance points against the velocity, so for a rising ball it points downwards together with the weight. The net force and the acceleration point downwards (chapter *Air resistance and falling through air*).\n\n**Free-body diagram:** The ball as a rectangle, positive direction downwards. The weight $\\overline{G}$ from the centre downwards and the air resistance $\\overline{F}_\\text{d}$ downwards. The upward velocity and the downward acceleration are marked separately.\n```voimakuvio\nG 2,6487\nF_v 0,60 alas työntö @ylä\na alas\nv ylös\n```\n\n**Formula:** $mg + F_\\text{d} = ma$, so $a = g + \\dfrac{F_\\text{d}}{m}$\n\n**Conversions:** $270\\,\\text{g} = 270 \\cdot 0.001\\,\\text{kg} = 0.270\\,\\text{kg}$\n\n**Substitution:** $a = 9.81\\,\\text{m/s}^2 + \\dfrac{0.60\\,\\text{N}}{0.270\\,\\text{kg}} = 9.81\\,\\text{m/s}^2 + 2.222\\,\\text{m/s}^2 = 12.03\\,\\text{m/s}^2$\n\n**Answer:** $a \\approx 12\\,\\text{m/s}^2$ downwards, two significant figures like the air resistance $0.60\\,\\text{N}$.\n\n**Reasonableness:** The acceleration is larger than $g$, because both forces slow the rise: the ball stops sooner than without air resistance. The air resistance is about a fifth of the weight $2.65\\,\\text{N}$, which suits a light ball hit hard."
     },
     {
       "id": "lisaa",
