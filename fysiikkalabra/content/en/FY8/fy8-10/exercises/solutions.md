@@ -793,7 +793,7 @@ $$ is used up, so the share is $\dfrac{4.9 \cdot 10^{29}\,\text{kg}}{1.4 \cdot 1
 
 We assume that all the hydrogen is available (in reality only the core fuses, so the share of the hydrogen of the core is greater).
 
-In a billion years only $3.5\,\%$ of the whole supply is used up. If all the hydrogen were available, the assumption of constant power would be reasonable. If only the core fuses, for example a tenth of the mass of the star, about $35\,\%$ of the hydrogen of the core is used up in the same time. The power then probably does not stay the same, so the assumption is only a rough estimate. The decrease in mass because of radiation, $3.5 \cdot 10^{18}\,\text{kg}$, is only $1.8 \cdot 10^{-13}$ of the mass of the star.
+In a billion years only $3.5\,\%$ of the whole supply is used up. If all the hydrogen were available, the assumption of constant power would be reasonable. If only the core fuses, for example a tenth of the mass of the star, about $35\,\%$ of the hydrogen of the core is used up in the same time. The power then probably does not stay the same, so the assumption is only a rough estimate. The decrease in mass because of radiation, $3.5 \cdot 10^{18}\,\text{kg}$ in a year, is only $1.8 \cdot 10^{-13}$ of the mass of the star.
 
 ## fy8-10-L1-09
 **Given:** from the MAFY table (*Hiukkasten ominaisuuksia*) $m_\text{p} = 1.007\,276\,466\,621\,\text{u}$, $m_\text{n} = 1.008\,664\,915\,95\,\text{u}$ and $m_\text{d} = 2.013\,553\,2001\,\text{u}$; $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$

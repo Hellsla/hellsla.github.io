@@ -36,6 +36,13 @@ Kentän yksikkö on min⁻¹, eikä kenttä tunnistanut painettua muotoa "pulssi
 | fi, fi-easy | $140\,\text{pulssia/min}$ | $140\,\text{min}^{-1}$ eli pulsseja minuutissa |
 | en | $140\,\text{pulses/min}$ | $140\,\text{min}^{-1}$, that is, pulses per minute |
 
+## Koordinaattorin lisäys: fy8-10-L3-05 d, viimeinen virke
+
+| Kieli | NYT | UUSI |
+|---|---|---|
+| fi, fi-easy | …$3{,}5 \cdot 10^{18}\,\text{kg}$, on vain… | …$3{,}5 \cdot 10^{18}\,\text{kg}$ vuodessa, on vain… |
+| en | …$3.5 \cdot 10^{18}\,\text{kg}$, is only… | …$3.5 \cdot 10^{18}\,\text{kg}$ in a year, is only… |
+
 ## Kaikki muut tekstimuutokset
 
 | Kohta | Kieli | Tiedosto (content/<kieli>/) | NYT (ennen) | UUSI |

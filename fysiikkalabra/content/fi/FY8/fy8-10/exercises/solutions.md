@@ -763,7 +763,7 @@ $$, joten osuus on $\dfrac{4{,}9 \cdot 10^{29}\,\text{kg}}{1{,}4 \cdot 10^{31}\,
 
 **Järkevyys:** Tähden teho on noin $26$ Aurinkoa ($3{,}83 \cdot 10^{26}\,\text{W}$), ja Aurinko muuttaa heliumiksi noin $6 \cdot 10^{11}\,\text{kg}$ vetyä sekunnissa eli noin $1{,}9 \cdot 10^{19}\,\text{kg}$ vuodessa; kertomalla tämä $26$:lla saadaan noin $5 \cdot 10^{20}\,\text{kg}$, mikä täsmää tulokseen. Oletetaan, että koko vety on käytettävissä (todellisuudessa vain ydin fuusioituu, joten osuus ytimen vedystä on suurempi).
 
-Vetyä kuluu miljardissa vuodessa vain $3{,}5\,\%$ koko varastosta. Jos kaikki vety olisi käytettävissä, vakiotehon oletus olisi kohtuullinen. Jos fuusioon osallistuu vain ydin, esimerkiksi kymmenesosa tähden massasta, ytimen vedystä kuluu samassa ajassa noin $35\,\%$. Silloin teho ei todennäköisesti pysy samana, joten oletus on vain karkea arvio. Massan väheneminen säteilyn vuoksi, $3{,}5 \cdot 10^{18}\,\text{kg}$, on vain $1{,}8 \cdot 10^{-13}$ tähden massasta.
+Vetyä kuluu miljardissa vuodessa vain $3{,}5\,\%$ koko varastosta. Jos kaikki vety olisi käytettävissä, vakiotehon oletus olisi kohtuullinen. Jos fuusioon osallistuu vain ydin, esimerkiksi kymmenesosa tähden massasta, ytimen vedystä kuluu samassa ajassa noin $35\,\%$. Silloin teho ei todennäköisesti pysy samana, joten oletus on vain karkea arvio. Massan väheneminen säteilyn vuoksi, $3{,}5 \cdot 10^{18}\,\text{kg}$ vuodessa, on vain $1{,}8 \cdot 10^{-13}$ tähden massasta.
 
 ## fy8-10-L1-09
 **Annettu:** MAFY-taulukosta (*Hiukkasten ominaisuuksia*) $m_\text{p} = 1{,}007\,276\,466\,621\,\text{u}$, $m_\text{n} = 1{,}008\,664\,915\,95\,\text{u}$ ja $m_\text{d} = 2{,}013\,553\,2001\,\text{u}$; $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$

@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4d1e8d4c9ceb5b41
+CONTENT-HASH: c8952e60a934c3ec
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:766 (L3-05) — the mass loss 3,5 · 10¹⁸ kg and the share 1,8 · 10⁻¹³ have no time, in a paragraph about a billion years. Both are per year; in a billion years the share is 1,8 · 10⁻⁴ — add "vuodessa" (same finding as in fi).
 - exercises/exercises.json:113 (L1-08, right option's feedback), carried — "rauta ja nikkeli ovat kuvaajan huipulla": iron-56 is very near the peak — say "huipulla tai aivan sen lähellä".
 - exercises/solutions.md:408 (L2-07, principle), carried — energy per nucleon decides only when protons and neutrons do not change into one another; the answer is right — add the condition.
 
 ## Checked
-- Delta review, round 1: four changed passages.
-- L1-07: 0,000549 u is about half a thousandth of u; 0,511 MeV holds.
-- L3-01: 7,07 MeV is not in the task, so it is rightly out of the givens; E = 0,022091 · 931,5 = 20,578 MeV.
-- L3-03: fission at about 200 MeV loses 0,09 %, hydrogen fusion to helium 0,71 %; "noin 0,1 %" and "noin 0,7 %" are right.
-- L3-05: 4,93 · 10²⁰ kg of hydrogen per year; 3,5 % of all hydrogen in a billion years, 35 % if the core holds a tenth of the star's mass. The conclusion follows, and the core share is stated as an assumption.
-- All 25 answers, units and tolerances are the same as in fi.
+- Round: 1.
+- Delta review: one added word, "vuodessa", in the last sentence of the L3-05 solution. It resolves the previous Polish item on L3-05.
+- L3-05 d: L·t/c² with t = 365,25 d gives 3,511 · 10¹⁸ kg, so "3,5 · 10¹⁸ kg vuodessa" is right and agrees with part a and the answer line.
+- The share 3,511 · 10¹⁸ / 2,0 · 10³¹ = 1,76 · 10⁻¹³ is the yearly share of the star's mass; the sentence now says so.
+- Same passage recomputed: 3,52 % of all hydrogen in a billion years, 35 % for a core of a tenth of the star's mass.
+- L3-05 b–c recomputed from the task data: 0,712 %, 4,93 · 10²⁰ kg; the answer 4,9 holds.
+- The two carried Polish items are still in the text; neither is in the diff.
 - Hash the same at start and end.
