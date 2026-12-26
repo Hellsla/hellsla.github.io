@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 08b8c763c221f213
+VERDICT: PASS
+CONTENT-HASH: 7c99a77c0b0a8b2d
 
 ## Blocking
-- [Major] exercises/solutions.md:160–162, football-kick solution (Principle, Formula, Conversions) — the mean velocity is written $v_\text{ka}$ while the same lines use $\Delta t_\text{avg}$ and $F_\text{avg}$ — "ka" is the Finnish abbreviation of keskiarvo; an English reader cannot decode it, and one solution mixes two subscripts for "mean" — replace every $v_\text{ka}$ with $v_\text{avg}$ in this solution.
+
+None. The previous Major finding (football-kick solution, Finnish subscript "ka") is fixed: the Principle, Formula and Conversions steps all read $v_\text{avg}$, consistent with $\Delta t_\text{avg}$ and $F_\text{avg}$, and render cleanly.
 
 ## Polish
-- [Minor] exercises/solutions.md:323, floor-landing estimate — "The limit is about 3 (…; see the FY1 chapter Physics as a science and the scales of the universe)": "the limit" is unnamed and the chapter title runs into the sentence — "The rounding limit is about $3$ … see the chapter *Physics as a science and the scales of the universe*".
+- [Minor] exercises/solutions.md, floor-landing "Closer calculation" — "The limit is about 3 (…; see the FY1 chapter Physics as a science and the scales of the universe)": the limit is unnamed and the chapter title runs into the sentence — "The rounding limit is about $3$ …; see the chapter *Physics as a science and the scales of the universe*".
 
 ## Checked
-- Delta only. Own 390 px element captures from preview/en/fy4-9.html, details opened: hailstone option feedback, seat-belt task text and solution, football-kick solution, cart impulse solution, floor-landing task and solution.
-- 390 and 1280 px: page scroll width equals the viewport, no .katex-error. The 1280 px crops were not opened; the packet's contact sheets were not opened.
-- Changed figure description (figures.json) judged from the diff (not visible).
+- Delta only, 1280 px, every solution open: open-exercises-L2-1280-5 (football kick) and -12 (floor landing) at full size.
+- Reduced montages of all level 1, 2 and 3 exercise captures, for layout and the seat-belt answer.
+- No 390 px captures of these opened solutions exist in the set, and the contact sheets were not opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 (English) · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 (English) · accessibility 5
