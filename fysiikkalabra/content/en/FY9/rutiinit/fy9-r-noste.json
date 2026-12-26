@@ -9,15 +9,15 @@
    },
    "kysymys": "Calculate the buoyancy on the object.",
    "ratkaisu": [
-    "**Given and asked.** Given: $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $V={{vk}}\\,\\text{dm}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the buoyancy $F_\\text{n}$.",
+    "**Given and asked.** Given: $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $V={{vk}}\\,\\text{dm}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the buoyancy $F_\\text{b}$.",
     "**Principle.** Buoyancy equals the weight of the liquid displaced by the object.",
-    "**Formula.** $F_\\text{n}=\\rho Vg$",
+    "**Formula.** $F_\\text{b}=\\rho Vg$",
     "**Conversions.** $1\\,\\text{dm}^{3}=0.001\\,\\text{m}^{3}$.",
-    "**Substitution.** $F_\\text{n}={{rho}}\\cdot{{vk}}\\cdot0.001\\cdot{{g}}\\,\\text{N}$",
-    "**Answer.** $F_\\text{n}={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Substitution.** $F_\\text{b}={{rho}}\\cdot{{vk}}\\cdot0.001\\cdot{{g}}\\,\\text{N}$",
+    "**Answer.** $F_\\text{b}={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The buoyancy on one cubic decimetre in water is about $10\\,\\text{N}$, so the order of magnitude is right."
    ],
-   "kuva_alt": "An object hanging in a liquid: buoyancy F n up, weight G down and the string force F up. The liquid density is rho and the object's volume V."
+   "kuva_alt": "An object hanging in a liquid: buoyancy F b up, weight G down and the string force F up. The liquid density is rho and the object's volume V."
   },
   "no-v": {
    "tilanne": {
@@ -26,15 +26,15 @@
    },
    "kysymys": "Calculate the volume of the object in $\\text{dm}^{3}$.",
    "ratkaisu": [
-    "**Given and asked.** Given: $F_\\text{n}={{F}}\\,\\text{N}$, $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the volume $V$.",
+    "**Given and asked.** Given: $F_\\text{b}={{F}}\\,\\text{N}$, $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the volume $V$.",
     "**Principle.** An immersed object displaces its own volume of liquid, and buoyancy is the weight of the displaced liquid.",
-    "**Formula.** $F_\\text{n}=\\rho Vg\\;\\Rightarrow\\;V=\\dfrac{F_\\text{n}}{\\rho g}$",
+    "**Formula.** $F_\\text{b}=\\rho Vg\\;\\Rightarrow\\;V=\\dfrac{F_\\text{b}}{\\rho g}$",
     "**Conversions.** $1\\,\\text{m}^{3}=1000\\,\\text{dm}^{3}$.",
     "**Substitution.** $V=\\dfrac{ {{F}} }{ {{rho}}\\cdot{{g}} }\\cdot1000\\,\\text{dm}^{3}$",
     "**Answer.** $V={{a}}\\,\\text{dm}^{3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** In water a buoyancy of about $10\\,\\text{N}$ corresponds to one cubic decimetre, so the result is plausible."
    ],
-   "kuva_alt": "An object hanging in a liquid: buoyancy F n up, weight G down and the string force F up. The liquid density is rho and the object's volume V."
+   "kuva_alt": "An object hanging in a liquid: buoyancy F b up, weight G down and the string force F up. The liquid density is rho and the object's volume V."
   },
   "no-vaaka": {
    "tilanne": {
@@ -45,20 +45,20 @@
    "ratkaisu": [
     "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $V={{vk}}\\,\\text{dm}^{3}$, $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the force $F$ of the balance.",
     "**Principle.** The object is at rest, so the balance force and the buoyancy together cancel the weight.",
-    "**Formula.** $F+F_\\text{n}=G\\;\\Rightarrow\\;F=mg-\\rho Vg$",
+    "**Formula.** $F+F_\\text{b}=G\\;\\Rightarrow\\;F=mg-\\rho Vg$",
     "**Conversions.** $1\\,\\text{dm}^{3}=0.001\\,\\text{m}^{3}$.",
     "**Substitution.** $F=({{m}}-{{rho}}\\cdot{{vk}}\\cdot0.001)\\cdot{{g}}\\,\\text{N}$",
     "**Answer.** $F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The reading is smaller than the weight $mg$, because buoyancy carries part of it."
    ],
-   "kuva_alt": "An object hanging in a liquid: buoyancy F n up, weight G down and the string force F up. The liquid density is rho and the object's volume V."
+   "kuva_alt": "An object hanging in a liquid: buoyancy F b up, weight G down and the string force F up. The liquid density is rho and the object's volume V."
   }
  },
  "virheet": {
   "no-f-ei-muunnosta": "The volume is in cubic decimetres but the density is per cubic metre. Convert: $1\\,\\text{dm}^{3}=0.001\\,\\text{m}^{3}$.",
   "no-f-ei-g": "You calculated the mass of the displaced liquid. The buoyancy is its weight, so multiply by $g$.",
   "no-v-ei-muunnosta": "The result is in cubic metres. Convert to cubic decimetres: $1\\,\\text{m}^{3}=1000\\,\\text{dm}^{3}$.",
-  "no-v-ei-g": "$g$ is missing from the denominator: $V=F_\\text{n}/(\\rho g)$.",
+  "no-v-ei-g": "$g$ is missing from the denominator: $V=F_\\text{b}/(\\rho g)$.",
   "no-vaaka-ei-nostetta": "You calculated only the weight. Buoyancy reduces the reading: $F=mg-\\rho Vg$.",
   "no-vaaka-vain-noste": "You calculated only the buoyancy. The balance force is the weight minus the buoyancy."
  }

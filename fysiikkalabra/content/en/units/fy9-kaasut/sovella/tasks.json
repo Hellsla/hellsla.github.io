@@ -1303,8 +1303,8 @@
           "text": "Draw the force diagram of the balloon just after release and calculate the initial acceleration of the balloon. Ignore air resistance.",
           "hints": [
             "Which forces act on the balloon? Which substance causes the buoyant force, and what does its magnitude depend on?",
-            "The buoyant force is the weight of the displaced air, $F_\\text{buoyant} = \\rho_\\text{air} V g$. The density of air follows from the ideal gas law: $\\rho = \\dfrac{pM}{RT}$. The mass of the helium also moves with the balloon.",
-            "Newton's second law upwards: $F_\\text{buoyant} - G = ma$, where $m$ is the total mass of the skin, the instrument and the helium. Use the mass of the helium from part a."
+            "The buoyant force is the weight of the displaced air, $F_\\text{b} = \\rho_\\text{air} V g$. The density of air follows from the ideal gas law: $\\rho = \\dfrac{pM}{RT}$. The mass of the helium also moves with the balloon.",
+            "Newton's second law upwards: $F_\\text{b} - G = ma$, where $m$ is the total mass of the skin, the instrument and the helium. Use the mass of the helium from part a."
           ],
           "answer": {
             "value": 6.51,
@@ -1315,17 +1315,17 @@
             {
               "key": "fbd_forces",
               "points": 1,
-              "detail": "Weight $\\overline{G}$ down and buoyant force $\\overline{F}_\\text{buoyant}$ up; no other forces, because air resistance is ignored."
+              "detail": "Weight $\\overline{G}$ down and buoyant force $\\overline{F}_\\text{b}$ up; no other forces, because air resistance is ignored."
             },
             {
               "key": "fbd_equations",
               "points": 1,
-              "detail": "$F_\\text{buoyant} - G = ma$, where $G = (m_\\text{skin} + m_\\text{He})\\,g$ and $F_\\text{buoyant} = \\rho_\\text{air} V g$"
+              "detail": "$F_\\text{b} - G = ma$, where $G = (m_\\text{skin} + m_\\text{He})\\,g$ and $F_\\text{b} = \\rho_\\text{air} V g$"
             },
             {
               "key": "calculation",
               "points": 2,
-              "detail": "$\\rho_\\text{air} = \\dfrac{pM}{RT} \\approx 1.22\\,\\text{kg/m}^3$, $F_\\text{buoyant} \\approx 18.0\\,\\text{N}$, $G \\approx 10.8\\,\\text{N}$ and $a \\approx 6.5\\,\\text{m/s}^2$. The density of air is calculated at $15\\,{}^\\circ\\text{C}$, not with the value $1.29\\,\\text{kg/m}^3$ of the chapter."
+              "detail": "$\\rho_\\text{air} = \\dfrac{pM}{RT} \\approx 1.22\\,\\text{kg/m}^3$, $F_\\text{b} \\approx 18.0\\,\\text{N}$, $G \\approx 10.8\\,\\text{N}$ and $a \\approx 6.5\\,\\text{m/s}^2$. The density of air is calculated at $15\\,{}^\\circ\\text{C}$, not with the value $1.29\\,\\text{kg/m}^3$ of the chapter."
             },
             {
               "key": "units_precision",
@@ -1402,7 +1402,7 @@
           },
           "criteria": [
             {
-              "text": "Writes $F_\\text{buoyant} = G$ for the floating barge and takes the volume under water as $V_\\text{displ} = A h$.",
+              "text": "Writes $F_\\text{b} = G$ for the floating barge and takes the volume under water as $V_\\text{displ} = A h$.",
               "tag": "concept",
               "points": 1
             },

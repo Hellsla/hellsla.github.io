@@ -322,7 +322,7 @@ This force of the road on the driving wheels is the external force that accelera
 ### c)
 **Find:** the free-body diagram of an accelerating car when air resistance and rolling resistance are taken into account
 **Principle:** The forces on the car come from the Earth (weight), the road (normal force, static friction on the driving wheels and rolling resistance) and the air (air resistance). The car accelerates, so the net force points forwards.
-**Model answer:** The car is drawn as a rectangle. The weight $\overline{G}$ from the centre downwards and the normal force $\overline{N}$ from the bottom surface upwards, equally long. The static friction of the road on the driving wheels $\overline{F}_\mu$ starts from the front corner of the bottom surface and points forwards. Rolling resistance $\overline{F}_\text{r}$ and air resistance $\overline{F}_\text{v}$ point backwards.
+**Model answer:** The car is drawn as a rectangle. The weight $\overline{G}$ from the centre downwards and the normal force $\overline{N}$ from the bottom surface upwards, equally long. The static friction of the road on the driving wheels $\overline{F}_\mu$ starts from the front corner of the bottom surface and points forwards. Rolling resistance $\overline{F}_\text{r}$ and air resistance $\overline{F}_\text{d}$ point backwards.
 
 The friction pointing forwards is larger than the resistive forces, because the car accelerates. The velocity and the acceleration are marked next to the diagram. The magnitudes are illustrative, and the horizontal forces are drawn to a scale of their own. The normal force may also be split into the normal forces on the front and rear wheels, $\overline{N}_1$ and $\overline{N}_2$.
 ```voimakuvio
@@ -452,7 +452,7 @@ $$. The distance is long but possible on packed snow.
 ### c)
 **Find:** whether the heavy father slides further than the light children, in the model and when air resistance is taken into account
 **Principle:** In the model all the forces are proportional to the mass, so the mass cancels from the equations of motion. Air resistance depends on the speed and on the size and position of the rider, but not on the mass (chapter *Air resistance and falling through air*).
-**Model answer:** In the model of parts a and b, $a_1 = g(\sin\alpha - \mu\cos\alpha)$ and $a_2 = -\mu g$, so the mass affects neither the speed nor the sliding distance: the father and the children stop at the same place. In reality air resistance $F_\text{v}$ slows everyone down further. It changes the rider's acceleration by $F_\text{v} : m$. The father is bigger than a child, so at the same speed his air resistance is a little larger, but his mass is much larger, so the air resistance is a smaller part of his weight.
+**Model answer:** In the model of parts a and b, $a_1 = g(\sin\alpha - \mu\cos\alpha)$ and $a_2 = -\mu g$, so the mass affects neither the speed nor the sliding distance: the father and the children stop at the same place. In reality air resistance $F_\text{d}$ slows everyone down further. It changes the rider's acceleration by $F_\text{d} : m$. The father is bigger than a child, so at the same speed his air resistance is a little larger, but his mass is much larger, so the air resistance is a smaller part of his weight.
 
 The father's deceleration therefore grows less, and he probably slides further. So the claim may hold, but the reason is air resistance and not that a heavy rider would press the sliding mat forwards. The position, the bottom of the sliding mat and the spot on the snow also affect the result.
 
@@ -496,20 +496,20 @@ $$
 
 ### b)
 **Given:** $m = 75.0\,\text{kg}$, $a_2 = 1.5\,\text{m/s}^2$ in $6\ldots 10\,\text{s}$, that is on average at the moment $8\,\text{s}$, $g = 9.81\,\text{m/s}^2$
-**Find:** air resistance $F_\text{v}$ at the moment $8\,\text{s}$
+**Find:** air resistance $F_\text{d}$ at the moment $8\,\text{s}$
 **Principle:** The weight acts downwards and air resistance upwards on the skydiver. By Newton's second law the net force is mass times acceleration (chapter *Newton's second law*, chapter *Air resistance and falling through air*).
-**Free-body diagram:** The skydiver as a rectangle, the $y$ axis down. The weight $\overline{G}$ from the centre downwards, air resistance $\overline{F}_\text{v}$ from the bottom face upwards and a little shorter than the weight, the acceleration and the velocity downwards.
+**Free-body diagram:** The skydiver as a rectangle, the $y$ axis down. The weight $\overline{G}$ from the centre downwards, air resistance $\overline{F}_\text{d}$ from the bottom face upwards and a little shorter than the weight, the acceleration and the velocity downwards.
 ```voimakuvio
 G 735,8
 F_v 623,3 ylös työntö @ala
 a alas
 v alas
 ```
-**Formula:** Downwards positive: $mg - F_\text{v} = ma$, so $F_\text{v} = m(g - a)$
+**Formula:** Downwards positive: $mg - F_\text{d} = ma$, so $F_\text{d} = m(g - a)$
 **Conversions:** Not needed, the quantities are in base units.
 **Substitution:** $$
 \begin{aligned}
-F_\text{v} &= 75.0\,\text{kg} \\
+F_\text{d} &= 75.0\,\text{kg} \\
 &\quad \cdot (9.81\,\text{m/s}^2 \\
 &\qquad - 1.5\,\text{m/s}^2) \\
 &= 75.0\,\text{kg} \cdot 8.31\,\text{m/s}^2 \\
@@ -518,7 +518,7 @@ F_\text{v} &= 75.0\,\text{kg} \\
 $$
 **Answer:** $$
 \begin{aligned}
-F_\text{v} &\approx 6.2 \cdot 10^2\,\text{N}
+F_\text{d} &\approx 6.2 \cdot 10^2\,\text{N}
 \end{aligned}
 $$, two significant figures like the acceleration.
 **Reasonableness:** The weight is $mg = 736\,\text{N}$, and $$
@@ -528,20 +528,20 @@ $$, two significant figures like the acceleration.
 $$. Air resistance is about $85\,\%$ of the weight, which fits the small acceleration $1.5\,\text{m/s}^2$. If air resistance were zero, the acceleration would be $9.81\,\text{m/s}^2$.
 
 ### c)
-**Given:** $F_\text{v} = 623.25\,\text{N}$ at the speed $v = 44.5\,\text{m/s}$ (the point of the graph at $8\,\text{s}$), $mg = 735.75\,\text{N}$, $F_\text{v} = kv^2$
+**Given:** $F_\text{d} = 623.25\,\text{N}$ at the speed $v = 44.5\,\text{m/s}$ (the point of the graph at $8\,\text{s}$), $mg = 735.75\,\text{N}$, $F_\text{d} = kv^2$
 **Find:** terminal velocity $v_\text{t}$
 **Principle:** At terminal velocity the acceleration is zero, so air resistance equals the weight (chapter *Air resistance and falling through air*). The coefficient $k$ stays the same, because the position is the same.
-**Free-body diagram:** The skydiver as a rectangle: the weight $\overline{G}$ down and air resistance $\overline{F}_\text{v}$ up, equally long; the acceleration is zero and the velocity downwards.
+**Free-body diagram:** The skydiver as a rectangle: the weight $\overline{G}$ down and air resistance $\overline{F}_\text{d}$ up, equally long; the acceleration is zero and the velocity downwards.
 ```voimakuvio
 G 735,8
 F_v 735,8 ylös työntö @ala
 a 0
 v alas
 ```
-**Formula:** At $8\,\text{s}$: $F_\text{v} = kv^2$, so $k = \dfrac{F_\text{v}}{v^2}$. At terminal velocity: $kv_\text{t}^2 = mg$, so $$
+**Formula:** At $8\,\text{s}$: $F_\text{d} = kv^2$, so $k = \dfrac{F_\text{d}}{v^2}$. At terminal velocity: $kv_\text{t}^2 = mg$, so $$
 \begin{aligned}
 v_\text{t} &= \sqrt{\dfrac{mg}{k}} \\
-&= v\sqrt{\dfrac{mg}{F_\text{v}}}
+&= v\sqrt{\dfrac{mg}{F_\text{d}}}
 \end{aligned}
 $$
 **Conversions:** Not needed.
@@ -590,7 +590,7 @@ $$. The heavier skydiver's terminal velocity is about $56\,\text{m/s}$, about $1
 - In part d it is claimed that the terminal velocity is proportional to the mass ($100 : 75 \cdot 48\,\text{m/s} \approx 64\,\text{m/s}$), although $v_\text{t} \propto \sqrt{m}$.
 
 ### Hyväksytään myös
-- The numbers of parts a and b with slightly different readings (e.g. $v_\text{8\,s} = 44.6\,\text{m/s}$); the result $a_2$ in the range $1.4\ldots 1.6\,\text{m/s}^2$ and $F_\text{v}$ in the range $600\ldots 650\,\text{N}$.
+- The numbers of parts a and b with slightly different readings (e.g. $v_\text{8\,s} = 44.6\,\text{m/s}$); the result $a_2$ in the range $1.4\ldots 1.6\,\text{m/s}^2$ and $F_\text{d}$ in the range $600\ldots 650\,\text{N}$.
 
 ## fy9-voimat-s8
 
