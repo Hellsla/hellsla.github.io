@@ -145,3 +145,9 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 
 ## 115. Henkilökohtainen oppimisen ohjaus, pilotti FY4 luvut 1–3 (opettaja 2026-12-26 "laita muistiin"; brief `docs/briefs/henkilokohtainen-ohjaus-2026-12-26.md`)
 **EI ALOITETTU.** Suoritettujen ja osattujen tehtävien erottaminen, hajautettu kertaus "Muistatko vielä?" ja itsearviointimatriisi, joka ohjaa harjoitteluun. Yksi järjestelmä nykyisten osien päälle, ei rinnakkaista. Jaettu muutos: alkaa aikaisintaan, kun rivien 110, 111 ja 114 paketit ovat mainissa. Liittyy riveihin 25, 82.4 ja 86.11–86.12. Ei julkaista ilman opettajan lupaa.
+
+## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
+Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
+- 116.1 Tekniikka, avainsanamerkintä, luettelon FI · EN · EN+FI ja pilotti: massa ja paino, Newtonin II laki, voiman momentti. Vertailukuvat opettajalle ennen julkaisua. **Varattu: claude/kalvot-en-fi**
+- 116.2 Pilotin korjaukset opettajan palautteen mukaan.
+- 116.3 Laajennus FY1–FY9:ään ja kattavuusraportti (puuttuvat kieliversiot, poikkeavat rakenteet, käsin tarkistettavat kohdat).
