@@ -12,8 +12,11 @@
    "class": "tight"
   },
   "taustasateily": {
-   "cols": "c73",
-   "class": "tight"
+   "cols": "c46",
+   "class": "tight",
+   "side": [
+    "The spectrum now corresponds to a body at a temperature of $2.725\\,\\text{K}$: the **cosmic background radiation**."
+   ]
   },
   "alkurajahdys": {
    "cols": "c28"

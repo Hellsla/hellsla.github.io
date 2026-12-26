@@ -19,7 +19,10 @@
   },
   "ratk": {
    "cols": "c64",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "When the later decays of the fission products are included, a fission releases about $200\\,\\text{MeV}$ on average."
+   ]
   }
  }
 }

@@ -134,7 +134,7 @@ def bilingual_static(p):
 
 
 def bilingual_exceptions():
-    """The two exceptions of kalvot_enfi.json (116.3), on a slide of two lines: "same" accepts a place only while the
+    """The exceptions of kalvot_enfi.json (116.3): "side" moves a left block under the picture; "same" accepts a place only while the
     sources still differ there, and a null drops the Finnish block that holds the line."""
     def deck(left): return {"id": "koe", "title": "Koe", "slides": [{"id": "a", "type": "teoria", "title": "T", "left": left}]}
     en = [{"p": "Because $F = ma$."}]
@@ -148,6 +148,9 @@ def bilingual_exceptions():
     got = built(en, fi, {"fi": drop, "same": {"left 1": "the formula is in the English sentence"}})
     check("en-fi: a dropped block and an accepted difference pair", not isinstance(got, str) and got["slides"][0]["left"][0]["p"].fi == "Koska niin.", got)
     check("en-fi: an accepted difference that is gone is an error", "no longer differ" in str(built(en, en, {"same": {"left 1": "x"}})))
+    got = built(en, en, {"side": ["Because $F = ma$."]})
+    check("en-fi: a block can go under the picture", not isinstance(got, str) and not got["slides"][0]["left"] and got["slides"][0]["right"][-1]["p"].en == "Because $F = ma$.", got)
+    check("en-fi: a block to move that is not there is an error", "no such block" in str(built(en, en, {"side": ["x"]})))
 
 
 def bilingual_browser(b, base, name):
