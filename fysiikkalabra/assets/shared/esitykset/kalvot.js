@@ -16,7 +16,10 @@
    replaced, never pushed, so Back leaves the deck. Reading mode (button, L, ?tila=lue or #lue): every slide one under another, every step shown, a list of
    the slides on top; the slide you were on stays in view when the mode is changed. Keys: shift+arrows a slide at a time, A all steps of the slide, R the steps
    of the slide again from the first, L reading mode, Esc leaves reading mode. Nothing is stored; the language comes from the address or the page, never from memory.
-   data-fi-alt / data-en-alt (also aria-label, title; on <html> data-fi-title, data-fi-description) carry the attributes. */
+   data-fi-alt / data-en-alt (also aria-label, title; on <html> data-fi-title, data-fi-description) carry the attributes.
+   Modes (the lesson slides, work queue 116.1): data-kv-modes="fi=a.html en=a-en.html en-fi=a-en-fi.html" and data-kv-mode (this page's)
+   on <html> add the links FI · EN · EN+FI to the control row. A link opens the sibling page with the same query, slide and
+   step; in reading mode the slide at the top of the window. */
 (function () {
   'use strict';
   var root = document.documentElement, wrap = document.getElementById('wrap'), stage = document.getElementById('stage');
@@ -68,6 +71,22 @@
   var links = [['data-kv-index', 'decks'], ['data-kv-lesson', 'lesson']].filter(function (l) { return root.getAttribute(l[0]); }).map(function (l) {
     var a = document.createElement('a'); a.className = 'kv-link'; a.href = root.getAttribute(l[0]); a.textContent = T[l[1]]; bar.appendChild(a); return a;
   });
+  // the same deck in another language or in both: a link each, the current one marked
+  var modes = (root.getAttribute('data-kv-modes') || '').split(' ').filter(Boolean).map(function (x) { return x.split('='); });
+  if (modes.length) {
+    var box = document.createElement('span'); box.className = 'kv-modes'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', own === 'en' ? 'Language of the slides' : 'Kalvojen kieli');
+    modes.forEach(function (m) {
+      var a = document.createElement('a'), here = m[0] === root.getAttribute('data-kv-mode'); a.href = m[1]; a.textContent = m[0].toUpperCase().replace('-', '+'); if (here) a.setAttribute('aria-current', 'page');
+      a.addEventListener('click', function (e) {
+        if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault(); if (here) return;
+        if (reading) { i = topSlide(); booting = false; addr(); }
+        location.assign(m[1] + location.search + location.hash);
+      });
+      box.appendChild(a);
+    });
+    bar.appendChild(box);
+  }
   if (useNotes && !winNotes) wrap.appendChild(panel);
   wrap.appendChild(bar);
   // the note of the slide on show goes into the panel (a copy: the language pairs inside it follow <html lang>)
