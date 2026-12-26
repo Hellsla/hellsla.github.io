@@ -313,17 +313,26 @@ def sinker():
     """No float that could not carry the weight: the line comes straight from above and holds it."""
     im = original("assets/pics/fy1/fy1-7-sinker.webp")
     src = im.copy()
-    ref = 1000                                                    # a clean column of the background
+    x0, x1 = 455, 1000                                            # clean columns on both sides of the float and line
 
-    def hill(x):
-        for y in range(150, 330):
-            r, g, b = src.getpixel((x, y))
-            if g - b > 20: return y
-    left, right, top = hill(455), hill(1000), hill(ref)
-    for x in range(468, 990):                                     # slanted line and float: the same background, the hill's edge kept straight
-        dy = round(left + (right - left) * (x - 455) / 545) - top
-        for y in range(0, 420 if x >= 740 else 236):
-            im.putpixel((x, y), src.getpixel((ref, max(y - dy, 0) if y < top + 20 else y)))
+    def edge(x):                                                  # the hill's top, to a fraction of a pixel
+        sky, green = src.getpixel((x, 230)), src.getpixel((x, 300))
+        k = max(range(3), key=lambda i: abs(sky[i] - green[i]))
+        return 230 + sum(min(max((src.getpixel((x, y))[k] - green[k]) / (sky[k] - green[k]), 0), 1) for y in range(230, 300))
+    e0, e1 = edge(x0), edge(x1)
+    m0, m1 = (edge(x0) - edge(x0 - 30)) / 30 * (x1 - x0), (edge(x1 + 30) - edge(x1)) / 30 * (x1 - x0)
+    mix = lambda a, b, t: tuple(round(a[i] + (b[i] - a[i]) * t) for i in range(3))
+    for x in range(x0 + 1, x1):
+        t = (x - x0) / (x1 - x0)
+        top = ((2 * t ** 3 - 3 * t * t + 1) * e0 + (t ** 3 - 2 * t * t + t) * m0
+               + (3 * t * t - 2 * t ** 3) * e1 + (t ** 3 - t * t) * m1)
+        green = mix(src.getpixel((x0, 300)), src.getpixel((x1, 300)), t)
+        for y in range(0, 420 if x >= 740 else 308):              # (the left ripple starts lower down)
+            flat = mix(src.getpixel((x0, y)), src.getpixel((x1, y)), t)
+            if 230 <= y < 300:
+                sky = mix(src.getpixel((x0, 230)), src.getpixel((x1, 230)), t)
+                flat = mix(sky, green, min(max(y + 1 - top, 0), 1))
+            im.putpixel((x, y), flat)
     colour = src.getpixel((800, 700))
     return draw(im, lambda d, s: d.line(s(800, 0, 800, 576), fill=colour, width=4 * SS))
 
