@@ -192,14 +192,19 @@ def opt_hydro():
 
 
 def opt_nuclear():
-    f = _plant_frame("fy26-o-nuclear", "Vaihtoehto: ydinvoimala. Vasemmalla jäähdytystorni, josta nousee vesihöyryä, ja oikealla reaktorirakennus kupolikattoineen.", "ydinvoimala")
-    f.path("M110,232 Q146,160 132,92 H232 Q218,160 254,232 Z", WHITE, INK, 3)
-    for cx, cy, r in ((182, 74, 24), (214, 50, 28), (252, 34, 24)):
-        f.circle(cx, cy, r, WHITE, MUTED, 2)
-    f.rect(300, 150, 150, 82, ALUMINIUM, INK, 3)
-    f.path("M312,150 V132 Q375,76 438,132 V150 Z", WHITE, INK, 3)
-    f.rect(450, 176, 80, 56, SAND_LIGHT, INK, 3)
-    f.line(468, 176, 468, 156, INK, 3); f.line(512, 176, 512, 156, INK, 3)
+    f = _plant_frame("fy26-o-nuclear", "Vaihtoehto: ydinvoimala meren rannalla. Pyöreä suojarakennus kupolikattoineen, sen vieressä turbiinirakennus ja kapea piippu.", "ydinvoimala")
+    f.rect(40, 214, 150, 18, WATER_LIGHT)                                              # the sea the plant is cooled with
+    f.path("M40,214 q12,-6 25,0 t25,0 t25,0 t25,0 t25,0 t25,0", stroke=WATER, w=3)
+    f.line(190, 204, 190, 232, INK, 3)                                                  # the shore
+    f.rect(428, 34, 14, 198, ALUMINIUM, INK, 3)                                        # the slim ventilation chimney
+    f.rect(428, 52, 14, 10, HOT_LIGHT, INK, 1.5)
+    f.rect(222, 116, 134, 116, ALUMINIUM, INK, 3)                                      # the round containment
+    f.path("M222,116 C222,62 356,62 356,116 Z", WHITE, INK, 3)
+    f.line(222, 134, 356, 134, INK, 2)
+    f.path("M246,118 V220", stroke=WHITE, w=8)
+    f.rect(356, 172, 170, 60, SAND_LIGHT, INK, 3)                                      # the turbine hall
+    f.rect(350, 162, 182, 10, IRON, INK, 3)
+    for k in range(5): f.rect(372 + k * 30, 188, 18, 20, GLASS, INK, 2)
     return f.svg()
 
 
