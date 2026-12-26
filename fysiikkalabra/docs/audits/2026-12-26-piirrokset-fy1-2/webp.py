@@ -275,6 +275,13 @@ def two_friends():
     whole = over(out, rim)
     out.paste(whole, mask=mask_of(im.size, walker).filter(ImageFilter.MaxFilter(15)))
 
+    for y0, y1 in ((440, 525), (590, 737)):                     # right of the house's corner the old walker never was
+        out.paste(im.crop((618, y0, 640, y1)), (618, y0))
+
+    def low(d, s):                                              # one even rim where the old and the new edge met
+        d.arc(s(cx - cr - 1.5, cy - cr - 1.5, cx + cr + 1.5, cy + cr + 1.5), 101, 128, fill=(22, 82, 38, 255), width=4 * SS)
+    out = over(out, low)
+
     pp = people(); pp.SHOE = "#24364f"
     lk = pp.look(skin="tan", hair="black", style="short", shirt="orange", trousers="dark", collar=False)
     h, fx, fy = 462, 530, 826
@@ -325,38 +332,56 @@ def hero_fy16():
     out.paste(sky, (878, 290))
     ImageDraw.Draw(out).rectangle((874, 600, 980, 615), fill=src[985, 608])
     ImageDraw.Draw(out).rectangle((876, 616, 946, 632), fill=src[985, 624])
-    out.paste(ghosts, (362, 290), keep)
-    # the hanging arm goes: backpack, sky and the suit's side are drawn where it was
-    for y in range(232, 432):
-        for x in range(486, 527): px[x, y] = src[462, y]
-    def pack(d, s):
-        d.rounded_rectangle(s(488, 247, 562, 418), radius=15 * SS, fill=src[500, 408] + (255,))
-        d.rounded_rectangle(s(488, 247, 505, 418), radius=8 * SS, fill=(189, 197, 207, 255))
-    out = over(out, pack)
-    suit = src[560, 390]
-    ImageDraw.Draw(out).rectangle((527, 270, 562, 432), fill=suit)
-    def side_line(d, s): d.line(s(527, 270, 527, 432), fill=INK, width=4 * SS); d.line(s(527, 432, 564, 432), fill=INK, width=4 * SS)
-    out = over(out, side_line)
-    # the other arm, mirrored
-    box = (636, 246, 812, 294)
-    def arm(d, s): d.rounded_rectangle(s(636.5, 248, 812, 290.5), radius=21 * SS, fill=255)
-    m = mask_of(im.size, arm).crop(box).transpose(Image.FLIP_LEFT_RIGHT)
-    out.paste(im.crop(box).transpose(Image.FLIP_LEFT_RIGHT), (2 * axis - box[2], box[1]), m)
-    for y in range(244, 296):                                                  # the knob at the end of the old arm
-        for x in range(797, 842): px[x, y] = src[862, y]
-    # two gloved hands, open: thumb and fingers
-    def glove(x0, y0, mirror):
-        def cap(a, b): return (f'<path d="M{a[0]},{a[1]} L{b[0]},{b[1]}" stroke="#1e2732" stroke-width="12" stroke-linecap="round"/>'
-                               f'<path d="M{a[0]},{a[1]} L{b[0]},{b[1]}" stroke="#c3d0dc" stroke-width="5.5" stroke-linecap="round"/>')
-        body = (cap((8, 6), (5, 19)) + cap((17, 5), (20, 20)) + cap((25, 0), (33, 15)) + cap((28, -8), (40, 3))
-                + '<path d="M0,-19 Q22,-24 31,-12 Q37,-2 27,6 Q18,12 0,13 Z" fill="#c3d0dc" stroke="#1e2732" stroke-width="3.6" stroke-linejoin="round"/>'
-                + '<rect x="-9" y="-22" width="12" height="44" rx="5" fill="#9aa8b6" stroke="#1e2732" stroke-width="3.6"/>')
-        return f'<g transform="translate({x0},{y0}) scale({mirror},1)">{body}</g>'
+    out.paste(ghosts.crop((0, 0, keep.width, 195)), (362, 290), keep.crop((0, 0, keep.width, 195)))
+    for y in range(612, 636):                                   # no footprint directly under the feather
+        for x in range(372, 429): px[x, y] = src[x + 96, y]
+    # the old arms and backpack go: the sky behind them, level by level
+    for y in range(225, 432):
+        for x in range(478, 718): px[x, y] = src[462, y]
+    for y in range(225, 290):
+        for x in range(718, 846): px[x, y] = src[862, y]
+    hexa = lambda c: "#%02x%02x%02x" % c[:3]
+    suit, shade, packfill = hexa(src[590, 390]), hexa(src[660, 390]), hexa(src[500, 408])
+    line = 'stroke="#1e2732" stroke-width="4.2" stroke-linejoin="round"'
+    pack = (f'<rect x="490" y="243" width="223" height="177" rx="15" fill="{packfill}" {line}/>'
+            '<path d="M507,258 V406 M696,258 V406" stroke="#9aa8b6" stroke-width="5" stroke-linecap="round"/>')
+    torso = (f'<rect x="527" y="238" width="149" height="197" rx="12" fill="{suit}"/>'
+             f'<rect x="634" y="240" width="41" height="194" fill="{shade}"/>'
+             f'<rect x="527" y="238" width="149" height="197" rx="12" fill="none" {line}/>')
+    def arm(x0, x1):
+        return (f'<rect x="{x0}" y="249" width="{x1 - x0}" height="39" rx="19.5" fill="{suit}"/>'
+                f'<rect x="{x0 + 14}" y="275" width="{x1 - x0 - 28}" height="10" rx="5" fill="{shade}"/>'
+                f'<rect x="{x0}" y="249" width="{x1 - x0}" height="39" rx="19.5" fill="none" {line}/>')
+    def glove(x0, mirror):                                       # open, palm down: four fingers side by side and a thumb
+        thick = 'stroke="#1e2732" stroke-width="3.6" stroke-linejoin="round"'
+        fingers = "".join(f'<rect x="18" y="{y}" width="{w}" height="9.4" rx="4.7" fill="#c3d0dc" {thick}/>'
+                          for y, w in ((-18.8, 23), (-9.4, 28), (0, 27), (9.4, 21)))
+        thumb = f'<g transform="rotate(-48,10,-14)"><rect x="6" y="-20" width="25" height="12" rx="6" fill="#c3d0dc" {thick}/></g>'
+        palm = f'<rect x="2" y="-19" width="26" height="38" rx="11" fill="#c3d0dc" {thick}/>'
+        cuff = f'<rect x="-7" y="-23" width="13" height="46" rx="5" fill="#9aa8b6" {thick}/>'
+        return f'<g transform="translate({x0},268.5) scale({mirror},1)">{thumb}{fingers}{palm}{cuff}</g>'
     res = out.convert("RGBA")
-    res.alpha_composite(svg_layer(im.size, glove(800, 265, 1) + glove(2 * axis - 800, 265, -1)
+    res.alpha_composite(svg_layer(im.size, pack + torso + arm(409, 563) + arm(640, 794)
                         + '<rect x="508" y="253" width="21" height="31" rx="3" fill="#d2232a" stroke="#1e2732" stroke-width="3"/>'
-                        + '<path d="M335,608 H458 M868,608 H872" stroke="#f4f6f9" stroke-width="3.5" stroke-dasharray="12 7"/>'))
-    save(res.convert("RGB"), path)
+                        + glove(800, 1) + glove(2 * axis + 1 - 800, -1)
+                        + '<path d="M335,609 H458 M868,608 H872" stroke="#f4f6f9" stroke-width="3.5" stroke-dasharray="12 7"/>'))
+    barbs = "".join(f"M{386 + (y - 491) * .17:.1f},{y} l{-15},{-9} M{386 + (y - 491) * .17:.1f},{y} l{15},{-12} "
+                    for y in (516, 529, 542, 555, 568))
+    feather = ('<path d="M386,491 C366,509 367,536 374,553 C381,570 393,581 403,588 C413,575 418,556 415,537 '
+               'C411,515 400,500 386,491 Z" fill="#ffffff" stroke="#1e2732" stroke-width="3" stroke-linejoin="round"/>'
+               f'<path d="{barbs}" stroke="#aab4be" stroke-width="1.4" fill="none"/>'
+               '<path d="M386,493 Q397,540 403,588 L405,608" stroke="#1e2732" stroke-width="2.8" stroke-linecap="round" fill="none"/>')
+    res = res.convert("RGBA")
+    res.alpha_composite(svg_layer(im.size, feather))
+    res = res.convert("RGB")
+    rp = res.load()
+    for box in ((716, 289, 746, 298), (673, 236, 678, 242)):      # specks of sky beside the body
+        for y in range(box[1], box[3]):
+            for x in range(box[0], box[2]): rp[x, y] = src[862, y][:3]
+    panel = (562, 294, 635, 343)                                # the chest panel and the helmet, as painted
+    res.paste(im.crop(panel), panel[:2])
+    res.paste(im, mask=mask_of(im.size, lambda d, s: d.ellipse(s(537, 121.5, 672, 256.5), fill=255)))
+    save(res, path)
 
 
 def hero_fy26():
