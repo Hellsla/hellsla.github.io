@@ -1,0 +1,25 @@
+# Samaksi hyväksytyt rakenne-erot (`same`) ja sanalliset kaavat (`gloss`)
+
+- fy2-3 `esim1` left 1: FI writes the unit as a word (vrk); EN writes days in the sentence.
+- fy2-3 `esim2` left 1: FI writes the unit as a word (vrk); EN writes days in the sentence.
+- fy4-4 `jarrutus` gloss: `\Sigma \qf{F} = m\qa{a} \approx {n:car_F:2}\,\text{kN taaksepäin}` → `taaksepäin`
+- fy4-4 `kuorma` gloss: `\qa{a} = \frac{\Sigma \qf{F}}{m} \text{ on pienempi}` → `on pienempi`
+- fy4-11 `kaava` right 1: The same picture: the Finnish deck draws it from the lesson's figures, the English from the slides' own.
+- fy4-15 `hyotysuhde` left 1: EN also names P_a, P_o and W in the sentence; the formula below is the same.
+- fy5-5 `miksi` left 2: The force has two figures in EN, three in FI (same value).
+- fy5-8 `ratk1` gloss: `F_\text{v} = F = mg \quad \text{(Newtonin III laki)}` → `Newtonin III laki`
+- fy5-11 `diffraktio` left 3: EN writes b >> λ, FI says it in words.
+- fy5-11 `diffraktio` left 5: FI says wavelength in words, EN λ.
+- fy5-15 `loppu` left 3: The same range 0–120 dB, written differently.
+- fy6-16 `kolmivaihe` gloss: `P = UI \quad\text{(yksi vaihe)}` → `yksi vaihe`
+- fy6-16 `kolmivaihe` gloss: `P = 3UI \quad\text{(kolme vaihetta)}` → `kolme vaihetta`
+- fy7-1 `esim1` left 1: EN also says that P in the figure is north.
+- fy7-2 `ratk2` left 7: C-12 is maths text in EN, plain in FI.
+- fy7-7 `huippu` left 7: EN also says voltage frequency f; FI has f named just before.
+- fy8-6 `led` right 1: The same picture from another figure file.
+- fy8-6 `spektrit` right 1: The same picture from another figure file.
+- fy9-aallot `aani` left 4: EN writes f ≠ f0, FI says the frequency differs.
+- fy9-liike `virhe-radasta` left 2: The same line; FI reveals it as step v, EN as its own step.
+- fy9-liike `virhe-etumerkki` left 2: The same line; FI reveals it as step v, EN as its own step.
+- fy9-liike `virhe-laki` left 2: The same line; FI reveals it as step v, EN as its own step.
+- fy9-voimat `rajanopeus` left 2: EN writes ΣF = mg − Fv inside the sentence; FI has it on its own line.
