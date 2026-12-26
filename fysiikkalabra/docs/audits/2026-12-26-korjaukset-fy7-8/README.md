@@ -18,6 +18,15 @@ Vedenalainen osa on piirretty samassa kulmassa kuin yläosa (noin 27° pystysuor
 
 Sama kuvatiedosto `pics/fy7/fy7-10-hero.webp` on käytössä myös: fy7-10:n luvussa (fi, en, fi-easy) ja oppituntikalvoissa (`content/fi/FY7/fy7-10/kalvot.json`, `content/en/FY7/fy7-10/kalvot.json`).
 
+## Raportin ulkopuolinen korjaus: fy8-12-L3-06, taulukon 5,0 MeV:n rivi
+
+Tiedekatselmointi huomasi tämän samasta taulukosta kuin P2-20. Tarkistettu NIST XCOM -tietokannasta (ilman koherenttia sirontaa): vesi 0 / 91,6 / 8,4 %, lyijy 3,0 / 46,4 / 50,6 %. Kolme kieltä, `content/<kieli>/FY8/fy8-12/exercises/exercises.json`. Vastaukset eivät muutu.
+
+| Sarake | NYT | UUSI |
+|---|---|---|
+| Vesi: valosähköinen / Compton / pari | 0 / 91 / 9 | 0 / 92 / 8 |
+| Lyijy: valosähköinen / Compton / pari | 6 / 47 / 47 | 3 / 46 / 51 |
+
 ## Kaikki muut tekstimuutokset
 
 | Kohta | Kieli | Tiedosto (content/<kieli>/) | NYT (ennen) | UUSI |
@@ -59,7 +68,7 @@ Sama kuvatiedosto `pics/fy7/fy7-10-hero.webp` on käytössä myös: fy7-10:n luv
 | P2-10 | fi-easy | `FY8/fy8-11/exercises/solutions.md`:605 | kuten ydinreaktioissa | kuten raskaiden ytimien fissiossa |
 | P2-10 | en | `FY8/fy8-11/exercises/solutions.md`:627 | as in nuclear reactions | as in the fission of heavy nuclei |
 | P2-11 | fi-easy | `FY8/fy8-12/exercises/solutions.md`:432 | Ionisaatioon tarvitaan $10\,\text{eV}$ tai enemmän | Ionisaatioon tarvitaan suuruusluokkaa $10\,\text{eV}$ |
-| P2-11 | fi | `FY8/fy8-12/exercises/solutions.md`:434 | yksikään ionisaatioon tarvittava energia ($10\,\text{eV}$ tai enemmän) ei ole lähelläkään tätä | ionisaatioon tarvittava energia (suuruusluokkaa $10\,\text{eV}$) on aivan eri suuruusluokkaa |
+| P2-11 | fi | `FY8/fy8-12/exercises/solutions.md`:434 | yksikään ionisaatioon tarvittava energia ($10\,\text{eV}$ tai enemmän) ei ole lähelläkään tätä | ionisaatioon tarvittava energia (suuruusluokkaa $10\,\text{eV}$) on satojatuhansia kertoja suurempi |
 | P2-11 | en | `FY8/fy8-12/exercises/solutions.md`:448 | nowhere near the $10\,\text{eV}$ or more that ionization needs | nowhere near the energy that ionization needs, which is of the order of $10\,\text{eV}$ |
 | P2-12 | fi | `FY8/fy8-13/exercises/exercises.json`:66 | ja gray ja sievert kertovat, kuinka paljon energiaa kudokseen absorboituu massaa kohti. | kun taas gray kertoo, kuinka paljon energiaa kudokseen absorboituu massaa kohti, ja sievert painottaa sitä säteilylajin ja kudoksen mukaan. |
 | P2-12 | en | `FY8/fy8-13/exercises/exercises.json`:66 | and gray and sievert tell how much energy is absorbed in tissue per unit mass. | whereas gray tells how much energy is absorbed in tissue per unit mass, and sievert weights it by the type of radiation and the tissue. |

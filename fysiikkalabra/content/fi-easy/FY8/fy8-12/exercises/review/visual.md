@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a53e15f6c25d6727
+CONTENT-HASH: 13ae3d0dd52b8cbc
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] task 12-18 (unchanged) — "pulsseina minuutissa", field unit min⁻¹ and answer "pulssia/min" — use one form.
+(none)
 
 ## Checked
-- open-exercises sheet of captures 13–24: changed Järkevyys of L2-05 and microwave Periaate seen with solutions open, no clipping.
-- Changed Vastaus sentence read in the diff; tolerance changes have no visible text.
+- Delta only, own 390 px element captures of the fi-easy preview, open solutions: the changed microwave-photon reasonableness sentence, the graph-reading line (87 %) and the XCOM data table (13 / 87) at 390 px; the table stacks without overflow. Tolerance changes have no visible text.
+- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
