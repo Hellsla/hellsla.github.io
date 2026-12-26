@@ -23,6 +23,6 @@ sormiviivat ja kengänpohjat on piirretty vanhan kuvan päälle (`faces.py`, `le
 - fy14-fr-cafe, avauskuva: asiakkaille ja tarjoilijalle kasvot, hiukset, sormet ja kengänpohjat.
 - fy14-fr-cadarache, avauskuva: kahdelle tulijalle kasvot, hiukset, kaulukset, sormet ja kengänpohjat.
 - fy14-fr-nombres, avauskuva: myyjälle ja ostajalle kasvot, hiukset, sormet ja ostajalle kengänpohjat.
-- fy10-muotokerroin, avauskuva: opiskelijalle silmä, kulmakarva, suu ja poski.
+- fy10-muotokerroin, avauskuva: opiskelijan koko pää on piirretty uudelleen (ääriviiva, nenä, suu, korva, hiukset).
 
 Opettaja ei ole vielä hyväksynyt kuvia.

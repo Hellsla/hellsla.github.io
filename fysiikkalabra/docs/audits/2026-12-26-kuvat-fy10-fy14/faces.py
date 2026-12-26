@@ -13,10 +13,12 @@ O = people.OUT
 
 # head: (x, y, r of the old head, facing, hair, style, skin, mouth); neck: (x, y of its foot); collar; hands: (x, y);
 # shoes: (x, y, tilt)
-def P(head, neck=None, hands=(), shoes=(), collar=True): return dict(head=head, neck=neck, hands=hands, shoes=shoes, collar=collar)
+# erase: (x, y, r, lowest y, background x) removes an old head that is bigger than the new one
+def P(head, neck=None, hands=(), shoes=(), collar=True, erase=None):
+    return dict(head=head, neck=neck, hands=hands, shoes=shoes, collar=collar, erase=erase)
 PICS = {
  "fy14-fotoni-hero": [
-    P((594, 384, 58, 1, "brown", "pony", "pale", "smile"), (596, 462), [(626, 533)], collar=False),
+    P((579, 385, 49, 1, "brown", "pony", "pale", "smile"), (596, 462), [(626, 533)], collar=False, erase=(594, 384, 66, 440, 525)),
     P((1135, 381, 58, -1, "black", "curly", "brown", "smile"), (1157, 448), [(1029, 513), (1131, 513)])],
  "fy14-fr-bonjour-hero": [
     P((855, 417, 41, 1, "brown", "short", "pale", "open"), (853, 470), [(850, 515), (946, 475)], [(828, 745, 0), (884, 745, 0)]),
@@ -24,7 +26,8 @@ PICS = {
  "fy14-fr-cafe-hero": [
     P((525, 499, 39, 1, "black", "crop", "tan", "smile"), (517, 547), [(541, 575), (596, 613)], [(557, 770, 0)]),
     P((839, 503, 39, -1, "auburn", "pony", "pale", "open"), (842, 553), [(807, 576), (795, 614)], [(817, 770, 0)]),
-    P((1092, 419, 40, -1, "black", "short", "pale", "smile"), None, [(1157, 606)], [(1024, 766, 0), (1149, 752, -35)], collar=False)],
+    P((1103, 420, 35, -1, "black", "short", "pale", "smile"), None, [(1157, 606)], [(1024, 766, 0), (1149, 752, -35)],
+      collar=False, erase=(1092, 418, 46, 455, 1146))],
  "fy14-fr-cadarache-hero": [
     P((281, 446, 39, 1, "blond", "pony", "pale", "smile"), (283, 492), [(285, 537), (332, 616)], [(256, 752, 0), (314, 752, 0)]),
     P((567, 448, 39, 1, "black", "curly", "brown", "open"), (566, 493), [(517, 617), (684, 506)], [(537, 752, 0), (607, 751, 0)])],
@@ -82,10 +85,27 @@ def overlay(p):
     return g
 
 
-def muotokerroin():
-    """Only the face was blank: the eye, the brow, the mouth and a cheek (the head is turned to the left)."""
-    return (f'<ellipse cx="1318" cy="262" rx="3.6" ry="5" fill="{O}"/>' + people._line("M1308,250 Q1318,244 1329,249", 4.5, "#24272d")
-            + people._line("M1313,292 Q1320,297 1328,293", 3.4) + '<ellipse cx="1332" cy="279" rx="9" ry="5" fill="#e8806a" fill-opacity="0.3"/>')
+def erase(im, x, y, r, low, bg):
+    """The old head inside a circle becomes the background of the same row (taken at column bg)."""
+    for j in range(y - r, low + 1):
+        c = im.getpixel((bg, j))
+        for i in range(x - r, x + r + 1):
+            if (i - x) ** 2 + (j - y) ** 2 <= r * r:
+                im.putpixel((i, j), c)
+
+
+def muotokerroin(im):
+    """The whole head is new (a profile turned to the left, like the other figures); the neck keeps the old skin."""
+    skin = "#%02x%02x%02x" % im.getpixel((1326, 255))
+    people.SKIN["peach"] = (skin, skin)
+    bg = im.getpixel((1270, 260))
+    for j in range(205, 303):
+        for i in range(1294, 1402):
+            im.putpixel((i, j), bg)
+    lk = people.look(skin="peach", hair="black", style="short")
+    k = 1.12
+    return (people._p("M1335,284 L1366,278 L1370,308 L1338,312 Z", skin, 3.5)
+            + f'<g transform="translate(1346,258) scale({-k},{k})">{people.head_profile(lk, 3.6 / k, "smile")}</g>')
 
 
 def main(old, out):
@@ -96,11 +116,16 @@ def main(old, out):
         for name in [*PICS, "fy10-muotokerroin-hero"]:
             im = Image.open(old / f"{name}.webp").convert("RGB")
             for p in PICS.get(name, []):
+                if p["erase"]: erase(im, *p["erase"])
+                if name == "fy14-fotoni-hero" and p["erase"]:  # the old chin line, below the circle
+                    for j in range(424, 452):
+                        for i in range(608, 654):
+                            im.putpixel((i, j), im.getpixel((525, j)))
                 skin = p["head"][6]
                 if skin != "pale":
                     for hx, hy in p["hands"]: recolour(im, hx, hy, 24, skin)
                     if p["neck"]: recolour(im, p["neck"][0], p["neck"][1] - 10, 12, skin)
-            body = muotokerroin() if name not in PICS else "".join(overlay(p) for p in PICS[name])
+            body = muotokerroin(im) if name not in PICS else "".join(overlay(p) for p in PICS[name])
             buf = io.BytesIO(); im.save(buf, "PNG"); W, H = im.size
             (d / f"{name}.svg").write_text(
                 f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
