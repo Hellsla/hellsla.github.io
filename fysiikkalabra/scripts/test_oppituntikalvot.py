@@ -13,7 +13,7 @@ import argparse, base64, concurrent.futures, functools, html, io, http.server, i
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import _browser, oppituntikalvot as ok
+import _browser, kalvot_parit as parit, oppituntikalvot as ok
 
 ROOT = HERE.parent
 passed = failed = 0
@@ -45,7 +45,7 @@ MEASURE = r"""() => {
     const b = e.getBoundingClientRect(); if (!b.width || !b.height) continue;
     if (!e.closest('svg, .katex') && (b.left < r.left - 1 || b.right > r.right + 1 || b.top < r.top - 1 || b.bottom > r.bottom + 1)) out.push(e.tagName + '.' + e.className);
     if (!e.closest(skip) && [...e.childNodes].some(c => c.nodeType === 3 && c.textContent.trim())) {
-      const f = parseFloat(getComputedStyle(e).fontSize); if (f < 35.9) small.push([Math.round(f * 10) / 10, e.textContent.trim().slice(0, 30)]); }
+      const f = parseFloat(getComputedStyle(e).fontSize); if (f < (e.closest('.bi .fi, .bi .gloss') ? 31 : 35.9)) small.push([Math.round(f * 10) / 10, e.textContent.trim().slice(0, 30)]); }
   }
   for (const d of s.querySelectorAll('.sfig .fig-tex')) {
     const fo = d.closest('foreignObject'), svg = fo.closest('svg'), m = svg.getScreenCTM(); if (!m) continue;
@@ -102,6 +102,68 @@ def static(p):
         check(f"{folder.name} {s['id']}: the example is no task of the chapter", not same, same)
 
 
+# the reveal steps, the pictures and the simulations of every slide: the same in FI, EN and EN+FI
+SHAPE = r"""() => [...document.querySelectorAll('.slide')].map(s => { const keys = new Set(); let alone = 0;
+  s.querySelectorAll('.f').forEach(e => { const d = e.getAttribute('data-f'); if (d) keys.add(d); else alone++; });
+  return [s.id, keys.size + alone, s.querySelectorAll('svg.sfig, img').length, s.querySelectorAll('iframe').length]; })"""
+
+
+def bilingual_static(p):
+    """EN+FI (work queue 116.1) of the English source `p`: the pairs, the key terms and the page, without a browser."""
+    name = p.parent.name
+    files = ok.render(p, ok.BI)
+    page = files[f"{name}-en-fi.html"]
+    check(f"{name} en-fi: one page, the simulations are the English ones", list(files) == [f"{name}-en-fi.html"], list(files))
+    check(f"{name} en-fi: noindex, the page's language is English", '<meta name="robots" content="noindex">' in page and '<html lang="en"' in page)
+    check(f"{name} en-fi: nothing from outside, no unfilled number", not re.search(r'(?:src|href)="(?:https?:)?//', page) and "{n:" not in page)
+    ids = re.findall(r'<[^<>]*\sid="([^"]+)"', page)
+    check(f"{name} en-fi: every id is one of a kind", len(ids) == len(set(ids)), sorted({i for i in ids if ids.count(i) > 1})[:4])
+    check(f"{name} en-fi: a litre alone is L", not small_litres(page), small_litres(page))
+    en, fi = page.count('<span class="en">'), page.count('<span class="fi" lang="fi">')
+    check(f"{name} en-fi: both languages are on the page (a line of maths only stands once)", en >= fi > 20, (en, fi))
+    folder, deck = ok.bilingual(p)
+    table = parit.terms()
+    dropped = sum(v == "" for own in parit.adjustments(folder)["slides"].values() for v in own.get("fi", {}).values())
+    alone = [(w, x.en) for w, x in parit.pairs_of(deck) if not x.fi and re.search(r"[A-Za-z]{3}", re.sub(r"\$[^$]*\$", "", x.en))]
+    check(f"{name} en-fi: a text without Finnish only where {parit.ADJUST} drops it", len(alone) <= dropped, alone[:4])
+    terms = [(w, x.en, x.fi) for w, x in parit.pairs_of(deck) if x.fi and parit.concepts(x.en, "en", table) != parit.concepts(x.fi, "fi", table)]
+    check(f"{name} en-fi: the same key terms are marked in both languages", not terms, terms[:3])
+    check(f"{name} en-fi: the key terms are marked", page.count('class="key-term"') >= 4, page.count('class="key-term"'))
+
+
+def bilingual_browser(b, base, name):
+    """The three pages of one chapter side by side: the same steps and pictures, and the switch keeps the place."""
+    urls = {m: f"{base}/kalvot/{name}{'' if m == 'fi' else '-' + m}.html" for m in ok.MODES}
+    pg = b.new_page(viewport={"width": 1366, "height": 768}, reduced_motion="reduce")
+    shape = {}
+    for m, u in urls.items():
+        pg.goto(u); pg.wait_for_function("window.kalvot"); shape[m] = pg.evaluate(SHAPE)
+    for m in ("en", ok.BI):
+        diff = [(x, y) for x, y in zip(shape["fi"], shape[m]) if x != y]
+        check(f"{name} {m}: the slides, reveal steps and pictures of the Finnish deck", len(shape["fi"]) == len(shape[m]) and not diff, diff[:3])
+    place = "[document.querySelector('.slide.cur').id, location.hash, document.querySelectorAll('.slide.cur .f.on, .slide.cur .f.shown').length]"
+    slide = next(i for i, x in enumerate(shape["fi"]) if x[1] >= 2)          # a slide with steps, one of them shown
+    for query in ("", "?tila=lue"):
+        pg.goto(urls["fi"] + query); pg.wait_for_function("window.kalvot")
+        if query:
+            pg.evaluate(f"document.querySelectorAll('.slide')[{slide}].scrollIntoView()"); pg.wait_for_timeout(500)
+        else:
+            pg.evaluate(f"kalvot.show({slide}); kalvot.next()"); pg.wait_for_timeout(300)
+        want = "#" + shape["fi"][slide][0] if query else pg.evaluate("location.hash")     # reading writes no address until the reader moves
+        for m in (ok.BI, "en", "fi"):
+            pg.click(f".bar .kv-modes a[href='{urls[m].rsplit('/', 1)[1]}']")
+            pg.wait_for_url(lambda u: u.split("?")[0].split("#")[0] == urls[m]) ; pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(300)
+            got = pg.evaluate("[location.search, location.hash, document.querySelector('.bar .kv-modes [aria-current]').textContent]")
+            if query:
+                got[1] = got[1].split("/")[0]
+            check(f"{name}{query}: switching to {m} keeps the slide, the step and the mode", got == [query, want, ok.MODES[m][0]], (got, query, want))
+    for size in ({"width": 390, "height": 844}, {"width": 1280, "height": 720}):
+        pg.set_viewport_size(size); pg.goto(urls[ok.BI] + "?tila=lue"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(500)
+        check(f"{name} en-fi reading at {size['width']} px: no sideways scroll", pg.evaluate("document.scrollingElement.scrollWidth <= innerWidth + 1"))
+        check(f"{name} en-fi reading at {size['width']} px: the switch is in sight", pg.evaluate("document.querySelector('.bar .kv-modes').getClientRects().length > 0"))
+    pg.close()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shots"); ap.add_argument("--jobs", type=int, default=(os.cpu_count() or 2) * 3 // 2, help="decks tested at a time")
@@ -114,7 +176,9 @@ def main():
     if a.deck:
         paths = [p for p in paths if p.parent.name == a.deck]
         check(f"there is a deck {a.deck}", paths)
-        for p in paths: static(p)
+        for p in paths:
+            static(p)
+            if p.parent.name in ok.BILINGUAL: bilingual_static(ok.ROOT / "content/en" / p.relative_to(ok.ROOT / "content/fi"))
         browser(paths, a.shots, template=False)
         return report()
     check("there is at least one deck", paths)
@@ -210,7 +274,11 @@ def unlisted():
         check("the list is noindex", '<meta name="robots" content="noindex">' in index)
         check("every course of the list is named, the local course FY9 too", not re.search(r'<section id="FY\d+"><h2>FY\d+</h2>', index) and "<h2>FY9 · Fysiikan ylioppilaskertaus</h2>" in index)
         for p in ok.sources():
-            check(f"the list links {p.parent.name}", f'href="{p.parent.name}.html"' in index)
+            name = p.parent.name
+            check(f"the list links {name}", f'href="{name}.html"' in index)
+            linked = [m for m in ok.MODES if f'href="{name}{"" if m == "fi" else "-" + m}.html"' in index]
+            if name in ok.BILINGUAL: check(f"the list links {name} in FI, EN and EN+FI", linked == list(ok.MODES), linked)
+            else: check(f"the list has no EN+FI for {name}", ok.BI not in linked, linked)
         (out / "index.html").write_text("<!doctype html><title>x</title><body>x</body>")
         deploy_site.write_extras(out)
         sitemap = (out / "sitemap.xml").read_text()
@@ -577,7 +645,7 @@ def parallel(paths, shots, jobs):
 def links(b, url, lid, deck, lang):
     """The control row's two links (work queue 106.3): the list of decks and the chapter's own lesson page, in
     presentation and reading mode, at both sizes; full screen hides the whole row, and the slide itself has neither."""
-    lesson = f"../{'en/' if lang == 'en' else ''}{deck}.html"
+    lesson = f"../{'en/' if lang in ('en', ok.BI) else ''}{deck}.html"
     for size in ({"width": 1600, "height": 900}, {"width": 390, "height": 844}):
         for mode in ("", "?tila=lue"):
             pg = b.new_page(viewport=size, reduced_motion="reduce"); pg.goto(url + mode); pg.wait_for_function("window.kalvot")
@@ -597,7 +665,10 @@ def browser(paths, shots, template=True):
         srv = Server(("127.0.0.1", 0), functools.partial(Quiet, directory=tmp)); threading.Thread(target=srv.serve_forever, daemon=True).start()
         with sync_playwright() as pw:
             b = _browser.launch(pw)
-            for p, lang in [(p, l) for l in ok.LANGS for p in (paths if l == "fi" else [q for q in ok.sources(lang=l) if q.parent.name in {r.parent.name for r in paths}])]:
+            names = {r.parent.name for r in paths}
+            decks = [(p, l) for l in ok.LANGS for p in (paths if l == "fi" else [q for q in ok.sources(lang=l) if q.parent.name in names])]
+            decks += [(p, ok.BI) for p, l in decks if l == "en" and p.parent.name in ok.BILINGUAL]
+            for p, lang in decks:
                 lid = p.parent.name + ok.suffix(lang); url = f"http://127.0.0.1:{srv.server_address[1]}/kalvot/{lid}.html"
                 errors = []
                 pg = b.new_page(viewport={"width": 1920, "height": 1080}, reduced_motion="reduce")
@@ -658,6 +729,15 @@ def browser(paths, shots, template=True):
                 hidden = pg.evaluate("[...document.querySelectorAll('.slide .f')].filter(e => getComputedStyle(e).visibility === 'hidden' || getComputedStyle(e).opacity === '0').length")
                 check(f"{lid}: printed, every step is shown", hidden == 0, hidden)
                 pg.close()
+                if lang == ok.BI:
+                    for w, h in ((1366, 768),):
+                        pg = b.new_page(viewport={"width": w, "height": h}, reduced_motion="reduce"); pg.goto(url); pg.wait_for_function("window.kalvot")
+                        for k in range(pg.evaluate("kalvot.count")):
+                            pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(80)
+                            m = pg.evaluate(OVERLAP)
+                            check(f"{lid} slide {k + 1} at {w}x{h}: nothing on top of anything or past the edge", not m["bad"], m["bad"])
+                        pg.close()
+                    bilingual_browser(b, url.rsplit("/kalvot/", 1)[0], p.parent.name)
                 ph = b.new_page(viewport={"width": 390, "height": 844}, reduced_motion="reduce"); ph.goto(url); ph.wait_for_function("window.kalvot")
                 wide = []
                 for k in range(ph.evaluate("kalvot.count")):
