@@ -22,12 +22,12 @@ erase(207, 500, 227, 576, 120)      # the old hand and ruler (the ruler is drawn
 erase(712, 298, 788, 459, 700)      # the student in the lift
 buf = io.BytesIO(); im.save(buf, "PNG")
 W, H = im.size
-ruler = ('<rect x="212" y="543" width="13" height="34" fill="#ffe8a3" stroke="#1f2a37" stroke-width="2.5"/>'
-         + "".join(f'<path d="M212,{y} h5" stroke="#1f2a37" stroke-width="1.5"/>' for y in range(549, 575, 6)))
-body = (ruler + people.front(748, 462, 169, people.look(skin="light", hair="brown", style="bob", shirt="blue"), outline=2.1)
-        + people.side(162, 580, 198, people.look(skin="tan", hair="black", style="short", shirt="green"), lean=35, drop=80,
+ruler = ('<rect x="212" y="550" width="13" height="27" fill="#ffe8a3" stroke="#1f2a37" stroke-width="2.5"/>'
+         + "".join(f'<path d="M212,{y} h5" stroke="#1f2a37" stroke-width="1.5"/>' for y in range(555, 575, 5)))
+body = (ruler + people.front(748, 462, 127, people.look(skin="light", hair="brown", style="bob", shirt="blue"), outline=1.9)
+        + people.side(175, 580, 148, people.look(skin="tan", hair="black", style="short", shirt="green"), lean=35, drop=80,
                       arm=((-2, -368), (56, -302), (128, -256), 40),
-                      legs=[((-26, -176), (44, -118), (-16, -26)), ((-10, -176), (66, -126), (40, -26))], outline=2.1))
+                      legs=[((-26, -176), (44, -118), (-16, -26)), ((-10, -176), (66, -126), (40, -26))], outline=1.9))
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
        f'<image href="data:image/png;base64,{base64.b64encode(buf.getvalue()).decode()}" width="{W}" height="{H}"/>{body}</svg>')
 with tempfile.TemporaryDirectory() as d:

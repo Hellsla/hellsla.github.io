@@ -49,10 +49,10 @@ def hero():
     f.line(544, 388, 544, 452, INK, 4); f.line(656, 388, 656, 452, INK, 4)
     H.stopwatch(f, 634, 354, 17, 0.3)
     # the two teams' speakers, facing each other, and their lecterns
-    f.add(people.side(236, 488, 340, people.look(skin="light", hair="blond", style="bob", shirt="blue"),
+    f.add(people.side(236, 478, 340, people.look(skin="light", hair="blond", style="bob", shirt="blue"),
                       arm=((-2, -368), (44, -310), (100, -340), -30), mouth="open", outline=2.8))
     lectern(f, 240, 480, COLD)
-    f.add(people.side(964, 488, 340, people.look(skin="tan", hair="brown", style="short", shirt="orange", collar=False),
+    f.add(people.side(964, 478, 340, people.look(skin="tan", hair="brown", style="short", shirt="orange", collar=False),
                       arm=((-2, -368), (26, -296), (86, -300), -5), flip=True, outline=2.8))
     lectern(f, 960, 480, HEAT)
     # the audience from behind, two rows
