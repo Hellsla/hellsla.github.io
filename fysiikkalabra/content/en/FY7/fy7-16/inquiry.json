@@ -277,7 +277,7 @@
       "after": [
         "koe-2"
       ],
-      "prompt": "On the basis of the table of experiment 2, write: how does the size of the transmitter coil affect the voltage of the receiver coil at $20\\,\\text{mm}$? Use the field lines to explain why.",
+      "prompt": "On the basis of the table of experiment 2, write: how does the size of the transmitter coil affect the voltage of the receiver coil at $20\\,\\text{mm}$? Use the field lines to explain why. Finally, conclude how the gap between the coils must compare with the size of the coils for charging to work well.",
       "model": "At $20\\,\\text{mm}$ the voltage grew as the radius of the transmitter coil grew up to about $35\\,\\text{mm}$ and then fell slightly: at radius $10\\,\\text{mm}$ $0.285\\,\\text{V}$, at $20\\,\\text{mm}$ $0.869\\,\\text{V}$, at $30\\,\\text{mm}$ $1.21\\,\\text{V}$, at $35\\,\\text{mm}$ $1.25\\,\\text{V}$ and at $40\\,\\text{mm}$ $1.23\\,\\text{V}$. The field lines of a large coil reach farther, but the field of a very large coil is weaker at its centre, so at each distance there is a best size of coil. Wireless charging therefore works well only when the gap between the coils is small compared with the size of the coils. The values are calculated by the model.",
       "criteria": [
         "I said that at 20 millimetres the voltage grew as the radius of the transmitter coil grew up to about 35 millimetres and then fell slightly.",
