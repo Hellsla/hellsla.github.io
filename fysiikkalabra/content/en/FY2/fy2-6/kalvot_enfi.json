@@ -2,6 +2,13 @@
  "slides": {
   "ominaisuudet": {
    "cols": "c64"
+  },
+  "keskiteho": {
+   "cols": "c73",
+   "class": "tight"
+  },
+  "ydin": {
+   "cols": "c55"
   }
  }
 }

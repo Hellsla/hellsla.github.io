@@ -8,6 +8,10 @@
   },
   "polttaminen": {
    "cols": "c73"
+  },
+  "ratk2": {
+   "cols": "c73",
+   "class": "tight"
   }
  }
 }
