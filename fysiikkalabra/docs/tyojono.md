@@ -151,3 +151,13 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 - 116.1 Tekniikka, avainsanamerkintä, luettelon FI · EN · EN+FI ja pilotti: massa ja paino, Newtonin II laki, voiman momentti. Vertailukuvat opettajalle ennen julkaisua. **Varattu: claude/kalvot-en-fi**
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
 - 116.3 Laajennus FY1–FY9:ään ja kattavuusraportti (puuttuvat kieliversiot, poikkeavat rakenteet, käsin tarkistettavat kohdat).
+
+## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
+Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
+- 117.1 Tarkistukset loppuun, vain raportit (QA-03, QA-04, KOE-05): FY1–FY2, FY3–FY4, FY5–FY6, FY7–FY8. **Varattu: claude/tarkistus-fy1-2, -fy3-4, -fy5-6, -fy7-8**
+- 117.2 Numeeristen vastauskenttien selaintesti kaikille kentille (QA-05). **Varattu: claude/vastauskentat**
+- 117.3 Löydösten korjaukset kurssi kerrallaan 117.1:n ja 117.2:n raporteista.
+- 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; ehdotukset opettajalle pieninä erinä.
+- 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
+- 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
+- PED-02, PED-09 ja PED-15 kuuluvat riville 115.
