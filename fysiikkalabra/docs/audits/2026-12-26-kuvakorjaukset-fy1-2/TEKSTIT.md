@@ -85,7 +85,7 @@ Arkki: `arkki-3-pienet.png`, simulaatiot `arkki-3b-simulaatiot.png`.
 | fy1-2 `tap-bucket` | suihku vedenpintaan asti | — |
 | fy1-3 `hero` | — | ”viisarit ovat pysähtyneet hieman eri kohtiin” → ”ovat hieman eri kohdissa” |
 | fy1-4 `spring-masses` | varapunnukset pöydällä | — |
-| fy1-6 `free-fall` | mittatangon luvut viivojen kohdalle (ASETTELU.tsv) | — |
+| fy1-6 `free-fall` | mittatangon luvut viivojen kohdalle (ASETTELU.tsv; WebP tallennettu samoihin mittasuhteisiin, 1296 × 1250) | — |
 | fy1-7 `cylinders-read` | kappale 10 ml:n kokoinen | — |
 | fy1-7 `sinker` | koho pois, siima suoraan | koho poistuu tekstistä, ”pisaranmuotoinen” → ”soikea” |
 | fy1-7 `gold-bar` | — | ”kultaharkko pöydällä, harkon mitat” → ”kultaharkko, jonka mitat” |
