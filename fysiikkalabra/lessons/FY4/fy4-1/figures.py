@@ -237,8 +237,7 @@ def _pair_option(fid, label, a, b, a_end, b_end, tag):
     if tag == "both":
         f.tex(ax.X(a_end) + 12, ax.Y(a * a_end), r"\text{A, B}", "start")
     else:
-        under = 22 if a == b and a_end < b_end else 0                # A ends on the line of B: its letter goes below the line
-        f.tex(ax.X(a_end) + 12, ax.Y(a * a_end) + under, r"\text{A}", "start")
+        f.tex(ax.X(a_end) + 12, ax.Y(a * a_end), r"\text{A}", "start")
         f.tex(ax.X(b_end) + 12, ax.Y(b * b_end), r"\text{B}", "start")
     return f.svg()
 
@@ -259,8 +258,11 @@ def opt_same():
 
 
 def opt_b_longer():
-    return _pair_option("fy41-opt-b-longer", "Molemmat suorat lähtevät origosta ja ovat yhtä jyrkät. A:n suora ulottuu hetkeen 6 s (18 metriin) ja B:n suora hetkeen 10 s (30 metriin).",
+    svg = _pair_option("fy41-opt-b-longer", "Molemmat suorat lähtevät origosta ja ovat yhtä jyrkät. A:n suora ulottuu hetkeen 6 s (18 metriin) ja B:n suora hetkeen 10 s (30 metriin).",
                         3, 3, 6, 10, "two")
+    on_line, under = '<foreignObject x="332.5" y="192"', '<foreignObject x="332.5" y="214"'
+    assert on_line in svg
+    return svg.replace(on_line, under)          # A ends on the line of B: its letter goes below the line
 
 
 FIGURES = {"hero": hero, "displacement": displacement, "round-trip": round_trip, "graph-slope": graph_slope, "jogger-graph": jogger_graph, "pick-falling": pick_falling,
