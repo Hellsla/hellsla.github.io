@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f8f176aed2b32983
+CONTENT-HASH: 5b39c9be51b00485
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
 
-- "The condition for turning back" names the right case: sin^2(theta) >= B0 : Bmax is the condition for reflection, and the next sentence and the summary (the rest escape through the loss cone) agree with it.
+- r = mv/(2eB) = 5.08 cm; answer 5.08 with "cm" is right and is the unit the prompt asks for.
+- Built page: 5.08, 5.1 cm and 0.0508 m are accepted; 0.0508 without a unit gets its own feedback (metres).

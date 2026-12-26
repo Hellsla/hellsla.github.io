@@ -258,7 +258,7 @@
    "title": "How hot was ZETA?",
    "prompt": "Spectroscopic measurements suggested that ZETA's plasma was at $1$ to $5$ million kelvin. A useful fusion plasma of deuterium and tritium needs a temperature of about $k_\\text{B}T = 10\\ \\text{keV}$. The typical thermal energy of a particle is $E = k_\\text{B} T$. Calculate this energy for the highest ZETA value, $T = 5.0 \\cdot 10^{6}\\ \\text{K}$, in electronvolts.",
    "answer": 430.9,
-   "unit": "$\\text{eV}$",
+   "unit": "eV",
    "tolerance": 0.02,
    "hints": [
     "Use $E = k_\\text{B} T$ with the Boltzmann constant $k_\\text{B} = 1.381 \\cdot 10^{-23}\\ \\text{J/K}$.",

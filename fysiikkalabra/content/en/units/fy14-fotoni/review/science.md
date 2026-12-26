@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3678aed3d15c3270
+CONTENT-HASH: 828b4649ca4df7f9
 
 ## Blocking
 None.
@@ -8,7 +8,8 @@ None.
 None.
 
 ## Checked
-Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
 
-- The new link opens the right video by YouTube's own metadata: "Kvanttifysiikan perusteita: Kaksoisrakokoe yhdellä fotonilla | F2k", channel Fysiikkaa Helsingin yliopistolla. It is in Finnish by its title, and it matches the station (double slit, single photons).
-- The link is shown correctly in the table of the built page. The length could not be opened here; "about 7 min" agrees with 7:25 in teacher.md.
+- em-task: recomputed from the task data, B = (4/5)^(3/2) μ0NI/R with r = 0.041 m gives e/m = 1.741·10^11 C/kg; answer 1.74 with the label "· 10¹¹ C/kg" is right.
+- slit-task: λL/d = 0.7579 mm; answer 0.758 with "mm" is right.
+- Built page: 1.74, 1.74·10^11 C/kg, 0.758 mm and 0.000758 m are accepted; an answer in the wrong unit is rejected.

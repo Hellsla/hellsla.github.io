@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1d4410a27a78bf1f
+CONTENT-HASH: e562d46cd20bac8b
 
 ## Blocking
 - none
@@ -8,9 +8,9 @@ CONTENT-HASH: 1d4410a27a78bf1f
 - none
 
 ## Checked
-- Delta review of commit 17749dc609, not a full review. Built English preview served locally, viewed at 360 and 1280 px; no KaTeX error or horizontal overflow on the page.
-- Figure `ionisation` at both widths: all ions and electrons with their arrows now lie inside the plasma panel; nothing clipped or overlapping.
-- Common-misconception paragraph ("Both conclusions are wrong") at both widths.
+- Delta review of this change only (work queue 117.2): the answer field unit label changed from LaTeX to plain text ("s"). Not a full review.
+- Built page preview/en/fy14-plasma.html; the supplied 390 and 1280 px captures of the changed task opened, plus my own 2x close-ups of the field at both widths.
+- Label matches the prompt's unit, no clipping or wrapping, sits between field and button; no horizontal overflow or KaTeX error.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

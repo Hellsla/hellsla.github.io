@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 34940afbe24b33c0
+CONTENT-HASH: c8147e9d32e180f6
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta review only (diff origin/main..4d202cbb, and the text around it); the rest of the unit was not judged again.
-- ITER's electricity, 110 to 620 MW: agrees with fy14-inside-iter (unit.md:75); iter.org was not opened.
-- Spent fission fuel: plutonium and some long-lived fission products, right. No contradiction with unit.md:112.
+Delta review of this change only (work queue 117.2: the unit label of the numeric answer fields, LaTeX to plain text), not a full review.
+
+- m = Pt·m_T/E1 = 56.06 kg (56.1 with the rounded constants of the solution); answer 56.1 with "kg" is right.
+- Built page: 56, 56 kg and 56000 g are accepted.

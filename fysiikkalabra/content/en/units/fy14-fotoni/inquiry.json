@@ -316,7 +316,7 @@
    "optional": true,
    "prompt": "At $U = 200\\ \\text{V}$ and a coil current of $I = 1.50\\ \\text{A}$, a group measured the **diameter** of the circle as $8.2\\ \\text{cm}$. One coil has $N = 130$ turns and the radius $R = 0.150\\ \\text{m}$, as in the Fotoni instruction. Calculate $e/m$. Give the answer as a number times $10^{11}\\ \\text{C/kg}$: for example, type $1.9$ for ${1.9 \\cdot 10^{11}\\ \\text{C/kg}}$.",
    "answer": 1.74,
-   "unit": "${\\cdot 10^{11}\\ \\text{C/kg}}$",
+   "unit": "· 10¹¹ C/kg",
    "tolerance": 0.025,
    "hints": [
     "First find the field: $B = (4/5)^{3/2}\\,\\mu_0 N I / R$, with ${\\mu_0 = 4\\pi \\cdot 10^{-7}\\ \\text{T} \\cdot \\text{m/A}}$.",
@@ -369,7 +369,7 @@
    "optional": true,
    "prompt": "In the Fotoni double-slit setup the slit separation is $d = 0.3556\\ \\text{mm}$ and the detector is $L = 49\\ \\text{cm}$ from the slits. For small angles, neighbouring bright bands are $\\Delta y = \\lambda L / d$ apart. How far apart are they for green light of $550\\ \\text{nm}$? Give the answer in millimetres.",
    "answer": 0.758,
-   "unit": "$\\text{mm}$",
+   "unit": "mm",
    "tolerance": 0.02,
    "hints": [
     "Write all three lengths in metres before you substitute.",

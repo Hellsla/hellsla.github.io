@@ -274,7 +274,7 @@
    "title": "Ten million degrees?",
    "prompt": "The Culham team measured an electron temperature of about $1\\ \\text{keV}$. Physicists give plasma temperatures as an energy $k_\\text{B} T$ in electronvolts. Calculate the temperature $T$ in kelvins that corresponds to $k_\\text{B} T = 1.00\\ \\text{keV}$. Give $T$ in millions of kelvins with three significant figures: for example, type $3.52$ for $3.52 \\cdot 10^{6}\\ \\text{K}$.",
    "answer": 11.6,
-   "unit": "${}\\cdot 10^{6}\\ \\text{K}$",
+   "unit": "· 10⁶ K",
    "tolerance": 0.02,
    "hints": [
     "First convert $1.00\\ \\text{keV}$ to joules: $1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}$ and $1\\ \\text{keV} = 1000\\ \\text{eV}$.",

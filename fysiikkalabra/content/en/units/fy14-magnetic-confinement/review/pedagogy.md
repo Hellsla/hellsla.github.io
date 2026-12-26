@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f8f176aed2b32983
+CONTENT-HASH: 5b39c9be51b00485
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 - (carried over) inquiry.json, exp-mirror intro: "Avoid exactly 30 degrees: it is the limit case" is opaque for a CLIL reader and names the boundary before the trials.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review. Read the pitch-angle and mirror paragraphs: "The condition for turning back" has a clear referent and matches the inequality.
+Delta review of this change only: the answer field's unit label 'cm', now plain text. Seen at 390 and 1280 px: legible, beside the field, Check button on the same row. The prompt and label together make clear what to type (a number in that unit). The rest of the unit was not re-judged.

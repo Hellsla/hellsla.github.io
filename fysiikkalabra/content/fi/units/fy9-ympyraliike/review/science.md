@@ -1,7 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b9fbf9db139f9504
-
-Delta review of the rounding of the geostationary period and the figure of the geostationary satellite; the rest not re-judged.
+CONTENT-HASH: 396de2bfa09f4f84
 
 ## Blocking
 None.
@@ -10,8 +8,8 @@ None.
 None.
 
 ## Checked
-- 2π · 42.2·10⁶ m / 3070 m/s = 86 370 s = 23.99 h, so 24.0 h with three figures is right.
-- Figure from the north: rotation and orbit anticlockwise; v along the tangent in the direction of motion; F from the satellite to the Earth's centre; orbit/Earth radius 232/35 = 6.62, as stated.
-- The dish at 60° N is drawn at half the Earth's radius from the pole (cos 60°), correct in this projection; the satellite stays 25° ahead. After 6 h both have turned 90° (about 90.2° in reality).
-- The description says the same as the figure.
-- The Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).
+Delta review of this change only (work queue 117.2: one phrase in the Given line of Sovella s8 b)), not a full review.
+
+- Sovella s8 b), the Given line: "kuvaajalle merkitty piste a_n = 3,0 m/s²" is correct. The marked point is (15 m/s; 3,0 m/s²), as in part a) and its rubric, and the speed 15 m/s is given in the same line, so the line is self-contained without part a).
+- F = m·a_n = 1200 kg · 3,0 m/s² = 3600 N = 3,6 kN, which agrees with the answer field (3.6 kN), the solution and the rubric. It does not depend on the student's radius from a), so its own answer field is right.
+- Built page: the b) field exists; 3,6, 3,6 kN and 3600 N are accepted.
