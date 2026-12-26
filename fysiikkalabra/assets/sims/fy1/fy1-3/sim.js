@@ -172,7 +172,7 @@ new p5((p) => {
     // axis with arrowhead, ticks every 0,1 s, numbers every 0,4 s
     p.stroke(60); p.strokeWeight(2); p.line(PX.x0 - 12, yB, PX.x1 + 14, yB);
     p.noStroke(); p.fill(60); p.triangle(PX.x1 + 24, yB, PX.x1 + 14, yB - 4.5, PX.x1 + 14, yB + 4.5);
-    for (let t = 1.4; t <= 3.4001; t += 0.1) { const big = Math.abs(((t - 1.4) / 0.4) % 1) < 1e-6 || Math.abs(((t - 1.4) / 0.4) % 1 - 1) < 1e-6; p.stroke(60); p.strokeWeight(big ? 2 : 1.2); p.line(X(t), yB, X(t), yB + (big ? 8 : 5)); }
+    for (let t = 1.4; t <= 3.4001; t += 0.1) { const big = Math.abs(((t - 1.2) / 0.4) % 1) < 1e-6 || Math.abs(((t - 1.2) / 0.4) % 1 - 1) < 1e-6; p.stroke(60); p.strokeWeight(big ? 2 : 1.2); p.line(X(t), yB, X(t), yB + (big ? 8 : 5)); }
     for (let t = 1.6; t <= 3.2001; t += 0.4) lab(`$${tx(t, 1)}$`, X(t), yB + 10 + fh, 'c', fh);
     lab('$t\\ (\\text{s})$', PX.x1 + 30, yB + 0.36 * fh, 'l', fh);
     // marker labels in their own rows above the dots
