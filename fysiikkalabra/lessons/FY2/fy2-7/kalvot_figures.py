@@ -139,13 +139,6 @@ def grid():
             return super().line(x1, y1, *a, **k)
 
     page.Fig = Moved
-    wire = page.wire
-
-    def fed(f, x1, y1, x2, y2, *a):      # the chapter figure leads a wire from the plant past the transformer to the pylon
-        if (x1, y1, x2, y2) == (106, 160, 164, 124): return wire(f, 106, 182, 118, 182, 2)
-        return wire(f, x1, y1, x2, y2, *a)
-
-    page.wire = fed
     return page.grid()
 
 

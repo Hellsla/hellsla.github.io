@@ -6,9 +6,9 @@ from herolib import grad, steel
 
 
 def hero():
-    """The chapter's opening illustration: a kilogram of petrol and a kilogram of firewood on equal scales, each beside its own fire; the petrol's fire is far larger."""
-    f = H.hero("fy25-hero", "Kuvitus: kaksi samanlaista vaakaa, joiden lukemat ovat samat. Vasemmalla vaa'alla bensiinikanisteri, oikealla halkoja. "
-               "Kummankin vieressä palaa tulimaljassa sama aine: bensiinin liekki on selvästi suurempi kuin puun.")
+    """The chapter's opening illustration: a kilogram of petrol and a kilogram of firewood on equal scales, each beside its own fire; the two fires are the same size, so the picture does not answer the chapter's question."""
+    f = H.hero("fy25-hero", "Kuvitus: kaksi samanlaista vaakaa. Vasemmalla vaa'alla bensiinikanisteri, oikealla halkoja. "
+               "Kummankin vieressä palaa tulimaljassa sama aine.")
     H.tiles(f, 440, 80, RULE_LIGHT, PAPER)
     f.rect(0, 440, 1200, 26, RULE, INK, 3); f.rect(0, 466, 1200, 134, RULE_LIGHT)
     for x in (360, 840): f.line(x, 466, x, 600, INK, 2)
@@ -20,7 +20,7 @@ def hero():
         f.path(f"M{n(cx - 34 * sc)},{base} Q{n(cx - 46 * sc)},{n(base - 60 * sc)} {n(cx)},{n(base - 126 * sc)} Q{n(cx + 46 * sc)},{n(base - 50 * sc)} {n(cx + 34 * sc)},{base} Z", HEAT_LIGHT)
         f.path(f"M{cx - 80},{base - 6} Q{cx},{base + 40} {cx + 80},{base - 6} Z", steel(f, gid + "s"), INK, 3)
         for dx in (-50, 50): f.line(cx + dx, base + 14, cx + dx * 1.3, base + 54, INK, 4)
-    fire(480, 386, 1.0, "fy25h-f1"); fire(1050, 386, 0.45, "fy25h-f2")
+    fire(480, 386, 0.72, "fy25h-f1"); fire(1050, 386, 0.72, "fy25h-f2")
     for cx in (210, 740):
         f.rect(cx - 160, 410, 320, 30, steel(f, f"fy25h-sc{cx}", vertical=True), INK, 3, 8)
         f.rect(cx - 180, 396, 360, 16, METAL_EDGE, INK, 2, 4)
@@ -110,10 +110,10 @@ def energia():
 
 
 def lampoarvot():
-    f = Fig("fy25-bars", 372, "Vaakapylväskaavio polttoaineiden lämpöarvoista yksikössä MJ/kg, pyöristettyjä arvoja: maakaasu 48, bensiini 43, "
+    f = Fig("fy25-bars", 395, "Vaakapylväskaavio polttoaineiden lämpöarvoista yksikössä MJ/kg, pyöristettyjä arvoja: maakaasu 48, bensiini 43, "
             "diesel 43, kivihiili 26, puupelletti 17, polttopuu (ilmakuiva) 15 ja turve 10. Pylväiden pituudet ovat mittakaavassa: maakaasun pylväs on "
             "noin viisi kertaa turpeen pylvään pituinen.")
-    f.tex(150, 24, r"H\ \left(\text{MJ/kg}\right)", "start", w=190)
+    f.tex(526, 376, r"H\ \left(\text{MJ/kg}\right)", "end", w=190)     # the quantity of the horizontal axis
     x0, per = 156, 6.8
     top, step, bh = 52, 38, 26
     rows = [("maakaasu", 48), ("bensiini", 43), ("diesel", 43), ("kivihiili", 26), ("puupelletti", 17), ("polttopuu", 15), ("turve", 10)]

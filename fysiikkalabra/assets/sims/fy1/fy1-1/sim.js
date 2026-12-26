@@ -404,7 +404,7 @@ new p5((p) => {
     const R = S / 2, cy = yb - R, nr = R * 0.8 / Math.sqrt(N);
     disc(cx, cy, R * 1.12, rg(cx, cy, R * 0.8, cx, cy, R * 1.12, [[0, 'rgba(255,160,80,0.35)'], [1, 'rgba(255,160,80,0)']]));
     for (let i = N - 1; i >= 0; i--) {
-      const rr = (R - nr) * Math.sqrt((i + 0.5) / N), an = i * 2.39996, x = cx + rr * Math.cos(an), y = cy + rr * Math.sin(an), pr = (i * 0.6180339) % 1 < Z / N;
+      const rr = (R - nr) * Math.sqrt((i + 0.5) / N), an = i * 2.39996, x = cx + rr * Math.cos(an), y = cy + rr * Math.sin(an), pr = (i * 0.7548777) % 1 < Z / N;
       disc(x, y, nr, rg(x - 0.3 * nr, y - 0.35 * nr, 0.05 * nr, x, y, nr, pr ? [[0, '#ffd8d8'], [0.5, '#e03131'], [1, '#8f1d1d']] : [[0, '#e7edf5'], [0.5, '#7a8ba3'], [1, '#3d4a5e']]), 'rgba(0,0,0,0.35)', Math.max(0.3, nr * 0.06));
     }
   }
@@ -468,7 +468,7 @@ new p5((p) => {
     },
     dna(cx, yb, S) {                                     // double helix, width S; the pitch is 1,7 times the width
       const c = ctx(), H = S * 3.2, N = 120, pitch = S * 1.7, R = S * 0.42, wd = Math.max(1.6, S * 0.11);
-      const pt = (t, ph) => [cx + R * Math.cos(t * H / pitch * 6.283 + ph), yb - t * H, Math.sin(t * H / pitch * 6.283 + ph)];
+      const pt = (t, ph) => [cx + R * Math.cos(t * H / pitch * 6.283 + ph), yb - t * H, -Math.sin(t * H / pitch * 6.283 + ph)];
       const strand = (ph, col, front) => { c.lineWidth = wd; c.lineCap = 'round'; c.strokeStyle = col; for (let i = 0; i < N; i++) { const a = pt(i / N, ph), b = pt((i + 1) / N, ph); if ((a[2] > 0) === front) { c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke(); } } };
       c.save(); strand(0, '#1864ab', false); strand(Math.PI, '#a61e4d', false);
       for (let i = 1; i < 26; i++) { const t = i / 26, a = pt(t, 0), b = pt(t, Math.PI); const g = lg(a[0], a[1], b[0], b[1], [[0, '#74c0fc'], [0.5, '#fff'], [1, '#ffa8c4']]); line(a[0], a[1], b[0], b[1], g, Math.max(1, S * 0.06), 'butt'); }
@@ -657,11 +657,11 @@ new p5((p) => {
       poly([[X(0.73), Y(0.083)], [X(0.772), Y(0.103)], [X(0.786), Y(0.074)]], '#4d6f8c', '#2f4a5f', w);                           // the small dorsal fin, far back
       poly([[X(0.3), Y(0.03)], [X(0.4), Y(-0.03)], [X(0.35), Y(0.01)]], lg(0, Y(0.03), 0, Y(-0.03), [[0, '#5d7f99'], [1, '#3f5f78']]), '#2f4a5f', w);
       disc(X(0.045), Y(0.075), Math.max(0.8, S * 0.0035), '#10202c'); disc(X(0.0443), Y(0.0757), Math.max(0.3, S * 0.0011), 'rgba(255,255,255,0.8)');
-      const sea = lg(0, Y(0.06), 0, yb, [[0, 'rgba(70,150,225,0.55)'], [1, 'rgba(25,90,170,0.7)']]);
-      c.save(); c.beginPath(); c.moveTo(X(-0.08), Y(0.06)); for (let i = 0; i <= 40; i++) c.lineTo(X(-0.08 + 1.16 * i / 40), Y(0.06) - Math.sin(i * 1.3) * S * 0.003);
-      c.quadraticCurveTo(X(1.12), Y(0.0), X(1.06), yb); c.lineTo(X(-0.02), yb); c.quadraticCurveTo(X(-0.1), Y(0.0), X(-0.08), Y(0.06)); c.closePath(); c.fillStyle = sea; c.fill(); c.clip();
-      c.fillStyle = lg(0, Y(0.063), 0, Y(0.028), [[0, 'rgba(255,255,255,0.3)'], [1, 'rgba(255,255,255,0)']]); c.fillRect(X(-0.1), Y(0.065), 1.3 * S, 0.04 * S);        // light under the surface
-      c.strokeStyle = 'rgba(255,255,255,0.7)'; c.lineWidth = Math.max(1, S * 0.0022); c.beginPath(); for (let i = 0; i <= 40; i++) c.lineTo(X(-0.08 + 1.16 * i / 40), Y(0.06) - Math.sin(i * 1.3) * S * 0.003); c.stroke(); c.restore();
+      const sea = lg(0, Y(0.12), 0, yb, [[0, 'rgba(70,150,225,0.55)'], [1, 'rgba(25,90,170,0.7)']]);
+      c.save(); c.beginPath(); c.moveTo(X(-0.08), Y(0.12)); for (let i = 0; i <= 40; i++) c.lineTo(X(-0.08 + 1.16 * i / 40), Y(0.12) - Math.sin(i * 1.3) * S * 0.003);
+      c.quadraticCurveTo(X(1.12), Y(0.0), X(1.06), yb); c.lineTo(X(-0.02), yb); c.quadraticCurveTo(X(-0.1), Y(0.0), X(-0.08), Y(0.12)); c.closePath(); c.fillStyle = sea; c.fill(); c.clip();
+      c.fillStyle = lg(0, Y(0.123), 0, Y(0.088), [[0, 'rgba(255,255,255,0.3)'], [1, 'rgba(255,255,255,0)']]); c.fillRect(X(-0.1), Y(0.125), 1.3 * S, 0.04 * S);        // light under the surface
+      c.strokeStyle = 'rgba(255,255,255,0.7)'; c.lineWidth = Math.max(1, S * 0.0022); c.beginPath(); for (let i = 0; i <= 40; i++) c.lineTo(X(-0.08 + 1.16 * i / 40), Y(0.12) - Math.sin(i * 1.3) * S * 0.003); c.stroke(); c.restore();
     },
     moon(cx, yb, S) {
       const r = S / 2, cy = yb - r, c = ctx();

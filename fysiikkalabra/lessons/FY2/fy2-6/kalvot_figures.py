@@ -1,6 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>")."""
 import math
-from figlib import Fig, INK, MUTED, HOT, HEAT_LIGHT, COPPER, COLD, WHITE, HEAT, GLASS, n, translate, visible_len
+from figlib import Fig, INK, MUTED, HOT, HEAT_LIGHT, COPPER, IRON, COLD, WHITE, HEAT, GLASS, n, translate, visible_len
 
 NUCLEAR, WIND, OTHER = "#ffc078", "#2f74b5", "#d9d2c3"
 
@@ -117,7 +117,7 @@ def plants():
     f = Fig("kal26-pl", 406, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
             "akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. "
             "Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää "
-            "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, tummat nuolet sähköä, ja jokaisesta laitoksesta "
+            "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja jokaisesta laitoksesta "
             "lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa.")
     rows = [("vesi", "vesiturbiini", True), ("tuuli", "roottori", True), ("säteily", "aurinkopaneeli", False),
             ("uraani", "reaktori, turbiini", True), ("polttoaine", "kattila, turbiini", True)]
@@ -137,7 +137,7 @@ def plants():
         f.tex(294, cy, r"\text{" + dev + "}", "middle", size=24, w=228)
         f.block_arrow(390, y + bh + 1, 390, y + bh + 19, HEAT, 8, 18, 10)
         if gen:
-            f.arrow(414, cy, 438, cy, INK, 3, 12)
+            f.line(413, cy, 440, cy, IRON, 8)          # the shaft: no electricity yet
             f.circle(456, cy, 16, WHITE, INK, 2.5)
             f.tex(456, cy, "G", "middle", size=24, w=26)
             f.arrow(474, cy, 494, cy, INK, 3, 12)

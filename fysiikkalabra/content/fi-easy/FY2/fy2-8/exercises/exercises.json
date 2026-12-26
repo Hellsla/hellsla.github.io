@@ -106,7 +106,7 @@
           "correct": true
         },
         {
-          "text": "Oulussa oli tiistaina aamulla pakkasta $-10\\,{}^\\circ\\text{C}$ ja iltapäivällä tuli räntää.",
+          "text": "Oulussa oli tiistaina aamulla pakkasta $10\\,{}^\\circ\\text{C}$ ja iltapäivällä tuli räntää.",
           "feedback": "Tämä kertoo yhden päivän tilanteesta tietyssä paikassa, joten se on säätä. Sää vaihtelee tunnista ja päivästä toiseen."
         },
         {

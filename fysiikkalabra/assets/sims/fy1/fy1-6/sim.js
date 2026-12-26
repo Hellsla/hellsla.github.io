@@ -33,7 +33,7 @@ new p5((p) => {
     readout = p.createDiv('').parent('sim-root').class('readout');
     btn = p.createButton(__('pudota')).parent(controls);
     btn.elt.addEventListener('click', () => {
-      if (running) { running = false; return; }
+      if (running) { running = false; toTime(Math.round(tau * 10) / 10); return; }   // stop on a shown tenth, so that v : t = g
       if (tau >= end()) { tau = 0; tmax = 0; }                             // replay from the start
       running = true;
     });

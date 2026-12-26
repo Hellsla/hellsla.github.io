@@ -128,12 +128,12 @@ def forms():
 def chain():
     f = Fig("fy21-chain", 250, "Kaavakuva: energian muuttuminen taskulampussa. Paristossa on kemiallista energiaa. Se muuttuu sähköenergiaksi, "
             "ja lamppu muuttaa sähköenergian valoksi ja lämpöenergiaksi. Suurin osa muuttuu lämpöenergiaksi, joten lämpönuoli on leveämpi. "
-            "Kuva on kaavamainen, nuolten leveys ei ole mittakaavassa.")
+            "Kuva on kaavamainen: valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli, mutta valon osuus ei ole mittakaavassa.")
     cy = 118
     _name(f, 80, 26, "kemiallinen")
     _battery(f, 80, cy)
     f.tex(80, cy + 80, r"\text{paristo}", "middle")
-    f.block_arrow(148, cy, 262, cy, HEAT_LIGHT, shaft=20, head=40, headlen=28)
+    f.block_arrow(148, cy, 262, cy, HEAT_LIGHT, shaft=32, head=52, headlen=28)
     _name(f, 205, 26, "sähkö-")
     # a bulb: glass globe, filament, metal base
     bx = 322

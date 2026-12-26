@@ -140,7 +140,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{MJ}$",
-          "feedback": "Oikein: bensiinin massa on noin $50\\,\\textsf{l} \\cdot 0{,}75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ ja lämpöarvo noin $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, joten energiaa vapautuu noin $1500\\,\\text{MJ}$, eli tuhansia megajoulea.",
+          "feedback": "Oikein: bensiinin massa on noin $50\\,\\textsf{l} \\cdot 0{,}75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ ja lämpöarvo noin $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, joten energiaa vapautuu noin $1500\\,\\text{MJ}$, eli yli tuhat megajoulea.",
           "correct": true
         },
         {
