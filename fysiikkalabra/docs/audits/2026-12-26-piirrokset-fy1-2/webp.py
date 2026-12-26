@@ -321,6 +321,53 @@ def hero_fy16():
     save(res.convert("RGB"), path)
 
 
+def hero_fy26():
+    """Every power line starts and ends at something: the nuclear plant's line leaves the foot of the building, and the
+    lower conductor gets its source and its destination. The first pylon stands on land."""
+    path = "assets/pics/fy2/fy2-6-hero.webp"
+    im = original(path); src = im.load()
+    out = im.copy(); px = out.load()
+    shore = [(354, 508), (316, 546), (290, 610), (268, 700), (250, 805)]
+    land = mask_of(im.size, lambda d, s: d.polygon([tuple(s(*q)) for q in shore + [(352, 805), (352, 700), (420, 512)]], fill=255)).load()
+    rows = {y: src[1000, y] for y in range(500, 805) if src[1000, y][0] > 150}       # the land's colour level by level
+    for y in range(503, 805):
+        c = rows[min(rows, key=lambda q: abs(q - y))]
+        for x in range(245, 425):
+            r, g, b = src[x, y]
+            if land[x, y] > 127 and r + g + b > 180: px[x, y] = c
+    def coast(d, s): d.line([tuple(s(*q)) for q in shore], fill=(120, 185, 232, 255), width=3 * SS, joint="curve")
+    out = over(out, coast)
+    px = out.load()
+    for y in range(428, 494):                                        # the line that began in the middle of the wall
+        cx = 265 + (y - 437) * 0.24
+        for x in range(int(cx) - 9, int(cx) + 10):
+            if x < 308: px[x, y] = src[x, 426]
+    wire = (14, 28, 40, 255)
+
+    def lines(d, s):
+        for a, c, b in (((250, 497), (262, 548), (281, 598)),        # the nuclear plant's second conductor
+                        ((1452, 578), (1488, 570), (1496, 512))):    # the lower conductor on into the town
+            pts = [tuple(s((1 - t) ** 2 * a[0] + 2 * (1 - t) * t * c[0] + t * t * b[0],
+                           (1 - t) ** 2 * a[1] + 2 * (1 - t) * t * c[1] + t * t * b[1])) for t in (i / 40 for i in range(41))]
+            d.line(pts, fill=wire, width=round(4.4 * SS), joint="curve")
+        for a, b in (((298, 567.5), (392, 569)), ((280, 598), (392, 599))):       # through the first pylon
+            d.line(s(*a, *b), fill=wire, width=round(4.4 * SS))
+    out = over(out, lines)
+
+    def pylon(d, s):                                                 # the first pylon again, over the new shore
+        steel = (80, 90, 102, 255)
+        def seg(a, b, w=4.2): d.line(s(*a, *b), fill=steel, width=round(w * SS))
+        for x0, y0, x1, y1 in ((299, 552.5, 366, 567), (279, 582.5, 387.5, 596.5)):
+            d.rectangle(s(x0, y0, x1, y1), outline=steel, width=round(4 * SS))
+        left = lambda y: 327.5 - (y - 552) * 30.5 / 154
+        right = lambda y: 340.5 + (y - 552) * 30.5 / 154
+        seg((left(552), 552), (297, 706), 4.6); seg((right(552), 552), (371, 706), 4.6)
+        for a, b in ((567, 597), (597, 640), (640, 670), (670, 706)):
+            seg((left(a), a), (right(b), b), 3); seg((right(a), a), (left(b), b), 3)
+    out = over(out, pylon)
+    save(out, path)
+
+
 if __name__ == "__main__":
-    for name in sys.argv[1:] or ["ramp_ball", "two_balls", "hero_fy12", "hero_fy13", "two_friends", "hero_fy16"]:
+    for name in sys.argv[1:] or ["ramp_ball", "two_balls", "hero_fy12", "hero_fy13", "two_friends", "hero_fy16", "hero_fy26"]:
         globals()[name]()
