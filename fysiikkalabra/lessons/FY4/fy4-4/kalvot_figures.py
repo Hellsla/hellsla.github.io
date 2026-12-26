@@ -103,12 +103,12 @@ def two_carts():
         _cart(f, 110, y, 150, 0)
         mid = y - 43
         L, La = 30 * F, 40 * a
-        f.tex(24, y - 165, rf"\text{{Vaunu {name}}}", "start", INK, 36, 220)
+        f.tex(24, y - 172, rf"\text{{Vaunu {name}}}", "start", INK, 36, 220)
         hollow_arrow(f, 215, mid, 215 + L, mid, NET, 16, 38, 32)
         f.tex(215, mid - 40, rf"\Sigma F = {F}\,\text{{N}}", "start", NET, 36, 260)
         if name == "B": f.add('<g class="f" data-f="v">')
-        f.line(110, y - 112, 110 + La - 2, y - 112, ACCEL, 6); open_head(f, 110 + La, y - 112, 1, 0, ACCEL, 6, 22)
-        f.tex(128 + La, y - 116, r"\overline{a}", "start", ACCEL, 36, 80)
+        f.line(110, y - 130, 110 + La - 2, y - 130, ACCEL, 6); open_head(f, 110 + La, y - 130, 1, 0, ACCEL, 6, 22)
+        f.tex(128 + La, y - 134, r"\overline{a}", "start", ACCEL, 36, 80)
         if name == "B": f.add("</g>")
         f.tex(150, y + 44, r"m = 2\,\text{kg}", "middle", INK, 36, 280)
         value = rf"a = {a}\,\text{{m/s}}^2"
