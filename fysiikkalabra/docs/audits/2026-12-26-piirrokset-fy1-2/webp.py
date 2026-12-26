@@ -172,6 +172,91 @@ def hero_fy13():
     save(out, path)
 
 
+PEOPLE = "c2a3c6241"                  # fysiikkalabra/lessons/FY10/people.py on claude/kuvat-fy10-fy14, the teacher's chosen style (B 1106)
+
+
+def people():
+    code = subprocess.run(["git", "show", f"{PEOPLE}:fysiikkalabra/lessons/FY10/people.py"], capture_output=True, check=True).stdout
+    mod = type(sys)("people"); exec(compile(code, "people.py", "exec"), mod.__dict__)
+    return mod
+
+
+def svg_layer(size, body):
+    """An SVG fragment in the picture's pixels, drawn by the browser on a transparent layer."""
+    from playwright.sync_api import sync_playwright
+    w, h = size
+    with sync_playwright() as p:
+        kw = {"executable_path": "/opt/pw-browsers/chromium"} if pathlib.Path("/opt/pw-browsers/chromium").exists() else {}
+        b = p.chromium.launch(**kw); pg = b.new_page(viewport={"width": w, "height": h})
+        pg.set_content(f'<body style="margin:0"><svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">{body}</svg>')
+        png = pg.screenshot(omit_background=True); b.close()
+    return Image.open(io.BytesIO(png)).convert("RGBA")
+
+
+def two_friends():
+    """The second friend runs (the task: he leaves 40 s later "juosten"); today's picture has him walking."""
+    path = "assets/pics/fy1/fy1-5-two-friends.webp"
+    im = original(path); src = im.load()
+    z = lambda *v: [(380 + v[i] / 3, 300 + v[i + 1] / 3) for i in range(0, len(v), 2)]       # measured on a 3x crop
+
+    def walker(d, s):
+        poly = lambda pts: d.polygon([tuple(s(*q)) for q in pts], fill=255)
+        for box in ((470, 195, 745, 470), (140, 1530, 850, 1610)):
+            (a, b_), (c, e) = z(*box[:2])[0], z(*box[2:])[0]; d.ellipse(s(a, b_, c, e), fill=255)
+        (a, b_), (c, e) = z(285, 522)[0], z(470, 958)[0]; d.rounded_rectangle(s(a, b_, c, e), radius=18 * SS, fill=255)
+        poly(z(430, 435, 645, 440, 695, 640, 830, 795, 878, 860, 862, 900, 780, 895, 665, 775, 645, 990, 355, 990, 300, 915, 300, 820, 420, 640))
+        poly(z(352, 970, 640, 970, 708, 1440, 845, 1520, 848, 1588, 580, 1588, 585, 1470, 540, 1200, 495, 1075, 420, 1255,
+               295, 1440, 385, 1530, 378, 1595, 128, 1500, 128, 1440, 190, 1385, 320, 1140))
+    mask = mask_of(im.size, walker).filter(ImageFilter.MaxFilter(15)).load()
+    out = im.copy(); px = out.load()
+    cx, cy, cr = 723.5, 496.5, 103.0                                                           # the big tree behind
+    for y in range(300, 860):
+        for x in range(370, 720):
+            if not mask[x, y]: continue
+            if y >= 736:
+                t = (x - 230) / 460                                                             # level rows, lighter to the left
+                px[x, y] = tuple(round(src[230, y][i] * (1 - t) + src[690, y][i] * t) for i in range(3))
+            elif x < 614:
+                if 440 <= x <= 572 and 342 <= y <= 470: px[x, y] = src[x - 389, y]              # the window, from its twin
+                elif x >= 438 and y >= 683: px[x, y] = src[x - 395, y]                          # the bush, from its twin
+                else: px[x, y] = tuple(max(0, min(255, src[215, y][i] + src[x, 320][i] - src[215, 320][i])) for i in range(3))   # the wall
+            elif x <= 620: px[x, y] = src[x, 320]
+            elif math.hypot(x - cx, y - cy) <= cr + 1.5 and y > cy:
+                m = src[x, round(2 * cy - y)]; a, b_ = src[705, y], src[705, round(2 * cy - y)]
+                px[x, y] = tuple(min(255, round(m[i] * a[i] / max(1, b_[i]))) for i in range(3))
+            elif y < 652: px[x, y] = src[1000, y]
+
+    def joints(d, s):                                                                          # the pavement's joints
+        for a, b_ in (((335, 740), (298, 885)), ((540, 740), (513, 885))):
+            d.line(s(*a, *b_), fill=(150, 157, 166, 255), width=3 * SS)
+    whole = over(out, joints)
+    out.paste(whole, mask=mask_of(im.size, walker).filter(ImageFilter.MaxFilter(15)))
+
+    def rim(d, s):                                                                             # the tree's edge, even again
+        d.arc(s(cx - cr - 1.5, cy - cr - 1.5, cx + cr + 1.5, cy + cr + 1.5), 100, 182, fill=(22, 82, 38, 255), width=4 * SS)
+    whole = over(out, rim)
+    out.paste(whole, mask=mask_of(im.size, walker).filter(ImageFilter.MaxFilter(15)))
+
+    pp = people(); pp.SHOE = "#24364f"
+    lk = pp.look(skin="tan", hair="black", style="short", shirt="orange", trousers="dark", collar=False)
+    h, fx, fy = 462, 530, 826
+    pack = (f'<g transform="translate({fx},{fy}) scale({h / 500:.4f})"><g transform="rotate(12,0,-255)">'
+            f'<path d="M-30,-392 Q-80,-390 -86,-348 L-86,-292 Q-84,-268 -60,-268 L-22,-270 Z" fill="#1971c2" stroke="{pp.OUT}" '
+            f'stroke-width="4" stroke-linejoin="round"/><path d="M-84,-312 H-40" stroke="{pp.OUT}" stroke-width="3"/></g></g>')
+    runner = pp.side(fx, fy, h, lk, lean=12, outline=3.4, mouth="smile",
+                     arm=((-4, -370), (-70, -322), (-44, -258), 62),                            # near arm swung back, bent
+                     back_arm=((2, -368), (56, -302), (104, -346), -42),                        # far arm swung forward
+                     legs=[((-6, -250), (-62, -158), (-138, -126)),                             # back leg: the foot kicked up
+                           ((6, -250), (66, -150), (70, -24))])                                 # front leg: about to land
+
+    def shadow(d, s):
+        d.ellipse(s(fx - 70, fy - 9, fx + 110, fy + 7), fill=(60, 66, 74, 55))
+    out = over(out, shadow)
+    layer = svg_layer(im.size, pack + runner)
+    res = out.convert("RGBA"); res.alpha_composite(layer)
+    save(res.convert("RGB"), path)
+
+
 if __name__ == "__main__":
-    for name in sys.argv[1:] or ["ramp_ball", "two_balls", "hero_fy12", "hero_fy13"]:
+    for name in sys.argv[1:] or ["ramp_ball", "two_balls", "hero_fy12", "hero_fy13", "two_friends"]:
         globals()[name]()
