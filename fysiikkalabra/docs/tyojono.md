@@ -135,6 +135,7 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 - 110.9 Yhteiset: PED, STYLE, UX-10…15, QA-01, -02 ja -06; vastausruutu, joka näyttää a-kohdan c-kohdan sijasta (fy3-14-L3-04); sisäiset merkinnät ja tavutusvihjeet (arvion kohdat 28–29). **Varattu: claude/korjauslista-yhteiset**
 - 110.10 Selaintestaus: SIM-01…10 ja UX-01…09. **Varattu: claude/korjauslista-selain**
 - 110.11 Arvion todennäköisistä ongelmista opettajalle lista niistä, jotka muuttaisivat vastausta tai opetettavaa sisältöä; ei korjauksia ennen hyväksyntää.
+- 114 Kuvarivien tyhjät välit pois (opettaja 2026-12-25 "pääseekö näistä ylimääräisistä rivivaihdoista eroon"; jaettu): teksti jatkuu leveällä näytöllä kuvan vieressä. **Varattu: claude/tyhjat-valit**
 
 ## 111. Simulaatioiden viimeistely FY1–FY8 (opettaja 2026-12-25, B 1034; ohje `docs/audits/2026-12-25-simulaatiot/README.md`)
 
@@ -145,3 +146,24 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 
 ## 115. Henkilökohtainen oppimisen ohjaus, pilotti FY4 luvut 1–3 (opettaja 2026-12-26 "laita muistiin"; brief `docs/briefs/henkilokohtainen-ohjaus-2026-12-26.md`)
 **EI ALOITETTU.** Suoritettujen ja osattujen tehtävien erottaminen, hajautettu kertaus "Muistatko vielä?" ja itsearviointimatriisi, joka ohjaa harjoitteluun. Yksi järjestelmä nykyisten osien päälle, ei rinnakkaista. Jaettu muutos: alkaa aikaisintaan, kun rivien 110, 111 ja 114 paketit ovat mainissa. Liittyy riveihin 25, 82.4 ja 86.11–86.12. Ei julkaista ilman opettajan lupaa.
+
+## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
+Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
+- 116.1 Tekniikka, avainsanamerkintä, luettelon FI · EN · EN+FI ja pilotti: massa ja paino, Newtonin II laki, voiman momentti. Vertailukuvat opettajalle ennen julkaisua. **Varattu: claude/kalvot-en-fi**
+- 116.2 Pilotin korjaukset opettajan palautteen mukaan.
+- 116.3 Laajennus FY1–FY9:ään ja kattavuusraportti (puuttuvat kieliversiot, poikkeavat rakenteet, käsin tarkistettavat kohdat).
+
+## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
+Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
+- 117.1 Tarkistukset loppuun, vain raportit (QA-03, QA-04, KOE-05): FY1–FY2, FY3–FY4, FY5–FY6, FY7–FY8. **Varattu: claude/tarkistus-fy1-2, -fy3-4, -fy5-6, -fy7-8**
+- 117.2 Numeeristen vastauskenttien selaintesti kaikille kentille (QA-05). **Varattu: claude/vastauskentat**
+- 117.3 Löydösten korjaukset kurssi kerrallaan 117.1:n ja 117.2:n raporteista. FY3–FY4 raportista #2155: **Varattu: claude/korjaukset-fy3-4** · FY7–FY8 raportista #2156: **Varattu: claude/korjaukset-fy7-8** · FY5–FY6 raportista #2157: **Varattu: claude/korjaukset-fy5-6**. Jaetut jäljelle: nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki)
+- 117.8 Englannin tunnukset F_d ja F_b (B 1100): FY4 haarassa claude/korjaukset-fy3-4, muut kurssit ja yhteiset paikat **Varattu: claude/en-tunnukset**
+- 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; ehdotukset opettajalle pieninä erinä.
+- 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
+- 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
+- 117.7 Kuvien fysiikan korjaukset FY1–FY2 raportista `docs/audits/2026-12-23-kuvien-fysiikka/FY1-2.md` (69 löydöstä, jäi jonosta pois): ensin fy2-7 sähköverkko ja fy1-4 vedenkeitin; kuvat opettajalle. **Varattu: claude/kuvakorjaukset-fy1-2**
+- 117.9 FY1–FY2:n kuvista tekemättä jääneet (lista `docs/audits/2026-12-26-kuvakorjaukset-fy1-2/TEKSTIT.md`, "Ei tehty"): uudet piirrokset (fy1-1 Magellanin pilvi, fy1-2 `hero`, fy1-3 `hero`, fy1-5 `two-friends`, fy1-6 `hero`, fy1-8 rinne, fy2-6 jäähdytystorni ja `hero`) opettajalle kuvapareina; FY1-koe (1), FY1-sovella (2) ja FY2-rutiinit (3) omien katselmointiensa kautta.
+- 117.10 FY9, FY10 ja FY14: piirrosten tasalaatuisuus (opettaja 2026-12-26 "could you check the quality of the drawn images after 8? seems the quality varies quite alot"; koordinaattori katsoi 467 kuvaa). a) Piirrosvirheet: fy10-kondensaattori `circuit` (kaksi plusmerkkiä päällekkäin), fy10-hyppy `forces` (G laatikon reunan päällä), fy14-fr-cadarache `map` (karkea, N-nuoli rantaviivan päällä, 20 km reunassa), fy9-energia-pankki `tikapuut-kohteet` (viiva tekstin läpi), (`kuvio-tehtava` ja `karuselli` korjataan #2162:ssa, B 1107). b) Tausta: FY10:n kuvaajissa vihreä ja beige sekaisin, vihreällä beiget laput; fy14-big-machines `budget` ja fy14-iron-curtain `thomson` valkoinen kortti. c) Henkilöt eri tyyleillä: fy10-hyppy, fy10-hissi, fy14-fusion-debate heikoimmat; tyyli fy10-aanennopeus `hero` (B 1106), uudet kuvat NYT/UUSI hyväksyttäviksi.
+- 117.11 FY6, pieniä kuvakorjauksia (#2162:n huomiot): fy6-4:n WebP-piireissä (series, mixed, task-parallel, task-mixed, siirto-mixed) rako johtimen ja pariston levyn välissä; fy6-13 `source()` valkoinen laatikko; fy6-1 valkoiset täytöt.
+- PED-02, PED-09 ja PED-15 kuuluvat riville 115.
