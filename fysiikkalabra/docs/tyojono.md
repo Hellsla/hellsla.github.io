@@ -160,4 +160,5 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; ehdotukset opettajalle pieninä erinä.
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
+- 117.7 Kuvien fysiikan korjaukset FY1–FY2 raportista `docs/audits/2026-12-23-kuvien-fysiikka/FY1-2.md` (69 löydöstä, jäi jonosta pois): ensin fy2-7 sähköverkko ja fy1-4 vedenkeitin; kuvat opettajalle. **Varattu: claude/kuvakorjaukset-fy1-2**
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
