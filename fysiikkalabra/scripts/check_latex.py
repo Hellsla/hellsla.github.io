@@ -54,7 +54,7 @@ def collect(folder, name):
         for t in texts(f.read_text(), errors, f"{name}/{f.name}"): frags += fragments(t)
     for f in sorted(folder.glob("*.json")) + sorted(folder.glob("exercises/*.json")):
         for s in strings(json.loads(f.read_text())):
-            for t in texts(s, errors, f"{name}/{f.name}"): (slide_frags if f.name == "kalvot.json" else frags).extend(fragments(t))
+            for t in texts(s, errors, f"{name}/{f.name}"): (slide_frags if f.name in ("kalvot.json", "kalvot_enfi.json") else frags).extend(fragments(t))
     return frags, slide_frags, errors
 
 

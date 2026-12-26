@@ -24,5 +24,8 @@
  "Tilannekuva: auto ajaa oikealle ja jarruttaa. Nopeus on oikealle, kiihtyvyys vasemmalle.": "Situation picture: a car drives to the right and brakes. The velocity is to the right, the acceleration to the left.",
  "Voimakuvio: jarruttavaan autoon vaikuttavat paino G alas, tien tukivoima N ylös ja kitkavoima taaksepäin.": "Force diagram: the weight G downwards, the normal force N of the road upwards and the friction force backwards act on the braking car.",
  "Tilannekuva: ylöspäin heitetty pallo on matkalla ylös, nopeus ylöspäin.": "Situation picture: a ball thrown upwards is on its way up, velocity upwards.",
- "Voimakuvio: nousevaan palloon vaikuttaa vain paino G alas. Kiihtyvyys on alas, nopeus ylös.": "Force diagram: only the weight G downwards acts on the rising ball. The acceleration is down, the velocity up."
+ "Voimakuvio: nousevaan palloon vaikuttaa vain paino G alas. Kiihtyvyys on alas, nopeus ylös.": "Force diagram: only the weight G downwards acts on the rising ball. The acceleration is down, the velocity up.",
+ "Tilannekuva: kaksi samanmassaista vaunua radalla. Vaunua A vetää 4 newtonin ja vaunua B 8 newtonin kokonaisvoima, jonka nuoli on kaksi kertaa niin pitkä.": "Situation picture: two carts of the same mass on tracks. A net force of 4 newtons pulls cart A and one of 8 newtons pulls cart B, whose arrow is twice as long.",
+ "Vaunu A": "Cart A",
+ "Vaunu B": "Cart B"
 }

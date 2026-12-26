@@ -1,0 +1,14 @@
+{
+ "slides": {
+  "ratk1": {
+   "fi": {
+    "$M \\approx {n:ex-M:2}\\,\\text{Nm}$. Se on alle $80\\,\\text{Nm}$, joten mutteri **ei aukea**.": "Se on alle $80\\,\\text{Nm}$, joten mutteri **ei aukea**."
+   }
+  },
+  "ratk2": {
+   "fi": {
+    "$\\Sigma M \\approx -{n:SMabs:2}\\,\\text{Nm}$: lauta alkaa kiertyä **myötäpäivään**, Eetun puoli alas.": "Lauta alkaa kiertyä **myötäpäivään**, Eetun puoli alas."
+   }
+  }
+ }
+}

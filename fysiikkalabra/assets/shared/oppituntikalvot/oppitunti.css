@@ -227,3 +227,43 @@
  .kv-read .slide.k-title .fig{container-type:inline-size;height:auto}
  .kv-read .slide.k-title .fig>.sfig{width:min(100cqw, 380px * var(--ar, 1));height:auto;max-width:none;max-height:none;margin:0 auto}
 }
+/* ---------- EN+FI (work queue 116.1): English first, Finnish right under it, a little smaller and calmer ---------- */
+.bi .en,.bi .fi{display:block}
+.bi .fi{font-size:.87em;font-weight:400;color:#3b4050;line-height:1.24;margin-top:.04em}
+.bi .fi b{color:var(--ink)}
+/* a short label stays on one line: the box's name, the answer's, the pencil's note */
+.bi .badge .en,.bi .badge .fi,.bi .ans-l .en,.bi .ans-l .fi,.bi .penline .en,.bi .penline .fi,.bi .eyebrow .en,.bi .eyebrow .fi{display:inline;font-size:1em;font-weight:inherit;color:inherit;margin:0}
+.bi .badge .fi::before,.bi .ans-l .fi::before,.bi .penline .fi::before,.bi .eyebrow .fi::before{content:"·";margin:0 .4em}
+.bi h1 .fi{font-size:.56em;font-weight:500;letter-spacing:0;line-height:1.15;margin-top:.15em}
+.bi h2 .fi{font-family:var(--sans);font-size:.62em;font-weight:500;line-height:1.2;margin-top:.12em}
+.bi .h .fi{color:var(--c);font-weight:600;font-size:.87em}
+.bi .keys li{margin:.25em 0}
+.bi .gloss{margin:0;font-size:.87em;color:#3b4050}
+.bi .step>.h{margin-bottom:.05em!important}
+/* a key term, the same in both languages: bold on the lower half of a highlighter stroke; the line keeps its height, and
+   on paper the bold alone still tells */
+.key-term{font-weight:700;background:linear-gradient(transparent 60%,rgba(255,201,20,.42) 60%,rgba(255,201,20,.42) 94%,transparent 94%);
+ -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kv-toc .en,.kv-toc .fi{display:inline}.kv-toc .fi::before{content:" · "}.kv-toc .fi{color:var(--ink2)}
+/* two lines for one: the gaps and leading close up, and the text takes a wider column; the type stays as large */
+.bi .kbox{gap:.35em;padding:.4em 1em .45em}
+.bi .kbox.nofig,.bi .kbox{min-height:0}
+.haspen.bi .kbox{padding-left:3em}
+.slide.bi p{line-height:1.18}
+.slide.bi .kbox .cols>.stack,.slide.bi .kbox .stack.one{gap:.36em}
+.bi .step{gap:.12em}
+.bi .math{margin:0}.bi .katex-display{margin:0}
+.bi h2 .fi{margin-top:.04em}
+.bi .bh h2{line-height:1.08}
+.bi.k-esim .cols>.stack:not(.side){font-size:1em;gap:.55em;padding-top:.2em}
+.bi.k-ratk .cols>.stack:not(.side){gap:.25em}
+.bi .sym{grid-template-columns:1fr}
+.bi .sym dd .en,.bi .sym dd .fi{display:inline;font-size:1em}.bi .sym dd .fi{color:#3b4050;font-size:.87em}.bi .sym dd .fi::before{content:"·";margin:0 .4em}
+.bi.k-muisti .kbox .sym,.bi .sym{gap:0}
+@media (min-width:760px){
+ .bi .cols.c46{grid-template-columns:minmax(0,11fr) minmax(0,9fr)}
+ .bi .cols.c37{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+.bi.k-title h1{font-size:2.2em}
+.bi.k-title .title-grid{grid-template-columns:minmax(0,54fr) minmax(0,46fr)}
+.bi.k-title .keys{margin:.6em 0 .4em}.bi.k-title .keys li{margin:.15em 0}

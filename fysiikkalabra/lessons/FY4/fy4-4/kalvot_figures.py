@@ -4,7 +4,7 @@ import importlib.util
 import pathlib
 import re
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, IRON, ALUMINIUM, METAL_EDGE, COPPER
-from fbd import FBD, ground, hollow_arrow, open_head, VELOCITY, ACCEL, NET
+from fbd import FBD, ground, hollow_arrow, open_head, FORCE, VELOCITY, ACCEL, NET
 from herolib import grad
 
 g = 9.81
@@ -90,6 +90,28 @@ def carts_fbd():
         d.draw()
     f.tex(130, 520, r"0{,}50\,\text{kg}", "middle")
     f.tex(420, 520, r"1{,}0\,\text{kg}", "middle")
+    return f.svg()
+
+
+def two_carts():
+    """Two carts of the same mass, the same scale: the pull (red, from the cart itself) is 4 N and 8 N, the acceleration
+    (green, teacher 2026-12-26) 2 m/s² and, with the answer, 4 m/s². Vertical forces cancel and are left out."""
+    f = Fig("kal44-two", 560, "Tilannekuva: kaksi samanmassaista vaunua radalla. Vaunua A vetää 4 newtonin ja vaunua B 8 newtonin "
+            "kokonaisvoima, jonka nuoli on kaksi kertaa niin pitkä.", size=36)
+    for y, name, F, a in ((225, "A", 4, 2), (500, "B", 8, 4)):
+        _track(f, y)
+        _cart(f, 110, y, 150, 0)
+        mid = y - 43
+        L, La = 30 * F, 40 * a
+        f.tex(24, y - 165, rf"\text{{Vaunu {name}}}", "start", INK, 36, 220)
+        f.arrow(185, mid, 185 + L, mid, FORCE, 10, 30)
+        f.tex(205, mid - 36, rf"\Sigma F = {F}\,\text{{N}}", "start", FORCE, 36, 260)
+        if name == "B": f.add('<g class="f" data-f="v">')
+        f.line(110, y - 112, 110 + La - 2, y - 112, NET, 6); open_head(f, 110 + La, y - 112, 1, 0, NET, 6, 22)
+        f.tex(128 + La, y - 116, r"\overline{a}", "start", NET, 36, 80)
+        if name == "B": f.add("</g>")
+        f.tex(150, y + 44, r"m = 2\,\text{kg}", "middle", INK, 36, 280)
+        f.tex(430, y + 44, rf"a = {a}\,\text{{m/s}}^2" if name == "A" else r"a = \,?", "middle", NET, 36, 280)
     return f.svg()
 
 
@@ -292,7 +314,7 @@ def ball_fbd():
     return f.svg().replace('viewBox="0 0 600 440"', 'viewBox="0 0 400 440"')
 
 
-FIGURES = {"title": title, "pulled": pulled, "cart": cart, "carts": carts, "carts-fbd": carts_fbd, "graph": graph,
+FIGURES = {"title": title, "pulled": pulled, "cart": cart, "carts": carts, "carts-fbd": carts_fbd, "two-carts": two_carts, "graph": graph,
            "opt-double": opt_double, "opt-same": opt_same, "opt-half": opt_half, "opt-const": opt_const,
            "lift-rule": lift_rule, "lift-still": lift_still, "low-up": low_up, "low-eq": low_eq, "low-down": low_down, "low-extra": low_extra,
            "element": element, "element-fbd": element_fbd, "brake": brake, "brake-fbd": brake_fbd, "ball": ball, "ball-fbd": ball_fbd}
