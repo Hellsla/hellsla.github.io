@@ -15,21 +15,23 @@ ja kalvoluetteloon tulee `EN+FI`-linkit. Tämä tarkistettiin vertaamalla sivuja
 | FY5 | 17 | 17 | |
 | FY6 | 16 | 16 | |
 | FY7 | 16 | 16 | |
-| FY8 | 16 | 14 | fy8-11, fy8-16 |
+| FY8 | 16 | 16 | |
 | FY9 (kertausyksiköt) | 14 | 13 | fy9-liike |
-| **Yhteensä** | **128** | **125** | 3 |
+| **Yhteensä** | **128** | **127** | 1 |
 
 - Kieliversio ei puutu yhdestäkään luvusta: kaikissa 128 on suomi ja englanti.
-- **fy8-11**, dia `ratk` (fission energia): molemmat kielet eivät mahdu. Ainoa pois jätettävä olisi viimeinen virke, joka
-  selittää, miksi vastaus on 173 MeV eikä 200 MeV. Vaihtoehdot: virke puhujan muistiinpanoihin tai dia kahtia. Kumpikin
-  muuttaisi myös julkaistuja esityksiä, joten se on opettajan päätös.
-- **fy8-16**, dia `taustasateily`: kapeassa kuvasarakkeessa kuvan sana "Earth" jää ympyrän ulkopuolelle näkymättömiin.
-  Leveämpi kuva ei jätä tilaa tekstille. Vaihtoehdot: isompi ympyrä kuvaan tai dia kahtia.
-
 - **fy9-liike**, diat `virhe-radasta`, `virhe-etumerkki` ja `virhe-laki`: julkaistussa suomen esityksessä vastaus paljastuu
   yhdessä vaiheessa selityksen kanssa (`"f": "v"`), englannin esityksessä ei. Testi vaatii samat vaiheet, eikä sitä
   löysennetty. Korjaus on sama merkintä englannin `kalvot.json`-tiedostoon; se muuttaa julkaistua englannin esitystä, joten
   se odottaa opettajan lupaa. Sen jälkeen `fy9-liike` lisätään `BILINGUAL`-luetteloon.
+
+- Koko luettelo luku kerrallaan: [kattavuus.md](kattavuus.md).
+
+## Kaksi liian täyttä diaa
+
+fy8-11 `ratk` ja fy8-16 `taustasateily` eivät aluksi mahtuneet. Kummassakin yksi tekstilohko on EN+FI-esityksessä siirretty
+kuvan alle (`"side"` tiedostossa `kalvot_enfi.json`). Tekstiä ei lyhennetty, dioja ei lisätty, ja FI- ja EN-esitykset ovat
+ennallaan. Toimeksianto sallisi myös dian jakamisen kahtia, mutta sitä ei tarvittu.
 
 ## Rakenteeltaan eroavat kohdat
 
@@ -39,7 +41,7 @@ niin, ettei ero enää ole, koonti keskeytyy, jotta merkintä poistetaan.
 
 ## Poikkeukset (lyhennykset ja poistot)
 
-Koko luettelo lähdeteksteineen: [poikkeukset.md](poikkeukset.md). Useimmat poistavat suomen riviltä luvun, joka näkyy jo
+Jokainen muutos kursseittain, NYT ja UUSI: [poikkeukset.md](poikkeukset.md). Yksikään ei muuta julkaistua FI- tai EN-esitystä. Useimmat poistavat suomen riviltä luvun, joka näkyy jo
 englannin rivillä tai kaavassa. Dioja, kysymyksiä tai kuvia ei ole lisätty.
 
 Katso nämä ensin (sisältöä jää pois enemmän kuin toistoa):
@@ -99,7 +101,7 @@ Pilotin ohjeen lisäksi:
 
 ## Kuvat
 
-`kaikki-<luku>-<n>.webp`: luvun kaikki EN+FI-diat 1280×720-koossa kaikki paljastettuna, 27 lukua (kolme kurssia kohti).
+`kaikki-<luku>-<n>.webp`: luvun kaikki EN+FI-diat 1280×720-koossa kaikki paljastettuna, 27 lukua (kolme kurssia kohti). Pienet WebP-kontaktiarkit.
 
 ## Tarkistukset
 
@@ -110,6 +112,11 @@ Pilotin ohjeen lisäksi:
 - Testiin tehtiin kaksi muutosta, kumpikaan ei löysennä sitä: sana, joka on molemmissa lähteissä sama ("Tsunami"), ei
   tarvitse toista riviä, ja lukutilan vaihtotesti käyttää diaa, joka on niin korkea, että se pysyy nykyisenä.
 - Täysi CI ei ole vielä ajanut: luonnoksessa vain kevyet tarkistukset.
+
+## Näytteet opettajalle
+
+[naytteet/README.md](naytteet/README.md): 1920×1080-PNG:t, jokaisesta kurssista kysymys-, kuva- ja ratkaisudia sekä kolme
+tiiveintä diaa (fy7-3 `kaamikaava`, fy8-11 `ratk`, fy8-16 `taustasateily`).
 
 ## Mitä ei tarkistettu
 
