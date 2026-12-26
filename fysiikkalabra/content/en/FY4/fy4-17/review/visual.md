@@ -1,21 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 89cf3e870778cf37
+VERDICT: PASS
+CONTENT-HASH: 40ef4abccdadd3aa
 
 ## Blocking
-- [Critical] sim.js `arrow()`/`fitArrows`, free-body diagram — pine or ice floating in mercury (released, 1 dm³; 390 and 1280 px) shows no force arrows, only "//" marks and labels. Held pine in mercury at 25 cm loses the G arrow; at 2 cm arrows collapse into marks — the forces, the point of the diagram, are missing — keep a visible minimum arrow (shaft and head) and place the break mark only on a shaft long enough to carry it; when all forces are small against the liquid's maximum, do not shrink them by that factor.
-- [Major] lesson.md, worked example step 3 — "The weight G starts from the centre downwards and the buoyant force F_buoyancy pointing up and ending at the bottom surface, and the cube is at rest…" has no verb for the buoyant force — broken sentence at a key step — "The weight G starts at the centre and points down. The buoyant force F_buoyancy points up and ends at the bottom surface. The cube is at rest, so the arrows are equally long."
-- [Major] lesson.md "Sinks, floats or rises" — one paragraph of 174 words (limit about 120), mixing extra forces, how to read the figure, the three cases and floating; a text wall at 390 px — start a new paragraph at "For a body released from rest".
 
 ## Polish
-- [Minor] sim, birch released, 390 px (sim-t25-390) — the G and F_d labels read as one product "G F_d" — separate them.
-- [Minor] lesson.md same paragraph — "figure below" is wrong at 1280 px, where the figure is beside the text — write "the figure".
-- [Minor] lesson.md "A submerged body" — about 155 words; split before "If the body is at rest".
-- [Minor] theory at 1280 px — the heading "A submerged body" is separated from its paragraph by a large gap beside the Kaava figure.
+- [Minor] sim.js, moving cube at 390 px (pine or steel released) — the G and F_d labels touch and read as one product "G F_d"; a very small F_d arrow is only a sliver under the label or at the box edge — offset the F_d label further, and draw F_d only when its head and a short shaft fit.
+- [Minor] lesson.md "Sinks, floats or rises" — "the figure below" is wrong at 1280 px, where the figure is beside the text — write "the figure".
+- [Minor] lesson.md "A submerged body" — about 160 words — start a new paragraph at "If the body is at rest".
+- [Minor] theory at 1280 px — the heading "A submerged body" is separated from its paragraph by a large gap beside the Kaava figure — shared layout.
+- [Minor] sim, held steel in mercury — on the short F_rod arrow the break marks almost cover the shaft — give a broken arrow a slightly longer minimum length.
 
 ## Checked
-- Delta: contact-1, -3, -4; sim-390, sim-1280, sim-t25-390/1280; lab-1280-1; theory-1280-1/2; example-390-1; fig-3-390, fig-27-390; exp-1-390-1.
-- Own captures of preview/en sim canvas, 390 and some 1280: aluminium, steel, pine, ice; water and mercury; released, bottom, held.
-- Changed alt texts read in the diff only.
+- Previous findings fixed: force arrows visible in all cases tried; worked-example sentence; paragraph split.
+- contact-1, sim-390, sim-1280, sim-t25-390, lab-1280-1, theory-1280-1/2, example-390-1, fig-3-390.
+- Own captures of preview/en sim (its sim.js equals the asset), 390 and 1280: 16 states (pine, birch, ice, aluminium, steel; water and mercury; released, on the bottom, held; 0.5–2 dm³), full canvas for pine held in mercury and steel on the bottom; moving-state label overlaps at 390.
+- Changed alt texts and inquiry wording read in the diff.
 
 ## Scores
-illustrations 3 · typography 5 · Finnish 3 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
