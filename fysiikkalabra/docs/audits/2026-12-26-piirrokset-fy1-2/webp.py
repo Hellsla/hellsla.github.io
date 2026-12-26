@@ -58,7 +58,7 @@ def _ramp(path, board, support_x, support_y, table_y, extra, book_top, table_top
     ImageDraw.Draw(out).rectangle([x0 - 75, 480, support_x + 20, book_top - 3], fill=bg)
     out.paste(bg, mask=layer.filter(ImageFilter.MaxFilter(13)))
     # the table where the old lower end stood in front of it: its rows are level, so they are copied from further left
-    strip = (int(x1) - 190, table_top, int(x1) + 5, int(b1) + 7)
+    strip = (int(x1) - 190, table_top, int(x1) + 10, int(b1) + 7)
     out.paste(im.crop((strip[0] - 420, strip[1], strip[2] - 420, strip[3])), strip[:2])
     # move: new underside through the book corner and the table
     new = lambda x: support_y + (x - support_x) * (table_y - support_y) / (x1 - support_x)
@@ -82,12 +82,44 @@ def _ramp(path, board, support_x, support_y, table_y, extra, book_top, table_top
     return out
 
 
+def book_corners(out):
+    """The red book, now the top one, gets its own top edge with rounded corners, as the blue one below it has."""
+    px = out.load()
+    W, H = out.size
+    red = lambda c: c[0] > 150 and c[1] < 80 and c[2] < 80
+    top = min(y for y in range(int(H * .55), int(H * .8)) if sum(red(px[x, y]) for x in range(int(W * .3))) > 100)
+    xs = [x for x in range(int(W * .4)) if red(px[x, top + 16])]
+    x0, x1 = xs[0] - 4, xs[-1] + 5
+    fill = px[(x0 + x1) // 2, top + 4]
+    y0 = top - 5
+    bg = out.getpixel((800, 100))
+
+    def book(d, s):
+        d.rectangle(s(x0 - 2, y0 - 1, x1 + 2, y0 + 16), fill=bg)
+        d.rounded_rectangle(s(x0, y0, x1, y0 + 34), radius=11 * SS, fill=fill, outline=INK, width=5 * SS)
+    drawn = over(out, book)
+    band = mask_of(out.size, lambda d, s: d.rectangle(s(x0 - 2, y0 - 1, x1 + 2, y0 + 16), fill=255))
+    board = Image.new("L", out.size, 0)                          # the board's wood and edge stay in front of the book
+    bx, mx = board.load(), band.load()
+    for y in range(y0 - 1, y0 + 17):
+        for x in range(x0 - 2, x1 + 3):
+            r, g, b = px[x, y][:3]
+            wood = r > 140 and g > 90 and r - g < 90 and r - b > 40
+            edge = x > x1 - 70 and any(px[x, q][0] > 140 and px[x, q][1] > 90 and px[x, q][0] - px[x, q][2] > 40 for q in range(y - 7, y))
+            if wood or edge: bx[x, y] = 255
+    result = out.copy()
+    result.paste(drawn, mask=band)
+    result.paste(out, mask=board)
+    return result
+
+
 def ramp_ball():
     def extra(d, s):
         for cx, cy, r in ((405.5, 536, 42), (614, 565, 42), (870, 603, 43)):
             d.ellipse(s(cx - r, cy - r, cx + r, cy + r), fill=255)
     out = _ramp("assets/pics/fy1/fy1-8-ramp-ball.webp", ((172, 544), (1485, 727), (1485, 778), (172, 596)),
                 503, 648, 766, extra, 649, 762, 133)
+    out = book_corners(out)
     save(out, "assets/pics/fy1/fy1-8-ramp-ball.webp")
 
 
@@ -99,6 +131,12 @@ def two_balls():
         d.rectangle(s(1017, 610, 1087, 745), fill=255)                    # the flag
     out = _ramp("assets/pics/fy1/fy1-8-two-balls-ramp.webp", ((155, 553), (1122, 754), (1122, 795), (155, 594)),
                 490, 664, 780, extra, 664, 776, 120)
+    out = book_corners(out)
+    was = original("assets/pics/fy1/fy1-8-two-balls-ramp.webp").load()
+    px = out.load()
+    whole = original("assets/pics/fy1/fy1-8-two-balls-ramp.webp")    # the stop block and the table right of the board's end
+    out.paste(whole.crop((1122, 690, 1145, 830)), (1122, 690))
+    out.paste(out.crop((698, 784, 725, 812)), (1118, 784))           # the table under it, where the old end hung down
     save(out, "assets/pics/fy1/fy1-8-two-balls-ramp.webp")
 
 
@@ -329,11 +367,13 @@ def hero_fy26():
     out = im.copy(); px = out.load()
     shore = [(354, 508), (316, 546), (290, 610), (268, 700), (250, 805)]
     land = mask_of(im.size, lambda d, s: d.polygon([tuple(s(*q)) for q in shore + [(352, 805), (352, 700), (420, 512)]], fill=255)).load()
-    rows = {y: src[1000, y] for y in range(500, 805) if src[1000, y][0] > 150}       # the land's colour level by level
-    for y in range(503, 805):
-        c = rows[min(rows, key=lambda q: abs(q - y))]
+    for y in range(503, 805):                                        # each row in the colour of the land beside it
+        near = [src[x, q][:3] for q in range(max(503, y - 3), min(805, y + 4)) for x in range(352, 470)
+                if land[x, q] <= 127 and src[x, q][1] > 190 and src[x, q][1] - src[x, q][2] > 28]
+        if not near: continue
+        c = tuple(sorted(v[i] for v in near)[len(near) // 2] for i in range(3)) + src[0, 0][3:]
         for x in range(245, 425):
-            r, g, b = src[x, y]
+            r, g, b = src[x, y][:3]
             if land[x, y] > 127 and r + g + b > 180: px[x, y] = c
     def coast(d, s): d.line([tuple(s(*q)) for q in shore], fill=(120, 185, 232, 255), width=3 * SS, joint="curve")
     out = over(out, coast)
@@ -342,6 +382,8 @@ def hero_fy26():
         cx = 265 + (y - 437) * 0.24
         for x in range(int(cx) - 9, int(cx) + 10):
             if x < 308: px[x, y] = src[x, 426]
+    for y in range(491, 495):                                        # its last stub above the building's foot
+        for x in range(272, 288): px[x, y] = px[x, 488]
     wire = (14, 28, 40, 255)
 
     def lines(d, s):
