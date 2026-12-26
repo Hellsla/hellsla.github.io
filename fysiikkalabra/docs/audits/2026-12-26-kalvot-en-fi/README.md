@@ -18,7 +18,7 @@ Pilotti: fy3-1 (massa ja paino), fy4-4 (Newtonin II laki) ja fy5-1 (momentti). M
 ## Kuvat
 
 - `vertailu-<luku>-<dia>.webp`: FI, EN ja EN+FI päällekkäin.
-- `ennustedia-vaiheet.webp`: uusi ennustedia ennen paljastusta ja sen jälkeen.
+- `ennustedia-ennen.webp`, `ennustedia-jalkeen.webp`: uusi ennustedia ennen paljastusta ja sen jälkeen kaikilla kolmella kielivalinnalla.
 - `kaikki-<luku>-<koko>.webp`: kaikki EN+FI-diat koossa 1920×1080, 1366×768 ja 1280×720.
 - `lukutila-fy4-4.webp`, `puhelin-fy4-4.webp`, `luettelo-tietokone.webp`, `luettelo-puhelin.webp`.
 
@@ -54,7 +54,7 @@ Uusi ennustedia:
 | Kun massa on sama, kaksinkertainen kokonaisvoima antaa kaksinkertaisen kiihtyvyyden: $a$ on **suoraan verrannollinen** suureeseen $\Sigma F$. | With the same mass, twice the net force gives twice the acceleration: $a$ is **directly proportional** to $\Sigma F$. |
 | Muistiinpano: Jokainen arvaa ensin yksin ja perustelee parille. Pystysuorat voimat kumoavat toisensa. Vasta sitten paljasta ratkaisu ja vaunun B kiihtyvyysnuoli. | Everyone guesses alone first and explains to a partner. The vertical forces cancel. Only then reveal the solution and the acceleration arrow of cart B. |
 | Vaunu A, Vaunu B | Cart A, Cart B |
-| Kuvan selite: Tilannekuva: kaksi samanmassaista vaunua radalla. Vaunua A vetää 4 newtonin ja vaunua B 8 newtonin kokonaisvoima, jonka nuoli on kaksi kertaa niin pitkä. | Situation picture: two carts of the same mass on tracks. A net force of 4 newtons pulls cart A and one of 8 newtons pulls cart B, whose arrow is twice as long. |
+| Kuvan selite: Tilannekuva: kaksi samanmassaista vaunua radalla. Vaunuun A vaikuttaa 4 newtonin ja vaunuun B 8 newtonin kokonaisvoima, jonka nuoli on kaksi kertaa niin pitkä. Vaunun A kiihtyvyys tunnetaan, vaunun B kiihtyvyyttä kysytään. | Situation picture: two carts of the same mass on tracks. A net force of 4 newtons acts on cart A and one of 8 newtons on cart B, whose arrow is twice as long. The acceleration of cart A is known, that of cart B is asked. |
 
 EN+FI-esityksen lyhennykset (vain suomen rivi, ettei lukuarvo toistu):
 
@@ -62,20 +62,21 @@ EN+FI-esityksen lyhennykset (vain suomen rivi, ettei lukuarvo toistu):
 - fy5-1: "Se on alle 80 Nm, joten mutteri **ei aukea**." ja "Lauta alkaa kiertyä **myötäpäivään**, Eetun puoli alas."
 - fy3-1: ratkaisun vastauksesta suomen rivi on jätetty pois ("On Earth 1.18 kN, on Mars 445 N").
 
-## Avoimet kysymykset opettajalle
+## Päätökset
 
-1. **Kiihtyvyyden väri.** Toimeksiannossa kiihtyvyys on vihreä, mutta sivustolla se on oranssi ja vihreä ontto nuoli on
-   kokonaisvoima. Uudessa diassa käytettiin vihreää toimeksiannon tekstin mukaan. Vaihdetaanko oranssiksi?
-2. **Avainsanojen korostus** on nyt vain EN+FI-esityksissä. Halutaanko se myös FI- ja EN-esityksiin?
-3. **Koko näyttö** sulkeutuu kielen vaihdossa, koska vaihto avaa toisen sivun. Riittääkö tämä?
-4. **Kuvien ja simulaatioiden tekstit** ovat EN+FI-esityksessä vain englanniksi. Tarvitaanko keskeisille käsitteille
-   suomennos?
-5. **fy3-1:n vastauksen suomen rivi**: jätetäänkö pois, vai näytetäänkö "Maassa …, Marsissa …" lukujen kanssa?
+Koordinaattori välitti 26.12.2026 opettajan hyväksynnän ("Hyväksyn kaikki suositusten mukaan", B 1101).
+
+1. Ennustediassa kiihtyvyys on oranssi ja kokonaisvoima vihreä ontto nuoli vaunun vieressä, irti vaunusta. Nuolten
+   pituussuhde on 1:2. Paljastuksessa "a = ?" vaihtuu arvoksi "a = 4 m/s²".
+2. Avainsanojen korostus on vain EN+FI-esityksissä.
+3. Koko näyttö saa sulkeutua kielen vaihdossa.
+4. Kuvien ja simulaatioiden tekstit ovat EN+FI-esityksessä vain englanniksi.
+5. fy3-1:n vastauksen rivi on vain englanniksi.
+
+Lisäksi fy5-1:n keinulautadiassa massa ja sulkumerkit pysyvät nyt samalla rivillä (FI, EN ja EN+FI).
 
 ## Tunnetut puutteet
 
-- fy5-1:n keinulautadiassa rivi voi katketa ennen sulkumerkkiä ("(25 kg" / ")"). Sama rivitys on mahdollinen FI- ja
-  EN-esityksissä, eikä sitä korjattu tässä.
 - Ruudunlukijaa ei ole kokeiltu oikealla laitteella, eikä tekstin luettavuutta luokan takaosasta.
 
 ## 128 luvun rakennevertailu

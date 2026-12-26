@@ -267,3 +267,6 @@
 .bi.k-title h1{font-size:2.2em}
 .bi.k-title .title-grid{grid-template-columns:minmax(0,54fr) minmax(0,46fr)}
 .bi.k-title .keys{margin:.6em 0 .4em}.bi.k-title .keys li{margin:.15em 0}
+/* a figure's "?" goes when the step that answers it shows (and where every step shows: print, no script) */
+.sfig:has(.f.on[data-f="v"]) .kv-gone,html:not(.js) .sfig .kv-gone{display:none}
+@media print{.sfig .kv-gone{display:none}}

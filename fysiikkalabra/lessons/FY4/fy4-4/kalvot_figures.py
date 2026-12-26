@@ -94,24 +94,28 @@ def carts_fbd():
 
 
 def two_carts():
-    """Two carts of the same mass, the same scale: the pull (red, from the cart itself) is 4 N and 8 N, the acceleration
-    (green, teacher 2026-12-26) 2 m/s² and, with the answer, 4 m/s². Vertical forces cancel and are left out."""
-    f = Fig("kal44-two", 560, "Tilannekuva: kaksi samanmassaista vaunua radalla. Vaunua A vetää 4 newtonin ja vaunua B 8 newtonin "
-            "kokonaisvoima, jonka nuoli on kaksi kertaa niin pitkä.", size=36)
+    """Two carts of the same mass, the same scale: the net force (hollow green, beside the cart, B 820) is 4 N and 8 N, the
+    acceleration (orange, open head, above the cart) 2 m/s² and, with the answer, 4 m/s²; "a = ?" goes when it comes."""
+    f = Fig("kal44-two", 560, "Tilannekuva: kaksi samanmassaista vaunua radalla. Vaunuun A vaikuttaa 4 newtonin ja vaunuun B "
+            "8 newtonin kokonaisvoima, jonka nuoli on kaksi kertaa niin pitkä. Vaunun A kiihtyvyys tunnetaan, vaunun B kiihtyvyyttä kysytään.", size=36)
     for y, name, F, a in ((225, "A", 4, 2), (500, "B", 8, 4)):
         _track(f, y)
         _cart(f, 110, y, 150, 0)
         mid = y - 43
         L, La = 30 * F, 40 * a
         f.tex(24, y - 165, rf"\text{{Vaunu {name}}}", "start", INK, 36, 220)
-        f.arrow(185, mid, 185 + L, mid, FORCE, 10, 30)
-        f.tex(205, mid - 36, rf"\Sigma F = {F}\,\text{{N}}", "start", FORCE, 36, 260)
+        hollow_arrow(f, 215, mid, 215 + L, mid, NET, 16, 38, 32)
+        f.tex(215, mid - 40, rf"\Sigma F = {F}\,\text{{N}}", "start", NET, 36, 260)
         if name == "B": f.add('<g class="f" data-f="v">')
-        f.line(110, y - 112, 110 + La - 2, y - 112, NET, 6); open_head(f, 110 + La, y - 112, 1, 0, NET, 6, 22)
-        f.tex(128 + La, y - 116, r"\overline{a}", "start", NET, 36, 80)
+        f.line(110, y - 112, 110 + La - 2, y - 112, ACCEL, 6); open_head(f, 110 + La, y - 112, 1, 0, ACCEL, 6, 22)
+        f.tex(128 + La, y - 116, r"\overline{a}", "start", ACCEL, 36, 80)
         if name == "B": f.add("</g>")
         f.tex(150, y + 44, r"m = 2\,\text{kg}", "middle", INK, 36, 280)
-        f.tex(430, y + 44, rf"a = {a}\,\text{{m/s}}^2" if name == "A" else r"a = \,?", "middle", NET, 36, 280)
+        value = rf"a = {a}\,\text{{m/s}}^2"
+        if name == "A": f.tex(430, y + 44, value, "middle", ACCEL, 36, 280)
+        else:
+            f.add('<g class="kv-gone">'); f.tex(430, y + 44, r"a = \,?", "middle", ACCEL, 36, 280); f.add('</g><g class="f" data-f="v">')
+            f.tex(430, y + 44, value, "middle", ACCEL, 36, 280); f.add("</g>")
     return f.svg()
 
 

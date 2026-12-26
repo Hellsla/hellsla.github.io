@@ -113,7 +113,7 @@
      "f": false
     },
     {
-     "math": "\\textcolor{#2b8a3e}{a_\\text{B}} = \\frac{\\Sigma F}{m} = \\frac{8\\,\\text{N}}{2\\,\\text{kg}} = {n:cart_aB:1}\\,\\text{m/s}^2",
+     "math": "\\qa{a_\\text{B}} = \\frac{\\Sigma \\qf{F}}{m} = \\frac{8\\,\\text{N}}{2\\,\\text{kg}} = {n:cart_aB:1}\\,\\text{m/s}^2",
      "f": "v"
     },
     {
