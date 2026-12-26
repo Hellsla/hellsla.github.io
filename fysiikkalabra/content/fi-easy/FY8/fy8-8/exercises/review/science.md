@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0470ef927636e468
+CONTENT-HASH: c314599ea2df621b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: elektronisieppaus → elektroninsieppaus in L2-05 c), now the same term as in the lesson. This closes my earlier polish item.
-- The claim is right: electron capture and beta plus give the same daughter (Z − 1, A unchanged), and an observed positron tells them apart.
+- Round: 1. Delta only.
+- Level X: 1332,5 keV + 826,1 keV = 2158,6 keV; one decimal is the right precision for a sum of values with one decimal, and it now equals the answer in exercises.json and the later task that uses it.
+- 2505,7 keV gives 0,4949 pm, so 0,495 pm; the reason for three figures (level energies with at least four) is right.
+- Comparison wavelengths 0,93 pm and 1,06 pm right; 347,1 + 826,1 = 1173,2.
 - Hash the same at the start and at the end.

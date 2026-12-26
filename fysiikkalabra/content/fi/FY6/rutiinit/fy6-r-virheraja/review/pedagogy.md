@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dd6cb836fb5b6a88
+CONTENT-HASH: 4173a5f3e57d151a
 
 ## Blocking
 - None.
 
 ## Polish
-- Little variation: `jannite` now has only three answers (0,007, 0,008, 0,009 V) and `virta` five (p and r fixed); add other ranges or percentages.
-- Solution shows no unrounded value before rounding to one figure.
-- fi-easy: explain *virheraja* at its first appearance.
+- No generated row has an error limit starting with 1, so the added "or two" rule is never practised; harmless, but a range that includes it would add variety.
+- Little variation: jannite has three answers, virta five (p and r fixed).
+- Solution shows no unrounded value before rounding.
+- fi-easy: explain virheraja at its first appearance.
 
 ## Checked
-Round 2: regenerated rows (first, middle, last per variant), error formulas against raw values, fi texts, ranges. Percentage-part values are now right (0,005 V); fits fy6-2. Round 3: narrower U and I ranges, regenerated rows and error values; texts unchanged.
+Previous PASS matched its commit exactly (hash recomputed there); judged the whole diff of the template since (fi; the en and fi-easy sentence changes read too), with the packet's row ranges. The rounding sentence is consistent with the generated answers (0,007–0,009 V, 0,5–0,9 mA) in all three languages.

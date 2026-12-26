@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 9ade7574116f940b
+CONTENT-HASH: f4217d33360ba647
 
 ## Blocking
 
 ## Polish
-- $I$ now means intensity, while in the photocell figure $I$ is current; the figure says "current I", so the risk is small.
 
 ## Checked
-batch delta review: intensity definition I = P/A with unit sharpens the wave-model prediction; clear and consistent.
+- batch delta review: the added definitions of $P$ and $A$ in the intensity sentence are clear and fit the text; figures 1–5 at 390 px read well, labels and symbols carry the meaning beside colour.

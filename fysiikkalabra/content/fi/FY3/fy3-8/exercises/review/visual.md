@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f8161fc82c0dd487
+CONTENT-HASH: 4a61b8954d0f0fcc
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: f8161fc82c0dd487
 (none)
 
 ## Checked
-- Own 390 px captures of the built preview, solutions opened: changed Periaate paragraphs and full cards of L2-02 and L3-01.
-- Changed text, maths and card layout intact; no clipping, overflow or KaTeX errors. Packet captures and 1280 px not opened.
+- Delta: the one edited solution ("lämpötilan muutos on kolminkertainen"), opened at 390 px in an own capture of the current preview page. Natural Finnish, fractions and units render, nothing clipped, card layout intact.
+- Packet contact sheets not opened. Hash same at start and end.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

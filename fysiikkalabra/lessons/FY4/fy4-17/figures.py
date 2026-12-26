@@ -116,7 +116,7 @@ def ydin():
     buoyancy up, weight down, floating = equal)."""
     f = Fig("fy417-ydin", 450, "Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, "
             "jossa kappale on suorakulmio. Vasemmalla puukappaletta pienempi alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä "
-            "alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain "
+            "alas ja noste F_noste alhaalta ylös alapintaan asti, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain "
             "veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden "
             "alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös.", size=30)
     f.line(14, 190, 586, 190, RULE, 1.5, "6 6")
@@ -132,8 +132,8 @@ def kaava():
     volume V_syrj = 0,60 V is marked, and in the force diagram buoyancy equals the weight."""
     f = Fig("fy417-kaava", 370, "Vasemmalla vesiastia, jossa kelluu kuutio, jonka tiheys on 600 kg/m³: kuution korkeudesta 60 prosenttia on "
             "veden pinnan alla, mittakaavassa. Kuution koko tilavuutta V merkitsee pystysuora mitta kuution vasemmalla puolella ja veden alla "
-            "olevaa osaa V_syrj mitta oikealla puolella. Oikealla kuution voimakuvio: paino G keskipisteestä alas ja noste F_noste alapinnasta "
-            "ylös, yhtä pitkinä. Alla yhtälö V_syrj/V = ρ_kappale/ρ_neste = 0,60.", size=24)
+            "olevaa osaa V_syrj mitta oikealla puolella. Oikealla kuution voimakuvio: paino G keskipisteestä alas ja noste F_noste alhaalta ylös alapintaan "
+            "asti, yhtä pitkinä. Alla yhtälö V_syrj/V = ρ_kappale/ρ_neste = 0,60.", size=24)
     tank(f, 100, 40, 210, 250, 170, "fy417-kaava-w")
     sy = 120                                                              # the water surface
     block(f, 155, sy - 40, 100, 100, "wood")                              # 60 % of 100 is below the surface
@@ -155,7 +155,7 @@ def esimerkki():
     """The worked example's force diagram (stage Voimakuvio): a cube of mass 0,640 kg floats in water at rest; F_noste = G = 6,28 N.
     The situation picture with the submerged share is a figure of its own (esimerkki-tulos), shown only at the stage Tulos."""
     f = Fig("fy417-esimerkki", 300, "Esimerkin kelluvan kuution voimakuvio, kuutio suorakulmiona: paino G keskipisteestä alas ja noste "
-            "F_noste alapinnasta ylös, yhtä pitkinä. Oikealla pieni nuoli y ylös: positiivinen suunta on ylös.")
+            "F_noste alhaalta ylös alapintaan asti, yhtä pitkinä. Oikealla pieni nuoli y ylös: positiivinen suunta on ylös.")
     cx, cy, w, h = 290, 110, 90, 44
     G = 0.640 * g
     d = FBD(f, 12.0, body=(cx, cy, w, h), m=0.640, a=(0, 0))
@@ -202,10 +202,10 @@ def _float(name, desc, wrong=None, mode="right"):
     return f.svg()
 
 
-def check_a(): return _float("a", FLOAT + " ja noste F_noste alapinnasta ylös, yhtä pitkinä.")
+def check_a(): return _float("a", FLOAT + " ja noste F_noste alhaalta ylös alapintaan asti, yhtä pitkinä.")
 def check_b(): return _float("b", FLOAT + ". Muita nuolia ei ole.", wrong="the buoyancy is missing", mode="weight")
-def check_c(): return _float("c", FLOAT + " ja noste F_noste alapinnasta ylös, painoa pidempänä.", wrong="the buoyancy is longer than the weight although the block is at rest", mode="more")
-def check_d(): return _float("d", FLOAT + ", noste F_noste alapinnasta ylös yhtä pitkänä kuin paino, ja lisäksi voima F yläpinnasta ylös.", wrong="an invented upward force F: nothing pulls the block up", mode="extra")
+def check_c(): return _float("c", FLOAT + " ja noste F_noste alhaalta ylös alapintaan asti, painoa pidempänä.", wrong="the buoyancy is longer than the weight although the block is at rest", mode="more")
+def check_d(): return _float("d", FLOAT + ", noste F_noste alhaalta ylös alapintaan asti yhtä pitkänä kuin paino, ja lisäksi voima F yläpinnasta ylös.", wrong="an invented upward force F: nothing pulls the block up", mode="extra")
 
 
 def malli_lanka():
@@ -214,7 +214,7 @@ def malli_lanka():
     G, Fn = 0.270 * g, 1000 * 100e-6 * g
     T = G - Fn
     f = Fig("fy417-malli-lanka", 340, "Mallikuvio: vesiastiassa roikkuu langan varassa alumiinikappale levossa, kokonaan veden alla. Vasemmalla tilannekuva. "
-            "Oikealla kappaleen voimakuvio, kappale suorakulmiona: paino G keskipisteestä alas, noste F_noste alapinnasta ylös ja langan "
+            "Oikealla kappaleen voimakuvio, kappale suorakulmiona: paino G keskipisteestä alas, noste F_noste alhaalta ylös alapintaan asti ja langan "
             "jännitysvoima T yläpinnasta ylös; paino on pisin, jännitysvoima keskipitkä ja noste lyhin, ja ylöspäin osoittavat nuolet yhdessä yhtä pitkät kuin paino.")
     tank(f, 20, 90, 190, 230, 170, "fy417-ml-w")
     f.line(115, 40, 115, 160, INK, 2); f.line(95, 40, 135, 40, INK, 3)

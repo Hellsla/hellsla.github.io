@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a223395c3b028495
+CONTENT-HASH: 8322d19395d7dc1b
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- L3-02 (now uncoated, 4,3 %): 0.957^8 = 70.36 %, matches answers.py and the solution; adding the losses (65.6 %) falls outside tolerance.
-- L3-02 solution is followable: transmission per surface, product, then comparison with coated surfaces (90 %, about 20 points).
-- Level 3 still justified; the set still practises coatings elsewhere.
-- Hash unchanged at start and end.
-- Language checked: fi.
+- Delta: 'Taitekertoimen' ja 'yli puolella' kieliopillisesti oikein.
+- Delta only; language checked: fi. Hash unchanged at start and end.

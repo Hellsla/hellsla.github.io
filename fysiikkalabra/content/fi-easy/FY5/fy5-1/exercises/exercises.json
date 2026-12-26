@@ -192,7 +192,7 @@
       "text": "Vesijohdon sulkuventtiilin vipu on $0{,}25\\,\\text{m}$ pitkä, ja venttiili kääntyy vasta $50\\,\\text{Nm}$:n momentilla. Vipua vedetään sen päästä niin, että voima on $60^\\circ$:n kulmassa vivun jatkeeseen nähden. Kuinka suuri voima vähintään tarvitaan?",
       "answer": 235.9,
       "unit": "N",
-      "tolerance": 0.02,
+      "tolerance": 0.025,
       "mistakes": [
         {"value": 200, "feedback": "Voima ei ole suorassa kulmassa varteen nähden. Mieti, mikä osa voimasta kiertää."},
         {"value": 400, "feedback": "Tarkista, mikä voiman osa on suorassa kulmassa vipuun nähden. Piirrä kuva ja merkitse kulma."}

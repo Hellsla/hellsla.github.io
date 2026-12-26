@@ -56,20 +56,20 @@
       "choices": [
         {
           "text": "Lähes kaikki, koska magneettikenttä ulottuu kauas eikä ilma heikennä sitä.",
-          "feedback": "Mallin arvot kumoavat tämän: jännite pieneni arvosta $4{,}40\\,\\text{V}$ arvoon $0{,}869\\,\\text{V}$ eli noin viidesosaan. Ilma ei vaimenna kenttää, mutta kenttäviivat kiertävät lähetinkäämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä, joten vastaanottimen läpi kulkee yhä vähemmän vuota."
+          "feedback": "Mallissa käy toisin: jännite pieneni arvosta $4{,}40\\,\\text{V}$ arvoon $0{,}869\\,\\text{V}$ eli noin viidesosaan. Ilma ei vaimenna kenttää, mutta kenttäviivat kiertävät lähetinkäämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä, joten vastaanottimen läpi kulkee yhä vähemmän vuota."
         },
         {
           "text": "Noin puolet, koska etäisyys kasvaa ja kenttä heikkenee vähitellen.",
-          "feedback": "Mallin arvot kumoavat tämän: puolet jännitteestä oli jäljellä jo noin $9\\,\\text{mm}$:n kohdalla, ja $20\\,\\text{mm}$:ssä jäljellä oli vain $19{,}7\\,\\%$. Vuo vastaanottimen läpi pienenee jyrkästi jo käämin sädettä pienemmillä etäisyyksillä."
+          "feedback": "Mallissa käy toisin: puolet jännitteestä oli jäljellä jo noin $9\\,\\text{mm}$:n kohdalla, ja $20\\,\\text{mm}$:ssä jäljellä oli vain $19{,}7\\,\\%$. Vuo vastaanottimen läpi pienenee jyrkästi jo käämin sädettä pienemmillä etäisyyksillä."
         },
         {
           "text": "Noin viidesosa, koska yhä harvempi kenttäviiva yltää vastaanottimeen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: jännite pieneni arvosta $4{,}40\\,\\text{V}$ arvoon $0{,}869\\,\\text{V}$, eli jäljelle jäi $19{,}7\\,\\%$. Vuo vastaanottimen läpi pienenee jyrkästi, koska lähettimen kenttäviivat kääntyvät takaisin jo lähellä käämiä."
+          "feedback": "Mallissa käy juuri näin: jännite pieneni arvosta $4{,}404\\,\\text{V}$ arvoon $0{,}869\\,\\text{V}$, eli jäljelle jäi $19{,}7\\,\\%$. Vuo vastaanottimen läpi pienenee jyrkästi, koska lähettimen kenttäviivat kääntyvät takaisin jo lähellä käämiä."
         },
         {
           "text": "Ei mitään, koska induktio toimii vain, kun käämit koskettavat toisiaan.",
-          "feedback": "Mallin arvot kumoavat tämän: $20\\,\\text{mm}$:n päässäkin jännite oli $0{,}869\\,\\text{V}$. Induktio ei vaadi kosketusta, vaan muuttuvan vuon. Vuo vain pienenee etäisyyden kasvaessa."
+          "feedback": "Mallissa käy toisin: $20\\,\\text{mm}$:n päässäkin jännite oli $0{,}869\\,\\text{V}$. Induktio ei vaadi kosketusta, vaan muuttuvan vuon. Vuo vain pienenee etäisyyden kasvaessa."
         }
       ]
     },
@@ -87,20 +87,20 @@
       "choices": [
         {
           "text": "Pienellä käämillä, koska se keskittää kentän pienelle alueelle.",
-          "feedback": "Mallin arvot kumoavat tämän: säteen $10\\,\\text{mm}$ käämillä jännite oli vain $0{,}285\\,\\text{V}$. Pienen käämin kenttäviivat kääntyvät takaisin hyvin lähellä käämiä, joten $20\\,\\text{mm}$:n päähän ulottuu vähän vuota."
+          "feedback": "Mallissa käy toisin: säteen $10\\,\\text{mm}$ käämillä jännite oli vain $0{,}285\\,\\text{V}$. Pienen käämin kenttäviivat kääntyvät takaisin hyvin lähellä käämiä, joten $20\\,\\text{mm}$:n päähän ulottuu vähän vuota."
         },
         {
           "text": "Vastaanottimen kokoisella käämillä, koska samankokoiset käämit sopivat parhaiten yhteen.",
-          "feedback": "Lähellä tämä pitää paikkansa: $3\\,\\text{mm}$:n päässä samankokoinen käämi antaa suurimman jännitteen. Mallin arvot $20\\,\\text{mm}$:n etäisyydellä kuitenkin kumoavat sen: säteellä $20\\,\\text{mm}$ jännite oli $0{,}869\\,\\text{V}$ ja säteellä $40\\,\\text{mm}$ $1{,}23\\,\\text{V}$."
+          "feedback": "Lähellä tämä pitää paikkansa: $3\\,\\text{mm}$:n päässä samankokoinen käämi antaa suurimman jännitteen. Etäisyydellä $20\\,\\text{mm}$ mallissa käy kuitenkin toisin: säteellä $20\\,\\text{mm}$ jännite oli $0{,}869\\,\\text{V}$ ja säteellä $40\\,\\text{mm}$ $1{,}23\\,\\text{V}$."
         },
         {
           "text": "Suurella käämillä, koska sen kenttä ulottuu kauemmas.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: säteen $40\\,\\text{mm}$ käämillä jännite oli $1{,}23\\,\\text{V}$, kun $20\\,\\text{mm}$:n käämillä se oli $0{,}869\\,\\text{V}$ ja $10\\,\\text{mm}$:n käämillä $0{,}285\\,\\text{V}$. Suuren käämin kenttäviivat kaartuvat laajemmin ja ulottuvat kauemmas. Kasvu ei kuitenkaan jatku loputtomiin: säteellä $35\\,\\text{mm}$ jännite on $1{,}25\\,\\text{V}$ ja säteellä $40\\,\\text{mm}$ jo hieman pienempi, joten kullakin etäisyydellä on oma paras käämin koko."
+          "feedback": "Mallissa käy juuri näin: säteen $40\\,\\text{mm}$ käämillä jännite oli $1{,}23\\,\\text{V}$, kun $20\\,\\text{mm}$:n käämillä se oli $0{,}869\\,\\text{V}$ ja $10\\,\\text{mm}$:n käämillä $0{,}285\\,\\text{V}$. Suuren käämin kenttäviivat kaartuvat laajemmin ja ulottuvat kauemmas. Kasvu ei kuitenkaan jatku loputtomiin: säteellä $35\\,\\text{mm}$ jännite on $1{,}25\\,\\text{V}$ ja säteellä $40\\,\\text{mm}$ jo hieman pienempi, joten kullakin etäisyydellä on oma paras käämin koko."
         },
         {
           "text": "Kaikilla yhtä suuri, koska kierrokset ja virta ovat samat.",
-          "feedback": "Mallin arvot kumoavat tämän: jännite vaihteli arvosta $0{,}285\\,\\text{V}$ arvoon $1{,}23\\,\\text{V}$. Vuo vastaanottimen läpi riippuu siitä, miten kenttä jakautuu tilaan, ja se riippuu käämin koosta."
+          "feedback": "Mallissa käy toisin: jännite vaihteli arvosta $0{,}285\\,\\text{V}$ arvoon $1{,}23\\,\\text{V}$. Vuo vastaanottimen läpi riippuu siitä, miten kenttä jakautuu tilaan, ja se riippuu käämin koosta."
         }
       ]
     },
@@ -220,7 +220,7 @@
         "hints": [
           "Etsi taulukosta jännitteen huippuarvot etäisyyksillä $3\\,\\text{mm}$ ja $20\\,\\text{mm}$.",
           "Osuus on $e_0(20\\,\\text{mm}) : e_0(3\\,\\text{mm})$ kerrottuna sadalla.",
-          "$0{,}869\\,\\text{V} : 4{,}40\\,\\text{V}$ ja tulos prosentteina."
+          "$0{,}869\\,\\text{V} : 4{,}404\\,\\text{V}$ ja tulos prosentteina."
         ],
         "mistakes": [
           {
@@ -232,7 +232,7 @@
             "feedback": "Jaoit väärin päin. Jäljellä oleva osuus on pienempi kuin $100\\,\\%$: jaa $20\\,\\text{mm}$:n jännite $3\\,\\text{mm}$:n jännitteellä."
           }
         ],
-        "solution": "**Annettu:** simulaation lukemat lähetinkäämin säteellä $R_1 = 20\\,\\text{mm}$: $e_0 = 4{,}404\\,\\text{V}$ etäisyydellä $3\\,\\text{mm}$ ja $e_0 = 0{,}8692\\,\\text{V}$ etäisyydellä $20\\,\\text{mm}$\n\n**Kysytty:** jäljellä oleva osuus jännitteestä prosentteina\n\n**Periaate:** Lähetinkäämin virta pysyy samana, joten jännitteiden suhde kertoo, kuinka paljon vuo vastaanottimen läpi on pienentynyt. Jännite on verrannollinen vuohon, koska $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ ja $N_2$ ja $f$ pysyvät samoina.\n\n**Kaava:** osuus $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: kumpikin jännite on voltteina, ja yksikkö supistuu.\n\n**Sijoitus:** osuus $= \\dfrac{0{,}8692\\,\\text{V}}{4{,}404\\,\\text{V}} \\cdot 100\\,\\% = 19{,}74\\,\\%$\n\n**Vastaus:** noin $19{,}7\\,\\%$ eli noin viidesosa, kolmella merkitsevällä numerolla kuten lukemat.\n\n**Järkevyys:** Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\\,\\text{mm}$:n päässä kuusi kenttäviivaa ja $20\\,\\text{mm}$:n päässä vain yksi, mikä sopii noin viidesosaan."
+        "solution": "**Annettu:** simulaation lukemat lähetinkäämin säteellä $R_1 = 20\\,\\text{mm}$: $e_0 = 4{,}404\\,\\text{V}$ etäisyydellä $3\\,\\text{mm}$ ja $e_0 = 0{,}869\\,\\text{V}$ etäisyydellä $20\\,\\text{mm}$\n\n**Kysytty:** jäljellä oleva osuus jännitteestä prosentteina\n\n**Periaate:** Lähetinkäämin virta pysyy samana, joten jännitteiden suhde kertoo, kuinka paljon vuo vastaanottimen läpi on pienentynyt. Jännite on verrannollinen vuohon, koska $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ ja $N_2$ ja $f$ pysyvät samoina.\n\n**Kaava:** osuus $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Muunnokset:** Ei tarvita: kumpikin jännite on voltteina, ja yksikkö supistuu.\n\n**Sijoitus:** osuus $= \\dfrac{0{,}869\\,\\text{V}}{4{,}404\\,\\text{V}} \\cdot 100\\,\\% = 19{,}73\\,\\%$\n\n**Vastaus:** noin $19{,}7\\,\\%$ eli noin viidesosa, kolmella merkitsevällä numerolla kuten lukemat.\n\n**Järkevyys:** Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\\,\\text{mm}$:n päässä kuusi kenttäviivaa ja $20\\,\\text{mm}$:n päässä vain yksi, mikä sopii noin viidesosaan."
       }
     },
     {
@@ -270,22 +270,35 @@
       "min": 3
     },
     {
+      "id": "johtopaatos-koko",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Johtopäätös: lähetinkäämin koko",
+      "after": [
+        "koe-2"
+      ],
+      "prompt": "Kirjoita kokeen 2 taulukon perusteella: miten lähetinkäämin koko vaikuttaa vastaanotinkäämin jännitteeseen $20\\,\\text{mm}$:n päässä? Selitä kenttäviivojen avulla, miksi. Päättele lopuksi, millainen käämien välin on oltava käämien kokoon verrattuna, jotta lataus toimii hyvin.",
+      "model": "$20\\,\\text{mm}$:n päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin $35\\,\\text{mm}$:iin asti ja pieneni sitten hieman: säteellä $10\\,\\text{mm}$ $0{,}285\\,\\text{V}$, $20\\,\\text{mm}$ $0{,}869\\,\\text{V}$, $30\\,\\text{mm}$ $1{,}21\\,\\text{V}$, $35\\,\\text{mm}$ $1{,}25\\,\\text{V}$ ja $40\\,\\text{mm}$ $1{,}23\\,\\text{V}$. Suuren käämin kenttäviivat ulottuvat kauemmas, mutta hyvin suuren käämin kenttä on keskeltä heikompi, joten kullakin etäisyydellä on paras käämin koko. Langaton lataus toimii siis hyvin vain, kun käämien väli on pieni verrattuna käämien kokoon. Arvot ovat mallin laskemia.",
+      "criteria": [
+        "Kerroin, että 20 millimetrin päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin 35 millimetriin asti ja pieneni sitten hieman.",
+        "Selitin, että suuren käämin kenttäviivat ulottuvat kauemmas, mutta hyvin suuren käämin kenttä on keskeltä heikompi.",
+        "Totesin, että käämien välin on oltava pieni verrattuna käämien kokoon."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "core": true,
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: mikä rajoittaa langatonta latausta",
       "after": [
-        "koe-1",
-        "koe-2"
+        "koe-1"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten vastaanotinkäämin jännite muuttuu, kun etäisyys kasvaa, ja miten lähetinkäämin koko vaikuttaa siihen $20\\,\\text{mm}$:n päässä? Selitä kenttäviivojen avulla, miksi.",
-      "model": "Kun lähetinkäämin säde oli $20\\,\\text{mm}$, jännite pieneni etäisyyden kasvaessa jyrkästi: $3\\,\\text{mm}$:n päässä se oli $4{,}40\\,\\text{V}$, $10\\,\\text{mm}$:n päässä $1{,}96\\,\\text{V}$, $20\\,\\text{mm}$:n päässä $0{,}869\\,\\text{V}$ ja $30\\,\\text{mm}$:n päässä $0{,}445\\,\\text{V}$. Lähettimen kenttäviivat kiertävät käämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä, joten kauempana yhä harvempi viiva kulkee vastaanottimen läpi ja vuo pienenee. $20\\,\\text{mm}$:n päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin $35\\,\\text{mm}$:iin asti ja pieneni sitten hieman: säteellä $10\\,\\text{mm}$ $0{,}285\\,\\text{V}$, $20\\,\\text{mm}$ $0{,}869\\,\\text{V}$, $30\\,\\text{mm}$ $1{,}21\\,\\text{V}$, $35\\,\\text{mm}$ $1{,}25\\,\\text{V}$ ja $40\\,\\text{mm}$ $1{,}23\\,\\text{V}$. Suuren käämin kenttäviivat ulottuvat kauemmas, mutta hyvin suuren käämin kenttä on keskeltä heikompi, joten kullakin etäisyydellä on paras käämin koko. Langaton lataus toimii siis hyvin vain, kun käämien väli on pieni verrattuna käämien kokoon. Arvot ovat mallin laskemia.",
+      "prompt": "Kirjoita kokeen 1 taulukon perusteella: miten vastaanotinkäämin jännite muuttuu, kun etäisyys kasvaa? Selitä kenttäviivojen avulla, miksi.",
+      "model": "Kun lähetinkäämin säde oli $20\\,\\text{mm}$, jännite pieneni etäisyyden kasvaessa jyrkästi: $3\\,\\text{mm}$:n päässä se oli $4{,}40\\,\\text{V}$, $10\\,\\text{mm}$:n päässä $1{,}96\\,\\text{V}$, $20\\,\\text{mm}$:n päässä $0{,}869\\,\\text{V}$ ja $30\\,\\text{mm}$:n päässä $0{,}445\\,\\text{V}$. Lähettimen kenttäviivat kiertävät käämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä, joten kauempana yhä harvempi viiva kulkee vastaanottimen läpi ja vuo pienenee. Arvot ovat mallin laskemia.",
       "criteria": [
         "Kerroin, että jännite pieneni etäisyyden kasvaessa jyrkästi, ja käytin taulukon arvoja.",
-        "Selitin, että yhä harvempi kenttäviiva ja siis yhä pienempi vuo kulkee vastaanottimen läpi.",
-        "Kerroin, että 20 millimetrin päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin 35 millimetriin asti ja pieneni sitten hieman.",
-        "Totesin, että käämien välin on oltava pieni verrattuna käämien kokoon."
+        "Selitin, että yhä harvempi kenttäviiva ja siis yhä pienempi vuo kulkee vastaanottimen läpi."
       ]
     },
     {

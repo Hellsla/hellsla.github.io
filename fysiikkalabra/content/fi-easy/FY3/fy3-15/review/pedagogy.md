@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 99b30cf17da74042
+CONTENT-HASH: 204ba07344be2e51
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-15/lesson.md:208 — "enintään heikoimman vaiheen hyötysuhde ... se on sitä pienempi" on selkotekstissä tiivis — "Se on enintään yhtä suuri kuin heikoimman vaiheen hyötysuhde. Todellisessa laitoksessa se on vielä pienempi."
 
 ## Checked
-- Delta: kolmas tavoite vastaa yhteistuotantotehtäviä (sähköteho ja kokonaishyötysuhde).
-- Mallivastaus kertoo nyt selvemmin, milloin yhteistuotanto kannattaa; arviointikriteerit sopivat edelleen.
+- batch delta review: tiivistelmän väite on sopusoinnussa teorian ja Pysähdy-tehtävän kanssa; kuvat 390/1280 px luettavia, osat on nimetty eikä väri ole ainoa vihje.

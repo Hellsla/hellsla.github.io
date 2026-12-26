@@ -62,17 +62,17 @@
       "kind": [
         "concept"
       ],
-      "answer": "Elektroneja irtoaa enemmän, mutta niiden suurin liike-energia pysyy samana, koska yhden fotonin energia ei muutu.",
+      "answer": "Elektroneja irtoaa sekunnissa enemmän, mutta niiden suurin liike-energia pysyy samana, koska yhden fotonin energia ei muutu.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Elektroneja irtoaa enemmän, mutta niiden suurin liike-energia pysyy samana, koska yhden fotonin energia ei muutu.",
+          "text": "Elektroneja irtoaa sekunnissa enemmän, mutta niiden suurin liike-energia pysyy samana, koska yhden fotonin energia ei muutu.",
           "correct": true,
           "feedback": "Oikein. Kirkkaampi valo tuo pinnalle enemmän fotoneja sekunnissa. Jokainen fotoni voi irrottaa yhden elektronin, joten elektroneja irtoaa enemmän. Yhden fotonin energia $hf$ riippuu vain taajuudesta. Siksi suurin liike-energia $E_\\text{k,max} = hf - W$ ei muutu."
         },
         {
-          "text": "Elektroneja irtoaa enemmän ja niiden suurin liike-energia kasvaa, koska elektroni saa energiaa kaikista valon fotoneista.",
+          "text": "Elektroneja irtoaa sekunnissa enemmän ja niiden suurin liike-energia kasvaa, koska elektroni saa energiaa kaikista valon fotoneista.",
           "feedback": "Tämä on aaltomallin virhe. Yksi elektroni ottaa vastaan yhden fotonin kerrallaan. Se ei kerää energiaa muista fotoneista. Valon määrä ei siis kasvata sen liike-energiaa. Suurin liike-energia kasvaa vain, jos taajuus kasvaa."
         },
         {

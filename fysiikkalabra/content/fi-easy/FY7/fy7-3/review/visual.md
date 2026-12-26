@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b622f66e9a74d4cf
+CONTENT-HASH: 4380af0a82253315
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] fig-14…17 (opt-wire) — needles drawn as rectangle plus triangle, unlike the diamond needles of the theory figure and fy7-1; use one needle shape.
-- [Minor] example step 3 — the second row is a bare B / B_Earth with nothing it equals; acceptable after its lead sentence, a named ratio would be clearer.
-- [Minor] fig-2…5 — the axis title has a tinted box, visible on the white figure; drop the background.
+- [Minor] inquiry.json example task — "Ryhmä määritti sen mittaamalla. Ryhmä mittasi …" repeats the subject — "Ryhmä määritti sen näin: se mittasi …"
 
 ## Checked
-batch delta review: fig-2…6, fig-14…17-390; stage-ennusta-390, stage-tarkista-390, example-390, stage-selita-390-3…5 (en, fi-easy: -4, -5), sim-390 (fi, en); open-ennusta/tarkista-1280 (fi). Slope symbol k consistent, needle directions match texts, nothing clipped.
+- batch delta review: figure and row captures, sim-390, Tutki 390 (new open task, example text), and the packet diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

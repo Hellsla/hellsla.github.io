@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6f83d23076d5edf0
+CONTENT-HASH: f531cf0cba2e0cc8
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json sim lead — "a snapshot with measuring posts and the energies of the car" can read as both being in the snapshot — "a snapshot with measuring posts, and the car's energies as bars on the same scale."
-- [Minor] lesson.md, Common misconception — carried over, not re-checked: three mistakes in one long paragraph — split it.
+- [Minor] sim.js (run with a resistive force) — the dashed $h_2$ line is now ink like the $h_1$ line and has no label, so only its height tells them apart — label it $h_2$.
+- [Minor] inquiry.json conclusion prompt — "what the mechanical energy turns into" reads as all of it — "what the lost mechanical energy turns into".
+- [Minor] theory, formula heading — renders as "the work–energy principle" with a lower-case start — capitalise the rendered heading.
 
 ## Checked
-- Delta: commit bf6e2e4f03 text changes for this lesson and language.
-- fy4-8-stage-tutki-390-1: new simulation lead; no left/right wording remains (previous finding resolved), layout intact, nothing clipped.
+- batch delta review: sim-390, sim-t25/50/100-390, sim-t50-1280; own 390 px runs with 200 N on both tracks; fig-1–4-390; fig-row-1280; theory-1280-1/2; stage-selita-390-1–3; stage-tutki-390-3; stage-tarkista-390-1/2.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

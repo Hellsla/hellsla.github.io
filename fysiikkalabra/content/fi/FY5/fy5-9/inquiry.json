@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "Jaksonaika kasvaa, koska kappaleen on kuljettava pidempi matka.",
-          "feedback": "Mallin arvot kumoavat tämän: jaksonaika on $0{,}993\\,\\text{s}$ sekä $5\\,\\text{cm}$:n että $10\\,\\text{cm}$:n amplitudilla. Matka kyllä kaksinkertaistuu, mutta niin kasvaa myös suurin nopeus, $0{,}316\\,\\text{m/s}$:sta $0{,}632\\,\\text{m/s}$:iin, koska jousi vetää kauempana kaksinkertaisella voimalla."
+          "feedback": "Mallissa käy toisin: jaksonaika on $0{,}993\\,\\text{s}$ sekä $5\\,\\text{cm}$:n että $10\\,\\text{cm}$:n amplitudilla. Matka kyllä kaksinkertaistuu, mutta niin kasvaa myös suurin nopeus, $0{,}316\\,\\text{m/s}$:sta $0{,}632\\,\\text{m/s}$:iin, koska jousi vetää kauempana kaksinkertaisella voimalla."
         },
         {
           "text": "Jaksonaika lyhenee, koska jousen voima on suurempi.",
-          "feedback": "Mallin arvot kumoavat tämän: jaksonaika pysyy $0{,}993\\,\\text{s}$:ssa. Suurempi voima antaa suuremman nopeuden, mutta kappaleen on myös kuljettava kaksinkertainen matka, ja nämä kumoavat toisensa täsmälleen."
+          "feedback": "Mallissa käy toisin: jaksonaika pysyy $0{,}993\\,\\text{s}$:ssa. Suurempi voima antaa suuremman nopeuden, mutta kappaleen on myös kuljettava kaksinkertainen matka, ja nämä kumoavat toisensa täsmälleen."
         },
         {
           "text": "Jaksonaika pysyy samana.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: jaksonaika on $0{,}993\\,\\text{s}$ kummallakin amplitudilla. Kaksinkertaisella amplitudilla jousi vetää jokaisessa vastaavassa kohdassa kaksinkertaisella voimalla, ja suurin nopeus kaksinkertaistuu $0{,}632\\,\\text{m/s}$:iin. Pidempi matka kuljetaan suuremmalla nopeudella samassa ajassa."
+          "feedback": "Mallissa käy juuri näin: jaksonaika on $0{,}993\\,\\text{s}$ kummallakin amplitudilla. Kaksinkertaisella amplitudilla jousi vetää jokaisessa vastaavassa kohdassa kaksinkertaisella voimalla, ja suurin nopeus kaksinkertaistuu $0{,}632\\,\\text{m/s}$:iin. Pidempi matka kuljetaan suuremmalla nopeudella samassa ajassa."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "Jaksonaika lyhenee, koska raskaampaan kuulaan vaikuttaa suurempi paino, joka vetää sen nopeammin alas.",
-          "feedback": "Mallin arvot kumoavat tämän: jaksonaika on $2{,}010\\,\\text{s}$ kaikilla massoilla. Raskaampaan kuulaan vaikuttaa suurempi voima, mutta sitä on yhtä paljon vaikeampi kiihdyttää, joten kiihtyvyys $a = \\tfrac{F}{m}$ on sama, kuten vapaassa pudotuksessa."
+          "feedback": "Mallissa käy toisin: jaksonaika on $2{,}010\\,\\text{s}$ kaikilla massoilla. Raskaampaan kuulaan vaikuttaa suurempi voima, mutta sitä on yhtä paljon vaikeampi kiihdyttää, joten kiihtyvyys $a = \\tfrac{F}{m}$ on sama, kuten vapaassa pudotuksessa."
         },
         {
           "text": "Jaksonaika kasvaa, koska raskas kuula on hidas liikkeelle ja pysähtymään.",
-          "feedback": "Mallin arvot kumoavat tämän: jaksonaika pysyy $2{,}010\\,\\text{s}$:ssa. Suurempi hitaus on totta, mutta myös palauttava voima, painon radan suuntainen komponentti, kasvaa massan mukana. Kun molemmat kymmenkertaistuvat, kiihtyvyys ei muutu."
+          "feedback": "Mallissa käy toisin: jaksonaika pysyy $2{,}010\\,\\text{s}$:ssa. Suurempi hitaus on totta, mutta myös palauttava voima, painon radan suuntainen komponentti, kasvaa massan mukana. Kun molemmat kymmenkertaistuvat, kiihtyvyys ei muutu."
         },
         {
           "text": "Jaksonaika pysyy samana.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: jaksonaika on $2{,}010\\,\\text{s}$ sekä $0{,}10\\,\\text{kg}$:n että $1{,}0\\,\\text{kg}$:n kuulalla. Paino ja hitaus kasvavat samassa suhteessa, joten kiihtyvyys ja koko liike pysyvät samoina. Vain energia kymmenkertaistuu."
+          "feedback": "Mallissa käy juuri näin: jaksonaika on $2{,}010\\,\\text{s}$ sekä $0{,}10\\,\\text{kg}$:n että $1{,}0\\,\\text{kg}$:n kuulalla. Paino ja hitaus kasvavat samassa suhteessa, joten kiihtyvyys ja koko liike pysyvät samoina. Vain energia kymmenkertaistuu."
         }
       ]
     },
@@ -382,6 +382,21 @@
       }
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Suunnittele oma koe",
+      "prompt": "Tutki, mistä jousivärähtelijän jaksonaika riippuu. Valitse itse yksi suure, jota muutat, ja kirjoita ensin ennusteesi. Päätä, mitkä suureet pidät samoina ja mitkä kolme arvoa kokeilet. Kirjaa jaksonajat taulukkoon. Vastaako tulos ennustettasi, ja miten tarkistaisit tuloksen oikealla jousella?",
+      "model": "Ennustan, että jäykempi jousi vetää kappaletta voimakkaammin, joten jaksonaika lyhenee. Pidän samoina massan ($0{,}50\\,\\text{kg}$) ja amplitudin ($0{,}10\\,\\text{m}$).\n\n| $k$ | $20\\,\\text{N/m}$ | $40\\,\\text{N/m}$ | $80\\,\\text{N/m}$ |\n|---|---|---|---|\n| $T$ | $0{,}993\\,\\text{s}$ | $0{,}702\\,\\text{s}$ | $0{,}497\\,\\text{s}$ |\n\nJaksonaika lyhenee, kun jousivakio kasvaa. Se ei kuitenkaan ole kääntäen verrannollinen jousivakioon: kun $k$ nelinkertaistuu, $T$ puolittuu ($0{,}993\\,\\text{s} : 0{,}497\\,\\text{s} \\approx 2{,}0$). Tulos sopii kaavaan $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$.\n\nLuvut ovat mallin arvoja, eivät mittauksia. Oikealla jousella mittaisin kymmenen jakson ajan ja jakaisin sen kymmenellä, jotta käynnistyksen ja pysäytyksen virhe jakautuu kymmenelle jaksolle. Toistaisin mittauksen kolmella jousella, joiden jousivakiot olen määrittänyt punnuksilla. Kitka ja jousen oma massa voivat muuttaa tulosta, koska malli ei ota niitä huomioon.",
+      "criteria": [
+        "Vastaus sisältää ennusteen, yhden muutettavan suureen ja ne suureet, jotka pidetään samoina.",
+        "Vastauksessa on jaksonajat kolmella eri arvolla.",
+        "Vastaus vertaa tulosta ennusteeseen ja kertoo, miten jaksonaika riippuu valitusta suureesta.",
+        "Vastaus ehdottaa, miten tuloksen voisi tarkistaa oikealla jousella."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -392,7 +407,7 @@
         "koe-3",
         "koe-4"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: mitkä suureet muuttivat jousen ja kappaleen jaksonaikaa ja mitkä eivät? Entä heilurin? Kuinka moninkertaiseksi jaksonaika muuttui, kun massa tai pituus nelinkertaistui? Miksi massa vaikuttaa jousella mutta ei heilurilla?",
+      "prompt": "Kirjoita taulukoidesi perusteella: mitkä suureet muuttivat jousen ja kappaleen jaksonaikaa ja mitkä eivät? Entä heilurin? Kuinka moninkertaiseksi jaksonaika muuttui, kun massa tai pituus nelinkertaistui? Miksi massa vaikuttaa jousella mutta ei heilurilla? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia, ja yksi mallin oletus.",
       "model": "Jousen ja kappaleen jaksonaika pysyi $0{,}993\\,\\text{s}$:ssa, kun amplitudi kasvoi $0{,}05\\,\\text{m}$:stä $0{,}10\\,\\text{m}$:iin; suurin nopeus kaksinkertaistui ja energia nelinkertaistui. Kun massa nelinkertaistui $0{,}50\\,\\text{kg}$:sta $2{,}00\\,\\text{kg}$:aan, jaksonaika kaksinkertaistui $1{,}99\\,\\text{s}$:iin. Heilurin jaksonaika oli $2{,}01\\,\\text{s}$ kaikilla massoilla, mutta kun pituus nelinkertaistui $0{,}25\\,\\text{m}$:stä $1{,}00\\,\\text{m}$:iin, jaksonaika kaksinkertaistui $1{,}00\\,\\text{s}$:sta $2{,}01\\,\\text{s}$:iin. Jaksonaika on siis verrannollinen massan tai pituuden neliöjuureen. Jousella massa vaikuttaa, koska jousen voima ei kasva massan mukana; heilurilla palauttava voima on osa painoa ja kasvaa massan mukana. Arvot ovat mallin laskemia, ilman kitkaa ja ilmanvastusta.",
       "criteria": [
         "Totesin luvuin, että amplitudi ei muuttanut jousen jaksonaikaa eikä massa heilurin jaksonaikaa.",
@@ -522,7 +537,7 @@
           "feedback": "Jaksonaika on kaavan nimittäjässä toisessa potenssissa: $g = \\tfrac{4\\pi^2 l}{T^2}$."
         }
       ],
-      "solution": "**Annettu:** heilurin pituus $l = 1{,}000\\,\\text{m}$, jaksonaika $T = (2{,}004 \\pm 0{,}02)\\,\\text{s}$, pienet heilahdukset\n\n**Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Pienillä heilahduksilla heilurin jaksonaika riippuu vain pituudesta ja putoamiskiihtyvyydestä, joten kun pituus ja jaksonaika on mitattu, putoamiskiihtyvyys voidaan ratkaista. Lähtökulma noin $5^\\circ$ on niin pieni, että pienen kulman kaavan virhe on alle $0{,}1\\,\\%$.\n\n**Kaava:** $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, josta $T^2 = \\dfrac{4\\pi^2 l}{g}$ ja $g = \\dfrac{4\\pi^2 l}{T^2}$\n\n**Muunnokset:** Pituus on metreinä ja aika sekunteina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $g = \\dfrac{4\\pi^2 \\cdot 1{,}000\\,\\text{m}}{(2{,}004\\,\\text{s})^2} = \\dfrac{39{,}48\\,\\text{m}}{4{,}016\\,\\text{s}^2} = 9{,}830\\,\\text{m/s}^2$\n\n**Vastaus:** $g \\approx 9{,}8\\,\\text{m/s}^2$. Jaksonajan epävarmuus on noin $1\\,\\%$, ja koska $T$ on kaavassa toisessa potenssissa, $g$:n epävarmuus on noin $2\\,\\%$: arvoilla $T = 2{,}024\\,\\text{s}$ ja $T = 1{,}984\\,\\text{s}$ saadaan $9{,}64\\,\\text{m/s}^2$ ja $10{,}03\\,\\text{m/s}^2$. Tulos ilmoitetaan siksi kahdella merkitsevällä numerolla, $g = (9{,}8 \\pm 0{,}2)\\,\\text{m/s}^2$.\n\n**Järkevyys:** Taulukkoarvo $9{,}81\\,\\text{m/s}^2$ on epävarmuusvälin sisällä. Tarkemman tuloksen saa, kun jaksonaika mitataan usealla pituudella ja putoamiskiihtyvyys määritetään $(l, T^2)$-kuvaajan kulmakertoimesta; sen tekee tutkimus *Putoamiskiihtyvyyden määrittäminen heilurin avulla*."
+      "solution": "**Annettu:** heilurin pituus $l = 1{,}000\\,\\text{m}$, jaksonaika $T = 2{,}004\\,\\text{s}$ (epävarmuus $0{,}02\\,\\text{s}$), pienet heilahdukset\n\n**Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Pienillä heilahduksilla heilurin jaksonaika riippuu vain pituudesta ja putoamiskiihtyvyydestä, joten kun pituus ja jaksonaika on mitattu, putoamiskiihtyvyys voidaan ratkaista. Lähtökulma noin $5^\\circ$ on niin pieni, että pienen kulman kaavan virhe on alle $0{,}1\\,\\%$.\n\n**Kaava:** $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, josta $T^2 = \\dfrac{4\\pi^2 l}{g}$ ja $g = \\dfrac{4\\pi^2 l}{T^2}$\n\n**Muunnokset:** Pituus on metreinä ja aika sekunteina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $g = \\dfrac{4\\pi^2 \\cdot 1{,}000\\,\\text{m}}{(2{,}004\\,\\text{s})^2} = \\dfrac{39{,}48\\,\\text{m}}{4{,}016\\,\\text{s}^2} = 9{,}830\\,\\text{m/s}^2$\n\n**Vastaus:** $g \\approx 9{,}8\\,\\text{m/s}^2$. Jaksonajan epävarmuus on noin $1\\,\\%$, ja koska $T$ on kaavassa toisessa potenssissa, $g$:n epävarmuus on noin $2\\,\\%$: arvoilla $T = 2{,}024\\,\\text{s}$ ja $T = 1{,}984\\,\\text{s}$ saadaan $9{,}64\\,\\text{m/s}^2$ ja $10{,}03\\,\\text{m/s}^2$. Tulos ilmoitetaan siksi kahdella merkitsevällä numerolla, $g = (9{,}8 \\pm 0{,}2)\\,\\text{m/s}^2$.\n\n**Järkevyys:** Taulukkoarvo $9{,}81\\,\\text{m/s}^2$ on epävarmuusvälin sisällä. Tarkemman tuloksen saa, kun jaksonaika mitataan usealla pituudella ja putoamiskiihtyvyys määritetään $(l, T^2)$-kuvaajan kulmakertoimesta; sen tekee tutkimus *Putoamiskiihtyvyyden määrittäminen heilurin avulla*."
     },
     {
       "id": "virhe",

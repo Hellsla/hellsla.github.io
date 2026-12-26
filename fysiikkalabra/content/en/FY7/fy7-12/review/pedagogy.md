@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 10259aa019fc15a3
+CONTENT-HASH: f34e7ba52c947e63
 
 ## Blocking
-(none)
+
+None.
 
 ## Polish
-(none)
+
+- content/en/FY7/fy7-12/lesson.md:156 — "group velocity" is a term the student has not met and is not needed — "the speed of a real pulse is only approximately c : n".
 
 ## Checked
-- Delta only: prediction 1 feedback states the refraction rule for this case (air into glass).
-- "Steeper light also meets the wall more steeply, that is at a smaller angle of incidence" agrees with the geometry and the sentence before it.
-- Conversion feedback now covers both unit slips and names the needed conversion.
-- "The smaller the ratio n2 : n1, the smaller the critical angle" is correct and consistent with the graph (air outside, rising n1).
-- Hash 10259aa019fc15a3 at start and end.
+
+batch delta review: "In the model ..." feedback openings are clear; the added limitation sentence follows the travel-time formula; captures read well.

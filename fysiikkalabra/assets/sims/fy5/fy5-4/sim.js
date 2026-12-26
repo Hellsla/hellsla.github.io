@@ -83,7 +83,8 @@ new p5((p) => {
     lR.html(__('sade', { r: tx(M.r, 0) }));
     const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     const tila = mode !== 'rata' ? __('liukuu') : M.pito ? __('pitaa') : __('eipida');
-    readout.html(__('lukemat', { an: tx(M.an, 2), Ft: tx(M.Ft / 1000, 2), Fm: tx(M.Fmax / 1000, 2), F: tx(M.Fmu / 1000, 2), tila: tila }));
+    // grip fails: v²/r is what the track would need, not the car's acceleration, and the readout says so (B 1041)
+    readout.html(__(M.pito ? 'lukemat' : 'lukemat_eipida', { an: tx(M.an, 2), Ft: tx(M.Ft / 1000, 2), Fm: tx(M.Fmax / 1000, 2), F: tx(M.Fmu / 1000, 2), tila: tila }));
     window.simState = state(M, null);
     U = narrow ? 0.9 * k : Math.max(1, k * 0.8);
     const fh = Math.round((narrow ? 15 : 13) * k);
@@ -266,7 +267,7 @@ new p5((p) => {
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
-    p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === ORANGE ? [168, 67, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #a84300, 4,5:1 on this background (B 1037)
     labels.push({ s, x0, y0: OY + y - 0.75 * size, x1: x0 + w, y1: OY + y + 0.25 * size });
   }
   function grect(x, y, w, h, stops, r = 4) {

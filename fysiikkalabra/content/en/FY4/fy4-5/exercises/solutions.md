@@ -466,7 +466,7 @@ Diagram B has an extra force $\overline{F}_\text{k}$, which is the reaction forc
 **Find:** the magnitude $a$ of the acceleration of the block in $\text{m/s}^2$
 **Principle:** The vector sum of the forces on the block, the net force, determines the acceleration by Newton's second law. Vertically the weight and the normal force from the ice cancel, so only the horizontal forces in the figure matter.
 **Reading the graph:** Each arrow starts at a corner of the block and ends at a grid crossing, so the components are read as numbers of squares. $\overline{F}_1$ goes $5$ squares right and $6$ squares up, $\overline{F}_2$ goes $2$ squares left and $2$ squares down. One square is $2.0\,\text{N}$.
-**Free-body diagram:** The block as a rectangle seen from above, $x$ to the right and $y$ up. The forces $\overline{F}_1$ and $\overline{F}_2$ start at the corners of the block as in the figure.
+**Free-body diagram:** The block as a rectangle seen from above, $x$ to the right and $y$ up. The forces $\overline{F}_1$ and $\overline{F}_2$ are drawn in the same directions and in the same ratio of lengths as in the figure of the task.
 ```voimakuvio
 F_1 15,62 50,19
 F_2 5,657 225

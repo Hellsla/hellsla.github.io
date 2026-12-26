@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f49d1418442af469
+CONTENT-HASH: 11668faeda99d164
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- [Minor] for science: solutions.md fy3-11-L3-05 uses W first for the work done on the air (W = −W_g or −W_k) and then for the cycle's net work — name the net work with its own subscript.
 
 ## Checked
-- Delta: fy3-11-L2-05 Periaate now names the fuel power P₁.
-- Captures (current for this hash): open-exercises-L2-1280-5; montage of level 2 and 3 captures.
-- P₁ renders as a subscript and matches the Kaava and Sijoitus blocks; layout intact.
-- No 390 px capture of open solutions.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L1-01, L1-02, L1-04, L3-05 cards (formula rows, W subscript); L1-06, L2-03 changed blocks.
+- Exercise figures at 390 px: L1-04, L2-09 (p,V) graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

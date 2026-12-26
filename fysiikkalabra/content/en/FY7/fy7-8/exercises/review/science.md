@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9ffd95ec4d8a2e1f
+CONTENT-HASH: aea6f94148302637
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:257 (L2-09, reasonableness) — with the line of L3-04 (0.040 Ω per kilometre of line) 4.0 Ω is a line of 100 km, not hundreds — "A resistance of a few ohms suits a power line hundreds of kilometres long." → "A resistance of a few ohms suits a power line about a hundred kilometres long."
+None.
 
 ## Checked
-- L2-09 recomputed: P_h = 0.020 · 200 MW = 4.0 MW, I = 1000 A, R = 4.0 Ω; it agrees with answers.py, the key and the solution. At 100 kV the share is 8.0 %, as the check says.
-- Figure loss-graph-curve drawn and looked at: the curve is 4.0 Ω · P/U², so it passes (200 kV; 2.0 %) and (100 kV; 8.0 %), both grid points; the description says the same and neither gives R.
-- L3-05: P₀ = 0.6 kW, a = 1.3/6400 = 2.03 · 10⁻⁴ kW⁻¹, P_out = 54.35 kW. The reason for the row is right: a loss read to ±0.1 kW has the smallest relative error where the loss is largest.
-- L3-05: rows 20, 40 and 60 kW give 49.0, 56.6 and 55.5 kW. Tolerance 0.1 accepts 48.9–59.8 kW, so every defensible row passes, and 60 kW read straight from the table does not.
-- "of the same order of magnitude as the losses of the transmission grid" (L3-04) is right.
-- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
-- Delta review of the diff and the solutions it touches. Hash 9ffd95ec4d8a2e1f at the start and the end.
+- Delta review: only the reworded Answer line of L2-10 (solutions.md:310) and the solution and task around it; the rest was not judged again.
+- Currents recomputed from the task: 200 MW : (√3 · 110 kV) = 1049.7 A and 200 MW : (√3 · 400 kV) = 288.7 A, shown as 1050 A and 289 A.
+- Power losses with P_h = 3RI², R = 4.0 Ω per conductor: 13.22 MW and 1.000 MW, shown as 13 MW (13.2 MW) and 1.0 MW.
+- The answer now leads with the quantity the box asks for (110 kV, MW); it agrees with exercises.json (13.2231 MW), and the rounded 13 MW stays inside the 2 % tolerance.
+- "This is the power loss at the line voltage 110 kV" refers to the right value; parts c) and d) and the reasonableness check say the same.
+- Two significant figures follow from the resistance 4.0 Ω.

@@ -2,7 +2,7 @@
   "title": "Säteilyannos ja säteily\u00adturvallisuus Suomessa",
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 13", "fig": "kalvo/title",
-     "keys": ["**Absorboitunut annos** grayna", "**Efektiivinen annos** sievertteinä", "Suojautuminen: **aika, etäisyys ja suoja**"],
+     "keys": ["**Absorboitunut annos** grayna", "**Efektiivinen annos** sieverteinä", "Suojautuminen: **aika, etäisyys ja suoja**"],
      "notes": "Alun kysymys: miksi ydinvoimalaitokset antavat suomalaiselle vain häviävän pienen osan hänen säteilyannoksestaan, ja mistä loput tulevat?"},
 
     {"type": "ennusta", "id": "ennuste-lahde", "title": "Mistä suurin osa suomalaisen säteilyannoksesta tulee?",

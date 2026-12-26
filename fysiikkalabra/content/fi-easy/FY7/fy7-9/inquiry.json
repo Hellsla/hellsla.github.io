@@ -59,12 +59,12 @@
           "text": "Huipun aallonpituus puolittuu.",
           "figure": "fy7-9/opt-peak-half",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $3000\\,\\text{K}$:ssa huippu on $966\\,\\text{nm}$:n ja $6000\\,\\text{K}$:ssa $483\\,\\text{nm}$:n kohdalla. Kun absoluuttinen lämpötila kaksinkertaistuu, huipun aallonpituus puolittuu. Tulo $\\lambda_\\text{max} T$ pysyy siis samana."
+          "feedback": "Mallissa käy juuri näin: $3000\\,\\text{K}$:ssa huippu on $966\\,\\text{nm}$:n ja $6000\\,\\text{K}$:ssa $483\\,\\text{nm}$:n kohdalla. Kun absoluuttinen lämpötila kaksinkertaistuu, huipun aallonpituus puolittuu. Tulo $\\lambda_\\text{max} T$ pysyy siis samana."
         },
         {
           "text": "Huipun aallonpituus kaksinkertaistuu.",
           "figure": "fy7-9/opt-peak-double",
-          "feedback": "Mallin arvot kumoavat tämän: huippu siirtyy $966\\,\\text{nm}$:stä $483\\,\\text{nm}$:iin eli lyhyemmille aallonpituuksille. Siksi kuumempi kappale hehkuu punaisen sijaan keltaisena ja valkoisena. Sen säteilyssä on enemmän lyhytaaltoista valoa."
+          "feedback": "Mallissa käy toisin: huippu siirtyy $966\\,\\text{nm}$:stä $483\\,\\text{nm}$:iin eli lyhyemmille aallonpituuksille. Siksi kuumempi kappale hehkuu punaisen sijaan keltaisena ja valkoisena. Sen säteilyssä on enemmän lyhytaaltoista valoa."
         },
         {
           "text": "Huippu pysyy samassa kohdassa, käyrä vain nousee korkeammaksi.",
@@ -74,7 +74,7 @@
         {
           "text": "Huipun aallonpituus pienenee neljäsosaan.",
           "figure": "fy7-9/opt-peak-quarter",
-          "feedback": "Mallin arvot kumoavat tämän: huippu siirtyy $966\\,\\text{nm}$:stä $483\\,\\text{nm}$:iin eli puoleen, ei neljäsosaan. Huipun aallonpituus on kääntäen verrannollinen absoluuttiseen lämpötilaan."
+          "feedback": "Mallissa käy toisin: huippu siirtyy $966\\,\\text{nm}$:stä $483\\,\\text{nm}$:iin eli puoleen, ei neljäsosaan. Huipun aallonpituus on kääntäen verrannollinen absoluuttiseen lämpötilaan."
         }
       ]
     },
@@ -97,7 +97,7 @@
         {
           "text": "Kivi säteilee pääosin infrapunaa, jota silmä ei näe.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $300\\,\\text{K}$:ssa huippu on $9659\\,\\text{nm}$:n eli noin $9{,}7\\,\\mu\\text{m}$:n kohdalla. Näkyvän valon osuus on mitättömän pieni. Lämpökamera näkee tämän säteilyn."
+          "feedback": "Mallissa käy juuri näin: $300\\,\\text{K}$:ssa huippu on $9659\\,\\text{nm}$:n eli noin $9{,}7\\,\\mu\\text{m}$:n kohdalla. Näkyvän valon osuus on mitättömän pieni. Lämpökamera näkee tämän säteilyn."
         },
         {
           "text": "Kivi säteilee heikkoa punaista valoa, joka näkyy pimeässä.",

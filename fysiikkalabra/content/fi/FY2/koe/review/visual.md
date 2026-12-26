@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cb0afcb6ea46d53e
+CONTENT-HASH: be52dba1fe610217
+
+Delta over the previous PASS (2f0eb3d4f571bed8): only the energy-chain (cycling) a) principle sentence now reads "Tämän ketjun jokaisessa muuntumisessa …".
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] k6 c tick (carried): "loppu vaje" is a split compound — "loppuvaje".
-- [Minor] k4 b tick: a bare fraction 5325/15 000 stands alone — write it as a chain ending "≈ 36 %".
+- [Minor] tasks.json fy2-k6 c tick row (carried) — "loppu vaje" is a split compound — "loppuvaje".
 
 ## Checked
-- Own Playwright captures of the built preview/ (the screenshot.py contact sheets were not opened), solutions and details open.
-- Changes: the k7 a "Principle" sentence ("of this chain") at 390 and 1280 px: wraps cleanly, matches across languages, reads well.
-- Figure fy2-k4 (monthly bar chart) at 390 px: axes, units and ticks legible.
-- Layout: whole 390 px page overview (3 sheets). Other parts not viewed by eye; no horizontal overflow or KaTeX errors at 390 or 1280 px.
+- Own Playwright captures of preview/ at 360 and 1280 px, solutions open: the cycling a) Find, Principle and start of the model answer. Sentence clear and idiomatic, wraps cleanly; no page overflow, no KaTeX or page errors. The packet's screenshot.py captures are marked stale and were not used.
+- The rest of the exam was not re-viewed.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

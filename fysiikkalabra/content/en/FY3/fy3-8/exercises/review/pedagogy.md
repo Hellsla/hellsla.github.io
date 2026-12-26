@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c6d15e31c5471798
+CONTENT-HASH: 36ce3341337e515a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- L-series solutions: the isotropy condition for γ ≈ 3α matches the lesson and is stated in plain words.
-- Gear solution: 'evenly heated metal object' adds the needed condition; steps unchanged.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: "its temperature change is three times as large" is clear and matches the ratio 30 K : 10 K = 3 in the same solution.
+- Judged from the packet diff and the surrounding solution; captures not opened.

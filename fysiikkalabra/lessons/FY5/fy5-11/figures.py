@@ -95,13 +95,13 @@ def diffraction():
     f = Fig("fy511-diff", 360, "Kaavakuva, ei mittakaavassa: tasoaalto tulee vasemmalta esteeseen, jossa on rako, ylhäältä "
             "katsottuna. Vasemmalla rako on noin neljän aallonpituuden levyinen: raon kohdalla aaltorintamat jatkavat "
             "suorina, ja vain reunoilla ne kaartuvat hieman varjoon ja heikkenevät siellä nopeasti. Raon pisteisiin on piirretty pienet Huygensin "
-            "alkeisaallot. Oikealla rako on aallonpituutta kapeampi: raon takana aaltorintamat ovat "
+            "alkeisaallot. Oikealla rako on alle puoli aallonpituutta leveä: raon takana aaltorintamat ovat "
             "puoliympyröitä, ja aalto leviää koko alueelle raon taakse.")
     lam = 26
     f.tex(150, 22, r"b \approx 4\lambda", "middle")
-    f.tex(450, 22, r"b < \lambda", "middle")
+    f.tex(450, 22, r"b < \lambda/2", "middle")
     f.line(300, 40, 300, 348, RULE, 2, "6 6")
-    for k, (x0, half) in enumerate(((12, 2 * lam), (312, 0.35 * lam))):
+    for k, (x0, half) in enumerate(((12, 2 * lam), (312, 0.2 * lam))):
         cid = f"fy511-diffclip{k}"
         f.defs_add(f'<clipPath id="{cid}"><rect x="{x0}" y="44" width="276" height="292" rx="8"/></clipPath>')
         f.rect(x0, 44, 276, 292, GLASS, rx=8)

@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6ae4cd34f5979f28
+CONTENT-HASH: 4962f322489edc20
 
 ## Blocking
 
 ## Polish
+- fy1-5/two-friends (L3-03) — the second friend now runs at 4.5 m/s, but the picture shows both in the same walking pose — draw a running pose. The picture carries no data, so the task is unaffected.
 
 ## Checked
-- Round 2 blocking 1 fixed: the $10^{7}$ option now says about $0.08\,\text{km/h}$; $36\cdot3600\cdot60\,\text{s} = 7.8\cdot10^{6}\,\text{s} = 2160\,\text{h}$ and $180/2160 = 0.083\,\text{km/h}$. Right.
-- Round 2 blocking 2 fixed: reason 4 now says $5\,\text{m/s} = 18\,\text{km/h}$ gives about $10\,\text{h}$ ($3.6\cdot10^{4}\,\text{s}$), under a third of $36\,\text{h}$ ($0.28$), and that it rounds to the same power of ten by chance (mantissa 3.6 ≥ 3 → $10^{5}$). Matches the course's rounding rule.
-- Round 2 polish fixed: the solution's reasonableness check now says "a $180\,\text{km}$ walk".
-- Recomputed in one script: $t = s/v = 36\,\text{h} = 1.30\cdot10^{5}\,\text{s}$ → $10^{5}$, the one correct option. R1 holds (1.3). R2: $v = 4\ldots6\,\text{km/h}$ gives $1.08\ldots1.62\cdot10^{5}\,\text{s}$, all $10^{5}$; the range is defensible for steady walking.
-- Option $10^{3}$: $36\cdot60 = 2160\,\text{s}$ → $10^{3}$ (hours converted with 60); $180\,\text{km}/1000\,\text{s} = 648\,\text{km/h}$ ("about 650"). Right.
-- Option $10^{4}$: $50\,\text{km/h}$ → $3.6\,\text{h} = 1.3\cdot10^{4}\,\text{s}$ → $10^{4}$. Right. Each wrong option names one reasoning error and computes its consequence.
-- Reasons: exactly one correct ($t = s/v$, then h → s); $t = sv$ (unit km²/h) and "km : km/h gives seconds" feedback right.
-- answers.py: R1/R2 assertions match the solution's numbers; the script runs.
-- Options are short powers of ten and the reasons one-sentence texts: they fit 360 px.
-- Hash with --exercises --lang en at the start and the end: 6ae4cd34f5979f28.
+- L3-03: t = 4.5 · 40 : 3.0 = 60 s, s = 90 m. 4.5 m/s (16 km/h) is a realistic running speed; no cyclist is left in the task or its solution.
+- L3-04: (55 − 15) m : 30 s = 1.33 m/s; two figures from the end point 35 s is a valid reason.
+- L2-08: the slope of the (t, s) graph is now the velocity and its steepness the speed, as in the lesson; −1.0 m/s on the way back is right.
+- L1-03: 25 m in 10 s, so 150 m in 60 s.
+- Walking-time task: 36 h = 1.296·10^5 s, so 10^5 s; the shortened conversion step loses nothing.
+- All wrong-answer values in the set's `mistakes` were recomputed from the task data in one script: each follows from the error its feedback names, and none lies inside the tolerance of the right answer.
+- Hash with --exercises --lang en the same at the start and the end.

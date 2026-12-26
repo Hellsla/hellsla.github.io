@@ -73,6 +73,7 @@ new p5((p) => {
     lD.elt.closest('label').style.display = s.raot === 'kaksi' ? '' : 'none';
     lB.elt.closest('label').style.display = grating ? 'none' : '';
     const o1 = s.orders[1], o2 = s.orders[2];
+    const xMin1 = single && s.lambda / 1000 < s.b ? s.L * Math.tan(Math.asin(s.lambda / 1000 / s.b)) : null;   // the first dark spot, m
     let r = '';
     if (!single) {
       r = grating ? __('r_d', { d: tx(s.d, 3) }) + '<br>' : '';
@@ -80,7 +81,8 @@ new p5((p) => {
       r += '<br>' + (o2 ? __('r_2', { t: tx(deg(o2.th), 2), x: tx(o2.x * 100, 1) }) + (o2.on ? '' : __('r_off')) : __('r_2_none'));
       if (grating) r += '<br>' + __('r_count', { c: s.count, km: s.kmax, s: s.onScreen });
     }
-    readout.elt.style.display = single ? 'none' : '';
+    if (xMin1 !== null) r = __('r_min1', { x: tx(xMin1 * 100, 1) }) + (xMin1 <= HALF + 1e-9 ? '' : __('r_off'));
+    readout.elt.style.display = r ? '' : 'none';
     readout.html(r);
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw);
     const fh = Math.round((k > 1.2 ? 14 : 13) * k), H = k > 1.2 ? 450 : 400;
@@ -98,7 +100,7 @@ new p5((p) => {
     } : {
       raot: s.raot, N: s.N, lambda: s.lambda, L: s.L, d: s.raot === 'kaksi' ? s.d : null, b: s.b,
       kmax: null, count: null, onScreen: null, theta1: null, x1: null, sin1: null, theta2: null, x2: null,
-      xOrder1: s.raot === 'kaksi' ? o1.x * 100 : null, xMin1: s.lambda / 1000 < s.b ? s.L * Math.tan(Math.asin(s.lambda / 1000 / s.b)) * 100 : null,
+      xOrder1: s.raot === 'kaksi' ? o1.x * 100 : null, xMin1: s.lambda / 1000 < s.b ? s.L * Math.tan(Math.asin(s.lambda / 1000 / s.b)) * 100 : null,   // the readout shows it in the single-slit mode
       labels,
     };
   };

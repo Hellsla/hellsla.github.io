@@ -305,7 +305,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Jälkikaiunta",
-      "prompt": "Koulun ruokalassa on betoniseinät, laattalattia ja suuret ikkunat, ja puheensorina on korvia huumaavaa. Mikä toimenpide lyhentää jälkikaiunta-aikaa tehokkaimmin?",
+      "prompt": "Koulun ruokalassa on betoniseinät, laattalattia ja suuret ikkunat, ja puheensorina on korviahuumaavaa. Mikä toimenpide lyhentää jälkikaiunta-aikaa tehokkaimmin?",
       "choices": [
         {
           "text": "Ääntä vaimentavien levyjen asentaminen kattoon ja seinille.",
@@ -350,7 +350,7 @@
           "feedback": "Aika $4\\,\\text{h}$ vastaa tasoa $88\\,\\text{dB}$. Tulppien läpi korvaan pääsee $106\\,\\text{dB} - 15\\,\\text{dB} = 91\\,\\text{dB}$, joka on kaksi askelta toiminta-arvon yläpuolella."
         }
       ],
-      "solution": "**Annettu:** melutaso $L_\\text{m} = 106\\,\\text{dB}$, tulppien vaimennus $\\Delta L = 15\\,\\text{dB}$; vertailu $L_0 = 85\\,\\text{dB}$ ja $t_0 = 8\\,\\text{h}$.\n\n**Kysytty:** vertailuaika $t_\\text{v}$ tunteina.\n\n**Periaate:** Tulpat vähentävät korvaan pääsevää tasoa vaimennuksensa verran. Annos riippuu korvalle tulevasta tasosta, ja jokainen $3\\,\\text{dB}$ sen yli, mikä vastaa ylempää toiminta-arvoa, puolittaa vertailuajan.\n\n**Kaava:** $L = L_\\text{m} - \\Delta L$ ja $t_\\text{v} = \\dfrac{t_0}{2^{\\,n}}$, missä $n = \\dfrac{L - L_0}{3\\,\\text{dB}}$\n\n**Muunnokset:** Ei tarvita: tasot ovat desibeleinä ja aika saadaan tunteina.\n\n**Sijoitus:** $L = 106\\,\\text{dB} - 15\\,\\text{dB} = 91\\,\\text{dB}$, $n = \\dfrac{91\\,\\text{dB} - 85\\,\\text{dB}}{3\\,\\text{dB}} = 2$ ja $t_\\text{v} = \\dfrac{8\\,\\text{h}}{2^2} = 2{,}0\\,\\text{h}$\n\n**Vastaus:** $2{,}0\\,\\text{h}$; tasot ovat kokonaisia desibelejä ja sääntö on arvio, joten kaksi merkitsevää numeroa riittää.\n\n**Järkevyys:** Ilman tulppia aika olisi $8\\,\\text{h} : 2^7 \\approx 0{,}063\\,\\text{h}$ eli noin $4\\,\\text{min}$. Vaimennus $15\\,\\text{dB}$ on viisi askelta, joten aika kasvaa $2^5 = 32$-kertaiseksi: $32 \\cdot 3{,}75\\,\\text{min} = 120\\,\\text{min} = 2\\,\\text{h}$."
+      "solution": "**Annettu:** melutaso $L_\\text{m} = 106\\,\\text{dB}$, tulppien vaimennus $\\Delta L = 15\\,\\text{dB}$; vertailu $L_0 = 85\\,\\text{dB}$ ja $t_0 = 8\\,\\text{h}$.\n\n**Kysytty:** vertailuaika $t_\\text{v}$ tunteina.\n\n**Periaate:** Tulpat vähentävät korvaan pääsevää tasoa vaimennuksensa verran. Annos riippuu korvalle tulevasta tasosta, ja jokainen $3\\,\\text{dB}$ sen yli, mikä vastaa ylempää toiminta-arvoa, puolittaa vertailuajan.\n\n**Kaava:** $L = L_\\text{m} - \\Delta L$ ja $t_\\text{v} = \\dfrac{t_0}{2^{\\,n}}$, missä $n = \\dfrac{L - L_0}{3\\,\\text{dB}}$\n\n**Muunnokset:** Ei tarvita: tasot ovat desibeleinä ja aika saadaan tunteina.\n\n**Sijoitus:** $L = 106\\,\\text{dB} - 15\\,\\text{dB} = 91\\,\\text{dB}$, $n = \\dfrac{91\\,\\text{dB} - 85\\,\\text{dB}}{3\\,\\text{dB}} = 2$ ja $t_\\text{v} = \\dfrac{8\\,\\text{h}}{2^2} = 2{,}0\\,\\text{h}$\n\n**Vastaus:** $2{,}0\\,\\text{h}$. Tasot ovat kokonaisia desibelejä ja sääntö on arvio, joten kaksi merkitsevää numeroa riittää.\n\n**Järkevyys:** Ilman tulppia aika olisi $8\\,\\text{h} : 2^7 \\approx 0{,}063\\,\\text{h}$ eli noin $4\\,\\text{min}$. Vaimennus $15\\,\\text{dB}$ on viisi askelta, joten aika kasvaa $2^5 = 32$-kertaiseksi: $32 \\cdot 3{,}75\\,\\text{min} = 120\\,\\text{min} = 2\\,\\text{h}$."
     },
     {
       "id": "tarkistus-3",

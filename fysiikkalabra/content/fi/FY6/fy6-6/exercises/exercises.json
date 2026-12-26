@@ -254,7 +254,7 @@
     {
       "id": "fy6-6-L2-07",
       "level": 2,
-      "text": "Oppilas kytki kaksi erilaista hehkulamppua A ja B sarjaan ja mittasi virran sekä kummankin lampun jännitteen. Lamppu A loisti kirkkaammin kuin lamppu B. Oppilas päätteli: ”Kirkkaampi lamppu A kuluttaa vähemmän virtaa kuin lamppu B, joten sen teho on pienempi.”\n\na) Mikä oppilaan päättelyssä on virheellistä? Perustele taulukon mittaustuloksilla.\n\nb) Kuinka monta wattia suurempi on lampun A teho kuin lampun B teho?\n\nVastaa laatikkoon kohdan b) tulos.",
+      "text": "Opiskelija kytki kaksi erilaista hehkulamppua A ja B sarjaan ja mittasi virran sekä kummankin lampun jännitteen. Lamppu A loisti kirkkaammin kuin lamppu B. Opiskelija päätteli: ”Kirkkaampi lamppu A kuluttaa vähemmän virtaa kuin lamppu B, joten sen teho on pienempi.”\n\na) Mikä opiskelijan päättelyssä on virheellistä? Perustele taulukon mittaustuloksilla.\n\nb) Kuinka monta wattia suurempi on lampun A teho kuin lampun B teho?\n\nVastaa laatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "error",

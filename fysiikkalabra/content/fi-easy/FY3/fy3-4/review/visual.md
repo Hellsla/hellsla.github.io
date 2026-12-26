@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 96ffa6c3c6fd2ab1
+CONTENT-HASH: 4c9471b0852984fb
 
 ## Blocking
 
 ## Polish
 
-## Checked
-- Delta: sim-390, sim-1280, fig-1..4-390, theory-1280-1.
-- The new answer feedback (49) and the 20 m gauge position are in no opened capture: read from the diff.
-- Contact sheets were not opened.
 
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+## Checked
+batch delta review: sim-390, fig 1-4, fig-row-1280, stage-selita-390, exp-1/exp-2 390 (one-decimal columns); diff texts.

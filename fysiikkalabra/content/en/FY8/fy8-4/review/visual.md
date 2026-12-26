@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 191c649afe36d780
+CONTENT-HASH: 1f49a4859cd10d9c
 
 ## Blocking
 
 ## Polish
-- [Minor] figures.json, hero description — "Next to the table, a counter shows on the screen of a detector": the counter is drawn above the table, and the sentence is awkward — "Above the table, a detector's display shows a count."
+- [Minor] inquiry.json, prediction 2, faint-fringes feedback — "In the model, something different happens: if the fringes only became fainter, …" announces an event but gives a hypothetical — "In the model, something different happens: the dark fringe disappears completely. If the fringes only became fainter, …" (then drop "and the dark fringe was gone").
 
 ## Checked
-- Delta: corrected hero picture (slits, filters, laser, screen, counter) and its new description, simulation after the sim.js change.
-- Opened hero-1280 and sim-360 (preview page, idle state).
-- Slits lie one above the other and the fringes on the screen are horizontal, matching the description; no overlaps or clipping; no KaTeX errors or horizontal overflow at 360 and 1280 px.
-- The sim.js change only marks pending values; the visible simulation is unchanged.
+batch delta review: selita-390 1, 2, 4, 5, theory-1280-2, open-ennusta-1280-1, contact-1; changed theory paragraphs, wave-function notation and Compton figure render without clipping; feedback wording read from the diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 10259aa019fc15a3
+CONTENT-HASH: f34e7ba52c947e63
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: 10259aa019fc15a3
 - none
 
 ## Checked
-- Delta: fy7-12 theory-1280-1 and -2 (critical angle, fibre figure), lab-1280, open-tarkista-1280-1 to -3: layout intact, maths rendered.
-- Changed inquiry feedback read in the packet diff.
+- batch delta review: captures sim/figs/option figures/fig-row; feedback and formula caveat.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 4) · accessibility 5
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

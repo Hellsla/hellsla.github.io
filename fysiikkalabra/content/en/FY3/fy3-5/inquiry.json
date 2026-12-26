@@ -60,7 +60,7 @@
         {
           "text": "Bea: The piston does work on the air. Work transfers energy to the air, so the internal energy of the air increases and its temperature rises.",
           "correct": true,
-          "feedback": "The experiments support this. In the insulated cylinder, the work of the piston $W \\approx +13.1\\,\\text{J}$ stayed entirely in the gas ($\\Delta U = W$), and the temperature rose by about $37\\,\\text{K}$. Look at a particle that hits the moving piston: it bounces off faster. In a real pump, friction between the piston and the cylinder also heats it a little; there is no friction in the simulation."
+          "feedback": "This is exactly what happens in the model. In the insulated cylinder, the work of the piston $W \\approx +13.1\\,\\text{J}$ stayed entirely in the gas ($\\Delta U = W$), and the temperature rose by about $37\\,\\text{K}$. Look at a particle that hits the moving piston: it bounces off faster. In a real pump, friction between the piston and the cylinder also heats it a little; there is no friction in the simulation."
         },
         {
           "text": "Cem: The air contains a certain amount of heat. When it is compressed, the same heat is packed into a smaller space, so the air feels hotter.",
@@ -89,7 +89,7 @@
           "feedback": "In the model readings, the fast push heated more ($\\Delta T$ about $53\\,\\text{K}$, the slow one $37\\,\\text{K}$), but the work was also greater: $19.1\\,\\text{J}$ and $13.1\\,\\text{J}$. When you divide $\\Delta T$ by the work, you get about $2.8\\,\\text{K/J}$ for both. The speed matters only through the work: the temperature rose exactly as much as the work done."
         },
         {
-          "text": "The number of pushes: in a slow push the particles have time to hit the piston more often, so the gas warms more.",
+          "text": "The number of hits: in a slow push the particles have time to hit the piston more often, so the gas warms more.",
           "feedback": "In a slow push there are more hits, but each hit speeds the particle up less. In the model readings the slow push heated less: $\\Delta T$ about $37\\,\\text{K}$ and $W = +13.1\\,\\text{J}$, the fast one $53\\,\\text{K}$ and $+19.1\\,\\text{J}$. The rise in temperature followed the work."
         },
         {
@@ -99,7 +99,7 @@
         {
           "text": "The work done: the gas warms more the time more work is done.",
           "correct": true,
-          "feedback": "The model readings support this. With the slow push $W = \\Delta U = +13.1\\,\\text{J}$ and $\\Delta T$ about $37\\,\\text{K}$, with the fast push $W = \\Delta U = +19.1\\,\\text{J}$ and $\\Delta T$ about $53\\,\\text{K}$. The particles hit a fast piston at a greater relative speed, so the gas resists it more and the work increases. The rise in temperature per unit of work is about $2.8\\,\\text{K/J}$ in both cases: the speed matters only through the work."
+          "feedback": "This is exactly what happens in the model. With the slow push $W = \\Delta U = +13.1\\,\\text{J}$ and $\\Delta T$ about $37\\,\\text{K}$, with the fast push $W = \\Delta U = +19.1\\,\\text{J}$ and $\\Delta T$ about $53\\,\\text{K}$. The particles hit a fast piston at a greater relative speed, so the gas resists it more and the work increases. The rise in temperature per unit of work is about $2.8\\,\\text{K/J}$ in both cases: the speed matters only through the work."
         },
         {
           "text": "Neither: the temperature does not rise either time, because no heat enters the insulated cylinder.",
@@ -113,7 +113,7 @@
       "type": "sim",
       "text": "The simulation has a cylinder with 40 gas particles and a piston. Try it freely, including pulling the piston out.",
       "howto": "*Push the piston* compresses the gas to $75\\,\\%$ of the volume, and *Pull out* returns the piston. The colour of a particle shows its speed. When a particle hits the moving piston, it briefly gets a long trail and a green ring: it bounces off faster. The bars show the work $W$ done by the piston on the gas, the quantity of heat $Q$ transferred into the gas through the walls and the change in internal energy $\\Delta U$. *Piston speed* chooses a slow or a fast push, *Walls* insulated or conducting walls, and *Speed* only the pace: it does not change the readings. The model is completely repeatable, because a push from the initial state always starts from the same state of the gas.",
-      "model": "The numbers are values from the model, not measurements from a real pump. The gas in the model corresponds to $0.50\\,\\text{g}$ of air: its internal energy increases by $0.359\\,\\text{J}$ for each kelvin. The gas has $40$ particles that move in a plane and do not collide with each other. Air molecules also rotate, so each particle has rotational energy in addition to kinetic energy, which the picture does not show. A fixed wall sends a particle that hits it off in a random direction and redistributes its energy between motion and rotation; an insulated wall does not change the total energy of the particle. In this way the gas stays in equilibrium, and a slow insulated push corresponds to a slow compression of air without heat transfer. For this, physics gives $T_2 = T_1 (V_1/V_2)^{\\gamma - 1}$ $= 293\\,\\text{K} \\cdot (4/3)^{0.4} \\approx 329\\,\\text{K}$, when $\\gamma \\approx 1.4$ for air; the simulation gives $330\\,\\text{K}$. The small difference is mainly because there are only $40$ particles: with another random initial state the work would vary by about $11$–$15\\,\\text{J}$. In a real pump the piston is much slower than the molecules (about $500\\,\\text{m/s}$), so there the difference arises mainly from whether heat has time to be transferred out.",
+      "model": "The numbers are values from the model, not measurements from a real pump. The gas in the model corresponds to $0.50\\,\\text{g}$ of air: its internal energy increases by $0.359\\,\\text{J}$ for each kelvin. The gas has $40$ particles that move in a plane and do not collide with each other. Air molecules also rotate, so each particle has rotational energy in addition to kinetic energy, which the picture does not show. A fixed wall sends a particle that hits it off in a random direction and redistributes its energy between motion and rotation; an insulated wall does not change the total energy of the particle. In this way the gas stays in equilibrium, and a slow insulated push corresponds to a slow compression of air without heat transfer. For this, physics gives $T_2 = T_1 (V_1/V_2)^{\\gamma - 1}$ $= 293\\,\\text{K} \\cdot (4/3)^{0.4} \\approx 329\\,\\text{K}$, when $\\gamma \\approx 1.4$ for air; the simulation gives $330\\,\\text{K}$. The small difference is mainly because even the slow piston of the model moves at about one fiftieth of the speed of the particles, not infinitely slowly. There are also only $40$ particles: with another random initial state the work of the slow push would vary by about $11$–$15\\,\\text{J}$. In a real pump the piston is much slower than the molecules (about $500\\,\\text{m/s}$), so there the difference arises mainly from whether heat has time to be transferred out.",
       "calc": "A particle that hits the piston bounces off like a ball off a bat: if the piston moves towards it at speed $u$, the speed of the particle in the direction of the piston increases by $2u$, $v_x' = 2u - v_x$. The work $W$ of the piston is the kinetic energy the particles gain in this way, equal to the force of the piston times the distance. When the piston is pulled out, the particles bounce off slower and $W$ is negative. In an insulated cylinder $Q = 0$ and $\\Delta U = W$. A conducting wall is at room temperature $293\\,\\text{K}$: a particle that hits it bounces off with less energy if the gas is warmer than the room, and with more if the gas is colder. The energy transferred in this way is the quantity of heat $Q$, and $\\Delta U = Q + W$. The slow piston moves about $50$ times slower than the particles on average, the fast one only about $3.5$ times slower. The particles hit a fast piston at a greater relative speed, and the energy does not have time to spread evenly, so the gas resists the piston more and over the same distance the work is greater; in an insulated cylinder the temperature rises by exactly as much more as the work, $\\Delta T = W/C$. The temperature is calculated from the total energy of the particles and the pressure $p/p_0$ from the temperature and the volume."
     },
     {
@@ -159,7 +159,7 @@
       "min": 2,
       "question": {
         "type": "choice",
-        "prompt": "Look at the measurement for the conducting wall and at the bars when the temperature has returned to $293\\,\\text{K}$. Which description fits the bars?",
+        "prompt": "Look at the simulation readings for the conducting wall and at the bars when the temperature has returned to $293\\,\\text{K}$. Which description fits the bars?",
         "choices": [
           {
             "text": "$W$ points up, $Q$ is equally long pointing down, and $\\Delta U$ is almost zero.",
@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: only the piston speed changes",
-      "intro": "Test prediction 2. The walls are locked as insulated, and only the speed of the piston changes. In the simulation press *Reset* and *Push the piston*. When the piston has stopped ($V = 75\\,\\%$), press *Record measurement*. Then change the speed of the piston, press *Reset* and *Push the piston* again, and record again. Compare, for both runs, the change in internal energy $\\Delta U$ and the work $W$ and the temperature rise $\\Delta T$. A slow push takes about $19\\,\\text{s}$; *Speed: fast* speeds up the viewing without changing the readings.",
+      "intro": "Test prediction 2. The walls are locked as insulated, and only the speed of the piston changes. In the simulation press *Reset* and *Push the piston*. When the piston has stopped ($V = 75\\,\\%$), press *Record measurement*. Then change the speed of the piston, press *Reset* and *Push the piston* again, and record again. Compare, for both runs, the change in internal energy $\\Delta U$ and the work $W$ and the temperature rise $\\Delta T$. A slow push takes about $19\\,\\text{s}$; *Speed: fast* speeds up the viewing without changing the readings. In a real pump the piston is much slower than the molecules, so there the difference between a fast and a slow push comes mainly from whether heat has time to leave.",
       "initial": {
         "push": "hidas",
         "wall": "eristetty"
@@ -224,12 +224,12 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write a short conclusion based on your tables. How did the rise in temperature depend on the work done in the insulated cylinder? Where did the energy brought by the work go in the conducting cylinder? Which of the explanations in prediction 1 do your measurements refute, and with which readings?",
-      "model": "In the insulated cylinder, the temperature rose the more, the more work the piston did: with the slow push $W = +13.1\\,\\text{J}$ and $\\Delta T \\approx 37\\,\\text{K}$, with the fast push $W = +19.1\\,\\text{J}$ and $\\Delta T \\approx 53\\,\\text{K}$, in both cases about $2.8\\,\\text{K}$ per joule. All the work stayed in the gas, $\\Delta U = W$. In the conducting cylinder the same compression did work $W \\approx +12.4\\,\\text{J}$, but an equal amount of energy left as heat through the walls, $Q \\approx -12.4\\,\\text{J}$, and the temperature returned to $293\\,\\text{K}$, even though the pressure remained $1.33$ times the original. So Aino's explanation (pressure raises the temperature) and Cem's explanation (heat is packed together) do not hold: the same compression gave a different temperature depending on whether the energy stayed in the gas. The readings are calculated by the model; with a real pump you could measure the same with a thermometer.",
+      "prompt": "Write a short conclusion based on your tables. How did the rise in temperature depend on the work done in the insulated cylinder? Where did the energy brought by the work go in the conducting cylinder? Which of the explanations in prediction 1 are contradicted by the simulation readings, and by which readings?",
+      "model": "In the insulated cylinder, the temperature rose the more, the more work the piston did: with the slow push $W = +13.1\\,\\text{J}$ and $\\Delta T \\approx 37\\,\\text{K}$, with the fast push $W = +19.1\\,\\text{J}$ and $\\Delta T \\approx 53\\,\\text{K}$, in both cases about $2.8\\,\\text{K}$ per joule. All the work stayed in the gas, $\\Delta U = W$. The difference in work is this large because the fast piston of the model moves at about a quarter of the speed of the particles; in a real pump the piston is much slower. In the conducting cylinder the same compression did work $W \\approx +12.4\\,\\text{J}$, but an equal amount of energy left as heat through the walls, $Q \\approx -12.4\\,\\text{J}$, and the temperature returned to $293\\,\\text{K}$, even though the pressure remained $1.33$ times the original. So Aino's explanation (pressure raises the temperature) and Cem's explanation (heat is packed together) do not hold: the same compression gave a different temperature depending on whether the energy stayed in the gas. The readings are calculated by the model; with a real pump you could measure the same with a thermometer.",
       "criteria": [
         "I linked the rise in temperature to the work done, using numbers.",
         "I said that in the conducting cylinder the energy brought by the work left as heat ($Q \\approx -W$).",
-        "I used a measurement to justify why high pressure or \"packed-together heat\" does not explain the warming.",
+        "I used the simulation readings to justify why high pressure or \"packed-together heat\" does not explain the warming.",
         "I used the concepts work, heat and internal energy correctly."
       ]
     },
@@ -290,7 +290,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Apply to a new situation",
-      "prompt": "A fire piston has a closed cylinder with tinder at the bottom. The piston is pushed quickly down with the palm of the hand, and the compressed air gets so hot that the tinder ignites. The palm pushes the piston with an average force of $75\\,\\text{N}$ over a distance of $8.0\\,\\text{cm}$, and during the compression a quantity of heat of $0.60\\,\\text{J}$ has time to be transferred from the air to the walls. By how much does the internal energy of the air increase? Assume that all the work of the palm is done on the air (ignore friction). Give the answer in joules.",
+      "prompt": "A fire piston has a closed cylinder with tinder at the bottom. The piston is pushed quickly down with the palm of the hand, and the compressed air gets so hot that the tinder ignites. The palm pushes the piston with an average force of $75\\,\\text{N}$ over a distance of $8.0\\,\\text{cm}$, and during the compression a quantity of heat of $0.60\\,\\text{J}$ has time to be transferred from the air to the walls. By how much does the internal energy of the air increase? Assume that all the work of the palm is done on the air (ignore friction and the work done by the outside air). Give the answer in joules.",
       "answer": 5.4,
       "unit": "J",
       "tolerance": 0.02,
@@ -309,7 +309,7 @@
           "feedback": "The distance must be converted to metres before multiplying: $8.0\\,\\text{cm} = 0.080\\,\\text{m}$, so $W = 6.0\\,\\text{J}$. A joule is a newton metre, $1\\,\\text{J} = 1\\,\\text{N}\\cdot\\text{m}$."
         }
       ],
-      "solution": "**Given:** the system is the air in the cylinder; force of the palm $F = 75\\,\\text{N}$ (average), distance $s = 8.0\\,\\text{cm}$, heat transferred from the air to the walls $0.60\\,\\text{J}$; friction is ignored\n\n**Find:** the increase in internal energy of the air $\\Delta U$ in joules\n\n**Principle:** Energy is conserved, so the change in internal energy is the sum of the heat and work transferred into the system. The piston is part of the surroundings, which do work $W = Fs$ on the air, because the force and the displacement are in the same direction and the average force is known. Heat is transferred out of the air, so $Q$ is negative.\n\n**Formula:**\n\n$$\\Delta U = Q + W = Q + Fs$$\n\n**Conversions:** Distance to metres: $s = 8.0\\,\\text{cm} = 0.080\\,\\text{m}$, so that $Fs$ comes out in joules ($1\\,\\text{N}\\cdot\\text{m} = 1\\,\\text{J}$).\n\n**Substitution:** $\\Delta U = -0.60\\,\\text{J} + 75\\,\\text{N} \\cdot 0.080\\,\\text{m} = -0.60\\,\\text{J} + 6.0\\,\\text{J} = 5.4\\,\\text{J}$\n\n**Answer:** $5.4\\,\\text{J}$, two significant figures, like the data $0.60\\,\\text{J}$ and $8.0\\,\\text{cm}$.\n\n**Reasonableness:** The compression is so fast that only a small part of the work ($0.60\\,\\text{J}$, or $10\\,\\%$ of $6.0\\,\\text{J}$) has time to be transferred out, so $\\Delta U$ is close to the work of $6.0\\,\\text{J}$ and positive. A few joules are enough to heat the small amount of air in the cylinder to the ignition temperature of the tinder. If no heat were transferred, the result would be $6.0\\,\\text{J}$.",
+      "solution": "**Given:** the system is the air in the cylinder; force of the palm $F = 75\\,\\text{N}$ (average), distance $s = 8.0\\,\\text{cm}$, heat transferred from the air to the walls $0.60\\,\\text{J}$; friction and the work done by the outside air are ignored\n\n**Find:** the increase in internal energy of the air $\\Delta U$ in joules\n\n**Principle:** Energy is conserved, so the change in internal energy is the sum of the heat and work transferred into the system. The piston is part of the surroundings, which do work $W = Fs$ on the air, because the force and the displacement are in the same direction and the average force is known. Heat is transferred out of the air, so $Q$ is negative.\n\n**Formula:**\n\n$$\\Delta U = Q + W = Q + Fs$$\n\n**Conversions:** Distance to metres: $s = 8.0\\,\\text{cm} = 0.080\\,\\text{m}$, so that $Fs$ comes out in joules ($1\\,\\text{N}\\cdot\\text{m} = 1\\,\\text{J}$).\n\n**Substitution:** $\\Delta U = -0.60\\,\\text{J} + 75\\,\\text{N} \\cdot 0.080\\,\\text{m} = -0.60\\,\\text{J} + 6.0\\,\\text{J} = 5.4\\,\\text{J}$\n\n**Answer:** $5.4\\,\\text{J}$, two significant figures, like the data $0.60\\,\\text{J}$ and $8.0\\,\\text{cm}$.\n\n**Reasonableness:** The compression is so fast that only a small part of the work ($0.60\\,\\text{J}$, or $10\\,\\%$ of $6.0\\,\\text{J}$) has time to be transferred out, so $\\Delta U$ is close to the work of $6.0\\,\\text{J}$ and positive. A few joules are enough to heat the small amount of air in the cylinder to the ignition temperature of the tinder. If no heat were transferred, the result would be $6.0\\,\\text{J}$.",
       "optional": true
     },
     {
@@ -362,7 +362,7 @@
         },
         {
           "text": "Temperature is transferred from the stone to the water until the temperatures are equal.",
-          "feedback": "Temperature is not transferred anywhere. It measures the average kinetic energy of the particles. The quantity that is transferred is energy, called heat, and as a result the temperature of the stone falls and that of the water rises."
+          "feedback": "Temperature is not transferred anywhere. In a gas it measures the average kinetic energy of the particles. The quantity that is transferred is energy, called heat, and as a result the temperature of the stone falls and that of the water rises."
         }
       ]
     },
@@ -398,7 +398,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Explain and transfer",
-      "prompt": "You pump the same tyre twice to the same pressure: once quickly and once very slowly. Both times you do roughly the same amount of work on the air. Explain why the pump gets warmer when you pump quickly. Use the concepts internal energy, work and heat, and the equation $\\Delta U = Q + W$.",
+      "prompt": "You pump the same tyre twice to the same pressure: once quickly and once very slowly. Explain why the pump gets warmer when you pump quickly. Use the concepts internal energy, work and heat, and the equation $\\Delta U = Q + W$.",
       "criteria": [
         "I say that work transfers energy to the air and increases its internal energy, which shows up as a rise in temperature.",
         "I say that energy is transferred as heat from the warm air through the walls to the surroundings, so $Q$ is negative.",

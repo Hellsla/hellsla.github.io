@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7caf63bc852cc26e
+CONTENT-HASH: c6dc66f0cb7a0337
 
 ## Blocking
 
 ## Polish
-- None.
+- [Minor] inquiry.json, loudspeaker model answer — "louder than the sum of the sounds of two loudspeakers when the sounds almost cancel each other" is roundabout — "louder than the almost cancelled sum of the two sounds".
+- [Minor] lesson.md, worked example, Reasonableness (older sentence) — "The sound does not practically vanish completely" is unidiomatic — "In practice the sound does not vanish completely".
 
 ## Checked
-- batch delta review: fig-1 to -5 and sim at 390 px, stage-tutki-390-1, fig-row-1280, plus own captures of the sim with nodal lines on, a half and a quarter period phase difference and P moved: labels and lines clear.
+- Captures: example-390-2 (changed reasonableness sentence, wraps cleanly), stage-selita-390-5, sim-390, contact-5.
+- The changed feedback, find-the-error prompt, model answer and the closed "How the calculation works" text were judged from the diff; no capture shows the calculation box open.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

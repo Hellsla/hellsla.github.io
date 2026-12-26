@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a64ba7aec5d7f104
+CONTENT-HASH: fdffc150e114d48e
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: "exact": true added to fy8-3-L2-06.
-- The answer is a count of absorbed photons (3), so exact matching is right; a tolerance has no meaning for a count.
-- Task text, data and feedback are unchanged.
+- Delta: the added clause "365 THz ei vielä riittäisi" agrees with the limit 365,3 THz and explains why a minimum is rounded up.
+- Task, data, answer 366 THz and level are unchanged; the Finnish is clear.
+- Round: 1.

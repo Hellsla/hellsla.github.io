@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 036346551f043b4d
+CONTENT-HASH: c314599ea2df621b
 
 ## Blocking
 
-(none)
-
 ## Polish
 
-(none)
-
 ## Checked
-
-- L1-02: the 222 hint is now a question ("how many nucleons leave with the alpha particle?"). It names the misconception (A unchanged), points to the principle and does not give 218. Protected teacher wording, not contested.
-- Removing the 220 distractor leaves L1-02 with one real mistake; the other tasks' mistakes are unchanged and still match answers.py.
-- The change touches nothing else (levels, solutions, language, phone layout); the previous pass stands.
+- Round: 1. Delta review of the changed lines in solutions.md; the exercises.json text change is teacher-approved and not rejudged.
+- L2-05: "elektroninsieppaus" now matches the lesson's term.
+- L2-09: the answer $2158{,}6\,\text{keV}$ (about $2{,}159\,\text{MeV}$) with the one-decimal rule for a sum is correct, clearer than the former two alternatives, and matches the answer key 2158.6.
+- L3-06: three figures justified by level energies given to at least four figures; $0{,}495\,\text{pm}$ unchanged and matches the key.
+- Finnish and case forms in the changed sentences are correct; level and task demand unchanged.

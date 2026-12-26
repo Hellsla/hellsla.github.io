@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1822e52d5ca3bff0
+CONTENT-HASH: e622831803b46481
 
 ## Blocking
 (none)
 
 ## Polish
-- lessons/FY1/fy1-8/figures.py (two-balls-ramp, repeated) — the description names the balls' materials but not their different sizes — add a size word.
+- solutions.md:177 (L3-04) — the field now accepts 4, but the answer gives only about 3,8 — add that 4 is also accepted, because the difference 0,04 s has one significant figure.
 
 ## Checked
-- Delta review: the text changes were read from the branch's git diff against origin/main (the packet hides them).
-- L2-03: (3,62 − 1,10) m / (8,0 − 2,0) s = 0,42 m/s; task, solution, answers.py and exercises.json agree.
-- L2-03 Järkevyys: s₀ = 1,10 m − 0,84 m = 0,26 m, so the line misses the origin. The wrong method s₂ : t₂ gives 0,45 m/s, 7,7 % off, so it is no longer accepted; with the old numbers it gave 0,4275 m/s, inside the 2 % tolerance.
-- L3-03: (60 − 12) / (6 · 2,0) = 4 exactly; `exact` suits a count.
-- L1-07: the lengthened distractors still name no variable to change and no quantity to measure; one correct option, and the solution quotes the options word for word.
-- answers.py runs, and every number agrees with exercises.json.
+- Delta review of the Finnish diff: the tolerances of L2-07 and L3-04.
+- L2-07: tolerance 4 % accepts 0,288–0,312 m/s. My least-squares slope is 0,2995 m/s, and through the origin 0,3005 m/s; a line read by eye can give 0,29 or 0,31, so the width suits a graph reading. The inverse 3,3 stays outside.
+- L3-04: 0,15 : 0,04 = 3,75; tolerance 7 % accepts 3,49–4,01, so 3,8 and the one-figure 4 pass. The difference 0,04 s has one figure and the solution calls the ratio rough, so the width is justified.
+- L3-04: the inverted ratio 0,267 stays far outside.
+- answers.py still gives 0,3 and 3,75; answers, units, data and solutions are unchanged.
 - Hash the same at the start and the end.

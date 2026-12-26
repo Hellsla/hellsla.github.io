@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8ead52ac2ddde5bd
+CONTENT-HASH: 7c1461617d1e5b57
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy6-5-L3-05 — 'R₂' is a Unicode subscript outside KaTeX (untouched text) — write `$R_2$`.
+- none
 
 ## Checked
-- Delta. fy6-5/task-lamps (fy6-5-L3-03): 12 V source, 20 Ω, two parallel 60 Ω lamps, junction and 0 V point match the task and do not show the answer; labels legible at both widths.
-- Own captures of the built preview (fi), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
-- Rebuilt preview: fy6-5-L3-04 task and solution at 390 px; recaptured review/shots open-exercises-L3-1280-5, -6. Points M and N shown throughout; rows wrap without clipping.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-01, L1-04, L2-07, L3-04; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

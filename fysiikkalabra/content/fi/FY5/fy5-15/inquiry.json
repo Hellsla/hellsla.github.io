@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "Noin $45\\,\\text{dB}$, koska kaksinkertaisella etäisyydellä ääni on puolet heikompi.",
-          "feedback": "Mallin arvot kumoavat tämän: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$), mutta desibeliasteikko on logaritminen: intensiteetin muutos kertoimella näkyy tasossa vain muutamana desibelinä."
+          "feedback": "Mallissa käy toisin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$), mutta desibeliasteikko on logaritminen: intensiteetin muutos kertoimella näkyy tasossa vain muutamana desibelinä."
         },
         {
           "text": "Noin $22\\,\\text{dB}$, koska sama teho jakautuu nelinkertaiselle alalle.",
@@ -69,11 +69,11 @@
         {
           "text": "Noin $84\\,\\text{dB}$, koska nelinkertainen intensiteettiero näkyy tasossa vain muutamana desibelinä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$ ja $8{,}0\\,\\text{m}$:ssä $77{,}9\\,\\text{dB}$. Intensiteetti putoaa joka kerta neljäsosaan, mutta taso pienenee vain noin $6\\,\\text{dB}$, koska asteikko on logaritminen."
+          "feedback": "Mallissa käy juuri näin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$ ja $8{,}0\\,\\text{m}$:ssä $77{,}9\\,\\text{dB}$. Intensiteetti putoaa joka kerta neljäsosaan, mutta taso pienenee vain noin $6\\,\\text{dB}$, koska asteikko on logaritminen."
         },
         {
           "text": "Edelleen $90\\,\\text{dB}$, koska kaiuttimen teho ei muutu.",
-          "feedback": "Mallin arvot kumoavat tämän: taso laskee $84{,}0\\,\\text{dB}$:iin. Kaiuttimen teho pysyy samana, mutta kauempana se jakautuu suuremmalle pallopinnalle, joten tehoa osuu mittarin pinnalle vähemmän."
+          "feedback": "Mallissa käy toisin: taso laskee $84{,}0\\,\\text{dB}$:iin. Kaiuttimen teho pysyy samana, mutta kauempana se jakautuu suuremmalle pallopinnalle, joten tehoa osuu mittarin pinnalle vähemmän."
         }
       ]
     },
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "$180\\,\\text{dB}$, koska kaksi kaiutinta tuottaa kaksinkertaisen äänen.",
-          "feedback": "Mallin arvot kumoavat tämän: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Kaksinkertaistuu teho ja siksi intensiteetti, ei desibelilukema. $180\\,\\text{dB}$ olisi intensiteetiltään miljardi kertaa yhden kaiuttimen $90\\,\\text{dB}$ ja tuhansia kertoja suihkukonetta lähietäisyydeltä voimakkaampi."
+          "feedback": "Mallissa käy toisin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Kaksinkertaistuu teho ja siksi intensiteetti, ei desibelilukema. $180\\,\\text{dB}$ olisi intensiteetiltään miljardi kertaa yhden kaiuttimen $90\\,\\text{dB}$ ja tuhansia kertoja suihkukonetta lähietäisyydeltä voimakkaampi."
         },
         {
           "text": "Noin $93\\,\\text{dB}$, koska kaksinkertainen intensiteetti lisää tasoa vain muutamalla desibelillä.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$, neljällä $96{,}0\\,\\text{dB}$ ja kymmenellä $100{,}0\\,\\text{dB}$. Intensiteetti kasvaa samassa suhteessa kuin kaiuttimien määrä, ja jokainen kaksinkertaistus lisää tasoa noin $3\\,\\text{dB}$."
+          "feedback": "Mallissa käy juuri näin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$, neljällä $96{,}0\\,\\text{dB}$ ja kymmenellä $100{,}0\\,\\text{dB}$. Intensiteetti kasvaa samassa suhteessa kuin kaiuttimien määrä, ja jokainen kaksinkertaistus lisää tasoa noin $3\\,\\text{dB}$."
         },
         {
           "text": "Edelleen $90\\,\\text{dB}$, koska kaiuttimet ovat yhtä voimakkaita.",
-          "feedback": "Mallin arvot kumoavat tämän: taso nousee $93{,}0\\,\\text{dB}$:iin. Kahden kaiuttimen tehot lasketaan yhteen, joten mittarille tulee kaksinkertainen intensiteetti, ja se näkyy tasossa pienenä mutta selvänä nousuna."
+          "feedback": "Mallissa käy toisin: taso nousee $93{,}0\\,\\text{dB}$:iin. Kahden kaiuttimen tehot lasketaan yhteen, joten mittarille tulee kaksinkertainen intensiteetti, ja se näkyy tasossa pienenä mutta selvänä nousuna."
         },
         {
           "text": "Noin $100\\,\\text{dB}$, koska jokainen lisäkaiutin lisää tasoa kymmenellä desibelillä.",
-          "feedback": "Mallin arvot kumoavat tämän: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Taso $100{,}0\\,\\text{dB}$ saadaan vasta kymmenellä kaiuttimella, koska $10\\,\\text{dB}$:n lisäys vaatii kymmenkertaisen intensiteetin."
+          "feedback": "Mallissa käy toisin: kahdella kaiuttimella taso on $93{,}0\\,\\text{dB}$. Taso $100{,}0\\,\\text{dB}$ saadaan vasta kymmenellä kaiuttimella, koska $10\\,\\text{dB}$:n lisäys vaatii kymmenkertaisen intensiteetin."
         }
       ]
     },
@@ -216,7 +216,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: kuinka moninkertaiseksi intensiteetti muuttui ja kuinka monta desibeliä taso muuttui, kun etäisyys kaksinkertaistui? Entä kun kaiuttimien määrä kaksinkertaistui tai kymmenkertaistui? Miksi taso ei muutu samassa suhteessa kuin intensiteetti?",
+      "prompt": "Kirjoita taulukoidesi perusteella: kuinka moninkertaiseksi intensiteetti muuttui ja kuinka monta desibeliä taso muuttui, kun etäisyys kaksinkertaistui? Entä kun kaiuttimien määrä kaksinkertaistui tai kymmenkertaistui? Miksi taso ei muutu samassa suhteessa kuin intensiteetti? Mainitse myös yksi mallin oletus.",
       "model": "Kun etäisyys kaksinkertaistui, intensiteetti putosi neljäsosaan, esimerkiksi $0{,}995\\,\\text{mW/m}^2$:sta $0{,}249\\,\\text{mW/m}^2$:iin, koska sama teho jakautui nelinkertaiselle pallopinnalle. Taso pieneni silti vain noin $6\\,\\text{dB}$, $90{,}0\\,\\text{dB}$:sta $84{,}0\\,\\text{dB}$:iin. Kun kaiuttimia oli kaksi, intensiteetti kaksinkertaistui ja taso nousi noin $3\\,\\text{dB}$, $93{,}0\\,\\text{dB}$:iin; kymmenellä kaiuttimella intensiteetti kymmenkertaistui ja taso nousi $10\\,\\text{dB}$, $100{,}0\\,\\text{dB}$:iin. Desibeliasteikko on logaritminen: sama intensiteettien suhde muuttaa tasoa aina saman määrän desibelejä. Arvot ovat mallin laskemia: mallissa ääni ei heijastu eikä vaimene.",
       "criteria": [
         "Kerroin intensiteettien suhteet: neljäsosa kaksinkertaisella etäisyydellä, kaksin- ja kymmenkertainen kaiuttimia lisättäessä.",
@@ -363,7 +363,7 @@
           "feedback": "$20\\,\\text{dB}$ on tasojen erotus, ei intensiteettien suhde. Jokainen $10\\,\\text{dB}$ tarkoittaa kymmenkertaista intensiteettiä, joten $20\\,\\text{dB}$ tarkoittaa kertoimen $10 \\cdot 10$."
         }
       ],
-      "solution": "**Annettu:** toimiston taso $L_1 = 50\\,\\text{dB}$, kadun taso $L_2 = 70\\,\\text{dB}$\n\n**Kysytty:** intensiteettien suhde $\\tfrac{I_2}{I_1}$ paljaana lukuna\n\n**Periaate:** Kahden äänen tasojen erotus riippuu vain niiden intensiteettien suhteesta, koska kuulokynnys $I_0$ supistuu pois. Suhde saadaan purkamalla logaritmi potenssiksi.\n\n**Kaava:** $L_2 - L_1 = 10\\,\\text{dB} \\cdot \\lg \\dfrac{I_2}{I_1}$, joten $\\lg \\dfrac{I_2}{I_1} = \\dfrac{L_2 - L_1}{10\\,\\text{dB}}$ ja\n\n$$\\frac{I_2}{I_1} = 10^{\\,(L_2 - L_1)/(10\\,\\text{dB})}$$\n\n**Muunnokset:** Ei tarvita: desibelit supistuvat osamäärässä.\n\n**Sijoitus:** $\\dfrac{I_2}{I_1} = 10^{\\,(70\\,\\text{dB} - 50\\,\\text{dB})/(10\\,\\text{dB})} = 10^{2} = 100$\n\n**Vastaus:** $100$; tasojen erotus $20\\,\\text{dB}$ on kokonaisluku, ja suhde ilmoitetaan sen mukaan.\n\n**Järkevyys:** Toimiston intensiteetti on $10^{-7}\\,\\text{W/m}^2$ ja kadun $10^{-5}\\,\\text{W/m}^2$, ja niiden suhde on $100$. Kadun ääni ei kuulosta sata kertaa voimakkaalta, vaan noin nelinkertaiselta, koska korva aistii voimakkuuden suunnilleen logaritmisesti."
+      "solution": "**Annettu:** toimiston taso $L_1 = 50\\,\\text{dB}$, kadun taso $L_2 = 70\\,\\text{dB}$\n\n**Kysytty:** intensiteettien suhde $\\tfrac{I_2}{I_1}$ paljaana lukuna\n\n**Periaate:** Kahden äänen tasojen erotus riippuu vain niiden intensiteettien suhteesta, koska kuulokynnys $I_0$ supistuu pois. Suhde saadaan purkamalla logaritmi potenssiksi.\n\n**Kaava:** $L_2 - L_1 = 10\\,\\text{dB} \\cdot \\lg \\dfrac{I_2}{I_1}$, joten $\\lg \\dfrac{I_2}{I_1} = \\dfrac{L_2 - L_1}{10\\,\\text{dB}}$ ja\n\n$$\\frac{I_2}{I_1} = 10^{\\,(L_2 - L_1)/(10\\,\\text{dB})}$$\n\n**Muunnokset:** Ei tarvita: desibelit supistuvat osamäärässä.\n\n**Sijoitus:** $\\dfrac{I_2}{I_1} = 10^{\\,(70\\,\\text{dB} - 50\\,\\text{dB})/(10\\,\\text{dB})} = 10^{2} = 100$\n\n**Vastaus:** $100$. Tasojen erotus $20\\,\\text{dB}$ on kokonaisluku, ja suhde ilmoitetaan sen mukaan.\n\n**Järkevyys:** Toimiston intensiteetti on $10^{-7}\\,\\text{W/m}^2$ ja kadun $10^{-5}\\,\\text{W/m}^2$, ja niiden suhde on $100$. Kadun ääni ei kuulosta sata kertaa voimakkaammalta vaan noin neljä kertaa niin voimakkaalta, koska noin $10\\,\\text{dB}$:n lisäys kuulostaa suunnilleen kaksinkertaiselta ja ero on $20\\,\\text{dB}$."
     },
     {
       "id": "tarkistus-3",

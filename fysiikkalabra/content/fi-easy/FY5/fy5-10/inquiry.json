@@ -62,18 +62,18 @@
         {
           "text": "Se kulkee aallon mukana kohti tolppaa samalla nopeudella kuin aalto.",
           "figure": "fy5-10/opt-along",
-          "feedback": "Mallin arvot osoittavat tämän vääräksi. Aalto on edennyt $3{,}0$ sekunnissa $6{,}0\\,\\text{m}$. Silti kohdan $P$ suurin poikkeama on vain $5{,}0\\,\\text{cm}$ pystysuunnassa ja $0\\,\\text{cm}$ narun suunnassa. Aallon mukana etenee häiriö, ei narun aine."
+          "feedback": "Mallissa käy toisin. Aalto on edennyt $3{,}0$ sekunnissa $6{,}0\\,\\text{m}$. Silti kohdan $P$ suurin poikkeama on vain $5{,}0\\,\\text{cm}$ pystysuunnassa ja $0\\,\\text{cm}$ narun suunnassa. Aallon mukana etenee häiriö, ei narun aine."
         },
         {
           "text": "Se liikkuu ylös ja alas, mutta pysyy samalla kohdalla narun suunnassa.",
           "figure": "fy5-10/opt-updown",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Poikittaisessa aallossa kohdan $P$ suurin poikkeama on $5{,}0\\,\\text{cm}$ pystysuunnassa eli aallon amplitudi. Narun suunnassa kohta ei siirry lainkaan, vaikka aalto etenee $2{,}0\\,\\text{m}$ joka sekunti."
+          "feedback": "Mallissa käy juuri näin. Poikittaisessa aallossa kohdan $P$ suurin poikkeama on $5{,}0\\,\\text{cm}$ pystysuunnassa eli aallon amplitudi. Narun suunnassa kohta ei siirry lainkaan, vaikka aalto etenee $2{,}0\\,\\text{m}$ joka sekunti."
         },
         {
           "text": "Se liikkuu ylös ja alas ja siirtyy samalla vähitellen kohti tolppaa.",
           "figure": "fy5-10/opt-drift",
-          "feedback": "Mallin arvot osoittavat tämän vääräksi. Kohdan $P$ suurin poikkeama narun suunnassa pysyy nollassa, vaikka koe kestäisi kauan. Kohta $P$ värähtelee tasapainoasemansa ympärillä. Eteenpäin siirtyy vain värähtelyn vaihe ja energia."
+          "feedback": "Mallissa käy toisin. Kohdan $P$ suurin poikkeama narun suunnassa pysyy nollassa, vaikka koe kestäisi kauan. Kohta $P$ värähtelee tasapainoasemansa ympärillä. Eteenpäin siirtyy vain värähtelyn vaihe ja energia."
         },
         {
           "text": "Se liikkuu edestakaisin narun suuntaisesti, koska aalto etenee narun suuntaisesti.",
@@ -96,16 +96,16 @@
       "choices": [
         {
           "text": "Aalto etenee kaksi kertaa nopeammin, ja aallonpituus pysyy samana.",
-          "feedback": "Mallin arvot osoittavat tämän vääräksi. Nopeus on $2{,}0\\,\\text{m/s}$ kummallakin taajuudella. Taajuus kertoo, kuinka tiheään harjoja syntyy. Se ei kerro, kuinka nopeasti harjat kulkevat. Aallonpituus lyheni $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin."
+          "feedback": "Mallissa käy toisin. Nopeus on $2{,}0\\,\\text{m/s}$ kummallakin taajuudella. Taajuus kertoo, kuinka tiheään harjoja syntyy. Se ei kerro, kuinka nopeasti harjat kulkevat. Aallonpituus lyheni $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin."
         },
         {
           "text": "Aalto etenee yhtä nopeasti, ja aallonpituus puolittuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa, ja aallonpituus lyhenee $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin. Harjoja syntyy kaksi kertaa tiheämmin, ja ne kulkevat yhtä nopeasti. Siksi ne ovat puolet lähempänä toisiaan."
+          "feedback": "Mallissa käy juuri näin. Nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa, ja aallonpituus lyhenee $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin. Harjoja syntyy kaksi kertaa tiheämmin, ja ne kulkevat yhtä nopeasti. Siksi ne ovat puolet lähempänä toisiaan."
         },
         {
           "text": "Aallonpituus pysyy samana, ja aalto etenee puolet hitaammin.",
-          "feedback": "Mallin arvot osoittavat tämän vääräksi. Nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa eikä puolitu. Aallonpituus lyhenee $1{,}0\\,\\text{m}$:iin eikä pysy samana. Samassa narussa aallon nopeus ei riipu siitä, kuinka tiheään kättä heilutetaan."
+          "feedback": "Mallissa käy toisin. Nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa eikä puolitu. Aallonpituus lyhenee $1{,}0\\,\\text{m}$:iin eikä pysy samana. Samassa narussa aallon nopeus ei riipu siitä, kuinka tiheään kättä heilutetaan."
         },
         {
           "text": "Aalto etenee yhtä nopeasti, ja aallonpituus kaksinkertaistuu.",
@@ -335,7 +335,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Etsi virhe",
-      "prompt": "Narun päätä heilutetaan tasaisesti. Anturi mittaa narun yhden kohdan poikkeamaa. Opiskelija saa siitä kuvaajan, jonka vaaka-akselilla on aika $t$ sekunteina. Kuvaajan peräkkäisten huippujen väli on $0{,}50$. Opiskelija päättelee: ”Aallonpituus on $0{,}50\\,\\text{m}$. Taajuus on $2{,}0\\,\\text{Hz}$, joten nopeus on $v = f\\lambda$ $= 2{,}0\\,\\text{Hz} \\cdot 0{,}50\\,\\text{m}$ $= 1{,}0\\,\\text{m/s}$.” Missä on virhe?",
+      "prompt": "Narun päätä heilutetaan tasaisesti. Anturi mittaa narun yhden kohdan poikkeamaa. Opiskelija saa siitä kuvaajan, jonka vaaka-akselilla on aika $t$ sekunteina. Kuvaajan peräkkäisten huippujen väli on $0{,}50$. Opiskelija päättelee: ”Aallonpituus on $0{,}50\\,\\text{m}$. Taajuus on $2{,}0\\,\\text{Hz}$, joten nopeus on $v = f\\lambda$ $= 2{,}0\\,\\text{Hz} \\cdot 0{,}50\\,\\text{m}$ $= 1{,}0\\,\\text{m/s}$.” Päättelyssä on virhe. Missä se on?",
       "choices": [
         {
           "text": "Huippujen väli on tässä jaksonaika $0{,}50\\,\\text{s}$, joten kuvaajasta ei saa aallonpituutta.",

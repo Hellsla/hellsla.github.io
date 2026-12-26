@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6ff390e88182c74f
+CONTENT-HASH: 40987571252f0832
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k3 b, tick 1: the solution also accepts the time from Aaro's start, but such a student cannot tick it literally; a `detail` could accept it. Ticks 1 and 2 also do not fit the accepted graph solution.
-- fy1-k2 b, ticks 1 and 2 overlap: the shared graph_read text already asks the student to write or mark the two points.
+- fy1-k7 c, tick 4 names one method; a justified estimate from the steepest and gentlest line cannot tick it literally. A `detail` could accept it (as before).
+- fy1-k3 b, tick 1: the accepted time from Aaro's start and the graph solution do not fit the tick literally (as before).
 - fy1-k4 a, tick 2: the task does not ask for the likely cause (as before).
-- fy1-k5 d: "another justified way" stands only at tick 3, though it applies to all three (as before).
-- fy1-k7 c, tick 4 names one method (1 mm divided by 500), though the task only asks to estimate the uncertainty. A justified estimate from the steepest and gentlest line cannot tick it literally; a `detail` could accept it, as in part a.
-- fy1-k7 b, last tick: needs both the zero-sheet reason and the fit within the uncertainty; the task says only "justify" (as before).
 
 ## Checked
-- Delta review of k7's rubric only: k1-k6, the other fields of k7 and solutions.md are unchanged since the last PASS; the k2-k6 results below stand from it. No page or capture was viewed.
-- Points: every tick in k2-k7 is 1 point, each part has the same points as before; total 120, maximum 70 under the selection rules.
-- k2-k6, recomputed in the previous review: k2 110 min; k3 643 s, 2057 m; k4 (1.42 ± 0.03) s; k5 7.68 g/cm³; k6 9.7 m/s², 42 km/h. The ticks agree.
-- k7, recomputed now: slope 0.102 mm per sheet (least squares the same, residuals at most 0.6 mm); d_1 = (102 ± 2) µm; density 784, so 780 kg/m³. d_1 is one sheet and d the stack throughout. Both errors in part a are systematic; the ticks agree with the solution.
-- Translation: every k7 tick, part a included, was read against the Finnish one; act, numbers, units, tags and keys agree.
+Round 2, after the round-1 FAIL.
+- Change since round 1 (hash 05fc17348ef1ab38, which is also the hash of HEAD): only the two sentences of solutions.md, fy1-k7 b (model answer) and c (answer). Both now say "uncertainty of the measured thickness", so the round-1 blocking item is fixed.
+- fy1-k7 read again, tasks and solutions: the task text, the c tick, the principle, the formula note and both sentences all give 1 mm as the uncertainty of the measured thickness d. No sentence of k7 calls it a reading uncertainty any more. In k5 the uncertainty per reading (0.5 ml) is right and stays.
+- k7 recomputed: 51 mm / 500 = 102 µm; 1 mm / 500 = 2 µm; residuals from the line through the origin −0.2, 0.6, −0.6, 0.2 and 0.0 mm, within 1 mm; density 784 kg/m³.
+- Not repeated in this round, carried from round 1 on unchanged content: recomputation of k1–k6, points, scope and figures (in round 1 the code of all five figures was read, but only the Finnish captures of the walker and paper graphs were viewed).

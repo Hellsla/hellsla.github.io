@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3b047ba552b99abf
+CONTENT-HASH: 19cbec3c10c924ad
 
 ## Blocking
+none
 
 ## Polish
-- exercises.json:144 (kuva fy5-2/hylly) — kuva piirtää valmiiksi pystysuoran painopisteestä reunaan ja kolmion d/2, h/2, joten L2-03:n keskeinen päättely jää tekemättä. — Näytä tehtävässä vain kallistettu hylly mitoilla ja siirrä kolmiokuva ratkaisuun.
-- exercises.json:323 — L3-03 on sama kantajatilanne kuin esimerkissä, ja siihen riittää yksi momenttiyhtälö. — Siirrä tasolle 2 tai vaihda tilanne.
-- exercises.json:343 — "Jalat eivät liu'u" sekoittuu henkilön jalkoihin. — "Tuolin jalat eivät liu'u, ja tuoli voi kaatua vain etujalkojensa varaan."
-- exercises.json:309 — "Liikkeen kyltti" voi lukeutua sanaksi liike (motion). — "Kaupan kyltti roikkuu vaakasuoran, tasa-aineisen tangon päässä."
-- solutions.md:1 — useimmissa ratkaisuissa voimakuvio kuvataan vain sanoin ennen yhtälöitä (kuva on vain L3-04:ssä). — Lisää voimakuvio ainakin L2-01:een, L2-06:een ja L3-02:een.
+- content/fi/FY5/fy5-2/exercises/solutions.md:4 — L1-01 takes clockwise as positive although the chapter says counterclockwise is positive; a student has to switch convention for no gain — keep counterclockwise positive: $F_\text{n} r_\text{n} - F_\text{k} r_\text{k} = 0$.
+- content/fi/FY5/fy5-2/exercises/solutions.md:146 — L2-06 check prints 137,3 Nm + 1130,1 Nm as 1267,5 Nm, which by the shown numbers is 1267,4 — write 137,34 Nm and 1130,11 Nm.
 
 ## Checked
-- Luin koko täyden paketin: tiivistelmäosan, kaikki 21 tehtävää ja ratkaisut.
-- Tasot 8, 8 ja 5 täyttävät vähimmäismäärät.
-- Aineisto- ja virhetehtävät (L2-05, L2-06, L2-07, L2-08, L3-05) vaativat aineiston tulkintaa tai arviointia.
-- Monivalintojen väärät vaihtoehdot perustuvat virhekäsityksiin, ja palaute korjaa ne.
-- Ratkaisut perustelevat momenttipisteen ja voimat; pistokoelaskut täsmäävät.
-- Kuvista saa tarvittavat arvot, eikä niissä ole lukuvastauksia.
-- Kuvat ja pitkät laskut ovat luettavia (tehtäväkuvakaappaukset 390 ja 1280 px); paketin 360 px -asettelutarkistus on läpäisty.
+- Delta only: L1-01 direction sentence agrees with the figure description (hand clockwise, nail counterclockwise) and the equation.
+- L1 seesaw principle now says the moments of the forces on the board sum to zero, which is correct and followable.
+- L2-05 (656,3 N) and L2-06 (633,73 N) check values agree.
+- Finnish fixes (kahdestoistaosa, sorkkaraudan) are correct.

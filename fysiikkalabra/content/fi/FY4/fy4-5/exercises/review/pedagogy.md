@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 304a8a21e0882d98
+CONTENT-HASH: 13e35375a1b0dd0a
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json:244 (L2-06) — toistaa oppitunnin Etsi virhe -tilanteen (liukuva laatikko, keksitty eteenpäin vievä voima), samoin L1-06 — vaihda tilanne, esimerkiksi ylös heitetty pallo.
-- exercises.json:320 (L3-02) — kaksivaiheinen a = Δv/Δt ja F = ma on tason 2 tehtävä — lisää arviointia vaativa kohta tai vaihda taso.
-- exercises.json:131 (L1-09) — vaihtoehtojen nimet A–D: varmista kuvakaappauksesta, että ne näkyvät sivulla tässä järjestyksessä (edellisessä katselmoinnissa C, D, A, B).
+- content/fi/FY4/fy4-5/exercises/exercises.json:244 — L2-06: toistaa oppitunnin liukuvan laatikon virhetilanteen, samoin L1-06 (aiempi) — vaihda tilanne.
+- content/fi/FY4/fy4-5/exercises/exercises.json:320 — L3-02: kaksivaiheinen lasku on tason 2 tehtävä (aiempi) — lisää arviointia vaativa kohta tai vaihda taso.
 
 ## Checked
-- Level counts meet the FY4 minimums; none repeats the worked sled example.
-- Data tasks (L2-05, L2-07, L3-04, L3-05) make the student act on measurements.
-- Draw tasks (L2-01, L3-01) show the model diagram only in the solution.
-- Solutions put the force diagram before the equations and can be followed step by step.
-- Choice feedback names each distractor's misconception.
-- Figure descriptions carry the needed values without stating the answer.
-- No captures in the packet: phone layout of the exercises not judged by eye.
+- L3-04 'pienempi kuin paino' reads correctly.
+- L2-08 force-diagram sentence matches the task figure and keeps the diagram before the equations.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

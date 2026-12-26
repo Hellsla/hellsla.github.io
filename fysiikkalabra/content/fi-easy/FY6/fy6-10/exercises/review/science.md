@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4880eba7c2053960
+CONTENT-HASH: 7c77b58fa1142c67
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta only, in its context. Hash the same at the start and at the end.
-- L1-06: the wool's charge is positive and equal in magnitude to the rod's: right in the option, answer, feedback and solution; one correct option.
-- L2-05: the points are near a line through the origin, deviations from scatter; the reason for forcing the line through the origin (1/r² → 0, F → 0) is physical. 5.5 · 10⁻⁶ N·m² gives q = 24.7 nC.
-- L2-07: 33 times the wrong result, 0.9587 mN recomputed.
-- L2-10: the comparison force is now named, the reading is unambiguous.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- 25 kA; 24.7 nC; 40.9 nC; 5.1 mN gives 30.1 nC and 30 nC gives 5.06 mN back; q_B = 80 nC.
+- The one common charge q_A cancels in the ratio of forces: right.
+- The renamed test charge (testivaraus) is the same in the task, the solution and the lesson brief.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.

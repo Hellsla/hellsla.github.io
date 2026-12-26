@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: tasainen ja tasaisesti kiihtyvä liike, Newtonin lait, voimakuvio ja liikeyhtälö, paino ja kitka, mekaaninen energia ja energiaperiaate sekä liikemäärä, impulssi ja törmäykset. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet.",
+ "intro": "Koe kattaa moduulin pääsisällöt: tasainen ja tasaisesti kiihtyvä liike, Newtonin lait, voimakuvio ja liikeyhtälö, paino ja kitka, mekaaninen energia ja energiaperiaate sekä liikemäärä, impulssi ja törmäykset. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet.",
  "minutes": 120,
  "max_points": 70,
  "sections": [

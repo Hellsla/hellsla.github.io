@@ -261,7 +261,7 @@ $$\begin{aligned}
 
 **Kysytty:** suhde $\tfrac{E_\text{i}}{E}$, missä $E$ on yhden fotonin energia, yksikössä $10^{6}$, ja miksi säteily ei ole ionisoivaa
 
-**Periaate:** Sähkömagneettinen säteily vuorovaikuttaa aineen kanssa fotoneina. Yksi fotoni voi ionisoida molekyylin vain, jos sen oma energia $E = hf$ on vähintään ionisaatioenergia. Fotonien määrä eli säteilyn teho ei auta, koska yksittäiset fotonit eivät yhdistä energioitaan yhdeksi ionisaatioksi.
+**Periaate:** Sähkömagneettinen säteily vuorovaikuttaa aineen kanssa fotoneina. Yksi fotoni voi ionisoida molekyylin vain, jos sen oma energia $E = hf$ on vähintään ionisaatioenergia. Tässä mallissa fotonien määrä eli säteilyn teho ei auta, koska yksittäiset fotonit eivät yhdistä energioitaan yhdeksi ionisaatioksi.
 
 **Kaava:** $E = hf$, joten $\dfrac{E_\text{i}}{E} = \dfrac{E_\text{i}}{hf}$
 
@@ -269,7 +269,7 @@ $$\begin{aligned}
 
 **Sijoitus:** $E = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}45 \cdot 10^{9}\,\tfrac{1}{\text{s}} = 1{,}6234 \cdot 10^{-24}\,\text{J} = \dfrac{1{,}6234 \cdot 10^{-24}\,\text{J}}{1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} = 1{,}0134 \cdot 10^{-5}\,\text{eV}$ ja $\dfrac{E_\text{i}}{E} = \dfrac{12{,}6\,\text{eV}}{1{,}0134 \cdot 10^{-5}\,\text{eV}} = 1{,}2434 \cdot 10^{6}$
 
-**Vastaus:** $1{,}24 \cdot 10^{6}$ kertaa. Vastauksessa on kolme merkitsevää numeroa, koska taajuudessa ja ionisaatioenergiassa on kolme merkitsevää numeroa. Yhden mikroaaltofotonin energia on yli miljoona kertaa liian pieni ionisoimaan vesimolekyyliä. Siksi tehokaskaan mikroaaltosäteily ei ionisoi. Se vain lämmittää ainetta, kun fotonien energia siirtyy molekyylien liikkeeksi.
+**Vastaus:** $1{,}24 \cdot 10^{6}$ kertaa. Vastauksessa on kolme merkitsevää numeroa, koska taajuudessa ja ionisaatioenergiassa on kolme merkitsevää numeroa. Yhden mikroaaltofotonin energia on yli miljoona kertaa liian pieni ionisoimaan vesimolekyyliä. Siksi mikroaaltofotoni ei ionisoi sitä, vaikka säteily olisi tehokasta. Säteily lämmittää ainetta, kun fotonien energia siirtyy molekyylien liikkeeksi.
 
 **Järkevyys:** Näkyvän valon fotonin energia on noin $2\,\text{eV}$ ja taajuus noin $5 \cdot 10^{14}\,\text{Hz}$. Mikroaaltojen taajuus on noin $2 \cdot 10^{5}$ kertaa pienempi. Fotonin energia on siis noin $2\,\text{eV} : (2 \cdot 10^{5}) = 10^{-5}\,\text{eV}$, kuten laskettiin.
 
@@ -345,7 +345,7 @@ Järkevyys: rautasuojassa on vain kaksi ja puoli puoliintumispaksuutta, ja $18\,
 
 **Vastaus:** $4{,}5\,\%$. Vastauksessa on kaksi merkitsevää numeroa. Kokonaispulssimäärän $484$ epävarmuus on noin $\pm 22$ pulssia. Yhden jakson epävarmuus on suhteellisesti paljon suurempi: $\dfrac{7{,}0}{48{,}4} = 14\,\%$.
 
-**Järkevyys:** Pulsseja on kymmenen kertaa niin paljon kuin yhdessä jaksossa. Suhteellinen epävarmuus pienenee siksi tekijällä $\sqrt{10} = 3{,}16$: $14{,}4\,\% : 3{,}16 = 4{,}5\,\%$, kuten laskettiin. Pidempi mittaus antaa siis tarkemman tuloksen.
+**Järkevyys:** Pulsseja on kymmenen kertaa niin paljon kuin yhdessä jaksossa. Suhteellinen epävarmuus pienenee siksi tekijällä $\sqrt{10} = 3{,}16$: $14{,}37\,\% : 3{,}162 = 4{,}5\,\%$, kuten laskettiin. Pidempi mittaus antaa siis tarkemman tuloksen.
 
 ## fy8-12-L2-06
 **Annettu:** lyijyn paksuudet $d = 0$, $3$, $6$, $9$, $12$ ja $15\,\text{mm}$ ja pulssit $60\,\text{s}$:ssa $1850$, $1290$, $890$, $640$, $440$ ja $315$; taustasäteilyn pulssimäärä $N_\text{t} = 50$

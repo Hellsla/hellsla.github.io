@@ -36,7 +36,7 @@ The wall, because its U-value is smaller. Less thermal power passes through it w
 ```
 
 ### Energy balance
-The temperature of an object stays constant when the power coming into it is equal to the power leaving it. This is called energy balance. The Earth receives energy as radiation from the Sun, and about $30\,\%$ of it is reflected straight back into space by clouds, ice and light surfaces. The rest is absorbed, and the Earth radiates the same power away as long-wavelength thermal radiation. Without the greenhouse effect, the balance would settle at a mean temperature of about $-18\,{}^\circ\text{C}$.
+The temperature of an object stays constant when the power coming into it is equal to the power leaving it. This is called energy balance. The Earth receives energy as radiation from the Sun, and about $30\,\%$ of it is reflected straight back into space by clouds, ice and light surfaces. The rest is absorbed, and the Earth radiates the same power away as long-wavelength thermal radiation. Without the greenhouse effect, a simple radiation balance model gives the Earth an effective radiating temperature of about $-18\,{}^\circ\text{C}$; the measured mean temperature of the ground is about $+15\,{}^\circ\text{C}$.
 
 ### Greenhouse effect
 Water vapour, carbon dioxide and methane in the atmosphere let sunlight mostly through, although about a fifth of it is absorbed in the atmosphere. They absorb the thermal radiation emitted by the ground and radiate part of it back down. The ground therefore receives more energy than from the Sun alone, and the balance settles at about $+15\,{}^\circ\text{C}$. This is called the greenhouse effect, and it answers the question at the start.
@@ -141,7 +141,7 @@ Many people mix up the greenhouse effect and ozone depletion, although they are 
 - Heat transfers by conduction, convection and thermal radiation, and because of a temperature difference the net transfer of energy is from the warmer object to the colder one. All objects emit thermal radiation, the colder one too.
 - The thermal power transferred through a building part is $P = UA\Delta T$. A small U-value means good heat insulation.
 - In energy balance the power coming in and the power going out are equal, and the temperature stays constant.
-- Greenhouse gases absorb the thermal radiation of the ground and radiate part of it back, which raises the equilibrium temperature of the ground from about $-18\,{}^\circ\text{C}$ to about $+15\,{}^\circ\text{C}$.
+- Greenhouse gases absorb the thermal radiation of the ground and radiate part of it back, so the mean temperature of the ground is about $+15\,{}^\circ\text{C}$ and not the effective radiating temperature of the simple model, about $-18\,{}^\circ\text{C}$.
 - An increase in greenhouse gases breaks the balance for a while, and the Earth warms until a new balance settles at a higher temperature.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: a detached house on a winter night. Heat escapes outwards through the windows and the roof, shown by orange arrows. There is snow on the ground." style="max-width:100%;font-size:24px">

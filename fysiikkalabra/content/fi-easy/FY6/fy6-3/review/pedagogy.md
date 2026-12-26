@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c75e88dbe4b07d14
+CONTENT-HASH: ed62a63495a9d5b6
 
 ## Blocking
 None.
 
 ## Polish
-None.
 
 ## Checked
-- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
-- Changed figure(s) (micro: electron paths now turn at ions): geometry rendered from figures.py with raw LaTeX labels; label layout not judged. Packet captures predate the last figure fix and were not opened.
+batch delta review: read the diff; the added short sentence "Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia" matches the model answer and the existing criterion and is easy to follow; viewed the listed captures as one montage; simulation not operated.

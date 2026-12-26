@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6041ed5216cd464b
+CONTENT-HASH: 533b6772be00f9b6
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-3 (exposure chart) aria-label: 't_ref' is read aloud literally by screen readers; write 'the reference time t'.
+- [Minor] lesson.md, "Noise at work in law" (mostly older text) — one paragraph of well over 120 words — break it before "The exposure limit value is".
 
 ## Checked
-- Delta review from the current en captures: fig-1 to -8 (t_ref chart, room, control and transducer pictures) at 390 px (viewed as composites).
-- theory-1280-1 and -2.
+- Delta (noise-decree sentences). Opened: stage-selita-390-2 and theory-1280-1.
+- The split lower-action-value sentences read clearly, quantities render in KaTeX, the figure and surrounding layout are intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

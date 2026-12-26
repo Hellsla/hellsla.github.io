@@ -327,7 +327,7 @@
     {
       "id": "fy4-13-L3-01",
       "level": 3,
-      "text": "Hissin kori, jonka massa on $800\\,\\text{kg}$, roikkuu kevyen ja venymättömän köyden päässä. Köysi kulkee kevyen ja kitkattoman pyörän yli, ja sen toisessa päässä on vastapaino, jonka massa on $1200\\,\\text{kg}$.\n\nVastapaino laskee ja kori nousee. Kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä korin ja vastapainon voimakuviot. Kuinka suuri voima köydestä kohdistuu pyörän akseliin, kun pyörä on kevyt ja akseli pitää sen paikallaan?",
+      "text": "Hissin kori, jonka massa on $800\\,\\text{kg}$, roikkuu kevyen ja venymättömän köyden päässä. Köysi kulkee kevyen ja kitkattoman pyörän yli, ja sen toisessa päässä on vastapaino, jonka massa on $1200\\,\\text{kg}$.\n\nMoottori ja jarru on kytketty irti, joten vastapaino lähtee kiihtymään alas ja kori ylös. Kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä korin ja vastapainon voimakuviot. Kuinka suuri voima köydestä kohdistuu pyörän akseliin, kun pyörä on kevyt ja akseli pitää sen paikallaan?",
       "answer": 18835.2,
       "unit": "N",
       "tolerance": 0.02,

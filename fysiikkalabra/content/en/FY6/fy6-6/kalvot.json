@@ -59,7 +59,7 @@
      "p": "$1\\,\\text{W} = 1\\,\\text{J/s} = 1\\,\\text{V} \\cdot 1\\,\\text{A}$"
     },
     {
-     "p": "The electrical energy transformed in a time $t$:"
+     "p": "With constant power, the electrical energy transformed in a time $t$:"
     },
     {
      "math": "E = Pt",

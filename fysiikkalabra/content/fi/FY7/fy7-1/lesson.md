@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Magneetin navat
-Magneetin vaikutus on voimakkain sen päissä, joita sanotaan magneetin navoiksi. Kun sauvamagneetti ripustetaan langasta niin, että se pääsee kääntymään vapaasti, se asettuu pohjois–eteläsuuntaan. Pohjoiseen kääntyvä pää on magneetin **pohjoisnapa** $\text{N}$ ja etelään kääntyvä pää **etelänapa** $\text{S}$. Kahden magneetin samannimiset navat hylkivät toisiaan ja erinimiset navat vetävät toisiaan puoleensa. Magneetit vaikuttavat toisiinsa myös koskematta toisiinsa, ja vaikutus heikkenee nopeasti, kun magneetit loittonevat toisistaan.
+Magneetin vaikutus on voimakkain sen päissä, joita sanotaan magneetin navoiksi. Kun sauvamagneetti ripustetaan langasta niin, että se pääsee kääntymään vapaasti, se asettuu pohjois–etelä-suuntaan. Pohjoiseen kääntyvä pää on magneetin **pohjoisnapa** $\text{N}$ ja etelään kääntyvä pää **etelänapa** $\text{S}$. Kahden magneetin samannimiset navat hylkivät toisiaan ja erinimiset navat vetävät toisiaan puoleensa. Magneetit vaikuttavat toisiinsa myös koskematta toisiinsa, ja vaikutus heikkenee nopeasti, kun magneetit loittonevat toisistaan.
 
 ### Magneettinen dipoli
 Kun sauvamagneetti katkaistaan kahtia, kummastakin palasta tulee kokonainen magneetti, jolla on sekä pohjoisnapa että etelänapa. Sama toistuu, vaikka paloja pilkottaisiin yhä pienemmiksi. Magneetin navat esiintyvät siis aina pareittain: magneetti on **magneettinen dipoli**. Tässä magneettinen vuorovaikutus eroaa sähköisestä. Positiivisen ja negatiivisen sähkövarauksen voi erottaa toisistaan, mutta yksittäistä magneettinapaa ei ole koskaan havaittu.

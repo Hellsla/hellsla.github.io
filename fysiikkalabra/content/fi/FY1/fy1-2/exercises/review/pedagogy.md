@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b9257eb8f6256f64
+CONTENT-HASH: 1039f24cb339b94a
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:125,126 (speed comparison): the fishing boat keeps the rounded 22,22 km/h while the express boat is now unrounded 70,376. Write 22,224 km/h in both places.
+- exercises/solutions.md:295 — the boundary sentence opens "Tarkempi lasku" before any number it applies to — move it: "Kerroin 9,4 on yli 3 (raja perustellaan luvussa *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{-1}\,\text{m}$."
 
 ## Checked
-- The unrounded 70,376 km/h and 19,549 m/s follow correctly and agree with the answer 19,5 m/s.
-- Steps stay followable and the ranking is unchanged.
+- Delta only: new mistake messages (L1-05, L2-01, L2-07, L3-02…L3-05), BIPM link title, three solution sentences.
+- Each mistake value matches a nameable slip; no message states the answer.
+- L3-05 messages say a single source's time was entered and send the student to the difference.
+- Solution edits (1,2949·10^6, 90 W rounding note) make the steps easier to follow.

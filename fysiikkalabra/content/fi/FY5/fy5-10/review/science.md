@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 63b9dd9de59138e7
+CONTENT-HASH: bb2b5574ad31dc49
 
 ## Blocking
 
 (none)
 
 ## Polish
-- lesson.md (figure `scene`, after Tiivistelmä) — the stadium wave stands alone after the summary, with no sentence that says what it shows. It is only an analogy: no medium pulls the next spectator along, unlike the rope in the text — fix: one sentence beside "ei kuljeta ainetta", or drop the figure.
+- lesson.md, Esimerkki, first sentence — a rope strung across a yard ("viritetty löysästi pihan poikki") cannot carry waves at 2,4 m/s: v² = T/μ gives a sag of about gL²/(8v²) ≈ 7,7 m over 6,0 m. The method and the answer are right; only the setting is unrealistic — fix: let the rope lie stretched on a smooth floor ("on suorana salin sileällä lattialla") with the same numbers.
+- lesson.md, figure `scene` after Tiivistelmä — the stadium wave has no sentence saying it is only an analogy (no medium pulls the next spectator along) — fix: one sentence beside "ei ainetta", or drop the figure.
 
 ## Checked
-- Read: the whole packet (lines 1–1350: lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, guardrails).
-- Recomputed: worked example 2,4 m/s and 0,80 m; siirto 4,0 s (mistakes 25 and 9); check 2: 2,7 m/s (mistakes 1,35; 0,833; 5,4); junction 1,5 → 0,75 m; retrieval 2,0 Hz.
-- Speed set by the medium: stated for the ideal rope and small amplitudes, with dispersive surface waves and the tsunami as the limits; the worked example says that the tension does not change.
-- "Energy, not matter" is limited to the ideal model, and the slow drift on water is mentioned; summary, exit ticket and conclusion agree.
-- Mechanism of the pulse (each part of the tense rope pulls the next) is the real cause, not a label.
-- Birth figure: the handle's position, the front and the crests at T/4, T/2, 3T/4 and T agree with y = A sin 2πf(t − x/v).
-- The (x, y) and (t, y) graphs: λ = 1,0 m, T = 0,50 s, A = 4 cm as described; the check's graph has crests at 0,5, 2,0 and 3,5 m.
-- Simulation run in the preview: at 2,0 Hz λ = 1,00 m and v = 2,0 m/s; the longitudinal wave's marked compressions are at vt − kλ; P moves 5,0 cm across or along and 0 the other way.
-- Experiments 1–3 each vary one parameter and lock the others; the measured keys are in simState; the prediction feedback matches.
-- Every choice has exactly one right option; the sound question asks for the motion caused by the sound, so thermal motion does not spoil it.
+- Recomputed: example 2,4 m/s and 0,80 m; siirto 4,0 s (mistakes 25 and 9); check 2: 2,7 m/s (mistakes 1,35; 0,833; 5,4); junction 1,5 → 0,75 m; retrieval 2,0 Hz; stop question 2,0 m/s.
+- v = λ/T = fλ: derivation, symbols and units right; speed set by the medium is limited to the ideal rope and small amplitude, dispersion and the tsunami named.
+- "Energy, not matter" is limited to the ideal model in theory, summary, conclusion and exit ticket; surface drift is mentioned.
+- Mechanism of the travelling disturbance (each part of the tense rope pulls the next) is the real cause.
+- Figures: birth fronts and handle at T/4, T/2, 3T/4 and T; compressions and rarefactions; λ = 1,0 m and T = 0,50 s graphs; check graph crests at 0,5, 2,0 and 3,5 m; the four option figures match their texts.
+- Simulation code: y = A sin 2πf(t − x/v), zero ahead of the front; the maximum of P computed from the time since arrival is right for wave and pulse.
+- Simulation run in the preview in five settings: λ 2,00, 1,00 (2 Hz) and 1,00 m (small tension); P 5,0 cm across or along and 0 the other way; crest and compression markers correct.
+- Experiments 1–3 each vary one parameter and lock the rest; measured keys exist in simState; feedback numbers match.
+- Every choice has exactly one right option, and the wrong ones' feedback is correct physics.
+- Scope: transverse and longitudinal waves and v = fλ only; light is not used; reflection is left to its chapter.

@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pöydällä on kompassi. Sen yläpuolella kulkee pohjois–eteläsuuntainen kuparijohdin. Johtimeen kytketään virta $3\\,\\text{A}$. Kun johdin on aivan neulan yläpuolella, neula kääntyy lähes poikittain johtimeen nähden. Kun virran suunta vaihdetaan, neula kääntyy toiseen suuntaan. Kun virta katkaistaan, neula palaa osoittamaan pohjoiseen. Kupari ei ole magneettista ainetta: kuparinaula ei tartu magneettiin.",
+      "text": "Pöydällä on kompassi. Sen yläpuolella kulkee pohjois–etelä-suuntainen kuparijohdin. Johtimeen kytketään virta $3\\,\\text{A}$. Kun johdin on aivan neulan yläpuolella, neula kääntyy lähes poikittain johtimeen nähden. Kun virran suunta vaihdetaan, neula kääntyy toiseen suuntaan. Kun virta katkaistaan, neula palaa osoittamaan pohjoiseen. Kupari ei ole magneettista ainetta: kuparinaula ei tartu magneettiin.",
       "question": "Mistä kompassia kääntävä magneettikenttä tulee? Miten saman ilmiön voi tehdä niin voimakkaaksi, että se nostaa autonromun?"
     },
     {
@@ -59,16 +59,16 @@
       "choices": [
         {
           "text": "Se pysyy samana, koska kierroksia ja virtaa on yhtä paljon kuin ennen.",
-          "feedback": "Mallin arvot kumoavat tämän: käämin keskellä $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Kenttä ei riipu kierrosten kokonaismäärästä. Se riippuu siitä, kuinka tiheässä kierrokset ovat. Venytetyssä käämissä kierroksia on metrillä puolet vähemmän."
+          "feedback": "Mallissa käy toisin: käämin keskellä $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Kenttä ei riipu kierrosten kokonaismäärästä. Se riippuu siitä, kuinka tiheässä kierrokset ovat. Venytetyssä käämissä kierroksia on metrillä puolet vähemmän."
         },
         {
           "text": "Se noin puolittuu, koska kierrokset ovat nyt kaksi kertaa harvemmassa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Kierrostiheys $n$ puolittuu arvosta $1000\\,\\tfrac{1}{\\text{m}}$ arvoon $500\\,\\tfrac{1}{\\text{m}}$. Kentän keskellä suurimman osan tuottavat lähellä olevat kierrokset, ja niitä on nyt harvemmassa."
+          "feedback": "Mallissa käy juuri näin: $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Kierrostiheys $n$ puolittuu arvosta $1000\\,\\tfrac{1}{\\text{m}}$ arvoon $500\\,\\tfrac{1}{\\text{m}}$. Kentän keskellä suurimman osan tuottavat lähellä olevat kierrokset, ja niitä on nyt harvemmassa."
         },
         {
           "text": "Se kasvaa, koska pidempi käämi on suurempi magneetti ja sen kenttä on laajempi.",
-          "feedback": "Mallin arvot kumoavat tämän: keskellä $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Pidemmän käämin kenttä ulottuu pidemmälle, mutta se on heikompi. Samat kierrokset jakautuvat pidemmälle matkalle."
+          "feedback": "Mallissa käy toisin: keskellä $B$ pienenee arvosta $2{,}46\\,\\text{mT}$ arvoon $1{,}25\\,\\text{mT}$. Pidemmän käämin kenttä ulottuu pidemmälle, mutta se on heikompi. Samat kierrokset jakautuvat pidemmälle matkalle."
         }
       ]
     },
@@ -88,23 +88,23 @@
         {
           "text": "Yhtä suuri, koska käämin sisällä kenttä on homogeeninen aivan päihin asti.",
           "figure": "fy7-3/opt-axis-flat",
-          "feedback": "Mallin arvot kumoavat tämän: keskellä $B = 2{,}46\\,\\text{mT}$, päässä vain $1{,}25\\,\\text{mT}$. Kenttä on lähes homogeeninen keskiosassa. Päässä toisella puolella ei ole enää kierroksia, ja kenttäviivat levenevät."
+          "feedback": "Mallissa käy toisin: keskellä $B = 2{,}46\\,\\text{mT}$, päässä vain $1{,}25\\,\\text{mT}$. Kenttä on lähes homogeeninen keskiosassa. Päässä toisella puolella ei ole enää kierroksia, ja kenttäviivat levenevät."
         },
         {
           "text": "Noin puolet keskikohdan arvosta, koska kierroksia on enää vain toisella puolella.",
           "figure": "fy7-3/opt-axis-half",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: keskellä $B = 2{,}46\\,\\text{mT}$ ja päässä $1{,}25\\,\\text{mT}$, noin puolet. Keskellä kierroksia on kummallakin puolella, päässä vain toisella."
+          "feedback": "Mallissa käy juuri näin: keskellä $B = 2{,}46\\,\\text{mT}$ ja päässä $1{,}25\\,\\text{mT}$, noin puolet. Keskellä kierroksia on kummallakin puolella, päässä vain toisella."
         },
         {
           "text": "Lähes nolla, koska käämin pää on jo käämin ulkopuolella.",
           "figure": "fy7-3/opt-axis-zero",
-          "feedback": "Mallin arvot kumoavat tämän: päässä $B = 1{,}25\\,\\text{mT}$, noin puolet keskikohdan arvosta $2{,}46\\,\\text{mT}$. Kenttä heikkenee nopeasti vasta käämin ulkopuolella. Kun mennään $2\\,\\text{cm}$ pään ulkopuolelle, kenttä on enää noin $0{,}36\\,\\text{mT}$."
+          "feedback": "Mallissa käy toisin: päässä $B = 1{,}25\\,\\text{mT}$, noin puolet keskikohdan arvosta $2{,}46\\,\\text{mT}$. Kenttä heikkenee nopeasti vasta käämin ulkopuolella. Kun mennään $2\\,\\text{cm}$ pään ulkopuolelle, kenttä on enää noin $0{,}36\\,\\text{mT}$."
         },
         {
           "text": "Suurempi kuin keskellä, koska napojen kohdalla kenttäviivat ovat tiheimmillään.",
           "figure": "fy7-3/opt-axis-up",
-          "feedback": "Mallin arvot kumoavat tämän: päässä $B = 1{,}25\\,\\text{mT}$ on pienempi kuin keskellä $2{,}46\\,\\text{mT}$. Käämin päässä kenttäviivat eivät tihene vaan levenevät, kun ne kääntyvät ulkopuolelle."
+          "feedback": "Mallissa käy toisin: päässä $B = 1{,}25\\,\\text{mT}$ on pienempi kuin keskellä $2{,}46\\,\\text{mT}$. Käämin päässä kenttäviivat eivät tihene vaan levenevät, kun ne kääntyvät ulkopuolelle."
         }
       ]
     },
@@ -224,6 +224,20 @@
       "min": 2
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Mallin rajat: milloin kaava pätee?",
+      "prompt": "Kaava $B = \\mu_0 \\tfrac{NI}{l}$ pätee, kun käämi on paljon pidempi kuin paksu. Aseta $N = 200$, $I = 2{,}0\\,\\text{A}$ ja $x = 0\\,\\text{cm}$. Kirjaa $B$, kun pituus on $10\\,\\text{cm}$, $20\\,\\text{cm}$ ja $40\\,\\text{cm}$. Laske, kuinka monta prosenttia se on kaavan arvosta. Käämin halkaisija on $4{,}0\\,\\text{cm}$. Kuinka pitkä käämin pitää olla, että kaavan virhe on enintään noin $2\\,\\%$?",
+      "model": "Kaava antaa $5{,}03\\,\\text{mT}$, $2{,}51\\,\\text{mT}$ ja $1{,}26\\,\\text{mT}$. Simulaatio antaa $4{,}67\\,\\text{mT}$, $2{,}46\\,\\text{mT}$ ja $1{,}25\\,\\text{mT}$. Ne ovat noin $93\\,\\%$, $98\\,\\%$ ja $99{,}5\\,\\%$ kaavan arvosta. Virhe on noin $2\\,\\%$, kun pituus on $20\\,\\text{cm}$ eli viisi kertaa halkaisija. Virhe pienenee, kun käämi pitenee. Lyhyessä käämissä kenttä jää pienemmäksi, koska kierroksia puuttuu läheltä kummastakin suunnasta. Vertailussa on kaksi laskumallia, ei mittausta.",
+      "criteria": [
+        "Lasken kaavan arvot ja vertaan simulaation lukemia niihin prosentteina.",
+        "Päättelen, että virhe on noin $2\\,\\%$, kun käämin pituus on noin viisi kertaa halkaisija.",
+        "Selitän, miksi lyhyessä käämissä kenttä on kaavan arvoa pienempi."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -232,7 +246,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: Miten käämin keskellä oleva kenttä muuttui, kun sama käämi venytettiin kaksinkertaiseen pituuteen? Mikä suure siis määrää kentän? Miten kenttä muuttui, kun anturi siirtyi keskeltä käämin päähän ja sen ulkopuolelle?",
+      "prompt": "Kirjoita taulukoidesi perusteella: Miten käämin keskellä oleva kenttä muuttui, kun sama käämi venytettiin kaksinkertaiseen pituuteen? Mikä suure siis määrää kentän? Miten kenttä muuttui, kun anturi siirtyi keskeltä käämin päähän ja sen ulkopuolelle? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia, ja yksi mallin oletus.",
       "model": "Kun $200$ kierroksen käämi venytettiin $20\\,\\text{cm}$:stä $40\\,\\text{cm}$:iin, keskikohdan kenttä pieneni noin puoleen. Mallin arvot olivat $2{,}46\\,\\text{mT}$ ja $1{,}25\\,\\text{mT}$. Samalla kierrostiheys $n = N : l$ puolittui. Kenttää ei siis määrää kierrosten kokonaismäärä vaan kierrostiheys ja virta. Kokeessa 2 kenttä pysyi lähes samana käämin keskiosassa ($2{,}46\\,\\text{mT}$ keskellä ja $2{,}41\\,\\text{mT}$ kohdassa $5\\,\\text{cm}$). Käämin päässä kenttä oli noin puolet ($1{,}25\\,\\text{mT}$), ja käämin ulkopuolella se heikkeni nopeasti. Pitkän käämin sisällä kenttä on siis lähes homogeeninen, mutta ei aivan päihin asti. Mallissa ei ole rautasydäntä eikä Maan kenttää.",
       "criteria": [
         "Vertaan kokeen 1 lukuja ja kerron, että kaksinkertainen pituus noin puolitti kentän.",
@@ -248,7 +262,7 @@
       "title": "Mittaus: tyhjiön permeabiliteetti käämistä",
       "source": "example",
       "figure": "fy7-3/coil-fit",
-      "text": "Ryhmä mittasi magneettivuon tiheyden käämin keskeltä magneettikenttäanturilla. Käämissä on $N = 320$ kierrosta. Käämin pituus mitattiin viivaimella: $l = 16{,}0\\,\\text{cm}$, epävarmuus $\\Delta l = 0{,}2\\,\\text{cm}$. Käämin halkaisija on $3{,}0\\,\\text{cm}$. Virtaa muutettiin virtalähteellä, ja jokaisella virralla kirjattiin lukemat.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0{,}00$ | $0{,}04$ |\n| $0{,}50$ | $1{,}27$ |\n| $1{,}00$ | $2{,}51$ |\n| $1{,}50$ | $3{,}69$ |\n| $2{,}00$ | $4{,}99$ |\n| $2{,}50$ | $6{,}20$ |\n\nVernier Graphical Analysis sovitti pisteisiin suoran $B = k I + B_0$. Ohjelma ilmoitti kulmakertoimeksi $k = 2{,}465\\,\\tfrac{\\text{mT}}{\\text{A}}$, sen epävarmuudeksi $\\Delta k = 0{,}012\\,\\tfrac{\\text{mT}}{\\text{A}}$ ja vakiotermiksi $B_0 = 0{,}035\\,\\text{mT}$. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä ole täsmälleen samalla suoralla, koska mittauksessa on epävarmuutta.",
+      "text": "Pitkän käämin keskellä $B = \\mu_0 \\tfrac{N I}{l}$. Tässä $\\mu_0$ on tyhjiön permeabiliteetti, joka on luonnonvakio. Ryhmä määritti sen mittaamalla. Ryhmä mittasi magneettivuon tiheyden käämin keskeltä magneettikenttäanturilla. Käämissä on $N = 320$ kierrosta. Käämin pituus mitattiin viivaimella: $l = 16{,}0\\,\\text{cm}$, epävarmuus $\\Delta l = 0{,}2\\,\\text{cm}$. Käämin halkaisija on $3{,}0\\,\\text{cm}$. Virtaa muutettiin virtalähteellä, ja jokaisella virralla kirjattiin lukemat.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0{,}00$ | $0{,}04$ |\n| $0{,}50$ | $1{,}27$ |\n| $1{,}00$ | $2{,}51$ |\n| $1{,}50$ | $3{,}69$ |\n| $2{,}00$ | $4{,}99$ |\n| $2{,}50$ | $6{,}20$ |\n\nVernier Graphical Analysis sovitti pisteisiin suoran $B = k I + B_0$. Ohjelma ilmoitti kulmakertoimeksi $k = 2{,}465\\,\\tfrac{\\text{mT}}{\\text{A}}$, sen epävarmuudeksi $\\Delta k = 0{,}012\\,\\tfrac{\\text{mT}}{\\text{A}}$ ja vakiotermiksi $B_0 = 0{,}035\\,\\text{mT}$. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä ole täsmälleen samalla suoralla, koska mittauksessa on epävarmuutta.",
       "question": {
         "type": "numeric",
         "prompt": "Määritä mittauksesta tyhjiön permeabiliteetti $\\mu_0$. Anna vastaus muodossa $\\ldots \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kirjoita siis vastaukseksi kerroin.",
@@ -256,7 +270,7 @@
         "unit": "· 10⁻⁶ Vs/(Am)",
         "tolerance": 0.02,
         "hints": [
-          "Pitkän käämin keskellä $B = \\mu_0 \\tfrac{N}{l} I$. Kun $B$ piirretään virran $I$ funktiona, mikä tekijä on suoran kulmakerroin $k$?",
+          "Kun $B$ piirretään virran $I$ funktiona, mikä tekijä yhtälössä $B = \\mu_0 \\tfrac{N I}{l}$ on suoran kulmakerroin $k$?",
           "Kulmakerroin on $k = \\mu_0 \\tfrac{N}{l}$, joten $\\mu_0 = k l : N$. Muunna ensin $k$ yksikköön $\\tfrac{\\text{T}}{\\text{A}}$ ja $l$ metreiksi.",
           "$$\\begin{aligned} \\mu_0 &= 2{,}465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}} \\cdot 0{,}160\\,\\text{m} \\\\ &: 320 \\end{aligned}$$."
         ],
@@ -351,7 +365,7 @@
         },
         {
           "text": "Laskussa ei ole virhettä. Käämin kenttä on tavallisesti yhtä heikko kuin Maan kenttä.",
-          "feedback": "Koulun käämien kentät ovat tyypillisesti millitesloja, satoja kertoja Maan kenttää voimakkaampia. Tarkista yksiköt: vakion $\\mu_0$ yksikkö vaatii pituuden metreinä."
+          "feedback": "Koulun käämien kentät ovat tyypillisesti millitesloja, kymmeniä kertoja tai noin sata kertaa Maan kenttää voimakkaampia. Tarkista yksiköt: vakion $\\mu_0$ yksikkö vaatii pituuden metreinä."
         }
       ]
     },

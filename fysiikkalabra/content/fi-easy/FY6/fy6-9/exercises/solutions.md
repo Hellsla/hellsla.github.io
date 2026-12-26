@@ -14,9 +14,9 @@
 **Kysytty:** varaus $Q$ coulombeina
 **Periaate:** Kapasiteetti on varaus, jonka akku siirtää täydestä tyhjäksi. Ampeeritunti on varaus, jonka virta $1\,\text{A}$ siirtää tunnissa. Se muunnetaan coulombeiksi sijoittamalla $1\,\text{A} = 1\,\text{C/s}$ ja $1\,\text{h} = 3600\,\text{s}$.
 **Kaava:** $Q = It$
-**Muunnokset:** $3000\,\text{mAh} = 3000 \cdot 0{,}001\,\text{Ah} = 3{,}000\,\text{Ah}$ ja $1\,\text{Ah} = 1\,\text{A} \cdot 3600\,\text{s}$
-**Sijoitus:** $Q = 3{,}000\,\text{A} \cdot 3600\,\text{s} = 10\,800\,\text{C}$
-**Vastaus:** $1{,}080 \cdot 10^{4}\,\text{C}$, neljä merkitsevää numeroa kuten kapasiteetissa $3000\,\text{mAh}$.
+**Muunnokset:** $3000\,\text{mAh} = 3000 \cdot 0{,}001\,\text{Ah} = 3{,}0\,\text{Ah}$ ja $1\,\text{Ah} = 1\,\text{A} \cdot 3600\,\text{s}$
+**Sijoitus:** $Q = 3{,}0\,\text{A} \cdot 3600\,\text{s} = 10\,800\,\text{C}$
+**Vastaus:** $1{,}1 \cdot 10^{4}\,\text{C}$, kaksi merkitsevää numeroa: kapasiteetti $3000\,\text{mAh}$ luetaan tässä kahden numeron arvoksi $3{,}0\,\text{Ah}$.
 **Järkevyys:** Yksi ampeeritunti on $3600\,\text{C}$. Kolme ampeerituntia on kolme kertaa niin paljon, $10\,800\,\text{C}$. Coulombeina luku on suuri, koska tunnissa on $3600$ sekuntia.
 
 ## fy6-9-L1-03
@@ -213,7 +213,7 @@ Akkuun varastoituu kemiallisena energiana vain lähdejännitteen osuus $EI$. Akk
 Silloin erotus $U_\text{lat} - E$ pienenee, joten latausvirta $I = \dfrac{U_\text{lat} - E}{R + R_\text{s}}$ pienenee. Litiumioniakun laturi lisäksi rajoittaa jännitteensä akulle sopivaan arvoon. Se pienentää virtaa latauksen lopussa. Loppuosa varauksesta siirtyy siis pienemmällä teholla kuin $120\,\text{W}$.
 
 Erillinen huomautus: pistorasiasta otettu energia on vielä suurempi, koska myös laturissa muuttuu osa energiasta sisäenergiaksi.
-**Kohta d):** Nämä kaksi ohjetta valitset itse aineistosta, jonka olet lukenut. Alla on kaksi esimerkkiä tyypillisistä litiumioniakkujen latausohjeista. Tarkista sanamuoto aineistosta. Syyt ovat tämän ratkaisun omia fysiikan perusteluja, eivät aineiston perusteluja. Mitkä tahansa kaksi aineiston latausohjetta kelpaavat, kun annat kummallekin fysikaalisen syyn.
+**Kohta d):** Nämä kaksi ohjetta valitset itse aineistosta, jonka olet lukenut. Alla on kaksi esimerkkiä tyypillisistä litiumioniakkujen latausohjeista. Syyt ovat tämän ratkaisun omia fysiikan perusteluja, eivät aineiston perusteluja. Mitkä tahansa kaksi aineiston latausohjetta kelpaavat, kun annat kummallekin fysikaalisen syyn.
 
 Akkujen latausohjeissa neuvotaan tyypillisesti esimerkiksi, että akku ladataan vain sen omalla laturilla tai laturilla, joka varmasti sopii laitteelle. Fysiikan perusteella latausvirta on $I = \dfrac{U_\text{lat} - E}{R + R_\text{s}}$. Akun sisäinen resistanssi on pieni. Siksi jo vähän liian suuri laturin jännite tekee virrasta suuren.
 
@@ -224,7 +224,7 @@ Toinen tyypillinen ohje on, että akkua ladataan, kun joku on paikalla, ja palam
 
 Oikosulku tarkoittaa, että virta pääsee kulkemaan hyvin pienen resistanssin läpi. Jos kenno on vaurioitunut, sen sisälle voi syntyä oikosulku. Silloin varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Kun ihminen on paikalla, hän huomaa kuumenemisen ajoissa.
 
-Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty, vaikka akku kuumenee. Kolmas esimerkki: kylmää akkua ei tyypillisesti ladata. Syytä tähän ei anneta, koska se jää tämän luvun fysiikan ulkopuolelle.
+Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty, vaikka akku kuumenee. Kolmas esimerkki: kylmää akkua ei tyypillisesti ladata.
 **Vastaus:** $4{,}2\,\text{h}$ on lyhin latausaika. Akun energia on $504\,\text{Wh} \approx 0{,}50\,\text{kWh}$ eli $1{,}8\,\text{MJ}$. Tuloksissa on kaksi merkitsevää numeroa kuten jännitteessä $36\,\text{V}$ ja kapasiteetissa $14\,\text{Ah}$.
 **Järkevyys:** Sama aika saadaan toista reittiä. Latausvirta olisi $I = 120\,\text{W} : 36\,\text{V} \approx 3{,}33\,\text{A}$, ja $t = 14\,\text{Ah} : 3{,}33\,\text{A} \approx 4{,}2\,\text{h}$. Energia $504\,\text{Wh}$ riittäisi $1000\,\text{W}$:n vedenkeittimelle noin puoleksi tunniksi, koska $504\,\text{Wh} : 1000\,\text{W} \approx 0{,}50\,\text{h}$. Sähköpyörän akku ladataan tavallisesti muutamassa tunnissa, joten suuruusluokka on oikea.
 

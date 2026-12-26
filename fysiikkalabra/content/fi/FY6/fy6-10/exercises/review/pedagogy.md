@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: faa67adc4eee7c81
+CONTENT-HASH: ab4bc64898dc7337
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi/FY6/fy6-10/exercises/exercises.json:348 — "Kerroin $8{,}2$ on yli $3$" ei kerro, miksi raja on 3, ja opiskelija voi odottaa rajaa 5. — "Suuruusluokassa pyöristyksen raja on noin $3$ ($\sqrt{10} \approx 3{,}2$). Kerroin $8{,}2$ ylittää sen, joten pyöristetään ylöspäin."
-- content/fi/FY6/fy6-10/exercises/solutions.md:282 — ratkaisu siirtyy arvosta $8{,}2 \cdot 10^{-8}\,\text{N}$ suuruusluokkaan $10^{-7}\,\text{N}$ sanomatta pyöristyssääntöä. — lisää sama virke Vastaus-kohtaan.
-- content/fi/FY6/fy6-10/exercises/exercises.json:360 — "eikä se vastaa mitään vaihtoehtoa" paljastaa vastauksen poissulkemalla (edellisen kierroksen huomio). — poista lauseen loppu.
+- exercises.json:378 — carried over: "yli $3$" does not say why the limit is 3 — "Suuruusluokan raja on noin $3$ ($\sqrt{10} \approx 3{,}2$), ja $8{,}2$ ylittää sen."
+- solutions.md, same task — carried over: add that sentence where 8,2·10^-8 N becomes 10^-7 N.
+- exercises.json:390 — carried over: "eikä se vastaa mitään vaihtoehtoa" gives the answer away by elimination — delete the clause.
+- solutions.md fy6-10-L2-10 Periaate — "toinen varaus $q_\text{A}$ supistuu" is hard to parse — "yhteinen $20\,\text{nC}$:n varaus supistuu".
 
 ## Checked
-- Delta only: L1-02 unit feedback change is typography ($k$ in math), meaning unchanged.
-- Polish items carried over; their lines are untouched by this diff.
+- Delta: testivaraus matches the glossary; the graph reading and rounding in the two-sphere solution are now consistent and followable.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

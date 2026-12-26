@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dd6cb836fb5b6a88
+CONTENT-HASH: 4173a5f3e57d151a
 
 ## Blocking
 None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Change since 2c4550727dc243fb: the ranges are now U 1.000–1.499 V and I 20.0–74.9 mA. The three language files are unchanged.
-- Regenerated table, all 600 rows recomputed with my own formulas: every answer and its rounding agree. All 8 hand tests recomputed: all agree.
-- The rounded limit is 0.007–0.009 V or 0.5–0.9 mA in every row; none starts with 1, so one significant figure agrees with the chapter's rule. My earlier Polish point is fixed.
-- Error values recomputed: every one is the mistake its feedback names, in every row.
-- Readings fit the stated resolution (0.001 V, 0.1 mA) and range (2 V, 200 mA).
-- Formula Δx = p·x + 2r agrees with fy6-2.
+- Change since the last PASS (Answer): one significant figure, or two if the first figure is 1. This is the rule of chapter fy6-2 (its worked result ±0.010 V), and the three languages agree.
+- All 600 rows recomputed with exact decimals (p·x + 2r): answers, rounding and error values agree. All 8 hand tests agree.
+- Unrounded limits are 0.0070–0.0095 V and 0.451–0.949 mA; no row rounds to a first figure 1, so one figure is right in every row.
+- Error values: the percentage part alone and the two digits alone, as their feedback says; none lies within 5 % of the right answer.
+- Readings fit the ranges (2 V, 200 mA) and the resolutions (0.001 V, 0.1 mA).
+- Hash the same at the start and at the end.

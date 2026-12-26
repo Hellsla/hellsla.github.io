@@ -452,7 +452,7 @@
     {
       "id": "fy7-6-L3-06",
       "level": 3,
-      "text": "Samaan alumiiniputkeen pudotetaan $45\\,\\text{g}$:n magneetti. Kuvaajasta näet, kuinka suuri jarruttava voima magneettiin kohdistuu eri vauhdeilla. Magneetin vauhti kasvaa, kunnes se putoaa tasaisella vauhdilla. Kuinka suuri tämä vauhti on? Lue tarvittavat arvot kuvaajasta.",
+      "text": "Alumiiniputkeen pudotetaan $45\\,\\text{g}$:n magneetti. Kuvaajasta näet, kuinka suuri jarruttava voima magneettiin kohdistuu eri vauhdeilla. Magneetin vauhti kasvaa, kunnes se putoaa tasaisella vauhdilla. Kuinka suuri tämä vauhti on? Lue tarvittavat arvot kuvaajasta.",
       "figure": "fy7-6/brake-task",
       "answer": 0.28,
       "unit": "m/s",

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 36c15b427d1a7ad7
+CONTENT-HASH: ca83e0a25062c262
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: the changes are `"exact": true` on L2-08 (10 electrons) and one sentence of the L1-07 model answer. Unchanged tasks stand on the earlier PASS.
-- L2-08: 1s, 2s and 2p hold 2 + 2 + 6 = 10 electrons, a count, so the exact check is right.
-- L1-07 model answer: "Mittalaitteen kohina ei kelpaa selitykseksi, koska jokainen piste on yhtä pätevä mittaustulos" refutes the reason that the wrong option gives; the old sentence refuted an option the task does not have.
-- The rest of the model answer (distribution, densest near the nucleus, not a path) is right and unchanged.
-- Answers, units, tolerances and the exact setting of all count tasks are the same as in the Finnish set.
-- Hash read once, after the last change of the set.
+- Delta: hc/3,40 eV = 364,70 nm, rounded down to 364 nm; a 365 nm photon has 3,397 eV < 3,40 eV, so the added reason is right.
+- The series limit n → ∞ is the same energy, so the same 364 nm in L3 is consistent.
+- String task: 1,6 / 0,80 / 0,53 m and 40 / 80 / 120 Hz; two figures fit 0,80 m and 64 m/s; the unrounded 0,5333 m is used in the calculation.

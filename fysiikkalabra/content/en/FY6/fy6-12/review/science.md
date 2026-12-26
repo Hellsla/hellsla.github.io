@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: acb4b6e5f8bc69a8
+CONTENT-HASH: 8b5337128adc13c2
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: v = 42.0 km/s recomputed; the split sentence keeps the comparison with the rocket exhaust.
+- batch delta review: the English prompt's new last sentence agrees with the last criterion and the model answer's end. Experiment 2, now core, is set up as in Finnish (500 V and 5.0 cm locked, only the particle varies) and the conclusion needs it. 309 and 13 262 km/s, 500 and 1000 eV recomputed, right. Simulation not rerun.

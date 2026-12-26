@@ -30,7 +30,7 @@ Jousi venyy $3{,}0\,\text{cm}$, kun siihen vaikuttaa $4{,}0\,\text{N}$:n voima. 
 Venymä on suoraan verrannollinen voimaan. Voima on kolminkertainen, joten venymä on $3 \cdot 3{,}0\,\text{cm} = 9{,}0\,\text{cm}$.
 ```
 
-<svg data-fig="force-extension" viewBox="0 0 600 330" role="img" aria-label="Kuvaaja mittakaavassa: jousen venymä x senttimetreinä voiman F funktiona, kun F on 0–11 N. Mittauspisteet 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm ovat samalla origon kautta kulkevalla suoralla; katkoviivat näyttävät pisteiden arvot akseleilla." style="max-width:100%;font-size:24px">
+<svg data-fig="force-extension" viewBox="0 0 600 330" role="img" aria-label="Kuvaaja mittakaavassa: jousen venymä x senttimetreinä voiman F funktiona, kun F on 0–11 N. Pisteet 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm ovat samalla origon kautta kulkevalla suoralla; katkoviivat näyttävät pisteiden arvot akseleilla." style="max-width:100%;font-size:24px">
   <line x1="179.5" y1="290" x2="179.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="267.5" y1="290" x2="267.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="355" y1="290" x2="355" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

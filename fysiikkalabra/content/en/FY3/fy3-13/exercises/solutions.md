@@ -147,11 +147,11 @@ It is not the freezing point of water ($273.15\,\text{K}$), and it should not be
 **Given:** the boiling point of nitrogen $\theta = -195.8\,{}^\circ\text{C}$
 **Find:** the same temperature in kelvins, $T$
 **Principle:** The size of a degree is the same on the Celsius and kelvin scales, but the zero points differ: the zero of the kelvin scale is absolute zero. So the conversion is only a shift.
-**Formula:** $T = \theta + 273.15$
+**Formula:** $T/\text{K} = \theta/{}^\circ\text{C} + 273.15$
 **Conversions:** The temperature $0\,{}^\circ\text{C}$ is $273.15\,\text{K}$, so $273.15$ is added to the Celsius value and the unit becomes kelvin.
 **Substitution:** $T = (-195.8 + 273.15)\,\text{K} = 77.35\,\text{K} \approx 77.4\,\text{K}$
 **Answer:** $77.4\,\text{K}$, to the tenth, like $-195.8\,{}^\circ\text{C}$; the exact $273.15$ does not limit.
-**Reasonableness:** The result is positive, as a kelvin temperature should be, and clearly below the freezing point of water, $273.15\,\text{K}$. Check back: $77.4\,\text{K} - 273.15\,\text{K} = -195.75\,{}^\circ\text{C} \approx -195.8\,{}^\circ\text{C}$.
+**Reasonableness:** The result is positive, as a kelvin temperature should be, and clearly below the freezing point of water, $273.15\,\text{K}$. Check back: $77.4 - 273.15 = -195.75$, that is $\theta = -195.75\,{}^\circ\text{C} \approx -195.8\,{}^\circ\text{C}$.
 
 ## fy3-13-L1-08
 **Find:** what extrapolation means when a line fitted to the measurement points is extended to $p = 0$.
@@ -245,13 +245,14 @@ $$\begin{aligned} k &= \dfrac{(180.5 - 109.0)\,\text{kPa}}{(225 - 25)\,{}^\circ\
 
 $$\begin{aligned} \Delta\theta_{0,\text{B}} &= \dfrac{(-258.44 + 279.90)\,{}^\circ\text{C}}{2} \\ &= 10.73\,{}^\circ\text{C} \end{aligned}$$
 
-**Answer:** The uncertainty of series B is $10.7\,{}^\circ\text{C}$; three significant figures, because the pressures are given to four figures and the difference of the extreme values, $21.46\,{}^\circ\text{C}$, is known to three. The uncertainty of series A is about $30\,{}^\circ\text{C}$. The results are $\theta_{0,\text{A}} = -272 \pm 30\,{}^\circ\text{C}$ and $\theta_{0,\text{B}} = -269 \pm 11\,{}^\circ\text{C}$.
+The reported value is the one given by the best-fit line. With two points the best line passes through the measured pressures: in series A $\theta_0 = 25\,{}^\circ\text{C} - \dfrac{108.0\,\text{kPa}}{22.0\,\text{kPa}/60\,{}^\circ\text{C}} = -269.5\,{}^\circ\text{C}$ and in series B $\theta_0 = 25\,{}^\circ\text{C} - \dfrac{108.0\,\text{kPa}}{73.5\,\text{kPa}/200\,{}^\circ\text{C}} = -268.9\,{}^\circ\text{C}$.
+**Answer:** The uncertainty of series B is $11\,{}^\circ\text{C}$ (more precisely $10.73\,{}^\circ\text{C}$), since an uncertainty is given with two significant figures. The uncertainty of series A is about $30\,{}^\circ\text{C}$. The results are $\theta_{0,\text{A}} = -270 \pm 30\,{}^\circ\text{C}$ and $\theta_{0,\text{B}} = -269 \pm 11\,{}^\circ\text{C}$.
 **Model answer (b):** The measurement range of series B is $200\,{}^\circ\text{C}$ wide and that of series A $60\,{}^\circ\text{C}$, and the uncertainty of B is only about a third of the uncertainty of A.
 
 The same pressure uncertainty $\pm 1.0\,\text{kPa}$ affects the slope less the longer the interval from which it is calculated, and a small error in the slope grows in extrapolation. So a wider measurement range reduces the uncertainty.
 
 The interval of each series contains the value $-273.15\,{}^\circ\text{C}$ (A: $-302\ldots -243\,{}^\circ\text{C}$, B: $-280\ldots -258\,{}^\circ\text{C}$), so the results are consistent with the accepted value. The interval is an estimate, and it assumes that the pressure stays linear also outside the measured range.
-**Reasonableness:** The ratio of the widths of the ranges is $200:60 \approx 3.3$ and the ratio of the uncertainties $29.75:10.73 \approx 2.8$, so the uncertainty decreases roughly in step with the increase in width. The midpoints of the intervals of the series, $-272\,{}^\circ\text{C}$ and $-269\,{}^\circ\text{C}$, are close to each other and close to the value $-273.15\,{}^\circ\text{C}$.
+**Reasonableness:** The ratio of the widths of the ranges is $200:60 \approx 3.3$ and the ratio of the uncertainties $29.75:10.73 \approx 2.8$, so the uncertainty decreases roughly in step with the increase in width. The values of the best-fit lines, $-269.5\,{}^\circ\text{C}$ and $-268.9\,{}^\circ\text{C}$, are close to each other and close to the value $-273.15\,{}^\circ\text{C}$.
 
 ## fy3-13-L3-05
 **Given:** the calibration points from the table, the first $(\theta_1, p_1) = (0\,{}^\circ\text{C};\ 100.4\,\text{kPa})$ and the last $(\theta_2, p_2) = (100\,{}^\circ\text{C};\ 137.0\,\text{kPa})$; the pressure read in the freezer $p = 94.0\,\text{kPa}$ and its uncertainty $\Delta p = 1.0\,\text{kPa}$
@@ -333,7 +334,7 @@ The horizontal axis of the graph does not reach the zero-pressure point, so the 
 
 The temperature of the graph is in degrees Celsius, so the kelvin temperature must first be converted to degrees Celsius.
 **Reading the graph:** The first point is at a crossing of the grid, $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$, and the last is slightly above the $100\,\text{kPa}$ line, $(100\,{}^\circ\text{C};\ 102.5\,\text{kPa})$. From these the slope of the line is calculated, and the line is continued to the left. Drawing the line by eye gives a value of $53$–$57\,\text{kPa}$, which is accepted.
-**Formula:** $$\begin{aligned} \theta &= T - 273.15\,\text{K} \\ k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ p &= p_1 + k(\theta - \theta_1) \end{aligned}$$
+**Formula:** $$\begin{aligned} \theta/{}^\circ\text{C} &= T/\text{K} - 273.15 \\ k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ p &= p_1 + k(\theta - \theta_1) \end{aligned}$$
 **Conversions:** $\theta = 200 - 273.15 = -73.15\,{}^\circ\text{C}$
 **Substitution:** $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, and $$\begin{aligned} p &= 75\,\text{kPa} \\ &+ 0.275\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot (-73.15 - 0)\,{}^\circ\text{C} \\ &= 75\,\text{kPa} - 20.1\,\text{kPa} \\ &= 54.9\,\text{kPa} \end{aligned}$$
 **Answer:** $p \approx 55\,\text{kPa}$, two significant figures, because the pressure read from the graph is accurate to about $1\,\text{kPa}$.

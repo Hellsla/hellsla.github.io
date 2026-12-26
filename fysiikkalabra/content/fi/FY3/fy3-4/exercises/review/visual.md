@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 265cacc52f973511
+CONTENT-HASH: 08a77b6cd7d53fe5
 
 ## Blocking
+(none)
 
 ## Polish
+- [Minor] fy3-4 solutions.md, 5-24 Annettu — "neljässä yhtä korkeassa osassa, joiden korkeus on 5,00 m" says the height twice over — write "neljässä osassa, joista jokaisen korkeus on $5{,}00\,\text{m}$".
 
 ## Checked
-- Delta (swapped volumes in the 5-16 table): open-exercises-L2-1280-5 (table and solution), -6, -7.
-- Table, decimal commas and solution volumes render consistently; nothing clipped. Contact sheets not opened.
+- Delta: cards 5-1, 5-4, 5-19, 5-23, 5-24 at 390 px, solutions open; 5-24 also at 1280 px.
+- Tables, "Taulukon lukeminen" and chains render; nothing clipped.
+- Own captures from the current preview page (packet contact sheets not opened). Hash same at start and end.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

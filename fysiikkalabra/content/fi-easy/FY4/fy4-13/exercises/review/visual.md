@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5f2e060547079e71
+CONTENT-HASH: 6af9c3fb6e2eb362
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 7-18 Voimakuvio: the text lists the wheel's forces, but the diagram draws only the cabin and counterweight — add the wheel or drop that sentence.
-- [Minor] 7-18 Sijoitus, 390 px: $T$ stands alone on the first line and $\cdot\,9{,}81\,\text{m/s}^2$ on its own line — put $T =$ with the fraction.
-- [Minor] 7-21 task, 390 px: the data table caption wraps to one or two words per line (shared table style).
+- [Minor] 7-18 Voimakuvio — the text lists the pulley's forces, but the diagram draws only the car and counterweight — draw the pulley or drop that sentence.
+- [Minor] 7-18 Sijoitus, 390 px — T stands alone on its row and "· 9,81 m/s²" on its own row — keep "T =" with the fraction.
 
 ## Checked
-- Delta, 390 px, details opened, own element captures of the built preview: 7-18 and 7-21 cards, figures vaunut, ex-atwood, ex-kaksi-koetta.
-- 7-18 answer $18\,800\,\text{N}$ consistent in the Vastaus box; vaunut figure clear, arrow pairs equal.
-- Reworded choice feedback judged from the diff only. No .katex-error. 1280 px and other tasks not re-captured.
+- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
+- 390 px: 7-6, 7-7, 7-17, 7-18, 7-23. 1280 px: 7-18.
+- The new sentence about motor and brake is clear; "lähes suoralla" matches both graphs.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

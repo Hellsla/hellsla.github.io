@@ -3,7 +3,7 @@
   "slides": [
     {"type": "title", "id": "otsikko", "title": "Uniform motion: speed, position and graphs", "eyebrow": "FY1 · Chapter 5", "fig": "kalvo/title", "keys": ["**Uniform motion** and **speed**", "$s = s_0 + vt$", "**$(t, s)$ graph**"], "notes": "Ask: how do we know where Voyager 2 is today, even though no telescope can see it?"},
 
-    {"type": "pohdi", "id": "herate", "title": "Where will the probe be next year?", "left": [{"p": "The Voyager 2 probe is more than $20$ billion kilometres from the Sun.", "f": false}, {"p": "Still, its position can be calculated in advance for any day.", "f": false}, {"p": "What do we need to know for the calculation?"}], "notes": "Collect suggestions: initial position, speed, time. We return to this in the example.", "right": [{"fig": "kalvo/voyager-q", "f": false}], "cols": "c46"},
+    {"type": "pohdi", "id": "herate", "title": "Where will the probe be next year?", "left": [{"p": "The Voyager 2 probe is more than $20$ billion kilometres from the Sun.", "f": false}, {"p": "Still, its position can be predicted years ahead.", "f": false}, {"p": "What do we need to know for the calculation?"}], "notes": "Collect suggestions: initial position, speed, time. We return to this in the example.", "right": [{"fig": "kalvo/voyager-q", "f": false}], "cols": "c46"},
 
     {"type": "muistiinpano", "id": "tasainen", "title": "Uniform motion", "cols": "c46", "left": [{"p": "**Uniform motion:** motion along a straight line at **constant speed**.", "f": false}, {"p": "In equal intervals of time, the object travels equal distances."}, {"p": "**Speed** tells you how far the object travels in one second."}, {"p": "The unit is metres per second, $\\text{m/s}$."}], "right": [{"fig": "kalvo/motion", "f": false}], "pen": true},
 

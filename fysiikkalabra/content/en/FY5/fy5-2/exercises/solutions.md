@@ -5,7 +5,7 @@
 
 In the free-body diagram the forces acting on the bar are the force of the hand $F_\text{h}$ downwards, the force of the nail $F_\text{n}$ downwards on the other side of the pivot and the force of the support upwards at the pivot; the lever arm of the support force is zero, so it does not appear in the moment condition.
 
-The bar is light, so its weight is neglected. The force of the hand rotates the bar in one direction and the force of the nail in the other.
+The bar is light, so its weight is neglected. In the figure the force of the hand rotates the bar clockwise and the force of the nail anticlockwise. In this solution clockwise is chosen as positive.
 **Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{h} r_\text{h} - F_\text{n} r_\text{n} &= 0 \\ F_\text{n} &= \dfrac{F_\text{h} r_\text{h}}{r_\text{n}} \end{aligned}$$
 **Conversions:** None needed: the force is in newtons and the lever arms in metres.
 **Substitution:** $F_\text{n} = \dfrac{80\,\text{N} \cdot 0.60\,\text{m}}{0.050\,\text{m}} = \dfrac{48\,\text{Nm}}{0.050\,\text{m}} = 960\,\text{N}$
@@ -188,7 +188,7 @@ The force $N_2$ of the right end drops out of the moment condition. The moment c
 b) In the moment condition about the right end the weight of the person is multiplied by the lever arm $L - x$, which decreases steadily as $x$ grows, and the moment of the weight of the plank is constant.
 
 Therefore $N_1$ decreases linearly as $x$ increases: each metre to the right lowers the reading of the left sensor by $\dfrac{m g}{L}$.
-**Reasonableness:** The line meets the $N_1$ axis at $x = 0$ at the value $556\,\text{N} + 0.50\,\text{m} \cdot 202.5\,\text{N/m} \approx 657\,\text{N}$. Theory gives the same: when the person is on the left sensor, the sensor carries the whole weight of the person and half the weight of the plank, $61.9\,\text{kg} \cdot 9.81\,\text{m/s}^2 + 49.05\,\text{N} = 656.6\,\text{N}$.
+**Reasonableness:** The line meets the $N_1$ axis at $x = 0$ at the value $556\,\text{N} + 0.50\,\text{m} \cdot 202.5\,\text{N/m} \approx 657\,\text{N}$. Theory gives the same: when the person is on the left sensor, the sensor carries the whole weight of the person and half the weight of the plank, $61.9\,\text{kg} \cdot 9.81\,\text{m/s}^2 + 49.05\,\text{N} \approx 656.3\,\text{N}$.
 
 ## fy5-2-L2-06
 **Given:** bench $L = 2.40\,\text{m}$, $m_\text{b} = 14.0\,\text{kg}$, centre of mass in the middle, that is at $1.20\,\text{m}$; legs at $0.20\,\text{m}$ and $2.20\,\text{m}$; person $m_\text{pers} = 72.0\,\text{kg}$ at $0.60\,\text{m}$; $g = 9.81\,\text{m/s}^2$
@@ -204,7 +204,7 @@ The centre of mass is $1.20\,\text{m} - 0.20\,\text{m} = 1.00\,\text{m}$ from th
 **Conversions:** None needed: the masses are in kilograms and the lever arms in metres. The lever arms from the left leg are $r_\text{b} = 1.00\,\text{m}$, $r_\text{pers} = 0.40\,\text{m}$ and $r_2 = 2.00\,\text{m}$.
 **Substitution:** The weights are $G_\text{b} = 14.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 137.3\,\text{N}$ and $F_\text{pers} = 72.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 706.3\,\text{N}$. The moments are $G_\text{b} r_\text{b} = 137.3\,\text{N} \cdot 1.00\,\text{m} = 137.3\,\text{Nm}$ and $F_\text{pers} r_\text{pers} = 706.3\,\text{N} \cdot 0.40\,\text{m} = 282.5\,\text{Nm}$, together $419.9\,\text{Nm}$. So $N_2 = \dfrac{419.9\,\text{Nm}}{2.00\,\text{m}} = 209.9\,\text{N}$
 **Answer:** a) The student forgot the weight $G_\text{b}$ of the bench itself. Its lever arm about the left leg is $1.00\,\text{m}$, so its moment is not zero and it must not be left out; only the force of the left leg itself drops out, because its lever arm is zero. b) $210\,\text{N}$, three significant figures like the initial values.
-**Reasonableness:** The total weight is $$86.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 843.7\,\text{N}$$, so from the sum of the forces the left leg carries $$843.7\,\text{N} - 209.9\,\text{N} = 633.8\,\text{N}$$. About the right leg the moments cancel: the moment of the left leg is $$633.8\,\text{N} \cdot 2.00\,\text{m} = 1267.6\,\text{Nm}$$, the moment of the weight of the bench $137.3\,\text{Nm}$ and the moment of the force of the person $$706.3\,\text{N} \cdot 1.60\,\text{m} = 1130.1\,\text{Nm}$$, together $1267.4\,\text{Nm}$. The person sits nearer the left leg, so it carries more.
+**Reasonableness:** The total weight is $$86.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 843.7\,\text{N}$$, so from the sum of the forces the left leg carries $$843.66\,\text{N} - 209.93\,\text{N} = 633.73\,\text{N}$$. About the right leg the moments cancel: the moment of the left leg is $$633.73\,\text{N} \cdot 2.00\,\text{m} = 1267.5\,\text{Nm}$$, the moment of the weight of the bench $137.3\,\text{Nm}$ and the moment of the force of the person $$706.3\,\text{N} \cdot 1.60\,\text{m} = 1130.1\,\text{Nm}$$, together $1267.5\,\text{Nm}$. The person sits nearer the left leg, so it carries more.
 
 ## fy5-2-L2-07
 **Given:** measurement points of the table $(m;\ x)$: $(50.0\,\text{g};\ 35.8\,\text{cm})$, $(100.0\,\text{g};\ 28.7\,\text{cm})$, $(150.0\,\text{g};\ 24.0\,\text{cm})$ and $(200.0\,\text{g};\ 21.1\,\text{cm})$; mass at $5.0\,\text{cm}$, centre of mass of the rule at $50.0\,\text{cm}$

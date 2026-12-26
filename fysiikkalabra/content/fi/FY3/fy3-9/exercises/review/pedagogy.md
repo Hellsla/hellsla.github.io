@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1beb241a2eae9769
+CONTENT-HASH: 5e799f898d592908
 
 ## Blocking
 None.
 
 ## Polish
-- L2-10 (carried over): note that a computer is recommended for the PhET task on a phone.
-- L2-10: make the ±30 kPa estimate from the spread more explicit (carried over).
+- content/fi/FY3/fy3-9/exercises/solutions.md:250 — the reason for whole degrees was removed, so "tulos ilmoitetaan kokonaisina asteina" is now unexplained — "Lämpötila 349,0 K:n epävarmuus on paineen 481 kPa vuoksi noin puoli astetta, joten tulos ilmoitetaan kokonaisina asteina."
 
 ## Checked
-- Every Kaava step now starts from the basic equation(s) and ends in the solved symbolic form that Sijoitus uses (Boyle, isobaric/isochoric, L2-07 hose volume derived in five rows, L3-01 p1 = p0 + rho g h, L3-02 gauge pressure, L3-03 two-step process).
-- Answers and Sijoitus unchanged; the symbolic forms are consistent with the substitutions.
-- Added paragraph breaks in long model answers help readability and change no content.
-- Aligned blocks are short enough for 360 px.
+- Delta: L3-05 c) "Kysytty" now matches the task (both ratios and their comparison).
+- Water-layer sentence, parenthesised kelvin conversion and 0,6313 read correctly.
+- L2 extrapolation wording (noin 0,04 kPa, ±3 % reason) follows.
+- Teacher-approved figures not re-judged; captures not opened.

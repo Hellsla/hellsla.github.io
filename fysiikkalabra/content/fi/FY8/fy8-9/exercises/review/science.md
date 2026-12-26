@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c286fc176bd43388
+CONTENT-HASH: e3cdcd4e56e6c837
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-9/exercises/exercises.json, L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs only the K-40 nuclei — say so, or use another symbol (carried).
+- exercises.json:433, L2-11 — the given formula calls the number of all potassium atoms N, while A = λN needs the K-40 nuclei only — use N_K, or say that the formula gives all potassium atoms (carried).
 
 ## Checked
-- Judged: L3-05, its text and solution; the other tasks are unchanged and were not read again.
-- Independent processes: the remaining fractions multiply, so the exponents and the constants add; right, and the independence is stated. The solution's principle says the same as the task.
-- The formula follows from the lesson's N = N0 e^(-λt); no later-course physics, and it does not give the asked half-lives away.
-- Recomputed: T_eff = 3.065 d, T_bio = 4.96 d, 50.1 % by decay alone against 16.4 % measured, λ_bio = 0.140 1/d > λ_phys = 0.0864 1/d; all agree with the solution and the key.
-- The product of the two fractions gives 254, 162, 103 and 65.5 MBq; the table has 256, 161, 104 and 65.5 MBq.
-- Content hash the same at the start and the end.
+- Round: 1.
+- Delta review: every changed line judged and recomputed.
+- L2-07: the standard deviation of a count is about √N; √340 = 18,4, 5,4 %, 1,8 1/s in the rate; net rate 33,2 1/s unchanged.
+- L3-05: multiplying the remaining fractions gives λ_eff = λ_fys + λ_bio, a right derivation, better than the sum of probabilities; T_eff 3,065 d, T_bio 4,96 d, 50,1 % and 16,4 % agree.
+- Activity principle: λ as probability per unit time, λN decays per second on average: right and as in the lesson.
+- I-131 check: 1 − e^(−0,0864) = 0,083 and 0,917⁸ = 0,50, right (the old 9 % and 0,47 were not).
+- L2-11: 4,4 is over √10 ≈ 3,2, so 10⁴ Bq, the rule of the FY1 chapter named.

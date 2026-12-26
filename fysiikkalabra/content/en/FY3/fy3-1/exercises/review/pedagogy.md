@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ac2cbd67ba2ed09c
+CONTENT-HASH: 9d4d83a1b1008ed2
 
 ## Blocking
 (none)
 
 ## Polish
-- content/en/FY3/fy3-1/exercises/exercises.json (fy3-1-L2-02) — "How many eggs ... weigh as much" has the non-integer answer 6.1 — ask "How many times as many eggs ...".
+(none)
 
 ## Checked
-- L2-02 ratio task: m cancels, symbolic N derived, numbers check (9.81/1.62 = 6.06).
-- Solution principle and reasonableness can be followed; level 2 is right.
+- Delta: the reworded principle of the graph task now says clearly that the 12 kg mass lies outside the graph range.
+- Method, numbers and level unchanged; captures not opened (wording only).

@@ -45,7 +45,7 @@ Charge is neither created nor destroyed. The total charge of an isolated system,
 An object can be charged in three ways.
 
 - **Rubbing.** Two different materials are rubbed against each other, and electrons move from the material that holds them more weakly to the other material. The objects become equally charged with opposite signs.
-- **Contact.** A charged object touches a conductor, and some of the charge moves to the conductor. Two identical metal spheres share their common charge equally in contact: if the charges are first $+12\,\text{nC}$ and $0\,\text{nC}$, the charge of each is $+6\,\text{nC}$ after the contact.
+- **Contact.** A charged object touches a conductor, and some of the charge moves to the conductor. Two identical metal spheres share their common charge equally in contact when there are no other charges nearby to change how it is distributed: if the charges are first $+12\,\text{nC}$ and $0\,\text{nC}$, the charge of each is $+6\,\text{nC}$ after the contact.
 - **Induction.** A charged object is brought near a conductor without touching it. The free electrons of the conductor move, so a charge of opposite sign appears on the near side of the conductor and a charge of the same sign on the far side. The total charge of the conductor does not change. However, if the conductor is connected to the ground for a moment with a wire, some electrons move to the ground or from the ground to the conductor. When the wire is removed first and the charged object is taken away only after that, the conductor is left charged.
 
 ### Why a charged object attracts a neutral object
@@ -283,7 +283,7 @@ Another mistake is to think that no electric force acts on a neutral object. A c
 
 ## Summary
 - Charge is a multiple of the elementary charge, $Q = ne$, $e = 1.602 \cdot 10^{-19}\,\text{C}$. Charges of the same sign repel and charges of opposite signs attract each other.
-- Charge is conserved: in rubbing and contact, electrons only move from one object to another. Two identical metal spheres share their common charge equally in contact.
+- Charge is conserved: in rubbing and contact, electrons only move from one object to another. Two identical metal spheres share their common charge equally in contact, when no other charges disturb the distribution.
 - In induction a charged object moves the charges of a conductor, and in an insulator it polarises the molecules, so a charged object attracts a neutral object.
 - Electric current is moving charge, $I = Q : t$.
 - The field lines of a point charge are radial: outwards from a positive charge and inwards into a negative one, and the field weakens as the distance grows.

@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c75e5c3afcba2bfb
+CONTENT-HASH: 0169b674ffdd295f
 
 ## Blocking
 
 ## Polish
-- inquiry.json:211 — on a phone Koe 2 (which reveals Ennuste 2) and Johtopäätös sit in the closed box "Lisää tutkittavaa". Add `"core": true` to one of them.
-- inquiry.json:81 — the right option of both predictions reads "... vain muutama(na/lla) desibeli(nä/llä)", a cue independent of physics. In Ennuste 2 suggest "Noin $93\,\text{dB}$, koska intensiteetti kaksinkertaistuu."
-- inquiry.json:381 — the model answer's last part is hard to follow. Replace from "Huomaa, että" to "ei puolta." with "Myöskään koettu voimakkuus ei puolitu: siihen tarvittaisiin noin $10\,\text{dB}$:n pudotus, ja tässä pudotus on noin $6\,\text{dB}$."
-- lesson.md:29 (photo caption) — over 40 words on pressure level and A-weighting before they are explained. Suggest "Melunäyttö Chengdun kansanpuistossa Kiinassa. $62\,\text{dB}$ on noin tavallisen keskustelun taso." and leave the rest to the text.
-- lesson.md:94 — "Mitä mittari mittaa" is one long paragraph, mostly beyond the slot goals. Keep: the meter measures sound pressure level, which in free field has nearly the same number as intensity level; this chapter assumes free field.
+- inquiry.json:166 — Koe 2 (the only experiment that reveals Ennuste 2) and Johtopäätös sit in the closed box "Lisää tutkittavaa", so a student can easily skip both. Add `"core": true` to `koe-2` (and, if a third visible task is allowed, to `johtopaatos`).
+- inquiry.json:97 — in both predictions the right option reads "... vain muutama(na/lla) desibeli(nä/llä)", a cue that needs no physics. Suggest "Noin $93\,\text{dB}$, koska intensiteetti kaksinkertaistuu."
+- inquiry.json:381 — the end of the model answer is hard to follow. Replace from "Huomaa, että" to "ei puolta." with "Myöskään koettu voimakkuus ei puolitu: siihen tarvittaisiin noin $10\,\text{dB}$:n pudotus, ja tässä pudotus on noin $6\,\text{dB}$."
+- itsearvio/fi.json:65 — "Osaan laskea, miksi ... ei kaksinkertaista desibelejä" is not correct Finnish. Suggest "Osaan selittää, miksi kaksi yhtä voimakasta äänilähdettä ei kaksinkertaista desibelilukemaa."
+- lesson.md:29 — the photo caption discusses pressure level and A-weighting before the text explains them. Suggest "Melunäyttö Chengdun kansanpuistossa Kiinassa. $62\,\text{dB}$ on noin tavallisen keskustelun taso."
 
 ## Checked
-- Read the whole packet (all 802 lines): lesson text, inquiry, exit ticket, sim spec, capture list.
-- Captures opened: contact sheets 1 and 2, lab 1280, Esimerkit 390 part 2, theory 1280 part 1.
-- The opening question is answered; intensity, level, hearing threshold and the logarithm equation match the slot.
-- Both predictions can be refuted by the experiments, each varying one quantity; wrong-option feedback repairs the misconceptions.
-- Worked example staged in seven steps; logarithm inversion shown explicitly.
-- Theory figures sit beside their paragraphs and are legible.
-- Checks and exit ticket test the core ideas with misconception-based distractors.
+- The opening question is answered; intensity, level, hearing threshold and the logarithm equation match the slot, with no prerequisite jump.
+- Both predictions can be refuted by the model: each experiment varies one quantity and locks the others. Wrong-option feedback names the misconception.
+- The simulation (captures at 390 and 1280 px, `sim.js`) lets the student act on distance and number of sources; readout and graph are legible, controls unclipped.
+- Theory figures sit by their paragraphs and are legible; the logarithm inversion is shown step by step.
+- The worked example is staged in seven steps.
+- Etsi virhe, siirto, the checks and the exit ticket test the core ideas with realistic mistakes and followable solutions.
+- Workload fits one lesson.

@@ -1,7 +1,7 @@
 """Figures of fy5-8 (scripts/figlib.py, scripts/fbd.py); `python scripts/figures.py fy5-8` writes them into lesson.md.
 Harmonic force: the spring's force on the body F = -k x points towards the equilibrium position; the force that stretches
 or compresses the spring is F_v = k x (Newton III: it acts on the spring, not on the body). Forces are red; the
-displacement x is a thin ink dimension arrow (never red); energy is the light orange area under the (x, F_v) graph.
+displacement x is a thin ink dimension arrow (never red); energy is the light green area under the (x, F_v) graph (B 1039).
 Every force diagram is an FBD: the body alone as a plain rectangle, its arrows to scale and its physics checked."""
 import math, re
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, GLASS, ICE, COLD,
@@ -230,22 +230,22 @@ def pinta_ala():
     """Kaava, spring potential energy: the area under the (x, F_v) line from 0 to x is a triangle 1/2 · x · kx; at twice
     the extension the triangle holds four copies of it (schematic, no numbers)."""
     f = Fig("fy58-pinta-ala", 360, "Kaavakuva ilman lukuarvoja: suora F v = kx origosta ylös. Vaaka-akselilla venymät x ja 2x, pystyakselilla "
-            "voimat kx ja 2kx. Venymää x vastaava kolmio suoran alla on väritetty oranssiksi ja merkitty E p:llä: sen kanta on x ja "
+            "voimat kx ja 2kx. Venymää x vastaava kolmio suoran alla on väritetty vihreäksi ja merkitty E p:llä: sen kanta on x ja "
             "korkeus kx. Venymää 2x vastaava suurempi kolmio on jaettu katkoviivoilla neljään samanlaiseen kolmioon, joista "
             "yksi on väritetty, joten sen pinta-ala on 4 E p.")
     ax = Axes(f, (100, 306), (440, 64), x=(0, 2.3), y=(0, 2.3), xticks=[1, 2], yticks=[1, 2],
               xlabel=r"x", ylabel=r"F_\text{v}", grid=False, origin_label=True,
               xfmt=lambda v: "x" if v == 1 else "2x", yfmt=lambda v: "kx" if v == 1 else "2kx")
-    ax.area([(1, 0), (2, 0), (2, 2), (1, 1)], HEAT_LIGHT, 0.3)
-    ax.area([(0, 0), (1, 0), (1, 1)], HEAT_LIGHT, 0.95)
+    ax.area([(1, 0), (2, 0), (2, 2), (1, 1)], GOOD_LIGHT, 0.35)
+    ax.area([(0, 0), (1, 0), (1, 1)], GOOD_LIGHT, 0.95)
     X, Y = ax.X, ax.Y
     for (a, b, c, d) in [(1, 0, 1, 1), (1, 1, 2, 1), (1, 0, 2, 1), (2, 0, 2, 2)]:
         f.line(X(a), Y(b), X(c), Y(d), MUTED, 1.5, "6 5")
     ax.line([(0, 0), (2.2, 2.2)], INK, 3)
     f.tex(X(0.68), Y(0.3), r"E_\text{p}", "middle", INK)
-    f.path(f"M{n(X(0))},{n(Y(0))} L{n(X(2))},{n(Y(0))} V{n(Y(2))} Z", stroke=HEAT, w=3)          # the large triangle, whose area 4E_p is
-    f.line(X(2.0) + 12, Y(0.55), X(4 / 3), Y(2 / 3), HEAT, 1.5); f.circle(X(4 / 3), Y(2 / 3), 4, HEAT)
-    f.tex(X(2.0) + 16, Y(0.55), r"4E_\text{p}", "start", HEAT)
+    f.path(f"M{n(X(0))},{n(Y(0))} L{n(X(2))},{n(Y(0))} V{n(Y(2))} Z", stroke=GOOD, w=3)          # the large triangle, whose area 4E_p is
+    f.line(X(2.0) + 12, Y(0.55), X(4 / 3), Y(2 / 3), GOOD, 1.5); f.circle(X(4 / 3), Y(2 / 3), 4, GOOD)
+    f.tex(X(2.0) + 16, Y(0.55), r"4E_\text{p}", "start", GOOD)
     f.tex(X(1.15), Y(2.15), r"F_\text{v} = kx", "end")
     return f.svg()
 

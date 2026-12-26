@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 32a5619c17280d4b
+CONTENT-HASH: bacb6b0a95d84512
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the model's terminal speed is 47,6 m/s for 60 kg, so √(64/60) · 47,6 = 49,2 m/s for 64 kg, and 5,5/49,2 = 1/8,9: "noin yhdeksäsosa" is right (the old "kymmenesosa" was not). F_v = 64,0 · 9,81 = 628 N is unchanged.
+batch delta review: "samanpainoinen" keeps the comparison at equal weight, so the answer (larger drag at the same speed, smaller terminal speed) still holds; the summary keeps its conditions for F_v = G (negligible buoyancy, no other forces), and the reference "ks. luku *Noste*" names an existing FY4 chapter (fy4-17); no number, choice or feedback changed; the figures were marked as approved by the teacher in the packet and were not re-judged.

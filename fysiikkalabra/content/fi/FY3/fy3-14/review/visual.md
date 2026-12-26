@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6656191a8b1efdd2
+CONTENT-HASH: 0cee27145aaca27c
 
 ## Blocking
-
+(none)
 
 ## Polish
-
+(none)
 
 ## Checked
-- Delta (principle lines): example-390-1 (rewritten principle renders, nothing clipped), open-tarkista-1280-2.
-- Changed inquiry solutions: judged from the diff.
+- batch delta review: own 390 px captures of the opened Käyttöohje/How to use, calculation box, Hint 1 and the edited Teoria paragraph; packet captures sim-390, fig-5-390, fig-row-1280. Changed sentences read naturally, KaTeX renders, nothing clipped, no overflow at 390 px.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

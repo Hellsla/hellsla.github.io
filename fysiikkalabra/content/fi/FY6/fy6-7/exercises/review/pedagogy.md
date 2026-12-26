@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c501f427722897d0
+CONTENT-HASH: 2d9ef573008f4f5b
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi/FY6/fy6-7/exercises/solutions.md:125 — "Hinta saadaan vasta kertomalla energia hinnalla" selittää hintaa hinnalla (ennestään) — "Maksettava summa saadaan vasta kertomalla energia yksikköhinnalla."
+- solutions.md and exercises.json, order-of-magnitude task — "Kerroin 5,8 on yli noin $3$" is awkward — "Kerroin $5{,}8$ on suurempi kuin raja, noin $3$, joten ...".
 
 ## Checked
-- Muutettu lause "kilowattitunti on energian yksikkö" on fysikaalisesti oikein, hyvää suomea ja sopii L1-06:n vaihtoehtopalautteeseen ("energian yksikkö, ei rahan").
-- Delta only: unchanged exercises not re-read.
+- Delta: opiskelija wording, the two-figure current, the graph-reading justification and the shortened limiting-data sentence are clear.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

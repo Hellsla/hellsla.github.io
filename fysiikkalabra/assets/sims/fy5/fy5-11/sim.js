@@ -61,6 +61,7 @@ new p5((p) => {
       if (isRope(selTila.value()) && t >= TEND - 1e-9) { t = 0; yh = null; }
       running = true;
     });
+    const bR = p.createButton(__('alusta')).parent(controls); bR.elt.addEventListener('click', () => { newSituation(); phase = 0; });
     const l0 = p.createElement('label').parent(controls); p.createSpan(__('tilanne')).parent(l0); selTila = p.createSelect().parent(l0);
     for (const m of ['kiintea', 'vapaa', 'seina', 'rako', 'este']) selTila.option(__('tila_' + m), m);
     selTila.selected('kiintea');
@@ -89,7 +90,7 @@ new p5((p) => {
     const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value());
     if (running) {
       if (rope) { t += dt; if (t >= TEND) { t = TEND; running = false; } }
-      else phase = (phase + dt / PERIOD) % 1;
+      else phase = (phase + dt / (PERIOD * S.lam / 2)) % 1;   // one wavelength per PERIOD·λ/2 s: the same speed for every λ
     }
     if (rope && t >= 3.0 - 1e-9) yh = ropeY(2 * L - S0 - V * t, t, sgn);
     const yEnd = ropeY(L, t, sgn);
@@ -108,7 +109,7 @@ new p5((p) => {
     else if (S.tila === 'seina') readout.html(__('lukemat_seina', { a: String(S.alpha), be: tx(beta, 0), pi: tx(90 - beta, 0) }));
     else if (S.tila === 'rako') readout.html(__(theta >= 90 ? 'lukemat_rako_koko' : 'lukemat_rako', { l: tx(S.lam, 1), b: tx(S.b, 1), s: tx(suhde, 2), th: tx(theta, 1) }));
     else readout.html(__('lukemat_este', { l: tx(S.lam, 1), b: tx(S.b, 1), s: tx(suhde, 2), ap: tx(AP, 0) }));
-    window.simState = { tila: S.tila, lam: S.lam, alpha: S.alpha, b: S.b, huygens: S.h, t, running, yh, yEnd, beta, pinta: 90 - beta,
+    window.simState = { tila: S.tila, lam: S.lam, alpha: S.alpha, b: S.b, huygens: S.h, t, running, phase, yh, yEnd, beta, pinta: 90 - beta,
       suhde, theta, AP, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     k = Math.max(1, 600 / cw); fh = cw < 500 ? Math.round(14 * k) : 15;

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b552e6c0a6903a72
+CONTENT-HASH: 3c3b990be946bccd
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- none
+- None.
 
 ## Checked
-batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, sim-390, the text diff.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff; fy6-5-sim-390, fig-1–6-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.

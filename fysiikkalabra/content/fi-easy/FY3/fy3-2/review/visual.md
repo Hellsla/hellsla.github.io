@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c0b04c0b37e2a5f6
+CONTENT-HASH: ebb5c81da68b3d47
 
 ## Blocking
-None.
 
 ## Polish
-None.
+
 
 ## Checked
-- theory-1280-2, example-390-1/2: the conditional power sentence and 'yksikköineen' are correct and render cleanly.
-- Delta review; hash run at start and end, unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: sim-390, sim-1280, fig 1-6, fig-row-1280, stage-selita-390 (punnus wording, negative work, teho); diff inquiry texts.

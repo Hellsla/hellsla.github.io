@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7bba268e3481139f
+CONTENT-HASH: 67a42dd947e186b4
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- hints checked against L2-04 and L3-01: they state what stays constant without the answer; solution c) is clearer.
+- Delta: order-of-magnitude feedback and check agree with 15 kV; new field-line description is clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

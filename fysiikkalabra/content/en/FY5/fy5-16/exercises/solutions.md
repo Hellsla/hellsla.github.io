@@ -268,7 +268,7 @@ Part c: the dose is $\dfrac{3.0\,\text{h}}{1.59\,\text{h}} = 1.89$, that is, $19
 c) Standing still at a distance of $8.0\,\text{m}$ the dose is $190\,\%$ of the reference dose. If the listener keeps the earplugs in also at a distance of $16\,\text{m}$, the dose falls to about $47\,\%$, below the reference dose.
 
 That does not guarantee safe hearing, but it reduces the strain clearly.
-**Reasonableness:** Without the earplugs the reference time would be only $8\,\text{h} : 2^5 = 0.25\,\text{h}$, so the attenuation of $8\,\text{dB}$ lengthens it about sixfold, and $1.59\,\text{h} : 0.25\,\text{h} = 6.3 \approx 2^{8/3} = 6.35$.
+**Reasonableness:** Without the earplugs the reference time would be only $8\,\text{h} : 2^5 = 0.25\,\text{h}$, so the attenuation of $8\,\text{dB}$ lengthens it about sixfold, and $1.587\,\text{h} : 0.25\,\text{h} \approx 6.35 \approx 2^{8/3}$.
 
 ## fy5-16-L1-09
 **Given:** from the figure, the lawn mower's level $L = 90\,\text{dB}$; reference $L_0 = 85\,\text{dB}$ and $t_0 = 8\,\text{h}$

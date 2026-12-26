@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ea97346e02a73faa
+CONTENT-HASH: 1f5a82ac3f0d83e9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- inquiry.json:360 — "Miksi kuuman ohuen kaasun spektri koostuu erillisistä viivoista" while lesson.md now says "atomikaasu" — "Miksi kuuman ohuen atomikaasun spektri koostuu erillisistä viivoista …".
 
 ## Checked
-narrow delta although the scope says full (teacher permits stale reviews as deltas): judged only the changed text (inquiry feedback and solution, fluorescence paragraph, two figure descriptions). The 91 nm qualification removes an overgeneralisation; 'lämpönä' removed consistently.
+batch delta review: "Mallissa käy juuri näin / toisin" feedback, atomikaasu and fluorescence "yleensä" qualifications, flame-photo alt against the photo, howto sentence, figure captures and the 390 px simulation; clear and consistent; Round: 1.

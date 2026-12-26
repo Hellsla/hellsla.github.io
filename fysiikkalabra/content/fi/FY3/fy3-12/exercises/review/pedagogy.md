@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 030a71790f202f10
+CONTENT-HASH: 8f618c7d3049a694
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta: flask task: conservation of energy now leads directly to the equality of the coffee's energy decrease and Pt.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
-- Judged from the packet diff; captures not opened.
+- Delta: "intensiteetti" is explained at first use as teho pinta-alaa kohti and fits the task's 90 W/m².
+- "koska osuus a heijastuu" matches the task's albedo definition.
+- L3-01: c = 4190 J/(kg·K) is given in the task, so dropping "taulukosta" is right.
+- Judged from the packet diff and task texts; captures not opened.

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8d920b6ac39b93ba
+CONTENT-HASH: 8638894a62624fc2
 
 ## Blocking
 
 ## Polish
+- [Minor] solutions.md fy7-7-L2-04 (card 7-13) — after the boxed 27 % the explanation starts with a stray semicolon ("; tulos on arvio, …") — write "$27\,\%$. Tulos on arvio, joten …".
 
 ## Checked
-- Delta. The earlier Major (7-19 value 40, 7-22 value 113.7) is fixed: the new feedback says plainly that the peak value was used and that average power uses rms values.
-- contact-7 (level 3, 7-18 to 7-22: layout intact, maths renders, nothing clipped) and open-exercises-L3-1280-5 at full size (7-21 Principle, the changed wording reads well).
-- The other added mistake feedback in the diff was read in the source: clear and in one voice. Feedback appears only after a wrong entry, so no capture shows it.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-7.html with the solutions open (changed steps only).
+- Cards: 7-4, 7-10, 7-13, 7-14, 7-17; feedback rendered in 7-1.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cc227d32acfa56b2
+CONTENT-HASH: d80c83c1f0600875
 
 ## Blocking
 
 ## Polish
-- None.
+- [Minor] sim-1280 — "Tilanne" comes after the sliders and "Nopeus" — place it first.
 
 ## Checked
-- Delta. Opened: theory-1280-2, theory-1280-3, stage-selita-390-3 and -4; FFT paragraph renders cleanly at both widths, layout intact.
-- Yleinen virhekäsitys box is closed in the captures; its change (words removed) judged from the diff.
-- No figure changed.
+- sim-390, sim-t50-390, sim-1280 (new Tauko button), theory-1280-1…4 (changed sentences), open-ennusta-1280-1, contact-6/7.
+- Feedback, Tiivistelmä and translated solution-figure words judged from the diff (the figure itself seen in the exercise captures).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

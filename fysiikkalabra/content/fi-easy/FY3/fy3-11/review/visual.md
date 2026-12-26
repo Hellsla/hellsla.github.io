@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 25b9db7de7140e9e
+CONTENT-HASH: ad200f6805f6db5a
 
 ## Blocking
 
 ## Polish
+- [Minor] for science: the formula card "kaasun tekemä laajenemistyö / kaasuun tehty puristustyö :: $W_\text{k} = p\,\Delta V$" now names work done on the gas with $W_\text{k}$, defined below as work done by the gas. The paragraph says only the magnitude matches; check the card title.
 
 ## Checked
-- Delta: sim-390, sim-t50-390, sim-t100-390, sim-t100-1280, exp-exp-1-390-1, fig-1-390, fig-2-390.
-- Contact sheets were not opened.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+batch delta review: sim-390, sim-1280 (two weights on piston), fig 1-7, fig-row-1280, stage-selita-390, stage-tutki-390, open-ennusta-1280; W_k consistent; new closed task judged from diff.

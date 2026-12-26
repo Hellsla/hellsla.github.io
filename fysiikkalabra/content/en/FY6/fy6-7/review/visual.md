@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 67a5514eba61f262
+CONTENT-HASH: 910c0666b1f1ec31
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280; diff as given in the batch packet.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: fig-1..3-390, fig-row-1280, own 390 px captures of the changed stove assumption, option feedback, bill answer and model text.

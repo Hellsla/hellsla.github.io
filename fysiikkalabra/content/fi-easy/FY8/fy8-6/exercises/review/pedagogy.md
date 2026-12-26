@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c671dbb7d0702edf
+CONTENT-HASH: 4805f468bc308470
 
 ## Blocking
 
 ## Polish
+- exercises/solutions.md:393 — "(6,38 ± 0,34)" followed by "Väli on siis (6,04–6,71)": a student adding the rounded numbers gets 6,72 — add "(pyöristämättömistä arvoista)".
 
 ## Checked
-- Read the diff since the last PASS: L1-04 mistake text, a narrower tolerance, the word joiner, and the L3-04 text; unchanged tasks were not reread.
-- L1-04 feedback points to the energy unit without giving the answer.
-- L3-04 asks fit, zero-error correction and one-LED comparison in clear plain-Finnish steps; no condition is missing.
-- The graph task figure is shared with the Finnish version and readable at 390 px.
+- Delta: "Fotoneja syntyy paljon vasta" is consistent in the answer, correct option, distractor feedback and model answer.
+- L2-01 names the model eU_k = hc/λ; unit conversion and rearrangement remain, so level 2 holds.
+- Value 6,38 ± 0,34 matches the calculation above it; "erivärisen" spelling fixed.

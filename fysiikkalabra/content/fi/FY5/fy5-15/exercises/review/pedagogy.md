@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 24836bff42bb1239
+CONTENT-HASH: 44857a99301f6990
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: the substitution now writes 42,0 dB and 80,0 dB, consistent with the one-decimal data; values and result unchanged.
+- Delta only: sentence splits, one reworded model-answer criterion, the attenuation sentence and the order-of-magnitude note.
+- Criterion on hearing the fan remains observable.
+- The cited chapter name matches the FY1 chapter.
+- No value, task or figure data changed.

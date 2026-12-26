@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c7b7c22d56a71a1f
+CONTENT-HASH: 30cf0c8f89b6a45c
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta, round 2: only the packet's diff was judged, in the context of its tasks and solutions.
-- L3-03 recomputed: r = v²/(0.25g) = 201.4 m at 80 km/h; 2.25 times that, or directly (120/3.6)²/(0.25g), is 453.05 m. "At least 460 m (453 m rounded up)" is right: a smallest allowed value is rounded up, as in the answer 210 m. The earlier Polish item is resolved.
-- "Normal force" → "support force" in four hints: wording only, the physics is unchanged; no "normal force" is left in exercises.json or solutions.md.
-- figures.json: the added loop description gives the same speeds (27.2 m/s bottom, 14.0 m/s top) and directions as the figure, with no radius or forces given away.
-- Script comparison: numeric answers, units, tolerances, mistake values and the positions of the correct options equal the Finnish set.
+- Delta, round 3: one term in the Principle of L2-08 (solutions.md:257), judged with the task text, options, feedback and model answer.
+- "Centripetal acceleration" is the lesson's term for a_n = v²/r and now matches the task text.
+- The claim is right: at the top the centre of the loop is below the car, so the centripetal acceleration and, with air resistance and friction neglected, the net force point down.
+- G + N = 1.5mg gives N = 0.5mg downwards; option C is still the only right one.
+- No "normal acceleration" is left in the exercise files (exercises.json, solutions.md).
 - Hash the same at the start and the end.

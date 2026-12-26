@@ -1,23 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: c48cafba78995ba8
+CONTENT-HASH: 4096cf21a178411f
 
 ## Blocking
+None.
 
 ## Polish
-- k5 b, tasks.json:690 — the tick now names the ionisation exception, which the task does not ask for, so a student who marks strictly could lose the point for a complete answer — move the exception to the tick's `detail`, or say that it is not required.
-- k1 c, tasks.json:73 and its justification — "absorb only photons whose energy corresponds to the difference of the energy levels" lacks the exception that k5 b now states — for example "The lines arise when the atoms absorb photons whose energy …".
-- k3 a, tasks.json:367 and solutions.md — stray comma, "a smooth, curve that is concave up"; change the quoted tick with it (carried over).
-- k2 c, tasks.json:277 — the tolerance 0.33 means 0.40–0.80, while the accepted answers say 0.5–0.8 (carried over).
-- k3 d, solutions — Find does not mention the comparison with √N that the task asks for (carried over).
+- k2 c, tasks.json (carried): the tolerance 0.33 means 0.40–0.80 · 10⁻³⁴ J s, while the accepted answers say 0.5–0.8.
+- k3 d, solutions.md (carried): the "asked" line does not mention the comparison with √N that the task asks for; the answer makes it.
+- k1 c (carried): "absorb only photons whose energy …" lacks the ionisation exception that k5 b states; no error in the item's setting.
+- k3 a (carried): stray comma, "a smooth, curve that is concave up"; k5 b (carried): the tick names the ionisation exception, which the task does not ask for.
 
 ## Checked
-- The whole packet read: all tasks, options, rubrics, solutions, answers.py and figures.py; every number recomputed in my own script.
-- k5 b change: the ionisation condition is right in the principle, the answer and the tick. Ionisation from the ground state needs at least 13.6 eV, so the longest absorbed wavelength is still 121.6 nm, and visible photons still cause no absorption.
-- k5: 656.5 nm, 121.6 nm, 6.20 − 3.4 = 2.80 eV, ionisation limit of n = 2 at 365 nm.
-- k1: one correct option in each of the ten items; 5.4, 2.7 V, 20 h, 5·10⁷, 3.7·10⁻¹⁹ J.
-- k2: h = 6.81·10⁻³⁴ J s, extremes 7.37 and 6.18, uncertainty 0.60; intercepts −0.32 and +0.11 V; voltages 0.02–0.07 V below hf/e.
-- k3: 3.18 min, 0.218 1/min, 30.5 pulses, 3.5 %; deviations at most 16 pulses.
-- k4: 28.30, 7.07 and 17.59 MeV; 3.37·10¹⁴ J/kg, 1.1·10⁷ times coal.
-- k6: 0.1137 1/mm, 6.10 mm, 31.4 mm rounded up to 32 mm, 3.9 %.
-- k7: 0.321, 1540 MBq, 511 keV, 2.43 pm, 5.32 mSv, 90 %; carbon-11 0.0022 and 2.7 TBq.
-- The five figures drawn from their code agree with the data; every part's ticks add up, 20 + 2 · 15 + 20 = 70 p.
+- Delta review: only the lines changed since c48cafba78995ba8, and the task, options and criteria they touch. The rest rests on the earlier report.
+- k1 a: electrons per second double with the photons per second; right.
+- k1 f: the emitted photon also has the same polarisation; right. The correct option names frequency, direction and phase, which stays true; still one correct option.
+- k2 LED: emission starts at roughly the gap energy, below the peak photon energy; agrees with the criterion detail.
+- k3 half-life: half of the nuclei decay on average, so the activity halves; the reading 3.2 min is unchanged and agrees.
+- k4 criterion: only the formula was split; 28.3 > 2.2 + 8.5 MeV holds, difference 17.6 MeV.
+- k5 d: wave function, |ψ|² as probability density; agrees with the criterion that names the wave function.
+- k6: the point-like source and negligible air attenuation are the conditions of the inverse-square step in part d. Recomputed: μ = 0.1137 1/mm, 160/9 = 17.8 and 0.5 µSv/h, d = 31.4 mm, so 32 mm.
+- Intro: "central topics" instead of the whole module; no physics changed.
+- Figure: only the grey of the extrapolation label changed, judged from the code and the SVG diff; not rendered.
+- practice.py check: OK (120 points). Hash the same at the start and the end.

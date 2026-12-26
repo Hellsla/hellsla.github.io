@@ -45,7 +45,7 @@ Teho on $P = RI^2$, ja virta on neliössä. Teho kasvaa $3^2 = 9$-kertaiseksi.
 ### Tehon jakautuminen virtapiirissä
 Sarjaan kytkettyjen vastusten läpi kulkee sama virta (luku *Vastusten sarja- ja rinnankytkennät*), joten Joulen lain $P = RI^2$ mukaan suurempi resistanssi saa suuremman tehon. Rinnan kytkettyjen vastusten yli on sama jännite. Silloin teho kannattaa laskea jännitteestä: kun $I = U : R$, teho on $P = U^2 : R$, ja pienempi resistanssi saa suuremman tehon.
 
-Kuvassa samat vastukset $4\,\Omega$ ja $8\,\Omega$ on kytketty $12\,\text{V}$:n lähteeseen ensin sarjaan ja sitten rinnan. Kummassakin kytkennässä vastusten tehot ovat yhteensä yhtä suuret kuin lähteen antama teho $UI$, koska energia säilyy. Sarjaankytkennässä $4{,}0\,\text{W} + 8{,}0\,\text{W} = 12\,\text{W}$, ja lähteen teho on $12\,\text{V} \cdot 1{,}0\,\text{A} = 12\,\text{W}$.
+Kuvassa samat vastukset $4\,\Omega$ ja $8\,\Omega$ on kytketty $12\,\text{V}$:n lähteeseen ensin sarjaan ja sitten rinnan. Kummassakin kytkennässä vastusten tehot ovat yhteensä yhtä suuret kuin lähteen antama teho $UI$, koska energia säilyy, kun johtimien ja lähteen resistanssit jätetään huomiotta. Sarjaankytkennässä $4{,}0\,\text{W} + 8{,}0\,\text{W} = 12\,\text{W}$, ja lähteen teho on $12\,\text{V} \cdot 1{,}0\,\text{A} = 12\,\text{W}$.
 
 <svg data-fig="jako" viewBox="0 0 600 380" role="img" aria-label="Vaakapylväskuvaaja mittakaavassa: vastusten 4 ohmia ja 8 ohmia tehot P watteina, kun ne on kytketty 12 voltin jännitelähteeseen. Ylhäällä sarjaankytkentä, jossa molempien läpi kulkee sama virta 1,0 A: 4 ohmin vastuksen teho on 4,0 W ja 8 ohmin vastuksen 8,0 W, eli suurempi resistanssi saa suuremman tehon. Alhaalla rinnankytkentä, jossa molempien yli on sama jännite 12 V: 4 ohmin vastuksen teho on 36 W ja 8 ohmin vastuksen 18 W, eli pienempi resistanssi saa suuremman tehon." style="max-width:100%;font-size:24px">
   <line x1="247.5" y1="318" x2="247.5" y2="24" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -125,7 +125,7 @@ Vastuksen resistanssi on $20\,\Omega$ ja sen jännite $10\,\text{V}$. Kuinka suu
 Jännite tunnetaan, joten $P = U^2 : R$. Siis $P = (10\,\text{V})^2 : 20\,\Omega$, joten $P = 5{,}0\,\text{W}$.
 ```
 
-Ajassa $t$ komponentissa muuttuva sähköenergia on
+Kun teho pysyy vakiona, ajassa $t$ komponentissa muuttuva sähköenergia on
 ```latex
 E = Pt
 ```
@@ -242,4 +242,4 @@ Toinen yleinen virhe on laskea sarjaan kytketyn vastuksen teho lähteen jännitt
 - Sähköteho $P = UI$ kertoo, kuinka monta joulea sähköenergiaa komponentissa muuttuu sekunnissa. Yksikkö $1\,\text{W} = 1\,\text{V} \cdot 1\,\text{A}$.
 - Joulen laki: vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2 = U^2 : R$. Kun virta samassa vastuksessa kaksinkertaistuu ja resistanssi pysyy samana, teho nelinkertaistuu.
 - Sarjaankytkennässä suurempi resistanssi saa suuremman tehon, rinnankytkennässä pienempi. Komponenttien tehot ovat yhteensä lähteen teho.
-- Energia $E = Pt$. Vastus lämpenee, kunnes siitä siirtyy ympäristöön lämpöä yhtä nopeasti kuin siihen tulee sähköenergiaa.
+- Vakioteholla energia on $E = Pt$. Vastus lämpenee, kunnes siitä siirtyy ympäristöön lämpöä yhtä nopeasti kuin siihen tulee sähköenergiaa.

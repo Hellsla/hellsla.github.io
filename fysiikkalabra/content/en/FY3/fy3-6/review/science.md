@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fff273831cb4ef69
+CONTENT-HASH: 883ce92defb72082
 
 ## Blocking
 None.
@@ -8,9 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta review: the heat-balance paragraph, the principle of the worked example and the calorimeter figure; the rest of the lesson was not re-read and the simulation not run again.
-- Insulation and the ignored heat capacity of the container are now the conditions for heat given out = heat received; conservation of energy itself is no longer made to depend on them. Correct.
-- Recomputed: worked example 374,6 J/(kg·K); copper would give 24,62 °C.
-- Calorimeter figure viewed (picture and 390 px capture): the Q arrow between the hanging metal and the water is gone, which is right as they do not touch; labels and description agree with the worked example.
-- The figure now uses the subscript w for water, as the text does (earlier Polish item resolved).
-- Hash the same at the start and the end.
+- batch delta review: recomputed final temperatures 44.0, 26.8, 40.0, 55.0 and 63.1 °C, heat capacities 838 and 160 J/K; the model answer names an assumption (no heat to the surroundings), as the new question asks. Numbers and claims match the Finnish text; hash the same at the start and the end.

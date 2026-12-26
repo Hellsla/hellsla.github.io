@@ -1,19 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 191c649afe36d780
+CONTENT-HASH: 1f49a4859cd10d9c
 
 ## Blocking
 
 ## Polish
-- lesson.md:40 (first stop task) — √2000 = 44.7, so "$\sqrt{2000} \approx 44$" is cut, not rounded — write 45; the 2 % and the conclusion stay. The Finnish texts have the same number.
+- content/en/FY8/fy8-4/lesson.md:115 — the electron's momentum has an italic subscript, $\overline{p}_e$, while the exercises now use $\overline{p}_\text{e}$ — use the upright subscript here too (with the figure label).
 
 ## Checked
-- Read in full: lesson text, inquiry.json, exit ticket, lesson-answers.py, the physics part of sim.js, and the diff since the last PASS (hero picture and alt text, one simState line, a new solution figure's code and alt text).
-- Hero, looked at: the slits are one above the other, so the fringes must be horizontal; the picture and the English alt text now say so.
-- Worked example: hf = 3.138·10⁻¹⁹ J, 3.19·10⁵ photons per second, spacing 941 m, 0.0013 photons in the apparatus: agree with my own calculation.
-- Photon momentum at 500 nm and 0.0711 nm (ratio 7030), force of 1.0 W 3.3·10⁻⁹ N, solar sail 290.5 µN and its two physical mistakes, check 2 794.9 eV: agree.
-- Compton table recomputed from Δλ = h(1 − cos θ)/(mc): 0.0711, 0.0718, 0.0735, 0.0752, 0.0760 nm.
-- Simulation's random draw replayed with my own code: 43 hits of 1000 with one slit, 3 with two; expected 4.27 % and 0.27 %. These are the numbers in the feedback and the model answers.
-- `pending: N ? [] : ['N', 'n', 'osuus']`: with no hits there is no share to measure, so naming all three keys is right; no reading of the model changes.
-- Theory figures, rendered: x₀ stands at a dark fringe with two slits; the momentum triangle has p = p′ + p_e.
-- One right option in each choice; both experiments vary one parameter.
-- English matches the Finnish in the changed lines and numbers. Hash the same at the start and the end.
+- batch delta review: the square root of 2000 is 44.7, so 45 is right; 4.3 % and 0.3 % match 43 and 3 of 1000. The probability from |psi|^2 and not from the wave function, the electron at rest in the Compton model, and the single-frequency and average-power conditions of N/t = P/(hf) are right. The reworded feedback keeps its numbers and one correct option per prediction. Simulation not run (not in the diff). Hash unchanged at start and end.

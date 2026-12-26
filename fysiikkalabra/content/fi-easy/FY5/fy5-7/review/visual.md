@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: eab4ec0da70d1f23
+CONTENT-HASH: 2b16e1f08caa3646
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md "Sinin argumentti …" (theory-1280-2) — "argumentti" is no longer explained — write "Sinin argumentti eli luku, josta sini lasketaan, $\tfrac{2\pi t}{T}$, on kulma radiaaneina."
+- [Minor] simulation at 1280 px (sim-t50-1280) — with the new Alusta button, the "Mallin amplitudi" label wraps to two rows beside the buttons — give the slider its own row (shared with the Finnish page).
 
 ## Checked
-- Delta review of the fi-easy lesson since the previous visual report (source diff read).
-- all fig-*-390 captures (one montage); changed pictures (none) with their labels.
-- theory-1280-2 and -3, Tiivistelmä opened at 390 (display formula fits), Pohjatiedot opened at 390.
+- Delta review: source diff read; captures current for this hash.
+- sim-390, sim-t50-1280 (Alusta button, readout), exp-koe-3-390-2.
+- theory-1280-1 (new "lyhin aika" sentence), open-ennusta-1280-1.
+- All fig-*-390 in one montage: legible, nothing clipped.
+- The changed prediction feedback and the koe-3 solution sentence are not open in the captures I read; judged from the diff (plain prose).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

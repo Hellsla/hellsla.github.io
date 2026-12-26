@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c98b4f967c139f41
+CONTENT-HASH: a2b3ab0052a84d43
 
 ## Blocking
 
 ## Polish
-- [Minor] Task 8-11 solution, Answer — starts in lower case ("about 293 000, that is, …") — write "About".
-- [Minor] Task 8-16 solution — "atomic number" and "charge number" alternate for Z after the terminology change ("When a positron leaves, the atomic number decreases by one") — acceptable for the nucleus; say "the nucleus's atomic number" to make the two roles clear.
+- [Minor] solutions.md, 8-17 answer: the boxed value splits the sentence, so the text below starts "Or about 2.159 MeV above the ground state". Write "$2158.6\,\text{keV}$ above the ground state (about $2.159\,\text{MeV}$); the sum is given to one decimal place, like the given energies."
 
 ## Checked
-- Changed cards at 360 and 1280 px: 8-9 (mistake value entered, solution open), 8-11 and 8-15 solutions open (reworded Find and graph-range sentences).
-- 8-16: a wrong option answered (feedback with "charge number" wording, maths renders) and the solution open.
-- Nuclide notation and decay equations intact; no clipping; scrollWidth equals viewport.
+- Delta: own 360 px captures with solutions open of fy8-8-L2-09 (8-17) and L3-06 (8-23).
+- The reworded precision sentences, calculation rows, figures and tables are intact; no KaTeX errors or clipping.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 (English) · accessibility 5

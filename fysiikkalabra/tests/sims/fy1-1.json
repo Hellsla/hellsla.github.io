@@ -1535,5 +1535,17 @@
   "expected": 1,
   "tol": 0,
   "note": "simState.kohdeNimi is the Finnish name of the nearest object (an experiment table shows it)"
+ },
+ {
+  "expr": "(async () => { const root=document.getElementById('sim-root'), sel=document.querySelectorAll('#sim-root select')[2], w=root.style.width; root.style.width='294px'; let ok=0; const have=['au','saturn','earth','human']; for (const id of have) { sel.value=id; sel.dispatchEvent(new Event('change',{bubbles:true})); const t0=performance.now(); do { await new Promise(r=>setTimeout(r,100)); } while (window.simState.L!==window.simState.tavoite && performance.now()-t0<20000); await new Promise(r=>setTimeout(r,200)); const S=window.simState; if (S.labels.some(l=>l.s==='$\\\\text{'+S.kohdeNimi+'}$')) ok++; } root.style.width=w; window.flOwnLabel=ok===have.length ? 1 : 0; return 1 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "runs the check below and stores its result (the step is heavy: a frame over 100 ms here must not leave the judgement out)"
+ },
+ {
+  "expr": "window.flOwnLabel",
+  "expected": 1,
+  "tol": 0,
+  "note": "phone width (sim-root 294 px, a 360 px screen): after Siirry kohteeseen the object nearest the view keeps its own name label (work queue 111, FY1 report: fy1-1 P1)"
  }
 ]

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a4025e0b9fd2c5de
+CONTENT-HASH: 07afcb9cd3d16151
 
 ## Blocking
 (none)
@@ -8,10 +8,9 @@ CONTENT-HASH: a4025e0b9fd2c5de
 (none)
 
 ## Checked
-- Delta: the rewritten L1-05 (6-5) task and solution, 1280 px, solutions open.
-- fy3-5-open-exercises-1280-3 (task text), -4 (solution: $Q=\Delta U - W$, aligned Sijoitus, Vastaus, Järkevyys), -5 (following tasks intact).
-- Signs and units set consistently, no clipping.
-- Hash same at start and end.
+- Delta: cards 6-12, 6-17, 6-19, 6-20, 6-22, 6-23 at 390 px, solutions open; 6-22 also at 1280 px.
+- New wording, "Taulukon lukeminen" and rounded answers render; nothing clipped.
+- Own captures from the current preview page (packet contact sheets not opened). Hash same at start and end.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

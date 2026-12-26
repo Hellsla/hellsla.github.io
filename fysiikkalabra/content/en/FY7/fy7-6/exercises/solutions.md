@@ -132,7 +132,7 @@ Part c): the thick-walled tube brakes more strongly at the same speed, because a
 
 The force per speed $F : v$ is about $1.4\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$ there and about $0.78\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$ in the thin-walled tube: the thick-walled tube brakes more strongly at the same speed, because it has more conductor for the eddy currents.
 
-The difference of $3.3\,\text{s}$ between the mean times of the tubes is much greater than the variation of the individual times, so the difference is real.
+The difference of $3.3\,\text{s}$ between the mean falling times of the tubes is much greater than the variation of the individual times, so the difference is real.
 
 ## fy7-6-L2-06
 **Find:** the error in the student's reasoning, the pole that appears on the side of the ring facing the magnet, and why the incorrect rule would violate conservation of energy
@@ -203,7 +203,7 @@ At every moment, by Newton's second law, $m a = m g - k v$. At the terminal spee
 **Conversions:** $m = 50\,\text{g} = 50 \cdot 0.001\,\text{kg} = 0.050\,\text{kg}$
 **Substitution:** The sum of the speeds is $2.22\,\text{m/s}$, so $v_\text{t} = \dfrac{2.22\,\text{m/s}}{3} = 0.74\,\text{m/s}$. The force is $F = m g = 0.4905\,\text{N}$ and $k = \dfrac{0.4905\,\text{N}}{0.74\,\text{m/s}} = 0.6628\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$. The acceleration is $$\begin{aligned} a &= 9.81\,\text{m/s}^2 \\ &- \dfrac{0.6628\,\tfrac{\text{N}\cdot\text{s}}{\text{m}} \cdot 0.54\,\text{m/s}}{0.050\,\text{kg}} \\ &= 9.81\,\text{m/s}^2 - 7.158\,\text{m/s}^2 \\ &= 2.652\,\text{m/s}^2 \end{aligned}$$ and the power $P = 0.4905\,\text{N} \cdot 0.74\,\text{m/s} = 0.3630\,\text{W}$
 **Answer:** $2.7\,\text{m/s}^2$, two significant figures like the speeds. In addition $v_\text{t} = 0.74\,\text{m/s}$, $F = 0.49\,\text{N}$, $k \approx 0.66\,\tfrac{\text{N}\cdot\text{s}}{\text{m}}$ and $P = 0.36\,\text{W}$.
-**Reasonableness:** The rate of change of the graph between the moments $0.05\,\text{s}$ and $0.15\,\text{s}$ is $\dfrac{0.64\,\text{m/s} - 0.36\,\text{m/s}}{0.10\,\text{s}} = 2.8\,\text{m/s}^2$, about $6\,\%$ greater than the calculated value. The difference arises because the slope between two points is a central difference: the curvature of the graph and the rounding of the measured values make it slightly greater than the slope of the tangent.
+**Reasonableness:** The rate of change of the graph between the moments $0.05\,\text{s}$ and $0.15\,\text{s}$ is $\dfrac{0.64\,\text{m/s} - 0.36\,\text{m/s}}{0.10\,\text{s}} = 2.8\,\text{m/s}^2$, about $6\,\%$ greater than the calculated value. The difference arises because the slope between two points is only an approximation of the slope of the tangent: the curvature of the graph and the rounding of the measured values make it slightly greater.
 
 So the results agree. At the start $a = g = 9.81\,\text{m/s}^2$ and at the terminal speed $a = 0$, so $2.7\,\text{m/s}^2$ lies between these. At the terminal speed the energy of the magnet is converted entirely into internal energy of the tube.
 
@@ -214,10 +214,20 @@ So the results agree. At the start $a = g = 9.81\,\text{m/s}^2$ and at the termi
 
 The thickness of the sheet limits the size of the current loop: in a thin sheet the area of the loop is small, so the change in flux and the induced voltage are small.
 
-The volume of the core and the resistivity of iron stay the same, so the power is proportional to the square of the electric field induced in a sheet. The field is proportional to the thickness of the sheet, so the power is proportional to the square of the thickness. A thin sheet therefore reduces the loss a lot.
+The volume of the core and the resistivity of iron stay the same, so the power is proportional to the square of the electric field induced in a sheet. This electric field is proportional to the thickness of the sheet, so the power is proportional to the square of the thickness. A thin sheet therefore reduces the loss a lot.
 **Formula:** $P = k d^2$, so $k = \dfrac{P}{d^2}$
 **Conversions:** Not needed: $k$ is obtained in the unit $\tfrac{\text{W}}{\text{mm}^2}$.
-**Substitution:** The ratios are $\dfrac{1.21}{1.00^2} = 1.21$, $\dfrac{0.76}{0.80^2} = 1.19$, $\dfrac{0.31}{0.50^2} = 1.24$ and $\dfrac{0.073}{0.25^2} = 1.17$ in the unit $\tfrac{\text{W}}{\text{mm}^2}$. The sum is $4.805\,\tfrac{\text{W}}{\text{mm}^2}$, so $k = 1.201\,\tfrac{\text{W}}{\text{mm}^2}$ and $P = 1.201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0.35\,\text{mm})^2 = 0.147\,\text{W}$
+**Substitution:** The ratios are
+
+$\dfrac{1.21}{1.00^2} = 1.21$,
+
+$\dfrac{0.76}{0.80^2} = 1.19$,
+
+$\dfrac{0.31}{0.50^2} = 1.24$ and
+
+$\dfrac{0.073}{0.25^2} = 1.17$
+
+in the unit $\tfrac{\text{W}}{\text{mm}^2}$. The sum is $4.806\,\tfrac{\text{W}}{\text{mm}^2}$, so $k = 1.201\,\tfrac{\text{W}}{\text{mm}^2}$ and $P = 1.201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0.35\,\text{mm})^2 = 0.147\,\text{W}$
 **Answer:** $0.15\,\text{W}$, two significant figures like the measurement results. The ratio $P : d^2$ is constant, so $P$ is proportional to the square of the thickness. Part d): with a thickness of $1.0\,\text{mm}$ the loss is about $8.2$ times that of the $0.35\,\text{mm}$ sheets.
 **Reasonableness:** The ratios are between $1.17\ldots1.24\,\tfrac{\text{W}}{\text{mm}^2}$, at most about $3\,\%$ from the mean, so the quadratic dependence fits the data. Halving the thickness divides the power by four: $1.21\,\text{W} : 4 = 0.30\,\text{W}$, which corresponds to the measured value $0.31\,\text{W}$.
 
@@ -248,7 +258,7 @@ The fact that aluminium conducts electricity well is true, but it only says that
 **Formula:** $P = F v$
 **Conversions:** $1\,\text{W} = 1000\,\text{mW}$
 **Substitution:** $P = 0.40\,\text{N} \cdot 0.25\,\text{m/s} = 0.100\,\text{W} = 100\,\text{mW}$
-**Answer:** $100\,\text{mW}$, two significant figures like the force $0.40\,\text{N}$ read from the graph and the speed $0.25\,\text{m/s}$.
+**Answer:** $1.0 \cdot 10^2\,\text{mW}$, that is, $0.10\,\text{W}$, two significant figures like the force $0.40\,\text{N}$ read from the graph and the speed $0.25\,\text{m/s}$.
 **Reasonableness:** The force grows in direct proportion to the speed, so the power grows as the square of the speed: at half the speed, $0.125\,\text{m/s}$, the force would be $0.20\,\text{N}$ and the power only $25\,\text{mW}$. A tenth of a watt is a small power, so the tube does not feel warm.
 
 ## fy7-6-L3-06

@@ -206,7 +206,7 @@
      "p": "$\\text{kW} \\cdot \\text{h} = \\text{kWh}$: the kilowatt-hour is a unit of **energy**, not of power."
     },
     {
-     "p": "Electricity bill: energy ($\\text{kWh}$) · unit price."
+     "p": "Consumption charge: energy ($\\text{kWh}$) · unit price. Plus basic fees."
     }
    ],
    "right": [

@@ -175,7 +175,7 @@ Suhde on $\tfrac{d_\text{B}}{d_\text{A}} = \tfrac{24{,}0\,\text{s}}{8{,}0\,\text
 **Periaate:** Pulssi kulkee anturista levylle ja takaisin. Kulkuaikana se kulkee siis matkan $2L$ tasaisella nopeudella. Jokaisesta mittauksesta saadaan oma nopeus. Mittausten satunnaista vaihtelua tasataan ottamalla niiden keskiarvo.
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2L \\ v_i &= \dfrac{2L_i}{t_i} \\ v_\text{ka} &= \dfrac{v_1 + v_2 + v_3 + v_4}{4} \end{aligned}$$
 **Muunnokset:** $L = 0{,}200$; $0{,}300$; $0{,}400$ ja $0{,}500\,\text{m}$; $t = 270 \cdot 10^{-6}\,\text{s}$ jne.
-**Sijoitus:** $v_1 = \dfrac{2 \cdot 0{,}200\,\text{m}}{270 \cdot 10^{-6}\,\text{s}} = 1481\,\text{m/s}$, $v_2 = 1474\,\text{m/s}$, $v_3 = 1481\,\text{m/s}$ ja $v_4 = 1477\,\text{m/s}$. Summa on $5914\,\text{m/s}$, joten $v_\text{ka} = 5914\,\text{m/s} : 4 = 1478{,}6\,\text{m/s}$.
+**Sijoitus:** $v_1 = \dfrac{2 \cdot 0{,}200\,\text{m}}{270 \cdot 10^{-6}\,\text{s}} = 1481{,}5\,\text{m/s}$, $v_2 = 1474{,}2\,\text{m/s}$, $v_3 = 1481{,}5\,\text{m/s}$ ja $v_4 = 1477{,}1\,\text{m/s}$. Summa on $5914{,}3\,\text{m/s}$, joten $v_\text{ka} = 5914{,}3\,\text{m/s} : 4 = 1478{,}6\,\text{m/s}$.
 **Vastaus:** $1480\,\text{m/s}$, kolme merkitsevää numeroa kuten kulkuajoissa. Yksittäiset nopeudet poikkeavat keskiarvosta enintään $0{,}5\,\%$.
 **Järkevyys:** Luvun mukaan ääni etenee vedessä noin $1400\text{–}1500\,\text{m/s}$, ja tulos on tällä välillä. Pitkä etäisyys ja pitkä aika kasvavat samassa suhteessa. Siksi nopeus pysyy likimain samana kaikilla riveillä, kuten tasaisella nopeudella pitääkin.
 

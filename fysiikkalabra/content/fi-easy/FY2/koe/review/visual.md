@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8215377248c52e8c
+CONTENT-HASH: 7d85ecd026c769ee
+
+Delta over the previous PASS (4ad0e85a0311767e): only the energy-chain (cycling) a) principle sentence now reads "Tämän ketjun jokaisessa muuntumisessa …".
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] k4 b tick (carried): a bare fraction 5325/15 000 stands alone — write it as a chain ending "≈ 36 %".
+- [Minor] koe rubric, panel share (carried) — bare fraction 5325/15 000 — end the chain "≈ 36 %".
+- [Minor] koe rubric, data centre (carried) — "GWh = 10^6 kWh" lacks the 1 — "1 GWh = 10^6 kWh".
+- [Minor] koe rubric, wind d) (carried) — "E = osuus·P·8760 h" unevenly spaced — add thin spaces.
 
 ## Checked
-- Own Playwright captures of preview/ (screenshot.py captures exams in Finnish only), solutions and details open.
-- Changes: the k7 a "Principle" sentence ("of this chain") at 390 and 1280 px: wraps cleanly, matches across languages, reads well.
-- Figure fy2-k4 (monthly bar chart) at 390 px: axes, units and ticks legible.
-- Layout: 390 px overview, third of four sheets (tasks 5–7). Other parts not viewed by eye; no horizontal overflow or KaTeX errors at 390 or 1280 px.
+- Own Playwright captures of preview/ at 360 and 1280 px, solutions open: the cycling a) Find, Principle and start of the model answer. Sentence clear and idiomatic, wraps cleanly; no page overflow, no KaTeX or page errors.
+- The rest of the exam was not re-viewed.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -208,7 +208,7 @@
      "f": false
     }
    ],
-   "notes": "Sähkön häviöosuudessa lähtevänä energiana käytetään sähkön kulutusta.",
+   "notes": "Sähkön häviöosuudessa lähtevänä energiana käytetään sähkön kulutusta, johon kuuluvat myös häviöt.",
    "pen": true
   },
   {
@@ -290,7 +290,7 @@
      "p": "**Lämpövarasto:** kuuma vesi eristetyssä säiliössä."
     },
     {
-     "p": "Jokaisessa muunnoksessa osa energiasta muuttuu lämpöenergiaksi."
+     "p": "Todellisissa muunnoksissa osa energiasta muuttuu lämpöenergiaksi."
     }
    ],
    "right": [

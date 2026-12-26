@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b437b4019725aca4
+CONTENT-HASH: e929d2f952563723
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] L3-02: $1240\,\text{eV nm}$ should be $1240\,\text{eV}\,\text{nm}$; the ranges can break at the dash (seen "0,08-" in the 1280 px capture).
-- [Minor] L3-02 model answer: "fotoni sopii" renders with straight quotes; use ”…”.
+(none)
 
 ## Checked
-Delta. Opened fi-easy open-exercises-L3-1280-3 (L3-02 model answer tail, Järkevyys block, 2-20 start) and judged the rest from the diff and the Finnish captures of the same exercises. Short sentences, one idea each; the three-row aligned block is the same as in Finnish.
+- Delta, round 1: own 390 px capture of the solution paragraph with 172 nm (solution opened); the fluorescence figure's new description read from the diff; lesson fig-8-390 unchanged in layout.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

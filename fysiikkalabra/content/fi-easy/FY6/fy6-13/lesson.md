@@ -82,7 +82,7 @@ Eristeen pinnoille syntyy polarisaation vuoksi varauksia. Levyä vasten on levyn
 ```
 
 ### Energia on sähkökentässä
-Varauksen siirtäminen levystä toiseen vaatii työtä. Positiivinen levy vetää elektroneja puoleensa, ja negatiivinen levy hylkii niitä. Tämä työ varastoituu levyjen väliseen sähkökenttään energiaksi. Kun kondensaattori purkautuu, se luovuttaa energian takaisin. Salamalaitteen paristot jaksavat antaa vain pientä tehoa, joten kondensaattorin lataaminen kestää sekunteja. Salamaputken läpi kondensaattori purkautuu millisekunnissa. Silloin sama energia vapautuu tuhansia kertoja suuremmalla teholla.
+Varauksen siirtäminen levystä toiseen vaatii työtä. Positiivinen levy vetää elektroneja puoleensa, ja negatiivinen levy hylkii niitä. Tämä työ varastoituu levyjen väliseen sähkökenttään energiaksi. Kun kondensaattori purkautuu, se luovuttaa energian takaisin. Salamalaitteen paristot jaksavat antaa vain pientä tehoa. Kameran elektroniikka nostaa paristojen jännitteen. Se lataa kondensaattorin hitaasti $300\,\text{V}$:iin. Siksi lataaminen kestää sekunteja. Salamaputken läpi kondensaattori purkautuu millisekunnissa. Silloin sama energia vapautuu tuhansia kertoja suuremmalla teholla.
 
 <figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="Sähköasema ylhäältä. Aidatulla alueella on telineissä kondensaattoreita ja eristimiä."><figcaption>Sähköaseman kondensaattoreita. Niissä on suuri jännite, joten eristeen pitää kestää voimakas sähkökenttä. Alue on aidattu, koska ladattu kondensaattori voi olla vaarallinen, vaikka se on irrotettu verkosta.</figcaption></figure>
 
@@ -245,7 +245,7 @@ Toinen virhe on ajatella, että virta kulkee kondensaattorin läpi. Levyjen väl
 
 ## Tiivistelmä
 - Kondensaattorissa on kaksi johdelevyä, joiden välissä on eriste. Ladattaessa levyjen varaukset ovat $+Q$ ja $-Q$. Levyjen välissä on homogeeninen kenttä $E = \tfrac{U}{d}$.
-- Latauksessa ja purkautumisessa virta on suurin alussa ja pienenee vähitellen nollaan. Kondensaattorin jännite muuttuu yhä hitaammin.
+- Kun kondensaattoria ladataan vakiojännitelähteestä vastuksen kautta tai puretaan vastuksen kautta, virta on suurin alussa ja pienenee vähitellen nollaan. Kondensaattorin jännite muuttuu yhä hitaammin.
 - Kapasitanssi on $C = \tfrac{Q}{U}$, yksikkö faradi. Levykondensaattorille $C = \tfrac{\varepsilon_0 \varepsilon_\text{r} A}{d}$. Suuret levyt, pieni etäisyys ja eriste kasvattavat kapasitanssia.
 - Kondensaattorin energia on $W = \tfrac{1}{2} Q U = \tfrac{1}{2} C U^2$, ja se on levyjen välisessä sähkökentässä.
 - Eriste kestää kentän, joka on enintään sen läpilyöntilujuus $E_\text{max}$. Siksi suurin sallittu jännite on $U_\text{max} = E_\text{max} d$. Suuri kondensaattori voi olla vaarallinen myös irrotetussa laitteessa.

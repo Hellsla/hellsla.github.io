@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9fa7ec3c62b83341
+CONTENT-HASH: 71373405539f3f78
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY5/fy5-2/lesson.md:64 — the Momenttipisteen valinta paragraph is far over 120 words — split before "Jos voima ei ole kohtisuorassa" and before "Kuvassa tangon".
-- content/fi/FY5/fy5-2/lesson.md:38 — the kaatuminen paragraph is also long — start a new paragraph at "Kaatuminen on kiertymistä".
-- content/fi/FY5/fy5-2/inquiry.json:125 — Koe 1 asks for "ainakin kolmella" positions but the experiment reveals after two (line 159) — set "min" to 3 or write "ainakin kahdella".
+- content/fi/FY5/fy5-2/inquiry.json:125 — Koe 1 pyytää "ainakin kolmella" tuen paikalla, mutta "min" on 2 — aseta "min": 3 tai kirjoita "ainakin kahdella".
+- content/fi/FY5/fy5-2/inquiry.json (koe-2) — puhelimella koe 2, ennusteen 2 ainoa testi, on suljetussa Lisää tutkittavaa -laatikossa — lisää "core": true.
+- content/fi/FY5/fy5-2/exit-ticket.json:8 — kongruenssivirhe — "Esimerkiksi viivain, jonka päihin vaikuttavat yhtä suuret ja vastakkaiset voimat eri suorilla, kiertyy paikallaan."
 
 ## Checked
-- Read: full pedagogy packet (lesson, inquiry, exit ticket, sim-spec); contact sheets 1–2, lab-1280, theory-1280 1–2, sovella-390-2, ennusta-390-2, exp-koe-2-390-1, tarkista-1280-2. Exercise set not judged.
-- Opening question answered by both experiments and theory; goals match slot, fy5-1 recalled.
-- Both predictions are committed before evidence; the experiments can refute each wrong option (support forces, tipping at 3,5 m).
-- Variable control: each experiment varies one quantity; checked values 49/147 N, 47 N, x_pp 3,0 m.
-- Force diagrams: error item has one recognisable error, the student draws the springboard alone, diagrams precede equations.
-- Worked example staged in seven steps; hirsi figure matches text.
-- Simulation readable at 390 and 1280 px; long texts behind closed boxes.
-- Exit ticket tests the two equilibrium conditions.
+- Delta: ennusteen 2 oikean vaihtoehdon palaute vertaa nyt laatikon ja lankun painon momentteja tuen 2 suhteen; väite pitää paikkansa (yhtä suuret kohdassa 3,5 m) ja on opiskelijan seurattavissa.
+- Palaute nimeää näytön (N1 = 0, yhteinen painopiste tuen 2 kohdalla) eikä riitele muun sekvenssin kanssa.

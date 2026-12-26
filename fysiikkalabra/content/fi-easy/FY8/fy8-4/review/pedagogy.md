@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4431f590118ce17a
+CONTENT-HASH: f7c63846cfcdb811
 
 ## Blocking
 
 ## Polish
+- lesson.md:46 — the new sentences on intensity and the wave function sit between the remark on dark fringes and "Kun vain toinen rako on auki, raidat katoavat", which breaks that thread — move "Valolla kyse on ... ei aaltofunktio itse." to follow "... havaitaan kussakin kohdassa."
 
 ## Checked
-- Compared with the last PASS version: lesson.md differs only in the hero description ("vaakasuoriksi raidoiksi", now correct); inquiry.json is unchanged, so its text was not reread.
-- The changed theory and option figures and the simulation are shared with the Finnish version, where they were viewed at 390 px: legible, four distinct options, readout matches the feedback.
-- The opening question and both predictions stay open until the student acts (deterministic inquiry checks pass).
-- Plain-Finnish figure descriptions give the data without the answer.
+- batch delta review: feedback lead-ins, 45 instead of 44, wave function and photon-rate sentences read clearly and agree with the lesson; simulation and fringe figure captures legible.

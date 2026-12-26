@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 36afae29e99b1ac0
+CONTENT-HASH: 3545aac4cac1bc8f
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] 16-14 task text, open-exercises-L2-1280-5 (not in this diff): the quoted student solution ends with a display block, leaving '."' alone on the next line — put the closing sentence after the chain, e.g. end the quote with "Etäisyys on siis $8{,}4 \cdot 10^{5}\,\text{Mpc}$."
 
 ## Checked
-- Delta (fi-easy), preview/fi-easy/fy8-16.html, solutions open; captures in scratchpad vis-816/delta.
-- L3-04: fi-easy-360-L3-04, fi-easy-1280-L3-04: the changed sentence is clear and wraps cleanly.
-- L1-01 (511,0 nm, 0,0512): fi-easy-360-L1-01, fi-easy-1280-L1-01. L3-03 (70,0; 1,30·10² Mpc): fi-easy-360-L3-03.
-- No KaTeX or page errors; page width equals viewport at 360 and 1280. The sticky bar across element captures is a capture artefact.
+- Delta: L2 and L3 open captures at 1280 (16-23 d chain without the doubled b) label), stage-exercises-390 core card, and an own 390 px capture of the opened 16-17 solution from preview (0,035253 rows fit).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

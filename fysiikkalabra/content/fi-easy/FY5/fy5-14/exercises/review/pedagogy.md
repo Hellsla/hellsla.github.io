@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ead44b3d5141e891
+CONTENT-HASH: efb08087c0e156a0
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-14/exercises/exercises.json:42 — "Lähde menee pois päin." — "Lähde menee poispäin."
-- content/fi-easy/FY5/fy5-14/exercises/solutions.md:139 — "mitä kuulija kuulee sireenin äänenkorkeudelle" — "millaisena kuulija kuulee sireenin äänenkorkeuden auton lähestyessä".
+- content/fi-easy/FY5/fy5-14/exercises/exercises.json:42 — 'Lähde menee pois päin.' — 'Lähde menee poispäin.'
+- content/fi-easy/FY5/fy5-14/exercises/solutions.md:139 — 'mitä kuulija kuulee sireenin äänenkorkeudelle auton lähestyessä' — 'millaisena kuulija kuulee sireenin äänenkorkeuden auton lähestyessä'.
 
 ## Checked
-- Full packet read; levels follow the rubric.
-- Situations precede questions; the data needed are given.
-- Solutions can be followed step by step.
-- New solution figure fy5-14/huojunta-ratkaisu (L3-02): legible at 360 px, has a description, agrees with the answer 444 Hz; colour is backed by text.
-- The figure appears only in the solution.
+- Delta only: L2-06 solution Annettu and Vastaus.
+- "voimakkuudet" now matches the task text and table caption; the earlier polish finding is resolved.
+- The two polish lines above are carried over from the previous report, outside this diff.

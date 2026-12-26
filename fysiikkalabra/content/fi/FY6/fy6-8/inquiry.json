@@ -61,13 +61,13 @@
       "choices": [
         {
           "text": "Napajännite pysyy samana, koska pariston jännite on aina siihen merkitty jännite.",
-          "feedback": "Mallin lukemat kumoavat tämän: napajännite on $1{,}561\\,\\text{V}$ virralla $0{,}195\\,\\text{A}$ mutta vain $1{,}333\\,\\text{V}$ virralla $1{,}333\\,\\text{A}$. Pariston merkintä kertoo likimain lähdejännitteen, ja osa siitä jää pariston omalle sisäiselle resistanssille sitä enemmän, mitä suurempi virta on.",
+          "feedback": "Mallissa käy toisin: napajännite on $1{,}561\\,\\text{V}$ virralla $0{,}195\\,\\text{A}$ mutta vain $1{,}333\\,\\text{V}$ virralla $1{,}333\\,\\text{A}$. Pariston merkintä kertoo likimain lähdejännitteen, ja osa siitä jää pariston omalle sisäiselle resistanssille sitä enemmän, mitä suurempi virta on.",
           "figure": "fy6-8/opt-flat"
         },
         {
           "text": "Napajännite pienenee, ja $(I, U)$-pisteet asettuvat laskevalle suoralle.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: kun virta kasvaa $0{,}195\\,\\text{A}$:stä $1{,}333\\,\\text{A}$:iin, napajännite pienenee $1{,}561\\,\\text{V}$:sta $1{,}333\\,\\text{V}$:iin, ja pisteet ovat samalla suoralla. Jokainen ampeeri pienentää napajännitettä yhtä paljon, koska pariston sisäisen resistanssin jännite $R_\\text{s} I$ on verrannollinen virtaan.",
+          "feedback": "Mallissa käy juuri näin: kun virta kasvaa $0{,}195\\,\\text{A}$:stä $1{,}333\\,\\text{A}$:iin, napajännite pienenee $1{,}561\\,\\text{V}$:sta $1{,}333\\,\\text{V}$:iin, ja pisteet ovat samalla suoralla. Jokainen ampeeri pienentää napajännitettä yhtä paljon, koska pariston sisäisen resistanssin jännite $R_\\text{s} I$ on verrannollinen virtaan.",
           "figure": "fy6-8/opt-line-down"
         },
         {
@@ -96,7 +96,7 @@
       "choices": [
         {
           "text": "Napajännite kaksinkertaistuu, koska paristoja on kaksi.",
-          "feedback": "Mallin lukemat kumoavat tämän: yhdellä paristolla napajännite on $1{,}333\\,\\text{V}$ ja kahdella rinnan $1{,}455\\,\\text{V}$, ei kaksinkertainen. Rinnan kytkettyjen paristojen potentiaalin nousut eivät summaudu, koska varaus kulkee vain yhden pariston kautta. Kaksinkertaisen lähdejännitteen antaa sarjaankytkentä."
+          "feedback": "Mallissa käy toisin: yhdellä paristolla napajännite on $1{,}333\\,\\text{V}$ ja kahdella rinnan $1{,}455\\,\\text{V}$, ei kaksinkertainen. Rinnan kytkettyjen paristojen potentiaalin nousut eivät summaudu, koska varaus kulkee vain yhden pariston kautta. Kaksinkertaisen lähdejännitteen antaa sarjaankytkentä."
         },
         {
           "text": "Napajännite pysyy täsmälleen samana, koska rinnankytkennässä lähdejännite on sama kuin yhdellä paristolla.",
@@ -105,7 +105,7 @@
         {
           "text": "Napajännite kasvaa hieman, koska kahden pariston sisäiset resistanssit ovat rinnan.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: napajännite kasvaa $1{,}333\\,\\text{V}$:sta $1{,}455\\,\\text{V}$:iin. Lähdejännite on sama kuin yhdellä paristolla, mutta sisäinen resistanssi puolittuu, joten sisäiseen resistanssiin jää vähemmän jännitettä. Sarjaan kytkettyinä samat paristot antaisivat napajännitteen $2{,}286\\,\\text{V}$."
+          "feedback": "Mallissa käy juuri näin: napajännite kasvaa $1{,}333\\,\\text{V}$:sta $1{,}455\\,\\text{V}$:iin. Lähdejännite on sama kuin yhdellä paristolla, mutta sisäinen resistanssi puolittuu, joten sisäiseen resistanssiin jää vähemmän jännitettä. Sarjaan kytkettyinä samat paristot antaisivat napajännitteen $2{,}286\\,\\text{V}$."
         },
         {
           "text": "Napajännite pienenee, koska virta jakautuu kahdelle paristolle ja kumpikin antaa vähemmän.",
@@ -322,13 +322,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten napajännite riippuu virrasta, ja mistä kuvaajan kohdasta lähdejännite ja sisäinen resistanssi löytyvät? Mitä sarjaan- ja rinnankytkentä tekivät napajännitteelle kuormalla $1{,}0\\,\\Omega$?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten napajännite riippuu virrasta, ja mistä kuvaajan kohdasta lähdejännite ja sisäinen resistanssi löytyvät? Mitä sarjaan- ja rinnankytkentä tekivät napajännitteelle kuormalla $1{,}0\\,\\Omega$? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Uuden pariston napajännite pieneni virran kasvaessa tasaisesti: virralla $0{,}195\\,\\text{A}$ se oli $1{,}561\\,\\text{V}$ ja virralla $1{,}333\\,\\text{A}$ vain $1{,}333\\,\\text{V}$, ja pisteet asettuivat laskevalle suoralle. Suora leikkaa pystyakselin lähdejännitteen $1{,}60\\,\\text{V}$ kohdalla, koska ilman virtaa napajännite on lähdejännite. Suoran kulmakertoimesta saadaan sisäinen resistanssi: $0{,}191\\,\\text{V} : 0{,}952\\,\\text{A} \\approx 0{,}20\\,\\Omega$. Kuormalla $1{,}0\\,\\Omega$ yhden pariston napajännite oli $1{,}333\\,\\text{V}$, kahden sarjaan kytketyn $2{,}286\\,\\text{V}$ ja kahden rinnan kytketyn $1{,}455\\,\\text{V}$. Sarjaankytkentä kaksinkertaistaa lähdejännitteen, mutta myös sisäisen resistanssin. Rinnankytkentä pitää lähdejännitteen samana ja puolittaa sisäisen resistanssin, joten napajännite kasvaa vain vähän. Arvot ovat mallin laskemia: mallissa lähdejännite ja sisäinen resistanssi ovat vakioita.",
       "criteria": [
         "Vastaus kertoo, että napajännite pienenee virran kasvaessa niin, että $(I, U)$-pisteet ovat laskevalla suoralla, ja perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että lähdejännite on suoran ja pystyakselin leikkauskohta eli napajännite ilman virtaa.",
         "Vastaus kertoo, että sisäinen resistanssi saadaan napajännitteen muutoksen ja virran muutoksen suhteesta eli suoran kulmakertoimesta.",
-        "Vastaus vertaa kytkentöjä luvuilla: sarjaankytkentä antaa suurimman napajännitteen, ja rinnankytkentä nostaa sitä vain vähän, koska sisäinen resistanssi pienenee mutta lähdejännite ei muutu."
+        "Vastaus vertaa kytkentöjä luvuilla: sarjaankytkentä antaa suurimman napajännitteen, ja rinnankytkentä nostaa sitä vain vähän, koska sisäinen resistanssi pienenee mutta lähdejännite ei muutu.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -482,7 +483,7 @@
       "title": "3. Selitä kytkennät",
       "optional": true,
       "prompt": "Selitä pariston mallin avulla, miksi kaksi samanlaista paristoa antaa sarjaan kytkettyinä kaksinkertaisen lähdejännitteen mutta rinnan kytkettyinä saman lähdejännitteen kuin yksi paristo. Milloin rinnankytkennästä on hyötyä?",
-      "model": "Sarjaankytkennässä varaus kulkee molempien paristojen läpi peräkkäin. Kummassakin ideaalisessa lähteessä potentiaali nousee $E$:n verran, joten nousut summautuvat ja lähdejännite on $2E$. Samalla molemmat sisäiset resistanssit ovat samassa silmukassa peräkkäin, joten sisäinen resistanssi on $2R_\\text{s}$. Rinnankytkennässä paristot ovat rinnakkaisia haaroja samojen kahden kohdan välissä. Kukin varaus kulkee vain yhden pariston kautta, joten potentiaali nousee vain $E$:n verran. Virta jakautuu kahteen haaraan, joten kumpaankin sisäiseen resistanssiin jää vain puolet jännitteestä, ja sisäinen resistanssi on $R_\\text{s} : 2$. Rinnankytkennästä on hyötyä, kun tarvitaan suuri virta tai pitkä käyttöaika samalla jännitteellä: napajännite laskee vähemmän, ja kumpikin paristo antaa vain osan virrasta.",
+      "model": "Sarjaankytkennässä varaus kulkee molempien paristojen läpi peräkkäin. Kummassakin ideaalisessa lähteessä potentiaali nousee $E$:n verran, joten nousut summautuvat ja lähdejännite on $2E$. Samalla molemmat sisäiset resistanssit ovat samassa silmukassa peräkkäin, joten sisäinen resistanssi on $2R_\\text{s}$. Rinnankytkennässä paristot ovat rinnakkaisia haaroja samojen kahden kohdan välissä. Kukin varaus kulkee vain yhden pariston kautta, joten potentiaali nousee vain $E$:n verran. Virta jakautuu kahteen haaraan, joten samalla kokonaisvirralla kumpaankin sisäiseen resistanssiin jää vain puolet siitä jännitteestä, joka jäisi yhden pariston sisäiseen resistanssiin, ja ryhmän sisäinen resistanssi on $R_\\text{s} : 2$. Rinnankytkennästä on hyötyä, kun tarvitaan suuri virta tai pitkä käyttöaika samalla jännitteellä: napajännite laskee vähemmän, ja kumpikin paristo antaa vain osan virrasta.",
       "criteria": [
         "Vastaus perustelee sarjaankytkennän lähdejännitteen $2E$ sillä, että varaus kulkee molempien lähteiden läpi ja nousut summautuvat.",
         "Vastaus perustelee rinnankytkennän lähdejännitteen $E$ sillä, että kukin varaus kulkee vain yhden pariston kautta.",

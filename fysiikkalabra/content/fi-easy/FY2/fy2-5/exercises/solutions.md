@@ -154,14 +154,14 @@ $$. Lämpöarvo ei kerro liekin lämpötilaa. Se ei myöskään tarkoita, että 
 **Järkevyys:** Yksi kilogramma antaa $17\,\text{MJ}$. Siksi $15\,\text{kg}$ antaa $15 \cdot 17\,\text{MJ} = 255\,\text{MJ}$. Se on tehtävän energia.
 
 ## fy2-5-L1-08
-**Annettu:** maakaasun massa $m = 3{,}0\,\text{kg}$ ja vapautuva energia $E = 144\,\text{MJ}$
+**Annettu:** maakaasusta vapautuva energia $E = 144\,\text{MJ}$ (kaasun massaa ei tarvita)
 **Kysytty:** energia $E$ kilowattitunteina
 **Periaate:** Megajoule ja kilowattitunti ovat saman suureen, energian, yksiköitä. Muunnos tehdään yhteydellä $1\,\text{kWh} = 3{,}6\,\text{MJ}$. Energian arvo ei muutu. Vain yksikkö vaihtuu.
 **Kaava:** $E$ kilowattitunteina: $E = \dfrac{144\,\text{MJ}}{3{,}6\,\text{MJ/kWh}}$
 **Muunnokset:** $1\,\text{kWh} = 3{,}6\,\text{MJ}$, josta $1\,\text{MJ} = 1\,\text{kWh} : 3{,}6$.
-**Sijoitus:** $E = \dfrac{144\,\text{MJ}}{3{,}6\,\text{MJ/kWh}} = 40\,\text{kWh}$
-**Vastaus:** $40\,\text{kWh}$, kaksi merkitsevää numeroa kuten energiassa $144\,\text{MJ}$ (muunnoskerroin $3{,}6$ on tarkka).
-**Järkevyys:** Yksi kilowattitunti on $3{,}6\,\text{MJ}$, joten $40\,\text{kWh}$ on $40 \cdot 3{,}6\,\text{MJ} = 144\,\text{MJ}$. Se on sama kuin tehtävässä. Kilowattitunteja on vähemmän kuin megajoulejen lukumäärä, koska yksi kilowattitunti on suurempi energia kuin yksi megajoule.
+**Sijoitus:** $E = \dfrac{144\,\text{MJ}}{3{,}6\,\text{MJ/kWh}} = 40{,}0\,\text{kWh}$
+**Vastaus:** $40{,}0\,\text{kWh}$, kolme merkitsevää numeroa kuten energiassa $144\,\text{MJ}$ (muunnoskerroin $3{,}6$ on tarkka).
+**Järkevyys:** Yksi kilowattitunti on $3{,}6\,\text{MJ}$, joten $40{,}0\,\text{kWh}$ on $40{,}0 \cdot 3{,}6\,\text{MJ} = 144\,\text{MJ}$. Se on sama kuin tehtävässä. Kilowattitunteja on vähemmän kuin megajoulejen lukumäärä, koska yksi kilowattitunti on suurempi energia kuin yksi megajoule.
 
 ## fy2-5-L2-05
 **Annettu:** tarvittava energia $E = 200\,\text{MJ}$; taulukosta lämpöarvo $H_{20} = 14{,}7\,\tfrac{\text{MJ}}{\text{kg}}$ kosteudella $20\,\%$ ja $H_{40} = 10{,}4\,\tfrac{\text{MJ}}{\text{kg}}$ kosteudella $40\,\%$

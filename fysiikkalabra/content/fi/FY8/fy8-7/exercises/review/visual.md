@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9de681a722747ec3
+CONTENT-HASH: 3885b2a252cee62f
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] task 7-18 graph at 360 px (figure unchanged) — tick numbers render very small and a reading such as the point's wavelength is hard between 100 nm gridlines — widen the figure in the card or add 20 nm minor ticks.
+- [Minor] exercises.json, 7-16 c) — "Kuinka moninkertaisesti eniten fotoneja sekunnissa lähettävä diodi lähettää niitä vähiten lähettävään verrattuna?" is hard to parse — "Kuinka moninkertaisen määrän fotoneja eniten lähettävä diodi lähettää sekunnissa vähiten lähettävään diodiin verrattuna?"
+- [Minor] solutions.md, 7-16 Vastaus at 390 px — the line wraps between "1,3" and "-kertaisen" — keep them together.
 
 ## Checked
-- Delta only, own captures from preview/ at 360 and 1280 px: every new mistake feedback (tasks 7-11, 7-12, 7-13, 7-19, 7-20, 7-22), each typed in and checked.
-- Opened solutions of 7-19 (answer now "vähintään 1,9 J") and 7-22; the reworded task 7-18 with its graph.
-- 7-19 field: 1,81 and 1,9 accepted, 1,8 gives "Lähellä". 7-20 unit 1/s shows.
-- No katex-error, no horizontal overflow, no page errors.
+- Delta only: own 390 px captures of the built preview with every answer and solution open, tasks 7-2, 7-9, 7-16, 7-19, 7-21, 7-22, 7-23.
+- No KaTeX errors, page width 390 px; changed rows, answers and wording render unclipped. 1280 px not re-captured.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

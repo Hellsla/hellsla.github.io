@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a828d135f33401ee
+CONTENT-HASH: c96aaa6921771998
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: inquiry choices and feedback (protonin koko, suuruusluokka) rendered opened at 390 px; fig-1..9, sim-390; stage-tutki/tarkista; no KaTeX errors or horizontal overflow.
+- batch delta review: fig-1–10-390, fig-row-1280, sim-390, sim-t25/t50/t100-390 (nearest object keeps its label, no overlap); inquiry feedback wording judged from the diff.

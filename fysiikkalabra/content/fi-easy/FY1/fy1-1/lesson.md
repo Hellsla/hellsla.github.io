@@ -237,6 +237,8 @@ Aurinko on yksi Linnunradan sadoista miljardeista tähdistä. **Linnunrata** on 
 
 Aurinkokunnalla ei ole yhtä tarkkaa reunaa. Auringosta virtaa hiukkasia. Niitä sanotaan **aurinkotuuleksi**. Aurinkotuuli puhaltaa Auringon ympärille kuplan, **heliosfäärin**. Kuplan raja on heliopaussi. Etäisyys ilmoitetaan astronomisina yksikköinä (AU). Yksi AU eli astronominen yksikkö on Maan ja Auringon keskietäisyys, noin 150 miljoonaa kilometriä. Heliopaussi on noin $120\,\text{AU}$:n päässä Auringosta, ja Voyager-luotaimet ovat ylittäneet sen. Auringon painovoima hallitsee kuitenkin paljon kauempana. Pitkäjaksoisten komeettojen radoista päätellään, että Aurinkoa kiertää kaukana komeettojen parvi, Oortin pilvi. Se on noin $2000$–$100\,000\,\text{AU}$:n päässä. Oortin pilvi on kymmeniä tai jopa satoja kertoja kauempana kuin heliopaussi. Voyagerit ovat siis tähtienvälisessä avaruudessa. Ne ovat silti yhä Auringon painovoiman piirissä.
 
+Tärkeintä tässä kohdassa on kokoluokkien ja rakenteiden järjestys. Heliosfäärin, Oortin pilven ja eri kohdetyyppien yksityiskohdat ovat lisätietoa.
+
 ### Kohdetyyppejä, ei portaita
 
 Kaikki tähtitieteelliset kohteet eivät ole portaita samassa sisäkkäisyydessä. Sumut, neutronitähdet ja mustat aukot ovat kohteiden tyyppejä. Niitä on galaksien sisällä tähtien joukossa. **Sumu** on kaasu- ja pölypilvi. Esimerkiksi Orionin sumussa syntyy uusia tähtiä. **Neutronitähti** on jäänne raskaan tähden räjähdyksestä. Sen massa on tavallisesti suurempi kuin Auringon. Halkaisija on kuitenkin vain noin $20$–$25\,\text{km}$, koska aine on puristunut lähes pelkiksi neutroneiksi.

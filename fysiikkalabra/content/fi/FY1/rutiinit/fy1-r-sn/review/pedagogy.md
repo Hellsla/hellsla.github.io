@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 281ff5135a1744cf
+CONTENT-HASH: ee7aadffa02e5030
 
 ## Blocking
-None.
 
 ## Polish
-- `tulo`, Järkevyys: rivillä tulo#0000 (2,00 m · 2,0 m) molemmat tulot ovat 4, joten "välissä" on siellä triviaali. Ei estä.
+- `osamaara` — some s (210, 250, 560 m, 22 rows) still end in a zero; t limits the answer to two figures either way, so it does not affect the answer.
+- `tulo`, Järkevyys (carried over) — where the answer equals a bound, "välissä tai yhtä suuri" would remove the doubt.
 
 ## Checked
-Kierros 1 (delta, B 557): pinta-alamuunnelman Järkevyys-lause, fi, fi-easy, en.
-- Uusi tarkistus on konkreettinen ja oppilas voi tehdä sen päässä (ala- ja ylätulo); korvaa epämääräisen "lähellä vastausta". Edellisen raportin huomio korjaantuu suurelta osin.
-- Kaikki 300 tulo-riviä laskettu: vastaus on aina välillä, päät mukaan lukien (neljällä rivillä täsmälleen päässä). Sivut >= 1 m, joten alatulo ei ole nolla.
-- Kieli selkeää; kolme kieliversiota vastaavat toisiaan, fi-easy lyhyinä lauseina.
-- Vastaus ei paljastu ennen oppilaan yritystä: lause on ratkaisun viimeinen vaihe.
+- Delta: all 300 `osamaara` rows checked by script: no s is a full hundred, answers equal s/t to two figures.
+- t has no full tens; contexts stay balanced (100 walker, runner, cyclist); answers 1,1–12 m/s.
+- Changed template test case (601/51 = 12) is consistent. What is practised is unchanged.

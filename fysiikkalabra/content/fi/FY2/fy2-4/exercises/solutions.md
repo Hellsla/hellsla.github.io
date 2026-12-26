@@ -5,7 +5,7 @@
 **Kaava:** Hyötysuhteen määritelmä $\eta = \dfrac{E_\text{a}}{E_\text{o}}$; kysytty $\eta$ on jo yksin, joten sieventämistä ei tarvita
 **Muunnokset:** Ei tarvita: molemmat energiat ovat jouleina, joten yksiköt supistuvat. Prosentiksi muunnetaan sijoittamalla $1 = 100\,\%$.
 **Sijoitus:** $\eta = \dfrac{340\,\text{J}}{400\,\text{J}} = 0{,}85 = 0{,}85 \cdot 100\,\% = 85\,\%$
-**Vastaus:** $85\,\%$, kaksi merkitsevää numeroa, koska energiat annettiin kahden numeron tarkkuudella.
+**Vastaus:** $85\,\%$. Energioissa $400\,\text{J}$ ja $340\,\text{J}$ tulkitaan ainakin kaksi numeroa merkitseviksi, joten vastaus annetaan kahdella numerolla.
 **Järkevyys:** Tulos on alle $100\,\%$, kuten moottorilla pitääkin, koska osa energiasta muuttuu kitkassa ja käämeissä lämpöenergiaksi. Häviöitä on $400\,\text{J} - 340\,\text{J} = 60\,\text{J}$ eli $60 : 400 = 15\,\%$, ja $85\,\% + 15\,\% = 100\,\%$. Sähkömoottorin tyypillinen hyötysuhde on noin $90\,\%$, joten tulos sopii.
 
 ## fy2-4-L1-02
@@ -144,9 +144,9 @@ Hyötysuhde on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle
 **Periaate:** Energia säilyy, joten laitteeseen otettu energia jakautuu hyötyenergiaan ja häviöihin. Häviöt saadaan vähentämällä hyötyenergia otetusta energiasta.
 **Kaava:** Energian säilyminen $E_\text{o} = E_\text{a} + E_\text{h}$, josta $E_\text{h} = E_\text{o} - E_\text{a}$
 **Muunnokset:** Ei tarvita: molemmat energiat ovat kilojouleina.
-**Sijoitus:** $E_\text{h} = 36\,\text{kJ} - 27\,\text{kJ} = 9{,}0\,\text{kJ}$
-**Vastaus:** $9{,}0\,\text{kJ}$, kaksi merkitsevää numeroa kuten annetuissa energioissa.
-**Järkevyys:** Häviöt ovat $9{,}0 : 36 = 0{,}25 = 25\,\%$ otetusta energiasta, joten hyötysuhde on $27 : 36 = 75\,\%$ ja $75\,\% + 25\,\% = 100\,\%$. Häviöt ovat pienemmät kuin otettu energia, kuten pitääkin, ja ne ovat pääosin lämpöä.
+**Sijoitus:** $E_\text{h} = 36\,\text{kJ} - 27\,\text{kJ} = 9\,\text{kJ}$
+**Vastaus:** $9\,\text{kJ}$. Vähennyslaskussa tarkkuus määräytyy desimaalien mukaan, ja molemmat energiat on annettu yhden kilojoulen tarkkuudella.
+**Järkevyys:** Häviöt ovat $9 : 36 = 0{,}25 = 25\,\%$ otetusta energiasta, joten hyötysuhde on $27 : 36 = 75\,\%$ ja $75\,\% + 25\,\% = 100\,\%$. Häviöt ovat pienemmät kuin otettu energia, kuten pitääkin, ja ne ovat pääosin lämpöä.
 
 ## fy2-4-L1-08
 **Annettu:** hyötysuhde $\eta = 90\,\%$ ja hyötyteho (sähköteho) $P_\text{a} = 180\,\text{kW}$
@@ -175,7 +175,7 @@ $$ eli $10\,\%$ otetusta.
 
 Ledi tarvitsee valotehoon $2{,}7\,\text{W}$ vain $9{,}0\,\text{W}$, kun halogeenilamppu tarvitsisi saman valotehon antamiseen $2{,}7\,\text{W} : 0{,}070 = 39\,\text{W}$, ja $39 : 9{,}0 = 4{,}3$.
 
-Huomaa, että eniten valoa antaa loistelamppu ($3{,}6\,\text{W}$), mutta se ei ole hyötysuhteeltaan paras: suuri hyötyteho ei tarkoita suurta hyötysuhdetta.
+Huomaa, että suurin valoteho on loistelampulla ($3{,}6\,\text{W}$), mutta se ei ole hyötysuhteeltaan paras: suuri hyötyteho ei tarkoita suurta hyötysuhdetta.
 
 ## fy2-4-L2-06
 **Annettu:** taulukosta moottoriin otettu sähköenergia $E_\text{o}$ ja moottorin antama liike-energia $E_\text{a}$ ajan $t$ funktiona; viimeisellä rivillä $t = 40\,\text{s}$, $E_\text{o} = 120\,\text{kJ}$ ja $E_\text{a} = 95\,\text{kJ}$
@@ -280,7 +280,7 @@ Tarkistus: hyötysuhde $167\,\%$ olisi yli $100\,\%$, ja oikea tulos sopii rivii
 **Kaava:** Palamisen energia $E_\text{o} = Hm$; hyötysuhteen määritelmä $\eta = \dfrac{E_\text{a}}{E_\text{o}}$, joka on jo ratkaistu kysyttyyn muotoon
 **Muunnokset:** Kaikki energiat ovat megajouleina, joten muunnoksia ei tarvita. Prosentteina $\eta \cdot 100\,\%$.
 **Sijoitus:** $E_\text{o} = 40{,}6\,\dfrac{\text{MJ}}{\text{kg}} \cdot 2{,}5\,\text{kg} = 101{,}5\,\text{MJ}$ ja $\eta = \dfrac{80\,\text{MJ}}{101{,}5\,\text{MJ}} = 0{,}788 = 78{,}8\,\%$
-**Vastaus:** Kattilan hyötysuhde on noin $79\,\%$. Lämpöarvo $H = 40{,}6\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, kevyt polttoöljy); tehtävässä käytetään tätä MAFY-arvoa, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** Kattilan hyötysuhde on noin $79\,\%$. Lämpöarvo $H = 40{,}6\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, kevyt polttoöljy); tehtävässä käytetään tätä MAFY-arvoa.
 **Järkevyys:** Hyötysuhde on alle $100\,\%$, kuten pitääkin. Karkea arvio: $40 \cdot 2{,}5 = 100\,\text{MJ}$ otettua energiaa, ja $80 : 100 = 0{,}80$. Loput noin $21\,\text{MJ}$ menee häviöihin, esimerkiksi savukaasujen mukana.
 
 ## fy2-4-L2-09

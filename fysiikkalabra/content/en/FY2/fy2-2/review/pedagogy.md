@@ -1,10 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 084cd1b0f22647c7
+CONTENT-HASH: 8bca069fb3aadb39
 
 ## Blocking
+- none
 
 ## Polish
-- Exploration model answer: "in many real conversions some ends up as thermal energy" no longer answers "what form does the chain's energy finally end up in", and the criterion says "largely"; say that in this chain it ends up mostly as thermal energy.
+- content/en/FY2/fy2-2/exit-ticket.json:3 — "a household uses $50\,\text{MJ}$" lacks the period — "a household uses $50\,\text{MJ}$ a day".
+- content/en/FY2/fy2-2/inquiry.json:314 — "(in the end all of it thermal energy)" is hard to parse — "In the end the light and sound also turn into thermal energy."
+- content/en/FY2/fy2-2/inquiry.json:59 — the simulation marks the day's food as an estimate — "These values refute this: …"
+- content/en/FY2/fy2-2/lesson.md:11 — the list "mechanical, chemical, electrical, thermal energy, radiation and nuclear energy" is uneven — "mechanical, chemical, electrical, thermal and nuclear energy, and radiation".
 
 ## Checked
-batch delta review: narrowed claim in theory, summary and model answer; the 351 GJ feedback names both slips and repairs them; figures unchanged.
+- Predictions precede evidence; ladder values can refute each wrong option.
+- Simulation buttons move exactly one power of ten; labels and readout legible at 390 px.
+- Figures and example match the Finnish lesson; example staged, one step per stage.
+- Checks have misconception-based distractors and repairing feedback.
+- Opening question is answered; no extra content beyond the slot; exercise set not judged.

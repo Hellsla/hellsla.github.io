@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 24f4f57c452596c1
+CONTENT-HASH: 8927c9127f0417cc
 
 ## Blocking
 
 ## Polish
-- none
+- [Minor] inquiry.json, Ennuste 1 feedback — "tasaisesti pienentyessä" has no subject — "jos intensiteetti pienenisi tasaisesti".
 
 ## Checked
-- batch delta review: fig 1–9 and sim at 390, theory-1280 1–3, open-ennusta-1280 1–2, stage-exercises-390-1, open-exercises-1280-1; other changed activity text read from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: sim-390, figs 1-9, open-ennusta-1280-1; feedback wording from the diff.

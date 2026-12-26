@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the main content of the module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
  "minutes": 120,
  "max_points": 70,
  "sections": [

@@ -261,7 +261,7 @@ $$\begin{aligned}
 
 **Asked:** the ratio $\tfrac{E_\text{i}}{E}$, where $E$ is the energy of one photon, in the unit $10^{6}$, and why the radiation is not ionising
 
-**Principle:** Electromagnetic radiation interacts with matter as photons, and a single photon can ionise a molecule only if its own energy $E = hf$ is at least the ionisation energy. The number of photons, that is the power of the radiation, does not help, because individual photons do not combine their energies into one ionisation.
+**Principle:** Electromagnetic radiation interacts with matter as photons, and a single photon can ionise a molecule only if its own energy $E = hf$ is at least the ionisation energy. In this model the number of photons, that is the power of the radiation, does not help, because individual photons do not combine their energies into one ionisation.
 
 **Formula:** $E = hf$, so $\dfrac{E_\text{i}}{E} = \dfrac{E_\text{i}}{hf}$
 
@@ -269,7 +269,7 @@ $$\begin{aligned}
 
 **Substitution:** $E = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2.45 \cdot 10^{9}\,\tfrac{1}{\text{s}} = 1.6234 \cdot 10^{-24}\,\text{J} = \dfrac{1.6234 \cdot 10^{-24}\,\text{J}}{1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} = 1.0134 \cdot 10^{-5}\,\text{eV}$ and $\dfrac{E_\text{i}}{E} = \dfrac{12.6\,\text{eV}}{1.0134 \cdot 10^{-5}\,\text{eV}} = 1.2434 \cdot 10^{6}$
 
-**Answer:** $1.24 \cdot 10^{6}$ times, three significant figures like the frequency and the ionisation energy. The energy of one microwave photon is over a million times too small to ionise a water molecule, so even powerful microwave radiation does not ionise: it only heats matter, when the energy of the photons is transferred to the motion of the molecules.
+**Answer:** $1.24 \cdot 10^{6}$ times, three significant figures like the frequency and the ionisation energy. The energy of one microwave photon is over a million times too small to ionise a water molecule, so a microwave photon does not ionise it, even if the radiation is powerful: the radiation heats matter, when the energy of the photons is transferred to the motion of the molecules.
 
 **Reasonableness:** The energy of a visible-light photon is about $2\,\text{eV}$ and its frequency about $5 \cdot 10^{14}\,\text{Hz}$; the frequency of microwaves is about $2 \cdot 10^{5}$ times smaller, so the energy of the photon is about $2\,\text{eV} : (2 \cdot 10^{5}) = 10^{-5}\,\text{eV}$, as calculated.
 
@@ -353,7 +353,7 @@ Reasonableness: the iron shield has only two and a half half-value thicknesses, 
 
 **Answer:** $4.5\,\%$, two significant figures. The uncertainty of the total pulse count $484$ is about $\pm 22$ pulses. The uncertainty of a single period is relatively much greater: $\dfrac{7.0}{48.4} = 14\,\%$.
 
-**Reasonableness:** There are ten times as many pulses as in one period, so the relative uncertainty decreases by the factor $\sqrt{10} = 3.16$: $14.4\,\% : 3.16 = 4.5\,\%$, as calculated. So a longer measurement gives a more accurate result.
+**Reasonableness:** There are ten times as many pulses as in one period, so the relative uncertainty decreases by the factor $\sqrt{10} = 3.16$: $14.37\,\% : 3.162 = 4.5\,\%$, as calculated. So a longer measurement gives a more accurate result.
 
 ## fy8-12-L2-06
 **Given:** thicknesses of lead $d = 0$, $3$, $6$, $9$, $12$ and $15\,\text{mm}$ and pulses in $60\,\text{s}$ $1850$, $1290$, $890$, $640$, $440$ and $315$; pulse count of the background radiation $N_\text{b} = 50$

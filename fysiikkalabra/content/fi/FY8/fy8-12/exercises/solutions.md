@@ -261,7 +261,7 @@ $$\begin{aligned}
 
 **Kysytty:** suhde $\tfrac{E_\text{i}}{E}$, missä $E$ on yhden fotonin energia, yksikössä $10^{6}$, ja miksi säteily ei ole ionisoivaa
 
-**Periaate:** Sähkömagneettinen säteily vuorovaikuttaa aineen kanssa fotoneina, ja yksi fotoni voi ionisoida molekyylin vain, jos sen oma energia $E = hf$ on vähintään ionisaatioenergia. Fotonien määrä eli säteilyn teho ei auta, koska yksittäiset fotonit eivät yhdistä energioitaan yhdeksi ionisaatioksi.
+**Periaate:** Sähkömagneettinen säteily vuorovaikuttaa aineen kanssa fotoneina, ja yksi fotoni voi ionisoida molekyylin vain, jos sen oma energia $E = hf$ on vähintään ionisaatioenergia. Tässä mallissa fotonien määrä eli säteilyn teho ei auta, koska yksittäiset fotonit eivät yhdistä energioitaan yhdeksi ionisaatioksi.
 
 **Kaava:** $E = hf$, joten $\dfrac{E_\text{i}}{E} = \dfrac{E_\text{i}}{hf}$
 
@@ -269,7 +269,7 @@ $$\begin{aligned}
 
 **Sijoitus:** $E = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}45 \cdot 10^{9}\,\tfrac{1}{\text{s}} = 1{,}6234 \cdot 10^{-24}\,\text{J} = \dfrac{1{,}6234 \cdot 10^{-24}\,\text{J}}{1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} = 1{,}0134 \cdot 10^{-5}\,\text{eV}$ ja $\dfrac{E_\text{i}}{E} = \dfrac{12{,}6\,\text{eV}}{1{,}0134 \cdot 10^{-5}\,\text{eV}} = 1{,}2434 \cdot 10^{6}$
 
-**Vastaus:** $1{,}24 \cdot 10^{6}$ kertaa, kolme merkitsevää numeroa kuten taajuudessa ja ionisaatioenergiassa. Yhden mikroaaltofotonin energia on yli miljoona kertaa liian pieni ionisoimaan vesimolekyyliä, joten tehokaskaan mikroaaltosäteily ei ionisoi: se vain lämmittää ainetta, kun fotonien energia siirtyy molekyylien liikkeeksi.
+**Vastaus:** $1{,}24 \cdot 10^{6}$ kertaa, kolme merkitsevää numeroa kuten taajuudessa ja ionisaatioenergiassa. Yhden mikroaaltofotonin energia on yli miljoona kertaa liian pieni ionisoimaan vesimolekyyliä, joten mikroaaltofotoni ei ionisoi sitä, vaikka säteily olisi tehokasta: säteily lämmittää ainetta, kun fotonien energia siirtyy molekyylien liikkeeksi.
 
 **Järkevyys:** Näkyvän valon fotonin energia on noin $2\,\text{eV}$ ja taajuus noin $5 \cdot 10^{14}\,\text{Hz}$; mikroaaltojen taajuus on noin $2 \cdot 10^{5}$ kertaa pienempi, joten fotonin energia on noin $2\,\text{eV} : (2 \cdot 10^{5}) = 10^{-5}\,\text{eV}$, kuten laskettiin.
 
@@ -345,7 +345,7 @@ Järkevyys: rautasuojassa on vain kaksi ja puoli puoliintumispaksuutta, ja $18\,
 
 **Vastaus:** $4{,}5\,\%$, kaksi merkitsevää numeroa. Kokonaispulssimäärän $484$ epävarmuus on noin $\pm 22$ pulssia. Yksittäisen jakson epävarmuus on suhteellisesti paljon suurempi: $\dfrac{7{,}0}{48{,}4} = 14\,\%$.
 
-**Järkevyys:** Pulsseja on kymmenkertaisesti yhden jakson verran, joten suhteellinen epävarmuus pienenee tekijällä $\sqrt{10} = 3{,}16$: $14{,}4\,\% : 3{,}16 = 4{,}5\,\%$, kuten laskettiin. Pidempi mittaus antaa siis tarkemman tuloksen.
+**Järkevyys:** Pulsseja on kymmenkertaisesti yhden jakson verran, joten suhteellinen epävarmuus pienenee tekijällä $\sqrt{10} = 3{,}16$: $14{,}37\,\% : 3{,}162 = 4{,}5\,\%$, kuten laskettiin. Pidempi mittaus antaa siis tarkemman tuloksen.
 
 ## fy8-12-L2-06
 **Annettu:** lyijyn paksuudet $d = 0$, $3$, $6$, $9$, $12$ ja $15\,\text{mm}$ ja pulssit $60\,\text{s}$:ssa $1850$, $1290$, $890$, $640$, $440$ ja $315$; taustasäteilyn pulssimäärä $N_\text{t} = 50$
@@ -431,7 +431,7 @@ Riipus ei siis suojaa 5G:ltä, mutta se tuo ihon lähelle ionisoivaa säteilyä,
 
 **Vastaus:** $14\,\mu\text{eV}$, kaksi merkitsevää numeroa. Taajuudessa $3{,}5\,\text{GHz}$ on kaksi merkitsevää numeroa, ja laatikko hyväksyy myös arvon $14{,}5\,\mu\text{eV}$. Radioaaltofotonin energia on noin miljoona kertaa pienempi kuin elektronin irrottamiseen tarvittava energia, joten radioaallot eivät ionisoi, vaikka intensiteetti olisi suuri. Gammafotonit ionisoivat, koska niiden energia on yli $10^{5}\,\text{eV}$.
 
-**Järkevyys:** Suuruusluokka: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, ja jakaminen luvulla $1{,}6 \cdot 10^{-19}$ antaa noin $1{,}5 \cdot 10^{-5}\,\text{eV}$, kuten laskettiin. Radiotaajuuden fotonin energia on miljoonasosia elektronivoltista, ja yksikään ionisaatioon tarvittava energia ($10\,\text{eV}$ tai enemmän) ei lähelläkään tätä.
+**Järkevyys:** Suuruusluokka: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, ja jakaminen luvulla $1{,}6 \cdot 10^{-19}$ antaa noin $1{,}5 \cdot 10^{-5}\,\text{eV}$, kuten laskettiin. Radiotaajuuden fotonin energia on miljoonasosia elektronivoltista, ja yksikään ionisaatioon tarvittava energia ($10\,\text{eV}$ tai enemmän) ei ole lähelläkään tätä.
 
 ## fy8-12-L3-04
 **Annettu:** lähde cesium-137 ($662\,\text{keV}$), paksuudet $d = 0$, $6$, $12$, $18$, $24$ ja $30\,\text{mm}$ ja pulssit $60\,\text{s}$:ssa $2640$, $1895$, $1330$, $950$, $685$ ja $495$; tausta $N_\text{t} = 40$; taulukon puoliintumispaksuudet lyijy $5{,}5\,\text{mm}$, rauta $12\,\text{mm}$, alumiini $34\,\text{mm}$, betoni $39\,\text{mm}$, vesi $81\,\text{mm}$

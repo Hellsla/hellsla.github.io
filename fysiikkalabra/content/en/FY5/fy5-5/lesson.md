@@ -2,7 +2,7 @@
 
 > **Why** does a dropped apple rush towards the Earth, while the Earth does not seem to move towards the apple at all?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: an apple tree in a meadow on a summer evening at dusk. One apple has come loose from a branch and is halfway to the ground; motion lines trail behind it. In the sky, to the right of the tree, a full moon is shining." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: an apple tree in a meadow on a September evening at dusk. One apple has come loose from a branch and is halfway to the ground; motion lines trail behind it. In the sky, to the right of the tree, a full moon is shining." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

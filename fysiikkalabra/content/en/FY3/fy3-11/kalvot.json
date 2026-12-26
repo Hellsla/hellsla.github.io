@@ -118,17 +118,17 @@
    "cols": "c46",
    "left": [
     {
-     "math": "F = pA, \\quad W = F\\,\\Delta s = pA\\,\\Delta s",
+     "math": "F = pA, \\quad W_\\text{g} = F\\,\\Delta s = pA\\,\\Delta s",
      "f": false
     },
     {
-     "math": "W = p\\,\\Delta V",
+     "math": "W_\\text{g} = p\\,\\Delta V",
      "main": true
     },
     {
      "symbols": [
       [
-       "$W$",
+       "$W_\\text{g}$",
        "work done by the gas (J)"
       ],
       [
@@ -166,11 +166,11 @@
      "f": false
     },
     {
-     "math": "W_\\text{A} = 200\\,000\\,\\text{Pa} \\cdot 0.0010\\,\\text{m}^3 = {n:WA:2}\\,\\text{J}",
+     "math": "W_\\text{g,A} = 200\\,000\\,\\text{Pa} \\cdot 0.0010\\,\\text{m}^3 = {n:WA:2}\\,\\text{J}",
      "f": "r"
     },
     {
-     "math": "W_\\text{B} = 100\\,000\\,\\text{Pa} \\cdot 0.0030\\,\\text{m}^3 = {n:WB:2}\\,\\text{J}",
+     "math": "W_\\text{g,B} = 100\\,000\\,\\text{Pa} \\cdot 0.0030\\,\\text{m}^3 = {n:WB:2}\\,\\text{J}",
      "f": "r"
     },
     {
@@ -215,7 +215,7 @@
      "f": false
     }
    ],
-   "notes": "Note the signs: in $W = p\\,\\Delta V$ the work is done by the gas, in the first law on the gas."
+   "notes": "Note the signs: in $W_\\text{g} = p\\,\\Delta V$ the work is done by the gas, in the first law on the gas."
   },
   {
    "type": "pohdi",
@@ -471,7 +471,7 @@
    "left": [
     {
      "list": [
-      "At constant pressure $W = p\\,\\Delta V$: the area in the $(V, p)$ graph.",
+      "At constant pressure $W_\\text{g} = p\\,\\Delta V$: the area in the $(V, p)$ graph.",
       "A heat engine **always** gives up part of the heat to something colder.",
       "$\\eta = W/Q_1$. The $\\varepsilon$ of a heat pump is a different thing."
      ]

@@ -31,7 +31,7 @@ Sarjaankytkennässä vastukset ovat peräkkäin, ja varauksilla on vain yksi kul
 Jos sarjaan kytketty komponentti katkeaa, esimerkiksi lampun hehkulanka palaa poikki, ainoa kulkureitti aukeaa ja virta lakkaa kulkemasta koko piirissä. Siksi vanhanmallisen jouluvalosarjan kaikki lamput sammuvat, kun yksi niistä rikkoutuu.
 
 ```pysahdy
-Sarjaankytketyistä vastuksista ensimmäisen läpi kulkee $0{,}20\,\text{A}$. Kuinka suuri virta kulkee toisen vastuksen läpi ja miksi?
+Sarjaan kytketyistä vastuksista ensimmäisen läpi kulkee $0{,}20\,\text{A}$. Kuinka suuri virta kulkee toisen vastuksen läpi ja miksi?
 ---
 Yhtä suuri, $0{,}20\,\text{A}$. Kulkureittejä on vain yksi, eikä varausta katoa tai kasaannu mihinkään.
 ```
@@ -217,7 +217,7 @@ Kaavan $R = \tfrac{R_1 R_2}{R_1 + R_2}$ mukaan $R = \tfrac{12\,\Omega \cdot 4{,}
 ```
 
 ### Sekakytkentä
-Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu etenee vaiheittain, sisältä ulospäin:
+Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu etenee vaiheittain, sisältä ulospäin: korvataan kerrallaan yksi selvästi sarjaan tai rinnan kytketty osa yhdellä vastuksella (kaikki piirit eivät yksinkertaistu näin). Alla olevassa kytkennässä:
 
 1. Korvaa rinnakkaiset vastukset $R_2$ ja $R_3$ yhdellä vastuksella $R_{23}$ rinnankytkennän kaavalla.
 2. Vastus $R_1$ on sarjassa sen kanssa, joten kokonaisresistanssi on $R = R_1 + R_{23}$.
@@ -310,4 +310,4 @@ Toinen yleinen virhe on ajatella, että jokainen lisätty vastus suurentaa kokon
 - Sarjaankytkennässä sama virta kulkee jokaisen vastuksen läpi, jännitteet summautuvat, $U = U_1 + U_2$, ja kokonaisresistanssi on $R = R_1 + R_2 + \dots$
 - Rinnankytkennässä jokaisen haaran yli on sama jännite, virrat summautuvat, $I = I_1 + I_2$, ja $\tfrac{1}{R} = \tfrac{1}{R_1} + \tfrac{1}{R_2} + \dots$. Kokonaisresistanssi on pienempi kuin pienin haarojen resistansseista.
 - Sarjaan kytketyn komponentin katkeaminen katkaisee virran koko piiristä, rinnakkaisen haaran katkeaminen vain siitä haarasta.
-- Sekakytkennän kokonaisresistanssi lasketaan vaiheittain: ensin rinnakkaiset osat, sitten sarjaan kytketyt.
+- Sekakytkennän kokonaisresistanssi lasketaan vaiheittain: korvaa kerrallaan yksi sarjaan tai rinnan kytketty osa yhdellä vastuksella.

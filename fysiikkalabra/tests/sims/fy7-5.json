@@ -180,5 +180,19 @@
  {"setup": "window.simAdapter.lock('B', true)", "expr": "(() => { const S = window.simAdapter.get(); return S.liike === 'vakio' && S.x === -0.05 && document.querySelectorAll('#sim-root .sim-handle:not([hidden])').length === 0 ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "an experiment that locks a control gets the constant-speed run back: values of a hand run are not recorded"},
  {"setup": "window.simAdapter.reset()", "expr": "(() => { const S = window.simAdapter.get(); return S.liike === 'vakio' && S.v === 0.1 && S.t === 0 ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "reset: constant speed, at the start"},
  {"handles": "(() => { const s = [...document.querySelectorAll('#sim-root select')].pop(); s.value = 'itse'; s.dispatchEvent(new Event('change', {bubbles: true})); window.simMove(0.1, 0.5, 1.0); })()", "note": "before the drag-handle checks of test_sims.py: the coil moved by hand, in the middle of the track"},
- {"setup": "(() => { window.simAdapter.reset(); const s = [...document.querySelectorAll('#sim-root select')].find((q) => [...q.options].some((o) => o.value === 'itse')); s.value = 'itse'; s.dispatchEvent(new Event('change', {bubbles: true})); window.simAdapter.step && window.simAdapter.step(); })()", "expr": "(() => { const h = document.querySelector('#sim-root .sim-handle:not([hidden])'); return h && h.getAttribute('aria-label') === 'käämi' ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "the handle is named käämi (B 637)"}
+ {"setup": "(() => { window.simAdapter.reset(); const s = [...document.querySelectorAll('#sim-root select')].find((q) => [...q.options].some((o) => o.value === 'itse')); s.value = 'itse'; s.dispatchEvent(new Event('change', {bubbles: true})); window.simAdapter.step && window.simAdapter.step(); })()", "expr": "(() => { const h = document.querySelector('#sim-root .sim-handle:not([hidden])'); return h && h.getAttribute('aria-label') === 'käämi' ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "the handle is named käämi (B 637)"},
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[2],'vakio'); I(L[0],'10'); I(R[1],0.2); I(R[0],0.05);",
+  "expr": "window.simState.vNuoli",
+  "expected": 20,
+  "tol": 0.001,
+  "note": "the velocity arrow is proportional to the speed: 0,05 m/s gives 20 px"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[2],'vakio'); I(L[0],'10'); I(R[1],0.2); I(R[0],0.2);",
+  "expr": "window.simState.vNuoli",
+  "expected": 80,
+  "tol": 0.001,
+  "note": "0,20 m/s gives 80 px, four times the arrow of 0,05 m/s"
+ }
 ]

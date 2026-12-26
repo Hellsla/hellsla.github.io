@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5ab1a713e4442e1d
+CONTENT-HASH: 105359e6d29b4af6
 
 ## Blocking
 (none)
 
 ## Polish
-1. content/en/FY7/fy7-10/inquiry.json:53 — prediction 1 is about $40^\circ$ and its feedback quotes $28.9^\circ$, but koe-1 requires only three rows and suggests $0^\circ$, $30^\circ$, $60^\circ$ ($40^\circ$ optional) — require $40^\circ$ among the rows.
+- inquiry.json koe-1 `intro` — prediction 1 is about $40^\circ$ and its feedback quotes $28.9^\circ$, but $40^\circ$ is only an optional row — ask for $0^\circ$, $30^\circ$, $40^\circ$ and $60^\circ$.
+- lesson.md "Light travels as rays" — the paragraph is about 150 words — start a new paragraph at "Angles are always measured".
 
 ## Checked
-- Option figures (390 px; fi also 1280 px): same interface, normal and incident ray in all four, only the continuing ray differs (toward, straight, away, reflected); clearly distinguishable, labelled, no verdict shown.
-- Each figure matches its option text; the reflected option's feedback repairs the misconception (partial reflection is real, most light enters); koe-1 can refute the wrong options.
-- Reworded sentence on the ratio of refractive indices (further from one, more bending) is more accurate and followable.
-- Removed full stops after display maths in three hints: no effect on meaning.
-- English: changes since the previous PASS checked against the diff; learning path judged on the Finnish packet, text otherwise unchanged.
-- Exercise set not judged here (reviewed apart).
+- Path from rays through speed change and wavefronts to Snell's law has no jump; the straw question is answered in "Apparent depth" and check 3.
+- Predictions precede the evidence; experiment 1 can refute every wrong option, each with its own feedback; option figures differ only in the continuing ray.
+- Experiments lock the controlled quantities and vary one; the LOPS measurement uses a sine graph and its slope.
+- Simulation readable at 390 and 1280 px; theory figures legible next to their text.
+- Worked example staged in seven steps; error item, aquarium transfer, checks and exit ticket area target real misconceptions; workload about one lesson with optional parts.

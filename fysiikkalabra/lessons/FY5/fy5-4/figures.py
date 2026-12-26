@@ -363,8 +363,8 @@ PK_DESC = "Vuoristoradan vaunun voimakuvio, vaunu suorakulmiona. Keskipisteestä
 def _pick(name, desc, n_up=False, kp=False, v_force=False, wrong=None):
     """An option of task fy5-4-L2-08: G from the centre; the track's normal force N a push from above ending at the top
     face (the track above pushes the car down towards the centre) or, as an error, a push from below ending at the
-    bottom face as on a floor; kp adds an invented upward 'centrifugal force' F_kp from the top face; v_force draws the
-    velocity into the diagram as if it were a force (in velocity blue)."""
+    bottom face as on a floor; kp adds an invented upward 'centrifugal force' F_kp from the top face; v_force adds an
+    invented force F in the direction of motion, drawn and labelled as a force."""
     bx, by, w, h = PK_BODY
     f = Fig(f"fy54-pick-{name}", 320, desc, width=300)
     d = FBD(f, PK_S, body=PK_BODY, a_dir=None if wrong else (0, -1), wrong=wrong)
@@ -372,11 +372,8 @@ def _pick(name, desc, n_up=False, kp=False, v_force=False, wrong=None):
     if n_up: d.force("N", (0, PK_N), (bx + 30, by + h / 2), "normal", surface=0, push=True, lab=(24, 0))
     else: d.force("N", (0, -PK_N), (bx + 30, by - h / 2), "normal", surface=0, outward=(0, -1), push=True, lab=(24, 0))
     if kp: d.force("F_kp", (0, PK_G + PK_N), (bx - 30, by - h / 2), "other", tex=r"\overline{F}_\text{kp}", lab=(-40, 8))
+    if v_force: d.force("F", (PK_N, 0), (bx + w / 2, by), "other", tex=r"\overline{F}", lab=(0, -24))   # the error
     d.draw()
-    if v_force:                                                    # the error: the velocity drawn into the force diagram
-        x1, y = bx + w / 2, by                                     # like a force, but in velocity blue (it is no force)
-        f.arrow(x1, y, x1 + PK_N * PK_S, y, VELOCITY, 4, 18)
-        f.tex(x1 + PK_N * PK_S - 10, y - 26, r"\overline{v}", "middle", VELOCITY)
     return f.svg()
 
 
@@ -397,8 +394,8 @@ def pick_ylos():
 
 def pick_nopeus():
     return _pick("nopeus", PK_DESC + "Yläpuolelta tuleva tukivoima N osoittaa suoraan alaspäin ja päättyy yläpintaan; se on puolet painon pituudesta. Oikeasta "
-                 "kyljestä lähtee sininen nopeuden nuoli v vaakasuoraan oikealle, yhtä pitkänä kuin tukivoima.", v_force=True,
-                 wrong="the velocity v drawn as a force")
+                 "kyljestä lähtee voiman nuoli F vaakasuoraan oikealle, yhtä pitkänä kuin tukivoima.", v_force=True,
+                 wrong="an invented force F in the direction of motion: nothing pushes the car that way, and velocity is not a force")
 
 # --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
@@ -520,5 +517,5 @@ REUSE = {
     "pick-alas": "reveals: the right option of task fy5-4-L2-08 (a roller-coaster car at the top of a loop: G and N both down)",
     "pick-keskipako": "safe: a wrong option of task fy5-4-L2-08 (an invented upward centrifugal force F_kp)",
     "pick-ylos": "safe: a wrong option of task fy5-4-L2-08 (the track's normal force drawn up as on a floor)",
-    "pick-nopeus": "safe: a wrong option of task fy5-4-L2-08 (the velocity, a blue arrow, drawn into the force diagram as if it were a force)",
+    "pick-nopeus": "safe: a wrong option of task fy5-4-L2-08 (an invented force F in the direction of motion)",
 }

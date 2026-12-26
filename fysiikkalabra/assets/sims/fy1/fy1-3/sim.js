@@ -146,9 +146,9 @@ new p5((p) => {
     // the plot lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
     p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(8, 161, 584, 232, 10); }
     p.noStroke(); p.fill(255); p.rect(8, 160, 584, 232, 10);
-    // markers behind the dots: true value (green dashes) and mean (ink line)
-    p.drawingContext.setLineDash([6, 5]); p.stroke(...GREEN); p.strokeWeight(2.5); p.line(X(T), yT + 0.25 * fh + 2, X(T), yB); p.drawingContext.setLineDash([]);
+    // markers behind the dots: mean (ink line), then the true value (green dashes) on top, so both show when they coincide
     p.stroke(...INK); p.strokeWeight(2.5); p.line(X(mean), yM + 0.25 * fh + 2, X(mean), yB);
+    p.drawingContext.setLineDash([6, 5]); p.stroke(...GREEN); p.strokeWeight(2.5); p.line(X(T), yM + 0.25 * fh + 2, X(T), yB); p.drawingContext.setLineDash([]);
     // dots
     const nb = Math.round((TMAX - TMIN) / BIN), d = Math.min(10, (PX.x1 - PX.x0) / nb - 1);
     const placed = [];   // stack by collision on integer levels (a level is one dot diameter), then squeeze the levels to fit the plot

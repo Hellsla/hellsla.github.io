@@ -161,13 +161,17 @@ new p5((p) => {
       xc = trip.pos; if (trip.pos >= trip.end) trip.on = false;
     }
     xc = clamp(xc, 0, XMAX);
-    const iso = dateIso(); lastDate = iso;
+    const iso = dateIso();
+    // a date change moves the probe by hundreds of pixels a day: a view that was on the probe follows it
+    if (iso !== lastDate && !trip.on && Math.abs(xc - voyager(lastDate).x) < 1) { xc = voyager(iso).x; vel = 0; }
+    lastDate = iso;
     if (inDate.value() !== iso && /^\d{4}-\d{2}-\d{2}$/.test(inDate.value())) inDate.value(iso);
     const vz = voyager(iso), dKm = xc * MOON_KM, nView = dKm > 1 ? Math.log10(dKm) : 0;
     if (!sliderBusy) sl.value(clamp(nView, N_MIN, N_MAX));
     const tripS = (trip.pos - trip.start) * MOON_KM, tripT = (trip.pos - trip.start) / CPX;
 
-    lSel.html(__('etaisyys_n', { n: tx(Number(sl.value()), 2) }));
+    // nearer the Sun than the slider's 10^6 km the slider stands at its end: the caption says d < 10^6 km, not d = 10^6,00 km
+    lSel.html(dKm < Math.pow(10, N_MIN) * (1 - 1e-9) ? __('etaisyys_alle') : __('etaisyys_n', { n: tx(Number(sl.value()), 2) }));
     let html = __('nakyma', { km: sci(dKm), au: num3(dKm / AU_KM), t: tTex(dKm / C_KMS) });
     if (trip.active) html += __('matka', { s: sci(tripS), t: tTex(tripT), x: group(speed) });
     html += __('voyager_rivi', { pvm: fiDate(iso), km: sci(vz.dKm), au: num3(vz.dAU), v: tx(V_KMS, 3), t: tTex(vz.t) });

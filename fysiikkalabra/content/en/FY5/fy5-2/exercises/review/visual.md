@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b2a86a3554661773
+CONTENT-HASH: 3af44512cc6f90fd
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] solutions.md, bench reasonableness — total weight shown as 843.7 N, then 843.66 N in the next line — show 843.66 N in both.
 
 ## Checked
-- Delta: tikkaat-voimat (L3-04), English, standalone captures at 360 and 1280 px: G_lad label outside the ladder with a leader to its arrow, uncrossed; G_pers, N_w, N, f, s and axes clear.
-- L3-04 task a), answer line and figure description read in the diff.
+- Delta, round 1. Captures current for this hash.
+- open-exercises-1280-1 (crowbar, sign choice sentence), -8, -9; L2-1280-1 to -9 (bench reasonableness with new values fits its boxes), contact-3.
+- The plank-sensor value (≈ 656.3 N; core task 2-13, solution not opened in any capture) judged from the diff: one inline number, no layout effect.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English) 4 · accessibility 4

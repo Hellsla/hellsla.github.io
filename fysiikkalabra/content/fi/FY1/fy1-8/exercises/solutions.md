@@ -35,7 +35,7 @@
 **Kaava:** $$\begin{aligned} \Delta x &= \dfrac{x_\text{max} - x_\text{min}}{2} \end{aligned}$$
 **Muunnokset:** Kaikki pituudet ovat senttimetreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta x = \dfrac{24{,}4\,\text{cm} - 24{,}0\,\text{cm}}{2} = \dfrac{0{,}4\,\text{cm}}{2} = 0{,}2\,\text{cm}$
-**Vastaus:** $0{,}2\,\text{cm}$, yksi merkitsevä numero, koska epävarmuus ilmoitetaan yhdellä numerolla.
+**Vastaus:** $0{,}2\,\text{cm}$, yksi merkitsevä numero, koska epävarmuus ilmoitetaan yhdellä numerolla (kahdella, jos ensimmäinen numero on 1).
 **Järkevyys:** Epävarmuus on kaksi millimetriä, mikä sopii viivoittimella tehtyyn mittaukseen, jossa pienin asteikkoväli on millimetri. Mittausten suurin poikkeama keskiarvosta $24{,}2\,\text{cm}$ on $0{,}2\,\text{cm}$.
 
 ## fy1-8-L1-05
@@ -55,7 +55,7 @@
 **Kaava:** $$\begin{aligned} \bar{t} &= \dfrac{\sum t_i}{5} \\ \Delta t &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ \varepsilon &= \dfrac{\Delta t}{\bar{t}} \end{aligned}$$
 **Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita. Osamäärä kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\bar{t} = \dfrac{40{,}0\,\text{s}}{5} = 8{,}0\,\text{s}$ ja $\Delta t = \dfrac{8{,}2\,\text{s} - 7{,}8\,\text{s}}{2} = 0{,}2\,\text{s}$, joten $\varepsilon = \dfrac{0{,}2\,\text{s}}{8{,}0\,\text{s}} = 0{,}025 = 2{,}5\,\%$
-**Vastaus:** $2{,}5\,\%$ (laskimen arvo). Epävarmuus $0{,}2\,\text{s}$ on yhden numeron karkea arvio, joten raportissa suhteellinen epävarmuus riittää pyöristää yhteen merkitsevään numeroon, noin $3\,\%$. Vastauskenttä hyväksyy kummankin.
+**Vastaus:** $2{,}5\,\%$ (laskimen arvo). Epävarmuus $0{,}2\,\text{s}$ on yhden numeron karkea arvio, joten raportissa suhteellinen epävarmuus riittää pyöristää yhteen merkitsevään numeroon, noin $3\,\%$.
 **Järkevyys:** Kahdeksan sekuntia on 40 kertaa epävarmuus $0{,}2\,\text{s}$, joten osuus on noin $\tfrac{1}{40} = 2{,}5\,\%$. Se on pienempi kuin $4{,}0\,\text{s}$:n mittauksen $5{,}0\,\%$, kuten pitkällä ajalla kuuluukin.
 
 ## fy1-8-L2-02
@@ -95,7 +95,7 @@
 **Kaava:** $$\begin{aligned} v &= \dfrac{v_\text{max} + v_\text{min}}{2} \\ \Delta v &= \dfrac{v_\text{max} - v_\text{min}}{2} \end{aligned}$$
 **Muunnokset:** Kulmakertoimet ovat jo samassa yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta v = \dfrac{0{,}463\,\text{m/s} - 0{,}397\,\text{m/s}}{2} = \dfrac{0{,}066\,\text{m/s}}{2} = 0{,}033\,\text{m/s}$
-**Vastaus:** $0{,}033\,\text{m/s}$ (laskettu arvo; erotus $0{,}066\,\text{m/s}$ on kahden numeron luku). Ilmoitettuna epävarmuutena se pyöristetään yhteen merkitsevään numeroon, joten nopeus on $v = 0{,}43\,\text{m/s} \pm 0{,}03\,\text{m/s}$. Vastauskenttä hyväksyy kummankin.
+**Vastaus:** $0{,}033\,\text{m/s}$ (laskettu arvo; erotus $0{,}066\,\text{m/s}$ on kahden numeron luku). Ilmoitettuna epävarmuutena se pyöristetään yhteen merkitsevään numeroon, joten nopeus on $v = 0{,}43\,\text{m/s} \pm 0{,}03\,\text{m/s}$.
 **Järkevyys:** Epävarmuus on noin $\tfrac{0{,}033}{0{,}430} \approx 8\,\%$ nopeudesta, mikä sopii käsikellolla mitatulle liikkeelle. Jos hypoteesi ennustaisi $0{,}50\,\text{m/s}$, se olisi yli kaksi epävarmuutta mitattua arvoa suurempi: väli on $0{,}397$–$0{,}463\,\text{m/s}$, eikä ennuste mahdu siihen.
 
 ## fy1-8-L3-02
@@ -160,7 +160,7 @@
 ## fy1-8-L2-07
 **Annettu:** taulukon pisteet $(t;\,s) = (0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; oppilaan lukema kulmakerroin on $3{,}3$
 **Kysytty:** auton nopeus $v$ yksikössä $\text{m/s}$ ja se, mitä luku $3{,}3$ kuvaa
-**Periaate:** Tasaisessa liikkeessä $s = vt$, joten kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit: kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akselilta puuttuivat suureet ja yksiköt, joten lukemalle $3{,}3$ ei voi antaa merkitystä.
+**Periaate:** Tasaisessa liikkeessä $s = vt$, joten kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit: kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akselilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
 **Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta. Sovitettu suora kulkee esimerkiksi pisteiden $(2{,}0\,\text{s};\,0{,}60\,\text{m})$ ja $(8{,}0\,\text{s};\,2{,}40\,\text{m})$ kautta. Kulmakerroin luetaan kahdesta suoran pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Matka on metreinä ja aika sekunteina, joten muunnoksia ei tarvita.
@@ -174,7 +174,7 @@
 **Kaava:** $$\begin{aligned} d &= \bar{t}_{50} - \bar{t}_{200} \\ k &= \dfrac{\Delta t_\text{käsi}}{d} \end{aligned}$$
 **Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $d = 3{,}12\,\text{s} - 3{,}08\,\text{s} = 0{,}04\,\text{s}$, joten $k = \dfrac{0{,}15\,\text{s}}{0{,}04\,\text{s}} = 3{,}75 \approx 3{,}8$. Välit ovat $3{,}08$–$3{,}16\,\text{s}$ ja $3{,}04$–$3{,}12\,\text{s}$, ja ne menevät päällekkäin välillä $3{,}08$–$3{,}12\,\text{s}$.
-**Vastaus:** noin $3{,}8$ kertaa. Aineisto ei tue väitettä ”hypoteesi oli oikein”, koska erotus $0{,}04\,\text{s}$ on yhtä suuri kuin epävarmuus $0{,}04\,\text{s}$ ja välit menevät päällekkäin; pienempi keskiarvo ei yksin riitä.
+**Vastaus:** noin $3{,}8$ kertaa. Erotuksessa on vain yksi merkitsevä numero, joten suhde on karkea. Aineisto ei tue väitettä ”hypoteesi oli oikein”, koska erotus $0{,}04\,\text{s}$ on yhtä suuri kuin epävarmuus $0{,}04\,\text{s}$ ja välit menevät päällekkäin; pienempi keskiarvo ei yksin riitä.
 
 Väite ”virheitä oli vähän” ei myöskään pidä: käsiajanoton epävarmuus on moninkertainen eroon nähden. Väite ”koe onnistui hyvin” on liian vahva, koska koe ei pystynyt osoittamaan eroa.
 
@@ -200,6 +200,6 @@ Käyrät piirretään samaan kuvaajaan, ja niitä verrataan alun kulmakertoimill
 **Periaate:** Suhteellinen epävarmuus on $\Delta t : t$, ja sen pitää olla enintään $\varepsilon_\text{max}$. Siksi mitattavan ajan pitää olla vähintään $\Delta t : \varepsilon_\text{max}$. Ääni etenee tasaisella nopeudella, joten tätä aikaa vastaava matka on $s = vt$.
 **Kaava:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta t}{t} \\ \varepsilon &\le \varepsilon_\text{max} \\ t &\ge \dfrac{\Delta t}{\varepsilon_\text{max}} \\ t_\text{min} &= \dfrac{\Delta t}{\varepsilon_\text{max}} \\ s &= v\,t_\text{min} \end{aligned}$$
 **Muunnokset:** $1\,\text{km} = 1000\,\text{m}$, joten $s$ muunnetaan metreistä kilometreiksi jakamalla luvulla $1000$.
-**Sijoitus:** $t_\text{min} = \dfrac{0{,}2\,\text{s}}{0{,}05} = 4{,}0\,\text{s}$ ja $s = 343{,}4\,\tfrac{\text{m}}{\text{s}} \cdot 4{,}0\,\text{s} = 1373{,}6\,\text{m} = 1{,}3736\,\text{km}$
-**Vastaus:** $1{,}4\,\text{km}$ (tarkemmin $1{,}37\,\text{km}$). Tulos on mitoitusarvio, joka annetaan käytännön tarkkuudella ja pyöristetään ylöspäin, jotta $5\,\%$:n raja varmasti täyttyy. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Sijoitus:** $t_\text{min} = \dfrac{0{,}2\,\text{s}}{0{,}05} = 4\,\text{s}$ ja $s = 343{,}4\,\tfrac{\text{m}}{\text{s}} \cdot 4\,\text{s} = 1373{,}6\,\text{m} = 1{,}3736\,\text{km}$
+**Vastaus:** $1{,}4\,\text{km}$ (tarkemmin $1{,}37\,\text{km}$). Tulos on mitoitusarvio, joka annetaan käytännön tarkkuudella ja pyöristetään ylöspäin, jotta $5\,\%$:n raja varmasti täyttyy.
 **Järkevyys:** Tarkistus takaisin: $0{,}2\,\text{s} : 4{,}0\,\text{s} = 0{,}05 = 5\,\%$. Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$, joten käsin ajanotolla matkan täytyy olla pitkä.

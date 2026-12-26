@@ -11,7 +11,7 @@
     "**Formula.** $\\Delta x=p\\cdot x+2\\cdot r$, where $x$ is the reading.",
     "**Conversion.** Write the percentage as a decimal.",
     "**Substitution.** $\\Delta x={{p}}\\,\\%\\cdot {{U}}\\,\\text{V}+2\\cdot {{r}}\\,\\text{V}$",
-    "**Answer.** $\\Delta x={{a}}\\,\\text{V}$. The error limit is rounded to one significant figure, like an error estimate.",
+    "**Answer.** $\\Delta x={{a}}\\,\\text{V}$. Like an error estimate, the error limit is rounded to one significant figure, or to two if the first figure is 1.",
     "**Check.** The error limit is much smaller than the reading."
    ]
   },
@@ -24,7 +24,7 @@
     "**Formula.** $\\Delta x=p\\cdot x+2\\cdot r$, where $x$ is the reading.",
     "**Conversion.** Write the percentage as a decimal.",
     "**Substitution.** $\\Delta x={{p}}\\,\\%\\cdot {{I}}\\,\\text{mA}+2\\cdot {{r}}\\,\\text{mA}$",
-    "**Answer.** $\\Delta x={{a}}\\,\\text{mA}$. The error limit is rounded to one significant figure, like an error estimate.",
+    "**Answer.** $\\Delta x={{a}}\\,\\text{mA}$. Like an error estimate, the error limit is rounded to one significant figure, or to two if the first figure is 1.",
     "**Check.** The error limit is much smaller than the reading."
    ]
   }

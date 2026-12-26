@@ -211,7 +211,7 @@
         "graph",
         "experiment"
       ],
-      "text": "Kärryä vedettiin vaakasuoralla radalla joka kerta samalla vaakasuoralla voimalla. Kärryn massaa $m$ muutettiin lisäämällä siihen punnuksia, ja kullakin massalla mitattiin kiihtyvyys $a$. Kitka oli pieni ja jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaiselle massalle käänteisluku $1/m$ ja piirrä $(1/m, a)$-kuvaaja. Sovita pisteisiin suora origon kautta ja määritä sen kulmakerroin. Mitä kulmakerroin kertoo?\n\nb) Mitkä suureet piti pitää vakioina, jotta mittaus on oikeudenmukainen? Vastauslaatikkoon vetävän voiman suuruus.",
+      "text": "Kärryä vedettiin vaakasuoralla radalla joka kerta samalla vaakasuoralla voimalla. Kärryn massaa $m$ muutettiin lisäämällä siihen punnuksia, ja kullakin massalla mitattiin kiihtyvyys $a$. Kitka oli pieni ja jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaiselle massalle käänteisluku $1/m$ ja piirrä $(1/m, a)$-kuvaaja. Sovita pisteisiin suora origon kautta ja määritä sen kulmakerroin. Mitä kulmakerroin kertoo?\n\nb) Mitkä suureet piti pitää vakioina, jotta mittaukset ovat vertailukelpoisia? Vastauslaatikkoon vetävän voiman suuruus.",
       "answer": 1.2,
       "unit": "N",
       "tolerance": 0.04,

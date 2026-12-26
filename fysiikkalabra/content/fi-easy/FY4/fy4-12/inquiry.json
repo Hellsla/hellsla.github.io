@@ -59,7 +59,7 @@
         },
         {
           "text": "Lähempänä B:n lähtöpaikkaa kuin A:n, koska A kulkee nopeammin ja ehtii samassa ajassa pidemmälle.",
-          "feedback": "Mallin arvot tukevat tätä. Kappaleet kohtaavat hetkellä $10\\,\\text{s}$ paikassa $50\\,\\text{m}$. A on silloin kulkenut $4{,}0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 40\\,\\text{m}$ ja B $2{,}0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 20\\,\\text{m}$. Samassa ajassa kuljettu matka on suoraan verrannollinen nopeuteen.",
+          "feedback": "Mallissa käy juuri näin. Kappaleet kohtaavat hetkellä $10\\,\\text{s}$ paikassa $50\\,\\text{m}$. A on silloin kulkenut $4{,}0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 40\\,\\text{m}$ ja B $2{,}0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 20\\,\\text{m}$. Samassa ajassa kuljettu matka on suoraan verrannollinen nopeuteen.",
           "correct": true
         },
         {
@@ -94,7 +94,7 @@
         },
         {
           "text": "Auton nopeus on suurempi kuin pyöräilijän.",
-          "feedback": "Mallin arvot tukevat tätä. Hetkellä $8{,}0\\,\\text{s}$ kappaleet ovat samassa paikassa $64\\,\\text{m}$. Auton nopeus on $2{,}0\\,\\text{m/s}^2 \\cdot 8{,}0\\,\\text{s} = 16\\,\\text{m/s}$ ja pyöräilijän nopeus $6{,}0\\,\\text{m/s}$. Auton pitää olla nopeampi, jotta se pääsee edellä olevan ohi.",
+          "feedback": "Mallissa käy juuri näin. Hetkellä $8{,}0\\,\\text{s}$ kappaleet ovat samassa paikassa $64\\,\\text{m}$. Auton nopeus on $2{,}0\\,\\text{m/s}^2 \\cdot 8{,}0\\,\\text{s} = 16\\,\\text{m/s}$ ja pyöräilijän nopeus $6{,}0\\,\\text{m/s}$. Auton pitää olla nopeampi, jotta se pääsee edellä olevan ohi.",
           "correct": true
         },
         {
@@ -124,7 +124,7 @@
         {
           "text": "Etumatka kasvaa ensin ja pienenee vasta sitten; suurimmillaan se on, kun nopeudet ovat yhtä suuret.",
           "figure": "fy4-12/opt-lead-peak",
-          "feedback": "Mallin arvot tukevat tätä. Hetkellä $3{,}0\\,\\text{s}$ kappaleiden nopeudet ovat molemmat $6{,}0\\,\\text{m/s}$ ja etumatka on suurimmillaan, $25\\,\\text{m}$. Sen jälkeen auto on nopeampi ja pienentää etumatkaa.",
+          "feedback": "Mallissa käy juuri näin. Hetkellä $3{,}0\\,\\text{s}$ kappaleiden nopeudet ovat molemmat $6{,}0\\,\\text{m/s}$ ja etumatka on suurimmillaan, $25\\,\\text{m}$. Sen jälkeen auto on nopeampi ja pienentää etumatkaa.",
           "correct": true
         },
         {

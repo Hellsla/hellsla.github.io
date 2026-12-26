@@ -180,7 +180,7 @@
     {
       "id": "fy5-14-L1-11",
       "level": 1,
-      "text": "Pilli soi äänen, jonka taajuus on $2{,}0\\,\\text{kHz}$. Ääni etenee ilmassa nopeudella $343{,}4\\,\\text{m/s}$. Arvioi ensin päässä, minkä suuruusluokan aallonpituus äänellä on.",
+      "text": "Pillistä lähtee ääni, jonka taajuus on $2{,}0\\,\\text{kHz}$. Ääni etenee ilmassa nopeudella $343{,}4\\,\\text{m/s}$. Arvioi ensin päässä, minkä suuruusluokan aallonpituus äänellä on.",
       "kind": [
         "model",
         "reasoning"
@@ -290,7 +290,7 @@
       "id": "fy5-14-L2-06",
       "level": 2,
       "core": true,
-      "text": "Huilu ja viulu soittavat saman sävelen. Mikrofonilla nauhoitettujen äänten FFT-spektreistä luettiin piikkien taajuudet ja suhteelliset korkeudet (esimerkkiaineisto).\n\na) Mikä on soitetun sävelen perustaajuus?\n\nb) Kumpi soittimista kuulostaa kirkkaammalta ja miksi? Anna vastauslaatikkoon kohdan a) tulos hertseinä.",
+      "text": "Huilu ja viulu soittavat saman sävelen. Mikrofonilla nauhoitettujen äänten FFT-spektreistä luettiin piikkien taajuudet ja suhteelliset voimakkuudet (esimerkkiaineisto).\n\na) Mikä on soitetun sävelen perustaajuus?\n\nb) Kumpi soittimista kuulostaa kirkkaammalta ja miksi? Anna vastauslaatikkoon kohdan a) tulos hertseinä.",
       "kind": [
         "data",
         "concept"
@@ -299,7 +299,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "data": {
-        "caption": "Spektrien piikit, suhteellinen korkeus",
+        "caption": "Spektrien piikit, suhteellinen voimakkuus",
         "columns": [
           "$f\\,(\\text{Hz})$",
           "Huilu",
@@ -401,7 +401,7 @@
     {
       "id": "fy5-14-L3-02",
       "level": 3,
-      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa ja kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
+      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa ja kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojunta ei ensin hidastu vaan nopeutuu heti, ja huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
       "answer": 444,
       "unit": "Hz",
       "tolerance": 0.002,

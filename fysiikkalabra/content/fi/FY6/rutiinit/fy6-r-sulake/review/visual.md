@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e1e3c19b04b4bb66
+CONTENT-HASH: 0f9fdcc03b510873
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+- [Minor] Choice variants, all languages — the feedback text starts flush against the Check button and wraps under it — give .check output a gap or its own line (shared layout).
 
 ## Checked
-- Picture-only delta: assets/pics/fy6/rutiini-sulake.png (label P3 moved clear of the lamp, bottom dashed line cropped off); no text or other capture re-judged.
-- Picture opened at full size: both earlier Polish points resolved, nothing clipped, labels and arrows clear.
-- fi, en and fi-easy 360 px card captures (solution open): circuit and labels legible, no overflow.
-- The hash is unchanged from the previous report (it did not move with the picture).
+- Rendered at 360 px from the current templates and texts with the repo page code (own harness, one card per variant and language, a wrong or first choice checked, solution open); no overflow or KaTeX errors. Widths above 360 px not captured.
+- Variants virta, ylikuorma-ei, ylikuorma-kylla in fi, en, fi-easy; circuit picture and labels legible; the new I = P : U sentence renders well.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

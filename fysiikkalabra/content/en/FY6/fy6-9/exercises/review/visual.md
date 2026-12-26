@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e9898e6c25bbd077
+CONTENT-HASH: e69e16119c53cd1d
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- [Minor] L2-09 solution — after the boxed "4.2 h" the line reads "Is the shortest charging time." — "This is the shortest charging time."
+- [Minor] answer fy6-9-L2-09 — after the answer box the text starts with the fragment "Is the shortest charging time." — write "This is the shortest charging time."
 
 ## Checked
-- Delta review (en): own 390 px captures from preview/en of the full cards L2-06, L2-09 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-9 L1-02, L2-09.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

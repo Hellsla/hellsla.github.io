@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3c2daf9527e61322
+CONTENT-HASH: ff2de421c4b5ba65
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-(none)
+- [Minor] solutions.md 2-23 Järkevyys, 390 px — the opening bracket of “(2,29 Ω : 117,71 Ω = …)” is left alone at the end of a line — write it as its own sentence.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-2-1.png (390 px): all 7 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta review of the diff.
+- Own 390 px element captures from a fresh preview build (all details opened): tasks 2-3, 2-21, 2-23 (task, answer and solution opened) and the changed choice figures fig-6–9-390. Changed units, rounding and wording render correctly; nothing clipped.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

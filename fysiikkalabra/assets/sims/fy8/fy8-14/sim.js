@@ -17,7 +17,7 @@ new p5((p) => {
         HEATL = [255, 192, 120], PAPER = [246, 241, 230], SKIN = [242, 166, 156], LUNG = [253, 226, 222], BONE = [241, 223, 181],
         ALU = [196, 204, 212], IRONC = [108, 117, 125], GLASSC = [238, 245, 249];
   const CX = 190, CY = 192, K = 4.8;                    // ring centre (px), px per cm
-  const IX = 406, IY = 44, IC = 4.4;                    // image panel: left, top, px per pixel
+  let IX = 406, IY = 44, IC = 4.4;                      // image panel: left, top, px per pixel (narrow screen: further right, smaller)
   let sk = 1, fh = 13, labels = [];
   let btnRun, slN, selCase, selMode, selSpeed, lN, readout;
   let N = 0, running = false, acc = 0, ev = [], evCase = null, img = new Array(G * G).fill(0), imgN = 0, hits = new Array(ND).fill(0);
@@ -126,6 +126,7 @@ new p5((p) => {
     const cw = document.getElementById('sim-root').clientWidth || 600;
     const kk = Math.max(1, 600 / cw);
     sk = cw < 500 ? kk : 1; fh = cw < 500 ? Math.round(14 * kk) : 15;
+    IX = sk > 1 ? 441 : 406; IC = sk > 1 ? 3.8 : 4.4;   // the y tick labels stay clear of the detector ring
     labels = [];
     p.background(...PAPER);
     vfill(0, 0, 600, 400, [mix(PAPER, [255, 255, 255], 0.5), PAPER, PAPER.map((v) => v * 0.975)]);
@@ -252,8 +253,8 @@ new p5((p) => {
     p.noSmooth(); p.image(pg, IX, IY, G * IC, G * IC); p.smooth();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(IX, IY, G * IC, G * IC);
     const XI = (x) => IX + (x + 20.5) * IC, YI = (y) => IY + (20.5 - y) * IC;      // y up in the image
-    p.stroke(...INKC); p.strokeWeight(1.5);
     for (const v of [-15, 0, 15]) {
+      p.stroke(...INKC); p.strokeWeight(1.5);                       // lab() turns the stroke off
       p.line(XI(v), IY + G * IC, XI(v), IY + G * IC + 6 * sk); p.line(IX, YI(v), IX - 6 * sk, YI(v));
       lab('$' + (v < 0 ? '-' : '') + String(Math.abs(v)) + '$', XI(v), IY + G * IC + 6 * sk + 1.1 * fh, 'c', INKC);
       lab('$' + (v < 0 ? '-' : '') + String(Math.abs(v)) + '$', IX - 9 * sk, YI(v) + 0.35 * fh, 'r', INKC);
@@ -278,7 +279,7 @@ new p5((p) => {
     const w = p.textWidth(s), xa = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
     const x0 = Math.min(Math.max(xa, 2), 600 - w - 2);
     y = Math.min(Math.max(y, 0.8 * fh), 400 - 0.3 * fh);
-    p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === HEATC ? [168, 67, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #a84300, 4,5:1 on this background (B 1037)
     labels.push({ s, x0, y0: y - 0.75 * fh, x1: x0 + w, y1: y + 0.25 * fh });
   }
   // a number in LaTeX with the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)

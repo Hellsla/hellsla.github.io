@@ -40,7 +40,7 @@ p_rengas_abs = 300 + p0                                  # tyre absolute pressur
 L_ilma = 40.0 * p0 / p_rengas_abs                        # uniform cylinder, V ∝ length: Boyle L₂ = 40,0 cm · 101/401 = 10,07 cm
 a["fy3-9-L3-03"] = 40.0 - L_ilma                         # piston travel before the valve opens: 40,0 − 10,07 = 29,93 cm -> 29,9 cm
 # Exercise bank additions (MC tasks L1-06, L1-08 have no numeric answer)
-a["fy3-9-L1-07"] = 101 * 1.50 / 240                      # compressor cylinder, Boyle: V₂ = p₁V₁/p₂ = 151,5 kPa·l / 240 kPa = 0,6312 l -> 0,63 l
+a["fy3-9-L1-07"] = 101 * 1.50 / 240                      # compressor cylinder, Boyle: V₂ = p₁V₁/p₂ = 151,5 kPa·l / 240 kPa = 0,63125 l (näytetään 0,6313) -> 0,63 l
 T_ab = [K(t) for t in (20.0, 40.0, 60.0, 80.0)]          # tasks L2-05: p/T (isochoric), V/T (isobaric); kelvins
 p_ab = [99.8, 106.4, 113.4, 119.8]                       # kPa, rigid flask A
 k_ab = sum(pp / T for pp, T in zip(p_ab, T_ab)) / 4      # mean p/T = 0,33995 kPa/K

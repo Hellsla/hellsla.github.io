@@ -60,20 +60,20 @@
       "choices": [
         {
           "text": "Lampun jälkeen lukema on pienempi, koska lamppu käyttää osan virrasta valoksi.",
-          "feedback": "Mallin lukemat kumoavat tämän: kumpikin paikka antaa $97{,}8\\,\\text{mA}$. Lamppu muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi. Varausta ei kuitenkaan katoa. Lampusta tulee ulos yhtä paljon varausta kuin sinne menee."
+          "feedback": "Mallissa käy toisin: kumpikin paikka antaa $97{,}8\\,\\text{mA}$. Lamppu muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi. Varausta ei kuitenkaan katoa. Lampusta tulee ulos yhtä paljon varausta kuin sinne menee."
         },
         {
           "text": "Lukemat ovat samat, koska haarattomassa piirissä sama varaus kulkee kaikkien osien läpi.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: kumpikin paikka antaa $97{,}8\\,\\text{mA}$. Varausta ei katoa eikä kerry. Siksi jokaisen poikkileikkauksen läpi kulkee sekunnissa yhtä paljon varausta. Virtamittarin voi siis kytkeä mihin tahansa kohtaan haaratonta piiriä."
+          "feedback": "Mallissa käy juuri näin: kumpikin paikka antaa $97{,}8\\,\\text{mA}$. Varausta ei katoa eikä kerry. Siksi jokaisen poikkileikkauksen läpi kulkee sekunnissa yhtä paljon varausta. Virtamittarin voi siis kytkeä mihin tahansa kohtaan haaratonta piiriä."
         },
         {
           "text": "Lampun jälkeen lukema on suurempi, koska lamppu kiihdyttää varausta.",
-          "feedback": "Mallin lukemat kumoavat tämän: molemmat lukemat ovat $97{,}8\\,\\text{mA}$. Lamppu ei lisää varausta eikä virtaa. Se muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi."
+          "feedback": "Mallissa käy toisin: molemmat lukemat ovat $97{,}8\\,\\text{mA}$. Lamppu ei lisää varausta eikä virtaa. Se muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi."
         },
         {
           "text": "Lampun ja vastuksen välissä virta on nolla, koska lamppu on käyttänyt sen kokonaan.",
-          "feedback": "Mallin lukemat kumoavat tämän: myös lampun ja vastuksen välissä virta on $97{,}8\\,\\text{mA}$. Jos virta loppuisi lamppuun, vastuksen läpi ei kulkisi mitään. Silloin piiri ei olisi suljettu."
+          "feedback": "Mallissa käy toisin: myös lampun ja vastuksen välissä virta on $97{,}8\\,\\text{mA}$. Jos virta loppuisi lamppuun, vastuksen läpi ei kulkisi mitään. Silloin piiri ei olisi suljettu."
         }
       ]
     },
@@ -91,20 +91,20 @@
       "choices": [
         {
           "text": "Lamppu palaa kuten ennenkin, ja mittari näyttää lampun jännitteen.",
-          "feedback": "Mallin lukemat kumoavat tämän: sarjaan kytkettynä mittari näyttää $4{,}50\\,\\text{V}$, ja lamppu sammuu. Rinnalle kytkettynä lampun jännite on vain $1{,}50\\,\\text{V}$. Koko virran täytyy kulkea mittarin läpi. Jännitemittarin suuri resistanssi pysäyttää silloin virran."
+          "feedback": "Mallissa käy toisin: sarjaan kytkettynä mittari näyttää $4{,}50\\,\\text{V}$, ja lamppu sammuu. Rinnalle kytkettynä lampun jännite on vain $1{,}50\\,\\text{V}$. Koko virran täytyy kulkea mittarin läpi. Jännitemittarin suuri resistanssi pienentää silloin virran lähes nollaan."
         },
         {
           "text": "Lamppu sammuu, ja mittari näyttää suunnilleen pariston jännitteen.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: sarjaan kytkettynä mittari näyttää $4{,}50\\,\\text{V}$, eikä lamppu pala. Lampun rinnalla mittari näyttää $1{,}50\\,\\text{V}$, ja lamppu palaa. Jännitemittarin resistanssi on niin suuri, että virta pienenee lähes nollaan. Lähes koko pariston jännite jää mittarin napojen välille."
+          "feedback": "Mallissa käy juuri näin: sarjaan kytkettynä mittari näyttää $4{,}50\\,\\text{V}$, eikä lamppu pala. Lampun rinnalla mittari näyttää $1{,}50\\,\\text{V}$, ja lamppu palaa. Jännitemittarin resistanssi on niin suuri, että virta pienenee lähes nollaan. Lähes koko pariston jännite jää mittarin napojen välille."
         },
         {
           "text": "Lamppu palaa kirkkaammin, koska mittari lisää piiriin jännitettä.",
-          "feedback": "Mallin lukemat kumoavat tämän: lamppu sammuu. Mittari ei ole jännitelähde, eikä se lisää piiriin energiaa. Sen suuri resistanssi päinvastoin pysäyttää virran."
+          "feedback": "Mallissa käy toisin: lamppu sammuu. Mittari ei ole jännitelähde, eikä se lisää piiriin energiaa. Sen suuri resistanssi päinvastoin pienentää virran lähes nollaan."
         },
         {
           "text": "Mittarin sulake palaa, koska mittarin läpi kulkee suuri virta.",
-          "feedback": "Mallin lukemat kumoavat tämän: sulake ei pala, ja mittari näyttää $4{,}50\\,\\text{V}$. Jännitemittarin suuri resistanssi tekee virrasta lähes nollan. Suuri virta ja palanut sulake kuuluvat virtamittariin, joka kytketään väärin rinnalle."
+          "feedback": "Mallissa käy toisin: sulake ei pala, ja mittari näyttää $4{,}50\\,\\text{V}$. Jännitemittarin suuri resistanssi tekee virrasta lähes nollan. Suuri virta ja palanut sulake kuuluvat virtamittariin, joka kytketään väärin rinnalle."
         }
       ]
     },
@@ -335,7 +335,7 @@
       "criteria": [
         "Kerroin, että virtamittarin lukema oli molemmissa sarjapaikoissa sama. Selitin sen sillä, ettei varausta katoa.",
         "Kerroin jännitemittarin lukemat rinnalla ($1{,}50\\,\\text{V}$, lamppu palaa) ja sarjassa ($4{,}50\\,\\text{V}$, lamppu sammuu).",
-        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa. Selitin myös, että rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
+        "Selitin, että jännitemittarin suuri resistanssi pienentää virran sarjassa lähes nollaan. Selitin myös, että rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
         "Totesin, että lukemat ovat mallin arvoja."
       ]
     },

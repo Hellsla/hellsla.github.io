@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cc0dcfff8cf50a2d
+CONTENT-HASH: 670327df0dfafa55
 
 ## Blocking
 - none
@@ -8,9 +8,9 @@ CONTENT-HASH: cc0dcfff8cf50a2d
 - none
 
 ## Checked
-Delta review: only the sentences appended to the "Hyväksytään myös" bullets; nothing else re-judged.
-- Own 390 px captures of 1 list in preview/fi-easy/FY3-sovella.html: fi-easy-sovella-0.png (sheet-fi-easy.png).
-- Italics, formulas and wrapping render; no KaTeX errors, raw markup or horizontal overflow.
+- Narrow delta, as instructed: only s2 d, the substitution row result 0,031 → 0,032 (the sole content diff since the previous report).
+- Own captures of that step at 390 and 1280 px from the built fi-easy page: 0,032 on its own aligned row, m_h/m fraction and units intact, nothing clipped; no horizontal overflow or maths errors.
+- The rest rests on the previous PASS (6867d82480287705).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

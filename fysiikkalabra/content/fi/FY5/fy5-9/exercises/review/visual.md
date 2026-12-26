@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c9f4435e169220fc
+CONTENT-HASH: 089621fbb33fcc37
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: added wrong-answer feedback only. Opened fy5-9-open-exercises-1280-1.png (9-2): layout, maths and answer field intact, nothing clipped.
-- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
+- Delta; standard captures current for this hash.
+- open-exercises L2 -4…-11: 9-15 and 9-16 graph-reading text (new reading points) and substitutions, rows aligned.
+- open-exercises L3 -1…-3, -7…-9: 9-21 new car task and solution, 9-24 answer with the exact period; nothing clipped.
+- Core card with solutions open (own element screenshot from preview/, 1280 window): 9-17 answer "noin 7 %" and its reasoning, layout intact.
+- The changed mistake feedback (hidden until a wrong answer) judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -82,7 +82,7 @@ def phase_diagram():
 def melting_curve():
     """Task variant of the heating curve, to scale: 0,60 kg of ice, T against the energy transferred Q in kJ. Points
     (0; -16), (20; 0), (220; 0) and (300; 31,9): no label says which part is melting and no s is written."""
-    f = Fig("fy37-melting-curve", 330, "Kuvaaja mittakaavassa: jääpalan lämmityksessä jään lämpötila T celsiusasteina siirretyn energian Q "
+    f = Fig("fy37-melting-curve", 330, "Kuvaaja mittakaavassa: jään lämmityksessä lämpötila T celsiusasteina siirretyn energian Q "
             "funktiona kilojouleina. Lämpötila nousee pisteestä (0 kJ; −16 °C) pisteeseen (20 kJ; 0 °C), pysyy 0 °C:ssa pisteeseen "
             "(220 kJ; 0 °C) ja nousee sen jälkeen loivemmin. Ruudukon väli on 20 kJ ja 10 °C.")
     ax = Axes(f, (96, 280), (470, 56), x=(0, 320), y=(-20, 40), xticks=list(range(20, 321, 20)),

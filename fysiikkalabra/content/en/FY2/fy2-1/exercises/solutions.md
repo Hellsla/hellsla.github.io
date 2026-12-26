@@ -22,7 +22,7 @@
 **Given:** energies read from the figure at points A and C: $E_\text{p,A} = 700\,\text{J}$, $E_\text{k,A} = 0\,\text{J}$, $E_\text{p,C} = 0\,\text{J}$ and $E_\text{k,C} = 500\,\text{J}$
 **Find:** energy changed into thermal energy $E_\text{thermal}$ between points A and C in $\text{J}$
 **Principle:** The skater, the half-pipe and the air form an isolated system, so energy is conserved: $E_\text{initial} = E_\text{final}$. Friction changes part of the mechanical energy into thermal energy, so at the end the energy is mechanical energy and thermal energy.
-**Reading the graph:** At point A there is only the blue potential-energy bar, and its top is at the gridline $700\,\text{J}$; there is no kinetic energy because the skater is at rest.
+**Reading the graph:** At point A there is only the green potential-energy bar, and its top is at the gridline $700\,\text{J}$; there is no kinetic energy because the skater is at rest.
 
 At point C there is only the orange kinetic-energy bar, and its top is at the line $500\,\text{J}$; there is no potential energy because the bottom is the zero level.
 
@@ -43,7 +43,7 @@ $$
 **Find:** in each situation, the form of energy at the start and the useful form of energy into which the energy changes
 **Principle:** The form of energy tells you where the energy is stored or how it shows itself. In fuels the energy is in chemical bonds, sunlight is radiation, and water high up has potential energy because of its position.
 
-Energy does not come from nothing, so the useful energy always comes from the form of energy at the start, and in every change part of it also changes into thermal energy.
+Energy does not come from nothing, so the useful energy always comes from the form of energy at the start, and in real changes part of the energy usually also changes into thermal energy.
 **Model answer:** a) The chemical energy of the wood changes in combustion into thermal energy (and a little light), which warms the room.
 
 b) The radiant energy of the Sun changes in the panel into electrical energy; however, most of it changes into thermal energy in the panel.
@@ -59,7 +59,7 @@ So the forms of energy at the start are a) chemical energy, b) radiant energy an
 **Formula:** $E_\text{initial} = E_\text{final}$, so $E_\text{p} = E_\text{k} + E_\text{thermal}$, so $E_\text{k} = E_\text{p} - E_\text{thermal}$
 **Conversions:** All energies are in joules, so no conversions are needed.
 **Substitution:** $E_\text{k} = 600\,\text{J} - 90\,\text{J} = 510\,\text{J}$
-**Answer:** $510\,\text{J}$, three significant figures as in the potential energy $600\,\text{J}$.
+**Answer:** $510\,\text{J}$, to the nearest ten joules. In a subtraction the least precise value sets the precision, and here both $600\,\text{J}$ and $90\,\text{J}$ are read to the nearest ten joules.
 **Reasonableness:** The kinetic energy is smaller than the initial energy $600\,\text{J}$, because part of it changed into thermal energy, as it should with friction. Checking backwards: $510\,\text{J} + 90\,\text{J} = 600\,\text{J}$.
 
 ## fy2-1-L1-06
@@ -82,7 +82,7 @@ The claim that energy disappears or decreases breaks the law of conservation of 
 
 ## fy2-1-L1-08
 **Find:** the change of energy as a chain from the charger to the battery, and why the charger warms up
-**Principle:** Energy is neither created nor destroyed but changes form: $E_\text{initial} = E_\text{final}$. In every change part of the energy changes into thermal energy, which is transferred as heat to the surroundings.
+**Principle:** Energy is neither created nor destroyed but changes form: $E_\text{initial} = E_\text{final}$. In many real energy conversions part of the energy changes into thermal energy, which is transferred as heat to the surroundings.
 **Model answer:** Electrical energy comes from the wall socket. The charger changes it into electrical energy suitable for the battery of the phone, and in the battery the electrical energy is stored as chemical energy. So the chain is electrical energy → electrical energy → chemical energy.
 
 The change is not perfect: part of the electrical energy from the wall socket changes into thermal energy in the charger, and that is why the charger warms up and heat is transferred to the surroundings.
@@ -121,7 +121,7 @@ Statements 2 and 4 are false: energy is not used up, and thermal energy is part 
 
 **Estimate in your head.** $m \approx 4\,\text{kg}$ and $H \approx 16\,\text{MJ/kg}$ give $E \approx 64\,\text{MJ} \approx 6 \cdot 10^{7}\,\text{J}$, so about $10^{8}\,\text{J}$.
 
-**Closer calculation.** $m = 4 \cdot 1.0\,\text{kg} = 4.0\,\text{kg}$ and $E = 16.2\,\text{MJ/kg} \cdot 4.0\,\text{kg}$. The result is $E = 64.8\,\text{MJ}$, that is $6.5 \cdot 10^{7}\,\text{J}$. The factor $6.5$ is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
+**Closer calculation.** $m = 4 \cdot 1.0\,\text{kg} = 4.0\,\text{kg}$ and $E = 16.2\,\text{MJ/kg} \cdot 4.0\,\text{kg}$. The result is $E = 64.8\,\text{MJ}$, that is $6.5 \cdot 10^{7}\,\text{J}$. The limit for the order of magnitude is about $3$ ($\sqrt{10} \approx 3.2$): a larger factor moves to the next power of ten (chapter *Physics as a science and the scales of the universe*). The factor $6.5$ is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
 
 **Answer:** $10^{8}\,\text{J}$.
 
@@ -144,7 +144,7 @@ Statements 2 and 4 are false: energy is not used up, and thermal energy is part 
 **Formula:** $E_\text{initial} = E_\text{final}$. At the top the child is at rest and at the bottom the potential energy is zero, so $E_\text{p} = E_\text{k} + E_\text{thermal}$. The formula is already solved for the quantity asked.
 **Conversions:** The answer is asked in kilojoules, and the kinetic energy is in joules. The joule is a thousandth of a kilojoule, so we substitute $2400\,\text{J} = 2400 \cdot 0.001\,\text{kJ} = 2.4\,\text{kJ}$.
 **Substitution:** $E_\text{p} = 2.4\,\text{kJ} + 0.60\,\text{kJ} = 3.0\,\text{kJ}$
-**Answer:** $3.0\,\text{kJ}$, two significant figures as in the kinetic energy $2400\,\text{J}$, that is $2.4\,\text{kJ}$.
+**Answer:** $3.0\,\text{kJ}$, to the nearest tenth of a kilojoule. In an addition the least precise value sets the precision, and here the kinetic energy $2400\,\text{J}$ is read to the nearest hundred joules, that is $2.4\,\text{kJ}$.
 **Reasonableness:** The initial energy must be greater than the kinetic energy at the bottom, $2.4\,\text{kJ}$, because part changed into thermal energy, and $3.0\,\text{kJ} > 2.4\,\text{kJ}$. Energy changed into thermal energy: $0.60\,\text{kJ} : 3.0\,\text{kJ} = 0.20$, that is a fifth.
 
 ## fy2-1-L2-03
@@ -277,7 +277,7 @@ $$
 
 ## fy2-1-L3-03
 **Find:** a) the forms of energy at each stage of the nuclear power plant chain; b) where about two thirds of the nuclear energy goes and why the energy has not been lost
-**Principle:** Energy changes form and moves, but is neither created nor destroyed: in the system formed by the power plant, the cooling water and the surroundings $E_\text{initial} = E_\text{final}$. In every change part of the energy changes into thermal energy, which spreads into the surroundings and is hard to use.
+**Principle:** Energy changes form and moves, but is neither created nor destroyed: in the system formed by the power plant, the cooling water and the surroundings $E_\text{initial} = E_\text{final}$. In many real energy conversions part of the energy changes into thermal energy, which spreads into the surroundings and is hard to use.
 **Model answer:** a) The nuclear energy stored in the atomic nuclei of uranium is released in the reactor and changes into the thermal energy of water and steam. The steam flows into the turbine and turns it, so the energy is kinetic energy. The generator changes the kinetic energy of the turning turbine into electrical energy.
 
 b) Only about a third becomes electricity, because the steam leaving the turbine is still warm: energy is transferred from it as heat to the cooling water, which carries it to the sea.

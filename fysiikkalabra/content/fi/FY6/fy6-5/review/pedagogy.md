@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: cea8c5754a92ac4c
+CONTENT-HASH: 2ea552bdda2603ec
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
 
 ## Checked
-- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
-- Predictions before the evidence; experiments can refute them; feedback repairs the misconception.
-- Seven-stage example; transfer, three checks and exit ticket fit the goals.
-- Delta since the last passing report: hero and circuit-q descriptions match the drawings; no answer disclosed.
-- Seen as renders (390 px): circuit-q, task-lamps. Other figures judged from their descriptions only.
-- Not opened: the packet's page captures, the simulation.
+batch delta review: read the diff; the added request about model values or measurements matches the model answer (computed by the model, no resistance in wires or source) and the existing criterion, and discloses nothing; viewed the listed captures as one montage; simulation not operated.

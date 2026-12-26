@@ -28,7 +28,7 @@
 
 **Sijoitus:** $A = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{24{,}0\,\text{h} / 6{,}01\,\text{h}} = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{3{,}9933} = 600\,\text{MBq} \cdot 0{,}062789 = 37{,}67\,\text{MBq}$
 
-**Vastaus:** $38\,\text{MBq}$. Vastauksessa on kaksi merkitsevää numeroa, koska aktiivisuus $600\,\text{MBq}$ on annettu kahden tai kolmen merkitsevän numeron tarkkuudella.
+**Vastaus:** $38\,\text{MBq}$. Vastauksessa on kaksi merkitsevää numeroa. Aktiivisuuden $600\,\text{MBq}$ loppunollat voivat olla merkitseviä tai eivät, joten tulosta ei ilmoiteta tätä tarkemmin.
 
 **Järkevyys:** Vuorokaudessa kuluu lähes tasan neljä puoliintumisaikaa, ja $600\,\text{MBq} : 16 = 37{,}5\,\text{MBq}$. Todellisuudessa aktiivisuus on vielä pienempi, koska osa merkkiaineesta poistuu virtsan mukana.
 
@@ -219,7 +219,7 @@ $$
 
 **Vastaus:** noin $8{,}9$. Vastauksessa on kaksi merkitsevää numeroa, kuten puoliintumispaksuuksissa $1{,}8\,\text{cm}$ ja $0{,}27\,\text{cm}$.
 
-**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta. Pehmytkudoksessa olisi ollut noin $0{,}56$. Säde B puolittuu siis noin kolme kertaa enemmän kuin säde A, ja $2^3 = 8$. Pienellä energialla kontrasti on suuri. Siksi pienetkin kalkkeumat näkyvät mammografiassa.
+**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta. Pehmytkudoksessa olisi ollut noin $0{,}56$. Säde B käy siis läpi noin kolme puoliintumista enemmän kuin säde A, ja $2^3 = 8$. Pienellä energialla kontrasti on suuri. Siksi pienetkin kalkkeumat näkyvät mammografiassa.
 
 ## fy8-14-L3-03
 **Annettu:** lyijyn puoliintumispaksuus fotoneille, joiden energia on $511\,\text{keV}$, $d_{1/2} = 3{,}9\,\text{mm}$, läpi pääsevä osuus ${I : I_0} = 5{,}0\,\% = 0{,}050$
@@ -252,7 +252,7 @@ $$
 
 **Periaate:** Positroni on varattu hiukkanen. Se pysähtyy kudoksessa jo muutaman millimetrin matkalla ja annihiloituu elektronin kanssa. Annihilaatiossa hiukkaset häviävät ja niistä syntyy säteilyä. Alussa liikemäärä on lähes nolla. Siksi syntyy kaksi fotonia, jotka lähtevät vastakkaisiin suuntiin. Niillä on sama energia $E_\gamma = m_e c^2 = 511\,\text{keV}$.
 
-**Mallivastaus:** Positroni annihiloituu elektronin kanssa kahdeksi vastakkaiseksi fotoniksi. Fotonien yhdistävä jana kulkee lähteen kautta. Ilmaisin havaitsee fotonit yhtä aikaa, ja lähde on tällä janalla. Kun piirretään monta janaa, niiden leikkauskohta näyttää merkkiaineen paikan. Ilmaisin ei havaitse positronia itseään, koska positroni pysähtyy kudokseen. Positronilla on sähkövaraus, eikä se kulje suoraan ulos. Fotonien energia on aina $511\,\text{keV}$.
+**Mallivastaus:** Positroni annihiloituu elektronin kanssa kahdeksi vastakkaiseksi fotoniksi. Fotonien yhdistävä jana kulkee lähteen kautta. Ilmaisin havaitsee fotonit yhtä aikaa, ja lähde on tällä janalla. Kun monista janoista lasketaan kuva, se näyttää merkkiaineen paikan. Ilmaisin ei havaitse positronia itseään, koska positroni pysähtyy kudokseen. Positronilla on sähkövaraus, eikä se kulje suoraan ulos. Fotonien energia on aina $511\,\text{keV}$.
 
 Energia ei kerro syvyyttä vaan sen, että kyseessä on annihilaatio.
 
@@ -363,7 +363,7 @@ H &= k A_0 + H_\text{TT} \\
 \end{aligned}
 $$
 
-**Muunnokset:** Niitä ei tarvita, koska odotusaika ja puoliintumisaika ovat molemmat minuutteina. Annoskerroin on millisievertteinä megabecquerelia kohti.
+**Muunnokset:** Niitä ei tarvita, koska odotusaika ja puoliintumisaika ovat molemmat minuutteina. Annoskerroin on millisieverteinä megabecquerelia kohti.
 
 **Sijoitus:** $A_\text{kuv} = 2{,}0\,\tfrac{\text{MBq}}{\text{kg}} \cdot 75\,\text{kg} = 150\,\text{MBq}$ ja $\left(\tfrac{1}{2}\right)^{60\,\text{min} / 110\,\text{min}} = \left(\tfrac{1}{2}\right)^{0{,}5455} = 0{,}6853$, joten $A_0 = \dfrac{150\,\text{MBq}}{0{,}6853} = 218{,}9\,\text{MBq}$. Tällöin $$
 \begin{aligned}

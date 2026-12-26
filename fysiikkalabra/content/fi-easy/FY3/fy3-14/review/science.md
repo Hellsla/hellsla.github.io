@@ -1,17 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f8889e24dd4b2843
+CONTENT-HASH: bdf08667fede2ef2
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:117 — 'sen lämmön antaa jäätyvä vesi' fails when all the water freezes — add 'jos vettä on tarpeeksi'.
-- inquiry.json:250 — the hint calls the table's model values 'mitattu' — 'kirjattu'.
-- lesson.md:165 — 'ei riitä sulattamaan jäätä' can be read as melting no ice — 'kaikkea jäätä'.
+- inquiry.json:417 (not in the diff) — melting does not reduce the heat the tea gives out; less of it is left to warm the liquid from 0 °C — say so.
 
 ## Checked
-- Delta review: the diff only (one duplicate sentence removed from the worked example's principle).
-- The remaining text still gives the condition (calorimeter takes no heat, none escapes) and then heat given out = heat taken in.
-- 'lämpö' in the kept sentence means the same quantity as 'lämpömäärä' in the removed one; nothing is lost.
-- The next sentences (ice warms to 0 °C, then melts at constant temperature) follow correctly.
-- No number, formula or unit in the diff changed. Hash the same at the start and the end.
+batch delta review: the four changed sentences say the same as the Finnish version and agree with solve() in sim.js and my own energy balance (all-frozen case below 0 °C); 'kaikkea jäätä' is the right boundary (26,57 °C); 'kirjattu' suits model values (5,9 g and 18,5 g, difference 12,6 g); no choice, number or figure changed; captures not opened; hash the same at the start and the end.

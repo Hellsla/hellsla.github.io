@@ -112,7 +112,7 @@
         "prompt": "Ultraäänikuvassa luun pinta näkyy usein kirkkaana viivana. Sen alla on musta varjo, josta ei palaa kaikuja. Mikä taulukon tieto selittää tämän parhaiten?",
         "choices": [
           {
-            "text": "Luun ja pehmytkudoksen rajapinnalta heijastuu noin $40\\,\\%$. Kaiku on siis voimakas, ja luun taakse pääsee vain vähän ääntä.",
+            "text": "Luun ja pehmytkudoksen rajapinnalta heijastuu noin $40\\,\\%$. Kaiku on siis voimakas. Lisäksi luu vaimentaa läpi päässeen äänen nopeasti.",
             "correct": true,
             "feedback": "Oikein. Suuri heijastus tekee luun pinnasta kirkkaan. Luu myös vaimentaa läpi pääsevää ääntä voimakkaasti, joten syvemmältä ei palaa kaikuja. Kuvaan jää varjo. Pehmytkudosten rajapinnoilta heijastuu vain noin prosentti, joten pulssi jatkaa niiden läpi."
           },

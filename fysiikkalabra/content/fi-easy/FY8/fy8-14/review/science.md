@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c9b8b613e21a624c
+CONTENT-HASH: 061d9f8a867b8cf4
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md:65 — "niiden massa muuttuu kahdeksi fotoniksi": the pair turns into photons and its rest energy becomes their energy — "niiden massaa vastaava energia siirtyy kahdelle fotonille" (carried).
-- lesson.md:19 (figure rontgen, aria-label) — "Luihin osuvat fotonit pysähtyvät": part of them passes — "Suuri osa luihin osuvista fotoneista pysähtyy" (carried).
-- inquiry.json:134 (simulaatio.calc) — the line share is counted for any tumour — "jonkin kasvaimen keskipisteestä" (carried).
+- inquiry.json (ennuste-3 pending) — "Teoriatiivistelmän kohdan": the stage is now called Teoria — "Teorian kohdan" (carried over).
+- lessons/FY8/fy8-14/lesson-answers.py:80 — Am-241 432,2 a, the lesson says 433 a; the 2 % result is the same — use 433 (carried over).
 
 ## Checked
-- Every line that differs from the fi version read; formulas, numbers and right options are the same as in fi.
-- Changes since the last PASS: pictures of `rontgen` and `sadehoito`, and `pending` in sim.js (shared with fi).
-- `rontgen` viewed: electrons from cathode to anode, light shadows where rays through the bones meet the detector. `sadehoito` viewed: five beams cross only at the tumour, 5 · 0,40 Gy = 2,0 Gy.
-- Simulation run in the browser (fi page, same code): N = 10/20/50/200 gives 4,1/1,0/1,0/0 cm and 30/20/30/32 %, as the feedback and the model answer say; `pending` only when there is no distance to show.
-- Recomputed: example 3,59; annihilation 511 keV; siirto 772 MBq and its mistakes; check 2 1,24·10²⁰ Hz and its mistakes; Tc-99m 6 % after a day; lead ratio 15.
-- Added explanations (spectrum, half-value thickness, intensity, metastasis, noise) are right.
+- Delta review: the added reference level sentence (lesson.md:139); the rest stands on the earlier PASS.
+- Definition: the level describes the dose that is usually enough in a typical examination; a fair simplification of the national diagnostic reference level (C), no wrong picture.
+- Use: repeated exceeding leads to a check of the imaging method; right, it is a tool for a practice, not a limit for one patient.
+- Placed under Optimisation, before Dose limits, so it is not mixed up with a limit; the next sentences still say that dose limits do not apply to the patient's dose.
+- Consistent with the summary (lesson.md:341); the earlier Polish item on unexplained reference levels is resolved.
+- No number, unit or formula changed, so there was nothing to recompute.
 - Hash the same at the start and the end.
-- Not checked from sources: patient doses, attenuation coefficients.

@@ -79,7 +79,7 @@ The refractive index of a material is the ratio of the speed of light in a vacuu
 ```kaavat
 refractive index for electromagnetic waves (light) :: n = \frac{c}{v}
 ```
-where $c = 3.00 \cdot 10^{8}\,\text{m/s}$ is the speed of light in a vacuum and $v$ the speed of light in the material (m/s). The refractive index has no unit, and for materials transparent to visible light it is always greater than $1$.
+where $c = 3.00 \cdot 10^{8}\,\text{m/s}$ is the speed of light in a vacuum and $v$ the speed of light in the material (m/s), strictly speaking the phase velocity of the wave. The refractive index has no unit, and for materials transparent to visible light it is always greater than $1$.
 
 ```pysahdy
 The speed of light in a vacuum is $3.00 \cdot 10^{8}\,\text{m/s}$ and the refractive index of diamond is $2.42$. How fast does light travel in diamond?

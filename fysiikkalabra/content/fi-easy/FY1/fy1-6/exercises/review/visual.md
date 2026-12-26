@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0101d242d28ab587
+CONTENT-HASH: 6fd0d2a45e250f9c
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] 6-22 task: the new criterion sentence comes after the question that uses it. Move "Malli lakkaa pätemästä, kun …" before "Missä kohdassa …".
 
 ## Checked
-- Delta: built page at 390 px, tasks 6-6 (four option figures) and 6-18 with solutions open. New wording is clear, nothing clipped.
+- Own 360 px renders of the current preview, hints/solutions open: cards 6-7 (changed option) and 6-22 (task and solution); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

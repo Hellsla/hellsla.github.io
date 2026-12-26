@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 59818c4376d4fed2
+CONTENT-HASH: 62b6322139637438
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: the reworded opening in 1 solution Principle paragraph(s).
-- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
-- Natural wording, terms and maths render correctly; no clipping.
-- Hash run at start and end, unchanged.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L3-04 answer; L3-05 whole card with table and solution.
+- Exercise figures at 390 px: L1-04, L2-09 graphs.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

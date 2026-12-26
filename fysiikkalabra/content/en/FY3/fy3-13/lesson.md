@@ -62,7 +62,7 @@ You estimate the uncertainty by drawing two limit lines that still pass through 
 ```latex
 \Delta\theta_0 = \frac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2}
 ```
-where $\theta_{0,\text{max}}$ is the larger (less negative) and $\theta_{0,\text{min}}$ the smaller temperature at zero pressure. The result has the form $\theta_0 \pm \Delta\theta_0$. The interval is an estimate, not a guaranteed limit: it takes into account the uncertainty of the points but not whether the dependence stays linear outside the measurement range.
+where $\theta_{0,\text{max}}$ is the larger (less negative) and $\theta_{0,\text{min}}$ the smaller temperature at zero pressure. The result has the form $\theta_0 \pm \Delta\theta_0$. This fits when the value of the best-fit line is close to the middle of the interval; otherwise use the larger deviation from it as the uncertainty. The interval is an estimate, not a guaranteed limit: it takes into account the uncertainty of the points but not whether the dependence stays linear outside the measurement range.
 
 <svg viewBox="0 0 600 368" role="img" aria-label="Gas pressure as a function of temperature over the whole range from −300 °C to 100 °C. The measurement points are only in the range 10–100 °C. The best-fit line and its dashed extension extrapolate to zero pressure at a temperature θ₀ ≈ −276 °C. The steepest and shallowest limit lines meet the p = 0 axis at about −259 °C and −295 °C, which gives the uncertainty interval. The picture is to scale; the ±1 kPa error bars are about the size of the points." style="max-width:100%;font-size:24px">
 <line x1="78.0" y1="270.0" x2="78.0" y2="30.0" stroke="#e3dccb" stroke-width="1.5"/>

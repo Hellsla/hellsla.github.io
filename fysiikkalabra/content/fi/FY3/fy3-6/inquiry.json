@@ -55,12 +55,12 @@
       "choices": [
         {
           "text": "Kumpikin yhtä paljon, koska massat ja alkulämpötilat ovat samat.",
-          "feedback": "Mallin arvot kumoavat tämän: hiekka nostaa veden lämpötilaa noin $6{,}8\\,\\text{K}$ ($26{,}8\\,{}^\\circ\\text{C}$:seen), kuuma vesi $24\\,\\text{K}$ ($44{,}0\\,{}^\\circ\\text{C}$:seen). Sama massa ja sama lämpötila eivät tarkoita samaa luovutettavaa energiaa; ratkaisevaa on aine."
+          "feedback": "Mallissa käy toisin: hiekka nostaa veden lämpötilaa noin $6{,}8\\,\\text{K}$ ($26{,}8\\,{}^\\circ\\text{C}$:seen), kuuma vesi $24\\,\\text{K}$ ($44{,}0\\,{}^\\circ\\text{C}$:seen). Sama massa ja sama lämpötila eivät tarkoita samaa luovutettavaa energiaa; ratkaisevaa on aine."
         },
         {
           "text": "Kuuma vesi lämmittää enemmän.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kuuma vesi nostaa kalorimetrin veden $44{,}0\\,{}^\\circ\\text{C}$:seen ja luovuttaa noin $30\\,\\text{kJ}$, hiekka vain $26{,}8\\,{}^\\circ\\text{C}$:seen ja luovuttaa noin $8{,}5\\,\\text{kJ}$. Kappaleen lämpökapasiteetti $C = cm$ on vedellä $838\\,\\text{J/K}$, hiekalla $160\\,\\text{J/K}$."
+          "feedback": "Mallissa käy juuri näin: kuuma vesi nostaa kalorimetrin veden $44{,}0\\,{}^\\circ\\text{C}$:seen ja luovuttaa noin $30\\,\\text{kJ}$, hiekka vain $26{,}8\\,{}^\\circ\\text{C}$:seen ja luovuttaa noin $8{,}5\\,\\text{kJ}$. Kappaleen lämpökapasiteetti $C = cm$ on vedellä $838\\,\\text{J/K}$, hiekalla $160\\,\\text{J/K}$."
         },
         {
           "text": "Hiekka lämmittää enemmän, koska hiekka kuumenee helposti ja varastoi siksi paljon lämpöä.",
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "Alkulämpötilojen keskiarvoon, $55\\,{}^\\circ\\text{C}$:seen.",
-          "feedback": "Mallin arvot kumoavat tämän: $0{,}20\\,\\text{kg}$:n kuuma vesi nostaa lämpötilan vain $40{,}0\\,{}^\\circ\\text{C}$:seen. Keskiarvo $55\\,{}^\\circ\\text{C}$ saadaan vain, kun kuumaa ja kylmää vettä on yhtä paljon ($0{,}50\\,\\text{kg}$ ja $0{,}50\\,\\text{kg}$). Lämpötilat eivät keskiarvoistu, vaan lämpömäärät ovat yhtä suuret."
+          "feedback": "Mallissa käy toisin: $0{,}20\\,\\text{kg}$:n kuuma vesi nostaa lämpötilan vain $40{,}0\\,{}^\\circ\\text{C}$:seen. Keskiarvo $55\\,{}^\\circ\\text{C}$ saadaan vain, kun kuumaa ja kylmää vettä on yhtä paljon ($0{,}50\\,\\text{kg}$ ja $0{,}50\\,\\text{kg}$). Lämpötilat eivät keskiarvoistu, vaan lämpömäärät ovat yhtä suuret."
         },
         {
           "text": "Alle $55\\,{}^\\circ\\text{C}$:seen, lähemmäs kylmän veden lämpötilaa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: loppulämpötila on $40{,}0\\,{}^\\circ\\text{C}$. Kuuma vesi jäähtyy $50\\,\\text{K}$ ja kylmä lämpenee vain $20\\,\\text{K}$, koska kylmää vettä on 2,5-kertainen määrä. Kun kuumaa vettä on $0{,}50\\,\\text{kg}$, tulos on $55{,}0\\,{}^\\circ\\text{C}$, ja kun sitä on $0{,}80\\,\\text{kg}$, $63{,}1\\,{}^\\circ\\text{C}$."
+          "feedback": "Mallissa käy juuri näin: loppulämpötila on $40{,}0\\,{}^\\circ\\text{C}$. Kuuma vesi jäähtyy $50\\,\\text{K}$ ja kylmä lämpenee vain $20\\,\\text{K}$, koska kylmää vettä on 2,5-kertainen määrä. Kun kuumaa vettä on $0{,}50\\,\\text{kg}$, tulos on $55{,}0\\,{}^\\circ\\text{C}$, ja kun sitä on $0{,}80\\,\\text{kg}$, $63{,}1\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "Yli $55\\,{}^\\circ\\text{C}$:seen, koska kuuma vesi on aktiivinen osapuoli, joka lämmittää kylmää.",
-          "feedback": "Mallin arvot kumoavat tämän: tulos on $40{,}0\\,{}^\\circ\\text{C}$. Kuuman veden luovuttama energia jakautuu suurempaan vesimäärään, joten kylmän veden lämpötila nousee vähemmän kuin kuuman laskee. Yli $55\\,{}^\\circ\\text{C}$ saadaan vain, kun kuumaa vettä on enemmän kuin kylmää."
+          "feedback": "Mallissa käy toisin: tulos on $40{,}0\\,{}^\\circ\\text{C}$. Kuuman veden luovuttama energia jakautuu suurempaan vesimäärään, joten kylmän veden lämpötila nousee vähemmän kuin kuuman laskee. Yli $55\\,{}^\\circ\\text{C}$ saadaan vain, kun kuumaa vettä on enemmän kuin kylmää."
         }
       ]
     },
@@ -201,7 +201,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miksi vesikappale lämmitti kalorimetrin vettä enemmän kuin yhtä painava hiekkakappale? Millä massalla loppulämpötila oli alkulämpötilojen keskiarvo, ja miksi? Mikä suure ratkaisee, kumman lämpötila muuttuu enemmän?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miksi vesikappale lämmitti kalorimetrin vettä enemmän kuin yhtä painava hiekkakappale? Millä massalla loppulämpötila oli alkulämpötilojen keskiarvo, ja miksi? Mikä suure ratkaisee, kumman lämpötila muuttuu enemmän? Mainitse myös yksi mallin oletus.",
       "model": "Hiekkakappaleella loppulämpötila oli noin $27\\,{}^\\circ\\text{C}$, vesikappaleella noin $44\\,{}^\\circ\\text{C}$, vaikka massat ja alkulämpötilat olivat samat. Vedellä on suurempi ominaislämpökapasiteetti, joten $80$-asteinen vesi luovuttaa jäähtyessään paljon enemmän energiaa kuin hiekka. Kokeessa 2 loppulämpötila oli keskiarvo $55\\,{}^\\circ\\text{C}$, kun kuumaa ja kylmää vettä oli yhtä paljon ($0{,}50\\,\\text{kg}$). Kuumemman luovuttama lämpömäärä on yhtä suuri kuin kylmemmän vastaanottama, joten sen lämpötila muuttuu vähemmän, jolla on suurempi lämpökapasiteetti $C = cm$. Arvot ovat mallin laskemia: mallissa lämpöä ei siirry ympäristöön, ja oikeassa kalorimetrissä loppulämpötila jää hieman pienemmäksi.",
       "criteria": [
         "Vertasin lukuja ja selitin eron ominaislämpökapasiteetilla.",

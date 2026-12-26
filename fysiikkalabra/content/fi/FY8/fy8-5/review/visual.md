@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 507d3af0b5126da6
+CONTENT-HASH: e75080bd538b5424
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Pohjatiedot: slash division; a formula keeps its fraction. Old: "Vetyatomin energiatasot ovat $E_n = -13{,}6\,\text{eV}/n^2$." New: "Vetyatomin energiatasot ovat $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$."
+(none)
 
 ## Checked
-- batch delta review: review/shots/pohjatiedot-390.png and pohjatiedot-1280.png opened; only the Pohjatiedot block judged.
+batch delta review: sim-390 (80 outside, 92,0 % match the feedback), fig-1…10, fig-row-1280, stage-selita-390, open-ennusta-1280; own 390 px shots of exit ticket, Yleinen virhekäsitys, Tiivistelmä.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

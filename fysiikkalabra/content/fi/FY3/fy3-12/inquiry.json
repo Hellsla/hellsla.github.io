@@ -48,7 +48,7 @@
       "layout": "models",
       "justify": true,
       "title": "Ennuste 1: miksi maanpinta on lämpimämpi?",
-      "prompt": "Ilman kasvihuoneilmiötä maanpinnan keskilämpötila olisi noin $-18\\,{}^\\circ\\text{C}$, mutta se on noin $+15\\,{}^\\circ\\text{C}$. Kolme opiskelijaa selittää eroa. Kenen selitys on mielestäsi paras?",
+      "prompt": "Yksinkertaisen mallin mukaan maanpinnan keskilämpötila olisi ilman kasvihuoneilmiötä noin $-18\\,{}^\\circ\\text{C}$, mutta se on noin $+15\\,{}^\\circ\\text{C}$. Kolme opiskelijaa selittää eroa. Kenen selitys on mielestäsi paras?",
       "choices": [
         {
           "text": "Aino: Ilmakehä on kuin peitto, joka estää lämpöä johtumasta maanpinnalta avaruuteen.",
@@ -182,7 +182,7 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: miksi lisätty hiilidioksidi lämmittää?",
-      "prompt": "Kirjoita taulukoiden perusteella lyhyesti, miksi maanpinta on ilmakehän kanssa lämpimämpi ja mitä tapahtuu, kun hiilidioksidia lisätään. Käytä sanoja *tasapaino*, *ylimäärä* ja *lämpeneminen*.",
+      "prompt": "Kirjoita taulukoiden perusteella lyhyesti, miksi maanpinta on ilmakehän kanssa lämpimämpi ja mitä tapahtuu, kun hiilidioksidia lisätään. Käytä sanoja *tasapaino*, *ylimäärä* ja *lämpeneminen*. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Ilmakehän kanssa maanpinnalle tulee Auringon $240\\,\\text{W/m}^2$:n lisäksi ilmakehän säteilyä $150\\,\\text{W/m}^2$, ja tasapainossa pinta säteilee yhtä paljon eli $390\\,\\text{W/m}^2$. Se onnistuu vain lämpimämmältä pinnalta, $+15\\,{}^\\circ\\text{C}$ eikä $-18\\,{}^\\circ\\text{C}$. Ilmakehä ei tuota energiaa, vaan palauttaa osan pinnan säteilystä. Kun hiilidioksidia lisätään, avaruuteen lähtee aluksi vähemmän kuin imeytyy ($3{,}6\\,\\text{W/m}^2$ ylimäärä). Ylimäärä lämmittää maapalloa, ja lämpenevä maapallo säteilee enemmän, joten ylimäärä pienenee. Uusi tasapaino saavutetaan, kun lämpenemistä on $3{,}6 / 1{,}2 = 3{,}0\\,\\text{K}$. Taulukot ovat yksinkertaisen mallin esimerkkiarvoja; todelliset arvot perustuvat satelliitti- ja pintamittauksiin ja ilmastomalleihin.",
       "criteria": [
         "Selitin lämpimämmän pinnan energiataseella (tuleva = lähtevä).",

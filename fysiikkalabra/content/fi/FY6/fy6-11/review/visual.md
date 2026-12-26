@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a1d547bac930f9ec
+CONTENT-HASH: 62813165e6f4dcd5
 
 ## Blocking
--
+- None.
 
 ## Polish
-- [Minor] figures.py fy6-11 opt_electron (fig-17..20-390) — a separate grey-boxed '−' floats left of the electron, which already carries '−'; it reads as a stray minus sign — remove it or label it $-e$
+- None.
 
 ## Checked
-- batch delta review: listed fig-N-390 captures (montage at native width), sim-390 and fig-row-1280 of this lesson
+- batch delta review: the diff; fy6-11-sim-390, fig-1–11, 17–21-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.

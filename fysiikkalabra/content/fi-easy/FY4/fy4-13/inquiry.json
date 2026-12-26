@@ -183,7 +183,7 @@
             "feedback": "Tämä on punnuksen paino. Punnukseen vaikuttaa myös jännitysvoima ylöspäin. Siksi kokonaisvoima on $G_2 - T$."
           }
         ],
-        "solution": "**Annettu:** taulukosta kärryn massalla $m_1 = 1{,}0\\,\\text{kg}$ jännitysvoima $T = 3{,}27\\,\\text{N}$. Punnuksen massa on $m_2 = 0{,}50\\,\\text{kg}$ ja paino $G_2 = 4{,}9\\,\\text{N}$.\n\n**Kysytty:** punnukseen vaikuttava kokonaisvoima $\\Sigma F$ yksikössä $\\text{N}$\n\n**Periaate:** Punnus on yksi kytketyistä kappaleista, joten sillä on oma voimakuvio ja oma liikeyhtälö. Punnus kiihtyy alas. Newtonin toisen lain mukaan sen kokonaisvoima osoittaa silloin alas.\n\n**Voimakuvio:** Piirrä punnus suorakulmioksi, positiivinen suunta alas. Paino $\\overline{G}_2$ osoittaa alas ja langan jännitysvoima $\\overline{T}_2$ ylös. Nuoli $\\overline{G}_2$ on pidempi, koska kokonaisvoima osoittaa alas.\n```voimakuvio\nG_2 4,905\nT_2 3,27 ylös\na alas\n```\n\n**Kaava:** $\\Sigma F = m_2 g - T = G_2 - T$\n\n**Muunnokset:** Kaikki voimat ovat newtoneina. Muunnoksia ei tarvita.\n\n**Sijoitus:** $\\Sigma F = 4{,}905\\,\\text{N} - 3{,}27\\,\\text{N} = 1{,}635\\,\\text{N}$\n\n**Vastaus:** $1{,}6\\,\\text{N}$ alas. Erotuksessa desimaalien määrä ratkaisee. Paino $4{,}9\\,\\text{N}$ on annettu yhdellä desimaalilla, joten tulos pyöristetään yhteen desimaaliin.\n\n**Järkevyys:** Liikeyhtälöstä saadaan $\\Sigma F = m_2 a = 0{,}50\\,\\text{kg} \\cdot 3{,}27\\,\\text{m/s}^2 = 1{,}635\\,\\text{N}$. Tulos on sama kuin erotuksesta. Voima on pienempi kuin paino $4{,}9\\,\\text{N}$, koska lanka kannattelee osan painosta."
+        "solution": "**Annettu:** taulukosta kärryn massalla $m_1 = 1{,}0\\,\\text{kg}$ jännitysvoima $T = 3{,}27\\,\\text{N}$. Punnuksen massa on $m_2 = 0{,}50\\,\\text{kg}$ ja paino $G_2 = 4{,}9\\,\\text{N}$.\n\n**Kysytty:** punnukseen vaikuttava kokonaisvoima $\\Sigma F$ yksikössä $\\text{N}$\n\n**Periaate:** Punnus on yksi kytketyistä kappaleista, joten sillä on oma voimakuvio ja oma liikeyhtälö. Punnus kiihtyy alas. Newtonin toisen lain mukaan sen kokonaisvoima osoittaa silloin alas.\n\n**Voimakuvio:** Piirrä punnus suorakulmioksi, positiivinen suunta alas. Paino $\\overline{G}_2$ osoittaa alas ja langan jännitysvoima $\\overline{T}_2$ ylös. Nuoli $\\overline{G}_2$ on pidempi, koska kokonaisvoima osoittaa alas.\n```voimakuvio\nG_2 4,905\nT_2 3,27 ylös\na alas\n```\n\n**Kaava:** $\\Sigma F = m_2 g - T = G_2 - T$\n\n**Muunnokset:** Kaikki voimat ovat newtoneina. Muunnoksia ei tarvita.\n\n**Sijoitus:** $\\Sigma F = 4{,}9\\,\\text{N} - 3{,}27\\,\\text{N} = 1{,}63\\,\\text{N}$\n\n**Vastaus:** $1{,}6\\,\\text{N}$ alas. Erotuksessa desimaalien määrä ratkaisee. Paino $4{,}9\\,\\text{N}$ on annettu yhdellä desimaalilla, joten tulos pyöristetään yhteen desimaaliin.\n\n**Järkevyys:** Liikeyhtälöstä saadaan $\\Sigma F = m_2 a = 0{,}50\\,\\text{kg} \\cdot 3{,}27\\,\\text{m/s}^2 \\approx 1{,}6\\,\\text{N}$. Tulos on sama kuin erotuksesta. Voima on pienempi kuin paino $4{,}9\\,\\text{N}$, koska lanka kannattelee osan painosta."
       }
     },
     {
@@ -271,12 +271,12 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Selitä mittaustesi ja voimakuvioiden avulla, miksi langan jännitysvoima on pienempi kuin punnuksen paino. Selitä myös, miksi se lähestyy painoa, kun kärry on raskaampi.",
+      "prompt": "Selitä simulaation lukemien ja voimakuvioiden avulla, miksi langan jännitysvoima on pienempi kuin punnuksen paino. Selitä myös, miksi se lähestyy painoa, kun kärry on raskaampi.",
       "criteria": [
         "Vastaus kertoo, että punnus kiihtyy alas. Siksi sen kokonaisvoima $G_2 - T$ osoittaa alas ja $T < G_2$.",
         "Vastaus kertoo, että kärryyn vaikuttaa vaakasuunnassa vain lanka. Siksi $T = m_1 a$, ja raskaampi kärry kiihtyy vähemmän.",
         "Vastaus kertoo, että kun kiihtyvyys pienenee, punnuksen kokonaisvoima $G_2 - T = m_2 a$ pienenee. Silloin $T$ lähestyy painoa $G_2$.",
-        "Vastaus käyttää mittaustulosta, esimerkiksi jännitysvoimaa kahdella eri kärryn massalla."
+        "Vastaus käyttää simulaation lukemaa, esimerkiksi jännitysvoimaa kahdella eri kärryn massalla."
       ],
       "model": "Punnus kiihtyy alas, joten siihen vaikuttava kokonaisvoima $G_2 - T = m_2 a$ osoittaa alas. Siksi $T$ on pienempi kuin paino $G_2 = 4{,}9\\,\\text{N}$. Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Kun kärry on raskaampi, kiihtyvyys pienenee ja punnuksen kokonaisvoima $m_2 a$ pienenee. Silloin $T$ lähestyy painoa. Mallin arvoissa $T = 2{,}45\\,\\text{N}$ kärryn massalla $0{,}50\\,\\text{kg}$, $3{,}27\\,\\text{N}$ massalla $1{,}0\\,\\text{kg}$ ja $3{,}68\\,\\text{N}$ massalla $1{,}5\\,\\text{kg}$. Jännitysvoima olisi yhtä suuri kuin paino vasta, jos kappaleet eivät kiihtyisi. Näin on esimerkiksi silloin, kun kärryä pidetään paikallaan."
     },
@@ -328,7 +328,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mitä opit langan jännitysvoimasta? Palaa myös alun kärryyn. Mikä kärryä vetää, ja kuinka suuri sen voima on verrattuna punnuksen painoon? Miksi punnus laskee hitaammin kuin vapaasti putoava kappale?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mitä opit langan jännitysvoimasta? Palaa myös alun kärryyn. Mikä kärryä vetää, ja kuinka suuri sen voima on verrattuna punnuksen painoon? Miksi punnus laskee hitaammin kuin vapaasti putoava kappale?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -358,15 +358,15 @@
         },
         {
           "text": "Tukivoiman pitäisi olla painoa pienempi, koska kärry kiihtyy ja liike keventää kärryä.",
-          "feedback": "Kärry ei kiihdy pystysuunnassa, joten tukivoima ja paino ovat yhtä suuret, kuten kuviossa. Vaakasuuntainen liike ei muuta tätä. Virhe on oikealle osoittavassa nuolessa $\\overline{G}_2$."
+          "feedback": "Kärry ei kiihdy pystysuunnassa, joten tukivoima ja paino ovat yhtä suuret, kuten kuviossa. Vaakasuuntainen liike ei muuta tätä. Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn."
         },
         {
           "text": "Kuvioon pitäisi piirtää myös kärryn nopeus voimana, koska kärry liikkuu.",
-          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Virhe on nuolessa $\\overline{G}_2$. Mikään ei kohdista kärryyn tällaista voimaa."
+          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn."
         },
         {
           "text": "Kuviosta puuttuu kitkavoima, koska kitka vastustaa kärryn liikettä.",
-          "feedback": "Tässä kitka jätetään huomiotta, joten kitkavoimaa ei piirretä. Virhe on nuolessa $\\overline{G}_2$. Kärryä ei vedä punnuksen paino vaan lanka."
+          "feedback": "Tässä kitka jätetään huomiotta, joten kitkavoimaa ei piirretä."
         }
       ]
     },

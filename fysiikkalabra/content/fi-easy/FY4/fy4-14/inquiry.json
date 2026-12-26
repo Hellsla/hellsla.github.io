@@ -340,10 +340,10 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä omien mittaustesi avulla kolme asiaa. Miksi hyppääjän nopeus lakkaa kasvamasta? Miksi raskaamman hyppääjän loppunopeus on suurempi? Mitä voimille tapahtuu, kun varjo aukeaa?",
+      "prompt": "Selitä simulaation lukemien avulla kolme asiaa. Miksi hyppääjän nopeus lakkaa kasvamasta? Miksi raskaamman hyppääjän loppunopeus on suurempi? Mitä voimille tapahtuu, kun varjo aukeaa?",
       "criteria": [
         "Vastaus kertoo, että ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on yhtä suuri kuin paino. Silloin kokonaisvoima on nolla.",
-        "Vastaus käyttää omia mittaustuloksia: hypyn lopussa $F_\\text{v} = G$, ja $100\\,\\text{kg}$:n hyppääjän loppunopeus on suurempi kuin $60\\,\\text{kg}$:n.",
+        "Vastaus käyttää omia simulaation lukemia: hypyn lopussa $F_\\text{v} = G$, ja $100\\,\\text{kg}$:n hyppääjän loppunopeus on suurempi kuin $60\\,\\text{kg}$:n.",
         "Vastaus selittää suuremman loppunopeuden suuremmalla painolla. Painon kumoaminen vaatii suuremman ilmanvastuksen ja siksi suuremman nopeuden.",
         "Vastaus kertoo, että varjon auetessa ilmanvastus on painoa suurempi. Siksi kokonaisvoima osoittaa ylös ja hyppääjä hidastuu, vaikka liikkuu yhä alas."
       ],
@@ -364,7 +364,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mikä yllätti eniten? Kirjoita omin sanoin, miksi kokonaisvoima voi osoittaa ylös, vaikka hyppääjä liikkuu alas.",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mikä yllätti eniten? Kirjoita omin sanoin, miksi kokonaisvoima voi osoittaa ylös, vaikka hyppääjä liikkuu alas.",
       "predictions": [
         "pred-1",
         "pred-2",

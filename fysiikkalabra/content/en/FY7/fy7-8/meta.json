@@ -23,7 +23,7 @@
   "prior": {
     "card:fy7-faradayn-induktiolaki": "An emf $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$ is induced in a coil when the flux through it changes.",
     "card:fy7-tehollisarvo": "AC values $U$ and $I$ are usually rms values, such as the mains $230\\,\\text{V}$.",
-    "card:fy7-lenzin-laki": "A changing magnetic field drives eddy currents in metal, which heat it.",
+    "card:fy7-lenzin-laki": "An induced current opposes the change that causes it.",
     "card:fy6-sahkoteho": "Electric power is $P = UI$; a resistor turns $P = RI^2$ into internal energy."
   }
 }

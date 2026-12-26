@@ -311,7 +311,7 @@
         "data",
         "experiment"
       ],
-      "text": "Background radiation was measured with a Geiger counter without a sample in ten consecutive $10\\,\\text{s}$ intervals (example data). The sum of the pulse counts is $80$. Then a radioactive sample was brought to the counter, and in one $10\\,\\text{s}$ interval $340$ pulses were obtained.\n\na) Calculate the average pulse count of the background in a $10\\,\\text{s}$ interval.\n\nb) Calculate the net pulse rate caused by the sample in pulses per second.\n\nc) The random scatter of a pulse count has the size $\\pm\\sqrt{N}$. Calculate the relative scatter of the pulse count $340$ as a percentage and estimate why the variation of the background of $5$–$11$ pulses does not change the net result significantly.\n\nThe answer box takes the result of part b).",
+      "text": "Background radiation was measured with a Geiger counter without a sample in ten consecutive $10\\,\\text{s}$ intervals (example data). The sum of the pulse counts is $80$. Then a radioactive sample was brought to the counter, and in one $10\\,\\text{s}$ interval $340$ pulses were obtained.\n\na) Calculate the average pulse count of the background in a $10\\,\\text{s}$ interval.\n\nb) Calculate the net pulse rate caused by the sample in pulses per second.\n\nc) The standard deviation of a pulse count is about $\\sqrt{N}$, so the result is given as $N \\pm \\sqrt{N}$. Calculate the relative scatter of the pulse count $340$ as a percentage and estimate why the variation of the background of $5$–$11$ pulses does not change the net result significantly.\n\nThe answer box takes the result of part b).",
       "answer": 33.2,
       "unit": "1/s",
       "tolerance": 0.02,

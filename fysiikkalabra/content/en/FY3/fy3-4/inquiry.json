@@ -64,7 +64,7 @@
         {
           "text": "The total pressure grows, but by less than a factor of two.",
           "correct": true,
-          "feedback": "The values of the model support this: at $5\\,\\text{m}$ the total pressure in the model is about $150\\,\\text{kPa}$ and at $10\\,\\text{m}$ about $199\\,\\text{kPa}$. The part caused by the water doubles ($49\\,\\text{kPa}$ → $98\\,\\text{kPa}$), but the atmospheric pressure of $101\\,\\text{kPa}$ stays the same as the constant term."
+          "feedback": "This is exactly what happens in the model: at $5\\,\\text{m}$ the total pressure in the model is about $150\\,\\text{kPa}$ and at $10\\,\\text{m}$ about $199\\,\\text{kPa}$. The part caused by the water doubles ($49\\,\\text{kPa}$ → $98\\,\\text{kPa}$), but the atmospheric pressure of $101\\,\\text{kPa}$ stays the same as the constant term."
         },
         {
           "text": "The pressure stays the same, because the water is the same all the way down.",
@@ -95,7 +95,7 @@
         {
           "text": "The pressure caused by the water grows by $24\\,\\%$, but the total pressure by less.",
           "correct": true,
-          "feedback": "The values of the model support this: the part caused by the water grows from about $98\\,\\text{kPa}$ to $122\\,\\text{kPa}$ ($24\\,\\%$), but the total pressure only from about $199\\,\\text{kPa}$ to $223\\,\\text{kPa}$ (about $12\\,\\%$), because the atmospheric pressure of $101\\,\\text{kPa}$ does not change."
+          "feedback": "This is exactly what happens in the model: the part caused by the water grows from about $98\\,\\text{kPa}$ to $122\\,\\text{kPa}$ ($24\\,\\%$), but the total pressure only from about $199\\,\\text{kPa}$ to $223\\,\\text{kPa}$ (about $12\\,\\%$), because the atmospheric pressure of $101\\,\\text{kPa}$ does not change."
         },
         {
           "text": "The total pressure grows by $24\\,\\%$, in the same proportion as the density.",
@@ -158,17 +158,19 @@
       "measure": [
         {
           "key": "pOver",
-          "label": "ρgh (kPa)"
+          "label": "ρgh (kPa)",
+          "decimals": 1
         },
         {
           "key": "pTotal",
-          "label": "p (kPa)"
+          "label": "p (kPa)",
+          "decimals": 1
         }
       ],
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "By how many kilopascals does the pressure in water grow for every metre of depth? Read it from your measurements.",
+        "prompt": "By how many kilopascals does the pressure in water grow for every metre of depth? Read it from the simulation readings.",
         "answer": 9.81,
         "unit": "kPa",
         "tolerance": 0.02,
@@ -186,7 +188,7 @@
             "feedback": "This is the increase over five metres. The question asked for the increase per one metre: divide the increase in pressure by the change in depth, $49\\,\\text{kPa} / 5\\,\\text{m}$."
           }
         ],
-        "solution": "**Given:** water, $\\rho = 1000\\,\\text{kg/m}^3$ constant; measurements at two depths with $\\Delta h = 10.0\\,\\text{m} - 5.0\\,\\text{m} = 5.0\\,\\text{m}$ between them: at the depth $5.0\\,\\text{m}$ the total pressure is $p_1 = 150.1\\,\\text{kPa}$ and at the depth $10.0\\,\\text{m}$ the pressure is $p_2 = 199.1\\,\\text{kPa}$\n\n**Find:** the increase in pressure per metre of depth, $\\dfrac{\\Delta p}{\\Delta h}$, in $\\text{kPa/m}$\n\n**Principle:** In a liquid $p = p_0 + \\rho g h$, and because only the depth changes ($\\rho$ and $p_0$ stay the same), the pressure grows steadily: the increase per metre is always the same number $\\rho g$. Atmospheric pressure $p_0$ does not change with depth, so it cancels when we take the difference between the pressures at two depths.\n\n**Formula:** $p_2 - p_1 = \\rho g (h_2 - h_1)$, so\n\n$$\\frac{\\Delta p}{\\Delta h} = \\frac{p_2 - p_1}{h_2 - h_1} \\;(= \\rho g)$$\n\n**Conversions:** The pressures are already in kilopascals and the depths in metres, so the result comes directly in $\\text{kPa/m}$ and no conversions are needed. For comparison, $\\rho g = 1000 \\cdot 9.81\\,\\text{Pa/m} = 9.81\\,\\text{kPa/m}$.\n\n**Substitution:** $\\dfrac{\\Delta p}{\\Delta h} = \\dfrac{199.1\\,\\text{kPa} - 150.1\\,\\text{kPa}}{10.0\\,\\text{m} - 5.0\\,\\text{m}} = \\dfrac{49.0\\,\\text{kPa}}{5.0\\,\\text{m}} = 9.80\\,\\tfrac{\\text{kPa}}{\\text{m}}$\n\n**Answer:** $9.8\\,\\text{kPa/m}$ (from your readings), two significant figures, because the depth difference $5.0\\,\\text{m}$ is known to two figures, although the pressure difference $49.0\\,\\text{kPa}$ has three. The value of the model is $\\rho g = 9.81\\,\\text{kPa/m}$.\n\n**Reasonableness:** The increase is about $10\\,\\text{kPa}$ per metre, which fits the fact that $10\\,\\text{m}$ of water adds about one atmosphere ($101\\,\\text{kPa}$). Pressure grows in the same proportion as depth only for the gauge pressure: $5\\,\\text{m}$ gives $49\\,\\text{kPa}$ and $10\\,\\text{m}$ gives $98\\,\\text{kPa}$, which is double. The total pressure does not double ($150 \\to 199\\,\\text{kPa}$), because $101\\,\\text{kPa}$ is included in both."
+        "solution": "**Given:** water, $\\rho = 1000\\,\\text{kg/m}^3$ constant; simulation readings at two depths with $\\Delta h = 10.0\\,\\text{m} - 5.0\\,\\text{m} = 5.0\\,\\text{m}$ between them: at the depth $5.0\\,\\text{m}$ the total pressure is $p_1 = 150.1\\,\\text{kPa}$ and at the depth $10.0\\,\\text{m}$ the pressure is $p_2 = 199.1\\,\\text{kPa}$\n\n**Find:** the increase in pressure per metre of depth, $\\dfrac{\\Delta p}{\\Delta h}$, in $\\text{kPa/m}$\n\n**Principle:** In a liquid $p = p_0 + \\rho g h$, and because only the depth changes ($\\rho$ and $p_0$ stay the same), the pressure grows steadily: the increase per metre is always the same number $\\rho g$. Atmospheric pressure $p_0$ does not change with depth, so it cancels when we take the difference between the pressures at two depths.\n\n**Formula:** $p_2 - p_1 = \\rho g (h_2 - h_1)$, so\n\n$$\\frac{\\Delta p}{\\Delta h} = \\frac{p_2 - p_1}{h_2 - h_1} \\;(= \\rho g)$$\n\n**Conversions:** The pressures are already in kilopascals and the depths in metres, so the result comes directly in $\\text{kPa/m}$ and no conversions are needed. For comparison, $\\rho g = 1000 \\cdot 9.81\\,\\text{Pa/m} = 9.81\\,\\text{kPa/m}$.\n\n**Substitution:** $\\dfrac{\\Delta p}{\\Delta h} = \\dfrac{199.1\\,\\text{kPa} - 150.1\\,\\text{kPa}}{10.0\\,\\text{m} - 5.0\\,\\text{m}} = \\dfrac{49.0\\,\\text{kPa}}{5.0\\,\\text{m}} = 9.80\\,\\tfrac{\\text{kPa}}{\\text{m}}$\n\n**Answer:** $9.8\\,\\text{kPa/m}$ (from your readings), two significant figures, because the depth difference $5.0\\,\\text{m}$ is known to two figures, although the pressure difference $49.0\\,\\text{kPa}$ has three. The value of the model is $\\rho g = 9.81\\,\\text{kPa/m}$.\n\n**Reasonableness:** The increase is about $10\\,\\text{kPa}$ per metre, which fits the fact that $10\\,\\text{m}$ of water adds about one atmosphere ($101\\,\\text{kPa}$). Pressure grows in the same proportion as depth only for the gauge pressure: $5\\,\\text{m}$ gives $49\\,\\text{kPa}$ and $10\\,\\text{m}$ gives $98\\,\\text{kPa}$, which is double. The total pressure does not double ($150 \\to 199\\,\\text{kPa}$), because $101\\,\\text{kPa}$ is included in both."
       },
       "names": {
         "h": "depth h",
@@ -214,11 +216,13 @@
       "measure": [
         {
           "key": "pOver",
-          "label": "ρgh (kPa)"
+          "label": "ρgh (kPa)",
+          "decimals": 1
         },
         {
           "key": "pTotal",
-          "label": "p (kPa)"
+          "label": "p (kPa)",
+          "decimals": 1
         }
       ],
       "min": 2,
@@ -236,7 +240,7 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Based on your measurements, write how the gauge pressure $\\rho g h$ and the total pressure $p$ depended on the depth. Did the total pressure double when the depth doubled? What do the slope and the intercept on the vertical axis of the $(h, p)$ graph tell you?",
+      "prompt": "Based on the simulation readings, write how the gauge pressure $\\rho g h$ and the total pressure $p$ depended on the depth. Did the total pressure double when the depth doubled? What do the slope and the intercept on the vertical axis of the $(h, p)$ graph tell you? Also say whether the numbers are model values or measured results.",
       "model": "The gauge pressure grew in direct proportion to the depth: at $5\\,\\text{m}$ about $49\\,\\text{kPa}$ and at $10\\,\\text{m}$ about $98\\,\\text{kPa}$, that is, about $9.8\\,\\text{kPa}$ for every metre. The total pressure grew from $150\\,\\text{kPa}$ to $199\\,\\text{kPa}$ and did not double, because it includes the atmospheric pressure at the surface, $p_0 = 101\\,\\text{kPa}$, which does not depend on depth. The $(h, p)$ graph is a straight line whose slope is $\\rho g$ and which cuts the vertical axis at $p_0$. The simulation calculates the pressure from the formula, so it shows the model; real depth gauges and the experience of divers (about one more atmosphere for every $10\\,\\text{m}$) support it.",
       "criteria": [
         "I told how the gauge pressure depended on the depth and used numbers.",
@@ -259,7 +263,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Go back to your predictions",
-      "prompt": "Compare your predictions with your measurements and with the model $p = p_0 + \\rho g h$. Which term explains why the total pressure does not double with the depth? Also go back to the opening question: how does pressure change as you go deeper, and why must the wall of a dam be thickest at the bottom?",
+      "prompt": "Compare your predictions with the simulation readings and with the model $p = p_0 + \\rho g h$. Which term explains why the total pressure does not double with the depth? Also go back to the opening question: how does pressure change as you go deeper, and why must the wall of a dam be thickest at the bottom?",
       "predictions": [
         "pred-1",
         "pred-2",

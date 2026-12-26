@@ -200,7 +200,7 @@
      "f": false
     },
     {
-     "p": "**Keskimääräinen voima** antaisi samassa ajassa saman impulssin. Sen suuruus:"
+     "p": "**Keskimääräinen kokonaisvoima** antaisi samassa ajassa saman impulssin. Sen suuruus:"
     },
     {
      "math": "F_\\text{ka} = \\frac{|\\Delta p|}{\\Delta t}",

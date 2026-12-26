@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 73e0521f4873a918
+CONTENT-HASH: 17b11d0d43aa4512
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
-- Order-of-magnitude instruction with the factor-3 rule is clear.
+- Delta: maths markup in the L-hint 'Solve E = Hm for the mass'.
+- L1-08: task and answer box (40 kWh, 2 %) fit the solution's 40.0 kWh; 144 MJ : 3.6 recomputed.
+- The 'Given' line now says the gas mass is not needed, which a student can follow.
+- Figures and captures unaffected by the diff; not reopened.

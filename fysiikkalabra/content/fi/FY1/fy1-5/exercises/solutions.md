@@ -110,14 +110,14 @@
 **Järkevyys:** Valo kulkee yhden AU:n noin $499\,\text{s} \approx 8{,}3\,\text{min}$, joten $150\,\text{AU}$ vie noin $150 \cdot 8{,}3\,\text{min} \approx 1250\,\text{min} \approx 20{,}8\,\text{h}$ ja edestakaisin $41{,}6\,\text{h}$. Yli vuorokauden viive on järkevä, koska luotain on kymmeniä miljardeja kilometrejä päässä.
 
 ## fy1-5-L3-03
-**Annettu:** kävelijän nopeus $v_1 = 1{,}5\,\text{m/s}$, pyöräilijän nopeus $v_2 = 4{,}5\,\text{m/s}$, pyöräilijän viive $t_0 = 40\,\text{s}$; molemmat lähtevät ovelta, joten $s_0 = 0$
-**Kysytty:** etäisyys ovelta $s$ siinä kohdassa, jossa pyöräilijä saavuttaa kävelijän
-**Periaate:** Molemmat liikkuvat tasaisesti. He ovat samassa paikassa silloin, kun heidän etäisyytensä ovelta ovat yhtä suuret. Aika $t$ mitataan kävelijän lähdöstä, joten pyöräilijä on liikkunut ajan $t - t_0$.
+**Annettu:** kävelijän nopeus $v_1 = 1{,}5\,\text{m/s}$, juoksijan nopeus $v_2 = 4{,}5\,\text{m/s}$, juoksijan viive $t_0 = 40\,\text{s}$; molemmat lähtevät ovelta, joten $s_0 = 0$
+**Kysytty:** etäisyys ovelta $s$ siinä kohdassa, jossa juoksija saavuttaa kävelijän
+**Periaate:** Molemmat liikkuvat tasaisesti. He ovat samassa paikassa silloin, kun heidän etäisyytensä ovelta ovat yhtä suuret. Aika $t$ mitataan kävelijän lähdöstä, joten juoksija on liikkunut ajan $t - t_0$.
 **Kaava:** $$\begin{aligned} s_1 &= v_1 t \\ s_2 &= v_2 (t - t_0) \\ s_1 &= s_2 \\ v_1 t &= v_2 t - v_2 t_0 \\ v_2 t_0 &= (v_2 - v_1)\,t \\ t &= \dfrac{v_2 t_0}{v_2 - v_1} \\ s &= v_1 t \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeudet ovat m/s ja viive sekunteina.
 **Sijoitus:** $t = \dfrac{4{,}5\,\tfrac{\text{m}}{\text{s}} \cdot 40\,\text{s}}{4{,}5\,\tfrac{\text{m}}{\text{s}} - 1{,}5\,\tfrac{\text{m}}{\text{s}}} = 60\,\text{s}$ ja $s = 1{,}5\,\tfrac{\text{m}}{\text{s}} \cdot 60\,\text{s} = 90\,\text{m}$
 **Vastaus:** $90\,\text{m}$, kaksi merkitsevää numeroa kuten nopeuksissa.
-**Järkevyys:** Pyöräilijä ajaa $60\,\text{s} - 40\,\text{s} = 20\,\text{s}$, ja $4{,}5\,\text{m/s} \cdot 20\,\text{s} = 90\,\text{m}$, sama tulos. Toinen tarkistus: kävelijän etumatka $40\,\text{s}$ jälkeen on $1{,}5 \cdot 40 = 60\,\text{m}$, ja pyöräilijä kuroo sen umpeen nopeuserolla $3{,}0\,\text{m/s}$ ajassa $60 : 3{,}0 = 20\,\text{s}$.
+**Järkevyys:** Juoksija juoksee $60\,\text{s} - 40\,\text{s} = 20\,\text{s}$, ja $4{,}5\,\text{m/s} \cdot 20\,\text{s} = 90\,\text{m}$, sama tulos. Toinen tarkistus: kävelijän etumatka $40\,\text{s}$ jälkeen on $1{,}5 \cdot 40 = 60\,\text{m}$, ja juoksija kuroo sen umpeen nopeuserolla $3{,}0\,\text{m/s}$ ajassa $60 : 3{,}0 = 20\,\text{s}$.
 
 ## fy1-5-L1-06
 **Kysytty:** mitä $(t, s)$-kuvaajan suoran kulmakerroin kertoo tasaisesta liikkeestä.
@@ -184,7 +184,7 @@
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ s &= s_{10} + v_2 (t - 10\,\text{s}) \\ v_\text{ka} &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s(35\,\text{s}) - s(5{,}0\,\text{s})}{35\,\text{s} - 5{,}0\,\text{s}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: paikat ovat metreinä ja ajat sekunteina.
 **Sijoitus:** Osa 1: $v_1 = \dfrac{30\,\text{m} - 0\,\text{m}}{10\,\text{s} - 0\,\text{s}} = 3{,}0\,\tfrac{\text{m}}{\text{s}}$. Osa 2: $v_2 = \dfrac{60\,\text{m} - 30\,\text{m}}{40\,\text{s} - 10\,\text{s}} = 1{,}0\,\tfrac{\text{m}}{\text{s}}$. Paikka hetkellä $35\,\text{s}$: $s = 30\,\text{m} + 1{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 25\,\text{s} = 55\,\text{m}$. Keskinopeus: $v_\text{ka} = \dfrac{55\,\text{m} - 15\,\text{m}}{35\,\text{s} - 5{,}0\,\text{s}} = \dfrac{40\,\text{m}}{30\,\text{s}} = 1{,}33\,\tfrac{\text{m}}{\text{s}}$.
-**Vastaus:** $1{,}3\,\text{m/s}$, kaksi merkitsevää numeroa kuten tiedoissa. Osien nopeuksien keskiarvo olisi $(3{,}0 + 1{,}0)\,\text{m/s} : 2 = 2{,}0\,\text{m/s}$, mutta se olisi väärin, koska osat kestävät eri ajan: nopeus $3{,}0\,\text{m/s}$ on voimassa vain $5{,}0\,\text{s}$ ja nopeus $1{,}0\,\text{m/s}$ peräti $25\,\text{s}$.
+**Vastaus:** $1{,}3\,\text{m/s}$, kaksi merkitsevää numeroa, koska aikavälin päätepiste $35\,\text{s}$ on annettu kahdella numerolla. Osien nopeuksien keskiarvo olisi $(3{,}0 + 1{,}0)\,\text{m/s} : 2 = 2{,}0\,\text{m/s}$, mutta se olisi väärin, koska osat kestävät eri ajan: nopeus $3{,}0\,\text{m/s}$ on voimassa vain $5{,}0\,\text{s}$ ja nopeus $1{,}0\,\text{m/s}$ peräti $25\,\text{s}$.
 **Järkevyys:** Osamatkat ovat $3{,}0\,\text{m/s} \cdot 5{,}0\,\text{s} = 15\,\text{m}$ ja $1{,}0\,\text{m/s} \cdot 25\,\text{s} = 25\,\text{m}$, yhteensä $40\,\text{m}$, sama kuin yllä. Keskinopeus $1{,}3\,\text{m/s}$ on lähempänä hitaampaa nopeutta $1{,}0\,\text{m/s}$ kuin nopeampaa $3{,}0\,\text{m/s}$, kuten pitääkin, koska suurin osa ajasta ajetaan hitaasti.
 
 ## fy1-5-L3-05
@@ -227,9 +227,9 @@ Kuvaajassa A suora nousee, eli paikka kasvaisi ja kävelijä menisi poispäin. K
 **Periaate:** Tasaisessa liikkeessä matka on nopeus kertaa aika, $s = vt$, joten aika on matka jaettuna nopeudella. Kävely oletetaan tasaiseksi ja taukoja ei ole. Suuruusluokan arvioimiseen riittää oikea kymmenpotenssi.
 **Mallivastaus:** Aika saadaan matkasta ja vauhdista; lasku tehdään kohta kohdalta.
 **Oletukset.** Matka $s = 180\,\text{km}$ (annettu). Arkikävelyn vauhti $v \approx 5\,\text{km/h}$ (arkikokemus: kävelet noin viisi kilometriä tunnissa, järkevä väli $4\ldots6\,\text{km/h}$).
-**Muunnos.** $1\,\text{h} = 3600\,\text{s}$, joten $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
+**Muunnos.** $1\,\text{h} = 3600\,\text{s}$.
 **Kaava symbolein.** $s = vt$, josta $t = \dfrac{s}{v}$.
 **Arvio päässä.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ ja $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, siis noin $10^{5}\,\text{s}$.
-**Tarkempi lasku.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h}$, eli $36 \cdot 3600\,\text{s} = 129\,600\,\text{s}$, eli $1{,}3\cdot10^{5}\,\text{s}$. Kerroin 1,3 on alle 3, joten suuruusluokka on $10^{5}\,\text{s}$.
+**Tarkempi lasku.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h}$, eli $36 \cdot 3600\,\text{s} = 129\,600\,\text{s}$, eli $1{,}3\cdot10^{5}\,\text{s}$. Kerroin 1,3 on alle 3, joten suuruusluokka on $10^{5}\,\text{s}$ (rajan 3 perustelu luvussa *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*).
 **Vastaus:** $10^{5}\,\text{s}$
 **Järkevyys:** Eri oletuksilla ($v = 4\ldots6\,\text{km/h}$) aika on $108\,000\ldots162\,000\,\text{s}$ eli aina sama suuruusluokka $10^{5}\,\text{s}$. Luku on järkevä: $36\,\text{h}$ on puolitoista vuorokautta, mikä sopii $180\,\text{km}$:n kävelyyn ilman taukoja ja unta.

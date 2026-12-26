@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 22fe0a249b83aca9
+CONTENT-HASH: d18c92edf737fe28
 
 ## Blocking
 
 ## Polish
+- lesson.md, "heikennyslaki": the new sentence about a narrow beam stands after the unit sentence; it reads slightly better as a paragraph of its own.
 
 ## Checked
-- Full packet read: hook, two predictions, three controlled experiments, conclusion, theory, staged example, error item, transfer, checks and exit ticket follow one path.
-- Both predictions can be refuted by the model readings, and each option has its own feedback.
-- The new three-interaction figure viewed at 390 px: stacked, legible, each particle labelled, in line with the table above it.
-- Energy, ionisation-track, GM-tube, penetration and attenuation figures viewed: legible; the hero no longer states which shield stops which.
-- The graph check needs its figure; 12 mm is readable from the grid.
-- Simulation at 390 px: source, shields, tube and counter understandable, no page errors.
+- batch delta review: feedback openings, the reworded photon, narrow-beam and summary sentences and the recoloured figures (captures at 390 px; each colour has a letter or name label) are clear and consistent.

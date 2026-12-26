@@ -194,5 +194,25 @@
   "expected": 1,
   "tol": 0,
   "note": "Koe 1's slide, 25 m/s on dry asphalt, r = 50 m: the car also leaves the asphalt"
+ },
+ {
+  "setup": "const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const B=[...document.querySelectorAll('#sim-root button')]; I(S[1],'kuiva'); I(R[1],50); I(R[0],30);",
+  "expr": "(() => { const x=document.querySelector('#sim-root .readout').textContent; return x.includes('radalla tarvittava kiihtyvyys') ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "grip fails (30 m/s, 50 m): the readout names v²/r the acceleration needed on the track"
+ },
+{
+  "setup": "const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const B=[...document.querySelectorAll('#sim-root button')]; I(R[0],15);",
+  "expr": "(() => { const x=document.querySelector('#sim-root .readout').textContent; return !x.includes('radalla tarvittava') && x.includes('a') ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "grip holds: the readout shows a_n as before"
+ },
+{
+  "expr": "(() => [...document.querySelectorAll('.exp-table th')].some(h=>/radalla tarvittava/.test(h.textContent)) ? 1 : 0)()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Koe 1's table column is named radalla tarvittava a_n"
  }
 ]

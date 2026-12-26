@@ -271,7 +271,7 @@
     {
       "id": "fy7-11-L3-01",
       "level": 3,
-      "text": "Kruunulasiprisman huippukulma on $50{,}0^\\circ$. Valkoisen valon kapea kimppu tulee prismaan ilmasta tulokulmassa $45{,}0^\\circ$. Lasin taitekerroin on punaiselle valolle $1{,}5143$ ja violetille $1{,}5302$. Kuinka suuri kulma on prismasta lähtevän punaisen ja violetin säteen välillä? Laske välivaiheiden kulmat sadasosa-asteen tarkkuudella.",
+      "text": "Kruunulasiprisman huippukulma on $50{,}0^\\circ$. Valkoisen valon kapea kimppu tulee prismaan ilmasta tulokulmassa $45{,}0^\\circ$. Lasin taitekerroin on punaiselle valolle $1{,}5143$ ja violetille $1{,}5302$. Kuinka suuri kulma on prismasta lähtevän punaisen ja violetin säteen välillä? Älä pyöristä välituloksia.",
       "answer": 0.9659,
       "unit": "°",
       "tolerance": 0.02

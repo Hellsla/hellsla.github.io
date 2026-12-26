@@ -458,7 +458,7 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
   <foreignObject x="95.5" y="71" width="220" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$d_1 = \dfrac{51\,\text{mm}}{500} = 0.102\,\text{mm}$</div></foreignObject>
 </svg>
 
-**Model answer:** The points lie on a line. The line must pass through the origin, because the thickness of a stack of zero sheets is zero and every sheet adds the same amount of thickness: the thickness is directly proportional to the number of sheets. The points fit this, because they differ from a line through the origin by at most about $1\,\text{mm}$, that is, by the uncertainty of the reading.
+**Model answer:** The points lie on a line. The line must pass through the origin, because the thickness of a stack of zero sheets is zero and every sheet adds the same amount of thickness: the thickness is directly proportional to the number of sheets. The points fit this, because they differ from a line through the origin by at most about $1\,\text{mm}$, that is, by the uncertainty of the measured thickness.
 
 ### c)
 **Given:** the line of part b
@@ -467,10 +467,10 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
 **Reading the graph:** The origin and the point $(500;\ 51\,\text{mm})$ are read from the line.
 **Formula:** $$\begin{aligned} d_1 &= \dfrac{d - 0}{N - 0} \\ &= \dfrac{d}{N} \\ \Delta d_1 &= \dfrac{\Delta d}{N} \end{aligned}$$
 
-Here $\Delta d$ is the uncertainty of the reading.
+Here $\Delta d$ is the uncertainty of the measured thickness.
 **Conversions:** $1\,\text{mm} = 1000\,\mu\text{m}$
 **Substitution:** $d_1 = \dfrac{51\,\text{mm} - 0\,\text{mm}}{500 - 0} = 0.102\,\text{mm} = 0.102 \cdot 1000\,\mu\text{m} = 102\,\mu\text{m}$ and $\Delta d_1 = \dfrac{1\,\text{mm}}{500} = 0.002\,\text{mm} = 2\,\mu\text{m}$
-**Answer:** The thickness of one sheet is $d_1 = (102 \pm 2)\,\mu\text{m}$, when the given reading uncertainty $1\,\text{mm}$ is divided by $500$ sheets.
+**Answer:** The thickness of one sheet is $d_1 = (102 \pm 2)\,\mu\text{m}$, when the given uncertainty of the measured thickness $1\,\text{mm}$ is divided by $500$ sheets.
 **Reasonableness:** The thickness of printer paper is typically about $0.1\,\text{mm}$, so the result is of the right order of magnitude. A least-squares line through the origin gives the same, $102\,\mu\text{m}$.
 
 ### d)

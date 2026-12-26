@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 10259aa019fc15a3
+CONTENT-HASH: f34e7ba52c947e63
 
 ## Blocking
 
 ## Polish
+- inquiry.json, `ennuste` on the cladding, correct option — "The larger the difference between the refractive indices, the smaller the critical angle" holds here because the core is the same; the theory says the ratio decides — "The smaller the ratio $n_2 : n_1$, the smaller the critical angle" (C).
 
 ## Checked
-- Delta 1: "a ray that comes obliquely from air into glass is always refracted" is right and drops the old over-general claim (false for total reflection). 19.7° recomputed (n = 1.48).
-- Delta 2: steeper light meets the wall more steeply, at a smaller angle of incidence. Right: a larger angle in the core means a smaller angle at the wall; the old "shallower" contradicted it.
-- Delta 3: 0.0057428 comes both from kilometres left in and from an answer in seconds (t = 1.47 · 1.172·10⁶ m : 3.00·10⁸ m/s = 5.743 ms = 0.005743 s). The feedback covers both.
-- Delta 4: the critical angle depends on the ratio n₂ : n₁ and not on the difference. sin α_r = n₂ : n₁, so a smaller ratio gives a smaller angle; the graph (α_r against n₁) agrees.
-- Critical angles 42.5° (air) and 80.6° (cladding 1.46) unchanged.
-- Every number in inquiry.json and exit-ticket.json is the same as in the Finnish version.
-- Hash 10259aa019fc15a3 at the start and at the end.
+- batch delta review: recomputed 42.51° and 80.57° (critical angles), 79.93° and 70.25° (angles at the wall for 15° and 30°), limit just over 14°, 2.04e8 m/s. The added sentence is right: a pulse travels at the group velocity, only approximately c : n, and spreads because paths and wavelengths differ. Each prediction has one correct option with right feedback. Hash identical at the start and the end.

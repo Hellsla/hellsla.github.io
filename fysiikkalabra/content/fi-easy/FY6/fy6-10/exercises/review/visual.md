@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4880eba7c2053960
+CONTENT-HASH: 7c77b58fa1142c67
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] L2-05, L2-07 task text (pre-existing): after the displayed constant $k$ a lone "." starts the next line at 390 px; set $k$ inline or drop that period.
-- [Minor] L2-07: "Opiskelija" where the set otherwise moved to "oppilas"; use one word.
+- [Minor] solution/text fy6-10-L2-05 — the display equation for k sits mid-sentence and leaves the closing instruction stranded after a lone full stop — keep k inline or end the sentence with the equation.
+- [Minor] solution fy6-10-L2-09 — "Kummallakin pallolla." stands as a verbless sentence — join it to the sentence before.
+- [Minor] solution fy6-10-L3-04 — the text after the answer box starts mid-thought ("Kohdasta x = 0 eli noin 22 cm …") — begin with a complete sentence naming what is located there.
+- [Minor] text fy6-10-L3-05 — the angle renders as "10 °" with a space — set the degree sign tight: $10^\circ$.
 
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L1-06, L2-10, L2-05, L2-07), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-10 L1-03, L2-05, L2-09, L2-10, L3-04, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

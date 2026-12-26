@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 12c50a54374f1c9e
+CONTENT-HASH: 579d80655ff4ade3
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] for science: inquiry.json graph task now claims three significant figures ($72{,}0$) from a graph reading — confirm against the zero-reading rule.
 
 ## Checked
-- Delta: opening question.
-- Own Playwright captures of preview/fy8-16.html at 360 and 1280 px (top, plus the unchanged reflection prompt), viewed as contact sheets (1280 scaled down).
-- The two-part question is clear and grammatical; the layout above the opening illustration holds; no horizontal overflow. Nothing else reopened.
+- batch delta review: sim-390, figs 1–13 and 15 at 390, fig-row-1280, theory-1280-1..3.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

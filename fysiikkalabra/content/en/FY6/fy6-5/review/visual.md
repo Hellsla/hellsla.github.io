@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8487731a9ddeb434
+CONTENT-HASH: 1a4f2958e4d4e6b0
 
 ## Blocking
 - None.
@@ -8,7 +8,4 @@ CONTENT-HASH: 8487731a9ddeb434
 - None.
 
 ## Checked
-- batch delta review (en): montage of the packet's listed figure captures at 390 px; diff as given in the batch packet.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff; fy6-5-sim-390, fig-1–6-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Conclusion card.

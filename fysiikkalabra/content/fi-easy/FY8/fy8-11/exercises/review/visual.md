@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 20fb04851b644f0e
+CONTENT-HASH: 77d64c7353b1e7d0
 
 ## Blocking
 (none)
@@ -8,10 +8,9 @@ CONTENT-HASH: 20fb04851b644f0e
 (none)
 
 ## Checked
-- Delta: own Playwright captures of the built preview at 360 px (packet listed none), scratchpad vis-small/.
-- Viewed crops with solutions open: 11-23 task, graph, Reasonableness; the changed formula line with "E = Q"; the worked solution with the Onkalo sentence (L3-04: part c, graph reading, answer ending); L3-05 Given.
-- Changed wording renders well; internal id "L3-03" is gone from both solutions; previous repetition in 11-23 is fixed. No .katex-error, scrollWidth 360.
-- answers.py change is a code comment only. Not opened: 1280 px, contact sheets, unchanged cards.
+- Changed Periaate of 11-6 (core): own 390 px capture from preview/fi-easy, solution open; renders well.
+- open-exercises 1280 (sheets 1–3 for layout), 1280-4 and -5 full size.
+- figures.json aria-label text read in the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

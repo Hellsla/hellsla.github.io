@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9734886213b41e12
+CONTENT-HASH: 98a704e581e14533
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy4-12/ohitus at 360 px: the figure is about 274 px wide inside the solution card, so labels are about 11 px; readable. If redrawn some day, slightly larger label type would help (figure approved as drawn; no change asked).
+- [Minor] for science: solutions.md fy4-12-L3-05 — Sijoitus and Järkevyys show $x = 52{,}5\,\text{m}$ but Vastaus says "noin $52\,\text{m}$"; a student rounding 52,5 may get 53 — show the intermediate as $52{,}46\,\text{m}$.
 
 ## Checked
-- Only the change was reviewed, not the whole exercise set: the new figure fy4-12/ohitus in task fy4-12-L3-04 and the changed sentence "A on edellä koko taulukon ajan". The fi-easy exercises.json wording approved by the teacher was not inspected.
-- Own Playwright captures from preview/ (built after the edit; the packet's screenshot set was stale and not regenerated): figure element at 360 px and 1280 px, the opened L3-04 solution at 360 px, the changed sentence at 360 px.
-- Labels translated, nothing clipped or overlapping; 10, 12, 5,0, 27, 147, 120 and 267 m match the solution; lengths are to scale; no KaTeX errors or horizontal overflow.
+- Delta only. Own captures from the current preview (packet captures had matching stamps; not opened, as they lack 390 px solutions).
+- Details opened, 390 px: L1-03 Järkevyys, L1-06 Mallivastaus, L2-07 Vastaus, L3-05 Sijoitus, Vastaus, Järkevyys. 1280 px: L2-07 Vastaus, L3-05 Sijoitus and Vastaus.
+- Rows aligned, nothing clipped, no KaTeX errors or horizontal overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

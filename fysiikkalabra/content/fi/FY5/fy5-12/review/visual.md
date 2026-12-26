@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ac62333b84d724f2
+CONTENT-HASH: d44dfb0480f17a0b
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json `howto` — the new phase-difference and line-distance sliders are not named — add "Lähteiden vaihe-eroa ja viivan etäisyyttä voi myös säätää."
-- [Minor] exp-koe-1-390 — locked $L$ and vaihe-ero sliders lack the "(vakio)" note the other locked sliders have — show it for them too.
-- [Minor] sim readout "vaihe-ero $0$ jaksoa" — keep value and unit in one formula, `$0\,\text{jaksoa}$`.
+- [Minor] inquiry.json sim `calc` — ”amplitudi voi olla eri kohdissa $x$ ja $-x$” can read as ”in different places” — ”amplitudi voi olla kohdissa $x$ ja $-x$ erisuuri, vaikka $\Delta s$ on sama.”
 
 ## Checked
-- batch delta review: fy5-12: sim-390, sim-1280, lab-1280, exp-koe-1-390-1/2, fig-1..5-390, fig-row-1280.
+- batch delta review: fig-1–5, fig-row, sim-390, example-390-1/2 (Järkevyys), open-ennusta-1280-1; feedback and task texts read from diff.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -66,7 +66,7 @@
    "luku": "fy5-1",
    "aihe": "fy5-momentti-ja-tasapaino",
    "kasite": "Moment",
-   "maaritelma": "A quantity that describes the turning effect of a force.",
+   "maaritelma": "A quantity that describes the turning effect of a force. In the formula, r is the lever arm: the perpendicular distance between the axis of rotation and the line of action of the force.",
    "kaava": "M = Fr",
    "kaava_puhe": "M equals F times r"
   },
@@ -144,7 +144,7 @@
    "luku": "fy5-2",
    "aihe": "fy5-momentti-ja-tasapaino",
    "kasite": "Base of support",
-   "maaritelma": "The area bounded by the points where an object touches its support; the centre of gravity must be above it for the object not to topple."
+   "maaritelma": "The area bounded by the points where an object touches its support; when no other force is toppling the object, the centre of gravity must be above it for it not to topple."
   },
   {
    "id": "fy5-ympyraliike",
@@ -195,8 +195,8 @@
    "moduuli": "FY5",
    "luku": "fy5-6",
    "aihe": "fy5-ympyraliike",
-   "kasite": "Revolution",
-   "maaritelma": "One full turn on a circular path."
+   "kasite": "Rotation",
+   "maaritelma": "One full turn of a body about its own axis."
   },
   {
    "id": "fy5-ympyraliikkeen-kokonaisvoima",
@@ -230,7 +230,7 @@
    "luku": null,
    "aihe": "fy5-gravitaatio-ja-planetaarinen-liike",
    "kasite": "Law of universal gravitation",
-   "maaritelma": "The gravitational force is proportional to the product of the masses and inversely proportional to the square of the distance.",
+   "maaritelma": "The gravitational force is directly proportional to the product of the masses and inversely proportional to the square of the distance. For point-like and spherically symmetric bodies, r is the distance between their centres.",
    "kaava": "F = \\gamma\\dfrac{m_1 m_2}{r^2}",
    "kaava_puhe": "F equals gamma times m one m two divided by r squared"
   },
@@ -389,7 +389,7 @@
   {
    "id": "fy5-jousivoima",
    "moduuli": "FY5",
-   "luku": "fy5-9",
+   "luku": "fy5-8",
    "aihe": "fy5-harmoninen-varahtely",
    "kasite": "Spring force",
    "maaritelma": "The restoring force produced by the deformation of a spring."
@@ -552,7 +552,7 @@
    "luku": "fy5-10",
    "aihe": "fy5-aaltoliikkeen-perusteet",
    "kasite": "Wavelength",
-   "maaritelma": "The distance between two neighbouring points in the same phase of oscillation."
+   "maaritelma": "The distance, in the direction of travel, between two neighbouring points in the same phase of oscillation."
   },
   {
    "id": "fy5-aallon-etenemisnopeus",
@@ -690,7 +690,7 @@
    "luku": "fy5-13",
    "aihe": "fy5-seisovat-aallot",
    "kasite": "Pipe closed at one end",
-   "maaritelma": "A pipe with one end closed and one open; a node forms at the closed end and an antinode at the open end."
+   "maaritelma": "A pipe with one end closed and one open; a displacement node forms at the closed end and a displacement antinode at the open end."
   },
   {
    "id": "fy5-avoin-putki",
@@ -698,7 +698,7 @@
    "luku": "fy5-13",
    "aihe": "fy5-seisovat-aallot",
    "kasite": "Pipe open at both ends",
-   "maaritelma": "A pipe with both ends open, so an antinode of the standing wave forms at each end."
+   "maaritelma": "A pipe with both ends open, so a displacement antinode of the standing wave forms at each end."
   },
   {
    "id": "fy5-aani",
@@ -711,10 +711,10 @@
   {
    "id": "fy5-aaniaalto",
    "moduuli": "FY5",
-   "luku": "fy5-16",
+   "luku": "fy5-14",
    "aihe": "fy5-aani",
    "kasite": "Sound wave",
-   "maaritelma": "A longitudinal wave of compressions and rarefactions travelling through a medium."
+   "maaritelma": "A longitudinal wave of compressions and rarefactions travelling through air or a liquid."
   },
   {
    "id": "fy5-aanen-korkeus",

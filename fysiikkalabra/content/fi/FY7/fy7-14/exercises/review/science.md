@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a223395c3b028495
+CONTENT-HASH: 8322d19395d7dc1b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope: the delta only (L3-02 task, answer and solution; tolerances and ranges of L2-05 and L3-05; the ilmakiila figure; answers.py).
-- L3-02 recomputed: 0.957^8 = 70.36 %; losses added 65.6 %; coated 0.987^8 = 90.06 %; difference 19.7 percentage points, ratio 1.28. The product model and its assumptions (no absorption, reflected light lost) are stated in the task.
-- 4.3 % per surface agrees with n = 1.52 (4.26 %) and with the lesson's brief.
-- L2-05: tolerance 0.045 accepts 1.256-1.374, L3-05: 11.86-12.98 µm; the "good answer" ranges lie inside, and so do the rounded 1.3 and 12.
-- Figure ilmakiila drawn and looked at: rays 1 and 2 leave the upper and lower surface of the air layer, D and L as in the task; no inversion and no value given away.
-- answers.py runs; every key agrees with exercises.json.
-- Hash the same at the start and the end.
+- Scope: the diff only (two wording changes in solutions.md), judged with the task texts they belong to.
+- L2-08: "yli puolella" is right: recomputed from the indices, 4.26 % falls to 1.26 %, a reduction of 70.4 %. The former "yli puoleen" could be read as a fall to over half.
+- L2-08: the minimum near 500 nm agrees with the figure's 90 nm coating (4 · 1.38 · 90 nm = 497 nm).
+- L2-05: only the grammar changed ("Taitekertoimen pitää olla"); the reasoning for k = 0 (n = 1.31) against k = 1 (n = 3.9) is unchanged and right.
+- answers.py runs and agrees with every numeric key. Hash the same at the start and the end.

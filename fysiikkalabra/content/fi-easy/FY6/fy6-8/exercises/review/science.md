@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 92121f22fbd52a45
+CONTENT-HASH: 41dd15a859f86a6c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta only, L3-04: distances from the given lines recomputed. New battery at most 0,005 V, aged at most 0,01 V, so the new sentence is true.
-- The lines give 0,25 Ω and 1,1 Ω, as the solution uses.
-- Numeric answers agree with answers.py.
-- Content hash the same at the start and at the end.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- Only the unit wording changed: all quantities in these tasks are in SI units, so no conversion is needed.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.

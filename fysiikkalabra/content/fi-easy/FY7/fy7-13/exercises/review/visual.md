@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ce331746f909bdb4
+CONTENT-HASH: d68b2caed2e51d56
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json mistake (value 0,9777) — "maksimista toiseen" is vague — "yhdestä maksimista toiseen".
 
 ## Checked
-- open-exercises-1280-1…5 and L2-1280-1…5: solutions render, nothing clipped.
-- The captures predate only wrong-answer feedback edits (k, x in LaTeX, one reworded), which they do not show.
-- Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 13-13, 13-20, 13-25.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

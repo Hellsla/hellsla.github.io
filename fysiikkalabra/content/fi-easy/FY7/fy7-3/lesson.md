@@ -2,7 +2,7 @@
 
 > **Miksi** romuttamon nosturin magneetti nostaa tonnin painoisen autonromun ilmaan ja päästää sen irti napin painalluksella, vaikka jääkaappimagneetti ei päästä irti koskaan?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä harmaa sähkömagneetti. Se pitää ruosteista autonromua kiinni pohjassaan ja nostaa sen irti romukasan päältä. Taustalla on romukasoja ja taivas." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä harmaa sähkömagneetti. Se pitää vaaleanpunaista autoa kiinni pohjassaan ja nostaa sen ilmaan hiekan yläpuolelle. Taustalla on romukasoja ja taivas." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

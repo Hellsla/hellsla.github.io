@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6bc8fbacd322a104
+CONTENT-HASH: ec5b2fbfbd24a5de
 
 ## Blocking
-none
 
 ## Polish
-- content/fi-easy/FY5/fy5-10/exercises/exercises.json:81 — the option feedback says 'kierteet', the solution now says 'kierrokset' for the same spring coils — use one word in both.
+- content/fi-easy/FY5/fy5-10/exercises/exercises.json:81 — vaihtoehdon palaute sanoo 'kierteet', ratkaisu (solutions.md:126) samoista jousen kierroksista 'kierrokset' — käytä samaa sanaa: 'joissa kierrokset ovat tiheässä'.
 
 ## Checked
-- Delta: solution wording and the added diffraction remark in the reasonableness note are clear for S2 readers and disclose no other task's answer; no captures.
+- Delta: (t, d)-koordinaatisto ja merkintä t yhtenäiset tehtävässä, taulukossa ja ratkaisussa (L2-07).
+- Lyhennetyt perustelu- ja järkevyystekstit ovat yhä seurattavia; ei kuvakaappauksia.

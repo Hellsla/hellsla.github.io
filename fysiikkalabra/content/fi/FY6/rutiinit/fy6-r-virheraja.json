@@ -11,7 +11,7 @@
     "**Kaava.** $\\Delta x=p\\cdot x+2\\cdot r$, missä $x$ on lukema.",
     "**Muunnos.** Prosentti kirjoitetaan desimaalilukuna.",
     "**Sijoitus.** $\\Delta x={{p}}\\,\\%\\cdot {{U}}\\,\\text{V}+2\\cdot {{r}}\\,\\text{V}$",
-    "**Vastaus.** $\\Delta x={{a}}\\,\\text{V}$. Virheraja pyöristetään yhteen merkitsevään numeroon kuten virhearvio.",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{V}$. Virheraja pyöristetään kuten virhearvio yhteen merkitsevään numeroon, tai kahteen, jos ensimmäinen numero on 1.",
     "**Järkevyys.** Virheraja on paljon pienempi kuin lukema."
    ]
   },
@@ -24,7 +24,7 @@
     "**Kaava.** $\\Delta x=p\\cdot x+2\\cdot r$, missä $x$ on lukema.",
     "**Muunnos.** Prosentti kirjoitetaan desimaalilukuna.",
     "**Sijoitus.** $\\Delta x={{p}}\\,\\%\\cdot {{I}}\\,\\text{mA}+2\\cdot {{r}}\\,\\text{mA}$",
-    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mA}$. Virheraja pyöristetään yhteen merkitsevään numeroon kuten virhearvio.",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mA}$. Virheraja pyöristetään kuten virhearvio yhteen merkitsevään numeroon, tai kahteen, jos ensimmäinen numero on 1.",
     "**Järkevyys.** Virheraja on paljon pienempi kuin lukema."
    ]
   }

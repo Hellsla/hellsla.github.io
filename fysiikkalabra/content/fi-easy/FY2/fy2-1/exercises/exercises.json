@@ -29,7 +29,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 100, "feedback": "Tämä on lämpö kohtaan B asti. Kysytään kohtaa C."},
+        {"value": 100, "feedback": "Tämä on lämpöenergia kohtaan B asti. Kysytään kohtaa C."},
         {"value": 500, "feedback": "Tämä on liike-energia kohdassa C. Minne muu energia meni?"}
       ]
     },
@@ -192,7 +192,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Virhe: halkojen lukumäärä on unohtunut. Silloin lasketaan vain yhden $1\\,\\text{kg}$:n halon energia $E = 1{,}6 \\cdot 10^{7}\\,\\text{J}$. Halkoja poltettiin neljä, joten massa on noin $4\\,\\text{kg}$."
+          "feedback": "Virhe: on laskettu vain yhden $1\\,\\text{kg}$:n halon energia $1{,}6 \\cdot 10^{7}\\,\\text{J}$. Tai $6 \\cdot 10^{7}\\,\\text{J}$ on pyöristetty alaspäin. Halkoja on neljä, joten $E \\approx 6 \\cdot 10^{7}\\,\\text{J}$. Lähin kymmenpotenssi on $10^{8}\\,\\text{J}$."
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
@@ -358,7 +358,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1200, "feedback": "Unohdit kitkan. Osa energiasta on jo lämpöä kohdassa B."},
+        {"value": 1200, "feedback": "Unohdit kitkan. Osa energiasta on jo lämpöenergiaa kohdassa B."},
         {"value": 600, "feedback": "Vähensit koko matkan kitkan. Kohdassa B on menty vain yksi osa."}
       ]
     },

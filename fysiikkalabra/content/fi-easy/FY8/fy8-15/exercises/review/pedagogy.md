@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 819a520ea7e7c999
+CONTENT-HASH: 86d1f1fd7d151d28
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: "exact": true on whole-number answers, new short mistake messages, and two language fixes ("Loppu", "hadroneja").
-- Mistake messages in plain Finnish ask a question that points to the error without giving the answer.
-- The language fixes are correct.
+- Delta: the $\Lambda^0$ answer $37{,}841\,\text{MeV}$ agrees with the data, the solution and the stated precision.
+- Spelling fixes (omegabaryoni, vety-ytimeen, antileptoni) are correct.
+- Approved figure descriptions read in plain Finnish and give no task answer.

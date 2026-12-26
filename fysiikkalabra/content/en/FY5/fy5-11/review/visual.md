@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: debc1809c9ff068f
+CONTENT-HASH: 1c6627f7d48ab7cd
 
 ## Blocking
 
 ## Polish
-- [Minor] figure "koysi" — the v-bar labels sit very close to the arrowheads (fixed end "before", free end "after"), without touching; uneven against the other two — next time the picture or label is redrawn, give all four the same gap.
-- [Minor] figure "koysi" — "before" and "after" start about 6–8 viewBox units from the left edge and the divider, under the 12-unit margin; nothing is clipped — widen the margin when the figure is redrawn.
+- [Minor] photo caption under figure "diffraktio" — "weakens towards the sides" is said twice ("but it weakens towards the sides ... The wave weakens as it travels onwards and towards the sides.") — end the second sentence after "onwards".
 
 ## Checked
-- Delta: own captures of figure "koysi" from the current preview page (en) at 360, 390 and 1280 px; 2x enlargement of fi 360.
-- All four v-bar labels clear of the arrowheads; "before"/"after" clear of arrows, divider and edge; no page overflow, KaTeX or script errors.
+- Captures: sim-390, sim-1280, sim-t100-390 (new Reset button fits, reflected pulse and readout clear), fig-4-390, stage-selita-390-3 (diffraction paragraph, figure, photo, caption), contact-2, contact-5.
+- Changed feedback, prompt and model-answer wording judged mainly from the diff; aria-label of "diffraktio" agrees with its "b < λ/2" panel.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d3a694fa29ecfda3
+CONTENT-HASH: b16dd330f01ddf15
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: d3a694fa29ecfda3
 (none)
 
 ## Checked
-- Changed spots at 390 px: 'kerrotaan sen neliöjuurella' and 'ja myös keskinopeus' (the latter from an unrendered-LaTeX copy of the hidden block: wording only).
-- Own captures from the current preview/ build; 1280 px not captured.
+- Own 390 px captures from preview/ (built after the edit), solutions opened: L2-05 (changed sum, table and mean), whole card; values shown consistently.
+- Packet capture open-exercises-L2-1280-7 for layout. No clipping, KaTeX errors or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

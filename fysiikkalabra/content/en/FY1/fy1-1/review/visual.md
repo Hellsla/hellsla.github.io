@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: b920cd4adf4a92ff
+CONTENT-HASH: 9921ce3544babd63
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] inquiry.json, correct-choice feedback of Predictions 1 and 2: "This is exactly what happens in the model" introduces fixed sizes, where nothing happens. Use "These are the values in the model:".
 
 ## Checked
-- batch delta review: all figures and sim at 390 px, fig-row-1280; changed inquiry wording judged from the diff (plain text, no figure or formula change).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+- batch delta review: sim-390, sim-1280, t25/t50/t100, open-ennusta-1280-1, fig-1..10-390, fig-row-1280.

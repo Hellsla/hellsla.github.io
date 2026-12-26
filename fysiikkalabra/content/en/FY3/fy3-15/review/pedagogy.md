@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1a6f6bad587346ee
+CONTENT-HASH: c958813492595126
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: the reworded third learning goal matches the combined-production activities.
-- Bea and Cem options and feedback stay one recognisable misconception and its correction; electric power versus heat power is now explicit.
-- Coal efficiency feedback (input energy 2.5 times the electricity) is correct.
+- batch delta review: "at most that of the weakest step (in a real plant, smaller)" agrees with the formula section and worked example; 390 px captures opened.

@@ -3,7 +3,7 @@
   "contribution": "Luvussa opitaan mittaamaan fotonin energia sähköllä. Käsitellään LEDin toimintaa energia-aukon ja fotonin avulla, kynnysjännitettä ja yhtälöä $eU_\\text{k} \\approx hf = \\tfrac{hc}{\\lambda}$ sekä kynnysjännitteen määrittämistä $(U, I)$-kuvaajasta. Planckin vakio määritetään kuvaajan $(f, U_\\text{k})$ kulmakertoimesta Graphical Analysis Pro -⁠ohjelmalla. Lisäksi verrataan LEDin, laserdiodin ja hehkulampun spektrejä.",
   "learn": [
     "selittämään, miksi LEDin kynnysjännite riippuu sen valon aallonpituudesta.",
-    "määrittämään LEDin kynnysjännitteen virta-jännitekuvaajasta.",
+    "määrittämään LEDin kynnysjännitteen virta–jännite-kuvaajasta.",
     "määrittämään Planckin vakion kynnysjännitteisiin sovitetun suoran kulmakertoimesta."
   ],
   "prior": [
@@ -52,20 +52,20 @@
         "after": "koe-1",
         "min": 5
       },
-      "prompt": "Kuusi eri väristä LEDiä, punaisesta violettiin, kytketään vuorotellen samaan jännitteeseen $2{,}20\\,\\text{V}$. Miten LEDien läpi kulkevat virrat eroavat toisistaan?",
+      "prompt": "Kuusi eriväristä LEDiä, punaisesta violettiin, kytketään vuorotellen samaan jännitteeseen $2{,}20\\,\\text{V}$. Miten LEDien läpi kulkevat virrat eroavat toisistaan?",
       "choices": [
         {
           "text": "Kaikkien läpi kulkee yhtä suuri virta, koska jännite on sama ja LEDit ovat samanlaisia komponentteja.",
-          "feedback": "Mallin arvot kumoavat tämän. Punaisen LEDin läpi kulkee $17{,}8\\,\\text{mA}$ ja vihreän vain $0{,}11\\,\\text{mA}$. Sinisen ja violetin läpi ei kulje käytännössä lainkaan virtaa. LED ei ole vastus. Sen läpi kulkee virtaa vasta, kun jännite riittää antamaan elektronille fotonin energian."
+          "feedback": "Mallissa käy toisin. Punaisen LEDin läpi kulkee $17{,}8\\,\\text{mA}$ ja vihreän vain $0{,}11\\,\\text{mA}$. Sinisen ja violetin läpi ei kulje käytännössä lainkaan virtaa. LED ei ole vastus. Sen läpi kulkee selvää virtaa vasta, kun jännite riittää antamaan elektronille fotonin energian."
         },
         {
           "text": "Punaisen virta on suurin, sinisen ja violetin lähes nolla, koska niiden fotonit vaativat enemmän energiaa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Punaisen LEDin virta on $17{,}8\\,\\text{mA}$, oranssin $13{,}9\\,\\text{mA}$, keltaisen $11{,}1\\,\\text{mA}$ ja vihreän $0{,}11\\,\\text{mA}$. Sinisen ja violetin virta on käytännössä nolla. Jännite $2{,}20\\,\\text{V}$ antaa elektronille energian $2{,}20\\,\\text{eV}$. Se riittää punaisen fotonin synnyttämiseen (noin $2{,}0\\,\\text{eV}$), mutta ei sinisen (noin $2{,}6\\,\\text{eV}$)."
+          "feedback": "Mallissa käy juuri näin. Punaisen LEDin virta on $17{,}8\\,\\text{mA}$, oranssin $13{,}9\\,\\text{mA}$, keltaisen $11{,}1\\,\\text{mA}$ ja vihreän $0{,}11\\,\\text{mA}$. Sinisen ja violetin virta on käytännössä nolla. Jännite $2{,}20\\,\\text{V}$ antaa elektronille energian $2{,}20\\,\\text{eV}$. Se riittää punaisen fotonin synnyttämiseen (noin $2{,}0\\,\\text{eV}$), mutta ei sinisen (noin $2{,}6\\,\\text{eV}$)."
         },
         {
           "text": "Sinisen ja violetin virta on suurin ja punaisen pienin, koska lyhytaaltoisen valon fotoneissa on eniten energiaa.",
-          "feedback": "Mallin arvot kumoavat tämän. Sinisen ja violetin LEDin virta on käytännössä nolla ja punaisen $17{,}8\\,\\text{mA}$. Sinisen fotonin energia on suuri, noin $2{,}6\\,\\text{eV}$. Siksi elektroni tarvitsee sen synnyttämiseen suuremman jännitteen kuin $2{,}20\\,\\text{V}$."
+          "feedback": "Mallissa käy toisin. Sinisen ja violetin LEDin virta on käytännössä nolla ja punaisen $17{,}8\\,\\text{mA}$. Sinisen fotonin energia on suuri, noin $2{,}6\\,\\text{eV}$. Siksi elektroni tarvitsee sen synnyttämiseen suuremman jännitteen kuin $2{,}20\\,\\text{V}$."
         }
       ]
     },
@@ -85,23 +85,23 @@
         {
           "text": "Virta kasvaa tasaisesti ja suoraan verrannollisena jännitteeseen nollasta alkaen, kuten vastuksessa.",
           "figure": "fy8-6/opt-suora",
-          "feedback": "Mallin arvot kumoavat tämän. Jännitteellä $1{,}50\\,\\text{V}$ virta on käytännössä nolla. Vielä jännitteellä $1{,}80\\,\\text{V}$ virta on vain $0{,}19\\,\\text{mA}$. Vasta noin $1{,}9\\,\\text{V}$:n yläpuolella virta kasvaa, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti. LED ei noudata Ohmin lakia."
+          "feedback": "Mallissa käy toisin. Jännitteellä $1{,}50\\,\\text{V}$ virta on käytännössä nolla. Vielä jännitteellä $1{,}80\\,\\text{V}$ virta on vain $0{,}19\\,\\text{mA}$. Vasta noin $1{,}9\\,\\text{V}$:n yläpuolella virta kasvaa, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti. LED ei noudata Ohmin lakia."
         },
         {
           "text": "Virta on lähes nolla tiettyyn jännitteeseen asti ja kasvaa sitten jyrkästi ja lähes suoraviivaisesti.",
           "figure": "fy8-6/opt-kynnys",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Välillä $1{,}50$–$1{,}80\\,\\text{V}$ virta on alle $0{,}2\\,\\text{mA}$. Jännitteellä $2{,}00\\,\\text{V}$ se on $6{,}7\\,\\text{mA}$ ja jännitteellä $2{,}40\\,\\text{V}$ se on $28{,}9\\,\\text{mA}$. Energia säilyy, joten elektronin on saatava vähintään likimain fotonin energia, ennen kuin LED voi säteillä."
+          "feedback": "Mallissa käy juuri näin. Välillä $1{,}50$–$1{,}80\\,\\text{V}$ virta on alle $0{,}2\\,\\text{mA}$. Jännitteellä $2{,}00\\,\\text{V}$ se on $6{,}7\\,\\text{mA}$ ja jännitteellä $2{,}40\\,\\text{V}$ se on $28{,}9\\,\\text{mA}$. Energia säilyy, joten elektronin on saatava vähintään likimain fotonin energia, ennen kuin LED säteilee selvästi."
         },
         {
           "text": "Virta kasvaa, kunnes LED syttyy, ja pysyy sen jälkeen samana, vaikka jännitettä nostetaan edelleen.",
           "figure": "fy8-6/opt-tasanne",
-          "feedback": "Mallin arvot kumoavat tämän. Syttymisen jälkeen virta kasvaa edelleen: $6{,}7\\,\\text{mA}$:sta jännitteellä $2{,}00\\,\\text{V}$ arvoon $28{,}9\\,\\text{mA}$ jännitteellä $2{,}40\\,\\text{V}$. LED kirkastuu. Jokainen elektroni synnyttää enintään yhden fotonin, joten suurempi virta tarkoittaa useampia fotoneja."
+          "feedback": "Mallissa käy toisin. Syttymisen jälkeen virta kasvaa edelleen: $6{,}7\\,\\text{mA}$:sta jännitteellä $2{,}00\\,\\text{V}$ arvoon $28{,}9\\,\\text{mA}$ jännitteellä $2{,}40\\,\\text{V}$. LED kirkastuu. Jokainen elektroni synnyttää enintään yhden fotonin, joten suurempi virta tarkoittaa useampia fotoneja."
         },
         {
           "text": "Virta kasvaa koko ajan mutta yhä hitaammin, kuten hehkulampussa.",
           "figure": "fy8-6/opt-hidastuu",
-          "feedback": "Mallin arvot kumoavat tämän. Virta ei kasva hitaammin, kun jännite nousee. Jännitteellä $1{,}80\\,\\text{V}$ virta on vain $0{,}19\\,\\text{mA}$. Jännitteestä $2{,}00\\,\\text{V}$ alkaen se kasvaa jyrkästi, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti. Kasvu ei hidastu."
+          "feedback": "Mallissa käy toisin. Virta ei kasva hitaammin, kun jännite nousee. Jännitteellä $1{,}80\\,\\text{V}$ virta on vain $0{,}19\\,\\text{mA}$. Jännitteestä $2{,}00\\,\\text{V}$ alkaen se kasvaa jyrkästi, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti. Kasvu ei hidastu."
         }
       ]
     },
@@ -413,7 +413,7 @@
         "Perustelen, että sinisen valon fotonin energia on suurempi kuin punaisen, koska sen aallonpituus on lyhyempi ($E = \\tfrac{hc}{\\lambda}$).",
         "Päättelen, että LED syttyy, kun $eU_\\text{k} \\approx hf$, joten sinisen LEDin kynnysjännite on suurempi."
       ],
-      "model": "LEDissä elektroni putoaa johtavuusvyöstä valenssivyön aukkoon. Se synnyttää yhden fotonin, jonka energia on likimain puolijohteen energia-aukon $E_\\text{g}$ suuruinen. Jännite $U$ antaa jokaiselle LEDin läpi kulkevalle elektronille energian $eU$. Fotoneja voi siis syntyä vasta, kun $eU$ on likimain fotonin energia $hf$. Sinisen valon aallonpituus on lyhyempi kuin punaisen, joten sen fotonin energia $\\tfrac{hc}{\\lambda}$ on suurempi: noin $2{,}6\\,\\text{eV}$, kun punaisen on noin $2{,}0\\,\\text{eV}$. Sinisen LEDin puolijohteen energia-aukko on siksi suurempi. Sen kynnysjännite on noin $2{,}5\\,\\text{V}$, kun punaisen on noin $1{,}9\\,\\text{V}$."
+      "model": "LEDissä elektroni putoaa johtavuusvyöstä valenssivyön aukkoon. Se synnyttää yhden fotonin, jonka energia on likimain puolijohteen energia-aukon $E_\\text{g}$ suuruinen. Jännite $U$ antaa jokaiselle LEDin läpi kulkevalle elektronille energian $eU$. Fotoneja syntyy siis runsaasti vasta, kun $eU$ on likimain fotonin energia $hf$. Sinisen valon aallonpituus on lyhyempi kuin punaisen, joten sen fotonin energia $\\tfrac{hc}{\\lambda}$ on suurempi: noin $2{,}6\\,\\text{eV}$, kun punaisen on noin $2{,}0\\,\\text{eV}$. Sinisen LEDin puolijohteen energia-aukko on siksi suurempi. Sen kynnysjännite on noin $2{,}5\\,\\text{V}$, kun punaisen on noin $1{,}9\\,\\text{V}$."
     },
     {
       "id": "lahtolippu",

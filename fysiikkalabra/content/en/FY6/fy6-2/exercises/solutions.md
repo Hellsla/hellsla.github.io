@@ -119,7 +119,7 @@ This voltage is taken away from the lamp and the resistor, so the meter decrease
 **Principle:** On the current range the resistance of a multimeter is very small, so that the meter connected in series would not change the current of the circuit. Inside the meter there is a fuse, which blows and interrupts the current path of the meter when too large a current passes through the meter.
 **Model answer:** The student connected the ammeter in parallel with the lamp, although an ammeter is connected in series. A parallel path of very small resistance formed between the terminals of the lamp, so almost the whole current passed through the meter past the lamp.
 
-The lamp went out, because no current passed through it any more. Because on the path from the battery through the meter back to the battery there was hardly anything limiting the current, the current grew much larger than the measuring range $200\,\text{mA}$, and the fuse of the meter blew.
+Because on the path from the battery through the meter back to the battery there was hardly anything limiting the current, the current grew much larger than the measuring range $200\,\text{mA}$. At such a large current the battery could not keep up its voltage, so the voltage of the lamp dropped and the lamp went out, until the fuse of the meter blew.
 
 The blown fuse interrupted the current through the meter, so the meter was left out of the circuit: the battery and the lamp again formed just a closed circuit, and the lamp lit up again.
 
@@ -130,7 +130,7 @@ If the size of the current is not known, we start from the range $10\,\text{A}$ 
 **Self-assessment:** In my answer I
 
 - say that the ammeter was connected in parallel with the lamp, although it belongs in series
-- explain that the small resistance of the meter directed the current past the lamp, which is why the lamp went out
+- explain that the small resistance of the meter directed the current past the lamp and such a large current made the voltage of the battery drop, which is why the lamp went out
 - explain that the current grew so large that the fuse of the meter blew, after which the meter was out of the circuit, the lamp lit up again and the display stayed at zero
 - tell that the circuit is opened and the meter is placed in the gap, so that the same current passes through the meter and the lamp.
 
@@ -176,7 +176,7 @@ The smaller the range, the smaller the resolution and the smaller the error limi
 $$\begin{aligned} \Delta U_2 &= 0.005 \cdot 1.847\,\text{V} \\ &+ 2 \cdot 0.001\,\text{V} \\ &= 0.009235\,\text{V} + 0.002\,\text{V} \\ &= 0.011235\,\text{V} \\ &= 11.235\,\text{mV} \end{aligned}$$
 $\Delta U_{20} = 0.005 \cdot 1.85\,\text{V} + 2 \cdot 0.01\,\text{V} = 0.00925\,\text{V} + 0.02\,\text{V} = 0.02925\,\text{V} = 29.25\,\text{mV}$
 $\Delta U_{200} = 0.005 \cdot 1.8\,\text{V} + 2 \cdot 0.1\,\text{V} = 0.009\,\text{V} + 0.2\,\text{V} = 0.209\,\text{V} = 209\,\text{mV}$
-**Answer:** the best range is $2\,\text{V}$, because its error limit is the smallest: $11\,\text{mV}$, two significant figures, because the first digit is 1 (calculator value $11.235\,\text{mV}$). The error limit of the range $20\,\text{V}$ is $29\,\text{mV}$ and that of the range $200\,\text{V}$ is $209\,\text{mV}$. The voltage fits on the range $2\,\text{V}$, so the smallest suitable range gives the most accurate result.
+**Answer:** the best range is $2\,\text{V}$, because its error limit is the smallest: $11\,\text{mV}$, two significant figures, because the first digit is 1 (calculator value $11.235\,\text{mV}$). The error limit of the range $20\,\text{V}$ is $30\,\text{mV}$ and that of the range $200\,\text{V}$ is $0.2\,\text{V}$ (calculator values $29.25\,\text{mV}$ and $209\,\text{mV}$). The voltage fits on the range $2\,\text{V}$, so the smallest suitable range gives the most accurate result.
 **Reasonableness:** The percentage part is about $9\,\text{mV}$ on all ranges, and the shares of the digits are $2\,\text{mV}$, $20\,\text{mV}$ and $200\,\text{mV}$. On the range $200\,\text{V}$ the error limit $209\,\text{mV}$ is over $11$ percent of the reading $1.8\,\text{V}$, whereas on the range $2\,\text{V}$ it is about $0.6\,\%$.
 
 ## fy6-2-L2-06
@@ -239,7 +239,7 @@ The result is consistent with the nominal value if the nominal value fits in the
 b) $\Delta U = 0.005 \cdot 4.52\,\text{V} + 2 \cdot 0.01\,\text{V} = 0.0426\,\text{V}$, so $\dfrac{\Delta U}{U} = \dfrac{0.0426\,\text{V}}{4.52\,\text{V}} = 0.00942 = 0.94\,\%$. Also $\Delta I = 0.010 \cdot 38.4\,\text{mA} + 2 \cdot 0.1\,\text{mA} = 0.584\,\text{mA}$, so $\dfrac{\Delta I}{I} = \dfrac{0.584\,\text{mA}}{38.4\,\text{mA}} = 0.0152 = 1.5\,\%$.
 
 c) The relative error limit is $$\begin{aligned} &0.00942 + 0.0152 \\ &= 0.0246 \\ &= 2.5\,\% \end{aligned}$$, so $\Delta R = 0.0246 \cdot 117.71\,\Omega = 2.90\,\Omega$.
-**Answer:** the error limit of part c) is $\Delta R = 3\,\Omega$, one significant figure (calculator value $2.90\,\Omega$). The measurement result is $R = 118\,\Omega \pm 3\,\Omega$, that is the interval $115$–$121\,\Omega$, and the nominal value $120\,\Omega$ fits in this interval. The student's conclusion is wrong: the difference from the nominal value is $2.3\,\Omega$, which is smaller than the error limit, so the measurement does not show the resistor to be faulty. In the report the result must be given with its error limit and rounded according to the error limit, instead of writing four significant figures without an error limit. The current of the voltmeter is $4.52\,\text{V} : 10\,\text{M}\Omega = 0.45\,\mu\text{A}$, which is only $0.001\,\%$ of the current $38.4\,\text{mA}$, so it can be neglected (the resistance of the meter is large compared with the resistor $118\,\Omega$).
+**Answer:** the error limit of part c) is $\Delta R = 3\,\Omega$, one significant figure (calculator value $2.90\,\Omega$). The measurement result is $R = 118\,\Omega \pm 3\,\Omega$, that is the interval $115$–$121\,\Omega$, and the nominal value $120\,\Omega$ fits in this interval. The student's conclusion is wrong: the difference from the nominal value is $2.3\,\Omega$, which is smaller than the error limit, so the measurement does not show the resistor to be faulty. In the report the result must be given with its error limit and rounded according to the error limit, instead of writing five significant figures without an error limit. The current of the voltmeter is $4.52\,\text{V} : 10\,\text{M}\Omega = 0.45\,\mu\text{A}$, which is only $0.001\,\%$ of the current $38.4\,\text{mA}$, so it can be neglected (the resistance of the meter is large compared with the resistor $118\,\Omega$).
 **Reasonableness:** The relative error limits of the voltage and the current are about one and one and a half percent, so their sum is about two and a half percent, and $2.5\,\%$ of $118\,\Omega$ is about $3\,\Omega$.
 
 The nominal value $120\,\Omega$ differs from the measurement result by about $2\,\%$ ($2.29\,\Omega : 117.71\,\Omega = 1.95\,\%$), which is less than $2.5\,\%$.

@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d5b7456c5c45a07d
+CONTENT-HASH: c334c31e5875c037
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Mode: delta. Only the free-body step text and the drag line of the spec in L1-08 and L3-04 were judged; the rest of the set was not reviewed again.
-- The body is now "hyppääjä varjoineen", and the drag starts from its top surface: right, since the canopy above the jumper takes most of it.
-- This agrees with the lesson's worked example (same situation, drag from the top surface); the Polish item of the previous report is settled.
-- Both diagrams rendered in Chrome and viewed (labels not typeset): drag up from the top edge, G down from the centre, no common stretch, acceleration up and velocity down beside the body.
-- L1-08 recomputed: G = 588.6 N, net force 911.4 N up, the student's wrong sum 2088.6 N.
-- L3-04 recomputed: a = -17.5 m/s², drag 2239.4 N, G = 804.4 N, ratio 2.78, net force up.
-- The other falling-body diagrams (no open canopy) keep the drag arrow at the bottom surface; the force, direction and equations are the same.
+- Mode: delta. Judged: L1-08, L2-05, L2-07, L2-08, L3-01, L3-02 and L3-04 where the diff touches them. The rest was not reviewed again.
+- L2-05 recomputed: a = 4.50 m/s², F_v = 0.1062 N. The new answer 0.11 N is 3.6 % off the key and inside the new 5 % tolerance.
+- L3-04 recomputed: a = -17.5 m/s², F_v = 2239 N, G = 804.4 N, ratio 2.78, net force 1435 N up. The new answer 2.2·10³ N is 1.8 % off, inside 3 %.
+- L2-08 recomputed: a = 1.50 m/s², F_v = 623 N, 84.7 % of G = 735.8 N. The answer 620 N is inside 5 %. Calling the mean over 6–10 s an estimate at 8 s is right.
+- L2-07 and L3-04, "varjo täyttyy vähitellen": consistent with the tables. In L3-04 a full canopy (terminal speed 5.6 m/s) would give about 15 times the weight at 22 m/s; the data give 2.8.
+- L2-07 still has exactly one right option.
+- L3-01 and L3-02 diagrams (data judged, not rendered): the added velocity arrows are right: down before and after the change of posture; up when rising, down when falling. Drag opposes each. Answers 4.91 and 6.00 m/s² confirmed.
+- L1-08: 1500/588.6 = 2.5, the reworded check is right.
 - Hash the same at the start and the end.

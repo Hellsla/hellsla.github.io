@@ -27,7 +27,7 @@
       "unit": "s",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 375, "feedback": "You multiplied the distance by the speed. Solve s = vt for the time."}
+        {"value": 375, "feedback": "You multiplied the distance by the speed. Solve $s = vt$ for the time."}
       ]
     },
     {
@@ -129,7 +129,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 756, "feedback": "You multiplied km/h by seconds. Convert the speed to m/s first."}
+        {"value": 756, "feedback": "You multiplied $\\text{km/h}$ by seconds. Convert the speed to $\\text{m/s}$ first."}
       ]
     },
     {
@@ -356,14 +356,14 @@
     {
       "id": "fy1-5-L3-03",
       "level": 3,
-      "text": "Two friends set off from the school door along the same straight street in the same direction. The first walks uniformly at $1.5\\,\\text{m/s}$. The second leaves the door $40\\,\\text{s}$ later on a bicycle and rides uniformly at $4.5\\,\\text{m/s}$. How far from the door does the cyclist catch up with the walker?",
+      "text": "Two friends set off from the school door along the same straight street in the same direction. The first walks uniformly at $1.5\\,\\text{m/s}$. The second leaves the door $40\\,\\text{s}$ later running and runs uniformly at $4.5\\,\\text{m/s}$. How far from the door does the runner catch up with the walker?",
       "figure": "fy1-5/two-friends",
       "answer": 90,
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 60, "feedback": "This is the walker's head start when the cyclist leaves. The walker keeps going after that."},
-        {"value": 180, "feedback": "You multiplied the cyclist's speed by the walker's head-start time. Write both positions as functions of time and set them equal."}
+        {"value": 60, "feedback": "This is the walker's head start when the runner leaves. The walker keeps going after that."},
+        {"value": 180, "feedback": "You multiplied the runner's speed by the walker's head-start time. Write both positions as functions of time and set them equal."}
       ]
     },
     {

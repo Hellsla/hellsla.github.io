@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5e3c0817841d125f
+CONTENT-HASH: eb9766ae48eaa590
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY2/fy2-2/exercises/exercises.json:266 — L2-05: 'Laskit yhteen energiat 100 grammaa kohti.' is clearer.
+- none
 
 ## Checked
-- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
-- Clarified task texts (E100, magnitude rule, uranium sentence) read well.
+- Delta: likiarvomerkit ja tarkemmat välitulokset helpottavat ratkaisujen seuraamista.
+- L1-09:n uusi tehtävänanto on luonnollinen eikä paljasta vastausta.
+- Suuruusluokan rajan selitys on riittävä; viittaus tähän lukuun toimii.

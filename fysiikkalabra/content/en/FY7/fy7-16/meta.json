@@ -25,7 +25,7 @@
   "image": false,
   "prior": {
     "card:fy7-faradayn-induktiolaki": "A changing flux induces an emf $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$ in a coil.",
-    "card:fy7-lenzin-laki": "A changing field drives eddy currents in metal, which heat it.",
+    "card:fy7-lenzin-laki": "An induced current opposes the change that causes it.",
     "card:fy7-kokonaisheijastus": "Total internal reflection keeps light in a fibre; its speed there is $\\tfrac cn$.",
     "card:fy5-intensiteettitaso": "The decibel scale is logarithmic: $+10\\,\\text{dB}$ means ten times the intensity.",
     "card:fy6-joulen-laki": "The power turned into internal energy in a resistance is $P = RI^2$."

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 018f559f04b3ff40
+CONTENT-HASH: 0d8ba8d80dad4243
 
 ## Blocking
 - none
@@ -8,10 +8,7 @@ CONTENT-HASH: 018f559f04b3ff40
 - none
 
 ## Checked
-- All new `mistakes` values recomputed (L1-01…05, L2-01…04, L3-01…03, L3-05): each follows from the error its feedback names.
-- Feedback gives a cue or check question, never the correct value.
-- L2-03 (1.25, 5) and L2-04 (0, 40): feedback fits each route to the value.
-- L3-05: the three errors (area, coil length) are distinct and lie outside the close band.
-- L3-01 c) 'approaches 90° but never reaches it' sharpens the question without giving the reason.
-- Electric/magnetic field and L1-09 turn-density choice feedback address the misconception correctly.
-- Levels, answers, tolerances and figures unchanged; no full review needed.
+- Delta: 1.88 mT intermediate and the paragraph break read well; the boundary reference supports the principle.
+- task-two-wires (1280 px capture): currents, directions and 10 cm legible; description gives the same data; zero point not marked.
+- Scrapyard description translation gives away nothing.
+- Language checked: en. Hash unchanged at start and end.

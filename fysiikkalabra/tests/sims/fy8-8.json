@@ -268,5 +268,12 @@
   "expected": 1,
   "tol": 0,
   "note": "the speed select changes only the pace: Ra-226 -> Rn-222 as at normal speed"
+ },
+ {
+  "setup": "document.querySelector('#sim-root .controls button').click();",
+  "expr": "window.simState.flight && window.simState.flight.x < 600 && window.simState.flight.y < 400 ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "at 1280 px the emitted particles stay on the canvas"
  }
 ]

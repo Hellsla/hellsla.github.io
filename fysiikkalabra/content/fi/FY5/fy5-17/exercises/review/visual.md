@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ce116d3edd01ae65
+CONTENT-HASH: 04d5866029b23fa1
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] figure fy5-17/pulssit, for science: the timeline is described as to scale, but the "kaiku 1" bar is drawn visibly before 260 µs (about 248 µs) to keep it apart from pulse 2 — say so in the description or move the bar against the pulse.
+- [Minor] figure fy5-17/pulssit (unchanged), for science: the timeline is described as to scale, but the "kaiku 1" bar is drawn before 260 µs to keep it apart from pulse 2 — say so in the description or move the bar.
 
 ## Checked
-- Delta: new solution figure, own element captures at 360 px (2x) and 1280 px: probe sketch and timeline readable, pulses and echoes distinct by label and height, nothing clipped.
-- The figure inside the open solution at 1280 px: layout intact.
+- Delta, own element captures from the current preview (shots stamp matches this hash), every solution open, 1280 px: L1-06, L1-09, L2-06, L3-05: "maapallo", "20 ms:n", one-decimal speeds and "pienimmän" render cleanly, nothing clipped.
+- 390 px captures were taken but not opened for this set: no formula or layout structure changed, and the packet's width checks pass.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 02dcee5166abd3d9
+CONTENT-HASH: e25ddd0891e2a6cc
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- content/fi/FY7/fy7-12/lesson.md (kulkuaika) — "ryhmänopeus" appears once, unexplained and unused later. — Drop the parenthesis: "todellisen pulssin nopeus on vain likimain $c : n$".
 
 ## Checked
-- Delta: the steeper-light feedback now says correctly that it meets the wall at a smaller incidence angle (the earlier 'loivemmin' was misleading).
-- The unit-slip feedback covers both errors that give 0,0057428 (km left, or seconds).
-- The ratio n2 : n1 wording of the critical angle is exact and agrees with the graph.
-- The window-angle feedback is clear; rest of the lesson unchanged.
-- Language checked: fi. Hash unchanged at start and end.
+batch delta review: the reworded prediction feedback keeps its repairing reasons; the added sentence on the travel-time model states its limit in the right place and discloses no task answer.

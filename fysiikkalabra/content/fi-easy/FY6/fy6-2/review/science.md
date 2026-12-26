@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e60b6b36a98c25ad
+CONTENT-HASH: b3e22a37938c0acc
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: the rubric gives the right cause: an ammeter's small resistance in parallel lets the current bypass the lamp.
+- batch delta review: the added rounding rule (round the error limit only in the final result; relative error limit, ratio and sum from unrounded limits) is right and says the same as the Finnish chapter; it agrees with this page's worked example (0,0275 V and 0,0095 V give 1,8 % and 0,63 %, ratio about one third), the 152 % task and the exit ticket. No choice changed. The rest of the lesson was not reviewed again.

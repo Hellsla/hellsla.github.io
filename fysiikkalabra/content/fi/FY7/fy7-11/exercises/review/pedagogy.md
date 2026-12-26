@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 030474959333df55
+CONTENT-HASH: ac9b7ed48b5b4218
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta: only common-mistake values and feedback added; each matches the error it names (angles instead of sines, v = c·n, missing apex angle, single travel time instead of difference, antisolar-point geometry).
-- Feedback asks or points to the step and does not give the result.
-- No mistake value within tolerance of an answer.
-- Language checked: fi. Hash unchanged at start and end.
+- Delta: 'Älä pyöristä välituloksia' selkeä; ratkaisun ketju päätyy 0,97°:een, vastaus 0,9659.
+- Sateenkaaren punainen reuna 42,2° (n = 1,332) johdonmukainen; L3-03:n toleranssi 0,03 kohtuullinen.
+- Delta only; language checked: fi. Hash unchanged at start and end.

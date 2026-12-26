@@ -92,7 +92,7 @@ If the percentages had been given only as whole numbers, the difference $30 - 29
 **Reasonableness:** A separate calculation: the absorbed power increases from $238\,\tfrac{\text{W}}{\text{m}^2}$ to $241.4\,\tfrac{\text{W}}{\text{m}^2}$, a difference of $3.4\,\tfrac{\text{W}}{\text{m}^2}$. The increase is positive, because reflection decreases. A change of one percentage point is small, but large compared with the imbalance, and the warming melts ice, which increases absorption further.
 
 ## fy3-12-L3-01
-**Given:** $m = 0.60\,\text{kg}$, $P = 1.4\,\text{W}$, $t = 10.0\,\text{h}$; from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (coffee like water)
+**Given:** $m = 0.60\,\text{kg}$, $P = 1.4\,\text{W}$, $t = 10.0\,\text{h}$; $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (coffee like water)
 **Find:** the cooling of the coffee $\Delta T$ in kelvins, and an explanation of which ways of heat transfer the vacuum and the shiny surfaces prevent and through which route heat still escapes
 **Principle:** The coffee loses only as much heat as escapes from the flask, so by conservation of energy the decrease in the internal energy of the coffee is equal to the escaping energy $Pt$. The coffee only cools and its phase does not change, so use $Q = cm\Delta T$.
 **Formula:** $$\begin{aligned} Q &= cm\Delta T \\ Q &= Pt \\ cm\Delta T &= Pt \\ \Delta T &= \dfrac{Pt}{cm} \end{aligned}$$
@@ -213,17 +213,17 @@ The temperatures had to stay constant, because the formula holds only when both 
 Otherwise the panel would store or release energy, and the measured power would not equal $UA\Delta T$.
 
 ## fy3-12-L3-04
-**Given:** from the table $A_{1980} = 7.5 \cdot 10^{6}\,\text{km}^2$ and $A_{2020} = 3.9 \cdot 10^{6}\,\text{km}^2$; radiation power $I = 90\,\tfrac{\text{W}}{\text{m}^2}$, albedos $a_\text{ice} = 0.60$ and $a_\text{sea} = 0.06$, area of the Earth $A_\text{Earth} = 5.1 \cdot 10^{14}\,\text{m}^2$, energy imbalance $1.0\,\tfrac{\text{W}}{\text{m}^2}$
+**Given:** from the table $A_{1980} = 7.5 \cdot 10^{6}\,\text{km}^2$ and $A_{2020} = 3.9 \cdot 10^{6}\,\text{km}^2$; radiation intensity (power per unit area) $I = 90\,\tfrac{\text{W}}{\text{m}^2}$, albedos $a_\text{ice} = 0.60$ and $a_\text{sea} = 0.06$, area of the Earth $A_\text{Earth} = 5.1 \cdot 10^{14}\,\text{m}^2$, energy imbalance $1.0\,\tfrac{\text{W}}{\text{m}^2}$
 **Find:** the increase in absorbed power caused by the loss of ice, per area of the Earth, $\Delta P_\text{Earth}$, in the unit $\tfrac{\text{W}}{\text{m}^2}$
-**Principle:** A surface absorbs the share $1 - a$ of the incoming radiation, because the albedo $a$ is reflected. When ice is replaced by open sea, the same area absorbs a larger share of the same radiation, so the absorbed power increases. The increase is divided by the area of the Earth so that it can be compared with the energy imbalance.
+**Principle:** A surface absorbs the share $1 - a$ of the incoming radiation, because the share $a$ is reflected. When ice is replaced by open sea, the same area absorbs a larger share of the same radiation, so the absorbed power increases. The increase is divided by the area of the Earth so that it can be compared with the energy imbalance.
 **Formula:** $$\begin{aligned} \Delta A &= A_{1980} - A_{2020} \\ P_\text{ice} &= (1 - a_\text{ice})I\,\Delta A \\ P_\text{sea} &= (1 - a_\text{sea})I\,\Delta A \\ \Delta P &= P_\text{sea} - P_\text{ice} \\ &= I\,\Delta A\,(a_\text{ice} - a_\text{sea}) \\ \Delta P_\text{Earth} &= \dfrac{\Delta P}{A_\text{Earth}} \end{aligned}$$
 **Conversions:** The area is converted to square metres: $1\,\text{km}^2 = 10^{6}\,\text{m}^2$, so $\Delta A = 3.6 \cdot 10^{6}\,\text{km}^2 = 3.6 \cdot 10^{6} \cdot 10^{6}\,\text{m}^2 = 3.6 \cdot 10^{12}\,\text{m}^2$.
 **Substitution:** $\Delta A = 7.5 \cdot 10^{6}\,\text{km}^2 - 3.9 \cdot 10^{6}\,\text{km}^2 = 3.6 \cdot 10^{6}\,\text{km}^2$. $$\begin{aligned} \Delta P &= 90\,\tfrac{\text{W}}{\text{m}^2} \cdot 3.6 \cdot 10^{12}\,\text{m}^2 \\ &\cdot (0.60 - 0.06) \\ &= 1.7496 \cdot 10^{14}\,\text{W} \end{aligned}$$. $\Delta P_\text{Earth} = \dfrac{1.7496 \cdot 10^{14}\,\text{W}}{5.1 \cdot 10^{14}\,\text{m}^2} = 0.343\,\tfrac{\text{W}}{\text{m}^2}$
-**Answer:** $0.34\,\tfrac{\text{W}}{\text{m}^2}$, two significant figures, because the radiation power $90\,\tfrac{\text{W}}{\text{m}^2}$ and the difference of the albedos $0.54$ are two-figure values. It is about a third of the energy imbalance $1.0\,\tfrac{\text{W}}{\text{m}^2}$, because $0.34 / 1.0 \approx 0.3$.
+**Answer:** $0.34\,\tfrac{\text{W}}{\text{m}^2}$, two significant figures, because the intensity $90\,\tfrac{\text{W}}{\text{m}^2}$ and the difference of the albedos $0.54$ are two-figure values. It is about a third of the energy imbalance $1.0\,\tfrac{\text{W}}{\text{m}^2}$, because $0.34 / 1.0 \approx 0.3$.
 **Reasonableness:** The change in the area of ice is $$\begin{aligned} &3.6 \cdot 10^{12} / 5.1 \cdot 10^{14} \\ &\approx 0.7\,\% \end{aligned}$$ of the area of the Earth. Over it the absorbed power increases by $0.54 \cdot 90\,\tfrac{\text{W}}{\text{m}^2}$, so per unit of the whole surface area of the Earth the increase is $0.007 \cdot 90 \cdot 0.54 \approx 0.34\,\tfrac{\text{W}}{\text{m}^2}$, as calculated. If the albedos were the same, the increase would be zero, as it should be. The result is positive, because open sea absorbs more.
 **Model answer c):** The feedback is positive because it strengthens the original change: warming melts ice, so reflection decreases and the absorbed power increases, which warms things even more.
 
-The model is rough because it uses all the time the same radiation power $90\,\tfrac{\text{W}}{\text{m}^2}$ and fixed albedos.
+The model is rough because it uses all the time the same intensity $90\,\tfrac{\text{W}}{\text{m}^2}$ and fixed albedos.
 
 In reality the radiation of the Sun varies strongly with the season, the albedo of ice changes because of melt ponds, and clouds change the absorbed power.
 

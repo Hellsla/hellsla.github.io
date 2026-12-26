@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 81a24b6f88bc8bd1
+CONTENT-HASH: 395527065e03dcdc
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json:60 (fy3-3-L1-05) — the task says only "kaasu", while the solution's principle is stated for "harvan kaasun" particles — "Harvan kaasun lämpötila nousee …". Repeated from the previous report; not part of this delta.
+None.
 
 ## Checked
-- Delta review: L1-09 task text, L2-06, L2-08 and L3-04 in solutions.md, L2-08 tolerance in exercises.json and answers.py.
-- L1-09: "kerroin" for c in p = cT is right; the unit kPa/K and the three distractors still hold.
-- L2-08 recomputed: 25 kPa / 0,275 kPa/°C = 90,9 °C; a least-squares line gives 90,2 °C and interpolation 90,4 °C, both accepted.
-- L2-08 tolerance 0,05: band 86,4–95,4 °C, stated as 87–95 °C. A last-point reading of 101,5–103,5 kPa gives 94,3–87,7 °C, inside; the wrong model p ∝ θ gives 97,6 °C, outside.
-- L2-08: "paine lämpötilassa 0 °C" is right, because the vertical axis of the figure is not at 0 °C.
-- L2-06: 10,1/60,0 = 0,168 and 5,8/34,4 = 0,169, now worded as a quotient; water does not cool below room temperature: right.
-- L3-04: 37,6 − 0,6 = 37,0 °C, the expected forehead reading, as the text says.
+- Full review of the set (exercises.json, solutions.md, answers.py, figure code), read against the Finnish set; every number matches.
+- All 19 numeric answers recomputed from the task texts, among them 101,55 kPa, 47,5 kPa, 90,9 °C, 3,996, 1,74, 320,8 kPa, 127,05 °C, −126,6 °C, 145,46 °C; all inside tolerance.
+- Conditions kept in the shorter sentences: rigid closed vessel, total pressure (not gauge) proportional to T, linear model also outside the measured range (L2-03), thin gas for the mean kinetic energy.
+- Multiple choice: exactly one correct option in each, every distractor wrong and its feedback right; the added sentence on the constant c (L1-09) is right and does not give the unit.
+- Systematic and random error, and half the range as an estimate of scatter, follow the guardrails.
+- Figure extrapolation-points (code and description): five points give what L2-03 and L2-08 need without the answers.
 - Hash the same at the start and the end.

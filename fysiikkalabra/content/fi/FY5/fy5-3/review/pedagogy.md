@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 71338a3df1f75cbd
+CONTENT-HASH: b59961a28d747a85
 
 ## Blocking
 
 ## Polish
-- exit-ticket.json:1-10 — neither question tests the core idea (direction changes, tangent departure); both are rate arithmetic — replace q1 with e.g. "Karuselli pyörii tasaisesti. Miksi lapsen nopeus muuttuu, vaikka vauhti on vakio, ja mihin suuntaan irronnut hattu lähtee?"
-- lesson.md:44 (Kaava, first paragraph) — the title says *jaksonaika*, the text only *kierrosaika* — "kierrosaika eli jaksonaika $T$".
-- inquiry.json koe-1 intro — one block of over 100 words before the buttons — cut the list of table columns (the table shows them).
-- inquiry.json koe-1 intro — "radan ylä- ja vasemmassa reunassa" — "radan yläreunassa ja vasemmassa reunassa".
+- content/fi/FY5/fy5-3/inquiry.json:20,94 — The hook already says the rim is faster, so Ennuste 2's option "Yhtä suuri" is ruled out before the student chooses. — Reword the question to what is felt and drop "reunalla liikutaan lujempaa": "miksi reunalla tuuli käy kasvoihin ja kaiteesta on pidettävä lujemmin kiinni, ja mihin suuntaan otteensa menettänyt lähtee?"
+- assets/sims/fy5/fy5-3/sim.js:196 (with inquiry.json koe-1 intro) — When the puck stops at the boards, the Δv panel goes blank, so "katkeamisen jälkeen Δv = 0" shows only during the short flight; no experiment sends the student to the panel. — Keep v1 = v2 and Δv = 0 drawn in the stopped state, and add to the koe-1 intro: "Katso samalla paneelia Nopeuden muutos ennen ja jälkeen katkeamisen."
+- lang/fi.json sims.fy5-3.nopeus — The animation control is labelled "Nopeus" in a lesson about velocity. — "Animaation tahti" (and the same name in howto).
+- content/fi/FY5/fy5-3/exit-ticket.json:3-7 — Both questions are about f, T and v ∝ r; neither tests the core idea that velocity changes direction or that the object leaves along the tangent. — Replace the first: "Kappale kiertää ympyrää tasaisella vauhdilla. Miksi sen nopeus silti muuttuu?"
+- content/fi/FY5/fy5-3/inquiry.json:113 — Clumsy Finnish in howto. — "... jättää kuvaan kiekon paikat ja nopeudet viimeisen kierroksen ajalta kahdentoista yhtä pitkän aikavälin välein." and "piirtää nopeuden $\overline{v}_1$, joka kiekolla oli kahdestoistaosakierrosta aiemmin, ja ..."
 
 ## Checked
-- Read: the whole packet (lines 1-789); captures contact-1, -2, -3, sim-1280, theory-1280-1, lab-1280. Exercises not judged.
-- Predictions precede evidence; distractor figures show four distinct paths; option feedback repairs each misconception.
-- Koe 1 and 2 separate the alternatives; T locked while r varies. Both are model results (Newton 1, v = 2πr/T built in), labelled as model values.
-- Koe 2 and the conclusion sit under the shared "Lisää tutkittavaa" box although not optional (template behaviour, not a lesson fault).
-- Theory figures sit beside their paragraphs and are legible; velocity blue and labelled.
-- Worked example: seven stages, symbolic first, followable.
-- Simulation at 1280 and 390 px: controls and readout understandable, explanations behind closed boxes.
-- Opening question is answered in Kaava and release sections.
+- Path runs from phenomenon through predictions, experiments and theory to application; both opening questions are answered; no a_n or angular quantities.
+- Both predictions come before the evidence and can be refuted; the option figures have correct geometry and each wrong option has its own repair.
+- Release direction follows from the model's built-in assumption; the text calls the values model values.
+- Sim run at 1280 px: release works, α = 90,0°, speed unchanged; 390 px capture readable.
+- Lesson figures viewed at 390 px: legible, beside their paragraphs.
+- Worked example is staged and does not recur in the checks; transfer hints and mistake values are consistent.
+- Workload fits one lesson (optional items marked).

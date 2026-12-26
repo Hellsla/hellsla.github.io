@@ -100,7 +100,7 @@ a 0
 ```
 **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = N - G_1 - F_2 = 0$ ja $F_2 = G_2$, joten $F = N = G_1 + G_2$
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
-**Sijoitus:** $F = 8{,}0\,\text{N} + 5{,}0\,\text{N} = 13\,\text{N}$
+**Sijoitus:** $F = 8{,}0\,\text{N} + 5{,}0\,\text{N} = 13{,}0\,\text{N}$
 **Vastaus:** $13{,}0\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kolme merkitsevää numeroa.
 **Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää. Pöytään kohdistuu sen painon suuruinen voima alemman kirjan kautta voimaparien ketjuna.
 

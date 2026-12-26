@@ -216,9 +216,11 @@ A graph needs axes with the quantity and its unit written at the end, such as $s
 </svg>
 
 ### Fit a line, do not join the points
-In real data sets the data points do not usually lie exactly on one straight line, because of measurement uncertainty, especially random error (chapter *Measuring and the reliability of a measurement*). So you do not join the points into a broken line, since that line would follow the errors too. Instead you fit one straight line that runs through the middle of the set of points.
+In real data sets the data points do not usually lie exactly on one straight line, because of measurement uncertainty, especially random error (chapter *Measuring and the reliability of a measurement*). So when you fit a physical model to the points, you do not join them into a broken line, since that line would follow the errors too. Instead you fit one straight line that runs through the middle of the set of points.
 
-A good fit is close to all the points and does not lean towards any single point. There are roughly as many points on each side of the line, and the deviations above and below roughly cancel each other. The line does not have to pass through any point. If one point is clearly further from the line than the others, it is worth finding out why, and you do not drop the point automatically.
+When you only show observations, the points can still be joined, for example when temperature changes from one hour to the next. Then you can estimate a value between points piece by piece, but the broken line is not a model and does not say why the quantity changes.
+
+A good fit is close to all the points and does not lean towards any single point. The number of points on each side of the line is not enough: the size of the deviations matters too. The program chooses the line so that the sum of the squares of the vertical deviations of the points is as small as possible (the method of least squares), so a large deviation weighs much more than a small one. The line does not have to pass through any point. If one point is clearly further from the line than the others, it is worth finding out why, and you do not drop the point automatically.
 
 ```pysahdy
 Five of six data points lie close to a line, but one is clearly further away. Do you remove it from the fit straight away?
@@ -431,15 +433,15 @@ t &= \frac{T - b}{k} \\
 **Reasonableness.** The constant term $20\,{}^\circ\text{C}$ is the temperature of the water at the start of heating according to the model, and it is about room temperature. The slope $8.0\,\tfrac{{}^\circ\text{C}}{\text{min}}$ tells you how fast the water warms up. In the table, $40\,{}^\circ\text{C}$ is passed between the third and fourth measurements, since $T$ is $36.5\,{}^\circ\text{C}$ at two minutes and $43.8\,{}^\circ\text{C}$ at three minutes, so $2.5\,\text{min}$ is in the right interval. The points deviate from the line by at most about one degree.
 
 ## Common misconception
-Many students join the data points with a line, or force the line to pass through one of the data points, even though that point, too, has measurement uncertainty. The line is fitted to the whole set of points; it may pass through some point, but it does not have to.
+Many students join the data points with a line when a model should be fitted, or force the line to pass through one of the data points, even though that point, too, has measurement uncertainty. The line is fitted to the whole set of points; it may pass through some point, but it does not have to.
 
 Another mistake is to calculate the slope from two data points. Then the error in each point affects the result, and if the points are also close together, the result is uncertain. Read the points from the fitted line and far apart.
 
 A third mistake is to assume that the line always passes through the origin. If the constant term is not zero, the quantities are not directly proportional, and $b$ tells you what $y$ is when $x$ is zero.
 
 ## Summary
-- The axes of a graph show the quantities with their units and an evenly spaced scale. The data points are not joined to each other.
-- A straight line is fitted to the data points so that it runs through the middle of the set: there are roughly as many points on each side of it.
+- The axes of a graph show the quantities with their units and an evenly spaced scale. When a model is fitted, the data points are not joined to each other.
+- A straight line is fitted to the data points so that it runs through the middle of the set: the deviations above and below it balance each other, and large deviations are not ignored.
 - The equation of the linear model is $y = kx + b$. The slope is $k = \tfrac{\Delta y}{\Delta x}$, and it is calculated from two points on the line that are far apart.
 - The constant term $b$ is the point where the line crosses the vertical axis. If $b = 0$, the quantities are directly proportional.
 - If the points curve systematically, the linear model does not fit.

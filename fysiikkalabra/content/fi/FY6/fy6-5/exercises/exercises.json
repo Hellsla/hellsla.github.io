@@ -243,7 +243,7 @@
     {
       "id": "fy6-5-L2-07",
       "level": 2,
-      "text": "Esimerkkitehtävä: sarjassa ovat jännitelähde $9{,}0\\,\\text{V}$ sekä vastukset $R_1 = 100\\,\\Omega$ ja $R_2 = 200\\,\\Omega$. Lähteen plusnapa on kytketty vastukseen $R_1$.\n\nOppilas valitsee nollakohdaksi lähteen plusnavan ja kirjoittaa: ”Virta on $I = 9{,}0\\,\\text{V} : 300\\,\\Omega = 0{,}030\\,\\text{A}$, joten vastusten välisen johtimen potentiaali on $V = R_1 I$, eli kolme volttia.”\n\na) Etsi oppilaan päättelystä virhe.\n\nb) Laske vastusten välisen johtimen potentiaali oikein etumerkkeineen.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Esimerkkitehtävä: sarjassa ovat jännitelähde $9{,}0\\,\\text{V}$ sekä vastukset $R_1 = 100\\,\\Omega$ ja $R_2 = 200\\,\\Omega$. Lähteen plusnapa on kytketty vastukseen $R_1$.\n\nOpiskelija valitsee nollakohdaksi lähteen plusnavan ja kirjoittaa: ”Virta on $I = 9{,}0\\,\\text{V} : 300\\,\\Omega = 0{,}030\\,\\text{A}$, joten vastusten välisen johtimen potentiaali on $V = R_1 I$, eli kolme volttia.”\n\na) Etsi opiskelijan päättelystä virhe.\n\nb) Laske vastusten välisen johtimen potentiaali oikein etumerkkeineen.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "error"
       ],

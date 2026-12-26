@@ -235,7 +235,7 @@ Vaunu pysähtyisi vasta lähtökorkeudella $20\,\text{m}$.
 
 **Arvio päässä.** Kun $g \approx 10\,\text{m/s}^2$, nopeus on $v \approx \sqrt{100} = 10\,\text{m/s}$. Suuruusluokka on noin $10^{1}\,\text{m/s}$.
 
-**Tarkempi lasku.** $$\begin{aligned} &v \\ &= \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 5{,}0\,\text{m}} \\ &= \sqrt{98{,}1\,\text{m}^2/\text{s}^2} \\ &\approx 9{,}9\,\text{m/s} \end{aligned}$$. Kerroin $9{,}9$ on yli $3$, joten suuruusluokka on $10^{1}\,\text{m/s}$.
+**Tarkempi lasku.** $$\begin{aligned} &v \\ &= \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 5{,}0\,\text{m}} \\ &= \sqrt{98{,}1\,\text{m}^2/\text{s}^2} \\ &\approx 9{,}9\,\text{m/s} \end{aligned}$$. Kerroin $9{,}9$ on yli $3$, joten suuruusluokka on $10^{1}\,\text{m/s}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{1}\,\text{m/s}$.
 
@@ -256,7 +256,7 @@ Vaunu pysähtyisi vasta lähtökorkeudella $20\,\text{m}$.
 **Annettu:** kuvasta luetut energiat: alussa $E_{\text{k}0} = 0$ ja $E_{\text{p}0} = 40\,\text{J}$, lopussa $E_\text{k} = 25\,\text{J}$ ja $E_\text{p} = 0$; matka $s = 6{,}0\,\text{m}$
 **Kysytty:** kitkavoiman suuruus $F_\mu$ yksikössä $\text{N}$
 **Periaate:** Tukivoima on kohtisuorassa liikettä vastaan eikä tee työtä. Siksi muu voima on kitka. Energiaperiaate on $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. Kitka osoittaa liikettä vastaan. Siksi sen työ on negatiivinen, $W = -F_\mu s$.
-**Kuvaajan lukeminen:** Vihreä palkki ulottuu asteikon $40\,\text{J}$:n viivalle. Sininen palkki ulottuu $25\,\text{J}$:n viivalle. Alussa liike-energiaa ei ole, ja lopussa potentiaalienergiaa ei ole. Kumpikin on siis nolla.
+**Kuvaajan lukeminen:** Vihreä palkki ulottuu asteikon $40\,\text{J}$:n viivalle. Oranssi palkki ulottuu $25\,\text{J}$:n viivalle. Alussa liike-energiaa ei ole, ja lopussa potentiaalienergiaa ei ole. Kumpikin on siis nolla.
 **Kaava:** Energiaperiaate: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. Siis $W$ on sama kuin $(E_\text{p} + E_\text{k}) - (E_{\text{p}0} + E_{\text{k}0})$. Kitka vastustaa liikettä, joten $W = -F_\mu s$. Siis $-F_\mu s$ on sama kuin $(E_\text{p} + E_\text{k}) - (E_{\text{p}0} + E_{\text{k}0})$. Siis $F_\mu = \dfrac{(E_{\text{p}0} + E_{\text{k}0}) - (E_\text{p} + E_\text{k})}{s}$
 **Muunnokset:** $1\,\text{J} = 1\,\text{N}\cdot\text{m}$. Jouleista ja metreistä tulee suoraan newtoneja.
 **Sijoitus:** $W = 25\,\text{J} - 40\,\text{J} = -15\,\text{J}$, ja $F_\mu = \dfrac{15\,\text{J}}{6{,}0\,\text{m}} = 2{,}5\,\text{N}$

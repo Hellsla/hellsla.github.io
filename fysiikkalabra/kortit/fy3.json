@@ -139,8 +139,8 @@
    "aihe": "fy3-lampolaajeneminen-ja-lammon-siirtyminen",
    "kasite": "Pituuden lämpölaajeneminen",
    "maaritelma": "Kappaleen pituuden muutos riippuu alkuperäisestä pituudesta, lämpötilan muutoksesta ja materiaalista.",
-   "kaava": "\\Delta L = \\alpha L_0 \\Delta T",
-   "kaava_puhe": "delta L on alfa kertaa L nolla kertaa delta T"
+   "kaava": "\\Delta l = \\alpha l_0 \\Delta T",
+   "kaava_puhe": "delta l on alfa kertaa l nolla kertaa delta T"
   },
   {
    "id": "fy3-tilavuuden-lampolaajeneminen",
@@ -187,7 +187,7 @@
   {
    "id": "fy3-lammonjohde",
    "moduuli": "FY3",
-   "luku": "fy3-8",
+   "luku": "fy3-12",
    "aihe": "fy3-lampolaajeneminen-ja-lammon-siirtyminen",
    "kasite": "Lämmönjohde",
    "maaritelma": "Aine, jossa energia siirtyy johtumalla tehokkaasti."
@@ -335,24 +335,24 @@
    "moduuli": "FY3",
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
-   "kasite": "Isokoorinen muutos",
-   "maaritelma": "Tilavuus pysyy vakiona, joten paine on suoraan verrannollinen absoluuttiseen lämpötilaan."
+   "kasite": "Isokoorinen tilanmuutos",
+   "maaritelma": "Suljetun, harvan kaasumäärän tilavuus pysyy vakiona, joten paine on suoraan verrannollinen absoluuttiseen lämpötilaan."
   },
   {
    "id": "fy3-isobaarinen-muutos",
    "moduuli": "FY3",
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
-   "kasite": "Isobaarinen muutos",
-   "maaritelma": "Paine pysyy vakiona, joten tilavuus on suoraan verrannollinen absoluuttiseen lämpötilaan."
+   "kasite": "Isobaarinen tilanmuutos",
+   "maaritelma": "Suljetun, harvan kaasumäärän paine pysyy vakiona, joten tilavuus on suoraan verrannollinen absoluuttiseen lämpötilaan."
   },
   {
    "id": "fy3-isoterminen-muutos",
    "moduuli": "FY3",
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
-   "kasite": "Isoterminen muutos",
-   "maaritelma": "Lämpötila pysyy vakiona, joten paine ja tilavuus ovat kääntäen verrannolliset.",
+   "kasite": "Isoterminen tilanmuutos",
+   "maaritelma": "Suljetun, harvan kaasumäärän lämpötila pysyy vakiona, joten paine ja tilavuus ovat kääntäen verrannolliset.",
    "kaava": "pV = \\text{vakio}",
    "kaava_puhe": "p kertaa V on vakio"
   },
@@ -362,7 +362,7 @@
    "luku": "fy3-9",
    "aihe": "fy3-kaasun-tila",
    "kasite": "Boylen laki",
-   "maaritelma": "Vakiolämpötilassa kaasun paine kasvaa tilavuuden pienentyessä.",
+   "maaritelma": "Kun suljetun, harvan kaasumäärän lämpötila pysyy vakiona, paine ja tilavuus ovat kääntäen verrannolliset.",
    "kaava": "p_1 V_1 = p_2 V_2",
    "kaava_puhe": "p yksi kertaa V yksi on p kaksi kertaa V kaksi"
   },
@@ -398,7 +398,7 @@
    "luku": "fy3-6",
    "aihe": "fy3-lampeneminen-ja-jaahtyminen",
    "kasite": "Lämpömäärä",
-   "maaritelma": "Lämpötilan muutoksessa siirtyvä energia voidaan laskea massan ja ominaislämpökapasiteetin avulla.",
+   "maaritelma": "Lämpönä siirtyvän energian määrä. Kun olomuoto ei muutu, $Q = cm\\Delta T$.",
    "kaava": "Q = cm\\Delta T",
    "kaava_puhe": "Q on c kertaa m kertaa delta T"
   },
@@ -606,7 +606,7 @@
    "luku": "fy3-7",
    "aihe": "fy3-faasikaavio-ja-kosteus",
    "kasite": "Kiehumispiste",
-   "maaritelma": "Lämpötila riippuu ympäristön paineesta ja nousee paineen kasvaessa."
+   "maaritelma": "Lämpötila, jossa neste kiehuu. Se riippuu nesteen pinnalla vaikuttavasta paineesta ja nousee paineen kasvaessa."
   },
   {
    "id": "fy3-mekaaninen-tyo",
@@ -658,9 +658,9 @@
    "luku": null,
    "aihe": "fy3-tyo-ja-sisaenergia",
    "kasite": "Tilavuustyö",
-   "maaritelma": "Vakiopaineessa kaasun tekemän työn suuruus riippuu paineesta ja tilavuuden muutoksesta. Pääsäännössä $\\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten laajenevalle kaasulle $\\Delta U = Q - p\\Delta V$.",
-   "kaava": "W = p\\Delta V",
-   "kaava_puhe": "W on p kertaa delta V"
+   "maaritelma": "Vakiopaineessa kaasun tekemän työn $W_\\text{k}$ suuruus riippuu paineesta ja tilavuuden muutoksesta. Pääsäännössä $\\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, $W = -W_\\text{k}$, joten laajenevalle kaasulle $\\Delta U = Q - p\\Delta V$.",
+   "kaava": "W_\\text{k} = p\\Delta V",
+   "kaava_puhe": "W k on p kertaa delta V"
   },
   {
    "id": "fy3-adiabaattinen-muutos",
@@ -692,14 +692,14 @@
    "luku": "fy3-11",
    "aihe": "fy3-lampovoimakoneet",
    "kasite": "Lämpövoimakone",
-   "maaritelma": "Muuntaa osan kuumasta systeemistä saadusta energiasta mekaaniseksi työksi."
+   "maaritelma": "Muuntaa osan kuumasta lähteestä saadusta energiasta mekaaniseksi työksi."
   },
   {
    "id": "fy3-kuumalahde",
    "moduuli": "FY3",
    "luku": "fy3-11",
    "aihe": "fy3-lampovoimakoneet",
-   "kasite": "Kuumalähde",
+   "kasite": "Kuuma lähde",
    "maaritelma": "Korkeamman lämpötilan systeemi, josta kone vastaanottaa energiaa lämpönä."
   },
   {
@@ -707,7 +707,7 @@
    "moduuli": "FY3",
    "luku": "fy3-11",
    "aihe": "fy3-lampovoimakoneet",
-   "kasite": "Kylmälähde",
+   "kasite": "Kylmä lähde",
    "maaritelma": "Matalamman lämpötilan systeemi, johon kone luovuttaa osan vastaanottamastaan energiasta."
   },
   {
@@ -724,7 +724,7 @@
    "luku": "fy3-11",
    "aihe": "fy3-lampovoimakoneet",
    "kasite": "Hyötysuhde",
-   "maaritelma": "Kertoo, kuinka suuri osa vastaanotetusta energiasta saadaan hyödylliseksi työksi."
+   "maaritelma": "Kertoo, kuinka suuri osa koneeseen tai laitteeseen tuodusta energiasta saadaan hyödyksi."
   },
   {
    "id": "fy3-kiertoprosessi",

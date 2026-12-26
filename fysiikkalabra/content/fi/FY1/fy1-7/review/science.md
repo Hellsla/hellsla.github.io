@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 574a953bb4b4a9a3
+CONTENT-HASH: caf8f392b2168b7a
 
 ## Blocking
 None
@@ -8,4 +8,4 @@ None
 None
 
 ## Checked
-- batch delta review: the added largest/smallest-value rule is a right estimate for a result that depends on an uncertain value (e.g. the largest density comes from the smallest volume). It claims no guaranteed limits and agrees with the next paragraph's worst case, $0{,}5\,\text{ml} + 0{,}5\,\text{ml} = 1{,}0\,\text{ml}$.
+batch delta review: 500 kg/m³ · (0,200 m)³ = 4,00 kg, reported as 4,0 kg with two figures; the reason (typical density, 0,50 g/cm³ in the lesson's table) is right and follows the trailing-zero rule. Answer 4,0, tolerance, hints and listed mistakes (100 and 4 000 000) still agree.

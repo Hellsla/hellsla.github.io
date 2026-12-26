@@ -1,7 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 11340ebbda04904b
+CONTENT-HASH: c18a9c5524a09a67
+
+Delta over the previous PASS (11340ebbda04904b): intro says central topics; k6 states a point-like source and negligible air attenuation; precision edits in solutions (per second, polarisation, half-life, wave function, small source); darker grey figure label.
 
 ## Blocking
+None.
 
 ## Polish
 - tasks.json:306 (fy8-k2 d), :98 (fy8-k1 e) — both statements give $eU_\text{k} \approx hf$, the model that fy8-k2 b asks the student to use. — k2 d: "vaikka yksinkertainen malli ennustaa suoran origon kautta".
@@ -11,8 +14,7 @@ CONTENT-HASH: 11340ebbda04904b
 - tasks.json:690 (fy8-k5 b) — the self-marking sentence now includes "ellei fotoni ionisoi atomia", which a correct answer about visible light need not mention. — "... täsmälleen kahden tason erotus (ionisoivaa fotonia ei tarvitse mainita)".
 
 ## Checked
-- Read the whole packet (2004 lines): all tasks, rubrics, solutions, answers.py, figure source.
-- Levels, choice structure, point sums and workload (120 min) fit; Osa 3 tasks differ in kind.
-- MC distractors are real student errors; solutions are complete and staged.
-- The new ionisation condition in k5 b and its solution is consistent and discloses nothing.
-- Judged from the packet alone; no page captures opened.
+- Read the diff for this language; k6 parts b-e and their rubrics read in the fi set.
+- The point-source assumption is a given that part d needs (the inverse-square step); it does not answer the graph, model choice or the assumptions tick of part e (narrow beam, one energy, extrapolation).
+- The solution edits are correct in level, consistent with their tasks and disclose nothing before the student answers.
+- Rest not rejudged; polish carried over. Captures not reopened (label colour only).

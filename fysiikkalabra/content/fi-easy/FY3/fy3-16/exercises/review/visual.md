@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 33035b7fc754a447
+CONTENT-HASH: 8359e02d9086876f
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Delta: the reworded opening in 4 solution Principle paragraph(s).
-- Own element captures from the current preview page: each changed paragraph at 390 px, and its surrounding block at 1280 px.
-- Natural wording, terms and maths render correctly; no clipping.
-- Hash run at start and end, unchanged.
+- Delta at 390 px: L2-07, L3-01, L3-04; at 1280 px: L2-07, L3-04. fy3-7 figure change is description wording only.
+- Captures current for this hash (stamp); own element captures from preview/fi-easy with solutions open.
+- Changed text, maths and surrounding layout: no clipping or overflow seen. Hash run at start and end, unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

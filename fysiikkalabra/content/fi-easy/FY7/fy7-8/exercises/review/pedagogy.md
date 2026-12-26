@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b03f2097b3df50df
+CONTENT-HASH: be5f2b875cff92d3
 
 ## Blocking
 (none)
@@ -8,7 +8,8 @@ CONTENT-HASH: b03f2097b3df50df
 (none)
 
 ## Checked
-- Delta: loss graph rendered; it passes (200 kV; 2,0 %) and 100 kV gives 8 %, matching the solution and description.
-- R = 4,0 Ω follows step by step; no value given away in the figure.
-- Transformer task: the added row instruction matches the solution (54 kW).
+- Delta (solutions only): precision explanations now point to the quantity that sets the figures.
+- More precise intermediate values (330,6 MW; 2,031) keep the chains followable.
+- "noin sadan kilometrin voimajohdolle" fits a few ohms at 0,040 ohm per km.
+- Sauna-heater comparison sentence reads correctly.
 - Language checked: fi-easy. Hash unchanged at start and end.

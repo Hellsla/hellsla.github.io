@@ -32,7 +32,7 @@
     {
       "id": "fy7-4-L1-04",
       "level": 1,
-      "text": "Voimalinjan kahden pylvään välinen $100\\,\\text{m}$:n johdinosa on vaakasuora ja kulkee kompassin osoittamaan pohjois–eteläsuuntaan. Johtimessa kulkee $200\\,\\text{A}$:n virta.\n\nMaan magneettikentän magneettivuon tiheys on Etelä-Suomessa noin $53\\,\\mu\\text{T}$. Kenttä osoittaa magneettiseen pohjoiseen ja alaspäin $74^\\circ$:n kulmassa vaakatasoon nähden (WMM2025-malli, NOAA/BGS). Johtimen ja kentän välinen kulma on siis $74^\\circ$.\n\nKuinka suuri voima Maan magneettikenttä kohdistaa johdinosaan?",
+      "text": "Voimalinjan kahden pylvään välinen $100\\,\\text{m}$:n johdinosa on vaakasuora ja kulkee kompassin osoittamaan pohjois–etelä-suuntaan. Johtimessa kulkee $200\\,\\text{A}$:n virta.\n\nMaan magneettikentän magneettivuon tiheys on Etelä-Suomessa noin $53\\,\\mu\\text{T}$. Kenttä osoittaa magneettiseen pohjoiseen ja alaspäin $74^\\circ$:n kulmassa vaakatasoon nähden (WMM2025-malli, NOAA/BGS). Johtimen ja kentän välinen kulma on siis $74^\\circ$.\n\nKuinka suuri voima Maan magneettikenttä kohdistaa johdinosaan?",
       "answer": 1.0,
       "unit": "N",
       "tolerance": 0.02,
@@ -348,7 +348,7 @@
     {
       "id": "fy7-4-L3-03",
       "level": 3,
-      "text": "Ohut alumiinilanka on vaakasuorassa kompassin mukaan itä–länsisuunnassa. Langan pituus on $1{,}0\\,\\text{m}$ ja massa $2{,}7\\,\\text{g}$.\n\nMaan magneettikentän magneettivuon tiheys on Etelä-Suomessa noin $53\\,\\mu\\text{T}$. Kenttä osoittaa magneettiseen pohjoiseen ja alaspäin $74^\\circ$:n kulmassa vaakatasoon nähden (WMM2025-malli, NOAA/BGS).\n\nKuinka suuri virta langassa pitäisi kulkea, jotta Maan magneettikenttä kannattelisi langan painon? Anna vastaus kiloampeereina.",
+      "text": "Ohut alumiinilanka on vaakasuorassa kompassin mukaan itä–länsi-suunnassa. Langan pituus on $1{,}0\\,\\text{m}$ ja massa $2{,}7\\,\\text{g}$.\n\nMaan magneettikentän magneettivuon tiheys on Etelä-Suomessa noin $53\\,\\mu\\text{T}$. Kenttä osoittaa magneettiseen pohjoiseen ja alaspäin $74^\\circ$:n kulmassa vaakatasoon nähden (WMM2025-malli, NOAA/BGS).\n\nKuinka suuri virta langassa pitäisi kulkea, jotta Maan magneettikenttä kannattelisi langan painon? Anna vastaus kiloampeereina.",
       "answer": 1.8,
       "unit": "kA",
       "tolerance": 0.02,

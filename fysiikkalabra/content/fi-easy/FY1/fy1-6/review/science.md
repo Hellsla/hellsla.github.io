@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 36b4a17e376c88f2
+CONTENT-HASH: 228c438076ec70b8
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- lesson.md:188: "Raskas kappale ei putoa nopeammin kuin kevyt" gets its condition only in the next sentence.
-- lesson.md:71: the steady growth of speed follows from the constant acceleration, not from the start from rest.
-- inquiry.json:321: the task does not say that air resistance is negligible for the steel ball.
-- lesson.md:5: the hero picture (and its aria-label) still shows the hammer and the feather at the same height, so it still gives the result before the predictions.
+- inquiry.json, "johtopaatos" model answer — carried over from the previous report: its last lines name only the numbers of experiments 1 and 2 as model values, while the prompt asks about all the numbers; say "experiments 1–3" there.
 
 ## Checked
-- This is a delta review, not a new full review. It judges only the diff since version 06e3a1dc5d32d86c (PASS), which rests on the full audit in audit-science.md. No page was built and no captures were viewed.
-- lesson.md:3, opening question: no false presupposition; the lesson answers both parts (equal acceleration without air resistance, line 43; air resistance on the feather, lines 55 and 60).
-- inquiry.json:18, hook: the Apollo 15 facts kept are right (1971, Scott, hammer, falcon feather, released together). The home result is right for a fall in air. The hook question is unchanged and is now open.
-- What relied on the removed sentence still holds: the feedback at inquiry.json:231 names the Moon drop as evidence, and the prompt at line 376 and the model answer at line 552 state the equal fall themselves.
-- The recap task after the hook still agrees: 1.4 m : 1.3 s = 1.1 m/s, and a fall of 1.4 m at 1.62 m/s² takes 1.31 s.
-- Everything else, and the other polish items, stands as in the previous report.
+- git diff from the version last passed (commit 9f879606ef): of the lesson files, tests, pictures and simulation, only one line of assets/sims/fy1/fy1-6/sim.js changed, the text fill inside lab().
+- That line draws a canvas text whose colour is ball A's orange in a darker orange (179, 84, 0). Only the letter "A" above ball A is drawn with that colour; every other caption keeps its colour.
+- Read in sim.js: the model (v = g t; quadratic drag with its tanh and ln cosh solution), the constants, simState, the adapter, the scales, and the colours of ball A, its trail, curve and legend are untouched. The caption is still orange, so it still identifies ball A and cannot be taken for the blue velocity arrows.
+- Not recomputed this time: the answers, experiments, figures and texts are unchanged, so the findings of the previous PASS report carry over.
+- Hash the same at the start and the end.

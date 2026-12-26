@@ -274,7 +274,7 @@
             "feedback": "Tarkista laskutoimitus ja yksiköt. Jousivakio on voima jaettuna venymällä metreinä: $k = \\tfrac{8{,}0\\,\\text{N}}{0{,}10\\,\\text{m}}$. Se ei ole $8{,}0\\,\\text{N}\\cdot 0{,}10\\,\\text{m}$ eikä $\\tfrac{8{,}0\\,\\text{N}}{10\\,\\text{cm}}$."
           }
         ],
-        "solution": "**Annettu:** jousen C lukemat simulaatiosta: venymä $x = 0{,}10\\,\\text{m}$ ja jousta venyttävä voima $F_\\text{v} = 8{,}0\\,\\text{N}$ (mallin arvot)\n\n**Kysytty:** jousen C jousivakio $k$ yksikössä $\\text{N/m}$\n\n**Periaate:** Kärry on levossa, joten jousta venyttävä voima on yhtä suuri kuin jousen voiman suuruus, ja se on suoraan verrannollinen venymään. Verrannollisuuskerroin on jousivakio.\n\n**Kaava:** $F_\\text{v} = kx$, joten $k = \\dfrac{F_\\text{v}}{x}$\n\n**Muunnokset:** Venymä on jo metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = \\dfrac{8{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 80\\,\\text{N/m}$\n\n**Vastaus:** $80\\,\\text{N/m}$, kaksi merkitsevää numeroa kuten lukemassa $8{,}0\\,\\text{N}$.\n\n**Järkevyys:** Jousi C antoi samalla venymällä suurimman voiman, joten sen jousivakion pitää olla suurin: jousilla A ja B lukemista saadaan $\\tfrac{2{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 20\\,\\text{N/m}$ ja $\\tfrac{5{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 50\\,\\text{N/m}$. Jousen C pisteet asettuvat kuvaajassa jyrkimmälle suoralle."
+        "solution": "**Annettu:** jousen C lukemat simulaatiosta: venymä $x = 0{,}10\\,\\text{m}$ ja jousta venyttävä voima $F_\\text{v} = 8{,}0\\,\\text{N}$ (mallin arvot)\n\n**Kysytty:** jousen C jousivakio $k$ yksikössä $\\text{N/m}$\n\n**Periaate:** Kärry on levossa, joten jousta venyttävä voima on yhtä suuri kuin jousen voiman suuruus, ja se on suoraan verrannollinen venymään. Verrannollisuuskerroin on jousivakio.\n\n**Kaava:** $F_\\text{v} = kx$, joten $k = \\dfrac{F_\\text{v}}{x}$\n\n**Muunnokset:** Venymä on jo metreinä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = \\dfrac{8{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 80\\,\\text{N/m}$\n\n**Vastaus:** $80\\,\\text{N/m}$, kaksi merkitsevää numeroa kuten lukemassa $8{,}0\\,\\text{N}$.\n\n**Järkevyys:** Jousi C antoi samalla venymällä suurimman voiman, joten sen jousivakion pitää olla suurin: jousilla A ja B lukemista saadaan $\\tfrac{2{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 20\\,\\text{N/m}$ ja $\\tfrac{5{,}0\\,\\text{N}}{0{,}10\\,\\text{m}} = 50\\,\\text{N/m}$. Jousen C piste on kuvaajassa korkeimmalla. Siksi origosta siihen piirretty suora on jyrkin."
       }
     },
     {
@@ -286,7 +286,7 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla kolme asiaa. Mihin suuntaan jousen voima osoittaa, kun jousta venytetään ja kun sitä puristetaan? Miten voiman suuruus riippuu poikkeamasta? Miten jousen potentiaalienergia muuttuu, kun venymä kaksinkertaistuu?",
+      "prompt": "Selitä simulaation lukemien avulla kolme asiaa. Mihin suuntaan jousen voima osoittaa, kun jousta venytetään ja kun sitä puristetaan? Miten voiman suuruus riippuu poikkeamasta? Miten jousen potentiaalienergia muuttuu, kun venymä kaksinkertaistuu?",
       "criteria": [
         "Vastaus kertoo, että jousen voima osoittaa sekä venytettynä että puristettuna kohti tasapainoasemaa, ja käyttää taulukon etumerkkejä perusteluna.",
         "Vastaus kertoo, että kaksinkertainen poikkeama antaa kaksinkertaisen voiman, ja nimeää taulukosta lukuparin, joka sen osoittaa.",
@@ -309,7 +309,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin ja teoriaan. Palaa myös alun flipperiin. Mihin suuntaan jousi työntää mäntää? Kuinka paljon enemmän energiaa jouseen varastoituu, kun puristusmatka kaksinkertaistuu?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Palaa myös alun flipperiin. Mihin suuntaan jousi työntää mäntää? Kuinka paljon enemmän energiaa jouseen varastoituu, kun puristusmatka kaksinkertaistuu?",
       "predictions": [
         "pred-1",
         "pred-2",
@@ -470,7 +470,7 @@
           "feedback": "Voima ei pysy samana: sen suuruus on suoraan verrannollinen poikkeamaan, ja suunta vaihtuu, kun kappale siirtyy tasapainoaseman toiselle puolelle."
         }
       ],
-      "solution": "**Annettu:** $F_1 = -6{,}0\\,\\text{N}$ kohdassa $x_1 = 0{,}12\\,\\text{m}$; uusi paikka $x_2 = -0{,}20\\,\\text{m}$; vaakasuora jousi, origo tasapainoasemassa eli lepopituuden kohdassa\n\n**Kysytty:** jousen voima $F_2$ etumerkkeineen yksikössä $\\text{N}$\n\n**Periaate:** Jousen voima on harmoninen: $F = -kx$, ja jousivakio on sama kummassakin kohdassa. Jousivakio saadaan ensimmäisestä tilanteesta. Etumerkki kertoo suunnan.\n\n**Kaava:** $F_1 = -kx_1$, joten $k = -\\dfrac{F_1}{x_1}$, ja $F_2 = -kx_2$\n\n**Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = -\\dfrac{-6{,}0\\,\\text{N}}{0{,}12\\,\\text{m}} = 50\\,\\text{N/m}$ ja $F_2 = -50\\,\\tfrac{\\text{N}}{\\text{m}}\\cdot(-0{,}20\\,\\text{m}) = 10\\,\\text{N}$\n\n**Vastaus:** $F_2 = +10\\,\\text{N}$ eli $10\\,\\text{N}$ $x$-akselin positiiviseen suuntaan, kaksi merkitsevää numeroa kuten lähtötiedoissa.\n\n**Järkevyys:** Kappale on tasapainoaseman negatiivisella puolella, joten voiman on osoitettava positiiviseen suuntaan, kohti tasapainoasemaa. Poikkeama on $\\tfrac{0{,}20}{0{,}12} \\approx 1{,}7$-kertainen, ja voiman suuruus samoin: $1{,}7 \\cdot 6{,}0\\,\\text{N} = 10\\,\\text{N}$."
+      "solution": "**Annettu:** $F_1 = -6{,}0\\,\\text{N}$ kohdassa $x_1 = 0{,}12\\,\\text{m}$; uusi paikka $x_2 = -0{,}20\\,\\text{m}$; vaakasuora jousi, origo tasapainoasemassa eli lepopituuden kohdassa\n\n**Kysytty:** jousen voima $F_2$ etumerkkeineen yksikössä $\\text{N}$\n\n**Periaate:** Jousen voima on harmoninen: $F = -kx$, ja jousivakio on sama kummassakin kohdassa. Jousivakio saadaan ensimmäisestä tilanteesta. Etumerkki kertoo suunnan.\n\n**Kaava:** $F_1 = -kx_1$, joten $k = -\\dfrac{F_1}{x_1}$, ja $F_2 = -kx_2$\n\n**Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = -\\dfrac{-6{,}0\\,\\text{N}}{0{,}12\\,\\text{m}} = 50\\,\\text{N/m}$ ja $F_2 = -50\\,\\tfrac{\\text{N}}{\\text{m}}\\cdot(-0{,}20\\,\\text{m}) = 10\\,\\text{N}$\n\n**Vastaus:** $F_2 = +10\\,\\text{N}$ eli $10\\,\\text{N}$ $x$-akselin positiiviseen suuntaan, kaksi merkitsevää numeroa kuten lähtötiedoissa.\n\n**Järkevyys:** Kappale on tasapainoaseman negatiivisella puolella, joten voiman on osoitettava positiiviseen suuntaan, kohti tasapainoasemaa. Poikkeama on $\\tfrac{0{,}20}{0{,}12} = \\tfrac{5}{3}$-kertainen, ja voiman suuruus samoin: $\\tfrac{5}{3} \\cdot 6{,}0\\,\\text{N} = 10\\,\\text{N}$."
     },
     {
       "id": "check-3",

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e3e481cd31badcdd
+CONTENT-HASH: 0f15c47d7aeac2c2
 
 ## Blocking
 none
@@ -8,6 +8,6 @@ none
 none
 
 ## Checked
-- Delta: L3-02 (three passengers, 240 kg, 800 kg car, 9,5 cm) text, answer 1,29 s and solution agree.
-- Hint value 0,6183 s is the passengers-only mass, the intended error.
-- Car-only result 1,13 s is rejected by the check; context realistic; no captures.
+- Delta: both graph slopes are read from points of the line that are not measured points; g and k unchanged.
+- L2-07 answer 7 % with tolerance 0.05 accepts 7.2 %; the uncertainty reason is followable.
+- L3-04 notes the exact value 0.550 s, consistent with the lesson's table factor 1.002.

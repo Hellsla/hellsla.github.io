@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: debc1809c9ff068f
+CONTENT-HASH: 1c6627f7d48ab7cd
 
 ## Blocking
 
 ## Polish
-- lesson.md:56 — the diffraction paragraph is about 150 words, against the limit of about 120 — start a new paragraph at "The width of the slit is denoted by $b$."
-- lesson.md:93 — the Huygens proof of $\beta = \alpha$ is one dense block, and point $D$ is not introduced — split before "The reflected front", and write "The reflected front $CD$, where $D$ is the point at which it touches the wavelet from $A$, …".
-- inquiry.json:133 — in the rope situations the three sliders (wavelength, angle, slit width) stay visible and do nothing; only the closed How to use box says so — show only the controls the situation uses, or add to the visible lead "a slider works only in the situation that uses it".
+- content/en/FY5/fy5-11/lesson.md:93 — the Huygens proof does not say where point $D$ is, or that $AD$ is the radius of A's wavelet, so the congruence is hard to follow. — Add before the triangles: "D is the point where the line from C touches the wavelet of A, so AD is its radius and meets the front at a right angle."
+- content/en/FY5/fy5-11/inquiry.json:208 (koe-3) — the slit experiment, which answers the opening question, and the conclusion sit inside the closed "More to investigate" box. — Mark koe-3 "core": true.
+- content/en/FY5/fy5-11/inquiry.json:44 (ennuste-1, koe-1) — the option "depends on the wavelength" cannot be tested because koe-1 locks λ, although its feedback claims "at any wavelength". — Unlock λ or ask the student to try a second wavelength.
+- assets/sims/fy5/fy5-11/sim.js — the rope situations show wavelength, angle and slit sliders that do nothing; on a phone this is confusing. — Hide unused controls.
+- content/en/FY5/fy5-11/lesson.md:56 — the diffraction paragraph is about 150 words. — Start a new paragraph at "The width of the slit".
 
 ## Checked
-- Read the whole packet (lesson, inquiry, exit ticket, sim spec). Captures: contact sheets 1 and 3 and the Investigate view at 1280 px. I drove the slit simulation at $b$ = 8, 2 and 1 cm.
-- Learning path: rests on fy5-10; wavefront, ray, end reflection, Huygens and diffraction come in order, and the harbour question is answered.
-- Three predictions are committed before evidence, and the tables can refute the wrong options; the model text states the simplifications.
-- The slit pictures show the spreading change visibly ($8.7^\circ$, $37^\circ$, $90^\circ$).
-- Feedback repairs the named misconceptions: surface versus normal, inversion at the end, transmitted amount versus spreading.
-- Worked example staged in seven steps; the corner-reflector transfer task is a new situation and has a full solution.
-- Figures sit beside their text and are legible at 390 px.
-- Exercise set judged in exercises/review/pedagogy.md.
+- Full packet text read; captures: contact sheet 1, Investigate 390 and 1280 px, koe-1 and koe-3 at 390 px, theory at 1280 px.
+- Path builds on fy5-10; the opening question is answered; slot goals covered, no extras.
+- Three committed predictions; the model can refute the main misconceptions.
+- Feedback repairs surface/normal, fixed-end inversion and transmitted amount/spreading.
+- Worked example staged, one step per stage; transfer task is new and fully solved.
+- Figures sit by their text and are legible at 390 px; exit ticket tests the core ideas.

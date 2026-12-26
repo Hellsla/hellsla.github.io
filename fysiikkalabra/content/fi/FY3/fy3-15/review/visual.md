@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3a513dd3674b95b5
+CONTENT-HASH: ad33d606fa91640c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: top-390, top-1280, intro-1280 (new learning goal reads well and wraps cleanly).
-- The changed solution of the optional task is collapsed in the captures: judged from source.
+- batch delta review: fig-1…5 at 390, fig-row-1280, changed summary bullet rendered at 390.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

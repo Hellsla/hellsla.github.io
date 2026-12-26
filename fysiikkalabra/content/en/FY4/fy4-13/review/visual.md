@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0aa3485100cebeac
+CONTENT-HASH: 7917452b87047a46
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim, cart mode, m1 = 0,30 kg, m2 = 1,0 kg, end of run, 1280 px: the orange $\overline{a}$ label beside the hanging mass touches the right edge of the situation panel — move both fall arrows about 6 units left.
-- [Minor] sim, same masses, 390 and 1280 px: the tips of the fall arrows cross the floor line into the floor (labels stay clear) — shorten them or end the run slightly higher.
-- [Minor] sim, free-body diagrams at extreme masses: $\overline{N}$ (0,30/1,0 kg) and $\overline{G}_2$ (1,5/0,30 kg) sit on the body's outline (diagram code unchanged).
+- [Minor] inquiry.json, activity "virhe", two wrong-option feedbacks: "check which interaction causes it on the cart" reads loosely, since an interaction does not cause an arrow. Possible wording: "For each arrow, check which interaction on the cart it represents."
 
 ## Checked
-- Delta. Fresh screenshot.py --no-build captures; opened fig-6-390 and example-390-1/-2 (atwood and esimerkki at the new heights), contact-1, sim-390-1/-2.
-- malli-atwood model picture, opened at 390 px: labels clear, nothing clipped.
-- Cart mode, all 16 mass pairs run to the end at 390 and 1280 px in this language: label boxes measured (no label-label overlap); canvases viewed at four pairs (fi page). The hanging mass's $\overline{v}$ no longer lands on the floor line; earlier Polish fixed.
-- Two-mass mode and the unchanged figures not re-inspected; teacher-approved figures.json/inquiry.json text not judged separately.
+- Delta: the three changed feedbacks of "Find the error". Each option was answered on the rebuilt page and captured at 390 px, plus the normal-force option at 1280 px. The text wraps inside its cards, nothing is clipped, and the correct option's G2/T1 notation renders.
+- The new feedbacks no longer name the wrong arrow before a second attempt.
+- fig-9-390 (the diagram the feedback refers to, labels clear) and contact-3 (Examples stage layout intact).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

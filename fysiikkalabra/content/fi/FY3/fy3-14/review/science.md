@@ -1,17 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6656191a8b1efdd2
+CONTENT-HASH: 0cee27145aaca27c
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:113 — 'sen lämmön antaa jäätyvä vesi' fails when all the water freezes (freezing then gives only part of that heat) — add 'jos vettä riittää'.
-- inquiry.json:413 — melting does not reduce what the tea gives out — 'sen verran vähemmän lämpöä jää lämmittämään nestettä 0 °C:sta'.
-- inquiry.json:246 — the hint calls the table's model values 'mitattu' — 'kirjattu'.
+- inquiry.json:413 (not in the diff) — melting does not reduce the heat the tea gives out; less of it is left to warm the liquid from 0 °C — say so.
 
 ## Checked
-- Delta review: the diff only (the principle in lesson.md:217 and in the solutions of koe-1, siirto and tarkistus-2).
-- All four now give the insulation (or no heat to the surroundings) as the reason why heat given out equals heat taken in, and conservation of energy as the law used; conservation no longer depends on insulation.
-- Conditions kept: calorimeter takes no heat, no heat to the surroundings. No number, formula or unit in the diff changed.
-- Searched lesson.md, inquiry.json and the exit ticket for the old claim: none left. The key idea's 'Energia säilyy, joten' follows a sentence that states the insulated container.
-- Hash the same at the start and the end.
+batch delta review: the four changed sentences agree with solve() in sim.js and my own energy balance (the freezing water covers the missing warming only while it lasts, all-frozen case below 0 °C); 'kaiken jään' is the right boundary (26,57 °C); 'kirjattu' suits model values (5,9 g and 18,5 g, difference 12,6 g); no choice, number or figure changed; captures not opened; hash the same at the start and the end.

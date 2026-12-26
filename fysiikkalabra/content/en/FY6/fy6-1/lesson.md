@@ -36,12 +36,12 @@
 All matter consists of atoms that contain positively charged protons and negatively charged electrons. Charges act on each other through the **electric interaction**: charges of the same sign repel each other and charges of opposite sign attract each other. In an ordinary object there are as many protons as electrons, so the object is electrically neutral. When charges are made to move in the same direction, an **electric current** arises. Electric current is thus the motion of charge, and through it the electric interaction transfers energy from a battery to a lamp.
 
 ### Conductors and insulators
-A substance in which charges are able to move is a **conductor**. In metals some of the electrons are not bound to a single atom but move freely between the metal ions. These are called free electrons. This is why copper, aluminium and other metals conduct electricity well. A substance in which charges are not able to move is an **insulator**: plastic, rubber, glass and dry wood. An electric wire has a copper conductor surrounded by a plastic insulating sheath. The insulator prevents the current from flowing where it should not flow.
+A substance in which charges are able to move is a **conductor**. In metals some of the electrons are not bound to a single atom but move freely between the metal ions. These are called free electrons. This is why copper, aluminium and other metals conduct electricity well. A substance in which charges are not able to move freely from place to place is an **insulator**: plastic, rubber, glass and dry wood. The charges of each molecule can, however, shift slightly: the molecule becomes polarised. An electric wire has a copper conductor surrounded by a plastic insulating sheath. The insulator prevents the current from flowing where it should not flow.
 
 ```pysahdy
 An electrician wears intact insulating gloves made for live working. Why does their rubber protect against an electric current?
 ---
-Rubber is an insulator: its charges are not able to move, so a current cannot pass through the glove.
+Rubber is an insulator: its charges are not able to move freely, so a current cannot pass through the glove.
 ```
 
 ### Electric circuit
@@ -106,7 +106,7 @@ Electric current tells how large a charge passes through the cross-section of a 
 ```kaavat
 electric current :: I = \frac{Q}{t}
 ```
-where $I$ is the electric current ($\text{A}$), $Q$ the charge that has passed through the cross-section ($\text{C}$) and $t$ the time ($\text{s}$). The unit of charge is the coulomb $\text{C}$ and the unit of current the ampere $\text{A}$. The current is $1\,\text{A}$ when a charge of $1\,\text{C}$ passes through the cross-section every second, that is $1\,\text{A} = 1\,\text{C/s}$. When the current is known, the charge that has passed is obtained as the product $Q = It$.
+where $I$ is the electric current ($\text{A}$), $Q$ the charge that has passed through the cross-section in the time $t$ ($\text{C}$) and $t$ the time ($\text{s}$). The unit of charge is the coulomb $\text{C}$ and the unit of current the ampere $\text{A}$. The current is $1\,\text{A}$ when a charge of $1\,\text{C}$ passes through the cross-section every second, that is $1\,\text{A} = 1\,\text{C/s}$. When the current is known, the charge that has passed is obtained as the product $Q = It$. If the current varies, $I = \tfrac{Q}{t}$ gives the average current over the time $t$.
 
 <svg data-fig="virta" viewBox="0 0 600 320" role="img" aria-label="A copper wire magnified. In the middle of the wire a cross-section is drawn with a dashed line. Blue electrons fill the whole wire, and they move to the left through the cross-section. At the top right a stopwatch. A violet arrow above the wire points to the right and is labelled I. Labels: in the time t a charge Q passes through the cross-section. Schematic figure, not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-1-virta.webp" x="3.7" y="0" width="594.1" height="325.5" preserveAspectRatio="none"/>
@@ -218,9 +218,9 @@ Q &= I t \\
 Many think that a lamp uses up electric current, so that after the lamp less current would flow in the wire than before the lamp. This is not so: the same charge that enters the lamp leaves it and returns to the battery, so the current is equal on both sides of the lamp. The lamp changes the electrical energy carried by the charge into light and internal energy of the filament. Another misconception is that the electrons leave the battery and travel all the way to the lamp before the lamp lights. But the wire is already full of free electrons, and they start to move everywhere in the circuit almost simultaneously.
 
 ## Summary
-- Electric current is the motion of charge. In a metal conductor the free electrons move; in an insulator the charges are not able to move.
+- Electric current is the motion of charge. In a metal conductor the free electrons move; in an insulator the charges are not able to move freely.
 - Current flows only in a closed electric circuit. The same current passes through the lamp and returns to the battery: current is not used up. What is used up from the battery is energy, not charge.
-- Electric current is $I = \tfrac{Q}{t}$, the unit is the ampere, $1\,\text{A} = 1\,\text{C/s}$. Charge is $Q = Ne$, where $e = 1.602 \cdot 10^{-19}\,\text{C}$.
+- Electric current is $I = \tfrac{Q}{t}$, the unit is the ampere, $1\,\text{A} = 1\,\text{C/s}$; for a varying current the formula gives the average current. Charge is $Q = Ne$, where $e = 1.602 \cdot 10^{-19}\,\text{C}$.
 - Voltage is the energy transferred per unit of charge, $U = \tfrac{E}{Q}$, the unit is the volt, $1\,\text{V} = 1\,\text{J/C}$.
 - The conventional direction of current in the external circuit is from the positive terminal to the negative terminal; the electrons move in the opposite direction.
 - In a circuit diagram components are drawn with symbols and wires as straight lines. A switch is drawn open (lever lifted) or closed (lever in contact).

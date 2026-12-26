@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ac0afdaad3adebb2
+CONTENT-HASH: 0de898fb16f611f0
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- solutions.md:190 (fy7-12-L3-05) — points T and P of the new figure are not named in the text — name them where the triangle is described (T: start of the bend, P: where the ray hits).
+- none
 
 ## Checked
-- Delta: 75° and 1,420 recomputed with mistake values; solutions follow.
-- Acceptance angle: shown 17,3° with the rounding-down reason; check range excludes 17,4°.
-- Bent-fibre figure sits after the principle, in the solution only, legible at 360 px.
+- Delta: "Round the maximum value down" prepares the 17.3° answer; the page shows 17.3° in the answer box.
+- Delay ratios on separate rows are easier to read.
+- Graph-reading speed $1.7 \cdot 10^5$ km/s is within tolerance and its precision is justified.
+- Order-of-magnitude boundary explained; $R_\text{min}$ rounding reason given.
 - Language checked: en. Hash unchanged at start and end.

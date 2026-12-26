@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 578d80c530218454
+CONTENT-HASH: f52f78b73d88fd0b
 
 ## Blocking
--
+- none
 
 ## Polish
-- [Minor] solution 9-18 (L2-09) — 'syytä tähän ei anneta, koska se jää tämän luvun fysiikan ulkopuolelle' is roundabout — 'syy jää tämän luvun fysiikan ulkopuolelle'.
-- [Minor] 9-18 Vastaus — after the boxed value the sentence restarts 'On lyhin latausaika' — write 'Lyhin latausaika on $4{,}2\,\text{h}$.'
+- [Minor] 9-18 Vastaus — after the boxed value the sentence restarts "On lyhin latausaika" — "Lyhin latausaika on $4{,}2\,\text{h}$."
 
 ## Checked
-- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-9.html: L2-09. Contact sheets not reopened.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-02, L2-09; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
-illustrations · typography · Finnish · accessibility: 4 · 5 · 4 · 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

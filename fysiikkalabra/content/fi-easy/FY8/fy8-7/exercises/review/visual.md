@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 49cedfcb442ecaa4
+CONTENT-HASH: 2ceef66be2223393
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] exercises.json fy8-7-L2-03 (task 7-13) feedback — "Pienen pisteen fotoneilla on enemmän energiaa" lacks the comparative — "Pienemmän pisteen fotoneilla on enemmän energiaa."
-- [Minor] task 7-18 graph at 360 px (figure unchanged) — tick numbers very small and the point's wavelength hard to read between 100 nm gridlines — widen the figure or add 20 nm minor ticks.
+- [Minor] solutions.md 7-16 Kysytty — "suurimman ja pienimmän fotonimäärän sekunnissa $\tfrac{N}{t}$ suhde" is heavy — "kuinka moninkertainen suurin fotonien määrä sekunnissa on pienimpään verrattuna".
+- [Minor] exercises.json 7-16 a) at 390 px — "(" is left at a line end before $h = …$ — put the constants in their own sentence: "Käytä arvoja $h = …$ ja $c = …$."
 
 ## Checked
-- Delta only, own captures from preview/fi-easy at 360 and 1280 px: every new mistake feedback (tasks 7-11, 7-12, 7-13, 7-19, 7-20, 7-22), each typed in and checked.
-- Opened solution of 7-19 ("vähintään 1,9 J"); reworded task 7-18 with its graph; reworded part c of 7-22.
-- 7-19 field: 1,81 and 1,9 accepted, 1,8 gives "Melkein oikein".
-- No katex-error, no horizontal overflow, no page errors.
+- earlier duplicated sentence (7-2) fixed. Own 390 px captures from preview/fi-easy, solutions open: 7-2, 7-16, 7-9, L3-01, L3-04, L3-05.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

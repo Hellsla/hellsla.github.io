@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 069cbf585df4df44
-SCOPE: delta added-exercise from 8949e6264e0fa425 base 80871a5bf658
+CONTENT-HASH: b9c626e272f58cc1
 
 ## Blocking
-(none)
 
 ## Polish
-- fy8-13-L1-09 — it is the inverse of L1-01 (energy from dose and mass instead of dose from energy and mass); acceptable, but the sentence "on useimmille ihmisille kuolettava" could say "noin puolelle kuolettava" (LD50-type figure) to avoid an over-general claim.
+- solutions.md (order-of-magnitude task) — "Kerroin 4,2 on yli noin $3$" is awkward when the next sentence gives the limit. — "Kerroin 4,2 on suurempi kuin raja $\sqrt{10} \approx 3{,}2$, joten suuruusluokka on $10^{3}\,\text{J}$."
 
 ## Checked
-- Level 1 fits: one formula D = E/m rearranged, unit Gy = J/kg, authentic context; not the worked example.
-- Numbers: E = 420 J, 4,2 > 3 so 10^3; distractors (divide 0,086, plain 6 J, grams 4,2e5) reproduce their values.
-- Reasons and feedback name the real errors (dividing instead of multiplying, reading Gy as joules, mass in grams) and repair them.
-- Järkevyys (420 J heats 70 kg water by 0,0014 K) supports the lesson point that damage is ionisation, not heat.
-- Finnish correct; question last; solution followable.
-- Method: delta; packet only.
+- Delta: new common-mistake values each reproduce one real error (1/r, divided by half-life count, organ dose, missing time, radon share only).
+- Their messages guide without giving the answer value; the L3-01 message covers both routes to 10.
+- Order-of-magnitude threshold wording is consistent in feedback and solution.

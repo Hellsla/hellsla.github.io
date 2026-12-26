@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c6d15e31c5471798
+CONTENT-HASH: 36ce3341337e515a
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY3/fy3-8/exercises/solutions.md:258 (L2-07, not in the diff) — the check uses 10.4 m, just below the limit 10.42 m, while the answer is 10.5 m — use 10.42 m.
+- solutions.md:258 (L2-07, not in the diff) — the check uses 10.4 m, just below the limit 10.42 m — use 10.42 m.
+- solutions.md:395 (L2-11) — the solution now uses the limit √10 ≈ 3.2, while the task text and the correct option's feedback use 3. Same result (4.8); use one limit.
 
 ## Checked
-- Delta review: the changed lines were judged with their whole solutions and tasks; the other tasks stand on the previous PASS.
-- L2-02: γ ≈ 3α now has its condition (the same in every direction), as in the lesson brief; 36·10⁻⁶ · 2000 cm³ · 42 K = 3.024 cm³.
-- L3-01: even heating is the right condition for the hole to grow in the same proportion as the gear; 0.090 mm / (12·10⁻⁶ · 75.000 mm) = 100 K, T = 120 °C.
-- L2-03: "three times as many kelvins" is right: 30 K against 10 K; 0.48 mm and 0.72 mm.
-- L2-07 c: 10 mm / (12·10⁻⁶ · 80 K) = 10.42 m; a lower limit, so 10.5 m; the task now asks for rounding up to a tenth.
-- L3-04: 13.2 mm, at least 14 mm in whole millimetres; upper limit 18.0 mm.
-- L3-05: 75.9 mm, 3.8 mm/K ("spacing" names it rightly); water 12.9 mm, 17 % of the ethanol's rise.
-- L2-10: 115.8 mm / 33.8 a = 3.43 mm/a; part c 60 mm.
-- exercises.json: L3-03 answer 457 cm³ (475 − 18), rounded answer 460 inside the 2 % tolerance; L3-05 tolerance 2 % fits 75.9 mm.
+- Delta review: every changed line with its whole task and solution, and answers.py.
+- L2-08: "temperature change is three times as large" is right (30 K against 10 K); 0.48 mm and 0.72 mm, ratio 1.5; one correct option.
+- L2-06: 1.10 mm / (0.800 m · 60 K) = 22.9 · 10⁻⁶ 1/K; two figures from ΔT = 60 K, answer 23. The 3 % tolerance accepts 22.9 and 23 and excludes steel and copper.
+- L2-06 b): a least-squares line through all seven points gives 22.9 · 10⁻⁶ 1/K, so "the same slope as the end points" holds at this precision.
+- L3-05: A = 0.2827 mm², h = 75.9 mm, without the bulb 77.8 mm (+2.5 %), water 12.9 mm; the finer area reproduces the written results.
+- L2-11: 0.48 m gives 10⁰ m under either limit.
+- answers.py: 21 numeric answers recomputed with my own formulas, no difference; only a comment changed.
 - Captures not opened (text change). Hash the same at the start and the end.

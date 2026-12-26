@@ -35,7 +35,7 @@ def electron(f, x, y, r=8, fill=ELECTRON):
 def levels():
     """Ydinajatus: the hydrogen levels to scale above a shortened gap, with the Lyman and Balmer transitions."""
     f = Fig("fy83-lv", 400, "Vetyatomin energiatasokaavio. Pystysuunnassa energia; tasot n = 2, 3, 4, 5 ja 6 sekä energia nolla "
-            "ylimpänä ovat mittakaavassa, mutta tasojen n = 1 ja n = 2 väliä on lyhennetty, mikä on merkitty katkoviivalla. "
+            "ylimpänä ovat mittakaavassa, mutta tasojen n = 1 ja n = 2 väliä on lyhennetty, mikä on merkitty energia-akselin katkomerkillä. "
             "Tasojen energiat: n = 1: −13,6 eV, n = 2: −3,40 eV, n = 3: −1,51 eV, n = 4: −0,85 eV, ylimpänä 0 eV, jossa "
             "elektroni on irti atomista. Tasot tihenevät ylöspäin. Kaksi mustaa nuolta kuvaa siirtymiä tasoille n = 1 "
             "(Lymanin sarja, ultraviolettia), neljä värillistä nuolta siirtymiä tasoilta 3, 4, 5 ja 6 tasolle n = 2 "

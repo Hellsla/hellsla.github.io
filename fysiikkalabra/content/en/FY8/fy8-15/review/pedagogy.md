@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9487978ec8867bb3
+CONTENT-HASH: 7f4b14de5ebb804c
 
 ## Blocking
 
 ## Polish
-- content/en/FY8/fy8-15/inquiry.json:140 (activity kvarkit, solution) — "the fraction is exact because the charges are whole numbers, and there are three decimals" is muddled — "the exact value is $+\tfrac{2}{3}e$; $+0.667\,e$ is it rounded to three decimals".
+- inquiry.json:140 (solution of "kvarkit") — "exact because the charges are whole numbers, and there are three decimals" is muddled — "**Answer:** $+0.667\,e$, the exact value $+\tfrac{2}{3}e$ rounded to three decimals."
+- lesson.md:155 — paragraph over 120 words, and its last sentence repeats the list above — delete "The mediator of gravity, the graviton, has not been observed, and gravity is not part of the Standard Model." and break before "The **strong interaction**".
 
 ## Checked
-- Full packet read: hook, predictions, the two data interpretations, conclusion, theory, staged example and exit ticket form a path a student can follow; the opening question is answered.
-- Both predictions are committed before the data and theory that decide them.
-- "Find the error", pion transfer task and Tarkista checks have misconception-based feedback; arithmetic of 33.912 and 245.2 MeV checked.
-- Hero, scales, particle table, hadrons, annihilation and pair production, mediator and beta-decay figures captured at 390 px: legible, labelled, colour not alone.
-- Scales figure at 1280 px: five electrons around the nucleus, five red protons among grey neutrons.
+- Full packet read: hook, predictions, data tasks, conclusion, theory, staged example and exit ticket form a followable path.
+- Captures (contact sheets 1–3): figures legible and labelled, colour not alone.
+- Error task, pion transfer and checks repair misconceptions.
 - Exercises: separate report. Hash unchanged.

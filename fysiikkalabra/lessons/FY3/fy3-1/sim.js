@@ -109,8 +109,9 @@ new p5((p) => {
     p.textStyle(p.NORMAL);
 
     // weight arrow: length proportional to G (3 px floor only for the smallest weights), red like every weight in the picture
-    const ax = bx + bs - 9, a0 = by + 8, aLen = Math.max(3, arrow), hl = Math.min(14, aLen), hw = Math.max(7, hl / 2);
+    const ax = bx + bs - 9, a0 = by + 8, aLen = Math.max(3, arrow), hl = Math.min(14, 0.45 * aLen), hw = Math.max(6, hl / 2);
     p.drawingContext.shadowColor = 'rgba(0,0,0,0.25)'; p.drawingContext.shadowBlur = 4;
+    window.simState.arrowShaft = aLen - hl;
     p.fill(...RED); p.noStroke(); p.rect(ax - 2.5, a0, 5, aLen - hl);      // G starts at the weight (teacher B 815)
     p.triangle(ax, a0 + aLen, ax - hw, a0 + aLen - hl, ax + hw, a0 + aLen - hl);
     p.drawingContext.shadowBlur = 0;

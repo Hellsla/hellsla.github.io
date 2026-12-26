@@ -84,9 +84,9 @@ Akku ladataan kytkemällä laturin plusnapa akun plusnapaan ja miinusnapa miinus
 <figure class="unit-photo"><img src="pics/fy6/ev-battery-cells.webp" alt="Rivissä suuria, litteitä, vaaleita akkukennoja, joiden päissä on pultein kiinnitettävät navat; kennon kyljessä teksti 60Ah ja SB Limotive Co., Ltd."><figcaption>Sähköauton akun kennoja. Jokaisen kennon kapasiteetti on $60\,\text{Ah}$. Kun nimellisjännite on noin $3{,}7\,\text{V}$, yksi kenno varastoi energiaa noin $3{,}7\,\text{V} \cdot 60\,\text{Ah} \approx 220\,\text{Wh}$. Auton akussa on kymmeniä tällaisia kennoja.</figcaption></figure>
 
 ### Varaus ei yksin kerro energiaa
-Jännite kertoo, kuinka paljon energiaa yhtä varausyksikköä kohti muuttuu muodosta toiseen (luku *Virtapiiri, sähkövirta ja jännite*). Akun energia on siksi jännite kertaa varaus, ja sen yksikkönä käytetään wattituntia: $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh} = 3600\,\text{J}$. Jännitteenä käytetään akkuun merkittyä **nimellisjännitettä**, joka on akun keskimääräinen jännite purkautumisen aikana. Tässä luvussa energiaa merkitään $W$:llä, koska $E$ on lähdejännite.
+Jännite kertoo, kuinka paljon energiaa yhtä varausyksikköä kohti muuttuu muodosta toiseen (luku *Virtapiiri, sähkövirta ja jännite*). Akun energia on siksi jännite kertaa varaus, ja sen yksikkönä käytetään wattituntia: $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh} = 3600\,\text{J}$. Jännitteenä käytetään akkuun merkittyä **nimellisjännitettä**, joka on akun keskimääräinen jännite purkautumisen aikana. Koska jännite vaihtelee purkauksen aikana, näin laskettu energia on likiarvo. Tässä luvussa energiaa merkitään $W$:llä, koska $E$ on lähdejännite.
 
-Puhelimen akku, jonka kapasiteetti on $5000\,\text{mAh}$ ja nimellisjännite $3{,}85\,\text{V}$, varastoi energiaa $3{,}85\,\text{V} \cdot 5{,}0\,\text{Ah} \approx 19{,}3\,\text{Wh}$. Erijännitteisiä akkuja voi verrata vain energian avulla: $12\,\text{V}$:n akkuun mahtuu samalla ampeerituntimäärällä yli kolme kertaa niin paljon energiaa kuin $3{,}7\,\text{V}$:n akkuun.
+Puhelimen akku, jonka kapasiteetti on $5000\,\text{mAh}$ ja nimellisjännite $3{,}85\,\text{V}$, varastoi energiaa $3{,}85\,\text{V} \cdot 5{,}0\,\text{Ah} \approx 19\,\text{Wh}$. Erijännitteisiä akkuja voi verrata vain energian avulla: $12\,\text{V}$:n akkuun mahtuu samalla ampeerituntimäärällä yli kolme kertaa niin paljon energiaa kuin $3{,}7\,\text{V}$:n akkuun.
 
 ### Miksi lataus hidastuu lopussa
 Akun lähdejännite ei ole vakio: se kasvaa, kun akku latautuu. Latausvirtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus, joten kun lähdejännite kasvaa, virta pienenee. Tämä on luvun yksinkertaistettu virtapiirimalli. Todellisen litiumioniakun latausta ohjaa elektroniikka. Latauksen alkuvaiheessa virtaa voidaan pitää likimain vakiona. Kun akun jännite saavuttaa sallitun ylärajan, ohjaus pitää jännitteen vakiona ja latausvirta pienenee vähitellen. Siksi viimeisten prosenttien lataaminen vie enemmän aikaa, ja lopuksi ohjauspiiri katkaisee virran. Akku myös lämpenee latauksessa, koska virta kulkee sen sisäisen resistanssin läpi.
@@ -349,7 +349,7 @@ Kysytään latausvirtaa $I$ ja napajännitettä $U$.
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Ei tarvita: kaikki suureet ovat perusyksiköissä, ja $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
+**Yksikkömuunnokset.** Ei tarvita: kaikki suureet ovat SI-yksiköissä, ja $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
 
 <!-- vaihe -->
 
@@ -375,11 +375,11 @@ Kysytään latausvirtaa $I$ ja napajännitettä $U$.
 ## Yleinen virhekäsitys
 Moni ajattelee, että akkuun ladataan sähkövarausta ja että tyhjästä akusta varaus on loppunut. Akku on kuitenkin sähköisesti neutraali koko ajan. Ladattaessa siihen varastoituu kemiallista energiaa, ja kapasiteetti kertoo, kuinka suuri varaus akun läpi voi kulkea, kun se purkautuu.
 
-Toinen virhe on verrata akkuja pelkkien milliampeerituntien perusteella. Ampeeritunti on varauksen yksikkö, ei energian. Varavirtalähde, jossa on $10\,000\,\text{mAh}$ jännitteellä $3{,}7\,\text{V}$, sisältää vähemmän energiaa kuin kannettavan tietokoneen akku, jossa on $4000\,\text{mAh}$ jännitteellä $11{,}4\,\text{V}$: $37\,\text{Wh}$ ja $45{,}6\,\text{Wh}$. Kolmas virhe on laskea latausvirta laturin jännitteestä yksin. Virtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus.
+Toinen virhe on verrata akkuja pelkkien milliampeerituntien perusteella. Ampeeritunti on varauksen yksikkö, ei energian. Varavirtalähde, jossa on $10\,000\,\text{mAh}$ jännitteellä $3{,}7\,\text{V}$, sisältää vähemmän energiaa kuin kannettavan tietokoneen akku, jossa on $4000\,\text{mAh}$ jännitteellä $11{,}4\,\text{V}$: $37\,\text{Wh}$ ja $46\,\text{Wh}$. Kolmas virhe on laskea latausvirta laturin jännitteestä yksin. Virtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus.
 
 ## Tiivistelmä
 - Paristo on kertakäyttöinen ja akku ladattava. Kumpikin muuttaa kemiallista energiaa sähköenergiaksi; akku ei varastoi varausta vaan kemiallista energiaa.
-- Akun kapasiteetti on varaus $Q = It$, yleensä ampeeritunteina: $1\,\text{Ah} = 3600\,\text{C}$. Akun energia on $W = UQ$ wattitunteina, $1\,\text{Wh} = 3600\,\text{J}$, ja akkuja verrataan energian perusteella.
+- Akun kapasiteetti on varaus $Q = It$, yleensä ampeeritunteina: $1\,\text{Ah} = 3600\,\text{C}$. Akun energia on likimain $W = UQ$ wattitunteina, $1\,\text{Wh} = 3600\,\text{J}$, ja akkuja verrataan energian perusteella.
 - Ladattaessa virta kulkee akun läpi plusnavalta miinusnavalle. Latausvirta on $I = \tfrac{U_\text{lat} - E}{R + R_\text{s}}$, joten akku latautuu vain, kun laturin jännite on suurempi kuin akun lähdejännite. Napajännite latauksessa on $U = E + R_\text{s} I$.
 - Lähdejännite kasvaa akun latautuessa, joten yksinkertaistetussa mallissa vakiojännitteisellä laturilla virta pienenee ja lataus hidastuu loppua kohti. Todellisen litiumioniakun latausta ohjaa elektroniikka: ensin virta on likimain vakio, ja jännitteen ylärajalla virta pienenee vähitellen.
 - Osa laturin energiasta muuttuu resistanssien sisäenergiaksi, joten latauksen hyötysuhde on alle $100\,\%$.

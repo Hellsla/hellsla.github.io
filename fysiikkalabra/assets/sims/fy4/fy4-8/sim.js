@@ -12,7 +12,8 @@
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const g = 9.81, B = 3, R = 21, ANG = 45 * Math.PI / 180, YTOP = 20.5, DT = 0.002;
-  const GREEN = [43, 138, 62], BLUE = [25, 113, 194], HEATC = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], PURPLE = [112, 56, 190];
+  const GREEN = [43, 138, 62], BLUE = [25, 113, 194], EKC = [232, 89, 12], EMC = [73, 80, 87], WC = [112, 56, 190],   // energy colours (B 1039): E_k orange, E_p green, E_mek grey; W its own purple
+    INKC = [31, 41, 51], MUTEDC = [107, 116, 128], PURPLE = [112, 56, 190];
   let laid = false, narrow = false, OX = 0, OY = 0, U = 1;
   const SC = { w: 400, h: 400, S: 6, cx: 200, gy: 336 };                  // scene panel: width, height, px per metre, centre x, ground y
   const EN = { x: 400, w: 200, y0: 0, h: 400, top: 62, zero: 214, bot: 366, name: 390 };   // energy panel (canvas coordinates within the panel)
@@ -29,7 +30,20 @@ new p5((p) => {
     return { x: sg * (B + q * Math.cos(ANG)), y: q * Math.sin(ANG), sl: sg * Math.sin(ANG), ang: sg * ANG };
   }
   const restart = () => { const M = P(); u0 = -(B + rampLen(M.h1, M.rata)); u = u0; w = 0; t = 0; running = false; done = false; vpohja = null; h2 = null; };
+  function stepStraight(M, dt) {                                            // straight ramps: a is constant on each piece, so exact,
+    let rest = dt;                                                          // splitting the step at the bends and at the stop
+    while (rest > 1e-12) {
+      const seg = u < -B ? -1 : u < B ? 0 : 1, a = -g * seg * Math.sin(ANG) - M.F / M.m;
+      const edge = seg < 0 ? -B : B, disc = w * w + 2 * a * (edge - u);
+      const tEdge = seg > 0 || disc < 0 ? Infinity : Math.abs(a) < 1e-12 ? (edge - u) / w : (Math.sqrt(disc) - w) / a;
+      const tStop = a < 0 ? w / -a : Infinity, h = Math.min(rest, tEdge, tStop), u1 = h === tEdge ? edge : u + w * h + a * h * h / 2;
+      if (vpohja === null && u < 0 && u1 >= 0) vpohja = Math.sqrt(w * w + 2 * a * -u);
+      u = u1; w = h === tStop ? 0 : w + a * h; rest -= h;
+      if (h === tStop) { running = false; done = true; h2 = geo(u, M.rata).y; return; }
+    }
+  }
   function step(M, dt) {                                                    // one RK4 step; the car moves to the right during a run
+    if (M.rata === 'suora') return stepStraight(M, dt);
     const acc = (uu) => -g * geo(uu, M.rata).sl - M.F / M.m;
     const k1u = w, k1w = acc(u), k2u = w + dt / 2 * k1w, k2w = acc(u + dt / 2 * k1u);
     const k3u = w + dt / 2 * k2w, k3w = acc(u + dt / 2 * k2u), k4u = w + dt * k3w, k4w = acc(u + dt * k3u);
@@ -92,6 +106,7 @@ new p5((p) => {
     OX = 0; OY = 0; p.push(); scene(M, G, fh); p.pop();
     OX = narrow ? 0 : EN.x; OY = narrow ? HN.sc : 0; p.push(); p.translate(OX, OY); energy(M, Ep, Ek, Em, Em0, W, fh); p.pop();
     window.simState.labels = labels;
+    window.simState.energiavarit = [EKC, GREEN, EMC];   // [E_k, E_p, E_mek] as drawn (B 1039: orange, green, grey)
   };
 
   // wide screen: the scene left and the energy bars right in 600×400; phone (the sim's box under 500 px): stacked at full width
@@ -134,7 +149,7 @@ new p5((p) => {
     const xTop = geo(uTop, M.rata).x; p.textSize(fh); const gap = p.textWidth('$20\\,\\text{m}$') + 14 * U;   // the line stops short of the pole's numbers
     dashed(X(-xTop), Y(M.h1), px - gap, Y(M.h1), INKC); dashed(px, Y(M.h1), X(xTop), Y(M.h1), INKC);
     lab('$h_1$', px + 8 * U, Y(M.h1) - 6 * U, 'l', fh, INKC);
-    if (done && h2 !== null && h2 > 0.05) dashed(px, Y(h2), X(geo(u, M.rata).x), Y(h2), HEATC);
+    if (done && h2 !== null && h2 > 0.05) dashed(px, Y(h2), X(geo(u, M.rata).x), Y(h2), INKC);
     // the car: a red body with a rider, tilted along the track
     const cx = X(G.x), cy = Y(G.y), L = 4.2 * SC.S, H = 1.5 * SC.S;
     p.push(); p.translate(cx, cy); p.rotate(-G.ang);
@@ -193,19 +208,19 @@ new p5((p) => {
       bg.addColorStop(0, `rgb(${col.map((q) => Math.min(255, q + 46)).join(',')})`); bg.addColorStop(0.35, `rgb(${col.join(',')})`); bg.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.8)).join(',')})`);
       c.fillStyle = bg; c.fillRect(x, y, bw, hh); c.strokeStyle = `rgba(${col.map((q) => Math.round(q * 0.6)).join(',')},0.9)`; c.lineWidth = 1 * U; c.strokeRect(x, y, bw, hh); c.restore(); };
     bar(xs[0] - bw / 2, EN.zero - Ep * k, Ep * k, GREEN);
-    bar(xs[1] - bw / 2, EN.zero - Ek * k, Ek * k, BLUE);
-    bar(xs[2] - bw / 2, EN.zero - Em * k, Em * k, PURPLE);
-    bar(xs[3] - bw / 2, EN.zero, Math.min(-W * k, EN.bot - EN.zero), HEATC);
+    bar(xs[1] - bw / 2, EN.zero - Ek * k, Ek * k, EKC);
+    bar(xs[2] - bw / 2, EN.zero - Em * k, Em * k, EMC);
+    bar(xs[3] - bw / 2, EN.zero, Math.min(-W * k, EN.bot - EN.zero), WC);
     p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(8, EN.zero, EN.w - 8, EN.zero);                                       // the zero line over the bars' feet
     const names = ['$E_\\text{p}$', '$E_\\text{k}$', __('emek'), __('wmuut')];
-    names.forEach((s, i) => lab(s, xs[i], EN.name, 'c', fh, i === 0 ? GREEN : i === 1 ? BLUE : i === 3 ? HEATC : PURPLE));
+    names.forEach((s, i) => lab(s, xs[i], EN.name, 'c', fh, i === 0 ? GREEN : i === 1 ? EKC : i === 3 ? WC : EMC));
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
   function lab(s, x, y, align, size, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
     const tw = p.textWidth(s), x0 = align === 'r' ? x - tw : align === 'c' ? x - tw / 2 : x;
-    p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
+    p.noStroke(); p.fill(...(col === EKC ? [184, 71, 0] : col || INKC)); p.text(s, x0, y);   // orange as text only: #b84700, 4,5:1 on light (B 1032)
     labels.push({ s, x0: OX + x0, y0: OY + y - 0.75 * size, x1: OX + x0 + tw, y1: OY + y + 0.25 * size });
   }
   function grect(x, y, w_, h, stops, r = 4) {

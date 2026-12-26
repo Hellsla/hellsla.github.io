@@ -42,7 +42,7 @@ Ovea on helppo avata työntämällä kahvasta, joka on kaukana saranoista. Jos s
 </svg>
 
 ### Voiman varsi
-Vääntövaikutuksen ratkaisee voiman **vaikutussuora** eli suora, joka kulkee voiman vaikutuskohdan (avaimessa käden otekohdan) kautta voiman suuntaan. **Voiman varsi** $r$ on kiertoakselin kohtisuora etäisyys voiman vaikutussuorasta. Kun voima on kohtisuorassa avaimen vartta vastaan, varsi on sama kuin vaikutuskohdan etäisyys $d$ akselista. Kun voima on vinossa, varsi on lyhyempi kuin $d$. Jos vaikutussuora kulkee kiertoakselin kautta, varsi on nolla, eikä voima kierrä kappaletta lainkaan. Siksi oven suuntainen voima $\overline{F}_3$ ei avaa ovea.
+Voiman varren ratkaisee voiman **vaikutussuora** eli suora, joka kulkee voiman vaikutuskohdan (avaimessa käden otekohdan) kautta voiman suuntaan. **Voiman varsi** $r$ on kiertoakselin kohtisuora etäisyys voiman vaikutussuorasta. Kun voima on kohtisuorassa avaimen vartta vastaan, varsi on sama kuin vaikutuskohdan etäisyys $d$ akselista. Kun voima on vinossa, varsi on lyhyempi kuin $d$. Jos vaikutussuora kulkee kiertoakselin kautta, varsi on nolla, eikä voima kierrä kappaletta lainkaan. Siksi oven suuntainen voima $\overline{F}_3$ ei avaa ovea.
 
 <svg data-fig="varsi" viewBox="0 0 600 340" role="img" aria-label="Kiintoavain mutterin ympärillä. Mutterin keskellä on kiertoakseli O. Avaimen varsi osoittaa vaakasuoraan oikealle, ja käsi vetää sitä kohdassa, joka on etäisyyden d päässä akselista. Voima F osoittaa vinosti ylös oikealle, 60 asteen kulmassa varren jatkeeseen nähden. Voiman vaikutussuora on piirretty katkoviivalla molempiin suuntiin. Akselista vaikutussuoralle piirretty kohtisuora jana on voiman varsi r, ja se on lyhyempi kuin d. Kaavakuva." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-1-varsi.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -169,5 +169,5 @@ Momenttia ei saada kertomalla voima etäisyydellä vaikutuskohtaan, vaan etäisy
 - Voiman vääntövaikutusta kiertoakselin suhteen mitataan momentilla $M = Fr$, ja sen yksikkö on newtonmetri $\text{Nm}$.
 - Voiman varsi $r$ on kiertoakselin kohtisuora etäisyys voiman vaikutussuorasta, ei etäisyys vaikutuskohtaan.
 - Vinon voiman varsi on $r = d\sin\alpha$. Voima, jonka vaikutussuora kulkee akselin kautta, ei kierrä kappaletta.
-- Vastapäivään kiertävä momentti on positiivinen ja myötäpäivään kiertävä negatiivinen. Kokonaismomentti on momenttien summa etumerkkeineen.
+- Sopimuksen mukaan vastapäivään kiertävä momentti on positiivinen ja myötäpäivään kiertävä negatiivinen. Kokonaismomentti on momenttien summa etumerkkeineen.
 - Jos akselin ympäri kiertyvään, levossa olevaan kappaleeseen vaikuttava kokonaismomentti ei ole nolla, kappale alkaa kiertyä.

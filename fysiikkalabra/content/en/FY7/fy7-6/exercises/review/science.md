@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 574c3b0fd8089813
+CONTENT-HASH: 635d1057b6763fcf
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta review: only the diff and what it touches were judged. Hash identical at the start and the end.
-- L2-04: the claim that the braking force also falls is gone. "The power falls as the speed falls: P = Fv" holds for an eddy-current brake below and above its critical speed. The answer 4.17 MW is right (hundreds of heaters of 6-10 kW).
-- L2-02, value 0.001: 0.015 V / 15 ohm = 0.001 A, so "you used the voltage of one turn only" now names the right error.
-- All 11 `mistakes` values in 9 tasks recomputed in one script from the task text: each is the result of the error its feedback names, and none is within the tolerance of the right answer. The 9 answers agree within 1.5 %.
-- Both Polish items of the previous report are settled.
+- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
+- L3-06: "an aluminium tube" fits, the graph alone gives the force; 0.4415 N : 1.6 N·s/m = 0.276 m/s.
+- L2 power: 0.40 N · 0.25 m/s = 0.10 W; $1.0 \cdot 10^2$ mW now shows two figures.
+- Tangent and secant: for an exponential approach the symmetric secant is about 7 % steeper, so "slightly greater" is right.
+- Sheet task: sum of the ratios 4.8055, k = 1.201 W/mm², 0.147 W; the induced electric field is proportional to the thickness, right.
+- L3-01: $m_\text{tube}$ is used in every step; ΔT = 0.0727 K.

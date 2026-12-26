@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e1e92ffeb710a2c8
+CONTENT-HASH: f89b35b1b25b1f96
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- solutions.md:187 (r² against U, Periaate) — the only place where the change to |q| was missed; the Kaava step two rows below has |q| — "josta $v = qBr : m$" → "josta $v = |q|Br : m$".
 
 ## Checked
-- Delta review: only the diff in exercises.json and solutions.md was judged; the rest stands as approved earlier.
-- L1-06 and L2-07 (feedback and solutions): the magnetic force does no work and does not change the speed, it only turns the velocity. Right, and consistent with $qvB = mv^2 : r$ in the same solutions. The options stay wrong; one correct option each.
-- Searched the set for other accelerate/brake wordings: what is left is in wrong options, about an electric field or voltage, or names a force drawn along the velocity (L2-08). None denies the normal acceleration.
-- Mistake values recomputed (feedback now with typeset factors): without $2\pi$ 0.2843 ns (answer 1.8); without $\tfrac{1}{2}$ 4.57 cm (6.46); angular frequency 143.6 instead of 22.9 MHz. The factors named are right.
-- L2-05: $\tfrac{1}{2}mv^2 = 209$ eV, about 210 eV. The collision-free travel is no longer derived from the energy, which is right: the vacuum is the reason.
-- Hash identical at the start and the end.
+- Delta review: only the diff and the tasks it touches were judged; the rest stands as approved earlier.
+- |q| in F = |q|vB, r = mv : (|q|B), T = 2πm : (|q|B) and in the velocity selector is right for both signs and matches the lesson; "varauksen suuruus" is right for the electron.
+- q without bars remains in qU and in r = (1/B)√(2mU/q), used only for positive ions, where |q| = q: no error.
+- L1-02 7.58 mm, L1-07 0.4265 mT, L1-08 1.786 ns recomputed; r = 1.4215 mm, and its circumference over the speed gives 1.786 ns.
+- Cyclotron: v = 1.915 · 10⁷ m/s, E_k = 3.07 · 10⁻¹³ J, period 6.56 · 10⁻⁸ s, v : c = 0.064; the answer 1.92 · 10⁷ m/s is the same value rounded.
+- 32 · 9.61 · 10⁻¹⁵ J = 3.08 · 10⁻¹³ J, "lähes sama" is right.
+- Order of magnitude: the limit of about 3 (√10 ≈ 3.2) is the rule the FY1 chapter teaches; 5.8 cm → 10⁻¹ m.
+- "elektronin nopeus on kohtisuorassa" is right: a direction belongs to the velocity.
+- answers.py runs. Hash identical at the start and the end.

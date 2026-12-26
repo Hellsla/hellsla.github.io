@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c3e3ca917bcc5298
+CONTENT-HASH: 0b8d25c3f8db29aa
 
 ## Blocking
+None.
 
 ## Polish
-- The theory's AA battery sentence and the exit ticket still say each coulomb brings or gets 1.5 J; right as bookkeeping, but the per-coulomb wording would match the new text.
+None.
 
 ## Checked
-batch delta review: recomputed 36 · 8.0 · 1500 = 432 000 J = 432 kJ ≈ 0.12 kWh, Q = 12 000 C; 'per coulomb' matches the definition U = E/Q. Figure changes are listed as teacher-approved without a diff and were not judged again.
+- batch delta review: the diff read. The new request matches the existing criterion, and the model answer says "mallin arvoissa". "Jokaista coulombia kohti siirtyy 36 J" is the right meaning of voltage in the feedback and the solution; no old "coulombi siirtää" wording found in the FY6 texts. Recomputed 36 V · 8,0 A · 1500 s = 432 kJ and 2,00 C : 10,0 s = 0,200 A.

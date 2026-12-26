@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 09dabc4e5249199c
+CONTENT-HASH: 141cd0bff0b4f5c6
 
 ## Blocking
 (none)
@@ -8,5 +8,5 @@ CONTENT-HASH: 09dabc4e5249199c
 (none)
 
 ## Checked
-- The Periaate step no longer uses tehollinen arvo or tehokerroin and needs only what the lesson teaches; the calculation is unchanged.
-- Figure fy6-16/talo-ex is teacher-approved.
+- Delta: the case fix in L3-05, the time-interval conversion, "Taulukon lukeminen" and the figure-count justifications are clear and followable.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

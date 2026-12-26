@@ -164,7 +164,7 @@ E_\text{k} &= \tfrac{1}{2} \cdot 0.057\,\text{kg} \cdot (2.91\,\text{m/s})^2 \\
 E_\text{p} &= 0.057\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 1.36\,\text{m} \\
 &= 0.760\,\text{J} \\
 E_\text{mech} &= 0.241\,\text{J} + 0.760\,\text{J} \\
-&= 1.001\,\text{J}
+&= 1.002\,\text{J}
 \end{aligned}
 ```
 Similarly for the other moments (in joules):
@@ -174,14 +174,14 @@ t\,(\text{s}) & E_\text{k} & E_\text{p} & E_\text{mech} \\ \hline
 0.0 & 0.000 & 1.007 & 1.007 \\
 0.1 & 0.027 & 0.979 & 1.006 \\
 0.2 & 0.113 & 0.895 & 1.008 \\
-0.3 & 0.241 & 0.760 & 1.001 \\
+0.3 & 0.241 & 0.760 & 1.002 \\
 0.4 & 0.445 & 0.570 & 1.015 \\
 0.5 & 0.679 & 0.324 & 1.003 \\
 0.6 & 0.999 & 0.022 & 1.021
 \end{array}
 ```
 Part b): the kinetic energy grows from almost zero to about one joule, the potential energy decreases by the same amount, and their sum, the mechanical energy, stays almost the same. It varies by less than $1.5\,\%$ of the mean, which is of the order of the measurement error.
-Part c): the sum of the mechanical energies is $7.061\,\text{J}$, so $E_{\text{mech,av}} = 7.061\,\text{J} : 7 \approx 1.009\,\text{J}$.
+Part c): the sum of the mechanical energies is $7.062\,\text{J}$, so $E_{\text{mech,av}} = 7.062\,\text{J} : 7 \approx 1.009\,\text{J}$.
 **Answer:** $1.0\,\text{J}$, two significant figures like the mass $0.057\,\text{kg}$.
 **Reasonableness:** At the start the ball is at rest at a height of $1.80\,\text{m}$, so $$\begin{aligned} &E_\text{mech} = m g h \\ &= 0.057\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &\cdot 1.80\,\text{m} \\ &\approx 1.01\,\text{J} \end{aligned}$$, the same as the mean. At the last moment the ball is almost at the floor, and almost all the energy is kinetic energy.
 

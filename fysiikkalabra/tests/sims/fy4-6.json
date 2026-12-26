@@ -152,5 +152,52 @@
   "expected": 1,
   "tol": 0,
   "note": "components checkbox reaches simState"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],40); I(L[0],'2'); I(L[1],'kumi'); I(L[2],'1'); document.querySelector('#sim-root button').click();",
+  "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.v : null), 3500))",
+  "expected": 1.838,
+  "tol": 0.001,
+  "note": "rubber on wood, 40°, 2 kg: every mass slides the same 0,94 m, so v = √(2as) = 1,84 m/s"
+ },
+ {
+  "expr": "window.simState.d",
+  "expected": 0.94,
+  "tol": 0.001,
+  "note": "the slide distance does not depend on the mass or the width of the screen"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],40); I(L[0],'4'); I(L[1],'kumi'); I(L[2],'1'); document.querySelector('#sim-root button').click();",
+  "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.v : null), 3500))",
+  "expected": 1.838,
+  "tol": 0.001,
+  "note": "rubber on wood, 40°, 4 kg: every mass slides the same 0,94 m, so v = √(2as) = 1,84 m/s"
+ },
+ {
+  "expr": "window.simState.d",
+  "expected": 0.94,
+  "tol": 0.001,
+  "note": "the slide distance does not depend on the mass or the width of the screen"
+ },
+ {
+  "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.alpha.input.value='27'; a.pinta.input.value='puu'; for (const k of ['alpha','pinta']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[2]; s.value='1'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ if (window.simState.done) requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
+  "expr": "(() => { const S=window.simState; return S.vTipX>=0 && Math.abs(S.vArrow-21*S.v)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the end of the slide at 27° the velocity arrow is proportional to v and its head is inside the picture"
+ },
+ {
+  "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.alpha.input.value='35'; a.pinta.input.value='puu'; for (const k of ['alpha','pinta']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[2]; s.value='1'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ if (window.simState.done) requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
+  "expr": "(() => { const S=window.simState; return S.vTipX>=0 && Math.abs(S.vArrow-21*S.v)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the end of the slide at 35° the velocity arrow is proportional to v and its head is inside the picture"
+ },
+ {
+  "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.alpha.input.value='45'; a.pinta.input.value='puu'; for (const k of ['alpha','pinta']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[2]; s.value='1'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ if (window.simState.done) requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
+  "expr": "(() => { const S=window.simState; return S.vTipX>=0 && Math.abs(S.vArrow-21*S.v)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the end of the slide at 45° the velocity arrow is proportional to v and its head is inside the picture"
  }
 ]

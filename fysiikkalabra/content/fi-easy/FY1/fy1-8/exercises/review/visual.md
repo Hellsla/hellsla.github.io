@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e3af0eb1893916e1
+CONTENT-HASH: 69a903dcb2a9a0aa
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md line 109 (8-19) — "Lukemien tarkkuuden perusteella lukeman epävarmuus" repeats "lukema" — write "Lukematarkkuuden perusteella epävarmuus on noin $0{,}1\,\text{K}$."
+- none
 
 ## Checked
-- Delta: built page at 390 px, tasks 8-7, 8-10 and 8-19 with solutions open; longer options wrap inside their rows, chains readable, nothing clipped.
+- Delta, 390 px: own element captures of tasks 8-4, 8-10, 8-11, 8-13, 8-17, 8-18, 8-21 from the current preview/fi-easy page, every solution and choice feedback open; new figure text and layout judged there.
+- 1280 px: fy1-8-open-exercises-L2-1280-3 (layout survived).
+- New typed-answer mistake feedback (hidden until a wrong answer) judged from the diff only.
+- No KaTeX errors or horizontal overflow on the captured cards.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -135,3 +135,13 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 - 110.9 Yhteiset: PED, STYLE, UX-10…15, QA-01, -02 ja -06; vastausruutu, joka näyttää a-kohdan c-kohdan sijasta (fy3-14-L3-04); sisäiset merkinnät ja tavutusvihjeet (arvion kohdat 28–29). **Varattu: claude/korjauslista-yhteiset**
 - 110.10 Selaintestaus: SIM-01…10 ja UX-01…09. **Varattu: claude/korjauslista-selain**
 - 110.11 Arvion todennäköisistä ongelmista opettajalle lista niistä, jotka muuttaisivat vastausta tai opetettavaa sisältöä; ei korjauksia ennen hyväksyntää.
+
+## 111. Simulaatioiden viimeistely FY1–FY8 (opettaja 2026-12-25, B 1034; ohje `docs/audits/2026-12-25-simulaatiot/README.md`)
+
+- 111.1–111.4 Lukijat (vain raportit): FY1–FY3 · FY4–FY5 · FY6 · FY7–FY8; työvaiheet 1, 2, 4, 5, 7 ja 8. **Varattu: claude/sim-luku-1 … claude/sim-luku-4**
+- 111.5 Yhteiset (jaettu): kirjaston haku ja suodattimet, CSV-vienti kokeisiin, opettajan demonstraatiotila, puuttuvat testit; ulkoasu ja tekstit opettajalle ennen yhdistämistä. **Varattu: claude/sim-yhteiset**
+- 111.6 Korjaukset kurssi kerrallaan raporttien mukaan, kun jonon 110 kurssihaara on valmis: P0 → P1 → P2.
+- 111.7 Loppuraportti simulaatiokohtaisesti (ongelma, korjaus, perustelu, testit, jäljellä).
+
+## 115. Henkilökohtainen oppimisen ohjaus, pilotti FY4 luvut 1–3 (opettaja 2026-12-26 "laita muistiin"; brief `docs/briefs/henkilokohtainen-ohjaus-2026-12-26.md`)
+**EI ALOITETTU.** Suoritettujen ja osattujen tehtävien erottaminen, hajautettu kertaus "Muistatko vielä?" ja itsearviointimatriisi, joka ohjaa harjoitteluun. Yksi järjestelmä nykyisten osien päälle, ei rinnakkaista. Jaettu muutos: alkaa aikaisintaan, kun rivien 110, 111 ja 114 paketit ovat mainissa. Liittyy riveihin 25, 82.4 ja 86.11–86.12. Ei julkaista ilman opettajan lupaa.

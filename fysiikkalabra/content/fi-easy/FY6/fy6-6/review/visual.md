@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f591e95766d0fda4
+CONTENT-HASH: ca3046d3b5cc156a
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] theory-1280-2: the heading "Vastuksen lämpeneminen tasaantuu" sits apart from its paragraph, beside the tall photo caption (shared layout component).
+- None.
 
 ## Checked
-- batch delta review: sim-390, fig-1..5-390, fig-row-1280, theory-1280-1..2, open-ennusta-1280, stage-herata-390, stage-ennusta-390-1, text diff (feedback and model from source).
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: the diff; fy6-6-sim-390, fig-1–5-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.
