@@ -35,7 +35,7 @@ Pilotti: fy3-1 (massa ja paino), fy4-4 (Newtonin II laki) ja fy5-1 (momentti). M
 - Tarkistukset: `python scripts/test_oppituntikalvot.py` (parit, avainsanat, paljastusvaiheet, kuvat, päällekkäisyydet,
   linkit, kielen vaihto, lukutila ja puhelin).
 
-## Uudet näkyvät tekstit (hyväksyttävä ennen julkaisua)
+## Uudet näkyvät tekstit (hyväksytty, B 1101)
 
 Luettelo ja alarivi:
 
