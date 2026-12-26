@@ -146,10 +146,10 @@ $$
 **Reasonableness:** The heat capacity of the water is about 7.5 times that of the ladle, so the ladle cools by about $68\,\text{K}$ but the water warms by only about $9\,\text{K}$. The mean of the temperatures, $56.5\,{}^\circ\text{C}$, would be wrong.
 
 ## fy3-6-L2-05
-**Given:** $m = 0.50\,\text{kg}$, $P = 100\,\text{W}$; the ends of the line $(0\,\text{s};\ 20.0\,{}^\circ\text{C})$ and $(300\,\text{s};\ 34.5\,{}^\circ\text{C})$; all the energy of the resistor is transferred to the liquid
+**Given:** $m = 0.50\,\text{kg}$, $P = 100\,\text{W}$; the ends of the line $(0\,\text{s};\ 20.0\,{}^\circ\text{C})$ and $(300\,\text{s};\ 34.2\,{}^\circ\text{C})$; all the energy of the resistor is transferred to the liquid
 **Find:** the specific heat capacity of the liquid $c$ in $\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Principle:** At constant power the quantity of heat transferred to the liquid is $Q = P t$. When the phase does not change, $Q = c m \Delta T$, so $P t = c m \Delta T$.
-**Reading the graph:** The points lie close to the line: the line gives $25.8\,{}^\circ\text{C}$ at $120\,\text{s}$ and $31.6\,{}^\circ\text{C}$ at $240\,\text{s}$, as in the table. The ends of the line give the change in temperature $\Delta T = 34.5\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 14.5\,\text{K}$ in the time $\Delta t = 300\,\text{s}$, so the slope is $\dfrac{\Delta T}{\Delta t} = \dfrac{14.5\,\text{K}}{300\,\text{s}} = 0.04833\,\tfrac{\text{K}}{\text{s}}$.
+**Reading the graph:** The points lie close to the line: the line gives $25.7\,{}^\circ\text{C}$ at $120\,\text{s}$ and $31.4\,{}^\circ\text{C}$ at $240\,\text{s}$, and the table has $25.6\,{}^\circ\text{C}$ and $31.3\,{}^\circ\text{C}$. The ends of the line give the change in temperature $\Delta T = 34.2\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 14.2\,\text{K}$ in the time $\Delta t = 300\,\text{s}$, so the slope is $\dfrac{\Delta T}{\Delta t} = \dfrac{14.2\,\text{K}}{300\,\text{s}} = 0.04733\,\tfrac{\text{K}}{\text{s}}$.
 **Formula:** $$\begin{aligned} E &= P \Delta t \\
 Q &= c m \Delta T \\
 Q &= E \\
@@ -159,14 +159,14 @@ c &= \dfrac{P \Delta t}{m \Delta T} \\
 \end{aligned}
 $$
 **Conversions:** The power $100\,\text{W} = 100\,\tfrac{\text{J}}{\text{s}}$ and the time in seconds are in SI units, so no conversions are needed. The change in temperature is the same in degrees Celsius and in kelvins.
-**Substitution:** $c = \dfrac{100\,\tfrac{\text{J}}{\text{s}}}{0.50\,\text{kg} \cdot 0.04833\,\tfrac{\text{K}}{\text{s}}} = 4138\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
-**Answer:** $4100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, two significant figures as in the mass $0.50\,\text{kg}$.
+**Substitution:** $c = \dfrac{100\,\tfrac{\text{J}}{\text{s}}}{0.50\,\text{kg} \cdot 0.04733\,\tfrac{\text{K}}{\text{s}}} = 4225\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
+**Answer:** $4200\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, two significant figures as in the mass $0.50\,\text{kg}$.
 
 b) The liquid is water, because the table value $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ differs from the result by only about $1\,\%$, and the values of the other substances in the table ($2100$ or less) are not close.
 
 c) Heat losses can be reduced with insulation and a lid on the calorimeter: then heat does not escape to the surroundings and the liquid does not evaporate, so a larger share of the energy of the resistor raises the temperature of the liquid and $c$ does not come out too large.
 
-**Reasonableness:** Energy balance: the resistor gives $100\,\text{W} \cdot 300\,\text{s} = 30\,000\,\text{J}$, and the liquid receives $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.50\,\text{kg} \cdot 14.5\,\text{K} = 30\,378\,\text{J}$. The numbers differ by about $1\,\%$, which is the size of the scatter of the measurements, so the losses in this interval are small.
+**Reasonableness:** Energy balance: the resistor gives $100\,\text{W} \cdot 300\,\text{s} = 30\,000\,\text{J}$, and the liquid receives $4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.50\,\text{kg} \cdot 14.2\,\text{K} = 29\,749\,\text{J}$. The difference is about $1\,\%$, so the losses in this interval are small, and the calculated $c$ is slightly greater than the table value.
 
 ## fy3-6-L2-06
 **Given:** in each $m = 0.40\,\text{kg}$, the same power $P$ and the same time; in $120\,\text{s}$ the temperature of liquid A rises from $20.0\,{}^\circ\text{C}$ to $38.1\,{}^\circ\text{C}$ and that of liquid B from $20.0\,{}^\circ\text{C}$ to $29.0\,{}^\circ\text{C}$; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ for water
@@ -198,7 +198,7 @@ T &= \dfrac{\begin{array}{c} c_\text{c} m_\text{c} T_\text{c} \\ + c_\text{w} m_
 \end{aligned}
 $$
 **Conversions:** The heat capacities are $c_\text{c} m_\text{c} = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.20\,\text{kg} = 77\,\tfrac{\text{J}}{\text{K}}$ and $c_\text{w} m_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.50\,\text{kg} = 2095\,\tfrac{\text{J}}{\text{K}}$. The temperatures can be substituted in degrees Celsius, because the result is a weighted mean.
-**Substitution:** The numerator is $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\text{J}$ and the denominator $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, so $T = \dfrac{49\,600\,\text{J}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22.84\,{}^\circ\text{C}$
+**Substitution:** The numerator is $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}$ and the denominator $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, so $T = \dfrac{49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22.84\,{}^\circ\text{C}$
 **Answer:** $23\,{}^\circ\text{C}$, two significant figures as in the mass $0.20\,\text{kg}$ and the temperature $20\,{}^\circ\text{C}$.
 **Reasonableness:** The result is between the initial temperatures and only about $2.8\,\text{K}$ above the initial temperature of the water. Energy balance: the copper gives out $77\,\tfrac{\text{J}}{\text{K}} \cdot 77.2\,\text{K} \approx 5.9\,\text{kJ}$ and the water receives $2095\,\tfrac{\text{J}}{\text{K}} \cdot 2.84\,\text{K} \approx 5.9\,\text{kJ}$. The student's $60\,{}^\circ\text{C}$ would require the water to receive $2095\,\tfrac{\text{J}}{\text{K}} \cdot 40\,\text{K} = 84\,\text{kJ}$, but the copper can give out at most $77\,\tfrac{\text{J}}{\text{K}} \cdot 80\,\text{K} \approx 6\,\text{kJ}$.
 

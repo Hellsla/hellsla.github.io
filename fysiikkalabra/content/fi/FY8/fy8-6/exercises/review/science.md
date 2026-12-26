@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9e5406429577aead
+CONTENT-HASH: fb63e5cc67620093
 
 ## Blocking
 
 ## Polish
-- exercises.json, L1-06 last option's feedback — "Kynnysjännite on fotonin syntymisen ehto" is sharper than the new "fotoneja ei juuri synny" before it — write "Kynnysjännite johtuu fotonin tarvitsemasta energiasta, ei kuoresta".
 
 ## Checked
-- Delta review: L1-06 key, option, feedback and model answer say "runsaasti vasta" and "hyvin vähän", as the lesson's threshold that is not a sharp limit. Exactly one option is right; the shell option is still wrong.
-- L2-01 now asks for the threshold voltage of the stated model eU_k = hc/λ: 2,638 V, key 2,64 V. It no longer asks for a minimum, so ordinary rounding is right; solution and task agree.
-- L2-08: h = 6,376 and Δh = 0,336 (10⁻³⁴ J s), so 6,38 ± 0,34 fits the interval 6,04–6,71; the accepted value is inside.
+- Round: 1.
+- Delta review: the answer line of L2-10.
+- Recomputed: hf/e = 2,8953 V; minus 2,80 V = 0,0953 V, which is 0,10 V to hundredths.
+- A difference keeps the decimals of its terms, so hundredths are the right precision; the line crosses a grid point at (7,0; 2,80), so the reading supports it.
+- Key 0,095 with 10 % accepts 0,0855–0,1045 V: both 0,10 and 0,095 pass.
 - Hash the same at start and end.

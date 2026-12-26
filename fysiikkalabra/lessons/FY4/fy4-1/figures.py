@@ -258,8 +258,11 @@ def opt_same():
 
 
 def opt_b_longer():
-    return _pair_option("fy41-opt-b-longer", "Molemmat suorat lähtevät origosta ja ovat yhtä jyrkät. A:n suora ulottuu hetkeen 6 s (18 metriin) ja B:n suora hetkeen 10 s (30 metriin).",
+    svg = _pair_option("fy41-opt-b-longer", "Molemmat suorat lähtevät origosta ja ovat yhtä jyrkät. A:n suora ulottuu hetkeen 6 s (18 metriin) ja B:n suora hetkeen 10 s (30 metriin).",
                         3, 3, 6, 10, "two")
+    on_line, under = '<foreignObject x="332.5" y="192"', '<foreignObject x="332.5" y="214"'
+    assert on_line in svg
+    return svg.replace(on_line, under)          # A ends on the line of B: its letter goes below the line
 
 
 FIGURES = {"hero": hero, "displacement": displacement, "round-trip": round_trip, "graph-slope": graph_slope, "jogger-graph": jogger_graph, "pick-falling": pick_falling,

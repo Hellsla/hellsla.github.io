@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a0a894d4f65bdfa2
+CONTENT-HASH: 9c5c9efe25200dc9
 
 ## Blocking
 
 ## Polish
-- content/en/FY8/fy8-9/exercises/solutions.md, order-of-magnitude solution — "The limit of an order of magnitude is about $3$" is unclear English. — "A number is rounded up to the next power of ten when its factor is greater than about $3$ ($\sqrt{10} \approx 3.2$; chapter *Physics as a science and the scales of the universe*)."
-- content/en/FY8/fy8-9/exercises/exercises.json, background-radiation task c) — "standard deviation" is followed by "relative scatter" (and the solution says "scatter"), two names for one thing. — "The random scatter (standard deviation) of a pulse count is about $\sqrt{N}$, so ..."
+- content/en/FY8/fy8-9/exercises/solutions.md:444 — the reading note says the 2 % tolerance separates the result from 73.7 s, while the new answer line gives an uncertainty of about ±5 s, which covers 73.7 s; a student may find this contradictory — add that the ±5 s is the random variation of a repeated measurement, whereas the 2 % check applies to these given readings.
 
 ## Checked
-- Delta review: the added derivation $e^{-\lambda_\text{phys} t} \cdot e^{-\lambda_\text{bio} t}$ makes the adding of decay constants followable, in the task and in the solution; the answer is not disclosed.
-- The activity principle now defines $\lambda$ per unit of time.
-- The corrected reasonableness check ($8\,\%$ per day, $0.917^8 \approx 0.50$) is right and clearer.
-- The added pulse-rate scatter and the order-of-magnitude limit help the student follow.
-- No captures opened.
+- Delta review of the changed lines only; no captures opened (plain prose changes).
+- L2-09: about 71 s (70.9 also accepted) lies inside the task tolerance of 2 %.
+- The uncertainty estimate (√58 ≈ 8 counts, about ±5 s) is stated in words a student can follow and is of the right size.

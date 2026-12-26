@@ -140,7 +140,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{MJ}$",
-          "feedback": "Correct: the mass of the petrol is about $50\\,\\textsf{l} \\cdot 0.75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ and the heating value about $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, so about $1500\\,\\text{MJ}$ is released, that is thousands of megajoules.",
+          "feedback": "Correct: the mass of the petrol is about $50\\,\\textsf{l} \\cdot 0.75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ and the heating value about $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, so about $1500\\,\\text{MJ}$ is released, that is over a thousand megajoules.",
           "correct": true
         },
         {

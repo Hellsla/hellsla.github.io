@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 71dc77835b1650ce
+CONTENT-HASH: 6c3161111e1e4bbc
 
 ## Blocking
-None.
 
 ## Polish
-- none
 
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L2-07), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- Delta review of the packet's diff.
+- Own 390 px element captures of the current preview/fi-easy (card's answer and solution open): fy6-13-L2-05 changed Vastaus; fy6-13-L3-05 changed Mallivastaus c) ($\approx 2{,}67$, $\left(\tfrac{60}{14}\right)^2$), which reads cleanly.
+- No KaTeX error, no horizontal overflow.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

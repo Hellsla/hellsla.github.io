@@ -348,7 +348,7 @@
       "figure": "fy3-3/extrapolation-points",
       "answer": -272.727,
       "unit": "°C",
-      "tolerance": 0.05
+      "tolerance": 0.08
     },
     {
       "id": "fy3-13-L2-10",

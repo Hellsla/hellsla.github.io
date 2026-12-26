@@ -209,7 +209,7 @@ def shifts():
         f.arrow(px + ux * 18, py + uy * 18, tx - ux * 16, ty - uy * 16, colr, 3, 12)
         f.tex(tx + lx, ty + ly, lab, anc, colr)
     f.path(f"M{n(px + 10)},{n(py - 17)} A 14 14 0 1 1 {n(px + 17)},{n(py - 6)}", stroke=GAMMA, w=2.5)
-    f.tex(px + 30, py - 30, r"\gamma", "start", GAMMA)
+    f.tex(px + 42, py - 26, r"\gamma", "start", GAMMA)       # outside the loop arrow
     # axes
     f.arrow(x0, y0 + 6 * s + 18, x0 + 6 * s + 30, y0 + 6 * s + 18, INK, 2.5, 13)
     f.tex(x0 + 6 * s + 36, y0 + 6 * s + 18, "N", "start")

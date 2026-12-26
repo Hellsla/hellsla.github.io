@@ -213,15 +213,7 @@ def tv_graph():
     return out
 
 
-def strobe():
-    """The page's figure with the divider a little higher, clear of the enlarged label under it."""
-    svg = _page("strobe", (0, 0, 600, 368))
-    out = svg.replace('y1="196" x2="576" y2="196"', 'y1="188" x2="576" y2="188"')
-    assert out != svg
-    return out
-
-
-FIGURES = {"strobe": strobe, "tv-graph": tv_graph, "tangent": lambda: _page("tangent", (30, 0, 560, 340)),
+FIGURES = {"strobe": lambda: _page("strobe", (0, 0, 600, 368)), "tv-graph": tv_graph, "tangent": lambda: _page("tangent", (30, 0, 560, 340)),
            "title": title, "opt-up": lambda: _opt("up", "kiihtyvyys ylöspäin"), "opt-zero": lambda: _opt("zero", "kiihtyvyys nolla"),
            "opt-down": lambda: _opt("down", "kiihtyvyys g alaspäin"), "opt-less": lambda: _opt("less", "kiihtyvyys alaspäin ja pienempi kuin g"),
            "secant": secant, "signs": signs, "drop": drop, "throw": throw, "fit": fit, "bike": bike, "bridge": bridge, "seconds": seconds}

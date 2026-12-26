@@ -190,10 +190,10 @@ fy4-13	388	\phantom{a} = \frac{0{,}60\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{1{,
 fy4-13	388	\phantom{a} \approx 2{,}80\,\text{m/s}^2	\phantom{a} \approx 2.80\,\text{m/s}^2					
 fy4-13	388	T = m_1 a = 1{,}5\,\text{kg} \cdot 2{,}803\,\text{m/s}^2	T = m_1 a = 1.5\,\text{kg} \cdot 2.803\,\text{m/s}^2					
 fy4-13	388	\phantom{T} \approx 4{,}20\,\text{N}	\phantom{T} \approx 4.20\,\text{N}					
-fy4-14	228	\overline{G} + \overline{F}_\text{v} = m\overline{a}	\overline{G} + \overline{F}_\text{v} = m\overline{a}					
-fy4-14	441	mg - F_\text{v} = ma	mg - F_\text{v} = ma					
-fy4-14	441	a = \frac{mg - F_\text{v}}{m}	a = \frac{mg - F_\text{v}}{m}					
-fy4-14	455	a = \frac{mg - F_\text{v}}{m}	a = \frac{mg - F_\text{v}}{m}					
+fy4-14	228	\overline{G} + \overline{F}_\text{v} = m\overline{a}	\overline{G} + \overline{F}_\text{d} = m\overline{a}					
+fy4-14	441	mg - F_\text{v} = ma	mg - F_\text{d} = ma					
+fy4-14	441	a = \frac{mg - F_\text{v}}{m}	a = \frac{mg - F_\text{d}}{m}					
+fy4-14	455	a = \frac{mg - F_\text{v}}{m}	a = \frac{mg - F_\text{d}}{m}					
 fy4-14	455	mg = 85{,}0\,\text{kg}\cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}	mg = 85.0\,\text{kg}\cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}					
 fy4-14	455	\phantom{mg} = 833{,}85\,\text{N}	\phantom{mg} = 833.85\,\text{N}					
 fy4-14	455	a = \frac{833{,}85\,\text{N} - 2400\,\text{N}}{85{,}0\,\text{kg}}	a = \frac{833.85\,\text{N} - 2400\,\text{N}}{85.0\,\text{kg}}					

@@ -229,7 +229,7 @@ def kuvaaja():
         v = F_mN(20, 20, r)
         ax.point(r, v, INK)
         f.tex(ax.X(r) + 14, ax.Y(v) - 30, lab, "start", w=44)
-    f.tex(ax.X(3) + 64, ax.Y(4.0) + 4, r"4{,}0\,\text{mN}", "start", MUTED, w=110)
+    f.tex(ax.X(3) + 14, ax.Y(4.0) + 4, r"4{,}0\,\text{mN}", "start", MUTED, w=110)
     ax.guide(3, F_mN(20, 20, 3))
     return f.svg()
 

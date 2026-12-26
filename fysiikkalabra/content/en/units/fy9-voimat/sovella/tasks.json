@@ -897,7 +897,7 @@
         "fy4-2"
       ],
       "figure": "fy4-14/hyppy-vt-points",
-      "text": "The mass of a skydiver with the equipment is $75\\,\\text{kg}$. She jumps from an aeroplane and falls belly down before she opens the canopy. The graph shows her speed downwards as a function of time. Assume that the magnitude of air resistance is directly proportional to the square of the speed, $F_\\text{v} = kv^2$, and that her position stays the same. Choose downwards as the positive direction.",
+      "text": "The mass of a skydiver with the equipment is $75\\,\\text{kg}$. She jumps from an aeroplane and falls belly down before she opens the canopy. The graph shows her speed downwards as a function of time. Assume that the magnitude of air resistance is directly proportional to the square of the speed, $F_\\text{d} = kv^2$, and that her position stays the same. Choose downwards as the positive direction.",
       "parts": [
         {
           "id": "a",
@@ -948,7 +948,7 @@
           "text": "Estimate the magnitude of air resistance at the moment $8\\,\\text{s}$ using the average acceleration $a_2$ of part a.",
           "hints": [
             "Which forces act on the skydiver, and what is the net force when the acceleration is small?",
-            "Downwards positive: $mg - F_\\text{v} = ma$. So air resistance is the difference between the weight and the net force.",
+            "Downwards positive: $mg - F_\\text{d} = ma$. So air resistance is the difference between the weight and the net force.",
             "Use the value $a_2$ of part a as the acceleration. Calculate the weight $mg$ and the net force $ma_2$ separately and subtract one from the other."
           ],
           "answer": {
@@ -960,17 +960,17 @@
             {
               "key": "fbd_equations",
               "points": 1,
-              "detail": "Downwards positive: $mg - F_\\text{v} = ma$"
+              "detail": "Downwards positive: $mg - F_\\text{d} = ma$"
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$F_\\text{v} = m(g - a)$"
+              "detail": "$F_\\text{d} = m(g - a)$"
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\nF_\\text{v} &= 75.0\\,\\text{kg} \\\\\n&\\quad \\cdot (9.81\\,\\text{m/s}^2 \\\\\n&\\qquad - 1.5\\,\\text{m/s}^2) \\\\\n&\\approx 623\\,\\text{N}\n\\end{aligned}\n$$; $F_\\text{v} \\approx 6.2 \\cdot 10^2\\,\\text{N}$ to two significant figures."
+              "detail": "$$\n\\begin{aligned}\nF_\\text{d} &= 75.0\\,\\text{kg} \\\\\n&\\quad \\cdot (9.81\\,\\text{m/s}^2 \\\\\n&\\qquad - 1.5\\,\\text{m/s}^2) \\\\\n&\\approx 623\\,\\text{N}\n\\end{aligned}\n$$; $F_\\text{d} \\approx 6.2 \\cdot 10^2\\,\\text{N}$ to two significant figures."
             },
             {
               "key": "reasonableness",
@@ -987,7 +987,7 @@
           "hints": [
             "What happens to the acceleration and the net force at terminal velocity? How is air resistance then related to the weight?",
             "At terminal velocity $kv_\\text{t}^2 = mg$. The coefficient $k$ stays the same because the posture does not change, so it can be determined from another moment.",
-            "Calculate $k = F_\\text{v}/v^2$ at $8\\,\\text{s}$: the air resistance is from part b and the velocity is read from the graph. Then solve $v_\\text{t}$."
+            "Calculate $k = F_\\text{d}/v^2$ at $8\\,\\text{s}$: the air resistance is from part b and the velocity is read from the graph. Then solve $v_\\text{t}$."
           ],
           "answer": {
             "value": 48.35,
@@ -998,7 +998,7 @@
             {
               "key": "equation",
               "points": 2,
-              "detail": "At terminal velocity air resistance equals the weight: $kv_\\text{t}^2 = mg$. At $8\\,\\text{s}$, $F_\\text{v} = kv^2$ holds, so $$\n\\begin{aligned}\nv_\\text{t} &= v\\sqrt{\\dfrac{mg}{F_\\text{v}}}\n\\end{aligned}\n$$."
+              "detail": "At terminal velocity air resistance equals the weight: $kv_\\text{t}^2 = mg$. At $8\\,\\text{s}$, $F_\\text{d} = kv^2$ holds, so $$\n\\begin{aligned}\nv_\\text{t} &= v\\sqrt{\\dfrac{mg}{F_\\text{d}}}\n\\end{aligned}\n$$."
             },
             {
               "key": "calculation",

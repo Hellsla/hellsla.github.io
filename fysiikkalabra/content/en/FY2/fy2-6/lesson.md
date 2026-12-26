@@ -9,7 +9,7 @@
 ## Key idea
 A power plant does not produce energy out of nothing. It converts the energy of a natural resource into electricity and often also into heat. The kinetic energy of falling water and wind, the radiant energy of the Sun, the nuclear energy of uranium and the chemical energy of fuel all travel through a turbine and generator or a solar panel into the electricity grid. Energy is conserved, but some of it always ends up as heat in the surroundings (chapter *Efficiency*).
 
-<svg data-fig="plants" viewBox="0 0 600 366" role="img" aria-label="Schematic diagram: five ways of producing electricity. Falling water turns a water turbine and wind turns a rotor, and the shaft of each turns a generator G. Solar radiation hits a solar panel, which produces electricity directly without a generator. The nuclear energy of uranium heats steam in a reactor and the chemical energy of fuel heats steam in a boiler, and the steam turns a turbine and a generator. The grey arrows are the energy of the natural resource, the dark arrows are electricity, and from every plant an orange arrow points downwards: some of the energy ends up as heat in the surroundings. The figure is schematic; the length of the arrows does not show power." style="max-width:100%;font-size:24px">
+<svg data-fig="plants" viewBox="0 0 600 376" role="img" aria-label="Schematic diagram: five ways of producing electricity. Falling water turns a water turbine and wind turns a rotor, and the shaft of each turns a generator G. Solar radiation hits a solar panel, which produces electricity directly without a generator. The nuclear energy of uranium heats steam in a reactor and the chemical energy of fuel heats steam in a boiler, and the steam turns a turbine and a generator. The grey arrows are the energy of the natural resource, the thick line between a device and the generator is a turning shaft, the dark arrows are electricity, and from every plant an orange arrow points downwards: some of the energy ends up as heat in the surroundings. The figure is schematic; the length of the arrows does not show power." style="max-width:100%;font-size:24px">
   <rect x="496" y="14" width="88" height="308" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
   <g transform="rotate(-90 540 168)">
   <foreignObject x="398" y="153.5" width="284" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{electricity}$</div></foreignObject>
@@ -19,9 +19,8 @@ A power plant does not produce energy out of nothing. It converts the energy of 
   <path d="M150,42 L160,42 L160,48 L174,36 L160,24 L160,30 L150,30 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="14" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="21.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{water turbine}$</div></foreignObject>
-  <path d="M386,59 L386,67 L381,67 L390,77 L399,67 L394,67 L394,59 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="414" y1="36" x2="427" y2="36" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M438,36 L426,41.5 L426,30.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M386,59 L386,64 L381,64 L390,72 L399,64 L394,64 L394,59 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="413" y1="36" x2="440" y2="36" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
   <circle cx="456" cy="36" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="443" y="21.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
   <line x1="474" y1="36" x2="483" y2="36" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
@@ -31,9 +30,8 @@ A power plant does not produce energy out of nothing. It converts the energy of 
   <path d="M150,108 L160,108 L160,114 L174,102 L160,90 L160,96 L150,96 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="80" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="87.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{rotor}$</div></foreignObject>
-  <path d="M386,125 L386,133 L381,133 L390,143 L399,133 L394,133 L394,125 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="414" y1="102" x2="427" y2="102" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M438,102 L426,107.5 L426,96.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M386,125 L386,130 L381,130 L390,138 L399,130 L394,130 L394,125 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="413" y1="102" x2="440" y2="102" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
   <circle cx="456" cy="102" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="443" y="87.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
   <line x1="474" y1="102" x2="483" y2="102" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
@@ -43,7 +41,7 @@ A power plant does not produce energy out of nothing. It converts the energy of 
   <path d="M150,174 L160,174 L160,180 L174,168 L160,156 L160,162 L150,162 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="146" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="153.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{solar panel}$</div></foreignObject>
-  <path d="M386,191 L386,199 L381,199 L390,209 L399,199 L394,199 L394,191 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M386,191 L386,196 L381,196 L390,204 L399,196 L394,196 L394,191 Z" fill="#e8590c" stroke-linejoin="round"/>
   <line x1="414" y1="168" x2="483" y2="168" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <path d="M494,168 L482,173.5 L482,162.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <rect x="16" y="212" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
@@ -51,9 +49,8 @@ A power plant does not produce energy out of nothing. It converts the energy of 
   <path d="M150,240 L160,240 L160,246 L174,234 L160,222 L160,228 L150,228 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="212" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="219.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{reactor, turbine}$</div></foreignObject>
-  <path d="M386,257 L386,265 L381,265 L390,275 L399,265 L394,265 L394,257 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="414" y1="234" x2="427" y2="234" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M438,234 L426,239.5 L426,228.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M386,257 L386,262 L381,262 L390,270 L399,262 L394,262 L394,257 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="413" y1="234" x2="440" y2="234" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
   <circle cx="456" cy="234" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="443" y="219.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
   <line x1="474" y1="234" x2="483" y2="234" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
@@ -63,15 +60,14 @@ A power plant does not produce energy out of nothing. It converts the energy of 
   <path d="M150,306 L160,306 L160,312 L174,300 L160,288 L160,294 L150,294 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="278" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="285.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{boiler, turbine}$</div></foreignObject>
-  <path d="M386,323 L386,331 L381,331 L390,341 L399,331 L394,331 L394,323 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="414" y1="300" x2="427" y2="300" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M438,300 L426,305.5 L426,294.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M386,323 L386,328 L381,328 L390,336 L399,328 L394,328 L394,323 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="413" y1="300" x2="440" y2="300" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
   <circle cx="456" cy="300" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="443" y="285.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
   <line x1="474" y1="300" x2="483" y2="300" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <path d="M494,300 L482,305.5 L482,294.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="16" y="323.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$G\text{: generator}$</div></foreignObject>
-  <foreignObject x="300" y="323.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{heat}$</div></foreignObject>
+  <foreignObject x="260" y="337.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{heat to surroundings}$</div></foreignObject>
 </svg>
 
 ### Renewable and non-renewable energy
@@ -110,7 +106,7 @@ Different ways of producing energy are compared with the same questions:
 In 2024 Finland produced about $80\,\text{TWh}$ of electricity in total (Statistics Finland). Nuclear power produced the most, wind power about a quarter, and the share of fossil fuels was only a few per cent. Other sources gave $0.8\,\text{TWh}$. The bars are drawn to scale.
 
 <svg data-fig="fi-bars" viewBox="0 0 600 330" role="img" aria-label="Horizontal bar chart of electricity production in Finland in 2024 by energy source in terawatt-hours (Statistics Finland), to scale: nuclear power 31, wind power 20.2, hydropower 14.1, biofuels 9.5, fossil fuels and peat 3.4 and solar power 0.9. The bar for nuclear power is about two fifths of the total production of 79.9." style="max-width:100%;font-size:24px">
-  <foreignObject x="168" y="5.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E\ (\text{TWh})$</div></foreignObject>
+  <foreignObject x="425" y="301.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$E\ (\text{TWh})$</div></foreignObject>
   <line x1="275" y1="42" x2="275" y2="262" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="380" y1="42" x2="380" y2="262" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="485" y1="42" x2="485" y2="262" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

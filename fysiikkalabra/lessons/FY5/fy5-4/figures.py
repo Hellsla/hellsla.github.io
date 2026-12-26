@@ -428,7 +428,7 @@ def _opt_sumf(fid, label, kind):
     f.path(f"M{n(ex + 14 * ux)},{n(ey + 14 * uy)} L{n(ex - 7 * uy - 2 * ux)},{n(ey + 7 * ux - 2 * uy)} L{n(ex + 7 * uy - 2 * ux)},{n(ey - 7 * ux - 2 * uy)} Z", MUTED)
     px, py = _pos(cx, cy, 0.72 * R, 25)
     if kind == "none":
-        f.tex(px, py + 36, r"\Sigma\overline{F} = \overline{0}", "middle", NET)
+        f.tex(px - 14, py + 36, r"\Sigma\overline{F} = \overline{0}", "middle", NET)
     else:
         dx, dy = {"in": (cx - px, cy - py), "tan": _vdir(25), "out": (px - cx, py - cy)}[kind]
         L = math.hypot(dx, dy); dx, dy = dx / L, dy / L

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f52f78b73d88fd0b
+CONTENT-HASH: 00d3e2187ad37930
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 9-18 Vastaus — after the boxed value the sentence restarts "On lyhin latausaika" — "Lyhin latausaika on $4{,}2\,\text{h}$."
+- none
 
 ## Checked
-- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-02, L2-09; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
+- Delta. Card 9-21 (fy6-9-L3-03): "häviö on alle kymmenesosa siitä" reads naturally; chain and layout intact.
+- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

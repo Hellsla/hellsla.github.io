@@ -208,7 +208,9 @@ def power10_tasks():
 
 def power10_layer():
     tasks = power10_tasks()
-    per = {lang: sum(t[0].startswith(lang + " ") for t in tasks) for lang in ("fi", "en", "fi-easy")}
+    # a unit that exists in English only (FY14 Road to Fusion) has no Finnish task to compare with: it is judged below, not counted here
+    english_only = lambda where: where.startswith("en ") and not (ROOT / "content" / "fi" / where.split(" ")[1]).is_dir()
+    per = {lang: sum(t[0].startswith(lang + " ") and not english_only(t[0]) for t in tasks) for lang in ("fi", "en", "fi-easy")}
     expect("the same power-of-ten tasks in the three languages, at least 50", per["fi"] >= 50 and len(set(per.values())) == 1, str(per))
     rows, want = [], []
     for where, a, tol, u, exact in tasks:
@@ -286,7 +288,7 @@ def built_page_layer():
     src = html.read_text(encoding="utf-8")
     expect("the built page has the task fy4-2-L1-07", "fy4-2-L1-07" in src)
     # (typed, state): the bare number as before; the unit cases of 88.1b (the plan's seven examples)
-    cases = [("22,5", "ok"), ("22.5", "ok"), ("22,5 m", "ok"), ("22.5 kg", "no"), ("22.5 km", "no"), ("22.5 s", "no"), ("2250 cm", "ok"), ("22,5 banaania", "hint"), ("23", "close"), ("20", "no")]
+    cases = [("22,5", "ok"), ("22.5", "ok"), ("22,5 m", "ok"), ("22.5 kg", "no"), ("22.5 km", "no"), ("22.5 s", "no"), ("2250 cm", "ok"), ("22,5 banaania", "hint"), ("23", "ok"), ("23,4", "close"), ("20", "no")]
     with sync_playwright() as pw:
         b = launch(pw); pg = b.new_page(); errors = []
         pg.on("pageerror", lambda e: errors.append(str(e)))

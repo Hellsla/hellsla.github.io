@@ -324,10 +324,10 @@
      "f": false
     },
     {
-     "p": "The acceleration decreases, because $\\Sigma F = mg - F_\\text{v}$ decreases.", "f": "v"
+     "p": "The acceleration decreases, because $\\Sigma F = mg - F_\\text{d}$ decreases.", "f": "v"
     },
     {
-     "p": "When $F_\\text{v} = mg$, the acceleration is zero and the speed is the **terminal velocity**.", "f": "t"
+     "p": "When $F_\\text{d} = mg$, the acceleration is zero and the speed is the **terminal velocity**.", "f": "t"
     }
    ],
    "right": [

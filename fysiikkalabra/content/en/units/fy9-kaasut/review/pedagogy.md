@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 60def6b814285732
+CONTENT-HASH: 213a17afbc6fb7ae
 
-Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), en fy9-kaasut: answer tolerance of Sovella s11 b (0.03 to 0.02); the rest not re-judged.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,4 @@ None.
 None.
 
 ## Checked
-- s11 b: question, hints, rubric and answer field still fit; 43,8 t and the two-figure 43 t and 44 t are accepted. Diff and task read; no captures needed (no text changed).
+F_b is introduced as "the buoyant force" at its first appearance (hint 2 of the balloon task, the force-diagram principle) and in the barge principle; the barge and balloon chains read consistently. Diff of solutions.md and tasks.json; text of preview/en/fy9-kaasut.html. No captures needed (symbol only).

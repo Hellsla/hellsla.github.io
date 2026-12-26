@@ -109,6 +109,25 @@ def bases():
 def is_base(ref): return ref in bases()
 
 
+def hashed_bytes(ref, read=None):
+    """The bytes of picture `ref` as an item's content hash counts them (units.py, investigations.py), or None: a base
+    picture of a layout row, else nothing. read (a commit, for a carry over a teacher-approved figure) gives the picture as
+    that commit had it, but only when the teacher approved every figure drawn on it: a carry compares no picture bytes, so
+    any other changed picture must still count as the working tree has it, and the commit then never matches. A picture the
+    working tree draws nothing on any more counts for a commit whose layout had it, under the same condition (work queue
+    117.10)."""
+    f = courses.pic_source(ref)
+    if read:
+        from reviews import approved
+        fids = bases().get(ref)
+        if fids is None:                                   # a figure since redrawn without its picture
+            code = ref.split("/")[1].upper()
+            rows = [line.split("\t") for line in (read(f"lessons/{code}/{NAME}") or "").splitlines()]
+            fids = [c[0] for c in rows if len(c) > 2 and f"pics/{courses.slug(code)}/{c[2]}" == ref]
+        if fids and all(approved(fid) for fid in fids): return read(f.relative_to(ROOT).as_posix(), True)
+    return f.read_bytes() if is_base(ref) and f.is_file() else None
+
+
 def pics_of(text):
     """The base pictures of the figures a text refers to by id (`"figure": "fy2-4/grid"`, an embedded `<svg data-fig="…">`)."""
     out = []

@@ -51,7 +51,7 @@ P_\text{h} &= P_\text{o} - P_\text{a} \\
 $$ Tässä $P_\text{o}$ on vaiheeseen tuleva ottoteho ja $P_\text{a}$ vaiheesta lähtevä antoteho. Höyrykierrossa $P_\text{o} = P_1$ ja $P_\text{a} = P_2$.
 **Muunnokset:** Ei tarvita. Kaikki tehot ovat megawatteina.
 **Sijoitus:** $P_\text{h} = 350\,\text{MW} - 150\,\text{MW} = 200\,\text{MW}$
-**Vastaus:** Eniten teho pienenee höyrykierrossa. Siinä lämpönä ympäristöön siirtyy $200\,\text{MW}$. Pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla. Lukemat $350\,\text{MW}$ ja $150\,\text{MW}$ ovat siis täysiä megawatteja eli kolmen numeron arvoja. Tulos $200\,\text{MW}$ on kolmen merkitsevän numeron tarkkuudella.
+**Vastaus:** Eniten teho pienenee höyrykierrossa. Siinä lämpönä ympäristöön siirtyy $200\,\text{MW}$. Pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla. Lukemat ovat siis $350\,\text{MW}$ ja $150\,\text{MW}$. Tulos $200\,\text{MW}$ on luettu kuvaajasta. Sen tarkkuus on noin kaksi merkitsevää numeroa.
 **Järkevyys:** Vaiheiden häviöt ovat yhteensä $$\begin{aligned} &50 + 200 + 10 \\ &= 260\,\text{MW} \\ &= P_\text{o} - P_3 \\ &= 400\,\text{MW} - 140\,\text{MW} \end{aligned}$$. Tase siis täsmää. Höyrykierron hyötysuhde on $150 / 350 \approx 0{,}43$. Se sopii höyrykierrolle. Höyrykierron häviö on yli $75\,\%$ koko laitoksen hukkalämmöstä.
 
 ## fy3-15-L1-05
@@ -323,7 +323,7 @@ $$
 **Kaava:** $P_2 = \eta_2 P_1$. Siis $\eta_2 = \dfrac{P_2}{P_1}$.
 **Muunnokset:** Molemmat tehot ovat yksikössä $\text{MW}$. Yksikkö supistuu pois. Hyötysuhde prosentteina saadaan kertomalla sadalla.
 **Sijoitus:** $\eta_2 = \dfrac{150\,\text{MW}}{350\,\text{MW}} = 0{,}4286 = 42{,}86\,\%$
-**Vastaus:** $\eta_2 \approx 42{,}9\,\%$. Vastaus annetaan kolmella merkitsevällä numerolla. Pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla, joten lukemat $350\,\text{MW}$ ja $150\,\text{MW}$ ovat täysiä megawatteja eli kolmen numeron arvoja.
+**Vastaus:** $\eta_2 \approx 43\,\%$. Vastaus annetaan kahdella merkitsevällä numerolla, koska tehot luetaan kuvaajasta. Kuvaajan ruudukon väli on $50\,\text{MW}$.
 **Järkevyys:** Hyötysuhde on alle $100\,\%$ ja tyypillinen höyrykierrolle. Tehdään vielä riippumaton tarkistus. Kattilan hyötysuhde on $350/400 = 0{,}875$. Generaattorin ja muuntajan hyötysuhde on $140/150 = 0{,}933$. Koko ketjun hyötysuhde on $0{,}875 \cdot 0{,}4286 \cdot 0{,}933 = 0{,}350 = 140/400$. Se täsmää.
 
 ## fy3-15-L2-10

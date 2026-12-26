@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f52f78b73d88fd0b
+CONTENT-HASH: 00d3e2187ad37930
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
-- L1-02: 3,0 Ah · 3600 s = 10 800 C ≈ 1,1·10⁴ C; reading 3000 mAh as two figures follows the house rule, is said in the solution, and 11 000 C is inside the 2 % tolerance.
-- L2-09 d): the two required instructions still have their physical reasons; the third example no longer mentions a missing reason, which loses no physics.
-- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).
+- Delta: only the changed reasonableness line of L3-03 was judged, in the context of the whole task and solution.
+- Loss 0,15 · 2,0² · 5400 = 3240 J; energy to the battery 4 V · 3,0 Ah = 12 Wh = 43,2 kJ; the ratio is 7,5 %, so "alle kymmenesosa siitä" is right.
+- Key 3,24 kJ with tolerance 0.02 accepts the rounded 3,2 kJ.
+- Hash 00d3e2187ad37930 at the start and the end.

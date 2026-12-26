@@ -117,8 +117,8 @@ def m_v_graph():
 
 def displacement():
     f = Fig("fy17-disp", 372, "Periaatekuva tilavuuden mittaamisesta vedensiirtymällä. Vasemmassa mittalasissa vesi yltää merkkiin "
-            "40 ml. Kun kivi upotetaan, vesi nousee oikeassa mittalasissa merkkiin 70 ml. Kiven tilavuus on "
-            "lukemien erotus, 30 ml eli 30 cm³.")
+            "40 ml. Kun kivi upotetaan, vesi nousee oikeassa mittalasissa merkkiin 60 ml. Kiven tilavuus on "
+            "lukemien erotus, 20 ml eli 20 cm³.")
     f.defs_add(f'<linearGradient id="fy17-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{WATER_LIGHT}"/><stop offset="1" stop-color="{WATER}"/></linearGradient>')
     top, bot, w = 44, 324, 70            # cylinder from 0 ml (bottom) to 100 ml (top)
     per = (bot - top) / 100
@@ -129,7 +129,7 @@ def displacement():
         f.rect(x0 + 2, y, w - 4, bot - y - 2, "url(#fy17-water)")
         f.line(x0 + 2, y, x1 - 2, y, WHITE, 2.5)
         if stone:
-            f.path(f"M{cx - 20},{bot - 6} Q{cx - 26},{bot - 30} {cx - 6},{bot - 38} Q{cx + 14},{bot - 46} {cx + 24},{bot - 24} Q{cx + 28},{bot - 6} {cx + 6},{bot - 4} Z", IRON, INK, 2.5)
+            f.path(f"M{cx - 27},{bot - 6} Q{cx - 32},{bot - 66} {cx - 14},{bot - 92} Q{cx + 4},{bot - 114} {cx + 20},{bot - 88} Q{cx + 32},{bot - 66} {cx + 29},{bot - 20} Q{cx + 24},{bot - 3} {cx + 4},{bot - 4} Z", IRON, INK, 2.5)
         f.path(f"M{x0},{top - 10} V{bot} H{x1} V{top - 10}", stroke=INK, w=3)
         for k in range(0, 101, 10):
             yy = bot - k * per
@@ -137,14 +137,14 @@ def displacement():
         for k in (20, 60, 100):
             f.tex(x0 - 14, bot - k * per, str(k), "end", MUTED, w=48)
     cyl(110, 40, False)
-    cyl(330, 70, True)
-    y1, y2 = bot - 40 * per, bot - 70 * per
+    cyl(330, 60, True)
+    y1, y2 = bot - 40 * per, bot - 60 * per
     f.line(145, y1, 384, y1, MUTED, 1.5, "6 5")
     f.line(365, y2, 384, y2, MUTED, 1.5, "6 5")
     f.dim_v(392, y2, y1, r"V = V_2 - V_1", HEAT)
-    f.tex(404, (y1 + y2) / 2 + 30, r"= 30\,\text{ml}", "start", HEAT)
+    f.tex(404, (y1 + y2) / 2 + 30, r"= 20\,\text{ml}", "start", HEAT)
     f.tex(110, 346, r"V_1 = 40\,\text{ml}", "middle", w=170)
-    f.tex(330, 346, r"V_2 = 70\,\text{ml}", "middle", w=170)
+    f.tex(330, 346, r"V_2 = 60\,\text{ml}", "middle", w=170)
     return f.svg()
 
 
@@ -162,7 +162,7 @@ def cylinders_read():
         f.rect(x0 + 2, y, w - 4, bot - y - 2, "url(#fy17-water2)")
         f.line(x0 + 2, y, x1 - 2, y, WHITE, 2.5)
         if piece:
-            f.rect(cx - 16, bot - 40, 32, 36, IRON, INK, 2.5, 3)
+            f.rect(cx - 27, bot - 58, 54, 54, IRON, INK, 2.5, 3)
         f.path(f"M{x0},{top - 10} V{bot} H{x1} V{top - 10}", stroke=INK, w=3)
         for k in range(0, 101, 2):
             yy = bot - k * per
@@ -179,7 +179,7 @@ def cylinders_read():
 
 def gold_bar():
     """Task illustration (fy1-7-L2-01): a gold bar with its three edges dimensioned; no mass or density."""
-    f = Fig("fy17-gold", 330, "Kuvitus: kultaharkko pöydällä, harkon mitat 10,0 cm, 5,0 cm ja 2,0 cm on merkitty mittaviivoin.")
+    f = Fig("fy17-gold", 330, "Kuvitus: kultaharkko, jonka mitat 10,0 cm, 5,0 cm ja 2,0 cm on merkitty mittaviivoin.")
     gold, side, top_ = "#e2b23c", "#b9861c", "#f3d27a"
     x0, y0, L, D, H_ = 120, 150, 300, 110, 60          # front face width L, depth drawn at 30° as D·(cos, sin)
     dx, dy = D * 0.82, -D * 0.5
@@ -197,24 +197,16 @@ def gold_bar():
 
 
 def sinker():
-    """Task illustration (fy1-7-L1-08): a fishing line with a float and a lead sinker under the water surface; no numbers."""
-    f = S.scene("fy17-sinker", "Kuvitus: onkisiima järvessä. Pinnalla kelluu koho, jonka punainen yläosa on veden yläpuolella ja valkoinen alaosa veden alla, ja siiman alapäässä veden alla on harmaa "
-                "pisaranmuotoinen lyijypaino ja koukku.")
+    """Task illustration (fy1-7-L1-08): a fishing line with a lead sinker under the water surface; no numbers."""
+    f = S.scene("fy17-sinker", "Kuvitus: onkisiima järvessä. Siima laskeutuu suoraan veteen, ja sen alapäässä veden alla on harmaa, soikea "
+                "lyijypaino ja koukku.")
     f.rect(0, 0, 600, 120, "#e3eef6")
     f.path("M0,104 C120,96 200,100 300,96 C420,92 520,98 600,96 V120 H0 Z", "#9db8a4")
     f.rect(0, 120, 600, 240, S.light(WATER, 0.45))
     f.rect(0, 250, 600, 110, S.light(WATER, 0.2), extra='opacity="0.5"')
     f.path("M0,120 H600", stroke=S.light(WATER, 0.7), w=3)
     for x in (60, 180, 420, 520): f.path(f"M{x},{126} q14,-5 28,0", stroke="#ffffff", w=2, extra='opacity="0.7"')
-    f.path("M190,0 C230,40 290,80 300,90", stroke=S.SOFT_INK, w=1.25)            # line from the rod above
-    # the float: red top above the surface, white bottom under it (the water drawn over it, see-through)
-    body = "M300,102 C290,102 286,112 286,120 C286,132 300,142 300,142 C300,142 314,132 314,120 C314,112 310,102 300,102 Z"
-    f.path(body, "#ffffff", S.SOFT_INK, 1.5)
-    f.path("M300,102 C290,102 286,112 286,120 H314 C314,112 310,102 300,102 Z", "#d6402f", S.dark("#d6402f", 0.4), 1.5)
-    f.line(300, 88, 300, 102, "#d6402f", 3, cap="round")
-    f.path(body.replace("M300,102", "M286,120").split(" C286,132")[0] + " C286,132 300,142 300,142 C300,142 314,132 314,120 Z",
-           S.light(WATER, 0.45), extra='opacity="0.45"')
-    f.line(300, 142, 300, 222, S.SOFT_INK, 1.25)
+    f.line(300, 0, 300, 222, S.SOFT_INK, 1.25)                                    # the line hangs straight: it carries the weight
     f.path("M300,222 C290,224 286,238 290,248 C294,258 306,258 310,248 C314,238 310,224 300,222 Z", "#7d8590", S.dark("#7d8590", 0.4), S.W_OBJ)
     f.path("M295,232 q-2,8 1,14", stroke="#c4ccd4", w=2.5, extra='stroke-linecap="round"')
     f.line(300, 258, 300, 284, S.SOFT_INK, 1.25)
@@ -269,7 +261,7 @@ FIGURES = {"hero": hero, "cubes": cubes, "graph": m_v_graph, "displacement": dis
 REUSE = {
     "cubes": "reveals: the masses 5,0 g, 27 g and 79 g of 10 cm³ cubes",
     "graph": "reveals: the densities of water, aluminium and iron",
-    "displacement": "reveals: the volume 30 ml",
+    "displacement": "reveals: the volume 20 ml",
     "gold-bar": "safe: the bar's edges 10,0 cm, 5,0 cm and 2,0 cm (given in the task), no mass",
     "sinker": "safe: the situation only, a lead sinker on a fishing line under water; no numbers",
     "cylinders-read": "safe: two measuring cylinders before and after, levels to be read from a fine scale (displacement is the lesson figure)",

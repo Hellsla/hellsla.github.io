@@ -145,7 +145,7 @@ Viritystilasta atomi voi palata suoraan tai välitasojen kautta. Jokainen eri ta
 ## fy8-3-L3-02
 **Annettu:** heliumionin energiatasot $E_n = -\tfrac{54{,}4\,\text{eV}}{n^2}$, siirtymä tasolta $n = 4$ tasolle $n = 3$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** viivan aallonpituus $\lambda$ nanometreinä
-**Periaate:** Ionissa on yksi elektroni, joten sen energia on kvantittunut samalla tavalla kuin vedyssä. Energiat ovat vain suurempia. Energia säilyy, joten fotonin energia on tasojen erotus.
+**Periaate:** Ionissa on yksi elektroni, joten sen energia on kvantittunut samalla tavalla kuin vedyssä. Energioiden itseisarvot ovat kuitenkin nelinkertaiset. Energia säilyy, joten fotonin energia on tasojen erotus.
 **Kaava:** $$\begin{aligned} hf &= E_4 - E_3 \\ c &= f\lambda \\ \frac{hc}{\lambda} &= E_4 - E_3 \\ \lambda &= \frac{hc}{E_4 - E_3} \end{aligned}$$
 **Muunnokset:** Energiaero muunnetaan jouleiksi sijoittamalla $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$. Lopuksi $1\,\text{m} = 10^{9}\,\text{nm}$.
 **Sijoitus:** Tulo $$
@@ -244,7 +244,7 @@ $$, fotoni $413\,\text{nm}$: $3{,}00\,\text{eV}$, fotoni $500\,\text{nm}$: $2{,}
 ## fy8-3-L2-07
 **Annettu:** siirtymä $n = 5 \to n = 1$, $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, oppilaan tulos $340\,\text{eV}$
 **Kysytty:** a) oppilaan virhe, b) fotonin energia $hf$ elektronivoltteina
-**Periaate:** Oppilaalla on kaksi virhettä. Väite radan koosta voi pitää paikkansa Bohrin mallissa, jossa säde kasvaa luvun $n^2$ mukaan. Fotonin energia ei kuitenkaan riipu radan koosta vaan tasojen energioiden erotuksesta, $hf = E_\text{y} - E_\text{a}$. Lisäksi tason energia ei kasva luvun $n^2$ mukaan vaan pienenee: $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$ lähestyy nollaa, kun $n$ kasvaa.
+**Periaate:** Oppilaalla on kaksi virhettä. Väite radan koosta voi pitää paikkansa Bohrin mallissa, jossa säde kasvaa luvun $n^2$ mukaan. Fotonin energia ei kuitenkaan riipu radan koosta vaan tasojen energioiden erotuksesta, $hf = E_\text{y} - E_\text{a}$. Lisäksi tason energian itseisarvo ei kasva luvun $n^2$ mukaan vaan pienenee. Energia $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$ on negatiivinen, ja se nousee kohti nollaa, kun $n$ kasvaa.
 
 Oppilaan tulos $340\,\text{eV}$ olisi suurempi kuin atomin ionisaatioenergia $13{,}6\,\text{eV}$. Se on mahdotonta siirtymälle sidotulta tasolta.
 **Kaava:** $hf = E_5 - E_1$

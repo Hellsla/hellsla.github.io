@@ -6,7 +6,7 @@
  "säteily": "radiation",
  "sähkö": "electrical",
  "ydin": "nuclear",
- "Kaavakuva: taskulampussa pariston kemiallinen energia muuttuu sähköenergiaksi ja lamppu muuttaa sen valoksi ja lämpöenergiaksi. Nuolten leveys ei ole mittakaavassa.": "Diagram: in a torch the chemical energy of the battery turns into electrical energy and the bulb turns it into light and thermal energy. The widths of the arrows are not to scale.",
+ "Kaavakuva: taskulampussa pariston kemiallinen energia muuttuu sähköenergiaksi ja lamppu muuttaa sen valoksi ja lämpöenergiaksi. Kuva on kaavamainen: valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli, mutta valon osuus ei ole mittakaavassa.": "Diagram: in a torch the chemical energy of the battery turns into electrical energy and the bulb turns it into light and thermal energy. The figure is schematic: the light and thermal energy arrows are together as wide as the electrical energy arrow, but the share of light is not to scale.",
  "lämpöenergia": "thermal energy",
  "Kaavakuva: kuuma kahvikuppi, josta energiaa siirtyy lämpönä viileämpään ilmaan.": "Diagram: a hot cup of coffee from which energy is transferred to the cooler air as heat.",
  "Pylväskaavio: potentiaalienergia on nolla, katkoviiva on lähtöenergia 981 J. Liike-energiaa ei ole.": "Bar chart: the potential energy is zero, the dashed line is the initial energy 981 J. There is no kinetic energy.",

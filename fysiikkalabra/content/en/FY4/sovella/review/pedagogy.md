@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3a0aacaec7e65d45
+CONTENT-HASH: 58040b1d8acc938f
 
 ## Blocking
 None.
@@ -12,8 +12,6 @@ None.
 - content/en/FY4/sovella/solutions.md — "work–energy principle" and "energy principle of mechanics" name one law — use one term.
 
 ## Checked
-- Full reading, not a delta: all three tasks, parts, rubric, every solution, answers.py and figure code; hash unchanged at the end.
-- Unfamiliar, authentic situations with data or a report to interpret; several connected parts of rising demand; no heading or prompt names the law to use.
-- Force diagram drawn alone in s1 b, before the equations in the solution; rubric points are relevant and observable; common mistakes are real; three tasks fit a 2 op module and differ (wax data and drag, zip-line models, collision report).
-- Solution figures viewed at 390 px; page does not overflow.
-- docs/coverage/FY4.md is not in this checkout, so coverage gaps were not judged; the set does not reach buoyancy or connected bodies.
+- Change since my previous PASS judged by git diff (translations corrected after a check report); tasks.json unchanged, so prompts, demand, rubric and points stand. Rest not rejudged; polish carried over.
+- fy4-s1 e: air resistance symbol in "Also accepted" is now F_d, the English convention; no other F_v left in the English set.
+- fy4-s1 b model diagram: the G_x label moved clear of the skier's box and stays beside its arrow (checked from coordinates and figures.py geometry, not rendered).

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: de665ed6535c4ac2
+CONTENT-HASH: 37e6b63df61c81ee
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions fy6-4 L2-05, L3-04 — part labels a), b), c) run on inside or at the end of a paragraph — start each part on its own line.
+- [Minor] figures fy6-4/task-parallel (fy6-4-L2-09) and task-mixed (fy6-4-L3-01) — the wires stop a little short of the battery plates (more at the + plate), visible as a small break in the circuit; the earlier white patch left the same gap — in lessons/FY6/fy6-4/figures.py end the wires at the plates (cy − 8 and cy + 8 instead of ∓14); this needs the teacher's figure approval.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-4 L1-02, L1-05, L1-08, L2-04, L2-05, L2-07, L2-08, L2-09, L3-04, L3-05.
-- no horizontal overflow, no KaTeX error on these.
+- Delta review of the packet's diff.
+- Own 390 px element captures of the current preview/fi-easy (card's answer and solution open): fy6-4-L2-07, whole card ($24{,}14\,\Omega$, $0{,}02476$ chain).
+- Changed figures in fy6-4-L2-09 and fy6-4-L3-01, at 390 px and the battery enlarged: white box gone, plates, signs and labels clear.
+- No KaTeX error, no horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

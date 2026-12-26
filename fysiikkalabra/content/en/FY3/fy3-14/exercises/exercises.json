@@ -141,7 +141,7 @@
     {
       "id": "fy3-14-L2-02",
       "level": 2,
-      "text": "Ice at $0\\,{}^\\circ\\text{C}$ taken from the fridge is used to cool $0.30\\,\\text{kg}$ of water from $18\\,{}^\\circ\\text{C}$ to $0\\,{}^\\circ\\text{C}$. How many grams of ice must melt? Assume that no heat is transferred to the surroundings. Give the answer in grams. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
+      "text": "Melting ice at $0\\,{}^\\circ\\text{C}$ is used to cool $0.30\\,\\text{kg}$ of water from $18\\,{}^\\circ\\text{C}$ to $0\\,{}^\\circ\\text{C}$. How many grams of ice must melt? Assume that no heat is transferred to the surroundings. Give the answer in grams. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 68,
       "unit": "g",
       "tolerance": 0.02

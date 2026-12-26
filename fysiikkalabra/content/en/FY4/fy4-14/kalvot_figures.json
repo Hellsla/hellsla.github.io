@@ -11,12 +11,13 @@
  "pallo": "ball",
  "Hyppääjän varjo aukeaa. Hyppääjä putosi juuri ennen avaamista rajanopeudella.": "The skydiver's parachute opens. Just before opening, the skydiver was falling at terminal velocity.",
  "Varjo on aukeamassa; hyppääjän nopeus osoittaa alas.": "The parachute is opening; the skydiver's velocity points down.",
- "Voimakuvio: paino G keskipisteestä alas, ilmanvastus F_v yläpinnasta ylös noin 2,9-kertaisena painoon; kiihtyvyys ylös, positiivinen suunta alas.": "Free-body diagram: the weight G from the centre down, air resistance F_v from the top face up, about 2.9 times the weight; acceleration up, positive direction down.",
+ "Voimakuvio: paino G keskipisteestä alas, ilmanvastus F_v yläpinnasta ylös noin 2,9-kertaisena painoon; kiihtyvyys ylös, positiivinen suunta alas.": "Free-body diagram: the weight G from the centre down, air resistance F_d from the top face up, about 2.9 times the weight; acceleration up, positive direction down.",
  "Kaksi hyppääjää: kuvaaja putoaa ilman avattua varjoa, toisen varjo on auki. Kummankin nopeus on alas.": "Two skydivers: the camera operator falls without an open parachute, the other's parachute is open. Both velocities point down.",
  "kuvaaja": "camera operator",
  "hyppääjä": "skydiver",
  "Erillään vihreä ontto": "Separately a green hollow",
  "Keskipisteestä vihreä ontto": "From the centre a green hollow",
  "Erillään vihreä ontto kokonaisvoiman nuoli ylös ja oranssi": "Separately a green hollow net force arrow up and an orange",
- "Keskipisteestä vihreä ontto kokonaisvoiman nuoli ylös, erillään oranssi": "From the centre a green hollow net force arrow up, separately an orange"
+ "Keskipisteestä vihreä ontto kokonaisvoiman nuoli ylös, erillään oranssi": "From the centre a green hollow net force arrow up, separately an orange",
+ "v": "d"
 }

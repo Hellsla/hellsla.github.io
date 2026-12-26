@@ -105,17 +105,17 @@ def container(staged=False):
 
 
 def displacement():
-    f = Fig("kal-disp", 540, "Vedensiirtymä: vasemmassa mittalasissa vesi yltää merkkiin 40 ml, oikeassa kivi on upotettu ja vesi yltää merkkiin 70 ml.", size=34)
+    f = Fig("kal-disp", 540, "Vedensiirtymä: vasemmassa mittalasissa vesi yltää merkkiin 40 ml, oikeassa kivi on upotettu ja vesi yltää merkkiin 60 ml.", size=34)
     Y = lambda v: 430 - v * 4
-    for x, v, stone in ((90, 40, False), (380, 70, True)):
+    for x, v, stone in ((90, 40, False), (380, 60, True)):
         f.rect(x, Y(v), 120, 430 - Y(v), COLD_LIGHT, None, 0, 0)
         f.line(x, Y(v), x + 120, Y(v), COLD, 5)
-        if stone: f.path(f"M{x + 30},428 q-14,-34 16,-52 q30,-20 46,6 q18,22 -2,46 Z", IRON, INK, 3)
+        if stone: f.path(f"M{x + 12},428 q-10,-90 12,-140 q18,-45 48,-42 q32,4 38,60 q8,60 -4,122 Z", IRON, INK, 3)
         f.path(f"M{x},{Y(90)} V430 H{x + 120} V{Y(90)}", stroke=INK, w=4)
         for t in range(10, 90, 10): f.line(x, Y(t), x + 18, Y(t), INK, 2)
         f.tex(x + 60, 474, (rf"V_1 = {v}\,\text{{ml}}" if v == 40 else rf"V_2 = {v}\,\text{{ml}}"), "middle", INK, 34, 260)
     f.arrow(240, 260, 350, 260, MUTED, 5, 20)
-    f.tex(295, 34, r"V = 30\,\text{ml} = 30\,\text{cm}^3", "middle", INK, 36, 420)
+    f.tex(295, 34, r"V = 20\,\text{ml} = 20\,\text{cm}^3", "middle", INK, 36, 420)
     f.tex(295, 522, r"\text{periaatekuva}", "middle", MUTED, 28, 200)
     return f.svg()
 

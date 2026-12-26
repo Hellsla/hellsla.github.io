@@ -2,7 +2,7 @@
 
 > **Why** do two groups get different speeds for the same toy car, even though both measure carefully?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a track on a classroom floor along which a toy car runs beside a tape measure. A group stands on each side of the track, and each group has its own stopwatch; the hands of the watches have stopped at different places." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a track on a classroom floor along which a toy car runs beside a tape measure. A group stands on each side of the track, and each group has its own stopwatch; the hands of the watches are at different places." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-8-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -37,7 +37,7 @@ A group changes the distance and, at the same time, puts new batteries in the to
 No. Two variables changed at the same time, so the cause cannot be determined. Only the independent variable may change.
 ```
 
-<svg data-fig="setup" data-style="house" viewBox="0 0 600 414" role="img" aria-label="Diagram of the experimental set-up: a battery toy car runs on a table from a start line to a finish line with a chequered flag. A tape measure with a scale in metres runs along the edge of the table, and the gap between the start line and the finish line is the independent variable, the distance s. A stopwatch measures the time t, which is the dependent variable. The car, the surface and the batteries are kept constant. The scale is accurate: 150 units in the picture correspond to one metre." style="max-width:100%;font-size:24px">
+<svg data-fig="setup" data-style="house" viewBox="0 0 600 414" role="img" aria-label="Diagram of the experimental set-up: a battery toy car runs on a table from a start line to a finish line with a chequered flag. A tape measure with a scale in metres runs along the edge of the table, and the gap between the start line and the finish line is the independent variable, the distance s. A stopwatch measures the time t, which is the dependent variable. The car, the surface and the batteries are kept constant. The tape measure and the distance s are to scale, the car is drawn larger." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-8-setup.webp" x="0" y="-1.2" width="600" height="420" preserveAspectRatio="none"/>
   <foreignObject x="24" y="13.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{independent: } s$</div></foreignObject>
   <foreignObject x="24" y="47.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{dependent: } t$</div></foreignObject>
@@ -93,7 +93,7 @@ t &\ge \frac{\Delta t}{\varepsilon_\text{max}}
 ```
 where $\varepsilon$ is the relative uncertainty (often given as a percentage), $\Delta t$ the uncertainty of the time (s) and $t$ the measured time (s). With an uncertainty $\Delta t = 0.2\,\text{s}$ and a limit of $5\,\%$, the time must be at least $4\,\text{s}$.
 
-<svg data-fig="epavarmuus" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Graph of relative uncertainty as a function of time when the uncertainty of the time is 0.2 s: at a time of 1 s the uncertainty is 20 %, at 4 s it is 5.0 %, and at 10 s it is 2.0 %. The green region shows measurements whose uncertainty is at most 5.0 %: they require a time of at least 4 s. The graph is drawn to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="epavarmuus" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Graph of relative uncertainty as a function of time when the uncertainty of the time is 0.2 s: at a time of 1 s the uncertainty is 20 %, and at 4 s it is 5.0 %. After that the curve falls more and more gently. The green region shows measurements whose uncertainty is at most 5.0 %: they require a time of at least 4 s. The graph is drawn to scale." style="max-width:100%;font-size:24px">
   <line x1="176" y1="286" x2="176" y2="54" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="256" y1="286" x2="256" y2="54" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="336" y1="286" x2="336" y2="54" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>

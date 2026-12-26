@@ -420,7 +420,7 @@ $$\begin{aligned}
 **Given:** wavelengths read from the figure: violet $\lambda_\text{viol} = 405\,\text{nm}$ and green $\lambda_\text{green} = 546\,\text{nm}$, both start from the same upper state $E_\text{u}$ and end at different lower states, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Asked:** a) the photon energies $E_\text{viol}$ and $E_\text{green}$, b) the energy difference $\Delta E$ of the lower states in electronvolts, c) why $\Delta E$ is not the sum of the energies
 **Principle:** The energy of a photon is the difference between the energies of the initial and final state of the transition. When two transitions start from the same upper state $E_\text{u}$, the difference of their photons' energies is the difference of the lower states, because $E_\text{u}$ cancels.
-**Reading the graph:** The small ticks of the scale are $10\,\text{nm}$ apart. The violet line is near $405\,\text{nm}$ and the green near $546\,\text{nm}$; the other lines are not needed. The uncertainty of the readings is a few nanometres, but subtracting two nearly equal energies loses leading digits, so the difference is secure to two significant figures only.
+**Reading the graph:** The small ticks of the scale are $10\,\text{nm}$ apart. The violet line is near $405\,\text{nm}$ and the green near $546\,\text{nm}$; the other lines are not needed. The uncertainty of the readings is a few nanometres, which changes the energy of a photon by about $0.02\,\text{eV}$, so the difference is secure to two significant figures only.
 **Formula:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
 E &= \frac{hc}{\lambda} \\
@@ -446,7 +446,7 @@ E_\text{green} &= \\
 &\dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{546 \cdot 10^{-9}\,\text{m} \cdot 1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} \\
 &= 2.2711\,\text{eV}
 \end{aligned}$$. b) $\Delta E = 3.0617\,\text{eV} - 2.2711\,\text{eV} = 0.7907\,\text{eV}$
-**Answer:** a) $3.06\,\text{eV}$ and $2.27\,\text{eV}$; b) $0.79\,\text{eV}$, two significant figures, because subtracting two nearly equal energies loses leading digits and a reading error of a few nanometres already affects the third figure; c) see the model answer.
+**Answer:** a) $3.06\,\text{eV}$ and $2.27\,\text{eV}$; b) $0.79\,\text{eV}$, two significant figures, because a reading error of a few nanometres changes the difference by about $0.02\,\text{eV}$, so the second decimal is already uncertain; c) see the model answer.
 **Reasonableness:** The difference is smaller than either photon energy. With the tabulated lower levels of mercury, $5.461\,\text{eV} - 4.667\,\text{eV}$ gives $0.794\,\text{eV}$, which agrees with the result to two significant figures.
 
 If an atom could move between these two states, the photon's wavelength would be about $\lambda = \dfrac{1240\,\text{eV}\,\text{nm}}{0.79\,\text{eV}}$, that is $1570\,\text{nm}$, infrared, so there is no such line in the visible range.

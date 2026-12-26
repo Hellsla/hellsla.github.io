@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5294da1d13cef50d
+CONTENT-HASH: 5df54db1cbe4738a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] English page shows the Finnish-labelled picture until shared PR #1706 (picks .en.webp) merges; known, not a fail.
+- [Minor] picture — at 360 px the grey V and V_sub / V_syrj labels are small (about 11 px); enlarge them when the picture is next redrawn.
+- [Minor] upos solution, substitution — at 360 px the line breaks after the multiplication dot, leaving the volume on its own row (fi and en); readable, not clipped; for a later shared renderer fix (scripts/rutiini_sivu.py).
 - [Minor] picture — the buoyancy arrow ends at the box from below while the weight starts inside it; start both at the object (for science: point of application).
-- [Minor] open solution — a long inline expression is set as its own box, so the following punctuation starts a line ("."); shared renderer behaviour (scripts/rutiini_sivu.py), for a later shared fix.
 
 ## Checked
-- Delta review: hash run at start and end. Rebuilt page at 360 px in fi, en, fi-easy: 25 loads per language with solutions open, no equation box overflows; cards with open solutions viewed.
-- Earlier full review (below):
-- Closed cards at 360 px in fi, en, fi-easy (all capture tiles). Solutions: 25 loads per language with ?ratkaisut=1, horizontal overflow measured; open-solution sheets viewed. Feedback texts read in source only, not triggered.
-- Picture: rutiini-kelluminen(.en).webp.
+- Delta: English F_b in both solutions' Formula step and in the English picture; matches. No F_buoyancy left in the rendered cards.
+- preview/en and preview FY4-rutiinit.html omit this card (review gate), so the card was built into a scratch copy of each with scripts/rutiini_sivu.py (gate off).
+- 360 px, fi and en, 25 loads each, solution opened by clicking: no overflow, page width 360.
+- Captures opened: en upos, en koko, fi upos, each with its solution open; rutiini-kelluminen.en.webp.
+- fi-easy and feedback messages not re-captured (unchanged).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

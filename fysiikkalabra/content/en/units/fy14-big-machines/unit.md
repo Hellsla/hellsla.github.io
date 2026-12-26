@@ -49,7 +49,6 @@ A superconductor has no electrical resistance, so the current flows without heat
 In October 1973 Arab oil-producing countries stopped selling oil to the United States and several other countries that had supported Israel in the Yom Kippur War. The **oil crisis** lasted until March 1974, and oil prices rose sharply. Suddenly, energy security was a political priority. Governments in the West spent much more on new energy sources, including fusion.
 
 <svg data-fig="budget" viewBox="0 0 600 420" role="img" aria-label="Bar chart of the yearly US government budget for fusion research, in millions of dollars of the time: 40 in 1973, 332 in 1978 and 469 in 1984. The 1978 bar is about eight times as tall as the 1973 bar." style="max-width:100%;font-size:28px">
-  <rect x="0" y="0" width="600" height="420" fill="#ffffff"/>
   <line x1="110" y1="350" x2="580" y2="350" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <foreignObject x="28" y="334.5" width="70" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:26px">$0$</div></foreignObject>
   <line x1="110" y1="301" x2="580" y2="301" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

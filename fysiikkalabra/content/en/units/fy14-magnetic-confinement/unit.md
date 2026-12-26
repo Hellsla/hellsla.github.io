@@ -114,7 +114,7 @@ The force is always **perpendicular** both to $\overline{v}$ and to $\overline{B
   <foreignObject x="411" y="188" width="18" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px;color:#ffffff">$+$</div></foreignObject>
   <path d="M251.5,66.5 A142,142 0 0 0 166.5,151.5" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M157.5,139.5 L166.5,155.5 L175.5,141.5 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <rect x="6" y="8" width="190" height="88" rx="8" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="6" y="8" width="190" height="88" rx="8" fill="none" stroke="#c9c2b2" stroke-width="2"/>
   <circle cx="28" cy="32" r="9" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.2"/>
   <line x1="22" y1="26" x2="34" y2="38" stroke="#2b8a3e" stroke-width="2.2" stroke-linecap="butt"/>
   <line x1="22" y1="38" x2="34" y2="26" stroke="#2b8a3e" stroke-width="2.2" stroke-linecap="butt"/>

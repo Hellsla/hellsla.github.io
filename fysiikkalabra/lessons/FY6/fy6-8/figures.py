@@ -114,7 +114,7 @@ def potential():
     ax = Axes(f, (96, 280), (476, 64), x=(0, 7), y=(0, 1.8), xticks=[], yticks=[], xlabel=r"\text{kohta}", ylabel=r"V",
               grid=False, origin_label=False)
     for x0, x1, t in ((0.8, 1.2, "E"), (2.0, 3.0, r"R_\text{s}"), (5.0, 6.0, "R")):
-        f.rect(ax.X(x0), ax.Y(1.8), ax.X(x1) - ax.X(x0), ax.Y(0) - ax.Y(1.8), GLASS)
+        f.rect(ax.X(x0), ax.Y(1.8), ax.X(x1) - ax.X(x0), ax.Y(0) - ax.Y(1.8) - 1.5, GLASS)
         f.tex((ax.X(x0) + ax.X(x1)) / 2, ax.Y(1.8) + 16, t, "middle", w=44)
     f.tex(84, 274, "0", "end")
     f.line(ax.x0, ax.Y(E), ax.X(1), ax.Y(E), MUTED, 1.5, "6 5")

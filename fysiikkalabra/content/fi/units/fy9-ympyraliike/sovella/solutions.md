@@ -574,7 +574,7 @@ $$
 $$. Säde on uskottava maantien kaarteelle.
 
 ### b)
-**Annettu:** auton massa $m = 1200\,\text{kg}$, nopeus $v = 15\,\text{m/s}$ ja a-kohdan kuvaajan piste $a_\text{n} = 3{,}0\,\text{m/s}^2$; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** auton massa $m = 1200\,\text{kg}$, nopeus $v = 15\,\text{m/s}$ ja kuvaajalle merkitty piste $a_\text{n} = 3{,}0\,\text{m/s}^2$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kitkavoima $F$
 **Periaate:** Valitaan kappaleeksi auto. Voimakuviossa siihen vaikuttavat paino $\overline{G}$ alas, maan tukivoima $\overline{N}$ ylös ja renkaiden lepokitka $\overline{F}$ vaakasuorassa kohti kaarteen keskipistettä. Kitka on lepokitkaa, koska renkaat eivät liu'u tiellä.
 

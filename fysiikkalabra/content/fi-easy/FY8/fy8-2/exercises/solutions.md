@@ -398,7 +398,7 @@ $$\begin{aligned}
 **Annettu:** kuvasta luetut aallonpituudet violetti $\lambda_\text{viol} = 405\,\text{nm}$ ja vihreä $\lambda_\text{vihr} = 546\,\text{nm}$, molemmat lähtevät samalta ylemmältä tilalta $E_\text{y}$ ja päättyvät eri alempiin tiloihin, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** a) fotonien energiat $E_\text{viol}$ ja $E_\text{vihr}$, b) alempien tilojen energiaero $\Delta E$ elektronivoltteina, c) miksi $\Delta E$ ei ole energioiden summa
 **Periaate:** Fotonin energia on siirtymän lähtö- ja päätetilan energioiden erotus. Kun kaksi siirtymää alkaa samalta ylemmältä tilalta $E_\text{y}$, niiden fotonien energioiden erotus on alempien tilojen erotus, koska $E_\text{y}$ supistuu pois.
-**Kuvaajan lukeminen:** Asteikon pienet jakoviivat ovat $10\,\text{nm}$ välein. Violetti viiva on lähellä arvoa $405\,\text{nm}$ ja vihreä lähellä arvoa $546\,\text{nm}$; muita viivoja ei tarvita. Luettujen arvojen epävarmuus on muutaman nanometrin luokkaa, mutta kahden lähes yhtä suuren energian erotuksessa johtavat numerot kumoutuvat, joten erotus on varma vain kahden merkitsevän numeron tarkkuudella.
+**Kuvaajan lukeminen:** Asteikon pienet jakoviivat ovat $10\,\text{nm}$ välein. Violetti viiva on lähellä arvoa $405\,\text{nm}$ ja vihreä lähellä arvoa $546\,\text{nm}$; muita viivoja ei tarvita. Luettujen arvojen epävarmuus on muutaman nanometrin luokkaa, mikä muuttaa fotonin energiaa noin $0{,}02\,\text{eV}$, joten erotus on varma vain kahden merkitsevän numeron tarkkuudella.
 **Kaava:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
 E &= \frac{hc}{\lambda} \\
@@ -424,7 +424,7 @@ E_\text{vihr} &= \\
 &\dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{546 \cdot 10^{-9}\,\text{m} \cdot 1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} \\
 &= 2{,}2711\,\text{eV}
 \end{aligned}$$. b) $\Delta E = 3{,}0617\,\text{eV} - 2{,}2711\,\text{eV} = 0{,}7907\,\text{eV}$
-**Vastaus:** a) $3{,}06\,\text{eV}$ ja $2{,}27\,\text{eV}$; b) $0{,}79\,\text{eV}$, kaksi merkitsevää numeroa, koska lähes yhtä suurten energioiden erotuksessa johtavat numerot kumoutuvat ja lukuvirhe näkyy jo kolmannessa numerossa; c) katso mallivastaus.
+**Vastaus:** a) $3{,}06\,\text{eV}$ ja $2{,}27\,\text{eV}$; b) $0{,}79\,\text{eV}$, kaksi merkitsevää numeroa, koska muutaman nanometrin lukuvirhe muuttaa erotusta noin $0{,}02\,\text{eV}$, joten jo toinen desimaali on epävarma; c) katso mallivastaus.
 **Järkevyys:** Erotus on pienempi kuin kumpikaan fotonin energia. Elohopean alempien tilojen taulukkoarvoilla $5{,}461\,\text{eV} - 4{,}667\,\text{eV}$ on $0{,}794\,\text{eV}$, joka on sama kuin tulos kahden numeron tarkkuudella. Jos atomi voisi siirtyä näiden tilojen välillä, fotonin aallonpituus olisi noin $\lambda = \dfrac{1240\,\text{eV}\,\text{nm}}{0{,}79\,\text{eV}}$ eli $1570\,\text{nm}$, infrapunaa, joten sellaista viivaa ei näkyvällä alueella ole.
 **Mallivastaus:** Violetti ja vihreä fotoni ovat vaihtoehtoisia siirtymiä samalta ylemmältä tilalta: yksittäinen atomi lähettää toisen niistä, ei kumpaakin peräkkäin. Fotonin energia on oman siirtymänsä lähtö- ja päätetilan erotus, joten kahden fotonin erotuksesta ylemmän tilan energia supistuu pois ja jäljelle jää alempien tilojen erotus. Summaa ei saa käyttää, koska energiat eivät ole peräkkäisiä askelia.
 

@@ -10,7 +10,7 @@
  "säteily-": "radiant",
  "sähkö-": "electrical",
  "ydin-": "nuclear",
- "Kaavakuva: energian muuttuminen taskulampussa. Paristossa on kemiallista energiaa. Se muuttuu sähköenergiaksi, ja lamppu muuttaa sähköenergian valoksi ja lämpöenergiaksi. Suurin osa muuttuu lämpöenergiaksi, joten lämpönuoli on leveämpi. Kuva on kaavamainen, nuolten leveys ei ole mittakaavassa.": "Schematic diagram: energy changes in a torch (flashlight). The battery holds chemical energy. It changes into electrical energy, and the bulb changes the electrical energy into light and thermal energy. Most of it changes into thermal energy, so the arrow for thermal energy is wider. The picture is schematic, and the widths of the arrows are not to scale.",
+ "Kaavakuva: energian muuttuminen taskulampussa. Paristossa on kemiallista energiaa. Se muuttuu sähköenergiaksi, ja lamppu muuttaa sähköenergian valoksi ja lämpöenergiaksi. Suurin osa muuttuu lämpöenergiaksi, joten lämpönuoli on leveämpi. Kuva on kaavamainen: valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli, mutta valon osuus ei ole mittakaavassa.": "Schematic diagram: energy changes in a torch (flashlight). The battery holds chemical energy. It changes into electrical energy, and the bulb changes the electrical energy into light and thermal energy. Most of it changes into thermal energy, so the arrow for thermal energy is wider. The picture is schematic: together the arrows for light and thermal energy are as wide as the arrow for electrical energy, but the share of light is not to scale.",
  "paristo": "battery",
  "lamppu": "bulb",
  "valo": "light",

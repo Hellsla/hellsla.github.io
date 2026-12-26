@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 34940afbe24b33c0
+CONTENT-HASH: c8147e9d32e180f6
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta review (diff against origin/main, working tree), not a full review.
-- Two changed feedback texts (110–620 MW; plutonium), opened.
-- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.
+- Delta review of this change only (work queue 117.2): the answer field unit label changed from LaTeX to plain text ("kg"). Not a full review.
+- Built page preview/en/fy14-fusion-society.html; the supplied 390 and 1280 px captures of the changed task opened, plus my own 2x close-ups of the field at both widths.
+- Label matches the prompt's unit, no clipping or wrapping, sits between field and button; no horizontal overflow or KaTeX error.
+
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

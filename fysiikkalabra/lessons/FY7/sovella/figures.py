@@ -58,7 +58,7 @@ def implanter():
             x, y = wall + 40 + 80 * i, 92 + 72 * j
             if abs(math.hypot(x - wall, y - (yb - r)) - r) < 22 or (x < wall + 110 and abs(y - (yb - r)) < 16): continue
             in_mark(f, x, y)
-    f.tex(582, 330, r"\overline{B}", "end", FIELD)
+    f.tex(576, 326, r"\overline{B}", "end", FIELD)
     f.line(62, yb, wall, yb, BEAM, 3)
     f.path(f"M{wall},{yb} A{r},{r} 0 0 0 {wall},{yb - 2 * r}", stroke=BEAM, w=3)
     f.line(wall, yb - 2 * r, 236, yb - 2 * r, BEAM, 3)

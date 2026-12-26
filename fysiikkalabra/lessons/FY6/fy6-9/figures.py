@@ -24,7 +24,6 @@ def resistor(f, x, y, vertical=False, length=60, width=22):
 
 def source(f, x, y, gap=16):
     """A source on a vertical wire at x, centred on y: the long thin plate (+) above, the short thick plate (−) below."""
-    f.rect(x - 28, y - gap / 2 - 3, 56, gap + 6, WHITE)
     f.line(x - 26, y - gap / 2, x + 26, y - gap / 2, INK, 3)
     f.line(x - 13, y + gap / 2, x + 13, y + gap / 2, INK, 7)
 
@@ -178,7 +177,7 @@ def potential():
     ax = Axes(f, (96, 286), (500, 62), x=(0, 8), y=(0, 5.5), xticks=[], yticks=[1, 2, 3, 4, 5],
               xlabel=r"\text{kohta}", ylabel=r"V\ (\text{V})", origin_label=False)
     for x0, x1, t in [(0.7, 1.3, r"U_\text{lat}"), (2.6, 3.6, r"R"), (5, 6, r"R_\text{s}"), (6.5, 7.1, r"E")]:
-        f.rect(ax.X(x0), ax.Y(5.5), ax.X(x1) - ax.X(x0), ax.Y(0) - ax.Y(5.5), GLASS)
+        f.rect(ax.X(x0), ax.Y(5.5), ax.X(x1) - ax.X(x0), ax.Y(0) - ax.Y(5.5) - 1.5, GLASS)
         f.tex((ax.X(x0) + ax.X(x1)) / 2, ax.Y(5.5) + 16, t, "middle", w=60)
     for t in [1, 2, 3, 4, 5]:
         f.line(97, ax.Y(t), 500, ax.Y(t), RULE_LIGHT, 1.5)
@@ -341,7 +340,9 @@ def lataus():
     lo.point(0, I0, CUR); lo.point(T, I(T), CUR)
     f.tex(lo.X(0) + 14, lo.Y(I0) - 14, r"2{,}2\,\text{A}", "start", CUR)
     f.tex(lo.X(T) + 12, lo.Y(I(T)), r"0{,}6\,\text{A}", "start", CUR)
-    f.tex(lo.X(0.95), lo.Y(1.55), r"\text{latausvirta}\ I", "middle", CUR)
+    lab = r"\text{latausvirta}\ I"
+    dx = 21.5 if translate(lab) != lab else 0      # the longer English label moves right, off the curve
+    f.tex(lo.X(0.95) + dx, lo.Y(1.55), lab, "middle", CUR)
     for t in (T,): f.line(up.X(t), up.y0, up.X(t), lo.Y(I(t)), MUTED, 1.2, "3 7")
     return f.svg()
 

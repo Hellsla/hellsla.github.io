@@ -160,7 +160,7 @@ def setup():
     f.arrow(210, by - 2, 210, ty + 2, INK, 2.5, 12); f.arrow(210, ty + 2, 210, by - 2, INK, 2.5, 12)
     f.tex(196, (by + ty) / 2, "r", "end")
     f.tex(296, 250, r"\text{eristetanko}", "start", MUTED, size=20)
-    f.tex(390, 344, r"\text{vaaka}", "start", MUTED, size=20)
+    f.tex(394, 344, r"\text{vaaka}", "start", MUTED, size=20)
     return f.svg()
 
 
@@ -213,6 +213,7 @@ def coulomb():
             "suurimmilla etäisyyksillä on origon kautta kulkevalla suoralla, joka kulkee pisteen 400 ja 2,24 mN kautta. Kaksi "
             "pistettä suurimmilla arvoilla, etäisyyksillä 4 ja 3 cm, ovat suoran alapuolella; ero kasvaa etäisyyden pienetessä.")
     ax = Axes(f, (90, 380), (445, 70), x=(0, 1200), y=(0, 7), xticks=[200 * i for i in range(1, 7)], yticks=list(range(1, 8)),
+              xfmt=lambda v: fi(v) if v % 400 == 0 else "",
               xlabel=r"r^{-2}\ (\text{m}^{-2})", ylabel=r"F\ (\text{mN})")
     ax.line([(0, 0), (1200, 1200 * 5.6e-3)], INK, 3)
     ax.guide(400, 2.24)

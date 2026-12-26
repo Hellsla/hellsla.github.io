@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4afa091fd3ac87f7
+CONTENT-HASH: 9949ec2495d1aa35
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta: own 360 px capture of fy8-3-L3-04 with the solution open ("365 THz would not yet be enough").
-- The answer box, calculation rows and table are intact; no KaTeX errors or clipping.
-- The English energy-level figure description was read from the diff; the figure itself was seen in the lesson's fig-6-390.
+- Delta: own 390 px element captures of the built preview (en), solutions opened: fy8-3-L3-02 (Principle, chains) and fy8-3-L2-07 (changed Principle sentence, answer).
+- Inline fractions legible; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

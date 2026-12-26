@@ -206,7 +206,7 @@ Tunnistus tehdään vertaamalla resistansseja jännitteen funktiona, ja työpist
 (1) lanka lämpenee myös virrasta itsestään, joten sen lämpötila voi olla korkeampi kuin veden; virta kytketään vain mittaushetkeksi ja jännite pidetään pienenä.
 
 (2) Lanka ei ole ehtinyt tasaantua veden lämpötilaan, tai lämpömittari ei ole langan kohdalla; jokaisessa lämpötilassa odotetaan, kunnes lämpömittarin lukema ei enää muutu, ja sekoitetaan vettä.
-**Vastaus:** Resistanssi on kasvanut noin $38\,\%$ (laskettu $38{,}1\,\%$), kaksi merkitsevää numeroa, koska kasvu on kahden lähes yhtä suuren resistanssin erotus suhteessa arvoon $R_{20}$. Tulos tukee päätelmää, että metallilangan resistanssi kasvaa lämpötilan noustessa.
+**Vastaus:** Resistanssi on kasvanut noin $38\,\%$ (laskettu $38{,}1\,\%$), kaksi merkitsevää numeroa, koska kasvu lasketaan kahden mitatun resistanssin erotuksesta, jossa mittausepävarmuuden osuus on suurempi kuin yksittäisessä resistanssissa. Tulos tukee päätelmää, että metallilangan resistanssi kasvaa lämpötilan noustessa.
 **Järkevyys:** Virta pienenee, kun lämpötila nousee ($0{,}500\,\text{A} \to 0{,}362\,\text{A}$), ja jännite on vakio, joten resistanssin on kasvettava: $0{,}500\,\text{A} : 0{,}362\,\text{A} = 1{,}38$. Resistanssi kasvaa jokaisella $20\,{}^\circ\text{C}$:n välillä suunnilleen saman verran ($0{,}262\,\Omega$, $0{,}251\,\Omega$ ja $0{,}249\,\Omega$), eli kasvu on lähes tasaista. Mittaus on yhdellä langalla, joten tulos kuvaa tämän esimerkkiaineiston lankaa eikä ole rautalangan tarkka ominaisuus.
 
 ## fy6-3-L1-09

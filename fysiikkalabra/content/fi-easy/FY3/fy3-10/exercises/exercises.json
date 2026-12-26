@@ -260,7 +260,7 @@
         },
         {
           "text": "Sarja A, koska sen paine laskee tilavuuden kasvaessa hitaammin, joten kaasu on lämpimämpää.",
-          "feedback": "Väärin: kummassakin sarjassa tulo $pV$ pysyy vakiona. Paine pienenee tilavuuden kasvaessa samalla tavalla, kääntäen verrannollisesti. Paineen pienenemisen nopeus ei kerro lämpötilasta."
+          "feedback": "Väärin: kummassakin sarjassa tulo $pV$ pysyy vakiona. Paine on siis kääntäen verrannollinen tilavuuteen. Kun tilavuus on aluksi sama, paine laskee nopeammin siinä sarjassa, jonka tulo $pV$ on suurempi. Se on lämpimämpi kaasu. Hitaampi lasku ei siis merkitse korkeampaa lämpötilaa."
         },
         {
           "text": "Sitä ei voi päätellä, koska sarjojen tilavuudet ovat erilaiset ja paine pienenee kummassakin.",
@@ -361,7 +361,7 @@
       "choices": [
         {
           "text": "$10^{3}\\,\\text{mol}$",
-          "feedback": "Virhe: tilavuudeksi otetaan lattian ala $56\\,\\text{m}^2$. Silloin $n = \\tfrac{10^{5}\\,\\text{Pa}\\cdot56\\,\\text{m}^3}{8{,}31\\cdot293\\,\\text{K}} = 2{,}3\\cdot10^{3}\\,\\text{mol}$. Ilma täyttää kuitenkin koko huoneen, joten korkeus $3\\,\\text{m}$ kuuluu tilavuuteen."
+          "feedback": "Virhe: tilavuudeksi otetaan lattian ala $56\\,\\text{m}^2$. Silloin $n = \\tfrac{10^{5}\\,\\text{Pa}\\cdot56\\,\\text{m}^3}{8{,}31\\cdot293\\,\\text{K}} = 2{,}3\\cdot10^{3}\\,\\text{mol}$. Ilma täyttää kuitenkin koko huoneen, joten korkeus $3\\,\\text{m}$ kuuluu tilavuuteen. Jos sait noin $7\\cdot10^{3}\\,\\text{mol}$, lasku on oikein, mutta kerroin on yli $3$, joten suuruusluokka on $10^{4}\\,\\text{mol}$."
         },
         {
           "text": "$10^{4}\\,\\text{mol}$",
@@ -394,7 +394,7 @@
         },
         {
           "text": "Lämpötilan $20\\,{}^\\circ\\text{C}$ voi sijoittaa tilanyhtälöön sellaisenaan.",
-          "feedback": "Yhtälö pätee vain kelvineillä: $T = 293\\,\\text{K}$. Luvulla $20$ tulos olisi $14{,}6$-kertainen."
+          "feedback": "Yhtälö pätee vain kelvineillä: $T = 293\\,\\text{K}$. Luvulla $20$ tulos olisi noin $15$-kertainen."
         }
       ]
     }

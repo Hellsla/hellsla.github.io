@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: bf325469d9c561aa
+CONTENT-HASH: 04ae71951e5d2ba6
 
-Delta review of s1 c (limiting angle rounded up, answer key, hint, rubric line) and the tolerance of s7 c (English); the rest not re-judged.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s7 c starts from the air resistance 623.25 N of part b, but its "Annettu" line does not say so, so it still shows an answer field; a correct method from a wrong b is marked wrong. Proposal: add ("fy9-voimat-s7", "c") to LONG_CHECK_SKIP in scripts/practice.py (outside this unit's hash).
+None.
 
 ## Checked
-- s1 c recomputed: mg sin 14° = 664.5 N < 0.35 · mg cos 14° = 932.8 N; arctan 0.35 = 19.29°. tan 19° = 0.344 < 0.35, so at 19° the boat does stay and rounding up to 20° is right. Answer, hint and rubric line agree; no "about 19°" is left as an answer.
-- s1 c field (key 19.65, the shown 20° gives ±0.5°): 19.29, 19.3 and 20 accepted; 19 "close", 21 wrong. 19.2 is still accepted, which is harmless.
-- s7 c recomputed: F_v = 75 · 9.81 − 75 · 1.5 = 623.25 N, v = 44.5 · √(735.75/623.25) = 48.35 m/s. 48, 48.35, 48.4 and 49 accepted; 47.3 (the graph's speed at 12 s, not the terminal speed) and 50 "close".
-- Every changed English sentence was read against the Finnish: same claims, conditions and numbers (numbers of solutions and tasks also compared by script).
+- Compared with origin/main by script: in the changed text lines only the force subscript differs; no number, sign, unit or formula changed.
+- Every replaced symbol is air resistance: skydiver (inquiry, s7 b and c, summary, recognition chart, slides), ball thrown up, accelerating car.
+- Built page: no F_v left; F_d has no second meaning. Rolling resistance F_r, friction F_μ and tension T are unchanged.
+- Force diagrams (fbd.png): the five with air resistance show F_d, against the velocity; the velocity label is still v. The specs keep F_v in the source and the page shows F_d.
+- Slides: the label map changes only the upright subscript; velocity is an italic v and is not touched (source read, slides not rendered).
+- Recomputed: 100.0 · 9.81 = 981 N; 9.81 + 0.60/0.270 = 12.0 m/s²; 75 · (9.81 − 1.5) = 623.25 N; 44.5 · √(735.75/623.25) = 48.3 m/s. The texts agree.
