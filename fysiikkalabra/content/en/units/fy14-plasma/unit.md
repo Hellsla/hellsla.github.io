@@ -13,11 +13,11 @@ An atom is neutral: its electrons balance the positive charge of its nucleus. If
 When a gas is heated, its particles move faster and collide harder. At high enough temperatures, the collisions ionise many atoms. The gas becomes a **plasma**: a mixture of ions and free electrons. The American chemist Irving Langmuir gave it this name in 1928. In the figure below, the nuclei and ions are red and the electrons blue.
 
 <svg data-fig="ionisation" viewBox="0 0 600 330" role="img" aria-label="Diagram in three boxes from left to right, joined by arrows labelled heating. Left box, gas: six neutral hydrogen atoms, each a small red proton with a blue electron close to it. Middle box, ionisation: a fast particle hits an atom and its electron is knocked away; it takes at least 13.6 eV. Right box, plasma: red protons and blue electrons move separately in all directions; the numbers of positive and negative charges are equal." style="max-width:100%;font-size:24px">
-  <rect x="10" y="40" width="180" height="220" rx="10" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="2.5"/>
+  <rect x="10" y="40" width="180" height="220" rx="10" fill="none" stroke="#c9c2b2" stroke-width="2.5"/>
   <foreignObject x="77.5" y="7.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{gas}$</div></foreignObject>
-  <rect x="210" y="40" width="180" height="220" rx="10" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="2.5"/>
+  <rect x="210" y="40" width="180" height="220" rx="10" fill="none" stroke="#c9c2b2" stroke-width="2.5"/>
   <foreignObject x="233.5" y="7.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ionisation}$</div></foreignObject>
-  <rect x="410" y="40" width="180" height="220" rx="10" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="2.5"/>
+  <rect x="410" y="40" width="180" height="220" rx="10" fill="none" stroke="#c9c2b2" stroke-width="2.5"/>
   <foreignObject x="458.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{plasma}$</div></foreignObject>
   <line x1="192" y1="150" x2="197" y2="150" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
   <path d="M208,150 L196,155.5 L196,144.5 Z" fill="#e8590c" stroke-linejoin="round"/>

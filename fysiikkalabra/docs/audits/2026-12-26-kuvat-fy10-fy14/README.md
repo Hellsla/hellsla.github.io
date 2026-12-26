@@ -9,9 +9,12 @@ Tämä on NYT/UUSI-näyttö; mitään ei ole hyväksytty eikä julkaistu. Teksti
 - `b-piirrosvirheet.png`: kytkentäkaavion kaksi plusmerkkiä, voimakuvion G-merkinnät, Cadarachen kartta.
   Kartan rantaviiva ja Étang de Berre: Natural Earth 1:10m (public domain), npm-paketti world-atlas 2.0.2.
   Durance ja Rhône on piirretty käsin paikkakuntien koordinaattien kautta (likimääräisiä).
-- `c-taustat.png`: **ehdotus, ei tehty.** Vihreä tausta ei tule kuvista vaan tukilaatikosta (`.inv-tuki`,
-  työtavat O/OO). Sääntöehdotus: kuvalla on aina sivun beige tausta, myös tukilaatikossa (yksi CSS-rivi,
-  jaettu `templates/site.css`), ja kuviin piirretyt valkoiset pohjat poistetaan.
+- `c-taustat.png`: taustasääntö: kuvalla on aina sivun beige tausta, myös vihreässä tukilaatikossa
+  (`.inv-tuki`, työtavat O/OO; yksi rivi `templates/site.css`), eikä kuviin piirretä valkoisia pohjia.
+- `e-taustat.png`: säännön mukaan muutetut FY14-kuvat: budjetti ja Thomsonin sironta (valkoinen pohja pois),
+  lorentz (kentän selitteen valkoinen laatikko) ja ionisaatio (kolme vaaleaa ruutua). Valkoiseksi jäivät
+  esineet (näytöt, kytkentäalusta). Cadarachen pohjapiirroksen lattia (#fbf8f1) jäi ennalleen: se on
+  piirroksen lattia, ei kuvan tausta.
 
 ## Vaihe 2: muut ihmiskuvat (d-ihmiset-2.png)
 

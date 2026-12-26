@@ -128,7 +128,7 @@ def ionisation():
             "and blue electrons move separately in all directions; the numbers of positive and negative charges are equal.")
     boxes = ((10, r"\text{gas}"), (210, r"\text{ionisation}"), (410, r"\text{plasma}"))
     for x0, t in boxes:
-        f.rect(x0, 40, 180, 220, "#fbfaf6", RULE, 2.5, 10)
+        f.rect(x0, 40, 180, 220, "none", RULE, 2.5, 10)
         f.tex(x0 + 90, 22, t, "middle", size=24)
     for x0 in (190, 390):
         f.arrow(x0 + 2, 150, x0 + 18, 150, HEAT, 4, 12)
