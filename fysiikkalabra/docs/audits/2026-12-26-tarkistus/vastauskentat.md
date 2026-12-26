@@ -3,6 +3,31 @@
 Sivusto rakennettu omalla koneella (`python scripts/build.py`) `origin/main`-haaran tilasta `dd6c96793`.
 Skripti `scripts/vastauskentat.py`; sisältöä ei ole muutettu, eikä skriptiä ole kytketty CI:hin.
 
+## Korjaukset (koordinaattorin hyväksyntä, valtuutus B 910; rivi B 1103) ja uusintaajo
+
+Alempana oleva raportti kuvaa tilan **ennen** korjauksia.
+
+| Kohta | Tila |
+|---|---|
+| P0-1 `fy3-4` `exp-1` | Kenttää ei muuteta: kysymys on "kuinka monta kilopascalia … jokaista syvyysmetriä kohti", joten 9,8 kPa on oikea. Painetun ratkaisun korjaa FY3–FY4-haara. |
+| P0-2…P0-5 FY14 | Korjattu: kaikki yhdeksän LaTeX-yksikköä tekstinä. `lint` hylkää `unit`-kentän, jossa on `$` tai `\`. |
+| P1 | Korjattu `templates/inquiry.js`: "Lähellä"-alueella listattu virhe näytetään, kun syöte on lähempänä sitä kuin vastausta eikä listattu arvo itse ole hyväksytty. Testi `test_virhe.py`. |
+| P2-1 `fy9-ympyraliike` `s8` b | Korjattu: kenttä näkyy suomeksi. |
+| P2-2 `fy8-12-L2-09` | Tehdään FY7–FY8-haarassa (#2160), jossa sama tehtäväsarja on auki. |
+| P2-3 kelvin | Korjattu `templates/virhe.js`: kymmenen potenssi on suuruusluokkavirhe, paitsi jos erotus on 273,15 (± 0,5), jolloin se on edelleen kelvinvirhe. |
+| P2-4, P2-5 | Ei muuteta. |
+| Yöajo | `answer fields`, kahdeksan osaa; vain yöajo ja käsin käynnistetty ajo. Ei ajettu vielä GitHubissa. |
+
+Yhdeksän yksikön kolme katselmointia on uusittu: kaikki PASS. Uusintaajossa 9270/9270 kenttää (yksi enemmän: `s8` b),
+**0 P1** ja P0 vain `fy3-4` `exp-1` (kolme kieltä). Ensimmäinen uusintaajo käynnistettiin ennen katselmointien valmistumista,
+joten siitä puuttui 11 sivua; ne rakennettiin ja ajettiin erikseen samalla koodilla.
+
+Katselmoijien huomiot, joita tämä muutos ei koske (ei korjattu):
+- `fy14-big-machines`: "1960 km/s" hylätään, vaikka nopeus on oikea (tehtävä pyytää yksikössä 10⁶ m/s).
+- `fy14-iron-curtain`: "11600000 K" saa listatun virheen palautteen, "1.16·10^7 K" hyväksytään.
+- `fy14-secret-fusion`: tallennettu vastaus 430,9, pitäisi olla 431,0 (toleranssin sisällä).
+- `fy9-ympyraliike` `s8` b: "piste $a_\mathrm{n} = 3{,}0$" rinnastaa pisteen ja kiihtyvyyden.
+
 ## Tulos lyhyesti
 
 - **P0: 5 tehtävää.** Oikea vastaus hylätään: `fy3-4` `exp-1` (fi, en, fi-easy) ja neljä FY14:n englanninkielistä kenttää.
