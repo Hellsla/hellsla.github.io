@@ -43,5 +43,39 @@ check("broken data in unit.md is still an error", len(e) == 1 and e[0].startswit
 check("good data in unit.md passes", errors(md="# T\n\n" + component(GOOD)) == [])
 check("an inquiry.json that is not JSON does not stop the check", errors(raw="{") == [])
 
-print(f"{fails} failure(s)" if fails else "units.py components: ok")
+# A carry over a teacher-approved figure hashes an old commit (read=): a picture changed since must be read from that
+# commit, but only when every figure drawn on it is approved; another picture still counts as the working tree has it,
+# so a page whose unapproved picture changed never matches (work queue 117.10).
+import courses, figimage, investigations, reviews
+
+def picture_hashes(m, iid, ref, approved, retired=False):
+    """(hash now, hash of a "commit" whose picture at `ref` differs) with the figures on the picture named in `approved`.
+    retired: nothing is drawn on the picture any more; only the commit's layout has its row."""
+    saved = courses.pic_refs_in, figimage.is_base, figimage.bases, reviews.approved
+    courses.pic_refs_in = lambda texts: [ref]
+    figimage.is_base = lambda r: r == ref and not retired
+    figimage.bases = lambda: {} if retired else {ref: list(approved)}
+    reviews.approved = lambda fid: approved[fid]
+    path = courses.pic_source(ref).relative_to(m.ROOT).as_posix()
+    course = ref.split("/")[1]
+    rows = "".join(f"{fid}\tdiagram\t{ref.rsplit('/', 1)[1]}\n" for fid in approved)
+    def old(rel, binary=False):
+        if rel == f"lessons/{course.upper()}/ASETTELU.tsv": return rows
+        return b"the picture before" if rel == path else reviews.WorkTree().read(rel, binary)
+    try: return m.content_hash(iid, "en" if m is units else "fi"), m.content_hash(iid, "en" if m is units else "fi", read=old)
+    finally: courses.pic_refs_in, figimage.is_base, figimage.bases, reviews.approved = saved
+
+for m, iid, ref in ((units, "fy14-fotoni", "pics/fy14/fy14-fotoni-hero.webp"), (investigations, "fy10-hissi", "pics/fy10/fy10-hissi-hero.webp")):
+    now, then = picture_hashes(m, iid, ref, {"a/b": True})
+    check(f"{m.__name__}: an old commit is hashed with its own picture", now != then, (now, then))
+    now, then = picture_hashes(m, iid, ref, {"a/b": False})
+    check(f"{m.__name__}: a changed picture of an unapproved figure never matches", now == then, (now, then))
+    now, then = picture_hashes(m, iid, ref, {"a/b": True, "a/c": False})
+    check(f"{m.__name__}: nor one that an unapproved figure shares", now == then, (now, then))
+    now, then = picture_hashes(m, iid, ref, {"a/b": True}, retired=True)
+    check(f"{m.__name__}: a commit's picture that nothing stands on now counts for that commit", now != then, (now, then))
+    now, then = picture_hashes(m, iid, ref, {"a/b": False}, retired=True)
+    check(f"{m.__name__}: but not when its figure is unapproved", now == then, (now, then))
+
+print(f"{fails} failure(s)" if fails else "units.py components and picture hashes: ok")
 sys.exit(1 if fails else 0)
