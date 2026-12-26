@@ -8,7 +8,7 @@ Koskee kaikkia: selaintestaus 110.10 (`selain.md`) ajoi suomenkieliset simulaati
 
 ## Yhteisajo yhdistetyssä haarassa
 
-@@TESTS@@
+Muuttuneiden simulaatioiden `test_sims.py` kolmella kielellä yhdistetyssä haarassa (2026-12-26): 0 FAIL. 97 esikatselukuvaa ajan tasalla (`sim_esikatselu.py check`). Ei kokeiltu oikealla puhelimella eikä opiskelijoilla.
 
 ## FY1
 
@@ -63,9 +63,9 @@ Koskee kaikkia: selaintestaus 110.10 (`selain.md`) ajoi suomenkieliset simulaati
 | fy4-10 | Ei uutta vikaa: viisi törmäystilaa, energia ja liikemäärä säilyvät. Energialajien värit poikkesivat. | Värit tehty (B 1039). | Sama energialaji samalla värillä. | checks.txt: sims ok. | F₁- ja F₂-nuolet kappaleen yli (kysytty opettajalta); tahdin hidastusta ei kerrota. |
 | fy4-11 | Ei uutta vikaa: 14 tilaa täsmäsi. Tiedossa: vähimmäispituus tekee lumen ja jään a-nuolet yhtä pitkiksi. | Simulaatiota ei korjattu; tekstien sanamuotoja (B 1040). | Lukemat ja käyrä vastasivat omia laskuja. | checks.txt: sims ok. | Lumen ja jään a-nuolet yhtä pitkät; painikkeessa "Jatka". |
 | fy4-12 | P2: "kohtaamisia" laskettiin pisimmälle käydystä hetkestä eikä rivin hetkestä. | Tehty; pyöräilijän nopeusnuoli siirretty pään yläpuolelle (B 917). | Sama hetki antoi kaksi eri lukua. | Testi; test_sims läpi (raportti). | Ei muuta havaintoa. |
-| fy4-13 | Simulaatioraportissa ei vikaa (10 tilaa). Myöhemmin: ΣF₁ ja ΣF₂ paljastivat vastauksen; a-nuolen kirjain. | Tehty (B 917, B 978). Kuva: odottaa opettajaa. | Lukema näytti vastauksen ennen laskemista. | checks.txt: sims ok. | Kuva odottaa opettajaa (FY4.md kirjaa odottavaksi 7-4:n tekstivastineen); tahdin hidastusta ei kerrota. |
+| fy4-13 | Simulaatioraportissa ei vikaa (10 tilaa). Myöhemmin: ΣF₁ ja ΣF₂ paljastivat vastauksen; a-nuolen kirjain. | Tehty (B 917, B 978). Kuva hyväksytty (B 1093). | Lukema näytti vastauksen ennen laskemista. | checks.txt: sims ok. | Kuva hyväksytty (B 1093); FY4.md kirjaa odottavaksi 7-4:n tekstivastineen); tahdin hidastusta ei kerrota. |
 | fy4-14 | P1: a- ja v-nuoli katkesivat ilman merkkiä. Pää edellä avattu varjo: ei turvallisuushuomiota. | Nuolet tehty pienemmällä mittakaavalla. Turvallisuustekstiä ei muutettu. | Koe 2 pyytää seuraamaan juuri näitä nuolia. | Testit; test_sims läpi (raportti). | Turvallisuusteksti (opettaja); painikkeessa "Jatka"; tahti 4 × todellinen, ei kerrota. |
-| fy4-17 | P0: nesteen vastus vaikutti nesteen yläpuolella. P1: F_v puuttui lukemista. P2: ohje ei vastannut lukemia. Voimanuolet pieniä. | Tehty: P0, F_v, ohje. Nuolet: vaihtoehto C on haarassa, ei hyväksytty: odottaa opettajaa. | Ilmassa ΣF oli −15,7 N, oikea −6,38 N. | P0-testi kaatuu vanhalla koodilla, test_sims läpi (raportti); checks.txt: sims ok. | Nuolet (opettaja); painikkeessa "Jatka"; tahdin hidastusta ei kerrota. |
+| fy4-17 | P0: nesteen vastus vaikutti nesteen yläpuolella. P1: F_v puuttui lukemista. P2: ohje ei vastannut lukemia. Voimanuolet pieniä. | Tehty: P0, F_v, ohje. Nuolet: vaihtoehto C, hyväksytty (B 1093). | Ilmassa ΣF oli −15,7 N, oikea −6,38 N. | P0-testi kaatuu vanhalla koodilla, test_sims läpi (raportti); checks.txt: sims ok. | Nuolet (opettaja); painikkeessa "Jatka"; tahdin hidastusta ei kerrota. |
 ## FY5
 
 Lähteet: FY5.md (lukija ajoi vähintään kolme tilaa simulaatiota kohti; "Korjattu"-osan uudet väitteet kaatuvat vanhalla ja läpäisevät uudella koodilla), selain.md, korjauslista. Lukujen katselmointeja ei FY5.md:n mukaan ajettu. Palautteiden sanamuoto "Mallissa käy toisin / juuri näin" (B 1040) tehtiin kaikkiin FY5-lukuihin.
@@ -116,7 +116,7 @@ Lähteet: FY6.md (13 mallia oikein; test_sims.py 13/13 PASS ennen korjauksia; ko
 | fy7-3 | P0 (lievä): "satoja kertoja Maan kenttää voimakkaampia" | "kymmeniä kertoja tai noin sata"; avoin tehtävä mallin rajoista (B 1038) | 1–5 mT : 50 µT = 20–100 | Uusi palautetekstin testi läpäisee; tehtävän luvut ajettu uudelleen | Ei raportoitu |
 | fy7-4 | P1: voiman tunnus F erottui huonosti ikeen päällä (magneetti B) | Vaalea tausta tunnukselle | Kontrasti oli 1,1–1,4 : 1 | Uusi pikselitesti läpäisee (kaatui vanhalla) | Ei raportoitu |
 | fy7-5 | P1: nopeusnuoli aina yhtä pitkä | Pituus verrannollinen vauhtiin (80 px = 0,20 m/s) | Koe 1 muuttaa vain vauhtia | Uusi: nuoli 20/80 px; läpäisee | Ei raportoitu |
-| fy7-6 | P2: howto "Kirjaa mittaus". Energiapalkkien värit eri kuin muualla (B 1039). Oranssin tekstin kontrasti | "Kirjaa tulos"; palkkien ja teoriakuvan värit vaihdettu; teksti #b84700 | B 1039, B 1032 | Uudet väritestit (palkit, teoriakuva) läpäisevät | **Kuva odottaa opettajaa.** Korjauslista: kapea rako jarruttanee enemmän kuin mallin k/10 (ehdotus: mitataan) |
+| fy7-6 | P2: howto "Kirjaa mittaus". Energiapalkkien värit eri kuin muualla (B 1039). Oranssin tekstin kontrasti | "Kirjaa tulos"; palkkien ja teoriakuvan värit vaihdettu; teksti #b84700 | B 1039, B 1032 | Uudet väritestit (palkit, teoriakuva) läpäisevät | Kuva hyväksytty. Korjauslista: kapea rako jarruttanee enemmän kuin mallin k/10 (ehdotus: mitataan) |
 | fy7-7 | P1: θ ei alkanut nollasta säädön jälkeen; e-käyrä tuskin näkyi (±20 V) | Uusi pyyhkäisy θ = 0:sta; akseli ±8 V tai ±20 V | Kuva ja laskuohje olivat ristiriidassa; huippu pitää erottua | Uudet: θ = 360·f·t, asteikko, amplitudi ≥ 10 px; läpäisevät | Epävarma P1: sivujen nopeusnuoli ei ole verrannollinen taajuuteen; ei muutettu |
 | fy7-8 | P0 (lievä): RI = U:lla "suurempi kuin", P_h > P. Taajaman nimiö aina 20 kV. Oranssin kontrasti | "vähintään yhtä suuri", P_h ≥ P; nimiö lasketaan häviöstä; teksti #b84700; avoin tehtävä | 20 kV, 100 MW, 100 km: P_h = P = 100 MW | Rajatapaus, mallilaatikko ja 19,9/10,4 kV läpäisevät | P2: lausetta kiinteästä muuntosuhteesta ei lisätty mallilaatikkoon |
 | fy7-9 | P1: 800 K:ssa lukema "tummanpunainen", mutta ei hehkua. P2: "alle 0,01 %" ei riitä perusteluksi | Hehku alkaa 700 K:sta (noin 0,21 800 K:ssa) | Kuva ja lukema olivat ristiriidassa | Uusi: hehku ≥ 0,15 800 K:ssa; läpäisee | P2-mallivastausta ei muutettu. Akselin etuliitettä ei testata |
@@ -165,8 +165,7 @@ Näille ei löytynyt lähteistä päätöstä eikä toteutusta:
 
 ### FY3–FY4
 
-- fy4-17: voimanuolet (vaihtoehto C, kuvat docs/audits/2026-12-25-korjauslista/fy4-17-nuolet/).
-- fy4-13: kuva; lisäksi 7-4:n tekstivastine (FY4.md).
+- fy4-13: 7-4:n tekstivastine (FY4.md). fy4-13:n kuva ja fy4-17:n voimanuolet on hyväksytty (B 1093).
 - fy4-14: turvallisuusteksti pää edellä avatusta varjosta.
 - FY4: "Jatka" vai "Käynnistä" tauon jälkeen kaikissa; muutetaanko jaettu painike "Kirjaa mittaus".
 - FY3, toteuttamattomat tekstiehdotukset: fy3-3, -4, -5 (kaava), -7 (käyttöohje, selityslause), -9, -10, -11 (yleistyslause, käyttöohje).
@@ -185,7 +184,7 @@ Näille ei löytynyt lähteistä päätöstä eikä toteutusta:
 
 ### FY7–FY8
 
-1. fy7-6: kuva (energiavärit, B 1039: kuvat opettajalle ennen julkaisua).
+1. fy7-6: kuvat on kirjattu hyväksytyiksi (`teacher-figures.tsv` 2026-12-25; putken nuoli B 1091 ja B 1093).
 2. FY7:n uudet ja muuttuneet suomenkieliset tekstit: FY7-muutokset.md:n mukaan odottavat hyväksyntää (myöhempää kirjausta en selvittänyt).
 3. fy7-13: lisätäänkö mallilaatikkoon lause yhden raon diffraktion siirtämistä huipuista?
 4. fy7-12: θ = 0° -tilan lukema ja ennusteen palaute.
