@@ -340,7 +340,7 @@ What the writer still owns:
   reviewers' one-sentence statement of what the lesson adds; the page does not show it.
 - **A figure goes right after the paragraph, table or list it explains** and nowhere else. The build sets the two
   side by side on a wide screen only when they are about as tall (`build.py fig_side`), otherwise the figure stands
-  under its text; after the unit the text runs on in the reading column. So keep the paragraph a figure explains
+  under its text. What follows the unit runs on beside what is left of the figure (`build.py fig_flow`; teacher 2026-12-25); a photograph right after the figure stands under it in the figure column when enough text follows; a new `##` section starts under it. So keep the paragraph a figure explains
   about the size the figure needs (roughly 40–110 words for a 600×330 figure), and put a figure that explains a
   whole subsection after that subsection's last paragraph, not after a 200-word block.
 - **Calculations** stay in the source as one inline chain per step (§1, §3); the page splits long chains into
