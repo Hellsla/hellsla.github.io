@@ -169,7 +169,7 @@ Koottu tiedostoista `content/en/…/kalvot_enfi.json`. Julkaistut FI- ja EN-esit
 
 | Dia | Kieli | Lähde | EN+FI |
 |---|---|---|---|
-| ratk1 | EN | $\qf{F_\text{v}} = 2.40\,\text{kN} = 2400\,\text{N}$. Only the weight and air resistance; the positive direction is down. | Only the weight and air resistance; the positive direction is down. |
+| ratk1 | EN | $\qf{F_\text{d}} = 2.40\,\text{kN} = 2400\,\text{N}$. Only the weight and air resistance; the positive direction is down. | Only the weight and air resistance; the positive direction is down. |
 | ratk1 | FI | $\qf{F_\text{v}} = 2{,}40\,\text{kN} = 2400\,\text{N}$. Vain paino ja ilmanvastus; suunta alas on positiivinen. | Vain paino ja ilmanvastus; suunta alas on positiivinen. |
 | ratk1 | FI | ${n:ex-a-abs:3}\,\text{m/s}^2$ ylöspäin | ylöspäin |
 
