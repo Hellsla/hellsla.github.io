@@ -1,7 +1,8 @@
 {
  "slides": {
   "pysahdy-hoyhen": {
-   "cols": "c64"
+   "cols": "c55",
+   "class": "tight"
   }
  }
 }

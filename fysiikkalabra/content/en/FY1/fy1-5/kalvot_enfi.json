@@ -5,6 +5,10 @@
   },
   "vertailu": {
    "cols": "c64"
+  },
+  "ratk1": {
+   "cols": "c64",
+   "class": "tight"
   }
  }
 }

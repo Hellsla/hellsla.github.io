@@ -5,6 +5,9 @@
   },
   "siirtyma": {
    "cols": "c64"
+  },
+  "tiheys": {
+   "cols": "c64"
   }
  }
 }

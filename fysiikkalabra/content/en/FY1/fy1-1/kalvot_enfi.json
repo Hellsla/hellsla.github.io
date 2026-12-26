@@ -2,6 +2,23 @@
  "slides": {
   "malli": {
    "cols": "c64"
+  },
+  "ratk1": {
+   "cols": "c73",
+   "class": "tight",
+   "en": {
+    "b) The difference in orders of magnitude is the difference of the exponents": "b) The difference in orders of magnitude",
+    "The coefficients $1.1$ and $1.7$ are below $3$: the orders of magnitude are $10^{-10}\\,\\text{m}$ and $10^{-15}\\,\\text{m}$.": "$1.1$ and $1.7$ are below $3$: $10^{-10}\\,\\text{m}$ and $10^{-15}\\,\\text{m}$.",
+    "A hydrogen atom is about ${n:kk:2}\\cdot10^{4}$ times larger than a proton. The orders of magnitude differ by ${n:dn:1}$ powers of ten.": "A hydrogen atom is about ${n:kk:2}\\cdot10^{4}$ times larger than a proton. The orders differ by ${n:dn:1}$ powers of ten."
+   },
+   "fi": {
+    "b) Suuruusluokkien ero on eksponenttien erotus": "b) Suuruusluokkien ero",
+    "Kertoimet $1{,}1$ ja $1{,}7$ ovat alle $3$: suuruusluokat ovat $10^{-10}\\,\\text{m}$ ja $10^{-15}\\,\\text{m}$.": "$1{,}1$ ja $1{,}7$ ovat alle $3$: $10^{-10}\\,\\text{m}$ ja $10^{-15}\\,\\text{m}$.",
+    "Vetyatomi on noin ${n:kk:2}\\cdot10^{4}$ kertaa protonia suurempi. Suuruusluokkien ero on ${n:dn:1}$ kymmenpotenssia.": "Vetyatomi on noin ${n:kk:2}\\cdot10^{4}$ kertaa protonia suurempi. Ero on ${n:dn:1}$ kymmenpotenssia."
+   }
+  },
+  "vuorovaikutukset": {
+   "cols": "c55"
   }
  }
 }

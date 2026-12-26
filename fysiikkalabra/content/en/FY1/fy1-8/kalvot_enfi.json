@@ -7,7 +7,8 @@
    "cols": "c64"
   },
   "raportti": {
-   "cols": "c64"
+   "cols": "c46",
+   "class": "tight"
   }
  }
 }
