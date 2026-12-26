@@ -5,7 +5,8 @@
   "cart_a2": "3.0/1.0",
   "car_v": "54/3.6",
   "car_a": "54/3.6/3.0",
-  "car_F": "1100*54/3.6/3.0/1000"
+  "car_F": "1100*54/3.6/3.0/1000",
+  "cart_aB": "8/2"
  },
  "slides": [
   {
@@ -95,6 +96,38 @@
     }
    ],
    "notes": "Ask about the picture: which forces cancel each other? What is left over?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-voima",
+   "title": "Newton's second law",
+   "box": "Predict",
+   "cols": "",
+   "left": [
+    {
+     "p": "How does **acceleration** change when the **net force** doubles?",
+     "f": false
+    },
+    {
+     "p": "Explain your answer to a partner. Use the terms **mass** and **net force**.",
+     "f": false
+    },
+    {
+     "math": "\\qa{a_\\text{B}} = \\frac{\\Sigma \\qf{F}}{m} = \\frac{8\\,\\text{N}}{2\\,\\text{kg}} = {n:cart_aB:1}\\,\\text{m/s}^2",
+     "f": "v"
+    },
+    {
+     "p": "With the same mass, twice the net force gives twice the acceleration: $a$ is **directly proportional** to $\\Sigma F$.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-carts",
+     "f": false
+    }
+   ],
+   "notes": "Everyone guesses alone first and explains to a partner. The vertical forces cancel. Only then reveal the solution and the acceleration arrow of cart B."
   },
   {
    "type": "muistiinpano",
