@@ -11,6 +11,12 @@
   },
   "liikenne": {
    "cols": "c64"
+  },
+  "ennuste": {
+   "class": "tight",
+   "fi": {
+    "**C:** korkeus $h = \\dfrac{v^2}{2g}$ kasvaa nopeuden neliössä, ja $3^2 = 9$.": "**C:** korkeus kasvaa nopeuden neliössä, ja $3^2 = 9$."
+   }
   }
  }
 }

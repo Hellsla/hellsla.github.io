@@ -4,10 +4,17 @@
    "cols": "c64"
   },
   "kohtaaminen": {
-   "cols": "c55"
+   "cols": "c28",
+   "class": "tight"
   },
   "miksi": {
    "cols": "c55"
+  },
+  "ratk1": {
+   "class": "tight"
+  },
+  "ennuste-ohitus": {
+   "class": "tight"
   }
  }
 }

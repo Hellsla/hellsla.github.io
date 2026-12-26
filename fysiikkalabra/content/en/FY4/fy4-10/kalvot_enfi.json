@@ -1,10 +1,33 @@
 {
  "slides": {
   "sailyminen": {
-   "cols": "c64"
+   "cols": "c37",
+   "class": "tight"
   },
   "autot": {
    "cols": "c55"
+  },
+  "ratk1": {
+   "cols": "c73",
+   "class": "tight",
+   "fi": {
+    "Noin ${n:ex-v:2}\\,\\text{m/s}$ alkuperäiseen suuntaan": "alkuperäiseen suuntaan",
+    "b) Täysin kimmoton, suunta vaunujen liikkeen suuntaan": "b) Täysin kimmoton, suunta liikkeen suuntaan"
+   },
+   "en": {
+    "b) Perfectly inelastic, positive direction along the motion of the cars": "b) Perfectly inelastic, positive direction along the motion"
+   }
+  },
+  "luistelijat": {
+   "cols": "c73",
+   "class": "tight",
+   "fi": {
+    "Levossa olevat luistelijat ($m_1 = 80\\,\\text{kg}$, $m_2 = 50\\,\\text{kg}$) työntävät toisiaan. Heti työnnön jälkeen $\\qv{v_2'} = 1{,}6\\,\\text{m/s}$. **Jään kitka jätetään huomiotta** työnnön ajalta.": "Levossa olevat luistelijat työntävät toisiaan. Heti työnnön jälkeen $\\qv{v_2'} = 1{,}6\\,\\text{m/s}$. **Jään kitka jätetään huomiotta** työnnön ajalta."
+   }
+  },
+  "biljardi": {
+   "cols": "c37",
+   "class": "tight"
   }
  }
 }

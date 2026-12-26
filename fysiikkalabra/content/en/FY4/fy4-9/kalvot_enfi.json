@@ -8,6 +8,10 @@
   },
   "ratk": {
    "cols": "c73"
+  },
+  "pehmea": {
+   "cols": "c28",
+   "class": "tight"
   }
  }
 }

@@ -4,7 +4,10 @@
    "cols": "c64"
   },
   "saanto": {
-   "cols": "c64"
+   "cols": "c37"
+  },
+  "ratk1": {
+   "class": "tight"
   }
  }
 }

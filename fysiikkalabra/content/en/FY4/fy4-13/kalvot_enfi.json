@@ -1,0 +1,13 @@
+{
+ "slides": {
+  "ennuste": {
+   "class": "tight",
+   "fi": {
+    "**B:** kiihtyvyys on alas, joten kokonaisvoima osoittaa alas: $\\qf{T} < \\qf{G_2}$.": "**B:** kiihtyvyys on alas, joten kokonaisvoima osoittaa alas."
+   }
+  },
+  "ratk1": {
+   "class": "tight"
+  }
+ }
+}

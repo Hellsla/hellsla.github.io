@@ -5,6 +5,9 @@
   },
   "yhtalot": {
    "cols": "c64"
+  },
+  "ratk1": {
+   "class": "tight"
   }
  }
 }

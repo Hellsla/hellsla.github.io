@@ -5,6 +5,10 @@
   },
   "hissi": {
    "cols": "c73"
+  },
+  "tyokalu": {
+   "class": "tight",
+   "cols": "c37"
   }
  }
 }

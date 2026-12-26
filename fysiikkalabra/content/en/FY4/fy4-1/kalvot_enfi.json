@@ -5,6 +5,9 @@
   },
   "nopeus": {
    "cols": "c64"
+  },
+  "ratk1": {
+   "class": "tight"
   }
  }
 }
