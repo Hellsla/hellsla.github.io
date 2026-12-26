@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 719070669d587c4b
+CONTENT-HASH: 536b4665c24d0489
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim graph, frictionless run with the 14 s axis at 390 px: the end of the v curve touches the title $t\ (\text{s})$. Move the title below the axis.
+(none)
 
 ## Checked
-- batch delta review: sim-390, sim-t100-390, own 390 px frictionless runs (mid-run and end: velocity arrow not cut, 14 s axis readable), figs 1–10 and 30–33, fig-row-1280, theory-1280-1 (new inertial-frame sentences), example-390-1/2, exp-exp-1-390-1; the closed prompt and criteria were judged from the diff.
+- delta: fig-7 to fig-10 and example-390-1 (aircraft force diagram) at full size; contact-1, -2, -5 (anturit graph, cart and crate options, theory-1280, open tarkista and ennusta).
+- the trailer solution's voimakuvio (not in the captures): own 390 px render of preview/fy4-3.html with details opened; arrow lengths 680 : 420 : 260 to scale, drag pushes on the front face, G and N equal, labels clear.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

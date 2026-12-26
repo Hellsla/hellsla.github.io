@@ -1475,6 +1475,7 @@
       "selite": "Red arrows are forces, blue is the velocity and orange the acceleration.",
       "tilannekuva": "$\\text{Situation}$",
       "voimakuvio": "$\\text{Free-body diagram}$",
+      "F_vastus": "$\\overline{F}_\\text{d}$",
       "lukemat": "$G = {{G}}\\,\\text{N}$, $F_\\text{d} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$<br>$t = {{t}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $a = {{a}}\\,\\text{m/s}^2$ (positive direction down)<br>At the end of the jump <strong>$v = {{vT}}\\,\\text{m/s}$</strong>, greatest $F_\\text{d} = {{Fmax}}\\,\\text{N}$"
     },
     "fy4-6": {

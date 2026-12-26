@@ -41,3 +41,8 @@ Tulostetun vastauksen yksikkö vastaa nyt kysymystä ja kentän yksikköä kPa: 
 ## fy3-3 L2-08: hyväksymisraja 7 %, ei 8 %
 
 Tarkistusraportti ehdotti 8 %. Tieteellinen katselmointi hylkäsi sen: 8 % hyväksyy 97,6 °C:n, jonka saa olettamalla paineen olevan verrannollinen celsiuslämpötilaan (tarkastus 2026-12-23, kohta B3). Raja on 7 % (noin 85–97 °C).
+
+## Englannin ilmanvastus kuvassa ja simulaatiossa (B 1100)
+
+- `assets/pics/fy4/rutiini-kelluminen.en.webp`: nuolen nimi F_buoyancy → F_b (koordinaattori hyväksyi, B 1119).
+- fy4-14:n simulaation voimakuvio: koodiin kirjoitettu F_v on nyt kielitiedoston merkkijono `sims.fy4-14.F_vastus` (en F_d, fi ja selkeä suomi F_v). Suomenkielinen piirros ei muutu.
