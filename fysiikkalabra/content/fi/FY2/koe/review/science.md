@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2f0eb3d4f571bed8
+CONTENT-HASH: be52dba1fe610217
 
 ## Blocking
 None.
@@ -8,12 +8,8 @@ None.
 - Carried from the earlier reports, outside this delta (C): k6 d) criteria 2 (timing) and 6 (wind is not steady) lie close to each other; k4 e) "Ero on todellinen vain, jos ..."; k1 j) radiation balance terms.
 
 ## Checked
-- Delta over the previous PASS (hash 3b3e6529df635d71, commit 167bc2bec). The git diff of tasks.json, solutions.md and answers.py shows one change: in k3 the heating value of light fuel oil is 40.6 MJ/kg instead of 42.7 MJ/kg, with the numbers of part b that follow from it. Other tasks were not judged again.
-- k3 recomputed from the task text with my own formulas (useful heat 64 800 MJ):
-  - a) 4484 kg, unchanged (pellets only)
-  - b) 64 800 / (0.90 · 40.6) = 1773 kg, about 1800 kg; the rounded answer is within the 2 % tolerance, the old 1686 kg is not
-  - ratio of the heating values 2.39, of the masses 2.53, of the efficiencies 1.06; 2.39 · 1.06 = 2.53, so "2.4", "2.5" and "about 6 %" agree
-  - c) 8538 kg and 5328 kg, rightly unchanged: the emission is the factor (g/MJ) times the fuel energy (76 235 MJ and 72 000 MJ), and the heating value is not needed
-  - d) rests only on c) and has no number from the heating value
-- Task, answer, rubric, solution and answers.py agree; b) is still 3 p.
-- No old value is left in k3 (42.7 MJ/kg, 1686, 1690, 1700 kg, 2.5 for the heating values, 2.7 for the masses). The 42.7 in k2 is the grid energy in kWh, 38.4 / 0.90, and is right.
+- Delta over the previous PASS (hash 2f0eb3d4f571bed8, commit 3ae07b3ff4). The git diff of the exam folder shows one content change: the principle of the solution of k7 a). "Jokaisessa muuntumisessa" is now "Tämän ketjun jokaisessa muuntumisessa". Other tasks were not judged again.
+- The old sentence was a general law and false as one (an energy transformation need not produce heat). The new one is limited to the cycling chain, where it holds: muscles (about three quarters to heat), transmission friction, air and rolling resistance, and losses on the way uphill and downhill.
+- It agrees with the model answer after it and with the four criteria of k7 a) (4 p); energy conservation is still stated. The unlimited sentence is not left elsewhere in the exam folder.
+- "Becomes heat" is the wording allowed in FY2.
+- No number, unit, answer or criterion changed. `practice.py check FY2/koe`: OK, 7 tasks, 120 points.

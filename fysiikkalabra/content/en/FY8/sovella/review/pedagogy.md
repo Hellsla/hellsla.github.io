@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 55f971a8c0634600
+CONTENT-HASH: bf3b17d59aa11539
+
+Delta over the previous PASS (55f971a8c0634600): solutions only (ordinary-intensity condition in s1, significant figures from the fuel mass only in s2, air-attenuation condition in s3 c).
 
 ## Blocking
 None.
@@ -12,7 +14,5 @@ None.
 - fy8-s3 b, tick 4: the detail describes only the reading from the fitted line, not the accepted count-rate ratio.
 
 ## Checked
-- Read the fi packet in full; of the en packet, every line that differs from fi (the diff's en side), not the lines identical to fi. Figure words: all labels in figures.json, the oxygen-level and GM descriptions, and the two graph descriptions (in the staged diff).
-- Delta: figure fy8-s3-gm restored in fy8-s3 b. Viewed its capture at 360 px: labels source, window, GM tube, detection point, not to scale, r, d, r + d are legible and do not collide.
-- It defines d without giving its value and adds nothing beyond b's own text; the description gives the same content without the answer.
-- Demand and workload as in fi; no new finding from the delta. Not viewed: 1280 px.
+- Each added condition is correct, short and in the worked solution only, so it discloses nothing; the significant-figures sentence now rests on the fuel mass alone and still justifies two figures.
+- Tasks, rubrics and figures unchanged; rest not rejudged, polish carried over.

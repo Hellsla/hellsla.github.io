@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 2f0eb3d4f571bed8
+CONTENT-HASH: be52dba1fe610217
 
-Delta over the previous PASS (3b3e6529df635d71, commit 167bc2bec): only the fy2-k3 numbers and ratio sentences changed (heating value of oil 40,6 MJ/kg). Only this was judged, by the caller's instruction.
+Delta over the previous PASS (2f0eb3d4f571bed8): only the energy-chain (cycling) a) principle sentence now reads "Tämän ketjun jokaisessa muuntumisessa …".
 
 ## Blocking
 - none
@@ -10,8 +10,7 @@ Delta over the previous PASS (3b3e6529df635d71, commit 167bc2bec): only the fy2-
 - [Minor] tasks.json fy2-k6 c tick row (carried) — "loppu vaje" is a split compound — "loppuvaje".
 
 ## Checked
-- Own 390 px crops of k3: task text, part b solution and reasonableness, b result tick row; 1280 px part b solution. No overflow, no KaTeX errors.
-- Source diff: 40,6 MJ/kg, 1770/1800 kg, ratios 2,4 and 2,5 shown consistently; no old values left.
+- Own Playwright captures of preview/ at 360 and 1280 px, solutions open: the cycling a) Find, Principle and start of the model answer. Sentence clear and idiomatic, wraps cleanly; no page overflow, no KaTeX or page errors. The packet's screenshot.py captures are marked stale and were not used.
 - The rest of the exam was not re-viewed.
 
 ## Scores

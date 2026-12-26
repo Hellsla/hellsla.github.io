@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 77647a2627897a3c
+CONTENT-HASH: 0ae0240a57cb3a5d
+
+Delta over the previous PASS (77647a2627897a3c).
 
 ## Blocking
 None.
@@ -10,6 +12,5 @@ None.
 - $\Delta U$ on aina positiivinen; pienenevä sisäenergia harjoittaisi etumerkkiä paremmin.
 
 ## Checked
-- Kierros 3 (delta, viimeinen): korjausten diff; ylikirjoittaa kierroksen 2 raportin.
-- Kierroksen 2 estävä kohta korjattu: kysytty on $\Delta U$ ja annetut $Q$, $p$, $\Delta V$ (fi, fi-easy, en). `diesel`-konteksti (kuorma-auto) on selkeä.
-- Hash alussa ja lopussa 77647a2627897a3c.
+- The work by the gas now has its own symbol (W_k in fi and fi-easy, W_g in en), and W = -W_k makes the sign change visible; this removes the earlier step where p dV = 750 J stood beside W = -0.750 kJ with no link. The text before each formula names the symbol in all three languages.
+- Question, givens and rows unchanged by the diff.

@@ -2,7 +2,13 @@
 
 Lista: `docs/audits/2026-12-25-korjauslista/korjauslista.md` (opettaja 25.12.2026). Työtapa: `docs/audits/2026-12-25-korjauslista/README.md`.
 
-Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii testausta** · **vaatii päätöksen** · **kesken**. Tekijä muuttaa vain oman osionsa rivejä. Usean kurssin kohdissa (YO, KOE, LOPS, QA) kurssin tulos kirjataan tiedostoon `docs/audits/2026-12-25-korjauslista/FYn.md`, ja koordinaattori kokoaa tilan tähän.
+Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii päätöksen**. Tekijä muuttaa vain oman osionsa rivejä. Usean kurssin kohdissa (YO, KOE, LOPS, QA) kurssin tulos kirjataan tiedostoon `docs/audits/2026-12-25-korjauslista/FYn.md`, ja koordinaattori kokoaa tilan tähän.
+
+## Yhteenveto
+
+272 kohtaa: **korjattu 149**, **jo kunnossa 92**, **ei aihetta muutokseen 4**, **vaatii päätöksen 27**. Kesken ei ole yhtään.
+
+Tila ”vaatii päätöksen” sisältää myös tarkastukset, joita ei tehty kokonaan (esimerkiksi QA-03…05 ja KOE-05): rivillä sanotaan, mitä jäi tekemättä. ”Jo kunnossa” ja ”korjattu” eivät tarkoita, että kaikki sisältö olisi luettu; kattavuus on rivillä tai kurssin tiedostossa.
 
 ## FY1 (12 kohtaa; tekijä: FY1)
 
@@ -95,7 +101,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY5-01 | P1 | Momentti | korjattu (pieni) | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-01 | P1 | Momentti | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-02 | P1 | Kappaleen tasapaino | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-03 | P1 | Kappaleen tasapaino | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-04 | P2 | Ympyrärata | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
@@ -112,8 +118,8 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY5-15 | P1 | Aalto kohtaa esteen | ei aihetta muutokseen | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-16 | P1 | Interferenssi | ei aihetta muutokseen | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-17 | P1 | Interferenssi | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
-| FY5-18 | P1 | Seisova aalto | korjattu (teksti); kuvien merkintä odottaa opettajaa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
-| FY5-19 | P1 | Seisova aalto | jo kunnossa, termi korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
+| FY5-18 | P1 | Seisova aalto | vaatii päätöksen | teksti korjattu; kuvien merkintä odottaa opettajaa. docs/audits/2026-12-25-korjauslista/FY5.md | lint, i18n, answers, latex |
+| FY5-19 | P1 | Seisova aalto | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-20 | P1 | Ääni aaltona | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-21 | P1 | Sointiväri | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-22 | P1 | Intensiteetti | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
@@ -151,7 +157,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | FY6-24 | P1 | Puolijohteet ja diodi | korjattu | content/*/FY6/fy6-14/lesson.md teoria ja Tiivistelmä. FY8-6-yhtenäistys kuuluu FY8:lle. | lint, i18n, latex |
 | FY6-25 | P1 | Diodi, tiivistelmä | korjattu | content/*/FY6/fy6-14/lesson.md Tiivistelmä; teorian läpilyöntirajaus säilytetty | lint, i18n, latex |
 | FY6-26 | P1 | Sähköturvallisuus | korjattu | fy6-15 lesson.md Kaava: moottoreissa ja elektroniikassa todellinen virta voi olla suurempi kuin P:U; fy6-16 Kaava: teho lasketaan kuten tasajännitteellä · k1 j, rutiini sulake | luettu; ei muutosta · rutiini.py check ok |
-| FY6-27 | P2 | Sähköturvallisuus | vaatii testausta | Tukesin sivuja ei voitu lukea (WebFetch HTTP 403 2026-12-25: tukes.fi/-/lataa-sahkoautosi-turvallisesti, /kodin-sahkoturvallisuus/mita-sahkotoita-saan-tehda-itse, /kodin-sahkoturvallisuus/sahko-pihapiirissa-ja-ulkona, /-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia). Hakutulosten otteet eivät ole luettu lähde. Sivuja ei muutettu, tarkistuspäivää ei merkitty | ei testattu |
+| FY6-27 | P2 | Sähköturvallisuus | vaatii päätöksen | Tukesin sivuja ei voitu lukea (HTTP 403, 2026-12-25), joten sivuja ei muutettu eikä tarkistuspäivää merkitty. Ihmisen pitää lukea lähde. | ei testattu |
 | FY6-28 | P1 | Sähköauto | jo kunnossa | fy6-16 Kaava: tasainen kuorma, P = 3UI, U vaihe–nolla 230 V; 400 V -vaihtoehtokaavaa ei lisätty (ei tarvita soveltamiseen); kortti fy6-kolmivaihesahko mainitsee jo tehollisarvon ja tehokertoimen | luettu |
 | FY6-29 | P1 | Sähköauto | korjattu | fy6-16 lesson.md fi, fi-easy, en (yksi lause + tiivistelmän ehto) | check_i18n |
 
@@ -233,7 +239,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 | PED-05 | – | Täydennä numeerisesti painottuvia ydintehtäväpolkuja tarkoituksenmukaisilla … | jo kunnossa | Jokaisen 114 luvun tasojen 1–2 tehtävissä on vähintään yksi ei-numeerinen tai perustelua pyytävä (408/2 091). Tasapainoa ei ole arvioitu luvuittain. | laskettu skriptillä 2026-12-25 |
 | PED-06 | – | Kohdenna Ennusta-osio tunnettuja virhekäsityksiä ja tutkimuskysymyksiä käsitteleviin … | jo kunnossa | Ennusta näyttää yhden ennusteen, muut suljetussa laatikossa; mikään ei ole pakollinen (vain sitoutuminen ennen palautetta). | test_inquiry.py |
 | PED-07 | – | Ennusteen jälkeen opiskelija voi selittää, mikä havainto muutti tai vahvisti alkuperäistä … | jo kunnossa | Ennuste näkyy kokeen kohdalla (`templates/inquiry.js` 5b) ja Palaa ennusteisiisi -laatikossa, jossa kysytään muuttaako ennustetta ja otetaan oma teksti (kohta 6). | test_inquiry.py |
-| PED-08 | – | Oppitunnin lopun Testaa ja arvioi -osion kysymykset vastaavat alun oppimistavoitteita. | vaatii testausta | Exit ticket ja tarkistukset ovat joka luvussa, mutta niiden vastaavuutta tavoitteisiin ei voi tarkistaa koneellisesti eikä sitä ole luettu tässä. Kurssien tekijöiden tai PED-02:n `goals`-kentän työ. |  |
+| PED-08 | – | Oppitunnin lopun Testaa ja arvioi -osion kysymykset vastaavat alun oppimistavoitteita. | vaatii päätöksen | Kaksi lukukierrosta (FY1–FY8, suomeksi) vertasi lopun kysymyksiä tavoitteisiin. Puutteisiin on valmiit kysymysehdotukset kurssien FYn.md-tiedostoissa; uudet kysymykset ovat uusia tehtäviä. | luettu |
 | PED-09 | – | Anna tarvittaessa tavoitekohtainen tehtäväsuositus opiskelijalle, joka tarvitsee vielä … | vaatii päätöksen | Kirjoitetun vastauksen puuttuvat kriteerit ja harjoittelupaikka näytetään (`templates/inquiry.js`), mutta tavoitekohtaista suositusta ei ole (vain FY9:n valmentaja). Riippuu PED-02:sta. |  |
 | PED-10 | – | Opettajalle näkyvä ydinpolku, valinnaiset harjoitukset ja realistinen työmääräarvio. | vaatii päätöksen | Ydinpolku näkyy merkeistä (PED-04); opettajan työmääräarvio puuttuu (PED-03). |  |
 | PED-11 | – | Erota tehtävä avattu, vastaus tarkistettu, oma ratkaisu tehty ja numeerisesti oikein. … | jo kunnossa | Erilliset tiedot: `ruukkilabra:avattu`, `tarkistettu`, `ratkaistu` (oma ratkaisu) ja `tehty` (annetut: vain tallennetulla ratkaisulla) (`templates/tehty.js`, `lesson.js`). Huom: ilman annettuja tehtäviä moduulin laskuri lukee tehdyksi myös tehtävän, jonka kaikki Tarkista-kohdat on kokeiltu (dokumentoitu, opettajan päätös). | test_tehty.py, test_edistyminen.py |
@@ -264,65 +270,65 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| YO-01 | – | Symbolinen ratkaiseminen, kun se on tarkoituksenmukaista; ratkaise kysytty suure ennen … | kesken | | |
-| YO-02 | – | Yksikölliset sijoitukset, näkyvät yksikkömuunnokset, oikeat lopputuloksen yksiköt ja … | kesken | | |
-| YO-03 | – | Opiskelija tuottaa itse kuvaajan annetusta aineistosta, käyttää akseleilla suureita … | kesken | | |
-| YO-04 | – | Malli ja sovitustapa perustellaan fysikaalisesti, ei pelkän sovituksen hyvyyden … | kesken | | |
-| YO-05 | – | Voimakuvio tuotetaan itsenäisesti; tarkista kohdekappale, voimien aiheuttajat, suunnat, … | kesken | | |
-| YO-06 | – | Johtopäätös perustellaan fysiikan lailla, mallilla tai aineistolla, ei vain … | kesken | | |
-| YO-07 | – | Mittausepävarmuus ja tuloksen luotettavuus arvioidaan suhteessa menetelmään. | kesken | | |
-| YO-08 | – | Monivaiheiset tehtävät, joissa opiskelija valitsee ratkaisuperiaatteen ilman valmiiksi … | kesken | | |
-| YO-09 | – | Yhdistäviä tehtäviä (esimerkiksi mekaniikka, sähkö ja energia) valikoidusti erityisesti … | kesken | | |
-| YO-10 | – | Tehtäviä, joissa arvioidaan mallia, oletuksia, väitteitä, mittauksia ja johtopäätöksiä … | kesken | | |
+| YO-01 | – | Symbolinen ratkaiseminen, kun se on tarkoituksenmukaista; ratkaise kysytty suure ennen … | jo kunnossa | Kokeissa ja Sovellassa suure ratkaistaan ennen sijoitusta. Lukujen harjoitustehtäviä luettiin vain otoksina (FY4–FY7). FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
+| YO-02 | – | Yksikölliset sijoitukset, näkyvät yksikkömuunnokset, oikeat lopputuloksen yksiköt ja … | korjattu | Yksikkö- ja pyöristyspuutteet korjattu (FY3 k4 d ja k7 a, FY6 k3, B 1027–1028). Avoinna pieni: FY1:n kokeen 6 d sijoituksesta puuttuu yksikkö. Ei käyty joka ratkaisua läpi. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu, check_latex |
+| YO-03 | – | Opiskelija tuottaa itse kuvaajan annetusta aineistosta, käyttää akseleilla suureita … | jo kunnossa | Kokeissa ja Sovellassa opiskelija piirtää kuvaajan itse aineistosta (FY1–FY7; FY2 vain kokeen k4 a). FY8:n lukujen tehtäviä ei luokiteltu. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
+| YO-04 | – | Malli ja sovitustapa perustellaan fysikaalisesti, ei pelkän sovituksen hyvyyden … | jo kunnossa | Sovitustehtävissä malli perustellaan ja kertoimet tulkitaan (FY3–FY7). FY2:n kokeessa ja Sovellassa ei ole sovitusta. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
+| YO-05 | – | Voimakuvio tuotetaan itsenäisesti; tarkista kohdekappale, voimien aiheuttajat, suunnat, … | vaatii päätöksen | FY5:ssä voimakuvio tuotetaan itse (k2, k3, s1) ja FY4:n Sovellassa; FY6:n ja FY7:n kokeissa sitä ei vaadita. Päätös: lisätäänkö piirtämistehtävä. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
+| YO-06 | – | Johtopäätös perustellaan fysiikan lailla, mallilla tai aineistolla, ei vain … | jo kunnossa | Johtopäätöskriteerit nojaavat lakiin, malliin tai aineistoon (kokeet ja Sovella). Otos, ei joka tehtävää. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
+| YO-07 | – | Mittausepävarmuus ja tuloksen luotettavuus arvioidaan suhteessa menetelmään. | jo kunnossa | Epävarmuus arvioidaan jokaisen tarkastetun kurssin kokeessa tai Sovellassa. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
+| YO-08 | – | Monivaiheiset tehtävät, joissa opiskelija valitsee ratkaisuperiaatteen ilman valmiiksi … | jo kunnossa | Monivaiheisia tehtäviä ilman annettua kaavaa on kokeissa ja Sovellassa. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
+| YO-09 | – | Yhdistäviä tehtäviä (esimerkiksi mekaniikka, sähkö ja energia) valikoidusti erityisesti … | jo kunnossa | Moduulin sisäistä yhdistämistä on (FY3, FY4, FY6, FY7). Moduulien rajat ylittävää kertaustehtävää ei ole (FY2, FY5); sellainen olisi uusi tehtävä. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
+| YO-10 | – | Tehtäviä, joissa arvioidaan mallia, oletuksia, väitteitä, mittauksia ja johtopäätöksiä … | jo kunnossa | Mallin, oletusten ja väitteiden arviointia on kokeissa ja Sovellassa. YTL:n tehtäviin ei verrattu. FY1–FY8.md (osio YO, KOE, LOPS, QA). FY8:aa ei arvioitu tästä näkökulmasta kohta kohdalta. | luettu |
 
 ## KOE (10 kohtaa; tekijä: kurssit)
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| KOE-01 | – | Tee jokaisen olemassa olevan esimerkkikokeen tehtävä- ja tavoitekohtainen … | kesken | | |
-| KOE-02 | – | Ratkaise kaikki kokeiden laskut riippumattomasti. Vertaa tulokset tehtäväpankin … | kesken | | |
-| KOE-03 | – | Tehtävänanto, maksimipisteet, valintarakenne, malliratkaisu ja osapisteytys vastaavat … | kesken | | |
-| KOE-04 | – | Hyväksy vaihtoehtoiset oikeat ratkaisumenetelmät ja perustellut kuvaajatulkinnat. | kesken | | |
-| KOE-05 | – | Tarkista kuvat, kuvaajat, aineistot ja yksiköt fysikaalisesti ja visuaalisesti. | kesken | | |
-| KOE-06 | – | Älä vaadi piileviä tai epäselviä oletuksia; kerro tarvittavat lähtötiedot. | kesken | | |
-| KOE-07 | – | Arvioi työmäärä suhteessa kokeen suoritusaikaan. Älä väitä tehtävien vastaavan suoraan … | kesken | | |
-| KOE-08 | – | Mukana on laskujen lisäksi laadullista fysikaalista päättelyä, kokeellisuutta ja … | kesken | | |
-| KOE-09 | – | Vältä perusteetonta saman virheen moninkertaista rankaisemista; huomioi johdonmukainen … | kesken | | |
-| KOE-10 | – | Kokeen palaute auttaa opiskelijaa tunnistamaan, mitä hänen kannattaa kerrata. | kesken | | |
+| KOE-01 | – | Tee jokaisen olemassa olevan esimerkkikokeen tehtävä- ja tavoitekohtainen … | vaatii päätöksen | Kattavuus tarkastettu. Aukkoja: FY1 (mittasuhteet, tiedonhankinta, koesuunnittelu), FY4 (johdannon rajaus, korjattu; laajuus avoin), FY7 (Snell ja käämi), FY8 (kosmologia, dualismi). Uudet koekohdat vaativat päätöksen. FY1–FY8.md (osio YO, KOE, LOPS, QA) | luettu |
+| KOE-02 | – | Ratkaise kaikki kokeiden laskut riippumattomasti. Vertaa tulokset tehtäväpankin … | jo kunnossa | Kokeiden numeeriset kohdat laskettu riippumattomasti ja verrattu (FY1–FY8); ei eroja vastausarvoissa. FY1–FY8.md (osio YO, KOE, LOPS, QA) | laskettu, practice.py check |
+| KOE-03 | – | Tehtävänanto, maksimipisteet, valintarakenne, malliratkaisu ja osapisteytys vastaavat … | korjattu | FY2:n k6:n ristiriita poistettu; muissa pisteet, valintarakenne ja rastit täsmäävät (70 p). FY1–FY8.md (osio YO, KOE, LOPS, QA) | practice.py check |
+| KOE-04 | – | Hyväksy vaihtoehtoiset oikeat ratkaisumenetelmät ja perustellut kuvaajatulkinnat. | korjattu | ”Hyväksytään myös” -kohdat ovat kokeissa; FY6 k3:een lisätty vaihtoehtoiset tarkkuudet. FY1:ssä vain tehtävä 3 luettelee vaihtoehdot (pieni). Muita menetelmiä ei haettu kattavasti. FY1–FY8.md (osio YO, KOE, LOPS, QA) | luettu |
+| KOE-05 | – | Tarkista kuvat, kuvaajat, aineistot ja yksiköt fysikaalisesti ja visuaalisesti. | vaatii päätöksen | Osittain tarkastettu: FY2, FY3, FY5 ja FY8 kuvina (FY5 ja FY8 ilman KaTeXia tai selainta); FY4:n kokeen kuvia ei katsottu, FY6 osin, FY7 vain lähteestä. Päätös: tehdäänkö selainkierros kaikille kokeille. FY1–FY8.md (osio YO, KOE, LOPS, QA) | osittain katsottu |
+| KOE-06 | – | Älä vaadi piileviä tai epäselviä oletuksia; kerro tarvittavat lähtötiedot. | korjattu | Puuttuneet lähtötiedot lisätty (FY1 k7, FY6 k1 j ja k7 d, FY8 k6). FY1–FY8.md (osio YO, KOE, LOPS, QA) | laskettu, luettu |
+| KOE-07 | – | Arvioi työmäärä suhteessa kokeen suoritusaikaan. Älä väitä tehtävien vastaavan suoraan … | vaatii päätöksen | 120 min / 70 p, sivut eivät väitä YTL-vastaavuutta. Työmäärää ei testattu opiskelijoilla; FY6:ssa kysymys opettajalle. FY1–FY8.md (osio YO, KOE, LOPS, QA) | arvio |
+| KOE-08 | – | Mukana on laskujen lisäksi laadullista fysikaalista päättelyä, kokeellisuutta ja … | jo kunnossa | Kokeissa on laadullista päättelyä, aineiston tulkintaa ja kokeellisuutta (FY2:ssa kokeellisuutta niukasti). FY1–FY8.md (osio YO, KOE, LOPS, QA) | luettu |
+| KOE-09 | – | Vältä perusteetonta saman virheen moninkertaista rankaisemista; huomioi johdonmukainen … | jo kunnossa | Johdannossa sanotaan, että sama virhe vähentää pisteitä vain kerran. FY1–FY8.md (osio YO, KOE, LOPS, QA) | luettu |
+| KOE-10 | – | Kokeen palaute auttaa opiskelijaa tunnistamaan, mitä hänen kannattaa kerrata. | vaatii päätöksen | Rubriikkitehtävistä on linkit lukuihin. Monivalinnasta (tehtävä 1) ei näy ”kertaa”-linkkejä (FY1, FY2): korjaus on jaetun koesivun muutos. FY1–FY8.md (osio YO, KOE, LOPS, QA) | luettu |
 
 ## LOPS (8 kohtaa; tekijä: kurssit)
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| LOPS-01 | – | FY1: Oman kokeellisen tutkimuksen suunnittelu, toteutus, tulosten tulkinta ja raportointi. | kesken | | |
-| LOPS-02 | – | FY2: Energiantuotannon yhteiskunnallisten ja ympäristövaikutusten perusteltu arviointi. | kesken | | |
-| LOPS-03 | – | FY3: Lämpöilmiöiden kokeellinen tutkiminen ja termodynaamisten mallien käyttö. | kesken | | |
-| LOPS-04 | – | FY4: Liikkeen ja voimien kokeellinen tutkiminen ja säilymislakien soveltaminen. | kesken | | |
-| LOPS-05 | – | FY5: Jaksolliset ilmiöt, värähtely ja resonanssi sekä kokeellisuus. | kesken | | |
-| LOPS-06 | – | FY6: Todellisten virtapiirien rakentaminen, mittaaminen ja turvallinen työskentely. | kesken | | |
+| LOPS-01 | – | FY1: Oman kokeellisen tutkimuksen suunnittelu, toteutus, tulosten tulkinta ja raportointi. | jo kunnossa | fy1-8 (suunnittelu, pöytäkirja, raportti) ja fy1-s3; toteutus arvioidaan vain itsearviolla. docs/audits/2026-12-25-korjauslista/FY1.md | luettu |
+| LOPS-02 | – | FY2: Energiantuotannon yhteiskunnallisten ja ympäristövaikutusten perusteltu arviointi. | jo kunnossa | matriisi tiedostossa docs/audits/2026-12-25-korjauslista/FY2.md | luettu |
+| LOPS-03 | – | FY3: Lämpöilmiöiden kokeellinen tutkiminen ja termodynaamisten mallien käyttö. | vaatii päätöksen | mallit ja aineistot katettu; yksikään tarkastettu tehtävä ei vaadi omaa mittausta. docs/audits/2026-12-25-korjauslista/FY3.md | haku ja luku |
+| LOPS-04 | – | FY4: Liikkeen ja voimien kokeellinen tutkiminen ja säilymislakien soveltaminen. | jo kunnossa | simulaatiot, tehtäväpolut ja säilymislait (fy4-7, -8, -10); luettu rakenteesta. docs/audits/2026-12-25-korjauslista/FY4.md | luettu |
+| LOPS-05 | – | FY5: Jaksolliset ilmiöt, värähtely ja resonanssi sekä kokeellisuus. | jo kunnossa | matriisi tiedostossa docs/audits/2026-12-25-korjauslista/FY5.md | luettu |
+| LOPS-06 | – | FY6: Todellisten virtapiirien rakentaminen, mittaaminen ja turvallinen työskentely. | vaatii päätöksen | mittaaminen ja turvallisuus katettu; oikean piirin rakentamista ei harjoitella (uusi työ ja turvallisuusohje). docs/audits/2026-12-25-korjauslista/FY6.md | sanahaku ja luku |
 | LOPS-07 | – | FY7: Induktion, magnetismin ja valon kokeellinen tutkiminen. | vaatii päätöksen | matriisi tiedostossa docs/audits/2026-12-25-korjauslista/FY7.md; koesuunnittelutehtävä induktiosta/magnetismista puuttuu (ehdotus) | luettu avainsanoilla |
-| LOPS-08 | – | FY8: Modernin fysiikan mallit, säteilyturvallisuus ja teknologiset sovellukset. | kesken | | |
+| LOPS-08 | – | FY8: Modernin fysiikan mallit, säteilyturvallisuus ja teknologiset sovellukset. | vaatii päätöksen | tehtävätaulukko tiedostossa docs/audits/2026-12-25-korjauslista/FY8.md; kokeesta puuttuvat kosmologia ja dualismi, spektrin mittaaminen ei ole kokeellisena tehtävänä (ehdotuksia). Virallisia LOPS-tekstejä ei luettu. | luettu osin |
 
 ## STYLE (17 kohtaa; tekijä: J1)
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| STYLE-01 | – | Paikka x, siirtymä Δx ja kuljettu matka s; etenkin FY1, FY3, FY4, FY5. | vaatii testausta | Sääntö kirjattu (vain ohje, sisältöä ei ole käyty läpi) `docs/physics-guardrails.md` 'Symbols and conditions'; nykyinen FY1/FY4 käyttää x, Δx, s näin (pistokoe). Sisällön läpikäynti kurssien työtä. | test_physics_phrases.py |
-| STYLE-02 | – | Nopeus v, vauhti eli nopeuden suuruus, keskinopeus ja hetkellinen nopeus; FY1, FY4, FY5. | vaatii testausta | Sääntö samassa osiossa (v etumerkillinen, vauhti \|v\|, MAFY:n keskivauhti). | test_physics_phrases.py |
-| STYLE-03 | – | Paino, massa, painopiste, tukivoima ja gravitaatio; FY3, FY4, FY5. | vaatii testausta | Sääntö samassa osiossa (massa, paino, painopiste). | test_physics_phrases.py |
-| STYLE-04 | – | Työn, tehon, energian muutoksen ja lämpömäärän etumerkit; FY2, FY3, FY4, FY6, FY7. | vaatii testausta | Sääntö samassa osiossa (ΔU=Q+W; kaasun tekemä työ nimetään). Ristiriidan FY3 13-24 korjaa FY3 (arvion kohta 18). | test_physics_phrases.py |
+| STYLE-01 | – | Paikka x, siirtymä Δx ja kuljettu matka s; etenkin FY1, FY3, FY4, FY5. | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | check_i18n, check_latex, lint |
+| STYLE-02 | – | Nopeus v, vauhti eli nopeuden suuruus, keskinopeus ja hetkellinen nopeus; FY1, FY4, FY5. | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | check_i18n, check_latex, lint |, MAFY:n keskivauhti). | test_physics_phrases.py |
+| STYLE-03 | – | Paino, massa, painopiste, tukivoima ja gravitaatio; FY3, FY4, FY5. | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | check_i18n, check_latex, lint |
+| STYLE-04 | – | Työn, tehon, energian muutoksen ja lämpömäärän etumerkit; FY2, FY3, FY4, FY6, FY7. | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | check_i18n, check_latex, lint |
 | STYLE-05 | – | Lämpö (energian siirtymistapa), lämpöenergia ja sisäenergia; FY2, FY3, FY4, FY6. | jo kunnossa | Guardrails 'Energy, heat and efficiency' ja `physics_phrases.py` (lämmöksi). |  |
 | STYLE-06 | – | Mittausepävarmuus, merkitsevät numerot, tarkat luvut, laskutarkkuus ja pyöristyssääntö; … | jo kunnossa | NOTES §2 ja guardrails 'Values and significant figures' (B 1027–1028). Perustelulauseiden korjaus kursseilla (arvion kohta 21). |  |
 | STYLE-07 | – | Vektorimerkinnät, voimakuviot, komponentit ja etumerkkisopimukset; FY4–FY7. | jo kunnossa | Vektorit `test_notation.py`; voimakuviot `docs/force-diagrams.md`. |  |
-| STYLE-08 | – | Intensiteetti, säteilyteho, energia, valovirta ja mahdolliset desibelisuureet; FY5, FY7, … | vaatii testausta | Sääntö samassa osiossa (intensiteetti, säteilyteho, valovirta); sisältöä ei luettu kattavasti. | test_physics_phrases.py |
-| STYLE-09 | – | Aallonpituus, vaihe, taajuus, amplitudi ja etenemisnopeus; FY5, FY7, FY8. | vaatii testausta | Sääntö samassa osiossa; sisältöä ei luettu kattavasti. | test_physics_phrases.py |
-| STYLE-10 | – | Jännite, potentiaali, potentiaaliero, varaus ja potentiaalienergia; FY6, FY7, FY8. | vaatii testausta | Sääntö samassa osiossa (potentiaaliero = jännite). | test_physics_phrases.py |
-| STYLE-11 | – | Elektronivoltti ja sen muunnos jouleiksi; FY6, FY7, FY8. | vaatii testausta | Sääntö samassa osiossa; luvuissa arvo on 1,602·10⁻¹⁹ J (pistokoe). | test_physics_phrases.py |
-| STYLE-12 | – | Hajoamisvakio, hajoamistodennäköisyys, puoliintumisaika, aktiivisuus ja lukumäärä; FY8. | vaatii testausta | Sääntö samassa osiossa; FY8:n nykyinen käyttö vastaa (pistokoe). | test_physics_phrases.py |
-| STYLE-13 | – | Ideaalimallien olennaiset pätevyysalueet, myös tiivistelmissä ja kaavakorteissa; FY1–FY8. | vaatii testausta | Kaavojen käyttöehdot lisätty samaan osioon (listan taulukko); kaavalaatikoiden muutokset kurssien työtä. | test_physics_phrases.py |
-| STYLE-14 | – | Tarkista, että teoria, kaavalaatikko, tiivistelmä, esimerkki, muistikortti ja tehtävän … | vaatii testausta | `concepts.py` kerää käsitteen lauseet luvuista ristiriitojen tarkistukseen; kokonaisuutta ei ole tarkistettu tässä. |  |
+| STYLE-08 | – | Intensiteetti, säteilyteho, energia, valovirta ja mahdolliset desibelisuureet; FY5, FY7, … | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | check_i18n, check_latex, lint |
+| STYLE-09 | – | Aallonpituus, vaihe, taajuus, amplitudi ja etenemisnopeus; FY5, FY7, FY8. | jo kunnossa | Lukukierrokset eivät kirjanneet löydöksiä. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | luettu |
+| STYLE-10 | – | Jännite, potentiaali, potentiaaliero, varaus ja potentiaalienergia; FY6, FY7, FY8. | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | check_i18n, check_latex, lint |
+| STYLE-11 | – | Elektronivoltti ja sen muunnos jouleiksi; FY6, FY7, FY8. | jo kunnossa | Lukukierrokset eivät kirjanneet löydöksiä. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | luettu |
+| STYLE-12 | – | Hajoamisvakio, hajoamistodennäköisyys, puoliintumisaika, aktiivisuus ja lukumäärä; FY8. | jo kunnossa | Lukukierrokset eivät kirjanneet löydöksiä. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | luettu |
+| STYLE-13 | – | Ideaalimallien olennaiset pätevyysalueet, myös tiivistelmissä ja kaavakorteissa; FY1–FY8. | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | check_i18n, check_latex, lint |
+| STYLE-14 | – | Tarkista, että teoria, kaavalaatikko, tiivistelmä, esimerkki, muistikortti ja tehtävän … | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) | check_i18n, check_latex, lint |
 | STYLE-15 | – | Käytä suuretunnuksia ja yksiköitä johdonmukaisesti. Tarkista alaindeksit, … | jo kunnossa | `check_latex.py`, `test_notation.py`, `units.py check`, lint vaatii yksiköt LaTeXiin. Ei kata kaikkea (esim. yhtäsuuruusketjut). |  |
-| STYLE-16 | – | Säilytä asiallinen, selkeä suomen kieli. Korjaa kirjoitusvirheet ja epäselvät … | vaatii testausta | Kielivirheet ovat kurssikohtaisia (arvion kohta 31); ei koneellista tarkistusta. |  |
+| STYLE-16 | – | Säilytä asiallinen, selkeä suomen kieli. Korjaa kirjoitusvirheet ja epäselvät … | korjattu | Lukukierrosten löydökset korjattu; hylkäykset perusteltu kurssien tiedostoissa. Luettu suomeksi (kattavuus raporttien lopussa; kuvia, rutiineja ja kalvoja ei kattavasti). STYLE-FY1-4.md, STYLE-FY5-8.md ja FY1–FY8.md (STYLE-osiot) FY7:n suomenkieliset muutokset odottavat opettajan hyväksyntää. | check_i18n, check_latex, lint |
 | STYLE-17 | – | Tarkista muistikorttien, monivalintojen, automaattisten vastauksien, toleranssien ja … | jo kunnossa | Katselmointien tiiviste ja `reviews.py` pakottavat muuttuneen luvun uudelleenkatseluun; `answers_shown.py` pitää näytetyn vastauksen ja avaimen yhdessä. Muistikorttien ajantasaisuus on tekijän vastuulla. |  |
 
 ## UX (15 kohtaa; tekijä: J2)
@@ -349,9 +355,9 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| QA-01 | – | Luo luettelo kaikista oppitunneista, tehtävistä, esimerkeistä, kokeista, muistikorteista … | korjattu | `scripts/inventory.py --list` tulostaa luvut, esimerkit, tehtävät, aktiviteetit, Sovella- ja koetehtävät, kortit ja simulaatiot tunnuksineen (114 / 114 / 2 680 / 2 229 / 29 / 56 / 692 / 85); ei tallennettua luetteloa. | inventory.py CI:ssä |
+| QA-01 | – | Luo luettelo kaikista oppitunneista, tehtävistä, esimerkeistä, kokeista, muistikorteista … | korjattu | `scripts/inventory.py --list` tulostaa luvut, esimerkit, tehtävät, aktiviteetit, Sovella- ja koetehtävät, kortit ja simulaatiot tunnuksineen (114 / 114 / 2 680 / 2 242 / 29 / 56 / 692 / 85); ei tallennettua luetteloa. | inventory.py CI:ssä |
 | QA-02 | – | Tarkista automaattisesti mahdollisuuksien mukaan numeeriset vastaukset, yksiköt, … | korjattu | Ennestään: vastaukset, yksiköt, LaTeX, ratkaisut, linkit ja kuvat, pisteet. Lisätty: uniikit tunnukset ja pakolliset kentät (`inventory.py`), näytetty vastaus = kysytty kohta (`answers_shown.py`), sisäiset merkinnät (`internal_marks.py`). Ei korvaa sisällön lukemista. | CI |
-| QA-03 | – | Ratkaise tehtävät riippumattomasti moduuli kerrallaan. Tarkista myös graafiset ja … | kesken | | |
-| QA-04 | – | Tarkista kuvat ja kuvaajat silmämääräisesti. Vertaile kuvaa tehtävänantoon, kuvatekstiin, … | kesken | | |
-| QA-05 | – | Tarkista kaikkien numeeristen vastauskenttien toiminta ja mahdollisten hyväksyttävien … | kesken | | |
+| QA-03 | – | Ratkaise tehtävät riippumattomasti moduuli kerrallaan. Tarkista myös graafiset ja … | vaatii päätöksen | Ei tehty kokonaan. Kokeet ja Sovellat sekä muutetut kohdat ratkaistu riippumattomasti; FY1:n lukujen tehtävät lähes kaikki; muiden kurssien lukutehtävät vain osin (laajimmin FY7). Löydetyt virheet korjattu. Päätös: tilataanko loput. FY1–FY8.md (osio YO, KOE, LOPS, QA) | osittain laskettu |
+| QA-04 | – | Tarkista kuvat ja kuvaajat silmämääräisesti. Vertaile kuvaa tehtävänantoon, kuvatekstiin, … | vaatii päätöksen | Ei tehty kokonaan: kuvat katsottu vain osin (ks. KOE-05 ja kurssien kattavuus). Päätös: tilataanko järjestelmällinen kuvakierros. FY1–FY8.md (osio YO, KOE, LOPS, QA) | osittain katsottu |
+| QA-05 | – | Tarkista kaikkien numeeristen vastauskenttien toiminta ja mahdollisten hyväksyttävien … | vaatii päätöksen | Avaimet ja toleranssit tarkistettu (answers.py, answers_shown.py); kurssikierroksilla vastauskenttiä ei kokeiltu käsin selaimessa. Päätös: tilataanko selaintesti kaikille numeerisille kentille. FY1–FY8.md (osio YO, KOE, LOPS, QA) | answers_shown.py |
 | QA-06 | – | Jos sama kaava tai määritelmä esiintyy useassa moduulissa, tarkista myös mahdolliset … | jo kunnossa | `concepts.py` kerää käsitteen kaikki kohdat moduuleista ja `changed` nimeää muutetut; käännösten vastaavuus `check_i18n.py`. Kaavojen regressio moduulien yli on tekijän tehtävä. | concepts.py, check_i18n.py |

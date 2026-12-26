@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 888c466401bf04cb
+CONTENT-HASH: 287297a41a88066c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy8-s3-gm description (figures.py) — says "Mittanauha näyttää etäisyyden r …", but no tape measure is drawn, only dimension lines — "Mittaviivat näyttävät …".
-- [Minor] fy8-s3-gm at 360 px — the labels r, d, r + d and "ei mittakaavassa" are small (about 10–11 px) but legible — a larger label size if the figure is next revised.
+- [Minor] fy8-s3-gm description (figures.py) — "Mittanauha näyttää …", but only dimension lines are drawn — "Mittaviivat näyttävät …".
+- [Minor] fy8-s3-gm at 360 px — dimension labels are small (about 10–11 px) but legible.
 
 ## Checked
-- packet-visual.md read in full.
-- Own captures of preview/FY8-sovella.html (?ratkaisut=1, details open): fy8-s3-gm with task fy8-s3 b at 360 and 1280 px; fy8-s1-levels, fy8-s3-inv and fy8-s3-lin at 360 px. The rest of the page was not re-inspected visually (unchanged since the last PASS).
-- Figure: in place under its task, geometry and labels agree with the task text, nothing clipped; no katex-error, horizontal overflow or page errors at either width.
+- Delta: three solution passages (silicon sensor: ordinary intensities; Pu-238 significant figures; point-source dose rate with hardly attenuating air). No figure changed.
+- Own captures of those paragraphs in the built fi page (details open) at 360 and 1280 px, viewed as contact montages.
+- Wrapping is clean, nothing clipped; page width equals viewport, no KaTeX or page errors.
+- Figures, the rest of the page and the carried Polish items rest on the previous review; not re-inspected visually.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

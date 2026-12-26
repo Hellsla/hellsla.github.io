@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 27dc2aff7cb1f68d
+CONTENT-HASH: 801922441707d636
 
-Delta over the previous PASS (a183ae5a76fe2f16): fy2-k3 light fuel oil heating value 42.7 → 40.6 MJ/kg, with answer, ratios and one rubric criterion.
+Delta over the previous PASS (27dc2aff7cb1f68d): one solution sentence on energy transformations narrowed ('of this chain' added).
 
 ## Blocking
-- none
+None.
 
 ## Polish
 - criteria.conclusion (shared): asks to name data or calculation; k2-d, k4-d/e, k5-d, k7-a are partly qualitative.
@@ -15,7 +15,5 @@ Delta over the previous PASS (a183ae5a76fe2f16): fy2-k3 light fuel oil heating v
 - k6 table head 'at $3$': write '03:00'.
 
 ## Checked
-- k3-b: 64 800/(0.90·40.6) = 1773 kg ≈ 1800 kg; a rounded 1800 kg is within the 2 % tolerance.
-- Ratios 40.6/17 ≈ 2.4 and 4480/1773 ≈ 2.5 agree with "less than half" and the 6 % efficiency effect.
-- Task text, model answer and rubric agree; no leftover old value. k3-c works per MJ and is unaffected.
-- Rest of the exam not rejudged.
+- The change limits the heat claim to the chain described, which is more accurate and matches the model answer; no task text, rubric or answer changed.
+- Rest of the exam not rejudged; polish carried over. Captures not reopened.
