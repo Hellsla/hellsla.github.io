@@ -32,6 +32,12 @@ Meaning was read for every hit; nothing was replaced blindly.
 The strings are in the content hash of en/fy4-14 and en/fy4-17, so the change makes both lessons' reviews stale and the pages
 would leave the English site until reviewed. It has to merge together with those FY4 reviews, which belong to the other session.
 
+## Merge order: after the FY4 pull request
+
+Task p-15 of the FY9 task bank shows the FY4 figure `fy4-14/pudotus`. Its English label changes in the FY4 session's pull request
+(branch `claude/korjaukset-fy3-4`, commit 8318467e85, `content/en/FY4/fy4-14/figures.json`). Until that has merged, p-15's text
+says F_d and its figure F_v, so this pull request merges after it. The bank's science and visual passes rest on that condition.
+
 ## Left as they are
 
 | Where | Symbol | Meaning, why it stays |

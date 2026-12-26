@@ -1,18 +1,19 @@
-VERDICT: FAIL
+VERDICT: PASS
 CONTENT-HASH: 6b4d83853421bd00
 
 Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
-- **A** (internal consistency), English p-15 "Skydiver's terminal speed": the task shows the figure `fy4-14/pudotus`, whose English version still has F_v (labels "F_v = 0", "F_v < G", "F_v = G", two arrows, and the alternative text). The feedback and solution now say F_d; the step "Reading the figure" names an arrow F_d that is not in the figure. Before the change they agreed. Fix: the English fy4-14 figure must get F_d (its `figures.json` and lesson, the FY4 session's files) before or together with this change, or p-15 keeps F_v until then. The audit README does not list this dependency.
+None.
 
 ## Polish
 None.
 
 ## Checked
-- Compared with origin/main by script: in the changed text lines only the force subscript differs; no number, sign, unit or formula changed.
-- Every replaced symbol is a skydiver's air resistance (p-15, the 75 kg and the 80 kg task).
-- p-15 found in the built page preview/en/fy9-voimat-pankki.html and in `content/en/FY4/fy4-14`: its figures.json has no "v" → "d" row, unlike fy4-3.
-- The car figure `fy4-3/auto` already shows F_d. No other figure of the bank shows air resistance.
-- No F_d collision in any task.
+- Merge-order condition: this PASS holds only if the FY4 pull request (branch claude/korjaukset-fy3-4, commit 8318467e85) is on `main` before this change. English p-15 shows the figure `fy4-14/pudotus`, which on today's `main` still says F_v while the task says F_d. The bank's hash does not cover that figure, so no check enforces the order.
+- Round 2: the branch's English fy4-14 figures.json has "v" → "d" and "F_v" → "F_d". The bank page built with that file was read and p15-360.png looked at: F_d = 0, F_d < G, F_d = G, both arrows and the alternative text say F_d; the velocity labels are still v. No F_v is left on the page.
+- p-15: figure, feedback and solution now agree; at terminal velocity the arrows F_d and G are equally long and a = 0.
+- Compared with origin/main by script: in the bank only the force subscript differs; no number, sign, unit or formula changed.
+- Every replaced symbol is a skydiver's air resistance (p-15, the 75 kg and the 80 kg task); no F_d collision.
+- The car figure `fy4-3/auto` already shows F_d.
 - Recomputed: 75 · 9.81 = 736 N; 80 · (9.81 − 4.0) = 465 N. The texts agree.
