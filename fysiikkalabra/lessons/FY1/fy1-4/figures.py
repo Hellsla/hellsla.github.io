@@ -58,21 +58,21 @@ def hero():
 def scatter():
     f = Fig("fy14-scatter", 350, "Kuvaaja mittakaavassa: kärryn kulkema matka s ajan t funktiona. Kuusi mittauspistettä (t = 1…6 s) on "
             "hajallaan suoran s = 0,5 m/s · t ympärillä. Pisteitä on suoran molemmin puolin: kolme yläpuolella ja kolme alapuolella, ja "
-            "pystysuorat katkoviivat näyttävät kunkin pisteen poikkeaman suorasta. Suora ei kulje jokaisen pisteen kautta.")
+            "pystysuorat janat näyttävät kunkin pisteen poikkeaman suorasta. Suora ei kulje jokaisen pisteen kautta.")
     ax = Axes(f, (96, 300), (470, 60), x=(0, 7), y=(0, 3.5), xticks=[1, 2, 3, 4, 5, 6], yticks=[1, 2, 3],
               xlabel=r"t\ (\text{s})", ylabel=r"s\ (\text{m})")
     ax.line([(0, 0), (7, 3.5)], INK, 3)
     for t, s in CART:
-        f.line(ax.X(t), ax.Y(s), ax.X(t), ax.Y(0.5 * t), MUTED, 1.5, "5 4")
+        f.line(ax.X(t), ax.Y(s), ax.X(t), ax.Y(0.5 * t), HEAT, 2.5)
     for t, s in CART:
-        ax.point(t, s, COLD)
+        ax.point(t, s, COLD, 4.5)                    # small enough that a deviation shows outside its point
     # legend in the empty top-left corner
-    f.circle(ax.X(0.35), ax.Y(3.25), 6.5, COLD, WHITE, 2)
+    f.circle(ax.X(0.35), ax.Y(3.25), 4.5, COLD, WHITE, 2)
     f.tex(ax.X(0.35) + 18, ax.Y(3.25), r"\text{mittauspisteet}", "start", COLD, w=190)
     f.line(ax.X(0.35) - 12, ax.Y(2.75), ax.X(0.35) + 12, ax.Y(2.75), INK, 3, cap="round")
     f.tex(ax.X(0.35) + 18, ax.Y(2.75), r"\text{sovitettu suora}", "start", INK, w=190)
-    f.tex(ax.X(5.7) + 14, ax.Y(1.6), r"\text{poikkeama}", "start", MUTED, w=150)
-    f.line(ax.X(5.7) + 10, ax.Y(1.6), ax.X(5.05), ax.Y(2.45), MUTED, 1.5)
+    f.tex(ax.X(3.0) + 14, ax.Y(0.5), r"\text{poikkeama}", "start", MUTED, w=150)
+    f.line(ax.X(3.0) + 10, ax.Y(0.5), ax.X(2.04), ax.Y(0.91), MUTED, 1.5)          # to the largest deviation, t = 2 s
     return f.svg()
 
 

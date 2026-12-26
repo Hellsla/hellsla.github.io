@@ -2,7 +2,7 @@
 
 > **Why** do a kilogram of petrol and a kilogram of air-dried firewood release different amounts of energy when they burn, even though both are just burning matter?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: two identical scales showing the same reading. On the left scale a petrol can, on the right firewood. Beside each, the same substance burns in a fire bowl: the petrol&#x27;s flame is clearly larger than the wood&#x27;s." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: two identical scales showing the same reading. On the left scale a petrol can, on the right firewood. Beside each, the same substance burns in a fire bowl." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

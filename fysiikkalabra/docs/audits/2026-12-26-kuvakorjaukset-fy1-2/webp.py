@@ -79,7 +79,177 @@ def grid():
     return im
 
 
-PICS = {"grid": ("assets/pics/fy2/fy2-7-grid.webp", grid)}
+def paper_stack():
+    """The reading line leaves the stack's front top edge, and the ruler's zero is the table top: 24 marks."""
+    im = original("assets/pics/fy1/fy1-3-paper-stack.webp")
+    src = im.copy()
+    d = ImageDraw.Draw(im)
+    bg = src.getpixel((1199, 500))
+    d.rectangle((1182, 355, 1207, 366), fill=bg)                  # the old line from the back corner
+    wood = lambda y: src.getpixel((1262, y))
+    for y in range(150, 744): d.line((1216, y, 1250, y), fill=wood(y))  # the old marks
+    ink = src.getpixel((1213, 500))
+
+    def paint(dr, s):
+        for k in range(1, 45):                                    # zero on the table top (y 747), 24 marks to the front edge
+            y = 747 - k * (747 - 428) / 24
+            x = 1245 if k % 10 == 0 else 1233 if k % 5 == 0 else 1225
+            dr.line(s(1214, y, x, y), fill=ink, width=4 * SS)
+        for x in range(1068, 1212, 26):                           # dashed, from the front top edge to the ruler
+            dr.line(s(x, 428, min(x + 15, 1212), 428), fill=ink, width=4 * SS)
+    return draw(im, paint)
+
+
+def light_gates():
+    """The gates seen from the front: the body falls between the two prongs, the beam runs from one prong to the other."""
+    im = original("assets/pics/fy1/fy1-6-light-gates.webp")
+    src = im.copy()
+    bg = src.getpixel((900, 250))
+    d = ImageDraw.Draw(im)
+    d.rectangle((668, 368, 995, 516), fill=bg)                    # the old U beyond the left prong
+    d.rectangle((668, 694, 995, 808), fill=bg)                    # (the timer box starts below, at the right)
+    d.rectangle((668, 808, 950, 842), fill=bg)
+    corner = src.crop((1219, 800, 1269, 850))                     # the box's top left corner: the right one mirrored
+    im.paste(corner.transpose(Image.FLIP_LEFT_RIGHT), (951, 800))
+    d = ImageDraw.Draw(im)
+    gate, ink, red = src.getpixel((630, 390)), src.getpixel((700, 377)), (224, 49, 49)
+
+    def paint(dr, s):
+        for dy in (0, 326):
+            dr.rectangle(s(596, 376 + dy, 669, 511 + dy), fill=ink)        # left prong (emitter)
+            dr.rectangle(s(600, 380 + dy, 665, 507 + dy), fill=gate)
+            dr.rectangle(s(668, 484 + dy, 775, 508 + dy), fill=ink)        # the bar behind the body
+            dr.rectangle(s(668, 488 + dy, 775, 504 + dy), fill=(122, 132, 148))
+            dr.rectangle(s(774, 376 + dy, 848, 511 + dy), fill=ink)        # right prong (receiver)
+            dr.rectangle(s(778, 380 + dy, 844, 507 + dy), fill=gate)
+            for x in range(676, 772, 22):
+                dr.line(s(x, 443 + dy, min(x + 13, 772), 443 + dy), fill=red, width=5 * SS)
+            dr.ellipse(s(658, 433 + dy, 678, 453 + dy), fill=(255, 212, 59))
+            dr.ellipse(s(764, 433 + dy, 784, 453 + dy), fill=(255, 212, 59))
+            dr.ellipse(s(769, 438 + dy, 779, 448 + dy), fill=ink)
+    return draw(im, paint)
+
+
+def displacement():
+    """V2 is 60 ml (not 70), the difference 20 ml, and the stone is big enough to raise the water that much."""
+    im = original("assets/pics/fy1/fy1-7-displacement.webp")
+    src = im.copy()
+    d = ImageDraw.Draw(im)
+    bg, glass = src.getpixel((1300, 400)), src.getpixel((860, 250))
+    d.rectangle((961, 312, 1052, 390), fill=bg)                   # the old top dashed line and cap at 70 ml
+    d.rectangle((774, 320, 950, 832), fill=glass)
+    for y in range(404, 833):                                     # the water from 60 ml down, in the same gradient
+        y0 = round(331 + (y - 404) / (832 - 404) * (832 - 331))
+        if 540 <= y0 <= 551: y0 = 539
+        d.line((774, y, 950, y), fill=src.getpixel((780, y0)))
+    d.rectangle((774, 398, 950, 403), fill=src.getpixel((862, 327)))
+    im.paste(src.crop((961, 318, 1052, 335)), (961, 391))         # the dashed line and the bracket's top cap at 60 ml
+    im.paste(src.crop((947, 290, 964, 318)), (947, 312))         # the wall where the old dashed line crossed it
+    ink, grey = (36, 44, 50), src.getpixel((860, 780))
+
+    def paint(dr, s):
+        stone = s(800, 826, 790, 790, 793, 700, 788, 650, 806, 598, 838, 566, 874, 560, 908, 582, 930, 634, 934, 700,
+                  938, 768, 926, 814, 896, 828, 848, 824)
+        pts = [stone[i:i + 2] for i in range(0, len(stone), 2)]
+        ring = []
+        for i in range(len(pts)):                                 # a smooth closed outline through the points
+            p0, p1, p2, p3 = (pts[(i + k - 1) % len(pts)] for k in range(4))
+            for n in range(12):
+                t = n / 12
+                ring.append(tuple(0.5 * (2 * p1[j] + (p2[j] - p0[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t * t
+                                         + (3 * p1[j] - p0[j] - 3 * p2[j] + p3[j]) * t ** 3) for j in (0, 1)))
+        dr.polygon(ring, fill=grey)
+        dr.line(ring + ring[:3], fill=ink, width=6 * SS, joint="curve")
+        for x in range(771, 950, 23):                             # the 40 ml line in front of the glass
+            dr.line(s(x, 545, min(x + 12, 950), 545), fill=(108, 113, 122), width=3 * SS)
+    return draw(im, paint)
+
+
+def energian_muuttuminen():
+    """The incoming arrow is as wide (32 units) as the two outgoing ones together (8 + 24)."""
+    im = original("assets/pics/fy2/fy2-1-energian-muuttuminen.webp")
+    colour = im.getpixel((500, 330))
+
+    def paint(dr, s):
+        dr.polygon(s(404, 287, 627, 287, 627, 260, 702, 329.5, 627, 399, 627, 372, 404, 372), fill=colour)
+    return draw(im, paint)
+
+
+def _bez(*p):
+    """Points along a chain of quadratic curves: start, control, end, control, end, ..."""
+    out = []
+    for i in range(0, len(p) - 1, 2):
+        a, b, c = p[i], p[i + 1], p[i + 2]
+        out += [tuple((1 - t) ** 2 * a[j] + 2 * (1 - t) * t * b[j] + t * t * c[j] for j in (0, 1)) for t in (k / 30 for k in range(31))]
+    return out
+
+
+def hero():
+    """The two fires are the same size: the picture must not say which of the two gives more energy."""
+    im = original("assets/pics/fy2/fy2-5-hero.webp")
+    bg, wall, mortar = im.getpixel((1560, 100)), im.getpixel((1560, 285)), im.getpixel((1560, 255))
+    # the tiled wall as it is without a fire: 4 px joints, rows 59.7 px high, joints 106.7 px apart, every other row shifted by half
+    clean = Image.new("RGB", (im.width * SS, im.height * SS), bg)
+    d = ImageDraw.Draw(clean)
+    d.rectangle((0, 254 * SS, clean.width, 560 * SS), fill=wall)
+    for r in range(5):
+        y = 253.8 + 59.7 * r
+        d.rectangle((0, y * SS, clean.width, (y + 4) * SS), fill=mortar)
+        x0 = 1258.8 if r % 2 == 0 else 1205.6
+        for k in range(-4, 13):
+            x = x0 - 106.67 * k
+            d.rectangle((x * SS, (y + 4) * SS, (x + 3.6) * SS, (y + 59.7) * SS), fill=mortar)
+    clean = clean.resize(im.size, Image.LANCZOS)
+    mask = Image.new("L", im.size, 0)
+    m = ImageDraw.Draw(mask)
+    m.polygon((452, 140, 846, 140, 846, 247, 847, 247, 847, 327, 805, 327, 805, 408, 761, 408, 761, 463, 452, 463), fill=255)
+    m.rectangle((1225, 255, 1530, 465), fill=255)
+    m.rectangle((452, 463, 760, 465), fill=255)                   # the old flame's foot along the rim of the bowl
+    m.rectangle((761, 404, 790, 463), fill=255)                   # the glow beside the lowest log's round end
+    m.ellipse((761, 408, 819, 490), fill=0)
+    im.paste(clean, (0, 0), mask)
+    sc = 0.72
+    W, H = im.width, im.height
+    for cx in (630, 1377):
+        base = 466
+        glow = Image.new("L", (W, H), 0)
+        g = ImageDraw.Draw(glow)
+        R, cy = 215 * sc, base - 120 * sc
+        for k in range(60):                                       # a soft orange glow round the flame
+            r = R * (1 - k / 60)
+            g.ellipse((cx - r, cy - r, cx + r, cy + r), fill=int(255 * min(1.0, (k / 60) * 1.75)))
+        glow.paste(0, (0, 466, W, H))
+        im.paste(Image.new("RGB", (W, H), (251, 126, 44)), (0, 0), glow)
+        P = lambda x, y: ((cx + x * sc) * SS, (base + y * sc) * SS)
+        outer = _bez(P(-93, 0), P(-133, -147), P(-19, -307), P(-5, -173), P(45, -200), P(133, -93), P(93, 0))
+        inner = _bez(P(-48, 0), P(-62, -82), P(0, -168), P(62, -68), P(48, 0))
+        big = im.resize((W * SS, H * SS), Image.BICUBIC)
+        grad = Image.new("RGB", (1, H * SS))
+        top, bot = (base - 300 * sc) * SS, base * SS
+        for y in range(H * SS):
+            t = min(1.0, max(0.0, (y - top) / (bot - top)))
+            grad.putpixel((0, y), tuple(round(a + (b - a) * t) for a, b in zip((255, 196, 116), (249, 108, 12))))
+        fm = Image.new("L", big.size, 0)
+        ImageDraw.Draw(fm).polygon(outer, fill=255)
+        big.paste(grad.resize(big.size), (0, 0), fm)
+        d = ImageDraw.Draw(big)
+        d.line(outer, fill=(34, 38, 44), width=4 * SS, joint="curve")
+        d.polygon(inner, fill=(254, 199, 118))
+        x0, x1, y0 = int(cx - 150), int(cx + 150), int(base - 330 * sc)
+        part = big.crop((x0 * SS, y0 * SS, x1 * SS, 465 * SS)).resize((x1 - x0, 465 - y0), Image.LANCZOS)
+        fm2 = fm.copy()
+        ImageDraw.Draw(fm2).line(outer, fill=255, width=6 * SS)
+        fm2 = fm2.crop((x0 * SS, y0 * SS, x1 * SS, 465 * SS)).resize((x1 - x0, 465 - y0), Image.LANCZOS)
+        im.paste(part, (x0, y0), fm2)
+    return im
+
+
+PICS = {"hero": ("assets/pics/fy2/fy2-5-hero.webp", hero),
+        "energian": ("assets/pics/fy2/fy2-1-energian-muuttuminen.webp", energian_muuttuminen),
+        "displacement": ("assets/pics/fy1/fy1-7-displacement.webp", displacement),
+        "grid": ("assets/pics/fy2/fy2-7-grid.webp", grid),
+        "paper-stack": ("assets/pics/fy1/fy1-3-paper-stack.webp", paper_stack),
+        "light-gates": ("assets/pics/fy1/fy1-6-light-gates.webp", light_gates)}
 
 if __name__ == "__main__":
     for name in sys.argv[1:]:

@@ -9,7 +9,7 @@
 ## Ydinajatus
 Voimalaitos ei tee energiaa tyhjästä. Se muuttaa luonnonvaran energian sähköksi ja usein myös lämmöksi. Luonnonvara voi olla putoava vesi, tuuli, auringon säteily, uraani tai polttoaine. Putoavan veden ja tuulen energia on liike-energiaa. Auringon energia on säteilyenergiaa. Uraanin energia on ydinenergiaa. Polttoaineen energia on kemiallista energiaa. Energia kulkee turbiinin ja generaattorin tai aurinkopaneelin kautta sähköverkkoon. Energia säilyy, mutta osa siitä päätyy aina lämpönä ympäristöön (luku *Hyötysuhde*).
 
-<svg data-fig="plants" viewBox="0 0 600 366" role="img" aria-label="Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia. Tuuli pyörittää roottoria. Molempien akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, ja paneeli tuottaa sähköä suoraan ilman generaattoria. Uraanin ydinenergia lämmittää reaktorissa höyryn. Polttoaineen kemiallinen energia lämmittää kattilassa höyryn. Höyry pyörittää turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa ja tummat nuolet sähköä. Jokaisesta laitoksesta lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, eikä nuolten pituus kuvaa tehoa." style="max-width:100%;font-size:24px">
+<svg data-fig="plants" viewBox="0 0 600 394" role="img" aria-label="Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia. Tuuli pyörittää roottoria. Molempien akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, ja paneeli tuottaa sähköä suoraan ilman generaattoria. Uraanin ydinenergia lämmittää reaktorissa höyryn. Polttoaineen kemiallinen energia lämmittää kattilassa höyryn. Höyry pyörittää turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa. Paksu viiva laitteen ja generaattorin välissä on akseli, joka pyörii. Tummat nuolet ovat sähköä. Jokaisesta laitoksesta lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, eikä nuolten pituus kuvaa tehoa." style="max-width:100%;font-size:24px">
   <rect x="496" y="14" width="88" height="308" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
   <foreignObject x="500" y="153.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sähkö}$</div></foreignObject>
   <rect x="16" y="14" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
@@ -17,9 +17,8 @@ Voimalaitos ei tee energiaa tyhjästä. Se muuttaa luonnonvaran energian sähkö
   <path d="M150,42 L160,42 L160,48 L174,36 L160,24 L160,30 L150,30 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="14" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="21.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesiturbiini}$</div></foreignObject>
-  <path d="M386,59 L386,67 L381,67 L390,77 L399,67 L394,67 L394,59 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="414" y1="36" x2="427" y2="36" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M438,36 L426,41.5 L426,30.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M386,59 L386,64 L381,64 L390,72 L399,64 L394,64 L394,59 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="413" y1="36" x2="440" y2="36" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
   <circle cx="456" cy="36" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="443" y="21.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
   <line x1="474" y1="36" x2="483" y2="36" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
@@ -29,9 +28,8 @@ Voimalaitos ei tee energiaa tyhjästä. Se muuttaa luonnonvaran energian sähkö
   <path d="M150,108 L160,108 L160,114 L174,102 L160,90 L160,96 L150,96 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="80" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="87.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{roottori}$</div></foreignObject>
-  <path d="M386,125 L386,133 L381,133 L390,143 L399,133 L394,133 L394,125 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="414" y1="102" x2="427" y2="102" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M438,102 L426,107.5 L426,96.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M386,125 L386,130 L381,130 L390,138 L399,130 L394,130 L394,125 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="413" y1="102" x2="440" y2="102" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
   <circle cx="456" cy="102" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="443" y="87.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
   <line x1="474" y1="102" x2="483" y2="102" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
@@ -41,7 +39,7 @@ Voimalaitos ei tee energiaa tyhjästä. Se muuttaa luonnonvaran energian sähkö
   <path d="M150,174 L160,174 L160,180 L174,168 L160,156 L160,162 L150,162 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="146" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="153.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{aurinkopaneeli}$</div></foreignObject>
-  <path d="M386,191 L386,199 L381,199 L390,209 L399,199 L394,199 L394,191 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M386,191 L386,196 L381,196 L390,204 L399,196 L394,196 L394,191 Z" fill="#e8590c" stroke-linejoin="round"/>
   <line x1="414" y1="168" x2="483" y2="168" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <path d="M494,168 L482,173.5 L482,162.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <rect x="16" y="212" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
@@ -49,9 +47,8 @@ Voimalaitos ei tee energiaa tyhjästä. Se muuttaa luonnonvaran energian sähkö
   <path d="M150,240 L160,240 L160,246 L174,234 L160,222 L160,228 L150,228 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="212" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="219.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{reaktori, turbiini}$</div></foreignObject>
-  <path d="M386,257 L386,265 L381,265 L390,275 L399,265 L394,265 L394,257 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="414" y1="234" x2="427" y2="234" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M438,234 L426,239.5 L426,228.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M386,257 L386,262 L381,262 L390,270 L399,262 L394,262 L394,257 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="413" y1="234" x2="440" y2="234" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
   <circle cx="456" cy="234" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="443" y="219.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
   <line x1="474" y1="234" x2="483" y2="234" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
@@ -61,15 +58,14 @@ Voimalaitos ei tee energiaa tyhjästä. Se muuttaa luonnonvaran energian sähkö
   <path d="M150,306 L160,306 L160,312 L174,300 L160,288 L160,294 L150,294 Z" fill="#6b7480" stroke-linejoin="round"/>
   <rect x="176" y="278" width="236" height="44" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="180" y="285.5" width="228" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kattila, turbiini}$</div></foreignObject>
-  <path d="M386,323 L386,331 L381,331 L390,341 L399,331 L394,331 L394,323 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="414" y1="300" x2="427" y2="300" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M438,300 L426,305.5 L426,294.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M386,323 L386,328 L381,328 L390,336 L399,328 L394,328 L394,323 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="413" y1="300" x2="440" y2="300" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
   <circle cx="456" cy="300" r="16" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="443" y="285.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$G$</div></foreignObject>
   <line x1="474" y1="300" x2="483" y2="300" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <path d="M494,300 L482,305.5 L482,294.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="16" y="323.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$G\text{: generaattori}$</div></foreignObject>
-  <foreignObject x="300" y="323.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{lämpö}$</div></foreignObject>
+  <foreignObject x="290" y="353.5" width="300" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{lämpö ympäristöön}$</div></foreignObject>
 </svg>
 
 ### Uusiutuva ja uusiutumaton energia

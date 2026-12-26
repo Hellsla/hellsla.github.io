@@ -2,7 +2,7 @@
 
 > **Miksi** kilogrammasta bensiiniä ja kilogrammasta ilmakuivaa polttopuuta vapautuu palaessa eri määrä energiaa? Molemmat ovat kuitenkin vain palavaa ainetta.
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: kaksi samanlaista vaakaa. Vaa&#x27;at näyttävät samaa lukemaa. Vasemmalla vaa&#x27;alla on bensiinikanisteri ja oikealla halkoja. Kummankin vieressä palaa tulimaljassa sama aine. Bensiinin liekki on selvästi suurempi kuin puun liekki." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: kaksi samanlaista vaakaa. Vaa&#x27;at näyttävät samaa lukemaa. Vasemmalla vaa&#x27;alla on bensiinikanisteri ja oikealla halkoja. Kummankin vieressä palaa tulimaljassa sama aine." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

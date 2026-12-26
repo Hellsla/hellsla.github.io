@@ -9,8 +9,8 @@ WIDTHS = (1280, 390)
 SHOW = """([name, nth]) => {
   const all = [...document.querySelectorAll('svg[data-fig="' + name + '"], [data-fig-id$="/' + name + '"] svg')];
   const el = all[nth]; if (!el) return 0;
-  document.querySelectorAll('details').forEach(d => d.open = true);
   for (let p = el; p && p !== document.body; p = p.parentElement) {
+    if (p.tagName === 'DETAILS') p.open = true;
     p.hidden = false; p.removeAttribute('inert');
     if (getComputedStyle(p).display === 'none') p.style.setProperty('display', 'block', 'important');
     if (getComputedStyle(p).visibility === 'hidden') p.style.setProperty('visibility', 'visible', 'important');

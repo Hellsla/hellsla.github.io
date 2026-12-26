@@ -404,7 +404,7 @@ new p5((p) => {
     const R = S / 2, cy = yb - R, nr = R * 0.8 / Math.sqrt(N);
     disc(cx, cy, R * 1.12, rg(cx, cy, R * 0.8, cx, cy, R * 1.12, [[0, 'rgba(255,160,80,0.35)'], [1, 'rgba(255,160,80,0)']]));
     for (let i = N - 1; i >= 0; i--) {
-      const rr = (R - nr) * Math.sqrt((i + 0.5) / N), an = i * 2.39996, x = cx + rr * Math.cos(an), y = cy + rr * Math.sin(an), pr = (i * 0.6180339) % 1 < Z / N;
+      const rr = (R - nr) * Math.sqrt((i + 0.5) / N), an = i * 2.39996, x = cx + rr * Math.cos(an), y = cy + rr * Math.sin(an), pr = (i * 0.7548777) % 1 < Z / N;
       disc(x, y, nr, rg(x - 0.3 * nr, y - 0.35 * nr, 0.05 * nr, x, y, nr, pr ? [[0, '#ffd8d8'], [0.5, '#e03131'], [1, '#8f1d1d']] : [[0, '#e7edf5'], [0.5, '#7a8ba3'], [1, '#3d4a5e']]), 'rgba(0,0,0,0.35)', Math.max(0.3, nr * 0.06));
     }
   }

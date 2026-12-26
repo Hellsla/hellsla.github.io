@@ -216,11 +216,14 @@ def light_gates():
     gate_c = "#3b4350"
     for gy, name in ((170, r"\text{portti 1}"), (300, r"\text{portti 2}")):
         f.rect(px + 6, gy - 5, 80, 10, "#c4ccd4", dark("#c4ccd4", 0.45), W_OBJ, 2)              # clamp arm to the gate
-        f.path(f"M{px + 86},{gy - 26} h28 v52 h-28 Z", gate_c, dark(gate_c, 0.3), W_OBJ)            # the U-shaped gate seen from the side
-        f.path(f"M{px + 86},{gy - 26} h154 v12 h-126 v28 h126 v12 h-154 Z", gate_c, dark(gate_c, 0.3), W_OBJ)
-        f.line(px + 114, gy, 390, gy, "#e03131", 2, dash="4 3")                                   # the light beam
-        f.circle(px + 114, gy, 4, "#ffd43b")
-        f.tex(408, gy, name, "start")
+        f.rect(261, gy + 14, 66, 10, "#7a8494", dark(gate_c, 0.3), W_OBJ, 1)                      # the bar behind the body
+        for x0 in (233, 319):                                                                    # the two prongs, seen from the front
+            f.rect(x0, gy - 26, 30, 52, gate_c, dark(gate_c, 0.3), W_OBJ, 1)
+        f.line(263, gy, 319, gy, "#e03131", 2, dash="4 3")                                       # the light beam
+        f.circle(263, gy, 4, "#ffd43b")
+        f.circle(319, gy, 4, "#ffd43b")
+        f.circle(319, gy, 1.5, dark(gate_c, 0.3))
+        f.tex(366, gy, name, "start")
     for gy, y2 in ((170, 336), (300, 350)):                                                     # cables to the timer
         f.path(f"M{px + 100},{gy + 26} V{y2} H380", stroke=gate_c, w=2)
     f.rect(380, 318, 120, 50, "#dfe4ea", SOFT_INK, W_OBJ, 6)

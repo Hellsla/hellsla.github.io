@@ -52,10 +52,10 @@ def hero():
 
 
 def plants():
-    f = Fig("fy26-pl", 366, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
+    f = Fig("fy26-pl", 394, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
             "akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. "
             "Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää "
-            "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, tummat nuolet sähköä, ja jokaisesta laitoksesta "
+            "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja jokaisesta laitoksesta "
             "lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa.")
     rows = [("vesi", "vesiturbiini", True), ("tuuli", "roottori", True), ("säteily", "aurinkopaneeli", False),
             ("uraani", "reaktori, turbiini", True), ("polttoaine", "kattila, turbiini", True)]
@@ -73,9 +73,9 @@ def plants():
         f.block_arrow(150, cy, 174, cy, MUTED, 12, 24, 14)
         f.rect(176, y, 236, bh, GLASS, INK, 2.5, 10)
         f.tex(294, cy, r"\text{" + dev + "}", "middle", size=24, w=228)
-        f.block_arrow(390, y + bh + 1, 390, y + bh + 19, HEAT, 8, 18, 10)
+        f.block_arrow(390, y + bh + 1, 390, y + bh + 14, HEAT, 8, 18, 8)
         if gen:
-            f.arrow(414, cy, 438, cy, INK, 3, 12)
+            f.line(413, cy, 440, cy, IRON, 8)          # the shaft: it turns, it carries no electricity yet
             f.circle(456, cy, 16, WHITE, INK, 2.5)
             f.tex(456, cy, "G", "middle", size=24, w=26)
             f.arrow(474, cy, 494, cy, INK, 3, 12)
@@ -83,7 +83,7 @@ def plants():
             f.arrow(414, cy, 494, cy, INK, 3, 12)
     yb = top + step * 4 + bh + 16
     f.tex(16, yb, r"G\text{: generaattori}", "start", size=24, w=200)
-    f.tex(380, yb, r"\text{lämpö}", "end", size=24, w=80)
+    f.tex(590, yb + 30, r"\text{lämpö ympäristöön}", "end", size=24, w=300)
     return f.svg()
 
 

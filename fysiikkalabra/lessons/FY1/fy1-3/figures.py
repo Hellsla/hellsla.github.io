@@ -223,10 +223,10 @@ def paper_stack():
         f.add(f'<line x1="{x0}" y1="{n(y0 + k * h / 40)}" x2="{x0 + w}" y2="{n(y0 + k * h / 40)}" stroke="#c9ced3" stroke-width="0.8"/>')
     rx = 470                                              # ruler standing upright
     f.rect(rx, 60, 34, 230, "#f1dfb5", S.dark("#f1dfb5", 0.4), S.W_OBJ, 2)
-    for k in range(0, 46):
-        y = 286 - k * 5
+    for k in range(0, 46):                                # zero on the table top: 24 marks up to the front top edge
+        y = 290 - k * 5
         f.line(rx, y, rx + (14 if k % 10 == 0 else 9 if k % 5 == 0 else 6), y, "#3a4350", 1)
-    f.line(x0 + w + d + 4, y0 - d * 0.55, rx - 4, y0 - d * 0.55, "#6b7480", 1.25, "5 4")
+    f.line(x0 + w, y0, rx, y0, "#6b7480", 1.25, "5 4")
     return f.svg()
 
 

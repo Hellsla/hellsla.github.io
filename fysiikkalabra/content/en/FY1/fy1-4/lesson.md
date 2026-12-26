@@ -159,7 +159,7 @@ When you measure two quantities, for example the distance $s$ travelled by a tro
 
 A graph needs axes with the quantity and its unit written at the end, such as $s\ (\text{m})$, an evenly spaced scale and tick marks that are close enough together. Choose the scale so that the points fill most of the graph.
 
-<svg data-fig="scatter" data-style="house" viewBox="0 0 600 350" role="img" aria-label="Graph drawn to scale: the distance s travelled by a trolley as a function of time t. Six data points (t = 1…6 s) are scattered around the line s = 0.5 m/s · t. There are points on both sides of the line, three above and three below, and vertical dashed lines show the deviation of each point from the line. The line does not pass through every point." style="max-width:100%;font-size:24px">
+<svg data-fig="scatter" data-style="house" viewBox="0 0 600 350" role="img" aria-label="Graph drawn to scale: the distance s travelled by a trolley as a function of time t. Six data points (t = 1…6 s) are scattered around the line s = 0.5 m/s · t. There are points on both sides of the line, three above and three below, and vertical segments show the deviation of each point from the line. The line does not pass through every point." style="max-width:100%;font-size:24px">
   <line x1="149.5" y1="300" x2="149.5" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="203" y1="300" x2="203" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="256.5" y1="300" x2="256.5" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -195,24 +195,24 @@ A graph needs axes with the quantity and its unit written at the end, such as $s
   <foreignObject x="502" y="285.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
   <foreignObject x="86" y="3.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$s\ (\text{m})$</div></foreignObject>
   <polyline points="96,300 470,60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="149.5" y1="259" x2="149.5" y2="265.5" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="203" y1="245" x2="203" y2="231.5" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="256.5" y1="190.5" x2="256.5" y2="197" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="309.5" y1="156" x2="309.5" y2="163" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="363" y1="135.5" x2="363" y2="128.5" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="416.5" y1="101" x2="416.5" y2="94.5" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <circle cx="149.5" cy="259" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="203" cy="245" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="256.5" cy="190.5" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="309.5" cy="156" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="363" cy="135.5" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="416.5" cy="101" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="114.5" cy="77" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="149.5" y1="259" x2="149.5" y2="265.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="203" y1="245" x2="203" y2="231.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="256.5" y1="190.5" x2="256.5" y2="197" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="309.5" y1="156" x2="309.5" y2="163" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="363" y1="135.5" x2="363" y2="128.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="416.5" y1="101" x2="416.5" y2="94.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="149.5" cy="259" r="4.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="203" cy="245" r="4.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="256.5" cy="190.5" r="4.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="309.5" cy="156" r="4.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="363" cy="135.5" r="4.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="416.5" cy="101" r="4.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="114.5" cy="77" r="4.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="132.5" y="62.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{data points}$</div></foreignObject>
   <line x1="102.5" y1="111.5" x2="126.5" y2="111.5" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
   <foreignObject x="132.5" y="97" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{fitted line}$</div></foreignObject>
-  <foreignObject x="414.5" y="176" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{deviation}$</div></foreignObject>
-  <line x1="410.5" y1="190.5" x2="366" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="270.5" y="251" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{deviation}$</div></foreignObject>
+  <line x1="266.5" y1="265.5" x2="205" y2="237.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
 </svg>
 
 ### Fit a line, do not join the points

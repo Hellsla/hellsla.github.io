@@ -117,8 +117,8 @@ def m_v_graph():
 
 def displacement():
     f = Fig("fy17-disp", 372, "Periaatekuva tilavuuden mittaamisesta vedensiirtymällä. Vasemmassa mittalasissa vesi yltää merkkiin "
-            "40 ml. Kun kivi upotetaan, vesi nousee oikeassa mittalasissa merkkiin 70 ml. Kiven tilavuus on "
-            "lukemien erotus, 30 ml eli 30 cm³.")
+            "40 ml. Kun kivi upotetaan, vesi nousee oikeassa mittalasissa merkkiin 60 ml. Kiven tilavuus on "
+            "lukemien erotus, 20 ml eli 20 cm³.")
     f.defs_add(f'<linearGradient id="fy17-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{WATER_LIGHT}"/><stop offset="1" stop-color="{WATER}"/></linearGradient>')
     top, bot, w = 44, 324, 70            # cylinder from 0 ml (bottom) to 100 ml (top)
     per = (bot - top) / 100
@@ -129,7 +129,7 @@ def displacement():
         f.rect(x0 + 2, y, w - 4, bot - y - 2, "url(#fy17-water)")
         f.line(x0 + 2, y, x1 - 2, y, WHITE, 2.5)
         if stone:
-            f.path(f"M{cx - 20},{bot - 6} Q{cx - 26},{bot - 30} {cx - 6},{bot - 38} Q{cx + 14},{bot - 46} {cx + 24},{bot - 24} Q{cx + 28},{bot - 6} {cx + 6},{bot - 4} Z", IRON, INK, 2.5)
+            f.path(f"M{cx - 27},{bot - 6} Q{cx - 32},{bot - 66} {cx - 14},{bot - 92} Q{cx + 4},{bot - 114} {cx + 20},{bot - 88} Q{cx + 32},{bot - 66} {cx + 29},{bot - 20} Q{cx + 24},{bot - 3} {cx + 4},{bot - 4} Z", IRON, INK, 2.5)
         f.path(f"M{x0},{top - 10} V{bot} H{x1} V{top - 10}", stroke=INK, w=3)
         for k in range(0, 101, 10):
             yy = bot - k * per
@@ -137,14 +137,14 @@ def displacement():
         for k in (20, 60, 100):
             f.tex(x0 - 14, bot - k * per, str(k), "end", MUTED, w=48)
     cyl(110, 40, False)
-    cyl(330, 70, True)
-    y1, y2 = bot - 40 * per, bot - 70 * per
+    cyl(330, 60, True)
+    y1, y2 = bot - 40 * per, bot - 60 * per
     f.line(145, y1, 384, y1, MUTED, 1.5, "6 5")
     f.line(365, y2, 384, y2, MUTED, 1.5, "6 5")
     f.dim_v(392, y2, y1, r"V = V_2 - V_1", HEAT)
-    f.tex(404, (y1 + y2) / 2 + 30, r"= 30\,\text{ml}", "start", HEAT)
+    f.tex(404, (y1 + y2) / 2 + 30, r"= 20\,\text{ml}", "start", HEAT)
     f.tex(110, 346, r"V_1 = 40\,\text{ml}", "middle", w=170)
-    f.tex(330, 346, r"V_2 = 70\,\text{ml}", "middle", w=170)
+    f.tex(330, 346, r"V_2 = 60\,\text{ml}", "middle", w=170)
     return f.svg()
 
 
@@ -269,7 +269,7 @@ FIGURES = {"hero": hero, "cubes": cubes, "graph": m_v_graph, "displacement": dis
 REUSE = {
     "cubes": "reveals: the masses 5,0 g, 27 g and 79 g of 10 cm³ cubes",
     "graph": "reveals: the densities of water, aluminium and iron",
-    "displacement": "reveals: the volume 30 ml",
+    "displacement": "reveals: the volume 20 ml",
     "gold-bar": "safe: the bar's edges 10,0 cm, 5,0 cm and 2,0 cm (given in the task), no mass",
     "sinker": "safe: the situation only, a lead sinker on a fishing line under water; no numbers",
     "cylinders-read": "safe: two measuring cylinders before and after, levels to be read from a fine scale (displacement is the lesson figure)",
