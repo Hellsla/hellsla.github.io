@@ -87,7 +87,7 @@
      "p": "**Jatkuva spektri:** kuuma kiinteä kappale, esim. hehkulanka. Kaikki värit yhtenäisenä kaistana."
     },
     {
-     "p": "**Emissiospektri:** kuuma ohut kaasu. Erillisiä kirkkaita viivoja."
+     "p": "**Emissiospektri:** kuuma ohut atomikaasu. Erillisiä kirkkaita viivoja."
     },
     {
      "p": "**Absorptiospektri:** jatkuva valo kulkee kaasun läpi, joka on lähdettä viileämpää (se voi silti olla kuumaa). Tummia viivoja."
@@ -326,14 +326,14 @@
    "cols": "c46",
    "left": [
     {
-     "p": "**Fluoresenssi:** aine absorboi lyhytaaltoista valoa ja lähettää heti pidempiaaltoista näkyvää valoa.",
+     "p": "**Fluoresenssi:** aine absorboi lyhytaaltoista valoa ja lähettää yleensä heti pidempiaaltoista näkyvää valoa.",
      "f": false
     },
     {
      "p": "Osa energiasta muuttuu molekyylin sisäenergiaksi."
     },
     {
-     "p": "Lähetetyn fotonin energia on pienempi, joten aallonpituus on **pidempi**."
+     "p": "Lähetetyn fotonin energia on yleensä pienempi, joten aallonpituus on **pidempi**."
     }
    ],
    "right": [

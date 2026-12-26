@@ -1,17 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 51fb8c2274bc82ba
+CONTENT-HASH: 791360b9a2f1f229
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim boxes (untouched) — "Assumptions of the model and explanation" sits above a separate "Assumptions of the model" — rename or merge.
+- [Minor] figure 3 (two carts), 390 and 1280 px: the dashed divider runs through the tops of the letters of "decelerating motion, frames 1 s apart"; move the lower heading or the rule a few units.
 
 ## Checked
-- Delta: sim.js, hero picture, teacher-approved text. Fresh captures at this hash.
-- contact-1 (opening, sim initial and 25/50/100 %, figures 1-7), intro-1280, stage-ennusta-390-1.
-- Simulation arrows: swept v0 (-6..6), a (-3..3) and t (0..6, step 1) at 360, 390 and 1280 px (fi) and 390 px (en, fi-easy), 1183 states each: every canvas label inside; arrow ends inside by the code's clamp, confirmed by eye in six extreme states (fi, 390 px).
-- Only these captures were read; nothing clipped in them.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: sim-390, fig-1–6, 8–12, 15, fig-row-1280, open Predict, opened conclusion and runway solution at 390 px.

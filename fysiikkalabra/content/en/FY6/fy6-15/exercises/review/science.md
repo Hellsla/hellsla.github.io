@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fa92a6644da72bf0
+CONTENT-HASH: 3f428ee36d2d3cab
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md, L3-02 (Reasonableness): "The limit is only indicative" comes right after the threshold of perception, so it is not clear which limit is meant: "The let-go threshold is only indicative, and for some people it is lower."
+- exercises/solutions.md, L3-02 Reasonableness — "The limit is only indicative" — name the limit: the let-go threshold (carried over).
 
 ## Checked
-- Delta review: read only the diff and the whole solution of L3-02.
-- 230 V : 31.5 kohm = 7.30 mA; without shoes 153 mA: agree.
-- New sentence: thresholds vary between people and can be lower than 10 mA. True, and it matters because 7.3 mA is close to the limit. The warning that shoes are not protection is kept.
-- Content hash the same at the start and at the end.
+- Delta review: judged the diff in the context of its tasks; unchanged solutions were not read again line by line.
+- 2 · 3 kV = 6 kV; lightning and high-voltage lines exceed it: right.
+- 4000 W : 230 V = 17.4 A ≈ 17 A; 800 W : 230 V = 3.48 A ≈ 3.5 A, inside the tolerance; 16 A + 3.5 A = 19.5 A.
+- All numeric answers agree with answers.py, and answers, tolerances, mistake values and correct options are the same as in the reviewed Finnish version.
+- Hash the same at the start and at the end.

@@ -76,14 +76,14 @@ PET-kuvauksen eli positroniemissiotomografian merkkiaineena on yleensä fluori-1
   <foreignObject x="420" y="303.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{lähde janalla}$</div></foreignObject>
 </svg>
 
-Potilasta ympäröi ilmaisinrengas. Kaksi vastakkaista ilmaisinta voi havaita fotonin muutaman nanosekunnin sisällä toisistaan. Tätä sanotaan **koinsidenssiksi**. Silloin laite päättelee, että fotonit syntyivät samassa annihilaatiossa. Lähde on jossain näiden ilmaisimien välisellä janalla. Jos fotonien saapumisaikojen eroa ei mitata, yksi jana ei kerro, missä kohdassa janaa lähde on.
+Potilasta ympäröi ilmaisinrengas. Renkaan eri puolilla olevat kaksi ilmaisinta voivat havaita kumpikin fotonin muutaman nanosekunnin sisällä toisistaan. Tätä sanotaan **koinsidenssiksi**. Silloin laite päättelee, että fotonit syntyivät samassa annihilaatiossa. Lähde on jossain näiden ilmaisimien välisellä janalla. Tätä janaa sanotaan havaintolinjaksi. Jos fotonien saapumisaikojen eroa ei mitata, yksi jana ei kerro, missä kohdassa janaa lähde on.
 
-Nykyaikaiset PET-laitteet mittaavat myös tämän aikaeron (lentoaika-PET) noin $0{,}3\,\text{ns}$:n tarkkuudella. Valo kulkee nanosekunnissa noin $30\,\text{cm}$. Aikaero rajaa siis lähteen janalla muutaman senttimetrin matkalle. Positroni kulkee hetken ennen annihilaatiota. Siksi jana kertoo annihilaation paikan eikä aivan hajoamispaikkaa. Varsinainen kuva syntyy vasta monista janoista. Kun janoja kertyy miljoonia, ne leikkaavat tiheimmin siellä, missä merkkiainetta on eniten. Tietokone laskee janoista kuvan.
+Nykyaikaiset PET-laitteet mittaavat myös tämän aikaeron (lentoaika-PET) noin $0{,}3\,\text{ns}$:n tarkkuudella. Valo kulkee nanosekunnissa noin $30\,\text{cm}$. Aikaero rajaa siis lähteen janalla muutaman senttimetrin matkalle. Positroni kulkee hetken ennen annihilaatiota. Siksi jana kertoo annihilaation paikan eikä aivan hajoamispaikkaa. Varsinainen kuva syntyy vasta, kun tietokone laskee sen miljoonista havaintolinjoista. Yksinkertaisesti sanottuna linjoja kulkee eniten siellä, missä merkkiainetta on eniten. Yksittäiset linjat eivät yleensä kuitenkaan leikkaa tarkasti yhdessä pisteessä.
 
 Fluori-18:n puoliintumisaika on lyhyt. Siksi se valmistetaan hiukkaskiihdyttimellä, syklotronilla, lähellä kuvauspaikkaa. Yksi tällainen paikka on Turun PET-keskus.
 
 ```pysahdy
-PET-laitteen kaksi vastakkaista ilmaisinta havaitsee annihilaation fotonit $0{,}40\,\text{ns}$:n aikaerolla. Valo kulkee $30\,\text{cm}$ nanosekunnissa. Kuinka kaukana janan keskipisteestä lähde on ja kummalla puolella?
+PET-laitteen renkaan eri puolilla olevat kaksi ilmaisinta havaitsevat annihilaation fotonit $0{,}40\,\text{ns}$:n aikaerolla. Valo kulkee $30\,\text{cm}$ nanosekunnissa. Kuinka kaukana janan keskipisteestä lähde on ja kummalla puolella?
 ---
 Myöhemmin havaittu fotoni kulkee ylimääräisen matkan $2x$: $2x = c\,\Delta t = 30\,\tfrac{\text{cm}}{\text{ns}} \cdot 0{,}40\,\text{ns} = 12\,\text{cm}$, joten $x = 6{,}0\,\text{cm}$. Lähde on $6{,}0\,\text{cm}$ keskipisteestä sen ilmaisimen puolella, joka havaitsi fotonin ensin.
 ```
@@ -136,7 +136,7 @@ Säteilylaki (859/2018) asettaa säteilyn käytölle kolme periaatetta.
 
 **Oikeutus:** Tutkimuksesta tai hoidosta saatavan hyödyn on oltava suurempi kuin säteilyn haitta. Röntgentutkimus tehdään siksi vain, kun sen tulos vaikuttaa potilaan hoitoon.
 
-**Optimointi:** Annos pidetään niin pienenä kuin käytännössä on mahdollista, kun kuva silti vastaa kysymykseen (ALARA, *as low as reasonably achievable*). Esimerkiksi lapsia kuvataan pienemmillä säädöillä kuin aikuisia.
+**Optimointi:** Annos pidetään niin pienenä kuin käytännössä on mahdollista, kun kuva silti vastaa kysymykseen (ALARA, *as low as reasonably achievable*). Esimerkiksi lapsia kuvataan pienemmillä säädöillä kuin aikuisia. Vertailutaso kertoo, kuinka suuri annos tavallisessa tutkimuksessa yleensä riittää. Jos annos ylittää sen toistuvasti, kuvaustapa tarkistetaan.
 
 **Annosrajat:** Säteilytyötä tekevän efektiivinen annos saa olla enintään $20\,\text{mSv}$ vuodessa. Potilaan annokseen annosrajoja ei sovelleta. Potilaan suojana ovat oikeutus ja optimointi.
 
@@ -335,7 +335,7 @@ Toinen virhe on ajatella, että säteilysuojelu tarkoittaa mahdollisimman pient�
 - Röntgensäteily syntyy, kun nopeat elektronit jarruttavat anodissa tai irrottavat elektroneja anodin atomien sisäkuorilta. Jännite $U$ antaa fotonille enintään energian $eU$.
 - Röntgenkuvan ja TT-kuvan kontrasti syntyy siitä, että luu vaimentaa säteilyä enemmän kuin pehmytkudos. Kerrosten läpi pääsevät osuudet kerrotaan: $I = I_0 \cdot \left(\tfrac{1}{2}\right)^{n_\text{kudos}} \cdot \left(\tfrac{1}{2}\right)^{n_\text{luu}}$, missä $n = d : d_{1/2}$.
 - Merkkiaine kertyy tutkittavaan elimeen. Teknetium-$99\text{m}$ lähettää $140\,\text{keV}$:n gammasäteilyä, ja sen puoliintumisaika on $6{,}01\,\text{h}$.
-- PET: positroni ja elektroni annihiloituvat kahdeksi lähes vastakkaiseksi fotoniksi, joiden energia on $E_\gamma = m_e c^2 = 511\,\text{keV}$. Koinsidenssi antaa janan, ja monien janojen leikkauskohdat paljastavat merkkiaineen paikan.
+- PET: positroni ja elektroni annihiloituvat kahdeksi lähes vastakkaiseksi fotoniksi, joiden energia on $E_\gamma = m_e c^2 = 511\,\text{keV}$. Koinsidenssi antaa havaintolinjan. Tietokone laskee monista linjoista kuvan siitä, missä merkkiainetta on.
 - Sädehoidossa kasvainta säteilytetään useasta suunnasta ja moneen osaan jaettuna. Silloin kasvain saa suuren annoksen ja terve kudos pienen.
 - Säteilyä käytetään myös sterilointiin, paksuusmittareihin, savuilmaisimiin ja radiohiiliajoitukseen.
-- Säteilyn käytön periaatteet ovat oikeutus, optimointi ja annosrajat. Henkilökunta suojautuu ajalla, etäisyydellä ja suojalla.
+- Säteilyn käytön periaatteet ovat oikeutus, optimointi ja annosrajat. Henkilökunta suojautuu ajalla, etäisyydellä ja suojalla. Potilaan annokseen annosrajoja ei sovelleta, vaan häntä suojaavat oikeutus ja optimointi (vertailutasot apuna).

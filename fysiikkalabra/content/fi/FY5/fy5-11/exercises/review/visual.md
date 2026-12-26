@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 52f2a7c9dbf2014d
+CONTENT-HASH: 021c7e78c92c785d
 
 ## Blocking
 (none)
@@ -8,8 +8,11 @@ CONTENT-HASH: 52f2a7c9dbf2014d
 (none)
 
 ## Checked
-- Delta; captures current for this hash.
-- open-exercises-L2-1280-8…11: the new slit figure in 11-17 and 11-18 — straight front in the slit, bent front behind it, stronger grid, scale bar and labels legible; solution text agrees with the figure.
+- Delta; standard captures current for this hash.
+- open-exercises L1 -1…-5: level 1 layout intact.
+- open-exercises L2 -4…-13: echo-distance precision sentence, 11-13 fitted-line sentence, 11-14 table with the longer observation "leviää laajalle, heikkenee sivuille" (fits), 11-17 and 11-18 figures.
+- open-exercises L3 -4…-6: 11-22 depth calculations now six aligned rows and the two-figure list; readable, nothing clipped.
+- Core card with solutions open (own element screenshot from preview/): 11-6 rope task wording and the diffraction solution with "kapeampi".
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

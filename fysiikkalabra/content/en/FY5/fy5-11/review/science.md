@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7ef32a87d7c9cf96
+CONTENT-HASH: 1c6627f7d48ab7cd
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:355 — water waves "from millimetres to tens of metres": ocean swell reaches hundreds of metres (carried over).
+- lesson.md:113 — γ names the angle between the reflected ray and the wall; the Finnish chapters use γ for the gravitational constant — another letter, e.g. δ, avoids the double use (same in Finnish).
+- assets/sims/fy5/fy5-11/sim.js:26 — sources λ/8 apart give θ = 37.4° at b = λ, a continuous slit 37.1° — a denser spacing in thetaHalf would remove the difference; the numbers in the texts would then change too.
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- siirto 55° (total turn 180°), tarkistus-2 1.5 with mistakes 150 and 0.00135, worked example 50°/50°/40°, kertaus 20 m.
-- Spreading angle from the half-amplitude condition of a continuous slit: 8.7, 17.6, 37.1 and 90° for b = 8, 4, 2 and 1 cm; the simulation's discrete sum agrees within 0.3°.
-- Fixed end inverts, free end does not, with the right force argument; mirror-pulse model right.
-- Figures: equal angles from the normal, congruent triangles ABC and CDA, rays perpendicular to fronts, wide and narrow slit right.
-- Experiments vary one quantity; the measured keys exist; one correct option in each choice.
-- Hash the same at the start and the end.
+- English against Finnish, text by text (lesson, inquiry, exit ticket, sim strings): same claims, conditions, numbers and formulas; no meaning shifted.
+- Spreading angle from my own continuous-slit condition sin u/u = 1/2: 90, 37.1, 17.6, 8.7° for b = 1, 2, 4, 8 cm at λ = 2 cm, and 23.7° at b/λ = 1.5; the texts agree within 0.3°.
+- Recomputed: review 20 m, prediction 60°, worked example 50°/50°/40°, two walls 55°, b/λ = 1.5, mistakes 150 and 0.00135, exit ticket 65°.
+- Simulation run on the English page: β = 60° at α = 60°; θ = 8.7, 17.6, 37.4, 90°; y_r = −3.0 cm at the fixed end and +3.0 cm at the free end.
+- Simulation code: mirror pulse, wavelet tangent, Huygens sum and obstacle as a difference match the model box.
+- Experiments: 1, 3 and 4 vary one quantity with the others locked, 2 only the rope's end; measured keys exist in simState.
+- Figures 3–6 viewed: inversion only at the fixed end, angles from the normal, AD = BC, wide and narrow slit right.
+- Choices: exactly one correct option each; feedback on every wrong option is right.
+- Theory, summary, model answers and exit ticket agree; scope stays in reflection, Huygens and diffraction.

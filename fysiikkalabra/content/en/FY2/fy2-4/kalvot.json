@@ -243,7 +243,7 @@
      "p": "Efficiencies: $5\\,\\%$ and $30\\,\\%$."
     }
    ],
-   "notes": "In this model the useful output of a lamp is the visible radiant energy."
+   "notes": "In this model the useful output of a lamp is the visible radiant energy. The same luminous flux (lm) does not necessarily mean the same visible power."
   },
   {
    "type": "tilanne",

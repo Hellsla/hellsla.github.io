@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4f9657e793b3afc1
+CONTENT-HASH: 8e51a4f90339a31c
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- lesson.md, Tiivistelmä: "P on ajan keskiteho" would read more clearly as "P on kyseisen aikavälin keskiteho".
 
 ## Checked
-- Delta: the hint's product is split between two math spans; the factors are unchanged.
-- The learning objective now says the power depends strongly on the wind speed; it no longer states the third-power law in advance.
-- The feedback for the 'eight times' option still repairs the error (speed is squared) and now ties it to one cubic metre of air, without revealing the third power.
-- Read the packet diff, the first question's feedback and the latest lesson.md wording changes in git; no captures, so the line breaks were not viewed.
+- batch delta review: the power estimate, the added "same flow and efficiency" condition in the pause answer and the condition on E = Pt are clear and consistent with the surrounding text; captures of figures 1, 3, 4 and the 1280 px figure row read well.

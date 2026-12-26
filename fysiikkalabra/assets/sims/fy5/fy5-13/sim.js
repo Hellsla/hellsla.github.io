@@ -21,7 +21,7 @@ new p5((p) => {
                    ox: 112, oy: 636, gx1: 520, gy1: 392, ytk: [0, 10, 20], xtk: 200, xlab: 670, picH: 324 };
   let G = WIDE, narrow = false, sk = 1, fh = 13, labels = [];
   let selMode, slF, slL, slV, lF, lL, lV, selSpeed, readout;
-  let phase = 0, seen = new Map(), seenKey = '';
+  let phase = 0, running = true, btn, seen = new Map(), seenKey = '';
 
   // --- complex arithmetic for the steady state ---
   const C = (re, im) => ({ re, im });
@@ -35,13 +35,13 @@ new p5((p) => {
     const tila = selMode.value(), L = Number(slL.value());
     return { tila, f: Number(slF.value()), L, v: tila === 'kieli' ? Number(slV.value()) : V_AIR };
   };
-  // U(x) at 301 points from x = 0 (drive) to x = L
-  function field(P) {
+  // U(x) at n + 1 points from x = 0 (drive) to x = L
+  function field(P, n = 300) {
     const k = C(2 * Math.PI * P.f / P.v, -ALPHA_L / P.L), kL = cmul(k, C(P.L, 0));
     const den = P.tila === 'suljettu' ? ccos(kL) : csin(kL);
     const U = [];
-    for (let j = 0; j <= 300; j++) {
-      const ks = cmul(k, C(P.L * (1 - j / 300), 0));
+    for (let j = 0; j <= n; j++) {
+      const ks = cmul(k, C(P.L * (1 - j / n), 0));
       const num = P.tila === 'avoin' ? ccos(ks) : csin(ks);
       const z = cdiv(num, den); U.push(C(z.re * AMM, z.im * AMM));
     }
@@ -63,6 +63,8 @@ new p5((p) => {
     p.createCanvas(600, 400).parent('sim-root');
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
+    btn = p.createButton(__('tauko')).parent(controls);
+    btn.elt.addEventListener('click', () => { running = !running; });
     const l0 = p.createElement('label').parent(controls); p.createSpan(__('tilanne')).parent(l0); selMode = p.createSelect().parent(l0);
     selMode.option(__('kieli'), 'kieli'); selMode.option(__('avoin'), 'avoin'); selMode.option(__('suljettu'), 'suljettu'); selMode.selected('kieli');
     const l1 = p.createElement('label').parent(controls); lF = p.createSpan('').parent(l1); slF = p.createSlider(50, 700, 50, 5).parent(l1);
@@ -76,14 +78,17 @@ new p5((p) => {
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { tila: { input: selMode.elt, unit: '' }, f: { input: slF.elt, unit: 'Hz' }, L: { input: slL.elt, unit: 'm' }, v: { input: slV.elt, unit: 'm/s' } },
-      reset: () => { selMode.selected('kieli'); slF.value(50); slL.value(0.6); slV.value(120); modeChanged(); seen.clear(); phase = 0; },
+      reset: () => { selMode.selected('kieli'); slF.value(50); slL.value(0.6); slV.value(120); modeChanged(); seen.clear(); phase = 0; running = true; },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
 
   p.draw = () => {   // the speed select scales only the pace of the slowed picture; A, nodes and the graph do not depend on it
-    phase = (phase + 2 * Math.PI * 0.8 * Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value())) % (2 * Math.PI);
-    const P = params(), U = field(P), env = U.map(cabs), A = Math.max(...env), M = marks(env, A);
+    if (running) phase = (phase + 2 * Math.PI * 0.8 * Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value())) % (2 * Math.PI);
+    const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
+    const P = params(), U = field(P), A = Math.max(...U.map(cabs));
+    // nodes from a finer sampling: at the high harmonics 301 points miss some minima; j is scaled back to the 301-point axis
+    const M = marks(field(P, 3000).map(cabs), A).map((m) => ({ t: m.t, j: m.j / 10 }));
     const solmut = M.filter((m) => m.t === 'S').length, kuvut = M.filter((m) => m.t === 'K').length, lambda = P.v / P.f;
     const f1 = P.tila === 'suljettu' ? P.v / (4 * P.L) : P.v / (2 * P.L);
     const key = `${P.tila}|${P.L}|${P.v}`;

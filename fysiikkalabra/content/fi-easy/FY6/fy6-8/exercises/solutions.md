@@ -64,7 +64,7 @@
 **Kysytty:** napajännite $U$ voltteina
 **Periaate:** Sisäinen resistanssi ja kuormitusvastus ovat samassa silmukassa sarjassa. Kirchhoffin jännitelaki $E - R_\text{s} I - RI = 0$ antaa siis virran. Napajännite on kuormitusvastuksen jännite, koska vastus on kytketty suoraan lähteen napoihin.
 **Kaava:** $$\begin{aligned} E - R_\text{s} I - RI &= 0 \\ I &= \dfrac{E}{R + R_\text{s}} \\ U &= RI \\ &= \dfrac{RE}{R + R_\text{s}} \end{aligned}$$
-**Muunnokset:** Ei tarvita: kaikki suureet ovat perusyksiköissä.
+**Muunnokset:** Ei tarvita: kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** $I = \dfrac{6{,}0\,\text{V}}{5{,}5\,\Omega + 0{,}50\,\Omega} = 1{,}0\,\text{A}$ ja $U = 5{,}5\,\Omega \cdot 1{,}0\,\text{A} = 5{,}5\,\text{V}$
 **Vastaus:** $5{,}5\,\text{V}$. Vastauksessa on kaksi merkitsevää numeroa, kuten lähtötiedoissa.
 **Järkevyys:** Napajännitteen yhtälö antaa saman: $U = 6{,}0\,\text{V} - 0{,}50\,\Omega \cdot 1{,}0\,\text{A} = 5{,}5\,\text{V}$. Sisäinen resistanssi on vain noin kymmenesosa kuormasta. Siksi napajännite jää vain vähän lähdejännitettä pienemmäksi.
@@ -94,7 +94,7 @@
 **Kysytty:** kunkin pariston läpi kulkeva virta $I_1$ ampeereina
 **Periaate:** Rinnan kytkettyjen samanlaisten paristojen lähdejännite on sama kuin yhden. Sisäiset resistanssit ovat rinnakkaisia haaroja, joten ryhmän sisäinen resistanssi on puolet yhden pariston sisäisestä resistanssista. Ryhmä ja lamppu muodostavat silmukan, jonka virta saadaan jännitelaista. Paristot ovat samanlaisia. Virtalain mukaan kokonaisvirta jakautuu siksi niille tasan.
 **Kaava:** $$\begin{aligned} \dfrac{1}{R_\text{s}} &= \dfrac{1}{R_{\text{s}1}} + \dfrac{1}{R_{\text{s}1}} \\ R_\text{s} &= \dfrac{R_{\text{s}1}}{2} \\ E_1 - R_\text{s} I - RI &= 0 \\ I &= \dfrac{E_1}{R + R_\text{s}} \\ I &= I_1 + I_1 \\ I_1 &= \dfrac{I}{2} \end{aligned}$$
-**Muunnokset:** Ei tarvita: kaikki suureet ovat perusyksiköissä.
+**Muunnokset:** Ei tarvita: kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** $R_\text{s} = \dfrac{0{,}40\,\Omega}{2} = 0{,}20\,\Omega$, $I = \dfrac{1{,}5\,\text{V}}{0{,}80\,\Omega + 0{,}20\,\Omega} = 1{,}5\,\text{A}$ ja $I_1 = \dfrac{1{,}5\,\text{A}}{2} = 0{,}75\,\text{A}$
 **Vastaus:** $0{,}75\,\text{A}$. Vastauksessa on kaksi merkitsevää numeroa, kuten lähtötiedoissa.
 **Järkevyys:** Napajännite on $0{,}80\,\Omega \cdot 1{,}5\,\text{A} = 1{,}2\,\text{V}$. Kunkin pariston yli tämä on $$\begin{aligned} &1{,}5\,\text{V} - 0{,}40\,\Omega \cdot 0{,}75\,\text{A} \\ &= 1{,}2\,\text{V} \end{aligned}$$. Molemmat haarat antavat siis saman jännitteen. Yksi paristo yksinään antaisi vain $1{,}5\,\text{V} : 1{,}20\,\Omega = 1{,}25\,\text{A}$, ja sen pitäisi antaa koko virta itse.
@@ -114,7 +114,7 @@
 **Kysytty:** lähdejännite $E$ voltteina
 **Periaate:** Napajännite on kuormitusvastuksen jännite, joten Ohmin laki antaa kummankin mittauksen virran. Sama paristo on molemmissa mittauksissa, joten $U = E - R_\text{s} I$ pätee samoilla $E$:llä ja $R_\text{s}$:llä. Kahdesta yhtälöstä ratkaistaan ensin sisäinen resistanssi ja sitten lähdejännite.
 **Kaava:** $$\begin{aligned} I_1 &= \dfrac{U_1}{R_1} \\ I_2 &= \dfrac{U_2}{R_2} \\ U_1 &= E - R_\text{s} I_1 \\ U_2 &= E - R_\text{s} I_2 \\ U_2 - U_1 &= R_\text{s}(I_1 - I_2) \\ R_\text{s} &= \dfrac{U_2 - U_1}{I_1 - I_2} \\ E &= U_1 + R_\text{s} I_1 \end{aligned}$$
-**Muunnokset:** Ei tarvita: kaikki suureet ovat perusyksiköissä.
+**Muunnokset:** Ei tarvita: kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** $I_1 = \dfrac{1{,}20\,\text{V}}{2{,}0\,\Omega} = 0{,}60\,\text{A}$, $I_2 = \dfrac{1{,}44\,\text{V}}{6{,}0\,\Omega} = 0{,}24\,\text{A}$, $R_\text{s} = \dfrac{1{,}44\,\text{V} - 1{,}20\,\text{V}}{0{,}60\,\text{A} - 0{,}24\,\text{A}} = 0{,}667\,\Omega$ ja $E = 1{,}20\,\text{V} + 0{,}667\,\Omega \cdot 0{,}60\,\text{A} = 1{,}60\,\text{V}$
 **Vastaus:** $1{,}60\,\text{V}$. Vastaus on annettu sadasosavoltin tarkkuudella, kuten mitatut napajännitteet.
 **Järkevyys:** Toinen mittaus antaa saman: $$\begin{aligned} &1{,}44\,\text{V} + 0{,}667\,\Omega \cdot 0{,}24\,\text{A} \\ &= 1{,}60\,\text{V} \end{aligned}$$. Lähdejännite on suurempi kuin kumpikin napajännite, kuten pitääkin. Lisäksi $1{,}60\,\text{V}$ on tyypillinen uuden AA-pariston lähdejännite.
@@ -184,7 +184,7 @@ $$\begin{aligned} E - R_\text{s} I - RI &= 0 \\ I &= \dfrac{E}{R + R_\text{s}} \
 $\text{osuus} = \dfrac{R_\text{s} I^2}{EI} = \dfrac{R_\text{s}}{R + R_\text{s}}$
 
 $P = RI^2 = \dfrac{E^2 R}{(R + R_\text{s})^2}$
-**Muunnokset:** Ei tarvita: kaikki suureet ovat perusyksiköissä.
+**Muunnokset:** Ei tarvita: kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** a) Uusi: $R_\text{s} = \dfrac{0{,}10\,\text{V}}{0{,}40\,\text{A}} = 0{,}25\,\Omega$ ja $E = 1{,}56\,\text{V} + 0{,}25\,\Omega \cdot 0{,}10\,\text{A} = 1{,}58\,\text{V}$. Ikääntynyt: $R_\text{s} = \dfrac{1{,}41\,\text{V} - 0{,}97\,\text{V}}{0{,}40\,\text{A}} = 1{,}10\,\Omega$ ja $E = 1{,}41\,\text{V} + 1{,}10\,\Omega \cdot 0{,}10\,\text{A} = 1{,}52\,\text{V}$.
 b) Ikääntynyt: $I = \dfrac{1{,}52\,\text{V}}{2{,}0\,\Omega + 1{,}10\,\Omega} = 0{,}490\,\text{A}$. Kehitetty teho on $EI = 1{,}52\,\text{V} \cdot 0{,}490\,\text{A} = 0{,}745\,\text{W}$. Paristoon jäävä teho on $R_\text{s} I^2 = 1{,}10\,\Omega \cdot (0{,}490\,\text{A})^2 = 0{,}264\,\text{W}$. Osuus on $\dfrac{0{,}264\,\text{W}}{0{,}745\,\text{W}} = \dfrac{1{,}10\,\Omega}{3{,}10\,\Omega} = 0{,}355$. Uusi paristo: $\dfrac{0{,}25\,\Omega}{2{,}0\,\Omega + 0{,}25\,\Omega} = 0{,}11$.
 c) Ikääntyneelle ($E = 1{,}52\,\text{V}$, $R_\text{s} = 1{,}10\,\Omega$): $R = 0{,}55\,\Omega$: $P = \dfrac{(1{,}52\,\text{V})^2 \cdot 0{,}55\,\Omega}{(1{,}65\,\Omega)^2} = 0{,}47\,\text{W}$. $R = 1{,}1\,\Omega$: $P = \dfrac{(1{,}52\,\text{V})^2 \cdot 1{,}1\,\Omega}{(2{,}2\,\Omega)^2} = 0{,}53\,\text{W}$. $R = 2{,}2\,\Omega$: $P = 0{,}47\,\text{W}$. $R = 4{,}4\,\Omega$: $P = 0{,}34\,\text{W}$. Osuus, joka muuttuu pariston sisäenergiaksi, kun $R = 1{,}1\,\Omega$: $\dfrac{1{,}10\,\Omega}{2{,}2\,\Omega} = 0{,}50$.

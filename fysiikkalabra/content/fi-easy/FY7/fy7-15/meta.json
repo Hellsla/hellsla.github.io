@@ -34,7 +34,7 @@
     },
     {
       "term": "Brewsterin laki",
-      "explain": "Kun valo heijastuu eristeen pinnasta Brewsterin kulmassa, heijastunut valo on täysin polarisoitunutta. Kulmalle pätee $\\tan\\alpha_\\text{B} = n_2 : n_1$."
+      "explain": "Kun valo heijastuu läpinäkyvän aineen pinnasta Brewsterin kulmassa, heijastunut valo on täysin polarisoitunutta. Kulmalle pätee $\\tan\\alpha_\\text{B} = n_2 : n_1$."
     },
     {
       "term": "polaroidut aurinkolasit",

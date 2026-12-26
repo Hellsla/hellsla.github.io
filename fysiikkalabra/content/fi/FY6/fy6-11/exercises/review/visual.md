@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3882c23fce3b0096
+CONTENT-HASH: a1404d2fcbb53940
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: 3882c23fce3b0096
 - none
 
 ## Checked
-- Delta: L1-09 (11-9) task, hint and solution open: new explanation of breakdown strength, from my own 390 px element captures of the current preview (exercises/review holds no shots).
-- Rendering, wrapping, units, decimal comma and Finnish of the changed text; no clipping.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-04, L1-10; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

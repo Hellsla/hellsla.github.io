@@ -290,7 +290,7 @@
       "id": "fy5-14-L2-06",
       "level": 2,
       "core": true,
-      "text": "A flute and a violin play the same note. The peak frequencies and relative heights were read from the FFT spectra of the sounds recorded with a microphone (example data).\n\na) What is the fundamental frequency of the note played?\n\nb) Which of the instruments sounds brighter, and why? Enter the result of part a) in hertz in the answer box.",
+      "text": "A flute and a violin play the same note. The peak frequencies and relative strengths were read from the FFT spectra of the sounds recorded with a microphone (example data).\n\na) What is the fundamental frequency of the note played?\n\nb) Which of the instruments sounds brighter, and why? Enter the result of part a) in hertz in the answer box.",
       "kind": [
         "data",
         "concept"
@@ -299,7 +299,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "data": {
-        "caption": "Peaks of the spectra, relative height",
+        "caption": "Peaks of the spectra, relative strength",
         "columns": [
           "$f\\,(\\text{Hz})$",
           "Flute",
@@ -401,7 +401,7 @@
     {
       "id": "fy5-14-L3-02",
       "level": 3,
-      "text": "A violinist plays the A string at the same time as a $440\\,\\text{Hz}$ reference note and hears a beat frequency of $4\\,\\text{Hz}$, that is, four loud moments every second. When she tightens the string slightly, the beat frequency grows to $6\\,\\text{Hz}$. What was the frequency of the string before tightening? Justify why the answer is unique.",
+      "text": "A violinist plays the A string at the same time as a $440\\,\\text{Hz}$ reference note and hears a beat frequency of $4\\,\\text{Hz}$, that is, four loud moments every second. When she tightens the string slightly, the beats do not slow down first but speed up at once, and the beat frequency grows to $6\\,\\text{Hz}$. What was the frequency of the string before tightening? Justify why the answer is unique.",
       "answer": 444,
       "unit": "Hz",
       "tolerance": 0.002,

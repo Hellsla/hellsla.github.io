@@ -943,7 +943,7 @@
      "id": "b",
      "kind": "graph",
      "points": 6,
-     "text": "Opiskelija mittasi eri arkkimäärien $N$ pinoille paksuuden $d$. Kunkin lukeman epävarmuus on $1\\,\\text{mm}$. Piirrä mittauksista $(N, d)$-kuvaaja ja sovita siihen suora. Pitääkö suoran kulkea origon kautta? Perustele.\n\n| $N$ | $100$ | $200$ | $300$ | $400$ | $500$ |\n|---|---|---|---|---|---|\n| $d\\ (\\text{mm})$ | $10$ | $21$ | $30$ | $41$ | $51$ |",
+     "text": "Opiskelija mittasi eri arkkimäärien $N$ pinoille paksuuden $d$. Kunkin mitatun paksuuden $d$ epävarmuus on $1\\,\\text{mm}$. Piirrä mittauksista $(N, d)$-kuvaaja ja sovita siihen suora. Pitääkö suoran kulkea origon kautta? Perustele.\n\n| $N$ | $100$ | $200$ | $300$ | $400$ | $500$ |\n|---|---|---|---|---|---|\n| $d\\ (\\text{mm})$ | $10$ | $21$ | $30$ | $41$ | $51$ |",
      "criteria": [
       {
        "key": "graph_axes",
@@ -1010,7 +1010,7 @@
        "points": 1
       },
       {
-       "text": "Jaoin lukeman epävarmuuden $1\\,\\text{mm}$ arkkien määrällä $500$.",
+       "text": "Jaoin paksuuden epävarmuuden $1\\,\\text{mm}$ arkkien määrällä $500$.",
        "tag": "experiment",
        "points": 1,
        "detail": "$2\\,\\mu\\text{m}$"

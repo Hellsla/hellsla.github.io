@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 105e8cb9e624ade9
+CONTENT-HASH: 855dc0077abd443b
 
 ## Blocking
 
 ## Polish
-- lesson.md:63 — "Ne kumoaisivat toisensa, eikä mikään työntäisi kelaa" is looser than the model answer: the forces on the parts still act, only their sum is zero — "Ne kumoaisivat toisensa, eikä kelaan kohdistuisi kokonaisvoimaa" (C, still open from the last round).
+- lesson.md:114 — the old ampere definition says "Virta on 1 A, kun ..." without saying that both wires carry the same current — "Kummankin johtimen virta on 1 A, kun yhtä suuret virrat kulkevat ..." (C).
+- lesson.md:63 — "eikä mikään työntäisi kelaa": the forces on the parts still act, only their sum is zero — "eikä kelaan kohdistuisi kokonaisvoimaa", as in the model answer (C, open from earlier rounds).
 
 ## Checked
-- Delta: `decimals: 2` for `lukema` in both experiments, the same as in Finnish. Recomputed with m = m0 + IlB sin α / g: 246.52 g at 3.0 A, 247.75 g at 6.0 A, 244.08 and 242.85 g at the negative currents, 246.52 g at 30°.
-- Two decimals are needed: three significant digits would show 247 and 248 g and hide the change; they agree with the stated 0.01 g step and the model answer's 1.22 g and 2.45 g.
-- The table code of this branch does not read `decimals` for measured keys yet (templates/inquiry.js); the shared change that reads it (0a268700e6) must be merged for the fix to show.
-- Pictures swing, motor and speaker recomputed as I × B from the webp files and the label positions of the Finnish source: force left and, in the hand-rule panel, down; motor × side down, • side up, anticlockwise; speaker force to the cone on both sides.
+- Recomputed with my own script: balance 245.30, 246.52, 247.75, 244.08, 242.85 g (0, 3, 6, -3, -6 A); 247.42, 246.52, 245.30 g at 60, 30, 0 degrees; B = 0.080 T from the readings.
+- Voice coil 6.98 N; jumper cables 2.0 mT and 0.60 N, repulsion; slanted wire 0.20 N; error task 0.15 N against 0.26 N; mistake values right.
+- Every force direction as I x B: swing (left), hand rule (down), motor (counterclockwise), loudspeaker (to the cone on both sides), angle figure (into the page), parallel wires (attract and repel), exit ticket (up).
+- Third law: up on the wire, down on the magnet, so the reading grows for I > 0; sim.js does this, and the side view, top view and arrow agree.
+- Commutator, radial gap field and old ampere definition agree in theory, checks and summary.
+- Experiments isolate current and angle; `lukema` exists and is shown with two decimals.
+- Choice tasks: one correct option each, feedback right.
 - Hash identical at the start and the end.

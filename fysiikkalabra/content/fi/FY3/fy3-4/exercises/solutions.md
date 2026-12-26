@@ -5,7 +5,7 @@
 **Kaava:** $p = \dfrac{F}{A}$; tuntematon $p$ on jo yksin vasemmalla puolella
 **Muunnokset:** Muunnoksia ei tarvita, koska voima on newtoneina ja ala neliömetreinä: $1\,\text{N}/\text{m}^2 = 1\,\text{Pa}$.
 **Sijoitus:** $p = \dfrac{720\,\text{N}}{0{,}30\,\text{m}^2} = 2400\,\tfrac{\text{N}}{\text{m}^2} = 2400\,\text{Pa}$
-**Vastaus:** $2400\,\text{Pa}$, kaksi merkitsevää numeroa kuten alassa $0{,}30\,\text{m}^2$ (nollat ovat vain paikan pitäjiä).
+**Vastaus:** $2400\,\text{Pa}$, kaksi merkitsevää numeroa kuten alassa $0{,}30\,\text{m}^2$ (nollat ovat vain paikanpitäjiä).
 **Järkevyys:** Arvio: $700\,\text{N} / 0{,}3\,\text{m}^2 \approx 2300\,\text{Pa}$. Jos sama ihminen seisoisi kengillä, joiden pohjien ala on noin kymmenesosa suksien alasta, paine olisi kymmenkertainen eli noin $24\,\text{kPa}$. Siksi sukset kantavat hangella, vaikka kengät uppoavat. Tulos on vain noin $2\,\%$ ilmanpaineesta ($101\,\text{kPa}$).
 
 ## fy3-4-L1-02
@@ -35,7 +35,7 @@
 **Kaava:** $p = \dfrac{F}{A}$; tuntematon $p$ on jo yksin vasemmalla puolella
 **Muunnokset:** Voima on newtoneina ja ala neliömetreinä, joten tulos tulee pascaleina. Lopuksi $1\,\text{kPa} = 1000\,\text{Pa}$.
 **Sijoitus:** $p = \dfrac{750\,\text{N}}{0{,}0025\,\text{m}^2} = 300\,000\,\text{Pa} = 300\,\text{kPa}$
-**Vastaus:** $300\,\text{kPa}$, kaksi merkitsevää numeroa kuten alassa $0{,}0025\,\text{m}^2$ (nollat ovat paikan pitäjiä).
+**Vastaus:** $300\,\text{kPa}$, kaksi merkitsevää numeroa kuten alassa $0{,}0025\,\text{m}^2$ (nollat ovat paikanpitäjiä).
 **Järkevyys:** Yhden jalan ala on $0{,}0025\,\text{m}^2 / 4 \approx 6\,\text{cm}^2$, esimerkiksi $2{,}5\,\text{cm} \cdot 2{,}5\,\text{cm}$, mikä on uskottava jalan koko. Paine on noin kolme ilmanpainetta, joten raskaan kiukaan jalat voivat painua pehmeään lattiaan. Jos ala olisi kymmenkertainen, paine olisi vain kymmenesosa.
 
 ## fy3-4-L1-05
@@ -187,21 +187,21 @@ $$\begin{aligned} h' &= \dfrac{196\,082\,\text{Pa}}{1000\,\tfrac{\text{kg}}{\tex
 
 joten syvyysvirhe on $20{,}0\,\text{m} - 19{,}988\,\text{m} = 0{,}012\,\text{m} = 1{,}2\,\text{cm}$. Mittarin epävarmuus $0{,}5\,\text{kPa}$ vastaa syvyyttä $500\,\text{Pa} : 9810\,\text{Pa/m} = 0{,}051\,\text{m} = 5{,}1\,\text{cm}$.
 **Vastaus:** $\delta p = 0{,}12\,\text{kPa}$, kaksi merkitsevää numeroa kuten tiheyserossa $1000 - 998{,}2 = 1{,}8\,\text{kg/m}^3$. Kerrosten tiheysero näkyy siis paineessa vain noin $0{,}06\,\%$:n verran. Se on pienempi kuin mittarin epävarmuus $0{,}5\,\text{kPa}$ ja syvyysvirhe $1{,}2\,\text{cm}$ on pienempi kuin epävarmuutta vastaava $5{,}1\,\text{cm}$, joten ero ei näy mittarin lukemassa.
-**Järkevyys:** Veden tiheys poikkeaa arvosta $1000\,\text{kg/m}^3$ eniten ylimmässä kerroksessa, alle $0{,}2\,\%$ (suhde $1{,}8 : 1000 = 0{,}0018$). Poikkeama koskee vesipatsaan ylintä $15\,\text{m}$:ä, ja välikerroksessa se on vain $0{,}03\,\%$, joten kokonaispaineen muutos on vielä pienempi: laskettu ero on noin $0{,}06\,\%$.
+**Järkevyys:** Veden tiheys poikkeaa arvosta $1000\,\text{kg/m}^3$ eniten ylimmässä kerroksessa, alle $0{,}2\,\%$ (suhde $1{,}8 : 1000 = 0{,}0018$). Poikkeama koskee vesipatsaan ylintä $15\,\text{m}$:ä, ja välikerroksessa se on vain $0{,}03\,\%$, joten hydrostaattisen paineen muutos on vielä pienempi: laskettu ero on noin $0{,}06\,\%$.
 
 ## fy3-4-L3-05
-**Annettu:** muurin korkeus $H = 20{,}0\,\text{m}$ neljässä osassa, joiden korkeus on $5{,}0\,\text{m}$; kaistan leveys $w = 1{,}0\,\text{m}$; $\rho = 1000\,\text{kg/m}^3$, $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** muurin korkeus $H = 20{,}0\,\text{m}$ neljässä yhtä korkeassa osassa, joiden korkeus on $5{,}00\,\text{m}$; kaistan leveys $w = 1{,}0\,\text{m}$; $\rho = 1000\,\text{kg/m}^3$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** a) paineet osien reunoilla; b) voimat ylimpään ja alimpaan osaan $F_1$ ja $F_4$ kilonewtoneina; c) voimien summa ja tarkistus; d) miksi muuri on alaosasta paksumpi
 **Periaate:** Vesi painaa muuria pintaa vastaan kohtisuoraan, ja paine on $\Delta p = \rho g h$. Ilmanpaine vaikuttaa muuriin molemmin puolin ja kumoaa itsensä, joten laskettavana on vain ylipaine. Koska paine on syvyyden lineaarinen funktio, osan keskipaine on sen ylä- ja alareunan paineiden keskiarvo, ja osaan kohdistuva voima on $F = p_{\text{ka}} A$.
-**Taulukon lukeminen:** Taulukosta luetaan kunkin osan ylä- ja alareunan syvyydet $h_1$ ja $h_2$. Osien korkeus on $h_2 - h_1 = 5{,}0\,\text{m}$ jokaisessa, joten osan ala on $A = 5{,}0\,\text{m} \cdot 1{,}0\,\text{m} = 5{,}0\,\text{m}^2$.
+**Taulukon lukeminen:** Taulukosta luetaan kunkin osan ylä- ja alareunan syvyydet $h_1$ ja $h_2$. Muuri on jaettu neljään yhtä korkeaan osaan, joten kunkin korkeus on $H/4 = 5{,}00\,\text{m}$, ja osan ala on $A = 5{,}00\,\text{m} \cdot 1{,}0\,\text{m} = 5{,}00\,\text{m}^2$.
 **Kaava:** a) $\Delta p = \rho g h$. b) $$\begin{aligned} p_{\text{ka}} &= \dfrac{\rho g h_1 + \rho g h_2}{2} \\ F &= p_{\text{ka}} A \end{aligned}$$ c) $$\begin{aligned} p_{\text{ka}} &= \dfrac{0 + \rho g H}{2} \\ A &= H w \\ F_{\text{kok}} &= p_{\text{ka}} A \\ &= \dfrac{0 + \rho g H}{2} \cdot H w \end{aligned}$$ d) vertaillaan voimia $F_4$ ja $F_1$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten paineet tulevat pascaleina ja voimat newtoneina. Lopuksi $1\,\text{kN} = 1000\,\text{N}$.
-**Sijoitus:** a) $\rho g = 9810\,\text{Pa/m}$, joten reunojen paineet ovat $0$, $49{,}05$, $98{,}1$, $147{,}15$ ja $196{,}2\,\text{kPa}$ syvyyksillä $0$, $5{,}0$, $10{,}0$, $15{,}0$ ja $20{,}0\,\text{m}$. b) Osan 1 keskipaine on $$\begin{aligned} &(0 + 49{,}05\,\text{kPa}) : 2 \\ &= 24{,}525\,\text{kPa} \end{aligned}$$, joten $F_1 = 24{,}525\,\text{kPa} \cdot 5{,}0\,\text{m}^2 = 122{,}6\,\text{kN}$. Osan 4 keskipaine on $$\begin{aligned} &(147{,}15\,\text{kPa} + 196{,}2\,\text{kPa}) : 2 \\ &= 171{,}675\,\text{kPa} \end{aligned}$$, joten
+**Sijoitus:** a) $\rho g = 9810\,\text{Pa/m}$, joten reunojen paineet ovat $0$, $49{,}05$, $98{,}1$, $147{,}15$ ja $196{,}2\,\text{kPa}$ syvyyksillä $0$, $5{,}0$, $10{,}0$, $15{,}0$ ja $20{,}0\,\text{m}$. b) Osan 1 keskipaine on $$\begin{aligned} &(0 + 49{,}05\,\text{kPa}) : 2 \\ &= 24{,}525\,\text{kPa} \end{aligned}$$, joten $F_1 = 24{,}525\,\text{kPa} \cdot 5{,}00\,\text{m}^2 = 122{,}6\,\text{kN}$. Osan 4 keskipaine on $$\begin{aligned} &(147{,}15\,\text{kPa} + 196{,}2\,\text{kPa}) : 2 \\ &= 171{,}675\,\text{kPa} \end{aligned}$$, joten
 
-$$\begin{aligned} F_4 &= 171{,}675\,\text{kPa} \cdot 5{,}0\,\text{m}^2 \\ &= 858{,}375\,\text{kN} \end{aligned}$$
+$$\begin{aligned} F_4 &= 171{,}675\,\text{kPa} \cdot 5{,}00\,\text{m}^2 \\ &= 858{,}375\,\text{kN} \end{aligned}$$
 
 c) Osille 2 ja 3 saadaan samalla tavalla $367{,}9\,\text{kN}$ ja $613{,}1\,\text{kN}$. Summa on $$\begin{aligned} &122{,}6\,\text{kN} + 367{,}9\,\text{kN} \\ &+ 613{,}1\,\text{kN} + 858{,}4\,\text{kN} \\ &= 1962\,\text{kN} \end{aligned}$$. Tarkistus koko kaistalle: $98{,}1\,\text{kPa} \cdot 20{,}0\,\text{m}^2 = 1962\,\text{kN}$. d) Voimien suhde on $F_4 : F_1 = 858{,}4\,\text{kN} : 122{,}6\,\text{kN} = 7{,}0$.
-**Vastaus:** $F_4 = 858\,\text{kN}$, kolme merkitsevää numeroa, koska syvyydet $15{,}0\,\text{m}$ ja $20{,}0\,\text{m}$ on annettu kolmella numerolla ja kaistan leveys on tasan yksi metri. Alimpaan osaan kohdistuu seitsenkertainen voima ylimpään verrattuna ($F_1 = 123\,\text{kN}$), koska paine kasvaa syvyyden mukana. Siksi muuri tehdään alaosastaan paksummaksi: alaosan on kestettävä paljon suurempi voima kuin yläosan.
+**Vastaus:** $F_4 = 858\,\text{kN}$, kolme merkitsevää numeroa, koska muurin syvyys $20{,}0\,\text{m}$ on annettu kolmella numerolla ja jako neljään osaan sekä kaistan metrin leveys ovat tarkkoja. Alimpaan osaan kohdistuu seitsenkertainen voima ylimpään verrattuna ($F_1 = 123\,\text{kN}$), koska paine kasvaa syvyyden mukana. Siksi muuri tehdään alaosastaan paksummaksi: alaosan on kestettävä paljon suurempi voima kuin yläosan.
 **Järkevyys:** Osien voimat kasvavat tasaisin askelin suhteessa $1 : 3 : 5 : 7$ ($122{,}6 \cdot 3 \approx 367{,}9$, $122{,}6 \cdot 5 \approx 613{,}1$, $122{,}6 \cdot 7 \approx 858{,}4$), mikä sopii lineaarisesti kasvavaan paineeseen.
 
 ## fy3-4-L1-09
@@ -254,7 +254,7 @@ Kerroin $9{,}81$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{Pa}$. Vastaus
 
 **Arvio päässä.** $p \approx 10^{5}\,\text{Pa}$ ja $A \approx 10^{-2}\,\text{m}^2$ antavat $F \approx 10^{3}\,\text{N}$.
 
-**Tarkempi lasku.** $F = 1{,}01\cdot10^{5}\,\text{Pa}\cdot0{,}010\,\text{m}^2$, eli $F = 1013\,\text{N}$, siis $1{,}0\cdot10^{3}\,\text{N}$. Kerroin $1{,}0$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{N}$.
+**Tarkempi lasku.** $F = 101\,325\,\text{Pa}\cdot0{,}010\,\text{m}^2$, eli $F = 1013\,\text{N}$, siis $1{,}0\cdot10^{3}\,\text{N}$. Kerroin $1{,}0$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{N}$.
 
 **Vastaus:** $10^{3}\,\text{N}$.
 

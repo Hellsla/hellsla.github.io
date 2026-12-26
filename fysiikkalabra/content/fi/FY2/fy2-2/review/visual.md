@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4478c53277c04985
+CONTENT-HASH: 2f796916930ff28d
 
 ## Blocking
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: fig 1–4 and sim at 390, theory-1280 1–3, open-exercises-L2 3–6; changed hidden mistake feedback and inquiry model read from the diff.
+- Delta (simulation buttons step relative to the view): fy2-2-sim-390, fy2-2-lab-1280, contact-1.
+- Own 390 px captures of the built preview after ▲, ▲, ▼: labels apart and unclipped, "below the view" message correct, no page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

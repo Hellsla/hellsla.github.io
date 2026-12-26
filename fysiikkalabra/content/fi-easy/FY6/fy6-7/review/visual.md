@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 002441f145688541
+CONTENT-HASH: bc4aa259b75f3b8a
 
 ## Blocking
-None.
+- none
 
 ## Polish
 - none
 
 ## Checked
-batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, the text diff.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: fig-1..3-390, fig-row-1280, own 390 px captures of the changed stove assumption, option feedback, bill answer and model text.

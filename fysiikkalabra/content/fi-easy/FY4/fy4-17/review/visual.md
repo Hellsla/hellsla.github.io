@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8a257165a75b7bac
+CONTENT-HASH: 019aa76aff672f98
 
 ## Blocking
+None. The last finding (F_v reading as "G F_v") is resolved: the upward F_v has its own column, to the side like N, and its arrow lies between the two labels. No frame at 360, 390 or 1280 px merges them.
 
 ## Polish
-- [Minor] sim at 390 px — carried over, not re-checked: force labels nearly touch in the free-body diagram.
+- [Minor] sim.js, force diagram at 360/390 px: when F_v is only a few pixels long (start of birch or pine runs) it shows as a dot with a label, sometimes on G's line. Draw it only once it has a shaft and head; the readout keeps the value.
+- [Minor] inquiry.json experiments: "Kirjaa mittaus" sits above a table headed "Simulaation lukemat". Write "Kirjaa lukemat".
+- [Minor] figure ydin, left panel (fig-3-390, theory-1280-1): the F_noste label nearly touches the G arrow. Move it a few units left.
+- [Minor] lesson.md Ydinajatus: "Sitä sanotaan nimellä noste" is stilted. Write "Sitä sanotaan nosteeksi".
 
 ## Checked
-- Only the new theory figure fy4-17/noste and the new intro sentence were reviewed; the rest of the lesson was not re-inspected.
-- Own captures of the built preview (preview/, fi-easy) at 360 and 1280 px: the sentence, the figure and surrounding text.
-- Arrows end on the cube faces; labels (translated where applicable) are legible, without overlap or clipping; no KaTeX errors or horizontal overflow.
-- Other changes since the last report (teacher-approved inquiry texts: check-2 in cm³, boat mass in the transfer task) were not captured or visually reviewed.
+- sim-390, sim-t25-390, sim-t50-1280, lab-1280, contact-1 (opening, sim states, fig-1 to fig-4, fig-25 to fig-27).
+- theory-1280-1/2, example-390-1, open-tarkista-1280-3.
+- Own captures of the existing preview (sim.js identical) at 360, 390 and 1280 px, six instants: birch and aluminium in water, pine in water, aluminium in mercury.
+- Other changed aria-label and solution wording judged from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

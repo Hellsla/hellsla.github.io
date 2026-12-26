@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 069cbf585df4df44
-SCOPE: delta added-exercise from 8949e6264e0fa425 base 80871a5bf658
+CONTENT-HASH: b9c626e272f58cc1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md järkevyys — the temperature rise $\Delta T = 420/(4190 \cdot 70)$ is shown without units — add the units ($\text{J}/(\text{J/(kg K)}\cdot\text{kg})$) or leave as is.
+- [Minor] solutions.md "Tarkempi lasku" (and the same choice feedback in exercises.json) — "Kerroin 4,2 on yli noin $3$" is awkward — "Kerroin 4,2 on suurempi kuin raja $\sqrt{10} \approx 3{,}2$, joten suuruusluokka on $10^{3}\,\text{J}$."
 
 ## Checked
-- Delta: the added exercise fy8-13-L1-09, in the 1280 px open-exercise captures (L1 parts 7-8: task card with answer and solution open, Kysytty to Järkevyys). The dose comparison block renders cleanly.
-- Read the exercise JSON (choices, reasons, feedback) and solutions.md section. All numbers carry LaTeX units, decimal comma, \cdot, one equation per row with aligned equals signs, answer boxed, sanity block set apart. No horizontal overflow or clipping seen. Set numbering and level placement unchanged. Not re-reviewed: the other exercises (unchanged).
+- delta: own 390 px element captures of preview/fy8-13.html (all details open): "Arvio päässä" and "Tarkempi lasku" blocks; no KaTeX errors, page width 390. New numeric mistake feedbacks and the choice feedback read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

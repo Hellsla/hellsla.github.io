@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Energia ei katoa. Kaikki laitteeseen otettu energia ei kuitenkaan muutu siihen muotoon, jota laitteelta halutaan. Hehkulampun tehtävä on valaista, joten sen hyötyenergia on valo. Suurin osa lampun ottamasta sähköenergiasta muuttuu lämpöenergiaksi. Lämpö lämmittää lamppua ja ympäristöä, mutta se ei valaise. Tätä osaa sanotaan häviöiksi. Häviöt eivät ole kadonnutta energiaa. Ne ovat energiaa, joka on muuttunut hyödyttömään muotoon, yleensä lämpöenergiaksi.
+Energia ei katoa. Kaikki laitteeseen otettu energia ei kuitenkaan muutu siihen muotoon, jota laitteelta halutaan. Hehkulampun tehtävä on valaista, joten sen hyötyenergia on valo. Suurin osa lampun ottamasta sähköenergiasta muuttuu lämpöenergiaksi. Lämpö lämmittää lamppua ja ympäristöä, mutta se ei valaise. Tätä osaa sanotaan häviöiksi eli hukkaenergiaksi. Häviöt eivät ole kadonnutta energiaa. Ne ovat energiaa, joka on muuttunut hyödyttömään muotoon, yleensä lämpöenergiaksi.
 
 <svg data-fig="lamp" viewBox="0 0 600 350" role="img" aria-label="Energiavirtakuvio mittakaavassa: hehkulamppu ottaa sähköenergiaa 100 J. Sähkö kulkee vasemmalta lampun kuvaan. Oikealle jatkuu ohut vihreä nuoli, joka on valon energia 5 J. Oikealle jatkuu myös paksu oranssi nuoli, joka on lämmön energia 95 J. Nuolten paksuudet ovat suhteessa energioihin. Valon osuus on siis 5 prosenttia tulevasta energiasta." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-4-lamp.webp" x="1.2" y="0" width="597" height="358.2" preserveAspectRatio="none"/>
@@ -31,7 +31,11 @@ Se on hyötyä, koska lämmittimen hyödyksi on määritelty lämpö. Sama lämp
 ```
 
 ### Hyötysuhde kertoo hyödyn osuuden
-Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta. Hyötysuhde on enintään $100\,\%$, koska energia säilyy. Hyötyä ei voi saada enemmän kuin energiaa otetaan. Todellisissa laitteissa hyötysuhde jää usein alle $100\,\%$. Syy on, että osa otetusta energiasta ei päädy määriteltyyn hyödylliseen käyttötarkoitukseen. Se muuttuu esimerkiksi kitkassa tai johtimissa lämpöenergiaksi, ja lämpö leviää ympäristöön. Jos laitteen hyöty on muuta kuin lämpöä, hyötysuhde vaihtelee paljon. Sähkömoottori pääsee noin $90\,\%$:iin, mutta lamppu ja polttomoottori jäävät selvästi alle $100\,\%$:n. Sähkölämmittimessä hyöty on itse lämpö. Käytännössä kaikki sähköenergia muuttuu huonetta lämmittäväksi lämpöenergiaksi, joten hyötysuhde on lähes $100\,\%$. Ihanteellisen, häviöttömän laitteen hyötysuhde olisi $100\,\%$. Laitteiden hyötysuhteet vaihtelevat paljon:
+Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta. Hyötysuhde on enintään $100\,\%$, koska energia säilyy. Hyötyä ei voi saada enemmän kuin energiaa otetaan. Todellisissa laitteissa hyötysuhde jää usein alle $100\,\%$. Syy on, että osa otetusta energiasta ei päädy määriteltyyn hyödylliseen käyttötarkoitukseen. Se muuttuu esimerkiksi kitkassa tai johtimissa lämpöenergiaksi, ja lämpö leviää ympäristöön. Jos laitteen hyöty on muuta kuin lämpöä, hyötysuhde vaihtelee paljon. Sähkömoottori pääsee noin $90\,\%$:iin, mutta lamppu ja polttomoottori jäävät selvästi alle $100\,\%$:n. Sähkölämmittimessä hyöty on itse lämpö. Käytännössä kaikki sähköenergia muuttuu huonetta lämmittäväksi lämpöenergiaksi, joten hyötysuhde on lähes $100\,\%$. Ihanteellisen, häviöttömän laitteen hyötysuhde olisi $100\,\%$.
+
+Polttomoottori on lämpövoimakone. Lämpövoimakoneen on aina annettava osa energiasta lämpönä ympäristöön. Siksi sen hyötysuhde on selvästi alle $100\,\%$. Lämpöpumpusta sanotaan joskus $300$–$400\,\%$. Se ei ole hyötysuhde vaan lämpökerroin. Pumppu siirtää lämpöä ulkoa. Siksi lämpöä saadaan enemmän kuin sähköä kuluu.
+
+Laitteiden hyötysuhteet vaihtelevat paljon:
 
 | Laite ja sen hyöty | tyypillinen $\eta$ |
 | --- | --- |
@@ -55,7 +59,7 @@ Hyötysuhde $\eta$ (eeta) on hyötyenergian ja laitteeseen otetun energian suhde
 ```kaavat
 hyötysuhde :: \eta = \frac{E_\text{a}}{E_\text{o}} = \frac{P_\text{a}}{P_\text{o}}
 ```
-Tässä $\eta$ on hyötysuhde (suhdeluku, usein prosentteina), $E_\text{a}$ laitteen antama hyötyenergia (J), $E_\text{o}$ laitteeseen otettu energia (J), $P_\text{a}$ hyötyteho (W) ja $P_\text{o}$ laitteeseen otettu teho (W). Suhdeluvun muutat prosenteiksi kertomalla sen luvulla $100\,\%$. Esimerkki: $0{,}30 \cdot 100\,\% = 30\,\%$. Kertominen ei muuta lukua, koska $1\,\% = 0{,}01$ ja siis $100\,\% = 100 \cdot 0{,}01 = 1$.
+Tässä $\eta$ on hyötysuhde (suhdeluku, usein prosentteina), $E_\text{a}$ laitteen antama hyötyenergia (J), $E_\text{o}$ laitteeseen otettu energia eli ottoenergia (J), $P_\text{a}$ hyötyteho eli antoteho (W) ja $P_\text{o}$ laitteeseen otettu teho eli ottoteho (W). Suhdeluvun muutat prosenteiksi kertomalla sen luvulla $100\,\%$. Esimerkki: $0{,}30 \cdot 100\,\% = 30\,\%$. Kertominen ei muuta lukua, koska $1\,\% = 0{,}01$ ja siis $100\,\% = 100 \cdot 0{,}01 = 1$.
 
 Tehojen suhde on sama kuin energioiden suhde. Tasaisella teholla energia on nimittäin teho kerrottuna ajalla (luku *Teho: $P = \Delta E/\Delta t$*). Laite käy ajan $t$. Silloin energiat ovat $E_\text{a} = P_\text{a} \cdot t$ ja $E_\text{o} = P_\text{o} \cdot t$, ja aika supistuu:
 ```latex
@@ -84,7 +88,7 @@ Hyötysuhde on $20\,\text{J} : 50\,\text{J} = 0{,}40$ eli $40\,\%$.
 ### Kahden lampun vertailu
 Lamppu, jonka hyötysuhde on pieni, tarvitsee saman hyödyn saamiseen suuremman tehon. Valotehoon $3\,\text{W}$ hehkulamppu tarvitsee $60\,\text{W}$, mutta ledilamppu vain $10\,\text{W}$. Syy on hyötysuhteissa: ne ovat $5\,\%$ ja $30\,\%$. Kuviossa nuolten paksuudet ovat samassa mittakaavassa. Vihreät valotehon nuolet ovat yhtä paksut. Hehkulampun tuleva nuoli on kuusi kertaa paksumpi.
 
-Tässä yksinkertaisessa mallissa lampun hyödyllinen energia on näkyvän valon säteilyenergia. Käytännössä lampun valaisukykyä kuvaa paremmin valovirta. Valovirta ottaa huomioon, että silmä näkee eri aallonpituudet eri herkästi.
+Tässä yksinkertaisessa mallissa lampun hyödyllinen energia on näkyvän valon säteilyenergia. Sen tehoa sanotaan valotehoksi. Käytännössä lampun valon määrää kuvaa paremmin valovirta. Valovirran yksikkö on lumen (lm). Valovirta ottaa huomioon, että silmä näkee eri aallonpituudet eri herkästi. Siksi kahden lampun valovirta voi olla sama, vaikka niiden näkyvän valon teho on eri suuri.
 
 <svg data-fig="pair" viewBox="0 0 600 450" role="img" aria-label="Kaksi energiavirtakuviota samassa mittakaavassa. Ylhäällä hehkulamppu ottaa tehon 60 W ja antaa valotehoa 3 W. Hyötysuhde on 5 prosenttia, ja 57 W muuttuu lämmöksi. Alhaalla ledilamppu ottaa tehon 10 W ja antaa saman valotehon 3 W. Hyötysuhde on 30 prosenttia, ja 7 W muuttuu lämmöksi. Molemmissa vihreä valoteho-nuoli on yhtä paksu. Ledilampun tuleva nuoli on kuudesosa hehkulampun tulevasta nuolesta." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-4-pair.webp" x="0" y="0" width="600" height="455" preserveAspectRatio="none"/>

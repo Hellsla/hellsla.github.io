@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: b1095deb6cf3ea21
+CONTENT-HASH: d869a549628a1423
 
 ## Blocking
 
 ## Polish
-- lesson.md:222 — the theory never returns to the Miksi question, which only the transfer task (and the optional reflection) answers — add after this paragraph: "Siksi pitempi veto antaa flipperin kuulalle enemmän energiaa ja suuremman nopeuden."
-- inquiry.json:360 — "Etsi virhe" is on the core path although the hour is already full (three predictions, fit task, transfer, drawing) — add "optional": true.
-- inquiry.json:450 — the check-2 answer block continues "Eli $10\,\text{N}$ $x$-akselin..." as a broken sentence with two symbols side by side — "Vastaus: $F_2 = +10\,\text{N}$. Voima osoittaa $x$-akselin positiiviseen suuntaan. ..."
+- lesson.md:222 — the theory never returns to the Miksi question; only the transfer solution (and the optional reflection) answers it — add: "Siksi pitempi veto antaa flipperin kuulalle enemmän energiaa ja suuremman nopeuden."
+- lesson.md:117 — the paragraph after the formula is about 140 words and mixes symbols, sign, stiffness and validity, heavy for selkeä suomi — start new paragraphs at "Jousivakio kertoo, kuinka jäykkä" and at "Vaakasuorassa jousessa".
+- inquiry.json:337 — "aseta viivoitin kuvan päälle" is hard to do on a phone — write "Piirrä tarvittaessa pisteet ruutupaperille ja aseta viivoitin kuvaajan päälle."
+- inquiry.json:360 — "Etsi virhe" is on the core path although the hour is already full (three predictions, graph fit, transfer, drawing task) — add "optional": true.
 
 ## Checked
-- Read the whole full packet (lines 1–892): lesson, inquiry, exit ticket, sim spec.
-- Captures: contact sheet 1, koe 1 and Esimerkit part 3 at 390 px, checks at 1280 px; moved the simulation and opened the drawing task's model in the preview. Exercises not judged.
-- Path from restoring force to $F=-kx$, $k$ from a graph and triangle-area energy is followable; slot goals covered.
-- Predictions precede evidence, and readouts can refute every wrong option (sign, proportionality, fourfold energy).
-- Theory figures come after the predictions; no answer disclosed early.
-- Force diagrams: action–reaction pair distinguished, one recognisable error with naming feedback, one unaided drawing with model figure, diagram before equations.
-- Worked example staged with symbolic solution and area check.
-- Graph-fit task is legible on a phone; its data differ from the theory figure.
-- Simulation arrows keep one scale and match readouts.
+- Full packet read: lesson, inquiry, exit ticket, sim spec.
+- Captures (built from the current preview): contact sheets 1–4 (phone and 1280 px).
+- Simulation moved in Playwright to -0,10, 0,05 and 0,20 m: signs, proportionality and energy match the feedback texts and can refute every wrong option.
+- Path from restoring force to F = -kx, k from a graph and triangle-area energy is followable; slot goals covered.
+- Predictions precede evidence; theory figures come after them.
+- Force diagrams: action–reaction pair distinguished, one recognisable error with naming feedback, one unaided drawing, diagram before equations.
+- Worked example staged, symbolic first, with area check.
+- Figures sit beside their paragraphs and are legible at 390 px.
 - Checks and exit ticket test direction, proportionality, energy and the force pair.
+- Exercises not judged.

@@ -283,7 +283,7 @@ $$ and $E_\text{u} = -3.40\,\text{eV} + 2.5514\,\text{eV} = -0.8486\,\text{eV}$
 **Find:** a) the spectra of the sources and how to tell them apart, b) the wavelength $\lambda$ of the unknown line in nanometres
 **Principle:** An incandescent lamp emits a continuous spectrum, that is, an unbroken band of colour without separate lines, whereas the thin gas of a gas discharge tube emits a line spectrum: separate bright lines on a dark background.
 
-The scale of the spectroscope is almost linear: the deviations of the fitted line from the data points are at most $0.8\,\text{nm}$, which is small compared with the measuring range of $173\,\text{nm}$. The wavelength is therefore a linear function of the reading of the scale, $\lambda = kx + b$.
+The scale of the spectroscope is almost linear: the deviations of the fitted line from the data points are at most $0.8\,\text{nm}$, which is small compared with the measuring range of $172\,\text{nm}$. The wavelength is therefore a linear function of the reading of the scale, $\lambda = kx + b$.
 
 The known lines of mercury calibrate the scale, and the unknown line is read from the fitted line.
 **Reading the graph:** The points $(x, \lambda)$ of the graph are the four lines of mercury: $(8.7\,\text{mm}; 404.7\,\text{nm})$ and $(23.1\,\text{mm}; 577.0\,\text{nm})$ bound the measuring range. The points are approximately on a straight line but not exactly, because reading the scale is inaccurate.

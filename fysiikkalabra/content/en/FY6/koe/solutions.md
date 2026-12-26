@@ -258,7 +258,7 @@ The number of appliances does not decide; their total power does.
 **Formula:** $$\begin{aligned} U - U_R - U_\text{D} &= 0 \\ U_R &= RI \\ R &= \dfrac{U - U_\text{D}}{I} \\ I &= \dfrac{U - U_\text{D}}{R} \end{aligned}$$
 **Conversions:** $15\,\text{mA} = 0.015\,\text{A}$
 **Substitution:** $R = \dfrac{5.0\,\text{V} - 2.0\,\text{V}}{0.015\,\text{A}} = 200\,\Omega$ and $I = \dfrac{3.0\,\text{V}}{220\,\Omega} \approx 0.0136\,\text{A}$
-**Answer:** The series resistor needed is $200\,\Omega$. With the $220\,\Omega$ resistor the current of the LED is about $13.6\,\text{mA}$.
+**Answer:** The series resistor needed is $200\,\Omega$. With the $220\,\Omega$ resistor the current of the LED is about $13.6\,\text{mA}$. The data have two significant figures, so $14\,\text{mA}$ is also accepted.
 **Reasonableness:** A larger resistor gives a smaller current, and $13.6\,\text{mA}$ is still within $10\text{–}20\,\text{mA}$, where the voltage of the LED is $2.0\,\text{V}$. So the assumption of the calculation holds.
 
 ### b)
@@ -278,7 +278,7 @@ The number of appliances does not decide; their total power does.
 **Formula:** $$\begin{aligned} I_1 &= I_\text{D} + I_\text{D} = 2I_\text{D} \\ U - 2U_\text{D} - RI_2 &= 0 \\ I_2 &= \dfrac{U - 2U_\text{D}}{R} \\ P &= UI \\ \text{share} &= \dfrac{2U_\text{D} I_\text{D}}{UI} \end{aligned}$$
 **Conversions:** $13.6\,\text{mA} = 0.0136\,\text{A}$
 **Substitution:** Connection 1: $I_1 = 2 \cdot 0.0136\,\text{A} \approx 0.0273\,\text{A}$ and $P_1 = 5.0\,\text{V} \cdot 0.0273\,\text{A} \approx 0.136\,\text{W}$. The LEDs get $$\begin{aligned} &2 \cdot 2.0\,\text{V} \cdot 0.0136\,\text{A} \\ &\approx 0.055\,\text{W} \end{aligned}$$, that is $40\,\%$. Connection 2: $I_2 = \dfrac{5.0\,\text{V} - 4.0\,\text{V}}{68\,\Omega} \approx 0.0147\,\text{A}$ and $P_2 = 5.0\,\text{V} \cdot 0.0147\,\text{A} \approx 0.074\,\text{W}$. The LEDs get $4.0\,\text{V} \cdot 0.0147\,\text{A} \approx 0.059\,\text{W}$, that is $80\,\%$.
-**Answer:** In connection 1 about $27\,\text{mA}$ is drawn from the source and the source gives about $136\,\text{mW}$, of which $40\,\%$ is transferred to the LEDs. In connection 2 about $14.7\,\text{mA}$ is drawn from the source and the source gives about $74\,\text{mW}$, of which $80\,\%$ is transferred to the LEDs. The rest changes into internal energy of the resistors.
+**Answer:** In connection 1 about $27\,\text{mA}$ is drawn from the source and the source gives about $136\,\text{mW}$, of which $40\,\%$ is transferred to the LEDs. In connection 2 about $14.7\,\text{mA}$ is drawn from the source and the source gives about $74\,\text{mW}$, of which $80\,\%$ is transferred to the LEDs. The rest changes into internal energy of the resistors. To two significant figures the powers are $0.14\,\text{W}$ and $0.074\,\text{W}$.
 **Reasonableness:** The share is the same as the share of the voltage of the LEDs in the voltage of the source: $2.0\,\text{V} : 5.0\,\text{V} = 0.40$ and $4.0\,\text{V} : 5.0\,\text{V} = 0.80$, because the same current flows through an LED and its resistor.
 
 ### d)
@@ -582,7 +582,7 @@ Coulomb's law can be used for these spheres when the distance is many times the 
 **Formula:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{s} &= 16\,R_1 \\ R &= R_\text{s} + R_\text{k} \\ P_\text{h} &= RI^2 \end{aligned}$$
 **Conversions:** $5.0\,\text{kW} = 5000\,\text{W}$; $R_\text{s} = 16 \cdot 0.50\,\text{m}\Omega = 8.0\,\text{m}\Omega$, so $R_\text{s} + R_\text{k} = 12\,\text{m}\Omega = 0.012\,\Omega$
 **Substitution:** $I = \dfrac{5000\,\text{W}}{51.2\,\text{V}} \approx 97.7\,\text{A}$ and $P_\text{h} = 0.012\,\Omega \cdot (97.7\,\text{A})^2 \approx 114\,\text{W}$
-**Answer:** The current of the battery pack is about $98\,\text{A}$, and about $110\,\text{W}$ changes into internal energy: about $76\,\text{W}$ in the battery pack and $38\,\text{W}$ in the cable. That is about $2\,\%$ of the power transferred.
+**Answer:** The current of the battery pack is about $98\,\text{A}$, and energy is converted into internal energy at a power of about $110\,\text{W}$: about $76\,\text{W}$ in the battery pack and $38\,\text{W}$ in the cable. That is about $2\,\%$ of the power transferred.
 **Reasonableness:** In the resistances the voltage decreases by $0.012\,\Omega \cdot 98\,\text{A} \approx 1.2\,\text{V}$, so the voltage that reaches the inverter is slightly smaller than the nominal voltage and the real current is a few per cent greater, about $100\,\text{A}$. The current is below the rated current of the fuse, $125\,\text{A}$.
 
 ### d)
@@ -594,9 +594,9 @@ Coulomb's law can be used for these spheres when the distance is many times the 
 **Substitution:** $I_\text{k} = \dfrac{51.2\,\text{V}}{0.0080\,\Omega} = 6400\,\text{A}$
 **Answer:** The short-circuit current can be about $6.4\,\text{kA}$ (about $6\,\text{kA}$ is also accepted as an estimate), about $50$ times the rated current of the fuse.
 
-Hundreds of kilowatts change into internal energy, mostly in the internal resistance of the cells.
+Energy is converted into internal energy at a power of hundreds of kilowatts, mostly in the internal resistance of the cells.
 
-With a current of kiloamperes, kilowatts change into internal energy also in the small resistance of the spanner and the joints, so the spanner and the terminals heat up to glowing in an instant: an arc is formed, molten metal splashes, and the danger of burns and fire is great.
+With a current of kiloamperes, energy is converted into internal energy at a power of kilowatts also in the small resistance of the spanner and the joints, so the spanner and the terminals heat up to glowing in an instant: an arc is formed, molten metal splashes, and the danger of burns and fire is great.
 
 That is why the fuse is installed right next to the terminal of the battery pack and insulated tools are used near the battery pack.
 

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 260d639e895a70df
+CONTENT-HASH: 333d0a28918faef7
 
 ## Blocking
 None.
@@ -8,10 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta review: the changed Principle of fy3-6-L2-01 and L2-02, read with their tasks and solutions, and the exercises.json diff since the last report (L3-03 word order, L3-04 tolerance 0.04 to 0.02). The rest was not re-read.
-- L2-01: no heat to the mug or the air is the task's assumption, and conservation of energy then gives heat out = heat in. Recomputed 77.6 °C, answer 78 °C.
-- L2-02: all the heater's energy goes to the object, as the task says, so Pt = cmΔT. Recomputed 900 J/(kg·K).
-- L3-04 c: 200 W − 4190 · 0.50 · 6.8 / 120 W = 81.3 W; the 2 % tolerance accepts 81 and 81.3.
-- L3-03: the new word order changes no physics; "in which summer solar heat is stored" still describes the store.
-- All 22 stored numeric answers agree with the answers.py output within tolerance.
+- Delta review: the changed lines of L1-10, L2-05, L2-06 and L3-04, read with their tasks. The rest was not re-read.
+- L2-05: 14.5 K / 300 s = 0.04833 K/s; 100 / (0.50 · 0.04833) = 4138 J/(kg·K), answer 4100.
+- L2-06: rises 18.1 K and 9.0 K agree with the table; the slower one is water.
+- L3-04: the new wording (rise slows down, beginning of the measurement) fits a task that has only a table; a) 4286 J/(kg·K), c) 81.3 W recomputed.
+- L1-10: 17 564 kJ = 1.8 · 10⁷ J; the limit √10 ≈ 3.2 agrees with the "about 3" rule of the FY1 chapter named.
 - Hash the same at the start and the end.

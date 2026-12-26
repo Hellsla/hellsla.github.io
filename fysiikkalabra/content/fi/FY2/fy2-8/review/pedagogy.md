@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c03380ef39a6064c
+CONTENT-HASH: 3ab4b7354b325cd1
 
 ## Blocking
 (none)
 
 ## Polish
-- templates/inquiry.js (shared) — only a repeat of the previous level is refused, so four rows can still lack 0 ppm (420, 280, 420, 560); koe-1 asks for every level, so a later engine option could count distinct values.
+- content/fi/FY2/fy2-8/inquiry.json (prior, kertaus) — "luku *Polttoaineet ja lämpöarvo*" lacks the end of the chapter title; en and fi-easy have it — "luku *Polttoaineet ja lämpöarvo $E = Hm$*" (also lesson.md "Polttoaineet yhdistävät").
+- content/fi/FY2/fy2-8/inquiry.json (ennuste-2 pending) — "kun olet tutkinut taulukon vaiheessa Tutki" but the table sits in the closed box "Lisää tutkittavaa" (capture #20) — "kun olet tutkinut taulukon (Tutki, Lisää tutkittavaa) ja lukenut Teorian."
 
 ## Checked
-- Delta (B 936), re-read now (fi): the whole perustele task, the whole tarkistus-1 task and the lesson section with the coal and gas paragraph. Wording is correct and consistent; no new blocking finding.
-- Carried over from the earlier full review, not redone now:
-  - koe-1 intro asks for all four levels (none, pre-industrial, early-2020s, double CO2).
-  - koe-1 question and prediction 1 feedback both open at 4 measurements; no text speaks of three measurements.
-  - Path: hook, two committed predictions, koe-1 and emissions table as evidence, theory, staged example, justification task; slot goals met within FY2 scope.
-  - koe-1 can refute prediction 1 (the 0 ppm level); prediction 2 is answered by the table.
-  - New CO2 graph since the last pass: beside its paragraph, source named, description states the axis starting at 260 ppm.
-  - Option feedback repairs distinct misconceptions; checks and exit ticket test the core idea; optional items keep it to one lesson.
-  - No page captures exist (packet: none yet); judged from source. Figures' legibility and the simulation at 390/1280 px were not re-viewed.
+- Path: hook, predictions, source values and picture, theory, example, transfer, checks; the opening question is answered and slot goals (land use, transport, emissions) are covered.
+- Experiment intro now says the temperatures are given values; the picture, not the numbers, is the evidence for the mechanism.
+- Molecule-count caveat added to Model assumptions; consistent with "less than half a per mille".
+- Alkutila now restarts the temperature (+15, warming to +16); koe feedback explains the settled value.
+- Neither prediction is revealed before commitment; theory reads on its own.
+- Seven-stage example, one step per stage; transfer and check solutions are followable.
+- Captures: figures legible, sim controls and readout usable at 390 px.

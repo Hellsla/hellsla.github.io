@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 38345b0bf2e8caa2
+CONTENT-HASH: 534b428f1e892616
 
 ## Blocking
-None.
 
 ## Polish
-- content/en/FY8/fy8-5/exercises/solutions.md:416 — "there are $3$ $2\text{p}$ orbitals" puts two numbers side by side — "the task says there are three $2\text{p}$ orbitals" (carried over).
+- solutions.md (series-limit task, Reasonableness): "The limit $364.70\,\text{nm}$ is rounded down, like the greatest wavelength of a photon that removes an electron from the shell $n = 2$" brings in a value from another task. Write "$\lambda = 364.70\,\text{nm}$, given as $364\,\text{nm}$, rounded down as for the wavelength that just removes an electron from the shell $n = 2$".
+- solutions.md: "there are $3$ $2\text{p}$ orbitals" puts two numbers side by side. Write "there are three $2\text{p}$ orbitals" (carried over).
 
 ## Checked
-- Delta: fy8-5-L2-08 "exact": true suits an electron count (10).
-- fy8-5-L1-07 solution now rejects "noise in the measuring device", which matches the wording of that distractor in the task; the reason (every dot is an equally valid result) repairs the misconception.
-- Hash identical at start and end.
+- Delta: the added "a photon of $365\,\text{nm}$ would no longer have enough energy" explains the downward rounding clearly.
+- Delta: string wavelengths $1.6$, $0.80$, $0.53\,\text{m}$ are consistent through parts a to c.

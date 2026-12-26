@@ -188,7 +188,7 @@ Three mistakes keep appearing in calculations with the equation of state:
 - The amount of substance $n$ tells the amount of gas in moles: $n = N/{N_\text{A}} = m/M$.
 - The pressure is proportional to the expression $NT/V$: the pressure doubles when the number of particles or the temperature in kelvins doubles, or when the volume is halved.
 - When the amount of gas stays the same, $p_1V_1/T_1 = p_2V_2/T_2$, and from it you get the separate gas laws.
-- At the same pressure, temperature and volume there is always the same number of moles of gas, whatever the type of gas; weighing gives the same $m/M$ for all gases.
+- In the ideal gas model, at the same pressure, temperature and volume there is the same number of moles of gas, whatever the type of gas; weighing gives the same $m/M$ for all gases.
 - The ideal gas model works well in ordinary conditions and fails at high pressures and low temperatures.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: a hot-air balloon floats above a lake. A burning flame above the basket heats the air inside the balloon." style="max-width:100%;font-size:24px">

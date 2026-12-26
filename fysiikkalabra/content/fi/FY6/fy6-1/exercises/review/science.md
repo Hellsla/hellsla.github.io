@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8a0e5eb922a0bb55
+CONTENT-HASH: 078d1e12bf65e2b9
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY6/fy6-1/exercises/solutions.md:39 — "Jokainen coulombi tuo moottorille 12 J" still words it as the coulomb carrying the energy (the lesson brief does the same, no error) — for one wording: "Jokaista coulombia kohti moottorille siirtyy 12 J".
-- content/fi/FY6/fy6-1/exercises/solutions.md:203, L3-05 b) — the shown 1.92 · 10⁻⁵ m/s gives 5.208 · 10⁴ s, the line prints 5.2065 · 10⁴ s from the unrounded speed (carried) — write 1.9207 · 10⁻⁵ m/s in the fraction.
+- solutions.md:203–204, L3-05 b) — the chain ends in 14,5 h and the answer says 14 h, which looks like a rounding error (unrounded 14,46 h) — write ≈ 14,46 h (carried over).
+- solutions.md:174, L2-06 b) — "Lampun läpi ei kulje virtaa", while the principle on line 171 says "lähes koko virta" takes the wire — write "käytännössä ei kulje virtaa".
 
 ## Checked
-- Judged: the diff since the last PASS, in the context of its tasks; unchanged solutions were not read again.
-- The three reworded principles (12 V · 150 C, 3.7 V · 3000 mAh, 9 V against AA battery) say energy transferred per coulomb, as the definition U = E/Q and the lesson do; a coulomb is no longer said to transfer energy itself.
-- Recomputed: 1800 J, 39.96 kJ, energy ratio 1.2; the wording fits the unchanged calculations.
-- exercises.json: the teacher-approved minute hint now names only the current, the quantity the task gives.
-- Content hash the same at the start and the end.
+- Delta review: judged the two changed Periaate sentences (L1-04, L3-02) with their task texts and whole solutions; the rest of the set was not reviewed again.
+- L1-04: energy "siirtyy jokaista coulombia kohti" matches U = E/Q and the lesson's definition of voltage; the step to E = UQ still follows.
+- L3-02: 1,5 J/C for the AA battery against 9,0 J/C, so the new reason is true and explains why five times the charge is not enough.
+- Recomputed with my own formulas: L1-04 1800 J, L3-02 1,2, L3-01 8,0 h, L3-05 0,0192 mm/s and 14,46 h; the keys agree.
+- Searched the set for other per-coulomb sentences: they agree with the new wording.
+- Hash the same at the start and at the end.

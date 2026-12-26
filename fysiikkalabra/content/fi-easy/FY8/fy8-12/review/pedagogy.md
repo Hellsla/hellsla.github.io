@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 13cb975a164ec2c9
+CONTENT-HASH: 6435ebb517df6d2d
+
+Round: 2
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY8/fy8-12/lesson.md:189 — "kapeaa säteilykeilaa, jossa sironneita fotoneita ..." uses two words not yet explained — "kapeaa sädettä. Siinä mittariin ei juuri osu sironneita eli suuntaa muuttaneita fotoneita."
 
 ## Checked
-- Judged as the change since the last figure review (git diff of lesson.md and inquiry.json): the new three-interaction figure with its sentence, the GM-tube labels and the hero description.
-- The new figure is shared with the Finnish version and was viewed there at 390 px: legible, particles labelled.
-- Its description is in short plain sentences and matches the table above it.
-- The hero description no longer tells which shield stops which radiation before the prediction.
-- Unchanged text was not reread.
+- batch delta review: the round 1 blocking sentence is fixed ("Mallissa käy toisin."); feedback wording and the narrow-beam and photon sentences are clear and consistent.

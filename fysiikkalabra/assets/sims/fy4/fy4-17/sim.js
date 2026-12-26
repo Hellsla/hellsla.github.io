@@ -15,8 +15,8 @@ new p5((p) => {
   const g = 9.81, H = 0.32, TEND = 8, DT = 0.001, ZETA = 0.7;
   const RED = [201, 42, 42], BLUE = [25, 113, 194], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128];
   const WOOD = [217, 178, 106], GRAINC = [169, 122, 53], ICEC = [165, 216, 255], ALU = [196, 204, 212], STEEL = [108, 117, 125];
-  const HN = { tank: 420, dia: 300 };                                   // panel heights when stacked on a phone (canvas 600 wide)
-  let laid = false, narrow = false, W = 406, TK = null, D = null;
+  const HN = { tank: 420, dia: 520 };                                   // panel heights when stacked on a phone (canvas 600 wide)
+  let laid = false, narrow = false, W = 406, TK = null, D = null, fit = (f) => f;
   let btn, lSyv, selAine, selNeste, selV, selTila, selSyv, selSpeed, readout, labels = [], OY = 0, U = 1;
   let t = 0, y = 0, v = 0, running = false, done = false, settled = false, FvDrag = 0, Nfl = 0, aDown = 0;
 
@@ -32,7 +32,7 @@ new p5((p) => {
   function update(P) {                                                   // forces at the current position, at rest or moving
     const { L, A, m } = geom(P), b = buoy(P, y), G = m * g;
     const c = 2 * ZETA * Math.sqrt(m * P.neste * A * g);
-    FvDrag = P.tila === 'pito' ? 0 : c * v;                                // positive: down-moving cube, the resistance points up
+    FvDrag = P.tila === 'pito' || b.hs <= 0 ? 0 : c * v;                  // positive: down-moving cube, the resistance points up; none above the liquid
     Nfl = (y >= H - 1e-9 && G - b.Fn > 0) ? G - b.Fn : 0;
     aDown = P.tila === 'pito' || Nfl > 0 ? 0 : (G - b.Fn - FvDrag) / m;
   }
@@ -104,7 +104,7 @@ new p5((p) => {
     const bt = running ? __('tauko') : (t > 0 && !done ? __('jatka') : __('kaynnista')); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     const state = held ? 'tl_pito' : Nfl > 0 ? 'tl_pohjalla' : !settled && t > 0 ? (v > 0 ? 'tl_uppoaa' : 'tl_nousee') : settled && t > 0 ? (frac < 99.9 ? 'tl_kelluu' : 'tl_pohjalla') : 'tl_lepaa';
     readout.html(__('lukemat', { rk: tx(P.aine, 0), rn: tx(P.neste, 0), V: tx(P.V, 2), G: tx(G, 2), Fn: tx(b.Fn, 2), Vs: tx(b.Vs * 1000, 3), fr: tx(frac, 1),
-                                 sF: tx(sumUp, 2), N: tx(Nfl, 2), Fp: held ? tx(Fp, 2) : '\\ldots', st: __(state) }));
+                                 Fv: tx(Math.abs(FvDrag), 2), sF: tx(sumUp, 2), N: tx(Nfl, 2), Fp: tx(held ? Fp : 0, 2), st: __(state) }));
     window.simState = { aine: P.aine, neste: P.neste, V: P.V, tila: P.tila, syvyys: P.syvyys, t, y: y * 100, v, a: -aDown, G, Fn: b.Fn, Vs: b.Vs * 1000, frac,
                         N: Nfl, Fp, Fv: FvDrag, sumF: sumUp, running, done, settled,
                         FnS: settled ? b.Fn : null, VsS: settled ? b.Vs * 1000 : null, fracS: settled ? frac : null, NS: settled ? Nfl : null,
@@ -124,8 +124,8 @@ new p5((p) => {
   function setLayout(nw) {
     if (nw === narrow && laid) return;
     laid = true; narrow = nw;
-    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 150, w: 90, h: 46, len: 100 }; p.resizeCanvas(600, HN.tank + HN.dia); }
-    else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 190, w: 76, h: 44, len: 130 }; p.resizeCanvas(600, 400); }
+    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 265, w: 104, h: 46, len: 195, room: 200 }; p.resizeCanvas(600, HN.tank + HN.dia); }
+    else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 207, w: 76, h: 44, len: 150, room: 155 }; p.resizeCanvas(600, 400); }
   }
 
   // --- the situation picture: the tank on a lab bench, the liquid, the cube (a rod holds it when held), the level line.
@@ -207,6 +207,22 @@ new p5((p) => {
     lab(name, x + 8 * U, y0 + len * 0.5 + fh * 0.36, 'l', fh, BLUE);
   }
 
+  // Which drawn length each arrow gets (canvas units). The scale is chosen once for the material, liquid and volume, from the weight g1 and
+  // the largest buoyant force top, so a growing force never gets a shorter arrow. Everything fits: true lengths. top over half of D.room
+  // (mercury): forces up to half of D.room keep their true length (so a light cube's arrows stay visible), longer ones are squeezed into the
+  // other half, and in equilibrium the third force is the difference of the drawn two. Otherwise only the weight does not fit: the buoyant force (fn) keeps its true length, the weight is D.room long and in
+  // equilibrium the third force is what is left, so the arrows still add up. A shortened arrow gets a break mark.
+  function fitArrows(g1, fn, top, equilibrium) {
+    const room = D.room, M = Math.max(g1, top);
+    if (M <= room) return (x) => Math.min(x, room);
+    const a = room / 2;
+    if (top > a) {
+      const f = (x) => x <= a ? x : Math.min(a + (room - a) * (x - a) / (M - a), room), near = (x, y) => Math.abs(x - y) <= y * 1e-3 + 1e-6;
+      return (x) => !equilibrium || near(x, g1) || near(x, fn) ? f(x) : Math.abs(f(fn) - f(g1));
+    }
+    return (x) => x >= g1 * 0.999 ? room : x <= fn * 1.001 ? x : equilibrium ? room - fn : Math.min(fn + (room - fn) * (x - fn) / (g1 - fn), room);
+  }
+
   // --- the force diagram: the cube as a plain rectangle, every force to one scale ---
   function diagram(P, G, b, Fp, fh, held) {
     const PH = narrow ? HN.dia : 400;
@@ -214,30 +230,39 @@ new p5((p) => {
     if (narrow) { p.rect(0, 0, 600, PH); p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0); }
     else { p.rect(406, 0, 194, 400); p.stroke(220); p.strokeWeight(1); p.line(406, 0, 406, 400); }
     lab(__('voimakuvio'), narrow ? 10 : 414, fh + 4, 'l', fh, INKC);
-    const S = D.len / Math.max(G, P.neste * P.V * 1e-3 * g);                // one scale: the longest possible arrow is D.len
+    const S = D.len / (2700 * P.V * 1e-3 * g);                              // one scale for each volume, the same for every material and liquid (aluminium's weight is D.len long)
+    fit = fitArrows(G * S, b.Fn * S, P.neste * P.V * 1e-3 * g * S, held || settled);
     p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h);
     const top = D.y - D.h / 2, bot = D.y + D.h / 2;
     arrow(D.x, D.y, G * S, 1, '$\\overline{G}$', fh, 'r', false, PH);
     arrow(D.x - 20, bot, b.Fn * S, -1, __('F_noste'), fh, 'l', true, PH);
-    if (Nfl > 0) arrow(D.x + 22, bot, Nfl * S, -1, '$\\overline{N}$', fh, 'r', true, PH);
+    if (Nfl > 0) arrow(D.x + (narrow ? 48 : 30), bot, Nfl * S, -1, '$\\overline{N}$', fh, 'r', true, PH);
     if (held && Math.abs(Fp) * S >= 1) {                                    // the rod: pulls up from the top face or pushes down onto it
       if (Fp > 0) arrow(D.x + 16, top, Fp * S, -1, __('F_sauva'), fh, 'r', false, PH);
       else arrow(D.x + 16, top, -Fp * S, 1, __('F_sauva'), fh, 'r', true, PH);
     }
     if (!held && Math.abs(FvDrag) * S >= 1) {                               // the liquid's resistance, against the velocity
-      if (FvDrag > 0) arrow(D.x + 22, bot, FvDrag * S, -1, __('F_vastus'), fh, 'r', true, PH);
+      if (FvDrag > 0) arrow(D.x + (narrow ? 48 : 30), bot, FvDrag * S, -1, __('F_vastus'), fh, 'r', true, PH);
       else arrow(D.x + 22, top, -FvDrag * S, 1, __('F_vastus'), fh, 'r', true, PH);
     }
   }
   function arrow(x, y0, len, dir, name, fh, side, push, PH) {              // dir 1 = down, −1 = up; push: the arrow ends at y0, coming from outside
     if (len < 1) return;
+    const full = fit(len), broken = full < len - 0.5; len = full;
     const room = push ? (dir < 0 ? PH - 8 - y0 : y0 - 28) : (dir > 0 ? PH - 8 - y0 : y0 - 28), L = Math.min(len, room);
     const ya = push ? y0 - dir * L : y0, y2 = push ? y0 : y0 + dir * L;    // tail and tip
     const Hd = Math.min(11 * U, L * 0.7);
     p.stroke(...RED); p.strokeWeight(3.5 * U); p.line(x, ya, x, y2 - dir * Hd * 0.8);
     p.noStroke(); p.fill(...RED); p.triangle(x, y2, x - Hd * 0.42, y2 - dir * Hd, x + Hd * 0.42, y2 - dir * Hd);
+    if (broken) {                                                           // two slanted lines across the middle of the shaft: not drawn to scale
+      const ym = (ya + y2 - dir * Hd) / 2, w = 7 * U, gap = 3.5 * U;
+      p.stroke(255); p.strokeWeight(5 * U); p.line(x - w, ym + 3 * U, x + w, ym - 3 * U);
+      p.stroke(...RED); p.strokeWeight(2 * U); for (const o of [-gap, gap]) p.line(x - w, ym + o + 3 * U, x + w, ym + o - 3 * U);
+    }
     const end = push ? ya : y2, below = push ? dir < 0 : dir > 0;           // the label at the free end, away from the body
-    const lx = side === 'r' ? x + 10 * U : x - 10 * U, ly = below ? end + fh * 0.9 : end - fh * 0.2;
+    const bot = D.y + D.h / 2, inEdge = !push && dir > 0 && end + 0.15 * fh < bot + 2 && end + 1.15 * fh > bot - 2;   // a short G: its label would sit on the box's lower edge, so it goes beside the arrow, inside the box
+    const lx = side === 'r' ? x + 10 * U : x - 10 * U, raw = inEdge ? D.y + fh * 0.25 : below ? end + fh * 0.9 : end - fh * 0.2;
+    const ly = push && dir > 0 ? Math.min(raw, D.y - D.h / 2 - fh * 0.4) : raw;   // a short push from above: its label stays clear of the box's upper edge
     lab(name, lx, ly, side === 'r' ? 'l' : 'r', fh, RED);
   }
 

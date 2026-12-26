@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cf88ba640658a029
+CONTENT-HASH: 957b90b0be8cb9b9
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only: "find first R_p, and from it the load resistance" is clearer; R_tot consistent.
+- Delta: SI-unit wording, voltage wording, current-law labels and the new circuit description are clear and give no answer away.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

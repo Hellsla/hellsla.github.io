@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ef1d56bf6a8e04fb
+CONTENT-HASH: ea61980127c27abf
 
 ## Blocking
 - none
@@ -8,5 +8,5 @@ CONTENT-HASH: ef1d56bf6a8e04fb
 - none
 
 ## Checked
-- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
-- Hints are short, plain Finnish.
+- Delta: keskitehon periaate ei enää vaadi tasaista muuntumista, ja perustelu on selkeä.
+- Hevosvoimatehtävän vastaus on seurattavissa ilman poistettua toleranssilausetta.

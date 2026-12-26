@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2a5f31b6da40a5aa
+CONTENT-HASH: 3630c8b4c405c6b3
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] same task, correct-answer feedback at 390 px (not changed by this diff) — the stacked fractions of eta_B and eta_A touch across the two lines — separate them with a display block or use a colon form.
+- [Minor] exercises/solutions.md:283 — "on MAFY-taulukosta (...); tehtävässä käytetään tätä MAFY-arvoa" now says the same thing twice — delete the clause after the semicolon.
 
 ## Checked
-- 390 px: the motor-efficiency task with all four lengthened options, before and after commit, with two feedbacks and the correct answer shown; options wrap cleanly, no overflow.
-- contact-1 (page layout).
+- Own 390 px element captures of the built preview page, every solution open, no KaTeX errors, width 390: tasks 4-1, 4-7, 4-9, 4-14, 4-18, 4-22 (changed wording and rounding reasons).
+- The new mistake feedbacks in exercises.json are hidden until that value is typed; language judged from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

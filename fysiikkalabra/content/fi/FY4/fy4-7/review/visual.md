@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7090506054a65c4c
+CONTENT-HASH: 669e068422fb8e9c
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] sim canvas (sim-390) — the ground line still strikes through the h-axis tick "0" — lift the label.
 
 ## Checked
-- Delta: opening-question feedback, 60 km/h transfer task (hints, solution, mistake feedback).
-- contact-1.png; own 390 px captures of the opening feedback, the whole transfer card and the split mistake feedback: the unit and period show in full, nothing clipped, no overflow or KaTeX errors.
+- Delta: the changed Pohdinta hook in inquiry.json (diff; stage-herata-390): wraps cleanly, speeds in LaTeX with decimal comma, fluent Finnish, consistent with the question and the opening figure.
+- Also opened: top-1280, intro-1280, contact-1, sim-390.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

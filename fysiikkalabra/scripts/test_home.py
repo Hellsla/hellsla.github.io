@@ -363,7 +363,7 @@ for lang in i18n.languages():
     # Simulaatiogalleria (work queue 17f PR 2): every tile opens a built chapter page at its Tutki stage, where the simulation is
     sp = (out / "simulaatiot.html").read_text() if (out / "simulaatiot.html").is_file() else ""
     expect(f"{lang}: simulaatiot.html exists", bool(sp))
-    tl = re.findall(r'<li class="live ch-card"[^>]*>.*?href="([^"]+)"', sp, re.S)
+    tl = re.findall(r'<li class="live ch-card[^"]*"[^>]*>.*?href="([^"]+)"', sp, re.S)   # the gallery's tiles carry the filter class "bank-item" (111.5)
     bad = [h for h in tl if not (out / h.split("#")[0]).is_file() or not h.endswith("#tutki") or 'id="sim-root"' not in (out / h.split("#")[0]).read_text()]
     expect(f"{lang} simulaatiot.html: every tile opens a built chapter with a simulation at its Tutki stage", tl and not bad, bad[:5])
     for pg_ in ("kasitteet.html", "nain-opiskelet.html"):

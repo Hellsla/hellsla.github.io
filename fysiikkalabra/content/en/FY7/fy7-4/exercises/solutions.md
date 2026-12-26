@@ -123,7 +123,7 @@ The force $F = I l B$ is horizontal and along the rails. The weight and the norm
 **Conversions:** $l = 8.0\,\text{cm} = 8.0 \cdot 0.01\,\text{m} = 0.080\,\text{m}$ and $m = 20\,\text{g} = 20 \cdot 0.001\,\text{kg} = 0.020\,\text{kg}$
 **Substitution:** $a = \dfrac{15\,\text{A} \cdot 0.080\,\text{m} \cdot 0.30\,\text{T}}{0.020\,\text{kg}} = \dfrac{0.36\,\text{N}}{0.020\,\text{kg}} = 18\,\text{m/s}^2$
 **Answer:** $18\,\text{m/s}^2$, two significant figures like the data.
-**Reasonableness:** The acceleration is almost twice the acceleration of free fall, which is plausible for a light rod acted on by a force equal to the weight of a $36\,\text{g}$ object. In reality friction would reduce the acceleration.
+**Reasonableness:** The acceleration is almost twice the acceleration of free fall, which is plausible for a light rod acted on by a force equal to the weight of a $37\,\text{g}$ object. In reality friction would reduce the acceleration.
 
 ## fy7-4-L2-05
 **Given:** the measurements of the table $(l;\ \Delta m)$: $(2.0\,\text{cm};\ 0.35\,\text{g})$, $(3.0\,\text{cm};\ 0.51\,\text{g})$, $(4.0\,\text{cm};\ 0.71\,\text{g})$, $(5.0\,\text{cm};\ 0.86\,\text{g})$ and $(6.0\,\text{cm};\ 1.04\,\text{g})$; current $I = 2.0\,\text{A}$, $g = 9.81\,\text{m/s}^2$

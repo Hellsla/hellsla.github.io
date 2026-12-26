@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 879afb1d768f2cb4
+CONTENT-HASH: d9ff7543d1d31fe6
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json howto — "the force F" inside the quoted control name is a plain F (the control itself shows the vector) — set $\overline{F}$.
-- [Minor] fig-17-390 (Example 3 option) — the $\overline{N}$ label crosses the box outline — move it a few units left.
+- [Minor] sim.js — the run now ends by itself at $v = 12{,}0\,\text{m/s}$ without saying why (the button returns to "Start") — mention it in How to use.
+- [Minor] fig-17/18-390 (Example 3 options) — the $\overline{N}$ label crosses the box outline — move it a few units left.
 
 ## Checked
-- Packet diff is empty; captures retaken: contact-1, contact-2, intro-1280, fig-17-390.
-- Build-it-yourself diagram driven at 390 px: all forces on, Check pressed; labels and verdicts legible, no page errors, no horizontal overflow.
+- batch delta review: sim-390, sim-t25/50/100-390, sim-1280; fig-1, 6–9, 12–14, 16–20-390; fig-row-1280; theory-1280-1/2; stage-selita-390-1–3; stage-tarkista-390-1/2.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

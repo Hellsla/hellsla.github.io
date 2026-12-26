@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: dca935b6432cce5d
+CONTENT-HASH: 81c9f6bf3214e8d6
 
 ## Blocking
-None.
 
 ## Polish
-- lessons/FY5/fy5-6/figures.py:275 (voima-massat, L2-07) — the text alternative gives no directions — add "Kummassakin voima ja kiihtyvyys osoittavat kohti Maan keskipistettä."
-- exercises/solutions.md (L1-10) — the figure labels the acceleration aₙ, the solution writes a — use a_n in the solution.
+- lessons/FY5/fy5-6/figures.py:275 (voima-massat, L2-07) — the text alternative gives no directions — add "Kummassakin voima ja kiihtyvyys osoittavat kohti Maan keskipistettä." (carried over, not part of this diff)
+- content/fi/FY5/fy5-6/exercises/solutions.md (L1-10) — the solution writes a for the normal acceleration, the lesson a_n — use a_n (carried over).
 
 ## Checked
-- The earlier Blocking item (L3-02) is fixed: Periaate now says before the figure that drag is very small compared with gravity, is left out of the diagram and lowers the orbit over weeks. This agrees with the task and with the diagram's single force.
-- All numeric answers recomputed in one script with my own formulas: all agree with the keys, answers.py and the solutions.
-- L1-09: 7,66 h; the wrong options 0,0036 h, 0,24 h and 460 h follow from the errors their feedback names. L1-12: 1,98 · 10²⁰ N.
-- L2-05 mean 1,898 · 10²⁷ kg; L2-06 only row B deviates (7,254 km/s); L3-04 1,588 · 10³⁰ kg without planet d, T_d = 15,7 d.
-- L2-09: T²/a³ 0,0398–0,0399 for the five planets; Neptune about 2,5 % off, as the solution says.
-- Force diagrams (code of all; voima-maa-asema and voima-massat rendered without typeset labels): only the gravitational force, from the body towards the named central body; v tangential, aₙ towards the centre; no centrifugal force.
-- voima-massat: arrows 1 : 4 (3874 N, 15 496 N), equal accelerations.
-- Task figure radat: gives the four distances L1-10 and L2-08 need, also in its text alternative.
-- Scope: Kepler's third law is stated in the task that uses it (L2-09).
+- Judged the diff only: the value of γM in four solutions, the L2-09 comparison and the L1-12 order of magnitude.
+- γM = 6,674 · 10⁻¹¹ · 5,97 · 10²⁴ = 3,984378 · 10¹⁴ m³/s², so 3,98438 · 10¹⁴ is right and is the lesson's own value.
+- Results recomputed with it: h = 9567 km; F = 649,9 N; row B 7254 m/s; F₁ = 3874 N, F₂ = 15 496 N, v = 7454 m/s. All agree with the solutions.
+- L2-06: rows A, C and D give 7,67, 3,96 and 3,07 km/s, as the solution says.
+- L2-09: T²/a³ varies by 0,19 % from Mercury to Mars and by 0,35 % with Jupiter, so "noin 0,2 %" and "alle 0,4 %" are right; the old sentence wrongly included Jupiter in the 0,2 %.
+- L1-12: F = 1,98 · 10²⁰ N; 1,98 is under √10 ≈ 3,16, so 10²⁰ N.
+- No answer, unit or tolerance changed.
 - Hash the same at the start and the end.

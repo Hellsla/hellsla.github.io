@@ -112,7 +112,7 @@ Rajanopeudella ilmanvastus on yhtä suuri kuin paino. Raskaamman hyppääjän pa
 Tästä saadaan vastaus alun kysymykseen. Paino vetää hyppääjää alas koko ajan, mutta nopeuden kasvaessa ilmanvastus kasvaa, kunnes se kumoaa painon. Sen jälkeen nopeus ei enää muutu. Ilman ilmanvastusta kaikki kappaleet putoaisivat samalla kiihtyvyydellä $g$. Ilmassa kevyt ja laaja kappale, kuten paperiarkki tai sulka, saavuttaa pienen rajanopeuden hyvin pian ja putoaa siksi hitaasti.
 
 ```pysahdy
-Miksi paperiarkki putoaa ilmassa hitaammin kuin saman painoinen, kokoon rutistettu paperipallo?
+Miksi paperiarkki putoaa ilmassa hitaammin kuin samanpainoinen, kokoon rutistettu paperipallo?
 ---
 Laaja arkki saa samalla nopeudella suuremman ilmanvastuksen, joten ilmanvastus kasvaa painon suuruiseksi jo pienellä nopeudella. Arkin rajanopeus on siksi pienempi.
 ```
@@ -127,7 +127,7 @@ missä $\overline{G}$ on kappaleen paino ($\text{N}$), $\overline{F}_\text{v}$ i
 ### Putoava ja nouseva kappale
 Kuten aina, ensin valitaan kappale, piirretään sen voimakuvio ja valitaan positiivinen suunta, ja vasta sitten kirjoitetaan yhtälö. Putoavan kappaleen ilmanvastus osoittaa ylös, painoa vastaan. Kun positiivinen suunta on alas, $mg - F_\text{v} = ma$, joten kiihtyvyys on pienempi kuin $g$. Ylöspäin heitetyn pallon ilmanvastus osoittaa alas, samaan suuntaan kuin paino. Kun positiivinen suunta on ylös, $-mg - F_\text{v} = ma$. Kiihtyvyyden suuruus on silloin suurempi kuin $g$, ja nouseva pallo hidastuu nopeammin kuin ilman ilmanvastusta.
 
-<svg data-fig="ylos" viewBox="0 0 600 430" role="img" aria-label="Kaksi tilannetta, mittakaavassa: suoraan ylös heitetty pallo, kun ilmanvastusta ei jätetä huomiotta. Ylhäällä tilannekuvat ja alhaalla voimakuviot, joissa pallo on suorakulmio. Vasemmalla pallo nousee: sininen nopeusnuoli ylös. Voimakuviossa paino G keskipisteestä alas ja ilmanvastus F_v yläpinnasta alas. Erillään vihreä ontto kokonaisvoiman nuoli alas, painoa pidempi, ja oranssi kiihtyvyysnuoli alas. Oikealla pallo putoaa takaisin: nopeusnuoli alas. Voimakuviossa paino alas ja ilmanvastus alapinnasta ylös. Kokonaisvoiman nuoli alas on painoa lyhyempi, ja kiihtyvyysnuoli on lyhyempi kuin vasemmalla." style="max-width:100%;font-size:24px">
+<svg data-fig="ylos" viewBox="0 0 600 430" role="img" aria-label="Kaksi tilannetta, mittakaavassa: suoraan ylös heitetty pallo, kun ilmanvastusta ei jätetä huomiotta. Ylhäällä tilannekuvat ja alhaalla voimakuviot, joissa pallo on suorakulmio. Vasemmalla pallo nousee: sininen nopeusnuoli ylös. Voimakuviossa paino G keskipisteestä alas ja ilmanvastus F_v ylhäältä alas yläpintaan asti. Erillään vihreä ontto kokonaisvoiman nuoli alas, painoa pidempi, ja oranssi kiihtyvyysnuoli alas. Oikealla pallo putoaa takaisin: nopeusnuoli alas. Voimakuviossa paino alas ja ilmanvastus alhaalta ylös alapintaan asti. Kokonaisvoiman nuoli alas on painoa lyhyempi, ja kiihtyvyysnuoli on lyhyempi kuin vasemmalla." style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-14-ylos.webp" x="0" y="1.2" width="600" height="438.8" preserveAspectRatio="none"/>
   <foreignObject x="108.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{nousee}$</div></foreignObject>
   <foreignObject x="188" y="80.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
@@ -263,8 +263,8 @@ Kuviosta kirjoitetaan kokonaisvoima $mg - F_\text{v}$ ja ratkaistaan kiihtyvyys:
 Videoilla hyppääjä näyttää nousevan ylöspäin, kun hänen varjonsa aukeaa. Videokuvaaja putoaa itse vielä ilman varjoa, ja hyppääjä vain hidastuu videokuvaajaan nähden. Maahan nähden hyppääjä liikkuu koko ajan alaspäin: kokonaisvoima osoittaa hetken ylös, mutta se pienentää nopeutta eikä käännä liikettä. Toinen virhe on ajatella, että rajanopeudella ilmanvastus on painoa suurempi tai ettei voimia enää ole. Rajanopeudella voimat ovat yhtä suuret ja vastakkaiset. Kolmas virhe on väittää, että raskas kappale putoaa aina nopeammin. Ilman ilmanvastusta kaikki putoavat samalla kiihtyvyydellä. Ilmassa samankokoisista ja samanmuotoisista kappaleista raskaampi saavuttaa suuremman rajanopeuden.
 
 ## Tiivistelmä
-- Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa nopeutta vastaan ja kasvaa, kun nopeus kasvaa. Se on suurempi suurella poikkipinta-alalla ja huonosti virtaviivaisella muodolla.
-- Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona.
+- Väliaineen vastus eli ilmassa ilmanvastus $\overline{F}_\text{v}$ osoittaa kappaleen ilman suhteen olevaa nopeutta vastaan ja kasvaa, kun tämä nopeus kasvaa. Se on suurempi suurella poikkipinta-alalla ja huonosti virtaviivaisella muodolla.
+- Putoavan kappaleen kiihtyvyys pienenee, kun ilmanvastus kasvaa. Kun ilman noste on mitätön ja muita voimia ei ole, rajanopeudella $F_\text{v} = G$, kokonaisvoima on nolla ja nopeus pysyy vakiona (ks. luku *Noste*).
 - Samankokoisista ja samanmuotoisista kappaleista raskaammalla on suurempi rajanopeus. Laskuvarjo pienentää rajanopeuden turvalliseksi.
 - Liikeyhtälö on $\overline{G} + \overline{F}_\text{v} = m\overline{a}$. Nousevalla kappaleella ilmanvastus osoittaa alas painon kanssa, joten hidastuvuus on suurempi kuin $g$.
 - Varjon auetessa kokonaisvoima ja kiihtyvyys osoittavat ylös, vaikka hyppääjä liikkuu alas: kokonaisvoiman suunta voi erota liikkeen suunnasta.

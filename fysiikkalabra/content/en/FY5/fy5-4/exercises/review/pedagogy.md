@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c7b7c22d56a71a1f
+CONTENT-HASH: 30cf0c8f89b6a45c
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta only: "support force" replaces "normal force" in four hints and no "normal force" remains in the exercise files or lesson; L3-03 Reasonableness (at least 460 m, 453 m rounded up) is consistent with the safe-side rounding above and clear.
+- Delta: solutions.md L2-08 now says "centripetal acceleration", matching the task stem, the chapter brief and my earlier polish item.
+- The Principle sentence stays correct and followable: the centre is below the car, so acceleration and net force point down.
+- No "normal acceleration" remains in exercises.json or solutions.md.

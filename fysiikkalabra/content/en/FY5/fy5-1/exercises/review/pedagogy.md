@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 25e0a5d30180d327
+CONTENT-HASH: 0de2aece0840688f
 
 ## Blocking
 none
 
 ## Polish
-- content/en/FY5/fy5-1/exercises/exercises.json:314 — L3-01 (now 30°) has no hint for the sine/cosine mix-up (43,8 Nm) — add a mistakes entry 43.75 asking which side of the triangle is the lever arm.
+none
 
 ## Checked
-- Delta: L2-04 ('at least', key 235,9) and L3-01 (30°) texts, answers and solutions agree.
-- L2-04 check accepts 230,9–240,9 N, so 231 N and 240 N pass and 230 N does not.
-- L3-01 reasonableness uses sin 60° = cos 30° correctly; no captures.
+- Delta: L2-04 tolerance 0.025 gives 230,0 to 241,8 N: 231 N and 240 N pass, 230 N does not.
+- L3-01: the note that 500 N is read as three figures explains the rounding clearly.
+- figures.json translation of the door description gives no answer away.

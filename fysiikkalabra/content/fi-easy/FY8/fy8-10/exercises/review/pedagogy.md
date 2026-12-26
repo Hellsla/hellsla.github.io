@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: faf1ba9c97974eca
+CONTENT-HASH: db8b6a6a1f6051c8
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY8/fy8-10/exercises/solutions.md:410 — "Raudalla nukleonit ovat siis melkein yhtä tiiviisti sidottuja ..." does not follow ("siis") from the sentence before it — drop "siis".
 
 ## Checked
-- Delta review of the changed text (last commit, end-of-course corrections).
-- Table mass of U-238 and the U-235 mass and derived values are updated consistently through data, solution steps and answers.py; the final answers and task demand are unchanged.
+- Delta: the fy8-10-L2-07 wrong-option feedback now limits the energy cost to combining iron nuclei with each other or splitting them, matching the task's question and the model solution (reactions of iron with other nuclei may release energy); clear to the student.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 07d1290a93689b79
+CONTENT-HASH: 5cad4b43d9bfb016
 
 ## Blocking
-- none
+- None.
 
 ## Polish
-- none
+- None.
 
 ## Checked
-batch delta review: Pohjatiedot (4) and the sim note in both LED and solar-cell modes at 390; figs, fig-row-1280.
+- batch delta review: the diff; fy6-14-sim-390, fig-1–6, 9-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.

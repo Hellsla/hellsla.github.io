@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 972a6b32ff645323
+CONTENT-HASH: 7405e90213c7bc77
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] 13-20 Tarkempi lasku — "ks." is hard for an S2 reader and the chapter name is not set off — "Katso FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*."
 
 ## Checked
-- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the rewritten Periaate (cube of wind speed).
-- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
+- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
+- 390 px: 13-2, 13-20 (changed), 13-24. 1280 px: 13-2.
+- Both changed sentences read clearly and the maths renders.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

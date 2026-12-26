@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f37b2e4989310e9f
+CONTENT-HASH: a52372b9140f6ecf
 
 ## Blocking
 
 ## Polish
-- [Minor] fig fy4-15 ilmalierio (carried, not re-checked) — an air-particle circle sits on the ρ of "m = ρAvt" — move that particle clear of the label.
+- [Minor] fig "Tuulivoimala" air cylinder (theory-1280-2, carried) — an air-particle circle still sits on the ρ of "m = ρAvt" — move that particle clear of the label.
+- [Minor] lesson.md Tiivistelmä, "kun teho on vakio tai P on ajan keskiteho" — "ajan keskiteho" is compact for S2 readers — "Energia on teho kertaa aika, E = Pt. Tässä teho on vakio, tai P on kyseisen ajan keskiteho."
 
 ## Checked
-- Own 390 px capture of the built preview page: inquiry check "2", hint 3 opened; the product wraps after a multiplication dot, 9.81 · 8.0 W stays together, inside the hint box.
-- No KaTeX errors, page width 390 px. Delta only: figures and the rest of the page not re-captured.
+- stage-selita-390-1 and -5, theory-1280-1, -2 and -3: changed "Teho kertoo" paragraph, layout, maths.
+- Own 390 px renders of the built preview with boxes opened: Pysähdy answer and Tiivistelmä (both changed lines); page width 390 px, no KaTeX errors.
+- Delta only: other figures, simulation and exercises not re-inspected.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 5

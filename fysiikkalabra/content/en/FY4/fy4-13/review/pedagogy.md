@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b37638b73033e0fd
+CONTENT-HASH: 7917452b87047a46
 
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-13/inquiry.json:123 — "Test the prediction." although there are two — "Test the first prediction."
-- content/en/FY4/fy4-13/lesson.md:174 — the adding of the equations is not named — "Read the two equations from the diagrams. Add them side by side, so that $T$ cancels:"
-- content/en/FY4/fy4-13/inquiry.json:361-369 (Find the error) — wrong-option feedback goes on to give the right answer — drop the "The error is ..." sentence.
+- content/en/FY4/fy4-13/inquiry.json:369 — the friction feedback gives no next step, unlike the other two wrong options — add "For each arrow, check which interaction causes it on the cart."
+- content/en/FY4/fy4-13/inquiry.json:196 — comma splice (still open) — "The initial state selects two hanging bodies, one of them with mass $m_2 = 0.50\\,\\text{kg}$."
+- content/en/FY4/fy4-13/inquiry.json:123 — "Test the prediction." although there are two predictions (still open) — "Test the first prediction."
 
 ## Checked
-- Read in full: lesson.md, the student-facing strings of inquiry.json (tail of the exit ticket only). Built page: simulation at both widths; figure descriptions; no en page captures.
-- Built page opened at 390 and 1280 px: the readout shows weights, tension, a, v and t but no net forces, in both situations; experiment answers must be calculated.
-- Prediction before investigation; experiment 1 varies only the cart mass and can refute both wrong options.
-- Force-diagram plan practised (error, draw, equations); the error figure has one error and its feedback names it; solutions draw before equations.
-- The opening question is answered after the predictions; checks and exit ticket test T versus weight and the third-law confusion.
-- Worked example staged; optional second prediction, experiment and data task keep the work to one lesson.
+- Diff: the three wrong-option feedbacks in "Find the error" no longer name the faulty arrow or the right answer, so a retry is not given away.
+- Each still repairs its own misconception (normal force versus weight, velocity is not a force, friction neglected).
+- The new interaction prompt points to the method without disclosing which arrow is wrong.
+- The correct option's feedback, which explains the string tension, is unchanged.

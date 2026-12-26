@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c844f653bf8cb44b
+CONTENT-HASH: dacc46adf246c363
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Only the 14 added `mistakes` hints (against origin/claude/5d-fy5) were judged; other changes in the packet diff are reviewed by another session and were not reviewed here.
-- Each wrong value traced to a plausible error; the hint points to what to check without giving the answer.
-- English clarity and same meaning as the Finnish hint.
+- Delta only, judged from the diff and the files it touches.
+- Feedback for $0.25$ now uses the lesson's terms (natural frequencies, odd multiples) and discloses no answer.
+- Resonance tube: $0.5\,\text{cm}$ follows from the reading precision; reasonableness with $e = 0.45\,\text{cm}$ remains consistent.

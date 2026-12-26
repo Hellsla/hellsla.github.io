@@ -61,11 +61,11 @@
         {
           "text": "Kummankin läpi kulkee sama virta, ja suurempi jännite on vastuksen $R_1$ yli.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Kun $R_2 = 50\\,\\Omega$, kummankin vastuksen läpi kulkee $40{,}0\\,\\text{mA}$. Jännitteet ovat $U_1 = 4{,}00\\,\\text{V}$ ja $U_2 = 2{,}00\\,\\text{V}$. Sama virta tekee kaksinkertaiseen resistanssiin kaksinkertaisen jännitteen. Jännitteiden summa on aina pariston $6{,}0\\,\\text{V}$."
+          "feedback": "Mallissa käy juuri näin. Kun $R_2 = 50\\,\\Omega$, kummankin vastuksen läpi kulkee $40{,}0\\,\\text{mA}$. Jännitteet ovat $U_1 = 4{,}00\\,\\text{V}$ ja $U_2 = 2{,}00\\,\\text{V}$. Sama virta tekee kaksinkertaiseen resistanssiin kaksinkertaisen jännitteen. Jännitteiden summa on aina pariston $6{,}0\\,\\text{V}$."
         },
         {
           "text": "Vastuksen $R_1$ läpi kulkee suurempi virta, koska se on ensimmäisenä ja kuluttaa osan virrasta.",
-          "feedback": "Mallin arvot kumoavat tämän: kummankin vastuksen läpi kulkee sama $40{,}0\\,\\text{mA}$. Virta ei kulu vastuksessa, koska varausta ei katoa mihinkään. Vastuksessa varausten energiaa muuttuu vastuksen sisäenergiaksi. Se näkyy jännitteenä $U_1 = 4{,}00\\,\\text{V}$."
+          "feedback": "Mallissa käy toisin: kummankin vastuksen läpi kulkee sama $40{,}0\\,\\text{mA}$. Virta ei kulu vastuksessa, koska varausta ei katoa mihinkään. Vastuksessa varausten energiaa muuttuu vastuksen sisäenergiaksi. Se näkyy jännitteenä $U_1 = 4{,}00\\,\\text{V}$."
         },
         {
           "text": "Kummankin läpi kulkee sama virta, ja pariston jännite jakautuu tasan: kummankin yli on $3{,}0\\,\\text{V}$.",
@@ -73,7 +73,7 @@
         },
         {
           "text": "Vastuksen $R_2$ läpi kulkee suurempi virta, koska sen resistanssi on pienempi.",
-          "feedback": "Mallin arvot kumoavat tämän: kummankin vastuksen läpi kulkee $40{,}0\\,\\text{mA}$. Sarjaankytkennässä varauksilla on vain yksi reitti. Pienempi resistanssi ei voi siis vetää enempää virtaa. Pienemmän resistanssin yli on vain pienempi jännite, $2{,}00\\,\\text{V}$."
+          "feedback": "Mallissa käy toisin: kummankin vastuksen läpi kulkee $40{,}0\\,\\text{mA}$. Sarjaankytkennässä varauksilla on vain yksi reitti. Pienempi resistanssi ei voi siis vetää enempää virtaa. Pienemmän resistanssin yli on vain pienempi jännite, $2{,}00\\,\\text{V}$."
         }
       ]
     },
@@ -91,16 +91,16 @@
       "choices": [
         {
           "text": "$30\\,\\text{mA}$, koska piiriin tulee lisää resistanssia vastustamaan virtaa.",
-          "feedback": "Mallin arvot kumoavat tämän: paristosta lähtee $120\\,\\text{mA}$, ja kokonaisresistanssi on $50{,}0\\,\\Omega$. Rinnan kytketty vastus ei ole samalla reitillä vaan avaa uuden reitin. Siksi kokonaisresistanssi pienenee."
+          "feedback": "Mallissa käy toisin: paristosta lähtee $120\\,\\text{mA}$, ja kokonaisresistanssi on $50{,}0\\,\\Omega$. Rinnan kytketty vastus ei ole samalla reitillä vaan avaa uuden reitin. Siksi kokonaisresistanssi pienenee."
         },
         {
           "text": "$60\\,\\text{mA}$, joka jakautuu tasan kahden haaran kesken.",
-          "feedback": "Mallin arvot kumoavat tämän: kummassakin haarassa kulkee $60{,}0\\,\\text{mA}$, ja paristosta lähtee $120\\,\\text{mA}$. Paristo ei anna aina samaa virtaa. Se pitää napojensa jännitteen samana. Kummankin vastuksen yli on siis $6{,}0\\,\\text{V}$, ja kumpikin saa saman virran kuin yksinään."
+          "feedback": "Mallissa käy toisin: kummassakin haarassa kulkee $60{,}0\\,\\text{mA}$, ja paristosta lähtee $120\\,\\text{mA}$. Paristo ei anna aina samaa virtaa. Se pitää napojensa jännitteen samana. Kummankin vastuksen yli on siis $6{,}0\\,\\text{V}$, ja kumpikin saa saman virran kuin yksinään."
         },
         {
           "text": "$120\\,\\text{mA}$, koska kumpikin saa saman virran kuin yksin.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kummassakin haarassa kulkee $60{,}0\\,\\text{mA}$, ja paristosta lähtee $I = I_1 + I_2 = 120\\,\\text{mA}$. Kokonaisresistanssi on $50{,}0\\,\\Omega$, eli puolet yhden vastuksen resistanssista."
+          "feedback": "Mallissa käy juuri näin: kummassakin haarassa kulkee $60{,}0\\,\\text{mA}$, ja paristosta lähtee $I = I_1 + I_2 = 120\\,\\text{mA}$. Kokonaisresistanssi on $50{,}0\\,\\Omega$, eli puolet yhden vastuksen resistanssista."
         }
       ]
     },

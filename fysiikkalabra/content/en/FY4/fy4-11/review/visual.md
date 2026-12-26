@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: fb0992e05e5c3a6c
+CONTENT-HASH: 0f5c28f0403f5ea1
 
 ## Blocking
 
 ## Polish
-- [Minor] content/en/FY4/fy4-11 sim-390 (unchanged) — two near-identical closed boxes, "Assumptions of the model and explanation" and "Assumptions of the model" — merge or rename them.
 
 ## Checked
-- batch delta review: fig 1-6 at 390, sim-390, theory-1280-2..4 (a_max sentence, display and symbols render cleanly).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: sim-390, fig-1–6, fig-row-1280, theory with summary area at 390 px, opened conclusion with model answer. The restyled figures read well at 390 px.

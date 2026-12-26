@@ -14,9 +14,9 @@
 **Kysytty:** varaus $Q$ coulombeina
 **Periaate:** Kapasiteetti on varaus, jonka akku siirtää täydestä tyhjäksi. Ampeeritunti on varaus, jonka virta $1\,\text{A}$ siirtää tunnissa, joten se muunnetaan coulombeiksi sijoittamalla $1\,\text{A} = 1\,\text{C/s}$ ja $1\,\text{h} = 3600\,\text{s}$.
 **Kaava:** $Q = It$
-**Muunnokset:** $3000\,\text{mAh} = 3000 \cdot 0{,}001\,\text{Ah} = 3{,}000\,\text{Ah}$ ja $1\,\text{Ah} = 1\,\text{A} \cdot 3600\,\text{s}$
-**Sijoitus:** $Q = 3{,}000\,\text{A} \cdot 3600\,\text{s} = 10\,800\,\text{C}$
-**Vastaus:** $1{,}080 \cdot 10^{4}\,\text{C}$, neljä merkitsevää numeroa kuten kapasiteetissa $3000\,\text{mAh}$.
+**Muunnokset:** $3000\,\text{mAh} = 3000 \cdot 0{,}001\,\text{Ah} = 3{,}0\,\text{Ah}$ ja $1\,\text{Ah} = 1\,\text{A} \cdot 3600\,\text{s}$
+**Sijoitus:** $Q = 3{,}0\,\text{A} \cdot 3600\,\text{s} = 10\,800\,\text{C}$
+**Vastaus:** $1{,}1 \cdot 10^{4}\,\text{C}$, kaksi merkitsevää numeroa: kapasiteetti $3000\,\text{mAh}$ luetaan tässä kahden numeron arvoksi $3{,}0\,\text{Ah}$.
 **Järkevyys:** Yksi ampeeritunti on $3600\,\text{C}$, ja kolme ampeerituntia on kolme kertaa niin paljon, $10\,800\,\text{C}$. Coulombeina luku on suuri, koska tunnissa on $3600$ sekuntia.
 
 ## fy6-9-L1-03
@@ -233,7 +233,7 @@ Loppuosa varauksesta siirtyy siis pienemmällä teholla kuin $120\,\text{W}$.
 Erillinen huomautus: pistorasiasta otettu energia on vielä suurempi, koska myös laturissa muuttuu osa energiasta sisäenergiaksi.
 **Kohta d):** Kaksi ohjetta ovat opiskelijan omat, ja hän valitsee ne lukemastaan aineistosta.
 
-Alla on esimerkkeinä kaksi tyypillistä litiumioniakkujen latausohjetta; tarkista sanamuoto aineistosta.
+Alla on esimerkkeinä kaksi tyypillistä litiumioniakkujen latausohjetta.
 
 Kummallekin annettu syy on ratkaisun oma fysiikan perustelu, ei aineiston perustelu.
 
@@ -248,7 +248,7 @@ Sisäisessä resistanssissa energiaa muuttuu sisäenergiaksi teholla $R_\text{s}
 Sopiva laturi rajoittaa jännitteen ja virran akulle mitoitettuihin arvoihin ja lopettaa latauksen, kun akku on täynnä.
 
 Sopimaton laturi voi ladata liian suurella virralla tai jatkaa täyden akun lataamista, jolloin akku kuumenee ja voi vaurioitua.
-Toinen tyypillinen ohje on, että akkua ladataan paikalla ollessa ja palamattomalla alustalla. Fysiikan perusteella täydessä akussa on kohdan a) mukaan noin $1{,}8\,\text{MJ}$ energiaa. Jos kenno on vaurioitunut ja sen sisälle syntyy oikosulku, virta kulkee hyvin pienen resistanssin läpi ja varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Paikalla oleva ihminen huomaa kuumenemisen ajoissa ja voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty kuumenevasta akusta. Kolmantena esimerkkinä: kylmää akkua ei tyypillisesti ladata; syytä tähän ei anneta, koska se jää tämän luvun fysiikan ulkopuolelle.
+Toinen tyypillinen ohje on, että akkua ladataan paikalla ollessa ja palamattomalla alustalla. Fysiikan perusteella täydessä akussa on kohdan a) mukaan noin $1{,}8\,\text{MJ}$ energiaa. Jos kenno on vaurioitunut ja sen sisälle syntyy oikosulku, virta kulkee hyvin pienen resistanssin läpi ja varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Paikalla oleva ihminen huomaa kuumenemisen ajoissa ja voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty kuumenevasta akusta. Kolmantena esimerkkinä: kylmää akkua ei tyypillisesti ladata.
 **Vastaus:** $4{,}2\,\text{h}$ on lyhin latausaika. Akun energia on $504\,\text{Wh} \approx 0{,}50\,\text{kWh}$ eli $1{,}8\,\text{MJ}$. Tuloksissa on kaksi merkitsevää numeroa kuten jännitteessä $36\,\text{V}$ ja kapasiteetissa $14\,\text{Ah}$.
 **Järkevyys:** Sama aika saadaan toista reittiä: latausvirta olisi $I = 120\,\text{W} : 36\,\text{V} \approx 3{,}33\,\text{A}$, ja $t = 14\,\text{Ah} : 3{,}33\,\text{A} \approx 4{,}2\,\text{h}$. Energia $504\,\text{Wh}$ riittäisi $1000\,\text{W}$:n vedenkeittimelle noin puoleksi tunniksi, koska $504\,\text{Wh} : 1000\,\text{W} \approx 0{,}50\,\text{h}$. Sähköpyörän akku ladataan tavallisesti muutamassa tunnissa, joten suuruusluokka on oikea.
 

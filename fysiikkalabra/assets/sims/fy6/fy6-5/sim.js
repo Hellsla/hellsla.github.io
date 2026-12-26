@@ -149,9 +149,9 @@ new p5((p) => {
       lab('$I_2$', X.J + 16 * sk, bot - 18 * sk, 'l', CURC, true);
       lab('$I_3$', X.C + 16 * sk, bot - 18 * sk, 'l', CURC, true);
     } else {
-      lab('$I_1 = ' + tx(S.I1, 2) + '\\,\\text{A}$', 76, top + 44, 'l', CURC, true);
-      lab('$I_2 = ' + tx(S.I2, 2) + '\\,\\text{A}$', X.J + 14, bot - 16, 'l', CURC, true);
-      lab('$I_3 = ' + tx(S.I3, 2) + '\\,\\text{A}$', X.C + 14, bot - 16, 'l', CURC, true);
+      lab('$I_1 = ' + tx(S.I1, 3) + '\\,\\text{A}$', 76, top + 44, 'l', CURC, true);
+      lab('$I_2 = ' + tx(S.I2, 3) + '\\,\\text{A}$', X.J + 14, bot - 16, 'l', CURC, true);
+      lab('$I_3 = ' + tx(S.I3, 3) + '\\,\\text{A}$', X.C + 14, bot - 16, 'l', CURC, true);
     }
     // points with their letters and potentials
     for (const k of POINTS) {

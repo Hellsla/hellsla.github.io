@@ -64,7 +64,7 @@
         {
           "text": "The hot water heats more.",
           "correct": true,
-          "feedback": "The values of the model support this: the hot water raises the water in the calorimeter to $44.0\\,{}^\\circ\\text{C}$ and gives out about $30\\,\\text{kJ}$, the sand only to $26.8\\,{}^\\circ\\text{C}$ and gives out about $8.5\\,\\text{kJ}$. The heat capacity of the object, $C = cm$, is $838\\,\\text{J/K}$ for the water and $160\\,\\text{J/K}$ for the sand."
+          "feedback": "This is exactly what happens in the model: the hot water raises the water in the calorimeter to $44.0\\,{}^\\circ\\text{C}$ and gives out about $30\\,\\text{kJ}$, the sand only to $26.8\\,{}^\\circ\\text{C}$ and gives out about $8.5\\,\\text{kJ}$. The heat capacity of the object, $C = cm$, is $838\\,\\text{J/K}$ for the water and $160\\,\\text{J/K}$ for the sand."
         },
         {
           "text": "The sand heats more, because sand heats up easily and therefore stores a lot of heat.",
@@ -91,7 +91,7 @@
         {
           "text": "Below $55\\,{}^\\circ\\text{C}$, closer to the temperature of the cold water.",
           "correct": true,
-          "feedback": "The values of the model support this: the final temperature is $40.0\\,{}^\\circ\\text{C}$. The hot water cools by $50\\,\\text{K}$ and the cold water warms by only $20\\,\\text{K}$, because there is 2.5 times as much cold water. When there is $0.50\\,\\text{kg}$ of hot water, the result is $55.0\\,{}^\\circ\\text{C}$, and when there is $0.80\\,\\text{kg}$, $63.1\\,{}^\\circ\\text{C}$."
+          "feedback": "This is exactly what happens in the model: the final temperature is $40.0\\,{}^\\circ\\text{C}$. The hot water cools by $50\\,\\text{K}$ and the cold water warms by only $20\\,\\text{K}$, because there is 2.5 times as much cold water. When there is $0.50\\,\\text{kg}$ of hot water, the result is $55.0\\,{}^\\circ\\text{C}$, and when there is $0.80\\,\\text{kg}$, $63.1\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "Above $55\\,{}^\\circ\\text{C}$, because the hot water is the active party that heats the cold.",
@@ -205,7 +205,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write on the basis of your tables: why did the water object heat the water in the calorimeter more than a sand object of the same mass? At what mass was the final temperature the mean of the initial temperatures, and why? Which quantity decides whose temperature changes more?",
+      "prompt": "Write on the basis of your tables: why did the water object heat the water in the calorimeter more than a sand object of the same mass? At what mass was the final temperature the mean of the initial temperatures, and why? Which quantity decides whose temperature changes more? Also name one assumption of the model.",
       "model": "With the sand object the final temperature was about $27\\,{}^\\circ\\text{C}$, with the water object about $44\\,{}^\\circ\\text{C}$, although the masses and initial temperatures were the same. Water has a larger specific heat capacity, so $80$-degree water gives out much more energy when it cools than sand does. In experiment 2 the final temperature was the mean $55\\,{}^\\circ\\text{C}$ when there were equal amounts of hot and cold water ($0.50\\,\\text{kg}$). The heat given out by the hotter one is equal to the heat received by the colder one, so the temperature changes less for the one with the larger heat capacity $C = cm$. The values are calculated by the model: in the model no heat is transferred to the surroundings, and in a real calorimeter the final temperature is slightly lower.",
       "criteria": [
         "I compared the numbers and explained the difference with the specific heat capacity.",

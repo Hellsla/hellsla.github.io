@@ -30,7 +30,7 @@
   "note": "jump buttons: the Sun, the eight planets and Voyager 2"
  },
  {
-  "expr": "(() => { const r=document.querySelector('#sim-root input[type=range]'), d=document.querySelector('#sim-root input[type=date]'); return document.querySelectorAll('#sim-root input[type=range]').length===1 && r.min==='6' && r.max==='11' && r.step==='0.01' && d.min==='2018-11-05' && d.max==='2100-12-31' && /^Etäisyys \\$d = 10\\^\\{ ?6\\{,\\}00 ?\\}\\\\,\\\\text\\{km\\}\\$$/.test(simText(r.closest('label'))) ? 1 : 0 })()",
+  "expr": "(() => { const r=document.querySelector('#sim-root input[type=range]'), d=document.querySelector('#sim-root input[type=date]'); return document.querySelectorAll('#sim-root input[type=range]').length===1 && r.min==='6' && r.max==='11' && r.step==='0.01' && d.min==='2018-11-05' && d.max==='2100-12-31' && /^Etäisyys \\$d < 10\\^\\{ ?6 ?\\}\\\\,\\\\text\\{km\\}\\$$/.test(simText(r.closest('label'))) ? 1 : 0 })()",
   "expected": 1,
   "tol": 0.01,
   "note": "one slider for d = 10^n km (n 6-11) with its label, and the date input 2018-11-05 ... 2100-12-31"
@@ -433,5 +433,17 @@
   "expected": 1,
   "tol": 0,
   "note": "at the Sun there is no n to record (10^n km > 0), so no row 6,00 | 0,00"
+ },
+ {
+  "expr": "(() => { const r=document.querySelector('#sim-root input[type=range]'), cap=()=>simText(r.closest('label')), fire=()=>r.dispatchEvent(new Event('input',{bubbles:true})); window.simAdapter.reset(); window.flSimRedraw(); const a=cap(), atSun=window.simState.dKm===0 && a.includes('d < 10^{6}') && !a.includes('6{,}00'); r.value=6; fire(); window.flSimRedraw(); const b=cap(); window.simAdapter.reset(); window.flSimRedraw(); const c=cap(); return atSun && b.includes('d = 10^{ 6{,}00 }') && c===a ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the Sun (load and after Alusta) the slider caption says d < 10^6 km, as the readout's d = 0 km; at n = 6 it says 10^6,00 (work queue 111, FY1 report: fy1-2 P1)"
+ },
+ {
+  "expr": "(() => { const q=(s)=>document.querySelector(s), J=(i)=>q('#sim-root .jumps').children[i].click(), D=(v)=>{const e=q('#sim-root input[type=date]'); e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true})); window.flSimRedraw();}; window.simAdapter.reset(); D('2026-01-01'); J(9); window.flSimRedraw(); D('2030-01-01'); const on=Math.abs(window.simState.x-window.simState.vx)<1 && window.simState.pvm==='2030-01-01'; J(3); window.flSimRedraw(); const x=window.simState.x; D('2027-01-01'); const off=window.simState.x===x && Math.abs(x-window.simState.vx)>1000; window.simAdapter.reset(); window.flSimRedraw(); return on && off ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a view on Voyager 2 follows the probe when the date changes; a view elsewhere (the Earth) stays put (work queue 111, FY1 report: fy1-2 P1)"
  }
 ]

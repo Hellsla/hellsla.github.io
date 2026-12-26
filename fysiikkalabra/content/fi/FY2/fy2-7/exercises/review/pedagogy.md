@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: acf17ad6aa892ec0
+CONTENT-HASH: c74c4eba4ccdf53b
 
 ## Blocking
 - none
@@ -8,5 +8,6 @@ CONTENT-HASH: acf17ad6aa892ec0
 - none
 
 ## Checked
-- Kaikki väärät arvot laskettu uudelleen (myös L2-05, L3-01, L3-05).
-- Vihjeet nimeävät häviön laskentaperusteen tai kysytyn suureen eivätkä anna vastausta.
+- L2-06: the reworded factor k, current-squared reasoning and "256. osaan" are clear and correct.
+- L2-10: "luottaminen" correction is right.
+- Heating-energy check: 4380 kWh is about 16 GJ, consistent with the order 10^10 J.

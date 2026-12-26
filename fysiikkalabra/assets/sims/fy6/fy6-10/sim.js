@@ -8,11 +8,11 @@
 // for the present charges, and the present reading. "Kenttäviivat" draws the field lines of the two point charges,
 // traced numerically. Every canvas text goes through lab(), which pushes its box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
-  const K = 8.988e9, SCALE = 30, CAP = 130, PX = 30;           // px per mN, longest arrow, px per cm
+  const K = 8.988e9, SCALE = 30, CAP = 130, SHORT = 9, PX = 30;   // px per mN, longest and shortest arrow, px per cm
   const INKC = [31, 41, 51], MUTEDC = [107, 116, 128], GRID = [227, 220, 203], FORCE = [201, 42, 42], FIELDC = [43, 138, 62];
   const POSL = [242, 166, 156], NEGL = [208, 230, 251], NEG = [25, 113, 194], GLASSC = [238, 245, 249];
   const SAND = [217, 178, 106], SANDL = [241, 223, 181], GRAIN = [169, 122, 53], CURVE = [25, 113, 194];
-  let narrow = false, sk = 1, fs = 13, H = 400, labels = [];
+  let narrow = false, sk = 1, fs = 13, H = 400, labels = [], drawn = [0, 0];
   let slQ1, slQ2, slR, lQ1, lQ2, lR, selAxis, selField, readout, marks = [];
 
   const params = () => ({ q1: Number(slQ1.value()), q2: Number(slQ2.value()), r: Number(slR.value()) });
@@ -52,7 +52,7 @@ new p5((p) => {
     readout.html(__('lukemat', { f1: fmt(F), f2: fmt(F) }) + '<br>' + __(kind > 0 ? 'hylkivat' : kind < 0 ? 'vetavat' : 'ei_voimaa'));
     const key = P.q1 + '|' + P.q2, mine = marks.filter((m) => m.key === key);
     window.simState = { q1: P.q1, q2: P.q2, r: P.r, F, F12: F, F21: F, Fx1, Fx2, kind, axis: selAxis.value(), field: selField.value() === 'kylla',
-      marks: marks.length, shown: mine.length, narrow, labels: null };
+      marks: marks.length, shown: mine.length, narrow, labels: null, arrows: [0, 0], axisHead: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;
     const k = Math.max(1, 600 / cw);
@@ -61,12 +61,12 @@ new p5((p) => {
     H = narrow ? 820 : 400;
     window.simState.narrow = narrow;
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
-    labels = [];
+    labels = []; drawn = [0, 0];
     p.background(255);
     const L = layout();
     picture(P, F, kind, L);
     graph(P, F, mine, L);
-    window.simState.labels = labels;
+    window.simState.labels = labels; window.simState.arrows = drawn;
   };
 
   // rows of the picture and the graph box, from the font size (a phone draws larger labels)
@@ -114,7 +114,8 @@ new p5((p) => {
     if (kind !== 0) {
       const d1 = kind > 0 ? -1 : 1, d2 = -d1, dy = kind < 0 ? 0.72 * R : 0, dx = (kind < 0 ? 0.55 : 0.6) * R;
       // an attracting arrow stops short of the other sphere: it is never drawn over it
-      const cap = kind < 0 ? Math.min(CAP, x2 - x1 - R - dx - 2) : CAP, len = Math.min(F * SCALE, cap), cut = F * SCALE > cap;
+      const cap = kind < 0 ? Math.min(CAP, x2 - x1 - R - dx - 2) : CAP, len = Math.max(Math.min(F * SCALE, cap), F > 0 ? SHORT * sk : 0), cut = F * SCALE > cap;   // a tiny force keeps a visible arrow
+      drawn = [len, len];
       // a short arrow starts at the sphere's rim instead, so that the sphere does not hide it
       const x0 = len < R ? Math.sqrt(R * R - dy * dy) - 1 : dx, t1 = x1 + d1 * x0, t2 = x2 + d2 * x0;
       arrow(t1, ys - dy, d1, len, cut); arrow(t2, ys + dy, d2, len, cut);
@@ -208,7 +209,9 @@ new p5((p) => {
     for (let j = 2; j <= 6; j += 2) lab('$' + tx(j * xstep, xd) + '$', X(j * xstep), gy0 + 8 * sk + fs, 'c');
     for (let j = 1; j <= 5; j += (narrow ? 2 : 1)) lab('$' + tx(j * ystep, yd) + '$', gx0 - 10 * sk, Y(j * ystep) + 0.35 * fs, 'r');
     lab('$0$', gx0 - 8 * sk, gy0 + 8 * sk + fs, 'r');
-    lab(inv ? '$\\tfrac{1}{r^2}\\ (\\tfrac{1}{\\text{cm}^2})$' : '$r\\ (\\text{cm})$', gx1 + 30 * sk, gy0 + 0.35 * fs, 'l');
+    window.simState.axisHead = { x0: gx1 + 14 * sk, y0: gy0 - 6 * sk, x1: gx1 + 28 * sk, y1: gy0 + 6 * sk };
+    const xtitle = inv ? '$\\tfrac{1}{r^2}\\ (\\tfrac{1}{\\text{cm}^2})$' : '$r\\ (\\text{cm})$';
+    if (narrow) lab(xtitle, 598, gy0 - 11 * sk, 'r'); else lab(xtitle, gx1 + 30 * sk, gy0 + 0.35 * fs, 'l');   // a phone: above the arrowhead
     lab('$F\\ (\\text{mN})$', gx0 + 12 * sk, gy1 - 22 * sk + 0.35 * fs, 'l');
     for (const m of mine) { p.noStroke(); p.fill(31, 41, 51, 40); p.circle(X(xv(m.r)) + 1 * sk, Y(m.F) + 1.6 * sk, 14 * sk); p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(X(xv(m.r)), Y(m.F), 12 * sk); }
     if (F > 0) {                                                        // the present reading: a halo, a lit ball on a white edge

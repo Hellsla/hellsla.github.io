@@ -141,7 +141,7 @@
 **Periaate:** Sähkömagneettisessa aallossa muuttuva sähkökenttä synnyttää magneettikentän. Muuttuva magneettikenttä synnyttää sähkökentän. Kentät kuljettavat siis aaltoa eteenpäin tyhjiössäkin. Kentät värähtelevät kohtisuorassa toisiaan vastaan ja kohtisuorassa etenemissuuntaa vastaan. Aalto on siis poikittainen.
 **Mallivastaus:** Kentät ovat kohtisuorassa toisiaan ja etenemissuuntaa vastaan, koska aalto on poikittainen. Kumpikin kenttä synnyttää toisen. Väite kenttien värähtelystä etenemissuunnan suuntaisesti on väärä. Se kuvaa pitkittäistä aaltoa kuten ääntä, ja sähkömagneettinen aalto on poikittainen.
 
-Väite, että magneettikenttä pysyy vakiona, on väärä. Magneettikenttä värähtelee aallossa sähkökentän kanssa, eikä se tarvitse kestomagneettia. Väite samansuuntaisista kentistä on väärä, koska kentät ovat kohtisuorassa toisiaan vastaan.
+Väite, että vain sähkökenttä värähtelee, on väärä. Magneettikenttä värähtelee aallossa sähkökentän kanssa, eikä se tarvitse kestomagneettia. Väite samansuuntaisista kentistä on väärä, koska kentät ovat kohtisuorassa toisiaan vastaan.
 
 ## fy7-9-L1-07
 **Annettu:** satelliitin korkeus $s = 20\,200\,\text{km}$, radioaallon nopeus $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$
@@ -183,7 +183,7 @@ b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain
 **Muunnokset:** $T = (1500 + 273{,}15)\,\text{K} = 1773{,}15\,\text{K}$. Lopuksi $1\,\mu\text{m} = 10^{-6}\,\text{m}$.
 **Sijoitus:** $\lambda_\text{max} = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{1773{,}15\,\text{K}} = 1{,}634 \cdot 10^{-6}\,\text{m} = 1{,}634\,\mu\text{m}$
 **Vastaus:** a) Opiskelija käytti lämpötilaa celsiusasteina eikä kelvineinä. b) $1{,}63\,\mu\text{m}$, kolme merkitsevää numeroa kuten lämpötilassa $1500\,{}^\circ\text{C}$.
-**Järkevyys:** Opiskelijan tulos on liian suuri, koska hän käytti liian pientä lämpötilaa $1500$ eikä $1773{,}15$. Suhde $1{,}93 : 1{,}63 = 1{,}18$ on sama kuin lämpötilojen suhde $1773 : 1500 = 1{,}18$. Oikea huippu on infrapuna-alueella. Se on lähempänä näkyvää valoa kuin tehtävän L2-01 pizzauunin holvin huippu $4{,}0\,\mu\text{m}$ ($723\,\text{K}$), kuten pitääkin, koska harkko on kuumempi.
+**Järkevyys:** Opiskelijan tulos on liian suuri, koska hän käytti liian pientä lämpötilaa $1500$ eikä $1773{,}15$. Suhde $1{,}93 : 1{,}63 = 1{,}18$ on sama kuin lämpötilojen suhde $1773 : 1500 = 1{,}18$. Oikea huippu on infrapuna-alueella. Se on lähempänä näkyvää valoa kuin pizzauunin holvin huippu $4{,}0\,\mu\text{m}$ ($723\,\text{K}$), kuten pitääkin, koska harkko on kuumempi.
 
 ## fy7-9-L2-07
 **Annettu:** mittaukset $(T, \lambda_\text{max})$: $(2000\,\text{K}, 1{,}47\,\mu\text{m})$, $(2400\,\text{K}, 1{,}18\,\mu\text{m})$, $(2800\,\text{K}, 1{,}06\,\mu\text{m})$ ja $(3200\,\text{K}, 0{,}89\,\mu\text{m})$; Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; lanka oletetaan mustaksi kappaleeksi
@@ -192,7 +192,7 @@ b) Kuumin lähde on Aurinko, jonka huippu on lyhimmällä aallonpituudella. Vain
 **Kaava:** $$\begin{aligned} \lambda_\text{max} T &= b \\ b_{\text{ka}} &= \dfrac{\lambda_1 T_1 + \lambda_2 T_2 + \lambda_3 T_3 + \lambda_4 T_4}{4} \end{aligned}$$
 **Muunnokset:** $1\,\mu\text{m} = 10^{-6}\,\text{m}$, joten esimerkiksi $2000\,\text{K} \cdot 1{,}47 \cdot 10^{-6}\,\text{m} = 2{,}94 \cdot 10^{-3}\,\text{m} \cdot \text{K}$.
 **Sijoitus:** Tulot ovat $$\begin{aligned} &2000 \cdot 1{,}47 \cdot 10^{-6} \\ &= 2{,}940 \cdot 10^{-3} \end{aligned}$$, $$\begin{aligned} &2400 \cdot 1{,}18 \cdot 10^{-6} \\ &= 2{,}832 \cdot 10^{-3} \end{aligned}$$, $$\begin{aligned} &2800 \cdot 1{,}06 \cdot 10^{-6} \\ &= 2{,}968 \cdot 10^{-3} \end{aligned}$$ ja $$\begin{aligned} &3200 \cdot 0{,}89 \cdot 10^{-6} \\ &= 2{,}848 \cdot 10^{-3} \end{aligned}$$, kaikki yksikössä $\text{m} \cdot \text{K}$. Summa on $11{,}588 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, joten $b_{\text{ka}} = 11{,}588 \cdot 10^{-3}\,\text{m} \cdot \text{K} : 4 = 2{,}897 \cdot 10^{-3}\,\text{m} \cdot \text{K}$.
-**Vastaus:** $b_{\text{ka}} = 2{,}90 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, kolme merkitsevää numeroa kuten mittausten aallonpituuksissa. Se poikkeaa vakiosta $2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ alle $0{,}1\,\%$. Jokainen yksittäinen tulo poikkeaa siitä alle $3\,\%$. Mittaukset tukevat lakia: lämpötila kasvaa kertoimella $3200 : 2000 = 1{,}6$ ja huippu lyhenee kertoimella $1{,}47 : 0{,}89 = 1{,}65$, joten tulo pysyy likimain vakiona.
+**Vastaus:** $b_{\text{ka}} = 2{,}90 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, kolme merkitsevää numeroa, jotta sitä voi verrata vakioon $b$. Yksittäisen mittauksen tarkkuus on pienempi. Se poikkeaa vakiosta $2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ alle $0{,}1\,\%$. Jokainen yksittäinen tulo poikkeaa siitä alle $3\,\%$. Mittaukset tukevat lakia: lämpötila kasvaa kertoimella $3200 : 2000 = 1{,}6$ ja huippu lyhenee kertoimella $1{,}47 : 0{,}89 = 1{,}65$, joten tulo pysyy likimain vakiona.
 **Järkevyys:** Tulot vaihtelevat välillä $2{,}832$–$2{,}968$ (yksikkö $10^{-3}\,\text{m} \cdot \text{K}$), eli noin $\pm 2{,}4\,\%$ keskiarvon ympärillä. Se on tavallista satunnaista vaihtelua. Jos tulo olisi kasvanut tai pienentynyt systemaattisesti lämpötilan mukana, laki ei pätisi mittauksissa.
 
 ## fy7-9-L3-04

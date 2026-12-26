@@ -58,26 +58,26 @@
       "kind": [
         "concept"
       ],
-      "answer": "A photon can be produced only when the energy $eU$ received by the electron is approximately equal to the energy $hf$ of the photon.",
+      "answer": "Photons are produced in large numbers only when the energy $eU$ received by the electron is approximately equal to the energy $hf$ of the photon.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
           "text": "Light is produced by heating: the LED starts to glow only when the voltage $U$ has heated the semiconductor hot enough.",
-          "feedback": "Heating is not the reason. The light of an LED is not the light of a glowing hot object; it is produced when an electron drops from the conduction band into a hole in the valence band and gives up its energy as a photon. A photon can be produced only when the energy $eU$ of the electron is sufficient."
+          "feedback": "Heating is not the reason. The light of an LED is not the light of a glowing hot object; it is produced when an electron drops from the conduction band into a hole in the valence band and gives up its energy as a photon. Photons are produced in large numbers only when the energy $eU$ of the electron is sufficient."
         },
         {
           "text": "Photons are produced already at a small voltage $U$, but they are infrared, and as the voltage increases their frequency rises to red.",
           "feedback": "This is a common misconception. The energy of a photon is determined by the energy gap of the semiconductor, not by the voltage, so the colour of the light of the same LED does not change when the voltage is adjusted. Increasing the voltage above the threshold increases the current and thus the number of photons."
         },
         {
-          "text": "A photon can be produced only when the energy $eU$ received by the electron is approximately equal to the energy $hf$ of the photon.",
+          "text": "Photons are produced in large numbers only when the energy $eU$ received by the electron is approximately equal to the energy $hf$ of the photon.",
           "correct": true,
-          "feedback": "Correct: the energy of one photon is approximately $hf$, and it comes from one electron. If the energy $eU$ is smaller, no photon is produced. At the threshold voltage $eU_\\text{k} \\approx hf$, and after that the current and the amount of light increase steeply."
+          "feedback": "Correct: the energy of one photon is approximately $hf$, and it comes from one electron. If the energy $eU$ is clearly smaller, very few photons are produced. At the threshold voltage $eU_\\text{k} \\approx hf$, and after that the current and the amount of light increase steeply."
         },
         {
           "text": "Photons are produced already at a small voltage $U$, but the casing of the LED absorbs them until the current is large enough.",
-          "feedback": "The casing does not absorb light in this way. Below the threshold voltage the electrons do not receive enough energy, so no photons are produced at all. The threshold voltage is the condition for producing a photon, not a property of the casing."
+          "feedback": "The casing does not absorb light in this way. Well below the threshold voltage the electrons do not receive enough energy, so hardly any photons are produced. The threshold voltage is the condition for producing a photon, not a property of the casing."
         }
       ]
     },
@@ -103,7 +103,7 @@
     {
       "id": "fy8-6-L2-01",
       "level": 2,
-      "text": "The peak of the spectrum of a blue LED is at the wavelength $470\\,\\text{nm}$. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Estimate how great a voltage must at least be connected to the LED for it to start to emit light. Give the answer in volts.",
+      "text": "The peak of the spectrum of a blue LED is at the wavelength $470\\,\\text{nm}$. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Estimate the threshold voltage of the LED with the model $eU_\\text{k} = \\tfrac{hc}{\\lambda}$. Give the answer in volts.",
       "answer": 2.64,
       "unit": "V",
       "tolerance": 0.02

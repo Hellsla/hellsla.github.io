@@ -60,19 +60,19 @@
         {
           "text": "Keskimäärin tasan yksi; muut karkaavat tai absorboituvat.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Kun säätösauvat olivat $25\\,\\%$ sisällä, kasvukerroin oli $k = 1{,}00$ ja sukupolvessa $20$ neutroneja oli $934$, lähellä alun $1000$:ta. Sauvat ulos vedettyinä ($k = 1{,}20$) määrä kasvoi $39\\,387$:ään ja $50\\,\\%$ sisällä ($k = 0{,}80$) putosi $7$:ään."
+          "feedback": "Mallissa käy juuri näin. Kun säätösauvat olivat $25\\,\\%$ sisällä, kasvukerroin oli $k = 1{,}00$ ja sukupolvessa $20$ neutroneja oli $934$, lähellä alun $1000$:ta. Sauvat ulos vedettyinä ($k = 1{,}20$) määrä kasvoi $39\\,387$:ään ja $50\\,\\%$ sisällä ($k = 0{,}80$) putosi $7$:ään."
         },
         {
           "text": "Kaikki $2{,}5$, koska jokaisen neutronin pitää jakaa uusi ydin.",
-          "feedback": "Mallin arvot kumoavat tämän: jos neutronia kohti syntyy yli yksi uusi neutroni, ketju kasvaa. Kun sauvat olivat ulkona ($k = 1{,}20$), neutroneja oli sukupolvessa $20$ jo $39\\,387$. Tasainen teho vaatii, että joka sukupolvessa fissioita on yhtä monta, eli $k = 1$."
+          "feedback": "Mallissa käy toisin: jos neutronia kohti syntyy yli yksi uusi neutroni, ketju kasvaa. Kun sauvat olivat ulkona ($k = 1{,}20$), neutroneja oli sukupolvessa $20$ jo $39\\,387$. Tasainen teho vaatii, että joka sukupolvessa fissioita on yhtä monta, eli $k = 1$."
         },
         {
           "text": "Noin puolet eli $1{,}25$, jotta ketju pysyy hallinnassa.",
-          "feedback": "Mallin arvot kumoavat tämän: kun yksi neutroni tuottaa keskimäärin yli yhden uuden, määrä kasvaa joka sukupolvessa. Tasaisella teholla jokainen fissio aiheuttaa keskimäärin tasan yhden uuden fission; sauvojen ollessa $25\\,\\%$ sisällä ($k = 1{,}00$) neutroneja oli sukupolvessa $20$ yhä noin $1000$ ($934$)."
+          "feedback": "Mallissa käy toisin: kun yksi neutroni tuottaa keskimäärin yli yhden uuden, määrä kasvaa joka sukupolvessa. Tasaisella teholla jokainen fissio aiheuttaa keskimäärin tasan yhden uuden fission; sauvojen ollessa $25\\,\\%$ sisällä ($k = 1{,}00$) neutroneja oli sukupolvessa $20$ yhä noin $1000$ ($934$)."
         },
         {
           "text": "Ei yksikään, koska reaktori syöttää neutroneja ulkoisesta lähteestä.",
-          "feedback": "Mallin arvot kumoavat tämän: kun neutronit eivät aiheuta uusia fissioita riittävästi ($k = 0{,}80$), ketju sammuu, ja sukupolvessa $20$ neutroneja oli enää $7$. Reaktorin ketjureaktio ylläpitää itse itseään, kun jokainen fissio aiheuttaa keskimäärin yhden uuden."
+          "feedback": "Mallissa käy toisin: kun neutronit eivät aiheuta uusia fissioita riittävästi ($k = 0{,}80$), ketju sammuu, ja sukupolvessa $20$ neutroneja oli enää $7$. Reaktorin ketjureaktio ylläpitää itse itseään, kun jokainen fissio aiheuttaa keskimäärin yhden uuden."
         }
       ]
     },
@@ -91,19 +91,19 @@
         {
           "text": "Noin $3000$, koska kasvu kertautuu sukupolvesta toiseen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: sarjassa 1 neutroneja oli $1437$ sukupolvessa $10$, $1987$ sukupolvessa $20$ ja $3264$ sukupolvessa $30$. Mallin ennuste on $1000 \\cdot 1{,}04^{30} \\approx 3243$. Kun lisäys on aina $4\\,\\%$ senhetkisestä määrästä, kasvu kiihtyy."
+          "feedback": "Mallissa käy juuri näin: sarjassa 1 neutroneja oli $1437$ sukupolvessa $10$, $1987$ sukupolvessa $20$ ja $3264$ sukupolvessa $30$. Mallin ennuste on $1000 \\cdot 1{,}04^{30} \\approx 3243$. Kun lisäys on aina $4\\,\\%$ senhetkisestä määrästä, kasvu kiihtyy."
         },
         {
           "text": "Noin $1040$, koska $4\\,\\%$ on pieni ylitys.",
-          "feedback": "Mallin arvot kumoavat tämän: sukupolvessa $30$ neutroneja oli $3264$. Neljän prosentin kasvu toistuu jokaisessa sukupolvessa, joten määrä kerrotaan $30$ kertaa luvulla $1{,}04$: $1{,}04^{30} \\approx 3{,}2$."
+          "feedback": "Mallissa käy toisin: sukupolvessa $30$ neutroneja oli $3264$. Neljän prosentin kasvu toistuu jokaisessa sukupolvessa, joten määrä kerrotaan $30$ kertaa luvulla $1{,}04$: $1{,}04^{30} \\approx 3{,}2$."
         },
         {
           "text": "Noin $2200$, koska joka sukupolvessa tulee $40$ neutronia lisää.",
-          "feedback": "Mallin arvot kumoavat tämän: sukupolvessa $30$ neutroneja oli $3264$, ei $2200$. Lisäys on $4\\,\\%$ *senhetkisestä* määrästä, joten se kasvaa ketjun kasvaessa: ensin $40$, sukupolven $20$ jälkeen jo noin $80$ neutronia sukupolvessa."
+          "feedback": "Mallissa käy toisin: sukupolvessa $30$ neutroneja oli $3264$, ei $2200$. Lisäys on $4\\,\\%$ *senhetkisestä* määrästä, joten se kasvaa ketjun kasvaessa: ensin $40$, sukupolven $20$ jälkeen jo noin $80$ neutronia sukupolvessa."
         },
         {
           "text": "Yli miljoona, koska ketju kasvaa räjähdysmäisesti heti, kun $k > 1$.",
-          "feedback": "Mallin arvot kumoavat tämän: sukupolvessa $30$ neutroneja oli $3264$. Kasvu on eksponentiaalista, mutta kun $k$ on vain hieman yli $1$, se on alussa hidasta. Miljoonaan päästäisiin vasta noin $176$ sukupolven kuluttua."
+          "feedback": "Mallissa käy toisin: sukupolvessa $30$ neutroneja oli $3264$. Kasvu on eksponentiaalista, mutta kun $k$ on vain hieman yli $1$, se on alussa hidasta. Miljoonaan päästäisiin vasta noin $176$ sukupolven kuluttua."
         }
       ]
     },
@@ -328,7 +328,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Miksi energiaa vapautuu sekä silloin, kun uraaniydin jakautuu, että silloin, kun vetyytimet yhtyvät heliumiksi?",
+      "prompt": "Miksi energiaa vapautuu sekä silloin, kun uraaniydin jakautuu, että silloin, kun vety-ytimet yhtyvät heliumiksi?",
       "choices": [
         {
           "text": "Kummassakin tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden.",

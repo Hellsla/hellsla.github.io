@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f37b2e4989310e9f
+CONTENT-HASH: a52372b9140f6ecf
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi-easy/FY4/fy4-15/lesson.md:231 — "tai $P$ on ajan keskiteho" is unclear for an S2 reader (which time?). — "Energia on teho kertaa aika, $E = Pt$. Tällöin teho on vakio, tai $P$ on keskiteho kyseisen ajan aikana."
 
 ## Checked
-- Delta: the hint's product is split between two math spans; the factors are unchanged.
-- The learning objective now says the power depends strongly on the wind speed; it no longer states the third-power law in advance.
-- The feedback for the 'eight times' option still repairs the error (speed is squared) and now ties it to one cubic metre of air, without revealing the third power.
-- Read the packet diff, the first question's feedback and the latest lesson.md wording changes in git; no captures, so the line breaks were not viewed.
+- Delta only (lesson.md diff in the packet); captures and simulation not needed.
+- "Teho on kymmeniä megawatteja tai jopa yli sata megawattia" fits "satoja kuutiometrejä" at 24 m and replaces the overstatement; reads clearly.
+- Stop-and-think answer now states the needed condition (same flow and efficiency); the reason through mgh still follows.
+- Summary bullet now limits E = Pt to constant or average power; physics and learning path unchanged.
+- No new answer disclosed before the student acts.

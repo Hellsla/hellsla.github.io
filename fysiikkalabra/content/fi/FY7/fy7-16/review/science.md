@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8fca09a1db39b033
+CONTENT-HASH: f67a95da12671f34
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta review: the subsection on the voltage of a wireless charger moved to the core idea, words and formula unchanged, and the diff since the last report.
-- e0 = N * 2 pi f * Phi0: the conditions (sinusoidal flux, flux through one turn, peak values) are in the text beside it. It now stands after the explanation of why distance matters, and before the induction hob; nothing before it needs it, and the worked example and summary still agree with it.
-- Earlier polish items are in: number of field lines tells the flux roughly, no line through means small but not zero; flux falls steeply at distances below the coil radius (half left at about 9 mm); the glass does not heat up by itself.
-- lesson-answers.py: e0 4.404 V at 3 mm, 0.869 V at 20 mm, share 19.74 %, as the texts say.
+- Delta: the prompt of `johtopaatos-koko` now asks how the gap must compare with the coil size, so criterion 3 and the model answer match the task; the previous Blocking finding is fixed.
+- The conclusion is physically right and within reach of the student's own tables (experiments 1 and 2).
+- Recomputed with my own Neumann integral: 4.40 / 1.96 / 0.869 / 0.445 V at 3 / 10 / 20 / 30 mm; 0.285 / 0.869 / 1.21 / 1.25 / 1.23 V at R1 = 10 / 20 / 30 / 35 / 40 mm, as in both model answers.
+- `johtopaatos` asks exactly what its two criteria require; each block follows its own experiment.

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b39073d9c9065146
+CONTENT-HASH: 0673f507d2e95110
 
 ## Blocking
 (none)
 
 ## Polish
-- content/en/FY4/fy4-17/exercises/exercises.json, fy4-17-L2-06 — 'draught' may be new to students — add '(how deep the hull reaches under water)'.
-- content/en/FY4/fy4-17/exercises/exercises.json, fy4-17-L1-07 feedback — 'no other force' could be read to exclude the weight — 'no force besides weight and buoyancy'.
+- content/en/FY4/fy4-17/exercises/solutions.md:215 (fy4-17-L2-07) — "because the density of air is known to two decimals" skips a step — write "one decimal: $m_1 = 11.1\,\text{kg}$ is known to one decimal, because the density of air is known to two decimals and is multiplied by $10.0\,\text{m}^3$."
 
 ## Checked
-- Delta: L1-04 now places the balloon outdoors at 0 °C, consistent with the air density.
-- L1-06 says 'body' instead of 'metal body', which no longer narrows the answer.
-- True/false feedback adds the no-other-force condition, which is correct.
-- New lifting-task mistake values match their feedback and do not overlap 4000 kg/m³.
-- The ship question uses the correct term for draught.
+- "Pointing up and ending at the bottom surface" describes the upward push from below consistently in solutions and figure descriptions.
+- Answers 4900 m³ and 9.1 kg agree with their solutions; 1.0·10⁴ m³ is within the 2 % tolerance of 10098 m³ and its precision is explained.
+- The volume solution now shows the substitution with densities and units.
+- Removing "drawn in kN" takes nothing a student needs: the diagrams carry force symbols.
+- Delta only (diff, task texts, previous report); no captures opened.

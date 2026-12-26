@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: da5a7cf5540e9416
+CONTENT-HASH: bae5f22d6befd93b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md line 226 (1-10) — "enintään noin $\pm 4\,\%$": "±" clashes with "enintään" — write "enintään noin $4\,\%$".
+- none
 
 ## Checked
-- Delta: rebuilt page at 390 px, tasks 1-10, 1-17, 1-23 and 1-14 with solutions open (1-10 and 1-14 re-checked after edits made during the review). Units in LaTeX, chains aligned, nothing clipped.
+- Delta: task 1-16 from own element renders of the current preview, details open, 360 and 390 px (360 opened) and 1280 px: "Astronomiset yksiköt" reads well, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

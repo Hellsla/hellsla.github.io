@@ -48,7 +48,7 @@ def leds():
         for yy in (b - dU2, b + dU2): f.line(ax.X(a) - 7, ax.Y(yy), ax.X(a) + 7, ax.Y(yy), COLD, 2.5)
         ax.point(a, b, COLD, 3.5)
     ax.guide(5.0, S2 * 5.0 + B2); ax.guide(6.8, S2 * 6.8 + B2)
-    f.tex(ax.X(2.6) + 22, ax.Y(0.6), r"\text{ekstrapolointi}", "start", MUTED, size=20, bg=True)
+    f.tex(ax.X(2.6) + 22, ax.Y(0.6), r"\text{ekstrapolointi}", "start", "#5f6874", size=20, bg=True)
     f.tex(ax.X(6.8) + 8, ax.Y(S2 * 6.8 + B2) + 26, r"(6{,}8;\ 2{,}78)", "start", INK, size=20, bg=True)
     f.tex(ax.X(5.0) + 10, ax.Y(S2 * 5.0 + B2) + 26, r"(5{,}0;\ 2{,}02)", "start", INK, size=20, bg=True)
     return f.svg()

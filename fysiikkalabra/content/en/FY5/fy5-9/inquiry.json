@@ -55,16 +55,16 @@
       "choices": [
         {
           "text": "The period increases, because the body has to travel a longer distance.",
-          "feedback": "The values of the model refute this: the period is $0.993\\,\\text{s}$ with both the $5\\,\\text{cm}$ and the $10\\,\\text{cm}$ amplitude. The distance does double, but so does the greatest speed, from $0.316\\,\\text{m/s}$ to $0.632\\,\\text{m/s}$, because farther out the spring pulls with twice the force."
+          "feedback": "In the model, something different happens: the period is $0.993\\,\\text{s}$ with both the $5\\,\\text{cm}$ and the $10\\,\\text{cm}$ amplitude. The distance does double, but so does the greatest speed, from $0.316\\,\\text{m/s}$ to $0.632\\,\\text{m/s}$, because farther out the spring pulls with twice the force."
         },
         {
           "text": "The period decreases, because the force of the spring is greater.",
-          "feedback": "The values of the model refute this: the period stays at $0.993\\,\\text{s}$. A greater force gives a greater speed, but the body also has to travel twice the distance, and these cancel each other exactly."
+          "feedback": "In the model, something different happens: the period stays at $0.993\\,\\text{s}$. A greater force gives a greater speed, but the body also has to travel twice the distance, and these cancel each other exactly."
         },
         {
           "text": "The period stays the same.",
           "correct": true,
-          "feedback": "The values of the model support this: the period is $0.993\\,\\text{s}$ with both amplitudes. With double the amplitude the spring pulls with double the force at every corresponding point, and the greatest speed doubles to $0.632\\,\\text{m/s}$. The longer distance is covered at a greater speed in the same time."
+          "feedback": "This is exactly what happens in the model: the period is $0.993\\,\\text{s}$ with both amplitudes. With double the amplitude the spring pulls with double the force at every corresponding point, and the greatest speed doubles to $0.632\\,\\text{m/s}$. The longer distance is covered at a greater speed in the same time."
         }
       ]
     },
@@ -82,16 +82,16 @@
       "choices": [
         {
           "text": "The period decreases, because a greater weight acts on a heavier bob and pulls it down faster.",
-          "feedback": "The values of the model refute this: the period is $2.010\\,\\text{s}$ for all the masses. A greater force acts on a heavier bob, but it is just as much harder to accelerate, so the acceleration $a = \\tfrac{F}{m}$ is the same, as in free fall."
+          "feedback": "In the model, something different happens: the period is $2.010\\,\\text{s}$ for all the masses. A greater force acts on a heavier bob, but it is just as much harder to accelerate, so the acceleration $a = \\tfrac{F}{m}$ is the same, as in free fall."
         },
         {
           "text": "The period increases, because a heavy bob is slow to start and slow to stop.",
-          "feedback": "The values of the model refute this: the period stays at $2.010\\,\\text{s}$. It is true that the inertia is greater, but the restoring force, the component of the weight along the path, also grows with the mass. When both grow tenfold, the acceleration does not change."
+          "feedback": "In the model, something different happens: the period stays at $2.010\\,\\text{s}$. It is true that the inertia is greater, but the restoring force, the component of the weight along the path, also grows with the mass. When both grow tenfold, the acceleration does not change."
         },
         {
           "text": "The period stays the same.",
           "correct": true,
-          "feedback": "The values of the model support this: the period is $2.010\\,\\text{s}$ with both the $0.10\\,\\text{kg}$ and the $1.0\\,\\text{kg}$ bob. The weight and the inertia grow in the same proportion, so the acceleration and the whole motion stay the same. Only the energy grows tenfold."
+          "feedback": "This is exactly what happens in the model: the period is $2.010\\,\\text{s}$ with both the $0.10\\,\\text{kg}$ and the $1.0\\,\\text{kg}$ bob. The weight and the inertia grow in the same proportion, so the acceleration and the whole motion stay the same. Only the energy grows tenfold."
         }
       ]
     },
@@ -382,6 +382,21 @@
       }
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Design your own experiment",
+      "prompt": "Investigate what the period of a spring oscillator depends on. Choose one quantity that you change, and write down your prediction first. Decide which quantities you keep the same and which three values you try. Record the periods in a table. Does the result agree with your prediction, and how would you check it with a real spring?",
+      "model": "I predict that a stiffer spring pulls the body harder, so the period becomes shorter. I keep the mass ($0.50\\,\\text{kg}$) and the amplitude ($0.10\\,\\text{m}$) the same.\n\n| $k$ | $20\\,\\text{N/m}$ | $40\\,\\text{N/m}$ | $80\\,\\text{N/m}$ |\n|---|---|---|---|\n| $T$ | $0.993\\,\\text{s}$ | $0.702\\,\\text{s}$ | $0.497\\,\\text{s}$ |\n\nThe period becomes shorter as the spring constant increases. It is not, however, inversely proportional to the spring constant: when $k$ becomes four times as large, $T$ halves ($0.993\\,\\text{s} : 0.497\\,\\text{s} \\approx 2.0$). The result agrees with the formula $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$.\n\nThe numbers are values of the model, not measurements. With a real spring I would time ten periods and divide the time by ten, so that the error of starting and stopping is shared over ten periods. I would repeat the measurement with three springs whose spring constants I have determined with weights. Friction and the mass of the spring itself may change the result, because the model does not take them into account.",
+      "criteria": [
+        "The answer states a prediction, one quantity that is changed and the quantities that are kept the same.",
+        "The answer gives the periods for three different values.",
+        "The answer compares the result with the prediction and says how the period depends on the chosen quantity.",
+        "The answer suggests how the result could be checked with a real spring."
+      ]
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -392,7 +407,7 @@
         "koe-3",
         "koe-4"
       ],
-      "prompt": "Write, on the basis of your tables: which quantities changed the period of the mass on a spring and which did not? What about the pendulum? By what factor did the period change when the mass or the length was quadrupled? Why does the mass matter for the spring but not for the pendulum?",
+      "prompt": "Write, on the basis of your tables: which quantities changed the period of the mass on a spring and which did not? What about the pendulum? By what factor did the period change when the mass or the length was quadrupled? Why does the mass matter for the spring but not for the pendulum? Also say whether the numbers are model values or measured results, and name one assumption of the model.",
       "model": "The period of the mass on a spring stayed at $0.993\\,\\text{s}$ when the amplitude increased from $0.05\\,\\text{m}$ to $0.10\\,\\text{m}$; the greatest speed doubled and the energy quadrupled. When the mass quadrupled from $0.50\\,\\text{kg}$ to $2.00\\,\\text{kg}$, the period doubled to $1.99\\,\\text{s}$. The period of the pendulum was $2.01\\,\\text{s}$ for all the masses, but when the length quadrupled from $0.25\\,\\text{m}$ to $1.00\\,\\text{m}$, the period doubled from $1.00\\,\\text{s}$ to $2.01\\,\\text{s}$. So the period is proportional to the square root of the mass or of the length. For the spring the mass matters because the force of the spring does not grow with the mass; for the pendulum the restoring force is a part of the weight and grows with the mass. The values are calculated by the model, without friction and air resistance.",
       "criteria": [
         "I stated with numbers that the amplitude did not change the period of the spring and the mass did not change the period of the pendulum.",
@@ -522,7 +537,7 @@
           "feedback": "The period is in the denominator of the formula squared: $g = \\tfrac{4\\pi^2 l}{T^2}$."
         }
       ],
-      "solution": "**Given:** length of the pendulum $l = 1.000\\,\\text{m}$, period $T = (2.004 \\pm 0.02)\\,\\text{s}$, small swings\n\n**Find:** the acceleration of free fall $g$ in $\\text{m/s}^2$\n\n**Principle:** For small swings the period of a pendulum depends only on the length and the acceleration of free fall, so when the length and the period have been measured, the acceleration of free fall can be solved. A starting angle of about $5^\\circ$ is so small that the error of the small-angle formula is below $0.1\\,\\%$.\n\n**Formula:** $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, so $T^2 = \\dfrac{4\\pi^2 l}{g}$ and $g = \\dfrac{4\\pi^2 l}{T^2}$\n\n**Conversions:** The length is in metres and the time in seconds, so no conversions are needed.\n\n**Substitution:** $g = \\dfrac{4\\pi^2 \\cdot 1.000\\,\\text{m}}{(2.004\\,\\text{s})^2} = \\dfrac{39.48\\,\\text{m}}{4.016\\,\\text{s}^2} = 9.830\\,\\text{m/s}^2$\n\n**Answer:** $g \\approx 9.8\\,\\text{m/s}^2$. The uncertainty of the period is about $1\\,\\%$, and because $T$ is squared in the formula, the uncertainty of $g$ is about $2\\,\\%$: with $T = 2.024\\,\\text{s}$ and $T = 1.984\\,\\text{s}$ we get $9.64\\,\\text{m/s}^2$ and $10.03\\,\\text{m/s}^2$. The result is therefore given to two significant figures, $g = (9.8 \\pm 0.2)\\,\\text{m/s}^2$.\n\n**Reasonableness:** The table value $9.81\\,\\text{m/s}^2$ is within the uncertainty interval. A more accurate result is obtained by measuring the period with several lengths and determining the acceleration of free fall from the slope of the $(l, T^2)$ graph; that is done in the investigation *Determining the acceleration of free fall with a pendulum*."
+      "solution": "**Given:** length of the pendulum $l = 1.000\\,\\text{m}$, period $T = 2.004\\,\\text{s}$ (uncertainty $0.02\\,\\text{s}$), small swings\n\n**Find:** the acceleration of free fall $g$ in $\\text{m/s}^2$\n\n**Principle:** For small swings the period of a pendulum depends only on the length and the acceleration of free fall, so when the length and the period have been measured, the acceleration of free fall can be solved. A starting angle of about $5^\\circ$ is so small that the error of the small-angle formula is below $0.1\\,\\%$.\n\n**Formula:** $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, so $T^2 = \\dfrac{4\\pi^2 l}{g}$ and $g = \\dfrac{4\\pi^2 l}{T^2}$\n\n**Conversions:** The length is in metres and the time in seconds, so no conversions are needed.\n\n**Substitution:** $g = \\dfrac{4\\pi^2 \\cdot 1.000\\,\\text{m}}{(2.004\\,\\text{s})^2} = \\dfrac{39.48\\,\\text{m}}{4.016\\,\\text{s}^2} = 9.830\\,\\text{m/s}^2$\n\n**Answer:** $g \\approx 9.8\\,\\text{m/s}^2$. The uncertainty of the period is about $1\\,\\%$, and because $T$ is squared in the formula, the uncertainty of $g$ is about $2\\,\\%$: with $T = 2.024\\,\\text{s}$ and $T = 1.984\\,\\text{s}$ we get $9.64\\,\\text{m/s}^2$ and $10.03\\,\\text{m/s}^2$. The result is therefore given to two significant figures, $g = (9.8 \\pm 0.2)\\,\\text{m/s}^2$.\n\n**Reasonableness:** The table value $9.81\\,\\text{m/s}^2$ is within the uncertainty interval. A more accurate result is obtained by measuring the period with several lengths and determining the acceleration of free fall from the slope of the $(l, T^2)$ graph; that is done in the investigation *Determining the acceleration of free fall with a pendulum*."
     },
     {
       "id": "virhe",

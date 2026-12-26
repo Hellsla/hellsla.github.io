@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 461755be508f81a0
+CONTENT-HASH: 9313b045c23a4bc1
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy2-4-L3-03 Answer — carried over, outside this diff: two figures are justified by 240 J, which has three — name the 90 % efficiency as the limiting datum.
+- exercises.json:98 — the answer key of L1-07 is 9.0 kJ, while the solution now gives 9 kJ, to the nearest kilojoule — 9, if the key is shown to the student.
+- solutions.md:130 — carried over: E_o cancels from the share saved, so 240 J does not limit the result — name the 90 % efficiency as the limiting datum.
 
 ## Checked
-- L2-07 recomputed: A 1.5/2.0 = 0.75, B 400/500 = 0.80; losses 25 % and 20 % of the power taken, so the new key's reason is right and the solution states the same shares.
-- L2-07 distractors: useful power of A is 3.75 times that of B ("many times" is loose but fair), yet its efficiency is lower; losses are 0.5 kW and 0.1 kW, not equal; ratios can be compared. Exactly one option is correct, the feedback fits, and `answer` equals the key.
-- L2-08 (rewording only): 2500 W · 240 s = 600 kJ, losses 240 kJ, efficiency 360/600 = 60 %; only line 4 is wrong.
-- Hash the same at the start and the end.
+- Delta judged: the mistake values of 18 tasks, four changed solutions and one reworded task (L3-04, "overall efficiency").
+- Every mistake value recomputed from its task with the error its feedback names; all agree, e.g. 0.60 · 100 / 5 = 12 W, 9.0 · 0.050 : 0.30 = 1.5 W, 15 · 0.25 = 3.75 kW, 192 : 17 = 11.3, 2.7 : 2.8 = 0.964.
+- No mistake value lies inside the tolerance of its answer.
+- L1-07: 36 − 27 = 9 kJ; decimal places decide in a subtraction, so the new reason is right.
+- L1-01: reading at least two significant digits in 400 J and 340 J is stated and fits the house rule.
+- L2-05: "greatest light power" is more exact than "most light".
+- Boiler: 80 : (40.6 · 2.5) = 0.788, that is 79 %.
+- L3-03: 1 − 0.25 : 0.90 = 72.2 %; subtraction of the efficiencies gives 65.
+- No capture was opened. Hash the same at the start and the end.

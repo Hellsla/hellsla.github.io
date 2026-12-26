@@ -60,7 +60,7 @@
         {
           "text": "Paino kolminkertaistuu.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. $10\\,\\text{kg}$ painaa Maassa $98{,}1\\,\\text{N}$ ja $30\\,\\text{kg}$ painaa $294\\,\\text{N}$, eli kolme kertaa enemmän. Samassa paikassa paino on suoraan verrannollinen massaan."
+          "feedback": "Mallissa käy juuri näin. $10\\,\\text{kg}$ painaa Maassa $98{,}1\\,\\text{N}$ ja $30\\,\\text{kg}$ painaa $294\\,\\text{N}$, eli kolme kertaa enemmän. Samassa paikassa paino on suoraan verrannollinen massaan."
         },
         {
           "text": "Paino kasvaa, mutta vähemmän kuin kolminkertaiseksi, koska jousi jäykistyy venyessään.",
@@ -92,7 +92,7 @@
         {
           "text": "Massa pysyy $10\\,\\text{kg}$:na, ja paino kasvaa noin 2,5-kertaiseksi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Massa on joka paikassa $10\\,\\text{kg}$, mutta paino on Maassa $98{,}1\\,\\text{N}$ ja Jupiterissa $248\\,\\text{N}$. Paino kertoo kappaleen ja taivaankappaleen välisen vuorovaikutuksen voimakkuuden. Vuorovaikutus on Jupiterissa voimakkaampi."
+          "feedback": "Mallissa käy juuri näin. Massa on joka paikassa $10\\,\\text{kg}$, mutta paino on Maassa $98{,}1\\,\\text{N}$ ja Jupiterissa $248\\,\\text{N}$. Paino kertoo kappaleen ja taivaankappaleen välisen vuorovaikutuksen voimakkuuden. Vuorovaikutus on Jupiterissa voimakkaampi."
         },
         {
           "text": "Sekä massa että paino kasvavat noin 2,5-kertaisiksi.",
@@ -104,7 +104,7 @@
         },
         {
           "text": "Massa pysyy samana, mutta paino pienenee, koska Jupiter on kaasuplaneetta eikä kappaleella ole pintaa, jota vasten painaa.",
-          "feedback": "Mallin arvoissa paino kasvaa $248\\,\\text{N}$:iin. Paino ei synny siitä, että kappale painaa pintaa vasten. Se syntyy kappaleen ja taivaankappaleen välisestä vuorovaikutuksesta. Voimamittari mittaa sitä, vaikka mittarin alla ei olisi mitään."
+          "feedback": "Mallin arvoissa paino kasvaa $248\\,\\text{N}$:iin. Paino ei synny siitä, että kappale painaa pintaa vasten. Se syntyy kappaleen ja taivaankappaleen välisestä vuorovaikutuksesta. Paikallaan pidetty voimamittari mittaa sitä, vaikka mittarin alla ei olisi mitään."
         }
       ]
     },
@@ -136,7 +136,8 @@
       "measure": [
         {
           "key": "G",
-          "label": "G (N)"
+          "label": "G (N)",
+          "decimals": 1
         }
       ],
       "min": 2,
@@ -179,7 +180,8 @@
         },
         {
           "key": "G",
-          "label": "G (N)"
+          "label": "G (N)",
+          "decimals": 1
         }
       ],
       "min": 2,
@@ -362,7 +364,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Massa ja paino arkikielessä",
-      "prompt": "Kaupan vaaka näyttää pullolliselle vettä lukeman $1{,}5\\,\\text{kg}$. Mikä seuraavista väitteistä on fysiikan kannalta oikein?",
+      "prompt": "Kaupan vaaka näyttää pullolliselle vettä lukeman $1{,}5\\,\\text{kg}$. Pullon oma massa jätetään huomiotta. Mikä seuraavista väitteistä on fysiikan kannalta oikein?",
       "choices": [
         {
           "text": "Veden paino on $1{,}5\\,\\text{kg}$, koska kilogramma on painon yksikkö.",

@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 98442d204288d1c8
+CONTENT-HASH: e0650cef3f15556e
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Hash the same at the start and the end.
-- The diff: seven `mistakes` hints. Values recomputed as the percentage part alone: 0,0623 V; 1,463 mA; 0,007935 V; 0,0299 V; 2 %; 0,000875 A; L2-04: 0 V. None lies inside its answer's tolerance.
-- Answers recomputed: 0,0823 V; 1,663 mA; 0,009935 V; 0,0499 V; 10,57 %; 0,001075 A.
-- Numbers and formulas of the whole set compared with the fi set by script: the same, apart from added explanations that were read.
+- Delta review: the diff and the tasks it touches read; hash the same at the start and the end.
+- Changed answers recomputed with my own formulas: L2-03 ratio 3.20, L3-02 sum 0.1522 V, L3-05 difference 2.90 ohm, range limits 11.2 / 29.25 / 209 mV. All agree.
+- 0.15 A lies on a grid line of the figure (0.05 A grid); the battery-voltage explanation is taught in the lesson's text.
+- Mistake values are the results of the errors their feedback names (percent part alone, rounded limits).
+- Answers, tolerances, units and mistake values compared by script in fi, fi-easy and en: identical.
+- answers.py run; answers of tasks outside the diff were printed, not recomputed.

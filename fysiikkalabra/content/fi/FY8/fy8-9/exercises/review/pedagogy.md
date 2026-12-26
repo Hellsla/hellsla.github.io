@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c286fc176bd43388
+CONTENT-HASH: e3cdcd4e56e6c837
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY8/fy8-9/exercises/exercises.json:576 — ”Jäljelle jäävät osuudet” does not say which shares — ”Kummankin prosessin jälkeen jäljelle jäävät osuudet kerrotaan keskenään, ...”
+None.
 
 ## Checked
-- L3-04 card and solution: multiplying the remaining fractions gives the sum of the constants (brief's N = N0 e^(-λt)); it repeats what the card already gave, so nothing new is disclosed.
-- Answer, data and unit unchanged; layout checks in the packet pass.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: the counting task now states $\sqrt{N}$ as the standard deviation and the solution converts it to a rate; clear, data given in the task.
+- Effective half-life: task and solution now show why the decay constants add (remaining fractions multiply); followable step by step.
+- Activity principle defines $\lambda$ per unit time; the daily-decay check ($1 - e^{-86\,400 \cdot 10^{-6}} \approx 0{,}083$, $0{,}917^8 \approx 0{,}50$) is consistent.
+- Order-of-magnitude solution explains the threshold near 3 and names the earlier chapter.
+- Levels and figures unchanged.
+- Round: 1.

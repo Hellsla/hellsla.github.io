@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: fb05fd017b4d3db2
+CONTENT-HASH: f55fd638671e14f8
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY5/fy5-4/lesson.md (Nyppylä ja notko) — "nyppylä" ja "notko" selittämättä ensimmäisessä käytössä — "Nyppylä on pieni mäki. Notko on tien kuoppa kahden mäen välissä."
-- content/fi-easy/FY5/fy5-4/lesson.md (Yleinen virhekäsitys) — noin 170 sanan kappale — jaa ennen kohtia "Auton mukana kääntyvässä" ja "Toinen virhe".
+- lesson.md:147 — "nyppylä" ja "notko" selittämättä ensimmäisessä käytössä — "Nyppylä on pieni mäki. Notko on tien matala kohta."
+- lesson.md:265 — Yleinen virhekäsitys on yksi hyvin pitkä kappale — jaa ennen kohtia "Auton mukana kääntyvässä" ja "Toinen virhe".
+- inquiry.json:132 — "lähtökitka" käytetään simulaation käyttöohjeessa selittämättä — "Jos tarvittava kitka on suurempi kuin lähtökitka (lepokitkan suurin arvo), auto alkaa liukua."
+- inquiry.json:193 — 2 %:n toleranssi hyväksyy arvon 15,7 m/s, jonka ratkaisu sanoo jo liian suureksi — pienennä toleranssia tai muuta perustelua (myös suomenkielisessä lähteessä).
 
 ## Checked
-- Full review: selkeä suomi in lesson, inquiry, exit ticket and sim spec; same physics and path as the Finnish text.
-- Difficult words (tangentti, vektori, normaali, keskeisvoima, lähtökitka) explained where used.
-- Predictions precede the evidence; feedback repairs each misconception.
-- Force-diagram tasks and worked example followable; diagrams precede equations in the transfer and experiment solutions.
-- Simulation at 390 px: Finnish labels, decimal commas, nothing clipped.
+- Full review: opening question answered; slot goals covered, nothing extra.
+- Predictions precede evidence; experiment 1 (3 and 12 kN, Fmax 11.77 kN) refutes wrong options; experiment 2 covers mass.
+- Simulation run at 10, 20, 25 m/s: car holds, then drifts outward; no radial ejection.
+- Distractor diagrams each have one recognisable error with matching feedback; draw-it-yourself task present.
+- Worked example staged in seven steps and followable.
+- Transfer and check answers, hints and mistake feedback repair the usual errors.
+- Explain criteria observable; exit ticket tests the core idea.
+- Figures and simulation legible at 390 px; workload one lesson.

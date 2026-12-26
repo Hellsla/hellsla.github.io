@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 3c0c9e72722747e8
+CONTENT-HASH: e8f4839d24900da7
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- lesson.md:301–303 and meta.json:7 — still $qE = qvB_1$, $qvB_2$ and $F = qvB$, while the inquiry now writes $|q|$ — use $|q|$ here too (right as it stands for positive ions, C).
 
 ## Checked
-- As the orchestrator limited it, this round judged the change (simulation readout text, cyclotron figure colours). The packet was a full one; the unchanged parts were not re-read and rest on the previous PASS.
-- Simulation readout: sim.js computes F_m = |q|vB and F_s = |q|E from the launch speed, while the speed shown is the present one. "At launch speed" is therefore right, and it removes a real mismatch when E changes the speed. It agrees with the inquiry's calc box. The readout was checked in the built page: proton, 1.00 Mm/s, 0.20 T gives 3.20e-14 N (recomputed 3.204e-14 N).
-- Hit text: d is measured from the slit (Finnish "raon"), as in the howto box.
-- Cyclotron figure: B out of the page (green), positive particle, path (blue, the velocity colour) clockwise. F = qv x B points to the centre on both sides, so the direction is right. Radii grow as the square root of the number of half turns. Only colours changed.
-- lesson-answers.py runs and its values match r = 5.22 cm and d = 10.44 cm.
-- Follow-up delta: the label q > 0 of the cyclotron figure moved to just below the particle, inside the innermost turn. Path, field and arrows are unchanged.
+- batch delta review: |q| in the magnitudes of the forces and in r = mv : (|q|B) is right for both signs, and qU stays for the positive ions' work; recomputed 10.4 and 20.9 cm, alpha 4.8e-14 N on both forces, boron 0.2252 T, alpha 6.22 cm; "pistemäinen varaus levossa" gives the no-force claim its condition; the new question on model values has its criterion and its line in the model answer; each prediction has one correct option and the new openings fit right and wrong options. The approved figures were not judged. Hash identical at the start and the end.

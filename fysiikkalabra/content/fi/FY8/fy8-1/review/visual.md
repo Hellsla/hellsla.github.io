@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d29d8efb185cd922
+CONTENT-HASH: 1486840e08b74023
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md, "Aaltomalli ei selitä havaintoja" — new formula $I = P/A$ uses a solidus; house style keeps a fraction — $I = \tfrac{P}{A}$.
+(none)
 
 ## Checked
-- batch delta review: fig 1–5 and sim at 390, theory-1280 1–5, stage-selita-390-1; the new intensity sentence renders and wraps cleanly.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+- batch delta review: fig-1 to fig-5 and sim at 390 px, fig-row at 1280 px, stage-selita-390-1 (changed sentence on P and A): renders, nothing clipped, labels legible.

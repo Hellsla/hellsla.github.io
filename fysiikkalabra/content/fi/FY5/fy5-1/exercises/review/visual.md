@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 737900f74c9591b3
+CONTENT-HASH: 699efa377610c9b7
 
 ## Blocking
 (none)
@@ -8,9 +8,9 @@ CONTENT-HASH: 737900f74c9591b3
 (none)
 
 ## Checked
-- Delta. Captures current for this hash.
-- contact-5 and contact-6 (1-7 text, 1-18 changed reasonableness sentence, layout of all levels); full size open-exercises-1280-7 (approved fy5-1/ex-mutteri drawing: labels, arrow, angle and dimension clear).
-- The new wrong-answer feedback texts are not shown in captures; wording judged from the diff.
+- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
+- 1280: 1-1, 1-14 (text, rounded-up answer), 1-18 (30°, chain, reasonableness); 390: 1-14.
+- Wrong-answer feedback stays hidden; not judged visually.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

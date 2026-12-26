@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 951ad66b04fd607b
+CONTENT-HASH: 2d340e00d33e1ccb
 
 ## Blocking
+None.
 
 ## Polish
-- lessons/FY5/fy5-1/figures.py (ovi) — the dashed arc has no arrowhead, although the description says it shows which way the door opens; add an arrowhead at its upper end.
-- inquiry.json:161 (exp-1 question) — add to the first hint "At the smallest loosening force the moment is exactly the one the nut requires."
+- itsearvio/en.json:51 — self-assessment says "torque" and "net torque"; the chapter teaches only "moment". — "I can calculate the moment of a force and identify the lever arm in a picture." / "I can calculate a moment also for a force at an angle." / "I can calculate the net moment using signs."
+- content/en/FY5/fy5-1/inquiry.json:59 — Prediction 1 feedback gives "30 Nm" after two records, which is the answer to Experiment 1's question. — Say "the product of the force and the distance is the same in both".
+- content/en/FY5/fy5-1/inquiry.json:184 — Experiment 2 (the only test of Prediction 2, oblique force) is folded under "More to investigate". — Add "core": true.
+- content/en/FY5/fy5-1/lesson.md:45 — 143-word paragraph. — Break before "When the force is perpendicular".
 
 ## Checked
-- Full packet read: lesson, inquiry, exit ticket.
-- New door figure (390 px): three equally long arrows; "seen from above", "wall", "hinge", "handle" legible; it matches the paragraph.
-- The figure discloses no answer an activity asks for.
-- Opening question answered by the experiments, conclusion and theory.
-- Both predictions can be refuted; option feedback repairs the misconceptions.
-- Worked example staged; checks and exit ticket test the core idea.
-- Terms (moment, lever arm, line of action, axis of rotation) consistent.
+- Path follows from the prerequisites; opening question answered; moment and rotation only.
+- Both predictions can be refuted; boundary force is found by trial, so the constant product is discovered.
+- Lever-arm, direction and sign figures sit by their text and are legible at 390 px.
+- Worked example: seven stages, one step each.
+- Option and mistake feedback repairs force-only, full-distance, cosine and missing-sign errors.
+- Phone and 1280 px simulation captures: controls, readout and dots understandable; M hidden in Experiment 1.
+- Checks and exit ticket test the core idea; workload one lesson.

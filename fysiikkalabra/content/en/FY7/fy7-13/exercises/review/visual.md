@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 49404137ca7eaddf
+CONTENT-HASH: 47ab59517c9f9e15
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] solutions.md fy7-13-L2-03, Given (not changed here) — "separation of the maxima ±1 66.8 cm" can be read as ±166.8 cm (same pattern, "±1 89 mm", later) — write "separation of the maxima $k = \pm 1$: $66.8\,\text{cm}$".
 
 ## Checked
-- Delta: fy7-13 open-exercises captures at 1280 px (montage 13-13 to 13-18): choice feedback, chains and answers legible.
-- Captures predate only the `$…$` wrapping of hidden feedback strings (their stamp equals the HEAD hash; git diff shows nothing else).
-- Feedback strings shown only after a wrong answer were read in the packet diff, not in captures.
+- Delta: own 390 px renders of the current preview, solutions open: 13-13 (L2-03), 13-20 (L2-10, with figure), 13-25 (L3-05, with table).
+- 595 lines per millimetre, the shortened formula block and the N = 1 mm : d form render cleanly; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5
+illustrations 5 · typography 4 · Finnish n/a (English: 5) · accessibility 5

@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dd4a32ae9241c78b
+CONTENT-HASH: b86da5e4be228edf
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- fy3-10-L2-10 text: the task asks to estimate n and only then defines the order of magnitude; optional: say that the order of magnitude of n is asked.
+None.
 
 ## Checked
-- Only the changed sentence in the task text of fy3-10-L2-10 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.
+- Delta: intermediate values in L3-04, L3-05 and L1-09 now carry more digits, so a student recomputing each step gets the shown results (12,2868 - 5,3183 = 6,9685; 105,45 mol gives 7,379 m³).
+- Final answers, rounding statements and the steps themselves are unchanged and still follow.
+- The teacher-approved text change in exercises.json was not re-judged.
+- Judged from the packet diff; captures not opened.

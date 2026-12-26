@@ -153,7 +153,7 @@ In a substance with refractive index $n$, light travels at the speed $v = c : n$
 ```latex
 t = \frac{s}{v} = \frac{n s}{c}
 ```
-where $c = 3.00 \cdot 10^8\,\text{m/s}$ is the speed of light in a vacuum. In the glass of a fibre $n \approx 1.47$, so light travels at about $2.04 \cdot 10^8\,\text{m/s}$, which is about two thirds of the speed of light in a vacuum. The formula gives the travel time of a ray along the axis of the fibre. A ray that zigzags travels a slightly longer distance and arrives slightly later.
+where $c = 3.00 \cdot 10^8\,\text{m/s}$ is the speed of light in a vacuum. In the glass of a fibre $n \approx 1.47$, so light travels at about $2.04 \cdot 10^8\,\text{m/s}$, which is about two thirds of the speed of light in a vacuum. The formula gives the travel time of a ray along the axis of the fibre. A ray that zigzags travels a slightly longer distance and arrives slightly later. The formula is a simple model: the speed of a real pulse (the group velocity) is only approximately $c : n$, and the pulse spreads out on the way, because different paths and wavelengths take different times.
 
 ## Worked example
 The core of an optical fibre has a refractive index of $1.48$ and the cladding $1.46$. What is the critical angle at the boundary between the core and the cladding? A ray travelling in the core meets the boundary at an angle of incidence of $83^\circ$. Does it stay in the core?

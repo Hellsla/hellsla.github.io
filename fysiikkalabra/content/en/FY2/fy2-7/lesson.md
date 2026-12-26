@@ -29,7 +29,7 @@ The **electricity grid** carries electrical energy from the power plant to the h
 
 ### Why long distances use high voltage
 
-Electric current tells how much electric charge flows through a wire in a second; its unit is the ampere ($\text{A}$). Voltage tells how much energy each amount of charge carries with it; its unit is the volt ($\text{V}$). The power transferred depends on both: the more energy each charge carries, the less charge needs to flow. The same power can be transferred in two ways: with a low voltage and a large electric current, or with a high voltage and a small electric current. A wire gets hotter the larger the current in it is, and the energy used for heating is a loss. So long distances are covered with a high voltage, which keeps the current and the loss small. The exact connection between voltage, current and loss belongs to later courses on electricity.
+Electric current tells how much electric charge flows through a wire in a second; its unit is the ampere ($\text{A}$). Voltage tells how much energy is transferred per unit of electric charge; its unit is the volt ($\text{V}$). The power transferred depends on both: the more energy is transferred per unit of charge, the less charge needs to flow. The same power can be transferred in two ways: with a low voltage and a large electric current, or with a high voltage and a small electric current. A wire gets hotter the larger the current in it is, and the energy used for heating is a loss. So long distances are covered with a high voltage, which keeps the current and the loss small. The exact connection between voltage, current and loss belongs to later courses on electricity.
 
 The figure is a schematic and not to scale: the conductor is the same in both.
 
@@ -96,7 +96,7 @@ In the low-voltage line. There the current is larger, and a larger current heats
 
 In the electricity grid some of the electrical energy is converted into heat in the wires and other equipment, and this is transferred to the surroundings. In the district heating network, energy is transferred as heat from the hot water through the pipes and insulation to the surroundings. In both cases the users get less energy than is fed into the network. This is called **transmission loss**. The energy does not disappear (chapter *Forms of energy and conservation of energy*), but the loss is useless to the user.
 
-In Finland the losses of the electricity grid in 2024 were about $4\,\%$ of electricity consumption, when consumption was about $83\,\text{TWh}$ (Finnish Energy, Sähkövuosi 2024). In this chapter consumption is used as the energy sent into the electricity grid, so $4\,\%$ is a share of it. About $36\,\text{TWh}$ was supplied to the district heating network in 2024 and about $32.7\,\text{TWh}$ was used by customers, so about $9\,\%$ was left on the way (Finnish Energy, Kaukolämpötilasto 2024; the share is calculated from the difference, so it is an estimate). The loss of district heating is relatively larger because hot water is clearly warmer than its surroundings: the greater the temperature difference to the surroundings, the more heat escapes, and heat gets through the insulation along the whole length of the pipework.
+In Finland the losses of the electricity grid in 2024 were about $4\,\%$ of electricity consumption, when consumption was about $83\,\text{TWh}$ (Finnish Energy, Sähkövuosi 2024). The consumption in the statistics also includes the losses of the grid, so in this chapter consumption is used as the energy sent into the electricity grid, and $4\,\%$ is a share of it. The users receive that much less. About $36\,\text{TWh}$ of heat was supplied to the district heating networks in 2024 and customers used about $32.7\,\text{TWh}$, so about $9\,\%$ of the energy supplied to the network was left on the way (Finnish Energy, Kaukolämpötilasto 2024; the share is calculated from the difference, so it is an estimate). The loss of district heating is relatively larger because hot water is clearly warmer than its surroundings: the greater the temperature difference to the surroundings, the more heat escapes, and heat gets through the insulation along the whole length of the pipework.
 
 ```pysahdy
 $100\,\text{GWh}$ is fed into the network and the users receive $91\,\text{GWh}$. How large is the transmission loss, and did the energy that went into the loss disappear?
@@ -120,12 +120,12 @@ Energy is also transferred in time. Wind power and solar electricity are produce
   <foreignObject x="186" y="211.5" width="116" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lower pool}$</div></foreignObject>
 </svg>
 
-In a battery the energy is stored as chemical energy. In a pumped-storage power plant water is pumped to an upper reservoir, and the water flowing down turns the machines of the power plant. In a heat store hot water stays in an insulated tank, and it is used for example in the district heating network. Electricity is not stored in large amounts as such but by converting it into another form of energy and back, and in every conversion some of the energy turns into heat.
+In a battery the energy is stored as chemical energy. In a pumped-storage power plant water is pumped to an upper reservoir, and the water flowing down turns the machines of the power plant. In a heat store hot water stays in an insulated tank, and it is used for example in the district heating network. Electricity is not stored in large amounts as such but by converting it into another form of energy and back, and in real conversions some of the energy turns into thermal energy.
 
 ```pysahdy
 In a pumped-storage power plant water is pumped to an upper reservoir and later allowed to flow down. In what form is the energy stored, and can all of it be got back as electricity?
 ---
-The energy is stored as the gravitational potential energy of the water in the upper reservoir. Not all of it comes back, because in every conversion some of the energy turns into heat.
+The energy is stored as the gravitational potential energy of the water in the upper reservoir. Not all of it comes back, because in real conversions some of the energy turns into thermal energy.
 ```
 
 ## Formula: Transmission loss

@@ -131,7 +131,10 @@
       },
       "values": {
         "pinta": {
-          "matto": "carpet"
+          "matto": "carpet",
+          "puu": "wooden floor",
+          "jaa": "ice",
+          "kitkaton": "frictionless (thought experiment)"
         }
       },
       "locked": [
@@ -141,7 +144,8 @@
       "measure": [
         {
           "key": "s",
-          "label": "s (m)"
+          "label": "s (m)",
+          "decimals": 3
         },
         {
           "key": "tl",
@@ -189,11 +193,11 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Using your measurements and the force diagram, explain why the box slides after the release although the hand no longer pushes it, and what would happen if there were no friction at all.",
+      "prompt": "Using your simulation readings and the force diagram, explain why the box slides after the release although the hand no longer pushes it, and what would happen if there were no friction at all.",
       "criteria": [
         "The answer says that after the release no forward force acts on the box: what remain are the weight, the normal force and friction.",
         "The answer says that the box slows down because of friction and that a smaller friction gives a longer sliding distance.",
-        "The answer uses a measurement result, for example the sliding distance on two surfaces or the final speed on the frictionless surface.",
+        "The answer uses a simulation reading, for example the sliding distance on two surfaces or the final speed on the frictionless surface.",
         "The answer concludes that without friction the speed would stay the same, because the net force would be zero."
       ],
       "model": "During the push the hand acts on the box, but the force ends when the hand lets go. After that the force diagram has only the weight, the normal force and friction pointing backwards. The box continues its motion because it has a velocity, and only friction changes it. In the model values the box slid $1.125\\,\\text{m}$ on the carpet ($40\\,\\text{N}$), $2.25\\,\\text{m}$ on the wooden floor ($20\\,\\text{N}$) and $4.5\\,\\text{m}$ on the ice ($10\\,\\text{N}$): when the friction is halved, the sliding distance doubles. On the frictionless surface the net force is zero, and the speed stayed at $3.0\\,\\text{m/s}$ to the end of the track. Without friction the box would therefore slide at the same speed for ever, as Newton's first law says."

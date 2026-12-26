@@ -192,7 +192,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Mistake: the number of logs has been forgotten and only the energy of one $1\\,\\text{kg}$ log has been calculated, $E = 1.6 \\cdot 10^{7}\\,\\text{J}$. Four logs were burned, so the mass is about $4\\,\\text{kg}$."
+          "feedback": "Mistake: either only the energy of one $1\\,\\text{kg}$ log, $1.6 \\cdot 10^{7}\\,\\text{J}$, has been calculated, or $6 \\cdot 10^{7}\\,\\text{J}$ has been rounded down. There are four logs, so $E \\approx 6 \\cdot 10^{7}\\,\\text{J}$, and the nearest power of ten is $10^{8}\\,\\text{J}$."
         },
         {
           "text": "$10^{8}\\,\\text{J}$",

@@ -59,7 +59,7 @@
         },
         {
           "text": "Closer to the starting place of B than to that of A, because A moves faster and gets farther in the same time.",
-          "feedback": "The values of the model support this: the bodies meet at $10\\,\\text{s}$ at the place $50\\,\\text{m}$. A has then travelled $4.0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 40\\,\\text{m}$ and B $2.0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 20\\,\\text{m}$. In the same time the distance travelled is directly proportional to the velocity.",
+          "feedback": "This is exactly what happens in the model: the bodies meet at $10\\,\\text{s}$ at the place $50\\,\\text{m}$. A has then travelled $4.0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 40\\,\\text{m}$ and B $2.0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 20\\,\\text{m}$. In the same time the distance travelled is directly proportional to the velocity.",
           "correct": true
         },
         {
@@ -94,7 +94,7 @@
         },
         {
           "text": "The velocity of the car is greater than that of the cyclist.",
-          "feedback": "The values of the model support this: at $8.0\\,\\text{s}$ the bodies are at the same place, $64\\,\\text{m}$, the velocity of the car is $2.0\\,\\text{m/s}^2 \\cdot 8.0\\,\\text{s} = 16\\,\\text{m/s}$ and that of the cyclist $6.0\\,\\text{m/s}$. The car must be faster to get past the one ahead.",
+          "feedback": "This is exactly what happens in the model: at $8.0\\,\\text{s}$ the bodies are at the same place, $64\\,\\text{m}$, the velocity of the car is $2.0\\,\\text{m/s}^2 \\cdot 8.0\\,\\text{s} = 16\\,\\text{m/s}$ and that of the cyclist $6.0\\,\\text{m/s}$. The car must be faster to get past the one ahead.",
           "correct": true
         },
         {
@@ -124,7 +124,7 @@
         {
           "text": "The lead grows first and decreases only afterwards; it is greatest when the velocities are equal.",
           "figure": "fy4-12/opt-lead-peak",
-          "feedback": "The values of the model support this: at $3.0\\,\\text{s}$ the velocities of the bodies are both $6.0\\,\\text{m/s}$ and the lead is greatest, $25\\,\\text{m}$. After that the car is faster and reduces the lead.",
+          "feedback": "This is exactly what happens in the model: at $3.0\\,\\text{s}$ the velocities of the bodies are both $6.0\\,\\text{m/s}$ and the lead is greatest, $25\\,\\text{m}$. After that the car is faster and reduces the lead.",
           "correct": true
         },
         {

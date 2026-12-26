@@ -28,7 +28,7 @@ In the simulation two spheres of $20\,\text{nC}$ at a distance of $3.0\,\text{cm
 **Conversions:** $t = 0.20\,\text{ms} = 0.20 \cdot 0.001\,\text{s} = 2.0 \cdot 10^{-4}\,\text{s}$; finally $1\,\text{kA} = 1000\,\text{A}$.
 **Substitution:** $I = \dfrac{5.0\,\text{C}}{2.0 \cdot 10^{-4}\,\text{s}} = 25\,000\,\text{A} = 25\,\text{kA}$
 **Answer:** $25\,\text{kA}$, two significant figures like the charge and the time.
-**Reasonableness:** The unit is right, $1\,\text{C/s} = 1\,\text{A}$. A charge of $5\,\text{C}$ is small, but it moves in under a millisecond, so the current is tens of thousands of amperes; the peak currents of lightning are typically of just this order of magnitude.
+**Reasonableness:** The unit is right, $1\,\text{C/s} = 1\,\text{A}$. A coulomb is a large charge, and in lightning five of them move in under a millisecond, so the current is tens of thousands of amperes; the peak currents of lightning are typically of just this order of magnitude.
 
 ## fy6-10-L1-04
 **Given:** the charges of the spheres before the contact $Q_1 = +12\,\text{nC}$ and $Q_2 = -4.0\,\text{nC}$; the spheres are identical
@@ -166,7 +166,7 @@ The slope is read from a point of the fitted line far from the origin, for examp
 **Formula:** $$\begin{aligned} F &= k q^2 \cdot \dfrac{1}{r^2} \\ s &= k q^2 \\ q &= \sqrt{\dfrac{s}{k}} \end{aligned}$$
 **Conversions:** Forces in newtons: $F = 13.6\,\text{mN} = 13.6 \cdot 10^{-3}\,\text{N}$ etc., and distances in metres: $r = 2.0\,\text{cm} = 0.020\,\text{m}$ etc.; finally $1\,\text{C} = 10^{9}\,\text{nC}$.
 **Substitution:** $q = \sqrt{\dfrac{5.50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2}{8.988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}}} = \sqrt{6.12 \cdot 10^{-16}\,\text{C}^2} = 2.47 \cdot 10^{-8}\,\text{C} = 24.7\,\text{nC}$
-**Answer:** $25\,\text{nC}$, two significant figures like the measurements; a value read from the graph can differ slightly because of the scatter.
+**Answer:** $25\,\text{nC}$, two significant figures, because the measurements scatter by several per cent; a value read from the graph can differ slightly because of the scatter.
 **Reasonableness:** The product $F r^2$ is constant if $F \propto r^{-2}$. The values of the rows are between $$\begin{aligned} &5.4 \cdot 10^{-6}\ldots 5.8 \cdot 10^{-6}\,\text{N} \\ &\cdot \text{m}^2 \end{aligned}$$, that is, they differ from each other by about $7\,\%$, which fits the measurement scatter. The charge calculated separately from each row is between $24.6\ldots 25.5\,\text{nC}$.
 
 ## fy6-10-L2-06
@@ -271,17 +271,17 @@ The constant $k$ is looked up in the MAFY table; the value $8.988 \cdot 10^{9}\,
 **Given:** a graph of the force $F$ between two identical, equally charged spheres as a function of the distance $r$, $r = 4.0\,\text{cm}$; $$k = 8.988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Find:** the charge $q$ of each sphere in nanocoulombs
 **Principle:** The charges of the spheres are equal, so in Coulomb's law $q_1 = q_2 = q$ and $F = k\,\dfrac{q^2}{r^2}$. When the force is read from the graph at the given distance, the unknown charge can be calculated.
-**Reading the graph:** Go up from $4.0\,\text{cm}$ on the horizontal axis to the curve and from there horizontally to the vertical axis. The curve is just above the fifth millinewton grid line, about $0.06\,\text{mN}$ over it, so $F = 5.06\,\text{mN} \approx 5.1\,\text{mN}$ (the reading is accurate to about $\pm 0.1\,\text{mN}$).
+**Reading the graph:** Go up from $4.0\,\text{cm}$ on the horizontal axis to the curve and from there horizontally to the vertical axis. The curve is just above the fifth millinewton grid line, so $F \approx 5.1\,\text{mN}$ (the reading is accurate to about $\pm 0.1\,\text{mN}$).
 **Formula:** $$\begin{aligned} F &= k\,\dfrac{q^2}{r^2} \\ q^2 &= \dfrac{F r^2}{k} \\ q &= r\sqrt{\dfrac{F}{k}} \end{aligned}$$
-**Conversions:** $F = 5.06\,\text{mN} = 5.06 \cdot 10^{-3}\,\text{N}$; $r = 4.0\,\text{cm} = 0.040\,\text{m}$; finally $1\,\text{C} = 10^{9}\,\text{nC}$.
-**Substitution:** $$\begin{aligned} q &= 0.040\,\text{m} \\ &\cdot \sqrt{\dfrac{5.06 \cdot 10^{-3}\,\text{N}}{8.988 \cdot 10^{9}\,\text{N} \cdot \text{m}^2/\text{C}^2}} \\ &= 0.040\,\text{m} \cdot 7.50 \cdot 10^{-7}\,\tfrac{\text{C}}{\text{m}} \\ &= 3.00 \cdot 10^{-8}\,\text{C} \\ &= 30\,\text{nC} \end{aligned}$$
-**Answer:** $30\,\text{nC}$ on each sphere, two significant figures, because the force is read from the graph to about two digits. A reading of $5.1\,\text{mN}$ would give $30.1\,\text{nC}$, so the reading accuracy does not change the answer.
-**Reasonableness:** Check in the other direction: $$\begin{aligned} &8.988 \cdot 10^{9} \cdot (30 \cdot 10^{-9})^2 \\ &: 0.040^2\,\text{N} \\ &= 5.06\,\text{mN} \end{aligned}$$. A charge of the order of a nanocoulomb is typical of static electricity from rubbing.
+**Conversions:** $F = 5.1\,\text{mN} = 5.1 \cdot 10^{-3}\,\text{N}$; $r = 4.0\,\text{cm} = 0.040\,\text{m}$; finally $1\,\text{C} = 10^{9}\,\text{nC}$.
+**Substitution:** $$\begin{aligned} q &= 0.040\,\text{m} \\ &\cdot \sqrt{\dfrac{5.1 \cdot 10^{-3}\,\text{N}}{8.988 \cdot 10^{9}\,\text{N} \cdot \text{m}^2/\text{C}^2}} \\ &= 0.040\,\text{m} \cdot 7.53 \cdot 10^{-7}\,\tfrac{\text{C}}{\text{m}} \\ &= 3.01 \cdot 10^{-8}\,\text{C} \\ &\approx 30\,\text{nC} \end{aligned}$$
+**Answer:** $30\,\text{nC}$ on each sphere, two significant figures, because the force is read from the graph to about two digits. The calculation gives $30.1\,\text{nC}$, so the reading accuracy does not change the answer.
+**Reasonableness:** Check in the other direction: $$\begin{aligned} &8.988 \cdot 10^{9} \cdot (30 \cdot 10^{-9})^2 \\ &: 0.040^2\,\text{N} \\ &= 5.06\,\text{mN} \end{aligned}$$, which matches the reading $5.1\,\text{mN}$. A charge of the order of a nanocoulomb is typical of static electricity from rubbing.
 
 ## fy6-10-L2-10
 **Given:** charges of pair A $20\,\text{nC}$ and $20\,\text{nC}$; charges of pair B $20\,\text{nC}$ and $q_\text{B}$; a graph of the forces $F$ as a function of the distance $r$; $$k = 8.988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Find:** a) the force of pair A at $3.0\,\text{cm}$ and the distance at which the force of pair B is equally large; b) the charge $q_\text{B}$ in nanocoulombs
-**Principle:** When the forces of the two pairs are equal, Coulomb's law gives $\dfrac{q_\text{A1} q_\text{A2}}{r_\text{A}^2} = \dfrac{q_\text{A1} q_\text{B}}{r_\text{B}^2}$, because the constant $k$ and the common charge $20\,\text{nC}$ cancel. So the unknown charge follows from the ratio of the distances without a separate force calculation.
+**Principle:** When the forces of the two pairs are equal, Coulomb's law gives $\dfrac{q_\text{A}}{r_\text{A}^2} = \dfrac{q_\text{B}}{r_\text{B}^2}$, where $q_\text{A} = 20\,\text{nC}$, because the constant $k$ and one charge $q_\text{A}$ cancel. So the unknown charge follows from the ratio of the distances without a separate force calculation.
 **Reading the graph:** a) Pair A: on the vertical axis $F_\text{A} = 4.0\,\text{mN}$ at the distance $r_\text{A} = 3.0\,\text{cm}$ (the curve is on the fourth millinewton grid line).
 
 Go from $4.0\,\text{mN}$ horizontally to the right to the curve of pair B: curve B crosses this line at the distance $r_\text{B} = 6.0\,\text{cm}$ (on the sixth centimetre grid line).

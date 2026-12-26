@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5727a8b101b087b2
+CONTENT-HASH: 8902b2e425bc55dc
 
 ## Blocking
 None.
@@ -8,6 +8,8 @@ None.
 None.
 
 ## Checked
-- The corrected Principle defines the power symbol used in the formula and matches the substitution.
-- Efficiencies recomputed from the fuel flow at 43 MJ/kg: 21.2, 28.9, 31.4 and 29.8 %; the greatest is 31.4 %, as stored.
-- Every stored numeric answer was compared with the answers.py output: all are within tolerance; every choice item has exactly one correct option.
+- Delta review: W_g for the work done by the gas, W for the work done on it, in exercises.json and solutions.md.
+- Signs consistent: W = −W_g, ΔU = Q + W = Q − pΔV, the same as in the lesson; W in η = W/Q₁ is named as the net work of the cycle.
+- Recomputed: 12.0 kJ, 172 J, 750 J, 500 J; L3-05: 1040 J, 300 J, 0.74 kJ, 29 %.
+- "Freely moving piston" fits the constant pressure better than "lightly moving".
+- Every solution has the same numbers as the Finnish one. Hash the same at the start and the end.

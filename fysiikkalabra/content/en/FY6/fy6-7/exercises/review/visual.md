@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c1774847a110016f
+CONTENT-HASH: 52bc2169a414b470
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- Delta review (en): own 390 px captures from preview/en of the full cards L1-03, L1-06, L2-07, L3-04 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-7 L1-03, L2-05, L2-08, L2-10.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

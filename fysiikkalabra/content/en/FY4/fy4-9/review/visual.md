@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9f92771152a72b19
+CONTENT-HASH: 594b44c5fafcd719
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] theory heading "the impulse–momentum principle" (theory-1280-2) starts with a lowercase letter; capitalise it.
 
 ## Checked
-- Delta: own 390 px capture of the changed stop-and-think box from the built en preview, answer opened (not screenshot.py).
-- “bumper” reads naturally in the question and the answer; the box layout is intact; no “buffer” left in the page.
-- No KaTeX errors, page width 390 px. Figures unchanged and not re-captured.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: contacts 1-2, sim-390, sim-t25-390, sim-t100-1280 (shorter arrows stay in the picture), fig-row-1280, theory-1280-2 (changed wording reads well).

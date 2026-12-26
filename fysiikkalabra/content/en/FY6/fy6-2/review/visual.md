@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 30cb012ab6a1fe45
+CONTENT-HASH: 759724dcf2fc1e5c
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] inquiry.json — "...stops the current in series and because of the small resistance of the ammeter connected in parallel, the current bypasses the lamp" is hard to parse — "... and that, because of the small resistance of the ammeter, connecting it in parallel makes the current bypass the lamp".
+- None.
 
 ## Checked
-- batch delta review (en): montage of the packet's listed figure captures at 390 px; diff as given in the batch packet.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff, plus fy6-2-sim-390, fig-1–9-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).

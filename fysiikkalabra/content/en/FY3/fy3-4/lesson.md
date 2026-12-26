@@ -28,7 +28,7 @@ $p = \dfrac{F}{A}$, so $p = \dfrac{60\,\text{N}}{2.0 \cdot 10^{-4}\,\text{m}^2}$
 </svg>
 
 ### Where does pressure come from?
-According to the micro model, the pressure of a gas comes from particles colliding with the walls of the container. The pressure of a liquid comes from the weight of the liquid itself: above every layer of water there is more water pressing down on it. The deeper you go, the more water there is above you and the greater the pressure. In a liquid at rest, a horizontal surface of area $A$ below the surface carries the weight of the column of water above it. The height of the column is the depth $h$ and its volume is $V = Ah$. Density $\rho$ is mass per volume ($m = \rho V$), so the mass of the column is $\rho A h$ and its weight is $G = mg = \rho A h g$. Pressure is weight divided by area, so the area cancels and what is left is $\rho g h$. The pressure produced by the weight of a liquid is called hydrostatic pressure. It does not depend on the shape of the container or on the total amount of water, only on the depth and the density of the liquid.
+According to the micro model, the pressure of a gas comes from particles colliding with the walls of the container. The pressure of a liquid comes from the weight of the liquid itself: above every layer of water there is more water pressing down on it. The deeper you go, the more water there is above you and the greater the pressure. In a liquid at rest, a horizontal surface of area $A$ below the surface carries the weight of the column of water above it. The height of the column is the depth $h$ and its volume is $V = Ah$. Density $\rho$ is mass per volume ($m = \rho V$), so the mass of the column is $\rho A h$ and its weight is $G = mg = \rho A h g$. Pressure is weight divided by area, so the area cancels and what is left is $\rho g h$. The pressure produced by the weight of a liquid is called hydrostatic pressure. It does not depend on the shape of the container or on the total amount of water, only on the depth, the density of the liquid and the acceleration of free fall $g$.
 
 <svg data-fig="water-column" viewBox="0 0 600 300" role="img" aria-label="A column of water whose base has area A and whose height is the depth h. The weight of the column, G = ρAhg, presses the bottom face of the column downwards, and the pressure caused by the water is the weight divided by the area, Δp = G/A = ρgh: the area cancels. Schematic diagram, not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-4-water-column.webp" x="2.6" y="2.6" width="597.4" height="297.4" preserveAspectRatio="none"/>
@@ -69,13 +69,13 @@ Pressure is the force perpendicular to a surface divided by the area:
 ```kaavat
 pressure caused by a force :: p = \frac{F}{A}
 ```
-where $p$ is the pressure (Pa), $F$ the force perpendicular to the surface (N) and $A$ the area (m²). One pascal is a force of one newton on an area of one square metre: $1\,\text{Pa} = 1\,\text{N/m}^2$.
+where $p$ is the pressure (Pa), $F$ the force perpendicular to the surface (N) and $A$ the area (m²). If the force is unevenly distributed over the surface, the formula gives the average pressure. One pascal is a force of one newton on an area of one square metre: $1\,\text{Pa} = 1\,\text{N/m}^2$.
 
 In a liquid at depth $h$ the pressure is
 ```kaavat
 hydrostatic pressure :: p = p_0 + \rho g h
 ```
-where $p_0$ is the pressure at the surface of the liquid, usually atmospheric pressure (Pa), $\rho$ the density of the liquid (kg/m³), $g = 9.81\,\text{m/s}^2$ and $h$ the depth below the surface (m). In the MAFY tables, the whole expression $p = p_0 + \rho g h$ is called hydrostatic pressure. In this book and its exercises, hydrostatic pressure means the liquid's own share $\rho g h$, and the sum $p$ is called the total pressure. The term $\rho g h$ is the hydrostatic pressure, that is, the gauge pressure $\Delta p = p - p_0$, which tells how much greater the pressure is than the pressure at the surface. The graph $(h, p)$ is a straight line whose slope is $\rho g$ and whose constant term is $p_0$, as in the linear model $y = kx + b$ of FY1. For water $\rho = 1000\,\text{kg/m}^3$, so the pressure grows by $9.81\,\text{kPa}$ for every metre.
+where $p_0$ is the pressure at the surface of the liquid, usually atmospheric pressure (Pa), $\rho$ the density of the liquid (kg/m³), $g = 9.81\,\text{m/s}^2$ and $h$ the depth below the surface (m). The formula assumes that the density of the liquid and $g$ are constant. In the MAFY tables, the whole expression $p = p_0 + \rho g h$ is called hydrostatic pressure. In this book and its exercises, hydrostatic pressure means the liquid's own share $\rho g h$, and the sum $p$ is called the total pressure. The term $\rho g h$ is the hydrostatic pressure, that is, the gauge pressure $\Delta p = p - p_0$, which tells how much greater the pressure is than the pressure at the surface. The graph $(h, p)$ is a straight line whose slope is $\rho g$ and whose constant term is $p_0$, as in the linear model $y = kx + b$ of FY1. For water $\rho = 1000\,\text{kg/m}^3$, so the pressure grows by $9.81\,\text{kPa}$ for every metre.
 
 <svg data-fig="pressure-depth" viewBox="0 0 600 340" role="img" aria-label="Graph to scale: the pressure p of water in kilopascals as a function of the depth h for h from 0 to 10 m. The pressure is a rising straight line: at the surface the pressure is atmospheric pressure, 101 kPa, and at a depth of 10 metres about 199 kPa. The gap between the line and the dashed line is the hydrostatic pressure ρgh." style="max-width:100%;font-size:24px">
   <line x1="173" y1="285" x2="173" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -187,7 +187,7 @@ Many people think that the pressure at the bottom depends on how much water the 
 
 ## Summary
 - Pressure is force per unit area: $p = F/A$. The unit is the pascal, $1\,\text{Pa} = 1\,\text{N/m}^2$, and $1\,\text{kPa} = 1000\,\text{Pa}$.
-- In a liquid the pressure grows with depth: $p = p_0 + \rho g h$. The term $\rho g h$ is the hydrostatic pressure, and it depends only on the depth and the density, not on the shape of the container.
+- In a liquid the pressure grows with depth: $p = p_0 + \rho g h$. The term $\rho g h$ is the hydrostatic pressure, and it depends on the depth, the density and the acceleration of free fall, not on the shape of the container.
 - The force caused by pressure is perpendicular to the surface and acts in every direction in a liquid.
 - Atmospheric pressure at sea level is about $101\,\text{kPa}$. In water the pressure grows by about one atmosphere for every ten metres.
 

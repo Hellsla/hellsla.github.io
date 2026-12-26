@@ -92,7 +92,7 @@ new p5((p) => {
     lA.html(__('huippu', { A: s.A })); lI.html(__('tulo', { a: s.a1 }));
     readout.html(s.ulosP && s.ulosV
       ? __('lukemat', { np: tx(s.nP, 4), nv: tx(s.nV, 4), dp: tx(s.dP, 1), dv: tx(s.dV, 1), dd: tx(s.dd, 2) })
-      : __('lukemat_tir', { np: tx(s.nP, 4), nv: tx(s.nV, 4), k: s.ulos }));
+      : __(s.ulos ? 'lukemat_tir' : 'lukemat_tir0', { np: tx(s.nP, 4), nv: tx(s.nV, 4), k: s.ulos }));
     window.simState = { A: s.A, a1: s.a1, aine: s.m, nP: s.nP, nV: s.nV, dP: s.dP, dV: s.dV, dd: s.dd,
                         ulosP: s.ulosP, ulosV: s.ulosV, ulos: s.ulos, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw);
@@ -132,6 +132,7 @@ new p5((p) => {
     p.stroke(255, 255, 255, 60); p.strokeWeight(9); p.line(S[0], S[1], s.P[0], s.P[1]);
     p.stroke(255); p.strokeWeight(5); p.line(S[0], S[1], s.P[0], s.P[1]);
     // the coloured rays, added together
+    const hits = [], reflEnds = [];
     p.blendMode(p.ADD);
     for (const r of s.rays) {
       const col = RGB[r.i];
@@ -142,12 +143,27 @@ new p5((p) => {
         const end = tsc < t ? [r.Q[0] + r.d2[0] * tsc, r.Q[1] + r.d2[1] * tsc] : E;
         p.stroke(...col, 34); p.strokeWeight(9); p.line(r.Q[0], r.Q[1], end[0], end[1]);         // each ray's glow, then the ray
         p.stroke(...col, 230); p.strokeWeight(3); p.line(r.Q[0], r.Q[1], end[0], end[1]);
-        if (tsc < t && end[1] > 16 && end[1] < H - 16) { p.noStroke(); p.fill(...col, 60); p.rect(xs - 3, end[1] - 7, 13, 14, 3); p.fill(...col); p.rect(xs, end[1] - 3, 10, 6); }
+        if (tsc < t && end[1] > 16 && end[1] < H - 16) hits.push({ i: r.i, y: end[1] });
       } else if (r.refl) {
-        p.stroke(...col, 120); p.strokeWeight(2); p.line(r.Q[0], r.Q[1], r.Q[0] + r.refl[0] * 60, r.Q[1] + r.refl[1] * 60);
+        // the reflected ray stops where it meets the base (or the other face) again: it stays inside the prism
+        let len = 60;
+        for (const [a, b] of [[s.B1, s.B2], [T, s.B1]]) { const [t, u] = meet(r.Q, r.refl, a, b); if (t > 1e-6 && u >= 0 && u <= 1) len = Math.min(len, t); }
+        const end = [r.Q[0] + r.refl[0] * len, r.Q[1] + r.refl[1] * len];
+        reflEnds.push(end);
+        p.stroke(...col, 120); p.strokeWeight(2); p.strokeCap(p.SQUARE); p.line(r.Q[0], r.Q[1], end[0], end[1]); p.strokeCap(p.ROUND);
       }
     }
     p.blendMode(p.BLEND);
+    // the spectrum on the screen, in the colours themselves (added to the white screen they would all turn white):
+    // each patch reaches halfway to its neighbours
+    hits.sort((a, b) => a.y - b.y);
+    p.noStroke();
+    hits.forEach((q, j) => {
+      const up = j ? (q.y - hits[j - 1].y) / 2 : null, dn = j < hits.length - 1 ? (hits[j + 1].y - q.y) / 2 : null;
+      const y0 = q.y - Math.max(1.2, up ?? dn ?? 4), y1 = q.y + Math.max(1.2, dn ?? up ?? 4);
+      p.fill(...RGB[q.i], 70); p.rect(xs - 3, y0, 13, y1 - y0);
+      p.fill(...RGB[q.i]); p.rect(xs, y0, 10, y1 - y0);
+    });
     // labels: the apex angle above the apex, α1 beside the entry point, the colour scale at the lower left
     lab(`$A = ${s.A}^\\circ$`, T[0], T[1] - 16, 'c', fh, [230, 236, 242]);
     const bis = unit(s.outL[0] + back[0], s.outL[1] + back[1]);   // between the normal and the incoming beam
@@ -156,15 +172,17 @@ new p5((p) => {
     let a0 = Math.min(aN, aB), a1 = Math.max(aN, aB); if (a1 - a0 > Math.PI) { const t = a0; a0 = a1; a1 = t + 2 * Math.PI; }
     p.arc(s.P[0], s.P[1], 56, 56, a0, a1);
     lab('$\\alpha_1$', s.P[0] + 50 * bis[0], s.P[1] + 50 * bis[1] + fh * 0.35, 'c', fh, [230, 236, 242]);
-    const bw = Math.max(160, Math.round(fh * 8.5)), g2 = c.createLinearGradient(16, 0, 16 + bw, 0);
+    // the colour scale in the upper left corner: no ray goes there at any setting
+    const ys = 14, bw = Math.max(160, Math.round(fh * 8)), g2 = c.createLinearGradient(16, 0, 16 + bw, 0);
     [[0, '#8c32ff'], [0.25, '#285aff'], [0.45, '#00bed2'], [0.6, '#28d73c'], [0.75, '#ebdc00'], [0.87, '#ff7800'], [1, '#ff281e']]
       .forEach(([o, col]) => g2.addColorStop(o, col));
-    c.save(); c.fillStyle = g2; c.beginPath(); c.roundRect(16, H - 16 - fh * 1.3 - 12, bw, 10, 3); c.fill();
-    c.fillStyle = 'rgba(255,255,255,0.28)'; c.fillRect(18, H - 16 - fh * 1.3 - 11, bw - 4, 2.4);
-    c.strokeStyle = 'rgba(230,236,242,0.6)'; c.lineWidth = 1; c.beginPath(); c.roundRect(16, H - 16 - fh * 1.3 - 12, bw, 10, 3); c.stroke(); c.restore();
-    lab('$400\\,\\text{nm}$', 16, H - 16, 'l', fh, [230, 236, 242]);
-    lab('$700\\,\\text{nm}$', 16 + bw, H - 16, 'r', fh, [230, 236, 242]);
-    window.simState.labels = labels;
+    c.save(); c.fillStyle = g2; c.beginPath(); c.roundRect(16, ys, bw, 10, 3); c.fill();
+    c.fillStyle = 'rgba(255,255,255,0.28)'; c.fillRect(18, ys + 1, bw - 4, 2.4);
+    c.strokeStyle = 'rgba(230,236,242,0.6)'; c.lineWidth = 1; c.beginPath(); c.roundRect(16, ys, bw, 10, 3); c.stroke(); c.restore();
+    lab('$400\\,\\text{nm}$', 16, ys + 14 + fh * 0.9, 'l', fh, [230, 236, 242]);
+    lab('$700\\,\\text{nm}$', 16 + bw, ys + 14 + fh * 0.9, 'r', fh, [230, 236, 242]);
+    Object.assign(window.simState, { labels, reflEnds: reflEnds.map(([x, y]) => ({ x, y })), baseY: s.B1[1], beam: [S[0], S[1], s.P[0], s.P[1]],
+      scale: { x0: 16, y0: ys, x1: 16 + bw, y1: ys + 14 + fh * 1.15 } });
   };
 
   function dashed(fn) { p.drawingContext.setLineDash([6, 5]); fn(); p.drawingContext.setLineDash([]); }

@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "Valo pysyy ytimessä millä tahansa kulmalla, koska kuori heijastaa sen aina takaisin.",
-          "feedback": "Mallin arvot kumoavat tämän: kun kulma on $15^\\circ$, säde osuu ytimen seinään tulokulmassa $\\alpha = 79{,}93^\\circ$, joka on pienempi kuin rajakulma $80{,}57^\\circ$, ja osa valosta taittuu kuoreen. Kokonaisheijastus vaatii, että tulokulma on suurempi kuin rajakulma."
+          "feedback": "Mallissa käy toisin: kun kulma on $15^\\circ$, säde osuu ytimen seinään tulokulmassa $\\alpha = 79{,}93^\\circ$, joka on pienempi kuin rajakulma $80{,}57^\\circ$, ja osa valosta taittuu kuoreen. Kokonaisheijastus vaatii, että tulokulma on suurempi kuin rajakulma."
         },
         {
           "text": "Kun kulma ylittää tietyn rajan, valoa alkaa vuotaa ytimestä kuoreen.",
@@ -64,7 +64,7 @@
         },
         {
           "text": "Mitä pienempi kulma on, sitä enemmän valoa vuotaa, koska valo osuu seinään hyvin vinosti.",
-          "feedback": "Mallin arvot kumoavat tämän: akselin suuntainen valo osuu seinään lähes $90^\\circ$:n tulokulmassa, joka on suurempi kuin rajakulma $80{,}57^\\circ$, joten se pysyy ytimessä. Vuoto alkaa vasta, kun kulma on yli $14^\\circ$. Tulokulma mitataan seinän normaalista, ei seinästä."
+          "feedback": "Mallissa käy toisin: akselin suuntainen valo osuu seinään lähes $90^\\circ$:n tulokulmassa, joka on suurempi kuin rajakulma $80{,}57^\\circ$, joten se pysyy ytimessä. Vuoto alkaa vasta, kun kulma on yli $14^\\circ$. Tulokulma mitataan seinän normaalista, ei seinästä."
         }
       ]
     },
@@ -85,12 +85,12 @@
           "text": "Kun ympärillä on ilmaa.",
           "figure": "fy7-12/opt-kuori-air",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: säde osuu seinään tulokulmassa $70{,}25^\\circ$. Ilmaa vasten rajakulma on vain $42{,}51^\\circ$, joten valo kokonaisheijastuu. Kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, ja valoa vuotaa. Mitä suurempi taitekertoimien ero, sitä pienempi rajakulma."
+          "feedback": "Mallissa käy juuri näin: säde osuu seinään tulokulmassa $70{,}25^\\circ$. Ilmaa vasten rajakulma on vain $42{,}51^\\circ$, joten valo kokonaisheijastuu. Kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, ja valoa vuotaa. Mitä suurempi taitekertoimien ero, sitä pienempi rajakulma."
         },
         {
           "text": "Kun ympärillä on kuorilasia.",
           "figure": "fy7-12/opt-kuori-clad",
-          "feedback": "Mallin arvot kumoavat tämän: kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, suurempi kuin säteen tulokulma $70{,}25^\\circ$, joten valoa vuotaa. Ilmaa vasten rajakulma on $42{,}51^\\circ$, ja valo pysyy ytimessä. Kuori ei siis paranna heijastusta, vaan suojaa rajapintaa."
+          "feedback": "Mallissa käy toisin: kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, suurempi kuin säteen tulokulma $70{,}25^\\circ$, joten valoa vuotaa. Ilmaa vasten rajakulma on $42{,}51^\\circ$, ja valo pysyy ytimessä. Kuori ei siis paranna heijastusta, vaan suojaa rajapintaa."
         },
         {
           "text": "Molemmissa, koska valo tulee aina suuremman taitekertoimen aineesta pienemmän.",
@@ -100,7 +100,7 @@
         {
           "text": "Ei kummassakaan, koska $30^\\circ$ on liian jyrkkä kulma kuidulle.",
           "figure": "fy7-12/opt-kuori-none",
-          "feedback": "Mallin arvot kumoavat tämän: ilmaa vasten rajakulma on $42{,}51^\\circ$, ja säteen tulokulma seinään $70{,}25^\\circ$ on sitä suurempi, joten valo pysyy ytimessä. Liian jyrkkä kulma on vain kuorilasin tapauksessa, jossa rajakulma on $80{,}57^\\circ$."
+          "feedback": "Mallissa käy toisin: ilmaa vasten rajakulma on $42{,}51^\\circ$, ja säteen tulokulma seinään $70{,}25^\\circ$ on sitä suurempi, joten valo pysyy ytimessä. Liian jyrkkä kulma on vain kuorilasin tapauksessa, jossa rajakulma on $80{,}57^\\circ$."
         }
       ]
     },

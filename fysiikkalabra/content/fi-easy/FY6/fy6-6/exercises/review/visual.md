@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bc3dc7fc9094eac6
+CONTENT-HASH: 7990bc4a3ca7413c
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] answer boxes fy6-6-L3-05 and related — the box shows more figures (152,5 W) than the solution says are justified — match the stated rounding.
 
 ## Checked
-- Own 390 px captures of the built preview, solutions opened: L1-01 Periaate, L2-03 Vastaus, both full cards.
-- Changed text, maths and card layout intact; no clipping, overflow or KaTeX errors. Packet captures and 1280 px not opened.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-6 L1-01, L2-06, L2-07, L3-01, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

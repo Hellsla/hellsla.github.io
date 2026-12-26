@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8b29739eddc1f5b4
+CONTENT-HASH: 3cd9198977ef04bf
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json fy2-7-L3-04: a) also gives energies, so optionally add after "Anna vastaus megawattitunteina." the sentence "Vastauskenttään tulee kohdan b) tulos."
-- solutions.md (fy2-7-L2-11): "kymmeniä gigajoulea" noin 16 GJ:lle -> "toistakymmentä gigajoulea" (carried).
+- content/fi-easy/FY2/fy2-7/exercises/solutions.md:199 region (energy estimate, Järkevyys) — "parikymmentä gigajoulea (noin 16 GJ)" overstates 16 — "toistakymmentä gigajoulea (noin $16\,\text{GJ}$)".
+- content/fi-easy/FY2/fy2-7/exercises/solutions.md (voltage-table task, Järkevyys) — "pienenee 256. osaan" is hard for an S2 reader — "häviöteho jaetaan luvulla $256$".
 
 ## Checked
-- Delta review: fy2-7-L3-04 with the 20 % network loss (task, solution, answer 7.5 MWh); 6000 kWh / 0.80 = 7500 kWh, difference 1.5 MWh = 20 % of 7.5 recomputed; no 9 % value is left in the task or solution. A, B, C savings unchanged, A still largest.
-- Easy to read; same data, answer and steps as fi.
+- Delta: the voltage-table formula sentence "häviöteho jaetaan luvulla k" agrees with the definition of k and is clearer than before.
+- "puolet virrasta antaa neljäsosan häviöstä" matches the preceding sentence.
+- The 256 check agrees with 16 MW : 0,0625 MW.
+- The energy estimate (about 16 GJ for 4380 kWh) is consistent.

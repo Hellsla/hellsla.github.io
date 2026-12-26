@@ -368,7 +368,7 @@
         },
         {
           "text": "$10^{-3}\\,\\text{s}$",
-          "feedback": "Correct: $t = nL : c = 4.9\\cdot10^{-4}\\,\\text{s}$. The factor 4.9 is above $3$, so the order of magnitude is $10^{-3}\\,\\text{s}$.",
+          "feedback": "Correct: $t = nL : c = 4.9\\cdot10^{-4}\\,\\text{s}$. The factor 4.9 is above $\\sqrt{10} \\approx 3.2$, so the order of magnitude is $10^{-3}\\,\\text{s}$.",
           "correct": true
         },
         {

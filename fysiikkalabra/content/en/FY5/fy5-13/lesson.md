@@ -102,7 +102,7 @@ When the end of a rope is shaken steadily, a wave travels along the rope towards
 ### Nodes and antinodes
 The points of a standing wave where the displacement is zero at every moment are called **nodes**. There the incident and the reflected wave are always in opposite phase and cancel each other. Halfway between the nodes the waves are always in phase and reinforce each other. At these **antinodes** the amplitude of the oscillation is greatest, twice the amplitude of a single wave. The distance between two adjacent nodes is half a wavelength, $\tfrac{\lambda}{2}$, and from a node to the next antinode it is $\tfrac{\lambda}{4}$. In reality the reflected wave is slightly weaker than the incident one, so even the nodes vibrate a little.
 
-The part of the rope between two nodes moves as a whole in the same direction, and the neighbouring part always moves in the opposite direction. So no wave crest travels anywhere. Because the incident and the reflected wave carry the same amount of energy in each direction, a standing wave does not transfer energy along the rope.
+The part of the rope between two neighbouring nodes is called a **loop**. A loop moves as a whole in the same direction, and the neighbouring loop always moves in the opposite direction. So no wave crest travels anywhere. Because the incident and the reflected wave carry the same amount of energy in each direction, a standing wave does not transfer energy along the rope.
 
 <svg data-fig="solmut" viewBox="0 0 600 338" role="img" aria-label="Diagram of a standing wave, not to scale. The blue solid line is the shape of the rope at one moment and the blue dashed line half a period later; the light area between them is the region where the rope moves. The black dots N are nodes, where the rope does not move. Halfway between them are the antinodes A, where the motion is greatest. The distance between two adjacent nodes is marked as half a wavelength and the distance from a node to the adjacent antinode as a quarter of a wavelength." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-13-solmut.webp" x="0" y="-1.2" width="600" height="346.2" preserveAspectRatio="none"/>
@@ -172,7 +172,7 @@ A wave travels more slowly in the thicker string, so its speed $v$ is smaller. T
 ```
 
 ### An air column in a tube
-In a flute or an organ pipe the standing wave forms in the air inside the tube. Sound is longitudinal wave motion, so the air oscillates along the tube. At the closed end of the tube the air cannot move, so there is a displacement node. At the open end the air can move freely, and there is a displacement antinode. In reality the antinode is slightly outside the mouth of the tube, but this so-called end correction is neglected here. In this chapter the speed of sound in air is taken to be $v = 340\,\text{m/s}$.
+In a flute or an organ pipe the standing wave forms in the air inside the tube. Sound is longitudinal wave motion, so the air oscillates along the tube. At the closed end of the tube the air cannot move, so there is a displacement node. At the open end the air can move freely, and there is a displacement antinode. In reality the antinode is slightly outside the mouth of the tube, but this so-called end correction is neglected here. The figures of this chapter show the displacement of the air; the pressure varies the opposite way, most at a displacement node and least at an antinode. In this chapter the speed of sound in air is taken to be $v = 340\,\text{m/s}$.
 
 When the tube is **open at both ends**, there is an antinode at each end, and again $n$ half wavelengths fit in the tube. The natural frequencies are the same as for a string, $f_n = n \cdot \tfrac{v}{2L}$, where $v$ is the speed of sound in air.
 
@@ -184,7 +184,7 @@ When the tube is **closed at one end**, there is a node at the closed end and an
 &n = 1, 3, 5, \ldots
 \end{aligned}
 ```
-A closed tube therefore has only the odd natural frequencies $f_1$, $3f_1$, $5f_1$ and so on. Its fundamental frequency $f_1 = \tfrac{v}{4L}$ is half the fundamental frequency of an open tube of the same length, so a closed organ pipe sounds an octave lower than an open pipe of the same length.
+The natural frequencies of a closed tube are therefore only the odd multiples of the fundamental frequency, $f_1$, $3f_1$, $5f_1$ and so on. Its fundamental frequency $f_1 = \tfrac{v}{4L}$ is half the fundamental frequency of an open tube of the same length, so a closed organ pipe sounds an octave lower than an open pipe of the same length.
 
 <svg data-fig="putket" viewBox="0 0 600 400" role="img" aria-label="Diagram of four tubes of the same length L. The standing wave of the air displacement is drawn inside the tubes: the light area shows how much the air moves along the tube at each point. At the top is a tube open at both ends at the fundamental frequency, with antinodes at the ends and a node in the middle, and at the second natural frequency. At the bottom is a tube closed at one end: there is always a node at the closed end and an antinode at the open end. At the fundamental frequency a quarter of a wavelength fits in the tube and at the next natural frequency three quarters. On the right is the condition for each tube." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-13-putket.webp" x="23.6" y="28.3" width="566" height="383.3" preserveAspectRatio="none"/>
@@ -198,12 +198,13 @@ A closed tube therefore has only the odd natural frequencies $f_1$, $3f_1$, $5f_
   <foreignObject x="450" y="276.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L = \tfrac{\lambda}{4}$</div></foreignObject>
   <foreignObject x="30" y="346.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$f_3$</div></foreignObject>
   <foreignObject x="450" y="346.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L = \tfrac{3\lambda}{4}$</div></foreignObject>
+  <foreignObject x="170" y="-1.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2f74b5">$\text{displacement of the air}$</div></foreignObject>
 </svg>
 
 ```pysahdy
 The fundamental frequency of a tube closed at one end is $100\,\text{Hz}$. Is the next natural frequency $200\,\text{Hz}$?
 ---
-No. A closed tube has only the odd natural frequencies, so the next one is $3 \cdot 100\,\text{Hz} = 300\,\text{Hz}$.
+No. The natural frequencies of a closed tube are only the odd multiples of the fundamental frequency, so the next one is $3 \cdot 100\,\text{Hz} = 300\,\text{Hz}$.
 ```
 
 ## Worked example

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bc3dc7fc9094eac6
+CONTENT-HASH: 7990bc4a3ca7413c
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Solution: voltage as electrical energy transformed per coulomb passing through is correct and followable.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: limit and power wording, extra current digit and significant-figure reasons are consistent and followable.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

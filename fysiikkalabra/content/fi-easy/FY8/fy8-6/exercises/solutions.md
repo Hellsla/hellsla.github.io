@@ -94,8 +94,8 @@ $$. Kynnysjännitteisiin perustuvassa mittauksessa muutaman prosentin ero on tav
 
 ## fy8-6-L2-01
 **Annettu:** aallonpituus $\lambda = 470\,\text{nm}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
-**Kysytty:** pienin jännite eli kynnysjännite $U_\text{k}$ voltteina
-**Periaate:** LED säteilee vasta, kun jokainen elektroni saa jännitelähteeltä vähintään likimain yhden fotonin energian. Kynnysjännitteellä elektronin energia $eU_\text{k}$ on fotonin energian $\tfrac{hc}{\lambda}$ suuruinen.
+**Kysytty:** kynnysjännite $U_\text{k}$ voltteina
+**Periaate:** LEDin virta ja valo kasvavat jyrkästi, kun jokainen elektroni saa jännitelähteeltä likimain yhden fotonin energian. Kynnysjännitteellä elektronin energia $eU_\text{k}$ on fotonin energian $\tfrac{hc}{\lambda}$ suuruinen.
 **Kaava:** Kynnysjännitteellä elektronin energia on yhden fotonin energia, $eU_\text{k} = E$, ja $E = hf$, $c = f\lambda$, joten $$
 \begin{aligned}
 eU_\text{k} &= hf \\
@@ -259,7 +259,7 @@ $$. Jos jokainen elektroni synnyttäisi fotonin, säteilyteho olisi noin $3{,}4\
 ## fy8-6-L1-06
 **Kysytty:** miksi LED syttyy vasta kynnysjännitteellä
 **Periaate:** LEDissä elektroni putoaa johtavuusvyöltä valenssivyön aukkoon. Se antaa energiansa yhtenä fotonina, jonka energia on likimain $hf \approx E_\text{g}$. Elektroni saa jännitelähteeltä energian $eU$. Kynnysjännitteellä $eU_\text{k} \approx hf$.
-**Mallivastaus:** Fotoni voi syntyä vasta, kun elektronin saama energia $eU$ on likimain fotonin energian $hf$ suuruinen. Pienemmällä jännitteellä energia ei riitä. Silloin fotoneja ei synny, ja LED pysyy pimeänä. Kynnysjännitteen jälkeen virta kasvaa jyrkästi. Fotoneja syntyy enemmän, ja LED loistaa kirkkaammin. Muut vaihtoehdot ovat vääriä selityksiä. LEDin valo ei synny lämpenemisestä.
+**Mallivastaus:** Fotoneja syntyy paljon vasta, kun elektronin saama energia $eU$ on likimain fotonin energian $hf$ suuruinen. Selvästi pienemmällä jännitteellä energia ei yleensä riitä. Silloin fotoneja syntyy hyvin vähän, ja LED näyttää pimeältä. Kynnysjännitteen jälkeen virta kasvaa jyrkästi. Fotoneja syntyy enemmän, ja LED loistaa kirkkaammin. Muut vaihtoehdot ovat vääriä selityksiä. LEDin valo ei synny lämpenemisestä.
 
 Saman LEDin valon väri ei muutu jännitettä säätämällä, koska fotonin energian määrää energia-aukko. LEDin kuori ei myöskään estä fotoneja pääsemästä ulos.
 
@@ -390,7 +390,7 @@ $$\begin{aligned}
 &= 0{,}336 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}$$
 
-Ryhmän tulos on $h = (6{,}4 \pm 0{,}3) \cdot 10^{-34}\,\text{J}\,\text{s}$. Väli on siis $(6{,}04\text{–}6{,}71) \cdot 10^{-34}\,\text{J}\,\text{s}$. Ero hyväksyttyyn arvoon on
+Ryhmän tulos on $h = (6{,}38 \pm 0{,}34) \cdot 10^{-34}\,\text{J}\,\text{s}$. Väli on siis $(6{,}04\text{–}6{,}71) \cdot 10^{-34}\,\text{J}\,\text{s}$. Ero hyväksyttyyn arvoon on
 
 $$\begin{aligned}
 &6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\

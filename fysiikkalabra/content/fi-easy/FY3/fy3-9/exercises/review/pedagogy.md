@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 50fdd76fe9108d45
+CONTENT-HASH: 728f41812d2b0b24
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-9/exercises/solutions.md:248 — "Tulos ilmoitetaan kokonaisina asteina" ei enää perustele tarkkuutta — esim. "Alkulämpötilan ja paineiden tarkkuudella lämpötila annetaan noin asteen tarkkuudella."
+None.
 
 ## Checked
-- Delta: bar-muunnos kaavana on selvä.
-- Systemaattisen virheen selitys on täsmällisempi.
-- Absoluuttisen nollapisteen ±3 % perustellaan lukemisella ja ekstrapoloinnilla.
-- Kuvien hyväksymismerkintä ei muuta tehtäviä; kuvakaappauksia ei avattu.
+- Delta: the diver's "Järkevyys" sentence about each 10 m of water is clearer.
+- 0,6313 l is consistent in the substitution and the pV check.
+- "noin 0,04 kPa:n päässä" is correct wording.
+- L3-05 "Kysytty" c) now names the two ratios and their comparison, matching the question.
+- Parentheses in (100 + 273,15) K are correct.
+- Judged from the packet diff; captures not opened.

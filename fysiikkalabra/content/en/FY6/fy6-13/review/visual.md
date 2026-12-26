@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 216c4dca7a768154
+CONTENT-HASH: d4c8105063c3b635
 
 ## Blocking
 - None.
@@ -8,8 +8,4 @@ CONTENT-HASH: 216c4dca7a768154
 - None.
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px captures from preview/en (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed safety paragraph was located and rendered; its text is one added plain sentence with no layout effect.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the diff; fy6-13-sim-390, fig-1–5, 8–11-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Conclusion card and of the changed theory paragraph ($300\,\text{V}$).

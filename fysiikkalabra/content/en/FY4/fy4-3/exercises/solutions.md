@@ -110,7 +110,7 @@ a 0
 ```
 **Formula:** First law: $\Sigma F = N - G_1 - F_2 = 0$ and $F_2 = G_2$, so $F = N = G_1 + G_2$
 **Conversions:** The forces are in newtons, so no conversions are needed.
-**Substitution:** $F = 8.0\,\text{N} + 5.0\,\text{N} = 13\,\text{N}$
+**Substitution:** $F = 8.0\,\text{N} + 5.0\,\text{N} = 13.0\,\text{N}$
 **Answer:** $13.0\,\text{N}$ downwards. The sum is to the nearest tenth of a newton like the weights $8.0\,\text{N}$ and $5.0\,\text{N}$, so it has three significant figures.
 **Reasonableness:** The table supports both books, so it must support their combined weight. The upper book does not touch the table, however: a force equal to its weight reaches the table through the lower book as a chain of force pairs.
 

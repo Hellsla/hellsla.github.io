@@ -11,7 +11,7 @@
 <figure class="unit-photo"><img src="pics/fy8/cloud-chamber-radon.webp" alt="Many short, thick white tracks at random places and in random directions on a black background."><figcaption>Radon decays in a cloud chamber. Each thick track is an alpha particle emitted by a single nucleus. There is no way to predict which nucleus will decay next, but in a large collection decays happen at a steady rate.</figcaption></figure>
 
 ### The decay of a single nucleus is random
-A radioactive nucleus decays and becomes another nucleus (chapter *The atomic nucleus and radioactive decay*), but the moment of decay cannot be predicted. Of two identical nuclei, one may decay at once and the other only after years. All that can be predicted is how likely a nucleus is to decay within a given time. This probability is the same for all nuclei of the same isotope, and in practice it does not depend on the temperature, the pressure or the chemical bonds of the surroundings. Nor does it depend on the age of the nucleus: a nucleus does not grow old. A nucleus that has survived without decaying for a long time is just as likely to decay during the next second as a newly formed one.
+A radioactive nucleus decays: in alpha and beta decay it becomes another nuclide, in gamma decay its energy state changes (chapter *The atomic nucleus and radioactive decay*). The moment of decay cannot be predicted. Of two identical nuclei, one may decay at once and the other only after years. All that can be predicted is how likely a nucleus is to decay within a given time. This probability is the same for all nuclei of the same isotope, and in practice it does not depend on the temperature, the pressure or the chemical bonds of the surroundings. Nor does it depend on the age of the nucleus: a nucleus does not grow old. A nucleus that has survived without decaying for a long time is just as likely to decay during the next second as a newly formed one.
 
 ```pysahdy
 A sample initially contains $8000$ nuclei and the half-life is $T_{1/2}$. A single nucleus has survived undecayed for two half-lives. What is the probability that it decays during the next half-life? Reason from the numbers of nuclei in the sample.
@@ -25,16 +25,16 @@ Because every nucleus has the same probability of decaying, about the same *frac
 <svg data-fig="ydin" viewBox="0 0 600 330" role="img" aria-label="Three grids side by side: the same 100 radioactive nuclei at three moments. An undecayed nucleus is an orange filled circle, a decayed nucleus a grey ring. At the time t = 0 all 100 are undecayed. After one half-life 52 are undecayed and after two half-lives 28. The decayed nuclei are in random places of the grid, and neither the place nor the age of a nucleus predicts its decay." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-9-ydin.webp" x="10.7" y="2.4" width="568.7" height="322.3" preserveAspectRatio="none"/>
   <foreignObject x="82.5" y="15.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$t = 0$</div></foreignObject>
-  <foreignObject x="70" y="237.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$N = 100$</div></foreignObject>
+  <foreignObject x="70" y="237.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$N = 100$</div></foreignObject>
   <foreignObject x="253.5" y="15.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$t = T_{1/2}$</div></foreignObject>
-  <foreignObject x="266" y="237.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$N = 52$</div></foreignObject>
+  <foreignObject x="266" y="237.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$N = 52$</div></foreignObject>
   <foreignObject x="437.5" y="15.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$t = 2T_{1/2}$</div></foreignObject>
-  <foreignObject x="456" y="237.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$N = 28$</div></foreignObject>
+  <foreignObject x="456" y="237.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#b84700">$N = 28$</div></foreignObject>
   <foreignObject x="113" y="285.5" width="374" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{orange: undecayed,\ grey: decayed}$</div></foreignObject>
 </svg>
 
 ### Half-life
-The **half-life** $T_{1/2}$ is the time in which half of the undecayed nuclei of a sample decay. During the next half-life half of the *remaining* nuclei decay, so after two half-lives a quarter is left, not nothing. The half-life is a property of the isotope: it does not depend on the size of the sample or on when the timing is started. The table lists some half-lives; the unit $\text{d}$ is a day and $\text{a}$ a year.
+The **half-life** $T_{1/2}$ is the time in which on average half of the undecayed nuclei of a sample decay: a single nucleus decays during it with the probability $\tfrac{1}{2}$. During the next half-life half of the *remaining* nuclei decay, so after two half-lives a quarter is left, not nothing. The half-life is a property of the isotope: it does not depend on the size of the sample or on when the timing is started. The table lists some half-lives; the unit $\text{d}$ is a day and $\text{a}$ a year.
 
 ```pysahdy
 A sample initially contains $8000$ undecayed nuclei and its half-life is $2\,\text{h}$. About how many undecayed nuclei remain after $6\,\text{h}$?
@@ -71,55 +71,57 @@ N = N_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
 where $N$ is the number of undecayed nuclei at the time $t$, $N_0$ their number at the time $t = 0$ and $T_{1/2}$ the half-life. The exponent $\tfrac{t}{T_{1/2}}$ tells how many half-lives have passed, and it need not be an integer. The time $t$ and the half-life must be in the same unit. The law describes the behaviour of a large group of nuclei: in a small group the real $N$ deviates from it randomly.
 
-<svg data-fig="kuvaaja" viewBox="0 0 600 380" role="img" aria-label="Graph to scale: the number N of undecayed nuclei as a function of time. On the horizontal axis the time in half-lives from zero to five, on the vertical axis N, marked at a quarter, a half and the initial number N zero. The curve starts from the value N zero and falls ever more gently. Dashed lines show that at one half-life a half of the initial number is left, at two a quarter and at three an eighth. The curve never reaches zero." style="max-width:100%;font-size:24px">
-  <line x1="178" y1="312" x2="178" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="256.5" y1="312" x2="256.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="334.5" y1="312" x2="334.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="412.5" y1="312" x2="412.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="491" y1="312" x2="491" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="100" y1="253" x2="530" y2="253" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="100" y1="194.5" x2="530" y2="194.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="100" y1="77" x2="530" y2="77" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="99" y1="312" x2="544" y2="312" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M556,312 L543,318 L543,306 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="100" y1="313" x2="100" y2="44" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+<svg data-fig="kuvaaja" viewBox="0 0 600 400" role="img" aria-label="Graph to scale: the number N of undecayed nuclei as a function of time. On the horizontal axis the time in half-lives from zero to five, on the vertical axis N, marked at a quarter, a half and the initial number N zero. The curve starts from the value N zero and falls ever more gently. Dashed lines show that at one half-life a half of the initial number is left, at two a quarter and at three an eighth. The curve never reaches zero." style="max-width:100%;font-size:24px">
+  <line x1="178" y1="332" x2="178" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="256.5" y1="332" x2="256.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="334.5" y1="332" x2="334.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="412.5" y1="332" x2="412.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="491" y1="332" x2="491" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="300.5" x2="530" y2="300.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="268.5" x2="530" y2="268.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="205" x2="530" y2="205" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="78.5" x2="530" y2="78.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="332" x2="544" y2="332" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M556,332 L543,338 L543,326 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="333" x2="100" y2="44" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M100,32 L106,45 L94,45 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="178" y1="312" x2="178" y2="319" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="149" y="321.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_{1/2}$</div></foreignObject>
-  <line x1="256.5" y1="312" x2="256.5" y2="319" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="221.5" y="321.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2T_{1/2}$</div></foreignObject>
-  <line x1="334.5" y1="312" x2="334.5" y2="319" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="299.5" y="321.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3T_{1/2}$</div></foreignObject>
-  <line x1="412.5" y1="312" x2="412.5" y2="319" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="377.5" y="321.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4T_{1/2}$</div></foreignObject>
-  <line x1="491" y1="312" x2="491" y2="319" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="456" y="321.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5T_{1/2}$</div></foreignObject>
-  <line x1="93" y1="253" x2="100" y2="253" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="43" y="238.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{4}N_0$</div></foreignObject>
-  <line x1="93" y1="194.5" x2="100" y2="194.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="43" y="180" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{2}N_0$</div></foreignObject>
-  <line x1="93" y1="77" x2="100" y2="77" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="55" y="62.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$N_0$</div></foreignObject>
-  <foreignObject x="70" y="317.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
-  <foreignObject x="562" y="297.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
+  <line x1="178" y1="332" x2="178" y2="339" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="149" y="341.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_{1/2}$</div></foreignObject>
+  <line x1="256.5" y1="332" x2="256.5" y2="339" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="221.5" y="341.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2T_{1/2}$</div></foreignObject>
+  <line x1="334.5" y1="332" x2="334.5" y2="339" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="299.5" y="341.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3T_{1/2}$</div></foreignObject>
+  <line x1="412.5" y1="332" x2="412.5" y2="339" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="377.5" y="341.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4T_{1/2}$</div></foreignObject>
+  <line x1="491" y1="332" x2="491" y2="339" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="456" y="341.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5T_{1/2}$</div></foreignObject>
+  <line x1="93" y1="300.5" x2="100" y2="300.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="286" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{8}N_0$</div></foreignObject>
+  <line x1="93" y1="268.5" x2="100" y2="268.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="254" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{4}N_0$</div></foreignObject>
+  <line x1="93" y1="205" x2="100" y2="205" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="190.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{2}N_0$</div></foreignObject>
+  <line x1="93" y1="78.5" x2="100" y2="78.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="55" y="64" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$N_0$</div></foreignObject>
+  <foreignObject x="70" y="337.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="562" y="317.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t$</div></foreignObject>
   <foreignObject x="90" y="1.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$N$</div></foreignObject>
-  <polyline points="100,77 103.5,84 107,91.5 111,98 114.5,105 118,111.5 121.5,117.5 125,123.5 128.5,129.5 132,135.5 136,141 139.5,146 143,151.5 146.5,156.5 150,161.5 154,166 157.5,170.5 161,175 164.5,179 168,183.5 171.5,187.5 175,191.5 179,195 182.5,198.5 186,202.5 189.5,205.5 193,209 197,212.5 200.5,215.5 204,218.5 207.5,221.5 211,224 214.5,227 218,229.5 222,232 225.5,234.5 229,237 232.5,239.5 236,241.5 240,244 243.5,246 247,248 250.5,250 254,252 257.5,254 261,255.5 265,257.5 268.5,259 272,261 275.5,262.5 279,264 283,265.5 286.5,267 290,268.5 293.5,269.5 297,271 300.5,272.5 304,273.5 308,274.5 311.5,276 315,277 318.5,278 322,279 326,280 329.5,281 333,282 336.5,283 340,284 343.5,285 347,285.5 351,286.5 354.5,287.5 358,288 361.5,289 365,289.5 369,290.5 372.5,291 376,291.5 379.5,292.5 383,293 386.5,293.5 390,294 394,294.5 397.5,295 401,295.5 404.5,296 408,296.5 412,297 415.5,297.5 419,298 422.5,298.5 426,299 429.5,299.5 433,299.5 437,300 440.5,300.5 444,301 447.5,301 451,301.5 455,302 458.5,302 462,302.5 465.5,303 469,303 472.5,303.5 476,303.5 480,304 483.5,304 487,304.5 490.5,304.5 494,305 498,305 501.5,305.5 505,305.5 508.5,305.5 512,306 515.5,306 519,306.5 523,306.5 526.5,306.5 530,307" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="178" y1="194.5" x2="178" y2="312" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="100" y1="194.5" x2="178" y2="194.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="178" cy="194.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <line x1="256.5" y1="253" x2="256.5" y2="312" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="100" y1="253" x2="256.5" y2="253" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="256.5" cy="253" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <line x1="334.5" y1="282.5" x2="334.5" y2="312" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="100" y1="282.5" x2="334.5" y2="282.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="334.5" cy="282.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="100" cy="77" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="356.5" y="236" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\tfrac{1}{8}N_0$</div></foreignObject>
-  <foreignObject x="213.5" y="86" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$</span></div></foreignObject>
+  <polyline points="100,78.5 103.5,86 107,94 111,101.5 114.5,108.5 118,115.5 121.5,122.5 125,129 128.5,135 132,141.5 136,147.5 139.5,153 143,158.5 146.5,164 150,169.5 154,174.5 157.5,179.5 161,184 164.5,189 168,193.5 171.5,197.5 175,202 179,206 182.5,210 186,213.5 189.5,217.5 193,221 197,224.5 200.5,228 204,231 207.5,234 211,237 214.5,240 218,243 222,246 225.5,248.5 229,251 232.5,253.5 236,256 240,258.5 243.5,261 247,263 250.5,265 254,267.5 257.5,269.5 261,271.5 265,273 268.5,275 272,277 275.5,278.5 279,280 283,282 286.5,283.5 290,285 293.5,286.5 297,288 300.5,289 304,290.5 308,292 311.5,293 315,294.5 318.5,295.5 322,296.5 326,297.5 329.5,299 333,300 336.5,301 340,302 343.5,303 347,303.5 351,304.5 354.5,305.5 358,306 361.5,307 365,308 369,308.5 372.5,309.5 376,310 379.5,310.5 383,311.5 386.5,312 390,312.5 394,313.5 397.5,314 401,314.5 404.5,315 408,315.5 412,316 415.5,316.5 419,317 422.5,317.5 426,318 429.5,318.5 433,319 437,319 440.5,319.5 444,320 447.5,320.5 451,320.5 455,321 458.5,321.5 462,321.5 465.5,322 469,322.5 472.5,322.5 476,323 480,323.5 483.5,323.5 487,324 490.5,324 494,324.5 498,324.5 501.5,325 505,325 508.5,325 512,325.5 515.5,325.5 519,326 523,326 526.5,326 530,326.5" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="178" y1="205" x2="178" y2="332" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="205" x2="178" y2="205" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="178" cy="205" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <line x1="256.5" y1="268.5" x2="256.5" y2="332" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="268.5" x2="256.5" y2="268.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="256.5" cy="268.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <line x1="334.5" y1="300.5" x2="334.5" y2="332" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="100" y1="300.5" x2="334.5" y2="300.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="334.5" cy="300.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="100" cy="78.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="213.5" y="89" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$</span></div></foreignObject>
 </svg>
 
 ### The decay constant and activity
-The probability of a nucleus decaying per unit of time is described by the **decay constant** $\lambda$, whose unit is $\tfrac{1}{\text{s}}$. When there are $N$ nuclei, on average $\lambda N$ nuclei decay per second, so the activity is
+The probability of a nucleus decaying per unit of time is described by the **decay constant** $\lambda$, whose unit is $\tfrac{1}{\text{s}}$. When $\lambda \Delta t$ is much smaller than $1$, a single nucleus decays in a short time $\Delta t$ with a probability that is approximately $\lambda \Delta t$. When there are $N$ nuclei, on average $\lambda N$ decays happen per unit of time, so the activity is
 ```kaavat
 activity :: A = \lambda N
 ```
@@ -293,6 +295,6 @@ Another mistake is to think that a nucleus that has lasted a long time is "due" 
 
 ## Summary
 - The moment of decay of a single nucleus cannot be predicted. Every nucleus of the same isotope has the same probability of decaying per unit of time, and it does not depend on the age of the nucleus.
-- The half-life $T_{1/2}$ is the time in which half of the undecayed nuclei decay: $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}} = N_0 e^{-\lambda t}$.
+- The half-life $T_{1/2}$ is the time in which on average half of the undecayed nuclei decay: $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}} = N_0 e^{-\lambda t}$.
 - The decay constant is $\lambda = \tfrac{\ln 2}{T_{1/2}}$, and the activity is $A = \lambda N$, with the unit $1\,\text{Bq} = 1\,\tfrac{1}{\text{s}}$. The activity decreases according to the same decay law as the number of nuclei.
 - The half-life is determined by fitting the function $y = A\,e^{-Ct} + B$ to the data points: $C$ is the decay constant and $B$ the background radiation, and $T_{1/2} = \tfrac{\ln 2}{C}$.

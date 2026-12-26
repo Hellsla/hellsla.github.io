@@ -235,6 +235,8 @@ Aurinko on yksi Linnunradan sadoista miljardeista tähdistä. **Linnunrata** on 
 
 ### Aurinkokunnan reuna riippuu siitä, mitä mitataan
 
+Ydinasia tässä osassa on kokoluokkien ja rakenteiden järjestys; heliosfäärin, Oortin pilven ja eri kohdetyyppien yksityiskohdat ovat lisätietoa.
+
 Aurinkokunnalla ei ole yhtä tarkkaa reunaa. Auringosta virtaa hiukkasia, **aurinkotuulta**, joka puhaltaa ympärilleen kuplan, **heliosfäärin**. Sen raja, heliopaussi, on noin $120\,\text{AU}$:n päässä Auringosta, ja Voyager-luotaimet ovat ylittäneet sen. Auringon painovoima hallitsee kuitenkin paljon kauempana. Pitkäjaksoisten komeettojen radoista päätellään, että Aurinkoa kiertää kaukana komeettojen parvi, Oortin pilvi, noin $2000$–$100\,000\,\text{AU}$:n päässä. Voyagerit ovat siis tähtienvälisessä avaruudessa mutta yhä Auringon painovoiman piirissä.
 
 ### Kohdetyyppejä, ei portaita

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 740e4f61558b22eb
+CONTENT-HASH: 122add4cbec5997c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-6-L3-01 Järkevyys (unchanged text) — "ero säilyy sellaisena, joka se oli" is ungrammatical — "ero pysyy samana kuin se oli".
+- [Minor] 6-22 task: the new criterion sentence sits between the two questions, after the one that uses it. Move "Malli lakkaa pätemästä, kun …" before "Missä kohdin …".
 
 ## Checked
-- Delta: fy1-6-L1-06 Mallivastaus, own element render of the current preview build at 390 px, choices and figures included: "joten niiden nopeudet ovat joka hetki yhtä suuret" is natural and clear; wraps inside the card.
+- Own 360 px renders of the current preview, hints/solutions open: cards 6-7 (changed option) and 6-22 (task and solution); no KaTeX errors, clipping or horizontal overflow.
+- contact-7 sheet (layout survived).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

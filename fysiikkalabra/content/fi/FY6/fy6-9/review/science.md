@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 21117fe55ebdda92
+CONTENT-HASH: 126f4a71d647fcb4
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the reworded opening question asks the same physics; the answer and the criteria still match it.
+- batch delta review: only the last sentence of the conclusion's prompt is new; the criterion on model values and the model answer (simplified model, compared with a real Li-ion cell's charging) agree with it. The model answer's currents 0,66 A and −0,88 A recomputed with the 0,50 Ω that its starting values give, right. Simulation not rerun.

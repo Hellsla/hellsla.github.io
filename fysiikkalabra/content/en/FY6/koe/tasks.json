@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: DC circuits and measurements, Ohm's law, connections of resistors and Kirchhoff's laws, electric power and electric energy, source voltage and batteries, Coulomb's law, the uniform electric field and potential, the capacitor, the diode and the LED, and electrical safety. Use, when needed, $g = 9.81\\,\\text{m/s}^2$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and the constant of Coulomb's law $k = 8.99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. The internal resistance of voltage sources is negligible unless the task says otherwise. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. In calculation tasks, also assess briefly whether the result is reasonable.",
+ "intro": "The exam covers the whole module: DC circuits and measurements, Ohm's law, connections of resistors and Kirchhoff's laws, electric power and electric energy, source voltage and batteries, Coulomb's law, the uniform electric field and potential, the capacitor, the diode and the LED, and electrical safety. Use, when needed, $g = 9.81\\,\\text{m/s}^2$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and the constant of Coulomb's law $k = 8.99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. The internal resistance of voltage sources is negligible unless the task says otherwise. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -167,7 +167,7 @@
      "id": "j",
      "kind": "choice",
      "points": 2,
-     "text": "The circuit cable of a home is protected by a $10\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. The appliances on the circuit are in parallel, and their powers are the powers they take from the mains. In which case do the appliances switched on at the same time overload the circuit, that is, is their total current greater than the rated current of the fuse?",
+     "text": "The circuit cable of a home is protected by a $10\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. The appliances on the circuit are in parallel, and their powers are the powers they take from the mains. In this model, calculate the current with $I = P : U$. In which case do the appliances switched on at the same time overload the circuit, that is, is their total current greater than the rated current of the fuse?",
      "options": [
       "three $700\\,\\text{W}$ heaters",
       "a vacuum cleaner $1600\\,\\text{W}$ and a television $150\\,\\text{W}$",
@@ -405,7 +405,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "With the $220\\,\\Omega$ resistor $I \\approx 13.6\\,\\text{mA}$."
+       "detail": "With the $220\\,\\Omega$ resistor $I \\approx 13.6\\,\\text{mA}$; $14\\,\\text{mA}$ (two significant figures) is also accepted."
       }
      ]
     },
@@ -1139,7 +1139,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "At one moment the inverter takes a power of $5.0\\,\\text{kW}$ from the battery pack. Estimate the current of the battery pack using the nominal voltage. How large a power then changes into internal energy in the internal resistance of the battery pack and in the cable altogether?",
+     "text": "At one moment the inverter takes a power of $5.0\\,\\text{kW}$ from the battery pack. Estimate the current of the battery pack using the nominal voltage. At what power is energy then converted into internal energy in the internal resistance of the battery pack and in the cable altogether?",
      "answer": [
       {
        "name": "I",
@@ -1181,7 +1181,7 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "A spanner falls from an installer's hand so that it connects the terminals of the battery pack before the fuse. Estimate the short-circuit current and the hazards it causes. The nominal voltage of the battery pack is about $51\\,\\text{V}$, and the protective limit of DC voltage is $120\\,\\text{V}$. Why is comparing the nominal voltage with the protective voltage limit alone not enough to judge the safety of handling the battery pack?",
+     "text": "A spanner falls from an installer's hand so that it connects the terminals of the battery pack before the fuse. Estimate the short-circuit current and the hazards it causes. Use the nominal voltage from part a) as the voltage of the battery pack. The protective limit of DC voltage is $120\\,\\text{V}$. Why is comparing the nominal voltage with the protective voltage limit alone not enough to judge the safety of handling the battery pack?",
      "answer": {
       "value": 6400,
       "unit": "A",

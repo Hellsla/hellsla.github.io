@@ -62,18 +62,18 @@
         {
           "text": "It travels with the wave towards the post at the same speed as the wave.",
           "figure": "fy5-10/opt-along",
-          "feedback": "The values of the model refute this. When the wave has travelled $6.0\\,\\text{m}$ in $3.0$ seconds, the greatest displacement of the point $P$ is only $5.0\\,\\text{cm}$ vertically and $0\\,\\text{cm}$ along the rope. What travels with the wave is the disturbance, not the matter of the rope."
+          "feedback": "In the model, something different happens. When the wave has travelled $6.0\\,\\text{m}$ in $3.0$ seconds, the greatest displacement of the point $P$ is only $5.0\\,\\text{cm}$ vertically and $0\\,\\text{cm}$ along the rope. What travels with the wave is the disturbance, not the matter of the rope."
         },
         {
           "text": "It moves up and down but stays at the same place along the rope.",
           "figure": "fy5-10/opt-updown",
           "correct": true,
-          "feedback": "The values of the model support this: in a transverse wave the greatest displacement of the point $P$ is $5.0\\,\\text{cm}$ vertically, that is, the amplitude of the wave, and along the rope it does not move at all, although the wave travels $2.0\\,\\text{m}$ every second."
+          "feedback": "This is exactly what happens in the model: in a transverse wave the greatest displacement of the point $P$ is $5.0\\,\\text{cm}$ vertically, that is, the amplitude of the wave, and along the rope it does not move at all, although the wave travels $2.0\\,\\text{m}$ every second."
         },
         {
           "text": "It moves up and down and at the same time gradually shifts towards the post.",
           "figure": "fy5-10/opt-drift",
-          "feedback": "The values of the model refute this: the greatest displacement of the point $P$ along the rope stays at zero even if the experiment lasted a long time. $P$ vibrates around its equilibrium position, and only the phase of the vibration and the energy move forward."
+          "feedback": "In the model, something different happens: the greatest displacement of the point $P$ along the rope stays at zero even if the experiment lasted a long time. $P$ vibrates around its equilibrium position, and only the phase of the vibration and the energy move forward."
         },
         {
           "text": "It moves back and forth along the rope, because the wave travels along the rope.",
@@ -96,16 +96,16 @@
       "choices": [
         {
           "text": "The wave travels twice as fast, and the wavelength stays the same.",
-          "feedback": "The values of the model refute this: the speed is $2.0\\,\\text{m/s}$ at both frequencies. The frequency tells how often crests are formed, not how fast they travel. The wavelength shortened from $2.0\\,\\text{m}$ to $1.0\\,\\text{m}$."
+          "feedback": "In the model, something different happens: the speed is $2.0\\,\\text{m/s}$ at both frequencies. The frequency tells how often crests are formed, not how fast they travel. The wavelength shortened from $2.0\\,\\text{m}$ to $1.0\\,\\text{m}$."
         },
         {
           "text": "The wave travels equally fast, and the wavelength is halved.",
           "correct": true,
-          "feedback": "The values of the model support this: the speed stays at $2.0\\,\\text{m/s}$, and the wavelength shortens from $2.0\\,\\text{m}$ to $1.0\\,\\text{m}$. When crests are formed twice as often and travel equally fast, they are half as far from each other."
+          "feedback": "This is exactly what happens in the model: the speed stays at $2.0\\,\\text{m/s}$, and the wavelength shortens from $2.0\\,\\text{m}$ to $1.0\\,\\text{m}$. When crests are formed twice as often and travel equally fast, they are half as far from each other."
         },
         {
           "text": "The wavelength stays the same, and the wave travels half as fast.",
-          "feedback": "The values of the model refute this: the speed stays at $2.0\\,\\text{m/s}$ and is not halved, and the wavelength shortens to $1.0\\,\\text{m}$ and does not stay the same. In the same rope the speed of the wave does not depend on how rapidly the hand is shaken."
+          "feedback": "In the model, something different happens: the speed stays at $2.0\\,\\text{m/s}$ and is not halved, and the wavelength shortens to $1.0\\,\\text{m}$ and does not stay the same. In the same rope the speed of the wave does not depend on how rapidly the hand is shaken."
         },
         {
           "text": "The wave travels equally fast, and the wavelength doubles.",
@@ -335,7 +335,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Find the error",
-      "prompt": "The end of a rope is shaken steadily. A sensor measures the displacement of one point of the rope, and a student gets from it a graph whose horizontal axis shows the time $t$ in seconds. The distance between successive peaks of the graph is $0.50$. The student concludes: “The wavelength is $0.50\\,\\text{m}$. Since the frequency is $2.0\\,\\text{Hz}$, the speed is $v = f\\lambda$ $= 2.0\\,\\text{Hz} \\cdot 0.50\\,\\text{m}$ $= 1.0\\,\\text{m/s}$.” Where is the error?",
+      "prompt": "The end of a rope is shaken steadily. A sensor measures the displacement of one point of the rope, and a student gets from it a graph whose horizontal axis shows the time $t$ in seconds. The distance between successive peaks of the graph is $0.50$. The student concludes: “The wavelength is $0.50\\,\\text{m}$. Since the frequency is $2.0\\,\\text{Hz}$, the speed is $v = f\\lambda$ $= 2.0\\,\\text{Hz} \\cdot 0.50\\,\\text{m}$ $= 1.0\\,\\text{m/s}$.” The reasoning contains an error. Where is it?",
       "choices": [
         {
           "text": "The distance between peaks here is the period $0.50\\,\\text{s}$, so the wavelength cannot be obtained from the graph.",

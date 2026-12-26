@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 77b14978216f513b
+CONTENT-HASH: 6cdbef5c29358e7c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: the reworded question about the drawback of faster charging fits the lesson's R_s I² heating.
+- batch delta review: the prompt's new last sentence agrees with the last criterion and with the model answer, which names the simplified model and tells how a real Li-ion battery differs. Currents 0,66 A and −0,88 A recomputed with 0,50 Ω, right. Simulation not rerun.

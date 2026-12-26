@@ -31,7 +31,7 @@
 ## fy7-4-L1-04
 **Annettu:** $l = 100\,\text{m}$, $I = 200\,\text{A}$, Maan kenttä $B = 53\,\mu\text{T}$, johtimen ja kentän välinen kulma $\alpha = 74^\circ$
 **Kysytty:** Maan magneettikentän johdinosaan kohdistama voima $F$ newtoneina
-**Periaate:** Maan magneettikenttä on johtimen pituisella alueella käytännössä homogeeninen, joten voima on $F = I l B \sin\alpha$. Johdin kulkee kompassin osoittamassa pohjois–eteläsuunnassa, ja kenttä on $74^\circ$:n kulmassa vaakatasoon nähden magneettisen pohjoisen suunnassa, joten kulma johtimen ja kentän välillä on $74^\circ$.
+**Periaate:** Maan magneettikenttä on johtimen pituisella alueella käytännössä homogeeninen, joten voima on $F = I l B \sin\alpha$. Johdin kulkee kompassin osoittamassa pohjois–etelä-suunnassa, ja kenttä on $74^\circ$:n kulmassa vaakatasoon nähden magneettisen pohjoisen suunnassa, joten kulma johtimen ja kentän välillä on $74^\circ$.
 **Kaava:** $F = I l B \sin\alpha$
 **Muunnokset:** $B = 53\,\mu\text{T} = 53 \cdot 10^{-6}\,\text{T}$
 **Sijoitus:** $$\begin{aligned} F &= 200\,\text{A} \cdot 100\,\text{m} \cdot 53 \cdot 10^{-6}\,\text{T} \\ &\cdot \sin 74^\circ \\ &= 1{,}06\,\text{N} \cdot 0{,}9613 \\ &= 1{,}0189\,\text{N} \end{aligned}$$
@@ -117,7 +117,7 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 **Muunnokset:** $l = 8{,}0\,\text{cm} = 8{,}0 \cdot 0{,}01\,\text{m} = 0{,}080\,\text{m}$ ja $m = 20\,\text{g} = 20 \cdot 0{,}001\,\text{kg} = 0{,}020\,\text{kg}$
 **Sijoitus:** $a = \dfrac{15\,\text{A} \cdot 0{,}080\,\text{m} \cdot 0{,}30\,\text{T}}{0{,}020\,\text{kg}} = \dfrac{0{,}36\,\text{N}}{0{,}020\,\text{kg}} = 18\,\text{m/s}^2$
 **Vastaus:** $18\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Kiihtyvyys on lähes kaksinkertainen putoamiskiihtyvyyteen verrattuna, mikä on uskottavaa kevyelle tangolle, johon kohdistuu noin $36\,\text{g}$:n kappaleen painon suuruinen voima. Todellisuudessa kitka pienentäisi kiihtyvyyttä.
+**Järkevyys:** Kiihtyvyys on lähes kaksinkertainen putoamiskiihtyvyyteen verrattuna, mikä on uskottavaa kevyelle tangolle, johon kohdistuu noin $37\,\text{g}$:n kappaleen painon suuruinen voima. Todellisuudessa kitka pienentäisi kiihtyvyyttä.
 
 ## fy7-4-L2-05
 **Annettu:** taulukon mittaukset $(l;\ \Delta m)$: $(2{,}0\,\text{cm};\ 0{,}35\,\text{g})$, $(3{,}0\,\text{cm};\ 0{,}51\,\text{g})$, $(4{,}0\,\text{cm};\ 0{,}71\,\text{g})$, $(5{,}0\,\text{cm};\ 0{,}86\,\text{g})$ ja $(6{,}0\,\text{cm};\ 1{,}04\,\text{g})$; virta $I = 2{,}0\,\text{A}$, $g = 9{,}81\,\text{m/s}^2$
@@ -171,9 +171,9 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 **Järkevyys:** Kenttä toisen kiskon kohdalla on $B_1 = 0{,}013\,\text{T}$, ja virta on hyvin suuri, joten voima metriä kohti vastaa noin $27\,\text{kg}$:n kappaleen painoa. Siksi sähköasemien kiskot kiinnitetään tukevasti: oikosulku voisi muuten taivuttaa niitä.
 
 ## fy7-4-L3-03
-**Annettu:** langan pituus $l = 1{,}0\,\text{m}$, massa $m = 2{,}7\,\text{g}$, lanka vaakasuorassa kompassin mukaan itä–länsisuunnassa; Maan kenttä $B = 53\,\mu\text{T}$ magneettiseen pohjoiseen ja alaspäin $74^\circ$:n kulmassa vaakatasoon nähden; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** langan pituus $l = 1{,}0\,\text{m}$, massa $m = 2{,}7\,\text{g}$, lanka vaakasuorassa kompassin mukaan itä–länsi-suunnassa; Maan kenttä $B = 53\,\mu\text{T}$ magneettiseen pohjoiseen ja alaspäin $74^\circ$:n kulmassa vaakatasoon nähden; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** virta $I$ kiloampeereina
-**Periaate:** Jaetaan kenttä vaaka- ja pystykomponenttiin. Lanka on kompassin mukaan itä–länsisuunnassa, joten se on kohtisuorassa magneettiseen pohjoiseen osoittavaa vaakakomponenttia vastaan ja myös pystykomponenttia vastaan. Pystykomponentti kohdistaa lankaan vaakasuoran voiman, joka ei kannattele lankaa. Vaakakomponentti $B_\text{vaaka} = B \cos 74^\circ$ osoittaa magneettiseen pohjoiseen, ja oikean käden säännön mukaan itään kulkevaan virtaan kohdistuu siitä pystysuora voima ylöspäin. Paino kumoutuu, kun tämä voima on painon suuruinen. Pystykomponentin aiheuttama vaakasuora voima on noin $3{,}5$ kertaa painon suuruinen, joten lanka pysyy paikallaan vain, jos tuet estävät sitä liikkumasta sivulle.
+**Periaate:** Jaetaan kenttä vaaka- ja pystykomponenttiin. Lanka on kompassin mukaan itä–länsi-suunnassa, joten se on kohtisuorassa magneettiseen pohjoiseen osoittavaa vaakakomponenttia vastaan ja myös pystykomponenttia vastaan. Pystykomponentti kohdistaa lankaan vaakasuoran voiman, joka ei kannattele lankaa. Vaakakomponentti $B_\text{vaaka} = B \cos 74^\circ$ osoittaa magneettiseen pohjoiseen, ja oikean käden säännön mukaan itään kulkevaan virtaan kohdistuu siitä pystysuora voima ylöspäin. Paino kumoutuu, kun tämä voima on painon suuruinen. Pystykomponentin aiheuttama vaakasuora voima on noin $3{,}5$ kertaa painon suuruinen, joten lanka pysyy paikallaan vain, jos tuet estävät sitä liikkumasta sivulle.
 **Kaava:** $$\begin{aligned} \Sigma F_y &= F_\text{B} - m g = 0 \\ F_\text{B} &= I l B \cos 74^\circ \\ I l B \cos 74^\circ &= m g \\ I &= \dfrac{m g}{l B \cos 74^\circ} \end{aligned}$$
 **Muunnokset:** $m = 2{,}7\,\text{g} = 2{,}7 \cdot 0{,}001\,\text{kg} = 0{,}0027\,\text{kg}$ ja $B = 53\,\mu\text{T} = 53 \cdot 10^{-6}\,\text{T}$. Lopuksi $1\,\text{kA} = 1000\,\text{A}$.
 **Sijoitus:** $I = \dfrac{0{,}0027\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{1{,}0\,\text{m} \cdot 53 \cdot 10^{-6}\,\text{T} \cdot \cos 74^\circ} = \dfrac{0{,}026487\,\text{N}}{1{,}4609 \cdot 10^{-5}\,\text{T}\cdot\text{m}} = 1813\,\text{A} = 1{,}813\,\text{kA}$

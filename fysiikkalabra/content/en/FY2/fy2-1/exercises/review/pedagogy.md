@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c9669d87c936d886
+CONTENT-HASH: deb39f92d1b0a4d3
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/en/FY2/fy2-1/exercises/exercises.json:208 — feedback does not say why 6·10^7 J does not round down — add "because the factor 6 is above 3".
+- content/en/FY2/fy2-1/exercises/exercises.json:373 (carried) — "energy turned into heat" — "energy changed into thermal energy".
 
 ## Checked
-- Each new mistake hint fits its wrong value and task, names the slip and does not state the answer.
-- L1-11 feedback: added nearest power of ten agrees with the factor-3 rule.
+- Diff only: L1-11 option 10^7 J feedback now covers both routes (one log; rounding 6·10^7 J down); earlier Major finding resolved.
+- Figures and correct option agree with the solution; the answer is shown only after choosing.

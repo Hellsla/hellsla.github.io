@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f12a872d12e118b8
+CONTENT-HASH: d2e01bda3a4b2bc0
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-3/exercises/solutions.md:135 — L1-07 says only "kaksi merkitsevää numeroa" with no reason (house rule 7 asks for one) — add for example "Se riittää, koska tulos on tasan 0,020 s" (not part of this diff).
-- content/fi-easy/FY5/fy5-3/exercises/solutions.md:203 — the L2-06 check still uses 3075 m/s while the substitution row now ends in 3074,5 m/s — use 3074,5 in both (the product 2,649·10⁸ m is unchanged).
+- content/fi-easy/FY5/fy5-3/exercises/solutions.md:203 — the L2-06 check uses 3075 m/s, the substitution row 3074,5 m/s — use 3074,5 in both (carried over).
 - content/fi-easy/FY5/fy5-3/exercises/solutions.md:331 — L1-12: 6357 km is the polar radius and does not apply at the equator — vary only T, 464…465 m/s (carried over).
+- content/fi-easy/FY5/fy5-3/exercises/solutions.md:135 — L1-07 gives two significant figures with no reason — add one (carried over).
 
 ## Checked
-- Judged the diff only: the `mistakes` of the numeric tasks and the solutions of L1-06 and L2-06.
-- Every mistake value recomputed from its wrong model; all agree and are the same as in the Finnish set (0,4167, 1,309; 3; 4; 7,5; 3838; 0,03333; 0,754, 2,513; 0,06375; 11,97; 169, 65; 32; 3,77; 6,356; 0, 20; 3,076, 7,691).
-- Each simplified feedback names the error that gives its value; none lies within 5 % of the right answer.
-- L1-06: "koska kappaleen etäisyys keskipisteestä ei kasva" is the right reason; the old one argued about a velocity's direction from a missing force.
-- L2-06: 2π · 42,16·10⁶ m / 86 160 s = 3074,50 m/s, so 3074,5 m/s is right and rounds to 3,07 km/s, the key.
-- L3-03: the chain moves both sprockets at the same rim speed, so the smaller rear one turns more often (2,5 1/s against 1,0 1/s); the feedback leads there.
-- Answers, units, tolerances and figure ids are the same as in the Finnish set (compared by script).
+- Judged the diff only, in its context; answers touched by it recomputed with my own formulas.
+- L1-12: 463,8 m/s; coefficient 4,6 (4,4 in the estimate) is over √10 ≈ 3,2, so 10³ m/s; the 74 m/s mistake is r/T = 73,8 m/s.
+- L2-08: the question now asks for a difference in m/s: 2π · (1,80 − 0,60) m / 3,0 s = 2,513 m/s, the key; it can no longer be read as a ratio.
+- L3-03 feedback: the chain gives both sprockets the same rim speed ("ratanopeus"), right.
+- L2-06: 7,59, 3,87 and 3,07 km/s; the low orbit's data (6,92; 95,5) do limit the table to three figures.
+- L3-04: 462,7 − 213,1 = 249,6 m/s; rounding a difference to 1 m/s like its terms is the right reason. 6,0 % right.
+- L3-05: 458 · 25/58 = 197,4 against 198 from the unrounded values, rounding only; mean 276 1/min.
 - Hash the same at the start and the end.

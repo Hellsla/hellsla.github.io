@@ -62,7 +62,7 @@
 **Given:** the characteristic curve of a filament lamp as an $(I, U)$ graph; the voltage $U = 1.0\,\text{V}$
 **Find:** the resistance $R$ of the lamp at the voltage $1.0\,\text{V}$
 **Principle:** Resistance is the ratio of voltage to current at the same point of the curve. The lamp does not obey Ohm's law, so the resistance must be read exactly at this voltage, not from the steepness of the curve nor from another point.
-**Reading the graph:** On the vertical axis we find $U = 1.0\,\text{V}$ and go horizontally to the curve. The point on the curve is at $I = 0.15\,\text{A}$ on the horizontal axis, halfway between the grid lines $0.10\,\text{A}$ and $0.20\,\text{A}$.
+**Reading the graph:** On the vertical axis we find $U = 1.0\,\text{V}$ and go horizontally to the curve. The point on the curve is at $I = 0.15\,\text{A}$ on the horizontal axis, on a grid line halfway between the labelled values $0.10\,\text{A}$ and $0.20\,\text{A}$.
 **Formula:** $R = \dfrac{U}{I}$
 **Conversions:** Not needed: the voltage is in volts and the current in amperes.
 **Substitution:** $R = \dfrac{1.0\,\text{V}}{0.15\,\text{A}} = 6.67\,\Omega$
@@ -188,7 +188,7 @@ The voltage across the resistor is $8.0\,\text{V}$ when the current is $53.3\,\t
 **Formula:** $R = \dfrac{U}{I}$ and the ratio $\dfrac{R_{5.0}}{R_{1.0}}$
 **Conversions:** Not needed: the voltage is in volts and the current in amperes.
 **Substitution:** $R = 1.0\,\text{V} : 0.098\,\text{A} = 10.2\,\Omega$, $2.0\,\text{V} : 0.146\,\text{A} = 13.7\,\Omega$, $3.0\,\text{V} : 0.187\,\text{A} = 16.0\,\Omega$, $4.0\,\text{V} : 0.221\,\text{A} = 18.1\,\Omega$ and $5.0\,\text{V} : 0.248\,\text{A} = 20.2\,\Omega$. The ratio is $\dfrac{20.2\,\Omega}{10.2\,\Omega} = 1.98$
-**Answer:** $2.0$ times, two significant figures like the voltages. The lamp does not obey Ohm's law, because the resistance increases from $10\,\Omega$ to about $20\,\Omega$.
+**Answer:** $2.0$. At $5.0\,\text{V}$ the resistance of the lamp is $2.0$ times its resistance at $1.0\,\text{V}$; two significant figures like the voltages. The lamp does not obey Ohm's law, because the resistance increases from $10\,\Omega$ to about $20\,\Omega$.
 **Reasonableness:** The voltage becomes five times as large ($5.0\,\text{V} : 1.0\,\text{V} = 5.0$), but the current only about $2.5$ times as large ($0.248\,\text{A} : 0.098\,\text{A} = 2.5$).
 
 By Ohm's law the current would also become five times as large, so the resistance must become about $5.0 : 2.5 = 2.0$ times as large, as calculated.
@@ -319,7 +319,7 @@ In real series of measurements the points usually do not lie exactly on the same
 As the voltage increases, the current therefore increases more slowly than in direct proportion, and the graph bends below the straight line. Ohm's law requires that the temperature of the conductor stays the same, and this condition is not met in a filament lamp.
 
 In the model of an ideal resistor the resistance is constant, so the model does not describe the lamp. At each point the resistance of the lamp is still the ratio $U : I$.
-**Answer:** $40.0\,\Omega$ is the resistance of the resistor of the table, three significant figures like the values read, $15.0\,\text{V}$ and $0.375\,\text{A}$. The resistor obeys Ohm's law. The powers are $0.90\,\text{W}$ at the voltage $6.0\,\text{V}$ and $3.60\,\text{W}$ at the voltage $12.0\,\text{V}$.
+**Answer:** $40.0\,\Omega$. This is the resistance of the resistor of the table; three significant figures like the values read, $15.0\,\text{V}$ and $0.375\,\text{A}$. The resistor obeys Ohm's law. The powers are $0.90\,\text{W}$ at the voltage $6.0\,\text{V}$ and $3.60\,\text{W}$ at the voltage $12.0\,\text{V}$.
 **Reasonableness:** The ratio $U : I$ is the same at the other points too: $3.0\,\text{V} : 0.075\,\text{A} = 40\,\Omega$ and $9.0\,\text{V} : 0.225\,\text{A} = 40\,\Omega$.
 
 When the voltage doubles from $6.0\,\text{V}$ to $12.0\,\text{V}$, the current doubles too, so the power becomes four times as large: $3.60\,\text{W} : 0.90\,\text{W} = 4.0$.
@@ -331,9 +331,9 @@ The units work out: $\text{V} : \text{A} = \Omega$.
 **Principle:** The resistance of a uniform conductor is $R = \rho l : A$, where $\rho$ is the resistivity of the material, $l$ the length and $A$ the cross-section. The formula fits because the material, length and thickness are known. The resistance is directly proportional to the length and inversely proportional to the area.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Resistivity of copper $\rho = 1.678\cdot10^{-8}\,\Omega\text{m}$ (MAFY). The length $l = 100\,\text{m}$ and the area $A = 1.5\,\text{mm}^2$ are given; a reasonable range for the length is $90\ldots110\,\text{m}$. Conversion: $1\,\text{mm} = 10^{-3}\,\text{m}$, so $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ and $1.5\,\text{mm}^2 = 1.5\cdot10^{-6}\,\text{m}^2$.
+**Assumptions.** Resistivity of copper $\rho = 1.678\cdot10^{-8}\,\Omega\cdot\text{m}$ (MAFY). The length $l = 100\,\text{m}$ and the area $A = 1.5\,\text{mm}^2$ are given; a reasonable range for the length is $90\ldots110\,\text{m}$. Conversion: $1\,\text{mm} = 10^{-3}\,\text{m}$, so $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ and $1.5\,\text{mm}^2 = 1.5\cdot10^{-6}\,\text{m}^2$.
 **Formula in symbols.** $R = \rho l : A$.
-**Estimate in your head.** With $\rho \approx 10^{-8}\,\Omega\text{m}$, $l \approx 10^{2}\,\text{m}$ and $A \approx 10^{-6}\,\text{m}^2$, $R \approx 10^{0}\,\Omega$.
-**Closer calculation.** The numerator is $\rho l = 1.678\cdot10^{-6}\,\Omega\text{m}^2$, so $R = \dfrac{1.678\cdot10^{-6}}{1.5\cdot10^{-6}}\,\Omega = 1.12\,\Omega$. The factor $1.12$ is below $3$, so the order of magnitude is $10^{0}\,\Omega$.
+**Estimate in your head.** With $\rho \approx 10^{-8}\,\Omega\cdot\text{m}$, $l \approx 10^{2}\,\text{m}$ and $A \approx 10^{-6}\,\text{m}^2$, $R \approx 10^{0}\,\Omega$.
+**Closer calculation.** The numerator is $\rho l = 1.678\cdot10^{-6}\,\Omega\cdot\text{m}^2$, so $R = \dfrac{1.678\cdot10^{-6}}{1.5\cdot10^{-6}}\,\Omega = 1.12\,\Omega$. The factor $1.12$ is below $3$, so the order of magnitude is $10^{0}\,\Omega$.
 **Answer:** $10^{0}\,\Omega$. Reasoning: $R = \rho l : A$ with the area in square metres.
 **Reasonableness:** With a length of $90\ldots110\,\text{m}$ the result is $1.0\ldots1.2\,\Omega$, always the same order of magnitude. If the conductor carries $10\,\text{A}$, the voltage drop across it is $U = RI = 1.12\,\Omega \cdot 10\,\text{A} \approx 11\,\text{V}$, about $5\,\%$ of $230\,\text{V}$. The value is sensible: thick copper conducts well, but over a hundred metres the loss is noticeable.

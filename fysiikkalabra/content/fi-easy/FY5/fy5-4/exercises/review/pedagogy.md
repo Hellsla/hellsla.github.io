@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 568afd434df88ea8
+CONTENT-HASH: b0bc257203306de6
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+none
 
 ## Checked
-- Delta: force-diagram descriptions now give the friction size as a fraction of the weight and say the horizontal direction has its own scale; the model answer's last sentence is clearer.
+- Delta only.
+- L2-08 option D is now an invented force F along the motion: text, feedback, solution and figure source agree; still one recognisable error.
+- The friction-coefficient sentence makes the reasonableness check concrete (0,92 against about 0,8).
+- The loop solution now says why the acceleration points to the centre at the top and bottom; 4gr = 545,4 is right.

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 922c761c2ad28615
+CONTENT-HASH: 5de45f8fb2fd388c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure "sadehoito" at 360 px — the labels are small (about 11 px) — enlarge the figure text at the next change.
+(none)
 
 ## Checked
-- Delta: redrawn pictures "rontgen" (1280 px) and "sadehoito" (360 px), own captures: beams, bone shadows, five fields and dose labels match the alt texts; nothing clipped or overlapping.
-- Simulation change adds only a state field; no visible element, not recaptured.
+- Delta (wording only): the added reference-level sentence in Optimointi.
+- Own captures at 390 and 1280 px of the safety paragraph and the opened Tiivistelmä bullet: sentence rendered, no overflow, no KaTeX or page errors.
+- Packet capture theory-1280-5: surrounding layout intact.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

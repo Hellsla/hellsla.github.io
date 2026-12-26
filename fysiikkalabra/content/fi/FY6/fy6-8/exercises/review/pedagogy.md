@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b449565b10148ff7
+CONTENT-HASH: e539f7b0eb4d0acd
 
 ## Blocking
 (none)
@@ -8,4 +8,5 @@ CONTENT-HASH: b449565b10148ff7
 (none)
 
 ## Checked
-- Delta: graph-reading sentence checked against the data table: every point lies on or within 0,01 V of its line.
+- Delta: "SI-yksiköissä" replaces "perusyksiköissä"; clear and consistent.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

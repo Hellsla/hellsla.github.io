@@ -36,7 +36,7 @@
 **Conversions:** Not needed: $1\,\Omega \cdot 1\,\text{A} = 1\,\text{V}$.
 **Substitution:** $U = 40\,\Omega \cdot 0.15\,\text{A} = 6.0\,\text{V}$
 **Answer:** $6.0\,\text{V}$, two significant figures like the resistance and the current.
-**Reasonableness:** The estimates $40\,\Omega \cdot 0.1\,\text{A} = 4\,\text{V}$ and $40\,\Omega \cdot 0.2\,\text{A} = 8\,\text{V}$ put $6\,\text{V}$ between them. A drop of $6\,\text{V}$ is smaller than the voltage of a typical battery or mains adapter ($9\,\text{V}$ or $12\,\text{V}$), so the resistor can be in such a circuit, and $\Omega \cdot \text{A} = \text{V}$ gives the right unit.
+**Reasonableness:** The estimates $40\,\Omega \cdot 0.1\,\text{A} = 4\,\text{V}$ and $40\,\Omega \cdot 0.2\,\text{A} = 8\,\text{V}$ put $6\,\text{V}$ between them. A voltage of $6\,\text{V}$ is smaller than the voltage of a typical battery or mains adapter ($9\,\text{V}$ or $12\,\text{V}$), so the resistor can be in such a circuit, and $\Omega \cdot \text{A} = \text{V}$ gives the right unit.
 
 ## fy6-5-L1-05
 **Given:** the potentials of the graph at the points of the loop; the zero point is the negative terminal of the source
@@ -106,7 +106,7 @@
 
 By the current law the current of the resistor $R_3$ is the current of the main wire minus the current of the resistor $R_2$, and Ohm's law gives the resistance.
 **Formula:** $$\begin{aligned} U_{23} &= U - R_1 I_1 \\ I_2 &= \dfrac{U_{23}}{R_2} \\ I_1 &= I_2 + I_3 \\ I_3 &= I_1 - \dfrac{U_{23}}{R_2} \\ R_3 &= \dfrac{U_{23}}{I_3} \end{aligned}$$
-**Conversions:** Not needed: all quantities are in base units.
+**Conversions:** Not needed: all quantities are already in SI units without prefixes.
 **Substitution:** $U_{23} = 12\,\text{V} - 40\,\Omega \cdot 0.20\,\text{A} = 4.0\,\text{V}$, $I_3 = 0.20\,\text{A} - \dfrac{4.0\,\text{V}}{60\,\Omega} = 0.1333\,\text{A}$ and $R_3 = \dfrac{4.0\,\text{V}}{0.1333\,\text{A}} = 30.0\,\Omega$
 **Answer:** $30\,\Omega$, two significant figures like the current $0.20\,\text{A}$.
 **Reasonableness:** The total resistance of the parallel connection of $60\,\Omega$ and $30\,\Omega$ is $20\,\Omega$, and the $40\,\Omega + 20\,\Omega = 60\,\Omega$ of the whole circuit gives the current $12\,\text{V} : 60\,\Omega = 0.20\,\text{A}$, which is the reading of the meter.
@@ -120,7 +120,7 @@ The current of the resistor $R_3$ is twice the current of the resistor $R_2$, be
 
 By the voltage law it is the voltage of the source minus the voltage $RI$ of the series resistor. When a bulb is removed, the resistance of the branch increases, the current decreases, the voltage of the series resistor decreases and the voltage of the bulb increases.
 **Formula:** $$\begin{aligned} I &= \dfrac{U}{R + R_\text{b}} \\ V &= R_\text{b} I \\ V &= \dfrac{R_\text{b}}{R + R_\text{b}}\, U \\ \Delta V &= V_\text{one} - V_\text{two} \end{aligned}$$, where $R_\text{b}$ is the resistance of the bulb branch (parallel connection)
-**Conversions:** Not needed: all quantities are in base units.
+**Conversions:** Not needed: all quantities are already in SI units without prefixes.
 **Substitution:** Two bulbs: $R_\text{b} = 30\,\Omega$ and $V_\text{two} = \dfrac{30\,\Omega}{50\,\Omega} \cdot 12\,\text{V} = 7.2\,\text{V}$. One bulb: $R_\text{b} = 60\,\Omega$ and $V_\text{one} = \dfrac{60\,\Omega}{80\,\Omega} \cdot 12\,\text{V} = 9.0\,\text{V}$. $\Delta V = 9.0\,\text{V} - 7.2\,\text{V} = 1.8\,\text{V}$
 **Answer:** $1.8\,\text{V}$, two significant figures like the resistances.
 **Reasonableness:** The current decreases from $0.24\,\text{A}$ to $0.15\,\text{A}$, so the voltage of the series resistor decreases from $4.8\,\text{V}$ to $3.0\,\text{V}$, that is, by $1.8\,\text{V}$, and the voltage of the bulb increases by exactly that much. The remaining bulb shines brighter, because its voltage increases.
@@ -150,7 +150,7 @@ So what stays unchanged is not the potentials but the voltages and the currents.
 **Find:** the potential $V_C$ of the point $C$ in volts
 **Principle:** The same current flows through both resistors. In a resistor the potential drops in the direction of the current by the voltage $RI$, so when going from the point $A$ to the point $C$ the potential drops by the voltage of each resistor.
 **Formula:** $$\begin{aligned} V_B &= V_A - R_1 I \\ V_C &= V_B - R_2 I \\ V_C &= V_A - R_1 I - R_2 I \end{aligned}$$
-**Conversions:** Not needed: all quantities are in base units.
+**Conversions:** Not needed: all quantities are already in SI units without prefixes.
 **Substitution:** $$\begin{aligned} V_C &= 9.0\,\text{V} - 60\,\Omega \cdot 0.040\,\text{A} \\ &- 90\,\Omega \cdot 0.040\,\text{A} \\ &= 9.0\,\text{V} - 2.4\,\text{V} - 3.6\,\text{V} \\ &= 3.0\,\text{V} \end{aligned}$$
 **Answer:** $3.0\,\text{V}$, two significant figures like the given values.
 **Reasonableness:** The total drop in the resistors is $150\,\Omega \cdot 0.040\,\text{A} = 6.0\,\text{V}$, and $9.0\,\text{V} - 6.0\,\text{V} = 3.0\,\text{V}$. The potential decreases in the direction of the current, so $V_C$ is smaller than $V_A$.
@@ -196,12 +196,12 @@ When the zero point is the positive terminal, the potential of the wire between 
 
 Three equations are enough for three unknown currents. In the energy balance the power produced by the sources turns completely into internal energy of the resistors, because no energy is lost in ideal sources and wires.
 **Formula:** $$\begin{aligned} I_1 + I_3 &= I_2 \\ R_1 I_1 + R_2 I_2 &= U_1 \\ R_3 I_3 + R_2 I_2 &= U_2 \\ I_1 &= \dfrac{U_1 - R_2 I_2}{R_1} \\ I_3 &= \dfrac{U_2 - R_2 I_2}{R_3} \\ R_1 R_3 I_2 &= R_3 (U_1 - R_2 I_2) \\ &\quad + R_1 (U_2 - R_2 I_2) \\ D &= R_1 R_3 + R_2 R_3 + R_1 R_2 \\ I_2 D &= U_1 R_3 + U_2 R_1 \\ I_2 &= \dfrac{U_1 R_3 + U_2 R_1}{D} \\ P_\text{source} &= UI \\ P_\text{resistor} &= RI^2 \end{aligned}$$
-**Conversions:** Not needed: all quantities are in base units.
-**Substitution:** The numerator is $12\,\text{V} \cdot 30\,\Omega + 9.0\,\text{V} \cdot 30\,\Omega = 630\,\text{V}\,\Omega$ The denominator is $$\begin{aligned} D &= 30\,\Omega \cdot 30\,\Omega + 20\,\Omega \cdot 30\,\Omega \\ &\quad + 30\,\Omega \cdot 20\,\Omega = 2100\,\Omega^2 \end{aligned}$$ So $I_2 = \dfrac{630\,\text{V}\,\Omega}{2100\,\Omega^2} = 0.30\,\text{A}$.
+**Conversions:** Not needed: all quantities are already in SI units without prefixes.
+**Substitution:** The numerator is $12\,\text{V} \cdot 30\,\Omega + 9.0\,\text{V} \cdot 30\,\Omega = 630\,\text{V}\,\Omega$. The denominator is $$\begin{aligned} D &= 30\,\Omega \cdot 30\,\Omega + 20\,\Omega \cdot 30\,\Omega \\ &\quad + 30\,\Omega \cdot 20\,\Omega = 2100\,\Omega^2. \end{aligned}$$ So $I_2 = \dfrac{630\,\text{V}\,\Omega}{2100\,\Omega^2} = 0.30\,\text{A}$.
 
 Then $I_1 = \dfrac{12\,\text{V} - 6.0\,\text{V}}{30\,\Omega} = 0.20\,\text{A}$ and $I_3 = \dfrac{9.0\,\text{V} - 6.0\,\text{V}}{30\,\Omega} = 0.10\,\text{A}$.
 
-The power of the sources is $12\,\text{V} \cdot 0.20\,\text{A} + 9.0\,\text{V} \cdot 0.10\,\text{A} = 2.4\,\text{W} + 0.9\,\text{W} = 3.3\,\text{W}$. The power of the resistors is $$\begin{aligned} &30\,\Omega \cdot (0.20\,\text{A})^2 \\ &+ 20\,\Omega \cdot (0.30\,\text{A})^2 \\ &+ 30\,\Omega \cdot (0.10\,\text{A})^2 \\ &= 1.2\,\text{W} + 1.8\,\text{W} + 0.3\,\text{W} \\ &= 3.3\,\text{W} \end{aligned}$$.
+The power of the sources is $12\,\text{V} \cdot 0.20\,\text{A} + 9.0\,\text{V} \cdot 0.10\,\text{A} = 2.4\,\text{W} + 0.90\,\text{W} = 3.3\,\text{W}$. The power of the resistors is $$\begin{aligned} &30\,\Omega \cdot (0.20\,\text{A})^2 \\ &+ 20\,\Omega \cdot (0.30\,\text{A})^2 \\ &+ 30\,\Omega \cdot (0.10\,\text{A})^2 \\ &= 1.2\,\text{W} + 1.8\,\text{W} + 0.30\,\text{W} \\ &= 3.3\,\text{W} \end{aligned}$$.
 **Answer:** $I_2 = 0.30\,\text{A}$, two significant figures like the given values. The other branch currents are $I_1 = 0.20\,\text{A}$ and $I_3 = 0.10\,\text{A}$, and the power of the sources and the power of the resistors are both $3.3\,\text{W}$, so the energy balance holds.
 **Reasonableness:** The current law holds: $0.20\,\text{A} + 0.10\,\text{A} = 0.30\,\text{A}$. The voltage between the points $M$ and $N$ is $R_2 I_2 = 6.0\,\text{V}$, and it is obtained also from the side of each source: $$12\,\text{V} - 30\,\Omega \cdot 0.20\,\text{A} = 6.0\,\text{V}$$ and $$\begin{aligned} &9.0\,\text{V} - 30\,\Omega \cdot 0.10\,\text{A} \\ &= 6.0\,\text{V} \end{aligned}$$.
 
@@ -224,7 +224,7 @@ Loaded: $$\begin{aligned} \dfrac{1}{R_\text{p}} &= \dfrac{1}{R_2} + \dfrac{1}{R_
 Solving: $$\begin{aligned} V_P (R_1 + R_\text{p}) &= R_\text{p} U \\ R_\text{p} &= \dfrac{R_1 V_P}{U - V_P} \\ \dfrac{1}{R_\text{L}} &= \dfrac{1}{R_\text{p}} - \dfrac{1}{R_2} \\ R_\text{L} &= \dfrac{R_\text{p} R_2}{R_2 - R_\text{p}} \end{aligned}$$
 
 
-**Conversions:** Not needed: all quantities are in base units.
+**Conversions:** Not needed: all quantities are already in SI units without prefixes.
 **Substitution:** a) Without a load the resistors $R_1$ and $R_2$ are in series, so the current is the same everywhere and by the voltage law the voltage of the source divides between them.
 
 Since $R_1 = R_2$, the potential of the point $P$ is half the voltage of the source: $V_P = \dfrac{100\,\Omega}{200\,\Omega} \cdot 12\,\text{V} = 6.00\,\text{V}$. When a load is connected, by the current law the current of the resistor $R_1$ divides between the resistor $R_2$ and the load, so the current increases, the voltage of the resistor $R_1$ increases and $V_P = U - R_1 I$ decreases.

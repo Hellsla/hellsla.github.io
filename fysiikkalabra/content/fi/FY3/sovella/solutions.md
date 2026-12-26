@@ -154,7 +154,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 **Periaate:** Kun kansi avataan, kattilan paine laskee heti ulkoilman paineeseen, jolloin kiehumislämpötila laskee $100\,{}^\circ\text{C}$:seen. Vesi on $17\,{}^\circ\text{C}$ kuumempaa kuin kiehumislämpötilansa, joten se kiehuu rajusti koko tilavuudeltaan, kunnes se on jäähtynyt $100\,{}^\circ\text{C}$:seen. Energia säilyy: höyrystymiseen tarvittava energia tulee veden omasta jäähtymisestä. Höyrystyvä osa on pieni, joten jäähtyvän veden massana voi käyttää koko massaa $m$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\ Q_\text{luovutettu} &= c m \Delta T \\ Q_\text{vastaanotettu} &= r m_\text{h} \\ c m \Delta T &= r m_\text{h} \\ \dfrac{m_\text{h}}{m} &= \dfrac{c \Delta T}{r} \end{aligned}$$
 **Muunnokset:** $\Delta T = 117\,{}^\circ\text{C} - 100\,{}^\circ\text{C} = 17\,\text{K}$ ja $r = 2{,}26 \cdot 10^6\,\text{J/kg}$
-**Sijoitus:** $\dfrac{m_\text{h}}{m} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 17\,\text{K}}{2{,}26 \cdot 10^6\,\text{J/kg}} = 0{,}031$
+**Sijoitus:** $\dfrac{m_\text{h}}{m} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 17\,\text{K}}{2{,}26 \cdot 10^6\,\text{J/kg}} = 0{,}032$
 **Vastaus:** noin $3\,\%$ vedestä höyrystyy hetkessä. Yksi merkitsevä numero riittää, koska laskussa jätettiin perunoiden ja kattilan lämpö pois. Ne jäähtyvät myös ja höyrystävät lisää vettä, joten todellinen osuus on hieman suurempi.
 **Järkevyys:** c-kohdan jälkeen vettä on noin $1{,}4\,\text{kg}$, ja siitä höyrystyy noin $40\,\text{g}$. Se on noin $2{,}4\,\text{mol}$, ja ideaalikaasuna $100\,{}^\circ\text{C}$:ssa ja paineessa $101\,\text{kPa}$ se vie tilaa $V = \dfrac{nRT}{p} \approx 70\,\textsf{l}$. Kymmeniä litroja kuumaa höyryä ja kiehuvaa roisketta purkautuu kerralla, ja höyry polttaa tiivistyessään pahemmin kuin yhtä kuuma vesi. Siksi painekattilan saa avata vasta, kun paine on laskenut.
 
@@ -191,13 +191,13 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 **Järkevyys:** Tilavuus kasvaa samassa suhteessa kuin a-kohdan kupla, paitsi lämpenemisen osuutta: keuhkojen lämpötila ei muutu.
 
 ### c)
-**Annettu:** säiliön tilavuus $V_\text{s} = 12{,}0\,\textsf{l}$, mittarin lukemat $200\,\text{bar}$ ja $50\,\text{bar}$ ylipainetta, kulutus $q = 20\,\text{l/min}$ syvyyden paineessa $p = 248\,\text{kPa}$
+**Annettu:** säiliön tilavuus $V_\text{s} = 12{,}0\,\textsf{l}$, mittarin lukemat $200\,\text{bar}$ ja $50\,\text{bar}$ ylipainetta, kulutus $q = 20\,\textsf{l}/\text{min}$ syvyyden paineessa $p = 248\,\text{kPa}$
 **Kysytty:** aika $t$, jonka sukeltaja voi olla $15{,}0\,\text{m}$:n syvyydessä
 **Periaate:** Tehtävän mukaan ilman lämpötila on sama säiliössä ja keuhkoissa (d-kohdassa arvioidaan lämpenemisen vaikutus), joten ilmamäärä on verrannollinen paineen ja tilavuuden tuloon (Boylen laki). Säiliöstä käytetty ilma vie syvyyden paineessa tilavuuden, joka hengitetään. Mittari näyttää ylipainetta. Kokonaispaineiden erotus on kuitenkin sama kuin ylipaineiden erotus, koska ilmanpaine kumoutuu.
 **Kaava:** $$\begin{aligned} p_1 V_\text{s} &= n_1 RT \\ p_2 V_\text{s} &= n_2 RT \\ \Delta p_\text{s} &= p_1 - p_2 \\ \Delta n &= n_1 - n_2 \\ \Delta p_\text{s} V_\text{s} &= \Delta n\,RT \\ pV &= \Delta n\,RT \\ V &= \dfrac{\Delta p_\text{s} V_\text{s}}{p} \\ t &= \dfrac{V}{q} \end{aligned}$$
 **Muunnokset:** $\Delta p_\text{s} = 200\,\text{bar} - 50\,\text{bar} = 150\,\text{bar} = 150 \cdot 100\,\text{kPa} = 15\,000\,\text{kPa}$. Tilavuudet voivat jäädä litroiksi.
-**Sijoitus:** $V = \dfrac{15\,000\,\text{kPa} \cdot 12{,}0\,\textsf{l}}{248\,\text{kPa}} = 725\,\textsf{l}$ ja $t = \dfrac{725\,\textsf{l}}{20\,\text{l/min}} = 36\,\text{min}$
-**Vastaus:** $t \approx 36\,\text{min}$, kaksi merkitsevää numeroa kuten kulutuksessa $20\,\text{l/min}$.
+**Sijoitus:** $V = \dfrac{15\,000\,\text{kPa} \cdot 12{,}0\,\textsf{l}}{248\,\text{kPa}} = 725\,\textsf{l}$ ja $t = \dfrac{725\,\textsf{l}}{20\,\textsf{l}/\text{min}} = 36\,\text{min}$
+**Vastaus:** $t \approx 36\,\text{min}$, kaksi merkitsevää numeroa kuten kulutuksessa $20\,\textsf{l}/\text{min}$.
 **Järkevyys:** Pinnalla sama ilma riittäisi $2{,}5$ kertaa pidempään, noin $89\,\text{min}$, koska jokainen hengenveto vie syvyydessä $2{,}5$-kertaisen ilmamäärän. Noin puolen tunnin sukellus vastaa tavallisia harrastajien sukelluksia.
 
 ### d)
@@ -207,7 +207,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 
 - *Kulutus on tasainen.* Rasitus, kylmä vesi ja jännitys lisäävät hengitystä, joten todellinen aika on usein lyhyempi.
 - *Koko aika vietetään $15{,}0\,\text{m}$:n syvyydessä.* Laskeutumisen aikana kuluu jo osa ilmasta, joten $15{,}0\,\text{m}$:n syvyydessä vietettävä aika on hieman laskettua lyhyempi (koko sukelluksen kesto voi olla pidempi).
-- *Lämpötila pysyy samana.* Säiliön ilma on veden lämpöistä, mutta kulutus $20\,\text{l/min}$ mitataan keuhkoissa ruumiinlämpöisenä. Lämmetessään sama ilmamäärä vie noin $10\,\%$ enemmän tilaa, joten yhteen minuuttiin kuluu vähemmän säiliön ilmaa ja aika on noin $10\,\%$ pidempi. Lisähuomio: hyvin suuressa paineessa ilma ei ole enää tarkasti ideaalikaasua, ja säiliössä on hieman vähemmän ilmaa kuin malli antaa. Tätä ei lukiossa vaadita.
+- *Lämpötila pysyy samana.* Säiliön ilma on veden lämpöistä, mutta kulutus $20\,\textsf{l}/\text{min}$ mitataan keuhkoissa ruumiinlämpöisenä. Lämmetessään sama ilmamäärä vie noin $10\,\%$ enemmän tilaa, joten yhteen minuuttiin kuluu vähemmän säiliön ilmaa ja aika on noin $10\,\%$ pidempi. Lisähuomio: hyvin suuressa paineessa ilma ei ole enää tarkasti ideaalikaasua, ja säiliössä on hieman vähemmän ilmaa kuin malli antaa. Tätä ei lukiossa vaadita.
 Laskettu aika on suuntaa antava arvio eikä takuu. Sukellus suunnitellaan niin, että ilmaa jää varaa, ja nousu aloitetaan mittarin lukeman eikä kellon perusteella.
 
 ### Yleisiä virheitä

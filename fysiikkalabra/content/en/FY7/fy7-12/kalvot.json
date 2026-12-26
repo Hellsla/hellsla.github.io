@@ -97,7 +97,7 @@
        {"p": "The formula is for a ray along the axis. A zigzagging ray arrives slightly later."}
      ],
      "right": [{"fig": "kalvo/pulse", "f": false}],
-     "notes": "The light used is usually infrared (about $1550\\,\\text{nm}$), which the glass of the fibre attenuates least."},
+     "notes": "The light used is usually infrared (about $1550\\,\\text{nm}$), which the glass of the fibre attenuates least. The speed of a real pulse (the group velocity) is only approximately $c : n$."},
 
     {"type": "esimerkki", "id": "esim2", "title": "A fibre between buildings", "box": "Example 2", "cols": "c46", "pen": false,
      "left": [

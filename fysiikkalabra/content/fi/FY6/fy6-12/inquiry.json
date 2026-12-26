@@ -56,7 +56,7 @@
       "choices": [
         {
           "text": "Liike-energia kaksinkertaistuu, koska protoni kiihtyy kaksi kertaa pidemmän matkan.",
-          "feedback": "Mallin arvot kumoavat tämän: liike-energia on $500\\,\\text{eV}$ kaikilla levyjen väleillä. Kun jännite pysyy samana, suurempi väli tekee kentästä heikomman, $E = U : d$. Voima puolittuu ja matka kaksinkertaistuu, joten työ $qEd = qU$ pysyy samana."
+          "feedback": "Mallissa käy toisin: liike-energia on $500\\,\\text{eV}$ kaikilla levyjen väleillä. Kun jännite pysyy samana, suurempi väli tekee kentästä heikomman, $E = U : d$. Voima puolittuu ja matka kaksinkertaistuu, joten työ $qEd = qU$ pysyy samana."
         },
         {
           "text": "Liike-energia puolittuu, koska kenttä heikkenee puoleen.",
@@ -65,7 +65,7 @@
         {
           "text": "Liike-energia pysyy samana, koska energia riippuu vain potentiaalierosta.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: liike-energia on $500\\,\\text{eV}$ levyjen välistä riippumatta, vaikka kenttä ja kiihdytysaika muuttuvat. Kenttä tekee työn $qEd = qU$, joka riippuu vain varauksesta ja potentiaalierosta."
+          "feedback": "Mallissa käy juuri näin: liike-energia on $500\\,\\text{eV}$ levyjen välistä riippumatta, vaikka kenttä ja kiihdytysaika muuttuvat. Kenttä tekee työn $qEd = qU$, joka riippuu vain varauksesta ja potentiaalierosta."
         }
       ]
     },
@@ -83,7 +83,7 @@
       "choices": [
         {
           "text": "Protonin liike-energia on suurempi, koska sen massa on paljon suurempi.",
-          "feedback": "Mallin arvot kumoavat tämän: kumpikin saa $500\\,\\text{eV}$. Liike-energia tulee kentän työstä $qU$, ja kummankin varauksen suuruus on $e$. Massa ratkaisee vain sen, millä nopeudella sama energia saavutetaan: protoni liikkuu perillä noin $310\\,\\text{km/s}$, elektroni noin $13\\,000\\,\\text{km/s}$."
+          "feedback": "Mallissa käy toisin: kumpikin saa $500\\,\\text{eV}$. Liike-energia tulee kentän työstä $qU$, ja kummankin varauksen suuruus on $e$. Massa ratkaisee vain sen, millä nopeudella sama energia saavutetaan: protoni liikkuu perillä noin $310\\,\\text{km/s}$, elektroni noin $13\\,000\\,\\text{km/s}$."
         },
         {
           "text": "Elektronin liike-energia on suurempi, koska kevyt hiukkanen kiihtyy enemmän.",
@@ -92,7 +92,7 @@
         {
           "text": "Liike-energiat ovat yhtä suuret, koska varausten suuruudet ovat samat ja potentiaaliero on sama.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: kumpikin saa $500\\,\\text{eV}$, vaikka elektroni kulkee kohti suurempaa ja protoni kohti pienempää potentiaalia. Nopeudet eroavat paljon: elektroni on perillä noin $43$ kertaa nopeampi, koska sen massa on paljon pienempi."
+          "feedback": "Mallissa käy juuri näin: kumpikin saa $500\\,\\text{eV}$, vaikka elektroni kulkee kohti suurempaa ja protoni kohti pienempää potentiaalia. Nopeudet eroavat paljon: elektroni on perillä noin $43$ kertaa nopeampi, koska sen massa on paljon pienempi."
         },
         {
           "text": "Elektroni ei saa liike-energiaa, koska negatiivinen varaus liikkuisi vain kohti pienempää potentiaalia.",
@@ -105,7 +105,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse hiukkanen, jännite ja levyjen väli ja päästä hiukkanen irti. Seuraa voimaa, nopeutta ja energiapylväitä, kun hiukkanen kulkee levystä toiseen.",
-      "howto": "*Päästä irti* vapauttaa hiukkasen levosta: protoni ja alfahiukkanen lähtevät positiiviselta levyltä, elektroni negatiiviselta. *Alusta* palauttaa hiukkasen lähtölevylle, ja liukusäätimen tai hiukkasen vaihto tekee saman. Harmaat katkoviivat ovat tasapotentiaalipintoja potentiaaleineen; vihreät nuolet ovat sähkökentän $\\overline{E}$ kenttäviivoja; negatiivinen levy on nollakohta. Punainen nuoli on hiukkaseen vaikuttava voima ja sininen sen nopeus. Harmaat pisteet näyttävät hiukkasen paikan yhtä pitkin aikavälein: kasvava väli kertoo kiihtyvästä liikkeestä. Pylväät näyttävät potentiaalienergian $E_\\text{p}$ ja liike-energian $E_\\text{k}$ elektronivoltteina. Elektronin liike näytetään $40$ kertaa hitaampana kuin protonin ja alfahiukkasen; vertaa todellisia aikoja lukemista. *Nopeus* muuttaa vain esityksen tahtia.",
+      "howto": "*Päästä irti* vapauttaa hiukkasen levosta: protoni ja alfahiukkanen lähtevät positiiviselta levyltä, elektroni negatiiviselta. *Alusta* palauttaa hiukkasen lähtölevylle, ja liukusäätimen tai hiukkasen vaihto tekee saman. Harmaat katkoviivat ovat tasapotentiaalipintoja potentiaaleineen; vihreät nuolet ovat sähkökentän $\\overline{E}$ kenttäviivoja; negatiivinen levy on nollakohta. Punainen nuoli on hiukkaseen vaikuttava voima ja sininen sen nopeus. Punaisen nuolen pituus ei ole mittakaavassa: nuoli näyttää vain voiman suunnan. Sininen nuoli pitenee nopeuden kasvaessa; eri ajojen nuolia ei voi verrata keskenään. Harmaat pisteet näyttävät hiukkasen paikan yhtä pitkin aikavälein: kasvava väli kertoo kiihtyvästä liikkeestä. Pylväät näyttävät potentiaalienergian $E_\\text{p}$ ja liike-energian $E_\\text{k}$ elektronivoltteina. Elektronin liike näytetään $40$ kertaa hitaampana kuin protonin ja alfahiukkasen; vertaa todellisia aikoja lukemista. *Nopeus* muuttaa vain esityksen tahtia.",
       "model": "Levyjen välissä kenttä on homogeeninen ja levyjen ulkopuolella nolla. Hiukkanen lähtee levosta, ja siihen vaikuttaa vain sähköinen voima: painovoima jätetään pois, koska se on mallin kentissä vähintään miljardeja kertoja pienempi. Levyt ovat tyhjiössä, eikä hiukkanen säteile energiaa. Nopeudet jäävät alle $7\\,\\%$ valon nopeudesta, joten liike-energia on $\\tfrac{1}{2}mv^2$. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Kentänvoimakkuus on $E = U : d$ ja voima $F = |q|E$, joten kiihtyvyys on vakio $a = F : m$. Ohjelma laskee liikkeen lyhyin aika-askelin vakiokiihtyvyyden kaavoilla, kunnes hiukkanen osuu toiseen levyyn, ja laskee liike-energian nopeudesta:\n\n$$E_\\text{k} = \\frac{1}{2}mv^2$$\n\nPotentiaali on $V = Ex$, kun $x$ on etäisyys negatiivisesta levystä, ja potentiaalienergia $E_\\text{p} = qV$, missä elektronille $q = -e$. Energiat muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Ohjelma ei käytä kaavaa $E_\\text{k} = |q|U$; se seuraa voimasta ja matkasta."
     },
@@ -159,6 +159,7 @@
     },
     {
       "id": "koe-2",
+      "core": true,
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vaihda hiukkasta",
@@ -214,13 +215,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten levyjen väli vaikuttaa kenttään, kiihdytysaikaan ja liike-energiaan, kun jännite pysyy samana? Miten protonin, elektronin ja alfahiukkasen liike-energiat ja nopeudet eroavat, ja mistä erot johtuvat?",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten levyjen väli vaikuttaa kenttään, kiihdytysaikaan ja liike-energiaan, kun jännite pysyy samana? Miten protonin, elektronin ja alfahiukkasen liike-energiat ja nopeudet eroavat, ja mistä erot johtuvat? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun levyjen väli kasvaa jännitteen pysyessä $500\\,\\text{V}$:ssa, kenttä heikkenee, esimerkiksi $20\\,000\\,\\text{V/m}$:stä $5000\\,\\text{V/m}$:iin, ja kiihdytys kestää kauemmin, mutta protonin liike-energia on perillä aina $500\\,\\text{eV}$. Heikompi voima vaikuttaa pidemmän matkan, joten työ $qEd = qU$ pysyy samana. Protoni ja elektroni saavat saman $500\\,\\text{eV}$, koska varausten suuruus on sama, mutta elektroni on perillä noin $13\\,000\\,\\text{km/s}$:n ja protoni noin $310\\,\\text{km/s}$:n nopeudella, koska elektronin massa on paljon pienempi. Alfahiukkanen saa $1000\\,\\text{eV}$, koska sen varaus on kaksinkertainen. Energian ratkaisevat varaus ja potentiaaliero, nopeuden lisäksi massa. Arvot ovat mallin laskemia.",
       "criteria": [
         "Vastaus kertoo, että liike-energia pysyy samana, kun vain levyjen väli muuttuu, ja perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että suurempi väli heikentää kenttää ja pidentää kiihdytysaikaa.",
         "Vastaus kertoo, että protoni ja elektroni saavat saman energian mutta elektronin nopeus on paljon suurempi pienemmän massan vuoksi.",
-        "Vastaus kertoo, että kaksinkertainen varaus antaa kaksinkertaisen energian."
+        "Vastaus kertoo, että kaksinkertainen varaus antaa kaksinkertaisen energian.",
+        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -302,7 +304,7 @@
           "feedback": "Nopeus on oikein metreinä sekunnissa. Tehtävässä kysytään kilometreinä sekunnissa: jaa luvulla $1000$."
         }
       ],
-      "solution": "**Annettu:** ionin varaus $q = e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, massa $m = 2{,}18 \\cdot 10^{-25}\\,\\text{kg}$, potentiaaliero $U = 1{,}2\\,\\text{kV}$, alkunopeus lähes nolla\n\n**Kysytty:** ionien nopeus $v$ kilometreinä sekunnissa\n\n**Periaate:** Kiihdytyksessä vain sähköinen voima tekee ioniin työtä, joten ionin potentiaalienergia pienenee määrän $eU$ ja liike-energia kasvaa saman verran. Ioni lähtee lähes levosta, joten koko liike-energia tulee kentän työstä.\n\n**Kaava:** $\\tfrac{1}{2}mv^2 = eU$, josta $v = \\sqrt{\\dfrac{2eU}{m}}$\n\n**Muunnokset:** $U = 1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$ ja lopuksi $1\\,\\text{km/s} = 1000\\,\\text{m/s}$.\n\n**Sijoitus:** $$\\begin{aligned} &v \\\\ &= \\sqrt{\\dfrac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1200\\,\\text{V}}{2{,}18 \\cdot 10^{-25}\\,\\text{kg}}} \\\\ &= 4{,}20 \\cdot 10^{4}\\,\\text{m/s} \\\\ &= 42{,}0\\,\\text{km/s} \\end{aligned}$$\n\n**Vastaus:** $42\\,\\text{km/s}$, kaksi merkitsevää numeroa kuten jännitteessä $1{,}2\\,\\text{kV}$.\n\n**Järkevyys:** Pyöristetyillä luvuilla $v \\approx \\sqrt{2 \\cdot 2 \\cdot 10^{-16}\\,\\text{J} : 2 \\cdot 10^{-25}\\,\\text{kg}} \\approx 4{,}5 \\cdot 10^{4}\\,\\text{m/s}$. Ksenonioni on noin $240\\,000$ kertaa elektronia raskaampi, joten se on paljon hitaampi kuin esimerkin revontulielektroni, vaikka energiat ovat samaa suuruusluokkaa, mutta silti noin kymmenen kertaa nopeampi kuin raketin palokaasut."
+      "solution": "**Annettu:** ionin varaus $q = e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, massa $m = 2{,}18 \\cdot 10^{-25}\\,\\text{kg}$, potentiaaliero $U = 1{,}2\\,\\text{kV}$, alkunopeus lähes nolla\n\n**Kysytty:** ionien nopeus $v$ kilometreinä sekunnissa\n\n**Periaate:** Kiihdytyksessä vain sähköinen voima tekee ioniin työtä, joten ionin potentiaalienergia pienenee määrän $eU$ ja liike-energia kasvaa saman verran. Ioni lähtee lähes levosta, joten koko liike-energia tulee kentän työstä.\n\n**Kaava:** $\\tfrac{1}{2}mv^2 = eU$, josta $v = \\sqrt{\\dfrac{2eU}{m}}$\n\n**Muunnokset:** $U = 1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$ ja lopuksi $1\\,\\text{km/s} = 1000\\,\\text{m/s}$.\n\n**Sijoitus:** $$\\begin{aligned} &v \\\\ &= \\sqrt{\\dfrac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1200\\,\\text{V}}{2{,}18 \\cdot 10^{-25}\\,\\text{kg}}} \\\\ &= 4{,}20 \\cdot 10^{4}\\,\\text{m/s} \\\\ &= 42{,}0\\,\\text{km/s} \\end{aligned}$$\n\n**Vastaus:** $42\\,\\text{km/s}$, kaksi merkitsevää numeroa kuten jännitteessä $1{,}2\\,\\text{kV}$.\n\n**Järkevyys:** Pyöristetyillä luvuilla $v \\approx \\sqrt{2 \\cdot 2 \\cdot 10^{-16}\\,\\text{J} : (2 \\cdot 10^{-25}\\,\\text{kg})} \\approx 4{,}5 \\cdot 10^{4}\\,\\text{m/s}$. Ksenonioni on noin $240\\,000$ kertaa elektronia raskaampi, joten se on paljon hitaampi kuin esimerkin revontulielektroni, vaikka energiat ovat samaa suuruusluokkaa, mutta silti noin kymmenen kertaa nopeampi kuin raketin palokaasut."
     },
     {
       "id": "harjoitukset",

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 30c6af0739be5b9a
+CONTENT-HASH: ecba366f62d5c474
 
 ## Blocking
 none
 
 ## Polish
-- content/fi/FY5/fy5-3/exercises/exercises.json:193 — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
-- content/fi/FY5/fy5-3/exercises/exercises.json:193 — the 10^2 feedback states the correct magnitude 10^3 outright — could instead ask the student to compare the factor 4,6 with 3.
+- content/fi/FY5/fy5-3/exercises/exercises.json:184 — 'seuraavaan kymmenen potenssiin' — 'seuraavaan kymmenpotenssiin'.
 
 ## Checked
-- Delta only: L1-12 10^2 feedback, L1-06 model answer, L2 satellite value 3074,5, L1-12 reasonableness check, L1-07 answer line.
-- New feedback names both likely errors (460 m/s, 74 m/s) and repairs them.
-- L1-06 reason (distance does not grow) is followable and correct.
-- Finnish is clear; no captures needed.
+- Delta only: order-of-magnitude feedback and solution now use the limit √10 ≈ 3,2; the factors 4,4 and 4,6 are consistent with it.
+- L2-08 question now asks for a difference in m/s, matching the answer unit.
+- Satellite, Kourou and CD precision sentences are followable; 458·25/58 ≈ 197 is consistent with 198 within rounding.
+- Typo 'keskipistettä' fixed; no captures needed.

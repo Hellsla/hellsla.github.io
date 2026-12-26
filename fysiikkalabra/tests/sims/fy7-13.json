@@ -308,5 +308,26 @@
   "expected": 1,
   "tol": 0,
   "note": "the screen's 10 cm ticks are all drawn (L = 1,00 m: the screen at x = 288, 160 px per metre), none between them"
+ },
+ {
+  "expr": "(() => { const t=document.querySelector('#sim-root .readout'); const h=t.innerHTML+t.textContent; return /2\\\\lambda \\\\ge d|2λ\\s*≥\\s*d|≥/.test(h) && !/2\\\\lambda > d/.test(h) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true}));}; I(R[0],1000); I(R[1],500);",
+  "note": "N = 1000 1/mm, λ = 500 nm: 2λ = d, so the reading says 2λ ≥ d"
+ },
+ {
+  "expr": "(() => { const t=document.querySelector('#sim-root .readout'); const h=t.innerHTML+t.textContent; return /2\\\\lambda \\\\ge d|2λ\\s*≥\\s*d|≥/.test(h) && !/2\\\\lambda > d/.test(h) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true}));}; I(R[0],800); I(R[1],625);",
+  "note": "N = 800 1/mm, λ = 625 nm: 2λ = d, so the reading says 2λ ≥ d"
+ },
+ {
+  "expr": "(() => { const r=document.querySelector('#sim-root .readout'); return r.style.display!=='none' && /Ensimmäinen tumma kohta/.test(r.textContent) && /34\\{,\\}4|34,4/.test(r.textContent) && Math.abs(window.simState.xMin1-34.37)<0.05 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S,'yksi'); I(R[1],650); I(R[2],1); I(R[4],2);",
+  "note": "single slit, b = 2,0 µm, λ = 650 nm, L = 1,00 m: the readout gives the first dark spot, x = 34,4 cm"
  }
 ]

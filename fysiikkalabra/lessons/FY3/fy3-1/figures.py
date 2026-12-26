@@ -47,7 +47,7 @@ def forcemeter():
 
 def force_extension():
     f = Fig("fy31-graph", 330, "Kuvaaja mittakaavassa: jousen venymä x senttimetreinä voiman F funktiona, kun F on "
-            "0–11 N. Mittauspisteet 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm ovat samalla origon kautta "
+            "0–11 N. Pisteet 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm ovat samalla origon kautta "
             "kulkevalla suoralla; katkoviivat näyttävät pisteiden arvot akseleilla.")
     ax = Axes(f, (92, 290), (478, 70), x=(0, 11), y=(0, 5), xticks=[2.5, 5, 7.5, 10], yticks=[1, 2, 3, 4],
               xlabel=r"F\ (\text{N})", ylabel=r"x\ (\text{cm})",

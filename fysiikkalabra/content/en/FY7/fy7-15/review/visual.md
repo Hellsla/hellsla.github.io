@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d9ad4cb6d0c94503
+CONTENT-HASH: 5ae2cc26696d5390
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] theory-1280-3 (unchanged layout) — the heading "Polarised sunglasses" is separated from its paragraph by a wide gap beside the protractor photo — keep the heading with its text.
+- none
 
 ## Checked
-- batch delta review: fig 1-9 at 390, sim-390, stage-ennusta-390-1..3 (new I_1 sentence and option wording), theory-1280-1..4.
+- batch delta review: captures sim/figs/option graphs/fig-row; reworded Brewster sentences.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

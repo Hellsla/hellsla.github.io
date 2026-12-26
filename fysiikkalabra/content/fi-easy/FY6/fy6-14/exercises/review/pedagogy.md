@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cf15fdf07b2a7245
+CONTENT-HASH: 09582d5fb1105b73
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- L2-08 without the plus/minus glosses stays solvable, since the lesson defines anodi and katodi and their direction; other wording is clear.
+- Delta: reverse-direction check and the load-line explanation state the physics clearly.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

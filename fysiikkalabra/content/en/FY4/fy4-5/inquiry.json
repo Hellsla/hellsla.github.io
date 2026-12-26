@@ -272,12 +272,12 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Using your measurements and the free-body diagram, explain why the normal force and the acceleration decrease when the pulling angle grows and the force stays the same.",
+      "prompt": "Using your simulation readings and the free-body diagram, explain why the normal force and the acceleration decrease when the pulling angle grows and the force stays the same.",
       "criteria": [
         "The answer says that the force of the rope is split into a horizontal component $F\\cos\\alpha$ and a vertical component $F\\sin\\alpha$.",
         "The answer says that the vertical component supports part of the weight, so the normal force is $G - F\\sin\\alpha$.",
         "The answer says that only the horizontal component accelerates the sled, so $a = \\dfrac{F\\cos\\alpha}{m}$ decreases as the angle grows.",
-        "The answer uses a measurement result, for example the normal force or the acceleration at two different angles."
+        "The answer uses a simulation reading, for example the normal force or the acceleration at two different angles."
       ],
       "model": "The rope force $F = 100\\,\\text{N}$ is split into the components $F_x = F\\cos\\alpha$ and $F_y = F\\sin\\alpha$. As the angle grows, the vertical component grows and supports a larger part of the weight, so the normal force $N = G - F\\sin\\alpha$ from the ice decreases: in the model values $196\\,\\text{N}$ in a horizontal pull and $146\\,\\text{N}$ at an angle of $30^\\circ$. At the same time the horizontal component decreases, and since there is no friction, only it accelerates the sled: $a = \\dfrac{F\\cos\\alpha}{m}$ is $5.0\\,\\text{m/s}^2$ at $0^\\circ$ and $2.5\\,\\text{m/s}^2$ at $60^\\circ$. So a force affects the motion not only by its magnitude but also by its direction."
     },
@@ -330,7 +330,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What did you learn about the size of the normal force and the importance of the direction of a force? Also return to the sled at the beginning: how does the normal force from the ice differ in a pull and in a push, and why?",
+      "prompt": "Compare your predictions with the simulation readings. What did you learn about the size of the normal force and the importance of the direction of a force? Also return to the sled at the beginning: how does the normal force from the ice differ in a pull and in a push, and why?",
       "predictions": [
         "pred-1",
         "pred-2"

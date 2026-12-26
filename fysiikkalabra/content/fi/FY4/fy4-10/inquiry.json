@@ -380,9 +380,9 @@
     "exp-1",
     "exp-2"
    ],
-   "prompt": "Selitä mittaustesi avulla, mikä säilyy kaikissa törmäyksissä ja mikä vain kimmoisassa. Selitä sitten Newtonin kolmannen lain avulla, miksi vaunun 1 menettämä liikemäärä on yhtä suuri kuin vaunun 2 saama liikemäärä.",
+   "prompt": "Selitä simulaation lukemien avulla, mikä säilyy kaikissa törmäyksissä ja mikä vain kimmoisassa. Selitä sitten Newtonin kolmannen lain avulla, miksi vaunun 1 menettämä liikemäärä on yhtä suuri kuin vaunun 2 saama liikemäärä.",
    "criteria": [
-    "Vastaus kertoo omien mittausrivien avulla, että kokonaisliikemäärä oli sama ennen ja jälkeen kummassakin kokeessa.",
+    "Vastaus kertoo simulaation lukemien avulla, että kokonaisliikemäärä oli sama ennen ja jälkeen kummassakin kokeessa.",
     "Vastaus kertoo, että liike-energia säilyi kimmoisassa törmäyksessä mutta pieneni täysin kimmottomassa, ja sanoo, mihin energia meni.",
     "Vastaus perustelee säilymisen sillä, että puskurit työntävät vaunuja yhtä suurilla vastakkaissuuntaisilla voimilla yhtä kauan, joten impulssit ja liikemäärien muutokset ovat yhtä suuret ja vastakkaissuuntaiset.",
     "Vastaus mainitsee ehdon: ulkoiset voimat eivät muuta liikemäärää, koska paino ja tukivoima kumoavat toisensa ja kitka jätetään huomiotta."

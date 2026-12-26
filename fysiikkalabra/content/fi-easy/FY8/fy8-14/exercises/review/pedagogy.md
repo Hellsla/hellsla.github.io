@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4103bcf7fdf66aba
+CONTENT-HASH: fe36f715aafca27c
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Judged the delta: L1-05 half-life 432 a to 433 a in the task, solution and answers.py.
-- Task and solution agree: (1/2)^(100/433) = 0.852, A = 31.5 kBq, answer 32 kBq unchanged.
-- It matches the lesson's smoke-detector paragraph; level, wording and solution steps are otherwise unchanged.
+- Delta, mammography Järkevyys: "käy siis läpi noin kolme puoliintumista enemmän" removes the old "kolme kertaa enemmän" ambiguity and is clear for an S2 reader.
+- The step follows from the stated counts: $3{,}7 - 0{,}56$ is about 3, and $2^3 = 8$ agrees with the answer of about $8{,}9$.

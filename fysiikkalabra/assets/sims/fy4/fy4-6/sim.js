@@ -12,6 +12,7 @@
 // through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const g = 9.81, LEN = 2.0;                                              // m/s²; the plank's length (m)
+  const SLIDE = 0.94;                                                     // the slide (m), the same for every mass and screen width
   const SURF = { puu: [0.50, 0.30], muovi: [0.30, 0.20], kumi: [0.80, 0.60] };   // model values μ0, μ
   const YR = { 2: [14, 2], 3: [20, 4], 4: [28, 4] };                       // graph: F_μ range and tick step (N) per mass
   const HN = { sit: 250, dia: 400, gra: 230 };                            // panel heights when stacked on a phone
@@ -20,7 +21,7 @@ new p5((p) => {
   const D = { x: 468, y: 175, w: 92, h: 58 };                             // force diagram: the box's rectangle (set per layout)
   const GR = { x0: 52, x1: 330, y0: 128, h: 100 };                        // graph: origin and plot size (panel-local, set per layout)
   let btn, slA, lA, selM, selP, selSpeed, cbKomp, readout;
-  let d = 0, v = 0, running = false, done = false, trail = {}, trailKey = '', labels = [];
+  let tr = 0, d = 0, v = 0, running = false, done = false, trail = {}, trailKey = '', labels = [];
 
   const model = () => {
     const al = Number(slA.value()), r = al * Math.PI / 180, m = Number(selM.value()), [mu0, mu] = SURF[selP.value()];
@@ -29,7 +30,7 @@ new p5((p) => {
     const Fmu = slides ? mu * N : Gx, a = slides ? (Gx - Fmu) / m : 0;
     return { al, r, m, mu0, mu, G, Gx, Gy, N, Fmax, Fmu, a, slides };
   };
-  const restart = () => { d = 0; v = 0; running = false; done = false; };
+  const restart = () => { d = 0; v = 0; tr = 0; running = false; done = false; };
 
   p.setup = () => {
     p.createCanvas(600, 400).parent('sim-root');
@@ -72,8 +73,9 @@ new p5((p) => {
     const PL = plankLen(), sMax = LEN * 0.62, sMin = boxSize(M.m)[0] / 2 / (PL / LEN) + 0.03;   // box bottom centre along the plank (m)
     if (running && M.slides) {
       const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value());
-      v += M.a * dt; d += v * dt;
-      if (sMax - d <= sMin) { d = sMax - sMin; running = false; done = true; }
+      tr = Math.min(tr + dt, Math.sqrt(2 * SLIDE / M.a));                  // exact: s = at²/2, v = at
+      v = M.a * tr; d = M.a * tr * tr / 2;
+      if (d >= SLIDE - 1e-9) { d = SLIDE; running = false; done = true; }
     } else if (running && !M.slides) running = false;
     const key = selM.value() + selP.value();
     if (key !== trailKey) { trail = {}; trailKey = key; }
@@ -89,7 +91,7 @@ new p5((p) => {
     const fh = Math.round((narrow ? 14 : 13) * k);
     labels = [];
     p.background(250);
-    OY = 0; p.push(); situation(M, sMax - d, fh); p.pop();
+    OY = 0; p.push(); situation(M, sMax - d * (sMax - sMin) / SLIDE, fh); p.pop();
     OY = narrow ? HN.sit : 0; p.push(); p.translate(narrow ? 0 : 0, OY); diagram(M, fh); p.pop();
     OY = narrow ? HN.sit + HN.dia : 236; p.push(); p.translate(0, OY); graph(M, fh, k); p.pop();
     window.simState.labels = labels;
@@ -131,7 +133,7 @@ new p5((p) => {
     p.push(); p.translate(X0, FLOOR); p.rotate(-M.r);
     grect(0, 0, PL, 10 * U, [[244, 218, 160], [228, 194, 128], [204, 166, 98]], 0);
     p.stroke(169, 122, 53); p.strokeWeight(2 * U); p.noFill(); p.rect(0, 0, PL, 10 * U);
-    p.strokeWeight(1 * U); for (let x = 30; x < PL - 10; x += 52) p.line(x, 3 * U, x + 26, 3 * U);
+    p.strokeWeight(1 * U); for (let x = 30; x < PL - 10; x += 52) p.line(x, 3 * U, Math.min(PL, x + 26), 3 * U);
     p.stroke(169, 122, 53, 90); for (let x = 54; x < PL - 30; x += 52) p.line(x, 6.5 * U, x + 18, 6.5 * U);
     // the box: its bottom centre s metres up the plank; a parcel with tape and a label, a thin shadow under it
     const [bw, bh] = boxSize(M.m), bx = s * px;
@@ -143,7 +145,9 @@ new p5((p) => {
     p.noStroke(); p.fill(169, 122, 53); p.rect(bx - bw * 0.3, -bh * 0.45, bw * 0.6, 3 * U);
     // the velocity: beside the box, parallel to the plank, thin and blue; not a force
     if (v > 0.01) {
-      const L = Math.min(70, 16 + v * 26), y = -bh - 18 * U, x1 = bx + 4, x2 = x1 - L;
+      // length proportional to v (21 px per m/s); shifted up the plank when the head would leave the picture on the left
+      const L = 21 * v, y = -bh - 18 * U, x1 = Math.max(bx + 4, L + (6 - X0 - y * sn) / c), x2 = x1 - L;
+      window.simState.vTipX = X0 + x2 * c + y * sn; window.simState.vArrow = L;
       const shaft = () => { p.line(x1, y, x2, y); p.line(x2, y, x2 + 9 * U, y - 5 * U); p.line(x2, y, x2 + 9 * U, y + 5 * U); };
       p.stroke(255, 255, 255, 215); p.strokeWeight(5.5 * U); shaft(); p.stroke(...BLUE); p.strokeWeight(2.5 * U); shaft();   // on a white edge
     }

@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 5c79cce2358bac9f
+CONTENT-HASH: 627f8dcb3d9b8cd9
+
+Delta over the previous PASS (5c79cce2358bac9f): only the exam intro now says the exam covers "the main content of the module".
 
 ## Blocking
 - none
@@ -11,10 +13,8 @@ CONTENT-HASH: 5c79cce2358bac9f
 - [Minor] 390 px (carried): solution-figure labels and stacked unit fractions in substitution rows are small but legible — enlarge or write the unit on the result only.
 
 ## Checked
-- Own Playwright captures of preview/ (screenshot.py captures exams in Finnish only), solutions and details open.
-- Changes: intro without the last sentence, k1 c option and k1 c justification at 390 and 1280 px: clean wrapping, a = F/m renders, no overflow.
-- All seven figures at 390 px: nothing clipped; force red, velocity blue, acceleration orange.
-- Layout: 390 px overview: opening and Part 1, and tasks 5–7. Other parts not viewed by eye; no horizontal overflow or KaTeX errors at 390 or 1280 px.
+- Own Playwright captures of preview/ at 360 and 1280 px: title, lead, changed intro paragraph and start of the exam-structure box. Wording natural, g = 9.81 m/s^2 renders, no clipping; no page overflow, no KaTeX or page errors.
+- The rest of the exam was not re-viewed.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4

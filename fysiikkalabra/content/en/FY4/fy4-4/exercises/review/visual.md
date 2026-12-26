@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b00e1a1959b953c6
+CONTENT-HASH: 85afaf21baaa585f
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solutions.md, train estimate, Closer calculation: the FY1 chapter name runs into the sentence — italicise *Physics as a science and the scales of the universe*.
+- [Minor] for science: puck task now states "three significant figures like the data" for $170\,\text{g}$ and $400\,\text{m/s}^2$; confirm the reading of the integer trailing zeros is consistent with the set's other tasks.
 
 ## Checked
-- Delta: own 390 px element capture of task 5-23 (fy4-4-L3-03), answered and solution opened: the changed Reasonableness sentence reads clearly, formulas and diagram render, no KaTeX errors, page width 390 px.
-- 1280 px and the rest of the set were not captured.
+- Own element captures from the current preview/en/fy4-4.html, all details open (no build or screenshot.py run); no .katex-error, page width equals viewport at 390 and 1280.
+- 390: puck solution (conversion, substitution, $68.0\,\text{N}$, Reasonableness) and train estimate (added sentence).
+- 1280: train estimate. Chains aligned, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

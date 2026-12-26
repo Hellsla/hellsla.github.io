@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 216c4dca7a768154
+CONTENT-HASH: d4c8105063c3b635
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- lesson.md:85 — "charge the capacitor slowly to 300 V, so charging takes seconds" gives slowness as the reason for the time, while the reason is the small power of the sentence before; the paragraph as a whole is right — e.g. "with a small power" for "slowly".
 
 ## Checked
-- Delta review: read only the diff and the paragraph on dielectric strength around it.
-- New sentence: a professional discharges the capacitors and checks by measuring that no voltage is left. Right, and it closes the gap where a student could think of discharging one.
-- It agrees with the sentence before it (dangerous voltage after unplugging). No number, formula or condition changed.
-- Content hash the same at the start and at the end.
+- batch delta review: the camera electronics sentence is right (the battery voltage must be raised to reach 300 V), says the same as the Finnish, and agrees with the worked example: 6.75 J, about 3.4 s at 2 W against 1.0 ms. The prompt's new last sentence agrees with the last criterion and the model answer. Simulation not rerun.

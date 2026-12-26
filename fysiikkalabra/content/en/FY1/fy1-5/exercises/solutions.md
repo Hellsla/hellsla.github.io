@@ -112,14 +112,14 @@ During this time the probe moves about $$\begin{aligned} &15\,\text{km/s} \cdot 
 **Reasonableness:** Light travels one AU in about $499\,\text{s} \approx 8.3\,\text{min}$, so $150\,\text{AU}$ takes about $150 \cdot 8.3\,\text{min} \approx 1250\,\text{min} \approx 20.8\,\text{h}$, and there and back $41.6\,\text{h}$. A delay of more than a day is reasonable, because the probe is tens of billions of kilometres away.
 
 ## fy1-5-L3-03
-**Given:** speed of the walker $v_1 = 1.5\,\text{m/s}$, speed of the cyclist $v_2 = 4.5\,\text{m/s}$, delay of the cyclist $t_0 = 40\,\text{s}$; both start from the door, so $s_0 = 0$
-**Find:** distance from the door $s$ at the point where the cyclist catches up with the walker
-**Principle:** Both move uniformly. They are at the same position when their distances from the door are equal. The time $t$ is measured from the start of the walker, so the cyclist has been moving for the time $t - t_0$.
+**Given:** speed of the walker $v_1 = 1.5\,\text{m/s}$, speed of the runner $v_2 = 4.5\,\text{m/s}$, delay of the runner $t_0 = 40\,\text{s}$; both start from the door, so $s_0 = 0$
+**Find:** distance from the door $s$ at the point where the runner catches up with the walker
+**Principle:** Both move uniformly. They are at the same position when their distances from the door are equal. The time $t$ is measured from the start of the walker, so the runner has been moving for the time $t - t_0$.
 **Formula:** $$\begin{aligned} s_1 &= v_1 t \\ s_2 &= v_2 (t - t_0) \\ s_1 &= s_2 \\ v_1 t &= v_2 t - v_2 t_0 \\ v_2 t_0 &= (v_2 - v_1)\,t \\ t &= \dfrac{v_2 t_0}{v_2 - v_1} \\ s &= v_1 t \end{aligned}$$
 **Conversions:** None needed: the speeds are in m/s and the delay in seconds.
 **Substitution:** $t = \dfrac{4.5\,\tfrac{\text{m}}{\text{s}} \cdot 40\,\text{s}}{4.5\,\tfrac{\text{m}}{\text{s}} - 1.5\,\tfrac{\text{m}}{\text{s}}} = 60\,\text{s}$ and $s = 1.5\,\tfrac{\text{m}}{\text{s}} \cdot 60\,\text{s} = 90\,\text{m}$
 **Answer:** $90\,\text{m}$, two significant figures as in the speeds.
-**Reasonableness:** The cyclist rides for $60\,\text{s} - 40\,\text{s} = 20\,\text{s}$, and $4.5\,\text{m/s} \cdot 20\,\text{s} = 90\,\text{m}$, the same result. Another check: the walker's lead after $40\,\text{s}$ is $1.5 \cdot 40 = 60\,\text{m}$, and the cyclist closes it at the speed difference $3.0\,\text{m/s}$ in $60 : 3.0 = 20\,\text{s}$.
+**Reasonableness:** The runner runs for $60\,\text{s} - 40\,\text{s} = 20\,\text{s}$, and $4.5\,\text{m/s} \cdot 20\,\text{s} = 90\,\text{m}$, the same result. Another check: the walker's lead after $40\,\text{s}$ is $1.5 \cdot 40 = 60\,\text{m}$, and the runner closes it at the speed difference $3.0\,\text{m/s}$ in $60 : 3.0 = 20\,\text{s}$.
 
 ## fy1-5-L1-06
 **Find:** what the slope of the line in the $(t, s)$ graph tells about uniform motion.
@@ -190,7 +190,7 @@ The average speed is the change in position divided by the length of the interva
 **Formula:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ s &= s_{10} + v_2 (t - 10\,\text{s}) \\ v_\text{avg} &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s(35\,\text{s}) - s(5.0\,\text{s})}{35\,\text{s} - 5.0\,\text{s}} \end{aligned}$$
 **Conversions:** None needed: the positions are in metres and the times in seconds.
 **Substitution:** Part 1: $v_1 = \dfrac{30\,\text{m} - 0\,\text{m}}{10\,\text{s} - 0\,\text{s}} = 3.0\,\tfrac{\text{m}}{\text{s}}$. Part 2: $v_2 = \dfrac{60\,\text{m} - 30\,\text{m}}{40\,\text{s} - 10\,\text{s}} = 1.0\,\tfrac{\text{m}}{\text{s}}$. Position at $35\,\text{s}$: $s = 30\,\text{m} + 1.0\,\tfrac{\text{m}}{\text{s}} \cdot 25\,\text{s} = 55\,\text{m}$. Average speed: $v_\text{avg} = \dfrac{55\,\text{m} - 15\,\text{m}}{35\,\text{s} - 5.0\,\text{s}} = \dfrac{40\,\text{m}}{30\,\text{s}} = 1.33\,\tfrac{\text{m}}{\text{s}}$.
-**Answer:** $1.3\,\text{m/s}$, two significant figures as in the data. The mean of the speeds of the parts would be $(3.0 + 1.0)\,\text{m/s} : 2 = 2.0\,\text{m/s}$, but that would be wrong, because the parts last for different times: the speed $3.0\,\text{m/s}$ is in effect for only $5.0\,\text{s}$ and the speed $1.0\,\text{m/s}$ for as long as $25\,\text{s}$.
+**Answer:** $1.3\,\text{m/s}$, two significant figures, because the end point of the time interval, $35\,\text{s}$, is given with two figures. The mean of the speeds of the parts would be $(3.0 + 1.0)\,\text{m/s} : 2 = 2.0\,\text{m/s}$, but that would be wrong, because the parts last for different times: the speed $3.0\,\text{m/s}$ is in effect for only $5.0\,\text{s}$ and the speed $1.0\,\text{m/s}$ for as long as $25\,\text{s}$.
 **Reasonableness:** The partial distances are $3.0\,\text{m/s} \cdot 5.0\,\text{s} = 15\,\text{m}$ and $1.0\,\text{m/s} \cdot 25\,\text{s} = 25\,\text{m}$, together $40\,\text{m}$, the same as above. The average speed $1.3\,\text{m/s}$ is closer to the slower speed $1.0\,\text{m/s}$ than to the faster speed $3.0\,\text{m/s}$, as it should be, because most of the time is spent riding slowly.
 
 ## fy1-5-L3-05
@@ -239,9 +239,9 @@ We also check the quantity on the vertical axis: in graph B it is the speed $v$.
 **Principle:** In uniform motion the distance is speed times time, $s = vt$, so the time is the distance divided by the speed. The walking is assumed steady with no breaks. For an order of magnitude the right power of ten is enough.
 **Model answer:** The time follows from the distance and the speed; the steps are below.
 **Assumptions.** Distance $s = 180\,\text{km}$ (given). Everyday walking speed $v \approx 5\,\text{km/h}$ (everyday experience: about five kilometres per hour, reasonable range $4\ldots6\,\text{km/h}$).
-**Conversion.** $1\,\text{h} = 3600\,\text{s}$, so $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
+**Conversion.** $1\,\text{h} = 3600\,\text{s}$.
 **Formula in symbols.** $s = vt$, so $t = \dfrac{s}{v}$.
 **Estimate in the head.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ and $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, so about $10^{5}\,\text{s}$.
-**More exact calculation.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h}$, that is $36 \cdot 3600\,\text{s} = 129\,600\,\text{s}$, that is $1.3\cdot10^{5}\,\text{s}$. The factor 1.3 is below 3, so the order of magnitude is $10^{5}\,\text{s}$.
+**More exact calculation.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h}$, that is $36 \cdot 3600\,\text{s} = 129\,600\,\text{s}$, that is $1.3\cdot10^{5}\,\text{s}$. The factor 1.3 is below 3, so the order of magnitude is $10^{5}\,\text{s}$ (the reason for the limit 3 is in chapter *Physics as a science and the scales of the universe*).
 **Answer:** $10^{5}\,\text{s}$
 **Reasonableness:** With other assumptions ($v = 4\ldots6\,\text{km/h}$) the time is $108\,000\ldots162\,000\,\text{s}$, always the same order of magnitude $10^{5}\,\text{s}$. The result is sensible: $36\,\text{h}$ is a day and a half, which fits a $180\,\text{km}$ walk without breaks or sleep.

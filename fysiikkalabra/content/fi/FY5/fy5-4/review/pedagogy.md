@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c32ff3a84fb9ce8b
+CONTENT-HASH: 6517a41a324c6754
 
 ## Blocking
 
 ## Polish
-- inquiry.json:131 — "Vasemmalla on rata ylhäältä, oikealla ..." is wrong on a phone, where the views are stacked. Suggest: "Auto kiertää vaakasuoraa ympyrärataa. Kuvassa on rata ylhäältä, auton voimakuvio takaa katsottuna ja tarvittavan kitkan vertailu lähtökitkaan."
-- inquiry.json:317 — naming the extra force a centrifugal force largely gives away the answer. Suggest: "... ja piirsi yläpinnasta ylöspäin osoittavan voiman $\overline{F}_\text{x}$" (figure label to match).
-- inquiry.json:468 — $T$ means kierrosaika elsewhere in the lesson and jännitysvoima in this task's solution. Add to the model answer "(jännitysvoima $\overline{T}$, ei kierrosaika)".
-- inquiry.json:192 — Koe 1's follow-up question needs $\mu_0 mg = m\tfrac{v^2}{r}$ before the theory stage. The hints carry it; the intro could also point to *Laskennan selitys*.
-- inquiry.json:311 — Etsi virhe, the figure choice, the transfer task and the draw task are all core, so the hour is full. Marking Etsi virhe `optional` would help.
+- inquiry.json (simulaatio, `text`) — "Vasemmalla on rata ylhäältä, oikealla …" is wrong on a phone, where the views are stacked. Use: "Auto kiertää vaakasuoraa ympyrärataa. Kuvassa on rata ylhäältä, auton voimakuvio takaa katsottuna ja tarvittavan kitkan vertailu lähtökitkaan."
+- inquiry.json (virhe, `prompt`) — naming the extra force a centrifugal force largely gives away the answer. Use: "… ja piirsi yläpinnasta ylöspäin voiman $\overline{F}_\text{x}$." (match the figure label and feedback).
+- inquiry.json (check-3, `model`) — $T$ is kierrosaika elsewhere and jännitysvoima here. Add "(jännitysvoima $T$, ei kierrosaika)".
+- inquiry.json (exp-1, follow-up) — the limit-speed question needs $\mu_0 mg = m\tfrac{v^2}{r}$ before the theory stage. Only the hints carry it; the intro could point to *Laskennan selitys*.
+- inquiry.json (virhe) — Etsi virhe, the diagram choice, the transfer task and the draw task are all core, so the hour is very full. Mark Etsi virhe `optional`.
 
 ## Checked
-- Full review from the packet: lesson text, inquiry, exit ticket, sim spec.
-- Captures opened: contact sheets 1 and 2, exp-1 at 390 px (part 1).
-- The opening question is answered; slot goals covered without extras.
-- Koe 1: one varied parameter; six speeds cross the dry-asphalt limit, so predictions 1 and 2 can be refuted.
-- Koe 1 follow-up: 15,6 m/s with the safe-side rounding explained; 15,7 stays inside the tolerance; common mistakes are realistic.
-- Option feedback repairs the misconceptions.
-- Force diagrams: the choice figures are distinguishable at 390 px, one error each; a draw task exists; diagram before equations.
-- Worked example staged in seven steps.
+- Lesson text, inquiry, exit ticket and sim spec from the packet; the opening question is answered; slot goals covered without extras.
+- No captures in the packet; own captures at 390 px of theory figures, diagram choices and check-1 options: legible, one recognisable error per distractor.
+- Simulation at 390 and 1280 px: runs; at 25 m/s the car slides off outward; readout and legend consistent with the force colours.
+- Koe 1 varies speed only and crosses the dry limit, so predictions 1 and 2 can be refuted.
+- Follow-up 15,6 m/s and transfer distractors 18,79 and 10,85 m/s are consistent with their feedback.
+- Option feedback repairs the misconceptions; exit ticket tests the core idea.
+- Force diagrams: draw task present, diagram before equations.

@@ -46,7 +46,7 @@
 **Kaava:** $$\dfrac{E_2}{E_1} = \dfrac{T_2}{T_1}$$
 **Muunnokset:** $T_1 = (27 + 273{,}15)\,\text{K} = 300{,}15\,\text{K}$ ja $T_2 = (327 + 273{,}15)\,\text{K} = 600{,}15\,\text{K}$
 **Sijoitus:** $\dfrac{E_2}{E_1} = \dfrac{600{,}15\,\text{K}}{300{,}15\,\text{K}} \approx 2{,}00$
-**Vastaus:** $2{,}0$. Liike-energia kasvaa siis kaksinkertaiseksi. Vastauksessa on kaksi merkitsevää numeroa, kuten lämpötilassa $27\,{}^\circ\text{C}$.
+**Vastaus:** $2{,}00$. Liike-energia kasvaa siis kaksinkertaiseksi. Vastauksessa on kolme merkitsevää numeroa, koska kelvinlämpötilat $300\,\text{K}$ ja $600\,\text{K}$ tunnetaan kelvinin tarkkuudella.
 **Järkevyys:** Kelvinlämpötila noin kaksinkertaistuu ($300\,\text{K} \to 600\,\text{K}$). Celsiuslukujen suhde $327/27 \approx 12$ antaisi väärän tuloksen, koska celsiusasteikon nollakohta ei ole absoluuttinen nollapiste.
 
 ## fy3-3-L1-06
@@ -93,7 +93,7 @@ p &= p_1 + k\theta \quad (\theta_1 = 0\,{}^\circ\text{C}) \\
 **Muunnokset:** Muunnoksia ei tarvita: paineet ovat samassa yksikössä, ja lämpötilaero $\theta_2 - \theta_1$ on sama celsiusasteina ja kelvineinä. Kulmakertoimen yksikkö on $\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
 **Sijoitus:** $k = \dfrac{(123 - 90{,}0)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$, ja $p = 90{,}0\,\text{kPa} + 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot 35\,{}^\circ\text{C} = 101{,}55\,\text{kPa}$
 **Vastaus:** $102\,\text{kPa}$. Paine-ero $\Delta p = 123 - 90{,}0 = 33\,\text{kPa}$ on kaksinumeroinen, joten $k = 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $k\theta \approx 12\,\text{kPa}$; summa $90{,}0 + 12 = 102\,\text{kPa}$ pyöristyy kokonaisiin kilopascaleihin.
-**Järkevyys:** Lämpötila $35\,{}^\circ\text{C}$ on $35\,\%$ matkasta $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:een, joten paineen pitää olla $35\,\%$ matkasta välillä $90{,}0\ldots123\,\text{kPa}$: $$\begin{aligned} &90{,}0 + 0{,}35 \cdot 33 \\ &= 101{,}55\,\text{kPa} \end{aligned}$$. Tulos on pisteiden paineiden välissä ja alle välin keskiarvon $106{,}5\,\text{kPa}$.
+**Järkevyys:** Lämpötila $35\,{}^\circ\text{C}$ on $35\,\%$ matkasta $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen, joten paineen pitää olla $35\,\%$ matkasta välillä $90{,}0\ldots123\,\text{kPa}$: $$\begin{aligned} &90{,}0 + 0{,}35 \cdot 33 \\ &= 101{,}55\,\text{kPa} \end{aligned}$$. Tulos on pisteiden paineiden välissä ja alle välin keskiarvon $106{,}5\,\text{kPa}$.
 
 ## fy3-3-L2-03
 **Annettu:** kuvaajasta luettuna pisteet $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$; paine riippuu lämpötilasta lineaarisesti, myös mittausalueen ulkopuolella
@@ -279,7 +279,7 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 **Muunnokset:** Celsius-lukema sijoitetaan lukuarvona: $\theta = -196$, ja tulos on kelvineinä.
 **Sijoitus:** $T = (-196 + 273{,}15)\,\text{K} = 77{,}15\,\text{K}$
 **Vastaus:** $T \approx 77\,\text{K}$, kaksi merkitsevää numeroa, koska taulukon arvo $-196\,{}^\circ\text{C}$ on ilmoitettu kokonaisina asteina. Arvo $-196\,{}^\circ\text{C}$ on MAFY-taulukosta *Aineiden olomuodon muutokset: Kaasut*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Kelvinlukema on positiivinen, kuten pitää: kelvinasteikolla ei ole negatiivisia lukemia. Lämpötila on lähellä absoluuttista nollapistettä, vain noin $77\,\text{K}$ sen yläpuolella, joten typpi on todella kylmää. Tarkistus: $$\begin{aligned} &77{,}15\,\text{K} - 273{,}15\,\text{K} \\ &= -196\,{}^\circ\text{C} \end{aligned}$$.
+**Järkevyys:** Kelvinlukema on positiivinen, kuten pitää: kelvinasteikolla ei ole negatiivisia lukemia. Lämpötila on lähellä absoluuttista nollapistettä, vain noin $77\,\text{K}$ sen yläpuolella, joten typpi on todella kylmää. Tarkistus: $$\begin{aligned} &77{,}15 - 273{,}15 \\ &= -196 \end{aligned}$$, eli lämpötila on $-196\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-08
 **Annettu:** kuvaajasta luetut pisteet: ensimmäinen piste $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ on ruudukon ristikohdassa ja viimeinen piste on lämpötilassa $100\,{}^\circ\text{C}$ vähän ruudukon $100\,\text{kPa}$-viivan yläpuolella, noin $102{,}5\,\text{kPa}$. Paine on $p = 100\,\text{kPa}$.

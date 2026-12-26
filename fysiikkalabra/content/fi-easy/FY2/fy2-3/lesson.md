@@ -33,7 +33,7 @@ Laite A on päällä $1\,\text{h}$ teholla $100\,\text{W}$ ja laite B $1\,\text{
 Laite A. Sen energia on $100\,\text{W} \cdot 3600\,\text{s} = 360\,\text{kJ}$. Laitteen B energia on vain $2000\,\text{W} \cdot 60\,\text{s} = 120\,\text{kJ}$.
 ```
 
-<figure class="unit-photo"><img src="pics/fy2/offshore-wind-sunset.webp" alt="Neljä tuulivoimalaa meressä oranssia taivasta vasten."><figcaption>Tuulivoimaloita meressä auringonlaskun aikaan. Teho kertoo, kuinka nopeasti voimala tuottaa sähköenergiaa. Vuorokauden energia riippuu myös siitä, kuinka kauan ja kuinka kovaa tuulee.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy2/offshore-wind-sunset.webp" alt="Useita tuulivoimaloita meressä oranssia taivasta vasten."><figcaption>Tuulivoimaloita meressä auringonlaskun aikaan. Teho kertoo, kuinka nopeasti voimala tuottaa sähköenergiaa. Vuorokauden energia riippuu myös siitä, kuinka kauan ja kuinka kovaa tuulee.</figcaption></figure>
 
 ## Kaava: Teho
 Teho on muuntuneen tai siirtyneen energian ja siihen kuluneen ajan osamäärä. Energia siis jaetaan ajalla:
@@ -195,7 +195,7 @@ Taulukossa on kotitalouslaitteiden tyypillisiä tehoja. Ne on pyöristetty valmi
 
 Moni laite käyttää energiaa myös silloin, kun se näyttää olevan pois päältä. Valmiustilan teho on tyypillisesti alle wattista muutamaan wattiin laitetta kohti. Se on pieni, mutta valmiustila kestää kaikki $8760\,\text{h}$ vuodessa.
 
-Sähkölasku on kulutettu energia kertaa yksikköhinta. Tässä luvussa käytetään pyöreää esimerkkihintaa $20\,\text{snt/kWh}$ eli $0{,}20\,\text{€/kWh}$. Hinta on samaa suuruusluokkaa kuin kotitalouden sähkön kokonaishinta vuonna 2025. Tilastokeskuksen mukaan kokonaishinta oli noin $18\,\text{snt/kWh}$, kun energia, siirto ja verot lasketaan yhteen. Esimerkkihinta on pyöristetty ylöspäin. Todellinen hinta vaihtelee sopimuksen ja vuodenajan mukaan.
+Sähkölaskun yksi osa riippuu kulutuksesta. Se on kulutettu energia kertaa yksikköhinta. Laskussa on yleensä myös perusmaksuja. Ne eivät riipu kulutuksesta. Joissakin sopimuksissa on myös tehomaksu. Se riippuu suurimmasta käytetystä tehosta. Tässä luvussa käytetään pyöreää esimerkkihintaa $20\,\text{snt/kWh}$ eli $0{,}20\,\text{€/kWh}$. Hinta on samaa suuruusluokkaa kuin kotitalouden sähkön kokonaishinta vuonna 2025. Tilastokeskuksen mukaan kokonaishinta oli noin $18\,\text{snt/kWh}$, kun energia, siirto ja verot lasketaan yhteen. Esimerkkihinta on pyöristetty ylöspäin. Todellinen hinta vaihtelee sopimuksen ja vuodenajan mukaan.
 
 ## Esimerkki
 Television teho on $80\,\text{W}$, ja se on päällä $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$ ajan. Mitä television katsominen maksaa kuukaudessa, kun sähkön hinta on $20\,\text{snt/kWh}$?
@@ -260,5 +260,5 @@ Moni luulee, että suuri teho tarkoittaa suurta energiankulutusta. Teho kertoo v
 ## Tiivistelmä
 - Teho kertoo, kuinka nopeasti energiaa muuntuu tai siirtyy: $P = \tfrac{\Delta E}{\Delta t}$. Yksikkö on watti, $1\,\text{W} = 1\,\text{J/s}$.
 - Tasaisella teholla $E = P\,t$ ja $t = E : P$. Energia–aika-kuvaajassa suoran jyrkkyys on teho.
-- $$ \begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3{,}6\,\text{MJ} \end{aligned} $$. Kilowattitunti on energian yksikkö, ja sähkölasku on energia kWh kertaa yksikköhinta.
+- $$ \begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3{,}6\,\text{MJ} \end{aligned} $$. Kilowattitunti on energian yksikkö, ja sähkölaskun kulutuksesta riippuva osa on energia kWh kertaa yksikköhinta.
 - Suuri teho lyhyen aikaa ja pieni teho pitkään voivat käyttää yhtä paljon energiaa. Valmiustila kuluttaa energiaa kaiken aikaa.

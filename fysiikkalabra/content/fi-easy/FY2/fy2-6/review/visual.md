@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d49b1c95c921db80
+CONTENT-HASH: 645cc889fd4affe4
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md figure "wind" — the legend swatches, especially vajeet/shortfall, are paler than the areas they name — give swatches the same fill and opacity as the areas.
+- [Minor] lesson.md:81 — the paragraph mixes grid balance (with 50 Hz) and the three plant properties and is a long block at 390 px — split before "Voimaloita kuvataan sen mukaan".
+- [Minor] figure "wind" (carried) — the legend swatches are paler than the areas they name — use the same fill and opacity.
 
 ## Checked
-- Delta: data-viikko (Friday: hints, solution, bar chart, 7.3 GW) and the wind-turbine sentence in tarkistus-2; layout intact.
-- Opened: s6-fie-data-viikko-390-1; own 390 px composites of the tarkistus-2 solution and of the theory figure "wind" (teacher-approved, added since the base).
-- Own Playwright run: the four data-viikko feedback texts read as page text; overflow 0 and KaTeX errors 0 at 390 and 1280.
+- Delta, captures current: contact-1, theory-1280-1/-3, stage-selita-390-2/-3/-5, stage-tutki-390-2/-3, open-exit-1280.
+- Own 390 px captures of the fi-easy build: data-viikko solution (bar chart, chain), summary and misconception boxes.
+- New sentences, "kapasiteettikerroin" and option alt text correct; no clipping.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

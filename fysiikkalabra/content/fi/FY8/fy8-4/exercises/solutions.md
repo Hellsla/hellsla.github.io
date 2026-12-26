@@ -318,13 +318,13 @@ d) peräkkäisten fotonien väli on noin $75\,\text{km}$, mikä on noin $50\,000
 
 e) Raitakuvio syntyy, kun aalto kulkee molempien rakojen kautta ja aaltojen yhteisvaikutus määrää osumatodennäköisyyden. Jos mittari paljastaa reitin, fotoni on kulkenut vain toisen raon kautta, aaltojen yhteisvaikutusta ei ole, ja osumat jakautuvat kahden yhden raon kuvion summaksi ilman tummia raitoja.
 
-Kuvio edellyttää siis sitä, ettei reittiä tiedetä, eikä se voi syntyä siitä, että fotoni kulkee tunnetusti vain toisen raon kautta.
+Kuvio edellyttää siis sitä, ettei reittiä tiedetä, eikä se voi syntyä, jos jokaisen fotonin tiedetään kulkevan vain toisen raon kautta.
 **Järkevyys:** Tarkistus toisin päin: $321{,}4\,\tfrac{1}{\text{s}} \cdot 15{,}56\,\text{s} = 5000$. Rekisteröidyt osumat ovat $0{,}080 \cdot 4017 \approx 321$, noin $8\,\%$ rakoihin tulleista fotoneista. Kun fotoneja tulee noin $4000$ sekunnissa, ne tulevat keskimäärin $0{,}25\,\text{ms}$:n välein, ja valon kulku $1{,}5\,\text{m}$:n laitteen läpi kestää vain $5\,\text{ns}$, joten laite on lähes aina tyhjä.
 
 ## fy8-4-L3-05
 **Annettu:** tulevan fotonin aallonpituus $\lambda = 0{,}07110\,\text{nm}$, sironneen $\lambda' = 0{,}07476\,\text{nm}$ kulmalla $\theta = 120\,{}^\circ$ (taulukon kolmas rivi), elektroni aluksi levossa, $m_\text{e} = 9{,}109 \cdot 10^{-31}\,\text{kg}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** elektronin liikemäärän suuruus $p_\text{e}$ yksikössä $10^{-23}\,\text{kg}\cdot\text{m/s}$ ja liike-energian vertailu
-**Periaate:** Liikemäärä säilyy vektorisuureena: $\overline{p} = \overline{p}' + \overline{p}_e$, joten $\overline{p}_e = \overline{p} - \overline{p}'$. Vektorit $\overline{p}$, $\overline{p}'$ ja $\overline{p}_e$ muodostavat kolmion, jossa $\overline{p}$:n ja $\overline{p}'$:n välinen kulma on sirontakulma $\theta$. Fotonin liikemäärä on $\tfrac{h}{\lambda}$. Energia säilyy myös, joten elektronin liike-energia on fotonin energian menetys.
+**Periaate:** Liikemäärä säilyy vektorisuureena: $\overline{p} = \overline{p}' + \overline{p}_\text{e}$, joten $\overline{p}_\text{e} = \overline{p} - \overline{p}'$. Vektorit $\overline{p}$, $\overline{p}'$ ja $\overline{p}_\text{e}$ muodostavat kolmion, jossa $\overline{p}$:n ja $\overline{p}'$:n välinen kulma on sirontakulma $\theta$. Fotonin liikemäärä on $\tfrac{h}{\lambda}$. Energia säilyy myös, joten elektronin liike-energia on fotonin energian menetys.
 **Kaava:** $p = \dfrac{h}{\lambda}$, $p' = \dfrac{h}{\lambda'}$ ja kosinilauseella $p_\text{e} = \sqrt{p^2 + p'^2 - 2pp'\cos\theta}$. Liike-energia on $E_\text{k} = \dfrac{p_\text{e}^2}{2m_\text{e}}$ tai $E_\text{k} = hf - hf' = \dfrac{hc}{\lambda} - \dfrac{hc}{\lambda'}$.
 **Muunnokset:** $$
 \begin{aligned}

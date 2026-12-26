@@ -74,7 +74,7 @@
 
 **Answer:** $10^{4}\,\text{V}$.
 
-**Reasonableness:** For a distance of $4\ldots6\,\text{mm}$ the voltage is $12\ldots18\,\text{kV}$, always the same order of magnitude. The tabulated value is for a uniform field. Near sharp points, such as a finger or a wire, the field is much stronger, so a spark forms at a lower voltage and the figure is an upper estimate. Tens of kilovolts is still believable: the spark feels like a snap, but its energy is small.
+**Reasonableness:** For a distance of $4\ldots6\,\text{mm}$ the voltage is $12\ldots18\,\text{kV}$, always the same order of magnitude. The tabulated value is for a uniform field. Near sharp points, such as a finger or a wire, the field is much stronger, so a spark forms at a lower voltage and the figure is an upper estimate. A voltage of the order of ten kilovolts is still believable: the spark feels like a snap, but its energy is small.
 
 ## fy6-11-L2-01
 **Given:** voltage between the plates $U = 4.5\,\text{kV}$, plate distance $d = 9.0\,\text{mm}$, charge of the ball $q = 4.0\,\text{nC}$

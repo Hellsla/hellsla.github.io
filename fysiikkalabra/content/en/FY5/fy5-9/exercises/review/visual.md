@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5773751303654bd1
+CONTENT-HASH: 0f15c47d7aeac2c2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json, car task feedback — "The whole body and the passenger" can read as a person's body — "The whole car body and the passenger oscillate."
+- [Minor] 9-23 reasonableness (not changed now) — "predicts the same (" , a display box, then "), because …" leaves loose parentheses — write the check as its own sentence without parentheses.
 
 ## Checked
-- Delta: added wrong-answer feedback only. Opened fy5-9-open-exercises-1280-1.png (9-2): layout, maths and answer field intact, nothing clipped.
-- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
+- Delta: open-exercises-1280, -L2, -L3-1280 (sheets 3–6, the parts holding the changed tasks). Captures viewed five to a sheet at 60 % scale.
+- 9-15, 9-16 (new graph points and chains), 9-21 (new car task and solution), 9-24 (answer a): clean, nothing clipped.
+- 9-17 is a core task whose solution is closed in every capture: the "about 7 %" answer and reasonableness sentences were judged from the source diff. figures.json change is description text.
 
 ## Scores
-illustrations 5 · typography 5 · language 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -6,7 +6,7 @@
 **Muunnokset:** Massat ja etäisyys ovat SI-yksiköissä. Lopuksi $1\,\mu\text{N} = 10^{-6}\,\text{N}$.
 **Sijoitus:** $F$ $= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \cdot$ $\dfrac{70\,\text{kg} \cdot 55\,\text{kg}}{(0{,}80\,\text{m})^2}$ $= 4{,}015 \cdot 10^{-7}\,\text{N}$ $= 0{,}4015\,\mu\text{N}$
 **Vastaus:** $0{,}40\,\mu\text{N}$, kaksi merkitsevää numeroa kuten massoissa ja etäisyydessä $0{,}80\,\text{m}$.
-**Järkevyys:** Voima vastaa noin $0{,}04\,\text{mg}$:n massaisen hiukkasen painoa, joten sitä ei arjessa huomaa. Suuruusluokka on sama kuin luvun esimerkissä, jossa kahden ihmisen välinen voima metrin etäisyydellä oli noin $0{,}28\,\mu\text{N}$; tässä etäisyys on pienempi, joten voima on hieman suurempi.
+**Järkevyys:** Voima vastaa noin $0{,}04\,\text{mg}$:n massaisen hiukkasen painoa, joten sitä ei arjessa huomaa. Suuruusluokka on sama kuin teorian alussa, jossa kahden ihmisen välinen voima metrin etäisyydellä oli noin $0{,}28\,\mu\text{N}$; tässä etäisyys on pienempi, joten voima on hieman suurempi.
 
 ## fy5-5-L1-02
 **Annettu:** alusten massat $m_1 = 5{,}0 \cdot 10^{7}\,\text{kg}$ ja $m_2 = 3{,}0 \cdot 10^{7}\,\text{kg}$, painopisteiden etäisyys $r = 200\,\text{m}$, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
@@ -153,7 +153,7 @@ Voima $1{,}00\,\text{kN}$ on noin $\tfrac{1}{11{,}8}$ siitä, joten etäisyyden 
 **Periaate:** Luotaimen ollessa Maan ja Kuun välissä sen etäisyys Maan keskipisteestä on $x$ ja Kuun keskipisteestä $d - x$. Kummankin voima saadaan gravitaatiolaista, ja ne asetetaan yhtä suuriksi; luotaimen massa ja $\gamma$ supistuvat pois.
 **Kaava:** $$\begin{aligned} F_\text{Maa} &= F_\text{K} \\ \gamma\dfrac{M m}{x^2} &= \gamma\dfrac{m_\text{K} m}{(d - x)^2} \\ \dfrac{(d - x)^2}{x^2} &= \dfrac{m_\text{K}}{M} \\ \dfrac{d - x}{x} &= \sqrt{\dfrac{m_\text{K}}{M}} \\ \dfrac{d}{x} &= 1 + \sqrt{\dfrac{m_\text{K}}{M}} \\ x &= \dfrac{d}{1 + \sqrt{\tfrac{m_\text{K}}{M}}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: etäisyys voidaan pitää kilometreinä, koska vastaus pyydetään kilometreinä, ja massojen suhteessa yksikkö supistuu.
-**Sijoitus:** $\sqrt{\dfrac{7{,}35 \cdot 10^{22}\,\text{kg}}{5{,}97 \cdot 10^{24}\,\text{kg}}} = 0{,}11096$ ja $x = \dfrac{3{,}84 \cdot 10^{5}\,\text{km}}{1{,}11096} = 3{,}456 \cdot 10^{5}\,\text{km}$
+**Sijoitus:** $\sqrt{\dfrac{7{,}35 \cdot 10^{22}\,\text{kg}}{5{,}97 \cdot 10^{24}\,\text{kg}}} = 0{,}11096$ ja $x = \dfrac{3{,}84 \cdot 10^{5}\,\text{km}}{1{,}11096} = 3{,}456 \cdot 10^{5}\,\text{km}$. Yhtälöllä $\dfrac{d - x}{x} = -\sqrt{\tfrac{m_\text{K}}{M}}$ on toinenkin juuri, $x \approx 4{,}32 \cdot 10^{5}\,\text{km}$ Kuun takana, mutta se hylätään, koska luotain on Maan ja Kuun välissä.
 **Vastaus:** $346\,000\,\text{km}$ eli $3{,}46 \cdot 10^{5}\,\text{km}$, kolme merkitsevää numeroa kuten massoissa ja etäisyydessä.
 **Järkevyys:** Kohta on noin $90\,\%$ matkasta Kuuhun, mikä on järkevää, koska Maan massa on noin $81$-kertainen Kuun massaan verrattuna: voimat ovat yhtä suuret, kun Maahan on $\sqrt{81} = 9$ kertaa pidempi matka kuin Kuuhun. Tässä $\tfrac{345\,600}{38\,400} \approx 9{,}0$.
 
@@ -189,7 +189,7 @@ $$\begin{aligned}
 **Periaate:** Gravitaatio on kahden kappaleen välinen vuorovaikutus. Newtonin kolmannen lain mukaan vuorovaikutuksen osapuolet vaikuttavat toisiinsa yhtä suurilla ja vastakkaissuuntaisilla voimilla, ja Newtonin gravitaatiolain mukaan voiman suuruus on $F = \gamma \tfrac{m_1 m_2}{r^2}$, jossa kumpikin massa on tulossa mukana.
 **Mallivastaus:** Kuu vetää Maata täsmälleen yhtä suurella voimalla kuin Maa vetää Kuuta, koska voimat ovat saman vuorovaikutuksen vastavoimia. Gravitaatiolaissa massat ovat symmetrisessä tulossa $m_1 m_2$, joten voima on kummallekin kappaleelle sama.
 
-Massojen ero ei näy voimassa vaan kiihtyvyydessä: Kuun kiihtyvyys on Maan kiihtyvyyttä noin $81$-kertainen, koska sama voima vaikuttaa Maata noin $81$ kertaa kevyempään kappaleeseen (Maan massa on $81$ Kuun massaa). Liike ei vaikuta voimaan, ja pienikin kappale vetää suurta.
+Massojen ero ei näy voimassa vaan kiihtyvyydessä: Kuun kiihtyvyys on Maan kiihtyvyyttä noin $81$-kertainen, koska sama voima vaikuttaa Maata noin $81$ kertaa kevyempään kappaleeseen (Maan massa on noin $81$-kertainen Kuun massaan verrattuna). Liike ei vaikuta voimaan, ja pienikin kappale vetää suurta.
 
 ## fy5-5-L1-07
 **Kysytty:** mikä on gravitaatiovoima, kun toisen kappaleen massa ja kappaleiden etäisyys kaksinkertaistuvat.
@@ -207,7 +207,7 @@ Opiskelijan etäisyys on noin $17$ kertaa liian pieni, joten voima on noin $17^2
 **Annettu:** kolme planeettaa taulukossa (NASA Planetary Fact Sheet): Saturnus $M = 568 \cdot 10^{24}\,\text{kg}$, $R = 58\,232\,\text{km}$; Uranus $M = 86{,}8 \cdot 10^{24}\,\text{kg}$, $R = 25\,362\,\text{km}$; Neptunus $M = 102 \cdot 10^{24}\,\text{kg}$, $R = 24\,622\,\text{km}$; $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$
 **Kysytty:** a) kentän voimakkuus $g$ kunkin planeetan pinnalla; b) suhde $\tfrac{g_\text{N}}{g_\text{U}}$; c) miksi Saturnuksen kenttä on lähes sama kuin Neptunuksen
 **Periaate:** Pallosymmetrisen planeetan kenttä pinnalla on $g = \gamma \tfrac{M}{R^2}$, kun $R$ on planeetan säde. Suhteessa $\gamma$ supistuu pois.
-**Kuvaajan lukeminen:** Taulukosta luetaan kunkin planeetan massa ja säde. Massa on yksikössä $10^{24}\,\text{kg}$ ja säde kilometreinä.
+**Taulukon lukeminen:** Taulukosta luetaan kunkin planeetan massa ja säde. Massa on yksikössä $10^{24}\,\text{kg}$ ja säde kilometreinä.
 **Kaava:** $$\begin{aligned} m g &= \gamma\dfrac{Mm}{R^2} \\ g &= \gamma\dfrac{M}{R^2} \\ \dfrac{g_\text{N}}{g_\text{U}} &= \dfrac{M_\text{N}}{M_\text{U}} \cdot \left(\dfrac{R_\text{U}}{R_\text{N}}\right)^2 \end{aligned}$$
 **Muunnokset:** Massat ovat $M_\text{S} = 5{,}68 \cdot 10^{26}\,\text{kg}$, $M_\text{U} = 8{,}68 \cdot 10^{25}\,\text{kg}$ ja $M_\text{N} = 1{,}02 \cdot 10^{26}\,\text{kg}$. Säteet ovat $R_\text{S} = 5{,}8232 \cdot 10^{7}\,\text{m}$, $R_\text{U} = 2{,}5362 \cdot 10^{7}\,\text{m}$ ja $R_\text{N} = 2{,}4622 \cdot 10^{7}\,\text{m}$.
 **Sijoitus:** Kohta a, kun $g = \gamma \tfrac{M}{R^2}$:
@@ -258,7 +258,7 @@ Kohta b: koska $F = \gamma M m \cdot \tfrac{1}{r^2}$, kuvaajan $F$ suhteessa $\t
 **Annettu:** Maan säde $R = 6378\,\text{km}$; mittaukset $(h, g)$: $(0;\ 9{,}81\,\text{m/s}^2)$, $(400\,\text{km};\ 8{,}69\,\text{m/s}^2)$, $(1000\,\text{km};\ 7{,}33\,\text{m/s}^2)$, $(2000\,\text{km};\ 5{,}68\,\text{m/s}^2)$, $(3000\,\text{km};\ 4{,}53\,\text{m/s}^2)$
 **Kysytty:** a) tulon $g\,(R + h)^2$ arvo kullakin rivillä ja keskiarvo; b) mitä suuretta tulo vastaa ja mitä sen vakioisuus osoittaa
 **Periaate:** Gravitaatiolain mukaan $g = \gamma \tfrac{M}{r^2}$, kun $r = R + h$ on etäisyys Maan keskipisteestä. Jos tämä pätee, tulo $g\,r^2$ on sama kuin $\gamma M$ kaikilla korkeuksilla.
-**Kuvaajan lukeminen:** Taulukosta luetaan korkeus ja kentän voimakkuus. Etäisyys keskipisteestä on $r = R + h$.
+**Taulukon lukeminen:** Taulukosta luetaan korkeus ja kentän voimakkuus. Etäisyys keskipisteestä on $r = R + h$.
 **Kaava:** $$\begin{aligned} m g &= \gamma\dfrac{Mm}{r^2} \\ g &= \gamma\dfrac{M}{r^2} \\ g\,r^2 &= \gamma M \\ p &= g\,(R + h)^2 \\ p_\text{ka} &= \dfrac{p_1 + p_2 + p_3 + p_4 + p_5}{5} \end{aligned}$$
 **Muunnokset:** $R = 6378\,\text{km} = 6{,}378 \cdot 10^{6}\,\text{m}$; $h = 400\,\text{km} = 4{,}00 \cdot 10^{5}\,\text{m}$ ja samoin muut korkeudet. Etäisyydet $r$ ovat $6{,}378 \cdot 10^{6}\,\text{m}$, $6{,}778 \cdot 10^{6}\,\text{m}$, $7{,}378 \cdot 10^{6}\,\text{m}$, $8{,}378 \cdot 10^{6}\,\text{m}$ ja $9{,}378 \cdot 10^{6}\,\text{m}$.
 **Sijoitus:**
@@ -404,10 +404,10 @@ ja $21{,}1\,\text{kN} : 4 = 5{,}27\,\text{kN}$.
 
 **Kaava symbolein.** $F = \gamma\tfrac{Mm}{R^2}$ ja $F = mg$, joten $g = \gamma\tfrac{M}{R^2}$.
 
-**Arvio päässä.** $\gamma \approx 7\cdot10^{-11}$, $M \approx 7\cdot10^{22}\,\text{kg}$ ja $R^2 \approx 3\cdot10^{12}\,\text{m}^2$ antavat $g \approx \tfrac{5\cdot10^{12}}{3\cdot10^{12}}\,\text{m/s}^2 \approx 1{,}6\,\text{m/s}^2$, siis noin $10^{0}\,\text{m/s}^2$.
+**Arvio päässä.** $\gamma \approx 7\cdot10^{-11}$, $M \approx 7\cdot10^{22}\,\text{kg}$ ja $R^2 \approx 3\cdot10^{12}\,\text{m}^2$ antavat $g \approx \tfrac{5\cdot10^{12}}{3\cdot10^{12}}\,\text{m/s}^2 \approx 1{,}7\,\text{m/s}^2$, siis noin $10^{0}\,\text{m/s}^2$.
 
-**Tarkempi lasku.** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11} \cdot 7{,}346 \cdot 10^{22} \\ &= 4{,}903 \cdot 10^{12}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{R^2} \\ &= \dfrac{4{,}903 \cdot 10^{12}\,\text{m}^3/\text{s}^2}{(1{,}737 \cdot 10^{6}\,\text{m})^2} \\ &= 1{,}62\,\text{m/s}^2 \end{aligned}$$ Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{0}\,\text{m/s}^2$.
+**Tarkempi lasku.** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11} \cdot 7{,}346 \cdot 10^{22} \\ &= 4{,}903 \cdot 10^{12}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{R^2} \\ &= \dfrac{4{,}903 \cdot 10^{12}\,\text{m}^3/\text{s}^2}{(1{,}737 \cdot 10^{6}\,\text{m})^2} \\ &= 1{,}62\,\text{m/s}^2 \end{aligned}$$ Kerroin $1{,}6$ on alle noin $3$ (raja $\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{0}\,\text{m/s}^2$.
 
 **Vastaus:** $10^{0}\,\text{m/s}^2$.
 
-**Järkevyys:** Pyöristetyillä arvoilla ($M = 7{,}0\ldots7{,}4\cdot10^{22}\,\text{kg}$, $R = 1{,}7\ldots1{,}8\cdot10^{6}\,\text{m}$) tulos on $1{,}4\ldots1{,}7\,\text{m/s}^2$ eli aina sama suuruusluokka. Luku on järkevä: MAFY:n arvo $1{,}622\,\text{m/s}^2$ on noin kuudesosa Maan arvosta $9{,}81\,\text{m/s}^2$, ja Kuu on massaltaan sadasosa Maasta mutta sen säde on neljäsosa Maan säteestä.
+**Järkevyys:** Pyöristetyillä arvoilla ($M = 7{,}0\ldots7{,}4\cdot10^{22}\,\text{kg}$, $R = 1{,}7\ldots1{,}8\cdot10^{6}\,\text{m}$) tulos on $1{,}4\ldots1{,}7\,\text{m/s}^2$ eli aina sama suuruusluokka. Luku on järkevä: MAFY:n arvo $1{,}622\,\text{m/s}^2$ on noin kuudesosa Maan arvosta $9{,}81\,\text{m/s}^2$, ja Kuu on massaltaan noin kahdeksaskymmenesosa Maasta mutta sen säde on neljäsosa Maan säteestä.

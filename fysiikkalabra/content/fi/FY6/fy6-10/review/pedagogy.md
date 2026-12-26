@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 0aa241c4841c21a0
+CONTENT-HASH: 1ea1ab318c1e1a26
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- fy6-10/inquiry.json:122 — "Neljä opiskelijaa" — "Neljä oppilasta", as elsewhere in the course.
 
 ## Checked
-- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
-- Predictions before the evidence; koe-1 and koe-2 can refute them; ennuste-3 feedback names each wrong model.
-- Seven-stage example; transfer, graph-reading check and exit ticket consistent with the theory.
-- Delta since the last passing report: hankaus keeps positive charges in place; charge counts correct.
-- Seen as renders (390 px): hankaus, kentta, coulomb. Other figures judged from their descriptions only.
-- Not opened: the packet's page captures, the simulation.
+batch delta review: read the diff; the added request matches the model answer and the existing criterion; Koe 2, which the conclusion depends on, is now marked core, so inquiry.py keeps it visible (flag and code line checked, experiment capture not opened); viewed the listed captures as one montage; simulation not operated.

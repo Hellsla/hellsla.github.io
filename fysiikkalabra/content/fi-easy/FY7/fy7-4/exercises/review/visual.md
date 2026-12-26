@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: de2345c8dcbb1900
+CONTENT-HASH: c1fa0296d32a0da7
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json L2-06 (0,0169) — "Tämä on tehtävän väärä tulos" is unclear — "Tämä on se väärä tulos, joka annetaan tehtävässä."
-- [Minor] exercises.json L3-05 (2943) — "Virta on kaavassa kaksi kertaa" lacks the reason — "Molemmissa johtimissa kulkee sama virta, joten virta on kaavassa kaksi kertaa. Mitä pitää vielä tehdä?"
 
 ## Checked
-- Delta: the new common-mistake feedback on the numeric exercises.
-- The standard captures do not show it, so I submitted all 19 wrong values in the built preview page at 360 px (own Playwright script): each showed its feedback, no horizontal overflow, no raw LaTeX.
-- Own screenshots opened of feedback with π, g and the longest sign feedback: wraps cleanly, KaTeX renders.
-- Captures opened: contact-5 (exercise solutions), stage-exercises-390-1. contact-6 and contact-7 (level 2–3 solutions, solutions.md wording changes): layout and maths intact; No figures changed.
+- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 4-4, 4-12, 4-20, 4-21.
+- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
+- Unchanged content relies on the earlier PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

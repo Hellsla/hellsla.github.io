@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2d9bbfb503f9187c
+CONTENT-HASH: d7532108a399365e
 
 ## Blocking
 
 ## Polish
-- $I$ on nyt intensiteetti, mutta valokennokuvassa $I$ on virta; kuva sanoo "virta I".
+- content/fi-easy/FY8/fy8-1/lesson.md:16 — "Kaavassa $P$ on teho ja $A$ on pinta-ala." comes two sentences after the formula — move it right after the sentence with $I = P/A$.
 
 ## Checked
-batch delta review: intensiteetin määritelmä selkeästi kahdessa lyhyessä virkkeessä; johdonmukainen.
+- batch delta review: the added sentence defining $P$ and $A$ is clear; figures 1–5 at 390 px read well, labels and symbols carry the meaning beside colour.

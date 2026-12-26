@@ -48,10 +48,12 @@ new p5((p) => {
   p.draw = () => {
     const s = state();
     lA.html(__('tulokulma', { a: tx(s.alpha1, 0) }));
-    readout.html(s.tir
+    const out = s.tir
       ? __('lukemat_tir', { a1: tx(s.alpha1, 1), b: tx(s.beta, 1), p: tx(s.n1 * s.sin1, 3), n2: tx(s.n2, 2) })
-      : __('lukemat', { a1: tx(s.alpha1, 1), b: tx(s.beta, 1), a2: tx(s.alpha2, 1), s1: tx(s.sin1, 3), s2: tx(s.sin2, 3), R: tx(s.R, s.R < 10 ? 1 : 0) }));
-    window.simState = { ...s, labels: null };
+      : __('lukemat', { a1: tx(s.alpha1, 1), b: tx(s.beta, 1), a2: tx(s.alpha2, 1), s1: tx(s.sin1, 3), s2: tx(s.sin2, 3), R: tx(s.R, s.R < 10 ? 1 : 0) });
+    const reflects = s.n1 !== s.n2;                         // the same medium on both sides: no interface, no reflected ray, no β
+    readout.html(reflects ? out : out.replace(/, \$\\beta = [^$]*\$/, ''));
+    window.simState = { ...s, reflects, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw);
     const fh = Math.round((k > 1.2 ? 14 : 13) * k);
     labels = [];
@@ -83,11 +85,11 @@ new p5((p) => {
     const inc = [cx - (Rp + 14) * Math.sin(a1), cy - (Rp + 14) * Math.cos(a1)];
     // angle arcs
     p.noFill(); p.stroke(...INKC); p.strokeWeight(1.8);
-    if (s.alpha1 > 0.5) { p.arc(cx, cy, 100, 100, -Math.PI / 2 - a1, -Math.PI / 2); p.arc(cx, cy, 100, 100, -Math.PI / 2, -Math.PI / 2 + a1); }
+    if (s.alpha1 > 0.5) { p.arc(cx, cy, 100, 100, -Math.PI / 2 - a1, -Math.PI / 2); if (s.n1 !== s.n2) p.arc(cx, cy, 100, 100, -Math.PI / 2, -Math.PI / 2 + a1); }
     if (!s.tir && s.alpha2 > 0.5) p.arc(cx, cy, 116, 116, Math.PI / 2 - s.alpha2 * RAD, Math.PI / 2);
     // rays: the refracted one carries T, the reflected one R (brightness)
     beam(inc[0], inc[1], cx, cy, 4.5, 255, 0.4);
-    beam(cx, cy, cx + Lr * Math.sin(a1), cy - Lr * Math.cos(a1), 1.5 + 3 * s.R / 100, 70 + 185 * s.R / 100, 0.8);
+    if (s.n1 !== s.n2) beam(cx, cy, cx + Lr * Math.sin(a1), cy - Lr * Math.cos(a1), 1.5 + 3 * s.R / 100, 70 + 185 * s.R / 100, 0.8);
     if (!s.tir) beam(cx, cy, cx + Lr * Math.sin(s.alpha2 * RAD), cy + Lr * Math.cos(s.alpha2 * RAD), 1.5 + 3 * s.T / 100, 70 + 185 * s.T / 100, 0.8);
     c.save(); const hg = c.createRadialGradient(cx, cy, 0.5, cx, cy, 15);                         // the lit point where the ray meets the surface
     hg.addColorStop(0, 'rgba(255,255,255,0.9)'); hg.addColorStop(0.3, `rgba(${RAY.join(',')},0.5)`); hg.addColorStop(1, `rgba(${RAY.join(',')},0)`);
@@ -98,7 +100,7 @@ new p5((p) => {
     lab(`$\\text{${__(s.m1)}},\\ n_1 = ${tx(s.n1, 2)}$`, 588, 14 + fh, 'r', fh, INKC);
     lab(`$\\text{${__(s.m2)}},\\ n_2 = ${tx(s.n2, 2)}$`, 12, 400 - 14, 'l', fh, INKC);
     angLab('$\\alpha_1$', cx, cy, -s.alpha1 / 2, 78, -1, fh);
-    angLab('$\\beta$', cx, cy, s.alpha1 / 2, 78, 1, fh);
+    if (s.n1 !== s.n2) angLab('$\\beta$', cx, cy, s.alpha1 / 2, 78, 1, fh);
     if (!s.tir) angLab('$\\alpha_2$', cx, cy, 180 - s.alpha2 / 2, 88, 1, fh);
   }
 

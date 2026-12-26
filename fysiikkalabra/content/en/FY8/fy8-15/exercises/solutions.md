@@ -209,7 +209,7 @@ Q &= (1115.683 - 938.272 \\
 \end{aligned}
 $$
 
-**Answer:** $37.84\,\text{MeV}$; the masses are given to the precision of a thousandth, so $37.841\,\text{MeV}$ is accepted too.
+**Answer:** $37.841\,\text{MeV}$, to the thousandth like the given masses.
 
 **Reasonableness:** Rounded, $1116 - 938 - 140 = 38$, close to the result. The energy is positive, so the decay is possible as far as energy is concerned, and it is only about $3\,\%$ of the rest energy of the lambda, because the products are almost as heavy.
 

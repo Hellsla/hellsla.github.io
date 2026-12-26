@@ -71,7 +71,7 @@
         {
           "text": "The positron annihilates into two photons in opposite directions, and the line segment joining them passes through the source.",
           "correct": true,
-          "feedback": "Correct: the annihilation produces two photons of equal energy in opposite directions. When the detector registers them at the same time, the source lies on the segment joining them, and the intersection of many segments reveals the position of the tracer."
+          "feedback": "Correct: the annihilation produces two photons of equal energy in opposite directions. When the detector registers them at the same time, the source lies on the segment joining them, and an image calculated from many segments reveals the position of the tracer."
         }
       ]
     },

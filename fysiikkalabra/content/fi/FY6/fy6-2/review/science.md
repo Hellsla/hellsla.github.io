@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ca268e49d40c5e31
+CONTENT-HASH: b30cc43b6542c92f
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the new criterion is right: the small resistance of an ammeter in parallel lets the current bypass the lamp.
+- batch delta review: the changed lines read; error limits recomputed (1.8 % and 0.63 %), meter connections and the battery-voltage explanation right.

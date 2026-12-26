@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e5724eecfe643b23
+CONTENT-HASH: 978b54c68e966f34
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-batch delta review: diff only (house permission for stale reviews as deltas); feedback in shorter sentences, meaning kept; 'alle tuhannesosa' is correct.
+- Delta, opening 1 Gy sentence: short and clear; the contrast with the tiny warming still supports the conclusion that the harm is not heating.
+- Selkeä suomi and the case form $1\,\text{Gy}$:n are correct.
+- No prediction or check answer is disclosed by the change; the rest stands as approved.

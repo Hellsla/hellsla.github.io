@@ -1,20 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 05cb0c630a5c1f5e
+CONTENT-HASH: 17c748cb5c431a2d
 
 ## Blocking
-
 None.
 
 ## Polish
-
-- fi-easy, `aktiivisuus`, Periaate (repeated from round 1, wording not changed): "Jokainen fluori-18-ydin hajoaa yhtä todennäköisesti" leaves out "samassa ajassa", which fi and en have. Suggested: "… hajoaa samassa ajassa yhtä todennäköisesti".
+- fi-easy, `aktiivisuus`, Periaate (carried): "Jokainen fluori-18-ydin hajoaa yhtä todennäköisesti" leaves out the time, which fi and en have. Suggested: "… hajoaa samassa ajassa yhtä todennäköisesti".
 
 ## Checked
-
-Delta review: only the sentences changed since round 1, in fi, en and fi-easy. The template and the picture are unchanged.
-
-- The situation text now gives T½ = 110 min for fluorine-18 in all six situations of each language. The value is right and agrees with the figure (240 MBq at 110 min, 120 at 220, 60 at 330) and the alt text.
-- A0 = 480 MBq is still read from the figure (the marked point at t = 0). "Annettu" lists T½ in both variants; the Periaate step reads only A0. No leftover sentence derives T½ from the graph.
-- Significant figures: the time or activity and the half-life have three, and the one value read from the figure is exact, so three is right. All 600 packet rows have sn = 3, so the written-out "three" is always true.
-- All 600 answers recomputed from A0 = 480 MBq and T½ = 110 min with my own code: all match.
-- Formula, substitution, reasonableness and mistake messages agree with the changed sentences. The three languages have the same physics.
+- Delta review: one phrase changed since 05cb0c630a5c1f5e, in fi only. The en and fi-easy sentences were compared with it.
+- "Hajoamistodennäköisyys aikayksikköä kohti" is the right meaning of the decay constant, and it gives the constant half-life that the next sentence states. The en text says the same ("per unit of time").
+- Formula, values, figure and variants are unchanged; the template's test answers recomputed from 480 MBq and 110 min match. The 600 instances were not recomputed this time (done in the earlier report).
+- rutiini.py check: ok. Hash the same at the start and the end.

@@ -65,7 +65,7 @@
         {
           "text": "Molemmat suorat lähtevät origosta, ja B:n suora nousee jyrkemmin kuin A:n suora.",
           "figure": "fy4-1/opt-b-steeper",
-          "feedback": "Mallin arvot tukevat tätä. Molemmat kärryt ovat hetkellä 0 paikassa $0$. Hetkellä $10\\,\\text{s}$ kärry A on paikassa $20\\,\\text{m}$ ja kärry B paikassa $40\\,\\text{m}$. Nopeus on kuvaajan kulmakerroin. Nopeampi kärry saa siis jyrkemmän suoran.",
+          "feedback": "Mallissa käy juuri näin. Molemmat kärryt ovat hetkellä 0 paikassa $0$. Hetkellä $10\\,\\text{s}$ kärry A on paikassa $20\\,\\text{m}$ ja kärry B paikassa $40\\,\\text{m}$. Nopeus on kuvaajan kulmakerroin. Nopeampi kärry saa siis jyrkemmän suoran.",
           "correct": true
         },
         {
@@ -94,11 +94,11 @@
       "choices": [
         {
           "text": "C:n siirtymä on suurempi kuin A:n, koska C:n paikka on suurempi kuin A:n.",
-          "feedback": "Mallin arvoissa kumpikin kärry siirtyy saman matkan $10\\,\\text{s}$ aikana: $20\\,\\text{m}$. Siirtymä on paikan muutos. Se ei riipu siitä, missä kärry aloittaa."
+          "feedback": "Mallissa käy toisin. Mallin arvoissa kumpikin kärry siirtyy saman matkan $10\\,\\text{s}$ aikana: $20\\,\\text{m}$. Siirtymä on paikan muutos. Se ei riipu siitä, missä kärry aloittaa."
         },
         {
           "text": "A:n ja C:n siirtymät ovat yhtä suuret, ja C on koko ajan $20\\,\\text{m}$ A:n edellä positiiviseen suuntaan.",
-          "feedback": "Mallin arvot tukevat tätä. A siirtyy $20\\,\\text{m}$ ja C siirtyy $20\\,\\text{m}$. Paikkojen erotus on joka hetki $20\\,\\text{m}$. Yhtä nopeilla kärryillä on yhtä jyrkät, yhdensuuntaiset suorat. Ne eroavat vain alkupaikan $x_0$ verran.",
+          "feedback": "Mallissa käy juuri näin. A siirtyy $20\\,\\text{m}$ ja C siirtyy $20\\,\\text{m}$. Paikkojen erotus on joka hetki $20\\,\\text{m}$. Yhtä nopeilla kärryillä on yhtä jyrkät, yhdensuuntaiset suorat. Ne eroavat vain alkupaikan $x_0$ verran.",
           "correct": true
         },
         {
@@ -107,7 +107,7 @@
         },
         {
           "text": "C:n paikka pysyy kohdassa $20\\,\\text{m}$, koska $20\\,\\text{m}$ on C:n lähtöpaikka.",
-          "feedback": "Mallin arvoissa C:n paikka kasvaa joka sekunti. Luku $20\\,\\text{m}$ on vain alkupaikka. Kun nopeus ei ole nolla, paikka muuttuu."
+          "feedback": "Mallissa käy toisin. Mallin arvoissa C:n paikka kasvaa joka sekunti. Luku $20\\,\\text{m}$ on vain alkupaikka. Kun nopeus ei ole nolla, paikka muuttuu."
         }
       ]
     },
@@ -125,7 +125,7 @@
       "choices": [
         {
           "text": "D:n suora nousee oikealle ylös, koska nopeus on aina positiivinen luku.",
-          "feedback": "Mallin arvoissa D:n paikka pienenee. Hetkellä 0 se on $30\\,\\text{m}$:ssä ja hetkellä $10\\,\\text{s}$ paikassa 0. Kun paikka pienenee, kuvaaja laskee. Nopeuden etumerkki kertoo suunnan. Negatiivinen nopeus on mahdollinen."
+          "feedback": "Mallissa käy toisin. Mallin arvoissa D:n paikka pienenee. Hetkellä 0 se on $30\\,\\text{m}$:ssä ja hetkellä $10\\,\\text{s}$ paikassa 0. Kun paikka pienenee, kuvaaja laskee. Nopeuden etumerkki kertoo suunnan. Negatiivinen nopeus on mahdollinen."
         },
         {
           "text": "D:n suora laskee oikealle alas eikä leikkaa A:n suoraa, koska kärryt ajavat eri suuntiin.",
@@ -133,12 +133,12 @@
         },
         {
           "text": "D:n suora laskee oikealle alas ja leikkaa A:n suoran, koska D tulee A:ta vastaan.",
-          "feedback": "Mallin arvot tukevat tätä. D:n paikka pienenee $30\\,\\text{m}$:stä nollaan. A:n paikka kasvaa nollasta $20\\,\\text{m}$:iin. Ne ovat samassa paikassa hetkellä $6\\,\\text{s}$. Laskeva suora tarkoittaa negatiivista nopeutta.",
+          "feedback": "Mallissa käy juuri näin. D:n paikka pienenee $30\\,\\text{m}$:stä nollaan. A:n paikka kasvaa nollasta $20\\,\\text{m}$:iin. Ne ovat samassa paikassa hetkellä $6\\,\\text{s}$. Laskeva suora tarkoittaa negatiivista nopeutta.",
           "correct": true
         },
         {
           "text": "D:n suora on vaakasuora, koska D on kauempana eikä lähde heti liikkeelle.",
-          "feedback": "Mallin arvoissa D:n paikka muuttuu heti alusta lähtien. Vaakasuora suora tarkoittaisi, että paikka ei muutu. Silloin kärry olisi paikallaan."
+          "feedback": "Mallissa käy toisin. Mallin arvoissa D:n paikka muuttuu heti alusta lähtien. Vaakasuora suora tarkoittaisi, että paikka ei muutu. Silloin kärry olisi paikallaan."
         }
       ]
     },
@@ -147,7 +147,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Simulaatiossa kaksi kärryä ajaa suoraa rataa pitkin. Niiden $(t, x)$-kuvaaja piirtyy samalla.",
-      "howto": "Paina *Käynnistä* tai vedä *Hetki $t$* -liukusäädintä. Katso, mitä radalla ja kuvaajassa tapahtuu. Valitse *Tapaus* ja kokeile, miten kuvaajat muuttuvat. Nuolen suunta ja pituus näyttävät nopeuden. Radan pisteet merkitsevät kokonaisia sekunteja. Kuvaajan viiva piirtyy niille hetkille, joissa olet käynyt.",
+      "howto": "Paina *Käynnistä* tai vedä *Hetki $t$* -liukusäädintä. Katso, mitä radalla ja kuvaajassa tapahtuu. Valitse *Tapaus* ja kokeile, miten kuvaajat muuttuvat. Nuolen suunta ja pituus näyttävät nopeuden. Radan pystyviivat merkitsevät kokonaisia sekunteja. Kuvaajan viiva piirtyy niille hetkille, joissa olet käynyt.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Ne eivät ole mittauksia oikeista kärryistä. Kärryt liikkuvat suoraa rataa pitkin vakionopeudella. Ne ovat heti täydessä vauhdissa. Kitkaa, kiihtymistä ja kärryjen kokoa ei huomioida. Poikkeus on tapaus 4. Kärry $\\text{E}$ ajaa $4\\,\\text{s}$ eteenpäin ja seisoo $2\\,\\text{s}$. Sitten se palaa $4\\,\\text{s}$ takaisin samalla vauhdilla. Se päätyy lähtöpaikkaansa.",
       "calc": "Nopeuksia ei kerrota lukuina. Lue paikat radalta, kellosta tai kuvaajasta. Laske nopeus paikan muutoksen ja ajan muutoksen suhteena $v = \\dfrac{\\Delta x}{\\Delta t}$. Matka $s$ on kuljetun reitin pituus. Siirtymä $\\Delta x$ on paikan muutos. Tapauksessa 4 on siksi $\\Delta x = 0\\,\\text{m}$, vaikka $s \\neq 0$."
     },
@@ -339,7 +339,7 @@
         "mistakes": [
           {
             "value": 1.9,
-            "feedback": "Jaoit viimeisen paikan ajalla: $\\dfrac{19\\,\\text{m}}{10\\,\\text{s}}$. Suora ei lähde origosta vaan paikasta noin $4\\,\\text{m}$. Siksi pitää käyttää paikan muutosta: $\\Delta x = 19\\,\\text{m} - 4{,}1\\,\\text{m}$."
+            "feedback": "Jaoit loppupaikan ajalla: $\\dfrac{19\\,\\text{m}}{10\\,\\text{s}}$. Tulos on väärä, koska nopeus on siirtymä jaettuna ajalla. Se ei ole loppupaikka jaettuna ajalla. Suora ei lähde origosta vaan paikasta noin $4\\,\\text{m}$. Siksi $\\Delta x = 19\\,\\text{m} - 4{,}1\\,\\text{m}$."
           },
           {
             "value": 1.3,

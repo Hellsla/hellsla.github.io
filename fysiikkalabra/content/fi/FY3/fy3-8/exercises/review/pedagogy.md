@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f8161fc82c0dd487
+CONTENT-HASH: 4a61b8954d0f0fcc
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- L-series solutions: the isotropy condition for γ ≈ 3α matches the lesson and is stated in plain words.
-- Gear solution: 'evenly heated metal object' adds the needed condition; steps unchanged.
-- Delta only (packet diff, brief, previous report); unchanged content rests on the previous PASS. No captures opened (text-only change).
+- Delta: "lämpötilan muutos on kolminkertainen" on täsmällisempi kuin "lämpötila nousee kolminkertaisesti" ja vastaa suhdetta 30 K : 10 K = 3 samassa ratkaisussa.
+- Judged from the packet diff and the surrounding solution; captures not opened.

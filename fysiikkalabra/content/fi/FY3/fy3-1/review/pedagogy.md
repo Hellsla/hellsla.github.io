@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 94f829d48c3c04a2
+CONTENT-HASH: ede6e0987f25d882
 
 ## Blocking
 
 ## Polish
-- content/fi/FY3/fy3-1/inquiry.json:120 — still open: visible Experiment 1 names prediction 1, which is folded as optional — make `pred-1` non-optional or drop the reference.
-- content/fi/FY3/fy3-1/inquiry.json (`johtopaatos`) — still open: the conclusion is not marked core — add `"core": true`.
+- none
 
 ## Checked
-- Read: the delta packet (diff and previous report), not the whole chapter.
-- Diff: the howto limit 70 N to 20 N; the earlier finding is resolved.
-- sim.js arrow lines (grep): length proportional to G with a 3 px floor at a 110 px / 750 N scale, so the floor is about 20 N; the new limit is right.
-- The two carried findings were re-checked against the `pred-1`, `exp-1` and `johtopaatos` flags and the intro line.
-- Captures not opened; simulation not run; exercise set not judged.
+- batch delta review: the two wording additions are clear and match the task and feedback; simulation and figures legible at 390 and 1280 px.

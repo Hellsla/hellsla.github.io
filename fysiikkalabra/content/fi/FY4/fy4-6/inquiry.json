@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Laatikko on lankulla, jonka kaltevuutta voit muuttaa. Näet tilannekuvan, kitkavoiman kuvaajan ja laatikon voimakuvion mittakaavassa.",
-      "howto": "Säädä lankun kulmaa $\\alpha$ liukusäätimellä. Valitse *Massa* ja *Pinnat*. Voimakuvio ja lukemat päivittyvät heti. Jos laatikko liukuu, paina *Käynnistä*, niin näet liukumisen, ja *Alusta*, niin laatikko palaa alkuun. Kuvaaja merkitsee kitkavoiman jokaisella kokeilemallasi kulmalla. Ruutu *Näytä painon komponentit* näyttää komponentit katkoviivoin. *Nopeus* hidastaa tai nopeuttaa liikettä muuttamatta lukemia.",
+      "howto": "Säädä lankun kulmaa $\\alpha$ liukusäätimellä. Valitse *Massa* ja *Pinnat*. Voimakuvio ja lukemat päivittyvät heti. Jos laatikko liukuu, paina *Käynnistä*, niin näet liukumisen, ja *Alusta*, niin laatikko palaa alkuun. Kuvaaja merkitsee kitkavoiman jokaisella kokeilemallasi kulmalla. Ruutu *Näytä painon komponentit* näyttää komponentit katkoviivoin. *Nopeus* muuttaa vain animaation tahtia: *nopea* on todellinen tahti, ja *normaali* on puolet hitaampi.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Laatikko on aluksi levossa. Se pysyy paikallaan, jos tarvittava lepokitka on enintään $\\mu_0 N$; muuten se liukuu, ja siihen vaikuttaa liukukitka $\\mu N$. Kitkakertoimet ovat mallin arvoja: puu puulla $\\mu_0 = 0{,}50$ ja $\\mu = 0{,}30$, muovi puulla $\\mu_0 = 0{,}30$ ja $\\mu = 0{,}20$, kumi puulla $\\mu_0 = 0{,}80$ ja $\\mu = 0{,}60$. Ilmanvastus jätetään huomiotta. Nopeuden sininen nuoli on tilannekuvassa, ei voimakuviossa, koska nopeus ei ole voima.",
       "calc": "Painon komponentit ovat $G_x = mg\\sin\\alpha$ rinnettä alas ja $G_y = mg\\cos\\alpha$ pintaa kohti, ja $g = 9{,}81\\,\\text{m/s}^2$. Pintaa vastaan kohtisuorassa suunnassa laatikko ei kiihdy, joten $N = mg\\cos\\alpha$. Jos $G_x \\le \\mu_0 N$, laatikko pysyy paikallaan, lepokitka on $F_\\mu = G_x$ ja $a = 0$. Muuten $F_\\mu = \\mu N$ ja rinteen suunnassa $G_x - F_\\mu = ma$, joten $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$."
     },
@@ -234,6 +234,20 @@
       "min": 2
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Suunnittele oma koe",
+      "prompt": "Tutki, mistä liukuvan laatikon kiihtyvyys riippuu. Valitse itse yksi suure, jota muutat: kulma, massa tai pinnat. Päätä, mitkä arvot pidät samoina ja mitkä kolme arvoa kokeilet. Huolehdi siitä, että laatikko liukuu jokaisessa kokeessa. Kirjaa kiihtyvyydet taulukkoon. Mitä voit päätellä valitsemasi suureen vaikutuksesta, ja mitä et voi päätellä tämän kokeen perusteella? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
+      "criteria": [
+        "Vastaus muuttaa yhtä suuretta kerrallaan ja kertoo, mitkä arvot pidetään samoina.",
+        "Vastaus valitsee arvot niin, että laatikko liukuu jokaisessa kokeessa, ja kirjaa kolme kiihtyvyyttä.",
+        "Vastaus kertoo, mitä kokeesta voi päätellä ja mitä ei: muiden suureiden vaikutusta ei tutkittu, ja luvut ovat mallin arvoja."
+      ],
+      "model": "Muutan kulmaa ja pidän samoina massan ($2{,}0\\,\\text{kg}$) ja pinnat (puu puulla). Valitsen kulmat $30^\\circ$, $35^\\circ$ ja $40^\\circ$, koska laatikko liukuu vasta, kun kulma on vähintään $27^\\circ$.\n\n| $\\alpha$ | $30^\\circ$ | $35^\\circ$ | $40^\\circ$ |\n|---|---|---|---|\n| $a$ | $2{,}36\\,\\text{m/s}^2$ | $3{,}22\\,\\text{m/s}^2$ | $4{,}05\\,\\text{m/s}^2$ |\n\nKiihtyvyys kasvaa, kun kulma kasvaa. Liikeyhtälö selittää tuloksen: $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$, ja kulman kasvaessa $\\sin\\alpha$ kasvaa ja $\\cos\\alpha$ pienenee.\n\nJos muutan massaa kulmalla $40^\\circ$, kiihtyvyys on $4{,}05\\,\\text{m/s}^2$ sekä massalla $2{,}0\\,\\text{kg}$ että massalla $4{,}0\\,\\text{kg}$. Jos muutan pintoja kulmalla $40^\\circ$, kiihtyvyys on $4{,}80\\,\\text{m/s}^2$ (muovi puulla), $4{,}05\\,\\text{m/s}^2$ (puu puulla) ja $1{,}80\\,\\text{m/s}^2$ (kumi puulla): mitä suurempi liukukitkakerroin, sitä pienempi kiihtyvyys.\n\nYhdestä kokeesta voi päätellä vain sen suureen vaikutuksen, jota muutin. Luvut ovat mallin arvoja. Ne eivät osoita, että oikea laatikko liukuisi täsmälleen näin, koska mallissa kitkakerroin on vakio eikä ilmanvastusta ole."
+    },
+    {
       "id": "johtopaatos",
       "stage": "tutki",
       "type": "explain",
@@ -242,12 +256,12 @@
         "exp-1",
         "exp-2"
       ],
-      "prompt": "Selitä mittaustesi avulla, miksi laatikko pysyy loivalla lankulla paikallaan mutta lähtee jyrkemmällä liukumaan, ja miksi massa ei vaikuta kiihtyvyyteen.",
+      "prompt": "Selitä simulaation lukemien avulla, miksi laatikko pysyy loivalla lankulla paikallaan mutta lähtee jyrkemmällä liukumaan, ja miksi massa ei vaikuta kiihtyvyyteen.",
       "criteria": [
         "Vastaus kertoo, että levossa lepokitka on yhtä suuri kuin rinteen suuntainen komponentti $G_x = mg\\sin\\alpha$ ja kasvaa kulman mukana.",
         "Vastaus kertoo, että tukivoima $N = mg\\cos\\alpha$ ja siksi lepokitkan yläraja $\\mu_0 N$ pienenevät kulman kasvaessa, ja liukuminen alkaa, kun $G_x$ ylittää ylärajan.",
         "Vastaus kertoo, että sekä rinteen suuntainen komponentti että kitka ovat verrannollisia massaan, joten massa supistuu.",
-        "Vastaus käyttää mittaustuloksia, esimerkiksi kitkaa kahdella kulmalla tai kiihtyvyyttä kahdella massalla."
+        "Vastaus käyttää simulaation lukemia, esimerkiksi kitkaa kahdella kulmalla tai kiihtyvyyttä kahdella massalla."
       ],
       "model": "Levossa laatikkoon vaikuttava lepokitka on yhtä suuri kuin rinnettä alas vievä komponentti $G_x = mg\\sin\\alpha$, joten se kasvaa kulman mukana: mallin arvoissa $3{,}4\\,\\text{N}$ kulmalla $10^\\circ$ ja $8{,}6\\,\\text{N}$ kulmalla $26^\\circ$. Samalla tukivoima $N = mg\\cos\\alpha$ pienenee, ja sen mukana lepokitkan yläraja $\\mu_0 N$. Kun $G_x$ ylittää ylärajan, noin kulmalla $27^\\circ$, laatikko lähtee liukumaan, ja kitka putoaa liukukitkaksi $\\mu N$, mallin arvoissa $5{,}2\\,\\text{N}$. Sekä $G_x$ että kitka ovat verrannollisia massaan, joten massa supistuu, ja kulmalla $35^\\circ$ kiihtyvyys on $3{,}22\\,\\text{m/s}^2$ kaikilla massoilla, mikä näkyy koe 2:n taulukossa. Rajakulman riippumattomuus massasta seuraa ehdosta $\\tan\\alpha_0 = \\mu_0$, jossa massaa ei ole; sitä ei mitattu."
     },
@@ -258,7 +272,7 @@
       "title": "Mittaus jousivaa'alla",
       "optional": true,
       "source": "example",
-      "text": "Opiskelijat vetävät puupalikkaa vaakasuoralla pöydällä jousivaa'alla vaakasuoraan ja tasaisella nopeudella. He lisäävät palikan päälle punnuksia ja kirjaavat vaa'an lukeman.\n\n| $m$ (kg) | $0{,}50$ | $1{,}00$ | $1{,}50$ | $2{,}00$ |\n|---|---|---|---|---|\n| $F$ (N) | $1{,}7$ | $3{,}5$ | $5{,}1$ | $6{,}9$ |",
+      "text": "Opiskelijat vetävät puupalikkaa vaakasuoralla pöydällä jousivaa'alla vaakasuoraan ja tasaisella nopeudella. He lisäävät palikan päälle punnuksia ja kirjaavat vaa'an lukeman.\n\n| $m$ (kg), palikka ja punnukset yhteensä | $0{,}50$ | $1{,}00$ | $1{,}50$ | $2{,}00$ |\n|---|---|---|---|---|\n| $F$ (N) | $1{,}7$ | $3{,}5$ | $5{,}1$ | $6{,}9$ |",
       "question": {
         "type": "numeric",
         "prompt": "Määritä palikan ja pöydän välinen liukukitkakerroin $\\mu$ mittausten keskiarvona.",
@@ -276,7 +290,7 @@
             "feedback": "Jaoit voiman massalla. Kitkakerroin on kitkavoiman ja *tukivoiman* suhde, ja tukivoima on $N = mg$ newtoneina."
           }
         ],
-        "solution": "**Annettu:** taulukon massat $0{,}50$–$2{,}00\\,\\text{kg}$ ja vaa'an lukemat $1{,}7$–$6{,}9\\,\\text{N}$; palikka liikkuu vaakasuoraan tasaisella nopeudella; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Palikka liikkuu tasaisella nopeudella, joten voimien summa on nolla: vaakasuunnassa vaa'an voima on yhtä suuri kuin liukukitka ja pystysuunnassa tukivoima yhtä suuri kuin paino. Liukukitka on $F_\\mu = \\mu N$.\n\n**Kaava:** $F - \\mu N = 0$ ja $N - mg = 0$, joten $\\mu = \\dfrac{F}{mg}$\n\n**Muunnokset:** Massat ovat kilogrammoina ja voimat newtoneina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $\\mu_1 = \\dfrac{1{,}7\\,\\text{N}}{0{,}50\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2} = 0{,}347$, samoin $\\mu_2 = 0{,}357$, $\\mu_3 = 0{,}347$ ja $\\mu_4 = 0{,}352$; keskiarvo $$\\begin{aligned} &\\mu \\\\ &= (0{,}347 + 0{,}357 \\\\ &+ 0{,}347 + 0{,}352) : 4 \\\\ &= 0{,}350 \\end{aligned}$$\n\n**Vastaus:** $0{,}35$, kaksi merkitsevää numeroa kuten vaa'an lukemissa, esimerkiksi $1{,}7\\,\\text{N}$.\n\n**Järkevyys:** Kaikki neljä suhdetta ovat lähellä toisiaan, joten kitka on todella verrannollinen tukivoimaan. Kun massa nelinkertaistuu, lukema kasvaa $1{,}7\\,\\text{N}$:sta $6{,}9\\,\\text{N}$:iin eli noin nelinkertaiseksi. Puun kitkakerroin puuta vasten on tyypillisesti $0{,}3$–$0{,}6$."
+        "solution": "**Annettu:** taulukon massat $0{,}50$–$2{,}00\\,\\text{kg}$ ja vaa'an lukemat $1{,}7$–$6{,}9\\,\\text{N}$; palikka liikkuu vaakasuoraan tasaisella nopeudella; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Palikka liikkuu tasaisella nopeudella, joten voimien summa on nolla: vaakasuunnassa vaa'an voima on yhtä suuri kuin liukukitka ja pystysuunnassa tukivoima yhtä suuri kuin paino. Liukukitka on $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Palikka ja sen päällä olevat punnukset yhtenä suorakulmiona, $x$ vedon suuntaan ja $y$ ylös. Paino $\\overline{G}$ alas, tukivoima $\\overline{N}$ ylös, vaa'an veto $\\overline{F}$ eteen ja liukukitka $\\overline{F}_\\mu$ taakse. Kuvassa on rivi $m = 1{,}00\\,\\text{kg}$.\n```voimakuvio\npinta 0\nG 9,81\nN 9,81\nF 3,5 oikea veto\nF_mu 3,5 vasen\na 0\n```\n\n**Kaava:** $F - \\mu N = 0$ ja $N - mg = 0$, joten $\\mu = \\dfrac{F}{mg}$\n\n**Muunnokset:** Massat ovat kilogrammoina ja voimat newtoneina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $\\mu_1 = \\dfrac{1{,}7\\,\\text{N}}{0{,}50\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2} = 0{,}347$, samoin $\\mu_2 = 0{,}357$, $\\mu_3 = 0{,}347$ ja $\\mu_4 = 0{,}352$; keskiarvo $$\\begin{aligned} &\\mu \\\\ &= (0{,}347 + 0{,}357 \\\\ &+ 0{,}347 + 0{,}352) : 4 \\\\ &= 0{,}350 \\end{aligned}$$\n\n**Vastaus:** $0{,}35$, kaksi merkitsevää numeroa kuten vaa'an lukemissa, esimerkiksi $1{,}7\\,\\text{N}$.\n\n**Järkevyys:** Kaikki neljä suhdetta ovat lähellä toisiaan, joten kitka on tässä aineistossa likimain verrannollinen tukivoimaan. Kun massa nelinkertaistuu, lukema kasvaa $1{,}7\\,\\text{N}$:sta $6{,}9\\,\\text{N}$:iin eli noin nelinkertaiseksi. Puun kitkakerroin puuta vasten on tyypillisesti $0{,}3$–$0{,}6$."
       }
     },
     {
@@ -294,7 +308,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mitä opit lepokitkan suuruudesta? Palaa myös alun laatikkoon: päättele ehdosta $\\tan\\alpha_0 = \\mu_0$, miksi tyhjä ja täyteen pakattu laatikko lähtevät liukumaan samalla sillan kulmalla.",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mitä opit lepokitkan suuruudesta? Palaa myös alun laatikkoon: päättele ehdosta $\\tan\\alpha_0 = \\mu_0$, miksi tyhjä ja täyteen pakattu laatikko lähtevät liukumaan samalla sillan kulmalla.",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -482,10 +496,10 @@
         },
         {
           "key": "fbd_equations",
-          "detail": "$y$: $N - mg\\cos 20^\\circ = 0$ ja $x$ rinnettä ylös: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, joten $T \\approx 113\\,\\text{N}$."
+          "detail": "$y$: $N - mg\\cos 20^\\circ = 0$ ja $x$ rinnettä ylös: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, joten $T \\approx 1{,}1 \\cdot 10^2\\,\\text{N}$."
         }
       ],
-      "model": "Laatikkoon vaikuttavat Maa, rinne ja köysi. Paino $\\overline{G}$ osoittaa keskipisteestä suoraan alas. Rinne vaikuttaa alapinnasta kahdella voimalla: tukivoima $\\overline{N}$ osoittaa kohtisuoraan pinnasta ulos ja liukukitka $\\overline{F}_\\mu$ rinnettä alas, koska laatikko liukuu ylös. Köyden jännitysvoima $\\overline{T}$ osoittaa rinnettä ylös. Laatikko liikkuu tasaisesti, joten kokonaisvoima on nolla. Kun $x$ osoittaa rinnettä ylös ja $y$ pinnasta ulos: $y$: $N - mg\\cos 20^\\circ = 0$, joten $N = 20\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\cos 20^\\circ$ $\\approx 184\\,\\text{N}$ ja $F_\\mu = \\mu N \\approx 46\\,\\text{N}$. $x$: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, joten $$\\begin{aligned} &T = mg\\sin 20^\\circ \\\\ &+ \\mu mg\\cos 20^\\circ \\\\ &\\approx 67\\,\\text{N} + 46\\,\\text{N} \\\\ &\\approx 113\\,\\text{N} \\end{aligned}$$. Köyden on voitettava sekä painon rinteen suuntainen komponentti että kitka."
+      "model": "Laatikkoon vaikuttavat Maa, rinne ja köysi. Paino $\\overline{G}$ osoittaa keskipisteestä suoraan alas. Rinne vaikuttaa alapinnasta kahdella voimalla: tukivoima $\\overline{N}$ osoittaa kohtisuoraan pinnasta ulos ja liukukitka $\\overline{F}_\\mu$ rinnettä alas, koska laatikko liukuu ylös. Köyden jännitysvoima $\\overline{T}$ osoittaa rinnettä ylös. Laatikko liikkuu tasaisesti, joten kokonaisvoima on nolla. Kun $x$ osoittaa rinnettä ylös ja $y$ pinnasta ulos: $y$: $N - mg\\cos 20^\\circ = 0$, joten $N = 20\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\cos 20^\\circ$ $\\approx 184\\,\\text{N}$ ja $F_\\mu = \\mu N \\approx 46\\,\\text{N}$. $x$: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, joten $$\\begin{aligned} &T = mg\\sin 20^\\circ \\\\ &+ \\mu mg\\cos 20^\\circ \\\\ &\\approx 67\\,\\text{N} + 46\\,\\text{N} \\\\ &\\approx 1{,}1 \\cdot 10^2\\,\\text{N} \\end{aligned}$$. Köyden on voitettava sekä painon rinteen suuntainen komponentti että kitka."
     },
     {
       "id": "lahtolippu",

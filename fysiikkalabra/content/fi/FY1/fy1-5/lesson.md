@@ -1,6 +1,6 @@
 # Tasainen liike – nopeus, paikka ja kuvaajat
 
-> **Miksi** Voyager 2 -luotaimen paikan voi laskea etukäteen mille tahansa päivälle, vaikka se on yli 20 miljardin kilometrin päässä Auringosta?
+> **Miksi** Voyager 2 -luotaimen paikan voi ennustaa vuosiksi eteenpäin, vaikka se on yli 20 miljardin kilometrin päässä Auringosta?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: Aurinko ja planeettojen radat vasemmalla, Voyager 2 -luotain oikealla kaukana avaruudessa. Luotaimen takana suoralla jäljellä tasavälein merkkejä sen aiemmista paikoista yhtä pitkin aikavälein; seuraavat paikat jatkuvat eteenpäin katkoviivana." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -27,7 +27,7 @@ Tasainen liike on liikettä suoraa pitkin vakionopeudella: kappale kulkee yhtä 
 <figure class="unit-photo"><img src="pics/fy1/city-highway-light-trails.webp" alt="Moottoritie yöllä kaupungissa: vasemmalla kaistoilla valkoisia ja oikealla punaisia valojuovia, tien varsilla katuvaloja ja taustalla kerrostaloja."><figcaption>Pitkällä valotusajalla autojen valot piirtävät kuvaan viivoja: valkoiset ovat ajovaloja ja punaiset takavaloja. Kuva tallentaa liikkeen radan, mutta siitä ei näe, oliko liike tasaista.</figcaption></figure>
 
 ### Suoraan verrannollisuus
-Kaksi suuretta ovat suoraan verrannollisia, jos niiden suhde on aina sama. Kun tasainen liike alkaa nollakohdasta, paikka $s$ on sama kuin kuljettu matka, ja se on suoraan verrannollinen aikaan $t$: kaksinkertainen aika antaa kaksinkertaisen matkan, ja suhde $s : t$ on nopeus $v$. $(t, s)$-kuvaajassa tämä näkyy suorana, joka kulkee origon kautta.
+Kaksi suuretta ovat suoraan verrannollisia, jos niiden suhde on aina sama. Kun tasainen liike alkaa nollakohdasta ja suuntautuu positiiviseen suuntaan, paikka $s$ on sama kuin kuljettu matka, ja se on suoraan verrannollinen aikaan $t$: kaksinkertainen aika antaa kaksinkertaisen matkan, ja suhde $s : t$ on nopeus $v$. $(t, s)$-kuvaajassa tämä näkyy suorana, joka kulkee origon kautta.
 
 ```pysahdy
 Kärry lähtee nollakohdasta ja kulkee $3\,\text{s}$:ssa $6\,\text{m}$. Kuinka pitkän matkan se kulkee $9\,\text{s}$:ssa samalla nopeudella?
@@ -126,7 +126,7 @@ Suorat ovat yhdensuuntaiset, koska kulmakerroin eli nopeus on sama. Toinen suora
 ```
 
 ### Yksiköt
-Muunna aina ennen sijoitusta yhteensopiviin yksiköihin (yleensä SI-yksiköihin): sijoita yksikön paikalle sen arvo. Esimerkiksi $1\,\text{km} = 1000\,\text{m}$ ja $1\,\text{h} = 3600\,\text{s}$, joten $72\,\text{km/h} = \tfrac{72\cdot1000\,\text{m}}{3600\,\text{s}} = 20\,\text{m/s}$. Samoin $1\,\text{min} = 60\,\text{s}$. Aurinkokunnan mittakaavan etäisyyksiä ilmoitetaan usein tähtitieteellisinä yksikköinä: $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$ on suunnilleen Maan ja Auringon keskietäisyys.
+Muunna aina ennen sijoitusta yhteensopiviin yksiköihin (yleensä SI-yksiköihin): sijoita yksikön paikalle sen arvo. Esimerkiksi $1\,\text{km} = 1000\,\text{m}$ ja $1\,\text{h} = 3600\,\text{s}$, joten $72\,\text{km/h} = \tfrac{72\cdot1000\,\text{m}}{3600\,\text{s}} = 20\,\text{m/s}$. Samoin $1\,\text{min} = 60\,\text{s}$. Aurinkokunnan mittakaavan etäisyyksiä ilmoitetaan usein astronomisina yksikköinä: $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$ on suunnilleen Maan ja Auringon keskietäisyys.
 
 ```pysahdy
 Auto ajaa nopeudella $90\,\text{km/h}$. Kuinka monta metriä se kulkee sekunnissa?
@@ -162,7 +162,7 @@ s = s_0 + v t
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Yhtälön kaikkien termien on oltava samassa yksikössä. Alkupaikka on tähtitieteellisinä yksikköinä ja aika vuorokausina, joten nopeuskin tarvitaan yksikössä AU/vrk. Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit vuorokausiksi: sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$, jolloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit tähtitieteellisiksi yksiköiksi, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
+**Yksikkömuunnokset.** Yhtälön kaikkien termien on oltava samassa yksikössä. Alkupaikka on astronomisina yksikköinä ja aika vuorokausina, joten nopeuskin tarvitaan yksikössä AU/vrk. Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit vuorokausiksi: sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$, jolloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit astronomisiksi yksiköiksi, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
 
 <!-- vaihe -->
 

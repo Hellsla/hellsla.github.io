@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 290dc49b96db6758
+CONTENT-HASH: 8c6a4a3aa32895c5
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md Summary — "(there can be two roots)" no longer says what the two are for — write "(there can be two meetings)".
-- [Minor] fig-9 (unchanged) — the x_B line runs through the label "start" (clear at 1280) — move the label above the line.
+- [Minor] meeting-condition (t,x) graph (fig-9): the lines run through the label "start"; move it above the origin, clear of both.
 
 ## Checked
-- batch delta review: fig 1-10 and 12 at 390 (including the redrawn no-meeting graph, fig-6), sim-390, theory-1280-1..3.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+batch delta review: sim-390, fig-1–10, 12, fig-row-1280, open Predict with its four graph options.

@@ -3,12 +3,12 @@
 **Kysytty:** voima $F_\text{n}$, jolla rauta vetää naulaa, newtoneina
 **Periaate:** Rauta pysyy levossa, joten momenttien summa tukipisteen suhteen on nolla. Voimakuviossa raudalla on käden voima $F_\text{k}$ alas ja naulan voima $F_\text{n}$ alas tukipisteen toisella puolella. Lisäksi tuen voima on ylös tukipisteessä. Tuen voiman varsi on nolla, joten se ei esiinny momenttiehdossa.
 
-Rauta on kevyt, joten sen painoa ei oteta huomioon. Käden voima kiertää rautaa yhteen suuntaan ja naulan voima toiseen.
+Rauta on kevyt, joten sen painoa ei oteta huomioon. Kuvassa käden voima kiertää rautaa myötäpäivään ja naulan voima vastapäivään. Tässä ratkaisussa positiivinen suunta on myötäpäivään.
 **Kaava:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{k} r_\text{k} - F_\text{n} r_\text{n} &= 0 \\ F_\text{n} &= \dfrac{F_\text{k} r_\text{k}}{r_\text{n}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: voima on newtoneina ja varret metreinä.
 **Sijoitus:** $F_\text{n} = \dfrac{80\,\text{N} \cdot 0{,}60\,\text{m}}{0{,}050\,\text{m}} = \dfrac{48\,\text{Nm}}{0{,}050\,\text{m}} = 960\,\text{N}$
 **Vastaus:** $960\,\text{N}$, kaksi merkitsevää numeroa kuten käden voimassa $80\,\text{N}$ ja varressa $0{,}60\,\text{m}$.
-**Järkevyys:** Naulan varsi on kaksitoistaosa käden varresta, $0{,}60 : 0{,}050 = 12$. Siksi naulaa vetävä voima on $12$-kertainen käden voimaan nähden: $12 \cdot 80\,\text{N} = 960\,\text{N}$. Vipu vahvistaa voimaa, kuten sorkkaraudan pitääkin.
+**Järkevyys:** Naulan varsi on kahdestoistaosa käden varresta, $0{,}60 : 0{,}050 = 12$. Siksi naulaa vetävä voima on $12$-kertainen käden voimaan nähden: $12 \cdot 80\,\text{N} = 960\,\text{N}$. Vipu vahvistaa voimaa, kuten sorkkaraudan pitääkin.
 
 ## fy5-2-L1-02
 **Annettu:** punnuksen paino $F_1 = 0{,}50\,\text{N}$, varsi $r_1 = 0{,}30\,\text{m}$; kysytyn voiman varsi $r_2 = 0{,}20\,\text{m}$; kevyt viivain tuettu keskeltä
@@ -134,7 +134,7 @@ Momenttipisteeksi valitaan nivel. Silloin tuntematon nivelen voima jää pois. L
 **Vastaus:** a) $62\,\text{kg}$, kaksi merkitsevää numeroa, koska suora sovitetaan silmällä ja kulmakerroin saadaan siksi vain kahden numeron tarkkuudella. Silmällä sovitus vaihtelee, joten noin $59\text{–}65\,\text{kg}$ on hyvä vastaus.
 
 b) Oikean pään suhteen lasketussa momenttiehdossa henkilön paino kerrotaan varrella $L - x$. Varsi pienenee tasaisesti, kun $x$ kasvaa, ja lankun painon momentti on vakio. Siksi $N_1$ pienenee lineaarisesti, kun $x$ kasvaa: jokainen metri oikealle pienentää vasemman anturin lukemaa $\dfrac{m g}{L}$ verran.
-**Järkevyys:** Suora leikkaa $N_1$-akselin kohdassa $x = 0$ arvolla $556\,\text{N} + 0{,}50\,\text{m} \cdot 202{,}5\,\text{N/m} \approx 657\,\text{N}$. Teoria antaa saman: kun henkilö on vasemman anturin päällä, anturi kantaa koko henkilön painon ja puolet lankun painosta, $61{,}9\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 + 49{,}05\,\text{N} = 656{,}6\,\text{N}$.
+**Järkevyys:** Suora leikkaa $N_1$-akselin kohdassa $x = 0$ arvolla $556\,\text{N} + 0{,}50\,\text{m} \cdot 202{,}5\,\text{N/m} \approx 657\,\text{N}$. Teoria antaa saman: kun henkilö on vasemman anturin päällä, anturi kantaa koko henkilön painon ja puolet lankun painosta, $61{,}9\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 + 49{,}05\,\text{N} \approx 656{,}3\,\text{N}$.
 
 ## fy5-2-L2-06
 **Annettu:** penkki $L = 2{,}40\,\text{m}$, $m_\text{p} = 14{,}0\,\text{kg}$, painopiste keskellä eli kohdassa $1{,}20\,\text{m}$; jalat kohdissa $0{,}20\,\text{m}$ ja $2{,}20\,\text{m}$; henkilö $m_\text{h} = 72{,}0\,\text{kg}$ kohdassa $0{,}60\,\text{m}$; $g = 9{,}81\,\text{m/s}^2$
@@ -146,7 +146,7 @@ Painopiste on $1{,}20\,\text{m} - 0{,}20\,\text{m} = 1{,}00\,\text{m}$:n pääss
 **Muunnokset:** Ei tarvita: massat ovat kilogrammoina ja varret metreinä. Varret vasemmasta jalasta ovat $r_\text{p} = 1{,}00\,\text{m}$, $r_\text{h} = 0{,}40\,\text{m}$ ja $r_2 = 2{,}00\,\text{m}$.
 **Sijoitus:** Painot ovat $G_\text{p} = 14{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 137{,}3\,\text{N}$ ja $F_\text{h} = 72{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 706{,}3\,\text{N}$. Momentit ovat $G_\text{p} r_\text{p} = 137{,}3\,\text{N} \cdot 1{,}00\,\text{m} = 137{,}3\,\text{Nm}$ ja $F_\text{h} r_\text{h} = 706{,}3\,\text{N} \cdot 0{,}40\,\text{m} = 282{,}5\,\text{Nm}$, yhteensä $419{,}9\,\text{Nm}$. Siis $N_2 = \dfrac{419{,}9\,\text{Nm}}{2{,}00\,\text{m}} = 209{,}9\,\text{N}$
 **Vastaus:** a) Opiskelija unohti penkin oman painon $G_\text{p}$. Sen varsi vasemman jalan suhteen on $1{,}00\,\text{m}$, joten sen momentti ei ole nolla eikä sitä saa jättää pois. Vain vasemman jalan oma voima jää pois, koska sen varsi on nolla. b) $210\,\text{N}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Kokonaispaino on $$86{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 843{,}7\,\text{N}$$, joten voimien summasta vasen jalka kantaa $$843{,}7\,\text{N} - 209{,}9\,\text{N} = 633{,}8\,\text{N}$$. Oikean jalan suhteen momentit kumoutuvat: vasemman jalan momentti on $$633{,}8\,\text{N} \cdot 2{,}00\,\text{m} = 1267{,}6\,\text{Nm}$$, penkin painon momentti $137{,}3\,\text{Nm}$ ja henkilön voiman momentti $$706{,}3\,\text{N} \cdot 1{,}60\,\text{m} = 1130{,}1\,\text{Nm}$$, yhteensä $1267{,}4\,\text{Nm}$. Henkilö istuu lähempänä vasenta jalkaa, joten se kantaa enemmän.
+**Järkevyys:** Kokonaispaino on $$86{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 843{,}7\,\text{N}$$, joten voimien summasta vasen jalka kantaa $$843{,}66\,\text{N} - 209{,}93\,\text{N} = 633{,}73\,\text{N}$$. Oikean jalan suhteen momentit kumoutuvat: vasemman jalan momentti on $$633{,}73\,\text{N} \cdot 2{,}00\,\text{m} = 1267{,}5\,\text{Nm}$$, penkin painon momentti $137{,}3\,\text{Nm}$ ja henkilön voiman momentti $$706{,}3\,\text{N} \cdot 1{,}60\,\text{m} = 1130{,}1\,\text{Nm}$$, yhteensä $1267{,}5\,\text{Nm}$. Henkilö istuu lähempänä vasenta jalkaa, joten se kantaa enemmän.
 
 ## fy5-2-L2-07
 **Annettu:** taulukon mittauspisteet $(m;\ x)$: $(50{,}0\,\text{g};\ 35{,}8\,\text{cm})$, $(100{,}0\,\text{g};\ 28{,}7\,\text{cm})$, $(150{,}0\,\text{g};\ 24{,}0\,\text{cm})$ ja $(200{,}0\,\text{g};\ 21{,}1\,\text{cm})$; punnus kohdassa $5{,}0\,\text{cm}$, mitan painopiste kohdassa $50{,}0\,\text{cm}$

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5e8bbaca27a5a33c
+CONTENT-HASH: 60bf1923ef2f011a
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json line 197 — "Laskuna" is terse — write "Lasku on".
+- none
 
 ## Checked
-- batch delta review: all fig-390, fig-row-1280, open-ennusta/tarkista 1280; shortened options read well.
+- batch delta review: changed Järkevyys step of the worked example at 360 px (own element render), fy1-8-fig-row-1280; text natural, maths typeset, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

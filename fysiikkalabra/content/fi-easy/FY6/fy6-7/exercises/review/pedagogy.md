@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c71b8548aa1a15db
+CONTENT-HASH: 24339c53445ab0fe
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY6/fy6-7/exercises/solutions.md:125 — "Hinta saadaan vasta, kun energia kerrotaan hinnalla" selittää hintaa hinnalla (ennestään) — "Maksettava summa saadaan, kun energia kerrotaan yhden kilowattitunnin hinnalla."
+- exercises/solutions.md:125 (ennestään) -- hintaa selitetään hinnalla -- "Maksettava summa saadaan, kun energia kerrotaan yhden kilowattitunnin hinnalla."
 
 ## Checked
-- Muutettu lause on oikein, lyhyt ja selkeä; se sopii L1-06:n vaihtoehtopalautteeseen ("energian yksikkö, ei rahan").
-- Delta only: unchanged exercises not re-read.
+- Delta: two-figure current, graph-reading justification, order-of-magnitude limit and shortened limiting-data sentence are clear.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

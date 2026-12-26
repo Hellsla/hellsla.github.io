@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a64ba7aec5d7f104
+CONTENT-HASH: fdffc150e114d48e
 
 ## Blocking
 
 ## Polish
+- exercises.json:387, L3-04 — not in this delta: the key 372,6 with 2 % accepts 365,1–380,1 THz, so 380 THz, 4 % above the limit 365,3 THz, is marked right — a narrower key and tolerance round 366 THz.
 
 ## Checked
-- Delta review: the only change since the last PASS is `"exact": true` on the graph task of level 2 whose answer is the count 3. The rest of the set stands on the earlier PASS and was not read again.
-- The answer is a whole number without a unit, so an exact check is right physically; the tolerance 0,02 never accepted another whole number, so no right answer is lost.
-- The other count answers of the set (L2-02, level number 6; L3-01, 3 wavelengths) already have the same setting.
-- L3-01 count by my own reasoning: 12,5 eV is enough for n = 3 (12,09 eV) but not for n = 4 (12,75 eV), so 3 level pairs.
-- The figure `levels-task` is unchanged; it was not looked at again.
-- Hash read once, after the last change of the set.
+- Round: 1.
+- Delta review: the added words in L3-04's answer, "365 THz ei vielä riittäisi".
+- Recomputed: 13,6 eV : 9 = 1,5111 eV, f = 365,35 THz. 365 THz is below the limit and 366 THz above, so the sentence and the rounding up are right (B 1028).
+- The lines give 0,6610, 0,9672 and 1,1335 eV, the transitions 4, 5, 6 → 3; the limit wavelength is 821 nm.

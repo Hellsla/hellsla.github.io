@@ -39,7 +39,7 @@ No. The force doubles, but $E = F : q$ stays the same, because the charge grows 
 </svg>
 
 ### Field lines
-The field is illustrated with **field lines**. The direction of a field line at each point is the direction of the field, that is, the arrow shows in which direction the force on a positive charge points. Field lines start from positive charges and end on negative charges. Where the lines are dense, the field is strong, and where they are sparse, the field is weak. Two field lines never cross each other, because the field has only one direction at every point. A field line is not the path of a charge: it shows the direction of the force, not the direction in which the charge moves.
+The field is illustrated with **field lines**. The direction of a field line at each point is the direction of the field, that is, the arrow shows in which direction the force on a positive charge points. Field lines start from positive charges and end on negative charges. A line can also continue outside the region you look at, even infinitely far, or come from there. Where the lines are dense, the field is strong, and where they are sparse, the field is weak. Two field lines never cross each other, because the field has only one direction at every point. A field line is not the path of a charge: it shows the direction of the force, not the direction in which the charge moves.
 
 The field lines of a point charge are radial straight lines, and they thin out farther from the charge, because the field weakens as the distance grows, as Coulomb's law says. The field lines of two charges of opposite signs curve from the positive charge to the negative one.
 
@@ -234,6 +234,6 @@ Another misconception is that a field line is the path a charge travels, or that
 ## Summary
 - A charge changes the space around it: the electric field acts with an electric force on every charge there.
 - The electric field strength is the force on a test charge divided by the charge, $\overline{E} = \overline{F} : q$, unit $\text{N/C} = \text{V/m}$. The force on a charge is $\overline{F} = q\overline{E}$: for a positive charge in the direction of the field, for a negative charge against the field.
-- Field lines start from positive charges and end on negative charges, do not cross each other, and their density tells the strength of the field.
+- Field lines start from positive charges and end on negative charges or continue infinitely far (or come from there), do not cross each other, and their density tells the strength of the field.
 - Between parallel plates the field is uniform: the same strength and direction everywhere between the plates, when one is far from the ends of the plates.
 - The strength of a uniform field is $E = U : d$. A constant force acts on a charged particle in it, so its acceleration is constant in vacuum when other forces are small.

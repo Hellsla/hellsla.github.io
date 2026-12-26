@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f44f44bee0b105e5
+CONTENT-HASH: 40196fbe310db2ff
 
 ## Blocking
 None.
@@ -8,5 +8,7 @@ None.
 None.
 
 ## Checked
-- L1-04 now says constant velocity, matching the task (lift moving, not at rest): a real physics repair. "Tämä ero vastaa 15 N:n voimaa" and the split figure description are clear and reveal no answer.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).
+- L3-ratkaisu: ”Tukivoima on pienempi kuin paino 245 N” on selkeä, ja syy seuraa heti.
+- Ruutukuvatehtävän voimakuvion selitys vastaa nyt kuviota (suunnat ja pituuksien suhde).
+- Ei uutta vastauksen paljastumista.
+- Delta: vain muuttuneet rivit; muu nojaa aiempaan PASS-raporttiin. Kuvakaappauksia ei avattu.

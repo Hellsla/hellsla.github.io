@@ -30,7 +30,7 @@ $p = \dfrac{F}{A}$, joten $p = \dfrac{60\,\text{N}}{2{,}0 \cdot 10^{-4}\,\text{m
 ### Mistä paine syntyy?
 Kaasun paine syntyy mikromallin mukaan hiukkasten törmäyksistä astian seinämään. Nesteen paine syntyy nesteen omasta painosta. Jokaisen vesikerroksen yllä on vettä, ja se vesi painaa kerrosta. Mitä syvemmällä ollaan, sitä enemmän vettä on yläpuolella. Silloin paine on myös suurempi.
 
-Tarkastellaan nestettä, joka on levossa. Pinnan alla on vaakasuora pinta, jonka pinta-ala on $A$. Siihen kohdistuu sen yläpuolella olevan vesipatsaan paino. Patsaan korkeus on syvyys $h$ ja tilavuus on $V = Ah$. Tiheys $\rho$ on massa tilavuutta kohti ($m = \rho V$). Siksi patsaan massa on $\rho A h$ ja paino on $G = mg = \rho A h g$. Paine on paino jaettuna alalla. Pinta-ala supistuu pois eli häviää jakolaskussa, ja jäljelle jää $\rho g h$. Nesteen painosta syntyvää painetta sanotaan hydrostaattiseksi paineeksi. Se ei riipu astian muodosta eikä veden kokonaismäärästä. Se riippuu vain syvyydestä ja nesteen tiheydestä.
+Tarkastellaan nestettä, joka on levossa. Pinnan alla on vaakasuora pinta, jonka pinta-ala on $A$. Siihen kohdistuu sen yläpuolella olevan vesipatsaan paino. Patsaan korkeus on syvyys $h$ ja tilavuus on $V = Ah$. Tiheys $\rho$ on massa tilavuutta kohti ($m = \rho V$). Siksi patsaan massa on $\rho A h$ ja paino on $G = mg = \rho A h g$. Paine on paino jaettuna alalla. Pinta-ala supistuu pois eli häviää jakolaskussa, ja jäljelle jää $\rho g h$. Nesteen painosta syntyvää painetta sanotaan hydrostaattiseksi paineeksi. Se ei riipu astian muodosta eikä veden kokonaismäärästä. Se riippuu vain syvyydestä, nesteen tiheydestä ja putoamiskiihtyvyydestä $g$.
 
 <svg data-fig="water-column" viewBox="0 0 600 300" role="img" aria-label="Vesipatsas, jonka pohjan pinta-ala on A ja korkeus on syvyys h. Patsaan paino G = ρAhg painaa patsaan alapintaa alaspäin. Veden aiheuttama paine on paino jaettuna alalla, Δp = G/A = ρgh. Pinta-ala supistuu pois. Kaaviokuva, ei mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-4-water-column.webp" x="2.6" y="2.6" width="597.4" height="297.4" preserveAspectRatio="none"/>
@@ -71,13 +71,13 @@ Paine on pintaa vastaan kohtisuora voima jaettuna pinta-alalla:
 ```kaavat
 voiman aiheuttama paine :: p = \frac{F}{A}
 ```
-Tässä $p$ on paine (Pa), $F$ on pintaa vastaan kohtisuora voima (N) ja $A$ on pinta-ala (m²). Yksi pascal on yhden newtonin voima yhden neliömetrin alalle: $1\,\text{Pa} = 1\,\text{N/m}^2$.
+Tässä $p$ on paine (Pa), $F$ on pintaa vastaan kohtisuora voima (N) ja $A$ on pinta-ala (m²). Jos voima jakautuu pinnalle epätasaisesti, kaava antaa keskimääräisen paineen. Yksi pascal on yhden newtonin voima yhden neliömetrin alalle: $1\,\text{Pa} = 1\,\text{N/m}^2$.
 
 Nesteessä syvyydessä $h$ paine on
 ```kaavat
 hydrostaattinen paine :: p = p_0 + \rho g h
 ```
-Tässä $p_0$ on paine nesteen pinnalla, yleensä ilmanpaine (Pa). Lisäksi $\rho$ on nesteen tiheys (kg/m³), $g = 9{,}81\,\text{m/s}^2$ ja $h$ on syvyys pinnasta (m). MAFY-taulukoissa koko lausekkeen $p = p_0 + \rho g h$ nimi on hydrostaattinen paine. Tässä kirjassa ja sen tehtävissä hydrostaattinen paine tarkoittaa nesteen omaa osuutta $\rho g h$. Summaa $p$ sanotaan kokonaispaineeksi. Termi $\rho g h$ on hydrostaattinen paine eli ylipaine $\Delta p = p - p_0$. Ylipaine kertoo, kuinka paljon paine on suurempi kuin paine pinnalla. Kuvaaja $(h, p)$ on suora. Suoran kulmakerroin on $\rho g$ ja vakiotermi on $p_0$. Vakiotermi on paine pinnalla, jossa syvyys on nolla. Malli on samanlainen kuin FY1:n lineaarinen malli $y = kx + b$. Vedelle $\rho = 1000\,\text{kg/m}^3$. Silloin paine kasvaa $9{,}81\,\text{kPa}$ jokaista metriä kohti.
+Tässä $p_0$ on paine nesteen pinnalla, yleensä ilmanpaine (Pa). Lisäksi $\rho$ on nesteen tiheys (kg/m³), $g = 9{,}81\,\text{m/s}^2$ ja $h$ on syvyys pinnasta (m). Kaava olettaa, että nesteen tiheys ja $g$ ovat vakiot. MAFY-taulukoissa koko lausekkeen $p = p_0 + \rho g h$ nimi on hydrostaattinen paine. Tässä kirjassa ja sen tehtävissä hydrostaattinen paine tarkoittaa nesteen omaa osuutta $\rho g h$. Summaa $p$ sanotaan kokonaispaineeksi. Termi $\rho g h$ on hydrostaattinen paine eli ylipaine $\Delta p = p - p_0$. Ylipaine kertoo, kuinka paljon paine on suurempi kuin paine pinnalla. Kuvaaja $(h, p)$ on suora. Suoran kulmakerroin on $\rho g$ ja vakiotermi on $p_0$. Vakiotermi on paine pinnalla, jossa syvyys on nolla. Malli on samanlainen kuin FY1:n lineaarinen malli $y = kx + b$. Vedelle $\rho = 1000\,\text{kg/m}^3$. Silloin paine kasvaa $9{,}81\,\text{kPa}$ jokaista metriä kohti.
 
 <svg data-fig="pressure-depth" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: veden paine p kilopascaleina syvyyden h funktiona, kun h on 0–10 m. Paine on nouseva suora. Pinnalla paine on ilmanpaine 101 kPa. 10 metrin syvyydessä paine on noin 199 kPa. Suoran ja katkoviivan väli on hydrostaattinen paine ρgh." style="max-width:100%;font-size:24px">
   <line x1="173" y1="285" x2="173" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -193,7 +193,7 @@ Kolmas virhe on unohtaa ilmanpaine. Pelkkä $\rho g h$ antaa vain ylipaineen. Ko
 
 ## Tiivistelmä
 - Paine on voima pinta-alaa kohti: $p = F/A$. Yksikkö on pascal, $1\,\text{Pa} = 1\,\text{N/m}^2$, ja $1\,\text{kPa} = 1000\,\text{Pa}$.
-- Nesteessä paine kasvaa syvyyden mukana: $p = p_0 + \rho g h$. Termi $\rho g h$ on hydrostaattinen paine. Se riippuu vain syvyydestä ja tiheydestä, ei astian muodosta.
+- Nesteessä paine kasvaa syvyyden mukana: $p = p_0 + \rho g h$. Termi $\rho g h$ on hydrostaattinen paine. Se riippuu syvyydestä, tiheydestä ja putoamiskiihtyvyydestä, ei astian muodosta.
 - Paineen aiheuttama voima on kohtisuorassa pintaa vastaan. Nesteessä paine vaikuttaa joka suuntaan.
 - Ilmanpaine on merenpinnan tasolla noin $101\,\text{kPa}$. Vedessä paine kasvaa noin yhden ilmanpaineen verran jokaista kymmentä metriä kohti.
 

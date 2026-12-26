@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 06a973f53b8a2f18
+CONTENT-HASH: de665ed6535c4ac2
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta review: read only the diff and the tasks and solutions of L3-02 and L3-05.
-- L3-02 exact: 2R : (R/2) = 4 whatever R and U are; 10 A : 2.5 A = 4. The solution says that the ratio is exact, so accepting only 4 is right; 0.25 keeps its feedback.
-- L3-05: a script compared all 42 pairs: 560 and 2700 ohm in parallel is closest, 463.8 ohm. The deviation is -1.32 %, so asking for it without the sign fits the answer 1.32 and the absolute value in the solution.
-- Content hash the same at the start and at the end.
+- Delta review: one word changed in L3-04 (Annettu), "ampeerimittarien" to "virtamittarien". The task, its table and the solution now use one term, and no "ampeerimittari" is left in the set. This was a term difference, not a physics change. The rest of the set was not read again.
+- L3-04 recomputed: 70 + 55 = 125 Ω; with R3 loose 70 + 110 = 180 Ω, 9.0 V : 180 Ω = 50 mA, which fits the readings 49.8 and 49.7 mA; repaired 72 mA in total, 36 mA in R3. Key 36 mA agrees.
+- Hash the same at the start and at the end.

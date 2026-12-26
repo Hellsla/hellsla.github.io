@@ -199,7 +199,7 @@ v_{\text{geo}} &= \frac{2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m}}{86\,160\,\tex
 &= 3074{,}5\,\text{m/s}
 \end{aligned}
 ```
-**Vastaus:** a) Ratanopeudet ovat $7{,}59\,\text{km/s}$, $3{,}87\,\text{km/s}$ ja geostationaariselle satelliitille $3{,}07\,\text{km/s}$, kolme merkitsevää numeroa kuten taulukon arvoissa. b) Kauempana oleva satelliitti on hitaampi: radan säde kasvaa taulukossa ylhäältä alas, mutta ratanopeus pienenee. Vastauslaatikkoon tulee $3{,}07\,\text{km/s}$.
+**Vastaus:** a) Ratanopeudet ovat $7{,}59\,\text{km/s}$, $3{,}87\,\text{km/s}$ ja geostationaariselle satelliitille $3{,}07\,\text{km/s}$, kolme merkitsevää numeroa kuten taulukon epätarkimmissa arvoissa (matala rata). b) Kauempana oleva satelliitti on hitaampi: radan säde kasvaa taulukossa ylhäältä alas, mutta ratanopeus pienenee. Vastauslaatikkoon tulee $3{,}07\,\text{km/s}$.
 **Järkevyys:** Geostationaarisen satelliitin kierrosaika $1436\,\text{min} = 23{,}9\,\text{h}$ on lähes vuorokausi, kuten pitääkin, kun satelliitti pysyy Maan pyörimisen mukana paikallaan taivaalla. Kehä on $$\begin{aligned} &2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$, ja $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$. Aineistossa kehä kasvaa kauempana, mutta kierrosaika kasvaa vielä enemmän: matalan radan kierros on noin $15$ kertaa lyhyempi kuin geostationaarisen, kun taas kehä on vain noin $6$ kertaa lyhyempi.
 
 ## fy5-3-L2-07
@@ -243,7 +243,7 @@ Erotus ja osuus matalan radan vauhdista:
 \frac{462{,}7\,\text{m/s}}{7700\,\text{m/s}} &= 0{,}060 = 6{,}0\,\%
 \end{aligned}
 ```
-**Vastaus:** a) Ratanopeudet ovat $463\,\text{m/s}$, $408\,\text{m/s}$ ja $213\,\text{m/s}$. b) Kourou antaa $250\,\text{m/s}$ suuremman vauhdin kuin Plesetsk, kaksi merkitsevää numeroa, koska leveysaste $5{,}2\,{}^\circ$ on annettu kahdella numerolla. c) Kourousta saatava vauhti on noin $6{,}0\,\%$ matalan radan vauhdista.
+**Vastaus:** a) Ratanopeudet ovat $463\,\text{m/s}$, $408\,\text{m/s}$ ja $213\,\text{m/s}$. b) Kourou antaa $250\,\text{m/s}$ suuremman vauhdin kuin Plesetsk, pyöristettynä $1\,\text{m/s}$:n tarkkuuteen kuten vähennettävät nopeudet $463\,\text{m/s}$ ja $213\,\text{m/s}$. c) Kourousta saatava vauhti on noin $6{,}0\,\%$ matalan radan vauhdista.
 
 Paikkojen ratanopeudet eroavat, koska kaikki tekevät kierroksen samassa ajassa $T$, mutta lähempänä napaa oleva paikka kiertää pienempää leveysympyrää ja kulkee kierroksella lyhyemmän matkan. Vastauslaatikkoon tulee $250\,\text{m/s}$.
 **Järkevyys:** Päiväntasaajalla ratanopeus on $\dfrac{2\pi \cdot 6{,}371 \cdot 10^{6}\,\text{m}}{86\,164\,\text{s}} = 464{,}6\,\text{m/s}$, ja Kourou on lähellä sitä, $462{,}7\,\text{m/s}$. Plesetskin ratanopeus on $\cos 62{,}7\,{}^\circ = 0{,}459$-kertainen päiväntasaajaan verrattuna: $$0{,}459 \cdot 464{,}6\,\text{m/s} = 213\,\text{m/s}$$. Navalla säde on nolla ja ratanopeus nolla, joten ratanopeus pienenee leveysasteen kasvaessa. Pyörimisestä saatava lisävauhti on siis vain pieni osa matalan radan vauhdista.
@@ -324,7 +324,7 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \
 
 **Arvio päässä.** $$\begin{aligned}2\pi r &\approx 6 \cdot 6{,}4\cdot10^{6}\,\text{m} \\ &\approx 4\cdot10^{7}\,\text{m} \\ T &\approx 9\cdot10^{4}\,\text{s} \\ v &\approx 4{,}4\cdot10^{2}\,\text{m/s}\end{aligned}$$ Suuruusluokka on siis noin $10^{3}\,\text{m/s}$.
 
-**Tarkempi lasku.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6{,}378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ Siis $v = 4{,}6\cdot10^{2}\,\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m/s}$.
+**Tarkempi lasku.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6{,}378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ Siis $v = 4{,}6\cdot10^{2}\,\text{m/s}$. Kerroin $4{,}6$ on suurempi kuin suuruusluokan raja $\sqrt{10} \approx 3{,}2$, joten suuruusluokka on $10^{3}\,\text{m/s}$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*).
 
 **Vastaus:** $10^{3}\,\text{m/s}$.
 

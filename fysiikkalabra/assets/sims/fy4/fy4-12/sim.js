@@ -85,7 +85,7 @@ new p5((p) => {
       __('lukemat_b', { xb: tx(xB, 1), vb: tx(vB, 1), ab: tx(B.a, 1) }) +
       __('lukemat_ero', { gap: tx(xB - xA, 1) }));
     window.simState = { tapaus: selCase.value(), t: tau, xA, xB, vA, vB, aA: A.a, aB: B.a, gap: xB - xA,
-      meetings: mt.filter((m) => m <= tmax + 1e-9).length, tmax, running, speed, labels: null };
+      meetings: mt.filter((m) => m <= tau + 1e-9).length, tmax, running, speed, labels: null };
 
     narrow = document.getElementById('sim-root').clientWidth < 500;
     ({ lane: LANE, ruler: RULER_Y, g: G, H: CH } = narrow ? NARROW : WIDE);

@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 099cfae485e31029
+CONTENT-HASH: d1ccd7e10d2327ae
 
 ## Blocking
 None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta packet read: previous report and diff; koe-1 to koe-3 and predictions compared in the Finnish inquiry.json.
-- Three decimals in the tables for I and U match the values quoted in hints, feedback and the model answer; the slope calculation stays followable.
-- No captures or simulation opened.
+batch delta review: read the diff; the added request about model values or measurements matches the model answer (constant source voltage and internal resistance in the model) and the existing criterion; viewed the listed captures as one montage; simulation not operated.

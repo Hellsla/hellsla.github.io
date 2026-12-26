@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d29d8efb185cd922
+CONTENT-HASH: 1486840e08b74023
 
 ## Blocking
 
 ## Polish
-- $I$ on nyt intensiteetti, mutta valokennokuvassa $I$ on virta; kuva sanoo "virta I", joten sekaannus on pieni.
 
 ## Checked
-batch delta review: intensiteetin määritelmä I = P/A yksikköineen täsmentää aaltomallin ennustetta; ymmärrettävä ja johdonmukainen tehtävien kanssa.
+- batch delta review: the added definitions of $P$ and $A$ in the intensity sentence are clear and fit the text; figures 1–5 at 390 px read well, labels and symbols carry the meaning beside colour.

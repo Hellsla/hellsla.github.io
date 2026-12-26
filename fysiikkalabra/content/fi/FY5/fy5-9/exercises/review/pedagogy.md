@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e896269ab96fc0db
+CONTENT-HASH: 089621fbb33fcc37
 
 ## Blocking
 none
@@ -8,6 +8,6 @@ none
 none
 
 ## Checked
-- Delta: L3-02 (three passengers, 240 kg, 800 kg car, 9,5 cm) text, answer 1,29 s and solution agree.
-- Hint value 0,6183 s is the passengers-only mass, the intended error.
-- Car-only result 1,13 s is rejected by the check; context realistic; no captures.
+- Delta only: L2-05 and L2-06 read points (0,750 m; 3,03 s²) and (0,250 kg; 0,49 s²) on the fitted line give the same slopes 4,04 and 1,96 and are not measured points.
+- L2-07 answer 7 % with tolerance 0.05 accepts 7,2 %; the solution justifies one figure by the timing uncertainty.
+- L3 pendulum answer now notes the exact quarter period 0,550 s at 10°, consistent with the lesson's ratio 1,002.

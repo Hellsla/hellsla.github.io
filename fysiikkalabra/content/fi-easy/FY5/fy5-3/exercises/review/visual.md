@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f12a872d12e118b8
+CONTENT-HASH: d2e01bda3a4b2bc0
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md 3-18 Järkevyys (#80 range) — the substitution now gives $3074{,}5\,\text{m/s}$ but the check still multiplies $3075\,\text{m/s}$ — use one value (for science: confirm the rounding).
-- [Minor] figure fy5-3/karuselli (3-10, 3-20; unchanged) — the label $r_\text{B} = 1{,}80\,\text{m}$ and point B cross the circle outline, and the circle looks slightly flattened at top and bottom — widen the viewBox margin and keep the label inside.
-- [Minor] exercises.json 3-12, feedback of $10^{2}$ (unchanged) — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
+- [Minor] exercises.json order-of-magnitude task (open-exercises-1280-11) — the task still says "Jos kerroin … on yli 3", while the new feedback and solution use $\sqrt{10} \approx 3{,}2$ — use the same limit in the task (for science).
+- [Minor] same task, feedback of $10^{2}$ (unchanged) — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
+- [Minor] solutions.md satellite task (contact-7, #80; unchanged) — the substitution gives $3074{,}5\,\text{m/s}$, the check uses $3075\,\text{m/s}$ — use one value.
+- [Minor] figure fy5-3/karuselli (unchanged) — the label $r_\text{B} = 1{,}80\,\text{m}$ crosses the circle outline — move it inside.
 
 ## Checked
-- Delta. Captures current for this hash.
-- Full size: open-exercises-1280-2, -4, -5, -6, -9, L2-1280-5, -7 (3-7 shortened answer, satellite chain 3074,5, carousel tasks). Layout intact, no clipping in the changed rows.
-- 3-6 model-answer sentence and the new wrong-answer feedback judged from the diff.
+- Delta, captures (lesson review/shots, stamped with this exercise hash): open-exercises-1280-11 at full size.
+- Contact sheets 6, 7, 8 (triage of all exercise levels: satellite, rocket and CD solutions, carousel question; layout intact).
+- Other changed sentences (chain "ratanopeudella", satellite, Kourou and CD answers) judged from the diff.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

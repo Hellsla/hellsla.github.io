@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 50fdd76fe9108d45
+CONTENT-HASH: 728f41812d2b0b24
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] solutions.md, fast-compression task (open-exercises-L3-1280-7) — "kokonaisina celsiusasteina … Tulos ilmoitetaan kokonaisina asteina" says the same twice — delete the last sentence.
+
 
 ## Checked
-- Delta: open-exercises 1280 (all parts); full size open-exercises-1280-6 (four redrawn pV choice sketches: clear, consistent axes) and -L2-1280-9.
-- Systematic-error, absolute-zero and pump sentences render and read well.
+- Delta at 390 px: L1-04, L1-07, L2-07, L2-09, L3-01, L3-05; at 1280 px: L2-09, L3-05.
+- Captures current for this hash (stamp); own element captures from preview/fi-easy with solutions open.
+- Changed text, maths and surrounding layout: no clipping or overflow seen. Hash run at start and end, unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

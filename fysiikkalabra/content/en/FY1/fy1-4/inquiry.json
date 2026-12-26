@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: find the slope",
-      "intro": "Test prediction 1. The data set is the trolley measurements, and the line passes through the origin ($b = 0$). Change only the slope $k$ and record at least three measurements: one where you think the line is at its best, and one on each side of it. Also watch how the red segments get shorter and longer.",
+      "intro": "Test prediction 1. The data set is the trolley measurements, and the line passes through the origin ($b = 0$). Change only the slope $k$ and record the simulation readings at least three times: once where you think the line is at its best, and once on each side of it. Also watch how the red segments get shorter and longer.",
       "initial": {
         "aineisto": "1",
         "k": 0.3,
@@ -152,7 +152,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: find the constant term",
-      "intro": "Test prediction 2. The data set is the combined mass of a measuring cylinder and a liquid. The slope is locked at $0.80\\,\\text{g/ml}$ and the line starts from the origin ($b = 0$). Change only the constant term $b$ and record at least three measurements, one of which has the smallest deviation $d$ you can find.",
+      "intro": "Test prediction 2. The data set is the combined mass of a measuring cylinder and a liquid. The slope is locked at $0.80\\,\\text{g/ml}$ and the line starts from the origin ($b = 0$). Change only the constant term $b$ and record the simulation readings at least three times, including when the deviation $d$ is the smallest you can find.",
       "initial": {
         "aineisto": "2",
         "k": 0.8,
@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 3: coffee cools",
-      "intro": "In this data set the temperature of a coffee cup has been measured as a function of time. The constant term is locked at $80\\,{}^\\circ\\text{C}$. Change the slope and record at least three measurements, one of which has the smallest deviation $d$ you can find. Also tick the checkbox and see where the points are above and below the best-fit line.",
+      "intro": "In this data set the temperature of a coffee cup has been measured as a function of time. The constant term is locked at $80\\,{}^\\circ\\text{C}$. Change the slope and record the simulation readings at least three times, including when the deviation $d$ is the smallest you can find. Also tick the checkbox and see where the points are above and below the best-fit line.",
       "initial": {
         "aineisto": "3",
         "k": -1,
@@ -254,7 +254,7 @@
         "I said at which slope and constant term $d$ was smallest, and I gave the numbers.",
         "I explained that the deviation grows when the line moves away from the middle of the set of points.",
         "I interpreted the slope (speed) and the constant term (mass of the empty cylinder) physically.",
-        "I stated that the line does not pass through every point but the fit is still good, because there are roughly equal numbers of points above and below the line at the smallest value of $d$.",
+        "I stated that the line does not pass through every point but the fit is still good, because at the smallest value of $d$ the deviations are small and those above and below the line roughly cancel.",
         "For experiment 3 I stated that the line does not fit when the deviations are systematic (above at the ends and below in the middle, or the other way round), even if $d$ is smallest."
       ]
     },

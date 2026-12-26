@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 92c72e794a595be7
+CONTENT-HASH: a0a894d4f65bdfa2
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] solutions.md, 9-20: "The limit of an order of magnitude is about $3$" is unclear. Write "When rounding to an order of magnitude, the dividing point is about $3$".
 
 ## Checked
-- Delta: own 390 and 1280 px captures of preview/en/fy8-9.html (all details open): the iodine-131 task text with the new product of remaining fractions, and its solution's Principle and Formula.
-- Exponents legible, inline equation fits at 390 px; page scroll width equals the viewport, no .katex-error. The rest of the set not re-captured.
+- Delta: own 360 px captures with solutions open of fy8-9-L1-04, L2-01, L2-07, L2-11 and L3-05 (all changed task texts and solution lines).
+- The new inline exponent products and formulas render and fit; no clipping or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

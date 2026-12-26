@@ -326,7 +326,7 @@
       "prompt": "Ryhmän tulos on $\\theta_0 = -276 \\pm 18\\,{}^\\circ\\text{C}$. Mitä $\\pm 18\\,{}^\\circ\\text{C}$ tarkoittaa?",
       "choices": [
         {
-          "text": "Mittauksiin sopivat suorat osuvat nollapaineeseen välillä $-294\\,{}^\\circ\\text{C}$ … $-258\\,{}^\\circ\\text{C}$.",
+          "text": "Mittauksiin sopivat suorat osuvat nollapaineeseen noin välillä $-294\\,{}^\\circ\\text{C}$ … $-258\\,{}^\\circ\\text{C}$.",
           "correct": true,
           "feedback": "Oikein. Epävarmuus kertoo, miten laajalla välillä mittausaineistoon sopivat suorat leikkaavat nollapaineen. Hyväksytty arvo $-273{,}15\\,{}^\\circ\\text{C}$ kuuluu väliin, joten tulos sopii yhteen sen kanssa."
         },
@@ -340,7 +340,7 @@
         },
         {
           "text": "Nollapiste on joko $-294\\,{}^\\circ\\text{C}$ tai $-258\\,{}^\\circ\\text{C}$, ei niiden välissä.",
-          "feedback": "Ääriviivat rajaavat välin. Paras arvio on sen keskellä. Kaikki välin arvot sopivat mittauksiin."
+          "feedback": "Ääriviivat rajaavat välin. Paras arvio on parhaan suoran antama arvo. Kaikki välin arvot sopivat mittauksiin."
         }
       ]
     },

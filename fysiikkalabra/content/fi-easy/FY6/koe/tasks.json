@@ -1,5 +1,5 @@
 {
-  "intro": "Koe kattaa koko moduulin: tasavirtapiirit ja mittaukset, Ohmin lain, vastusten kytkennät ja Kirchhoffin lait, sähkötehon ja sähköenergian, lähdejännitteen ja akut, Coulombin lain, tasaisen sähkökentän ja potentiaalin, kondensaattorin, diodin ja LEDin sekä sähköturvallisuuden.\n\nKäytä tarvittaessa arvoja $g = 9{,}81\\,\\text{m/s}^2$, alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja Coulombin lain vakio $k = 8{,}99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. Alkeisvaraus on pienin varaus, joka voi olla vapaana. Jännitelähteen sisäinen resistanssi on niin pieni, ettei sillä ole merkitystä, ellei tehtävässä sanota toisin.\n\nSamasta virheestä menetät pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket loput vaiheet oikein, saat pisteet niistä vaiheista. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
+  "intro": "Koe kattaa koko moduulin: tasavirtapiirit ja mittaukset, Ohmin lain, vastusten kytkennät ja Kirchhoffin lait, sähkötehon ja sähköenergian, lähdejännitteen ja akut, Coulombin lain, tasaisen sähkökentän ja potentiaalin, kondensaattorin, diodin ja LEDin sekä sähköturvallisuuden.\n\nKäytä tarvittaessa arvoja $g = 9{,}81\\,\\text{m/s}^2$, alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja Coulombin lain vakio $k = 8{,}99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. Alkeisvaraus on pienin varaus, joka voi olla vapaana. Jännitelähteen sisäinen resistanssi on niin pieni, ettei sillä ole merkitystä, ellei tehtävässä sanota toisin.\n\nSamasta virheestä menetät pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket loput vaiheet oikein, saat pisteet niistä vaiheista.",
   "minutes": 120,
   "max_points": 70,
   "sections": [
@@ -167,7 +167,7 @@
           "id": "j",
           "kind": "choice",
           "points": 2,
-          "text": "Kodin ryhmäjohto eli yksi sähköpiiri kodin sähkökeskuksesta on suojattu $10\\,\\text{A}$:n sulakkeella. Sulake katkaisee virran, jos virta on liian suuri. Verkkojännite on $230\\,\\text{V}$. Ryhmän laitteet ovat rinnan, ja niiden tehot ovat ottotehoja eli tehoja, jotka laite ottaa verkosta. Missä tapauksessa samaan aikaan päällä olevat laitteet ylikuormittavat ryhmän? Ylikuormitus tarkoittaa, että laitteiden yhteinen virta on suurempi kuin sulakkeen nimellisvirta.",
+          "text": "Kodin ryhmäjohto eli yksi sähköpiiri kodin sähkökeskuksesta on suojattu $10\\,\\text{A}$:n sulakkeella. Sulake katkaisee virran, jos virta on liian suuri. Verkkojännite on $230\\,\\text{V}$. Ryhmän laitteet ovat rinnan, ja niiden tehot ovat ottotehoja eli tehoja, jotka laite ottaa verkosta. Laske virta tässä mallissa kaavalla $I = P : U$. Missä tapauksessa samaan aikaan päällä olevat laitteet ylikuormittavat ryhmän? Ylikuormitus tarkoittaa, että laitteiden yhteinen virta on suurempi kuin sulakkeen nimellisvirta.",
           "options": [
             "kolme $700\\,\\text{W}$:n lämpöpatteria",
             "pölynimuri $1600\\,\\text{W}$ ja televisio $150\\,\\text{W}$",
@@ -405,7 +405,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$220\\,\\Omega$:n vastuksella $I \\approx 13{,}6\\,\\text{mA}$."
+              "detail": "$220\\,\\Omega$:n vastuksella $I \\approx 13{,}6\\,\\text{mA}$. Myös $14\\,\\text{mA}$ kelpaa."
             }
           ]
         },
@@ -1139,7 +1139,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Hetkellisesti vaihtosuuntaaja ottaa akustosta tehon $5{,}0\\,\\text{kW}$. Arvioi akuston virta nimellisjännitteen avulla. Kuinka suuri teho muuttuu tällöin sisäenergiaksi akuston sisäisessä resistanssissa ja kaapelissa yhteensä?",
+          "text": "Hetkellisesti vaihtosuuntaaja ottaa akustosta tehon $5{,}0\\,\\text{kW}$. Arvioi akuston virta nimellisjännitteen avulla. Kuinka suurella teholla energiaa muuttuu tällöin sisäenergiaksi akuston sisäisessä resistanssissa ja kaapelissa yhteensä?",
           "answer": [
             {
               "name": "I",
@@ -1181,7 +1181,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Asentajalta putoaa jakoavain niin, että se yhdistää akuston navat ennen sulaketta. Arvioi oikosulkuvirta ja sen aiheuttamat vaarat. Oikosulku tarkoittaa, että akun navat yhdistyvät johtimella, jonka resistanssi on lähes nolla.\n\nAkuston nimellisjännite on noin $51\\,\\text{V}$. Tasajännitteen suojajänniteraja on $120\\,\\text{V}$. Miksi nimellisjännitteen vertaaminen suojajänniterajaan ei yksin riitä arvioimaan akuston käsittelyn turvallisuutta?",
+          "text": "Asentajalta putoaa jakoavain niin, että se yhdistää akuston navat ennen sulaketta. Arvioi oikosulkuvirta ja sen aiheuttamat vaarat. Oikosulku tarkoittaa, että akun navat yhdistyvät johtimella, jonka resistanssi on lähes nolla.\n\nKäytä akuston jännitteenä a-kohdan nimellisjännitettä. Tasajännitteen suojajänniteraja on $120\\,\\text{V}$. Miksi nimellisjännitteen vertaaminen suojajänniterajaan ei yksin riitä arvioimaan akuston käsittelyn turvallisuutta?",
           "answer": {
             "value": 6400,
             "unit": "A",

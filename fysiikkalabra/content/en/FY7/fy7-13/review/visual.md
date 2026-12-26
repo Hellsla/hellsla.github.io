@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: aab7c4802fd55814
+CONTENT-HASH: 431ecda531167e91
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] worked example step 1 (not in this diff) — "separation of the maxima ±1 79.2 cm" runs two numbers together — "the separation of the maxima k = ±1 is 79.2 cm".
 
 ## Checked
-- Delta: fy7-13-top-390.png (new opening illustration, legible, phenomenon central) and theory-1280-2.png (changed grating sentence, figures, graph).
+- batch delta review: captures sim/figs/fig-row, stage-selita/sovella 390; own single-slit capture; new open task.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5
+illustrations 4 · typography 5 · Finnish n/a (English: 4) · accessibility 4

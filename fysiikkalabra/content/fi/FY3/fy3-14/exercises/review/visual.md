@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b9f50898b9826303
+CONTENT-HASH: 318afc30780f2bef
 
 ## Blocking
-
+(none)
 
 ## Polish
-- [Minor] solutions.md, 9-23 Kaava — "Raja on $T_\text{v,min}$" still has no final period — add one.
+(none)
 
 ## Checked
-- Delta (principle lines): open-exercises-L2-1280-2, L3-1280-4 (9-21 principle; lesson-folder shots); renders, nothing clipped.
-- Other rewritten principles judged from the diff.
+- Delta: cards 9-10 (85 % remark) and 9-16 ("Opiskelija") at 390 px, solutions open; 9-16 also at 1280 px.
+- Text and maths render; nothing clipped.
+- Own captures from the current preview page (packet contact sheets not opened). Hash same at start and end.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

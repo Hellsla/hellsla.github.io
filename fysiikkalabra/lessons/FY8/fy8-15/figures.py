@@ -104,8 +104,7 @@ def skaalat():
             "noin 10 potenssiin miinus 10 metriä: vaaleansininen elektronipilvi, jossa on viisi sinistä elektronia, ja "
             "keskellä pieni ydin. Keskellä ydin suurennettuna, noin 10 potenssiin miinus 14 metriä: punaisia protoneja ja "
             "harmaita neutroneja tiiviisti yhdessä. Oikealla yksi protoni suurennettuna, noin 10 potenssiin miinus 15 "
-            "metriä: sen sisällä kolme kvarkkia u, u ja d, joiden välillä on gluonien jousimaiset viivat. Kvarkit ja "
-            "elektronit ovat pienempiä kuin noin 10 potenssiin miinus 18 metriä.")
+            "metriä: sen sisällä kolme kvarkkia u, u ja d, joiden välillä on gluonien jousimaiset viivat.")
     y = 135
     # atom
     f.circle(100, y, 80, COLD_LIGHT, COLD, 2)

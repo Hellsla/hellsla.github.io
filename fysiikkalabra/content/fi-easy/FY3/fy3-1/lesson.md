@@ -30,7 +30,7 @@ Jousi venyy $3{,}0\,\text{cm}$, kun siihen vaikuttaa $4{,}0\,\text{N}$:n voima. 
 Venymä on suoraan verrannollinen voimaan. Voima on kolminkertainen. Siksi venymä on $3 \cdot 3{,}0\,\text{cm} = 9{,}0\,\text{cm}$.
 ```
 
-<svg data-fig="force-extension" viewBox="0 0 600 330" role="img" aria-label="Kuvaaja mittakaavassa: jousen venymä x senttimetreinä voiman F funktiona, kun F on 0–11 N. Kuvaajassa on kolme mittauspistettä: 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm. Pisteet ovat samalla suoralla, joka kulkee origon kautta. Katkoviivat näyttävät pisteiden arvot akseleilla." style="max-width:100%;font-size:24px">
+<svg data-fig="force-extension" viewBox="0 0 600 330" role="img" aria-label="Kuvaaja mittakaavassa: jousen venymä x senttimetreinä voiman F funktiona, kun F on 0–11 N. Kuvaajassa on kolme pistettä: 2,5 N ja 1,0 cm, 5,0 N ja 2,0 cm sekä 10 N ja 4,0 cm. Pisteet ovat samalla suoralla, joka kulkee origon kautta. Katkoviivat näyttävät pisteiden arvot akseleilla." style="max-width:100%;font-size:24px">
   <line x1="179.5" y1="290" x2="179.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="267.5" y1="290" x2="267.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="355" y1="290" x2="355" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -86,7 +86,7 @@ Kappaleen paino kertoo, kuinka voimakas Maan ja kappaleen välinen vuorovaikutus
 ```pysahdy
 Astronautin massa on Maassa $80\,\text{kg}$. Mikä on hänen massansa Kuussa? Mitä hänen painolleen tapahtuu?
 ---
-Massa on sama, $80\,\text{kg}$. Massa kertoo aineen määrän. Paino pienenee, koska Kuun vuorovaikutus on heikompi.
+Massa on sama, $80\,\text{kg}$. Massa kertoo aineen määrän. Paino pienenee, koska Kuun ja astronautin välinen vuorovaikutus on heikompi.
 ```
 
 <figure class="unit-photo"><img src="pics/fy3/iss-cupola.webp" alt="Astronautti leijuu avaruusaseman ikkunan edessä. Ikkunasta näkyy Maa."><figcaption>Astronautti Jessica Watkins leijuu avaruusasemalla vuonna 2022. Maa vetää häntä myös siellä. Asema ja astronautti putoavat yhdessä Maan ympäri.</figcaption></figure>

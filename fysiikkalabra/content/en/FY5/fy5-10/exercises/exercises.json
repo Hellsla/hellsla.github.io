@@ -290,7 +290,7 @@
     {
       "id": "fy5-10-L2-07",
       "level": 2,
-      "text": "The speed of sound is measured with two microphones that are on the same line as a loudspeaker. The loudspeaker makes a short click, and a meter shows the time that the click needs to travel the distance between the microphones.\n\nExample data is in the table. The distance $d$ is the distance between the microphones and $\\Delta t$ is the travel time of the sound between them.\n\nDetermine the speed of sound by calculating the slope of the line through the points $d = 0.50\\,\\text{m}$ and $d = 2.00\\,\\text{m}$. Justify why the slope is better than the quotient of a single row.",
+      "text": "The speed of sound is measured with two microphones that are on the same line as a loudspeaker. The loudspeaker makes a short click, and a meter shows the time that the click needs to travel the distance between the microphones.\n\nExample data is in the table. The distance $d$ is the distance between the microphones and $t$ is the travel time of the sound between them.\n\nDetermine the speed of sound by calculating the slope, in a $(t, d)$ coordinate system, of the line through the points $d = 0.50\\,\\text{m}$ and $d = 2.00\\,\\text{m}$. Justify why the slope is better than the quotient of a single row.",
       "kind": [
         "data",
         "experiment"
@@ -302,7 +302,7 @@
         "caption": "Distance between the microphones and travel time",
         "columns": [
           "$d\\,(\\text{m})$",
-          "$\\Delta t\\,(\\text{ms})$"
+          "$t\\,(\\text{ms})$"
         ],
         "rows": [
           [

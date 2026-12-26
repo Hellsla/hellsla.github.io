@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: dddee7e133db666d
+CONTENT-HASH: 4cd40d018dfaa612
 
 ## Blocking
-None.
 
 ## Polish
-None new.
+- content/fi/FY3/fy3-10/inquiry.json:71 — "Simulaation … Simulaatiossa" repeats. — "Lukemissa paine kaksinkertaistui. Simulaatiossa hiukkaset …"
 
 ## Checked
-- Delta review: the packet's diff and previous report, not the whole chapter again.
-- "yksikköineen" in the worked example (lesson.md:150): correct Finnish, meaning unchanged.
-- New hero picture (top captures, 390 and 1280 px): two equal-sized balloons, one risen, one on the floor; legible, matches its aria-label, does not answer the opening question.
-- Other captures were not reopened.
+- batch delta review: "simulation readings" wording, solution phrase and ideal-gas qualifier are clear and consistent; figures and simulation legible.

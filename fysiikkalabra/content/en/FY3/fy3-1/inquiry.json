@@ -60,7 +60,7 @@
         {
           "text": "The weight triples.",
           "correct": true,
-          "feedback": "The values of the model support this: $10\\,\\text{kg}$ weighs $98.1\\,\\text{N}$ on Earth and $30\\,\\text{kg}$ weighs $294\\,\\text{N}$, that is, three times as much. In the same place, weight is directly proportional to mass."
+          "feedback": "This is exactly what happens in the model: $10\\,\\text{kg}$ weighs $98.1\\,\\text{N}$ on Earth and $30\\,\\text{kg}$ weighs $294\\,\\text{N}$, that is, three times as much. In the same place, weight is directly proportional to mass."
         },
         {
           "text": "The weight increases, but by less than a factor of three, because the spring gets stiffer as it stretches.",
@@ -92,7 +92,7 @@
         {
           "text": "The mass stays $10\\,\\text{kg}$, and the weight increases by a factor of about 2.5.",
           "correct": true,
-          "feedback": "The values of the model support this: the mass is $10\\,\\text{kg}$ everywhere, but the weight is $98.1\\,\\text{N}$ on Earth and $248\\,\\text{N}$ on Jupiter. Weight is the strength of the interaction between the object and the celestial body, and that interaction is stronger on Jupiter."
+          "feedback": "This is exactly what happens in the model: the mass is $10\\,\\text{kg}$ everywhere, but the weight is $98.1\\,\\text{N}$ on Earth and $248\\,\\text{N}$ on Jupiter. Weight is the strength of the interaction between the object and the celestial body, and that interaction is stronger on Jupiter."
         },
         {
           "text": "Both the mass and the weight increase by a factor of about 2.5.",
@@ -104,7 +104,7 @@
         },
         {
           "text": "The mass stays the same, but the weight decreases, because Jupiter is a gas planet and the object has no surface to press against.",
-          "feedback": "In the values of the model the weight increases to $248\\,\\text{N}$. Weight does not come from pressing against a surface but from the interaction between the object and the celestial body; a force meter measures it regardless of what is under the meter."
+          "feedback": "In the values of the model the weight increases to $248\\,\\text{N}$. Weight does not come from pressing against a surface but from the interaction between the object and the celestial body; a force meter held still measures it regardless of what is under the meter."
         }
       ]
     },
@@ -136,7 +136,8 @@
       "measure": [
         {
           "key": "G",
-          "label": "G (N)"
+          "label": "G (N)",
+          "decimals": 1
         }
       ],
       "min": 2,
@@ -179,7 +180,8 @@
         },
         {
           "key": "G",
-          "label": "G (N)"
+          "label": "G (N)",
+          "decimals": 1
         }
       ],
       "min": 2,
@@ -362,7 +364,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Mass and weight in everyday language",
-      "prompt": "A shop scale shows a reading of $1.5\\,\\text{kg}$ for a bottle of water. Which of the following statements is correct in physics?",
+      "prompt": "A shop scale shows a reading of $1.5\\,\\text{kg}$ for a bottle of water. The mass of the bottle itself is ignored. Which of the following statements is correct in physics?",
       "choices": [
         {
           "text": "The weight of the water is $1.5\\,\\text{kg}$, because the kilogram is a unit of weight.",

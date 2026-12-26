@@ -392,13 +392,13 @@ $$m_\text{v} = \dfrac{0{,}300 \cdot 45{,}0}{35{,}0}\,\text{kg} = 0{,}386\,\text{
 **Periaate:** Jää on sulamispisteessä $0\,{}^\circ\text{C}$, joten sen lämpötila ei muutu ja sulattamiseen tarvittava lämpömäärä on $Q = sm$. Suuruusluokan arvioimiseen riittää, että massa ja ominaissulamislämpö ovat oikeaa kymmenpotenssia ja oikeassa yksikössä.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Jään massa on $m = 2{,}0\,\text{kg}$ (annettu) ja ominaissulamislämpö $s = 333\,\text{kJ/kg}$ (MAFY-taulukko, *Aineiden olomuodon muutokset: Nesteet*, vesi). Jää on valmiiksi sulamispisteessä, joten sitä ei tarvitse lämmittää.
+**Oletukset.** Jään massa on $m = 2{,}0\,\text{kg}$ (annettu) ja ominaissulamislämpö $s = 333\,\text{kJ/kg}$ (MAFY-taulukko, *Aineiden olomuodon muutokset: Nesteet*, vesi; luvun muissa laskuissa käytetään pyöristettyä taulukkoarvoa $334\,\text{kJ/kg}$, eikä ero vaikuta arvioon). Jää on valmiiksi sulamispisteessä, joten sitä ei tarvitse lämmittää.
 
 **Kaava symbolein.** $Q = sm$.
 
 **Arvio päässä.** $s \approx 300\,\text{kJ/kg}$ ja $m = 2\,\text{kg}$ antavat $Q \approx 600\,\text{kJ}$, eli $6 \cdot 10^{5}\,\text{J}$, siis noin $10^{6}\,\text{J}$.
 
-**Tarkempi lasku.** $Q = 333\,\text{kJ/kg} \cdot 2{,}0\,\text{kg}$. Tulos on $666\,\text{kJ}$ eli $6{,}7 \cdot 10^{5}\,\text{J}$. Kerroin $6{,}7$ on yli $3$, joten suuruusluokka on $10^{6}\,\text{J}$.
+**Tarkempi lasku.** $Q = 333\,\text{kJ/kg} \cdot 2{,}0\,\text{kg}$. Tulos on $666\,\text{kJ}$ eli $6{,}7 \cdot 10^{5}\,\text{J}$. Kerroin $6{,}7$ on yli rajan $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{6}\,\text{J}$.
 
 **Vastaus:** $10^{6}\,\text{J}$.
 

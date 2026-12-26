@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8daaf717b29aca1f
+CONTENT-HASH: e96915dd6946c1ab
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json:249 (L2-05 hint for 13,6054) — "kuivan puun massa": the value is for air-dry wood (20 %), and the table also has a 0 % row (C; the contrast with "kostean" is still clear) — "ilmakuivan puun massa".
+- exercises.json:249, L2-05 hint for 13,6054 — carried, outside this diff: "kuivan puun massa" is for air-dry wood — "ilmakuivan puun massa" (C).
 
 ## Checked
-- Delta judged: the mistake hints of 15 tasks, the L1-10 task text, the L3-05 tolerance and two solution lines.
-- Every wrong value recomputed from the task data with the mistake its hint describes; all agree.
-- L2-02: 23,89 is 43 : 1,8 (GJ unconverted), a heating value divided by an energy, as the hint says.
-- L2-04: 1,116 kg without the efficiency, 0,279 kg multiplied by it; L3-04: 2816 kg and 2394 kg the same way.
-- L3-03: 36 t/h · 10 MJ/kg = 100 MW released.
-- L1-10: 37,5 kg · 43,4 MJ/kg = 1,6·10^3 MJ; under the stated rule (factor over 3) only 10^3 MJ is correct.
-- L3-05: 3428,6 - 2491,3 = 937 kg → 940 kg; the 2 % tolerance accepts 937 and 940 and rejects 900. Without efficiencies 282 kg.
-- No wrong value is inside its answer's tolerance, and no two of one task overlap.
-- Hash the same at the start and at the end. The built page was not opened.
+- Delta judged: L1-08 solution and one hint typeset as a formula.
+- L1-08: 144 MJ : 3.6 MJ/kWh = 40.0 kWh; three figures as in 144 MJ, the factor is exact.
+- The mass (three kilograms in the text) is indeed not needed; 48 MJ/kg · 3.0 kg = 144 MJ agrees with the table.
+- Answer 40 with 2 % tolerance fits; the wrong value 518.4 is 144 · 3.6.
+- Hint 4335: energy multiplied by the heating value; E = Hm is the right relation.
+- Hash the same at the start and at the end.

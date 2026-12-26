@@ -61,7 +61,7 @@
 **Muunnokset:** $l = 20 \cdot 0{,}01\,\text{m} = 0{,}20\,\text{m}$; lopuksi $1\,\text{mT} = 10^{-3}\,\text{T}$.
 **Sijoitus:** $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{1000 \cdot 0{,}75\,\text{A}}{0{,}20\,\text{m}} = 4{,}712 \cdot 10^{-3}\,\text{T} = 4{,}712\,\text{mT}$
 **Vastaus:** $4{,}7\,\text{mT}$, kaksi merkitsevää numeroa kuten virta $0{,}75\,\text{A}$ ja pituus $20\,\text{cm}$.
-**Järkevyys:** Kierrostiheys on lisäyksen jälkeen $1000 : 0{,}20\,\text{m} = 5000$ kierrosta metrillä. Yksi ampeeri antaisi noin $6{,}3\,\text{mT}$, joten $0{,}75\,\text{A}$ antaa noin $4{,}7\,\text{mT}$. Alussa kenttä oli $1{,}9\,\text{mT}$, ja kierrosten määrä kasvoi $2{,}5$-kertaiseksi, joten kenttäkin on $2{,}5 \cdot 1{,}9\,\text{mT} \approx 4{,}7\,\text{mT}$.
+**Järkevyys:** Kierrostiheys on lisäyksen jälkeen $1000 : 0{,}20\,\text{m} = 5000$ kierrosta metrillä. Yksi ampeeri antaisi noin $6{,}3\,\text{mT}$, joten $0{,}75\,\text{A}$ antaa noin $4{,}7\,\text{mT}$. Alussa kenttä oli $1{,}88\,\text{mT}$, ja kierrosten määrä kasvoi $2{,}5$-kertaiseksi, joten kenttäkin on $2{,}5 \cdot 1{,}88\,\text{mT} \approx 4{,}7\,\text{mT}$.
 
 ## fy7-3-L1-08
 **Annettu:** virta $I = 2{,}0\,\text{A}$ molemmissa; käämissä $N = 250$ ja $l = 10\,\text{cm}$; johtimen etäisyys $r = 2{,}0\,\text{cm}$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
@@ -74,8 +74,8 @@
 **Järkevyys:** Käämin kenttä $6{,}3\,\text{mT}$ on noin $130$-kertainen Maan kenttään $50\,\mu\text{T}$ verrattuna, ja johtimen kenttä $20\,\mu\text{T}$ on noin $40\,\%$ Maan kentästä. Käämi keskittää virran moneen kierrokseen, joten sen kenttä on paljon voimakkaampi kuin yhden johtimen kenttä samalla virralla.
 
 ## fy7-3-L1-09
-**Kysytty:** magneettivuon tiheyden $B$ suuruusluokka käämin sisällä teslaa.
-**Periaate:** Pitkän käämin sisällä kenttä on lähes homogeeninen, ja sen suuruus on $B = \mu_0 \tfrac{N I}{l}$. Suuruusluokkaa arvioidessa riittää, että kerroin ja kymmenpotenssi ovat oikein: kerroin alle noin $3$ jää samaan kymmenpotenssiin, yli noin $3$ siirtää seuraavaan.
+**Kysytty:** magneettivuon tiheyden $B$ suuruusluokka käämin sisällä tesloina.
+**Periaate:** Pitkän käämin sisällä kenttä on lähes homogeeninen, ja sen suuruus on $B = \mu_0 \tfrac{N I}{l}$. Suuruusluokkaa arvioidessa riittää, että kerroin ja kymmenpotenssi ovat oikein: kerroin alle noin $3$ jää samaan kymmenpotenssiin, yli noin $3$ siirtää seuraavaan. Sama raja on luvussa *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkalla laskulla.
 
 **Oletukset.** Kierrosluku $N = 500$, pituus $l = 0{,}25\,\text{m}$ ja virta $I = 2{,}0\,\text{A}$ ovat annettuja; $\mu_0 = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$ on oppitunnin arvo. Käämi on pitkä paksuuteensa verrattuna, joten kaava pätee käämin sisällä.
@@ -214,7 +214,9 @@ Kun virta on suuri, johtimen kenttä on paljon suurempi kuin $B_\text{h}$, ja ko
 **Periaate:** Yhden kierroksen langan pituus on $\pi d$, ja tiiviissä kerroksessa jokainen kierros vie pituutta eristeellisen langan paksuuden $d_\text{e}$ verran. Virran rajoittaa langan resistanssi $R = \rho L : A$ ja $I = U : R$ (FY6). Käämi oletetaan pitkäksi, joten kenttä on $B = \mu_0 \tfrac{N I}{l}$.
 **Kaava:** $$\begin{aligned} N &= \dfrac{L}{\pi d} \\ l &= N d_\text{e} \\ A &= \pi \left(\dfrac{d_\text{m}}{2}\right)^2 \\ R &= \dfrac{\rho L}{A} \\ I &= \dfrac{U}{R} \\ B &= \mu_0 \dfrac{N I}{l} \end{aligned}$$
 **Muunnokset:** $d = 0{,}030\,\text{m}$, $d_\text{e} = 0{,}55 \cdot 10^{-3}\,\text{m}$ ja metallin halkaisija $d_\text{m} = 0{,}50 \cdot 10^{-3}\,\text{m}$; lopuksi $1\,\text{mT} = 10^{-3}\,\text{T}$.
-**Sijoitus:** a) $N = \dfrac{30\,\text{m}}{\pi \cdot 0{,}030\,\text{m}} = 318$ ja $l = 318{,}3 \cdot 0{,}55 \cdot 10^{-3}\,\text{m} = 0{,}175\,\text{m}$. Pituus on noin $5{,}8$-kertainen halkaisijaan nähden, joten käämi on riittävän pitkä. b) $A = \pi \cdot (0{,}25 \cdot 10^{-3}\,\text{m})^2 = 1{,}96 \cdot 10^{-7}\,\text{m}^2$, $R = \dfrac{1{,}7 \cdot 10^{-8}\,\Omega\,\text{m} \cdot 30\,\text{m}}{1{,}96 \cdot 10^{-7}\,\text{m}^2} = 2{,}60\,\Omega$ ja $I = \dfrac{6{,}0\,\text{V}}{2{,}60\,\Omega} = 2{,}31\,\text{A}$. c) $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{318{,}3 \cdot 2{,}31\,\text{A}}{0{,}175\,\text{m}} = 5{,}28 \cdot 10^{-3}\,\text{T} = 5{,}28\,\text{mT}$
+**Sijoitus:** a) $N = \dfrac{30\,\text{m}}{\pi \cdot 0{,}030\,\text{m}} = 318$ ja $l = 318{,}3 \cdot 0{,}55 \cdot 10^{-3}\,\text{m} = 0{,}175\,\text{m}$. Pituus on noin $5{,}8$-kertainen halkaisijaan nähden, joten käämi on riittävän pitkä.
+
+b) $A = \pi \cdot (0{,}25 \cdot 10^{-3}\,\text{m})^2 = 1{,}96 \cdot 10^{-7}\,\text{m}^2$, $R = \dfrac{1{,}7 \cdot 10^{-8}\,\Omega\,\text{m} \cdot 30\,\text{m}}{1{,}96 \cdot 10^{-7}\,\text{m}^2} = 2{,}60\,\Omega$ ja $I = \dfrac{6{,}0\,\text{V}}{2{,}60\,\Omega} = 2{,}31\,\text{A}$. c) $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{318{,}3 \cdot 2{,}31\,\text{A}}{0{,}175\,\text{m}} = 5{,}28 \cdot 10^{-3}\,\text{T} = 5{,}28\,\text{mT}$
 **Vastaus:** $5{,}3\,\text{mT}$, kaksi merkitsevää numeroa kuten jännite $6{,}0\,\text{V}$ ja halkaisija $3{,}0\,\text{cm}$.
 **Järkevyys:** Tiiviissä yhden kerroksen käämissä $N : l = 1 : d_\text{e}$, joten $$\begin{aligned} B &= \mu_0 I : d_\text{e} \\ &= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot 2{,}31\,\text{A} \\ &: 0{,}55 \cdot 10^{-3}\,\text{m} \\ &= 5{,}28\,\text{mT} \end{aligned}$$, sama tulos. Kenttä on noin $100$-kertainen Maan kenttään verrattuna. Teho on $U I = 6{,}0\,\text{V} \cdot 2{,}31\,\text{A} = 13{,}9\,\text{W}$, joten ohut lanka lämpenee ja sähkömagneettia voi käyttää vain lyhyitä aikoja.
 **Perustelu kohtaan d):** Kun lanka on kaksi kertaa pidempi, resistanssi $R = \rho L : A$ kaksinkertaistuu ja virta $I = U : R$ puolittuu arvoon $1{,}16\,\text{A}$. Kierroksia on kaksi kertaa enemmän, mutta ne ovat yhdessä kerroksessa, joten käämin pituus $l$ kaksinkertaistuu ja kierrostiheys $N : l$ pysyy samana.

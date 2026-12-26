@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5de1c320296dbf2b
+CONTENT-HASH: 18eae900b2cd486b
 
 ## Blocking
-
+(none)
 
 ## Polish
-
+- [Minor] lesson.md, graph paragraph — "at 0 °C" and "at 20 °C" are plain text (untouched wording) — write $0\,{}^\circ\text{C}$ and $20\,{}^\circ\text{C}$ at the next edit.
 
 ## Checked
-- Delta (principle lines): example-390-1 (rewritten principle renders, nothing clipped), open-tarkista-1280-2.
-- Changed inquiry solutions: judged from the diff.
+- batch delta review: own 390 px captures of the opened Käyttöohje/How to use, calculation box, Hint 1 and the edited Teoria paragraph; packet capture sim-390. Changed sentences are clear English, KaTeX renders, nothing clipped, no overflow at 390 px.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

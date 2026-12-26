@@ -16,7 +16,7 @@
   },
   "site": {
     "name": "Ruukkilabra",
-    "home_aria": "Ruukkilabra, etusivu",
+    "home_aria": "Ruukkilabra Lukion fysiikka, etusivu",
     "subtitle": "Lukion fysiikka",
     "logo": "ruukkilabra-logo-fi.svg",
     "main_menu": "Päävalikko",
@@ -210,6 +210,7 @@
       "Sijoitus",
       "Järkevyys",
       "Kuvaajan lukeminen",
+      "Taulukon lukeminen",
       "Yksikkömuunnokset",
       "Tulos",
       "Kaava ratkaistuna"
@@ -474,6 +475,10 @@
     "zoom_dialog": "Suurennettu kuva",
     "sim_expand_aria": "Suurenna simulaatio",
     "sim_shrink_aria": "Pienennä simulaatio takaisin sivulle",
+    "sim_demo": "Demotila",
+    "sim_demo_show": "Näytä lukemat",
+    "sim_demo_hide": "Piilota lukemat",
+    "sim_demo_keys": "Välilyönti: käynnistä tai tauko · R: alkutila · H: lukemat · Esc: sulje",
     "sim_panel_graph": "Näytä kuvaaja",
     "sim_panel_picture": "Näytä kuva",
     "ra_listen": "Kuuntele",
@@ -505,6 +510,7 @@
     "exp_copy_text": "Mittaustaulukko tekstinä",
     "export_tag": "simuloitu",
     "export_tag_noise": "simuloitu-hajonta",
+    "csv_note": "Aineisto on simulaation tuottama (Ruukkilabra, {{page}}, koe {{n}}). Se ei ole mittausaineistoa.",
     "ra_resume": "Jatka",
     "ra_stop": "Lopeta kuuntelu",
     "ra_prev": "Edellinen lause",
@@ -797,6 +803,7 @@
       "voyager_2": "Voyager 2",
       "malli": "malli",
       "etaisyys_n": "Etäisyys $d = 10^{ {{n}} }\\,\\text{km}$",
+      "etaisyys_alle": "Etäisyys $d < 10^{6}\\,\\text{km}$",
       "selite": "Yksi kuvapiste on Kuun halkaisija, $3474\\,\\text{km}$. Alapalkki: etäisyys Auringosta, logaritminen asteikko.",
       "nakyma": "<strong>Näkymän keskikohta:</strong> $d = {{km}}\\,\\text{km} = {{au}}\\,\\text{AU}$, valo kulkee Auringosta tähän kohtaan ajassa $t = {{t}}$",
       "matka": "<br><strong>Valon matka:</strong> $s = {{s}}\\,\\text{km}$, kulunut aika $t = {{t}}$, animaation tahti ${{x}}$-kertainen",
@@ -1175,7 +1182,7 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "huomautus": "Pylvään korkeus on energia jouleina: sininen potentiaali-, oranssi liike- ja punainen lämpöenergia.",
+      "huomautus": "Pylvään korkeus on energia jouleina: vihreä potentiaali-, oranssi liike- ja punainen lämpöenergia.",
       "rivi_1": "<strong>$t = {{t}}\\,\\text{s}$</strong>, korkeus $h = {{h}}\\,\\text{m}$, nopeus $v = {{v}}\\,\\text{m/s}$<br>",
       "rivi_2": "$E_\\text{p} = {{ep}}\\,\\text{J}$, $E_\\text{k} = {{ek}}\\,\\text{J}$, $E_\\text{lämpö} = {{el}}\\,\\text{J}$<br>",
       "rivi_3": "Yhteensä <strong>$E_\\text{p} + E_\\text{k} + E_\\text{lämpö} = {{e}}\\,\\text{J}$</strong>",
@@ -1447,7 +1454,7 @@
       "selite": "Punaiset nuolet ovat laatikkoon vaikuttavia voimia, sininen nuoli on nopeus.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
-      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, irrotuksesta: $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-14": {
       "kaynnista": "Käynnistä",
@@ -1500,7 +1507,7 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Punaiset nuolet ovat voimia ja sininen nopeus; voimat ovat samassa mittakaavassa.",
+      "selite": "Punaiset nuolet ovat voimia ja sininen nopeus.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
       "tl_lepaa": "$\\text{levossa}$",
@@ -1509,7 +1516,7 @@
       "tl_kelluu": "$\\text{kelluu}$",
       "tl_pohjalla": "$\\text{pohjalla}$",
       "tl_pito": "$\\text{tangon varassa}$",
-      "lukemat": "$\\rho_\\text{kappale} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{neste} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{noste} = {{Fn}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positiivinen suunta ylös)<br>$V_\\text{syrj} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{p} = {{Fp}}\\,\\text{N}$, {{st}}"
+      "lukemat": "$\\rho_\\text{kappale} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{neste} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{noste} = {{Fn}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positiivinen suunta ylös)<br>$V_\\text{syrj} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{p} = {{Fp}}\\,\\text{N}$, {{st}}"
     },
     "fy4-13": {
       "kaynnista": "Käynnistä",
@@ -1589,7 +1596,7 @@
       "normaali": "normaali",
       "nopea": "nopea",
       "komponentit": "Näytä painon komponentit",
-      "selite": "Punaiset nuolet ovat voimia ja katkoviivat komponentteja; kuvaajan rengas: laatikko liukuu. Nuolten mittakaava riippuu massasta.",
+      "selite": "Punaiset nuolet ovat voimia, sininen nopeus, katkoviivat komponentteja; rengas: liukuu. Voimien mittakaava riippuu massasta.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
       "lukemat": "$G = {{G}}\\,\\text{N}$, $G_x = {{Gx}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$F_\\mu = {{F}}\\,\\text{N}$, $\\mu_0 N = {{Fm}}\\,\\text{N}$<br>{{tila}}, <strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$",
@@ -1742,6 +1749,7 @@
       "takaa": "$\\text{Voimakuvio takaa}$",
       "tarve": "$\\text{Tarvittava kitka}$",
       "lukemat": "$a_\\text{n} = {{an}}\\,\\text{m/s}^2$<br>tarvittava kitka ${{Ft}}\\,\\text{kN}$, lähtökitka ${{Fm}}\\,\\text{kN}$<br>tien kitka $F_\\mu = {{F}}\\,\\text{kN}$, {{tila}}",
+      "lukemat_eipida": "radalla tarvittava kiihtyvyys $\\tfrac{v^2}{r} = {{an}}\\,\\text{m/s}^2$<br>tarvittava kitka ${{Ft}}\\,\\text{kN}$, lähtökitka ${{Fm}}\\,\\text{kN}$<br>tien kitka $F_\\mu = {{F}}\\,\\text{kN}$, {{tila}}",
       "pitaa": "pito riittää",
       "eipida": "pito ei riitä",
       "liukuu": "auto liukuu"
@@ -1805,6 +1813,7 @@
       "t_heiluri": "$\\text{Heiluri}$"
     },
     "fy5-7": {
+      "alusta": "Alusta",
       "kaynnista": "Käynnistä",
       "pysayta": "Tauko",
       "aineisto": "Aineisto",
@@ -1859,6 +1868,7 @@
       "lbl_line_l": "$L = {{L}}\\,\\text{cm}$"
     },
     "fy5-11": {
+      "alusta": "Alusta",
       "kaynnista": "Käynnistä",
       "pysayta": "Tauko",
       "tilanne": "Tilanne",
@@ -1913,6 +1923,8 @@
       "lbl_p": "$\\text{kohta } P$"
     },
     "fy5-13": {
+      "tauko": "Tauko",
+      "kaynnista": "Käynnistä",
       "tilanne": "Tilanne",
       "kieli": "kieli, päät kiinni",
       "avoin": "putki, päät auki",
@@ -1930,6 +1942,8 @@
       "lbl_kupu": "$\\text{K}$"
     },
     "fy5-14": {
+      "tauko": "Tauko",
+      "kaynnista": "Käynnistä",
       "tilanne": "Tilanne",
       "lahde": "lähde liikkuu",
       "kuulija": "kuulijat liikkuvat",
@@ -1952,6 +1966,8 @@
       "lbl_rowB": "$f_\\text{B}$"
     },
     "fy5-15": {
+      "tauko": "Tauko",
+      "kaynnista": "Käynnistä",
       "teho": "Yhden kaiuttimen ääniteho $P = {{P}}\\,\\text{mW}$",
       "kaiuttimia": "Kaiuttimia",
       "n1": "1 kaiutin",
@@ -2133,7 +2149,7 @@
       "ulat": "Laturin jännite $U_\\text{lat} = {{U}}\\,\\text{V}$",
       "resistanssi": "Laturin ja johtojen resistanssi $R = {{R}}\\,\\Omega$",
       "alku": "Varaustaso alussa ${{s}}\\,\\%$",
-      "lukemat": "Virta $I = {{I}}\\,\\text{A}$, lähdejännite $E = {{E}}\\,\\text{V}$, napajännite $U = {{U}}\\,\\text{V}$<br>Varaustaso ${{soc}}\\,\\%$, akun läpi kulkenut varaus ${{dQ}}\\,\\text{Ah}$<br>Laturista $W_\\text{lat} = {{Wlat}}\\,\\text{Wh}$, akkuun $W_\\text{akku} = {{Wkem}}\\,\\text{Wh}$, sisäenergiaksi ${{Whav}}\\,\\text{Wh}$<br><strong>Hyötysuhde $\\eta = {{eta}}\\,\\%$</strong>",
+      "lukemat": "Virta $I = {{I}}\\,\\text{A}$, lähdejännite $E = {{E}}\\,\\text{V}$, napajännite $U = {{U}}\\,\\text{V}$<br>Varaustaso ${{soc}}\\,\\%$, akun läpi kulkenut varaus ${{dQ}}\\,\\text{Ah}$<br>Laturista $W_\\text{lat} = {{Wlat}}\\,\\text{Wh}$, akkuun $W_\\text{akku} = {{Wkem}}\\,\\text{Wh}$, sisäenergiaksi ${{Whav}}\\,\\text{Wh}$<br><strong>Hyötysuhde $\\eta = {{eta}}$</strong>",
       "latautuu": "$\\text{latautuu}$",
       "purkautuu": "$\\text{purkautuu}$",
       "taynna": "$\\text{täynnä}$",
@@ -2571,7 +2587,7 @@
       "pituus": "Johdon pituus $l = {{l}}\\,\\text{km}$",
       "selite": "Vihreä palkki on perille tuleva teho, oranssi johdossa sisäenergiaksi muuttuva teho.",
       "lukemat": "<strong>Häviö $P_\\text{h} = {{Ph}}\\,\\text{MW}$ eli ${{o}}\\,\\%$ tehosta</strong><br>$I = {{I}}\\,\\text{A}$, $R = {{R}}\\,\\Omega$, $P_\\text{perille} = {{Pp}}\\,\\text{MW}$<br>Nostomuuntaja $N_2 : N_1 = {{n}}$",
-      "lukemat_mahdoton": "<strong>Siirto ei onnistu: häviö olisi suurempi kuin lähetetty teho.</strong><br>$I = {{I}}\\,\\text{A}$, $R = {{R}}\\,\\Omega$<br>Nostomuuntaja $N_2 : N_1 = {{n}}$",
+      "lukemat_mahdoton": "<strong>Siirto ei onnistu: häviö olisi vähintään yhtä suuri kuin lähetetty teho.</strong><br>$I = {{I}}\\,\\text{A}$, $R = {{R}}\\,\\Omega$<br>Nostomuuntaja $N_2 : N_1 = {{n}}$",
       "palkki_perille": "$P_\\text{perille}$"
     },
     "fy7-5": {
@@ -2648,7 +2664,8 @@
       "vesi": "vesi (ontto prisma)",
       "kuva_alt": "Pimennetty huone, jossa kapea valkoisen valon kimppu osuu lasiprismaan, hajoaa väreiksi ja osuu oikealla olevaan valkoiseen varjostimeen.",
       "lukemat": "<strong>Poikkeamakulmat: punainen $\\delta_\\text{p} = {{dp}}^\\circ$, violetti $\\delta_\\text{v} = {{dv}}^\\circ$</strong><br>Ero $\\Delta\\delta = {{dd}}^\\circ$<br>Taitekertoimet $n_\\text{p} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)",
-      "lukemat_tir": "<strong>Osa väreistä ei pääse ulos prisman toisesta pinnasta, vaan heijastuu takaisin lasiin.</strong><br>Ulos pääsee {{k}} väriä seitsemästä.<br>Taitekertoimet $n_\\text{p} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)"
+      "lukemat_tir": "<strong>Osa väreistä ei pääse ulos prisman toisesta pinnasta, vaan heijastuu takaisin prismaan.</strong><br>Seitsemästä väristä ulos pääsee {{k}}.<br>Taitekertoimet $n_\\text{p} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)",
+      "lukemat_tir0": "<strong>Mikään väri ei pääse ulos prisman toisesta pinnasta, vaan valo heijastuu takaisin prismaan.</strong><br>Taitekertoimet $n_\\text{p} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)"
     },
     "fy7-15": {
       "maara": "Polarisaattoreita",
@@ -2672,6 +2689,7 @@
       "aallonpituus": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "selite": "Kalvon paksuus on suurennettu. Laatikossa on heijastuneen valkoisen valon väri.",
       "lukemat": "<strong>{{tila}}</strong><br>Matkaero $2nd = {{s}}\\,\\text{nm}$ eli $2nd : \\lambda = {{q}}$<br>Aallon kääntäviä heijastuksia: ${{m}}$<br>Heijastuva osuus $R = {{R}}\\,\\%$, kun $\\lambda = {{l}}\\,\\text{nm}$",
+      "lukemat_paljas": "<strong>{{tila}}</strong><br>Aallon kääntäviä heijastuksia: ${{m}}$<br>Heijastuva osuus $R = {{R}}\\,\\%$, kun $\\lambda = {{l}}\\,\\text{nm}$",
       "tila_vahvistava": "Aallot 1 ja 2 samassa vaiheessa: vahvistava interferenssi",
       "tila_heikentava": "Aallot 1 ja 2 vastakkaisessa vaiheessa: heikentävä interferenssi",
       "tila_osittain": "Aallot 1 ja 2 osittain eri vaiheessa",
@@ -2707,7 +2725,8 @@
       "r_d": "Hilavakio $d = {{d}}\\,\\mu\\text{m}$",
       "r_1": "Kertaluku $k = 1$: $\\theta_1 = {{t}}^\\circ$, $x_1 = {{x}}\\,\\text{cm}$",
       "r_2": "Kertaluku $k = 2$: $\\theta_2 = {{t}}^\\circ$, $x_2 = {{x}}\\,\\text{cm}$",
-      "r_2_none": "Kertaluku $k = 2$: maksimia ei synny, koska $2\\lambda > d$",
+      "r_2_none": "Kertaluku $k = 2$: maksimia ei synny, koska $2\\lambda \\ge d$",
+      "r_min1": "Ensimmäinen tumma kohta: $x = {{x}}\\,\\text{cm}$",
       "r_off": " (ohi varjostimen)",
       "r_count": "Maksimeja syntyy ${{c}}$ (suurin kertaluku ${{km}}$), varjostimelle osuu ${{s}}$",
       "hila": "hila",
@@ -2889,6 +2908,7 @@
       "Mallivastaus": "Mallivastaus",
       "Kuvaaja": "Kuvaaja",
       "Kuvaajan lukeminen": "Kuvaajan lukeminen",
+      "Taulukon lukeminen": "Taulukon lukeminen",
       "Perustelu": "Perustelu"
     },
     "tasks_n": {
@@ -2993,29 +3013,34 @@
     "notice_draft": "Tämä ohje on luonnos, jota ei ole vielä tarkistettu."
   },
   "fbd": {
-    "lead": "Voimakuvio, nuolet mittakaavassa:",
-    "lead_two": "Voimakuviot kummastakin kappaleesta, nuolet mittakaavassa.",
+    "lead": "Voimakuvio.",
+    "lead_two": "Voimakuviot kummastakin kappaleesta.",
     "body_n": "Kappale {{n}}:",
-    "slope": "kappale on {{deg}} asteen kaltevalla pinnalla;",
-    "kind_gravity": "paino {{sym}} keskipisteestä {{dir}};",
-    "kind_normal": "tukivoima {{sym}} kosketuspinnasta {{dir}};",
-    "kind_friction": "kitka {{sym}} pinnan suuntaisesti {{dir}};",
-    "kind_tension": "jännitysvoima {{sym}} köyden suuntaan {{dir}};",
-    "kind_applied": "voima {{sym}} {{dir}};",
-    "kind_other": "voima {{sym}} {{dir}};",
-    "kind_drag": "ilmanvastus {{sym}} {{dir}};",
-    "kind_buoyancy": "noste {{sym}} {{dir}};",
-    "kind_spring": "jousivoima {{sym}} {{dir}};",
-    "accel": "kiihtyvyys {{dir}}.",
+    "slope": "kappale on {{deg}} asteen kaltevalla pinnalla",
+    "kind_gravity": "paino {{sym}} keskipisteestä {{dir}}",
+    "kind_normal": "tukivoima {{sym}} kosketuspinnasta {{dir}}",
+    "kind_friction": "kitka {{sym}} pinnan suuntaisesti {{dir}}",
+    "kind_tension": "jännitysvoima {{sym}} {{dir}}",
+    "kind_applied": "voima {{sym}} {{dir}}",
+    "kind_other": "voima {{sym}} {{dir}}",
+    "kind_drag": "vastusvoima {{sym}} {{dir}}",
+    "kind_buoyancy": "noste {{sym}} {{dir}}",
+    "kind_spring": "jousivoima {{sym}} {{dir}}",
+    "accel": "kiihtyvyys {{dir}}",
     "dir_right": "oikealle",
     "dir_up": "ylös",
     "dir_left": "vasemmalle",
     "dir_down": "alas",
-    "dir_deg": "{{deg}} asteen kulmassa vaakasuuntaan nähden",
-    "approx": "pienet voimat on piirretty pitemmiksi kuin mittakaava antaisi;",
-    "split": "vaakasuorat voimat on piirretty eri mittakaavassa kuin pystysuorat;",
+    "approx": "Pienet voimat on piirretty pitemmiksi kuin mittakaava antaisi.",
+    "split": "Vaakasuorat voimat on piirretty eri mittakaavassa kuin pystysuorat.",
     "split_note": "vaaka- ja pystyvoimat eri mittakaavassa",
-    "velocity": "nopeus {{dir}};"
+    "velocity": "nopeus {{dir}}",
+    "dir_up_right": "oikealle yläviistoon, {{deg}} astetta vaakatasosta",
+    "dir_up_left": "vasemmalle yläviistoon, {{deg}} astetta vaakatasosta",
+    "dir_down_left": "vasemmalle alaviistoon, {{deg}} astetta vaakatasosta",
+    "dir_down_right": "oikealle alaviistoon, {{deg}} astetta vaakatasosta",
+    "axes": "x- ja y-akselit piirretty, x-akseli {{dir}}",
+    "components": "voima {{sym}} on jaettu akselien suuntaisiin komponentteihin (katkoviivat)"
   },
   "units": {
     "stage_label": "Oppitunnin vaiheet",
@@ -3678,7 +3703,12 @@
     "title": "Simulaatiot",
     "lead": "Luvut, joissa on simulaatio, opintojaksoittain. Linkki avaa luvun Tutki-vaiheen, jossa simulaatio on.",
     "link": "Simulaatiot: luvut, joissa on simulaatio",
-    "kuva_alt": "Simulaatio: {{title}}"
+    "kuva_alt": "Simulaatio: {{title}}",
+    "filter_label": "Suodata simulaatioita",
+    "filter_search": "Hae aiheella tai käsitteellä",
+    "filter_module": "Moduuli",
+    "filter_none": "Yksikään simulaatio ei vastaa valintoja. Muuta valintoja tai näytä kaikki.",
+    "filter_count": "Näytetään {shown}/{total} simulaatiota."
   },
   "booklets": {
     "lead": "Tulostettavat A5-vihkot: kunkin opintojakson teoria ja esimerkit osiin jaettuina, jotta tulostin voi taittaa ja nitoa ne. Tehtävät, simulaatiot ja malliratkaisut ovat verkossa: jokaisen luvun alussa on QR-koodi lukuun.",

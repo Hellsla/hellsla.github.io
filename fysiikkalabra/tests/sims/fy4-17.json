@@ -236,5 +236,12 @@
     "expected": 1,
     "tol": 0,
     "note": "changing a control resets the run and clears the settled values"
+  },
+  {
+    "setup": "(() => { const a=window.simAdapter.params; a.aine.input.value='650'; a.neste.input.value='13530'; a.V.input.value='1'; a.syvyys.input.value='30'; a.tila.input.value='vapaa'; for (const k of ['aine','neste','V','syvyys','tila']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ const S=window.simState; if (S.t>0.13 && S.Vs===0) { document.querySelector('#sim-root button').click(); res(); } else if (S.done) res(); else requestAnimationFrame(f); }; f(); }) })()",
+    "expr": "(() => { const S=window.simState; return S.Vs===0 && S.Fv===0 && Math.abs(S.sumF + S.G) < 1e-9 ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "P0: a cube that has jumped out of mercury gets no liquid resistance; the net force is -G"
   }
 ]

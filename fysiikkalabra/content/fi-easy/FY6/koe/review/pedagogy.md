@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6ea1543f28f0644e
+CONTENT-HASH: 83e699ec44005c4a
 
 ## Blocking
 None.
 
 ## Polish
-- k5-a: "calculation" and "units_precision" details are identical ("Q ≈ 2,1 C ja W ≈ 4,8 J"): calculation could be "Q = 0,47 F · 4,5 V ja W = ½ · 0,47 F · (4,5 V)²".
-- Intro asks for a reasonableness check that no rubric row awards.
-- k6-e: "hylkivät toisiaan pallojen kauimmaisille puolille" is awkward: "Samanmerkkiset varaukset hylkivät toisiaan, joten ne siirtyvät pallojen kauimmaisille puolille."
+- k1-j: "tässä mallissa" is unclear for an S2 reader (no model has been named), and the added formula names the method.
+- k5-a: "calculation" and "units_precision" details are identical.
+- k6-e: "hylkivät toisiaan pallojen kauimmaisille puolille" is awkward.
 - k2-d prompt partly gives the method the rubric scores.
-- "pienimmän neliösumman menetelmällä" appears in the k6-c criterion without a plain explanation there.
+- k7-e: "sisäenergiaksi muuttuvat tehot"; follow the wording of c).
+- "pienimmän neliösumman menetelmällä" (k6-c) has no plain explanation.
 
 ## Checked
-Read in selkeä suomi every task, rubric, solution, instruction and figures.json. Exam brief identical to the Finnish one; answers.py code not read. No captures for this language. Same demand and points as the Finnish exam, difficult words mostly explained, instructions clear, solutions complete.
+Previous PASS matched commit 1eda8571c5 exactly (hash recomputed there); judged the full diff since, the only change to the hashed texts in this folder, plus the task parts it touches. Unchanged tasks, figures and coverage carry the earlier full reading. No new captures. Removal of the unrewarded reasonableness instruction matches the rubrics; 14 mA and two-figure powers are accepted consistently; k7-d now uses the student's own value from a) instead of disclosing it; energy-conversion wording is correct and clear.

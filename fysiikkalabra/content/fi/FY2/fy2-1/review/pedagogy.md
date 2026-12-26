@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 98f97eb591e4af0f
+CONTENT-HASH: 8b22b7f5f09f77b4
 
 ## Blocking
 
 ## Polish
-- `inquiry.json`, oikea vaihtoehto: "ja päinvastoin" tekee lauseesta raskaan; "Kun toinen pienenee, toinen kasvaa yhtä paljon" olisi selvempi.
+- content/fi/FY2/fy2-1/inquiry.json:398 — "Loppu energia muuttuu lämpöenergiaksi." reads as "final energy" (carried). — "Muu energia muuttuu lämpöenergiaksi."
+- itsearvio/fi.json:11 — "tuntemattoman energian energian säilymislain avulla" stumbles (carried). — "Osaan laskea energian säilymislain avulla tuntemattoman energian."
 
 ## Checked
-batch delta review: choice wording and worked-example check ("jossa kitka on pieni") are clear and consistent.
+- Delta only: the conclusion prompt now asks whether the numbers are model values or measurements.
+- Criterion 4 and the model answer already answer it, so the prompt now matches both.
+- Nothing is disclosed before commitment; no extra workload of note.
+- exp-2 is now `core`: the earlier finding is resolved.

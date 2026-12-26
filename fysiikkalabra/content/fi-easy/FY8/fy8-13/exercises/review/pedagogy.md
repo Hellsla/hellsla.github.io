@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 957fa2f6b84b8385
-SCOPE: delta added-exercise from c6a48e393b5fb533 base 267855b7335a
+CONTENT-HASH: 35d0b4aaf6e32675
 
 ## Blocking
-- none
 
 ## Polish
-- exercises.json fy8-13-L1-09 — fy8-13-L1-01 already computes dose from energy and mass; this is the inverse (E = Dm), so it adds the reverse direction and the estimate. Fine; a note that 6 Gy is the whole-body dose (without treatment) would make "kuolettava" more exact.
+- solutions.md, the order-of-magnitude task: "Kerroin 4,2 on yli noin $3$, joten suuruusluokka on $10^{3}\,\text{J}$. Raja on $\sqrt{10} \approx 3{,}2$" is roundabout (the same in the option feedback in exercises.json). Fix: "Kerroin $4{,}2$ on suurempi kuin $\sqrt{10} \approx 3{,}2$, joten suuruusluokka on $10^{3}\,\text{J}$."
+- exercises.json fy8-13-L3-01, mistake 10: "Kysytään annosta, ei annosnopeutta. Kysytään myös tapojen eroa. Kauanko työ kestää?" Fix: "Onko lukusi annosnopeuksien ero? Annos saadaan, kun annosnopeus kerrotaan työajalla. Laske sitten tapojen annosten erotus."
 
 ## Checked
-- Level 1: one formula, Gy = J/kg, mass in kg; authentic and meaningful (how little energy a lethal dose is).
-- Distractors are real slips (division, number read as joules, grams); 0,086, 6, 4,2e5 recomputed correctly.
-- Solution: principle, symbols, head estimate, exact calculation, range 60...80 kg, water-heating comparison (0,0014 K) that explains why ionisation, not heat, does the harm.
-- Finnish and units correct; question last.
+- Delta: the new mistake values were recomputed against their tasks; each matches a real slip.
+- Feedback points to the missed idea without giving the answer.
+- Changed solution sentences (inverse square, effective dose, order of magnitude) are clear and consistent with the lesson.
+- Approved figure description reads in plain Finnish and gives no extra answer.

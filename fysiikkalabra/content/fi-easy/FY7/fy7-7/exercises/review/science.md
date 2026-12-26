@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4f74e970734eccf7
+CONTENT-HASH: 847d484dbe9c377c
 
 ## Blocking
 None.
@@ -8,7 +8,9 @@ None.
 None.
 
 ## Checked
-- L2-06 recomputed: prediction 8.2 V, |8.0 − 8.2| : 8.2 = 2.439 %. With tolerance 0.02 the accepted range is 2.39–2.49 %: 2.4 is accepted, 2.5 (deviation divided by the measured value) is not. The task asks for the deviation from the prediction, so this is right.
-- L3-01, mistake 17.32: "käämin taso on kohtisuorassa kenttää vastaan" is now exact; the flux is greatest and the voltage zero at t = 0. The earlier polish item is fixed.
-- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
-- Delta review of the diff and the solutions it touches. Hash 4f74e970734eccf7 at the start and the end.
+- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
+- Four $2\pi$ feedbacks: mistake values 1.35, 3.6, 0.8 and 56.57 are each the result without 2π; the formula and the meaning of f are right.
+- L2-01: 150 · 0.25 · 0.005 · 125.7 = 23.6 V, so the rounded check 24 V is right beside 22.6 V.
+- Wind power: 2.254 GW, 27.0 %; the wrong reason for two figures is gone.
+- "Taulukon lukeminen" matches the task; T = 24 ms.
+- Slow and fast push: 2.0 mV and 0.50 mV are mean voltages, now said.

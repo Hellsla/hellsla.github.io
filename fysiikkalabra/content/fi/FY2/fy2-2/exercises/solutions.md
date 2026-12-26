@@ -14,7 +14,7 @@
 **Periaate:** Jokaisessa levyssä on sama energia, joten lukumäärä saadaan jakamalla päivän ruoan energia yhden levyn energialla. Energiat ovat samassa yksikössä, joten ne voi jakaa suoraan.
 **Kaava:** $N \cdot E_\text{suklaa} = E_\text{ruoka}$, josta $N = E_\text{ruoka} : E_\text{suklaa}$
 **Muunnokset:** Ei tarvita: molemmat energiat on annettu megajouleina, ja yksikkö supistuu.
-**Sijoitus:** $N = 10\,\text{MJ} : 4{,}4\,\text{MJ} = 2{,}27$
+**Sijoitus:** $N = 10\,\text{MJ} : 4{,}4\,\text{MJ} \approx 2{,}27$
 **Vastaus:** Noin $2{,}3$ suklaalevyä, kaksi merkitsevää numeroa kuten tiedoissa $4{,}4\,\text{MJ}$ ja $10\,\text{MJ}$.
 **Järkevyys:** Arvio pyöreillä luvuilla: $10 : 5 = 2$, joten vähän yli kaksi levyä on oikea suuruusluokka. Kaksi suklaalevyä ($8{,}8\,\text{MJ}$) jää hieman päivän ruoan alle, kolme ($13{,}2\,\text{MJ}$) menee yli.
 
@@ -90,7 +90,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 **Periaate:** Jokaisessa levyssä on sama energia, joten lukumäärä saadaan jakamalla TNT-tonnin energia yhden levyn energialla, kun molemmat ovat samassa yksikössä.
 **Kaava:** $N \cdot E_\text{suklaa} = E_\text{TNT}$, josta $N = E_\text{TNT} : E_\text{suklaa}$
 **Muunnokset:** Korvataan gigajoulen etuliite sen arvolla: $4{,}2\,\text{GJ} = 4{,}2 \cdot 1000\,\text{MJ} = 4200\,\text{MJ}$
-**Sijoitus:** $N = 4200\,\text{MJ} : 4{,}4\,\text{MJ} = 954{,}5$
+**Sijoitus:** $N = 4200\,\text{MJ} : 4{,}4\,\text{MJ} \approx 954{,}5$
 **Vastaus:** Noin $950$ suklaalevyä, kaksi merkitsevää numeroa kuten tiedoissa $4{,}2\,\text{GJ}$ ja $4{,}4\,\text{MJ}$.
 **Järkevyys:** Gigajoule on tuhat megajoulea, ja levyn energia on suunnilleen sama luku kuin TNT-tonnin gigajoulet ($4{,}4$ ja $4{,}2$), joten suhde on vähän alle tuhat. Räjähde ei sisällä erityisen paljon energiaa, mutta se vapauttaa sen hyvin nopeasti.
 
@@ -100,7 +100,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 **Periaate:** Samanlaiset yksiköt tuottavat yhteensä lukumäärä kertaa yhden yksikön energian. Tuotannon on oltava vähintään kulutuksen suuruinen, joten jakolaskun tulos pyöristetään ylöspäin seuraavaan kokonaislukuun: vajaa yksikkö ei riitä.
 **Kaava:** Rajalla tuotanto on yhtä suuri kuin kulutus, $N \cdot E_\text{yksikkö} = E_\text{Suomi}$, josta $N = E_\text{Suomi} : E_\text{yksikkö}$
 **Muunnokset:** Ei tarvita: molemmat energiat on annettu terajouleina, ja yksikkö supistuu.
-**Sijoitus:** $N = 790\,\text{TJ} : 140\,\text{TJ} = 5{,}64$, joten yksiköitä tarvitaan vähintään seuraava kokonaisluku.
+**Sijoitus:** $N = 790\,\text{TJ} : 140\,\text{TJ} \approx 5{,}64$, joten yksiköitä tarvitaan vähintään seuraava kokonaisluku.
 **Vastaus:** Vähintään $6$ yksikköä. Viisi yksikköä tuottaisi vain $5 \cdot 140\,\text{TJ} = 700\,\text{TJ}$, mikä on alle kulutuksen; kuusi tuottaa $6 \cdot 140\,\text{TJ} = 840\,\text{TJ}$. Lukumäärä on kokonaisluku, joten pyöristys merkitseviin numeroihin ei koske sitä.
 **Järkevyys:** Arvio: $800 : 150 \approx 5{,}3$, joten tarvitaan hieman yli viisi, eli kuusi yksikköä. Yksi Olkiluoto 3 kattaa siis noin kuudesosan Suomen sähköstä, mikä on realistinen osuus yhdelle suurelle voimalayksikölle. Kuusi yksikköä riittää vain keskimäärin: huippukulutuksen ja huoltoseisokkien takia todellisuudessa tarvittaisiin enemmän.
 
@@ -110,7 +110,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 **Periaate:** Ensin energian säilyminen: reaktorin energia jakautuu sähköksi ja mereen menevään lämpöön, joten mereen menee niiden erotus. Sitten vertailu: lukumäärä saadaan jakamalla mereen menevä energia yhden talon vuoden lämmitysenergialla samassa yksikössä.
 **Kaava:** $E_\text{reaktori} = E_\text{sähkö} + E_\text{meri}$, josta $E_\text{meri} = E_\text{reaktori} - E_\text{sähkö}$, ja $N = E_\text{meri} : E_\text{talo}$
 **Muunnokset:** Korvataan terajoulen etuliite sen arvolla: $230\,\text{TJ} = 230 \cdot 1000\,\text{GJ} = 230\,000\,\text{GJ}$
-**Sijoitus:** $E_\text{meri} = 370\,\text{TJ} - 140\,\text{TJ} = 230\,\text{TJ} = 230\,000\,\text{GJ}$, ja $N = 230\,000\,\text{GJ} : 72\,\text{GJ} = 3194$
+**Sijoitus:** $E_\text{meri} = 370\,\text{TJ} - 140\,\text{TJ} = 230\,\text{TJ} = 230\,000\,\text{GJ}$, ja $N = 230\,000\,\text{GJ} : 72\,\text{GJ} \approx 3194$
 **Vastaus:** Noin $3200$ omakotitaloa, kaksi merkitsevää numeroa kuten tiedoissa $72\,\text{GJ}$, $140\,\text{TJ}$ ja $370\,\text{TJ}$.
 **Järkevyys:** Mereen menee enemmän energiaa kuin sähköksi, kuten lämmöllä toimivissa voimaloissa yleensä: $140\,\text{TJ} + 230\,\text{TJ} = 370\,\text{TJ}$. Arvio: $200\,000 : 70 \approx 3000$, joten tuhansia taloja on oikea suuruusluokka. Energiamäärä vastaa siis pikkukaupungin vuoden lämmitystä, mutta mereen menevä lämpö on liian viileää kaukolämmöksi; yhteistuotannossa höyry lauhdutetaan kuumempana, jolloin lämpö saadaan talteen ja sähköä syntyy hieman vähemmän.
 
@@ -120,7 +120,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 **Periaate:** Jokainen bensiinilitra antaa saman energian, joten saman energian antava litramäärä saadaan jakamalla kokonaisenergia yhden litran energialla. Energiat on ensin ilmoitettava samassa yksikössä.
 **Kaava:** $E = V \cdot E_\text{litra}$, josta $V = E : E_\text{litra}$
 **Muunnokset:** Korvataan etuliitteet arvoillaan: $370\,\text{TJ} = 370 \cdot 1000\,\text{GJ} = 370 \cdot 1000 \cdot 1000\,\text{MJ} = 3{,}7 \cdot 10^{8}\,\text{MJ}$
-**Sijoitus:** $V = 3{,}7 \cdot 10^{8}\,\text{MJ} : 32\,\text{MJ}/\textsf{l} = 1{,}16 \cdot 10^{7}\,\textsf{l}$
+**Sijoitus:** $V = 3{,}7 \cdot 10^{8}\,\text{MJ} : 32\,\text{MJ}/\textsf{l} \approx 1{,}16 \cdot 10^{7}\,\textsf{l}$
 **Vastaus:** Noin $1{,}2 \cdot 10^{7}\,\textsf{l}$ eli noin $12$ miljoonaa litraa bensiiniä, kaksi merkitsevää numeroa kuten tiedoissa $370\,\text{TJ}$ ja $32\,\text{MJ}/\textsf{l}$. Vertailu: saman energian antaa vuorokaudessa vain noin $4{,}5\,\text{kg}$ uraani-235:tä, mikä mahtuu kämmenelle, kun taas bensiini täyttäisi satoja säiliöautoja.
 **Järkevyys:** Arvio: $$
 \begin{aligned}
@@ -180,7 +180,7 @@ E &= E_\text{puuro} + E_\text{banaani} \\
 \end{aligned}
 $$ ja $E = s \cdot E_\text{km}$, josta $s = E : E_\text{km}$
 **Muunnokset:** Lasketaan kilojouleina ja muunnetaan lopuksi: $1\,\text{MJ} = 1000\,\text{kJ}$.
-**Sijoitus:** $E_\text{puuro} = 2{,}5 \cdot 300\,\text{kJ} = 750\,\text{kJ}$, $E_\text{banaani} = 1{,}2 \cdot 400\,\text{kJ} = 480\,\text{kJ}$ ja $E_\text{mehu} = 2{,}0 \cdot 190\,\text{kJ} = 380\,\text{kJ}$. Summa on $1610\,\text{kJ} = 1{,}6\,\text{MJ}$, joten $s = 1610\,\text{kJ} : 220\,\text{kJ/km} = 7{,}3\,\text{km}$.
+**Sijoitus:** $E_\text{puuro} = 2{,}5 \cdot 300\,\text{kJ} = 750\,\text{kJ}$, $E_\text{banaani} = 1{,}2 \cdot 400\,\text{kJ} = 480\,\text{kJ}$ ja $E_\text{mehu} = 2{,}0 \cdot 190\,\text{kJ} = 380\,\text{kJ}$. Summa on $1610\,\text{kJ} \approx 1{,}6\,\text{MJ}$, joten $s = 1610\,\text{kJ} : 220\,\text{kJ/km} \approx 7{,}3\,\text{km}$.
 **Vastaus:** Kävelymatka on noin $7{,}3\,\text{km}$ ja aamupalan energia noin $1{,}6\,\text{MJ}$, kaksi merkitsevää numeroa kuten tiedoissa.
 **Järkevyys:** Aamupala on noin kuudesosa päivän ruoan $10\,\text{MJ}$:sta, mikä on tavallinen osuus. Arvio: $1600 : 200 = 8$, joten noin seitsemän kilometriä on oikea suuruusluokka.
 
@@ -204,7 +204,7 @@ $$
 **Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, jonka molemmille puolille jää pisteitä. Piirretään pisteisiin suora paperille tai kuvaajaohjelmalla. Sovitettu suora kulkee likimain pisteiden $(0\,\text{km};\ 8\,\text{kJ})$ ja $(5{,}0\,\text{km};\ 1260\,\text{kJ})$ kautta. Nämä kaksi pistettä on otettu piirretyltä suoralta, ja ne valitaan kaukana toisistaan.
 **Kaava:** $k = \dfrac{\Delta E}{\Delta s} = \dfrac{E_2 - E_1}{s_2 - s_1}$ ja $E = k \cdot s$, josta $s = E : k$
 **Muunnokset:** Suklaalevyn energia kilojouleina: $1{,}5\,\text{MJ} = 1{,}5 \cdot 1000\,\text{kJ} = 1500\,\text{kJ}$.
-**Sijoitus:** $k = \dfrac{1260\,\text{kJ} - 8\,\text{kJ}}{5{,}0\,\text{km} - 0\,\text{km}} = 250\,\dfrac{\text{kJ}}{\text{km}}$, ja $s = 1500\,\text{kJ} : 250\,\text{kJ/km} = 6{,}0\,\text{km}$.
+**Sijoitus:** $k = \dfrac{1260\,\text{kJ} - 8\,\text{kJ}}{5{,}0\,\text{km} - 0\,\text{km}} \approx 250\,\dfrac{\text{kJ}}{\text{km}}$, ja $s = 1500\,\text{kJ} : 250\,\text{kJ/km} = 6{,}0\,\text{km}$.
 **Vastaus:** Kulmakerroin on noin $250\,\text{kJ/km}$ ja suklaalevyn energia vastaa noin $6{,}0\,\text{km}$:n kävelyä. Silmämääräinen sovitus vaihtelee, joten $5{,}8\text{–}6{,}2\,\text{km}$ on hyvä vastaus. Kulmakerroin kertoo, että jokainen kävelty kilometri kuluttaa energiaa noin $250\,\text{kJ}$.
 **Järkevyys:** Suora kulkee lähes origon kautta, kuten pitääkin: nollan kilometrin matkalla ei kulu energiaa. Arvio: $1500 : 250 = 6$, joten kuusi kilometriä on oikea suuruusluokka.
 
@@ -214,12 +214,12 @@ $$
 **Periaate:** Energioita voi verrata vain yhteisessä yksikössä. Jokainen annettu yksikkö on kiinteä määrä gigajoulea, joten kunkin energia saadaan kertomalla lukuarvo yksikön koolla. Suhde saadaan jakamalla suurin energia pienimmällä.
 **Kaava:** $E = \text{lukuarvo} \cdot E_\text{yksikkö}$ ja $N = E_\text{suurin} : E_\text{pienin}$
 **Muunnokset:** Käytetään annettuja yhteyksiä: $1\,\text{MWh} = 3{,}6\,\text{GJ}$, $1\,\text{toe} = 42\,\text{GJ}$ ja $1\,\text{PJ} = 1\,000\,000\,\text{GJ}$.
-**Sijoitus:** Omakotitalo: $18 \cdot 3{,}6\,\text{GJ} = 65\,\text{GJ}$. Maatilan öljy: $12 \cdot 42\,\text{GJ} = 504\,\text{GJ}$. Vesivoimala: $1200 \cdot 3{,}6\,\text{GJ} = 4320\,\text{GJ}$. Kaukolämpö: $$
+**Sijoitus:** Omakotitalo: $18 \cdot 3{,}6\,\text{GJ} = 64{,}8\,\text{GJ}$. Maatilan öljy: $12 \cdot 42\,\text{GJ} = 504\,\text{GJ}$. Vesivoimala: $1200 \cdot 3{,}6\,\text{GJ} = 4320\,\text{GJ}$. Kaukolämpö: $$
 \begin{aligned}
 &3{,}2 \cdot 1\,000\,000\,\text{GJ} \\
 &= 3\,200\,000\,\text{GJ}
 \end{aligned}
-$$. Järjestys pienimmästä suurimpaan: omakotitalo, maatila, vesivoimala, kaukolämpö. Suhde on $N = 3\,200\,000\,\text{GJ} : 65\,\text{GJ} = 49\,000$.
+$$. Järjestys pienimmästä suurimpaan: omakotitalo, maatila, vesivoimala, kaukolämpö. Suhde on $N = 3\,200\,000\,\text{GJ} : 64{,}8\,\text{GJ} \approx 49\,000$.
 **Vastaus:** Suurin energia on noin $49\,000$ kertaa pienin (kaksi merkitsevää numeroa kuten tiedoissa). Taulukon luvut antavat harhaanjohtavan kuvan, koska yksiköt ovat eri kokoisia: $\text{PJ}$ on miljoona gigajoulea, $\text{toe}$ $42\,\text{GJ}$ ja $\text{MWh}$ vain $3{,}6\,\text{GJ}$. Siksi kaukolämmön pienin lukuarvo $3{,}2$ on energialtaan suurin ja vesivoimalan lukuarvo $1200$ ei tee siitä suurinta.
 **Järkevyys:** Arvio: $3\,000\,000 : 60 = 50\,000$, joten suhde noin $50\,000$ on oikea suuruusluokka. Kaupungin kaukolämpö on kymmenien tuhansien talojen vuoden lämmitys (noin $$
 \begin{aligned}
@@ -240,9 +240,9 @@ $$ taloa), ja lukuarvoja ei voi verrata ennen yksiköiden muuntamista.
 &+ 0{,}90 \\
 &= 10{,}35
 \end{aligned}
-$$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 10{,}2\,\text{MJ} + 1{,}25\,\text{MJ} = 11{,}45\,\text{MJ}$. Vaje on $\Delta E = 11{,}45\,\text{MJ} - 10{,}35\,\text{MJ} = 1{,}10\,\text{MJ}$ päivässä. Kolmenkymmenen vuorokauden vaje on $30 \cdot 1{,}10\,\text{MJ} = 33\,\text{MJ}$, ja $m = 33\,\text{MJ} : 37\,\text{MJ/kg} = 0{,}89\,\text{kg}$.
+$$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 10{,}2\,\text{MJ} + 1{,}25\,\text{MJ} = 11{,}45\,\text{MJ}$. Vaje on $\Delta E = 11{,}45\,\text{MJ} - 10{,}35\,\text{MJ} = 1{,}10\,\text{MJ}$ päivässä. Kolmenkymmenen vuorokauden vaje on $30 \cdot 1{,}10\,\text{MJ} = 33\,\text{MJ}$, ja $m = 33\,\text{MJ} : 37\,\text{MJ/kg} \approx 0{,}89\,\text{kg}$.
 **Vastaus:** Rasvaa kuluu noin $0{,}89\,\text{kg}$ kuukaudessa. Rasvan kemiallinen energia ei katoa: se muuttuu lihasten liikkeeksi ja suurimmaksi osaksi lämpöenergiaksi, joka siirtyy lämpönä ympäristöön. Kaksi merkitsevää numeroa kuten tiedoissa.
-**Järkevyys:** Vaje on vain noin $10\,\%$ päivän energiasta, joten vähän alle kilon laihtuminen kuukaudessa on uskottava. Arvio: $30 \cdot 1 : 37 \approx 0{,}8$. Viiden prosentin toleranssi kattaa vajeen $1{,}10\,\text{MJ}$ pyöristyksen.
+**Järkevyys:** Vaje on vain noin $10\,\%$ päivän energiasta, joten vähän alle kilon laihtuminen kuukaudessa on uskottava. Arvio: $30 \cdot 1 : 37 \approx 0{,}8$.
 
 ## fy2-2-L1-10
 **Annettu:** energia $E = 180\,\text{kcal}$; taulukosta (MAFY-taulukko, yksikkömuunnoksia, energia/työ, kalori) $1\,\text{cal} = 4{,}1868\,\text{J}$
@@ -263,7 +263,7 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 **Muunnokset:** Luettu arvo on suoraan kilojouleina, joten muunnoksia ei tarvita. Tarkistus jouleina: $100\,\text{kJ} = 100 \cdot 1000\,\text{J} = 10^{5}\,\text{J}$.
 **Sijoitus:** $E = 1\,\text{kJ} \cdot 10 \cdot 10 = 100\,\text{kJ}$
 **Vastaus:** Teeveden kiehauttaminen vaatii noin $100\,\text{kJ}$. Tulos on suuruusluokka, koska kuvan energiat ovat suuruusluokkia.
-**Järkevyys:** Kupillinen teetä on noin $0{,}25\,\text{kg}$ vettä. Sen lämmittäminen huoneenlämmöstä kiehumispisteeseen vaatii noin $90\,\text{kJ}$, joten $100\,\text{kJ}$ on oikea suuruusluokka.
+**Järkevyys:** Kupillinen teetä on noin $0{,}25\,\text{kg}$ vettä. Sen lämmittäminen huoneenlämmöstä kiehumispisteeseen vaatii noin $80\,\text{kJ}$, joten $100\,\text{kJ}$ on oikea suuruusluokka.
 
 ## fy2-2-L1-12
 **Kysytty:** vuorokauden ruoan energian $E$ suuruusluokka jouleina.
@@ -274,10 +274,10 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 
 **Kaava symbolein.** $E = N \cdot 1\,\text{cal}$, missä $N = 1000 \cdot N_\text{kcal}$.
 
-**Arvio päässä.** $N \approx 2\cdot10^{6}$ ja $1\,\text{cal} \approx 4\,\text{J}$ antavat $E \approx 8\cdot10^{6}\,\text{J}$. Kerroin $8$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
+**Arvio päässä.** $N \approx 2\cdot10^{6}$ ja $1\,\text{cal} \approx 4\,\text{J}$ antavat $E \approx 8\cdot10^{6}\,\text{J}$. Suuruusluokan raja on noin $3$ ($\sqrt{10} \approx 3{,}2$): suuremmalla kertoimella siirrytään seuraavaan kymmenpotenssiin (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kerroin $8$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
 
 **Tarkempi lasku.** Kalorien lukumäärä on $N = 2\,000\,000$. Energia on $E = N \cdot 4{,}1868\,\text{J}$, joten $E = 8{,}37\cdot10^{6}\,\text{J}$, eli $8{,}4\cdot10^{6}\,\text{J}$. Kerroin $8{,}4$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
 
 **Vastaus:** $10^{7}\,\text{J}$.
 
-**Järkevyys:** Eri oletuksilla ($1800\ldots2500\,\text{kcal}$) tulos on $7{,}5\cdot10^{6}\ldots1{,}05\cdot10^{7}\,\text{J}$ eli aina sama suuruusluokka. Luku on järkevä: se on noin $8\,\text{MJ}$, ja luvun *Energian muuntuminen ja yksikkö joule* mukaan päivän ruoka on noin $10\,\text{MJ}$.
+**Järkevyys:** Eri oletuksilla ($1800\ldots2500\,\text{kcal}$) tulos on $7{,}5\cdot10^{6}\ldots1{,}05\cdot10^{7}\,\text{J}$ eli aina sama suuruusluokka. Luku on järkevä: se on noin $8\,\text{MJ}$, ja tämän luvun mukaan päivän ruoka on noin $10\,\text{MJ}$.

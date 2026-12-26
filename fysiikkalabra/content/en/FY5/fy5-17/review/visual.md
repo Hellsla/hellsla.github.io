@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9f9d02aacdad69a5
+CONTENT-HASH: 5ef73e2510d66c4e
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] figure tsunami-ranta — the trough of the 100 km wavelength has a small flat kink — smooth the curve.
-- [Minor] figure tsunami-ranta, for science: the trough of the 20 km wave almost touches the 40 m seabed (heights are stated not to scale) — reduce that amplitude slightly.
+- [Minor] inquiry.json, "how much is reflected?" correct option - the question asks for information in the table, but the added sentence on attenuation is not in the table - ask "What explains this best?" or keep attenuation in the feedback only (check the Finnish too).
 
 ## Checked
-- Delta: new tsunami figure, own element captures at 360 px (2x) and 1280 px, English page: translated labels fit, nothing clipped or overlapping; paragraph and description read in the diff.
+- Delta (one option's wording). Opened: stage-tutki-390-1.
+- The new option wraps cleanly inside its row at 390 px; tables and neighbouring options are intact; English is natural.
 
 ## Scores
-illustrations 4 · typography 5 · English 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

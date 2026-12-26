@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 231dcab3fc329c58
+CONTENT-HASH: 44be28d3678cd357
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] exercises/solutions.md, first task (15-13 set, fy4-10-L1-01) Sijoitus — the fixed row breaks split the bracket on wide screens too (seen in source, 1280 px not captured) — accept, or let the build wrap it only on a phone.
-- [Minor] exercises/solutions.md (unchanged line, carried, not re-checked) — a capital "Liike-energia" follows a semicolon — use a full stop.
+- [Minor] solutions.md fy4-10-L3-04 Mallivastaus — "nopeus oli ollut tulosta suurempi" is the wrong mood — "Silloin sen todellinen nopeus olisi ollut tulosta suurempi."
 
 ## Checked
-- Own 390 px captures of the built preview page, details opened: first task's Sijoitus (four aligned rows, bracket breaks before +, = in one column, inside its box).
-- "Find the error" task (L2-07) student solution: wraps before the final =, fraction and unit intact.
-- No KaTeX errors, page width 390 px. Delta only.
+- Delta only. Own captures from the current preview (packet captures had matching stamps; not opened, as they lack 390 px solutions).
+- Details opened, 390 and 1280 px: L3-01 Sijoitus (0,2018 m = 20,18 cm), L3-04 Järkevyys and the relabelled Mallivastaus, L3-05 Sijoitus (1,958).
+- Rows aligned, nothing clipped, no KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

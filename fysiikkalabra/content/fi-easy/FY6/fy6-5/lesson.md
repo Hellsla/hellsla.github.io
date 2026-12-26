@@ -65,7 +65,7 @@ Jännite on likimain nolla. Johtimen resistanssi on hyvin pieni, joten potentiaa
 ```
 
 ### Kierros silmukassa: Kirchhoffin jännitelaki
-**Silmukka** on virtapiirin suljettu reitti, joka palaa lähtökohtaansa. Kun silmukka kierretään, potentiaali palaa samaan arvoon, josta lähdettiin. Siksi **potentiaalin nousujen ja laskujen summa silmukassa on nolla**. Tämä on Kirchhoffin jännitelaki. Yhden silmukan piirissä lähteen jännite on yhtä suuri kuin vastusten jännitteiden summa. Energian kannalta jännite kertoo, kuinka paljon energiaa yhtä varausyksikköä kohti muuttuu muodosta toiseen (luku *Virtapiiri, sähkövirta ja jännite*). Varaus saa lähteessä energiaa ja luovuttaa saman määrän vastuksissa.
+**Silmukka** on virtapiirin suljettu reitti, joka palaa lähtökohtaansa. Kun tasavirtapiirin silmukka kierretään, potentiaali palaa samaan arvoon, josta lähdettiin. Siksi **potentiaalin nousujen ja laskujen summa silmukassa on nolla**. Tämä on Kirchhoffin jännitelaki. Yhden silmukan piirissä lähteen jännite on yhtä suuri kuin vastusten jännitteiden summa. Energian kannalta jännite kertoo, kuinka paljon energiaa yhtä varausyksikköä kohti muuttuu muodosta toiseen (luku *Virtapiiri, sähkövirta ja jännite*). Varaus saa lähteessä energiaa ja luovuttaa saman määrän vastuksissa.
 
 Kuvan piirissä on kaksi silmukkaa, jotka kulkevat lähteen kautta. Toinen kulkee vastuksen $R_2$ kautta ja toinen vastuksen $R_3$ kautta. Kummassakin lähteen $9{,}0\,\text{V}$ jakautuu kahteen osaan. Vastuksen $R_1$ jännite on $3{,}0\,\text{V}$ ja haaran jännite on $6{,}0\,\text{V}$. Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten rinnakkaisten haarojen yli on sama jännite.
 
@@ -175,7 +175,7 @@ Kysytään pisteen $B$ potentiaalia $V_B$ ja virtaa $I_3$.
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Ei tarvita. Kaikki suureet ovat perusyksiköissä, ja $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
+**Yksikkömuunnokset.** Ei tarvita. Kaikki suureet ovat jo SI-yksiköissä ilman etuliitteitä, ja $1\,\text{V} : 1\,\Omega = 1\,\text{A}$.
 
 <!-- vaihe -->
 

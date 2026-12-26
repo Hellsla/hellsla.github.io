@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e3a576b8ad3939ab
+CONTENT-HASH: f376700413511986
 
 ## Blocking
 
 ## Polish
-- [Minor] task 1-1 (`fy8-1-L1-01`), second mistake feedback — "the speed of light uses metres" is unidiomatic — "the speed of light is given in metres per second".
+- [Minor] task 1-6, Model answer — "So more electrons are released" lacks the "per second" now in the answer and options — "So more electrons are released per second".
+- [Minor] task 1-6, first two options and their feedback — the number of electrons is still given without a rate, unlike the other two options — add "per second" at the next edit.
 
 ## Checked
-- Delta: all 19 mistake messages of the changed tasks triggered in the rebuilt preview (`build.py fy8-1`) and their cards opened at 390 and 1280 px; feedback sits inside its card, `$h$` and `$c$` render, nothing clipped.
-- Changed task text of 1-23 (`fy8-1-L3-02`, "about a tenth of the cross-sectional area") read at both widths; its opened solution at 390 px.
-- Page width 390 at 390 px, no KaTeX errors with every box open.
-- Not opened: unchanged exercises and other captures.
+- Delta: task 1-6 (fy8-1-L1-06) at 390 px with options, feedback, answer and solution open (own capture of the built preview).
+- Text wraps inside the card, maths renders, page width 390.
+- figures.json description changes are non-visual (approved figures); other tasks not reopened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

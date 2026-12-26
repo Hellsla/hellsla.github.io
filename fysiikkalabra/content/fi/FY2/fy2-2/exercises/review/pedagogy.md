@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e6fd769751bf1428
+CONTENT-HASH: c1b158e48c28cd62
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md, yksikkövertailutehtävän vastaus — "$\text{toe} 42\,\text{GJ}$ ja" on vaikealukuinen. — "$1\,\text{PJ}$ on miljoona gigajoulea, mutta $1\,\text{toe}$ on vain $42\,\text{GJ}$ ja $1\,\text{MWh}$ vain $3{,}6\,\text{GJ}$."
 
 ## Checked
-- Kaikki väärät arvot laskettu uudelleen; vihjeet vastaavat virhettä eivätkä anna vastausta.
-- L2-05: lisätty E_100:n selitys selkeyttää tehtävää.
-- L2-06 ja L3-01: vihjeet osuvat oppilaan virheeseen ja alaspäin pyöristämiseen.
+- L1-09: "tuottaa lämpöenergiaa" on selkeämpi.
+- Likiarvomerkit ja välitulos 64,8 GJ tekevät laskuketjuista seurattavia.
+- Teeveden arvio 80 kJ tukee edelleen suuruusluokkaa 100 kJ.
+- Suuruusluokan rajan selitys ja viittaus FY1-lukuun auttavat opiskelijaa.
+- Toleranssimainintojen poisto ei jätä aukkoa ratkaisuihin.

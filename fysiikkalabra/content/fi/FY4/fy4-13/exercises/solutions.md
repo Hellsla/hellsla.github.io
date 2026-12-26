@@ -419,7 +419,7 @@ N 7,848
 T_1 1,56 oikea
 a oikea
 ```
-**Kuvaajan lukeminen:** Pisteet ovat suoralla, joka kulkee origon kautta: nopeus kasvaa joka puolen sekunnin välillä noin $1{,}0\,\text{m/s}$. Kiihtyvyys on siis vakio. Luetaan kaukaisin piste $(2{,}0\,\text{s};\, 3{,}9\,\text{m/s})$ ja alkupiste $(0\,\text{s};\, 0\,\text{m/s})$. Kaukainen piste antaa tarkimman kulmakertoimen.
+**Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta: nopeus kasvaa joka puolen sekunnin välillä noin $1{,}0\,\text{m/s}$. Kiihtyvyys on siis vakio. Luetaan kaukaisin piste $(2{,}0\,\text{s};\, 3{,}9\,\text{m/s})$ ja alkupiste $(0\,\text{s};\, 0\,\text{m/s})$. Kaukainen piste antaa tarkimman kulmakertoimen.
 **Kaava:** Newtonin toinen laki kullekin kappaleelle erikseen, $\Sigma F = ma$, positiivinen suunta liikkeen suuntaan. $a = \dfrac{\Delta v}{\Delta t}$ ja $T = m_1 a$
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$, ajat sekunteina ja massa kilogrammoina, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{3{,}9\,\text{m/s} - 0\,\text{m/s}}{2{,}0\,\text{s} - 0\,\text{s}} = 1{,}95\,\text{m/s}^2$ ja $T = 0{,}80\,\text{kg} \cdot 1{,}95\,\text{m/s}^2 = 1{,}56\,\text{N}$
@@ -442,7 +442,7 @@ G_2 2,943
 T_2 2,358 ylös
 a alas
 ```
-**Kuvaajan lukeminen:** Pisteet ovat suoralla, joka kulkee origon kautta, joten kiihtyvyys on vakio. Kaukaisin piste $(2{,}0\,\text{s};\, 3{,}9\,\text{m/s})$ ja alkupiste $(0\,\text{s};\, 0\,\text{m/s})$ antavat kulmakertoimen $a = \dfrac{3{,}9\,\text{m/s}}{2{,}0\,\text{s}} = 1{,}95\,\text{m/s}^2$. Piste $(1{,}0\,\text{s};\, 2{,}0\,\text{m/s})$ antaa lähes saman, $2{,}0\,\text{m/s}^2$.
+**Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta, joten kiihtyvyys on vakio. Kaukaisin piste $(2{,}0\,\text{s};\, 3{,}9\,\text{m/s})$ ja alkupiste $(0\,\text{s};\, 0\,\text{m/s})$ antavat kulmakertoimen $a = \dfrac{3{,}9\,\text{m/s}}{2{,}0\,\text{s}} = 1{,}95\,\text{m/s}^2$. Piste $(1{,}0\,\text{s};\, 2{,}0\,\text{m/s})$ antaa lähes saman, $2{,}0\,\text{m/s}^2$.
 **Kaava:** Newtonin toinen laki kullekin kappaleelle erikseen, $\Sigma F = ma$, positiivinen suunta liikkeen suuntaan. Kärry: $T = m_1 a$. Punnus: $m_2 g - T = m_2 a$. Yhtälöistä $m_2 g = (m_1 + m_2)\,a$, joten $m_1 = m_2\left(\dfrac{g}{a} - 1\right)$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** a) $m_1 = 0{,}30\,\text{kg} \cdot \left(\dfrac{9{,}81\,\text{m/s}^2}{1{,}95\,\text{m/s}^2} - 1\right) = 0{,}30\,\text{kg} \cdot 4{,}031 = 1{,}21\,\text{kg}$. b) $T = m_1 a = 1{,}21\,\text{kg} \cdot 1{,}95\,\text{m/s}^2 = 2{,}36\,\text{N}$ ja $m_2 g = 0{,}30\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 2{,}94\,\text{N}$

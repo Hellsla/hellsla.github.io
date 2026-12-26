@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0f1f11f0956db0a5
+CONTENT-HASH: d330679357a00799
 
 ## Blocking
-None.
 
 ## Polish
-- content/en/FY8/fy8-7/inquiry.json:320 — the four prediction-1 graphs label the beam power P_L, while the simulation, the experiment tables and the conclusion call it P_out — use one symbol (source-wide).
+- content/en/FY8/fy8-7/lesson.md (Population inversion) — the paragraph beginning "Inversion is made by **pumping**" is about 190 words — start a new paragraph before "In ruby, the green light of the pump lamp".
+- lang/en.json sims.fy8-7.selite — "An orange atom is excited, a blue one is in the ground state. The wavy arrow is a photon." exceeds 15 words, so the colour legend is folded into a second box, "Assumptions of the model and explanation" — "Orange: excited atom. Blue: ground state. Wavy arrow: photon."
+- content/en/FY8/fy8-7 prediction-1 option figures — axis $P_\text{L}$, while the simulation and tables use $P_\text{out}$ — use one symbol.
 
 ## Checked
-- Full packet read (lesson, inquiry, exit ticket, sim spec): threshold and two-level predictions, experiments, conclusion, quantum-dot data, theory and staged example follow the slot's goals.
-- Simulation operated at 390 px: no beam at 1.0 W; 12.5, 35, 80 mW at 1.5, 2, 3 W; two levels 33.3, 40.0, 45.5 %; no mirrors gives inversion without a beam. All agree with the feedback, so both predictions can be refuted.
-- Sim bars, P_out graph, readouts and controls understandable at 390 px.
-- Figures captured at 390 px: three processes, inversion, cavity, quantum dots, rate graph, tunnelling and option graphs legible.
-- No page errors or horizontal overflow at 390 and 1280 px.
-- Exercises not judged. Hash unchanged.
+- Both predictions can be refuted: experiment 1 shows the threshold, experiment 2 the limit below 50 %; variables are locked.
+- The conclusion, theory, example and transfer task follow from the prerequisites; the opening question is answered.
+- The worked example is staged in seven steps.
+- Figures sit beside their paragraphs and are legible; the simulation reads well at 390 px and beside the experiments at 1280 px.
+- Option feedback names each misconception; checks use observable criteria.
+- The tinted option in the Predict capture is pointer hover only (computed backgrounds are identical).
+- Workload fits one lesson with the optional items. Exercises: separate report. Hash unchanged.

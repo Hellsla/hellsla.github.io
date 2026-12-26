@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f0a326d52b21ea2d
+CONTENT-HASH: da035e9722627ee8
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] L2-09 vs L2-01 force diagrams (17-17, 17-9): the normal force is drawn from the surface upwards in one and arriving from below in the other — draw both the same way.
-- [Minor] L3-04 (17-21), diagram description: "166 asteen kulmassa vaakasuuntaan", "346 asteen kulmassa" is hard to follow by ear — say "rinnettä ylös" and "rinnettä alas".
+- [Minor] 17-13 vs 17-8 force diagrams — the normal force arrives from below in one and leaves the surface in the other (noted before) — draw both the same way.
 
 ## Checked
-- Delta: own 360 px captures from preview/fi-easy with solutions open: tasks 17-9 (L2-01), 17-17 (L2-09), 17-21 (L3-04); 3x close-ups of the 17-17 and 17-21 diagrams.
-- Changed answer and Voimakuvio text is clear and natural, maths renders, diagrams legible and match their text; no .katex-error, no horizontal overflow.
-- Changed exercises.json text not identified or checked separately beyond these cards; 1280 px not looked at.
+- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
+- 390 px: 17-8, 17-10, 17-13, 17-16, 17-21, 17-22. 1280 px: 17-13.
+- Changed numbers, the question "Mitä seuraavista päätelmistä…" and the two corrected words read correctly.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fa92a6644da72bf0
+CONTENT-HASH: 3f428ee36d2d3cab
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px captures from preview/en (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the whole changed "Järkevyys" block of the solution; wraps cleanly.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-15 L1-08, L2-08, L2-09.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

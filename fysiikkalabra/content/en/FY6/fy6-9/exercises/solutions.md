@@ -13,9 +13,9 @@
 **Find:** the charge $Q$ in coulombs
 **Principle:** The capacity is the charge that the battery moves from full to empty. An ampere-hour is the charge that a current of $1\,\text{A}$ moves in an hour, so it is converted to coulombs by substituting $1\,\text{A} = 1\,\text{C/s}$ and $1\,\text{h} = 3600\,\text{s}$.
 **Formula:** $Q = It$
-**Conversions:** $3000\,\text{mAh} = 3000 \cdot 0.001\,\text{Ah} = 3.000\,\text{Ah}$ and $1\,\text{Ah} = 1\,\text{A} \cdot 3600\,\text{s}$
-**Substitution:** $Q = 3.000\,\text{A} \cdot 3600\,\text{s} = 10\,800\,\text{C}$
-**Answer:** $1.080 \cdot 10^{4}\,\text{C}$, four significant figures like the capacity $3000\,\text{mAh}$.
+**Conversions:** $3000\,\text{mAh} = 3000 \cdot 0.001\,\text{Ah} = 3.0\,\text{Ah}$ and $1\,\text{Ah} = 1\,\text{A} \cdot 3600\,\text{s}$
+**Substitution:** $Q = 3.0\,\text{A} \cdot 3600\,\text{s} = 10\,800\,\text{C}$
+**Answer:** $1.1 \cdot 10^{4}\,\text{C}$, two significant figures: the capacity $3000\,\text{mAh}$ is read here as the two-figure value $3.0\,\text{Ah}$.
 **Reasonableness:** One ampere-hour is $3600\,\text{C}$, and three ampere-hours is three times as much, $10\,800\,\text{C}$. In coulombs the number is large, because an hour has $3600$ seconds.
 
 ## fy6-9-L1-03
@@ -242,7 +242,7 @@ At the same power, storing takes a longer time. The second reason is that the ch
 The charger of a lithium-ion battery also limits its voltage to a value that suits the battery and lowers the current at the end of the charge.
 
 The last part of the charge therefore moves at a smaller power than $120\,\text{W}$. A separate remark: the energy taken from the socket is larger still, because the charger also turns part of the energy into internal energy.
-**Part d):** The two instructions are the student's own, chosen from the material they have read. Below are two examples of typical charging instructions for lithium-ion batteries; check the wording in the source material.
+**Part d):** The two instructions are the student's own, chosen from the material they have read. Below are two examples of typical charging instructions for lithium-ion batteries.
 
 The reason given for each is this solution's own physics reasoning, not the source's reasoning. Any two charging instructions of the source material will do, as long as each is given a physical reason.
 
@@ -259,7 +259,7 @@ If a cell is damaged and a short circuit forms inside it, the current passes thr
 
 The battery heats up strongly and may catch fire. A person who is present notices the heating in time and can unplug the charger, if that can be done safely.
 
-A non-combustible surface does not catch fire from a battery that heats up. As a third example, a cold battery is typically not charged; no reason for it is given here, because it lies outside the physics of this chapter.
+A non-combustible surface does not catch fire from a battery that heats up. As a third example, a cold battery is typically not charged.
 **Answer:** $4.2\,\text{h}$ is the shortest charging time. The energy of the battery is $504\,\text{Wh} \approx 0.50\,\text{kWh}$, that is, $1.8\,\text{MJ}$. The results have two significant figures like the voltage $36\,\text{V}$ and the capacity $14\,\text{Ah}$.
 **Reasonableness:** The same time follows by another route: the charging current would be $I = 120\,\text{W} : 36\,\text{V} \approx 3.33\,\text{A}$, and $t = 14\,\text{Ah} : 3.33\,\text{A} \approx 4.2\,\text{h}$.
 

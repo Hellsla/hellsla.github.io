@@ -388,7 +388,7 @@
     {
       "id": "fy5-12-L3-02",
       "level": 3,
-      "text": "The frequency of two sources in phase in a ripple tank can be adjusted, and the speed of the wave in the tank is $24\\,\\text{cm/s}$.\n\nA point T is marked in the tank. When the frequency is $10\\,\\text{Hz}$, the water at point T stays at rest. When the frequency is raised, the water at point T is next at rest at the frequency $14\\,\\text{Hz}$.\n\nHow large is the path difference at point T? Give the answer in centimetres.",
+      "text": "The frequency of two sources in phase in a ripple tank can be adjusted, and the speed of the wave in the tank is $24\\,\\text{cm/s}$.\n\nA point T is marked in the tank. When the frequency is $10.0\\,\\text{Hz}$, the water at point T stays at rest. When the frequency is raised, the water at point T is next at rest at the frequency $14.0\\,\\text{Hz}$.\n\nHow large is the path difference at point T? Give the answer in centimetres.",
       "answer": 6.0,
       "unit": "cm",
       "tolerance": 0.02

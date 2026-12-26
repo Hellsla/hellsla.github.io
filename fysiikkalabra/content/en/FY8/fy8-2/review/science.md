@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 190d7d0f4ada0641
+CONTENT-HASH: ed88a53df688fa17
 
 ## Blocking
 - none
 
 ## Polish
-- lesson.md:116 — the fluorescence figure's label "heat" no longer matches the text, where the energy goes to the molecule's vibrations — "internal energy" (or "vibration").
+- lesson.md, flame caption — "its atoms emit only wavelengths …": some flame colours (copper, boron) come from molecules, and the text now mentions molecular bands — "its atoms or molecules emit …".
+- Fluorescence figure label "heat" — the text says the energy goes to the molecule's vibrations — "internal energy" (carried over).
 
 ## Checked
-- Balmer lines 656, 486, 434, 410 nm; Lyman 122–94 nm, limit 91 nm
-- Worked example 1.94 eV; transfer 0.722 eV; 546 nm = 2.27 eV
-- Recent corrections (ionisation limit, energy to vibrations) right
-- Level and fluorescence pictures viewed: arrows agree with their scale
-- Options, feedback, model answers; sim.js read, not run in a browser
+- batch delta review: the diff judged in context; the gas "of single atoms", "usually at once" and "usually smaller" add right conditions, theory and summary agree; reworded feedback keeps its physics, one correct option each; Balmer 656/486/434/410 nm and Lyman 122–94 nm recomputed; the flame photo has nine flames as described; hash the same at start and end.

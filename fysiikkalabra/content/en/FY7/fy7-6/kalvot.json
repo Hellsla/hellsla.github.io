@@ -75,13 +75,13 @@
 
     {"type": "muistiinpano", "id": "energia", "title": "Where does the energy go?", "pen": true,
      "left": [
-       {"p": "Potential energy turns into kinetic energy and internal energy of the tube (air resistance ignored):", "f": false},
+       {"p": "For a magnet starting from rest, potential energy turns into kinetic energy and internal energy of the tube (air resistance and friction ignored):", "f": false},
        {"math": "mgh = \\tfrac{1}{2} m v^2 + Q", "f": "q"},
        {"math": "Q = mgh - \\tfrac{1}{2} m v^2", "main": true, "f": "q"},
        {"p": "At constant speed $F = mg$, and the braking power is", "f": "p"},
        {"math": "P = F v", "main": true, "f": "p"},
        {"p": "$Q$ increase in internal energy ($\\text{J}$)", "f": "p"},
-       {"p": "$F$ force ($\\text{N}$), $v$ speed ($\\text{m/s}$)", "f": "p"}
+       {"p": "$F$ magnitude of force ($\\text{N}$), $v$ speed ($\\text{m/s}$)", "f": "p"}
      ],
      "right": [{"fig": "fy7-6/energy", "f": false}],
      "notes": "Data for the graph: mass of the magnet $20\\,\\text{g}$, length of the tube $1.00\\,\\text{m}$."},

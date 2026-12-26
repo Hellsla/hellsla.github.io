@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a108a57ca5d6c78b
+CONTENT-HASH: 35d97df422f0a77f
 
 ## Blocking
-(none)
 
 ## Polish
-1. content/fi/FY5/fy5-10/exercises/exercises.json:45 — "Tarkista, mitä kaava tekee näillä kahdella luvulla" is opaque (same hint at L2-01, value 0.4) — "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Pitääkö luvut kertoa vai jakaa?"
-2. content/fi/FY5/fy5-10/exercises/exercises.json:180 — "jokin ... pysyy samana ja jokin muuttuu. Kumpi?" leaves "Kumpi?" unclear — "Kun aine vaihtuu, mikä pysyy samana: taajuus vai aallonpituus?"
+- content/fi/FY5/fy5-10/exercises/solutions.md:301 — the reasonableness check now only shows that the result is robust, not that it is plausible — add: "Tulos on järkevä: matalimman kuultavan äänen aallonpituus on noin viisikerroksisen talon korkeuden luokkaa."
 
 ## Checked
-- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
-- All added hints read with their task and answer: values checked against typical slips (inverted or wrong operation, frequency for period, half cycle, unchanged wavelength).
-- Each hint points to the error without stating the answer; no captures needed.
+- Delta only: L2-02 quotation mark, L2-07 rename to t and (t, d) slope, solution edits.
+- L2-07: text, table heading, Annettu, reading points and check use the same symbol t; slope direction is stated, and the steps can be followed.
+- Shortened justification and graph-reading sentences leave no gap in the solutions.

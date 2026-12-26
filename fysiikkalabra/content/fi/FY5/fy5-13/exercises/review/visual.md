@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 419542851b1db46b
+CONTENT-HASH: 63f74f8b95cef971
 
 ## Blocking
+- none
 
 ## Polish
-
+- [Minor] fy5-13-L2-06 Vastaus — "pituudet on luettu 0,1 cm:n tarkkuudella, joten … noin 0,5 cm" does not follow as written (Sijoitus shows 0,45 cm) — write "Pituudet on luettu 0,1 cm:n tarkkuudella, joten poikkeama ilmoitetaan yhdellä desimaalilla: …" (for science: rounding 0,45 to 0,5).
+- [Minor] figure in fy5-13-L2-09 (unchanged) — the ruler's lower edge strikes through the tick numbers and the post crosses "1,20" — move the numbers inside the ruler and clear of the post.
 
 ## Checked
-- Delta: read all changed wrong-answer feedback strings in the diff (the only change); wording clear, no plain symbols or units.
-- Opened all open-exercises-1280 captures of level 1 (parts 1 to 7, as one montage): cards, aligned steps, boxed answers intact, nothing clipped.
-- Not opened: L2/L3 captures. The new feedback shows only after a matching wrong value, so no capture shows it; judged from source.
+- Delta, own element captures from the current preview (shots stamp matches this hash), every solution open, 1280 px: L2-02, L2-06, L2-08, L2-09, L3-05: päätykorjaus wording, answer and tables intact, nothing clipped.
+- 390 px: L2-06 answer and Järkevyys; L2-09 figure (2x).
+- L3-03 wrong-answer feedback shows only after a matching answer: judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

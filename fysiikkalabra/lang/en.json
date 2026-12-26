@@ -16,7 +16,7 @@
   },
   "site": {
     "name": "Ruukkilabra",
-    "home_aria": "Ruukkilabra, home page",
+    "home_aria": "Ruukkilabra Upper secondary physics, home page",
     "subtitle": "Upper secondary physics",
     "logo": "ruukkilabra-logo-en.svg",
     "main_menu": "Main menu",
@@ -210,6 +210,7 @@
       "Substitution",
       "Reasonableness",
       "Reading the graph",
+      "Reading the table",
       "Unit conversions",
       "Result",
       "Rearranged formula"
@@ -474,6 +475,10 @@
     "zoom_dialog": "Enlarged figure",
     "sim_expand_aria": "Enlarge the simulation",
     "sim_shrink_aria": "Shrink the simulation back into the page",
+    "sim_demo": "Demo mode",
+    "sim_demo_show": "Show readings",
+    "sim_demo_hide": "Hide readings",
+    "sim_demo_keys": "Space: start or pause · R: start state · H: readings · Esc: close",
     "sim_panel_graph": "Show graph",
     "sim_panel_picture": "Show picture",
     "ra_listen": "Listen",
@@ -505,6 +510,7 @@
     "exp_copy_text": "Measurement table as text",
     "export_tag": "simulated",
     "export_tag_noise": "simulated-scatter",
+    "csv_note": "Data produced by a simulation (Ruukkilabra, {{page}}, experiment {{n}}). Not measured data.",
     "ra_resume": "Continue",
     "ra_stop": "Stop listening",
     "ra_prev": "Previous sentence",
@@ -797,6 +803,7 @@
       "voyager_2": "Voyager 2",
       "malli": "model",
       "etaisyys_n": "Distance $d = 10^{ {{n}} }\\,\\text{km}$",
+      "etaisyys_alle": "Distance $d < 10^{6}\\,\\text{km}$",
       "selite": "One pixel is the diameter of the Moon, $3474\\,\\text{km}$. Bottom bar: distance from the Sun, logarithmic scale.",
       "nakyma": "<strong>Centre of the view:</strong> $d = {{km}}\\,\\text{km} = {{au}}\\,\\text{AU}$, light travels from the Sun to this point in a time $t = {{t}}$",
       "matka": "<br><strong>Path of the light:</strong> $s = {{s}}\\,\\text{km}$, elapsed time $t = {{t}}$, animation speed ${{x}}$ times real time",
@@ -1189,7 +1196,7 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "huomautus": "The height of a bar is energy in joules: blue is potential, orange kinetic and red thermal energy.",
+      "huomautus": "The height of a bar is energy in joules: green is potential, orange kinetic and red thermal energy.",
       "rivi_1": "<strong>$t = {{t}}\\,\\text{s}$</strong>, height $h = {{h}}\\,\\text{m}$, speed $v = {{v}}\\,\\text{m/s}$<br>",
       "rivi_2": "$E_\\text{p} = {{ep}}\\,\\text{J}$, $E_\\text{k} = {{ek}}\\,\\text{J}$, $E_\\text{thermal} = {{el}}\\,\\text{J}$<br>",
       "rivi_3": "Total <strong>$E_\\text{p} + E_\\text{k} + E_\\text{thermal} = {{e}}\\,\\text{J}$</strong>",
@@ -1447,7 +1454,7 @@
       "selite": "The red arrows are the forces acting on the box, the blue arrow is the velocity.",
       "tilannekuva": "$\\text{Situation}$",
       "voimakuvio": "$\\text{Force diagram}$",
-      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, from release: $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-14": {
       "kaynnista": "Start",
@@ -1485,7 +1492,7 @@
       "normaali": "normal",
       "nopea": "fast",
       "komponentit": "Show the components of the weight",
-      "selite": "Red arrows are forces and dashed lines are components; ring in the graph: the box slides. The scale of the arrows depends on the mass.",
+      "selite": "Red arrows are forces, the blue one velocity, dashed lines components; ring: sliding. Force scale depends on mass.",
       "tilannekuva": "$\\text{Snapshot}$",
       "voimakuvio": "$\\text{Free-body diagram}$",
       "lukemat": "$G = {{G}}\\,\\text{N}$, $G_x = {{Gx}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$F_\\mu = {{F}}\\,\\text{N}$, $\\mu_0 N = {{Fm}}\\,\\text{N}$<br>{{tila}}, <strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$",
@@ -1682,6 +1689,7 @@
       "takaa": "$\\text{Forces, rear view}$",
       "tarve": "$\\text{Friction needed}$",
       "lukemat": "$a_\\text{n} = {{an}}\\,\\text{m/s}^2$<br>friction needed ${{Ft}}\\,\\text{kN}$, maximum static friction ${{Fm}}\\,\\text{kN}$<br>friction of the road $F_\\mu = {{F}}\\,\\text{kN}$, {{tila}}",
+      "lukemat_eipida": "acceleration needed to follow the path $\\tfrac{v^2}{r} = {{an}}\\,\\text{m/s}^2$<br>friction needed ${{Ft}}\\,\\text{kN}$, maximum static friction ${{Fm}}\\,\\text{kN}$<br>friction of the road $F_\\mu = {{F}}\\,\\text{kN}$, {{tila}}",
       "pitaa": "grip is enough",
       "eipida": "grip is not enough",
       "liukuu": "the car slides"
@@ -1714,6 +1722,7 @@
       "lukemat": "$F_1 = {{F1}}\\,\\mu\\text{N}$, $F_2 = {{F2}}\\,\\mu\\text{N}$<br>$a_1 = {{a1}}\\,\\text{nm/s}^2$, $a_2 = {{a2}}\\,\\text{nm/s}^2$"
     },
     "fy5-7": {
+      "alusta": "Reset",
       "kaynnista": "Start",
       "pysayta": "Pause",
       "aineisto": "Data set",
@@ -1818,6 +1827,7 @@
       "lbl_line_l": "$L = {{L}}\\,\\text{cm}$"
     },
     "fy5-11": {
+      "alusta": "Reset",
       "kaynnista": "Start",
       "pysayta": "Pause",
       "tilanne": "Situation",
@@ -1850,6 +1860,8 @@
       "lukemat_koysi_odota": "$t = {{t}}\\,\\text{s}$: displacement of the outgoing pulse $y = +{{y0}}\\,\\text{cm}$<br><strong>The reflected pulse has not returned yet</strong><br>Displacement of the end of the rope $y_\\text{end} = {{ye}}\\,\\text{cm}$"
     },
     "fy5-13": {
+      "tauko": "Pause",
+      "kaynnista": "Start",
       "tilanne": "Situation",
       "kieli": "string, both ends fixed",
       "avoin": "tube, both ends open",
@@ -1889,6 +1901,8 @@
       "lbl_p": "$\\text{point } P$"
     },
     "fy5-14": {
+      "tauko": "Pause",
+      "kaynnista": "Start",
       "tilanne": "Situation",
       "lahde": "source moves",
       "kuulija": "listeners move",
@@ -1911,6 +1925,8 @@
       "lbl_rowB": "$f_\\text{B}$"
     },
     "fy5-15": {
+      "tauko": "Pause",
+      "kaynnista": "Start",
       "teho": "Power per loudspeaker $P = {{P}}\\,\\text{mW}$",
       "kaiuttimia": "Loudspeakers",
       "n1": "1 speaker",
@@ -2077,7 +2093,7 @@
       "ulat": "Charger voltage $U_\\text{ch} = {{U}}\\,\\text{V}$",
       "resistanssi": "Resistance of charger and wires $R = {{R}}\\,\\Omega$",
       "alku": "Charge level at the start ${{s}}\\,\\%$",
-      "lukemat": "Current $I = {{I}}\\,\\text{A}$, source voltage $E = {{E}}\\,\\text{V}$, terminal voltage $U = {{U}}\\,\\text{V}$<br>Charge level ${{soc}}\\,\\%$, charge passed through the battery ${{dQ}}\\,\\text{Ah}$<br>From the charger $W_\\text{ch} = {{Wlat}}\\,\\text{Wh}$, into the battery $W_\\text{batt} = {{Wkem}}\\,\\text{Wh}$, into internal energy ${{Whav}}\\,\\text{Wh}$<br><strong>Efficiency $\\eta = {{eta}}\\,\\%$</strong>",
+      "lukemat": "Current $I = {{I}}\\,\\text{A}$, source voltage $E = {{E}}\\,\\text{V}$, terminal voltage $U = {{U}}\\,\\text{V}$<br>Charge level ${{soc}}\\,\\%$, charge passed through the battery ${{dQ}}\\,\\text{Ah}$<br>From the charger $W_\\text{ch} = {{Wlat}}\\,\\text{Wh}$, into the battery $W_\\text{batt} = {{Wkem}}\\,\\text{Wh}$, into internal energy ${{Whav}}\\,\\text{Wh}$<br><strong>Efficiency $\\eta = {{eta}}$</strong>",
       "latautuu": "$\\text{charging}$",
       "purkautuu": "$\\text{discharging}$",
       "taynna": "$\\text{full}$",
@@ -2406,7 +2422,7 @@
       "pituus": "Length of line $l = {{l}}\\,\\text{km}$",
       "selite": "The green bar is the power that arrives, the orange one the power that becomes internal energy in the line.",
       "lukemat": "<strong>Loss $P_\\text{h} = {{Ph}}\\,\\text{MW}$ or ${{o}}\\,\\%$ of the power</strong><br>$I = {{I}}\\,\\text{A}$, $R = {{R}}\\,\\Omega$, $P_\\text{arriving} = {{Pp}}\\,\\text{MW}$<br>Step-up transformer $N_2 : N_1 = {{n}}$",
-      "lukemat_mahdoton": "<strong>The transmission is not possible: the loss would be greater than the power sent.</strong><br>$I = {{I}}\\,\\text{A}$, $R = {{R}}\\,\\Omega$<br>Step-up transformer $N_2 : N_1 = {{n}}$",
+      "lukemat_mahdoton": "<strong>The transmission is not possible: the loss would be at least as large as the power sent.</strong><br>$I = {{I}}\\,\\text{A}$, $R = {{R}}\\,\\Omega$<br>Step-up transformer $N_2 : N_1 = {{n}}$",
       "palkki_perille": "$P_\\text{arriving}$"
     },
     "fy7-5": {
@@ -2521,7 +2537,8 @@
       "vesi": "water (hollow prism)",
       "kuva_alt": "A darkened room where a narrow beam of white light hits a glass prism, splits into colours and hits a white screen on the right.",
       "lukemat": "<strong>Angles of deviation: red $\\delta_\\text{r} = {{dp}}^\\circ$, violet $\\delta_\\text{v} = {{dv}}^\\circ$</strong><br>Difference $\\Delta\\delta = {{dd}}^\\circ$<br>Refractive indices $n_\\text{r} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)",
-      "lukemat_tir": "<strong>Some of the colours cannot leave through the second surface of the prism but are reflected back into the glass.</strong><br>{{k}} of the seven colours get out.<br>Refractive indices $n_\\text{r} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)"
+      "lukemat_tir": "<strong>Some of the colours cannot leave through the second surface of the prism but are reflected back into the prism.</strong><br>Colours that get out: {{k}} of 7.<br>Refractive indices $n_\\text{r} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)",
+      "lukemat_tir0": "<strong>No colour can leave through the second surface of the prism; the light is reflected back into the prism.</strong><br>Refractive indices $n_\\text{r} = {{np}}$ ($656\\,\\text{nm}$), $n_\\text{v} = {{nv}}$ ($405\\,\\text{nm}$)"
     },
     "fy7-15": {
       "maara": "Polarisers",
@@ -2545,6 +2562,7 @@
       "aallonpituus": "Wavelength $\\lambda = {{l}}\\,\\text{nm}$",
       "selite": "The film thickness is exaggerated. The box shows the colour of the reflected white light.",
       "lukemat": "<strong>{{tila}}</strong><br>Path difference $2nd = {{s}}\\,\\text{nm}$, that is, $2nd : \\lambda = {{q}}$<br>Inverting reflections: ${{m}}$<br>Reflected fraction $R = {{R}}\\,\\%$ when $\\lambda = {{l}}\\,\\text{nm}$",
+      "lukemat_paljas": "<strong>{{tila}}</strong><br>Inverting reflections: ${{m}}$<br>Reflected fraction $R = {{R}}\\,\\%$ when $\\lambda = {{l}}\\,\\text{nm}$",
       "tila_vahvistava": "Waves 1 and 2 in phase: constructive interference",
       "tila_heikentava": "Waves 1 and 2 in opposite phase: destructive interference",
       "tila_osittain": "Waves 1 and 2 partly out of phase",
@@ -2570,7 +2588,8 @@
       "r_d": "Grating spacing $d = {{d}}\\,\\mu\\text{m}$",
       "r_1": "Order $k = 1$: $\\theta_1 = {{t}}^\\circ$, $x_1 = {{x}}\\,\\text{cm}$",
       "r_2": "Order $k = 2$: $\\theta_2 = {{t}}^\\circ$, $x_2 = {{x}}\\,\\text{cm}$",
-      "r_2_none": "Order $k = 2$: no maximum forms, because $2\\lambda > d$",
+      "r_2_none": "Order $k = 2$: no maximum forms, because $2\\lambda \\ge d$",
+      "r_min1": "First dark spot: $x = {{x}}\\,\\text{cm}$",
       "r_off": " (off the screen)",
       "r_count": "Maxima formed: ${{c}}$ (largest order ${{km}}$), on the screen: ${{s}}$",
       "hila": "grating",
@@ -2831,7 +2850,7 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Red arrows are forces and the blue one is velocity; the forces are drawn to the same scale.",
+      "selite": "Red arrows are forces and the blue one is velocity.",
       "tilannekuva": "$\\text{Snapshot}$",
       "voimakuvio": "$\\text{Free-body diagram}$",
       "tl_lepaa": "$\\text{at rest}$",
@@ -2840,7 +2859,7 @@
       "tl_kelluu": "$\\text{floating}$",
       "tl_pohjalla": "$\\text{on the bottom}$",
       "tl_pito": "$\\text{held by the rod}$",
-      "lukemat": "$\\rho_\\text{body} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{liquid} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{buoyancy} = {{Fn}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positive direction up)<br>$V_\\text{disp} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{rod} = {{Fp}}\\,\\text{N}$, {{st}}"
+      "lukemat": "$\\rho_\\text{body} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{liquid} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{buoyancy} = {{Fn}}\\,\\text{N}$, $F_\\text{d} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positive direction up)<br>$V_\\text{disp} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{rod} = {{Fp}}\\,\\text{N}$, {{st}}"
     }
   },
   "practice": {
@@ -2889,6 +2908,7 @@
       "Mallivastaus": "Model answer",
       "Kuvaaja": "Graph",
       "Kuvaajan lukeminen": "Reading the graph",
+      "Taulukon lukeminen": "Reading the table",
       "Perustelu": "Justification"
     },
     "tasks_n": {
@@ -2993,29 +3013,34 @@
     "notice_draft": "This guide is a draft that has not been reviewed yet."
   },
   "fbd": {
-    "lead": "Force diagram, arrows to scale:",
-    "lead_two": "Force diagrams of both bodies, arrows to scale.",
+    "lead": "Force diagram.",
+    "lead_two": "Force diagrams of both bodies.",
     "body_n": "Body {{n}}:",
-    "slope": "the body is on a {{deg}}-degree slope;",
-    "kind_gravity": "weight {{sym}} from the centre {{dir}};",
-    "kind_normal": "normal force {{sym}} from the contact surface {{dir}};",
-    "kind_friction": "friction {{sym}} along the surface {{dir}};",
-    "kind_tension": "tension {{sym}} along the rope {{dir}};",
-    "kind_applied": "force {{sym}} {{dir}};",
-    "kind_other": "force {{sym}} {{dir}};",
-    "kind_drag": "air resistance {{sym}} {{dir}};",
-    "kind_buoyancy": "buoyancy {{sym}} {{dir}};",
-    "kind_spring": "spring force {{sym}} {{dir}};",
-    "accel": "acceleration {{dir}}.",
+    "slope": "the body is on a {{deg}}-degree slope",
+    "kind_gravity": "weight {{sym}} from the centre {{dir}}",
+    "kind_normal": "normal force {{sym}} from the contact surface {{dir}}",
+    "kind_friction": "friction {{sym}} along the surface {{dir}}",
+    "kind_tension": "tension {{sym}} {{dir}}",
+    "kind_applied": "force {{sym}} {{dir}}",
+    "kind_other": "force {{sym}} {{dir}}",
+    "kind_drag": "drag {{sym}} {{dir}}",
+    "kind_buoyancy": "buoyancy {{sym}} {{dir}}",
+    "kind_spring": "spring force {{sym}} {{dir}}",
+    "accel": "acceleration {{dir}}",
     "dir_right": "to the right",
     "dir_up": "up",
     "dir_left": "to the left",
     "dir_down": "down",
-    "dir_deg": "at {{deg}} degrees to the horizontal",
-    "approx": "small forces are drawn longer than to scale;",
-    "split": "the horizontal forces are drawn to a different scale from the vertical ones;",
+    "approx": "Small forces are drawn longer than to scale.",
+    "split": "The horizontal forces are drawn to a different scale from the vertical ones.",
     "split_note": "horizontal and vertical forces to different scales",
-    "velocity": "velocity {{dir}};"
+    "velocity": "velocity {{dir}}",
+    "dir_up_right": "up and to the right, {{deg}} degrees from the horizontal",
+    "dir_up_left": "up and to the left, {{deg}} degrees from the horizontal",
+    "dir_down_left": "down and to the left, {{deg}} degrees from the horizontal",
+    "dir_down_right": "down and to the right, {{deg}} degrees from the horizontal",
+    "axes": "coordinate axes drawn, the x-axis {{dir}}",
+    "components": "force {{sym}} is split into components along the axes (dashed)"
   },
   "units": {
     "stage_label": "Lesson stages",
@@ -3678,7 +3703,12 @@
     "title": "Simulations",
     "lead": "The chapters that have a simulation, by module. A link opens the chapter's Investigate stage, where the simulation is.",
     "link": "Simulations: the chapters that have a simulation",
-    "kuva_alt": "Simulation: {{title}}"
+    "kuva_alt": "Simulation: {{title}}",
+    "filter_label": "Filter simulations",
+    "filter_search": "Search by topic or concept",
+    "filter_module": "Module",
+    "filter_none": "No simulation matches your choices. Change them or show all.",
+    "filter_count": "Showing {shown}/{total} simulations."
   },
   "booklets": {
     "lead": "Printable A5 booklets: the theory and worked examples of each course in parts, so that the printer can fold and staple them. Tasks, simulations and model solutions are online: every chapter starts with a QR code to its page.",

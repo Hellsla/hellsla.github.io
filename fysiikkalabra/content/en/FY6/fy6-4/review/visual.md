@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ed16be56d539d46a
+CONTENT-HASH: a136957f0d715a14
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] fig-4 (ominaiskayrat) — U_R has an italic subscript while U_L is upright, though both are labels — write U_\text{R}.
-- [Minor] lesson.md "When a 20 Ω resistor and a lamp…" — nothing points to the graph below — add "In the figure,".
-- [Minor] lesson.md Series connection — "is transformed in it into internal energy per unit of charge" reads awkwardly — "how much electrical energy per unit of charge is transformed into internal energy in the resistor".
+- [Minor] lesson.md Sekakytkentä text and summary — “in series or in parallel with a single resistor” can be read as “parallel with a resistor” — “replace one series or parallel part at a time with a single resistor”.
 
 ## Checked
-- batch delta review: fig 1-7 at 390, sim-390, fig-row-1280, theory-1280-1..4; new graph legible, nothing clipped.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+- batch delta review: the diff, plus fy6-4-sim-390, fig-1–7-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).

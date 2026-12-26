@@ -101,7 +101,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Sähkön tuotannon on vastattava kulutusta **joka hetki**.",
+     "p": "Sähkön tuotannon ja tuonnin on vastattava kulutusta **joka hetki**.",
      "f": false
     },
     {

@@ -153,7 +153,7 @@ Aineessa, jonka taitekerroin on $n$, valo etenee nopeudella $v = c : n$ (luku *V
 ```latex
 t = \frac{s}{v} = \frac{n s}{c}
 ```
-missä $c = 3{,}00 \cdot 10^8\,\text{m/s}$ on valon nopeus tyhjiössä. Kuidun lasissa $n \approx 1{,}47$, joten valo etenee nopeudella noin $2{,}04 \cdot 10^8\,\text{m/s}$ eli noin kahdella kolmasosalla tyhjiön valonnopeudesta. Kaava antaa kuidun akselin suuntaisen säteen kulkuajan. Siksakkia etenevä säde kulkee hieman pidemmän matkan ja tulee perille hieman myöhemmin.
+missä $c = 3{,}00 \cdot 10^8\,\text{m/s}$ on valon nopeus tyhjiössä. Kuidun lasissa $n \approx 1{,}47$, joten valo etenee nopeudella noin $2{,}04 \cdot 10^8\,\text{m/s}$ eli noin kahdella kolmasosalla tyhjiön valonnopeudesta. Kaava antaa kuidun akselin suuntaisen säteen kulkuajan. Siksakkia etenevä säde kulkee hieman pidemmän matkan ja tulee perille hieman myöhemmin. Kaava on yksinkertainen malli: todellisen pulssin nopeus (ryhmänopeus) on vain likimain $c : n$, ja pulssi venyy matkalla, koska eri reitit ja aallonpituudet vievät eri ajan.
 
 ## Esimerkki
 Valokuidun ytimen taitekerroin on $1{,}48$ ja kuoren $1{,}46$. Kuinka suuri on rajakulma ytimen ja kuoren rajapinnassa? Ytimessä etenevä säde osuu rajapintaan $83^\circ$:n tulokulmassa. Pysyykö se ytimessä?

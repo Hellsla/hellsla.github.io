@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0aa241c4841c21a0
+CONTENT-HASH: 1ea1ab318c1e1a26
 
 ## Blocking
--
+- None.
 
 ## Polish
-- [Minor] sim-390 (F = 1,0 mN) — the short force arrows start inside the spheres, cross the '+' and show only a few px outside — make short arrows start at the rim (templates of B 815 permitting)
+- None.
 
 ## Checked
-- batch delta review: listed fig-N-390 captures (montage at native width), sim-390 and fig-row-1280 of this lesson
+- batch delta review: the diff; fy6-10-sim-390, fig-1–15, 18-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Koe 2 with its Ydintehtävä tag, outside the closed box.

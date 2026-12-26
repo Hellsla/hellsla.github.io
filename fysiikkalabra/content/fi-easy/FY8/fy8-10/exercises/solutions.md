@@ -109,7 +109,7 @@ $$
 **Järkevyys:** Arvio on $10^{-3} \cdot (3 \cdot 10^{8})^2 = 9 \cdot 10^{13}$. Energia on valtava. Koska $1\,\text{GWh} = 10^{9}\,\text{W} \cdot 3600\,\text{s} = 3{,}6 \cdot 10^{12}\,\text{J}$, energia on noin $25\,\text{GWh}$. Ydinvoimalaitosyksikkö, jonka sähköteho on $1600\,\text{MW}$, tuottaa sen verran sähköä noin $16\,\text{h}$:ssa.
 
 ## fy8-10-L1-05
-**Annettu:** deuteriumytimen sidosenergia $E_\text{B} = 2{,}224\,\text{MeV}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$
+**Annettu:** deuteriumytimen sidosenergia $E_\text{B} = 2{,}225\,\text{MeV}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$
 
 **Kysytty:** massavaje $\Delta m$ yksikössä $10^{-3}\,\text{u}$
 
@@ -119,17 +119,17 @@ $$
 
 **Muunnokset:** $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$ eli $1\,\tfrac{\text{MeV}}{c^2} = \tfrac{1}{931{,}5}\,\text{u}$. Lopuksi $1\,\text{u} = 1000 \cdot 10^{-3}\,\text{u}$.
 
-**Sijoitus:** $\Delta m = \dfrac{2{,}224\,\text{MeV}}{c^2} = 2{,}224 \cdot \tfrac{1}{931{,}5}\,\text{u} = 0{,}0023876\,\text{u} = 2{,}3876 \cdot 10^{-3}\,\text{u}$
+**Sijoitus:** $\Delta m = \dfrac{2{,}225\,\text{MeV}}{c^2} = 2{,}225 \cdot \tfrac{1}{931{,}5}\,\text{u} = 0{,}0023886\,\text{u} = 2{,}3886 \cdot 10^{-3}\,\text{u}$
 
-**Vastaus:** $2{,}388 \cdot 10^{-3}\,\text{u}$. Vastauksessa on neljä merkitsevää numeroa, koska sidosenergiassa ja muuntoluvussa on neljä.
+**Vastaus:** $2{,}389 \cdot 10^{-3}\,\text{u}$. Vastauksessa on neljä merkitsevää numeroa, koska sidosenergiassa ja muuntoluvussa on neljä.
 
 **Järkevyys:** Deuteriumissa on vain kaksi nukleonia, joten massavaje on pieni. Se on noin $0{,}12\,\%$ atomin massasta $2{,}014\,\text{u}$, paljon vähemmän kuin raskaammilla ytimillä. Tarkistus: $$
 
 \begin{aligned}
 
-&0{,}002388 \cdot 931{,}5\,\text{MeV} \\
+&0{,}002389 \cdot 931{,}5\,\text{MeV} \\
 
-&= 2{,}224\,\text{MeV}
+&= 2{,}225\,\text{MeV}
 
 \end{aligned}
 
@@ -170,11 +170,11 @@ $$.
 $$. Elektronin massa on tuhannesosia atomimassayksiköstä. Siksi energia on alle yksi megaelektronivoltti. Ytimien sidosenergiat vaihtelevat megaelektronivolteista lähes kahteen tuhanteen megaelektronivolttiin.
 
 ## fy8-10-L1-08
-**Kysytty:** mitä sidosenergian nukleonia kohti suurin arvo rauta-56:lla ja nikkeli-62:lla kertoo.
+**Kysytty:** mitä sidosenergian nukleonia kohti suurin arvo (nikkeli-62, rauta-56 lähes yhtä suuri) kertoo.
 
 **Periaate:** Sidosenergia nukleonia kohti $\tfrac{E_\text{B}}{A}$ kertoo, kuinka tiiviisti nukleonit ovat keskimäärin sidottuja. Mitä suurempi arvo, sitä enemmän energiaa tarvitaan yhden nukleonin irrottamiseen. Koko ytimen sidosenergia $E_\text{B} = A \cdot \tfrac{E_\text{B}}{A}$ kasvaa myös massaluvun mukana.
 
-**Mallivastaus:** Rauta-56:n ja nikkeli-62:n ytimissä nukleonit ovat keskimäärin tiiviimmin sidottuja kuin muissa ytimissä, noin $8{,}8\,\text{MeV}$ nukleonia kohti. Siksi nämä ytimet ovat erityisen pysyviä. Tämä ei tarkoita suurinta koko ytimen sidosenergiaa, koska raskailla ytimillä on enemmän nukleoneja. Uraani-238:n $E_\text{B}$ on noin $1800\,\text{MeV}$ ja rauta-56:n noin $490\,\text{MeV}$. Tämä ei tarkoita energiavarastoa.
+**Mallivastaus:** Nikkeli-62:n ja lähes yhtä tiukasti rauta-56:n ytimissä nukleonit ovat keskimäärin tiiviimmin sidottuja kuin muissa ytimissä, noin $8{,}8\,\text{MeV}$ nukleonia kohti. Siksi nämä ytimet ovat erityisen pysyviä. Tämä ei tarkoita suurinta koko ytimen sidosenergiaa, koska raskailla ytimillä on enemmän nukleoneja. Uraani-238:n $E_\text{B}$ on noin $1800\,\text{MeV}$ ja rauta-56:n noin $490\,\text{MeV}$. Tämä ei tarkoita energiavarastoa.
 
 Tiivis sidos tarkoittaa pysyvyyttä: ytimen hajottaminen vaatii energiaa eikä vapauta sitä. Massavaje nukleonia kohti on samoilla ytimillä suurin, ei pienin.
 
@@ -213,7 +213,7 @@ $$, joten $\dfrac{E_\text{B}}{A} = \dfrac{0{,}528464 \cdot 931{,}5\,\text{MeV}}{
 
 **Vastaus:** $8{,}790\,\text{MeV}$. Vastauksessa on neljä merkitsevää numeroa, koska muuntoluvussa $931{,}5\,\tfrac{\text{MeV}}{c^2}$ on neljä.
 
-**Järkevyys:** Rauta-56 on sidosenergian kuvaajan huipulla, noin $8{,}8\,\text{MeV}$. Tulos täsmää. Arvio: $\Delta m \approx 0{,}53\,\text{u}$ ja $0{,}53 \cdot 930 : 56 \approx 8{,}8$.
+**Järkevyys:** Rauta-56 on aivan sidosenergian kuvaajan huipun lähellä, noin $8{,}8\,\text{MeV}$. Tulos täsmää. Arvio: $\Delta m \approx 0{,}53\,\text{u}$ ja $0{,}53 \cdot 930 : 56 \approx 8{,}8$.
 
 ## fy8-10-L2-02
 **Annettu:** $m({}^{226}\text{Ra}) = 226{,}025410\,\text{u}$, $m({}^{222}\text{Rn}) = 222{,}017578\,\text{u}$, $m({}^{4}\text{He}) = 4{,}002603\,\text{u}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$
@@ -407,7 +407,7 @@ $$. Se sopii oppitunnin sidosenergiakuvaajaan litium-6:n kohdalla.
 
 **Periaate:** Ydinreaktio vapauttaa energiaa, kun syntyvien ytimien sidosenergia on yhteensä suurempi kuin alkuperäisten. Nukleonien määrä pysyy samana. Siksi ratkaisee sidosenergia nukleonia kohti $\tfrac{E_\text{B}}{A}$. Energiaa vapautuu, kun nukleonit siirtyvät sidosenergiakäyrällä ylöspäin.
 
-**Mallivastaus:** Rauta-56 on sidosenergiakäyrän huipulla nikkeli-62:n kanssa. $\tfrac{E_\text{B}}{A}$ on noin $8{,}8\,\text{MeV}$. Sekä kevyemmillä että raskaammilla ytimillä arvo on pienempi. Raudalla nukleonit ovat siis melkein yhtä tiiviisti sidottuja kuin huipun tiiveimmin sidotuilla ytimillä. Jos rautaydin yhdistettäisiin toiseen rautaytimeen tai halkaistaisiin, syntyvissä ytimissä nukleonit olisivat keskimäärin löyhemmin sidottuja. Silloin sidosenergia pienenisi ja reaktio vaatisi energiaa.
+**Mallivastaus:** Rauta-56 on aivan sidosenergiakäyrän huipun lähellä. Suurin arvo on nikkeli-62:lla. Raudan $\tfrac{E_\text{B}}{A}$ on noin $8{,}8\,\text{MeV}$. Selvästi kevyemmillä ja selvästi raskaammilla ytimillä arvo on pienempi. Raudalla nukleonit ovat siis melkein yhtä tiiviisti sidottuja kuin nikkeli-62:ssa. Jos rautaydin yhdistettäisiin toiseen rautaytimeen tai halkaistaisiin, syntyvissä ytimissä nukleonit olisivat keskimäärin löyhemmin sidottuja. Silloin sidosenergia pienenisi ja reaktio vaatisi energiaa.
 
 Kemiallinen pysyvyys ei liity asiaan, koska se koskee elektroneja eikä ytimiä. Sähköinen hylkiminen vaikuttaa vain siihen, miten vaikea fuusion on käynnistyä. Se ei vaikuta energiataseeseen. Rauta-56:ssa on $26$ protonia ja $30$ neutronia. Muiden ytimien kanssa reaktio voi silti vapauttaa energiaa. Esimerkiksi rauta-56 ja helium-4 voivat muodostaa nikkeli-60:n ja vapauttaa noin $6{,}3\,\text{MeV}$.
 
@@ -604,7 +604,7 @@ $$. Lisäksi $1{,}00\,\text{g} = 1{,}00 \cdot 10^{-3}\,\text{kg}$.
 
 \end{aligned}
 
-$$, joten $Q = 0{,}186022 \cdot 931{,}5\,\text{MeV} = 173{,}28\,\text{MeV}$. b) $$
+$$, joten $Q = 0{,}186022 \cdot 931{,}5\,\text{MeV} = 173{,}279\,\text{MeV}$. b) $$
 
 \begin{aligned}
 
@@ -614,13 +614,13 @@ Q &= 141 \cdot 8{,}326\,\text{MeV} \\
 
 &- 235 \cdot 7{,}591\,\text{MeV} \\
 
-&= 1173{,}97\,\text{MeV} \\
+&= 1173{,}966\,\text{MeV} \\
 
-&+ 783{,}20\,\text{MeV} \\
+&+ 783{,}196\,\text{MeV} \\
 
-&- 1783{,}89\,\text{MeV} \\
+&- 1783{,}885\,\text{MeV} \\
 
-&= 173{,}28\,\text{MeV}
+&= 173{,}277\,\text{MeV}
 
 \end{aligned}
 
@@ -638,7 +638,7 @@ E &= 2{,}562 \cdot 10^{21} \cdot 173{,}28 \\
 
 $$
 
-**Vastaus:** $7{,}11 \cdot 10^{10}\,\text{J}$. Vastauksessa on kolme merkitsevää numeroa, koska näytteen massassa $1{,}00\,\text{g}$ on kolme. Reaktioenergia on $173{,}3\,\text{MeV}$ molemmilla tavoilla.
+**Vastaus:** $7{,}11 \cdot 10^{10}\,\text{J}$. Vastauksessa on kolme merkitsevää numeroa, koska näytteen massassa $1{,}00\,\text{g}$ on kolme. Reaktioenergia on $173{,}3\,\text{MeV}$ molemmilla tavoilla. Kolmannessa desimaalissa tulokset eroavat: a) $173{,}279\,\text{MeV}$ ja b) $173{,}277\,\text{MeV}$.
 
 **Järkevyys:** Tulokset a) ja b) eroavat alle $0{,}01\,\text{MeV}$. Taulukon $\tfrac{E_\text{B}}{A}$-arvot on pyöristetty tuhannesosiin ja ne kerrotaan massaluvuilla. Pyöristysvirhe voi siksi olla enintään noin $0{,}2\,\text{MeV}$ ($$
 
@@ -790,7 +790,7 @@ $$
 
 &\quad - 2{,}013553200\,\text{u} \\
 
-&= 0{,}002388182\,\text{u}
+&= 0{,}002388183\,\text{u}
 
 \end{aligned}
 
@@ -804,7 +804,7 @@ $$
 
 &E_\text{B} = \Delta m\,c^2 \\
 
-&= 0{,}002388182 \cdot 931{,}5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 \\
+&= 0{,}002388183 \cdot 931{,}5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 \\
 
 &= 2{,}2246\,\text{MeV}
 
@@ -845,7 +845,7 @@ $$
 
 $$
 
-Vertailua varten ydin $A = 238$: $E_\text{B} = 238 \cdot 7{,}6\,\text{MeV} = 1809\,\text{MeV}$.
+Vertailua varten ydin $A = 238$: $E_\text{B} = 238 \cdot 7{,}6\,\text{MeV} \approx 1{,}8 \cdot 10^{3}\,\text{MeV}$.
 
 **Vastaus:** b) $E_\text{B} \approx 1{,}0 \cdot 10^{3}\,\text{MeV}$ (laskettu $1020\,\text{MeV}$), kaksi merkitsevää numeroa kuten luetussa arvossa $8{,}5\,\text{MeV}$. Vastaus hyväksytään noin $\pm 5\,\%$ tarkkuudella, koska lukema on $\pm 0{,}1\,\text{MeV}$.
 
@@ -900,7 +900,7 @@ $$
 
 $$
 
-**Vastaus:** b) $Q \approx 2{,}1 \cdot 10^{2}\,\text{MeV}$ (laskettu $211{,}5\,\text{MeV}$), kaksi merkitsevää numeroa, koska erotus $8{,}5 - 7{,}6 = 0{,}9\,\text{MeV}$ nukleonia kohti on kuvaajalta luettu. Vastaus hyväksytään noin $\pm 15\,\%$ tarkkuudella, koska erotukseen vaikuttaa kummankin lukeman $\pm 0{,}1\,\text{MeV}$ virhe.
+**Vastaus:** b) $Q \approx 2{,}1 \cdot 10^{2}\,\text{MeV}$ (laskettu $211{,}5\,\text{MeV}$), kaksi merkitsevää numeroa, koska erotus $8{,}5 - 7{,}6 = 0{,}9\,\text{MeV}$ nukleonia kohti on kuvaajalta luettu. Vastaus hyväksytään noin $\pm 25\,\%$ tarkkuudella. Kummankin lukeman $\pm 0{,}1\,\text{MeV}$ virhe voi muuttaa erotusta välillä $0{,}7$–$1{,}1\,\text{MeV}$. Silloin $Q$ on välillä $160$–$260\,\text{MeV}$.
 
 **Mallivastaus c):** Raskaan uraaniytimen sidosenergia nukleonia kohti ($7{,}6\,\text{MeV}$) on pienempi kuin keskiraskaiden ytimien ($8{,}5\,\text{MeV}$), koska kuvaaja laskee huipun jälkeen. Halkeamisessa nukleonit siirtyvät tiiviimmin sidottuihin ytimiin, kokonaissidosenergia kasvaa noin $0{,}9\,\text{MeV}$ jokaista $235$ nukleonia kohti, ja ero vapautuu liike-energiaksi ja säteilyksi. Rauta-56:n ($A = 56$) $\tfrac{E_\text{B}}{A}$ on lähellä kuvaajan huippua, noin $8{,}8\,\text{MeV}$.
 

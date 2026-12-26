@@ -312,7 +312,7 @@
     {
       "id": "fy3-2-L3-02",
       "level": 3,
-      "text": "Joulen kokeessa $2{,}0\\,\\text{kg}$:n paino putoaa $1{,}5\\,\\text{m}$ ja pyörittää siipipyörää vedessä. Koe toistetaan 20 kertaa nostamalla paino aina takaisin ylös. Oleta, että paino menettää pudotessaan nostotyön suuruisen energian ja että kaikki tämä energia jää veteen. Kuinka paljon veden sisäenergia kasvaa?",
+      "text": "Joulen kokeessa $2{,}0\\,\\text{kg}$:n punnus putoaa $1{,}5\\,\\text{m}$ ja pyörittää siipipyörää vedessä. Koe toistetaan 20 kertaa nostamalla punnus aina takaisin ylös. Oleta, että punnus menettää pudotessaan nostotyön suuruisen energian ja että kaikki tämä energia jää veteen. Kuinka paljon veden sisäenergia kasvaa?",
       "answer": 590,
       "unit": "J",
       "tolerance": 0.02

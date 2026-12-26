@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cb0afcb6ea46d53e
+CONTENT-HASH: be52dba1fe610217
 
-Delta over the previous PASS (252d29ceb033cf63): one sentence of the fy2-k7 a solution principle now limits the heat statement to "this chain" (git diff against main). Correct, clearer and matches the task and model answer.
+Delta over the previous PASS (2f0eb3d4f571bed8): one solution sentence on energy transformations narrowed ('Tämän ketjun' added).
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- lang criteria.conclusion (unchanged by this diff), shown on koe fy2-k2-d, k4-d, k4-e, k5-d, k7-a — it asks that the conclusion name the data or calculation it rests on; several of these details are qualitative (k7-a especially), so a strict student may leave a correct answer unticked. A later shared-text change could relax it.
-- tasks.json fy2-k7-d — 'own efficiencies and emissions', 'whole chain' and 'production decides emissions' reward nearly the same idea (carried over).
-- tasks.json fy2-k2-d — the first tick needs about 4.3 kWh although the task asks for no number; 'heat in charger, cables and battery' would be enough (carried over).
+- criteria.conclusion (shared): asks to name data or calculation; k2-d, k4-d/e, k5-d, k7-a are partly qualitative.
+- k7-d: three ticks reward nearly the same idea (carried over).
+- k2-d: first tick needs about 4.3 kWh though no number is asked (carried over).
 
 ## Checked
-- The changed principle line, read against the fy2-k7 a task and its model answer; no answer disclosure, rubric and points unchanged.
-- The rest of the exam not rejudged; captures not reopened (one short sentence in a solution).
-- Hash unchanged at the end.
+- The change limits the heat claim to the chain described, which is more accurate and matches the model answer; no task text, rubric or answer changed.
+- Rest of the exam not rejudged; polish carried over. Captures not reopened.

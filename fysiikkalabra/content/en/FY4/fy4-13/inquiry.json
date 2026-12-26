@@ -183,7 +183,7 @@
             "feedback": "This is the weight of the hanging mass. The tension also acts on it upward, so the net force is $G_2 - T$."
           }
         ],
-        "solution": "**Given:** from the table, with cart mass $m_1 = 1.0\\,\\text{kg}$, the tension $T = 3.27\\,\\text{N}$; hanging mass $m_2 = 0.50\\,\\text{kg}$ and weight $G_2 = 4.9\\,\\text{N}$\n\n**Find:** the net force $\\Sigma F$ on the hanging mass in $\\text{N}$\n\n**Principle:** The hanging mass is one of the connected bodies, so it has its own free-body diagram and its own equation of motion. It accelerates downward, so by Newton's second law its net force points down.\n\n**Free-body diagram:** The hanging mass as a rectangle, positive direction down. Weight $\\overline{G}_2$ down and tension $\\overline{T}_2$ in the string up. The arrow $\\overline{G}_2$ is longer, because the net force points down.\n```voimakuvio\nG_2 4,905\nT_2 3,27 ylös\na alas\n```\n\n**Formula:** $\\Sigma F = m_2 g - T = G_2 - T$\n\n**Conversions:** All forces are in newtons, so no conversions are needed.\n\n**Substitution:** $\\Sigma F = 4.905\\,\\text{N} - 3.27\\,\\text{N} = 1.635\\,\\text{N}$\n\n**Answer:** $1.6\\,\\text{N}$ down. In a difference the number of decimals decides: the weight $4.9\\,\\text{N}$ is given to one decimal, so the result is rounded to one decimal.\n\n**Reasonableness:** From the equation of motion $\\Sigma F = m_2 a = 0.50\\,\\text{kg} \\cdot 3.27\\,\\text{m/s}^2 = 1.635\\,\\text{N}$, the same result as from the difference. The force is smaller than the weight $4.9\\,\\text{N}$, because the string holds up part of the weight."
+        "solution": "**Given:** from the table, with cart mass $m_1 = 1.0\\,\\text{kg}$, the tension $T = 3.27\\,\\text{N}$; hanging mass $m_2 = 0.50\\,\\text{kg}$ and weight $G_2 = 4.9\\,\\text{N}$\n\n**Find:** the net force $\\Sigma F$ on the hanging mass in $\\text{N}$\n\n**Principle:** The hanging mass is one of the connected bodies, so it has its own free-body diagram and its own equation of motion. It accelerates downward, so by Newton's second law its net force points down.\n\n**Free-body diagram:** The hanging mass as a rectangle, positive direction down. Weight $\\overline{G}_2$ down and tension $\\overline{T}_2$ in the string up. The arrow $\\overline{G}_2$ is longer, because the net force points down.\n```voimakuvio\nG_2 4,905\nT_2 3,27 ylös\na alas\n```\n\n**Formula:** $\\Sigma F = m_2 g - T = G_2 - T$\n\n**Conversions:** All forces are in newtons, so no conversions are needed.\n\n**Substitution:** $\\Sigma F = 4.9\\,\\text{N} - 3.27\\,\\text{N} = 1.63\\,\\text{N}$\n\n**Answer:** $1.6\\,\\text{N}$ down. In a difference the number of decimals decides: the weight $4.9\\,\\text{N}$ is given to one decimal, so the result is rounded to one decimal.\n\n**Reasonableness:** From the equation of motion $\\Sigma F = m_2 a = 0.50\\,\\text{kg} \\cdot 3.27\\,\\text{m/s}^2 \\approx 1.6\\,\\text{N}$, the same result as from the difference. The force is smaller than the weight $4.9\\,\\text{N}$, because the string holds up part of the weight."
       }
     },
     {
@@ -271,12 +271,12 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Using your measurements and the free-body diagrams, explain why the tension in the string is smaller than the weight of the hanging mass and why it approaches the weight when the cart is heavier.",
+      "prompt": "Using your simulation readings and the free-body diagrams, explain why the tension in the string is smaller than the weight of the hanging mass and why it approaches the weight when the cart is heavier.",
       "criteria": [
         "The answer says that the hanging mass accelerates downward, so its net force $G_2 - T$ points down and $T < G_2$.",
         "The answer says that only the string acts on the cart horizontally, so $T = m_1 a$ and a heavier cart accelerates less.",
         "The answer says that as the acceleration decreases, the net force $G_2 - T = m_2 a$ on the hanging mass decreases, so $T$ approaches the weight $G_2$.",
-        "The answer uses a measurement result, for example the tension with two different cart masses."
+        "The answer uses a simulation reading, for example the tension with two different cart masses."
       ],
       "model": "The hanging mass accelerates downward, so the net force $G_2 - T = m_2 a$ on it points down and $T$ is smaller than the weight $G_2 = 4.9\\,\\text{N}$. Only the string acts on the cart horizontally, so $T = m_1 a$. When the cart is heavier, the acceleration decreases and the net force $m_2 a$ on the hanging mass decreases. Then $T$ approaches the weight: in the model's values $T = 2.45\\,\\text{N}$ with cart mass $0.50\\,\\text{kg}$, $3.27\\,\\text{N}$ with $1.0\\,\\text{kg}$ and $3.68\\,\\text{N}$ with $1.5\\,\\text{kg}$. The tension would equal the weight only if the bodies did not accelerate, for example when the cart is held still."
     },
@@ -328,7 +328,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the measurements. What did you learn about the tension in the string? Also return to the cart at the beginning: what pulls the cart, and how large is its force compared with the weight of the mass? So why does the mass descend more slowly than a freely falling object?",
+      "prompt": "Compare your predictions with the simulation readings. What did you learn about the tension in the string? Also return to the cart at the beginning: what pulls the cart, and how large is its force compared with the weight of the mass? So why does the mass descend more slowly than a freely falling object?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -358,15 +358,15 @@
         },
         {
           "text": "The normal force should be smaller than the weight, because the cart accelerates and the motion makes the cart lighter.",
-          "feedback": "The cart does not accelerate vertically, so the normal force and the weight are equally large, as in the diagram. Horizontal motion does not change this. The error is the arrow $\\overline{G}_2$ pointing to the right."
+          "feedback": "The cart does not accelerate vertically, so the normal force and the weight are equally large, as in the diagram. Horizontal motion does not change this. For each arrow, check which interaction causes it on the cart."
         },
         {
           "text": "The velocity of the cart should also be drawn in the diagram as a force, because the cart is moving.",
-          "feedback": "Velocity is not a force and is not drawn in a free-body diagram. It can be drawn beside the body in its own colour. The error is the arrow $\\overline{G}_2$, which has no cause as far as the cart is concerned."
+          "feedback": "Velocity is not a force and is not drawn in a free-body diagram. It can be drawn beside the body in its own colour. For each arrow, check which interaction causes it on the cart."
         },
         {
           "text": "The diagram is missing the force of friction, because friction opposes the motion of the cart.",
-          "feedback": "Here friction is neglected, so no friction force is drawn. The error is the arrow $\\overline{G}_2$: the cart is not pulled by the weight of the mass but by the string."
+          "feedback": "Here friction is neglected, so no friction force is drawn."
         }
       ]
     },

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6041ed5216cd464b
+CONTENT-HASH: 533b6772be00f9b6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- 103 dB 7.5 min, transfer 4.0 h, earplugs 2.0 h, worked example 9 dB, 115 dB 28 s, exit ticket 48 min; mistake values are the errors named.
-- The bar chart now labels the reference time t_ref like the formula and the summary; its bars 8, 4, 2, 1, 0.5 and 0.25 h are to scale.
-- Reference time is said to be neither permitted nor safe; action values and the limit value are kept apart.
-- Invented field data follow the inverse square; the classroom's smaller drop is explained by reflected sound.
-- Other figures viewed: decay lines 60 dB in 1.2 and 0.6 s, reflection angles, opposite-phase sum zero, coil around the magnet's pole.
-- Not checked: the decree's wording against its source.
+- Delta: lesson.md:66 only, read in its context. The polish item of the previous report (information and training due already when 80 dB(A) is reached) is corrected.
+- Decree 85/2006 opened on Finlex: information, instruction and training for workers whose exposure equals or exceeds the lower action value; protectors available when it is exceeded; protectors used when the upper value is equalled or exceeded; noise control programme when the upper value is exceeded. The text says exactly this.
+- Decree: action values 80 and 85 dB, limit value 87 dB; protectors' attenuation counts for the limit value only. The unchanged sentences agree.
+- "Upper value" is now named in the programme sentence, so its reference is unambiguous.
+- kalvot.json (law slide) states the same three thresholds; the summary and lesson.md:140 (duties begin at 80 dB(A)) agree. Same meaning as the Finnish text.
+- Reference times next to the change recomputed with t0/2^((L-85)/3): 94 dB 1 h, 100 dB 15 min, 115 dB 28 s, 91 dB 2 h.
 - Hash the same at the start and the end.

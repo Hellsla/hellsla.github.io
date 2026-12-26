@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d3dbe4e61306d054
+CONTENT-HASH: 801922441707d636
+
+Delta over the previous PASS (27dc2aff7cb1f68d): only the energy-chain (cycling) a) principle sentence now reads "In every transformation of this chain …".
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] k4 b tick: a bare fraction 5325/15 000 stands alone — write it as a chain ending "≈ 36 %".
+- none
 
 ## Checked
-- Own Playwright captures of preview/ (screenshot.py captures exams in Finnish only), solutions and details open.
-- Changes: the k7 a "Principle" sentence ("of this chain") at 390 and 1280 px: wraps cleanly, matches across languages, reads well.
-- Figure fy2-k4 (monthly bar chart) at 390 px: axes, units and ticks legible.
-- Layout: 390 px overview, middle third (tasks 3–5). Other parts not viewed by eye; no horizontal overflow or KaTeX errors at 390 or 1280 px.
+- Own Playwright captures of preview/ at 360 and 1280 px, solutions open: the cycling a) Find, Principle and start of the model answer. Sentence clear and idiomatic, wraps cleanly; no page overflow, no KaTeX or page errors.
+- The rest of the exam was not re-viewed.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

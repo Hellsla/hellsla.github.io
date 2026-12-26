@@ -4,7 +4,7 @@
 // student can find λ_max T = constant from the model values. The share of the power in visible light (380–750 nm) is
 // the integral of M_λ over that band divided by σT⁴. The glow colour comes from the curve through the CIE 1931
 // colour-matching functions (the multi-lobe fit of Wyman, Sloan & Shirley 2013) and sRGB; its brightness grows with
-// the luminance (no glow below 800 K). The picture: the hot body on the left (above on a narrow screen), the
+// the luminance (no glow at 700 K and below). The picture: the hot body on the left (above on a narrow screen), the
 // curve on the right with the visible band in colour and the peak marked; the vertical scale follows the curve.
 // Static: drawn again on every frame, no animation. Every canvas text goes through lab() (simState.labels).
 new p5((p) => {
@@ -39,7 +39,7 @@ new p5((p) => {
     let rgb = [3.2406 * Xn - 1.5372 - 0.4986 * Zn, -0.9689 * Xn + 1.8758 + 0.0415 * Zn, 0.0557 * Xn - 0.2040 + 1.0570 * Zn].map((v) => Math.max(0, v));
     const mx = Math.max(...rgb) || 1;
     rgb = rgb.map((v) => { v /= mx; return 255 * (v <= 0.0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - 0.055); });
-    if (!LUM) LUM = [lum(800), lum(1700)].map(Math.log10);  // the glow starts at 800 K and is full at 1700 K
+    if (!LUM) LUM = [lum(700), lum(1700)].map(Math.log10);  // no glow at 700 K, faint at 800 K, full at 1700 K
     const glow = Y > 0 ? Math.min(1, Math.max(0, (Math.log10(Y * d) - LUM[0]) / (LUM[1] - LUM[0]))) : 0;
     const vari = T < 800 ? 'v0' : T < 1000 ? 'v1' : T < 1300 ? 'v2' : T < 1600 ? 'v3' : T < 2400 ? 'v4' : T < 4500 ? 'v5' : T < 7500 ? 'v6' : 'v7';
     cache = { T, lm, Mpk: M(lm, T), nakyva: vis / (SIGMA * T ** 4) * 100, rgb, glow, vari };

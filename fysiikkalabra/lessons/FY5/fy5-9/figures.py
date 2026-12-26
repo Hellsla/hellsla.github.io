@@ -5,7 +5,9 @@ from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, S
 from fbd import FBD, FORCE, VELOCITY, ACCEL, open_head
 import herolib as H
 
-EK, EP = "#2b8a3e", "#7048e8"          # kinetic energy green, potential energy violet (as in the simulation)
+# energy colours of the physics library (B 1039), as in the simulation: kinetic orange (its text darker), potential green,
+# mechanical grey
+EK, EKT, EP, EM = "#e8590c", "#b84700", "#2b8a3e", "#6b7480"
 
 
 def thin(f, x1, y1, x2, y2, col):
@@ -157,8 +159,8 @@ def energy_graph():
     f.tex(X(0) + 12, y1 - 32, r"E\ (\text{J})", "start")
     pts = [(-10 + 20 * i / 120, 0.5 * 20 * ((-10 + 20 * i / 120) / 100) ** 2) for i in range(121)]
     f.add('<polyline points="' + " ".join(f"{n(X(a))},{n(Y(b))}" for a, b in pts) + f'" fill="none" stroke="{EP}" stroke-width="3" stroke-linejoin="round"/>')
-    f.line(X(-10), Y(0.10), X(10), Y(0.10), INK, 3)
-    f.tex(X(-10) - 8, Y(0.10), "E", "end")
+    f.line(X(-10), Y(0.10), X(10), Y(0.10), EM, 3)
+    f.tex(X(-10) - 8, Y(0.10), "E", "end", EM)
     f.tex(X(-5), Y(0.062), r"E_\text{p}", "middle", EP)
     # the split at x = 5 cm
     xs = X(5)
@@ -166,7 +168,7 @@ def energy_graph():
     f.line(xs, Y(0.025), xs, Y(0.10), EK, 6)
     f.circle(xs, Y(0.025), 6.5, EP, WHITE, 2)
     f.tex(xs + 14, Y(0.0125) - 2, r"E_\text{p}", "start", EP)
-    f.tex(xs + 14, Y(0.0625), r"E_\text{k}", "start", EK)
+    f.tex(xs + 14, Y(0.0625), r"E_\text{k}", "start", EKT)
     return f.svg()
 
 

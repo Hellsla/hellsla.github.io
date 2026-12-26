@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0aa241c4841c21a0
+CONTENT-HASH: 1ea1ab318c1e1a26
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Whole text and inquiry. 3.99, 0.999 and 0.250 mN; 0.923 mN; 30 nC: agree.
-- New pictures. coulomb: equal and opposite forces, r between centres. hankaus: 3 electrons move from hair to balloon, positive charges stay, totals are conserved. kentta: lines out of plus and into minus, force on the positive test charge along the field.
-- Simulation code is unchanged since the last pass; its model and limits were judged from the packet, it was not run again.
+- batch delta review: the prompt's new last sentence agrees with the criterion on model values and the model answer's end. Experiment 2 is marked core: the conclusion's charge, equal-forces, sign and field-line criteria need it, so this is right. Recomputed 3,99, 0,999, 0,250 and 2,00 mN from Coulomb's law. Simulation not rerun.

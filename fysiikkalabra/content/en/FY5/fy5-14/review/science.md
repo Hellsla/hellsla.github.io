@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 372398d3398bb343
+CONTENT-HASH: 498e96b36acac536
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:468 — only the source's speed is limited, but the formula for a listener moving away also needs v_H < v — “the speeds are less than the speed of sound”.
-- inquiry.json:296 — the reasonableness check speaks of narrowing points, while the task speaks of the area's height — “four low points”.
+- lesson.md:468 — only the source's speed is limited, but a listener moving away must also be slower than sound — "the speeds are less than the speed of sound" (same in Finnish).
+- lesson.md:542 — 55.32 Hz comes from the rounded intermediates; unrounded it is 55.31 Hz; the answer 55 Hz is unaffected.
+- inquiry.json:404 — "about 3.7 %, that is, about 75 Hz": 3.7 % of 2000 Hz is 74 Hz and the actual rise 76.8 Hz — "about 74 Hz, slightly more with the exact formula".
+- inquiry.json:107 — "the speed of the source": in the other situation the same slider sets the listeners' speed — "the speed of the source or the listeners".
 
 ## Checked
-- Both findings of the previous round are corrected: lesson.md:384 gives the peak spacing f₁ for a string and an open pipe and 2f₁ for a pipe closed at one end; the third misconception no longer mentions the spacing.
-- Own script, arrival times by numerical root search: moving source 444.4 and 571.4 Hz (B 363.6 and 307.7), λ 0.765 and 0.595 m; moving listeners 440 and 520 Hz (B 360 and 280), λ 0.85 m.
-- Train 341.10, 285.78 and 55.3 Hz; violin 437 Hz; moped 586 and 659 Hz; buzzer 2077 Hz, mistakes 1929 and 2012 Hz; microphones 343 m/s; siren 0.49 m; all agree with lesson-answers.py.
-- sim.js (read, not run): arrival equations and spacing are right in both cases, no Doppler formula is used; each experiment locks the case and f₀ and varies only the speed.
-- Doppler picture (measured from the capture): spacing in front to behind about 0.42, expected 0.6/1.4 = 0.43 at 0.4 v; the lower fronts are concentric and even.
-- Spectrum and beat task graphs match their answers: peaks 200–1000 Hz with 400 Hz strongest; tallest at 0, 0.25, 0.50, 0.75 and 1.00 s.
-- Pressure maxima lie at the compressions; the two waves of the beat figure differ by two vibrations over two beat periods.
-- Exactly one correct option in each choice; feedback, hints, model answers and exit ticket agree with the theory.
-- Sound speeds, 17 m–1.7 cm, hearing range, FFT resolution 10 Hz and the sampling condition are right.
-- Hash unchanged at the end.
+- English against Finnish, text by text: same claims, conditions, numbers and formulas; the added note on the subscripts H and L is right.
+- Doppler values recomputed by solving arrival times numerically: 444 and 571 Hz for the moving source, 440 and 520 Hz for the moving listener; λ_A 0.765 and 0.595 m.
+- Simulation run on the English page gives the same values; its code uses no Doppler formula.
+- Recomputed: train 341.1, 285.8 and 55.3 Hz, violin 437 Hz, moped 586 and 659 Hz, buzzer 2077 Hz (mistakes 1929 and 2012 Hz), microphones 343 m/s, siren 0.49 m.
+- Spectrum task figure with its new axis "strength": peaks at 200–1000 Hz, strongest at 400 Hz; matches the question and feedback.
+- Beat task figure: tallest at 0, 0.25, 0.50, 0.75 and 1.00 s, so 4.0 Hz.
+- Theory figures viewed: pressure maxima at the compressions, hearing range, same period T, beat period, wavefront spacing in both Doppler cases.
+- Experiments: situation and f₀ locked, only the speed varies; measured keys exist in simState.
+- Choices: exactly one correct option each; feedback names the right mechanism.
+- Peak spacing f₁ (string, open pipe) and 2f₁ (closed pipe) stated with its condition; Doppler formulas marked as further information.

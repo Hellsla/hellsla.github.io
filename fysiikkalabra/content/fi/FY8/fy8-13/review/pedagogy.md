@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3c1dd7c5d212324d
+CONTENT-HASH: 3478472809f243f4
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-batch delta review: diff only (house permission for stale reviews as deltas); soil-gamma feedback split into clearer sentences; 12,5 µSv is below a thousandth of 20 mSv, so the changed check is correct.
+- Delta, opening 1 Gy sentence: the student can follow it; the contrast (tiny warming, yet possible symptoms) still carries the argument that the harm is not heating.
+- "noin … voi jo aiheuttaa … oireita" is appropriately hedged; Finnish and the case form $1\,\text{Gy}$:n are correct.
+- No prediction or check answer is disclosed by the change; the rest stands as approved.

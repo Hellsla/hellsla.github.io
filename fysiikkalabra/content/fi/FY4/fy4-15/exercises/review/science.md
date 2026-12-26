@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b99d568ac0d1d6f3
+CONTENT-HASH: 43ffc051eb73e302
 
 ## Blocking
 
 ## Polish
-- L2-11 uses both P and P_tuuli; one symbol would be clearer.
 
 ## Checked
-- Delta: L2-09 and L2-10 keys, tolerances, solutions; answers.py agrees.
-- L2-09: 0.51 MW times 120 h = 61.2, answer 61 MWh; reading 511 kW gives 61.32 and is accepted (5 %).
-- L2-10: 1640/1020 = 1.608, answer 1.6; 1637/1017 = 1.610 is accepted.
-- Two significant figures suit a graph reading; the reason given is right.
-- Cubic model (12/9)³ = 2.37 differs because the curve bends towards rated power 1650 kW.
-- Mistakes 61320, 2.555, 511, 2.37, 1.333, 0.6213, 620 match their feedback and lie outside the tolerances.
-- Hash b99d568ac0d1d6f3 at start and end.
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.
+- Mode: delta. Judged: the reasonableness check of L1-02 and the order-of-magnitude step of L2-11. The rest was not reviewed again.
+- L1-02 recomputed: 235.4 kJ per 1000 kg. Flows of 100, 300 and 900 m³/s give 24, 71 and 212 MW, so "kymmeniä megawatteja tai jopa yli sata megawattia" is right and better than the old text.
+- L2-11 recomputed: 0.5 · 1.29 · 13.9³ = 1.73·10³ W, factor 1.7, order 10³ W. The limit √10 ≈ 3.2 (about 3) is right, and 1.7 is clearly below it.
+- The reference to the FY1 chapter was not checked against that chapter (not in the packet).
+- Hash the same at the start and the end.

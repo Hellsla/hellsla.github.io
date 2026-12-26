@@ -199,5 +199,5 @@ Moni ajattelee, että langaton laturi lähettää energiaa radioaaltojen tapaan 
 ## Tiivistelmä
 - Langaton laturi on muuntaja ilman rautasydäntä: lähetinkäämin vaihtovirran vuo indusoi vastaanotinkäämiin jännitteen $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Vuo ja jännite pienenevät jyrkästi, kun käämien väli kasvaa tai ne siirtyvät sivuun.
 - Langattomassa latauksessa osa energiasta muuttuu käämien sisäenergiaksi: eräässä laitevertailussa lataus vei noin $47\,\%$ enemmän energiaa kuin johdolla, mutta ero riippuu laitteista ja käämien kohdistuksesta.
-- Induktioliedessä kelan vaihtuva kenttä synnyttää kattilan pohjaan pyörrevirtoja, jotka lämmittävät pohjaa. Ferromagneettinen teräspohja kuumenee hyvin, alumiini ja kupari huonosti, eikä sähköä johtamaton lasi kuumene itsestään lainkaan.
+- Induktioliedessä kelan vaihtuva kenttä synnyttää kattilan pohjaan pyörrevirtoja, jotka lämmittävät pohjaa. Tavallisella induktioliedellä ferromagneettinen teräspohja kuumenee hyvin, alumiini ja kupari huonosti, eikä sähköä johtamaton lasi kuumene itsestään lainkaan.
 - Valokuidussa valo pysyy ytimessä kokonaisheijastumalla, mutta lasi vaimentaa sitä: $A = aL$ ja $A = 10\,\text{dB} \cdot \lg (P_0 : P)$. Jokainen $10\,\text{dB}$ pienentää tehon kymmenesosaan.

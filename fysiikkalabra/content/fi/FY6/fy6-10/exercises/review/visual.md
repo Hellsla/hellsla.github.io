@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: faa67adc4eee7c81
+CONTENT-HASH: ab4bc64898dc7337
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] exercises.json fy6-10-L2-05 (untouched line) — the display formula for $k$ is followed by a line that starts with a lone period (". Vastaa nanocoulombeina.") — drop the period after the closing $$ or end the sentence with inline maths.
 
 ## Checked
-- Delta (commit ca2e056400): own 360 px captures of preview fy6-10.html, L1-02 feedback for value 0.0002107 and L2-01 feedback for 0.4045; k renders as maths, no clipping. Earlier findings on unchanged text stand.
+- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-03, L2-05, L2-09, L2-10, L3-04; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -29,7 +29,7 @@ def delta(n, A, a1):                                 # prism deviation δ = α1 
     a2 = asin(sin(a1) / n); a3 = A - a2; a4 = asin(n * sin(a3)); return a1 + a4 - A
 a["fy7-11-L3-01"] = delta(1.5302, 50.0, 45.0) - delta(1.5143, 50.0, 45.0)   # Δδ = 30,80° − 29,84° = 0,966°
 b = asin(sin(80.0) / 1.332)                          # red ray at α = 80,0°: β = 47,68°
-a["fy7-11-L3-02"] = 4 * b - 2 * 80.0                 # θ = 30,7° < 42,3°: inside the bow
+a["fy7-11-L3-02"] = 4 * b - 2 * 80.0                 # θ = 30,7° < 42,2° (red edge for n = 1,332): inside the bow
 th_p = 4 * asin(sin(59.5) / 1.3315) - 2 * 59.5       # red rainbow ray (lesson table n): 42,30°
 th_v = 4 * asin(sin(58.8) / 1.3431) - 2 * 58.8       # violet rainbow ray (lesson table n): 40,63°
 a["fy7-11-L3-03"] = th_p - th_v                      # width of the bow 1,665°

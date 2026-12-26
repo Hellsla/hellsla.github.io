@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f1a7492763847102
+CONTENT-HASH: 5f7368261962b11e
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta: flask task: conservation of energy now leads directly to the equality of the coffee's energy decrease and Pt.
-- Condition and law are now in the right order; symbols, numbers and answers unchanged.
-- Judged from the packet diff; captures not opened.
+- Delta: "intensity (power per unit area)" is explained at first use and matches the task's 90 W/m².
+- Albedo principle now correctly says the share a is reflected.
+- Removing "from the table" for c in L3-01 does not break the step.
+- Answers unchanged; captures not opened.

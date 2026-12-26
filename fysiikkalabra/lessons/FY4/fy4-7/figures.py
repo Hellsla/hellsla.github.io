@@ -9,6 +9,7 @@ import herolib as H
 from herolib import grad, rnd
 
 V_COL, EK_COL, EP_COL = COLD, HEAT, GOOD
+EK_TEXT = "#b84700"     # the kinetic-energy orange as text (4,5:1 on white)
 
 
 # ---------------------------------------------------------------- opening illustration
@@ -213,9 +214,9 @@ def ek_kuvaaja():
     ax.curve(lambda v: 0.5 * v * v, 0, 4.24, EK_COL, 3.5)
     for v in (2, 4):
         ax.guide(v, 0.5 * v * v); ax.point(v, 0.5 * v * v, EK_COL)
-    f.tex(ax.X(2) - 12, ax.Y(2) - 22, r"2{,}0\,\text{J}", "end", EK_COL, bg=True)
-    f.tex(ax.X(4) - 12, ax.Y(8) - 22, r"8{,}0\,\text{J}", "end", EK_COL, bg=True)
-    f.tex(ax.X(4.24) + 10, ax.Y(9) + 10, r"E_\text{k}", "start", EK_COL)
+    f.tex(ax.X(2) - 12, ax.Y(2) - 22, r"2{,}0\,\text{J}", "end", EK_TEXT, bg=True)
+    f.tex(ax.X(4) - 12, ax.Y(8) - 22, r"8{,}0\,\text{J}", "end", EK_TEXT, bg=True)
+    f.tex(ax.X(4.24) + 10, ax.Y(9) + 10, r"E_\text{k}", "start", EK_TEXT)
     return f.svg()
 
 

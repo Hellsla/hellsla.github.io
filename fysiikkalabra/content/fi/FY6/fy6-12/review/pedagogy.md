@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: aa32f5bea7a1b257
+CONTENT-HASH: 5eb3cb28184e121c
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
 
 ## Checked
-- Full review of lesson text, inquiry sequence and exit ticket: learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
-- Changed figure "tasapotentiaali": viewed in the fresh preview at 390 px; legible, colour not alone. The later force-arrow redraw (B 815/820: arrows start at the body) was checked from the new pictures; it changes nothing the reader must work out.
-- Page captures predate the change; unchanged figures and the simulation were not re-opened.
+batch delta review: read the diff; the added request matches the model answer and criterion; Koe 2 is now core, which the conclusion's particle comparison needs, and its 390 px capture (part 1) shows the card with locked controls; viewed the listed captures as one montage; simulation not operated.

@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d0ba1c7f31edd84a
+CONTENT-HASH: 30a2c5002299c1b8
 
 ## Blocking
+- none
 
 ## Polish
-
+- none
 
 ## Checked
-- open-exercises-L2-1280 parts (scaled montage): vessel table with swapped volumes renders and matches the solution text (2.4 l : 0.8 l = 3).
-- figures.json translation change not traced to a particular capture.
+- Delta. Own element captures at 390 px from the current preview page, every solution open: L3-04 reasonableness; L3-05 whole card; L2-09 calculation.
+- Exercise figures at 390 px: L2-03, L2-08 graphs, L2-07 manometer.
+- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
+- 1280 px captures not opened for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

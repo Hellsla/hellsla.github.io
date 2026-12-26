@@ -15,7 +15,7 @@
     "**Joulen laki** $P = RI^2$",
     "Teho **sarjaan** ja **rinnan**"
    ],
-   "notes": "Paljasta käsitteet yksi kerrallaan. Kysy, mitä oppilaat muistavat luvusta Teho."
+   "notes": "Paljasta käsitteet yksi kerrallaan. Kysy, mitä opiskelijat muistavat luvusta Teho."
   },
   {
    "type": "pohdi",
@@ -59,7 +59,7 @@
      "p": "$1\\,\\text{W} = 1\\,\\text{J/s} = 1\\,\\text{V} \\cdot 1\\,\\text{A}$"
     },
     {
-     "p": "Ajassa $t$ muuttuva sähköenergia:"
+     "p": "Vakioteholla ajassa $t$ muuttuva sähköenergia:"
     },
     {
      "math": "E = Pt",
@@ -265,7 +265,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Vastukset $4\\,\\Omega$ ja $8\\,\\Omega$ ovat sarjassa $12\\,\\text{V}$:n lähteessä. Oppilas laskee vastuksen $8\\,\\Omega$ tehon:",
+     "p": "Vastukset $4\\,\\Omega$ ja $8\\,\\Omega$ ovat sarjassa $12\\,\\text{V}$:n lähteessä. Opiskelija laskee vastuksen $8\\,\\Omega$ tehon:",
      "f": false
     },
     {

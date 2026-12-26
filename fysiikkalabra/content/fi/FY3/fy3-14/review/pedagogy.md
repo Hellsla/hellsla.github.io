@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6656191a8b1efdd2
+CONTENT-HASH: 0cee27145aaca27c
 
 ## Blocking
 
 ## Polish
+- content/fi/FY3/fy3-14/inquiry.json:241 — tehtävä puhuu yhä "mittauksista", vaikka vihje sanoo nyt "kirjattu" ja luvut ovat mallin arvoja — "Kirjaa tarvittaessa molemmat tulokset taulukkoon."
 
 ## Checked
-- Delta: the principle lines in the worked example and inquiry solutions now state the insulation first, then apply conservation of energy to the heat balance; the step is followable and nothing is disclosed earlier.
-- Stages, figures and inquiry mechanics unchanged; captures not opened (wording only).
+- batch delta review: "jos vettä riittää", "ellei kaikki vesi jäädy" ja "kaiken jään" tarkentavat rajatapaukset oikein ja sopivat simulaation neljään lopputilaan; "kirjattu" on selkeä.

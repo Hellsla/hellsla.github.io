@@ -200,7 +200,7 @@ When the ice has melted, the bag contains $1.0\,\text{kg}$ of meltwater and $0.5
 \begin{aligned}
 &C = (m_\text{ice} + m_\text{j})\,c \\
 &= 1.50\,\text{kg} \cdot 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \\
-&\approx 6285\,\tfrac{\text{J}}{\text{K}}
+&= 6285\,\tfrac{\text{J}}{\text{K}}
 \end{aligned}
 ```
 When heat flows into the bag at a power of $33.6\,\text{W}$, the model says the temperature of the contents starts to rise by about $19\,\text{K}$ per hour:
@@ -230,7 +230,7 @@ but melting all the ice takes $334\,\text{kJ}$. The ice melts only partly, and t
 
 ## Summary
 - An everyday heat phenomenon is solved with energy bookkeeping: the incoming energy ($Pt$ or the quantity of heat given out by another object) is used for heating, $Q = cm\Delta T$, or for a change of state, $Q = sm$ or $Q = rm$.
-- During a change of state the temperature stays constant. Melting ice takes as much energy as heating the same amount of water by 80 kelvins.
-- The power coming through the wall of a cool bag is $P = UA\Delta T$, and the time the ice lasts is $t = sm/(UA\Delta T)$.
+- During a change of state of a pure substance the temperature stays constant, when the pressure is constant and the phases are in equilibrium. Melting ice takes as much energy as heating the same amount of water by 80 kelvins.
+- The power coming through the wall of a cool bag is $P = UA\Delta T$, and when the ice is at $0\,{}^\circ\text{C}$ and only the heat coming through the wall melts it, the time the ice lasts is $t = sm/(UA\Delta T)$.
 - The power transferred by coolant is $P = c\,(m/t)\,\Delta T$. A lower specific heat capacity needs a larger mass flow to transfer the same power.
 - In a mixing problem, first check whether the energy given out is enough to melt all the ice. When the ice is at $0\,{}^\circ\text{C}$ at the start and the energy is not enough, the temperature is $0\,{}^\circ\text{C}$.

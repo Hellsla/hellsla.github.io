@@ -221,5 +221,11 @@
   "expected": 1,
   "tol": 0,
   "note": "the picture's slowed time runs"
+ },
+ {
+  "expr": "(async () => { const W=(ms)=>new Promise(r=>setTimeout(r,ms)); const b=((t)=>[...document.querySelectorAll('#sim-root button')].find(b=>b.textContent===t))('Tauko'); if (!b) return 0; b.click(); await W(200); const a=window.simState.t; await W(500); const stopped=window.simState.t===a && b.textContent==='Käynnistä'; b.click(); await W(400); return stopped && window.simState.t!==a && b.textContent==='Tauko' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "Tauko stops the wavefronts and Käynnistä resumes it (WCAG 2.2.2)"
  }
 ]

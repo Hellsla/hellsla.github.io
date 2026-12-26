@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6c4ef90044441b83
+CONTENT-HASH: 7ddb48710e22fa5c
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json, two-mirror mistake feedback — "Toisen peilin normaali on eri suuntaan kuin ensimmäisen." — write "Toisen peilin normaali osoittaa eri suuntaan kuin ensimmäisen."
+- none
 
 ## Checked
-- contact-5, contact-6; open-exercises-1280-4; open-exercises-L2-1280-10 (the 0,5° accuracy sentence renders, layout intact).
-- New mistake feedbacks and the changed option feedback are not shown in any capture; read from the diff.
+- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-10.html with the solutions open (changed steps only).
+- Cards: 10-4, 10-15, 10-23.
+- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
+- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

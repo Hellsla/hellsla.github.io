@@ -28,7 +28,7 @@
 
 **Substitution:** $A = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{24.0\,\text{h} / 6.01\,\text{h}} = 600\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{3.9933} = 600\,\text{MBq} \cdot 0.062789 = 37.67\,\text{MBq}$
 
-**Answer:** $38\,\text{MBq}$, two significant figures, because the activity $600\,\text{MBq}$ is given with two or three significant figures.
+**Answer:** $38\,\text{MBq}$, two significant figures. The final zeros of $600\,\text{MBq}$ may or may not be significant, so the result is not stated more precisely than this.
 
 **Reasonableness:** In a day almost exactly four half-lives pass, and $600\,\text{MBq} : 16 = 37.5\,\text{MBq}$. In reality the activity is even smaller, because part of the tracer leaves in the urine.
 
@@ -219,7 +219,7 @@ $$
 
 **Answer:** about $8.9$, two significant figures like the half-value thicknesses $1.8\,\text{cm}$ and $0.27\,\text{cm}$.
 
-**Reasonableness:** The calcification is about $3.7$ half-value thicknesses, whereas soft tissue would have been about $0.56$, so beam B is halved about three more times: $2^3 = 8$. At low energy the contrast is large, and this is why even small calcifications show up in mammography.
+**Reasonableness:** The calcification is about $3.7$ half-value thicknesses, whereas soft tissue would have been about $0.56$, so beam B goes through about three more halvings than beam A: $2^3 = 8$. At low energy the contrast is large, and this is why even small calcifications show up in mammography.
 
 ## fy8-14-L3-03
 **Given:** half-value thickness of lead for photons of $511\,\text{keV}$ $d_{1/2} = 3.9\,\text{mm}$, share that gets through ${I : I_0} = 5.0\,\% = 0.050$
@@ -252,7 +252,7 @@ $$
 
 **Principle:** A positron is a charged particle, so it stops in the tissue within a few millimetres and annihilates with an electron. At that moment its momentum is almost zero, so the annihilation produces two photons that leave in opposite directions and have the same energy $E_\gamma = m_e c^2 = 511\,\text{keV}$.
 
-**Model answer:** The positron annihilates with an electron into two photons in opposite directions, and the line segment joining them passes through the source. The detector registers the photons at the same time, and the source lies on this segment. The intersection of many segments reveals the position of the tracer.
+**Model answer:** The positron annihilates with an electron into two photons in opposite directions, and the line segment joining them passes through the source. The detector registers the photons at the same time, and the source lies on this segment. An image calculated from many segments reveals the position of the tracer.
 
 The detector does not register the positron itself, because it stops in the tissue; it is electrically charged and does not travel straight out. The energy of the photons is always $511\,\text{keV}$, so it does not tell the depth but only that an annihilation has taken place.
 

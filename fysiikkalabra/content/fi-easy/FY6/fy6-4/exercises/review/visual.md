@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 06a973f53b8a2f18
+CONTENT-HASH: de665ed6535c4ac2
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- [Minor] solutions fy6-4 L2-05, L3-04 — part labels a), b), c) run on inside or at the end of a paragraph — start each part on its own line.
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px captures from preview/fi-easy (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed answer-box sentence of the task card.
-- The added "exact" flag changes no visible text; wrong-number feedback not triggered.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-4 L1-02, L1-05, L1-08, L2-04, L2-05, L2-07, L2-08, L2-09, L3-04, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

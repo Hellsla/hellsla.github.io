@@ -129,7 +129,7 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$ and then $\lambda_\text{max} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5.4468 \cdot 10^{-19}\,\text{J}} = 3.6470 \cdot 10^{-7}\,\text{m} = 364.70\,\text{nm}$
-**Answer:** $364\,\text{nm}$. The question is the greatest wavelength that works, so $364.70\,\text{nm}$ is rounded down. Three significant figures like the energy $13.6\,\text{eV}$.
+**Answer:** $364\,\text{nm}$. The question is the greatest wavelength that works, so $364.70\,\text{nm}$ is rounded down: a photon of $365\,\text{nm}$, for example, would no longer have enough energy. Three significant figures like the energy $13.6\,\text{eV}$.
 **Reasonableness:** The energy $3.4\,\text{eV}$ is slightly above the energy of a photon of violet light, so the wavelength is just outside the visible range, in the ultraviolet (UVA). Visible light with a longer wavelength does not release an electron from the shell $n = 2$.
 
 ## fy8-5-L3-01
@@ -295,15 +295,15 @@ $$
 
 **Conversions:** None are needed, because the length is in metres and the speed in $\text{m/s}$.
 
-**Substitution:** a) In the state $m = 1$ the wavelength is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{1} = 1.60\,\text{m}$, in the state $m = 2$ it is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{2} = 0.80\,\text{m}$ and in the state $m = 3$ it is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{3} = 0.533\,\text{m}$. b) In the state $m = 1$ the frequency is $f_1 = \dfrac{64\,\text{m/s}}{1.60\,\text{m}} = 40\,\text{Hz}$, in the state $m = 2$ it is $f_2 = \dfrac{64\,\text{m/s}}{0.80\,\text{m}} = 80\,\text{Hz}$ and in the state $m = 3$ (two nodes) it is $f_3 = \dfrac{64\,\text{m/s}}{0.5333\,\text{m}} = 120\,\text{Hz}$.
+**Substitution:** a) In the state $m = 1$ the wavelength is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{1} = 1.6\,\text{m}$, in the state $m = 2$ it is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{2} = 0.80\,\text{m}$ and in the state $m = 3$ it is $\lambda = \dfrac{2 \cdot 0.80\,\text{m}}{3} = 0.53\,\text{m}$. b) In the state $m = 1$ the frequency is $f_1 = \dfrac{64\,\text{m/s}}{1.6\,\text{m}} = 40\,\text{Hz}$, in the state $m = 2$ it is $f_2 = \dfrac{64\,\text{m/s}}{0.80\,\text{m}} = 80\,\text{Hz}$ and in the state $m = 3$ (two nodes) it is $f_3 = \dfrac{64\,\text{m/s}}{0.5333\,\text{m}} = 120\,\text{Hz}$.
 
 **Answer:** the frequency of the state with two nodes is $120\,\text{Hz}$, two significant figures like the speed $64\,\text{m/s}$.
 
-a) The wavelengths are $1.60\,\text{m}$, $0.80\,\text{m}$ and $0.533\,\text{m}$.
+a) The wavelengths are $1.6\,\text{m}$, $0.80\,\text{m}$ and $0.53\,\text{m}$.
 
 b) The frequencies are $40\,\text{Hz}$, $80\,\text{Hz}$ and $120\,\text{Hz}$.
 
-c) As the number of nodes increases, more antinodes fit on the string, so the wavelength gets shorter and the frequency grows: the wavelengths $1.60\,\text{m}$, $0.80\,\text{m}$ and $0.533\,\text{m}$ give the frequencies $40\,\text{Hz}$, $80\,\text{Hz}$ and $120\,\text{Hz}$.
+c) As the number of nodes increases, more antinodes fit on the string, so the wavelength gets shorter and the frequency grows: the wavelengths $1.6\,\text{m}$, $0.80\,\text{m}$ and $0.53\,\text{m}$ give the frequencies $40\,\text{Hz}$, $80\,\text{Hz}$ and $120\,\text{Hz}$.
 
 The state of the electron in an atom is also described by a standing wave, so only certain wave shapes are possible and the energy is quantised. In the hydrogen atom, the more nodes, the greater the energy, just as on a string the more nodes, the higher the frequency.
 
@@ -360,7 +360,7 @@ c) the slope is $13.6\,\text{eV}$, and it is the constant of the energy-level fo
 
 d) about $397\,\text{nm}$.
 
-**Reasonableness:** The slope $13.6\,\text{eV}$ equals the constant of the energy-level formula, and the line passes through the origin, as $E_\text{f} = 13.6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ requires. The predicted wavelength $397\,\text{nm}$ is shorter than $410.6\,\text{nm}$ of the fourth line, and the lines get closer together towards the limit where $n \to \infty$: then $E_\text{f} = \tfrac{13.6\,\text{eV}}{4} = 3.40\,\text{eV}$ and $\lambda = 365\,\text{nm}$.
+**Reasonableness:** The slope $13.6\,\text{eV}$ equals the constant of the energy-level formula, and the line passes through the origin, as $E_\text{f} = 13.6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ requires. The predicted wavelength $397\,\text{nm}$ is shorter than $410.6\,\text{nm}$ of the fourth line, and the lines get closer together towards the limit where $n \to \infty$: then $E_\text{f} = \tfrac{13.6\,\text{eV}}{4} = 3.40\,\text{eV}$ and $\lambda = 364\,\text{nm}$. The limit $364.70\,\text{nm}$ is rounded down, like the greatest wavelength of a photon that removes an electron from the shell $n = 2$.
 
 The lines are separate, because the allowed states of the electron are standing waves and the energy is quantised.
 

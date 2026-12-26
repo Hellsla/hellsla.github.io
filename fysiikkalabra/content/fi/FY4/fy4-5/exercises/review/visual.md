@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 304a8a21e0882d98
+CONTENT-HASH: 13e35375a1b0dd0a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] L2-05, L2-07, L3-04 — degrees written as $60\,{}^\circ$ render "60 °" with a gap, unlike $30^\circ$ elsewhere — write $60^\circ$.
-- [Minor] 6-18 solution figure (lift scene) — the label N̄ touches the box edge and the box is very narrow at 390 px — widen the box or move the label.
+- [Minor] 6-21 (L3-04, unchanged, earlier polish) — $30\,{}^\circ$ renders "30 °" with a gap — write $30^\circ$.
 
 ## Checked
-- contact-5…8 (all three levels, every solution open, 1280 px).
-- Own 390 px captures of the diagrams of 6-3, 6-7, 6-12, 6-14, 6-16, 6-18, 6-20, 6-21: nothing clipped, forces red, v blue, a orange.
-- All task texts, options and feedback read in exercises.json.
+- Delta: own 390 px captures from preview/ of 6-21 (L3-04) and 6-17 (L2-08), solutions open; 6-17 also at 1280 px.
+- Both changed sentences render; the 6-17 solution diagram does show $\overline{F}_1$ and $\overline{F}_2$ in the task picture's directions and length ratio, as the new sentence says.
+- No .katex-error, no horizontal overflow.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

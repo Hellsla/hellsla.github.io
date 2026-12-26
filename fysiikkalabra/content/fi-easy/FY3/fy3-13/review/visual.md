@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 423dab7b6462dbbf
+CONTENT-HASH: b01201d461065eff
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] inquiry.json — "ääriviiva" means an outline ("Kelpaako suora ääriviivaksi?", "kaksi ääriviivaa"; unchanged text) — use "äärisuora" or "jyrkin ja loivin suora".
-- [Minor] stage-tutki-390-3, "Kuinka tarkka tulos on?" figure (unchanged) — the enlarge button covers "suora" in the label "jyrkin suora"; "jyrkin" and the paragraph still identify the line — move the label left.
+- [Minor] lesson.md, after the $\Delta\theta_0$ formula — "Tämä sopii" follows the sentence on the result's form, and "suurempaa poikkeamaa siitä" is terse — "Puolet välin pituudesta sopii epävarmuudeksi, kun parhaan suoran arvo on lähellä välin keskikohtaa. Muuten käytä epävarmuutena parhaan suoran arvon suurempaa etäisyyttä välin päistä."
 
 ## Checked
-- Delta: top-390, intro-1280, stage-herata-390, stage-selita-390-1, fig-1-390, fig-row-1280, stage-tutki-390-1..4.
-- The changed worked solution and s1/s2 aria-label were read from the diff.
-- Contact sheets were not opened.
+- batch delta review: fig-1..4, 6..8-390, fig-row-1280, theory-1280-1..3, stage-tarkista-390-1..3 (changed choice); the reworded feedback is hidden until answered, read from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

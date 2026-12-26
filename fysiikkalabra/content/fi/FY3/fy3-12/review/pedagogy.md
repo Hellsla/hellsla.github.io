@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 31fe111c7441bb99
+CONTENT-HASH: 4636a59a5302afef
 
 ## Blocking
-None.
 
 ## Polish
-- Hook: after removing ”Maassa sama ero näkyy pienessä mittakaavassa” the jump from the Moon to the winter night is abrupt; add ”Maassakin yön kylmeneminen riippuu taivaasta.”
+- none
 
 ## Checked
-batch delta review: hook, name swap, shortened virhe option.
+- batch delta review: the added model/measurement request matches its criterion and model answer; figures legible.

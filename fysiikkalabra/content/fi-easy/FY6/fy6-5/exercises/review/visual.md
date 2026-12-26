@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5755ce36733da7da
+CONTENT-HASH: 8b2a9ab7d41ccea6
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] L3-05 feedback: "kuormaa, joka on R₂:n rinnalla" uses a plain Unicode subscript; write "$R_2$:n rinnalla".
+- none
 
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L1-08, L2-02, L3-01, L3-03, L3-05), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-5 L1-01, L1-04, L1-08, L2-07, L2-08, L3-02, L3-03, L3-04, L3-05.
+- no horizontal overflow, no KaTeX error on these.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

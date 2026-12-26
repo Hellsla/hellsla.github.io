@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c32ff3a84fb9ce8b
+CONTENT-HASH: df5b5c15626a95fc
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] sim description under the controls (sim-390; unchanged text) — "Vasemmalla … oikealla" does not match the phone layout, where the force diagram is below the path — name the two parts without relying on left and right.
 
 ## Checked
-- Delta: experiment 1 question, hints and solution (wet asphalt).
-- The opened question rendered at 390 px from the current preview: hints, force diagram, substitution chain, answer and reasonableness legible, nothing clipped. Downward rounding is explained.
+- Delta (orange canvas text colour). Opened: sim-390 and sim-1280.
+- The orange acceleration labels read clearly on the grass and the pale diagram panel, still match the orange arrows and stay distinct from the red force and blue velocity labels; layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

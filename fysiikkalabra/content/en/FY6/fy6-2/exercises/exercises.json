@@ -156,7 +156,10 @@
       "text": "The voltage of the same battery is measured twice. On the range $2\\,\\text{V}$ (resolution $0.001\\,\\text{V}$) the display shows $1.234\\,\\text{V}$ and on the range $20\\,\\text{V}$ (resolution $0.01\\,\\text{V}$) $1.23\\,\\text{V}$. On both ranges the error limit is $\\pm(0.5\\,\\% + 2\\ \\text{digits})$. How many times as large is the error limit of the range $20\\,\\text{V}$ compared with the error limit of the range $2\\,\\text{V}$?",
       "answer": 3.2,
       "unit": "",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+       {"value": 3.75, "feedback": "You rounded the error limits before the next step. Calculate the ratio from the unrounded error limits and round only the final result."}
+      ]
     },
     {
       "id": "fy6-2-L2-04",
@@ -349,13 +352,16 @@
       "text": "Two students measure the voltage of the same power supply on the range $20\\,\\text{V}$ (resolution $0.01\\,\\text{V}$).\n\nMeter A shows $5.02\\,\\text{V}$, and its error limit is $\\pm(0.5\\,\\% + 2\\ \\text{digits})$. The cheaper meter B shows $5.14\\,\\text{V}$, and its error limit is $\\pm(1.5\\,\\% + 3\\ \\text{digits})$. The readings differ by $0.12\\,\\text{V}$.\n\nHow large is the sum of the error limits of the meters? Can it be said on the basis of the difference of the readings that one meter is faulty? Give the sum in volts.",
       "answer": 0.1522,
       "unit": "V",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+       {"value": 0.16, "feedback": "You rounded the error limits before the next step. Calculate the sum from the unrounded error limits and round only the final result."}
+      ]
     },
     {
       "id": "fy6-2-L3-03",
       "level": 3,
       "text": "A student wants to measure the current passing through a lamp. The student turns the selector of a multimeter to the current range $200\\,\\text{mA}$ and presses the test leads to both terminals of the lamp, in the same way as when measuring voltage. The circuit has only a battery and a lamp.\n\nThe lamp goes out for a moment and then lights up again, and the display of the meter stays at zero.\n\nExplain what happened in the circuit and why the lamp went out only for a moment, and tell how the current should have been measured.",
-      "answer": "An ammeter was connected in parallel with the lamp. Its resistance is very small, so the current passed through the meter past the lamp and became large: the lamp went out until the fuse of the meter blew. The blown fuse interrupted the current through the meter, so the meter was left out of the circuit: the lamp lit up again and the display stayed at zero. An ammeter is connected in series: the circuit is opened and the meter is placed in the gap.",
+      "answer": "An ammeter was connected in parallel with the lamp. Its resistance is very small, so the current passed through the meter past the lamp and became so large that the battery could not keep up its voltage: the lamp went out until the fuse of the meter blew. The blown fuse interrupted the current through the meter, so the meter was left out of the circuit: the lamp lit up again and the display stayed at zero. An ammeter is connected in series: the circuit is opened and the meter is placed in the gap.",
       "unit": "",
       "tolerance": 0.02
     },

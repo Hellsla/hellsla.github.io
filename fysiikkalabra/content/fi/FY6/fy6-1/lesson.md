@@ -36,12 +36,12 @@
 Kaikki aine koostuu atomeista, joissa on positiivisesti varattuja protoneja ja negatiivisesti varattuja elektroneja. Varaukset vaikuttavat toisiinsa **sähköisellä vuorovaikutuksella**: samanmerkkiset varaukset hylkivät toisiaan ja erimerkkiset vetävät toisiaan puoleensa. Tavallisessa kappaleessa protoneja ja elektroneja on yhtä paljon, joten kappale on sähköisesti neutraali. Kun varauksia saadaan liikkumaan samaan suuntaan, syntyy **sähkövirta**. Sähkövirta on siis varauksen liikettä, ja sen avulla sähköinen vuorovaikutus siirtää energiaa paristosta lamppuun.
 
 ### Johteet ja eristeet
-Aine, jossa varaukset pääsevät liikkumaan, on **johde**. Metalleissa osa elektroneista ei ole sidottu yksittäiseen atomiin, vaan ne liikkuvat vapaasti metalli-ionien välissä. Näitä kutsutaan vapaiksi elektroneiksi. Siksi kupari, alumiini ja muut metallit johtavat hyvin sähköä. Aine, jossa varaukset eivät pääse liikkumaan, on **eriste**: muovi, kumi, lasi ja kuiva puu. Sähköjohdossa on kuparinen johdin, jonka ympärillä on muovinen eristekuori. Eriste estää virtaa kulkemasta sinne, minne sen ei kuulu kulkea.
+Aine, jossa varaukset pääsevät liikkumaan, on **johde**. Metalleissa osa elektroneista ei ole sidottu yksittäiseen atomiin, vaan ne liikkuvat vapaasti metalli-ionien välissä. Näitä kutsutaan vapaiksi elektroneiksi. Siksi kupari, alumiini ja muut metallit johtavat hyvin sähköä. Aine, jossa varaukset eivät pääse liikkumaan vapaasti paikasta toiseen, on **eriste**: muovi, kumi, lasi ja kuiva puu. Jokaisen molekyylin varaukset voivat kuitenkin siirtyä hieman: molekyyli polarisoituu. Sähköjohdossa on kuparinen johdin, jonka ympärillä on muovinen eristekuori. Eriste estää virtaa kulkemasta sinne, minne sen ei kuulu kulkea.
 
 ```pysahdy
 Sähkömies käyttää jännitetyöhön tehtyjä, ehjiä eristäviä käsineitä. Miksi niiden kumi suojaa sähkövirralta?
 ---
-Kumi on eriste: sen varaukset eivät pääse liikkumaan, joten virta ei pääse käsineen läpi.
+Kumi on eriste: sen varaukset eivät pääse liikkumaan vapaasti, joten virta ei pääse käsineen läpi.
 ```
 
 ### Virtapiiri
@@ -106,7 +106,7 @@ Sähkövirta kertoo, kuinka suuri varaus kulkee johtimen poikkileikkauksen läpi
 ```kaavat
 sähkövirta :: I = \frac{Q}{t}
 ```
-missä $I$ on sähkövirta ($\text{A}$), $Q$ poikkileikkauksen läpi kulkenut varaus ($\text{C}$) ja $t$ aika ($\text{s}$). Varauksen yksikkö on coulombi $\text{C}$ ja virran yksikkö ampeeri $\text{A}$. Virta on $1\,\text{A}$, kun poikkileikkauksen läpi kulkee joka sekunti varaus $1\,\text{C}$, eli $1\,\text{A} = 1\,\text{C/s}$. Kun virta tunnetaan, kulkenut varaus saadaan tulona $Q = It$.
+missä $I$ on sähkövirta ($\text{A}$), $Q$ poikkileikkauksen läpi ajassa $t$ kulkenut varaus ($\text{C}$) ja $t$ aika ($\text{s}$). Varauksen yksikkö on coulombi $\text{C}$ ja virran yksikkö ampeeri $\text{A}$. Virta on $1\,\text{A}$, kun poikkileikkauksen läpi kulkee joka sekunti varaus $1\,\text{C}$, eli $1\,\text{A} = 1\,\text{C/s}$. Kun virta tunnetaan, kulkenut varaus saadaan tulona $Q = It$. Jos virta vaihtelee, $I = \tfrac{Q}{t}$ antaa ajan $t$ keskivirran.
 
 <svg data-fig="virta" viewBox="0 0 600 320" role="img" aria-label="Kuparijohdin suurennettuna. Johdon keskellä on katkoviivalla piirretty poikkileikkaus. Sinisiä elektroneja on koko johdossa, ja ne liikkuvat vasemmalle poikkileikkauksen läpi. Oikealla ylhäällä sekuntikello. Violetti nuoli johdon yläpuolella osoittaa oikealle ja on merkitty I. Merkinnät: ajassa t poikkileikkauksen läpi kulkee varaus Q. Kaavakuva, ei mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-1-virta.webp" x="3.7" y="0" width="594.1" height="325.5" preserveAspectRatio="none"/>
@@ -220,9 +220,9 @@ Q &= I t \\
 Moni ajattelee, että lamppu kuluttaa sähkövirtaa, joten lampun jälkeen johdossa kulkisi vähemmän virtaa kuin ennen lamppua. Näin ei ole: sama varaus, joka tulee lamppuun, lähtee siitä ja palaa paristoon, joten virta on yhtä suuri lampun molemmin puolin. Lamppu muuttaa varauksen kuljettamaa sähköistä energiaa valoksi ja hehkulangan sisäenergiaksi. Toinen virhekäsitys on, että elektronit lähtevät paristosta ja kulkevat lamppuun asti ennen kuin lamppu syttyy. Johto on kuitenkin valmiiksi täynnä vapaita elektroneja, ja ne alkavat liikkua kaikkialla piirissä lähes samanaikaisesti.
 
 ## Tiivistelmä
-- Sähkövirta on varauksen liikettä. Metallijohtimessa liikkuvat vapaat elektronit; eristeessä varaukset eivät pääse liikkumaan.
+- Sähkövirta on varauksen liikettä. Metallijohtimessa liikkuvat vapaat elektronit; eristeessä varaukset eivät pääse liikkumaan vapaasti.
 - Virta kulkee vain suljetussa virtapiirissä. Sama virta kulkee lampun läpi ja palaa paristoon: virta ei kulu. Paristosta kuluu energiaa, ei varausta.
-- Sähkövirta on $I = \tfrac{Q}{t}$, yksikkö ampeeri, $1\,\text{A} = 1\,\text{C/s}$. Varaus on $Q = Ne$, missä $e = 1{,}602 \cdot 10^{-19}\,\text{C}$.
+- Sähkövirta on $I = \tfrac{Q}{t}$, yksikkö ampeeri, $1\,\text{A} = 1\,\text{C/s}$; vaihtelevalla virralla kaava antaa keskivirran. Varaus on $Q = Ne$, missä $e = 1{,}602 \cdot 10^{-19}\,\text{C}$.
 - Jännite on siirtynyt energia varausyksikköä kohti, $U = \tfrac{E}{Q}$, yksikkö voltti, $1\,\text{V} = 1\,\text{J/C}$.
 - Sovittu virran suunta on ulkoisessa piirissä plusnavasta miinusnapaan; elektronit liikkuvat vastakkaiseen suuntaan.
 - Kytkentäkaaviossa komponentit piirretään piirrosmerkeillä ja johtimet suorina viivoina. Kytkin piirretään avoimena (vipu irti) tai suljettuna (vipu kosketuksissa).

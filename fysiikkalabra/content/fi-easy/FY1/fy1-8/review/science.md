@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5e8bbaca27a5a33c
+CONTENT-HASH: 60bf1923ef2f011a
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- batch delta review: $0{,}60\cdot0{,}2:0{,}050=2{,}4\,\text{m}$ right; the fair-test, percentage and hypothesis choices each keep exactly one correct option, and the changed wrong options are wrong for the reason their feedback gives; hash the same at start and end.
+batch delta review: recomputed 1.7/0.42 = 4.05 s, 0.2/4.05 = 4.9 %, 0.50/0.42 = 1.19 s, 0.2/1.19 = 16.8 % (17 %). Calling them calculator values used for comparing with the limit agrees with the lesson's one-figure rounding rule; the conclusions hold.

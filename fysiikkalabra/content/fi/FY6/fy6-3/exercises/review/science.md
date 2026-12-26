@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 71f9066adcb82697
+CONTENT-HASH: a45ffee2b9afecb2
 
 ## Blocking
 None.
@@ -8,5 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta: the slope of a straight U(I) graph through the origin is U : I, the resistance; the condition "through the origin" is stated.
-- The changed wording leaves the answers and tolerances as they were.
+- Delta review: the diff and the tasks it touches read; hash the same at the start and the end.
+- Changed exercise numbers recomputed with my own formulas; they agree with solutions.md and answers.py.
+- Mistake values are the results of the errors their feedback names.
+- Answers, tolerances, units and mistake values compared by script in fi, fi-easy and en: identical.
+- answers.py run; answers of tasks outside the diff were printed, not recomputed.

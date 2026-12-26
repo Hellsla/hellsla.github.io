@@ -102,7 +102,7 @@ The factor $6.3$ is above $3$, so it rounds up and the order of magnitude is $10
 **Principle:** The maxima are symmetric on both sides of the central maximum, so the first maximum is half of the separation of the dots from the central maximum. The angle comes from the right-angled triangle, the grating spacing from the grating equation and the line density from the grating spacing.
 **Formula:** $$\begin{aligned} \tan\theta &= \frac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \frac{k\lambda}{\sin\theta} \\ d &= \frac{1\,\text{mm}}{N} \\ N &= \frac{1\,\text{mm}}{d} \end{aligned}$$
 **Conversions:** $x = 66.8\,\text{cm} : 2 = 33.4\,\text{cm} = 33.4 \cdot 0.01\,\text{m} = 0.334\,\text{m}$, $532\,\text{nm} = 532 \cdot 10^{-9}\,\text{m}$ and $1\,\text{mm} = 1 \cdot 10^{-3}\,\text{m}$.
-**Substitution:** $\theta = \tan^{-1}\dfrac{0.334\,\text{m}}{1.00\,\text{m}} = 18.47^\circ$, $d = \dfrac{532 \cdot 10^{-9}\,\text{m}}{\sin 18.47^\circ} = \dfrac{532 \cdot 10^{-9}\,\text{m}}{0.3168} = 1.679 \cdot 10^{-6}\,\text{m}$ and $N = \dfrac{1 \cdot 10^{-3}\,\text{m}}{1.679 \cdot 10^{-6}\,\text{m}} = 595.5$
+**Substitution:** $\theta = \tan^{-1}\dfrac{0.334\,\text{m}}{1.00\,\text{m}} = 18.47^\circ$, $d = \dfrac{532 \cdot 10^{-9}\,\text{m}}{\sin 18.47^\circ} = \dfrac{532 \cdot 10^{-9}\,\text{m}}{0.3168} = 1.6793 \cdot 10^{-6}\,\text{m}$ and $N = \dfrac{1 \cdot 10^{-3}\,\text{m}}{1.6793 \cdot 10^{-6}\,\text{m}} = 595.5$
 **Answer:** about $595$ lines per millimetre, three significant figures like the distances. The grating is probably the manufacturer's $600$-line-per-millimetre grating, and the difference is due to measurement uncertainty.
 **Reasonableness:** With $600$ lines per millimetre the first maximum of green light is at an angle of $18.6^\circ$, which is close to the obtained $18.5^\circ$. Check: $$\begin{aligned} &1.679\,\mu\text{m} \cdot 0.3168 \\ &= 0.532\,\mu\text{m} \end{aligned}$$.
 
@@ -269,7 +269,7 @@ A grating spacing of $0.250\,\text{mm}$ means only $4$ lines per millimetre, so 
 **Principle:** The evenly spaced tracks of a DVD act as a reflection grating: the reflected maxima of perpendicularly incident light follow the grating equation $d\sin\theta = k\lambda$.
 
 The cardboard is parallel to the disc, that is perpendicular to the incident beam, so the angle is obtained from a right triangle. A maximum is half of the distance $2x$ away from the hole.
-**Formula:** $$\begin{aligned} x &= \frac{2x}{2} \\ \tan\theta &= \frac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \frac{\lambda}{\sin\theta} \end{aligned}$$
+**Formula:** $$\begin{aligned} \tan\theta &= \frac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \frac{\lambda}{\sin\theta} \end{aligned}$$
 **Conversions:** $532\,\text{nm} = 0.532\,\mu\text{m}$; for the angle it is enough that $x$ and $L$ are in the same unit (centimetres).
 **Substitution:** a) The angles are $\theta_1 = \tan^{-1}\dfrac{4.15}{4.0} = 46.05^\circ$, $\theta_2 = \tan^{-1}\dfrac{6.25}{6.0} = 46.17^\circ$, $\theta_3 = \tan^{-1}\dfrac{8.35}{8.0} = 46.23^\circ$ and $\theta_4 = \tan^{-1}\dfrac{10.45}{10.0} = 46.26^\circ$. From them $d_1 = \dfrac{0.532\,\mu\text{m}}{\sin 46.05^\circ} = 0.7389\,\mu\text{m}$, $d_2 = 0.7375\,\mu\text{m}$, $d_3 = 0.7368\,\mu\text{m}$ and $d_4 = 0.7363\,\mu\text{m}$. The sum is $2.9495\,\mu\text{m}$, so $d_\text{avg} = 2.9495\,\mu\text{m} : 4 = 0.7374\,\mu\text{m}$.
 
@@ -278,7 +278,7 @@ b) For the second order $\sin\theta_2 = 2 \cdot 0.532\,\mu\text{m} : 0.7374\,\mu
 The zeroth-order reflection returns along the path of the perpendicularly incident beam through the hole towards the laser, so no dot forms on the cardboard at $k = 0$.
 
 c) $\dfrac{0.7374 - 0.74}{0.74} \cdot 100\,\% = -0.36\,\%$.
-**Answer:** $0.74\,\mu\text{m}$, two significant figures like the distance $2x$ (a more precise intermediate result is $0.737\,\mu\text{m}$). No second-order maximum forms, because the value of the sine, $1.44$, is greater than $1$.
+**Answer:** $0.74\,\mu\text{m}$, two significant figures like the distances $L$ (for example $4.0\,\text{cm}$) (a more precise intermediate result is $0.737\,\mu\text{m}$). No second-order maximum forms, because the value of the sine, $1.44$, is greater than $1$.
 
 Two dots of light are seen on the cardboard (the maxima $k = \pm 1$); the zeroth-order reflection returns through the hole towards the laser, so there are three maxima ($k = 0, \pm 1$) but two dots. The mean is $0.36\,\%$ smaller than the reference value.
 **Reasonableness:** The wavelength is only about $0.7$ times the track spacing, so $\sin\theta_1 = 0.532 : 0.7374 = 0.72$ and the angle $46^\circ$ is possible; the maximum is further to the side than $L$ ($\tan 46^\circ = 1.04$). Different values of $L$ give almost the same $d$, so the data is consistent.
@@ -311,7 +311,7 @@ Its position is read on the scale: the spot is between $60\,\text{cm}$ and $80\,
 **Asked:** the line density $N$ of the grating in lines per millimetre
 **Principle:** Red is deviated most, so the outer edge of the spectrum is the first-order maximum of red. Its angle follows from the right-angled triangle on the screen through the tangent, the grating spacing from the grating equation, and the line density is the reciprocal of the spacing.
 **Reading the figure:** The white central maximum is at the zero of the scale. The outer edge of the spectrum is the red edge; it is on the scale between $15\,\text{cm}$ and $20\,\text{cm}$, a little under $18\,\text{cm}$: $x \approx 17.8\,\text{cm}$ (reading accuracy about $\pm 0.3\,\text{cm}$). The inner edge is violet at about $10\,\text{cm}$.
-**Formula:** $$\begin{aligned} \tan\theta &= \frac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \frac{k\lambda}{\sin\theta} \\ N &= \frac{1}{d} \\ &= \frac{\sin\theta}{k\lambda} \end{aligned}$$ Here $N$ is the number of lines per unit length.
+**Formula:** $$\begin{aligned} \tan\theta &= \frac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \frac{k\lambda}{\sin\theta} \\ N &= \frac{1\,\text{mm}}{d} \end{aligned}$$ Here $N$ is the number of lines per millimetre.
 **Conversions:** $x = 17.8\,\text{cm} = 0.178\,\text{m}$, $700\,\text{nm} = 7.00 \cdot 10^{-7}\,\text{m}$ and $1\,\text{mm} = 1 \cdot 10^{-3}\,\text{m}$.
 **Substitution:** $\theta = \tan^{-1}\dfrac{0.178\,\text{m}}{1.00\,\text{m}} = 10.09^\circ$, $d = \dfrac{7.00 \cdot 10^{-7}\,\text{m}}{\sin 10.09^\circ} = \dfrac{7.00 \cdot 10^{-7}\,\text{m}}{0.1752} = 3.99 \cdot 10^{-6}\,\text{m}$ and $N = \dfrac{1 \cdot 10^{-3}\,\text{m}}{3.99 \cdot 10^{-6}\,\text{m}} = 250$ lines per millimetre
 **Answer:** $250$ lines per millimetre, three significant figures like the distance $L$ and the read position.

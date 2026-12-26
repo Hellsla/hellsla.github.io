@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 0abb4cfb9b2e24e6
+CONTENT-HASH: 99d9e77ec02fd073
 
 ## Blocking
 None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta packet read: previous report and diff; koe-1 to koe-3 and predictions compared in the Finnish inquiry.json.
-- Three decimals in the tables for I and U match the values quoted in hints, feedback and the model answer; the slope calculation stays followable.
-- No captures or simulation opened.
+batch delta review: read the diff; the added "Kerro myös" sentence is clear and matches the model answer and the existing criterion; viewed the listed captures as one montage; simulation not operated.

@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 93fef00823f88b99
+CONTENT-HASH: 43b2702f9d06a573
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json, tarkistus-2 (hint 2, mistake 0,333 and the solution) — "Kvarkin d̄ varaus" calls an antiquark a quark in the very item that tests the difference — "Antikvarkin d̄ varaus".
-- inquiry.json:11 — "Massa ja energia ovat sama asia eri muodossa" is loose — "Massaa vastaa energia E = mc²".
-- Figure skaalat — a faint outline of the removed sixth electron remains at the lower left of the atom; no wrong physics — clean the picture (carried).
+- inquiry.json:290 (tarkistus-1, gluon option) — "Elektroni on lepton" — "Elektroni on leptoni".
+- inquiry.json (tarkistus-2: hint 2, mistake 0,333, solution) — "Kvarkin d̄ varaus" calls an antiquark a quark — "Antikvarkin d̄ varaus" (carried).
+- inquiry.json (prior) — "Massa ja energia ovat sama asia eri muodossa" is loose — "Massaa vastaa energia E = mc²" (carried).
+- lesson.md:323 (Yleinen virhekäsitys) — "massa muuttuu kokonaan säteilyn energiaksi" holds for an electron and a positron; heavier pairs also give other particles — start with "elektronin ja positronin annihilaatiossa".
 
 ## Checked
-- Every line that differs from the fi version read; numbers, reactions and right options are the same as in fi.
-- Changes since the last PASS: the pictures of the hero and `skaalat`.
-- Hero and `skaalat` viewed: they agree with their alt texts; five electrons and five protons, proton uud.
-- The other five figures viewed: charges, 511 keV, 1,022 MeV and the W⁻ vertex right.
-- Recomputed: neutron decay 0,782 MeV; pion decay 33,912 MeV and its mistakes; muon/electron 207; force ratio 1,2·10³⁶; quark masses 1 % of the proton's.
-- q, B and L summed for every reaction of the tables, the electron capture and the exit ticket: as stated.
-- Conditions kept in the easier text: conservation laws necessary, not always sufficient; proton decay not observed.
-- Hash the same at the start and the end. Not checked from sources: PDG values, the proton lifetime limit.
+- Recomputed: neutron decay 0,782 MeV; pion decay 33,912 MeV, mistakes 245,2 and 139,6, ratio 43; muon/electron 207; force ratio 1,2·10³⁶; quark masses 1 % of the proton's; pair production 1,022 MeV.
+- q, B and L summed for all table reactions, the electron capture and the exit ticket: as stated, one broken law named correctly for each unobserved reaction.
+- Quark charges: every wrong model of ennuste-1 fails as its feedback says; Δ⁺⁺, Δ⁻, π⁺, π⁻ and D⁺ right.
+- Conditions stated: Q > 0 and conservation necessary, not always sufficient; B and L not absolute; proton decay not observed.
+- Mediators, ranges, Higgs couplings (neutrinos not claimed) and d → u + W⁻ right.
+- All seven figures viewed: charges, 511 keV, hf ≥ 1,022 MeV, photon exchange and W⁻ vertex right, scales marked schematic.
+- Every choice has one correct option.
+- Not checked from sources: PDG values.
+- Hash the same at the start and the end.

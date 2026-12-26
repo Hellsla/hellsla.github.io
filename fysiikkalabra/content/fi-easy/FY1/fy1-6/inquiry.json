@@ -66,7 +66,7 @@
         },
         {
           "text": "Noin $30\\,\\text{m/s}$, koska nopeus kasvaa joka sekunti saman verran.",
-          "feedback": "Mallin arvot tukevat tätä: taulukossa nopeus kasvaa joka sekunti noin $9{,}81\\,\\text{m/s}$, joten kolmessa sekunnissa se on noin $29{,}4\\,\\text{m/s}$.",
+          "feedback": "Mallissa käy juuri näin: taulukossa nopeus kasvaa joka sekunti noin $9{,}81\\,\\text{m/s}$, joten kolmessa sekunnissa se on noin $29{,}4\\,\\text{m/s}$.",
           "correct": true
         },
         {
@@ -98,7 +98,7 @@
         },
         {
           "text": "Pallojen nopeudet ovat yhtä suuret.",
-          "feedback": "Mallin arvot tukevat tätä: kun massa $m_\\text{B}$ muuttuu, pallon B nopeus ei muutu ja on sama kuin pallon A nopeus, noin $29{,}4\\,\\text{m/s}$.",
+          "feedback": "Mallissa käy juuri näin: kun massa $m_\\text{B}$ muuttuu, pallon B nopeus ei muutu ja on sama kuin pallon A nopeus, noin $29{,}4\\,\\text{m/s}$.",
           "correct": true
         },
         {
@@ -312,6 +312,20 @@
       }
     },
     {
+      "id": "avoin-1",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Kuinka kauan kaava $v = g\\,t$ kelpaa ilmassa?",
+      "prompt": "Valitse ympäristöksi ilma. Aseta massoiksi $m_\\text{A} = 1{,}0\\,\\text{kg}$ ja $m_\\text{B} = 10\\,\\text{kg}$. Sovitaan näin: kaava $v = g\\,t$ kelpaa, kun pallon nopeus on enintään $5\\,\\%$ pienempi kuin $g\\,t$. Lue nopeudet puolen sekunnin välein. Mihin hetkeen asti kaava kelpaa pallolle A? Entä pallolle B? Pallot ovat samankokoiset. Miksi raja on silti eri?",
+      "model": "Hetkellä $1{,}0\\,\\text{s}$ pallon A nopeus on $9{,}5\\,\\text{m/s}$ ja $g\\,t = 9{,}8\\,\\text{m/s}$. Ero on noin $3\\,\\%$. Hetkellä $1{,}5\\,\\text{s}$ nopeus on $13{,}8\\,\\text{m/s}$ ja $g\\,t = 14{,}7\\,\\text{m/s}$. Ero on noin $6\\,\\%$. Kaava kelpaa pallolle A siis noin yhden sekunnin ajan. Hetkellä $4{,}0\\,\\text{s}$ pallon B nopeus on $37{,}5\\,\\text{m/s}$ ja $g\\,t = 39{,}2\\,\\text{m/s}$. Ero on noin $4\\,\\%$. Kaava kelpaa siis pallolle B koko ajan. Ilmanvastus riippuu pallon koosta ja nopeudesta. Siksi samankokoisilla palloilla se on samalla nopeudella yhtä suuri. Se hidastaa kevyttä palloa enemmän kuin raskasta. Siksi kevyellä pallolla raja tulee aikaisemmin. Luvut ovat mallin arvoja, eivät mittauksia.",
+      "criteria": [
+        "Sanon, että pallolle A kaava kelpaa noin $1{,}0\\,\\text{s}$ ja pallolle B koko ajan, $4{,}0\\,\\text{s}$. Perustelen tämän nopeuksilla.",
+        "Sanon, että samankokoisilla palloilla ilmanvastus on samalla nopeudella yhtä suuri. Se hidastaa kevyttä palloa enemmän, joten kevyellä pallolla raja tulee aikaisemmin.",
+        "Sanon, että luvut ovat simulaation mallin arvoja, eivät mittauksia."
+      ]
+    },
+    {
       "id": "data",
       "stage": "tutki",
       "type": "interpret",
@@ -349,7 +363,7 @@
         "exp-3"
       ],
       "title": "Johtopäätös kokeista",
-      "prompt": "Kirjoita kokeidesi perusteella johtopäätös. Miten putoavan kappaleen nopeus muuttuu tyhjiössä? Vaikuttaako massa siihen? Mitä ilma muuttaa? Käytä taulukkojesi lukuja.",
+      "prompt": "Kirjoita kokeidesi perusteella johtopäätös. Miten putoavan kappaleen nopeus muuttuu tyhjiössä? Vaikuttaako massa siihen? Mitä ilma muuttaa? Käytä taulukkojesi lukuja. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Sanon, että tyhjiössä nopeus kasvaa joka sekunti saman verran, noin $9{,}81\\,\\text{m/s}$, ja nimeän tämän putoamiskiihtyvyydeksi $g$.",
         "Sanon taulukon luvuilla, että tyhjiössä eri massaisten pallojen nopeudet ovat samat.",
@@ -545,7 +559,7 @@
       "prompt": "Selitä omin sanoin, miksi höyhen putoaa ilmassa hitaammin kuin vasara mutta tyhjiössä yhtä nopeasti. Selitä myös, miten putoamiskiihtyvyyden voi lukea $(t, v)$-kuvaajasta.",
       "criteria": [
         "Sanon, että tyhjiössä kaikilla kappaleilla on sama putoamiskiihtyvyys $g$ massasta riippumatta.",
-        "Sanon, että ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samankokoisista kappaleista, kun nopeus on sama. Höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.",
+        "Sanon, että ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samanmuotoisista ja samankokoisista kappaleista, kun nopeus on sama. Höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.",
         "Sanon, että putoamiskiihtyvyys on $(t, v)$-kuvaajan suoran kulmakerroin $\\dfrac{\\Delta v}{\\Delta t}$.",
         "Käytän yksiköitä oikein: nopeus yksikössä $\\text{m/s}$ ja kiihtyvyys yksikössä $\\text{m/s}^2$."
       ],

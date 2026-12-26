@@ -106,7 +106,7 @@ fy3-9	245	p_1 V_1 = p_2 V_2	p_1 V_1 = p_2 V_2
 fy3-9	249	p = \text{vakio} \cdot \frac{1}{V}	p = \text{constant} \cdot \frac{1}{V}					
 fy3-9	339	\frac{V_1}{T_1} = \frac{V_2}{T_2}	\frac{V_1}{T_1} = \frac{V_2}{T_2}					
 fy3-9	339	\frac{p_1}{T_1} = \frac{p_2}{T_2}	\frac{p_1}{T_1} = \frac{p_2}{T_2}					
-fy3-9	345	T = \theta + 273{,}15\,\text{K}	T = \theta + 273.15\,\text{K}					
+fy3-9	345	\frac{T}{\text{K}} = \frac{\theta}{{}^\circ\text{C}} + 273{,}15	\frac{T}{\text{K}} = \frac{\theta}{{}^\circ\text{C}} + 273.15					
 fy3-9	441	p_1 V_1 = p_2 V_2	p_1 V_1 = p_2 V_2					
 fy3-9	441	V_2 = \frac{p_1 V_1}{p_2}	V_2 = \frac{p_1 V_1}{p_2}					
 fy3-9	455	V_2 = \frac{p_1 V_1}{p_2}	V_2 = \frac{p_1 V_1}{p_2}					
@@ -129,7 +129,7 @@ fy3-10	453	= 0{,}2073\,\text{mol} \approx 0{,}21\,\text{mol}	= 0.2073\,\text{mol
 fy3-10	464	m = nM	m = nM					
 fy3-10	464	= 0{,}2073\,\text{mol} \cdot 4{,}0\,\text{g/mol}	= 0.2073\,\text{mol} \cdot 4.0\,\text{g/mol}					
 fy3-10	464	\approx 0{,}83\,\text{g}	\approx 0.83\,\text{g}					
-fy3-11	118	W = p\,\Delta V	W = p\,\Delta V	kaasun tekemä laajenemistyö / kaasuun tehty puristustyö	work done by a gas in expansion / on a gas in compression	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
+fy3-11	118	W_\text{k} = p\,\Delta V	W_\text{g} = p\,\Delta V	kaasun tekemä laajenemistyö / kaasuun tehty puristustyö	work done by a gas in expansion / on a gas in compression	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
 fy3-11	122	\Delta U = Q + W	\Delta U = Q + W	lämpöopin 1. pääsääntö	first law of thermodynamics	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12	Pääsäännössä $\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten vakiopaineessa laajenevalle kaasulle $\Delta U = Q - p\,\Delta V$.	In the first law $\Delta U = Q + W$ the work $W$ is the work done on the gas, so for a gas expanding at constant pressure $\Delta U = Q - p\,\Delta V$.
 fy3-11	128	W = Q_1 - Q_2	W = Q_1 - Q_2					
 fy3-11	131	\eta = \frac{W}{Q_1} = \frac{Q_1 - Q_2}{Q_1}	\eta = \frac{W}{Q_1} = \frac{Q_1 - Q_2}{Q_1}	lämpövoimakoneen hyötysuhde	efficiency of a heat engine	MAFY	Termodynamiikan kaavoja	kirjoitettu MAFY:n muotoon 2026-11-12
@@ -237,7 +237,7 @@ fy3-16	233	\approx 8{,}7 \cdot 10^3\,\text{s}	\approx 8.7 \cdot 10^3\,\text{s}
 fy3-16	233	\approx 2{,}4\,\text{h}	\approx 2.4\,\text{h}					
 fy3-16	249	C = (m_\text{jää} + m_\text{j})\,c	C = (m_\text{ice} + m_\text{j})\,c					
 fy3-16	249	= 1{,}50\,\text{kg} \cdot 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}	= 1.50\,\text{kg} \cdot 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}					
-fy3-16	249	\approx 6285\,\tfrac{\text{J}}{\text{K}}	\approx 6285\,\tfrac{\text{J}}{\text{K}}					
+fy3-16	249	= 6285\,\tfrac{\text{J}}{\text{K}}	= 6285\,\tfrac{\text{J}}{\text{K}}					
 fy3-16	257	\frac{\Delta T}{\Delta t} = \frac{P}{C}	\frac{\Delta T}{\Delta t} = \frac{P}{C}					
 fy3-16	257	= \frac{33{,}6\,\text{W}}{6285\,\tfrac{\text{J}}{\text{K}}}	= \frac{33.6\,\text{W}}{6285\,\tfrac{\text{J}}{\text{K}}}					
 fy3-16	257	\approx 0{,}00535\,\tfrac{\text{K}}{\text{s}}	\approx 0.00535\,\tfrac{\text{K}}{\text{s}}					

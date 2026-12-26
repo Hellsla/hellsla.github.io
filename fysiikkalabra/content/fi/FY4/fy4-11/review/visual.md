@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e63e068d9482f5b0
+CONTENT-HASH: 81d0ee2d0e9d0bb0
 
 ## Blocking
 
 ## Polish
-- none
+- [Minor] figures 4 and 6 — time ticks mix "0,08", "0,1", "0,12" — use "0,10".
 
 ## Checked
-- batch delta review: fig 1–6 and sim at 390, theory-1280 1–4, stage-selita-390-5; summary (collapsed) read from the diff; a_max sets correctly.
+- batch delta review: contact-1, fig-3-390, fig-4-390, fig-6-390, fig-row-1280, sim-390; prompts and summary sentence read from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
