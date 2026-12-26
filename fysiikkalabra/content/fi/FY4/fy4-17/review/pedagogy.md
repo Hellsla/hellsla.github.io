@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9432e3671a77c4e4
+CONTENT-HASH: 59da7d6b212e8992
 
 ## Blocking
 
@@ -11,11 +11,12 @@ CONTENT-HASH: 9432e3671a77c4e4
 - content/fi/FY4/fy4-17/lesson.md:234 — the balloon under the ceiling (three forces) has no picture — add a small force diagram.
 
 ## Checked
-- Change since the last PASS read as a diff: arrow scale and mercury squeezing in sim.js, the paragraph split, the English sentence.
-- Own run at 390 and 1280 px, ten states (water and mercury, held, floating, bottom): directions, order of lengths and break marks make sense.
-- Pine arrows are longer and readable; aluminium's weight and the rod force fit the panel.
-- The usage note still says which arrows may be compared (same volume, no break marks).
-- The paragraph split separates forces from the sinking and floating cases; no physics or task changed.
-- Predictions, experiments, theory, example, checks and exit ticket are unchanged since the passed version; no new disclosure.
-- Force-diagram plan (identify, equations, draw alone) is unchanged.
+- git diff since the last PASS: lesson and inquiry texts unchanged; only sim.js (phone force diagram: panel 520, arrow length 195).
+- Own Finnish run at 390 px: the diagram is longer, arrows and labels stay inside the panel and do not collide, no page errors.
+- Aluminium held in water: weight, buoyant force and rod force are clearly ordered and easy to compare.
+- Wood held deep (fi run): the downward rod force and the longer buoyant arrow read correctly.
+- Steel in mercury: break marks show; the small rod-force stub remains (Polish above).
+- Tank picture and wide layout code unchanged; the 360-1280 px layout checks in the packet pass.
+- No prediction, check answer or experiment changed; no new disclosure.
+- Force-diagram plan unchanged.
 - Exercise set not judged (separate review).

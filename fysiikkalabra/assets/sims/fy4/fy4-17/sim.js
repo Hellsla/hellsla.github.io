@@ -242,7 +242,7 @@ new p5((p) => {
       else arrow(D.x + 16, top, -Fp * S, 1, __('F_sauva'), fh, 'r', true, PH);
     }
     if (!held && Math.abs(FvDrag) * S >= 1) {                               // the liquid's resistance, against the velocity
-      if (FvDrag > 0) arrow(D.x + 22, bot, FvDrag * S, -1, __('F_vastus'), fh, 'r', true, PH);
+      if (FvDrag > 0) arrow(D.x + (narrow ? 48 : 30), bot, FvDrag * S, -1, __('F_vastus'), fh, 'r', true, PH);
       else arrow(D.x + 22, top, -FvDrag * S, 1, __('F_vastus'), fh, 'r', true, PH);
     }
   }

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d61aa01846a18e69
+CONTENT-HASH: 74c64be883195e14
 
 ## Blocking
 
@@ -11,10 +11,12 @@ CONTENT-HASH: d61aa01846a18e69
 - assets/sims/fy4/fy4-17/sim.js:221 — steel, mercury, 2.0 dm³, rod, depth 5 cm: the rod force is a stub hidden in its own break mark — give the arrow a minimum length that keeps head and break mark apart.
 
 ## Checked
-- The only change since the last PASS is the third Pohjatiedot item: "yhtä suuret ja vastakkaiset" became "kokonaisvoima on nolla".
-- The new wording is correct also for more than two forces, where the old one misled.
-- "Kokonaisvoima" matches the term used in the lesson's theory, worked example and checks.
-- The sentence stays short and readable for an S2 reader and discloses no prediction or check answer.
-- Its chapter reference keeps the Pohjatiedot form.
-- No physics activity, figure or simulation changed; the polish items are carried from the previous report.
+- git diff since the last PASS: lesson and inquiry texts unchanged; only sim.js (phone force diagram: panel 520, arrow length 195).
+- Own clear Finnish run at 390 px: the diagram is longer, arrows and labels stay inside the panel and do not collide, no page errors.
+- Aluminium held in water: weight, buoyant force and rod force are clearly ordered and easy to compare.
+- Wood held deep (fi run): the downward rod force and the longer buoyant arrow read correctly.
+- Steel in mercury: break marks show; the small rod-force stub remains (Polish above).
+- Tank picture and wide layout code unchanged; the 360-1280 px layout checks in the packet pass.
+- No prediction, check answer or experiment changed; no new disclosure.
+- Force-diagram plan unchanged.
 - Exercise set not judged (separate review).
