@@ -162,4 +162,5 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
 - 117.7 Kuvien fysiikan korjaukset FY1–FY2 raportista `docs/audits/2026-12-23-kuvien-fysiikka/FY1-2.md` (69 löydöstä, jäi jonosta pois): ensin fy2-7 sähköverkko ja fy1-4 vedenkeitin; kuvat opettajalle. **Varattu: claude/kuvakorjaukset-fy1-2**
+- 117.9 FY1–FY2:n kuvista tekemättä jääneet (lista `docs/audits/2026-12-26-kuvakorjaukset-fy1-2/TEKSTIT.md`, "Ei tehty"): uudet piirrokset (fy1-1 Magellanin pilvi, fy1-2 `hero`, fy1-3 `hero`, fy1-5 `two-friends`, fy1-6 `hero`, fy1-8 rinne, fy2-6 jäähdytystorni ja `hero`) opettajalle kuvapareina; FY1-koe (1), FY1-sovella (2) ja FY2-rutiinit (3) omien katselmointiensa kautta.
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
