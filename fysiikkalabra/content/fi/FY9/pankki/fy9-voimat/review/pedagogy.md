@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: bac2214db491f95b
+CONTENT-HASH: 6b4d83853421bd00
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,4 @@ None.
 None.
 
 ## Checked
-p-5 new figure fy4-4/kuvaaja-ab: legible, no mass shown, text and solution fit it. fi, en, fi-easy.
+English bank: the questions and feedback name air resistance where F_d first appears ("the magnitude of the air resistance F_d"); the force-diagram figure shows F_d opposite to the motion. Finnish and fi-easy unchanged. Captures: fy9-voimat-pankki-360.png; diff; text of preview/en/fy9-voimat-pankki.html.

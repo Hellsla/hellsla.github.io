@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: bf325469d9c561aa
+CONTENT-HASH: 04ae71951e5d2ba6
 
-Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), en fy9-voimat: Sovella s1 c (limit angle rounded up to 20 degrees) and s7 c tolerance; the rest not re-judged.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,6 +10,4 @@ None.
 None.
 
 ## Checked
-- s1 c: the question asks for the smallest angle, the hint now prompts the rounding direction, rubric and model answer give 19,3 degrees rounded up to 20 degrees; the field accepts 19,3 and 20, not 19. Wording in all three languages is clear (diff).
-- s7 c: tolerance 0.02 accepts 48 and 48,4 m/s and rejects the graph's last point 47,3 m/s named in the common mistakes.
-- Captures: part of s1 at 360 px (fi, rubric); the others not opened.
+Where F_d appears (investigation solution and hints, slide, summary, recognition chart, Sovella) it stands beside the words "air resistance", so the meaning is clear. No F_v on the built page; the velocity arrows still read v. No F_v collides with the spring symbol and nothing became confusing. Captures: fbd.png, fy9-voimat-360.png; text of preview/en/fy9-voimat.html; slide context in kalvot.json.

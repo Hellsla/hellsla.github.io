@@ -1,22 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2555e3d880f8bfe1
+CONTENT-HASH: 61a69ec926e816f9
 
-Delta-katselmointi 2026-12-23 (s8 a:n voimakuvio, d93cbbe5 → 102a33da); muuta sisältöä ei arvioitu uudelleen.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- s8 a, voimakuvio katsottu (360 ja 1280 px): kohteena vain pino; paino keskipisteestä alas, ilmanvastus liikettä vastaan ylös, tulee ulkoa ja kärki koskettaa pinon alareunaa. Ei muita voimia; v ja a kappaleen vieressä.
-- s8 a, pituudet laskettu itse: G = 4 · 1,20 g · 9,81 m/s² = 47,1 mN (122 yksikköä). Vasemmalla v = 1,00 m/s ja 0,0107 kg/m antavat 10,7 mN (28 yksikköä), joten a = 7,6 m/s² alas; oikealla F_v = G (122 yksikköä) ja a = 0. SVG:n nuolet täsmäävät.
-- s8 a: kuva, tekstivastine, mallivastaus ja neljä pisteytyskriteeriä sanovat saman; arvo sopii b-kohtaan.
-- s8 a, kieli: ”speed increases”, ”constant speed” ja tekstivastine vastaavat suomenkielistä lähdettä.
-- Aiemmin: s9 b: oma sovite 17,11 °C/km ja 6,67 °C antaa pisteissä 0,75 ja 2,75 km 19,5 ja 53,7 °C; 34,2 °C / 2,00 km = 17,1 °C/km. c-kohdan 109,4 °C ≈ 110 °C ennallaan. Järkevyys: 17,1 on hieman yli välin 12–16, kuten teksti sanoo (väli on toimeksiannon mukaan opettajan hyväksymä; GTK:n lähdettä ei avattu).
-- Aiemmin: s10 b: oma sovite 1,578 s²/kg ja 0,0324 s² antaa 0,269 ja 0,900 s²; 0,631 / 0,400 ≈ 1,578 ja 4π²/1,578 = 25,02 ≈ 25,0 N/m. c: 0,0324 / 1,578 = 20,5 g ≈ 21 g; ”kuinka monta grammaa” kysyy samaa kuin vastaus ja pisteytys.
-- Aiemmin: Kuvat s9 ja s10 katsottu suomenkielisestä kuva-arkista (360 ja 1280 px): ympyrät ovat suoralla mittauspisteiden välissä, leikkauspisteet 6,7 °C ja 0,032 s² oranssilla.
-- Aiemmin: Kielet: muuttuneissa tehtävissä kaikki luvut (ratkaisut ja tasks.json) vertailtu koneellisesti suomeen, ei eroja; muuttuneet väitteet ja kuvien vaihtotekstit vastaavat lähdettä.
-- Aiemmin: s11 b, kuva katsottu: katkoviivat on katkaistu lukujen 10 ja 30 kohdalta, ja ne yhdistävät yhä samat hetket. B:n huipuissa e = 0, ja B:n laskevissa nollakohdissa (10 ja 30 ms) e on suurin, kuten e = −ΔΦ/Δt vaatii.
-- Aiemmin: Pisteet: 4 · 2 + 3 · 2 + 3 · 2 = 20 ja 20 + 4 · 15 + 2 · 20 = 120. Vain merkintä muuttui.
+- Compared with origin/main by script: in the changed text lines only the force subscript differs; no number, sign, unit or formula changed.
+- Every replaced symbol is the air resistance on the coffee filters (s8 a–d): text, force diagrams, table, graph axis, line label, alternative texts, rubric.
+- Built page: no F_v left; F_d has no second meaning. The velocity labels in the diagrams are still v, and k and v² are unchanged.
+- The force diagrams still say F_d < G while the speed increases and F_d = G at constant speed.
+- Recomputed: 4 · 1.20 g · 9.81 m/s² = 47.1 mN; 64.2 mN / 6.00 m²/s² = 0.0107 kg/m. The texts agree.
