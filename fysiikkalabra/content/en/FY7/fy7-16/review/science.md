@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 154b8c9b797b5458
+CONTENT-HASH: b68beb316e8855ea
 
 ## Blocking
 None.
@@ -9,12 +9,6 @@ None.
 - lesson.md:41 — P = RI² is used for an alternating current without saying that I is the effective value — add "effective value I".
 
 ## Checked
-- Flux between the coils recomputed by numerical integration of Neumann's formula: 4.404, 1.957, 0.869 and 0.445 V; best radius near 35 mm at 20 mm; same size best at 3 mm.
-- Simulation driven in the browser: the same values, 19.7 % left at 20 mm, six lines and one line through the receiver.
-- Experiments lock the other parameter; the current is constant and the open receiver is stated.
-- Attenuation: 16 dB and 0.050 mW, 25 % after 30 km, 1.6 % after 100 km, halving over 16.7 km, delay 4.9 µs/km.
-- Transfer task 0.775 mT with its mistake values and the comparison with the Earth's field.
-- Charging data: 47.3 % and 80 % more energy, reference energy right.
-- Induction hob: eddy currents, skin layer, ferromagnetism as a practical and not a fundamental requirement.
-- Figures: current and field directions agree; attenuation curves 35 % and 16 % at 25 km.
-- Every choice has one correct option; feedback, summary and exit ticket agree with the theory.
+- Delta: the prompt of `johtopaatos-koko` now asks how the gap must compare with the coil size, so criterion 3 and the model answer match the task.
+- The conclusion is physically right and within reach of the student's own tables (experiments 1 and 2).
+- Recomputed with my own Neumann integral: 4.40 / 1.96 / 0.869 / 0.445 V at 3 / 10 / 20 / 30 mm; 0.285 / 0.869 / 1.21 / 1.25 / 1.23 V at R1 = 10 / 20 / 30 / 35 / 40 mm, as in both model answers.
