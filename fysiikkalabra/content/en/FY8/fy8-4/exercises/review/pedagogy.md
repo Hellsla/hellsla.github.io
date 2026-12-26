@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 497105b9fa1624be
+CONTENT-HASH: 48e11aef9863c1ed
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy8-4-L3-05 task and solution now write the electron momentum with an upright subscript e, consistently with the magnitude $p_\text{e}$; meaning unchanged.
-- The other listed change (figure description strings in fy8-3) does not alter a task of this set.
+- Delta only: L2-06 now justifies three figures from the scatter (at most 0.04 pm) and the fit uncertainty (about 0.02 pm); both agree with the five data points.
+- L3-05 shows one more figure of p_e (1.5748), so rounding to 1.57 is unambiguous; tasks, answers and levels are unchanged.

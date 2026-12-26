@@ -1,17 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 18a3f13383542c48
+VERDICT: PASS
+CONTENT-HASH: 659933a9aa75096b
 
 ## Blocking
-- exercises.json:544–550 (L3-06, table row 5,0 MeV; same table as the diff) — **A**, wrong sourced values. The caption says the shares are rounded from NIST XCOM without coherent scattering. XCOM gives for lead photoelectric 3,0 %, Compton 46,4 %, pair 50,6 %, but the table has 6 / 47 / 47: the photoelectric share is double, and pair production looks tied with Compton although it is the largest. Water is 91,6 % / 8,4 %, but the table has 91 / 9. — Change the row to water 0 / 92 / 8 and lead 3 / 46 / 51. No answer or solution text uses these values.
 
 ## Polish
-- solutions.md:434 (L2-08) — "suuruusluokkaa 10 eV … on aivan eri suuruusluokkaa" repeats the word — for example "on noin miljoona kertaa suurempi", as the answer above says.
+- exercises.json:496 (L3-06, table caption) — "suuruusluokat NIST XCOM -tietokannan vaimennuskertoimista" undersells the data, which the earlier review found equal to the XCOM shares rounded to a whole per cent — for example "laskettu NIST XCOM -tietokannan vaimennuskertoimista".
+- answers.py:11 (L1-01, code comment only) — the comment says 18,93 %, the line computes 18,896 %; the answer 18,9 % is right — correct the comment to 18,90 %.
 
 ## Checked
-- Delta review: only the diff and the table it changes were judged; unchanged tasks stand on the earlier PASS.
-- The table was compared with NIST XCOM (queried for H2O and Pb, shares of the total without coherent scattering).
-- Changed row right: water at 0,05 MeV photoelectric 13,1 %, Compton 86,8 %, so 13 / 87; the solution's 87 % agrees.
-- The other rows (0,1; 0,5; 1,0; 20 MeV) and lead at 0,05 MeV agree with XCOM when rounded.
-- L3-06 conclusions (Compton, photoelectric, Compton, pair) and 5,0 − 1,022 = 3,978 MeV hold with the corrected values too.
-- L2-08: photon energy 14,48 µeV recomputed; 10 eV is 6,9 · 10⁵ times larger. "Suuruusluokkaa 10 eV" is right, since some atoms ionise below 10 eV.
+- Delta review: only the L2-09 answer line in solutions.md changed; unchanged tasks stand on the earlier PASS.
+- L2-09 recomputed: 800 · (1/2)^(30/12) = 141,42 per minute, so 140 with two figures.
+- Unit: `min⁻¹` in the answer line equals the task's `unit` and "pulsseina minuutissa"; "pulssia/min" in the substitution is the same unit, as a pulse count is a bare number.
+- Notation matches the other count-rate solutions of the set (L1-07, L3-02), which use min⁻¹.
+- Tolerance: 140 differs from 141,4 by 1,0 %, inside the 2 % allowed; 141,4 is accepted too.
+- Two figures follow from the half-value thickness 12 mm read off the graph; the figure's generator uses 800 per minute at d = 0.
+- Reasonableness check: 200 per minute at 24 mm and 100 at 36 mm; 140 lies between them.
 - Hash the same at start and end.

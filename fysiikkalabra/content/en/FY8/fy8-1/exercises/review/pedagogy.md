@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f376700413511986
+CONTENT-HASH: d1e09b2a8050e3ec
 
 ## Blocking
 
 ## Polish
+- content/en/FY8/fy8-1/exercises/solutions.md:490 (L1-10) — the shown $W = 5.126 \cdot 10^{-19}\,\text{J}$ gives $387.53\,\text{nm}$ (rounds to 388), not $387.499\,\text{nm}$, which needs the unrounded $5.1264$; a student repeating the substitution cannot reproduce the row — write $5.1264$ in Muunnokset and Sijoitus.
 
 ## Checked
-- Delta: fy8-1-L1-06 answer and options now say "released per second", consistent with its feedback and solution.
-- Delta: fy8-1-L1-07 mistake feedback now names the joule and electronvolt mismatch and matches the value it catches (work function left in eV).
+- Delta only: L1-10 substitution result now 387.499 nm; it rounds to the stated 387 nm, whereas the old 387.5 nm looked like rounding to 388 nm.
+- The method, answer, tolerance (about 5 %) and level are unchanged.

@@ -564,7 +564,7 @@ When a $5.0\,\text{MeV}$ photon produces a pair, the electron and the positron r
 The number of half-value thicknesses is $\dfrac{30\,\text{mm}}{12\,\text{mm}} = 2.5$.
 
 **Substitution:** $R = 800\,\text{pulses/min} \cdot \left(\tfrac{1}{2}\right)^{2.5} = 800\,\text{pulses/min} \cdot 0.17678 = 141.42\,\text{pulses/min}$
-**Answer:** $140\,\text{pulses/min}$ ($141.4$ is accepted too), two significant figures like the half-value thickness $12\,\text{mm}$ read off the graph.
+**Answer:** $140\,\text{min}^{-1}$, that is, pulses per minute ($141.4$ is accepted too), two significant figures like the half-value thickness $12\,\text{mm}$ read off the graph.
 **Reasonableness:** At $24\,\text{mm}$ there are two half-value thicknesses and $200\,\text{pulses/min}$, at $36\,\text{mm}$ three and $100\,\text{pulses/min}$. $30\,\text{mm}$ lies halfway between, so $140\,\text{pulses/min}$ is between $200$ and $100$.
 
 ## fy8-12-L3-07

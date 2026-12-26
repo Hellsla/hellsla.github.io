@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3c585562aeccda21
+CONTENT-HASH: 07ba07cc374bd58a
 
 ## Blocking
 
 ## Polish
-- solutions.md:535 (L3-06 b) — two precisions, 4.2·10² Mpc and about 416 Mpc — keep the first (carried over).
 
 ## Checked
-- Delta review; earlier checks stand.
-- L2-09: z = 15.3/434.0 = 0.035253, v = 10 569 km/s, d = 146.8 Mpc; the added digit makes the printed product come out right (0.03525 gave 10 568).
-- L3-06: 2.998·10⁴ / 72.0 = 416.4 Mpc. Dropping the repeated part label changes nothing in the physics.
-- Hash the same at the start and the end.
+- Round: 1.
+- Delta review: one rounding reason in L2-09 judged; unchanged tasks stand on the earlier PASS.
+- The wavelengths have four significant figures, but their difference 449.3 − 434.0 = 15.3 nm has three and limits the result; the same reasoning as in the lesson's worked example.
+- The other data allow it: 72.0 has three figures and c four.
+- Recomputed: z = 0.035253, v = 10 569 km/s, d = 146.8 Mpc, so 147 Mpc.
+- Hash the same at start and end.

@@ -27,6 +27,15 @@ Tiedekatselmointi huomasi tämän samasta taulukosta kuin P2-20. Tarkistettu NIS
 | Vesi: valosähköinen / Compton / pari | 0 / 91 / 9 | 0 / 92 / 8 |
 | Lyijy: valosähköinen / Compton / pari | 6 / 47 / 47 | 3 / 46 / 51 |
 
+## Koordinaattorin lisäys: fy8-12-L2-09, vastausrivin yksikkö
+
+Kentän yksikkö on min⁻¹, eikä kenttä tunnistanut painettua muotoa "pulssia/min". Koordinaattori pyysi korjauksen (ilmoitti: B 910, rivi B 1103).
+
+| Kieli | NYT | UUSI |
+|---|---|---|
+| fi, fi-easy | $140\,\text{pulssia/min}$ | $140\,\text{min}^{-1}$ eli pulsseja minuutissa |
+| en | $140\,\text{pulses/min}$ | $140\,\text{min}^{-1}$, that is, pulses per minute |
+
 ## Kaikki muut tekstimuutokset
 
 | Kohta | Kieli | Tiedosto (content/<kieli>/) | NYT (ennen) | UUSI |

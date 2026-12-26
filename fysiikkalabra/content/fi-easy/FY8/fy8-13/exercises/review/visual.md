@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 35d0b4aaf6e32675
+CONTENT-HASH: 10bfa978e3bc0cfd
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md order-of-magnitude task (13-9): "Kerroin 4,2 on yli noin $3$, joten suuruusluokka on $10^{3}\,\text{J}$. Raja on $\sqrt{10} \approx 3{,}2$" — "yli noin" reads awkwardly — "Kerroin $4{,}2$ on yli rajan $\sqrt{10} \approx 3{,}2$, joten suuruusluokka on $10^{3}\,\text{J}$ (luku ...)."
-- [Minor] exercises.json mistake feedback: "Jokainen kerros puolittaa jäljellä olevan." — the noun is missing — "Jokainen kerros puolittaa jäljellä olevan annosnopeuden."
+(none)
 
 ## Checked
-- Delta: open-exercises-1280 -1–4, -7, -8 and L2-1280 -1, -2 (kaksinkertaistuu wording, effective-dose sentence, order-of-magnitude solution); the mistake feedback read from the diff; previous added-exercise layout intact.
+- Delta only, own 390 px element captures of the fi-easy preview, the wrong Gray/sievert option chosen and answered: the changed feedback opens inside the task and reads well. Tolerance change has no visible text.
+- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

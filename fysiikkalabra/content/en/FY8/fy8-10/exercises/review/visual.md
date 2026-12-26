@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3d2fbd67f275bfea
+CONTENT-HASH: d9f3dc58349c5050
 
 ## Blocking
 (none)
@@ -8,7 +8,8 @@ CONTENT-HASH: 3d2fbd67f275bfea
 (none)
 
 ## Checked
-- delta: own 390 px captures from preview of task 10-16 (changed option selected, answered, feedback open; also answer and solution open); feedback renders inside the card, no clipping.
+- Delta: own 390 px captures from the built preview, solutions open: fy8-10-L1-07 (electron mass), L3-01 (given values), L3-03 (reasonableness), L3-05 (hydrogen supply).
+- Maths and percentages render inside their boxes; new paragraphs read clearly; no clipping, page width 390.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

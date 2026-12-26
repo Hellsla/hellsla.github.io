@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: db8b6a6a1f6051c8
+CONTENT-HASH: 4d1e8d4c9ceb5b41
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] exercises.json, task 10-16 wrong-option feedback — nominal structure with "Rautaydinten" is heavy for S2 readers — "Jos rautaytimiä yhdistetään toisiinsa tai niitä halkaistaan, tarvitaan kuitenkin energiaa."
+(none)
 
 ## Checked
-- delta: own 390 px captures from preview of task 10-16 (changed option selected, answered, feedback open; also answer and solution open); feedback renders inside the card, no clipping.
+- Delta: own 390 px captures from the built preview, solutions open: fy8-10-L1-07 (electron mass), L3-01 (given values), L3-03 (reasonableness), L3-05 (hydrogen supply).
+- Maths and percentages render inside their boxes; new paragraphs read clearly; no clipping, page width 390.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

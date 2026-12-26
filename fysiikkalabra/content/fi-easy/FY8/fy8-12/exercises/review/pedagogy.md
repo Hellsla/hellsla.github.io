@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 13ae3d0dd52b8cbc
+CONTENT-HASH: bb33328d51a06bf7
 
 Round: 1
 
@@ -8,6 +8,7 @@ Round: 1
 ## Polish
 
 ## Checked
-- Delta, interaction table: the 0,05 MeV water row (13 + 87 + 0 = 100 %) matches the graph-reading line in the L3-06 solution; no 16 % or 84 % is left in the task or solutions, and the conclusion (Compton dominates in water, photoelectric absorption in lead) is unchanged.
-- Delta, radio-photon Reasonableness: comparing with an ionisation energy of the order of 10 eV can be followed.
+- Delta, L2-09 Vastaus (solutions.md:539): the unit min⁻¹ matches the task's answer unit and is explained in clear words ("pulsseja minuutissa"), so an S2 student can connect it to the question and to the "pulssia/min" of the steps.
+- The value 140, the accepted 141,4 and the reason for two significant figures are unchanged; the calculation and Järkevyys still agree.
+- Finnish of the changed sentence is correct.
 - Hash identical at start and end.

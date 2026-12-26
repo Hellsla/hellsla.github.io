@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b9c626e272f58cc1
+CONTENT-HASH: 43b0198a5d3ba9cc
 
 ## Blocking
 
 ## Polish
-- exercises.json (fy8-13-L1-09), carried over — "6,0 Gy on useimmille ihmisille kuolettava" holds without medical care: add "ilman hoitoa". Optional.
+- exercises.json:103 (L1-09), carried over — "6,0 Gy on useimmille ihmisille kuolettava" holds without medical care: add "ilman hoitoa". Optional.
 
 ## Checked
-- Delta review: the added `mistakes` and the order-of-magnitude wording. Unchanged tasks stand on the earlier PASS.
-- Every mistake value recomputed from its task: L1-02 0,30/20 = 0,015; L1-04 120/4 = 30; L1-05 64/3 = 21,33; L2-01 30 mSv in the thyroid; L2-02 100/60 = 1,667 and 100/150 = 0,667; L2-04 32 · 6 = 192; L3-01 10; L3-02 17,02; L3-03 2,5. Each feedback names that error.
-- L3-01: 10 is both the difference of the dose rates and the dose of way A alone; the feedback covers both.
-- The keys of these tasks recomputed: 6,0; 7,5; 8,0; 1,2; 4,17 (rounded down to 4,1); 30; 5,0; 18,9; 0,74. All agree.
-- No mistake value lies inside the accepted range of its task.
-- Order of magnitude: 4 and 4,2 exceed √10 ≈ 3,2, so 10³ J is right.
-- Hash the same at the start and the end.
+- Delta review: one option's feedback and one tolerance; unchanged tasks stand on the earlier PASS.
+- L1-06 feedback: gray is energy per mass, sievert weights it by radiation type and tissue; right, and the same as the correct option and the lesson. The old text gave both units the same meaning.
+- L1-06: still exactly one correct option.
+- L2-10 recomputed: 80 · 0,5^(12/5,0) = 15,16 µSv/h, answer 15.
+- L2-10 tolerance 0,07 accepts 13,95–16,05: the exact 15,16 and a direct reading of 14–16 µSv/h (reading accuracy 1 µSv/h) pass.
+- A half-value layer read as 4,8 or 5,2 cm gives 14,1 or 16,2 µSv/h; the curve crosses the grid point (5,0 cm; 40 µSv/h) exactly, so the reading is unambiguous.
+- Hash the same at start and end.

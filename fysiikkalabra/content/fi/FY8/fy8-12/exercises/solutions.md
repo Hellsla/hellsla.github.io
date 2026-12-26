@@ -538,7 +538,7 @@ Röntgenkuvauksen fotonit ovat juuri tällä energia-alueella, joten ohutkin lyi
 Puoliintumispaksuuksien lukumäärä on $\dfrac{30\,\text{mm}}{12\,\text{mm}} = 2{,}5$.
 
 **Sijoitus:** $R = 800\,\text{pulssia/min} \cdot \left(\tfrac{1}{2}\right)^{2{,}5} = 800\,\text{pulssia/min} \cdot 0{,}17678 = 141{,}42\,\text{pulssia/min}$
-**Vastaus:** $140\,\text{pulssia/min}$ ($141{,}4$ käy myös), kaksi merkitsevää numeroa kuten luetussa puoliintumispaksuudessa $12\,\text{mm}$.
+**Vastaus:** $140\,\text{min}^{-1}$ eli pulsseja minuutissa ($141{,}4$ käy myös), kaksi merkitsevää numeroa kuten luetussa puoliintumispaksuudessa $12\,\text{mm}$.
 **Järkevyys:** Paksuudessa $24\,\text{mm}$ on kaksi puoliintumispaksuutta ja pulssitaajuus $200\,\text{pulssia/min}$, paksuudessa $36\,\text{mm}$ kolme ja $100\,\text{pulssia/min}$. Paksuus $30\,\text{mm}$ on näiden puolivälissä, joten tulos $140\,\text{pulssia/min}$ on arvojen $200$ ja $100$ välissä.
 
 ## fy8-12-L3-07

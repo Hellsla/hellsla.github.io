@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2fa9d15830ea46cc
+CONTENT-HASH: 2ade614c679f024a
+
+Round: 1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: z = 0,035253 gives v = 10 569 km/s as stated; the chain can be followed.
-- Rendered solution opened in the preview: the a), b), c) parts stay distinct, z and v both under a), no clipping at 1280 px.
-- The removed repeated "a)" and "b)" labels lose no information.
+- Delta, distance answer: the significant figures are now justified by the wavelength difference 15,3 nm, which is the quantity that limits precision; clear for the student.
+- Hash identical at start and end.
