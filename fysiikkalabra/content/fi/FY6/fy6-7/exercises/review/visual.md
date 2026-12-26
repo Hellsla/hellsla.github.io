@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2d9ef573008f4f5b
+CONTENT-HASH: 674b704c892d27ed
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions fy6-7-L2-05 Järkevyys — "kohtuullinen koti-iltojen laitteille" is unidiomatic — "kohtuullinen kodin iltakäytön laitteille".
+- none
 
 ## Checked
-- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-03, L1-08, L2-05, L2-07, L2-08, L2-10; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
+- Delta. Card 7-9 (fy6-7-L1-09): new sentence "Energia on siis kuusi sadasosaa kilowattitunnista" is correct Finnish; choices and model answer intact.
+- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

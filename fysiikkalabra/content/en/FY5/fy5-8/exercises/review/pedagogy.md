@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 75cce22eed2cc9c8
+CONTENT-HASH: 2748b33c79bb37ca
 
 ## Blocking
-none
+None.
 
 ## Polish
-none
+None.
 
 ## Checked
-- Delta: L2 answer 24 N/m with tolerance 0.03 still accepts 24.4; the two-figure reason is stated.
-- Crossbow "bow" versus "string" wording is now correct in stem and solution.
-- Slope is read from a point of the line that is not a measured point.
-- Work-area check against the triangle and rectangle is followable.
-- figures.json description of the student's diagram gives no verdict away.
+- Delta: the rubber-band comparison (largest about 60 % greater than smallest: 50 against 31) is correct and easier to follow than the old one.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

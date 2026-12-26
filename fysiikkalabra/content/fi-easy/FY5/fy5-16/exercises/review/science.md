@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 26337400beba750d
+CONTENT-HASH: becdb65130b7afe3
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Judged the diff only: the reasonableness line of one solution.
-- Recomputed: 92 dB at the ear gives n = 7/3 and 8 h / 2^(7/3) = 1,587 h; without plugs 8 h / 2⁵ = 0,25 h.
-- Ratio 1,587 h : 0,25 h = 6,35 = 2^(8/3); the two sides now agree (the old line gave 6,3 from the rounded 1,59 h).
-- The answer 1,6 h and the dose 190 % are unchanged and agree with it.
-- Hash the same at the start and the end.
+- Delta only: the tolerance of fy5-16-L3-01 (0.02 → 0.05), judged with its task, solution and answers.py line.
+- Recomputed: 4,0 h : 4,0 h + 4,0 h : 16 h = 1,25 = 125 %; answers.py gives 125.
+- The data has two significant figures, so 130 % must be accepted; ±5 % accepts 118,75–131,25 %, ±2 % did not reach 130 %.
+- The listed mistake value 100 % stays outside the new tolerance.
+- The solution's "noin 1,3-kertainen annos" now agrees with what the answer box accepts.
+- The tolerance is the same as in the Finnish set.
+- Tasks outside the diff were not recomputed.

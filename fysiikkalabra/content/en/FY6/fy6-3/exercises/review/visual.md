@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0e95ce067bb18cf7
+CONTENT-HASH: 6f467f93da5bb300
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px element captures from a fresh preview build (all details opened): tasks 3-10, 3-12, 3-16, 3-18, 3-19 (changed sentences, options, feedback and opened solutions). Changed units, rounding and wording render correctly; nothing clipped.
+- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 3-24 (fy6-3-L3-05), whole card.
+- New reason for two significant figures reads cleanly after the answer. No horizontal overflow, clipped formula or KaTeX error on these.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 (English text) · accessibility 4
