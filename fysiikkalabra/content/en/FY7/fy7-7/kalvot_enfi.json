@@ -12,10 +12,12 @@
    }
   },
   "sini": {
-   "cols": "c64"
+   "cols": "c37",
+   "class": "tight"
   },
   "tehollinen": {
-   "cols": "c64"
+   "cols": "c37",
+   "class": "tight"
   }
  }
 }

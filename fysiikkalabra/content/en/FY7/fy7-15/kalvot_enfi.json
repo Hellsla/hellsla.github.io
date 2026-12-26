@@ -2,6 +2,9 @@
  "slides": {
   "polarisaatio": {
    "cols": "c64"
+  },
+  "malus": {
+   "class": "tight"
   }
  }
 }

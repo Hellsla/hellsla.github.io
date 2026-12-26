@@ -2,6 +2,9 @@
  "slides": {
   "dispersio": {
    "cols": "c64"
+  },
+  "taittumislaki": {
+   "class": "tight"
   }
  }
 }

@@ -5,6 +5,19 @@
   },
   "pyorrevirta": {
    "cols": "c64"
+  },
+  "energia": {
+   "class": "tight",
+   "cols": "c46",
+   "en": {
+    "For a magnet starting from rest, potential energy turns into kinetic energy and internal energy of the tube (air resistance and friction ignored):": "Magnet from rest: potential energy turns into kinetic energy and internal energy of the tube (no air resistance or friction):"
+   },
+   "fi": {
+    "Levosta lähtevän magneetin potentiaalienergia muuttuu liike-energiaksi ja putken sisäenergiaksi (ilmanvastus ja kitka jätetään huomiotta):": "Levosta lähtevän magneetin potentiaalienergia muuttuu liike-energiaksi ja putken sisäenergiaksi (ei ilmanvastusta eikä kitkaa):"
+   }
+  },
+  "ratk2": {
+   "class": "tight"
   }
  }
 }

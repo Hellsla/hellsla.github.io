@@ -2,6 +2,9 @@
  "slides": {
   "ratk1": {
    "cols": "c64"
+  },
+  "ennuste": {
+   "class": "tight"
   }
  }
 }

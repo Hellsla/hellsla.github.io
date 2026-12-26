@@ -48,6 +48,7 @@ BILINGUAL = ("fy1-1", "fy1-2", "fy1-3", "fy1-4", "fy1-5", "fy1-6", "fy1-7", "fy1
              "fy4-1", "fy4-2", "fy4-3", "fy4-4", "fy4-5", "fy4-6", "fy4-7", "fy4-8", "fy4-9", "fy4-10", "fy4-11", "fy4-12", "fy4-13", "fy4-14", "fy4-15", "fy4-16", "fy4-17",
              "fy5-1", "fy5-2", "fy5-3", "fy5-4", "fy5-5", "fy5-6", "fy5-7", "fy5-8", "fy5-9", "fy5-10", "fy5-11", "fy5-12", "fy5-13", "fy5-14", "fy5-15", "fy5-16", "fy5-17",
              "fy6-1", "fy6-2", "fy6-3", "fy6-4", "fy6-5", "fy6-6", "fy6-7", "fy6-8", "fy6-9", "fy6-10", "fy6-11", "fy6-12", "fy6-13", "fy6-14", "fy6-15", "fy6-16",
+             "fy7-1", "fy7-2", "fy7-3", "fy7-4", "fy7-5", "fy7-6", "fy7-7", "fy7-8", "fy7-9", "fy7-10", "fy7-11", "fy7-12", "fy7-13", "fy7-14", "fy7-15", "fy7-16",
              "fy9-aallot", "fy9-energia", "fy9-kaasut", "fy9-kokeellisuus", "fy9-lampo", "fy9-liike", "fy9-magnetismi-valo", "fy9-mittaaminen", "fy9-moderni", "fy9-sahkokentta", "fy9-sailymislait", "fy9-tasavirta", "fy9-voimat", "fy9-ympyraliike")
 # the template's words where both languages are shown; what only one reader needs (a script-less browser, an iframe's name) is English
 BI_PAIRED = ("pen", "answer")

@@ -23,6 +23,10 @@
   },
   "tanko": {
    "cols": "c73"
+  },
+  "laki": {
+   "class": "tight",
+   "cols": "c73"
   }
  }
 }

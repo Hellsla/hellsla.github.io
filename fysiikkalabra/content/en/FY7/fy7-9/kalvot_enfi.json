@@ -1,7 +1,8 @@
 {
  "slides": {
   "musta": {
-   "cols": "c64"
+   "cols": "c37",
+   "class": "tight"
   }
  }
 }
