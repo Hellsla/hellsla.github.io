@@ -1,22 +1,23 @@
 VERDICT: FAIL
-CONTENT-HASH: efa8f8a9b188267a
+CONTENT-HASH: 829a629eb2ca1dca
 
 ## Blocking
-- assets/sims/fy4/fy4-17/sim.js:217 `fitLengths` — A: when arrows are shortened, a larger force can be drawn shorter than a smaller one. Seen in the browser: aluminium held in mercury at 15 cm, F_p = 106 N is 40 px but G = 26.5 N is 115 px; steel held at 2 cm in mercury does the same. In exp-4 (steel, mercury) the F_noste arrow drops from about 116 to 55 px as the force grows past 26.9 N — use a rule that never reverses the order and has no jump, e.g. one common factor for all arrows.
-- inquiry.json:135 and lang/fi.json `sims.fy4-17.selite` — B: "samassa mittakaavassa" is stated without a condition, but in exp-1 with steel G is shortened (155 px, true scale 332 px) and F_noste is not. Only the closed howto says so — add the exception for arrows with a break mark to the visible caption and the lead.
-- inquiry.json:12 `prior` — B: "Kappale on levossa, kun siihen vaikuttavat voimat kumoavat toisensa" ignores motion at constant velocity — turn it round: "Kun kappale on levossa, siihen vaikuttavat voimat kumoavat toisensa".
-- lesson.md:329 — B: F_noste = G "vain, kun kappale on levossa" fails for a ship sailing at constant velocity — for example "kun kappaleella ei ole pystysuuntaista kiihtyvyyttä eikä siihen vaikuta muita pystysuuntaisia voimia".
+- assets/sims/fy4/fy4-17/sim.js:217 `fitArrows` — A: the arrow of a growing force still jumps shorter (previous finding only partly fixed). The scale switches at F_noste ≈ 18 N. In exp-4 (steel, mercury, 1280 px) the F_noste shaft goes 65.5 → 28 px while the force grows past 19 N. Held in mercury from 1 cm to 2 cm, F_noste doubles (13.3 → 26.5 N) but its shaft shrinks (48.8 → 45.0 px) — choose the branch and its factor once per material, liquid and volume, from the largest possible forces (G and ρ_neste V g), not from the momentary F_noste.
+- inquiry.json:135 (lead) and lang/fi.json:1508 `selite` — B: "samassa mittakaavassa" is still unconditional in the visible texts. In exp-1 with steel, which the student is told to record, G is 155 px instead of 332 px while F_noste is at true length: drawn ratio 3.6, real ratio 7.8. Only the closed howto gives the exception — add it to both, for example "samassa mittakaavassa, paitsi kahdella viivalla merkitty nuoli".
 
 ## Polish
-- inquiry.json:529 `siirto` — 282 kg assumes that the load displaces no water — say that the load stays above the surface.
 - exit-ticket.json:9 — "pallon paino" should include the gas inside.
-- lesson.md:239 — the depth 6.40 cm assumes that the cube floats with its bottom face horizontal — say so in the task.
-- sim.js:105 `tl_lepaa` — before Käynnistä the readout says "levossa" with ΣF = −6.38 N — say "lähtötilanne".
+- lesson.md:239 — h = V_syrj/L² assumes that the cube floats with its bottom face horizontal — say so in the task.
+- inquiry.json:523 `siirto` — 282 kg assumes that the load itself displaces no water — say that the load stays above the surface.
+- sim.js:105 `tl_lepaa` — before Käynnistä the readout says "levossa" beside ΣF = −6.38 N — say "lähtötilanne".
 
 ## Checked
 - Hash the same at the start and end.
-- All numbers recomputed with own formulas: example, `siirto`, `check-2`, `check-3`, person in air, iceberg; all agree.
-- Simulation run in the browser: exp-1 to exp-4 give the values quoted in the feedback; each setup isolates its varied parameter.
-- Simulation forces, signs, equilibrium and bottom force right; only the drawn arrow lengths fail.
-- Predictions and checks: one correct option each, distractors wrong, feedback physics right.
+- Previous blocking items on `prior` and on F_noste = G (Yleinen virhekäsitys) are corrected.
+- Recomputed with own formulas: worked example, `siirto`, `check-2`, `check-3`, person in air, iceberg, all sim values quoted in feedback; all agree.
+- Simulation in the browser: values for exp-1, exp-3 and exp-4, and pine, ice and aluminium in exp-2, are right; each setup isolates its varied parameter.
+- Simulation code: buoyancy from submerged volume, signs, drag, equilibrium and N right; limits stated in the model box.
+- In water the drawn arrows keep their order and add up at rest.
+- Predictions, experiment questions and checks: one correct option each, distractors wrong, feedback physics right.
+- Force diagrams: check-1 options carry one error each; `ydin`, `kaava`, `esimerkki` match the motion and equations.
 - Figures `noste`, `ydin`, `kaava`, `esimerkki-tulos`: lengths and shares to scale.

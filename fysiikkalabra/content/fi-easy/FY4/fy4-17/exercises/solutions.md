@@ -268,7 +268,7 @@ a 0
 **Kysytty:** paineen aiheuttama ylöspäin osoittava kokonaisvoima $F$ yksikössä $\text{N}$
 **Periaate:** Paine on voima pinta-alaa kohti, joten voima on paine kertaa pinta-ala, $F = pA$. Yläpintaan paine työntää alas ja alapintaan ylös. Alapinta on syvemmällä, joten alapinnan voima on suurempi. Erotus osoittaa ylöspäin. Tämä erotus on noste.
 **Kaava:** $F = F_\text{ala} - F_\text{ylä} = (p_\text{ala} - p_\text{ylä})A$. Paineet ovat $p_\text{ylä} = p_0 + \rho g h_1$ ja $p_\text{ala} = p_0 + \rho g (h_1 + L)$, joten paine-ero on $\rho g L$ ja $F = \rho g L \cdot L^2 = \rho g L^3$
-**Muunnokset:** Kaikki suureet ovat SI-yksiköissä eli perusyksiköissä, joten muunnoksia ei tarvita. Ilmanpaine $p_0$ ja syvyys $h_1$ supistuvat erotuksessa pois eli ne eivät vaikuta tulokseen.
+**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Ilmanpaine $p_0$ ja syvyys $h_1$ supistuvat erotuksessa pois eli ne eivät vaikuta tulokseen.
 **Sijoitus:** $\rho g = 1000\,\text{kg/m}^3 \cdot 9{,}81\,\text{m/s}^2 = 9810\,\text{N/m}^3$ ja $F = 9810\,\text{N/m}^3 \cdot (0{,}200\,\text{m})^3 = 78{,}48\,\text{N}$
 **Vastaus:** $78{,}5\,\text{N}$ ylöspäin. Vastauksessa on kolme merkitsevää numeroa, kuten sivussa $0{,}200\,\text{m}$.
 **Järkevyys:** Kuution tilavuus on $8{,}00\,\text{dm}^3$. Sen syrjäyttämän veden massa on $8{,}00\,\text{kg}$, ja sen paino on noin $78\,\text{N}$. Tulos on sama kuin Arkhimedeen lain mukaan. Syvyys $h_1$ ei vaikuta tulokseen.

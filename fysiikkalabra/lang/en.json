@@ -2836,7 +2836,7 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Red arrows are forces and the blue one is velocity; the forces are drawn to the same scale.",
+      "selite": "Red arrows are forces and the blue one is velocity.",
       "tilannekuva": "$\\text{Snapshot}$",
       "voimakuvio": "$\\text{Free-body diagram}$",
       "tl_lepaa": "$\\text{at rest}$",

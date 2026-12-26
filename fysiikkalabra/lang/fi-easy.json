@@ -2836,7 +2836,7 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Punaiset nuolet ovat voimia ja sininen nuoli on nopeus. Voimat on piirretty samalla mittakaavalla.",
+      "selite": "Punaiset nuolet ovat voimia ja sininen nuoli on nopeus.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
       "tl_lepaa": "$\\text{levossa}$",

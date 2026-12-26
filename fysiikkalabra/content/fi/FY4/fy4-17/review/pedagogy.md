@@ -1,25 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: efa8f8a9b188267a
+CONTENT-HASH: 829a629eb2ca1dca
 
 ## Blocking
 
-None.
-
 ## Polish
-- assets/sims/fy4/fy4-17/sim.js (diagram, scale `S`) — at 390 px the held pine cube's G arrow is only about 10–15 px; readable and comparable, but small. Enlarging `D.len` (long arrows already get a break mark) would help.
-- content/fi/FY4/fy4-17/inquiry.json (exp-4, mercury feedback) — "koko kuution upottaessa" is ungrammatical. Write "kun koko kuutio on upoksissa, noste olisi $133\,\text{N}$".
-- content/fi/FY4/fy4-17/lesson.md:131 — the paragraph under "Uppoaa, kelluu tai nousee" exceeds about 120 words. Split before "Voimat määräävät kiihtyvyyden suunnan".
-- content/fi/FY4/fy4-17/inquiry.json (check-2) — close to the worked example (floating wooden cube, mass given, submerged volume). Asking for the mass from the submerged volume would test more.
-- assets/sims/fy4/fy4-17/sim.js (note `selite`, lang) — "voimat ovat samassa mittakaavassa" stands under diagrams where steel's arrows are shortened; the break mark is explained only in Käyttöohje. Add "katkaisumerkillä lyhennettyjä lukuun ottamatta" if the teacher allows the text.
+- assets/sims/fy4/fy4-17/sim.js:228 — one scale set by aluminium makes pine and birch arrows very short at 390 px (birch at rest about 8 px, mostly arrowhead), so comparing G with noste in Koe 2 rests on the table — lengthen the force-diagram scale or enlarge the panel on a phone.
+- content/fi/FY4/fy4-17/inquiry.json (exp-4, elohopea distractor feedback) — "koko kuution upottaessa noste olisi" is ungrammatical — "jos koko kuutio olisi upotettuna, noste olisi $133\,\text{N}$".
+- content/fi/FY4/fy4-17/lesson.md:132 — "Uppoaa, kelluu tai nousee" is well over 120 words with several ideas — start a new paragraph at "Voimat määräävät kiihtyvyyden suunnan".
+- content/fi/FY4/fy4-17/inquiry.json (pred-3, third option) — "koska kuutio on vaikeampi pitää paikallaan" is not a belief a student is likely to hold — use e.g. "Noste pienenee, koska syvällä yläpuolinen vesi painaa kuutiota enemmän alas".
+- content/fi/FY4/fy4-17/lesson.md:170 — at 1280 px the "Upoksissa oleva kappale" heading is separated from its paragraph by a gap of about 80 px (the Kaava figure beside the previous paragraph) — shorten the figure or move it up.
 
 ## Checked
-- Path from pressure difference to Archimedes to floating; opening question answered; slot goals covered, air included.
-- Predictions precede evidence; experiments can refute them; variables locked; feedback repairs misconceptions.
-- Both previous blocking findings fixed (preview, 390 and 1280 px): pine arrows are readable, steel's weight arrow keeps its length in water and mercury, shortened arrows carry a break mark.
-- Equal buoyancy arrows for pine and steel; floating birch shows equal G and buoyancy.
-- Theory figures beside their text and legible.
-- Worked example staged, symbolic first, force diagram before equations.
-- fbd plan: identify, equations, draw; each distractor diagram has one error that its feedback names, descriptions reveal no answer.
-- Exit ticket tests the core idea.
-- The packet's simulation captures are stale (old arrow scale); judged from a live preview instead.
-- Exercise set not judged (reviewed separately).
+- Path: paine -> noste -> Arkhimedes -> kelluminen; opening question answered; slot goals met, air included.
+- Predictions precede evidence; Koe 1-3 can refute them; one variable varied, others locked.
+- Conclusion explain has observable criteria and model values.
+- Worked example staged, symbolic first, diagram before equations.
+- fbd plan: identify (four diagrams, one error each, feedback names it), equations, draw with model figure.
+- Check 2 and siirto feedback repair specific errors; exit ticket tests floating, air and density ratio.
+- No answer disclosed before commitment.
+- 390 px captures: controls and readout usable, nothing clipped.
