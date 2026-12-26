@@ -1,6 +1,7 @@
 """WebP edits of the 2026-12-26 figure corrections (FY1, FY2): only the pixels a finding needs are changed, the rest of
 each picture stays as it was. Run from fysiikkalabra/ on the pictures of origin/main: `python <this file> <name> …`."""
-import io, subprocess, sys
+import io
+import math, subprocess, sys
 from PIL import Image, ImageDraw
 
 SS = 4                                   # lines are drawn four times larger and scaled down (antialiasing)
@@ -244,7 +245,125 @@ def hero():
     return im
 
 
-PICS = {"hero": ("assets/pics/fy2/fy2-5-hero.webp", hero),
+# ------------------------------------------------------------------ step 3: the small findings
+def eclipse():
+    """The prominence is on the Sun, behind the Moon: only the part past the edge of the disc shows."""
+    im = original("assets/pics/fy1/fy1-1-eclipse.webp")
+    cx, cy, R = 878.75, 334.5, 116
+    mirror = im.transpose(Image.FLIP_LEFT_RIGHT)                  # the corona is the same on the other side
+    mask = Image.new("L", im.size, 0)
+    ImageDraw.Draw(mask).ellipse((945, 241, 969, 265), fill=255)
+    im.paste(mirror.transform(im.size, Image.AFFINE, (1, 0, im.width - 1 - 2 * cx, 0, 1, 0)), (0, 0), mask)
+    big = im.resize((im.width * SS, im.height * SS), Image.BICUBIC)
+    dot = Image.new("L", big.size, 0)
+    d = ImageDraw.Draw(dot)
+    px, py = cx + 85, cy - 85
+    d.ellipse([v * SS for v in (px - 9.5, py - 9.5, px + 9.5, py + 9.5)], fill=255)
+    d.ellipse([v * SS for v in (cx - R, cy - R, cx + R, cy + R)], fill=0)
+    big.paste((255, 143, 107), (0, 0), dot)
+    moon = Image.new("L", big.size, 0)                            # the disc's edge, redrawn where the old dot was
+    d = ImageDraw.Draw(moon)
+    d.ellipse([v * SS for v in (cx - R, cy - R, cx + R, cy + R)], fill=255)
+    patch = Image.new("L", big.size, 0)
+    ImageDraw.Draw(patch).ellipse([v * SS for v in (944, 240, 970, 266)], fill=255)
+    patch.paste(0, (0, 0), Image.eval(moon, lambda v: 255 - v))
+    big.paste(original("assets/pics/fy1/fy1-1-eclipse.webp").getpixel((878, 334)), (0, 0), patch)
+    return big.resize(im.size, Image.LANCZOS)
+
+
+def tap_bucket():
+    """The stream of water reaches the surface inside the bucket."""
+    im = original("assets/pics/fy1/fy1-2-tap-bucket.webp")
+    src = im.copy()
+
+    def paint(dr, s):
+        dr.polygon(s(846, 550, 878, 550, 874, 646, 850, 646), fill=src.getpixel((868, 500)) + (225,))
+        dr.line(s(856, 556, 858, 640), fill=(255, 255, 255, 170), width=4 * SS)
+    out = draw(im, paint)
+    keep = src.convert("L").point(lambda v: 255 if v < 110 else 0)   # the rim's outline stays in front
+    out.paste(src, (0, 0), keep)
+    return out
+
+
+def spring_masses():
+    """The spare weights stand on the table."""
+    im = original("assets/pics/fy1/fy1-4-spring-masses.webp")
+    part = im.crop((972, 660, 1364, 782))
+    im.paste(im.crop((972, 500, 1364, 622)), (972, 660))          # plain wall of the same size
+    im.paste(part, (972, 660 + 33))
+    return im
+
+
+def cylinders_read():
+    """The metal body is as big as the 10 ml the readings give."""
+    im = original("assets/pics/fy1/fy1-7-cylinders-read.webp")
+    body = im.crop((975, 819, 1074, 918))
+    im.paste(body.resize((144, 144), Image.LANCZOS), (953, 774))
+    return im
+
+
+def sinker():
+    """No float that could not carry the weight: the line comes straight from above and holds it."""
+    im = original("assets/pics/fy1/fy1-7-sinker.webp")
+    src = im.copy()
+    ref = 1000                                                    # a clean column of the background
+
+    def hill(x):
+        for y in range(150, 330):
+            r, g, b = src.getpixel((x, y))
+            if g - b > 20: return y
+    left, right, top = hill(455), hill(1000), hill(ref)
+    for x in range(468, 990):                                     # slanted line and float: the same background, the hill's edge kept straight
+        dy = round(left + (right - left) * (x - 455) / 545) - top
+        for y in range(0, 420 if x >= 740 else 236):
+            im.putpixel((x, y), src.getpixel((ref, max(y - dy, 0) if y < top + 20 else y)))
+    colour = src.getpixel((800, 700))
+    return draw(im, lambda d, s: d.line(s(800, 0, 800, 576), fill=colour, width=4 * SS))
+
+
+def ramp_ball():
+    """The stopwatch is running (3 s of 60), as the ball is already half way down."""
+    im = original("assets/pics/fy1/fy1-8-ramp-ball.webp")
+    d = ImageDraw.Draw(im)
+    face = im.getpixel((1286, 260))
+    red = im.getpixel((1305, 250))
+    d.rectangle((1299, 206, 1311, 278), fill=face)
+    a = math.radians(18)
+
+    def paint(dr, s):
+        dr.line(s(1305, 286, 1305 + 66 * math.sin(a), 286 - 66 * math.cos(a)), fill=red, width=6 * SS)
+        dr.ellipse(s(1297, 278, 1313, 294), fill=(30, 40, 52))
+    return draw(im, paint)
+
+
+def ketju():
+    """The surroundings are the end of the chain: no heat arrow from them to them."""
+    im = original("assets/pics/fy2/fy2-2-ketju.webp")
+    ImageDraw.Draw(im).rectangle((1320, 610, 1420, 800), fill=im.getpixel((1480, 700)))
+    return im
+
+
+def heating_pipes():
+    """The horizontal district heating pipes join the vertical ones at the house."""
+    im = original("assets/pics/fy2/fy2-7-hero.webp")
+    red, blue = im.getpixel((600, 640)), im.getpixel((600, 733))
+
+    def paint(dr, s):
+        for x0, x1, y, h, colour in ((1290, 1349, 630, 21, red), (1358, 1418, 724, 20, blue)):
+            dr.rectangle(s(x0, y - 2.5, x1 + 2.5, y + h + 2.5), fill=(20, 36, 40))
+            dr.rectangle(s(x0, y, x1, y + h), fill=colour)
+    return draw(im, paint)
+
+
+PICS = {"eclipse": ("assets/pics/fy1/fy1-1-eclipse.webp", eclipse),
+        "tap-bucket": ("assets/pics/fy1/fy1-2-tap-bucket.webp", tap_bucket),
+        "spring-masses": ("assets/pics/fy1/fy1-4-spring-masses.webp", spring_masses),
+        "cylinders-read": ("assets/pics/fy1/fy1-7-cylinders-read.webp", cylinders_read),
+        "sinker": ("assets/pics/fy1/fy1-7-sinker.webp", sinker),
+        "ramp-ball": ("assets/pics/fy1/fy1-8-ramp-ball.webp", ramp_ball),
+        "ketju": ("assets/pics/fy2/fy2-2-ketju.webp", ketju),
+        "heating-pipes": ("assets/pics/fy2/fy2-7-hero.webp", heating_pipes),
+        "hero": ("assets/pics/fy2/fy2-5-hero.webp", hero),
         "energian": ("assets/pics/fy2/fy2-1-energian-muuttuminen.webp", energian_muuttuminen),
         "displacement": ("assets/pics/fy1/fy1-7-displacement.webp", displacement),
         "grid": ("assets/pics/fy2/fy2-7-grid.webp", grid),

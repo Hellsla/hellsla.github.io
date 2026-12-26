@@ -32,3 +32,81 @@ ratkaisun Tulos-vaiheeseen.
 | fi-easy | Sovitettu suora on piirretty silmämääräisesti pisteiden joukon keskeltä. | Pisteisiin sovitetaan suora silmämääräisesti pisteiden joukon keskeltä. |
 
 Opettajalle: tekstimuutos tarvitaan, koska suora näkyy nyt vasta Tulos-vaiheessa.
+
+## 2. Harhaanjohtavat
+
+Arkit: `arkki-2-harhaanjohtavat.png`, `arkki-2b-simulaatio.png` (lyijy-ydin). Yhdeksäs löydös (20 kV:n johto kotiin) on kohdassa 1.
+Mitään yhdeksästä ei ollut korjattu `main`issa.
+
+| Kuva | Muutos kuvaan | Vaihtoteksti (fi; en ja fi-easy vastaavasti) NYT → UUSI |
+| --- | --- | --- |
+| fy1-1 simulaatio, lyijy-ydin | protonit ja neutronit sekaisin | ei muutosta |
+| fy1-3 `paper-stack` | katkoviiva etureunan yläkulmasta, asteikon nolla pöydän pinnassa | ei muutosta |
+| fy1-4 `scatter` | poikkeamajanat näkyvät, ”poikkeama” osoittaa suurimpaan | ”pystysuorat katkoviivat” → ”pystysuorat janat” |
+| fy1-6 `light-gates` | portit edestä, valo lähettimestä vastaanottimeen | ei muutosta |
+| fy1-7 `displacement` | suurempi kivi, V₂ = 60 ml, erotus 20 ml | ”70 ml … 30 ml” → ”60 ml … 20 ml” |
+| fy2-1 `energian-muuttuminen` | sähköenergian nuoli yhtä leveä kuin kaksi muuta yhteensä | loppu: ”Kuva on kaavamainen: valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli, mutta valon osuus ei ole mittakaavassa.” |
+| fy2-5 `hero` | yhtä suuret liekit | ”bensiinin liekki on selvästi suurempi kuin puun” → ”Kummankin vieressä palaa tulimaljassa sama aine.” |
+| fy2-6 `plants` | akseli nuolen tilalla, ”lämpö ympäristöön” | paksu viiva on pyörivä akseli, tummat nuolet sähköä |
+
+## 3. Pienet
+
+Arkki: `arkki-3-pienet.png`, simulaatiot `arkki-3b-simulaatiot.png`.
+
+| Kuva | Muutos | Vaihtotekstin tai tekstin muutos (fi; en ja fi-easy vastaavasti) |
+| --- | --- | --- |
+| fy1-1 `eclipse` | protuberanssi Kuun takana | — |
+| fy1-1 `object-types` | — | ”jokainen askel on kymmenkertainen koko” → ”yksi asteikkoväli tarkoittaa satakertaista kokoa” |
+| fy1-1 simulaatio, DNA ja valas | DNA oikeakätinen; vedenpinta ylemmäs | — |
+| fy1-2 `tap-bucket` | suihku vedenpintaan asti | — |
+| fy1-3 `hero` | — | ”viisarit ovat pysähtyneet hieman eri kohtiin” → ”ovat hieman eri kohdissa” |
+| fy1-3 simulaatio | pitkät asteikkoviivat lukujen kohdalle | — |
+| fy1-4 `spring-masses` | varapunnukset pöydällä | — |
+| fy1-6 `free-fall` | mittatangon luvut viivojen kohdalle (ASETTELU.tsv) | — |
+| fy1-6 simulaatio | Tauko pysäyttää tasan näytettyyn kymmenesosaan | — |
+| fy1-7 `cylinders-read` | kappale 10 ml:n kokoinen | — |
+| fy1-7 `sinker` | koho pois, siima suoraan | koho poistuu tekstistä, ”pisaranmuotoinen” → ”soikea” |
+| fy1-7 `gold-bar` | — | ”kultaharkko pöydällä, harkon mitat” → ”kultaharkko, jonka mitat” |
+| fy1-8 matka–aika-kuvaaja | valmiiksi luettu piste pois, apuviivat 0,1 m:n välein, pienemmät pisteet (janat näkyvät) | ”Suoralta on luettu piste …” → ”Ajan 5,0 s kohdalla on pystysuora katkoviiva suoralle asti.” |
+| fy1-8 `ramp-ball` | kello käy (3 s) | — |
+| fy1-8 `hero` | — | ”viisarit ovat pysähtyneet eri kohtiin” → ”ovat eri kohdissa” |
+| fy1-8 `setup` | — | ”Asteikko on mittakaavassa: 150 yksikköä …” → ”Mittanauha ja matka s ovat mittakaavassa, auto on piirretty suurempana.” |
+| fy1-8 `epavarmuus` | — | ”kun aika on 10 s, se on 2,0 %” pois → ”Sen jälkeen käyrä laskee yhä loivemmin.” |
+| fy2-2 `ketju` | kolmas lämpönuoli pois | ”Joka vaiheessa …” → ”Puurosta ja pyöräilystä …” |
+| fy2-2 `tikapuut`, `tikapuut-kohteet` | ”teeveden kiehautus” pois salaman viivan tieltä | ”10 TJ:iin” → ”100 TJ:iin” |
+| fy2-3 `hero` | — | ”jonka yllä kello” → ”jonka vieressä kello” |
+| fy2-5 `lampoarvot` | suure vaaka-akselin alle | — |
+| fy2-5 `hero` | — | ”joiden lukemat ovat samat” pois |
+| fy2-6 `opt-hydro` | putki altaasta asti | — |
+| fy2-6 `opt-fossil` | savu kummastakin piipusta | — |
+| fy2-6 `fi-bars` | suure vaaka-akselin alle | — |
+| fy2-7 `hero` | kaukolämpöputket yhdistyvät | — |
+| fy2-7 `district` | — | ”maan alla” pois |
+| fy2-7 `storage` | — | ”putki, jossa vesi virtaa alas” → ”niitä yhdistävä putki, jossa on kone (ympyrä)” |
+| fy2-8 simulaatio | lämpömittarin kaikki kolme viivaa | — |
+| fy2-8 `greenhouse` | — | ”Nuolten paksuus havainnollistaa suuntaa, ei tarkkoja energioita” → ”Nuolten paksuudet eivät ole mittakaavassa.” |
+| fy2-8 `emissions` | suure vaaka-akselin alle | tekstissä ”pylväät ovat kapeita” → ”lyhyitä” (en ”narrow” → ”short”) |
+
+### Jo korjattu `main`issa
+
+- fy2-1: pompun kuvaus Pohdinnassa.
+- fy2-3: tuulivoimaloiden määrä vaihtotekstissä (”Useita”) ja simulaation oletusten viittaus taulukkoon.
+- fy2-6: `opt-wind`, ”vihreällä maalla”.
+- (fy2-7:n eristimet ja fy2-6:n lämmön nuolet korjautuivat kohtien 1 ja 2 mukana.)
+
+### Ei tehty
+
+| Löydös | Syy |
+| --- | --- |
+| fy1-1 simulaation Magellanin pilvi | vaatii uuden piirroksen |
+| fy1-2 `hero` Maa ja FY1-etusivun Saturnus | koristekuva; maalatun planeetan siirto |
+| fy1-3 `hero` kuulan paikka | haamukuvallisen kuvan uudelleenmaalaus |
+| fy1-5 `two-friends` pyöräilijä jalan | vaatii uuden pyöräilijäpiirroksen |
+| fy1-5 simulaation auton paikka | lisäisi selittävää tekstiä (vaatii luvan) |
+| fy1-6 `hero` höyhen | astronautin käsi piirrettävä uudelleen |
+| fy1-8 rinne ylimmän kirjan läpi | geometria piirrettävä uudelleen kahteen kuvaan |
+| fy2-2 `hero` vaihtoteksti | raportissa ”epävarma” |
+| fy2-4 sähkömoottorin 25 % | raportissa ”epävarma”; muutos on ratkaisutekstiin (tehtäväsarjan omat katselmoinnit) |
+| fy2-6 ydinvoimalan jäähdytystorni | sisältövalinta ja uusi piirros |
+| fy2-6 `hero` voimajohtojen päät | pieniä maalattuja pätkiä koristekuvassa |
+| FY1-koe (1), FY1-sovella (2), FY2-rutiinit (3 tekstiä) | kokeen, Sovellan ja rutiinien omat katselmointiportit; rutiinien akselikuvien PNG:t (`assets/pics/fy2/rutiini-*.png`) ovat ennallaan |

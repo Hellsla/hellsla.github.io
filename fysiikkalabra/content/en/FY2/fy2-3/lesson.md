@@ -2,7 +2,7 @@
 
 > **Why** can you not work out an electricity bill from the power of a device alone?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: in a kitchen, a steaming kettle on the left with a clock above it showing a short time, and a small table lamp on the right with a clock above it showing a long time. In the middle on the wall is an electricity meter, with wires running from it to the appliances." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: in a kitchen, a steaming kettle on the left with a clock beside it showing a short time, and a small table lamp on the right with a clock beside it showing a long time. In the middle on the wall is an electricity meter, with wires running from it to the appliances." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

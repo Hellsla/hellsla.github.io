@@ -91,7 +91,7 @@ def fi_bars():
     f = Fig("fy26-fi", 330, "Vaakapylväskaavio Suomen sähköntuotannosta vuonna 2024 energialähteittäin teravattitunteina (Tilastokeskus), "
             "mittakaavassa: ydinvoima 31, tuulivoima 20,2, vesivoima 14,1, bioperäiset polttoaineet 9,5, fossiiliset polttoaineet ja "
             "turve 3,4 ja aurinkosähkö 0,9. Ydinvoiman pylväs on noin kaksi viidesosaa kokonaistuotannosta 79,9.")
-    f.tex(168, 20, r"E\ (\text{TWh})", "start", w=120)
+    f.tex(545, 316, r"E\ (\text{TWh})", "end", w=120)           # the quantity of the horizontal axis
     x0, per = 170, 10.5                 # 10 TWh = 105 units
     rows = [("ydinvoima", 31), ("tuulivoima", 20.2), ("vesivoima", 14.1), ("bioperäiset", 9.5), ("fossiiliset", 3.4), ("aurinko", 0.9)]
     for t in (10, 20, 30):
@@ -186,7 +186,7 @@ def opt_hydro():
     f.rect(376, 172, 110, 60, SAND_LIGHT, INK, 3)
     f.path("M366,172 L431,138 L496,172 Z", IRON, INK, 3)
     f.rect(408, 194, 46, 38, GLASS, INK, 2)
-    f.path("M338,186 H376", stroke=WATER, w=8)
+    f.path("M280,186 H376", stroke=WATER, w=8)
     f.path("M486,222 q16,-6 32,0 t32,0", stroke=WATER, w=3)
     return f.svg()
 
@@ -211,7 +211,7 @@ def opt_fossil():
     for x in (400, 450):
         f.rect(x, 108, 24, 124, HOT_LIGHT, INK, 3)
         f.rect(x, 128, 24, 12, WHITE, INK, 1.5); f.rect(x, 166, 24, 12, WHITE, INK, 1.5)
-    H.smoke(f, 432, 108, 0.62, INK, 0.55)
+    for x in (412, 462): H.smoke(f, x, 96, 0.45, INK, 0.55)          # one plume from each chimney
     return f.svg()
 
 

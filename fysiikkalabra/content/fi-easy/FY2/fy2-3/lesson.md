@@ -2,7 +2,7 @@
 
 > **Miksi** sähkölaskua ei voi päätellä pelkästä laitteen tehosta?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: keittiö. Vasemmalla on höyryävä vedenkeitin. Sen yllä kello näyttää lyhyttä aikaa. Oikealla on pieni pöytävalaisin. Sen yllä kello näyttää pitkää aikaa. Keskellä seinällä on sähkömittari. Mittarista kulkee johto laitteille." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: keittiö. Vasemmalla on höyryävä vedenkeitin. Sen vieressä kello näyttää lyhyttä aikaa. Oikealla on pieni pöytävalaisin. Sen vieressä kello näyttää pitkää aikaa. Keskellä seinällä on sähkömittari. Mittarista kulkee johto laitteille." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

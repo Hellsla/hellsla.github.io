@@ -162,7 +162,7 @@ def cylinders_read():
         f.rect(x0 + 2, y, w - 4, bot - y - 2, "url(#fy17-water2)")
         f.line(x0 + 2, y, x1 - 2, y, WHITE, 2.5)
         if piece:
-            f.rect(cx - 16, bot - 40, 32, 36, IRON, INK, 2.5, 3)
+            f.rect(cx - 27, bot - 58, 54, 54, IRON, INK, 2.5, 3)
         f.path(f"M{x0},{top - 10} V{bot} H{x1} V{top - 10}", stroke=INK, w=3)
         for k in range(0, 101, 2):
             yy = bot - k * per
@@ -179,7 +179,7 @@ def cylinders_read():
 
 def gold_bar():
     """Task illustration (fy1-7-L2-01): a gold bar with its three edges dimensioned; no mass or density."""
-    f = Fig("fy17-gold", 330, "Kuvitus: kultaharkko pöydällä, harkon mitat 10,0 cm, 5,0 cm ja 2,0 cm on merkitty mittaviivoin.")
+    f = Fig("fy17-gold", 330, "Kuvitus: kultaharkko, jonka mitat 10,0 cm, 5,0 cm ja 2,0 cm on merkitty mittaviivoin.")
     gold, side, top_ = "#e2b23c", "#b9861c", "#f3d27a"
     x0, y0, L, D, H_ = 120, 150, 300, 110, 60          # front face width L, depth drawn at 30° as D·(cos, sin)
     dx, dy = D * 0.82, -D * 0.5
@@ -197,24 +197,16 @@ def gold_bar():
 
 
 def sinker():
-    """Task illustration (fy1-7-L1-08): a fishing line with a float and a lead sinker under the water surface; no numbers."""
-    f = S.scene("fy17-sinker", "Kuvitus: onkisiima järvessä. Pinnalla kelluu koho, jonka punainen yläosa on veden yläpuolella ja valkoinen alaosa veden alla, ja siiman alapäässä veden alla on harmaa "
-                "pisaranmuotoinen lyijypaino ja koukku.")
+    """Task illustration (fy1-7-L1-08): a fishing line with a lead sinker under the water surface; no numbers."""
+    f = S.scene("fy17-sinker", "Kuvitus: onkisiima järvessä. Siima laskeutuu suoraan veteen, ja sen alapäässä veden alla on harmaa, soikea "
+                "lyijypaino ja koukku.")
     f.rect(0, 0, 600, 120, "#e3eef6")
     f.path("M0,104 C120,96 200,100 300,96 C420,92 520,98 600,96 V120 H0 Z", "#9db8a4")
     f.rect(0, 120, 600, 240, S.light(WATER, 0.45))
     f.rect(0, 250, 600, 110, S.light(WATER, 0.2), extra='opacity="0.5"')
     f.path("M0,120 H600", stroke=S.light(WATER, 0.7), w=3)
     for x in (60, 180, 420, 520): f.path(f"M{x},{126} q14,-5 28,0", stroke="#ffffff", w=2, extra='opacity="0.7"')
-    f.path("M190,0 C230,40 290,80 300,90", stroke=S.SOFT_INK, w=1.25)            # line from the rod above
-    # the float: red top above the surface, white bottom under it (the water drawn over it, see-through)
-    body = "M300,102 C290,102 286,112 286,120 C286,132 300,142 300,142 C300,142 314,132 314,120 C314,112 310,102 300,102 Z"
-    f.path(body, "#ffffff", S.SOFT_INK, 1.5)
-    f.path("M300,102 C290,102 286,112 286,120 H314 C314,112 310,102 300,102 Z", "#d6402f", S.dark("#d6402f", 0.4), 1.5)
-    f.line(300, 88, 300, 102, "#d6402f", 3, cap="round")
-    f.path(body.replace("M300,102", "M286,120").split(" C286,132")[0] + " C286,132 300,142 300,142 C300,142 314,132 314,120 Z",
-           S.light(WATER, 0.45), extra='opacity="0.45"')
-    f.line(300, 142, 300, 222, S.SOFT_INK, 1.25)
+    f.line(300, 0, 300, 222, S.SOFT_INK, 1.25)                                    # the line hangs straight: it carries the weight
     f.path("M300,222 C290,224 286,238 290,248 C294,258 306,258 310,248 C314,238 310,224 300,222 Z", "#7d8590", S.dark("#7d8590", 0.4), S.W_OBJ)
     f.path("M295,232 q-2,8 1,14", stroke="#c4ccd4", w=2.5, extra='stroke-linecap="round"')
     f.line(300, 258, 300, 284, S.SOFT_INK, 1.25)

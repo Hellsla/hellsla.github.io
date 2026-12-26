@@ -63,7 +63,7 @@ def _student(f, x, yf, h, top, trousers, hair, skin, hold=None, glasses=False, p
 def hero():
     """The chapter's opening illustration: one toy car on a track, two groups timing it with their own tape and stopwatch."""
     f = S.hero("fy18-hero", "Kuvitus: luokan lattialla rata, jolla leluauto kulkee mittanauhan vieressä. Radan molemmin puolin on ryhmä: "
-               "kummallakin on oma sekuntikello, ja kellojen viisarit ovat pysähtyneet eri kohtiin.")
+               "kummallakin on oma sekuntikello, ja kellojen viisarit ovat eri kohdissa.")
     f.rect(0, 0, 1200, 600, PAPER)
     H.window(f, 120, 40, 200, 170, "fy18h-w1"); H.window(f, 880, 40, 200, 170, "fy18h-w2")
     f.rect(0, 300, 1200, 300, grad(f, "fy18h-floor", SAND, SAND_DARK, y1=300, y2=600))
@@ -122,7 +122,7 @@ def setup():
     f = Fig("fy18-setup", 414, "Kaavakuva kokeen asetelmasta: paristokäyttöinen leluauto ajaa pöydällä lähtöviivalta maaliviivalle, jossa on "
             "ruutulippu. Pöydän reunassa on mittanauha, jonka asteikko on metreinä, ja lähtöviivan ja maaliviivan väli on muutettava "
             "muuttuja, matka s. Sekuntikello mittaa aikaa t, joka on mitattava muuttuja. Vakioina pysyvät auto, alusta ja paristot. "
-            "Asteikko on mittakaavassa: 150 yksikköä kuvassa vastaa metriä.")
+            "Mittanauha ja matka s ovat mittakaavassa, auto on piirretty suurempana.")
     # key of the three kinds of variable, two AA cells after "paristot"
     f.tex(24, 28, r"\text{muutettava: } s", "start")
     f.tex(24, 62, r"\text{mitattava: } t", "start")
@@ -166,7 +166,7 @@ def setup():
 
 def epavarmuus():
     f = Fig("fy18-eps", 340, "Kuvaaja suhteellisesta epävarmuudesta ajan funktiona, kun ajan epävarmuus on 0,2 s: "
-            "kun aika on 1 s, epävarmuus on 20 %, kun aika on 4 s, se on 5,0 %, ja kun aika on 10 s, se on 2,0 %. "
+            "kun aika on 1 s, epävarmuus on 20 %, ja kun aika on 4 s, se on 5,0 %. Sen jälkeen käyrä laskee yhä loivemmin. "
             "Vihreä alue kuvaa mittauksia, joiden epävarmuus on enintään 5,0 %: ne vaativat vähintään 4 s:n ajan. "
             "Kuvaaja on mittakaavassa.")
     ax = Axes(f, (96, 286), (496, 54), x=(0, 10), y=(0, 24), xticks=[2, 4, 6, 8, 10], yticks=[5, 10, 15, 20],
@@ -203,7 +203,7 @@ def ramp_ball():
         y = 218 + (x - 60) * 68 / 500 - 14
         if op < 1: f.add(f'<circle cx="{x}" cy="{n(y)}" r="14" fill="#9aa3ad" opacity="{op}"/>')
         else: f.ball("fy18r-ball", x, y, 14, "#aab4bf")
-    H.stopwatch(f, 500, 110, 40, 0.0)
+    H.stopwatch(f, 500, 110, 40, 0.05)
     return f.svg()
 
 

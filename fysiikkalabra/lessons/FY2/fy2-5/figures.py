@@ -7,7 +7,7 @@ from herolib import grad, steel
 
 def hero():
     """The chapter's opening illustration: a kilogram of petrol and a kilogram of firewood on equal scales, each beside its own fire; the two fires are the same size, so the picture does not answer the chapter's question."""
-    f = H.hero("fy25-hero", "Kuvitus: kaksi samanlaista vaakaa, joiden lukemat ovat samat. Vasemmalla vaa'alla bensiinikanisteri, oikealla halkoja. "
+    f = H.hero("fy25-hero", "Kuvitus: kaksi samanlaista vaakaa. Vasemmalla vaa'alla bensiinikanisteri, oikealla halkoja. "
                "Kummankin vieressä palaa tulimaljassa sama aine.")
     H.tiles(f, 440, 80, RULE_LIGHT, PAPER)
     f.rect(0, 440, 1200, 26, RULE, INK, 3); f.rect(0, 466, 1200, 134, RULE_LIGHT)
@@ -110,10 +110,10 @@ def energia():
 
 
 def lampoarvot():
-    f = Fig("fy25-bars", 372, "Vaakapylväskaavio polttoaineiden lämpöarvoista yksikössä MJ/kg, pyöristettyjä arvoja: maakaasu 48, bensiini 43, "
+    f = Fig("fy25-bars", 395, "Vaakapylväskaavio polttoaineiden lämpöarvoista yksikössä MJ/kg, pyöristettyjä arvoja: maakaasu 48, bensiini 43, "
             "diesel 43, kivihiili 26, puupelletti 17, polttopuu (ilmakuiva) 15 ja turve 10. Pylväiden pituudet ovat mittakaavassa: maakaasun pylväs on "
             "noin viisi kertaa turpeen pylvään pituinen.")
-    f.tex(150, 24, r"H\ \left(\text{MJ/kg}\right)", "start", w=190)
+    f.tex(526, 376, r"H\ \left(\text{MJ/kg}\right)", "end", w=190)     # the quantity of the horizontal axis
     x0, per = 156, 6.8
     top, step, bh = 52, 38, 26
     rows = [("maakaasu", 48), ("bensiini", 43), ("diesel", 43), ("kivihiili", 26), ("puupelletti", 17), ("polttopuu", 15), ("turve", 10)]

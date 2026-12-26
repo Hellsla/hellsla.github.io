@@ -2,7 +2,7 @@
 
 > **Miksi** kymmenen oppilasta saa samasta kuulan vierimisajasta kymmenen eri tulosta, vaikka kaikki käyttävät samaa kelloa?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: luokan pöydällä on kalteva alumiinikouru. Teräskuula vierii kourua pitkin. Etualalla kymmenen kättä pitää sekuntikelloja. Kellojen viisarit ovat pysähtyneet vähän eri kohtiin. Kaikki kellot mittasivat silti samaa vierimistä." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: luokan pöydällä on kalteva alumiinikouru. Teräskuula vierii kourua pitkin. Etualalla kymmenen kättä pitää sekuntikelloja. Kellojen viisarit ovat vähän eri kohdissa. Kaikki kellot mittasivat silti samaa vierimistä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

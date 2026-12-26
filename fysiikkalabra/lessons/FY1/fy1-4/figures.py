@@ -192,7 +192,7 @@ def spring_masses():
     for k in range(37): f.line(296, ry + 5 + k * 5, 296 + (12 if k % 10 == 0 else 8 if k % 5 == 0 else 5), ry + 5 + k * 5, "#3a4350", 1)
     for k, xx in enumerate((400, 446, 492)):
         for j in range(3 - k % 2):
-            f.rect(xx - 18, 296 - 13 * (j + 1), 36, 12, "#8a929c", S.dark("#8a929c", 0.4), 1.5, 2)
+            f.rect(xx - 18, 311 - 13 * (j + 1), 36, 12, "#8a929c", S.dark("#8a929c", 0.4), 1.5, 2)
     return f.svg()
 
 

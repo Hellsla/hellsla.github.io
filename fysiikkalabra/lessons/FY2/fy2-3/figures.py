@@ -9,8 +9,8 @@ from herolib import grad, steel
 
 def hero():
     """The chapter's opening illustration: a powerful kettle on for minutes, a small lamp on all evening, and the electricity meter between them."""
-    f = H.hero("fy23-hero", "Kuvitus: keittiössä vasemmalla höyryävä vedenkeitin, jonka yllä kello näyttää lyhyttä aikaa, ja oikealla pieni "
-               "pöytävalaisin, jonka yllä kello näyttää pitkää aikaa. Keskellä seinällä sähkömittari, josta johto kulkee laitteille.")
+    f = H.hero("fy23-hero", "Kuvitus: keittiössä vasemmalla höyryävä vedenkeitin, jonka vieressä kello näyttää lyhyttä aikaa, ja oikealla pieni "
+               "pöytävalaisin, jonka vieressä kello näyttää pitkää aikaa. Keskellä seinällä sähkömittari, josta johto kulkee laitteille.")
     H.tiles(f, 400)
     f.rect(0, 400, 1200, 26, RULE, INK, 3); f.rect(0, 426, 1200, 174, RULE_LIGHT)
     for x in (300, 600, 900): f.line(x, 426, x, 600, INK, 2)

@@ -127,7 +127,7 @@ def grid():
 
 def district():
     f = Fig("fy27-district", 320, "Kaavakuva kaukolämmön kierrosta. Vasemmalla lämpölaitos, oikealla koti. Punainen menoputki vie kuumaa vettä "
-            "kotiin ja sininen paluuputki tuo jäähtyneen veden takaisin. Putket ovat yhteisen eristeen sisällä maan alla. Oranssit nuolet "
+            "kotiin ja sininen paluuputki tuo jäähtyneen veden takaisin. Putket ovat yhteisen eristeen sisällä. Oranssit nuolet "
             "osoittavat, että eristeestäkin pääsee vähän lämpöä maahan. Kuva ei ole mittakaavassa.")
     f.rect(20, 124, 86, 80, ALUMINIUM, INK, 2.5)
     f.rect(34, 80, 16, 44, IRON, INK, 2.5)
@@ -164,7 +164,7 @@ def district():
 
 def storage():
     f = Fig("fy27-storage", 300, "Kaavakuva kolmesta energiavarastosta. Vasemmalla akku, jossa energia on kemiallista. Keskellä pumppuvoimala: "
-            "ylempi allas, alempi allas ja putki, jossa vesi virtaa alas. Oikealla lämpövarasto, eristetty säiliö täynnä kuumaa vettä. "
+            "ylempi allas, alempi allas ja niitä yhdistävä putki, jossa on kone (ympyrä). Oikealla lämpövarasto, eristetty säiliö täynnä kuumaa vettä. "
             "Kuva ei ole mittakaavassa.")
     f.defs_add(f'<linearGradient id="fy27-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{WATER_LIGHT}"/><stop offset="1" stop-color="{WATER}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy27-hot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HOT_LIGHT}"/><stop offset="1" stop-color="{HOT}"/></linearGradient>')

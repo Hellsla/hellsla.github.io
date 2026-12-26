@@ -237,7 +237,7 @@ def cosmic_address():
 
 
 def object_types():
-    f = Fig("fy11-types", 340, "Kaaviokuva: tähtitieteellisten kohteiden tyyppejä kokoakselilla, jossa jokainen askel on kymmenkertainen koko. "
+    f = Fig("fy11-types", 340, "Kaaviokuva: tähtitieteellisten kohteiden tyyppejä kokoakselilla, jossa yksi asteikkoväli tarkoittaa satakertaista kokoa. "
             "Neutronitähti noin 2 · 10 potenssiin 4 metriä, planeetta Maa 1,3 · 10 potenssiin 7 metriä, tähti Aurinko 1,4 · 10 potenssiin 9 metriä, "
             "musta aukko Sgr A* (tapahtumahorisontin halkaisija) 2,5 · 10 potenssiin 10 metriä, Orionin sumu 2 · 10 potenssiin 17 metriä ja "
             "galaksi Linnunrata 10 potenssiin 21 metriä. Akselin paikat ovat mittakaavassa, kuvakkeiden koot eivät.")
@@ -359,8 +359,8 @@ def eclipse():
     for k in range(10):                                       # streamers of the corona
         a = k * 0.628 + 0.2; L = 70 + 40 * H.rnd(k, 2)
         f.add(f'<path d="M{n(sx + 44 * math.cos(a))},{n(sy + 44 * math.sin(a))} L{n(sx + L * math.cos(a))},{n(sy + L * math.sin(a))}" stroke="#ffffff" stroke-width="2" opacity="0.35" stroke-linecap="round"/>')
+    f.add(f'<circle cx="{sx + 32}" cy="{sy - 32}" r="3.5" fill="#ff8f6b"/>')     # a red prominence: behind the Moon, only the part past the edge shows
     f.circle(sx, sy, 44, "#0b0f1a")
-    f.add(f'<circle cx="{sx + 30}" cy="{sy - 30}" r="3.5" fill="#ff8f6b"/>')     # a red prominence on the edge
     f.path("M0,250 L40,226 L60,236 L90,204 L120,232 L150,212 L190,238 L230,220 L260,240 L600,240 L600,262 L0,262 Z", "#1c2a24")
     for x in range(10, 600, 26):                              # spruce silhouettes on the far shore
         h = 26 + 22 * H.rnd(x, 6)
