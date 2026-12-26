@@ -2,6 +2,30 @@
  "slides": {
   "profiili": {
    "cols": "c64"
+  },
+  "jannite": {
+   "cols": "c64",
+   "class": "tight",
+   "en": {
+    "A positive charge $q$ moves from the positive plate to the negative one. The field does the work:": "A positive charge $q$ moves from the positive plate to the negative one."
+   },
+   "fi": {
+    "Positiivinen varaus $q$ siirtyy positiiviselta levyltä negatiiviselle. Kenttä tekee työn:": "Positiivinen varaus $q$ siirtyy positiiviselta levyltä negatiiviselle."
+   }
+  },
+  "etaisyys": {
+   "cols": "c73",
+   "class": "tight"
+  },
+  "ratk": {
+   "cols": "c73",
+   "class": "tight",
+   "en": {
+    "The droplet is at rest: the weight and the electric force cancel each other. The field is uniform.": "At rest: the weight and electric force cancel. Uniform field."
+   },
+   "fi": {
+    "Pisara on levossa: paino ja sähköinen voima kumoutuvat. Kenttä on homogeeninen.": "Levossa: paino ja sähköinen voima kumoutuvat. Kenttä on homogeeninen."
+   }
   }
  }
 }

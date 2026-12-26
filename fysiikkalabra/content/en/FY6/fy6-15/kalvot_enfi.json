@@ -2,6 +2,33 @@
  "slides": {
   "askel": {
    "cols": "c55"
+  },
+  "ratk": {
+   "fi": {
+    "${n:ex_I:3}\\,\\text{A} > 10\\,\\text{A}$: ylikuorma. ${n:ex_I:3}\\,\\text{A} < 16\\,\\text{A}$: ei ylikuormaa.": ""
+   },
+   "class": "tight"
+  },
+  "vvs": {
+   "class": "tight",
+   "cols": "c28",
+   "en": {
+    "If a person touches the line conductor and the neutral conductor at the same time, the current returns along the neutral conductor, and there is no difference between the currents of the line and neutral conductors. For this reason live parts are never touched, even if the circuit has an RCD.": "If a person touches the line conductor and the neutral conductor at the same time, the current returns along the neutral conductor, and there is no difference between the currents. For this reason live parts are never touched, even if the circuit has an RCD."
+   },
+   "fi": {
+    "Jos ihminen koskettaa yhtä aikaa vaihejohdinta ja nollajohdinta, virta palaa nollajohdinta pitkin, eikä vaihe- ja nollajohtimen virtojen välille synny eroa. Siksi jännitteisiin osiin ei kosketa, vaikka ryhmässä olisi vikavirtasuoja.": "Jos ihminen koskettaa yhtä aikaa vaihejohdinta ja nollajohdinta, virta palaa nollajohdinta pitkin, eikä virtojen välille synny eroa. Siksi jännitteisiin osiin ei kosketa, vaikka ryhmässä olisi vikavirtasuoja."
+   }
+  },
+  "eriste": {
+   "class": "tight",
+   "cols": "c28"
+  },
+  "toiminta": {
+   "cols": "c55",
+   "class": "tight"
+  },
+  "keho": {
+   "cols": "c28"
   }
  }
 }

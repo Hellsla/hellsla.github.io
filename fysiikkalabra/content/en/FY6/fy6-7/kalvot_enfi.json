@@ -1,0 +1,23 @@
+{
+ "slides": {
+  "pieni": {
+   "cols": "c73",
+   "class": "tight",
+   "fi": {
+    "Kiukaan teho on $6{,}0\\,\\text{kW}$ ja television $100\\,\\text{W}$.": "",
+    "Eniten kuluttavat laitteet, joissa **sekä teho että aika** ovat suuria: sähkölämmitys, lämminvesivaraaja ja sähkökiuas.": "Eniten kuluttavat laitteet, joissa **sekä teho että aika** ovat suuria."
+   },
+   "en": {
+    "The most is used by devices in which **both power and time** are large: electric heating, a water heater and an electric sauna stove.": "Most is used by devices in which **both power and time** are large."
+   }
+  },
+  "ennuste2": {
+   "en": {
+    "**A** standby off ($3\\,\\text{W}$, $21\\,\\text{h}$ a day), **B** kettle ($2\\,\\text{kW}$) $10\\,\\text{min}$ less a day, **C** five $40\\,\\text{W}$ lamps to $5\\,\\text{W}$ LEDs ($3\\,\\text{h}$ a day), **D** sauna ($6\\,\\text{kW}$, $1.5\\,\\text{h}$) one time a week less.": "A standby off ($3\\,\\text{W}$, $21\\,\\text{h}$ a day), B kettle ($2\\,\\text{kW}$) $10\\,\\text{min}$ less a day, C five $40\\,\\text{W}$ lamps to $5\\,\\text{W}$ LEDs ($3\\,\\text{h}$ a day), D sauna ($6\\,\\text{kW}$, $1.5\\,\\text{h}$) one time a week less."
+   },
+   "fi": {
+    "**A** valmiustila pois ($3\\,\\text{W}$, $21\\,\\text{h}$ päivässä), **B** keitin ($2\\,\\text{kW}$) $10\\,\\text{min}$ päivässä vähemmän, **C** viisi $40\\,\\text{W}$:n lamppua $5\\,\\text{W}$:n LEDeiksi ($3\\,\\text{h}$ päivässä), **D** sauna ($6\\,\\text{kW}$, $1{,}5\\,\\text{h}$) kerran viikossa harvemmin.": "A valmiustila pois ($3\\,\\text{W}$, $21\\,\\text{h}$ päivässä), B keitin ($2\\,\\text{kW}$) $10\\,\\text{min}$ päivässä vähemmän, C viisi $40\\,\\text{W}$:n lamppua $5\\,\\text{W}$:n LEDeiksi ($3\\,\\text{h}$ päivässä), D sauna ($6\\,\\text{kW}$, $1{,}5\\,\\text{h}$) kerran viikossa harvemmin."
+   }
+  }
+ }
+}
