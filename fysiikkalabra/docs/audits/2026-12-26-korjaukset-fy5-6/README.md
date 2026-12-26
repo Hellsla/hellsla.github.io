@@ -59,7 +59,7 @@ Kuvat on renderöity erillisellä testisivulla, joka käyttää sivuston CSS:ä�
 | `fy5-14/alueet` | K12 | [fi](fy5-14_alueet-fi.webp) |
 | `fy5-14/huojunta` | K10 | [fi](fy5-14_huojunta-fi.webp) |
 | `fy5-14/doppler` | K11 | [fi](fy5-14_doppler-fi.webp) |
-| `fy6-4/parallel` | K13 (valkoinen laatikko pois) | [fi](fy6-4_parallel-fi.webp) |
+| `fy6-4/parallel` | K13 (valkoinen laatikko pois; johtimet jatkettu levyihin, koska ilman laatikkoa piiri näytti katkenneelta) | [fi](fy6-4_parallel-fi.webp) |
 | `fy6-5/potential-graph` | K14 | [fi](fy6-5_potential-graph-fi.webp) |
 | `fy6-5/ex-graph` | K14 | [fi](fy6-5_ex-graph-fi.webp) |
 | `fy6-8/potential` | K14 | [fi](fy6-8_potential-fi.webp) |
@@ -84,3 +84,4 @@ Kuvat on renderöity erillisellä testisivulla, joka käyttää sivuston CSS:ä�
 - K18: vaatii muutoksen yhteiseen `templates/site.css`-tiedostoon.
 - K8, K20 ja K23:n ensimmäinen rivi: raportti merkitsi ne epävarmoiksi.
 - Raportin ulkopuolella huomattua (ei muutettu): `lessons/FY6/fy6-13/figures.py`:n `source()` piirtää saman valkoisen laatikon kuin K13:ssa korjatut; fy6-1:n piirikaaviomerkeissä on myös valkoisia täyttöjä.
+- Katselmoinnissa huomattua (ei muutettu): fy6-4:n viidessä piirikuvassa (WebP: series, mixed, task-parallel, task-mixed, siirto-mixed) johtimen ja pariston levyn väliin jää pieni rako. Rako oli jo ennen tätä haaraa, eikä se ole tarkistusraportissa.
