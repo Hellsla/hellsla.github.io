@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a76491da7a251b68
+CONTENT-HASH: bf0abe455eb624aa
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises/solutions.md, braking-distance Answer — the text after the boxed result opens with a bracket, "(calculated value $31.5\,\text{m}$), because …", which reads as a fragment — "The calculated value $31.5\,\text{m}$ is rounded to $30\,\text{m}$, because …".
 
 ## Checked
-- Delta: own 390 and 1280 px captures of preview/en/fy4-11.html (all details open): the reworded friction-coefficient sentence ("If these are the greatest possible decelerations") with the calculation rows around it.
-- Text and formulas render, nothing clipped; page scroll width equals the viewport, no .katex-error. The rest of the set not re-captured.
+- Delta only. Own 390 px element captures from preview/en/fy4-11.html, details opened: the new speed-at-the-obstacle sentences and the whole braking-distance solution (answer $s \approx 30\,\text{m}$, reasonableness).
+- 390 and 1280 px: page scroll width equals the viewport, no .katex-error. The 1280 px crops and contact sheets were not opened. The changed 52 km/h in the long Answer paragraph judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

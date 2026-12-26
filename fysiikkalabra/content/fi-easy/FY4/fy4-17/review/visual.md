@@ -1,20 +1,21 @@
 VERDICT: FAIL
-CONTENT-HASH: 94363f4067335893
+CONTENT-HASH: d61aa01846a18e69
 
 ## Blocking
-- [Major] assets/sims/fy4/fy4-17/sim.js, force diagram (exp-1, exp-2, sim-390, sim-t25/t100) — the new scale `S = D.len / (2700·V·g)` makes wood arrows stubs. At 390 px pine G is about 8 px, almost all arrowhead; in exp-1 F_p is about 10 px. The G label sits inside the box, its overline touching the top edge. Koivu arrows are small at 1280 px too, in a mostly empty panel. — Students cannot see or compare the forces, which experiments 1 and 2 are about. — Set the reference density near water's, e.g. `D.len / (1000·V·g)`, and let the existing break mark shorten aluminium, steel and mercury (or enlarge the phone diagram). Water-range arrows should be at least about 30 px at 390 px, with G's label clear of the box. Keep one scale per volume.
+- [Major] assets/sims/fy4/fy4-17/sim.js, force diagram (exp-1, exp-2, sim-390, sim-t25/t50/t100-390) — the arrows are still stubs. `len: 150` helps too little, because `S = D.len/(2700·V·g)` is unchanged. At 390 px pine G is about 10–12 px, almost only arrowhead. Birch G and F_noste are about 20 px, F_p in exp-1 about 15 px. — Experiments 1 and 2 ask the student to compare these forces. — Use `S = D.len/(1000·V·g)`. Water and seawater forces still fit `room`, pine G becomes about 33 px, and `fitArrows` already shortens aluminium, steel and mercury with the break mark. Keep G's label clear of the box.
+- [Major] sim.js, moving state (sim-t25-390) — the tiny F_v is only a dot on the box edge, and its label sits against G's label, reading as one expression "G F_v" (in sim-t50-390 the label floats over an almost invisible dot). — Broken, ambiguous notation in the force diagram. — Draw F_v and its label only when the drawn arrow is long enough to show a shaft and head (the readout keeps the value), and give its label a place clear of G's.
 
 ## Polish
-- [Minor] lesson.md "Uppoaa, kelluu tai nousee" — 132 words, several ideas — start a new paragraph at "Vapautetaan kappale levosta."
-- [Minor] inquiry.json sim `text` — "Vasemmalla näkyy astia. Oikealla näkyy kuution voimakuvio." is wrong on a phone, where the diagram is below — "Näet astian ja kuution voimakuvion."
-- [Minor] inquiry.json experiments — "Kirjaa mittaus" versus the changed "simulaation lukemien" — write "Kirjaa lukemat".
+- [Minor] inquiry.json sim `text` — "Oikealla näkyy kuution voimakuvio" is wrong on a phone, where the diagram is below — "Näet astian ja kuution voimakuvion."
+- [Minor] inquiry.json experiments — "Kirjaa mittaus" versus "simulaation lukemat" — write "Kirjaa lukemat".
+- [Minor] figure ydin, left panel (theory-1280-1, fig-3-390) — the F_noste label almost touches the G arrow — move the label a few units left.
 
 ## Checked
-- contact-1, -2, -3 (captures #1–#36 as thumbnails).
-- Full size: sim-390, sim-t25-390, sim-1280, sim-t100-1280, exp-1/2/3/4-390-1, lab-1280, a 4× crop of exp-1/2 diagrams.
-- Full size: fig-3-390, theory-1280-1/2, example-390-1, open-tarkista-1280-3/4.
-- Changed check figures seen only as thumbnails (only their descriptions changed). malli-lanka's figure was not opened (description only).
-- Break mark seen with steel (exp-4); mercury and settled-bottom states were not captured.
+- sim-390, sim-t25-390, sim-t50-390, sim-t100-390, sim-1280, sim-t25-1280, sim-t100-1280.
+- exp-1/2/3/4-390-1, lab-1280, a 3x crop of the exp-1, exp-2 and t25 diagrams.
+- fig-3-390, theory-1280-1/2, example-390-1, open-tarkista-1280-3, contact-1.
+- Changed check-figure and malli-lanka descriptions judged from the diff only.
+- Mercury and settled-bottom states are not captured; not judged.
 
 ## Scores
-illustrations 3 · typography 5 · Finnish 4 · accessibility 3
+illustrations 3 · typography 3 · Finnish 4 · accessibility 3
