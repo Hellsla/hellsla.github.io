@@ -4,7 +4,7 @@ import importlib.util
 import pathlib
 import re
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, IRON, ALUMINIUM, METAL_EDGE, COPPER
-from fbd import FBD, ground, hollow_arrow, open_head, VELOCITY, ACCEL, NET
+from fbd import FBD, ground, hollow_arrow, open_head, FORCE, VELOCITY, ACCEL, NET
 from herolib import grad
 
 g = 9.81
@@ -90,6 +90,32 @@ def carts_fbd():
         d.draw()
     f.tex(130, 520, r"0{,}50\,\text{kg}", "middle")
     f.tex(420, 520, r"1{,}0\,\text{kg}", "middle")
+    return f.svg()
+
+
+def two_carts():
+    """Two carts of the same mass, the same scale: the net force (hollow green, beside the cart, B 820) is 4 N and 8 N, the
+    acceleration (orange, open head, above the cart) 2 m/s² and, with the answer, 4 m/s²; "a = ?" goes when it comes."""
+    f = Fig("kal44-two", 560, "Tilannekuva: kaksi samanmassaista vaunua radalla. Vaunuun A vaikuttaa 4 newtonin ja vaunuun B "
+            "8 newtonin kokonaisvoima, jonka nuoli on kaksi kertaa niin pitkä. Vaunun A kiihtyvyys tunnetaan, vaunun B kiihtyvyyttä kysytään.", size=36)
+    for y, name, F, a in ((225, "A", 4, 2), (500, "B", 8, 4)):
+        _track(f, y)
+        _cart(f, 110, y, 150, 0)
+        mid = y - 43
+        L, La = 30 * F, 40 * a
+        f.tex(24, y - 172, rf"\text{{Vaunu {name}}}", "start", INK, 36, 220)
+        hollow_arrow(f, 215, mid, 215 + L, mid, NET, 16, 38, 32)
+        f.tex(215, mid - 40, rf"\Sigma F = {F}\,\text{{N}}", "start", NET, 36, 260)
+        if name == "B": f.add('<g class="f" data-f="v">')
+        f.line(110, y - 130, 110 + La - 2, y - 130, ACCEL, 6); open_head(f, 110 + La, y - 130, 1, 0, ACCEL, 6, 22)
+        f.tex(128 + La, y - 134, r"\overline{a}", "start", ACCEL, 36, 80)
+        if name == "B": f.add("</g>")
+        f.tex(150, y + 44, r"m = 2\,\text{kg}", "middle", INK, 36, 280)
+        value = rf"a = {a}\,\text{{m/s}}^2"
+        if name == "A": f.tex(430, y + 44, value, "middle", ACCEL, 36, 280)
+        else:
+            f.add('<g class="kv-gone">'); f.tex(430, y + 44, r"a = \,?", "middle", ACCEL, 36, 280); f.add('</g><g class="f" data-f="v">')
+            f.tex(430, y + 44, value, "middle", ACCEL, 36, 280); f.add("</g>")
     return f.svg()
 
 
@@ -292,7 +318,7 @@ def ball_fbd():
     return f.svg().replace('viewBox="0 0 600 440"', 'viewBox="0 0 400 440"')
 
 
-FIGURES = {"title": title, "pulled": pulled, "cart": cart, "carts": carts, "carts-fbd": carts_fbd, "graph": graph,
+FIGURES = {"title": title, "pulled": pulled, "cart": cart, "carts": carts, "carts-fbd": carts_fbd, "two-carts": two_carts, "graph": graph,
            "opt-double": opt_double, "opt-same": opt_same, "opt-half": opt_half, "opt-const": opt_const,
            "lift-rule": lift_rule, "lift-still": lift_still, "low-up": low_up, "low-eq": low_eq, "low-down": low_down, "low-extra": low_extra,
            "element": element, "element-fbd": element_fbd, "brake": brake, "brake-fbd": brake_fbd, "ball": ball, "ball-fbd": ball_fbd}

@@ -1,0 +1,9 @@
+{
+ "slides": {
+  "ratk1": {
+   "fi": {
+    "Maassa ${n:GMaa_k:3}\\,\\text{kN}$, Marsissa ${n:GMars:3}\\,\\text{N}$": ""
+   }
+  }
+ }
+}

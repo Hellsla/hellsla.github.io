@@ -1,6 +1,6 @@
 {
   "title": "Newtonin toinen laki",
-  "calc": {"cart_a1": "3.0/0.50", "cart_a2": "3.0/1.0", "car_v": "54/3.6", "car_a": "54/3.6/3.0", "car_F": "1100*54/3.6/3.0/1000"},
+  "calc": {"cart_a1": "3.0/0.50", "cart_a2": "3.0/1.0", "car_v": "54/3.6", "car_a": "54/3.6/3.0", "car_F": "1100*54/3.6/3.0/1000", "cart_aB": "8/2"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 4", "fig": "kalvo/title", "keys": ["**Kokonaisvoima** $\\Sigma\\overline{F}$ muuttaa nopeutta", "**Massa** $m$ vastustaa muutosta", "**Kiihtyvyys** $\\qa{\\overline{a}}$ on kokonaisvoiman suuntainen"], "notes": "Kysy ensin: kumpi auto lähtee nopeammin, kun kokonaisvoima on sama? Älä vielä kerro vastausta. Paljasta kokonaisvoima ja massat."},
 
@@ -11,6 +11,8 @@
     {"type": "kokeile", "id": "testaa", "title": "Testaa ennuste: sama voima, eri massa", "poster": "kalvo/cart", "notes": "Aja $F$ samana ensin massalla 1,0 kg ja sitten 0,50 kg. Kirjaa kummankin ajon jälkeen $a_x$ taululle, koska kuvaaja tyhjenee, kun massa vaihtuu. Vertaa kulmakertoimia."},
 
     {"type": "muistiinpano", "id": "kokonaisvoima", "title": "Kokonaisvoima", "cols": "c46", "left": [{"p": "**Kokonaisvoima** $\\Sigma\\overline{F}$ on kappaleeseen vaikuttavien voimien **vektorisumma**.", "f": false}, {"p": "Jos $\\Sigma\\overline{F} = \\overline{0}$, nopeus ei muutu."}, {"p": "Jos $\\Sigma\\overline{F} \\neq \\overline{0}$, kappale kiihtyy, hidastuu tai kääntyy."}], "right": [{"fig": "kalvo/pulled", "f": false}], "notes": "Kysy kuvasta: mitkä voimat kumoavat toisensa? Mikä jää jäljelle?"},
+
+    {"type": "ennusta", "id": "ennuste-voima", "title": "Newtonin II laki", "box": "Ennusta", "cols": "", "left": [{"p": "Miten **kiihtyvyys** muuttuu, kun **kokonaisvoima** kaksinkertaistuu?", "f": false}, {"p": "Perustele vastauksesi parillesi. Käytä käsitteitä **massa** ja **kokonaisvoima**.", "f": false}, {"math": "\\qa{a_\\text{B}} = \\frac{\\Sigma \\qf{F}}{m} = \\frac{8\\,\\text{N}}{2\\,\\text{kg}} = {n:cart_aB:1}\\,\\text{m/s}^2", "f": "v"}, {"p": "Kun massa on sama, kaksinkertainen kokonaisvoima antaa kaksinkertaisen kiihtyvyyden: $a$ on **suoraan verrannollinen** suureeseen $\\Sigma F$.", "f": "v"}], "right": [{"fig": "kalvo/two-carts", "f": false}], "notes": "Jokainen arvaa ensin yksin ja perustelee parille. Pystysuorat voimat kumoavat toisensa. Vasta sitten paljasta ratkaisu ja vaunun B kiihtyvyysnuoli."},
 
     {"type": "muistiinpano", "id": "laki", "title": "Newtonin toinen laki", "cols": "c46", "left": [{"p": "Newtonin toinen laki eli **dynamiikan peruslaki**:", "f": false}, {"math": "\\Sigma\\qf{\\overline{F}} = m\\qa{\\overline{a}}", "main": true}, {"p": "$\\Sigma\\overline{F}$ = kokonaisvoima ($\\text{N}$)", "f": "s"}, {"p": "$m$ = massa ($\\text{kg}$)", "f": "s"}, {"p": "$\\overline{a}$ = kiihtyvyys ($\\text{m/s}^2$)", "f": "s"}, {"math": "1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2"}], "right": [{"fig": "kalvo/graph", "crop": "20 25 560 455", "f": false}], "notes": "Kuvaajasta: suoraan verrannollinen voimaan. Loivempi suora = suurempi massa."},
 

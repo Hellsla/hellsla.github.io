@@ -1,0 +1,19 @@
+{
+ "slides": {
+  "jarrutus": {
+   "gloss": {
+    "\\Sigma \\qf{F} = m\\qa{a} \\approx {n:car_F:2}\\,\\text{kN taaksepäin}": "taaksepäin"
+   }
+  },
+  "kuorma": {
+   "gloss": {
+    "\\qa{a} = \\frac{\\Sigma \\qf{F}}{m} \\text{ on pienempi}": "on pienempi"
+   }
+  },
+  "ratk1": {
+   "fi": {
+    "$\\qa{a} \\approx {n:ex-a:3}\\,\\text{m/s}^2$ ylöspäin": "ylöspäin"
+   }
+  }
+ }
+}
