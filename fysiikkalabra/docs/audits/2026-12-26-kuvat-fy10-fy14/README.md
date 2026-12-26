@@ -1,0 +1,14 @@
+# FY10- ja FY14-kuvat, vaihe 1 (työjono 117.10)
+
+Opettaja 2026-12-26: "could you check the quality of the drawn images after 8?" ja ihmisistä "Use the detailed style".
+Tämä on NYT/UUSI-näyttö; mitään ei ole hyväksytty eikä julkaistu. Tekstit eivät muutu.
+
+- `a-ihmiset.png`: fy10-hyppy, fy14-fusion-debate ja fy10-hissi. Uudet hahmot: `lessons/FY10/people.py`
+  (tyyli fy10-aanennopeuden avauskuvan opiskelijasta). Hissikuva on rasterikuva, jonka päälle hahmot piirrettiin
+  (`hissi_hero.py`).
+- `b-piirrosvirheet.png`: kytkentäkaavion kaksi plusmerkkiä, voimakuvion G-merkinnät, Cadarachen kartta.
+  Kartan rantaviiva ja Étang de Berre: Natural Earth 1:10m (public domain), npm-paketti world-atlas 2.0.2.
+  Durance ja Rhône on piirretty käsin paikkakuntien koordinaattien kautta (likimääräisiä).
+- `c-taustat.png`: **ehdotus, ei tehty.** Vihreä tausta ei tule kuvista vaan tukilaatikosta (`.inv-tuki`,
+  työtavat O/OO). Sääntöehdotus: kuvalla on aina sivun beige tausta, myös tukilaatikossa (yksi CSS-rivi,
+  jaettu `templates/site.css`), ja kuviin piirretyt valkoiset pohjat poistetaan.
