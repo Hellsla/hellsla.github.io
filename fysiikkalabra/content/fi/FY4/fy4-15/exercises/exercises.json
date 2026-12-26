@@ -95,7 +95,7 @@
       "lookup": "MAFY",
       "answer": 1117.4223,
       "unit": "kW",
-      "tolerance": 0.04,
+      "tolerance": 0.02,
       "hints": [
         "Tiheys löytyy MAFY-taulukon taulukosta *Tiheyksiä: Kaasujen tiheyksiä*."
       ]

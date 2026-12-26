@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9e5406429577aead
+CONTENT-HASH: fb63e5cc67620093
 
 ## Blocking
 (none)
@@ -8,7 +8,8 @@ CONTENT-HASH: 9e5406429577aead
 (none)
 
 ## Checked
-- Delta: own 390 px captures of 6-1, 6-2, 6-6, 6-9, 6-12, 6-13, 6-15, 6-16, 6-18 with solutions open; reworded options, the model formula in 6-9 and $h = (6{,}38 \pm 0{,}34) \cdot 10^{-34}\,\text{J}\,\text{s}$ render; nothing clipped.
+- Delta: own 390 px capture from the built preview, solution open, fy8-6-L2-10: the new answer $\Delta U \approx 0{,}10\,\text{V}$ and its precision sentence.
+- The boxed answer, decimals and units render; the sentence wraps cleanly; no clipping, page width 390.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

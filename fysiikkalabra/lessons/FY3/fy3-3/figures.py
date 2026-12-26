@@ -129,7 +129,7 @@ def extrapolation():
     for th, p in [(0, 100), (20, 107), (40, 115), (60, 122), (80, 129), (100, 137)]:
         ax.point(th, p)
     f.circle(ax.X(th0), ax.Y(0), 7, WHITE, COLD, 3)
-    f.tex(ax.X(th0) + 4, ax.Y(0) - 40, r"p = 0", "start", COLD)
+    f.tex(ax.X(th0) + 4, ax.Y(0) - 56, r"p = 0", "start", COLD)
     f.tex(ax.X(-160), ax.Y(18), r"\text{ekstrapolointi}", "start", MUTED, bg=True)
     f.tex(ax.X(40), ax.Y(90), r"\text{mittaukset}", "start", INK, bg=True)
     return f.svg()

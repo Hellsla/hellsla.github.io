@@ -189,7 +189,7 @@ def kaava():
     f.tex(ax.X(8) + 8, ax.Y(64), r"x_\text{A}", "start", A_COL)
     f.tex(ax.X(8) + 8, ax.Y(48), r"x_\text{B}", "start", B_COL)
     f.tex(ax.X(6) + 14, ax.Y(23), r"\text{ohitus}", "start")
-    f.tex(ax.X(0) + 18, ax.Y(0) - 30, r"\text{lähtö}", "start")
+    f.tex(ax.X(0) + 12, ax.Y(0) - 62, r"\text{lähtö}", "start")
     return f.svg()
 
 
@@ -371,8 +371,8 @@ def ohitus():
     f.arrow(M(0), y - 20, M(147), y - 20, COLD, 4, 16)
     f.arrow(M(267), y - 20, M(147), y - 20, INK, 4, 16)
     for s in (0, 147, 267): f.line(M(s), y - 32, M(s), y + 10, INK, 2.5)
-    f.tex((M(0) + M(147)) / 2, y - 41, r"\text{henkilöauto}\ 147\,\text{m}", "middle", COLD)
-    f.tex((M(147) + M(267)) / 2 + 10, y - 41, r"\text{vastaantuleva}\ 120\,\text{m}", "middle")
+    f.tex((M(0) + M(147)) / 2, y - 46, r"\text{henkilöauto}\ 147\,\text{m}", "middle", COLD)
+    f.tex((M(147) + M(267)) / 2 - 2, y - 46, r"\text{vastaantuleva}\ 120\,\text{m}", "middle")
     dim(M(0), M(267), 468, r"d_\text{min} = 267\,\text{m}")
     return f.svg()
 

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9e5406429577aead
+CONTENT-HASH: fb63e5cc67620093
 
 ## Blocking
 
 ## Polish
-- exercises.json L2-01 — "Arvioi LEDin kynnysjännite mallilla $eU_\text{k} = \tfrac{hc}{\lambda}$." hands the student the model the task practised choosing — "Arvioi LEDin kynnysjännite."
 
 ## Checked
-- Delta review: the soft-threshold wording agrees in the choice, its feedback, the model answer and the lesson summary; the correct option is still unambiguous.
-- L2-01 stays level 2 (rearrangement and conversion).
-- "erivärisen" correct; the unrounded Planck value with its uncertainty matches the stated interval.
+- Delta review of the changed lines only; no captures opened (plain prose changes).
+- L2-10: the answer about 0.10 V with its precision reason is followable and agrees with the task (answer 0.095 V, relative tolerance 0.1 accepts 0.10 V).
+- The calculator value 0.095 V is still shown, so the reasonableness line that uses it stays consistent.

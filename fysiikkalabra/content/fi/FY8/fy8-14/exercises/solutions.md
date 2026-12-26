@@ -413,7 +413,7 @@ $$
 
 **Muunnokset:** Ei tarvita: paksuudet ovat millimetreinä, ja laskentataajuuksien suhde on paljas luku.
 
-**Sijoitus:** b) $d_{1/2} = \dfrac{20{,}0\,\text{mm} \cdot 0{,}69315}{\ln (1006 : 221)} = \dfrac{13{,}863\,\text{mm}}{1{,}5157} = 9{,}147\,\text{mm}$. c) $d_x = 9{,}147\,\text{mm} \cdot \dfrac{\ln (1006 : 402)}{0{,}69315} = 9{,}147\,\text{mm} \cdot \dfrac{0{,}9174}{0{,}69315} = 9{,}147\,\text{mm} \cdot 1{,}3236 = 12{,}11\,\text{mm}$
+**Sijoitus:** b) $d_{1/2} = \dfrac{20{,}0\,\text{mm} \cdot 0{,}69315}{\ln (1006 : 221)} = \dfrac{13{,}863\,\text{mm}}{1{,}5156} = 9{,}147\,\text{mm}$. c) $d_x = 9{,}147\,\text{mm} \cdot \dfrac{\ln (1006 : 402)}{0{,}69315} = 9{,}147\,\text{mm} \cdot \dfrac{0{,}9173}{0{,}69315} = 9{,}147\,\text{mm} \cdot 1{,}3234 = 12{,}11\,\text{mm}$
 
 **Vastaus:** c) $12\,\text{mm}$, kaksi merkitsevää numeroa, koska puoliintumispaksuus $d_{1/2}$ on määritetty kalibroinnista, jossa mittausten satunnaisvaihtelu rajoittaa tarkkuuden noin kahteen numeroon (suhteet $0{,}68 \pm 0{,}01$). Kohdassa b) alumiinin puoliintumispaksuus on $9{,}1\,\text{mm}$.
 
@@ -484,5 +484,5 @@ $$
 &= 330\,\text{min}
 \end{aligned}
 $$
-**Vastaus:** b) $t = 330\,\text{min}$ eli $5{,}5\,\text{h}$, kolme merkitsevää numeroa kuten luetussa puoliintumisajassa. Kohdassa c) käyrä on kohdassa $t = 330\,\text{min}$ arvossa $60\,\text{MBq}$ (kolme puoliintumisaikaa: $480 \to 240 \to 120 \to 60$), joten tulokset täsmäävät.
+**Vastaus:** b) $t \approx 330\,\text{min}$ eli noin $5{,}5\,\text{h}$, kaksi merkitsevää numeroa, koska puoliintumisajan lukutarkkuus on noin $5\,\text{min}$. Kohdassa c) käyrä on kohdassa $t = 330\,\text{min}$ arvossa $60\,\text{MBq}$ (kolme puoliintumisaikaa: $480 \to 240 \to 120 \to 60$), joten tulokset täsmäävät.
 **Järkevyys:** Aktiivisuus pienenee suhteeseen $60 : 480 = 1 : 8 = \left(\tfrac{1}{2}\right)^3$, joten tarvitaan kolme puoliintumisaikaa. Aika $330\,\text{min}$ on kolme kertaa $110\,\text{min}$.

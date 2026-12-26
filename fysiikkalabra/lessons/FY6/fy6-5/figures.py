@@ -154,7 +154,7 @@ def pot_graph(fid, label, path, ticks, regions, ymax, yticks, steps=None, every=
               xlabel=r"\text{kohta}", ylabel=r"V\ (\text{V})", grid=True, origin_label=False,
               yfmt=lambda v: fi(v) if v % every == 0 else "")
     for x0, x1, t in regions:
-        f.rect(ax.X(x0), ax.Y(ymax), ax.X(x1) - ax.X(x0), ax.Y(0) - ax.Y(ymax), GLASS)
+        f.rect(ax.X(x0), ax.Y(ymax), ax.X(x1) - ax.X(x0), ax.Y(0) - ax.Y(ymax) - 1.5, GLASS)
         f.tex((ax.X(x0) + ax.X(x1)) / 2, ax.Y(ymax) + 16, t, "middle", w=44)
     for t in yticks:                    # the gridlines again over the shaded parts
         f.line(97, ax.Y(t), 500, ax.Y(t), RULE_LIGHT, 1.5)

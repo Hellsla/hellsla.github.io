@@ -277,7 +277,7 @@
     {
       "id": "fy4-17-L3-03",
       "level": 3,
-      "text": "Lautta tehdään kahdeksasta männynrungosta. Kunkin rungon tilavuus on $0{,}150\\,\\text{m}^3$ ja tiheys $520\\,\\text{kg/m}^3$. Lautta kelluu makeassa vedessä. Piirrä lautan voimakuvio, kun lautta on juuri ja juuri kokonaan veden alla kuormattuna. Kuinka suuri massa lautalle voidaan lastata? Vastaa kilogrammoina.",
+      "text": "Lautta tehdään kahdeksasta männynrungosta. Kunkin rungon tilavuus on $0{,}150\\,\\text{m}^3$ ja tiheys $520\\,\\text{kg/m}^3$. Lautta kelluu makeassa vedessä. Piirrä lautan ja kuorman voimakuvio yhtenä kappaleena, kun lautta on juuri ja juuri kokonaan veden alla. Kuinka suuri massa lautalle voidaan lastata? Vastaa kilogrammoina.",
       "kind": [
         "model",
         "reasoning"

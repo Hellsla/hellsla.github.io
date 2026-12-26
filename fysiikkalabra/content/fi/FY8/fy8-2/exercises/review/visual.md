@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b0b368bc8ae92ecc
+CONTENT-HASH: 8fa284fcddbdf9cf
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] L3-02 model answer: straight quotes around "fotoni sopii" and $1240\,\text{eV nm}$ without a thin space between the units (carried, not recaptured).
+(none)
 
 ## Checked
-- Delta: own 390 px captures of preview/fy8-2.html (?ratkaisut=1), solution open: task 2-15 (the 172 nm sentence, table, chains, Järkevyys). No KaTeX errors, page width 390, nothing clipped.
+- Delta: own 390 px element captures of the built preview (fi), solutions opened: fy8-2-L3-06 (Reading the graph, answer, reasonableness, model answer).
+- The changed sentences wrap inside the card; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

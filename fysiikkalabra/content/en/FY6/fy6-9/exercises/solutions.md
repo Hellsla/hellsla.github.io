@@ -119,7 +119,7 @@ This energy becomes internal energy of the battery, which is transferred to the 
 **Conversions:** $t = 1.5\,\text{h} = 1.5 \cdot 3600\,\text{s} = 5400\,\text{s}$ and finally $1\,\text{kJ} = 1000\,\text{J}$
 **Substitution:** $W = 0.15\,\Omega \cdot (2.0\,\text{A})^2 \cdot 5400\,\text{s} = 0.60\,\text{W} \cdot 5400\,\text{s} = 3240\,\text{J} = 3.24\,\text{kJ}$
 **Answer:** $3.2\,\text{kJ}$, two significant figures like the current, the time and the resistance.
-**Reasonableness:** The power $0.60\,\text{W}$ is small, but enough to warm a phone noticeably in an hour and a half. In charging, about $4\,\text{V} \cdot 3.0\,\text{Ah} = 12\,\text{Wh} \approx 43\,\text{kJ}$ passes into the battery, so the loss is a few percent.
+**Reasonableness:** The power $0.60\,\text{W}$ is small, but enough to warm a phone noticeably in an hour and a half. In charging, about $4\,\text{V} \cdot 3.0\,\text{Ah} = 12\,\text{Wh} \approx 43\,\text{kJ}$ passes into the battery, so the loss is less than a tenth of it.
 
 ## fy6-9-L1-06
 **Find:** why the energies of batteries cannot be compared on the basis of ampere-hours alone

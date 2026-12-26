@@ -248,7 +248,7 @@ The percentage increase is $\dfrac{R_{80} - R_{20}}{R_{20}} \cdot 100\,\%$.
 (1) the wire also heats up from the current itself, so its temperature may be higher than that of the water; the current is switched on only for the moment of measurement and the voltage is kept small.
 
 (2) The wire has not had time to settle to the temperature of the water, or the thermometer is not at the wire; at each temperature we wait until the reading of the thermometer no longer changes, and stir the water.
-**Answer:** The resistance has increased by about $38\,\%$ (calculated $38.1\,\%$), two significant figures, because the increase is the difference of two almost equal resistances relative to the value $R_{20}$. The result supports the conclusion that the resistance of a metal wire increases as the temperature rises.
+**Answer:** The resistance has increased by about $38\,\%$ (calculated $38.1\,\%$), two significant figures, because the increase is calculated from the difference of two measured resistances, in which the share of the measurement uncertainty is larger than in a single resistance. The result supports the conclusion that the resistance of a metal wire increases as the temperature rises.
 **Reasonableness:** The current decreases as the temperature rises ($0.500\,\text{A} \to 0.362\,\text{A}$) and the voltage is constant, so the resistance must increase: $0.500\,\text{A} : 0.362\,\text{A} = 1.38$.
 
 The resistance increases by about the same amount over each $20\,{}^\circ\text{C}$ interval ($0.262\,\Omega$, $0.251\,\Omega$ and $0.249\,\Omega$), that is, the increase is almost steady. The measurement is of one wire, so the result describes the wire of this example data and is not an exact property of iron wire.

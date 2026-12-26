@@ -205,7 +205,7 @@
    "title": "Apply: how long must the plasma keep its heat?",
    "prompt": "A tokamak plasma has the ion density $n = 1.0 \\cdot 10^{20}\\ \\text{m}^{-3}$ and the temperature $T = 15\\ \\text{keV}$. What energy confinement time $\\tau_\\text{E}$ does it need at least, so that $n T \\tau_\\text{E}$ reaches the ignition value $3 \\cdot 10^{21}\\ \\text{keV} \\cdot \\text{s/m}^3$?",
    "answer": 2.0,
-   "unit": "$\\text{s}$",
+   "unit": "s",
    "tolerance": 0.02,
    "hints": [
     "Solve $n T \\tau_\\text{E} = 3 \\cdot 10^{21}\\ \\text{keV} \\cdot \\text{s/m}^3$ for $\\tau_\\text{E}$.",

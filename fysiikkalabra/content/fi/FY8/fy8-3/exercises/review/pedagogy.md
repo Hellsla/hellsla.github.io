@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fdffc150e114d48e
+CONTENT-HASH: 1b37634bf40d7668
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta: the added clause "365 THz ei vielä riittäisi" agrees with the limit 365,3 THz and explains why a minimum is rounded up.
-- Task, data, answer 366 THz and level are unchanged; the Finnish is clear.
-- Round: 1.
+- Delta only: the helium-ion principle now says the absolute values of the energies are four times as large (54.4 = 4 × 13.6); clearer than 'greater' for negative levels.
+- The error-analysis solution now separates the absolute value (decreases) from the energy (negative, rises towards zero); this repairs the sign confusion without changing the task or answer.

@@ -123,8 +123,8 @@ def kokonaisvoima():
     m, s = 8.0, 0.95
     G = m * g
     d = FBD(f, s, body=(150, 270, 70, 48), m=m, a=(0, 0))
-    d.force("G", (0, -G), (150, 270), "gravity", lab=(20, -4))
-    d.force("N", (0, G), (167, 294), "normal", surface=0, lab=(20, 4))
+    d.force("G", (0, -G), (150, 270), "gravity", lab=(28, -4))
+    d.force("N", (0, G), (167, 294), "normal", surface=0, lab=(28, 4))
     d.draw()
     # right: pulled to the right, friction to the left, speeding up
     T, Fmu = 60.0, 20.0
@@ -135,7 +135,7 @@ def kokonaisvoima():
     cx, cy = 420, 270
     d = FBD(f, s, body=(cx, cy, 70, 48), m=m, a=((T - Fmu) / m, 0))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(20, -4))
-    d.force("N", (0, G), (cx + 17, cy + 24), "normal", surface=0, lab=(20, 4))
+    d.force("N", (0, G), (cx + 17, cy + 24), "normal", surface=0, lab=(28, 4))
     d.force("T", (T, 0), (cx + 35, cy), "tension", rope=(1, 0), lab=(22, -2))
     d.force("F_mu", (-Fmu, 0), (cx - 35, cy + 24), "friction", surface=0, lab=(-10, 22))
     d.draw()

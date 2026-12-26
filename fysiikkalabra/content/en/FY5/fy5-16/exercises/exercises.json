@@ -369,7 +369,7 @@
       "text": "A warehouse worker spends $4.0\\,\\text{h}$ of the working day at the loading dock, where the noise level is $88\\,\\text{dB}$, and the remaining $4.0\\,\\text{h}$ in the packing room, where the level is $82\\,\\text{dB}$. What percentage is the worker's daily dose of the dose that corresponds to the upper action value ($8\\,\\text{h}$ at a level of $85\\,\\text{dB}$)?",
       "answer": 125,
       "unit": "%",
-      "tolerance": 0.02,
+      "tolerance": 0.05,
       "mistakes": [
         {"value": 100, "feedback": "Decibels cannot be averaged. Calculate the dose of each period separately and combine them."}
       ]

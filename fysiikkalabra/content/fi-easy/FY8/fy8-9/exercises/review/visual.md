@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1151e1cae102f440
+CONTENT-HASH: da6c71cbf3ef8f1d
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises/solutions.md, fy8-9-L2-09 Answer — the sentence "noin $71\,\text{s}$." starts in lower case under the heading — write "Noin …".
 
 ## Checked
-- Delta, round 1: own 390 px captures of the changed task texts (keskihajonta, effective half-life) and solutions (decay per day, order-of-magnitude limit); exponents legible, nothing clipped. The short changes to the first Periaate and the pulse-rate sentence judged from the diff.
+- Delta: own 390 px capture from the built preview, solution open, fy8-9-L2-09: the new answer and uncertainty sentence.
+- The square root, $\pm 5\,\text{s}$ and decimals render; no clipping, page width 390.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

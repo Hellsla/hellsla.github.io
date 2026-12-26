@@ -119,10 +119,17 @@ def _check_choice(a, path, errs):
     if a.get("layout") not in (None, "list", "models", "figures"): errs.append(f"{path}.layout: \"list\", \"models\" or \"figures\" (each option a figure)")
 
 
+def unit_error(unit):
+    """A `unit` field is plain text (· 10⁶ m/s), shown beside the answer field and read by virhe.js flUnit: LaTeX there is not read,
+    so the full correct answer is rejected (work queue 117.2). None, or what is wrong."""
+    return f"plain text, not LaTeX (no $ or \\): {unit!r}" if isinstance(unit, str) and ("$" in unit or "\\" in unit) else None
+
+
 def _check_numeric(a, path, errs):
     if not isinstance(a.get("prompt"), str): errs.append(f"{path}.prompt: a string is required")
     if not isinstance(a.get("answer"), (int, float)) or isinstance(a.get("answer"), bool): errs.append(f"{path}.answer: a number is required")
     if not isinstance(a.get("unit", ""), str): errs.append(f"{path}.unit: a string")
+    elif unit_error(a.get("unit", "")): errs.append(f"{path}.unit: {unit_error(a['unit'])}")
     tol = a.get("tolerance", 0.02)
     if not isinstance(tol, (int, float)) or tol <= 0: errs.append(f"{path}.tolerance: a positive number (relative)")
     if "exact" in a and (a["exact"] is not True or not isinstance(a.get("answer"), (int, float)) or a["answer"] != int(a["answer"])):
@@ -167,6 +174,7 @@ def _check_predict(a, path, errs):
     if pr.get("key") not in keys: errs.append(f"{path}.predict.key: one of the measured keys ({', '.join(map(str, keys))})")
     if not isinstance(pr.get("prompt"), str) or not pr["prompt"].strip(): errs.append(f"{path}.predict.prompt: what the student predicts, as a question")
     if not isinstance(pr.get("unit", ""), str): errs.append(f"{path}.predict.unit: a string")
+    elif unit_error(pr.get("unit", "")): errs.append(f"{path}.predict.unit: {unit_error(pr['unit'])}")
     if not num(pr.get("tolerance", 0.05)) or pr.get("tolerance", 0.05) <= 0: errs.append(f"{path}.predict.tolerance: a positive number (relative)")
     if not num(pr.get("abs", 0)) or pr.get("abs", 0) < 0: errs.append(f"{path}.predict.abs: a non-negative number (the absolute margin, for a value near zero)")
     if "hide" in pr and not isinstance(pr["hide"], bool): errs.append(f"{path}.predict.hide: true or false")

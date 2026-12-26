@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7de2d2bc469be2d1
+CONTENT-HASH: ca3edd276dee9ec3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Delta review of commit 7cf42db1bc, not a full review. Judged the ZETA table markup and the find-error feedback ("even fusion in a hot plasma"), which now fits the story: the neutrons were not from a hot plasma, and even hot-plasma fusion would not have given net power. Table question seen at 360 px: the headers no longer hyphenate, so the earlier polish item is closed.
+Delta review of this change only: the answer field's unit label 'eV', now plain text. Seen at 390 and 1280 px: legible, beside the field, Check button on the same row. The prompt and label together make clear what to type (a number in that unit). The rest of the unit was not re-judged.

@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a0a894d4f65bdfa2
+CONTENT-HASH: 9c5c9efe25200dc9
 
 ## Blocking
-- none
 
 ## Polish
-- exercises.json L2-11 — $N$ is all potassium atoms in the given formula but K-40 nuclei in $A = \lambda N$ — say so (carried over).
-- solutions.md:296 (L2-08) — "disappears from the environment only by radioactive decay" is the task's assumption — "Here only radioactive decay is assumed to remove caesium-137" (carried over).
 
 ## Checked
-- Delta review: the changed lines of exercises.json and solutions.md.
-- Decay constant as probability per unit of time, with λ in 1/s for decays per second: right, agrees with the lesson.
-- L2-01: 1 − e^(−0.0864) = 0.083 and 0.917⁸ = 0.500: right.
-- Counting task: 33.2 1/s, √340 = 18.4, 5.4 %, 1.8 1/s; N ± √N is the standard deviation: right.
-- Iodine task: the remaining fractions multiply, so the constants add: right.
-- K-40: 4.4·10³ Bq is above the limit √10 ≈ 3.2, so 10⁴ Bq.
+- Round: 1.
+- Delta review: the answer line of L2-09 judged; unchanged tasks stand on the earlier PASS.
+- Recomputed: 200 s · ln 2 / ln(375/53) = 70.85 s, so 71 s with two figures; the count 58 has two.
+- √58 = 7.6 counts moves the half-life by 5.2 s (5.5 s with the variation of 380 included): "about ± 5 s" is right.
+- Key 70.9 s with 2 % accepts 71 s and rejects 73.7 s, the value without the background subtraction.
 - Hash the same at start and end.

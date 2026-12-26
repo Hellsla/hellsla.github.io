@@ -63,7 +63,10 @@ def decide(event, tree, repo_id, list_artifacts, get_run, load_record):
     return False, f"no passed whole-site pull request run tested tree {tree[:12]}: full run as before"
 
 
-def verdict(needs, no_pages, mode):
+NIGHTLY = ("vastauskentat",)   # run by the nightly and a manual run only (work queue 117.2)
+
+
+def verdict(needs, no_pages, mode, event="pull_request"):
     """The lines that say what is wrong with the results of the jobs qa waits for (empty: every job did what this mode wants).
     needs: {job: {"result": ...}}; no_pages: the plan names no page to test; mode: full, docs or reuse."""
     if mode not in ("full", "docs", "reuse"): return ["no mode: qa cannot pass"]
@@ -74,6 +77,7 @@ def verdict(needs, no_pages, mode):
             ran = ("mode", "plan", "site", "light") if mode == "docs" else ("mode", "plan", "site")
             want = "success" if k in ran else "skipped"
         elif k == "light": want = "skipped"
+        elif k in NIGHTLY: want = "success" if event in ("schedule", "workflow_dispatch") else "skipped"
         elif k in BROWSER and no_pages and needs["plan"]["result"] == "success": want = "success|skipped"
         else: want = "success"
         if r not in want.split("|"): bad.append(f"{k}: {r} (wanted {want})")
@@ -119,7 +123,7 @@ if __name__ == "__main__":
         out = pathlib.Path(arg(argv, "--out", ".")); out.mkdir(parents=True, exist_ok=True)
         (out / "tested.json").write_text(json.dumps(record(tree, arg(argv, "--sha"), arg(argv, "--run-id")), indent=1) + "\n")
     elif cmd == "verdict":
-        bad = verdict(json.loads(os.environ["NEEDS"]), os.environ.get("PAGES", "") == "", os.environ.get("MODE", ""))
+        bad = verdict(json.loads(os.environ["NEEDS"]), os.environ.get("PAGES", "") == "", os.environ.get("MODE", ""), os.environ.get("EVENT", "pull_request"))
         print("\n".join(bad) or f"every job passed ({os.environ.get('MODE')} run)")
         sys.exit(1 if bad else 0)
     else:

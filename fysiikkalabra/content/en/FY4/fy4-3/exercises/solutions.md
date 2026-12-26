@@ -63,8 +63,8 @@ erikseen
 G 12000
 N 12000
 F 620 oikea
-F_i 380 vasen
-F_r 240 vasen
+F_i 380 vasen työntö
+F_r 240 vasen kitka
 a 0
 ```
 **Formula:** First law: $\Sigma F = F - F_\text{d} - F_\text{r} = 0$, so $F_\text{r} = F - F_\text{d}$
@@ -124,8 +124,8 @@ The weight and the buoyancy are vertical and do not affect the horizontal equili
 ```voimakuvio
 G 720
 F_n 720 ylös
-F_VU 65 oikea
-F_v 65 vasen
+F_VU 65 oikea työntö
+F_v 65 vasen työntö
 a 0
 ```
 **Formula:** First law: $\Sigma F = F_{\text{WS}} - F_\text{d} = 0$ and $F_{\text{WS}} = F_{\text{SW}}$, so $F_\text{d} = F_{\text{SW}}$
@@ -176,7 +176,7 @@ a 0
 ```voimakuvio
 G 4620
 F_n 4350 ylös
-F_v 270 ylös
+F_v 270 ylös työntö @ala
 a 0
 v alas
 ```

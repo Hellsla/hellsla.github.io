@@ -1475,6 +1475,7 @@
       "selite": "Punaiset nuolet ovat voimia. Sininen nuoli on nopeus. Oranssi nuoli on kiihtyvyys.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
+      "F_vastus": "$\\overline{F}_\\text{v}$",
       "lukemat": "$G = {{G}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$<br>$t = {{t}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $a = {{a}}\\,\\text{m/s}^2$ (positiivinen suunta on alas)<br>Hypyn lopussa <strong>$v = {{vT}}\\,\\text{m/s}$</strong>, suurin $F_\\text{v} = {{Fmax}}\\,\\text{N}$"
     },
     "fy4-6": {

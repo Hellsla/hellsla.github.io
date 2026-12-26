@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a48cb260a2d80516
+CONTENT-HASH: d4abf389a5972f59
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY4/fy4-9/exercises/solutions.md:109 — L3-02: merkitsevien numeroiden perustelu puuttuu — lisää: "Kaksi merkitsevää numeroa, kuten massassa $75\,\text{kg}$ ja ajassa $0{,}12\,\text{s}$."
-- content/fi/FY4/fy4-9/exercises/exercises.json:391 — palaute ei sano, että koko suorakulmio on liian suuri (aiempi) — lisää, että vinot päät ovat kolmioita.
+None.
 
 ## Checked
-- L3-02 rounds the limit down and says why.
-- v_ka notation is consistent in principle, equation and conversions.
-- Order-of-magnitude estimate (3·10^2, then 6·10^3) is followable.
+- L3-05: table times, contact time 0.020 s, 270.8 N, comparison 153 N, rounded answers and 2.2 % agree with the answer box.
+- The 2 % tolerance accepts 270 N and rejects the answer that omits the weight (264.9 N).
+- The part c explanation (larger momentum change in the same time) still holds; no step is skipped.
 - Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).

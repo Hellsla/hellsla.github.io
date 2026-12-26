@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 667e765ed2a31e7d
+CONTENT-HASH: da82a8a9e7bc03b5
 
 ## Blocking
 
 ## Polish
+- exercises/solutions.md:463–469 (L1-10) — the row divides by the rounded 5,126 · 10⁻¹⁹ J but shows the six-digit value of the unrounded 5,1264 · 10⁻¹⁹ J. A student who uses the printed numbers gets 387,53 nm, which rounds to 388, not 387 — write W = 5,1264 · 10⁻¹⁹ J on both rows.
+- lessons/FY8/fy8-1/answers.py:45 — the comment says 387,6 nm -> 388 nm; the line itself gives 387,499 and the key is 387 — correct the comment.
 
 ## Checked
-- Delta review: L1-06 option, answer key and distractor now say "sekunnissa", as the lesson does; the task fixes the frequency, so exactly one option is right.
-- L1-07 hint: the unit J s contains the joule and W is given in eV; 2,29/6,626 · 10⁻³⁴ = 3,456 · 10³³ is that error.
-- Hint for 5,586 eV: part of the photon energy goes to the work function; right.
-- No number, answer or tolerance changed. Hash the same at start and end.
+- Round: 1.
+- Delta review: the two result rows of L1-10 judged.
+- Recomputed: hc / (3,20 · 1,602 · 10⁻¹⁹ J) = 3,87499 · 10⁻⁷ m = 387,499 nm, so 387 nm is the right rounding, and the key agrees.
+- The task's tolerance covers 388 nm too; the physics and the answer are unchanged.
+- Hash the same at start and end.

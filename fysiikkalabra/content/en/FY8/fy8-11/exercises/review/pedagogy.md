@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 98b0358a05629da4
+CONTENT-HASH: 6eebeebc5a953557
+
+Round: 1
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta: the moderator solution now says in plain sentences what the moderator, control rods and coolant each do, and separates the water's two roles; the model answer beneath it agrees.
-- The added figure description translation matches the binding-energy graph and discloses no task answer.
+- Delta, L3 binding-energy Järkevyys: "as in the fission of heavy nuclei" gives a precise comparison in place of the vague "nuclear reactions"; consistent with the lesson.
 - Hash identical at start and end.

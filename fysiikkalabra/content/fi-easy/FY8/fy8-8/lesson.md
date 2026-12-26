@@ -199,7 +199,7 @@ Alfahiukkanen ${}^{4}_{2}\text{He}$ vie mukanaan neljä nukleonia ja kaksi proto
   <path d="M335.5,189.5 L323.5,185 L331,177.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="361" y="216.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\beta^+$</div></foreignObject>
   <path d="M311,138 A 14 14 0 1 1 318,149" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
-  <foreignObject x="331" y="110.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$\gamma$</div></foreignObject>
+  <foreignObject x="343" y="114.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$\gamma$</div></foreignObject>
   <line x1="140" y1="334" x2="434" y2="334" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M446,334 L433,340 L433,328 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="452" y="319.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$N$</div></foreignObject>

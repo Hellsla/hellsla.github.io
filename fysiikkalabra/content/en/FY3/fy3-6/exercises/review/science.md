@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 333d0a28918faef7
+CONTENT-HASH: 9f2dc7a794ac0595
 
 ## Blocking
 None.
@@ -8,9 +8,10 @@ None.
 None.
 
 ## Checked
-- Delta review: the changed lines of L1-10, L2-05, L2-06 and L3-04, read with their tasks. The rest was not re-read.
-- L2-05: 14.5 K / 300 s = 0.04833 K/s; 100 / (0.50 · 0.04833) = 4138 J/(kg·K), answer 4100.
-- L2-06: rises 18.1 K and 9.0 K agree with the table; the slower one is water.
-- L3-04: the new wording (rise slows down, beginning of the measurement) fits a task that has only a table; a) 4286 J/(kg·K), c) 81.3 W recomputed.
-- L1-10: 17 564 kJ = 1.8 · 10⁷ J; the limit √10 ≈ 3.2 agrees with the "about 3" rule of the FY1 chapter named.
-- Hash the same at the start and the end.
+- Delta review: L2-05 and the unit correction in L2-07 (copper in water) judged with their tasks; the rest rests on the previous PASS. The packet lists the text changes without content, so they were read from git.
+- L2-05: 14.2 K / 300 s = 0.04733 K/s; c = 100 / (0.50 · 0.04733) = 4225 J/(kg·K), answer 4200. A least-squares line through the six new points gives 4234, inside the 3 % tolerance.
+- L2-05 table against the line: 22.84, 25.68, 28.52, 31.36 °C; every reading is within 0.1 K.
+- L2-05 energy check: 29 749 J of 30 000 J, difference 0.8 %. c is now slightly above 4190, the direction heat losses give, so it agrees with part c).
+- L2-07: the numerator 49 600 (J/K)·°C is the right unit (not J); 49 600 / 2172 = 22.84 °C.
+- No old value (34.5, 14.5, 4138, 4100) is left in the set. answers.py run: every key is inside its tolerance.
+- Captures not opened (no figure changed). Hash the same at the start and the end.

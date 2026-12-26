@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6444f277a4bc65a7
+CONTENT-HASH: 3f6ef9553f6faac5
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/solutions.md:345 and exercises.json:294, 309, 322 (coal task) — the order-of-magnitude limit is 3, while fy3-6 now uses √10 ≈ 3,2 — use the same limit; the result does not change.
+- lessons/FY3/fy3-15/answers.py:43 — the comment still rounds L2-09 to 42,9 %, while the solution now gives 43 % — update the comment.
 
 ## Checked
-- Delta review: the solar panel, CHP, cooling-water flow, student-error and condenser tasks, read with their data; other tasks not re-read.
-- Solar panel: 1,00 kW/m² is power per area, so 'intensiteetti' is right; 0,210 · 1,00 · 20,0 = 4,20 kW.
-- CHP: 75,0 MW is given to 0,1 MW and the others to 1 MW, as the new reason says; 225/250 = 90,0 %.
-- L2-04: 270 MW / (4190 · 9,00) = 7160 kg/s = 7,16 t/s, about 7 m³/s.
-- Student-error task: 0,920 · 0,410 · 0,970 = 36,6 %; 63,4 % 'polttoainetehosta' is the right reference.
-- Condenser task: rises 10,9, 10,7, 10,6 and 10,9 K read from the table, mean 10,775 K, 1716 MW, below the waste heat 1800 MW.
+- Delta review: L1-04, L2-09 and L3-03, read with their tasks, solutions, answers.py and the figure code; other tasks not re-read.
+- L1-04: 350 − 150 = 200 MW, the largest of the drops 50, 200 and 10 MW; about two figures is a fair accuracy for a bar chart with a 50 MW grid.
+- L2-09: 150/350 = 42,86 %; the solution's 43 % is 0,3 % from the key 42,857 and inside the 3 % tolerance, and so is 42,9 %.
+- L3-03: heat pump 100/1,14 = 87,7 kWh, direct electric heating 263 kWh, oil boiler 111 kWh; the added explanation of direct electric heating is right and does not disclose the comparison.
 - Hash the same at the start and the end.

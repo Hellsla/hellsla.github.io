@@ -76,19 +76,19 @@ The main fuses limit the current of the whole house. When the main fuses are $3 
   <line x1="76" y1="56" x2="76" y2="284" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <foreignObject x="18" y="81.5" width="46" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{L}_1$</div></foreignObject>
   <rect x="76" y="73" width="130.5" height="46" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="79" y="81.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sauna heater}$</div></foreignObject>
+  <foreignObject x="79" y="81.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{heater}$</div></foreignObject>
   <rect x="206.5" y="73" width="160" height="46" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="209.5" y="81.5" width="154" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{car}$</div></foreignObject>
   <rect x="366.5" y="73" width="87" height="46" fill="#a5d8ff" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="369.5" y="81.5" width="81" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kettle}$</div></foreignObject>
   <foreignObject x="18" y="151.5" width="46" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{L}_2$</div></foreignObject>
   <rect x="76" y="143" width="130.5" height="46" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="79" y="151.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sauna heater}$</div></foreignObject>
+  <foreignObject x="79" y="151.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{heater}$</div></foreignObject>
   <rect x="206.5" y="143" width="160" height="46" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="209.5" y="151.5" width="154" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{car}$</div></foreignObject>
   <foreignObject x="18" y="221.5" width="46" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{L}_3$</div></foreignObject>
   <rect x="76" y="213" width="130.5" height="46" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="79" y="221.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sauna heater}$</div></foreignObject>
+  <foreignObject x="79" y="221.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{heater}$</div></foreignObject>
   <rect x="206.5" y="213" width="160" height="46" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
   <foreignObject x="209.5" y="221.5" width="154" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{car}$</div></foreignObject>
   <line x1="326" y1="34" x2="326" y2="284" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 6"/>

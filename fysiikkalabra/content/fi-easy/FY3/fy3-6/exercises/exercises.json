@@ -171,12 +171,12 @@
       "id": "fy3-6-L2-05",
       "level": 2,
       "core": true,
-      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ tuntematonta nestettä. Teho on koko ajan sama, $100\\,\\text{W}$. Kalorimetri on eristetty astia, jossa lämmitetään nestettä. Lämpötila mitataan minuutin välein. Tulokset ovat taulukossa (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen.\n\na) Vedä lämpötila-aikakuvaajaan suora pisteiden lomaan. Se kulkee likimain pisteiden $(0\\,\\text{s};\\ 20{,}0\\,{}^\\circ\\text{C})$ ja $(300\\,\\text{s};\\ 34{,}5\\,{}^\\circ\\text{C})$ kautta. Laske suoran kulmakertoimen avulla nesteen ominaislämpökapasiteetti.\n\nb) Mikä neste on kyseessä? Perustele taulukon $c$-arvoilla.\n\nc) Nimeä yksi tapa pienentää lämpöhäviöitä tällaisessa kokeessa. Perustele, miksi se parantaa tulosta.\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ tuntematonta nestettä. Teho on koko ajan sama, $100\\,\\text{W}$. Kalorimetri on eristetty astia, jossa lämmitetään nestettä. Lämpötila mitataan minuutin välein. Tulokset ovat taulukossa (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen.\n\na) Vedä lämpötila-aikakuvaajaan suora pisteiden lomaan. Se kulkee likimain pisteiden $(0\\,\\text{s};\\ 20{,}0\\,{}^\\circ\\text{C})$ ja $(300\\,\\text{s};\\ 34{,}2\\,{}^\\circ\\text{C})$ kautta. Laske suoran kulmakertoimen avulla nesteen ominaislämpökapasiteetti.\n\nb) Mikä neste on kyseessä? Perustele taulukon $c$-arvoilla.\n\nc) Nimeä yksi tapa pienentää lämpöhäviöitä tällaisessa kokeessa. Perustele, miksi se parantaa tulosta.\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "experiment"
       ],
-      "answer": 4100,
+      "answer": 4200,
       "unit": "J/(kg·K)",
       "tolerance": 0.03,
       "data": {
@@ -192,23 +192,23 @@
           ],
           [
             "60",
-            "22.8"
+            "22.9"
           ],
           [
             "120",
-            "25.8"
+            "25.6"
           ],
           [
             "180",
-            "28.9"
+            "28.6"
           ],
           [
             "240",
-            "31.6"
+            "31.3"
           ],
           [
             "300",
-            "34.5"
+            "34.2"
           ]
         ]
       }

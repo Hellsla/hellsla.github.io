@@ -78,6 +78,9 @@ check("verdict: a reuse run whose site job did not pass fails (the deploy would 
 check("verdict: a reuse run whose plan or mode job did not pass fails", cr.verdict(needs("reuse", plan="failure"), False, "reuse") != [] and cr.verdict(needs("reuse", **{"mode": "failure"}), False, "reuse") != [])
 check("verdict: a reuse run in which a check or a browser job ran fails (not what reuse means)", cr.verdict(needs("reuse", **{"checks-1": "success"}), False, "reuse") != [] and cr.verdict(needs("reuse", sims="success"), False, "reuse") != [])
 check("verdict: a reuse run in which a job failed fails", cr.verdict(needs("reuse", layout="failure"), False, "reuse") != [])
+for ev in ("schedule", "workflow_dispatch"):
+    check(f"verdict: a {ev} run wants the nightly jobs passed", cr.verdict(needs("full", vastauskentat="success"), False, "full", ev) == [] and cr.verdict(needs("full", vastauskentat="skipped"), False, "full", ev) != [] and cr.verdict(needs("full", vastauskentat="failure"), False, "full", ev) != [])
+check("verdict: a pull request or a push skips the nightly jobs", all(cr.verdict(needs("full", vastauskentat="skipped"), False, "full", ev) == [] for ev in ("pull_request", "push")))
 check("verdict: no mode or a draft cannot pass", cr.verdict(needs("full"), False, "") != [] and cr.verdict(needs("full"), False, "draft") != [])
 
 print(f"test_ci_reuse: {passed} passed, {failed} failed")

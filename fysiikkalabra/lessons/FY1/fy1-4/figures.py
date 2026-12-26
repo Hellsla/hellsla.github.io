@@ -58,21 +58,21 @@ def hero():
 def scatter():
     f = Fig("fy14-scatter", 350, "Kuvaaja mittakaavassa: kärryn kulkema matka s ajan t funktiona. Kuusi mittauspistettä (t = 1…6 s) on "
             "hajallaan suoran s = 0,5 m/s · t ympärillä. Pisteitä on suoran molemmin puolin: kolme yläpuolella ja kolme alapuolella, ja "
-            "pystysuorat katkoviivat näyttävät kunkin pisteen poikkeaman suorasta. Suora ei kulje jokaisen pisteen kautta.")
+            "pystysuorat janat näyttävät kunkin pisteen poikkeaman suorasta. Suora ei kulje jokaisen pisteen kautta.")
     ax = Axes(f, (96, 300), (470, 60), x=(0, 7), y=(0, 3.5), xticks=[1, 2, 3, 4, 5, 6], yticks=[1, 2, 3],
               xlabel=r"t\ (\text{s})", ylabel=r"s\ (\text{m})")
     ax.line([(0, 0), (7, 3.5)], INK, 3)
     for t, s in CART:
-        f.line(ax.X(t), ax.Y(s), ax.X(t), ax.Y(0.5 * t), MUTED, 1.5, "5 4")
+        f.line(ax.X(t), ax.Y(s), ax.X(t), ax.Y(0.5 * t), HEAT, 2.5)
     for t, s in CART:
-        ax.point(t, s, COLD)
+        ax.point(t, s, COLD, 4.5)                    # small enough that a deviation shows outside its point
     # legend in the empty top-left corner
-    f.circle(ax.X(0.35), ax.Y(3.25), 6.5, COLD, WHITE, 2)
+    f.circle(ax.X(0.35), ax.Y(3.25), 4.5, COLD, WHITE, 2)
     f.tex(ax.X(0.35) + 18, ax.Y(3.25), r"\text{mittauspisteet}", "start", COLD, w=190)
     f.line(ax.X(0.35) - 12, ax.Y(2.75), ax.X(0.35) + 12, ax.Y(2.75), INK, 3, cap="round")
     f.tex(ax.X(0.35) + 18, ax.Y(2.75), r"\text{sovitettu suora}", "start", INK, w=190)
-    f.tex(ax.X(5.7) + 14, ax.Y(1.6), r"\text{poikkeama}", "start", MUTED, w=150)
-    f.line(ax.X(5.7) + 10, ax.Y(1.6), ax.X(5.05), ax.Y(2.45), MUTED, 1.5)
+    f.tex(ax.X(3.0) + 14, ax.Y(0.5), r"\text{poikkeama}", "start", MUTED, w=150)
+    f.line(ax.X(3.0) + 10, ax.Y(0.5), ax.X(2.04), ax.Y(0.91), MUTED, 1.5)          # to the largest deviation, t = 2 s
     return f.svg()
 
 
@@ -93,6 +93,17 @@ def slope():
     f.tex(ax.X(2) - 8, ax.Y(2) - 30, r"P_1", "end", COLD, w=50)
     f.tex(ax.X(8) - 14, ax.Y(5) - 26, r"P_2", "end", COLD, w=50)
     f.tex(ax.X(3.4), ax.Y(4.5), r"y = kx + b", "middle", INK, w=140, bg=True)
+    return f.svg()
+
+
+def kettle_data():
+    """The statement of the worked example: the measured points only; the fitted line and 2,5 min belong to the solution (`kettle`)."""
+    f = Fig("fy14-kettle-data", 350, "Kuvaaja mittakaavassa: vedenkeittimen veden lämpötila T ajan t funktiona. Kuusi mittauspistettä minuutin "
+            "välein; lämpötila nousee lähes tasaisesti noin 21 °C:sta noin 60 °C:seen.")
+    ax = Axes(f, (96, 300), (470, 60), x=(0, 6), y=(0, 70), xticks=[1, 2, 3, 4, 5, 6], yticks=[20, 40, 60],
+              xlabel=r"t\ (\text{min})", ylabel=r"T\ ({}^\circ\text{C})")
+    for t, T in KETTLE:
+        ax.point(t, T, COLD)
     return f.svg()
 
 
@@ -181,7 +192,7 @@ def spring_masses():
     for k in range(37): f.line(296, ry + 5 + k * 5, 296 + (12 if k % 10 == 0 else 8 if k % 5 == 0 else 5), ry + 5 + k * 5, "#3a4350", 1)
     for k, xx in enumerate((400, 446, 492)):
         for j in range(3 - k % 2):
-            f.rect(xx - 18, 296 - 13 * (j + 1), 36, 12, "#8a929c", S.dark("#8a929c", 0.4), 1.5, 2)
+            f.rect(xx - 18, 311 - 13 * (j + 1), 36, 12, "#8a929c", S.dark("#8a929c", 0.4), 1.5, 2)
     return f.svg()
 
 
@@ -277,7 +288,7 @@ def three_lines():
     return f.svg()
 
 
-FIGURES = {"three-lines": three_lines, "hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle": kettle, "scatter-points": scatter_points,
+FIGURES = {"three-lines": three_lines, "hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle-data": kettle_data, "kettle": kettle, "scatter-points": scatter_points,
            "opt-poly": opt_poly, "opt-fit": opt_fit, "opt-first": opt_first, "opt-second": opt_second,
            "pick-centre": pick_centre, "pick-most": pick_most, "pick-ends": pick_ends, "pick-polyline": pick_polyline}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
@@ -287,6 +298,7 @@ REUSE = {
     "scatter": "reveals: the fitted line s = 0,5 m/s · t (scatter-points is the same data without it)",
     "scatter-points": "safe: the six points only, axes to 9 s for an extrapolation",
     "slope": "reveals: the slope 0,5 and the intercept 1",
+    "kettle-data": "safe: the six measured points only",
     "kettle": "reveals: the fitted line, the two points read off and 40 °C at 2,5 min",
     "opt-poly": "safe: one option of Ennuste 1 (a broken line through every point), no verdict",
     "opt-fit": "safe: one option of Ennuste 1 (a line through the origin among the points), no verdict",

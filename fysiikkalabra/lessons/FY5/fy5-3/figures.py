@@ -197,7 +197,7 @@ def karuselli():
     f = Fig("fy53-kar", 330, "Kaavakuva ylhäältä: pyörivä karuselli, jonka keskipiste on merkitty mustalla pisteellä. Keskipisteestä oikealle "
             "kulkevalla säteellä ovat pisteet A ja B. Pisteen A etäisyys keskipisteestä on 0,60 metriä ja pisteen B 1,80 metriä; "
             "etäisyydet on merkitty mittanuolilla. Mittasuhteet ovat oikeat, ja karusellin reuna on 2,00 metrin päässä keskipisteestä.")
-    cx, cy, R, m = 200, 165, 160, 80
+    cx, cy, R, m = 200, 165, 152, 76
     f.circle(cx, cy, R, SAND_LIGHT, GRAIN, 3)
     for deg in (60, 120, 180, 240, 300):
         x, y = pos(cx, cy, R, deg); f.line(cx, cy, x, y, SAND, 2)
@@ -206,9 +206,9 @@ def karuselli():
     xa, xb = cx + 0.60 * m, cx + 1.80 * m
     for x, name in ((xa, r"\text{A}"), (xb, r"\text{B}")):
         f.circle(x, cy, 8, WHITE, INK, 2.5)
-        f.tex(x, cy - 26, name, "middle")
+        f.tex(x - (5 if x == xb else 0), cy - 26, name, "middle")
     # dimension lines: r_A above the radius, r_B below it
-    for x1, x2, y, label, tx in ((cx, xa, cy - 66, r"r_\text{A} = 0{,}60\,\text{m}", cx - 20), (cx, xb, cy + 50, r"r_\text{B} = 1{,}80\,\text{m}", cx + 20)):
+    for x1, x2, y, label, tx in ((cx, xa, cy - 63, r"r_\text{A} = 0{,}60\,\text{m}", cx - 20), (cx, xb, cy + 48, r"r_\text{B} = 1{,}80\,\text{m}", cx)):
         f.line(x1, y, x2, y, INK, 2)
         f.line(x1, y - 7, x1, y + 7, INK, 2); f.line(x2, y - 7, x2, y + 7, INK, 2)
         f.tex(tx, y + (-22 if y < cy else 24), label, "start", w=220)

@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b9fbf9db139f9504
-
-Delta review (23.12.2026) of the geostationary-orbit figure (polar view, Earth, dish, labels) and its description, 24.0 h in aineisto-geo; the rest not re-judged.
+CONTENT-HASH: 396de2bfa09f4f84
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] figure fy9yl-geo (lessons/units/fy9-ympyraliike/figures.py, size=20 and size=22 labels) — the new "seen from above the North Pole" and "6 h later" labels are small and grey at 360 px (still readable) — raise both to size 24.
+- [Minor] sovella s8 b), Annettu — "kuvaajalle merkitty piste $a_\text{n} = 3{,}0\,\text{m/s}^2$" equates a point with an acceleration — "kuvaajalle merkityn pisteen normaalikiihtyvyys $a_\text{n} = 3{,}0\,\text{m/s}^2$" (avoid the phrase "a-kohdan", which caused the missing field).
+- [Minor] figure fy9yl-geo (carried over, not part of this change) — the "seen from above the North Pole" and "6 h later" labels are small and grey at 360 px — raise both to size 24.
 
 ## Checked
-- 360 px captures, theory card with the figure at reading size (no overlaps, dish leader and labels clear), recognition chart, aineisto-geo opened.
+- Delta review of this change only (work queue 117.2): sovella s8 b) Given phrase. Not a full review.
+- Built page preview/fy9-ympyraliike.html; the four supplied 390 and 1280 px captures of task 3.4–8, plus my own captures of part b) and its Annettu line at both widths.
+- Part b) now has its answer field (unit "kN", matching the model answer 3,6 kN) and Tarkista button; no clipping, horizontal overflow or KaTeX error.
 
-## Scores
+## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

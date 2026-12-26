@@ -6,7 +6,7 @@ danger and a spark red and orange. Circuit diagrams use the IEC symbols (a sourc
 rectangle with a line through it, a resistor as a rectangle) with ink wires 3 px. Every label is LaTeX.
 The numbers are those of lesson-answers.py and answers.py."""
 import math
-from figlib import (Fig, Axes, fi, n, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, SAND_LIGHT, SAND, SAND_DARK, GRAIN,
+from figlib import (Fig, translate, Axes, fi, n, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, SAND_LIGHT, SAND, SAND_DARK, GRAIN,
                     HEAT_LIGHT, HEAT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, ALUMINIUM, METAL_EDGE, IRON, COPPER, ICE, GOOD,
                     GOOD_LIGHT, PAPER)
 import herolib as H
@@ -169,7 +169,8 @@ def _fault_panel(f, x0, earthed):
     f.rect(bx0 + 91, 198, 18, 66, HEAT_LIGHT, INK, 2, rx=3)
     cable(f, [(bx0 + 22, 232), (bx0 + 6, 232)], PHASE, 7)
     spark(f, bx0 + 2, 232)
-    f.tex(bx0 + 36, 226, r"\text{vika}", "start", w=60)
+    lab = r"\text{vika}"
+    f.tex(bx0 + (28 if earthed and translate(lab) != lab else 36), 226, lab, "start", w=60)      # "fault" would reach the heater
     if earthed:
         cable(f, [(bx0 + 80, 48), (bx0 + 80, by0 - 2)], pe, 7)
         i_arrow(f, bx0 + 96, by0 - 10, bx0 + 96, 74, r"I_\text{v}", bx0 + 100, 110, "start")

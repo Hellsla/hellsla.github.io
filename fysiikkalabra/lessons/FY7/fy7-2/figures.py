@@ -143,7 +143,7 @@ def spectrometer():
         for j in range(4):
             x, y = wall + 70 + 66 * i, yb + 30 + 62 * j
             out_mark(f, x, y, 7)
-    f.tex(574, yb - 12, r"\overline{B}_2", "end", FIELD)
+    f.tex(568, yb - 7, r"\overline{B}_2", "end", FIELD)
     f.line(60, yb, wall, yb, BEAM, 3)
     for r, w in ((r1, 3), (r2, 3)):
         f.path(f"M{wall},{yb} A{r},{r} 0 0 1 {wall},{yb + 2 * r}", stroke=BEAM, w=w)

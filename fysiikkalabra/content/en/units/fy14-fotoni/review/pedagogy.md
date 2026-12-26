@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3678aed3d15c3270
+CONTENT-HASH: 828b4649ca4df7f9
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 - (carried over) the sentence starter "Classical physics predicted …, but we saw …" does not fit the electron-beam station.
 
 ## Checked
-Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the station table and saw it at 360 px: the video link sits in the double-slit row, is marked (in Finnish) and keeps its length; the page does not scroll sideways. The YouTube video itself was not opened.
+Delta review of this change only: the answer field's unit label '· 10¹¹ C/kg' (e/m) and 'mm' (fringe spacing), now plain text. Seen at 390 and 1280 px: legible, beside the field, Check button on the same row. The prompt and label together make clear what to type (the coefficient only; the prompt gives a typed example). The rest of the unit was not re-judged.

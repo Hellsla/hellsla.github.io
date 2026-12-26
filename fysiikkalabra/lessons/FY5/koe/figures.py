@@ -67,7 +67,7 @@ def doppler():
     shapes = {"A": lambda t: 1.0, "B": B, "C": lambda t: 1 + 0.11 * math.exp(-t * t / 0.06), "D": lambda t: 2 - B(t)}
     for i, (name, fn) in enumerate(shapes.items()):
         px, py = 300 * (i % 2), 20 + 220 * (i // 2)
-        ax = Axes(f, (px + 62, py + 190), (px + 222, py + 50), x=(-1, 1), y=(0.8, 1.2), xticks=[0], yticks=[],
+        ax = Axes(f, (px + 62, py + 178), (px + 222, py + 50), x=(-1, 1), y=(0.8, 1.2), xticks=[0], yticks=[],
                   xlabel=r"t", ylabel=r"f", grid=False, origin_label=False)
         ax.line([(-1, 1), (1, 1)], MUTED, 2, dash="7 6")
         ax.curve(fn, -0.95, 0.95, INK, 3.5, steps=160)
@@ -202,7 +202,7 @@ def modes():
         for j in range(nmode + 1):
             xs = x0 + (x1 - x0) * j / nmode
             f.circle(xs, yc, 6, INK)
-            f.tex(xs + (16 if j == 0 else -16 if j == nmode else 0), yc + 30, r"\text{S}", "middle")
+            f.tex(xs + (26 if j == 0 else -26 if j == nmode else 0), yc + 30, r"\text{S}", "middle")
         for j in range(nmode):
             xk = x0 + (x1 - x0) * (j + 0.5) / nmode
             f.tex(xk + 18, yc - 62 if j % 2 == 0 else yc + 62, r"\text{K}", "start")

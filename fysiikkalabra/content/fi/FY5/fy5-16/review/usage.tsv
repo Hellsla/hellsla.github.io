@@ -2,3 +2,9 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-16T06:54Z	fy5-16	FY5	developer	develop	claude-opus-5-5	medium	fix	2	1679082	44	18338	1564753	95947	97128	22	406	26		1.1596	transcript	3dde998f50df
 2026-11-16T06:54Z	fy5-16	FY5	developer	develop	claude-fable-5-2	medium	exercises	1	1724431	32	22195	1568659	133545	134119	16	483	18		3.1715	transcript	64cb97c3bf7c
 2026-11-16T06:54Z	fy5-16	FY5	orchestrator	orchestrate	claude-fable-5-2		session/12	2	6843235	44	13023	6769240	60928	45378	224	29849	212		3.5625	transcript	85cb62b6c410
+2026-12-26T13:33Z	fy5-16	FY5	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/9	1	151748	2	1327	128398	22021	22111	10	86	39		0.0940	transcript	c082b71ada0a
+2026-12-26T13:33Z	fy5-16	FY5	science-reviewer	review	claude-opus-5-6	medium	batch/4	1	155976	3	1662	121984	32327	34113	6	63	19		0.2193	transcript	77bf390ef3af
+2026-12-26T13:33Z	fy5-16	FY5	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/9	1	230570	3	1325	207513	21729	21825	14	104	42		0.1091	transcript	00a4e1daef9e
+2026-12-26T13:33Z	fy5-16	FY5	science-reviewer	review	claude-opus-5-6	medium	batch/9	1	96457	2	1505	77454	17496	17647	9	128	21		0.1331	transcript	4e15dcb01889
+2026-12-26T13:33Z	fy5-16	FY5	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/9	1	149785	2	1176	127608	20999	21108	10	88	20		0.0898	transcript	6d5a0018668e
+2026-12-26T13:33Z	fy5-16	FY5	orchestrator	orchestrate	claude-sonnet-5-6		session/9	1	2166375	20	8269	2097604	60482	22892	87	8223	112		0.7442	transcript	eff13d5197e0

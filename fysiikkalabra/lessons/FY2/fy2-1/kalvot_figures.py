@@ -106,7 +106,7 @@ def types():
 
 def chain():
     page = _page()
-    f = Fig("kal21-chain", 620, "Kaavakuva: taskulampussa pariston kemiallinen energia muuttuu sähköenergiaksi ja lamppu muuttaa sen valoksi ja lämpöenergiaksi. Nuolten leveys ei ole mittakaavassa.", size=34)
+    f = Fig("kal21-chain", 620, "Kaavakuva: taskulampussa pariston kemiallinen energia muuttuu sähköenergiaksi ja lamppu muuttaa sen valoksi ja lämpöenergiaksi. Kuva on kaavamainen: valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli, mutta valon osuus ei ole mittakaavassa.", size=34)
     f.add('<g transform="translate(120,180) scale(2.4)">'); page._battery(f, 0, -4); f.add("</g>")
     f.tex(120, 40, r"\text{paristo}", "middle", INK, 36, 220)
     f.tex(120, 340, r"\text{kemiallinen}", "middle", INK, 34, 240)
@@ -116,8 +116,8 @@ def chain():
     f.path("M430,190 L445,160 L460,190 L475,160 L490,190", "none", HOT, 6)
     f.rect(432, 258, 56, 62, ALUMINIUM, INK, 4)
     for k in range(3): f.line(432, 274 + 16 * k, 488, 274 + 16 * k, INK, 3)
-    f.block_arrow(430, 350, 250, 450, HEAT_LIGHT, shaft=26, head=60, headlen=40)
-    f.block_arrow(490, 350, 490, 470, HOT, shaft=70, head=130, headlen=50)
+    f.block_arrow(430, 350, 250, 450, HEAT_LIGHT, shaft=12, head=40, headlen=34)
+    f.block_arrow(490, 350, 490, 470, HOT, shaft=32, head=72, headlen=44)
     f.tex(200, 520, r"\text{valo}", "middle", INK, 40, 220)
     f.tex(440, 560, r"\text{lämpöenergia}", "middle", HOT, 40, 320)
     return f.svg()

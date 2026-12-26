@@ -3364,3 +3364,164 @@ date	lang	id	file	before	after	source
 2026-12-25	fi	fy3-16	prior:fy3-16.json	e3b0c44298fc1c14	fc20d2e36e7ab545	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
 2026-12-25	en	fy3-16	content/en/FY3/fy3-16/meta.json	982fa73bac1f843d	e0ef5a489693d478	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
 2026-12-25	fi-easy	fy3-16	content/fi-easy/FY3/fy3-16/meta.json	f1fd03bce8d348ae	f736b507b0d529f1	Opettaja, hyväksyntä B 590 (docs/hyvaksynnat.md, 2026-12-22): Pohjatiedot-rivit #1785 2206b64f
+2026-12-26	en	fy1-1	content/en/FY1/fy1-1/lesson.md	27307258d1fbd8a8	aa7a0386ec489c1f	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy1-1	content/fi/FY1/fy1-1/lesson.md	360afb0174f8e678	31538fbbe6c1070a	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/lesson.md	e6091df16037e1f8	168faa1482e9204e	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy1-3	content/en/FY1/fy1-3/lesson.md	2468ae35fa37b187	e232a8985a2f744f	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy1-3	content/fi/FY1/fy1-3/lesson.md	70eb29ea84aa1f2d	3c31d658c376b6cd	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/lesson.md	267d169368f9cb8f	9aa878d96b3f9edd	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy1-4	content/en/FY1/fy1-4/figures.json	6b80d0334f030ab5	33332b9de37f3b9d	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy1-4	content/en/FY1/fy1-4/lesson.md	d767982501f5794a	6c5f7e858e7e5c5f	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy1-4	content/fi/FY1/fy1-4/lesson.md	b1577c12eb812574	cf2ea18be697b610	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/figures.json	245e7954b4b019b0	3fc4e0f40422d31b	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/lesson.md	8768e5f7913768ee	6b486bb5e5b20c41	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy1-6	content/en/FY1/fy1-6/lesson.md	01fb5134192a74e5	d952ae0aaf29141a	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy1-6	content/fi/FY1/fy1-6/lesson.md	6b764029100e7f60	92589b48ea649120	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/lesson.md	e466dea1cad36337	e0f36adbc0eb3130	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy1-7	content/en/FY1/fy1-7/figures.json	fc2cb17d0792bf00	0065a1f807a6aba7	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy1-7	content/en/FY1/fy1-7/lesson.md	b3cfded009594b99	ce511bb8a6809397	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy1-7	content/fi/FY1/fy1-7/lesson.md	197c35f2b58a0622	11f5f7e3c1d7cde0	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/figures.json	ea824e42e04e95b1	f9f203df47b597a8	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/lesson.md	fc7448fd575420e8	e7186de888902c8f	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy1-8	content/en/FY1/fy1-8/inquiry.json	29bc7c375a3e1ab1	6762674c425d11ae	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy1-8	content/en/FY1/fy1-8/lesson.md	965148bef5f3475a	eff1792efd1ea141	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy1-8	content/fi/FY1/fy1-8/inquiry.json	2b88f9f07bf72a0a	e6cefaadae1a03f1	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy1-8	content/fi/FY1/fy1-8/lesson.md	497c4f3b34241a11	6039cdcdb0c8c699	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/inquiry.json	58871eeeefb5e364	01bb204749c96d3b	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/lesson.md	8780f590e4be7c5a	8ff8d5bcf2a71a82	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-1	content/en/FY2/fy2-1/figures.json	cfffa610490ae172	9312d64a2eb0ca7e	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-1	content/en/FY2/fy2-1/lesson.md	739d3902c1dea293	2e59273e1f1c5154	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-1	content/fi/FY2/fy2-1/lesson.md	d73ff798f07710a4	8f84bee0e89bbac3	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-1	content/fi-easy/FY2/fy2-1/figures.json	9bc7898559d07d42	a479eaab9cdf67e5	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-1	content/fi-easy/FY2/fy2-1/lesson.md	a67826c3a82548f9	a84f765f46bec786	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-2	content/en/FY2/fy2-2/lesson.md	9643ec52a626b6f8	1c5c52f29f434895	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-2	content/fi/FY2/fy2-2/lesson.md	4db748838ff70304	66d0aa8abe244386	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-2	content/fi-easy/FY2/fy2-2/lesson.md	9ad774735c169b60	67accfaf684d1bed	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-3	content/en/FY2/fy2-3/lesson.md	2c61ba1c52540359	2c3aedd47540e3bf	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-3	content/fi/FY2/fy2-3/lesson.md	7b75535065c60397	d7113b5706a8529d	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-3	content/fi-easy/FY2/fy2-3/lesson.md	fe944e9db1ede148	1ecaf3f8fddb27cc	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-5	content/en/FY2/fy2-5/lesson.md	4221a74d65bb006a	c8bbb04d1623baea	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-5	content/en/FY2/fy2-5/exercises/exercises.json	367bfb96d4b09190	04bf76a7cfbca8dd	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-5	content/en/FY2/fy2-5/figures.json	75ac5ee2f2bf4597	942941582b67c1ce	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-5	content/fi/FY2/fy2-5/lesson.md	e61ede26a2f98a28	ce8e043b72684e82	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-5	content/fi/FY2/fy2-5/exercises/exercises.json	87dbe2055c318b3b	e3c54c339cd68501	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/lesson.md	d9fd05c1c656dd18	7ebf53cfd1f4864d	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/exercises/exercises.json	c3519cb7614065a5	5be2a75fd265e01c	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/figures.json	b4684b5dcf4bbd6d	5d574f81adf2ce18	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-6	content/en/FY2/fy2-6/figures.json	35f2d24584b1f02c	e347d1d772329632	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-6	content/en/FY2/fy2-6/lesson.md	9ff8012ffc33dfe9	48e9ada5dd0e5d7f	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-6	content/fi/FY2/fy2-6/lesson.md	0cbb263fc6fa397f	74f62a72c6dd8d7e	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-6	content/fi-easy/FY2/fy2-6/figures.json	e00191f79a49830c	64c79e1264c782ab	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-6	content/fi-easy/FY2/fy2-6/lesson.md	82fd978996b5171e	47f90410fb5fb4d4	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-7	content/en/FY2/fy2-7/figures.json	7fbb992f98a28698	90328e1e050bfdb6	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-7	content/en/FY2/fy2-7/lesson.md	2dca02024a8bae1a	92cbb8c6cb08c63e	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-7	content/en/FY2/fy2-7/exercises/exercises.json	3e3cd589acf11bad	87c58a0589398338	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-7	content/en/FY2/fy2-7/exercises/solutions.md	4a5574ab6b8b22cb	1b204bc78b2b637f	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-7	content/fi/FY2/fy2-7/lesson.md	4a28fd393b0484c3	2fcf501c9db372e5	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-7	content/fi/FY2/fy2-7/exercises/exercises.json	986497b77dcbb861	ae04227c6086ce57	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/figures.json	e7bd8683dddd32e4	da50b8e1742d5d1b	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/lesson.md	1aaae0cc738cb618	400e648ab0428356	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/exercises/exercises.json	b4471f53d9ab0737	3c1226c7e312ff45	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-8	content/en/FY2/fy2-8/lesson.md	e8dc3538eeb32048	3bcd4eb6aea4bcb4	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-8	content/en/FY2/fy2-8/exercises/exercises.json	bf2c675443cb27dd	c4aaedd3b723d8d8	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	en	fy2-8	content/en/FY2/fy2-8/figures.json	8d13bf56f4d2db63	ab886249a4a6f7c4	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-8	content/fi/FY2/fy2-8/lesson.md	1797b7e78feecd09	e1c3fce6751fcea8	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy2-8	content/fi/FY2/fy2-8/exercises/exercises.json	3881b1146f016cb6	fbb7851addcaba85	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-8	content/fi-easy/FY2/fy2-8/lesson.md	875889f2dc45d76a	dd72cfcdd8b12b12	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-8	content/fi-easy/FY2/fy2-8/exercises/exercises.json	f88d63489587c86f	b5327c8090cc7851	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-8	content/fi-easy/FY2/fy2-8/figures.json	9b6a75d2a99085ff	b880e699929a8879	Koottu hyväksyntä B 2026-12-26 1102, 1104, 1105, docs/hyvaksynnat.md
+2026-12-26	fi	fy1-3	content/fi/FY1/fy1-3/lesson.md	70eb29ea84aa1f2d	e2e62182e603eef1	Koottu hyväksyntä B 2026-12-26 1115, docs/hyvaksynnat.md
+2026-12-26	en	fy1-3	content/en/FY1/fy1-3/lesson.md	2468ae35fa37b187	2e9bfa91dd09f8b9	Koottu hyväksyntä B 2026-12-26 1115, docs/hyvaksynnat.md
+2026-12-26	en	fy1-3	content/en/FY1/fy1-3/figures.json	01684c4e31dd322e	c06c1db5f9d51b7a	Koottu hyväksyntä B 2026-12-26 1115, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/lesson.md	267d169368f9cb8f	9ffc5b2a0138a83e	Koottu hyväksyntä B 2026-12-26 1115, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/figures.json	993e46ac4453add7	36299506465b6377	Koottu hyväksyntä B 2026-12-26 1115, docs/hyvaksynnat.md
+2026-12-26	en	fy2-6	content/en/FY2/fy2-6/figures.json	35f2d24584b1f02c	8ec8ac9c32897849	Koottu hyväksyntä B 2026-12-26 1115, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy2-6	content/fi-easy/FY2/fy2-6/figures.json	e00191f79a49830c	d4a29dc70748eabe	Koottu hyväksyntä B 2026-12-26 1115, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-3	content/fi/FY3/fy3-3/exercises/exercises.json	3adcfb1ee97507a5	81ce17e2381a0887	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-3	content/fi/FY3/fy3-3/exercises/solutions.md	69da8a5f78c70ba7	0115b1a6383afce1	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-3	content/en/FY3/fy3-3/exercises/exercises.json	5e80a5bce51192d3	eea4b82228cca0ce	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-3	content/en/FY3/fy3-3/exercises/solutions.md	6ec3d8602e4c2ff1	c26c65d269c8a3ae	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-3	content/fi-easy/FY3/fy3-3/exercises/exercises.json	cfc33589b304e477	b9404690b051d73d	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-3	content/fi-easy/FY3/fy3-3/exercises/solutions.md	8bf8278c2421cbc5	4514677d0ebe3697	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-4	content/fi/FY3/fy3-4/inquiry.json	bb4b3fa36a8c0400	0f0e9cd4f497f317	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-4	content/en/FY3/fy3-4/inquiry.json	2b0fb5beec4ba919	5f32f9856bb4f148	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-4	content/fi-easy/FY3/fy3-4/inquiry.json	4997b1bf3ef23315	669359889f7d4d6f	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-6	content/fi/FY3/fy3-6/exercises/exercises.json	dc0f976d1692f2a5	51cfb18e4fcfdef6	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-6	content/fi/FY3/fy3-6/exercises/solutions.md	58cb5cb250c880fd	c1ac62f34c1ce1bf	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-6	content/en/FY3/fy3-6/exercises/exercises.json	96d6594b3c85dc69	d943d7711d3542d5	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-6	content/en/FY3/fy3-6/exercises/solutions.md	94782e7c8afa14e4	c911889cbe9fc0e1	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-6	content/fi-easy/FY3/fy3-6/exercises/exercises.json	ab41f99e3a802fe4	f8d13f471054f819	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-6	content/fi-easy/FY3/fy3-6/exercises/solutions.md	cf5e6f0f62616c2d	e6615de7bdfa8b9a	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-8	content/fi/FY3/fy3-8/exercises/exercises.json	1aefc74b210fcee6	04d02264c18cd991	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-8	content/fi/FY3/fy3-8/exercises/solutions.md	cf6bdb7768bad51c	dd1c87a5c7cfc6ff	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-8	content/en/FY3/fy3-8/exercises/exercises.json	6ffca06ac52bf0d0	fb98b46e89e5a363	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-8	content/en/FY3/fy3-8/exercises/solutions.md	f373b52e24ed3662	0d40ab715e41eef8	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-8	content/fi-easy/FY3/fy3-8/exercises/exercises.json	dd9744a0467652d5	77bb85b8b7eba2b4	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-8	content/fi-easy/FY3/fy3-8/exercises/solutions.md	c5d81090cd7b6b89	4c39f90934962a34	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-9	content/fi/FY3/fy3-9/exercises/solutions.md	01908914a0111beb	fe3a5f0ec7f8e8f0	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-9	content/en/FY3/fy3-9/exercises/solutions.md	5cf60db50982332f	bffb7ac1a3fa494f	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-9	content/fi-easy/FY3/fy3-9/exercises/solutions.md	95084d15e7dbbaac	425e534088066df5	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-10	content/fi/FY3/fy3-10/exercises/exercises.json	96a9ada1bb06c58c	aa523e161b6ae67c	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-10	content/en/FY3/fy3-10/exercises/exercises.json	51c8579935cb27a0	6e6251ef89cf0b7c	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-10	content/fi-easy/FY3/fy3-10/exercises/exercises.json	67b7782abd403bb2	969f77230aa8cfab	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-12	content/fi/FY3/fy3-12/exercises/exercises.json	5ebe1bfebf1864cf	adce80035383e25f	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-12	content/en/FY3/fy3-12/exercises/exercises.json	5f8d0ff81c2b53a0	704eb4bc660ddf06	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-12	content/fi-easy/FY3/fy3-12/exercises/exercises.json	08bc9d494f9097cc	4d8059bb38b6bb1e	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-13	content/fi/FY3/fy3-13/exercises/exercises.json	8fd0aa9307ef8342	a016ab7ef182ef6c	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-13	content/fi/FY3/fy3-13/exercises/solutions.md	693fd1957171ed74	02e591ef76cfe42b	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-13	content/en/FY3/fy3-13/exercises/exercises.json	e8d0974d4c97cec0	26dc985930141c66	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-13	content/en/FY3/fy3-13/exercises/solutions.md	f320224dfe6797d8	7de2b99dd4527573	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-13	content/fi-easy/FY3/fy3-13/exercises/exercises.json	98ab3a3a414b1ef1	3d12576e2a2f6fb9	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-13	content/fi-easy/FY3/fy3-13/exercises/solutions.md	16653a4459ea706c	e0c674a979e7c5dc	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-14	content/fi/FY3/fy3-14/lesson.md	f2c3aad8b93a1f83	c4f899d5542df6d5	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-14	content/fi/FY3/fy3-14/exercises/exercises.json	5e275222b4a25b58	887bb263d4f33d02	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-14	content/fi/FY3/fy3-14/exercises/solutions.md	0fcc6de9bb0af9ae	3be386dc62466c9b	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-14	content/en/FY3/fy3-14/lesson.md	e3f3b72031038fcc	938ba18b260237b4	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-14	content/en/FY3/fy3-14/exercises/exercises.json	215b920577fa82af	7a50c71e569dbcd7	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-14	content/en/FY3/fy3-14/exercises/solutions.md	e434127c4c230f4b	8800ea5f558f1928	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-14	content/fi-easy/FY3/fy3-14/lesson.md	8176a391e2560146	25662560350bb372	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-14	content/fi-easy/FY3/fy3-14/exercises/exercises.json	615fb7240c6357d1	fed5732ce0c063ed	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-14	content/fi-easy/FY3/fy3-14/exercises/solutions.md	3d8291948b958ac4	859d4c5b0eeb14cf	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-15	content/fi/FY3/fy3-15/exercises/exercises.json	a3ddf040f915b70c	b1be2e62236ec69b	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy3-15	content/fi/FY3/fy3-15/exercises/solutions.md	7e2b276304126161	64404252e1562573	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-15	content/en/FY3/fy3-15/exercises/exercises.json	f1843630135e693b	0ff36dedd0e3a5bf	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy3-15	content/en/FY3/fy3-15/exercises/solutions.md	72dde2ca15b9efed	df0665f00ee1c55a	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-15	content/fi-easy/FY3/fy3-15/exercises/exercises.json	6c438845f4ff012a	2cc1ee61af5cd810	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy3-15	content/fi-easy/FY3/fy3-15/exercises/solutions.md	8b16f7d97cececf8	d1588adffa578669	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-3	content/fi/FY4/fy4-3/exercises/solutions.md	e311301f67ffbc73	28110295f8bb41f1	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-3	content/fi-easy/FY4/fy4-3/exercises/solutions.md	0330d07569c13bd6	d9167d7375d22bdc	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-5	content/fi/FY4/fy4-5/lesson.md	b9f9834d8e364ecf	a1269230036202da	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-5	content/en/FY4/fy4-5/figures.json	8ad825ae3931c9d7	77cbd7867b42a655	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-5	content/en/FY4/fy4-5/lesson.md	56c9a11a8f486641	7977e60e08e5db2f	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-5	content/fi-easy/FY4/fy4-5/lesson.md	a890b564f69c6f70	cd67c0a4c0f78d45	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-8	content/fi/FY4/fy4-8/exercises/exercises.json	ddf28ac966021900	673d0a5024b3909a	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-8	content/fi/FY4/fy4-8/exercises/solutions.md	8585e35efc2ff597	772c125fa1c4d7c0	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-8	content/en/FY4/fy4-8/exercises/exercises.json	ab0bcd03e8883c29	2c084cec36bc7dde	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-8	content/en/FY4/fy4-8/exercises/solutions.md	f3af146080220a81	b34adbfe80d45bc4	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-8	content/fi-easy/FY4/fy4-8/exercises/exercises.json	7042eebce8b208e9	10bcc392a9275f78	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-8	content/fi-easy/FY4/fy4-8/exercises/solutions.md	0d71932d0d35b40e	98a50bc9ff8b3442	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-9	content/fi/FY4/fy4-9/exercises/exercises.json	6f7252e80e31d2fd	4d632034606e1935	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-9	content/fi/FY4/fy4-9/exercises/solutions.md	208a2b4fcc089dbd	159ab70c2fc645e7	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-9	content/en/FY4/fy4-9/exercises/exercises.json	88528b2c6ac5148d	48f73bd463efecd4	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-9	content/en/FY4/fy4-9/exercises/solutions.md	3405a9dedfb8a171	d95ac051a8c14824	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-9	content/fi-easy/FY4/fy4-9/exercises/exercises.json	8acb686f08afa0c7	147c91cd8626e606	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-9	content/fi-easy/FY4/fy4-9/exercises/solutions.md	dcbc77c80aaa23a9	c97909ce44dd0123	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-12	content/fi/FY4/fy4-12/exercises/exercises.json	d9321d318f255730	6bdd831eae2f7f7d	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-12	content/fi/FY4/fy4-12/exercises/solutions.md	275f37c587559e0a	d3d6f59493f0664b	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-12	content/en/FY4/fy4-12/exercises/exercises.json	190bcd3805c331be	618470c4e7a94ddb	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-12	content/en/FY4/fy4-12/exercises/solutions.md	4d45f0fe621f3140	0bf1c7ce301d3af0	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/exercises/exercises.json	b6a4b912ad3c8060	8bb43ae52d1c8252	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/exercises/solutions.md	aa6d73c50bb579f9	d15f80b8baf489f5	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-14	content/fi/FY4/fy4-14/exercises/solutions.md	9eea2e76df7e399e	622a48da8eb27739	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-14	content/en/FY4/fy4-14/exercises/exercises.json	6409cebaadd3df5a	4486b445321027f5	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-14	content/en/FY4/fy4-14/exercises/solutions.md	621bac228d7bce83	e7a53cc142be6aa9	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-14	content/en/FY4/fy4-14/figures.json	6dbc2c3e25dca646	8baf8e4323c2a1d2	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-14	content/fi-easy/FY4/fy4-14/exercises/solutions.md	29effa6d9fc8f081	c55c44fd071804a8	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-15	content/fi/FY4/fy4-15/exercises/exercises.json	c4661518d8c8ca95	81128e60cc0e2cfa	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-15	content/en/FY4/fy4-15/exercises/exercises.json	37c2dd13d555a114	7d352b4a7d25503f	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-15	content/fi-easy/FY4/fy4-15/exercises/exercises.json	49e5aa775c26a11c	9b308aaa0a773b47	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi	fy4-17	content/fi/FY4/fy4-17/exercises/exercises.json	779dd00506389385	b491d355ee0f3ec6	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-17	content/en/FY4/fy4-17/exercises/exercises.json	48a2414152987a36	cc9e201a256066f7	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-17	content/en/FY4/fy4-17/exercises/solutions.md	251370cf0ebb6ea0	3540f0c544eaa9ba	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	en	fy4-17	content/en/FY4/fy4-17/figures.json	4c83f9c60844ee78	2dac91c8b128fe08	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
+2026-12-26	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/exercises/exercises.json	a25459fc71c3b6ba	0c684b0dd0040d07	Koordinaattorin hyväksyntä valtuutuksella B 910, rivi B 1116, docs/hyvaksynnat.md
