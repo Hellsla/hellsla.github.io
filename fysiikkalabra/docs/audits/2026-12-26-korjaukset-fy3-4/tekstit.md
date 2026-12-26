@@ -30,6 +30,16 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi-easy | Yhtälö pätee vain kelvineillä: $T = 293\,\text{K}$. Luvulla $20$ tulos olisi $14{,}6$-kertainen. | Yhtälö pätee vain kelvineillä: $T = 293\,\text{K}$. Luvulla $20$ tulos olisi noin $15$-kertainen. |
 
 
+## FY3/fy3-10/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (129 passed, 0 failed) | ok   inquiry (132 passed, 0 failed) |
+| fi | fy3-10: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) | fy3-10: reviewed (science=PASS, pedagogy=PASS, visual=PASS); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
+
+
 ## FY3/fy3-12/exercises
 
 ### exercises.json level1[fy3-12-L1-09].text
@@ -39,6 +49,16 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi | Hirsimökin seinä on tehty männystä yhtenä hirsikerroksena. Seinän pinta-ala on $10\,\text{m}^2$ ja paksuus $d = 0{,}20\,\text{m}$. Seinän U-arvo saadaan kaavasta $U = \dfrac{\lambda}{d}$, jossa $\lambda$ on aineen lämmönjohtavuus. Mökissä on $20\,{}^\circ\text{C}$ ja ulkona $-10\,{}^\circ\text{C}$. | Hirsimökin seinä on tehty männystä yhtenä hirsikerroksena. Seinän pinta-ala on $10\,\text{m}^2$ ja paksuus $d = 0{,}20\,\text{m}$. Seinän U-arvoa arvioidaan kaavalla $U = \dfrac{\lambda}{d}$, jossa $\lambda$ on aineen lämmönjohtavuus. Kaava ei ota huomioon seinän pintojen lämmönvastusta, joten todellinen U-arvo on hieman pienempi. Mökissä on $20\,{}^\circ\text{C}$ ja ulkona $-10\,{}^\circ\text{C}$. |
 | en | The wall of a log cabin is made of pine as a single layer of logs. The area of the wall is $10\,\text{m}^2$ and its thickness is $d = 0.20\,\text{m}$. The U-value of the wall is given by $U = \dfrac{\lambda}{d}$, where $\lambda$ is the thermal conductivity of the material. It is $20\,{}^\circ\text{C}$ in the cabin and $-10\,{}^\circ\text{C}$ outdoors. | The wall of a log cabin is made of pine as a single layer of logs. The area of the wall is $10\,\text{m}^2$ and its thickness is $d = 0.20\,\text{m}$. The U-value of the wall is estimated with $U = \dfrac{\lambda}{d}$, where $\lambda$ is the thermal conductivity of the material. The formula leaves out the thermal resistance at the wall's surfaces, so the real U-value is slightly smaller. It is $20\,{}^\circ\text{C}$ in the cabin and $-10\,{}^\circ\text{C}$ outdoors. |
 | fi-easy | Hirsimökin seinä on tehty männystä. Seinä on yksi hirsikerros. Seinän pinta-ala on $10\,\text{m}^2$ ja paksuus $d = 0{,}20\,\text{m}$. Seinän U-arvo saadaan kaavasta $U = \dfrac{\lambda}{d}$. Siinä $\lambda$ on aineen lämmönjohtavuus. Se kertoo, kuinka hyvin aine johtaa lämpöä. Mökissä on $20\,{}^\circ\text{C}$ ja ulkona $-10\,{}^\circ\text{C}$. | Hirsimökin seinä on tehty männystä. Seinä on yksi hirsikerros. Seinän pinta-ala on $10\,\text{m}^2$ ja paksuus $d = 0{,}20\,\text{m}$. Seinän U-arvoa arvioidaan kaavalla $U = \dfrac{\lambda}{d}$. Kaava ei ota huomioon seinän pintojen lämmönvastusta. Todellinen U-arvo on siksi hieman pienempi. Siinä $\lambda$ on aineen lämmönjohtavuus. Se kertoo, kuinka hyvin aine johtaa lämpöä. Mökissä on $20\,{}^\circ\text{C}$ ja ulkona $-10\,{}^\circ\text{C}$. |
+
+
+## FY3/fy3-12/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (60 passed, 0 failed) | ok   inquiry (61 passed, 0 failed) |
+| fi | fy3-12: reviewed (science=PASS, pedagogy=PASS, visual=PASS); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy3-12: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
 
 
 ## FY3/fy3-13/exercises
@@ -66,6 +86,16 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi | **Vastaus:** $-17{,}5\,{}^\circ\text{C}$ ja epävarmuus noin $2{,}7\,{}^\circ\text{C}$, eli tulos on $-17{,}5 \pm 2{,}7\,{}^\circ\text{C}$. Rajoittava tieto on paine-ero $94{,}0 - 100{,}4 = -6{,}4\,\text{kPa}$ (kaksi numeroa), joten yksinkertaisimmillaan tulos on $-17 \pm 3\,{}^\circ\text{C}$; desimaali annetaan, jotta tulos vastaa vastauskentän arvoa. | **Vastaus:** $-17{,}5\,{}^\circ\text{C}$ ja epävarmuus noin $2{,}7\,{}^\circ\text{C}$, eli tulos on $-17{,}5 \pm 2{,}7\,{}^\circ\text{C}$. Rajoittava tieto on paine-ero $94{,}0 - 100{,}4 = -6{,}4\,\text{kPa}$ (kaksi numeroa), joten yksinkertaisimmillaan tulos on $-17 \pm 3\,{}^\circ\text{C}$; desimaali annetaan, kun epävarmuuskin ilmoitetaan kymmenesosan tarkkuudella ($2{,}7\,{}^\circ\text{C}$). |
 | en | **Answer:** $-17.5\,{}^\circ\text{C}$ with an uncertainty of about $2.7\,{}^\circ\text{C}$, so the result is $-17.5 \pm 2.7\,{}^\circ\text{C}$. The limiting piece of data is the pressure difference $94.0 - 100.4 = -6.4\,\text{kPa}$ (two figures), so in its simplest form the result is $-17 \pm 3\,{}^\circ\text{C}$; the decimal is given so that the result matches the value in the answer field. | **Answer:** $-17.5\,{}^\circ\text{C}$ with an uncertainty of about $2.7\,{}^\circ\text{C}$, so the result is $-17.5 \pm 2.7\,{}^\circ\text{C}$. The limiting piece of data is the pressure difference $94.0 - 100.4 = -6.4\,\text{kPa}$ (two figures), so in its simplest form the result is $-17 \pm 3\,{}^\circ\text{C}$; the decimal is given when the uncertainty is also stated to a tenth of a degree ($2.7\,{}^\circ\text{C}$). |
 | fi-easy | **Vastaus:** $-17{,}5\,{}^\circ\text{C}$, ja epävarmuus on noin $2{,}7\,{}^\circ\text{C}$. Tulos on siis $-17{,}5 \pm 2{,}7\,{}^\circ\text{C}$. Rajoittava tieto on paine-ero $94{,}0 - 100{,}4 = -6{,}4\,\text{kPa}$ (kaksi numeroa). Yksinkertaisimmillaan tulos on siis $-17 \pm 3\,{}^\circ\text{C}$. Desimaali annetaan, jotta tulos vastaa vastauskentän arvoa. | **Vastaus:** $-17{,}5\,{}^\circ\text{C}$, ja epävarmuus on noin $2{,}7\,{}^\circ\text{C}$. Tulos on siis $-17{,}5 \pm 2{,}7\,{}^\circ\text{C}$. Rajoittava tieto on paine-ero $94{,}0 - 100{,}4 = -6{,}4\,\text{kPa}$ (kaksi numeroa). Yksinkertaisimmillaan tulos on siis $-17 \pm 3\,{}^\circ\text{C}$. Desimaali annetaan, kun epävarmuuskin ilmoitetaan kymmenesosan tarkkuudella ($2{,}7\,{}^\circ\text{C}$). |
+
+
+## FY3/fy3-13/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (56 passed, 0 failed) | ok   inquiry (57 passed, 0 failed) |
+| fi | fy3-13: reviewed (science=PASS, pedagogy=PASS, visual=PASS); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy3-13: reviewed (science=PASS, pedagogy=PASS, visual=PASS); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
 
 
 ## FY3/fy3-14/exercises
@@ -103,6 +133,15 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi-easy | Vastauksessa on kaksi merkitsevää numeroa, koska mitattu $T = 8{,}1\,{}^\circ\text{C}$ ja massat ovat kahdella tai kolmella numerolla. Taulukko on sopusoinnussa: kun $20\,{}^\circ\text{C} < 29\,{}^\circ\text{C}$, jäätä jää. Kun $30\,{}^\circ\text{C} > 29\,{}^\circ\text{C}$, kaikki jää sulaa pienellä ylijäämällä ($T = 0{,}6\,{}^\circ\text{C}$). | Vastauksessa on kaksi merkitsevää numeroa, koska veden alkulämpötila $40\,{}^\circ\text{C}$ on annettu asteen tarkkuudella. Taulukko on sopusoinnussa: kun $20\,{}^\circ\text{C} < 29\,{}^\circ\text{C}$, jäätä jää. Kun $30\,{}^\circ\text{C} > 29\,{}^\circ\text{C}$, kaikki jää sulaa pienellä ylijäämällä ($T = 0{,}6\,{}^\circ\text{C}$). |
 
 
+## FY3/fy3-14/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (130 passed, 0 failed) | ok   inquiry (133 passed, 0 failed) |
+
+
 ## FY3/fy3-15/exercises
 
 ### exercises.json level3[fy3-15-L3-03].text
@@ -128,6 +167,16 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi | **Vastaus:** $\eta_2 \approx 42{,}9\,\%$, kolme merkitsevää numeroa: pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla, joten lukemat $350\,\text{MW}$ ja $150\,\text{MW}$ ovat täysiä megawatteja, kolmen numeron arvoja. | **Vastaus:** $\eta_2 \approx 43\,\%$, kaksi merkitsevää numeroa, koska tehot luetaan kuvaajasta, jonka ruudukon väli on $50\,\text{MW}$. |
 | en | **Answer:** $\eta_2 \approx 42.9\,\%$, three significant figures: the ends of the bars $P_1$ and $P_2$ lie exactly on gridlines, so the readings $350\,\text{MW}$ and $150\,\text{MW}$ are whole megawatts with three figures. | **Answer:** $\eta_2 \approx 43\,\%$, two significant figures, because the powers are read from a graph with a grid spacing of $50\,\text{MW}$. |
 | fi-easy | **Vastaus:** $\eta_2 \approx 42{,}9\,\%$. Vastaus annetaan kolmella merkitsevällä numerolla. Pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla, joten lukemat $350\,\text{MW}$ ja $150\,\text{MW}$ ovat täysiä megawatteja eli kolmen numeron arvoja. | **Vastaus:** $\eta_2 \approx 43\,\%$. Vastaus annetaan kahdella merkitsevällä numerolla, koska tehot luetaan kuvaajasta. Kuvaajan ruudukon väli on $50\,\text{MW}$. |
+
+
+## FY3/fy3-15/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (55 passed, 0 failed) | ok   inquiry (56 passed, 0 failed) |
+| fi | fy3-15: reviewed (science=PASS, pedagogy=PASS, visual=PASS); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy3-15: reviewed (science=PASS, pedagogy=PASS, visual=PASS); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
 
 
 ## FY3/fy3-3/exercises
@@ -171,6 +220,26 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi | **Kysytty:** otsamittarin keskiarvon ero viitemenetelmään, $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$, kelvineinä (kohta b) | **Kysytty:** kuinka paljon pienempi otsamittarin keskiarvo on kuin viitemenetelmän keskiarvo, $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$, kelvineinä (kohta b) |
 | en | **Find:** the difference between the mean of the forehead thermometer and the reference method, $\Delta\theta = \theta_\text{mouth,avg} - \theta_\text{forehead,avg}$, in kelvins (part b) | **Find:** how much lower the mean of the forehead thermometer is than the mean of the reference method, $\Delta\theta = \theta_\text{mouth,avg} - \theta_\text{forehead,avg}$, in kelvins (part b) |
 | fi-easy | **Kysytty:** otsamittarin keskiarvon ero viitemenetelmään, $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$, kelvineinä (kohta b) | **Kysytty:** kuinka paljon pienempi otsamittarin keskiarvo on kuin viitemenetelmän keskiarvo, $\Delta\theta = \theta_\text{suu,ka} - \theta_\text{otsa,ka}$, kelvineinä (kohta b) |
+
+
+## FY3/fy3-3/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (128 passed, 0 failed) | ok   inquiry (131 passed, 0 failed) |
+
+
+## FY3/fy3-4
+
+### inquiry.json activities[exp-1].question.solution
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | **Vastaus:** $9{,}8\,\text{kPa/m}$ (lukemistasi), kaksi merkitsevää numeroa, koska syvyysero $5{,}0\,\text{m}$ tunnetaan kahden numeron tarkkuudella, vaikka paine-ero $49{,}0\,\text{kPa}$ on kolmen. Mallin arvo on $\rho g = 9{,}81\,\text{kPa/m}$. | **Vastaus:** Paine kasvaa $9{,}8\,\text{kPa}$ jokaista metriä kohti (lukemistasi). Vastauksessa on kaksi merkitsevää numeroa, koska syvyysero $5{,}0\,\text{m}$ tunnetaan kahden numeron tarkkuudella, vaikka paine-ero $49{,}0\,\text{kPa}$ on kolmen. Mallin arvo on $\rho g = 9{,}81\,\text{kPa/m}$. |
+| en | **Answer:** $9.8\,\text{kPa/m}$ (from your readings), two significant figures, because the depth difference $5.0\,\text{m}$ is known to two figures, although the pressure difference $49.0\,\text{kPa}$ has three. The value of the model is $\rho g = 9.81\,\text{kPa/m}$. | **Answer:** The pressure grows $9.8\,\text{kPa}$ for each metre (from your readings). There are two significant figures, because the depth difference $5.0\,\text{m}$ is known to two figures, although the pressure difference $49.0\,\text{kPa}$ has three. The value of the model is $\rho g = 9.81\,\text{kPa/m}$. |
+| fi-easy | **Vastaus:** $9{,}8\,\text{kPa/m}$ (lukemistasi). Vastauksessa on kaksi merkitsevää numeroa, koska syvyysero $5{,}0\,\text{m}$ tunnetaan kahden numeron tarkkuudella. Paine-ero $49{,}0\,\text{kPa}$ on kolmen numeron tarkkuudella. Mallin arvo on $\rho g = 9{,}81\,\text{kPa/m}$. | **Vastaus:** Paine kasvaa $9{,}8\,\text{kPa}$ jokaista metriä kohti (lukemistasi). Vastauksessa on kaksi merkitsevää numeroa, koska syvyysero $5{,}0\,\text{m}$ tunnetaan kahden numeron tarkkuudella. Paine-ero $49{,}0\,\text{kPa}$ on kolmen numeron tarkkuudella. Mallin arvo on $\rho g = 9{,}81\,\text{kPa/m}$. |
 
 
 ## FY3/fy3-6/exercises
@@ -257,6 +326,16 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi-easy | **Sijoitus:** Osoittaja on $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\text{J}$ ja nimittäjä $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, joten $T = \dfrac{49\,600\,\text{J}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22{,}84\,{}^\circ\text{C}$ | **Sijoitus:** Osoittaja on $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}$ ja nimittäjä $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, joten $T = \dfrac{49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22{,}84\,{}^\circ\text{C}$ |
 
 
+## FY3/fy3-6/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (127 passed, 0 failed) | ok   inquiry (130 passed, 0 failed) |
+| fi | fy3-6: draft (science=stale, pedagogy=stale, visual=stale, legacy=stale); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy3-6: draft (science=stale, pedagogy=stale, visual=stale, legacy=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
+
+
 ## FY3/fy3-8/exercises
 
 ### exercises.json level2[fy3-8-L2-05].text
@@ -297,6 +376,16 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi-easy | **Vastaus:** $53\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten tiedossa $2{,}0\,\text{mm}$. Arvot luetaan ruudukon risteyksistä. Siksi hyväksytään $51{,}7\ldots54{,}9\,{}^\circ\text{C}$. | **Vastaus:** $53\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten tiedossa $2{,}0\,\text{mm}$. Lämpötilan voi lukea myös suoraan kuvaajasta korkeudelta $2{,}0\,\text{mm}$. Lukemistarkkuuden vuoksi hyväksytään $51{,}7\ldots54{,}9\,{}^\circ\text{C}$. |
 
 
+## FY3/fy3-8/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (130 passed, 0 failed) | ok   inquiry (134 passed, 0 failed) |
+| fi | fy3-8: draft (science=stale, pedagogy=stale, visual=stale, legacy=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) | fy3-8: reviewed (science=PASS, pedagogy=PASS, visual=PASS, legacy=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
+
+
 ## FY3/fy3-9/exercises
 
 ### solutions.md fy3-9-L3-02
@@ -306,6 +395,16 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi | **Järkevyys:** Kokonaispaine pienenee noin $14\,\%$ ($253/293 \approx 0{,}86$): $351\,\text{kPa} \cdot 0{,}86 \approx 303\,\text{kPa}$. Jos lukema sijoitettaisiin suoraan kaavaan, tulos olisi $250\,\text{kPa} \cdot 0{,}86 \approx 216\,\text{kPa}$, mikä on väärin, koska ylipaine ei ole verrannollinen lämpötilaan. Lukema laskee $250\,\text{kPa}$:sta $202\,\text{kPa}$:iin eli lähes viidenneksen, joten renkaat kannattaa tarkistaa pakkasella. | **Järkevyys:** Kokonaispaine pienenee noin $14\,\%$ ($253/293 \approx 0{,}864$): $351\,\text{kPa} \cdot 0{,}864 \approx 303\,\text{kPa}$. Jos lukema sijoitettaisiin suoraan kaavaan, tulos olisi $250\,\text{kPa} \cdot 0{,}864 \approx 216\,\text{kPa}$, mikä on väärin, koska ylipaine ei ole verrannollinen lämpötilaan. Lukema laskee $250\,\text{kPa}$:sta $202\,\text{kPa}$:iin eli lähes viidenneksen, joten renkaat kannattaa tarkistaa pakkasella. |
 | en | **Reasonableness:** The total pressure decreases by about $14\,\%$ ($253/293 \approx 0.86$): $351\,\text{kPa} \cdot 0.86 \approx 303\,\text{kPa}$. If the reading were substituted directly into the formula, the result would be $250\,\text{kPa} \cdot 0.86 \approx 216\,\text{kPa}$, which is wrong, because the gauge pressure is not proportional to the temperature. | **Reasonableness:** The total pressure decreases by about $14\,\%$ ($253/293 \approx 0.864$): $351\,\text{kPa} \cdot 0.864 \approx 303\,\text{kPa}$. If the reading were substituted directly into the formula, the result would be $250\,\text{kPa} \cdot 0.864 \approx 216\,\text{kPa}$, which is wrong, because the gauge pressure is not proportional to the temperature. |
 | fi-easy | **Järkevyys:** Kokonaispaine pienenee noin $14\,\%$ ($253/293 \approx 0{,}86$): $351\,\text{kPa} \cdot 0{,}86 \approx 303\,\text{kPa}$. Jos lukema sijoitettaisiin suoraan kaavaan, tulos olisi $250\,\text{kPa} \cdot 0{,}86 \approx 216\,\text{kPa}$. Se on väärin, koska ylipaine ei ole verrannollinen lämpötilaan. Lukema laskee $250\,\text{kPa}$:sta $202\,\text{kPa}$:iin eli lähes viidenneksen. Renkaat kannattaa siis tarkistaa pakkasella. | **Järkevyys:** Kokonaispaine pienenee noin $14\,\%$ ($253/293 \approx 0{,}864$): $351\,\text{kPa} \cdot 0{,}864 \approx 303\,\text{kPa}$. Jos lukema sijoitettaisiin suoraan kaavaan, tulos olisi $250\,\text{kPa} \cdot 0{,}864 \approx 216\,\text{kPa}$. Se on väärin, koska ylipaine ei ole verrannollinen lämpötilaan. Lukema laskee $250\,\text{kPa}$:sta $202\,\text{kPa}$:iin eli lähes viidenneksen. Renkaat kannattaa siis tarkistaa pakkasella. |
+
+
+## FY3/fy3-9/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | ok   inquiry (131 passed, 0 failed) | ok   inquiry (134 passed, 0 failed) |
+| fi | fy3-9: draft (science=stale, pedagogy=stale, visual=stale); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy3-9: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
 
 
 ## FY4/fy4-12/exercises
@@ -903,6 +1002,15 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | en | **Substitution:** a) $F_\text{v} = 1.40 \cdot 10^{-5}\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 1.373 \cdot 10^{-4}\,\text{N}$. b) $v = \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1500\,\text{m}} = \sqrt{29430\,\text{m}^2/\text{s}^2} = 171.55\,\text{m/s}$ | **Substitution:** a) $F_\text{d} = 1.40 \cdot 10^{-5}\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 1.373 \cdot 10^{-4}\,\text{N}$. b) $v = \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1500\,\text{m}} = \sqrt{29430\,\text{m}^2/\text{s}^2} = 171.55\,\text{m/s}$ |
 
 
+## FY4/fy4-14/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | fy4-14: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=PASS, pedagogy=PASS, visual=stale) | fy4-14: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
+
+
 ## FY4/fy4-15/exercises
 
 ### exercises.json level1[fy4-15-L1-09].tolerance
@@ -912,6 +1020,26 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi | 0.04 | 0.02 |
 | en | 0.04 | 0.02 |
 | fi-easy | 0.04 | 0.02 |
+
+
+## FY4/fy4-15/exercises/review
+
+### carry.tsv
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | — | 2026-12-26	visual	43ffc051eb73e302	e673a621d3e41315	9eb4136cb146	answers |
+| en | — | 2026-12-26	visual	12dddaca4b53577b	8b660a13a4c76163	9eb4136cb146	answers |
+| fi-easy | — | 2026-12-26	visual	7405e90213c7bc77	8f2968f504481f5c	9eb4136cb146	answers |
+
+
+## FY4/fy4-15/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | fy4-15: draft (science=stale, pedagogy=stale, visual=stale); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy4-15: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
 
 
 ## FY4/fy4-16
@@ -1353,6 +1481,15 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | en | **Formula:** $F_\text{buoyancy} - G = ma$, $\rho_\text{water} V g - \rho_\text{ball} V g = \rho_\text{ball} V a$ and $a = g\left(\dfrac{\rho_\text{water}}{\rho_\text{ball}} - 1\right)$ | **Formula:** $F_\text{b} - G = ma$, $\rho_\text{water} V g - \rho_\text{ball} V g = \rho_\text{ball} V a$ and $a = g\left(\dfrac{\rho_\text{water}}{\rho_\text{ball}} - 1\right)$ |
 
 
+## FY4/fy4-17/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | fy4-17: draft (science=stale, pedagogy=stale, visual=stale); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy4-17: reviewed (science=PASS, pedagogy=PASS, visual=PASS); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
+
+
 ## FY4/fy4-3
 
 ### inquiry.json activities[siirto].solution
@@ -1397,6 +1534,15 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi-easy | F_v 270 ylös | F_v 270 ylös työntö @ala |
 
 
+## FY4/fy4-3/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | fy4-3: draft (science=stale, pedagogy=stale, visual=stale); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy4-3: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
+
+
 ## FY4/fy4-5
 
 ### figures.json F_v
@@ -1410,6 +1556,15 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | kieli | NYT | UUSI |
 |---|---|---|
 | en | — | d |
+
+
+## FY4/fy4-5/exercises/review
+
+### carry.tsv
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| en | — | 2026-12-26	science	13e35375a1b0dd0a	bff3fe6a3f1094c5	-	translation-of-passed<br>2026-12-26	pedagogy	a8a7ac9fa95959a9	bff3fe6a3f1094c5	0dd05dc7eac3	figure-words-added,teacher-figure<br>2026-12-26	visual	a8a7ac9fa95959a9	bff3fe6a3f1094c5	0dd05dc7eac3	figure-words-added,teacher-figure |
 
 
 ## FY4/fy4-8/exercises
@@ -1437,6 +1592,15 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | fi | **Mallivastaus:** Oppilas on kertonut kitkavoiman lankun päiden korkeuserolla, vaikka kitkan työhön tarvitaan laatikon kulkema matka pitkin lankkua. Kitkavoima toimii koko lankun pituudella, joten oikea työ on $W = -8{,}0\,\text{N} \cdot 5{,}0\,\text{m} = -40\,\text{J}$. Etumerkki $-$ oli oikein, koska kitka vastustaa liikettä; vain matka oli väärä. Oppilaan tulos $-12\,\text{J}$ on liian pieni. | **Mallivastaus:** Oppilas on kertonut kitkavoiman lankun päiden korkeuserolla, vaikka kitkan työhön tarvitaan laatikon kulkema matka pitkin lankkua. Kitkavoima toimii koko lankun pituudella, joten oikea työ on $W = -8{,}0\,\text{N} \cdot 5{,}0\,\text{m} = -40\,\text{J}$. Etumerkki $-$ oli oikein, koska kitka vastustaa liikettä; vain matka oli väärä. Oppilaan tulos $-12\,\text{J}$ on itseisarvoltaan liian pieni. |
 | en | The frictional force acts along the whole length of the plank, so the correct work is $W = -8.0\,\text{N} \cdot 5.0\,\text{m} = -40\,\text{J}$. The sign $-$ was correct, because friction opposes the motion; only the distance was wrong. The student's result $-12\,\text{J}$ is too small. | The frictional force acts along the whole length of the plank, so the correct work is $W = -8.0\,\text{N} \cdot 5.0\,\text{m} = -40\,\text{J}$. The sign $-$ was correct, because friction opposes the motion; only the distance was wrong. The student's result $-12\,\text{J}$ is too small in absolute value. |
 | fi-easy | **Mallivastaus:** Oppilas on kertonut kitkavoiman lankun päiden korkeuserolla. Kitkan työhön tarvitaan kuitenkin matka, jonka laatikko kulkee pitkin lankkua. Kitkavoima toimii koko lankun pituudella, joten oikea työ on $W = -8{,}0\,\text{N} \cdot 5{,}0\,\text{m} = -40\,\text{J}$. Etumerkki $-$ oli oikein, koska kitka vastustaa liikettä. Vain matka oli väärä. Oppilaan tulos $-12\,\text{J}$ on liian pieni. | **Mallivastaus:** Oppilas on kertonut kitkavoiman lankun päiden korkeuserolla. Kitkan työhön tarvitaan kuitenkin matka, jonka laatikko kulkee pitkin lankkua. Kitkavoima toimii koko lankun pituudella, joten oikea työ on $W = -8{,}0\,\text{N} \cdot 5{,}0\,\text{m} = -40\,\text{J}$. Etumerkki $-$ oli oikein, koska kitka vastustaa liikettä. Vain matka oli väärä. Oppilaan tulos $-12\,\text{J}$ on itseisarvoltaan liian pieni. |
+
+
+## FY4/fy4-8/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | fy4-8: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=stale, pedagogy=stale, visual=PASS) | fy4-8: draft (science=stale, pedagogy=stale, visual=stale); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
 
 
 ## FY4/fy4-9/exercises
@@ -1475,6 +1639,15 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 | en | **Conversions:** The falling time is $0.500\,\text{s}$, the contact time $\Delta t = 0.512\,\text{s} - 0.500\,\text{s} = 0.012\,\text{s}$ and the rising time $0.912\,\text{s} - 0.512\,\text{s} = 0.400\,\text{s}$.<br>**Substitution:** a) $v_1 = -9.81\,\text{m/s}^2 \cdot 0.500\,\text{s} = -4.905\,\text{m/s}$ and $v_2 = 9.81\,\text{m/s}^2 \cdot 0.400\,\text{s} = 3.924\,\text{m/s}$. b) The change in momentum is $$\begin{aligned} &m(v_2 - v_1) \\ &= 0.60\,\text{kg} \\ &\cdot (3.924 + 4.905)\,\text{m/s} \\ &= 5.297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, and the weight is $mg = 0.60\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 5.886\,\text{N}$. So $N_\text{avg} = 5.886\,\text{N} + \dfrac{5.297\,\text{N}\cdot\text{s}}{0.012\,\text{s}} = 5.886\,\text{N} + 441.5\,\text{N} = 447.3\,\text{N}$. c) For the ball that stays on the floor $v_2 = 0$, so $$\begin{aligned} &N_\text{avg} = 5.886\,\text{N} \\ &+ \dfrac{0.60\,\text{kg} \cdot 4.905\,\text{m/s}}{0.012\,\text{s}} \\ &= 5.886\,\text{N} + 245.3\,\text{N} \\ &= 251.1\,\text{N} \end{aligned}$$.<br>**Answer:** b) $4.5 \cdot 10^2\,\text{N}$, two significant figures like the mass $0.60\,\text{kg}$ and the contact time $0.012\,\text{s}$. The velocities in part a are $-4.9\,\text{m/s}$ and $+3.9\,\text{m/s}$, and for the ball of part c, which stays on the floor, the force is $2.5 \cdot 10^2\,\text{N}$.<br>**Reasonableness:** The weight $5.9\,\text{N}$ is only about $1.3\,\%$ of the force of the floor. The ball fell about $1.2\,\text{m}$ and rose about $0.78\,\text{m}$, which fits a basketball. | **Conversions:** The falling time is $0.500\,\text{s}$, the contact time $\Delta t = 0.520\,\text{s} - 0.500\,\text{s} = 0.020\,\text{s}$ and the rising time $0.920\,\text{s} - 0.520\,\text{s} = 0.400\,\text{s}$.<br>**Substitution:** a) $v_1 = -9.81\,\text{m/s}^2 \cdot 0.500\,\text{s} = -4.905\,\text{m/s}$ and $v_2 = 9.81\,\text{m/s}^2 \cdot 0.400\,\text{s} = 3.924\,\text{m/s}$. b) The change in momentum is $$\begin{aligned} &m(v_2 - v_1) \\ &= 0.60\,\text{kg} \\ &\cdot (3.924 + 4.905)\,\text{m/s} \\ &= 5.297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, and the weight is $mg = 0.60\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 5.886\,\text{N}$. So $N_\text{avg} = 5.886\,\text{N} + \dfrac{5.297\,\text{N}\cdot\text{s}}{0.020\,\text{s}} = 5.886\,\text{N} + 264.9\,\text{N} = 270.8\,\text{N}$. c) For the ball that stays on the floor $v_2 = 0$, so $$\begin{aligned} &N_\text{avg} = 5.886\,\text{N} \\ &+ \dfrac{0.60\,\text{kg} \cdot 4.905\,\text{m/s}}{0.020\,\text{s}} \\ &= 5.886\,\text{N} + 147.2\,\text{N} \\ &= 153.0\,\text{N} \end{aligned}$$.<br>**Answer:** b) $2.7 \cdot 10^2\,\text{N}$, two significant figures like the mass $0.60\,\text{kg}$ and the contact time $0.020\,\text{s}$. The velocities in part a are $-4.9\,\text{m/s}$ and $+3.9\,\text{m/s}$, and for the ball of part c, which stays on the floor, the force is $1.5 \cdot 10^2\,\text{N}$.<br>**Reasonableness:** The weight $5.9\,\text{N}$ is only about $2.2\,\%$ of the force of the floor. The ball fell about $1.2\,\text{m}$ and rose about $0.78\,\text{m}$, which fits a basketball. |
 | fi-easy | **Annettu:** pallon massa $m = 0{,}60\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$. Ajat taulukosta (esimerkkiaineisto): irrotus $0{,}000\,\text{s}$, osuma lattiaan $0{,}500\,\text{s}$, lähtö lattiasta $0{,}512\,\text{s}$, ylin kohta $0{,}912\,\text{s}$. Ilmanvastus jätetään huomiotta | **Annettu:** pallon massa $m = 0{,}60\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$. Ajat taulukosta (esimerkkiaineisto): irrotus $0{,}000\,\text{s}$, osuma lattiaan $0{,}500\,\text{s}$, lähtö lattiasta $0{,}520\,\text{s}$, ylin kohta $0{,}920\,\text{s}$. Ilmanvastus jätetään huomiotta |
 | fi-easy | **Muunnokset:** Putoamisaika on $0{,}500\,\text{s}$, kosketusaika $\Delta t = 0{,}512\,\text{s} - 0{,}500\,\text{s} = 0{,}012\,\text{s}$ ja nousuaika $0{,}912\,\text{s} - 0{,}512\,\text{s} = 0{,}400\,\text{s}$.<br>**Sijoitus:** a) $v_1 = -9{,}81\,\text{m/s}^2 \cdot 0{,}500\,\text{s} = -4{,}905\,\text{m/s}$ ja $v_2 = 9{,}81\,\text{m/s}^2 \cdot 0{,}400\,\text{s} = 3{,}924\,\text{m/s}$. b) Liikemäärän muutos on $$\begin{aligned} &m(v_2 - v_1) \\ &= 0{,}60\,\text{kg} \\ &\cdot (3{,}924 + 4{,}905)\,\text{m/s} \\ &= 5{,}297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, ja paino on $mg = 0{,}60\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 5{,}886\,\text{N}$. Siis $N_\text{ka} = 5{,}886\,\text{N} + \dfrac{5{,}297\,\text{N}\cdot\text{s}}{0{,}012\,\text{s}} = 5{,}886\,\text{N} + 441{,}5\,\text{N} = 447{,}3\,\text{N}$. c) Lattialle jäävälle pallolle $v_2 = 0$, joten $$\begin{aligned} &N_\text{ka} = 5{,}886\,\text{N} \\ &+ \dfrac{0{,}60\,\text{kg} \cdot 4{,}905\,\text{m/s}}{0{,}012\,\text{s}} \\ &= 5{,}886\,\text{N} + 245{,}3\,\text{N} \\ &= 251{,}1\,\text{N} \end{aligned}$$.<br>**Vastaus:** b) $4{,}5 \cdot 10^2\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $0{,}60\,\text{kg}$ ja kosketusajassa $0{,}012\,\text{s}$. Nopeudet ovat a-kohdassa $-4{,}9\,\text{m/s}$ ja $+3{,}9\,\text{m/s}$. C-kohdan lattialle jäävälle pallolle voima on $2{,}5 \cdot 10^2\,\text{N}$.<br>**Järkevyys:** Paino $5{,}9\,\text{N}$ on vain noin $1{,}3\,\%$ lattian voimasta. Pallo putosi noin $1{,}2\,\text{m}$ ja nousi noin $0{,}78\,\text{m}$, mikä sopii koripallolle. Selitys c): lattialle jäävän pallon liikemäärän muutos on $2{,}9\,\text{kg}\cdot\text{m/s}$. Kimpoavan pallon liikemäärä muuttuu lisäksi ylöspäin arvoon $+2{,}4\,\text{kg}\cdot\text{m/s}$. Sen muutos $5{,}3\,\text{kg}\cdot\text{m/s}$ on siis suurempi, ja samassa ajassa tarvitaan suurempi voima. | **Muunnokset:** Putoamisaika on $0{,}500\,\text{s}$, kosketusaika $\Delta t = 0{,}520\,\text{s} - 0{,}500\,\text{s} = 0{,}020\,\text{s}$ ja nousuaika $0{,}920\,\text{s} - 0{,}520\,\text{s} = 0{,}400\,\text{s}$.<br>**Sijoitus:** a) $v_1 = -9{,}81\,\text{m/s}^2 \cdot 0{,}500\,\text{s} = -4{,}905\,\text{m/s}$ ja $v_2 = 9{,}81\,\text{m/s}^2 \cdot 0{,}400\,\text{s} = 3{,}924\,\text{m/s}$. b) Liikemäärän muutos on $$\begin{aligned} &m(v_2 - v_1) \\ &= 0{,}60\,\text{kg} \\ &\cdot (3{,}924 + 4{,}905)\,\text{m/s} \\ &= 5{,}297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, ja paino on $mg = 0{,}60\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 5{,}886\,\text{N}$. Siis $N_\text{ka} = 5{,}886\,\text{N} + \dfrac{5{,}297\,\text{N}\cdot\text{s}}{0{,}020\,\text{s}} = 5{,}886\,\text{N} + 264{,}9\,\text{N} = 270{,}8\,\text{N}$. c) Lattialle jäävälle pallolle $v_2 = 0$, joten $$\begin{aligned} &N_\text{ka} = 5{,}886\,\text{N} \\ &+ \dfrac{0{,}60\,\text{kg} \cdot 4{,}905\,\text{m/s}}{0{,}020\,\text{s}} \\ &= 5{,}886\,\text{N} + 147{,}2\,\text{N} \\ &= 153{,}0\,\text{N} \end{aligned}$$.<br>**Vastaus:** b) $2{,}7 \cdot 10^2\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $0{,}60\,\text{kg}$ ja kosketusajassa $0{,}020\,\text{s}$. Nopeudet ovat a-kohdassa $-4{,}9\,\text{m/s}$ ja $+3{,}9\,\text{m/s}$. C-kohdan lattialle jäävälle pallolle voima on $1{,}5 \cdot 10^2\,\text{N}$.<br>**Järkevyys:** Paino $5{,}9\,\text{N}$ on vain noin $2{,}2\,\%$ lattian voimasta. Pallo putosi noin $1{,}2\,\text{m}$ ja nousi noin $0{,}78\,\text{m}$, mikä sopii koripallolle. Selitys c): lattialle jäävän pallon liikemäärän muutos on $2{,}9\,\text{kg}\cdot\text{m/s}$. Kimpoavan pallon liikemäärä muuttuu lisäksi ylöspäin arvoon $+2{,}4\,\text{kg}\cdot\text{m/s}$. Sen muutos $5{,}3\,\text{kg}\cdot\text{m/s}$ on siis suurempi, ja samassa ajassa tarvitaan suurempi voima. |
+
+
+## FY4/fy4-9/review
+
+### checks.txt
+
+| kieli | NYT | UUSI |
+|---|---|---|
+| fi | fy4-9: draft (science=stale, pedagogy=stale, visual=stale); exercises: reviewed (science=PASS, pedagogy=PASS, visual=PASS) | fy4-9: reviewed (science=PASS, pedagogy=PASS, visual=PASS); exercises: draft (science=stale, pedagogy=stale, visual=stale) |
 
 
 ## FY4/koe
