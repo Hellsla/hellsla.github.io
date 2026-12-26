@@ -58,7 +58,7 @@ Katso nämä ensin (sisältöä jää pois enemmän kuin toistoa):
 
 - fy8-13 `suojautuminen`: akselin nimi "d (mm)" osuu melkein asteikkolukuun 18. `radon`: oranssit nuolet ylittävät sanan
   "underpressure".
-- fy8-14 `vaimeneminen`: käyrien nimet ovat käyrien päällä.
+- fy8-14 `vaimeneminen`: käyrien nimet ovat käyrien päällä. fy8-12 `maaritelma`: "visible light" ja "X-ray" ovat lähes kiinni.
 - fy6-15 `vvs` ja `eriste`: hyvin tiiviit diat. fy6-15 `keho`: "kosketusjännite (V)" rivittyy sulkeiden sisällä.
 - fy9-aallot `ennuste`: suomen "puolet lyhyemmän aallonpituuden" on väljä. fy9-kokeellisuus `suunnittele`: "useita massoja ja
   toistot" on kömpelö. Kumpikin on julkaistussa suomen esityksessä.

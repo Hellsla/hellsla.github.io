@@ -259,7 +259,7 @@ Koottu tiedostoista `content/en/…/kalvot_enfi.json`. Julkaistut FI- ja EN-esit
 
 | Dia | Kieli | Lähde | EN+FI |
 |---|---|---|---|
-| kokonais | FI | Kaksi rinnan: $R = \dfrac{R_1 R_2}{R_1 + R_2}$ | Kaksi rinnan |
+| kokonais | FI | Kaksi rinnan: $R = \dfrac{R_1 R_2}{R_1 + R_2}$ | *(pois)* |
 
 ## fy6-7
 
@@ -360,6 +360,12 @@ Koottu tiedostoista `content/en/…/kalvot_enfi.json`. Julkaistut FI- ja EN-esit
 |---|---|---|---|
 | ennuste | EN | **C:** it first rises steeply, is highest for medium-heavy nuclei and falls gently towards the heaviest. | C: it first rises steeply, is highest for medium-heavy nuclei and falls gently towards the heaviest. |
 | ennuste | FI | **C:** kasvaa ensin jyrkästi, on suurin keskiraskailla ytimillä ja pienenee loivasti raskaimpia kohti. | C: kasvaa ensin jyrkästi, on suurin keskiraskailla ytimillä ja pienenee loivasti raskaimpia kohti. |
+
+## fy8-13
+
+| Dia | Kieli | Lähde | EN+FI |
+|---|---|---|---|
+| radon | FI | Asuntojen viitearvo on $300\,\tfrac{\text{Bq}}{\text{m}^3}$. | *(pois)* |
 
 ## fy8-14
 
