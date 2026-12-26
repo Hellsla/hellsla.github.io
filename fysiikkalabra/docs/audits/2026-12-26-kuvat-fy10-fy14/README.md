@@ -12,3 +12,17 @@ Tämä on NYT/UUSI-näyttö; mitään ei ole hyväksytty eikä julkaistu. Teksti
 - `c-taustat.png`: **ehdotus, ei tehty.** Vihreä tausta ei tule kuvista vaan tukilaatikosta (`.inv-tuki`,
   työtavat O/OO). Sääntöehdotus: kuvalla on aina sivun beige tausta, myös tukilaatikossa (yksi CSS-rivi,
   jaettu `templates/site.css`), ja kuviin piirretyt valkoiset pohjat poistetaan.
+
+## Vaihe 2: muut ihmiskuvat (d-ihmiset-2.png)
+
+Vain piirrostyyli muuttuu; kuvan sisältö, sommittelu, fysiikka ja sanat ovat samat. Uudet päät, kaulukset,
+sormiviivat ja kengänpohjat on piirretty vanhan kuvan päälle (`faces.py`, `lessons/FY10/people.py`).
+
+- fy14-fotoni, avauskuva: kahdelle opiskelijalle kasvot, hiukset ja sormet.
+- fy14-fr-bonjour, avauskuva: kahdelle tervehtijälle kasvot, hiukset, kaulukset, sormet ja kengänpohjat.
+- fy14-fr-cafe, avauskuva: asiakkaille ja tarjoilijalle kasvot, hiukset, sormet ja kengänpohjat.
+- fy14-fr-cadarache, avauskuva: kahdelle tulijalle kasvot, hiukset, kaulukset, sormet ja kengänpohjat.
+- fy14-fr-nombres, avauskuva: myyjälle ja ostajalle kasvot, hiukset, sormet ja ostajalle kengänpohjat.
+- fy10-muotokerroin, avauskuva: opiskelijalle silmä, kulmakarva, suu ja poski.
+
+Opettaja ei ole vielä hyväksynyt kuvia.
