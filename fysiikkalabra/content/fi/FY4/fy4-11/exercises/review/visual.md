@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 53b6ef06adfdc82f
+VERDICT: PASS
+CONTENT-HASH: 29bdf196e5d1f942
 
 ## Blocking
-- [Major] solutions.md fy4-11-L3-04 Järkevyys (card 16-23, 390 px) — the changed calculation √((22,22 m/s)² − 2·5,1 m/s²·(55 − 26,7) m) = 14,31 m/s is cut off after "(55 −"; the rest of the radicand is unreadable on a phone. The formula is listed in docs/clipped-formulas/FY4.tsv only until its text changes, and this line changed. — The student cannot read what is substituted. — Break the radicand: compute (55 − 26,7) m = 28,3 m and 2·5,1·28,3 first (or give v² as a chain), then take the root; remove the fi row from the known list (en and fi-easy likewise).
-- [Major] solutions.md fy4-11-L1-09 Vastaus (card 16-9) — the boxed answer is "s ≈ 31 m", and the text below starts with the fragment "Eli noin 30 m, koska … noin yhteen merkitsevään numeroon". — The student sees two answers, and the highlighted one has the precision the text rejects. — Put one answer first, e.g. "$s \approx 30\,\text{m}$, koska kitkakerroin $0{,}8$ rajaa tarkkuuden noin yhteen merkitsevään numeroon (laskennan tulos $31{,}5\,\text{m}$).", and align the short answer (answer/tolerance to be checked by science).
-
-## Polish
 (none)
 
+## Polish
+- [Minor] solutions.md fy4-11-L3-04 Järkevyys — "nopeuden neliö olisi (22,22 m/s)² = 494 m²/s² vähennettynä tulolla 2as = …, siis 205 m²/s²" is hard to parse as a sentence, and s is not named there — write "nopeuden neliö olisi $v^2 = v_0^2 - 2as = 494\,\text{m}^2/\text{s}^2 - 289\,\text{m}^2/\text{s}^2 = 205\,\text{m}^2/\text{s}^2$, missä $s = 28{,}3\,\text{m}$".
+
 ## Checked
-- Own 390 px captures from preview/ (built after the edit), solutions opened: L3-04 and L1-09, whole cards, plus a close-up of the clipped formula.
-- Packet capture open-exercises-L3-1280-6 for layout.
+- Own 390 px captures of preview/fy4-11.html (newer than solutions.md), solutions opened: ends of cards L1-09 and L3-04 (Sijoitus, Vastaus, Järkevyys).
+- Packet captures open-exercises-L3-1280-6 and -7 (stamp shows this exercise hash).
+- Both earlier Blocking findings are fixed: L3-04's long root is replaced by wrapping steps, nothing clipped; L1-09 boxes one answer, s ≈ 30 m, with 31,5 m as the calculated value.
+- 14,32 m/s and 52 km/h read consistently in Vastaus and Järkevyys.
 
 ## Scores
-illustrations 5 · typography 3 · Finnish 4 · accessibility 3
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

@@ -15,7 +15,7 @@ new p5((p) => {
   const g = 9.81, H = 0.32, TEND = 8, DT = 0.001, ZETA = 0.7;
   const RED = [201, 42, 42], BLUE = [25, 113, 194], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128];
   const WOOD = [217, 178, 106], GRAINC = [169, 122, 53], ICEC = [165, 216, 255], ALU = [196, 204, 212], STEEL = [108, 117, 125];
-  const HN = { tank: 420, dia: 400 };                                   // panel heights when stacked on a phone (canvas 600 wide)
+  const HN = { tank: 420, dia: 520 };                                   // panel heights when stacked on a phone (canvas 600 wide)
   let laid = false, narrow = false, W = 406, TK = null, D = null, fit = (f) => f;
   let btn, lSyv, selAine, selNeste, selV, selTila, selSyv, selSpeed, readout, labels = [], OY = 0, U = 1;
   let t = 0, y = 0, v = 0, running = false, done = false, settled = false, FvDrag = 0, Nfl = 0, aDown = 0;
@@ -124,7 +124,7 @@ new p5((p) => {
   function setLayout(nw) {
     if (nw === narrow && laid) return;
     laid = true; narrow = nw;
-    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 205, w: 104, h: 46, len: 150, room: 154 }; p.resizeCanvas(600, HN.tank + HN.dia); }
+    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 265, w: 104, h: 46, len: 195, room: 200 }; p.resizeCanvas(600, HN.tank + HN.dia); }
     else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 207, w: 76, h: 44, len: 150, room: 155 }; p.resizeCanvas(600, 400); }
   }
 
