@@ -4,7 +4,7 @@ Haara `claude/juna-110` (luonnos-PR #2150). Mitään ei ole yhdistetty `main`-ha
 
 ## Lyhyesti
 
-Korjauslistan 272 kohtaa (`docs/AUDIT_PROGRESS.md`): **korjattu 149**, **jo kunnossa 92**, **ei aihetta muutokseen 4**, **vaatii päätöksen 27**. Kesken ei ole yhtään. ”Jo kunnossa” ja ”korjattu” eivät tarkoita, että kaikki sisältö olisi luettu: rivin perustelu kertoo kattavuuden.
+Korjauslistan 272 kohtaa (`docs/AUDIT_PROGRESS.md`): **korjattu 150**, **jo kunnossa 92**, **ei aihetta muutokseen 4**, **vaatii päätöksen 26**. Kesken ei ole yhtään. ”Jo kunnossa” ja ”korjattu” eivät tarkoita, että kaikki sisältö olisi luettu: rivin perustelu kertoo kattavuuden.
 
 ## Tehdyt muutokset
 
@@ -17,6 +17,13 @@ Korjauslistan 272 kohtaa (`docs/AUDIT_PROGRESS.md`): **korjattu 149**, **jo kunn
 | Simulaatiot (111) | FY1–FY8:n fysiikka-, käytettävyys- ja pedagogiikkakorjaukset simulaatio kerrallaan | `../2026-12-25-simulaatiot/SIMULAATIOT.md` |
 | Yhdistäminen | 57 vanhentunutta simulaation esikatselukuvaa otettu uudelleen (97 sivua, 0 ongelmaa; kaikki 57 katsottu); vanhentuneet tunnettujen löydösten rivit poistettu; puuttuneet delta-katselmoinnit (FY2-, FY4- ja FY8-koe, FY8-sovella, kolme rutiinipohjaa; tiede, pedagogiikka ja ulkoasu: PASS) ja `carry-item` sivuille fy9-energia ja fy9-sailymislait | haaran commitit |
 
+## Mitä ei tehty kokonaan
+
+- **QA-03 (tehtävien riippumaton ratkaiseminen):** kokeet, Sovellat ja muutetut kohdat ratkaistiin; FY1:n lukujen tehtävät lähes kaikki, muiden kurssien lukutehtävät vain osin (laajimmin FY7).
+- **QA-04 (kuvien silmämääräinen tarkistus):** kuvat katsottiin vain osin; järjestelmällistä kuvakierrosta ei tehty.
+- **QA-05 (vastauskentät):** avaimet ja toleranssit tarkistettiin ohjelmallisesti, mutta kenttiä ei kokeiltu käsin selaimessa.
+- **KOE-05 (kokeiden kuvat ja aineistot):** FY2, FY3, FY5 ja FY8 katsottiin kuvina (FY5 ja FY8 ilman KaTeXia tai selainta), FY6 osin, FY7 vain lähteestä; FY4:n kokeen kuvia ei katsottu.
+
 ## Perustellusti hylätyt ja ennalleen jätetyt
 
 - Neljä kohtaa ”ei aihetta muutokseen” (FY5-09, FY5-15, FY5-16, FY8-32); perustelut kurssien tiedostoissa. FY8-32: fy8-16:n arvo 1,06 mm vastaa laskua b : 2,725 K.
@@ -27,13 +34,12 @@ Korjauslistan 272 kohtaa (`docs/AUDIT_PROGRESS.md`): **korjattu 149**, **jo kunn
 
 ### Odottaa opettajaa
 
-1. FY5-18:n kuvien merkintä.
-2. FY7:n suomenkieliset lukukierroksen muutokset (`FY7-muutokset.md`).
-3. fy4-14: turvallisuusteksti pää edellä avatusta varjosta.
+1. FY7:n korjauslistan tekstimuutokset, joilla ei ole omaa hyväksyntäriviä (`FY7.md`).
+2. fy4-14: turvallisuusteksti pää edellä avatusta varjosta.
 
 Opettaja hyväksyi 2026-12-26 (B 1093) fy7-16:n, fy4-8:n ja fy4-17:n uudet virkkeet, fy4-13:n ja fy7-6:n kuvat ja fy4-17:n voimanuolet; fy7-16 julkaistaan kaikilla kolmella kielellä.
 
-### Vaatii päätöksen (27 kohtaa)
+### Vaatii päätöksen (26 kohtaa)
 
 | Aihe | Kohdat | Päätettävä |
 |---|---|---|
@@ -41,7 +47,6 @@ Opettaja hyväksyi 2026-12-26 (B 1093) fy7-16:n, fy4-8:n ja fy4-17:n uudet virkk
 | Uusia tehtäviä tai kohtia | PED-08, PED-15, YO-05, KOE-01, LOPS-03, LOPS-06, LOPS-07, LOPS-08, SIM-04, SIM-07 | Ehdotukset ovat kurssien tiedostoissa ja `selain.md`:ssä |
 | Uusia ominaisuuksia | PED-02, PED-03, PED-09, PED-10, SIM-02, KOE-10, UX-14 | Tehtävän tavoitekenttä, työmääräarvio, tavoitekohtainen suositus, mallin oletukset, monivalinnan kertauslinkit, p5:n myöhempi lataus |
 | Mittaus, jota ei voi tehdä tässä | FY6-27, KOE-07, UX-02, UX-06, FY5-10 | Tukesin sivujen lukeminen, kokeen työmäärä opiskelijoilla, puhelimen nimiöiden koko, saavutettavuuden taso; FY5-10: ks. `FY5.md` |
-| Kuvat | FY5-18 | ks. yllä |
 
 ### Muut avoimet havainnot (ei korjattu)
 

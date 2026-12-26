@@ -6,7 +6,7 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 ## Yhteenveto
 
-272 kohtaa: **korjattu 149**, **jo kunnossa 92**, **ei aihetta muutokseen 4**, **vaatii päätöksen 27**. Kesken ei ole yhtään.
+272 kohtaa: **korjattu 150**, **jo kunnossa 92**, **ei aihetta muutokseen 4**, **vaatii päätöksen 26**. Kesken ei ole yhtään.
 
 Tila ”vaatii päätöksen” sisältää myös tarkastukset, joita ei tehty kokonaan (esimerkiksi QA-03…05 ja KOE-05): rivillä sanotaan, mitä jäi tekemättä. ”Jo kunnossa” ja ”korjattu” eivät tarkoita, että kaikki sisältö olisi luettu; kattavuus on rivillä tai kurssin tiedostossa.
 
@@ -32,8 +32,8 @@ Tila ”vaatii päätöksen” sisältää myös tarkastukset, joita ei tehty ko
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
 | FY2-01 | P1 | Energialajit | korjattu | content/*/FY2/fy2-1, fy2-2: lämpö/lämpöenergia-erottelu oli jo teoriassa; poikkeavat sanamuodot korjattu | lint, check_i18n |
-| FY2-02 | P0 | Energian muuntuminen, tiivistelmä | korjattu | fy2-2 (tiivistelmä, teksti, kalvot, mallivastaus), fy2-7, kortit/fy2.json (fi, en): ei enää ”joka vaiheessa” yleisenä väitteenä | lint, check_i18n |
-; myös FY2-kokeen k7 a (B 1030, B 1042)| FY2-03 | P1 | Teho | korjattu | fy2-3 lesson.md, inquiry.json, kalvot.json: energian hinta ei ole koko sähkölasku | lint, check_i18n, check_latex |
+| FY2-02 | P0 | Energian muuntuminen, tiivistelmä | korjattu | fy2-2 (tiivistelmä, teksti, kalvot, mallivastaus), fy2-7, kortit/fy2.json (fi, en): ei enää ”joka vaiheessa” yleisenä väitteenä; myös FY2-kokeen k7 a (B 1030, B 1042) | lint, check_i18n |
+| FY2-03 | P1 | Teho | korjattu | fy2-3 lesson.md, inquiry.json, kalvot.json: energian hinta ei ole koko sähkölasku | lint, check_i18n, check_latex |
 | FY2-04 | P2 | Hyötysuhde | korjattu | fy2-4 lesson.md, exercises/solutions.md, kalvot.json: säteilyteho ja valovirta erotettu lyhyesti | lint, check_i18n, check_latex |
 | FY2-05 | P2 | Polttoaineet ja lämpöarvo | jo kunnossa | fy2-5: teholliset lämpöarvot ja kosteus jo teoriassa ja tehtävässä (luettu) | luettu |
 | FY2-06 | P2 | Energiantuotantotavat | korjattu | fy2-6 lesson.md: kapasiteettikerroin nimetty; käsitteet jo erotettu | lint, check_i18n |
@@ -118,7 +118,7 @@ Tila ”vaatii päätöksen” sisältää myös tarkastukset, joita ei tehty ko
 | FY5-15 | P1 | Aalto kohtaa esteen | ei aihetta muutokseen | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-16 | P1 | Interferenssi | ei aihetta muutokseen | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-17 | P1 | Interferenssi | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
-| FY5-18 | P1 | Seisova aalto | vaatii päätöksen | teksti korjattu; kuvien merkintä odottaa opettajaa. docs/audits/2026-12-25-korjauslista/FY5.md | lint, i18n, answers, latex |
+| FY5-18 | P1 | Seisova aalto | korjattu | teksti korjattu; putkikuvassa merkintä "ilman siirtymä", hyväksytty (B 1047, B 1067). docs/audits/2026-12-25-korjauslista/FY5.md | lint, i18n, answers, latex |
 | FY5-19 | P1 | Seisova aalto | jo kunnossa | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-20 | P1 | Ääni aaltona | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |
 | FY5-21 | P1 | Sointiväri | korjattu | `docs/audits/2026-12-25-korjauslista/FY5.md` | lint, i18n, answers, latex |

@@ -23,7 +23,7 @@ Osat: A luvut fy5-1…4, B fy5-5…9, C fy5-10…13, D fy5-14…17, E esimerkkik
 | FY5-15 | ei aihetta muutokseen | fy5-11: lukion tehtävissä väliaine on aina sellainen, jossa säde on kohtisuorassa rintamaa vastaan. Rajaus olisi lisäteoriaa. | luettu |
 | FY5-16 | ei aihetta muutokseen | fy5-12: yhdessäkään tehtävässä ei sovelleta superpositiota epälineaariseen tilanteeseen. | luettu |
 | FY5-17 | jo kunnossa | fy5-12: täydellisen kumoutumisen ehto (vastakkainen vaihe, yhtä suuret amplitudit) ja samassa vaiheessa olevat lähteet ovat teoriassa ja tiivistelmässä. | luettu |
-| FY5-18 | korjattu (teksti); kuvien merkintä odottaa opettajaa | fy5-13 lesson.md (3 kieltä): yksi lisäys paineesta ja siitä, että kuvat näyttävät siirtymän. Kortit: "siirtymän" solmu ja kupu. | lint, check_i18n |
+| FY5-18 | korjattu (teksti ja kuva; kuvan merkintä "ilman siirtymä" hyväksytty, B 1047 ja B 1067) | fy5-13 lesson.md (3 kieltä): yksi lisäys paineesta ja siitä, että kuvat näyttävät siirtymän. Kortit: "siirtymän" solmu ja kupu. | lint, check_i18n |
 | FY5-19 | jo kunnossa, termi korjattu | Päätykorjaus mainittiin jo, mutta nimellä "pääkorjaus". Korjattu muotoon "päätykorjaus" kaikissa fy5-13:n fi- ja selkoteksteissä. | grep, lint |
 | FY5-25 | jo kunnossa tässä osassa | Kaavaa v = √(gh) ei ole fy5-10…13:ssa. fy5-10:n tsunamivirke pitää paikkansa. Kaava on fy5-17:ssä, joka kuuluu toiselle osalle. | grep |
 | FY5-20 | korjattu | fy5-14 lesson.md (yksi lause kiinteistä aineista, tiivistelmä), kalvot.json (otsikko), ääniaalto-kortti; fi, en, fi-easy | lint, i18n |

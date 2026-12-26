@@ -1,6 +1,6 @@
 # FY7: korjauslista ja ulkoinen arvio (työjono 110.7)
 
-Haara `claude/korjauslista-fy7`, PR #2127 (luonnos). Kaikki muutokset odottavat opettajan hyväksyntää.
+Haara `claude/korjauslista-fy7`, PR #2127 (luonnos). Tila 2026-12-26: simulaatioiden kuvat ja tekstit on hyväksytty (B 1048) ja fy7-16:n tutkimustehtävän uusi virke samoin (B 1093). Muita tämän tiedoston tekstimuutoksia ei ole kirjattu `hyvaksynnat.md`:hen yksittäin; ne julkaistaan, kun opettaja hyväksyy yhdistämisen.
 
 ## Tila kohdittain (FY7-01…25)
 
