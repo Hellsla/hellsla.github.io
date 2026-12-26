@@ -17,3 +17,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-18T13:58Z	fy4-14	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	240017	14	3241	178121	58641	65623	7	34	11		0.2147	transcript	564cadce5088
 2026-12-18T13:58Z	fy4-14	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	331356	18	3458	271394	56486	63473	9	36	13		0.2301	transcript	8f8a51953f6a
 2026-12-18T13:58Z	fy4-14	FY4	orchestrator	orchestrate	claude-fable-5-2		session	1	36086738	228	137871	35544737	403902	477197	117	14316	182		23.8601	transcript	1e1381980751
+2026-12-26T02:36Z	fy4-14	FY4	science-reviewer	review	claude-opus-5-6		full	1	1266761	24	9692	1106135	150910	157863	10	248	19		1.1697	transcript	159ebeed73bb
+2026-12-26T02:36Z	fy4-14	FY4	science-reviewer	review	claude-opus-5-6		full	1	1077672	18	8590	931124	137940	144969	9	253	16		1.0478	transcript	d98731d813d7
+2026-12-26T02:36Z	fy4-14	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	1436229	28	10888	1305096	120217	127161	14	114	25		0.6705	transcript	4802013bd4b2
+2026-12-26T02:36Z	fy4-14	FY4	science-reviewer	review	claude-opus-5-6		full	1	1381845	24	9995	1224426	147400	154499	11	218	23		1.1819	transcript	dd321c0f8355
+2026-12-26T02:36Z	fy4-14	FY4	science-reviewer	review	claude-opus-5-6		batch/2	1	42796	3	756	16492	25545	29154	3	17	8		0.1462	transcript	47f4ebd393f3
+2026-12-26T02:36Z	fy4-14	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	682487	18	8906	567845	105718	112708	9	72	23		0.4670	transcript	dc59b7d37d8d
+2026-12-26T02:36Z	fy4-14	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	1186630	30	10330	1063695	112575	119534	14	151	22		0.5975	transcript	5e22c582a6f9
+2026-12-26T02:36Z	fy4-14	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6		batch/7	1	217594	4	2461	190880	24249	24390	13	130	63		0.1234	transcript	5d4ae49bfc5b
+2026-12-26T02:36Z	fy4-14	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/17	1	34185	1	83	24393	9708	9925	6	7829	9		0.0300	transcript	b872859ce48f
+2026-12-26T02:36Z	fy4-14	FY4	orchestrator	orchestrate	claude-sonnet-5-6		session		250525286	1967	588105	247021784	2913430	363706	982	64715	1139		66.9431	transcript	a3d58a8def5d

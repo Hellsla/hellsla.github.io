@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 254c88633f926017
+CONTENT-HASH: de9a83e57a8b0aae
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim boxes (untouched) — "Mallin oletukset ja selitys" sits above a separate "Mallin oletukset" — nimeä uudelleen tai yhdistä.
+- [Minor] figure 3 (fig-3-390, fig-row-1280): the dashed divider runs through the top of "hidastuva liike, kuvat 1 s välein" — lower the label or raise the line.
 
 ## Checked
-- Delta: sim.js, hero picture, teacher-approved text. Fresh captures at this hash.
-- contact-1 (opening, sim initial and 25/50/100 %, figures 1-7), intro-1280, stage-ennusta-390-1.
-- Simulation arrows: swept v0 (-6..6), a (-3..3) and t (0..6, step 1) at 360, 390 and 1280 px (fi) and 390 px (en, fi-easy), 1183 states each: every canvas label inside; arrow ends inside by the code's clamp, confirmed by eye in six extreme states (fi, 390 px).
-- Only these captures were read; nothing clipped in them.
+- batch delta review: sim-390, all figures at 390 px, fig-row-1280, own 390 px crops of the two "Mallissa käy juuri näin" texts (one seen with its option), the johtopäätös prompt and the runway solution's check.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

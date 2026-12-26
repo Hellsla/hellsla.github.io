@@ -85,6 +85,8 @@ When the sum of the external forces acting on a system is zero, or their impulse
 ```
 where $\overline{p}_1$ and $\overline{p}_2$ are the momenta of the objects before and $\overline{p}_1'$ and $\overline{p}_2'$ their momenta after ($\text{kg}\cdot\text{m/s}$).
 
+The conservation law is one equation, so on its own it does not fix two unknown final velocities. For example, when a $0.40\,\text{kg}$ cart moving at $0.60\,\text{m/s}$ hits an identical cart at rest, the two final velocities must add up to $0.60\,\text{m/s}$. The pair $0$ and $0.60\,\text{m/s}$ does this, and so does $0.30$ and $0.30\,\text{m/s}$. A second condition is needed: the carts stick together, the collision is elastic, or one final velocity is measured.
+
 In a one-dimensional collision, all the velocities lie on the same line. We choose a positive direction, and then every velocity is a signed number: the velocity of an object moving in the opposite direction is negative. The conservation law becomes
 ```latex
 \begin{aligned}

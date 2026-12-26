@@ -241,7 +241,7 @@
       "id": "fy4-17-L2-07",
       "level": 2,
       "text": "The mass of the shell of a helium balloon is $2.00\\,\\text{kg}$ and the volume of the balloon is $10.0\\,\\text{m}^3$. The density of helium is $0.179\\,\\text{kg/m}^3$ and that of air $1.29\\,\\text{kg/m}^3$. The balloon hovers in place in the air when a load is attached to it. Draw the free-body diagram of the balloon and the load as one body. How large is the mass of the load? Answer in kilograms.",
-      "answer": 9.11,
+      "answer": 9.1,
       "unit": "kg",
       "tolerance": 0.02,
       "fbd": "equations"

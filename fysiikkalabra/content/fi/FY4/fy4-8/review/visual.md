@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 474b8670a805cbb3
+CONTENT-HASH: 73c909c685321706
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md Yleinen virhekäsitys — carried over, not re-checked: the second paragraph holds several errors — start a new paragraph at "Neljäs virhe on".
+- [Minor] inquiry.json arviointikriteeri: "käyttää omaa simulaation lukemien riviä" on kömpelö. Kirjoita "käyttää yhtä omaa lukemariviä simulaatiosta".
 
 ## Checked
-- Delta: commit bf6e2e4f03 text changes for this lesson and language.
-- fy4-8-stage-tutki-390-1: new simulation lead; no left/right wording remains (previous finding resolved), layout intact, nothing clipped.
+- batch delta review: theory-1280-1 (changed sentence), sim-390, figs 1–4, fig-row-1280, open-ennusta-1280, stage-selita-390-5/6; the changed feedback (closed) and explanation prompt were judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

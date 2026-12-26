@@ -133,7 +133,7 @@ new p5((p) => {
     p.push(); p.translate(X0, FLOOR); p.rotate(-M.r);
     grect(0, 0, PL, 10 * U, [[244, 218, 160], [228, 194, 128], [204, 166, 98]], 0);
     p.stroke(169, 122, 53); p.strokeWeight(2 * U); p.noFill(); p.rect(0, 0, PL, 10 * U);
-    p.strokeWeight(1 * U); for (let x = 30; x < PL - 10; x += 52) p.line(x, 3 * U, x + 26, 3 * U);
+    p.strokeWeight(1 * U); for (let x = 30; x < PL - 10; x += 52) p.line(x, 3 * U, Math.min(PL, x + 26), 3 * U);
     p.stroke(169, 122, 53, 90); for (let x = 54; x < PL - 30; x += 52) p.line(x, 6.5 * U, x + 18, 6.5 * U);
     // the box: its bottom centre s metres up the plank; a parcel with tape and a label, a thin shadow under it
     const [bw, bh] = boxSize(M.m), bx = s * px;
@@ -145,7 +145,9 @@ new p5((p) => {
     p.noStroke(); p.fill(169, 122, 53); p.rect(bx - bw * 0.3, -bh * 0.45, bw * 0.6, 3 * U);
     // the velocity: beside the box, parallel to the plank, thin and blue; not a force
     if (v > 0.01) {
-      const L = Math.min(70, 16 + v * 26), y = -bh - 18 * U, x1 = bx + 4, x2 = x1 - L;
+      // length proportional to v (21 px per m/s); shifted up the plank when the head would leave the picture on the left
+      const L = 21 * v, y = -bh - 18 * U, x1 = Math.max(bx + 4, L + (6 - X0 - y * sn) / c), x2 = x1 - L;
+      window.simState.vTipX = X0 + x2 * c + y * sn; window.simState.vArrow = L;
       const shaft = () => { p.line(x1, y, x2, y); p.line(x2, y, x2 + 9 * U, y - 5 * U); p.line(x2, y, x2 + 9 * U, y + 5 * U); };
       p.stroke(255, 255, 255, 215); p.strokeWeight(5.5 * U); shaft(); p.stroke(...BLUE); p.strokeWeight(2.5 * U); shaft();   // on a white edge
     }

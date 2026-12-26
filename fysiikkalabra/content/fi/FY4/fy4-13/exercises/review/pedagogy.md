@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bde6056cbfba8069
+CONTENT-HASH: c1f032858ec71843
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/fi/FY4/fy4-13/exercises/solutions.md (fy4-13-L3-04, Periaate) — "sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten …" is muddled (carried over) — "Kytkimen 1–2 voiman on kiihdytettävä kaikki sen takana olevat vaunut, 2 ja 3."
+- content/fi/FY4/fy4-13/exercises/solutions.md:342 — (fy4-13-L3-04, carried over) "sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten ..." is muddled — "Kytkimen 1–2 voiman on kiihdytettävä kaikki sen takana olevat vaunut, 2 ja 3."
 
 ## Checked
-- Delta only: the two changed sentences of L3-04.
-- The light coupling is stated in the task, so "Kytkin on kevyt, joten …" gives a reason the student can use.
-- "(kytkimet ovat kevyet)" agrees with the Periaate sentence and the arrow description.
-- Unchanged tasks rest on the previous PASS; captures and other solutions not reopened.
+- Delta only.
+- L3-01: the motor and brake released now states why the system accelerates; agrees with the solution's diagrams, directions and Järkevyys.
+- L3-01 keeps the situation first and the question last as its own sentence.
+- "lähes suoralla" matches the measured points and the two slightly different slopes the solution quotes.

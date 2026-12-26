@@ -29,7 +29,7 @@ A curler pushes the stone only for a moment. When the hand lets go, nothing push
   <foreignObject x="336.5" y="199.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
 </svg>
 
-If there were no friction at all, the speed of the stone would not change, and it would slide in the same direction for ever. This is **Newton's first law**, also called the **law of inertia**: if the sum of the forces acting on an object is zero, the object stays at rest or moves in a straight line at constant velocity. A force is needed to *change* motion, not to keep it going. The tendency of an object to keep its state of motion is called **inertia**.
+If there were no friction at all, the speed of the stone would not change, and it would slide in the same direction for ever. This is **Newton's first law**, also called the **law of inertia**: if the sum of the forces acting on an object is zero, the object stays at rest or moves in a straight line at constant velocity. A force is needed to *change* motion, not to keep it going. The tendency of an object to keep its state of motion is called **inertia**. Newton's laws hold as such in a frame of reference that does not itself accelerate (an inertial frame). For school calculations the Earth's surface is close enough to one.
 
 <figure class="unit-photo"><img src="pics/fy4/tug-of-war.webp" alt="Three men pulling a thick rope, leaning back with their feet against the ground."><figcaption>Tug of war players lean back and press their feet against the ground.</figcaption></figure>
 

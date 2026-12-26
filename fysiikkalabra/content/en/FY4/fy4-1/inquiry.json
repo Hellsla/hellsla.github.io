@@ -65,7 +65,7 @@
         {
           "text": "Both lines start from the origin, and the line of B rises more steeply than the line of A.",
           "figure": "fy4-1/opt-b-steeper",
-          "feedback": "The values of the model support this: both carts are at the position $0$ at the moment 0, but at $10\\,\\text{s}$ cart A is at the position $20\\,\\text{m}$ and cart B at $40\\,\\text{m}$. The velocity is the slope of the graph, so the faster cart gets the steeper line.",
+          "feedback": "This is exactly what happens in the model: both carts are at the position $0$ at the moment 0, but at $10\\,\\text{s}$ cart A is at the position $20\\,\\text{m}$ and cart B at $40\\,\\text{m}$. The velocity is the slope of the graph, so the faster cart gets the steeper line.",
           "correct": true
         },
         {
@@ -94,11 +94,11 @@
       "choices": [
         {
           "text": "The displacement of C is greater than that of A, because the position of C is greater than that of A.",
-          "feedback": "In the values of the model each cart is displaced the same distance in $10\\,\\text{s}$: $20\\,\\text{m}$. Displacement is the change in position, and it does not depend on where the cart starts."
+          "feedback": "In the model, something different happens. In the values of the model each cart is displaced the same distance in $10\\,\\text{s}$: $20\\,\\text{m}$. Displacement is the change in position, and it does not depend on where the cart starts."
         },
         {
           "text": "The displacements of A and C are equal, and C stays $20\\,\\text{m}$ ahead of A in the positive direction all the time.",
-          "feedback": "The values of the model support this: A is displaced $20\\,\\text{m}$ and C is displaced $20\\,\\text{m}$, and the difference of the positions is $20\\,\\text{m}$ at every moment. Carts of equal velocity have equally steep, parallel lines; they differ only by the initial position $x_0$.",
+          "feedback": "This is exactly what happens in the model: A is displaced $20\\,\\text{m}$ and C is displaced $20\\,\\text{m}$, and the difference of the positions is $20\\,\\text{m}$ at every moment. Carts of equal velocity have equally steep, parallel lines; they differ only by the initial position $x_0$.",
           "correct": true
         },
         {
@@ -107,7 +107,7 @@
         },
         {
           "text": "The position of C stays at $20\\,\\text{m}$, because $20\\,\\text{m}$ is the starting position of C.",
-          "feedback": "In the values of the model the position of C grows every second. The number $20\\,\\text{m}$ is only the initial position; when the velocity is not zero, the position changes."
+          "feedback": "In the model, something different happens. In the values of the model the position of C grows every second. The number $20\\,\\text{m}$ is only the initial position; when the velocity is not zero, the position changes."
         }
       ]
     },
@@ -125,7 +125,7 @@
       "choices": [
         {
           "text": "The line of D rises towards the upper right, because velocity is always a positive number.",
-          "feedback": "In the values of the model the position of D decreases: at the moment 0 it is at $30\\,\\text{m}$ and at $10\\,\\text{s}$ at the position 0. When the position decreases, the graph falls. The sign of the velocity tells the direction, and a negative velocity is possible."
+          "feedback": "In the model, something different happens. In the values of the model the position of D decreases: at the moment 0 it is at $30\\,\\text{m}$ and at $10\\,\\text{s}$ at the position 0. When the position decreases, the graph falls. The sign of the velocity tells the direction, and a negative velocity is possible."
         },
         {
           "text": "The line of D falls towards the lower right and does not cross the line of A, because the carts move in different directions.",
@@ -133,12 +133,12 @@
         },
         {
           "text": "The line of D falls towards the lower right and crosses the line of A, because D comes towards A.",
-          "feedback": "The values of the model support this: the position of D decreases from $30\\,\\text{m}$ to zero, the position of A grows from zero to $20\\,\\text{m}$, and they are at the same position at $6\\,\\text{s}$. A falling line means a negative velocity.",
+          "feedback": "This is exactly what happens in the model: the position of D decreases from $30\\,\\text{m}$ to zero, the position of A grows from zero to $20\\,\\text{m}$, and they are at the same position at $6\\,\\text{s}$. A falling line means a negative velocity.",
           "correct": true
         },
         {
           "text": "The line of D is horizontal, because D is farther away and does not start moving straight away.",
-          "feedback": "In the values of the model the position of D changes right from the beginning. A horizontal line would mean that the position does not change, that is the cart would be at rest."
+          "feedback": "In the model, something different happens. In the values of the model the position of D changes right from the beginning. A horizontal line would mean that the position does not change, that is the cart would be at rest."
         }
       ]
     },
@@ -147,7 +147,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "In the simulation two carts move along a straight track, and their $(t, x)$ graph is drawn at the same time.",
-      "howto": "Press *Start* or drag the *Moment $t$* slider and watch what happens on the track and in the graph. Choose a *Case* and try how the graphs change. The direction and length of the arrow show the velocity, and the points on the track mark whole seconds. The line of the graph is drawn for the moments you have visited.",
+      "howto": "Press *Start* or drag the *Moment $t$* slider and watch what happens on the track and in the graph. Choose a *Case* and try how the graphs change. The direction and length of the arrow show the velocity, and the vertical lines on the track mark whole seconds. The line of the graph is drawn for the moments you have visited.",
       "model": "The values are model values calculated by the simulation, not measurements of real carts. The carts move along a straight track at a constant velocity and are at full speed right away. Friction, acceleration and the size of the carts are ignored. The exception is case 4: cart $\\text{E}$ moves forward for $4\\,\\text{s}$, stands still for $2\\,\\text{s}$ and returns for $4\\,\\text{s}$ at the same speed, so it ends up at its starting position.",
       "calc": "The velocities are not given as numbers. Read the positions from the track, the clock or the graph and calculate the velocity as the ratio of the change in position to the change in time $v = \\dfrac{\\Delta x}{\\Delta t}$. The distance $s$ is the length of the route travelled and the displacement $\\Delta x$ is the change in position, so in case 4 $\\Delta x = 0\\,\\text{m}$ even though $s \\neq 0$."
     },
@@ -339,7 +339,7 @@
         "mistakes": [
           {
             "value": 1.9,
-            "feedback": "You divided the last position by the time: $\\dfrac{19\\,\\text{m}}{10\\,\\text{s}}$. The line does not start from the origin but from the position of about $4\\,\\text{m}$, so the change in position must be used: $\\Delta x = 19\\,\\text{m} - 4.1\\,\\text{m}$."
+            "feedback": "You divided the final position by the time: $\\dfrac{19\\,\\text{m}}{10\\,\\text{s}}$. This is wrong because the velocity is the displacement divided by the time, not the final position divided by the time. The line does not start from the origin but from the position of about $4\\,\\text{m}$, so $\\Delta x = 19\\,\\text{m} - 4.1\\,\\text{m}$."
           },
           {
             "value": 1.3,

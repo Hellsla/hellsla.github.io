@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8cc57acb095cbe9a
+CONTENT-HASH: 01823697171af99c
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] inquiry.json Koe 1 intro — the current point already has a dark ring at rest, so "piste muuttuu renkaaksi" is easy to misread — "piste muuttuu onttoksi punaiseksi renkaaksi" (at the next teacher-approved text edit).
+- [Minor] inquiry.json, mittaustehtävän voimakuvio — teksti nimeää akselit ($x$ vedon suuntaan, $y$ ylös), mutta kuvassa ei ole akselimerkkiä, toisin kuin muissa kaltaisissa kuvioissa — lisää akselit määrittelyyn.
+- [Minor] sama ratkaisu — "Kuvassa on rivi $m = 1{,}00\,\text{kg}$." on kömpelö — "Kuva esittää taulukon riviä $m = 1{,}00\,\text{kg}$."
 
 ## Checked
-- Delta: four valitse pictures, Koe 1 intro, check-2 (22°), one word in the worked example.
-- contact-1; own 390 px captures of the valitse card (arrows, lengths, labels match the alt texts, no overlaps), the Koe 1 card, and check-2 with wrong-answer feedback, hints, solution and the 22° force diagram open.
-- The sim's sliding state was not run (sim unchanged).
+- batch delta review: redone after a mid-review text edit: fresh captures; data table and solution with new voimakuvio at 390 px (own renders, check_layout 360 OK); compared with the other 19 diagrams, sim-390, fig-1, 8–12, 14–18, fig-row-1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

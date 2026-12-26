@@ -178,5 +178,26 @@
   "expected": 0.94,
   "tol": 0.001,
   "note": "the slide distance does not depend on the mass or the width of the screen"
+ },
+ {
+  "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.alpha.input.value='27'; a.pinta.input.value='puu'; for (const k of ['alpha','pinta']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[2]; s.value='1'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ if (window.simState.done) requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
+  "expr": "(() => { const S=window.simState; return S.vTipX>=0 && Math.abs(S.vArrow-21*S.v)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the end of the slide at 27° the velocity arrow is proportional to v and its head is inside the picture"
+ },
+ {
+  "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.alpha.input.value='35'; a.pinta.input.value='puu'; for (const k of ['alpha','pinta']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[2]; s.value='1'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ if (window.simState.done) requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
+  "expr": "(() => { const S=window.simState; return S.vTipX>=0 && Math.abs(S.vArrow-21*S.v)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the end of the slide at 35° the velocity arrow is proportional to v and its head is inside the picture"
+ },
+ {
+  "setup": "(() => { document.getElementById('sim-root').scrollIntoView(); const a=window.simAdapter.params; a.alpha.input.value='45'; a.pinta.input.value='puu'; for (const k of ['alpha','pinta']) { a[k].input.dispatchEvent(new Event('input',{bubbles:true})); a[k].input.dispatchEvent(new Event('change',{bubbles:true})); } const s=document.querySelectorAll('#sim-root select')[2]; s.value='1'; document.querySelector('#sim-root button').click(); return new Promise((res)=>{ const f=()=>{ if (window.simState.done) requestAnimationFrame(()=>requestAnimationFrame(res)); else requestAnimationFrame(f); }; requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(f))); }); })()",
+  "expr": "(() => { const S=window.simState; return S.vTipX>=0 && Math.abs(S.vArrow-21*S.v)<1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the end of the slide at 45° the velocity arrow is proportional to v and its head is inside the picture"
  }
 ]

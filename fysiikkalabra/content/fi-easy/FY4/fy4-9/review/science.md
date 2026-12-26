@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 46a936ca5ac75dab
+CONTENT-HASH: ad0d50bf6f63c969
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-9/inquiry.json:177 — "Voima pienenee yhtä paljon kuin aika kasvaa" compares newtons with seconds; the relation is proportional (time ×4, force ÷4) — "Voima pienenee samassa suhteessa kuin aika kasvaa", as in the fi version.
+- content/fi-easy/FY4/fy4-9/inquiry.json:177 — "Voima pienenee yhtä paljon kuin aika kasvaa" is not literally true: the relation is a ratio (time × 4, force ÷ 4). The preceding "nelinkertaiseksi" lets it be read correctly, so not blocking, but it was already reported in the previous review — "Voima pienenee samassa suhteessa kuin aika kasvaa", as in the fi version.
+- content/fi-easy/FY4/fy4-9/lesson.md:12 — "Raskaan kappaleen nopeuden muuttaminen vaatii suuremman voiman kuin kevyen" holds only for the same change in the same time. The next subsection says a small force over a long time does the same, so no wrong picture stays — add "yhtä paljon samassa ajassa" (the fi version has the same gap).
 
 ## Checked
-- New opening picture viewed: the dashed path is a symmetric parabola (fits within 2 %), its top is above the bar and it ends on the mat; the text description matches the picture, and nothing in it gives the answer away.
-- One script, own formulas: 6.0 m/s; 870 N, 0.57 N, ratio 1529, 145 N; 80 N (4.0, 0.2, 800, 400 N); 12 m/s (24, 5.4, 12 000; 450 N); ±120 kg·m/s; Δp = −4.0. All agree.
-- model.js run in node, seven cases, against closed formulas: 80.0/40.0/20.0 N, 0.0393/0.0785/0.157 s, I = −2.00 and −4.00 N·s, I = Δp, mean/peak 2/π = 0.64.
-- Experiments: one varied parameter, the others locked; simState holds the measured keys.
-- Each choice task has exactly one right option; every feedback is right.
-- Net-force impulse and surface force (larger by the weight) are kept apart in the theory, the misconception and the model answers.
-- Conditions stated: constant force for F·Δt, area for a varying force, other horizontal forces neglected.
-- Figures: momentum arrows 144/144/72 px for 9.0/9.0/−4.5; force curves 80:20 N and 1:4 in time; mean rectangle at 0.64 of the peak; Δp twice p₀.
-- Energy: the deformable bumper takes it as deformation and internal energy; no scope break.
-- Simulation judged from its code and model run; the packet listed no captures and the page was not opened.
+- Judged the current files, not only the packet: its hash (cbe87880ed65dfa4) was older. Since then one sentence of the sim's model text changed (kinetic energy "kuluu puskurin pysyvään muodonmuutokseen ja muuttuu sisäenergiaksi"): correct. The packet's sim.js differs only by interface strings.
+- Own script: 6.0 m/s; 870 N, 0.57 N, ratio 1529, 145 N; 80 N (mistakes 4.0, 0.2, 800; stiff hand 400 N); 12 m/s (mistakes 24, 5.4, 12 000; mean 450 N); ±120 kg·m/s; −4.0 kg·m/s. All agree.
+- model.js in node, eight cases: I = Δp, and the area under the recorded curve agrees within 0.0004 N·s.
+- Preview page run live: 80.0/40.0/20.0 N, 0.0393/0.0785/0.157 s, −2.00 N·s; bounce −4.00 N·s, v = −2.00 m/s; masses 0.50 and 2.0 kg give −1.00 and −4.00 N·s.
+- Experiments: one varied parameter, the others locked; simState gives every measured key.
+- Every choice task has exactly one right option; the wrong options are wrong.
+- Net-force impulse and the surface's force (larger by the weight) are kept apart in theory, misconception and model answer.
+- Conditions are stated: constant force, signed area, neglected forces, mean against largest force.
+- Figures: momentum arrows equal for 9.0 and half for −4.5; both stopping curves have area 2.00 N·s; mean 0.64 of the peak; Δp is twice p₀; the triangle reads 900 N, 12 ms.
+- Exit ticket, summary and scope agree with the theory and FY4.

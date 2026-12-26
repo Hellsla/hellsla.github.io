@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 04130725f75d8bcb
+CONTENT-HASH: d32e99fb7d77d896
 
 ## Blocking
 
 ## Polish
-- exercises.json, L2-10 text: (carried over) the rounding rule for an order of magnitude stands only in the solution, while the fi-easy task states it. — Add it to the task (optional; the options are whole powers of ten).
 
 ## Checked
-- Mode: delta. The packet's diff is empty and the hash is the one I passed, so the earlier judgement stands; the set was not read in full again.
-- The earlier polish item on L2-10's "26 times" is withdrawn: 3.924·10⁶ N / 1.481·10⁵ N = 26.49, so 26 is right.
-- kuvaaja-ab seen rendered: A goes through (1, 2), (2, 4), (3, 6) and B through (1, 1), (2, 2), (3, 3), as described; no masses are shown.
+- Mode: delta. Only the diff and the tasks it touches were judged; captures not opened (text change).
+- L1-07: 0.170 kg · 400 m/s² = 68.0 N, weight 1.67 N, ratio 41. Reading 170 g and 400 m/s² as three figures is the reading recorded for this task (B 980 in the commit that made it); the key 68 with 2 % accepts 68 and 68.0.
+- L1-02: 80 kg · 1.5 m/s² = 120 N. The net force is the road's force on the tyre minus the resistances: agent and object are now right.
+- L2-06: only "vertailukelpoisia" replaces "oikeudenmukainen"; the constants asked (pulling force, track, friction) are unchanged and right.
+- L2-10: √10 = 3.162, so the stated limit "noin 3" is right; F = 1.48·10⁵ N, factor 1.5 below the limit, order 10⁵ N.
 - Hash the same at the start and the end.

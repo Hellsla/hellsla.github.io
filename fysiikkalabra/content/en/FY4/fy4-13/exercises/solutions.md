@@ -447,7 +447,7 @@ N 7,848
 T_1 1,56 oikea
 a oikea
 ```
-**Reading the graph:** The points lie on a straight line through the origin: the speed grows by about $1.0\,\text{m/s}$ in every half second. The acceleration is therefore constant. We read the farthest point $(2.0\,\text{s};\, 3.9\,\text{m/s})$ and the starting point $(0\,\text{s};\, 0\,\text{m/s})$. The farthest point gives the most accurate slope.
+**Reading the graph:** The points lie almost on a straight line through the origin: the speed grows by about $1.0\,\text{m/s}$ in every half second. The acceleration is therefore constant. We read the farthest point $(2.0\,\text{s};\, 3.9\,\text{m/s})$ and the starting point $(0\,\text{s};\, 0\,\text{m/s})$. The farthest point gives the most accurate slope.
 **Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. $a = \dfrac{\Delta v}{\Delta t}$ and $T = m_1 a$
 **Conversions:** The speeds are in $\text{m/s}$, the times in seconds and the mass in kilograms, so no conversions are needed.
 **Substitution:** $a = \dfrac{3.9\,\text{m/s} - 0\,\text{m/s}}{2.0\,\text{s} - 0\,\text{s}} = 1.95\,\text{m/s}^2$ and $T = 0.80\,\text{kg} \cdot 1.95\,\text{m/s}^2 = 1.56\,\text{N}$
@@ -470,7 +470,7 @@ G_2 2,943
 T_2 2,358 ylös
 a alas
 ```
-**Reading the graph:** The points lie on a straight line through the origin, so the acceleration is constant. The farthest point $(2.0\,\text{s};\, 3.9\,\text{m/s})$ and the starting point $(0\,\text{s};\, 0\,\text{m/s})$ give the slope $a = \dfrac{3.9\,\text{m/s}}{2.0\,\text{s}} = 1.95\,\text{m/s}^2$. The point $(1.0\,\text{s};\, 2.0\,\text{m/s})$ gives almost the same, $2.0\,\text{m/s}^2$.
+**Reading the graph:** The points lie almost on a straight line through the origin, so the acceleration is constant. The farthest point $(2.0\,\text{s};\, 3.9\,\text{m/s})$ and the starting point $(0\,\text{s};\, 0\,\text{m/s})$ give the slope $a = \dfrac{3.9\,\text{m/s}}{2.0\,\text{s}} = 1.95\,\text{m/s}^2$. The point $(1.0\,\text{s};\, 2.0\,\text{m/s})$ gives almost the same, $2.0\,\text{m/s}^2$.
 **Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. Cart: $T = m_1 a$. Hanging mass: $m_2 g - T = m_2 a$. From the equations $m_2 g = (m_1 + m_2)\,a$, so $m_1 = m_2\left(\dfrac{g}{a} - 1\right)$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** a) $m_1 = 0.30\,\text{kg} \cdot \left(\dfrac{9.81\,\text{m/s}^2}{1.95\,\text{m/s}^2} - 1\right) = 0.30\,\text{kg} \cdot 4.031 = 1.21\,\text{kg}$. b) $T = m_1 a = 1.21\,\text{kg} \cdot 1.95\,\text{m/s}^2 = 2.36\,\text{N}$ and $m_2 g = 0.30\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 2.94\,\text{N}$

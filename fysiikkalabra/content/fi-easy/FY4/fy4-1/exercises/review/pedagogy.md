@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dc15fb6524535ded
+CONTENT-HASH: e0426bf0b1afdaaa
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy4-1-L3-04 Kaava — "kertautuvat samalla luvulla" on vaikea selkokielessä — "Kaikki pituudet kerrotaan samalla luvulla".
+- solutions.md:163 — tarkistuksessa 0,605 m/s, vaikka (3,52 − 0,49) m : 5,0 s = 0,606 m/s — kirjoita $0{,}606\,\text{m/s}$ (tulos 1,70 m ei muutu).
 
 ## Checked
-- Sentence on displacement now complete. Figure descriptions in short sentences keep the same values and reveal no answer.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).
+- L3-02 (kohtaaminen): järkevyyslause on nyt selvempi.
+- L3-03: luettu piste 3,52 m, kulmakerroin ja tarkistus sopivat yhteen.
+- L2-08: merkintä v_vauhti on yhtenäinen ja ymmärrettävä; uusi tarkkuusperustelu on selkeä.
+- Delta: vain muuttuneet rivit; muu nojaa aiempaan PASS-raporttiin. Kuvakaappauksia ei avattu.

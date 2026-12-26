@@ -66,30 +66,30 @@ Tilat: **korjattu** · **jo kunnossa** · **ei aihetta muutokseen** · **vaatii 
 
 | Tunnus | Luokka | Aihe | Tila | Tiedostot ja perustelu | Testi |
 |---|---|---|---|---|---|
-| FY4-01 | P1 | Paikka ja nopeus | kesken | | |
-| FY4-02 | P3 | Paikka ja nopeus, robotin mittausaineisto | kesken | | |
-| FY4-03 | P0 | Kiihtyvyys, tehtävä 2-22 | korjattu | fy4-2 exercises/solutions. Puolisuunnikasarvion perustelu korjattu, lukuarvo ennallaan (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
-| FY4-04 | P1 | Vuorovaikutus ja Newtonin lait | kesken | | |
-| FY4-05 | P1 | Newtonin toinen laki | kesken | | |
-| FY4-06 | P2 | Voimakuvio | kesken | | |
-| FY4-07 | P1 | Paino ja kitka | kesken | | |
-| FY4-08 | P1 | Paino ja kitka | kesken | | |
-| FY4-09 | P1 | Mekaaninen energia | kesken | | |
-| FY4-10 | P1 | Energiaperiaate | kesken | | |
-| FY4-11 | P1 | Energiaperiaate | kesken | | |
-| FY4-12 | P1 | Liikemäärä ja impulssi | kesken | | |
-| FY4-13 | P2 | Törmäykset | kesken | | |
-| FY4-14 | P0 | Liikenneturvallisuus | korjattu | fy4-11 lesson ja exercises/solutions. a_max = μ₀g vaakasuoran tien mallin suurimpana hidastuvuutena (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
-| FY4-15 | P0 | Kahden kappaleen liikkeet | korjattu | fy4-12 lesson. Positiivisen juuren pätevyysehdot lisätty (B 1030). | science, pedagogy ja visual PASS kaikilla kolmella kielellä; check_lesson OK |
-| FY4-16 | P1 | Kytketyt kappaleet | kesken | | |
-| FY4-17 | P1 | Ilmanvastus | kesken | | |
-| FY4-18 | P1 | Rajanopeus | kesken | | |
-| FY4-19 | P1 | Vesi- ja tuulivoima | kesken | | |
-| FY4-20 | P1 | Soveltava tunti | kesken | | |
-| FY4-21 | P1 | Noste | kesken | | |
-| FY4-22 | P1 | Noste | kesken | | |
-| FY4-23 | P0 | Esimerkkikoe, 1c | korjattu | FY4/koe 1c tehtävä, vaihtoehdot ja ratkaisu; kortit fy4 (B 1030). | FY4/koe: science, pedagogy, visual PASS; answers.py ja practice.py check OK |
-| FY4-24 | P3 | Esimerkkikokeen johdanto | korjattu | FY4/koe tasks.json, johdannon toisto poistettu (B 1030). | FY4/koe: science, pedagogy, visual PASS; answers.py ja practice.py check OK |
+| FY4-01 | P1 | Paikka ja nopeus | jo kunnossa | content/{fi,fi-easy,en}/FY4/fy4-1/lesson.md: kaavalaatikko on keskinopeus, ja teksti sanoo sen komponentin Δx/Δt:stä ja tasaisesta liikkeestä | luettu |
+| FY4-02 | P3 | Paikka ja nopeus, robotin mittausaineisto | korjattu | content/{fi,fi-easy,en}/FY4/fy4-1/inquiry.json: loppupaikan jakaminen ajalla nimetään virheeksi | luettu |
+| FY4-03 | P0 | Kiihtyvyys, tehtävä 2-22 | korjattu | content/{fi,fi-easy,en}/FY4/fy4-2/exercises/solutions.md (L3-04): väite "todellinen matka on suurempi" poistettu; 128,3 m ennallaan | laskettu |
+| FY4-04 | P1 | Vuorovaikutus ja Newtonin lait | korjattu | content/{fi,fi-easy,en}/FY4/fy4-3/lesson.md: inertiaalikoordinaatisto yhdellä virkkeellä | luettu |
+| FY4-05 | P1 | Newtonin toinen laki | jo kunnossa | content/fi/FY4/fy4-4/lesson.md: ehto "kun tämä voima on yhtä suuri lastatussa ja tyhjässä autossa" on jo teoriassa | luettu |
+| FY4-06 | P2 | Voimakuvio | korjattu | content/{fi,fi-easy,en}/FY4/fy4-5/lesson.md: nopeus ja kiihtyvyys myös tunnuksin, ei vain värillä; kuvia ei muutettu | luettu |
+| FY4-07 | P1 | Paino ja kitka | korjattu | content/{fi,fi-easy,en}/FY4/fy4-5 ja fy4-6/lesson.md: paino painopisteestä (FY5-2 käyttää jo painopistettä) | luettu |
+| FY4-08 | P1 | Paino ja kitka | korjattu | content/{fi,fi-easy,en}/FY4/fy4-6/lesson.md: kokeellinen likimalli | luettu |
+| FY4-09 | P1 | Mekaaninen energia | korjattu | content/{fi,fi-easy,en}/FY4/fy4-7/lesson.md: likimain vakio g, viittaus FY5:n gravitaatioon | luettu |
+| FY4-10 | P1 | Energiaperiaate | korjattu | content/{fi,fi-easy,en}/FY4/fy4-8/lesson.md: paikallaan olevan pinnan tukivoima, liikkuva alusta voi tehdä työtä | luettu |
+| FY4-11 | P1 | Energiaperiaate | korjattu | content/{fi,fi-easy,en}/FY4/fy4-8/lesson.md: niiden voimien työ, joiden potentiaalienergiaa ei ole mukana | luettu |
+| FY4-12 | P1 | Liikemäärä ja impulssi | korjattu | content/{fi,fi-easy,en}/FY4/fy4-9/lesson.md: keskimääräinen voima, huippuvoimaa ei luvata | luettu |
+| FY4-13 | P2 | Törmäykset | korjattu | content/{fi,fi-easy,en}/FY4/fy4-10/lesson.md: yksi yhtälö, kaksi tuntematonta; esimerkkiluvuilla | laskettu |
+| FY4-14 | P0 | Liikenneturvallisuus | korjattu | content/{fi,fi-easy,en}/FY4/fy4-11 lesson.md, exercises (L2-10, 16-9) ja kortit/fy4.json: a_max = μ0 g | laskettu |
+| FY4-15 | P0 | Kahden kappaleen liikkeet | korjattu | content/{fi,fi-easy,en}/FY4/fy4-12/lesson.md: juuri kelpaa vain, jos paikkafunktiot pätevät | luettu |
+| FY4-16 | P1 | Kytketyt kappaleet | korjattu | content/{fi,fi-easy,en}/FY4/fy4-13/lesson.md: väkipyörä paikallaan | luettu |
+| FY4-17 | P1 | Ilmanvastus | korjattu | content/{fi,fi-easy,en}/FY4/fy4-14/lesson.md tiivistelmä ja kortti fy4-valiaineen-vastus: nopeus ilman suhteen | luettu |
+| FY4-18 | P1 | Rajanopeus | korjattu | content/{fi,fi-easy,en}/FY4/fy4-14/lesson.md: ehto noste mitätön, viittaus Nosteeseen | luettu |
+| FY4-19 | P1 | Vesi- ja tuulivoima | korjattu | content/{fi,fi-easy,en}/FY4/fy4-15/lesson.md: sama virtaama ja hyötysuhde | luettu |
+| FY4-20 | P1 | Soveltava tunti | korjattu | content/{fi,fi-easy,en}/FY4/fy4-16/lesson.md tiivistelmä: ehdot | luettu |
+| FY4-21 | P1 | Noste | korjattu | content/{fi,fi-easy,en}/FY4/fy4-17/lesson.md: tiheys, syrjäytetty tilavuus ja g vakioita | luettu |
+| FY4-22 | P1 | Noste | korjattu | content/{fi,fi-easy,en}/FY4/fy4-17/lesson.md: levosta vapautettu kappale, neutraali noste, kiihtyvyyden suunta | luettu |
+| FY4-23 | P0 | Esimerkkikoe, 1c | korjattu | content/{fi,fi-easy,en}/FY4/koe/tasks.json ja solutions.md (k1 c): nopeuden muutos, ei vauriot | luettu |
+| FY4-24 | P3 | Esimerkkikokeen johdanto | korjattu | content/{fi,fi-easy,en}/FY4/koe/tasks.json: toisto poistettu johdannosta (yhteinen johdantolause sanoo sen) | luettu |
 
 ## FY5 (25 kohtaa; tekijä: FY5)
 

@@ -110,7 +110,7 @@ In the horizontal direction the external forces do not change the momentum, so t
 (2) The swing: only the weight does work on the block and the bullet, because the force of the string is perpendicular to the motion and air resistance is neglected, so the mechanical energy is conserved. Kinetic energy cannot be used across the collision, because the collision is inelastic.
 **Formula:** In the collision $p_\text{before} = p_\text{after}$, where $p = mv$ and the block is at rest at first, so $mv = (m + M)\,v'$ and $v' = \dfrac{mv}{m + M}$. In the swing the mechanical energy is conserved: $E_\text{k,start} + E_\text{p,start}$ equals $E_\text{k,end} + E_\text{p,end}$, where $E_\text{k} = \tfrac12 mv^2$ and $E_\text{p} = mgh$, so $\tfrac12 (m + M)\,v'^2 + 0$ equals $0 + (m + M)\,gh$ and $h = \dfrac{v'^2}{2 \cdot g}$
 **Conversions:** $m = 10\,\text{g} = 0.010\,\text{kg}$, and finally $1\,\text{m} = 100\,\text{cm}$.
-**Substitution:** $v' = \dfrac{0.010\,\text{kg} \cdot 400\,\text{m/s}}{2.010\,\text{kg}} = 1.990\,\text{m/s}$ and $h = \dfrac{(1.990\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 0.2019\,\text{m} = 20.19\,\text{cm}$
+**Substitution:** $v' = \dfrac{0.010\,\text{kg} \cdot 400\,\text{m/s}}{2.010\,\text{kg}} = 1.990\,\text{m/s}$ and $h = \dfrac{(1.990\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 0.2018\,\text{m} = 20.18\,\text{cm}$
 **Answer:** $20\,\text{cm}$, two significant figures like the mass of the bullet $10\,\text{g}$ and the mass of the block $2.0\,\text{kg}$.
 **Reasonableness:** The velocity of the block is about $\tfrac{1}{200}$ of the velocity of the bullet, because the mass is about $200$ times as great.
 
@@ -272,7 +272,7 @@ c) Comparison: the claim $50\,\text{km/h}$ corresponds to a velocity of $13.9\,\
 The uncertainty of the friction coefficient $\pm 0.10$ changes the result by less than $\pm 7\,\text{km/h}$, and the result does not come anywhere near the limit of $50\,\text{km/h}$: the driver's claim is not consistent with the result.
 
 In the collision a fraction $\tfrac{m_\text{B}}{m_\text{A} + m_\text{B}} = 56\,\%$ of the cars' kinetic energy is lost, because B was at rest.
-**Model answer on the error:** The claim is not consistent with the result. Even the smallest reasonable friction coefficient gives $72.5\,\text{km/h}$, so speeding is a certain conclusion even though the exact speed is uncertain.
+**Model answer:** The claim is not consistent with the result. Even the smallest reasonable friction coefficient gives $72.5\,\text{km/h}$, so speeding is a certain conclusion even though the exact speed is uncertain.
 
 The model is rough, because it assumes the friction coefficient to be constant and neglects, for example, the possibility that car A braked before the collision, in which case its real speed had been higher than the result.
 
@@ -287,7 +287,7 @@ The law of conservation of momentum can be used only across the collision, so we
 **Reading the graph:** The velocity in the table decreases uniformly, so the $(t,v)$ graph is a descending line, and its slope is the deceleration. The slope through the first and last points is $a = \dfrac{0.41\,\text{m/s} - 0.88\,\text{m/s}}{0.30\,\text{s} - 0.06\,\text{s}} = -1.96\,\text{m/s}^2$, so the magnitude of the deceleration is $1.96\,\text{m/s}^2$. The line intersects the vertical axis at $v_0 = 0.88\,\text{m/s} + 1.96\,\text{m/s}^2 \cdot 0.06\,\text{s} = 1.00\,\text{m/s}$.
 **Formula:** The equation of motion is $\Sigma F = ma$, and only friction acts in the horizontal direction, so $-F_\mu = (m_\text{A} + m_\text{B})\,a$ and $F_\mu = (m_\text{A} + m_\text{B})\,\lvert a \rvert$. In the collision $p_\text{before} = p_\text{after}$, where $p = mv$ and $v_\text{B} = 0$, so $m_\text{A} v_\text{A} = (m_\text{A} + m_\text{B})\,v_0$
 **Conversions:** $m_\text{A} + m_\text{B} = 0.40\,\text{kg} + 0.20\,\text{kg} = 0.60\,\text{kg}$. No other conversions are needed.
-**Substitution:** b) $F_\mu = 0.60\,\text{kg} \cdot 1.96\,\text{m/s}^2 = 1.175\,\text{N}$
+**Substitution:** b) $F_\mu = 0.60\,\text{kg} \cdot 1.958\,\text{m/s}^2 = 1.175\,\text{N}$
 
 c) The momentum before the collision is $$\begin{aligned} &0.40 \cdot 1.50\,\text{kg}\cdot\text{m/s} \\ &= 0.600\,\text{kg}\cdot\text{m/s} \end{aligned}$$ and immediately after $$\begin{aligned} &0.60 \cdot 1.00\,\text{kg}\cdot\text{m/s} \\ &= 0.600\,\text{kg}\cdot\text{m/s} \end{aligned}$$, so momentum is conserved. The first measurement point the student used would give $$\begin{aligned} &0.60 \cdot 0.88\,\text{kg}\cdot\text{m/s} \\ &= 0.528\,\text{kg}\cdot\text{m/s} \end{aligned}$$, which is $12\,\%$ too small.
 **Answer:** $1.2\,\text{N}$, two significant figures like the velocities and masses. The corresponding coefficient of sliding friction is $\mu = \dfrac{F_\mu}{(m_\text{A} + m_\text{B})\,g} = 0.20$.

@@ -1,23 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: b3db483436e6b31c
+CONTENT-HASH: 56c6bc0151ad768e
 
 ## Blocking
 
 ## Polish
-- lesson.md:14, pics/fy4/fy4-13-tilanne.webp — (carried) the arrow G₂ is still too long: G₁ : G₂ : T is about 64 : 45 : 24, so the diagrams give different accelerations. The order of lengths is right — shorten G₂.
-- inquiry.json:113 (sim howto) — before the start the cart is still held and by the lesson T = m₂g, but the visible diagrams and readings show T < m₂g — say that they describe the motion after release.
-- inquiry.json:428 (check-1, option g) — "kokonaisvoima on paino miinus jännitysvoima" fits only the heavier body; the lighter one's net force is T − G₁, upwards — name both.
-- inquiry.json:414 (check-1, right option) and lesson.md (Tiivistelmä) — "Kiihtyvyydet ovat yhtä suuret", "saman kiihtyvyyden" — for opposite directions "kiihtyvyyksien suuruus on sama", as in the feedback, is exact.
-- inquiry.json (exp-2 solution, Vastaus) — (carried) "koska tulos on lukemien erotus" is half the reason — add that the readings are to 0,01 N.
+- inquiry.json:369 (Etsi virhe, friction option) — the feedback is correct but, unlike the two others, no longer points the student onward to the real error — add the same sentence, "Tarkista jokaisesta nuolesta, mikä vuorovaikutus aiheuttaa sen kärryyn."
+- lesson.md:302 and exit-ticket.json question 1 (unchanged text) — "vaikuttavat eri kappaleisiin. Ne eivät ole voima ja vastavoima": a force and its reaction also act on different bodies, so this alone is no reason — "kuuluvat eri vuorovaikutuksiin (lanka–kärry ja lanka–punnus), joten ne eivät ole voima ja vastavoima".
+- inquiry.json:113 (sim `howto`, unchanged) — values "näkyvät heti, myös ennen käynnistystä": a cart held still has T = m₂g, not the value shown — say they are the values after release.
+- lesson.md:10 (unchanged) — "Jos väkipyörä liikkuisi": true for an accelerating pulley, not for one at constant velocity — "Jos väkipyörä kiihtyisi".
+- inquiry.json:428, check-1 feedback (unchanged) — "kokonaisvoima on paino miinus jännitysvoima" has the wrong sign for the lighter body (T − G₁, upwards) — name both bodies.
 
 ## Checked
-- Mode: full. Lesson, inquiry and exit ticket read in full; every formula and number compared by script with the Finnish version: the same.
-- Recomputed with own equations: example 2.80 m/s², 4.20 N; exp-1 T 2.45, 3.27, 3.68 N; exp-2 3.68 N, net 0.736 N; data 3.27 N; siirto 0.307 kg; check-2 3.36 N; check-3 3.27 m/s², 5.23 N; every mistake value.
-- Simulation run in this language's preview: all 32 combinations of situation and masses give my a, T and net forces; three runs end at 0.60 m with v² = 2as; equal masses stay at rest. Code read.
-- Experiments lock the situation and m₂, vary only m₁, and simState gives the measured keys.
-- Figures viewed as rendered in the preview: only forces on the body, T₁ = T₂, N = G₁, v and a beside the bodies. Other lengths agree with their forces.
-- "Etsi virhe" figure: the one error is G₂ drawn on the cart.
-- Light inextensible string, light frictionless pulley, no friction or air resistance: stated; equal tensions follow from these, not the third law.
-- Each choice has one right option and correct feedback; the exit ticket is right (a falls, T rises towards m₂g).
-- Not opened: the packet's captures (the preview was used instead).
-- Hash the same at the start and the end.
+- Delta review: the diff changes only three feedback texts of the Etsi virhe task; hash the same at the start and the end.
+- Normal-force option: no vertical acceleration, so N = G₁; agrees with the picture.
+- Velocity option: velocity is not a force and is drawn beside the body in its own colour; agrees with the force-diagram rules.
+- Friction option: the prompt states that friction is ignored, so no friction arrow is right.
+- The new hint (which interaction causes each arrow on the cart) is the right test: it finds G₂, the interaction of the Earth and the weight, not of the cart.
+- Exactly one option is correct; its feedback (T₁ on the cart, T < G₂ as the weight accelerates down) still names the full reason.
+- Picture `virhe` opened: N and G₁ equal, the only error is G₂ on the cart.
+- No number, formula or figure changed, so the earlier recomputation stands.

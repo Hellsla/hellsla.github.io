@@ -7,7 +7,10 @@ import herolib as H
 RED = "#c92a2a"        # forces
 BLUE = COLD            # velocity (#1971c2)
 GREEN = GOOD           # potential energy
-HEATC = HEAT           # work of friction: energy to internal energy (#e8590c)
+EKC = HEAT             # kinetic energy orange (#e8590c), the same colour as in the simulations
+EKT = "#b84700"        # the orange as text (4,5:1 on white)
+EMC = "#495057"        # mechanical energy grey
+WC = "#7048e8"         # work of friction, its own purple
 
 
 def car(f, x, y, ang, L=36, Hh=15, body=HOT):
@@ -27,7 +30,7 @@ def laakso():
     f = Fig("fy48-laakso", 380, "Kaavakuva, ei mittakaavassa: vuoristoradan vaunu kaarevassa laaksossa ilman kitkaa ja ilmanvastusta. "
             "Vaunu lähtee levosta vasemmalta korkeudelta h (kohta 1), ohittaa puolen korkeuden (kohta 2) ja laakson pohjan (kohta 3) ja "
             "pysähtyy oikealla samalle korkeudelle h (kohta 4). Siniset nuolet ovat vaunun nopeus, pohjalla suurin. Alla kunkin kohdan "
-            "energiapalkit: vihreä potentiaalienergia ja sininen liike-energia. Kohdassa 1 ja 4 on vain potentiaalienergiaa, kohdassa 3 "
+            "energiapalkit: vihreä potentiaalienergia ja oranssi liike-energia. Kohdassa 1 ja 4 on vain potentiaalienergiaa, kohdassa 3 "
             "vain liike-energiaa ja kohdassa 2 puolet kumpaakin. Palkkien summa on joka kohdassa yhtä suuri.")
     r, cy0, bl, br, bot = 150, 72, 250, 350, 222
     def pt(side, th):                     # side −1 left, +1 right; th from the bottom of the arc
@@ -72,10 +75,10 @@ def laakso():
     for i, x in enumerate((130, 250, 370, 490)):
         ep = (1.0, 0.5, 0.0, 1.0)[i]
         if ep: f.rect(x - 22, base - tot * ep, 20, tot * ep, GREEN)
-        if 1 - ep: f.rect(x + 2, base - tot * (1 - ep), 20, tot * (1 - ep), BLUE)
+        if 1 - ep: f.rect(x + 2, base - tot * (1 - ep), 20, tot * (1 - ep), EKC)
         f.tex(x, base - tot - 18, str(i + 1), "middle")
     f.rect(24, 290, 16, 16, GREEN); f.tex(46, 298, r"E_\text{p}", "start", GREEN)
-    f.rect(24, 326, 16, 16, BLUE); f.tex(46, 334, r"E_\text{k}", "start", BLUE)
+    f.rect(24, 326, 16, 16, EKC); f.tex(46, 334, r"E_\text{k}", "start", EKT)
     return f.svg()
 
 
@@ -117,14 +120,14 @@ def palkit():
     f.tex(120, 26, r"\text{alussa}", "middle"); f.tex(480, 26, r"\text{lopussa}", "middle")
     f.line(30, zero, 570, zero, INK, 2)
     f.rect(140, zero - 100 * k, 40, 100 * k, GREEN)
-    f.rect(280, zero, 40, 40 * k, HEATC)
-    f.rect(420, zero - 60 * k, 40, 60 * k, BLUE)
+    f.rect(280, zero, 40, 40 * k, WC)
+    f.rect(420, zero - 60 * k, 40, 60 * k, EKC)
     f.tex(230, 150, "+", "middle"); f.tex(370, 150, "=", "middle")
     f.line(180, zero - 100 * k, 540, zero - 100 * k, MUTED, 1.5, "6 5")
-    f.path(f"M470,{n(zero - 100 * k)} h8 V{n(zero - 60 * k)} h-8", stroke=HEATC, w=2.5)
-    f.tex(486, zero - 80 * k, r"|W|", "start", HEATC)
-    for x, s, c in ((80, r"E_{\text{k}0}", BLUE), (160, r"E_{\text{p}0}", GREEN), (300, r"W", HEATC),
-                    (440, r"E_\text{k}", BLUE), (520, r"E_\text{p}", GREEN)):
+    f.path(f"M470,{n(zero - 100 * k)} h8 V{n(zero - 60 * k)} h-8", stroke=WC, w=2.5)
+    f.tex(486, zero - 80 * k, r"|W|", "start", WC)
+    for x, s, c in ((80, r"E_{\text{k}0}", EKT), (160, r"E_{\text{p}0}", GREEN), (300, r"W", WC),
+                    (440, r"E_\text{k}", EKT), (520, r"E_\text{p}", GREEN)):
         f.tex(x, 332, s, "middle", c)
     f.tex(80, zero - 18, "0", "middle", MUTED); f.tex(520, zero - 18, "0", "middle", MUTED)
     return f.svg()
@@ -183,13 +186,13 @@ def palkit_asteikko():
     """Task figure: two energy bars on a joule scale, E_p0 = 40 J at the start and E_k = 25 J at the end; no friction bar."""
     f = Fig("fy48-palkitasteikko", 366, "Energiapalkit mittakaavassa, pystyakselilla energia jouleina nollasta 50:een. Kelkka laskee "
             "rinteen alas levosta. Vasemmanpuoleinen vihreä palkki on kelkan potentiaalienergia E_p0 alussa, ylhäällä: se ulottuu "
-            "40 jouleen. Oikeanpuoleinen sininen palkki on kelkan liike-energia E_k lopussa, alhaalla: se ulottuu 25 jouleen. "
+            "40 jouleen. Oikeanpuoleinen oranssi palkki on kelkan liike-energia E_k lopussa, alhaalla: se ulottuu 25 jouleen. "
             "Alussa liike-energia on nolla ja lopussa potentiaalienergia on nolla. Muiden voimien työn palkkia ei ole piirretty.")
     ax = Axes(f, (92, 290), (496, 60), x=(0, 4), y=(0, 50), xticks=[], yticks=list(range(5, 51, 5)),
               xlabel="", ylabel=r"E\ (\text{J})", yfmt=lambda v: fi(v) if v % 10 == 0 else "")
-    for x, val, c, s in ((1.0, 40, GREEN, r"E_{\text{p}0}"), (2.8, 25, BLUE, r"E_\text{k}")):
+    for x, val, c, tc, s in ((1.0, 40, GREEN, GREEN, r"E_{\text{p}0}"), (2.8, 25, EKC, EKT, r"E_\text{k}")):
         f.rect(ax.X(x - 0.35), ax.Y(val), ax.X(x + 0.35) - ax.X(x - 0.35), ax.Y(0) - ax.Y(val), c)
-        f.tex(ax.X(x), 314, s, "middle", c)
+        f.tex(ax.X(x), 314, s, "middle", tc)
     f.tex(ax.X(1.0), 346, r"\text{alussa}", "middle"); f.tex(ax.X(2.8), 346, r"\text{lopussa}", "middle")
     return f.svg()
 

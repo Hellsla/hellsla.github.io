@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 55b7c15a652a370d
+CONTENT-HASH: 4aa765f99b6163b6
 
 ## Blocking
 
 ## Polish
-- (carried over) L3-04: the margin 33 m is computed from the unrounded 267 m, while the answer says 270 m; one word could say so (optional).
-- fy4-12/ohitus: the car body is in the blue that figures.py reserves for velocity arrows, and the 147 m displacement arrow is the same blue. The labels make the meaning clear, so this is optional.
+- content/fi/FY4/fy4-12/exercises/exercises.json:65 (L1-06, feedback of the option "samassa paikassa") — "Kohtaamisen näkee vain (t,x)-kuvaajasta" now sits beside a solution that says a meeting can also be deduced from the areas and the starting positions — "Kohtaaminen näkyy (t,x)-kuvaajan leikkauspisteenä".
+- content/fi/FY4/fy4-12/exercises/solutions.md:242 and 246 (L3-05) — the place is shown as 52,5 m and answered as 52 m; the unrounded value is 52.46 m — show 52,46 m, so that the rounding is visible.
+- (carried over, not re-checked) L3-04: the margin 33 m is computed from the unrounded 267 m, while the answer says 270 m; one word could say so (optional).
 
 ## Checked
-- Mode: small delta review against the version passed before (ab69c82a12f3f6af), from the git diff since the commit that wrote that report. The rest of the exercise set was not re-read or re-judged; its earlier PASS stands. exercises.json is unchanged in that diff.
-- Read: the diff of solutions.md and figures.py, and tasks L2-07 and L3-04 in full (task text and solution).
-- L2-07, changed sentence "Taulukon ajan A on edellä": recomputed the lead 12t − t² as 20, 32, 36, 32 and 20 m at 2, 4, 6, 8 and 10 s. A is ahead at every tabulated time after the common start, and the old "koko ajan" would have been false after 12 s. The maximum 36 m at 6.0 s holds.
-- L3-04, new figure ohitus, recomputed from the task text: 10 + 12 + 5.0 = 27 m, t = 6.0 s, car 147 m, oncoming car 120 m, d = 267 m, final speed 29 m/s. The figure's numbers agree with the solution.
-- Figure geometry, from the code and one capture of the rendered figure on the existing preview page: in the lorry's frame the lorry stays put, the car's front starts 10 m behind the lorry's rear, and the car's rear ends level with the lorry's front. The 27 m spans front to front. The road part has its own scale; its arrows meet at 147 m of 267 m, front to front as the task defines d. The arrows are labelled as distances. The text description says the same.
-- figures.py also changes the text description of ei-kohtaa: its end points 36 m and 80 m at 12 s are right. That figure is not used in the exercise set.
-- Hash the same at the start and the end.
+- Mode: delta. Judged: the changed lines of L1-03, L1-06, L2-07 and L3-05 with their whole tasks and solutions; the other tasks stand on the previous PASS.
+- L1-03: the mean speed is half the final speed only for uniform acceleration from rest; the new sentence states exactly this condition. 24 m.
+- L1-06: the new text agrees with the lesson brief (a meeting follows from a (t,v) graph only through areas and starting positions). Still exactly one correct option.
+- L2-07: the lead 12t − t² is 32, 36 and 32 m at 4, 6 and 8 s; two figures follow from 2.0 m/s² and 6.0 s, not from the speeds 12.0 m/s.
+- L3-05 recomputed: √72 = 8.485 m/s, τ = 7.243 s, t = 8.743 s, x = 52.46 m from both position functions, car 14.49 m/s = 52.1 km/h.
+- Captures not opened (text change). Hash the same at the start and the end.

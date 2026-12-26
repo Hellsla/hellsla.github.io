@@ -150,5 +150,11 @@
     "expected": 1,
     "tol": 0,
     "note": "changing a control resets the run and clears the measured values; the sliders are back in use"
+  },
+  {
+    "expr": "JSON.stringify(window.simState.energiavarit)==='[[232,89,12],[43,138,62],null]' ? 1 : 0",
+    "expected": 1,
+    "tol": 0,
+    "note": "one colour per energy (B 1039): E_k orange, E_p green"
   }
 ]

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ee47ce8f92569998
+CONTENT-HASH: 20cf22a4234d4d1e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md "Hidastuvuus kitkasta": the colon after "a on pienempi:" leads into the formula for a_max; write "Näin saadaan suurin mahdollinen hidastuvuus. Jos jarrutat kevyemmin, a on pienempi. Suurin hidastuvuus on:" (the _max subscript keeps it unambiguous).
-- [Minor] sim-390 (pre-existing): the start-point ring covers the tick label 15; two similar model-assumption boxes are stacked.
+- [Minor] sim-390 (pre-existing): the start-point ring covers the tick label 15 — draw the label clear of the marker.
 
 ## Checked
-- batch delta review: sim-390, fig-1..6-390, fig-row-1280, theory-1280-2..4, stage-selita-390-5, text diff.
+- batch delta review: sim-390, all figures at 390 px (darker orange and brown labels legible), fig-row-1280, own 390 px crops of the two revised prompts and the summary bullet on braking.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

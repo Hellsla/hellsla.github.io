@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4f9657e793b3afc1
+CONTENT-HASH: 8e51a4f90339a31c
 
 ## Blocking
 
 ## Polish
+- lesson.md, pysahdy on the head: the question gives only the same flow; the equal efficiency appears first in the answer. "saa saman virtaaman ja niillä on sama hyötysuhde" would put the condition in the question, as the matching exercise does.
 
 ## Checked
-- Read: this packet, the word diff since the last pass (inquiry.json and lesson.md) and the lines around each change; the rest of the lesson was not reviewed again.
-- Hydropower hint: split over two formulas, same factors; 0.85·1000·12·9.81·8.0 W = 800.5 kW = the answer.
-- Goal, changed wording: power depends strongly on wind speed; true, and the lesson still teaches the cube with its conditions.
-- Retrieval feedback, changed wording: one cubic metre of air has the same mass in both winds, so the factor is 2² = 4; matches the question and refutes the option.
-- Worked example's check, changed wording: the larger (120 m) rotor has (120/82)² = 2.14 times the area; 2.14·1.02 = 2.18 MW, reference power 5.15 MW.
-- Hash 4f9657e793b3afc1 at start and end.
+- batch delta review: the three changed lines of lesson.md, read against the rest of the lesson text and searches of inquiry, exit ticket, slides and exercises. ρgh at 24 m = 235 kJ per m³; flows of 100, 200, 500 and 900 m³/s give 24, 47, 118 and 212 MW of water power (21–191 MW at η = 0.90), so "tens of megawatts or even over a hundred" is right and matches the exercise solution. Double head gives double power at equal flow and efficiency, as P = ηρQgh. E = Pt with constant or mean power is the guardrail's condition. No choice question changed in the diff. Hash the same at start and end.

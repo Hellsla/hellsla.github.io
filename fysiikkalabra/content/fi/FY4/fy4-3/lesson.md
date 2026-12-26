@@ -29,7 +29,7 @@ Curlingin heittäjä työntää kiveä vain hetken. Kun käsi irtoaa, mikään e
   <foreignObject x="336.5" y="199.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
 </svg>
 
-Jos kitkaa ei olisi lainkaan, kiven nopeus ei muuttuisi, ja se liukuisi samaan suuntaan loputtomiin. Tämä on **Newtonin ensimmäinen laki** eli **jatkavuuden laki**: jos kappaleeseen vaikuttavien voimien summa on nolla, kappale pysyy levossa tai liikkuu suoraviivaisesti tasaisella nopeudella. Voimaa tarvitaan liikkeen *muuttamiseen*, ei liikkeen ylläpitämiseen. Kappaleen taipumusta säilyttää liiketilansa sanotaan **inertiaksi** eli hitaudeksi.
+Jos kitkaa ei olisi lainkaan, kiven nopeus ei muuttuisi, ja se liukuisi samaan suuntaan loputtomiin. Tämä on **Newtonin ensimmäinen laki** eli **jatkavuuden laki**: jos kappaleeseen vaikuttavien voimien summa on nolla, kappale pysyy levossa tai liikkuu suoraviivaisesti tasaisella nopeudella. Voimaa tarvitaan liikkeen *muuttamiseen*, ei liikkeen ylläpitämiseen. Kappaleen taipumusta säilyttää liiketilansa sanotaan **inertiaksi** eli hitaudeksi. Newtonin lait pätevät sellaisinaan koordinaatistossa, joka ei itse kiihdy (inertiaalikoordinaatisto). Maan pinta on lukion laskuissa riittävän tarkasti sellainen.
 
 <figure class="unit-photo"><img src="pics/fy4/tug-of-war.webp" alt="Kolme miestä vetää paksua köyttä nojaten taaksepäin ja jalat maata vasten."><figcaption>Köydenvetäjät nojaavat taaksepäin ja painavat jalkansa maata vasten.</figcaption></figure>
 

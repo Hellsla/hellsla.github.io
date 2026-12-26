@@ -16,7 +16,7 @@
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten energia saadaan jouleina; lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E_\text{p} = 1000\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 24{,}0\,\text{m} = 235\,440\,\text{J} \approx 235\,\text{kJ}$
 **Vastaus:** $235\,\text{kJ}$, kolme merkitsevää numeroa kuten korkeuserossa $24{,}0\,\text{m}$.
-**Järkevyys:** Arvio $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ on lähellä tulosta. Jos sekunnissa putoaa satoja kuutiometrejä, teho on satoja kertoja $235\,\text{kW}$ eli kymmeniä tai satoja megawatteja, kuten suurissa vesivoimaloissa.
+**Järkevyys:** Arvio $$\begin{aligned} &1000\,\text{kg} \cdot 10\,\text{m/s}^2 \cdot 24\,\text{m} \\ &= 240\,\text{kJ} \end{aligned}$$ on lähellä tulosta. Jos sekunnissa putoaa satoja kuutiometrejä, teho on satoja kertoja $235\,\text{kW}$ eli kymmeniä megawatteja tai jopa yli sata megawattia, kuten suurissa vesivoimaloissa.
 
 ## fy4-15-L1-03
 **Annettu:** turbiiniin virtaavan veden teho $P_\text{o} = 50{,}0\,\text{MW}$, sähköteho $P_\text{a} = 46{,}0\,\text{MW}$
@@ -289,7 +289,7 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 
 **Arvio päässä.** $v \approx 14\,\text{m/s}$ ja $v^3 \approx 2700\,\text{m}^3/\text{s}^3$, joten $P \approx 1{,}8\cdot10^{3}\,\text{W}$, siis noin $10^{3}\,\text{W}$.
 
-**Tarkempi lasku.** $$\begin{aligned} &P \\ &= 0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3 \\ &\approx 1{,}7\cdot10^{3}\,\text{W} \end{aligned}$$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$.
+**Tarkempi lasku.** $$\begin{aligned} &P \\ &= 0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3 \\ &\approx 1{,}7\cdot10^{3}\,\text{W} \end{aligned}$$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$. Rajana on noin $3$ ($\sqrt{10} \approx 3{,}2$; ks. FY1:n luku Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet).
 
 **Vastaus:** $10^{3}\,\text{W}$. Perustelu: $P = \tfrac{1}{2}\rho A v^3$ ja $50\,\text{km/h} = 13{,}9\,\text{m/s}$.
 

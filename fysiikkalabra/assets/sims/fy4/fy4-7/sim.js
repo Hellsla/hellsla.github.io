@@ -85,6 +85,7 @@ new p5((p) => {
     OY = 0; p.push(); scene(st, h, hmax, fh); p.pop();
     OY = narrow ? SH : 0; p.push(); p.translate(0, OY); bars(Ek, Ep, Emek, Ek0, fh); p.pop();
     window.simState.labels = labels;
+    window.simState.energiavarit = [EK_C, EP_C, EM_C];   // [E_k, E_p, E_mek] as drawn (B 1039: orange, green, grey)
   };
 
   // wide screen: the energy bars in a band across the top, the ramp under them at the full width; phone (the sim's box under

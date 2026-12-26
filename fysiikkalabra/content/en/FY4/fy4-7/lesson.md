@@ -69,7 +69,7 @@ Gravitational potential energy is
 ```kaavat
 gravitational potential energy near the Earth's surface :: E_\text{p} = m g h
 ```
-where $E_\text{p}$ is the potential energy ($\text{J}$), $m$ the mass ($\text{kg}$), $g = 9.81\,\text{m/s}^2$ the acceleration of free fall and $h$ the height from the chosen zero level ($\text{m}$). The expression holds near the surface of the Earth, where $g$ is constant. Below the zero level $h < 0$, so the potential energy is negative. The unit is $\text{kg} \cdot \text{m/s}^2 \cdot \text{m} = \text{N} \cdot \text{m} = \text{J}$.
+where $E_\text{p}$ is the potential energy ($\text{J}$), $m$ the mass ($\text{kg}$), $g = 9.81\,\text{m/s}^2$ the acceleration of free fall and $h$ the height from the chosen zero level ($\text{m}$). The expression holds near the surface of the Earth, where $g$ is approximately constant; further from the Earth gravity gets weaker, which FY5 treats under gravitation. Below the zero level $h < 0$, so the potential energy is negative. The unit is $\text{kg} \cdot \text{m/s}^2 \cdot \text{m} = \text{N} \cdot \text{m} = \text{J}$.
 
 Kinetic energy is
 ```kaavat
@@ -126,9 +126,9 @@ where $E_\text{k}$ is the kinetic energy ($\text{J}$), $m$ the mass ($\text{kg}$
   <line x1="428" y1="101.5" x2="428" y2="304" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="90" y1="101.5" x2="428" y2="101.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <circle cx="428" cy="101.5" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="177" y="217" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2.0\,\text{J}$</span></div></foreignObject>
-  <foreignObject x="346" y="65" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$8.0\,\text{J}$</span></div></foreignObject>
-  <foreignObject x="458" y="71.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$E_\text{k}$</div></foreignObject>
+  <foreignObject x="177" y="217" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#b84700"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2.0\,\text{J}$</span></div></foreignObject>
+  <foreignObject x="346" y="65" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#b84700"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$8.0\,\text{J}$</span></div></foreignObject>
+  <foreignObject x="458" y="71.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#b84700">$E_\text{k}$</div></foreignObject>
 </svg>
 
 ### The zero level is chosen

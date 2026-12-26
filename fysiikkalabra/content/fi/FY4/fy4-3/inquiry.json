@@ -131,7 +131,10 @@
       },
       "values": {
         "pinta": {
-          "matto": "matto"
+          "matto": "matto",
+          "puu": "puulattia",
+          "jaa": "jää",
+          "kitkaton": "kitkaton pinta (ajatuskoe)"
         }
       },
       "locked": [
@@ -141,7 +144,8 @@
       "measure": [
         {
           "key": "s",
-          "label": "s (m)"
+          "label": "s (m)",
+          "decimals": 3
         },
         {
           "key": "tl",
@@ -189,11 +193,11 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Selitä mittaustesi ja voimakuvion avulla, miksi laatikko liukuu irrotuksen jälkeen, vaikka käsi ei enää työnnä sitä, ja mitä tapahtuisi, jos kitkaa ei olisi lainkaan.",
+      "prompt": "Selitä simulaation lukemien ja voimakuvion avulla, miksi laatikko liukuu irrotuksen jälkeen, vaikka käsi ei enää työnnä sitä, ja mitä tapahtuisi, jos kitkaa ei olisi lainkaan.",
       "criteria": [
         "Vastaus kertoo, että irrotuksen jälkeen laatikkoon ei vaikuta eteenpäin vievää voimaa: jäljellä ovat paino, tukivoima ja kitka.",
         "Vastaus kertoo, että laatikko hidastuu kitkan takia ja että pienempi kitka antaa pidemmän liukumatkan.",
-        "Vastaus käyttää mittaustulosta, esimerkiksi liukumatkaa kahdella pinnalla tai kitkattoman pinnan loppunopeutta.",
+        "Vastaus käyttää simulaation lukemaa, esimerkiksi liukumatkaa kahdella pinnalla tai kitkattoman pinnan loppunopeutta.",
         "Vastaus päättelee, että ilman kitkaa nopeus pysyisi samana, koska kokonaisvoima olisi nolla."
       ],
       "model": "Työnnön aikana käsi vaikuttaa laatikkoon, mutta voima loppuu, kun käsi irtoaa. Sen jälkeen voimakuviossa ovat vain paino, tukivoima ja kitka taaksepäin. Laatikko jatkaa liikettään, koska sillä on nopeus, ja vain kitka muuttaa sitä. Mallin arvoissa laatikko liukui matolla ($40\\,\\text{N}$) $1{,}125\\,\\text{m}$, puulattialla ($20\\,\\text{N}$) $2{,}25\\,\\text{m}$ ja jäällä ($10\\,\\text{N}$) $4{,}5\\,\\text{m}$: kun kitka puolittuu, liukumatka kaksinkertaistuu. Kitkattomalla pinnalla kokonaisvoima on nolla, ja nopeus pysyi radan pään asti $3{,}0\\,\\text{m/s}$:ssa. Ilman kitkaa laatikko liukuisi siis samalla nopeudella loputtomiin, kuten Newtonin ensimmäinen laki sanoo."

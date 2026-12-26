@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fe7720504eeacf6a
+CONTENT-HASH: 634710710df7593c
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/solutions.md:227 (L1-08) — "osoittaa … eli lasta vastaan" sekoittaa, ja tästä voimaratkaisusta puuttuu kuvio. — Poista "eli lasta vastaan"; lisää lapsen voimakuvio ennen kaavaa.
-- exercises/exercises.json:384 (L3-05 b) — lause "Nopeuden ollessa vakio … yhtä suuria kuin köyden voima" (selkokielellä "Kun nopeus on vakio …") antaa a- ja b-kohdan päättelyn valmiina. — Poista lause.
-- exercises/solutions.md:287 (L3-05) — ei kerrota, miksi t = 3,0 s (0,69 m/s) jätetään pois. — Lisää: "Hetkellä 3,0 s voima 3,6 N on vielä pienenemässä."
-- exercises/solutions.md:140 (L2-03) — "jatkavuuden takia" on vaikea selkokielellä. — "koska kappale jatkaa liikettään, kun voimat kumoavat toisensa".
+- solutions.md:105 — ”Pöytään kohdistuu sen painon suuruinen voima alemman kirjan kautta voimaparien ketjuna” on raskas — ”Alempi kirja painaa pöytää myös ylemmän kirjan painon verran.”
+- solutions.md:222 — ”Pöydän paino on Maan voima pöytään” jää irralliseksi — ”Pöydän paino taas on Maan voima pöytään, joten se ei ole pöydän voima lattiaan.”
 
 ## Checked
-- Read: exercise brief, all task texts, choices, feedback and solutions (packet).
-- Levels 9/9/5 (23) meet 5/4/3 and 20; no task repeats the airliner example.
-- Goals covered: motion without force, third-law pairs on different bodies, data tasks.
-- Choice feedback names each misconception; force solutions otherwise draw the diagram before the equation.
-- Easy Finnish: short sentences; noste explained where used; CT-style subscripts K/H explained.
-- No captures exist for this language and Playwright is not installed here: phone layout and figure drawing not looked at.
+- Voimaketju ja magneettitehtävä: uusi muotoilu erottaa painon ja kosketusvoiman oikein.
+- Mallivastaus erottaa nyt pöydän voiman lattiaan pöydän painosta.
+- Sijoitus 13,0 N vastaa vastausta.
+- exercises.json: opettajan hyväksymä tekstimuutos, ei diffiä arvioitavana.
+- Delta: vain muuttuneet rivit; muu nojaa aiempaan PASS-raporttiin. Kuvakaappauksia ei avattu.

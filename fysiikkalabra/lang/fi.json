@@ -1454,7 +1454,7 @@
       "selite": "Punaiset nuolet ovat laatikkoon vaikuttavia voimia, sininen nuoli on nopeus.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
-      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, irrotuksesta: $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-14": {
       "kaynnista": "Käynnistä",
@@ -1507,7 +1507,7 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Punaiset nuolet ovat voimia ja sininen nopeus; voimat ovat samassa mittakaavassa.",
+      "selite": "Punaiset nuolet ovat voimia ja sininen nopeus.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
       "tl_lepaa": "$\\text{levossa}$",
@@ -1516,7 +1516,7 @@
       "tl_kelluu": "$\\text{kelluu}$",
       "tl_pohjalla": "$\\text{pohjalla}$",
       "tl_pito": "$\\text{tangon varassa}$",
-      "lukemat": "$\\rho_\\text{kappale} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{neste} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{noste} = {{Fn}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positiivinen suunta ylös)<br>$V_\\text{syrj} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{p} = {{Fp}}\\,\\text{N}$, {{st}}"
+      "lukemat": "$\\rho_\\text{kappale} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{neste} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{noste} = {{Fn}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positiivinen suunta ylös)<br>$V_\\text{syrj} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{p} = {{Fp}}\\,\\text{N}$, {{st}}"
     },
     "fy4-13": {
       "kaynnista": "Käynnistä",
@@ -1596,7 +1596,7 @@
       "normaali": "normaali",
       "nopea": "nopea",
       "komponentit": "Näytä painon komponentit",
-      "selite": "Punaiset nuolet ovat voimia ja katkoviivat komponentteja; kuvaajan rengas: laatikko liukuu. Nuolten mittakaava riippuu massasta.",
+      "selite": "Punaiset nuolet ovat voimia, sininen nopeus, katkoviivat komponentteja; rengas: liukuu. Voimien mittakaava riippuu massasta.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
       "lukemat": "$G = {{G}}\\,\\text{N}$, $G_x = {{Gx}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$F_\\mu = {{F}}\\,\\text{N}$, $\\mu_0 N = {{Fm}}\\,\\text{N}$<br>{{tila}}, <strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$",

@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a5292b80ed2fca65
+CONTENT-HASH: 437419b49598389b
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json (simulaatio text) — "oikealla kärryn voimakuvio" ei pidä paikkaansa puhelimessa, jossa kuvat ovat allekkain — "Ylhäällä on tilannekuva, sen alla kärryn voimakuvio ja alimpana nopeuden kuvaaja."
-- exit-ticket.json (2) — "Hissi liikkuu ylöspäin ja hidastaa" — "Hissi liikkuu ylöspäin ja hidastuu, kun se pysähtyy kerrokseen."
-- inquiry.json (exp-3 question feedback) — "Liike ei tee voimaa." — "Liike ei aiheuta voimaa."
-- inquiry.json (pred-1 feedback) — "kärry kiihtyy $1{,}0\,\text{m/s}^2$ voimalla" — "kärryn kiihtyvyys on $1{,}0\,\text{m/s}^2$, kun voima on $1{,}0\,\text{N}$".
-- sim (voimakuvio, 390 px) — F on hyvin lyhyt painon rinnalla — kokeessa 1 voisi sanoa, että vain F:n pituus muuttuu (carried over).
+- lang/fi-easy.json:1416 — lukemissa "kuvaajan suoran jyrkkyys", simulaation johdannossa ja käyttöohjeessa "kulmakerroin"; opiskelija voi pitää niitä eri suureina — "(kuvaajan suoran kulmakerroin)".
+- content/fi-easy/FY4/fy4-4/inquiry.json (pred-2, oikea palaute) — "massiivisemman" on vaikea sana selkokielessä — "Kun massa on kaksi kertaa suurempi, sama voima muuttaa nopeutta puolet hitaammin."
+- content/fi-easy/FY4/fy4-4/inquiry.json:480 — "Piirrä itse" -tehtävän voimakuvio on sama kuin juuri edellä olevan laskutehtävän ratkaisussa — vaihda tilanne, esimerkiksi työnnön jälkeen yhä liukuva kirja.
+- content/fi-easy/FY4/fy4-4/lesson.md:96 — "vierimisvastusta" jää selittämättä — "vierimisvastusta eli renkaiden pyörimistä vastustavaa voimaa".
 
 ## Checked
-- Read: lesson text, inquiry texts, exit ticket; reading level suits easy Finnish.
-- Path, predictions and experiments, staged example, draw task: in order.
-- sim.js read (shared); not run by me.
-- Captures seen: sim-390, contact sheet 3. Other captures not opened.
+- Diff: the Käyttöohje now says "Tavallinen", matching the speed menu option "tavallinen" (390 px simulation capture); "Nopea" also matches.
+- The change touches no number, task, figure or gating; the earlier PASS judgement holds.
+- Exercises not judged (separate review).

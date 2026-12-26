@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 32a5619c17280d4b
+CONTENT-HASH: bacb6b0a95d84512
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
 ## Checked
-- batch delta review: "noin yhdeksäsosa" matches 5,5 m/s against 47,6 m/s in the lesson and is more accurate than a tenth.
+batch delta review: "samanpainoinen" korjattu yhdyssanaksi ja tiivistelmän viittaus "ks. luku Noste" on selvä; ei vaikutusta tehtäviin, palautteisiin tai kuviin.

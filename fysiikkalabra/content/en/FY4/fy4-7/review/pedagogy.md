@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: c8488d1ba3ab19a8
+CONTENT-HASH: a3ff799e03e6c76d
 
 ## Blocking
-(none)
 
 ## Polish
-- content/en/FY4/fy4-7/inquiry.json:32 — prediction 1 is nearly decided beforehand: the hook gives "double speed, four times as high" and this feedback derives h = v²/2g — give only the time, average velocity and number here and leave the symbolic square to the experiments.
-- content/en/FY4/fy4-7/lesson.md:78 — the derivation of E_k (vertical throw, graph area, ramp with sin α, energy) is one dense paragraph — split it into three short numbered steps.
-- content/en/FY4/fy4-7/lesson.md:78 — "9.81 m/s every second" is not tied to g before t = v/g — add "that is, by g times one second".
-- content/en/FY4/fy4-7/lesson.md:188 — the roller-coaster caption teaches nothing — "At the top of the loop the car has both potential and kinetic energy; on the way down potential energy changes into kinetic energy."
-- assets/sims/fy4/fy4-7/sim.js:51 — the one-line colour legend folds into a box titled "Assumptions of the model and explanation" beside the lesson's "Assumptions of the model" — show the legend unfolded (15 words or fewer) or drop it.
+- content/en/FY4/fy4-7/lesson.md:78 — The E_k derivation is one paragraph of about 170 words with many inline fractions. — Split it at "On a frictionless ramp" and give h = v²/2g its own display row.
+- content/en/FY4/fy4-7/lesson.md:20 — The square-of-the-speed paragraph is about 135 words. — Start a new paragraph at "At double the speed".
+- lang/en.json:436 — The simulation's box "Assumptions of the model and explanation" holds a colour legend and sits above the standard box "Assumptions of the model". — Rename it (e.g. "Colours and arrows") or move the legend into "How to use".
+- assets/sims/fy4/fy4-7/sim.js — At 390 px the h_max label is crowded against the cart and the angle label (capture sim-t50-390). — Place it near the h axis, above the dashed line.
+- content/en/FY4/fy4-7/inquiry.json (pr-nousu) — The correct feedback hands over h = v²/2g just before prediction 1, which makes the triple-speed question mostly substitution. — Drop "Keep the result in mind: next you predict how a cart climbs a ramp."
 
 ## Checked
-- Full reading (not a delta): lesson.md, inquiry.json, exit-ticket.json, meta.json, figure descriptions; contact sheets 1–5.
-- Slot goals met: E_k, E_p, E_mech, zero level, conservative force beyond gravity (spring, electric).
-- Experiments 1–3 each vary one quantity with the others locked and can refute the predictions or isolate friction; conclusion criteria are observable.
-- Worked example is staged; error item and transfer task give diagnostic feedback and progressive hints.
-- Check 2 needs its graph, legible at 390 px; its description gives the points without the mass; the theory graph (1.0 kg) does not give it away.
-- Checks and exit ticket use misconception-based items.
-- Simulation labels and controls usable at 390 and 1280 px.
-- Exercise set not judged (separate review).
+- The previous blocking finding is fixed: the hook no longer states the 0.46 m that the retrieval item asks.
+- Slot goals are covered (E_k, E_p, mechanical energy, spring potential energy, conservative forces); the prerequisites suffice.
+- The opening question is answered in the theory, the reflection and the explanation check.
+- Both predictions can be refuted; speed, ramp, friction and mass are varied one at a time.
+- Simulation run in the preview (gentle, steep, friction, 1 and 2 kg): the values match the feedback and model answers, with no page errors.
+- Option feedback names the misconception and gives a reason.
+- The worked example is staged, one step per stage.
+- Theory figures sit beside their paragraphs; the graph check needs its figure, and the theory graph (another mass) does not give the answer away.
+- The exit ticket tests the zero level and the square of the speed.
+- Simulation controls and readout are usable at 390 and 1280 px; the workload fits one lesson.

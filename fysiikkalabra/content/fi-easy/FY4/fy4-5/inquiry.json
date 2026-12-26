@@ -272,12 +272,12 @@
       "after": [
         "exp-1"
       ],
-      "prompt": "Selitä mittaustesi ja voimakuvion avulla, miksi tukivoima ja kiihtyvyys pienenevät, kun vetokulma kasvaa ja voima pysyy samana.",
+      "prompt": "Selitä simulaation lukemien ja voimakuvion avulla, miksi tukivoima ja kiihtyvyys pienenevät, kun vetokulma kasvaa ja voima pysyy samana.",
       "criteria": [
         "Vastaus kertoo, että narun voima jaetaan vaakakomponenttiin $F\\cos\\alpha$ ja pystykomponenttiin $F\\sin\\alpha$.",
         "Vastaus kertoo, että pystykomponentti kannattelee osan painosta, joten tukivoima on $G - F\\sin\\alpha$.",
         "Vastaus kertoo, että vain vaakakomponentti kiihdyttää pulkkaa, joten $a = \\dfrac{F\\cos\\alpha}{m}$ pienenee kulman kasvaessa.",
-        "Vastaus käyttää mittaustulosta, esimerkiksi tukivoimaa tai kiihtyvyyttä kahdella eri kulmalla."
+        "Vastaus käyttää simulaation lukemaa, esimerkiksi tukivoimaa tai kiihtyvyyttä kahdella eri kulmalla."
       ],
       "model": "Narun voima $F = 100\\,\\text{N}$ jaetaan komponentteihin $F_x = F\\cos\\alpha$ ja $F_y = F\\sin\\alpha$. Kun kulma kasvaa, pystykomponentti kasvaa. Se kannattelee suuremman osan painosta. Siksi jään tukivoima $N = G - F\\sin\\alpha$ pienenee. Mallin arvoissa se on $196\\,\\text{N}$ vaakasuoralla vedolla ja $146\\,\\text{N}$ kulmalla $30^\\circ$. Samalla vaakakomponentti pienenee. Kitkaa ei ole, joten vain vaakakomponentti kiihdyttää pulkkaa: $a = \\dfrac{F\\cos\\alpha}{m}$ on $5{,}0\\,\\text{m/s}^2$ kulmalla $0^\\circ$ ja $2{,}5\\,\\text{m/s}^2$ kulmalla $60^\\circ$. Voima ei siis vaikuta vain suuruudellaan vaan myös suunnallaan."
     },
@@ -330,7 +330,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi mittauksiin. Mitä opit tukivoiman suuruudesta? Mitä opit voiman suunnan merkityksestä? Palaa myös alun pulkkaan. Miten jään tukivoima eroaa vedossa ja työnnössä? Miksi se eroaa?",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin. Mitä opit tukivoiman suuruudesta? Mitä opit voiman suunnan merkityksestä? Palaa myös alun pulkkaan. Miten jään tukivoima eroaa vedossa ja työnnössä? Miksi se eroaa?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -530,7 +530,7 @@
           "detail": "$F\\cos 30^\\circ - F_\\mu = 0$ ja $N - mg - F\\sin 30^\\circ = 0$, joten $F_\\mu \\approx 52\\,\\text{N}$ ja $N \\approx 148\\,\\text{N}$."
         }
       ],
-      "model": "Laatikkoon vaikuttavat Maa, lattia ja kahva. Maan vetovoima eli paino $\\overline{G}$ osoittaa keskipisteestä alas. Lattia vaikuttaa alapinnasta kahdella voimalla. Tukivoima $\\overline{N}$ osoittaa kohtisuoraan ylös. Kitkavoima $\\overline{F}_\\mu$ osoittaa taaksepäin, koska laatikko liukuu eteenpäin. Kahvan voima $\\overline{F}$ osoittaa vinosti alas eteenpäin. Liikkeen suuntaista lisävoimaa ei ole. Laatikko liukuu tasaisesti, joten kokonaisvoima on nolla. Kun $x$ osoittaa eteenpäin ja $y$ ylös, saadaan seuraavat yhtälöt. $x$: $F\\cos 30^\\circ - F_\\mu = 0$, joten $F_\\mu = 60\\,\\text{N}\\cdot\\cos 30^\\circ \\approx 52\\,\\text{N}$. $y$: $N - mg - F\\sin 30^\\circ = 0$, joten $$\\begin{aligned} &N = 12\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &+ 60\\,\\text{N}\\cdot\\sin 30^\\circ \\\\ &\\approx 148\\,\\text{N} \\end{aligned}$$. Tukivoima on painoa $118\\,\\text{N}$ suurempi, koska kahvan voiman pystykomponentti painaa laatikkoa lattiaa vasten."
+      "model": "Laatikkoon vaikuttavat Maa, lattia ja kahva. Maan vetovoima eli paino $\\overline{G}$ osoittaa keskipisteestä alas. Lattia vaikuttaa alapinnasta kahdella voimalla. Tukivoima $\\overline{N}$ osoittaa kohtisuoraan ylös. Kitkavoima $\\overline{F}_\\mu$ osoittaa taaksepäin, koska laatikko liukuu eteenpäin. Kahvan voima $\\overline{F}$ osoittaa vinosti alas eteenpäin. Liikkeen suuntaista lisävoimaa ei ole. Laatikko liukuu tasaisesti, joten kokonaisvoima on nolla. Kun $x$ osoittaa eteenpäin ja $y$ ylös, saadaan seuraavat yhtälöt. $x$: $F\\cos 30^\\circ - F_\\mu = 0$, joten $F_\\mu = 60\\,\\text{N}\\cdot\\cos 30^\\circ \\approx 52\\,\\text{N}$. $y$: $N - mg - F\\sin 30^\\circ = 0$, joten $$\\begin{aligned} &N = 12\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &+ 60\\,\\text{N}\\cdot\\sin 30^\\circ \\\\ &\\approx 148\\,\\text{N} \\end{aligned}$$. Tukivoima on suurempi kuin paino $118\\,\\text{N}$, koska kahvan voiman pystykomponentti painaa laatikkoa lattiaa vasten."
     },
     {
       "id": "lahtolippu",

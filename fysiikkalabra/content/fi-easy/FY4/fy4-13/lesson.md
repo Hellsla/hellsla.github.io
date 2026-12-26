@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Joskus kaksi kappaletta liikkuu yhdessä, koska lanka sitoo ne toisiinsa. Kun lanka on kireä eikä veny, kappaleet kulkevat saman matkan samassa ajassa. Silloin niiden kiihtyvyydet ovat yhtä suuret, ja merkitään niitä $a$. Lanka siirtää voiman kappaleelta toiselle: se vetää kumpaakin kappaletta itseään kohti. Tässä luvussa lanka on kevyt ja venymätön, ja väkipyörä on kevyt ja kitkaton. Väkipyörä on pyörä, jonka yli lanka kulkee. Pöydän kitka ja ilmanvastus jätetään huomiotta.
+Joskus kaksi kappaletta liikkuu yhdessä, koska lanka sitoo ne toisiinsa. Kun lanka on kireä eikä veny, kappaleet kulkevat saman matkan samassa ajassa. Silloin niiden kiihtyvyydet ovat yhtä suuret, ja merkitään niitä $a$. Lanka siirtää voiman kappaleelta toiselle: se vetää kumpaakin kappaletta itseään kohti. Tässä luvussa lanka on kevyt ja venymätön, ja väkipyörä on kevyt ja kitkaton. Väkipyörä on pyörä, jonka yli lanka kulkee. Tässä väkipyörä pysyy paikallaan. Jos väkipyörä liikkuisi, kiihtyvyydet eivät olisi yhtä suuret. Pöydän kitka ja ilmanvastus jätetään huomiotta.
 
 Kytketyt kappaleet käsitellään yksi kerrallaan. Kummallekin piirretään oma voimakuvio. Voimakuvio on kuva, jossa on vain yhteen kappaleeseen vaikuttavat voimat. Kummallekin kirjoitetaan myös oma liikeyhtälö. Kuvan kärryyn vaikuttavat paino $\overline{G}_1$, pöydän tukivoima $\overline{N}$ ja langan jännitysvoima $\overline{T}_1$. Jännitysvoima on voima, jolla kireä lanka vetää kappaletta. Riippuvaan punnukseen vaikuttavat paino $\overline{G}_2$ ja langan jännitysvoima $\overline{T}_2$.
 
@@ -296,7 +296,7 @@ Toinen virhe on pitää voimia $\overline{T}_1$ ja $\overline{T}_2$ voimana ja v
 
 ## Tiivistelmä
 - Langalla tai väkipyörän yli kytketyillä kappaleilla on kummallakin oma voimakuvio ja oma liikeyhtälö $\Sigma F = ma$. Positiivinen suunta valitaan kullekin kappaleelle kiihtyvyyden suuntaan. Jos suuntaa ei tiedetä, sen saa olettaa: negatiivinen ratkaisu kertoo, että kiihtyvyys on vastakkainen.
-- Kevyt, venymätön lanka ja kevyt, kitkaton väkipyörä antavat kappaleille saman kiihtyvyyden $a$ ja yhtä suuret jännitysvoimat $T_1 = T_2 = T$.
-- Kärrylle ja riippuvalle punnukselle $a = \frac{m_2}{m_1 + m_2}\,g$ ja $T = \frac{m_1 m_2}{m_1 + m_2}\,g$. Kahdelle riippuvalle kappaleelle $a = \frac{m_2 - m_1}{m_1 + m_2}\,g$ ja $T = \frac{2 m_1 m_2}{m_1 + m_2}\,g$.
+- Kevyt, venymätön lanka ja kevyt, kitkaton, paikallaan oleva väkipyörä antavat kappaleille saman kiihtyvyyden $a$ ja yhtä suuret jännitysvoimat $T_1 = T_2 = T$.
+- Kärrylle ja riippuvalle punnukselle, kun pöydän kitka ja ilmanvastus jätetään huomiotta, $a = \frac{m_2}{m_1 + m_2}\,g$ ja $T = \frac{m_1 m_2}{m_1 + m_2}\,g$. Kahdelle riippuvalle kappaleelle $a = \frac{m_2 - m_1}{m_1 + m_2}\,g$ ja $T = \frac{2 m_1 m_2}{m_1 + m_2}\,g$.
 - Kiihtyvän riippuvan kappaleen jännitysvoima ei ole sen paino. Kärryn ja punnuksen tapauksessa $T < m_2 g$. Kahdella riippuvalla kappaleella $T$ on painojen välissä.
 - Jännitysvoimat $\overline{T}_1$ ja $\overline{T}_2$ vaikuttavat eri kappaleisiin. Ne eivät ole voima ja vastavoima.

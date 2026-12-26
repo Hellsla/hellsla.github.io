@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: beed9dc7a6f088ff
+CONTENT-HASH: 933ecd3fda426b86
 
 ## Blocking
 
 ## Polish
-- lesson.md:14, pics/fy4/fy4-13-tilanne.webp — (carried) the arrow G₂ is still too long: G₁ : G₂ : T is about 64 : 45 : 24, so the diagrams give different accelerations. The order of lengths is right — shorten G₂.
-- inquiry.json:113 (sim howto) — before the start the cart is still held and by the lesson T = m₂g, but the visible diagrams and readings show T < m₂g — say that they describe the motion after release.
-- lesson.md:215 — (carried) "eri kappaleisiin mutta kuuluvat eri vuorovaikutuksiin" — "ja kuuluvat": both facts rule out a third-law pair.
-- inquiry.json:395 (siirto, mistake 0.2032) — (carried) "painovoiman kiihtyvyyteen" — "putoamiskiihtyvyyteen", the course term.
-- (carried) inquiry.json:428 (check-1, option g) — "kokonaisvoima on paino miinus jännitysvoima" fits only the heavier body; the lighter one's net force is T − G₁, upwards — name both.
+- lesson.md:14, pics/fy4/fy4-13-tilanne.webp — G₂ is drawn too long: G₁ : T₁ : T₂ : G₂ = 155 : 56 : 51 : 106 px, so the cart's diagram gives a ≈ 0,35g and the weight's a ≈ 0,5g. The order of lengths and the text are right and no scale is claimed — shorten G₂ to about 80 px.
+- inquiry.json:113 (sim howto) — the diagrams and readings are shown before the start with T < m₂g, but the lesson says a cart held still has T = m₂g — say that they describe the motion after release.
+- inquiry.json:428 (check-1, option g) — "kokonaisvoima on paino miinus jännitysvoima" describes the heavier body; the lighter one's net force is T − G₁, upwards — name both.
+- inquiry.json:379, 438 (siirto, check-2) — the prompts call the string only light, while the solutions also use "venymätön" — add it to the prompts.
 
 ## Checked
-- Mode: full. Lesson, inquiry, lesson-answers.py, exit ticket, sim-spec and sim.js read in full.
-- Recomputed with own equations: example 2.80 m/s², 4.20 N; exp-1 T 2.45, 3.27, 3.68 N; exp-2 3.68 N, net 0.736 N; data 3.27 N; siirto 0.307 kg; check-2 3.36 N; check-3 3.27 m/s², 5.23 N; every mistake value.
-- Simulation run in this language's preview: all 32 combinations of situation and masses give my a, T and net forces; three runs end at 0.60 m with v² = 2as; equal masses stay at rest. Code read.
-- Experiments lock the situation and m₂, vary only m₁, and simState gives the measured keys.
-- Figures viewed as rendered in the preview: only forces on the body, T₁ = T₂, N = G₁, v and a beside the bodies. Other lengths agree with their forces.
-- "Etsi virhe" figure: the one error is G₂ drawn on the cart.
-- Light inextensible string, light frictionless pulley, no friction or air resistance: stated; equal tensions follow from these, not the third law.
-- Each choice has one right option and correct feedback; the exit ticket is right (a falls, T rises towards m₂g).
-- Not opened: the packet's captures (the preview was used instead).
-- Hash the same at the start and the end.
+- Full review of 15a6f4dcd532f172; inquiry.json was edited meanwhile: the only change, three "virhe" feedbacks (lines 361–369), judged too and right.
+- All numbers recomputed by solving both equations of motion: example 2,80 m/s², 4,20 N; exp-1 T 2,45 / 3,27 / 3,68 N, net 1,635 N; exp-2 3,68 N, net 0,736 N; data 3,27 N; siirto 0,307 kg; check-2 3,36 N; check-3 3,27 m/s², 5,23 N; mistake values agree.
+- Simulation run in the preview: all 32 combinations give my a, T and net forces; both situations end at 0,60 m with v² = 2as.
+- Experiments lock the situation and m₂ and vary only m₁; simState gives the measured keys.
+- Changed picture virhe.webp measured: N 171 px, G₁ 172 px: G₂ on the cart is now the only error.
+- Atwood picture: T₁ = T₂ within 2 px, G₂ = 2G₁, T between the weights; pulkat and esimerkki are to scale from their coordinates.
+- Force diagrams: right body, no third-law pair on one diagram, v and a never drawn as forces; equations and signs match.
+- Conditions stated: light inextensible string, light frictionless fixed pulley, no friction or air resistance; equal tensions follow from these, not from the third law.
+- Each choice has exactly one right option; exit ticket and model answers agree with the theory.
+- Rounding and reasonableness checks sound; scope inside FY4.

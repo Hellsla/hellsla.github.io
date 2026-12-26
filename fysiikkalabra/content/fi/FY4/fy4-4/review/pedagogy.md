@@ -1,19 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 9f53dce5f3381c20
+CONTENT-HASH: e8b80c8fe87009f8
 
 ## Blocking
-None.
 
 ## Polish
-- assets/sims/fy4/fy4-4/sim.js (graph) — the fixed axis of ±5 m/s flattens the typical 0–2 m/s runs, especially on a phone, so "slope doubles / halves" is hard to see; the "t (s)" label also sits on the data points near t = 1 s. — Tighten the v range for runs from rest (or make it adapt) and move the label below the axis.
-- inquiry.json (check-3 "Piirrä itse") — check-2's solution, just above, already draws nearly the same diagram (push, friction, G, N, a to the right), so the independent drawing is mostly copying. — Change check-3 to a different case, e.g. a book sliding and slowing after release, or a box on a rope slowing on the way down.
-- lesson.md (Esimerkki, last paragraph "Esimerkiksi tasaisella nopeudella …") — a second reasonableness argument hangs after step 8 and begins "Esimerkiksi" with nothing to exemplify. — "Sama virhe näkyy tasaisessa nousussa: köysi vetää silloin painon suuruisella voimalla, mutta painon unohtava lasku antaisi kiihtyvyydeksi noin $9{,}8\,\text{m/s}^2$."
+- inquiry.json:130 — "oikealla kärryn voimakuvio" is wrong on a phone, where the force diagram is under the situation picture. Write "Ylhäällä on tilannekuva, sen jälkeen kärryn voimakuvio ja alimpana nopeuden kuvaaja, jonka kulmakerroin on kiihtyvyys."
+- inquiry.json:227 — Koe 2's table shows the mass twice ("massa m" and "m (kg)"). Drop the `m` entry from `measure`.
+- lesson.md:228 — the extra "Esimerkiksi tasaisella nopeudella..." paragraph is one hard sentence after the reasonableness check. Write "Tasaisella nopeudella nousevalle elementille $T = mg$ ja $a = 0$. Painon unohtava lasku antaisi silloinkin noin $9{,}8\,\text{m/s}^2$."
+- exit-ticket.json:9 — "$a < 0$" is used without naming the positive direction. Write "Kun ylöspäin on positiivinen, $T - G = ma$ ja $a < 0$, joten $T < G$."
+- inquiry.json (exp-2, johtopaatos) — at 390 px the mass experiment and the conclusion sit in the closed "Lisää tutkittavaa", although the mass dependence is a core goal (at 1280 px exp-2 is outside). If it can be changed, fix the placement in the shared component.
 
 ## Checked
-- Full review (packet mode: full); captures of the sim, lab, experiments, theory, example, option figures and checks; sim.js read.
-- Predictions precede evidence, and each of the three experiments can refute its prediction; the sim's run and end logic make sense for exp-3 (slows, stops, returns).
-- The opening truck question is answered by the theory, not before prediction.
-- Theory and figures lead to ΣF = ma after forces; the example is staged, one step per stage.
-- Option figures each carry one error, the feedback names it, and descriptions give the same data without a verdict.
-- fbd plan (identify, select, equations) is practised, with a draw task; solutions draw the diagram first.
-- Exit ticket tests the core idea; Finnish and terms read well.
+- Path: retrieval, three predictions, experiments, theory, staged example, transfer and checks; the lorry question is answered.
+- Slot goals covered: rest, constant velocity, speeding up and slowing down; forces before the equation.
+- Each prediction's wrong options can be refuted by its experiment, with one varied quantity.
+- fbd plan: identify, select, equations, plus a draw task; each distractor diagram has one error that its feedback names.
+- No option figure or description discloses the answer; solutions draw the diagram before the equations.
+- Example has one step per stage and does not recur among the lesson's own tasks.
+- Theory figures sit by their paragraphs and are legible at 390 px.
+- Simulation readable at 390 and 1280 px; by the code, the track stops the run before the graph's ±5 m/s limit in the extreme settings.
+- Exit ticket tests the core idea; workload fits one lesson.

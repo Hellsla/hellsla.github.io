@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 94a323e48f64b6a6
+CONTENT-HASH: b560a4593fbad571
 
 ## Blocking
 
 ## Polish
-- (carried over, not re-examined) assets/sims/fy4/fy4-3/sim.js:872 — on the frictionless surface with v0 = 1,0 m/s the run lasts 13 s (1 s push + 12 s), but the (t, v) graph stops at 6 s and the dot disappears while the box keeps moving. This was already so before the change and it misleads no one, but a student can wonder where the curve went — let `tmax` follow the run, or say so in `howto`.
-- (carried over, not re-examined) assets/sims/fy4/fy4-3/sim.js:1095 — at 390 px the present-moment halo at t = 0 covers the "0" label on the graph axis (fy4-3-sim-390.png). This is a drawing detail only.
-- (carried over, not re-examined) lesson.md:361 — "Moottorin voima 48 kN on tarkka arvo … eikä sitä tarvitse pyöristää": 96 kN has two significant figures, just like 48 kN, so the sentence about an exact value is not needed and sits uneasily with the guardrail on significant figures. A wording matter only.
+- lesson.md:262 — "Moottorin voima $48\,\text{kN}$ on tarkka arvo" is not stated in the task; 48 kN and 96 kN simply have two significant figures each — justify the answer by the data's two figures instead.
+- inquiry.json:345 — "Jos laatikkoon vaikuttaisi vain taaksepäin osoittava voima, laatikko hidastuisi": weight and the normal force act too — "Jos vaakasuunnassa vaikuttaisi vain …".
+- lessons/FY4/fy4-3/figures.py, crate options (check-1) — the force diagrams also show the belt, though a voimakuvio should hold only the object and its forces; the friction symbols lie on the belt and are hard to read — leave the belt out or move the labels below it.
 
 ## Checked
-- inquiry.json, kertaus: a (t, x) curve bending upwards belongs to the chapter on acceleration (fy4-2, title checked); the reference is now right.
-- lesson.md, plane: ΣF = 0 and only F1, F2 and Fv act horizontally, so these three cancel: 48 + 48 = 96 kN. The new sentence gives the reason, and agrees with the figure and its text.
-- meta.json, new Pohjatiedot texts: right (velocity has magnitude and direction; an opposite vector has a minus sign).
-- Only the delta was judged; the rest stands on the previous PASS. Hash the same at the start and the end.
+- Recomputed: plane 2 · 48 = 96 kN; trailer 420 + 260 = 680 N (mistake 160 N); G = 98,1 N; push on the wooden floor 110 N.
+- Experiment 1: s = 1,125 / 2,25 / 4,5 m, F·s = 45 N·m on every surface, so 9,0 m at 5,0 N; the listed mistakes and hints fit.
+- Simulation run on the fi-easy page at 1280 and 390 px, four surfaces, v0 = 3 and 1 m/s: s, t, final speed, F, F_μ and ΣF_x agree with my values; no page errors.
+- Simulation picture: no forward force after release, friction gone at rest, velocity arrow 22 px per m/s (8 px at least), and the time axis now reaches 14 s for the 13 s frictionless run.
+- Experiment setup: v0 locked, only the surface varies; mass and run-up are fixed; the model box states constant friction, no air resistance and the thought experiment.
+- Collision data: the two series mirror each other within the small scatter, peak about 4 N, about 1,4 N at 0,07 s, as the feedback says.
+- Force diagrams (stone, skaters, two systems, car, plane, lamp): directions, points of application, balanced lengths and names right; no third-law pair on one body; the pair is internal for A and B together.
+- Choices: exactly one right option in each; the book's normal force and weight are paired with their true reaction forces.
+- First law, inertial frame, third law and the exit ticket agree across theory, summary, feedback and model answers.
+- Hash the same at the start and the end.

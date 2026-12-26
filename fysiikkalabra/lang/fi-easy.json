@@ -1454,7 +1454,7 @@
       "selite": "Punaiset nuolet ovat laatikkoon vaikuttavia voimia. Sininen nuoli on nopeus.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
-      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat": "$F = {{F}}\\,\\text{N}$, $F_\\mu = {{Fmu}}\\,\\text{N}$, <strong>$\\Sigma F_x = {{sx}}\\,\\text{N}$</strong><br>$G = {{G}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$v = {{v}}\\,\\text{m/s}$, irrotuksesta: $s = {{s}}\\,\\text{m}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-14": {
       "kaynnista": "Käynnistä",
@@ -1492,7 +1492,7 @@
       "normaali": "normaali",
       "nopea": "nopea",
       "komponentit": "Näytä painon komponentit katkoviivoin",
-      "selite": "Punaiset nuolet ovat voimia ja katkoviivat ovat komponentteja. Kuvaajan rengas tarkoittaa, että laatikko liukuu. Nuolten mittakaava riippuu massasta.",
+      "selite": "Punaiset nuolet ovat voimia, sininen nopeus, katkoviivat komponentteja. Rengas tarkoittaa liukumista. Voimien mittakaava riippuu massasta.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
       "lukemat": "$G = {{G}}\\,\\text{N}$, $G_x = {{Gx}}\\,\\text{N}$, $N = {{N}}\\,\\text{N}$<br>$F_\\mu = {{F}}\\,\\text{N}$, $\\mu_0 N = {{Fm}}\\,\\text{N}$<br>{{tila}}, <strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$",
@@ -2850,7 +2850,7 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Punaiset nuolet ovat voimia ja sininen nuoli on nopeus. Voimat on piirretty samalla mittakaavalla.",
+      "selite": "Punaiset nuolet ovat voimia ja sininen nuoli on nopeus.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio}$",
       "tl_lepaa": "$\\text{levossa}$",
@@ -2859,7 +2859,7 @@
       "tl_kelluu": "$\\text{kelluu}$",
       "tl_pohjalla": "$\\text{pohjalla}$",
       "tl_pito": "$\\text{tangon varassa}$",
-      "lukemat": "$\\rho_\\text{kappale} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{neste} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{noste} = {{Fn}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (ylös on positiivinen suunta)<br>$V_\\text{syrj} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{p} = {{Fp}}\\,\\text{N}$, {{st}}"
+      "lukemat": "$\\rho_\\text{kappale} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{neste} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{noste} = {{Fn}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (ylös on positiivinen suunta)<br>$V_\\text{syrj} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{p} = {{Fp}}\\,\\text{N}$, {{st}}"
     }
   },
   "practice": {
