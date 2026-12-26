@@ -12,7 +12,7 @@
   "kokonais": {
    "cols": "c73",
    "fi": {
-    "Kaksi rinnan: $R = \\dfrac{R_1 R_2}{R_1 + R_2}$": "Kaksi rinnan"
+    "Kaksi rinnan: $R = \\dfrac{R_1 R_2}{R_1 + R_2}$": ""
    },
    "class": "tight"
   }

@@ -124,7 +124,9 @@ def bilingual_static(p):
     folder, deck = ok.bilingual(p)
     table = parit.terms()
     dropped = sum(v == "" for own in parit.adjustments(folder)["slides"].values() for v in own.get("fi", {}).values())
-    alone = [(w, x.en) for w, x in parit.pairs_of(deck) if not x.fi and re.search(r"[A-Za-z]{3}", re.sub(r"\$[^$]*\$", "", x.en))]
+    said = lambda o: {o} if isinstance(o, str) else set().union(*(said(v) for v in (o.values() if isinstance(o, dict) else o))) if isinstance(o, (dict, list)) else set()
+    same = said(ok.load(ok.ROOT / "content/fi" / p.relative_to(ok.ROOT / "content/en"), "fi")[1])     # "Tsunami": one line says both
+    alone = [(w, x.en) for w, x in parit.pairs_of(deck) if not x.fi and x.en not in same and re.search(r"[A-Za-z]{3}", re.sub(r"\$[^$]*\$", "", x.en))]
     check(f"{name} en-fi: a text without Finnish only where {parit.ADJUST} drops it", len(alone) <= dropped, alone[:4])
     terms = [(w, x.en, x.fi) for w, x in parit.pairs_of(deck) if x.fi and parit.concepts(x.en, "en", table) != parit.concepts(x.fi, "fi", table)]
     check(f"{name} en-fi: the same key terms are marked in both languages", not terms, terms[:3])
