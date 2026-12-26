@@ -141,3 +141,6 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 - 111.5 Yhteiset (jaettu): kirjaston haku ja suodattimet, CSV-vienti kokeisiin, opettajan demonstraatiotila, puuttuvat testit; ulkoasu ja tekstit opettajalle ennen yhdistämistä. **Varattu: claude/sim-yhteiset**
 - 111.6 Korjaukset kurssi kerrallaan raporttien mukaan, kun jonon 110 kurssihaara on valmis: P0 → P1 → P2.
 - 111.7 Loppuraportti simulaatiokohtaisesti (ongelma, korjaus, perustelu, testit, jäljellä).
+
+## 115. Henkilökohtainen oppimisen ohjaus, pilotti FY4 luvut 1–3 (opettaja 2026-12-26 "laita muistiin"; brief `docs/briefs/henkilokohtainen-ohjaus-2026-12-26.md`)
+**EI ALOITETTU.** Suoritettujen ja osattujen tehtävien erottaminen, hajautettu kertaus "Muistatko vielä?" ja itsearviointimatriisi, joka ohjaa harjoitteluun. Yksi järjestelmä nykyisten osien päälle, ei rinnakkaista. Jaettu muutos: alkaa aikaisintaan, kun rivien 110, 111 ja 114 paketit ovat mainissa. Liittyy riveihin 25, 82.4 ja 86.11–86.12. Ei julkaista ilman opettajan lupaa.
