@@ -1475,7 +1475,7 @@
       "selite": "Red arrows are forces, blue is the velocity and orange the acceleration.",
       "tilannekuva": "$\\text{Situation}$",
       "voimakuvio": "$\\text{Free-body diagram}$",
-      "lukemat": "$G = {{G}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$<br>$t = {{t}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $a = {{a}}\\,\\text{m/s}^2$ (positive direction down)<br>At the end of the jump <strong>$v = {{vT}}\\,\\text{m/s}$</strong>, greatest $F_\\text{v} = {{Fmax}}\\,\\text{N}$"
+      "lukemat": "$G = {{G}}\\,\\text{N}$, $F_\\text{d} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$<br>$t = {{t}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $a = {{a}}\\,\\text{m/s}^2$ (positive direction down)<br>At the end of the jump <strong>$v = {{vT}}\\,\\text{m/s}$</strong>, greatest $F_\\text{d} = {{Fmax}}\\,\\text{N}$"
     },
     "fy4-6": {
       "kaynnista": "Start",
@@ -2821,7 +2821,7 @@
       "ei_kuvaa_kanvas": "$\\text{no image}$"
     },
     "fy4-17": {
-      "F_noste": "$\\overline{F}_\\text{buoyancy}$",
+      "F_noste": "$\\overline{F}_\\text{b}$",
       "F_sauva": "$\\overline{F}_\\text{rod}$",
       "F_vastus": "$\\overline{F}_\\text{d}$",
       "kaynnista": "Start",
@@ -2859,7 +2859,7 @@
       "tl_kelluu": "$\\text{floating}$",
       "tl_pohjalla": "$\\text{on the bottom}$",
       "tl_pito": "$\\text{held by the rod}$",
-      "lukemat": "$\\rho_\\text{body} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{liquid} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{buoyancy} = {{Fn}}\\,\\text{N}$, $F_\\text{d} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positive direction up)<br>$V_\\text{disp} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{rod} = {{Fp}}\\,\\text{N}$, {{st}}"
+      "lukemat": "$\\rho_\\text{body} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{liquid} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{b} = {{Fn}}\\,\\text{N}$, $F_\\text{d} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positive direction up)<br>$V_\\text{disp} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{rod} = {{Fp}}\\,\\text{N}$, {{st}}"
     }
   },
   "practice": {
