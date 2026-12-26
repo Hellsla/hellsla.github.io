@@ -553,11 +553,11 @@ The ring does not cancel the change of the flux altogether. The current exists o
 ### a)
 **Find:** why the stack of filters finally falls at a constant speed
 **Principle:** Newton's second law: the acceleration is the net force divided by the mass. Air resistance increases as the speed increases, while the weight stays the same.
-**Model answer:** The forces on the stack are the weight $\overline{G}$ downwards and the air resistance $\overline{F}_\text{v}$ upwards. Just after the release the speed is small, so the air resistance is small and the net force points down: the stack accelerates downwards and its speed increases.
+**Model answer:** The forces on the stack are the weight $\overline{G}$ downwards and the air resistance $\overline{F}_\text{d}$ upwards. Just after the release the speed is small, so the air resistance is small and the net force points down: the stack accelerates downwards and its speed increases.
 
 As the speed increases, the air resistance increases, so the net force and the acceleration decrease. Finally the air resistance is equal to the weight. Then the net force is zero, the acceleration is zero and, by Newton's first law, the stack continues at a steady speed, the terminal speed.
 
-<svg data-fig="fy9-harjoituskoe-s8-fbd" viewBox="0 0 600 330" role="img" aria-label="Two free-body diagrams of a stack of four coffee filters that is falling downwards. On the left the speed is still small: the weight G points down from the centre of the stack, and the air resistance F v pushes the stack upwards from below. The arrow of the air resistance is much shorter than the arrow of the weight, so the acceleration a points down. On the right the speed is constant: the velocity arrow v is longer, the arrow of the air resistance is as long as the arrow of the weight, and the acceleration is zero." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9-harjoituskoe-s8-fbd" viewBox="0 0 600 330" role="img" aria-label="Two free-body diagrams of a stack of four coffee filters that is falling downwards. On the left the speed is still small: the weight G points down from the centre of the stack, and the air resistance F d pushes the stack upwards from below. The arrow of the air resistance is much shorter than the arrow of the weight, so the acceleration a points down. On the right the speed is constant: the velocity arrow v is longer, the arrow of the air resistance is as long as the arrow of the weight, and the acceleration is zero." style="max-width:100%;font-size:24px">
   <foreignObject x="58.5" y="11.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{speed increases}$</div></foreignObject>
   <rect x="90" y="90" width="120" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="150" y1="118" x2="150" y2="223.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
@@ -565,14 +565,14 @@ As the speed increases, the air resistance increases, so the net force and the a
   <foreignObject x="159.5" y="218" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="116" y1="174" x2="116" y2="163" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M116,146 L124,164 L108,164 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="63.5" y="151.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{v}$</div></foreignObject>
+  <foreignObject x="63.5" y="151.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{d}$</div></foreignObject>
   <line x1="238" y1="90" x2="238" y2="124" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M231.5,113 L238,126 L244.5,113" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="241.5" y="101.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <line x1="62" y1="90" x2="62" y2="148" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M55.5,137 L62,150 L68.5,137" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="25.5" y="125.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
-  <foreignObject x="121" y="291.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_\text{v} < G$</div></foreignObject>
+  <foreignObject x="121" y="291.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_\text{d} < G$</div></foreignObject>
   <foreignObject x="365" y="11.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{constant speed}$</div></foreignObject>
   <rect x="390" y="90" width="120" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="450" y1="118" x2="450" y2="223.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
@@ -580,29 +580,29 @@ As the speed increases, the air resistance increases, so the net force and the a
   <foreignObject x="459.5" y="218" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="416" y1="268.5" x2="416" y2="163" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M416,146 L424,164 L408,164 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="363.5" y="204" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{v}$</div></foreignObject>
+  <foreignObject x="363.5" y="204" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{d}$</div></foreignObject>
   <line x1="538" y1="90" x2="538" y2="163" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M531.5,152 L538,165 L544.5,152" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="541.5" y="140.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <foreignObject x="323.5" y="103.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$a = 0$</div></foreignObject>
-  <foreignObject x="421" y="291.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_\text{v} = G$</div></foreignObject>
+  <foreignObject x="421" y="291.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_\text{d} = G$</div></foreignObject>
 </svg>
 
 ### b)
 **Given:** $N = 4$ filters, mass of one filter $m = 1.20\,\text{g}$, $g = 9.81\,\text{m/s}^2$
-**Find:** the air resistance $F_\text{v}$ at constant speed
+**Find:** the air resistance $F_\text{d}$ at constant speed
 **Principle:** At constant speed the acceleration is zero, so by Newton's second law the net force is zero and the air resistance is equal to the weight of the stack.
-**Formula:** $F_\text{v} = G = Nmg$
+**Formula:** $F_\text{d} = G = Nmg$
 **Conversions:** $m = 1.20\,\text{g} = 1.20 \cdot 10^{-3}\,\text{kg}$ and finally $1\,\text{N} = 1000\,\text{mN}$.
-**Substitution:** $F_\text{v} = 4 \cdot 1.20 \cdot 10^{-3}\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 0.04709\,\text{N} = 47.09\,\text{mN}$
-**Answer:** $F_\text{v} \approx 47.1\,\text{mN}$, three significant figures like the mass of a filter.
+**Substitution:** $F_\text{d} = 4 \cdot 1.20 \cdot 10^{-3}\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 0.04709\,\text{N} = 47.09\,\text{mN}$
+**Answer:** $F_\text{d} \approx 47.1\,\text{mN}$, three significant figures like the mass of a filter.
 **Reasonableness:** The mass of four filters is $4.8\,\text{g}$, and the weight of a $5\,\text{g}$ object is about $0.05\,\text{N}$, so the result is of the right order of magnitude.
 
 ### c)
 **Find:** a graph from which to conclude which model describes the measurements better
-**Graph:** First calculate for each stack the air resistance $F_\text{v} = Nmg$ and the square of the speed $v^2$:
+**Graph:** First calculate for each stack the air resistance $F_\text{d} = Nmg$ and the square of the speed $v^2$:
 
-| $N$ | $F_\text{v}\ (\text{mN})$ | $v^2\ (\text{m}^2/\text{s}^2)$ |
+| $N$ | $F_\text{d}\ (\text{mN})$ | $v^2\ (\text{m}^2/\text{s}^2)$ |
 |---|---|---|
 | $1$ | $11.8$ | $1.12$ |
 | $2$ | $23.5$ | $2.10$ |
@@ -611,11 +611,11 @@ As the speed increases, the air resistance increases, so the net force and the a
 | $5$ | $58.9$ | $5.71$ |
 | $6$ | $70.6$ | $6.45$ |
 
-If Aino's model held, the points $(v, F_\text{v})$ would lie on a line through the origin. They curve upwards, however, and the line fitted to them, $F_\text{v} = 38.6\,\tfrac{\text{mN} \cdot \text{s}}{\text{m}} \cdot v - 31.9\,\text{mN}$, would cross the speed axis at $0.83\,\text{m/s}$: the model would claim that no air resistance at all acts on a stack moving more slowly than this, which is impossible.
+If Aino's model held, the points $(v, F_\text{d})$ would lie on a line through the origin. They curve upwards, however, and the line fitted to them, $F_\text{d} = 38.6\,\tfrac{\text{mN} \cdot \text{s}}{\text{m}} \cdot v - 31.9\,\text{mN}$, would cross the speed axis at $0.83\,\text{m/s}$: the model would claim that no air resistance at all acts on a stack moving more slowly than this, which is impossible.
 
-To test Eetu's model, $F_\text{v}$ is plotted as a function of the square of the speed $v^2$. The line passes through the origin, because the air resistance is zero at rest.
+To test Eetu's model, $F_\text{d}$ is plotted as a function of the square of the speed $v^2$. The line passes through the origin, because the air resistance is zero at rest.
 
-<svg data-fig="fy9-harjoituskoe-s8-graph" viewBox="0 0 600 430" role="img" aria-label="Graph: air resistance F v in millinewtons as a function of the square of the constant speed v². Six measured points between 1.1 and 6.5 m²/s² and between 12 and 71 mN lie on a line through the origin. The point (6.00 m²/s²; 64.2 mN) has been read from the line with dashed lines. The slope is about 10.7 mN·s²/m², that is 0.0107 kg/m." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9-harjoituskoe-s8-graph" viewBox="0 0 600 430" role="img" aria-label="Graph: air resistance F d in millinewtons as a function of the square of the constant speed v². Six measured points between 1.1 and 6.5 m²/s² and between 12 and 71 mN lie on a line through the origin. The point (6.00 m²/s²; 64.2 mN) has been read from the line with dashed lines. The slope is about 10.7 mN·s²/m², that is 0.0107 kg/m." style="max-width:100%;font-size:24px">
   <line x1="138.5" y1="380" x2="138.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="187" y1="380" x2="187" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="235.5" y1="380" x2="235.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -663,7 +663,7 @@ To test Eetu's model, $F_\text{v}$ is plotted as a function of the square of the
   <foreignObject x="45" y="45.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$80$</div></foreignObject>
   <foreignObject x="60" y="385.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="462" y="365.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v^2\ (\text{m}^2/\text{s}^2)$</div></foreignObject>
-  <foreignObject x="80" y="3.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F_\text{v}\ (\text{mN})$</div></foreignObject>
+  <foreignObject x="80" y="3.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$F_\text{d}\ (\text{mN})$</div></foreignObject>
   <polyline points="90,380 430,80.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="381.5" y1="123.5" x2="381.5" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="90" y1="123.5" x2="381.5" y2="123.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
@@ -675,17 +675,17 @@ To test Eetu's model, $F_\text{v}$ is plotted as a function of the square of the
   <circle cx="367.5" cy="144.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="403.5" cy="97.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="146.5" y="79.5" width="219" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(6.00\,\text{m}^2/\text{s}^2;\ 64.2\,\text{mN})$</span></div></foreignObject>
-  <foreignObject x="172" y="157.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$F_\text{v} = kv^2$</span></div></foreignObject>
+  <foreignObject x="172" y="157.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$F_\text{d} = kv^2$</span></div></foreignObject>
 </svg>
 
-**Model answer:** The points $(v^2, F_\text{v})$ lie on a line through the origin within the measurement uncertainty, whereas the points $(v, F_\text{v})$ do not lie on a line through the origin. The air resistance is therefore proportional to the square of the speed, and Eetu's model describes the measurements better.
+**Model answer:** The points $(v^2, F_\text{d})$ lie on a line through the origin within the measurement uncertainty, whereas the points $(v, F_\text{d})$ do not lie on a line through the origin. The air resistance is therefore proportional to the square of the speed, and Eetu's model describes the measurements better.
 
 ### d)
-**Given:** the graph of part c and the line $F_\text{v} = kv^2$ through the origin
+**Given:** the graph of part c and the line $F_\text{d} = kv^2$ through the origin
 **Find:** the proportionality constant $k$
-**Principle:** In the model $F_\text{v} = kv^2$ the constant $k$ is the slope of the line of the $(v^2, F_\text{v})$ graph. It is read from the fitted line at two points far apart, not from the measured points.
+**Principle:** In the model $F_\text{d} = kv^2$ the constant $k$ is the slope of the line of the $(v^2, F_\text{d})$ graph. It is read from the fitted line at two points far apart, not from the measured points.
 **Reading the graph:** The points $(0;\ 0)$ and $(6.00\,\text{m}^2/\text{s}^2;\ 64.2\,\text{mN})$ are read from the line.
-**Formula:** $k = \dfrac{\Delta F_\text{v}}{\Delta (v^2)}$
+**Formula:** $k = \dfrac{\Delta F_\text{d}}{\Delta (v^2)}$
 **Conversions:** $64.2\,\text{mN} = 64.2 \cdot 10^{-3}\,\text{N} = 0.0642\,\text{N}$
 **Substitution:** $k = \dfrac{0.0642\,\text{N} - 0}{6.00\,\text{m}^2/\text{s}^2 - 0} = 0.01070\,\tfrac{\text{N} \cdot \text{s}^2}{\text{m}^2}$
 **Answer:** $k \approx 0.0107\,\tfrac{\text{N} \cdot \text{s}^2}{\text{m}^2} = 0.0107\,\tfrac{\text{kg}}{\text{m}}$, three significant figures like the measurements. Unit: $\tfrac{\text{N} \cdot \text{s}^2}{\text{m}^2} = \tfrac{\text{kg} \cdot \text{m}/\text{s}^2 \cdot \text{s}^2}{\text{m}^2} = \tfrac{\text{kg}}{\text{m}}$.
@@ -707,12 +707,12 @@ In the same setup a heavier stack needs a longer distance to reach its terminal 
 - In part a it is said that at constant speed “there are no forces”, although the weight and the air resistance still act.
 - In part b the mass is left in grams, which makes the air resistance $47\,\text{N}$.
 - In part c the points are joined with a broken line, or a line not passing through the origin is fitted, and the model is chosen from the picture alone.
-- In part d the slope is calculated from two measured points or from the $(v, F_\text{v})$ graph.
+- In part d the slope is calculated from two measured points or from the $(v, F_\text{d})$ graph.
 - In part e the prediction is made by multiplying the speed of six filters by the ratio $\tfrac{10}{6}$, as if the speed were proportional to the mass.
 
 ### Hyväksytään myös
 - In part c a graph of $v^2$ as a function of the number of filters $N$, when it is justified that $N$ is proportional to the air resistance.
-- In part d a proportional fit $F_\text{v} = kv^2$ or the slope of a line made by a program, when the fit and its equation are shown on the graph.
+- In part d a proportional fit $F_\text{d} = kv^2$ or the slope of a line made by a program, when the fit and its equation are shown on the graph.
 
 ## fy9-harjoituskoe-s9
 

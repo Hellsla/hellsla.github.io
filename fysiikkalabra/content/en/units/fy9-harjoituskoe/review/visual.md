@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2555e3d880f8bfe1
+CONTENT-HASH: 61a69ec926e816f9
 
-Delta-katselmointi 2026-12-23 (s8 a:n voimakuvio, d93cbbe5 → 102a33da); muuta sisältöä ei arvioitu uudelleen.
+Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] inquiry.json, Osa I:n johdanto ja kohtien otsikot — pisteet pelkkänä tekstinä ($2$ p, (2 p)), kun unit.md:ssä on nyt $2\,\text{p}$ — yhtenäistä, missä otsikko sallii LaTeXin.
+None.
 
 ## Checked
-- Delta 0bdb018c: s9- ja s10-kuvaajat käännettyine lappuineen ja muuttuneet ratkaisu- ja tehtävärivit; vastaavuus fi-lähteeseen; haku vanhoista arvoista.
-- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
-- Delta 102a33da: uusi kuva fy9-harjoituskoe-s8-fbd, v-en-360.png ja v-en-1280.png (erilliset kuvarenderöinnit): voimien suunnat, kiinnityskohdat, pituussuhteet, värit, nimet, mahtuminen; tekstivastine, s8:n tehtävä, pisteytys ja a-kohdan mallivastaus yhtäpitävät. Kuvaa ei katsottu koko ratkaisusivun osana (rivitys, väljyys).
+- fy9-harjoituskoe-360.png and -1280.png: s8 falling-stack diagrams (F_d arrows, F_d < G, F_d = G) and the s8 graph (axis F_d (mN), line F_d = kv^2). Labels legible, nothing clipped or overlapping.
+- preview/en/fy9-harjoituskoe.html searched: no F_v left for air resistance (the remaining subscript v is in c_v).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

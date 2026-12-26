@@ -1278,6 +1278,7 @@ def build_units(lang, out, unit_pub):
         if errs: sys.exit("\n".join(errs))
         d = units.load(uid, lang); st = units.status(uid, lang); f = units.folder(uid, lang); code = d["course"]
         md_text = (f / "unit.md").read_text()
+        fbdspec.SYMBOLS = fbd_symbols(f)                  # as on a lesson page, for unit.md and the unit's task set
         copy_pics(uid, [units.texts_of(uid, lang)])   # the base pictures of figures (scripts/figimage.py, work queue 24)
         inq = json.loads((f / "inquiry.json").read_text())
         intro, sections = unit_sections(md_text)
@@ -1340,6 +1341,13 @@ def build_units(lang, out, unit_pub):
         UNIT_PAGES[(lang, uid)] = html                   # before rebase: the minikoe pages cut their cards out of it (scripts/koetila.py)
         (out / f"{uid}.html").write_text(rebase(html))
         print("built", uid, f"({st['state']})")
+    fbdspec.SYMBOLS = {}                                  # the pages after the units: specs as written
+
+
+def fbd_symbols(folder):
+    """A language's own force-diagram symbols, from the "F_v" keys of the folder's figures.json (fbdspec.SYMBOLS)."""
+    tr = folder / "figures.json"
+    return {k: v for k, v in json.loads(tr.read_text()).items() if re.fullmatch(r"[A-Z]_\w+", k)} if tr.exists() else {}
 
 
 def pankki_card(t, md):
@@ -1409,8 +1417,7 @@ def build_language(lang):
         try: rs = review_status(folder)
         except ValueError as e: sys.exit(str(e))
         meta["state"] = rs["state"]; states[meta["id"]] = rs
-        tr = folder / "figures.json"                                               # force-diagram symbols in this language
-        fbdspec.SYMBOLS = {k: v for k, v in json.loads(tr.read_text()).items() if re.fullmatch(r"[A-Z]_\w+", k)} if tr.exists() else {}
+        fbdspec.SYMBOLS = fbd_symbols(folder)                                      # force-diagram symbols in this language
         if rs["state"] == "draft" and not (only or build_all): continue   # publish only lessons whose reviews are current
         missing = [f for f in ("lesson.md", "exit-ticket.json") if not (folder / f).exists()]
         if (only or build_all): missing += [f"exercises/{f}" for f in courses.EXERCISE_FILES if not courses.lesson_file(folder, f).exists()]
