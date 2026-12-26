@@ -124,8 +124,8 @@ new p5((p) => {
   function setLayout(nw) {
     if (nw === narrow && laid) return;
     laid = true; narrow = nw;
-    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 205, w: 104, h: 46, len: 115, room: 154 }; p.resizeCanvas(600, HN.tank + HN.dia); }
-    else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 207, w: 76, h: 44, len: 115, room: 155 }; p.resizeCanvas(600, 400); }
+    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 205, w: 104, h: 46, len: 150, room: 154 }; p.resizeCanvas(600, HN.tank + HN.dia); }
+    else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 207, w: 76, h: 44, len: 150, room: 155 }; p.resizeCanvas(600, 400); }
   }
 
   // --- the situation picture: the tank on a lab bench, the liquid, the cube (a rod holds it when held), the level line.
@@ -209,12 +209,17 @@ new p5((p) => {
 
   // Which drawn length each arrow gets (canvas units). The scale is chosen once for the material, liquid and volume, from the weight g1 and
   // the largest buoyant force top, so a growing force never gets a shorter arrow. Everything fits: true lengths. top over half of D.room
-  // (mercury): every arrow by the same factor. Otherwise only the weight does not fit: the buoyant force (fn) keeps its true length, the
-  // weight is D.room long and in equilibrium the third force is what is left, so the arrows still add up. A shortened arrow gets a break mark.
+  // (mercury): forces up to half of D.room keep their true length (so a light cube's arrows stay visible), longer ones are squeezed into the
+  // other half, and in equilibrium the third force is the difference of the drawn two. Otherwise only the weight does not fit: the buoyant force (fn) keeps its true length, the weight is D.room long and in
+  // equilibrium the third force is what is left, so the arrows still add up. A shortened arrow gets a break mark.
   function fitArrows(g1, fn, top, equilibrium) {
     const room = D.room, M = Math.max(g1, top);
     if (M <= room) return (x) => Math.min(x, room);
-    if (top > room / 2) return (x) => Math.min(x * room / M, room);
+    const a = room / 2;
+    if (top > a) {
+      const f = (x) => x <= a ? x : Math.min(a + (room - a) * (x - a) / (M - a), room), near = (x, y) => Math.abs(x - y) <= y * 1e-3 + 1e-6;
+      return (x) => !equilibrium || near(x, g1) || near(x, fn) ? f(x) : Math.abs(f(fn) - f(g1));
+    }
     return (x) => x >= g1 * 0.999 ? room : x <= fn * 1.001 ? x : equilibrium ? room - fn : Math.min(fn + (room - fn) * (x - fn) / (g1 - fn), room);
   }
 
