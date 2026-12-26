@@ -1,8 +1,8 @@
 # EN+FI-kalvot: laajennus kaikkiin lukuihin (työjono 116.3)
 
 Toimeksianto: `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`, kohta 10. Pilotti (116.1): `docs/audits/2026-12-26-kalvot-en-fi/`.
-Julkaistut FI- ja EN-esitykset eivät muutu: kaikki muutokset näkyvät vain `…-en-fi.html`-esityksissä tai jaetussa tyylissä,
-joka koskee vain niitä (`.bi`).
+Julkaistujen FI- ja EN-esitysten diat eivät muutu. Ainoa lisäys niihin on sama kielen vaihto `FI · EN · EN+FI` kuin pilotissa,
+ja kalvoluetteloon tulee `EN+FI`-linkit. Tämä tarkistettiin vertaamalla sivuja `main`-haaraan (tyyli ja skripti pois luettuina).
 
 ## Kattavuus
 
@@ -100,6 +100,16 @@ Pilotin ohjeen lisäksi:
 ## Kuvat
 
 `kaikki-<luku>-<n>.webp`: luvun kaikki EN+FI-diat 1280×720-koossa kaikki paljastettuna, 27 lukua (kolme kurssia kohti).
+
+## Tarkistukset
+
+- `python scripts/test_oppituntikalvot.py`, koko ajo: 86 040 hyväksytty, 0 hylätty. Se mittaa jokaisen EN+FI-dian koossa
+  1920×1080, 1366×768 ja 1280×720 sekä lukutilan ja kielen vaihdon myös 390 px:n leveydellä.
+- Jokainen dia on katsottu kuvana 1280×720-koossa (kurssikohtaiset tarkistajat ja otokset). Kuvien nimiä on lisäksi
+  verrattu koneellisesti EN-esitykseen.
+- Testiin tehtiin kaksi muutosta, kumpikaan ei löysennä sitä: sana, joka on molemmissa lähteissä sama ("Tsunami"), ei
+  tarvitse toista riviä, ja lukutilan vaihtotesti käyttää diaa, joka on niin korkea, että se pysyy nykyisenä.
+- Täysi CI ei ole vielä ajanut: luonnoksessa vain kevyet tarkistukset.
 
 ## Mitä ei tarkistettu
 
