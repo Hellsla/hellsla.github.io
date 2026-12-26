@@ -59,6 +59,7 @@ main h1{font-size:15pt!important;line-height:1.2!important}main h2{font-size:12p
 main p,main ul,main ol{margin-top:.35em!important;margin-bottom:.45em!important}main li{margin:.15em 0!important}
 .fig svg,.fig img,.fig-row svg{max-width:92mm!important;display:block;margin-left:auto!important;margin-right:auto!important}
 .fig,.fig-row{margin:.4em 0!important;gap:.4em!important}
+.fig>p+figure.unit-photo img{max-width:24rem!important;margin:0!important}   /* a photograph in the figure's column (build.py fig_flow) prints as it did */
 figure.unit-photo{width:62mm!important;margin:.5em auto!important}.intro-media img,.intro-media svg{max-width:70mm!important;display:block;margin:0 auto}
 .intro-row{gap:3mm!important}.intro-aside{padding:2.5mm 3.5mm!important}.intro-head blockquote{margin:0 0 3mm!important}
 .katex-display{margin:.35em 0!important}.eq-chain{margin:.3em 0!important}

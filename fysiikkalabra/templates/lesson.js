@@ -1089,7 +1089,8 @@
   const nameOf = (task, i) => {
     if (task.matches('li')) return say('big_title', 'Tehtävä {{num}}', { num: task.dataset.num || i + 1 });
     const h = headOf(task).cloneNode(true); h.querySelectorAll('.ex-big, .pts, .stage-no').forEach((e) => e.remove());
-    const t = h.textContent.replace(/\s+/g, ' ').trim();
+    const no = !task.dataset.num && headOf(task).querySelector(':scope > .stage-no');   // a Sovella page's own task: its number is in the circle, which the big view hides
+    const t = (no ? no.textContent.trim() + '. ' : '') + h.textContent.replace(/\s+/g, ' ').trim();
     return task.dataset.num && !t.includes(task.dataset.num) ? say('big_title', 'Tehtävä {{num}}', { num: task.dataset.num }) + (t ? ' · ' + t : '') : t;
   };
   let n = 0;
@@ -1173,6 +1174,9 @@
       b.setAttribute('aria-haspopup', 'dialog');
       b.addEventListener('click', () => open(i));
       headOf(task).append(b);
+      // a heading's number written as text ("3. Title") gets a span of its own, so the big view can hide it: the bar says it
+      const lead = !task.matches('li') && headOf(task).firstChild, m = lead && lead.nodeType === 3 && /^\s*\d+\.\s+/.exec(lead.data);
+      if (m) { const no = mk('span', 'task-no', m[0]); lead.data = lead.data.slice(m[0].length); lead.before(no); }
     });
   };
   const ex = document.getElementById('exercises');
