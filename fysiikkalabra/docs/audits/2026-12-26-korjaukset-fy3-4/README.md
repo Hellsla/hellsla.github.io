@@ -25,3 +25,12 @@ Kuvaparit (vasen NYT, oikea UUSI; leveydet 1280 ja 390 px, deviceScaleFactor 2):
 - fy3-15 sankey (K5): raportin mukaan erillistä korjausta ei tarvita.
 - fy3-16 (K3, T_ulko-laatta): renderöidyssä kuvassa ei näy vikaa.
 - fy3-13-L2-09: valinnaista lisäystä ("mahdollisimman kauas toisistaan") ei tehty.
+
+## Englannin tunnukset F_d ja F_b (työjono 117.8, hyväksyntä B 1100)
+
+Erillinen commit. FY4:n englanninkielisillä sivuilla ilmanvastus (ja nesteen vastus) on F_d ja noste F_b: tekstit,
+tehtävät, ratkaisut, vihjeet, koontilaput, kalvot, rutiinit, Sovella, kuvien nimet ja vaihtotekstit (`figures.json`).
+Voimakuvioiden määrittelyt (`F_v 2100 ylös`) pysyvät ennallaan; sivu näyttää ne `figures.json`:n avaimen mukaan.
+Rakennetuille englanninkielisille FY4-sivuille jää vanha tunnus vain simulaatioiden teksteihin (`lang/en.json`,
+yhteinen tiedosto, haara claude/en-tunnukset): fy4-14 `lukemat` (F_v, ilmanvastus, kahdesti) ja fy4-17
+`sim.F_noste` sekä `lukemat` (F_buoyancy, noste).
