@@ -102,26 +102,33 @@ def paper_stack():
 
 
 def light_gates():
-    """The gates seen from the front: the body falls between the two prongs, the beam runs from one prong to the other."""
+    """The gates seen from the front, each half on its own rod: the body falls between them and nothing crosses its path."""
     im = original("assets/pics/fy1/fy1-6-light-gates.webp")
     src = im.copy()
     bg = src.getpixel((900, 250))
     d = ImageDraw.Draw(im)
-    d.rectangle((668, 368, 995, 516), fill=bg)                    # the old U beyond the left prong
-    d.rectangle((668, 694, 995, 808), fill=bg)                    # (the timer box starts below, at the right)
-    d.rectangle((668, 808, 950, 842), fill=bg)
+    d.rectangle((596, 368, 995, 808), fill=bg)                    # the old gates and cables (the left arms stay)
+    d.rectangle((596, 808, 950, 942), fill=bg)                    # (the timer box starts below, at the right)
     corner = src.crop((1219, 800, 1269, 850))                     # the box's top left corner: the right one mirrored
     im.paste(corner.transpose(Image.FLIP_LEFT_RIGHT), (951, 800))
-    d = ImageDraw.Draw(im)
     gate, ink, red = src.getpixel((630, 390)), src.getpixel((700, 377)), (224, 49, 49)
+
+    def cables(dr, s):
+        for y0, y1 in ((490, 858), (816, 890)):
+            x = 902 if y0 < 600 else 930
+            dr.line(s(844, y0, x, y0, x, y1, 962, y1), fill=ink, width=5 * SS, joint="curve")
+    im = draw(im, cables)
+    im.paste(src.crop((348, 396, 392, 800)).resize((24, 590), Image.LANCZOS), (864, 368))     # the second rod
+    im.paste(src.crop((194, 944, 570, 992)).resize((150, 48), Image.LANCZOS), (801, 944))     # and its foot
+    arm = src.crop((420, 428, 590, 461)).resize((22, 33), Image.LANCZOS)
+    for y in (428, 754):
+        im.paste(arm, (846, y))
 
     def paint(dr, s):
         for dy in (0, 326):
-            dr.rectangle(s(596, 376 + dy, 669, 511 + dy), fill=ink)        # left prong (emitter)
+            dr.rectangle(s(596, 376 + dy, 669, 511 + dy), fill=ink)        # left half (emitter)
             dr.rectangle(s(600, 380 + dy, 665, 507 + dy), fill=gate)
-            dr.rectangle(s(668, 484 + dy, 775, 508 + dy), fill=ink)        # the bar behind the body
-            dr.rectangle(s(668, 488 + dy, 775, 504 + dy), fill=(122, 132, 148))
-            dr.rectangle(s(774, 376 + dy, 848, 511 + dy), fill=ink)        # right prong (receiver)
+            dr.rectangle(s(774, 376 + dy, 848, 511 + dy), fill=ink)        # right half (receiver)
             dr.rectangle(s(778, 380 + dy, 844, 507 + dy), fill=gate)
             for x in range(676, 772, 22):
                 dr.line(s(x, 443 + dy, min(x + 13, 772), 443 + dy), fill=red, width=5 * SS)

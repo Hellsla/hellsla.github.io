@@ -35,19 +35,46 @@ Opettajalle: tekstimuutos tarvitaan, koska suora näkyy nyt vasta Tulos-vaiheess
 
 ## 2. Harhaanjohtavat
 
-Arkit: `arkki-2-harhaanjohtavat.png`, `arkki-2b-simulaatio.png` (lyijy-ydin). Yhdeksäs löydös (20 kV:n johto kotiin) on kohdassa 1.
-Mitään yhdeksästä ei ollut korjattu `main`issa.
+Arkit: isommat uudelleenpiirrot NYT / UUSI `arkki-2c-isot.png`; kaikki tämän kohdan kuvat `arkki-2-harhaanjohtavat.png` ja
+`arkki-2b-simulaatio.png` (lyijy-ydin). Yhdeksäs löydös (20 kV:n johto kotiin) on kohdassa 1. Mitään ei ollut korjattu `main`issa.
 
-| Kuva | Muutos kuvaan | Vaihtoteksti (fi; en ja fi-easy vastaavasti) NYT → UUSI |
+| Kuva | Mikä johti harhaan | Mitä muutettiin | Kalvot, joilla sama kuva |
+| --- | --- | --- | --- |
+| fy1-1 simulaatio, lyijy-ydin | protonit ja neutronit näyttivät olevan eri puolilla ydintä | sekaisin | simulaatiokalvosto näyttää simulaation itsensä |
+| fy1-3 `paper-stack` | katkoviivan kohta ei ollut pinon korkeus | viiva etureunan yläkulmasta, nolla pöydän pinnassa | ei |
+| fy1-4 `scatter` | poikkeama näytti katkoviivalta, ja nimi oli pisteessä, jossa poikkeamaa ei näy | yhtenäiset janat, nimi näkyvän poikkeaman viereen | ei |
+| fy1-6 `light-gates` | portit sivulta: valo ei kulkenut putoamisradan poikki, ja kappale näytti osuvan porttiin | portin puoliskot edestä, kumpikin omassa telineessään; putoamisradalla ei ole mitään; nimet porttien vieressä | ei |
+| fy1-7 `displacement` | kivi oli tilavuudeksi 30 ml liian pieni | isompi kivi, V₂ 70 → 60 ml, erotus 30 → 20 ml | `kalvo/displacement` (V₂ = 60 ml, V = 20 ml, isompi kivi) |
+| fy2-1 `energian-muuttuminen` | lampusta lähtevät nuolet olivat leveämmät kuin tuleva | tuleva nuoli yhtä leveä kuin kaksi lähtevää yhteensä | `kalvo/chain` (sama korjaus nuoliin ja kuvaukseen) |
+| fy2-5 avauskuva | liekkien koko antoi vastauksen ennusteeseen | liekit samankokoiset | kalvot näyttävät sivun kuvan |
+| fy2-6 `plants` | turbiinin ja generaattorin välissä oli sähkönuoli; ”lämpö” ei kertonut, mihin | akseli paksuna viivana; ”lämpö ympäristöön” viimeisen oranssin nuolen alla | `kalvo/plants` (akseli ja kuvaus; siinä lukee edelleen ”lämpö”) |
+
+Muut näkyvät tekstit ja vaihtotekstit eivät muuttuneet (`paper-stack`, `light-gates`, lyijy-ydin). Muutetut:
+
+| Kuva, kieli | NYT | UUSI |
 | --- | --- | --- |
-| fy1-1 simulaatio, lyijy-ydin | protonit ja neutronit sekaisin | ei muutosta |
-| fy1-3 `paper-stack` | katkoviiva etureunan yläkulmasta, asteikon nolla pöydän pinnassa | ei muutosta |
-| fy1-4 `scatter` | poikkeamajanat näkyvät, ”poikkeama” osoittaa suurimpaan | ”pystysuorat katkoviivat” → ”pystysuorat janat” |
-| fy1-6 `light-gates` | portit edestä, valo lähettimestä vastaanottimeen | ei muutosta |
-| fy1-7 `displacement` | suurempi kivi, V₂ = 60 ml, erotus 20 ml | ”70 ml … 30 ml” → ”60 ml … 20 ml” |
-| fy2-1 `energian-muuttuminen` | sähköenergian nuoli yhtä leveä kuin kaksi muuta yhteensä | loppu: ”Kuva on kaavamainen: valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli, mutta valon osuus ei ole mittakaavassa.” |
-| fy2-5 `hero` | yhtä suuret liekit | ”bensiinin liekki on selvästi suurempi kuin puun” → ”Kummankin vieressä palaa tulimaljassa sama aine.” |
-| fy2-6 `plants` | akseli nuolen tilalla, ”lämpö ympäristöön” | paksu viiva on pyörivä akseli, tummat nuolet sähköä |
+| `scatter`, fi | …pystysuorat katkoviivat näyttävät kunkin pisteen poikkeaman suorasta. | …pystysuorat janat näyttävät kunkin pisteen poikkeaman suorasta. |
+| `scatter`, en | …vertical dashed lines show the deviation of each point from the line. | …vertical segments show the deviation of each point from the line. |
+| `scatter`, fi-easy | Pystysuorat katkoviivat näyttävät kunkin pisteen poikkeaman suorasta. | Pystysuorat janat näyttävät kunkin pisteen poikkeaman suorasta. |
+| `displacement`, kuvan luvut (kaikki kielet) | $V_2 = 70\,\text{ml}$, $= 30\,\text{ml}$ | $V_2 = 60\,\text{ml}$, $= 20\,\text{ml}$ |
+| `displacement`, fi ja fi-easy | …vesi nousee oikeassa mittalasissa merkkiin 70 ml. Kiven tilavuus on lukemien erotus, 30 ml eli 30 cm³. | …vesi nousee oikeassa mittalasissa merkkiin 60 ml. Kiven tilavuus on lukemien erotus, 20 ml eli 20 cm³. |
+| `displacement`, en | …rises in the right measuring cylinder to the 70 ml mark. The volume of the stone is the difference of the readings, 30 ml, that is, 30 cm³. | …rises in the right measuring cylinder to the 60 ml mark. The volume of the stone is the difference of the readings, 20 ml, that is, 20 cm³. |
+| `kalvo/displacement`, fi | …vesi yltää merkkiin 70 ml. · V₂ = 70 ml · V = 30 ml = 30 cm³ | …vesi yltää merkkiin 60 ml. · V₂ = 60 ml · V = 20 ml = 20 cm³ |
+| `kalvo/displacement`, en | …the water reaches 70 ml. | …the water reaches 60 ml. |
+| `energian-muuttuminen`, fi | Kuva on kaavamainen, nuolten leveys ei ole mittakaavassa. | Kuva on kaavamainen: valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli, mutta valon osuus ei ole mittakaavassa. |
+| `energian-muuttuminen`, en | The picture is schematic, and the widths of the arrows are not to scale. | The picture is schematic: together the arrows for light and thermal energy are as wide as the arrow for electrical energy, but the share of light is not to scale. |
+| `energian-muuttuminen`, fi-easy | Kuva on kaavamainen. Nuolten leveys ei ole mittakaavassa. | Kuva on kaavamainen. Valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli. Valon osuus ei ole mittakaavassa. |
+| `kalvo/chain`, fi | Nuolten leveys ei ole mittakaavassa. | Kuva on kaavamainen: valon ja lämpöenergian nuolet ovat yhteensä yhtä leveät kuin sähköenergian nuoli, mutta valon osuus ei ole mittakaavassa. |
+| `kalvo/chain`, en | The widths of the arrows are not to scale. | The figure is schematic: the light and thermal energy arrows are together as wide as the electrical energy arrow, but the share of light is not to scale. |
+| fy2-5 avauskuva, fi | …kaksi samanlaista vaakaa, joiden lukemat ovat samat. … sama aine: bensiinin liekki on selvästi suurempi kuin puun. | …kaksi samanlaista vaakaa. … sama aine. |
+| fy2-5 avauskuva, en | …two identical scales showing the same reading. … the same substance burns in a fire bowl: the petrol's flame is clearly larger than the wood's. | …two identical scales. … the same substance burns in a fire bowl. |
+| fy2-5 avauskuva, fi-easy | …Vaa'at näyttävät samaa lukemaa. … Bensiinin liekki on selvästi suurempi kuin puun liekki. | (molemmat virkkeet poistettu) |
+| `plants`, näkyvä teksti | lämpö / heat | lämpö ympäristöön / heat to surroundings |
+| `plants` ja `kalvo/plants`, fi | …tummat nuolet sähköä, ja… | …paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja… |
+| `plants`, en (kalvo samoin) | The grey arrows are the energy of the natural resource, the dark arrows are electricity, … | The grey arrows are the energy of the natural resource, the thick line between a device and the generator is a turning shaft, the dark arrows are electricity, … |
+| `plants`, fi-easy | Harmaat nuolet ovat luonnonvaran energiaa ja tummat nuolet sähköä. | Harmaat nuolet ovat luonnonvaran energiaa. Paksu viiva laitteen ja generaattorin välissä on akseli, joka pyörii. Tummat nuolet ovat sähköä. |
+
+fy1-7:n vanhoja lukuja 70 ml / 30 ml ei lainata missään muussa tekstissä, tehtävässä tai ratkaisussa. Luvun tutkimuksen kivitehtävä (120 → 190 ml) on eri koe eikä muutu.
 
 ## 3. Pienet
 

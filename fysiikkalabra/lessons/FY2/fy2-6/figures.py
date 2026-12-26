@@ -52,7 +52,7 @@ def hero():
 
 
 def plants():
-    f = Fig("fy26-pl", 394, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
+    f = Fig("fy26-pl", 376, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
             "akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. "
             "Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää "
             "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja jokaisesta laitoksesta "
@@ -83,7 +83,7 @@ def plants():
             f.arrow(414, cy, 494, cy, INK, 3, 12)
     yb = top + step * 4 + bh + 16
     f.tex(16, yb, r"G\text{: generaattori}", "start", size=24, w=200)
-    f.tex(590, yb + 30, r"\text{lämpö ympäristöön}", "end", size=24, w=300)
+    f.tex(390, yb + 14, r"\text{lämpö ympäristöön}", "middle", size=24, w=260)
     return f.svg()
 
 

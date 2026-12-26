@@ -214,9 +214,13 @@ def light_gates():
     f.rect(278, 56, 14, 40, light(body, 0.25), dark(body, 0.4), W_OBJ, 3)                          # the 5,0 cm body
     f.dim_v(318, 56, 96, r"5{,}0\,\text{cm}")
     gate_c = "#3b4350"
+    f.rect(354, 140, 6, base_y - 140, "#c4ccd4", dark("#c4ccd4", 0.45), W_OBJ, 2)                  # a second rod for the right halves
+    f.rect(330, base_y, 46, 14, IRON, dark(IRON), W_OBJ, 3)
+    for gy, y2 in ((170, 336), (300, 350)):                                                     # cables to the timer, right of the fall line
+        f.path(f"M349,{gy + 20} H362 V{y2} H380", stroke=gate_c, w=2)
     for gy, name in ((170, r"\text{portti 1}"), (300, r"\text{portti 2}")):
         f.rect(px + 6, gy - 5, 80, 10, "#c4ccd4", dark("#c4ccd4", 0.45), W_OBJ, 2)              # clamp arm to the gate
-        f.rect(261, gy + 14, 66, 10, "#7a8494", dark(gate_c, 0.3), W_OBJ, 1)                      # the bar behind the body
+        f.rect(349, gy - 5, 6, 10, "#c4ccd4", dark("#c4ccd4", 0.45), W_OBJ, 2)                  # the right half's clamp
         for x0 in (233, 319):                                                                    # the two prongs, seen from the front
             f.rect(x0, gy - 26, 30, 52, gate_c, dark(gate_c, 0.3), W_OBJ, 1)
         f.line(263, gy, 319, gy, "#e03131", 2, dash="4 3")                                       # the light beam
@@ -224,8 +228,6 @@ def light_gates():
         f.circle(319, gy, 4, "#ffd43b")
         f.circle(319, gy, 1.5, dark(gate_c, 0.3))
         f.tex(366, gy, name, "start")
-    for gy, y2 in ((170, 336), (300, 350)):                                                     # cables to the timer
-        f.path(f"M{px + 100},{gy + 26} V{y2} H380", stroke=gate_c, w=2)
     f.rect(380, 318, 120, 50, "#dfe4ea", SOFT_INK, W_OBJ, 6)
     f.rect(392, 328, 96, 30, "#22303c", None, 0, 3)
     f.tex(440, 343, r"\text{kello}", "middle", "#ffffff")
