@@ -31,6 +31,5 @@ Kuvaparit (vasen NYT, oikea UUSI; leveydet 1280 ja 390 px, deviceScaleFactor 2):
 Erillinen commit. FY4:n englanninkielisillä sivuilla ilmanvastus (ja nesteen vastus) on F_d ja noste F_b: tekstit,
 tehtävät, ratkaisut, vihjeet, koontilaput, kalvot, rutiinit, Sovella, kuvien nimet ja vaihtotekstit (`figures.json`).
 Voimakuvioiden määrittelyt (`F_v 2100 ylös`) pysyvät ennallaan; sivu näyttää ne `figures.json`:n avaimen mukaan.
-Rakennetuille englanninkielisille FY4-sivuille jää vanha tunnus vain simulaatioiden teksteihin (`lang/en.json`,
-yhteinen tiedosto, haara claude/en-tunnukset): fy4-14 `lukemat` (F_v, ilmanvastus, kahdesti) ja fy4-17
-`sim.F_noste` sekä `lukemat` (F_buoyancy, noste).
+Simulaatioiden kolme tekstiä (`lang/en.json`) on muutettu koordinaattorin pyynnöstä omassa commitissaan
+(haaran claude/en-tunnukset valmis korjaustiedosto, pull request #2164).
