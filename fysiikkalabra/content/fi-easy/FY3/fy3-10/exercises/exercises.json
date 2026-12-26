@@ -260,7 +260,7 @@
         },
         {
           "text": "Sarja A, koska sen paine laskee tilavuuden kasvaessa hitaammin, joten kaasu on lämpimämpää.",
-          "feedback": "Väärin: kummassakin sarjassa tulo $pV$ pysyy vakiona. Paine on siis kääntäen verrannollinen tilavuuteen. Kun tilavuus on aluksi sama, paine laskee nopeammin lämpimämmässä kaasussa. Hitaampi lasku ei siis merkitse korkeampaa lämpötilaa."
+          "feedback": "Väärin: kummassakin sarjassa tulo $pV$ pysyy vakiona. Paine on siis kääntäen verrannollinen tilavuuteen. Kun tilavuus on aluksi sama, paine laskee nopeammin siinä sarjassa, jonka tulo $pV$ on suurempi. Se on lämpimämpi kaasu. Hitaampi lasku ei siis merkitse korkeampaa lämpötilaa."
         },
         {
           "text": "Sitä ei voi päätellä, koska sarjojen tilavuudet ovat erilaiset ja paine pienenee kummassakin.",
