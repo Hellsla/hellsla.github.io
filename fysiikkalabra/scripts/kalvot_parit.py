@@ -36,7 +36,9 @@ def pair(en, fi):
     if not words(en) and not words(fi): return Pair(en, "")
     if en == fi: return Pair(en, "")
     m, n = LABEL.match(en), LABEL.match(fi)
-    if m and n and m[1].rstrip(".:*") == n[1].rstrip(".:*"): fi = fi[n.end():]     # "**A**" stands before the English line
+    if m and n and m[1].rstrip(".:*") == n[1].rstrip(".:*"):     # "**A**" stands before the English line
+        fi = fi[n.end():]
+        fi = fi[:1].upper() + fi[1:]     # "**C:** kun …" starts a line of its own without the label
     return Pair(en, fi)
 
 
