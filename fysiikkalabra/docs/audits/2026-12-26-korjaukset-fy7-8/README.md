@@ -114,7 +114,7 @@ Sama kuvatiedosto `pics/fy7/fy7-10-hero.webp` on käytössä myös: fy7-10:n luv
 
 | Kohta | Kuva | Muutos | Näkyy myös |
 |---|---|---|---|
-| F2 | fy8-5 `levels-n4` | 3p-merkintä laatikoiden oikealle puolelle; p-sarake hieman vasemmalle, d ja f oikealle | fy8-5:n tehtävät |
+| F2 | fy8-5 `levels-n4` | 3p-merkintä omien laatikoidensa alle, irti siirtymänuolesta (puhelimella oikea puoli törmäsi 3d-merkintään) | fy8-5:n tehtävät |
 | F3 | fy7-13 `geometry` | d-merkintä kahden tulevan säteen väliin, ilman taustalaatikkoa | fy7-13:n luku |
 | F4 | fy7-14 heijastusvaihtoehdot (8 kuvaa) | kerrosten nimet 6 yksikköä kehyksen sisäpuolelle | fy7-14:n tehtävät |
 | F5 | fy8-12 `vaimeneminen` | «alumiini» käyrän yläpuolelle | fy8-12:n luku |
