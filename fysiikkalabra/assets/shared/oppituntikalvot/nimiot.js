@@ -45,6 +45,18 @@
     if (grew) svg.setAttribute('viewBox', [x0, y0, x1 - x0, y1 - y0].join(' '));
     return grew;
   }
+  function widen(figs) {
+    var s = figs.length && figs[0].closest('.slide');
+    for (var pass = 0; pass < 3; pass++) {
+      var more = false;
+      figs.forEach(function (f) {
+        var was = f.getAttribute('viewBox');
+        if (room(f)) { if (f._vb === undefined) f._vb = was; more = true; }
+      });
+      if (!more) break;
+      fit(s);
+    }
+  }
   function figures(slide) {
     return [].filter.call(slide.querySelectorAll('.kbox .fig > svg.sfig'), function (f) { return !f.closest('.k-title') && f.viewBox.baseVal; });
   }
@@ -63,7 +75,12 @@
       s.removeAttribute('data-kv-grow');
       figs.forEach(function (f) { if (f._vb !== undefined) { f.setAttribute('viewBox', f._vb); delete f._vb; } });
       fit(s);
-      if (!reading) return;
+      if (!reading) {
+        /* EN+FI (116.3): the figure's column is narrower, so an enlarged label can reach past the picture's edge; the
+           viewBox is widened for it, as in reading mode */
+        if (s.classList.contains('bi') && !s.classList.contains('k-title')) widen(figs);
+        return;
+      }
       figs.forEach(function (f) {
         var r = f.getBoundingClientRect(), v = f.viewBox.baseVal;
         f._k = Math.min(r.width / v.width, r.height / v.height);
