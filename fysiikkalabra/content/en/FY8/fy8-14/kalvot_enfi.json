@@ -8,6 +8,22 @@
   },
   "vaimeneminen": {
    "cols": "c64"
+  },
+  "isotooppi": {
+   "cols": "c28",
+   "class": "tight",
+   "en": {
+    "A **tracer** is a radioactive nuclide attached to a compound that the body handles. Cancer cells use a lot of sugar, so more of a tracer resembling sugar accumulates in them than usual.": "A **tracer** is a radioactive nuclide attached to a compound that the body handles. Cancer cells use a lot of sugar, so more of a tracer resembling sugar accumulates in them.",
+    "Gamma radiation escapes from the body to the detector and ionises sparsely.": "Gamma radiation escapes from the body and ionises sparsely."
+   },
+   "fi": {
+    "**Merkkiaine** on radioaktiivinen nuklidi, joka on liitetty elimistön käsittelemään yhdisteeseen. Syöpäsolut käyttävät paljon sokeria, joten sokerin kaltaista merkkiainetta kertyy niihin tavallista enemmän.": "**Merkkiaine** on radioaktiivinen nuklidi, joka on liitetty elimistön käsittelemään yhdisteeseen. Syöpäsolut käyttävät paljon sokeria, joten sokerin kaltaista merkkiainetta kertyy niihin enemmän.",
+    "Gammasäteily pääsee kehosta ulos ilmaisimeen ja ionisoi harvakseltaan.": "Gammasäteily pääsee kehosta ulos ja ionisoi harvakseltaan."
+   }
+  },
+  "suojelu": {
+   "cols": "c37",
+   "class": "tight"
   }
  }
 }

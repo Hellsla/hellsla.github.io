@@ -5,6 +5,13 @@
   },
   "tyonto": {
    "cols": "c73"
+  },
+  "mallit": {
+   "cols": "c37",
+   "class": "tight"
+  },
+  "ratk": {
+   "class": "tight"
   }
  }
 }

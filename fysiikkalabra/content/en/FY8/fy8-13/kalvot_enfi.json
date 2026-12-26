@@ -1,0 +1,19 @@
+{
+ "slides": {
+  "radon": {
+   "cols": "c28",
+   "class": "tight",
+   "fi": {
+    "Asuntojen viitearvo on $300\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$.": ""
+   }
+  },
+  "suojautuminen": {
+   "cols": "c73",
+   "class": "tight"
+  },
+  "lopuksi": {
+   "cols": "c73",
+   "class": "tight"
+  }
+ }
+}

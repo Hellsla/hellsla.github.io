@@ -12,10 +12,15 @@
    "cols": "c64"
   },
   "spektri": {
-   "cols": "c64"
+   "cols": "c28",
+   "class": "tight"
   },
   "tasot": {
    "cols": "c64"
+  },
+  "vyo": {
+   "cols": "c37",
+   "class": "tight"
   }
  }
 }

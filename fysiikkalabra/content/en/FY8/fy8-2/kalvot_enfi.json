@@ -1,13 +1,22 @@
 {
  "slides": {
   "spektrit": {
-   "cols": "c64"
+   "cols": "c28"
   },
   "absorptio": {
    "cols": "c55"
   },
   "fluoresenssi": {
-   "cols": "c64"
+   "cols": "c28",
+   "class": "tight"
+  },
+  "kylma": {
+   "en": {
+    "**A** in visible light **B** only in the ultraviolet region **C** everywhere": "A in visible light B only in the ultraviolet region C everywhere"
+   },
+   "fi": {
+    "**A** näkyvässä valossa **B** vain ultraviolettialueella **C** kaikkialla": "A näkyvässä valossa B vain ultraviolettialueella C kaikkialla"
+   }
   }
  }
 }

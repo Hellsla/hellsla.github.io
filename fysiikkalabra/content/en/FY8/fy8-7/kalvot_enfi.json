@@ -1,0 +1,22 @@
+{
+ "slides": {
+  "tapahtumat": {
+   "cols": "c37",
+   "class": "tight"
+  },
+  "fotonit": {
+   "cols": "c73",
+   "class": "tight",
+   "en": {
+    "The power is the number of photons per second multiplied by the energy of one photon:": ""
+   },
+   "fi": {
+    "Teho on fotonien määrä sekunnissa kertaa yhden fotonin energia:": ""
+   }
+  },
+  "peilit": {
+   "cols": "c28",
+   "class": "tight"
+  }
+ }
+}

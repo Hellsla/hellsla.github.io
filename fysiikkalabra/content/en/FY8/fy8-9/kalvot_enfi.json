@@ -4,7 +4,28 @@
    "cols": "c73"
   },
   "lopuksi": {
-   "cols": "c73"
+   "cols": "c37",
+   "class": "tight"
+  },
+  "ennuste1": {
+   "cols": "c64",
+   "class": "tight"
+  },
+  "puoliintumisaika": {
+   "cols": "c37",
+   "class": "tight"
+  },
+  "hajoamislaki": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "aktiivisuus": {
+   "cols": "c46",
+   "class": "tight"
+  },
+  "ratk": {
+   "cols": "c37",
+   "class": "tight"
   }
  }
 }

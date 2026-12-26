@@ -5,6 +5,14 @@
   },
   "vaimeneminen": {
    "cols": "c64"
+  },
+  "maaritelma": {
+   "cols": "c37",
+   "class": "tight"
+  },
+  "sisalla": {
+   "cols": "c28",
+   "class": "tight"
   }
  }
 }

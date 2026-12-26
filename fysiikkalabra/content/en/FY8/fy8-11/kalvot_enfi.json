@@ -1,16 +1,25 @@
 {
  "slides": {
   "reaktori": {
-   "cols": "c64"
+   "cols": "c28"
   },
   "reaktioenergia": {
    "cols": "c64"
   },
   "suomi": {
-   "cols": "c64"
+   "cols": "c37",
+   "class": "tight"
   },
   "loppu": {
    "cols": "c64"
+  },
+  "ketju": {
+   "cols": "c46",
+   "class": "tight"
+  },
+  "ratk": {
+   "cols": "c64",
+   "class": "tight"
   }
  }
 }

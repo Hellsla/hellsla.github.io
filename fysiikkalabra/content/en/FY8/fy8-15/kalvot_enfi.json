@@ -1,13 +1,36 @@
 {
  "slides": {
   "taulukko": {
-   "cols": "c64"
+   "cols": "c28"
   },
   "sailymislait": {
    "cols": "c64"
   },
   "massa": {
-   "cols": "c73"
+   "cols": "c37",
+   "class": "tight"
+  },
+  "perushiukkaset": {
+   "cols": "c37",
+   "class": "tight",
+   "en": {
+    "**Fundamental particles**, or elementary particles: particles that are not known to be made of smaller parts, for example the electron and the quarks.": "**Fundamental particles**, or elementary particles: particles that are not known to be made of smaller parts."
+   },
+   "fi": {
+    "**Perushiukkaset** eli alkeishiukkaset: hiukkasia, joiden ei tiedetä koostuvan pienemmistä osista, esimerkiksi elektroni ja kvarkit.": "**Perushiukkaset** eli alkeishiukkaset: hiukkasia, joiden ei tiedetä koostuvan pienemmistä osista."
+   }
+  },
+  "varaukset": {
+   "cols": "c46",
+   "class": "tight",
+   "fi": {
+    "**C.** Protoni: $\\left(\\tfrac{2}{3} + \\tfrac{2}{3} - \\tfrac{1}{3}\\right)e = +e$": "",
+    "Neutroni: $\\left(\\tfrac{2}{3} - \\tfrac{1}{3} - \\tfrac{1}{3}\\right)e = 0$": ""
+   }
+  },
+  "ratk": {
+   "cols": "c64",
+   "class": "tight"
   }
  }
 }

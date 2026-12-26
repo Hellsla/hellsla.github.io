@@ -9,16 +9,17 @@
    "same": {
     "right 1": "The same picture from another figure file."
    },
-   "cols": "c64"
+   "cols": "c28"
   },
   "ennuste1": {
-   "cols": "c73"
+   "cols": "c37",
+   "class": "tight"
   },
   "vari": {
    "cols": "c64"
   },
   "planck": {
-   "cols": "c64"
+   "cols": "c37"
   },
   "lopuksi": {
    "cols": "c64"

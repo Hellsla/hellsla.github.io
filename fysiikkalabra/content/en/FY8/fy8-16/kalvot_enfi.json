@@ -2,6 +2,25 @@
  "slides": {
   "pimea": {
    "cols": "c64"
+  },
+  "hubble": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "ratk": {
+   "cols": "c64",
+   "class": "tight"
+  },
+  "taustasateily": {
+   "cols": "c73",
+   "class": "tight"
+  },
+  "alkurajahdys": {
+   "cols": "c28"
+  },
+  "alkuaineet": {
+   "cols": "c37",
+   "class": "tight"
   }
  }
 }
