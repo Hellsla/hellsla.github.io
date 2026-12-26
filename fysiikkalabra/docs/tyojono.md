@@ -151,7 +151,7 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
 - 116.1 Tekniikka, avainsanamerkintä, luettelon FI · EN · EN+FI ja pilotti: massa ja paino, Newtonin II laki, voiman momentti. Vertailukuvat opettajalle ennen julkaisua. **Varattu: claude/kalvot-en-fi**
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
-- 116.3 Laajennus FY1–FY9:ään ja kattavuusraportti (puuttuvat kieliversiot, poikkeavat rakenteet, käsin tarkistettavat kohdat).
+- 116.3 Laajennus FY1–FY9:ään ja kattavuusraportti (puuttuvat kieliversiot, poikkeavat rakenteet, käsin tarkistettavat kohdat). **Varattu: claude/kalvot-en-fi-laajennus**
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
