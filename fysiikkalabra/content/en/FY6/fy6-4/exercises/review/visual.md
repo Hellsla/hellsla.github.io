@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bb457064da526855
+CONTENT-HASH: d61257bc6592f749
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions fy6-4 L2-05, L3-04 — part labels a), b), c) run on inside or at the end of a paragraph — start each part on its own line.
+- [Minor] figure:fy6-4/task-parallel, task-mixed (4-17, 4-18) — a hairline gap remains between the upper wire end and the long (+) plate (visible when zoomed; the removed white patch had the same extent) — end the wires at the plates (cy−8 and cy+8) at the next figure change.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-4 L1-02, L1-05, L1-08, L2-04, L2-05, L2-07, L2-08, L2-09, L3-05.
-- no horizontal overflow, no KaTeX error on these.
+- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 4-15 (L2-07), 4-17 (L2-09), 4-18 (L3-01), with zoomed crops of both batteries.
+- Changed values 24.14 and 0.02476 render cleanly; without the white rectangle the battery symbol sits on the paper with no patch, no wire between the plates, signs legible. No horizontal overflow, clipped formula or KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 (English text) · accessibility 5

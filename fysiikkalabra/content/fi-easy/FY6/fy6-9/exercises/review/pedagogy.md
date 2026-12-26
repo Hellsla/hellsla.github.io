@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6666a9104a20d7e4
+CONTENT-HASH: 89c9d8bbb0044e8c
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta: the two-figure capacity reading is explained and the charging-instruction text is self-contained.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+- Delta: "häviö on alle kymmenesosa siitä" agrees with 3,24 kJ against 43 kJ and is concrete for the reader.
+- Diff and previous report only; no captures opened.

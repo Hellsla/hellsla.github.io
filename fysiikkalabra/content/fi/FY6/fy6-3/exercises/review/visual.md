@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a45ffee2b9afecb2
+CONTENT-HASH: fdfdbca2ba0b956b
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px element captures from a fresh preview build (all details opened): tasks 3-10, 3-12, 3-16, 3-18, 3-19 (changed sentences, options, feedback and opened solutions). Changed units, rounding and wording render correctly; nothing clipped.
+- Delta. Card 3-24 (fy6-3-L3-05): new precision reason in Vastaus is fluent; table, chains and Järkevyys intact.
+- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

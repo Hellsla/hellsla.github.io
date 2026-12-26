@@ -193,7 +193,6 @@ Kuvan yksinkertaistetussa latauspiirissä on laturi, jonka jännite on $U_\text{
   <rect x="48" y="145" width="76" height="92" rx="8" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
   <polyline points="86,145 86,183" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <polyline points="86,199 86,237" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="58" y="180" width="56" height="22" fill="#ffffff"/>
   <line x1="60" y1="183" x2="112" y2="183" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <line x1="73" y1="199" x2="99" y2="199" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
   <foreignObject x="132" y="174.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_\text{lat}$</div></foreignObject>
@@ -203,7 +202,6 @@ Kuvan yksinkertaistetussa latauspiirissä on laturi, jonka jännite on $U_\text{
   <foreignObject x="301" y="67.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
   <rect x="390" y="108" width="80" height="166" rx="6" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="7 6"/>
   <rect x="420" y="131" width="20" height="50" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
-  <rect x="402" y="225" width="56" height="22" fill="#ffffff"/>
   <line x1="404" y1="228" x2="456" y2="228" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <line x1="417" y1="244" x2="443" y2="244" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
   <foreignObject x="332" y="141.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
@@ -267,13 +265,13 @@ Kuvaajassa latauspiirin silmukka on kierretty, kun $U_\text{lat} = 4{,}5\,\text{
   <foreignObject x="64" y="68" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$5$</div></foreignObject>
   <foreignObject x="532" y="271.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kohta}$</div></foreignObject>
   <foreignObject x="86" y="5.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V\ (\text{V})$</div></foreignObject>
-  <rect x="131.5" y="62" width="30.5" height="224" fill="#eef5f9"/>
+  <rect x="131.5" y="62" width="30.5" height="222.5" fill="#eef5f9"/>
   <foreignObject x="116.5" y="63.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$U_\text{lat}$</div></foreignObject>
-  <rect x="227.5" y="62" width="50.5" height="224" fill="#eef5f9"/>
+  <rect x="227.5" y="62" width="50.5" height="222.5" fill="#eef5f9"/>
   <foreignObject x="222.5" y="63.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R$</div></foreignObject>
-  <rect x="348.5" y="62" width="50.5" height="224" fill="#eef5f9"/>
+  <rect x="348.5" y="62" width="50.5" height="222.5" fill="#eef5f9"/>
   <foreignObject x="344" y="63.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
-  <rect x="424" y="62" width="30.5" height="224" fill="#eef5f9"/>
+  <rect x="424" y="62" width="30.5" height="222.5" fill="#eef5f9"/>
   <foreignObject x="409.5" y="63.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$E$</div></foreignObject>
   <line x1="97" y1="245.5" x2="500" y2="245.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="97" y1="204.5" x2="500" y2="204.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

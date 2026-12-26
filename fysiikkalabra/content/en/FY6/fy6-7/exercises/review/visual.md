@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 52bc2169a414b470
+CONTENT-HASH: 6932f14cbe705ec7
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 52bc2169a414b470
 - none
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-7 L1-03, L2-05, L2-08, L2-10.
-- no horizontal overflow, no KaTeX error on these.
+- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 7-9 (fy6-7-L1-09), whole card with options.
+- New sentence "six hundredths of a kilowatt-hour" reads cleanly. No horizontal overflow, clipped formula or KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5

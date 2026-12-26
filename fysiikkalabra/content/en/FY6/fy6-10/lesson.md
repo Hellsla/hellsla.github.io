@@ -159,7 +159,7 @@ The force depends strongly on the distance. When the distance doubles, the denom
   <foreignObject x="346" y="242" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\tfrac{F}{9}$</div></foreignObject>
   <circle cx="415" cy="297" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="429" y="252.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\tfrac{F}{16}$</div></foreignObject>
-  <foreignObject x="230.5" y="88" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$4.0\,\text{mN}$</div></foreignObject>
+  <foreignObject x="180.5" y="88" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$4.0\,\text{mN}$</div></foreignObject>
   <line x1="166.5" y1="98.5" x2="166.5" y2="310" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="84" y1="98.5" x2="166.5" y2="98.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
 </svg>

@@ -528,7 +528,6 @@ def _opt_electron(name, desc, e_down, f_dir):
         f.arrow(xe, a[1], xe, a[0], FIELD, 2, 11)
     f.tex(xe - 12, cy, r"\overline{E}", "end", FIELD, w=40)
     charge(f, cx, cy, -1, 14)
-    f.tex(cx - 22, cy, r"-", "end", w=24, bg=True)
     if f_dir:
         s = -1 if f_dir == "up" else 1
         f.arrow(cx, cy + s * 14, cx, cy + s * 62, FORCE, 4, 15)

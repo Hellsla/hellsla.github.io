@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e69e16119c53cd1d
+CONTENT-HASH: 5ea281146a9bac46
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta: the two-figure capacity reading is explained and the charging-instruction text is self-contained.
+- Delta: "less than a tenth of it" is correct (3.24 kJ of about 43 kJ) and more precise than "a few percent".
 - Diff and previous report only; unchanged tasks not re-read, no captures opened.

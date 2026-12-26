@@ -52,8 +52,8 @@ def spring():
         if kind != "tasa":
             f.tex(xb, y + 26, name, "middle")
         if kind == "ääri":
-            f.arrow(xb, top - 14, xb - 92, top - 14, FORCE, 4, 16)
-            f.tex(xb - 100, top - 14, r"\overline{F}", "end", FORCE)
+            f.arrow(left, y - 38, left - 92, y - 38, FORCE, 4, 16)      # pulling: from the block (B 820)
+            f.tex(left - 46, y - 56, r"\overline{F}", "middle", FORCE)
             thin(f, xb, top - 44, xb - 92, top - 44, ACCEL)
             f.tex(xb - 100, top - 44, r"\overline{a}", "end", ACCEL)
             f.tex(xb + 34, y - 22, r"v = 0", "start")
@@ -62,11 +62,11 @@ def spring():
             f.tex(xb - 118, top - 14, r"\overline{v}", "end", VELOCITY)
             f.tex(xb + 34, y - 22, r"F = 0,\ a = 0", "start")
         else:
-            f.arrow(xb, top - 14, xb + 92, top - 14, FORCE, 4, 16)
-            f.tex(xb + 100, top - 14, r"\overline{F}", "start", FORCE)
+            f.arrow(left - 92, y - 38, left, y - 38, FORCE, 4, 16)      # pushing: the tip on the block (B 820)
+            f.tex(left - 46, y - 56, r"\overline{F}", "middle", FORCE)
             thin(f, xb, top - 44, xb + 92, top - 44, ACCEL)
             f.tex(xb + 100, top - 44, r"\overline{a}", "start", ACCEL)
-            f.tex(xb - 40, top - 14, r"v = 0", "end")
+            f.tex(xb + 40, y - 22, r"v = 0", "start")
     return f.svg()
 
 
@@ -85,7 +85,7 @@ def xt():
     # amplitude bracket at t = 1 (a crest)
     xa = ax.X(2.0)
     f.arrow(xa, ax.Y(0) - 2, xa, ax.Y(1) + 2, INK, 2, 11)
-    f.tex(xa + 12, (ax.Y(0) + ax.Y(1)) / 2, "A", "start")
+    f.tex(xa + 8, ax.Y(0.25), "A", "start")
     # period between the crests at t = 0 and t = 1
     y = ax.Y(1) - 18
     f.line(ax.X(0) + 2, y, ax.X(1), y, INK, 2)

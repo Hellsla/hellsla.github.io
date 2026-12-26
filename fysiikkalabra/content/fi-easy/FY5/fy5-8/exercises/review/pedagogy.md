@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 15a544add692a893
+CONTENT-HASH: da918e8c1b6e41da
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta: L3-04:n järkevyystarkastelun virke "Se on lähellä puolta loppuvoimasta 4,0 N" on nyt kokonainen ja selkeä.
-- Keskimääräinen voima 2,1 N ja puolet loppuvoimasta 2,0 N vastaavat väitettä; kolmion ja suorakulmion rajat seuraavat loogisesti.
+- Delta: "suurin on noin 60 % suurempi kuin pienin" agrees with the listed ratios (50 and 31 N/m) and is easier to follow than the earlier wording.
+- The conclusion (not Hooke's law) still follows.
+- Diff and previous report only; no captures opened.

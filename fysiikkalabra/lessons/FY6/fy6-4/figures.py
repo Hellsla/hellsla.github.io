@@ -23,7 +23,6 @@ def resistor(f, cx, cy, vertical=False, w=76, h=28):
 
 def battery(f, cx, cy):
     """A battery on a vertical wire: the long thin plate (+) above, the short thick plate (−) below, with signs."""
-    f.rect(cx - 30, cy - 14, 60, 28, WHITE)                    # gap in the wire
     f.line(cx - 28, cy - 8, cx + 28, cy - 8, INK, 3)
     f.line(cx - 13, cy + 8, cx + 13, cy + 8, INK, 8)
     f.tex(cx - 36, cy - 22, "+", "end")
@@ -52,7 +51,7 @@ def series():
             "jokaisen nuolen merkintä on sama I. Sinisillä hakasilla merkityt jännitteet U1 ja U2 ovat vastusten yli, ja "
             "pariston jännite on U.")
     L, R, T, B = 86, 526, 92, 262
-    wire(f, (L, 180 - 14), (L, T), (R, T), (R, B), (L, B), (L, 180 + 14))
+    wire(f, (L, 180 - 8), (L, T), (R, T), (R, B), (L, B), (L, 180 + 8))
     battery(f, L, 180)
     f.tex(L + 40, 180, "U", "start")
     for cx, k in ((246, 1), (406, 2)):
@@ -73,7 +72,7 @@ def parallel():
             "virrat yhdistyvät taas toisessa haarautumispisteessä. Kummankin vastuksen yli on sama jännite U kuin pariston "
             "napojen välillä.")
     L, xL, xR, T, M, B = 86, 236, 476, 86, 196, 306
-    wire(f, (L, 196 - 14), (L, T), (xR, T), (xR, B), (L, B), (L, 196 + 14))
+    wire(f, (L, 196 - 8), (L, T), (xR, T), (xR, B), (L, B), (L, 196 + 8))
     wire(f, (xL, T), (xL, M), (xR, M))
     battery(f, L, 196)
     f.tex(L + 40, 196, "U", "start")
@@ -111,7 +110,7 @@ def mixed_circuit(f, x0, W, values=None, reduced=False):
     L, R, T, B = x0 + 56, x0 + W - 14, 84, 286
     xa, ym = x0 + 0.5 * W, 190                               # the parallel part between the nodes xa and R
     lab = values or {"U": "U", "R1": "R_1", "R2": "R_2", "R3": "R_3", "R23": "R_{23}"}
-    wire(f, (L, 185 - 14), (L, T), (R, T), (R, B), (L, B), (L, 185 + 14))
+    wire(f, (L, 185 - 8), (L, T), (R, T), (R, B), (L, B), (L, 185 + 8))
     battery(f, L, 185)
     f.tex(L + 34, 185, lab["U"], "start")
     resistor(f, (L + xa) / 2, T, w=60); f.tex((L + xa) / 2, T - 34, lab["R1"], "middle")
@@ -158,7 +157,7 @@ def task_parallel():
     f = Fig("fy64-task-parallel", 372, "Kytkentäkaavio: 9,0 voltin paristoon on kytketty rinnan kaksi vastusta, joista "
             "R1 on 30 ohmia ja R2 on 45 ohmia.")
     L, xL, xR, T, M, B = 86, 236, 476, 86, 196, 306
-    wire(f, (L, 196 - 14), (L, T), (xR, T), (xR, B), (L, B), (L, 196 + 14))
+    wire(f, (L, 196 - 8), (L, T), (xR, T), (xR, B), (L, B), (L, 196 + 8))
     wire(f, (xL, T), (xL, M), (xR, M))
     battery(f, L, 196)
     f.tex(L + 40, 196, r"9{,}0\,\text{V}", "start")

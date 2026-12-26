@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 062c153cdc4ec000
+CONTENT-HASH: d62eb466a2b2f3de
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi-easy/FY5/fy5-12/exercises/solutions.md:151 — 'etumerkillinen matkaero' on S2-lukijalle vaikea ja selittämätön — 'Vierekkäisten kohtien välillä lauseke $d - 2x$ (matkaero etumerkkeineen) muuttuu yhden aallonpituuden verran.'
+None.
 
 ## Checked
-- Delta: 10,0 Hz ja 14,0 Hz yhtenäiset; lisätty 'seuraavan'-selitys auttaa oppilasta.
-- Välitulosten tarkennukset eivät muuta vastauksia; ei kuvakaappauksia.
+- Delta: the model answer in part c) is now split into short sentences, and the 510 Hz example (path difference one and a half wavelengths) shows what an odd multiple means.
+- The conclusion (only certain frequencies, only at a certain place) still follows.
+- Diff and previous report only; no captures opened.

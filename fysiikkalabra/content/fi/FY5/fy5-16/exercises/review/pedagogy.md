@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b0053ffb6acd5295
+CONTENT-HASH: 68cb76a6abceeabe
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta only: one line of one solution check.
-- 1,587 h : 0,25 h ≈ 6,35 ≈ 2^(8/3) is consistent and easier to follow than before.
+- Delta: the daily-dose task's tolerance 0,05 accepts the two-figure 130 % that the solution's "noin 1,3-kertainen" suggests.
+- The listed wrong answer 100 % stays outside the accepted range.
+- The changed tolerance, its task entry and solution read; other tasks not re-read, no captures.

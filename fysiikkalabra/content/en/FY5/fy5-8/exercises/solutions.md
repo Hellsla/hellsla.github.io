@@ -223,7 +223,7 @@ close to the value of the fitted line. The order of magnitude is usual for a lab
 A rubber band does not return all of the work (hysteresis), so the area is an upper limit for the recoverable energy of the band. The area is divided into trapezoids.
 **Reading the graph:** The quotients $\tfrac{F_\text{v}}{x}$ at the extensions $3.0$, $6.0$, $9.0$ and $12.0\,\text{cm}$ are $50\,\text{N/m}$, $37\,\text{N/m}$, $31\,\text{N/m}$ and $33\,\text{N/m}$.
 
-They are not constant: the largest and the smallest differ by more than $40\,\%$, which is much more than measurement uncertainty would explain. A rubber band does not follow the harmonic force, and it has no single spring constant.
+They are not constant: the largest is about $60\,\%$ greater than the smallest, which is much more than measurement uncertainty would explain. A rubber band does not follow the harmonic force, and it has no single spring constant.
 **Formula:** $W_i = \Delta x\cdot\dfrac{F_{i} + F_{i+1}}{2}$ and $W = \sum W_i$
 **Conversions:** $\Delta x = 3.0\,\text{cm} = 3.0 \cdot 0.01\,\text{m} = 0.030\,\text{m}$
 **Substitution:** $W_1 = 0.030\,\text{m}\cdot\tfrac{0 + 1.5}{2}\,\text{N} = 0.0225\,\text{J}$, and all the trapezoids are

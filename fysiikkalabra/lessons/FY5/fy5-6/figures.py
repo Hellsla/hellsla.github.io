@@ -155,7 +155,7 @@ def weightless():
     f.rect(cx - 62, bot, 124, 14, ALUMINIUM, INK, 2, 3)
     d = FBD(f, s, body=(cx, cy, w, h), m=m, a=(0, 0))
     d.force("F", (0, -m * g0), (cx, cy), kind="gravity", lab=(-22, 6))
-    d.force("N", (0, m * g0), (cx + 18, bot), kind="normal", surface=0, lab=(24, 10))
+    d.force("N", (0, m * g0), (cx + 18, bot), kind="normal", surface=0, lab=(34, 10))
     d.draw()
     f.tex(cx, 356, r"\overline{a} = \overline{0}", "middle")
     # right: in orbit, only the weight
@@ -186,7 +186,7 @@ def orbits():
     f.add(f'<circle cx="{n(ex)}" cy="{n(ey)}" r="{n(a * k)}" fill="none" stroke="{MUTED}" stroke-width="2" stroke-dasharray="5 7"/>')
     H.sun(f, "fy56r", ex + c * k, ey, r=14, rays=False)
     f.circle(ex - a * k, ey, 7, WATER, INK, 1.5)
-    f.tex(ex - a * k + 14, ey - 26, r"\text{Maa}", "start")
+    f.tex(ex - a * k + 22, ey - 26, r"\text{Maa}", "start")
     f.tex(ex, 324, r"147{,}1\text{–}152{,}1\ \text{milj. km}", "middle", w=272)
     # Halley: r_min 88 and r_max about 5250 million km
     rp, ra = 88.0, 5250.0; a = (rp + ra) / 2; c = a - rp; b = math.sqrt(rp * ra); k = 128 / a
@@ -195,7 +195,7 @@ def orbits():
     H.sun(f, "fy56h", hx + c * k, hy, r=8, rays=False)
     f.circle(hx - a * k, hy, 6, ICE, INK, 1.5)
     f.tex(hx - a * k + 6, hy - 44, r"\text{komeetta}", "start")
-    f.tex(hx + c * k + 4, hy + 40, r"\text{Aurinko}", "end")
+    f.tex(hx + c * k + 4, hy + 52, r"\text{Aurinko}", "end")
     f.tex(hx, 324, r"88\text{–}5250\ \text{milj. km}", "middle", w=250)
     return f.svg()
 
@@ -433,7 +433,7 @@ def _opt_iss(fid, label, kind):
     a = math.radians(50)
     px, py = cx + R * math.cos(a), cy - R * math.sin(a)
     if kind == "none":
-        f.tex(px, py - 30, r"\Sigma\overline{F} = \overline{0}", "middle", NET)
+        f.tex(px + 30, py - 30, r"\Sigma\overline{F} = \overline{0}", "middle", NET)
     else:
         dx, dy = {"in": (cx - px, cy - py), "tan": (-math.sin(a), -math.cos(a)), "out": (px - cx, py - cy)}[kind]
         L = math.hypot(dx, dy); dx, dy = dx / L, dy / L

@@ -118,7 +118,7 @@
 **Muunnokset:** $t = 1{,}5\,\text{h} = 1{,}5 \cdot 3600\,\text{s} = 5400\,\text{s}$ ja lopuksi $1\,\text{kJ} = 1000\,\text{J}$
 **Sijoitus:** $W = 0{,}15\,\Omega \cdot (2{,}0\,\text{A})^2 \cdot 5400\,\text{s} = 0{,}60\,\text{W} \cdot 5400\,\text{s} = 3240\,\text{J} = 3{,}24\,\text{kJ}$
 **Vastaus:** $3{,}2\,\text{kJ}$, kaksi merkitsevää numeroa kuten virrassa, ajassa ja resistanssissa.
-**Järkevyys:** Teho $0{,}60\,\text{W}$ on pieni. Se riittää kuitenkin lämmittämään puhelinta tuntuvasti puolentoista tunnin aikana. Akkuun kulkee latauksessa noin $4\,\text{V} \cdot 3{,}0\,\text{Ah} = 12\,\text{Wh} \approx 43\,\text{kJ}$, joten häviö on muutamia prosentteja.
+**Järkevyys:** Teho $0{,}60\,\text{W}$ on pieni. Se riittää kuitenkin lämmittämään puhelinta tuntuvasti puolentoista tunnin aikana. Akkuun kulkee latauksessa noin $4\,\text{V} \cdot 3{,}0\,\text{Ah} = 12\,\text{Wh} \approx 43\,\text{kJ}$, joten häviö on alle kymmenesosa siitä.
 
 ## fy6-9-L1-06
 **Kysytty:** miksi akkujen energioita ei voi vertailla pelkkien ampeerituntien perusteella
