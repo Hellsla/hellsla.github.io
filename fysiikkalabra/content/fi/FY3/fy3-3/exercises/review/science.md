@@ -1,15 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: d68cc8f41a8eca5c
+VERDICT: PASS
+CONTENT-HASH: 7057ee2a44cd6bd9
 
 ## Blocking
-- exercises/exercises.json:352 and solutions.md:293 (fy3-3-L2-08) — A (assessment correctness): the tolerance 0,08 accepts 83,6–98,2 °C. The wrong model of this lesson, pressure proportional to the Celsius temperature, gives 100 °C · 100/102,5 = 97,6 °C and is now marked correct. The comment in answers.py line 32 still says that the tolerance is 0,05 and leaves out 97,6 °C, so the set also contradicts itself. — Use a tolerance that leaves out 97,6 °C. 0,07 (84,5–97,3 °C) does, and still accepts every reading of the last point from 101 to 104,5 kPa. Write the same percentage and range in the solution ('7 % … 85–97 °C') and in the answers.py comment.
-
-## Polish
 None.
 
+## Polish
+- exercises/solutions.md:294 (fy3-3-L2-08) — the stated reading accuracy of 2 kPa and the accepted 7 % do not match exactly at one end: a last point read as 100,5 kPa gives 98,0 °C, just outside 85–97 °C. The task and figure place the point visibly above the 100 kPa line, so ordinary readings (101–104,5 kPa) are accepted. — No change needed; a wider tolerance would accept the wrong model again.
+
 ## Checked
-- Delta review: L2-03, L2-08 and L3-04, read with their tasks, solutions and answers.py; other tasks not re-read.
-- L2-08: k = 0,275 kPa/°C, θ = 90,9 °C; a reading error of 2 kPa in the last point gives 84,7–98,0 °C.
-- L2-03: 75 − 27,5 = 47,5 kPa; a reading error of 2 kPa moves the result by 2 kPa, so 48 kPa with two figures and the tolerance 8 % are right.
-- L3-04: means 36,4 °C (forehead) and 37,0 °C (mouth), difference 0,60 K; the new wording 'kuinka paljon pienempi' agrees with the sign of θ_suu − θ_otsa.
+- Delta review: L2-03, L2-08 and L3-04 with their tasks, solutions and answers.py lines; other tasks not re-read.
+- Previous Blocking finding (L2-08) is corrected: the tolerance 0,07 accepts 84,5–97,3 °C and leaves out 97,6 °C, the result of pressure proportional to the Celsius temperature with the point at 102,5 kPa.
+- L2-08 recomputed: k = 0,275 kPa/°C, θ = 90,9 °C; readings 101–104,5 kPa give 96,2–84,7 °C, all accepted.
+- L2-08: exercises.json, the solution (7 %, 85–97 °C) and the answers.py comment say the same.
+- L2-03 recomputed: 75 − 27,5 = 47,5 kPa; the reading accuracy of 2 kPa justifies two figures and agrees with L2-08.
+- L3-04 recomputed: 37,0 − 36,4 = 0,60 K; the wording 'kuinka paljon pienempi' agrees with the sign of θ_suu − θ_otsa.
+- The figure gives every point the tasks need and does not give the answers away.
 - Hash the same at the start and the end.
