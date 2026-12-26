@@ -445,7 +445,7 @@ So the pendant does not protect against 5G, but it brings ionizing radiation clo
 
 **Answer:** $14\,\mu\text{eV}$, two significant figures. The frequency $3.5\,\text{GHz}$ has two significant figures, and the box also accepts $14.5\,\mu\text{eV}$. The energy of a radio-wave photon is about a million times smaller than the energy needed to remove an electron, so radio waves do not ionize however great the intensity. Gamma photons ionize, because their energy is over $10^{5}\,\text{eV}$.
 
-**Reasonableness:** Order of magnitude: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, and dividing by $1.6 \cdot 10^{-19}$ gives about $1.5 \cdot 10^{-5}\,\text{eV}$, as calculated. The energy of a radio-frequency photon is millionths of an electronvolt, nowhere near the $10\,\text{eV}$ or more that ionization needs.
+**Reasonableness:** Order of magnitude: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, and dividing by $1.6 \cdot 10^{-19}$ gives about $1.5 \cdot 10^{-5}\,\text{eV}$, as calculated. The energy of a radio-frequency photon is millionths of an electronvolt, nowhere near the energy that ionization needs, which is of the order of $10\,\text{eV}$.
 
 ## fy8-12-L3-04
 **Given:** source caesium-137 ($662\,\text{keV}$), thicknesses $d = 0$, $6$, $12$, $18$, $24$ and $30\,\text{mm}$ and pulses in $60\,\text{s}$ $2640$, $1895$, $1330$, $950$, $685$ and $495$; background $N_\text{b} = 40$; half-value thicknesses of the table: lead $5.5\,\text{mm}$, iron $12\,\text{mm}$, aluminium $34\,\text{mm}$, concrete $39\,\text{mm}$, water $81\,\text{mm}$
@@ -524,7 +524,7 @@ $$, as measured. Justification of part d): a GM tube detects only a small fracti
 
 In pair production the photon energy turns into the rest energy and kinetic energy of two particles, so by conservation of energy the photon energy must be at least the rest energy of two electrons.
 
-**Reading the graph:** (1) Water, $0.05\,\text{MeV}$: Compton $84\,\%$. (2) Lead, $0.05\,\text{MeV}$: photoelectric $99\,\%$. (3) $662\,\text{keV}$ is between the rows $0.5$ and $1.0\,\text{MeV}$, and in water the Compton share is $100\,\%$ on both. (4) Lead, $20\,\text{MeV}$: pair $88\,\%$.
+**Reading the graph:** (1) Water, $0.05\,\text{MeV}$: Compton $87\,\%$. (2) Lead, $0.05\,\text{MeV}$: photoelectric $99\,\%$. (3) $662\,\text{keV}$ is between the rows $0.5$ and $1.0\,\text{MeV}$, and in water the Compton share is $100\,\%$ on both. (4) Lead, $20\,\text{MeV}$: pair $88\,\%$.
 
 **Formula:** $E_\gamma = 2m_ec^2 + E_\text{k}$, from which $E_\text{k} = E_\gamma - 2m_ec^2$
 
@@ -564,7 +564,7 @@ When a $5.0\,\text{MeV}$ photon produces a pair, the electron and the positron r
 The number of half-value thicknesses is $\dfrac{30\,\text{mm}}{12\,\text{mm}} = 2.5$.
 
 **Substitution:** $R = 800\,\text{pulses/min} \cdot \left(\tfrac{1}{2}\right)^{2.5} = 800\,\text{pulses/min} \cdot 0.17678 = 141.42\,\text{pulses/min}$
-**Answer:** $140\,\text{pulses/min}$ ($141.4$ is accepted too), two significant figures like the half-value thickness $12\,\text{mm}$ read off the graph.
+**Answer:** $140\,\text{min}^{-1}$, that is, pulses per minute ($141.4$ is accepted too), two significant figures like the half-value thickness $12\,\text{mm}$ read off the graph.
 **Reasonableness:** At $24\,\text{mm}$ there are two half-value thicknesses and $200\,\text{pulses/min}$, at $36\,\text{mm}$ three and $100\,\text{pulses/min}$. $30\,\text{mm}$ lies halfway between, so $140\,\text{pulses/min}$ is between $200$ and $100$.
 
 ## fy8-12-L3-07

@@ -198,7 +198,10 @@ def levels_n4():
             if sub == "f" and nq < 4:
                 continue
             x = xs[sub]
-            f.tex(x - 4, y + {4: -9, 3: 9}.get(nq, 0), r"\text{" + f"{nq}{sub}" + "}", "end", w=34)
+            if (nq, sub) == (3, "p"):   # the 4s -> 2p arrow runs where this label would be: it goes under its boxes
+                f.tex(x + (cnt[sub] * (bw + gap) - gap) / 2, y + 21, r"\text{3p}", "middle", w=34)
+            else:
+                f.tex(x - 4, y + {4: -9, 3: 9}.get(nq, 0), r"\text{" + f"{nq}{sub}" + "}", "end", w=34)
             for j in range(cnt[sub]):
                 bx = x + j * (bw + gap)
                 f.rect(bx, y - 6, bw, 12, WHITE, INK, 2, 2)

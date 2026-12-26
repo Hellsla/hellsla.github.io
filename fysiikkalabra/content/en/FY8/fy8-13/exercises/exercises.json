@@ -63,7 +63,7 @@
       "choices": [
         {
           "text": "Gray tells the decay rate of the source and sievert the energy emitted by the source, so both describe the source.",
-          "feedback": "Both doses describe the target of the radiation, not the source. The activity of a source, that is, its decay rate, is measured in becquerels, and gray and sievert tell how much energy is absorbed in tissue per unit mass."
+          "feedback": "Both doses describe the target of the radiation, not the source. The activity of a source, that is, its decay rate, is measured in becquerels, whereas gray tells how much energy is absorbed in tissue per unit mass, and sievert weights it by the type of radiation and the tissue."
         },
         {
           "text": "Gray and sievert are the same quantity, because both are joules per kilogram and the type of radiation does not affect the dose.",
@@ -311,7 +311,7 @@
       "text": "The figure shows the dose rate $\\dot{H}$ of a gamma source behind a concrete wall as a function of the thickness $d$ of the wall. The reading accuracy of the graph is about $1\\,\\mu\\text{Sv/h}$ and $0.5\\,\\text{cm}$. Assume that the attenuation by concrete follows the law of half-value thickness.\n\na) Read from the graph the dose rate without concrete and the half-value thickness $d_{1/2}$ of concrete.\n\nb) Calculate the dose rate when the thickness of the wall is $12\\,\\text{cm}$.\n\nc) Check the result by reading the dose rate directly from the graph at $d = 12\\,\\text{cm}$.\n\nThe answer box takes the result of part b).",
       "answer": 15,
       "unit": "µSv/h",
-      "tolerance": 0.04
+      "tolerance": 0.07
     }
   ],
   "level3": [

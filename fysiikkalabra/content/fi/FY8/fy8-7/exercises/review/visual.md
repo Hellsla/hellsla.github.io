@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3885b2a252cee62f
+CONTENT-HASH: d6c1572642956270
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] exercises.json, 7-16 c) — "Kuinka moninkertaisesti eniten fotoneja sekunnissa lähettävä diodi lähettää niitä vähiten lähettävään verrattuna?" is hard to parse — "Kuinka moninkertaisen määrän fotoneja eniten lähettävä diodi lähettää sekunnissa vähiten lähettävään diodiin verrattuna?"
-- [Minor] solutions.md, 7-16 Vastaus at 390 px — the line wraps between "1,3" and "-kertaisen" — keep them together.
+(none)
 
 ## Checked
-- Delta only: own 390 px captures of the built preview with every answer and solution open, tasks 7-2, 7-9, 7-16, 7-19, 7-21, 7-22, 7-23.
-- No KaTeX errors, page width 390 px; changed rows, answers and wording render unclipped. 1280 px not re-captured.
+- Delta: own 390 px capture from the built preview, fy8-7-L1-08 with the correct option chosen: the new feedback on the laser levels.
+- $N_2 > N_1$ renders, feedback stays inside the card, no clipping; the tolerance change has no visible effect.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

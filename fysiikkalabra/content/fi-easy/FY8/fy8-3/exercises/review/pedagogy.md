@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 912c159ac6f2df97
+CONTENT-HASH: b3b5115f3b2749ff
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY8/fy8-3/exercises/solutions.md (L3-04, Muunnokset) — "jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J}$" and "kertomalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J}$" give the factor the unit J — write $1{,}602 \cdot 10^{-19}\,\text{J/eV}$.
+- content/fi-easy/FY8/fy8-3/exercises/solutions.md:148 — "itseisarvot" is a difficult word in selkosuomi and is not explained here — add "(luvun suuruus ilman miinusmerkkiä)" at its first use.
 
 ## Checked
-- Round: 1. Delta review: one added sentence in L3-04 "Vastaus" and the teacher-approved level-diagram description in figures.json.
-- "Taajuus $365\,\text{THz}$ ei vielä riittäisi" is true ($f_\text{ion} = 365{,}3\,\text{THz}$) and explains the upward rounding; the accepted window (key 372,6, 2 %) starts above $365\,\text{THz}$, so checker and solution agree.
-- The sentence is plain Finnish and adds no step a student cannot follow; level and task unchanged.
-- The description edit splits sentences only; values and content are the same, and no exercise figure changed.
+- Delta only: the helium-ion principle now says the absolute values of the energies are four times as large (54.4 = 4 × 13.6); clearer than 'greater' for negative levels.
+- The error-analysis solution now separates the absolute value (decreases) from the energy (negative, rises towards zero); this repairs the sign confusion without changing the task or answer.

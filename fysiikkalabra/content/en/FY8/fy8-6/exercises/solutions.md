@@ -542,7 +542,7 @@ Check from the points of the line: it passes through $(4.6;\ 1.80)$ and $(7.0;\ 
 **Formula:** The model gives $eU_\text{model} = hf$, so $U_\text{model} = \dfrac{hf}{e}$, and the difference is $\Delta U = U_\text{model} - U_\text{line}$.
 **Conversions:** None needed: $f$ is already in hertz and $1\,\tfrac{\text{J}}{\text{C}} = 1\,\text{V}$.
 **Substitution:** First the photon energy: $hf = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 7.0 \cdot 10^{14}\,\text{Hz} = 4.638 \cdot 10^{-19}\,\text{J}$. Then the model: $U_\text{model} = \dfrac{4.638 \cdot 10^{-19}\,\text{J}}{1.602 \cdot 10^{-19}\,\text{C}} = 2.895\,\text{V}$. Finally the difference: $\Delta U = 2.895\,\text{V} - 2.80\,\text{V} = 0.095\,\text{V}$.
-**Answer:** $\Delta U = 0.095\,\text{V}$, two significant figures because it is a small difference between two three-figure voltages. The measured value is about $0.1\,\text{V}$ lower than the model.
+**Answer:** $\Delta U \approx 0.10\,\text{V}$. The voltage read from the line, $2.80\,\text{V}$, is known to hundredths of a volt, so the difference is also given to hundredths (calculator result $0.095\,\text{V}$). The measured value is about $0.1\,\text{V}$ lower than the model.
 **Model answer (c):** The model assumes that all the energy $eU_\text{k}$ the electron gets becomes one photon. In a real LED the threshold voltage is an approximation found by a method: the structure and material of the LED, the temperature, the chosen current range and the place where the line is fitted all affect it.
 
 The electrons also get a little energy from thermal motion. So the measured voltage is usually a little lower, and the difference varies from one LED to another.

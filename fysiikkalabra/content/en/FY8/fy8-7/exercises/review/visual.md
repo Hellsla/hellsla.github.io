@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5e0d688c78fbebe2
+CONTENT-HASH: 358cc6bead871f4d
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Task 7-19 solution, Answer — starts in lower case ("at least $1.9\,\text{J}$, …") — "At least …".
-- [Minor] Task 7-16 solution — "Reading the graph" heads the reading of a table — "Reading the table".
-- [Minor] for science: task 7-22 solution says "the rest of the energy is heat"; house wording is internal energy.
+(none)
 
 ## Checked
-- Delta, own captures with solutions open at 360 px: 7-2, 7-9, 7-16, 7-19, 7-20, 7-22, 7-23; 1280 px: 7-16, 7-22.
-- Reworded "number of photons per second" text and re-set rows render; no clipping, no KaTeX errors, scrollWidth equals viewport.
+- Delta: own 390 px capture from the built preview, fy8-7-L1-08 with the correct option chosen: the new feedback on the laser levels.
+- $N_2 > N_1$ renders, feedback stays inside the card, no clipping; the tolerance change has no visible effect.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

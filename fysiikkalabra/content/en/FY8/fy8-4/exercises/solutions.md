@@ -257,7 +257,7 @@ The ratio $\tfrac{\Delta\lambda}{1 - \cos\theta}$ of the points is $2.39\,\text{
 **Substitution:** At the angle $\theta = 180\,{}^\circ$, $\cos 180\,{}^\circ = -1$, so $1 - \cos\theta = 2$ and $\Delta\lambda = 2.426\,\text{pm} \cdot 2 = 4.852\,\text{pm}$. The slope $2.426\,\text{pm}$ is a fit of a line through the origin to all five points. The value $2$ is slightly outside the largest measured point ($1.866$), so the result is an extension of the line.
 
 The extension is justified, because the points lie on a straight line and the line passes through the origin for a physical reason.
-**Answer:** $4.85\,\text{pm}$. The changes in wavelength are known to about $0.01\,\text{pm}$, so three significant figures are justified.
+**Answer:** $4.85\,\text{pm}$. The points lie at most about $0.04\,\text{pm}$ from the line. With a fit to five points the uncertainty of the result is about $0.02\,\text{pm}$, so three significant figures are justified.
 **Reasonableness:** The largest point of the graph, $\theta = 150\,{}^\circ$, gives $4.55\,\text{pm}$, and backscattering is an even larger angle, so the value must be a little larger, $4.85\,\text{pm}$. The wavelength grows by only about $\tfrac{4.85}{71.10} \approx 6.8\,\%$, so the wavelength of the scattered photon is about $75.95\,\text{pm}$.
 
 ## fy8-4-L2-07
@@ -373,7 +373,7 @@ $$. At the angle $\theta = 120\,{}^\circ$, $\cos 120\,{}^\circ = -0.5$.
 &\cdot 8.863) \cdot 10^{-48}\,\text{kg}^2\text{m}^2/\text{s}^2 \\
 &= 2.480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2
 \end{aligned}
-$$, so $p_\text{e} = 1.575 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$. c) From the momentum, $E_\text{k} = \dfrac{2.480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2}{2 \cdot 9.109 \cdot 10^{-31}\,\text{kg}} = 1.361 \cdot 10^{-16}\,\text{J} = 850\,\text{eV}$. From conservation of energy, $$
+$$, so $p_\text{e} = 1.5748 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$. c) From the momentum, $E_\text{k} = \dfrac{2.480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2}{2 \cdot 9.109 \cdot 10^{-31}\,\text{kg}} = 1.361 \cdot 10^{-16}\,\text{J} = 850\,\text{eV}$. From conservation of energy, $$
 \begin{aligned}
 E_\text{k} &= 2.794 \cdot 10^{-15}\,\text{J} \\
 &- 2.657 \cdot 10^{-15}\,\text{J} \\

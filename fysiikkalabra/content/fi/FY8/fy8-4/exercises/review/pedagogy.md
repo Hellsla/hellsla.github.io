@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: aad13d55847483d8
+CONTENT-HASH: 95b233c0b6237328
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: "siroaa" corrected; the L3-04 e) question and its solution now ask and answer the same thing clearly.
-- The electron momentum subscript is now written alike in the L3-05 task and solution.
+- Delta only: L2-06 now justifies three figures from the scatter (at most 0.04 pm) and the fit uncertainty (about 0.02 pm); both agree with the five data points.
+- L3-05 shows one more figure of p_e (1.5748), so rounding to 1.57 is unambiguous; tasks, answers and levels are unchanged.

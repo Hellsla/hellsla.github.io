@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 493a2442fd3e9510
+CONTENT-HASH: 64d94b2934288daa
 
 ## Blocking
 (none)
@@ -8,7 +8,8 @@ CONTENT-HASH: 493a2442fd3e9510
 (none)
 
 ## Checked
-- Delta (wording only). Own captures at 390 and 1280 px of the 14-20 solution, Vastaus and Järkevyys (changed halving sentence; no overflow, no KaTeX errors).
+- Delta only, own 390 px element captures of the en preview, open solutions: the half-value-thickness chain (1,5156; 0,9173; 1,3234) aligns, and the FDG Vastaus with two significant figures wraps cleanly. Tolerance changes have no visible text.
+- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

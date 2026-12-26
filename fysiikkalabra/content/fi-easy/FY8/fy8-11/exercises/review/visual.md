@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 77d64c7353b1e7d0
+CONTENT-HASH: 663764a6a40d51ad
 
 ## Blocking
 (none)
@@ -8,9 +8,8 @@ CONTENT-HASH: 77d64c7353b1e7d0
 (none)
 
 ## Checked
-- Changed Periaate of 11-6 (core): own 390 px capture from preview/fi-easy, solution open; renders well.
-- open-exercises 1280 (sheets 1–3 for layout), 1280-4 and -5 full size.
-- figures.json aria-label text read in the diff.
+- Delta only, own 390 px element captures of the fi-easy preview, open solution: the changed Järkevyys/Reasonableness sentence of 11-6 (fission of heavy nuclei) wraps cleanly.
+- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

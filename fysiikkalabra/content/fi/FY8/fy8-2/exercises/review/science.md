@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b0b368bc8ae92ecc
+CONTENT-HASH: 8fa284fcddbdf9cf
 
 ## Blocking
 
@@ -7,6 +7,8 @@ CONTENT-HASH: b0b368bc8ae92ecc
 
 ## Checked
 - Round: 1.
-- Delta review: one number in the solution of L2-07. The range of the calibration lines is 577,0 − 404,7 = 172,3 nm, so 172 nm is right and 173 nm was wrong.
-- The rest of the sentence holds: 0,8 nm is small beside 172 nm; no other place gives the range.
-- The answer does not depend on it: 12,01 · 16,4 + 299,6 = 496,6 nm → 497 nm.
+- Delta review: the reason for two figures in L3-06.
+- Recomputed: a reading error of 3 nm changes the energy by 0,023 eV at 405 nm and 0,012 eV at 546 nm; "noin 0,02 eV" is right for one energy and for the difference.
+- 3,0617 − 2,2711 = 0,7907 eV; key 0,79 holds. The second decimal is the uncertain one, so two figures fit.
+- The reading section and the answer now give the same reason.
+- Hash the same at start and end.

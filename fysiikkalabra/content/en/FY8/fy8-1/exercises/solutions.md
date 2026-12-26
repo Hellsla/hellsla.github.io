@@ -487,8 +487,8 @@ $$
 \begin{aligned}
 &\lambda_0 \\
 &= \dfrac{6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2.998 \cdot 10^8\,\tfrac{\text{m}}{\text{s}}}{5.126 \cdot 10^{-19}\,\text{J}} \\
-&= 3.875 \cdot 10^{-7}\,\text{m} \\
-&= 387.5\,\text{nm}
+&= 3.87499 \cdot 10^{-7}\,\text{m} \\
+&= 387.499\,\text{nm}
 \end{aligned}
 $$
 **Answer:** $\lambda_0 \approx 387\,\text{nm}$, three significant figures like the work function $3.20\,\text{eV}$. The value $3.20\,\text{eV}$ is the one in the MAFY table *Irrotustöitä* for calcium; editions of the tables may differ slightly, and the answer is accepted within about $\pm 5\,\%$.

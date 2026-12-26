@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: eaed7ec67ba26c20
+CONTENT-HASH: 46316584ea2b071e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md, 2-13 reasonableness (carried): "1240 eV nm" reads better with a thin space, $1240\,\text{eV}\,\text{nm}$.
+(none)
 
 ## Checked
-- Delta: own 360 px captures with solutions open of fy8-2-L2-07 (172 nm), L3-04 (partner sentence) and L3-05 (Find line), plus L2-05 for layout.
-- Calculation rows, tables and answer boxes are intact; no KaTeX errors or clipping.
-- The English fluorescence figure description was read from the diff.
+- Delta: own 390 px element captures of the built preview (en), solutions opened: fy8-2-L3-06 (Reading the graph, answer, reasonableness, model answer).
+- The changed sentences wrap inside the card; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 (English) · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

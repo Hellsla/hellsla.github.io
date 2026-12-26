@@ -191,7 +191,7 @@ def vaimeneminen():
     for k in (1, 2, 3):
         ax.guide(k * pb, 0.5 ** k); ax.point(k * pb, 0.5 ** k, GAMMA)
     ax.point(0, 1, INK)
-    f.tex(ax.X(25) + 8, ax.Y(0.5 ** (25 / al)) - 20, r"\text{alumiini}", "end", COLD, bg=True)
+    f.tex(ax.X(25) + 8, ax.Y(0.5 ** (25 / al)) - 40, r"\text{alumiini}", "end", COLD, bg=True)
     f.tex(ax.X(5.5) + 14, ax.Y(0.5) - 24, r"\text{lyijy}", "start", GAMMA, bg=True)
     f.tex(ax.X(9), ax.Y(0.98), r"I = I_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}", "start", INK, bg=True)
     f.tex(ax.X(13), ax.Y(0.36), r"d_{1/2} = 5{,}5\,\text{mm}", "start", GAMMA, bg=True)

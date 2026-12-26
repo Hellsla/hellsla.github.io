@@ -63,7 +63,7 @@
       "choices": [
         {
           "text": "Gray kertoo lähteen hajoamisnopeuden ja sievert lähteen säteilemän energian, joten kumpikin kuvaa lähdettä.",
-          "feedback": "Molemmat annokset kuvaavat säteilyn kohdetta, eivät lähdettä. Lähteen aktiivisuus eli hajoamisnopeus mitataan becquereleinä, ja gray ja sievert kertovat, kuinka paljon energiaa kudokseen absorboituu massaa kohti."
+          "feedback": "Molemmat annokset kuvaavat säteilyn kohdetta, eivät lähdettä. Lähteen aktiivisuus eli hajoamisnopeus mitataan becquereleinä, kun taas gray kertoo, kuinka paljon energiaa kudokseen absorboituu massaa kohti, ja sievert painottaa sitä säteilylajin ja kudoksen mukaan."
         },
         {
           "text": "Gray ja sievert ovat sama suure, koska molemmat ovat joulea kilogrammaa kohti eikä säteilylaji vaikuta annokseen.",
@@ -311,7 +311,7 @@
       "text": "Kuvassa on gammasäteilylähteen annosnopeus $\\dot{H}$ betoniseinän takana seinän paksuuden $d$ funktiona. Kuvaajan lukutarkkuus on noin $1\\,\\mu\\text{Sv/h}$ ja $0{,}5\\,\\text{cm}$. Oletetaan, että betonin vaimennus noudattaa puoliintumispaksuuden lakia.\n\na) Lue kuvaajasta annosnopeus ilman betonia ja betonin puoliintumispaksuus $d_{1/2}$.\n\nb) Laske annosnopeus, kun seinän paksuus on $12\\,\\text{cm}$.\n\nc) Tarkista tulos lukemalla annosnopeus suoraan kuvaajasta kohdasta $d = 12\\,\\text{cm}$.\n\nVastauslaatikkoon tulee b-kohdan tulos.",
       "answer": 15,
       "unit": "µSv/h",
-      "tolerance": 0.04
+      "tolerance": 0.07
     }
   ],
   "level3": [

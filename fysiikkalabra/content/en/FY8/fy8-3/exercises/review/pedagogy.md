@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4afa091fd3ac87f7
+CONTENT-HASH: 9949ec2495d1aa35
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta review: L3-04 answer now says that 365 THz would not yet be enough; this explains the rounding up and agrees with the computed 365.3 THz.
-- figures.json: the English description of the hydrogen level diagram gives the same levels, energies, arrows and axis break as the Finnish one.
-- No captures opened.
+- Delta only: the helium-ion principle now says the absolute values of the energies are four times as large (54.4 = 4 × 13.6); clearer than 'greater' for negative levels.
+- The error-analysis solution now separates the absolute value (decreases) from the energy (negative, rises towards zero); this repairs the sign confusion without changing the task or answer.

@@ -260,8 +260,8 @@ The option $16\,\text{h}$ is four half-lives, when the activity is still $0.20\,
   <polyline points="384,689 528,628.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="100" cy="809" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="66" y="801.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
-  <foreignObject x="126" y="754.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$+0.11\,\text{V}$</span></div></foreignObject>
-  <line x1="136" y1="783" x2="105" y2="804" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="126" y="730.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$+0.11\,\text{V}$</span></div></foreignObject>
+  <line x1="136" y1="759" x2="103" y2="802" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt"/>
   <foreignObject x="128" y="836.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$-0.32\,\text{V}$</span></div></foreignObject>
   <foreignObject x="453" y="899.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
 </svg>

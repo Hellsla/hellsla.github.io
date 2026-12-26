@@ -97,7 +97,7 @@
         },
         {
           "text": "Ylemmällä lasertasolla on enemmän atomeja kuin alemmalla, joten stimuloituja emissioita tapahtuu enemmän kuin absorptioita.",
-          "feedback": "Oikein: kun $N_2 > N_1$, saapuva fotoni osuu useammin viritettyyn kuin perustilassa olevaan atomiin. Silloin fotoneja syntyy enemmän kuin niitä absorboituu, ja valo vahvistuu.",
+          "feedback": "Oikein: kun $N_2 > N_1$, saapuva fotoni osuu useammin ylemmällä kuin alemmalla lasertasolla olevaan atomiin. Silloin fotoneja syntyy enemmän kuin niitä absorboituu, ja valo vahvistuu.",
           "correct": true
         },
         {

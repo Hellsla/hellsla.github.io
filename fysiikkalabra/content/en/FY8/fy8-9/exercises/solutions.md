@@ -449,7 +449,7 @@ $$. On the basis of part c), biological removal decreases the iodine-131 activit
 
 **Substitution:** The net counts are $y_0 - B = 380 - 5 = 375$ and $y_1 - B = 58 - 5 = 53$. So $T_{1/2} = \dfrac{200\,\text{s} \cdot 0.69315}{\ln \dfrac{375}{53}} = \dfrac{138.63\,\text{s}}{1.9567} = 70.85\,\text{s}$
 
-**Answer:** $70.9\,\text{s}$, three significant figures, since the counts are given values and the result is only used to within about $2\,\%$.
+**Answer:** about $71\,\text{s}$, two significant figures like the count $58$ ($70.9$ is also accepted). The random variation of the count $58$ is about $\sqrt{58} \approx 8$ counts, so the uncertainty of the half-life is about $\pm 5\,\text{s}$.
 
 **Reasonableness:** The net count fell $375 \to 53$, about three halvings ($375 : 8 \approx 47$), so $T_{1/2} \approx 200\,\text{s} : 2.8 \approx 71\,\text{s}$. Without subtracting the background one would get $\tfrac{200\,\text{s} \cdot 0.69315}{\ln \dfrac{380}{58}} = 73.7\,\text{s}$, too long, because the background does not decay.
 

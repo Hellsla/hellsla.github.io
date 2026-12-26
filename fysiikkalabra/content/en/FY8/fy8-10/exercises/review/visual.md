@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3d2fbd67f275bfea
+CONTENT-HASH: 8dde6d2dbf280334
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] level 3 uranium fission solution, principle step (unchanged text; 1280 px capture) — the line breaks right after "(", leaving it apart from $117 + 118 = 235$ — keep the parenthesis with the formula in the shared layout.
 
 ## Checked
-- delta: own 390 px captures from preview of task 10-16 (changed option selected, answered, feedback open; also answer and solution open); feedback renders inside the card, no clipping.
+- Delta: own 390 px capture from the built preview, solutions open: the changed last paragraph of the hydrogen-supply solution (level 3), "per year" addition.
+- Current 1280 px captures open-exercises-L3-1280-10 and -11 for surrounding layout.
+- New wording reads naturally, the quantity renders as LaTeX and wraps cleanly; page width 390, no clipping. No figures changed.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

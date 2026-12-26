@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e3cdcd4e56e6c837
+CONTENT-HASH: a4443ce80b2a5dee
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- content/fi/FY8/fy8-9/exercises/solutions.md:432 — the reading note says the 2 % tolerance separates the result from 73.7 s, while the new answer line gives an uncertainty of about ±5 s, which covers 73.7 s; a student may find this contradictory — add that the ±5 s is the random variation of a repeated measurement, whereas the 2 % check applies to these given readings.
 
 ## Checked
-- Delta: the counting task now states $\sqrt{N}$ as the standard deviation and the solution converts it to a rate; clear, data given in the task.
-- Effective half-life: task and solution now show why the decay constants add (remaining fractions multiply); followable step by step.
-- Activity principle defines $\lambda$ per unit time; the daily-decay check ($1 - e^{-86\,400 \cdot 10^{-6}} \approx 0{,}083$, $0{,}917^8 \approx 0{,}50$) is consistent.
-- Order-of-magnitude solution explains the threshold near 3 and names the earlier chapter.
-- Levels and figures unchanged.
-- Round: 1.
+- Delta review of the changed lines only; no captures opened (plain prose changes).
+- L2-09: about 71 s (70.9 also accepted) lies inside the task tolerance of 2 %.
+- The uncertainty estimate (√58 ≈ 8 counts, about ±5 s) is stated in words a student can follow and is of the right size.

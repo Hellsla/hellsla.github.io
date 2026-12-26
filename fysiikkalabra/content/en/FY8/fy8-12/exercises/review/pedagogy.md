@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7666c70fc572cab8
+CONTENT-HASH: dbb974f2247c97bf
+
+Round: 1
 
 ## Blocking
-None.
 
 ## Polish
-- content/en/FY8/fy8-12/exercises/solutions.md (microwave answer) — "the radiation heats matter, when the energy of the photons is transferred" — "the radiation heats matter as the energy of its photons is transferred".
 
 ## Checked
-- Delta: the microwave solution now ties non-ionisation to the single photon, consistent with the lesson's ionisation section; the reasoning still follows step by step.
-- The pulse-count check shows 14.37 % : 3.162 = 4.5 %, so the arithmetic can be followed.
+- Delta, L2-09 Answer (solutions.md:567): the unit min⁻¹ matches the task's answer unit and is explained in words ("pulses per minute"), so a student can connect it to the question and to the "pulses/min" of the steps.
+- The value 140, the accepted 141.4 and the reason for two significant figures are unchanged; the calculation and the Reasonableness check still agree.
+- English of the changed sentence is correct and clear.
 - Hash identical at start and end.

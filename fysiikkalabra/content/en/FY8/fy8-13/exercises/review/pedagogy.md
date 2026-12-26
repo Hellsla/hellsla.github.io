@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 325bf7cad34f98ef
+CONTENT-HASH: 2ee518fb5aeb0323
+
+Round: 1
 
 ## Blocking
 
 ## Polish
-- solutions.md:596 — "above about $3$ ... The limit is $\sqrt{10}$" says it twice — "The factor 4.2 is above the limit $\sqrt{10} \approx 3.2$ (chapter *Physics as a science and the scales of the universe*), so the order of magnitude is $10^{3}\,\text{J}$."
 
 ## Checked
-- Delta: the order-of-magnitude limit is now explained in the feedback and solution; clear and consistent. Hash unchanged.
+- Delta, dose-concept option feedback: it now separates gray (energy per mass) from sievert (weighted), and repairs the misconception without giving away the right option.
+- Delta, L2-10: tolerance 0,07 (about ±1 µSv/h) matches the stated reading precision of the graph.
+- Hash identical at start and end.
