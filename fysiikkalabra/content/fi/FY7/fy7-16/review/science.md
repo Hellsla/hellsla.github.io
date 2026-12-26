@@ -1,11 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 2d2914b85c3954e6
+VERDICT: PASS
+CONTENT-HASH: f67a95da12671f34
 
 ## Blocking
-- **A** (assessment) inquiry.json, `johtopaatos-koko`, criterion 3 — "Totesin, että käämien välin on oltava pieni verrattuna käämien kokoon" is not asked: after the split the prompt asks only how the transmitter coil's size affects the voltage at 20 mm and why, so a complete answer cannot meet the criterion. Fix: add the question to the prompt, for example "Mitä tulos kertoo käämien välistä verrattuna käämien kokoon, kun latauksen pitää toimia hyvin?", or drop the criterion.
+None.
 
 ## Polish
 None.
 
 ## Checked
-- batch delta review: voltages recomputed with my own Neumann integral, scaled to 0,869 V: z = 3/10/20/30 mm gives 4,40/1,96/0,869/0,445 V; R₁ = 10/20/30/35/40 mm gives 0,285/0,869/1,21/1,25/1,23 V. Both explanations by field lines are right. `johtopaatos` asks exactly what its two criteria require, and each block follows its own experiment.
+- Delta: the prompt of `johtopaatos-koko` now asks how the gap must compare with the coil size, so criterion 3 and the model answer match the task; the previous Blocking finding is fixed.
+- The conclusion is physically right and within reach of the student's own tables (experiments 1 and 2).
+- Recomputed with my own Neumann integral: 4.40 / 1.96 / 0.869 / 0.445 V at 3 / 10 / 20 / 30 mm; 0.285 / 0.869 / 1.21 / 1.25 / 1.23 V at R1 = 10 / 20 / 30 / 35 / 40 mm, as in both model answers.
+- `johtopaatos` asks exactly what its two criteria require; each block follows its own experiment.

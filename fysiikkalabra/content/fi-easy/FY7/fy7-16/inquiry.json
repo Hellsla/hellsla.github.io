@@ -277,7 +277,7 @@
       "after": [
         "koe-2"
       ],
-      "prompt": "Kirjoita kokeen 2 taulukon perusteella: miten lähetinkäämin koko vaikuttaa vastaanotinkäämin jännitteeseen $20\\,\\text{mm}$:n päässä? Selitä kenttäviivojen avulla, miksi näin käy.",
+      "prompt": "Kirjoita kokeen 2 taulukon perusteella: miten lähetinkäämin koko vaikuttaa vastaanotinkäämin jännitteeseen $20\\,\\text{mm}$:n päässä? Selitä kenttäviivojen avulla, miksi näin käy. Päättele lopuksi, millainen käämien välin on oltava käämien kokoon verrattuna, jotta lataus toimii hyvin.",
       "model": "$20\\,\\text{mm}$:n päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin $35\\,\\text{mm}$:iin asti ja pieneni sitten hieman: säteellä $10\\,\\text{mm}$ $0{,}285\\,\\text{V}$, $20\\,\\text{mm}$ $0{,}869\\,\\text{V}$, $30\\,\\text{mm}$ $1{,}21\\,\\text{V}$, $35\\,\\text{mm}$ $1{,}25\\,\\text{V}$ ja $40\\,\\text{mm}$ $1{,}23\\,\\text{V}$. Suuren käämin kenttäviivat ulottuvat kauemmas, mutta hyvin suuren käämin kenttä on keskeltä heikompi, joten kullakin etäisyydellä on paras käämin koko. Langaton lataus toimii siis hyvin vain, kun käämien väli on pieni verrattuna käämien kokoon. Arvot ovat mallin laskemia.",
       "criteria": [
         "Kerroin, että 20 millimetrin päässä jännite kasvoi lähetinkäämin säteen kasvaessa noin 35 millimetriin asti ja pieneni sitten hieman.",
