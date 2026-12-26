@@ -31,13 +31,13 @@
     return { l: Math.min.apply(null, r.map(function (c) { return c.left; })), t: Math.min.apply(null, r.map(function (c) { return c.top; })),
       r: Math.max.apply(null, r.map(function (c) { return c.right; })), b: Math.max.apply(null, r.map(function (c) { return c.bottom; })) };
   }
-  function room(svg) {
+  function room(svg, slack) {
     var R = svg.getBoundingClientRect(), v = svg.viewBox.baseVal, m = svg.getScreenCTM(); if (!R.width || !v || !m) return false;
     var inv = m.inverse(), x0 = v.x, y0 = v.y, x1 = v.x + v.width, y1 = v.y + v.height, grew = false;
     [].forEach.call(svg.querySelectorAll('.fig-tex, text'), function (e) {
       if (!e.textContent.trim() || getComputedStyle(e).visibility === 'hidden') return;
       var w = words(e); if (!w) return;
-      var h = w.b - w.t, over = Math.max(R.left - w.l, w.r - R.right, R.top - (w.t + h * .18), (w.b - h * .18) - R.bottom);
+      var h = w.b - w.t, over = Math.max(R.left - w.l, w.r - R.right, R.top - (w.t + h * slack), (w.b - h * slack) - R.bottom);
       if (over <= 1) return;                                          /* also a label wholly outside: the slide shows it */
       var a = new DOMPoint(w.l - 3, w.t).matrixTransform(inv), b = new DOMPoint(w.r + 3, w.b).matrixTransform(inv);
       x0 = Math.min(x0, a.x); y0 = Math.min(y0, a.y); x1 = Math.max(x1, b.x); y1 = Math.max(y1, b.y); grew = true;
@@ -51,7 +51,7 @@
       var more = false;
       figs.forEach(function (f) {
         var was = f.getAttribute('viewBox');
-        if (room(f)) { if (f._vb === undefined) f._vb = was; more = true; }
+        if (room(f, 0)) { if (f._vb === undefined) f._vb = was; more = true; }
       });
       if (!more) break;
       fit(s);
@@ -92,7 +92,7 @@
         var more = false;
         figs.forEach(function (f) {
           var was = f.getAttribute('viewBox');
-          if (room(f)) { if (f._vb === undefined) f._vb = was; shape(f); more = true; }
+          if (room(f, .18)) { if (f._vb === undefined) f._vb = was; shape(f); more = true; }
         });
         if (!more) break;
         fit(s);

@@ -5,6 +5,19 @@
   },
   "kooste": {
    "cols": "c73"
+  },
+  "vaiheet": {
+   "fi": {
+    "**1.** Jää lämpenee $0\\,{}^\\circ\\text{C}$:seen.": "Jää lämpenee $0\\,{}^\\circ\\text{C}$:seen.",
+    "**2.** Jää sulaa. Lämpötila pysyy vakiona.": "Jää sulaa. Lämpötila pysyy vakiona.",
+    "**3.** Sulamisvesi lämpenee lopputilan lämpötilaan $T$.": "Sulamisvesi lämpenee lopputilan lämpötilaan $T$."
+   }
+  },
+  "ratk": {
+   "class": "tight",
+   "fi": {
+    "Kaikki jää sulaa, ja $T \\approx {n:T:2}\\,{}^\\circ\\text{C}$.": ""
+   }
   }
  }
 }

@@ -1,5 +1,20 @@
 {
  "slides": {
+  "ratk": {
+   "cols": "c64",
+   "en": {
+    "Volume and amount constant: the points lie on the line $p = p_0 + k\\theta$, $p_0 = 100\\,\\text{kPa}$.": "Volume and amount constant: $p = p_0 + k\\theta$."
+   },
+   "fi": {
+    "Tilavuus ja määrä vakiot: pisteet ovat suoralla $p = p_0 + k\\theta$, $p_0 = 100\\,\\text{kPa}$.": "Tilavuus ja määrä vakiot: $p = p_0 + k\\theta$."
+   }
+  },
+  "muunnos": {
+   "fi": {
+    "**1.** Lämpötila on $250\\,\\text{K}$. Mikä se on celsiusasteina?": "Lämpötila on $250\\,\\text{K}$. Mikä se on celsiusasteina?",
+    "**2.** Lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen. Kuinka monta kelviniä?": "Lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen. Kuinka monta kelviniä?"
+   }
+  },
   "systeemi": {
    "cols": "c64"
   }

@@ -5,6 +5,12 @@
   },
   "lauhdutin": {
    "cols": "c55"
+  },
+  "parannus": {
+   "class": "tight",
+   "fi": {
+    "Kattila noin $+{n:d1:2}\\,\\text{MW}$, generaattori noin $+{n:d3:2}\\,\\text{MW}$.": ""
+   }
   }
  }
 }
