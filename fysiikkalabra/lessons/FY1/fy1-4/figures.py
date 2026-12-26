@@ -96,6 +96,17 @@ def slope():
     return f.svg()
 
 
+def kettle_data():
+    """The statement of the worked example: the measured points only; the fitted line and 2,5 min belong to the solution (`kettle`)."""
+    f = Fig("fy14-kettle-data", 350, "Kuvaaja mittakaavassa: vedenkeittimen veden lämpötila T ajan t funktiona. Kuusi mittauspistettä minuutin "
+            "välein; lämpötila nousee lähes tasaisesti noin 21 °C:sta noin 60 °C:seen.")
+    ax = Axes(f, (96, 300), (470, 60), x=(0, 6), y=(0, 70), xticks=[1, 2, 3, 4, 5, 6], yticks=[20, 40, 60],
+              xlabel=r"t\ (\text{min})", ylabel=r"T\ ({}^\circ\text{C})")
+    for t, T in KETTLE:
+        ax.point(t, T, COLD)
+    return f.svg()
+
+
 def kettle():
     f = Fig("fy14-kettle", 350, "Kuvaaja mittakaavassa: vedenkeittimen veden lämpötila T ajan t funktiona. Kuusi mittauspistettä minuutin "
             "välein on suoran T = 8,0 °C/min · t + 20 °C ympärillä. Suoralta on luettu kaksi kaukana toisistaan olevaa pistettä, (0 min; 20 °C) "
@@ -277,7 +288,7 @@ def three_lines():
     return f.svg()
 
 
-FIGURES = {"three-lines": three_lines, "hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle": kettle, "scatter-points": scatter_points,
+FIGURES = {"three-lines": three_lines, "hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle-data": kettle_data, "kettle": kettle, "scatter-points": scatter_points,
            "opt-poly": opt_poly, "opt-fit": opt_fit, "opt-first": opt_first, "opt-second": opt_second,
            "pick-centre": pick_centre, "pick-most": pick_most, "pick-ends": pick_ends, "pick-polyline": pick_polyline}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
@@ -287,6 +298,7 @@ REUSE = {
     "scatter": "reveals: the fitted line s = 0,5 m/s · t (scatter-points is the same data without it)",
     "scatter-points": "safe: the six points only, axes to 9 s for an extrapolation",
     "slope": "reveals: the slope 0,5 and the intercept 1",
+    "kettle-data": "safe: the six measured points only",
     "kettle": "reveals: the fitted line, the two points read off and 40 °C at 2,5 min",
     "opt-poly": "safe: one option of Ennuste 1 (a broken line through every point), no verdict",
     "opt-fit": "safe: one option of Ennuste 1 (a line through the origin among the points), no verdict",

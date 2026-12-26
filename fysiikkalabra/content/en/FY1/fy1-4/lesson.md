@@ -330,6 +330,95 @@ The temperature $T$ of the water in a kettle was measured every minute:
 
 Fit a straight line to the data points, find its equation $T = kt + b$ and use it to work out when the water temperature is $40\,{}^\circ\text{C}$. The power of the kettle is constant, and the heat losses are small.
 
+<svg data-fig="kettle-data" data-style="house" viewBox="0 0 600 350" role="img" aria-label="Graph drawn to scale: the temperature T of the water in a kettle as a function of time t. Six data points, one minute apart; the temperature rises almost steadily from about 21 °C to about 60 °C." style="max-width:100%;font-size:24px">
+  <line x1="158.5" y1="300" x2="158.5" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="220.5" y1="300" x2="220.5" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="283" y1="300" x2="283" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="345.5" y1="300" x2="345.5" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="407.5" y1="300" x2="407.5" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="470" y1="300" x2="470" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="96" y1="231.5" x2="470" y2="231.5" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="96" y1="163" x2="470" y2="163" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="96" y1="94.5" x2="470" y2="94.5" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
+  <line x1="95" y1="300" x2="488" y2="300" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <path d="M496,300 L484.5,305 L488,300 L484.5,295 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="301" x2="96" y2="42" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <path d="M96,34 L101,45.5 L96,42 L91,45.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="158.5" y1="300" x2="158.5" y2="307" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="148.5" y="309.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="220.5" y1="300" x2="220.5" y2="307" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="210.5" y="309.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="283" y1="300" x2="283" y2="307" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="273" y="309.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3$</div></foreignObject>
+  <line x1="345.5" y1="300" x2="345.5" y2="307" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="335.5" y="309.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="407.5" y1="300" x2="407.5" y2="307" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="397.5" y="309.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5$</div></foreignObject>
+  <line x1="470" y1="300" x2="470" y2="307" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="460" y="309.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="89" y1="231.5" x2="96" y2="231.5" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="51" y="217" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$20$</div></foreignObject>
+  <line x1="89" y1="163" x2="96" y2="163" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="51" y="148.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$40$</div></foreignObject>
+  <line x1="89" y1="94.5" x2="96" y2="94.5" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="51" y="80" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$60$</div></foreignObject>
+  <foreignObject x="66" y="305.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="502" y="285.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{min})$</div></foreignObject>
+  <foreignObject x="86" y="3.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T\ ({}^\circ\text{C})$</div></foreignObject>
+  <circle cx="96" cy="228.5" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="158.5" cy="204.5" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="220.5" cy="175" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="283" cy="150" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="345.5" cy="120.5" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="407.5" cy="95.5" r="5.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+</svg>
+
+<!-- vaihe -->
+
+**Given and find.** The graph has six data points, and a line is fitted to them by eye through the middle of the set, so that there are roughly equal numbers of points above and below it. Two points far apart are read from the line: $A = (t_1;\ T_1) = (0\,\text{min};\ 20\,{}^\circ\text{C})$ and $B = (t_2;\ T_2) = (5.0\,\text{min};\ 60\,{}^\circ\text{C})$.
+
+We need the slope $k$, the constant term $b$ and the time $t$ at which $T = 40\,{}^\circ\text{C}$.
+
+<!-- vaihe -->
+
+**Principle.** The power of the kettle is constant and the heat losses are small in this temperature range, so the water temperature rises almost steadily and the linear model $T = kt + b$ fits. The line is drawn so that there are points on both sides of it and each point is close to the line. The slope is calculated from the points $A$ and $B$ on the line, not from the data points.
+
+<!-- vaihe -->
+
+**Rearranged formula.** The slope comes from the differences between the points, the constant term from the point $A$, and the time is solved from the equation of the line:
+```latex
+\begin{aligned}
+&k = \frac{T_2 - T_1}{t_2 - t_1} \\
+&b = T_1 - k t_1 \\
+&t = \frac{T - b}{k}
+\end{aligned}
+```
+
+<!-- vaihe -->
+
+**Unit conversions.** None needed: the temperatures are in degrees Celsius and the times in minutes. The unit of the slope is ${}^\circ\text{C/min}$, and a temperature change is the same in degrees Celsius and in kelvins.
+
+<!-- vaihe -->
+
+**Substitution.**
+```latex
+\begin{aligned}
+k &= \frac{T_2 - T_1}{t_2 - t_1} \\
+&= \frac{60\,{}^\circ\text{C} - 20\,{}^\circ\text{C}}{5.0\,\text{min} - 0\,\text{min}} \\
+&= 8.0\,\tfrac{{}^\circ\text{C}}{\text{min}} \\[6pt]
+b &= T_1 - k t_1 \\
+&= 20\,{}^\circ\text{C} - 8.0\,\tfrac{{}^\circ\text{C}}{\text{min}} \cdot 0\,\text{min} \\
+&= 20\,{}^\circ\text{C} \\[6pt]
+t &= \frac{T - b}{k} \\
+&= \frac{40\,{}^\circ\text{C} - 20\,{}^\circ\text{C}}{8.0\,\tfrac{{}^\circ\text{C}}{\text{min}}} \\
+&= 2.5\,\text{min}
+\end{aligned}
+```
+
+<!-- vaihe -->
+
+**Result.** The equation of the line is $T = 8.0\,\tfrac{{}^\circ\text{C}}{\text{min}} \cdot t + 20\,{}^\circ\text{C}$, and the temperature $40\,{}^\circ\text{C}$ is reached after about 2.5 minutes. The results are given to two significant figures, because $k$ is determined from points read to two figures.
+
 <svg data-fig="kettle" data-style="house" viewBox="0 0 600 350" role="img" aria-label="Graph drawn to scale: the temperature T of the water in a kettle as a function of time t. Six data points, one minute apart, are scattered around the line T = 8.0 °C/min · t + 20 °C. Two points far apart have been read from the line, (0 min; 20 °C) and (5.0 min; 60 °C). A dashed line shows that the line reaches the temperature 40 °C at 2.5 min." style="max-width:100%;font-size:24px">
   <line x1="158.5" y1="300" x2="158.5" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="220.5" y1="300" x2="220.5" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -381,52 +470,6 @@ Fit a straight line to the data points, find its equation $T = kt + b$ and use i
   <line x1="252" y1="300" x2="252" y2="307" stroke="#2b8a3e" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="235" y="309.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2.5$</span></div></foreignObject>
 </svg>
-
-<!-- vaihe -->
-
-**Given and find.** The graph has six data points, and the fitted line has been drawn by eye through the middle of the set, so that there are roughly equal numbers of points above and below it. Two points far apart are read from the line: $A = (t_1;\ T_1) = (0\,\text{min};\ 20\,{}^\circ\text{C})$ and $B = (t_2;\ T_2) = (5.0\,\text{min};\ 60\,{}^\circ\text{C})$.
-
-We need the slope $k$, the constant term $b$ and the time $t$ at which $T = 40\,{}^\circ\text{C}$.
-
-<!-- vaihe -->
-
-**Principle.** The power of the kettle is constant and the heat losses are small in this temperature range, so the water temperature rises almost steadily and the linear model $T = kt + b$ fits. The line is drawn so that there are points on both sides of it and each point is close to the line. The slope is calculated from the points $A$ and $B$ on the line, not from the data points.
-
-<!-- vaihe -->
-
-**Rearranged formula.** The slope comes from the differences between the points, the constant term from the point $A$, and the time is solved from the equation of the line:
-```latex
-\begin{aligned}
-&k = \frac{T_2 - T_1}{t_2 - t_1} \\
-&b = T_1 - k t_1 \\
-&t = \frac{T - b}{k}
-\end{aligned}
-```
-
-<!-- vaihe -->
-
-**Unit conversions.** None needed: the temperatures are in degrees Celsius and the times in minutes. The unit of the slope is ${}^\circ\text{C/min}$, and a temperature change is the same in degrees Celsius and in kelvins.
-
-<!-- vaihe -->
-
-**Substitution.**
-```latex
-\begin{aligned}
-k &= \frac{T_2 - T_1}{t_2 - t_1} \\
-&= \frac{60\,{}^\circ\text{C} - 20\,{}^\circ\text{C}}{5.0\,\text{min} - 0\,\text{min}} \\
-&= 8.0\,\tfrac{{}^\circ\text{C}}{\text{min}} \\[6pt]
-b &= T_1 - k t_1 \\
-&= 20\,{}^\circ\text{C} - 8.0\,\tfrac{{}^\circ\text{C}}{\text{min}} \cdot 0\,\text{min} \\
-&= 20\,{}^\circ\text{C} \\[6pt]
-t &= \frac{T - b}{k} \\
-&= \frac{40\,{}^\circ\text{C} - 20\,{}^\circ\text{C}}{8.0\,\tfrac{{}^\circ\text{C}}{\text{min}}} \\
-&= 2.5\,\text{min}
-\end{aligned}
-```
-
-<!-- vaihe -->
-
-**Result.** The equation of the line is $T = 8.0\,\tfrac{{}^\circ\text{C}}{\text{min}} \cdot t + 20\,{}^\circ\text{C}$, and the temperature $40\,{}^\circ\text{C}$ is reached after about 2.5 minutes. The results are given to two significant figures, because $k$ is determined from points read to two figures.
 
 <!-- vaihe -->
 
