@@ -1368,7 +1368,7 @@ ul.inv-prereq li{margin:0;padding:.5rem 0;border-bottom:1px solid var(--line-2)}
 .inv-help a{font-style:normal;font-weight:600}
 .inv-tuki{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;background:var(--accent-soft)}
 .inv-tuki>p{margin:.3rem 0}
-.inv-tuki svg[data-fig]{background:var(--bg);border-radius:8px}   /* a figure keeps the page's beige inside the green support box (work queue 117.10) */
+.inv-tuki svg[data-fig]{background:var(--bg)}   /* a figure keeps the page's beige inside the green support box (work queue 117.10) */
 ul.inv-safety li::marker{color:var(--copper)}
 details.inv-teacher{margin:2.4rem 0 1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 1rem}
 details.inv-teacher>summary{min-height:48px;display:flex;align-items:center;font:700 var(--fs-ui) var(--sans);color:var(--accent-deep);cursor:pointer}
