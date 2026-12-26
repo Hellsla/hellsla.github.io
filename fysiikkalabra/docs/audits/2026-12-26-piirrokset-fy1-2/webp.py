@@ -377,14 +377,19 @@ def hero_fy16():
                         + '<path d="M335,609 H458 M868,608 H872" stroke="#f4f6f9" stroke-width="3.5" stroke-dasharray="12 7"/>'))
     barbs = "".join(f"M{386 + (y - 491) * .17:.1f},{y} l{-15},{-9} M{386 + (y - 491) * .17:.1f},{y} l{15},{-12} "
                     for y in (516, 529, 542, 555, 568))
-    feather = ('<path d="M386,491 C366,509 367,536 374,553 C381,570 393,581 403,588 C413,575 418,556 415,537 '
-               'C411,515 400,500 386,491 Z" fill="#ffffff" stroke="#1e2732" stroke-width="3" stroke-linejoin="round"/>'
-               f'<path d="{barbs}" stroke="#aab4be" stroke-width="1.4" fill="none"/>'
-               '<path d="M386,493 Q397,540 403,588 L405,608" stroke="#1e2732" stroke-width="2.8" stroke-linecap="round" fill="none"/>')
+    # the lowest feather: its step from the one above (top to top) is the hammer's 131 px; every quill is 5 px
+    body = ('<path d="M386,491 C366,509 367,536 374,553 C381,570 393,581 403,588 C413,575 418,556 415,537 '
+            'C411,515 400,500 386,491 Z" fill="#ffffff" stroke="#1e2732" stroke-width="3" stroke-linejoin="round"/>'
+            f'<path d="{barbs}" stroke="#aab4be" stroke-width="1.4" fill="none"/>'
+            '<path d="M386,493 Q397,540 403,588" stroke="#1e2732" stroke-width="2.8" stroke-linecap="round" fill="none"/>')
+    feather = (f'<g transform="translate(0,510) scale(1,0.97) translate(0,-491)">{body}</g>'
+               '<path d="M403,604 L403.6,608" stroke="#1e2732" stroke-width="2.8" stroke-linecap="round" fill="none"/>')
     res = res.convert("RGBA")
     res.alpha_composite(svg_layer(im.size, feather))
     res = res.convert("RGB")
     rp = res.load()
+    for y in range(479, 486):                                    # the middle feather's quill, as short as the others
+        for x in range(394, 410): rp[x, y] = res.getpixel((350, y))
     for box in ((716, 289, 746, 298), (673, 236, 678, 242)):      # specks of sky beside the body
         for y in range(box[1], box[3]):
             for x in range(box[0], box[2]): rp[x, y] = src[862, y][:3]
