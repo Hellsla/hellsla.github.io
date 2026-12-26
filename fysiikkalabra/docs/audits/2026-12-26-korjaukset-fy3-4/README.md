@@ -37,3 +37,7 @@ Simulaatioiden kolme tekstiä (`lang/en.json`) on muutettu koordinaattorin pyynn
 ## fy3-4 exp-1 (B 1103)
 
 Tulostetun vastauksen yksikkö vastaa nyt kysymystä ja kentän yksikköä kPa: "Paine kasvaa 9,8 kPa jokaista metriä kohti" (fi, en, fi-easy). Ratkaisun välivaiheiden Δp/Δh on edelleen kPa/m.
+
+## fy3-3 L2-08: hyväksymisraja 7 %, ei 8 %
+
+Tarkistusraportti ehdotti 8 %. Tieteellinen katselmointi hylkäsi sen: 8 % hyväksyy 97,6 °C:n, jonka saa olettamalla paineen olevan verrannollinen celsiuslämpötilaan (tarkastus 2026-12-23, kohta B3). Raja on 7 % (noin 85–97 °C).

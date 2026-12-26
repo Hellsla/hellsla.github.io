@@ -185,9 +185,9 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 
 | kieli | NYT | UUSI |
 |---|---|---|
-| fi | 0.05 | 0.08 |
-| en | 0.05 | 0.08 |
-| fi-easy | 0.05 | 0.08 |
+| fi | 0.05 | 0.07 |
+| en | 0.05 | 0.07 |
+| fi-easy | 0.05 | 0.07 |
 
 ### exercises.json level3[fy3-3-L3-04].text
 
@@ -209,9 +209,9 @@ Koneellisesti `git diff origin/main` -muutoksista. Kuvien sisäiset muutokset ov
 
 | kieli | NYT | UUSI |
 |---|---|---|
-| fi | **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $5\,\%$ sisällä oleva arvo $87$–$95\,{}^\circ\text{C}$ hyväksytään. | **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Luentavirheen takia $8\,\%$ sisällä oleva arvo $84$–$98\,{}^\circ\text{C}$ hyväksytään. |
-| en | **Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about one kilopascal. Because of the reading error, a value within $5\,\%$, $87$ to $95\,{}^\circ\text{C}$, is accepted. | **Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about two kilopascals. Because of the reading error, a value within $8\,\%$, $84$ to $98\,{}^\circ\text{C}$, is accepted. |
-| fi-easy | **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $5\,\%$ sisällä oleva arvo $87$–$95\,{}^\circ\text{C}$ hyväksytään. | **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Luentavirheen takia $8\,\%$ sisällä oleva arvo $84$–$98\,{}^\circ\text{C}$ hyväksytään. |
+| fi | **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $5\,\%$ sisällä oleva arvo $87$–$95\,{}^\circ\text{C}$ hyväksytään. | **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Luentavirheen takia $7\,\%$ sisällä oleva arvo $85$–$97\,{}^\circ\text{C}$ hyväksytään. |
+| en | **Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about one kilopascal. Because of the reading error, a value within $5\,\%$, $87$ to $95\,{}^\circ\text{C}$, is accepted. | **Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about two kilopascals. Because of the reading error, a value within $7\,\%$, $85$ to $97\,{}^\circ\text{C}$, is accepted. |
+| fi-easy | **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $5\,\%$ sisällä oleva arvo $87$–$95\,{}^\circ\text{C}$ hyväksytään. | **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Luentavirheen takia $7\,\%$ sisällä oleva arvo $85$–$97\,{}^\circ\text{C}$ hyväksytään. |
 
 ### solutions.md fy3-3-L3-04
 

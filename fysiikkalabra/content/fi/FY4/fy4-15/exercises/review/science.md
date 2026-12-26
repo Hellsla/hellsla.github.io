@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 43ffc051eb73e302
+CONTENT-HASH: e673a621d3e41315
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Mode: delta. Judged: the reasonableness check of L1-02 and the order-of-magnitude step of L2-11. The rest was not reviewed again.
-- L1-02 recomputed: 235.4 kJ per 1000 kg. Flows of 100, 300 and 900 m³/s give 24, 71 and 212 MW, so "kymmeniä megawatteja tai jopa yli sata megawattia" is right and better than the old text.
-- L2-11 recomputed: 0.5 · 1.29 · 13.9³ = 1.73·10³ W, factor 1.7, order 10³ W. The limit √10 ≈ 3.2 (about 3) is right, and 1.7 is clearly below it.
-- The reference to the FY1 chapter was not checked against that chapter (not in the packet).
-- Hash the same at the start and the end.
+- Mode: delta. Judged: the tolerance of L1-09 (0.04 → 0.02) with its task, key and solution. The other tasks stand on the earlier PASS.
+- L1-09 recomputed: 0.5 · 0.45 · 1.29 · π · 41² · 9.0³ = 1117.4 kW; the key agrees.
+- The answer rounded to two figures, 1100 kW, is 1.6 % off the key, so it is still accepted at 2 %.
+- The lesson's density 1.25 kg/m³ gives 1082.8 kW, 3.1 % off. The old 4 % accepted it although the task asks for the table value at 0 °C; the new 2 % does not. The change is right.
+- The solution's check (1.08 MW at 1.25 kg/m³, about 3 % less) is right.
+- Captures not opened (no visible change). Hash the same at the start and the end.
