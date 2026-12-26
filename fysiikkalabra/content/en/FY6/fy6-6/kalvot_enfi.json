@@ -1,7 +1,8 @@
 {
  "slides": {
   "sahkoteho": {
-   "cols": "c64"
+   "cols": "c37",
+   "class": "tight"
   },
   "joule": {
    "cols": "c64"

@@ -10,7 +10,8 @@
    "cols": "c73"
   },
   "energia": {
-   "cols": "c55"
+   "cols": "c28",
+   "class": "tight"
   },
   "pikalataus": {
    "cols": "c64",

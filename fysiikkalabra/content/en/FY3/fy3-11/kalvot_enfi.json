@@ -9,11 +9,12 @@
    "cols": "c64"
   },
   "pumppu": {
-   "cols": "c64",
+   "cols": "c37",
    "fi": {
     "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**: $Q_1 = Q_2 + W$.": "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**.",
     "$Q_1 = {n:Qin:2}\\,\\text{kWh}$, josta ${n:Qout:2}\\,\\text{kWh}$ ulkoilmasta.": ""
-   }
+   },
+   "class": "tight"
   }
  }
 }

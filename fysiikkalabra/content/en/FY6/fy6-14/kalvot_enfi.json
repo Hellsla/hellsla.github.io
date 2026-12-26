@@ -8,6 +8,10 @@
    "fi": {
     "Pinta-ala $60\\,\\text{cm}^2$: $\\eta = \\dfrac{0{,}92\\,\\text{W}}{6{,}0\\,\\text{W}} ≈ {n:eta:2}\\,\\%$": ""
    }
+  },
+  "diodi": {
+   "cols": "c37",
+   "class": "tight"
   }
  }
 }
