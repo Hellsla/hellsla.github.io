@@ -14,6 +14,25 @@
    "same": {
     "left 2": "The same line; FI reveals it as step v, EN as its own step."
    }
+  },
+  "ennuste": {
+   "cols": "c73",
+   "en": {
+    "They are at the same point": "At the same point",
+    "**A** is ahead: the area under A is twice as large. At the crossing only the velocities are equal.": "A is ahead: the area under A is twice as large. At the crossing only the velocities are equal."
+   },
+   "fi": {
+    "Ne ovat samassa kohdassa": "Samassa kohdassa",
+    "**A** on edellä: A:n alle jäävä pinta-ala on kaksi kertaa suurempi. Leikkauspisteessä vain nopeudet ovat samat.": "A on edellä: A:n alle jäävä pinta-ala on kaksi kertaa suurempi. Leikkauspisteessä vain nopeudet ovat samat."
+   }
+  },
+  "edella": {
+   "en": {
+    "**B** is ahead: its position coordinate is smaller, and the ride goes towards smaller values.": "B is ahead: its position coordinate is smaller, and the ride goes towards smaller values."
+   },
+   "fi": {
+    "**B** on edellä: sen paikkakoordinaatti on pienempi, ja ajo etenee kohti pieniä arvoja.": "B on edellä: sen paikkakoordinaatti on pienempi, ja ajo etenee kohti pieniä arvoja."
+   }
   }
  }
 }

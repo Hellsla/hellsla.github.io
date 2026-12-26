@@ -42,7 +42,8 @@ LANGS = tuple(WORDS)
 NOW = {"lang": "fi"}                     # the language of the deck being written
 BI = "en-fi"                             # not a language: the two shown together, English first (work queue 116.1)
 # the chapters whose EN+FI deck has been looked through; the list links EN+FI for these only (116.3 adds the rest)
-BILINGUAL = ("fy3-1", "fy4-4", "fy5-1")
+BILINGUAL = ("fy3-1", "fy4-4", "fy5-1",
+             "fy9-aallot", "fy9-energia", "fy9-kaasut", "fy9-kokeellisuus", "fy9-lampo", "fy9-liike", "fy9-magnetismi-valo", "fy9-mittaaminen", "fy9-moderni", "fy9-sahkokentta", "fy9-sailymislait", "fy9-tasavirta", "fy9-voimat", "fy9-ympyraliike")
 # the template's words where both languages are shown; what only one reader needs (a script-less browser, an iframe's name) is English
 BI_PAIRED = ("pen", "answer")
 MODES = {"fi": ("FI", "Suomenkieliset kalvot"), "en": ("EN", "Englanninkieliset kalvot"), BI: ("EN+FI", "Kaksikieliset kalvot: englanti ja suomi")}

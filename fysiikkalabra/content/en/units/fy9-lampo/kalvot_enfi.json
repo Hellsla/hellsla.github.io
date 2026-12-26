@@ -5,6 +5,9 @@
   },
   "kooste": {
    "cols": "c64"
+  },
+  "virhe-sulaminen": {
+   "cols": "c64"
   }
  }
 }

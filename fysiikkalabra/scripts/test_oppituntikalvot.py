@@ -343,6 +343,9 @@ OVERLAP = r"""() => {
   for (const e of s.querySelectorAll('.kbox *')) { const b = e.getBoundingClientRect();
     if (!e.closest('svg, .katex, .vh') && b.height && (b.bottom > r.bottom + 1 || b.right > r.right + 1)) bad.push('outside ' + e.className);
     if (!e.closest('svg, .katex, .vh, .credit, figcaption') && [...e.childNodes].some(c => c.nodeType === 3 && c.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 15) tiny.push(e.textContent.slice(0, 20)); }
+  if (s.classList.contains('bi')) for (const li of s.querySelectorAll('.opts li')) { const c = li.getBoundingClientRect(), w = document.createTreeWalker(li, NodeFilter.SHOW_TEXT);
+    for (let n; (n = w.nextNode());) { if (!n.textContent.trim() || n.parentElement.closest('svg, .katex, .vh')) continue; const g = document.createRange(); g.selectNodeContents(n);
+      if ([...g.getClientRects()].some(b => b.width > 1 && (b.left < c.left - 2 || b.right > c.right + 2 || b.bottom > c.bottom + 2))) { bad.push('past its option card: ' + n.textContent.trim().slice(0, 30)); break; } } }
   return { bad: bad.slice(0, 4), tiny: tiny.slice(0, 4) };
 }"""
 

@@ -2,6 +2,9 @@
  "slides": {
   "lahteet": {
    "cols": "c64"
+  },
+  "ennuste": {
+   "cols": "c64"
   }
  }
 }
