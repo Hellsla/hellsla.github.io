@@ -297,6 +297,12 @@ def two_friends():
     def shadow(d, s):
         d.ellipse(s(fx - 70, fy - 9, fx + 110, fy + 7), fill=(60, 66, 74, 55))
     out = over(out, shadow)
+    joint = ('<linearGradient id="j" gradientUnits="userSpaceOnUse" x1="0" y1="788" x2="0" y2="864">'
+             '<stop offset="0" stop-color="#89919b"/><stop offset="0.45" stop-color="#848b95"/>'
+             '<stop offset="1" stop-color="#666e79"/></linearGradient>'                  # one unbroken pavement joint
+             '<path d="M532.6,788 L515.2,864" stroke="url(#j)" stroke-width="2.6" fill="none"/>')
+    out = out.convert("RGBA"); out.alpha_composite(svg_layer(im.size, joint)); out = out.convert("RGB")
+
     layer = svg_layer(im.size, pack + runner)
     res = out.convert("RGBA"); res.alpha_composite(layer)
     save(res.convert("RGB"), path)
@@ -348,20 +354,24 @@ def hero_fy16():
     torso = (f'<rect x="527" y="238" width="149" height="197" rx="12" fill="{suit}"/>'
              f'<rect x="634" y="240" width="41" height="194" fill="{shade}"/>'
              f'<rect x="527" y="238" width="149" height="197" rx="12" fill="none" {line}/>')
-    def arm(x0, x1):
-        return (f'<rect x="{x0}" y="249" width="{x1 - x0}" height="39" rx="19.5" fill="{suit}"/>'
-                f'<rect x="{x0 + 14}" y="275" width="{x1 - x0 - 28}" height="10" rx="5" fill="{shade}"/>'
-                f'<rect x="{x0}" y="249" width="{x1 - x0}" height="39" rx="19.5" fill="none" {line}/>')
-    def glove(x0, mirror):                                       # open, palm down: four fingers side by side and a thumb
-        thick = 'stroke="#1e2732" stroke-width="3.6" stroke-linejoin="round"'
-        fingers = "".join(f'<rect x="18" y="{y}" width="{w}" height="9.4" rx="4.7" fill="#c3d0dc" {thick}/>'
-                          for y, w in ((-18.8, 23), (-9.4, 28), (0, 27), (9.4, 21)))
-        thumb = f'<g transform="rotate(-48,10,-14)"><rect x="6" y="-20" width="25" height="12" rx="6" fill="#c3d0dc" {thick}/></g>'
-        palm = f'<rect x="2" y="-19" width="26" height="38" rx="11" fill="#c3d0dc" {thick}/>'
-        cuff = f'<rect x="-7" y="-23" width="13" height="46" rx="5" fill="#9aa8b6" {thick}/>'
-        return f'<g transform="translate({x0},268.5) scale({mirror},1)">{thumb}{fingers}{palm}{cuff}</g>'
+    def arm(inner, wrist):                                       # round at the shoulder, straight into the cuff
+        d = 1 if wrist > inner else -1
+        r, sweep = 19.5, 1 if d > 0 else 0
+        path = f"M{inner + d * r},249 H{wrist} V288 H{inner + d * r} A{r},{r} 0 0 {sweep} {inner + d * r},249 Z"
+        x0, x1 = sorted((inner + d * 14, wrist - d * 8))
+        return (f'<path d="{path}" fill="{suit}"/><rect x="{x0}" y="275" width="{x1 - x0}" height="10" rx="5" fill="{shade}"/>'
+                f'<path d="{path}" fill="none" {line}/>')
+    def glove(x0, mirror):                                       # palm down, fingers out and a little down, thumb in front
+        thick = 'stroke="#1e2732" stroke-width="3.4" stroke-linejoin="round"'
+        fingers = "".join(f'<rect x="15" y="{y}" width="{w}" height="8.6" rx="4.3" fill="#c3d0dc" {thick}/>'
+                          for y, w in ((-16, 20), (-7.4, 25), (1.2, 24)))
+        fingers = f'<g transform="rotate(13,15,-4)">{fingers}<rect x="15" y="9.8" width="18" height="8" rx="4" fill="#c3d0dc" {thick}/></g>'
+        palm = f'<path d="M1,-19 H12 Q23,-18 23,-6 V7 Q23,17 12,17 H1 Z" fill="#c3d0dc" {thick}/>'
+        thumb = f'<path d="M7,7 Q14,6 22,11 Q28,16 24,19.5 Q20,22 14,18 L6,15 Z" fill="#c3d0dc" {thick}/>'
+        cuff = f'<rect x="-7" y="-22" width="13" height="44" rx="4" fill="#9aa8b6" {thick}/>'
+        return f'<g transform="translate({x0},267.5) scale({mirror},1)">{fingers}{palm}{thumb}{cuff}</g>'
     res = out.convert("RGBA")
-    res.alpha_composite(svg_layer(im.size, pack + torso + arm(409, 563) + arm(640, 794)
+    res.alpha_composite(svg_layer(im.size, pack + torso + arm(563, 405) + arm(640, 798)
                         + '<rect x="508" y="253" width="21" height="31" rx="3" fill="#d2232a" stroke="#1e2732" stroke-width="3"/>'
                         + glove(800, 1) + glove(2 * axis + 1 - 800, -1)
                         + '<path d="M335,609 H458 M868,608 H872" stroke="#f4f6f9" stroke-width="3.5" stroke-dasharray="12 7"/>'))
