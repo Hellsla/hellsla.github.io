@@ -23,3 +23,12 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-19T08:33Z	fy6-9	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	196119	16	1774	167071	27258	34599	7	2190	9		0.1193	transcript	1653c6730ecb
 2026-12-19T08:33Z	fy6-9	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	132967	14	2278	107311	23364	30942	6	2191	8		0.1027	transcript	53da8e8fb228
 2026-12-19T08:33Z	fy6-9	FY6	orchestrator	orchestrate	claude-fable-5-2		session	1	104718528	488	211562	103871228	635250	704413	242	14380	280		49.2558	transcript	baeeaaf8d782
+2026-12-26T13:33Z	fy6-9	FY6	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/9	1	151748	2	1327	128398	22021	22111	10	86	39		0.0940	transcript	c082b71ada0a
+2026-12-26T13:33Z	fy6-9	FY6	science-reviewer	review	claude-opus-5-6	medium	batch/6	1	128718	3	1859	103443	23413	24657	9	116	31		0.1749	transcript	68916bc30a6b
+2026-12-26T13:33Z	fy6-9	FY6	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	153610	4	1799	137360	14447	14552	16	283	37		0.0816	transcript	cebe2e64ac5e
+2026-12-26T13:33Z	fy6-9	FY6	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/9	1	230570	3	1325	207513	21729	21825	14	104	42		0.1091	transcript	00a4e1daef9e
+2026-12-26T13:33Z	fy6-9	FY6	science-reviewer	review	claude-opus-5-6	medium	batch/9	1	96457	2	1505	77454	17496	17647	9	128	21		0.1331	transcript	4e15dcb01889
+2026-12-26T13:33Z	fy6-9	FY6	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	140848	4	1527	124887	14430	14532	15	241	28		0.0763	transcript	cbca56557594
+2026-12-26T13:33Z	fy6-9	FY6	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/9	1	149785	2	1176	127608	20999	21108	10	88	20		0.0898	transcript	6d5a0018668e
+2026-12-26T13:33Z	fy6-9	FY6	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	223781	6	1779	209529	12467	12574	23	205	36		0.0909	transcript	c0979a044a52
+2026-12-26T13:33Z	fy6-9	FY6	orchestrator	orchestrate	claude-sonnet-5-6		session/9	1	2166375	20	8269	2097604	60482	22892	87	8223	112		0.7442	transcript	3b5ec5df8f97

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 013c9e209f1e5fab
+CONTENT-HASH: c713f0d3eb00eecf
 
 ## Blocking
 (none)
@@ -8,4 +8,6 @@ CONTENT-HASH: 013c9e209f1e5fab
 (none)
 
 ## Checked
-- Delta: 'oppilas' now matches the task text 'Oppilas ratkaisee'.
+- Delta: the two-figure reason for 3,4 mJ now names the 12 V reading; clear.
+- Delta: part c) of the Teflon and glass task shows the unrounded square and 2,67, so the ratio 6,9 can be reproduced.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

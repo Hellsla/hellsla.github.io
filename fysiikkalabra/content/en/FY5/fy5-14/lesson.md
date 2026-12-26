@@ -289,9 +289,9 @@ Pitch is determined by frequency: the higher the frequency, the higher the sound
   <foreignObject x="168" y="241.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{hearing}$</div></foreignObject>
   <foreignObject x="331" y="241.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ultrasound}$</div></foreignObject>
   <line x1="119.5" y1="166" x2="119.5" y2="152" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="84.5" y="125.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20\,\text{Hz}$</div></foreignObject>
+  <foreignObject x="123.5" y="125.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$20\,\text{Hz}$</div></foreignObject>
   <line x1="311.5" y1="166" x2="311.5" y2="152" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="270" y="125.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20\,\text{kHz}$</div></foreignObject>
+  <foreignObject x="224.5" y="125.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$20\,\text{kHz}$</div></foreignObject>
   <line x1="36" y1="48" x2="36" y2="164" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <circle cx="36" cy="181" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
   <foreignObject x="30" y="19.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{earthquake}$</div></foreignObject>
@@ -410,7 +410,7 @@ where $f_\text{H}$ is the beat frequency (Hz) and $f_1$ and $f_2$ are the freque
   <line x1="124" y1="184" x2="124" y2="286" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <line x1="342" y1="184" x2="342" y2="286" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 4"/>
   <path d="M124,282 V290 H342 V282" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
-  <foreignObject x="216.5" y="301.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$T_\text{H}$</span></div></foreignObject>
+  <foreignObject x="216.5" y="305.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$T_\text{H}$</div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -428,7 +428,7 @@ When a sound source moves, each wavefront starts from the point where the source
 
 <svg data-fig="doppler" viewBox="0 0 600 424" role="img" aria-label="Schematic figure seen from above, two situations one below the other. At the top the source moves to the right at 0.4 times the speed of sound, shown by a blue velocity arrow. The wavefronts are circles that have started from earlier positions of the source, so they are close together in front of the source and far apart behind it. In the direction of listener A on the right the wavelength lambda A is short, and in the direction of listener B on the left the wavelength lambda B is long. At the bottom the source is at rest and the wavefronts are concentric circles at equal intervals. The listener moves to the left towards the source, shown by a blue velocity arrow; the wavelength lambda is the same in all directions." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-14-doppler.webp" x="0" y="0" width="600" height="432.5" preserveAspectRatio="none"/>
-  <foreignObject x="384" y="65.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}_\text{L}$</div></foreignObject>
+  <foreignObject x="384" y="65.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}_\text{L}$</span></div></foreignObject>
   <foreignObject x="556" y="169.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
   <foreignObject x="24" y="169.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{B}$</div></foreignObject>
   <foreignObject x="352.5" y="189.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\lambda_\text{A}$</div></foreignObject>

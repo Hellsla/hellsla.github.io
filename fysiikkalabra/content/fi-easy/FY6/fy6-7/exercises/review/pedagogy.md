@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 24339c53445ab0fe
+CONTENT-HASH: 26be36d2c9fa9148
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/solutions.md:125 (ennestään) -- hintaa selitetään hinnalla -- "Maksettava summa saadaan, kun energia kerrotaan yhden kilowattitunnin hinnalla."
+None.
 
 ## Checked
-- Delta: two-figure current, graph-reading justification, order-of-magnitude limit and shortened limiting-data sentence are clear.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+- Delta: "kuusi sadasosaa kilowattitunnista" agrees with 0,060 kWh and is clearer than the order-of-magnitude wording.
+- Diff and previous report only; no captures opened.

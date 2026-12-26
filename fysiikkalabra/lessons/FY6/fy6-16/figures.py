@@ -5,7 +5,7 @@ of an electric car (power from the grid against time) and a task variant with a 
 illustration is a Finnish red house on a winter evening with an electric car charging at its wall. Every label LaTeX.
 Numbers: lesson-answers.py (lesson) and answers.py (tasks)."""
 import math
-from figlib import Fig, fi, n, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, \
+from figlib import Fig, translate, fi, n, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, \
     GLASS, ICE, ALUMINIUM, METAL_EDGE, IRON, COPPER, SAND, SAND_LIGHT, SAND_DARK
 import herolib as H
 
@@ -140,6 +140,7 @@ def phases():
         f.tex(x0 - 12, yc, rf"\text{{{ph[0]}}}_{ph[1]}", "end", w=46)
         for name, I, col in parts:
             f.rect(X(acc), yc - h / 2, X(acc + I) - X(acc), h, col, INK, 2)
+            if name == "kiuas" and translate(r"\text{kiuas}") != r"\text{kiuas}": name = "heater"      # "sauna heater" fills the bar
             f.tex((X(acc) + X(acc + I)) / 2, yc, rf"\text{{{name}}}", "middle", w=round((X(acc + I) - X(acc)) - 6))
             acc += I
     f.line(X(25), 34, X(25), y_axis, INK, 2.5, "8 6")

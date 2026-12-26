@@ -128,7 +128,7 @@ def ominaiskayra():
         u1 = u_led(c, 30)
         ax.curve(lambda u, c=c: i_led(c, u), 0, u1, col, 3, steps=200)
     # a legend in the empty reverse half, above the axis
-    for k, (t, col) in enumerate(((r"\text{piidiodi}", INK), (r"\text{punainen LED}", RED_LED), (r"\text{sininen LED}", BLUE_LED))):
+    for k, (t, col) in enumerate(((r"\text{piidiodi}", INK), (r"\text{punainen}", RED_LED), (r"\text{sininen}", BLUE_LED))):
         y = 84 + 36 * k
         f.line(108, y, 136, y, col, 3)
         f.tex(144, y, t, "start", col, w=150)

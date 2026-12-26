@@ -369,7 +369,7 @@
       "text": "Varastotyöntekijä on työpäivästään $4{,}0\\,\\text{h}$ lastauslaiturilla, jossa melutaso on $88\\,\\text{dB}$. Loput $4{,}0\\,\\text{h}$ hän on pakkaamossa, jossa taso on $82\\,\\text{dB}$. Kuinka monta prosenttia hänen päivän annoksensa on ylempää toiminta-arvoa ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$) vastaavasta annoksesta?",
       "answer": 125,
       "unit": "%",
-      "tolerance": 0.02,
+      "tolerance": 0.05,
       "mistakes": [
         {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske ensin kummankin jakson annos erikseen. Yhdistä sitten annokset."}
       ]

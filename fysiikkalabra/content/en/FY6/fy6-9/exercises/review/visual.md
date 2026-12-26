@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e69e16119c53cd1d
+CONTENT-HASH: 5ea281146a9bac46
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] answer fy6-9-L2-09 — after the answer box the text starts with the fragment "Is the shortest charging time." — write "This is the shortest charging time."
+- none
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-9 L1-02, L2-09.
-- no horizontal overflow, no KaTeX error on these.
+- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 9-21 (fy6-9-L3-03), whole card.
+- New sentence "less than a tenth of it" follows the split chain clearly. No horizontal overflow, clipped formula or KaTeX error on these.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5
