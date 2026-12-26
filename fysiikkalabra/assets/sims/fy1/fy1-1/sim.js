@@ -96,6 +96,13 @@ new p5((p) => {
   // backdrop only: specks at fixed directions (angle, reach, phase, kind) that drift out from the middle as the view narrows; star tints
   const DEEP = Array.from({ length: 64 }, () => [rnd() * 6.283, 0.35 + 0.65 * rnd(), rnd(), rnd()]);
   const STARCOL = ['#ffffff', '#dbe7ff', '#fff1cf', '#ffffff'];
+  // the Large Magellanic Cloud, an irregular dwarf galaxy: an off-centre bar, uneven star clouds, no spiral arms (drawn last
+  // from the pseudo-random sequence, so that the other pictures stay as they are)
+  const LMC = [];
+  for (let i = 0; i < 260; i++) LMC.push([-0.1 + gauss() * 0.26, 0.08 + gauss() * 0.06, rnd() < 0.55 ? 2 : 0]);          // the bar
+  [[-0.5, -0.28, 0.13, 60], [0.42, -0.3, 0.17, 90], [0.55, 0.22, 0.1, 40], [-0.3, 0.44, 0.15, 55], [0.12, -0.5, 0.09, 30], [-0.7, 0.14, 0.08, 20]]
+    .forEach(([u, v, d, n]) => { for (let i = 0; i < n; i++) LMC.push([u + gauss() * d, v + gauss() * d * 0.7, rnd() < 0.6 ? 1 : 0]); });
+  for (let i = 0; i < 170; i++) { const a = rnd() * 6.283, d = Math.sqrt(rnd()) * (0.7 + 0.25 * Math.sin(3 * a + 1)); LMC.push([d * Math.cos(a), d * Math.sin(a), rnd() < 0.5 ? 1 : 0]); }
 
   let btn, bIn, bOut, sl, lSl, selDir, selSp, selGo, readout, cv;
   let L = 1, tgt = null, running = false, k = 1, labels = [], geo = {};
@@ -421,6 +428,23 @@ new p5((p) => {
     if (sun) { const an = 2.3, sx = cx + 0.6 * R * Math.cos(an), sy = cy + 0.6 * R * Math.sin(an) * q;
       disc(sx, sy, Math.max(2, S * 0.012), '#ffd43b', '#fff', 1.2); disc(sx, sy, Math.max(4, S * 0.03), null, 'rgba(255,255,255,0.8)', 1.2); }
   }
+  // the Large Magellanic Cloud: ragged outline (overlapping glows of different sizes), a bar, star clouds and one pink
+  // star-forming nebula (the Tarantula) at the bar's end
+  function irregularPic(cx, yb, S) {
+    const R = S / 2, q = 0.72, cy = yb - R * q - 2, c = ctx();
+    c.save(); c.translate(cx, cy); c.rotate(-0.22);
+    [[0, 0, 0.8, 0.26], [-0.42, -0.2, 0.46, 0.22], [0.38, -0.22, 0.52, 0.24], [-0.25, 0.3, 0.45, 0.2], [0.5, 0.2, 0.34, 0.18], [-0.68, 0.12, 0.28, 0.16]]
+      .forEach(([u, v, r, a]) => disc(u * R, v * R * q, r * R, rg(u * R, v * R * q, 0, u * R, v * R * q, r * R, [[0, 'rgba(150,180,255,' + a + ')'], [1, 'rgba(120,160,255,0)']])));
+    c.save(); c.translate(-0.1 * R, 0.08 * R * q); c.scale(1, 0.26);
+    disc(0, 0, R * 0.56, rg(0, 0, 0, 0, 0, R * 0.56, [[0, 'rgba(255,238,190,0.9)'], [0.6, 'rgba(255,215,150,0.45)'], [1, 'rgba(255,215,150,0)']]));
+    c.restore();
+    const s = clamp(S / 130, 1.2, 3.2);
+    LMC.forEach(([u, v, t]) => { c.fillStyle = t === 2 ? 'rgba(255,230,160,0.9)' : t === 1 ? 'rgba(190,210,255,0.95)' : 'rgba(255,255,255,0.85)';
+      if (s < 2) c.fillRect(u * R, v * R * q, s, s); else { c.beginPath(); c.arc(u * R, v * R * q, s * 0.5, 0, 6.283); c.fill(); } });
+    [[0.34, -0.02, 0.13], [0.46, -0.3, 0.06], [-0.44, -0.3, 0.05]].forEach(([u, v, r]) => { const x = u * R, y = v * R * q;
+      disc(x, y, r * R, rg(x, y, 0, x, y, r * R, [[0, 'rgba(255,240,245,0.95)'], [0.35, 'rgba(255,130,180,0.8)'], [1, 'rgba(255,100,160,0)']])); });
+    c.restore();
+  }
   // a patch of the cosmic web: filaments, bright cluster knots, a dark disc; `flow` adds streamlines converging on one point (a supercluster)
   function webPic(cx, yb, S, tint, flow) {
     const R = S / 2, cy = yb - R, c = ctx();
@@ -606,7 +630,7 @@ new p5((p) => {
       c.save(); c.setLineDash([5, 4]); line(x0 - w * 0.2, yb - S, x0 + w * 1.2, yb - S, 'rgba(255,255,255,0.9)', 1.5, 'butt'); c.restore();
       for (let i = 0; i < 6; i++) disc(x0 + w * (0.12 + 0.15 * i), yb - S * (0.94 - 0.04 * (i % 3)), Math.max(0.8, S * 0.006), '#fff');
     },
-    lmc(cx, yb, S) { galaxyPic(cx, yb, S, 0.33, 0.5, false); },
+    lmc(cx, yb, S) { irregularPic(cx, yb, S); },
     quark(cx, yb, S) {                                   // point-like: drawn as a small glowing ball
       const r = Math.max(S / 2, 0.5), cy = yb - r;
       disc(cx, cy, r * 1.6, rg(cx, cy, 0, cx, cy, r * 1.6, [[0, 'rgba(255,120,120,0.5)'], [1, 'rgba(255,120,120,0)']]));

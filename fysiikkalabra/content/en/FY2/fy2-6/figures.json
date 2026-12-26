@@ -34,7 +34,7 @@
  "Vaihtoehto: tuulivoimala. Kaksi tuulivoimalaa, joiden roottorit pyörivät.": "Option: wind power plant. Two wind turbines with turning rotors.",
  "Vaihtoehto: vesivoimala. Pato pidättää vasemmalla vesialtaan, ja padon juurella oikealla on voimalaitosrakennus; vesi virtaa padon läpi voimalaitokseen.": "Option: hydropower plant. A dam holds back a reservoir on the left, and at the foot of the dam on the right is a power-station building; water flows through the dam to the power station.",
  "vesivoimala": "hydropower plant",
- "Vaihtoehto: ydinvoimala. Vasemmalla jäähdytystorni, josta nousee vesihöyryä, ja oikealla reaktorirakennus kupolikattoineen.": "Option: nuclear power plant. On the left a cooling tower with water vapour rising from it, and on the right a reactor building with a domed roof.",
+ "Vaihtoehto: ydinvoimala meren rannalla. Pyöreä suojarakennus kupolikattoineen, sen vieressä turbiinirakennus ja kapea piippu.": "Option: a nuclear power plant on the sea shore. A round containment building with a domed roof, and beside it a turbine hall and a slim chimney.",
  "ydinvoimala": "nuclear power plant",
  "Vaihtoehto: polttovoimala. Voimalaitosrakennus ja kaksi korkeaa savupiippua, joista nousee tummaa savua; rakennuksen vieressä on polttoainekasa.": "Option: fuel-burning power plant. A power-station building and two tall chimneys with dark smoke rising from them; next to the building is a heap of fuel.",
  "polttovoimala": "fuel-burning power plant",
