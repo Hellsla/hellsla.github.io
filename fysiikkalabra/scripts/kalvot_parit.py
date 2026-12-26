@@ -2,7 +2,10 @@
 sources, never written. Slides pair by their id; the blocks of a column by their "id" when they have one, else by place,
 and only when the two have the same kind, step, figure and length. A paired text must carry the same formulas, so two
 blocks that changed places do not pass. kalvot_enfi.json (beside the English source, optional) holds what the two
-languages' decks do not need: shorter lines for the bilingual slide and a slide's own layout.
+languages' decks do not need: shorter lines for the bilingual slide and a slide's own layout. A null instead of a line
+drops the Finnish block or list item that holds it (a formula the other language writes inside its sentence). Where the
+two sources differ only in how they write the same thing (a unit as a word, a symbol named in one language only), the
+slide's "same": {"left 1": "why"} says that a person has read both and the pairing may pass there (116.3).
 
   python scripts/kalvot_parit.py                 how the 256 sources differ (every chapter with both languages)
   python scripts/kalvot_parit.py --report FILE   the same as a Markdown report
@@ -113,16 +116,22 @@ def adjustments(folder):
     return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {"slides": {}}
 
 
+DROP = object()
+
+
 def adjust(slide, table):
-    """The slide with the bilingual deck's own shorter lines: {"old source string": "new"}; every one must be there."""
+    """The slide with the bilingual deck's own shorter lines: {"old source string": "new"}; every one must be there. A null
+    "new" drops the block or list item that holds the string."""
     used = set()
 
     def walk(o):
         if isinstance(o, str):
-            if o in table: used.add(o); return table[o]
+            if o in table: used.add(o); return DROP if table[o] is None else table[o]
             return o
-        if isinstance(o, list): return [walk(x) for x in o]
-        if isinstance(o, dict): return {k: (v if k in ("id", "type", "fig", "poster") else walk(v)) for k, v in o.items()}
+        if isinstance(o, list): return [y for y in map(walk, o) if y is not DROP]
+        if isinstance(o, dict):
+            out = {k: (v if k in ("id", "type", "fig", "poster") else walk(v)) for k, v in o.items()}
+            return DROP if any(v is DROP for v in out.values()) else out
         return o
     out = walk(slide)
     if set(table) - used: raise ValueError(f"{ADJUST}: {slide.get('id')}: no such text on the slide: {sorted(set(table) - used)}")
@@ -139,9 +148,15 @@ def merge(en, fi, adjust_of, name_of, notes=True):
     out = {"id": en["id"], "title": pair(en["title"], fi["title"]), "slides": []}
     for a, b in zip(en["slides"], fi["slides"]):
         own = adjust_of["slides"].get(a["id"], {})
-        bad = differences(a, b)           # the sources as they are: an adjustment may shorten a line, never make two pair
+        drops = {k: None for k, v in own.get("fi", {}).items() if v is None}
+        found = differences(a, adjust(b, drops) if drops else b)     # the sources as they are: a new line never makes two pair
+        same = own.get("same", {})       # places a person has read in both languages and accepted, with the reason
+        if set(same) - {w for w, _ in found}: raise ValueError(f"{en['id']} {a['id']}: {ADJUST} \"same\": the sources no longer differ at {sorted(set(same) - {w for w, _ in found})}")
+        bad = [(w, x) for w, x in found if w not in same]
         if bad: raise ValueError(f"{en['id']} {a['id']}: the languages do not pair: " + "; ".join(f"{w}: {x}" for w, x in bad))
         a, b = adjust(a, own.get("en", {})), adjust(b, own.get("fi", {}))
+        for side in ("left", "right"):     # an accepted difference never leaves a block without its pair
+            if len(a.get(side, [])) != len(b.get(side, [])): raise ValueError(f"{en['id']} {a['id']}: {side}: not as many blocks in the two languages")
         s = {k: v for k, v in a.items() if k not in ("left", "right", "notes")}
         for k in ("title", "eyebrow"):
             if k in a: s[k] = pair(a[k], b.get(k))

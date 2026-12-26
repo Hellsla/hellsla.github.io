@@ -1,0 +1,13 @@
+{
+ "slides": {
+  "rajanopeus": {
+   "same": {
+    "left 2": "EN writes ΣF = mg − Fv inside the sentence; FI has it on its own line."
+   },
+   "fi": {
+    "\\Sigma F = mg - F_\\text{v}": null,
+    "Kiihtyvyys pienenee, koska kokonaisvoima pienenee:": "Kiihtyvyys pienenee, koska kokonaisvoima pienenee."
+   }
+  }
+ }
+}

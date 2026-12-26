@@ -493,7 +493,7 @@ def bilingual(path):
     for own in adjust["slides"].values():
         for lang, deck, decimal in (("en", en, "."), ("fi", fi, "{,}")):
             nums = computed(folder if lang == "en" else fi_path.parent, deck.get("calc"))
-            if lang in own: own[lang] = {fill_numbers(k, nums, decimal): fill_numbers(v, nums, decimal) for k, v in own[lang].items()}
+            if lang in own: own[lang] = {fill_numbers(k, nums, decimal): fill_numbers(v, nums, decimal) if v is not None else None for k, v in own[lang].items()}
         if "gloss" in own:
             nums = computed(fi_path.parent, fi.get("calc"))
             own["gloss"] = {fill_numbers(k, nums, "{,}"): v for k, v in own["gloss"].items()}
