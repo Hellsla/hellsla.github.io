@@ -27,11 +27,17 @@ ja kalvoluetteloon tulee `EN+FI`-linkit. Tämä tarkistettiin vertaamalla sivuja
 
 - Koko luettelo luku kerrallaan: [kattavuus.md](kattavuus.md).
 
-## Kaksi liian täyttä diaa
+## Kahdeksi jaetut diat
 
-fy8-11 `ratk` ja fy8-16 `taustasateily` eivät aluksi mahtuneet. Kummassakin yksi tekstilohko on EN+FI-esityksessä siirretty
-kuvan alle (`"side"` tiedostossa `kalvot_enfi.json`). Tekstiä ei lyhennetty, dioja ei lisätty, ja FI- ja EN-esitykset ovat
-ennallaan. Toimeksianto sallisi myös dian jakamisen kahtia, mutta sitä ei tarvittu.
+23 diaa ei mahtunut molemmilla kielillä. Niitä ei lyhennetty, vaan ne on jaettu **vain EN+FI-esityksessä** kahdeksi
+(otsikossa "(1/2)" ja "(2/2)", kuva ja kuvavaihtoehdot kummallakin, paljastukset samassa järjestyksessä; toimeksiannon
+kohta 8). FI- ja EN-esitykset ovat ennallaan. Kielen vaihto vie jaetulta dialta samalle dialle ja takaisin samaan puoliskoon.
+Ennustedioissa kysymys ja vaihtoehdot ovat ensimmäisellä ja selitys (vaihtoehdot korostettuina) toisella.
+
+fy1-1 `ratk1`, fy1-4 `sovitus`, fy3-7 `kaava`, fy3-10 `punnitus`, fy3-11 `pumppu`, fy3-14 `ratk`, fy3-15 `parannus`,
+fy5-7 `ennuste-T`, fy5-10 `ennuste-kireys`, fy5-16 `kaiutin`, fy6-4 `kokonais`, fy6-7 `pieni`, fy6-9 `pikalataus`,
+fy6-11 `jannite` ja `ratk`, fy6-13 `ennuste-u`, fy6-15 `ratk`, fy8-7 `fotonit`, fy8-11 `ratk`, fy8-13 `suojautuminen`,
+fy8-14 `isotooppi`, fy8-15 `perushiukkaset`, fy8-16 `taustasateily`.
 
 ## Rakenteeltaan eroavat kohdat
 
@@ -41,24 +47,15 @@ niin, ettei ero enää ole, koonti keskeytyy, jotta merkintä poistetaan.
 
 ## Poikkeukset (lyhennykset ja poistot)
 
-Jokainen muutos kursseittain, NYT ja UUSI: [poikkeukset.md](poikkeukset.md). Yksikään ei muuta julkaistua FI- tai EN-esitystä. Useimmat poistavat suomen riviltä luvun, joka näkyy jo
-englannin rivillä tai kaavassa. Dioja, kysymyksiä tai kuvia ei ole lisätty.
-
-Katso nämä ensin (sisältöä jää pois enemmän kuin toistoa):
-
-- fy5-7 `ennuste-T` ja fy5-10 `ennuste-kireys`: harmaata katkoviivaa selittävä virke on poistettu molemmista kielistä.
-  Viiva näkyy kuvassa yhä.
-- fy6-11 `ratk` ja fy6-13 `ennuste-u`: johdanto, otsikko ja vastaus on lyhennetty molemmissa kielissä.
-- fy7-6 `energia`: ensimmäinen virke on lyhennetty molemmissa kielissä.
-- fy1-1 `ratk1`: neljä lyhennystä, teksti on nyt niukka.
-- fy8-14 `isotooppi`: ilman sanoja "ilmaisimeen" virke sanoo säteilyn pääsevän ulos, muttei sitä, että se osuu ilmaisimeen.
-- fy9-magnetismi-valo `ennuste`: vaihtoehto A on nyt "Lepää käämissä" (ilman subjektia "Magneetti").
-- fy3-10 `punnitus`: suomen kaasuluettelo on poistettu, joten "typpi" ja "hiilidioksidi" eivät näy suomeksi.
-- fy4-7, fy4-10, fy4-14, fy5-6, fy5-13: joitakin lukuarvoja näkyy vain englanniksi.
+Sääntö: toistuvan luvun, kaavan tai sanan saa jättää pois, tietoa, perustelua tai ehtoa ei. Jokainen jäljellä oleva muutos
+kursseittain, NYT ja UUSI: [poikkeukset.md](poikkeukset.md). Yksikään ei muuta julkaistua FI- tai EN-esitystä. Ne ovat
+suomen riviltä pois jääneitä lukuja ja kaavoja, jotka näkyvät englannin rivillä, lihavoinnin muutoksia ja pieniä
+sanamuutoksia. Katsottavaksi: fy7-6 `energia` (ensimmäinen virke muotoiltu lyhyemmin, sisältö sama), fy9-magnetismi-valo
+`ennuste` (vaihtoehdosta A puuttuu toistuva subjekti "Magneetti"), fy5-5 `miksi` (suomen 1,96 N → 2,0 N kuten englannissa).
 
 ## Tarkistettava käsin
 
-- fy8-13 `suojautuminen`: akselin nimi "d (mm)" osuu melkein asteikkolukuun 18. `radon`: oranssit nuolet ylittävät sanan
+- fy8-13 `radon`: oranssit nuolet ylittävät sanan
   "underpressure".
 - fy8-14 `vaimeneminen`: käyrien nimet ovat käyrien päällä. fy8-12 `maaritelma`: "visible light" ja "X-ray" ovat lähes kiinni.
 - fy6-15 `vvs` ja `eriste`: hyvin tiiviit diat. fy6-15 `keho`: "kosketusjännite (V)" rivittyy sulkeiden sisällä.
@@ -85,10 +82,12 @@ tehty. Luettelo on pitkä (yli 600), koska jokaisen lihavoidun käsitteen pitä�
 
 ## Jaetut muutokset
 
+- `kalvot_parit.py`: `"split"` jakaa dian kahdeksi (arvona sen englanninkielisen lohkon teksti, josta toinen puolisko alkaa);
+  `kalvot.js` säilyttää paikan kielen vaihdossa (vaikuttaa vain jaettuihin dioihin).
 - `kalvot_parit.py`: `"same"` hyväksyy kohdan, jossa lähteet eroavat, ja suomen rivin voi poistaa arvolla `null`.
 - `oppitunti.css`: leveydet `c73` ja `c28` sekä tiiviimpi asettelu `tight` (vain `.bi`).
 - `nimiot.js`: suurennetut kuvan nimet eivät enää leikkaudu EN+FI-esityksen kuvissa.
-- `test_oppituntikalvot.py`: tarkistaa `same`- ja `null`-poikkeukset sekä vaihtoehtokortin yli menevän tekstin.
+- `test_oppituntikalvot.py`: tarkistaa `split`-, `same`- ja `null`-poikkeukset sekä vaihtoehtokortin yli menevän tekstin.
 - CI: kalvotesti on jaettu kuuteen osaan (oli kolme), koska esityksiä on enemmän.
 
 ## Ylläpito
@@ -99,24 +98,23 @@ Pilotin ohjeen lisäksi:
 - Automaattinen tarkistus ei huomaa kaikkea: kuvan nimet voivat osua päällekkäin, kun kuvasarake on kapea. Katso jokainen
   muutettu dia kuvana.
 
-## Kuvat
+## Arkit opettajalle
 
-`kaikki-<luku>-<n>.webp`: luvun kaikki EN+FI-diat 1280×720-koossa kaikki paljastettuna, 27 lukua (kolme kurssia kohti). Pienet WebP-kontaktiarkit.
+[arkit/README.md](arkit/README.md): yksi PNG kurssia kohti (FY1–FY9), neljä diaa 1280×720-koossa: kysymys, kuva, ratkaisu ja
+kurssin tiivein dia.
+
+`kaikki-<luku>-<n>.webp`: luvun kaikki EN+FI-diat kaikki paljastettuna, 27 lukua (kolme kurssia kohti).
 
 ## Tarkistukset
 
-- `python scripts/test_oppituntikalvot.py`, koko ajo: 86 545 hyväksytty, 0 hylätty (`main` mukaan lukien #2171). Se mittaa jokaisen EN+FI-dian koossa
+- `python scripts/test_oppituntikalvot.py`, koko ajo: 86 909 hyväksytty, 0 hylätty (`main` mukaan lukien #2171). FI- ja EN-esitysten 478 sivua
+  ovat tavulleen samat kuin ennen jakamista (`main`-haaraan verrattuna niissä on vain kielen vaihto). Se mittaa jokaisen EN+FI-dian koossa
   1920×1080, 1366×768 ja 1280×720 sekä lukutilan ja kielen vaihdon myös 390 px:n leveydellä.
 - Jokainen dia on katsottu kuvana 1280×720-koossa (kurssikohtaiset tarkistajat ja otokset). Kuvien nimiä on lisäksi
   verrattu koneellisesti EN-esitykseen.
 - Testiin tehtiin kaksi muutosta, kumpikaan ei löysennä sitä: sana, joka on molemmissa lähteissä sama ("Tsunami"), ei
   tarvitse toista riviä, ja lukutilan vaihtotesti käyttää diaa, joka on niin korkea, että se pysyy nykyisenä.
 - Täysi CI ei ole vielä ajanut: luonnoksessa vain kevyet tarkistukset.
-
-## Näytteet opettajalle
-
-[naytteet/README.md](naytteet/README.md): 1920×1080-PNG:t, jokaisesta kurssista kysymys-, kuva- ja ratkaisudia sekä kolme
-tiiveintä diaa (fy7-3 `kaamikaava`, fy8-11 `ratk`, fy8-16 `taustasateily`).
 
 ## Mitä ei tarkistettu
 
