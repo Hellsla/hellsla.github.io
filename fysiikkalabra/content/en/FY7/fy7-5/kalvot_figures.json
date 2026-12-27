@@ -35,7 +35,6 @@
  "kierrosta": "turns",
  "Magneetti ja käämi vaiheittain: magneetti on käämin ulkopuolella ja mittari näyttää nollaa; magneetti liikkuu käämiin ja neula kääntyy oikealle; magneetti on paikallaan käämin sisällä ja neula on nollassa; magneetti liikkuu ulos ja neula kääntyy vasemmalle; nopeampi liike sisään kääntää neulaa enemmän.": "A magnet and a coil step by step: the magnet is outside the coil and the meter shows zero; the magnet moves into the coil and the needle deflects to the right; the magnet is at rest inside the coil and the needle is at zero; the magnet moves out and the needle deflects to the left; a faster push in deflects the needle further.",
  "mWb/s": "mWb/s",
- "nopeammin": "faster",
  "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Magneettivuon tiheys kasvaa, ja käämin päihin kytketty jännitemittari mittaa jännitteen suuruuden.": "A coil of N turns in a magnetic field parallel to its axis. The flux density grows, and a voltmeter across the ends of the coil measures the size of the voltage.",
  "ka": "ka",
  "Miinus kertoo suunnan.": "The minus gives the direction.",
@@ -45,5 +44,10 @@
  "Mittarin neula on kääntynyt vasemmalle kuten kenttään tullessa.": "The meter needle has deflected to the left, as on entering the field.",
  "Mittarin neula on kääntynyt oikealle.": "The meter needle has deflected to the right.",
  "Mittarin neula on kääntynyt kokonaan vasemmalle.": "The meter needle has deflected fully to the left.",
- "Kaksi kuvaajaa samalla aika-akselilla, nollasta neljään sekuntiin, väleinä A–E. Ylempi: kymmenen kierroksen käämin yhden kierroksen magneettivuo on nolla välillä A, kasvaa välillä B arvoon 2,0 mWb, pysyy vakiona välillä C, pienenee nollaan välillä D kaksi kertaa nopeammin kuin se kasvoi ja on nolla välillä E. Alempi: induktiojännite on nolla väleillä A, C ja E, miinus 20 mV välillä B ja plus 40 mV välillä D. Positiivinen suunta: vuo paperiin päin, jännite myötäpäivään.": "Two graphs on the same time axis, from zero to four seconds, in intervals A to E. Upper: the magnetic flux through one turn of a coil of ten turns is zero in A, rises to 2.0 mWb in B, stays constant in C, falls to zero in D and is zero in E. Lower: the induced voltage is zero in A, C and E, minus 20 mV in B and plus 40 mV in D. Positive direction: flux into the page, voltage clockwise."
+ "Kaksi kuvaajaa samalla aika-akselilla, nollasta neljään sekuntiin, väleinä A–E. Ylempi: kymmenen kierroksen käämin yhden kierroksen magneettivuo on nolla välillä A, kasvaa välillä B arvoon 2,0 mWb, pysyy vakiona välillä C, pienenee nollaan välillä D kaksi kertaa nopeammin kuin se kasvoi ja on nolla välillä E. Alempi: induktiojännite on nolla väleillä A, C ja E, miinus 20 mV välillä B ja plus 40 mV välillä D. Positiivinen suunta: vuo paperiin päin, jännite myötäpäivään.": "Two graphs on the same time axis, from zero to four seconds, in intervals A to E. Upper: the magnetic flux through one turn of a coil of ten turns is zero in A, rises to 2.0 mWb in B, stays constant in C, falls to zero in D and is zero in E. Lower: the induced voltage is zero in A, C and E, minus 20 mV in B and plus 40 mV in D. Positive direction: flux into the page, voltage clockwise.",
+ "paikallaan: 0": "at rest: 0",
+ "sisään: oikealle": "in: right",
+ "paikallaan käämissä: 0": "at rest in the coil: 0",
+ "ulos: vasemmalle": "out: left",
+ "nopeammin: enemmän": "faster: more"
 }

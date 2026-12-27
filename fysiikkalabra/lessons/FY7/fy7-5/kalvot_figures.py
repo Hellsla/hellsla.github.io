@@ -150,9 +150,9 @@ def faraday():
     return f.svg()
 
 
-def _induce():
-    """The magnet and the coil, one click a state."""
-    f = Fig("k75-induce", 500, "Magneetti ja käämi vaiheittain: magneetti on käämin ulkopuolella ja mittari näyttää nollaa; magneetti liikkuu käämiin ja neula kääntyy oikealle; magneetti on paikallaan käämin sisällä ja neula on nollassa; magneetti liikkuu ulos ja neula kääntyy vasemmalle; nopeampi liike sisään kääntää neulaa enemmän.", width=780, size=44)
+def _induce(wide=True):
+    """The magnet and the coil, one click a state; each state adds its observation row."""
+    f = Fig("k75-induce" if wide else "k75-induce-n", 470 if wide else 840, "Magneetti ja käämi vaiheittain: magneetti on käämin ulkopuolella ja mittari näyttää nollaa; magneetti liikkuu käämiin ja neula kääntyy oikealle; magneetti on paikallaan käämin sisällä ja neula on nollassa; magneetti liikkuu ulos ja neula kääntyy vasemmalle; nopeampi liike sisään kääntää neulaa enemmän.", width=1300 if wide else 780, size=44)
     cy, ry, mw, mh = 340, 112, 270, 96
     x0, x1, mx, my, r = 450, 750, 600, 108, 105
     turns = lambda: coil(f, x0, x1, cy, ry, 8, 10)
@@ -160,7 +160,7 @@ def _induce():
     f.path(f"M{x1},{cy - ry} C{x1},{my + 40} {x1 - 10},{my} {mx + r},{my}", stroke=INK, w=4)
     turns()
 
-    def state(x, angle, vx, inside, say, wx):
+    def state(x, angle, vx, inside):
         meter(f, mx, my, r, angle)
         magnet(f, x, cy - mh / 2, mw, mh, 58, not inside)
         if inside:        # the turns cross the magnet: they are drawn again in front of it
@@ -172,23 +172,29 @@ def _induce():
             xa, xb = (x + 20, x + 20 + vx) if vx > 0 else (x + 20 - vx, x + 20)
             f.arrow(xa, cy - 92, xb, cy - 92, VEL, 12, 38)
             f.tex((xa + xb) / 2, cy - 145, r"\overline{v}", "middle", VEL, 60)
-        f.tex(wx, 466, r"\text{%s}" % say, "middle", INK, 48, 440)    # beside the magnet, always at the same height
 
-    # (magnet's x, needle angle, velocity arrow, inside the coil, the word, the word's centre)
-    states = [(20, 0, 0, False, "paikallaan", 155), (150, 30, 130, False, "sisään", 285), (465, 0, 0, True, "paikallaan", 300),
-              (130, -30, -130, False, "ulos", 265), (150, 52, 250, False, "nopeammin", 285)]
+    # (magnet's x, needle angle, velocity arrow, inside the coil)
+    states = [(20, 0, 0, False), (150, 30, 130, False), (465, 0, 0, True), (130, -30, -130, False), (150, 52, 250, False)]
+    rows = ["paikallaan: 0", "sisään: oikealle", "paikallaan käämissä: 0", "ulos: vasemmalle", "nopeammin: enemmän"]
+
+    def row(k):
+        x, y = (810, 86 + 84 * k) if wide else (110, 530 + 68 * k)
+        f.tex(x, y, r"\text{%s}" % rows[k], "start", INK, 52, 490 if wide else 660)
     keys = ["g1", "g2", "g3", "g4"]
+    row(0)
     f.add('<g data-until="g1">'); state(*states[0]); f.add("</g>")
     for i, key in enumerate(keys):
         if i < len(keys) - 1:
             step_only(f, key, keys[i + 1], lambda s=states[i + 1]: state(*s))
         else:
             step(f, key, lambda s=states[i + 1]: state(*s))
+        step(f, key, lambda k=i + 1: row(k))
 
     return f.svg()
 
 
 def induce(): return _induce()
+def induce_narrow(): return _induce(False)
 
 
 def _ways(narrow):
@@ -538,6 +544,6 @@ def dynamo():
     return f.svg()
 
 
-FIGURES = {"title": title, "wholly": wholly, "opt-same": opt_same, "opt-zero": opt_zero, "opt-rev": opt_rev, "opt-max": opt_max,
+FIGURES = {"induce-narrow": induce_narrow, "title": title, "wholly": wholly, "opt-same": opt_same, "opt-zero": opt_zero, "opt-rev": opt_rev, "opt-max": opt_max,
            "faraday": faraday, "ways": ways, "ways-narrow": ways_narrow, "flux": flux, "flux-wide": flux_wide, "turn": turn, "law": law, "graph": graph, "graph-narrow": graph_narrow, "induce": induce, "ex1": ex1, 
            "rod": rod, "ex2": ex2, "ex2s": ex2s, "dynamo": dynamo}
