@@ -296,6 +296,9 @@
    the same data-f on two figures moves them together */
 .slide:has(.f.on[data-f="g1"]) [data-until="g1"],.slide:has(.f.on[data-f="g2"]) [data-until="g2"],.slide:has(.f.on[data-f="g3"]) [data-until="g3"],
 .slide:has(.f.on[data-f="g4"]) [data-until="g4"],.slide:has(.f.on[data-f="g5"]) [data-until="g5"],.slide:has(.f.on[data-f="g6"]) [data-until="g6"]{visibility:hidden}
+/* printed, or without a script, every step shows at once: what gives way to a later step stays away */
+@media print{.slide [data-until]{visibility:hidden}}
+html:not(.js) .slide [data-until]{visibility:hidden}
 /* hero: a short question, one picture as large as the sheet lets it be */
 .slide.lay-hero .kbox>.stack.one{justify-content:flex-start;align-items:stretch;gap:.35em}
 .slide.lay-hero .stack.one>p,.slide.lay-compare .stack.one>p,.slide.lay-pick .stack.one>p{text-align:center}
@@ -305,7 +308,10 @@
 .slide.lay-compare .stack.one>p{font-size:1.15em}
 /* side: little text beside a picture, large enough to read from the back */
 @media (min-width:760px){.js .slide.lay-side .cols>.stack:not(.side){font-size:1.3em;gap:.7em}
- .js .slide.bi.lay-side .cols>.stack:not(.side){font-size:1.1em;gap:.45em}}
+ .js .slide.bi.lay-side .cols>.stack:not(.side){font-size:1.1em;gap:.45em}
+ .js .slide.lay-side .kbox>.stack.one{font-size:1.3em;gap:.3em;justify-content:flex-start}
+ .js .slide.bi.lay-side .kbox>.stack.one{font-size:1.05em}
+ .js .slide.lay-side .kbox>.stack.one>.step{padding-bottom:.4em;flex:none}}
 /* compare: each figure above its caption, the pairs side by side */
 .slide.lay-compare .kbox>.stack.one{display:grid;grid-template-rows:minmax(0,1fr) auto;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:.3em 1.2em;justify-content:stretch}
 .slide.lay-compare .stack.one>.fig+*{align-self:start}

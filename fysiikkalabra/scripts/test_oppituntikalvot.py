@@ -75,7 +75,10 @@ def static(p):
     folder, deck = ok.load(p, "fi")
     files = ok.render(p)
     page = files[f"{folder.name}.html"]
-    check(f"{folder.name}: 12-17 slides", 12 <= len(deck["slides"]) <= 17, len(deck["slides"]))
+    # a renewed deck (work queue 118, it uses "layout") may grow where the teacher's commission of 2026-12-27 splits a heavy slide
+    # ("Kalvojen kokonaismäärää saa kasvattaa perustellusti"); the others keep the 12-17 of 2026-12-23
+    most = 22 if any("layout" in x for x in deck["slides"]) else 17
+    check(f"{folder.name}: 12-{most} slides", 12 <= len(deck["slides"]) <= most, len(deck["slides"]))
     for name, text in files.items():
         check(f"{name}: noindex", '<meta name="robots" content="noindex">' in text)
         check(f"{name}: nothing from outside", not re.search(r'(?:src|href)="(?:https?:)?//', text))

@@ -6,7 +6,8 @@
 
 Every slide is measured at 1280 × 720 with all its steps shown. ERRORS (exit 1): content outside the slide or clipped,
 blocks or figure labels on top of each other, a missing picture or file, a console error, sideways scrolling on a 390 px
-phone in reading mode, a figure or photograph without a text alternative. WARNINGS (never fail): many visible words for the
+phone in reading mode, a figure or photograph without a text alternative, under 12 px of spare height at 1920 × 1080
+or something wider than its column. WARNINGS (never fail): many visible words for the
 kind of slide, a long paragraph, a small figure, a large empty area, a slide without a picture, a run of theory slides.
 Visible words: the teaching text a class sees; formulas (KaTeX), figure labels, the box's name, the teacher's note and the
 reading-mode text (class "read") are not counted. The limits are the commission's guide values, not rules."""
@@ -80,6 +81,35 @@ PHONE = r"""() => { const bad = [];
   return bad; }"""
 
 
+# room to spare (teacher's CI cut three slides that fitted locally: a drawing differs by a few pixels between machines): at
+# 1920 × 1080 every sheet still fits with SPARE px less height; and nothing in a column reaches past the column
+SPARE = 12
+TIGHTEN = r"""n => { const k = document.querySelector('.slide.cur .kbox'); if (!k) return false;
+  k.style.paddingBottom = n ? (parseFloat(getComputedStyle(k).paddingBottom) + n) + 'px' : ''; return true; }"""
+ROOM = r"""() => { const s = document.querySelector('.slide.cur'), out = [];
+  for (const e of s.querySelectorAll('.stack, .kbox, .cols')) if (e.scrollHeight > e.clientHeight + 2) out.push('no room in ' + e.className);
+  for (const col of s.querySelectorAll('.cols>.stack')) { const c = col.getBoundingClientRect();
+    for (const e of col.querySelectorAll('.katex-html>.base, p, .ans, .sym')) { const r = e.getBoundingClientRect();
+      if (r.width && (r.right > c.right + 1 || r.left < c.left - 1)) out.push('wider than its column: ' + (e.className || e.tagName)); } }
+  return [...new Set(out)].slice(0, 4); }"""
+
+
+def spare(b, url, name, problems):
+    errors = []
+    pg = open_page(b, url, (1920, 1080), problems)
+    pg.add_style_tag(content=".bar{display:none!important}.wrap{padding:0!important;gap:0!important}")
+    for k in range(pg.evaluate("kalvot.count")):
+        pg.evaluate(f"kalvot.show({k}, true)")
+        if not pg.evaluate(TIGHTEN, SPARE): continue
+        pg.evaluate("window.dispatchEvent(new Event('resize'))"); pg.wait_for_timeout(150)
+        sid = pg.evaluate("document.querySelector('.slide.cur').id")
+        bad = pg.evaluate(ROOM)
+        if bad: errors.append(f"{name} {k + 1} {sid}: under {SPARE} px to spare at 1920 × 1080: {bad}")
+        pg.evaluate(TIGHTEN, 0)
+    pg.close()
+    return errors
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 
@@ -131,6 +161,7 @@ def deck(b, base, name):
         if len(run) == 3: warnings.append(f"{where}: three theory slides in a row without the class doing anything: {', '.join(run)}")
         rows.append({"id": sid, "kind": kind, "words": w["words"], "picture": p["n"], "share": round(p["share"], 2), "heavy": bool(limit and w["words"] > limit), "predict": kind in ("ennusta", "pohdi")})
     pg.close()
+    errors += spare(b, f"{base}/kalvot/{name}.html", name, problems)
     ph = open_page(b, f"{base}/kalvot/{name}.html?tila=lue", (390, 844), problems)
     ph.wait_for_timeout(1500)
     wide = ph.evaluate("document.scrollingElement.scrollWidth - innerWidth")

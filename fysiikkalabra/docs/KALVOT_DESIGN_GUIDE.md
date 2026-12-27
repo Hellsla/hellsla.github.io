@@ -45,6 +45,8 @@ Esimerkit ovat pilotista FY1.3 (`content/fi/FY1/fy1-3/kalvot.json`).
   Kaksi tahdissa etenevää kuvaajaa: kaksi `fig`-lohkoa `right`-listassa päällekkäin; sama `data-f` (`g1`, `g2`) kummankin
   SVG:ssä paljastaa osat yhtä aikaa, `data-until="g1"` väistyy, ja taaksepäin selatessa kaikki palautuu (testi
   `graph_pair`, `test_oppituntikalvot.py`).
+Tulosteessa ja ilman skriptiä `data-until`-osat ovat piilossa. Laita `data-until` omaan ryhmäänsä `.f`-ryhmän sisään, ei
+samaan elementtiin.
 
 ## Vaiheittainen paljastaminen
 - Lohko on oma vaiheensa; `"f": false` näkyy heti, `"f": "g1"` ryhmittää.
@@ -71,6 +73,14 @@ Voima punainen, nopeus sininen, kiihtyvyys oranssi ja nettovoima ontto vihreä n
 "kiihtyvyys vihreä" ei päde). Oikea tai vertailuarvo vihreä katkoviiva, mittaustulokset sinisiä, huomion korostus paksu
 ruskea rengas (`#7a5200`, vastauksen korostusväri; ei punainen, joka on voiman väri). Väri ei ole koskaan ainoa tieto. Voimat piirretään kiinni kappaleeseen; työntö, paine ja ilmanvastus tulevat
 ulkoa kärki kappaletta vasten. Litra on L.
+
+## Kalvomäärä
+Raskaan kalvon saa jakaa kahdeksi (toimeksianto 2026-12-27). Uudistetussa esityksessä (käyttää `layout`ia) testi sallii
+12–22 kalvoa, muissa 12–17.
+
+## Vara
+Jokaisen kalvon pitää mahtua 1920×1080:ssa vielä, kun sen korkeudesta otetaan 12 px (kone piirtää muutaman pikselin
+eri tavalla), eikä mikään palstassa saa olla palstaa leveämpi. Tarkistin antaa näistä virheen.
 
 ## Kynä
 Enintään viidellä kalvolla ja enintään joka kolmannella, ei kolmella peräkkäin, yhdessä ratkaisussa.
