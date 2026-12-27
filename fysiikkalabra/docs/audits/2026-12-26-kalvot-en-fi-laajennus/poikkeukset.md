@@ -3,7 +3,7 @@
 **Julkaistu FI- tai EN-esitys ei muutu yhdelläkään näistä riveistä.** NYT on lähdeteksti, joka näkyy julkaistussa esityksessä jatkossakin;
 UUSI näkyy vain EN+FI-esityksessä. Viimeinen sarake kertoo, muuttuuko julkaistu esitys.
 
-Yhteensä 61 tekstimuutosta ja 36 siirrettyä lohkoa.
+Yhteensä 59 tekstimuutosta ja 36 siirrettyä lohkoa.
 
 
 ## FY1
@@ -98,8 +98,6 @@ Yhteensä 61 tekstimuutosta ja 36 siirrettyä lohkoa.
 | fy6-11 | jannite | EN+FI | Unit: $1\,\text{V/m} = 1\,\text{N/C}$. Holds only in a uniform field. | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy6-11 | ratk | EN+FI | The charge is $-{n:q19:2} \cdot 10^{-19}\,\text{C}$: three extra electrons. | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy6-15 | ratk | EN+FI | $I \approx {n:ex_I:2}\,\text{A}$: $10\,\text{A}$ is exceeded, $16\,\text{A}$ is not. | *(sama teksti, siirretty kuvan alle)* | ei |
-| fy6-15 | vvs | EN | If a person touches the line conductor and the neutral conductor at the same time, the current returns along the neutral conductor, and there is no difference between the currents of the line and neutral conductors. For this reason live parts are never touched, even if the circuit has an RCD. | If a person touches the line conductor and the neutral conductor at the same time, the current returns along the neutral conductor, and there is no difference between the currents. For this reason live parts are never touched, even if the circuit has an RCD. | ei |
-| fy6-15 | vvs | FI | Jos ihminen koskettaa yhtä aikaa vaihejohdinta ja nollajohdinta, virta palaa nollajohdinta pitkin, eikä vaihe- ja nollajohtimen virtojen välille synny eroa. Siksi jännitteisiin osiin ei kosketa, vaikka ryhmässä olisi vikavirtasuoja. | Jos ihminen koskettaa yhtä aikaa vaihejohdinta ja nollajohdinta, virta palaa nollajohdinta pitkin, eikä virtojen välille synny eroa. Siksi jännitteisiin osiin ei kosketa, vaikka ryhmässä olisi vikavirtasuoja. | ei |
 
 ## FY7
 
