@@ -73,5 +73,7 @@
  "Faasikaavio, kaavakuva: paine lämpötilan funktiona, akselit eivät ole mittakaavassa. Nesteen ja kaasun rajakäyrällä on kolme pistettä: vuorella paine ja kiehumispiste ovat pienimmät, painekattilassa suurimmat.": "Phase diagram, schematic: pressure as a function of temperature. There are three points on the liquid–gas boundary curve: on a mountain the pressure and the boiling point are lowest, in a pressure cooker highest. The axes are not to scale.",
  "Kolme olomuotoa hiukkaskuvina: kiinteä, neste ja kaasu. Nuolet: sulaminen ja höyrystyminen sitovat energiaa, jähmettyminen ja tiivistyminen vapauttavat sitä, sublimoituminen vie kiinteästä suoraan kaasuksi ja härmistyminen kaasusta suoraan kiinteäksi.": "Three states as particle pictures: solid, liquid and gas. Arrows: melting and vaporisation absorb energy, freezing and condensation release it, sublimation goes from solid straight to gas, and deposition straight from gas to solid.",
  "kylläisen": "saturated vapour",
- "höyryn paine": "pressure"
+ "höyryn paine": "pressure",
+ "höyrykupla": "vapour bubble",
+ "Entä 100 asteessa?": "And at 100 degrees?"
 }

@@ -166,7 +166,8 @@
        "$r$",
        "specific latent heat of vaporisation (J/kg)​"
       ]
-     ]
+     ],
+     "f": "g2"
     }
    ],
    "right": [
@@ -185,16 +186,20 @@
    "box": "Think",
    "left": [
     {
+     "p": "Match each formula to a part.",
+     "f": false
+    },
+    {
      "p": "**1, 3 and 5:** the substance warms up, ${Q = cm\\Delta T}$ ($c$ is the specific heat capacity).",
-     "f": "a"
+     "f": "g1"
     },
     {
      "p": "**2:** the ice melts, $Q = sm$.",
-     "f": "b"
+     "f": "g2"
     },
     {
      "p": "**4:** the water boils, $Q = rm$.",
-     "f": "c"
+     "f": "g3"
     },
     {
      "p": "On the horizontal parts there is no temperature change $\\Delta T$."
@@ -213,9 +218,9 @@
   {
    "type": "kokeile",
    "id": "simulaatio",
-   "title": "Try the simulation",
+   "title": "Double the power: what happens to the plateaus?",
    "poster": "kalvo/title",
-   "notes": "Here the horizontal parts are to scale: boiling takes about $6.8$ times as long as melting."
+   "notes": "Predict first, then try. Here the horizontal parts are to scale: boiling takes about $6.8$ times as long as melting."
   },
   {
    "type": "esimerkki",
@@ -350,10 +355,9 @@
    "layout": "side"
   },
   {
-   "type": "tilanne",
+   "type": "tulkitse",
    "id": "hoyrynpaine",
    "title": "When does a liquid boil?",
-   "box": "Reason it out",
    "cols": "c46",
    "left": [
     {
@@ -377,7 +381,7 @@
      "f": false
     }
    ],
-   "notes": "Why bubbles are not crushed: the pressure inside them is the saturated vapour pressure, which at the boiling point equals the outside pressure.",
+   "notes": "Why bubbles are not crushed: the pressure inside them is the saturated vapour pressure, which at the boiling point equals the outside pressure. Do not skip: the condition for boiling.",
    "layout": "side",
    "pen": true
   },
@@ -411,7 +415,7 @@
      "f": false
     }
    ],
-   "notes": "Schematic: the axes and curves are not to scale. Ask the question before clicking.",
+   "notes": "Schematic: the axes and curves are not to scale. Ask the question before clicking. Optional slide if time runs out.",
    "layout": "side"
   },
   {
@@ -437,7 +441,7 @@
      "f": "g2"
     }
    ],
-   "notes": "Predict first, give reasons in pairs. Demo: weigh a dry, closed bottle of iced water and then the misted one: the mass grows, so the water came from outside. A closed bottle from the fridge mists up too.",
+   "notes": "Predict first, give reasons in pairs. Demo: weigh a dry, closed bottle of iced water and then the misted one: the mass grows, so the water came from outside. A closed bottle from the fridge mists up too. If the lesson runs out, stop after this and move the dew point to the next lesson.",
    "layout": "hero"
   },
   {
@@ -452,7 +456,7 @@
      "f": false
     },
     {
-     "p": "**Relative humidity:** partial / saturated pressure",
+     "p": "**Relative humidity** = partial / saturated vapour pressure",
      "f": "g1"
     },
     {
@@ -464,7 +468,7 @@
      "f": "g2"
     },
     {
-     "p": "**Dew point** $10\\,{}^\\circ\\text{C}$: below it, vapour condenses.",
+     "p": "**Dew point** $10\\,{}^\\circ\\text{C}$: the vapour is saturated; colder, it condenses.",
      "f": "g3"
     }
    ],

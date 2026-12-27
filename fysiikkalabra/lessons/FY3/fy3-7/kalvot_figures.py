@@ -63,6 +63,10 @@ def _nts(f):
 
 def curve_num():
     f = _curve("k37-cn", "Lämpenemiskäyrä, kaavakuva, jonka viisi osaa on numeroitu yhdestä viiteen: jää, sulaminen, vesi, kiehuminen ja höyry.")
+    for step, segs in (("g1", (0, 2, 4)), ("g2", (1,)), ("g3", (3,))):
+        f.add(f'<g class="f" data-f="{step}">' + (f'<g data-until="g{int(step[1]) + 1}">' if step != "g3" else "<g>"))
+        for i in segs: f.line(*PTS[i], *PTS[i + 1], HOT, 17, cap="round")
+        f.add("</g></g>")
     for k, (x, y) in enumerate([(128, 385), (142, 290), (316, 244), (462, 172), (530, 70)], 1):
         f.circle(x, y, 23, WHITE, INK, 3)
         f.tex(x, y, str(k), "middle", INK, 32, 40)
@@ -142,7 +146,7 @@ def heat_build(narrow=False):
              (r"\text{jää lämpenee}", warm, "ice"),
              (r"\text{jää alkaa sulaa}", (r"\text{Mitä lämpötilalle}", r"\text{tapahtuu?}"), "ice"),
              (r"\text{jää sulaa}", flat + (r"T = 0\,{}^\circ\text{C, ei muutu}",), "melt"),
-             (r"\text{vesi lämpenee}", warm, "water"),
+             (r"\text{vesi lämpenee}", warm + (r"\text{Entä 100 asteessa?}",), "water"),
              (r"\text{vesi kiehuu}", flat + (r"T = 100\,{}^\circ\text{C, ei muutu}",), "boil"),
              (r"\text{höyry lämpenee}", warm, "gas")]
     for k, (title, lines, state) in enumerate(names):
@@ -162,9 +166,9 @@ def heat_build(narrow=False):
 def ladder(narrow=False):
     """The energy of one kilogram of water between ice at 0 °C and vapour at 100 °C, on a true scale: s = 334 kJ/kg,
     c ΔT = 4,19 · 100 = 419 kJ, r = 2260 kJ/kg."""
-    f = Fig("k37-laddern" if narrow else "k37-ladder", 1330 if narrow else 560, "Energiatikkaat yhdelle kilogrammalle vettä, mittakaavassa: jää 0 asteessa, vesi 0 asteessa 334 kJ ylempänä, vesi 100 asteessa 419 kJ ylempänä ja vesihöyry 100 asteessa vielä 2260 kJ ylempänä. Ylöspäin energia sitoutuu aineeseen, alaspäin se vapautuu.", width=690, size=34)
-    k = (1150 if narrow else 455) / 3013
-    y0 = 1250 if narrow else 500
+    f = Fig("k37-laddern" if narrow else "k37-ladder", 1330 if narrow else 680, "Energiatikkaat yhdelle kilogrammalle vettä, mittakaavassa: jää 0 asteessa, vesi 0 asteessa 334 kJ ylempänä, vesi 100 asteessa 419 kJ ylempänä ja vesihöyry 100 asteessa vielä 2260 kJ ylempänä. Ylöspäin energia sitoutuu aineeseen, alaspäin se vapautuu.", width=690, size=34)
+    k = (1150 if narrow else 575) / 3013
+    y0 = 1250 if narrow else 620
     ys = [y0, y0 - 334 * k, y0 - 753 * k, y0 - 3013 * k]
     for y, name in zip(ys, (r"\text{jää }0\,{}^\circ\text{C}", r"\text{vesi }0\,{}^\circ\text{C}", r"\text{vesi }100\,{}^\circ\text{C}", r"\text{höyry }100\,{}^\circ\text{C}")):
         f.line(75, y, 495, y, INK, 5)
@@ -202,7 +206,7 @@ def _state_box(f, x, y, state, name):
     elif state == "liquid":
         pts = [(x + a, y + b) for a, b in ((24, 178), (58, 180), (92, 176), (126, 180), (160, 177), (184, 154), (40, 148), (75, 150), (110, 146), (145, 152), (24, 120), (58, 118), (94, 114), (128, 118), (165, 124), (76, 86))]
     else:
-        pts = [(x + a, y + b) for a, b in ((30, 30), (100, 24), (172, 40), (60, 80), (142, 92), (26, 130), (102, 128), (176, 150), (62, 176), (138, 180))]
+        pts = [(x + a, y + b) for a, b in ((30, 30), (100, 24), (172, 40), (60, 80), (142, 92), (26, 130), (102, 128), (176, 150), (62, 176), (138, 180), (64, 26), (138, 52), (26, 60), (104, 74), (178, 98), (60, 132))]
     for cx, cy in pts:
         f.circle(cx, cy, 15, WHITE, WATER, 3)
     f.tex(x + 100, y + 232, name, "middle", INK, 36, 200)
@@ -312,6 +316,7 @@ def phase():
             f.tex(x + 14, y + 26, name, "start", INK, 34, 250)
         else:
             f.tex(x - 18, y - 6, name, "end", INK, 34, 250)
+        if u_ == 0.6: f.tex(x + 16, y + 22, r"100\,{}^\circ\text{C}", "start", INK, 32, 150)
         if step: f.add("</g>")
     return f.svg()
 
@@ -366,6 +371,12 @@ def vapour_curve():
     f.add('<g class="f" data-f="g1">')       # the crossing point comes with the answer
     f.line(ax.X(100), ax.Y(101.3), ax.X(100), 530, MUTED, 2.5, "7 7")
     ax.point(100, 101.325)
+    f.rect(135, 250, 190, 170, WATER_LIGHT, INK, 3, 10)
+    f.circle(230, 335, 42, WHITE, WATER, 4)
+    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        f.arrow(230 + dx * 8, 335 + dy * 8, 230 + dx * 38, 335 + dy * 38, HOT, 5, 13)
+        f.arrow(230 + dx * 78, 335 + dy * 78, 230 + dx * 48, 335 + dy * 48, INK, 5, 13)
+    f.tex(230, 448, r"\text{höyrykupla}", "middle", INK, 32, 220, bg=True)
     f.add("</g>")
     return f.svg()
 
@@ -455,7 +466,7 @@ def dew(narrow=False):
     assert abs(dp - 10) < 0.05
     H = 320 if narrow else 270
     f = Fig("k37-dewn" if narrow else "k37-dew", 560 + H, "Kuvaaja: kylläisen vesihöyryn paine lämpötilan funktiona 0–25 °C. Huoneilman piste 20 °C, 1,227 kPa on käyrän alapuolella. Kylläisen höyryn paine 20 °C:ssa on 2,339 kPa. Kun ilma jäähtyy, piste siirtyy vaakasuoraan käyrälle, ja kastepiste 10 °C luetaan lämpötila-akselilta.", width=800, size=30)
-    ax = Axes(f, (130, 450 + H), (690, 50), x=(0, 25), y=(0, 3.3), xticks=[5, 10, 15, 20, 25], yticks=[], xlabel=r"", ylabel=r"")
+    ax = Axes(f, (130, 450 + H), (690, 50), x=(0, 25), y=(0, 3.3), xticks=[5, 10, 15, 20, 25], yticks=[0.5, 3], xlabel=r"", ylabel=r"")
     f.tex(150, 28, r"p\ (\text{kPa})", "start", INK, 30, 150)
     f.tex(690, 520 + H, r"T\ ({}^\circ\text{C})", "end", INK, 30, 150)
     ax.curve(psat_b, 0, 25, WATER, 7)

@@ -166,7 +166,8 @@
        "$r$",
        "ominais­höyrystymis­lämpö (J/kg)"
       ]
-     ]
+     ],
+     "f": "g2"
     }
    ],
    "right": [
@@ -185,16 +186,20 @@
    "box": "Pohdi",
    "left": [
     {
+     "p": "Yhdistä kaava ja osa.",
+     "f": false
+    },
+    {
      "p": "**1, 3 ja 5:** aine lämpenee, ${Q = cm\\Delta T}$ ($c$ on ominais­lämpö­kapasiteetti).",
-     "f": "a"
+     "f": "g1"
     },
     {
      "p": "**2:** jää sulaa, $Q = sm$.",
-     "f": "b"
+     "f": "g2"
     },
     {
      "p": "**4:** vesi kiehuu, $Q = rm$.",
-     "f": "c"
+     "f": "g3"
     },
     {
      "p": "Vaakasuorilla osilla ei ole lämpötilan muutosta $\\Delta T$."
@@ -213,9 +218,9 @@
   {
    "type": "kokeile",
    "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
+   "title": "Kaksinkertainen teho: mitä tasanteille käy?",
    "poster": "kalvo/title",
-   "notes": "Tässä vaakasuorat osat ovat mittakaavassa: kiehuminen kestää noin $6{,}8$ kertaa niin kauan kuin sulaminen."
+   "notes": "Ennuste ensin, sitten kokeilu. Tässä vaakasuorat osat ovat mittakaavassa: kiehuminen kestää noin $6{,}8$ kertaa niin kauan kuin sulaminen."
   },
   {
    "type": "esimerkki",
@@ -350,10 +355,9 @@
    "layout": "side"
   },
   {
-   "type": "tilanne",
+   "type": "tulkitse",
    "id": "hoyrynpaine",
    "title": "Milloin neste kiehuu?",
-   "box": "Päättele",
    "cols": "c46",
    "left": [
     {
@@ -377,7 +381,7 @@
      "f": false
     }
    ],
-   "notes": "Miksi höyrykuplat eivät painu kasaan: kuplan sisällä paine on kylläisen höyryn paine, joka kiehumispisteessä on ulkopaineen suuruinen.",
+   "notes": "Miksi höyrykuplat eivät painu kasaan: kuplan sisällä paine on kylläisen höyryn paine, joka kiehumispisteessä on ulkopaineen suuruinen. Älä jätä väliin: kiehumisen ehto.",
    "layout": "side",
    "pen": true
   },
@@ -411,7 +415,7 @@
      "f": false
     }
    ],
-   "notes": "Kaavakuva: akselit ja käyrät eivät ole mittakaavassa. Kysy kysymys ennen klikkausta.",
+   "notes": "Kaavakuva: akselit ja käyrät eivät ole mittakaavassa. Kysy kysymys ennen klikkausta. Valinnainen kalvo, jos aika loppuu.",
    "layout": "side"
   },
   {
@@ -437,7 +441,7 @@
      "f": "g2"
     }
    ],
-   "notes": "Ennuste ensin, perustele pareittain. Demo: punnitse kuiva, suljettu pullo jäävettä ja huurtunut pullo: massa kasvaa, joten vesi tuli ulkoa. Jääkaapista otettu suljettu pullo huurtuu samoin.",
+   "notes": "Ennuste ensin, perustele pareittain. Demo: punnitse kuiva, suljettu pullo jäävettä ja huurtunut pullo: massa kasvaa, joten vesi tuli ulkoa. Jääkaapista otettu suljettu pullo huurtuu samoin. Jos tunti loppuu, lopeta tämän jälkeen ja siirrä kastepiste seuraavalle tunnille.",
    "layout": "hero"
   },
   {
@@ -452,7 +456,7 @@
      "f": false
     },
     {
-     "p": "**Suhteellinen kosteus:** osapaine / kylläisen höyryn paine",
+     "p": "**Suhteellinen kosteus** = osapaine / kylläisen höyryn paine",
      "f": "g1"
     },
     {
@@ -464,7 +468,7 @@
      "f": "g2"
     },
     {
-     "p": "**Kastepiste** $10\\,{}^\\circ\\text{C}$: alle sen höyry tiivistyy.",
+     "p": "**Kastepiste** $10\\,{}^\\circ\\text{C}$: höyry on kylläistä, kylmempänä se tiivistyy.",
      "f": "g3"
     }
    ],
