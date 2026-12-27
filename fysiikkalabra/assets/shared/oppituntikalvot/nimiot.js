@@ -57,6 +57,20 @@
       fit(s);
     }
   }
+  /* answer pictures of one shape keep one scale: where one was widened, the others get the same viewBox */
+  function level(opts) {
+    var boxes = {};
+    opts.forEach(function (f) { var was = f._vb === undefined ? f.getAttribute('viewBox') : f._vb; (boxes[was] = boxes[was] || []).push(f); });
+    Object.keys(boxes).forEach(function (k) {
+      var group = boxes[k];
+      if (!group.some(function (f) { return f._vb !== undefined; })) return;
+      var v = group.map(function (f) { return f.viewBox.baseVal; });
+      var x = Math.min.apply(null, v.map(function (b) { return b.x; })), y = Math.min.apply(null, v.map(function (b) { return b.y; }));
+      var w = Math.max.apply(null, v.map(function (b) { return b.x + b.width; })) - x, h = Math.max.apply(null, v.map(function (b) { return b.y + b.height; })) - y;
+      group.forEach(function (f) { if (f._vb === undefined) f._vb = k; f.setAttribute('viewBox', [x, y, w, h].join(' ')); });
+      fit(group[0].closest('.slide'));
+    });
+  }
   function figures(slide) {
     return [].filter.call(slide.querySelectorAll('.kbox .fig > svg.sfig'), function (f) { return !f.closest('.k-title') && f.viewBox.baseVal; });
   }
@@ -72,13 +86,14 @@
     stage.querySelectorAll('.slide').forEach(function (s) {
       if (!s.offsetWidth) return;
       var figs = figures(s);
+      var opts = s.classList.contains('bi') ? [].filter.call(s.querySelectorAll('.kbox .opts svg.sfig'), function (f) { return f.viewBox.baseVal; }) : [];
       s.removeAttribute('data-kv-grow');
-      figs.forEach(function (f) { if (f._vb !== undefined) { f.setAttribute('viewBox', f._vb); delete f._vb; } });
+      figs.concat(opts).forEach(function (f) { if (f._vb !== undefined) { f.setAttribute('viewBox', f._vb); delete f._vb; } });
       fit(s);
       if (!reading) {
         /* EN+FI (116.3): the figure's column is narrower, so an enlarged label can reach past the picture's edge; the
            viewBox is widened for it, as in reading mode */
-        if (s.classList.contains('bi') && !s.classList.contains('k-title')) widen(figs);
+        if (s.classList.contains('bi') && !s.classList.contains('k-title')) { widen(figs); widen(opts); level(opts); }
         return;
       }
       figs.forEach(function (f) {

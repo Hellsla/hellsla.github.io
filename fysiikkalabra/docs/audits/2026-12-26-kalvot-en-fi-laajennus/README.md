@@ -27,17 +27,15 @@ ja kalvoluetteloon tulee `EN+FI`-linkit. Tämä tarkistettiin vertaamalla sivuja
 
 - Koko luettelo luku kerrallaan: [kattavuus.md](kattavuus.md).
 
-## Kahdeksi jaetut diat
+## Liian täydet diat
 
-23 diaa ei mahtunut molemmilla kielillä. Niitä ei lyhennetty, vaan ne on jaettu **vain EN+FI-esityksessä** kahdeksi
-(otsikossa "(1/2)" ja "(2/2)", kuva ja kuvavaihtoehdot kummallakin, paljastukset samassa järjestyksessä; toimeksiannon
-kohta 8). FI- ja EN-esitykset ovat ennallaan. Kielen vaihto vie jaetulta dialta samalle dialle ja takaisin samaan puoliskoon.
-Ennustedioissa kysymys ja vaihtoehdot ovat ensimmäisellä ja selitys (vaihtoehdot korostettuina) toisella.
+Tekstiä ei lyhennetty eikä otsikoita tai tekstiä pienennetty. Ensin kokeiltiin siirtää viimeinen lohko **kuvan alle** ja
+vasta, jos se ei riittänyt, dia **jaettiin kahdeksi**. Molemmat koskevat vain EN+FI-esitystä. FI- ja EN-esitykset ovat ennallaan.
 
-fy1-1 `ratk1`, fy1-4 `sovitus`, fy3-7 `kaava`, fy3-10 `punnitus`, fy3-11 `pumppu`, fy3-14 `ratk`, fy3-15 `parannus`,
-fy5-7 `ennuste-T`, fy5-10 `ennuste-kireys`, fy5-16 `kaiutin`, fy6-4 `kokonais`, fy6-7 `pieni`, fy6-9 `pikalataus`,
-fy6-11 `jannite` ja `ratk`, fy6-13 `ennuste-u`, fy6-15 `ratk`, fy8-7 `fotonit`, fy8-11 `ratk`, fy8-13 `suojautuminen`,
-fy8-14 `isotooppi`, fy8-15 `perushiukkaset`, fy8-16 `taustasateily`.
+**Lohko kuvan alla (36 diaa):** fy1-1 `ratk1`, fy1-4 `sovitus`, fy2-1 `lajit`, fy3-3 `ratk`, fy3-7 `kaava`, fy3-10 `punnitus`, fy3-11 `pumppu`, fy3-14 `ratk`, fy3-15 `parannus`, fy4-10 `ratk1`, fy4-11 `ennuste`, fy4-12 `ennuste-ohitus`, fy5-6 `painottomuus`, fy5-12 `ratk2`, fy5-16 `kaiutin`, fy6-4 `kokonais`, fy6-7 `pieni`, fy6-9 `pikalataus`, fy6-11 `jannite`, fy6-11 `ratk`, fy6-15 `ratk`, fy7-3 `kaamikaava`, fy7-6 `energia`, fy7-11 `taittumislaki`, fy8-4 `mallit`, fy8-6 `ennuste1`, fy8-9 `lopuksi`, fy8-11 `ketju`, fy8-11 `ratk`, fy8-13 `suojautuminen`, fy8-13 `lopuksi`, fy8-15 `massa`, fy8-15 `perushiukkaset`, fy8-15 `ratk`, fy8-16 `ratk`, fy8-16 `taustasateily`.
+
+**Jaettu kahdeksi (10 diaa),** otsikossa "(1/2)" ja "(2/2)", kuva ja kuvavaihtoehdot kummallakin, paljastukset samassa
+järjestyksessä, ja kielen vaihto säilyttää paikan: fy6-13 `ennuste-u`, fy6-14 `kilpi`, fy6-15 `vvs`, fy6-15 `eriste`, fy7-4 `kaava`, fy7-7 `tehollinen`, fy7-10 `pilli`, fy7-12 `ennuste`, fy8-7 `fotonit`, fy8-14 `isotooppi`.
 
 ## Rakenteeltaan eroavat kohdat
 
@@ -47,14 +45,15 @@ niin, ettei ero enää ole, koonti keskeytyy, jotta merkintä poistetaan.
 
 ## Poikkeukset (lyhennykset ja poistot)
 
-Sääntö: toistuvan luvun, kaavan tai sanan saa jättää pois, tietoa, perustelua tai ehtoa ei. Jokainen jäljellä oleva muutos
-kursseittain, NYT ja UUSI: [poikkeukset.md](poikkeukset.md). Yksikään ei muuta julkaistua FI- tai EN-esitystä. Ne ovat
-suomen riviltä pois jääneitä lukuja ja kaavoja, jotka näkyvät englannin rivillä, lihavoinnin muutoksia ja pieniä
-sanamuutoksia. Katsottavaksi: fy7-6 `energia` (ensimmäinen virke muotoiltu lyhyemmin, sisältö sama), fy9-magnetismi-valo
-`ennuste` (vaihtoehdosta A puuttuu toistuva subjekti "Magneetti"), fy5-5 `miksi` (suomen 1,96 N → 2,0 N kuten englannissa).
+Sääntö: toistuvan luvun, kaavan tai sanan saa jättää pois, tietoa, perustelua, ehtoa tai oppilaan tarvitsemaa arvoa ei.
+Kaikki, mikä EN+FI-esityksessä eroaa lähdetekstistä, on kursseittain tässä: [poikkeukset.md](poikkeukset.md) (NYT ja UUSI).
+Ne ovat suomen riviltä pois jääneitä lukuja ja kaavoja, jotka näkyvät englannin rivillä, lihavoinnin muutoksia ja pieniä
+sanamuutoksia. Katsottavaksi: fy5-5 `miksi` (suomen 1,96 N → 2,0 N kuten englannissa).
 
 ## Tarkistettava käsin
 
+- fy8-4 `mallit` ja fy8-11 `ketju`: kuvan alle siirretty lohko on erillään listasta, johon se kuuluu (vastaus "The photon
+  as mediator"; rivi "k > 1").
 - fy8-13 `radon`: oranssit nuolet ylittävät sanan
   "underpressure".
 - fy8-14 `vaimeneminen`: käyrien nimet ovat käyrien päällä. fy8-12 `maaritelma`: "visible light" ja "X-ray" ovat lähes kiinni.
@@ -98,10 +97,10 @@ Pilotin ohjeen lisäksi:
 - Automaattinen tarkistus ei huomaa kaikkea: kuvan nimet voivat osua päällekkäin, kun kuvasarake on kapea. Katso jokainen
   muutettu dia kuvana.
 
-## Arkit opettajalle
+## Näytteet opettajalle
 
-[arkit/README.md](arkit/README.md): yksi PNG kurssia kohti (FY1–FY9), neljä diaa 1280×720-koossa: kysymys, kuva, ratkaisu ja
-kurssin tiivein dia.
+[naytteet/README.md](naytteet/README.md): 1920×1080-PNG:t, jokaisesta kurssista kysymys-, kuva- ja ratkaisudia, kolme tiiveintä
+diaa sekä koordinaattorin nimeämät korjatut diat.
 
 `kaikki-<luku>-<n>.webp`: luvun kaikki EN+FI-diat kaikki paljastettuna, 27 lukua (kolme kurssia kohti).
 
