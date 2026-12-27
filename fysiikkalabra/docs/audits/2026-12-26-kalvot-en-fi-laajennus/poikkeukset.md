@@ -3,7 +3,7 @@
 **Julkaistu FI- tai EN-esitys ei muutu yhdelläkään näistä riveistä.** NYT on lähdeteksti, joka näkyy julkaistussa esityksessä jatkossakin;
 UUSI näkyy vain EN+FI-esityksessä. Viimeinen sarake kertoo, muuttuuko julkaistu esitys.
 
-Yhteensä 59 tekstimuutosta ja 36 siirrettyä lohkoa.
+Yhteensä 48 tekstimuutosta ja 40 siirrettyä lohkoa.
 
 
 ## FY1
@@ -24,11 +24,10 @@ Yhteensä 59 tekstimuutosta ja 36 siirrettyä lohkoa.
 
 | Luku | Dia | Kieli | NYT | UUSI (vain EN+FI) | Julkaistu muuttuu |
 |---|---|---|---|---|---|
-| fy3-1 | ratk1 | FI | Maassa ${n:GMaa_k:3}\,\text{kN}$, Marsissa ${n:GMars:3}\,\text{N}$ | *(rivi pois)* | ei |
 | fy3-3 | ratk | EN+FI | $\theta_0 \approx {n:theta0:2}\,{}^\circ\text{C}$ | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy3-3 | muunnos | FI | **1.** Lämpötila on $250\,\text{K}$. Mikä se on celsiusasteina? | Lämpötila on $250\,\text{K}$. Mikä se on celsiusasteina? | ei |
 | fy3-3 | muunnos | FI | **2.** Lämpötila nousee $20\,{}^\circ\text{C}$:sta $30\,{}^\circ\text{C}$:seen. Kuinka monta kelviniä? | Lämpötila nousee $20\,{}^\circ\text{C}$:sta $30\,{}^\circ\text{C}$:seen. Kuinka monta kelviniä? | ei |
-| fy3-6 | ratk | FI | $Q_\text{v} \approx 5{,}7\,\text{kJ}$ ja $c_\text{m} \approx {n:cm:2}\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, lähellä kuparia ($385\,\text{J/(kg}\cdot\text{K)}$). | Lähellä kuparia. | ei |
+| fy3-6 | ratk | EN+FI | $Q_\text{w} \approx 5.7\,\text{kJ}$ and $c_\text{m} \approx {n:cm:2}\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, close to copper ($385\,\text{J/(kg}\cdot\text{K)}$). | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy3-7 | kaava | EN+FI | $\dfrac{r}{s} \approx {n:ratio:2}$: that is why boiling takes so long. | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy3-10 | punnitus | FI | $\dfrac{m}{M}$: ${n:inq-n-He:4}$, ${n:inq-n-N2:4}$, ${n:inq-n-ilma:4}$ ja ${n:inq-n-CO2:4}\,\text{mol}$ | *(rivi pois)* | ei |
 | fy3-10 | punnitus | EN+FI | Same $p$, $V$ and $T$: **the same number of moles**, whatever the gas. | *(sama teksti, siirretty kuvan alle)* | ei |
@@ -54,31 +53,22 @@ Yhteensä 59 tekstimuutosta ja 36 siirrettyä lohkoa.
 | fy3-16 | kooste | FI | **3.** Käy vaiheet läpi lämpötilan mukaan. | Käy vaiheet läpi lämpötilan mukaan. | ei |
 | fy3-16 | kooste | FI | **4.** Tarkista, riittääkö energia olomuodon muutokseen. | Tarkista, riittääkö energia olomuodon muutokseen. | ei |
 | fy3-16 | kooste | FI | **5.** Tarkista yksiköt ja suuruusluokka. | Tarkista yksiköt ja suuruusluokka. | ei |
-| fy3-16 | jaahdytys | EN | **A** smaller **B** the same **C** larger | A smaller B the same C larger | ei |
-| fy3-16 | jaahdytys | FI | **A** pienempi **B** sama **C** suurempi | A pienempi B sama C suurempi | ei |
 
 ## FY4
 
 | Luku | Dia | Kieli | NYT | UUSI (vain EN+FI) | Julkaistu muuttuu |
 |---|---|---|---|---|---|
-| fy4-4 | ratk1 | FI | $\qa{a} \approx {n:ex-a:3}\,\text{m/s}^2$ ylöspäin | ylöspäin | ei |
-| fy4-10 | ratk1 | FI | Noin ${n:ex-v:2}\,\text{m/s}$ alkuperäiseen suuntaan | alkuperäiseen suuntaan | ei |
+| fy4-1 | ratk1 | EN+FI | $\qv{v} = {n:inq-example-v:2}\,\text{m/s}$ and $x = {n:inq-example-x60:3}\,\text{m}$ | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy4-10 | ratk1 | EN+FI | About ${n:ex-v:2}\,\text{m/s}$ in the original direction | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy4-10 | luistelijat | FI | Levossa olevat luistelijat ($m_1 = 80\,\text{kg}$, $m_2 = 50\,\text{kg}$) työntävät toisiaan. Heti työnnön jälkeen $\qv{v_2'} = 1{,}6\,\text{m/s}$. **Jään kitka jätetään huomiotta** työnnön ajalta. | Levossa olevat luistelijat työntävät toisiaan. Heti työnnön jälkeen $\qv{v_2'} = 1{,}6\,\text{m/s}$. **Jään kitka jätetään huomiotta** työnnön ajalta. | ei |
 | fy4-11 | ennuste | EN+FI | **C:** stopping takes $2$ times as long, and during that time the car moves $2$ times as fast. | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy4-12 | ennuste-ohitus | EN+FI | **A:** the velocity of the car is then twice the velocity of the cyclist. | *(sama teksti, siirretty kuvan alle)* | ei |
-| fy4-13 | ennuste | FI | **B:** kiihtyvyys on alas, joten kokonaisvoima osoittaa alas: $\qf{T} < \qf{G_2}$. | **B:** kiihtyvyys on alas, joten kokonaisvoima osoittaa alas. | ei |
-| fy4-14 | ratk1 | FI | $\qf{F_\text{v}} = 2{,}40\,\text{kN} = 2400\,\text{N}$. Vain paino ja ilmanvastus; suunta alas on positiivinen. | Vain paino ja ilmanvastus; suunta alas on positiivinen. | ei |
-| fy4-14 | ratk1 | FI | ${n:ex-a-abs:3}\,\text{m/s}^2$ ylöspäin | ylöspäin | ei |
+| fy4-14 | ratk1 | EN+FI | ${n:ex-a-abs:3}\,\text{m/s}^2$ upward | *(sama teksti, siirretty kuvan alle)* | ei |
 
 ## FY5
 
 | Luku | Dia | Kieli | NYT | UUSI (vain EN+FI) | Julkaistu muuttuu |
 |---|---|---|---|---|---|
-| fy5-1 | ratk1 | FI | $M \approx {n:ex-M:2}\,\text{Nm}$. Se on alle $80\,\text{Nm}$, joten mutteri **ei aukea**. | Se on alle $80\,\text{Nm}$, joten mutteri **ei aukea**. | ei |
-| fy5-1 | ratk2 | FI | $\Sigma M \approx -{n:SMabs:2}\,\text{Nm}$: lauta alkaa kiertyä **myötäpäivään**, Eetun puoli alas. | Lauta alkaa kiertyä **myötäpäivään**, Eetun puoli alas. | ei |
-| fy5-2 | ennuste2 | EN | **A** just past the support, **B** a short way past the support, **C** only at the end of the plank | A just past the support, **B** a short way past the support, **C** only at the end of the plank | ei |
-| fy5-2 | ennuste2 | FI | **A** heti tuen ohi, **B** vähän matkaa tuen ohi, **C** vasta lankun päässä | A heti tuen ohi, **B** vähän matkaa tuen ohi, **C** vasta lankun päässä | ei |
 | fy5-4 | normaalikiihtyvyys | FI | Vauhti on vakio, mutta nopeuden **suunta muuttuu**: kappale **kiihtyy**. | Vauhti on vakio, mutta nopeuden **suunta** **muuttuu**: kappale **kiihtyy**. | ei |
 | fy5-4 | kaava | FI | normaalikiihtyvyys ($\text{m/s}^2$) | normaalikiihtyvyys | ei |
 | fy5-6 | painottomuus | EN+FI | In the figure an astronaut of mass $70\,\text{kg}$: the weight $\qf{F}$ is ${n:G-70-surface:3}\,\text{N}$ at the surface of the Earth and ${n:G-70-iss:3}\,\text{N}$ on the station. | *(sama teksti, siirretty kuvan alle)* | ei |
@@ -92,8 +82,6 @@ Yhteensä 59 tekstimuutosta ja 36 siirrettyä lohkoa.
 |---|---|---|---|---|---|
 | fy6-4 | kokonais | EN+FI | The sum is $\tfrac{1}{R}$: remember to invert. | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy6-7 | pieni | EN+FI | The most is used by devices in which **both power and time** are large: electric heating, a water heater and an electric sauna stove. | *(sama teksti, siirretty kuvan alle)* | ei |
-| fy6-7 | ennuste2 | EN | **A** standby off ($3\,\text{W}$, $21\,\text{h}$ a day), **B** kettle ($2\,\text{kW}$) $10\,\text{min}$ less a day, **C** five $40\,\text{W}$ lamps to $5\,\text{W}$ LEDs ($3\,\text{h}$ a day), **D** sauna ($6\,\text{kW}$, $1.5\,\text{h}$) one time a week less. | A standby off ($3\,\text{W}$, $21\,\text{h}$ a day), B kettle ($2\,\text{kW}$) $10\,\text{min}$ less a day, C five $40\,\text{W}$ lamps to $5\,\text{W}$ LEDs ($3\,\text{h}$ a day), D sauna ($6\,\text{kW}$, $1.5\,\text{h}$) one time a week less. | ei |
-| fy6-7 | ennuste2 | FI | **A** valmiustila pois ($3\,\text{W}$, $21\,\text{h}$ päivässä), **B** keitin ($2\,\text{kW}$) $10\,\text{min}$ päivässä vähemmän, **C** viisi $40\,\text{W}$:n lamppua $5\,\text{W}$:n LEDeiksi ($3\,\text{h}$ päivässä), **D** sauna ($6\,\text{kW}$, $1{,}5\,\text{h}$) kerran viikossa harvemmin. | A valmiustila pois ($3\,\text{W}$, $21\,\text{h}$ päivässä), B keitin ($2\,\text{kW}$) $10\,\text{min}$ päivässä vähemmän, C viisi $40\,\text{W}$:n lamppua $5\,\text{W}$:n LEDeiksi ($3\,\text{h}$ päivässä), D sauna ($6\,\text{kW}$, $1{,}5\,\text{h}$) kerran viikossa harvemmin. | ei |
 | fy6-9 | pikalataus | EN+FI | A greater part of the energy becomes internal energy. | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy6-11 | jannite | EN+FI | Unit: $1\,\text{V/m} = 1\,\text{N/C}$. Holds only in a uniform field. | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy6-11 | ratk | EN+FI | The charge is $-{n:q19:2} \cdot 10^{-19}\,\text{C}$: three extra electrons. | *(sama teksti, siirretty kuvan alle)* | ei |
@@ -116,9 +104,8 @@ Yhteensä 59 tekstimuutosta ja 36 siirrettyä lohkoa.
 
 | Luku | Dia | Kieli | NYT | UUSI (vain EN+FI) | Julkaistu muuttuu |
 |---|---|---|---|---|---|
-| fy8-2 | kylma | EN | **A** in visible light **B** only in the ultraviolet region **C** everywhere | A in visible light B only in the ultraviolet region C everywhere | ei |
-| fy8-2 | kylma | FI | **A** näkyvässä valossa **B** vain ultraviolettialueella **C** kaikkialla | A näkyvässä valossa B vain ultraviolettialueella C kaikkialla | ei |
 | fy8-4 | mallit | EN+FI | The photon as mediator. | *(sama teksti, siirretty kuvan alle)* | ei |
+| fy8-4 | ratk | EN+FI | **b)** $N/t \approx {n:N_m:2} \cdot 10^{5}\,\tfrac{1}{\text{s}}$ | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy8-6 | ennuste1 | EN+FI | **B.** $2.20\,\text{eV}$ is enough for a red photon (about $2.0\,\text{eV}$) but not for a blue one (about $2.6\,\text{eV}$). | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy8-8 | elektroni | EN | A **neutron** of the nucleus **changes into a proton** (weak interaction). | A **neutron** of the nucleus changes into a proton (weak interaction). | ei |
 | fy8-8 | elektroni | FI | Ytimen **neutroni muuttuu protoniksi** (heikko vuorovaikutus). | Ytimen **neutroni** muuttuu protoniksi (heikko vuorovaikutus). | ei |
@@ -142,6 +129,12 @@ Yhteensä 59 tekstimuutosta ja 36 siirrettyä lohkoa.
 | Luku | Dia | Kieli | NYT | UUSI (vain EN+FI) | Julkaistu muuttuu |
 |---|---|---|---|---|---|
 | fy9-kokeellisuus | suunnitelma | FI | Muuta **yhtä muuttujaa** kerrallaan, muuten muutoksen syytä ei voi päätellä. | Muuta **yhtä muuttujaa** kerrallaan, muuten syytä ei voi päätellä. | ei |
+| fy9-liike | ennuste | EN | They are at the same point | At the same point | ei |
+| fy9-liike | ennuste | EN | **A** is ahead: the area under A is twice as large. At the crossing only the velocities are equal. | A is ahead: the area under A is twice as large. At the crossing only the velocities are equal. | ei |
+| fy9-liike | ennuste | FI | Ne ovat samassa kohdassa | Samassa kohdassa | ei |
+| fy9-liike | ennuste | FI | **A** on edellä: A:n alle jäävä pinta-ala on kaksi kertaa suurempi. Leikkauspisteessä vain nopeudet ovat samat. | A on edellä: A:n alle jäävä pinta-ala on kaksi kertaa suurempi. Leikkauspisteessä vain nopeudet ovat samat. | ei |
+| fy9-liike | edella | EN | **B** is ahead: its position coordinate is smaller, and the ride goes towards smaller values. | B is ahead: its position coordinate is smaller, and the ride goes towards smaller values. | ei |
+| fy9-liike | edella | FI | **B** on edellä: sen paikkakoordinaatti on pienempi, ja ajo etenee kohti pieniä arvoja. | B on edellä: sen paikkakoordinaatti on pienempi, ja ajo etenee kohti pieniä arvoja. | ei |
 | fy9-voimat | rajanopeus | FI | \Sigma F = mg - F_\text{v} | *(rivi pois)* | ei |
 | fy9-voimat | rajanopeus | FI | Kiihtyvyys pienenee, koska kokonaisvoima pienenee: | Kiihtyvyys pienenee, koska kokonaisvoima pienenee. | ei |
 | fy9-ympyraliike | ratk | FI | $N \approx {n:Nk:2}\,\text{kN}$ ja $v \approx {n:vmax:2}\,\text{m/s}$ | *(rivi pois)* | ei |

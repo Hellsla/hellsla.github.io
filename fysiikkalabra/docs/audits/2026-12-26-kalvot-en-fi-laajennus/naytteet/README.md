@@ -1,7 +1,6 @@
 # Näytediat 1920×1080, kaikki paljastettuna
 
-Jokaisesta kurssista kysymys-, kuva- ja ratkaisudia, kolme tiiveintä diaa (vähiten tilaa kortin alareunassa) sekä diat,
-joihin täydet tekstit palautettiin (`korjattu-*`).
+Jokaisesta kurssista kysymys-, kuva- ja ratkaisudia sekä kolme tiiveintä diaa (vähiten tilaa kortin alareunassa).
 
 | Näyte | Luku | Dia | Kuva |
 |---|---|---|---|
