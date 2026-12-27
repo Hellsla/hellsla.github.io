@@ -590,3 +590,6 @@ Book Club -sivu: kirjanvalintataulukko ja ohje, tasapuolisuuskappale, osa "Book 
 
 ## 110. FY9-valmentaja: Kolme tärkeintä ensin (2026-12-25, #2147)
 Vaihtoehto A toteutettu (`templates/valmentaja.js` `flCoach.focus`, valintasääntö ja rajat `docs/audits/2026-12-25-valmentaja-kolme/LUONNOS.md`): enintään kolme taitoa *Seuraava tehtävä* -kortin paikalla, FY9:n sivun pääpainike vie listan ensimmäiseen tehtävään, testit `test_valmentaja_coach.py`. Virhelajia ei tallenneta lokiin (ei kuulunut). *Osaamisalueet*-näkymää ei poistettu. Julkaisu odottaa hyväksynnän B 1063 kirjausta mainiin ja valmiin näkymän näyttämistä opettajalle.
+
+## 118. Oppituntikalvojen uudistus, pilotit fy1-3, fy3-7 ja fy7-5 (2026-12-27, #2178)
+Pilotit FI, EN ja EN+FI, neljä arviota ja korjaukset; yhteiset sommittelut, lukutilan teksti, `oppituntikalvot_laatu.py` ja `docs/KALVOT_DESIGN_GUIDE.md`. Ennen ja jälkeen sekä avoimet kohdat: `docs/audits/2026-12-27-kalvouudistus/raportti.md`. Muita esityksiä ei muutettu; niiden uudistaminen vaatii uuden rivin.

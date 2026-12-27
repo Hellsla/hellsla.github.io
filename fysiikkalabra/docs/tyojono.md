@@ -151,15 +151,6 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
 
-## 118. Oppituntikalvojen pedagoginen ja visuaalinen uudistus (opettaja 2026-12-27; toimeksianto sanasta sanaan `docs/briefs/oppituntikalvojen-uudistus-2026-12-27.md`)
-
-Kolme pilottia: fy1-3, fy3-7 ja fy7-5. Muita esityksiä ei muuteta. Haara lähtee #2169:n päältä ja yhdistetään sen jälkeen. Uudet tekstit ja kuvat opettajalle ennen julkaisua. Kiihtyvyys pysyy oranssina (B 1101 ratkaisi saman kohdan).
-
-- 118.1 Yhteiset pohjat, lukutilan laajempi teksti, tarkistusskripti, `docs/KALVOT_DESIGN_GUIDE.md` ja pilotti fy1-3. Ensin kolme mallikalvoa opettajalle. **Varattu: claude/kalvouudistus**
-- 118.2 Pilotti fy3-7, kun 118.1:n pohjat ovat valmiit. **Varattu: claude/kalvouudistus-fy3-7**
-- 118.3 Pilotti fy7-5, kun 118.1:n pohjat ovat valmiit. **Varattu: claude/kalvouudistus-fy3-7**
-- 118.4 Neljä riippumatonta arviota, korjaukset, ennen–jälkeen-raportti ja arkit opettajalle.
-
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
 - 117.3 Tarkistuksen korjauksista jäljellä jaetut kohdat (muu julkaistu #2171): nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki). `scripts/test_vastaus_nykykaytos.py`: valmiin sivun kerrosta CI ei aja (`--no-built`).
