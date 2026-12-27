@@ -81,7 +81,7 @@
         if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
         e.preventDefault(); if (here) return;
         if (reading) { i = topSlide(); booting = false; addr(); }
-        location.assign(m[1] + location.search + location.hash);
+        location.assign(m[1] + location.search + placeOf());
       });
       box.appendChild(a);
     });
@@ -162,7 +162,29 @@
   function parseHash() {
     var m = /^#([A-Za-z][\w-]*|\d+)(?:[\/.](\d+))?$/.exec(location.hash); if (!m) return null;
     var j = /^\d+$/.test(m[1]) ? parseInt(m[1], 10) - 1 : (m[1] in ids ? ids[m[1]] : -1);
-    return j >= 0 && j < n ? { j: j, k: m[2] ? parseInt(m[2], 10) : 0 } : null;
+    if (j < 0 || j >= n) return null;
+    var k = m[2] ? parseInt(m[2], 10) : 0, two = S[j + 1];
+    // a split slide (data-kv-of on its second half): the other decks count the steps of both halves as one slide's
+    if (two && two.getAttribute('data-kv-of') === S[j].id) {
+      var left = null; try { left = (sessionStorage.getItem('kv-part') || '').split('/'); sessionStorage.removeItem('kv-part'); } catch (e) {}
+      if (left && left[0] === two.id && k === +left[1]) { j++; k = +left[2]; }          // left from the second half: back to it
+      else if (k > ST[j].length) { k -= ST[j].length - shared(j + 1); j++; }
+    }
+    return { j: j, k: k };
+  }
+  // the address's fragment for another language's deck: the second half of a split slide is that slide, its steps after the first half's
+  // (a picture's step that stands on both halves is one step)
+  function shared(j) {
+    var keys = function (s) { return [].map.call(s.querySelectorAll('.f[data-f]'), function (e) { return e.getAttribute('data-f'); }); };
+    var one = keys(S[j - 1]);
+    return keys(S[j]).filter(function (k, x, all) { return all.indexOf(k) === x && one.indexOf(k) >= 0; }).length;
+  }
+  function placeOf() {
+    var of = S[i].getAttribute('data-kv-of'); if (!of) return location.hash;
+    var n1 = ST[ids[of]].length, k = reading ? 0 : n1 + shown[i] - shared(i);
+    // where the first half's steps do not tell the halves apart, this tab remembers that it was the second
+    try { if (!reading && k <= n1) sessionStorage.setItem('kv-part', S[i].id + '/' + k + '/' + shown[i]); else sessionStorage.removeItem('kv-part'); } catch (e) {}
+    return '#' + of + (k ? '/' + k : '');
   }
   function show(k, dir) {
     var old = i; i = Math.max(0, Math.min(n - 1, k));

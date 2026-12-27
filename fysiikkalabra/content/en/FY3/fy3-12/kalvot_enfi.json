@@ -9,24 +9,18 @@
   "ratk": {
    "cols": "c64",
    "fi": {
-    "$P \\approx {n:PkW:2}\\,\\text{kW}$ ja $E \\approx {n:E:2}\\,\\text{kWh}$": "",
-    "Seinät (s) ja ikkunat (i) johtavat rinnakkain: tehot lasketaan yhteen.": "Seinät (s) ja ikkunat (i) rinnakkain: tehot lasketaan yhteen."
+    "$P \\approx {n:PkW:2}\\,\\text{kW}$ ja $E \\approx {n:E:2}\\,\\text{kWh}$": ""
    },
-   "en": {
-    "The walls (s) and windows (i) conduct in parallel: the powers are added.": "Walls (s) and windows (i) in parallel: the powers are added."
-   }
+   "class": "tight"
   },
   "pakkanen": {
    "fi": {
     "**A** $0{,}8$-kertaiseksi": "",
     "**B** $1{,}3$-kertaiseksi": "",
     "**C** $1{,}7$-kertaiseksi": "",
-    "**D** $2{,}0$-kertaiseksi": "",
-    "Sisällä on yhä $21\\,{}^\\circ\\text{C}$, ja ulkolämpötila laskee $-15\\,{}^\\circ\\text{C}$:sta $-25\\,{}^\\circ\\text{C}$:een. Teho tulee noin …": "Sisällä on $21\\,{}^\\circ\\text{C}$, ja ulkolämpötila laskee $-15\\,{}^\\circ\\text{C}$:sta $-25\\,{}^\\circ\\text{C}$:een. Teho tulee noin …"
+    "**D** $2{,}0$-kertaiseksi": ""
    },
-   "en": {
-    "It is still $21\\,{}^\\circ\\text{C}$ indoors, and the outdoor temperature falls from $-15\\,{}^\\circ\\text{C}$ to $-25\\,{}^\\circ\\text{C}$. The power becomes about …": "It is $21\\,{}^\\circ\\text{C}$ indoors, and the outdoor temperature falls from $-15\\,{}^\\circ\\text{C}$ to $-25\\,{}^\\circ\\text{C}$. The power becomes about …"
-   }
+   "class": "tight"
   }
  }
 }

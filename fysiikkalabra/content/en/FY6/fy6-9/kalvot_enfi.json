@@ -15,12 +15,8 @@
   },
   "pikalataus": {
    "cols": "c64",
-   "fi": {
-    "Mallin kenno: $2{,}0\\,\\text{Ah}$, $R + R_\\text{s} = 0{,}50\\,\\Omega$.": "",
-    "Latausaika: ${n:koe3-U4.4-tfull:2}\\,\\text{h}$, ${n:koe3-U4.6-tfull:2}\\,\\text{h}$ ja ${n:koe3-U5.0-tfull:2}\\,\\text{h}$": "",
-    "Hyötysuhde: ${n:koe3-U4.4-eta:2}\\,\\%$, ${n:koe3-U4.6-eta:2}\\,\\%$ ja ${n:koe3-U5.0-eta:2}\\,\\%$": ""
-   },
-   "class": "tight"
+   "class": "tight",
+   "split": "Greater voltage: greater current and faster charging."
   }
  }
 }

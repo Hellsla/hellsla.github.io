@@ -2,12 +2,9 @@
  "slides": {
   "punnitus": {
    "fi": {
-    "$\\dfrac{m}{M}$: ${n:inq-n-He:4}$, ${n:inq-n-N2:4}$, ${n:inq-n-ilma:4}$ ja ${n:inq-n-CO2:4}\\,\\text{mol}$": "",
-    "helium: $0{,}83\\,\\text{g}$, $4{,}00\\,\\text{g/mol}$": "",
-    "typpi: $5{,}78\\,\\text{g}$, $28{,}0\\,\\text{g/mol}$": "",
-    "ilma: $6{,}02\\,\\text{g}$, $29{,}0\\,\\text{g/mol}$": "",
-    "hiilidioksidi: $9{,}10\\,\\text{g}$, $44{,}0\\,\\text{g/mol}$": ""
-   }
+    "$\\dfrac{m}{M}$: ${n:inq-n-He:4}$, ${n:inq-n-N2:4}$, ${n:inq-n-ilma:4}$ ja ${n:inq-n-CO2:4}\\,\\text{mol}$": ""
+   },
+   "split": "$\\dfrac{m}{M}$: ${n:inq-n-He:4}$, ${n:inq-n-N2:4}$, ${n:inq-n-ilma:4}$ and ${n:inq-n-CO2:4}\\,\\text{mol}$"
   }
  }
 }

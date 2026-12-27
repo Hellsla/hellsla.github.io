@@ -3,13 +3,7 @@
   "pieni": {
    "cols": "c73",
    "class": "tight",
-   "fi": {
-    "Kiukaan teho on $6{,}0\\,\\text{kW}$ ja television $100\\,\\text{W}$.": "",
-    "Eniten kuluttavat laitteet, joissa **sekä teho että aika** ovat suuria: sähkölämmitys, lämminvesivaraaja ja sähkökiuas.": "Eniten kuluttavat laitteet, joissa **sekä teho että aika** ovat suuria."
-   },
-   "en": {
-    "The most is used by devices in which **both power and time** are large: electric heating, a water heater and an electric sauna stove.": "Most is used by devices in which **both power and time** are large."
-   }
+   "split": "A refrigerator is plugged in around the clock, and its compressor runs for about $8\\,\\text{h}$ in total."
   },
   "ennuste2": {
    "en": {

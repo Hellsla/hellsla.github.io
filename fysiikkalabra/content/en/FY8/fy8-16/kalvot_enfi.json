@@ -13,10 +13,7 @@
   },
   "taustasateily": {
    "cols": "c46",
-   "class": "tight",
-   "side": [
-    "The spectrum now corresponds to a body at a temperature of $2.725\\,\\text{K}$: the **cosmic background radiation**."
-   ]
+   "split": "**The expansion** has stretched the wavelengths by a factor of about $1100$."
   },
   "alkurajahdys": {
    "cols": "c28"

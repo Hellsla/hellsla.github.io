@@ -5,22 +5,14 @@
   },
   "melu": {
    "cols": "c55",
-   "en": {
-    "**Noise** is sound that is not wanted or that is harmful.": "**Noise** is sound that is not wanted or harmful."
-   }
+   "class": "tight"
   },
   "torjunta": {
    "cols": "c28"
   },
   "kaiutin": {
    "cols": "c55",
-   "en": {
-    "Loudspeaker: electricity → motion → sound. Microphone: sound → motion → electricity.": ""
-   },
-   "fi": {
-    "Kaiutin: sähkö → liike → ääni. Mikrofoni: ääni → liike → sähkö.": "",
-    "**Kaiutin:** vaihtovirta kulkee kelassa, magneetti kohdistaa siihen vaihtuvan voiman, ja kartio värähtelee.": "**Kaiutin:** vaihtovirta kulkee kelassa, magneetti kohdistaa vaihtuvan voiman, ja kartio värähtelee."
-   }
+   "split": "Loudspeaker: electricity → motion → sound. Microphone: sound → motion → electricity."
   }
  }
 }

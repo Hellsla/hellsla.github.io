@@ -8,9 +8,7 @@
   },
   "parannus": {
    "class": "tight",
-   "fi": {
-    "Kattila noin $+{n:d1:2}\\,\\text{MW}$, generaattori noin $+{n:d3:2}\\,\\text{MW}$.": ""
-   }
+   "split": "**B:** steam cycle, about $+{n:d2:2}\\,\\text{MW}$."
   }
  }
 }

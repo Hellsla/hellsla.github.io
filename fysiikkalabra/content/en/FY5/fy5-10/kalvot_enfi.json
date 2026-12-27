@@ -10,14 +10,7 @@
    "cols": "c64"
   },
   "ennuste-kireys": {
-   "en": {
-    "The hand shakes with the same frequency as before. The grey dashed line is the wave before tightening.": "The hand shakes with the same frequency as before.",
-    "**B:** in a taut rope the wave travels faster, so $\\lambda = \\dfrac{v}{f}$ is longer.": "**B:** in a taut rope the wave travels faster, so $\\lambda$ is longer."
-   },
-   "fi": {
-    "Käsi heiluu samalla taajuudella kuin ennen. Harmaa katkoviiva on aalto ennen kiristystä.": "Käsi heiluu samalla taajuudella kuin ennen.",
-    "**B:** kireässä narussa aalto etenee nopeammin, joten $\\lambda = \\dfrac{v}{f}$ on pidempi.": "**B:** kireässä narussa aalto etenee nopeammin, joten $\\lambda$ on pidempi."
-   }
+   "split": "**B:** in a taut rope the wave travels faster, so $\\lambda = \\dfrac{v}{f}$ is longer."
   },
   "kuvaajat": {
    "cols": "c28"

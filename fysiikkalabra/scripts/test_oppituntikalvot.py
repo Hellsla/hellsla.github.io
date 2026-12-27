@@ -105,7 +105,7 @@ def static(p):
 # the reveal steps, the pictures and the simulations of every slide: the same in FI, EN and EN+FI
 SHAPE = r"""() => [...document.querySelectorAll('.slide')].map(s => { const keys = new Set(); let alone = 0;
   s.querySelectorAll('.f').forEach(e => { const d = e.getAttribute('data-f'); if (d) keys.add(d); else alone++; });
-  return [s.id, keys.size + alone, s.querySelectorAll('svg.sfig, img').length, s.querySelectorAll('iframe').length]; })"""
+  return [s.id, keys.size + alone, s.querySelectorAll('svg.sfig, img').length, s.querySelectorAll('iframe').length, [...keys]]; })"""
 
 
 def bilingual_static(p):
@@ -134,7 +134,7 @@ def bilingual_static(p):
 
 
 def bilingual_exceptions():
-    """The exceptions of kalvot_enfi.json (116.3): "side" moves a left block under the picture; "same" accepts a place only while the
+    """The exceptions of kalvot_enfi.json (116.3): "split" makes one slide two; "same" accepts a place only while the
     sources still differ there, and a null drops the Finnish block that holds the line."""
     def deck(left): return {"id": "koe", "title": "Koe", "slides": [{"id": "a", "type": "teoria", "title": "T", "left": left}]}
     en = [{"p": "Because $F = ma$."}]
@@ -148,10 +148,12 @@ def bilingual_exceptions():
     got = built(en, fi, {"fi": drop, "same": {"left 1": "the formula is in the English sentence"}})
     check("en-fi: a dropped block and an accepted difference pair", not isinstance(got, str) and got["slides"][0]["left"][0]["p"].fi == "Koska niin.", got)
     check("en-fi: an accepted difference that is gone is an error", "no longer differ" in str(built(en, en, {"same": {"left 1": "x"}})))
-    got = built(en, en, {"side": ["Because $F = ma$."]})
-    check("en-fi: a block can go under the picture", not isinstance(got, str) and not got["slides"][0]["left"] and got["slides"][0]["right"][-1]["p"].en == "Because $F = ma$.", got)
-    check("en-fi: a block to move that is not there is an error", "no such block" in str(built(en, en, {"side": ["x"]})))
-
+    two = [{"fig": "kalvo/a", "f": False}, {"p": "First $F = ma$ here.", "f": False}, {"p": "Because $F = ma$."}]
+    got = built(two, two, {"split": "Because $F = ma$."})
+    one, rest = got["slides"] if not isinstance(got, str) and len(got["slides"]) == 2 else ({}, {})
+    check("en-fi: a slide splits from a block on, the picture on both", [list(x)[0] for x in one.get("left", [])] == ["fig", "p"] and [list(x)[0] for x in rest.get("left", [])] == ["fig", "p"]
+          and rest.get("id") == "a-2" and rest.get("of") == "a" and one["title"].en == "T (1/2)" and rest["title"].en == "T (2/2)", got)
+    check("en-fi: a split at a block that is not there is an error", "no such block" in str(built(two, two, {"split": "x"})))
 
 def bilingual_browser(b, base, name):
     """The three pages of one chapter side by side: the same steps and pictures, and the switch keeps the place."""
@@ -160,8 +162,31 @@ def bilingual_browser(b, base, name):
     shape = {}
     for m, u in urls.items():
         pg.goto(u); pg.wait_for_function("window.kalvot"); shape[m] = pg.evaluate(SHAPE)
+    pg.goto(urls[ok.BI]); pg.wait_for_function("window.kalvot")
+    halves = dict((a, (o, pics)) for a, o, pics in pg.evaluate("[...document.querySelectorAll('.slide[data-kv-of]')].map(s => [s.id, s.getAttribute('data-kv-of'), s.querySelectorAll('svg.sfig, img').length])"))
+    joined = []                          # a split slide counts as the one it is: its steps together, its pictures once
+    for x in shape[ok.BI]:
+        if x[0] in halves:           # a picture's own step stands on both halves and is one step of the slide
+            joined[-1][1] += x[1] - len(set(joined[-1][4]) & set(x[4])); joined[-1][4] = joined[-1][4] + x[4]
+        else: joined.append(list(x))
+    whole, shape[ok.BI] = shape[ok.BI], joined
+    split_pics = {o for o, _ in halves.values()}
+    for i, x in enumerate(joined):
+        if x[0] in split_pics: x[2] = shape["fi"][i][2]
+    for two, (one, _) in halves.items():              # back and forth: each half comes back to itself
+        for k in ("", "/1"):
+            n1 = next(x[1] for x in whole if x[0] == one)
+            if k and not next(x[1] for x in whole if x[0] == two): continue
+            pg.goto("about:blank"); pg.goto(urls[ok.BI] + f"#{two}{k}"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(200)
+            there = pg.evaluate("location.hash") or f"#{two}{k}"
+            pg.click(f".bar .kv-modes a[href='{urls['fi'].rsplit('/', 1)[1]}']"); pg.wait_for_url(lambda u: u.split("#")[0] == urls["fi"]); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(200)
+            at_fi = pg.evaluate("location.hash")
+            check(f"{name}: from the split half {two}{k} the Finnish deck is on {one}", at_fi.split("/")[0] == f"#{one}", at_fi)
+            pg.click(f".bar .kv-modes a[href='{urls[ok.BI].rsplit('/', 1)[1]}']"); pg.wait_for_url(lambda u: u.split("#")[0] == urls[ok.BI]); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(200)
+            got = pg.evaluate("document.querySelector('.slide.cur').id")
+            check(f"{name}: and back on {two}{k}", got == two, (got, there, at_fi))
     for m in ("en", ok.BI):
-        diff = [(x, y) for x, y in zip(shape["fi"], shape[m]) if x != y]
+        diff = [(x, y) for x, y in zip(shape["fi"], shape[m]) if x[:4] != y[:4]]
         check(f"{name} {m}: the slides, reveal steps and pictures of the Finnish deck", len(shape["fi"]) == len(shape[m]) and not diff, diff[:3])
     place = "[document.querySelector('.slide.cur').id, location.hash, document.querySelectorAll('.slide.cur .f.on, .slide.cur .f.shown').length]"
     slide = next(i for i, x in enumerate(shape["fi"]) if x[1] >= 2)          # a slide with steps, one of them shown
@@ -180,7 +205,15 @@ def bilingual_browser(b, base, name):
             got = pg.evaluate("[location.search, location.hash, document.querySelector('.bar .kv-modes [aria-current]').textContent]")
             if query:
                 got[1] = got[1].split("/")[0]
-            check(f"{name}{query}: switching to {m} keeps the slide, the step and the mode", got == [query, want, ok.MODES[m][0]], (got, query, want))
+            exp = want
+            if m == ok.BI and "/" in want:                  # a split slide: the steps past the first half are the second's
+                sid, k = want[1:].split("/")
+                one = next((x[1] for x in whole if x[0] == sid), 0)
+                if f"{sid}-2" in halves and int(k) > one:
+                    two = next(x for x in whole if x[0] == f"{sid}-2")
+                    first = next(x for x in whole if x[0] == sid)
+                    exp = f"#{sid}-2/{int(k) - one + len(set(first[4]) & set(two[4]))}"
+            check(f"{name}{query}: switching to {m} keeps the slide, the step and the mode", got == [query, exp, ok.MODES[m][0]], (got, query, exp))
     for size in ({"width": 390, "height": 844}, {"width": 1280, "height": 720}):
         pg.set_viewport_size(size); pg.goto(urls[ok.BI] + "?tila=lue"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(500)
         check(f"{name} en-fi reading at {size['width']} px: no sideways scroll", pg.evaluate("document.scrollingElement.scrollWidth <= innerWidth + 1"))

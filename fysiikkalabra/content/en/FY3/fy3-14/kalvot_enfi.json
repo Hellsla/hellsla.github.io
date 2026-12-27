@@ -15,9 +15,7 @@
   },
   "ratk": {
    "class": "tight",
-   "fi": {
-    "Kaikki jää sulaa, ja $T \\approx {n:T:2}\\,{}^\\circ\\text{C}$.": ""
-   }
+   "split": "b) Energy is conserved"
   }
  }
 }

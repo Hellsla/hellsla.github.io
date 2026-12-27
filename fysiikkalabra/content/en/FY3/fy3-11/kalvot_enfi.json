@@ -11,10 +11,10 @@
   "pumppu": {
    "cols": "c37",
    "fi": {
-    "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**: $Q_1 = Q_2 + W$.": "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**.",
-    "$Q_1 = {n:Qin:2}\\,\\text{kWh}$, josta ${n:Qout:2}\\,\\text{kWh}$ ulkoilmasta.": ""
+    "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**: $Q_1 = Q_2 + W$.": "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**."
    },
-   "class": "tight"
+   "class": "tight",
+   "split": "The coefficient of performance is $3.0$ and $1.0\\,\\text{kWh}$ of electricity is used. How much heat is delivered indoors, and where does it come from?"
   }
  }
 }

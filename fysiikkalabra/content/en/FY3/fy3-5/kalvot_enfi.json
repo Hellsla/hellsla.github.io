@@ -2,12 +2,7 @@
  "slides": {
   "kooste": {
    "cols": "c73",
-   "en": {
-    "**Heat:** the transfer of energy due to a temperature difference; the amount transferred is the quantity of heat $Q$.": "**Heat:** the transfer of energy due to a temperature difference."
-   },
-   "fi": {
-    "**Lämpö:** energian siirtymistä lämpötilaeron vuoksi; siirtynyt määrä on lämpömäärä $Q$.": "**Lämpö:** energian siirtymistä lämpötilaeron vuoksi."
-   }
+   "class": "tight"
   }
  }
 }

@@ -7,14 +7,7 @@
    "cols": "c64"
   },
   "ennuste-T": {
-   "en": {
-    "$T$: $0.80\\,\\text{s} \\to 1.60\\,\\text{s}$, the amplitude does not change. The grey dashed line is the original.": "$T$: $0.80\\,\\text{s} \\to 1.60\\,\\text{s}$, the amplitude does not change.",
-    "**C:** the peaks are farther apart, and the frequency $f = \\tfrac{1}{T}$ is halved.": "**C:** the peaks are farther apart, and the frequency is halved."
-   },
-   "fi": {
-    "$T$: $0{,}80\\,\\text{s} \\to 1{,}60\\,\\text{s}$, amplitudi ei muutu. Harmaa katkoviiva on alkuperäinen.": "Amplitudi ei muutu.",
-    "**C:** huiput harvenevat, ja taajuus $f = \\tfrac{1}{T}$ puolittuu.": "**C:** huiput harvenevat, ja taajuus puolittuu."
-   }
+   "split": "**C:** the peaks are farther apart, and the frequency $f = \\tfrac{1}{T}$ is halved."
   },
   "sinimalli": {
    "cols": "c28",

@@ -5,9 +5,7 @@
   },
   "painottomuus": {
    "cols": "c55",
-   "fi": {
-    "Kuvassa $70\\,\\text{kg}$:n astronautti: paino $\\qf{F}$ on maanpinnalla ${n:G-70-surface:3}\\,\\text{N}$ ja asemalla ${n:G-70-iss:3}\\,\\text{N}$.": ""
-   }
+   "class": "tight"
   }
  }
 }

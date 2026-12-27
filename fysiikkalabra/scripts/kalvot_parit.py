@@ -9,7 +9,8 @@ slide's "same": {"left 1": "why"} says that a person has read both and the pairi
 
   python scripts/kalvot_parit.py                 how the 256 sources differ (every chapter with both languages)
   python scripts/kalvot_parit.py --report FILE   the same as a Markdown report
-"side": ["left block text", …] puts those blocks under the picture (after the right column), for a slide too tall otherwise.
+"split": "a block's English text" makes the slide two, from that block on, for a slide too full for both languages (116.3);
+the Finnish and English decks keep the one slide, and the switch keeps the place.
 """
 import collections, json, pathlib, re, sys
 
@@ -186,15 +187,33 @@ def merge(en, fi, adjust_of, name_of, notes=True):
                     elif phrases(x["math"]) != phrases(y["math"]) and phrases(y["math"]):
                         raise ValueError(f"{en['id']} {a['id']}: the formula has words; give them in {ADJUST} \"gloss\": {y['math']!r}")
                 s[side].append(block)
-        for text in own.get("side", []):        # a left block that goes under the picture, so a tall slide fits
-            hit = [n for n, x in enumerate(a.get("left", [])) if text in x.values()]
-            if not hit: raise ValueError(f"{en['id']} {a['id']}: {ADJUST} \"side\": no such block on the left: {text!r}")
-            moved = s["left"].pop(hit[0] - (len(a["left"]) - len(s["left"])))
-            s.setdefault("right", []).append(moved)
         if gloss: raise ValueError(f"{en['id']} {a['id']}: {ADJUST} gloss: no such formula: {sorted(gloss)}")
         if notes and (a.get("notes") or b.get("notes")): s["notes"] = pair(a.get("notes", ""), b.get("notes", ""))
-        out["slides"].append(s)
+        out["slides"] += split(s, a, own["split"], en["id"]) if "split" in own else [s]
     return out
+
+
+PICTURES = ("fig", "img", "options")
+
+
+def split(s, a, at, chapter):
+    """The slide `s` as two: the column's blocks from the one that holds the source string `at` go to the second. Pictures
+    and picture options stand on both, as they are (never a step of their own again); the other column's texts go along."""
+    where = next(((side, i) for side in ("left", "right") for i, x in enumerate(a.get(side, []))
+                  if at in x.values() or at in x.get("list", [])), None)
+    if not where: raise ValueError(f"{chapter} {s['id']}: {ADJUST} \"split\": no such block: {at!r}")
+    side, i = where
+    still = lambda blocks: [{**x, "f": False} for x in blocks if any(k in x for k in PICTURES)]
+    one, two = dict(s), {k: v for k, v in s.items() if k != "notes"}
+    one[side], two[side] = s[side][:i], still(s[side][:i]) + s[side][i:]
+    other = "right" if side == "left" else "left"
+    if other in s:
+        one[other] = [x for x in s[other] if any(k in x for k in PICTURES)]
+        two[other] = [x if not any(k in x for k in PICTURES) else {**x, "f": False} for x in s[other]]
+    for n, part in enumerate((one, two), 1):
+        if "title" in s: part["title"] = Pair(f"{s['title'].en} ({n}/2)", s["title"].fi)
+    two["id"], two["of"] = f"{s['id']}-2", s["id"]
+    return [one, two]
 
 
 # ---------- key terms ----------

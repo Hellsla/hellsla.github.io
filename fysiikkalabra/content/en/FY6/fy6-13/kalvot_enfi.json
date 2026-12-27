@@ -10,15 +10,7 @@
    "cols": "c64"
   },
   "ennuste-u": {
-   "class": "tight",
-   "en": {
-    "The source is disconnected and the space between the plates is filled with glass. How does the voltage change?": "Source disconnected, glass between the plates. How does the voltage change?",
-    "**B:** the charge stays the same and the capacitance becomes 5.6 times as large, so $U = \\tfrac{Q}{C}$ decreases to about ${n:koe3-lasi-U:2}\\,\\text{kV}$.": "**B:** same charge, capacitance 5.6 times as large, so $U = \\tfrac{Q}{C}$ decreases to about ${n:koe3-lasi-U:2}\\,\\text{kV}$."
-   },
-   "fi": {
-    "Lähde irrotetaan ja levyjen väli täytetään lasilla. Miten jännite muuttuu?": "Lähde irti, levyjen väliin lasi. Miten jännite muuttuu?",
-    "**B:** varaus pysyy samana ja kapasitanssi kasvaa 5,6-kertaiseksi, joten $U = \\tfrac{Q}{C}$ pienenee noin ${n:koe3-lasi-U:2}\\,\\text{kV}$:iin.": "**B:** sama varaus, kapasitanssi 5,6-kertainen, joten $U = \\tfrac{Q}{C}$ pienenee noin ${n:koe3-lasi-U:2}\\,\\text{kV}$:iin."
-   }
+   "split": "**B:** the charge stays the same and the capacitance becomes 5.6 times as large, so $U = \\tfrac{Q}{C}$ decreases to about ${n:koe3-lasi-U:2}\\,\\text{kV}$."
   }
  }
 }

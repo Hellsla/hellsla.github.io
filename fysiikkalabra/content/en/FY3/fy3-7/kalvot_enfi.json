@@ -8,12 +8,8 @@
   },
   "kaava": {
    "class": "tight",
-   "fi": {
-    "Vesi: $s = 334\\,\\text{kJ/kg}$, $\\ r = 2260\\,\\text{kJ/kg}$": "",
-    "Massan $m$ sulattamiseen:": "",
-    "Massan $m$ höyrystämiseen:": ""
-   },
-   "cols": "c73"
+   "cols": "c73",
+   "split": "Water: $s = 334\\,\\text{kJ/kg}$, $\\ r = 2260\\,\\text{kJ/kg}$"
   }
  }
 }

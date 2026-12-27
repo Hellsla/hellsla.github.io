@@ -2,22 +2,11 @@
  "slides": {
   "superpositio": {
    "cols": "c28",
-   "en": {
-    "$y$ is the displacement of the medium, $y_1$ and $y_2$ the displacements of the waves at the same place at the same moment.": "$y$ is the displacement, $y_1$ and $y_2$ the displacements of the waves at the same moment."
-   },
-   "fi": {
-    "$y$ on väliaineen poikkeama, $y_1$ ja $y_2$ aaltojen poikkeamat samassa kohdassa samalla hetkellä.": "$y$ on poikkeama, $y_1$ ja $y_2$ aaltojen poikkeamat samalla hetkellä."
-   }
+   "class": "tight"
   },
   "ratk2": {
    "cols": "c64",
-   "en": {
-    "Solution: the frequencies of a loud sound": "Solution: the frequencies"
-   },
-   "fi": {
-    "Ratkaisu: voimakkaan äänen taajuudet": "Ratkaisu: taajuudet",
-    "Voimakas ääni: $\\Delta s = n\\lambda$.": ""
-   }
+   "class": "tight"
   }
  }
 }

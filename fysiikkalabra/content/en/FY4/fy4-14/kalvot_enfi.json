@@ -13,9 +13,6 @@
   },
   "ratk1": {
    "class": "tight",
-   "en": {
-    "$\\qf{F_\\text{d}} = 2.40\\,\\text{kN} = 2400\\,\\text{N}$. Only the weight and air resistance; the positive direction is down.": "Only the weight and air resistance; the positive direction is down."
-   },
    "fi": {
     "$\\qf{F_\\text{v}} = 2{,}40\\,\\text{kN} = 2400\\,\\text{N}$. Vain paino ja ilmanvastus; suunta alas on positiivinen.": "Vain paino ja ilmanvastus; suunta alas on positiivinen.",
     "${n:ex-a-abs:3}\\,\\text{m/s}^2$ ylöspäin": "ylöspäin"

@@ -13,12 +13,7 @@
   "perushiukkaset": {
    "cols": "c37",
    "class": "tight",
-   "en": {
-    "**Fundamental particles**, or elementary particles: particles that are not known to be made of smaller parts, for example the electron and the quarks.": "**Fundamental particles**, or elementary particles: particles that are not known to be made of smaller parts."
-   },
-   "fi": {
-    "**Perushiukkaset** eli alkeishiukkaset: hiukkasia, joiden ei tiedetä koostuvan pienemmistä osista, esimerkiksi elektroni ja kvarkit.": "**Perushiukkaset** eli alkeishiukkaset: hiukkasia, joiden ei tiedetä koostuvan pienemmistä osista."
-   }
+   "split": "The **Standard Model** is the theory that tells which fundamental particles exist and how they interact."
   },
   "varaukset": {
    "cols": "c46",

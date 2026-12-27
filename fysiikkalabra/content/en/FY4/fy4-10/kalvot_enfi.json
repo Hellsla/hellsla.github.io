@@ -11,11 +11,7 @@
    "cols": "c73",
    "class": "tight",
    "fi": {
-    "Noin ${n:ex-v:2}\\,\\text{m/s}$ alkuperäiseen suuntaan": "alkuperäiseen suuntaan",
-    "b) Täysin kimmoton, suunta vaunujen liikkeen suuntaan": "b) Täysin kimmoton, suunta liikkeen suuntaan"
-   },
-   "en": {
-    "b) Perfectly inelastic, positive direction along the motion of the cars": "b) Perfectly inelastic, positive direction along the motion"
+    "Noin ${n:ex-v:2}\\,\\text{m/s}$ alkuperäiseen suuntaan": "alkuperäiseen suuntaan"
    }
   },
   "luistelijat": {

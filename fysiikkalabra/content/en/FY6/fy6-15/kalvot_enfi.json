@@ -4,10 +4,8 @@
    "cols": "c55"
   },
   "ratk": {
-   "fi": {
-    "${n:ex_I:3}\\,\\text{A} > 10\\,\\text{A}$: ylikuorma. ${n:ex_I:3}\\,\\text{A} < 16\\,\\text{A}$: ei ylikuormaa.": ""
-   },
-   "class": "tight"
+   "class": "tight",
+   "split": "b) Comparison with the fuse"
   },
   "vvs": {
    "class": "tight",

@@ -386,7 +386,8 @@ def slide(n, s, figs, deck):
     if not right: cols = f'<div class="stack one">{left}</div>'
     head = (f'<header class="bh"><span class="badge">{icon(cls if cls in ICONS else "muisti")}{label}</span><h2>{md(s["title"])}</h2>{pen_svg}</header>')
     extra = (" haspen" if pen else "") + (" k-teoria" if kind == "teoria" else "")
-    return f'<section class="slide k-{cls}{extra}{own}" id="{sid}"><div class="kbox">{head}{cols}</div>{notes}</section>'
+    of = f' data-kv-of="{s["of"]}"' if s.get("of") else ""          # the second half of a split EN+FI slide
+    return f'<section class="slide k-{cls}{extra}{own}" id="{sid}"{of}><div class="kbox">{head}{cols}</div>{notes}</section>'
 
 
 KATEX_CONFIG = r"""<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
@@ -502,6 +503,7 @@ def bilingual(path):
         for lang, deck, decimal in (("en", en, "."), ("fi", fi, "{,}")):
             nums = computed(folder if lang == "en" else fi_path.parent, deck.get("calc"))
             if lang in own: own[lang] = {fill_numbers(k, nums, decimal): fill_numbers(v, nums, decimal) if v is not None else None for k, v in own[lang].items()}
+        if "split" in own: own["split"] = fill_numbers(own["split"], computed(folder, en.get("calc")), ".")
         if "gloss" in own:
             nums = computed(fi_path.parent, fi.get("calc"))
             own["gloss"] = {fill_numbers(k, nums, "{,}"): v for k, v in own["gloss"].items()}

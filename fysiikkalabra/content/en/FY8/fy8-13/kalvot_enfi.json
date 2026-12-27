@@ -2,14 +2,12 @@
  "slides": {
   "radon": {
    "cols": "c28",
-   "class": "tight",
-   "fi": {
-    "Asuntojen viitearvo on $300\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$.": ""
-   }
+   "class": "tight"
   },
   "suojautuminen": {
-   "cols": "c73",
-   "class": "tight"
+   "cols": "c46",
+   "class": "tight",
+   "split": "**Shielding:** every half-value thickness $d_{1/2}$ halves the dose rate of gamma radiation. $d_{1/2}$ depends on the material and on the energy of the gamma radiation."
   },
   "lopuksi": {
    "cols": "c73",

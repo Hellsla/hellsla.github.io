@@ -11,10 +11,8 @@
   },
   "kokonais": {
    "cols": "c73",
-   "fi": {
-    "Kaksi rinnan: $R = \\dfrac{R_1 R_2}{R_1 + R_2}$": ""
-   },
-   "class": "tight"
+   "class": "tight",
+   "split": "In parallel:"
   }
  }
 }

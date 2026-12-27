@@ -13,9 +13,7 @@
   },
   "intensiteetti": {
    "cols": "c64",
-   "fi": {
-    "$I$ intensiteetti ($\\text{W/m}^2$)": ""
-   }
+   "class": "tight"
   }
  }
 }

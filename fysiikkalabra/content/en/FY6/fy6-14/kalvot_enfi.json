@@ -4,10 +4,7 @@
    "cols": "c64"
   },
   "kilpi": {
-   "class": "tight",
-   "fi": {
-    "Pinta-ala $60\\,\\text{cm}^2$: $\\eta = \\dfrac{0{,}92\\,\\text{W}}{6{,}0\\,\\text{W}} ≈ {n:eta:2}\\,\\%$": ""
-   }
+   "class": "tight"
   },
   "diodi": {
    "cols": "c37",

@@ -6,12 +6,7 @@
   "sovitus": {
    "cols": "c55",
    "class": "tight",
-   "en": {
-    "When a model is fitted, the points are **not joined** into a broken line: the line would follow the errors too.": "When a model is fitted, the points are **not joined**: the line would follow the errors too."
-   },
-   "fi": {
-    "Kun mallia sovitetaan, pisteitä **ei yhdistetä** murtoviivaksi: viiva seuraisi myös virheitä.": "Kun mallia sovitetaan, pisteitä **ei yhdistetä**: viiva seuraisi myös virheitä."
-   }
+   "split": "Fit **one straight line** through the middle of the set of points."
   }
  }
 }

@@ -7,12 +7,7 @@
   "fotonit": {
    "cols": "c73",
    "class": "tight",
-   "en": {
-    "The power is the number of photons per second multiplied by the energy of one photon:": ""
-   },
-   "fi": {
-    "Teho on fotonien määrä sekunnissa kertaa yhden fotonin energia:": ""
-   }
+   "split": "The power is the number of photons per second multiplied by the energy of one photon:"
   },
   "peilit": {
    "cols": "c28",
