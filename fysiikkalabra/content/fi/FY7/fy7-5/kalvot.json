@@ -18,14 +18,7 @@
     {"type": "kokeile", "id": "kentta", "title": "Aja käämi kentän läpi. Milloin syntyy jännite?", "poster": "kalvo/wholly",
      "notes": "Käynnistä. Seuraa kuvaajia: milloin jännite on nolla ja milloin ei? Vertaa ennusteeseen."},
 
-    {"type": "tilanne", "id": "faraday", "title": "Faradayn havainto (1831)", "cols": "c46",
-     "right": [{"fig": "kalvo/faraday", "f": false}],
-     "left": [
-       {"p": "Paikallaan oleva magneetti **ei** saa aikaan jännitettä, vaikka se olisi voimakas."},
-       {"p": "Liikkuva magneetti **saa**. Sisään ja ulos: neula kääntyy eri suuntiin."},
-       {"p": "Nopeampi liike ja useampi kierros: suurempi jännite."}
-     ],
-     "notes": "Sama tapahtuu, jos magneetti on paikallaan ja käämiä liikutetaan."},
+    {"type": "havainnoi", "id": "faraday", "title": "Faradayn havainto (1831)", "layout": "hero", "left": [{"p": "Magneetti työnnetään käämiin. **Mitä mittari näyttää?**", "f": false}, {"fig": "kalvo/induce", "f": false}, {"p": "Jännite syntyy vain, kun magneetti tai käämi **liikkuu**. Nopeampi liike: suurempi jännite.", "f": "g5"}, {"read": true, "fig": "kalvo/faraday"}, {"read": true, "p": "Paikallaan oleva magneetti ei saa aikaan jännitettä, vaikka se olisi voimakas. Liikkuva magneetti saa: sisään ja ulos neula kääntyy eri suuntiin. Nopeampi liike ja useampi kierros antavat suuremman jännitteen."}], "notes": "Kysy ennen jokaista klikkausta, mihin suuntaan neula kääntyy. Sama tapahtuu, jos magneetti on paikallaan ja käämiä liikutetaan. Tee koe oikealla käämillä ja mittarilla, jos on."},
 
     {"type": "muistiinpano", "id": "induktio", "pen": true, "title": "Sähkömagneettinen induktio", "cols": "c46",
      "left": [
@@ -65,16 +58,7 @@
      "right": [{"fig": "kalvo/law", "f": false}],
      "notes": "Jos vuo muuttuu tasaisesti, jännite on vakio ja merkitään $e$. Suuntaa käsitellään luvussa Lenzin laki ja pyörrevirrat."},
 
-    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "Jännite riippuu vuon kuvaajan jyrkkyydestä", "cols": "c46",
-     "left": [
-       {"p": "Käämi ($N = 10$) kulkee kenttäalueen läpi.", "f": false},
-       {"p": "$\\Delta\\Phi : \\Delta t$ on kuvaajan $(t, \\Phi)$ **kulmakerroin**, ja $e = -N \\cdot \\text{kulmakerroin}$.", "f": "e"},
-       {"p": "Vuo kasvaa: jännite on vakio."},
-       {"p": "Vuo suurimmillaan mutta vakio: jännite **nolla**."},
-       {"p": "Vuo pienenee: yhtä suuri, vastakkaismerkkinen jännite."}
-     ],
-     "right": [{"fig": "kalvo/graph", "f": false}],
-     "notes": "Kysy ennen paljastusta, millainen jännitekuvaaja on. Jännite ei riipu vuon suuruudesta vaan siitä, kuinka jyrkästi vuo muuttuu."},
+    {"type": "tulkitse", "id": "kuvaaja", "pen": false, "title": "Jännite riippuu vuon kuvaajan jyrkkyydestä", "layout": "hero", "left": [{"p": "Millä aikaväleillä käämiin syntyy induktiojännite?", "f": false}, {"fig": "kalvo/graph", "f": false}], "notes": "Kysy ennen paljastusta: millä väleillä on jännite, ja mikä on sen etumerkki? Moni ajattelee, että suuri vuo antaa suuren jännitteen: väli C on vastaesimerkki. Vuo lasketaan paperiin päin positiiviseksi, jolloin positiivinen kierto on myötäpäivään. Suunnan perustelu (Lenzin laki) on seuraavassa luvussa."},
 
     {"type": "kokeile", "id": "vauhti", "title": "Vauhti $0{,}10 \\to 0{,}20\\,\\text{m/s}$. Mitä jännitteelle ja sen kestolle käy?", "poster": "kalvo/graph",
      "notes": "Aja vauhdilla $0{,}10\\,\\text{m/s}$ ja $0{,}20\\,\\text{m/s}$; kysy ennuste ensin. Jännite kaksinkertaistuu ja kesto puolittuu. Kokeile sitten Kierroksia $5$ ja $20$."},

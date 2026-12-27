@@ -18,14 +18,7 @@
     {"type": "kokeile", "id": "kentta", "title": "Drive the coil through the field. When is there a voltage?", "poster": "kalvo/wholly",
      "notes": "Press Start. Follow the graphs: when is the voltage zero and when not? Compare with your prediction."},
 
-    {"type": "tilanne", "id": "faraday", "title": "Faraday's observation (1831)", "cols": "c46",
-     "right": [{"fig": "kalvo/faraday", "f": false}],
-     "left": [
-       {"p": "A magnet at rest does **not** produce a voltage, even if it is strong."},
-       {"p": "A moving magnet **does**. In and out: the needle deflects in opposite directions."},
-       {"p": "Faster motion and more turns: a greater voltage."}
-     ],
-     "notes": "The same happens if the magnet is at rest and the coil is moved."},
+    {"type": "havainnoi", "id": "faraday", "title": "Faraday's observation (1831)", "layout": "hero", "left": [{"p": "A magnet is pushed into a coil. **What does the meter show?**", "f": false}, {"fig": "kalvo/induce", "f": false}, {"p": "A voltage appears only while the magnet or the coil **moves**. Faster motion: a greater voltage.", "f": "g5"}, {"read": true, "fig": "kalvo/faraday"}, {"read": true, "p": "A magnet at rest does not produce a voltage, even if it is strong. A moving magnet does: in and out, the needle deflects in opposite directions. Faster motion and more turns give a greater voltage."}], "notes": "Before each click, ask which way the needle deflects. The same happens if the magnet is at rest and the coil is moved. Do the experiment with a real coil and meter if you have them."},
 
     {"type": "muistiinpano", "id": "induktio", "pen": true, "title": "Electromagnetic induction", "cols": "c46",
      "left": [
@@ -65,16 +58,7 @@
      "right": [{"fig": "kalvo/law", "f": false}],
      "notes": "If the flux changes steadily, the voltage is constant and written $e$. The direction is discussed in the chapter Lenz's law and eddy currents."},
 
-    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "The voltage depends on how steep the flux graph is", "cols": "c46",
-     "left": [
-       {"p": "A coil ($N = 10$) passes through a region of field.", "f": false},
-       {"p": "$\\Delta\\Phi : \\Delta t$ is the **slope** of the graph $(t, \\Phi)$, and $e = -N \\cdot \\text{slope}$.", "f": "e"},
-       {"p": "Flux grows: the voltage is constant."},
-       {"p": "Flux greatest but constant: the voltage is **zero**."},
-       {"p": "Flux decreases: an equal voltage of opposite sign."}
-     ],
-     "right": [{"fig": "kalvo/graph", "f": false}],
-     "notes": "Before the reveal, ask what the voltage graph looks like. The voltage depends not on the size of the flux but on how steeply it changes."},
+    {"type": "tulkitse", "id": "kuvaaja", "pen": false, "title": "The voltage depends on how steep the flux graph is", "layout": "hero", "left": [{"p": "In which time intervals is a voltage induced in the coil?", "f": false}, {"fig": "kalvo/graph", "f": false}], "notes": "Before the reveal, ask: in which intervals is there a voltage, and what is its sign? Many think a large flux gives a large voltage: interval C is the counterexample. Flux into the page is counted positive, so the positive sense is clockwise. The reason for the direction (Lenz's law) is in the next chapter."},
 
     {"type": "kokeile", "id": "vauhti", "title": "Speed $0.10 \\to 0.20\\,\\text{m/s}$. What happens to the voltage and its duration?", "poster": "kalvo/graph",
      "notes": "Run at $0.10\\,\\text{m/s}$ and $0.20\\,\\text{m/s}$; ask for a prediction first. The voltage doubles and the duration halves. Then try Turns $5$ and $20$."},
