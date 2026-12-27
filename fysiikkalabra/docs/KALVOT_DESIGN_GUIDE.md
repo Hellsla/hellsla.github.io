@@ -42,6 +42,9 @@ Esimerkit ovat pilotista FY1.3 (`content/fi/FY1/fy1-3/kalvot.json`).
 - `compare`: `left` on [kuva, teksti, kuva, teksti] ja parit asettuvat vierekkäin. Esim. `virheet`.
 - `side`: vähän sanoja suurella kuvan vieressä. Esim. `suhteellinen`, `lukema`.
 - `graph`: kuvaaja saa kolme neljäsosaa, kysymys viereen (ei vielä pilotissa fy1-3).
+  Kaksi tahdissa etenevää kuvaajaa: kaksi `fig`-lohkoa `right`-listassa päällekkäin; sama `data-f` (`g1`, `g2`) kummankin
+  SVG:ssä paljastaa osat yhtä aikaa, `data-until="g1"` väistyy, ja taaksepäin selatessa kaikki palautuu (testi
+  `graph_pair`, `test_oppituntikalvot.py`).
 
 ## Vaiheittainen paljastaminen
 - Lohko on oma vaiheensa; `"f": false` näkyy heti, `"f": "g1"` ryhmittää.

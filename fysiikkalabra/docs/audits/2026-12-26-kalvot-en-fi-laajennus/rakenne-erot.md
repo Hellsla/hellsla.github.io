@@ -19,7 +19,4 @@
 - fy8-6 `led` right 1: The same picture from another figure file.
 - fy8-6 `spektrit` right 1: The same picture from another figure file.
 - fy9-aallot `aani` left 4: EN writes f ≠ f0, FI says the frequency differs.
-- fy9-liike `virhe-radasta` left 2: The same line; FI reveals it as step v, EN as its own step.
-- fy9-liike `virhe-etumerkki` left 2: The same line; FI reveals it as step v, EN as its own step.
-- fy9-liike `virhe-laki` left 2: The same line; FI reveals it as step v, EN as its own step.
 - fy9-voimat `rajanopeus` left 2: EN writes ΣF = mg − Fv inside the sentence; FI has it on its own line.
