@@ -381,7 +381,7 @@
      "f": false
     }
    ],
-   "notes": "Why bubbles are not crushed: the pressure inside them is the saturated vapour pressure, which at the boiling point equals the outside pressure. Do not skip: the condition for boiling.",
+   "notes": "Why bubbles are not crushed: the pressure inside them is the saturated vapour pressure, which at the boiling point equals the external pressure. Do not skip: the condition for boiling.",
    "layout": "side",
    "pen": true
   },
