@@ -2,7 +2,6 @@
  "id": "fy3-7",
  "title": "Changes of state",
  "calc": {
-  "ratio": "2260/334",
   "r_ex": "1000*300/0.128/1000000",
   "dm_tab": "1000*300/2260000",
   "rh": "100*1.227/2.339"
@@ -27,11 +26,7 @@
    "box": "Predict",
    "left": [
     {
-     "p": "The same heater, the same power: first ice at $0\\,{}^\\circ\\text{C}$ melts, and later the same amount of water boils away completely.",
-     "f": false
-    },
-    {
-     "p": "All the energy goes into the substance.",
+     "p": "Same heater: ice at $0\\,{}^\\circ\\text{C}$ melts, then that water boils away.",
      "f": false
     },
     {
@@ -56,38 +51,30 @@
      "p": "**D:** boiling takes about seven times as long as melting."
     }
    ],
-   "notes": "Everyone chooses and gives a reason using particles before the reveal. Assumption: all the energy of the heater goes into the substance."
+   "notes": "Everyone chooses and gives a reason using particles before the reveal. Assumption: all the energy of the heater goes into the substance. All the heater's energy goes into the substance.",
+   "layout": "pick"
   },
   {
    "type": "muistiinpano",
    "id": "olomuodot",
    "title": "States of matter and changes of state",
-   "cols": "c46",
    "left": [
     {
-     "p": "The states of matter are **solid**, **liquid** and **gas**.",
+     "p": "A change of state changes the particles' **interactions**.",
      "f": false
     },
     {
-     "p": "In a **change of state**, the interactions between the particles change. The particles themselves do not change."
-    },
-    {
-     "p": "melting ↔ freezing"
-    },
-    {
-     "p": "vaporisation ↔ condensation"
-    },
-    {
-     "p": "**Sublimation:** from solid straight to gas."
-    }
-   ],
-   "right": [
-    {
-     "fig": "fy3-7/micro-model",
+     "fig": "kalvo/states",
+     "narrow": "kalvo/states-n",
      "f": false
+    },
+    {
+     "read": true,
+     "p": "**Sublimation** is the change from solid straight to gas."
     }
    ],
-   "notes": "When water boils, the chemical bonds inside the water molecules do not break."
+   "notes": "When water boils, the chemical bonds inside the water molecules do not break.",
+   "layout": "hero"
   },
   {
    "type": "havainnoi",
@@ -140,10 +127,10 @@
    "type": "muistiinpano",
    "id": "kaava",
    "title": "Latent heat of fusion and vaporisation",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
-     "p": "To melt a mass $m$:",
+     "p": "Melting:",
      "f": false
     },
     {
@@ -152,7 +139,7 @@
      "f": false
     },
     {
-     "p": "To vaporise a mass $m$:"
+     "p": "Vaporising:"
     },
     {
      "math": "Q = rm",
@@ -171,29 +158,22 @@
       ],
       [
        "$s$",
-       "specific latent heat of fusion (J/kg)"
+       "specific latent heat of fusion (J/kg)\u200b"
       ],
       [
        "$r$",
-       "specific latent heat of vaporisation (J/kg)"
+       "specific latent heat of vaporisation (J/kg)\u200b"
       ]
      ]
-    },
-    {
-     "p": "Water: $s = 334\\,\\text{kJ/kg}$, $\\ r = 2260\\,\\text{kJ/kg}$"
-    },
-    {
-     "p": "$\\dfrac{r}{s} \\approx {n:ratio:2}$: that is why boiling takes so long."
     }
    ],
    "right": [
     {
-     "img": "pics/fy3/la-palma-eruption.webp",
-     "alt": "Glowing lava in a volcanic eruption at night.",
+     "fig": "kalvo/sr",
      "f": false
     }
    ],
-   "notes": "The same $Q$ is released when the substance freezes (lava) or condenses."
+   "notes": "Water: $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$. The same $Q$ is released when a substance freezes (lava) or condenses. At the same power, boiling takes about seven times as long as melting."
   },
   {
    "type": "pohdi",
@@ -235,7 +215,8 @@
      "p": "On the horizontal parts there is no temperature change $\\Delta T$."
     }
    ],
-   "notes": "Recap: $c$ is the specific heat capacity. Ask: why are the parts for ice and steam steeper than the part for water? (Their $c$ is about half as large.) Schematic: the lengths of the horizontal parts are not to scale."
+   "notes": "Recap: $c$ is the specific heat capacity. Ask: why are the parts for ice and steam steeper than the part for water? (Their $c$ is about half as large.) Schematic: the lengths of the horizontal parts are not to scale.",
+   "cols": "c64"
   },
   {
    "type": "kokeile",
@@ -294,7 +275,7 @@
      "h": "b) Solve for the mass"
     },
     {
-     "math": "\\Delta m = \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\approx {n:dm_tab:3}\\,\\text{kg}"
+     "math": "\\begin{aligned}\\Delta m &= \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\\\ &\\approx {n:dm_tab:3}\\,\\text{kg}\\end{aligned}"
     },
     {
      "answer": "$r \\approx {n:r_ex:3}\\,\\text{MJ/kg}$ and $\\Delta m \\approx {n:dm_tab:3}\\,\\text{kg}$"
@@ -316,7 +297,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "A **phase diagram** shows the state of a substance at different temperatures and pressures.",
+     "p": "**Phase diagram:** the state at each temperature and pressure.",
      "f": false
     },
     {
@@ -324,10 +305,10 @@
      "f": false
     },
     {
-     "p": "A higher pressure **raises the boiling point** above $100\\,{}^\\circ\\text{C}$: the water is hotter."
+     "p": "Higher pressure **raises the boiling point**: the water is hotter."
     },
     {
-     "p": "On a mountain the pressure is lower, and water boils below $100\\,{}^\\circ\\text{C}$."
+     "p": "On a mountain water boils below $100\\,{}^\\circ\\text{C}$."
     }
    ],
    "right": [
@@ -343,18 +324,18 @@
    "id": "kyllainen",
    "title": "The amount of liquid no longer changes. Have the particles stopped?",
    "box": "Think",
-   "cols": "c64",
+   "cols": "c55",
    "left": [
     {
-     "p": "Liquid has been in a closed vessel at a constant temperature for a long time.",
+     "p": "Liquid has been in a closed vessel for a long time.",
      "f": false
     },
     {
-     "p": "**No.** In a unit of time, as many particles vaporise as condense: a **dynamic equilibrium**.",
+     "p": "**No.** As many vaporise as condense: **dynamic equilibrium**.",
      "f": "g1"
     },
     {
-     "p": "The vapour is then **saturated**, and its pressure is the saturated vapour pressure."
+     "p": "The vapour is then **saturated**."
     }
    ],
    "right": [
@@ -373,17 +354,18 @@
    "cols": "c46",
    "left": [
     {
-     "p": "The saturated vapour pressure rises quickly as the temperature rises.",
+     "p": "Saturated vapour pressure rises quickly.",
      "f": false
     },
     {
-     "p": "A liquid **boils** when its saturated vapour pressure equals the external pressure."
+     "p": "A liquid **boils** when its saturated vapour pressure equals the outside pressure."
     },
     {
-     "p": "Then the vapour bubbles formed inside the liquid are not crushed."
+     "p": "Water: $101.3\\,\\text{kPa}$ only at $100\\,{}^\\circ\\text{C}$."
     },
     {
-     "p": "For water, $101.3\\,\\text{kPa}$ is reached at $100\\,{}^\\circ\\text{C}$."
+     "p": "Then the vapour bubbles formed inside the liquid are not crushed.",
+     "read": true
     }
    ],
    "right": [
@@ -391,7 +373,8 @@
      "fig": "kalvo/vapour-curve",
      "f": false
     }
-   ]
+   ],
+   "notes": "Why bubbles are not crushed: the pressure inside them is the saturated vapour pressure, which at the boiling point equals the outside pressure."
   },
   {
    "type": "ennusta",
@@ -464,8 +447,8 @@
    "left": [
     {
      "list": [
-      "In a change of state, the **interactions** between the particles change.",
-      "At constant pressure, the temperature of a pure substance then does not change.",
+      "A change of state changes the interactions.",
+      "Pure substance, constant pressure: temperature stays.",
       "Melting $Q = sm$, vaporisation $Q = rm$.",
       "The boiling point depends on **pressure**."
      ]
@@ -476,7 +459,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/winter",
+     "fig": "kalvo/summary",
      "f": false
     }
    ],

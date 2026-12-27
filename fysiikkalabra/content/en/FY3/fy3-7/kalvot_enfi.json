@@ -1,17 +1,11 @@
 {
  "slides": {
-  "kosteus": {
-   "cols": "c73"
-  },
-  "kooste": {
-   "cols": "c64"
-  },
   "kaava": {
    "class": "tight",
-   "cols": "c73",
-   "side": [
-    "$\\dfrac{r}{s} \\approx {n:ratio:2}$: that is why boiling takes so long."
-   ]
+   "cols": "c55"
+  },
+  "ratk1": {
+   "class": "tight"
   }
  }
 }

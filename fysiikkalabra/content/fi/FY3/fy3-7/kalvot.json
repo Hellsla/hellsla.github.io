@@ -2,7 +2,6 @@
  "id": "fy3-7",
  "title": "Olomuodon muutokset",
  "calc": {
-  "ratio": "2260/334",
   "r_ex": "1000*300/0.128/1000000",
   "dm_tab": "1000*300/2260000",
   "rh": "100*1.227/2.339"
@@ -27,11 +26,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Sama kuumennin, sama teho: ensin $0\\,{}^\\circ\\text{C}$:n jää sulaa, ja myöhemmin sama vesimäärä kiehuu kokonaan pois.",
-     "f": false
-    },
-    {
-     "p": "Kaikki energia siirtyy aineeseen.",
+     "p": "Sama kuumennin: $0\\,{}^\\circ\\text{C}$:n jää sulaa, sitten sama vesi kiehuu pois.",
      "f": false
     },
     {
@@ -56,38 +51,30 @@
      "p": "**D:** kiehuminen kestää noin seitsemän kertaa kauemmin kuin sulaminen."
     }
    ],
-   "notes": "Jokainen valitsee ja perustelee hiukkasten avulla ennen paljastusta. Oletus: kuumentimen energia siirtyy kokonaan aineeseen."
+   "notes": "Jokainen valitsee ja perustelee hiukkasten avulla ennen paljastusta. Oletus: kuumentimen energia siirtyy kokonaan aineeseen. Kaikki kuumentimen energia siirtyy aineeseen.",
+   "layout": "pick"
   },
   {
    "type": "muistiinpano",
    "id": "olomuodot",
    "title": "Olomuodot ja olomuodon muutos",
-   "cols": "c46",
    "left": [
     {
-     "p": "Aineen olomuodot ovat **kiinteä**, **neste** ja **kaasu**.",
+     "p": "Muutoksessa hiukkasten **vuorovaikutukset** muuttuvat.",
      "f": false
     },
     {
-     "p": "**Olomuodon muutoksessa** hiukkasten keskinäiset vuorovaikutukset muuttuvat. Hiukkaset itse eivät muutu."
-    },
-    {
-     "p": "sulaminen ↔ jähmettyminen"
-    },
-    {
-     "p": "höyrystyminen ↔ tiivistyminen"
-    },
-    {
-     "p": "**Sublimoituminen:** kiinteästä suoraan kaasuksi."
-    }
-   ],
-   "right": [
-    {
-     "fig": "fy3-7/micro-model",
+     "fig": "kalvo/states",
+     "narrow": "kalvo/states-n",
      "f": false
+    },
+    {
+     "read": true,
+     "p": "**Sublimoituminen** on muutos kiinteästä suoraan kaasuksi."
     }
    ],
-   "notes": "Kun vesi kiehuu, vesimolekyylien sisäiset kemialliset sidokset eivät katkea."
+   "notes": "Kun vesi kiehuu, vesimolekyylien sisäiset kemialliset sidokset eivät katkea.",
+   "layout": "hero"
   },
   {
    "type": "havainnoi",
@@ -140,10 +127,10 @@
    "type": "muistiinpano",
    "id": "kaava",
    "title": "Sulamis- ja höyrystymislämpö",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
-     "p": "Massan $m$ sulattamiseen:",
+     "p": "Sulattaminen:",
      "f": false
     },
     {
@@ -152,7 +139,7 @@
      "f": false
     },
     {
-     "p": "Massan $m$ höyrystämiseen:"
+     "p": "Höyrystäminen:"
     },
     {
      "math": "Q = rm",
@@ -175,25 +162,18 @@
       ],
       [
        "$r$",
-       "ominaishöyrystymislämpö (J/kg)"
+       "ominais\u00adhöyrystymis\u00adlämpö (J/kg)"
       ]
      ]
-    },
-    {
-     "p": "Vesi: $s = 334\\,\\text{kJ/kg}$, $\\ r = 2260\\,\\text{kJ/kg}$"
-    },
-    {
-     "p": "$\\dfrac{r}{s} \\approx {n:ratio:2}$: siksi kiehuminen kestää niin kauan."
     }
    ],
    "right": [
     {
-     "img": "pics/fy3/la-palma-eruption.webp",
-     "alt": "Hehkuvaa laavaa yöllisessä tulivuorenpurkauksessa.",
+     "fig": "kalvo/sr",
      "f": false
     }
    ],
-   "notes": "Sama $Q$ vapautuu, kun aine jähmettyy (laava) tai tiivistyy."
+   "notes": "Vesi: $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$. Sama $Q$ vapautuu, kun aine jähmettyy (laava) tai tiivistyy. Kiehuminen kestää tällä teholla noin seitsemän kertaa niin kauan kuin sulaminen."
   },
   {
    "type": "pohdi",
@@ -235,7 +215,8 @@
      "p": "Vaakasuorilla osilla ei ole lämpötilan muutosta $\\Delta T$."
     }
    ],
-   "notes": "Kertaa: $c$ on ominaislämpökapasiteetti. Kysy: miksi jään ja höyryn osat ovat jyrkempiä kuin veden? (Niiden $c$ on noin puolet pienempi.) Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa."
+   "notes": "Kertaa: $c$ on ominaislämpökapasiteetti. Kysy: miksi jään ja höyryn osat ovat jyrkempiä kuin veden? (Niiden $c$ on noin puolet pienempi.) Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa.",
+   "cols": "c64"
   },
   {
    "type": "kokeile",
@@ -294,7 +275,7 @@
      "h": "b) Ratkaistaan massa"
     },
     {
-     "math": "\\Delta m = \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\approx {n:dm_tab:3}\\,\\text{kg}"
+     "math": "\\begin{aligned}\\Delta m &= \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\\\ &\\approx {n:dm_tab:3}\\,\\text{kg}\\end{aligned}"
     },
     {
      "answer": "$r \\approx {n:r_ex:3}\\,\\text{MJ/kg}$ ja $\\Delta m \\approx {n:dm_tab:3}\\,\\text{kg}$"
@@ -316,7 +297,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "**Faasikaavio** näyttää olomuodon eri lämpötiloissa ja paineissa.",
+     "p": "**Faasikaavio:** olomuoto eri lämpötiloissa ja paineissa.",
      "f": false
     },
     {
@@ -324,10 +305,10 @@
      "f": false
     },
     {
-     "p": "Suurempi paine **nostaa kiehumispisteen** yli $100\\,{}^\\circ\\text{C}$:n: vesi on kuumempaa."
+     "p": "Suurempi paine **nostaa kiehumispistettä**: vesi on kuumempaa."
     },
     {
-     "p": "Vuorella paine on pienempi, ja vesi kiehuu alle $100\\,{}^\\circ\\text{C}$:ssa."
+     "p": "Vuorella vesi kiehuu alle $100\\,{}^\\circ\\text{C}$:ssa."
     }
    ],
    "right": [
@@ -343,18 +324,18 @@
    "id": "kyllainen",
    "title": "Nesteen määrä ei enää muutu. Pysähtyivätkö hiukkaset?",
    "box": "Pohdi",
-   "cols": "c64",
+   "cols": "c55",
    "left": [
     {
-     "p": "Nestettä on ollut pitkään suljetussa astiassa vakiolämpötilassa.",
+     "p": "Neste on ollut pitkään suljetussa astiassa.",
      "f": false
     },
     {
-     "p": "**Eivät.** Aikayksikössä höyrystyy yhtä monta hiukkasta kuin tiivistyy: **dynaaminen tasapaino**.",
+     "p": "**Eivät.** Yhtä moni höyrystyy kuin tiivistyy: **dynaaminen tasapaino**.",
      "f": "g1"
     },
     {
-     "p": "Höyry on silloin **kylläistä**, ja sen paine on kylläisen höyryn paine."
+     "p": "Höyry on silloin **kylläistä**."
     }
    ],
    "right": [
@@ -373,17 +354,18 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Kylläisen höyryn paine kasvaa nopeasti, kun lämpötila nousee.",
+     "p": "Kylläisen höyryn paine kasvaa nopeasti.",
      "f": false
     },
     {
-     "p": "Neste **kiehuu**, kun sen kylläisen höyryn paine on yhtä suuri kuin ulkopaine."
+     "p": "Neste **kiehuu**, kun kylläisen höyryn paine on yhtä suuri kuin ulkopaine."
     },
     {
-     "p": "Silloin nesteen sisään syntyneet höyrykuplat eivät painu kasaan."
+     "p": "Vesi: $101{,}3\\,\\text{kPa}$ vasta $100\\,{}^\\circ\\text{C}$:ssa."
     },
     {
-     "p": "Vedellä $101{,}3\\,\\text{kPa}$ saavutetaan $100\\,{}^\\circ\\text{C}$:ssa."
+     "p": "Silloin nesteen sisään syntyneet höyrykuplat eivät painu kasaan.",
+     "read": true
     }
    ],
    "right": [
@@ -391,7 +373,8 @@
      "fig": "kalvo/vapour-curve",
      "f": false
     }
-   ]
+   ],
+   "notes": "Miksi höyrykuplat eivät painu kasaan: kuplan sisällä paine on kylläisen höyryn paine, joka kiehumispisteessä on ulkopaineen suuruinen."
   },
   {
    "type": "ennusta",
@@ -464,8 +447,8 @@
    "left": [
     {
      "list": [
-      "Olomuodon muutoksessa hiukkasten **vuorovaikutukset** muuttuvat.",
-      "Vakiopaineessa puhtaan aineen lämpötila ei silloin muutu.",
+      "Olomuodon muutos muuttaa vuorovaikutuksia.",
+      "Puhdas aine, vakiopaine: lämpötila pysyy.",
       "Sulaminen $Q = sm$, höyrystyminen $Q = rm$.",
       "Kiehumispiste riippuu **paineesta**."
      ]
@@ -476,7 +459,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/winter",
+     "fig": "kalvo/summary",
      "f": false
     }
    ],

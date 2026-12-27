@@ -163,25 +163,97 @@ def ladder(narrow=False):
     y0 = 500
     ys = [y0, y0 - 334 * k, y0 - 753 * k, y0 - 3013 * k]
     for y, name in zip(ys, (r"\text{jää }0\,{}^\circ\text{C}", r"\text{vesi }0\,{}^\circ\text{C}", r"\text{vesi }100\,{}^\circ\text{C}", r"\text{höyry }100\,{}^\circ\text{C}")):
-        f.line(100, y, 470, y, INK, 5)
+        f.line(75, y, 495, y, INK, 5)
     f.tex(280, ys[0] + 30, r"\text{jää }0\,{}^\circ\text{C}", "middle", INK, 34, 260)
     f.tex(280, ys[1] - 0 - 24, r"\text{vesi }0\,{}^\circ\text{C}", "middle", INK, 34, 260)
     f.tex(280, ys[2] - 24, r"\text{vesi }100\,{}^\circ\text{C}", "middle", INK, 34, 260)
     f.tex(280, ys[3] - 26, r"\text{höyry }100\,{}^\circ\text{C}", "middle", INK, 34, 320)
-    f.block_arrow(130, ys[0], 130, ys[1] + 2, HEAT, 22, 44, 24)
-    f.block_arrow(130, ys[2], 130, ys[3] + 2, HEAT, 22, 44, 30)
-    f.tex(95, (ys[0] + ys[1]) / 2, r"334", "end", HOT, 34, 100)
-    f.tex(95, (ys[2] + ys[3]) / 2, r"2260", "end", HOT, 34, 110)
-    if not narrow: f.tex(95, (ys[2] + ys[3]) / 2 + 48, r"\text{sitoo}", "end", HOT, 34, 170)
+    f.block_arrow(105, ys[0], 105, ys[1] + 2, HEAT, 22, 44, 24)
+    f.block_arrow(105, ys[2], 105, ys[3] + 2, HEAT, 22, 44, 30)
+    f.tex(70, (ys[0] + ys[1]) / 2, r"334", "end", HOT, 34, 100)
+    f.tex(70, (ys[2] + ys[3]) / 2, r"2260", "end", HOT, 34, 110)
+    if not narrow: f.tex(70, (ys[2] + ys[3]) / 2 + 48, r"\text{sitoo}", "end", HOT, 34, 170)
     f.add('<g class="f" data-f="g1">')
-    f.block_arrow(440, ys[1], 440, ys[0] - 2, COLD, 22, 44, 24)
-    f.block_arrow(440, ys[3], 440, ys[2] - 2, COLD, 22, 44, 30)
-    f.tex(475, (ys[0] + ys[1]) / 2, r"334", "start", COLD, 34, 100)
-    f.tex(475, (ys[2] + ys[3]) / 2, r"2260", "start", COLD, 34, 110)
-    if not narrow: f.tex(475, (ys[2] + ys[3]) / 2 + 48, r"\text{vapauttaa}", "start", COLD, 34, 190)
+    f.block_arrow(465, ys[1], 465, ys[0] - 2, COLD, 22, 44, 24)
+    f.block_arrow(465, ys[3], 465, ys[2] - 2, COLD, 22, 44, 30)
+    f.tex(500, (ys[0] + ys[1]) / 2, r"334", "start", COLD, 34, 100)
+    f.tex(500, (ys[2] + ys[3]) / 2, r"2260", "start", COLD, 34, 110)
+    if not narrow: f.tex(500, (ys[2] + ys[3]) / 2 + 48, r"\text{vapauttaa}", "start", COLD, 34, 190)
     f.add("</g>")
     f.tex(620, ys[0] + (95 if narrow else 30), r"\text{kJ / 1 kg}", "end", MUTED, 30, 170)
     return re.sub(r'viewBox="[^"]*"', 'viewBox="-90 0 820 %d"' % f.h, f.svg(), count=1)
+
+
+def _state_box(f, x, y, state, name):
+    """One state as particles in a box 200 wide: order, disorder, far apart (the same three pictures as on the page)."""
+    f.rect(x, y, 200, 200, GLASS, INK, 4, 10)
+    if state == "solid":
+        pts = [(x + 46 + 36 * i, y + 62 + 36 * j) for j in range(4) for i in range(4)]
+    elif state == "liquid":
+        pts = [(x + a, y + b) for a, b in ((24, 178), (58, 180), (92, 176), (126, 180), (160, 177), (184, 154), (40, 148), (75, 150), (110, 146), (145, 152), (24, 120), (58, 118), (94, 114), (128, 118), (165, 124), (76, 86))]
+    else:
+        pts = [(x + a, y + b) for a, b in ((30, 30), (100, 24), (172, 40), (60, 80), (142, 92), (26, 130), (102, 128), (176, 150), (62, 176), (138, 180))]
+    for cx, cy in pts:
+        f.circle(cx, cy, 15, WHITE, WATER, 3)
+    f.tex(x + 100, y + 232, name, "middle", INK, 36, 200)
+
+
+def states(narrow=False):
+    """Three states and the changes between them, both directions: warm arrows bind energy, cold arrows release it."""
+    f = Fig("k37-statesn" if narrow else "k37-states", 1230 if narrow else 470, "Kolme olomuotoa hiukkaskuvina: kiinteä, neste ja kaasu. Nuolet: sulaminen ja höyrystyminen sitovat energiaa, jähmettyminen ja tiivistyminen vapauttavat sitä, sublimoituminen vie kiinteästä suoraan kaasuksi.", width=640 if narrow else 1180, size=32)
+    names = (("solid", r"\text{kiinteä}"), ("liquid", r"\text{neste}"), ("gas", r"\text{kaasu}"))
+    for k, (state, name) in enumerate(names):
+        _state_box(f, *((220, 20 + 440 * k) if narrow else (20 + 470 * k, 150)), state, name)
+    changes = ((r"\text{sulaminen}", r"\text{jähmettyminen}"), (r"\text{höyrystyminen}", r"\text{tiivistyminen}"))
+    for k, (up, down) in enumerate(changes):
+        f.add(f'<g class="f" data-f="g{k + 1}">')
+        if narrow:
+            y = 275 + 440 * k
+            f.block_arrow(60, y, 60, y + 160, HEAT, 16, 36, 30)
+            f.block_arrow(130, y + 160, 130, y, COLD, 16, 36, 30)
+            f.tex(175, y + 40, up, "start", HOT, 32, 460)
+            f.tex(175, y + 120, down, "start", COLD, 32, 460)
+        else:
+            x = 232 + 470 * k
+            f.block_arrow(x, 215, x + 246, 215, HEAT, 18, 40, 34)
+            f.block_arrow(x + 246, 285, x, 285, COLD, 18, 40, 34)
+            f.tex(x + 123, 175, up, "middle", HOT, 32, 250)
+            f.tex(x + 123, 326, down, "middle", COLD, 32, 260)
+        f.add("</g>")
+    f.add('<g class="f" data-f="g3">')
+    if narrow:
+        f.path("M430,110 C630,200 630,860 430,950", "none", HEAT, 8)
+        f.block_arrow(465, 925, 422, 955, HEAT, 8, 34, 30)
+        f.tex(320, 1190, r"\text{sublimoituminen}", "middle", HOT, 30, 500)
+    else:
+        f.path("M130,140 C340,10 840,10 1045,135", "none", HEAT, 9)
+        f.block_arrow(1020, 118, 1058, 146, HEAT, 9, 36, 32)
+        f.tex(590, 34, r"\text{sublimoituminen}", "middle", HOT, 32, 300, bg=True)
+    f.add("</g>")
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="-60 0 740 1230"', f.svg(), count=1) if narrow else f.svg()
+
+
+def sr():
+    """The two latent heats of water as bars on one true scale."""
+    f = Fig("k37-sr", 500, "Kaksi pylvästä samalla asteikolla yhdelle kilogrammalle vettä: sulattamiseen tarvitaan 334 kJ ja höyrystämiseen 2260 kJ, noin seitsemän kertaa enemmän.", width=520, size=34)
+    base, k = 400, 330 / 2260
+    f.line(20, base, 500, base, INK, 4)
+    for x, v, col, name in ((140, 334, ICE, r"\text{sulaminen}"), (370, 2260, HEAT_LIGHT, r"\text{höyrystyminen}")):
+        f.rect(x - 70, base - v * k, 140, v * k, col, INK, 4)
+        f.tex(x, base - v * k - 28, fi(v) + r"\,\text{kJ}", "middle", INK, 36, 200)
+        f.tex(x, base + 36, name, "middle", INK, 34, 240)
+    f.tex(140, 150, r"\dfrac{r}{s}\approx " + fi(2260 / 334, 1), "middle", HOT, 40, 220)
+    f.tex(260, 478, r"\text{1 kg vettä}", "middle", MUTED, 32, 240)
+    return f.svg()
+
+
+def summary():
+    """The heating curve with the formula of each part."""
+    f = _curve("k37-sum", "Lämpenemiskäyrä, kaavakuva: nousevilla osilla Q = cmΔT, vaakasuoralla osalla 0 asteessa Q = sm ja 100 asteessa Q = rm.")
+    f.tex(150, 368, r"sm", "middle", HOT, 40, 70)
+    f.tex(462, 92, r"rm", "middle", HOT, 40, 70)
+    f.tex(305, 268, r"cm\Delta T", "start", INK, 40, 180)
+    return f.svg()
 
 
 def phase():
@@ -424,17 +496,5 @@ def _no_wall(svg):
     return svg
 
 
-def _snow(svg):
-    """Snow and the foot of the sky in a light blue instead of white (teacher B 825)."""
-    svg = svg.replace('stop-color="#ffffff"', 'stop-color="#cfe3f7"')
-    svg, n = re.subn(r'(<path d="M0,(?:250|300) [^"]*" fill=)"#ffffff"', r'\1"#dbe9f7"', svg)
-    assert n >= 1
-    return svg
-
-
-def winter():
-    return _snow(_page().scene())
-
-
-FIGURES = {"winter": winter, "bars-a": bars_a, "bars-b": bars_b, "bars-c": bars_c, "bars-d": bars_d, "curve-flat": curve_flat, "curve-num": curve_num,
-           "title": title, "phase": phase, "jar": jar, "vapour-curve": vapour_curve, "glass": glass, "glass-n": lambda: glass(True), "dew": dew, "dew-n": lambda: dew(True), "heat-build": heat_build, "heat-build-n": lambda: heat_build(True), "ladder": ladder, "ladder-n": lambda: ladder(True), "boiler": boiler, "boiler-dm": boiler_dm}
+FIGURES = {"bars-a": bars_a, "bars-b": bars_b, "bars-c": bars_c, "bars-d": bars_d, "curve-flat": curve_flat, "curve-num": curve_num,
+           "title": title, "phase": phase, "jar": jar, "vapour-curve": vapour_curve, "glass": glass, "glass-n": lambda: glass(True), "dew": dew, "dew-n": lambda: dew(True), "heat-build": heat_build, "heat-build-n": lambda: heat_build(True), "ladder": ladder, "states": states, "states-n": lambda: states(True), "sr": sr, "summary": summary, "ladder-n": lambda: ladder(True), "boiler": boiler, "boiler-dm": boiler_dm}
