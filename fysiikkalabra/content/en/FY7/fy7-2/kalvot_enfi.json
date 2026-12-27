@@ -10,6 +10,9 @@
   },
   "massaspektrometri": {
    "cols": "c55"
+  },
+  "ymparata": {
+   "class": "tight"
   }
  }
 }

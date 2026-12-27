@@ -5,6 +5,9 @@
   },
   "ennuste": {
    "cols": "c73"
+  },
+  "ratk": {
+   "class": "tight"
   }
  }
 }

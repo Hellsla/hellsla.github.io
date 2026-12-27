@@ -12,7 +12,10 @@
   },
   "ennuste1": {
    "cols": "c64",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "**B:** during the second half-life half of the **remaining** nuclei decay."
+   ]
   },
   "puoliintumisaika": {
    "cols": "c37",

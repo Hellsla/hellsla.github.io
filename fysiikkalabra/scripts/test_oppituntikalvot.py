@@ -481,6 +481,18 @@ TOUCH = r"""() => {
 }"""
 
 
+# EN+FI (116.3): a slide keeps spare room, so that another machine's rendering (a few pixels) does not clip it: it still
+# fits when its sheet is SPARE px shorter at 1920x1080. Text a script grows to fill the sheet is measured at its own size.
+SPARE = 12
+SPARE_JS = r"""px => { const s = document.querySelector('.slide.cur'), k = s.querySelector('.kbox'); if (!k) return [];
+  const margin = k.style.marginBottom, grow = k.style.getPropertyValue('--grow');
+  k.style.marginBottom = px + 'px'; if (grow) k.style.setProperty('--grow', 1);
+  const out = [...s.querySelectorAll('.stack, .kbox, .cols')].filter(e => e.scrollHeight > e.clientHeight + 2).map(e => e.className);
+  k.style.marginBottom = margin; if (grow) k.style.setProperty('--grow', grow);
+  return out.slice(0, 3);
+}"""
+
+
 # no white sheet behind a picture (teacher 2026-12-23, B 825): a white or nearly white shape that covers most of the
 # drawing, or a large part of it up to two of its edges, is a background; a white object (a mug, a clock face, a paper) is not
 WHITEBG = r"""() => { const out = [], white = c => { const m = (c || '').match(/[\d.]+/g); return m && m[0] >= 245 && m[1] >= 245 && m[2] >= 245 && (m.length < 4 || +m[3] > .5); };
@@ -844,6 +856,8 @@ def browser(paths, shots, template=True):
                         if lang == ok.BI:
                             touching = pg.evaluate(TOUCH)
                             check(f"{lid} slide {k + 1}: no formula line touches another", not touching, touching)
+                            tight = pg.evaluate(SPARE_JS, SPARE)
+                            check(f"{lid} slide {k + 1}: {SPARE} px of spare room", not tight, tight)
                         white = pg.evaluate(WHITEBG)
                         check(f"{lid} slide {k + 1}: no white background behind a picture", not white, white)
                         paper = pg.evaluate(PAPERBG, list(ok.PAPERS))

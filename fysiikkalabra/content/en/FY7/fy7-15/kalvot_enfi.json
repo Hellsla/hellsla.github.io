@@ -5,6 +5,9 @@
   },
   "malus": {
    "class": "tight"
+  },
+  "brewster": {
+   "class": "tight"
   }
  }
 }

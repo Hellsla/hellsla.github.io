@@ -10,6 +10,9 @@
     "normaalikiihtyvyys ($\\text{m/s}^2$)": "normaalikiihtyvyys"
    },
    "cols": "c64"
+  },
+  "ratk2": {
+   "class": "tight"
   }
  }
 }

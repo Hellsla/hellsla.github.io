@@ -111,7 +111,7 @@ diaa sekä koordinaattorin nimeämät korjatut diat.
 
 ## Tarkistukset
 
-- `python scripts/test_oppituntikalvot.py`, koko ajo: 88 746 hyväksytty, 0 hylätty (128/128 lukua). FI- ja EN-esitysten 478 sivusta
+- `python scripts/test_oppituntikalvot.py`, koko ajo: 90 566 hyväksytty, 0 hylätty (128/128 lukua). FI- ja EN-esitysten 478 sivusta
   muuttuivat vain fy9-liikkeen kaksi: kumpikin sai kielen vaihdon, ja englannin kolme diaa paljastuvat kuten suomessa (B 1120).
   Se mittaa jokaisen EN+FI-dian koossa
   1920×1080, 1366×768 ja 1280×720 sekä lukutilan ja kielen vaihdon myös 390 px:n leveydellä.
@@ -128,3 +128,12 @@ diaa sekä koordinaattorin nimeämät korjatut diat.
   ja fy4-14 `ratk1`, eikä vieritystä kokeiltu.
 - Ruudunlukijaa, oikeaa laitetta ja luettavuutta luokan takaosasta ei ole kokeiltu.
 - Suomen ja englannin merkitystä verrattiin silmämääräisesti, ei rivi riviltä.
+
+## Liikkumavara (CI:n koneella leikkautuneet diat, 2026-12-27)
+
+CI:n ensimmäisessä kokonaisessa ajossa muutama EN+FI-dia leikkautui muutaman pikselin, vaikka mahtui tämän istunnon selaimessa.
+Testi vaatii nyt jokaiselta EN+FI-dialta vähintään 12 px tyhjää korkeutta (1920×1080). 43 dialle tehtiin tilaa tiiviimmällä
+rivivälillä, leveämmällä tekstisarakkeella tai siirtämällä lohko kuvan alle; yhtään diaa ei jaettu, tekstiä ei lyhennetty
+eikä pienennetty. Kuvaarkki: `liikkumavara-muuttuneet.png`. Lisäksi leikkautunut kuvan nimi (fy3-6, "aluminium") korjattiin
+`nimiot.js`:ssä. Testi on ajettu CI:n omassa kuvassa (`python scripts/ci_env.py run …`), jossa viat näkyvät samoin kuin CI:ssä.
+CI:n diatesti on jaettu kahdeksaan osaan, koska kuudesta yksi ylitti 20 minuutin rajan.

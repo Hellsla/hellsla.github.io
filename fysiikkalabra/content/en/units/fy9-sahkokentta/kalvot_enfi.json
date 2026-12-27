@@ -1,7 +1,8 @@
 {
  "slides": {
   "kipina": {
-   "cols": "c73"
+   "cols": "c73",
+   "class": "tight"
   },
   "ennuste": {
    "cols": "c64"

@@ -16,6 +16,12 @@
   },
   "tehokayra": {
    "cols": "c64"
+  },
+  "tuuliteho": {
+   "class": "tight"
+  },
+  "kertaus": {
+   "class": "tight"
   }
  }
 }
