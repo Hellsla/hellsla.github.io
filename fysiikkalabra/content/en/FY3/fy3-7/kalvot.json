@@ -70,7 +70,7 @@
     },
     {
      "read": true,
-     "p": "**Sublimation** is the change from solid straight to gas."
+     "p": "**Sublimation** is the change from solid straight to gas. **Deposition** is the change straight from gas to solid."
     }
    ],
    "notes": "When water boils, the chemical bonds inside the water molecules do not break.",
@@ -323,18 +323,20 @@
    "cols": "c46",
    "left": [
     {
-     "p": "**Phase diagram:** the state at each temperature and pressure.",
-     "f": false
-    },
-    {
      "p": "Why does food cook faster in a pressure cooker?",
      "f": false
     },
     {
-     "p": "Higher pressure **raises the boiling point**: the water is hotter."
+     "p": "**Phase diagram:** the state at each temperature and pressure.",
+     "f": false
     },
     {
-     "p": "On a mountain water boils below $100\\,{}^\\circ\\text{C}$."
+     "p": "Higher pressure **raises the boiling point**: the water is hotter.",
+     "f": "g1"
+    },
+    {
+     "p": "On a mountain water boils below $100\\,{}^\\circ\\text{C}$.",
+     "f": "g2"
     }
    ],
    "right": [
@@ -343,7 +345,7 @@
      "f": false
     }
    ],
-   "notes": "Schematic: the curves are not to scale.",
+   "notes": "Schematic: the axes and curves are not to scale. Ask the question before clicking.",
    "layout": "side"
   },
   {

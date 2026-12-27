@@ -70,7 +70,7 @@
     },
     {
      "read": true,
-     "p": "**Sublimoituminen** on muutos kiinteästä suoraan kaasuksi."
+     "p": "**Sublimoituminen** on muutos kiinteästä suoraan kaasuksi. **Härmistyminen** on muutos kaasusta suoraan kiinteäksi."
     }
    ],
    "notes": "Kun vesi kiehuu, vesimolekyylien sisäiset kemialliset sidokset eivät katkea.",
@@ -323,18 +323,20 @@
    "cols": "c46",
    "left": [
     {
-     "p": "**Faasikaavio:** olomuoto eri lämpötiloissa ja paineissa.",
-     "f": false
-    },
-    {
      "p": "Miksi ruoka kypsyy painekattilassa nopeammin?",
      "f": false
     },
     {
-     "p": "Suurempi paine **nostaa kiehumispistettä**: vesi on kuumempaa."
+     "p": "**Faasikaavio:** olomuoto eri lämpötiloissa ja paineissa.",
+     "f": false
     },
     {
-     "p": "Vuorella vesi kiehuu alle $100\\,{}^\\circ\\text{C}$:ssa."
+     "p": "Suurempi paine **nostaa kiehumispistettä**: vesi on kuumempaa.",
+     "f": "g1"
+    },
+    {
+     "p": "Vuorella vesi kiehuu alle $100\\,{}^\\circ\\text{C}$:ssa.",
+     "f": "g2"
     }
    ],
    "right": [
@@ -343,7 +345,7 @@
      "f": false
     }
    ],
-   "notes": "Kaavakuva: käyrät eivät ole mittakaavassa.",
+   "notes": "Kaavakuva: akselit ja käyrät eivät ole mittakaavassa. Kysy kysymys ennen klikkausta.",
    "layout": "side"
   },
   {
