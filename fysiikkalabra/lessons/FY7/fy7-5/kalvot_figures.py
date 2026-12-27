@@ -195,47 +195,71 @@ def induce(): return _induce(False)
 def induce_narrow(): return _induce(True)
 
 
-def ways():
-    f = Fig("k75-ways", 520, "Neljä tapaa muuttaa silmukan läpi kulkevaa magneettivuota: magneetti liikkuu, silmukka kääntyy, silmukan pinta-ala muuttuu, sähkömagneetin virta kytketään.", width=520, size=34)
-    f.line(260, 10, 260, 510, RULE, 3, "8 8"); f.line(10, 260, 510, 260, RULE, 3, "8 8")
+def _ways(narrow):
+    """Four ways to change the flux: a row on the wide slide, two by two on a phone."""
+    f = Fig("k75-ways-n" if narrow else "k75-ways", 520 if narrow else 270, "Neljä tapaa muuttaa silmukan läpi kulkevaa magneettivuota: magneetti liikkuu, silmukka kääntyy, silmukan pinta-ala muuttuu, sähkömagneetin virta kytketään.", width=520 if narrow else 1080, size=34)
+    if narrow:
+        f.line(260, 10, 260, 510, RULE, 3, "8 8"); f.line(10, 260, 510, 260, RULE, 3, "8 8")
+    else:
+        for x in (270, 540, 810): f.line(x, 10, x, 260, RULE, 3, "8 8")
+    at = ((0, 0), (0, 0), (0, 0), (0, 0)) if narrow else ((0, 0), (10, 0), (540, -250), (550, -250))
+    f.add('<g transform="translate(%d %d)">' % at[0])
     # magnet moves
     magnet(f, 20, 90, 130, 48, 32)
     f.arrow(40, 60, 130, 60, VEL, 6, 22)
     coil(f, 175, 225, 114, 55, 4, 5)
     f.tex(130, 225, r"\text{liike}", "middle", INK, 34, 200)
+    f.add("</g>")
+    f.add('<g transform="translate(%d %d)">' % at[1])
     # loop turns
     f.add(f'<ellipse cx="390" cy="112" rx="34" ry="76" fill="none" stroke="{COPPER}" stroke-width="8"/>')
     f.path("M312,70 A90,90 0 0 1 362,26", stroke=INK, w=5)
     f.path("M376,20 L354,18 L362,40 Z", INK)
     f.tex(390, 225, r"\text{kääntyminen}", "middle", INK, 34, 240)
+    f.add("</g>")
+    f.add('<g transform="translate(%d %d)">' % at[2])
     # area changes
     f.rect(40, 310, 180, 110, "none", COPPER, 8, 3)
     f.rect(70, 340, 80, 50, "none", COPPER, 5, 3, 'stroke-dasharray="9 7"')
     f.arrow(212, 365, 160, 365, VEL, 6, 20)
     f.tex(130, 475, r"\text{pinta-ala}", "middle", INK, 34, 220)
+    f.add("</g>")
+    f.add('<g transform="translate(%d %d)">' % at[3])
     # current switched: electromagnet and a coil beside it
     f.rect(285, 345, 120, 44, IRON, INK, 3, 4)
     for k in range(5):
         f.add(f'<ellipse cx="{305 + 20 * k}" cy="367" rx="8" ry="38" fill="none" stroke="{COPPER}" stroke-width="5"/>')
     coil(f, 440, 484, 367, 44, 3, 5)
     f.tex(390, 475, r"\text{virta päälle}", "middle", INK, 34, 240)
+    f.add("</g>")
     return f.svg()
 
 
-def flux():
-    f = Fig("k75-flux", 600, "Kolme silmukan asentoa vaakasuorassa kentässä: kohtisuorassa vuo on B kertaa A, vinossa pienempi ja kentän suuntaisena nolla.", width=580, size=40)
+def ways(): return _ways(False)
+def ways_narrow(): return _ways(True)
+
+
+def _flux(wide):
+    """Three positions of a loop; each flux appears as a step, after the class has guessed."""
+    f = Fig("k75-flux-w" if wide else "k75-flux", 330 if wide else 600, "Kolme silmukan asentoa vaakasuorassa kentässä: kohtisuorassa vuo on B kertaa A, vinossa pienempi ja kentän suuntaisena nolla.", width=1200 if wide else 580, size=40)
     for k, (tilt, label) in enumerate(((0, r"\Phi = BA"), (55, r"\Phi < BA"), (90, r"\Phi = 0"))):
-        cy = 100 + 200 * k
+        ox, cy = (400 * k, 135) if wide else (0, 100 + 200 * k)
         # in the parallel case no line runs through the loop's outline
         ys = [cy + d for d in ((-75, -50, -30, 30, 50, 75) if tilt == 90 else (-75, -45, -15, 15, 45, 75))]
         for y in ys:
-            f.line(20, y, 270, y, FIELD, 3.5)
-            f.path(f"M284,{y} l-22,-9 v18 Z", FIELD)
-        f.add(f'<ellipse cx="135" cy="{cy}" rx="20" ry="86" fill="{GOOD_LIGHT}" fill-opacity="0.35" stroke="{COPPER}" stroke-width="8" transform="rotate({-tilt} 135 {cy})"/>')
-        f.tex(320, cy + 14, label, "start", INK, 44, 260)
-        if k == 0: f.tex(320, cy - 62, r"\overline{B}", "start", FIELD, 44)
-        if k < 2: f.line(20, cy + 100, 560, cy + 100, RULE, 3, "8 8")
+            f.line(ox + 20, y, ox + 270, y, FIELD, 3.5)
+            f.path(f"M{ox + 284},{y} l-22,-9 v18 Z", FIELD)
+        f.add(f'<ellipse cx="{ox + 135}" cy="{cy}" rx="20" ry="86" fill="{GOOD_LIGHT}" fill-opacity="0.35" stroke="{COPPER}" stroke-width="8" transform="rotate({-tilt} {ox + 135} {cy})"/>')
+        step(f, f"g{k + 1}", lambda: f.tex(ox + 150, 280, label, "middle", INK, 52, 300) if wide else f.tex(320, cy + 14, label, "start", INK, 44, 260))
+        if k == 0: f.tex(ox + 296 if wide else 320, cy - 62, r"\overline{B}", "start", FIELD, 44)
+        if k < 2:
+            if wide: f.line(ox + 370, 20, ox + 370, 310, RULE, 3, "8 8")
+            else: f.line(20, cy + 100, 560, cy + 100, RULE, 3, "8 8")
     return f.svg()
+
+
+def flux(): return _flux(False)
+def flux_wide(): return _flux(True)
 
 
 def turn():
@@ -254,15 +278,16 @@ def turn():
 
 
 def law():
-    f = Fig("k75-law", 540, "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Magneettivuon tiheys kasvaa, ja käämin päihin kytketty jännitemittari näyttää jännitteen e.", width=520, size=40)
+    f = Fig("k75-law", 540, "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Magneettivuon tiheys kasvaa, ja käämin päihin kytketty jännitemittari mittaa jännitteen suuruuden.", width=520, size=40)
     for y in (300, 370, 440):
         f.line(30, y, 470, y, FIELD, 3.5)
         f.path(f"M494,{y} l-24,-10 v20 Z", FIELD)
     f.tex(512, 252, r"\overline{B}\ \text{kasvaa}", "end", FIELD, 38, 200)
     leads(f, 160, 340, 275, 250, 100)
-    meter(f, 250, 100, 78, 36)
+    f.circle(250, 100, 72, WHITE, INK, 3.5)
+    f.tex(250, 100, r"\text{V}", "middle", INK, 56)
     coil(f, 160, 340, 370, 95, 8, 8)
-    f.tex(360, 100, "e", "start", INK, 52)
+    f.tex(345, 100, r"|e_\text{ka}|", "start", INK, 48, 160)
     f.tex(250, 510, r"N\ \text{kierrosta}", "middle", INK, 38, 260)
     return f.svg()
 
@@ -482,13 +507,19 @@ def dynamo():
         f.path(d, stroke=WHITE, w=9)
     for d in leads_:
         f.path(d, stroke=INK, w=4)
+    f.circle(540, 504, 34, WHITE, INK, 3)
+    f.add('<g class="f" data-f="g1">')
     r = 236
     a0, a1 = math.radians(60), math.radians(120)
     f.path(f"M{n(cx + r * math.cos(a0))},{n(cy - r * math.sin(a0))} A{r},{r} 0 0 0 {n(cx + r * math.cos(a1))},{n(cy - r * math.sin(a1))}", stroke=VEL, w=9)
     px, py = cx + r * math.cos(a1), cy - r * math.sin(a1)
     ux, uy = -math.sin(a1), -math.cos(a1)
     f.path(f"M{n(px + 30 * ux)},{n(py + 30 * uy)} L{n(px - 16 * uy)},{n(py + 16 * ux)} L{n(px + 16 * uy)},{n(py - 16 * ux)} Z", VEL)
+    for k in range(8):                    # the lamp is lit only while the magnet turns
+        t = math.radians(45 * k)
+        f.line(540 + 42 * math.cos(t), 504 + 42 * math.sin(t), 540 + 58 * math.cos(t), 504 + 58 * math.sin(t), "#e8a800", 5, cap="round")
     f.circle(540, 504, 34, "#ffd43b", INK, 3)
+    f.add("</g>")
     f.tex(596, 444, r"\text{lamppu}", "end", INK, 34, 170)
     f.tex(20, 540, r"\text{käämit}", "start", INK, 36, 130)
     f.line(82, 518, cx - 88 * math.cos(math.radians(67.5)) - 10, cy + 88 * math.sin(math.radians(67.5)) + 8, MUTED, 3)
@@ -496,5 +527,5 @@ def dynamo():
 
 
 FIGURES = {"title": title, "wholly": wholly, "opt-same": opt_same, "opt-zero": opt_zero, "opt-rev": opt_rev, "opt-max": opt_max,
-           "faraday": faraday, "ways": ways, "flux": flux, "turn": turn, "law": law, "graph": graph, "graph-narrow": graph_narrow, "induce": induce, "induce-narrow": induce_narrow, "ex1": ex1, 
+           "faraday": faraday, "ways": ways, "ways-narrow": ways_narrow, "flux": flux, "flux-wide": flux_wide, "turn": turn, "law": law, "graph": graph, "graph-narrow": graph_narrow, "induce": induce, "induce-narrow": induce_narrow, "ex1": ex1, 
            "rod": rod, "ex2": ex2, "ex2s": ex2s, "dynamo": dynamo}

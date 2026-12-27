@@ -19,7 +19,6 @@
  "Käämi voimakkaassa vaakasuorassa magneettikentässä: aluksi käämin taso on kohtisuorassa kenttää vastaan, lopuksi kentän suuntainen.": "A coil in a strong horizontal magnetic field: at first the plane of the coil is perpendicular to the field, at the end parallel to the field.",
  "aluksi": "at first",
  "lopuksi": "at end",
- "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Magneettivuon tiheys kasvaa, ja käämin päihin kytketty jännitemittari näyttää jännitteen e.": "A coil with N turns in a magnetic field parallel to the axis of the coil. The magnetic flux density increases, and a voltmeter connected to the ends of the coil shows the voltage e.",
  "kasvaa": "grows",
  "Kuvaajat: kymmenen kierroksen käämin magneettivuo kasvaa tasaisesti nollasta arvoon 2,0 mWb, pysyy vakiona ja pienenee nollaan. Induktiojännite on miinus 20 mV vuon kasvaessa, nolla vuon pysyessä ja plus 20 mV vuon pienentyessä.": "Graphs: the magnetic flux of a coil of ten turns rises steadily from zero to 2.0 mWb, stays constant and falls to zero. The induced voltage is minus 20 mV while the flux increases, zero while the flux stays constant and plus 20 mV while the flux decreases.",
  "Käämi sähkömagneetin napojen välissä, kenttä käämin akselin suuntainen. Magneettivuon tiheys pienenee 0,45 teslasta 0,15 teslaan.": "A coil between the poles of an electromagnet, field parallel to the axis of the coil. The magnetic flux density decreases from 0.45 tesla to 0.15 tesla.",
@@ -47,5 +46,7 @@
  "syntyy vain, kun magneetti": "appears only while the magnet",
  "liikkuu käämiin nähden.": "moves relative to the coil.",
  "Nopeampi liike:": "Faster motion:",
- "suurempi jännite.": "a greater voltage."
+ "suurempi jännite.": "a greater voltage.",
+ "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Magneettivuon tiheys kasvaa, ja käämin päihin kytketty jännitemittari mittaa jännitteen suuruuden.": "A coil of N turns in a magnetic field parallel to its axis. The flux density grows, and a voltmeter across the ends of the coil measures the size of the voltage.",
+ "ka": "ka"
 }
