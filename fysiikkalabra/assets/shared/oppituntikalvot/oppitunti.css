@@ -275,6 +275,9 @@
 .bi p .en:has(.mfrac),.bi p .fi:has(.mfrac){padding:.15em 0}   /* an inline fraction stays clear of the next line */
 .k-ratk.bi.tight .ans,.k-ratk .bi.tight .ans,.bi.tight .ans{padding:.1em .6em .2em}
 .slide.bi.tight ol.opts{gap:.3em;margin:0}.slide.bi.tight .opts li{padding-top:.15em;padding-bottom:.15em;min-height:2.2em}
+/* stacked fractions and roots keep a gap to the formula line above and below (116.3) */
+.bi .math:has(.mfrac,.sqrt){padding-block:.14em}
+.bi .math.key:has(.mfrac,.sqrt){padding-block:.2em}
 .bi .stack>.math:last-child{padding-bottom:.2em}   /* a fraction reaches below its line box */
 .bi.k-title h1{font-size:2.2em}
 .bi.k-title .title-grid{grid-template-columns:minmax(0,54fr) minmax(0,46fr)}

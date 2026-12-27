@@ -9,14 +9,6 @@
     "**5.** Tarkista yksiköt ja suuruusluokka.": "Tarkista yksiköt ja suuruusluokka."
    }
   },
-  "jaahdytys": {
-   "en": {
-    "**A** smaller **B** the same **C** larger": "A smaller B the same C larger"
-   },
-   "fi": {
-    "**A** pienempi **B** sama **C** suurempi": "A pienempi B sama C suurempi"
-   }
-  },
   "sulaminen": {
    "cols": "c73",
    "class": "tight"

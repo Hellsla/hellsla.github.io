@@ -42,7 +42,8 @@ def pair(en, fi):
     if not words(en) and not words(fi): return Pair(en, "")
     if en == fi: return Pair(en, "")
     m, n = LABEL.match(en), LABEL.match(fi)
-    if m and n and m[1].rstrip(".:*") == n[1].rstrip(".:*"):     # "**A**" stands before the English line
+    # "**A**" stands before the English line; not so where one line lists several choices ("**A** …, **B** …")
+    if m and n and m[1].rstrip(".:*") == n[1].rstrip(".:*") and not re.search(r"\*\*[A-D][.:]?\*\*", fi[n.end():]):
         fi = fi[n.end():]
         fi = fi[:1].upper() + fi[1:]     # "**C:** kun …" starts a line of its own without the label
     return Pair(en, fi)

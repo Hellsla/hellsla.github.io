@@ -157,6 +157,9 @@ def bilingual_exceptions():
     check("en-fi: a slide splits from a block on, the picture on both", [list(x)[0] for x in one.get("left", [])] == ["fig", "p"] and [list(x)[0] for x in rest.get("left", [])] == ["fig", "p"]
           and rest.get("id") == "a-2" and rest.get("of") == "a" and one["title"].en == "T (1/2)" and rest["title"].en == "T (2/2)", got)
     check("en-fi: a split at a block that is not there is an error", "no such block" in str(built(two, two, {"split": "x"})))
+    got = parit.pair("**A** near, **B** far", "**A** lähellä, **B** kaukana")
+    check("a line that lists several choices keeps each letter in both languages", got.fi == "**A** lähellä, **B** kaukana", got.fi)
+
 
 def bilingual_browser(b, base, name):
     """The three pages of one chapter side by side: the same steps and pictures, and the switch keeps the place."""
@@ -437,6 +440,41 @@ CUT = r"""() => { const out = [];
     for (const k of s.querySelectorAll('foreignObject .katex-html')) { const b = k.getBoundingClientRect();
       if (b.width && (b.left < r.left - 3 || b.right > r.right + 3 || b.top < r.top - 3 || b.bottom > r.bottom + 3)) out.push(k.textContent.trim().slice(0, 30)); } }
   return out.slice(0, 3);
+}"""
+
+
+# EN+FI (116.3): the glyphs and fraction bars of two formula lines never overlap or touch; at least 6 px between them at
+# 1920 px. A line is a formula block or one row of an aligned chain; the boxes are the ink's, from the font's own measures.
+TOUCH = r"""() => {
+  const s = document.querySelector('.slide.cur'), cx = document.createElement('canvas').getContext('2d'), lines = [];
+  const boxes = root => { const out = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n; (n = w.nextNode());) { const t = n.textContent.replace(/[\s\u200b]/g, ''), e = n.parentElement;
+      if (!t || e.closest('.katex-mathml') || getComputedStyle(e).visibility === 'hidden') continue;
+      const g = document.createRange(); g.selectNodeContents(n); const r = g.getBoundingClientRect(); if (!r.width) continue;
+      const c = getComputedStyle(e); cx.font = `${c.fontStyle} ${c.fontWeight} ${c.fontSize} ${c.fontFamily}`; const m = cx.measureText(n.textContent);
+      const k = r.height / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent), base = r.top + m.fontBoundingBoxAscent * k;
+      out.push([r.left, base - m.actualBoundingBoxAscent * k, r.right, base + m.actualBoundingBoxDescent * k, t]); }
+    for (const e of root.querySelectorAll('.frac-line')) { const r = e.getBoundingClientRect(); if (r.width) out.push([r.left, r.top, r.right, r.bottom, '—']); }
+    return out; };
+  for (const m of s.querySelectorAll('.kbox .math, .kbox .katex-display')) {
+    if (m.parentElement.closest('.math') && m.matches('.katex-display')) continue;
+    const cols = m.querySelectorAll('.mtable > [class^="col-align"] > .vlist-t > .vlist-r:first-child > .vlist');
+    if (cols.length) { const rows = [];
+      cols.forEach(v => [...v.children].forEach((row, i) => { (rows[i] = rows[i] || []).push(...boxes(row)); }));
+      rows.forEach(r => lines.push(r)); }
+    else lines.push(boxes(m));
+  }
+  const unit = s.getBoundingClientRect().width / 1920, out = [];
+  for (let i = 0; i < lines.length; i++) for (let j = i + 1; j < lines.length; j++) {
+    let worst = null;
+    for (const a of lines[i]) for (const b of lines[j]) {
+      if (Math.min(a[2], b[2]) - Math.max(a[0], b[0]) <= 1) continue;
+      const gap = Math.max(b[1] - a[3], a[1] - b[3]) / unit;
+      if (gap < 6 && (!worst || gap < worst[0])) worst = [Math.round(gap * 10) / 10, a[4], b[4]];
+    }
+    if (worst) out.push([i, j, ...worst]);
+  }
+  return out.slice(0, 4);
 }"""
 
 
@@ -761,6 +799,9 @@ def browser(paths, shots, template=True):
                             check(f"{lid}: the title's picture box is the shape of the picture (no empty bands)", not bad, bad)
                         cut = pg.evaluate(CUT)
                         check(f"{lid} slide {k + 1}: no label cut off at its picture's edge", not cut, cut)
+                        if lang == ok.BI:
+                            touching = pg.evaluate(TOUCH)
+                            check(f"{lid} slide {k + 1}: no formula line touches another", not touching, touching)
                         white = pg.evaluate(WHITEBG)
                         check(f"{lid} slide {k + 1}: no white background behind a picture", not white, white)
                         paper = pg.evaluate(PAPERBG, list(ok.PAPERS))
