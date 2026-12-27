@@ -37,5 +37,15 @@
  "poikkeava tulos": "outlying result",
  "Tulokset ovat tiiviissä ryhmässä oikean arvon kohdalla.": "The results are in a tight group at the true value.",
  "Tulokset ovat tiiviissä ryhmässä, mutta koko ryhmä on oikean arvon oikealla puolella.": "The results are in a tight group, but the whole group is to the right of the true value.",
- "Tulokset ovat hajallaan oikean arvon molemmin puolin.": "The results are scattered on both sides of the true value."
+ "Tulokset ovat hajallaan oikean arvon molemmin puolin.": "The results are scattered on both sides of the true value.",
+ "Aika-akselilla mitattu arvo. Oikea arvo näytetään mittausvirheen havainnollistamiseksi, ja lopuksi vain epävarmuusväli mitatun arvon ympärillä.": "A time axis with the measured value. The true value is shown to illustrate the measurement error, and finally only the uncertainty interval around the measured value.",
+ "mitattu arvo": "measured value",
+ "mittausepävarmuus": "measurement uncertainty",
+ "Satunnaisvirhe: tulokset ovat hajallaan oikean arvon molemmin puolin.": "Random error: the results are scattered on both sides of the true value.",
+ "Systemaattinen virhe: tulokset ovat tiiviissä ryhmässä oikean arvon oikealla puolella.": "Systematic error: the results are in a tight group to the right of the true value.",
+ "Neljä maalitaulua A–D: A:ssa osumat ovat tiiviisti keskellä, B:ssä tiiviisti sivussa, C:ssä hajallaan keskikohdan ympärillä ja D:ssä hajallaan sivussa.": "Four targets A–D: A has its hits tight in the middle, B tight off centre, C scattered around the middle and D scattered off centre.",
+ "Kuusi mittaustulosta lukusuoralla. Ensin näkyvät tulokset, sitten keskiarvo, sitten vaihteluväli ja sen puolikas.": "Six results on a number line. First the results show, then the mean, then the range and half of it.",
+ "Kaksi epävarmuusväliä aika-akselilla 3,0–3,5 s: 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin.": "Two uncertainty intervals on a time axis 3.0–3.5 s: 3.18 s ± 0.12 s and 3.35 s ± 0.10 s partly overlap.",
+ "päällekkäin": "they overlap",
+ "Mittaustulos 3,1817 s ja virhearvio 0,12 s: tulos pyöristetään samaan desimaaliin kuin virhearvio, 3,18 s ± 0,12 s.": "A result of 3.1817 s with an error estimate of 0.12 s: the result is rounded to the same decimal place as the error estimate, 3.18 s ± 0.12 s."
 }

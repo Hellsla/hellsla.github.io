@@ -37,8 +37,9 @@ KINDS = {"title": _k("", "", ""), "kokeile": _k("kokeile", "Kokeile", "Try it"),
          "ilmio": _k("ilmio", "Ilmiö", "Phenomenon"), "havainnoi": _k("havainnoi", "Havainnoi", "Observe"), "oivalla": _k("oivalla", "Oivalla", "Insight"),
          "vertaa": _k("vertaa", "Vertaa", "Compare"), "tulkitse": _k("tulkitse", "Tulkitse", "Read the graph"), "sovella": _k("sovella", "Sovella", "Apply")}
 # a slide's own "layout" (opt-in; without it a slide is as before): "hero" one large picture under a short question, "compare"
-# the blocks side by side (picture above its caption), "graph" the graph takes three quarters, "pick" large picture options
-LAYOUTS = ("hero", "compare", "graph", "pick")
+# the blocks side by side (picture above its caption), "graph" the graph takes three quarters,
+# "pick" large picture options, "side" a few large words beside a picture
+LAYOUTS = ("hero", "compare", "graph", "pick", "side")
 # the template's own words (teacher 2026-12-23, B 810: the slides in English too); a deck's "box" and texts are its own
 WORDS = {"fi": {"pen": "Kirjoita vihkoon", "answer": "Vastaus", "sim": "Simulaatio", "sim_lower": "simulaatio", "decks": "oppituntikalvot", "index": "Oppituntikalvot",
                 "noscript": "Simulaatiot ja kaavat vaativat JavaScriptin."},
@@ -332,6 +333,10 @@ def block(b, figs, in_list=False):
         long = any(len(x) > 26 for _, v in b["symbols"] for x in ((v.en, v.fi) if isinstance(v, parit.Pair) else (v,)))
         return f'<dl{add("sym long" if long else "sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(each(lambda x: x.replace(" (", chr(160) + "("), v))}</dd></div>" for k, v in b["symbols"]) + "</dl>"
     if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
+    if "fig" in b and "narrow" in b:        # "narrow": another drawing of the same thing for a phone, where a wide one is too small
+        wide = block({k: v for k, v in b.items() if k != "narrow"}, figs)
+        small = block({"fig": b["narrow"], **({"f": b["f"]} if "f" in b else {})}, figs)
+        return wide.replace('class="fig', 'class="fig wide-only', 1) + small.replace('class="fig', 'class="fig narrow-only', 1)
     if "fig" in b: return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}</figure>'
     if "img" in b: return photo(b, add("fig photo"), figs)
     if "options" in b:

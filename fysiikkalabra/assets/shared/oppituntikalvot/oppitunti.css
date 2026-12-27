@@ -301,6 +301,9 @@
 .slide.lay-hero .stack.one>p,.slide.lay-compare .stack.one>p,.slide.lay-pick .stack.one>p{text-align:center}
 .slide.lay-hero .stack.one>p,.slide.lay-pick .stack.one>p{font-size:1.2em}
 .js .slide.lay .stack>.fig{flex:1 1 0;min-height:0}
+.slide.lay-compare .stack.one>p{font-size:1.15em}
+/* side: little text beside a picture, large enough to read from the back */
+@media (min-width:760px){.js .slide.lay-side .cols>.stack:not(.side){font-size:1.3em;gap:.7em}}
 /* compare: each figure above its caption, the pairs side by side */
 .slide.lay-compare .kbox>.stack.one{display:grid;grid-template-rows:minmax(0,1fr) auto;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:.3em 1.2em;justify-content:stretch}
 .slide.lay-compare .stack.one>.fig+*{align-self:start}
@@ -315,3 +318,6 @@
 .kv-read .slide.lay .stack.one{display:flex;flex-direction:column}
 @media (max-width:759px){.slide.lay-compare .kbox>.stack.one{display:flex;flex-direction:column}.slide.lay .stack>.fig{flex:none}}
 .kv-read .slide.lay .stack>.fig{flex:none;height:auto}
+/* a block's "narrow": one drawing on a wide screen, another on a phone */
+.slide figure.narrow-only{display:none}
+@media screen and (max-width:759px){.slide figure.wide-only{display:none}.slide figure.narrow-only{display:flex}}
