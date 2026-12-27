@@ -1,0 +1,26 @@
+{
+ "slides": {
+  "elektroni": {
+   "fi": {
+    "Ytimen **neutroni muuttuu protoniksi** (heikko vuorovaikutus).": "Ytimen **neutroni** muuttuu protoniksi (heikko vuorovaikutus)."
+   },
+   "en": {
+    "A **neutron** of the nucleus **changes into a proton** (weak interaction).": "A **neutron** of the nucleus changes into a proton (weak interaction)."
+   }
+  },
+  "ennuste2": {
+   "cols": "c64"
+  },
+  "spektri": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "tasot": {
+   "cols": "c64"
+  },
+  "vyo": {
+   "cols": "c37",
+   "class": "tight"
+  }
+ }
+}

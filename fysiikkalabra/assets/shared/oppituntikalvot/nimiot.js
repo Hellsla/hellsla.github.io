@@ -31,19 +31,45 @@
     return { l: Math.min.apply(null, r.map(function (c) { return c.left; })), t: Math.min.apply(null, r.map(function (c) { return c.top; })),
       r: Math.max.apply(null, r.map(function (c) { return c.right; })), b: Math.max.apply(null, r.map(function (c) { return c.bottom; })) };
   }
-  function room(svg) {
+  function room(svg, slack) {
     var R = svg.getBoundingClientRect(), v = svg.viewBox.baseVal, m = svg.getScreenCTM(); if (!R.width || !v || !m) return false;
     var inv = m.inverse(), x0 = v.x, y0 = v.y, x1 = v.x + v.width, y1 = v.y + v.height, grew = false;
     [].forEach.call(svg.querySelectorAll('.fig-tex, text'), function (e) {
       if (!e.textContent.trim() || getComputedStyle(e).visibility === 'hidden') return;
       var w = words(e); if (!w) return;
-      var h = w.b - w.t, over = Math.max(R.left - w.l, w.r - R.right, R.top - (w.t + h * .18), (w.b - h * .18) - R.bottom);
+      var h = w.b - w.t, over = Math.max(R.left - w.l, w.r - R.right, R.top - (w.t + h * slack), (w.b - h * slack) - R.bottom);
       if (over <= 1) return;                                          /* also a label wholly outside: the slide shows it */
       var a = new DOMPoint(w.l - 3, w.t).matrixTransform(inv), b = new DOMPoint(w.r + 3, w.b).matrixTransform(inv);
       x0 = Math.min(x0, a.x); y0 = Math.min(y0, a.y); x1 = Math.max(x1, b.x); y1 = Math.max(y1, b.y); grew = true;
     });
     if (grew) svg.setAttribute('viewBox', [x0, y0, x1 - x0, y1 - y0].join(' '));
     return grew;
+  }
+  function widen(figs) {
+    var s = figs.length && figs[0].closest('.slide');
+    for (var pass = 0; pass < 3; pass++) {
+      var more = false;
+      figs.forEach(function (f) {
+        var was = f.getAttribute('viewBox');
+        if (room(f, 0)) { if (f._vb === undefined) f._vb = was; more = true; }
+      });
+      if (!more) break;
+      fit(s);
+    }
+  }
+  /* answer pictures of one shape keep one scale: where one was widened, the others get the same viewBox */
+  function level(opts) {
+    var boxes = {};
+    opts.forEach(function (f) { var was = f._vb === undefined ? f.getAttribute('viewBox') : f._vb; (boxes[was] = boxes[was] || []).push(f); });
+    Object.keys(boxes).forEach(function (k) {
+      var group = boxes[k];
+      if (!group.some(function (f) { return f._vb !== undefined; })) return;
+      var v = group.map(function (f) { return f.viewBox.baseVal; });
+      var x = Math.min.apply(null, v.map(function (b) { return b.x; })), y = Math.min.apply(null, v.map(function (b) { return b.y; }));
+      var w = Math.max.apply(null, v.map(function (b) { return b.x + b.width; })) - x, h = Math.max.apply(null, v.map(function (b) { return b.y + b.height; })) - y;
+      group.forEach(function (f) { if (f._vb === undefined) f._vb = k; f.setAttribute('viewBox', [x, y, w, h].join(' ')); });
+      fit(group[0].closest('.slide'));
+    });
   }
   function figures(slide) {
     return [].filter.call(slide.querySelectorAll('.kbox .fig > svg.sfig'), function (f) { return !f.closest('.k-title') && f.viewBox.baseVal; });
@@ -60,10 +86,16 @@
     stage.querySelectorAll('.slide').forEach(function (s) {
       if (!s.offsetWidth) return;
       var figs = figures(s);
+      var opts = s.classList.contains('bi') ? [].filter.call(s.querySelectorAll('.kbox .opts svg.sfig'), function (f) { return f.viewBox.baseVal; }) : [];
       s.removeAttribute('data-kv-grow');
-      figs.forEach(function (f) { if (f._vb !== undefined) { f.setAttribute('viewBox', f._vb); delete f._vb; } });
+      figs.concat(opts).forEach(function (f) { if (f._vb !== undefined) { f.setAttribute('viewBox', f._vb); delete f._vb; } });
       fit(s);
-      if (!reading) return;
+      if (!reading) {
+        /* EN+FI (116.3): the figure's column is narrower, so an enlarged label can reach past the picture's edge; the
+           viewBox is widened for it, as in reading mode */
+        if (s.classList.contains('bi') && !s.classList.contains('k-title')) { widen(figs); widen(opts); level(opts); }
+        return;
+      }
       figs.forEach(function (f) {
         var r = f.getBoundingClientRect(), v = f.viewBox.baseVal;
         f._k = Math.min(r.width / v.width, r.height / v.height);
@@ -75,7 +107,7 @@
         var more = false;
         figs.forEach(function (f) {
           var was = f.getAttribute('viewBox');
-          if (room(f)) { if (f._vb === undefined) f._vb = was; shape(f); more = true; }
+          if (room(f, .18)) { if (f._vb === undefined) f._vb = was; shape(f); more = true; }
         });
         if (!more) break;
         fit(s);

@@ -1,0 +1,17 @@
+{
+ "slides": {
+  "ennuste1": {
+   "cols": "c64"
+  },
+  "muutos": {
+   "cols": "c64"
+  },
+  "polttaminen": {
+   "cols": "c73"
+  },
+  "ratk2": {
+   "cols": "c73",
+   "class": "tight"
+  }
+ }
+}

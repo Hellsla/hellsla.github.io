@@ -1,0 +1,22 @@
+{
+ "slides": {
+  "esim1": {
+   "same": {
+    "left 1": "FI writes the unit as a word (vrk); EN writes days in the sentence."
+   }
+  },
+  "esim2": {
+   "same": {
+    "left 1": "FI writes the unit as a word (vrk); EN writes days in the sentence."
+   }
+  },
+  "teho": {
+   "cols": "c64"
+  },
+  "otsikko": {
+   "fi": {
+    "$P = \\dfrac{\\Delta E}{\\Delta t}$, ja tasaisella teholla $E = P\\,t$": "Tasaisella teholla $E = P\\,t$"
+   }
+  }
+ }
+}

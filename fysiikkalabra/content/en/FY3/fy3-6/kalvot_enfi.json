@@ -1,0 +1,18 @@
+{
+ "slides": {
+  "kaava": {
+   "cols": "c73"
+  },
+  "ratk": {
+   "cols": "c73",
+   "class": "tight",
+   "side": [
+    "$Q_\\text{w} \\approx 5.7\\,\\text{kJ}$ and $c_\\text{m} \\approx {n:cm:2}\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, close to copper ($385\\,\\text{J/(kg}\\cdot\\text{K)}$)."
+   ]
+  },
+  "ranta": {
+   "cols": "c28",
+   "class": "tight"
+  }
+ }
+}

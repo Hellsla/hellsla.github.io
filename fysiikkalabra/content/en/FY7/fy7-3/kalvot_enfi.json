@@ -1,0 +1,17 @@
+{
+ "slides": {
+  "johdin": {
+   "class": "tight"
+  },
+  "kaamikaava": {
+   "class": "tight",
+   "cols": "c64",
+   "side": [
+    "At the end of the coil the field is about half its value at the centre."
+   ]
+  },
+  "ratk1": {
+   "class": "tight"
+  }
+ }
+}

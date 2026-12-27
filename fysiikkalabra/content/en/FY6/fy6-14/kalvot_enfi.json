@@ -1,0 +1,15 @@
+{
+ "slides": {
+  "kenno": {
+   "cols": "c64"
+  },
+  "kilpi": {
+   "class": "tight",
+   "split": "$6\\,\\text{V}$ is the open-circuit voltage $U_\\text{oc}$ and $200\\,\\text{mA}$ the short-circuit current $I_\\text{sc}$. They **do not occur at the same time**: in a short circuit $U = 0$, at open circuit $I = 0$."
+  },
+  "diodi": {
+   "cols": "c37",
+   "class": "tight"
+  }
+ }
+}

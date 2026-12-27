@@ -32,7 +32,14 @@ PAPERS = (figlib.PAPER.lower(), "#f6f1e3", "#f7f3ec")
 def _k(cls, fi, en, pen=False): return (cls, {"fi": fi, "en": en}, pen)
 KINDS = {"title": _k("", "", ""), "kokeile": _k("kokeile", "Kokeile", "Try it"), "ennusta": _k("ennusta", "Ennusta", "Predict"), "pohdi": _k("ennusta", "Pohdi", "Think"),
          "muistiinpano": _k("muisti", "Muistiinpano", "Notes", True), "teoria": _k("muisti", "Teoria", "Theory"), "tilanne": _k("tilanne", "Tilanne", "Situation"),
-         "esimerkki": _k("esim", "Esimerkki", "Example"), "ratkaisu": _k("ratk", "Ratkaisu", "Solution")}
+         "esimerkki": _k("esim", "Esimerkki", "Example"), "ratkaisu": _k("ratk", "Ratkaisu", "Solution"),
+         # work queue 118.1: the kinds of the renewed decks (docs/KALVOT_DESIGN_GUIDE.md)
+         "ilmio": _k("ilmio", "Ilmiö", "Phenomenon"), "havainnoi": _k("havainnoi", "Havainnoi", "Observe"), "oivalla": _k("oivalla", "Oivalla", "Insight"),
+         "vertaa": _k("vertaa", "Vertaa", "Compare"), "tulkitse": _k("tulkitse", "Tulkitse", "Read the graph"), "sovella": _k("sovella", "Sovella", "Apply")}
+# a slide's own "layout" (opt-in; without it a slide is as before): "hero" one large picture under a short question, "compare"
+# the blocks side by side (picture above its caption), "graph" the graph takes three quarters,
+# "pick" large picture options, "side" a few large words beside a picture
+LAYOUTS = ("hero", "compare", "graph", "pick", "side")
 # the template's own words (teacher 2026-12-23, B 810: the slides in English too); a deck's "box" and texts are its own
 WORDS = {"fi": {"pen": "Kirjoita vihkoon", "answer": "Vastaus", "sim": "Simulaatio", "sim_lower": "simulaatio", "decks": "oppituntikalvot", "index": "Oppituntikalvot",
                 "noscript": "Simulaatiot ja kaavat vaativat JavaScriptin."},
@@ -42,7 +49,15 @@ LANGS = tuple(WORDS)
 NOW = {"lang": "fi"}                     # the language of the deck being written
 BI = "en-fi"                             # not a language: the two shown together, English first (work queue 116.1)
 # the chapters whose EN+FI deck has been looked through; the list links EN+FI for these only (116.3 adds the rest)
-BILINGUAL = ("fy3-1", "fy4-4", "fy5-1")
+BILINGUAL = ("fy1-1", "fy1-2", "fy1-3", "fy1-4", "fy1-5", "fy1-6", "fy1-7", "fy1-8",
+             "fy2-1", "fy2-2", "fy2-3", "fy2-4", "fy2-5", "fy2-6", "fy2-7", "fy2-8",
+             "fy3-1", "fy3-2", "fy3-3", "fy3-4", "fy3-5", "fy3-6", "fy3-7", "fy3-8", "fy3-9", "fy3-10", "fy3-11", "fy3-12", "fy3-13", "fy3-14", "fy3-15", "fy3-16",
+             "fy4-1", "fy4-2", "fy4-3", "fy4-4", "fy4-5", "fy4-6", "fy4-7", "fy4-8", "fy4-9", "fy4-10", "fy4-11", "fy4-12", "fy4-13", "fy4-14", "fy4-15", "fy4-16", "fy4-17",
+             "fy5-1", "fy5-2", "fy5-3", "fy5-4", "fy5-5", "fy5-6", "fy5-7", "fy5-8", "fy5-9", "fy5-10", "fy5-11", "fy5-12", "fy5-13", "fy5-14", "fy5-15", "fy5-16", "fy5-17",
+             "fy6-1", "fy6-2", "fy6-3", "fy6-4", "fy6-5", "fy6-6", "fy6-7", "fy6-8", "fy6-9", "fy6-10", "fy6-11", "fy6-12", "fy6-13", "fy6-14", "fy6-15", "fy6-16",
+             "fy7-1", "fy7-2", "fy7-3", "fy7-4", "fy7-5", "fy7-6", "fy7-7", "fy7-8", "fy7-9", "fy7-10", "fy7-11", "fy7-12", "fy7-13", "fy7-14", "fy7-15", "fy7-16",
+             "fy8-1", "fy8-2", "fy8-3", "fy8-4", "fy8-5", "fy8-6", "fy8-7", "fy8-8", "fy8-9", "fy8-10", "fy8-11", "fy8-12", "fy8-13", "fy8-14", "fy8-15", "fy8-16",
+             "fy9-aallot", "fy9-energia", "fy9-kaasut", "fy9-kokeellisuus", "fy9-lampo", "fy9-liike", "fy9-magnetismi-valo", "fy9-mittaaminen", "fy9-moderni", "fy9-sahkokentta", "fy9-sailymislait", "fy9-tasavirta", "fy9-voimat", "fy9-ympyraliike")
 # the template's words where both languages are shown; what only one reader needs (a script-less browser, an iframe's name) is English
 BI_PAIRED = ("pen", "answer")
 MODES = {"fi": ("FI", "Suomenkieliset kalvot"), "en": ("EN", "Englanninkieliset kalvot"), BI: ("EN+FI", "Kaksikieliset kalvot: englanti ja suomi")}
@@ -68,6 +83,13 @@ ICONS = {
     "tilanne": '<circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>',
     "esim": '<rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
     "ratk": '<circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+    # an eye (look at this), a magnifier's eye, a bulb, two scales, a graph, an arrow into a new place
+    "ilmio": '<path d="M3 20Q20 3 37 20Q20 37 3 20Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><circle cx="20" cy="20" r="6" fill="currentColor"/>',
+    "havainnoi": '<circle cx="12" cy="24" r="8" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="28" cy="24" r="8" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 16V8h6M28 16V8h-6M19 23h2" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>',
+    "oivalla": '<path d="M14 27c-4-3-6-7-6-11a12 12 0 0 1 24 0c0 4-2 8-6 11v3H14z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M15 36h10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>',
+    "vertaa": '<rect x="4" y="8" width="13" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="3.5"/><rect x="23" y="8" width="13" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="3.5"/>',
+    "tulkitse": '<path d="M6 5v29h29" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M10 28L18 19L24 23L33 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>',
+    "sovella": '<path d="M8 32L30 10M17 9h14v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
 }
 
 
@@ -297,6 +319,8 @@ def sized(svg):
 
 
 def block(b, figs, in_list=False):
+    # "read": true is text for reading mode (and the page without a script): the class never sees it, it is never a step
+    if b.get("read"): return '<div class="read">' + block({**b, "read": False, "f": False}, figs) + "</div>"
     at = f_attr(b)
     add = lambda cls: (at.replace('class="f', f'class="{cls} f') if at else f' class="{cls}"')
     if "p" in b: return f"<p{at}>{md(b['p'])}</p>"
@@ -309,6 +333,10 @@ def block(b, figs, in_list=False):
         long = any(len(x) > 26 for _, v in b["symbols"] for x in ((v.en, v.fi) if isinstance(v, parit.Pair) else (v,)))
         return f'<dl{add("sym long" if long else "sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(each(lambda x: x.replace(" (", chr(160) + "("), v))}</dd></div>" for k, v in b["symbols"]) + "</dl>"
     if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
+    if "fig" in b and "narrow" in b:        # "narrow": another drawing of the same thing for a phone, where a wide one is too small
+        wide = block({k: v for k, v in b.items() if k != "narrow"}, figs)
+        small = block({"fig": b["narrow"], **({"f": b["f"]} if "f" in b else {})}, figs)
+        return wide.replace('class="fig', 'class="fig wide-only', 1) + small.replace('class="fig', 'class="fig narrow-only', 1)
     if "fig" in b: return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}</figure>'
     if "img" in b: return photo(b, add("fig photo"), figs)
     if "options" in b:
@@ -378,7 +406,12 @@ def slide(n, s, figs, deck):
     if not right: cols = f'<div class="stack one">{left}</div>'
     head = (f'<header class="bh"><span class="badge">{icon(cls if cls in ICONS else "muisti")}{label}</span><h2>{md(s["title"])}</h2>{pen_svg}</header>')
     extra = (" haspen" if pen else "") + (" k-teoria" if kind == "teoria" else "")
-    return f'<section class="slide k-{cls}{extra}{own}" id="{sid}"><div class="kbox">{head}{cols}</div>{notes}</section>'
+    layout = s.get("layout")
+    if layout:
+        if layout not in LAYOUTS: raise ValueError(f"slide {n} {sid}: unknown layout {layout!r}")
+        extra += f" lay lay-{layout}"
+    of = f' data-kv-of="{s["of"]}"' if s.get("of") else ""          # the second half of a split EN+FI slide
+    return f'<section class="slide k-{cls}{extra}{own}" id="{sid}"{of}><div class="kbox">{head}{cols}</div>{notes}</section>'
 
 
 KATEX_CONFIG = r"""<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
@@ -493,7 +526,9 @@ def bilingual(path):
     for own in adjust["slides"].values():
         for lang, deck, decimal in (("en", en, "."), ("fi", fi, "{,}")):
             nums = computed(folder if lang == "en" else fi_path.parent, deck.get("calc"))
-            if lang in own: own[lang] = {fill_numbers(k, nums, decimal): fill_numbers(v, nums, decimal) for k, v in own[lang].items()}
+            if lang in own: own[lang] = {fill_numbers(k, nums, decimal): fill_numbers(v, nums, decimal) if v is not None else None for k, v in own[lang].items()}
+        if "split" in own: own["split"] = fill_numbers(own["split"], computed(folder, en.get("calc")), ".")
+        if "side" in own: own["side"] = [fill_numbers(x, computed(folder, en.get("calc")), ".") for x in own["side"]]
         if "gloss" in own:
             nums = computed(fi_path.parent, fi.get("calc"))
             own["gloss"] = {fill_numbers(k, nums, "{,}"): v for k, v in own["gloss"].items()}

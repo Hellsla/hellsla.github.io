@@ -1,0 +1,31 @@
+{
+ "slides": {
+  "led": {
+   "same": {
+    "right 1": "The same picture from another figure file."
+   }
+  },
+  "spektrit": {
+   "same": {
+    "right 1": "The same picture from another figure file."
+   },
+   "cols": "c28"
+  },
+  "ennuste1": {
+   "cols": "c64",
+   "class": "tight",
+   "side": [
+    "**B.** $2.20\\,\\text{eV}$ is enough for a red photon (about $2.0\\,\\text{eV}$) but not for a blue one (about $2.6\\,\\text{eV}$)."
+   ]
+  },
+  "vari": {
+   "cols": "c64"
+  },
+  "planck": {
+   "cols": "c37"
+  },
+  "lopuksi": {
+   "cols": "c64"
+  }
+ }
+}

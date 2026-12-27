@@ -1,0 +1,29 @@
+{
+ "slides": {
+  "sailyminen": {
+   "cols": "c37",
+   "class": "tight"
+  },
+  "autot": {
+   "cols": "c55"
+  },
+  "ratk1": {
+   "cols": "c73",
+   "class": "tight",
+   "side": [
+    "About ${n:ex-v:2}\\,\\text{m/s}$ in the original direction"
+   ]
+  },
+  "luistelijat": {
+   "cols": "c73",
+   "class": "tight",
+   "fi": {
+    "Levossa olevat luistelijat ($m_1 = 80\\,\\text{kg}$, $m_2 = 50\\,\\text{kg}$) työntävät toisiaan. Heti työnnön jälkeen $\\qv{v_2'} = 1{,}6\\,\\text{m/s}$. **Jään kitka jätetään huomiotta** työnnön ajalta.": "Levossa olevat luistelijat työntävät toisiaan. Heti työnnön jälkeen $\\qv{v_2'} = 1{,}6\\,\\text{m/s}$. **Jään kitka jätetään huomiotta** työnnön ajalta."
+   }
+  },
+  "biljardi": {
+   "cols": "c37",
+   "class": "tight"
+  }
+ }
+}

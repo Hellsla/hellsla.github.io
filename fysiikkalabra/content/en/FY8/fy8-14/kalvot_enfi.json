@@ -1,0 +1,22 @@
+{
+ "slides": {
+  "pet": {
+   "cols": "c73"
+  },
+  "rontgen": {
+   "cols": "c64"
+  },
+  "vaimeneminen": {
+   "cols": "c46",
+   "class": "tight"
+  },
+  "isotooppi": {
+   "cols": "c28",
+   "split": "Gamma radiation escapes from the body to the detector and ionises sparsely."
+  },
+  "suojelu": {
+   "cols": "c37",
+   "class": "tight"
+  }
+ }
+}

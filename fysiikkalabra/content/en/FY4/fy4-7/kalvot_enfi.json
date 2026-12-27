@@ -1,0 +1,16 @@
+{
+ "slides": {
+  "energiat": {
+   "cols": "c64"
+  },
+  "kaavat": {
+   "cols": "c64"
+  },
+  "nelio": {
+   "cols": "c64"
+  },
+  "liikenne": {
+   "cols": "c64"
+  }
+ }
+}

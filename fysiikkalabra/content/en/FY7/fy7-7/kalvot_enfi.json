@@ -1,0 +1,24 @@
+{
+ "slides": {
+  "huippu": {
+   "same": {
+    "left 7": "EN also says voltage frequency f; FI has f named just before."
+   },
+   "cols": "c64"
+  },
+  "generaattori": {
+   "fi": {
+    "Käämin läpi kulkeva **magneettivuo muuttuu**, joten käämiin indusoituu jännite.": "Käämin läpi kulkeva **magneettivuo** **muuttuu**, joten käämiin indusoituu jännite."
+   }
+  },
+  "sini": {
+   "cols": "c37",
+   "class": "tight"
+  },
+  "tehollinen": {
+   "cols": "c37",
+   "class": "tight",
+   "split": "For a sinusoidal alternating voltage and a resistor:"
+  }
+ }
+}

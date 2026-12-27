@@ -150,7 +150,7 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 ## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
-- 116.3 Laajennus FY1–FY9:ään ja kattavuusraportti (puuttuvat kieliversiot, poikkeavat rakenteet, käsin tarkistettavat kohdat).
+- 116.4 EN+FI yhdestä luvusta, joka odottaa opettajan päätöstä: fy9-liike (vaihtoehdot: `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`).
 
 ## 118. Oppituntikalvojen pedagoginen ja visuaalinen uudistus (opettaja 2026-12-27; toimeksianto sanasta sanaan `docs/briefs/oppituntikalvojen-uudistus-2026-12-27.md`)
 

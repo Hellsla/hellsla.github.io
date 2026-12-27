@@ -1,0 +1,30 @@
+{
+ "slides": {
+  "askel": {
+   "cols": "c55"
+  },
+  "ratk": {
+   "class": "tight",
+   "side": [
+    "$I \\approx {n:ex_I:2}\\,\\text{A}$: $10\\,\\text{A}$ is exceeded, $16\\,\\text{A}$ is not."
+   ]
+  },
+  "vvs": {
+   "class": "tight",
+   "cols": "c28",
+   "split": "An RCD does not prevent all shocks."
+  },
+  "eriste": {
+   "class": "tight",
+   "cols": "c28",
+   "split": "High-voltage conductors are bare, and they are insulated by the surrounding air."
+  },
+  "toiminta": {
+   "cols": "c55",
+   "class": "tight"
+  },
+  "keho": {
+   "cols": "c28"
+  }
+ }
+}

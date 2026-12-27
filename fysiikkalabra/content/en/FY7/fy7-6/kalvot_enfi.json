@@ -1,0 +1,20 @@
+{
+ "slides": {
+  "ennuste": {
+   "cols": "c64"
+  },
+  "pyorrevirta": {
+   "cols": "c64"
+  },
+  "energia": {
+   "class": "tight",
+   "cols": "c46",
+   "side": [
+    "$F$ magnitude of force ($\\text{N}$), $v$ speed ($\\text{m/s}$)"
+   ]
+  },
+  "ratk2": {
+   "class": "tight"
+  }
+ }
+}

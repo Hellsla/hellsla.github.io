@@ -1,0 +1,17 @@
+{
+ "slides": {
+  "jaksollinen": {
+   "cols": "c64"
+  },
+  "varahtely": {
+   "cols": "c64"
+  },
+  "ennuste-T": {
+   "class": "tight"
+  },
+  "sinimalli": {
+   "cols": "c28",
+   "class": "tight"
+  }
+ }
+}
