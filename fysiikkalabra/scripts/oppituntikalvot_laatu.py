@@ -78,6 +78,11 @@ PHONE = r"""() => { const bad = [];
     if (cut) bad.push(s.id + ': label cut: ' + cut[1].textContent.slice(0, 14));
     if (over) bad.push(s.id + ': labels overlap: ' + over[1].textContent.slice(0, 14));
   }
+  // a formula line past its card that cannot be scrolled is cut
+  for (const s of document.querySelectorAll('.slide')) { const c = (s.querySelector('.kbox') || s).getBoundingClientRect();
+    for (const e of s.querySelectorAll('.math .katex-html>.base, .ans .katex-html>.base')) { const r = e.getBoundingClientRect(); if (!r.width || r.right <= c.right + 1) continue;
+      let p = e.parentElement; while (p && p !== s && !/auto|scroll/.test(getComputedStyle(p).overflowX)) p = p.parentElement;
+      if (!p || p === s || p.getBoundingClientRect().right > c.right + 1) { bad.push(s.id + ': formula cut: ' + e.textContent.slice(0, 14)); break; } } }
   return bad; }"""
 
 

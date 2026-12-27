@@ -326,6 +326,9 @@ html:not(.js) .slide [data-until]{visibility:hidden}
 .kv-read .slide.lay .stack.one{display:flex;flex-direction:column}
 @media (max-width:759px){.slide.lay-compare .kbox>.stack.one{display:flex;flex-direction:column}.slide.lay .stack>.fig{flex:none}}
 .kv-read .slide.lay .stack>.fig{flex:none;height:auto}
+/* a renewed deck on a phone: a formula line longer than its card is scrolled, never cut */
+@media screen and (max-width:759px){.stage:has(.slide.lay) .slide .math{min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;padding-block:.15em}
+ .stage:has(.slide.lay) .slide :is(.cols,.stack,.step){min-width:0}}
 /* a block's "narrow": one drawing on a wide screen, another on a phone */
 .slide figure.narrow-only{display:none}
 @media screen and (max-width:759px){.slide figure.wide-only{display:none}.slide figure.narrow-only{display:flex}}

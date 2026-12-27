@@ -74,6 +74,9 @@ Voima punainen, nopeus sininen, kiihtyvyys oranssi ja nettovoima ontto vihreä n
 ruskea rengas (`#7a5200`, vastauksen korostusväri; ei punainen, joka on voiman väri). Väri ei ole koskaan ainoa tieto. Voimat piirretään kiinni kappaleeseen; työntö, paine ja ilmanvastus tulevat
 ulkoa kärki kappaletta vasten. Litra on L.
 
+## Puhelin
+Uudistetussa esityksessä korttia pidempi kaavarivi vierii sivusuunnassa; tarkistin antaa virheen, jos rivi leikkautuu.
+
 ## Kalvomäärä
 Raskaan kalvon saa jakaa kahdeksi (toimeksianto 2026-12-27). Uudistetussa esityksessä (käyttää `layout`ia) testi sallii
 12–22 kalvoa, muissa 12–17.
