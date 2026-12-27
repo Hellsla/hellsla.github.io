@@ -16,7 +16,8 @@
    "class": "tight"
   },
   "tasot": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "vyo": {
    "cols": "c37",

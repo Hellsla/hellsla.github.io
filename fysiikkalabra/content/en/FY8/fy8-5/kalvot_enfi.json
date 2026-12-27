@@ -1,7 +1,8 @@
 {
  "slides": {
   "kuori": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "orbitaali": {
    "cols": "c73",

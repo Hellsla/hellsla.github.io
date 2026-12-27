@@ -11,6 +11,9 @@
   },
   "liikenne": {
    "cols": "c64"
+  },
+  "kertaus": {
+   "class": "tight"
   }
  }
 }

@@ -5,7 +5,8 @@
    "class": "tight"
   },
   "autot": {
-   "cols": "c55"
+   "cols": "c55",
+   "class": "tight"
   },
   "ratk1": {
    "cols": "c73",
@@ -19,7 +20,10 @@
    "class": "tight",
    "fi": {
     "Levossa olevat luistelijat ($m_1 = 80\\,\\text{kg}$, $m_2 = 50\\,\\text{kg}$) työntävät toisiaan. Heti työnnön jälkeen $\\qv{v_2'} = 1{,}6\\,\\text{m/s}$. **Jään kitka jätetään huomiotta** työnnön ajalta.": "Levossa olevat luistelijat työntävät toisiaan. Heti työnnön jälkeen $\\qv{v_2'} = 1{,}6\\,\\text{m/s}$. **Jään kitka jätetään huomiotta** työnnön ajalta."
-   }
+   },
+   "side": [
+    "To the left at $ {n:v_heavy:2}\\,\\text{m/s}$. The kinetic energy comes from energy of the muscles."
+   ]
   },
   "biljardi": {
    "cols": "c37",

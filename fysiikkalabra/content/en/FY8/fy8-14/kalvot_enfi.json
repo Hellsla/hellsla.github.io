@@ -17,6 +17,9 @@
   "suojelu": {
    "cols": "c37",
    "class": "tight"
+  },
+  "janat": {
+   "class": "tight"
   }
  }
 }

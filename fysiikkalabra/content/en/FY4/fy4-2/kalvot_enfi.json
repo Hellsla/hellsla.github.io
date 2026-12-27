@@ -7,7 +7,10 @@
    "cols": "c64"
   },
   "ratk1": {
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "$t \\approx {n:ex-t:2}\\,\\text{s}$ and $\\qv{v} \\approx {n:ex-v:2}\\,\\text{m/s}$"
+   ]
   }
  }
 }

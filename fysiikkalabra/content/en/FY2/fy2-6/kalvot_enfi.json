@@ -9,6 +9,12 @@
   },
   "ydin": {
    "cols": "c55"
+  },
+  "viikko": {
+   "class": "tight"
+  },
+  "ratk2": {
+   "class": "tight"
   }
  }
 }

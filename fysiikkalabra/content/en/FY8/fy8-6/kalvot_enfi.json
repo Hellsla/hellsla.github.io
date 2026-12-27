@@ -3,7 +3,8 @@
   "led": {
    "same": {
     "right 1": "The same picture from another figure file."
-   }
+   },
+   "class": "tight"
   },
   "spektrit": {
    "same": {
@@ -19,7 +20,8 @@
    ]
   },
   "vari": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "planck": {
    "cols": "c37"

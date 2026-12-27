@@ -4,7 +4,8 @@
    "same": {
     "left 7": "EN also says voltage frequency f; FI has f named just before."
    },
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "generaattori": {
    "fi": {

@@ -4,7 +4,8 @@
    "cols": "c73"
   },
   "muutos": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "ratk": {
    "cols": "c64",

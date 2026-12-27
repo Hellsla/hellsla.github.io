@@ -6,7 +6,8 @@
    }
   },
   "harmoninen": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "pari": {
    "cols": "c55"

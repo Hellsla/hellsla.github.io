@@ -4,7 +4,8 @@
    "cols": "c28"
   },
   "perusyhtalo": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "saanto": {
    "cols": "c64"

@@ -25,6 +25,9 @@
   },
   "keho": {
    "cols": "c28"
+  },
+  "lampo": {
+   "class": "tight"
   }
  }
 }

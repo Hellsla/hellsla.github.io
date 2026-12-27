@@ -47,7 +47,7 @@
   }
   function widen(figs) {
     var s = figs.length && figs[0].closest('.slide');
-    for (var pass = 0; pass < 3; pass++) {
+    for (var pass = 0; pass < 8; pass++) {
       var more = false;
       figs.forEach(function (f) {
         var was = f.getAttribute('viewBox');

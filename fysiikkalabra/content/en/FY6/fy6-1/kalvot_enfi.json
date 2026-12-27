@@ -5,6 +5,12 @@
   },
   "jannite": {
    "cols": "c55",
+   "class": "tight",
+   "side": [
+    "$1.5\\,\\text{V}$: every coulomb brings $1.5\\,\\text{J}$ of energy to the lamp (the resistance of the wires and the battery itself is ignored)."
+   ]
+  },
+  "ratk": {
    "class": "tight"
   }
  }

@@ -4,7 +4,8 @@
    "cols": "c64"
   },
   "muutos": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "polttaminen": {
    "cols": "c73"
