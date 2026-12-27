@@ -105,7 +105,7 @@ Pilotin ohjeen lisäksi:
 
 ## Tarkistukset
 
-- `python scripts/test_oppituntikalvot.py`, koko ajo: 86 040 hyväksytty, 0 hylätty. Se mittaa jokaisen EN+FI-dian koossa
+- `python scripts/test_oppituntikalvot.py`, koko ajo: 86 545 hyväksytty, 0 hylätty (`main` mukaan lukien #2171). Se mittaa jokaisen EN+FI-dian koossa
   1920×1080, 1366×768 ja 1280×720 sekä lukutilan ja kielen vaihdon myös 390 px:n leveydellä.
 - Jokainen dia on katsottu kuvana 1280×720-koossa (kurssikohtaiset tarkistajat ja otokset). Kuvien nimiä on lisäksi
   verrattu koneellisesti EN-esitykseen.
