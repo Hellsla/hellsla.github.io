@@ -1,0 +1,21 @@
+{
+  "slides": {
+    "otsikko": [],
+    "ennuste": [],
+    "olomuodot": [],
+    "tasanteet": [],
+    "saanto": [],
+    "kaava": [],
+    "osat": [],
+    "simulaatio": [],
+    "esim1": [],
+    "ratk1": [],
+    "ratk1-b": [],
+    "kyllainen": [],
+    "hoyrynpaine": [],
+    "faasi": [],
+    "kosteus": [["water-vapour", "g1"], ["condensation", "g1"], ["energy", "g2"]],
+    "kastepiste": [],
+    "kooste": []
+  }
+}

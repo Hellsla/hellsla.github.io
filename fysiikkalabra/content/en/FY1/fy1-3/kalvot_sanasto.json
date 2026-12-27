@@ -1,0 +1,22 @@
+{
+  "slides": {
+    "otsikko": [],
+    "herate": [],
+    "mittaus": [],
+    "karkea": [],
+    "pysahdy-ka": [],
+    "virheet": [],
+    "toistettavuus": [],
+    "simulaatio": [["accuracy"], ["repeatability"], ["random-error"], ["systematic-error"]],
+    "keskiarvo": [],
+    "suhteellinen": [],
+    "pyoristys": [],
+    "lukema": [],
+    "esim1": [],
+    "ratk1": [],
+    "ratk1-b": [],
+    "vertailu": [],
+    "pysahdy-ero": [],
+    "nollakohta": []
+  }
+}

@@ -25,6 +25,7 @@ TERMS = i18n.ROOT / "assets/shared/oppituntikalvot/avainsanat.json"
 
 class Pair:
     """One text in the two languages; fi is "" when the line needs no Finnish (a formula, a number, the same words)."""
+    bar = False                             # a slide with a vocabulary bar (kalvot_sanasto.py): the terms are marked by the bar
     def __init__(self, en, fi): self.en, self.fi = en, fi
 
 

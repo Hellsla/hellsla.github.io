@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [],
+    "karry": [],
+    "ennuste-massa": [],
+    "testaa": [],
+    "kokonaisvoima": [],
+    "ennuste-voima": [],
+    "laki": [],
+    "massa": [["net-force"], ["mass"], ["acceleration", "right2"]],
+    "suunta": [],
+    "ennuste-lasku": [],
+    "tasapaino": [],
+    "esim1": [],
+    "ratk1": [],
+    "jarrutus": [],
+    "kuorma": [],
+    "pallo": []
+  }
+}

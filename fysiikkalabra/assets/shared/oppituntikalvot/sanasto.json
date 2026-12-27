@@ -1,0 +1,16 @@
+{
+  "accuracy": {"en": "accuracy", "fi": "oikeellisuus"},
+  "repeatability": {"en": "repeatability", "fi": "toistettavuus"},
+  "random-error": {"en": "random error", "fi": "satunnaisvirhe"},
+  "systematic-error": {"en": "systematic error", "fi": "systemaattinen virhe"},
+  "net-force": {"en": "net force", "fi": "kokonaisvoima"},
+  "mass": {"en": "mass", "fi": "massa"},
+  "acceleration": {"en": "acceleration", "fi": "kiihtyvyys"},
+  "water-vapour": {"en": "water vapour", "fi": "vesihöyry"},
+  "condensation": {"en": "condensation", "fi": "tiivistyminen", "match": "condensation|condenses?|condensing"},
+  "energy": {"en": "energy", "fi": "energia"},
+  "interference": {"en": "interference", "fi": "interferenssi"},
+  "constructive": {"en": "constructive", "fi": "vahvistava"},
+  "destructive": {"en": "destructive", "fi": "heikentävä"},
+  "nodal-line": {"en": "nodal line", "fi": "solmuviiva"}
+}

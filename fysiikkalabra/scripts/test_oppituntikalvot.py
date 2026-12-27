@@ -13,7 +13,7 @@ import argparse, base64, concurrent.futures, functools, html, io, http.server, i
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import _browser, kalvot_parit as parit, oppituntikalvot as ok
+import _browser, kalvot_parit as parit, kalvot_sanasto as sanasto, oppituntikalvot as ok
 
 ROOT = HERE.parent
 passed = failed = 0
@@ -38,14 +38,14 @@ class Server(socketserver.ThreadingMixIn, http.server.HTTPServer):
 # the smallest running text and figure label, and what sticks out of the shown slide
 MEASURE = r"""() => {
   const s = document.querySelector('.slide.cur'), r = s.getBoundingClientRect(), out = [], small = [], labels = [];
-  const skip = 'aside, .sk, .badge, .eyebrow, .ans-l, .vh, .katex-mathml, .katex, .opt-k, svg, .poster-fig, .credit, figcaption';   // a photograph's credit line is small on purpose
+  const skip = 'aside, .kv-tr, .sk, .badge, .eyebrow, .ans-l, .vh, .katex-mathml, .katex, .opt-k, svg, .poster-fig, .credit, figcaption';   // a photograph's credit line is small on purpose
     // the small-capital labels are not running text
   for (const e of s.querySelectorAll('*')) {
     if (e.closest('aside, .vh, .katex-mathml, .poster-fig')) continue;
     const b = e.getBoundingClientRect(); if (!b.width || !b.height) continue;
     if (!e.closest('svg, .katex') && (b.left < r.left - 1 || b.right > r.right + 1 || b.top < r.top - 1 || b.bottom > r.bottom + 1)) out.push(e.tagName + '.' + e.className);
     if (!e.closest(skip) && [...e.childNodes].some(c => c.nodeType === 3 && c.textContent.trim())) {
-      const f = parseFloat(getComputedStyle(e).fontSize); if (f < (e.closest('.bi .fi, .bi .gloss') ? 31 : 35.9)) small.push([Math.round(f * 10) / 10, e.textContent.trim().slice(0, 30)]); }
+      const f = parseFloat(getComputedStyle(e).fontSize); if (f < (e.closest('.bi .fi, .bi .gloss, .vbar .vf') ? 31 : 35.9)) small.push([Math.round(f * 10) / 10, e.textContent.trim().slice(0, 30)]); }
   }
   for (const d of s.querySelectorAll('.sfig .fig-tex')) {
     const fo = d.closest('foreignObject'), svg = fo.closest('svg'), m = svg.getScreenCTM(); if (!m) continue;
@@ -123,6 +123,12 @@ def bilingual_static(p):
     check(f"{name} en-fi: every id is one of a kind", len(ids) == len(set(ids)), sorted({i for i in ids if ids.count(i) > 1})[:4])
     check(f"{name} en-fi: a litre alone is L", not small_litres(page), small_litres(page))
     en, fi = page.count('<span class="en">'), page.count('<span class="fi" lang="fi">')
+    if sanasto.of(p.parent) is not None:       # a deck with a vocabulary bar (work queue 119): the English slides and the Finnish lines behind them
+        check(f"{name} en-fi: the Finnish lines are on the page", en >= fi > 20, (en, fi))
+        english = len(json.loads(p.read_text(encoding="utf-8"))["slides"])
+        check(f"{name} en-fi: the English deck's slides, none split", page.count('<section class="slide') == english)
+        check(f"{name} en-fi: a bar and the translation's script", 'class="vbar' in page and '<script src="sanasto.js">' in page)
+        return
     check(f"{name} en-fi: both languages are on the page (a line of maths only stands once)", en >= fi > 20, (en, fi))
     folder, deck = ok.bilingual(p)
     table = parit.terms()
@@ -162,6 +168,34 @@ def bilingual_exceptions():
     check("en-fi: a split at a block that is not there is an error", "no such block" in str(built(two, two, {"split": "x"})))
     got = parit.pair("**A** near, **B** far", "**A** lähellä, **B** kaukana")
     check("a line that lists several choices keeps each letter in both languages", got.fi == "**A** lähellä, **B** kaukana", got.fi)
+
+
+def vocabulary_exceptions():
+    """The vocabulary bar (work queue 119): a slide's terms are data, and a missing or doubled one stops the build."""
+    table = {"mass": {"en": "mass", "fi": "massa"}, "net-force": {"en": "net force", "fi": "kokonaisvoima"}}
+    def deck():
+        return {"id": "koe", "slides": [{"id": "a", "type": "teoria", "title": parit.Pair("T", "T"), "pairs": True, "left": [
+            {"p": parit.pair("The net force changes the mass $m_{mass}$.", "Kokonaisvoima."), "f": False},
+            {"p": parit.pair("The mass doubles.", "Massa kaksinkertaistuu.")}]}]}
+    def built(slides, t=table):
+        d = deck()
+        try: sanasto.apply(d, {"slides": slides}, t); return d["slides"][0]
+        except ValueError as e: return str(e)
+    got = built({"a": [["net-force"], ["mass", "left2"]]})
+    check("vocabulary: two terms in order, the second at the step of its block", not isinstance(got, str) and [(v["en"], v["step"]) for v in got["vocab"]] == [("net force", None), ("mass", "t-left2")]
+          and got["left"][1]["f"] == "t-left2", got)
+    check("vocabulary: a term is marked once, never in a formula, never before its step",
+          not isinstance(got, str) and ok.md(got["left"][0]["p"]).count("key-term") == 1 and "m_{mass}" in ok.md(got["left"][0]["p"]) and ok.md(got["left"][1]["p"]).count("key-term") == 1,
+          got if isinstance(got, str) else [ok.md(x["p"]) for x in got["left"]])
+    check("vocabulary: a slide without terms gets no bar", built({"a": []}).get("vocab") == [])
+    check("vocabulary: a slide that is not listed stops the build", "not listed" in str(built({})))
+    check("vocabulary: a slide the deck does not have stops the build", "no slide" in str(built({"a": [], "b": []})))
+    check("vocabulary: an unknown term stops the build", "no such term" in str(built({"a": [["nope"]]})))
+    check("vocabulary: a term without Finnish stops the build", "both languages" in str(built({"a": [["mass"]]}, {"mass": {"en": "mass", "fi": ""}})))
+    check("vocabulary: a doubled term stops the build", "twice" in str(built({"a": [["mass"], ["mass", "left2"]]})))
+    check("vocabulary: the same words under two ids are doubled too", "twice" in str(built({"a": [["mass"], ["m2"]]}, {**table, "m2": {"en": "Mass", "fi": "massa"}})))
+    check("vocabulary: six terms stop the build", "more than 5" in str(built({"a": [[k] for k in "abcdef"]}, {k: {"en": k, "fi": k} for k in "abcdef"})))
+    check("vocabulary: a step of a block that shows at once stops the build", "shows at once" in str(built({"a": [["mass", "left1"]]})))
 
 
 def bilingual_browser(b, base, name):
@@ -261,6 +295,7 @@ def together():
     """What is checked of all decks together, without a browser."""
     english()
     bilingual_exceptions()
+    vocabulary_exceptions()
     linked = [f.relative_to(ROOT).as_posix() for d in ("templates", "content", "assets/shared/esitykset") for f in (ROOT / d).rglob("*")
               if f.suffix in (".html", ".js", ".md") and f.is_file() and "vendor" not in f.parts and re.search(r"""["'(/]kalvot/[a-z]+\d*-\d+""", f.read_text(errors="ignore"))]
     check("no page or the presentations' catalogue links a deck", not linked, linked[:3])

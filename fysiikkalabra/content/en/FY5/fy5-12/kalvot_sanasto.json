@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [],
+    "allas": [],
+    "ennuste": [],
+    "superpositio": [],
+    "pulssit": [],
+    "interferenssi": [["interference"], ["constructive", "left2"], ["destructive", "left3"], ["nodal-line", "left4"]],
+    "matkaero": [],
+    "ehdot": [],
+    "viivat": [],
+    "solmut": [],
+    "esim1": [],
+    "ratk1": [],
+    "esim2": [],
+    "ratk2": [],
+    "loppu": []
+  }
+}
