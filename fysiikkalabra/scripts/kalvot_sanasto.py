@@ -84,7 +84,29 @@ def early(slide, rx):
     return later and not now and not any(said(k) for k in slide.get("keys", []))
 
 
-def apply(deck, choice, words):
+def picture_words(folder):
+    """The Finnish words of the deck's pictures: the keys of the figure dictionaries beside the English source."""
+    out = set()
+    for name in ("figures.json", "kalvot_figures.json"):
+        f = folder / name
+        if f.is_file(): out |= set(json.loads(f.read_text(encoding="utf-8")))
+    return out
+
+
+def choices(deck, choice, pictured):
+    """A prediction whose choices have their words inside the picture: the same words in Finnish, for the translation."""
+    listed = choice.get("choices", {})
+    slides = {s["id"]: s for s in deck["slides"]}
+    for sid, rows in listed.items():
+        where = f"{deck['id']} {sid}: {FILE} choices"
+        if not slides.get(sid, {}).get("vocab"): raise ValueError(f"{where}: no slide with a bar")
+        for _, *said in rows:
+            lost = [w for w in said if w not in pictured]
+            if lost or not said: raise ValueError(f"{where}: not the words of the Finnish pictures: {lost}")
+        slides[sid]["choices"] = rows
+
+
+def apply(deck, choice, words, pictured=frozenset()):
     """The merged deck (kalvot_parit.merge) with each slide's bar in "vocab" and its terms marked in the English text."""
     ids = [s["id"] for s in deck["slides"]]
     missing, unknown = [i for i in ids if i not in choice["slides"]], sorted(set(choice["slides"]) - set(ids))
@@ -117,4 +139,5 @@ def apply(deck, choice, words):
             rx = v.pop("rx")
             if v["step"] is None and early(s, rx): raise ValueError(f"{where}: {v['en']}: the term would show before the step whose text says it")
             any(mark(pair, rx) for pair, at in lines(s) if v["step"] is None or at == v["step"])
+    choices(deck, choice, pictured)
     return deck

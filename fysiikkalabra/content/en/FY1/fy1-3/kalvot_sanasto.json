@@ -16,7 +16,7 @@
     "ratk1": [["mean", "g1"], ["error-estimate", "g2"]],
     "ratk1-b": [["relative-uncertainty"]],
     "vertailu": [],
-    "pysahdy-ero": [["error-estimate"]],
+    "pysahdy-ero": [["error-estimate"], ["mean", "g1"]],
     "nollakohta": [["zero-point"], ["systematic-error", "g2"]]
   }
 }

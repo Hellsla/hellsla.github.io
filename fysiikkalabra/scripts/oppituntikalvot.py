@@ -375,6 +375,8 @@ def vocab_bar(s):
         step = f' f" data-f="{html.escape(v["step"])}' if v["step"] else ""
         out += f'<span class="vt{step}"><span class="ve key-term">{md(v["en"])}</span> <span class="vf" lang="fi">{md(v["fi"])}</span></span>'
     long = sum(len(v["en"]) + len(v["fi"]) for v in s["vocab"]) > 80          # too long for one row: English above Finnish
+    said = "".join(f'<span><b>{html.escape(n)}</b> {html.escape(" · ".join(w))}</span>' for n, *w in s.get("choices", []))
+    if said: out += f'<span class="vc" lang="fi">{said}</span>'
     return f'<div class="vbar{" two" if long else ""}">{out}</div>'
 
 
@@ -554,7 +556,7 @@ def bilingual(path):
             nums = computed(fi_path.parent, fi.get("calc"))
             own["gloss"] = {fill_numbers(k, nums, "{,}"): v for k, v in own["gloss"].items()}
     deck = parit.merge(en, fi, adjust, lambda s, l: badge(s, {"slides": (en if l == "en" else fi)["slides"]}, l))
-    return folder, deck if choice is None else sanasto.apply(deck, choice, sanasto.table())
+    return folder, deck if choice is None else sanasto.apply(deck, choice, sanasto.table(), sanasto.picture_words(folder))
 
 
 def render(path, lang=i18n.SOURCE, missing=None):

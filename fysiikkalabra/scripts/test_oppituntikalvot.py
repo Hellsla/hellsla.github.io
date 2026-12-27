@@ -191,6 +191,19 @@ BAR = r"""() => { const s = document.querySelector('.slide.cur'), b = s.querySel
     const due = !f || [...s.querySelectorAll('[data-f="' + f + '"]')].some(e => !e.classList.contains('vt') && e.classList.contains('on'));
     if (!due && +getComputedStyle(v).opacity > 0.01 && getComputedStyle(v).visibility !== 'hidden') out.push('term before its step: ' + v.textContent);
   }
+  const k = b.querySelector('.kv-tr');
+  if (k) { const a = getComputedStyle(k, '::after'), q = k.getBoundingClientRect(), w = parseFloat(a.width), t = parseFloat(a.height), y = q.top + q.height / 2;
+    if (!(w >= 44 && t >= 44)) out.push('touch area under 44 px: ' + w + ' x ' + t);
+    else if (y - t / 2 < r.top - 1 || y + t / 2 > r.bottom + 1) out.push('touch area leaves the bar'); }
+  return out; }"""
+
+# the translation of a slide whose pictures hold choices: the choices stand in the bar, and the bar holds them
+CHOICES = r"""() => { const s = document.querySelector('.slide.cur'), c = s.querySelector('.vbar > .vc'); if (!c) return [];
+  s.classList.add('tr'); const b = s.querySelector('.vbar'), r = b.getBoundingClientRect(), out = [];
+  if (!c.getClientRects().length) out.push('choices not shown');
+  if (b.scrollWidth > b.clientWidth + 1 || r.height > s.getBoundingClientRect().height * 0.15) out.push('bar overflows with the choices');
+  for (const x of c.children) { const q = x.getBoundingClientRect(); if (q.left < r.left - 1 || q.right > r.right + 1 || q.top < r.top - 1 || q.bottom > r.bottom + 1) out.push('choice outside the bar: ' + x.textContent); }
+  s.classList.remove('tr'); if (c.getClientRects().length) out.push('choices shown without the translation');
   return out; }"""
 
 
@@ -203,6 +216,8 @@ def bar_checks(pg, where):
         if pg.evaluate("!document.querySelector('.slide.cur .f:not(.on)')"): break
         pg.evaluate("kalvot.next()")
     check(f"{where}: the bar fits, is at most 15 % high and shows no term early", not bad, bad[:3])
+    said = pg.evaluate(CHOICES)
+    check(f"{where}: the pictures' choices stand in Finnish in the bar while translating", not said, said[:3])
     pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(260)
 
 
@@ -211,7 +226,8 @@ def bar_faults(pg, where):
     k = pg.evaluate("[...document.querySelectorAll('.slide')].findIndex(s => s.querySelector('.vbar .vt.f'))")
     if k < 0: return
     for name, css, word in (("too high", ".vbar{min-height:12em!important}", "of the slide"), ("too wide", ".vt{min-width:70%!important;flex:none}", "bar"),
-                            ("early", ".js .vbar .vt.f{opacity:1!important;visibility:visible!important}", "before its step")):
+                            ("early", ".js .vbar .vt.f{opacity:1!important;visibility:visible!important}", "before its step"),
+                            ("small button", ".kv-tr::after{width:20px!important;height:20px!important}", "touch area")):
         pg.evaluate(f"kalvot.show({k})"); tag = pg.add_style_tag(content=css); pg.wait_for_timeout(300)
         got = pg.evaluate(BAR); tag.evaluate("e => e.remove()")
         check(f"{where}: the bar check finds a planted fault ({name})", any(word in g for g in got), got)
@@ -245,6 +261,10 @@ def vocabulary_exceptions():
     check("vocabulary: a term before the step that says it stops the build", "before the step" in str(built({"a": [["m3"]]}, {"m3": {"en": "doubles", "fi": "x"}})))
     d = deck(); d["slides"][0]["left"][1]["p"] = parit.Pair("A line without Finnish.", "")
     check("vocabulary: an English line without Finnish is found", untranslated(d, set()) == ["A line without Finnish."], untranslated(d, set()))
+    d = deck(); d["slides"][0]["vocab"] = [1]
+    try: sanasto.choices(d, {"choices": {"a": [["A", "ei kuvassa"]]}}, {"massa"}); got = None
+    except ValueError as e: got = str(e)
+    check("vocabulary: a choice that is no word of the Finnish pictures stops the build", got and "not the words" in got, got)
     check("vocabulary: a step of a block that shows at once stops the build", "shows at once" in str(built({"a": [["mass", "left1"]]})))
 
 

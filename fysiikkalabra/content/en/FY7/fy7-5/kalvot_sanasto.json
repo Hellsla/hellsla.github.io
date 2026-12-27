@@ -4,11 +4,11 @@
     "faraday": [["coil"], ["induced-voltage", "g5"]],
     "ennuste": [["coil"], ["magnetic-field"]],
     "kentta": [["coil"], ["magnetic-field"]],
-    "vuo": [["magnetic-flux"], ["flux-density", "g5"]],
+    "vuo": [["magnetic-flux"], ["perpendicular", "g4"], ["flux-density", "g5"]],
     "induktio": [["em-induction"], ["magnetic-flux"], ["induced-voltage"], ["induced-current", "g1"]],
     "kaanna": [["coil"], ["magnetic-flux", "left3"]],
     "kuvaaja": [["magnetic-flux", "g6"], ["induced-voltage"]],
-    "laki": [["law-of-induction"], ["mean-voltage", "left2"]],
+    "laki": [["law-of-induction"], ["mean-voltage", "left2"], ["magnetic-flux", "left2"]],
     "vauhti": [["induced-voltage"]],
     "esim1": [["uniform-field"], ["flux-density"]],
     "ratk1": [["magnetic-flux"]],
@@ -18,5 +18,6 @@
     "ratk2": [["perpendicular"]],
     "ratk2-b": [["magnetic-flux", "g1"]],
     "dynamo": [["magnetic-flux", "g2"]]
-  }
+  },
+  "choices": {"ennuste": [["A", "kuin tullessa"], ["B", "nolla"], ["C", "päinvastainen"], ["D", "suurin"]]}
 }

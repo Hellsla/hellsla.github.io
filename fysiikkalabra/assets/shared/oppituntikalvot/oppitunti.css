@@ -346,7 +346,7 @@ html:not(.js) .slide [data-until]{visibility:hidden}
 .js .slide.sb.tr .gloss{display:block}
 .js .slide.sb.tr.k-title h1 .fi{display:block;font-size:1em;opacity:1}
 /* the bar: the slide's terms, English bold over the page's highlighter stroke, Finnish plain beside it */
-.vbar{position:relative;flex:none;display:flex;align-items:center;justify-content:space-evenly;gap:.3em 1.6em;margin-top:.25em;min-height:2.1em;padding:.15em 2.2em;
+.vbar{position:relative;flex:none;display:flex;align-items:center;justify-content:space-evenly;gap:.3em 1.6em;margin-top:.25em;min-height:2.1em;padding:.15em 3em;
  background:var(--tint);border-top:.08em solid rgba(26,77,46,.35);border-radius:.3em;color:var(--ink);font-size:.95em;line-height:1.2;text-align:center}
 .vt{display:block;min-width:0}
 /* no term yet: the room is kept, the colour and the line come with the first term */
@@ -362,6 +362,15 @@ html:not(.js) .slide [data-until]{visibility:hidden}
 .kv-tr{position:absolute;right:.5em;bottom:.45em;z-index:3;min-width:2.4em;min-height:2em;padding:0 .4em;border:1px solid var(--line);border-radius:.45em;
  background:var(--surface);color:var(--ink2);font:700 .55em var(--sans);cursor:pointer;pointer-events:auto}
 .vbar>.kv-tr{right:.4em;bottom:auto;top:50%;transform:translateY(-50%)}
+/* a touch area of at least 44 × 44 px around the small button; it stays inside the bar, which is never lower than that */
+.kv-tr{white-space:nowrap}
+.kv-tr::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+@media (min-width:760px){.js .vbar{min-height:max(2.1em,46px)}}
+/* the choices a picture holds, in Finnish: in the bar's place while the slide is translated */
+.vbar>.vc{display:none}
+.js .slide.sb.tr .vbar:has(>.vc)>.vt{display:none}
+.js .slide.sb.tr .vbar>.vc{display:flex;flex-wrap:wrap;justify-content:center;gap:.2em 1.6em;font-size:.9em;color:var(--ink)}
+.js .slide.sb.tr .vbar:has(>.vc){background:var(--surface);border-top-color:var(--line)}
 /* the bar takes a tenth of the height: the large question of "hero" and "pick" gives it, not the picture */
 @media (min-width:760px){.js .slide.sb.lay-hero .stack.one>p,.js .slide.sb.lay-pick .stack.one>p{font-size:1.2em}}
 .kv-tr[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}

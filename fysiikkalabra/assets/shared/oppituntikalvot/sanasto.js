@@ -11,7 +11,7 @@
   }
   function toggle() { var s = current(); if (s) set(s, !s.classList.contains('tr')); }
   S.forEach(function (s) {
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'kv-tr'; b.textContent = 'FI'; b.lang = 'fi';
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'kv-tr'; b.textContent = 'FI (T)'; b.lang = 'fi';
     b.title = 'Näytä suomennos (T)'; b.setAttribute('aria-label', b.title); b.setAttribute('aria-pressed', 'false');
     b.onclick = function () { set(s, !s.classList.contains('tr')); b.blur(); };
     (s.querySelector('.vbar') || s).appendChild(b);

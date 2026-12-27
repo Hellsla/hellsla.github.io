@@ -365,7 +365,7 @@
      "f": false
     },
     {
-     "p": "A liquid **boils** when this pressure equals the outside pressure.",
+     "p": "A liquid **boils** when this pressure equals the external pressure.",
      "f": "g1"
     },
     {
