@@ -414,17 +414,17 @@ def glass(narrow=False):
     for x, y in ((729, 232), (729, 258), (729, 285), (729, 312), (729, 338), (754, 245), (756, 272), (753, 298), (755, 325), (780, 262), (781, 290), (779, 316), (802, 288)):
         f.circle(x, y, 13, WATER_LIGHT, WATER, 3)
     # vapour: far apart, moving
-    for x, y, dx, dy in ((860, 158, -34, 22), (990, 200, -40, -6), (1032, 290, -36, 14), (905, 250, -44, 8), (800, 176, -28, 30), (1010, 398, -20, -34)):
+    for x, y, dx, dy in ((860, 158, -34, 22), (990, 200, -40, -6), (1032, 290, -36, 14), (905, 250, -44, 8), (800, 176, -28, 30)):
         f.circle(x, y, 13, WHITE, WATER, 3)
         f.arrow(x + dx * 0.45, y + dy * 0.45, x + dx * 1.25, y + dy * 1.25, INK, 3, 12)
     f.tex(940, 70, r"\text{vesihöyry}", "middle", INK, 34, 210, bg=True)
     f.tex(940, 112, r"\text{(näkymätön)}", "middle", MUTED, 30, 220)
-    f.tex(885, 402, r"\text{vettä (neste)}", "middle", INK, 34, 260, bg=True)
+    f.tex(885, 388, r"\text{vettä (neste)}", "middle", INK, 34, 260, bg=True)
     f.add("</g></g>")
     f.add('<g class="f" data-f="g2">')
     f.add('<g transform="translate(%s)">' % ("100,0" if not narrow else "-565,850"))
     f.block_arrow(752, 362, 660, 362, HEAT, 18, 40, 30)
-    f.tex(797, 446, r"\text{energiaa}", "middle", HOT, 34, 200, bg=True)
+    f.tex(815, 456, r"\text{energiaa}", "middle", HOT, 34, 200, bg=True)
     f.add("</g></g>")
     return f.svg() if narrow else re.sub(r'viewBox="[^"]*"', 'viewBox="-95 0 1315 540"', f.svg(), count=1)
 
