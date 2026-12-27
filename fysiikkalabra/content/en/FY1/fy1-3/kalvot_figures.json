@@ -31,5 +31,22 @@
  "ei oikea": "not accurate",
  "oikea,": "accurate,",
  "ei toistettava": "not repeatable",
- "Kuusi mittaustulosta lukusuoralla: suurin ja pienin tulos rajaavat vaihteluvälin, keskiarvo on keskellä ja virhearvio on vaihteluvälin puolikas.": "Six results on a number line: the largest and smallest bound the range, the mean is in the middle and the error estimate is half the range."
+ "Kuusi mittaustulosta lukusuoralla: suurin ja pienin tulos rajaavat vaihteluvälin, keskiarvo on keskellä ja virhearvio on vaihteluvälin puolikas.": "Six results on a number line: the largest and smallest bound the range, the mean is in the middle and the error estimate is half the range.",
+ "Kuula vierii kourua pitkin. Kolme sekuntikelloa näyttää samasta vierimisestä eri ajat: 3,12 s, 3,25 s ja 3,07 s.": "A ball rolls down a channel. Three stopwatches show different times for the same roll: 3.12 s, 3.25 s and 3.07 s.",
+ "Kuusi mittaustulosta aika-akselilla: viisi tulosta on lähellä toisiaan noin 3,25 sekunnissa, yksi on 3,52 sekunnissa.": "Six measurement results on a time axis: five are close together at about 3.25 seconds, one is at 3.52 seconds.",
+ "poikkeava tulos": "outlying result",
+ "Tulokset ovat tiiviissä ryhmässä oikean arvon kohdalla.": "The results are in a tight group at the true value.",
+ "Tulokset ovat tiiviissä ryhmässä, mutta koko ryhmä on oikean arvon oikealla puolella.": "The results are in a tight group, but the whole group is to the right of the true value.",
+ "Tulokset ovat hajallaan oikean arvon molemmin puolin.": "The results are scattered on both sides of the true value.",
+ "Aika-akselilla mitattu arvo. Oikea arvo näytetään mittausvirheen havainnollistamiseksi, ja lopuksi vain epävarmuusväli mitatun arvon ympärillä.": "A time axis with the measured value. The true value is shown to illustrate the measurement error, and finally only the uncertainty interval around the measured value.",
+ "mitattu arvo": "measured value",
+ "mittausepävarmuus": "measurement uncertainty",
+ "Satunnaisvirhe: tulokset ovat hajallaan oikean arvon molemmin puolin.": "Random error: the results are scattered on both sides of the true value.",
+ "Systemaattinen virhe: tulokset ovat tiiviissä ryhmässä oikean arvon oikealla puolella.": "Systematic error: the results are in a tight group to the right of the true value.",
+ "Neljä maalitaulua A–D: A:ssa osumat ovat tiiviisti keskellä, B:ssä tiiviisti sivussa, C:ssä hajallaan keskikohdan ympärillä ja D:ssä hajallaan sivussa.": "Four targets A–D: A has its hits tight in the middle, B tight off centre, C scattered around the middle and D scattered off centre.",
+ "Kuusi mittaustulosta lukusuoralla. Ensin näkyvät tulokset, sitten keskiarvo, sitten vaihteluväli ja sen puolikas.": "Six results on a number line. First the results show, then the mean, then the range and half of it.",
+ "Kaksi epävarmuusväliä aika-akselilla 3,0–3,5 s: 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin.": "Two uncertainty intervals on a time axis 3.0–3.5 s: 3.18 s ± 0.12 s and 3.35 s ± 0.10 s partly overlap.",
+ "päällekkäin": "they overlap",
+ "Mittaustulos 3,1817 s ja virhearvio 0,12 s: tulos pyöristetään samaan desimaaliin kuin virhearvio, 3,18 s ± 0,12 s.": "A result of 3.1817 s with an error estimate of 0.12 s: the result is rounded to the same decimal place as the error estimate, 3.18 s ± 0.12 s.",
+ "Kaksi pyöristystä: 2,4583 s ± 0,07 s on 2,46 s ± 0,07 s, ja 1,7362 s ± 0,14 s on 1,74 s ± 0,14 s.": "Two roundings: 2.4583 s ± 0.07 s is 2.46 s ± 0.07 s, and 1.7362 s ± 0.14 s is 1.74 s ± 0.14 s."
 }

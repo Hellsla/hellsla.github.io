@@ -284,3 +284,51 @@
 /* a figure's "?" goes when the step that answers it shows (and where every step shows: print, no script) */
 .sfig:has(.f.on[data-f="v"]) .kv-gone,html:not(.js) .sfig .kv-gone{display:none}
 @media print{.sfig .kv-gone{display:none}}
+
+/* ---------- work queue 118.1: the renewed decks (docs/KALVOT_DESIGN_GUIDE.md). Every rule needs a new class or attribute,
+   so a deck without "layout", "read" or "data-until" looks as before. ---------- */
+.slide.k-ilmio,.slide.k-havainnoi,.slide.k-oivalla,.slide.k-vertaa,.slide.k-tulkitse,.slide.k-sovella{padding:.9em 1em}
+.k-ilmio .kbox{--c:#245a7a}.k-havainnoi .kbox{--c:#135e5a}.k-oivalla .kbox{--c:#7a5200}.k-vertaa .kbox{--c:#4b5563}.k-tulkitse .kbox{--c:#5b3d8a}.k-sovella .kbox{--c:var(--esim)}
+/* text for reading mode only (and for the page without a script); the class sees the short slide */
+.js .slide .read{display:none}
+.slide .read{font-size:.85em;color:var(--ink2)}.slide .read p{line-height:1.4}
+/* a figure part that gives way to the next step (one interval highlighted at a time): data-until="g2" is gone when g2 shows;
+   the same data-f on two figures moves them together */
+.slide:has(.f.on[data-f="g1"]) [data-until="g1"],.slide:has(.f.on[data-f="g2"]) [data-until="g2"],.slide:has(.f.on[data-f="g3"]) [data-until="g3"],
+.slide:has(.f.on[data-f="g4"]) [data-until="g4"],.slide:has(.f.on[data-f="g5"]) [data-until="g5"],.slide:has(.f.on[data-f="g6"]) [data-until="g6"]{visibility:hidden}
+/* printed, or without a script, every step shows at once: what gives way to a later step stays away */
+@media print{.slide [data-until]{visibility:hidden}}
+html:not(.js) .slide [data-until]{visibility:hidden}
+/* hero: a short question, one picture as large as the sheet lets it be */
+.slide.lay-hero .kbox>.stack.one{justify-content:flex-start;align-items:stretch;gap:.35em}
+.slide.lay-hero .stack.one>p,.slide.lay-compare .stack.one>p,.slide.lay-pick .stack.one>p{text-align:center}
+@media (min-width:760px){.slide.lay-hero .stack.one>p,.slide.lay-pick .stack.one>p{font-size:1.45em}
+ .slide.bi.lay-hero .stack.one>p,.slide.bi.lay-pick .stack.one>p{font-size:1.15em}}
+.js .slide.lay .stack>.fig{flex:1 1 0;min-height:0}
+.slide.lay-compare .stack.one>p{font-size:1.15em}
+/* side: little text beside a picture, large enough to read from the back */
+@media (min-width:760px){.js .slide.lay-side .cols>.stack:not(.side){font-size:1.3em;gap:.7em}
+ .js .slide.bi.lay-side .cols>.stack:not(.side){font-size:1.1em;gap:.45em}
+ .js .slide.lay-side .kbox>.stack.one{font-size:1.3em;gap:.3em;justify-content:flex-start}
+ .js .slide.bi.lay-side .kbox>.stack.one{font-size:1.05em}
+ .js .slide.lay-side .kbox>.stack.one>.step{padding-bottom:.4em;flex:none}}
+/* compare: each figure above its caption, the pairs side by side */
+.slide.lay-compare .kbox>.stack.one{display:grid;grid-template-rows:minmax(0,1fr) auto;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:.3em 1.2em;justify-content:stretch}
+.slide.lay-compare .stack.one>.fig+*{align-self:start}
+/* graph: the figure is three quarters of the sheet, the question beside it */
+@media (min-width:760px){
+ .slide.lay-graph .kbox .cols{grid-template-columns:minmax(0,1fr) minmax(0,3fr)}
+ .slide.lay-graph .cols>.stack.side{border-left:0;padding-left:0}
+}
+/* pick: the picture options take the sheet */
+.js .slide.lay-pick.has-opts .kbox>.stack.one{justify-content:flex-start;gap:.4em}
+.js .slide.lay-pick.has-opts .kbox>.stack.one>.opts{flex:1 1 0;max-height:none}
+.kv-read .slide.lay .stack.one{display:flex;flex-direction:column}
+@media (max-width:759px){.slide.lay-compare .kbox>.stack.one{display:flex;flex-direction:column}.slide.lay .stack>.fig{flex:none}}
+.kv-read .slide.lay .stack>.fig{flex:none;height:auto}
+/* a renewed deck on a phone: a formula line longer than its card is scrolled, never cut */
+@media screen and (max-width:759px){.stage:has(.slide.lay) .slide .math{min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;padding-block:.15em}
+ .stage:has(.slide.lay) .slide :is(.cols,.stack,.step){min-width:0}}
+/* a block's "narrow": one drawing on a wide screen, another on a phone */
+.slide figure.narrow-only{display:none}
+@media screen and (max-width:759px){.slide figure.wide-only{display:none}.slide figure.narrow-only{display:flex}}

@@ -75,7 +75,10 @@ def static(p):
     folder, deck = ok.load(p, "fi")
     files = ok.render(p)
     page = files[f"{folder.name}.html"]
-    check(f"{folder.name}: 12-17 slides", 12 <= len(deck["slides"]) <= 17, len(deck["slides"]))
+    # a renewed deck (work queue 118, it uses "layout") may grow where the teacher's commission of 2026-12-27 splits a heavy slide
+    # ("Kalvojen kokonaismäärää saa kasvattaa perustellusti"); the others keep the 12-17 of 2026-12-23
+    most = 22 if any("layout" in x for x in deck["slides"]) else 17
+    check(f"{folder.name}: 12-{most} slides", 12 <= len(deck["slides"]) <= most, len(deck["slides"]))
     for name, text in files.items():
         check(f"{name}: noindex", '<meta name="robots" content="noindex">' in text)
         check(f"{name}: nothing from outside", not re.search(r'(?:src|href)="(?:https?:)?//', text))
@@ -735,6 +738,45 @@ def extras(b, tmp, url, shots):
     pg.close()
 
 
+def graph_pair(b, tmp, url, shots):
+    """118.1: the "graph" layout with two graphs that advance in step: the same data-f reveals in both, data-until gives way, and going back undoes it."""
+    def graph(name):
+        return (f'<svg class="sfig" viewBox="0 0 600 220" role="img" aria-label="{name}"><path d="M20,10 V200 H580" fill="none" stroke="#222" stroke-width="4"/>'
+                f'<g data-until="g1"><circle class="before" cx="100" cy="150" r="14"/></g><g class="f" data-f="g1"><circle class="one" cx="300" cy="100" r="14"/></g>'
+                f'<g class="f" data-f="g2"><circle class="two" cx="500" cy="50" r="14"/></g></svg>')
+    deck = {"id": "koe", "title": "Koe", "slides": [{"type": "tulkitse", "id": "g", "layout": "graph", "title": "Mitä kuvaajat kertovat?",
+            "left": [{"p": "Vertaa kuvaajia.", "f": False}], "right": [{"fig": "kalvo/x", "f": False}, {"fig": "kalvo/v", "f": False}]}]}
+    (pathlib.Path(tmp) / "kalvot" / "pari.html").write_text(ok.deck_html(deck, lambda n: graph(n[-1]), "fi"))
+    pg = b.new_page(viewport={"width": 1366, "height": 768}, reduced_motion="reduce")
+    pg.goto(url + "pari.html"); pg.wait_for_function("window.kalvot")
+    seen = "['one','two','before'].map(c => [...document.querySelectorAll('.cur .' + c)].filter(e => getComputedStyle(e).visibility === 'visible' && getComputedStyle(e.parentNode).opacity !== '0').length)"
+    def at(key):
+        pg.keyboard.press(key); pg.wait_for_timeout(700); return pg.evaluate(seen)
+    check("two graphs: before the first step only the start points", pg.evaluate(seen) == [0, 0, 2], pg.evaluate(seen))
+    got = at("ArrowRight"); check("two graphs: the first step shows in both, the start points give way", got == [2, 0, 0], got)
+    got = at("ArrowRight"); check("two graphs: the second step shows in both", got == [2, 2, 0], got)
+    got = at("ArrowLeft"); check("two graphs: back one step", got == [2, 0, 0], got)
+    got = at("ArrowLeft"); check("two graphs: back to the start", got == [0, 0, 2], got)
+    box = pg.evaluate("(() => { const s = document.querySelector('.cur .kbox').getBoundingClientRect(); return [...document.querySelectorAll('.cur figure')].map(e => { const r = e.getBoundingClientRect(); return [r.width / s.width, r.height / s.height, r.top, r.bottom] }) })()")
+    check("two graphs: each takes most of the width and a good third of the height, without overlapping", len(box) == 2 and all(w > .6 and h > .3 for w, h, _, _ in box) and box[0][3] <= box[1][2] + 1, box)
+    if shots: pg.screenshot(path=str(pathlib.Path(shots) / "extra-graph.png"))
+    pg.close()
+
+
+def long_line(b, tmp, url):
+    """118: on a phone a long formula line of a renewed deck is scrolled inside its card, never cut."""
+    line = "v = v_0 + at = 12{,}5\\,\\text{m/s} + 2{,}35\\,\\text{m/s}^2 \\cdot 14{,}0\\,\\text{s} = 45{,}4\\,\\text{m/s}"
+    deck = {"id": "koe", "title": "Koe", "slides": [{"type": "teoria", "id": "a", "layout": "hero", "title": "T", "left": [{"p": "A."}]},
+            {"type": "ratkaisu", "id": "r", "title": "Ratkaisu", "left": [{"h": "a) Nopeus"}, {"math": line}]}]}
+    (pathlib.Path(tmp) / "kalvot" / "rivi.html").write_text(ok.deck_html(deck, None, "fi"))
+    pg = b.new_page(viewport={"width": 390, "height": 844}, reduced_motion="reduce")
+    pg.goto(url + "rivi.html?tila=lue"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(1000)
+    got = pg.evaluate("""(() => { const m = document.querySelector('#r .math'), c = document.querySelector('#r .kbox').getBoundingClientRect(), r = m.getBoundingClientRect();
+        return { inside: r.right <= c.right + 1, scrolls: m.scrollWidth > m.clientWidth + 1 && getComputedStyle(m).overflowX === 'auto', page: document.scrollingElement.scrollWidth - innerWidth }; })()""")
+    check("a long formula line on a phone: inside its card, scrolled, the page still", got["inside"] and got["scrolls"] and got["page"] <= 1, got)
+    pg.close()
+
+
 def parallel(paths, shots, jobs):
     """Every deck in a process and a browser of its own, `jobs` at a time."""
     global passed, failed
@@ -863,7 +905,10 @@ def browser(paths, shots, template=True):
                 ph.close()
                 modes(b, url, lid)
                 links(b, url, lid, p.parent.name, lang)
-            if template: extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
+            if template:
+                extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
+                graph_pair(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
+                long_line(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/")
             b.close()
         srv.shutdown()
 
