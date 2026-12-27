@@ -25,7 +25,7 @@
  "huoneilma": "room air",
  "ilma jäähtyy": "the air cools",
  "kastepiste": "dew point",
- "Lämpenemiskäyrä, kaavakuva: jää lämmitetään −20 asteesta höyryksi 130 asteeseen vakioteholla. Käyrä rakentuu viidessä vaiheessa, ja jokaisen vaiheen vieressä on hiukkaskuva: hiukkasten liike-energia kasvaa, kun lämpötila nousee, ja vaakasuorilla osilla energia menee hiukkasten välisiin vuorovaikutuksiin.": "Heating curve, schematic: ice at −20 degrees is heated with constant power to vapour at 130 degrees. The curve is built in five steps, each beside a particle picture: the particles' kinetic energy grows as the temperature rises, and on the horizontal parts the energy goes into the interactions between particles.",
+ "Lämpenemiskäyrä, kaavakuva: jää lämmitetään −20 asteesta höyryksi 130 asteeseen vakioteholla. Käyrä rakentuu vaiheittain, ja jokaisen vaiheen vieressä on hiukkaskuva: hiukkasten liike-energia kasvaa, kun lämpötila nousee, ja vaakasuorilla osilla energia menee hiukkasten välisiin vuorovaikutuksiin.": "Heating curve, schematic: ice at −20 degrees is heated with constant power to vapour at 130 degrees. The curve is built step by step, each beside a particle picture: the particles' kinetic energy grows as the temperature rises, and on the horizontal parts the energy goes into the interactions between particles.",
  "siirretty energia": "energy transferred",
  "ei mittakaavassa": "not to scale",
  "kiinteä (jää)": "solid (ice)",
@@ -75,5 +75,6 @@
  "kylläisen": "saturated vapour",
  "höyryn paine": "pressure",
  "höyrykupla": "vapour bubble",
- "Entä 100 asteessa?": "And at 100 degrees?"
+ "vesi alkaa kiehua": "the water starts to boil",
+ "nyt tapahtuu?": "the temperature now?"
 }

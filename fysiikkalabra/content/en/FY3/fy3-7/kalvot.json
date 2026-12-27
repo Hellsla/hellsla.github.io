@@ -218,7 +218,7 @@
   {
    "type": "kokeile",
    "id": "simulaatio",
-   "title": "Double the power: what happens to the plateaus?",
+   "title": "The power is doubled. What happens to the graph?",
    "poster": "kalvo/title",
    "notes": "Predict first, then try. Here the horizontal parts are to scale: boiling takes about $6.8$ times as long as melting."
   },
@@ -483,10 +483,9 @@
    "cols": "c55"
   },
   {
-   "type": "tilanne",
+   "type": "pohdi",
    "id": "kooste",
    "title": "Where does the energy go?",
-   "box": "Summary",
    "cols": "c64",
    "left": [
     {

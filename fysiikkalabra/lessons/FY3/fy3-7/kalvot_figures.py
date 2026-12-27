@@ -118,7 +118,7 @@ def _particles(f, state):
 
 
 def heat_build(narrow=False):
-    f = Fig("k37-buildn" if narrow else "k37-build", 1100 if narrow else 540, "Lämpenemiskäyrä, kaavakuva: jää lämmitetään −20 asteesta höyryksi 130 asteeseen vakioteholla. Käyrä rakentuu viidessä vaiheessa, ja jokaisen vaiheen vieressä on hiukkaskuva: hiukkasten liike-energia kasvaa, kun lämpötila nousee, ja vaakasuorilla osilla energia menee hiukkasten välisiin vuorovaikutuksiin.", width=740 if narrow else 1230, size=32)
+    f = Fig("k37-buildn" if narrow else "k37-build", 1100 if narrow else 540, "Lämpenemiskäyrä, kaavakuva: jää lämmitetään −20 asteesta höyryksi 130 asteeseen vakioteholla. Käyrä rakentuu vaiheittain, ja jokaisen vaiheen vieressä on hiukkaskuva: hiukkasten liike-energia kasvaa, kun lämpötila nousee, ja vaakasuorilla osilla energia menee hiukkasten välisiin vuorovaikutuksiin.", width=740 if narrow else 1230, size=32)
     ax0, ay0 = 80, 470
     f.arrow(ax0, ay0, ax0, 40, INK, 3.5, 18)
     f.arrow(ax0, ay0, 700, ay0, INK, 3.5, 18)
@@ -130,23 +130,24 @@ def heat_build(narrow=False):
     f.tex(90, 548 if narrow else 505, r"\text{ei mittakaavassa}", "start", MUTED, 28, 270)
     pts = [(x, _T(t)) for x, t in BUILD]
     f.circle(*pts[0], 9, INK)
-    for seg, step in enumerate((1, 3, 4, 5, 6)):     # step 2 is the class's question: nothing new is drawn
+    for seg, step in enumerate((0, 2, 3, 5, 6)):     # steps 1 and 4 are the class's questions: nothing new is drawn
         (x1, y1), (x2, y2) = pts[seg], pts[seg + 1]
-        if step == 3: f.add('<g class="f" data-f="g2"></g>')     # the question\'s place in the order of steps
-        f.add(f'<g class="f" data-f="g{step}">')
+        if step in (2, 5): f.add(f'<g class="f" data-f="g{step - 1}"></g>')     # the question's place in the order of steps
+        show = f'<g class="f" data-f="g{step}">' if step else "<g>"
+        f.add(show)
         f.line(x1, y1, x2, y2, HOT, 7, cap="round")
         f.circle(x2, y2, 9, HOT, WHITE, 2)
         f.add("</g>")
-        f.add(f'<g class="f" data-f="g{step}">' + (f'<g data-until="g{step + 1}">' if step < 6 else "<g>"))
+        f.add(show + (f'<g data-until="g{step + 1}">' if step < 6 else "<g>"))
         f.line(x1, y1, x2, y2, HOT, 15, cap="round")
         f.add("</g></g>")
     warm = (r"\text{liike-energia kasvaa}", r"T\ \text{nousee}")
     flat = (r"\text{energia vuorovaikutuksiin,}", r"\text{liike-energia ei kasva}")
-    names = [(r"\text{kiinteä (jää)}", (r"\text{lämmitys vakioteholla}",), "ice0"),
-             (r"\text{jää lämpenee}", warm, "ice"),
+    names = [(r"\text{jää lämpenee}", warm + (r"\text{lämmitys vakioteholla}",), "ice"),
              (r"\text{jää alkaa sulaa}", (r"\text{Mitä lämpötilalle}", r"\text{tapahtuu?}"), "ice"),
              (r"\text{jää sulaa}", flat + (r"T = 0\,{}^\circ\text{C, ei muutu}",), "melt"),
-             (r"\text{vesi lämpenee}", warm + (r"\text{Entä 100 asteessa?}",), "water"),
+             (r"\text{vesi lämpenee}", warm, "water"),
+             (r"\text{vesi alkaa kiehua}", (r"\text{Mitä lämpötilalle}", r"\text{nyt tapahtuu?}"), "water"),
              (r"\text{vesi kiehuu}", flat + (r"T = 100\,{}^\circ\text{C, ei muutu}",), "boil"),
              (r"\text{höyry lämpenee}", warm, "gas")]
     for k, (title, lines, state) in enumerate(names):
@@ -156,7 +157,7 @@ def heat_build(narrow=False):
         _particles(f, state)
         f.tex(970, 40, title, "middle", INK, 36, 420)
         for n, line in enumerate(lines):
-            f.tex(970, 390 + 50 * n, line, "middle", HOT if k in (3, 5) and n == 0 else INK, 34, 480)
+            f.tex(970, 390 + 50 * n, line, "middle", HOT if k in (2, 5) and n == 0 else INK, 34, 480)
         if narrow: f.add("</g>")
         f.add("</g></g>")
     if narrow: return re.sub(r'viewBox="[^"]*"', 'viewBox="-45 0 785 1100"', f.svg(), count=1)
@@ -466,7 +467,7 @@ def dew(narrow=False):
     assert abs(dp - 10) < 0.05
     H = 320 if narrow else 270
     f = Fig("k37-dewn" if narrow else "k37-dew", 560 + H, "Kuvaaja: kylläisen vesihöyryn paine lämpötilan funktiona 0–25 °C. Huoneilman piste 20 °C, 1,227 kPa on käyrän alapuolella. Kylläisen höyryn paine 20 °C:ssa on 2,339 kPa. Kun ilma jäähtyy, piste siirtyy vaakasuoraan käyrälle, ja kastepiste 10 °C luetaan lämpötila-akselilta.", width=800, size=30)
-    ax = Axes(f, (130, 450 + H), (690, 50), x=(0, 25), y=(0, 3.3), xticks=[5, 10, 15, 20, 25], yticks=[0.5, 3], xlabel=r"", ylabel=r"")
+    ax = Axes(f, (130, 450 + H), (690, 50), x=(0, 25), y=(0, 3.3), xticks=[5, 10, 15, 20, 25], yticks=[1, 2, 3], xlabel=r"", ylabel=r"")
     f.tex(150, 28, r"p\ (\text{kPa})", "start", INK, 30, 150)
     f.tex(690, 520 + H, r"T\ ({}^\circ\text{C})", "end", INK, 30, 150)
     ax.curve(psat_b, 0, 25, WATER, 7)

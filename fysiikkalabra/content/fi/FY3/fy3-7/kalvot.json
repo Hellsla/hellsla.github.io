@@ -218,7 +218,7 @@
   {
    "type": "kokeile",
    "id": "simulaatio",
-   "title": "Kaksinkertainen teho: mitä tasanteille käy?",
+   "title": "Teho kaksinkertaistuu. Mitä kuvaajalle tapahtuu?",
    "poster": "kalvo/title",
    "notes": "Ennuste ensin, sitten kokeilu. Tässä vaakasuorat osat ovat mittakaavassa: kiehuminen kestää noin $6{,}8$ kertaa niin kauan kuin sulaminen."
   },
@@ -483,10 +483,9 @@
    "cols": "c55"
   },
   {
-   "type": "tilanne",
+   "type": "pohdi",
    "id": "kooste",
    "title": "Mihin energia menee?",
-   "box": "Kooste",
    "cols": "c64",
    "left": [
     {
