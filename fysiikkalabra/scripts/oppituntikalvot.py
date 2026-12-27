@@ -32,7 +32,13 @@ PAPERS = (figlib.PAPER.lower(), "#f6f1e3", "#f7f3ec")
 def _k(cls, fi, en, pen=False): return (cls, {"fi": fi, "en": en}, pen)
 KINDS = {"title": _k("", "", ""), "kokeile": _k("kokeile", "Kokeile", "Try it"), "ennusta": _k("ennusta", "Ennusta", "Predict"), "pohdi": _k("ennusta", "Pohdi", "Think"),
          "muistiinpano": _k("muisti", "Muistiinpano", "Notes", True), "teoria": _k("muisti", "Teoria", "Theory"), "tilanne": _k("tilanne", "Tilanne", "Situation"),
-         "esimerkki": _k("esim", "Esimerkki", "Example"), "ratkaisu": _k("ratk", "Ratkaisu", "Solution")}
+         "esimerkki": _k("esim", "Esimerkki", "Example"), "ratkaisu": _k("ratk", "Ratkaisu", "Solution"),
+         # work queue 118.1: the kinds of the renewed decks (docs/KALVOT_DESIGN_GUIDE.md)
+         "ilmio": _k("ilmio", "Ilmiö", "Phenomenon"), "havainnoi": _k("havainnoi", "Havainnoi", "Observe"), "oivalla": _k("oivalla", "Oivalla", "Insight"),
+         "vertaa": _k("vertaa", "Vertaa", "Compare"), "tulkitse": _k("tulkitse", "Tulkitse", "Read the graph"), "sovella": _k("sovella", "Sovella", "Apply")}
+# a slide's own "layout" (opt-in; without it a slide is as before): "hero" one large picture under a short question, "compare"
+# the blocks side by side (picture above its caption), "graph" the graph takes three quarters, "pick" large picture options
+LAYOUTS = ("hero", "compare", "graph", "pick")
 # the template's own words (teacher 2026-12-23, B 810: the slides in English too); a deck's "box" and texts are its own
 WORDS = {"fi": {"pen": "Kirjoita vihkoon", "answer": "Vastaus", "sim": "Simulaatio", "sim_lower": "simulaatio", "decks": "oppituntikalvot", "index": "Oppituntikalvot",
                 "noscript": "Simulaatiot ja kaavat vaativat JavaScriptin."},
@@ -76,6 +82,13 @@ ICONS = {
     "tilanne": '<circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>',
     "esim": '<rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
     "ratk": '<circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+    # an eye (look at this), a magnifier's eye, a bulb, two scales, a graph, an arrow into a new place
+    "ilmio": '<path d="M3 20Q20 3 37 20Q20 37 3 20Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><circle cx="20" cy="20" r="6" fill="currentColor"/>',
+    "havainnoi": '<circle cx="12" cy="24" r="8" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="28" cy="24" r="8" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 16V8h6M28 16V8h-6M19 23h2" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>',
+    "oivalla": '<path d="M14 27c-4-3-6-7-6-11a12 12 0 0 1 24 0c0 4-2 8-6 11v3H14z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M15 36h10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>',
+    "vertaa": '<rect x="4" y="8" width="13" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="3.5"/><rect x="23" y="8" width="13" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="3.5"/>',
+    "tulkitse": '<path d="M6 5v29h29" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M10 28L18 19L24 23L33 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>',
+    "sovella": '<path d="M8 32L30 10M17 9h14v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
 }
 
 
@@ -305,6 +318,8 @@ def sized(svg):
 
 
 def block(b, figs, in_list=False):
+    # "read": true is text for reading mode (and the page without a script): the class never sees it, it is never a step
+    if b.get("read"): return '<div class="read">' + block({**b, "read": False, "f": False}, figs) + "</div>"
     at = f_attr(b)
     add = lambda cls: (at.replace('class="f', f'class="{cls} f') if at else f' class="{cls}"')
     if "p" in b: return f"<p{at}>{md(b['p'])}</p>"
@@ -386,6 +401,10 @@ def slide(n, s, figs, deck):
     if not right: cols = f'<div class="stack one">{left}</div>'
     head = (f'<header class="bh"><span class="badge">{icon(cls if cls in ICONS else "muisti")}{label}</span><h2>{md(s["title"])}</h2>{pen_svg}</header>')
     extra = (" haspen" if pen else "") + (" k-teoria" if kind == "teoria" else "")
+    layout = s.get("layout")
+    if layout:
+        if layout not in LAYOUTS: raise ValueError(f"slide {n} {sid}: unknown layout {layout!r}")
+        extra += f" lay lay-{layout}"
     of = f' data-kv-of="{s["of"]}"' if s.get("of") else ""          # the second half of a split EN+FI slide
     return f'<section class="slide k-{cls}{extra}{own}" id="{sid}"{of}><div class="kbox">{head}{cols}</div>{notes}</section>'
 

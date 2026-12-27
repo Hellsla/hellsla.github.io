@@ -250,3 +250,72 @@ def _paper(draw):
 
 
 FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}
+
+
+# --- work queue 118.1 (the renewed deck): wide pictures; the values are the page's own (the example's times 3,07–3,31 s
+# and the page's gross error "3,52 s eikä 3,25 s")
+def _stopwatch(f, x, y, r, deg, reading):
+    _watch(f, x, y, r, deg)
+    f.rect(x - 100, y + r + 22, 200, 68, WHITE, INK, 3, 12)
+    _m(f, x, y + r + 56, reading, INK, 46, 196)
+
+
+def timings():
+    f = Fig("kal-timings", 560, "Kuula vierii kourua pitkin. Kolme sekuntikelloa näyttää samasta vierimisestä eri ajat: 3,12 s, 3,25 s ja 3,07 s.", width=1200, size=40)
+    f.path("M20,200 L500,420 L500,456 L20,236 Z", ALUMINIUM, INK, 4)
+    f.circle(128, 200, 54, IRON, INK, 4); f.circle(110, 182, 15, WHITE)
+    f.arrow(210, 180, 340, 240, MUTED, 8, 32)
+    f.line(20, 236, 20, 500, INK, 5); f.line(0, 500, 540, 500, INK, 5)
+    for x, deg, reading in ((680, 112, r"3{,}12\,\text{s}"), (880, 148, r"3{,}25\,\text{s}"), (1080, 100, r"3{,}07\,\text{s}")):
+        _stopwatch(f, x, 190, 92, deg, reading)
+    return f.svg()
+
+
+def gross():
+    f = Fig("kal-gross", 380, "Kuusi mittaustulosta aika-akselilla: viisi tulosta on lähellä toisiaan noin 3,25 sekunnissa, yksi on 3,52 sekunnissa.", width=1200, size=44)
+    X = lambda v: 80 + (v - 3.2) / 0.35 * 1010
+    f.arrow(40, 260, 1185, 260, INK, 6, 30)
+    for i in range(8):
+        v = 3.2 + 0.05 * i
+        f.line(X(v), 248, X(v), 272, INK, 4)
+        if i % 2 == 0: _m(f, X(v), 318, f"{v:.1f}".replace(".", "{,}"), INK, 46, 140)
+    _m(f, 1140, 356, r"t\ (\text{s})", INK, 44, 120)
+    for v in (3.22, 3.24, 3.25, 3.27, 3.28, 3.52):
+        f.circle(X(v), 220, 25, COLD, WHITE, 3)
+    f.add('<g class="f" data-f="g1">')
+    f.circle(X(3.52), 220, 58, "none", HOT, 10)
+    _t(f, X(3.52) - 20, 60, "poikkeava tulos", HOT, 52, 420)
+    f.line(X(3.52), 96, X(3.52), 158, HOT, 8)
+    f.add("</g>")
+    return f.svg()
+
+
+def _zero(name, label, values):
+    """One option of the zero-error prediction: the true value (dashed) and twenty results, the same axis on all three."""
+    f = Fig(f"kal-zero-{name}", 360, label, width=360, size=34)
+    f.arrow(14, 270, 350, 270, INK, 4, 18)
+    f.line(160, 60, 160, 292, GOOD, 6, "14 10")
+    seen = {}
+    for x in values:
+        k = seen.get(x, 0); seen[x] = k + 1
+        f.circle(x, 256 - 22 * k, 10, COLD, WHITE, 2)
+    _t(f, 160, 326, "oikea arvo", GOOD, 34, 240)
+    return f.svg()
+
+
+_TIGHT = (-22, -11, -11, 0, 0, 0, 0, 0, 0, 11, 11, 11, 22, -22, -11, 0, 11, 22, 0, -11)
+
+
+def zero_a():
+    return _zero("a", "Tulokset ovat tiiviissä ryhmässä oikean arvon kohdalla.", [160 + d for d in _TIGHT])
+
+
+def zero_b():
+    return _zero("b", "Tulokset ovat tiiviissä ryhmässä, mutta koko ryhmä on oikean arvon oikealla puolella.", [262 + d for d in _TIGHT])
+
+
+def zero_c():
+    return _zero("c", "Tulokset ovat hajallaan oikean arvon molemmin puolin.", [160 + d for d in (-110, -90, -66, -66, -44, -22, -22, 0, 0, 0, 22, 22, 44, 44, 66, 66, 90, 110, -44, 88)])
+
+
+FIGURES.update({name: _paper(fn) for name, fn in (("timings", timings), ("gross", gross), ("zero-a", zero_a), ("zero-b", zero_b), ("zero-c", zero_c))})
