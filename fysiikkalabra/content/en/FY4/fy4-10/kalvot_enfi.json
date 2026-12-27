@@ -12,7 +12,10 @@
    "class": "tight",
    "fi": {
     "Noin ${n:ex-v:2}\\,\\text{m/s}$ alkuperäiseen suuntaan": "alkuperäiseen suuntaan"
-   }
+   },
+   "side": [
+    "About ${n:ex-v:2}\\,\\text{m/s}$ in the original direction"
+   ]
   },
   "luistelijat": {
    "cols": "c73",

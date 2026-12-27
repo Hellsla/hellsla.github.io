@@ -3,7 +3,9 @@
   "pieni": {
    "cols": "c73",
    "class": "tight",
-   "split": "A refrigerator is plugged in around the clock, and its compressor runs for about $8\\,\\text{h}$ in total."
+   "side": [
+    "The most is used by devices in which **both power and time** are large: electric heating, a water heater and an electric sauna stove."
+   ]
   },
   "ennuste2": {
    "en": {

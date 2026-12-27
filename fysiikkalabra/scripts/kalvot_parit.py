@@ -9,6 +9,7 @@ slide's "same": {"left 1": "why"} says that a person has read both and the pairi
 
   python scripts/kalvot_parit.py                 how the 256 sources differ (every chapter with both languages)
   python scripts/kalvot_parit.py --report FILE   the same as a Markdown report
+"side": ["left block text", …] puts those blocks under the picture, for a slide too tall otherwise; where that is not enough,
 "split": "a block's English text" makes the slide two, from that block on, for a slide too full for both languages (116.3);
 the Finnish and English decks keep the one slide, and the switch keeps the place.
 """
@@ -187,6 +188,10 @@ def merge(en, fi, adjust_of, name_of, notes=True):
                     elif phrases(x["math"]) != phrases(y["math"]) and phrases(y["math"]):
                         raise ValueError(f"{en['id']} {a['id']}: the formula has words; give them in {ADJUST} \"gloss\": {y['math']!r}")
                 s[side].append(block)
+        for text in own.get("side", []):        # a left block that goes under the picture, so a tall slide fits
+            hit = [n for n, x in enumerate(a.get("left", [])) if text in x.values()]
+            if not hit: raise ValueError(f"{en['id']} {a['id']}: {ADJUST} \"side\": no such block on the left: {text!r}")
+            s.setdefault("right", []).append(s["left"].pop(hit[0] - (len(a["left"]) - len(s["left"]))))
         if gloss: raise ValueError(f"{en['id']} {a['id']}: {ADJUST} gloss: no such formula: {sorted(gloss)}")
         if notes and (a.get("notes") or b.get("notes")): s["notes"] = pair(a.get("notes", ""), b.get("notes", ""))
         out["slides"] += split(s, a, own["split"], en["id"]) if "split" in own else [s]

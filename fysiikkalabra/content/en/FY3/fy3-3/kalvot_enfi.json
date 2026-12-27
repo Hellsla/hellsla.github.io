@@ -2,7 +2,10 @@
  "slides": {
   "ratk": {
    "cols": "c64",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "$\\theta_0 \\approx {n:theta0:2}\\,{}^\\circ\\text{C}$"
+   ]
   },
   "muunnos": {
    "fi": {

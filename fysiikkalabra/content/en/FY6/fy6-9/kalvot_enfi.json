@@ -16,7 +16,9 @@
   "pikalataus": {
    "cols": "c64",
    "class": "tight",
-   "split": "Greater voltage: greater current and faster charging."
+   "side": [
+    "A greater part of the energy becomes internal energy."
+   ]
   }
  }
 }

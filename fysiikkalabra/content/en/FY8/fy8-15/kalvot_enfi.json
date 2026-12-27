@@ -8,12 +8,17 @@
   },
   "massa": {
    "cols": "c37",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "The quarks get their own mass from interaction with the **Higgs field**. The Higgs boson was discovered at CERN in 2012."
+   ]
   },
   "perushiukkaset": {
    "cols": "c37",
    "class": "tight",
-   "split": "The **Standard Model** is the theory that tells which fundamental particles exist and how they interact."
+   "side": [
+    "The proton and the neutron are **not** elementary particles: each has three quarks."
+   ]
   },
   "varaukset": {
    "cols": "c46",
@@ -24,8 +29,11 @@
    }
   },
   "ratk": {
-   "cols": "c64",
-   "class": "tight"
+   "cols": "c55",
+   "class": "tight",
+   "side": [
+    "All three are conserved, and $Q = {n:esim-Q:3}\\,\\text{MeV}$. The energy goes into the kinetic energy of the particles produced."
+   ]
   }
  }
 }

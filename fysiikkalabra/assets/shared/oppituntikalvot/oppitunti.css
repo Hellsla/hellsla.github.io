@@ -271,7 +271,6 @@
 .slide.bi.tight p{line-height:1.13;margin:0}
 .slide.bi.tight .kbox .cols>.stack,.slide.bi.tight .kbox .stack.one{gap:.24em;padding-top:0}
 .bi.tight .fi{line-height:1.16;margin-top:0}
-.bi.tight .bh h2{font-size:1.25em}.bi.tight h2 .fi{font-size:.65em}
 .bi.tight .step{gap:.06em}.bi.tight li{margin:0}
 .bi p .en:has(.mfrac),.bi p .fi:has(.mfrac){padding:.15em 0}   /* an inline fraction stays clear of the next line */
 .k-ratk.bi.tight .ans,.k-ratk .bi.tight .ans,.bi.tight .ans{padding:.1em .6em .2em}

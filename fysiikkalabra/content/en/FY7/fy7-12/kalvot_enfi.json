@@ -4,7 +4,8 @@
    "cols": "c64"
   },
   "ennuste": {
-   "class": "tight"
+   "class": "tight",
+   "split": "**C:** against air $\\alpha_\\text{r} = {n:sim-ar-1.00:3}^\\circ$, against cladding ${n:sim-ar-1.46:3}^\\circ$. The ray meets the wall at ${n:sim-alpha-30:3}^\\circ$."
   }
  }
 }

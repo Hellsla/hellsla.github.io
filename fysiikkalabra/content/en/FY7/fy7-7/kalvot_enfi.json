@@ -17,7 +17,8 @@
   },
   "tehollinen": {
    "cols": "c37",
-   "class": "tight"
+   "class": "tight",
+   "split": "For a sinusoidal alternating voltage and a resistor:"
   }
  }
 }

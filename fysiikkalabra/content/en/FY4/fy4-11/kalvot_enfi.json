@@ -6,7 +6,10 @@
    }
   },
   "ennuste": {
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "**C:** stopping takes $2$ times as long, and during that time the car moves $2$ times as fast."
+   ]
   }
  }
 }

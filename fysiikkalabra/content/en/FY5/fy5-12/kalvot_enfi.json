@@ -6,7 +6,10 @@
   },
   "ratk2": {
    "cols": "c64",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "$f_1 = {n:e2f1:3}\\,\\text{Hz}$ and $f_2 = {n:e2f2:3}\\,\\text{Hz}$"
+   ]
   }
  }
 }

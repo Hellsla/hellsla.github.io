@@ -14,7 +14,10 @@
    "class": "tight"
   },
   "ennuste-ohitus": {
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "**A:** the velocity of the car is then twice the velocity of the cyclist."
+   ]
   }
  }
 }

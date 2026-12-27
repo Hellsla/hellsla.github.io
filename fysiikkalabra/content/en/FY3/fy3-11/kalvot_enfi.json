@@ -14,7 +14,9 @@
     "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**: $Q_1 = Q_2 + W$.": "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**."
    },
    "class": "tight",
-   "split": "The coefficient of performance is $3.0$ and $1.0\\,\\text{kWh}$ of electricity is used. How much heat is delivered indoors, and where does it come from?"
+   "side": [
+    "$\\varepsilon$ **is not an efficiency**: it can be greater than 1, and no energy is created out of nothing."
+   ]
   }
  }
 }

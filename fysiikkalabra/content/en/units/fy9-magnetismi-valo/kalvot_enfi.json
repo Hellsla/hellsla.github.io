@@ -2,12 +2,7 @@
  "slides": {
   "ennuste": {
    "cols": "c73",
-   "en": {
-    "Magnet rests in the coil": "Rests in the coil"
-   },
-   "fi": {
-    "Magneetti lepää käämissä": "Lepää käämissä"
-   }
+   "class": "tight"
   }
  }
 }

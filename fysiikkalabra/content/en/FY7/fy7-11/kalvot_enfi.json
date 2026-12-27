@@ -4,7 +4,10 @@
    "cols": "c64"
   },
   "taittumislaki": {
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "Greater $n$: smaller angle of refraction, so a greater change of direction."
+   ]
   }
  }
 }

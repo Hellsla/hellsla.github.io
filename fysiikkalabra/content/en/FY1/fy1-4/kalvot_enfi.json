@@ -6,7 +6,9 @@
   "sovitus": {
    "cols": "c55",
    "class": "tight",
-   "split": "Fit **one straight line** through the middle of the set of points."
+   "side": [
+    "The line **does not have to** pass through any point."
+   ]
   }
  }
 }

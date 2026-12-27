@@ -7,11 +7,16 @@
   "suojautuminen": {
    "cols": "c46",
    "class": "tight",
-   "split": "**Shielding:** every half-value thickness $d_{1/2}$ halves the dose rate of gamma radiation. $d_{1/2}$ depends on the material and on the energy of the gamma radiation."
+   "side": [
+    "The model is simplified: in a real shield some of the scattered photons still get through."
+   ]
   },
   "lopuksi": {
    "cols": "c73",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "**At work:** the dose is reduced with time, distance and shielding."
+   ]
   }
  }
 }

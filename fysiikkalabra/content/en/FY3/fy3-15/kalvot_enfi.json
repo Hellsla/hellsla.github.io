@@ -8,7 +8,9 @@
   },
   "parannus": {
    "class": "tight",
-   "split": "**B:** steam cycle, about $+{n:d2:2}\\,\\text{MW}$."
+   "side": [
+    "For the smallest factor, the same $0.02$ is the largest relative increase."
+   ]
   }
  }
 }

@@ -15,11 +15,17 @@
   },
   "ketju": {
    "cols": "c46",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "$k > 1$: the growth is exponential"
+   ]
   },
   "ratk": {
    "cols": "c64",
-   "split": "b) The energy corresponding to the mass difference"
+   "class": "tight",
+   "side": [
+    "When the later decays of the fission products are included, a fission releases about $200\\,\\text{MeV}$ on average."
+   ]
   }
  }
 }

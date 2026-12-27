@@ -5,15 +5,21 @@
   },
   "jannite": {
    "cols": "c64",
-   "split": "When the two expressions for the work are set equal, $q$ cancels:"
+   "class": "tight",
+   "side": [
+    "Unit: $1\\,\\text{V/m} = 1\\,\\text{N/C}$. Holds only in a uniform field."
+   ]
   },
   "etaisyys": {
    "cols": "c73",
    "class": "tight"
   },
   "ratk": {
-   "cols": "c73",
-   "split": "b) Number of elementary charges"
+   "cols": "c55",
+   "class": "tight",
+   "side": [
+    "The charge is $-{n:q19:2} \\cdot 10^{-19}\\,\\text{C}$: three extra electrons."
+   ]
   }
  }
 }

@@ -7,7 +7,7 @@
    "cols": "c64"
   },
   "ennuste-T": {
-   "split": "**C:** the peaks are farther apart, and the frequency $f = \\tfrac{1}{T}$ is halved."
+   "class": "tight"
   },
   "sinimalli": {
    "cols": "c28",

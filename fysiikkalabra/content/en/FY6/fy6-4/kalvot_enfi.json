@@ -12,7 +12,9 @@
   "kokonais": {
    "cols": "c73",
    "class": "tight",
-   "split": "In parallel:"
+   "side": [
+    "The sum is $\\tfrac{1}{R}$: remember to invert."
+   ]
   }
  }
 }

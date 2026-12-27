@@ -504,6 +504,7 @@ def bilingual(path):
             nums = computed(folder if lang == "en" else fi_path.parent, deck.get("calc"))
             if lang in own: own[lang] = {fill_numbers(k, nums, decimal): fill_numbers(v, nums, decimal) if v is not None else None for k, v in own[lang].items()}
         if "split" in own: own["split"] = fill_numbers(own["split"], computed(folder, en.get("calc")), ".")
+        if "side" in own: own["side"] = [fill_numbers(x, computed(folder, en.get("calc")), ".") for x in own["side"]]
         if "gloss" in own:
             nums = computed(fi_path.parent, fi.get("calc"))
             own["gloss"] = {fill_numbers(k, nums, "{,}"): v for k, v in own["gloss"].items()}

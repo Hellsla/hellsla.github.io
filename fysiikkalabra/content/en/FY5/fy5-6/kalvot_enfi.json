@@ -5,7 +5,10 @@
   },
   "painottomuus": {
    "cols": "c55",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "In the figure an astronaut of mass $70\\,\\text{kg}$: the weight $\\qf{F}$ is ${n:G-70-surface:3}\\,\\text{N}$ at the surface of the Earth and ${n:G-70-iss:3}\\,\\text{N}$ on the station."
+   ]
   }
  }
 }

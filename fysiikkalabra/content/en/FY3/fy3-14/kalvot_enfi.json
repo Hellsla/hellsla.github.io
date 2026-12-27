@@ -15,7 +15,9 @@
   },
   "ratk": {
    "class": "tight",
-   "split": "b) Energy is conserved"
+   "side": [
+    "All the ice melts, and $T \\approx {n:T:2}\\,{}^\\circ\\text{C}$."
+   ]
   }
  }
 }

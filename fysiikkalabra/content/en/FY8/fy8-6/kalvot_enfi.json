@@ -13,7 +13,10 @@
   },
   "ennuste1": {
    "cols": "c64",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "**B.** $2.20\\,\\text{eV}$ is enough for a red photon (about $2.0\\,\\text{eV}$) but not for a blue one (about $2.6\\,\\text{eV}$)."
+   ]
   },
   "vari": {
    "cols": "c64"

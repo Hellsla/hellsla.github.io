@@ -5,7 +5,10 @@
   },
   "lopuksi": {
    "cols": "c37",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "What if there were only ten nuclei?"
+   ]
   },
   "ennuste1": {
    "cols": "c64",

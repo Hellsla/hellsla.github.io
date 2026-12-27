@@ -9,9 +9,7 @@
   "saanto": {
    "cols": "c64"
   },
-  "ennuste-kireys": {
-   "split": "**B:** in a taut rope the wave travels faster, so $\\lambda = \\dfrac{v}{f}$ is longer."
-  },
+  "ennuste-kireys": {},
   "kuvaajat": {
    "cols": "c28"
   }
