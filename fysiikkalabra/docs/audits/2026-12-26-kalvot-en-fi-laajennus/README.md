@@ -48,10 +48,11 @@ niin, ettei ero enää ole, koonti keskeytyy, jotta merkintä poistetaan.
 Sääntö: toistuvan luvun, kaavan tai sanan saa jättää pois, tietoa, perustelua, ehtoa tai oppilaan tarvitsemaa arvoa ei.
 Kaikki, mikä EN+FI-esityksessä eroaa lähdetekstistä, on kursseittain tässä: [poikkeukset.md](poikkeukset.md) (NYT ja UUSI).
 Ne ovat suomen riviltä pois jääneitä lukuja ja kaavoja, jotka näkyvät englannin rivillä, lihavoinnin muutoksia ja pieniä
-sanamuutoksia. Katsottavaksi: fy5-5 `miksi` (suomen 1,96 N → 2,0 N kuten englannissa).
-
+sanamuutoksia. 
 ## Tarkistettava käsin
 
+- fy5-5 `miksi`: sama voima on julkaistussa englannin esityksessä 2,0 N ja suomen esityksessä 1,96 N. Kumpikin näytetään
+  sellaisenaan. Kumpi luku halutaan?
 - fy8-4 `mallit` ja fy8-11 `ketju`: kuvan alle siirretty lohko on erillään listasta, johon se kuuluu (vastaus "The photon
   as mediator"; rivi "k > 1").
 - fy8-13 `radon`: oranssit nuolet ylittävät sanan
@@ -88,6 +89,7 @@ tehty. Luettelo on pitkä (yli 600), koska jokaisen lihavoidun käsitteen pitä�
 - `nimiot.js`: suurennetut kuvan nimet eivät enää leikkaudu EN+FI-esityksen kuvissa.
 - `test_oppituntikalvot.py`: tarkistaa `split`-, `same`- ja `null`-poikkeukset sekä vaihtoehtokortin yli menevän tekstin.
 - CI: kalvotesti on jaettu kuuteen osaan (oli kolme), koska esityksiä on enemmän.
+- `"side"` siirtää vasemman palstan viimeiset lohkot kuvan alle (vain EN+FI).
 
 ## Ylläpito
 
@@ -111,7 +113,7 @@ diaa sekä koordinaattorin nimeämät korjatut diat.
   1920×1080, 1366×768 ja 1280×720 sekä lukutilan ja kielen vaihdon myös 390 px:n leveydellä.
 - Jokainen dia on katsottu kuvana 1280×720-koossa (kurssikohtaiset tarkistajat ja otokset). Kuvien nimiä on lisäksi
   verrattu koneellisesti EN-esitykseen.
-- Testiin tehtiin kaksi muutosta, kumpikaan ei löysennä sitä: sana, joka on molemmissa lähteissä sama ("Tsunami"), ei
+- Testiin lisättiin tarkistukset `split`-, `side`-, `same`- ja `null`-poikkeuksille. Kaksi muuta muutosta, kumpikaan ei löysennä sitä: sana, joka on molemmissa lähteissä sama ("Tsunami"), ei
   tarvitse toista riviä, ja lukutilan vaihtotesti käyttää diaa, joka on niin korkea, että se pysyy nykyisenä.
 - Täysi CI ei ole vielä ajanut: luonnoksessa vain kevyet tarkistukset.
 

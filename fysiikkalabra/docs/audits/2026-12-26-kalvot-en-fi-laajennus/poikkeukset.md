@@ -3,7 +3,7 @@
 **Julkaistu FI- tai EN-esitys ei muutu yhdelläkään näistä riveistä.** NYT on lähdeteksti, joka näkyy julkaistussa esityksessä jatkossakin;
 UUSI näkyy vain EN+FI-esityksessä. Viimeinen sarake kertoo, muuttuuko julkaistu esitys.
 
-Yhteensä 62 tekstimuutosta ja 36 siirrettyä lohkoa.
+Yhteensä 61 tekstimuutosta ja 36 siirrettyä lohkoa.
 
 
 ## FY1
@@ -81,7 +81,6 @@ Yhteensä 62 tekstimuutosta ja 36 siirrettyä lohkoa.
 | fy5-2 | ennuste2 | FI | **A** heti tuen ohi, **B** vähän matkaa tuen ohi, **C** vasta lankun päässä | A heti tuen ohi, **B** vähän matkaa tuen ohi, **C** vasta lankun päässä | ei |
 | fy5-4 | normaalikiihtyvyys | FI | Vauhti on vakio, mutta nopeuden **suunta muuttuu**: kappale **kiihtyy**. | Vauhti on vakio, mutta nopeuden **suunta** **muuttuu**: kappale **kiihtyy**. | ei |
 | fy5-4 | kaava | FI | normaalikiihtyvyys ($\text{m/s}^2$) | normaalikiihtyvyys | ei |
-| fy5-5 | miksi | FI | Sama voima, noin ${n:omena-F:3}\,\text{N}$, vaikuttaa $0{,}20\,\text{kg}$:n omenaan ja Maahan. | Sama voima, noin ${n:omena-F:2}\,\text{N}$, vaikuttaa $0{,}20\,\text{kg}$:n omenaan ja Maahan. | ei |
 | fy5-6 | painottomuus | EN+FI | In the figure an astronaut of mass $70\,\text{kg}$: the weight $\qf{F}$ is ${n:G-70-surface:3}\,\text{N}$ at the surface of the Earth and ${n:G-70-iss:3}\,\text{N}$ on the station. | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy5-12 | ratk2 | EN+FI | $f_1 = {n:e2f1:3}\,\text{Hz}$ and $f_2 = {n:e2f2:3}\,\text{Hz}$ | *(sama teksti, siirretty kuvan alle)* | ei |
 | fy5-13 | ratk1 | FI | $v = {n:esim-v:3}\,\text{m/s}$ ja $L' = {n:esim-L2:3}\,\text{m}$ | *(rivi pois)* | ei |

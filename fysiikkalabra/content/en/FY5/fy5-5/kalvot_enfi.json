@@ -3,9 +3,6 @@
   "miksi": {
    "same": {
     "left 2": "The force has two figures in EN, three in FI (same value)."
-   },
-   "fi": {
-    "Sama voima, noin ${n:omena-F:3}\\,\\text{N}$, vaikuttaa $0{,}20\\,\\text{kg}$:n omenaan ja Maahan.": "Sama voima, noin ${n:omena-F:2}\\,\\text{N}$, vaikuttaa $0{,}20\\,\\text{kg}$:n omenaan ja Maahan."
    }
   },
   "neliolaki": {
