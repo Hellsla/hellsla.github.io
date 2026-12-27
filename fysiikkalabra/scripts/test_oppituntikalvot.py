@@ -105,7 +105,7 @@ def static(p):
 # the reveal steps, the pictures and the simulations of every slide: the same in FI, EN and EN+FI
 SHAPE = r"""() => [...document.querySelectorAll('.slide')].map(s => { const keys = new Set(); let alone = 0;
   s.querySelectorAll('.f').forEach(e => { const d = e.getAttribute('data-f'); if (d) keys.add(d); else alone++; });
-  return [s.id, keys.size + alone, s.querySelectorAll('svg.sfig, img').length, s.querySelectorAll('iframe').length]; })"""
+  return [s.id, keys.size + alone, s.querySelectorAll('svg.sfig, img').length, s.querySelectorAll('iframe').length, [...keys]]; })"""
 
 
 def bilingual_static(p):
@@ -124,11 +124,41 @@ def bilingual_static(p):
     folder, deck = ok.bilingual(p)
     table = parit.terms()
     dropped = sum(v == "" for own in parit.adjustments(folder)["slides"].values() for v in own.get("fi", {}).values())
-    alone = [(w, x.en) for w, x in parit.pairs_of(deck) if not x.fi and re.search(r"[A-Za-z]{3}", re.sub(r"\$[^$]*\$", "", x.en))]
+    said = lambda o: {o} if isinstance(o, str) else set().union(*(said(v) for v in (o.values() if isinstance(o, dict) else o))) if isinstance(o, (dict, list)) else set()
+    same = said(ok.load(ok.ROOT / "content/fi" / p.relative_to(ok.ROOT / "content/en"), "fi")[1])     # "Tsunami": one line says both
+    alone = [(w, x.en) for w, x in parit.pairs_of(deck) if not x.fi and x.en not in same and re.search(r"[A-Za-z]{3}", re.sub(r"\$[^$]*\$", "", x.en))]
     check(f"{name} en-fi: a text without Finnish only where {parit.ADJUST} drops it", len(alone) <= dropped, alone[:4])
     terms = [(w, x.en, x.fi) for w, x in parit.pairs_of(deck) if x.fi and parit.concepts(x.en, "en", table) != parit.concepts(x.fi, "fi", table)]
     check(f"{name} en-fi: the same key terms are marked in both languages", not terms, terms[:3])
     check(f"{name} en-fi: the key terms are marked", page.count('class="key-term"') >= 4, page.count('class="key-term"'))
+
+
+def bilingual_exceptions():
+    """The exceptions of kalvot_enfi.json (116.3): "side" moves a left block under the picture; "split" makes one slide two; "same" accepts a place only while the
+    sources still differ there, and a null drops the Finnish block that holds the line."""
+    def deck(left): return {"id": "koe", "title": "Koe", "slides": [{"id": "a", "type": "teoria", "title": "T", "left": left}]}
+    en = [{"p": "Because $F = ma$."}]
+    fi = [{"p": "Koska:"}, {"math": "F = ma"}]
+    def built(a, b, own):
+        try: return parit.merge(deck(a), deck(b), {"slides": {"a": own}} if own else {"slides": {}}, lambda s, l: "")
+        except ValueError as e: return str(e)
+    check("en-fi: a formula on a line of its own does not pair by itself", "do not pair" in str(built(en, fi, {})))
+    drop = {"F = ma": None, "Koska:": "Koska niin."}
+    check("en-fi: dropping it is not enough while the formulas differ", "do not pair" in str(built(en, fi, {"fi": drop})))
+    got = built(en, fi, {"fi": drop, "same": {"left 1": "the formula is in the English sentence"}})
+    check("en-fi: a dropped block and an accepted difference pair", not isinstance(got, str) and got["slides"][0]["left"][0]["p"].fi == "Koska niin.", got)
+    check("en-fi: an accepted difference that is gone is an error", "no longer differ" in str(built(en, en, {"same": {"left 1": "x"}})))
+    got = built(en, en, {"side": ["Because $F = ma$."]})
+    check("en-fi: a block can go under the picture", not isinstance(got, str) and not got["slides"][0]["left"] and got["slides"][0]["right"][-1]["p"].en == "Because $F = ma$.", got)
+    check("en-fi: a block to move that is not there is an error", "no such block" in str(built(en, en, {"side": ["x"]})))
+    two = [{"fig": "kalvo/a", "f": False}, {"p": "First $F = ma$ here.", "f": False}, {"p": "Because $F = ma$."}]
+    got = built(two, two, {"split": "Because $F = ma$."})
+    one, rest = got["slides"] if not isinstance(got, str) and len(got["slides"]) == 2 else ({}, {})
+    check("en-fi: a slide splits from a block on, the picture on both", [list(x)[0] for x in one.get("left", [])] == ["fig", "p"] and [list(x)[0] for x in rest.get("left", [])] == ["fig", "p"]
+          and rest.get("id") == "a-2" and rest.get("of") == "a" and one["title"].en == "T (1/2)" and rest["title"].en == "T (2/2)", got)
+    check("en-fi: a split at a block that is not there is an error", "no such block" in str(built(two, two, {"split": "x"})))
+    got = parit.pair("**A** near, **B** far", "**A** lähellä, **B** kaukana")
+    check("a line that lists several choices keeps each letter in both languages", got.fi == "**A** lähellä, **B** kaukana", got.fi)
 
 
 def bilingual_browser(b, base, name):
@@ -138,14 +168,39 @@ def bilingual_browser(b, base, name):
     shape = {}
     for m, u in urls.items():
         pg.goto(u); pg.wait_for_function("window.kalvot"); shape[m] = pg.evaluate(SHAPE)
+    pg.goto(urls[ok.BI]); pg.wait_for_function("window.kalvot")
+    halves = dict((a, (o, pics)) for a, o, pics in pg.evaluate("[...document.querySelectorAll('.slide[data-kv-of]')].map(s => [s.id, s.getAttribute('data-kv-of'), s.querySelectorAll('svg.sfig, img').length])"))
+    joined = []                          # a split slide counts as the one it is: its steps together, its pictures once
+    for x in shape[ok.BI]:
+        if x[0] in halves:           # a picture's own step stands on both halves and is one step of the slide
+            joined[-1][1] += x[1] - len(set(joined[-1][4]) & set(x[4])); joined[-1][4] = joined[-1][4] + x[4]
+        else: joined.append(list(x))
+    whole, shape[ok.BI] = shape[ok.BI], joined
+    split_pics = {o for o, _ in halves.values()}
+    for i, x in enumerate(joined):
+        if x[0] in split_pics: x[2] = shape["fi"][i][2]
+    for two, (one, _) in halves.items():              # back and forth: each half comes back to itself
+        for k in ("", "/1"):
+            n1 = next(x[1] for x in whole if x[0] == one)
+            if k and not next(x[1] for x in whole if x[0] == two): continue
+            pg.goto("about:blank"); pg.goto(urls[ok.BI] + f"#{two}{k}"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(200)
+            there = pg.evaluate("location.hash") or f"#{two}{k}"
+            pg.click(f".bar .kv-modes a[href='{urls['fi'].rsplit('/', 1)[1]}']"); pg.wait_for_url(lambda u: u.split("#")[0] == urls["fi"]); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(200)
+            at_fi = pg.evaluate("location.hash")
+            check(f"{name}: from the split half {two}{k} the Finnish deck is on {one}", at_fi.split("/")[0] == f"#{one}", at_fi)
+            pg.click(f".bar .kv-modes a[href='{urls[ok.BI].rsplit('/', 1)[1]}']"); pg.wait_for_url(lambda u: u.split("#")[0] == urls[ok.BI]); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(200)
+            got = pg.evaluate("document.querySelector('.slide.cur').id")
+            check(f"{name}: and back on {two}{k}", got == two, (got, there, at_fi))
     for m in ("en", ok.BI):
-        diff = [(x, y) for x, y in zip(shape["fi"], shape[m]) if x != y]
+        diff = [(x, y) for x, y in zip(shape["fi"], shape[m]) if x[:4] != y[:4]]
         check(f"{name} {m}: the slides, reveal steps and pictures of the Finnish deck", len(shape["fi"]) == len(shape[m]) and not diff, diff[:3])
     place = "[document.querySelector('.slide.cur').id, location.hash, document.querySelectorAll('.slide.cur .f.on, .slide.cur .f.shown').length]"
     slide = next(i for i, x in enumerate(shape["fi"]) if x[1] >= 2)          # a slide with steps, one of them shown
     for query in ("", "?tila=lue"):
         pg.goto(urls["fi"] + query); pg.wait_for_function("window.kalvot")
-        if query:
+        if query:       # reading: the current slide is the last one starting in the top 40 % of the window, so a short one hands over to the next
+            tall = pg.evaluate("[...document.querySelectorAll('.slide')].map(s => s.getBoundingClientRect().height > innerHeight * .45)")
+            slide = next(i for i, x in enumerate(shape["fi"]) if x[1] >= 2 and tall[i])
             pg.evaluate(f"document.querySelectorAll('.slide')[{slide}].scrollIntoView()"); pg.wait_for_timeout(500)
         else:
             pg.evaluate(f"kalvot.show({slide}); kalvot.next()"); pg.wait_for_timeout(300)
@@ -156,7 +211,15 @@ def bilingual_browser(b, base, name):
             got = pg.evaluate("[location.search, location.hash, document.querySelector('.bar .kv-modes [aria-current]').textContent]")
             if query:
                 got[1] = got[1].split("/")[0]
-            check(f"{name}{query}: switching to {m} keeps the slide, the step and the mode", got == [query, want, ok.MODES[m][0]], (got, query, want))
+            exp = want
+            if m == ok.BI and "/" in want:                  # a split slide: the steps past the first half are the second's
+                sid, k = want[1:].split("/")
+                one = next((x[1] for x in whole if x[0] == sid), 0)
+                if f"{sid}-2" in halves and int(k) > one:
+                    two = next(x for x in whole if x[0] == f"{sid}-2")
+                    first = next(x for x in whole if x[0] == sid)
+                    exp = f"#{sid}-2/{int(k) - one + len(set(first[4]) & set(two[4]))}"
+            check(f"{name}{query}: switching to {m} keeps the slide, the step and the mode", got == [query, exp, ok.MODES[m][0]], (got, query, exp))
     for size in ({"width": 390, "height": 844}, {"width": 1280, "height": 720}):
         pg.set_viewport_size(size); pg.goto(urls[ok.BI] + "?tila=lue"); pg.wait_for_function("window.kalvot"); pg.wait_for_timeout(500)
         check(f"{name} en-fi reading at {size['width']} px: no sideways scroll", pg.evaluate("document.scrollingElement.scrollWidth <= innerWidth + 1"))
@@ -168,10 +231,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shots"); ap.add_argument("--jobs", type=int, default=(os.cpu_count() or 2) * 3 // 2, help="decks tested at a time")
     ap.add_argument("--deck", help="one deck only, without the checks of the template (what a parallel run starts)")
-    ap.add_argument("--shard", default="0/1", help="i/n: every n-th deck of the sorted list from the i-th (CI's jobs: each deck in exactly one); the checks of all decks together and of the template run in shard 0")
+    ap.add_argument("--shard", help="i/n: only every n-th deck of the sorted list from the i-th; common: only the checks of all decks together and of the template (CI runs each as a job of its own); without it everything runs")
     a = ap.parse_args()
-    si, sn = (int(x) for x in a.shard.split("/"))
-    if not 0 <= si < sn: ap.error(f"--shard {a.shard}: not i/n with 0 <= i < n")
+    common = a.shard == "common"
+    si, sn = (0, 1) if common or not a.shard else (int(x) for x in a.shard.split("/"))
+    if not 0 <= si < sn: ap.error(f"--shard {a.shard}: not common, nor i/n with 0 <= i < n")
     paths = ok.sources()
     if a.deck:
         paths = [p for p in paths if p.parent.name == a.deck]
@@ -182,25 +246,28 @@ def main():
         browser(paths, a.shots, template=False)
         return report()
     check("there is at least one deck", paths)
-    mine = sorted(paths)[si::sn]
+    mine = [] if common else sorted(paths)[si::sn]
     if sn > 1: print(f"shard {a.shard}: {len(mine)} of {len(paths)} decks: {' '.join(p.parent.name for p in mine)}")
-    if si == 0: together()
+    if common or not a.shard: together()
     parallel(mine, a.shots, max(1, a.jobs))
-    if si == 0: browser([], a.shots)     # the kinds of slide that no deck may happen to have
+    if common or not a.shard: browser([], a.shots)     # the kinds of slide that no deck may happen to have
     report()
 
 
 def together():
     """What is checked of all decks together, without a browser."""
     english()
+    bilingual_exceptions()
     linked = [f.relative_to(ROOT).as_posix() for d in ("templates", "content", "assets/shared/esitykset") for f in (ROOT / d).rglob("*")
               if f.suffix in (".html", ".js", ".md") and f.is_file() and "vendor" not in f.parts and re.search(r"""["'(/]kalvot/[a-z]+\d*-\d+""", f.read_text(errors="ignore"))]
     check("no page or the presentations' catalogue links a deck", not linked, linked[:3])
     others = [f.name for f in HERE.glob("*.py") if f.name not in ("build.py", "deploy_site.py", "ci_scope.py", "test_offline.py") and "oppituntikalvot" not in f.name
               and re.search(r"""["'/]kalvot/""", f.read_text(errors="ignore"))]
     check("no script (the search index and the front pages among them) writes an address of a deck", not others, others)
-    unlisted()
-    published()
+    with tempfile.TemporaryDirectory() as tmp:                    # every deck is written once, for both checks
+        made = ok.write(tmp)
+        unlisted(made, pathlib.Path(tmp))
+        published(made, pathlib.Path(tmp))
 
 
 def report():
@@ -244,45 +311,39 @@ def english():
         check(f"{key} en: says it is English", '<html lang="en"' in page)
 
 
-def published():
+def published(made, out):
     """Every language of the decks is published (B 879, B 914, B 928); each page is noindex and not in the sitemap."""
     import deploy_site
     build = (ok.ROOT / "scripts/build.py").read_text(encoding="utf-8")
     check("build: the lesson slides are written in every language", re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ["SITE, only"])   # only: the one lesson of a single-lesson build, None in a full build; no language is chosen
     check("write: the second argument is a lesson, not a language", list(inspect.signature(ok.write).parameters) == ["out", "lesson", "lang"])
-    with tempfile.TemporaryDirectory() as tmp:
-        made = ok.write(tmp)
-        out = pathlib.Path(tmp)
-        english = [p for p in ok.sources(lang="en")]
-        check("every English deck is written", all(f"{ok.OUT_DIR}/{p.parent.name}-en.html" in made for p in english), len(english))
-        open_ = [f.name for f in (out / ok.OUT_DIR).glob("*.html") if '<meta name="robots" content="noindex">' not in f.read_text(encoding="utf-8")]
-        check("every page of the slides is noindex", not open_, open_[:3])
-        index = (out / ok.OUT_DIR / "index.html").read_text(encoding="utf-8")
-        check("the list links every English deck", all(f'href="{p.parent.name}-en.html"' in index for p in english))
-        (out / "index.html").write_text("<!doctype html><title>x</title><body>x</body>")
-        deploy_site.write_extras(out)
-        check("no deck of any language is in the sitemap", "kalvot" not in (out / "sitemap.xml").read_text())
+    english = [p for p in ok.sources(lang="en")]
+    check("every English deck is written", all(f"{ok.OUT_DIR}/{p.parent.name}-en.html" in made for p in english), len(english))
+    open_ = [f.name for f in (out / ok.OUT_DIR).glob("*.html") if '<meta name="robots" content="noindex">' not in f.read_text(encoding="utf-8")]
+    check("every page of the slides is noindex", not open_, open_[:3])
+    index = (out / ok.OUT_DIR / "index.html").read_text(encoding="utf-8")
+    check("the list links every English deck", all(f'href="{p.parent.name}-en.html"' in index for p in english))
+    (out / "index.html").write_text("<!doctype html><title>x</title><body>x</body>")
+    deploy_site.write_extras(out)
+    check("no deck of any language is in the sitemap", "kalvot" not in (out / "sitemap.xml").read_text())
 
 
-def unlisted():
+def unlisted(made, out):
     """The teacher's list: every deck, noindex; neither it nor a deck in the sitemap."""
     import deploy_site
-    with tempfile.TemporaryDirectory() as tmp:
-        made = ok.write(tmp)
-        out = pathlib.Path(tmp)
-        index = (out / "kalvot/index.html").read_text()
-        check("the list is noindex", '<meta name="robots" content="noindex">' in index)
-        check("every course of the list is named, the local course FY9 too", not re.search(r'<section id="FY\d+"><h2>FY\d+</h2>', index) and "<h2>FY9 · Fysiikan ylioppilaskertaus</h2>" in index)
-        for p in ok.sources():
-            name = p.parent.name
-            check(f"the list links {name}", f'href="{name}.html"' in index)
-            linked = [m for m in ok.MODES if f'href="{name}{"" if m == "fi" else "-" + m}.html"' in index]
-            if name in ok.BILINGUAL: check(f"the list links {name} in FI, EN and EN+FI", linked == list(ok.MODES), linked)
-            else: check(f"the list has no EN+FI for {name}", ok.BI not in linked, linked)
-        (out / "index.html").write_text("<!doctype html><title>x</title><body>x</body>")
-        deploy_site.write_extras(out)
-        sitemap = (out / "sitemap.xml").read_text()
-        check("neither the list nor a deck is in the sitemap", "<loc>" in sitemap and "kalvot" not in sitemap, made[:2])
+    index = (out / "kalvot/index.html").read_text()
+    check("the list is noindex", '<meta name="robots" content="noindex">' in index)
+    check("every course of the list is named, the local course FY9 too", not re.search(r'<section id="FY\d+"><h2>FY\d+</h2>', index) and "<h2>FY9 · Fysiikan ylioppilaskertaus</h2>" in index)
+    for p in ok.sources():
+        name = p.parent.name
+        check(f"the list links {name}", f'href="{name}.html"' in index)
+        linked = [m for m in ok.MODES if f'href="{name}{"" if m == "fi" else "-" + m}.html"' in index]
+        if name in ok.BILINGUAL: check(f"the list links {name} in FI, EN and EN+FI", linked == list(ok.MODES), linked)
+        else: check(f"the list has no EN+FI for {name}", ok.BI not in linked, linked)
+    (out / "index.html").write_text("<!doctype html><title>x</title><body>x</body>")
+    deploy_site.write_extras(out)
+    sitemap = (out / "sitemap.xml").read_text()
+    check("neither the list nor a deck is in the sitemap", "<loc>" in sitemap and "kalvot" not in sitemap, made[:2])
 
 
 # how much of the sheet has nothing on it, in a grid of cells (a warning, not a failure)
@@ -325,6 +386,9 @@ OVERLAP = r"""() => {
   for (const e of s.querySelectorAll('.kbox *')) { const b = e.getBoundingClientRect();
     if (!e.closest('svg, .katex, .vh') && b.height && (b.bottom > r.bottom + 1 || b.right > r.right + 1)) bad.push('outside ' + e.className);
     if (!e.closest('svg, .katex, .vh, .credit, figcaption') && [...e.childNodes].some(c => c.nodeType === 3 && c.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 15) tiny.push(e.textContent.slice(0, 20)); }
+  if (s.classList.contains('bi')) for (const li of s.querySelectorAll('.opts li')) { const c = li.getBoundingClientRect(), w = document.createTreeWalker(li, NodeFilter.SHOW_TEXT);
+    for (let n; (n = w.nextNode());) { if (!n.textContent.trim() || n.parentElement.closest('svg, .katex, .vh')) continue; const g = document.createRange(); g.selectNodeContents(n);
+      if ([...g.getClientRects()].some(b => b.width > 1 && (b.left < c.left - 2 || b.right > c.right + 2 || b.bottom > c.bottom + 2))) { bad.push('past its option card: ' + n.textContent.trim().slice(0, 30)); break; } } }
   return { bad: bad.slice(0, 4), tiny: tiny.slice(0, 4) };
 }"""
 
@@ -372,6 +436,53 @@ CUT = r"""() => { const out = [];
   for (const s of document.querySelectorAll('.slide.cur svg.sfig')) { const r = s.getBoundingClientRect(); if (!r.width) continue;
     for (const k of s.querySelectorAll('foreignObject .katex-html')) { const b = k.getBoundingClientRect();
       if (b.width && (b.left < r.left - 3 || b.right > r.right + 3 || b.top < r.top - 3 || b.bottom > r.bottom + 3)) out.push(k.textContent.trim().slice(0, 30)); } }
+  return out.slice(0, 3);
+}"""
+
+
+# EN+FI (116.3): the glyphs and fraction bars of two formula lines never overlap or touch; at least 6 px between them at
+# 1920 px. A line is a formula block or one row of an aligned chain; the boxes are the ink's, from the font's own measures.
+TOUCH = r"""() => {
+  const s = document.querySelector('.slide.cur'), cx = document.createElement('canvas').getContext('2d'), lines = [];
+  const boxes = root => { const out = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n; (n = w.nextNode());) { const t = n.textContent.replace(/[\s\u200b]/g, ''), e = n.parentElement;
+      if (!t || e.closest('.katex-mathml') || getComputedStyle(e).visibility === 'hidden') continue;
+      const g = document.createRange(); g.selectNodeContents(n); const r = g.getBoundingClientRect(); if (!r.width) continue;
+      const c = getComputedStyle(e); cx.font = `${c.fontStyle} ${c.fontWeight} ${c.fontSize} ${c.fontFamily}`; const m = cx.measureText(n.textContent);
+      const k = r.height / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent), base = r.top + m.fontBoundingBoxAscent * k;
+      out.push([r.left, base - m.actualBoundingBoxAscent * k, r.right, base + m.actualBoundingBoxDescent * k, t]); }
+    for (const e of root.querySelectorAll('.frac-line')) { const r = e.getBoundingClientRect(); if (r.width) out.push([r.left, r.top, r.right, r.bottom, '—']); }
+    return out; };
+  for (const m of s.querySelectorAll('.kbox .math, .kbox .katex-display')) {
+    if (m.parentElement.closest('.math') && m.matches('.katex-display')) continue;
+    const cols = m.querySelectorAll('.mtable > [class^="col-align"] > .vlist-t > .vlist-r:first-child > .vlist');
+    if (cols.length) { const rows = [];
+      cols.forEach(v => [...v.children].forEach((row, i) => { (rows[i] = rows[i] || []).push(...boxes(row)); }));
+      rows.forEach(r => lines.push(r)); }
+    else lines.push(boxes(m));
+  }
+  const unit = s.getBoundingClientRect().width / 1920, out = [];
+  for (let i = 0; i < lines.length; i++) for (let j = i + 1; j < lines.length; j++) {
+    let worst = null;
+    for (const a of lines[i]) for (const b of lines[j]) {
+      if (Math.min(a[2], b[2]) - Math.max(a[0], b[0]) <= 1) continue;
+      const gap = Math.max(b[1] - a[3], a[1] - b[3]) / unit;
+      if (gap < 6 && (!worst || gap < worst[0])) worst = [Math.round(gap * 10) / 10, a[4], b[4]];
+    }
+    if (worst) out.push([i, j, ...worst]);
+  }
+  return out.slice(0, 4);
+}"""
+
+
+# EN+FI (116.3): a slide keeps spare room, so that another machine's rendering (a few pixels) does not clip it: it still
+# fits when its sheet is SPARE px shorter at 1920x1080. Text a script grows to fill the sheet is measured at its own size.
+SPARE = 12
+SPARE_JS = r"""px => { const s = document.querySelector('.slide.cur'), k = s.querySelector('.kbox'); if (!k) return [];
+  const margin = k.style.marginBottom, grow = k.style.getPropertyValue('--grow');
+  k.style.marginBottom = px + 'px'; if (grow) k.style.setProperty('--grow', 1);
+  const out = [...s.querySelectorAll('.stack, .kbox, .cols')].filter(e => e.scrollHeight > e.clientHeight + 2).map(e => e.className);
+  k.style.marginBottom = margin; if (grow) k.style.setProperty('--grow', grow);
   return out.slice(0, 3);
 }"""
 
@@ -697,6 +808,11 @@ def browser(paths, shots, template=True):
                             check(f"{lid}: the title's picture box is the shape of the picture (no empty bands)", not bad, bad)
                         cut = pg.evaluate(CUT)
                         check(f"{lid} slide {k + 1}: no label cut off at its picture's edge", not cut, cut)
+                        if lang == ok.BI:
+                            touching = pg.evaluate(TOUCH)
+                            check(f"{lid} slide {k + 1}: no formula line touches another", not touching, touching)
+                            tight = pg.evaluate(SPARE_JS, SPARE)
+                            check(f"{lid} slide {k + 1}: {SPARE} px of spare room", not tight, tight)
                         white = pg.evaluate(WHITEBG)
                         check(f"{lid} slide {k + 1}: no white background behind a picture", not white, white)
                         paper = pg.evaluate(PAPERBG, list(ok.PAPERS))

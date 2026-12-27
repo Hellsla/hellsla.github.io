@@ -42,7 +42,15 @@ LANGS = tuple(WORDS)
 NOW = {"lang": "fi"}                     # the language of the deck being written
 BI = "en-fi"                             # not a language: the two shown together, English first (work queue 116.1)
 # the chapters whose EN+FI deck has been looked through; the list links EN+FI for these only (116.3 adds the rest)
-BILINGUAL = ("fy3-1", "fy4-4", "fy5-1")
+BILINGUAL = ("fy1-1", "fy1-2", "fy1-3", "fy1-4", "fy1-5", "fy1-6", "fy1-7", "fy1-8",
+             "fy2-1", "fy2-2", "fy2-3", "fy2-4", "fy2-5", "fy2-6", "fy2-7", "fy2-8",
+             "fy3-1", "fy3-2", "fy3-3", "fy3-4", "fy3-5", "fy3-6", "fy3-7", "fy3-8", "fy3-9", "fy3-10", "fy3-11", "fy3-12", "fy3-13", "fy3-14", "fy3-15", "fy3-16",
+             "fy4-1", "fy4-2", "fy4-3", "fy4-4", "fy4-5", "fy4-6", "fy4-7", "fy4-8", "fy4-9", "fy4-10", "fy4-11", "fy4-12", "fy4-13", "fy4-14", "fy4-15", "fy4-16", "fy4-17",
+             "fy5-1", "fy5-2", "fy5-3", "fy5-4", "fy5-5", "fy5-6", "fy5-7", "fy5-8", "fy5-9", "fy5-10", "fy5-11", "fy5-12", "fy5-13", "fy5-14", "fy5-15", "fy5-16", "fy5-17",
+             "fy6-1", "fy6-2", "fy6-3", "fy6-4", "fy6-5", "fy6-6", "fy6-7", "fy6-8", "fy6-9", "fy6-10", "fy6-11", "fy6-12", "fy6-13", "fy6-14", "fy6-15", "fy6-16",
+             "fy7-1", "fy7-2", "fy7-3", "fy7-4", "fy7-5", "fy7-6", "fy7-7", "fy7-8", "fy7-9", "fy7-10", "fy7-11", "fy7-12", "fy7-13", "fy7-14", "fy7-15", "fy7-16",
+             "fy8-1", "fy8-2", "fy8-3", "fy8-4", "fy8-5", "fy8-6", "fy8-7", "fy8-8", "fy8-9", "fy8-10", "fy8-11", "fy8-12", "fy8-13", "fy8-14", "fy8-15", "fy8-16",
+             "fy9-aallot", "fy9-energia", "fy9-kaasut", "fy9-kokeellisuus", "fy9-lampo", "fy9-liike", "fy9-magnetismi-valo", "fy9-mittaaminen", "fy9-moderni", "fy9-sahkokentta", "fy9-sailymislait", "fy9-tasavirta", "fy9-voimat", "fy9-ympyraliike")
 # the template's words where both languages are shown; what only one reader needs (a script-less browser, an iframe's name) is English
 BI_PAIRED = ("pen", "answer")
 MODES = {"fi": ("FI", "Suomenkieliset kalvot"), "en": ("EN", "Englanninkieliset kalvot"), BI: ("EN+FI", "Kaksikieliset kalvot: englanti ja suomi")}
@@ -378,7 +386,8 @@ def slide(n, s, figs, deck):
     if not right: cols = f'<div class="stack one">{left}</div>'
     head = (f'<header class="bh"><span class="badge">{icon(cls if cls in ICONS else "muisti")}{label}</span><h2>{md(s["title"])}</h2>{pen_svg}</header>')
     extra = (" haspen" if pen else "") + (" k-teoria" if kind == "teoria" else "")
-    return f'<section class="slide k-{cls}{extra}{own}" id="{sid}"><div class="kbox">{head}{cols}</div>{notes}</section>'
+    of = f' data-kv-of="{s["of"]}"' if s.get("of") else ""          # the second half of a split EN+FI slide
+    return f'<section class="slide k-{cls}{extra}{own}" id="{sid}"{of}><div class="kbox">{head}{cols}</div>{notes}</section>'
 
 
 KATEX_CONFIG = r"""<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
@@ -493,7 +502,9 @@ def bilingual(path):
     for own in adjust["slides"].values():
         for lang, deck, decimal in (("en", en, "."), ("fi", fi, "{,}")):
             nums = computed(folder if lang == "en" else fi_path.parent, deck.get("calc"))
-            if lang in own: own[lang] = {fill_numbers(k, nums, decimal): fill_numbers(v, nums, decimal) for k, v in own[lang].items()}
+            if lang in own: own[lang] = {fill_numbers(k, nums, decimal): fill_numbers(v, nums, decimal) if v is not None else None for k, v in own[lang].items()}
+        if "split" in own: own["split"] = fill_numbers(own["split"], computed(folder, en.get("calc")), ".")
+        if "side" in own: own["side"] = [fill_numbers(x, computed(folder, en.get("calc")), ".") for x in own["side"]]
         if "gloss" in own:
             nums = computed(fi_path.parent, fi.get("calc"))
             own["gloss"] = {fill_numbers(k, nums, "{,}"): v for k, v in own["gloss"].items()}

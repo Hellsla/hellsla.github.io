@@ -1,0 +1,16 @@
+{
+ "slides": {
+  "lataus": {
+   "cols": "c55"
+  },
+  "levy": {
+   "cols": "c73"
+  },
+  "energia": {
+   "cols": "c64"
+  },
+  "ennuste-u": {
+   "split": "**B:** the charge stays the same and the capacitance becomes 5.6 times as large, so $U = \\tfrac{Q}{C}$ decreases to about ${n:koe3-lasi-U:2}\\,\\text{kV}$."
+  }
+ }
+}

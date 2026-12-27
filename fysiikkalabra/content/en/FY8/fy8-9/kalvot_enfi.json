@@ -1,0 +1,37 @@
+{
+ "slides": {
+  "muisti": {
+   "cols": "c73"
+  },
+  "lopuksi": {
+   "cols": "c37",
+   "class": "tight",
+   "side": [
+    "What if there were only ten nuclei?"
+   ]
+  },
+  "ennuste1": {
+   "cols": "c64",
+   "class": "tight",
+   "side": [
+    "**B:** during the second half-life half of the **remaining** nuclei decay."
+   ]
+  },
+  "puoliintumisaika": {
+   "cols": "c37",
+   "class": "tight"
+  },
+  "hajoamislaki": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "aktiivisuus": {
+   "cols": "c46",
+   "class": "tight"
+  },
+  "ratk": {
+   "cols": "c37",
+   "class": "tight"
+  }
+ }
+}

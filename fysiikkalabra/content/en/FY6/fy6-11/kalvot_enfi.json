@@ -1,0 +1,25 @@
+{
+ "slides": {
+  "profiili": {
+   "cols": "c64"
+  },
+  "jannite": {
+   "cols": "c64",
+   "class": "tight",
+   "side": [
+    "Unit: $1\\,\\text{V/m} = 1\\,\\text{N/C}$. Holds only in a uniform field."
+   ]
+  },
+  "etaisyys": {
+   "cols": "c73",
+   "class": "tight"
+  },
+  "ratk": {
+   "cols": "c55",
+   "class": "tight",
+   "side": [
+    "The charge is $-{n:q19:2} \\cdot 10^{-19}\\,\\text{C}$: three extra electrons."
+   ]
+  }
+ }
+}

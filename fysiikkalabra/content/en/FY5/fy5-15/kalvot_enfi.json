@@ -1,0 +1,19 @@
+{
+ "slides": {
+  "loppu": {
+   "same": {
+    "left 3": "The same range 0–120 dB, written differently."
+   }
+  },
+  "kynnykset": {
+   "cols": "c55"
+  },
+  "erotus": {
+   "cols": "c28"
+  },
+  "intensiteetti": {
+   "cols": "c64",
+   "class": "tight"
+  }
+ }
+}

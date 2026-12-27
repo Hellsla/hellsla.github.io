@@ -864,7 +864,7 @@ jobs:
     name: checks-17 ${{ matrix.shard }}
     needs: mode
     if: needs.mode.outputs.mode == 'full'
-    strategy: { fail-fast: false, matrix: { shard: ["0/3", "1/3", "2/3"] } }   # three jobs since 2026-12-24 (work queue 105): the lesson slides alone took 16 of the job's 20 minutes, and reading mode and phone checks came on top
+    strategy: { fail-fast: false, matrix: { shard: ["common", "0/8", "1/8", "2/8", "3/8", "4/8", "5/8", "6/8", "7/8"] } }   # eight jobs for the decks since work queue 116.3 (six still took up to the 20 minute limit) and one, common, for the checks of all decks together and of the template (16 decks and those together did not fit): the EN+FI decks of every chapter came on top (three since 105: the lesson slides alone took 16 of the job's 20 minutes)
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 20
@@ -874,7 +874,9 @@ jobs:
         working-directory: .
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12; the browser is the image's
       - run: python scripts/test_esitykset.py
+        if: matrix.shard != 'common'   # every deck shard runs it; the common job has no minutes to spare
       - name: the catalogue of the presentations (cards equal presentations, planted faults, dates, previews in a browser; work queue 87.3)
+        if: matrix.shard != 'common'
         run: python scripts/test_esitykset_katalogi.py
       - name: the lesson slides (sources, computed numbers, no link and noindex, sizes at 1920x1080, keys from the simulation, print; work queue 87.20)
         run: python scripts/test_oppituntikalvot.py --shard "${{ matrix.shard }}"

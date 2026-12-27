@@ -1,0 +1,18 @@
+{
+ "slides": {
+  "pisteet": {
+   "cols": "c64"
+  },
+  "yhteenveto": {
+   "fi": {
+    "**1.** Mittaa $p$ eri lämpötiloissa $\\theta$.": "Mittaa $p$ eri lämpötiloissa $\\theta$.",
+    "**2.** Vedä suora pisteiden joukon keskeltä.": "Vedä suora pisteiden joukon keskeltä.",
+    "**3.** Jatka suoraa kohtaan $p = 0$: $\\theta_0 = -p_0/k$.": "Jatka suoraa kohtaan $p = 0$: $\\theta_0 = -p_0/k$.",
+    "**4.** Arvioi $\\Delta\\theta_0$ jyrkimmästä ja loivimmasta suorasta.": "Arvioi $\\Delta\\theta_0$ jyrkimmästä ja loivimmasta suorasta."
+   }
+  },
+  "ratk": {
+   "class": "tight"
+  }
+ }
+}

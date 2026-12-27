@@ -1,0 +1,15 @@
+{
+ "slides": {
+  "kaiku": {
+   "cols": "c64"
+  },
+  "aallot": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "tsunami": {
+   "cols": "c28",
+   "class": "tight"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "slides": {
+  "polarisaatio": {
+   "cols": "c64"
+  },
+  "malus": {
+   "class": "tight"
+  },
+  "brewster": {
+   "class": "tight"
+  }
+ }
+}

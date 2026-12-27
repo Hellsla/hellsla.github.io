@@ -1,0 +1,15 @@
+{
+ "slides": {
+  "kaava": {
+   "same": {
+    "right 1": "The same picture: the Finnish deck draws it from the lesson's figures, the English from the slides' own."
+   }
+  },
+  "ennuste": {
+   "class": "tight",
+   "side": [
+    "**C:** stopping takes $2$ times as long, and during that time the car moves $2$ times as fast."
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "slides": {
+  "kipina": {
+   "cols": "c73",
+   "class": "tight"
+  },
+  "ennuste": {
+   "cols": "c64"
+  },
+  "kentta": {
+   "cols": "c64"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "slides": {
+  "ennuste-kohtaaminen": {
+   "cols": "c64",
+   "class": "tight"
+  },
+  "kohtaaminen": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "miksi": {
+   "cols": "c55"
+  },
+  "ratk1": {
+   "class": "tight",
+   "side": [
+    "$t = {n:inq-example-t:2}\\,\\text{s}$ and $x = {n:inq-example-x:2}\\,\\text{m}$"
+   ]
+  },
+  "ennuste-ohitus": {
+   "class": "tight",
+   "side": [
+    "**A:** the velocity of the car is then twice the velocity of the cyclist."
+   ]
+  }
+ }
+}

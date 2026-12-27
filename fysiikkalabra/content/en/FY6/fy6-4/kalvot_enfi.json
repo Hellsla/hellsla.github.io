@@ -1,0 +1,21 @@
+{
+ "slides": {
+  "ennuste1": {
+   "cols": "c64"
+  },
+  "kuvaaja": {
+   "cols": "c64"
+  },
+  "ratk": {
+   "cols": "c64",
+   "class": "tight"
+  },
+  "kokonais": {
+   "cols": "c73",
+   "class": "tight",
+   "side": [
+    "The sum is $\\tfrac{1}{R}$: remember to invert."
+   ]
+  }
+ }
+}
