@@ -49,9 +49,10 @@ def cross(f, x, y, d=10, colour=FIELD, w=4):
     f.line(x - d, y - d, x + d, y + d, colour, w, cap="round"); f.line(x + d, y - d, x - d, y + d, colour, w, cap="round")
 
 
-def magnet(f, x, y, w, h, size=40):
+def magnet(f, x, y, w, h, size=40, letters=True):
     """S on the left, N on the right."""
     f.rect(x, y, w / 2, h, SPOLE, INK, 3, 5); f.rect(x + w / 2, y, w / 2, h, NPOLE, INK, 3, 5)
+    if not letters: return
     f.tex(x + w / 4, y + h / 2, r"\text{S}", "middle", INK, size); f.tex(x + 3 * w / 4, y + h / 2, r"\text{N}", "middle", INK, size)
 
 
@@ -132,7 +133,7 @@ def faraday():
         f.path(f"M260,{cy - 50} C300,{cy - 120} 440,{cy - 100} 470,{cy - 40}", stroke=INK, w=3)
         f.path(f"M370,{cy + 50} C420,{cy + 90} 500,{cy + 70} 524,{cy + 26}", stroke=INK, w=3)
         meter(f, 516, cy - 24, 62, angle)
-        magnet(f, mx, cy - 24, 132, 48, 30)
+        magnet(f, mx, cy - 24, 132, 48, 30, bool(v))    # inside the coil the letters come over the turns
         coil(f, 260, 370, cy, 50, 6, 5)
         if not v:    # the magnet is inside the coil: its letters are drawn again, over the turns
             for x, pole, colour in ((mx + 33, "S", SPOLE), (mx + 99, "N", NPOLE)):
@@ -157,7 +158,7 @@ def induce():
 
     def state(x, angle, vx, inside, say):
         meter(f, mx, cy, r, angle)
-        magnet(f, x, cy - mh / 2, mw, mh, 52)
+        magnet(f, x, cy - mh / 2, mw, mh, 52, not inside)
         if inside:        # the turns cross the magnet: they are drawn again in front of it
             turns()
             for lx, pole, colour in ((x + mw / 4, "S", SPOLE), (x + 3 * mw / 4, "N", NPOLE)):
@@ -171,7 +172,7 @@ def induce():
 
     # (x of the magnet, needle angle, velocity arrow, inside the coil, the word under the meter)
     states = [(40, 0, 0, False, "paikallaan"), (240, 30, 130, False, "sisään"), (535, 0, 0, True, "paikallaan"),
-              (200, -30, -130, False, "ulos"), (240, 52, 250, False, "sisään nopeammin")]
+              (200, -30, -130, False, "ulos"), (240, 52, 250, False, "nopeammin")]
     keys = ["g1", "g2", "g3", "g4"]
     f.add('<g data-until="g1">'); state(*states[0]); f.add("</g>")
     for i, key in enumerate(keys):
@@ -245,7 +246,7 @@ def law():
     for y in (300, 370, 440):
         f.line(30, y, 470, y, FIELD, 3.5)
         f.path(f"M494,{y} l-24,-10 v20 Z", FIELD)
-    f.tex(370, 335, r"\overline{B}\ \text{kasvaa}", "start", FIELD, 38, 160)
+    f.tex(512, 252, r"\overline{B}\ \text{kasvaa}", "end", FIELD, 38, 200)
     leads(f, 160, 340, 275, 250, 100)
     meter(f, 250, 100, 78, 36)
     coil(f, 160, 340, 370, 95, 8, 8)
@@ -254,9 +255,12 @@ def law():
     return f.svg()
 
 
-def graph():
-    f = Fig("k75-graph", 668, "Kaksi kuvaajaa samalla aika-akselilla, nollasta neljään sekuntiin, väleinä A–E. Ylempi: kymmenen kierroksen käämin yhden kierroksen magneettivuo on nolla välillä A, kasvaa välillä B arvoon 2,0 mWb, pysyy vakiona välillä C, pienenee nollaan välillä D ja on nolla välillä E. Alempi: induktiojännite on nolla väleillä A, C ja E, miinus 20 mV välillä B ja plus 20 mV välillä D. Positiivinen suunta: vuo paperiin päin, jännite myötäpäivään.", width=1280, size=34)
-    X = lambda t: 160 + 180 * t
+def _graph(mode):
+    """mode: "wide" (the slide), "narrow" (a phone: the direction and the law under the graphs)."""
+    wide = mode == "wide"
+    Sx = 180 if wide else 104
+    f = Fig("k75-graph-" + mode, 668 if wide else 1050, "Kaksi kuvaajaa samalla aika-akselilla, nollasta neljään sekuntiin, väleinä A–E. Ylempi: kymmenen kierroksen käämin yhden kierroksen magneettivuo on nolla välillä A, kasvaa välillä B arvoon 2,0 mWb, pysyy vakiona välillä C, pienenee nollaan välillä D ja on nolla välillä E. Alempi: induktiojännite on nolla väleillä A, C ja E, miinus 20 mV välillä B ja plus 20 mV välillä D. Positiivinen suunta: vuo paperiin päin, jännite myötäpäivään.", width=1280 if wide else 700, size=34)
+    X = lambda t: 160 + Sx * t
     P = lambda v: 250 - 82 * v                 # flux, mWb
     E = lambda v: 495 - 4.8 * v                # voltage, mV
     top, mid, bot = 46, 300, 610
@@ -276,7 +280,7 @@ def graph():
         f.line(150, P(v), 160, P(v), INK, 3); f.tex(142, P(v), fi(v), "end")
     f.arrow(158, P(0), X(4) + 36, P(0), INK, 3, 15); f.arrow(160, 253, 160, 40, INK, 3, 15)
     f.tex(142, P(0), "0", "end")
-    f.tex(0, 24, r"\Phi\ (\text{mWb})", "start", FIELD, 34, 115)
+    f.tex(0, 24 if wide else -22, r"\Phi\ (\text{mWb})", "start", FIELD, 34, 115 if wide else 300)
     pts = [(t, flux_mwb(t)) for t in (0, iv[1][1], iv[2][1], iv[3][1], iv[4][1], 4)]
     f.path("M" + " L".join(f"{n(X(t))},{n(P(v))}" for t, v in pts), stroke=FIELD, w=8)
     # voltage axes: there from the start, empty
@@ -289,27 +293,36 @@ def graph():
     for t in (1, 2, 3, 4):
         f.line(X(t), bot - 8, X(t), bot, INK, 3); f.tex(X(t), bot + 27, fi(t), "middle")
     f.line(160, bot, X(4), bot, RULE, 2)
-    f.tex(X(4) + 90, bot + 27, r"t\ (\text{s})", "end", INK, 34, 90)
-    # the positive direction, beside the graphs
-    x = 990
-    f.line(x - 8, 30, x - 8, 620, RULE, 2)
-    f.tex(x + 145, 40, r"\text{positiivinen suunta}", "middle", INK, 30, 330)
-    f.rect(x + 80, 108, 130, 130, GOOD_LIGHT, COPPER, 9, 4, 'fill-opacity="0.45"')
-    for dx in (115, 175):
-        for dy in (143, 203):
-            cross(f, x + dx, dy, 11, FIELD, 5)
-    f.path(f"M{x + 55},196 C{x + 30},130 {x + 60},78 {x + 128},78", stroke=INK, w=6)
-    f.path(f"M{x + 150},79 L{x + 120},65 L{x + 121},93 Z", INK)
-    f.tex(x + 145, 272, r"\Phi > 0:", "middle", FIELD, 34, 200)
-    f.tex(x + 145, 310, r"\text{paperiin päin}", "middle", FIELD, 30, 330)
-    f.tex(x + 145, 358, r"e > 0:", "middle", INK, 34, 200)
-    f.tex(x + 145, 396, r"\text{myötäpäivään}", "middle", INK, 30, 330)
-    f.tex(x + 145, 446, r"N = %d\ \text{kierrosta}" % _lesson.N_COIL, "middle", INK, 32, 330)
+    f.tex(X(4) + (90 if wide else 100), bot + 27, r"t\ (\text{s})", "end", INK, 34, 90)
+    def direction(x, y):       # the positive direction: the square coil seen from the front
+        f.rect(x, y, 130, 130, GOOD_LIGHT, COPPER, 9, 4, 'fill-opacity="0.45"')
+        for dx in (35, 95):
+            for dy in (35, 95):
+                cross(f, x + dx, y + dy, 11, FIELD, 5)
+        f.path(f"M{x - 25},{y + 88} C{x - 50},{y + 22} {x - 20},{y - 30} {x + 48},{y - 30}", stroke=INK, w=6)
+        f.path(f"M{x + 70},{y - 29} L{x + 40},{y - 43} L{x + 41},{y - 15} Z", INK)
 
-    def law():
-        f.rect(x + 4, 480, 280, 160, GOOD_LIGHT, None, 0, 12, 'fill-opacity="0.6"')
-        f.tex(x + 144, 527, r"e = -N\,\dfrac{\Delta\Phi}{\Delta t}", "middle", INK, 42, 460)
-        f.tex(x + 144, 604, r"\dfrac{\Delta\Phi}{\Delta t}\text{: kulmakerroin}", "middle", INK, 28, 460)
+    def law(x, y, half=140):
+        f.rect(x - half, y, 2 * half, 160, GOOD_LIGHT, None, 0, 12, 'fill-opacity="0.6"')
+        f.tex(x, y + 47, r"e = -N\,\dfrac{\Delta\Phi}{\Delta t}", "middle", INK, 42, 460)
+        f.tex(x, y + 124, r"\dfrac{\Delta\Phi}{\Delta t}\text{: kulmakerroin}", "middle", INK, 28, 460)
+    turns = r"N = %d\ \text{kierrosta}" % _lesson.N_COIL
+    if wide:
+        x = 990
+        f.line(x - 8, 30, x - 8, 620, RULE, 2)
+        f.tex(x + 145, 40, r"\text{positiivinen suunta}", "middle", INK, 30, 330)
+        direction(x + 80, 108)
+        f.tex(x + 145, 272, r"\Phi > 0:", "middle", FIELD, 34, 200)
+        f.tex(x + 145, 310, r"\text{paperiin päin}", "middle", FIELD, 30, 330)
+        f.tex(x + 145, 354, r"e > 0:", "middle", INK, 34, 200)
+        f.tex(x + 145, 402, r"\text{myötäpäivään}", "middle", INK, 30, 330)
+        f.tex(x + 145, 452, turns, "middle", INK, 32, 330)
+    else:
+        f.tex(350, 672, r"\text{positiivinen suunta}", "middle", INK, 32, 600)
+        direction(80, 720)
+        f.tex(260, 728, r"\Phi > 0:\ \text{paperiin päin}", "start", FIELD, 32, 430)
+        f.tex(260, 783, r"e > 0:\ \text{myötäpäivään}", "start", INK, 32, 430)
+        f.tex(260, 838, turns, "start", INK, 32, 430)
     for k, (letter, t0, t1, slope, e) in enumerate(iv):
         g = f"g{k + 1}"
 
@@ -335,10 +348,14 @@ def graph():
                 else: f.tex(X(2), 190, label, "middle", MARK, 30, 340)    # under the flat part, clear of both lines
             sl = "0" if not slope else ("+" if slope > 0 else "-") + fi(abs(slope), 1) + r"\,\text{mWb/s}"
             ev = "0" if not e else ("+" if e > 0 else "-") + fi(abs(e)) + r"\,\text{mV}"
-            f.tex(X(2), mid + 6, r"\text{kulmakerroin }" + sl + r"\ \Rightarrow\ e = " + ev, "middle", MARK, 38, 1100, True)
+            f.tex(X(2), mid + 6, r"\text{kulmakerroin }" + sl + r"\ \Rightarrow\ e = " + ev, "middle", MARK, 38 if wide else 34, 1100, True)
         step_only(f, g, f"g{k + 2}", focus)
-    step(f, "g6", law)
+    step(f, "g6", lambda: law(1134, 472) if wide else law(350, 878, 250))
     return f.svg()
+
+
+def graph(): return _graph("wide")
+def graph_narrow(): return crop(_graph("narrow"), 0, -50, 700, 1100)
 
 
 def _ex1(solved):
@@ -460,12 +477,12 @@ def dynamo():
     ux, uy = -math.sin(a1), -math.cos(a1)
     f.path(f"M{n(px + 30 * ux)},{n(py + 30 * uy)} L{n(px - 16 * uy)},{n(py + 16 * ux)} L{n(px + 16 * uy)},{n(py - 16 * ux)} Z", VEL)
     f.circle(540, 504, 34, "#ffd43b", INK, 3)
-    f.tex(540, 444, r"\text{lamppu}", "middle", INK, 34, 130)
+    f.tex(596, 444, r"\text{lamppu}", "end", INK, 34, 170)
     f.tex(20, 540, r"\text{käämit}", "start", INK, 36, 130)
     f.line(82, 518, cx - 88 * math.cos(math.radians(67.5)) - 10, cy + 88 * math.sin(math.radians(67.5)) + 8, MUTED, 3)
     return f.svg()
 
 
 FIGURES = {"title": title, "wholly": wholly, "opt-same": opt_same, "opt-zero": opt_zero, "opt-rev": opt_rev, "opt-max": opt_max,
-           "faraday": faraday, "ways": ways, "flux": flux, "turn": turn, "law": law, "graph": graph, "induce": induce, "ex1": ex1, 
+           "faraday": faraday, "ways": ways, "flux": flux, "turn": turn, "law": law, "graph": graph, "graph-narrow": graph_narrow, "induce": induce, "ex1": ex1, 
            "rod": rod, "ex2": ex2, "ex2s": ex2s, "dynamo": dynamo}
