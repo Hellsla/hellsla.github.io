@@ -7,7 +7,11 @@
    "cols": "c28"
   },
   "ratk2": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
+  },
+  "ratk1": {
+   "class": "tight"
   }
  }
 }

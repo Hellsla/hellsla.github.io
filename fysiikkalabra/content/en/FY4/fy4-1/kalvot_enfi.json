@@ -7,7 +7,10 @@
    "cols": "c64"
   },
   "ratk1": {
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "$\\qv{v} = {n:inq-example-v:2}\\,\\text{m/s}$ and $x = {n:inq-example-x60:3}\\,\\text{m}$"
+   ]
   }
  }
 }

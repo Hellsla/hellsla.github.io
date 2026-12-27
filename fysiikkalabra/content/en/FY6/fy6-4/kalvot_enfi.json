@@ -7,7 +7,8 @@
    "cols": "c64"
   },
   "ratk": {
-   "cols": "c64"
+   "cols": "c64",
+   "class": "tight"
   },
   "kokonais": {
    "cols": "c73",

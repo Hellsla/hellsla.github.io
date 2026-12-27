@@ -2,9 +2,7 @@
  "slides": {
   "ennuste": {
    "class": "tight",
-   "fi": {
-    "**B:** kiihtyvyys on alas, joten kokonaisvoima osoittaa alas: $\\qf{T} < \\qf{G_2}$.": "**B:** kiihtyvyys on alas, joten kokonaisvoima osoittaa alas."
-   }
+   "split": "**B:** the acceleration is downward, so the net force points down: $\\qf{T} < \\qf{G_2}$."
   },
   "ratk1": {
    "class": "tight"

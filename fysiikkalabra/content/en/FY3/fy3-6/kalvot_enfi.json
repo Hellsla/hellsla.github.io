@@ -4,11 +4,11 @@
    "cols": "c73"
   },
   "ratk": {
-   "fi": {
-    "$Q_\\text{v} \\approx 5{,}7\\,\\text{kJ}$ ja $c_\\text{m} \\approx {n:cm:2}\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, lähellä kuparia ($385\\,\\text{J/(kg}\\cdot\\text{K)}$).": "Lähellä kuparia."
-   },
    "cols": "c73",
-   "class": "tight"
+   "class": "tight",
+   "side": [
+    "$Q_\\text{w} \\approx 5.7\\,\\text{kJ}$ and $c_\\text{m} \\approx {n:cm:2}\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, close to copper ($385\\,\\text{J/(kg}\\cdot\\text{K)}$)."
+   ]
   },
   "ranta": {
    "cols": "c28",
