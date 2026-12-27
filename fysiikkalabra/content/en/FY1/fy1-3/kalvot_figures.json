@@ -47,5 +47,6 @@
  "Kuusi mittaustulosta lukusuoralla. Ensin näkyvät tulokset, sitten keskiarvo, sitten vaihteluväli ja sen puolikas.": "Six results on a number line. First the results show, then the mean, then the range and half of it.",
  "Kaksi epävarmuusväliä aika-akselilla 3,0–3,5 s: 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin.": "Two uncertainty intervals on a time axis 3.0–3.5 s: 3.18 s ± 0.12 s and 3.35 s ± 0.10 s partly overlap.",
  "päällekkäin": "they overlap",
- "Mittaustulos 3,1817 s ja virhearvio 0,12 s: tulos pyöristetään samaan desimaaliin kuin virhearvio, 3,18 s ± 0,12 s.": "A result of 3.1817 s with an error estimate of 0.12 s: the result is rounded to the same decimal place as the error estimate, 3.18 s ± 0.12 s."
+ "Mittaustulos 3,1817 s ja virhearvio 0,12 s: tulos pyöristetään samaan desimaaliin kuin virhearvio, 3,18 s ± 0,12 s.": "A result of 3.1817 s with an error estimate of 0.12 s: the result is rounded to the same decimal place as the error estimate, 3.18 s ± 0.12 s.",
+ "Kaksi pyöristystä: 2,4583 s ± 0,07 s on 2,46 s ± 0,07 s, ja 1,7362 s ± 0,14 s on 1,74 s ± 0,14 s.": "Two roundings: 2.4583 s ± 0.07 s is 2.46 s ± 0.07 s, and 1.7362 s ± 0.14 s is 1.74 s ± 0.14 s."
 }

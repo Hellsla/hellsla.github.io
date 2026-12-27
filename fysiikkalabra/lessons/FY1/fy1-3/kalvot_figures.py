@@ -169,14 +169,16 @@ TARGET_LINES = {"toistettava ja oikea": ("toistettava", "ja oikea"), "toistettav
 
 
 def targets():
-    f = Fig("kal-targets", 700, "Neljä maalitaulua: osumat tiiviisti keskellä, tiiviisti sivussa, hajallaan keskikohdan ympärillä ja hajallaan sivussa.", size=34)
+    f = Fig("kal-targets", 780, "Neljä maalitaulua: osumat tiiviisti keskellä, tiiviisti sivussa, hajallaan keskikohdan ympärillä ja hajallaan sivussa.", size=34)
     tight, wide = ((0, 0), (8, 6), (-7, 4), (4, -8), (-5, -6)), ((0, 0), (44, 30), (-40, 22), (24, -46), (-30, -34))
     for k, (name, pts, dx) in enumerate((("toistettava ja oikea", tight, 0), ("toistettava, ei oikea", tight, 48), ("oikea, ei toistettava", wide, 0), ("ei kumpaakaan", wide, 34))):
-        cx, cy = 150 + (k % 2) * 300, 130 + (k // 2) * 350
+        cx, cy = 150 + (k % 2) * 300, 170 + (k // 2) * 390
         for r, col in ((110, WHITE), (74, COLD_LIGHT), (38, WHITE)):
             f.circle(cx, cy, r, col, INK, 3)
         for x, y in pts:
             f.circle(cx + dx + x * 0.9, cy - dx * 0.6 + y * 0.9, 9, HEAT, WHITE, 2)
+        _m(f, cx - 120, cy - 118, r"\textbf{%s}" % "ABCD"[k], INK, 40, 60)
+        if k == 1: f.add('<g class="f" data-f="g1">'); f.circle(cx, cy, 120, "none", INK, 8); f.add("</g>")
         for i, line in enumerate(TARGET_LINES[name]):   # two lines: one is too long on a phone, and in English anywhere
             _t(f, cx, cy + 142 + 40 * i, line, INK, 28, 290)
     return f.svg()
@@ -186,11 +188,15 @@ def relative():
     f = Fig("kal-rel", 420, "Sama 0,5 mm:n epävarmuus on 0,05 % metrin mittauksessa ja 50 % millimetrin paksuisen langan mittauksessa. Ei mittakaavassa.", size=34)
     _ruler(f, 30, 40, 540, 20, 50)
     _m(f, 300, 130, r"1\,\text{m} \pm 0{,}5\,\text{mm}", GOOD, 34, 540)
+    f.add('<g class="f" data-f="g2">')
     _m(f, 300, 176, r"\varepsilon = 0{,}05\,\%", GOOD, 34, 540)
+    f.add("</g>")
     f.line(30, 240, 520, 240, IRON, 26)
     f.line(548, 227, 548, 253, INK, 4); f.line(536, 227, 560, 227, INK, 4); f.line(536, 253, 560, 253, INK, 4)
     _m(f, 300, 300, r"\text{paksuus } 1\,\text{mm} \pm 0{,}5\,\text{mm}", HEAT, 34, 560)
+    f.add('<g class="f" data-f="g2">')
     _m(f, 300, 346, r"\varepsilon = 50\,\%", HEAT, 34, 540)
+    f.add("</g>")
     _t(f, 300, 390, "ei mittakaavassa", MUTED, 30, 300)
     return f.svg()
 
@@ -224,10 +230,12 @@ def half_step():
     _ruler(f, 60, 130, 480, 4, 70)
     for i in range(5):
         _m(f, 60 + i * 120, 236, str(i), INK, 34, 80)
-    f.line(300, 104, 360, 104, HEAT, 5); f.line(300, 90, 300, 118, HEAT, 5); f.line(360, 90, 360, 118, HEAT, 5)
     f.line(180, 280, 300, 280, INK, 4); f.line(180, 266, 180, 294, INK, 4); f.line(300, 266, 300, 294, INK, 4)
     _m(f, 240, 318, r"d = 1\,\text{mm}", INK, 32, 220)
+    f.add('<g class="f" data-f="g2">')
+    f.line(300, 104, 360, 104, HEAT, 5); f.line(300, 90, 300, 118, HEAT, 5); f.line(360, 90, 360, 118, HEAT, 5)
     _m(f, 330, 48, r"\Delta x = 0{,}5\,\text{mm}", HEAT, 34, 260)
+    f.add("</g>")
     return f.svg()
 
 
@@ -334,10 +342,10 @@ def truth_steps():
     f.circle(700, 220, 24, HEAT, WHITE, 3)
     _t(f, 700, 292, "mitattu arvo", HEAT, 46, 320)
     f.add('<g class="f" data-f="g1"><g data-until="g2">')
-    f.circle(400, 220, 24, GOOD, WHITE, 3)
-    _t(f, 400, 292, "oikea arvo", GOOD, 46, 300)
-    f.line(400, 130, 700, 130, INK, 6); f.line(400, 108, 400, 152, INK, 6); f.line(700, 108, 700, 152, INK, 6)
-    _t(f, 550, 60, "mittausvirhe", INK, 46, 340)
+    f.circle(520, 220, 24, GOOD, WHITE, 3)
+    _t(f, 545, 292, "oikea arvo", GOOD, 46, 300, anchor="end")
+    f.line(520, 130, 700, 130, INK, 6); f.line(520, 108, 520, 152, INK, 6); f.line(700, 108, 700, 152, INK, 6)
+    _t(f, 610, 60, "mittausvirhe", INK, 46, 340)
     f.add("</g></g>")
     f.add('<g class="f" data-f="g2">')
     f.rect(450, 190, 500, 60, HEAT_LIGHT, HEAT, 4, 10)
@@ -430,7 +438,7 @@ def six_wide():
 def range_steps():
     f = Fig("kal-range2", 440, "Kuusi mittaustulosta lukusuoralla. Ensin näkyvät tulokset, sitten keskiarvo, sitten vaihteluväli ja sen puolikas.", width=600, size=36)
     f.arrow(20, 250, 580, 250, INK, 4, 18)
-    xs = (100, 200, 250, 360, 390, 500)
+    xs = (100, 130, 170, 210, 300, 500)
     for x in xs: f.circle(x, 250, 13, COLD, WHITE, 2)
     mean = sum(xs) / 6
     f.add('<g class="f" data-f="g1">')
@@ -441,21 +449,23 @@ def range_steps():
     _m(f, 500, 200, r"x_\text{max}", INK, 40, 120)
     f.line(100, 340, 500, 340, MUTED, 4); f.line(100, 322, 100, 358, MUTED, 4); f.line(500, 322, 500, 358, MUTED, 4)
     _t(f, 300, 400, "vaihteluväli", INK, 40, 320)
-    f.line(mean, 66, 500, 66, HEAT, 5); f.line(mean, 50, mean, 82, HEAT, 5); f.line(500, 50, 500, 82, HEAT, 5)
-    _m(f, (mean + 500) / 2, 26, r"\Delta x", HEAT, 44, 120)
+    end = mean + 200       # half of the range, as a length from the mean
+    f.line(mean, 66, end, 66, HEAT, 5); f.line(mean, 50, mean, 82, HEAT, 5); f.line(end, 50, end, 82, HEAT, 5)
+    _m(f, (mean + end) / 2, 26, r"\Delta x", HEAT, 44, 120)
     f.add("</g>")
     return f.svg()
 
 
-def intervals():
-    f = Fig("kal-intervals", 470, "Kaksi epävarmuusväliä aika-akselilla 3,0–3,5 s: 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin.", width=1200, size=40)
-    X = lambda v: 90 + (v - 3.0) / 0.5 * 1020
-    f.arrow(40, 330, 1180, 330, INK, 5, 24)
+def intervals(W=1200):
+    f = Fig("kal-intervals" if W == 1200 else "kal-intervals-n", 470, "Kaksi epävarmuusväliä aika-akselilla 3,0–3,5 s: 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin.", width=W, size=40)
+    left = 90 if W == 1200 else 44
+    X = lambda v: left + (v - 3.0) / 0.5 * (W - 2 * left)
+    f.arrow(left - 30, 330, W - 8, 330, INK, 5, 24)
     for i in range(6):
         v = 3.0 + 0.1 * i
         f.line(X(v), 318, X(v), 342, INK, 4)
         _m(f, X(v), 380, f"{v:.1f}".replace(".", "{,}"), INK, 40, 130)
-    _m(f, 1180, 445, r"t\ (\text{s})", INK, 40, 160, anchor="end")
+    _m(f, W - 20, 445, r"t\ (\text{s})", INK, 40, 160, anchor="end")
     f.add('<g class="f" data-f="g1">')
     f.rect(X(3.25), 100, X(3.30) - X(3.25), 160, GOOD_LIGHT)
     f.add("</g>")
@@ -470,15 +480,17 @@ def intervals():
 
 
 def rounding():
-    f = Fig("kal-round", 340, "Mittaustulos 3,1817 s ja virhearvio 0,12 s: tulos pyöristetään samaan desimaaliin kuin virhearvio, 3,18 s ± 0,12 s.", width=1200, size=64)
-    _m(f, 600, 80, r"3{,}1817\,\text{s} \pm 0{,}12\,\text{s}", INK, 76, 900)
-    f.add('<g class="f" data-f="g1">')
-    f.arrow(600, 130, 600, 200, MUTED, 8, 30)
-    _m(f, 600, 270, r"3{,}18\,\text{s} \pm 0{,}12\,\text{s}", GOOD, 76, 900)
-    f.add("</g>")
+    f = Fig("kal-round", 360, "Kaksi pyöristystä: 2,4583 s ± 0,07 s on 2,46 s ± 0,07 s, ja 1,7362 s ± 0,14 s on 1,74 s ± 0,14 s.", width=1200, size=56)
+    for y, raw, done in ((90, r"2{,}4583\,\text{s} \pm 0{,}07\,\text{s}", r"2{,}46\,\text{s} \pm 0{,}07\,\text{s}"),
+                         (260, r"1{,}7362\,\text{s} \pm 0{,}14\,\text{s}", r"1{,}74\,\text{s} \pm 0{,}14\,\text{s}")):
+        _m(f, 270, y, raw, INK, 56, 500)
+        f.add('<g class="f" data-f="g1">')
+        f.arrow(550, y, 650, y, MUTED, 8, 30)
+        _m(f, 920, y, done, GOOD, 56, 500)
+        f.add("</g>")
     return f.svg()
 
 
 FIGURES.update({name: _paper(fn) for name, fn in (("truth-steps", truth_steps), ("scatter", scatter), ("shift", shift), ("targets-row", targets_row),
                                                  ("range-steps", range_steps), ("intervals", intervals), ("rounding", rounding))})
-FIGURES.update({name: _paper(fn) for name, fn in (("six-wide", six_wide), ("six-large-done", lambda: six_large(False)), ("timings", timings), ("gross", gross), ("zero-a", zero_a), ("zero-b", zero_b), ("zero-c", zero_c))})
+FIGURES.update({name: _paper(fn) for name, fn in (("six-wide", six_wide), ("intervals-narrow", lambda: intervals(600)), ("six-large-done", lambda: six_large(False)), ("timings", timings), ("gross", gross), ("zero-a", zero_a), ("zero-b", zero_b), ("zero-c", zero_c))})
