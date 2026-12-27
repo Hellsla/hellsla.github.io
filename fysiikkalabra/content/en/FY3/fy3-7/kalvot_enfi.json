@@ -2,10 +2,14 @@
  "slides": {
   "kaava": {
    "class": "tight",
-   "cols": "c55"
+   "split": "Vaporising:"
   },
   "saanto": {
    "cols": ""
+  },
+  "kooste": {
+   "class": "tight",
+   "cols": "c64"
   }
  }
 }

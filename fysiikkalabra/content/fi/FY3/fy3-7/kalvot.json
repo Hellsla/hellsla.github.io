@@ -128,7 +128,7 @@
    "type": "muistiinpano",
    "id": "kaava",
    "title": "Sulamis- ja höyrystymislämpö",
-   "cols": "c46",
+   "cols": "c55",
    "left": [
     {
      "p": "Sulattaminen:",
@@ -140,7 +140,8 @@
      "f": false
     },
     {
-     "p": "Höyrystäminen:"
+     "p": "Höyrystäminen:",
+     "f": "r"
     },
     {
      "math": "Q = rm",
@@ -174,7 +175,8 @@
      "f": false
     }
    ],
-   "notes": "Vesi: $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$. Sama $Q$ vapautuu, kun aine jähmettyy (laava) tai tiivistyy. Kiehuminen kestää tällä teholla noin seitsemän kertaa niin kauan kuin sulaminen."
+   "notes": "Vesi: $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$. Sama $Q$ vapautuu, kun aine jähmettyy (laava) tai tiivistyy. Kiehuminen kestää tällä teholla noin seitsemän kertaa niin kauan kuin sulaminen.",
+   "layout": "side"
   },
   {
    "type": "pohdi",
@@ -183,41 +185,30 @@
    "box": "Pohdi",
    "left": [
     {
-     "fig": "kalvo/curve-num",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "**1, 3 ja 5:** aine lämpenee.",
+     "p": "**1, 3 ja 5:** aine lämpenee, $Q = cm\\Delta T$.",
      "f": "a"
     },
     {
-     "math": "Q = cm\\Delta T",
-     "f": "a"
-    },
-    {
-     "p": "**2:** jää sulaa.",
+     "p": "**2:** jää sulaa, $Q = sm$.",
      "f": "b"
     },
     {
-     "math": "Q = sm",
-     "f": "b"
-    },
-    {
-     "p": "**4:** vesi kiehuu.",
-     "f": "c"
-    },
-    {
-     "math": "Q = rm",
+     "p": "**4:** vesi kiehuu, $Q = rm$.",
      "f": "c"
     },
     {
      "p": "Vaakasuorilla osilla ei ole lämpötilan muutosta $\\Delta T$."
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/curve-num",
+     "f": false
+    }
+   ],
    "notes": "Kertaa: $c$ on ominaislämpökapasiteetti. Kysy: miksi jään ja höyryn osat ovat jyrkempiä kuin veden? (Niiden $c$ on noin puolet pienempi.) Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa.",
-   "cols": "c64"
+   "cols": "c55",
+   "layout": "side"
   },
   {
    "type": "kokeile",
@@ -318,14 +309,10 @@
   {
    "type": "tilanne",
    "id": "faasi",
-   "title": "Kiehumispiste riippuu paineesta",
+   "title": "Miksi ruoka kypsyy painekattilassa nopeammin?",
    "box": "Sovellus",
    "cols": "c46",
    "left": [
-    {
-     "p": "Miksi ruoka kypsyy painekattilassa nopeammin?",
-     "f": false
-    },
     {
      "p": "**Faasikaavio:** olomuoto eri lämpötiloissa ja paineissa.",
      "f": false
@@ -337,6 +324,10 @@
     {
      "p": "Vuorella vesi kiehuu alle $100\\,{}^\\circ\\text{C}$:ssa.",
      "f": "g2"
+    },
+    {
+     "p": "**Kiehumispiste riippuu paineesta.**",
+     "f": "g3"
     }
    ],
    "right": [
@@ -388,7 +379,8 @@
      "f": false
     },
     {
-     "p": "Neste **kiehuu**, kun kylläisen höyryn paine on yhtä suuri kuin ulkopaine."
+     "p": "Neste **kiehuu**, kun kylläisen höyryn paine on yhtä suuri kuin ulkopaine.",
+     "f": "g1"
     },
     {
      "p": "Vesi: $101{,}3\\,\\text{kPa}$ vasta $100\\,{}^\\circ\\text{C}$:ssa."
@@ -475,18 +467,24 @@
    "id": "kooste",
    "title": "Mihin energia menee?",
    "box": "Kooste",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
      "list": [
-      "Olomuodon muutos muuttaa vuorovaikutuksia.",
-      "Puhdas aine, vakiopaine: lämpötila pysyy.",
-      "Sulaminen $Q = sm$, höyrystyminen $Q = rm$.",
-      "Kiehumispiste riippuu **paineesta**."
-     ]
+      "Muutos muuttaa vuorovaikutuksia.",
+      "Puhdas aine, vakiopaine: lämpötila pysyy."
+     ],
+     "f": "a"
     },
     {
-     "p": "Miksi kiehuva vesi pysyy normaalipaineessa $100\\,{}^\\circ\\text{C}$:ssa, vaikka liesi on täysillä?"
+     "list": [
+      "Sulaminen $Q = sm$, höyrystyminen $Q = rm$.",
+      "Kiehumispiste riippuu **paineesta**."
+     ],
+     "f": "b"
+    },
+    {
+     "p": "Miksi kiehuva vesi ei kuumene, vaikka liesi on täysillä?"
     }
    ],
    "right": [
@@ -495,7 +493,8 @@
      "f": false
     }
    ],
-   "notes": "Vastaus: siirtyvä energia höyrystää vettä eikä nosta sen lämpötilaa."
+   "notes": "Vastaus: siirtyvä energia höyrystää vettä eikä nosta sen lämpötilaa.",
+   "layout": "side"
   }
  ]
 }

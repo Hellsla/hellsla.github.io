@@ -351,9 +351,11 @@ def vapour_curve():
     f.tex(555, 608, r"T\ ({}^\circ\text{C})", "end", INK, 36, 170)
     ax.line([(0, 101.3), (110, 101.3)], MUTED, 3.5, "12 9")
     ax.line([(t, psat(t)) for t in range(0, 101, 2)], WATER, 7)
-    ax.point(100, 101.325)
     f.tex(ax.X(4), ax.Y(112), r"\text{ilmanpaine}", "start", INK, 34, 220)
+    f.add('<g class="f" data-f="g1">')       # the crossing point comes with the answer
     f.line(ax.X(100), ax.Y(101.3), ax.X(100), 530, MUTED, 2.5, "7 7")
+    ax.point(100, 101.325)
+    f.add("</g>")
     return f.svg()
 
 

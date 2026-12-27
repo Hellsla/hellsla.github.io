@@ -128,7 +128,7 @@
    "type": "muistiinpano",
    "id": "kaava",
    "title": "Latent heat of fusion and vaporisation",
-   "cols": "c46",
+   "cols": "c55",
    "left": [
     {
      "p": "Melting:",
@@ -140,7 +140,8 @@
      "f": false
     },
     {
-     "p": "Vaporising:"
+     "p": "Vaporising:",
+     "f": "r"
     },
     {
      "math": "Q = rm",
@@ -174,7 +175,8 @@
      "f": false
     }
    ],
-   "notes": "Water: $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$. The same $Q$ is released when a substance freezes (lava) or condenses. At the same power, boiling takes about seven times as long as melting."
+   "notes": "Water: $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$. The same $Q$ is released when a substance freezes (lava) or condenses. At the same power, boiling takes about seven times as long as melting.",
+   "layout": "side"
   },
   {
    "type": "pohdi",
@@ -183,41 +185,30 @@
    "box": "Think",
    "left": [
     {
-     "fig": "kalvo/curve-num",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "**1, 3 and 5:** the substance warms up.",
+     "p": "**1, 3 and 5:** the substance warms up, $Q = cm\\Delta T$.",
      "f": "a"
     },
     {
-     "math": "Q = cm\\Delta T",
-     "f": "a"
-    },
-    {
-     "p": "**2:** the ice melts.",
+     "p": "**2:** the ice melts, $Q = sm$.",
      "f": "b"
     },
     {
-     "math": "Q = sm",
-     "f": "b"
-    },
-    {
-     "p": "**4:** the water boils.",
-     "f": "c"
-    },
-    {
-     "math": "Q = rm",
+     "p": "**4:** the water boils, $Q = rm$.",
      "f": "c"
     },
     {
      "p": "On the horizontal parts there is no temperature change $\\Delta T$."
     }
    ],
+   "right": [
+    {
+     "fig": "kalvo/curve-num",
+     "f": false
+    }
+   ],
    "notes": "Recap: $c$ is the specific heat capacity. Ask: why are the parts for ice and steam steeper than the part for water? (Their $c$ is about half as large.) Schematic: the lengths of the horizontal parts are not to scale.",
-   "cols": "c64"
+   "cols": "c55",
+   "layout": "side"
   },
   {
    "type": "kokeile",
@@ -318,14 +309,10 @@
   {
    "type": "tilanne",
    "id": "faasi",
-   "title": "The boiling point depends on pressure",
+   "title": "Why does food cook faster in a pressure cooker?",
    "box": "Application",
    "cols": "c46",
    "left": [
-    {
-     "p": "Why does food cook faster in a pressure cooker?",
-     "f": false
-    },
     {
      "p": "**Phase diagram:** the state at each temperature and pressure.",
      "f": false
@@ -337,6 +324,10 @@
     {
      "p": "On a mountain water boils below $100\\,{}^\\circ\\text{C}$.",
      "f": "g2"
+    },
+    {
+     "p": "**The boiling point depends on pressure.**",
+     "f": "g3"
     }
    ],
    "right": [
@@ -388,7 +379,8 @@
      "f": false
     },
     {
-     "p": "A liquid **boils** when its saturated vapour pressure equals the outside pressure."
+     "p": "A liquid **boils** when its saturated vapour pressure equals the outside pressure.",
+     "f": "g1"
     },
     {
      "p": "Water: $101.3\\,\\text{kPa}$ only at $100\\,{}^\\circ\\text{C}$."
@@ -475,18 +467,24 @@
    "id": "kooste",
    "title": "Where does the energy go?",
    "box": "Summary",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
      "list": [
       "A change of state changes the interactions.",
-      "Pure substance, constant pressure: temperature stays.",
-      "Melting $Q = sm$, vaporisation $Q = rm$.",
-      "The boiling point depends on **pressure**."
-     ]
+      "Pure substance, constant pressure: temperature stays."
+     ],
+     "f": "a"
     },
     {
-     "p": "Why does boiling water stay at $100\\,{}^\\circ\\text{C}$ at normal pressure, even though the hob is on full?"
+     "list": [
+      "Melting $Q = sm$, vaporisation $Q = rm$.",
+      "The boiling point depends on **pressure**."
+     ],
+     "f": "b"
+    },
+    {
+     "p": "Why does boiling water get no hotter, even with the hob on full?"
     }
    ],
    "right": [
@@ -495,7 +493,8 @@
      "f": false
     }
    ],
-   "notes": "Answer: the energy transferred vaporises water and does not raise its temperature."
+   "notes": "Answer: the energy transferred vaporises water and does not raise its temperature.",
+   "layout": "side"
   }
  ]
 }
