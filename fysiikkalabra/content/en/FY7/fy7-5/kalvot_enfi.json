@@ -1,32 +1,7 @@
 {
  "slides": {
-  "induktio": {
-   "fi": {
-    "Käämiin indusoituu **induktiojännite**, kun kierroksen läpäisevä **magneettivuo muuttuu**.": "Käämiin indusoituu **induktiojännite**, kun kierroksen läpäisevä **magneettivuo** **muuttuu**."
-   }
-  },
-  "kaanna": {
-   "en": {
-    "The **flux through the coil changes** from $BA$ to zero, although the field does not change.": "The **flux** through the coil **changes** from $BA$ to zero, although the field does not change."
-   },
-   "fi": {
-    "Käämin läpi kulkeva **vuo muuttuu** arvosta $BA$ nollaan, vaikka kenttä ei muutu.": "Käämin läpi kulkeva **vuo** **muuttuu** arvosta $BA$ nollaan, vaikka kenttä ei muutu."
-   }
-  },
-  "dynamo": {
-   "fi": {
-    "Rengasmagneetti **pyörii** navan mukana kiinteiden käämien ympäri: käämien läpi kulkeva **vuo muuttuu**.": "Rengasmagneetti **pyörii** navan mukana kiinteiden käämien ympäri: käämien läpi kulkeva **vuo** **muuttuu**."
-   }
-  },
-  "ratk1": {
-   "cols": "c73"
-  },
   "tanko": {
-   "cols": "c73"
-  },
-  "laki": {
-   "class": "tight",
-   "cols": "c73"
+   "cols": "c64"
   }
  }
 }

@@ -157,7 +157,7 @@ Kolme pilottia: fy1-3, fy3-7 ja fy7-5. Muita esityksiä ei muuteta. Haara lähte
 
 - 118.1 Yhteiset pohjat, lukutilan laajempi teksti, tarkistusskripti, `docs/KALVOT_DESIGN_GUIDE.md` ja pilotti fy1-3. Ensin kolme mallikalvoa opettajalle. **Varattu: claude/kalvouudistus**
 - 118.2 Pilotti fy3-7, kun 118.1:n pohjat ovat valmiit. **Varattu: claude/kalvouudistus-fy3-7**
-- 118.3 Pilotti fy7-5, kun 118.1:n pohjat ovat valmiit.
+- 118.3 Pilotti fy7-5, kun 118.1:n pohjat ovat valmiit. **Varattu: claude/kalvouudistus-fy3-7**
 - 118.4 Neljä riippumatonta arviota, korjaukset, ennen–jälkeen-raportti ja arkit opettajalle.
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
