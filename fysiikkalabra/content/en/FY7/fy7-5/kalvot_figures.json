@@ -42,11 +42,6 @@
  "nopeammin": "faster",
  "Jännite riippuu vuon": "Voltage depends on how",
  "kuvaajan jyrkkyydestä.": "steep the flux graph is.",
- "Tässä kokeessa jännite": "In this experiment a voltage",
- "syntyy vain, kun magneetti": "appears only while the magnet",
- "liikkuu käämiin nähden.": "moves relative to the coil.",
- "Nopeampi liike:": "Faster motion:",
- "suurempi jännite.": "a greater voltage.",
  "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Magneettivuon tiheys kasvaa, ja käämin päihin kytketty jännitemittari mittaa jännitteen suuruuden.": "A coil of N turns in a magnetic field parallel to its axis. The flux density grows, and a voltmeter across the ends of the coil measures the size of the voltage.",
  "ka": "ka"
 }
