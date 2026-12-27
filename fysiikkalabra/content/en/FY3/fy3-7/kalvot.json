@@ -121,7 +121,8 @@
      "f": false
     }
    ],
-   "notes": "More power makes the change faster, but the substance is not hotter. Ask: why is a burn from steam so bad? (As it condenses, the steam releases extra energy into the skin.) The ladder is to scale."
+   "notes": "More power makes the change faster, but the substance is not hotter. Ask: why is a burn from steam so bad? (As it condenses, the steam releases extra energy into the skin.) The ladder is to scale.",
+   "layout": "side"
   },
   {
    "type": "muistiinpano",
@@ -158,11 +159,11 @@
       ],
       [
        "$s$",
-       "specific latent heat of fusion (J/kg)\u200b"
+       "specific latent heat of fusion (J/kg)​"
       ],
       [
        "$r$",
-       "specific latent heat of vaporisation (J/kg)\u200b"
+       "specific latent heat of vaporisation (J/kg)​"
       ]
      ]
     }
@@ -258,27 +259,23 @@
    "type": "ratkaisu",
    "pen": true,
    "id": "ratk1",
-   "title": "Solution: measuring the latent heat of vaporisation",
+   "title": "Solution a: the latent heat by measurement",
    "box": "Solution",
-   "cols": "c64",
+   "cols": "c55",
    "left": [
     {
-     "h": "a) The water does not warm up, so the energy vaporises water"
+     "h": "a) The water does not warm up, so the energy vaporises water",
+     "f": false
     },
     {
-     "math": "Pt = r\\,\\Delta m \\;\\Rightarrow\\; r = \\frac{Pt}{\\Delta m}"
+     "math": "Pt = r\\,\\Delta m \\;\\Rightarrow\\; r = \\frac{Pt}{\\Delta m}",
+     "f": false
     },
     {
      "math": "r = \\frac{1000\\,\\text{W} \\cdot 300\\,\\text{s}}{0.128\\,\\text{kg}} \\approx {n:r_ex:3}\\,\\tfrac{\\text{MJ}}{\\text{kg}}"
     },
     {
-     "h": "b) Solve for the mass"
-    },
-    {
-     "math": "\\begin{aligned}\\Delta m &= \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\\\ &\\approx {n:dm_tab:3}\\,\\text{kg}\\end{aligned}"
-    },
-    {
-     "answer": "$r \\approx {n:r_ex:3}\\,\\text{MJ/kg}$ and $\\Delta m \\approx {n:dm_tab:3}\\,\\text{kg}$"
+     "answer": "$r \\approx {n:r_ex:3}\\,\\text{MJ/kg}$"
     }
    ],
    "right": [
@@ -287,7 +284,36 @@
      "f": false
     }
    ],
-   "notes": "Reasonableness: the measured $r$ is slightly greater than the table value, because some of the energy goes into the surroundings and does not vaporise water."
+   "notes": "Reasonableness: the measured $r$ is slightly greater than the table value, because some of the energy goes into the surroundings and does not vaporise water.",
+   "layout": "side"
+  },
+  {
+   "type": "ratkaisu",
+   "pen": false,
+   "id": "ratk1-b",
+   "title": "Solution b: the mass of water vaporised",
+   "box": "Solution",
+   "cols": "c55",
+   "left": [
+    {
+     "h": "b) Solve for the mass",
+     "f": false
+    },
+    {
+     "math": "\\begin{aligned}\\Delta m &= \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\\\ &\\approx {n:dm_tab:3}\\,\\text{kg}\\end{aligned}",
+     "f": false
+    },
+    {
+     "answer": "$\\Delta m \\approx {n:dm_tab:3}\\,\\text{kg}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler-dm",
+     "f": false
+    }
+   ],
+   "layout": "side"
   },
   {
    "type": "tilanne",
@@ -317,7 +343,8 @@
      "f": false
     }
    ],
-   "notes": "Schematic: the curves are not to scale."
+   "notes": "Schematic: the curves are not to scale.",
+   "layout": "side"
   },
   {
    "type": "pohdi",
@@ -344,7 +371,8 @@
      "f": false
     }
    ],
-   "notes": "Ask first: what happened right at the start, when the vessel was closed? (Vaporisation was faster than condensation.)"
+   "notes": "Ask first: what happened right at the start, when the vessel was closed? (Vaporisation was faster than condensation.)",
+   "layout": "side"
   },
   {
    "type": "tilanne",
@@ -374,7 +402,8 @@
      "f": false
     }
    ],
-   "notes": "Why bubbles are not crushed: the pressure inside them is the saturated vapour pressure, which at the boiling point equals the outside pressure."
+   "notes": "Why bubbles are not crushed: the pressure inside them is the saturated vapour pressure, which at the boiling point equals the outside pressure.",
+   "layout": "side"
   },
   {
    "type": "ennusta",
@@ -399,14 +428,15 @@
      "f": "g2"
     }
    ],
-   "notes": "Predict first, give reasons in pairs. Demo: weigh a dry, closed bottle of iced water and then the misted one: the mass grows, so the water came from outside. A closed bottle from the fridge mists up too."
+   "notes": "Predict first, give reasons in pairs. Demo: weigh a dry, closed bottle of iced water and then the misted one: the mass grows, so the water came from outside. A closed bottle from the fridge mists up too.",
+   "layout": "hero"
   },
   {
    "type": "tilanne",
    "id": "kastepiste",
    "title": "When does the vapour condense?",
    "box": "Read the graph",
-   "layout": "graph",
+   "layout": "side",
    "left": [
     {
      "p": "Room $20\\,{}^\\circ\\text{C}$, partial pressure $1.227\\,\\text{kPa}$.",
@@ -436,7 +466,7 @@
      "f": false
     }
    ],
-   "notes": "The curve is the saturated vapour pressure of water (Buck equation, as in the chapter's figure; MAFY: $10\\,{}^\\circ\\text{C}$ $1.227\\,\\text{kPa}$ and $20\\,{}^\\circ\\text{C}$ $2.339\\,\\text{kPa}$). While the air cools, the partial pressure stays the same until condensation starts. Ask: what happens to the relative humidity when the air is heated? (It falls.) Vapour condenses on anything colder than the dew point."
+   "notes": "The curve is the saturated vapour pressure of water (Buck equation, as in the chapter's figure; MAFY: $10\\,{}^\\circ\\text{C}$ $1.227\\,\\text{kPa}$ and $20\\,{}^\\circ\\text{C}$ $2.339\\,\\text{kPa}$). While the air cools, the partial pressure stays the same until condensation starts. Ask: what happens to the relative humidity when the air is heated? (It falls.) Vapour condenses on anything colder than the dew point. At the dew point the relative humidity is $100\\,\\%$."
   },
   {
    "type": "tilanne",

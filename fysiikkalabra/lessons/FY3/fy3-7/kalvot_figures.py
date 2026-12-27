@@ -92,23 +92,23 @@ def _particles(f, state):
            (932, 232), (1030, 252), (1110, 226), (866, 300), (968, 306), (1052, 314), (1116, 290), (940, 130)]
     if state in ("ice0", "ice"):
         for k, (x, y) in enumerate(ice):
-            dot(x, y, k, 9 if state == "ice0" else 13)
+            dot(x, y, k, 8 if state == "ice0" else 17)
     elif state == "melt":
         for k, (x, y) in enumerate(ice[8:] + [(826, 318), (826, 272), (846, 232), (896, 228), (1062, 318), (1110, 312), (1066, 272), (1120, 264)]):
             if k < 8:
-                dot(x, y, k, 13)
+                dot(x, y, k, 17)
             else:
-                dot(x, y, k + 1, 13)
+                dot(x, y, k + 1, 17)
     elif state == "water":
-        for k, (x, y) in enumerate(liquid): dot(x, y, k * 5 + 1, 24)
+        for k, (x, y) in enumerate(liquid): dot(x, y, k * 5 + 1, 27)
     elif state == "boil":
-        for k, (x, y) in enumerate(liquid[:8] + [gas[i] for i in (0, 1, 2, 3, 5, 6, 8, 15)]): dot(x, y, k * 5 + 1, 24)
+        for k, (x, y) in enumerate(liquid[:8] + [gas[i] for i in (0, 1, 2, 3, 5, 6, 8, 15)]): dot(x, y, k * 5 + 1, 38)
     else:
-        for k, (x, y) in enumerate(gas): dot(x, y, k * 5 + 1, 30)
+        for k, (x, y) in enumerate(gas): dot(x, y, k * 5 + 1, 50)
 
 
 def heat_build(narrow=False):
-    f = Fig("k37-buildn" if narrow else "k37-build", 1100 if narrow else 540, "Lämpenemiskäyrä, kaavakuva: jää lämmitetään −20 asteesta höyryksi 130 asteeseen vakioteholla. Käyrä rakentuu viidessä vaiheessa, ja jokaisen vaiheen vieressä on hiukkaskuva: hiukkasten liike-energia kasvaa, kun lämpötila nousee, ja vaakasuorilla osilla energia menee hiukkasten välisiin vuorovaikutuksiin.", width=740 if narrow else 1180, size=32)
+    f = Fig("k37-buildn" if narrow else "k37-build", 1100 if narrow else 540, "Lämpenemiskäyrä, kaavakuva: jää lämmitetään −20 asteesta höyryksi 130 asteeseen vakioteholla. Käyrä rakentuu viidessä vaiheessa, ja jokaisen vaiheen vieressä on hiukkaskuva: hiukkasten liike-energia kasvaa, kun lämpötila nousee, ja vaakasuorilla osilla energia menee hiukkasten välisiin vuorovaikutuksiin.", width=740 if narrow else 1230, size=32)
     ax0, ay0 = 80, 470
     f.arrow(ax0, ay0, ax0, 40, INK, 3.5, 18)
     f.arrow(ax0, ay0, 700, ay0, INK, 3.5, 18)
@@ -120,47 +120,45 @@ def heat_build(narrow=False):
     f.tex(90, 548 if narrow else 505, r"\text{ei mittakaavassa}", "start", MUTED, 28, 270)
     pts = [(x, _T(t)) for x, t in BUILD]
     f.circle(*pts[0], 9, INK)
-    for k in range(5):
-        (x1, y1), (x2, y2) = pts[k], pts[k + 1]
-        f.add(f'<g class="f" data-f="g{k + 1}">')
+    for seg, step in enumerate((1, 3, 4, 5, 6)):     # step 2 is the class's question: nothing new is drawn
+        (x1, y1), (x2, y2) = pts[seg], pts[seg + 1]
+        if step == 3: f.add('<g class="f" data-f="g2"></g>')     # the question\'s place in the order of steps
+        f.add(f'<g class="f" data-f="g{step}">')
         f.line(x1, y1, x2, y2, HOT, 7, cap="round")
         f.circle(x2, y2, 9, HOT, WHITE, 2)
         f.add("</g>")
-        f.add(f'<g class="f" data-f="g{k + 1}">' + (f'<g data-until="g{k + 2}">' if k < 4 else "<g>"))
+        f.add(f'<g class="f" data-f="g{step}">' + (f'<g data-until="g{step + 1}">' if step < 6 else "<g>"))
         f.line(x1, y1, x2, y2, HOT, 15, cap="round")
         f.add("</g></g>")
-    names = [(r"\text{kiinteä (jää)}", None, None),
-             (r"\text{jää lämpenee}", r"\text{energia: liike-energiaan}", r"T\ \text{nousee}"),
-             (r"\text{jää sulaa}", r"\text{energia: vuorovaikutuksiin}", r"T = 0\,{}^\circ\text{C, ei muutu}"),
-             (r"\text{vesi lämpenee}", r"\text{energia: liike-energiaan}", r"T\ \text{nousee}"),
-             (r"\text{vesi kiehuu}", r"\text{energia: vuorovaikutuksiin}", r"T = 100\,{}^\circ\text{C, ei muutu}"),
-             (r"\text{höyry lämpenee}", r"\text{energia: liike-energiaan}", r"T\ \text{nousee}")]
-    states = ["ice0", "ice", "melt", "water", "boil", "gas"]
-    for k, (title, line1, line2) in enumerate(names):
+    warm = (r"\text{liike-energia kasvaa}", r"T\ \text{nousee}")
+    flat = (r"\text{energia vuorovaikutuksiin,}", r"\text{liike-energia ei kasva}")
+    names = [(r"\text{kiinteä (jää)}", (r"\text{lämmitys vakioteholla}",), "ice0"),
+             (r"\text{jää lämpenee}", warm, "ice"),
+             (r"\text{jää alkaa sulaa}", (r"\text{Mitä lämpötilalle}", r"\text{tapahtuu?}"), "ice"),
+             (r"\text{jää sulaa}", flat + (r"T = 0\,{}^\circ\text{C, ei muutu}",), "melt"),
+             (r"\text{vesi lämpenee}", warm, "water"),
+             (r"\text{vesi kiehuu}", flat + (r"T = 100\,{}^\circ\text{C, ei muutu}",), "boil"),
+             (r"\text{höyry lämpenee}", warm, "gas")]
+    for k, (title, lines, state) in enumerate(names):
         if k == 0: f.add('<g><g data-until="g1">')
-        else: f.add(f'<g class="f" data-f="g{k}">' + (f'<g data-until="g{k + 1}">' if k < 5 else "<g>"))
+        else: f.add(f'<g class="f" data-f="g{k}">' + (f'<g data-until="g{k + 1}">' if k < 6 else "<g>"))
         if narrow: f.add('<g transform="translate(-600,560)">')
-        _particles(f, states[k])
-        f.tex(970, 40, title, "middle", INK, 34, 360)
-        if line1:
-            flat = k in (2, 4)
-            f.tex(970, 390, line1, "middle", HOT if flat else INK, 32, 440)
-            f.tex(970, 438, line2, "middle", INK, 32, 440)
-            if flat: f.tex(970, 486, r"\text{liike-energia ei kasva}", "middle", INK, 32, 440)
-        else:
-            f.tex(970, 390, r"\text{lämmitys vakioteholla}", "middle", INK, 32, 440)
+        _particles(f, state)
+        f.tex(970, 40, title, "middle", INK, 36, 420)
+        for n, line in enumerate(lines):
+            f.tex(970, 390 + 50 * n, line, "middle", HOT if k in (3, 5) and n == 0 else INK, 34, 480)
         if narrow: f.add("</g>")
         f.add("</g></g>")
     if narrow: return re.sub(r'viewBox="[^"]*"', 'viewBox="-45 0 785 1100"', f.svg(), count=1)
-    return f.svg()
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="0 0 1225 540"', f.svg(), count=1)
 
 
 def ladder(narrow=False):
     """The energy of one kilogram of water between ice at 0 °C and vapour at 100 °C, on a true scale: s = 334 kJ/kg,
     c ΔT = 4,19 · 100 = 419 kJ, r = 2260 kJ/kg."""
-    f = Fig("k37-laddern" if narrow else "k37-ladder", 620 if narrow else 560, "Energiatikkaat yhdelle kilogrammalle vettä, mittakaavassa: jää 0 asteessa, vesi 0 asteessa 334 kJ ylempänä, vesi 100 asteessa 419 kJ ylempänä ja vesihöyry 100 asteessa vielä 2260 kJ ylempänä. Ylöspäin energia sitoutuu aineeseen, alaspäin se vapautuu.", width=690, size=34)
-    k = 430 / 3013
-    y0 = 500
+    f = Fig("k37-laddern" if narrow else "k37-ladder", 1180 if narrow else 560, "Energiatikkaat yhdelle kilogrammalle vettä, mittakaavassa: jää 0 asteessa, vesi 0 asteessa 334 kJ ylempänä, vesi 100 asteessa 419 kJ ylempänä ja vesihöyry 100 asteessa vielä 2260 kJ ylempänä. Ylöspäin energia sitoutuu aineeseen, alaspäin se vapautuu.", width=690, size=34)
+    k = (1000 if narrow else 455) / 3013
+    y0 = 1100 if narrow else 500
     ys = [y0, y0 - 334 * k, y0 - 753 * k, y0 - 3013 * k]
     for y, name in zip(ys, (r"\text{jää }0\,{}^\circ\text{C}", r"\text{vesi }0\,{}^\circ\text{C}", r"\text{vesi }100\,{}^\circ\text{C}", r"\text{höyry }100\,{}^\circ\text{C}")):
         f.line(75, y, 495, y, INK, 5)
@@ -170,18 +168,22 @@ def ladder(narrow=False):
     f.tex(280, ys[3] - 26, r"\text{höyry }100\,{}^\circ\text{C}", "middle", INK, 34, 320)
     f.block_arrow(105, ys[0], 105, ys[1] + 2, HEAT, 22, 44, 24)
     f.block_arrow(105, ys[2], 105, ys[3] + 2, HEAT, 22, 44, 30)
-    f.tex(70, (ys[0] + ys[1]) / 2, r"334", "end", HOT, 34, 100)
-    f.tex(70, (ys[2] + ys[3]) / 2, r"2260", "end", HOT, 34, 110)
-    if not narrow: f.tex(70, (ys[2] + ys[3]) / 2 + 48, r"\text{sitoo}", "end", HOT, 34, 170)
+    f.block_arrow(105, ys[1], 105, ys[2] + 2, INK, 12, 28, 22)
+    unit = r"\,\text{kJ/kg}"
+    amount = (lambda v: r"\begin{gathered}%d\\[-2pt]\text{kJ/kg}\end{gathered}" % v) if narrow else (lambda v: str(v) + unit)
+    mid = lambda i: (ys[i] + ys[i + 1]) / 2
+    for i, v in ((0, 334), (1, 419), (2, 2260)):
+        f.tex(70, mid(i), amount(v), "end", INK if i == 1 else HOT, 32, 130 if narrow else 230)
+    if not narrow: f.tex(70, mid(2) + 66, r"\text{sitoo}", "end", HOT, 34, 170)
     f.add('<g class="f" data-f="g1">')
     f.block_arrow(465, ys[1], 465, ys[0] - 2, COLD, 22, 44, 24)
+    f.block_arrow(465, ys[2], 465, ys[1] - 2, INK, 12, 28, 22)
     f.block_arrow(465, ys[3], 465, ys[2] - 2, COLD, 22, 44, 30)
-    f.tex(500, (ys[0] + ys[1]) / 2, r"334", "start", COLD, 34, 100)
-    f.tex(500, (ys[2] + ys[3]) / 2, r"2260", "start", COLD, 34, 110)
-    if not narrow: f.tex(500, (ys[2] + ys[3]) / 2 + 48, r"\text{vapauttaa}", "start", COLD, 34, 190)
+    for i, v in ((0, 334), (1, 419), (2, 2260)):
+        f.tex(500, mid(i), amount(v), "start", INK if i == 1 else COLD, 32, 130 if narrow else 230)
+    if not narrow: f.tex(500, mid(2) + 66, r"\text{vapauttaa}", "start", COLD, 34, 190)
     f.add("</g>")
-    f.tex(620, ys[0] + (95 if narrow else 30), r"\text{kJ / 1 kg}", "end", MUTED, 30, 170)
-    return re.sub(r'viewBox="[^"]*"', 'viewBox="-90 0 820 %d"' % f.h, f.svg(), count=1)
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="-175 0 920 %d"' % f.h, f.svg(), count=1)
 
 
 def _state_box(f, x, y, state, name):
@@ -369,8 +371,8 @@ def glass(narrow=False):
 
     def option(y, letter, text, right=False):
         f.rect(left, y, 350 if not narrow else 560, 100, "none", RULE, 3, 14)
-        f.tex(left + 30, y + 50, r"\textbf{%s}" % letter, "start", INK, 36, 50)
-        f.tex(left + 90, y + 50, text, "start", INK, 34, 260 if not narrow else 420)
+        f.tex(left + 30, y + 50, r"\textbf{%s}" % letter, "start", INK, 42, 50)
+        f.tex(left + 88, y + 50, text, "start", INK, 40, 268 if not narrow else 440)
         if right:
             f.add('<g class="f" data-f="g1">')
             f.rect(left, y, 350 if not narrow else 560, 100, "none", "#7a5200", 9, 14)
@@ -389,7 +391,7 @@ def glass(narrow=False):
         f.line(420, 243, 508, 420, INK, 3)
     f.add("</g>")
     f.add('<g transform="translate(%s)">' % ("100,0" if not narrow else "-565,850"))
-    f.circle(850, 270, 222, WHITE, INK, 4)
+    f.circle(866, 270, 250, WHITE, INK, 4)
     f.rect(650, 110, 60, 320, GLASS)
     f.rect(642, 150, 72, 240, WATER_LIGHT)
     f.line(714, 62, 714, 478, INK, 7)
@@ -403,14 +405,14 @@ def glass(narrow=False):
         f.arrow(x + dx * 0.45, y + dy * 0.45, x + dx * 1.25, y + dy * 1.25, INK, 3, 12)
     f.tex(940, 70, r"\text{vesihöyry}", "middle", INK, 34, 210, bg=True)
     f.tex(940, 112, r"\text{(näkymätön)}", "middle", MUTED, 30, 220)
-    f.tex(850, 392, r"\text{vettä (neste)}", "middle", INK, 34, 260, bg=True)
+    f.tex(885, 402, r"\text{vettä (neste)}", "middle", INK, 34, 260, bg=True)
     f.add("</g></g>")
     f.add('<g class="f" data-f="g2">')
     f.add('<g transform="translate(%s)">' % ("100,0" if not narrow else "-565,850"))
     f.block_arrow(752, 362, 660, 362, HEAT, 18, 40, 30)
-    f.tex(706, 438, r"\text{energiaa}", "middle", HOT, 34, 200, bg=True)
+    f.tex(778, 450, r"\text{energiaa}", "middle", HOT, 34, 200, bg=True)
     f.add("</g></g>")
-    return f.svg() if narrow else re.sub(r'viewBox="[^"]*"', 'viewBox="-70 0 1250 540"', f.svg(), count=1)
+    return f.svg() if narrow else re.sub(r'viewBox="[^"]*"', 'viewBox="-70 0 1290 540"', f.svg(), count=1)
 
 
 def dew(narrow=False):
@@ -424,34 +426,34 @@ def dew(narrow=False):
         lo, hi = (mid, hi) if psat_b(mid) < room_p else (lo, mid)
     dp = (lo + hi) / 2
     assert abs(dp - 10) < 0.05
-    H = 320 if narrow else 0
-    f = Fig("k37-dewn" if narrow else "k37-dew", 560 + H, "Kuvaaja: kylläisen vesihöyryn paine lämpötilan funktiona 0–25 °C. Huoneilman piste 20 °C, 1,227 kPa on käyrän alapuolella. Kylläisen höyryn paine 20 °C:ssa on 2,339 kPa. Kun ilma jäähtyy, piste siirtyy vaakasuoraan käyrälle, ja kastepiste 10 °C luetaan lämpötila-akselilta.", width=860, size=30)
-    ax = Axes(f, (130, 450 + H), (760, 50), x=(0, 25), y=(0, 3.3), xticks=[5, 10, 15, 20, 25], yticks=[3], xlabel=r"", ylabel=r"")
+    H = 320 if narrow else 270
+    f = Fig("k37-dewn" if narrow else "k37-dew", 560 + H, "Kuvaaja: kylläisen vesihöyryn paine lämpötilan funktiona 0–25 °C. Huoneilman piste 20 °C, 1,227 kPa on käyrän alapuolella. Kylläisen höyryn paine 20 °C:ssa on 2,339 kPa. Kun ilma jäähtyy, piste siirtyy vaakasuoraan käyrälle, ja kastepiste 10 °C luetaan lämpötila-akselilta.", width=800, size=30)
+    ax = Axes(f, (130, 450 + H), (690, 50), x=(0, 25), y=(0, 3.3), xticks=[5, 10, 15, 20, 25], yticks=[], xlabel=r"", ylabel=r"")
     f.tex(150, 28, r"p\ (\text{kPa})", "start", INK, 30, 150)
-    f.tex(760, 520 + H, r"T\ ({}^\circ\text{C})", "end", INK, 30, 150)
+    f.tex(690, 520 + H, r"T\ ({}^\circ\text{C})", "end", INK, 30, 150)
     ax.curve(psat_b, 0, 25, WATER, 7)
-    f.tex(ax.X(17.2), ax.Y(2.75), r"\text{kylläinen höyry}", "end", WATER, 30, 300)
+    f.tex(ax.X(0.8), ax.Y(2.9), r"\text{kylläisen höyryn paine}", "start", WATER, 36, 440)
     f.line(ax.x0, ax.Y(room_p), ax.X(room_t), ax.Y(room_p), MUTED, 2, "7 7")
-    f.tex(ax.x0 - 10, ax.Y(room_p), fi(room_p, 3), "end", INK, 30, 130)
+    f.tex(ax.x0 - 10, ax.Y(room_p), fi(room_p, 3), "end", INK, 34, 130)
     ax.point(room_t, room_p, INK, 10)
-    f.tex(ax.X(room_t) + 10, ax.Y(room_p) - 30, r"\text{huoneilma}", "start", INK, 30, 170)
+    f.tex(ax.X(room_t) + (60 if narrow else 10), ax.Y(room_p) - 32 if not narrow else ax.Y(room_p) + 84, r"\text{huoneilma}", "end" if narrow else "start", INK, 36, 200)
     f.add('<g class="f" data-f="g1">')
     f.line(ax.X(room_t), ax.Y(room_p), ax.X(room_t), ax.Y(psat_b(room_t)), MUTED, 3, "7 7")
     f.line(ax.x0, ax.Y(2.339), ax.X(room_t), ax.Y(2.339), MUTED, 2, "7 7")
     ax.point(room_t, psat_b(room_t), WATER, 10)
-    f.tex(ax.x0 - 10, ax.Y(2.339), fi(2.339, 3), "end", INK, 30, 130)
+    f.tex(ax.x0 - 10, ax.Y(2.339), fi(2.339, 3), "end", INK, 34, 130)
     f.add("</g>")
     f.add('<g class="f" data-f="g2">')
-    f.arrow(ax.X(room_t) - 14, ax.Y(room_p), ax.X(dp) + 14, ax.Y(room_p), HOT, 6, 20)
-    f.tex(ax.X(15.6), ax.Y(room_p) + 34, r"\text{ilma jäähtyy}", "middle", HOT, 30, 240)
+    f.arrow(ax.X(room_t) - 14, ax.Y(room_p), ax.X(dp) + 14, ax.Y(room_p), INK, 6, 22)
+    f.tex(ax.X(15.6), ax.Y(room_p) + 40, r"\text{ilma jäähtyy}", "middle", INK, 36, 280)
     f.add("</g>")
     f.add('<g class="f" data-f="g3">')
     f.line(ax.X(dp), ax.Y(room_p), ax.X(dp), ax.y0, INK, 4, "9 7")
-    ax.point(dp, room_p, HOT, 11)
-    f.tex(ax.X(dp) - 14, ax.Y(room_p) - (110 if narrow else 30), r"\text{kastepiste}", "end", INK, 34, 200, bg=True)
+    ax.point(dp, room_p, WATER, 12)
+    f.tex(ax.X(dp) - 14, ax.Y(room_p) - (110 if narrow else 40), r"\text{kastepiste}", "end", INK, 38, 230, bg=True)
     f.circle(ax.X(dp), ax.y0, 7, INK)
     f.add("</g>")
-    return re.sub(r'viewBox="[^"]*"', 'viewBox="-25 0 935 %d"' % f.h, f.svg(), count=1)
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="-35 0 815 %d"' % f.h, f.svg(), count=1)
 
 
 def _boiler(fid, label, after):

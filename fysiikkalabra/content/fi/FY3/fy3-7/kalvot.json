@@ -121,7 +121,8 @@
      "f": false
     }
    ],
-   "notes": "Suurempi teho nopeuttaa muutosta, mutta aine ei ole kuumempaa. Kysy: miksi höyryn aiheuttama palovamma on paha? (Tiivistyessään höyry vapauttaa lisäenergiaa iholle.) Tikkaat ovat mittakaavassa."
+   "notes": "Suurempi teho nopeuttaa muutosta, mutta aine ei ole kuumempaa. Kysy: miksi höyryn aiheuttama palovamma on paha? (Tiivistyessään höyry vapauttaa lisäenergiaa iholle.) Tikkaat ovat mittakaavassa.",
+   "layout": "side"
   },
   {
    "type": "muistiinpano",
@@ -162,7 +163,7 @@
       ],
       [
        "$r$",
-       "ominais\u00adhöyrystymis\u00adlämpö (J/kg)"
+       "ominais­höyrystymis­lämpö (J/kg)"
       ]
      ]
     }
@@ -258,27 +259,23 @@
    "type": "ratkaisu",
    "pen": true,
    "id": "ratk1",
-   "title": "Ratkaisu: höyrystymislämpö mittaamalla",
+   "title": "Ratkaisu a: höyrystymislämpö mittaamalla",
    "box": "Ratkaisu",
-   "cols": "c64",
+   "cols": "c55",
    "left": [
     {
-     "h": "a) Vesi ei lämpene, joten energia höyrystää vettä"
+     "h": "a) Vesi ei lämpene, joten energia höyrystää vettä",
+     "f": false
     },
     {
-     "math": "Pt = r\\,\\Delta m \\;\\Rightarrow\\; r = \\frac{Pt}{\\Delta m}"
+     "math": "Pt = r\\,\\Delta m \\;\\Rightarrow\\; r = \\frac{Pt}{\\Delta m}",
+     "f": false
     },
     {
      "math": "r = \\frac{1000\\,\\text{W} \\cdot 300\\,\\text{s}}{0{,}128\\,\\text{kg}} \\approx {n:r_ex:3}\\,\\tfrac{\\text{MJ}}{\\text{kg}}"
     },
     {
-     "h": "b) Ratkaistaan massa"
-    },
-    {
-     "math": "\\begin{aligned}\\Delta m &= \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\\\ &\\approx {n:dm_tab:3}\\,\\text{kg}\\end{aligned}"
-    },
-    {
-     "answer": "$r \\approx {n:r_ex:3}\\,\\text{MJ/kg}$ ja $\\Delta m \\approx {n:dm_tab:3}\\,\\text{kg}$"
+     "answer": "$r \\approx {n:r_ex:3}\\,\\text{MJ/kg}$"
     }
    ],
    "right": [
@@ -287,7 +284,36 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: mitattu $r$ on hieman taulukkoarvoa suurempi, koska osa energiasta siirtyy ympäristöön eikä höyrystä vettä."
+   "notes": "Järkevyys: mitattu $r$ on hieman taulukkoarvoa suurempi, koska osa energiasta siirtyy ympäristöön eikä höyrystä vettä.",
+   "layout": "side"
+  },
+  {
+   "type": "ratkaisu",
+   "pen": false,
+   "id": "ratk1-b",
+   "title": "Ratkaisu b: höyrystyneen veden massa",
+   "box": "Ratkaisu",
+   "cols": "c55",
+   "left": [
+    {
+     "h": "b) Ratkaistaan massa",
+     "f": false
+    },
+    {
+     "math": "\\begin{aligned}\\Delta m &= \\frac{Pt}{r} = \\frac{300\\,\\text{kJ}}{2260\\,\\text{kJ/kg}} \\\\ &\\approx {n:dm_tab:3}\\,\\text{kg}\\end{aligned}",
+     "f": false
+    },
+    {
+     "answer": "$\\Delta m \\approx {n:dm_tab:3}\\,\\text{kg}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler-dm",
+     "f": false
+    }
+   ],
+   "layout": "side"
   },
   {
    "type": "tilanne",
@@ -317,7 +343,8 @@
      "f": false
     }
    ],
-   "notes": "Kaavakuva: käyrät eivät ole mittakaavassa."
+   "notes": "Kaavakuva: käyrät eivät ole mittakaavassa.",
+   "layout": "side"
   },
   {
    "type": "pohdi",
@@ -344,7 +371,8 @@
      "f": false
     }
    ],
-   "notes": "Kysy ensin: mitä tapahtui aivan alussa, kun astia suljettiin? (Höyrystyminen oli nopeampaa kuin tiivistyminen.)"
+   "notes": "Kysy ensin: mitä tapahtui aivan alussa, kun astia suljettiin? (Höyrystyminen oli nopeampaa kuin tiivistyminen.)",
+   "layout": "side"
   },
   {
    "type": "tilanne",
@@ -374,7 +402,8 @@
      "f": false
     }
    ],
-   "notes": "Miksi höyrykuplat eivät painu kasaan: kuplan sisällä paine on kylläisen höyryn paine, joka kiehumispisteessä on ulkopaineen suuruinen."
+   "notes": "Miksi höyrykuplat eivät painu kasaan: kuplan sisällä paine on kylläisen höyryn paine, joka kiehumispisteessä on ulkopaineen suuruinen.",
+   "layout": "side"
   },
   {
    "type": "ennusta",
@@ -399,14 +428,15 @@
      "f": "g2"
     }
    ],
-   "notes": "Ennuste ensin, perustele pareittain. Demo: punnitse kuiva, suljettu pullo jäävettä ja huurtunut pullo: massa kasvaa, joten vesi tuli ulkoa. Jääkaapista otettu suljettu pullo huurtuu samoin."
+   "notes": "Ennuste ensin, perustele pareittain. Demo: punnitse kuiva, suljettu pullo jäävettä ja huurtunut pullo: massa kasvaa, joten vesi tuli ulkoa. Jääkaapista otettu suljettu pullo huurtuu samoin.",
+   "layout": "hero"
   },
   {
    "type": "tilanne",
    "id": "kastepiste",
    "title": "Milloin höyry tiivistyy?",
    "box": "Tulkitse",
-   "layout": "graph",
+   "layout": "side",
    "left": [
     {
      "p": "Huone $20\\,{}^\\circ\\text{C}$, osapaine $1{,}227\\,\\text{kPa}$.",
@@ -436,7 +466,7 @@
      "f": false
     }
    ],
-   "notes": "Käyrä on kylläisen vesihöyryn paine (Buckin yhtälö, sama kuin luvun kuvassa; MAFY: $10\\,{}^\\circ\\text{C}$ $1{,}227\\,\\text{kPa}$ ja $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$). Jäähtyessä osapaine pysyy samana, kunnes tiivistyminen alkaa. Kysy: mitä suhteelliselle kosteudelle käy, kun ilmaa lämmitetään? (Se pienenee.) Kastepistettä kylmemmälle pinnalle tiivistyy."
+   "notes": "Käyrä on kylläisen vesihöyryn paine (Buckin yhtälö, sama kuin luvun kuvassa; MAFY: $10\\,{}^\\circ\\text{C}$ $1{,}227\\,\\text{kPa}$ ja $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$). Jäähtyessä osapaine pysyy samana, kunnes tiivistyminen alkaa. Kysy: mitä suhteelliselle kosteudelle käy, kun ilmaa lämmitetään? (Se pienenee.) Kastepistettä kylmemmälle pinnalle tiivistyy. Kastepisteessä suhteellinen kosteus on $100\\,\\%$."
   },
   {
    "type": "tilanne",
