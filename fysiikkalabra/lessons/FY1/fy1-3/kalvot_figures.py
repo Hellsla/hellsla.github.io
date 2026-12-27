@@ -294,16 +294,19 @@ def gross():
     return f.svg()
 
 
+TRUE = 150
+
+
 def _zero(name, label, values):
     """One option of the zero-error prediction: the true value (dashed) and twenty results, the same axis on all three."""
     f = Fig(f"kal-zero-{name}", 400, label, width=360, size=36)
     f.arrow(8, 310, 356, 310, INK, 5, 20)
-    f.line(120, 20, 120, 334, GOOD, 7, "16 10")
     seen = {}
     for x in values:
         k = seen.get(x, 0); seen[x] = k + 1
         f.circle(x, 292 - 30 * k, 15, COLD, WHITE, 2)
-    _t(f, 120, 372, "oikea arvo", GOOD, 36, 240)
+    f.line(TRUE, 20, TRUE, 334, GOOD, 7, "16 10")     # over the dots, so that it is seen in a tall pile
+    _t(f, TRUE, 372, "oikea arvo", GOOD, 36, 240)
     return f.svg()
 
 
@@ -311,11 +314,11 @@ _TIGHT = (-30, 0, 30, -30, 0, 30, -30, 0, 30, 0, 30, -30, 0, 0, -30, 0, 30, 0, 0
 
 
 def zero_a():
-    return _zero("a", "Tulokset ovat tiiviissä ryhmässä oikean arvon kohdalla.", [120 + d for d in _TIGHT])
+    return _zero("a", "Tulokset ovat tiiviissä ryhmässä oikean arvon kohdalla.", [TRUE + d for d in _TIGHT])
 
 
 def zero_b():
-    return _zero("b", "Tulokset ovat tiiviissä ryhmässä, mutta koko ryhmä on oikean arvon oikealla puolella.", [262 + d for d in _TIGHT])
+    return _zero("b", "Tulokset ovat tiiviissä ryhmässä, mutta koko ryhmä on oikean arvon oikealla puolella.", [280 + d for d in _TIGHT])
 
 
 def zero_c():
@@ -382,9 +385,9 @@ def targets_row():
     return f.svg()
 
 
-def six_large():
+def six_large(staged=False):
     """The six timings of the example's solution, step by step, large enough to stand beside the calculation."""
-    f = Fig("kal-six-large", 520, "Kuusi ajanottoa 3,07–3,31 s akselilla; keskiarvo 3,18 s ja vaihteluvälin puolikas 0,12 s.", width=600, size=46)
+    f = Fig("kal-six-large", 490, "Kuusi ajanottoa 3,07–3,31 s akselilla; keskiarvo 3,18 s ja vaihteluvälin puolikas 0,12 s.", width=600, size=46)
     X = lambda v: 40 + (v - 3.0) / 0.4 * 520
     f.arrow(10, 260, 590, 260, INK, 6, 24)
     for i in range(5):
@@ -392,14 +395,35 @@ def six_large():
         f.line(X(v), 248, X(v), 272, INK, 5)
         _m(f, X(v), 320, f"{v:.1f}".replace(".", "{,}"), INK, 42, 110)
     for x in (3.12, 3.25, 3.07, 3.31, 3.19, 3.15): f.circle(X(x), 232, 17, COLD, WHITE, 3)
-    f.add('<g class="f" data-f="g1">')
+    if staged: f.add('<g class="f" data-f="g1">')
     f.line(X(19.09 / 6), 110, X(19.09 / 6), 276, GOOD, 8)
     _m(f, X(19.09 / 6), 66, r"\bar{t}", GOOD, 64, 80)
-    f.add('</g><g class="f" data-f="g2">')
+    if staged: f.add('</g><g class="f" data-f="g2">')
     f.line(X(3.07), 390, X(3.31), 390, HEAT, 8); f.line(X(3.07), 368, X(3.07), 412, HEAT, 8); f.line(X(3.31), 368, X(3.31), 412, HEAT, 8)
     _m(f, X(3.19), 450, r"2\,\Delta t", HEAT, 56, 160)
+    if staged: f.add("</g>")
+    _m(f, 596, 205, r"t\ (\text{s})", INK, 44, 160, anchor="end")
+    return f.svg()
+
+
+def six_wide():
+    """The six timings of the example's solution across the sheet: the mean and the half range appear with their equations."""
+    f = Fig("kal-six-wide", 290, "Kuusi ajanottoa 3,07–3,31 s akselilla; keskiarvo 3,18 s ja vaihteluvälin puolikas 0,12 s.", width=1200, size=40)
+    X = lambda v: 60 + (v - 3.0) / 0.4 * 1020
+    f.arrow(20, 150, 1180, 150, INK, 5, 24)
+    for i in range(5):
+        v = 3.0 + 0.1 * i
+        f.line(X(v), 138, X(v), 162, INK, 4)
+        _m(f, X(v), 196, f"{v:.1f}".replace(".", "{,}"), INK, 38, 110)
+    for x in (3.12, 3.25, 3.07, 3.31, 3.19, 3.15): f.circle(X(x), 126, 16, COLD, WHITE, 3)
+    f.add('<g class="f" data-f="g1">')
+    f.line(X(19.09 / 6), 62, X(19.09 / 6), 166, GOOD, 8)
+    _m(f, X(19.09 / 6), 30, r"\bar{t}", GOOD, 52, 80)
+    f.add('</g><g class="f" data-f="g2">')
+    f.line(X(3.07), 240, X(3.31), 240, HEAT, 7); f.line(X(3.07), 222, X(3.07), 258, HEAT, 7); f.line(X(3.31), 222, X(3.31), 258, HEAT, 7)
+    _m(f, X(3.31) + 80, 240, r"2\,\Delta t", HEAT, 46, 140)
     f.add("</g>")
-    _m(f, 570, 486, r"t\ (\text{s})", INK, 44, 160, anchor="end")
+    _m(f, 1180, 100, r"t\ (\text{s})", INK, 40, 160, anchor="end")
     return f.svg()
 
 
@@ -457,4 +481,4 @@ def rounding():
 
 FIGURES.update({name: _paper(fn) for name, fn in (("truth-steps", truth_steps), ("scatter", scatter), ("shift", shift), ("targets-row", targets_row),
                                                  ("range-steps", range_steps), ("intervals", intervals), ("rounding", rounding))})
-FIGURES.update({name: _paper(fn) for name, fn in (("six-large", six_large), ("timings", timings), ("gross", gross), ("zero-a", zero_a), ("zero-b", zero_b), ("zero-c", zero_c))})
+FIGURES.update({name: _paper(fn) for name, fn in (("six-wide", six_wide), ("six-large-done", lambda: six_large(False)), ("timings", timings), ("gross", gross), ("zero-a", zero_a), ("zero-b", zero_b), ("zero-c", zero_c))})
