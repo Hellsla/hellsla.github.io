@@ -157,7 +157,7 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 Kolme pilottia: fy1-3, fy3-7 ja fy7-5. Muita esityksiä ei muuteta. Haara lähtee #2169:n päältä ja yhdistetään sen jälkeen. Uudet tekstit ja kuvat opettajalle ennen julkaisua. Kiihtyvyys pysyy oranssina (B 1101 ratkaisi saman kohdan).
 
 - 118.1 Yhteiset pohjat, lukutilan laajempi teksti, tarkistusskripti, `docs/KALVOT_DESIGN_GUIDE.md` ja pilotti fy1-3. Ensin kolme mallikalvoa opettajalle. **Varattu: claude/kalvouudistus**
-- 118.2 Pilotti fy3-7, kun 118.1:n pohjat ovat valmiit.
+- 118.2 Pilotti fy3-7, kun 118.1:n pohjat ovat valmiit. **Varattu: claude/kalvouudistus-fy3-7**
 - 118.3 Pilotti fy7-5, kun 118.1:n pohjat ovat valmiit.
 - 118.4 Neljä riippumatonta arviota, korjaukset, ennen–jälkeen-raportti ja arkit opettajalle.
 

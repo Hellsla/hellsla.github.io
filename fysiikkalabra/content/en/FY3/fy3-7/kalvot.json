@@ -90,60 +90,51 @@
    "notes": "When water boils, the chemical bonds inside the water molecules do not break."
   },
   {
-   "type": "pohdi",
+   "type": "havainnoi",
    "id": "tasanteet",
-   "title": "Why does the curve have horizontal parts?",
-   "box": "Think",
+   "title": "How does the temperature change?",
+   "box": "Observe",
+   "layout": "hero",
    "left": [
     {
-     "fig": "kalvo/curve-flat",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "Ice is heated with constant power at constant pressure.",
+     "fig": "kalvo/heat-build",
+     "narrow": "kalvo/heat-build-n",
      "f": false
     },
     {
-     "p": "On the horizontal parts the substance **changes its state**: first it melts, then it boils."
-    },
-    {
-     "p": "The energy increases the **interaction energy** between the particles."
-    },
-    {
-     "p": "The average kinetic energy of the particles does not increase."
+     "read": true,
+     "p": "On the horizontal parts the substance **changes its state**: the energy increases the **interaction energy** between the particles, and their average kinetic energy does not increase."
     }
    ],
-   "notes": "Schematic: the lengths of the horizontal parts are not to scale."
+   "notes": "Stop at every step and ask before clicking: what happens to the temperature, where does the energy go? Schematic: the horizontal parts are shortened (boiling takes about seven times as long as melting). The dots are water molecules, the arrows their speeds; the motion is only indicative."
   },
   {
    "type": "muistiinpano",
    "id": "saanto",
-   "title": "Temperature during a change of state",
-   "cols": "c64",
+   "title": "Energy is bound and released",
+   "cols": "c46",
    "left": [
     {
      "p": "When a **pure substance** changes state at **constant pressure**, the temperature stays **constant**.",
      "f": false
     },
     {
-     "p": "Energy is still transferred into the substance all the time during melting and vaporisation."
+     "p": "Melting and vaporisation **absorb** energy.",
+     "f": false
     },
     {
-     "p": "Greater power: the change is faster, but the substance is not hotter."
-    },
-    {
-     "p": "In freezing and condensation, energy is **released**."
+     "p": "Freezing and condensation **release** the same energy.",
+     "f": "g1"
     }
    ],
    "right": [
     {
-     "img": "pics/fy3/melting-ice.webp",
-     "alt": "Partly melted pieces of ice.",
+     "fig": "kalvo/ladder",
+     "narrow": "kalvo/ladder-n",
      "f": false
     }
-   ]
+   ],
+   "notes": "More power makes the change faster, but the substance is not hotter. Ask: why is a burn from steam so bad? (As it condenses, the steam releases extra energy into the skin.) The ladder is to scale."
   },
   {
    "type": "muistiinpano",
@@ -403,36 +394,66 @@
    ]
   },
   {
-   "type": "tilanne",
+   "type": "ennusta",
    "id": "kosteus",
    "title": "Why does a cold glass mist up?",
-   "box": "Consider",
-   "cols": "c64",
    "left": [
     {
-     "p": "A room is at $20\\,{}^\\circ\\text{C}$, and the partial pressure of water vapour is $1.227\\,\\text{kPa}$. The saturated vapour pressure is $2.339\\,\\text{kPa}$.",
+     "p": "Where does the water on the outside of the glass come from?",
      "f": false
     },
     {
-     "p": "**Relative humidity** is the partial pressure compared with the saturated vapour pressure:"
+     "fig": "kalvo/glass",
+     "narrow": "kalvo/glass-n",
+     "f": false
     },
     {
-     "math": "\\frac{1.227\\,\\text{kPa}}{2.339\\,\\text{kPa}} \\approx {n:rh:2}\\,\\%"
+     "p": "Invisible **water vapour** cools at the glass and **condenses** into liquid.",
+     "f": "g1"
     },
     {
-     "p": "At the surface of the glass the air cools. At $10\\,{}^\\circ\\text{C}$ the saturated vapour pressure is $1.227\\,\\text{kPa}$."
+     "p": "Condensing releases energy.",
+     "f": "g2"
+    }
+   ],
+   "notes": "Predict first, give reasons in pairs. Demo: weigh a dry, closed bottle of iced water and then the misted one: the mass grows, so the water came from outside. A closed bottle from the fridge mists up too."
+  },
+  {
+   "type": "tilanne",
+   "id": "kastepiste",
+   "title": "When does the vapour condense?",
+   "box": "Read the graph",
+   "layout": "graph",
+   "left": [
+    {
+     "p": "Room $20\\,{}^\\circ\\text{C}$, partial pressure $1.227\\,\\text{kPa}$.",
+     "f": false
     },
     {
-     "p": "So $10\\,{}^\\circ\\text{C}$ is the **dew point**: vapour condenses on a surface colder than that."
+     "p": "**Relative humidity**",
+     "f": "g1"
+    },
+    {
+     "math": "\\frac{1.227}{2.339} \\approx {n:rh:2}\\,\\%",
+     "f": "g1"
+    },
+    {
+     "p": "The air cools, same pressure.",
+     "f": "g2"
+    },
+    {
+     "p": "**Dew point** $10\\,{}^\\circ\\text{C}$.",
+     "f": "g3"
     }
    ],
    "right": [
     {
-     "fig": "kalvo/glass",
+     "fig": "kalvo/dew",
+     "narrow": "kalvo/dew-n",
      "f": false
     }
    ],
-   "notes": "Follow-up question: what happens to the relative humidity when the air is heated and the amount of water vapour does not change? (It decreases.)"
+   "notes": "The curve is the saturated vapour pressure of water (Buck equation, as in the chapter's figure; MAFY: $10\\,{}^\\circ\\text{C}$ $1.227\\,\\text{kPa}$ and $20\\,{}^\\circ\\text{C}$ $2.339\\,\\text{kPa}$). While the air cools, the partial pressure stays the same until condensation starts. Ask: what happens to the relative humidity when the air is heated? (It falls.) Vapour condenses on anything colder than the dew point."
   },
   {
    "type": "tilanne",

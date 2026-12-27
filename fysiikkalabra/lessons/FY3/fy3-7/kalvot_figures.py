@@ -5,7 +5,7 @@ import re
 import pathlib
 import importlib.util
 import figlib
-from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, WATER, WATER_LIGHT, GLASS, ICE, ICE_EDGE, IRON, METAL_EDGE, ALUMINIUM, HEAT, HEAT_LIGHT, HOT, COLD, COLD_LIGHT
+from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, WATER, WATER_LIGHT, GLASS, ICE, ICE_EDGE, IRON, METAL_EDGE, ALUMINIUM, HEAT, HEAT_LIGHT, HOT, COLD, COLD_LIGHT
 
 
 def title():
@@ -63,6 +63,125 @@ def curve_num():
         f.circle(x, y, 23, WHITE, INK, 3)
         f.tex(x, y, str(k), "middle", INK, 32, 40)
     return f.svg()
+
+
+# The schematic heating curve of the build slide: T on a true scale, the rising parts short of their real Q and the flat
+# parts shortened (boiling is in reality about seven times melting); the slide says so.
+BUILD = [(95, -20), (135, 0), (235, 0), (395, 100), (610, 100), (655, 130)]
+
+
+def _T(t): return 390 - 2.1 * t
+
+
+def _particles(f, state):
+    """Sixteen water molecules as particles in the box x 790…1150, y 70…340; the arrows are their speeds, longer at a
+    higher temperature and as long at the end of a plateau as at its start."""
+    f.rect(790, 70, 360, 270, GLASS, INK, 4, 12)
+    lattice = [(898 + 36 * i, 200 + 36 * j) for j in range(4) for i in range(5)]
+    marks = [(1, 0), (0, -1), (-1, 0), (0, 1), (.7, -.7), (-.7, .7)]
+
+    def dot(x, y, k, v):
+        f.circle(x, y, 15, WHITE, WATER, 3)
+        dx, dy = marks[k % 6]
+        f.arrow(x + dx * 15, y + dy * 15, x + dx * (15 + v), y + dy * (15 + v), INK, 3, 9)
+
+    ice = [(880 + 46 * i, 180 + 46 * j) for j in range(4) for i in range(4)]
+    liquid = [(826, 312), (866, 318), (906, 310), (948, 316), (990, 312), (1032, 318), (1074, 310), (1116, 314),
+              (846, 272), (890, 266), (934, 274), (978, 268), (1022, 274), (1066, 266), (1108, 272), (868, 228)]
+    gas = [(828, 108), (920, 96), (1018, 114), (1112, 100), (868, 170), (970, 162), (1074, 182), (826, 236),
+           (932, 232), (1030, 252), (1110, 226), (866, 300), (968, 306), (1052, 314), (1116, 290), (940, 130)]
+    if state in ("ice0", "ice"):
+        for k, (x, y) in enumerate(ice):
+            dot(x, y, k, 9 if state == "ice0" else 13)
+    elif state == "melt":
+        for k, (x, y) in enumerate(ice[8:] + [(826, 318), (826, 272), (846, 232), (896, 228), (1062, 318), (1110, 312), (1066, 272), (1120, 264)]):
+            if k < 8:
+                dot(x, y, k, 13)
+            else:
+                dot(x, y, k + 1, 13)
+    elif state == "water":
+        for k, (x, y) in enumerate(liquid): dot(x, y, k * 5 + 1, 24)
+    elif state == "boil":
+        for k, (x, y) in enumerate(liquid[:8] + [gas[i] for i in (0, 1, 2, 3, 5, 6, 8, 15)]): dot(x, y, k * 5 + 1, 24)
+    else:
+        for k, (x, y) in enumerate(gas): dot(x, y, k * 5 + 1, 30)
+
+
+def heat_build(narrow=False):
+    f = Fig("k37-buildn" if narrow else "k37-build", 1100 if narrow else 540, "Lämpenemiskäyrä, kaavakuva: jää lämmitetään −20 asteesta höyryksi 130 asteeseen vakioteholla. Käyrä rakentuu viidessä vaiheessa, ja jokaisen vaiheen vieressä on hiukkaskuva: hiukkasten liike-energia kasvaa, kun lämpötila nousee, ja vaakasuorilla osilla energia menee hiukkasten välisiin vuorovaikutuksiin.", width=740 if narrow else 1180, size=32)
+    ax0, ay0 = 80, 470
+    f.arrow(ax0, ay0, ax0, 40, INK, 3.5, 18)
+    f.arrow(ax0, ay0, 700, ay0, INK, 3.5, 18)
+    f.tex(100, 42, r"T\ ({}^\circ\text{C})", "start", INK, 32, 150)
+    f.tex(700, 505, r"\text{siirretty energia}\ Q", "end", INK, 32, 340)
+    for t in (100, 0, -20):
+        f.line(ax0, _T(t), 690, _T(t), MUTED, 2, "7 7")
+        f.tex(ax0 - 10, _T(t), fi(t), "end", INK, 30, 100)
+    f.tex(90, 548 if narrow else 505, r"\text{ei mittakaavassa}", "start", MUTED, 28, 270)
+    pts = [(x, _T(t)) for x, t in BUILD]
+    f.circle(*pts[0], 9, INK)
+    for k in range(5):
+        (x1, y1), (x2, y2) = pts[k], pts[k + 1]
+        f.add(f'<g class="f" data-f="g{k + 1}">')
+        f.line(x1, y1, x2, y2, HOT, 7, cap="round")
+        f.circle(x2, y2, 9, HOT, WHITE, 2)
+        f.add("</g>")
+        f.add(f'<g class="f" data-f="g{k + 1}">' + (f'<g data-until="g{k + 2}">' if k < 4 else "<g>"))
+        f.line(x1, y1, x2, y2, HOT, 15, cap="round")
+        f.add("</g></g>")
+    names = [(r"\text{kiinteä (jää)}", None, None),
+             (r"\text{jää lämpenee}", r"\text{energia: liike-energiaan}", r"T\ \text{nousee}"),
+             (r"\text{jää sulaa}", r"\text{energia: vuorovaikutuksiin}", r"T = 0\,{}^\circ\text{C, ei muutu}"),
+             (r"\text{vesi lämpenee}", r"\text{energia: liike-energiaan}", r"T\ \text{nousee}"),
+             (r"\text{vesi kiehuu}", r"\text{energia: vuorovaikutuksiin}", r"T = 100\,{}^\circ\text{C, ei muutu}"),
+             (r"\text{höyry lämpenee}", r"\text{energia: liike-energiaan}", r"T\ \text{nousee}")]
+    states = ["ice0", "ice", "melt", "water", "boil", "gas"]
+    for k, (title, line1, line2) in enumerate(names):
+        if k == 0: f.add('<g><g data-until="g1">')
+        else: f.add(f'<g class="f" data-f="g{k}">' + (f'<g data-until="g{k + 1}">' if k < 5 else "<g>"))
+        if narrow: f.add('<g transform="translate(-600,560)">')
+        _particles(f, states[k])
+        f.tex(970, 40, title, "middle", INK, 34, 360)
+        if line1:
+            flat = k in (2, 4)
+            f.tex(970, 390, line1, "middle", HOT if flat else INK, 32, 440)
+            f.tex(970, 438, line2, "middle", INK, 32, 440)
+            if flat: f.tex(970, 486, r"\text{liike-energia ei kasva}", "middle", INK, 32, 440)
+        else:
+            f.tex(970, 390, r"\text{lämmitys vakioteholla}", "middle", INK, 32, 440)
+        if narrow: f.add("</g>")
+        f.add("</g></g>")
+    if narrow: return re.sub(r'viewBox="[^"]*"', 'viewBox="-45 0 785 1100"', f.svg(), count=1)
+    return f.svg()
+
+
+def ladder(narrow=False):
+    """The energy of one kilogram of water between ice at 0 °C and vapour at 100 °C, on a true scale: s = 334 kJ/kg,
+    c ΔT = 4,19 · 100 = 419 kJ, r = 2260 kJ/kg."""
+    f = Fig("k37-laddern" if narrow else "k37-ladder", 620 if narrow else 560, "Energiatikkaat yhdelle kilogrammalle vettä, mittakaavassa: jää 0 asteessa, vesi 0 asteessa 334 kJ ylempänä, vesi 100 asteessa 419 kJ ylempänä ja vesihöyry 100 asteessa vielä 2260 kJ ylempänä. Ylöspäin energia sitoutuu aineeseen, alaspäin se vapautuu.", width=690, size=34)
+    k = 430 / 3013
+    y0 = 500
+    ys = [y0, y0 - 334 * k, y0 - 753 * k, y0 - 3013 * k]
+    for y, name in zip(ys, (r"\text{jää }0\,{}^\circ\text{C}", r"\text{vesi }0\,{}^\circ\text{C}", r"\text{vesi }100\,{}^\circ\text{C}", r"\text{höyry }100\,{}^\circ\text{C}")):
+        f.line(100, y, 470, y, INK, 5)
+    f.tex(280, ys[0] + 30, r"\text{jää }0\,{}^\circ\text{C}", "middle", INK, 34, 260)
+    f.tex(280, ys[1] - 0 - 24, r"\text{vesi }0\,{}^\circ\text{C}", "middle", INK, 34, 260)
+    f.tex(280, ys[2] - 24, r"\text{vesi }100\,{}^\circ\text{C}", "middle", INK, 34, 260)
+    f.tex(280, ys[3] - 26, r"\text{höyry }100\,{}^\circ\text{C}", "middle", INK, 34, 320)
+    f.block_arrow(130, ys[0], 130, ys[1] + 2, HEAT, 22, 44, 24)
+    f.block_arrow(130, ys[2], 130, ys[3] + 2, HEAT, 22, 44, 30)
+    f.tex(95, (ys[0] + ys[1]) / 2, r"334", "end", HOT, 34, 100)
+    f.tex(95, (ys[2] + ys[3]) / 2, r"2260", "end", HOT, 34, 110)
+    if not narrow: f.tex(95, (ys[2] + ys[3]) / 2 + 48, r"\text{sitoo}", "end", HOT, 34, 170)
+    f.add('<g class="f" data-f="g1">')
+    f.block_arrow(440, ys[1], 440, ys[0] - 2, COLD, 22, 44, 24)
+    f.block_arrow(440, ys[3], 440, ys[2] - 2, COLD, 22, 44, 30)
+    f.tex(475, (ys[0] + ys[1]) / 2, r"334", "start", COLD, 34, 100)
+    f.tex(475, (ys[2] + ys[3]) / 2, r"2260", "start", COLD, 34, 110)
+    if not narrow: f.tex(475, (ys[2] + ys[3]) / 2 + 48, r"\text{vapauttaa}", "start", COLD, 34, 190)
+    f.add("</g>")
+    f.tex(620, ys[0] + (95 if narrow else 30), r"\text{kJ / 1 kg}", "end", MUTED, 30, 170)
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="-90 0 820 %d"' % f.h, f.svg(), count=1)
 
 
 def phase():
@@ -138,10 +257,10 @@ def psat(t):
 
 
 def vapour_curve():
-    f = Fig("k37-vp", 490, "Kuvaaja: kylläisen vesihöyryn paine lämpötilan funktiona. Paine kasvaa jyrkästi ja on 100 asteessa 101,3 kPa eli normaalin ilmanpaineen suuruinen.", size=34)
+    f = Fig("k37-vp", 510, "Kuvaaja: kylläisen vesihöyryn paine lämpötilan funktiona. Paine kasvaa jyrkästi ja on 100 asteessa 101,3 kPa eli normaalin ilmanpaineen suuruinen.", size=34)
     ax = Axes(f, (100, 410), (540, 70), x=(0, 110), y=(0, 120), xticks=[20, 60, 100], yticks=[50, 100], xlabel=r"", ylabel=r"")
     f.tex(122, 36, r"p\ (\text{kPa})", "start", INK, 36, 180)
-    f.tex(555, 468, r"T\ ({}^\circ\text{C})", "end", INK, 36, 170)
+    f.tex(555, 488, r"T\ ({}^\circ\text{C})", "end", INK, 36, 170)
     ax.line([(0, 101.3), (110, 101.3)], MUTED, 3.5, "12 9")
     ax.line([(t, psat(t)) for t in range(0, 101, 2)], WATER, 7)
     ax.point(100, 101.325)
@@ -150,27 +269,117 @@ def vapour_curve():
     return f.svg()
 
 
-def glass():
-    f = Fig("k37-glass", 470, "Kylmä juomalasi lämpimässä huoneessa: lasin ulkopintaan on tiivistynyt vesipisaroita.", size=38)
-    f.rect(0, 400, 600, 70, "#e9d3a3")
-    f.line(0, 400, 600, 400, INK, 3)
-    f.path("M180,80 H400 L372,400 H208 Z", GLASS, INK, 5)
-    f.path("M190,170 H390 L372,394 H208 Z", WATER_LIGHT)
-    for x, y in ((214, 190), (300, 200), (330, 182)):
-        f.rect(x, y, 48, 44, ICE, ICE_EDGE, 3, 8)
-    # drops on the outer surface: along both walls and on the front below the water line
-    def drop(x, y, r):
-        f.path(f"M{x},{y - 2 * r} Q{x + r},{y - r * 0.7} {x + r},{y} A{r},{r} 0 0 1 {x - r},{y} Q{x - r},{y - r * 0.7} {x},{y - 2 * r} Z", WHITE, COLD, 3)
-    for y, r in ((150, 8), (215, 11), (285, 9), (355, 10)):
-        xl = 180 + (y - 80) * 28 / 320
-        drop(xl - 6, y, r); drop(600 - 20 - xl + 6, y + 18, r)
-    for x, y, r in ((235, 260, 9), (285, 320, 11), (345, 280, 8), (250, 355, 8), (330, 365, 10)):
-        drop(x, y, r)
-    f.tex(500, 96, r"\text{huone}", "middle", INK, 36, 160)
-    f.tex(500, 146, r"20\,{}^\circ\text{C}", "middle", INK, 36, 160)
-    f.tex(500, 340, r"\text{pisaroita}", "middle", INK, 36, 190)
-    f.line(440, 325, 396, 300, INK, 2.5)
-    return f.svg()
+def _drop(f, x, y, r):
+    f.path(f"M{x},{y - 2 * r} Q{x + r},{y - r * 0.7} {x + r},{y} A{r},{r} 0 0 1 {x - r},{y} Q{x - r},{y - r * 0.7} {x},{y - 2 * r} Z", WHITE, COLD, 3)
+
+
+def _tumbler(f):
+    """The cold glass of water and ice, drops of water on its outer surface."""
+    f.path("M120,60 H420 L392,500 H148 Z", GLASS, INK, 6)
+    f.path("M132,170 H408 L390,494 H150 Z", WATER_LIGHT)
+    f.line(132, 170, 408, 170, WATER, 5)
+    for x, y in ((168, 196), (262, 214), (312, 180)):
+        f.rect(x, y, 66, 60, ICE, ICE_EDGE, 4, 10)
+    for y in (130, 215, 300, 385, 450):
+        xl = 120 + (y - 60) * 28 / 440
+        _drop(f, xl - 9, y, 10 + (y % 3))
+        _drop(f, 540 - xl + 9, y + 24, 11 - (y % 3))
+    for x, y, r in ((195, 320, 11), (250, 400, 13), (305, 345, 10), (215, 455, 9), (330, 440, 12), (270, 285, 8), (355, 300, 9)):
+        _drop(f, x, y, r)
+
+
+def glass(narrow=False):
+    """The three guesses, the glass, and from step g1 an enlargement of its surface (vapour, the cold wall, a drop)."""
+    f = Fig("k37-glass", 540, "Kylmä vesilasi, jossa on jäitä; lasin ulkopinnalle on ilmestynyt vesipisaroita. Suurennos lasin pinnasta: huoneilman näkymätön vesihöyry tiivistyy kylmälle pinnalle nestepisaraksi ja luovuttaa energiaa lasiin.", width=600 if narrow else 1180, size=34)
+    if narrow: f.h = 1330
+
+    left = 20 if narrow else -55
+
+    def option(y, letter, text, right=False):
+        f.rect(left, y, 350 if not narrow else 560, 100, "none", RULE, 3, 14)
+        f.tex(left + 30, y + 50, r"\textbf{%s}" % letter, "start", INK, 36, 50)
+        f.tex(left + 90, y + 50, text, "start", INK, 34, 260 if not narrow else 420)
+        if right:
+            f.add('<g class="f" data-f="g1">')
+            f.rect(left, y, 350 if not narrow else 560, 100, "none", "#7a5200", 9, 14)
+            f.add("</g>")
+    option(60 if not narrow else 0, "A", r"\text{lasin läpi}")
+    option(200 if not narrow else 115, "B", r"\text{reunan yli}")
+    option(340 if not narrow else 230, "C", r"\text{huoneilmasta}", True)
+    f.add('<g transform="translate(%s)">' % ("230,0" if not narrow else "30,340"))
+    f.rect(20, 500, 520, 22, "#e9d3a3", INK, 3, 6)
+    _tumbler(f)
+    f.add("</g>")
+    f.add('<g class="f" data-f="g1"><g transform="translate(%s)">' % ("230,0" if not narrow else "30,340"))
+    f.circle(399, 215, 34, "none", INK, 4)
+    if not narrow:
+        f.line(418, 187, 508, 120, INK, 3)
+        f.line(420, 243, 508, 420, INK, 3)
+    f.add("</g>")
+    f.add('<g transform="translate(%s)">' % ("100,0" if not narrow else "-565,850"))
+    f.circle(850, 270, 222, WHITE, INK, 4)
+    f.rect(650, 110, 60, 320, GLASS)
+    f.rect(642, 150, 72, 240, WATER_LIGHT)
+    f.line(714, 62, 714, 478, INK, 7)
+    f.tex(670, 130, r"\text{lasi}", "middle", INK, 34, 70)
+    # the drop on the wall: molecules touching, without order (liquid)
+    for x, y in ((729, 232), (729, 258), (729, 285), (729, 312), (729, 338), (754, 245), (756, 272), (753, 298), (755, 325), (780, 262), (781, 290), (779, 316), (802, 288)):
+        f.circle(x, y, 13, WATER_LIGHT, WATER, 3)
+    # vapour: far apart, moving
+    for x, y, dx, dy in ((860, 158, -34, 22), (990, 200, -40, -6), (1032, 290, -36, 14), (940, 382, -36, -20), (852, 440, -26, -30), (905, 250, -44, 8), (800, 176, -28, 30), (1010, 398, -20, -34)):
+        f.circle(x, y, 13, WHITE, WATER, 3)
+        f.arrow(x + dx * 0.45, y + dy * 0.45, x + dx * 1.25, y + dy * 1.25, INK, 3, 12)
+    f.tex(940, 70, r"\text{vesihöyry}", "middle", INK, 34, 210, bg=True)
+    f.tex(940, 112, r"\text{(näkymätön)}", "middle", MUTED, 30, 220)
+    f.tex(850, 392, r"\text{vettä (neste)}", "middle", INK, 34, 260, bg=True)
+    f.add("</g></g>")
+    f.add('<g class="f" data-f="g2">')
+    f.add('<g transform="translate(%s)">' % ("100,0" if not narrow else "-565,850"))
+    f.block_arrow(752, 362, 660, 362, HEAT, 18, 40, 30)
+    f.tex(706, 438, r"\text{energiaa}", "middle", HOT, 34, 200, bg=True)
+    f.add("</g></g>")
+    return f.svg() if narrow else re.sub(r'viewBox="[^"]*"', 'viewBox="-70 0 1250 540"', f.svg(), count=1)
+
+
+def dew(narrow=False):
+    """The saturated vapour pressure of water (the page figure's own model, the Buck equation; 10 and 20 °C agree with
+    the MAFY values 1,227 and 2,339 kPa to 0,1 %). The room's air cools at a constant partial pressure to the curve."""
+    psat_b = _page().psat
+    room_t, room_p = 20, 1.227
+    lo, hi = 0.0, 20.0
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if psat_b(mid) < room_p else (lo, mid)
+    dp = (lo + hi) / 2
+    assert abs(dp - 10) < 0.05
+    H = 320 if narrow else 0
+    f = Fig("k37-dewn" if narrow else "k37-dew", 560 + H, "Kuvaaja: kylläisen vesihöyryn paine lämpötilan funktiona 0–25 °C. Huoneilman piste 20 °C, 1,227 kPa on käyrän alapuolella. Kylläisen höyryn paine 20 °C:ssa on 2,339 kPa. Kun ilma jäähtyy, piste siirtyy vaakasuoraan käyrälle, ja kastepiste 10 °C luetaan lämpötila-akselilta.", width=860, size=30)
+    ax = Axes(f, (130, 450 + H), (760, 50), x=(0, 25), y=(0, 3.3), xticks=[5, 10, 15, 20, 25], yticks=[3], xlabel=r"", ylabel=r"")
+    f.tex(150, 28, r"p\ (\text{kPa})", "start", INK, 30, 150)
+    f.tex(760, 520 + H, r"T\ ({}^\circ\text{C})", "end", INK, 30, 150)
+    ax.curve(psat_b, 0, 25, WATER, 7)
+    f.tex(ax.X(17.2), ax.Y(2.75), r"\text{kylläinen höyry}", "end", WATER, 30, 300)
+    f.line(ax.x0, ax.Y(room_p), ax.X(room_t), ax.Y(room_p), MUTED, 2, "7 7")
+    f.tex(ax.x0 - 10, ax.Y(room_p), fi(room_p, 3), "end", INK, 30, 130)
+    ax.point(room_t, room_p, INK, 10)
+    f.tex(ax.X(room_t) + 10, ax.Y(room_p) - 30, r"\text{huoneilma}", "start", INK, 30, 170)
+    f.add('<g class="f" data-f="g1">')
+    f.line(ax.X(room_t), ax.Y(room_p), ax.X(room_t), ax.Y(psat_b(room_t)), MUTED, 3, "7 7")
+    f.line(ax.x0, ax.Y(2.339), ax.X(room_t), ax.Y(2.339), MUTED, 2, "7 7")
+    ax.point(room_t, psat_b(room_t), WATER, 10)
+    f.tex(ax.x0 - 10, ax.Y(2.339), fi(2.339, 3), "end", INK, 30, 130)
+    f.add("</g>")
+    f.add('<g class="f" data-f="g2">')
+    f.arrow(ax.X(room_t) - 14, ax.Y(room_p), ax.X(dp) + 14, ax.Y(room_p), HOT, 6, 20)
+    f.tex(ax.X(15.6), ax.Y(room_p) + 34, r"\text{ilma jäähtyy}", "middle", HOT, 30, 240)
+    f.add("</g>")
+    f.add('<g class="f" data-f="g3">')
+    f.line(ax.X(dp), ax.Y(room_p), ax.X(dp), ax.y0, INK, 4, "9 7")
+    ax.point(dp, room_p, HOT, 11)
+    f.tex(ax.X(dp) - 14, ax.Y(room_p) - (110 if narrow else 30), r"\text{kastepiste}", "end", INK, 34, 200, bg=True)
+    f.circle(ax.X(dp), ax.y0, 7, INK)
+    f.add("</g>")
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="-25 0 935 %d"' % f.h, f.svg(), count=1)
 
 
 def _boiler(fid, label, after):
@@ -228,4 +437,4 @@ def winter():
 
 
 FIGURES = {"winter": winter, "bars-a": bars_a, "bars-b": bars_b, "bars-c": bars_c, "bars-d": bars_d, "curve-flat": curve_flat, "curve-num": curve_num,
-           "title": title, "phase": phase, "jar": jar, "vapour-curve": vapour_curve, "glass": glass, "boiler": boiler, "boiler-dm": boiler_dm}
+           "title": title, "phase": phase, "jar": jar, "vapour-curve": vapour_curve, "glass": glass, "glass-n": lambda: glass(True), "dew": dew, "dew-n": lambda: dew(True), "heat-build": heat_build, "heat-build-n": lambda: heat_build(True), "ladder": ladder, "ladder-n": lambda: ladder(True), "boiler": boiler, "boiler-dm": boiler_dm}

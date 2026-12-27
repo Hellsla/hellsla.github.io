@@ -90,60 +90,51 @@
    "notes": "Kun vesi kiehuu, vesimolekyylien sisäiset kemialliset sidokset eivät katkea."
   },
   {
-   "type": "pohdi",
+   "type": "havainnoi",
    "id": "tasanteet",
-   "title": "Miksi käyrässä on vaakasuoria osia?",
-   "box": "Pohdi",
+   "title": "Miten lämpötila muuttuu?",
+   "box": "Havainnoi",
+   "layout": "hero",
    "left": [
     {
-     "fig": "kalvo/curve-flat",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "Jäätä lämmitetään tasaisella teholla vakiopaineessa.",
+     "fig": "kalvo/heat-build",
+     "narrow": "kalvo/heat-build-n",
      "f": false
     },
     {
-     "p": "Vaakasuorilla osilla aine **muuttaa olomuotoaan**: ensin se sulaa, sitten kiehuu."
-    },
-    {
-     "p": "Energia kasvattaa hiukkasten välistä **vuorovaikutusenergiaa**."
-    },
-    {
-     "p": "Hiukkasten keskimääräinen liike-energia ei kasva."
+     "read": true,
+     "p": "Vaakasuorilla osilla aine **muuttaa olomuotoaan**: energia kasvattaa hiukkasten välistä **vuorovaikutusenergiaa**, eikä hiukkasten keskimääräinen liike-energia kasva."
     }
    ],
-   "notes": "Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa."
+   "notes": "Pysähdy joka vaiheeseen ja kysy ennen klikkausta: mitä lämpötilalle käy, mihin energia menee? Kaavakuva: vaakasuorat osat on lyhennetty (kiehuminen kestää noin seitsemän kertaa niin kauan kuin sulaminen). Pisteet ovat vesimolekyylejä, nuolet niiden nopeuksia; liike on suuntaa antava."
   },
   {
    "type": "muistiinpano",
    "id": "saanto",
-   "title": "Lämpötila olomuodon muutoksessa",
-   "cols": "c64",
+   "title": "Energia sitoutuu ja vapautuu",
+   "cols": "c46",
    "left": [
     {
      "p": "Kun **puhtaan aineen** olomuoto muuttuu **vakiopaineessa**, lämpötila pysyy **vakiona**.",
      "f": false
     },
     {
-     "p": "Sulaessa ja höyrystyessä aineeseen siirtyy silti koko ajan energiaa."
+     "p": "Sulaminen ja höyrystyminen **sitovat** energiaa.",
+     "f": false
     },
     {
-     "p": "Suurempi teho: muutos on nopeampi, mutta aine ei ole kuumempaa."
-    },
-    {
-     "p": "Jähmettyessä ja tiivistyessä energiaa **vapautuu**."
+     "p": "Jähmettyminen ja tiivistyminen **vapauttavat** saman energian.",
+     "f": "g1"
     }
    ],
    "right": [
     {
-     "img": "pics/fy3/melting-ice.webp",
-     "alt": "Osittain sulaneita jääpaloja.",
+     "fig": "kalvo/ladder",
+     "narrow": "kalvo/ladder-n",
      "f": false
     }
-   ]
+   ],
+   "notes": "Suurempi teho nopeuttaa muutosta, mutta aine ei ole kuumempaa. Kysy: miksi höyryn aiheuttama palovamma on paha? (Tiivistyessään höyry vapauttaa lisäenergiaa iholle.) Tikkaat ovat mittakaavassa."
   },
   {
    "type": "muistiinpano",
@@ -403,36 +394,66 @@
    ]
   },
   {
-   "type": "tilanne",
+   "type": "ennusta",
    "id": "kosteus",
    "title": "Miksi kylmä lasi huurtuu?",
-   "box": "Ajattele",
-   "cols": "c64",
    "left": [
     {
-     "p": "Huoneessa on $20\\,{}^\\circ\\text{C}$, ja vesihöyryn osapaine on $1{,}227\\,\\text{kPa}$. Kylläisen höyryn paine on $2{,}339\\,\\text{kPa}$.",
+     "p": "Mistä lasin ulkopinnalle tuleva vesi on peräisin?",
      "f": false
     },
     {
-     "p": "**Suhteellinen kosteus** on osapaine verrattuna kylläisen höyryn paineeseen:"
+     "fig": "kalvo/glass",
+     "narrow": "kalvo/glass-n",
+     "f": false
     },
     {
-     "math": "\\frac{1{,}227\\,\\text{kPa}}{2{,}339\\,\\text{kPa}} \\approx {n:rh:2}\\,\\%"
+     "p": "Näkymätön **vesihöyry** jäähtyy lasin pinnalla ja **tiivistyy** nesteeksi.",
+     "f": "g1"
     },
     {
-     "p": "Lasin pinnalla ilma jäähtyy. $10\\,{}^\\circ\\text{C}$:ssa kylläisen höyryn paine on $1{,}227\\,\\text{kPa}$."
+     "p": "Tiivistyessä vapautuu energiaa.",
+     "f": "g2"
+    }
+   ],
+   "notes": "Ennuste ensin, perustele pareittain. Demo: punnitse kuiva, suljettu pullo jäävettä ja huurtunut pullo: massa kasvaa, joten vesi tuli ulkoa. Jääkaapista otettu suljettu pullo huurtuu samoin."
+  },
+  {
+   "type": "tilanne",
+   "id": "kastepiste",
+   "title": "Milloin höyry tiivistyy?",
+   "box": "Tulkitse",
+   "layout": "graph",
+   "left": [
+    {
+     "p": "Huone $20\\,{}^\\circ\\text{C}$, osapaine $1{,}227\\,\\text{kPa}$.",
+     "f": false
     },
     {
-     "p": "$10\\,{}^\\circ\\text{C}$ on siis **kastepiste**: sitä kylmemmälle pinnalle höyryä tiivistyy."
+     "p": "**Suhteellinen kosteus**",
+     "f": "g1"
+    },
+    {
+     "math": "\\frac{1{,}227}{2{,}339} \\approx {n:rh:2}\\,\\%",
+     "f": "g1"
+    },
+    {
+     "p": "Ilma jäähtyy, osapaine pysyy.",
+     "f": "g2"
+    },
+    {
+     "p": "**Kastepiste** $10\\,{}^\\circ\\text{C}$.",
+     "f": "g3"
     }
    ],
    "right": [
     {
-     "fig": "kalvo/glass",
+     "fig": "kalvo/dew",
+     "narrow": "kalvo/dew-n",
      "f": false
     }
    ],
-   "notes": "Jatkokysymys: mitä suhteelliselle kosteudelle käy, kun ilmaa lämmitetään eikä vesihöyryn määrä muutu? (Se pienenee.)"
+   "notes": "Käyrä on kylläisen vesihöyryn paine (Buckin yhtälö, sama kuin luvun kuvassa; MAFY: $10\\,{}^\\circ\\text{C}$ $1{,}227\\,\\text{kPa}$ ja $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$). Jäähtyessä osapaine pysyy samana, kunnes tiivistyminen alkaa. Kysy: mitä suhteelliselle kosteudelle käy, kun ilmaa lämmitetään? (Se pienenee.) Kastepistettä kylmemmälle pinnalle tiivistyy."
   },
   {
    "type": "tilanne",
