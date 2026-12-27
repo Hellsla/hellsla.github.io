@@ -111,8 +111,8 @@ diaa sekä koordinaattorin nimeämät korjatut diat.
 
 ## Tarkistukset
 
-- `python scripts/test_oppituntikalvot.py`, koko ajo: 86 704 hyväksytty, 0 hylätty (`main` mukaan lukien #2171). FI- ja EN-esitysten
-  478 sivua ovat tavulleen samat kuin ennen kahdeksi jakamista ja lohkojen siirtoa.
+- `python scripts/test_oppituntikalvot.py`, koko ajo: 88 746 hyväksytty, 0 hylätty (128/128 lukua). FI- ja EN-esitysten 478 sivusta
+  muuttuivat vain fy9-liikkeen kaksi: kumpikin sai kielen vaihdon, ja englannin kolme diaa paljastuvat kuten suomessa (B 1120).
   Se mittaa jokaisen EN+FI-dian koossa
   1920×1080, 1366×768 ja 1280×720 sekä lukutilan ja kielen vaihdon myös 390 px:n leveydellä.
 - Jokainen dia on katsottu kuvana 1280×720-koossa (kurssikohtaiset tarkistajat ja otokset). Viimeisen kierroksen jälkeen
