@@ -393,7 +393,7 @@ def glass(narrow=False):
     f.rect(650, 110, 60, 320, GLASS)
     f.rect(642, 150, 72, 240, WATER_LIGHT)
     f.line(714, 62, 714, 478, INK, 7)
-    f.tex(670, 130, r"\text{lasi}", "middle", INK, 34, 70)
+    f.tex(728, 130, r"\text{lasi}", "start", INK, 34, 100)
     # the drop on the wall: molecules touching, without order (liquid)
     for x, y in ((729, 232), (729, 258), (729, 285), (729, 312), (729, 338), (754, 245), (756, 272), (753, 298), (755, 325), (780, 262), (781, 290), (779, 316), (802, 288)):
         f.circle(x, y, 13, WATER_LIGHT, WATER, 3)
