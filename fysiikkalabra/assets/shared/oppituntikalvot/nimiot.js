@@ -86,14 +86,14 @@
     stage.querySelectorAll('.slide').forEach(function (s) {
       if (!s.offsetWidth) return;
       var figs = figures(s);
-      var opts = s.classList.contains('bi') ? [].filter.call(s.querySelectorAll('.kbox .opts svg.sfig'), function (f) { return f.viewBox.baseVal; }) : [];
+      var opts = s.classList.contains('bi') || s.classList.contains('sb') ? [].filter.call(s.querySelectorAll('.kbox .opts svg.sfig'), function (f) { return f.viewBox.baseVal; }) : [];
       s.removeAttribute('data-kv-grow');
       figs.concat(opts).forEach(function (f) { if (f._vb !== undefined) { f.setAttribute('viewBox', f._vb); delete f._vb; } });
       fit(s);
       if (!reading) {
         /* EN+FI (116.3): the figure's column is narrower, so an enlarged label can reach past the picture's edge; the
            viewBox is widened for it, as in reading mode */
-        if (s.classList.contains('bi') && !s.classList.contains('k-title')) { widen(figs); widen(opts); level(opts); }
+        if ((s.classList.contains('bi') || s.classList.contains('sb')) && !s.classList.contains('k-title')) { widen(figs); widen(opts); level(opts); }
         return;
       }
       figs.forEach(function (f) {

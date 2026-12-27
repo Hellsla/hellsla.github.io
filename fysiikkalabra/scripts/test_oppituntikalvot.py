@@ -127,6 +127,11 @@ def bilingual_static(p):
         check(f"{name} en-fi: the Finnish lines are on the page", en >= fi > 20, (en, fi))
         english = len(json.loads(p.read_text(encoding="utf-8"))["slides"])
         check(f"{name} en-fi: the English deck's slides, none split", page.count('<section class="slide') == english)
+        folder, deck = ok.bilingual(p)
+        said = lambda o: {o} if isinstance(o, str) else set().union(*(said(v) for v in (o.values() if isinstance(o, dict) else o))) if isinstance(o, (dict, list)) else set()
+        alone = untranslated(deck, said(ok.load(ok.ROOT / "content/fi" / p.relative_to(ok.ROOT / "content/en"), "fi")[1]))
+        dropped = sum(v == "" for own in parit.adjustments(folder)["slides"].values() for v in own.get("fi", {}).values())
+        check(f"{name} en-fi: every English line has its Finnish one", len(alone) <= dropped, alone[:4])
         check(f"{name} en-fi: a bar and the translation's script", 'class="vbar' in page and '<script src="sanasto.js">' in page)
         return
     check(f"{name} en-fi: both languages are on the page (a line of maths only stands once)", en >= fi > 20, (en, fi))
@@ -170,6 +175,48 @@ def bilingual_exceptions():
     check("a line that lists several choices keeps each letter in both languages", got.fi == "**A** lähellä, **B** kaukana", got.fi)
 
 
+def untranslated(deck, same):
+    """The English lines with words that have no Finnish line (nor say the same in both languages)."""
+    return [x.en for _, x in parit.pairs_of(deck) if not x.fi and x.en not in same and re.search(r"[A-Za-z]{3}", re.sub(r"\$[^$]*\$", "", x.en))]
+
+
+# the vocabulary bar in the browser: its share of the slide, no sideways overflow, and no term seen before its step
+BAR = r"""() => { const s = document.querySelector('.slide.cur'), b = s.querySelector('.vbar'); if (!b) return [];
+  const out = [], r = b.getBoundingClientRect(), h = r.height / s.getBoundingClientRect().height * 100;
+  if (h > 15) out.push('bar ' + h.toFixed(1) + ' % of the slide');
+  if (b.scrollWidth > b.clientWidth + 1) out.push('bar overflows');
+  for (const v of b.querySelectorAll('.vt')) {
+    const q = v.getBoundingClientRect(), f = v.getAttribute('data-f');
+    if (q.left < r.left - 1 || q.right > r.right + 1 || q.bottom > r.bottom + 1) out.push('term outside the bar: ' + v.textContent);
+    const due = !f || [...s.querySelectorAll('[data-f="' + f + '"]')].some(e => !e.classList.contains('vt') && e.classList.contains('on'));
+    if (!due && +getComputedStyle(v).opacity > 0.01 && getComputedStyle(v).visibility !== 'hidden') out.push('term before its step: ' + v.textContent);
+  }
+  return out; }"""
+
+
+def bar_checks(pg, where):
+    """Every step of the shown slide, from the first."""
+    k = pg.evaluate("[...document.querySelectorAll('.slide')].findIndex(s => s.classList.contains('cur'))")
+    pg.evaluate(f"kalvot.show({k})"); bad = []
+    for _ in range(12):
+        pg.wait_for_timeout(260); bad += pg.evaluate(BAR)
+        if pg.evaluate("!document.querySelector('.slide.cur .f:not(.on)')"): break
+        pg.evaluate("kalvot.next()")
+    check(f"{where}: the bar fits, is at most 15 % high and shows no term early", not bad, bad[:3])
+    pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(260)
+
+
+def bar_faults(pg, where):
+    """The bar's checks find a planted fault: a bar too high, a term too wide, a term seen early."""
+    k = pg.evaluate("[...document.querySelectorAll('.slide')].findIndex(s => s.querySelector('.vbar .vt.f'))")
+    if k < 0: return
+    for name, css, word in (("too high", ".vbar{min-height:12em!important}", "of the slide"), ("too wide", ".vt{min-width:70%!important;flex:none}", "bar"),
+                            ("early", ".js .vbar .vt.f{opacity:1!important;visibility:visible!important}", "before its step")):
+        pg.evaluate(f"kalvot.show({k})"); tag = pg.add_style_tag(content=css); pg.wait_for_timeout(300)
+        got = pg.evaluate(BAR); tag.evaluate("e => e.remove()")
+        check(f"{where}: the bar check finds a planted fault ({name})", any(word in g for g in got), got)
+
+
 def vocabulary_exceptions():
     """The vocabulary bar (work queue 119): a slide's terms are data, and a missing or doubled one stops the build."""
     table = {"mass": {"en": "mass", "fi": "massa"}, "net-force": {"en": "net force", "fi": "kokonaisvoima"}}
@@ -195,6 +242,9 @@ def vocabulary_exceptions():
     check("vocabulary: a doubled term stops the build", "twice" in str(built({"a": [["mass"], ["mass", "left2"]]})))
     check("vocabulary: the same words under two ids are doubled too", "twice" in str(built({"a": [["mass"], ["m2"]]}, {**table, "m2": {"en": "Mass", "fi": "massa"}})))
     check("vocabulary: six terms stop the build", "more than 5" in str(built({"a": [[k] for k in "abcdef"]}, {k: {"en": k, "fi": k} for k in "abcdef"})))
+    check("vocabulary: a term before the step that says it stops the build", "before the step" in str(built({"a": [["m3"]]}, {"m3": {"en": "doubles", "fi": "x"}})))
+    d = deck(); d["slides"][0]["left"][1]["p"] = parit.Pair("A line without Finnish.", "")
+    check("vocabulary: an English line without Finnish is found", untranslated(d, set()) == ["A line without Finnish."], untranslated(d, set()))
     check("vocabulary: a step of a block that shows at once stops the build", "shows at once" in str(built({"a": [["mass", "left1"]]})))
 
 
@@ -885,6 +935,8 @@ def browser(paths, shots, template=True):
                             check(f"{lid}: the title's picture box is the shape of the picture (no empty bands)", not bad, bad)
                         cut = pg.evaluate(CUT)
                         check(f"{lid} slide {k + 1}: no label cut off at its picture's edge", not cut, cut)
+                        if lang == ok.BI and pg.evaluate("!!document.querySelector('.slide.cur.sb')"):
+                            bar_checks(pg, f"{lid} slide {k + 1}")
                         if lang == ok.BI:
                             touching = pg.evaluate(TOUCH)
                             check(f"{lid} slide {k + 1}: no formula line touches another", not touching, touching)
@@ -901,13 +953,14 @@ def browser(paths, shots, template=True):
                     if shots:
                         d = pathlib.Path(shots); d.mkdir(parents=True, exist_ok=True)
                         pg.screenshot(path=str(d / f"{lid}-{k + 1:02d}.png"))
-                for w, h in ((1920, 1080), (1280, 720)):
+                if lang == ok.BI and pg.evaluate("!!document.querySelector('.vbar .vt.f')"): bar_faults(pg, lid)
+                for w, h in ((1920, 1080), (1366, 768), (1280, 720), (1024, 768)) if lang == ok.BI else ((1920, 1080), (1280, 720)):
                     pg.set_viewport_size({"width": w, "height": h}); pg.wait_for_timeout(300)
                     for k in range(pg.evaluate("kalvot.count")):
                         pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(80)
                         m = pg.evaluate(OVERLAP)
                         check(f"{lid} slide {k + 1} at {w}x{h}: nothing on top of anything or past the edge", not m["bad"], m["bad"])
-                        check(f"{lid} slide {k + 1} at {w}x{h}: no tiny text", not m["tiny"], m["tiny"])
+                        if w in (1920, 1280): check(f"{lid} slide {k + 1} at {w}x{h}: no tiny text", not m["tiny"], m["tiny"])    # at 1024 the box's name is small in every deck
                 for w, h in ((1280, 720), (1920, 1080)):
                     pg.set_viewport_size({"width": w, "height": h}); pg.wait_for_timeout(200)
                     for k in sim_slides:

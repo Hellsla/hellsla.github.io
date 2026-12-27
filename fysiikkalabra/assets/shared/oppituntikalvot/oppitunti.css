@@ -346,9 +346,11 @@ html:not(.js) .slide [data-until]{visibility:hidden}
 .js .slide.sb.tr .gloss{display:block}
 .js .slide.sb.tr.k-title h1 .fi{display:block;font-size:1em;opacity:1}
 /* the bar: the slide's terms, English bold over the page's highlighter stroke, Finnish plain beside it */
-.vbar{position:relative;flex:none;display:flex;align-items:center;justify-content:space-evenly;gap:.4em 1.6em;margin-top:.45em;min-height:2.5em;padding:.25em 2.2em;
+.vbar{position:relative;flex:none;display:flex;align-items:center;justify-content:space-evenly;gap:.3em 1.6em;margin-top:.25em;min-height:2.1em;padding:.15em 2.2em;
  background:var(--tint);border-top:.08em solid rgba(26,77,46,.35);border-radius:.3em;color:var(--ink);font-size:.95em;line-height:1.2;text-align:center}
 .vt{display:block;min-width:0}
+/* no term yet: the room is kept, the colour and the line come with the first term */
+.js .vbar:not(:has(>.vt:not(.f),>.vt.on)){background:transparent;border-top-color:transparent}
 .vt .ve{font-weight:700}
 .vt .vf{font-size:.9em;color:#2f4a3a}
 .vt .vf::before{content:"– "}
@@ -373,3 +375,15 @@ html:not(.js) .slide [data-until]{visibility:hidden}
 .kv-read .slide.sb .badge .fi::before,.kv-read .slide.sb .ans-l .fi::before,.kv-read .slide.sb .penline .fi::before,.kv-read .slide.sb .eyebrow .fi::before{content:"·";margin:0 .4em}
 .kv-read .slide.sb .vbar{flex-wrap:wrap}
 @media (max-width:759px){.vbar{flex-wrap:wrap;padding:.3em .5em}}
+/* a slide with a bar: the bar's height is first taken from the margins and the gaps, then from text the English deck enlarges */
+@media (min-width:760px){
+ .js .slide.sb:has(>.vbar){padding-top:.45em;padding-bottom:.3em}
+ .js .slide.sb:has(>.vbar) .kbox{gap:.3em;padding-top:.35em;padding-bottom:.4em}
+ .js .slide.sb:has(>.vbar) .cols>.stack,.js .slide.sb:has(>.vbar) .kbox>.stack.one{gap:.36em}
+ .js .slide.sb:has(>.vbar) p{line-height:1.2}
+ .js .slide.sb.k-esim:has(>.vbar) .cols>.stack:not(.side){font-size:1em;padding-top:.15em;gap:.5em}
+ .js .slide.sb.k-esim:has(>.vbar) .kbox.grow .cols>.stack:not(.side){font-size:calc(1em * var(--grow,1))}
+ .js .slide.sb:has(>.vbar) .math{margin:0}.js .slide.sb:has(>.vbar) .katex-display{margin:0}
+ /* a symbol list whose highlighted term is bold, so wider: a little smaller, so the term keeps one line */
+ .js .slide.sb:has(>.vbar) .sym{font-size:.86em}
+}

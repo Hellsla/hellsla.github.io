@@ -70,6 +70,20 @@ def lines(slide):
                 if "text" in o: yield o["text"], step
 
 
+def early(slide, rx):
+    """True when the slide says the term only in a later step: in the bar from the start it would come too soon."""
+    said = lambda p: bool(rx.search(MATHS.sub(" ", p.en)))
+    if any(isinstance(slide.get(k), parit.Pair) and said(slide[k]) for k in ("title", "eyebrow")): return False
+    later, now = False, False
+    for side in ("left", "right"):
+        for b in slide.get(side, []):
+            if b.get("read"): continue
+            hit = any(said(p) for _, p in parit.pairs_of({"slides": [{"id": "x", **b}]}))
+            if b.get("f", True) is False: now = now or hit
+            else: later = later or hit
+    return later and not now and not any(said(k) for k in slide.get("keys", []))
+
+
 def apply(deck, choice, words):
     """The merged deck (kalvot_parit.merge) with each slide's bar in "vocab" and its terms marked in the English text."""
     ids = [s["id"] for s in deck["slides"]]
@@ -101,5 +115,6 @@ def apply(deck, choice, words):
         for _, pair in parit.pairs_of({"slides": [s]}): pair.bar = True
         for v in s["vocab"]:
             rx = v.pop("rx")
+            if v["step"] is None and early(s, rx): raise ValueError(f"{where}: {v['en']}: the term would show before the step whose text says it")
             any(mark(pair, rx) for pair, at in lines(s) if v["step"] is None or at == v["step"])
     return deck

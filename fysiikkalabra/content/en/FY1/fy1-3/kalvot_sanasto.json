@@ -1,22 +1,22 @@
 {
   "slides": {
-    "otsikko": [],
-    "herate": [],
-    "mittaus": [],
-    "karkea": [],
-    "pysahdy-ka": [],
-    "virheet": [],
-    "toistettavuus": [],
+    "otsikko": [["measurement-error"], ["error-estimate"], ["repeatability"], ["accuracy"]],
+    "herate": [["uncertainty", "left2"], ["measurement-result", "left2"]],
+    "mittaus": [["measurement"], ["measurement-error", "g1"], ["true-value", "g1"], ["measurement-uncertainty", "g2"]],
+    "karkea": [["gross-error", "g2"], ["outlying-result", "g2"]],
+    "pysahdy-ka": [["zero-point"], ["systematic-error", "g2"]],
+    "virheet": [["random-error"], ["systematic-error"], ["scatter", "g1"]],
+    "toistettavuus": [["systematic-error"], ["repeatability", "g2"], ["accuracy", "g2"]],
     "simulaatio": [["accuracy"], ["repeatability"], ["random-error"], ["systematic-error"]],
-    "keskiarvo": [],
-    "suhteellinen": [],
-    "pyoristys": [],
-    "lukema": [],
-    "esim1": [],
-    "ratk1": [],
-    "ratk1-b": [],
+    "keskiarvo": [["mean"], ["error-estimate", "g2"], ["range", "g2"]],
+    "suhteellinen": [["relative-uncertainty", "g1"]],
+    "pyoristys": [["error-estimate", "g1"], ["significant-figure", "g1"]],
+    "lukema": [["reading"], ["uncertainty", "g1"], ["scale-division", "g1"]],
+    "esim1": [["measurement-result"], ["error-estimate"], ["relative-uncertainty"]],
+    "ratk1": [["mean", "g1"], ["error-estimate", "g2"]],
+    "ratk1-b": [["relative-uncertainty"]],
     "vertailu": [],
-    "pysahdy-ero": [],
-    "nollakohta": []
+    "pysahdy-ero": [["error-estimate"]],
+    "nollakohta": [["zero-point"], ["systematic-error", "g2"]]
   }
 }

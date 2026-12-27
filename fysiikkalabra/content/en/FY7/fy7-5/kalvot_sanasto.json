@@ -1,0 +1,22 @@
+{
+  "slides": {
+    "otsikko": [["magnetic-flux"], ["law-of-induction"], ["induced-voltage"]],
+    "faraday": [["coil"], ["induced-voltage", "g5"]],
+    "ennuste": [["coil"], ["magnetic-field"]],
+    "kentta": [["coil"], ["magnetic-field"]],
+    "vuo": [["magnetic-flux"], ["flux-density", "g5"]],
+    "induktio": [["em-induction"], ["magnetic-flux"], ["induced-voltage"], ["induced-current", "g1"]],
+    "kaanna": [["coil"], ["magnetic-flux", "left3"]],
+    "kuvaaja": [["magnetic-flux", "g6"], ["induced-voltage"]],
+    "laki": [["law-of-induction"], ["mean-voltage", "left2"]],
+    "vauhti": [["induced-voltage"]],
+    "esim1": [["uniform-field"], ["flux-density"]],
+    "ratk1": [["magnetic-flux"]],
+    "ratk1-b": [["law-of-induction", "g1"]],
+    "tanko": [["conductor"], ["magnetic-force", "Fm"], ["electric-field", "Es"], ["perpendicular", "left5"]],
+    "esim2": [["uniform-field"], ["flux-density"]],
+    "ratk2": [["perpendicular"]],
+    "ratk2-b": [["magnetic-flux", "g1"]],
+    "dynamo": [["magnetic-flux", "g2"]]
+  }
+}
