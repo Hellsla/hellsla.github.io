@@ -108,11 +108,13 @@ diaa sekä koordinaattorin nimeämät korjatut diat.
 
 ## Tarkistukset
 
-- `python scripts/test_oppituntikalvot.py`, koko ajo: 86 909 hyväksytty, 0 hylätty (`main` mukaan lukien #2171). FI- ja EN-esitysten 478 sivua
-  ovat tavulleen samat kuin ennen jakamista (`main`-haaraan verrattuna niissä on vain kielen vaihto). Se mittaa jokaisen EN+FI-dian koossa
+- `python scripts/test_oppituntikalvot.py`, koko ajo: 86 704 hyväksytty, 0 hylätty (`main` mukaan lukien #2171). FI- ja EN-esitysten
+  478 sivua ovat tavulleen samat kuin ennen kahdeksi jakamista ja lohkojen siirtoa.
+  Se mittaa jokaisen EN+FI-dian koossa
   1920×1080, 1366×768 ja 1280×720 sekä lukutilan ja kielen vaihdon myös 390 px:n leveydellä.
-- Jokainen dia on katsottu kuvana 1280×720-koossa (kurssikohtaiset tarkistajat ja otokset). Kuvien nimiä on lisäksi
-  verrattu koneellisesti EN-esitykseen.
+- Jokainen dia on katsottu kuvana 1280×720-koossa (kurssikohtaiset tarkistajat ja otokset). Viimeisen kierroksen jälkeen
+  (otsikoiden pienennys pois, täydet tekstit takaisin) uudelleen on katsottu vain diat, joiden asettelu muuttui. Muut on
+  tarkistettu koneellisesti. Kuvien nimiä on lisäksi verrattu koneellisesti EN-esitykseen.
 - Testiin lisättiin tarkistukset `split`-, `side`-, `same`- ja `null`-poikkeuksille. Kaksi muuta muutosta, kumpikaan ei löysennä sitä: sana, joka on molemmissa lähteissä sama ("Tsunami"), ei
   tarvitse toista riviä, ja lukutilan vaihtotesti käyttää diaa, joka on niin korkea, että se pysyy nykyisenä.
 - Täysi CI ei ole vielä ajanut: luonnoksessa vain kevyet tarkistukset.
