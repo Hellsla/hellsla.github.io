@@ -251,62 +251,68 @@ def _paper(draw):
 FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}
 
 
+MARK = "#7a5200"       # the site's highlight of an answer (not red, which is a force's colour)
+
+
 # --- work queue 118.1 (the renewed deck): wide pictures; the values are the page's own (the example's times 3,07–3,31 s
 # and the page's gross error "3,52 s eikä 3,25 s")
-def _stopwatch(f, x, y, r, deg, reading):
-    _watch(f, x, y, r, deg)
-    f.rect(x - 100, y + r + 22, 200, 68, WHITE, INK, 3, 12)
-    _m(f, x, y + r + 56, reading, INK, 46, 196)
+def _stopwatch(f, x, y, reading):
+    """A digital stopwatch: the reading itself, so no hand can disagree with it."""
+    f.rect(x - 24, y - 104, 48, 26, INK, None, 0, 6)
+    f.rect(x - 112, y - 82, 224, 164, ALUMINIUM, INK, 5, 34)
+    f.rect(x - 96, y - 44, 192, 88, WHITE, INK, 3, 10)
+    _m(f, x, y, reading, INK, 58, 200)
 
 
 def timings():
-    f = Fig("kal-timings", 560, "Kuula vierii kourua pitkin. Kolme sekuntikelloa näyttää samasta vierimisestä eri ajat: 3,12 s, 3,25 s ja 3,07 s.", width=1200, size=40)
-    f.path("M20,200 L500,420 L500,456 L20,236 Z", ALUMINIUM, INK, 4)
-    f.circle(128, 200, 54, IRON, INK, 4); f.circle(110, 182, 15, WHITE)
-    f.arrow(210, 180, 340, 240, MUTED, 8, 32)
-    f.line(20, 236, 20, 500, INK, 5); f.line(0, 500, 540, 500, INK, 5)
-    for x, deg, reading in ((680, 112, r"3{,}12\,\text{s}"), (880, 148, r"3{,}25\,\text{s}"), (1080, 100, r"3{,}07\,\text{s}")):
-        _stopwatch(f, x, 190, 92, deg, reading)
+    f = Fig("kal-timings", 620, "Kuula vierii kourua pitkin. Kolme sekuntikelloa näyttää samasta vierimisestä eri ajat: 3,12 s, 3,25 s ja 3,07 s.", width=1200, size=44)
+    f.path("M20,150 L500,480 L500,524 L20,194 Z", ALUMINIUM, INK, 4)
+    f.circle(130, 160, 68, IRON, INK, 4); f.circle(108, 138, 19, WHITE)
+    f.arrow(226, 150, 380, 256, MUTED, 10, 40)
+    f.line(20, 194, 20, 600, INK, 6); f.line(0, 600, 560, 600, INK, 6)
+    for x, y, reading in ((720, 150, r"3{,}12\,\text{s}"), (1060, 270, r"3{,}25\,\text{s}"), (740, 460, r"3{,}07\,\text{s}")):
+        _stopwatch(f, x, y, reading)
     return f.svg()
 
 
 def gross():
-    f = Fig("kal-gross", 380, "Kuusi mittaustulosta aika-akselilla: viisi tulosta on lähellä toisiaan noin 3,25 sekunnissa, yksi on 3,52 sekunnissa.", width=1200, size=44)
+    f = Fig("kal-gross", 545, "Kuusi mittaustulosta aika-akselilla: viisi tulosta on lähellä toisiaan noin 3,25 sekunnissa, yksi on 3,52 sekunnissa.", width=1200, size=50)
     X = lambda v: 80 + (v - 3.2) / 0.35 * 1010
-    f.arrow(40, 260, 1185, 260, INK, 6, 30)
+    f.arrow(30, 400, 1190, 400, INK, 7, 34)
     for i in range(8):
         v = 3.2 + 0.05 * i
-        f.line(X(v), 248, X(v), 272, INK, 4)
-        if i % 2 == 0: _m(f, X(v), 318, f"{v:.1f}".replace(".", "{,}"), INK, 46, 140)
-    _m(f, 1180, 356, r"t\ (\text{s})", INK, 44, 160, anchor="end")
-    for v in (3.22, 3.24, 3.25, 3.27, 3.28, 3.52):
-        f.circle(X(v), 220, 25, COLD, WHITE, 3)
+        f.line(X(v), 386, X(v), 414, INK, 5)
+        if i % 2 == 0: _m(f, X(v), 462, f"{v:.1f}".replace(".", "{,}"), INK, 54, 160)
+    _m(f, 1160, 500, r"t\ (\text{s})", INK, 50, 180, anchor="end")
+    # results closer than a dot stand on top of each other, so that every one of them is seen
+    for v, row in ((3.22, 0), (3.24, 1), (3.25, 0), (3.27, 1), (3.28, 0), (3.52, 0)):
+        f.circle(X(v), 354 - 66 * row, 32, COLD, WHITE, 4)
     f.add('<g class="f" data-f="g1">')
-    f.circle(X(3.52), 220, 58, "none", HOT, 10)
-    _t(f, 1180, 60, "poikkeava tulos", HOT, 52, 420, anchor="end")
-    f.line(X(3.52), 96, X(3.52), 158, HOT, 8)
+    f.circle(X(3.52), 354, 70, "none", MARK, 16)
+    _t(f, 1170, 160, "poikkeava tulos", MARK, 60, 520, anchor="end")
+    f.line(X(3.52), 204, X(3.52), 276, MARK, 12)
     f.add("</g>")
     return f.svg()
 
 
 def _zero(name, label, values):
     """One option of the zero-error prediction: the true value (dashed) and twenty results, the same axis on all three."""
-    f = Fig(f"kal-zero-{name}", 360, label, width=360, size=34)
-    f.arrow(14, 270, 350, 270, INK, 4, 18)
-    f.line(160, 60, 160, 292, GOOD, 6, "14 10")
+    f = Fig(f"kal-zero-{name}", 400, label, width=360, size=36)
+    f.arrow(8, 310, 356, 310, INK, 5, 20)
+    f.line(120, 20, 120, 334, GOOD, 7, "16 10")
     seen = {}
     for x in values:
         k = seen.get(x, 0); seen[x] = k + 1
-        f.circle(x, 256 - 22 * k, 10, COLD, WHITE, 2)
-    _t(f, 160, 326, "oikea arvo", GOOD, 34, 240)
+        f.circle(x, 292 - 30 * k, 15, COLD, WHITE, 2)
+    _t(f, 120, 372, "oikea arvo", GOOD, 36, 240)
     return f.svg()
 
 
-_TIGHT = (-22, -11, -11, 0, 0, 0, 0, 0, 0, 11, 11, 11, 22, -22, -11, 0, 11, 22, 0, -11)
+_TIGHT = (-30, 0, 30, -30, 0, 30, -30, 0, 30, 0, 30, -30, 0, 0, -30, 0, 30, 0, 0, 0)
 
 
 def zero_a():
-    return _zero("a", "Tulokset ovat tiiviissä ryhmässä oikean arvon kohdalla.", [160 + d for d in _TIGHT])
+    return _zero("a", "Tulokset ovat tiiviissä ryhmässä oikean arvon kohdalla.", [120 + d for d in _TIGHT])
 
 
 def zero_b():
@@ -314,7 +320,8 @@ def zero_b():
 
 
 def zero_c():
-    return _zero("c", "Tulokset ovat hajallaan oikean arvon molemmin puolin.", [160 + d for d in (-110, -90, -66, -66, -44, -22, -22, 0, 0, 0, 22, 22, 44, 44, 66, 66, 90, 110, -44, 88)])
+    return _zero("c", "Tulokset ovat hajallaan oikean arvon molemmin puolin.",
+                 [30 + 30 * i for i, n in enumerate((1, 2, 2, 3, 4, 3, 2, 2, 1)) for _ in range(n)])
 
 
 def truth_steps():

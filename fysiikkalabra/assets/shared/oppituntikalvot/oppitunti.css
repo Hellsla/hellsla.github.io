@@ -299,7 +299,8 @@
 /* hero: a short question, one picture as large as the sheet lets it be */
 .slide.lay-hero .kbox>.stack.one{justify-content:flex-start;align-items:stretch;gap:.35em}
 .slide.lay-hero .stack.one>p,.slide.lay-compare .stack.one>p,.slide.lay-pick .stack.one>p{text-align:center}
-.slide.lay-hero .stack.one>p,.slide.lay-pick .stack.one>p{font-size:1.2em}
+@media (min-width:760px){.slide.lay-hero .stack.one>p,.slide.lay-pick .stack.one>p{font-size:1.45em}
+ .slide.bi.lay-hero .stack.one>p,.slide.bi.lay-pick .stack.one>p{font-size:1.15em}}
 .js .slide.lay .stack>.fig{flex:1 1 0;min-height:0}
 .slide.lay-compare .stack.one>p{font-size:1.15em}
 /* side: little text beside a picture, large enough to read from the back */

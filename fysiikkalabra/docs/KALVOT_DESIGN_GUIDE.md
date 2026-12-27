@@ -36,7 +36,7 @@ määrään. Englanti kirjoittaa erikseen sen, minkä suomi yhdistää, joten en
 ## Sommittelut (`layout`, valinnainen; ilman sitä kalvo on kuten ennen)
 Esimerkit ovat pilotista FY1.3 (`content/fi/FY1/fy1-3/kalvot.json`).
 
-- `hero`: lyhyt kysymys, yksi suuri kuva, teksti alla. Esim. `herate` ja `karkea`.
+- `hero`: lyhyt kysymys, yksi suuri kuva, teksti alla isommalla (vain tässä pohjassa ja `pick`issä). Esim. `herate` ja `karkea`.
 - `pick`: kuvalliset vaihtoehdot täyttävät kalvon. Esim. `pysahdy-ka`:
   `{"type":"ennusta","layout":"pick","left":[{"p":"…","f":false},{"crop":"0 40 360 310","options":[{"fig":"kalvo/zero-a"},{"fig":"kalvo/zero-b","right":true},{"fig":"kalvo/zero-c"}]},{"p":"**B.** …","f":"g1"}]}`
 - `compare`: `left` on [kuva, teksti, kuva, teksti] ja parit asettuvat vierekkäin. Esim. `virheet`.
@@ -65,8 +65,8 @@ Esimerkit ovat pilotista FY1.3 (`content/fi/FY1/fy1-3/kalvot.json`).
 
 ## Värit
 Voima punainen, nopeus sininen, kiihtyvyys oranssi ja nettovoima ontto vihreä nuoli (opettaja, B 1101; toimeksiannon
-"kiihtyvyys vihreä" ei päde). Oikea tai vertailuarvo vihreä katkoviiva, mittaustulokset sinisiä, huomio punainen
-rengas. Väri ei ole koskaan ainoa tieto. Voimat piirretään kiinni kappaleeseen; työntö, paine ja ilmanvastus tulevat
+"kiihtyvyys vihreä" ei päde). Oikea tai vertailuarvo vihreä katkoviiva, mittaustulokset sinisiä, huomion korostus paksu
+ruskea rengas (`#7a5200`, vastauksen korostusväri; ei punainen, joka on voiman väri). Väri ei ole koskaan ainoa tieto. Voimat piirretään kiinni kappaleeseen; työntö, paine ja ilmanvastus tulevat
 ulkoa kärki kappaletta vasten. Litra on L.
 
 ## Kynä
