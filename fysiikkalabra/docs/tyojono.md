@@ -150,7 +150,15 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 ## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
-- 116.4 EN+FI yhdestä luvusta, joka odottaa opettajan päätöstä: fy9-liike (vaihtoehdot: `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`).
+
+## 118. Oppituntikalvojen pedagoginen ja visuaalinen uudistus (opettaja 2026-12-27; toimeksianto sanasta sanaan `docs/briefs/oppituntikalvojen-uudistus-2026-12-27.md`)
+
+Kolme pilottia: fy1-3, fy3-7 ja fy7-5. Muita esityksiä ei muuteta. Haara lähtee #2169:n päältä ja yhdistetään sen jälkeen. Uudet tekstit ja kuvat opettajalle ennen julkaisua. Kiihtyvyys pysyy oranssina (B 1101 ratkaisi saman kohdan).
+
+- 118.1 Yhteiset pohjat, lukutilan laajempi teksti, tarkistusskripti, `docs/KALVOT_DESIGN_GUIDE.md` ja pilotti fy1-3. Ensin kolme mallikalvoa opettajalle. **Varattu: claude/kalvouudistus**
+- 118.2 Pilotti fy3-7, kun 118.1:n pohjat ovat valmiit.
+- 118.3 Pilotti fy7-5, kun 118.1:n pohjat ovat valmiit.
+- 118.4 Neljä riippumatonta arviota, korjaukset, ennen–jälkeen-raportti ja arkit opettajalle.
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
@@ -164,5 +172,5 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - 117.11 FY6, pieniä kuvakorjauksia (#2162:n huomiot): fy6-4:n WebP-piireissä (series, mixed, task-parallel, task-mixed, siirto-mixed) rako johtimen ja pariston levyn välissä; fy6-13 `source()` valkoinen laatikko; fy6-1 valkoiset täytöt. Lisäksi fy4-5 `hissi-c`: nopeusnuoli on punainen kuten voimat; muualla nopeus on sininen. Rutiinitehtävien kuvat: `rutiini-energiahavio` (E_k on sininen ja W oranssi, B 1039: E_k oranssi) ja `fy9-rutiini-noste` (nostevoiman nuoli on kappaleen sisällä, B 820: ulkoa, kärki koskettaa kappaletta).
 - 117.12 FY1:n simulaatiot (haara `claude/simulaatiot-fy1-piirto`): Suuri Magellanin pilvi (hyväksytty, B 1115), fy1-3:n asteikon viivat, fy1-6:n pysäytys näytetylle kymmenesosalle. Täydet katselmoinnit kerralla kaikilla kolmella kielellä.
 - 117.13 FY8 (ja FY7, FY9): julkaistuja kuvia ilman kirjattua hyväksyntää: fy8-8 `chart`, `spectrum`; fy8-12 `energia`, `tuntematon`; FY8-koe `k1-stop`, `k2-graph`, `k3-graph`, `k6-graph`; FY7-koe `k1-flux`, `k2-graph`, `k7-graph`; FY9-koe `hero` ja kuvaajat. Yksi arkki opettajalle.
-- 117.14 Julkaistujen oppituntikalvojen pienet virheet (#2169:n raportti, `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`, "Julkaistujen esitysten virheet"): fy4-5 "An lift", fy2-7 lähdemerkintä, päällekkäiset kuvan nimet 14 luvussa, FY9:n katkeavat simulaatiolukemat. Kuvat opettajalle NYT/UUSI.
+- 117.14 Julkaistujen oppituntikalvojen pienet virheet (#2169:n raportti, `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`, "Julkaistujen esitysten virheet"): fy4-5 "An lift", fy2-7 lähdemerkintä, päällekkäiset kuvan nimet 14 luvussa, FY9:n katkeavat simulaatiolukemat, fy5-5 `miksi`: sama voima on englanniksi 2,0 N ja suomeksi 1,96 N. Kuvat opettajalle NYT/UUSI.
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.

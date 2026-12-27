@@ -121,7 +121,7 @@
 | fy9-kaasut | Pressure, gases and the heat engine | 16 | on | on | on |
 | fy9-kokeellisuus | Experimental work and its evaluation | 15 | on | on | on |
 | fy9-lampo | Heat and changes of state | 15 | on | on | on |
-| fy9-liike | Motion as graphs | 13 | on | on | **ei**: julkaistut FI ja EN paljastavat kolme diaa eri vaiheissa |
+| fy9-liike | Motion as graphs | 13 | on | on | on |
 | fy9-magnetismi-valo | Magnetism, induction and light | 15 | on | on | on |
 | fy9-mittaaminen | Measurement, uncertainty and graphs | 16 | on | on | on |
 | fy9-moderni | Quantum phenomena, the nucleus and radiation | 15 | on | on | on |
