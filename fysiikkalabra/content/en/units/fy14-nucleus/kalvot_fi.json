@@ -141,7 +141,7 @@
      "f": "g1"
     },
     {
-     "p": "Tritium on **radioaktiivinen**, muut ovat **stabiileja**.",
+     "p": "Tritium on **radioaktiivinen**, muut ovat **pysyviä**.",
      "f": "g2"
     },
     {
@@ -256,7 +256,7 @@
   {
    "type": "tulkitse",
    "id": "nz",
-   "title": "Stabiileja ytimiä",
+   "title": "Pysyviä ytimiä",
    "left": [
     {
      "p": "Laske lyijy-208:n $N$ ja $N/Z$.",
@@ -291,7 +291,7 @@
      "f": "g1"
     },
     {
-     "p": "Raskaat ytimet tarvitsevat ylimääräisiä **neutroneja**. Lyijyä raskaammista yksikään ei ole täysin stabiili.",
+     "p": "Raskaat ytimet tarvitsevat ylimääräisiä **neutroneja**. Lyijyä raskaammista yksikään ei ole täysin pysyvä.",
      "f": "g2"
     }
    ],

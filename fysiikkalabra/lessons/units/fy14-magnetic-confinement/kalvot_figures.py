@@ -101,8 +101,9 @@ def mirror0():
     for x, ang, t in ((420, 18, r"\text{small}\ \theta"), (760, 72, r"\text{large}\ \theta")):
         dx, dy = 140 * math.cos(math.radians(ang)), 140 * math.sin(math.radians(ang))
         arrow(f, x, 220, x + dx, 220 - dy, COLD, 9, 28); plus(f, x, 220, 24)
-        tex(f, x + 20, 265, t, 40)
-    tex(f, 150, 40, r"B_{\max}", 42); tex(f, 1050, 40, r"B_{\max}", 42); tex(f, 600, 40, r"B_0,\ B_{\max} = 4B_0", 42, w=500)
+        f.line(x, 248, x, 385, MUTED, 2)
+        tex(f, x, 412, t, 42, w=240, h=50)
+    tex(f, 150, 40, r"B_{\max}", 42); tex(f, 1050, 40, r"B_{\max}", 42); tex(f, 600, 28, r"B_0", 42, w=100, h=56)
     return f.svg()
 
 

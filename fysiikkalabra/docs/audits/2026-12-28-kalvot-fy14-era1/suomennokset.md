@@ -32,7 +32,7 @@ Englanti on rakennettu sivun sisällöstä; suomi on uutta tekstiä. Pelkät kaa
 | 6 | Isotopes of hydrogen | Vedyn isotoopit |
 | 6 | **Isotopes**: same element, same $Z$, different $N$. | **Isotoopit**: sama alkuaine, sama $Z$, eri $N$. |
 | 6 | Deuterium and tritium are the fuel of fusion reactors. | Deuterium ja tritium ovat fuusioreaktorien polttoainetta. |
-| 6 | Tritium is **radioactive**; the others are **stable**. | Tritium on **radioaktiivinen**, muut ovat **stabiileja**. |
+| 6 | Tritium is **radioactive**; the others are **stable**. | Tritium on **radioaktiivinen**, muut ovat **pysyviä**. |
 | 6 | Why is there almost none in nature? Half of it decays in each **half-life**, $12.3$ years. | Miksi sitä ei ole juuri lainkaan luonnossa? Puolet siitä hajoaa jokaisessa **puoliintumisajassa**, $12{,}3$ vuodessa. |
 | 6 | About one hydrogen atom in 6400 on Earth is deuterium, so every litre (L) of water contains some. | Maapallolla noin yksi vetyatomi 6400:sta on deuteriumia, joten jokaisessa vesilitrassa (L) on sitä. |
 | 7 | What holds it together? | Mikä pitää sen koossa? |
@@ -52,13 +52,13 @@ Englanti on rakennettu sivun sisällöstä; suomi on uutta tekstiä. Pelkät kaa
 | 9 | $N > Z$: attraction without repulsion. | $N > Z$: vetoa ilman hylkimistä. |
 | 9 | $N < Z$: the nucleus stays light. | $N < Z$: ydin pysyy kevyenä. |
 | 9 | **B.** The next slides show it. | **B.** Seuraavat kalvot näyttävät sen. |
-| 10 | Stable nuclei | Stabiileja ytimiä |
+| 10 | Stable nuclei | Pysyviä ytimiä |
 | 10 | Calculate $N$ and $N/Z$ for lead-208. | Laske lyijy-208:n $N$ ja $N/Z$. |
 | 10 | $N = 208 - 82 = 126$ and $N/Z = 1.54$. | $N = 208 - 82 = 126$ ja $N/Z = 1{,}54$. |
 | 11 | Neighbours and everyone | Naapurit ja kaikki muut |
 | 11 | Each nucleon is held only by its **nearest neighbours**. | Kutakin nukleonia pitävät kiinni vain sen **lähimmät naapurit**. |
 | 11 | Each proton is pushed by **every other proton**. | Jokaista protonia työntävät **kaikki muut protonit**. |
-| 11 | Heavy nuclei need extra **neutrons**. Above lead, none is fully stable. | Raskaat ytimet tarvitsevat ylimääräisiä **neutroneja**. Lyijyä raskaammista yksikään ei ole täysin stabiili. |
+| 11 | Heavy nuclei need extra **neutrons**. Above lead, none is fully stable. | Raskaat ytimet tarvitsevat ylimääräisiä **neutroneja**. Lyijyä raskaammista yksikään ei ole täysin pysyvä. |
 | 12 | How dense is a nucleus? | Kuinka tiheä ydin on? |
 | 12 | Iron-56, $^{56}_{26}\text{Fe}$: $m = 9.29 \cdot 10^{-26}\,\text{kg}$, $R = r_0 A^{1/3}$ and $r_0 = 1.2\,\text{fm}$. | Rauta-56, $^{56}_{26}\text{Fe}$: $m = 9{,}29 \cdot 10^{-26}\,\text{kg}$, $R = r_0 A^{1/3}$ ja $r_0 = 1{,}2\,\text{fm}$. |
 | 12 | Find $Z$, $N$, the radius and the density. | Määritä $Z$, $N$, säde ja tiheys. |

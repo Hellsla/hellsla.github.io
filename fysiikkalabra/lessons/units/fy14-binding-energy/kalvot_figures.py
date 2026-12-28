@@ -129,5 +129,15 @@ def calc():
     return f.svg()
 
 
+def qbars():
+    """The page's chart with the fission panel's Q moved clear of the column's number."""
+    s = unwrapped("qbars")()
+    for a, b in (('viewBox="0 0 600 400"', 'viewBox="0 0 640 400"'), ('x2="570" y2="125"', 'x2="610" y2="125"'),
+                 ('M560,125 V105', 'M600,125 V105'), ('x="564" y="99.5"', 'x="610" y="99.5"')):
+        assert a in s, a
+        s = s.replace(a, b)
+    return s
+
+
 FIGURES = {"pmass": pmass, "tea": tea, "unit": unit, "he4": he4, "twofe": twofe, "curve": curve, "curve-fe": curve_fe, "meitner": meitner, "calc": calc,
-           "ladder": unwrapped("ladder"), "qbars": unwrapped("qbars")}
+           "ladder": unwrapped("ladder"), "qbars": qbars}

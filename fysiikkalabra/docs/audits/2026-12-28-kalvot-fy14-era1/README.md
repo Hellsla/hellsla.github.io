@@ -31,4 +31,4 @@ Tiede- tai visuaalista arviota riippumattomalla agentilla ei ole tehty.
 - Joillakin ennustekalvoilla kuva on pienehkö, koska vaihtoehdot vievät tilaa.
 
 ## Epävarmat suomennokset
-stabiili, Q-arvo, ruuviviiva, magneettinen peili, Lorentzin voima, häviökartio, säteilyvyö, torus, ajautuminen, koossapito, epävakaus (ei esiinny sivuston teksteissä) sekä kallistuskulma (= pitch angle; löytyy sivustolta, mutta ehkä muussa merkityksessä) ja gyrosäde (vain muistiinpanoissa).
+Q-arvo, ruuviviiva, magneettinen peili, Lorentzin voima, häviökartio, säteilyvyö, torus, ajautuminen, koossapito, epävakaus (ei esiinny sivuston teksteissä) sekä kallistuskulma (= pitch angle; löytyy sivustolta, mutta ehkä muussa merkityksessä) ja gyrosäde (vain muistiinpanoissa).

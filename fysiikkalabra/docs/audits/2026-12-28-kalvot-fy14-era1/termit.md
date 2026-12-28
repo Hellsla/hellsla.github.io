@@ -21,7 +21,7 @@ Lähde = sivuston suomenkielinen tiedosto, jossa sana esiintyy (haku, ei pariksi
 | half-life | puoliintumisaika | Ydin 6 | `content/fi/FY8/fy8-11/exercises/solutions.md` |
 | repulsion | hylkiminen | Ydin 7, Ydin 11, Ydin 16 | `content/fi/FY6/sovella/review/packet-developer.md` |
 | range | kantama | Ydin 8 | `content/fi/FY8/fy8-11/exercises/solutions.md` |
-| stable | stabiili | Ydin 10, Ydin 11 | epävarma: sivustolla ei esiinny |
+| stable | pysyvä | Ydin 10, Ydin 11 | `content/fi/FY8/` (”pysyvä ydin”) |
 | density | tiheys | Ydin 12, Ydin 13 | `content/fi/FY1/fy1-3/exercises/solutions.md` |
 | radius | säde | Ydin 12, Ydin 13, Koossapito 3, Koossapito 6, Koossapito 7, Koossapito 8 | `content/fi/FY1/fy1-1/exercises/solutions.md` |
 | fusion | fuusio | Ydin 16, Sidos 1, Sidos 9, Sidos 12, Sidos 15 | `content/fi/FY1/fy1-1/lesson.md` |
