@@ -939,7 +939,7 @@
   },
   {
     "term": "mooli",
-    "definition": "Ainemäärän yksikkö mol. Yksi mooli ainetta sisältää 6,022 · 10²³ hiukkasta, ja tätä lukua sanotaan Avogadron vakioksi.",
+    "definition": "Ainemäärän yksikkö mol. Yksi mooli ainetta sisältää 6,022 · 10²³ hiukkasta, ja tämä hiukkasten lukumäärä moolia kohti on Avogadron vakio.",
     "lessons": [
       "fy3-10",
       "ke1-7"

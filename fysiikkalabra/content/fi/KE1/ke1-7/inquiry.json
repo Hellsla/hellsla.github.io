@@ -10,7 +10,7 @@
     "Atomin rakenne ja atomimassa (luku *Atomin rakenne ja elektronikuorimalli*)",
     "Alkuaineen merkit ja jaksollinen järjestelmä (luku *Jaksollinen järjestelmä kemiallisen päättelyn apuna*)",
     "Puhdas aine, alkuaine ja yhdiste (luku *Puhtaat aineet ja seokset*)",
-    "Ioni on atomi, jolla on sähkövaraus (yläkoulu)",
+    "Ioni on atomi tai atomiryhmä, jolla on sähkövaraus (yläkoulu)",
     "Suure ja yksikkö sekä kymmenpotenssit (yläkoulu)"
   ],
   "activities": [
@@ -97,7 +97,7 @@
         },
         {
           "text": "Näytteiden koko ratkaisee atomien määrän.",
-          "feedback": "Rautakuutio on pienempi kuin alumiinikuutio, mutta lukumäärän ratkaisee massa jaettuna atomin massalla, ei tilavuus."
+          "feedback": "Samassa massassa rautaa on pienempi tilavuus kuin alumiinia, mutta lukumäärän ratkaisee massa jaettuna atomin massalla, ei tilavuus."
         }
       ]
     },
@@ -116,7 +116,7 @@
       "type": "experiment",
       "core": true,
       "title": "Koe 1: sama massa, eri aineet",
-      "intro": "Testaa ennustettasi. Massa on $10\\,\\text{g}$ ja oikealla vaa'alla on vettä. Vaihda vasemman vaa'an ainetta ja kirjaa ainakin alumiini ja rauta.",
+      "intro": "Testaa ennustettasi. Ainemäärä kertoo hiukkasten lukumäärän mooleina (mol). Massa on $10\\,\\text{g}$ ja oikealla vaa'alla on vettä. Vaihda vasemman vaa'an ainetta ja kirjaa ainakin alumiini ja rauta.",
       "initial": {
         "tila": "m",
         "m": 10,
@@ -160,7 +160,7 @@
         },
         {
           "key": "N23",
-          "label": "N (10²³)",
+          "label": "$N$ $(10^{23})$",
           "decimals": 2
         }
       ],
@@ -227,7 +227,7 @@
       ],
       "title": "Johtopäätös",
       "prompt": "Kirjoita kahdella tai kolmella lauseella, mitä taulukoistasi voi päätellä massan, ainemäärän ja hiukkasten lukumäärän yhteydestä.",
-      "model": "Kun massa oli sama, ainemäärä ja atomien lukumäärä riippuivat aineesta: kevyempien hiukkasten aineessa hiukkasia oli enemmän. Kun ainemäärä oli sama, hiukkasia oli yhtä monta, mutta massat erosivat moolimassan mukaan. Massa ja lukumäärä liittyvät toisiinsa moolimassan kautta. Lukemat ovat simulaation laskemia mallin arvoja.",
+      "model": "Kun massa oli sama, ainemäärä ja hiukkasten lukumäärä riippuivat aineesta: kevyempien hiukkasten aineessa hiukkasia oli enemmän. Kun ainemäärä oli sama, hiukkasia oli yhtä monta, mutta massat erosivat moolimassan mukaan. Massa ja lukumäärä liittyvät toisiinsa moolimassan kautta. Lukemat ovat simulaation laskemia mallin arvoja.",
       "criteria": [
         "Vertasin ainemäärää tai lukumäärää, kun massa pysyi samana.",
         "Vertasin massoja, kun ainemäärä pysyi samana.",
@@ -268,16 +268,16 @@
       "type": "choice",
       "optional": true,
       "title": "Etsi virhe",
-      "prompt": "Opiskelija laskee kalsiumhydroksidin $\\ce{Ca(OH)2}$ moolimassan näin. Missä virhe on? $$\\begin{aligned} M &= 40{,}08 + 16{,}00 \\\\ &\\quad + 1{,}008 \\\\ &= 57{,}09\\,\\text{g/mol} \\end{aligned}$$",
+      "prompt": "Opiskelija laskee alumiinihydroksidin $\\ce{Al(OH)3}$ moolimassan näin. Missä virhe on? $$\\begin{aligned} M &= 26{,}98 + 16{,}00 \\\\ &\\quad + 1{,}008 \\\\ &= 43{,}99\\,\\text{g/mol} \\end{aligned}$$",
       "choices": [
         {
-          "text": "Sulkujen alaindeksi 2 jäi huomioimatta.",
-          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} M &= 40{,}08 + 2 \\cdot 17{,}008 \\\\ &\\approx 74{,}10\\,\\text{g/mol} \\end{aligned}$$.",
+          "text": "Sulkujen alaindeksi 3 jäi huomioimatta.",
+          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} M &= 26{,}98 + 3 \\cdot 17{,}008 \\\\ &\\approx 78{,}00\\,\\text{g/mol} \\end{aligned}$$.",
           "correct": true
         },
         {
-          "text": "Kalsiumin moolimassa pitää kertoa kahdella.",
-          "feedback": "Kalsiumia on kaavassa yksi atomi. Alaindeksi 2 on sulkujen jälkeen ja koskee vain sulkujen sisällä olevia atomeja."
+          "text": "Alumiinin moolimassa pitää kertoa kolmella.",
+          "feedback": "Alumiinia on kaavassa yksi atomi. Alaindeksi 3 on sulkujen jälkeen ja koskee vain sulkujen sisällä olevia atomeja."
         },
         {
           "text": "Moolimassat olisi pitänyt kertoa keskenään.",

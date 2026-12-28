@@ -139,9 +139,9 @@
     {
       "id": "ke1-7-L2-01",
       "level": 2,
-      "text": "Kuinka monta vesimolekyyliä on $36{,}0\\,\\text{g}$:ssa vettä?",
-      "answer": 1.2e+24,
-      "unit": "",
+      "text": "Kuinka monta grammaa vettä sisältää $1{,}20 \\cdot 10^{24}$ molekyyliä?",
+      "answer": 35.9,
+      "unit": "g",
       "tolerance": 0.02,
       "core": true
     },
@@ -213,7 +213,7 @@
     {
       "id": "ke1-7-L3-01",
       "level": 3,
-      "text": "Alkuainenäytteen, jonka ainemäärä on $0{,}150\\,\\text{mol}$, massa on $8{,}38\\,\\text{g}$. Laske moolimassa ja päättele alkuaine jaksollisen järjestelmän avulla. Ilmoita moolimassa.",
+      "text": "Alkuainenäytteessä atomien ainemäärä on $0{,}150\\,\\text{mol}$, ja näytteen massa on $8{,}38\\,\\text{g}$. Päättele alkuaine jaksollisen järjestelmän avulla. Ilmoita vastaukseksi moolimassa.",
       "answer": 55.9,
       "unit": "g/mol",
       "tolerance": 0.01,
@@ -236,7 +236,7 @@
     {
       "id": "ke1-7-L3-03",
       "level": 3,
-      "text": "Haluat arvioida, montako molekyyliä yhdessä vesipisarassa on, kun käytössäsi on tippapullo ja keittiövaaka, joka näyttää massan $0{,}1\\,\\text{g}$:n tarkkuudella. a) Suunnittele mittaus niin, että vaaka riittää. b) Esimerkkiaineisto: $100$ pisaran massa on $4{,}5\\,\\text{g}$. Kuinka monta molekyyliä on yhdessä pisarassa? Kirjoita b-kohdan vastaus kenttään.",
+      "text": "Haluat arvioida, montako molekyyliä yhdessä vesipisarassa on, kun käytössäsi on tippapullo ja keittiövaaka, joka näyttää massan $0{,}1\\,\\text{g}$:n tarkkuudella. a) Perustele, miksi vaa'alla punnitaan $100$ pisaraa eikä yhtä, ja kerro, miten astian massa otetaan huomioon. b) Esimerkkiaineisto: $100$ pisaran massa on $4{,}5\\,\\text{g}$. Kuinka monta molekyyliä on yhdessä pisarassa? Kirjoita b-kohdan vastaus kenttään.",
       "answer": 1.5e+21,
       "unit": "",
       "tolerance": 0.03,

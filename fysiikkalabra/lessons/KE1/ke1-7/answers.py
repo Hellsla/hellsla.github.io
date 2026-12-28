@@ -1,5 +1,5 @@
 """Every numeric answer in exercises.json for ke1-7, computed from the task data (python -I answers.py).
-Atomic masses: IUPAC standard values as in the YTL/MAOL tables. Prints {exercise id: number} as JSON on the last line."""
+Atomic masses: IUPAC standard values; MAOL comparison open. Prints {exercise id: number} as JSON on the last line."""
 import json
 
 AR = {"H": 1.008, "C": 12.01, "O": 16.00, "Na": 22.99, "Al": 26.98, "S": 32.06, "Cl": 35.45, "Ca": 40.08, "Fe": 55.85, "Cu": 63.55}  # g/mol
@@ -13,7 +13,7 @@ a["ke1-7-L1-04"] = 0.250 * M(Ca=1, C=1, O=3)                           # m(CaCO3
 a["ke1-7-L1-05"] = 0.30 * NA                                           # N(H2O) = 0,30 mol · N_A = 1,807e23 -> 1,8e23
 a["ke1-7-L1-06"] = 12 + 22 + 11                                        # atoms in one C12H22O11 molecule = 45
 # Level 2
-a["ke1-7-L2-01"] = 36.0 / M(H=2, O=1) * NA                             # molecules in 36,0 g water = 1,998 mol · N_A = 1,203e24
+a["ke1-7-L2-01"] = 1.20e24 / NA * M(H=2, O=1)                          # mass of 1,20e24 water molecules = 1,993 mol · 18,016 g/mol = 35,90 g
 a["ke1-7-L2-02"] = 0.250 / M(C=6, H=8, O=6) * NA                       # 250 mg = 0,250 g ascorbic acid: n = 1,420e-3 mol, N = 8,55e20
 a["ke1-7-L2-03"] = (18.0 / M(H=2, O=1)) / (18.0 / M(C=1, O=2))         # equal masses: N ratio H2O/CO2 = M(CO2)/M(H2O) = 2,443
 a["ke1-7-L2-04"] = 14.8 / M(Ca=1, O=2, H=2) * 2 * NA                   # O atoms in 14,8 g Ca(OH)2 = 2·0,1997 mol·N_A = 2,406e23

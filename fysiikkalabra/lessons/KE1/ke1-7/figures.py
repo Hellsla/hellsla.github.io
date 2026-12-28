@@ -61,9 +61,11 @@ def maarat():
             f.path(f"M{x},{y - 16} C{x + 8},{y - 16} {x + 11},{y - 2} {x + 11},{y + 3} A11,11 0 0 1 {x - 11},{y + 3} C{x - 11},{y - 2} {x - 8},{y - 16} {x},{y - 16} Z", WHITE, INK, 2)
     f.path("M436,100 V212 Q436,226 450,226 H550 Q564,226 564,212 V100", GLASS, INK, 3)
     f.rect(430, 88, 140, 16, ALUMINIUM, INK, 2.5, 4)
-    for k in range(230):
-        x = 445 + H.rnd(k, 3) * 110; y = 118 + H.rnd(k + 700, 3) * 100
-        f.circle(x, y, 3, COLD)
+    for row in range(11):                                    # staggered grid with a small jitter: no two dots touch
+        for col in range(11):
+            k = row * 11 + col
+            x = 445 + 10 * col + 5 * (row % 2) + (H.rnd(k, 3) - 0.5) * 2.4; y = 118 + 9.8 * row + (H.rnd(k + 700, 3) - 0.5) * 2.4
+            f.circle(x, y, 3, COLD)
     for cx, name, val in ((100, r"\text{pari}", "2"), (300, r"\text{tusina}", "12"), (500, r"\text{mooli}", r"6{,}022 \cdot 10^{23}")):
         f.tex(cx, 254, name, "middle", w=150)
         f.tex(cx, 294, val, "middle", w=190)
@@ -79,14 +81,17 @@ def muunto():
     f.path(f"M{100 - 32},{y - 8} L{100 - 24},{y - 52} H{100 + 24} L{100 + 32},{y - 8} Z", SAND, INK, 2.5)
     f.circle(300, y + 6, 52, SAND_LIGHT, INK, 2.5)
     f.tex(300, y + 6, r"1\,\text{mol}", "middle", w=100)
-    for k in range(26):
-        x = 500 + (H.rnd(k, 9) - 0.5) * 100; yy = y + 6 + (H.rnd(k + 90, 9) - 0.5) * 100
-        f.circle(x, yy, 8, COLD, INK, 2)
+    for row, n_ in enumerate((3, 4, 5, 4, 3)):              # separate particles: centres at least 19 apart, r 8
+        for col in range(n_):
+            k = row * 5 + col
+            x = 500 + 25 * (col - (n_ - 1) / 2) + (H.rnd(k, 9) - 0.5) * 5
+            yy = y + 6 + 23 * (row - 2) + (H.rnd(k + 90, 9) - 0.5) * 4
+            f.circle(x, yy, 8, COLD, INK, 2)
     for x1, x2 in ((150, 236), (362, 436)):
-        f.arrow(x1, y - 66, x2, y - 66, INK, 3, 15)
+        f.arrow(x1, y - 58, x2, y - 58, INK, 3, 15)
         f.arrow(x2, y + 90, x1, y + 90, INK, 3, 15)
-    f.tex(193, y - 88, r": M", "middle", size=28, w=100)
-    f.tex(399, y - 88, r"\cdot\, N_\mathrm{A}", "middle", size=28, w=100)
+    f.tex(193, y - 90, r": M", "middle", size=28, w=100)
+    f.tex(399, y - 90, r"\cdot\, N_\mathrm{A}", "middle", size=28, w=100)
     f.tex(193, y + 120, r"\cdot\, M", "middle", size=28, w=100)
     f.tex(399, y + 120, r": N_\mathrm{A}", "middle", size=28, w=100)
     for x, a, b in ((100, r"m", r"\text{massa}"), (300, r"n", r"\text{ainemäärä}"), (500, r"N", r"\text{lukumäärä}")):
@@ -95,30 +100,56 @@ def muunto():
     return f.svg()
 
 
+def heap(f, cx, base, half, height, fill, crystal):
+    """A heap with a smooth, even top; crystals cover it row by row to the edges (`crystal` draws one)."""
+    top = lambda t: base - height * (1 - t * t) ** 1.25
+    pts = " ".join(f"L{cx + half * i / 20:.1f},{top(i / 20):.1f}" for i in range(-19, 21))
+    f.path(f"M{cx - half},{base} {pts} Z", fill, METAL_EDGE, 2)
+    row, y = 0, base - 5.0
+    while y > base - height + 3:
+        t_max = math.sqrt(max(0.0, 1 - ((base - y) / height) ** 0.8))
+        x, col = cx - half * t_max + 5 + 4 * (row % 2), 0
+        while x <= cx + half * t_max - 4:
+            k = row * 60 + col
+            crystal(x + (H.rnd(k, 5) - 0.5) * 3, y + (H.rnd(k + 500, 5) - 0.5) * 3, H.rnd(k + 900, 5))
+            x += 9; col += 1
+        y -= 8; row += 1
+    f.path(f"M{cx - half},{base} {pts}", stroke=INK, w=2.5)
+    f.line(cx - half - 8, base, cx + half + 8, base, INK, 2.5)
+
+
 def moolit():
-    f = Fig("ke17-moolit", 474, "Yksi mooli neljää ainetta vierekkäin. Vettä on 18,02 g, hiiltä 12,01 g, ruokasuolaa 58,44 g ja sokeria "
+    f = Fig("ke17-moolit", 510, "Yksi mooli neljää ainetta vierekkäin. Vettä on 18,02 g, hiiltä 12,01 g, ruokasuolaa 58,44 g ja sokeria "
             "342,3 g. Jokaisessa on yhtä monta hiukkasta (vesimolekyyliä, hiiliatomia, kaavayksikköä, sokerimolekyyliä), mutta "
-            "massat ovat erilaiset. Kasat ovat havainnekuvia, eivät mittakaavassa.")
+            "massat ovat erilaiset. Lasi ja kasat ovat havainnekuvia, eivät mittakaavassa.")
+    f.defs_add(f'<linearGradient id="ke17m-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{WATER_LIGHT}"/><stop offset="1" stop-color="{WATER}"/></linearGradient>'
+               f'<linearGradient id="ke17m-white" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{WHITE}"/><stop offset="1" stop-color="{ALUMINIUM}"/></linearGradient>')
     f.line(300, 20, 300, 414, RULE, 2, "6 6"); f.line(20, 221, 580, 221, RULE, 2, "6 6")
-    f.path("M118,60 L128,142 Q130,148 138,148 H162 Q170,148 172,142 L182,60 Z", GLASS)
-    f.path("M124,106 H176 L172,142 Q170,146 162,146 H138 Q130,146 128,142 Z", WATER_LIGHT)
-    f.path("M118,60 L128,142 Q130,148 138,148 H162 Q170,148 172,142 L182,60", stroke=INK, w=3)
-    f.path("M405,148 L425,118 L450,100 L472,116 L492,148 Z", INK)
-    f.path("M430,148 L446,128 L466,148 Z", MUTED)
-    for dx, h in ((0, 70),):
-        f.path(f"M90,364 Q128,{364 - h} 150,{364 - h} Q172,{364 - h} 210,364 Z", WHITE, INK, 2.5)
-    for k in range(40):
-        x = 112 + H.rnd(k, 5) * 76; y = 362 - H.rnd(k + 60, 5) * 56 * (1 - abs(x - 150) / 70)
-        f.rect(x, y - 5, 5, 5, GLASS, METAL_EDGE, 1)
-    f.path("M340,364 Q392,236 450,250 Q508,236 560,364 Z", WHITE, INK, 2.5)
-    for k in range(120):
-        x = 360 + H.rnd(k, 8) * 180; y = 362 - H.rnd(k + 60, 8) * 90 * (1 - abs(x - 450) / 130)
-        f.rect(x, y - 5, 5, 5, SAND_LIGHT, GRAIN, 1)
+    glass = "M112,50 L124,140 Q126,148 134,148 H166 Q174,148 176,140 L188,50"
+    f.path(glass + " Z", GLASS)
+    f.path("M118,95 Q134,89 150,95 T182,95 L176,140 Q174,146 166,146 H134 Q126,146 124,140 Z", "url(#ke17m-water)")
+    f.path(glass, stroke=INK, w=3)
+    f.path("M121,60 L130,132", stroke=WHITE, w=4, extra='stroke-opacity="0.8" stroke-linecap="round"')
+    for d, fill in (("M398,148 L406,126 L424,116 L446,124 L448,148 Z", INK),
+                    ("M446,148 L452,122 L476,112 L496,128 L502,148 Z", INK),
+                    ("M420,120 L430,96 L452,86 L470,98 L474,113 L452,122 L446,124 L424,116 Z", INK)):
+        f.path(d, fill, INK, 2.5)
+    f.path("M440,126 L452,120 L458,147 L440,147 Z", INK)                # closes the gap between the lumps
+    for d in ("M406,126 L424,116 L430,134 L412,140 Z", "M452,122 L476,112 L478,130 L462,136 Z", "M430,96 L452,86 L450,104 L436,108 Z"):
+        f.path(d, IRON)
+    for x1, y1, x2, y2 in ((409, 129, 421, 122), (456, 123, 471, 117), (434, 99, 447, 93)):
+        f.line(x1, y1, x2, y2, ALUMINIUM, 2.5)
+    f.line(388, 148, 512, 148, INK, 2.5)
+    heap(f, 150, 364, 64, 56, "url(#ke17m-white)",
+         lambda x, y, r: f.rect(x - 2.5, y - 2.5, 5, 5, WHITE, METAL_EDGE, 1))
+    heap(f, 450, 364, 116, 104, "url(#ke17m-white)",
+         lambda x, y, r: f.path(f"M{x - 4:.1f},{y - 1 - 2 * r:.1f} L{x + 1:.1f},{y - 4:.1f} L{x + 4:.1f},{y - 1 + 2 * r:.1f} L{x - 1:.1f},{y + 3:.1f} Z", GLASS, METAL_EDGE, 1))
     for cx, y, name, mass in ((150, 172, r"\text{vesi}", r"18{,}02\,\text{g}"), (450, 172, r"\text{hiili}", r"12{,}01\,\text{g}"),
                               (150, 388, r"\text{ruokasuola}", r"58{,}44\,\text{g}"), (450, 388, r"\text{sokeri}", r"342{,}3\,\text{g}")):
         f.tex(cx, y, name, "middle", w=170)
         f.tex(cx, y + 30, mass, "middle", w=170)
     f.tex(300, 454, r"\text{kussakin } 1\,\text{mol hiukkasia}", "middle", w=400)
+    f.tex(300, 490, r"\text{ei mittakaavassa}", "middle", MUTED, w=260)
     return f.svg()
 
 
@@ -150,7 +181,8 @@ def mn_kuvaaja():
             "suoralla. Ruudukon väli on 0,10 mol ja 5 g.")
     ax = Axes(f, (96, 300), (470, 60), x=(0, 0.5), y=(0, 30), xticks=[0.1, 0.2, 0.3, 0.4, 0.5], yticks=[5, 10, 15, 20, 25, 30],
               xlabel=r"n\ (\text{mol})", ylabel=r"m\ (\text{g})", xfmt=lambda v: f"{v:.1f}".replace(".", "{,}"))
-    ax.line([(0, 0), (0.45, 0.45 * 63.55)], HEAT, 3)
+    ax.line([(0, 0), (0.4, 0.4 * 63.55)], HEAT, 3)
+    ax.line([(0.4, 0.4 * 63.55), (0.45, 0.45 * 63.55)], HEAT, 3, "6 6")
     for n_ in (0.1, 0.2, 0.3, 0.4):
         ax.point(n_, n_ * 63.55, HEAT)
     return f.svg()

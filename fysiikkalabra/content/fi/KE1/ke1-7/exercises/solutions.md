@@ -10,7 +10,7 @@
 
 ## ke1-7-L1-02
 **Kysytty:** happikaasun moolimassa
-**Periaate:** Moolimassa on yhden moolin hiukkasia massa, ja happikaasun hiukkanen on kahden atomin molekyyli.
+**Periaate:** Moolimassa on massa, joka on yhdellä moolilla hiukkasia, ja happikaasun hiukkanen on kahden atomin molekyyli.
 **Mallivastaus:** Happikaasu koostuu $\ce{O2}$-molekyyleistä, joissa on kaksi happiatomia. Siksi $M(\ce{O2}) = 2 \cdot 16{,}00\,\text{g/mol}$ eli $32{,}00\,\text{g/mol}$.
 
 ## ke1-7-L1-03
@@ -41,7 +41,7 @@
 **Muunnokset:** Ei tarvita: ainemäärä on mooleina.
 **Sijoitus:** $N = 0{,}30\,\text{mol} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} = 1{,}8066 \cdot 10^{23}$
 **Vastaus:** $1{,}8 \cdot 10^{23}$ molekyyliä, kaksi merkitsevää numeroa kuten ainemäärässä.
-**Järkevyys:** Kolmasosa moolista on noin $2 \cdot 10^{23}$ molekyyliä, ja $0{,}30$ on vähän tätä pienempi.
+**Järkevyys:** Kolmasosa moolista on noin $2 \cdot 10^{23}$ molekyyliä, ja $0{,}30\,\text{mol}$ on hieman alle kolmasosa moolista.
 
 ## ke1-7-L1-06
 **Annettu:** sakkaroosin kaava $\ce{C12H22O11}$
@@ -64,14 +64,15 @@
 **Mallivastaus:** Mooli on ainemäärän yksikkö: $1\,\text{mol}$ sisältää $6{,}022 \cdot 10^{23}$ hiukkasta. Se ei ole hiukkanen, massa eikä tilavuus.
 
 ## ke1-7-L2-01
-**Annettu:** $m = 36{,}0\,\text{g}$ vettä; $M(\ce{H}) = 1{,}008$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
-**Kysytty:** molekyylien lukumäärä $N$
-**Periaate:** Ensin massasta ainemäärä moolimassan avulla, sitten ainemäärästä lukumäärä Avogadron vakiolla.
-**Kaava:** $n = \dfrac{m}{M}$ ja $N = n N_\mathrm{A} = \dfrac{m N_\mathrm{A}}{M}$
-**Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
-**Sijoitus:** $N = \dfrac{36{,}0\,\text{g} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol}}{18{,}016\,\text{g/mol}} = 1{,}203 \cdot 10^{24}$
-**Vastaus:** $1{,}20 \cdot 10^{24}$ molekyyliä, kolme merkitsevää numeroa kuten massassa.
-**Järkevyys:** $36\,\text{g}$ on kaksi moolia vettä, joten molekyylejä on noin $2 \cdot 6 \cdot 10^{23}$.
+**Annettu:** $N = 1{,}20 \cdot 10^{24}$ vesimolekyyliä; $M(\ce{H}) = 1{,}008$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
+**Kysytty:** veden massa $m$ grammoina
+**Periaate:** Ensin lukumäärästä ainemäärä Avogadron vakiolla, sitten ainemäärästä massa veden moolimassan avulla.
+**Kaava:** $n = \dfrac{N}{N_\mathrm{A}}$ ja $m = n M = \dfrac{N M}{N_\mathrm{A}}$
+**Muunnokset:** Ei tarvita: moolimassa on yksikössä $\text{g/mol}$, joten massa saadaan grammoina.
+**Sijoitus:** $m = \dfrac{1{,}20 \cdot 10^{24} \cdot 18{,}016\,\text{g/mol}}{6{,}022 \cdot 10^{23}\,\text{1/mol}} = 35{,}90\,\text{g}$
+**Vastaus:** $35{,}9\,\text{g}$, kolme merkitsevää numeroa kuten molekyylien lukumäärässä.
+**Järkevyys:** $1{,}2 \cdot 10^{24}$ molekyyliä on noin kaksi moolia, ja kaksi moolia vettä painaa noin $36\,\text{g}$.
+
 
 ## ke1-7-L2-02
 **Annettu:** $m = 250\,\text{mg}$ askorbiinihappoa $\ce{C6H8O6}$; $M(\ce{C}) = 12{,}01$, $M(\ce{H}) = 1{,}008$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
@@ -80,7 +81,7 @@
 **Kaava:** $n = \dfrac{m}{M}$ ja $N = n N_\mathrm{A} = \dfrac{m N_\mathrm{A}}{M}$
 **Muunnokset:** $250\,\text{mg} = 0{,}250\,\text{g}$
 **Sijoitus:** $M = 6 \cdot 12{,}01 + 8 \cdot 1{,}008 + 6 \cdot 16{,}00 = 176{,}124\,\text{g/mol}$ ja $N = \dfrac{0{,}250\,\text{g} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol}}{176{,}124\,\text{g/mol}} = 8{,}548 \cdot 10^{20}$
-**Vastaus:** $8{,}55 \cdot 10^{20}$ molekyyliä, kolme merkitsevää numeroa kuten massassa.
+**Vastaus:** $8{,}55 \cdot 10^{20}$ molekyyliä, kolme merkitsevää numeroa. Massan $250\,\text{mg}$ loppunolla on tässä luettu merkitseväksi, koska tabletin sisältö ilmoitetaan milligramman tarkkuudella.
 **Järkevyys:** $0{,}25\,\text{g}$ on noin $1{,}4$ tuhannesosaa moolista, ja siinä on noin $10^{21}$ molekyyliä.
 
 ## ke1-7-L2-03
@@ -109,7 +110,7 @@
 **Periaate:** Kidevesi kuuluu aineen moolimassaan, ja yhtä kaavayksikköä kohti on viisi vesimolekyyliä.
 **Kaava:** $n = \dfrac{m}{M}$ ja $n_\mathrm{v} = n \cdot 5 = \dfrac{m}{M} \cdot 5$
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
-**Sijoitus:** $M(\ce{CuSO4}) = 159{,}61\,\text{g/mol}$ ja $5 M(\ce{H2O}) = 90{,}08\,\text{g/mol}$, joten $M = 249{,}69\,\text{g/mol}$ ja $n_\mathrm{v} = \dfrac{5 \cdot 12{,}5\,\text{g}}{249{,}69\,\text{g/mol}} = 0{,}2503\,\text{mol}$
+**Sijoitus:** $M(\ce{CuSO4}) = 63{,}55 + 32{,}06 + 4 \cdot 16{,}00 = 159{,}61\,\text{g/mol}$ ja $5 M(\ce{H2O}) = 5 \cdot 18{,}016 = 90{,}08\,\text{g/mol}$, joten $M = 249{,}69\,\text{g/mol}$ ja $n_\mathrm{v} = \dfrac{5 \cdot 12{,}5\,\text{g}}{249{,}69\,\text{g/mol}} = 0{,}2503\,\text{mol}$
 **Vastaus:** $0{,}250\,\text{mol}$, kolme merkitsevää numeroa kuten massassa.
 **Järkevyys:** Vettä on moolimassasta yli kolmannes, ja $5 \cdot 0{,}05 = 0{,}25$ moolia.
 
@@ -149,25 +150,27 @@
 **Periaate:** Moolissa on Avogadron vakion verran kappaleita, ja kokonaismassa on kappaleiden lukumäärä kertaa yhden massa.
 **Kaava:** $N = n N_\mathrm{A}$ ja $m = N m_1 = n N_\mathrm{A} m_1$
 **Muunnokset:** $25\,\text{mg} = 25 \cdot 10^{-6}\,\text{kg}$
-**Sijoitus:** $N = 1\,\text{mol} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol}$ ja $m = 6{,}022 \cdot 10^{23} \cdot 25 \cdot 10^{-6}\,\text{kg}$, josta $m = 1{,}5055 \cdot 10^{19}\,\text{kg}$
-**Vastaus:** $1{,}5 \cdot 10^{19}\,\text{kg}$, kaksi merkitsevää numeroa kuten jyvän massassa. Moolin suuruus näyttää, että moolia käytetään vain hiukkasille.
+**Sijoitus:** $N = 1\,\text{mol} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} = 6{,}022 \cdot 10^{23}$
+
+$m = 6{,}022 \cdot 10^{23} \cdot 25 \cdot 10^{-6}\,\text{kg} = 1{,}5055 \cdot 10^{19}\,\text{kg}$
+**Vastaus:** $1{,}5 \cdot 10^{19}\,\text{kg}$, kaksi merkitsevää numeroa kuten jyvän massassa. Massa on niin valtava, että moolia käytetään vain hiukkasten laskemiseen.
 **Järkevyys:** $6 \cdot 10^{23}$ jyvää, kukin noin $2{,}5 \cdot 10^{-5}\,\text{kg}$, on noin $1{,}5 \cdot 10^{19}\,\text{kg}$.
 
 ## ke1-7-L3-03
 **Annettu:** $100$ pisaran massa $4{,}5\,\text{g}$ (esimerkkiaineisto); $M(\ce{H2O}) = 18{,}016\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
 **Kysytty:** yhden pisaran molekyylien lukumäärä $N$
-**Periaate:** a) Yhden pisaran massa on vaakaa pienempi, joten punnitaan monta pisaraa kerralla, esimerkiksi $100$ pisaraa tyhjässä kupissa: vähennetään kupin massa ja jaetaan pisaroiden lukumäärällä. b) Yhden pisaran massasta saadaan ainemäärä ja lukumäärä.
+**Periaate:** a) Yhden pisaran massa on pienempi kuin vaa'an lukematarkkuus $0{,}1\,\text{g}$, joten punnitaan monta pisaraa kerralla, esimerkiksi $100$ pisaraa tyhjässä kupissa: vähennetään kupin massa ja jaetaan pisaroiden lukumäärällä. b) Yhden pisaran massasta saadaan ainemäärä ja lukumäärä.
 **Kaava:** $m_1 = \dfrac{m}{100}$ ja $N = \dfrac{m_1}{M} N_\mathrm{A}$
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $m_1 = \dfrac{4{,}5\,\text{g}}{100} = 0{,}045\,\text{g}$ ja $N = \dfrac{0{,}045\,\text{g}}{18{,}016\,\text{g/mol}} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} = 1{,}504 \cdot 10^{21}$
 **Vastaus:** $1{,}5 \cdot 10^{21}$ molekyyliä, kaksi merkitsevää numeroa kuten massassa $4{,}5\,\text{g}$. Mitä enemmän pisaroita punnitaan kerralla, sitä pienempi on vaa'an näytön vaikutus tulokseen.
-**Järkevyys:** $0{,}045\,\text{g}$ on noin kaksi tuhannesosaa moolista, ja $0{,}002 \cdot 6 \cdot 10^{23} \approx 10^{21}$.
+**Järkevyys:** $0{,}045\,\text{g}$ on $2{,}5$ tuhannesosaa moolista, ja $0{,}0025 \cdot 6 \cdot 10^{23} = 1{,}5 \cdot 10^{21}$.
 
 ## ke1-7-L3-04
 **Annettu:** kuvaaja $m(n)$ erään metallin näytteistä, metalli on $\ce{Al}$, $\ce{Fe}$ tai $\ce{Cu}$
 **Kysytty:** moolimassa $M$ ja metalli
 **Periaate:** $n = \dfrac{m}{M}$ eli $m = M n$, joten $m(n)$-kuvaaja on origon kautta kulkeva suora, jonka kulmakerroin on moolimassa.
-**Kuvaajan lukeminen:** Suora kulkee origon ja pisteen $(0{,}40\,\text{mol};\ 25{,}4\,\text{g})$ kautta.
+**Kuvaajan lukeminen:** Suora kulkee origon ja pisteen noin $(0{,}40\,\text{mol};\ 25{,}4\,\text{g})$ kautta.
 **Kaava:** $M = \dfrac{\Delta m}{\Delta n}$
 **Muunnokset:** Ei tarvita: akselit ovat grammoina ja mooleina.
 **Sijoitus:** $M = \dfrac{25{,}4\,\text{g}}{0{,}40\,\text{mol}} = 63{,}5\,\text{g/mol}$
@@ -181,6 +184,16 @@
 **Taulukon lukeminen:** Taulukosta luetaan kummankin valmisteen yhdiste ja sen massa.
 **Kaava:** $m_\mathrm{Fe} = n M(\ce{Fe}) = \dfrac{m}{M} M(\ce{Fe})$
 **Muunnokset:** Ei tarvita: milligrammat säilyvät, koska moolimassojen suhde on paljas luku.
-**Sijoitus:** A: $M = 55{,}85 + 32{,}06 + 4 \cdot 16{,}00 = 151{,}91\,\text{g/mol}$ ja $m_\mathrm{Fe} = \dfrac{100\,\text{mg}}{151{,}91} \cdot 55{,}85 = 36{,}8\,\text{mg}$. B: $M(\ce{C4H2O4}) = 114{,}06\,\text{g/mol}$ ja $M = 55{,}85 + 114{,}06 = 169{,}91\,\text{g/mol}$ ja $m_\mathrm{Fe} = \dfrac{100\,\text{mg}}{169{,}91} \cdot 55{,}85 = 32{,}9\,\text{mg}$
+**Sijoitus:** A: $M = 55{,}85 + 32{,}06 + 4 \cdot 16{,}00 = 151{,}91\,\text{g/mol}$
+
+A: $m_\mathrm{Fe} = \dfrac{100\,\text{mg}}{151{,}91\,\text{g/mol}} \cdot 55{,}85\,\text{g/mol} = 36{,}8\,\text{mg}$
+
+B: hiiltä on $4$, vetyä $2$ ja happea $4$ atomia.
+
+B: $M(\ce{C4H2O4}) = 48{,}04 + 2{,}016 + 64{,}00 = 114{,}06\,\text{g/mol}$
+
+B: $M = 55{,}85 + 114{,}06 = 169{,}91\,\text{g/mol}$
+
+B: $m_\mathrm{Fe} = \dfrac{100\,\text{mg}}{169{,}91\,\text{g/mol}} \cdot 55{,}85\,\text{g/mol} = 32{,}9\,\text{mg}$
 **Vastaus:** Valmisteessa A on enemmän rautaa, $36{,}8\,\text{mg}$, kolme merkitsevää numeroa, koska yhdisteen massa on tabletin annettu tarkka määrä. Vertailu on laskuharjoitus, ei annosteluohje.
 **Järkevyys:** Sulfaatin moolimassa on pienempi, joten sen massasta suurempi osa on rautaa.

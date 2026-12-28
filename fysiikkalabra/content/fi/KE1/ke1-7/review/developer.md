@@ -1,12 +1,11 @@
 VERDICT: DONE
 
-- `content/fi/KE1/ke1-7/`: new `lesson.md` (theory, 7-stage example, five figures), `inquiry.json` (prediction, two experiments, three checks, optional water/sugar home measurement), `exit-ticket.json`; `meta.json` unchanged.
-- `exercises/`: 20 tasks (8 + 7 + 5) with complete solutions.
-- `lessons/KE1/ke1-7/`: `answers.py`, `lesson-answers.py`, `figures.py`, `sim-spec.md`.
-- `assets/sims/ke1/ke1-7/sim.js`: two scales, one dot = 10²² particles.
-- `tests/sims/ke1-7.json`: 18 assertions.
-- `lang/fi.json`: `sims.ke1-7` block only.
+- exercises.json: L2-01 now asks mass from molecule count (35,9 g); L3-01 names atoms; L3-03 a) asks for justification.
+- solutions.md: L2-01 rewritten; sums, units, reading of 250 mg, L3 wording and checks fixed.
+- lesson.md: molar mass of atoms vs O2; Avogadro wording; two phrasings; figures regenerated.
+- inquiry.json: ion definition, "hiukkasten", mole sentence, Al/Fe feedback, header maths, Etsi virhe uses Al(OH)3.
+- exit-ticket.json, glossary.json (mooli): wording.
+- answers.py, lesson-answers.py: new values; MAOL comparison marked open. S = 32,06 kept.
+- figures.py: separate dots (muunto, maarat), N_A label clear, natural heaps and "ei mittakaavassa" (moolit), graph dashed past 0,40 mol.
 
-`check_lesson.py ke1-7`: every line ok. The hero carries one label, "ei mittakaavassa" (teacher's instruction, against the no-text convention).
-
-Not fixable here: `ke1/ke1-7` should join `STATIC` in `templates/sim-embed.js`; `example-names.json` has no ke1-7 name.
+Not done: exp-1 Alkutila "0,5 mol" vs intro "0,50 mol" (needs shared template). Sim not added to STATIC.
