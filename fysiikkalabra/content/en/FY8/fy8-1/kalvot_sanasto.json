@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["photon"], ["work-function"], ["kinetic-energy"]],
+    "ennuste": [["electroscope"]],
+    "koe": [["electroscope"]],
+    "ilmio": [["photoelectric-effect"], ["work-function", "left2"]],
+    "simulaatio": [],
+    "viive": [["intensity"], ["wave"]],
+    "fotoni": [["quantum"], ["photon"]],
+    "energia": [["photon"], ["kinetic-energy", "right3"]],
+    "yhtalo": [["work-function"], ["threshold-frequency", "left3"], ["threshold-wavelength", "left4"]],
+    "kirkkaus": [["photon", "a"], ["kinetic-energy", "a"]],
+    "esim": [["ultraviolet"], ["wavelength"], ["work-function"]],
+    "ratk": [["photon", "left2"], ["threshold-wavelength", "left5"]],
+    "pysaytys": [["photocell"], ["anode", "right1"], ["stopping-voltage", "right2"], ["kinetic-energy", "right3"]],
+    "kuvaaja": [["planck-constant", "k"], ["threshold-frequency", "k"], ["slope", "k"]],
+    "valomonistin": [["photomultiplier"], ["photon", "right1"]],
+    "lopuksi": [["photon", "left2"], ["work-function", "left3"]]
+  }
+}

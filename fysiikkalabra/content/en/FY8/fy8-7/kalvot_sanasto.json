@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["stimulated-emission"], ["population-inversion"], ["quantum-dot"]],
+    "ilmio": [["monochromatic"]],
+    "tapahtumat": [["absorption", "left1"], ["spontaneous-emission", "left2"], ["stimulated-emission", "left3"], ["polarisation", "left3"]],
+    "pulssi": [["medium"], ["stimulated-emission"]],
+    "ennuste": [["pumping"]],
+    "koe": [],
+    "inversio": [["population-inversion", "left3"], ["pumping", "left4"]],
+    "kaksitaso": [["medium"], ["pumping"]],
+    "peilit": [["medium", "left1"], ["pumping", "left3"], ["coherent", "left4"], ["monochromatic", "left4"]],
+    "fotonit": [["photon"]],
+    "maara": [["photon"]],
+    "esim": [["energy-level"], ["wavelength"], ["photon"]],
+    "ratk": [["photon", "left2"], ["wavelength", "left3"]],
+    "pisteet": [["quantum-dot"], ["energy-gap", "b"], ["wavelength", "b"]],
+    "sovellukset": [["quantum-dot", "left1"], ["quantum-well", "left2"], ["solar-cell", "left3"], ["qubit", "left4"]],
+    "lopuksi": [["photon", "b"], ["coherent", "b"]]
+  }
+}

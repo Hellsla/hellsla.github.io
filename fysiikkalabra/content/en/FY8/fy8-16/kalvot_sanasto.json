@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["redshift"], ["big-bang"]],
+    "viivat": [["absorption"], ["spectral-line"], ["redshift", "left4"]],
+    "ennuste": [["galaxy"], ["recession-speed"]],
+    "galaksit": [],
+    "punasiirtyma": [["redshift"], ["recession-speed", "v"]],
+    "hubble": [["recession-speed"], ["hubble-constant"]],
+    "keskipiste": [["galaxy"], ["expansion", "left3"]],
+    "laajenee": [["expansion"], ["redshift", "left4"]],
+    "punainen": [["redshift"]],
+    "esim": [["redshift"], ["recession-speed"], ["hubble-constant"]],
+    "ratk": [["redshift", "left1"], ["recession-speed"], ["hubble-constant", "left6"]],
+    "alkurajahdys": [["big-bang"], ["expansion"], ["fusion", "left3"]],
+    "taustasateily": [["cosmic-background", "s"], ["expansion", "s"]],
+    "alkuaineet": [["fusion"], ["binding-per-nucleon", "left2"], ["neutron-capture", "left3"]],
+    "pimea": [["dark-matter", "p"], ["dark-energy", "e"]],
+    "lopuksi": [["redshift"], ["expansion", "left2"]]
+  }
+}
