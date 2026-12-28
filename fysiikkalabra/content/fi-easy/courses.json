@@ -330,7 +330,7 @@
       "saa kokonaiskuvan siitä, millaisia kemiallisia reaktioita on ja mitä ne merkitsevät ympäristössämme",
       "osaa käyttää reaktioihin liittyviä käsitteitä arjen, ympäristön ja yhteiskunnan ilmiöissä sekä nykytekniikan sovelluksissa",
       "osaa tutkia kemiallisia reaktioita kokeellisesti ja erilaisilla malleilla",
-      "ymmärtää, miksi on tärkeää, että aine ei häviä reaktiossa."
+      "ymmärtää, miksi aineen häviämättömyys on tärkeä kemiassa: atomit eivät häviä reaktiossa."
     ],
     "keskeiset_sisallot": [
       "reaktioiden tutkiminen kokeellisesti sekä tulosten käsittely, tulkinta ja esittäminen",
@@ -346,7 +346,7 @@
     "lessons": {
       "ke4-1": "Kemiallinen reaktio ja sen tutkiminen",
       "ke4-2": "Reaktioyhtälö ja sen tasapainottaminen",
-      "ke4-3": "Ainemäärät reaktiossa: aine ei häviä",
+      "ke4-3": "Ainemäärät reaktiossa ja aineen häviämättömyys",
       "ke4-4": "Rajoittava tekijä",
       "ke4-5": "Saanto",
       "ke4-6": "Ideaalikaasun tilanyhtälö ja ainemäärä",
