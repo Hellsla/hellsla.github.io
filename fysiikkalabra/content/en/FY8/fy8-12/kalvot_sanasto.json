@@ -9,7 +9,7 @@
     "lapaisy": [["ionisation"], ["penetrating-power"], ["range-radiation", "left4"]],
     "sisalla": [["alpha-radiation", "t"]],
     "ennuste2": [["half-value-thickness"], ["gamma-radiation"]],
-    "vaimeneminen": [["half-value-thickness"], ["intensity", "left3"]],
+    "vaimeneminen": [["half-value-thickness"]],
     "aineet": [["density", "left2"], ["atomic-number", "left2"]],
     "esim": [["half-value-thickness"], ["intensity"], ["gamma-radiation"]],
     "ratk": [["half-value-thickness", "left1"], ["intensity", "left4"]],

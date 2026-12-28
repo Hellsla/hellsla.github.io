@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["absorbed-dose"], ["effective-dose"], ["shielding"]],
+    "ennuste-lahde": [["radiation-dose"]],
+    "lahteet": [["radiation-dose"], ["radon", "left3"]],
+    "absorboitunut": [["absorbed-dose"]],
+    "palat": [["absorbed-dose"]],
+    "painotettu": [["equivalent-dose"], ["effective-dose"], ["weighting-factor", "left3"]],
+    "radon": [["radon"], ["alpha-radiation", "right2"]],
+    "esim": [["equivalent-dose"], ["effective-dose"], ["radon"]],
+    "ratk": [["equivalent-dose", "left3"], ["effective-dose", "left4"]],
+    "ennuste-etaisyys": [["dose-rate"]],
+    "ennuste-suoja": [["dose-rate"]],
+    "sim": [],
+    "suojautuminen": [["shielding", "left4"], ["dose-rate"], ["half-value-thickness", "left4"]],
+    "lajit": [["shielding"], ["alpha-radiation", "right1"], ["gamma-radiation", "right3"]],
+    "lopuksi": [["effective-dose"], ["dose-limit"], ["radon", "left3"]]
+  }
+}
