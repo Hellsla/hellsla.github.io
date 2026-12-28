@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["stopping-distance"], ["friction"], ["seat-belt"], ["collision-time"]],
+    "simu": [["stopping-distance"]],
+    "ennuste": [["braking-distance"], ["speed"], ["deceleration"], ["air-resistance"]],
+    "testaa": [["braking-distance"], ["speed"]],
+    "matkat": [["reaction-time"], ["reaction-distance", "left2"], ["braking-distance", "left3"], ["stopping-distance", "left5"]],
+    "kaava": [["stopping-distance"], ["initial-speed", "left4"], ["deceleration", "left4"], ["air-resistance", "left5"]],
+    "nopeus": [["reaction-distance", "right1"], ["braking-distance", "right2"], ["air-resistance"]],
+    "kitka": [["friction"], ["air-resistance", "left2"], ["coefficient-of-friction", "k"]],
+    "esim1": [["reaction-time"], ["reaction-distance"], ["stopping-distance"], ["deceleration"]],
+    "ratk1": [["reaction-time", "left2"], ["deceleration", "left4"], ["air-resistance", "left4"]],
+    "renkaat": [["stopping-distance"], ["braking-distance"], ["reaction-time"], ["reaction-distance", "v"]],
+    "vyoton": [["newton-first", "left2"], ["force", "left2"]],
+    "aika": [["seat-belt", "right1"], ["collision-time", "right2"]],
+    "voima": [["momentum"], ["average-force", "left3"], ["seat-belt", "left4"], ["airbag", "left4"]],
+    "tyyny": [["airbag"], ["seat-belt"], ["pressure", "left3"]]
+  }
+}
