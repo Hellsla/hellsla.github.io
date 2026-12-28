@@ -7,7 +7,7 @@
     "ennuste1": [["slit"]],
     "dualismi": [["wave-particle"], ["probability", "left2"], ["intensity", "left2"]],
     "ennuste2": [["slit"]],
-    "liikemaara": [["photon"], ["momentum"]],
+    "liikemaara": [["photon"], ["momentum"], ["planck-constant", "left3"], ["wavelength", "left3"]],
     "kumpi": [["photon"], ["momentum"], ["wavelength"]],
     "compton": [["compton-effect"], ["momentum"], ["wavelength", "left2"]],
     "mallit": [["interference", "a"], ["diffraction", "a"], ["photoelectric-effect", "b"]],

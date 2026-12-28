@@ -5,7 +5,7 @@
     "kieli-sim": [["string-kieli"], ["resonance"]],
     "synty": [["standing-wave"], ["reflection"], ["opposite-phase"]],
     "solmu-kupu": [["node"], ["antinode", "left2"], ["amplitude", "left2"]],
-    "kieli-kaava": [],
+    "kieli-kaava": [["natural-frequency"], ["node"], ["string-kieli"], ["fundamental-frequency", "left5"]],
     "resonanssi": [["natural-frequency"], ["resonance"], ["fundamental-frequency", "left4"], ["overtone", "left4"]],
     "paksu": [["string-kieli"], ["fundamental-frequency", "left3"]],
     "ilmapatsas": [["air-column"], ["closed-end", "right2"], ["node", "right2"], ["antinode", "right3"]],

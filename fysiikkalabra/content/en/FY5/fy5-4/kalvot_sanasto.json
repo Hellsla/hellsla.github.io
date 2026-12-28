@@ -5,7 +5,7 @@
     "ennuste": [["friction"]],
     "pito": [["grip"]],
     "normaalikiihtyvyys": [["velocity"], ["centripetal-acceleration"]],
-    "kaava": [],
+    "kaava": [["centripetal-acceleration"], ["path-speed"], ["path-radius"]],
     "kaksinkertainen": [["friction"]],
     "liikeyhtalo": [["equation-of-motion"], ["centripetal-force"], ["free-body", "left3"]],
     "karuselli": [["static-friction", "right2"], ["centripetal-force", "right2"]],

@@ -11,7 +11,7 @@
     "valokuitu": [["fibre-core"], ["cladding"], ["total-reflection", "left3"]],
     "ennuste": [["fibre-core"], ["cladding"]],
     "aine": [["fibre-core"]],
-    "kulkuaika": [["pulse"]],
+    "kulkuaika": [["pulse"], ["travel-time"], ["optical-fibre", "left3"], ["refractive-index", "left3"]],
     "esim2": [["optical-fibre"], ["pulse"], ["fibre-core"]],
     "ratk2": [],
     "timantti": [["critical-angle", "left2"]],

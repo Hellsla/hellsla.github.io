@@ -5,7 +5,7 @@
     "hyoty": [["useful-energy"], ["energy-loss"], ["thermal-energy", "left2"]],
     "tarkoitus": [["energy-loss"]],
     "moottori": [],
-    "kaava": [],
+    "kaava": [["efficiency"], ["useful-energy", "left3"], ["energy-conservation", "left6"]],
     "havio": [["energy-loss", "h"], ["efficiency", "left4"]],
     "virrat": [["energy-loss"], ["efficiency"]],
     "vertailu": [["efficiency", "right3"]],

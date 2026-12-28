@@ -7,7 +7,7 @@
     "mikromalli": [["particle"], ["temperature", "left2"], ["kinetic-energy", "left2"], ["pressure", "left3"]],
     "tilavuus": [["volume"], ["temperature"], ["pressure"], ["particle", "left2"]],
     "ennuste": [["dilute-gas"], ["volume"], ["temperature"], ["pressure"]],
-    "kelvin": [],
+    "kelvin": [["kelvin-scale"], ["temperature", "left2"], ["absolute-zero", "left3"]],
     "muunnos": [["temperature"]],
     "saanto": [["pressure"], ["volume"], ["dilute-gas"], ["directly-proportional"]],
     "simulaatio": [],

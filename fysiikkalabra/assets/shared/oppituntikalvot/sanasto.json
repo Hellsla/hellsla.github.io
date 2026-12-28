@@ -952,5 +952,8 @@
   "emf": {"en": "emf", "fi": "lähdejännite"},
   "friction-coefficient": {"en": "coefficient of sliding friction", "fi": "liukukitkakerroin"},
   "inclined-plane-kalteva-taso": {"en": "inclined plane", "fi": "kalteva taso"},
-  "satellite": {"en": "satellite", "fi": "satelliitti"}
+  "satellite": {"en": "satellite", "fi": "satelliitti"},
+  "gravitational-constant": {"en": "gravitational constant", "fi": "gravitaatiovakio"},
+  "linear-expansion-coefficient": {"en": "coefficient of linear expansion", "fi": "pituuden lämpötilakerroin"},
+  "initial-velocity": {"en": "initial velocity", "fi": "alkunopeus"}
 }

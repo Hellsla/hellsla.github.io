@@ -6,7 +6,7 @@
     "aaltoliike": [["wave-motion"], ["medium"], ["equilibrium-position", "left2"], ["pulse", "left4"]],
     "lajit": [["transverse"], ["longitudinal"], ["wave-compression", "left3"], ["rarefaction", "left3"]],
     "syntyy": [["frequency"], ["period", "left2"], ["wavelength"]],
-    "perusyhtalo": [],
+    "perusyhtalo": [["wave-equation"], ["wavelength"], ["frequency"], ["period"]],
     "ennuste-kireys": [["wavelength", "left3"]],
     "kokeile-v": [["rope-tension"], ["frequency"]],
     "saanto": [["medium"], ["wave-source", "left2"], ["wavelength", "left3"]],

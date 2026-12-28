@@ -4,7 +4,7 @@
     "ennuste-taso": [["noise"], ["dose"], ["exposure"], ["action-value"]],
     "melu": [["noise"], ["dose", "left2"], ["exposure", "left3"]],
     "karvasolut": [["hair-cell", "left3"], ["tinnitus", "left4"]],
-    "vertailuaika": [],
+    "vertailuaika": [["reference-time"], ["dose", "left2"]],
     "tasolla115": [["dose"]],
     "laki": [["exposure"], ["hearing-protectors"], ["limit-value", "left4"], ["action-value", "left5"]],
     "esim1": [["noise"], ["hearing-protectors"], ["dose"], ["action-value"]],

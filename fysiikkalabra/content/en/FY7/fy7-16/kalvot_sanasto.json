@@ -12,7 +12,7 @@
     "alumiini": [["ferromagnetic", "left2"]],
     "hukka": [["receiver-coil"], ["transmitter-coil"]],
     "kuitu": [["pulse"], ["fibre-core"], ["cladding", "left2"]],
-    "vaimennus": [["attenuation-vaimennus", "left2"], ["attenuation-coefficient", "left3"]],
+    "vaimennus": [["optical-fibre"], ["power"], ["attenuation-vaimennus", "left2"], ["attenuation-coefficient", "left3"]],
     "esim2": [["attenuation-vaimennus"], ["attenuation-coefficient"]],
     "ratk2": [["attenuation-vaimennus"]]
   },

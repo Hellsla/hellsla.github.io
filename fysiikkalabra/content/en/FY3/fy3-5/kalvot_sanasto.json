@@ -7,7 +7,7 @@
     "kipina": [["temperature"], ["internal-energy"]],
     "kaksi-tapaa": [["work", "left1"], ["heat", "left2"], ["quantity-of-heat", "left3"]],
     "teekuppi": [["heat"], ["internal-energy", "left2"]],
-    "paasaanto": [],
+    "paasaanto": [["first-law-thermo"], ["internal-energy", "left3"], ["quantity-of-heat", "left3"], ["energy-conservation", "left4"]],
     "merkit": [["system"]],
     "laajenee": [["work"], ["internal-energy"]],
     "simulaatio": [],
