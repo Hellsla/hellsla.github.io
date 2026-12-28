@@ -11,13 +11,13 @@ Suomen- ja englanninkielisiin esityksiin, kuviin ja muuhun sisältöön ei ole k
 ## Luvut
 | esitys | kalvoja | termirivejä | kalvoja ilman palkkia | enintään kalvolla |
 |---|---|---|---|---|
-| fy2-1 | 15 | 39 | 1 | 4 |
+| fy2-1 | 15 | 38 | 1 | 4 |
 | fy2-2 | 14 | 17 | 3 | 3 |
 | fy2-3 | 14 | 21 | 0 | 3 |
 | fy2-4 | 15 | 25 | 3 | 4 |
 | fy2-5 | 13 | 18 | 2 | 3 |
 | fy2-6 | 16 | 26 | 1 | 3 |
-| fy2-7 | 15 | 26 | 3 | 4 |
+| fy2-7 | 15 | 25 | 3 | 4 |
 | fy2-8 | 16 | 24 | 2 | 3 |
 
 ## Tarkistukset
