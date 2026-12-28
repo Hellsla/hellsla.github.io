@@ -1,0 +1,1057 @@
+Kemian 
+tukimateriaalia
+Lukion opetussuunnitelman perusteiden 2019 
+kemian moduulien sisältöjen tarkastelua
+Matemaattisten Aineiden Opettajien Liitto MAOL ry:n edustajat ja  
+Lukion opetussuunnitelman perusteiden 2019 laadinnassa  
+mukana olleen ainetyöryhmän jäsenet ovat yhteistyössä tuottaneet 
+tukimateriaalia perusteissa annettujen ainekohtaisten  
+keskeisten sisältöjen avaamiseksi kemiassa.
+
+SISÄLLYS
+Pakolliset opinnot
+KE1 Kemia ja minä   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+KE2 Kemia ja kestävä tulevaisuus   . . . . . . . . . . . . . . . . . 11
+Valtakunnalliset valinnaiset opinnot
+KE3 Molekyylit ja mallit  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .14
+KE4 Kemiallinen reaktio   . . . . . . . . . . . . . . . . . . . . . . . . 18
+KE5 Kemiallinen energia ja kiertotalous   . . . . . . . . . . . 21
+KE6 Kemiallinen tasapaino   . . . . . . . . . . . . . . . . . . . . . 24
+Kiitämme tuesta:
+This event is supported by the European Commission’s H2020 programme – project Scientix 3 (Grant agreement 
+N. 730009), coordinated by European Schoolnet (EUN). The event is the sole responsibility of the organizer and it does 
+not represent the opinion of the European Commission (EC) or EUN, and neither the EC or EUN are responsible for any 
+use that might be made of information contained.
+
+T
+ämän oppaan tarkoituksena on tarkentaa lukion 
+opetussuunnitelman perusteiden tekstiä kohdis-
+sa, jotka ovat muuttuneet edellisestä tai on toi -
+saalta esitetty perusteissa lyhyesti. Opetuksen tulee pe -
+rustua opetussuunnitelman perusteisiin, jotka ovat 
+opetuksen toteutusta ohjaava määräys. Opettaja voi 
+hyödyntää tätä opasta suunnitellessaan opetusta ja tul-
+kitessaan opetussuunnitelman perusteita. Opetus -
+suunnitelman perusteissa esitettyjen tavoitteiden ja 
+keskeisten sisältöjen lisäksi opetukseen on mahdollista 
+sisällyttää opetusryhmästä ja paikallisista opetussuun -
+nitelman painotuksista riippuen muita tavoitteita ja si-
+sältöjä. Kaikkia perustetekstin tavoitteita ja sisältöjä ei 
+ole ollut tarvetta avata tässä tukimateriaalissa.
+Kunkin moduulin kuvauksessa on mainittu muutamia 
+yhteyksiä, joiden avulla sisältöjä voidaan lähestyä. Nä -
+mä yhdistävät teemat on tarkoitettu mahdollisiksi esi -
+merkeiksi käytettäväksi moduulien opetuksessa sekä 
+oppiainerajat ylittävien opintojaksojen ja temaattisten 
+opintojen suunnittelussa. Ehdotettuja teemoja ei ole 
+välttämätöntä käsitellä, eikä lista rajaa pois muita tee -
+moja. 
+JOHDANTO
+Moduulien kuvauksissa mainitut kokeelliset tutki -
+mukset keskeisten sisältöjen käsittelyyn ovat vastaa -
+valla tavalla tarkoitettu esimerkeiksi, joita voidaan to -
+teuttaa opetusryhmien kanssa. Kaikkia tutkimuksia ei 
+ole mahdollista eikä tarkoituksenmukaista toteuttaa 
+eikä niitä ole tarvetta käsitellä. Myös muiden kokeiden 
+tekeminen on suotavaa. Kokeellisuuden ei aina tarvitse 
+olla varsinaista kokeellista työskentelyä, vaan myös 
+esimerkiksi videoiden, demonstraatioiden tai simulaa -
+tioiden avulla toteutettua. 
+Opetussuunnitelman perusteiden laadinnassa on py -
+ritty keventämään sisältöjä, jotta asioiden sisäistämi -
+seen, pohdintaan, kokeellisuuteen ja sähköisten työka -
+lujen harjoitteluun sekä laaja-alaisen osaamisen tavoit-
+teiden toteuttamiselle olisi aikaa. Keskeistä on nähdä 
+kemia ongelmien ratkaisijana sekä kemian merkitys 
+yksilölle ja yhteiskunnalle.  
+ 
+Pakollisten moduulien tarkoituksena on antaa positii -
+vinen kuva kemiasta ja sen merkityksestä. Kemian 
+merkityksellä tarkoitetaan erityisesti kemiallisen tie -
+don vaikutuksia yhteiskunnassa ja kemian merkitystä 
+kestävän elämäntavan edistämisessä. Moduulit KE1 ja 
+KE2 johdattavat kemian tulevien opintojaksojen opis -
+keluun sekä antavat kuvan kemiasta kokeellisena luon-
+nontieteenä. Nämä moduulit voidaan opettaa joko 
+erillisinä tai yhtenä opintojaksona. Näistä yhden opin -
+topisteen moduuleista voi muodostaa lukujärjestyksel-
+lisesti helposti käsiteltäviä kokonaisuuksia jonkin toi -
+sen aineen moduulien kanssa. Erityisesti fysiikan ja 
+biologian sisällöistä ja moduuleista löytyy sopivia yh -
+tymäkohtia. 
+Moduulissa 3 käyttöön otettavien sähköisten työkalu -
+jen oppiminen vaatii aikaa. Kemian suureet ainemäärä 
+ja konsentraatio on siirretty aiemmaksi moduuliin 
+KE1, ja hiilen yhdisteluokat jaettiin moduuleihin KE3 
+ja KE4. Vanhan KE3-kurssin sisällöistä energia on siir-
+retty moduuliin KE5, jotta biomolekyylien, polymee -
+rien ja tuttujen polymeerimateriaalien opiskeluun olisi 
+aikaa. Nämä tuovat mahdollisuuksia löytää merkityk -
+siä reaktioille. Energian siirtäminen moduuliin KE5 
+tukee energian varastoitumisen käsittelyä ja esittelee 
+kemian merkitystä energian tuotannossa ja varastoin -
+nissa, mikä on merkittävää myös yhteiskunnan tasolla. 
+Moduulissa KE6 puskuriliuosten käsittely vain kvali -
+tatiivisella tasolla jättää aikaa graafisten esitysten laati -
+misen ja niiden tulkinnan harjoitteluun. Palamistuot -
+teiden happamuus ja emäksisyys sopivat hyvin happo -
+jen ja emästen yhteyteen.
+OPPIAINERAJAT YLITTÄVÄT 
+OPINTOJAKSOT
+Luonnontieteiden kaikille yhteisissä moduuleissa on 
+pyritty luomaan mahdollisuuksia oppiainerajat ylittä -
+ville opintojaksoille. 
+Kemian moduuleissa KE1 ja KE2 sekä fysiikan ensim -
+mäisissä ja biologian moduuleissa 2 ja 3 on luontevia 
+mahdollisuuksia tutustua kokeelliseen työskentelyyn. 
+Lisäksi moduulissa KE1 käsitellään ainemäärä ja kon -
+sentraatio uusina suureina, mikä yhdistyy fysiikan 
+moduuliin FY1, jossa keskeisiä sisältöjä ovat suure ja 
+yksikkö. 
+Kemian moduulissa KE2 tutustutaan tieteellisen tie -
+don luonteeseen ja tieteellisiin tapoihin tuottaa tietoa 
+kuten myös fysiikan moduulissa FY1.
+Kestävä elämäntapa, kestävä tulevaisuus ja ilmaston -
+muutoksen syyt ja torjunta yhdistävät monia luonnon-
+tieteiden ensimmäisiä kursseja. Kemian moduulissa 
+KE2 tutustutaan luonnontieteisiin kestävän elämänta -
+van edistämisessä, ja moduulissa FY2 käsitellään ener -
+giantuotantotapoja. Biologian moduulit BI2 ja BI3 si -
+sältävät paljon ympäristön tilaan liittyviä sisältöjä, joi -
+den käsittelyyn liittyvät myös moduulin KE2 mahdol -
+liset asiayhteydet kuten vesi ja ilma sekä elinkaariajat -
+telu ja kiertotalous. Moduulissa GE1 käsitellään ilmas -
+tonmuutoksen mekanismeja, joiden tunteminen on 
+hyödyksi muilla luonnontieteiden kursseilla. BI2 mo -
+duulissa käsitellään myös esimerkiksi hiilen, typen ja 
+fosforin kiertoa ja energian virtausta ekosysteemissä, 
+joka on myös yksi moduulissa KE2 mainittu mahdolli-
+nen asiayhteys. 
+Moduulissa BI3 on monia sisältöjä kuten ympäristön 
+tutkimusmenetelmät, happamoituminen ja rehevöity -
+minen sekä vierasaineet ravintoketjuissa, jotka voivat 
+liittyä moduuliin KE1, jossa käsitellään kemikaalitur -
+vallisuutta, pitoisuuksia, seoksia ja erotusmenetelmiä, 
+tai moduuliin KE2, jossa käsitellään yhdisteitä ja yh -
+disteiden ominaisuuksia kuten liukoisuutta poolisuu -
+den avulla.
+– 8 –
+KE1 
+Kemia ja minä (1 op)
+Tavoitteet
+Moduulin tavoitteena on, että opiskelija
+• saa kokemuksia, jotka herättävät ja sy-
+ ventävät kiinnostusta kemiaa ja sen  
+ opiskelua kohtaan, ja tutustuu kemian  
+ alan ammatteihin ja jatko-opinto-
+ mahdollisuuksiin
+• saa valmiuksia osallistua kemiaan liit-
+ tyvään yhteiskunnalliseen keskuste-
+ luun ja osaa arvioida tietolähteiden  
+ luotettavuutta
+• oppii käyttämään jaksollista järjestel-
+ mää kemiallisen päättelyn apuna
+• osaa käyttää ja soveltaa tietoa aineiden  
+ ominaisuuksista ja niiden turvallisuu-
+ desta arjen valinnoissa
+• osaa tutkia kokeellisesti seoksen koos-
+ tumusta ja pitoisuutta sekä ottaa huo-
+ mioon työturvallisuusnäkökohdat.
+Tutkimisen taitoja
+- seoksen koostumuksen tai pitoisuuden  
+ selvittäminen erotusmenetelmiä käyt-
+ täen sekä liekkikokeet
+- kemikaaliturvallisuuden osalta tavoit-
+ teena on, että opiskelija osaa käyttää  
+ saatavilla olevaa, luotettavaa tietoa  
+ (LD50 ja ADI-arvot, varoitusmerkinnät,  
+ pitoisuus, annostus jne.) koulussa ja 
+ arkielämässä kohtaamiensa kemikaalien  
+ turvallisuuden arvioinnissa sekä valita 
+ oikeat suojavarusteet tilanteen mukaan.
+- turvallinen laboratoriotyöskentely  
+ (LD50 ja ADI-arvot, varoitusmerkinnät,  
+ pitoisuus, annostus, henkilökohtainen  
+ suojaus)
+TVT-taitoja
+- laskinohjelman käyttö ainemäärä-, kon-
+ sentraatio- ja pitoisuuslaskuissa
+- tiedonhaku ja tietolähteiden luotetta-
+ vuuden arviointi
+Matemaattisen osaamisen taitoja
+- yksikkömuunnokset
+- merkitsevät numerot
+- kymmenpotenssit ja etuliitteet
+- suureyhtälön ratkaiseminen
+- pitoisuuden ilmaiseminen prosentteina
+- ainemäärän ja konsentraation 
+ laskeminen
+PAKOLLISET OPINNOT
+– 9 –
+Keskeiset sisällöt
+• arjen aineiden turvallisuuden 
+ arviointi ja kemian merkitys omassa  
+ elämässä
+• kemian merkitys työelämässä ja 
+ jatko-opinnoissa
+• jaksollinen järjestelmä ja atomin 
+ rakenne elektronikuorimallin avulla
+• puhtaat aineet, seokset ja erotusmene-
+ telmät
+• ainemäärä ja konsentraatio
+Moduulin keskeisiä sisältöjä voidaan 
+tarkastella esimerkiksi seuraavissa yhte -
+yksissä: elintarvikkeet ja elintarvikelisä -
+aineet, hivenaineet ja terveys sekä kulut -
+tajan valinnat.
+Keskeisiä sisältöjä voidaan tarkastella 
+esimerkiksi seuraavilla kokeellisilla tut -
+kimuksilla: seoksen koostumuksen tai 
+pitoisuuden selvittäminen erotusmene-
+telmiä käyttäen sekä liekkikokeet.
+Tavoitteiden ja sisältöjen 
+täsmentäminen
+Tietolähteiden luotettavuudella tarkoite -
+taan esimerkiksi julkaisijan luotettavuu -
+den arviointia (Wikipedia voi olla luotetta -
+vampi kuin ei-asiantuntijan blogi) ja tie -
+donhaun harjoittelua. Itse kemiallisen tie -
+don luotettavuuden arviointiin ei opiskeli -
+jalla vielä ole työkaluja.
+Jaksollisesta järjestelmästä on tarkoitus 
+osata tunnistaa alkuaineiden ulkoelektro -
+nien lukumäärä, metallisuus, järjestysnu -
+mero ja atomimassa sekä keskeisimmät 
+alkuainesymbolit. Tavoitteena on, että 
+jatkossa ymmärrys kasvaa; tässä vaiheessa 
+lähinnä kerrataan ja vahvennetaan aiem -
+pia taitoja. 
+Kemikaaliturvallisuuden osalta tavoittee -
+na on, että opiskelija osaa käyttää saatavil -
+la olevaa, luotettavaa tietoa (LD50 ja 
+ADI-arvot, varoitusmerkinnät, pitoisuus, 
+annostus jne.) koulussa ja arkielämässä 
+kohtaamiensa kemikaalien turvallisuuden 
+arvioinnissa sekä valita oikeat suojavarus -
+teet tilanteen mukaan.
+   
+Kemian merkitykseen työelämässä ja jat -
+ko-opinnoissa voidaan tutustua erilaisten 
+ammattien, uratarinoiden ja yritys-/opis -
+kelija-/oppilaitosvierailujen avulla. Tutus -
+tumiset voidaan toteuttaa myös virtuaali -
+sesti.  Ajatuksena on, että opiskelija näkee 
+roolimalleja kemian alalta. Tärkeää on 
+nähdä myös kemiaa ja kemian tietoa hyö -
+dyntävien ammattialojen moninaisuus 
+(kosmetiikka, puhtaanapito, maatalous, 
+Mallinnuksen taitoja
+- Bohrin atomimalli
+- jaksollisen järjestelmän ja Bohrin 
+ atomimallin välinen yhteys
+– 10 –
+ympäristölainsäädäntö, elintarviketurval -
+lisuus…) sekä kemian teollisuuden kan -
+santaloudellinen merkitys.
+ 
+Atomien elektronikuorimalli ja aineiden 
+jaottelu sekä seosten erotusmenetelmät 
+ovat suurelta osin peruskoulun kemian 
+kertausta. Nyt on tarkoitus vahvistaa 
+aiemmin opittuja tietoja ja taitoja painot -
+taen havaintoja, tulkintoja sekä turvallista 
+kokeellista työskentelyä. 
+Kvanttimekaanisen atomimallin käsittely 
+on siirretty moduuliin KE3.
+Ainemäärän ja konsentraation avulla tu -
+tustutaan kemian laskennalliseen luontee -
+seen. Tarkoitus ei ole vielä osata liuosten 
+valmistuksessa tarvittavia laskuja koko -
+naisuudessaan, vaan ensimmäiset perus -
+laskukaavat ja niihin liittyvät käsitteet. 
+Käsitellään pitoisuuden ilmaisemisessa 
+myös massaprosenttisuus ja voidaan tutus -
+tua esimerkiksi tilavuusprosenttisuuteen 
+tai ppm-merkintään.
+– 11 –
+KE2 
+Kemia ja kestävä tulevaisuus (1 op)
+Tavoitteet
+Moduulin tavoitteena on, että opiskelija
+• saa kokemuksia, jotka herättävät ja  
+ syventävät kiinnostusta kemiaa ja sen  
+ opiskelua kohtaan, ja tutustuu kemi-
+ an merkitykseen kestävän elämän-
+ tavan edistämisessä
+• tutustuu luonnontieteellisen tiedon  
+ luonteeseen ja sen kehittymiseen sekä  
+ tieteellisiin tapoihin tuottaa tietoa
+• osaa tutkia aineen ominaisuuksia 
+ kokeellisesti
+• osaa soveltaa aineen rakenteen malle-
+ ja aineen ominaisuuksien vertailussa
+• ymmärtää kemian merkityksen ym-
+ päristölle ja yhteiskunnalle ratkaisu-
+ jen tarjoajana yhdessä muiden luon-
+ nontieteiden kanssa.
+Tutkimisen taitoja
+- aineiden ominaisuuksien tutkiminen ja  
+ selittäminen sidosten avulla sekä veden  
+ ominaisuuksien tutkiminen
+- johtopäätösten tekeminen havaintojen  
+ perusteella
+TVT-taitoja
+- molekyylimallinnukseen voidaan käyt-
+ tää MarvinSketchiä  kevyempiä ohjelmia  
+ ja esimerkiksi verkkopohjaisia simulaati-
+ oita ja valmiita molekyylimalleja
+Matemaattisen osaamisen taitoja
+- ei uusia taitoja
+Mallinnuksen taitoja
+- vahvojen ja heikkojen sidosten kuvaa-
+ minen
+- poolisuuden arviointi ja esittäminen  
+ molekyyleissä
+- aineiden ominaisuuksien selittäminen  
+ ja ennustaminen hilarakenteiden avulla
+Keskeiset sisällöt
+• tutustuminen joihinkin esimerkkei-
+ hin kestävän elämäntavan edistämi-
+ sessä luonnontieteissä
+• aineen rakenteen mallien ja yhdisteen  
+ kaavan esittäminen
+Tavoitteiden ja sisältöjen 
+täsmentäminen
+Kemian merkitys kestävän elämäntavan 
+edistämisessä voi tulla esiin myös kemial -
+listen sidosten ulkopuolisessa kontekstissa. 
+Kemiaa kestävän elämäntavan edistämi -
+sessä voidaan käsitellä esimerkiksi uusien 
+materiaalien, tuttujen kulutustuotteiden 
+elinkaarianalyysin, alkuaineiden kierron 
+tai muun vastaavan asian yhteydessä.
+– 12 –
+• alkuaineiden ja yhdisteiden vahvat ja  
+ heikot sidokset sekä poolisuus
+• aineiden ominaisuuksien tutkiminen  
+ kokeellisesti ja selittäminen aineen  
+ rakenteen avulla
+Moduulin keskeisiä sisältöjä voidaan 
+tarkastella esimerkiksi seuraavissa yhte -
+yksissä: vesi ja ilma, alkuaineiden kierto 
+ja riittävyys, elinkaariajattelu ja kierto -
+talous, vihreä kemia sekä atomi- tai si -
+dosmallien historiallinen kehittyminen.
+Keskeisiä sisältöjä voidaan tarkastella 
+esimerkiksi seuraavilla kokeellisilla tut -
+kimuksilla: aineiden ominaisuuksien 
+tutkiminen ja selittäminen sidosten 
+avulla sekä veden ominaisuuksien tut -
+kiminen.
+Luonnontieteellinen tieto käsitetään jatku -
+vasti muuttuvaksi. Tieteellinen tieto on ai -
+na sen hetkinen paras käsitys ilmiöstä, ja 
+tämän käsityksen oikeellisuus on jatkuvan 
+tarkastelun alla. Tieteellinen tieto perus -
+tuu havaintojen tekemiseen ja niiden tul -
+kitsemiseen. Kemian tieto on usein malle -
+ja, jotka ovat selittäviä ja ennustavia, ja 
+niillä on rajallinen sovellusalue. Aihetta 
+voidaan lähestyä esimerkiksi jonkin käsit -
+teen tai tutun materiaalin kehitys  historian 
+kautta tai vierailulla paikkaan, joka tekee 
+nykyaikaista tutkimusta, kuten korkea -
+kouluun tai yritykseen. Tieteellisen tiedon 
+tuottamiseen voidaan tutustua myös ajan -
+kohtaisten uutisten tai tieteelliseen viestin -
+tään tutustumalla. 
+Aineesta tutkitaan ominaisuuksia, jotka 
+voidaan selittää aineen rakenteen ja sidos -
+mallien avulla. Tällaisia ominaisuuksia 
+ovat esimerkiksi liukoisuus, sulamispiste, 
+muokattavuus ja sähkönjohtavuus. Heik -
+koja sidoksia ovat dispersiovoimat, dipoli-
+dipolisidos, vetysidos ja ioni-dipolisidos.
+Käsiteltäviä aineen rakenteen malleja ovat 
+erilaiset visuaaliset mallit kuten kovalent -
+tisen sidoksen esittäminen sidosviivalla 
+tai Lewis-malli, elektronimerimalli sekä 
+yksinkertaiset esitykset ioniyhdisteiden 
+hiloista, mutta esimerkiksi alkeiskoppien 
+luokitteluun ei ole tarpeen mennä. Tärkeää 
+on oppia esittämään ja tulkitsemaan erilai -
+sia kuvallisia malleja.
+Ionisoitumisen tai esimerkiksi elektrone -
+gatiivisuuden yhteydessä käsitellään myös 
+atomien ja ionien kokojen vertailua jaksol -
+lisen järjestelmän avulla. 
+– 13 –
+Moduulissa ei ole tarpeen ottaa käyttöön 
+kemian piirto-ohjelmia kuten ylioppilas -
+kokeissa käytettäviä ohjelmia vaan voi -
+daan käyttää kevyempiä ja esimerkiksi 
+verkkopohjaisia simulaatioita ja valmiita 
+molekyylimalleja. Kemian piirto-ohjelmi -
+en hyödyt nousevat paremmin esille seu -
+raavassa moduulissa.
+Moduuli KE2 sisältää vielä paljon perus -
+opetuksen kertaavia elementtejä (atomien 
+väliset vahvat sidokset), mutta edetään 
+pidemmälle (molekyylien väliset sidokset). 
+Kurssin on tarkoitus antaa realistinen 
+kuva tulevista kemian opinnoista, mutta 
+myös merkityksellistä tietoa kemian opin -
+not toiseen moduuliin päättäville opiskeli -
+joille.
+
+– 14 –
+KE3 
+Molekyylit ja mallit (2 op)
+Tavoitteet
+Moduulin tavoitteena on, että opiskelija
+• osaa käyttää ja soveltaa tietoa hiilen  
+ yhdisteistä jokapäiväisen elämän 
+ ilmiöissä
+• osaa soveltaa ainemäärän ja konsen-
+ traation käsitteitä
+• osaa tutkia kokeellisesti ja erilaisia  
+ malleja käyttäen hiilen yhdisteitä
+• ymmärtää, kuinka tieto hiiliyhdis-
+ teistä rakentuu kokeellisen toimin-
+ nan ja siihen kytkeytyvän mallinta-
+ misen kautta
+• osaa käyttää tieto- ja viestintätekno-
+ logiaa mallintamisen välineenä.
+Tutkimisen taitoja
+- liuoksen valmistus ja laimentaminen
+- liuoksen pitoisuuden määrittäminen  
+ standardisuoran ja lineaarisen mallin  
+ avulla
+- hiilen yhdisteiden ominaisuuksien tutki-
+ minen kuten sulamispisteiden järjestys ja  
+ liukoisuus 
+- joidenkin selvästi erottuvien funktionaa-
+ listen ryhmien tunnistaminen IR- ja eri-
+ laisten vety-ympäristöjen määrän tunnis-
+ taminen H-NMR-spektreistä
+- moolimassan arvioiminen MS-spektristä
+TVT-taitoja
+-  standardisuoran sovittaminen voidaan  
+ tehdä esimerkiksi konsentraatio/absor-
+ banssi tai massa/konsentraatio -dataan.  
+ Sovitus voidaan tehdä taulukkolaskenta-
+ ohjelmalla tai muulla suoran sovittami-
+ seen soveltuvalla ohjelmalla
+- ylioppilastutkinnossa käytettävän ohjel-
+ man kuten Marvin Sketchin käyttämi-
+ nen orgaanisten yhdisteiden mallintami-
+ sessa yleisten rakennekaavojen piirtämi-
+ sessä, yhdisteiden nimeäminen ja iso-
+ meerien esittäminen
+Matemaattisen osaamisen taitoja
+- liuoksen valmistamiseen ja laimentami-
+ seen liittyvät laskut
+- suoraan verrannollisuus standardisuoran  
+ määrittämisessä
+VALTAKUNNALLISET VALINNAISET OPINNOT
+– 15 –
+Tavoitteiden ja sisältöjen 
+täsmentäminen
+Tieto hiilen yhdisteistä, jota opiskelijan 
+pitää osata soveltaa, liittyy esimerkiksi sii -
+hen, minkälaisia fysikaalisia ominaisuuk -
+sia (sulamispiste tai liukoisuus) molekyy -
+lissä olevat funktionaaliset ryhmät ja muu 
+rakenne yhdisteelle aiheuttavat. Lisäksi 
+tieto saattaa olla kemiallista yleistietoa 
+yleisten yhdisteiden esiintymisestä tai käy -
+töstä. 
+Mallintamisella tarkoitetaan tiivistettyjen 
+rakennekaavojen, rakennekaavojen ja kol -
+miulotteisten mallien esittämistä sekä esi -
+merkiksi molekyylin pintojen tai muodos -
+tuvien osittaisvarausten mallintamista 
+myös sähköisillä välineillä. Moduulissa 
+KE3 aloitetaan viimeistään kemian mal -
+linnusohjelmien käyttö opiskelun osana. 
+Keskeiset sisällöt
+• liuoksen valmistus ja laimentaminen  
+ sekä standardisuoran sovittaminen  
+ pitoisuuden määrittämiseksi
+• hiilivetyjen sekä hiilen happi- ja typ-
+ piyhdisteiden funktionaaliset ryhmät  
+ ja nimeämisen perusteet
+• hapettuminen ja pelkistyminen hii-
+ len happiyhdisteissä
+• hiilen yhdisteiden rakenteiden mal-
+ lintaminen ja ominaisuuksien selittä-
+ minen rakenteen avulla
+- suoran sovittamisesta saadun lineaarisen  
+ mallin käyttö esimerkiksi tunnettua 
+ absorbanssia vastaavan pitoisuuden las- 
+ kemiseksi
+- suhdekaavan ja molekyylikaavan laske-
+ minen
+Mallinnuksen taitoja
+- hiiliyhdisteiden rakenteiden yleisten esit-
+ tämistapojen tuottaminen ja tulkitsemi-
+ nen
+- stereoisomeerien esittäminen kaksi- ja  
+ kolmiulotteisesti sekä esitysten tulkitse-
+ minen
+- elektronirakenteen esittäminen kvantti-
+ mekaanisella atomimallilla
+- hiilen hybridisaatio sidoksien kuvaami-
+ sessa
+– 16 –
+• suhdekaavan ja molekyylikaavan 
+ selvittäminen laskennallisesti sekä  
+ rakenneisomeria
+• kvanttimekaaninen atomimalli,  
+ hybridisaatio ja stereoisomeria hiili-
+ yhdisteissä
+• tutustuminen spektrien antamaan  
+ informaatioon aineen rakenteesta
+Moduulin keskeisiä sisältöjä voidaan 
+tarkastella esimerkiksi seuraavissa yhte -
+yksissä: arjen ja elinympäristön yksin -
+kertaiset molekyylit, kosmetiikka sekä 
+lääkkeet ja muut fysiologisesti vaikutta -
+vat aineet.
+Keskeisiä sisältöjä voidaan tarkastella 
+esimerkiksi seuraavilla kokeellisilla tut -
+kimuksilla: hiilen yhdisteiden ominai -
+suuksien tutkiminen, hiilen yhdisteiden 
+tunnistaminen funktionaalisten ryh -
+mien osoitusreaktioilla, liuoksen val -
+mistus ja laimentaminen sekä liuoksen 
+pitoisuuden määrittäminen standardi -
+suoran ja lineaarisen mallin avulla.
+Uutena sisältönä mainittu standardisuo -
+ran sovittaminen voidaan tehdä esimer -
+kiksi konsentraatio/absorbanssi tai massa/
+konsentraatio -dataan. Sovitus tehdään 
+suoran sovittamiseen soveltuvalla ohjel -
+malla kuten taulukkolaskentaohjelmalla.
+Orgaanisissa yhdisteryhmissä tutustutaan 
+hiilivetyihin (alkaani, alkeeni, alkyyni ja 
+aromaattinen hiilivety) ja hiilen happi- ja 
+typpiyhdisteisiin. Lisäksi tutustutaan hap -
+piyhdisteiden hapettumissarjaan (alkoholi, 
+aldehydi, ketoni ja karboksyylihappo). 
+Muiden kuin hapettumissarjan yhdistei -
+den hapettumista ja pelkistymistä ei tar -
+vitse käsitellä. Esimerkiksi eetterien, este -
+rien ja amidien reaktiot käsitellään mo -
+duulissa KE4. 
+Suhdekaava lasketaan alkuaineiden mas -
+soista tai näytteen massaprosenttisista 
+koostumuksista, mutta suhdekaavan mää -
+rittämistä palamistuotteista ei edellytetä. 
+Molekyylikaava voidaan määrittää käyttä -
+mällä MS-spektristä saatavaa moolimas -
+saa. 
+Spektrien tulkitsemisessa tavoitteena on 
+yhdistää annetut yksinkertaiset molekyylit 
+näiden spektreihin. Tunnistaminen tapah -
+tuu IR- ja H-NMR-spektrien funktionaali -
+sista ryhmistä antaman tiedon avulla. 
+Spektrometrian käsittelyssä paino on 
+spektrien tulkinnalla. opiskelijan pitäisi 
+esimerkiksi tunnistaa moolimassa massa-
+spektristä, mutta fraktioiden tulkintaa ei 
+edellytetä. IR-spektristä opetellaan tunnis -
+tamaan yleisiä ja helposti erottuvia sidok -
+sia kuten karbonyylihiilen sidos. H-NMR-
+spektristä voidaan käsitellä esimerkkinä 
+jonkin yksinkertaisen yhdisteen kuten eta -
+– 17 –
+nolin spektrin tulkitseminen. Opiskelijan 
+tulee tunnistaa spektristä erilaisten vety-
+ympäristöjen määrä ja osata tunnistaa hel -
+posti erottuvat funktionaaliset ryhmät.
+Kvanttimekaanisen atomimallin ja orbi -
+taalien avulla tarkennetaan aiemmin esi -
+tettyä kuorimallia. Mallin opettelun yhtey -
+dessä opitaan myös sen yhteys jaksolliseen 
+järjestelmään. Kvanttimekaanisen mallin 
+käsittelyä vahvistaa myös ionisoitumise -
+nergian käsittely. Elektroniaffiniteetin kä -
+sittelyä ei edellytetä. Kvanttimekaanisen 
+atomimallin opiskelussa tutustutaan mini -
+mienergiaperiaatteeseen, Paulin kielto -
+sääntöön ja Hundin sääntöön. Kvanttilu -
+kujen käyttöä tätä laajemmin ei edellytetä. 
+Mallin käytön tavoitteena on hiilen sitou -
+tumisen ja hiiliyhdisteen molekyylin muo -
+don selittäminen hybridisaation avulla, jo -
+ka johtaa stereoisomeriaan. Hybridisaati -
+oiden tarkastelussa rajoitutaan s- ja p-orbi -
+taalien hybridisaatioihin.
+Stereoisomeriasta käsitellään peilikuvaiso -
+meria ja cis-trans-isomeria sekä konfor -
+maatioisomeria. Yksinkertaisten isomee -
+rien nimeäminen myös E/Z-etuliitteillä 
+käsitellään. R/S- tai L/D-merkinnöistä 
+opiskelijan tulisi tunnistaa, että ne liittyvät 
+peilikuvaisomeereihin.
+
+– 18 –
+Tutkimisen taitoja
+- havaintojen yhdistäminen reaktioyhtä-
+ löihin esimerkiksi kaasuja muodostavien  
+ reaktioiden, saostumisreaktioiden tai 
+ rajoittavan tekijän päättelemisen yhtey-
+ dessä
+- titraus analyysimenetelmänä esimerkik-
+ si happo-emästitraus indikaattorilla
+- tulosten kirjaaminen, laskennallinen 
+ käsittely ja esittäminen
+TVT-taitoja
+- epäorgaanisten reaktioyhtälöiden 
+ kirjoittaminen tietokoneella
+- orgaanisten reaktioyhtälöiden kirjoitta-
+ minen esimerkiksi ylioppilastutkinto-
+ kokeessa käytettävällä Marvin Sketch-
+ ohjelmalla
+- yhtälön algebrallinen ratkaisu soveltu-
+ valla ohjelmalla
+Matemaattisen osaamisen taitoja
+- reaktioyhtälön tasapainottaminen ja  
+ stoikiometriset laskut
+- saantoprosentin ja rajoittavan tekijän  
+ määrittäminen  laskennallisesti
+- kaasulaskuissa tarvittavien yhtälöiden  
+ muodostaminen ja ratkaiseminen  
+ (pV=nRT, n=V/Vm)
+Mallinnuksen taitoja
+- ideaalikaasun mallia käytetään kuvaa-
+ maan kaasujen käyttäytymistä huomioi-
+ den mallin rajat
+KE4 
+Kemiallinen reaktio (2 op)
+Tavoitteet
+Moduulin tavoitteena on, että opiskelija
+• saa kokonaiskuvan kemiallisten re-
+ aktioiden moninaisuudesta ja merki-
+ tyksestä elinympäristössämme
+• osaa käyttää ja soveltaa reaktioihin  
+ liittyviä käsitteitä jokapäiväisen elä-
+ män, ympäristön ja yhteiskunnan 
+ ilmiöissä sekä nykyteknologian 
+ sovelluksissa
+• osaa tutkia kemiallisia reaktioita 
+ kokeellisesti ja erilaisia malleja käyt-
+ täen
+• ymmärtää aineen häviämättömyyden  
+ merkityksen kemiassa.
+
+– 19 –
+Keskeiset sisällöt 
+• reaktioiden tutkiminen kokeellisesti  
+ sekä tutkimustulosten käsittelemi-
+ nen, tulkitseminen ja esittäminen
+• kemiallisen reaktion symbolinen 
+ ilmaisu ja tasapainottaminen, 
+ reaktiotuotteiden kaavat ja nimet
+• saanto ja rajoittava tekijä kemialli-
+ sessa reaktiossa
+• ideaalikaasun tilanyhtälö ja aine-
+ määrä
+• saostumis- ja hajoamisreaktio, 
+ palamisreaktio
+• protolyysi, neutraloituminen ja 
+ titraus analyysimenetelmänä
+- reaktioyhtälöiden käyttäminen kemial-
+ listen reaktioiden kuvaamiseen
+- valmiiden reaktioita kuvaavien simulaa-
+ tioiden tai animaatioiden hyödyntämi-
+ nen
+Tavoitteiden ja sisältöjen 
+täsmentäminen
+Uuteen reaktiotyyppiin tutustuttaessa py -
+ritään esittelemään myös arkipäivän yh -
+teys, jossa reaktiotyyppi ja/tai reaktiotuot -
+teet esiintyvät (esimerkiksi polymeerima -
+teriaalin rakenne, ruoanvalmistus, pesuai -
+neet tms.)
+Kemiallisen reaktion mallina käytetään 
+törmäysteoriaa. Reaktio ymmärretään ta -
+pahtumana, jossa sidoksia katkeaa ja uusia 
+muodostuu. Reaktiomekanismeja ei edel -
+lytetä käsiteltäväksi. Törmäysteoriaa voi -
+daan tässä moduulissa käsitellä erityisesti 
+orgaanisten reaktioiden yhteydessä. Akti -
+voitumisenergiaan ja muihin energian -
+muutoksiin reaktiossa edetään vasta tule -
+vissa moduuleissa. 
+Reaktiota kuvataan reaktioyhtälöllä, jonka 
+kirjoittamista harjoitellaan myös sähköi -
+sesti soveltuvan molekyylimallinnusohjel -
+man ja editorien avulla. Opetuksessa on 
+hyvä käyttää myös erilaisia simulaatioita ja 
+videoita, joiden tapahtumia havainnoi -
+daan, tulkitaan ja ilmaistaan reaktioyhtä -
+löiden avulla. 
+Aineen häviämättömyyttä käsitellään lä -
+hinnä reaktioyhtälöiden tasapainottami -
+sen kautta. Ideaalikaasun tilanyhtälöön ja 
+– 20 –
+• additio, eliminaatio, substituutio,  
+ kondensaatio ja hydrolyysi hiiliyh-
+ disteissä sekä yleisimpien biomole-
+ kyylien muodostuminen
+• polymeroitumisreaktiot, polymee-
+ rien ominaisuudet, käyttö ja elin-
+ kaari
+Moduulin keskeisiä sisältöjä voidaan 
+tarkastella esimerkiksi seuraavissa yhte -
+yksissä: saannon merkitys vihreän ke -
+mian kannalta, palamistuotteet ja il -
+manlaatu, biomolekyylit ravinnossa, 
+polymeerimateriaalit vaatteissa ja arjen 
+käyttöesineissä sekä biotuotetekniikka 
+ja modernit materiaalit. 
+Keskeisiä sisältöjä voidaan tarkastella 
+esimerkiksi seuraavilla kokeellisilla tut -
+kimuksilla: reaktion saannon määrittä -
+minen, kaasua muodostavan reaktion 
+havainnointi ja osoitusreaktiot, esteri -
+synteesi ja -hydrolyysi, biomateriaalin 
+valmistaminen sekä muovien ominai -
+suuksien tutkiminen.
+NTP-olosuhteisiin tutustutaan stoikiomet -
+risten laskujen yhteydessä. 
+Kokeellisessa työskentelyssä harjoitellaan 
+tulosten kirjaamista ja laskennallista käsit -
+telyä sekä tulosten kirjallista esittämistä. 
+Hyvän mahdollisuuden tähän antaa esi -
+merkiksi happo-emästitraus, jossa tutkit -
+tavana aineena voidaan käyttää jotain tut -
+tua elintarviketta.
+Opetussuunnitelman perusteissa ehdote -
+tut kokeelliset työt ovat ehdotuksia mah -
+dollisiksi töiksi. Näiden sijaan tai lisäksi 
+voidaan tehdä myös stoikiometriaan kes -
+kittyviä töitä esimerkiksi rajoittavan teki -
+jän tai kaasun moolitilavuuden määrittä -
+minen tai esimerkiksi tutkia saostumisre -
+aktioita. Ehdotetuissa kokeellisissa töissä 
+mainitut kaasujen osoitusreaktiot tarkoit -
+tavat 
+yksinkertaisia kaasun tutkimisia kuten 
+vedyn, hapen tai hiilidioksidin toteamista 
+palavan tikun avulla tai vastaavaa.
+Hiilen yhdisteistä käsitellään tässä moduu -
+lissa muun muassa eetterit, esterit, amidit 
+sekä additio- ja kondensaatiopolymeerit. 
+Moduulissa käsitellään myös merkittävim -
+pien biomolekyylien kuten peptidien ja 
+sakkaridien sekä rasvojen muodostumi -
+nen. Myös proteiinien sekundääriseen, ter -
+tiääriseen ja kvaternääriseen rakenteeseen 
+ja DNA:n rakenteeseen tutustutaan.
+Polymeerien yhteydessä käsitellään muovi -
+en jako kerta- ja kestomuoveihin, biomuo-
+veihin ja biohajoaviin muoveihin. Tämä 
+luo hyvän kontekstin käsitellä elinkaa -
+riajattelua, kierrätettävyyttä, loppusijoi -
+tusta ja aineen käyttäytymistä luonnossa.
+– 21 –
+KE5 
+Kemiallinen energia ja kiertotalous (2 op) 
+Tavoitteet
+Moduulin tavoitteena on, että opiskelija
+• ymmärtää kemiallisen energian va-
+ rastoinnin ja hyödyntämisen periaat-
+ teita ja osaa perustella mielipiteitään  
+ keskustelussa energiaratkaisuista
+• ymmärtää energian häviämättömyy-
+ den ja energianmuutokset kemialli-
+ sissa reaktioissa
+• tuntee merkittävien metallien omi-
+ naisuuksia sekä valmistus- ja jalos-
+ tusprosesseja ympäristövaikutuksi-
+ neen
+• osaa tutkia sähkökemiaan liittyviä 
+ ilmiöitä kokeellisesti ja kuvata niitä  
+ malleja käyttäen
+• tuntee yhteiskunnassa merkittävien  
+ metallien kierrätyksen ja kiertotalou-
+ den periaatteet sekä niihin liittyviä  
+ ratkaisuja.
+Tutkimisen taitoja
+- tutkimuksen suunnittelu ja toteutus
+- hapetus-pelkistystitrauksen suoritta-
+ minen
+- sähköparin jännitteen tutkiminen
+- liukenemis- tai reaktioentalpian 
+ määritys
+TVT-taitoja
+- energiakaavion piirtäminen
+- mallikuvien piirtäminen esimerkiksi  
+ sähköparista tai elektrolyysilaitteistosta
+- laskinohjelmien käyttäminen yhtälö-
+ parien ratkaisuissa
+- merkintöjen tekeminen reaktioyhtälöi-
+ hin, esimerkiksi hapetuslukujen merkit-
+ seminen tai reaktioyhtälöiden yhteen-
+ lasku reaktiosarjoissa
+Matemaattisen osaamisen taitoja
+- entalpialaskut
+- reaktiosarjalaskut
+- seoslaskut
+- hapetusluvun määrittäminen
+- reaktion tasapainottaminen hapetus-
+ lukumuutosten avulla
+- sähköparin lähdejännitteen laskeminen  
+ normaalipotentiaalien avulla
+- sähkökemian laskut kaavalla It = nzF
+Mallinnuksen taitoja
+- kemiallisen reaktion energianmuutosten  
+ esittäminen ja tulkitseminen energiakaa-
+ vioissa
+– 22 –
+Keskeiset sisällöt
+• reaktiossa sitoutuva tai vapautuva  
+ energia muodostumisentalpioiden, 
+ sidosenergioiden ja Hessin lain avulla
+• reaktiosarja- ja seoslaskujen 
+ periaatteet
+• hapetusluvut ja hapettumis-pelkis-
+ tymisreaktiot
+• metallien ominaisuuksia ja käyttö-
+ kohteita, valmistus- ja jalostusproses-
+ seja sekä riittävyys ja kierrätettävyys
+• sähkökemian keskeiset periaatteet:  
+ jännitesarja, normaalipotentiaali, 
+ kemiallinen pari, elektrolyysi ja ke-
+ miallisen energian varastointi
+• luonnontieteelliseen tutkimukseen  
+ tutustuminen tai tutkimuksen tai 
+ ongelmanratkaisun ideointi ja suun-
+ nittelu
+Moduulin keskeisiä sisältöjä voidaan 
+tarkastella esimerkiksi seuraavissa yhte -
+yksissä: reaktiosarjat teollisuusproses -
+seissa, kaivannaisteollisuuden merkitys 
+yhteiskunnassa, energian tuotanto, va -
+rastoiminen ja käyttö uusiutuvassa 
+energiataloudessa sekä hybridienergia.
+Tavoitteiden ja sisältöjen 
+täsmentäminen
+Tässä moduulissa energiaa on tarkoitus 
+tarkastella kemian näkökulmasta. Reak -
+tioentalpian lisäksi tarkastellaan kemial -
+lista sidosta kemiallisen energian varas -
+toinnissa, esimerkiksi akun ja pariston 
+käyttö energiavarastona ja vetytalous.  
+Fysiikassa käsitellään laajasti energiantuo -
+tannon muotoja, niitä ei tässä ole tarpeen 
+käsitellä. 
+Merkittäviksi metalleiksi voidaan opinto -
+jakson rakenteesta riippuen valita raudan, 
+kuparin tai alumiinin lisäksi esimerkkejä 
+elektroniikkateollisuudesta. 
+Moduulissa voidaan palata myös tarkaste -
+lemaan jaksollisessa järjestelmässä ilmene -
+vää jaksollisuutta ionisoitumisenergioissa 
+sekä kvanttimekaanista atomimallia siir -
+tymämetallien yhteydessä. Siirtymämetal -
+likompleksien muodostumista vesiliuok-
+sissa ei ole tarpeen käsitellä.
+Uutena käsitteenä opetussuunnitelmaan 
+tuotu kiertotalous nähdään pelkkää kier -
+rätystä laajempana yhteiskunnallisena 
+ilmiönä.  Kiertotalous on materiaalien 
+tehokasta kiertoa, jossa ei synny jätettä, 
+sekä talousmalli, jossa kulutus vähenee 
+muuttamalla tuotteita palveluiksi ja jaka -
+malla käyttöä. Moduulissa  korostuu ke -
+mian antamat mahdollisuudet kiertotalou -
+den toteuttamiseen.
+Hapettumis-pelkistymisreaktioiden käsit -
+telyyn sisältyy puolireaktioiden muodosta -
+minen ja tasapainotetun kokonaisreaktion 
+kirjoittaminen. 
+– 23 –
+Luonnontieteelliseen tutkimukseen tutus -
+tutaan joko ideoimalla ja suunnittelemalla 
+tutkimus itse jostakin moduulin sisällöstä 
+(esimerkiksi metallien jalousjärjestys, me -
+tallien reaktiivisuus, seoksen koostumuk -
+sen määrittäminen) tai tutustumalla tutki -
+mukseen vierailulla korkeakouluun tai 
+työelämän kohteeseen. 
+Endoterminen ja eksoterminen reaktio 
+käsitellään entalpianmuutoksen kautta. 
+Entalpian muutoksen yhteydessä Gibbsin 
+energian käsittelyä ei edellytetä. 
+Energiakaavioiden käsittelyssä tutustutaan 
+jo aktivoitumisenergiaan ja siirtymisti -
+laan, mutta niihin palataan uudelleen seu -
+raavassa moduulissa (KE6) reaktionopeu -
+den ja siihen vaikuttavien tekijöiden yhtey -
+dessä.
+Keskeisiä sisältöjä voidaan tarkastella 
+esimerkiksi seuraavilla kokeellisilla tut -
+kimuksilla: liukenemis- tai reaktioen -
+talpian määritys kalorimetrissä, hape -
+tus-pelkistystitraus, sähkökemiallisen 
+parin jännitteen mittaaminen, esineen 
+pinnoittaminen elektrolyyttisesti, ve -
+den hajotus elektrolyysillä sekä poltto -
+kennon toiminnan tutkiminen.
+
+– 24 –
+Tavoitteet
+Moduulin tavoitteena on, että opiskelija
+• tunnistaa kemian merkityksen ter-
+ veyteen ja ympäristöön liittyvien 
+ ongelmien ratkaisemisessa
+• osaa tutkia kokeellisesti reaktiono-
+ peuteen ja kemialliseen tasapainoon  
+ liittyviä ilmiöitä
+• osaa käyttää laskennallisia ja graafisia  
+ malleja reaktionopeuden ja kemialli-
+ sen tasapainon kuvaamisessa, selittä-
+ misessä ja ennusteiden tekemisessä
+• osaa esittää tutkimustuloksia graafi-
+ sesti ja arvioida tutkimustuloksia ja  
+ -prosessia
+• tutustuu teollisuuden prosesseissa ja  
+ luonnossa tapahtuviin tasapainoreak-
+ tioihin ja niiden merkitykseen.
+Tutkimisen taitoja
+- mittausautomaatioon tutustuminen 
+ reaktionopeuden tai pH-arvon yhteydes-
+ sä ja itse kerätyn tai valmiin datan käyttö
+- tulosten esittäminen graafisesti ja esitys-
+ ten tulkitseminen kuten esimerkiksi  
+ happovakion tai pitoisuuden laskeminen  
+ titrauskäyrän avulla
+- mittauksen luotettavuuden arviointi,  
+ mittausmenetelmän ja mittaustulosten  
+ arviointi
+- puskuriominaisuuden havaitseminen  
+ kvalitatiivisesti
+TVT taitoja
+- reaktionopeuden käyrän piirtäminen 
+ sovittamalla 
+ mittauspisteisiin
+- pH-käyrän piirtäminen
+- tangentin piirtäminen sovitetulle 
+ käyrälle
+- laskinohjelman käyttö tasapaino- ja  
+ pH-laskuissa
+Matemaattisen osaamisen taitoja
+- hetkellisen ja keskimääräisen nopeuden  
+ määrittäminen
+- tasapainolaskut ja toisen ja korkeamman  
+ asteen yhtälöiden ratkaiseminen
+- pH-laskut ja logaritmien käyttö
+- happo- ja emäsvakiolaskut
+KE6 
+Kemiallinen tasapaino (2 op)
+– 25 –
+Keskeiset sisällöt
+• kemiallisen reaktion nopeus ja siihen  
+ vaikuttavat tekijät
+• homogeenisen tasapainon kvalitatii-
+ vinen ja kvantitatiivinen käsittely  
+ konsentraatioilla, tasapainotilaan  
+ vaikuttaminen
+• hapot ja emäkset ja niihin liittyvät  
+ käsitteet sekä palamistuotteiden 
+ reaktiot vedessä
+• happo-emästasapainon laskennalli-
+ nen käsittely
+• puskuriliuosten toimintaperiaate sekä  
+ elimistön ja luonnon puskurisystee-
+ mejä kvalitatiivisella tasolla
+• reaktionopeuteen ja tasapainoreakti-
+ oihin liittyvien ilmiöiden tutkiminen  
+ kokeellisesti sekä ilmiöiden mallinta-
+ minen ja analysointi graafisesti tieto-
+ konesovelluksella
+Mallinnuksen taitoja
+- tasapainotilan muodostumisen graafinen 
+ mallintaminen
+- reaktionopeuteen vaikuttavien tekijöiden  
+ mallintaminen törmäysteorian avulla
+Tavoitteiden ja sisältöjen 
+täsmentäminen
+Moduulin ensimmäisenä tavoitteena ja vii -
+meisenä sisältönä on mainittu tutustumi -
+nen kemian merkitykseen  ja mahdolli -
+suuksiin erilaisten ongelmien ratkaisussa. 
+Tutustumisen kohteena oleva ratkaisu voi-
+daan valita myös aiheesta, joka ei liity ta -
+sapainoreaktioihin tai reaktionopeuteen. 
+Työskentelyssä voidaan hyödyntää myös 
+aiemmilta kursseilta hankittua osaamista. 
+Tavoitteeseen voidaan ottaa myös opin-
+to-ohjauksellinen lähestymistapa, jolloin 
+se luo mahdollisuuden luoda katse opiske -
+lijan tulevaan opiskelu- tai työelämään.
+Reaktionopeuskuvaajia piirretään soveltu -
+vien tietokoneohjelmien avulla. Reak -
+tionopeuskuvaaja harjoitellaan piirtämään 
+myös funktion sovituksella. Kuvaajista 
+määritetään keskinopeus kahden pisteen 
+avulla ja hetkellinen nopeus tangentilla. 
+Titrauskäyrä voidaan piirtää esimerkiksi 
+ylioppilaskokeessa käytettävän GeoGeb -
+ra-ohjelman splini-sovituksella, Logger 
+Pro -ohjelman käyrän sovituksella tai jol -
+lain muulla tarkoitukseen soveltuvalla oh -
+jelmalla. Titrauskäyrältä määritetään ekvi -
+valenttikohta esimerkiksi tangentin avulla 
+tai silmämääräisesti ja sanallisesti perus -
+tellen. 
+– 26 –
+• tutustuminen kemian tarjoamiin  
+ mahdollisuuksiin jonkin terveyteen  
+ tai ympäristöön liittyvän ongelman  
+ ratkaisemisessa
+Moduulin keskeisiä sisältöjä voidaan 
+tarkastella esimerkiksi seuraavissa yhte -
+yksissä: vesi ja vedenpuhdistus, happa -
+moitumisen ja ilmastonmuutoksen eh-
+käisy, savukaasujen puhdistus sekä 
+lääkkeen tai jonkin peruskemikaalin 
+tuotantoprosessin tehokkuus ja ympä -
+ristövaikutusten arvioiminen.
+Keskeisiä sisältöjä voidaan tarkastella 
+esimerkiksi seuraavilla kokeellisilla tut -
+kimuksilla: reaktionopeuden määrittä -
+minen massan muutosta seuraamalla, 
+vahvan ja heikon protolyytin titraus -
+käyrien laatiminen, tasapainotilaan ku -
+ten kompleksinmuodostukseen vaikut -
+taminen sekä puskuriliuoksen valmista -
+minen ja puskurointikyvyn tutkiminen.
+Reaktion nopeutta lähestytään törmäys -
+teorian ja siirtymätilateorian avulla. Mo -
+duulissa käsitellään myös aktivoitumise -
+nergiaa, jonka avulla voidaan selittää kata -
+lyyttien toiminta. 
+Tasapainovakion muodostamista osapai -
+neiden avulla ei edellytetä.
+Puskuriliuoksen pH:ta ei tarvitse laskea, 
+mutta puskuriliuosten käyttäytymistä ja 
+pH:n muutoksen vastustusta voidaan tar -
+kastella kokeellisesti. Puskuriliuosten 
+kvantitatiivinen tarkastelu ei enää kuulu 
+lukion kemian keskeisiin sisältöihin.
+Tutkimustuloksien ja prosessin arvioimi -
+sen yhteydessä ei edellytetä esimerkiksi 
+virherajojen laskemista. Luotettavuuden 
+arvioinnissa huomioidaan erityisesti laa -
+dullisia tekijöitä kuten välineiden oikeaa 
+käyttöä, epäpuhtaita aineita tai mittausvä -
+lineiden epätarkkuutta, mutta myös esi -
+merkiksi yksittäisen virheellisen mittaus -
+pisteen poissulkemista.
+– 27 –
+– 28 –

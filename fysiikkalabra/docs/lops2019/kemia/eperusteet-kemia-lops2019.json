@@ -1,0 +1,1143 @@
+{
+ "id": 6832793,
+ "nimi": {
+  "en": "Chemistry",
+  "fi": "Kemia",
+  "sv": "Kemi"
+ },
+ "koodi": {
+  "id": 6862456,
+  "nimi": {
+   "en": "Chemistry",
+   "fi": "Kemia",
+   "sv": "Kemi"
+  },
+  "arvo": "KE",
+  "uri": "oppiaineetjaoppimaaratlops2021_ke",
+  "koodisto": "oppiaineetjaoppimaaratlops2021",
+  "versio": null
+ },
+ "_oppiaine": null,
+ "arviointi": {
+  "kuvaus": {
+   "_id": "9578998",
+   "_tunniste": "e27ece2e-0e39-44ea-8df2-cdff9216b92c",
+   "en": "<p>The assessment framework focuses on the attainment of the general objectives of chemistry, with the emphasis on module-specific objectives and mastery of core contents. Assessment and feedback given during the learning process and self-assessment help the students become aware of and develop their competence in chemistry.</p><p>The students’ ability to understand, illustrate, and present chemical information is taken into account in the assessment. The assessment also evaluates the students’ ability to apply chemical information, understand the fundamental principles of natural sciences and causal relations, and their overarching view of the whole. The assessment takes into account the students’ ability to evaluate information critically.</p><p>The assessment is based on a broad demonstration of competences and observation of the students’ conceptual and methodological skills and knowledge. The understanding and application of chemical information can be demonstrated in various ways. In addition to different outputs, the students’ working skills, such as formulation of questions and their research skills, are also assessed. The students’ ability to work experimentally and collect and use information is taken into account in the assessment.</p>",
+   "fi": "<p>Arviointi kohdistuu kemian yleisten tavoitteiden saavuttamiseen moduulikohtaisia tavoitteita ja keskeisten sisältöjen hallintaa painottaen. Oppimisprosessin aikana annettu arviointi ja palaute sekä itsearviointi tukevat opiskelijaa kemian osaamisensa tiedostamisessa ja kehittämisessä.</p>\n\n<p>Arvioinnissa otetaan huomioon opiskelijan kyky ymmärtää, havainnollistaa ja esittää kemiallista tietoa. Kemiallisen tiedon soveltaminen, luonnontieteellisten lainalaisuuksien ja syy- ja seuraussuhteiden ymmärtäminen sekä kokonaisuuksien hahmottaminen ovat myös arvioinnin kohteita. Arvioinnissa kiinnitetään huomiota opiskelijan taitoon arvioida tietoa kriittisesti.</p>\n\n<p>Arviointi perustuu monipuoliseen näyttöön ja opiskelijan käsitteellisten ja menetelmällisten tietojen ja taitojen havainnointiin. Kemiallisen tiedon ymmärtämistä ja soveltamista voidaan osoittaa eri tavoin. Erilaisten tuotosten lisäksi arvioidaan opiskelijan työskentelyä, kuten kysymysten muodostamista ja tutkimisen taitoja. Arvioinnissa otetaan huomioon taito työskennellä kokeellisesti, hankkia tietoa ja soveltaa sitä.</p>",
+   "sv": "<p>Bedömningen ska basera sig på de allmänna målen i lärokursen i kemi med betoning på modulspecifika mål och centrala innehåll. Bedömningen och den respons som ges under lärprocessen ska stödja den studerande att utveckla och bli medveten om sina kunskaper och färdigheter i kemi.</p>\n\n<p> </p>\n\n<p>I bedömningen ska man beakta den studerandes förmåga att förstå, åskådliggöra och presentera kemisk kunskap. Bedömningen ska också beakta den studerandes färdigheter att tillämpa kemisk kunskap och förståelse av naturvetenskapliga lagbundenheter samt samband mellan orsak och verkan. I bedömningen ska man också fästa uppmärksamhet vid den studerandes förmåga att kritiska utvärdera information.</p>\n\n<p> </p>\n\n<p>Bedömningen ska baseras på olika slags prestationer samt på observation av den studerandes begreppsliga och metodiska kunskaper och färdigheter. Den studerande kan visa sin förmåga att förstå och tillämpa kemisk kunskap på olika sätt. Bedömningen ska förutom olika arbeten även basera sig på den studerandes arbetssätt, som formulering av frågor och undersökningsfärdigheter. Vid bedömningen ska man ta i beaktande den studerandes förmåga att arbeta experimentellt och att inhämta och behandla information.</p>"
+  }
+ },
+ "tehtava": {
+  "kuvaus": {
+   "_id": "9579006",
+   "_tunniste": "b7d68597-cc02-4e5a-9ca8-6897ba52b8bb",
+   "en": "<p>The instruction of chemistry supports the development of students’ natural-scientific thinking and modern world view as part of a broad general education. The students learn to understand the significance of chemistry for everyday life and society, and for solving environmental challenges. The instruction introduces the students to the language and terminology of, and the ways of developing knowledge in the subject and disciplines associated with it. As the students’ natural-scientific literacy improves, it helps the students evaluate critically various everyday choices and viewpoints in social debates. The instruction develops the students’ curiosity about the study of chemistry; introduces them to the professions in the field of chemistry; and provides them with the skills needed to succeed in further studies in natural science fields and in fields applying natural sciences. Diverse learning situations and environments promote egalitarian and equal opportunities for learning.</p><p>The instruction of chemistry supports the understanding of concepts and phenomena in such a way that their macroscopic, microscopic, and symbolic levels integrate into a logical whole. Using students’ previous experiences and observations as a starting point, the instruction proceeds to describing and explaining phenomena as well as modelling the structure of matter and chemical reactions mathematically and by using chemical notation.</p><p>The instruction in chemistry employs varied and versatile teaching and learning methods, which develop the students’ conceptual and methodological competence. Observation and examination are key aspects in the instruction. Experimentation in its different forms supports the adopting and understanding of concepts, the learning of research skills, and the understanding of the character of natural sciences. Experimental work is carried out in accordance with the legislation related to chemical, waste, and occupational safety. Students learn to take joint responsibility for safety, which also develops safety competence required in the world of work.</p><p>As their studies progress, the students develop their overall research skills as well as the skills related to the core contents of each study module. Asking questions and making observations is the basis of research skills. The skills in measuring and classification and other research skills are improved by practising different methods. The students’ skills in processing and presenting information are also improved. The students develop their skills in experimental work towards the planning of their own research. At the same time, the students learn to draw conclusions, evaluate and present arguments about research results.</p>",
+   "fi": "<p>Kemian opetus tukee opiskelijan luonnontieteellisen ajattelun ja nykyaikaisen maailmankuvan kehittymistä osana monipuolista yleissivistystä. Se ohjaa ymmärtämään kemian ja sen sovellusten merkitystä jokapäiväisessä elämässä, yhteiskunnassa ja ympäristöhaasteiden ratkaisemisessa. Opetuksessa perehdytään oppiaineen ja sen taustalla olevien tieteenalojen kieleen, käsitteistöön ja tapoihin rakentaa tietoa. Opiskelijan luonnontieteellinen lukutaito kehittyy, mikä auttaa opiskelijaa arvioimaan kriittisesti erilaisia arjen valintoja sekä näkökulmia yhteiskunnallisessa keskustelussa. Opetus herättää kiinnostusta kemian opiskelua ja kemian alan ammatteja kohtaan sekä antaa valmiuksia menestyä jatko-opinnoissa luonnontieteellisillä ja luonnontieteitä soveltavilla aloilla. Monipuolisilla oppimistilanteilla ja -ympäristöillä edistetään opiskelijoiden mahdollisuuksia oppia yhdenvertaisesti ja tasa-arvoisesti.</p>\n\n<p>Kemian opetus tukee opiskelijan käsitteiden ja ilmiöiden ymmärtämistä siten, että niiden makroskooppinen, mikroskooppinen ja symbolinen taso muodostavat loogisen kokonaisuuden. Opiskelijan aikaisemmista kokemuksista ja havainnoista edetään ilmiöiden kuvaamiseen ja selittämiseen sekä aineen rakenteen ja kemiallisten reaktioiden mallintamiseen kemian merkkikielellä ja matemaattisesti.</p>\n\n<p>Kemian opetuksessa käytetään vaihtelevia ja monipuolisia opetus- ja opiskelumenetelmiä, joilla kehitetään opiskelijan käsitteellistä ja menetelmällistä osaamista. Opetuksen keskeisiin lähtökohtiin kuuluu havainnointi ja tutkiminen. Kokeellisuus eri muodoissaan tukee käsitteiden omaksumista ja ymmärtämistä, tutkimisen taitojen oppimista ja luonnontieteiden luonteen hahmottamista. Kokeellisessa työskentelyssä toimitaan kemikaali-, jäte- ja työturvallisuuslainsäädännön mukaisesti. Opiskelijat harjaantuvat ottamaan vastuuta yhteisestä turvallisuudesta, jolloin myös työelämässä tarvittava turvallisuusosaaminen kehittyy.</p>\n\n<p>Opiskelun edetessä tutkimisen taidot kehittyvät sekä kokonaisvaltaisesti että kunkin moduulin keskeisten sisältöjen osalta. Tutkimisen taitojen perustana on kysymysten ja havaintojen tekeminen. Mittaaminen, luokitteleminen ja muut tutkimisen taidot kehittyvät erilaisten menetelmien harjoittelun kautta. Myös opiskelijan tiedon käsittelyn ja esittämisen taidot karttuvat. Kokeellisen työn taidot etenevät kohti oman tutkimuksen suunnittelua. Samalla opiskelija oppii tekemään johtopäätöksiä sekä arvioimaan ja argumentoimaan tutkimuksen tuloksia.</p>",
+   "sv": "<p>Undervisningen i kemi ska stödja den studerande att utveckla ett naturvetenskapligt tänkande och en modern världsbild som en del av en mångsidig allmänbildning. Undervisningen ska ge den studerande insikter i kemins betydelse och dess tillämpningar för vardagen och samhället samt för att finna lösningar på miljörelaterade utmaningar. I undervisningen ska den studerande fördjupa sig i läroämnets språk och språket inom vetenskapsgrenarna i anknytning till kemin samt i kemins begreppsapparat och sättet att producera kunskap. Den studerande utvecklar sin naturvetenskapliga läsfärdighet, vilket hjälper hen att kritiskt utvärdera vardagliga val och ställningstaganden i samhällsdebatten. Undervisningen ska väcka ett intresse för kemistudier och yrken inom kemins område samt ge färdigheter för framgångsrika fortsatta studier inom naturvetenskap och naturvetenskapens tillämpningsområden. Med hjälp av mångsidiga lärsituationer och -miljöer möjliggör man att de studerande har jämlika och likvärdiga möjligheter att lära sig.</p>\n\n<p> </p>\n\n<p>Undervisningen i kemi ska stödja den studerande att förstå begreppen inom kemin samt skaffa sig en förståelse av kemiska fenomen där den makroskopiska och mikroskopiska nivån samt symbolnivån tillsammans bildar en logisk helhet. I undervisningen utgår man från den studerandes tidigare erfarenheter och observationer. Därefter beskrivs och förklaras fenomen, och modeller för materiens uppbyggnad och för kemiska reaktioner behandlas matematiskt och med hjälp av kemins symbolspråk.</p>\n\n<p> </p>\n\n<p>I undervisningen i kemi ska man använda varierande och mångsidiga undervisnings- och studiemetoder som utvecklar den studerandes begreppsliga kunskaper och metodkunskaper. Undervisningen ska utgå från observation och undersökning. Experiment i olika former gör det lättare för den studerande att tillägna sig och förstå begrepp, lära sig forskningsmetoder och förstå naturvetenskapernas karaktär. I experimentellt arbete ska man följa kemikalie-, avfalls- och arbetarskyddslagstiftningen. De studerande lär sig ta ansvar för den gemensamma säkerheten, vilket även utvecklar säkerhetskompetens som behövs i arbetslivet.</p>\n\n<p> </p>\n\n<p>Under studiernas gång utvecklas den studerandes forskningsfärdigheter både generellt och inom de centrala områden som behandlas i respektive modul. Grunden för ett forskande arbetssätt är att ställa frågor och göra iakttagelser. Den studerande lär sig mätning och klassificering samt övriga forskningsfärdigheter genom att öva olika metoder. Den studerande utvecklar också färdigheter att behandla och presentera information. Färdigheterna i experimentellt arbete ska utvecklas med målsättningen att den studerande självständigt kan planera en undersökning. Samtidigt lär sig den studerande att dra slutsatser samt utvärdera och argumentera resultatet av sin undersökning.</p>"
+  }
+ },
+ "opiskeluymparistoTyotavat": null,
+ "laajaAlaisetOsaamiset": {
+  "kuvaus": {
+   "_id": "9562475",
+   "_tunniste": "4ba1d962-9fa0-43c2-9e83-e616a91291e0",
+   "en": "<p>The instruction of chemistry provides the students with skills and knowledge that help them understand the importance of chemistry in their daily lives, health, and the environment, which supports the objectives of <strong>well-being competence</strong>. The students gain the ability to make choices in their daily lives which are beneficial for their personal health, the environment, and society. The learning methods in chemistry support a way of working in which the students identify their personal strengths and set their own goals. Methodological study is an important everyday skill which strengthens the students’ ability to cope and work, also in changing circumstances.</p><p>The experimental nature of the instruction of chemistry and the students’ own experimental work develop their working<em> </em>and collaboration skills and their critical thinking as well as inspire students to study chemistry. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\">The students develop their </a><strong><a target=\"_blank\" rel=\"noopener noreferrer nofollow\">interaction competence</a></strong><a target=\"_blank\" rel=\"noopener noreferrer nofollow\"> and they learn perseverance as well as to take responsibility for their work with the help of versatile working methods, such as project learning and working in groups</a>.</p><p>The instruction of chemistry makes the students aware of the difference between accurate usage of the language of chemistry and everyday language. The universal language of chemistry is explored using the students’ observations and the everyday language as starting points. In chemistry, the importance of language awareness and language knowledge is illustrated, in particular, through learning the terminology as well as through clear and logical reasoning of one’s own conclusions.</p><p>In the course of their studies of chemistry, the students practise writing, interpreting critically, presenting arguments about, and analysing different texts. Interpretation and production are used to develop multiliteracy skills, including written text, images, videos, models, simulations, tables, diagrams, and chemical notation. In chemistry, the skill to interpret and present symbolic models and sub-microscopic pictorial models for the same phenomena is a specific form of multiliteracy. Information and communication technology is also part of the current instruction of chemistry, which supports students’ <strong>multidisciplinary competence</strong>. It is used, among other things, for searching for information, collecting experimental observations, processing and interpreting measurement results, composing and presenting work as well as modelling and simulating. Computer-aided measuring systems can replace traditional tools and offer the possibility of saving research data as images and videos.</p><p>In the working methods of natural sciences, <strong>creative competence</strong> is demonstrated through the ability to formulate questions about the phenomena being observed and to apply, evaluate, combine, and analyse the collected data. Experimental working and problem-solving require a creative approach, and they develop creative thinking.</p><p>The instruction of chemistry supports the students’ <strong>societal competence</strong> and their <strong>global and cultural competence</strong>. The instruction develops the students’ ability to participate in social debates and joint decision-making by deepening their natural-scientific thinking and their understanding of the reliability, importance, and use of information. The historic development of information related to natural sciences provides the students with a perspective to the development of a scientific worldview and the significance of chemistry for social changes. Through innovations in chemistry and its modern applications, the students learn to understand the importance of chemistry for modern society, technology, and the world of work. Chemistry is required for developing new solutions and ensuring environmental and human well-being locally, nationally, and globally.</p><p>The instruction of chemistry reinforces the students’ <strong>ethical and environmental competence</strong> by deepening their understanding of various environmental problems and their reasons. The instruction steers the students towards taking responsibility for their own actions and the environment, using their competence in chemistry in the building of a sustainable future, and evaluating their own choices in relation to the sustainable use of natural resources and the circular economy. The students identify solutions provided by chemistry for various environmental challenges, such as climate change and safeguarding natural resources.</p>",
+   "fi": "<p>Kemian opetuksessa opiskelija omaksuu tietoja ja taitoja, jotka auttavat ymmärtämään kemian merkityksen oman arjen, terveyden ja elinympäristön kannalta, mikä tukee <strong>hyvinvointiosaamisen</strong> tavoitteita. Opiskelijalle muodostuu kyky tehdä arkielämässään valintoja, jotka ovat suotuisia hänen oman henkilökohtaisen terveytensä, ympäristön ja yhteiskunnan hyvinvoinnin kannalta. Kemian opiskelumenetelmät tukevat työskentelyä, jossa opiskelija tunnistaa omat vahvuutensa ja asettaa itselleen tavoitteita. Suunnitelmallinen opiskelu on tärkeä arjen taito, joka vahvistaa opiskelijan jaksamista ja kehittää kykyä työskennellä myös muuttuvissa olosuhteissa.</p>\n\n<p>Kemian opetuksen kokeellisuus ja opiskelijan oma tutkimuksellinen työskentely kehittävät työskentelyn<em> </em>ja yhteistyön taitoja sekä kriittistä ajattelua ja innostavat opiskelijaa kemian opiskeluun. Opiskelija kehittää <strong>vuorovaikutusosaamistaan</strong> ja oppii pitkäjänteisyyttä sekä vastuunottamista omasta työskentelystään monipuolisten työtapojen avulla, esimerkiksi projektioppimisella ja ryhmässä työskentelemällä.</p>\n\n<p>Kemian opetuksessa tiedostetaan kemian täsmällisen kielenkäytön ja arkikielen välinen ero. Universaalia kemian kieltä lähestytään opiskelijan havaintojen ja arkikielen näkökulmasta. Kemiassa kielitietoisuuden ja kielitaidon merkitys näkyy erityisesti käsitteistön oppimisessa ja omien päätelmien selkeässä ja johdonmukaisessa perustelemisessa.</p>\n\n<p>Kemian opintojen aikana harjoitellaan erilaisten tekstien kirjoittamista, kriittistä tulkitsemista, argumentointia ja analysointia. Monilukutaitoa kehitetään tulkitsemalla ja tuottamalla esimerkiksi kirjoitettua kieltä, kuvia, videoita, malleja, simulaatioita, taulukoita ja kuvaajia tai kemian merkkikieltä. Kemiassa erityinen monilukutaidon muoto on kyky tulkita ja esittää symbolisia malleja ja submikroskooppisia kuvallisia malleja samoista ilmiöistä. Myös tieto- ja viestintäteknologia on osa nykyaikaista ja <strong>monitieteistä osaamista</strong> tukevaa kemian opetusta. Sitä käytetään muun muassa tiedon etsimiseen, kokeellisten havaintojen keräämiseen, mittaustulosten käsittelyyn ja tulkitsemiseen, tuotosten laatimiseen ja esittämiseen sekä mallintamiseen ja simulointiin. Tietokonepohjaisella mittausjärjestelmällä voidaan korvata perinteisiä välineitä, ja tutkimusaineistoa on mahdollista taltioida myös kuvina ja videoina.</p>\n\n<p>Luonnontieteellisessä työskentelyssä <strong>luova osaaminen</strong> näkyy kykynä muodostaa kysymyksiä tarkasteltavista ilmiöistä sekä soveltaa, arvioida, yhdistellä ja analysoida hankittuja tietoja. Tutkimuksellinen opiskelu ja ongelmanratkaisu edellyttävät luovaa lähestymistapaa ja kehittävät luovaa ajattelua.</p>\n\n<p>Kemian opetus tukee opiskelijan <strong>yhteiskunnallista osaamista</strong> sekä <strong>globaali- ja kulttuuriosaamista</strong>. Opetus kehittää opiskelijan valmiuksia osallistua yhteiskunnalliseen keskusteluun ja yhteiseen päätöksentekoon syventämällä opiskelijan luonnontieteellistä ajattelua ja ymmärrystä tiedon luotettavuudesta, merkityksestä ja käytöstä. Luonnontieteellisen tiedon historiallinen kehitys avaa opiskelijalle näkymän sekä tieteellisen maailmankuvan kehitykseen että kemian merkitykseen yhteiskunnallisissa muutoksissa. Kemian innovaatioiden ja modernien sovellusten kautta opiskelija ymmärtää myös kemian merkityksen nyky-yhteiskunnassa, teknologiassa ja työelämässä. Kemiaa tarvitaan uusien ratkaisujen kehittämisessä sekä ympäristön ja ihmisten hyvinvoinnin turvaamisessa niin paikallisesti, kansallisesti kuin kansainvälisestikin.</p>\n\n<p>Kemian opetus vahvistaa <strong>eettisyyttä ja ympäristöosaamista</strong> syventämällä opiskelijan ymmärrystä erilaisista ympäristöongelmista ja niihin johtaneista syistä. Opetus ohjaa opiskelijaa ottamaan vastuuta omasta toiminnastaan sekä ympäristöstä, käyttämään kemian osaamistaan kestävän tulevaisuuden rakentamisessa sekä arvioimaan omia valintojaan luonnonvarojen kestävän käytön ja kiertotalouden kannalta. Opiskelija tunnistaa kemian tarjoamia ratkaisuja erilaisiin ympäristöhaasteisiin, kuten ilmastonmuutokseen ja luonnonvarojen riittävyyteen.</p>",
+   "sv": "<p>I undervisningen i kemi tillägnar sig den studerande färdigheter och kunskaper som hjälper hen att förstå kemins betydelse för den egna vardagen och hälsan samt för miljön, vilket stödjer målen för <strong>kompetens för välbefinnandet</strong>. Den studerande utvecklar en förmåga att i det dagliga livet fatta beslut som är fördelaktiga för hens personliga hälsa och miljöns och samhällets välbefinnande. Studiemetoderna i kemi ska stödja ett arbetssätt där den studerande kan identifiera sina egna styrkor och ställa upp egna mål. Systematiska studier är en viktig färdighet i vardagen som stärker den studerandes ork och utvecklar en förmåga att arbeta under föränderliga omständigheter.</p>\n\n<p> </p>\n\n<p>Kemiundervisningens experimentella karaktär och den studerandes eget undersökande arbete utvecklar den studerandes arbetssätt, samarbetsförmåga och förmåga till kritiskt tänkande samt inspirerar hen till kemistudier. Den studerande utvecklar sin <strong>kommunikativa kompetens</strong> och lär sig att arbeta långsiktigt och att ta ansvar för sitt eget arbete med hjälp av mångsidiga arbetssätt, till exempel genom projektinlärning och arbete i grupp.</p>\n\n<p> </p>\n\n<p>I undervisningen i kemi är man medveten om skillnaden mellan exakt språkbruk som används inom kemin och vardagligt språk. Den studerande får ta del av kemins universella språk utifrån sina egna iakttagelser och det vardagliga språket. I kemin framgår betydelsen av språklig medvetenhet och språkfärdigheter i synnerhet i lärandet av begrepp och framställningen av egna iakttagelser på ett tydligt och ändamålsenligt sätt.</p>\n\n<p> </p>\n\n<p>I studierna i kemi ska den studerande öva att skriva och kritiskt tolka olika texter, argumentera och analysera. Multilitteraciteten utvecklas till exempel genom att den studerande tolkar och producerar skrivet språk, bilder, videor, modeller, simuleringar, tabeller och grafer eller kemins symbolspråk. En särskild form av multilitteracitet inom kemin är förmågan att tolka och framställa symboliska modeller samt visuella modeller på submikroskopisk nivå av samma fenomen. Informations- och kommunikationsteknik är också en del av modern undervisning i kemi som stödjer <strong>tvärvetenskaplig kompetens</strong>. Den används till exempel för att hämta information, samla in data från observationer, behandla och tolka mätresultat, producera och presentera sina egna arbeten samt för att göra modeller och simuleringar. Ett datorbaserat mätsystem kan ersätta traditionella redskap, och undersökningsmaterialet kan även sparas i form av bilder och videor.</p>\n\n<p> </p>\n\n<p>I naturvetenskapligt arbete syns <strong>kreativ kompetens</strong> som en förmåga att formulera frågeställningar kring fenomen som granskas samt som en förmåga att tillämpa, utvärdera, kombinera och analysera information. Experimentellt arbete och problemlösning förutsätter ett kreativt förhållningssätt och utvecklar kreativt tänkande.</p>\n\n<p> </p>\n\n<p>Undervisningen i kemi stödjer den studerandes <strong>samhällskompetens </strong>samt <strong>globala och kulturella kompetens.</strong> Undervisningen utvecklar den studerandes färdigheter att delta i samhällsdebatten och det gemensamma beslutsfattandet genom att den studerande vidareutvecklar sitt naturvetenskapliga tänkande och sin förståelse av informationens tillförlitlighet, betydelse och användning. De naturvetenskapliga kunskapernas utveckling genom historien ger den studerande en bild av hur den vetenskapliga världsbilden har förändrats samt vilken betydelse kemin har haft för förändringarna i samhället. Innovationer inom kemin och moderna applikationer hjälper även den studerande att förstå kemins betydelse för det moderna samhället, teknologin och arbetslivet. Kemin behövs i utvecklingen av nya lösningar och när man ska trygga miljöns och människornas välbefinnande såväl på lokal nivå som på nationell och internationell nivå.</p>\n\n<p> </p>\n\n<p>Undervisningen i kemi stärker den studerandes <strong>etiska kompetens och miljökompetens</strong> genom att den studerande får en fördjupad förståelse av olika miljörelaterade problem och vad som orsakat dem. Undervisningen handleder den studerande att ta ansvar för sina egna handlingar och för miljön, att använda sina kunskaper i kemi för att bygga upp en hållbar framtid samt för att utvärdera sina egna val med beaktande av en hållbar användning av naturtillgångar och av cirkulär ekonomi. Den studerande lär sig identifiera vilka lösningar kemin erbjuder på olika miljöutmaningar, som klimatförändringen och naturtillgångarnas tillräcklighet.</p>"
+  }
+ },
+ "tavoitteet": {
+  "kuvaus": {
+   "_id": "9562478",
+   "_tunniste": "d142ce88-f31e-42ea-bca7-df38237bf295",
+   "en": "<p>The general objectives of the instruction of chemistry relate to the significance, values, and approaches of chemistry and to knowledge of chemistry and its use. The general objectives of the instruction are described in detail below.</p>",
+   "fi": "<p>Kemian opetuksen yleiset tavoitteet liittyvät kemian merkitykseen, arvoihin ja asenteisiin, tutkimisen taitoihin sekä kemian tietoihin ja niiden käyttämiseen. Tavoitealueittain opetuksen yleiset tavoitteet ovat seuraavat.</p>",
+   "sv": "<p>De allmänna målen för undervisningen i kemi hänför sig till kemins betydelse, värderingar och attityder, den studerandes forskningsfärdigheter och kunskaper i kemi samt användningen av dem. De allmänna målen för undervisningen är följande:</p>"
+  },
+  "tavoitealueet": [
+   {
+    "nimi": {
+     "_id": "9562336",
+     "_tunniste": "7661f4ea-4deb-4614-af6a-b403d93f7205",
+     "en": "Meaning, values and attitudes",
+     "fi": "Merkitys, arvot ja asenteet",
+     "sv": "Betydelse, värderingar och attityder"
+    },
+    "kohde": {
+     "_id": "9562335",
+     "_tunniste": "47b3297a-78c5-409e-970a-7c99e29eeef9",
+     "en": "The objective is that the students",
+     "fi": "Tavoitteena on, että opiskelija",
+     "sv": "Målet är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9562392",
+      "_tunniste": "8fc03694-801c-4dab-99a7-2f2ec0cea99d",
+      "en": "are guided in identifying their competence in chemistry, setting their personal goals, meeting learning challenges, and applying learning strategies in chemistry",
+      "fi": "saa ohjausta kemian osaamisensa tunnistamisessa, omien tavoitteiden asettamisessa, oppimishaasteiden kohtaamisessa ja kemian opiskelustrategioiden soveltamisessa",
+      "sv": "få handledning i att identifiera sina kunskaper i kemi, ställa upp egna mål, möta utmaningar i lärandet och tillämpa olika studiestrategier i läroämnet kemi"
+     },
+     {
+      "_id": "9562393",
+      "_tunniste": "dcdb7b00-c911-4eea-9769-821e6e42aae6",
+      "en": "are able to evaluate the solutions provided by chemistry and the technologies related to it as well as their significance for the individual, the environment and society",
+      "fi": "osaa arvioida kemian ja siihen liittyvien teknologioiden tarjoamia ratkaisuja sekä niiden merkitystä yksilön, ympäristön ja yhteiskunnan kannalta",
+      "sv": "kunna bedöma vilka lösningar kemin och den teknologi som anknyter till kemin erbjuder samt vilken betydelse de har för individen, miljön och samhället"
+     },
+     {
+      "_id": "9562394",
+      "_tunniste": "804a6afc-c8af-4f7d-b353-d05625c89857",
+      "en": "have opportunities to become familiar with the applications of chemistry through visits or collaboration with higher education institutions or workplaces at a local or international level",
+      "fi": "saa mahdollisuuksia perehtyä kemian sovelluksiin vierailujen, korkeakouluyhteistyön tai työelämäyhteistyön kautta paikallisella tai kansainvälisellä tasolla",
+      "sv": "få möjligheter att sätta sig in i kemins tillämpningar genom olika besök, samarbete med högskolor och arbetsliv på lokal eller internationell nivå"
+     },
+     {
+      "_id": "9562395",
+      "_tunniste": "786cc595-3007-4024-bd85-9f9e76d22017",
+      "en": "obtain sufficient knowledge for further studies in natural sciences and in fields that apply chemistry.",
+      "fi": "saa riittävät jatko-opintovalmiudet luonnontieteellisille ja kemiaa soveltaville aloille.",
+      "sv": "få tillräckliga färdigheter för fortsatta studier inom naturvetenskaper och naturvetenskapliga tillämpningsområden."
+     }
+    ]
+   },
+   {
+    "nimi": {
+     "_id": "9562343",
+     "_tunniste": "bd1b8e40-ed11-4eaa-94cb-0d1f76f214f5",
+     "en": "Research skills",
+     "fi": "Tutkimisen taidot",
+     "sv": "Undersökningsfärdigheter"
+    },
+    "kohde": {
+     "_id": "9562342",
+     "_tunniste": "dd93904c-2f37-4d7d-a472-a821bb7a96b9",
+     "en": "The objective is that the students",
+     "fi": "Tavoitteena on, että opiskelija",
+     "sv": "Målet är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9562397",
+      "_tunniste": "770286d7-2d00-4fa3-a7ab-54ade5fd172a",
+      "en": "understand the properties and development of natural-scientific knowledge and the scientific methods for producing knowledge collaboratively",
+      "fi": "ymmärtää luonnontieteellisen tiedon luonnetta ja kehittymistä sekä tieteellisiä tapoja tuottaa tietoa yhteisöllisesti",
+      "sv": "förstå den naturvetenskapliga kunskapens karaktär och utveckling samt vetenskapliga sätt att kollaborativt producera kunskap"
+     },
+     {
+      "_id": "9562398",
+      "_tunniste": "f5060842-d5d6-4da9-9ef1-57864a6d55f8",
+      "en": "are familiar with safe working methods in chemistry and can deal in an appropriate manner with the chemical waste that is produced",
+      "fi": "tuntee kemian turvalliset työskentelytavat ja osaa käsitellä syntyneet kemikaalijätteet asianmukaisesti",
+      "sv": "känna till säkra arbetssätt inom kemin och kunna hantera kemikalieavfall på vederbörligt sätt"
+     },
+     {
+      "_id": "9562399",
+      "_tunniste": "ea648a66-3386-4388-9ac7-5720483d3257",
+      "en": "are able to formulate questions about the phenomena being observed and develop the questions further into starting points for research and problem-solving",
+      "fi": "osaa muodostaa kysymyksiä tarkasteltavista ilmiöistä ja kehittää kysymyksiä edelleen tutkimusten ja ongelmanratkaisun lähtökohdiksi",
+      "sv": "kunna formulera frågor om de fenomen som studeras och vidareutveckla frågeställningarna som utgångspunkt för undersökning och problemlösning"
+     },
+     {
+      "_id": "9562400",
+      "_tunniste": "b96e4b44-1525-4a51-a3d6-fffea7cf7642",
+      "en": "are able to carry out experimental research using working methods typical of chemistry",
+      "fi": "osaa toteuttaa kokeellisia tutkimuksia käyttäen kemialle tunnusomaisia työmenetelmiä",
+      "sv": "kunna genomföra experimentella undersökningar med hjälp av arbetssätt som är karakteristiska för kemin"
+     },
+     {
+      "_id": "9562401",
+      "_tunniste": "2f800dc2-f097-4251-bd9c-ccd3f0e33cea",
+      "en": "know how to process, interpret, and present research results and analyse and evaluate them and the whole research process.",
+      "fi": "osaa käsitellä, tulkita ja esittää tutkimusten tuloksia sekä analysoida ja arvioida niitä ja koko tutkimusprosessia.",
+      "sv": "kunna behandla, tolka och presentera undersökningsresultat samt analysera och bedöma dem och hela undersökningsprocessen."
+     }
+    ]
+   },
+   {
+    "nimi": {
+     "_id": "9562351",
+     "_tunniste": "10990009-2418-4051-94a3-16a825d55721",
+     "en": "Knowledge of chemistry and its use",
+     "fi": "Kemian tiedot ja niiden käyttäminen",
+     "sv": "Kunskaper i kemi och användningen av dem"
+    },
+    "kohde": {
+     "_id": "9562350",
+     "_tunniste": "badf6f98-6477-46fd-af9b-a5adbbd59544",
+     "en": "The objective is that the students",
+     "fi": "Tavoitteena on, että opiskelija",
+     "sv": "Målet är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9562403",
+      "_tunniste": "ccb6a6e1-3a8b-4d1b-85c2-8f585d9e7cd4",
+      "en": "are able to use and employ key concepts in chemistry",
+      "fi": "osaa käyttää ja soveltaa kemian keskeisiä käsitteitä",
+      "sv": "kunna använda och tillämpa de centrala begreppen inom kemin"
+     },
+     {
+      "_id": "9562404",
+      "_tunniste": "a1391a55-23b7-44a1-83ad-3d580f13ea6e",
+      "en": "know how to use different models to describe and explain phenomena and make forecasts",
+      "fi": "osaa käyttää erilaisia malleja ilmiöiden kuvaamisessa ja selittämisessä sekä ennusteiden tekemisessä",
+      "sv": "kunna använda olika modeller för att beskriva och förklara fenomen samt göra prognoser"
+     },
+     {
+      "_id": "9562405",
+      "_tunniste": "640990e2-3c14-4711-880f-919817e977b2",
+      "en": "know how to make versatile use of appropriate programs as tools for modelling and expressing numerical and graphical solutions and results",
+      "fi": "osaa käyttää monipuolisesti asianmukaisia ohjelmia mallintamisen, laskennallisten ja graafisten ratkaisujen sekä tulosten ilmaisemisen välineenä",
+      "sv": "mångsidigt kunna använda ändamålsenliga program för att skapa modeller samt uttrycka matematiska och grafiska lösningar och resultat"
+     },
+     {
+      "_id": "9562406",
+      "_tunniste": "5350d4c0-99df-469f-aec2-fe0e7d89ea9f",
+      "en": "are able to use diverse information sources and critically evaluate information presented in different contexts by applying their knowledge in chemistry.",
+      "fi": "osaa käyttää monipuolisia tietolähteitä ja arvioida eri yhteyksissä esitettyä tietoa kriittisesti kemian osaamisensa avulla.",
+      "sv": "kunna använda mångsidiga informationskällor samt utifrån sina kunskaper i kemi kritiskt kunna bedöma information som presenterats i olika sammanhang."
+     }
+    ]
+   }
+  ]
+ },
+ "pakollisetModuulitKuvaus": null,
+ "valinnaisetModuulitKuvaus": null,
+ "moduulit": [
+  {
+   "id": 6833236,
+   "nimi": {
+    "en": "Chemistry and I ",
+    "fi": "Kemia ja minä ",
+    "sv": "Kemi och jag"
+   },
+   "pakollinen": true,
+   "koodi": {
+    "id": 6833276,
+    "nimi": {
+     "en": "Chemistry and I ",
+     "fi": "Kemia ja minä ",
+     "sv": "Kemi och jag"
+    },
+    "arvo": "KE1",
+    "uri": "moduulikoodistolops2021_ke1",
+    "koodisto": "moduulikoodistolops2021",
+    "versio": null
+   },
+   "laajuus": 1,
+   "kuvaus": {
+    "_id": "9562506",
+    "_tunniste": "79cf9c21-35fd-4207-abf9-c76f21f2e671",
+    "en": "<p>The module reinforces the students’ existing competence in chemistry and the significance of chemistry for their own lives. Exploring the concept of the amount of a substance introduces the students to the quantitative side of chemistry. In experimental work, the students learn safe and observant working methods. The module emphasises the transversal competence objectives of well-being competence and societal competence.</p>",
+    "fi": "<p>Moduulissa vahvistetaan opiskelijan aiempaa kemian osaamista ja tuodaan näkyväksi kemian merkitystä opiskelijan omassa elämässä. Tutustuminen ainemäärän käsitteeseen esittelee kemiasta kvantitatiivisen puolen. Kokeellisessa työssä harjoitellaan erityisesti turvallista ja huolellista työskentelyä. Moduulissa korostuvat hyvinvointiosaamisen ja yhteiskunnallisen osaamisen laaja-alaiset tavoitteet.</p>",
+    "sv": "<p>I modulen förstärks den studerandes tidigare kunskaper i kemi och man synliggör kemins betydelse i hens eget liv. Den studerande får ta del av den kvantitativa sidan av kemin genom att bekanta sig med begreppet substansmängd. I det experimentella arbetet övar den studerande sig i synnerhet på säkra och omsorgsfulla arbetssätt. I modulen betonas målen för kompetens för välbefinnande och samhällelig kompetens.</p>"
+   },
+   "tavoitteet": {
+    "kohde": {
+     "_id": "9562511",
+     "_tunniste": "12e5f8f6-a0d5-4689-bcf5-09d8260e332f",
+     "en": "The objective of the module is that the students",
+     "fi": "Moduulin tavoitteena on, että opiskelija",
+     "sv": "Målen för modulen är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9571627",
+      "_tunniste": "cbadb3b6-8f93-4fbf-80ee-f418c59e07b2",
+      "en": "gain experiences that inspire and deepen their interest in chemistry and the study of chemistry, and learn about the professions and opportunities for further studies in the field of chemistry",
+      "fi": "saa kokemuksia, jotka herättävät ja syventävät kiinnostusta kemiaa ja sen opiskelua kohtaan, ja tutustuu kemian alan ammatteihin ja jatko-opintomahdollisuuksiin",
+      "sv": "få erfarenheter som väcker och fördjupar intresset för kemi och kemistudier samt bekantar sig med yrken och fortsatta studiemöjligheter inom kemins område"
+     },
+     {
+      "_id": "9571628",
+      "_tunniste": "a59ce20f-3f19-4e93-ab65-626fe24a669f",
+      "en": "gain the ability to participate in a social debate related to chemistry and can evaluate the reliability of information sources",
+      "fi": "saa valmiuksia osallistua kemiaan liittyvään yhteiskunnalliseen keskusteluun ja osaa arvioida tietolähteiden luotettavuutta",
+      "sv": "utveckla sina förutsättningar att delta i samhällsdebatten i frågor som anknyter till kemi och att bedöma tillförlitligheten i olika informationskällor"
+     },
+     {
+      "_id": "9571629",
+      "_tunniste": "2a4dd534-d982-431d-89ed-6602f7680958",
+      "en": "learn to use the periodic table as a tool for chemical reasoning",
+      "fi": "oppii käyttämään jaksollista järjestelmää kemiallisen päättelyn apuna",
+      "sv": "lära sig att använda det periodiska systemet som hjälpmedel för att dra slutsatser i kemin"
+     },
+     {
+      "_id": "9571630",
+      "_tunniste": "e787b28f-86fe-4fe3-97d3-40fe64b39675",
+      "en": "are able to use and apply information about the properties of substances and their safety in everyday choices",
+      "fi": "osaa käyttää ja soveltaa tietoa aineiden ominaisuuksista ja niiden turvallisuudesta arjen valinnoissa",
+      "sv": "kunna använda och tillämpa information om ämnens egenskaper och deras säkerhet i vardagens val"
+     },
+     {
+      "_id": "9571631",
+      "_tunniste": "eedd9243-f30d-4867-8d72-bf6321a61e56",
+      "en": "are able to experimentally examine the chemical composition and concentration of a mixture and observe the occupational safety aspects.",
+      "fi": "osaa tutkia kokeellisesti seoksen koostumusta ja pitoisuutta sekä ottaa huomioon työturvallisuusnäkökohdat.",
+      "sv": "experimentellt undersöka sammansättning och halt för en blandning, samt beakta olika aspekter på arbetssäkerhet."
+     }
+    ]
+   },
+   "sisallot": [
+    {
+     "kohde": null,
+     "sisallot": [
+      {
+       "_id": "9562520",
+       "_tunniste": "a8167ca2-d6cc-41c0-8bf6-97ce329a2f7d",
+       "en": "evaluating the safety of everyday substances and the significance of chemistry for the students’ own lives",
+       "fi": "arjen aineiden turvallisuuden arviointi ja kemian merkitys omassa elämässä",
+       "sv": "bedömning av hur trygg användningen av olika ämnen är i vardagen och kemins betydelse i det egna livet"
+      },
+      {
+       "_id": "9562521",
+       "_tunniste": "c83e5785-d876-4cc1-b6c2-9bbdbd6ea707",
+       "en": "the importance of chemistry in the world of work and further studies",
+       "fi": "kemian merkitys työelämässä ja jatko-opinnoissa",
+       "sv": "kemins betydelse i arbetslivet och fortsatta studier"
+      },
+      {
+       "_id": "9562522",
+       "_tunniste": "4215cf24-62f6-4506-84ba-8cc526dd5258",
+       "en": "the periodic table and the structure of an atom with the electron shell model",
+       "fi": "jaksollinen järjestelmä ja atomin rakenne elektronikuorimallin avulla",
+       "sv": "det periodiska systemet och atomens uppbyggnad med hjälp av elektronskalsmodellen"
+      },
+      {
+       "_id": "9562523",
+       "_tunniste": "2d76c53a-cb6a-41a8-9213-0d5f45ca4e0c",
+       "en": "pure substances, mixtures, and separation techniques",
+       "fi": "puhtaat aineet, seokset ja erotusmenetelmät",
+       "sv": "rena ämnen, blandningar och separeringsmetoder"
+      },
+      {
+       "_id": "9562524",
+       "_tunniste": "f3f1be26-bc19-4c23-873d-674bd1a5b730",
+       "en": "amount of substance and concentration",
+       "fi": "ainemäärä ja konsentraatio",
+       "sv": "substansmängd och koncentration"
+      }
+     ]
+    },
+    {
+     "kohde": {
+      "_id": "9562525",
+      "_tunniste": "239f77f5-502d-463f-bd33-91ef4286f3d9",
+      "en": "The core contents of the module can be investigated, for example, in the following contexts: food and food additives, trace elements, health, and consumer choices.",
+      "fi": "Moduulin keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavissa yhteyksissä: elintarvikkeet ja elintarvikelisäaineet, hivenaineet ja terveys sekä kuluttajan valinnat.",
+      "sv": "Centrala innehåll i modulen kan granskas till exempel i följande sammanhang: livsmedel och deras tillsatsämnen, spårämnen och hälsa samt konsumentens val."
+     },
+     "sisallot": []
+    },
+    {
+     "kohde": {
+      "_id": "9562527",
+      "_tunniste": "004743d7-98ce-4f79-bf9d-0aaa8b68d07c",
+      "en": "The core contents can be explored, for example, with the following experimental investigations: determining the chemical composition or concentration using separation techniques and flame tests.",
+      "fi": "Keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavilla kokeellisilla tutkimuksilla: seoksen koostumuksen tai pitoisuuden selvittäminen erotusmenetelmiä käyttäen sekä liekkikokeet.",
+      "sv": "Centrala innehåll kan granskas till exempel med följande experiment: utredning av sammansättningen eller koncentrationen av en blandning genom att använda separeringsmetoder samt lågprov."
+     },
+     "sisallot": []
+    }
+   ],
+   "_oppiaine": "6832793",
+   "perusteenOsa": {
+    "osanTyyppi": "lukio_moduuli",
+    "nimi": {
+     "en": "Chemistry and I ",
+     "fi": "Kemia ja minä ",
+     "sv": "Kemi och jag"
+    },
+    "meta": null
+   }
+  },
+  {
+   "id": 6833237,
+   "nimi": {
+    "en": "Chemistry and a sustainable future",
+    "fi": "Kemia ja kestävä tulevaisuus ",
+    "sv": "Kemi och hållbar framtid"
+   },
+   "pakollinen": true,
+   "koodi": {
+    "id": 6833277,
+    "nimi": {
+     "en": "Chemistry and a sustainable future",
+     "fi": "Kemia ja kestävä tulevaisuus ",
+     "sv": "Kemi och hållbar framtid"
+    },
+    "arvo": "KE2",
+    "uri": "moduulikoodistolops2021_ke2",
+    "koodisto": "moduulikoodistolops2021",
+    "versio": null
+   },
+   "laajuus": 1,
+   "kuvaus": {
+    "_id": "9562544",
+    "_tunniste": "1f255ce4-a2ef-48c9-942f-3ed84b71532c",
+    "en": "<p>In this module, the students develop their understanding of chemical bonds and the importance these bonds have for the properties of a substance. The students practise drawing conclusions from observations specifically during the experimental work. The module also introduces them to solutions based on natural sciences for promoting a sustainable lifestyle. The module emphasises the transversal competence objectives of multidisciplinary and creative competence and societal competence.</p>",
+    "fi": "<p>Moduulissa opiskelija syventää käsitystään kemiallisista sidoksista ja niiden merkityksestä aineen ominaisuuksille. Kokeellisessa työskentelyssä harjoitellaan erityisesti johtopäätösten tekemistä havainnoista. Opinnoissa tutustutaan myös luonnontieteiden ratkaisuihin kestävän elämäntavan edistämisessä. Moduulissa korostuvat monitieteisen ja luovan osaamisen sekä yhteiskunnallisen osaamisen laaja-alaiset tavoitteet.</p>",
+    "sv": "<p>I modulen fördjupar den studerande sin uppfattning om kemiska bindningar och deras betydelse för egenskaperna hos ett ämne. I det experimentella arbetet övar den studerande att i synnerhet dra slutsatser utifrån observationer. I studierna introduceras den studerande också till naturvetenskapliga lösningar för att främja en hållbar livsstil. I modulen betonas målen för tvärvetenskaplig och kreativ kompetens samt för samhällelig kompetens.</p>"
+   },
+   "tavoitteet": {
+    "kohde": {
+     "_id": "9562555",
+     "_tunniste": "ad5e7dc2-890d-4031-87bd-a82e13d91060",
+     "en": "The objective of the module is that the students",
+     "fi": "Moduulin tavoitteena on, että opiskelija",
+     "sv": "Målen för modulen är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9562556",
+      "_tunniste": "9b68e955-834f-4f10-902c-1fa5d565332b",
+      "en": "gain experiences that inspire and deepen their interest in chemistry and the study of chemistry, and learn about the importance of chemistry in promoting a sustainable lifestyle",
+      "fi": "saa kokemuksia, jotka herättävät ja syventävät kiinnostusta kemiaa ja sen opiskelua kohtaan, ja tutustuu kemian merkitykseen kestävän elämäntavan edistämisessä",
+      "sv": "få erfarenheter som väcker och fördjupar intresset för kemi och kemistudier samt bekantar sig med kemins betydelse i främjandet av en hållbar livsstil"
+     },
+     {
+      "_id": "9562557",
+      "_tunniste": "d22e87d1-a378-45f5-a3bd-6e7e1f4e5620",
+      "en": "learn about the properties and development of natural-scientific knowledge and scientific methods for producing knowledge",
+      "fi": "tutustuu luonnontieteellisen tiedon luonteeseen ja sen kehittymiseen sekä tieteellisiin tapoihin tuottaa tietoa",
+      "sv": "bekanta sig med den naturvetenskapliga kunskapens karaktär och utveckling samt vetenskapliga sätt att producera kunskap"
+     },
+     {
+      "_id": "9562558",
+      "_tunniste": "6bc37eeb-0147-43a6-acd4-8afafad169dc",
+      "en": "are able to experimentally examine the properties of a substance",
+      "fi": "osaa tutkia aineen ominaisuuksia kokeellisesti",
+      "sv": "kunna undersöka ett ämnes egenskaper experimentellt"
+     },
+     {
+      "_id": "9562559",
+      "_tunniste": "758a7224-db52-4718-8e0d-b83659a424fb",
+      "en": "know how to apply the models for the chemical structure of a substance when comparing the properties of the substance",
+      "fi": "osaa soveltaa aineen rakenteen malleja aineen ominaisuuksien vertailussa",
+      "sv": "kunna tillämpa modeller för ett ämnes struktur för att jämföra egenskaper hos ämnen"
+     },
+     {
+      "_id": "9562560",
+      "_tunniste": "3c822e40-e8df-49cb-aec1-52ebfdca3e3e",
+      "en": "understand the significance of chemistry to the environment and society as a way of providing solutions together with other natural sciences.",
+      "fi": "ymmärtää kemian merkityksen ympäristölle ja yhteiskunnalle ratkaisujen tarjoajana yhdessä muiden luonnontieteiden kanssa.",
+      "sv": "förstå kemins betydelse för miljön och samhället som en nyckel till lösningar tillsammans med de övriga naturvetenskaperna."
+     }
+    ]
+   },
+   "sisallot": [
+    {
+     "kohde": null,
+     "sisallot": [
+      {
+       "_id": "9562547",
+       "_tunniste": "4982e6bd-5dd8-4ba6-b800-b6c2352ba3da",
+       "en": "exploring examples of promoting a sustainable lifestyle in natural sciences",
+       "fi": "tutustuminen joihinkin esimerkkeihin kestävän elämäntavan edistämisessä luonnontieteissä",
+       "sv": "introduktion till några exempel på hur man främjar en hållbar livsstil i naturvetenskaperna"
+      },
+      {
+       "_id": "9562548",
+       "_tunniste": "3e19deb6-2340-4c2a-9227-687875b12de7",
+       "en": "presenting models for the chemical structure of a substance and the formula for a compound",
+       "fi": "aineen rakenteen mallien ja yhdisteen kaavan esittäminen",
+       "sv": "framställning av modeller för strukturen hos ett ämne och formeln för en kemisk förening"
+      },
+      {
+       "_id": "9562549",
+       "_tunniste": "f4dfd6bc-9944-46bf-ae6d-f4084d74879f",
+       "en": "weak and strong bonds and polarity of elements and compounds",
+       "fi": "alkuaineiden ja yhdisteiden vahvat ja heikot sidokset sekä poolisuus",
+       "sv": "grundämnens och föreningars starka och svaga bindningar samt polaritet"
+      },
+      {
+       "_id": "9562550",
+       "_tunniste": "bab9ed3b-beaf-4149-b05f-21de18ea54fd",
+       "en": "examining experimentally the properties of substances and explaining them with the help of the chemical structure of a substance",
+       "fi": "aineiden ominaisuuksien tutkiminen kokeellisesti ja selittäminen aineen rakenteen avulla",
+       "sv": "experimentell undersökning av ämnens egenskaper och beskrivning med hjälp av ämnets struktur"
+      }
+     ]
+    },
+    {
+     "kohde": {
+      "_id": "9562551",
+      "_tunniste": "2ad76152-9b0d-4367-9fa2-4483c8680429",
+      "en": "The core contents of the module can be investigated, for example, in the following contexts: water and air, cycle of chemical elements and sufficiency of chemical elements, life cycle thinking and the circular economy, green chemistry and the historic development of atomic and bond models.",
+      "fi": "Moduulin keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavissa yhteyksissä: vesi ja ilma, alkuaineiden kierto ja riittävyys, elinkaariajattelu ja kiertotalous, vihreä kemia sekä atomi- tai sidosmallien historiallinen kehittyminen.",
+      "sv": "Centrala innehåll i modulen kan granskas till exempel i följande sammanhang: vatten och luft,  grundämnens kretslopp och tillräcklighet, livscykeltänkande och cirkulär ekonomi, grön kemi samt den historiska utvecklingen av atom- eller bindningsmodeller."
+     },
+     "sisallot": []
+    },
+    {
+     "kohde": {
+      "_id": "9562553",
+      "_tunniste": "9243b428-5b39-4b72-9017-a2e5f4ab8488",
+      "en": "The core contents can be explored, for example, with the following experimental investigations: examining the properties of substances and explaining them with the help of bonds, examining the properties of water.",
+      "fi": "Keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavilla kokeellisilla tutkimuksilla: aineiden ominaisuuksien tutkiminen ja selittäminen sidosten avulla sekä veden ominaisuuksien tutkiminen.",
+      "sv": "Centrala innehåll kan granskas till exempel med följande experiment: undersökning och förklaring av egenskaper hos ämnen med hjälp av bindningar samt undersökning av egenskaper hos vatten."
+     },
+     "sisallot": []
+    }
+   ],
+   "_oppiaine": "6832793",
+   "perusteenOsa": {
+    "osanTyyppi": "lukio_moduuli",
+    "nimi": {
+     "en": "Chemistry and a sustainable future",
+     "fi": "Kemia ja kestävä tulevaisuus ",
+     "sv": "Kemi och hållbar framtid"
+    },
+    "meta": null
+   }
+  },
+  {
+   "id": 6833238,
+   "nimi": {
+    "en": "Molecules and models",
+    "fi": "Molekyylit ja mallit ",
+    "sv": "Molekyler och modeller"
+   },
+   "pakollinen": false,
+   "koodi": {
+    "id": 6839484,
+    "nimi": {
+     "en": "Molecules and models",
+     "fi": "Molekyylit ja mallit ",
+     "sv": "Molekyler och modeller"
+    },
+    "arvo": "KE3",
+    "uri": "moduulikoodistolops2021_ke3",
+    "koodisto": "moduulikoodistolops2021",
+    "versio": null
+   },
+   "laajuus": 2,
+   "kuvaus": {
+    "_id": "9562562",
+    "_tunniste": "a14859d6-83c2-429e-897d-911bec6fd7d4",
+    "en": "<p>The module deals with carbon compounds, their structure, and their properties. Information and communication technology is used for modelling molecules. The significance of carbon compounds for students’ lives is explored in relation to health and welfare. The module also emphasises the transversal competence objectives of societal competence and global competence.</p>",
+    "fi": "<p>Moduulissa tarkastellaan hiilen yhdisteitä, niiden rakennetta ja ominaisuuksia. Tieto- ja viestintäteknologiaa käytetään molekyylien mallintamisessa. Hiilen yhdisteiden kemian merkitystä opiskelijan omaan elämään tarkastellaan hyvinvoinnin ja terveyden kannalta. Moduulissa painottuvat myös yhteiskunnallisen osaamisen ja globaaliosaamisen laaja-alaiset tavoitteet.</p>",
+    "sv": "<p>I modulen undersöks kolföreningar, deras struktur och egenskaper. Informations- och kommunikationsteknik används då den studerande gör modeller av molekyler. Betydelsen av kolföreningarnas kemi för den studerandes eget liv granskas med tanke på välbefinnande och hälsa. I modulen betonas också målen för samhällelig och global kompetens.</p>"
+   },
+   "tavoitteet": {
+    "kohde": {
+     "_id": "9562576",
+     "_tunniste": "73ade8b2-1b43-4c1a-af70-ef47da059298",
+     "en": "The objective of the module is that the students",
+     "fi": "Moduulin tavoitteena on, että opiskelija",
+     "sv": "Målen för modulen är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9562577",
+      "_tunniste": "b8a830bd-5312-4afa-bf9a-2a6efc3c523b",
+      "en": "are able to use and apply their knowledge of carbon compounds to everyday phenomena",
+      "fi": "osaa käyttää ja soveltaa tietoa hiilen yhdisteistä jokapäiväisen elämän ilmiöissä",
+      "sv": "kunna använda och tillämpa information om kolföreningar i vardagliga fenomen"
+     },
+     {
+      "_id": "9562578",
+      "_tunniste": "f4edef35-0067-43ba-97f9-d7a9bf39855c",
+      "en": "know how to apply the concepts of the amount of a substance and the concentration",
+      "fi": "osaa soveltaa ainemäärän ja konsentraation käsitteitä",
+      "sv": "kunna tillämpa begreppen substansmängd och koncentration"
+     },
+     {
+      "_id": "9562579",
+      "_tunniste": "b9f7a029-a76e-4a4f-a597-e271285f97e9",
+      "en": "are able to examine carbon compounds experimentally by using different models",
+      "fi": "osaa tutkia kokeellisesti ja erilaisia malleja käyttäen hiilen yhdisteitä",
+      "sv": "kunna undersöka kolföreningar experimentellt och genom att använda olika modeller"
+     },
+     {
+      "_id": "9562580",
+      "_tunniste": "fb549a93-e941-46b1-a1df-a8d429e4da05",
+      "en": "understand how knowledge of carbon compounds is developed through experimental activities and related modelling",
+      "fi": "ymmärtää, kuinka tieto hiiliyhdisteistä rakentuu kokeellisen toiminnan ja siihen kytkeytyvän mallintamisen kautta",
+      "sv": "förstå hur kunskap om kolföreningar byggs upp genom experimentellt arbete och genom att skapa modeller i anknytning till experimenten"
+     },
+     {
+      "_id": "9562581",
+      "_tunniste": "55366412-ac41-4171-bd84-b52c507325ba",
+      "en": "know how to use information and communication technology as a tool for modelling.",
+      "fi": "osaa käyttää tieto- ja viestintäteknologiaa mallintamisen välineenä.",
+      "sv": "kunna använda informations- och kommunikationsteknik för att skapa modeller."
+     }
+    ]
+   },
+   "sisallot": [
+    {
+     "kohde": null,
+     "sisallot": [
+      {
+       "_id": "9562565",
+       "_tunniste": "f451ca93-93c9-4bdc-8a7c-c0790ca4d13d",
+       "en": "preparing and diluting a solution and adapting a standard curve to determine concentration",
+       "fi": "liuoksen valmistus ja laimentaminen sekä standardisuoran sovittaminen pitoisuuden määrittämiseksi",
+       "sv": "framställning och utspädning av en lösning samt anpassning av en standardlinje för att bestämma haltmått"
+      },
+      {
+       "_id": "9562566",
+       "_tunniste": "f47f0ebe-a263-46bb-9e3d-a5bafae67e7c",
+       "en": "the functional groups of hydrocarbons, carbon-oxygen, and carbon-nitrogen compounds, and the basics of naming",
+       "fi": "hiilivetyjen sekä hiilen happi- ja typpiyhdisteiden funktionaaliset ryhmät ja nimeämisen perusteet",
+       "sv": "funktionella grupper för kolväten och kolets syre- och kväveföreningar samt grunderna i hur dessa namnges"
+      },
+      {
+       "_id": "9562567",
+       "_tunniste": "81acd8eb-e1a0-4d0c-bc24-01ed2f91c6bf",
+       "en": "oxidation and reduction in the carbon-oxygen compounds",
+       "fi": "hapettuminen ja pelkistyminen hiilen happiyhdisteissä",
+       "sv": "oxidation och reduktion hos kolets syreföreningar"
+      },
+      {
+       "_id": "9562568",
+       "_tunniste": "1f5cfe60-2ac5-4a65-8082-b6579a0cf21d",
+       "en": "modelling the structures of carbon compounds and explaining the properties with the help of the structure",
+       "fi": "hiilen yhdisteiden rakenteiden mallintaminen ja ominaisuuksien selittäminen rakenteen avulla",
+       "sv": "modeller av kolföreningars struktur och förklaring av egenskaperna med hjälp av strukturen"
+      },
+      {
+       "_id": "9562569",
+       "_tunniste": "1e3af280-8da5-4607-ae02-6c635e85f9a4",
+       "en": "determining the empirical formula and molecular formula by a numerical method and structural isomerism",
+       "fi": "suhdekaavan ja molekyylikaavan selvittäminen laskennallisesti sekä rakenneisomeria",
+       "sv": "bestämning av empirisk formel och molekylformel genom beräkning och strukturisomeri"
+      },
+      {
+       "_id": "9562570",
+       "_tunniste": "9f19a7d6-b7e3-4f96-8b2e-4648898610a2",
+       "en": "quantum mechanical atomic model, hybridisation, and stereoisomerism in carbon compounds",
+       "fi": "kvanttimekaaninen atomimalli, hybridisaatio ja stereoisomeria hiiliyhdisteissä",
+       "sv": "den kvantmekaniska atommodellen, hybridisering och stereoisomeri hos kolföreningar"
+      },
+      {
+       "_id": "9562571",
+       "_tunniste": "f0b744c1-d4fd-43a3-970e-91075b341c1c",
+       "en": "exploring the information from spectra about the structure of matter",
+       "fi": "tutustuminen spektrien antamaan informaatioon aineen rakenteesta",
+       "sv": "introduktion till hur spektra ger information om ett ämnes struktur"
+      }
+     ]
+    },
+    {
+     "kohde": {
+      "_id": "9562572",
+      "_tunniste": "9a684ba9-f356-4b17-b07c-603dee9992e4",
+      "en": "The core contents of the module can be investigated, for example, in the following contexts: simple molecules in everyday life and the living environment, cosmetics as well as medicine and other substances with physiological effects.",
+      "fi": "Moduulin keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavissa yhteyksissä: arjen ja elinympäristön yksinkertaiset molekyylit, kosmetiikka sekä lääkkeet ja muut fysiologisesti vaikuttavat aineet.",
+      "sv": "Centrala innehåll i modulen kan granskas till exempel i följande sammanhang: enkla molekyler i vardagen och i livsmiljön, kosmetika och läkemedel samt övriga fysiologiskt inverkande ämnen."
+     },
+     "sisallot": []
+    },
+    {
+     "kohde": {
+      "_id": "9562574",
+      "_tunniste": "ba1dc6b9-c50e-44f8-8fd5-bd5a00a22002",
+      "en": "The core contents can be explored, for example, with the following experimental investigations: examining the properties of carbon compounds; identifying carbon compounds with the help of detection reactions of functional groups; preparing and diluting a solution; and determining the concentration of a solution with a standard curve and a linear model.",
+      "fi": "Keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavilla kokeellisilla tutkimuksilla: hiilen yhdisteiden ominaisuuksien tutkiminen, hiilen yhdisteiden tunnistaminen funktionaalisten ryhmien osoitusreaktioilla, liuoksen valmistus ja laimentaminen sekä liuoksen pitoisuuden määrittäminen standardisuoran ja lineaarisen mallin avulla.",
+      "sv": "Centrala innehåll kan granskas till exempel med hjälp av följande experiment: undersökning av egenskaper hos kolföreningar, identifiering av kolföreningar med påvisningsreaktioner för funktionella grupper, framställning och utspädning av en lösning samt bestämning av haltmåttet för en lösning med en standardlinje och en linjär modell."
+     },
+     "sisallot": []
+    }
+   ],
+   "_oppiaine": "6832793",
+   "perusteenOsa": {
+    "osanTyyppi": "lukio_moduuli",
+    "nimi": {
+     "en": "Molecules and models",
+     "fi": "Molekyylit ja mallit ",
+     "sv": "Molekyler och modeller"
+    },
+    "meta": null
+   }
+  },
+  {
+   "id": 6833239,
+   "nimi": {
+    "en": "Chemical reaction",
+    "fi": "Kemiallinen reaktio ",
+    "sv": "Kemisk reaktion"
+   },
+   "pakollinen": false,
+   "koodi": {
+    "id": 6839693,
+    "nimi": {
+     "en": "Chemical reaction",
+     "fi": "Kemiallinen reaktio ",
+     "sv": "Kemisk reaktion"
+    },
+    "arvo": "KE4",
+    "uri": "moduulikoodistolops2021_ke4",
+    "koodisto": "moduulikoodistolops2021",
+    "versio": null
+   },
+   "laajuus": 2,
+   "kuvaus": {
+    "_id": "9562594",
+    "_tunniste": "1ae7b2a1-db69-46b9-93ee-0b058b03aad6",
+    "en": "<p>The module deals with different chemical reactions and their significance in the living environment. The exploration of reactions progresses from observations to deducing the reaction products and writing the chemical equation. A chemical equation is also used in the quantitative analysis of a reaction. The contents of the module enable group work and an experimental working method, which emphasise the transversal competence objectives of multidisciplinary and creative competence and interaction competence.</p>",
+    "fi": "<p>Moduulissa tarkastellaan erilaisia kemiallisia reaktioita ja niiden merkitystä elinympäristössä. Reaktioiden tarkastelussa edetään havainnoista reaktiotuotteiden päättelyyn ja reaktioyhtälön kirjoittamiseen. Reaktioyhtälöä käytetään myös reaktion kvantitatiivisessa tarkastelussa. Moduulin sisällöt mahdollistavat ryhmissä työskentelyn ja kokeellisen työtavan, joissa painottuvat monitieteisen ja luovan osaamisen sekä vuorovaikutusosaamisen laaja-alaiset tavoitteet.</p>",
+    "sv": "<p>I modulen granskas olika kemiska reaktioner och deras betydelse i livsmiljön. I undersökningen av reaktionerna avancerar den studerande från observationer till att dra slutsatser om reaktionsprodukterna och att skriva ner reaktionslikheten. Reaktionslikheten används även i en kvantitativ granskning av reaktionen. Modulens innehåll möjliggör grupparbete och experimentella arbetssätt, där målen för tvärvetenskaplig och kreativ kompetens samt för kommunikativ kompetens betonas.</p>"
+   },
+   "tavoitteet": {
+    "kohde": {
+     "_id": "9562609",
+     "_tunniste": "ff2f0243-1d1a-43ee-a4c5-bb813c9d046b",
+     "en": "The objective of the module is that the students",
+     "fi": "Moduulin tavoitteena on, että opiskelija",
+     "sv": "Målen för modulen är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9562610",
+      "_tunniste": "af921078-96eb-4180-a5e6-7c8f1d3c93b5",
+      "en": "obtain an overall picture of the diversity of chemical reactions and their significance for our living environment",
+      "fi": "saa kokonaiskuvan kemiallisten reaktioiden moninaisuudesta ja merkityksestä elinympäristössämme",
+      "sv": "få en helhetsbild av mångfalden av kemiska reaktioner och deras betydelse i vår livsmiljö"
+     },
+     {
+      "_id": "9562611",
+      "_tunniste": "0bd7e9f7-f458-4950-b965-b11c9a65df77",
+      "en": "know how to use and employ the concepts of chemical reactions in everyday, environmental, and social phenomena and in the applications of modern technology",
+      "fi": "osaa käyttää ja soveltaa reaktioihin liittyviä käsitteitä jokapäiväisen elämän, ympäristön ja yhteiskunnan ilmiöissä sekä nykyteknologian sovelluksissa",
+      "sv": "kunna använda och tillämpa begrepp för kemiska reaktioner i det dagliga livet, på fenomen i miljön och i samhället och på tillämpningar inom ny teknologi"
+     },
+     {
+      "_id": "9562612",
+      "_tunniste": "afa66c18-351d-43e3-aca7-f9a8459a3fb9",
+      "en": "are able to examine chemical reactions experimentally and using different models",
+      "fi": "osaa tutkia kemiallisia reaktioita kokeellisesti ja erilaisia malleja käyttäen",
+      "sv": "kunna undersöka kemiska reaktioner experimentellt och genom att använda olika modeller"
+     },
+     {
+      "_id": "9562613",
+      "_tunniste": "e178a350-cee1-44c8-8de0-9d2e4c27c076",
+      "en": "understand the significance of the conservation of matter in chemistry.",
+      "fi": "ymmärtää aineen häviämättömyyden merkityksen kemiassa.",
+      "sv": "förstå betydelsen av materiens oförstörbarhet i kemin."
+     }
+    ]
+   },
+   "sisallot": [
+    {
+     "kohde": null,
+     "sisallot": [
+      {
+       "_id": "9562597",
+       "_tunniste": "07753427-6bc0-4b18-b801-ab23e92fc7bb",
+       "en": "experimentally examining reactions and processing, interpreting, and presenting research results",
+       "fi": "reaktioiden tutkiminen kokeellisesti sekä tutkimustulosten käsitteleminen, tulkitseminen ja esittäminen",
+       "sv": "experimentell undersökning av reaktioner samt behandling, tolkning och presentation av undersökningsresultat"
+      },
+      {
+       "_id": "9562598",
+       "_tunniste": "8b08625e-0202-4be3-83ee-d9a8a9d3e99e",
+       "en": "symbolic representation and balancing of a chemical reaction, the formulas, and names of reaction products",
+       "fi": "kemiallisen reaktion symbolinen ilmaisu ja tasapainottaminen, reaktiotuotteiden kaavat ja nimet",
+       "sv": "symbolisk framställning och balansering av kemiska reaktioner, reaktionsprodukternas formler och namn"
+      },
+      {
+       "_id": "9562599",
+       "_tunniste": "12249fd5-cbb0-424f-8ca1-cc856724c6d0",
+       "en": "yield and limiting reagent in a chemical reaction",
+       "fi": "saanto ja rajoittava tekijä kemiallisessa reaktiossa",
+       "sv": "utbyte och begränsande faktor i en kemisk reaktion"
+      },
+      {
+       "_id": "9562600",
+       "_tunniste": "93b1b8cb-6f90-4c40-ac1d-dc7c27638614",
+       "en": "equation of the state of an ideal gas and the amount of a substance",
+       "fi": "ideaalikaasun tilanyhtälö ja ainemäärä",
+       "sv": "idealgaslagen och substansmängd"
+      },
+      {
+       "_id": "9562601",
+       "_tunniste": "25502dba-d0c8-4adf-b67d-7d362857d034",
+       "en": "precipitation and decomposition reaction, combustion reaction",
+       "fi": "saostumis- ja hajoamisreaktio, palamisreaktio",
+       "sv": "fällnings- och sönderfallsreaktion, förbränningsreaktion"
+      },
+      {
+       "_id": "9562602",
+       "_tunniste": "47b44e02-8e32-431e-a459-c29b406cb22b",
+       "en": "protolysis, neutralisation, and titration as methods for analysis",
+       "fi": "protolyysi, neutraloituminen ja titraus analyysimenetelmänä",
+       "sv": "protolys, neutralisering och titrering som analysmetoder"
+      },
+      {
+       "_id": "9562603",
+       "_tunniste": "968d01c4-f2ed-4dc5-88c6-a9134b94174a",
+       "en": "addition, elimination, substitution, condensation, and hydrolysis in carbon compounds and the formation of the most common biomolecules",
+       "fi": "additio, eliminaatio, substituutio, kondensaatio ja hydrolyysi hiiliyhdisteissä sekä yleisimpien biomolekyylien muodostuminen",
+       "sv": "addition, elimination, substitution, kondensation och hydrolys hos kolföreningar samt hur de vanligaste biomolekylerna bildas"
+      },
+      {
+       "_id": "9562604",
+       "_tunniste": "b6b6231b-c248-4356-a5ed-892d9769cbe5",
+       "en": "polymerisation reactions and the properties, use, and lifecycle of polymers",
+       "fi": "polymeroitumisreaktiot, polymeerien ominaisuudet, käyttö ja elinkaari",
+       "sv": "polymerisationsreaktioner, polymerers egenskaper, användning och livscykel"
+      }
+     ]
+    },
+    {
+     "kohde": {
+      "_id": "9562605",
+      "_tunniste": "ea865b97-bebf-4d86-b400-b7269053c9aa",
+      "en": "The core contents of the module can be investigated, for example, in the following contexts: the significance of yield for green chemistry; combustion products and air quality; biomolecules in nutrition; polymer materials in clothing and everyday utensils; bioproduction technology and modern materials.",
+      "fi": "Moduulin keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavissa yhteyksissä: saannon merkitys vihreän kemian kannalta, palamistuotteet ja ilmanlaatu, biomolekyylit ravinnossa, polymeerimateriaalit vaatteissa ja arjen käyttöesineissä sekä biotuotetekniikka ja modernit materiaalit.",
+      "sv": "Centrala innehåll i modulen kan granskas till exempel i följande sammanhang: utbytets betydelse för grön kemi, förbränningsprodukter och luftkvalitet, biomolekyler i födan, polymermaterial i kläder och i vardagens bruksföremål samt bioproduktteknik och moderna material."
+     },
+     "sisallot": []
+    },
+    {
+     "kohde": {
+      "_id": "9562607",
+      "_tunniste": "86d641d0-2566-445b-ab7b-d76ec5710331",
+      "en": "The core contents can be explored, for example, with the following experimental investigations: determining the yield of a reaction; observing a gas generating reaction and detection reactions; synthesis and hydrolysis of ester; production of biomaterial; and examining the properties of plastics.",
+      "fi": "Keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavilla kokeellisilla tutkimuksilla: reaktion saannon määrittäminen, kaasua muodostavan reaktion havainnointi ja osoitusreaktiot, esterisynteesi ja -hydrolyysi, biomateriaalin valmistaminen sekä muovien ominaisuuksien tutkiminen.",
+      "sv": "Centrala innehåll kan granskas till exempel med hjälp av följande experiment: bestämning av utbytet för en reaktion, observation av en reaktion som bildar gas och påvisningsreaktioner, estersyntes och -hydrolys, framställning av biomaterial samt undersökning av egenskaperna hos olika plaster."
+     },
+     "sisallot": []
+    }
+   ],
+   "_oppiaine": "6832793",
+   "perusteenOsa": {
+    "osanTyyppi": "lukio_moduuli",
+    "nimi": {
+     "en": "Chemical reaction",
+     "fi": "Kemiallinen reaktio ",
+     "sv": "Kemisk reaktion"
+    },
+    "meta": null
+   }
+  },
+  {
+   "id": 6833500,
+   "nimi": {
+    "en": "Chemical energy and the circular economy",
+    "fi": "Kemiallinen energia ja kiertotalous ",
+    "sv": "Kemisk energi och cirkulär ekonomi"
+   },
+   "pakollinen": false,
+   "koodi": {
+    "id": 6839694,
+    "nimi": {
+     "en": "Chemical energy and the circular economy",
+     "fi": "Kemiallinen energia ja kiertotalous ",
+     "sv": "Kemisk energi och cirkulär ekonomi"
+    },
+    "arvo": "KE5",
+    "uri": "moduulikoodistolops2021_ke5",
+    "koodisto": "moduulikoodistolops2021",
+    "versio": null
+   },
+   "laajuus": 2,
+   "kuvaus": {
+    "_id": "9562620",
+    "_tunniste": "1270cd44-28b2-4793-90c6-16b245c6c234",
+    "en": "<p>The module deals with chemical energy and the storage and recovery of energy. It introduces the students to the planning of a natural-scientific research and examines oxidation and reduction reactions and their applications. The module emphasises the transversal competence objectives of ethical and environmental competence as well as interaction competence.</p>",
+    "fi": "<p>Moduulissa käsitellään kemiallista energiaa ja energian varastointi- ja hyödyntämistapoja. Siinä perehdytään luonnontieteellisen tutkimuksen suunnitteluun sekä tarkastellaan hapettumis- ja pelkistymisreaktioita ja niiden sovelluksia. Eettisyyden ja ympäristöosaamisen laaja-alaisten tavoitteiden lisäksi moduulissa korostuvat vuorovaikutusosaamisen tavoitteet.</p>",
+    "sv": "<p>I modulen behandlas kemisk energi och olika sätta att lagra och utnyttja energi. De studerande fördjupar sig i hur man planerar en naturvetenskaplig undersökning och granskar oxidations- och reduktionsreaktioner med tillämpningar. Förutom målen för etisk kompetens och miljökompetens betonas målen för kommunikativ kompetens.</p>"
+   },
+   "tavoitteet": {
+    "kohde": {
+     "_id": "9562633",
+     "_tunniste": "16104724-2681-46a9-b61f-6e5ef2b43e1b",
+     "en": "The objective of the module is that the students",
+     "fi": "Moduulin tavoitteena on, että opiskelija",
+     "sv": "Målen för modulen är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9562634",
+      "_tunniste": "6d677a07-9d09-484f-9786-74a1180155ca",
+      "en": "understand the principles of storage and recovery of chemical energy, and can justify their opinions in a debate about energy solutions",
+      "fi": "ymmärtää kemiallisen energian varastoinnin ja hyödyntämisen periaatteita ja osaa perustella mielipiteitään keskustelussa energiaratkaisuista",
+      "sv": "förstå principerna för hur kemisk energi lagras och utnyttjas samt kunna motivera sina åsikter i diskussioner om energilösningar"
+     },
+     {
+      "_id": "9562635",
+      "_tunniste": "03b9a00d-5ea8-4ef1-9376-491c09cfdec3",
+      "en": "understand the conservation of energy and the energy changes in chemical reactions",
+      "fi": "ymmärtää energian häviämättömyyden ja energianmuutokset kemiallisissa reaktioissa",
+      "sv": "förstå principen för energins bevarande och energiförändringar i kemiska reaktioner"
+     },
+     {
+      "_id": "9562636",
+      "_tunniste": "07730bc6-4b45-43c6-aa2d-e36ef37d1099",
+      "en": "know the properties of significant metals and the production and refining processes and their environmental impacts",
+      "fi": "tuntee merkittävien metallien ominaisuuksia sekä valmistus- ja jalostusprosesseja ympäristövaikutuksineen",
+      "sv": "känna till egenskaper hos betydelsefulla metaller samt tillverknings- och förädlingsprocesser och hur dessa inverkar på miljön"
+     },
+     {
+      "_id": "9562637",
+      "_tunniste": "ec06d4ad-e002-468c-8e14-691e9f3e6c75",
+      "en": "are able to experimentally examine phenomena associated with electrochemistry and describe them using models",
+      "fi": "osaa tutkia sähkökemiaan liittyviä ilmiöitä kokeellisesti ja kuvata niitä malleja käyttäen",
+      "sv": "experimentellt undersöka fenomen i anknytning till elektrokemi och beskriva dem med hjälp av modeller"
+     },
+     {
+      "_id": "9562638",
+      "_tunniste": "f214d50d-afc6-4e66-8bef-456bb3bf7721",
+      "en": "know the principles of recycling metals which are important to society and of the circular economy as well as the related solutions.",
+      "fi": "tuntee yhteiskunnassa merkittävien metallien kierrätyksen ja kiertotalouden periaatteet sekä niihin liittyviä ratkaisuja.",
+      "sv": "känna till hur betydelsefulla metaller återvinns samt principerna för cirkulär ekonomi och lösningar i anknytning till dem."
+     }
+    ]
+   },
+   "sisallot": [
+    {
+     "kohde": null,
+     "sisallot": [
+      {
+       "_id": "9562623",
+       "_tunniste": "a8e1aa67-7ef2-49ca-8c4c-ff909fc54fa6",
+       "en": "energy absorbed or released in a reaction with the help of enthalpy of formation, binding energies and Hess’s law",
+       "fi": "reaktiossa sitoutuva tai vapautuva energia muodostumisentalpioiden, sidosenergioiden ja Hessin lain avulla",
+       "sv": "energi som binds eller frigörs i en kemisk reaktion med hjälp av bildningsentalpi, bindningsenergier och Hess lag"
+      },
+      {
+       "_id": "9562624",
+       "_tunniste": "70000fde-b04c-4295-8042-b69c89d0e6e1",
+       "en": "the principles of calculations of reaction series and mixtures",
+       "fi": "reaktiosarja- ja seoslaskujen periaatteet",
+       "sv": "beräkningsprinciper med reaktionsserier och i reaktionsblandningar"
+      },
+      {
+       "_id": "9562625",
+       "_tunniste": "de1a1607-26ac-4d41-92be-19505ffa15fc",
+       "en": "oxidation numbers and oxidation-reduction reactions",
+       "fi": "hapetusluvut ja hapettumis-pelkistymisreaktiot",
+       "sv": "oxidationstal och reduktions- och oxidationsreaktioner"
+      },
+      {
+       "_id": "9562626",
+       "_tunniste": "0dab0583-97f9-4442-a54b-99f6b0df7a98",
+       "en": "properties and uses of metals, production and refining processes, sufficiency of supply and recyclability",
+       "fi": "metallien ominaisuuksia ja käyttökohteita, valmistus- ja jalostusprosesseja sekä riittävyys ja kierrätettävyys",
+       "sv": "metallers egenskaper och användningsområden, tillverknings- och förädlingsprocesser samt tillräcklighet och återvinningsmöjligheter"
+      },
+      {
+       "_id": "9562627",
+       "_tunniste": "cdf84922-c883-4226-b5be-c72df9b087db",
+       "en": "the core principles of electrochemistry: voltage series, standard potential, chemical pair, electrolysis, and storage of chemical energy",
+       "fi": "sähkökemian keskeiset periaatteet: jännitesarja, normaalipotentiaali, kemiallinen pari, elektrolyysi ja kemiallisen energian varastointi",
+       "sv": "centrala principer i elektrokemin: spänningsserie, normalpotential, elektrokemisk cell, elektrolys och lagring av kemisk energi"
+      },
+      {
+       "_id": "9562628",
+       "_tunniste": "53e5f97a-9bc5-401d-9032-4656999b0db0",
+       "en": "exploring the natural-scientific research or the conception and planning of research and problem-solving",
+       "fi": "luonnontieteelliseen tutkimukseen tutustuminen tai tutkimuksen tai ongelmanratkaisun ideointi ja suunnittelu",
+       "sv": "introduktion till naturvetenskaplig forskning eller idéproduktion och planering av en undersökning eller ett problem som ska lösas"
+      }
+     ]
+    },
+    {
+     "kohde": {
+      "_id": "9562629",
+      "_tunniste": "45503d4c-2ae5-461e-98f9-fa7ad9155344",
+      "en": "The core contents of the module can be investigated, for example, in the following contexts: reaction series in industrial processes; the significance of extractive industries for society; the production, storage and use of energy in a renewable energy economy; and hybrid energy.",
+      "fi": "Moduulin keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavissa yhteyksissä: reaktiosarjat teollisuusprosesseissa, kaivannaisteollisuuden merkitys yhteiskunnassa, energian tuotanto, varastoiminen ja käyttö uusiutuvassa energiataloudessa sekä hybridienergia.",
+      "sv": "Centrala innehåll i modulen kan granskas till exempel i följande sammanhang: reaktionsserier i industriprocesser och gruvindustrins betydelse i samhället. Produktion, lagring och användning av energi i förnybar energiekonomi samt hybridenergi."
+     },
+     "sisallot": []
+    },
+    {
+     "kohde": {
+      "_id": "9562631",
+      "_tunniste": "69002bb3-4028-4a80-9a07-b66a7e1ac116",
+      "en": "The core contents can be explored, for example, with the following experimental investigations: determining dissolution or reaction enthalpy in calorimeters; oxidation-reduction titration; measuring voltage of an electrochemical pair; electroplating an object; electrolysis of water; and exploring the operation of a fuel cell.",
+      "fi": "Keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavilla kokeellisilla tutkimuksilla: liukenemis- tai reaktioentalpian määritys kalorimetrissä, hapetus-pelkistystitraus, sähkökemiallisen parin jännitteen mittaaminen, esineen pinnoittaminen elektrolyyttisesti, veden hajotus elektrolyysillä sekä polttokennon toiminnan tutkiminen.",
+      "sv": "Centrala innehåll kan granskas till exempel med hjälp av följande experiment: bestämning av lösnings- eller reaktionsentalpi med kalorimeter, oxidations-reduktionstitrering, mätning av spänningen för en elektrokemisk cell, elektroplätering av ett föremål, sönderdelning av vatten med elektrolys samt undersökning av bränslecellens funktion."
+     },
+     "sisallot": []
+    }
+   ],
+   "_oppiaine": "6832793",
+   "perusteenOsa": {
+    "osanTyyppi": "lukio_moduuli",
+    "nimi": {
+     "en": "Chemical energy and the circular economy",
+     "fi": "Kemiallinen energia ja kiertotalous ",
+     "sv": "Kemisk energi och cirkulär ekonomi"
+    },
+    "meta": null
+   }
+  },
+  {
+   "id": 6833501,
+   "nimi": {
+    "en": "Chemical equilibrium",
+    "fi": "Kemiallinen tasapaino ",
+    "sv": "Kemisk jämvikt"
+   },
+   "pakollinen": false,
+   "koodi": {
+    "id": 6839695,
+    "nimi": {
+     "en": "Chemical equilibrium",
+     "fi": "Kemiallinen tasapaino ",
+     "sv": "Kemisk jämvikt"
+    },
+    "arvo": "KE6",
+    "uri": "moduulikoodistolops2021_ke6",
+    "koodisto": "moduulikoodistolops2021",
+    "versio": null
+   },
+   "laajuus": 2,
+   "kuvaus": {
+    "_id": "9562653",
+    "_tunniste": "90a68521-b6bf-4b8a-a6df-fcb04d03154f",
+    "en": "<p>The module introduces the students to the concept of chemical equilibrium and its quantitative and qualitative analysis. Research results are interpreted and presented graphically using information and communication technology. The module emphasises the transversal competence objectives of well-being competence as well as ethical and environmental competence.</p>",
+    "fi": "<p>Moduulissa otetaan käyttöön kemiallisen tasapainon käsite ja tarkastellaan sitä kvantitatiivisesti ja kvalitatiivisesti. Tieto- ja viestintätekniikan avulla esitetään tutkimustuloksia graafisesti ja tulkitaan tuloksia. Moduulissa painottuvat hyvinvointiosaamisen sekä eettisen ja ympäristöosaamisen laaja-alaiset tavoitteet.</p>",
+    "sv": "<p>I modulen introduceras begreppet kemisk jämvikt, som granskas både kvantitativt och kvalitativt. Med hjälp av informations- och kommunikationsteknik presenterar den studerande undersökningsresultat grafiskt och tolkar resultaten. I modulen betonas målen för kompetens för välbefinnande och målen för etisk kompetens och miljökompetens.</p>"
+   },
+   "tavoitteet": {
+    "kohde": {
+     "_id": "9562667",
+     "_tunniste": "59220011-85d1-4713-a74c-8cb2af761f60",
+     "en": "The objective of the module is that the students",
+     "fi": "Moduulin tavoitteena on, että opiskelija",
+     "sv": "Målen för modulen är att den studerande ska"
+    },
+    "tavoitteet": [
+     {
+      "_id": "9562668",
+      "_tunniste": "40e5a9d5-bf6e-40d4-923f-c77229cd794d",
+      "en": "recognise the significance of chemistry for solving health and environmental problems",
+      "fi": "tunnistaa kemian merkityksen terveyteen ja ympäristöön liittyvien ongelmien ratkaisemisessa",
+      "sv": "identifiera kemins betydelse för problemlösning i anknytning till hälsa och miljö"
+     },
+     {
+      "_id": "9562669",
+      "_tunniste": "367f328b-fa7f-4011-b8fc-a484dcc94d57",
+      "en": "can experimentally examine phenomena related to reaction rate and chemical balance",
+      "fi": "osaa tutkia kokeellisesti reaktionopeuteen ja kemialliseen tasapainoon liittyviä ilmiöitä",
+      "sv": "experimentellt kunna undersöka fenomen i anknytning till reaktionshastighet och kemisk jämvikt"
+     },
+     {
+      "_id": "9562670",
+      "_tunniste": "3e3c8c74-df2f-443a-acb9-bc4e47eb54d0",
+      "en": "can use numerical and graphical models in describing, explaining, and predicting reaction rate and chemical balance",
+      "fi": "osaa käyttää laskennallisia ja graafisia malleja reaktionopeuden ja kemiallisen tasapainon kuvaamisessa, selittämisessä ja ennusteiden tekemisessä",
+      "sv": "kunna använda matematiska och grafiska modeller för att beskriva och förklara reaktionshastigheter och kemisk jämvikt samt då hen gör prognoser"
+     },
+     {
+      "_id": "9562671",
+      "_tunniste": "ffecc05d-68b3-4926-9a7d-c282f8d6f027",
+      "en": "can present research results graphically and evaluate the research results and the research process",
+      "fi": "osaa esittää tutkimustuloksia graafisesti ja arvioida tutkimustuloksia ja -prosessia",
+      "sv": "kunna presentera undersökningsresultat grafiskt och utvärdera forskningsresultat och -processer"
+     },
+     {
+      "_id": "9562672",
+      "_tunniste": "cc6115e5-01ca-47cf-a916-8ff4d4abd141",
+      "en": "learn about equilibrium reactions in industrial processes and in nature and their significance.",
+      "fi": "tutustuu teollisuuden prosesseissa ja luonnossa tapahtuviin tasapainoreaktioihin ja niiden merkitykseen.",
+      "sv": "introduceras i industriella processer och jämviktsreaktioner som förekommer i naturen samt deras betydelse."
+     }
+    ]
+   },
+   "sisallot": [
+    {
+     "kohde": null,
+     "sisallot": [
+      {
+       "_id": "9562656",
+       "_tunniste": "5251c0e4-9f17-44ba-8225-8121ac1fd4cb",
+       "en": "rate of chemical reaction and factors influencing it",
+       "fi": "kemiallisen reaktion nopeus ja siihen vaikuttavat tekijät",
+       "sv": "reaktionshastighet och de faktorer som inverkar på den"
+      },
+      {
+       "_id": "9562657",
+       "_tunniste": "87a69f36-76da-4f3b-a316-58d2ef7a05a7",
+       "en": "qualitative and quantitative treatment of homogeneous equilibrium with concentrations, influencing the state of equilibrium",
+       "fi": "homogeenisen tasapainon kvalitatiivinen ja kvantitatiivinen käsittely konsentraatioilla, tasapainotilaan vaikuttaminen",
+       "sv": "kvalitativ och kvantitativ behandling av en homogen jämvikt med koncentrationer, påverkan på jämviktstillståndet"
+      },
+      {
+       "_id": "9562658",
+       "_tunniste": "b923e2a4-f022-455e-9e22-b03f77fd0017",
+       "en": "acids and bases and the associated concepts, the reactions of combustion products in water",
+       "fi": "hapot ja emäkset ja niihin liittyvät käsitteet sekä palamistuotteiden reaktiot vedessä",
+       "sv": "syror och baser, begrepp i anknytning till dem samt förbränningsprodukternas reaktioner i vatten"
+      },
+      {
+       "_id": "9562659",
+       "_tunniste": "db8815cd-3b8b-4f38-b355-70b4797ce78b",
+       "en": "numerical treatment of acid-base-equilibrium",
+       "fi": "happo-emästasapainon laskennallinen käsittely",
+       "sv": "matematisk behandling av syra-basjämvikt"
+      },
+      {
+       "_id": "9562660",
+       "_tunniste": "05b411ea-87d4-4000-9c7b-cf878e1f02a5",
+       "en": "the functional principle of buffer solutions, and the buffer systems in the body and in nature at a qualitative level",
+       "fi": "puskuriliuosten toimintaperiaate sekä elimistön ja luonnon puskurisysteemejä kvalitatiivisella tasolla",
+       "sv": "funktionsprincipen för buffertlösningar samt kroppens och naturens buffertsystem på en kvalitativ nivå"
+      },
+      {
+       "_id": "9562661",
+       "_tunniste": "75f1eeec-90ca-4577-a1b0-1a9a79126f19",
+       "en": "experimentally examining phenomena associated with reaction rate and equilibrium reactions, and modelling and analysing phenomena graphically with a computer application",
+       "fi": "reaktionopeuteen ja tasapainoreaktioihin liittyvien ilmiöiden tutkiminen kokeellisesti sekä ilmiöiden mallintaminen ja analysointi graafisesti tietokonesovelluksella",
+       "sv": "experimentell undersökning av fenomen i anknytning till reaktionshastighet och jämviktsreaktioner samt modeller och grafisk analys av fenomen med datortillämpningar"
+      },
+      {
+       "_id": "9562662",
+       "_tunniste": "f30eb58d-9d81-407d-baf8-4a7e1020fd49",
+       "en": "exploring the opportunities offered by chemistry for solving a health or an environmental problem",
+       "fi": "tutustuminen kemian tarjoamiin mahdollisuuksiin jonkin terveyteen tai ympäristöön liittyvän ongelman ratkaisemisessa",
+       "sv": "introduktion till de möjligheter som kemin erbjuder för att lösa något problem som anknyter till hälsa eller miljö"
+      }
+     ]
+    },
+    {
+     "kohde": {
+      "_id": "9562663",
+      "_tunniste": "bb88085f-e3ec-4757-8a5b-994b920da015",
+      "en": "The core contents of the module can be investigated, for example, in the following contexts: water and water purification; prevention of acidification and climate change; cleaning of combustion gases; the efficiency of the production method of a medication or a basic chemical; and the evaluation of the environmental impacts.",
+      "fi": "Moduulin keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavissa yhteyksissä: vesi ja vedenpuhdistus, happamoitumisen ja ilmastonmuutoksen ehkäisy, savukaasujen puhdistus sekä lääkkeen tai jonkin peruskemikaalin tuotantoprosessin tehokkuus ja ympäristövaikutusten arvioiminen.",
+      "sv": "Centrala innehåll i modulen kan granskas till exempel i följande sammanhang: vatten och vattenrening, förebyggande åtgärder för försurning och klimatförändring, rening av rökgaser samt utvärdering av vilken effekt och miljöpåverkan en medicin eller produktionsprocessen har för en baskemikalie."
+     },
+     "sisallot": []
+    },
+    {
+     "kohde": {
+      "_id": "9562665",
+      "_tunniste": "92947c26-fbfb-43a4-bad9-2b7871fe7090",
+      "en": "The core contents can be explored, for example, with the following experimental investigations: determining the reaction rate by observing the change in mass; drawing titration curves for strong and weak protolytes; influencing the state of equilibrium, such as the formation of a complex ion; producing a buffer solution and examining the buffering capacity.",
+      "fi": "Keskeisiä sisältöjä voidaan tarkastella esimerkiksi seuraavilla kokeellisilla tutkimuksilla: reaktionopeuden määrittäminen massan muutosta seuraamalla, vahvan ja heikon protolyytin titrauskäyrien laatiminen, tasapainotilaan kuten kompleksinmuodostukseen vaikuttaminen sekä puskuriliuoksen valmistaminen ja puskurointikyvyn tutkiminen.",
+      "sv": "Centrala innehåll kan granskas till exempel med hjälp av följande experiment: bestämning av reaktionshastighet genom att följa med hur massan förändras, utarbetande av titreringskurvor för en stark och en svag protolyt, undersökning av hur olika faktorer påverkar jämviktstillståndet till exempel i komplexbildande reaktioner samt tillverkning av en buffertlösning och undersökning av buffertkapaciteten."
+     },
+     "sisallot": []
+    }
+   ],
+   "_oppiaine": "6832793",
+   "perusteenOsa": {
+    "osanTyyppi": "lukio_moduuli",
+    "nimi": {
+     "en": "Chemical equilibrium",
+     "fi": "Kemiallinen tasapaino ",
+     "sv": "Kemisk jämvikt"
+    },
+    "meta": null
+   }
+  }
+ ],
+ "oppimaarat": [],
+ "perusteenOsa": {
+  "osanTyyppi": "lukio_oppiaine",
+  "nimi": {
+   "en": "Chemistry",
+   "fi": "Kemia",
+   "sv": "Kemi"
+  },
+  "meta": null
+ }
+}

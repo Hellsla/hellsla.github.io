@@ -27,6 +27,7 @@ output folder, so every reference is relative and works on GitHub Pages under an
 stay in their lesson folders and keep their <id>-sim.js URLs.
 """
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
+import kemia
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
 import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
@@ -2141,6 +2142,9 @@ for lang in LANGS:
         ensure_ascii=False, indent=2) + "\n")
 link_languages()
 i18n.set_lang(i18n.SOURCE)
+# Kemia (teacher 2026-12-28, scripts/kemia.py, docs/KEMIA_PLAN.md): ruukkilab.fi/ke, the chemistry front page and the module pages KE1-KE7 from
+# kemia/curriculum.json with the physics pages' template and parts; Finnish only, every chapter still "tulossa"; a preview has the pages too.
+expected += kemia.build(sys.modules[__name__], SITE)
 # Cache busting (teacher 2026-11-03: a page fetched just after a deploy showed new HTML with yesterday's cached site.css):
 # every link to a shared stylesheet or script carries ?v=<first 8 hex of its SHA-256>, so a changed file is a new URL.
 SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js")

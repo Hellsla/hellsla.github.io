@@ -1,0 +1,134 @@
+"""Kemia: the chemistry front page and module pages at site/ke/ (ruukkilab.fi/ke; teacher 2026-12-28).
+
+  python scripts/kemia.py check     validate kemia/curriculum.json (CI; build.py runs the same check)
+
+Step 1 of the chemistry section (plan `docs/KEMIA_PLAN.md`): the pages look and work like the physics front page and
+module pages (the same `templates/page.html`, tiles, chapter cards and style), and every chapter is still "tulossa".
+No chemistry lesson is published here; the lesson pipeline comes to chemistry in later steps of the plan.
+
+`kemia/curriculum.json` is the one source, in the shape of `curriculum.json`:
+
+  "_source"   where the module data comes from
+  "_site"     the chemistry section's own page texts: label (the crumb "Kemia"), subtitle (the header's "Lukion
+              kemia"), home_title, home_sub, home_description, course_description ({{code}}, {{title}}, {{n}}),
+              contents (the heading of a module's core contents)
+  "KE1" …     title, op, type ("pakollinen" | "valinnainen" | "paikallinen": KE7 is the school's own review course,
+              never a national module), question (the tile's and the page's lead), tavoitteet, keskeiset_sisallot,
+              themes [{title, first}] and lessons [{id, title}] as in curriculum.json
+
+Finnish only (docs/PORTAL_ARCHITECTURE.md: new content is Finnish first). The pages live in site/ke/ and share the
+assets of site/ the way a language folder does (build.rebase with UP = "../"); a link to a page that only the physics
+site has (Näin opiskelet, Tietosuoja, …) points one folder up. The folder is not a language of the site
+(scripts/deploy_site.py check_worker)."""
+import json, re, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from courses import ROOT
+import module_icons
+
+FILE = ROOT / "kemia/curriculum.json"
+FOLDER = "ke"                       # site/ke/
+CODE = re.compile(r"^KE[1-9]\d?$")
+TYPES = ("pakollinen", "valinnainen", "paikallinen")
+SITE_TEXTS = ("label", "subtitle", "home_title", "home_sub", "home_description", "course_description", "contents")
+
+
+def load():
+    return json.loads(FILE.read_text(encoding="utf-8"))
+
+
+def modules(d):
+    return [(k, v) for k, v in d.items() if not k.startswith("_")]
+
+
+def validate(d):
+    """Errors of kemia/curriculum.json: codes, required texts, lesson ids, themes and icons."""
+    errs = [f"_site.{k} is missing" for k in SITE_TEXTS if not str(d.get("_site", {}).get(k, "")).strip()]
+    if not d.get("_source"): errs.append("_source is missing")
+    seen = set()
+    for code, m in modules(d):
+        if not CODE.match(code): errs.append(f"{code}: a chemistry module code is KE<n>"); continue
+        for k in ("title", "question"):
+            if not str(m.get(k, "")).strip(): errs.append(f"{code}: {k} is missing")
+        if m.get("type") not in TYPES: errs.append(f"{code}: type must be one of {', '.join(TYPES)}")
+        if m.get("type") != "paikallinen" and not isinstance(m.get("op"), int): errs.append(f"{code}: op (credits) is missing")
+        if m.get("type") != "paikallinen":
+            errs += [f"{code}: {k} is empty" for k in ("tavoitteet", "keskeiset_sisallot") if not m.get(k)]
+        slots = m.get("lessons", [])
+        if not slots: errs.append(f"{code}: no lessons")
+        for i, l in enumerate(slots, 1):
+            if l.get("id") != f"{code.lower()}-{i}": errs.append(f"{code}: lesson {i} must have the id {code.lower()}-{i}, not {l.get('id')!r}")
+            if not str(l.get("title", "")).strip(): errs.append(f"{code}: lesson {l.get('id')} has no title")
+            if l.get("id") in seen: errs.append(f"{code}: lesson id {l['id']} twice")
+            seen.add(l.get("id"))
+        firsts = [t.get("first") for t in m.get("themes", [])]
+        if firsts and slots and firsts[0] != slots[0]["id"]: errs.append(f"{code}: the first theme must start at {slots[0]['id']}")
+        errs += [f"{code}: theme starts at unknown chapter {f}" for f in firsts if f not in {l.get("id") for l in slots}]
+        if not module_icons.src(code): errs.append(f"{code}: no icon (assets/shared/module-icons/{code.lower()}.svg and scripts/module_icons.py ICONS)")
+    if not modules(d): errs.append("no modules")
+    return errs
+
+
+def _local(html, own, subtitle_from, subtitle_to):
+    """A page rendered for site/ke/: the header says the subject, no language menu, and every relative link to a page
+    the folder does not have (the physics site's shared pages, the manifest) points one folder up."""
+    html = re.sub(r"<!--fl-languages:[^>]*-->", "", html)
+    html = html.replace(f"<small>{subtitle_from}</small>", f"<small>{subtitle_to}</small>", 1)
+    def fix(m):
+        v = m.group(2)
+        if re.match(r"[a-z]+:|#|/|\.\./", v): return m.group(0)
+        page = re.match(r"([\w.-]+\.html)([#?].*)?$", v)
+        if page and page.group(1) in own: return m.group(0)
+        return f'{m.group(1)}="../{v}"' if page or v == "manifest.webmanifest" else m.group(0)
+    return re.sub(r'\b(href)="([^"]*)"', fix, html)
+
+
+def build(b, site):
+    """Write site/ke/ with the build module `b` (its page(), home_tile() and chapter_cards(), in the source language).
+    Returns the files written, relative to `site`."""
+    d = load()
+    errs = validate(d)
+    if errs: sys.exit("ERROR: kemia/curriculum.json (scripts/kemia.py):\n" + "\n".join(errs))
+    T, esc, s = b.T, b.esc, d["_site"]
+    out = site / FOLDER; out.mkdir(exist_ok=True)
+    mods = modules(d)
+    own = {"index.html"} | {f"{code}.html" for code, _ in mods}
+    up, url = b.UP, b.URL
+    b.UP, b.URL = "../", b.BASE_URL + FOLDER + "/"
+    try:
+        home_crumb = f'<a href="../index.html">{T("site.name")}</a> › '
+        def write(name, html):
+            (out / name).write_text(_local(html, own, esc(T("site.subtitle")), esc(s["subtitle"])), encoding="utf-8")
+        tiles = ""
+        for code, m in mods:
+            slots = m["lessons"]
+            tiles += b.home_tile(f"{code}.html", code, code, m["title"], m["question"])
+            local = m["type"] == "paikallinen"
+            kind = "" if local else (T("site.course_type_required") if m["type"] == "pakollinen" else T("site.course_type_optional"))
+            eyebrow = code if local else f'{code} · {T("site.credits", n=m["op"])} · {kind}'
+            goals = "".join(f"<li>{esc(g)}</li>" for g in m.get("tavoitteet", []))
+            contents = "".join(f"<li>{esc(g)}</li>" for g in m.get("keskeiset_sisallot", []))
+            body = (f'<div class="mod-head">{module_icons.img(code, 56, "mod-head-icon")}<div><span class="eyebrow">{eyebrow}</span><h1>{esc(m["title"])}</h1></div></div>'
+                    f'<p class="lead">{esc(m["question"])}</p>'
+                    f'<p class="mod-status">{T.count("site.lessons_planned", len(slots))}</p>'
+                    f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, set(), set(), {})}'
+                    + (f'<h2 id="tavoitteet">{T("site.course_goals")}</h2><p>{T("site.course_goals_lead")}</p><ul>{goals}</ul>' if goals else "")
+                    + (f'<h2 id="sisallot">{esc(s["contents"])}</h2><ul>{contents}</ul>' if contents else ""))
+            desc = s["course_description"].replace("{{code}}", code).replace("{{title}}", m["title"]).replace("{{n}}", str(len(slots)))
+            write(f"{code}.html", b.page(T("site.course_title", code=code, title=m["title"]), body,
+                                         f'{home_crumb}<a href="index.html">{esc(s["label"])}</a> › {code}', f"{code}.html", desc, main_class="reading module-page"))
+        home = (f'<section class="home-intro" aria-labelledby="h-intro"><h1 id="h-intro">{T("site.home_h1")}</h1>'
+                f'<p class="lead">{esc(s["home_sub"])}</p></section>'
+                f'<section class="catalogue" id="moduulit" aria-labelledby="h-modules"><h2 id="h-modules" class="visually-hidden">{T("site.modules")}</h2>'
+                f'<ul class="tiles">{tiles}</ul></section>')
+        write("index.html", b.front_chrome(b.page(s["home_title"], home, home_crumb + esc(s["label"]), "index.html", s["home_description"], main_class="home",
+                                                  full_title=f'{T("site.name")} — {s["subtitle"]}')))
+    finally:
+        b.UP, b.URL = up, url
+    return sorted(f"{FOLDER}/{n}" for n in own)
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] != ["check"]: sys.exit(__doc__)
+    errs = validate(load())
+    print("\n".join(errs) or f"ok: {len(modules(load()))} chemistry modules")
+    sys.exit(1 if errs else 0)
