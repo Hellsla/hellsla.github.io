@@ -152,7 +152,10 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
 
 ## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
-**Varattu: claude/kemia-ke-etusivu** (vaihe 1, jaettu: `scripts/build.py`, `scripts/module_icons.py`, `scripts/deploy_site.py`, CI). Vaihe 1: kemian etusivu ja kurssisivut KE1–KE7 fysiikan sivupohjalla, ikonit, rekisteri `kemia/curriculum.json` (LOPS sanatarkasti, lukujako ehdotuksena), lähteet ja testi. Odottaa opettajan hyväksyntää: ikonit, kysymykset, lukujako, etusivun tekstit. Vaiheet 2–6 suunnitelmassa; kukin oma rivinsä, kun edellinen on mainissa.
+**Varattu: claude/kemia-ke-etusivu** (vaihe 1, jaettu: `scripts/build.py`, `scripts/module_icons.py`, `scripts/deploy_site.py`, CI). Vaihe 1: kemian etusivu ja kurssisivut KE1–KE7 fysiikan sivupohjalla, ikonit, rekisteri `kemia/curriculum.json` (LOPS sanatarkasti, lukujako), lähteet ja testi. Hyväksytty 2026-12-28 (B 1126). Seuraavaksi malliluku ke1-7 (vaiheet 2–4), alku viikkokiintiön nollauduttua 30.12. Vaiheet 2–6 suunnitelmassa; kukin oma rivinsä, kun edellinen on mainissa.
+
+## 122. Sanastopalkki FY1–FY9:n muihin EN+FI-kalvoihin (opettaja 2026-12-28, B 1125)
+Palkki 123 muun luvun EN+FI-kalvoihin; suomen- ja englanninkieliset kalvot ja muu sisältö ennallaan. Kurssi kerrallaan; kalvot ja termit opettajalle ennen julkaisua. Alku viikkokiintiön nollauduttua 30.12. Malli: rivi 119, `docs/audits/2026-12-27-sanastopalkki/`.
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.

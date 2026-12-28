@@ -34,17 +34,14 @@ KE1 ja KE2: 8 lukua (1 op). KE3–KE6: 16 lukua (2 op). Sama mitoitus kuin fysii
 
 | Vaihe | Sisältö | Tila |
 |---|---|---|
-| 1 | Etusivu `/ke`, kurssisivut KE1–KE7, ikonit, rekisteri, lähteet, tarkistus ja testi | tämä PR, odottaa opettajan hyväksyntää (ikonit, kysymykset, lukujako) |
+| 1 | Etusivu `/ke`, kurssisivut KE1–KE7, ikonit, rekisteri, lähteet, tarkistus ja testi | hyväksytty 2026-12-28 (B 1126), PR #2186 |
 | 2 | Kemian merkintäsäännöt ja arvot: reaktioyhtälöiden ja kaavojen ladonta (KaTeX mhchem), MAOL-taulukoiden arvot, olomuotomerkinnät, kemian `physics-guardrails`-vastine | ei aloitettu |
 | 3 | Oppituntien tuotantolinja kemialle: `courses.py`, `build.py` ja tarkistukset lukemaan myös `kemia/curriculum.json`; sisältö `content/fi/KE1/…`, sivut `site/ke/ke1-1.html`. Noin sata skriptiä olettaa FY-koodin, joten muutos tehdään pieninä jaettuina PR:inä | ei aloitettu |
 | 4 | Pilottiluku ke1-7 Ainemäärä ja moolimassa koko putken läpi (teksti, tutkimus, tehtävät, kolme katselmointia) | ei aloitettu |
 | 5 | Kemian YO-hakemisto: kokeiden tehtävät moduuleihin ja lukuihin kahdella lukijalla | ei aloitettu |
 | 6 | KE1 ja KE2 kokonaan, sitten KE3–KE6 opettajan järjestyksessä; KE7:n valmentaja FY9:n mallilla | ei aloitettu |
 
-## Avoimet päätökset opettajalle
+## Opettajan päätökset (2026-12-28, B 1126)
 
-1. Ikonit KE1–KE7 (`assets/shared/module-icons/ke*.svg`).
-2. Moduulien kysymykset ja kemian etusivun tekstit (`kemia/curriculum.json`: `question`, `_site`).
-3. Lukujako ja teemat.
-4. Lisätäänkö fysiikan etusivulle linkki kemiaan, ja missä muodossa.
-5. KE7:n nimi ja lukujen määrä.
+- Hyväksytty: ikonit KE1–KE7, johdantokysymykset, lukujako ja teemat (89 lukua), KE7:n nimi "Kemian ylioppilaskertaus" ja etusivun teksti "Lukion kemian moduulit KE1–KE7. Oppitunnit ovat tulossa."
+- Linkki fysiikan etusivulta kemiaan lisätään vasta, kun ensimmäiset oppitunnit ovat valmiit; paikka ja teksti näytetään opettajalle.
