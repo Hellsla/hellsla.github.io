@@ -92,17 +92,12 @@ ei jätä väärää kuvaa; se pidetään. (Talo, sama kuin fysiikassa.)
 
 | Asia | Nyt |
 |---|---|
-| KaTeX 0.16.11 (`templates/vendor/katex/`) | Ydin ja auto-render; **mhchem puuttuu**: `\ce{…}` ja `\pu{…}` antavat virheen |
+| KaTeX 0.16.11 (`templates/vendor/katex/`) | Ydin, auto-render ja mhchem (`contrib/mhchem.min.js`, vain kemian sivuilla; lisätty vaiheessa 3): `\ce{…}` ja `\pu{…}` toimivat |
 | Kaavat ilman mhchemiä | Onnistuvat: `\mathrm{H_2O(l)}`, `\mathrm{SO_4^{2-}}`, `{}^{14}_{6}\mathrm{C}`, `\rightarrow`, `\rightleftharpoons` |
 | `scripts/mathlayout.py` | Jakaa ketjut vain merkkien = ≈ < > ≤ ≥ ≠ kohdalta. **Reaktioyhtälöä ei rivitetä nuolen kohdalta**: pitkä yhtälö voi vuotaa 360 px:n näytöllä (`check_layout.py` huomaa sen) |
 | `templates/virhe.js` (vastausyksiköt) | Tuntee mol, g, l ja etuliitteet, joten g/mol ja mol/l luetaan. |
-| `scripts/check_latex.py` | Käyttää pelkkää KaTeX-ydintä |
+| `scripts/check_latex.py` | Kemian kansioissa (`KE…`) myös mhchem |
 | Ääneenluku (`templates/readaloud.js`) | Ei kemian ääntämistä: kaava voi kuulua kirjaimina. Ei testattu |
 | Rakennekaavat | Ei tukea; tehdään SVG-kuvina (KE3 ja myöhemmin) |
 
-**Ehdotus, pienin muutos (ei toteutettu):**
-1. Ke1-7 ei tarvitse mitään muutosta, jos kaavat kirjoitetaan `\mathrm{…}`-muodossa.
-2. Vaiheen 3 jaetussa PR:ssä lisätään yksi tiedosto `templates/vendor/katex/contrib/mhchem.min.js` (noin 34 kB, samasta KaTeX-versiosta). Se ladataan `katex.min.js`:n jälkeen
-   kemian sivuilla (`templates/lesson.html`, `scripts/build.py`:n oma KaTeX-lataus, tarvittaessa haku ja kortit) ja otetaan käyttöön `check_latex.py`:ssä. Silloin kaavat
-   kirjoitetaan alusta asti `\ce{…}`-muodossa eikä niitä tarvitse myöhemmin muuntaa. Suositus: tehdään ennen ke1-7:n kirjoittamista.
-3. Nuolen kohdalta rivitys ja ääneenluku ratkaistaan ennen KE4:ää.
+**Tehty (vaihe 3):** kaavat ja reaktioyhtälöt kirjoitetaan alusta asti `\ce{…}`-muodossa. Nuolen kohdalta rivitys ja ääneenluku ratkaistaan ennen KE4:ää.

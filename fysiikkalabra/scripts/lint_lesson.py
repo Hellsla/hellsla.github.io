@@ -596,7 +596,7 @@ def check_meta(L, folder):
     glossary = {e["term"] for e in json.loads((ROOT / "glossary.json").read_text())}
     for term in meta.get("glossary", []):
         if term not in glossary: L.err("meta.json", 1, f"glossary term {term!r} missing from glossary.json (add it, do not invent synonyms)")
-    cur = courses.curriculum()
+    cur = {**courses.curriculum(), **courses.chemistry()}
     ids = {l["id"] for k, v in cur.items() if not k.startswith("_") for l in v.get("lessons", [])}
     if lid not in ids: L.warn("meta.json", 1, f"{lid} is not a slot in curriculum.json")
     for p in meta.get("prerequisites", []):

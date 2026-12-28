@@ -456,7 +456,7 @@ def generic(lid):
         check("a committed choice comes before the first investigation", any(a["type"] == "choice" for a in acts[:evidence]), "the student meets the evidence before deciding anything")
     if exps: check("a prediction is tied to an experiment", bool(preds), "experiments exist but no choice has reveal")
     if exps: check("the sim activity precedes the experiments", any(a["type"] == "sim" for a in acts) and acts.index(next(a for a in acts if a["type"] == "sim")) < acts.index(exps[0]))
-    page_file = LROOT / "preview" / f"{lid}.html"
+    page_file = LROOT / "preview" / ("ke" if courses.is_chemistry(lid) else "") / f"{lid}.html"   # a chemistry chapter's page is in ke/
     page = page_file.read_text()
     # the page as built: navigation, stage order, and every option with its own correct flag and feedback (options are shuffled)
     toc = re.search(r'<nav class="toc"[^>]*>(.*?)</nav>', page, re.S)

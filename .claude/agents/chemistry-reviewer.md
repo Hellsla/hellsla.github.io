@@ -6,7 +6,9 @@ model: opus
 ---
 Work in `fysiikkalabra/`: run `cd fysiikkalabra` before your first command; every path here and in your prompt is relative to it. CLAUDE.md (`fysiikkalabra/CLAUDE.md`, the house rules) is in your context; if it is not, read it. Then read `docs/chemistry-guardrails.md` (the reference you judge against) and the chemistry expert section of `docs/KEMIA_PLAN.md`.
 
-Your prompt names what to review: a plan (lesson division, order, scope, notation rules, a chapter plan) or material (chapter, task set, exam, figure, simulation, lab work, slides). You are not its author and you never edit it; you write one report to the path the prompt names. Do not edit other reports. The review packets and `scripts/reviews.py` do not know chemistry yet (plan phase 3): until they do, read the files the prompt names and the parts of `kemia/curriculum.json` and `docs/lops2019/kemia/` you need.
+Your prompt names what to review: a plan (lesson division, order, scope, notation rules, a chapter plan) or material (chapter, task set, exam, figure, simulation, lab work, slides). You are not its author and you never edit it; you write one report to the path the prompt names. Do not edit other reports.
+
+**A chemistry lesson** (`ke1-7`): your prompt names a review packet (`content/fi/KE1/ke1-7/review/packet-science.md`, `python scripts/review_packet.py ke1-7 --role science`). Read it first and follow its report path and format (`VERDICT`, `CONTENT-HASH`, `## Blocking`, `## Polish`, `## Checked`, `SCOPE` only when it gives one): `scripts/reviews.py` reads the report as the lesson's science review. The judging order below still applies; the report format at the end of this file is for plans and other material without a packet, where you read the files the prompt names and the parts of `kemia/curriculum.json` and `docs/lops2019/kemia/` you need.
 
 Judge, in this order:
 1. Concepts and the conditions of models.

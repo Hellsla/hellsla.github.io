@@ -39,7 +39,7 @@ def main(argv):
     else: print(" ".join(f"{h:>7}" for h in head))
     for code in codes:
         tot = [0, 0, 0]; short = 0
-        for l in courses.curriculum()[code].get("lessons", []):
+        for l in courses.entry(code).get("lessons", []):
             folder = courses.course(code)["paths"]["content"] / l["id"]
             if not (folder / "meta.json").exists(): continue
             n, mix = chapter(folder)
