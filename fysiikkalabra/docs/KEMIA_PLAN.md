@@ -44,7 +44,7 @@ Kemian suunnitelmissa ja materiaaleissa on mukana kemian asiantuntija, samoin ku
 | Vaihe | Sisältö | Tila |
 |---|---|---|
 | 1 | Etusivu `/ke`, kurssisivut KE1–KE7, ikonit, rekisteri, lähteet, tarkistus ja testi | hyväksytty 2026-12-28 (B 1126), PR #2186 |
-| 2 | Kemian merkintäsäännöt ja arvot: reaktioyhtälöiden ja kaavojen ladonta (KaTeX mhchem), MAOL-taulukoiden arvot, olomuotomerkinnät, kemian `physics-guardrails`-vastine `docs/chemistry-guardrails.md`, agentti `chemistry-reviewer` | ei aloitettu |
+| 2 | Kemian merkintäsäännöt ja arvot: reaktioyhtälöiden ja kaavojen ladonta (KaTeX mhchem), MAOL-taulukoiden arvot, olomuotomerkinnät, kemian `physics-guardrails`-vastine `docs/chemistry-guardrails.md`, agentti `chemistry-reviewer` | luonnos: ohje, agentti ja ke1-7:n suunnitelma (`docs/kemia/ke1-7-suunnitelma.md`); MAOL-arvot ja mhchem avoinna |
 | 3 | Oppituntien tuotantolinja kemialle: `courses.py`, `build.py` ja tarkistukset lukemaan myös `kemia/curriculum.json`; sisältö `content/fi/KE1/…`, sivut `site/ke/ke1-1.html`. Noin sata skriptiä olettaa FY-koodin, joten muutos tehdään pieninä jaettuina PR:inä | ei aloitettu |
 | 4 | Pilottiluku ke1-7 Ainemäärä ja moolimassa koko putken läpi (teksti, tutkimus, tehtävät, katselmoinnit: kemian asiantuntija, pedagogiikka, ulkoasu) | ei aloitettu |
 | 5 | Kemian YO-hakemisto: kokeiden tehtävät moduuleihin ja lukuihin kahdella lukijalla | ei aloitettu |
