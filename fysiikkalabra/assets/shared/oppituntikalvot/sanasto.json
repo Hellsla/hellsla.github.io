@@ -218,5 +218,6 @@
   "floating": {"en": "floating", "fi": "kelluminen", "match": "float(?:s|ing)?"},
   "sinking": {"en": "sinking", "fi": "uppoaminen", "match": "sink(?:s|ing)?"},
   "spring-scale": {"en": "spring scale", "fi": "jousivaaka"},
-  "lift": {"en": "lift", "fi": "hissi"}
+  "lift": {"en": "lift", "fi": "hissi"},
+  "initial-speed": {"en": "initial speed", "fi": "alkunopeus"}
 }

@@ -2,7 +2,7 @@
   "slides": {
     "otsikko": [["kinetic-energy"], ["potential-energy"], ["mechanical-energy"]],
     "ramppi-sim": [["kinetic-energy"], ["potential-energy"]],
-    "ennuste": [["initial-velocity"], ["friction"], ["air-resistance"]],
+    "ennuste": [["initial-speed"], ["friction"], ["air-resistance"]],
     "energiat": [["kinetic-energy"], ["potential-energy", "left2"], ["zero-level", "left2"], ["mechanical-energy", "left3"]],
     "kaavat": [["potential-energy"], ["kinetic-energy", "k"]],
     "massa": [["friction"], ["air-resistance"], ["mass"]],

@@ -11,7 +11,7 @@
     "lierio": [["swept-area"], ["density"], ["kinetic-energy", "left3"]],
     "tuuliteho": [["power"], ["rated-power", "left4"]],
     "tehokayra": [["power"], ["rated-power", "left3"]],
-    "esim1": [["wind-turbine"], ["power"], ["swept-area"], ["density"]],
+    "esim1": [["wind-turbine"], ["power"], ["swept-area"]],
     "ratk1": [["power"], ["rated-power"]],
     "energia": [["power", "left3"]],
     "kertaus": [["power"], ["efficiency"], ["hydropower", "left2"], ["wind-turbine", "left3"]]
