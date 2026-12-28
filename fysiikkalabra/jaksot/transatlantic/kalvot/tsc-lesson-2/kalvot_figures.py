@@ -1,6 +1,6 @@
 """Pictures of the model slide deck of TSC Lesson 2 (work queue 120): the lesson page's own drawings from the unit's kuvat/
 and its NASA photograph, read as they are, and one new drawing: the page's comparison table (block "compare") as bars."""
-import base64, html, json, pathlib, re
+import base64, html, json, math, pathlib, re
 
 UNIT = pathlib.Path(__file__).resolve().parents[2]
 LESSON = {b["id"]: b for b in json.loads((UNIT / "lessons/lesson-02.json").read_text(encoding="utf-8"))["blocks"] if "id" in b}
@@ -72,34 +72,35 @@ def tex(x, y, s, size=40, extra=""):
 INK, ROCK, ROCK_EDGE, RAD = "#1f2933", "#a7a9ad", "#5f636a", "#e8590c"
 
 
-def rays(points):
-    """Arriving radiation: short orange motion arrows from above (no force arrows)."""
-    out = []
-    for x, y0, y1 in points:
-        out.append(f'<line x1="{x}" y1="{y0}" x2="{x}" y2="{y1 - 14}" stroke="{RAD}" stroke-width="5" stroke-dasharray="12 8"/>'
-                   f'<path d="M{x},{y1} L{x - 11},{y1 - 20} L{x + 11},{y1 - 20} Z" fill="{RAD}"/>')
-    return "".join(out)
+def ray(d, tip, angle, opacity=1):
+    """One path of arriving radiation: an orange motion path (no force arrow) with its head at "tip"."""
+    x, y = tip
+    return (f'<g opacity="{opacity}"><path d="{d}" fill="none" stroke="{RAD}" stroke-width="5" stroke-dasharray="12 8"/>'
+            f'<path d="M0,0 L-20,-11 L-20,11 Z" fill="{RAD}" transform="translate({x},{y}) rotate({angle})"/></g>')
 
 
 def field():
-    loops = "".join(f'<ellipse cx="{250 + side * r}" cy="330" rx="{r}" ry="{r * 0.72:.0f}" fill="none" stroke="#7b5ea7" stroke-width="4"/>'
+    loops = "".join(f'<ellipse cx="{300 + side * r}" cy="250" rx="{r}" ry="{r * 0.72:.0f}" fill="none" stroke="#7b5ea7" stroke-width="4"/>'
                     for r in (90, 120) for side in (-1, 1))
-    return svg(900, 500, "Left: the Earth with a layer of air and magnetic field lines around it; arriving radiation stops above them. "
-               "Right: the Moon with no air and no field; the radiation reaches its surface.",
-               loops, '<circle cx="250" cy="330" r="96" fill="#cfe3f5"/><circle cx="250" cy="330" r="74" fill="#2f74b5" stroke="#1f2933" stroke-width="3"/>',
-               '<path d="M205,300 q30,-28 58,-6 q-6,30 -36,26 q-24,10 -22,-20 Z M262,348 q34,-8 40,16 q-20,26 -40,10 Z" fill="#5c9a5c"/>',
-               rays([(150, 20, 196), (250, 20, 224), (350, 20, 196)]),
-               f'<circle cx="710" cy="330" r="74" fill="{ROCK}" stroke="{INK}" stroke-width="3"/>',
-               f'<circle cx="685" cy="315" r="13" fill="{ROCK_EDGE}"/><circle cx="730" cy="355" r="9" fill="{ROCK_EDGE}"/><circle cx="738" cy="305" r="7" fill="{ROCK_EDGE}"/>',
-               rays([(660, 20, 268), (710, 20, 254), (760, 20, 268)]))
+    return svg(900, 500, "Left: the Earth with a layer of air and magnetic field lines around it. Radiation arrives from the left: paths bend "
+               "away at the field lines or end in the air. Right: the Moon with no air and no field; the radiation reaches its surface.",
+               loops, '<circle cx="300" cy="250" r="96" fill="#cfe3f5"/><circle cx="300" cy="250" r="74" fill="#2f74b5" stroke="#1f2933" stroke-width="3"/>',
+               '<path d="M255,220 q30,-28 58,-6 q-6,30 -36,26 q-24,10 -22,-20 Z M312,268 q34,-8 40,16 q-20,26 -40,10 Z" fill="#5c9a5c"/>',
+               ray("M0,200 Q70,200 90,70", (93, 45), -80), ray("M0,250 L200,250", (218, 250), 0), ray("M0,300 Q70,300 90,430", (93, 455), 80),
+               f'<circle cx="730" cy="250" r="74" fill="{ROCK}" stroke="{INK}" stroke-width="3"/>',
+               f'<circle cx="705" cy="235" r="13" fill="{ROCK_EDGE}"/><circle cx="750" cy="275" r="9" fill="{ROCK_EDGE}"/><circle cx="758" cy="225" r="7" fill="{ROCK_EDGE}"/>',
+               ray("M540,205 L650,205", (667, 205), 0), ray("M540,250 L638,250", (656, 250), 0), ray("M540,295 L650,295", (667, 295), 0))
 
 
 def mound():
-    return svg(900, 300, "A dome-shaped habitat on the Moon covered by a thick mound of regolith; arriving radiation stops in the mound.",
+    return svg(900, 300, "A dome-shaped habitat on the Moon covered by a thick mound of regolith. Most of the arriving radiation stops in the mound; "
+               "a fainter part gets through to the habitat.",
                f'<path d="M80,260 C200,260 250,70 450,70 C650,70 700,260 820,260 Z" fill="{ROCK}" stroke="{ROCK_EDGE}" stroke-width="3"/>',
                f'<path d="M340,260 C340,120 560,120 560,260 Z" fill="#ffffff" fill-opacity="0.9" stroke="{INK}" stroke-width="4"/>',
                f'<rect x="425" y="205" width="50" height="55" rx="6" fill="#ffd43b" stroke="{INK}" stroke-width="3"/>',
-               f'<line x1="20" y1="261" x2="880" y2="261" stroke="{INK}" stroke-width="5"/>', rays([(300, 10, 130), (450, 0, 92), (600, 10, 130)]))
+               f'<line x1="20" y1="261" x2="880" y2="261" stroke="{INK}" stroke-width="5"/>',
+               ray("M300,5 L300,125", (300, 142), 90), ray("M600,5 L600,125", (600, 142), 90), ray("M450,0 L450,80", (450, 96), 90),
+               ray("M450,100 L450,170", (450, 188), 90, 0.4))
 
 
 def walls():
@@ -130,15 +131,18 @@ def cups():
             out += [f'<circle cx="{x + 34 + 23 * (k % 5)}" cy="{170 + 27 * (k // 5)}" r="10" fill="#cfe0ec" stroke="#6b8aa3" stroke-width="2"/>' for k in range(25)]
         elif kind == "foil":
             out.append(f'<path d="{wrap}" fill="#c3c9cf" stroke="{INK}" stroke-width="3"/>')
-            out.append(f'<path d="M{x + 30},160 L{x + 55},215 L{x + 40},285 M{x + 95},158 L{x + 75},230 L{x + 100},288 M{x + 135},170 L{x + 118},260" fill="none" stroke="#ffffff" stroke-width="6"/>')
+            for k in range(20):                                     # crumpled facets
+                cx, cy = x + 28 + 27 * (k % 5) + 7 * (k % 3), 168 + 33 * (k // 5) + 6 * (k % 2)
+                out.append(f'<path d="M{cx},{cy} l18,6 l-12,17 Z" fill="{("#eef1f4", "#9aa3ad", "#dde2e7")[k % 3]}"/>')
+        out.append(tex(x + 80, 372, r"\text{" + {"felt": "felt", "bubble": "bubble wrap", "foil": "foil", "bare": "bare"}[kind] + "}", 30))
         out.append(f'<rect x="{x - 8}" y="92" width="176" height="20" rx="8" fill="#4c5560"/>')
         out.append(f'<rect x="{x + 100}" y="20" width="12" height="150" rx="6" fill="#ffffff" stroke="{INK}" stroke-width="3"/><circle cx="{x + 106}" cy="170" r="11" fill="#e03131"/>'
                    f'<line x1="{x + 106}" y1="70" x2="{x + 106}" y2="165" stroke="#e03131" stroke-width="5"/>')
-    return svg(960, 350, "Four cups with lids and thermometers, wrapped from left to right in felt, bubble wrap, foil, and nothing.", *out)
+    return svg(960, 405, "Four cups with lids and thermometers, wrapped from left to right in felt, bubble wrap, foil, and nothing.", *out)
 
 
 def outline():
-    lines = [(250, 120, 60, 60), (330, 245, 60, 230), (450, 70, 560, 25), (600, 130, 840, 70), (600, 240, 840, 200)]
+    lines = [(299, 143, 60, 60), (243, 224, 60, 200), (450, 90, 560, 25), (601, 143, 840, 70), (657, 224, 840, 200)]
     out = [f'<path d="M230,300 C230,20 670,20 670,300 Z" fill="none" stroke="{INK}" stroke-width="6"/>',
            f'<line x1="40" y1="301" x2="860" y2="301" stroke="{INK}" stroke-width="5"/>',
            f'<rect x="420" y="230" width="60" height="70" rx="6" fill="none" stroke="{INK}" stroke-width="4"/>']
@@ -148,7 +152,18 @@ def outline():
     return svg(1000, 320, "Outline of a habitat on the Moon with five empty label lines to fill in.", *out)
 
 
-FIGURES = {"worlds": page("worlds"), "weight": page("fig-weight"), "dome": page("fig-pressure"), "heat": page("fig-heat"),
+def dome():
+    svg_ = page("fig-pressure")()
+    svg_ = re.sub(r'<line x1="[\d.]+" y1="[\d.]+" x2="[\d.]+" y2="[\d.]+" stroke="#c92a2a" stroke-width="4"/><path d="[^"]*" fill="#c92a2a"/>', "", svg_)
+    arrows = []
+    for a in (150, 120, 90, 60, 30):
+        c, q = math.cos(math.radians(a)), -math.sin(math.radians(a))
+        at = lambda r, side=0: f"{220 + r * c - side * q:.1f},{240 + r * q + side * c:.1f}"
+        arrows.append(f'<path d="M{at(180)} L{at(204)}" stroke="#c92a2a" stroke-width="5"/><path d="M{at(218)} L{at(202, 8)} L{at(202, -8)} Z" fill="#c92a2a"/>')
+    return svg_.replace("</svg>", "".join(arrows) + "</svg>")
+
+
+FIGURES = {"worlds": page("worlds"), "weight": page("fig-weight"), "dome": dome, "heat": page("fig-heat"),
            "cooling": page("fig-cooling"), "orientale": orientale,
            "compare-a": lambda: compare((0, 1, 2), "surface gravity, air pressure and air"),
            "compare-b": lambda: compare((3, 4, 5), "temperature, length of a day and radiation dose"),

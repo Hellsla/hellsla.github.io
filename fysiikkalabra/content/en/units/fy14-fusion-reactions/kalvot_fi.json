@@ -26,7 +26,7 @@
      "f": false
     },
     {
-     "p": "**Miksi Maan fuusiolaitteen pitää olla paljon Auringon ydintä kuumempi?**",
+     "p": "**Miksi maanpäällisen fuusiolaitteen pitää olla paljon Auringon ydintä kuumempi?**",
      "f": false
     }
    ],
@@ -39,14 +39,14 @@
    "title": "Miten fuusio on Auringossa mahdollinen?",
    "left": [
     {
-     "p": "Fuusioituakseen ytimien on päästävä noin $3\\,\\text{fm}$:n päähän toisistaan. Hylkimisen voittamiseen tarvitaan siellä noin $500\\,\\text{keV}$; Auringon tyypillisellä ytimellä on noin $2\\,\\text{keV}$.",
+     "p": "Fuusioituakseen ytimien on päästävä noin $3\\,\\text{fm}$:n päähän toisistaan. Hylkimisen voittamiseen tarvitaan siellä noin $500\\,\\text{keV}$; tyypillisellä ytimellä Auringossa on noin $2\\,\\text{keV}$.",
      "f": false
     },
     {
      "row": true,
      "options": [
       {
-       "text": "Ydin on todellisuudessa paljon kuumempi."
+       "text": "Auringon ydin on todellisuudessa paljon kuumempi."
       },
       {
        "text": "Muutama ydin pääsee läpi, vaikka energia ei riitä.",
@@ -74,7 +74,7 @@
      "f": false
     },
     {
-     "p": "Noin $3\\,\\text{fm}$:n päässä **vahva vuorovaikutus** ottaa vallan.",
+     "p": "Alle noin $3\\,\\text{fm}$:n etäisyydellä **vahva vuorovaikutus** ottaa vallan.",
      "f": "g1"
     },
     {
@@ -97,7 +97,7 @@
    "title": "Tunneloituminen",
    "left": [
     {
-     "p": "Auringossa keskimääräinen **liike-energia** on vain noin $2\\,\\text{keV}$: yli $200$ kertaa liian vähän.",
+     "p": "Auringossa keskimääräinen **liike-energia** on vain noin $2\\,\\text{keV}$: yli $200$ kertaa vähemmän kuin tarvitaan.",
      "f": false
     },
     {
@@ -115,7 +115,7 @@
      "f": false
     }
    ],
-   "notes": "Ytimen lämpötila noin 15,7 miljoonaa K. D ja T fuusioituvat jo hyvin noin 0,1 MeV:n törmäysenergialla.",
+   "notes": "Auringon ytimen lämpötila noin 15,7 miljoonaa K. D ja T fuusioituvat jo hyvin noin 0,1 MeV:n törmäysenergialla.",
    "layout": "graph",
    "cols": "c46"
   },
@@ -125,7 +125,7 @@
    "title": "Miksei Aurinkoa kopioida?",
    "left": [
     {
-     "p": "Aurinko fuusioi tavallista vetyä, joka on Maassa halpaa. Miksi voimalat **eivät** käytä Auringon reaktiota?",
+     "p": "Auringossa fuusioituu tavallinen vety, joka on Maassa halpaa. Miksi voimalat **eivät** käytä Auringon reaktiota?",
      "f": false
     },
     {
@@ -164,7 +164,7 @@
      "f": "g1"
     },
     {
-     "p": "Keskimääräinen protoni odottaa ytimessä noin $9$ miljardia vuotta.",
+     "p": "Keskimääräinen protoni odottaa Auringon ytimessä noin $9$ miljardia vuotta.",
      "f": "g2"
     }
    ],
@@ -209,7 +209,7 @@
   {
    "type": "ennusta",
    "id": "share-predict",
-   "title": "Kuka saa energian?",
+   "title": "Kumpi saa enemmän energiaa?",
    "left": [
     {
      "math": "{}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n} + 17{,}6\\,\\text{MeV}",
@@ -226,10 +226,10 @@
        "text": "Tasan: $8{,}8\\,\\text{MeV}$ kumpikin."
       },
       {
-       "text": "Raskas heliumydin saa eniten."
+       "text": "Raskas heliumydin saa suurimman osan."
       },
       {
-       "text": "Kevyt neutroni saa eniten.",
+       "text": "Kevyt neutroni saa suurimman osan.",
        "right": true
       }
      ],
@@ -244,7 +244,7 @@
   {
    "type": "teoria",
    "id": "dt",
-   "title": "Yhtä suuret vastakkaiset liikemäärät",
+   "title": "Yhtä suuret ja vastakkaissuuntaiset liikemäärät",
    "left": [
     {
      "fig": "kalvo/dt",
@@ -291,15 +291,15 @@
    "title": "Kevyempi hiukkanen saa suuremman osan",
    "left": [
     {
-     "math": "E_\\text{n} = \\frac{m_\\alpha}{m_\\alpha + m_\\text{n}} \\cdot Q",
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\text{n} = \\frac{m_\\alpha}{m_\\alpha + m_\\text{n}} \\cdot Q",
      "f": false
     },
     {
-     "math": "E_\\text{n} = \\frac{4{,}0015\\,\\text{u}}{5{,}0102\\,\\text{u}} \\cdot 17{,}6\\,\\text{MeV} = 14{,}06\\,\\text{MeV}",
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\text{n} = \\frac{4{,}0015\\,\\text{u}}{5{,}0102\\,\\text{u}} \\cdot 17{,}6\\,\\text{MeV} = 14{,}06\\,\\text{MeV}",
      "f": "g1"
     },
     {
-     "math": "E_\\alpha = \\frac{1{,}0087\\,\\text{u}}{5{,}0102\\,\\text{u}} \\cdot 17{,}6\\,\\text{MeV} = 3{,}54\\,\\text{MeV}",
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\alpha = \\frac{1{,}0087\\,\\text{u}}{5{,}0102\\,\\text{u}} \\cdot 17{,}6\\,\\text{MeV} = 3{,}54\\,\\text{MeV}",
      "f": "g2"
     },
     {
@@ -318,7 +318,7 @@
     }
    ],
    "pen": true,
-   "layout": "side"
+   "cols": "c64"
   },
   {
    "type": "vertaa",
@@ -337,8 +337,8 @@
     {
      "list": [
       "protonit, $1{,}57 \\cdot 10^{7}\\,\\text{K}$",
-      "$150\\,\\text{g/cm}^3$, koossa **painovoimalla**",
-      "$280\\,\\text{W}$ / $\\text{m}^3$"
+      "$150\\,\\text{g/cm}^3$, koossa pitää **painovoima**",
+      "fuusioteho $280\\,\\text{W/m}^3$"
      ],
      "f": false
     }
@@ -356,8 +356,8 @@
     {
      "list": [
       "D ja T, $1{,}5 \\cdot 10^{8}\\,\\text{K}$",
-      "$4 \\cdot 10^{-10}\\,\\text{g/cm}^3$, koossa **magneettikentillä**",
-      "$0{,}6\\,\\text{MW}$ / $\\text{m}^3$"
+      "$4 \\cdot 10^{-10}\\,\\text{g/cm}^3$, koossa pitävät **magneettikentät**",
+      "fuusioteho $0{,}6\\,\\text{MW/m}^3$"
      ],
      "f": false
     }
@@ -381,7 +381,7 @@
      "f": "g1"
     },
     {
-     "p": "**Reaktori:** harva **plasma**, sekunteja: D–T ja korkeampi lämpötila.",
+     "p": "**Reaktori:** harva **plasma**, enintään sekunteja: D–T ja korkeampi lämpötila.",
      "f": "g2"
     },
     {
@@ -409,7 +409,7 @@
      "f": "g1"
     },
     {
-     "p": "**Neutroni**: ei varausta, vie $80\\,\\%$ energiasta seinämään. Se voi tuottaa tritiumia.",
+     "p": "**Neutroni**: ei varausta, vie $80\\,\\%$ energiasta seinämään. Se voi tuottaa tritiumia litiumista.",
      "f": "g2"
     }
    ],
@@ -421,25 +421,25 @@
    "title": "Mikä hiukkanen puuttuu?",
    "left": [
     {
-     "p": "Vuoden 1934 reaktio:",
+     "p": "Yksi vuoden 1934 reaktioista:",
      "f": false
     },
     {
-     "math": "{}^{2}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\to \\,? + {}^{1}_{0}\\text{n}",
+     "math": "\\LARGE {}^{2}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\to \\,? + {}^{1}_{0}\\text{n}",
      "f": false
     },
     {
      "row": true,
      "options": [
       {
-       "text": "$^{3}_{2}\\text{He}$",
+       "text": "$\\huge{}^{3}_{2}\\text{He}$",
        "right": true
       },
       {
-       "text": "$^{3}_{1}\\text{H}$"
+       "text": "$\\huge{}^{3}_{1}\\text{H}$"
       },
       {
-       "text": "$^{4}_{2}\\text{He}$"
+       "text": "$\\huge{}^{4}_{2}\\text{He}$"
       }
      ],
      "f": false

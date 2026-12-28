@@ -39,7 +39,7 @@
    "title": "How can the Sun fuse at all?",
    "left": [
     {
-     "p": "To fuse, two nuclei must come within about $3\\,\\text{fm}$. The repulsion there is about $500\\,\\text{keV}$; a typical nucleus in the Sun has about $2\\,\\text{keV}$.",
+     "p": "To fuse, two nuclei must come within about $3\\,\\text{fm}$. Getting that close takes about $500\\,\\text{keV}$; a typical nucleus in the Sun has about $2\\,\\text{keV}$.",
      "f": false
     },
     {
@@ -105,7 +105,7 @@
      "f": "g1"
     },
     {
-     "p": "**Fastest** nuclei tunnel most easily.",
+     "p": "The **fastest** nuclei tunnel most easily.",
      "f": "g2"
     }
    ],
@@ -291,15 +291,15 @@
    "title": "Lighter particle, larger share",
    "left": [
     {
-     "math": "E_\\text{n} = \\frac{m_\\alpha}{m_\\alpha + m_\\text{n}} \\cdot Q",
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\text{n} = \\frac{m_\\alpha}{m_\\alpha + m_\\text{n}} \\cdot Q",
      "f": false
     },
     {
-     "math": "E_\\text{n} = \\frac{4.0015\\,\\text{u}}{5.0102\\,\\text{u}} \\cdot 17.6\\,\\text{MeV} = 14.06\\,\\text{MeV}",
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\text{n} = \\frac{4.0015\\,\\text{u}}{5.0102\\,\\text{u}} \\cdot 17.6\\,\\text{MeV} = 14.06\\,\\text{MeV}",
      "f": "g1"
     },
     {
-     "math": "E_\\alpha = \\frac{1.0087\\,\\text{u}}{5.0102\\,\\text{u}} \\cdot 17.6\\,\\text{MeV} = 3.54\\,\\text{MeV}",
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\alpha = \\frac{1.0087\\,\\text{u}}{5.0102\\,\\text{u}} \\cdot 17.6\\,\\text{MeV} = 3.54\\,\\text{MeV}",
      "f": "g2"
     },
     {
@@ -318,7 +318,7 @@
     }
    ],
    "pen": true,
-   "layout": "side"
+   "cols": "c64"
   },
   {
    "type": "vertaa",
@@ -338,7 +338,7 @@
      "list": [
       "protons, $1.57 \\cdot 10^{7}\\,\\text{K}$",
       "$150\\,\\text{g/cm}^3$, held by **gravity**",
-      "$280\\,\\text{W}$ per $\\text{m}^3$"
+      "fusion power $280\\,\\text{W/m}^3$"
      ],
      "f": false
     }
@@ -357,7 +357,7 @@
      "list": [
       "D and T, $1.5 \\cdot 10^{8}\\,\\text{K}$",
       "$4 \\cdot 10^{-10}\\,\\text{g/cm}^3$, held by **magnetic fields**",
-      "$0.6\\,\\text{MW}$ per $\\text{m}^3$"
+      "fusion power $0.6\\,\\text{MW/m}^3$"
      ],
      "f": false
     }
@@ -381,7 +381,7 @@
      "f": "g1"
     },
     {
-     "p": "**Reactor:** thin **plasma**, seconds: D–T and a higher temperature.",
+     "p": "**Reactor:** thin **plasma**, seconds or less: D–T and a higher temperature.",
      "f": "g2"
     },
     {
@@ -409,7 +409,7 @@
      "f": "g1"
     },
     {
-     "p": "**Neutron**: no charge, takes $80\\,\\%$ of the energy to the wall. It can breed tritium.",
+     "p": "**Neutron**: no charge, takes $80\\,\\%$ of the energy to the wall. It can breed tritium from lithium.",
      "f": "g2"
     }
    ],
@@ -421,25 +421,25 @@
    "title": "Which particle is missing?",
    "left": [
     {
-     "p": "The reaction of 1934:",
+     "p": "One of the reactions of 1934:",
      "f": false
     },
     {
-     "math": "{}^{2}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\to \\,? + {}^{1}_{0}\\text{n}",
+     "math": "\\LARGE {}^{2}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\to \\,? + {}^{1}_{0}\\text{n}",
      "f": false
     },
     {
      "row": true,
      "options": [
       {
-       "text": "$^{3}_{2}\\text{He}$",
+       "text": "$\\huge{}^{3}_{2}\\text{He}$",
        "right": true
       },
       {
-       "text": "$^{3}_{1}\\text{H}$"
+       "text": "$\\huge{}^{3}_{1}\\text{H}$"
       },
       {
-       "text": "$^{4}_{2}\\text{He}$"
+       "text": "$\\huge{}^{4}_{2}\\text{He}$"
       }
      ],
      "f": false

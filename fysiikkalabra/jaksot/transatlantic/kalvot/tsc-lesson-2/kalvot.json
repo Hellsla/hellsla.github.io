@@ -41,7 +41,7 @@
      "f": false
     },
     {
-     "p": "Compare size and surface **gravity**. What do you notice?",
+     "p": "Compare size and **gravitational acceleration** $g$ at the surface. What do you notice?",
      "f": false
     }
    ],
@@ -50,7 +50,7 @@
   {
    "type": "vertaa",
    "id": "table",
-   "title": "What is different? Gravity and air",
+   "title": "What is different? Surface gravity and air",
    "left": [
     {
      "fig": "kalvo/compare-a",
@@ -62,7 +62,7 @@
   {
    "type": "vertaa",
    "id": "table2",
-   "title": "What is different? Heat, days, radiation",
+   "title": "Temperature, days, radiation",
    "left": [
     {
      "fig": "kalvo/compare-b",
@@ -174,7 +174,7 @@
      "f": false
     },
     {
-     "math": "F = pA = 101\\,000\\,\\text{Pa} \\cdot 1\\,\\text{m}^2 \\approx 1.0 \\cdot 10^{5}\\,\\text{N}",
+     "math": "\\begin{aligned}F &= pA = 101\\,000\\,\\text{Pa} \\cdot 1\\,\\text{m}^2 \\\\ &\\approx 1.0 \\cdot 10^{5}\\,\\text{N}\\end{aligned}",
      "f": "g1"
     },
     {
@@ -201,7 +201,7 @@
      "f": false
     },
     {
-     "p": "Moon about $1.4\\,\\text{mSv/day}$, Mars about $0.64\\,\\text{mSv/day}$.",
+     "p": "Radiation dose: Moon about $1.4\\,\\text{mSv/day}$, Mars about $0.64\\,\\text{mSv/day}$.",
      "f": "g1"
     },
     {
@@ -252,7 +252,7 @@
    "title": "Slow the heat down",
    "left": [
     {
-     "p": "A wall twice as thick: what happens to the heat power?",
+     "p": "Same material, area and $\\Delta T$, double thickness: heat power?",
      "f": false
     },
     {
@@ -260,7 +260,7 @@
      "f": false
     },
     {
-     "math": "P = \\frac{kA\\Delta T}{d}",
+     "math": "\\Large P = \\frac{kA\\Delta T}{d}",
      "f": "v"
     },
     {
@@ -311,7 +311,11 @@
      "f": false
     },
     {
-     "p": "Steeper curve: faster cooling. These are example values, not your results.",
+     "p": "Example values, not your results.",
+     "f": false
+    },
+    {
+     "p": "Steeper curve: faster cooling.",
      "f": "g1"
     }
    ],
@@ -333,7 +337,7 @@
     {
      "list": [
       "How does it keep **pressure** and **temperature**?",
-      "How does it stop **radiation**?",
+      "How does it lower the **radiation** dose?",
       "What do your **data** justify?"
      ],
      "f": "g1"

@@ -1,8 +1,8 @@
 {"slides": {
   "title": [["habitat"]],
   "question": [["habitat"]],
-  "worlds": [["gravity-force"]],
-  "table": [["gravity-force"], ["air-pressure"]],
+  "worlds": [["gravitational-acceleration"]],
+  "table": [["gravitational-acceleration"], ["air-pressure"]],
   "table2": [["habitat"], ["temperature"], ["radiation"]],
   "weight-predict": [["mass"], ["weight"], ["gravity-force", "left3"]],
   "weight": [["weight"], ["mass"], ["gravitational-acceleration"]],

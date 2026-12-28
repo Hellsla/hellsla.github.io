@@ -41,7 +41,7 @@
      "f": false
     },
     {
-     "p": "Vertaa kokoa ja pinnan **painovoimaa**. Mitä huomaat?",
+     "p": "Vertaa kokoa ja **putoamiskiihtyvyyttä** $g$ pinnalla. Mitä huomaat?",
      "f": false
     }
    ],
@@ -50,7 +50,7 @@
   {
    "type": "vertaa",
    "id": "table",
-   "title": "Mikä on erilaista? Painovoima ja ilma",
+   "title": "Mikä on erilaista? Putoamiskiihtyvyys ja ilma",
    "left": [
     {
      "fig": "kalvo/compare-a",
@@ -62,7 +62,7 @@
   {
    "type": "vertaa",
    "id": "table2",
-   "title": "Mikä on erilaista? Lämpö, päivät, säteily",
+   "title": "Lämpötila, vuorokausi, säteily",
    "left": [
     {
      "fig": "kalvo/compare-b",
@@ -140,7 +140,7 @@
    "title": "Mitä keho tarvitsee?",
    "left": [
     {
-     "p": "Vertaa listaanne. Mitä jäi pois?",
+     "p": "Verratkaa listaanne. Mitä jäi pois?",
      "f": false
     },
     {
@@ -167,18 +167,18 @@
   {
    "type": "ennusta",
    "id": "pressure",
-   "title": "Miksi vahva seinä?",
+   "title": "Miksi seinän pitää olla vahva?",
    "left": [
     {
-     "p": "Sisällä $101\\,\\text{kPa}$, ulkona lähes **tyhjiö**. Arvioi voima $1\\,\\text{m}^2$:lle.",
+     "p": "Sisällä $101\\,\\text{kPa}$, ulkona lähes **tyhjiö**. Arvioi $1\\,\\text{m}^2$:n alaan kohdistuva voima.",
      "f": false
     },
     {
-     "math": "F = pA = 101\\,000\\,\\text{Pa} \\cdot 1\\,\\text{m}^2 \\approx 1{,}0 \\cdot 10^{5}\\,\\text{N}",
+     "math": "\\begin{aligned}F &= pA = 101\\,000\\,\\text{Pa} \\cdot 1\\,\\text{m}^2 \\\\ &\\approx 1{,}0 \\cdot 10^{5}\\,\\text{N}\\end{aligned}",
      "f": "g1"
     },
     {
-     "p": "Se vastaa noin $10\\,\\text{t}$:n painoa Maassa, joka neliömetrillä.",
+     "p": "Se vastaa noin $10\\,\\text{t}$:n massan painoa Maassa jokaista neliömetriä kohti.",
      "f": "g1"
     }
    ],
@@ -201,7 +201,7 @@
      "f": false
     },
     {
-     "p": "Kuu noin $1{,}4\\,\\text{mSv}$ päivässä, Mars noin $0{,}64\\,\\text{mSv}$.",
+     "p": "Säteilyannos: Kuussa noin $1{,}4\\,\\text{mSv}$ päivässä, Marsissa noin $0{,}64\\,\\text{mSv}$.",
      "f": "g1"
     },
     {
@@ -249,10 +249,10 @@
   {
    "type": "muistiinpano",
    "id": "insulation",
-   "title": "Hidasta lämmön karkaamista",
+   "title": "Hidasta lämmön siirtymistä",
    "left": [
     {
-     "p": "Seinä kaksi kertaa paksumpi: mitä lämpöteholle käy?",
+     "p": "Sama aine, pinta-ala ja $\\Delta T$, paksuus kaksinkertainen: lämpöteho?",
      "f": false
     },
     {
@@ -260,7 +260,7 @@
      "f": false
     },
     {
-     "math": "P = \\frac{kA\\Delta T}{d}",
+     "math": "\\Large P = \\frac{kA\\Delta T}{d}",
      "f": "v"
     },
     {
@@ -311,7 +311,11 @@
      "f": false
     },
     {
-     "p": "Jyrkempi käyrä: nopeampi jäähtyminen. Arvot ovat esimerkkejä, eivät omia tuloksianne.",
+     "p": "Esimerkkiarvoja, ei omia tuloksianne.",
+     "f": false
+    },
+    {
+     "p": "Jyrkempi käyrä: nopeampi jäähtyminen.",
      "f": "g1"
     }
    ],
@@ -323,7 +327,7 @@
    "title": "Suunnittele asuinmoduuli",
    "left": [
     {
-     "p": "Neljän ryhmä: noin $14$ päivän kuun yö. Viisi nimeä.",
+     "p": "Neljän ryhmä: noin $14$ vuorokauden pituinen Kuun yö. Merkitkää kuvaan viisi selitettä.",
      "f": false
     },
     {
@@ -333,7 +337,7 @@
     {
      "list": [
       "Miten se pitää **paineen** ja **lämpötilan**?",
-      "Miten se pysäyttää **säteilyn**?",
+      "Miten se pienentää **säteilyannosta**?",
       "Mitä **mittauksenne** perustelevat?"
      ],
      "f": "g1"

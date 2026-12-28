@@ -59,8 +59,8 @@ def _motion(f, x0, x1, y):
     f.add(f'<path d="M{x1},{y} L{x1 - d * 22},{y - 13} L{x1 - d * 22},{y + 13} Z" fill="{COLD}"/>')
 
 
-def _tex(f, x, y, s, size=30, colour=INK, w=220):
-    f.add(f'<foreignObject x="{x - w / 2}" y="{y - 24}" width="{w}" height="48"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" '
+def _tex(f, x, y, s, size=30, colour=INK, w=220, h=60):
+    f.add(f'<foreignObject x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" '
           f'style="display:flex;justify-content:center;align-items:center;height:100%;font-size:{size}px;color:{colour};white-space:nowrap">${s}$</div></foreignObject>')
 
 
@@ -71,31 +71,32 @@ def dt_mass():
     page.nucleon_defs(f, "fy14fr-kvm")
     for dx, dy, k in ((-15, -15, "p"), (15, -15, "p"), (-15, 15, "n"), (15, 15, "n")): page.nucleon(f, "fy14fr-kvm", 150 + dx, 120 + dy, 20, k)
     page.nucleon(f, "fy14fr-kvm", 270, 120, 20, "n")
-    _motion(f, 108, 54, 120); _motion(f, 298, 522, 120)          # 1 : 4
+    _motion(f, 108, 54, 120); _motion(f, 298, 514, 120)          # 1 : 4
     _tex(f, 80, 70, r"\overline{v}_\alpha", colour=COLD); _tex(f, 420, 70, r"\overline{v}_\text{n}", colour=COLD)
     _tex(f, 150, 200, r"{}^{4}_{2}\text{He}", 34); _tex(f, 270, 200, r"{}^{1}_{0}\text{n}", 34)
-    _tex(f, 150, 254, r"4.0015\,\text{u}"); _tex(f, 330, 254, r"1.0087\,\text{u}")
+    _tex(f, 130, 254, r"4.0015\,\text{u}"); _tex(f, 290, 254, r"1.0087\,\text{u}")
     return f.svg()
 
 
 def escape():
-    """Magnetic field lines: the charged alpha particle circles a line and stays, the neutron goes straight to the wall."""
-    f = Fig("fy14fr-kv-escape", 420, "Parallel magnetic field lines inside a reactor. The charged helium nucleus, the alpha particle, "
-            "circles around a field line and stays. The neutron, without charge, moves in a straight line across the field lines into the wall.", width=1200)
+    """Magnetic field lines along the wall: the charged alpha particle circles one and stays, the neutron crosses them."""
+    f = Fig("fy14fr-kv-escape", 450, "Parallel magnetic field lines that run alongside the wall of a reactor. The charged helium nucleus, "
+            "the alpha particle, circles around a field line and stays away from the wall. The neutron, without charge, moves in a "
+            "straight line across the field lines into the wall.", width=1200)
     page.nucleon_defs(f, "fy14fr-kve")
-    for y in (60, 150, 240, 330):
-        f.line(30, y, 1060, y, MUTED, 3)
-        for x in (200, 620): f.add(f'<path d="M{x + 14},{y} L{x - 6},{y - 9} L{x - 6},{y + 9} Z" fill="{MUTED}"/>')
-    f.rect(1070, 20, 60, 380, METAL_EDGE, INK, 3, 6)
-    # a helix about the line y = 240, seen from the side: it drifts along the line and never leaves it
-    d = "M140,240 " + " ".join(f"C{x + 10},150 {x + 110},150 {x + 90},240 C{x + 70},330 {x + 10},330 {x + 50},240" for x in range(140, 440, 50))
+    for y in (60, 140, 220, 300):
+        f.line(0, y, 1200, y, MUTED, 3)
+        for x in (90, 1060): f.add(f'<path d="M{x + 14},{y} L{x - 6},{y - 9} L{x - 6},{y + 9} Z" fill="{MUTED}"/>')
+    f.rect(0, 380, 1200, 60, METAL_EDGE, INK, 3, 6)
+    # a helix about the line y = 140, seen from the side: it drifts along the line and never leaves it
+    d = "M190,140 " + " ".join(f"C{x + 10},60 {x + 110},60 {x + 90},140 C{x + 70},220 {x + 10},220 {x + 50},140" for x in range(190, 440, 50))
     f.add(f'<path d="{d}" fill="none" stroke="{HOT}" stroke-width="4"/>')
-    for dx, dy, k in ((-13, -13, "p"), (13, -13, "p"), (-13, 13, "n"), (13, 13, "n")): page.nucleon(f, "fy14fr-kve", 440 + dx, 240 + dy, 17, k)
-    f.line(520, 320, 1045, 125, COLD, 5, "14 10")
-    f.add(f'<path d="M1068,117 L1041,111 L1052,139 Z" fill="{COLD}"/>')
-    page.nucleon(f, "fy14fr-kve", 520, 320, 20, "n")
-    _tex(f, 440, 130, r"{}^{4}_{2}\text{He}", 40); _tex(f, 520, 375, r"{}^{1}_{0}\text{n}", 40)
-    _tex(f, 140, 30, r"\overline{B}", 36)
+    for dx, dy, k in ((-13, -13, "p"), (13, -13, "p"), (-13, 13, "n"), (13, 13, "n")): page.nucleon(f, "fy14fr-kve", 490 + dx, 140 + dy, 17, k)
+    f.line(660, 185, 900, 356, COLD, 5, "14 10")
+    f.add(f'<path d="M924,374 L893,368 L910,344 Z" fill="{COLD}"/>')
+    page.nucleon(f, "fy14fr-kve", 660, 185, 20, "n")
+    _tex(f, 580, 100, r"{}^{4}_{2}\text{He}", 40, h=96); _tex(f, 720, 175, r"{}^{1}_{0}\text{n}", 40, h=96)
+    _tex(f, 40, 30, r"\overline{B}", 36)
     return f.svg()
 
 
