@@ -84,6 +84,47 @@ Lähde: tiedosto, jossa sana on (koneellinen haku, pieni kirjain ja suurkirjain 
 | fy4-2 | kertaus | left1 | air resistance | ilmanvastus | en/fy4-2/lesson.md | fi/fy4-2/lesson.md |
 | fy4-2 | kertaus | left1 | velocity | nopeus | en/fy4-2/lesson.md | fi/fy4-2/lesson.md |
 | fy4-2 | kertaus | left2 | average velocity | keskinopeus | en/fy4-2/lesson.md | fi/fy4-2/lesson.md |
+| fy4-3 | otsikko | alusta | interaction | vuorovaikutus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | otsikko | alusta | Newton's first law | Newtonin ensimmäinen laki | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | otsikko | alusta | Newton's third law | Newtonin kolmas laki | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | otsikko | alusta | action–reaction pair | voima ja vastavoima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ennuste-kivi | alusta | free-body diagram | voimakuvio | en/fy4-11/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ennuste-kivi | alusta | air resistance | ilmanvastus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ennuste-kivi | left3 | friction | kitka | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | laatikko | alusta | friction | kitka | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | laatikko | alusta | velocity | nopeus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | voima | alusta | interaction | vuorovaikutus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | voima | alusta | force | voima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | voima | left2 | magnitude | suuruus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | voima | left4 | contact force | kosketusvoima | en/fy4-3/lesson.md | fi/fy4-3/kalvot.json |
+| fy4-3 | curling | right2 | friction | kitka | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | laki1 | alusta | Newton's first law | Newtonin ensimmäinen laki | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | laki1 | alusta | constant velocity | vakionopeus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | laki1 | left4 | inertia | hitaus | en/fy4-3/lesson.md | fi/fy4-3/kalvot.json |
+| fy4-3 | laki1 | alusta | rolling resistance | vierimisvastus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | pyora | alusta | friction | kitka | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | pyora | alusta | air resistance | ilmanvastus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ennuste-karryt | alusta | force | voima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | laki3 | alusta | Newton's third law | Newtonin kolmas laki | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | laki3 | alusta | force | voima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | luistelijat | left2 | force | voima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | luistelijat | alusta | friction | kitka | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | systeemi | alusta | system | systeemi | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | systeemi | alusta | external force | ulkoinen voima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | systeemi | left2 | internal force | sisäinen voima | en/fy4-3/lesson.md | fi/fy4-13/lesson.md |
+| fy4-3 | systeemi | left3 | free-body diagram | voimakuvio | en/fy4-11/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ruukku | alusta | weight | paino | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ruukku | alusta | normal force | tukivoima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ruukku | alusta | action–reaction pair | voima ja vastavoima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | raketti | alusta | force | voima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | raketti | alusta | weight | paino | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | esim1 | alusta | constant velocity | vakionopeus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | esim1 | alusta | air resistance | ilmanvastus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ratk1 | left1 | Newton's third law | Newtonin kolmas laki | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ratk1 | left2 | Newton's first law | Newtonin ensimmäinen laki | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ratk1 | left5 | air resistance | ilmanvastus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | astronautti | left2 | force | voima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | astronautti | left3 | constant velocity | vakionopeus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-5 | otsikko | alusta | free-body diagram | voimakuvio | en/fy4-5/lesson.md | fi/fy4-5/lesson.md |
 | fy4-5 | otsikko | alusta | net force | kokonaisvoima | en/fy4-5/lesson.md | fi/fy4-5/lesson.md |
 | fy4-5 | otsikko | alusta | equation of motion | liikeyhtälö | en/fy4-5/lesson.md | fi/fy4-5/lesson.md |
