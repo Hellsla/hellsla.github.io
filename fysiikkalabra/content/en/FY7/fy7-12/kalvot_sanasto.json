@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["critical-angle"], ["total-reflection"], ["optical-fibre"]],
+    "laser": [["refractive-index"]],
+    "vedesta": [["angle-incidence"], ["normal-line", "left3"]],
+    "rajakulma": [["critical-angle"], ["total-reflection"]],
+    "kaava": [["critical-angle"], ["refractive-index", "left4"]],
+    "ilmasta": [["critical-angle"], ["angle-incidence"]],
+    "esim1": [["optical-fibre"], ["fibre-core"], ["cladding"], ["critical-angle"]],
+    "ratk1": [["refractive-index", "left1"], ["total-reflection", "left6"]],
+    "valokuitu": [["fibre-core"], ["cladding"], ["total-reflection", "left3"]],
+    "ennuste": [["fibre-core"], ["cladding"]],
+    "aine": [["fibre-core"]],
+    "kulkuaika": [["pulse"]],
+    "esim2": [["optical-fibre"], ["pulse"], ["fibre-core"]],
+    "ratk2": [],
+    "timantti": [["critical-angle", "left2"]],
+    "kuori": [["cladding"], ["fibre-core"], ["boundary", "left2"]]
+  }
+}
