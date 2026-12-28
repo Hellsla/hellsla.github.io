@@ -1,0 +1,21 @@
+{
+  "slides": {
+    "otsikko": [["work"], ["area"], ["power"]],
+    "ennuste": [["force"], ["work"], ["displacement-work", "left3"]],
+    "reppu": [["perpendicular", "right1"], ["displacement-work", "right1"], ["work", "right2"]],
+    "tyo": [["work"], ["displacement-work"], ["component"], ["perpendicular", "left2"]],
+    "kaava": [],
+    "matka": [["work", "right3"], ["directly-proportional", "right3"]],
+    "joule": [["work", "g1"], ["internal-energy", "g1"], ["heat", "g2"]],
+    "nosto": [["work"]],
+    "aika": [["work"], ["power"]],
+    "teho": [],
+    "simulaatio": [],
+    "portaat": [["work", "right1"], ["power", "right2"], ["internal-energy", "right3"]],
+    "esim": [["spring"], ["work"], ["power"]],
+    "ratk": [["area", "left2"], ["power", "left5"]],
+    "voimat": [["weight", "right2"], ["normal-force", "right2"], ["perpendicular", "right3"]],
+    "yhteenveto": []
+  },
+  "choices": {"ennuste": [["A", "kirja paikallaan"], ["B", "reppu käytävällä"], ["C", "laatikko ylös"], ["D", "seinä ei liiku"]]}
+}

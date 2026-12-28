@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["generator"], ["alternating-voltage"], ["rms-value"]],
+    "ennuste": [["coil"]],
+    "pyorita": [["coil"], ["magnetic-field"]],
+    "generaattori": [["generator"], ["magnetic-flux", "left2"], ["slip-ring", "left3"], ["carbon-brush", "left3"]],
+    "vuo": [["magnetic-flux"], ["perpendicular", "left3"]],
+    "sini": [["magnetic-flux"], ["alternating-voltage", "left5"]],
+    "huippu": [["rotation-frequency-pyorimistaajuus", "left7"], ["flux-density", "left7"]],
+    "dynamo": [["alternating-voltage", "right2"]],
+    "tehollinen": [["rms-value"], ["alternating-voltage", "left2"]],
+    "esim1": [["peak-value"], ["rms-value"]],
+    "ratk1": [["peak-value", "left2"], ["rms-value", "left6"]],
+    "esim2": [["generator"], ["peak-value"], ["rms-value"]],
+    "ratk2": [["rms-value", "left2"]],
+    "taajuus": [["frequency"]],
+    "voimalaitos": [["rotor", "right2"], ["stator", "right2"]],
+    "miksi": [["alternating-voltage", "left2"], ["frequency-converter", "left3"]]
+  }
+}

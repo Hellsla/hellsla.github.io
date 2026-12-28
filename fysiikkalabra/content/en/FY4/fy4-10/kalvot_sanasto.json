@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["system"], ["total-momentum"], ["collision"], ["explosion"]],
+    "vaunut": [["momentum"], ["collision"]],
+    "ennuste-tarra": [["velocity"], ["friction"], ["momentum", "left3"]],
+    "ennuste-jousi": [["elastic-collision"], ["friction"]],
+    "testaa": [["momentum"], ["collision"]],
+    "miksi": [["total-momentum"], ["newton-third"], ["momentum", "left3"]],
+    "sailyminen": [["system"], ["internal-force", "left3"], ["external-force", "left3"], ["total-momentum", "left4"]],
+    "suunnat": [["velocity"], ["perfectly-inelastic", "left3"]],
+    "autot": [["momentum"], ["collision"], ["friction"], ["impulse", "right3"]],
+    "lajit": [["elastic-collision"], ["inelastic-collision", "left2"], ["perfectly-inelastic", "left3"], ["explosion", "left4"]],
+    "luistelijat": [["friction"], ["total-momentum", "left3"]],
+    "esim1": [["momentum"], ["velocity"]],
+    "ratk1": [["internal-force", "a"], ["impulse", "a"], ["perfectly-inelastic", "left3"]],
+    "virhe": [["velocity", "right3"], ["friction"]],
+    "biljardi": [["elastic-collision"], ["conservation-of-momentum", "right3"], ["kinetic-energy", "right4"]]
+  }
+}

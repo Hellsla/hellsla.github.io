@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["emission-spectrum"], ["absorption-spectrum"], ["energy-state"]],
+    "aurinko": [["spectral-line"]],
+    "ennuste1": [["energy-state"], ["wavelength"]],
+    "simu": [],
+    "spektrit": [["continuous-spectrum", "left1"], ["emission-spectrum", "left2"], ["absorption-spectrum", "left3"]],
+    "kaava": [["energy-state"], ["ground-state"], ["excited-state"], ["photon", "left2"]],
+    "kylma": [["ultraviolet"], ["photon"]],
+    "tasmalleen": [["energy-state"], ["photon"]],
+    "absorptio": [["absorption"], ["photon"], ["ionisation", "left2"]],
+    "tunnista": [["hydrogen", "t"]],
+    "esim": [["energy-level"], ["photon"], ["wavelength"]],
+    "ratk": [["photon", "left1"], ["infrared", "ir"]],
+    "fluoresenssi": [["fluorescence"], ["internal-energy", "left2"], ["wavelength", "left3"]],
+    "kasvihuone": [["greenhouse-gas"], ["infrared", "left3"], ["atmosphere", "left2"]],
+    "lopuksi": [["absorption"], ["spectral-line"], ["atmosphere", "left2"]]
+  }
+}

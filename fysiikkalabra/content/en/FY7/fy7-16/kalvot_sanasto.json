@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["em-induction"], ["eddy-current"], ["total-reflection"]],
+    "ennuste": [["transmitter-coil"], ["electric-current-sahkovirta"]],
+    "lataus-sim": [["field-line"]],
+    "ilmiot": [["em-induction"], ["eddy-current", "left3"], ["total-reflection", "left4"], ["wireless-charger", "left2"]],
+    "muuntaja": [["transmitter-coil"], ["receiver-coil"], ["alternating-current", "left2"]],
+    "jannite": [["law-of-induction"], ["peak-value", "left3"]],
+    "esim1": [["receiver-coil"], ["peak-value"]],
+    "ratk1": [["peak-value", "left2"]],
+    "liesi": [["eddy-current", "right1"], ["internal-energy", "right2"], ["conductor"]],
+    "alumiini": [["ferromagnetic", "left2"]],
+    "hukka": [["receiver-coil"], ["transmitter-coil"]],
+    "kuitu": [["pulse"], ["fibre-core"], ["cladding", "left2"]],
+    "vaimennus": [["attenuation-vaimennus", "left2"], ["attenuation-coefficient", "left3"]],
+    "esim2": [["attenuation-vaimennus"], ["attenuation-coefficient"]],
+    "ratk2": [["attenuation-vaimennus"]]
+  },
+  "choices": {"ennuste": [["A", "lähes kaikki"], ["B", "noin puolet"], ["C", "noin viidesosa"], ["D", "ei mitään"]]}
+}

@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["line-of-action"], ["lever-arm"], ["moment"]],
+    "juuttunut": [],
+    "mutteri": [],
+    "ennuste": [["turning-effect"], ["perpendicular", "left2"]],
+    "vaanto": [["axis-of-rotation", "left2"], ["turning-effect", "left3"], ["moment", "left3"]],
+    "varsi": [["line-of-action"], ["lever-arm"], ["perpendicular", "left2"], ["axis-of-rotation", "left2"]],
+    "momentti": [["moment"], ["lever-arm"]],
+    "ovi-varret": [["lever-arm", "right1"], ["moment", "right1"], ["line-of-action", "right3"]],
+    "vino": [["lever-arm"], ["moment", "left4"]],
+    "esim1": [["moment"]],
+    "ratk1": [["lever-arm", "left2"]],
+    "etumerkki": [["anticlockwise"], ["clockwise"], ["axis-of-rotation", "left3"], ["net-moment"]],
+    "esim2": [["axis-of-rotation"], ["net-moment"]],
+    "ratk2": [["lever-arm"], ["clockwise", "left5"]],
+    "yhteenveto": [["lever-arm", "left1"], ["moment", "left1"], ["line-of-action", "left3"]]
+  }
+}

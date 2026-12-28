@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["power-station"], ["rated-power"], ["average-power"]],
+    "miksi": [["power-station"]],
+    "ydin": [["power-station"], ["turbine", "left2"], ["generator", "left2"]],
+    "uusiutuva": [["renewable"], ["non-renewable"]],
+    "ominaisuudet": [["weather-dependent", "left2"], ["controllable", "left3"], ["base-load", "left4"]],
+    "ennuste": [],
+    "suomi": [["fossil-fuel", "right3"]],
+    "energia": [["power"]],
+    "keskiteho": [["rated-power"], ["average-power"]],
+    "suuruus": [["rated-power"]],
+    "viikko": [["average-power", "right2"]],
+    "esim1": [["rated-power"], ["average-power"]],
+    "ratk1": [["average-power"]],
+    "esim2": [["rated-power"], ["average-power", "left2"]],
+    "ratk2": [["average-power", "left2"]],
+    "lopuksi": [["rated-power"], ["average-power", "left2"]]
+  }
+}

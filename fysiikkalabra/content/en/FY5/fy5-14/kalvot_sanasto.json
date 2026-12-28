@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["pitch"], ["timbre"], ["beats"], ["doppler-effect"]],
+    "aalto": [["longitudinal"], ["wave-compression", "left2"], ["rarefaction", "left2"], ["vacuum", "left4"]],
+    "nopeus": [["echo", "left2"]],
+    "esim1": [["echo-sounder"], ["ultrasound"], ["frequency"]],
+    "ratk1": [["wave-equation", "left4"]],
+    "korkeus": [["pitch"], ["octave"], ["infrasound", "left3"], ["ultrasound", "left3"]],
+    "sointi": [["timbre"], ["fundamental-frequency", "left1"], ["overtone", "left1"]],
+    "spektri": [["spectrum"], ["fundamental-frequency"], ["pitch"]],
+    "huojunta": [["beats"]],
+    "ennuste": [["wavefront"], ["wave-compression"]],
+    "simu": [],
+    "doppler": [["doppler-effect"], ["wavelength", "left2"], ["wave-source", "left2"], ["wavefront", "left3"]],
+    "esim2": [["frequency"]],
+    "ratk2": [["wave-source", "left2"]],
+    "yhteenveto": [["wavelength", "left1"], ["frequency", "left1"]]
+  }
+}

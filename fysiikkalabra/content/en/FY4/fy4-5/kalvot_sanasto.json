@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["free-body"], ["net-force"], ["equation-of-motion"], ["component"]],
+    "ennuste": [["normal-force"], ["component", "left3"]],
+    "sim": [["normal-force"], ["tension"]],
+    "voimakuvio": [["free-body"], ["velocity", "left3"], ["net-force", "left4"], ["vector-sum", "left4"]],
+    "vuorovaikutukset": [["interaction"], ["normal-force", "left3"], ["friction", "left3"], ["tension", "left4"]],
+    "kiekko": [["friction"], ["velocity", "left4"], ["net-force", "left4"]],
+    "suunnat": [["weight", "left1"], ["normal-force", "left2"], ["friction", "left3"], ["tension", "left4"]],
+    "tyonto": [["normal-force", "left3"], ["weight", "left3"], ["friction", "left3"]],
+    "hissi": [["free-body"], ["net-force", "left3"]],
+    "liikeyhtalo": [["equation-of-motion"], ["component"]],
+    "komponentit": [["free-body"], ["component", "v"], ["tension", "v"]],
+    "esim1": [["tension"], ["friction"], ["acceleration"], ["normal-force"]],
+    "ratk1": [["equation-of-motion"], ["friction"], ["normal-force", "left6"], ["acceleration"]],
+    "kertaus": [["normal-force", "left2"], ["equation-of-motion", "s"]]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "slides": {
+    "otsikko": [["work"], ["heat-engine"], ["efficiency"]],
+    "voimala": [["energy-conservation", "left3"], ["heat", "left3"]],
+    "ennuste": [["volume", "left2"]],
+    "tyo": [["gas-work"], ["compression-work", "left2"], ["volume", "left3"]],
+    "kaava": [],
+    "kumpi": [["pressure"], ["volume"], ["area", "left4"]],
+    "paasaanto": [["first-law-thermo"], ["internal-energy", "g2"], ["work"]],
+    "paluu": [["net-work", "b"], ["heat", "b"]],
+    "simulaatio": [],
+    "kone": [["second-law-thermo"], ["heat-engine"], ["efficiency", "left4"]],
+    "lauhdutin": [["condenser"], ["heat", "left3"], ["district-heating", "left4"]],
+    "esim1": [["district-heating"], ["efficiency"]],
+    "ratk1": [["efficiency"]],
+    "yhteistuotanto": [["efficiency"], ["overall-efficiency"], ["district-heating", "left3"]],
+    "pumppu": [["heat-pump"], ["cop", "left3"], ["efficiency", "left5"]],
+    "kooste": []
+  },
+  "choices": {"ennuste": [["A", "kaasupullo", "hyllyllä"], ["B", "mäntä lukittu,", "lämmitys"], ["C", "mäntä nousee,", "lämmitys"], ["D", "raskas paino,", "mäntä paikallaan"]]}
+}

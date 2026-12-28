@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["harmonic-force"], ["spring-constant"], ["elastic-potential-energy"]],
+    "ennuste": [["spring-force-jousen-voima"], ["equilibrium-position"], ["displacement", "left3"]],
+    "lukemat": [["spring-force-jousen-voima"]],
+    "harmoninen": [],
+    "etumerkki": [["spring-force-jousen-voima"], ["rest-length", "left2"]],
+    "kasi": [["spring-force-jousen-voima", "right2"]],
+    "pari": [["spring-force-jousen-voima"], ["stretching-force"], ["force-pair", "right4"], ["free-body", "right5"]],
+    "jousivakio": [["stretching-force"], ["spring-constant"], ["gradient", "left3"]],
+    "energia": [["elastic-potential-energy"], ["stretching-force"], ["work"], ["rest-length", "left4"]],
+    "esim1": [["spring-balance"], ["spring-constant"], ["elastic-potential-energy"]],
+    "ratk1": [["extension", "left5"]],
+    "keinu": [["spring-force-jousen-voima"], ["equilibrium-position", "left2"], ["displacement", "left2"]],
+    "esim2": [["spring-constant"], ["rest-length"], ["spring-force-jousen-voima"]],
+    "ratk2": [["elastic-potential-energy", "left4"]],
+    "yhteenveto": []
+  }
+}

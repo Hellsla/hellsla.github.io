@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["momentum"], ["impulse"], ["impulse-momentum-principle"]],
+    "karry": [["momentum"], ["force"]],
+    "ennuste": [["impulse"], ["momentum", "left5"], ["friction"], ["air-resistance"]],
+    "puskurit": [["friction"], ["impulse"]],
+    "liikemaara": [["momentum"], ["mass"], ["velocity"]],
+    "pallot": [["momentum"], ["mass", "left3"], ["speed-magnitude", "left3"]],
+    "impulssi": [["impulse"], ["second-law", "left2"], ["net-force", "left5"], ["momentum", "left5"]],
+    "tyonto": [["friction"], ["air-resistance"], ["velocity", "left4"]],
+    "muuttuva": [["impulse"], ["force"], ["average-net-force", "left2"]],
+    "pehmea": [["velocity"], ["force", "left2"], ["impulse", "left4"]],
+    "kimpoaminen": [["speed-magnitude"], ["momentum", "left3"], ["impulse", "left4"]],
+    "patja": [["velocity"], ["impulse", "left3"], ["average-net-force", "left4"]],
+    "esim": [["average-force"], ["weight"]],
+    "ratk": [["average-force"], ["weight"], ["momentum"]],
+    "virhe": [["momentum"], ["speed-magnitude"], ["velocity"]],
+    "kertaus": [["weight"], ["speed-magnitude"], ["impulse", "left3"]]
+  }
+}
