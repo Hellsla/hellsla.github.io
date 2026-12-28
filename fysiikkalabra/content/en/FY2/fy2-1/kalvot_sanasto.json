@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["form-of-energy"], ["isolated-system"], ["friction"]],
+    "pallo": [],
+    "energia": [["energy"], ["form-of-energy", "left4"]],
+    "lajit": [["potential-energy", "p"], ["kinetic-energy", "k"], ["thermal-energy", "l"], ["chemical-energy", "c"]],
+    "lamppu": [["electrical-energy", "right1"], ["thermal-energy", "right1"]],
+    "kahvi": [["heat"], ["thermal-energy"], ["temperature"]],
+    "ennuste": [["potential-energy"], ["kinetic-energy", "left3"]],
+    "halfpipe": [["friction"], ["mechanical-energy"], ["thermal-energy"]],
+    "sailymislaki": [["conservation-of-energy"], ["isolated-system", "left2"]],
+    "kitka": [["friction"], ["mechanical-energy"], ["thermal-energy", "left2"], ["isolated-system", "left2"]],
+    "esim1": [["isolated-system"], ["friction"], ["thermal-energy"]],
+    "ratk1": [["isolated-system", "left2"], ["thermal-energy"]],
+    "esim2": [["kinetic-energy"], ["potential-energy"], ["isolated-system"], ["thermal-energy"]],
+    "ratk2": [["kinetic-energy"], ["thermal-energy"]],
+    "kuluminen": [["mechanical-energy", "left2"], ["thermal-energy", "left2"]]
+  }
+}
