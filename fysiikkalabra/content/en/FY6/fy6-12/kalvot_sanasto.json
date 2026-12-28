@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["potential"], ["potential-difference"], ["work"], ["electronvolt"]],
+    "revontulet": [["electron"], ["potential-difference", "left2"]],
+    "painovoima": [["gravity-force"], ["uniform-field", "left2"], ["work", "left2"]],
+    "potentiaali": [["potential-energy"], ["potential", "left2"], ["potential-difference", "left4"]],
+    "sama-kohta": [["proton"], ["electron"], ["potential"], ["potential-energy"]],
+    "tasaisesti": [["potential"], ["field-strength", "right2"]],
+    "viivaa-pitkin": [["equipotential"], ["electric-force"]],
+    "elektroni": [["electron"], ["potential", "left3"]],
+    "saanto": [["potential"], ["potential-energy", "left3"]],
+    "tyo": [["work"], ["kinetic-energy"], ["electronvolt", "left4"], ["potential-difference", "left2"]],
+    "vali": [["proton"], ["field-strength", "right3"], ["work", "right3"]],
+    "sim": [["kinetic-energy"]],
+    "esim": [["potential-difference"], ["electronvolt"], ["kinetic-energy"]],
+    "ratk": [["electronvolt", "left1"], ["kinetic-energy", "left4"]],
+    "salama": [["potential"], ["potential-energy", "right3"]]
+  }
+}
