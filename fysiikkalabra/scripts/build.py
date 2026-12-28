@@ -1001,7 +1001,7 @@ def exercise_choice(e):
 
 def chapter_no(course, lid):
     """The chapter's number in its module: its place in curriculum.json's slots, the "Luku N" of the module page."""
-    ids = [l["id"] for l in curriculum.get(course, {}).get("lessons", [])]
+    ids = [l["id"] for l in (courses.entry(course) or {}).get("lessons", [])]
     return ids.index(lid) + 1 if lid in ids else None
 
 
@@ -1199,7 +1199,7 @@ def chapter_cards(code, mod, slots, built_ids, legacy_ids, cards):
 
 def chapter_titles(code, built=None):
     """{chapter id: title in the page's language} of a module (the card components name chapters by title, never by id)."""
-    return {l["id"]: l["title"] for l in course_text(code, curriculum[code]).get("lessons", []) if built is None or l["id"] in built}
+    return {l["id"]: l["title"] for l in course_text(code, courses.entry(code)).get("lessons", []) if built is None or l["id"] in built}
 
 
 def course_text(code, mod):
@@ -1487,10 +1487,13 @@ def build_language(lang):
     built = {}   # course -> [meta, ...]
     cards = {}   # lesson id -> (opening illustration, Miksi question): the module page's chapter cards
     states = {}  # lesson id -> review state of every lesson seen, also the ones left out
+    ke_built = {}   # KE module -> [meta, ...]: the chemistry chapters, apart from `built` so no physics list or index sees them
     path_pages = {}   # lesson id -> the chapter page before rebase(): the theme paths cut their cards out of it (scripts/polku.py)
     for folder in courses.lessons(lang=lang):
         meta = json.loads((folder / "meta.json").read_text())
         if only and meta["id"] != only: continue
+        ke = courses.is_chemistry(meta["id"])            # a chemistry chapter: Finnish only, its page in site/ke/ (scripts/kemia.py)
+        if ke and lang != i18n.SOURCE: continue
         try: rs = review_status(folder)
         except ValueError as e: sys.exit(str(e))
         meta["state"] = rs["state"]; states[meta["id"]] = rs
@@ -1604,12 +1607,14 @@ def build_language(lang):
                 .replace("{{scripts}}", ('<script src="inquiry.js"></script>' if inq else "") + (course_block(meta["course"], lang) if submits(lang, meta["id"]) else "") + submission_script(lang, meta["id"]))
                 .replace("{{description}}", esc(description_of(meta, lesson_md))).replace("{{url}}", URL + name)
                 .replace("{{languages}}", languages_nav(name)))
-        (out / name).write_text(rebase(html))
+        if ke: kemia.write_lesson(sys.modules[__name__], SITE, name, html)
+        else: (out / name).write_text(rebase(html))
         if meta["id"] in polku.lesson_ids(): path_pages[meta["id"]] = html
-        built.setdefault(meta["course"], []).append(meta)
+        (ke_built if ke else built).setdefault(meta["course"], []).append(meta)
         cards[meta["id"]] = chapter_card(html)
         print("built", meta["id"], f"({meta['state']})")
 
+    if lang == i18n.SOURCE: KE_BUILT.update(ke_built); KE_CARDS.update(cards)
     fbdspec.SYMBOLS = {}                                                           # the pages after the lessons: specs as written
     # Theme paths (scripts/polku.py, work queue 88.6): cards of the chapter pages above and a transfer question; published when
     # the path's own three reviews pass, linked from its course's page. A one-lesson preview builds none (its chapters are not built).
@@ -2128,6 +2133,7 @@ def build_language(lang):
 if concept_cards.errors(): sys.exit("\n".join(["ERROR: concept cards (scripts/concept_cards.py):"] + concept_cards.errors()))
 LANGS = i18n.languages()                          # fi at site/, every other language at site/<lang>/
 OUTS = {lang: SITE if lang == i18n.SOURCE else SITE / lang for lang in LANGS}
+KE_BUILT, KE_CARDS = {}, {}   # the built chemistry chapters and their cards, for the pages of site/ke/ below
 for lang in LANGS: build_language(lang)
 # Installable site (work queue 17a PR 2): one manifest per language, in that language's folder, so start_url is its front page and
 # the scope its folder. Names are the interface strings the pages already show; the icons are made from the symbol (scripts/brand_icons.py).
@@ -2143,8 +2149,9 @@ for lang in LANGS:
 link_languages()
 i18n.set_lang(i18n.SOURCE)
 # Kemia (teacher 2026-12-28, scripts/kemia.py, docs/KEMIA_PLAN.md): ruukkilab.fi/ke, the chemistry front page and the module pages KE1-KE7 from
-# kemia/curriculum.json with the physics pages' template and parts; Finnish only, every chapter still "tulossa"; a preview has the pages too.
-expected += kemia.build(sys.modules[__name__], SITE)
+# kemia/curriculum.json with the physics pages' template and parts; Finnish only, a chapter is linked once it is published and "tulossa"
+# until then; a preview has the pages too.
+expected += kemia.build(sys.modules[__name__], SITE, KE_BUILT, KE_CARDS)
 # Cache busting (teacher 2026-11-03: a page fetched just after a deploy showed new HTML with yesterday's cached site.css):
 # every link to a shared stylesheet or script carries ?v=<first 8 hex of its SHA-256>, so a changed file is a new URL.
 SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js")

@@ -7,11 +7,15 @@ tehtäviä tai vastauksia ei kopioida (`CLAUDE.md` "Never": ylioppilaskokeen teh
 
 Kaikissa kymmenessä kokeessa rakenne on sama:
 
-| Osa | Tehtävät | Pisteet |
-|---|---|---|
-| 1 | tehtävä 1: monivalintatehtäviä kemian eri osa-alueilta | 20 p. |
-| 2 | tehtävät 2–8 | 15 p. kukin |
-| 3 | tehtävät 9–11 | 20 p. kukin |
+| Osa | Tehtävät | Vastataan | Pisteet |
+|---|---|---|---|
+| 1 | tehtävä 1: monivalintatehtäviä kemian eri osa-alueilta | 1 (pakollinen) | 20 p. |
+| 2 | tehtävät 2–8 | 4 seitsemästä | 15 p. kukin |
+| 3 | tehtävät 9–11 | 2 kolmesta | 20 p. kukin |
+
+Koe yhteensä 120 p. (20 + 4 · 15 + 2 · 20). Kaikkien kymmenen kokeen sivu ilmoittaa 120 pistettä. Vastausrajat ”Vastaa neljään tehtävään” ja
+”Vastaa kahteen tehtävään” näkyvät sivuilla keväältä 2024, keväältä 2025, syksyltä 2025, keväältä 2026 ja syksyltä 2026; muiden viiden kokeen
+sivulla niitä ei löytynyt (tarkistettu 2026-12-28).
 
 KE7:n luvut 1, 9 ja 10 (`kemia/curriculum.json`) harjoittelevat tätä rakennetta. Tehtävien liittäminen moduuleihin ja lukuihin (kemian YO-hakemisto,
 vrt. fysiikan `yo/tehtavat.json`, työjono 47) on oma myöhempi vaiheensa kahdella lukijalla (`docs/KEMIA_PLAN.md`, vaihe 5).

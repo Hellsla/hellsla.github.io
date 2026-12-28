@@ -419,7 +419,7 @@ def shuffle_salt(lid):
     """The course's "shuffle_salt" in curriculum.json (0 when absent or when lid names no course, as in tests)."""
     try:
         import courses
-        return courses.curriculum().get(courses.course_of(lid), {}).get("shuffle_salt", 0)
+        return (courses.entry(courses.course_of(lid)) or {}).get("shuffle_salt", 0)
     except SystemExit: return 0
 
 
@@ -672,7 +672,7 @@ def chapter_href(title):
     """The page of the lesson with this title (curriculum.json), or None."""
     try:
         import courses
-        for code, mod in courses.curriculum().items():
+        for code, mod in [*courses.curriculum().items(), *courses.chemistry().items()]:
             if code.startswith("_"): continue
             for l in mod.get("lessons", []):
                 if same_title(title, l.get("title", "")):

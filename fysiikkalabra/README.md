@@ -48,6 +48,21 @@ folders. Lesson texts go to `content/fi/FY4/<id>/` (the exercises to its `exerci
 simulations to `assets/sims/fy4/<name>/` (published at `sims/fy4/<name>/`), shared assets to `assets/shared/`
 (`assets/README.md`). The course page `site/FY4.html` lists the slots and links each lesson once it is reviewed.
 
+## Chemistry chapters (KEMIA_PLAN step 3)
+A chemistry chapter goes through the same pipeline as a physics one (`/lesson ke1-7`). `kemia/curriculum.json` holds its slot
+(`courses.entry`, `courses.is_chemistry`; `courses.codes()` stays physics only), the folders are `content/fi/KE1/ke1-7/`,
+`lessons/KE1/ke1-7/`, `assets/pics/ke1/` and `assets/sims/ke1/ke1-7/`, and `build.py` writes the page to `site/ke/ke1-7.html`
+(Finnish only). Its module page links it once its reviews pass; until then the card says "tulossa". The science review is
+`chemistry-reviewer`'s, against `docs/chemistry-guardrails.md`. Formulas are mhchem (`$\ce{2H2 + O2 -> 2H2O}$`); only chemistry
+pages load `vendor/katex/contrib/mhchem.min.js`.
+
+**Still physics only** (not on ke1-7's way; do when needed): `new_course.py`; Sovella itsenäisesti and Esimerkkikoe
+(`practice.py`); routine tasks; theme paths; concept cards and Käsitetakomo; search, the formula index, the simulation gallery,
+the figure catalogue (`figcat.py find`), Luvut and the booklets; the work file, Palautukset and the self-assessment map
+(`SUBMISSION_CHAPTER`, `SELF_ASSESS_COURSES`); translations (`check_i18n.py`, `courses.json`); a chemistry reading of
+formulas in read-aloud; line breaks at a reaction arrow (`mathlayout.py` breaks at relations only); the link from the physics
+front page to `ke/`.
+
 ## The publishing rule
 `scripts/reviews.py` decides what is on the site: a lesson is **reviewed** when `review/science.md`,
 `review/pedagogy.md` and `review/visual.md` all say `VERDICT: PASS` with the lesson's current `CONTENT-HASH`. The hash covers the lesson

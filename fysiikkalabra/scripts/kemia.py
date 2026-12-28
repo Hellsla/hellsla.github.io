@@ -82,8 +82,36 @@ def _local(html, own, subtitle_from, subtitle_to):
     return re.sub(r'\b(href)="([^"]*)"', fix, html)
 
 
-def build(b, site):
-    """Write site/ke/ with the build module `b` (its page(), home_tile() and chapter_cards(), in the source language).
+MHCHEM = "vendor/katex/contrib/mhchem.min.js"   # \ce{…} and \pu{…}: chemistry pages only; the same KaTeX version as katex.min.js
+
+
+def _with_mhchem(html):
+    """mhchem right after KaTeX on a page that loads it, before auto-render typesets the page."""
+    return re.sub(r'<script src="((?:\.\./)*)vendor/katex/katex\.min\.js"></script>',
+                  lambda m: f'{m.group(0)}<script src="{m.group(1)}{MHCHEM}"></script>', html, count=1)
+
+
+def _own(d):
+    """The pages of site/ke/: the front page, the module pages and every planned chapter's page name (a link to a chapter is
+    made only when its page is built)."""
+    mods = modules(d)
+    return {"index.html"} | {f"{code}.html" for code, _ in mods} | {f'{l["id"]}.html' for _, m in mods for l in m.get("lessons", [])}
+
+
+def write_lesson(b, site, name, html):
+    """A chemistry chapter page, rendered by build.py like a physics one, into site/ke/ (`html` before rebase())."""
+    d = load(); s = d["_site"]
+    out = site / FOLDER; out.mkdir(exist_ok=True)
+    up, url = b.UP, b.URL
+    b.UP, b.URL = "../", b.BASE_URL + FOLDER + "/"
+    try: html = b.rebase(html.replace(f'"{b.BASE_URL}{name}"', f'"{b.URL}{name}"'))   # canonical and og:url
+    finally: b.UP, b.URL = up, url
+    (out / name).write_text(_with_mhchem(_local(html, _own(d), b.esc(b.T("site.subtitle")), b.esc(s["subtitle"]))), encoding="utf-8")
+
+
+def build(b, site, built=None, cards=None):
+    """Write site/ke/ with the build module `b` (its page(), home_tile(), chapter_cards() and chapter_nav(), in the source
+    language); `built` = {KE module: [meta]} of the chapter pages already written there, `cards` their module-page cards.
     Returns the files written, relative to `site`."""
     if not FILE.is_file():   # a test's small copy of the project; scripts/test_kemia.py requires the pages in the real one
         print(f"WARNING no chemistry pages: {FILE} is missing", file=sys.stderr); return []
@@ -93,13 +121,15 @@ def build(b, site):
     T, esc, s = b.T, b.esc, d["_site"]
     out = site / FOLDER; out.mkdir(exist_ok=True)
     mods = modules(d)
-    own = {"index.html"} | {f"{code}.html" for code, _ in mods}
+    own = _own(d)
+    built_ids = {m["id"] for ms in (built or {}).values() for m in ms}
+    legacy_ids = {m["id"] for ms in (built or {}).values() for m in ms if m["state"] == "legacy"}
     up, url = b.UP, b.URL
     b.UP, b.URL = "../", b.BASE_URL + FOLDER + "/"
     try:
         home_crumb = f'<a href="../index.html">{T("site.name")}</a> › '
         def write(name, html):
-            (out / name).write_text(_local(html, own, esc(T("site.subtitle")), esc(s["subtitle"])), encoding="utf-8")
+            (out / name).write_text(_with_mhchem(_local(html, own, esc(T("site.subtitle")), esc(s["subtitle"]))), encoding="utf-8")
         tiles = ""
         for code, m in mods:
             slots = m["lessons"]
@@ -112,7 +142,7 @@ def build(b, site):
             body = (f'<div class="mod-head">{module_icons.img(code, 56, "mod-head-icon")}<div><span class="eyebrow">{eyebrow}</span><h1>{esc(m["title"])}</h1></div></div>'
                     f'<p class="lead">{esc(m["question"])}</p>'
                     f'<p class="mod-status">{T.count("site.lessons_planned", len(slots))}</p>'
-                    f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, set(), set(), {})}'
+                    f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, built_ids, legacy_ids, cards or {})}'
                     + (f'<h2 id="tavoitteet">{T("site.course_goals")}</h2><p>{T("site.course_goals_lead")}</p><ul>{goals}</ul>' if goals else "")
                     + (f'<h2 id="sisallot">{esc(s["contents"])}</h2><ul>{contents}</ul>' if contents else ""))
             desc = s["course_description"].replace("{{code}}", code).replace("{{title}}", m["title"]).replace("{{n}}", str(len(slots)))
@@ -124,9 +154,10 @@ def build(b, site):
                 f'<ul class="tiles">{tiles}</ul></section>')
         write("index.html", b.front_chrome(b.page(s["home_title"], home, home_crumb + esc(s["label"]), "index.html", s["home_description"], main_class="home",
                                                   full_title=f'{T("site.name")} — {s["subtitle"]}')))
+        b.chapter_nav(out, mods, built_ids, set())
     finally:
         b.UP, b.URL = up, url
-    return sorted(f"{FOLDER}/{n}" for n in own)
+    return sorted(f"{FOLDER}/{n}" for n in ["index.html"] + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids])
 
 
 if __name__ == "__main__":

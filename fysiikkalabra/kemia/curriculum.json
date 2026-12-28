@@ -16,6 +16,8 @@
   },
   "KE1": {
     "title": "Kemia ja minä",
+    "initialized": "2026-12-28",
+    "exercise_total": 20,
     "op": 1,
     "planned_lessons": 8,
     "type": "pakollinen",

@@ -120,7 +120,7 @@ def sim_code(folder, meta):
 def header(folder, role, mode, part="lesson"):
     meta = json.loads((folder / "meta.json").read_text())
     lid = folder.name; c = courses.course(courses.course_of(lid)); s = courses.slot(lid)
-    titles = {l["id"]: l["title"] for k in courses.codes() for l in courses.curriculum()[k].get("lessons", [])}
+    titles = {l["id"]: l["title"] for k in [*courses.codes(), *courses.chemistry()] if not k.startswith("_") for l in courses.entry(k).get("lessons", [])}
     gl = {e["term"]: e for e in json.loads((ROOT / "glossary.json").read_text())}
     terms = [gl[t] for t in meta.get("glossary", []) if t in gl]
     checks = (folder / "review/checks.txt").read_text().strip() if (folder / "review/checks.txt").exists() else "(check_lesson.py has not been run)"
@@ -130,7 +130,7 @@ def header(folder, role, mode, part="lesson"):
            + f"Role: **{role}**. Mode: **{mode}**. Content hash now: `{content_hash(folder, part)}`.\n"
            f"House rules: `CLAUDE.md` (in your context; if it is not, read `{(ROOT / 'CLAUDE.md').relative_to(ROOT)}` first). This packet adds what CLAUDE.md does not hold.\n\n"
            f"## Course {c['code']}: {c['title']} (LOPS 2019, {c.get('op', '?')} op, {c.get('type', '')})\n"
-           f"Source: {courses.curriculum().get('_source', {}).get('modules', 'docs/lops2019/')}.\n\n**Tavoitteet**\n{bullets(c.get('tavoitteet', []))}\n\n"
+           f"Source: {(courses.chemistry() if courses.is_chemistry(lid) else courses.curriculum()).get('_source', {}).get('modules', 'docs/lops2019/')}.\n\n**Tavoitteet**\n{bullets(c.get('tavoitteet', []))}\n\n"
            f"**Keskeiset sisällöt**\n{bullets(c.get('keskeiset_sisallot', []))}\n")
     if c.get("kokeet"): out += f"\n**Kokeellisuus**\n{bullets(c['kokeet'])}\n"
     if c.get("scope_notes"): out += f"\n**Scope of {c['code']}**\n{bullets(c['scope_notes'])}\n"
@@ -162,10 +162,17 @@ def shots(folder, role, part="lesson"):
             "| file | shows | px | ≈ tokens |\n|---|---|---|---|\n" + "\n".join(rows) + "\n")
 
 
-def guardrails():
-    """The physics guardrails (docs/physics-guardrails.md, teacher 2026-10-28): every science reviewer and developer packet."""
-    g = ROOT / "docs/physics-guardrails.md"
-    return "\n## Physics guardrails (docs/physics-guardrails.md)\n" + g.read_text().split("\n", 1)[1] + "\n" if g.exists() else ""
+def guardrails(lid=None):
+    """The physics guardrails (docs/physics-guardrails.md, teacher 2026-10-28): every science reviewer and developer packet. A
+    chemistry lesson (ke1-7) gets docs/chemistry-guardrails.md in their place, and its science review is chemistry-reviewer's."""
+    chem = bool(lid) and courses.is_chemistry(lid)
+    name = f"docs/{'chemistry' if chem else 'physics'}-guardrails.md"
+    g = ROOT / name
+    if not g.exists(): return ""
+    note = ("\n**Chemistry lesson.** The science review is done by the agent `chemistry-reviewer` (never science-reviewer); where this packet says "
+            "physics, judge the chemistry, and read docs/physics-guardrails.md as " + name + ". The report path and format are the ones below. "
+            "Chemical formulas and equations are written with mhchem: `$\\ce{2H2 + O2 -> 2H2O}$`.\n") if chem else ""
+    return note + f"\n## {'Chemistry' if chem else 'Physics'} guardrails ({name})\n" + g.read_text().split("\n", 1)[1] + "\n"
 
 
 def force_rules(lid):
@@ -194,7 +201,7 @@ def exercise_rules(role, lid, folder=None):
             "3. Every solution can be followed step by step by a student who could not solve the task (the principle explained, not just named; nothing skipped).\n"
             "4. Finnish: grammar, glossary terms, case after number+unit ($80\\,\\text{N}$:n voimalla), reading level; give the corrected sentence.\n"
             "5. Phone usability of the exercise captures listed above: nothing clipped, a long calculation still readable at 360 px.")
-    return ((guardrails() if role == "science" else "") + force_rules(lid) + f"\n## What you judge (only the exercise set; the deterministic checks above are not repeated)\n{what}\n\n"
+    return ((guardrails(lid) if role == "science" else "") + force_rules(lid) + f"\n## What you judge (only the exercise set; the deterministic checks above are not repeated)\n{what}\n\n"
             f"## Report: write `{report if report is not None else 'exercises/review/' + role + '.md'}` with the Write tool, under 400 words, findings only "
             f"(a report only in your reply is not recorded: the gate reads the file)\n"
             f"Line 1 `VERDICT: PASS` or `VERDICT: FAIL`; line 2 `CONTENT-HASH: <output of python3 scripts/reviews.py hash {lid} --exercises>` (exactly this command: a translation's hash needs its --lang) run at the start and again at the end "
@@ -221,7 +228,7 @@ def reviewer_rules(role, lid, both=False):
             "6. Phone usability from the captures: nothing clipped, controls and readout understandable. The inquiry mechanics (gating, locking, "
             "reveal, option feedback, 360 px) are already tested (checks above); open the preview in Playwright only for what a capture cannot show, "
             "such as whether the simulation makes sense when you move it.")
-    return ((guardrails() if role == "science" else "") + force_rules(lid) + f"\n## What you judge (only this; the deterministic checks above are not repeated)\n{what}\n\n"
+    return ((guardrails(lid) if role == "science" else "") + force_rules(lid) + f"\n## What you judge (only this; the deterministic checks above are not repeated)\n{what}\n\n"
             f"## Report: write `review/{role}.md`, under 400 words, findings only\n"
             f"Line 1 `VERDICT: PASS` or `VERDICT: FAIL`; line 2 `CONTENT-HASH: <output of python3 scripts/reviews.py hash {lid}>` run at the start and again at the end "
             f"(if it changed, the lesson was edited: redo the review). Then `## Blocking` (FAIL if and only if non-empty; each `file:line — problem — fix`), "
@@ -357,7 +364,7 @@ def exercise_packet(folder, role, fix=False):
         mode = "fix" if fix else "write"
         out, meta = header(folder, role, mode, "exercises")
         out += ("\n## Rules (NOTES.md; CLAUDE.md is in your context)\n" + sections("NOTES.md", "1. Maths in LaTeX", "2. Numbers, Finnish, scope") + "\n\n"
-                + items("NOTES.md", "3. Lesson form (human decisions 2026-10-25)", "Symbolic first", "Complete solutions", "Every language version") + "\n" + guardrails() + force_rules(lid))
+                + items("NOTES.md", "3. Lesson form (human decisions 2026-10-25)", "Symbolic first", "Complete solutions", "Every language version") + "\n" + guardrails(lid) + force_rules(lid))
         out += exercise_brief(folder) + figures_used(folder, role) + figures_available(folder)
         out += (f"\n## Where files go\n- `{ex.relative_to(ROOT)}/exercises.json` (schema: README \"Exercise schema\") and `{ex.relative_to(ROOT)}/solutions.md` (one `## <id>` block each)\n"
                 f"- `{courses.lesson_rel(folder, 'answers.py')}`: the exercises' answers, one commented line per step, printing `{{id: value}}`\n"
@@ -429,7 +436,7 @@ def packet(folder, role, fix=False, audit=False):
         has_sim = d is not None or courses.lesson_file(folder, "sim-spec.md").exists() or meta.get("sim")
         out += "\n## Rules (NOTES.md; CLAUDE.md is in your context)\n" + sections("NOTES.md", "1. Maths in LaTeX", "2. Numbers, Finnish, scope", "3. Lesson form (human decisions 2026-10-25)", "5. Inquiry sequence (teacher's brief 2026-10-25)") + "\n"
         if has_sim: out += "\n" + sections("NOTES.md", "4. Simulations and pages") + "\n"
-        out += guardrails() + force_rules(lid)
+        out += guardrails(lid) + force_rules(lid)
         own = c["paths"]["sims"] / lid
         out += figures_available(folder)
         import assessment                              # the chapter's checks, figure tasks, exit ticket and repeats (NOTES.md §11)
@@ -647,7 +654,7 @@ def batch(ids, role, lang=courses.SOURCE_LANG):
     """One delta packet for many lessons (module docstring)."""
     out = (f"# Batch packet: delta {role} review of {len(ids)} lessons\nRole: **{role}**. Mode: **delta (batch)**. House rules: `CLAUDE.md` "
            f"(in your context; if it is not, read it), in particular \"Lesson page\" (2026-10-26).\n")
-    if role == "science": out += guardrails()
+    if role == "science": out += "".join(guardrails(l) for l in {courses.is_chemistry(i): i for i in ids}.values())
     if role == "visual": out += visual_rules()
     if role == "pedagogy": out += "\n" + "\n".join(l for l in sections("NOTES.md", "3. Lesson form (human decisions 2026-10-25)").splitlines() if any(k in l for k in ("Figures.", "Textbook illustrations", "Opening illustration")) or l.startswith("  ")) + "\n"
     lang_arg = "" if lang == courses.SOURCE_LANG else f" --lang {lang}"
