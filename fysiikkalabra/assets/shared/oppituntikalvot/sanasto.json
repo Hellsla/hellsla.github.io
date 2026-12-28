@@ -126,5 +126,16 @@
   "prediction": {"en": "prediction", "fi": "ennuste", "match": "predict(?:ion)?"},
   "fair-test": {"en": "fair test", "fi": "vertailukelpoinen koe"},
   "cooling-curve": {"en": "cooling curve", "fi": "jäähtymiskäyrä"},
-  "atmosphere": {"en": "atmosphere", "fi": "kaasukehä"}
+  "atmosphere": {"en": "atmosphere", "fi": "kaasukehä"},
+  "isotope": {"en": "isotope", "fi": "isotooppi"},
+  "electron": {"en": "electron", "fi": "elektroni"},
+  "atomic-mass-unit": {"en": "atomic mass unit", "fi": "atomimassayksikkö"},
+  "atomic-number": {"en": "atomic number", "fi": "järjestysluku"},
+  "neutron-number": {"en": "neutron number", "fi": "neutroniluku"},
+  "mass-number": {"en": "mass number", "fi": "massaluku"},
+  "radioactive": {"en": "radioactive", "fi": "radioaktiivinen"},
+  "half-life": {"en": "half-life", "fi": "puoliintumisaika"},
+  "range-of-force": {"en": "range", "fi": "kantama"},
+  "stable": {"en": "stable", "fi": "stabiili"},
+  "radius": {"en": "radius", "fi": "säde"}
 }
