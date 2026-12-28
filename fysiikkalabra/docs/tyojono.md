@@ -154,8 +154,10 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 ## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
 **Varattu: claude/kemia-ke-etusivu** (vaihe 1, jaettu: `scripts/build.py`, `scripts/module_icons.py`, `scripts/deploy_site.py`, CI). Vaihe 1: kemian etusivu ja kurssisivut KE1–KE7 fysiikan sivupohjalla, ikonit, rekisteri `kemia/curriculum.json` (LOPS sanatarkasti, lukujako), lähteet ja testi. Hyväksytty 2026-12-28 (B 1126). Kemian asiantuntija (`chemistry-reviewer`) tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`). Seuraavaksi malliluku ke1-7 (vaiheet 2–4), alku viikkokiintiön nollauduttua 30.12. Vaiheet 2–6 suunnitelmassa; kukin oma rivinsä, kun edellinen on mainissa.
 
-## 122. Sanastopalkki FY1–FY9:n muihin EN+FI-kalvoihin (opettaja 2026-12-28, B 1125)
-Palkki 123 muun luvun EN+FI-kalvoihin; suomen- ja englanninkieliset kalvot ja muu sisältö ennallaan. Kurssi kerrallaan; kalvot ja termit opettajalle ennen julkaisua. Alku viikkokiintiön nollauduttua 30.12. Malli: rivi 119, `docs/audits/2026-12-27-sanastopalkki/`.
+## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
+Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
+- 122.1 Kalvot, joilla palkki ei mahdu symboliluettelon kanssa (teksti alle 36 px), sekä kaavakalvot, joilta termejä jätettiin pois: yhteinen tyylikorjaus (`oppitunti.css`, symboliluettelon koko). Kuvat opettajalle ennen julkaisua.
+- 122.2 FY9:n `kooste`- ja `tunnista`-kalvot ilman palkkia: rivi kerrallaan paljastuva luettelo vaatii muutoksen yhteiseen koodiin.
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
@@ -169,13 +171,8 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - 117.11 FY6, pieniä kuvakorjauksia (#2162:n huomiot): fy6-4:n WebP-piireissä (series, mixed, task-parallel, task-mixed, siirto-mixed) rako johtimen ja pariston levyn välissä; fy6-13 `source()` valkoinen laatikko; fy6-1 valkoiset täytöt. Lisäksi fy4-5 `hissi-c`: nopeusnuoli on punainen kuten voimat; muualla nopeus on sininen. Rutiinitehtävien kuvat: `rutiini-energiahavio` (E_k on sininen ja W oranssi, B 1039: E_k oranssi) ja `fy9-rutiini-noste` (nostevoiman nuoli on kappaleen sisällä, B 820: ulkoa, kärki koskettaa kappaletta).
 - 117.12 FY1:n simulaatiot (haara `claude/simulaatiot-fy1-piirto`): Suuri Magellanin pilvi (hyväksytty, B 1115), fy1-3:n asteikon viivat, fy1-6:n pysäytys näytetylle kymmenesosalle. Täydet katselmoinnit kerralla kaikilla kolmella kielellä.
 - 117.13 FY8 (ja FY7, FY9): julkaistuja kuvia ilman kirjattua hyväksyntää: fy8-8 `chart`, `spectrum`; fy8-12 `energia`, `tuntematon`; FY8-koe `k1-stop`, `k2-graph`, `k3-graph`, `k6-graph`; FY7-koe `k1-flux`, `k2-graph`, `k7-graph`; FY9-koe `hero` ja kuvaajat. Yksi arkki opettajalle.
-- 117.14 Julkaistujen oppituntikalvojen pienet virheet (#2169:n raportti, `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`, "Julkaistujen esitysten virheet"): fy4-5 "An lift", fy2-7 lähdemerkintä, päällekkäiset kuvan nimet 14 luvussa, FY9:n katkeavat simulaatiolukemat, fy5-5 `miksi`: sama voima on englanniksi 2,0 N ja suomeksi 1,96 N. Kuvat opettajalle NYT/UUSI.
+- 117.14 Julkaistujen oppituntikalvojen pienet virheet (#2169:n raportti, `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`, "Julkaistujen esitysten virheet"): fy4-5 "An lift", fy2-7 lähdemerkintä, päällekkäiset kuvan nimet 14 luvussa, FY9:n katkeavat simulaatiolukemat, fy5-5 `miksi`: sama voima on englanniksi 2,0 N ja suomeksi 1,96 N. Lisäksi fy5-14 kalvo 6 ("20 Hz" ja "20 kHz") ja fy5-13 kalvo 10 ("displacement of the air" ja "open at both ends") päällekkäin. Kuvat opettajalle NYT/UUSI.
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
 
-## 119. EN+FI-kalvot: englanti ja suomenkielinen sanastopalkki (opettaja 2026-12-27; toimeksianto `docs/briefs/kaksikielinen-sanastopalkki-2026-12-27.md`)
-- 119.1 Yhteinen komponentti ja pilotti fy1-3, fy3-7, fy4-4, fy5-12, fy7-5: ensin neljä mallikalvoa opettajalle, sitten viisi koko esitystä. FI- ja EN-sivut eivät muutu. **Varattu: claude/sanastopalkki**
-- 119.2 Laajennus muihin esityksiin vasta opettajan hyväksyttyä pilotin.
-
 ## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
-- 120.1 Yksi FY14- ja yksi TSC-mallioppitunti EN+FI-kalvoina (raportti `docs/audits/2026-12-28-kalvot-fy14-tsc/`). Opettaja katsoo kuvat ja termit; mitään ei julkaista eikä jatketa ennen sitä. **Varattu: claude/kalvot-fy14-tsc-malli** (pohjautuu haaraan claude/sanastopalkki, PR #2182)
-- 120.2 Muut FY14- ja TSC-oppitunnit vasta opettajan hyväksyttyä mallit.
+- 120.2 Muut FY14- ja TSC-oppitunnit samalla tavalla erissä (mallit B 1124; FY14:n erä 1 B 1131). Kunkin erän kalvot ja termit opettajalle ennen julkaisua.
