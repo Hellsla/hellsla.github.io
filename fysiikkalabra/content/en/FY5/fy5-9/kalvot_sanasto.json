@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["simple-harmonic-motion"], ["oscillation-period"], ["pendulum"]],
+    "ennuste": [["frictionless"], ["extreme-position", "left3"]],
+    "kokeile": [["pendulum"]],
+    "harmoninen": [["simple-harmonic-motion"], ["equilibrium-position", "left2"], ["extreme-position", "left4"]],
+    "kuvaaja": [["amplitude", "left2"], ["oscillation-period", "left3"]],
+    "jousi": [],
+    "voimat": [["pendulum"], ["component", "right2"], ["weight", "right2"], ["equilibrium-position", "right2"]],
+    "heiluri": [["simple-pendulum"], ["centre-of-mass"], ["restoring-force", "left5"], ["inertia", "left5"]],
+    "keinu": [["pendulum"], ["centre-of-mass", "left2"]],
+    "energia": [["mechanical-energy"], ["elastic-potential-energy", "left4"], ["kinetic-energy", "left4"], ["extreme-position", "left4"]],
+    "esim1": [["spring-constant"], ["oscillation-period"]],
+    "ratk1": [["spring-constant"], ["oscillation-period", "left1"]],
+    "tarkista": [],
+    "esim2": [["pendulum"], ["oscillation-period"]],
+    "ratk2": [["simple-pendulum", "left1"]],
+    "yhteenveto": [["mechanical-energy", "left1"], ["internal-energy", "left1"], ["damped", "left2"]]
+  }
+}

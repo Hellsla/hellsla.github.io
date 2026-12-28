@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["centripetal-acceleration"], ["centripetal-force"]],
+    "kaarre": [],
+    "ennuste": [["friction"]],
+    "pito": [["grip"]],
+    "normaalikiihtyvyys": [["velocity"], ["centripetal-acceleration"]],
+    "kaava": [],
+    "kaksinkertainen": [["friction"]],
+    "liikeyhtalo": [["equation-of-motion"], ["centripetal-force"], ["free-body", "left3"]],
+    "karuselli": [["static-friction", "right2"], ["centripetal-force", "right2"]],
+    "nyppyla": [["crest"], ["dip"], ["support-force", "left3"], ["weight", "left3"]],
+    "virhe": [["free-body"], ["centripetal-force", "left2"], ["friction", "left2"]],
+    "esim1": [["friction"], ["static-friction-coefficient"]],
+    "ratk1": [["friction", "left2"], ["static-friction", "left4"]],
+    "esim2": [["support-force"]],
+    "ratk2": [],
+    "yhteenveto": [["friction"], ["centripetal-force"], ["centripetal-acceleration"], ["static-friction", "left3"]]
+  }
+}

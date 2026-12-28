@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["gravity-gravitation"], ["orbital-speed"], ["orbital-period"], ["weightlessness"]],
+    "ennuste": [["air-resistance"]],
+    "laukaise": [],
+    "satelliitti": [["orbit"], ["net-force", "left2"], ["perpendicular", "left4"], ["speed", "left4"]],
+    "putoaa": [["gravity-gravitation"], ["tangent"], ["orbit"]],
+    "massa": [["orbit"], ["gravitation-force", "left3"]],
+    "ratanopeus": [],
+    "esim1": [["orbit"], ["orbital-speed"], ["orbital-period"]],
+    "ratk1": [["gravitation-force", "left2"], ["net-force", "left2"]],
+    "kauempana": [["orbital-radius"], ["orbital-speed"], ["orbital-period", "left2"]],
+    "geo": [["geostationary-orbit"], ["equator"], ["orbital-period", "left2"]],
+    "leijuu": [["gravity-gravitation"], ["free-fall", "left3"]],
+    "painottomuus": [["weightlessness"], ["free-fall"], ["support-force", "left4"], ["weight", "left4"]],
+    "esim2": [["orbit"]],
+    "ratk2": [],
+    "malli": []
+  }
+}

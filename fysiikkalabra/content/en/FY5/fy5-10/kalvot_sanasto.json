@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["transverse"], ["longitudinal"], ["wavelength"], ["wave-equation"]],
+    "ennuste": [["wave"], ["disturbance", "left3"]],
+    "kokeile-p": [],
+    "aaltoliike": [["wave-motion"], ["medium"], ["equilibrium-position", "left2"], ["pulse", "left4"]],
+    "lajit": [["transverse"], ["longitudinal"], ["wave-compression", "left3"], ["rarefaction", "left3"]],
+    "syntyy": [["frequency"], ["oscillation-period", "left2"], ["wavelength"]],
+    "perusyhtalo": [],
+    "ennuste-kireys": [["wavelength", "left3"]],
+    "kokeile-v": [["rope-tension"], ["frequency"]],
+    "saanto": [["medium"], ["wave-source", "left2"], ["wavelength", "left3"]],
+    "kuvaajat": [["snapshot"], ["wavelength"], ["oscillation-period", "left2"], ["horizontal-axis", "left3"]],
+    "esim1": [["pulse"], ["wave-speed"], ["wavelength"]],
+    "ratk1": [["pulse", "left1"]],
+    "esim2": [["frequency"], ["wavelength"]],
+    "ratk2": [["wavelength", "left3"]],
+    "kello": [["pulse", "left3"]]
+  }
+}
