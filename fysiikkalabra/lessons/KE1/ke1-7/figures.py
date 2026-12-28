@@ -176,12 +176,13 @@ def hiukkaset():
     return f.svg()
 
 
-def oh_group(f, x, y, r):
-    """One hydroxide ion: O (red) with one H (white), the charge sign beside it."""
+def oh_group(f, x, y, r, side=1):
+    """One hydroxide ion: O (red) with one H (white) bonded to it; `side` -1 puts the H on the left."""
+    hx = x + side * 1.22 * r
     f.circle(x, y, r, HOT, INK, 2.5)
-    f.circle(x + 1.22 * r, y - 0.7 * r, r * 0.6, WHITE, INK, 2.5)
+    f.circle(hx, y - 0.7 * r, r * 0.6, WHITE, INK, 2.5)
     f.tex(x, y, r"\mathrm{O}", "middle", WHITE, size=28, w=44)
-    f.tex(x + 1.22 * r, y - 0.7 * r, r"\mathrm{H}", "middle", size=24, w=34)
+    f.tex(hx, y - 0.7 * r, r"\mathrm{H}", "middle", size=24, w=34)
 
 
 def ca_ion(f, x, y, r):
@@ -191,14 +192,14 @@ def ca_ion(f, x, y, r):
 
 def moolimassa_osat():
     """Theory: the molar mass of Ca(OH)2 is built from its atoms; the bar is to scale."""
-    f = Fig("ke17-osat", 394, "Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa "
+    f = Fig("ke17-osat", 414, "Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa "
             "kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol "
             "koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol.")
-    ca_ion(f, 120, 80, 46)
-    for x in (270, 420):
-        oh_group(f, x, 80, 34)
-        f.tex(x + 8, 140, r"\mathrm{OH}^-", "middle", w=90)
-    f.tex(120, 150, r"\mathrm{Ca}^{2+}", "middle", w=90)
+    ca_ion(f, 300, 80, 46)
+    for x, side in ((216, -1), (384, 1)):
+        oh_group(f, x, 80, 34, side)
+        f.tex(x, 145, r"\mathrm{OH}^-", "middle", w=80)
+    f.tex(300, 148, r"\mathrm{Ca}^{2+}", "middle", w=80)
     x0, k = 40.0, 520 / 74.096
     w_ca, w_o, w_h = 40.08 * k, 32.00 * k, 2.016 * k
     f.rect(x0, 196, w_ca, 56, GOOD, INK, 2.5)
@@ -210,14 +211,14 @@ def moolimassa_osat():
     f.tex(x0 + w_ca / 2, 288, r"40{,}08\,\text{g/mol}", "middle", w=200)
     f.tex(x0 + w_ca + w_o / 2 - 14, 288, r"32{,}00\,\text{g/mol}", "middle", w=180)
     f.tex(470, 326, r"2\,\mathrm{H}\colon\ 2{,}016\,\text{g/mol}", "middle", w=250)
-    f.line(x0, 344, x0 + 520, 344, INK, 2.5); f.line(x0, 336, x0, 352, INK, 2.5); f.line(x0 + 520, 336, x0 + 520, 352, INK, 2.5)
-    f.tex(300, 372, r"M \approx 74{,}10\,\text{g/mol}", "middle", w=360)
+    f.line(x0, 362, x0 + 520, 362, INK, 2.5); f.line(x0, 354, x0, 370, INK, 2.5); f.line(x0 + 520, 354, x0 + 520, 370, INK, 2.5)
+    f.tex(300, 392, r"M \approx 74{,}10\,\text{g/mol}", "middle", w=360)
     return f.svg()
 
 
 def al_fe():
     """End of theory: 10 g of aluminium and 10 g of iron; one dot stands for 10^22 atoms (22 and 11 dots)."""
-    f = Fig("ke17-alfe", 420, "Kaksi vaakaa, kummallakin 10 g metallia. Malli: yksi piste on 10 potenssiin 22 atomia. Alumiinipisteitä "
+    f = Fig("ke17-alfe", 446, "Kaksi vaakaa, kummallakin 10 g metallia. Malli: yksi piste on 10 potenssiin 22 atomia. Alumiinipisteitä "
             "on 22 ja rautapisteitä 11, koska yksi rauta-atomi on noin kaksi kertaa niin raskas kuin alumiiniatomi.")
     for cx, name, n_, fill, cols, amount in ((150, r"\text{alumiini}", 22, ALUMINIUM, 6, r"0{,}371\,\text{mol}"),
                                              (450, r"\text{rauta}", 11, IRON, 6, r"0{,}179\,\text{mol}")):
@@ -249,10 +250,32 @@ def t_happi():
 def t_folio():
     """Task figure (L1-03): a crumpled ball of aluminium foil on a scale."""
     f = Fig("ke17-folio", 330, "Rypistetty alumiinifoliopallo keittiövaa'alla. Vaa'an näyttö on 54,0 g.")
-    f.path("M232,152 L222,116 L246,82 L280,66 L322,62 L362,84 L378,118 L366,152 Z", ALUMINIUM, INK, 3)
-    for d in ("M246,82 L278,108 L322,62", "M278,108 L268,152", "M278,108 L330,118 L362,84", "M330,118 L352,152", "M222,116 L278,108",
-              "M330,118 L378,118"):
-        f.path(d, stroke=METAL_EDGE, w=2.5)
+    poly = lambda pts: "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + " Z"
+    outer = []                                        # a ragged outline, flattened where the ball rests on the pan
+    for i in range(26):
+        a = 2 * math.pi * i / 26
+        k = 0.84 + 0.28 * H.rnd(i + 11, 7)
+        outer.append((300 + 72 * k * math.cos(a), min(102 + 56 * k * math.sin(a), 152)))
+    f.defs_add(f'<clipPath id="ke17-folio-clip"><path d="{poly(outer)}"/></clipPath>')
+    step = 24                                         # crumple facets: a jittered grid cut into triangles, clipped to the ball
+    grid = [[(216 + step * i + 22 * (H.rnd(i * 9 + j, 3) - 0.5), 36 + step * j + 22 * (H.rnd(i * 9 + j + 300, 3) - 0.5))
+             for j in range(7)] for i in range(8)]
+    shades = (WHITE, ALUMINIUM, ALUMINIUM, GLASS, METAL_EDGE, ALUMINIUM, WHITE, IRON)
+    f.path(poly(outer), ALUMINIUM)
+    creases = []
+    for i in range(7):
+        for j in range(6):
+            p, q, r_, t = grid[i][j], grid[i + 1][j], grid[i + 1][j + 1], grid[i][j + 1]
+            halves = ((p, q, r_), (p, r_, t)) if H.rnd(i * 13 + j, 5) > 0.5 else ((p, q, t), (q, r_, t))
+            for n, tri in enumerate(halves):
+                k = i * 100 + j * 10 + n
+                f.path(poly(tri), shades[int(H.rnd(k + 3, 9) * len(shades))], METAL_EDGE, 1, extra='clip-path="url(#ke17-folio-clip)"')
+                if H.rnd(k + 77, 9) > 0.8:
+                    creases.append(tri)
+    for k, (a_, b_, _) in enumerate(creases):         # sharp folds: a dark edge with a light one beside it
+        f.path(f"M{a_[0]:.1f},{a_[1]:.1f} L{b_[0]:.1f},{b_[1]:.1f}", stroke=INK, w=1.6, extra='clip-path="url(#ke17-folio-clip)"')
+        f.path(f"M{a_[0]:.1f},{a_[1] + 2.5:.1f} L{b_[0]:.1f},{b_[1] + 2.5:.1f}", stroke=WHITE, w=2.2, extra='clip-path="url(#ke17-folio-clip)"')
+    f.path(poly(outer), stroke=INK, w=2.5)
     scale_body(f, 300, 154, 360, 150, r"54{,}0\,\text{g}", size=34)
     return f.svg()
 
@@ -261,9 +284,9 @@ def t_caoh2():
     """Task figure (L2-04): one formula unit of calcium hydroxide."""
     f = Fig("ke17-caoh2", 250, "Yksi kalsiumhydroksidin kaavayksikkö mallina: yksi kalsiumioni ja sen kummallakin puolella yksi "
             "hydroksidi-ioni. Hydroksidi-ionissa on yksi happiatomi ja yksi vetyatomi.")
-    oh_group(f, 120, 110, 44); ca_ion(f, 290, 110, 56); oh_group(f, 440, 110, 44)
-    for x, t in ((135, r"\mathrm{OH}^-"), (290, r"\mathrm{Ca}^{2+}"), (455, r"\mathrm{OH}^-")):
-        f.tex(x, 200, t, "middle", w=110)
+    oh_group(f, 193, 110, 44, -1); ca_ion(f, 300, 110, 56); oh_group(f, 407, 110, 44)
+    for x, t in ((193, r"\mathrm{OH}^-"), (300, r"\mathrm{Ca}^{2+}"), (407, r"\mathrm{OH}^-")):
+        f.tex(x, 200, t, "middle", w=80)
     return f.svg()
 
 

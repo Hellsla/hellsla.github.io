@@ -328,20 +328,20 @@ Yhdisteen moolimassa on sen atomien moolimassojen summa. Alaindeksi kertoo, mont
 
 Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja. Kalsiumhydroksidissa $\ce{Ca(OH)2}$ on yksi $\ce{Ca}$, kaksi $\ce{O}$ ja kaksi $\ce{H}$, joten sen moolimassa on $74{,}10\,\text{g/mol}$. Kidevettä sisältävässä aineessa, kuten $\ce{CuSO4.5H2O}$, myös kidevesi lasketaan mukaan.
 
-<svg data-fig="moolimassa-osat" viewBox="0 0 600 394" role="img" aria-label="Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol." style="max-width:100%;font-size:24px">
-  <circle cx="120" cy="80" r="46" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
-  <foreignObject x="80" y="64.5" width="80" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#ffffff">$\mathrm{Ca}^{2+}$</div></foreignObject>
-  <circle cx="270" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="311.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
-  <foreignObject x="248" y="63" width="44" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#ffffff">$\mathrm{O}$</div></foreignObject>
-  <foreignObject x="294.5" y="41.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
-  <foreignObject x="233" y="125.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{OH}^-$</div></foreignObject>
-  <circle cx="420" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="461.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
-  <foreignObject x="398" y="63" width="44" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#ffffff">$\mathrm{O}$</div></foreignObject>
-  <foreignObject x="444.5" y="41.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
-  <foreignObject x="383" y="125.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{OH}^-$</div></foreignObject>
-  <foreignObject x="75" y="135.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}^{2+}$</div></foreignObject>
+<svg data-fig="moolimassa-osat" viewBox="0 0 600 414" role="img" aria-label="Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol." style="max-width:100%;font-size:24px">
+  <circle cx="300" cy="80" r="46" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="260" y="64.5" width="80" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#ffffff">$\mathrm{Ca}^{2+}$</div></foreignObject>
+  <circle cx="216" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="174.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="194" y="63" width="44" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#ffffff">$\mathrm{O}$</div></foreignObject>
+  <foreignObject x="157.5" y="41.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
+  <foreignObject x="176" y="130.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{OH}^-$</div></foreignObject>
+  <circle cx="384" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="425.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="362" y="63" width="44" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#ffffff">$\mathrm{O}$</div></foreignObject>
+  <foreignObject x="408.5" y="41.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
+  <foreignObject x="344" y="130.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{OH}^-$</div></foreignObject>
+  <foreignObject x="260" y="133.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}^{2+}$</div></foreignObject>
   <rect x="40" y="196" width="281.5" height="56" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="321.5" y="196" width="224.5" height="56" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="546" y="196" width="14" height="56" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
@@ -351,10 +351,10 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <foreignObject x="80.5" y="273.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40{,}08\,\text{g/mol}$</div></foreignObject>
   <foreignObject x="329.5" y="273.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$32{,}00\,\text{g/mol}$</div></foreignObject>
   <foreignObject x="345" y="311.5" width="250" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2\,\mathrm{H}\colon\ 2{,}016\,\text{g/mol}$</div></foreignObject>
-  <line x1="40" y1="344" x2="560" y2="344" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <line x1="40" y1="336" x2="40" y2="352" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <line x1="560" y1="336" x2="560" y2="352" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <foreignObject x="120" y="357.5" width="360" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$M \approx 74{,}10\,\text{g/mol}$</div></foreignObject>
+  <line x1="40" y1="362" x2="560" y2="362" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="40" y1="354" x2="40" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="560" y1="354" x2="560" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="120" y="377.5" width="360" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$M \approx 74{,}10\,\text{g/mol}$</div></foreignObject>
 </svg>
 
 <svg data-fig="moolit" viewBox="0 0 600 510" role="img" aria-label="Yksi mooli neljää ainetta vierekkäin. Vettä on 18,02 g, hiiltä 12,01 g, ruokasuolaa 58,44 g ja sokeria 342,3 g. Jokaisessa on yhtä monta hiukkasta (vesimolekyyliä, hiiliatomia, kaavayksikköä, sokerimolekyyliä), mutta massat ovat erilaiset. Lasi ja kasat ovat havainnekuvia, eivät mittakaavassa." style="max-width:100%;font-size:24px">
@@ -719,7 +719,7 @@ Hiukkasen laji riippuu aineesta. Heliumissa lasketaan atomeja ja vedessä moleky
 
 Kun massa on sama, ainemäärä $n = m/M$ on sitä suurempi, mitä pienempi moolimassa on. Alumiinin moolimassa on $26{,}98\,\text{g/mol}$ ja raudan $55{,}85\,\text{g/mol}$. Siksi $10\,\text{g}$:ssa alumiinia on noin kaksinkertainen määrä atomeja $10\,\text{g}$:aan rautaa verrattuna.
 
-<svg data-fig="al-fe" viewBox="0 0 600 420" role="img" aria-label="Kaksi vaakaa, kummallakin 10 g metallia. Malli: yksi piste on 10 potenssiin 22 atomia. Alumiinipisteitä on 22 ja rautapisteitä 11, koska yksi rauta-atomi on noin kaksi kertaa niin raskas kuin alumiiniatomi." style="max-width:100%;font-size:24px">
+<svg data-fig="al-fe" viewBox="0 0 600 446" role="img" aria-label="Kaksi vaakaa, kummallakin 10 g metallia. Malli: yksi piste on 10 potenssiin 22 atomia. Alumiinipisteitä on 22 ja rautapisteitä 11, koska yksi rauta-atomi on noin kaksi kertaa niin raskas kuin alumiiniatomi." style="max-width:100%;font-size:24px">
   <circle cx="82.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
   <circle cx="109.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
   <circle cx="136.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
