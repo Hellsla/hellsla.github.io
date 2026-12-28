@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["weight"], ["normal-force"], ["friction"]],
+    "ennuste": [["friction"], ["static-friction", "left3"], ["sliding-friction", "left3"]],
+    "kallista": [["friction"]],
+    "paino": [["weight"], ["acc-free-fall", "s"], ["mass", "left5"]],
+    "mukautuu": [["friction"]],
+    "kitka": [["static-friction", "left2"], ["sliding-friction", "left3"], ["maximum-static-friction", "l"], ["coefficient-of-friction", "l"]],
+    "lava": [["friction"], ["air-resistance"]],
+    "rinne": [["inclined-plane"], ["weight"], ["component"], ["normal-force", "n"]],
+    "jyrkkenee": [["inclined-plane"], ["maximum-static-friction"], ["component"]],
+    "rajakulma": [["limiting-angle"], ["coefficient-of-friction"]],
+    "esim1": [["free-body"], ["inclined-plane"], ["acceleration"], ["friction"]],
+    "ratk1": [["free-body", "left1"], ["second-law", "left3"], ["friction", "left7"]],
+    "liukuri": [["acceleration"], ["air-resistance"], ["mass", "right2"]],
+    "kertaus": [["friction"], ["normal-force", "right4"], ["weight"]]
+  }
+}
