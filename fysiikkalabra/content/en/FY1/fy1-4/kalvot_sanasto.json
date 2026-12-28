@@ -8,7 +8,7 @@
     "simulaatio": [["fitted-line"], ["slope"]],
     "lineaarinen": [["linear-model"], ["slope", "left2"], ["constant-term", "left3"], ["directly-proportional", "left4"]],
     "alue": [["interpolation"], ["extrapolation", "left2"], ["estimate", "left3"]],
-    "yhtalo": [],
+    "yhtalo": [["horizontal-axis", "left2"], ["vertical-axis", "left2"], ["slope", "left2"], ["constant-term", "left2"]],
     "luenta": [["slope"], ["fitted-line"], ["reading-error", "left2"]],
     "pysahdy-k": [["distance-time-graph"], ["slope"]],
     "merkki": [["slope"], ["distance-time-graph", "left3"], ["density", "left4"]],

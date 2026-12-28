@@ -9,7 +9,7 @@
     "inversio": [["population-inversion", "left3"], ["pumping", "left4"]],
     "kaksitaso": [["medium"], ["pumping"]],
     "peilit": [["medium", "left1"], ["pumping", "left3"], ["coherent", "left4"], ["monochromatic", "left4"]],
-    "fotonit": [["photon"]],
+    "fotonit": [["photon"], ["planck-constant", "left5"], ["frequency", "left5"]],
     "maara": [["photon"]],
     "esim": [["energy-level"], ["wavelength"], ["photon"]],
     "ratk": [["photon", "left2"], ["wavelength", "left3"]],

@@ -5,7 +5,7 @@
     "ennuste": [["particle"]],
     "ilmio": [["thermal-expansion"], ["vibration", "left2"], ["particle", "left2"]],
     "miksi": [["particle"], ["vibration", "left3"]],
-    "pituus": [],
+    "pituus": [["thermal-expansion"], ["temperature", "left3"], ["linear-expansion-coefficient", "left4"]],
     "lammot": [["temperature", "left4"]],
     "simulaatio": [],
     "johdot": [["expansion-joint", "left3"], ["force", "left3"]],

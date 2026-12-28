@@ -7,7 +7,7 @@
     "etumerkki": [["velocity", "kasvaa"], ["acceleration"], ["speed-magnitude", "kasvaa"]],
     "tvkuvaaja": [["tv-graph"], ["uniformly-accelerated"], ["slope", "a"]],
     "tangentti": [["slope"], ["average-velocity", "left1"], ["instantaneous-velocity", "tan"], ["tangent", "tan"]],
-    "yhtalot": [["displacement-work", "left4"], ["uniformly-accelerated"]],
+    "yhtalot": [["uniformly-accelerated"], ["initial-velocity", "left3"], ["acceleration", "left3"], ["displacement-work", "left4"]],
     "kaanto": [["velocity"], ["acceleration"]],
     "pudotus": [["free-fall"], ["air-resistance"], ["free-fall-acceleration", "left2"]],
     "heitto": [["velocity", "right2"], ["acceleration", "right3"]],

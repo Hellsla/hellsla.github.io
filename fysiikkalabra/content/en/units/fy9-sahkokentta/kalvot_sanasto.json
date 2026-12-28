@@ -1,7 +1,7 @@
 {"slides": {
   "otsikko": [["charge"], ["electric-field"], ["potential"], ["capacitor"]],
   "ennuste": [["electric-field"], ["charge"]],
-  "kentta": [],
+  "kentta": [["charge"], ["electric-field", "left3"]],
   "potentiaali": [["potential"], ["uniform-field", "left3"]],
   "kondensaattori": [["capacitor"], ["breakdown", "left5"], ["dielectric-strength", "left5"]],
   "simulaatio": [["voltage"]],

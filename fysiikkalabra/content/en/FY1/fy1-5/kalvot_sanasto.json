@@ -6,7 +6,7 @@
     "pysahdy-verr": [["trolley"], ["zero-point"], ["directly-proportional", "left4"]],
     "malli": [["uniform-motion"], ["model"], ["velocity", "left4"], ["speed-magnitude", "left4"]],
     "pysahdy-suunta": [["position"], ["zero-point"], ["slope"], ["speed-magnitude"]],
-    "kaava": [["uniform-motion"], ["position", "left3"]],
+    "kaava": [["uniform-motion"], ["initial-position", "left2"], ["position", "left3"]],
     "kuvaaja": [["slope"], ["initial-position", "left3"], ["directly-proportional", "left4"]],
     "simulaatio": [["graph"]],
     "pysahdy-suorat": [["zero-point"], ["position"], ["parallel", "g1"], ["slope", "g1"]],

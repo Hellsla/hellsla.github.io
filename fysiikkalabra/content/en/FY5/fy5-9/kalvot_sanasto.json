@@ -5,7 +5,7 @@
     "kokeile": [["pendulum"]],
     "harmoninen": [["simple-harmonic-motion"], ["equilibrium-position", "left2"], ["extreme-position", "left4"]],
     "kuvaaja": [["amplitude", "left2"], ["period", "left3"]],
-    "jousi": [],
+    "jousi": [["period"], ["spring-constant"], ["amplitude", "left5"]],
     "voimat": [["pendulum"], ["component", "right2"], ["weight", "right2"], ["equilibrium-position", "right2"]],
     "heiluri": [["simple-pendulum"], ["centre-of-mass"], ["restoring-force", "left5"], ["inertia", "left5"]],
     "keinu": [["pendulum"], ["centre-of-mass", "left2"]],
