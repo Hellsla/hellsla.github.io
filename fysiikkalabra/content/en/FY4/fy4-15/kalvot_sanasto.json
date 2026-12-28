@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["hydropower"], ["wind-power"], ["power"], ["efficiency"]],
+    "vuoksi": [["flow-rate"], ["head-height", "h"], ["efficiency", "left3"], ["power", "left3"]],
+    "ketju": [["hydropower"], ["potential-energy", "left1"], ["kinetic-energy", "left2"], ["head-height", "left5"]],
+    "hyotysuhde": [["efficiency"], ["power"], ["internal-energy", "left4"]],
+    "vesiteho": [["power"]],
+    "esim2": [["flow-rate"], ["power"], ["efficiency"]],
+    "tuuli": [["kinetic-energy"], ["wind-turbine"], ["power", "left4"], ["swept-area", "left4"]],
+    "ennuste": [["power"], ["efficiency"], ["rated-power"]],
+    "lierio": [["swept-area"], ["density"], ["kinetic-energy", "left3"]],
+    "tuuliteho": [["power"], ["rated-power", "left4"]],
+    "tehokayra": [["power"], ["rated-power", "left3"]],
+    "esim1": [["wind-turbine"], ["power"], ["swept-area"], ["density"]],
+    "ratk1": [["power"], ["rated-power"]],
+    "energia": [["power", "left3"]],
+    "kertaus": [["power"], ["efficiency"], ["hydropower", "left2"], ["wind-turbine", "left3"]]
+  }
+}
