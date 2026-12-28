@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["polariser"], ["analyser"], ["electric-field"]],
+    "ennuste": [["intensity"]],
+    "kokeile-kulma": [["polariser"], ["analyser"]],
+    "polarisaatio": [["polarisation"], ["electric-field"], ["transverse-wave"], ["longitudinal-wave", "left4"]],
+    "polarisaattori": [["polariser"], ["transmission-axis"], ["intensity"]],
+    "analysaattori": [["analyser"], ["polarisation"]],
+    "kolme": [["transmission-axis", "left4"], ["polarisation", "left3"]],
+    "malus": [["malus-law"], ["intensity", "left2"], ["amplitude", "left2"], ["transmission-axis", "left6"]],
+    "esim1": [["intensity"], ["polariser"], ["transmission-axis"]],
+    "ratk1": [],
+    "haikaisy": [["glare"], ["polarisation", "right2"]],
+    "brewster": [["brewster-angle"], ["polarisation"]],
+    "esim2": [["refractive-index"], ["angle-incidence"]],
+    "ratk2": [["brewster-law", "left4"]],
+    "lasit": [["glare"], ["transmission-axis"]]
+  }
+}

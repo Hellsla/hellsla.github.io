@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["path-difference"], ["constructive"], ["destructive"]],
+    "miksi": [["reflection", "left2"], ["interference", "left2"]],
+    "heijastukset": [["thin-film"], ["wavelength"]],
+    "matkaero": [["wavelength", "left2"], ["frequency", "left2"]],
+    "ennuste": [["thin-film"], ["reflection"]],
+    "siirtyma": [["refractive-index"], ["half-wave-shift", "left2"]],
+    "musta": [["thin-film"], ["opposite-phase"]],
+    "ehdot": [["half-wave-shift"], ["constructive"], ["destructive"]],
+    "varit": [["thin-film"]],
+    "esim1": [["optical-path"], ["wavelength"]],
+    "ratk1": [["constructive", "left3"], ["half-wave-shift", "left3"]],
+    "sim": [["wavelength"]],
+    "pinnoite": [["anti-reflection"], ["destructive", "left2"]],
+    "esim2": [["wavelength"]],
+    "ratk2": [["destructive", "left1"], ["path-difference", "left4"]]
+  },
+  "choices": {"ennuste": [["A", "kirkkaan valkoinen"], ["B", "monivärinen"], ["C", "lähes musta"], ["D", "punainen"]]}
+}
