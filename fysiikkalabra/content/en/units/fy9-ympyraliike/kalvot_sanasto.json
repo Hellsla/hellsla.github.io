@@ -4,14 +4,14 @@
   "ympyraliike": [["circular-motion"], ["velocity"], ["centripetal-acceleration", "left3"], ["net-force", "left5"]],
   "simulaatio": [],
   "tasapaino": [["moment"], ["lever-arm", "left2"], ["line-of-action", "left2"], ["equilibrium"]],
-  "gravitaatio": [["satellite"], ["gravity-force", "left2"]],
+  "gravitaatio": [["satellite"], ["gravitation", "left2"]],
   "tunnista": [],
   "virhe-keskipako": [["centripetal-force", "left2"]],
   "virhe-tuet": [["moment", "left2"], ["lever-arm", "left3"]],
-  "virhe-paino": [["weightlessness"], ["gravity-force"], ["free-fall", "left3"]],
+  "virhe-paino": [["weightlessness"], ["gravitation"], ["free-fall", "left3"]],
   "esim": [["normal-force"]],
   "ratk": [["normal-force", "left5"]],
-  "satelliitit": [["satellite"], ["gravity-force"]],
+  "satelliitit": [["satellite"], ["gravitation"]],
   "ampari": [["normal-force", "left2"], ["weight", "left2"]],
   "kooste": []
 }}

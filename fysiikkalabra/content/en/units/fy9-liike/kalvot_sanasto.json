@@ -2,7 +2,7 @@
   "otsikko": [["slope"], ["uniformly-accelerated"], ["velocity"]],
   "ennuste": [["velocity"]],
   "mallit": [],
-  "kaksi-toimintoa": [["slope"], ["velocity"], ["acceleration"], ["displacement", "left3"]],
+  "kaksi-toimintoa": [["slope"], ["velocity"], ["acceleration"], ["displacement-motion", "left3"]],
   "simulaatio": [["uniformly-accelerated"], ["acceleration"]],
   "tunnista": [],
   "virhe-radasta": [["position", "left2"], ["velocity", "left3"]],

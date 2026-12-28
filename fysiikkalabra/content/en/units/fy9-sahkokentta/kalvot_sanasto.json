@@ -5,7 +5,7 @@
   "potentiaali": [["potential"], ["uniform-field", "left3"]],
   "kondensaattori": [["capacitor"], ["breakdown", "left5"], ["dielectric-strength", "left5"]],
   "simulaatio": [["voltage"]],
-  "komponentit": [["led"], ["fuse", "left3"], ["residual-current-device", "left3"], ["current", "left4"]],
+  "komponentit": [["fuse", "left3"], ["residual-current-device", "left3"], ["current", "left4"]],
   "tunnista": [],
   "virhe-suunta": [["electric-field"], ["charge"]],
   "virhe-nelio": [["charge"]],

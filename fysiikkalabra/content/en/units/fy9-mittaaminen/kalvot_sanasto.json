@@ -7,7 +7,7 @@
   "simulaatio": [["fitted-line"]],
   "tunnista": [],
   "linearisointi": [["linearisation"], ["slope", "left3"]],
-  "lukeminen": [["tangent"], ["slope"], ["range", "left3"]],
+  "lukeminen": [["tangent"], ["slope"]],
   "virhe-pisteet": [["slope"], ["scatter", "left2"]],
   "virhe-akselit": [],
   "virhe-toisto": [["systematic-error", "left2"], ["mean"]],
