@@ -28,7 +28,7 @@ tests/sims/fy3-2.json through test_sims.py, not here. What these tests prove is 
 whether the sequence teaches is for the classroom evaluation (docs/inquiry.md)."""
 import ast, copy, html as _h, json, os, pathlib, re, subprocess, sys, tempfile, shutil
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import inquiry
+import inquiry, courses
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or ROOT)   # where the lesson of a generic run lives (tests use a copy)
 PY = sys.executable
