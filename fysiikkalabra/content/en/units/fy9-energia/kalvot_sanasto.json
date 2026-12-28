@@ -6,7 +6,7 @@
   "tunnista": [],
   "kuvaaja": [["power"], ["slope"]],
   "virhe-kwh": [["power"]],
-  "virhe-ketju": [["efficiency"]],
+  "virhe-ketju": [["efficiency", "x"]],
   "simulaatio": [["efficiency"]],
   "virhe-nimittaja": [["efficiency", "left3"]],
   "esim": [["efficiency"], ["density"], ["power"]],
