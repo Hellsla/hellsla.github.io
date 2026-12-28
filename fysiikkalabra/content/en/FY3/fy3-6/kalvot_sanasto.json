@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["spec-heat"], ["quantity-of-heat"]],
+    "ennuste": [["quantity-of-heat"], ["temperature"]],
+    "ominais": [["spec-heat"]],
+    "ranta": [],
+    "kaava": [],
+    "verrannollisuus": [["mass", "right3"], ["quantity-of-heat", "right3"]],
+    "lampokapasiteetti": [["heat-capacity", "right1"], ["spec-heat", "right6"]],
+    "virhe": [["temperature", "left4"]],
+    "tasapaino": [["thermal-equilibrium"], ["insulated-container"], ["heat"], ["final-temperature", "left5"]],
+    "sekoitus": [["insulated-container"], ["temperature"]],
+    "painotettu": [["thermal-equilibrium"], ["heat-capacity", "left5"], ["mean", "left5"]],
+    "esim": [["calorimeter"], ["quantity-of-heat"], ["spec-heat"], ["heat-capacity"]],
+    "ratk": [["energy-conservation", "left3"]],
+    "simulaatio": [],
+    "jarvi": [["spec-heat"], ["heat-capacity", "g1"], ["heat", "g2"]],
+    "yhteen": []
+  }
+}
