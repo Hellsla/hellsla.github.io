@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["current-law"], ["junction"], ["potential"], ["voltage-law"]],
+    "miksi": [["high-voltage-line"], ["electric-current"]],
+    "ennuste1": [["electric-current"], ["branch"]],
+    "ennuste2": [["voltmeter"], ["terminal"]],
+    "koe1": [["branch"]],
+    "virtalaki": [["junction"], ["electric-current", "left2"], ["charge", "left5"]],
+    "puolet": [["junction"], ["branch"]],
+    "kuluuko": [["ammeter"], ["potential", "left3"]],
+    "potentiaali": [["potential"], ["voltage"]],
+    "nollakohta": [["potential"], ["zero-point", "left2"]],
+    "kuvaaja": [["loop"], ["potential", "left5"]],
+    "jannitelaki": [["loop"], ["source-voltage"]],
+    "kaksi": [["loop"], ["voltage"], ["resistance", "left4"]],
+    "lintu": [["branch"], ["resistance", "left2"], ["electric-arc", "left5"]],
+    "esim": [["potential"], ["terminal"]],
+    "ratk": [["potential", "left1"], ["voltage", "left5"]]
+  }
+}
