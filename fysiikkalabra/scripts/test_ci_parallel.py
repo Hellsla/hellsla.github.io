@@ -111,7 +111,7 @@ check("a page list is the scripts' own filter: unknown ids are no units", cp.sel
 
 # the universe of a full run is the scripts' own walk
 src_s, src_l = (HERE / "test_sims.py").read_text(), (HERE / "check_layout.py").read_text()
-walk = 'sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] + ["ke"] for f in sorted((OUT / lang).glob("*.html"))]'
+walk = 'sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] + ["ke"] + [f"{l}/ke" for l in i18n.languages()[1:]] for f in sorted((OUT / lang).glob("*.html"))]'
 check("test_sims.py and check_layout.py still walk the pages as ci_parallel.py lists them", walk in src_s and walk in src_l)
 check("test_sims.py still tests the pages with id=\"sim-root\" and prints PASS/FAIL <folder>/<page>",
       """if 'id="sim-root"' not in page_file.read_text(): continue""" in src_s and """print("PASS" if ok else "FAIL", f"{OUT.name}/{page_file.relative_to(OUT).with_suffix('').as_posix()}\"""" in src_s)

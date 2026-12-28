@@ -70,7 +70,7 @@ kind, review, hashes = target(lid)
 if "--no-build" not in sys.argv:                       # the captures show the content as it is now, never an older preview
     r = subprocess.run([sys.executable, str(courses.ROOT / "scripts/build.py"), lid], cwd=courses.ROOT, capture_output=True, text=True)
     if r.returncode: sys.exit(f"build.py {lid} failed:\n{r.stdout[-800:]}{r.stderr[-800:]}")
-page_file = courses.ROOT / "preview" / ("ke" if courses.is_chemistry(lid) else SUB) / f"{lid}.html"   # a chemistry chapter's page is in ke/
+page_file = courses.ROOT / "preview" / SUB / ("ke" if courses.is_chemistry(lid) else "") / f"{lid}.html"   # a chemistry chapter's page is in ke/
 if not page_file.exists(): sys.exit(f"no built page for {lid}: run python scripts/build.py {lid}")   # preview/ only: site/ is built by CI, not by an agent (work queue 0g PR 2)
 
 

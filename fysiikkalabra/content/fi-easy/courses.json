@@ -217,5 +217,243 @@
       "fy8-15": "Standardimalli: perushiukkaset ja vuorovaikutukset",
       "fy8-16": "Maailmankaikkeuden kehitys"
     }
+  },
+  "_chemistry": {
+    "label": "Kemia",
+    "subtitle": "Lukion kemia",
+    "home_title": "Lukion kemiaa tutkimalla.",
+    "home_sub": "Lukion kemian moduulit KE1–KE7. Oppitunnit tulevat myöhemmin.",
+    "home_description": "Lukion kemian moduulit KE1–KE7. Oppitunnit tulevat myöhemmin.",
+    "course_description": "{{code}} {{title}}: lukion kemian moduulin oppitunnit, simulaatiot ja tehtävät. Suunnitteilla on {{n}} oppituntia.",
+    "contents": "Tärkeimmät sisällöt"
+  },
+  "KE1": {
+    "title": "Kemia ja minä",
+    "question": "Mitä arjen aineet ovat? Miten arvioidaan, ovatko ne turvallisia ja kuinka paljon niitä on?",
+    "tavoitteet": [
+      "saa kokemuksia, jotka herättävät ja lisäävät kiinnostusta kemiaan ja sen opiskeluun, ja tutustuu kemian alan ammatteihin ja jatko-opintoihin",
+      "saa valmiuksia osallistua keskusteluun kemiasta yhteiskunnassa ja osaa arvioida, voiko tietolähteeseen luottaa",
+      "oppii käyttämään jaksollista järjestelmää apuna, kun päättelee asioita kemiassa",
+      "osaa käyttää tietoa aineiden ominaisuuksista ja turvallisuudesta, kun tekee valintoja arjessa",
+      "osaa tutkia kokeellisesti, mitä seoksessa on ja mikä on pitoisuus, ja osaa huomioida työturvallisuuden."
+    ],
+    "keskeiset_sisallot": [
+      "arjen aineiden turvallisuuden arviointi ja kemian merkitys omassa elämässä",
+      "kemian merkitys työelämässä ja jatko-opinnoissa",
+      "jaksollinen järjestelmä ja atomin rakenne elektronikuorimallin avulla",
+      "puhtaat aineet, seokset ja erotusmenetelmät",
+      "ainemäärä ja konsentraatio"
+    ],
+    "themes": ["Kemia, turvallisuus ja jaksollinen järjestelmä", "Aineet, seokset ja ainemäärä"],
+    "lessons": {
+      "ke1-1": "Kemia omassa elämässä ja arjen aineiden turvallisuus",
+      "ke1-2": "Kemia työelämässä ja jatko-opinnoissa",
+      "ke1-3": "Atomin rakenne ja elektronikuorimalli",
+      "ke1-4": "Jaksollinen järjestelmä päättelyn apuna",
+      "ke1-5": "Puhtaat aineet ja seokset",
+      "ke1-6": "Erotusmenetelmät",
+      "ke1-7": "Ainemäärä ja moolimassa",
+      "ke1-8": "Pitoisuus: massaprosentti ja konsentraatio"
+    }
+  },
+  "KE2": {
+    "title": "Kemia ja kestävä tulevaisuus",
+    "question": "Miten aineen rakenne ja sidokset selittävät aineen ominaisuuksia?",
+    "tavoitteet": [
+      "saa kokemuksia, jotka herättävät ja lisäävät kiinnostusta kemiaan ja sen opiskeluun, ja tutustuu siihen, miten kemia auttaa elämään kestävästi",
+      "tutustuu siihen, millaista luonnontieteellinen tieto on, miten se kehittyy ja miten tietoa tuotetaan tieteellisesti",
+      "osaa tutkia aineen ominaisuuksia kokeellisesti",
+      "osaa käyttää aineen rakenteen malleja, kun vertaa aineiden ominaisuuksia",
+      "ymmärtää, että kemia tarjoaa yhdessä muiden luonnontieteiden kanssa ratkaisuja ympäristölle ja yhteiskunnalle."
+    ],
+    "keskeiset_sisallot": [
+      "tutustuminen esimerkkeihin siitä, miten luonnontieteet auttavat elämään kestävästi",
+      "aineen rakenteen mallit ja yhdisteen kaava",
+      "alkuaineiden ja yhdisteiden vahvat ja heikot sidokset sekä poolisuus",
+      "aineiden ominaisuuksien tutkiminen kokeellisesti ja selittäminen aineen rakenteen avulla"
+    ],
+    "themes": ["Aineen rakenteen mallit ja sidokset", "Luonnontieteellinen tieto ja kestävä elämäntapa"],
+    "lessons": {
+      "ke2-1": "Aineen rakenteen mallit ja yhdisteen kaava",
+      "ke2-2": "Ionisidos ja ioniyhdisteet",
+      "ke2-3": "Kovalenttinen sidos ja molekyylit",
+      "ke2-4": "Metallisidos ja metallien ominaisuudet",
+      "ke2-5": "Elektronegatiivisuus ja poolisuus",
+      "ke2-6": "Heikot sidokset ja aineen ominaisuudet",
+      "ke2-7": "Luonnontieteellinen tieto ja mallien kehittyminen",
+      "ke2-8": "Kemia auttaa elämään kestävästi"
+    }
+  },
+  "KE3": {
+    "title": "Molekyylit ja mallit",
+    "question": "Miten hiilen yhdisteiden rakenne saadaan selville? Mitä rakenne kertoo ominaisuuksista?",
+    "tavoitteet": [
+      "osaa käyttää tietoa hiilen yhdisteistä arkielämän ilmiöissä",
+      "osaa käyttää ainemäärän ja konsentraation käsitteitä",
+      "osaa tutkia hiilen yhdisteitä kokeellisesti ja erilaisilla malleilla",
+      "ymmärtää, että tieto hiiliyhdisteistä syntyy kokeista ja niihin liittyvästä mallintamisesta",
+      "osaa käyttää tietotekniikkaa mallintamisen apuna."
+    ],
+    "keskeiset_sisallot": [
+      "liuoksen valmistus ja laimentaminen sekä standardisuora, jolla määritetään pitoisuus",
+      "hiilivetyjen sekä hiilen happi- ja typpiyhdisteiden funktionaaliset ryhmät ja nimeämisen perusteet",
+      "hapettuminen ja pelkistyminen hiilen happiyhdisteissä",
+      "hiilen yhdisteiden rakenteiden mallintaminen ja ominaisuuksien selittäminen rakenteen avulla",
+      "suhdekaavan ja molekyylikaavan selvittäminen laskemalla sekä rakenneisomeria",
+      "kvanttimekaaninen atomimalli, hybridisaatio ja stereoisomeria hiiliyhdisteissä",
+      "tutustuminen siihen, mitä spektrit kertovat aineen rakenteesta"
+    ],
+    "themes": ["Liuokset ja pitoisuuden määrittäminen", "Hiilen yhdisteet", "Rakenne, mallit ja isomeria"],
+    "lessons": {
+      "ke3-1": "Liuoksen valmistaminen ja laimentaminen",
+      "ke3-2": "Standardisuora ja pitoisuuden määrittäminen",
+      "ke3-3": "Hiili ja hiilivedyt",
+      "ke3-4": "Funktionaaliset ryhmät ja nimeämisen perusteet",
+      "ke3-5": "Alkoholit, fenolit ja eetterit",
+      "ke3-6": "Aldehydit ja ketonit",
+      "ke3-7": "Karboksyylihapot ja esterit",
+      "ke3-8": "Amiinit ja amidit",
+      "ke3-9": "Hapettuminen ja pelkistyminen hiilen happiyhdisteissä",
+      "ke3-10": "Rakenteiden mallintaminen ja ominaisuuksien selittäminen",
+      "ke3-11": "Suhdekaava ja molekyylikaava",
+      "ke3-12": "Rakenneisomeria",
+      "ke3-13": "Kvanttimekaaninen atomimalli ja orbitaalit",
+      "ke3-14": "Hybridisaatio ja molekyylin muoto",
+      "ke3-15": "Stereoisomeria",
+      "ke3-16": "Spektrit ja aineen rakenne"
+    }
+  },
+  "KE4": {
+    "title": "Kemiallinen reaktio",
+    "question": "Mitä aineille tapahtuu kemiallisessa reaktiossa? Kuinka paljon tuotetta syntyy?",
+    "tavoitteet": [
+      "saa kokonaiskuvan siitä, millaisia kemiallisia reaktioita on ja mitä ne merkitsevät ympäristössämme",
+      "osaa käyttää reaktioihin liittyviä käsitteitä arjen, ympäristön ja yhteiskunnan ilmiöissä sekä nykytekniikan sovelluksissa",
+      "osaa tutkia kemiallisia reaktioita kokeellisesti ja erilaisilla malleilla",
+      "ymmärtää, miksi on tärkeää, että aine ei häviä reaktiossa."
+    ],
+    "keskeiset_sisallot": [
+      "reaktioiden tutkiminen kokeellisesti sekä tulosten käsittely, tulkinta ja esittäminen",
+      "kemiallisen reaktion merkitseminen ja tasapainottaminen, reaktiotuotteiden kaavat ja nimet",
+      "saanto ja rajoittava tekijä kemiallisessa reaktiossa",
+      "ideaalikaasun tilanyhtälö ja ainemäärä",
+      "saostumis- ja hajoamisreaktio, palamisreaktio",
+      "protolyysi, neutraloituminen ja titraus analyysimenetelmänä",
+      "additio, eliminaatio, substituutio, kondensaatio ja hydrolyysi hiiliyhdisteissä sekä tavallisimpien biomolekyylien muodostuminen",
+      "polymeroitumisreaktiot, polymeerien ominaisuudet, käyttö ja elinkaari"
+    ],
+    "themes": ["Reaktioyhtälö ja reaktion laskut", "Epäorgaaniset reaktiot", "Hiiliyhdisteiden reaktiot ja polymeerit"],
+    "lessons": {
+      "ke4-1": "Kemiallinen reaktio ja sen tutkiminen",
+      "ke4-2": "Reaktioyhtälö ja sen tasapainottaminen",
+      "ke4-3": "Ainemäärät reaktiossa: aine ei häviä",
+      "ke4-4": "Rajoittava tekijä",
+      "ke4-5": "Saanto",
+      "ke4-6": "Ideaalikaasun tilanyhtälö ja ainemäärä",
+      "ke4-7": "Saostumisreaktiot",
+      "ke4-8": "Hajoamis- ja palamisreaktiot",
+      "ke4-9": "Protolyysi ja neutraloituminen",
+      "ke4-10": "Titraus analyysimenetelmänä",
+      "ke4-11": "Additio ja eliminaatio",
+      "ke4-12": "Substituutio",
+      "ke4-13": "Kondensaatio ja hydrolyysi",
+      "ke4-14": "Biomolekyylien muodostuminen",
+      "ke4-15": "Polymeroitumisreaktiot",
+      "ke4-16": "Polymeerien ominaisuudet, käyttö ja elinkaari"
+    }
+  },
+  "KE5": {
+    "title": "Kemiallinen energia ja kiertotalous",
+    "question": "Miten kemiallista energiaa vapautuu? Miten sitä varastoidaan ja käytetään?",
+    "tavoitteet": [
+      "ymmärtää, miten kemiallista energiaa varastoidaan ja käytetään, ja osaa perustella mielipiteensä keskustelussa energiaratkaisuista",
+      "ymmärtää, että energia ei häviä, ja ymmärtää energian muutokset kemiallisissa reaktioissa",
+      "tuntee tärkeiden metallien ominaisuuksia sekä niiden valmistuksen, jalostuksen ja ympäristövaikutukset",
+      "osaa tutkia sähkökemian ilmiöitä kokeellisesti ja kuvata niitä malleilla",
+      "tuntee yhteiskunnalle tärkeiden metallien kierrätyksen ja kiertotalouden periaatteet ja ratkaisuja."
+    ],
+    "keskeiset_sisallot": [
+      "reaktiossa sitoutuva tai vapautuva energia muodostumisentalpioiden, sidosenergioiden ja Hessin lain avulla",
+      "reaktiosarja- ja seoslaskujen periaatteet",
+      "hapetusluvut ja hapettumis-pelkistymisreaktiot",
+      "metallien ominaisuuksia ja käyttökohteita, valmistus ja jalostus sekä metallien riittävyys ja kierrätys",
+      "sähkökemian tärkeimmät periaatteet: jännitesarja, normaalipotentiaali, kemiallinen pari, elektrolyysi ja kemiallisen energian varastointi",
+      "tutustuminen luonnontieteelliseen tutkimukseen tai tutkimuksen tai ongelmanratkaisun ideointi ja suunnittelu"
+    ],
+    "themes": ["Reaktion energia", "Hapettuminen, pelkistyminen ja sähkökemia", "Laskut, metallit ja kiertotalous"],
+    "lessons": {
+      "ke5-1": "Energian muutokset kemiallisessa reaktiossa",
+      "ke5-2": "Hessin laki",
+      "ke5-3": "Muodostumisentalpia ja reaktioentalpia",
+      "ke5-4": "Sidosenergiat",
+      "ke5-5": "Hapetusluvut",
+      "ke5-6": "Hapettumis-pelkistymisreaktiot ja niiden tasapainottaminen",
+      "ke5-7": "Metallien jännitesarja",
+      "ke5-8": "Kemiallinen pari ja normaalipotentiaali",
+      "ke5-9": "Elektrolyysi",
+      "ke5-10": "Sähkökemian laskut",
+      "ke5-11": "Kemiallisen energian varastointi: paristot, akut ja polttokennot",
+      "ke5-12": "Reaktiosarjalaskut",
+      "ke5-13": "Seoslaskut",
+      "ke5-14": "Metallien ominaisuudet, valmistus ja jalostus",
+      "ke5-15": "Metallien riittävyys, kierrätys ja kiertotalous",
+      "ke5-16": "Luonnontieteellinen tutkimus: ideointi ja suunnittelu"
+    }
+  },
+  "KE6": {
+    "title": "Kemiallinen tasapaino",
+    "question": "Miksi reaktio ei aina etene loppuun? Miten tasapainoon voi vaikuttaa?",
+    "tavoitteet": [
+      "tunnistaa, miten kemia auttaa ratkaisemaan terveyteen ja ympäristöön liittyviä ongelmia",
+      "osaa tutkia kokeellisesti reaktionopeuden ja kemiallisen tasapainon ilmiöitä",
+      "osaa käyttää laskuja ja kuvaajia, kun kuvaa, selittää ja ennustaa reaktionopeutta ja tasapainoa",
+      "osaa esittää tutkimustuloksia kuvaajina ja arvioida tuloksia ja tutkimusta",
+      "tutustuu tasapainoreaktioihin teollisuudessa ja luonnossa ja niiden merkitykseen."
+    ],
+    "keskeiset_sisallot": [
+      "kemiallisen reaktion nopeus ja siihen vaikuttavat tekijät",
+      "homogeeninen tasapaino konsentraatioiden avulla, ilman laskuja ja laskemalla, sekä tasapainotilaan vaikuttaminen",
+      "hapot ja emäkset ja niihin liittyvät käsitteet sekä palamistuotteiden reaktiot vedessä",
+      "happo-emästasapainon laskeminen",
+      "puskuriliuosten toiminta sekä elimistön ja luonnon puskurisysteemit ilman laskuja",
+      "reaktionopeuden ja tasapainon ilmiöiden tutkiminen kokeellisesti sekä mallintaminen ja analysointi kuvaajina tietokoneohjelmalla",
+      "tutustuminen siihen, miten kemia voi auttaa jonkin terveys- tai ympäristöongelman ratkaisemisessa"
+    ],
+    "themes": ["Reaktionopeus ja tasapaino", "Hapot ja emäkset", "Tutkimus ja sovellukset"],
+    "lessons": {
+      "ke6-1": "Reaktionopeus",
+      "ke6-2": "Reaktionopeuteen vaikuttavat tekijät",
+      "ke6-3": "Tasapainoreaktio ja tasapainotila",
+      "ke6-4": "Tasapainovakio",
+      "ke6-5": "Tasapainokonsentraatioiden laskeminen",
+      "ke6-6": "Tasapainotilaan vaikuttaminen",
+      "ke6-7": "Hapot ja emäkset",
+      "ke6-8": "Veden autoprotolyysi ja pH",
+      "ke6-9": "Vahvat hapot ja emäkset",
+      "ke6-10": "Heikot hapot ja emäkset",
+      "ke6-11": "Palamistuotteiden reaktiot vedessä",
+      "ke6-12": "Puskuriliuokset",
+      "ke6-13": "Titrauskäyrät",
+      "ke6-14": "Reaktionopeuden ja tasapainon tutkiminen ja kuvaajat",
+      "ke6-15": "Tasapainoreaktiot teollisuudessa ja luonnossa",
+      "ke6-16": "Kemia auttaa ratkaisemaan terveys- ja ympäristöongelmia"
+    }
+  },
+  "KE7": {
+    "title": "Kemian ylioppilaskertaus",
+    "question": "Kertaa, yhdistä asioita ja harjoittele koetta varten.",
+    "themes": ["Koe ja vastaaminen", "Kertaus aiheittain", "Koeharjoittelu"],
+    "lessons": {
+      "ke7-1": "Ylioppilaskoe ja vastaaminen kokeessa",
+      "ke7-2": "Aineen rakenne, sidokset ja ominaisuudet",
+      "ke7-3": "Ainemäärä, liuokset ja pitoisuuden määrittäminen",
+      "ke7-4": "Hiilen yhdisteet ja niiden rakenne",
+      "ke7-5": "Reaktioyhtälö, stoikiometria ja titraus",
+      "ke7-6": "Orgaaniset reaktiot, biomolekyylit ja polymeerit",
+      "ke7-7": "Energia ja sähkökemia",
+      "ke7-8": "Reaktionopeus, tasapaino, hapot ja emäkset",
+      "ke7-9": "Kokeellisuus ja aineistotehtävät",
+      "ke7-10": "Harjoituskoe"
+    }
   }
 }

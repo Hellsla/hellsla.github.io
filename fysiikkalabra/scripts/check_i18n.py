@@ -9,6 +9,8 @@ Finnish (fi) is the source. For every other language, lang/<lang>.json and conte
 
   lang/<lang>.json      every key of lang/fi.json, with the same {{placeholders}} (i18n.check)
   courses.json          content/<lang>/courses.json names every module of curriculum.json and every lesson slot
+  chemistry             when courses.json has "_chemistry": its page texts and every KE module of kemia/curriculum.json
+                        (title, question, goals, core contents, themes, lesson titles; scripts/kemia.py)
   a lesson's folder     content/<lang>/<COURSE>/<id>/ has the text files its Finnish folder has; meta.json,
                         exercises.json, exit-ticket.json and inquiry.json are the Finnish data with only the
                         texts translated: the same keys, list lengths, ids, answers, units, tolerances, correct
@@ -29,7 +31,7 @@ Exit 1 on any error."""
 import json, re, subprocess, sys, pathlib
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import courses, i18n, inquiry, kaavat, needs
+import courses, i18n, inquiry, kaavat, kemia, needs
 
 ROOT = courses.ROOT
 TEXT_KEYS = {"text", "reason_prompt", "pending", "detail", "q", "a", "title", "question", "prompt", "feedback", "model", "hint", "hints", "howto", "calc", "label",
@@ -289,6 +291,7 @@ def check_language(lang):
         if len(mod.get("tavoitteet", [])) != len(cur[code].get("tavoitteet", [])): errs.append(f"content/{lang}/courses.json: {code} tavoitteet: {len(mod.get('tavoitteet', []))} of {len(cur[code].get('tavoitteet', []))}")
         missing = [l["id"] for l in cur[code].get("lessons", []) if l["id"] not in mod.get("lessons", {})]
         if missing: errs.append(f"content/{lang}/courses.json: {code} has no title for {', '.join(missing)}")
+    check_chemistry(lang, tr, errs, notes)
     for fi in courses.lessons():
         t = courses.translation(fi, lang)
         if not (t / "meta.json").exists(): notes.append(fi.name); continue
@@ -300,6 +303,29 @@ def check_language(lang):
     for uid in done: check_unit(uid, lang, errs)
     notes += todo
     return errs, notes
+
+
+def check_chemistry(lang, tr, errs, notes):
+    """content/<lang>/courses.json of the chemistry pages (scripts/kemia.py): a language has them whole or not at all."""
+    cur = courses.chemistry()
+    if not cur: return
+    if not kemia.translated(tr, lang): notes.append("chemistry"); return
+    where = f"content/{lang}/courses.json"
+    errs += [f"{where}: {kemia.TR_SITE}.{k} is missing" for k in kemia.SITE_TEXTS if not str(tr[kemia.TR_SITE].get(k, "")).strip()]
+    for k in kemia.SITE_TEXTS:
+        fi, other = cur["_site"].get(k, ""), tr[kemia.TR_SITE].get(k, "")
+        if set(PLACEHOLDER.findall(fi)) != set(PLACEHOLDER.findall(other)): errs.append(f"{where}: {kemia.TR_SITE}.{k}: placeholders differ from Finnish")
+    for code, m in kemia.modules(cur):
+        mine = tr.get(code, {})
+        for k in kemia.TRANSLATED:
+            if k not in m: continue
+            a, b = m[k], mine.get(k)
+            if k == "lessons":
+                missing = [l["id"] for l in a if not str((b or {}).get(l["id"], "")).strip()]
+                if missing: errs.append(f"{where}: {code} has no title for {', '.join(missing)}")
+            elif isinstance(a, list):
+                if len(b or []) != len(a): errs.append(f"{where}: {code} {k}: {len(b or [])} of {len(a)}")
+            elif not str(b or "").strip(): errs.append(f"{where}: {code} has no {k}")
 
 
 def check_one(lid, lang):

@@ -1130,16 +1130,18 @@ def link_languages():
     if len(LANGS) < 2: return
     for lang in LANGS:
         here = i18n.T(lang)
-        for f in OUTS[lang].glob("*.html"):
+        for f, sub in [(f, sub) for sub in ("", kemia.FOLDER) for f in (OUTS[lang] / sub).glob("*.html")]:
+            dirs = {l: OUTS[l] / sub for l in LANGS}
             def control(m):
                 items = []
                 for other in LANGS:
                     if other == lang: continue
                     there = i18n.T(other); name = m.group(1); note = ""
-                    if (OUTS[other] / name).is_file(): target = name
+                    if sub and not (dirs[other] / "index.html").is_file(): continue   # no chemistry in that language: not offered
+                    if (dirs[other] / name).is_file(): target = name
                     else:
                         module = name.split("-")[0].upper() + ".html"; key = "site.lang_unavailable"
-                        if (OUTS[other] / module).is_file(): target = f"{module}#unavailable-{name[:-5]}"
+                        if (dirs[other] / module).is_file(): target = f"{module}#unavailable-{name[:-5]}"
                         else:                    # a local course (or its investigation) this language lacks: the course's front page note
                             home = (OUTS[other] / "index.html").read_text()
                             guide = (("FY10",) if name.startswith("tvt-") else ())   # a TVT-ohje: its course's note (the guides are FY10's, as below)
@@ -1147,18 +1149,19 @@ def link_languages():
                             target = "index.html" + (f"#unavailable-{ids[0]}" if ids else "")
                             key = "site.lang_unavailable_home"
                         note = f'<span class="lang-note" id="lang-note-{other}">{esc(here(key))}</span>'
-                    href = os.path.relpath(OUTS[other] / target.split("#")[0], OUTS[lang]).replace(os.sep, "/") + ("#" + target.split("#")[1] if "#" in target else "")
+                    href = os.path.relpath(dirs[other] / target.split("#")[0], dirs[lang]).replace(os.sep, "/") + ("#" + target.split("#")[1] if "#" in target else "")
                     described = f' aria-describedby="lang-note-{other}"' if note else ""
                     items.append(f'<li><a class="lang" href="{href}" hreflang="{there("format.html_lang")}" lang="{there("format.html_lang")}"{described}>'
                                  f'{esc(there("format.language_name"))}</a>{note}</li>')
+                if not items: return ""
                 return (f'<details class="lang-menu"><summary><span class="visually-hidden">{esc(here("site.language"))}: </span>'
                         f'<span class="lang-current"{" data-long" if len(here("format.language_name")) > 6 else ""}>{esc(here("format.language_name"))}</span></summary>'
                         f'<ul class="lang-list" aria-label="{esc(here("site.language_choose"))}">{"".join(items)}</ul></details>')
             html = re.sub(r"<!--fl-languages:([\w.-]+)-->", control, f.read_text())
             if lang != i18n.SOURCE:   # a link in the text to a page only the source language has (FY10's investigations from FY9): that page
-                src = OUTS[i18n.SOURCE]
-                html = re.sub(r'\bhref="([\w.-]+\.html)([#?][^"]*)?"', lambda m: m.group(0) if (OUTS[lang] / m.group(1)).is_file() or not (src / m.group(1)).is_file()
-                              else f'href="{os.path.relpath(src / m.group(1), OUTS[lang]).replace(os.sep, "/")}{m.group(2) or ""}"', html)
+                src = dirs[i18n.SOURCE]
+                html = re.sub(r'\bhref="([\w.-]+\.html)([#?][^"]*)?"', lambda m: m.group(0) if (dirs[lang] / m.group(1)).is_file() or not (src / m.group(1)).is_file()
+                              else f'href="{os.path.relpath(src / m.group(1), dirs[lang]).replace(os.sep, "/")}{m.group(2) or ""}"', html)
             f.write_text(html)
 
 
@@ -1492,8 +1495,8 @@ def build_language(lang):
     for folder in courses.lessons(lang=lang):
         meta = json.loads((folder / "meta.json").read_text())
         if only and meta["id"] != only: continue
-        ke = courses.is_chemistry(meta["id"])            # a chemistry chapter: Finnish only, its page in site/ke/ (scripts/kemia.py)
-        if ke and lang != i18n.SOURCE: continue
+        ke = courses.is_chemistry(meta["id"])            # a chemistry chapter: its page in site/ke/, site/<lang>/ke/ (scripts/kemia.py)
+        if ke and not kemia.translated(COURSES, lang): continue   # no chemistry pages in this language yet (content/<lang>/courses.json)
         try: rs = review_status(folder)
         except ValueError as e: sys.exit(str(e))
         meta["state"] = rs["state"]; states[meta["id"]] = rs
@@ -1614,7 +1617,6 @@ def build_language(lang):
         cards[meta["id"]] = chapter_card(html)
         print("built", meta["id"], f"({meta['state']})")
 
-    if lang == i18n.SOURCE: KE_BUILT.update(ke_built); KE_CARDS.update(cards)
     fbdspec.SYMBOLS = {}                                                           # the pages after the lessons: specs as written
     # Theme paths (scripts/polku.py, work queue 88.6): cards of the chapter pages above and a transfer question; published when
     # the path's own three reviews pass, linked from its course's page. A one-lesson preview builds none (its chapters are not built).
@@ -2118,6 +2120,10 @@ def build_language(lang):
                 why = ", ".join(f"{n}={v}" for n, v in states[lid]["reports"].items() if v != "missing") or "no reports"
                 removed.append(lid if lang == i18n.SOURCE else f"{lang}/{lid}")
                 print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} {old_page.relative_to(LIVE)} is on the live site but its reviews are not current ({why}); this build removes it")
+    # Kemia (teacher 2026-12-28, scripts/kemia.py, docs/KEMIA_PLAN.md): the chemistry front page and the module pages KE1-KE7 from
+    # kemia/curriculum.json with the physics pages' template and parts; a chapter is linked once it is published and "tulossa"
+    # until then; a preview has the pages too. Another language has them once its courses.json has "_chemistry".
+    expected.extend(kemia.build(sys.modules[__name__], SITE, lang, ke_built, cards))
     pre = out.relative_to(SITE).as_posix() + "/" if out != SITE else ""
     expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built + pankki_built
                     + [f"{u}.html" for u, ls in unit_pub.items() if lang in ls and not only])
@@ -2133,7 +2139,6 @@ def build_language(lang):
 if concept_cards.errors(): sys.exit("\n".join(["ERROR: concept cards (scripts/concept_cards.py):"] + concept_cards.errors()))
 LANGS = i18n.languages()                          # fi at site/, every other language at site/<lang>/
 OUTS = {lang: SITE if lang == i18n.SOURCE else SITE / lang for lang in LANGS}
-KE_BUILT, KE_CARDS = {}, {}   # the built chemistry chapters and their cards, for the pages of site/ke/ below
 for lang in LANGS: build_language(lang)
 # Installable site (work queue 17a PR 2): one manifest per language, in that language's folder, so start_url is its front page and
 # the scope its folder. Names are the interface strings the pages already show; the icons are made from the symbol (scripts/brand_icons.py).
@@ -2148,10 +2153,6 @@ for lang in LANGS:
         ensure_ascii=False, indent=2) + "\n")
 link_languages()
 i18n.set_lang(i18n.SOURCE)
-# Kemia (teacher 2026-12-28, scripts/kemia.py, docs/KEMIA_PLAN.md): ruukkilab.fi/ke, the chemistry front page and the module pages KE1-KE7 from
-# kemia/curriculum.json with the physics pages' template and parts; Finnish only, a chapter is linked once it is published and "tulossa"
-# until then; a preview has the pages too.
-expected += kemia.build(sys.modules[__name__], SITE, KE_BUILT, KE_CARDS)
 # Cache busting (teacher 2026-11-03: a page fetched just after a deploy showed new HTML with yesterday's cached site.css):
 # every link to a shared stylesheet or script carries ?v=<first 8 hex of its SHA-256>, so a changed file is a new URL.
 SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js")
