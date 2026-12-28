@@ -178,3 +178,8 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 
 ## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
 - 120.2 Muut FY14- ja TSC-oppitunnit samalla tavalla erissä (mallit B 1124; FY14:n erä 1 B 1131). Kunkin erän kalvot ja termit opettajalle ennen julkaisua.
+
+## 123. Tokenikulutus: mittari ja istuntojen kevennys (opettaja 2026-12-28 "Kirjaa työjonoon"; arvio `docs/audits/2026-12-28-tokenikulutus/README.md`)
+- 123.1 Mittari (jaettu `scripts/usage.py`, `.claude/commands/`; yksin): `collect` kirjaa monen luvun istunnossa koko istunnon kertymän jokaiselle luvulle (raakasumma 7 570 $, oikaistuna noin 3 000 $) eikä kata muita kuin `/lesson`-ajoja. Korjaus: pääistunnon osuus kirjataan kerran tai jaetaan lukujen kesken; PR:n Kulutus-osioon ja koordinaattorin yhdistämiskirjaukseen istunnon oma laskuri (`get_session` → `external_metadata.usage`); `lesson.md`:n budjetti mitataan käsitellyistä tokeneista, ei loppukontekstien summasta. Regressiotesti kertymäriveille.
+- 123.2 Koordinaattorin kevennys, ehdotus opettajalle (muuttaa juuren `CLAUDE.md`:tä; ei toteuteta ennen hyväksyntää): malli (Opus 5.6 noin 166 $/päivä, edellinen Sonnet 5.5 noin 28 $/päivä), kontekstin yläraja noin 100 000 tokenia ja sen jälkeen uusi istunto luovutusmuistiolla, herätysten kokoaminen eriin.
+- 123.3 Työistunnon pituus, ehdotus opettajalle (juuren `CLAUDE.md` sääntö 7 ja komennot): istunto päättyy PR:ään; CI:n, junan tai hyväksynnän jälkeinen korjaus uuteen lyhyeen istuntoon; yli 150 000 tokenin konteksti on merkki luovuttaa työ; yksi istunto, yksi haara.
