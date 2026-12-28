@@ -272,5 +272,6 @@
   "neutron-capture": {"en": "neutron capture", "fi": "neutronisieppaus"},
   "expansion": {"en": "expansion", "fi": "laajeneminen", "match": "expansion|expanding"},
   "internal-energy": {"en": "internal energy", "fi": "sisäenergia"},
-  "speed-of-light": {"en": "speed of light", "fi": "valon nopeus"}
+  "speed-of-light": {"en": "speed of light", "fi": "valon nopeus"},
+
 }
