@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["nucleus"], ["nucleon"], ["isotope"], ["strong-force"]],
+  "why": [["nucleus"], ["proton"]],
+  "inside": [["nucleon"], ["electron"], ["atomic-mass-unit", "g2"]],
+  "neutron-predict": [["hydrogen"], ["proton"], ["neutron"]],
+  "notation": [["atomic-number"], ["neutron-number", "g1"], ["mass-number", "g2"]],
+  "isotopes": [["isotope"], ["tritium", "g1"], ["radioactive", "g2"], ["half-life", "g3"]],
+  "glue-predict": [["repulsion"], ["proton"]],
+  "strong": [["strong-force"], ["nucleon"], ["range-of-force", "g1"]],
+  "heavy-predict": [["neutron-number"], ["atomic-number"]],
+  "nz": [["neutron-number"], ["stable"]],
+  "reach": [["strong-force"], ["repulsion", "g1"], ["neutron", "g2"], ["stable", "g2"]],
+  "example": [["mass-number"], ["density"], ["radius"]],
+  "solution": [["radius"], ["density"]],
+  "find-error": [["mass-number"], ["neutron-number"]],
+  "same-a": [["isotope"], ["tritium"]],
+  "back": [["strong-force", "g1"], ["repulsion", "g2"], ["fusion", "g2"]]
+}}

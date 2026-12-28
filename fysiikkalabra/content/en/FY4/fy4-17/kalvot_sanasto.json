@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["buoyant-force"], ["archimedes"], ["floating"], ["sinking"]],
+    "simu": [["floating"], ["sinking"]],
+    "ennuste": [["weight"], ["buoyant-force"]],
+    "noste": [["pressure", "left2"], ["buoyant-force", "left4"]],
+    "arkhimedes": [["archimedes"], ["buoyant-force"], ["density", "left3"]],
+    "syvyys": [["buoyant-force"], ["pressure", "eq"]],
+    "saanto": [["weight"], ["buoyant-force"], ["sinking", "left2"], ["floating", "left4"]],
+    "kelluva": [["floating"], ["weight"], ["buoyant-force"], ["density", "left5"]],
+    "esim1": [["floating"], ["density"]],
+    "ratk1": [["weight", "left1"], ["buoyant-force", "left1"]],
+    "laiva": [["floating"], ["sinking"], ["density", "left3"]],
+    "ilma": [["buoyant-force"], ["density"], ["weight", "left2"]],
+    "lanka": [["string"], ["weight", "left4"], ["spring-scale", "left4"]],
+    "simu2": [["floating"]],
+    "kertaus": [["floating"], ["sinking"], ["density", "left2"], ["buoyant-force", "q2"]]
+  }
+}

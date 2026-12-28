@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["acceleration"], ["tv-graph"], ["free-fall"]],
+    "karry": [["velocity"], ["acceleration"]],
+    "lakipiste": [["acceleration"], ["velocity", "left3"], ["air-resistance"]],
+    "kiihtyvyys": [["acceleration"], ["velocity"], ["average-acceleration", "left3"]],
+    "etumerkki": [["velocity", "kasvaa"], ["acceleration"], ["speed-magnitude", "kasvaa"]],
+    "tvkuvaaja": [["tv-graph"], ["uniformly-accelerated"], ["slope", "a"]],
+    "tangentti": [["slope"], ["average-velocity", "left1"], ["instantaneous-velocity", "tan"], ["tangent", "tan"]],
+    "yhtalot": [["displacement-work", "left4"], ["uniformly-accelerated"]],
+    "kaanto": [["velocity"], ["acceleration"]],
+    "pudotus": [["free-fall"], ["air-resistance"], ["free-fall-acceleration", "left2"]],
+    "heitto": [["velocity", "right2"], ["acceleration", "right3"]],
+    "sovitus": [["free-fall-acceleration"], ["position"]],
+    "esim1": [["acceleration"], ["velocity"]],
+    "ratk1": [["acceleration", "left1"], ["velocity", "left6"]],
+    "silta": [["air-resistance"], ["velocity", "left4"]],
+    "kertaus": [["air-resistance", "left1"], ["velocity", "left1"], ["average-velocity", "left2"]]
+  }
+}

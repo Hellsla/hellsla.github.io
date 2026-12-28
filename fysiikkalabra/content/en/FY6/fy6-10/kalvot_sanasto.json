@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["electric-charge"], ["elementary-charge"], ["conservation-of-charge"], ["coulombs-law"]],
+    "herata": [["rubbing"]],
+    "varaus": [["electric-charge"], ["elementary-charge"], ["electron"]],
+    "hankaus": [["rubbing", "right2"], ["electron", "right2"]],
+    "sailyminen": [["isolated-system"], ["induction-charging", "left3"], ["conservation-of-charge"]],
+    "seina": [["charge"]],
+    "influenssi": [["conductor-material", "right1"], ["insulator", "right2"], ["polarised", "right2"], ["free-electron", "right1"]],
+    "kipina": [["charge", "right1"], ["electric-current-sahkovirta", "right3"]],
+    "kentta": [["field-line", "right1"], ["test-charge", "right1"]],
+    "ennuste": [["charge"]],
+    "etaisyys": [["force"]],
+    "coulomb": [["coulombs-law"], ["point-charge", "left4"], ["action-reaction", "left6"]],
+    "vastavoima": [["charge"]],
+    "esim": [["electric-force"]],
+    "ratk": [["coulombs-law", "left3"], ["point-charge", "left3"]],
+    "kolme": [["net-force"]]
+  }
+}

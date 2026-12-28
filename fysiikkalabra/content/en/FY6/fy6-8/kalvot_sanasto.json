@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["source-voltage"], ["internal-resistance"], ["terminal-voltage"], ["short-circuit"]],
+    "miksi": [["headlights"]],
+    "ennuste1": [["terminal-voltage"], ["electric-current-sahkovirta"]],
+    "koe1": [["load-resistance"]],
+    "malli": [["ideal-source"], ["source-voltage", "left2"], ["internal-resistance", "left3"], ["terminal-voltage", "left4"]],
+    "potentiaali": [["potential"], ["source-voltage"], ["internal-resistance", "right2"]],
+    "kaavat": [["terminal-voltage"]],
+    "oikosulku": [["short-circuit"], ["internal-energy", "left3"]],
+    "kuvaaja": [["slope", "left4"], ["terminal-voltage"]],
+    "mittari": [["voltmeter"], ["internal-resistance", "left4"]],
+    "esim": [["internal-resistance"], ["terminal"], ["short-circuit-current"]],
+    "ratk": [["terminal-voltage", "left2"], ["short-circuit", "left5"]],
+    "ennuste2": [["in-parallel"]],
+    "koe2": [["in-series"], ["in-parallel"]],
+    "kytkennat": [["in-series"], ["source-voltage"], ["internal-resistance"], ["in-parallel", "left3"]],
+    "ajovalot": [["starter-motor"], ["terminal-voltage", "left3"], ["headlights"]]
+  }
+}

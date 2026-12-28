@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["boyles-law"], ["temperature"]],
+    "pussi": [],
+    "ennuste": [["pressure"], ["temperature"]],
+    "mikromalli": [["pressure"], ["particle"], ["collision"]],
+    "tilanmuutos": [["gas-state-change", "left2"], ["pressure"], ["volume"], ["temperature"]],
+    "boyle": [["boyles-law"], ["inversely-proportional", "left2"], ["total-pressure", "left4"]],
+    "todennus": [["inversely-proportional"], ["measurement-uncertainty", "right3"], ["slope", "right3"]],
+    "simulaatio": [],
+    "esim1": [["pressure"], ["volume"]],
+    "ratk1": [["boyles-law", "left1"]],
+    "lammitys": [["pressure", "left4"], ["volume", "left4"]],
+    "kelvin": [["isobaric"], ["isochoric", "left3"], ["dilute-gas", "left5"]],
+    "kaksinkert": [["pressure"]],
+    "nollapiste": [["dilute-gas"], ["absolute-zero", "left2"]],
+    "pallo": [["pressure", "left2"]],
+    "kooste": []
+  }
+}

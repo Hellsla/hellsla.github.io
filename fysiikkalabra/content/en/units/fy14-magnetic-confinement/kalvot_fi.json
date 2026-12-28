@@ -1,0 +1,414 @@
+{
+ "title": "Varatut hiukkaset ja magneettinen koossapito",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 2.4",
+   "fig": "fy14-magnetic-confinement/hero",
+   "keys": [
+    "**Magneettinen voima** liikkuvaan varaukseen",
+    "Ympyrät, **ruuviviivat** ja **magneettiset peilit**",
+    "Miksi **rengaskaan** ei riitä"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Näkymätön seinä",
+   "left": [
+    {
+     "p": "Fuusio**plasma** on noin $1.5 \\cdot 10^{8}\\,\\text{K}$. Jopa volframi sulaa noin $3400\\,{}^\\circ\\text{C}$:ssa.",
+     "f": false
+    },
+    {
+     "fig": "fy14-magnetic-confinement/hero",
+     "f": false
+    },
+    {
+     "p": "**Miten magneettikenttä voi pitää sen irti seinistä?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Varatut hiukkaset tuntevat magneettisia voimia. Kerää ensimmäiset ajatukset."
+  },
+  {
+   "type": "ennusta",
+   "id": "field-predict",
+   "title": "Voimakkaampi kenttä",
+   "left": [
+    {
+     "p": "Protoni liikkuu **kentässä** kohtisuoraan, $2.0 \\cdot 10^{6}\\,\\text{m/s}$. Kenttä kaksinkertaistuu. Miten säteelle käy?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/orbit0",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Se kaksinkertaistuu."
+      },
+      {
+       "text": "Se puolittuu.",
+       "right": true
+      },
+      {
+       "text": "Se pysyy samana."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Noin $20.9\\,\\text{mm}$ muuttuu $10.4\\,\\text{mm}$:ksi.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lorentz",
+   "title": "Magneettinen voima",
+   "left": [
+    {
+     "p": "Se vaikuttaa vain **liikkuvaan** varaukseen: **Lorentzin voima**.",
+     "f": false
+    },
+    {
+     "math": "F = |q|vB\\sin\\alpha",
+     "f": false
+    },
+    {
+     "p": "Aina **kohtisuorassa** nopeutta $\\overline{v}$ ja kenttää $\\overline{B}$ vastaan.",
+     "f": "g1"
+    },
+    {
+     "p": "Se ei tee työtä: **vauhti** ei muutu.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lorentz",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "α on nopeuden ja kentän välinen kulma. Positiiviselle varaukselle oikean käden sääntö; negatiivista varausta voima työntää vastakkaiseen suuntaan."
+  },
+  {
+   "type": "pohdi",
+   "id": "along",
+   "title": "Kentän suuntaan",
+   "left": [
+    {
+     "p": "Protoni liikkuu täsmälleen **kenttäviivan** suuntaan. Mikä voima siihen vaikuttaa?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/along",
+     "f": false
+    },
+    {
+     "p": "Nolla: kentän suunnassa $\\alpha = 0$, joten $\\sin\\alpha = 0$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "orbit",
+   "title": "Säde ja jaksonaika",
+   "left": [
+    {
+     "p": "Homogeenisessa kentässä kohtisuoraan liikkuva hiukkanen kulkee **ympyrärataa**.",
+     "f": false
+    },
+    {
+     "math": "r = \\frac{mv}{|q|B}",
+     "f": "g1"
+    },
+    {
+     "math": "T = \\frac{2\\pi m}{|q|B}",
+     "f": "g2"
+    },
+    {
+     "p": "$T$ ei riipu vauhdista.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/period",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Sädettä r kutsutaan gyrosäteeksi: voimakkaampi kenttä antaa pienemmän ympyrän."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Deuteroni tokamakissa",
+   "left": [
+    {
+     "p": "Deuteroni liikkuu nopeudella $1.0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan kenttää $B = 5.0\\,\\text{T}$ vastaan.",
+     "f": false
+    },
+    {
+     "p": "$m = 3.344 \\cdot 10^{-27}\\,\\text{kg}$, $q = e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Laske $r$ ja $T$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/deut",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "Magneettinen voima on keskeisvoima: |q|vB = mv²/r."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Muutama millimetri",
+   "left": [
+    {
+     "math": "r = \\frac{mv}{|q|B}",
+     "f": false
+    },
+    {
+     "math": "r = \\frac{3{,}344 \\cdot 10^{-27}\\,\\text{kg} \\cdot 1{,}0 \\cdot 10^{6}\\,\\text{m/s}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 5{,}0\\,\\text{T}} = 4{,}17\\,\\text{mm}",
+     "f": "g1"
+    },
+    {
+     "math": "T = \\frac{2\\pi m}{|q|B} = 2{,}62 \\cdot 10^{-8}\\,\\text{s}",
+     "f": "g2"
+    },
+    {
+     "answer": "$r \\approx 4{,}2\\,\\text{mm}$ ja $T \\approx 26\\,\\text{ns}$.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/deut",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "cols": "c64",
+   "notes": "Deuteroni kiertää noin 38 miljoonaa kertaa sekunnissa ympyrää, joka on pieni noin 2 m leveään plasmaan verrattuna."
+  },
+  {
+   "type": "ennusta",
+   "id": "mirror-predict",
+   "title": "Mitkä protonit kääntyvät?",
+   "left": [
+    {
+     "p": "Päissä kenttä on $4 \\times$ voimakkaampi. $\\theta$ on **kallistuskulma**. Mitkä protonit kääntyvät?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/mirror0",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Pieni $\\theta$: lähes viivojen suuntaan."
+      },
+      {
+       "text": "Suuri $\\theta$: enimmäkseen poikittain.",
+       "right": true
+      },
+      {
+       "text": "Kaikki."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Tässä peilissä $\\theta \\geq 30^\\circ$ jää loukkuun.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mirror",
+   "title": "Ruuviviiva ja peili",
+   "left": [
+    {
+     "p": "Hiukkanen kiertää ja liukuu viivaa pitkin: **ruuviviiva**.",
+     "f": false
+    },
+    {
+     "p": "**Magneettisessa peilissä** se kääntyy, jos",
+     "f": "g1"
+    },
+    {
+     "math": "\\sin^2\\theta \\geq \\frac{B_0}{B_{\\max}}",
+     "f": "g1"
+    },
+    {
+     "p": "Muut karkaavat **häviökartion** kautta.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mirror",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Voima ei tee työtä, joten kun yhä suurempi osa liikkeestä on kiertoa, vähemmän jää liukumiseen: v:n kentänsuuntainen osa pienenee."
+  },
+  {
+   "type": "tilanne",
+   "id": "earth",
+   "title": "Luonnon peili",
+   "left": [
+    {
+     "p": "Maan kenttä vangitsee varattuja hiukkasia **säteilyvöihin**.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/earth",
+     "f": false
+    },
+    {
+     "p": "Osa pääsee ylempään ilmakehään napojen lähellä: **revontulet**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "oivalla",
+   "id": "torus",
+   "title": "Miksi rengas?",
+   "left": [
+    {
+     "p": "Suorassa kentässä on päät, ja hiukkaset karkaavat niistä.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/torus",
+     "f": false
+    },
+    {
+     "p": "Taivuta se **torukseksi**: kenttäviivat sulkeutuvat eikä päitä ole.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "drift",
+   "title": "Rengas ajautuu",
+   "left": [
+    {
+     "p": "Kenttä on voimakkaampi keskustan puolella, joten ionit ja elektronit **ajautuvat** erilleen.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/drift",
+     "f": false
+    },
+    {
+     "p": "Syntyy **sähkökenttä**, ja plasma ajautuu seinään.",
+     "f": "g1"
+    },
+    {
+     "p": "Lääke: kenttäviivat **kierretään**.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Seuraavissa luvuissa nähdään, miten tokamakit ja stellaraattorit kiertävät kentän."
+  },
+  {
+   "type": "pohdi",
+   "id": "collective",
+   "title": "Yksi hiukkanen ei ole plasma",
+   "left": [
+    {
+     "p": "Simulaation protoni kiertää ikuisesti. **Miksi se ei todista, että koossapito onnistuu?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/collide",
+     "f": false
+    },
+    {
+     "p": "Oikeassa plasmassa on törmäyksiä, virtoja, ajautumista ja **epävakauksia**.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Noin 10²⁰ ionia kuutiometrissä. Turbulenssi kuljettaa lämpöä pois paljon nopeammin kuin yhden hiukkasen teoria ennustaa; ZETA:ssa 1958 nähtiin mutkia."
+  },
+  {
+   "type": "sovella",
+   "id": "find-error",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "p": "”Elektronilla on sama varaus ja vauhti, joten sen ympyrä on samankokoinen.” Mikä on vialla?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pe",
+     "f": false
+    },
+    {
+     "p": "$r = mv/(|q|B)$ riippuu massasta: **elektronin** ympyrä on $1836$ kertaa pienempi, noin $0.011\\,\\text{mm}$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Takaisin seinään",
+   "left": [
+    {
+     "p": "**Miten magneettikenttä pitää koossa polttoainetta, joka sulattaisi minkä tahansa astian?**",
+     "f": false
+    },
+    {
+     "fig": "fy14-magnetic-confinement/hero",
+     "f": false
+    },
+    {
+     "p": "Varaukset kiertävät kenttäviivojen ympäri mutta liukuvat niitä **pitkin**.",
+     "f": "g1"
+    },
+    {
+     "p": "Siksi viivat suljetaan kierretyksi **renkaaksi**.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

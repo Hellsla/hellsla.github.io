@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["pressure"], ["force"], ["depth"]],
+    "ennuste": [["pressure", "left3"], ["depth", "left3"]],
+    "paine": [],
+    "ala": [["weight", "left3"], ["pressure", "left3"], ["area", "left3"]],
+    "laske": [["force"], ["pressure"], ["area"]],
+    "patsas": [["water-column"], ["density", "left2"], ["hydrostatic-pressure", "left5"]],
+    "kaava": [],
+    "putki": [["pressure"], ["depth", "left2"], ["density", "left2"]],
+    "saanto": [["depth"], ["density"], ["pressure"], ["perpendicular", "left3"]],
+    "syvemmalle": [["depth"], ["gauge-pressure", "left4"]],
+    "simulaatio": [],
+    "esim1": [["atmospheric-pressure"], ["density"], ["pressure"]],
+    "ratk1": [["atmospheric-pressure", "left1"], ["gauge-pressure", "left5"]],
+    "pato": [["atmospheric-pressure"], ["gauge-pressure", "left2"]],
+    "virhe": [["hydrostatic-pressure"], ["depth", "left3"]],
+    "kooste": []
+  }
+}

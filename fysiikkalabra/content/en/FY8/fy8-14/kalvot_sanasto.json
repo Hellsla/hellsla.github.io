@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["contrast"], ["annihilation"], ["radiotherapy"]],
+    "ennuste": [["photon"]],
+    "simu": [],
+    "janat": [["tracer"]],
+    "pet": [["annihilation"], ["coincidence", "left5"]],
+    "isotooppi": [["tracer"], ["gamma-radiation"], ["half-life"], ["activity", "right5"]],
+    "rontgen": [["x-radiation"], ["bremsstrahlung", "E"]],
+    "vaimeneminen": [["half-value-thickness", "left4"], ["intensity"], ["contrast", "left5"]],
+    "tt": [["tomography"], ["radiation-dose"]],
+    "esim": [["x-radiation"], ["half-value-thickness"], ["intensity"]],
+    "ratk": [["half-value-thickness", "left1"], ["intensity", "left4"]],
+    "sadehoito": [["radiotherapy"], ["radiation-dose"]],
+    "mittari": [["thickness-gauge"]],
+    "suojelu": [["justification", "right1"], ["optimisation", "right2"], ["dose-limit", "right3"], ["effective-dose", "right3"]],
+    "lopuksi": [["x-radiation", "s"], ["tracer"]]
+  }
+}

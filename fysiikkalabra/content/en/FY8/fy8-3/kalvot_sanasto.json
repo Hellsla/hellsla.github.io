@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["energy-level"], ["photon"], ["bohr-model"]],
+    "ilmio": [["grating"], ["spectral-line", "s"]],
+    "ennuste": [["energy-level"], ["wavelength"]],
+    "balmer": [],
+    "tasot": [["energy-level"], ["ground-state", "left3"], ["excited-state", "left3"], ["ionisation-energy", "left4"]],
+    "fotoni": [["photon"], ["energy-level"]],
+    "virhe": [["photon"], ["energy-level", "ans"]],
+    "sarjat": [["line-series"], ["ultraviolet", "l"], ["infrared", "p"]],
+    "esim": [["photon"], ["wavelength"]],
+    "ratk": [["photon", "left2"], ["energy-level", "left1"]],
+    "liian": [["photon"], ["ground-state"]],
+    "absorptio": [],
+    "absorptiosaanto": [["absorption"], ["ionisation", "left2"], ["ionisation-energy", "left2"], ["kinetic-energy", "left2"]],
+    "bohr": [["bohr-model"], ["energy-level", "right2"]],
+    "sumu": [["hydrogen"]],
+    "lopuksi": [["energy-level", "a"], ["ultraviolet", "b"], ["infrared", "b"], ["line-series", "c"]]
+  }
+}

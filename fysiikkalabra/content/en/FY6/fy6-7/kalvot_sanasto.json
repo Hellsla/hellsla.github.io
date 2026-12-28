@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["power"], ["kilowatt-hour"], ["electricity-bill"]],
+    "ilta": [["electricity-bill", "right2"], ["kilowatt-hour", "right2"]],
+    "ennuste1": [["electrical-energy"]],
+    "energia": [["power"], ["electrical-energy"]],
+    "pinta-ala": [["power"]],
+    "kwh": [["kilowatt-hour"], ["power"]],
+    "virta": [["power"], ["fuse", "left4"]],
+    "pieni": [["power"], ["standby", "left5"]],
+    "lasku": [["electricity-bill"], ["electricity-meter", "left4"]],
+    "mittari": [["electricity-meter"], ["power"], ["kilowatt-hour", "right2"]],
+    "esim1": [["underfloor-heating"], ["electrical-energy"]],
+    "ratk1": [["power", "left2"], ["electrical-energy"]],
+    "ennuste2": [["standby"]],
+    "virhe": [["electrical-energy"]],
+    "loppu": [["kilowatt-hour"]]
+  }
+}

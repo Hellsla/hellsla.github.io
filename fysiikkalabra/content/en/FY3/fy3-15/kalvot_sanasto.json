@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["energy-chain"], ["efficiency"], ["waste-heat"], ["combined-production"]],
+    "ennuste-vaihe": [],
+    "maaritelma": [["energy-chain", "left2"], ["waste-heat", "left3"]],
+    "sankey": [["condenser", "right2"]],
+    "hyotysuhde": [],
+    "ketju": [["efficiency"]],
+    "vesi": [["efficiency"], ["heat-engine", "g1"], ["kinetic-energy", "g1"]],
+    "esim": [["efficiency"], ["waste-heat"]],
+    "ratk": [["efficiency", "left4"], ["waste-heat", "left6"]],
+    "parannus": [["efficiency"]],
+    "lauhdutin": [["condenser"], ["spec-heat", "right3"]],
+    "chp-ennuste": [["combined-production"], ["condenser"], ["district-heating"]],
+    "yhteistuotanto": [["combined-production"], ["overall-efficiency", "right4"]],
+    "arvo": [["overall-efficiency"], ["district-heating", "left3"]],
+    "kooste": [["waste-heat"], ["condenser", "left3"], ["combined-production", "left4"]]
+  }
+}

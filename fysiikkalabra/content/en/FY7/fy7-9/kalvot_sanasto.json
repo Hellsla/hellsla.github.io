@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["em-wave"], ["spectrum"], ["wien-law"]],
+    "ennuste": [["wavelength"], ["spectrum"]],
+    "kuumenna": [["spectrum"]],
+    "aalto": [["em-wave"], ["electric-field"], ["magnetic-field"], ["vacuum", "left3"]],
+    "cfl": [["wavelength"]],
+    "antenni": [["antenna"], ["alternating-voltage", "right1"], ["alternating-current", "right3"]],
+    "spektri": [["wavelength", "left2"], ["frequency", "left2"]],
+    "vaikutukset": [["ionising-radiation", "left2"], ["internal-energy", "left1"]],
+    "esim1": [["frequency"], ["wavelength"]],
+    "ratk1": [],
+    "musta": [["black-body"], ["thermal-motion"], ["surface-temperature", "left2"]],
+    "huone": [["radiation"]],
+    "wien": [["black-body"], ["wavelength"]],
+    "esim2": [["spectrum"], ["black-body"], ["surface-temperature"]],
+    "ratk2": [["wien-law", "left1"]],
+    "kamera": [["radiation", "left3"], ["wavelength", "left3"]]
+  }
+}
