@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["numerical-value"], ["unit"], ["prefix"], ["unit-conversion"]],
+    "herate": [["probe"], ["astronomical-unit"], ["light-hour"], ["quantity", "left3"]],
+    "suure": [["quantity"], ["numerical-value"], ["unit"]],
+    "si": [["si-system"], ["base-quantity"], ["base-unit"], ["derived-unit", "left2"]],
+    "etuliitteet": [["prefix"], ["power-of-ten"]],
+    "pysahdy-mm": [["numerical-value"], ["unit", "left2"]],
+    "muunnos": [["unit-conversion"], ["quantity"], ["numerical-value", "left4"]],
+    "nelio": [["area"], ["unit"]],
+    "merkitsevat": [["significant-figure"], ["trailing-zero"]],
+    "tarkkuus": [["significant-figure"], ["trailing-zero", "left2"], ["scientific-notation", "left3"]],
+    "aurinkokunta": [["pixel"]],
+    "valo": [["light-year"], ["vacuum"], ["astronomical-unit", "left4"]],
+    "esim1": [["astronomical-unit"], ["scientific-notation"]],
+    "ratk1": [["travel-time", "left6"]],
+    "mittakaavat": [["unit"], ["size-scale"], ["diameter", "right2"]],
+    "yksikkotarkastelu": [["unit"], ["unit-check", "left4"]]
+  }
+}
