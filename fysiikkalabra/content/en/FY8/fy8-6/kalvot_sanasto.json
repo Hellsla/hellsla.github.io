@@ -1,11 +1,11 @@
 {
   "slides": {
-    "otsikko": [["led"], ["energy-gap"], ["threshold-voltage"], ["planck-constant"]],
-    "ennuste1": [["led"], ["protective-resistor"]],
-    "ennuste2": [["led"]],
+    "otsikko": [["energy-gap"], ["threshold-voltage"], ["planck-constant"]],
+    "ennuste1": [["protective-resistor"]],
+    "ennuste2": [],
     "koe1": [],
     "koe2": [],
-    "led": [["led"], ["semiconductor"], ["conduction-band", "left2"], ["energy-gap", "left2"]],
+    "led": [["semiconductor"], ["conduction-band", "left2"], ["energy-gap", "left2"]],
     "vari": [["threshold-voltage"], ["energy-gap", "left3"], ["internal-energy", "left4"]],
     "kynnys": [["threshold-voltage"], ["photon"]],
     "mittaus": [["threshold-voltage"], ["protective-resistor"]],
@@ -14,6 +14,6 @@
     "esim": [["slope"], ["planck-constant"]],
     "ratk": [["slope", "left1"], ["planck-constant"]],
     "spektrit": [["incandescent-lamp"], ["continuous-spectrum"], ["laser-diode", "left3"]],
-    "lopuksi": [["energy-gap"], ["photon"], ["led"]]
+    "lopuksi": [["energy-gap"], ["photon"]]
   }
 }

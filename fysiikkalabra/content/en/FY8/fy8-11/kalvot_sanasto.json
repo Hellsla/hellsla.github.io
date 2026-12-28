@@ -10,7 +10,7 @@
     "ketju": [["chain-reaction"], ["critical", "left5"]],
     "reaktori": [["moderator"], ["control-rod", "left2"], ["coolant", "left3"], ["critical"]],
     "reaktioenergia": [["reaction-energy"], ["speed-of-light", "left3"]],
-    "fuusio": [["fusion"], ["deuterium"], ["tritium"], ["plasma", "right1"]],
+    "fuusio": [["fusion"]],
     "esim": [["fission"], ["neutron"]],
     "ratk": [["reaction-energy", "left3"], ["fission", "left7"]],
     "jalkilampo": [["control-rod"], ["chain-reaction"], ["residual-heat", "g1"]],
