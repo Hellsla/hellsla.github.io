@@ -6,7 +6,7 @@
     "maaritelma": [["ionising-radiation"], ["ion-pair", "left2"]],
     "ennuste": [["gm-tube"]],
     "sim": [],
-    "lapaisy": [["ionisation"], ["penetrating-power"], ["range-radiation", "left4"]],
+    "lapaisy": [["ionisation"], ["penetrating-power"], ["range-of-force", "left4"]],
     "sisalla": [["alpha-radiation", "t"]],
     "ennuste2": [["half-value-thickness"], ["gamma-radiation"]],
     "vaimeneminen": [["half-value-thickness"]],
@@ -15,6 +15,6 @@
     "ratk": [["half-value-thickness", "left1"], ["intensity", "left4"]],
     "gm": [["gm-tube"], ["radiation"]],
     "steril": [["gamma-radiation"], ["ionisation", "left2"], ["radioactive"], ["neutron", "left4"]],
-    "lopuksi": [["ionisation", "left2"], ["range-radiation", "left4"]]
+    "lopuksi": [["ionisation", "left2"], ["range-of-force", "left4"]]
   }
 }

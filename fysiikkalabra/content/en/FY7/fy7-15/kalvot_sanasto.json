@@ -12,7 +12,7 @@
     "ratk1": [],
     "haikaisy": [["glare"], ["polarisation", "right2"]],
     "brewster": [["brewster-angle"], ["polarisation"]],
-    "esim2": [["refractive-index"], ["angle-incidence"]],
+    "esim2": [["refractive-index"], ["angle-of-incidence"]],
     "ratk2": [["brewster-law", "left4"]],
     "lasit": [["glare"], ["transmission-axis"]]
   }

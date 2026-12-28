@@ -1,7 +1,7 @@
 {
   "slides": {
     "otsikko": [["ammeter"], ["voltmeter"], ["measuring-range"], ["error-limit"]],
-    "yleismittari": [["multimeter"], ["voltage", "right2"], ["electric-current", "right2"]],
+    "yleismittari": [["multimeter"], ["voltage", "right2"], ["electric-current-sahkovirta", "right2"]],
     "ennuste1": [["ammeter"]],
     "koe1": [["ammeter"]],
     "kytkenta": [["ammeter"], ["in-series"], ["voltmeter", "left2"], ["in-parallel", "left2"]],

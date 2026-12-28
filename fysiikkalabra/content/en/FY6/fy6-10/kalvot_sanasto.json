@@ -7,7 +7,7 @@
     "sailyminen": [["isolated-system"], ["induction-charging", "left3"], ["conservation-of-charge"]],
     "seina": [["charge"]],
     "influenssi": [["conductor-material", "right1"], ["insulator", "right2"], ["polarised", "right2"], ["free-electron", "right1"]],
-    "kipina": [["charge", "right1"], ["electric-current", "right3"]],
+    "kipina": [["charge", "right1"], ["electric-current-sahkovirta", "right3"]],
     "kentta": [["field-line", "right1"], ["test-charge", "right1"]],
     "ennuste": [["charge"]],
     "etaisyys": [["force"]],

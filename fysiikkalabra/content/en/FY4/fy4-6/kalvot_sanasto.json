@@ -3,7 +3,7 @@
     "otsikko": [["weight"], ["normal-force"], ["friction"]],
     "ennuste": [["friction"], ["static-friction", "left3"], ["sliding-friction", "left3"]],
     "kallista": [["friction"]],
-    "paino": [["weight"], ["acc-free-fall", "s"], ["mass", "left5"]],
+    "paino": [["weight"], ["free-fall-acceleration", "s"], ["mass", "left5"]],
     "mukautuu": [["friction"]],
     "kitka": [["static-friction", "left2"], ["sliding-friction", "left3"], ["maximum-static-friction", "l"], ["coefficient-of-friction", "l"]],
     "lava": [["friction"], ["air-resistance"]],

@@ -1,7 +1,7 @@
 {
   "slides": {
     "otsikko": [["transformer"], ["power-loss"]],
-    "miksi": [["power-loss", "left3"], ["electric-current", "left3"]],
+    "miksi": [["power-loss", "left3"], ["electric-current-sahkovirta", "left3"]],
     "ennuste": [["primary-coil"], ["secondary-coil"]],
     "muuntaja": [["transformer"], ["primary-coil", "left2"], ["secondary-coil", "left2"], ["magnetic-flux", "left4"]],
     "vuo": [["magnetic-flux"], ["alternating-current"]],

@@ -11,7 +11,7 @@
   "virhe-etaisyys": [["dose-rate"], ["radiation", "left2"]],
   "esim": [["activity"], ["half-life"], ["nucleus"]],
   "ratk": [["activity", "left4"], ["half-life", "left1"]],
-  "kasvivalo": [["ionise"], ["photon", "left2"], ["electron", "left2"]],
+  "kasvivalo": [["ionisation"], ["photon", "left2"], ["electron", "left2"]],
   "sidos": [["fission"], ["fusion"], ["binding-energy", "left2"]],
   "kooste": []
 }}

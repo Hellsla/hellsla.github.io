@@ -1,20 +1,20 @@
 {
   "slides": {
-    "otsikko": [["oscillation-period"], ["frequency"], ["amplitude"]],
+    "otsikko": [["period"], ["frequency"], ["amplitude"]],
     "jaksollinen": [["periodic"], ["oscillation"], ["equilibrium-position", "left3"]],
     "ennuste-A": [["amplitude", "left5"], ["equilibrium-position", "left5"], ["extreme-position", "left5"]],
     "sovita-A": [["amplitude"]],
     "varahtely": [["oscillation"], ["equilibrium-position"], ["displacement", "left2"], ["amplitude", "left3"]],
     "poikkeama": [["displacement"], ["equilibrium-position"]],
-    "jaksonaika": [["oscillation-period"], ["frequency", "left2"]],
+    "jaksonaika": [["period"], ["frequency", "left2"]],
     "kuvaaja": [["peak"], ["equilibrium-position"]],
-    "ennuste-T": [["oscillation-period"], ["amplitude"], ["frequency", "left3"]],
-    "sovita-T": [["oscillation-period"]],
+    "ennuste-T": [["period"], ["amplitude"], ["frequency", "left3"]],
+    "sovita-T": [["period"]],
     "sinimalli": [["sinusoidal"], ["equilibrium-position"], ["radian-mode", "left5"]],
     "esim": [["sinusoidal"], ["damping"], ["equilibrium-position"]],
     "ratk": [["sine-model", "left4"]],
     "sovitus": [],
     "sovita-itse": [],
-    "yhteenveto": [["amplitude", "left1"], ["oscillation-period", "left2"], ["frequency", "left3"]]
+    "yhteenveto": [["amplitude", "left1"], ["period", "left2"], ["frequency", "left3"]]
   }
 }

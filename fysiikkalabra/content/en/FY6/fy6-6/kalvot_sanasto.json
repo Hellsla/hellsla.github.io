@@ -1,7 +1,7 @@
 {
   "slides": {
     "otsikko": [["electric-power"], ["joules-law"], ["in-series"], ["in-parallel"]],
-    "herata": [["resistance-wire"], ["electric-current"]],
+    "herata": [["resistance-wire"], ["electric-current-sahkovirta"]],
     "sahkoteho": [["electric-power"], ["electrical-energy"]],
     "kolme": [["resistance"], ["ohms-law"]],
     "joule": [["internal-energy"], ["series-connection", "left3"], ["parallel-connection", "left4"]],

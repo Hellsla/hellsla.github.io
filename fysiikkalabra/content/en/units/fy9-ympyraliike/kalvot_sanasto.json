@@ -1,7 +1,7 @@
 {"slides": {
-  "otsikko": [["equilibrium"], ["moment"], ["circular-motion"], ["satellite"]],
+  "otsikko": [["equilibrium"], ["moment"], ["uniform-circular-motion"], ["satellite"]],
   "ennuste": [["centripetal-acceleration"]],
-  "ympyraliike": [["circular-motion"], ["velocity"], ["centripetal-acceleration", "left3"], ["net-force", "left5"]],
+  "ympyraliike": [["uniform-circular-motion"], ["velocity"], ["centripetal-acceleration", "left3"], ["net-force", "left5"]],
   "simulaatio": [],
   "tasapaino": [["moment"], ["lever-arm", "left2"], ["line-of-action", "left2"], ["equilibrium"]],
   "gravitaatio": [["satellite"], ["gravitation", "left2"]],

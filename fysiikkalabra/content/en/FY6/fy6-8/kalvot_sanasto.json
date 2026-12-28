@@ -2,7 +2,7 @@
   "slides": {
     "otsikko": [["source-voltage"], ["internal-resistance"], ["terminal-voltage"], ["short-circuit"]],
     "miksi": [["headlights"]],
-    "ennuste1": [["terminal-voltage"], ["electric-current"]],
+    "ennuste1": [["terminal-voltage"], ["electric-current-sahkovirta"]],
     "koe1": [["load-resistance"]],
     "malli": [["ideal-source"], ["source-voltage", "left2"], ["internal-resistance", "left3"], ["terminal-voltage", "left4"]],
     "potentiaali": [["potential"], ["source-voltage"], ["internal-resistance", "right2"]],

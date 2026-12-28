@@ -1,19 +1,19 @@
 {
   "slides": {
-    "otsikko": [["gravitation"], ["law-of-gravitation"], ["weight"]],
+    "otsikko": [["gravitation-gravitaatio"], ["law-of-gravitation"], ["weight"]],
     "ennuste": [["interaction", "left3"], ["reaction-force", "left3"]],
     "lohkareet": [],
-    "gravitaatio": [["gravitation"], ["interaction"], ["acceleration", "left4"]],
+    "gravitaatio": [["gravitation-gravitaatio"], ["interaction"], ["acceleration", "left4"]],
     "laki": [],
     "etaisyys": [],
     "kaksinkertaista": [],
     "neliolaki": [],
     "paino": [["weight"], ["gravitation-force"], ["air-resistance", "right3"]],
-    "kappaleet": [["free-fall-acceleration"], ["celestial-body", "left2"], ["weight", "left2"]],
+    "kappaleet": [["free-fall-acceleration-putoamiskiihtyvyys"], ["celestial-body", "left2"], ["weight", "left2"]],
     "kuu": [["gravitation-force"], ["acceleration", "left2"]],
     "esim": [["gravitation-force"]],
     "ratk": [["law-of-gravitation", "left2"]],
-    "maailmankaikkeus": [["gravitation"], ["fundamental-interaction", "left2"]],
+    "maailmankaikkeus": [["gravitation-gravitaatio"], ["fundamental-interaction", "left2"]],
     "miksi": [["acceleration", "left3"]]
   }
 }

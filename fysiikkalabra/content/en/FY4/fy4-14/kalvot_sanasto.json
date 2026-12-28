@@ -1,20 +1,20 @@
 {
   "slides": {
     "otsikko": [["air-resistance"], ["free-body"], ["equation-of-motion"]],
-    "ennuste-nopeus": [["speed"], ["parachute"], ["density"]],
-    "testaa-hyppy": [["speed"], ["parachute"]],
-    "ilmanvastus": [["resistance-of-medium"], ["air-resistance"], ["cross-section", "left4"]],
+    "ennuste-nopeus": [["speed-magnitude"], ["parachute"], ["density"]],
+    "testaa-hyppy": [["speed-magnitude"], ["parachute"]],
+    "ilmanvastus": [["resistance-of-medium"], ["air-resistance"], ["cross-section-poikkipinta-ala", "left4"]],
     "vaiheet": [["weight"], ["air-resistance", "left2"], ["net-force", "left2"]],
     "rajanopeus": [["terminal-velocity"], ["air-resistance"], ["weight"], ["newton-first", "left4"]],
     "ennuste-massa": [["mass"], ["parachute"], ["terminal-velocity", "left3"]],
-    "kuvaaja": [["terminal-velocity", "left2"], ["cross-section", "left2"]],
+    "kuvaaja": [["terminal-velocity", "left2"], ["cross-section-poikkipinta-ala", "left2"]],
     "paperi": [["weight"], ["air-resistance", "left2"], ["terminal-velocity", "left3"]],
     "liikeyhtalo": [["equation-of-motion"], ["air-resistance"], ["deceleration", "left6"]],
     "ennuste-varjo": [["terminal-velocity"], ["parachute"]],
-    "varjo": [["air-resistance"], ["net-force"], ["speed", "left2"]],
+    "varjo": [["air-resistance"], ["net-force"], ["speed-magnitude", "left2"]],
     "esim1": [["parachute"], ["air-resistance"], ["acceleration"]],
     "ratk1": [["weight"], ["air-resistance"], ["second-law", "left2"]],
     "testaa-varjo": [["parachute"], ["terminal-velocity"]],
-    "video": [["parachute"], ["speed", "v"]]
+    "video": [["parachute"], ["speed-magnitude", "v"]]
   }
 }

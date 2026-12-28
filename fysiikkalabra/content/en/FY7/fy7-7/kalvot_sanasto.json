@@ -6,7 +6,7 @@
     "generaattori": [["generator"], ["magnetic-flux", "left2"], ["slip-ring", "left3"], ["carbon-brush", "left3"]],
     "vuo": [["magnetic-flux"], ["perpendicular", "left3"]],
     "sini": [["magnetic-flux"], ["alternating-voltage", "left5"]],
-    "huippu": [["rotation-frequency", "left7"], ["flux-density", "left7"]],
+    "huippu": [["rotation-frequency-pyorimistaajuus", "left7"], ["flux-density", "left7"]],
     "dynamo": [["alternating-voltage", "right2"]],
     "tehollinen": [["rms-value"], ["alternating-voltage", "left2"]],
     "esim1": [["peak-value"], ["rms-value"]],

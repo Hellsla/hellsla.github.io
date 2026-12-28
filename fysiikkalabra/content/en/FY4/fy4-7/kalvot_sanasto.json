@@ -6,13 +6,13 @@
     "energiat": [["kinetic-energy"], ["potential-energy", "left2"], ["zero-level", "left2"], ["mechanical-energy", "left3"]],
     "kaavat": [["potential-energy"], ["kinetic-energy", "k"]],
     "massa": [["friction"], ["air-resistance"], ["mass"]],
-    "nelio": [["kinetic-energy"], ["mass"], ["speed"]],
-    "liikenne": [["speed"], ["kinetic-energy", "right2"]],
-    "reitit": [["friction"], ["speed"], ["conservative-force", "a"], ["potential-energy", "a"]],
+    "nelio": [["kinetic-energy"], ["mass"], ["speed-magnitude"]],
+    "liikenne": [["speed-magnitude"], ["kinetic-energy", "right2"]],
+    "reitit": [["friction"], ["speed-magnitude"], ["conservative-force", "a"], ["potential-energy", "a"]],
     "palautuuko": [["spring-force", "left2"], ["kinetic-energy", "left2"], ["internal-energy", "right2"]],
     "nollataso": [["zero-level"], ["mass"], ["potential-energy", "a"]],
     "kitka-sim": [["friction"], ["mechanical-energy"]],
-    "esim": [["mechanical-energy"], ["zero-level"], ["speed"]],
+    "esim": [["mechanical-energy"], ["zero-level"], ["speed-magnitude"]],
     "ratk": [["mechanical-energy", "left2"], ["kinetic-energy"], ["potential-energy", "left2"]],
     "kertaus": [["kinetic-energy"], ["potential-energy"], ["mechanical-energy"], ["internal-energy", "a"]]
   }

@@ -9,7 +9,7 @@
   "tunnista": [],
   "virhe-sulaminen": [["melting"], ["temperature", "left2"], ["interaction", "left3"]],
   "virhe-keskiarvo": [["temperature"], ["insulated-container"]],
-  "virhe-reika": [["thermal-expansion", "left2"]],
+  "virhe-reika": [["thermal-expansion-lampolaajeneminen", "left2"]],
   "esim": [["efficiency"], ["vaporisation"]],
   "ratk": [["efficiency"], ["heat", "left1"], ["vaporisation", "left4"]],
   "hiki": [["evaporation"], ["vaporisation", "left2"]],

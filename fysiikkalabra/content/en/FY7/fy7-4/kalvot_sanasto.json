@@ -1,11 +1,11 @@
 {
   "slides": {
     "otsikko": [["magnetic-force"], ["right-hand-rule"]],
-    "ennuste": [["electric-current"], ["magnetic-field"]],
-    "vaaka": [["electric-current"]],
-    "voima": [["electric-current"], ["magnetic-field"], ["perpendicular", "left2"]],
-    "saanto": [["right-hand-rule"], ["electric-current"]],
-    "kaanna": [["electric-current"]],
+    "ennuste": [["electric-current-sahkovirta"], ["magnetic-field"]],
+    "vaaka": [["electric-current-sahkovirta"]],
+    "voima": [["electric-current-sahkovirta"], ["magnetic-field"], ["perpendicular", "left2"]],
+    "saanto": [["right-hand-rule"], ["electric-current-sahkovirta"]],
+    "kaanna": [["electric-current-sahkovirta"]],
     "kaava": [["current-wire"], ["uniform-field"]],
     "esim1": [["uniform-field"], ["flux-density"]],
     "ratk1": [],
