@@ -20,14 +20,14 @@ Toimeksianto: `docs/briefs/kemia-2026-12-28.md`. Tavoite: ruukkilab.fi/ke näytt
 
 ## Lukujako (ehdotus)
 
-KE1 ja KE2: 8 lukua (1 op). KE3–KE6: 16 lukua (2 op). Sama mitoitus kuin fysiikassa. Jokainen LOPSin keskeinen sisältö on vähintään yhden luvun otsikossa. Tukimateriaalin rajaukset on otettu huomioon:
+KE1 ja KE2: 8 lukua (1 op). KE3–KE6: 16 lukua (2 op). Sama mitoitus kuin fysiikassa. Jokaiselle LOPSin keskeiselle sisällölle on luku. Kemian asiantuntijan arvio ja lukujen sisältöön kirjattavat asiat (S6): `docs/kemia/asiantuntija-2026-12-28.md`. Tukimateriaalin rajaukset on otettu huomioon:
 
-- KE1: ainemäärä ja konsentraatio vain peruslaskuina; kvanttimekaaninen atomimalli vasta KE3:ssa.
+- KE1: ainemäärä ja konsentraatio vain peruslaskuina, pitoisuus myös massaprosentteina; kvanttimekaaninen atomimalli vasta KE3:ssa.
 - KE2: vahvat ja heikot sidokset, poolisuus ja ominaisuuksien selittäminen; ei piirto-ohjelmia.
-- KE3: liuoksen valmistus, laimentaminen ja standardisuora ensin; hapettumissarja vain alkoholi–aldehydi–ketoni–karboksyylihappo; suhdekaavaa ei määritetä palamistuotteista.
-- KE4: eetterien, esterien ja amidien reaktiot, biomolekyylit ja polymeerit; ei reaktiomekanismeja.
-- KE5: entalpia, Hessin laki, sähkökemia (myös It = nzF), reaktiosarja- ja seoslaskut, metallit ja kiertotalous; ei Gibbsin energiaa.
-- KE6: vain homogeeninen tasapaino konsentraatioilla (ei osapaineita, ei liukoisuustuloa); puskurit kvalitatiivisesti.
+- KE3: liuoksen valmistus, laimentaminen ja standardisuora ensin; hapettuminen vain alkoholien hapettumissarjassa (primaarinen alkoholi → aldehydi → karboksyylihappo; sekundaarinen alkoholi → ketoni; tertiaarinen ei hapetu tässä sarjassa); suhdekaavan määrittämistä palamistuotteista ei edellytetä KE3:ssa, mutta sitä harjoitellaan KE7:ssä (syksy 2024, tehtävä 11: empiirinen kaava).
+- KE4: eetterien, esterien ja amidien reaktiot, biomolekyylit ja polymeerit; ei reaktiomekanismeja; aktivoitumisenergia ja energianmuutokset vasta KE5:ssä ja KE6:ssa.
+- KE5: entalpia, Hessin laki, sähkökemia (myös It = nzF), reaktiosarja- ja seoslaskut, metallit ja kiertotalous; ei Gibbsin energiaa eikä siirtymämetallikomplekseja; energiantuotannon muodot kuuluvat fysiikkaan.
+- KE6: vain homogeeninen tasapaino konsentraatioilla (ei osapaineita: tukimateriaali; ei liukoisuustuloa: LOPSin sisältö on homogeeninen tasapaino); puskurit kvalitatiivisesti.
 - KE7: luvut 2–7 kertaavat KE1–KE6:n aiheittain; luvut 1, 8 ja 9 harjoittelevat kokeen rakennetta (osa 1: 20 p. monivalinta, osa 2: tehtävät 2–8, 15 p., osa 3: tehtävät 9–11, 20 p.).
 
 ## Kemian asiantuntija (opettaja 2026-12-28, B 1127)

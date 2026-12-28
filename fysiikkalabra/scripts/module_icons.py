@@ -46,7 +46,7 @@ ICONS = {
     "KE4": "kaksi lähtöainetta reagoi tuotteeksi",
     "KE5": "paristo, jossa on energian merkki",
     "KE6": "tasapainonuolet",
-    "KE7": "ylioppilaslakki, jonka kokardina on bentseenirengas",
+    "KE7": "ylioppilaslakki, jonka kokardina on kuusikulmio",
 }
 
 
