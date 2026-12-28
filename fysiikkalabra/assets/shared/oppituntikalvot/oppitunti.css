@@ -397,4 +397,6 @@ html:not(.js) .slide [data-until]{visibility:hidden}
  .js .slide.sb.k-esim:has(>.vbar) .cols>.stack:not(.side){font-size:1em;padding-top:.15em;gap:.5em}
  .js .slide.sb.k-esim:has(>.vbar) .kbox.grow .cols>.stack:not(.side){font-size:calc(1em * var(--grow,1))}
  .js .slide.sb:has(>.vbar) .math{margin:0}.js .slide.sb:has(>.vbar) .katex-display{margin:0}
+ /* the symbol list keeps the English deck's size (36 px on a 1920 wide screen); its height is saved from the lines */
+ .js .slide.sb:has(>.vbar) .sym{line-height:1.2}
 }
