@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["echo"], ["boundary"], ["p-wave"], ["s-wave"]],
+    "ennuste": [["echo"], ["boundary"]],
+    "kaiku": [["ultrasound"], ["echo"], ["boundary", "left2"]],
+    "kuva": [["echo"], ["boundary"]],
+    "geeli": [["reflection"]],
+    "taajuus": [["wavelength", "left2"], ["attenuation", "left2"], ["internal-energy", "left4"]],
+    "luotain": [["sonar"]],
+    "esim1": [["probe-anturi"], ["echo"], ["boundary"]],
+    "ratk1": [["echo", "left1"]],
+    "aallot": [["longitudinal"], ["earth-crust"], ["transverse", "left2"], ["surface-wave", "left4"]],
+    "etaisyys": [["earthquake"], ["arrival-time"]],
+    "esim2": [["earthquake"], ["p-wave"], ["s-wave"], ["earth-crust"]],
+    "ratk2": [["p-wave", "left5"]],
+    "tsunami": [["wavelength"]],
+    "yhteista": [["echo", "left2"], ["earthquake", "left3"], ["arrival-time", "left3"]]
+  }
+}

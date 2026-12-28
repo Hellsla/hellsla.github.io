@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["magnetic-force"], ["right-hand-rule"]],
+    "ennuste": [["electric-current-sahkovirta"], ["magnetic-field"]],
+    "vaaka": [["electric-current-sahkovirta"]],
+    "voima": [["electric-current-sahkovirta"], ["magnetic-field"], ["perpendicular", "left2"]],
+    "saanto": [["right-hand-rule"], ["electric-current-sahkovirta"]],
+    "kaanna": [["electric-current-sahkovirta"]],
+    "kaava": [["current-wire"], ["uniform-field"]],
+    "esim1": [["uniform-field"], ["flux-density"]],
+    "ratk1": [],
+    "kulma": [],
+    "johtimet": [["current-wire"], ["magnetic-field"]],
+    "moottori": [["current-loop", "left2"], ["commutator", "right2"]],
+    "kaiutin": [["voice-coil", "right1"], ["radial-field", "right1"], ["alternating-current", "right2"]],
+    "esim2": [["voice-coil"], ["radial-field"], ["perpendicular"]],
+    "ratk2": [["voice-coil"]]
+  }
+}

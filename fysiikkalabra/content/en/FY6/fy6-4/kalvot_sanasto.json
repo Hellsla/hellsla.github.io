@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["series-connection"], ["parallel-connection"], ["total-resistance"]],
+    "miksi": [["fairy-lights"]],
+    "ennuste1": [["in-series"], ["electric-current-sahkovirta"], ["voltage"], ["resistor"]],
+    "koe1": [["in-series"], ["resistor"]],
+    "ennuste2": [["in-parallel"], ["electric-current-sahkovirta"], ["resistance"]],
+    "sim-rinnan": [["in-parallel"]],
+    "koe2": [["in-parallel"], ["branch-current", "right2"], ["total-resistance", "right4"]],
+    "kytkennat": [["series-connection", "left1"], ["electric-current-sahkovirta", "left2"], ["parallel-connection", "left4"], ["voltage", "left5"]],
+    "katkos": [["series-connection"], ["fairy-lights", "left3"], ["parallel-connection"], ["branch", "right3"]],
+    "kokonais": [["total-resistance"], ["resistor"], ["in-series", "left2"], ["in-parallel", "left4"]],
+    "pienin": [["in-parallel"], ["total-resistance"], ["branch", "left3"]],
+    "kuvaaja": [["in-series", "left1"], ["in-parallel", "left2"]],
+    "seka": [["mixed-connection"], ["resistor", "left1"]],
+    "kuluuko": [["resistor"], ["in-series"], ["internal-energy", "left3"]],
+    "esim": [["mixed-connection"], ["resistor"], ["in-series"]],
+    "ratk": [["mixed-connection"], ["voltage", "left4"], ["branch", "left4"]]
+  }
+}

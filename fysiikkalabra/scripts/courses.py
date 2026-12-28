@@ -4,7 +4,8 @@
   python scripts/courses.py init-lesson <id>       write content/fi/<COURSE>/<id>/meta.json from its curriculum slot (once)
   python scripts/courses.py deps                   which lessons use which simulation folder and picture
 
-`curriculum.json` is the single source of truth. Each module (FY1–FY8) holds the LOPS 2019 data from the texts in
+`curriculum.json` is the single source of truth (the chemistry modules KE1–KE7 are in `kemia/curriculum.json`, same shape;
+a chemistry lesson has the same folders, content/fi/KE1/ke1-7/, and its page is site/ke/ke1-7.html). Each module (FY1–FY8) holds the LOPS 2019 data from the texts in
 `docs/lops2019/` (tavoitteet, keskeiset_sisallot, temaattiset_yhteydet, kokeet, laaja_alainen) and the lesson slots
 (id, title, goals, prerequisites, sim, glossary). The pipeline adds per course only what it needs, all optional:
 
@@ -60,7 +61,28 @@ def curriculum():
 
 
 def codes():
+    """The physics modules (FY1–FY8). The chemistry modules are apart: entry(), is_chemistry()."""
     return [k for k in curriculum() if not k.startswith("_")]
+
+
+@functools.lru_cache(maxsize=None)
+def chemistry():
+    """kemia/curriculum.json (scripts/kemia.py; {} where a small test copy of the project has none)."""
+    f = ROOT / "kemia/curriculum.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {}
+
+
+def entry(code):
+    """The curriculum entry of a module of either subject (FY4, KE1), or None."""
+    if code.startswith("_"): return None
+    return curriculum().get(code) or chemistry().get(code)
+
+
+def is_chemistry(name):
+    """True for a chemistry module code (KE1) or lesson id (ke1-7)."""
+    m = LESSON_ID.match(name)
+    code = f"{m.group(1)}{m.group(2)}".upper() if m else name
+    return not code.startswith("_") and code in chemistry()
 
 
 def slug(code): return code.lower()
@@ -68,9 +90,8 @@ def slug(code): return code.lower()
 
 def course(code):
     """The course's curriculum entry plus its code, slug and resolved folders. Exits on an unknown code."""
-    cur = curriculum()
-    if code not in cur or code.startswith("_"): sys.exit(f"unknown course {code!r}: curriculum.json has {', '.join(codes())}")
-    c = dict(cur[code]); s = slug(code); p = c.get("paths", {})
+    if not entry(code): sys.exit(f"unknown course {code!r}: curriculum.json has {', '.join(codes())}; kemia/curriculum.json has the KE modules")
+    c = dict(entry(code)); s = slug(code); p = c.get("paths", {})
     c.update(code=code, slug=s, paths={
         "content": ROOT / p.get("content", f"content/{SOURCE_LANG}/{code}"), "code": ROOT / p.get("code", f"lessons/{code}"),
         "pics": ROOT / p.get("pics", f"assets/pics/{s}"), "sims": ROOT / p.get("sims", f"assets/sims/{s}"),
@@ -81,10 +102,10 @@ def course(code):
 
 
 def course_of(lid):
-    """FY4 for fy4-1: the id prefix, which must name a module of curriculum.json."""
+    """FY4 for fy4-1, KE1 for ke1-7: the id prefix, which must name a module of curriculum.json or kemia/curriculum.json."""
     m = LESSON_ID.match(lid)
     code = f"{m.group(1).upper()}{m.group(2)}" if m else None
-    if code not in curriculum(): sys.exit(f"{lid!r} is not a lesson id of a known course (expected e.g. fy4-1; courses: {', '.join(codes())})")
+    if not (code and entry(code)): sys.exit(f"{lid!r} is not a lesson id of a known course (expected e.g. fy4-1; courses: {', '.join(codes())})")
     return code
 
 
@@ -226,8 +247,9 @@ def deps():
 def init_lesson(lid):
     """content/fi/<COURSE>/<id>/meta.json from the curriculum slot; refuses a lesson that is not planned there."""
     code = course_of(lid); c = course(code); s = slot(lid)
+    cur_file = "kemia/curriculum.json" if is_chemistry(code) else "curriculum.json"
     if not c.get("initialized"): sys.exit(f"{code} is not initialized: run python scripts/new_course.py {code} first")
-    if not s: sys.exit(f"{lid} is not a lesson slot of {code} in curriculum.json; add the slot there first (the teacher decides the sequence)")
+    if not s: sys.exit(f"{lid} is not a lesson slot of {code} in {cur_file}; add the slot there first (the teacher decides the sequence)")
     folder = c["paths"]["content"] / lid
     if (folder / "meta.json").exists(): print(f"{folder.relative_to(ROOT)}/meta.json exists"); return folder
     folder.mkdir(parents=True, exist_ok=True)

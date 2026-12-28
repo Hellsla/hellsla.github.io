@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["conduction"], ["convection"], ["thermal-radiation"], ["energy-balance"]],
+    "yo": [],
+    "lampo": [["heat"], ["conduction", "left2"], ["convection", "left3"], ["thermal-radiation", "left4"]],
+    "johtuminen": [["particle"], ["free-electron", "g1"], ["conduction", "left3"]],
+    "konvektio": [["radiation", "left2"]],
+    "villa": [["conduction", "left2"], ["convection", "left2"]],
+    "teho": [["thermal-power"], ["u-value"]],
+    "uarvo": [["u-value"]],
+    "esim": [["u-value"], ["thermal-power"]],
+    "ratk": [["thermal-power", "left2"]],
+    "pakkanen": [["thermal-power"]],
+    "tasapaino": [["energy-balance"], ["temperature"], ["greenhouse-effect", "left3"]],
+    "kasvihuone": [["greenhouse-effect"], ["water-vapour"], ["thermal-radiation", "left2"]],
+    "muutos": [["energy-balance"]],
+    "kooste": [["conduction", "left1"], ["convection", "left1"], ["energy-balance", "left3"], ["greenhouse-effect", "left4"]]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["free-body"], ["acceleration"], ["tension"], ["string"]],
+    "ennuste": [["free-body"], ["friction"], ["string"], ["pulley"]],
+    "karry": [["tension"], ["pulley"]],
+    "kytketyt": [["connected-bodies"], ["string"], ["pulley", "left3"], ["tension", "left3"]],
+    "kuviot": [["free-body"], ["string"]],
+    "yhtalot": [["equation-of-motion"], ["pulley"], ["tension"]],
+    "pari": [["action-reaction-pair"], ["interaction", "left2"], ["string"]],
+    "saanto": [["tension"], ["net-force"], ["air-resistance"]],
+    "atwood": [["string"], ["pulley"], ["air-resistance"]],
+    "kaksi": [["mass"], ["acceleration"]],
+    "esim1": [["string"], ["pulley"], ["tension"], ["acceleration"]],
+    "ratk1": [["friction"], ["air-resistance"], ["equation-of-motion"]],
+    "raskas": [["string"], ["pulley"], ["tension"], ["weight", "left4"]],
+    "veto": [],
+    "kertaus": [["string"], ["pulley"], ["acceleration", "left2"], ["tension", "left4"]]
+  }
+}

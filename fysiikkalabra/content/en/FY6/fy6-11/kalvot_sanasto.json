@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["field-strength"], ["field-line"], ["uniform-field"]],
+    "herata": [["electric-charge"], ["voltage"]],
+    "ennuste": [["electric-force"]],
+    "simu": [["electric-force"]],
+    "voimakkuus": [["test-charge"], ["field-strength"], ["electric-force", "left4"]],
+    "testivaraus": [["field-strength"]],
+    "viivat": [["field-line"]],
+    "homogeeninen": [["uniform-field", "left2"], ["field-line", "left4"]],
+    "profiili": [["uniform-field"]],
+    "jannite": [["work"], ["uniform-field", "left7"]],
+    "laske": [["voltage"], ["field-strength"]],
+    "etaisyys": [["uniform-field"], ["electric-force"]],
+    "elektroni": [["electron"], ["vacuum"]],
+    "puhdistin": [["uniform-field"]],
+    "esim": [["elementary-charge"], ["voltage"]],
+    "ratk": [["balance-of-forces", "left2"], ["elementary-charge", "left6"], ["uniform-field"]]
+  }
+}

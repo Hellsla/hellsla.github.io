@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["lenz-law"], ["eddy-current"]],
+    "ennuste": [],
+    "pudotus": [],
+    "lenz": [["lenz-law"], ["induced-current"], ["magnetic-flux", "left2"], ["north-pole", "left2"]],
+    "loittonee": [["magnetic-flux", "right2"], ["south-pole", "right3"]],
+    "energia-pohdi": [["perpetual-motion", "left3"], ["internal-energy", "left4"]],
+    "kolme-vaihetta": [["magnetic-flux"], ["right-hand-rule", "left3"]],
+    "pyorrevirta": [["eddy-current"], ["magnetic-flux"]],
+    "putket": [["eddy-current"]],
+    "energia": [["kinetic-energy"], ["internal-energy"], ["air-resistance"]],
+    "esim1": [["internal-energy"]],
+    "ratk1": [["air-resistance"]],
+    "esim2": [["coil"], ["induced-voltage"], ["magnetic-flux"]],
+    "ratk2": [["law-of-induction", "left2"], ["lenz-law", "left5"]],
+    "sovellukset": [["eddy-brake"], ["induction-hob"]],
+    "sydan": [["iron-core"], ["eddy-current", "left2"]]
+  }
+}

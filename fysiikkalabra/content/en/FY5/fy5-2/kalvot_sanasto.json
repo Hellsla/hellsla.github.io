@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["force"], ["moment"], ["centre-of-mass"]],
+    "tutustu": [],
+    "ennuste1": [["support-force"]],
+    "koe1": [],
+    "tasapaino": [["equilibrium"], ["vector-sum", "left3"], ["moment", "left4"], ["anticlockwise", "left5"]],
+    "painopiste": [["centre-of-mass"], ["uniform-body", "left2"]],
+    "kaksi-tukea": [["centre-of-mass"], ["lever-arm"]],
+    "momenttipiste": [["reference-point"], ["moment-condition"], ["lever-arm", "left2"], ["component", "left3"]],
+    "pesulava": [["tension"], ["centre-of-mass", "left2"]],
+    "kaatuminen": [["support-area"], ["centre-of-mass", "left2"], ["toppling", "left3"]],
+    "ennuste2": [["toppling"], ["centre-of-mass", "left4"]],
+    "maalari": [["weight"], ["centre-of-mass", "left3"]],
+    "esim": [["uniform-body"]],
+    "ratk": [["moment-condition", "left2"]],
+    "kantaja-paahan": []
+  }
+}

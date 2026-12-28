@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["mass-defect"], ["binding-energy"], ["reaction-energy"]],
+    "hook": [["nucleon", "left3"], ["binding-energy", "left3"]],
+    "massavaje": [["mass-defect"], ["nucleon"], ["atomic-mass-unit", "left4"]],
+    "sidosenergia": [["binding-energy"], ["nucleon"], ["atomic-mass-unit", "left3"]],
+    "arki": [["mass-defect", "right3"], ["binding-energy", "right1"]],
+    "ennuste": [["binding-per-nucleon"]],
+    "simu": [],
+    "sidososuus": [["binding-per-nucleon"], ["mass-number"], ["nucleon"]],
+    "hopea-lyijy": [["binding-energy", "left5"], ["nucleon", "left5"]],
+    "esim": [["binding-energy"], ["atomic-mass-unit"], ["binding-per-nucleon"]],
+    "ratk": [["mass-defect", "left3"], ["binding-energy", "left5"], ["nucleon", "left6"]],
+    "fuusio-fissio": [["fusion", "fu"], ["fission", "fi"]],
+    "alfa": [["alpha-decay"], ["reaction-energy", "left2"]],
+    "lopuksi": [["mass-defect"], ["binding-energy", "e"]]
+  }
+}

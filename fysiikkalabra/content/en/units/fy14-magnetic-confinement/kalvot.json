@@ -1,0 +1,414 @@
+{
+ "title": "Magnetic confinement",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 2.4",
+   "fig": "fy14-magnetic-confinement/hero",
+   "keys": [
+    "The **magnetic force** on a moving charge",
+    "Circles, **helices** and **magnetic mirrors**",
+    "Why a **ring** is still hard"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "A wall you cannot see",
+   "left": [
+    {
+     "p": "A fusion **plasma** is about $1.5 \\cdot 10^{8}\\,\\text{K}$. Even tungsten melts at about $3400\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "fig": "fy14-magnetic-confinement/hero",
+     "f": false
+    },
+    {
+     "p": "**How can a magnetic field keep it away from the walls?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Charged particles feel magnetic forces. Collect first ideas."
+  },
+  {
+   "type": "ennusta",
+   "id": "field-predict",
+   "title": "A stronger field",
+   "left": [
+    {
+     "p": "A **proton** crosses a **field** at $2.0 \\cdot 10^{6}\\,\\text{m/s}$. Double the field: what is the **radius**?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/orbit0",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "It doubles."
+      },
+      {
+       "text": "It halves.",
+       "right": true
+      },
+      {
+       "text": "It stays the same."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** About $20.9\\,\\text{mm}$ becomes $10.4\\,\\text{mm}$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lorentz",
+   "title": "The magnetic force",
+   "left": [
+    {
+     "p": "It acts only on a **moving** charge: the **Lorentz force**.",
+     "f": false
+    },
+    {
+     "math": "F = |q|vB\\sin\\alpha",
+     "f": false
+    },
+    {
+     "p": "Always **perpendicular** to $\\overline{v}$ and $\\overline{B}$.",
+     "f": "g1"
+    },
+    {
+     "p": "It does no work: the **speed** stays the same.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lorentz",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "α is the angle between the velocity and the field. Right-hand rule for a positive charge; a negative charge is pushed the opposite way."
+  },
+  {
+   "type": "pohdi",
+   "id": "along",
+   "title": "Along the field",
+   "left": [
+    {
+     "p": "A proton moves exactly along a **field line**. What is the force on it?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/along",
+     "f": false
+    },
+    {
+     "p": "Zero: along the field $\\alpha = 0$, so $\\sin\\alpha = 0$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "orbit",
+   "title": "Radius and period",
+   "left": [
+    {
+     "p": "Across a uniform field, the particle moves on a **circle**.",
+     "f": false
+    },
+    {
+     "math": "r = \\frac{mv}{|q|B}",
+     "f": "g1"
+    },
+    {
+     "math": "T = \\frac{2\\pi m}{|q|B}",
+     "f": "g2"
+    },
+    {
+     "p": "$T$ does not depend on the speed.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/period",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "The radius r is called the gyroradius: a stronger field gives a smaller circle."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "A deuteron in a tokamak",
+   "left": [
+    {
+     "p": "A deuteron moves at $1.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to $B = 5.0\\,\\text{T}$.",
+     "f": false
+    },
+    {
+     "p": "$m = 3.344 \\cdot 10^{-27}\\,\\text{kg}$, $q = e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Find $r$ and $T$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/deut",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "The magnetic force is the centripetal force: |q|vB = mv²/r."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "A few millimetres",
+   "left": [
+    {
+     "math": "r = \\frac{mv}{|q|B}",
+     "f": false
+    },
+    {
+     "math": "r = \\frac{3.344 \\cdot 10^{-27}\\,\\text{kg} \\cdot 1.0 \\cdot 10^{6}\\,\\text{m/s}}{1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 5.0\\,\\text{T}} = 4.17\\,\\text{mm}",
+     "f": "g1"
+    },
+    {
+     "math": "T = \\frac{2\\pi m}{|q|B} = 2.62 \\cdot 10^{-8}\\,\\text{s}",
+     "f": "g2"
+    },
+    {
+     "answer": "$r \\approx 4.2\\,\\text{mm}$ and $T \\approx 26\\,\\text{ns}$.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/deut",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "cols": "c64",
+   "notes": "The deuteron circles about 38 million times a second, on a circle tiny compared with a plasma about 2 m across."
+  },
+  {
+   "type": "ennusta",
+   "id": "mirror-predict",
+   "title": "Which protons turn back?",
+   "left": [
+    {
+     "p": "Ends: $4 \\times$ stronger field. $\\theta$ is the **pitch angle**. Which **protons** turn back?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/mirror0",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Small $\\theta$: almost along the lines."
+      },
+      {
+       "text": "Large $\\theta$: mostly across.",
+       "right": true
+      },
+      {
+       "text": "All of them."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** With this mirror $\\theta \\geq 30^\\circ$ is trapped.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mirror",
+   "title": "Helix and mirror",
+   "left": [
+    {
+     "p": "The particle circles and slides along the line: a **helix**.",
+     "f": false
+    },
+    {
+     "p": "In a **magnetic mirror** it turns back if",
+     "f": "g1"
+    },
+    {
+     "math": "\\sin^2\\theta \\geq \\frac{B_0}{B_{\\max}}",
+     "f": "g1"
+    },
+    {
+     "p": "Others escape through the **loss cone**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mirror",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "The force does no work, so as more of the motion turns into circling, less is left for sliding: v_parallel shrinks."
+  },
+  {
+   "type": "tilanne",
+   "id": "earth",
+   "title": "A natural mirror",
+   "left": [
+    {
+     "p": "The Earth's field traps charged particles in the **radiation belts**.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/earth",
+     "f": false
+    },
+    {
+     "p": "Some reach the upper air near the poles: the **northern lights**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "oivalla",
+   "id": "torus",
+   "title": "Why a ring?",
+   "left": [
+    {
+     "p": "A straight field has ends, and particles leak out.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/torus",
+     "f": false
+    },
+    {
+     "p": "Bend it into a **torus**: the field lines close, and there are no ends.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "drift",
+   "title": "The ring drifts",
+   "left": [
+    {
+     "p": "The field is stronger near the centre, so ions and electrons **drift** apart.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/drift",
+     "f": false
+    },
+    {
+     "p": "An **electric field** forms and the plasma drifts into the wall.",
+     "f": "g1"
+    },
+    {
+     "p": "The cure: **twist** the field lines.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "The next chapters show how tokamaks and stellarators twist the field."
+  },
+  {
+   "type": "pohdi",
+   "id": "collective",
+   "title": "One particle is not a plasma",
+   "left": [
+    {
+     "p": "The simulation's proton circles for ever. **Why does this not prove confinement?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/collide",
+     "f": false
+    },
+    {
+     "p": "A real plasma has collisions, currents, drifts and **instabilities**.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "About 10²⁰ ions per cubic metre. Turbulence carries heat out much faster than single-particle theory predicts; ZETA 1958 showed kinks."
+  },
+  {
+   "type": "sovella",
+   "id": "find-error",
+   "title": "Find the error",
+   "left": [
+    {
+     "p": "\"An electron has the same charge and speed, so its circle is the same size.\" What is wrong?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pe",
+     "f": false
+    },
+    {
+     "p": "$r = mv/(|q|B)$ depends on mass: the **electron's** circle is $1836$ times smaller, about $0.011\\,\\text{mm}$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the wall",
+   "left": [
+    {
+     "p": "**How can a magnetic field hold a fuel that would melt any container?**",
+     "f": false
+    },
+    {
+     "fig": "fy14-magnetic-confinement/hero",
+     "f": false
+    },
+    {
+     "p": "Charges circle around field lines, but slide **along** them.",
+     "f": "g1"
+    },
+    {
+     "p": "So the lines are closed into a twisted **ring**.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

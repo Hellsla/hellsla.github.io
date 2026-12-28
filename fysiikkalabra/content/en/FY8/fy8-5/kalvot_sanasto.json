@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["standing-wave"], ["probability"], ["orbital"], ["electron-shell"]],
+    "kysymys": [["orbital"], ["bohr-model"], ["probability", "left3"]],
+    "ennuste": [["nucleus"]],
+    "raja": [],
+    "orbitaali": [["orbital"], ["standing-wave"], ["probability", "left2"]],
+    "etaisyys": [],
+    "kuori": [["nucleus"], ["bohr-model", "left3"]],
+    "kieli": [["standing-wave"], ["quantum", "right3"]],
+    "solmut": [["nodal-surface"]],
+    "kuoret": [["quantum-number", "left2"], ["subshell", "a"], ["orbital", "a"], ["pauli-principle", "b"]],
+    "hiili": [["orbital"], ["ground-state"], ["valence-electron", "right4"]],
+    "esim": [["orbital"], ["photon"]],
+    "ratk": [["photon", "left2"], ["wavelength", "left3"]],
+    "tuuletin": [["orbital"]]
+  }
+}

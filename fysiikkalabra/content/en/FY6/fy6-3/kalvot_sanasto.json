@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["resistance"], ["ohms-law"], ["characteristic-curve"], ["resistivity"]],
+    "miksi": [["electric-current-sahkovirta"], ["resistance", "left3"], ["internal-energy", "left3"]],
+    "mittaa": [["voltage"], ["electric-current-sahkovirta"]],
+    "resistanssi": [["resistance"], ["electric-current-sahkovirta"], ["in-series", "left4"], ["in-parallel", "left4"]],
+    "synty": [["electron", "left2"], ["ion", "left2"], ["resistance", "left2"]],
+    "ennuste": [["filament-lamp"], ["voltage"]],
+    "lamppu": [["filament-lamp"]],
+    "ohmi": [["ohms-law"], ["directly-proportional"], ["characteristic-curve", "left3"], ["filament-lamp", "left4"]],
+    "kuluu": [["ammeter"], ["resistor"], ["internal-energy", "left2"]],
+    "resistiivisyys": [["resistance"], ["cross-section-poikkipinta-ala", "left4"], ["resistivity", "left5"]],
+    "aineet": [["resistivity", "right1"], ["nichrome", "right1"]],
+    "lanka": [["resistance"]],
+    "esim": [["resistor"], ["constantan"], ["cross-section-poikkipinta-ala"], ["resistivity"]],
+    "ratk": [["constantan"], ["resistance", "left5"]],
+    "lopuksi": [["cross-section-poikkipinta-ala"], ["resistance"]]
+  }
+}

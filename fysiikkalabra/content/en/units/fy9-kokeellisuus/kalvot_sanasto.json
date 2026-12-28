@@ -1,0 +1,17 @@
+{"slides": {
+  "otsikko": [["uncertainty"], ["measurement-result"], ["systematic-error"]],
+  "ennuste": [["mean"]],
+  "suunnitelma": [],
+  "kasittely": [["fitted-line", "left4"], ["slope", "left4"]],
+  "virheet": [["random-error"], ["scatter"], ["systematic-error", "left2"], ["mean"]],
+  "tunnista": [],
+  "virhe-resoluutio": [["uncertainty"], ["reaction-time", "left2"], ["resolution", "left3"]],
+  "virhe-kulmakerroin": [["slope"], ["fitted-line", "left2"]],
+  "simulaatio": [["slope"], ["constant-term"]],
+  "virhe-johtopaatos": [["hypothesis"], ["uncertainty", "left3"]],
+  "esim": [["uncertainty"], ["relative-uncertainty"], ["period"]],
+  "ratk": [["mean", "left1"], ["range", "left1"], ["period", "left4"]],
+  "suunnittele": [["spring-constant"], ["slope", "left3"]],
+  "leikkaus": [["systematic-error", "left2"], ["slope", "left3"], ["density", "left3"]],
+  "kooste": []
+}}

@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["power"], ["kilowatt-hour"]],
+    "lasku": [["power"]],
+    "teho": [["power"]],
+    "ennuste": [["power"]],
+    "kuvaaja": [["power"], ["slope", "left2"]],
+    "mittarit": [["power"]],
+    "kaavat": [["power"]],
+    "kwh": [["kilowatt-hour"], ["power", "left3"], ["unit-price", "left4"]],
+    "tehot": [["power"]],
+    "esim1": [["power"]],
+    "ratk1": [["power", "left2"], ["unit-price"]],
+    "esim2": [["power"]],
+    "ratk2": [["power", "left2"], ["unit-price", "left4"]],
+    "virhe": [["power"], ["kilowatt-hour", "left4"]]
+  }
+}

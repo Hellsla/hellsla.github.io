@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["extrapolation"], ["measurement-uncertainty"]],
+    "herata": [["pressure"], ["temperature", "left4"]],
+    "ennuste": [["dilute-gas"], ["pressure"]],
+    "koe": [["volume"], ["pressure", "left3"], ["temperature", "left2"]],
+    "nollapiste": [["absolute-zero"], ["kinetic-energy", "left2"], ["extrapolation", "left3"]],
+    "pisteet": [["measurement-uncertainty", "left2"]],
+    "kaava": [],
+    "epavarmuus": [["uncertainty"]],
+    "tarkkuus": [["uncertainty"], ["slope", "left5"]],
+    "esim": [["absolute-zero"], ["uncertainty"]],
+    "ratk": [["uncertainty", "left4"]],
+    "epaonnistui": [["uncertainty", "left3"]],
+    "mitattu": [["absolute-zero"]],
+    "yhteenveto": [["uncertainty", "left4"], ["measurement", "left5"]]
+  }
+}

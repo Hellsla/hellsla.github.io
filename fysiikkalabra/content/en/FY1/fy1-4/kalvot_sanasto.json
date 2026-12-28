@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["graph"], ["fitted-line"], ["slope"]],
+    "herate": [["trolley"]],
+    "kuvaaja": [["horizontal-axis", "left2"], ["vertical-axis", "left3"], ["quantity", "left2"], ["axis-scale", "left5"]],
+    "sovitus": [["uncertainty"], ["random-error"], ["broken-line", "left2"], ["deviation", "left4"]],
+    "pysahdy": [["measurement-error", "left2"]],
+    "simulaatio": [["fitted-line"], ["slope"]],
+    "lineaarinen": [["linear-model"], ["slope", "left2"], ["constant-term", "left3"], ["directly-proportional", "left4"]],
+    "alue": [["interpolation"], ["extrapolation", "left2"], ["estimate", "left3"]],
+    "yhtalo": [],
+    "luenta": [["slope"], ["fitted-line"], ["reading-error", "left2"]],
+    "pysahdy-k": [["distance-time-graph"], ["slope"]],
+    "merkki": [["slope"], ["distance-time-graph", "left3"], ["density", "left4"]],
+    "esim1": [["kettle"], ["power"], ["heat-loss"]],
+    "ratk1": [],
+    "kaareutuu": [["linear-model"], ["scatter", "left3"]],
+    "virhekasitys": [["origin"], ["data-point"], ["directly-proportional", "g1"]]
+  }
+}
