@@ -144,5 +144,19 @@
   "fission": {"en": "fission", "fi": "fissio"},
   "megaelectronvolt": {"en": "megaelectronvolt", "fi": "megaelektronivoltti"},
   "q-value": {"en": "Q-value", "fi": "Q-arvo"},
-  "energy": {"en": "energy", "fi": "energia"}
+  "energy": {"en": "energy", "fi": "energia"},
+  "lorentz-force": {"en": "Lorentz force", "fi": "Lorentzin voima"},
+  "speed": {"en": "speed", "fi": "vauhti"},
+  "field-line": {"en": "field line", "fi": "kenttäviiva"},
+  "period": {"en": "period", "fi": "jaksonaika"},
+  "helix": {"en": "helix", "fi": "ruuviviiva", "match": "helix|helices"},
+  "magnetic-mirror": {"en": "magnetic mirror", "fi": "magneettinen peili"},
+  "pitch-angle": {"en": "pitch angle", "fi": "kallistuskulma"},
+  "loss-cone": {"en": "loss cone", "fi": "häviökartio"},
+  "radiation-belt": {"en": "radiation belt", "fi": "säteilyvyö"},
+  "aurora": {"en": "northern lights", "fi": "revontulet"},
+  "torus": {"en": "torus", "fi": "torus"},
+  "drift": {"en": "drift", "fi": "ajautuminen", "match": "drift(?:s|ing)?"},
+  "instability": {"en": "instability", "fi": "epävakaus", "match": "instabilit(?:y|ies)"},
+  "confinement": {"en": "confinement", "fi": "koossapito"}
 }

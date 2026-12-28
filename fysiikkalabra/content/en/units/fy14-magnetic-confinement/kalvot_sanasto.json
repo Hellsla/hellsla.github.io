@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["magnetic-force"], ["magnetic-field"], ["helix"], ["magnetic-mirror"]],
+  "why": [["plasma"], ["magnetic-field"]],
+  "field-predict": [["radius"], ["proton"]],
+  "lorentz": [["lorentz-force"], ["perpendicular", "g1"], ["speed", "g2"]],
+  "along": [["field-line"], ["proton"]],
+  "orbit": [["radius", "g1"], ["period", "g2"]],
+  "example": [["perpendicular"], ["radius"], ["period"]],
+  "solution": [["radius"], ["period"]],
+  "mirror-predict": [["pitch-angle"], ["proton"]],
+  "mirror": [["helix"], ["magnetic-mirror", "g1"], ["loss-cone", "g2"]],
+  "earth": [["radiation-belt"], ["aurora", "g1"]],
+  "torus": [["torus", "g1"], ["field-line", "g1"]],
+  "drift": [["drift"], ["electric-field", "g1"]],
+  "collective": [["confinement"], ["instability", "left3"]],
+  "find-error": [["electron", "left3"], ["mass", "left3"]],
+  "back": [["field-line", "g1"]]
+}}
