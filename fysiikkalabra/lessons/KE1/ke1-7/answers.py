@@ -8,17 +8,17 @@ M = lambda **k: sum(AR[e] * c for e, c in k.items())                   # molar m
 a = {}
 # Level 1
 a["ke1-7-L1-01"] = M(C=1, O=2)                                         # M(CO2) = 12,01 + 2·16,00 = 44,01 g/mol
-a["ke1-7-L1-03"] = 54.0 / AR["Al"]                                     # n(Al) = 54,0 g / 26,98 g/mol = 2,001 mol -> 2,00
+a["ke1-7-L1-03"] = 54.0 / AR["Al"]                                     # mass read from the scale in the task figure: n(Al) = 54,0 g / 26,98 g/mol = 2,001 mol -> 2,00
 a["ke1-7-L1-04"] = 0.250 * M(Ca=1, C=1, O=3)                           # m(CaCO3) = 0,250 mol · 100,09 g/mol = 25,02 g -> 25,0
 a["ke1-7-L1-05"] = 0.30 * NA                                           # N(H2O) = 0,30 mol · N_A = 1,807e23 -> 1,8e23
 a["ke1-7-L1-06"] = 12 + 22 + 11                                        # atoms in one C12H22O11 molecule = 45
 # Level 2
 a["ke1-7-L2-01"] = 1.20e24 / NA * M(H=2, O=1)                          # mass of 1,20e24 water molecules = 1,993 mol · 18,016 g/mol = 35,90 g
 a["ke1-7-L2-02"] = 0.250 / M(C=6, H=8, O=6) * NA                       # 250 mg = 0,250 g ascorbic acid: n = 1,420e-3 mol, N = 8,55e20
-a["ke1-7-L2-03"] = (18.0 / M(H=2, O=1)) / (18.0 / M(C=1, O=2))         # equal masses: N ratio H2O/CO2 = M(CO2)/M(H2O) = 2,443
-a["ke1-7-L2-04"] = 14.8 / M(Ca=1, O=2, H=2) * 2 * NA                   # O atoms in 14,8 g Ca(OH)2 = 2·0,1997 mol·N_A = 2,406e23
+a["ke1-7-L2-03"] = (18.0 / M(H=2, O=1)) / (18.0 / M(C=1, O=2))         # 18,0 g from the two scales in the figure; equal masses: N ratio H2O/CO2 = M(CO2)/M(H2O) = 2,443
+a["ke1-7-L2-04"] = 14.8 / M(Ca=1, O=2, H=2) * 2 * NA                   # formula unit (1 Ca2+, 2 OH-) from the figure: O atoms in 14,8 g Ca(OH)2 = 2·0,1997 mol·N_A = 2,406e23
 a["ke1-7-L2-05"] = 5 * 12.5 / M(Cu=1, S=1, O=9, H=10)                  # n(H2O) in 12,5 g CuSO4·5H2O = 5·0,05006 mol = 0,2503 mol
-a["ke1-7-L2-06"] = 1.2 * 150 / 100 / M(Na=1, Cl=1)                     # salt in 150 g of food with 1,2 g/100 g: 1,8 g -> 0,0308 mol
+a["ke1-7-L2-06"] = 1.2 * 150 / 100 / M(Na=1, Cl=1)                     # label in the figure: salt in 150 g of food with 1,2 g/100 g: 1,8 g -> 0,0308 mol
 a["ke1-7-L2-07"] = M(Al=2, S=3, O=12)                                  # M(Al2(SO4)3) = 342,14 g/mol
 # Level 3
 a["ke1-7-L3-01"] = 8.38 / 0.150                                        # unknown element: M = 8,38 g / 0,150 mol = 55,87 g/mol (iron)

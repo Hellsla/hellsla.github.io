@@ -176,6 +176,139 @@ def hiukkaset():
     return f.svg()
 
 
+def oh_group(f, x, y, r):
+    """One hydroxide ion: O (red) with one H (white), the charge sign beside it."""
+    f.circle(x, y, r, HOT, INK, 2.5)
+    f.circle(x + 1.22 * r, y - 0.7 * r, r * 0.6, WHITE, INK, 2.5)
+    f.tex(x, y, r"\mathrm{O}", "middle", WHITE, size=28, w=44)
+    f.tex(x + 1.22 * r, y - 0.7 * r, r"\mathrm{H}", "middle", size=24, w=34)
+
+
+def ca_ion(f, x, y, r):
+    f.circle(x, y, r, GOOD, INK, 2.5)
+    f.tex(x, y, r"\mathrm{Ca}^{2+}", "middle", WHITE, size=26, w=80)
+
+
+def moolimassa_osat():
+    """Theory: the molar mass of Ca(OH)2 is built from its atoms; the bar is to scale."""
+    f = Fig("ke17-osat", 394, "Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa "
+            "kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol "
+            "koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol.")
+    ca_ion(f, 120, 80, 46)
+    for x in (270, 420):
+        oh_group(f, x, 80, 34)
+        f.tex(x + 8, 140, r"\mathrm{OH}^-", "middle", w=90)
+    f.tex(120, 150, r"\mathrm{Ca}^{2+}", "middle", w=90)
+    f.path("M222,30 Q205,80 222,130", stroke=INK, w=4); f.path("M480,30 Q497,80 480,130", stroke=INK, w=4)
+    f.tex(510, 126, r"2", "middle", size=30, w=30)
+    x0, k = 40.0, 520 / 74.096
+    w_ca, w_o, w_h = 40.08 * k, 32.00 * k, 2.016 * k
+    f.rect(x0, 196, w_ca, 56, GOOD, INK, 2.5)
+    f.rect(x0 + w_ca, 196, w_o, 56, HOT, INK, 2.5)
+    f.rect(x0 + w_ca + w_o, 196, w_h, 56, WHITE, INK, 2.5)
+    f.tex(x0 + w_ca / 2, 224, r"\mathrm{Ca}", "middle", WHITE, w=80)
+    f.tex(x0 + w_ca + w_o / 2, 224, r"2\,\mathrm{O}", "middle", WHITE, w=80)
+    f.line(x0 + w_ca + w_o + w_h / 2, 252, x0 + w_ca + w_o + w_h / 2, 310, INK, 2)
+    f.tex(x0 + w_ca / 2, 288, r"40{,}08\,\text{g/mol}", "middle", w=200)
+    f.tex(x0 + w_ca + w_o / 2 - 14, 288, r"32{,}00\,\text{g/mol}", "middle", w=180)
+    f.tex(470, 326, r"2\,\mathrm{H}\colon\ 2{,}016\,\text{g/mol}", "middle", w=250)
+    f.line(x0, 344, x0 + 520, 344, INK, 2.5); f.line(x0, 336, x0, 352, INK, 2.5); f.line(x0 + 520, 336, x0 + 520, 352, INK, 2.5)
+    f.tex(300, 372, r"M \approx 74{,}10\,\text{g/mol}", "middle", w=360)
+    return f.svg()
+
+
+def al_fe():
+    """End of theory: 10 g of aluminium and 10 g of iron; one dot stands for 10^22 atoms (22 and 11 dots)."""
+    f = Fig("ke17-alfe", 420, "Kaksi vaakaa, kummallakin 10 g metallia. Malli: yksi piste on 10 potenssiin 22 atomia. Alumiinipisteitä "
+            "on 22 ja rautapisteitä 11, koska yksi rauta-atomi on noin kaksi kertaa niin raskas kuin alumiiniatomi.")
+    for cx, name, n_, fill, cols, amount in ((150, r"\text{alumiini}", 22, ALUMINIUM, 6, r"0{,}371\,\text{mol}"),
+                                             (450, r"\text{rauta}", 11, IRON, 6, r"0{,}179\,\text{mol}")):
+        rows = math.ceil(n_ / cols)
+        for k in range(n_):
+            r_, c = divmod(k, cols)
+            f.circle(cx - 27 * (cols - 1) / 2 + 27 * c, 190 - 27 * r_, 11, fill, INK, 2)
+        scale_body(f, cx, 208, 230, 90, r"10\,\text{g}")
+        f.tex(cx, 336, name, "middle", w=180)
+        f.tex(cx, 374, r"n \approx " + amount, "middle", w=240)
+    f.line(300, 40, 300, 390, RULE, 2, "6 6")
+    f.tex(300, 408, r"\text{yksi piste} = 10^{22}\,\text{atomia, ei mittakaavassa}", "middle", MUTED, size=24, w=580)
+    return f.svg()
+
+
+def t_happi():
+    """Task figure (L1-02): particles of oxygen gas as a model."""
+    f = Fig("ke17-happi", 340, "Malli happikaasusta suljetussa astiassa: hiukkaset ovat kahden punaisen happiatomin pareja, eivätkä "
+            "parit kosketa toisiaan. Kuva ei ole mittakaavassa.")
+    f.rect(70, 20, 460, 260, GLASS, INK, 3, 18)
+    for x, y, a in ((145, 75, 20), (285, 65, 110), (440, 85, 60), (200, 160, 150), (360, 155, 10), (475, 190, 100),
+                    (135, 228, 75), (285, 235, 40), (415, 240, 140)):
+        dx, dy = 17 * math.cos(math.radians(a)), 17 * math.sin(math.radians(a))
+        f.circle(x - dx, y - dy, 20, HOT, INK, 2.5); f.circle(x + dx, y + dy, 20, HOT, INK, 2.5)
+    f.tex(300, 310, r"\text{punainen pallo = happiatomi, ei mittakaavassa}", "middle", MUTED, size=24, w=560)
+    return f.svg()
+
+
+def t_folio():
+    """Task figure (L1-03): a crumpled ball of aluminium foil on a scale."""
+    f = Fig("ke17-folio", 330, "Rypistetty alumiinifoliopallo keittiövaa'alla. Vaa'an näyttö on 54,0 g.")
+    f.path("M232,152 L222,116 L246,82 L280,66 L322,62 L362,84 L378,118 L366,152 Z", ALUMINIUM, INK, 3)
+    for d in ("M246,82 L278,108 L322,62", "M278,108 L268,152", "M278,108 L330,118 L362,84", "M330,118 L352,152", "M222,116 L278,108",
+              "M330,118 L378,118"):
+        f.path(d, stroke=METAL_EDGE, w=2.5)
+    scale_body(f, 300, 154, 360, 150, r"54{,}0\,\text{g}", size=34)
+    return f.svg()
+
+
+def t_caoh2():
+    """Task figure (L2-04): one formula unit of calcium hydroxide."""
+    f = Fig("ke17-caoh2", 250, "Yksi kalsiumhydroksidin kaavayksikkö mallina: yksi kalsiumioni ja sen kummallakin puolella yksi "
+            "hydroksidi-ioni. Hydroksidi-ionissa on yksi happiatomi ja yksi vetyatomi.")
+    oh_group(f, 120, 110, 44); ca_ion(f, 290, 110, 56); oh_group(f, 440, 110, 44)
+    for x, t in ((135, r"\mathrm{OH}^-"), (290, r"\mathrm{Ca}^{2+}"), (455, r"\mathrm{OH}^-")):
+        f.tex(x, 200, t, "middle", w=110)
+    return f.svg()
+
+
+def t_kaksivaakaa():
+    """Task figure (L2-03): 18,0 g of water and 18,0 g of dry ice on two scales."""
+    f = Fig("ke17-kaksivaakaa", 360, "Kaksi vaakaa. Vasemmalla lasissa vettä, oikealla astiassa kuivajäätä eli kiinteää "
+            "hiilidioksidia. Kummankin näytteen massa on 18,0 g; astioiden massa on vähennetty.")
+    glass = "M115,70 L128,188 Q130,196 138,196 H178 Q186,196 188,188 L201,70"
+    f.path(glass + " Z", GLASS)
+    f.path("M122,132 Q140,126 158,132 T194,132 L188,188 Q186,194 178,194 H138 Q130,194 128,188 Z", WATER_LIGHT)
+    f.path(glass, stroke=INK, w=3.5)
+    f.path("M378,168 Q382,196 402,196 H482 Q502,196 506,168 Z", GLASS, INK, 3.5)
+    for d in ("M396,167 L402,130 L432,116 L446,140 L440,167 Z", "M440,167 L448,128 L478,122 L492,148 L486,167 Z"):
+        f.path(d, WHITE, INK, 3)
+    f.path("M402,130 L426,142 L432,116 M426,142 L424,167 M448,128 L466,144 L492,148", stroke=METAL_EDGE, w=2)
+    for x in (415, 455, 480):
+        f.path(f"M{x},104 q-12,-14 0,-28 q12,-14 0,-28", stroke=METAL_EDGE, w=3, extra='stroke-linecap="round"')
+    for cx, name in ((158, r"\text{vesi}"), (442, r"\text{kuivajää}")):
+        scale_body(f, cx, 197, 240, 100, r"18{,}0\,\text{g}", size=28)
+        f.tex(cx, 332, name, "middle", w=240)
+    return f.svg()
+
+
+def t_suola():
+    """Task figure (L2-06): a food package label (example)."""
+    f = Fig("ke17-suola", 350, "Valmisruoan pakkausmerkintä (esimerkki): annoksen koko 150 g. Ravintosisältö 100 g:aa kohti: "
+            "energiaa 520 kJ, rasvaa 4,8 g, hiilihydraatteja 14 g, proteiinia 6,0 g ja suolaa 1,2 g.")
+    f.rect(100, 14, 400, 322, SAND_LIGHT, INK, 3, 16)
+    f.tex(300, 46, r"\textbf{Kasviskeitto}", "middle", size=28, w=360)
+    f.tex(300, 84, r"\text{annos } 150\,\text{g}", "middle", w=360)
+    f.line(120, 106, 480, 106, INK, 3)
+    f.tex(300, 130, r"\text{ravintosisältö } /\, 100\,\text{g}", "middle", w=360)
+    f.line(120, 150, 480, 150, INK, 1.5)
+    for k, (name, val) in enumerate(((r"\text{energia}", r"520\,\text{kJ}"), (r"\text{rasva}", r"4{,}8\,\text{g}"),
+                                     (r"\text{hiilihydraatit}", r"14\,\text{g}"), (r"\text{proteiini}", r"6{,}0\,\text{g}"),
+                                     (r"\text{suola}", r"1{,}2\,\text{g}"))):
+        y = 174 + 34 * k
+        f.tex(230, y, name, "middle", w=210)
+        f.tex(420, y, val, "middle", w=130)
+        if k < 4: f.line(120, y + 17, 480, y + 17, RULE, 1.5)
+    return f.svg()
+
+
 def mn_kuvaaja():
     """Task figure (ke1-7-L3-04): measured masses of samples of one element against their amounts of substance."""
     f = Fig("ke17-mn", 360, "Kuvaaja mittakaavassa: näytteiden massa m grammoina ainemäärän n funktiona mooleina. Mittauspisteet "
@@ -190,4 +323,6 @@ def mn_kuvaaja():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "maarat": maarat, "muunto": muunto, "moolit": moolit, "hiukkaset": hiukkaset, "mn-kuvaaja": mn_kuvaaja}
+FIGURES = {"hero": hero, "maarat": maarat, "muunto": muunto, "moolit": moolit, "hiukkaset": hiukkaset, "mn-kuvaaja": mn_kuvaaja,
+           "moolimassa-osat": moolimassa_osat, "al-fe": al_fe, "happi": t_happi, "folio": t_folio, "caoh2": t_caoh2,
+           "kaksi-vaakaa": t_kaksivaakaa, "suolapakkaus": t_suola}

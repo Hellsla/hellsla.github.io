@@ -12,7 +12,7 @@
     {
       "id": "ke1-7-L1-02",
       "level": 1,
-      "text": "Happikaasu koostuu $\\ce{O2}$-molekyyleistä. Mikä on happikaasun moolimassa?",
+      "text": "Kuvassa on mallikuva happikaasusta. Mikä on happikaasun moolimassa?",
       "answer": "$32{,}00\\,\\text{g/mol}$",
       "unit": "",
       "tolerance": 0.02,
@@ -37,16 +37,21 @@
       ],
       "kind": [
         "concept"
-      ]
+      ],
+      "figure": "ke1-7/happi"
     },
     {
       "id": "ke1-7-L1-03",
       "level": 1,
-      "text": "Alumiinifolion massa on $54{,}0\\,\\text{g}$. Kuinka suuri on alumiinin ainemäärä?",
+      "text": "Vaa'alla on rypistetty alumiinifoliopallo. Kuinka suuri on pallon alumiinin ainemäärä?",
       "answer": 2.0,
       "unit": "mol",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "figure": "ke1-7/folio",
+      "hints": [
+        "Lue massa vaa'an näytöstä. Alumiinin moolimassa on taulukossa."
+      ]
     },
     {
       "id": "ke1-7-L1-04",
@@ -143,7 +148,10 @@
       "answer": 35.9,
       "unit": "g",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "hints": [
+        "Laske ensin ainemäärä molekyylien lukumäärästä ja sen jälkeen massa."
+      ]
     },
     {
       "id": "ke1-7-L2-02",
@@ -152,28 +160,39 @@
       "answer": 8.55e+20,
       "unit": "",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "hints": [
+        "Muunna massa ensin grammoiksi."
+      ]
     },
     {
       "id": "ke1-7-L2-03",
       "level": 2,
-      "text": "Kummassakin näytteessä on $18{,}0\\,\\text{g}$ ainetta: toisessa vettä $\\ce{H2O}$, toisessa hiilidioksidia $\\ce{CO2}$. Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on?",
+      "text": "Vaaoilla on vettä ja kuivajäätä eli kiinteää hiilidioksidia. Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on?",
       "answer": 2.44,
       "unit": "",
       "tolerance": 0.02,
       "kind": [
         "reasoning"
       ],
-      "core": true
+      "core": true,
+      "figure": "ke1-7/kaksi-vaakaa",
+      "hints": [
+        "Kun massa on sama, ainemäärää vertaavat vain moolimassat."
+      ]
     },
     {
       "id": "ke1-7-L2-04",
       "level": 2,
-      "text": "Kalsiumhydroksidin kaava on $\\ce{Ca(OH)2}$. Kuinka monta happiatomia on $14{,}8\\,\\text{g}$:ssa kalsiumhydroksidia?",
+      "text": "Kuvassa on yksi kalsiumhydroksidin kaavayksikkö. Kuinka monta happiatomia on $14{,}8\\,\\text{g}$:ssa kalsiumhydroksidia?",
       "answer": 2.41e+23,
       "unit": "",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "figure": "ke1-7/caoh2",
+      "hints": [
+        "Laske kuvan ioneista, montako happiatomia yhdessä kaavayksikössä on."
+      ]
     },
     {
       "id": "ke1-7-L2-05",
@@ -182,19 +201,26 @@
       "answer": 0.25,
       "unit": "mol",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "hints": [
+        "Yhtä kaavayksikköä kohti on viisi vesimolekyyliä, ja niiden massa kuuluu moolimassaan."
+      ]
     },
     {
       "id": "ke1-7-L2-06",
       "level": 2,
-      "text": "Valmisruoan pakkauksessa lukee: suolaa $1{,}2\\,\\text{g}$ / $100\\,\\text{g}$. Yksi annos on $150\\,\\text{g}$. Kuinka suuri on annoksen ruokasuolan $\\ce{NaCl}$ ainemäärä? Aineisto on esimerkki.",
+      "text": "Kuvassa on valmisruoan pakkausmerkintä (esimerkki). Kuinka suuri on yhden annoksen ruokasuolan $\\ce{NaCl}$ ainemäärä?",
       "answer": 0.031,
       "unit": "mol",
       "tolerance": 0.03,
       "kind": [
         "data"
       ],
-      "core": true
+      "core": true,
+      "figure": "ke1-7/suolapakkaus",
+      "hints": [
+        "Laske ensin, montako grammaa suolaa yhdessä annoksessa on."
+      ]
     },
     {
       "id": "ke1-7-L2-07",
@@ -206,7 +232,10 @@
       "kind": [
         "error"
       ],
-      "core": true
+      "core": true,
+      "hints": [
+        "Sulkujen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja."
+      ]
     }
   ],
   "level3": [
@@ -219,6 +248,9 @@
       "tolerance": 0.01,
       "kind": [
         "reasoning"
+      ],
+      "hints": [
+        "Laske, mikä on yhden moolin massa, ja etsi arvoa vastaava alkuaine."
       ]
     },
     {
@@ -231,6 +263,9 @@
       "kind": [
         "model",
         "reasoning"
+      ],
+      "hints": [
+        "Yksi mooli jyviä on $N_\\mathrm{A}$ jyvää."
       ]
     },
     {
@@ -243,6 +278,9 @@
       "kind": [
         "experiment",
         "model"
+      ],
+      "hints": [
+        "Mieti, kuinka pienen massan vaaka pystyy näyttämään."
       ]
     },
     {
@@ -256,6 +294,9 @@
       "kind": [
         "graph",
         "data"
+      ],
+      "hints": [
+        "Suoran kulmakerroin $\\Delta m/\\Delta n$ on moolimassa."
       ]
     },
     {
@@ -288,7 +329,10 @@
             "100"
           ]
         ]
-      }
+      },
+      "hints": [
+        "Yhdessä moolissa kumpaakin yhdistettä on yksi mooli rautaa."
+      ]
     }
   ]
 }

@@ -272,7 +272,7 @@
       "choices": [
         {
           "text": "Sulkujen alaindeksi 3 jäi huomioimatta.",
-          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} M &= 26{,}98\\,\\text{g/mol} + 3 \\cdot 17{,}008\\,\\text{g/mol} \\\\ &\\approx 78{,}00\\,\\text{g/mol} \\end{aligned}$$.",
+          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} M &= 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 17{,}008\\,\\text{g/mol} \\\\ &\\approx 78{,}00\\,\\text{g/mol} \\end{aligned}$$.",
           "correct": true
         },
         {

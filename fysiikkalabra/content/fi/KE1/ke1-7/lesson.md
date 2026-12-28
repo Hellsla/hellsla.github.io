@@ -219,6 +219,9 @@ Ainemäärän yhteydessä sanotaan aina, mitä hiukkasia lasketaan. $1\,\text{mo
   <foreignObject x="405" y="279.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6{,}022 \cdot 10^{23}$</div></foreignObject>
 </svg>
 
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo, jollaisista Avogadron vakio määritettiin: kiteen mitoista ja massasta saadaan atomien lukumäärä.</figcaption></figure>
+
+
 ## Kaava: Ainemäärä ja moolimassa
 
 ### Hiukkasten lukumäärä ja ainemäärä
@@ -321,7 +324,41 @@ Yhdisteen moolimassa on sen atomien moolimassojen summa. Alaindeksi kertoo, mont
 \end{aligned}
 ```
 
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-sugar-crystals.webp" alt="Valkoisia, höyhenmäisiä sokerikiteitä vesikalvossa pyöreän metallirenkaan sisällä."><figcaption>Sokerikiteitä vesikalvossa kansainvälisellä avaruusasemalla.</figcaption></figure>
+
 Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja. Kalsiumhydroksidissa $\ce{Ca(OH)2}$ on yksi $\ce{Ca}$, kaksi $\ce{O}$ ja kaksi $\ce{H}$, joten sen moolimassa on $74{,}10\,\text{g/mol}$. Kidevettä sisältävässä aineessa, kuten $\ce{CuSO4.5H2O}$, myös kidevesi lasketaan mukaan.
+
+<svg data-fig="moolimassa-osat" viewBox="0 0 600 394" role="img" aria-label="Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol." style="max-width:100%;font-size:24px">
+  <circle cx="120" cy="80" r="46" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="80" y="64.5" width="80" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#ffffff">$\mathrm{Ca}^{2+}$</div></foreignObject>
+  <circle cx="270" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="311.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="248" y="63" width="44" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#ffffff">$\mathrm{O}$</div></foreignObject>
+  <foreignObject x="294.5" y="41.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
+  <foreignObject x="233" y="125.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{OH}^-$</div></foreignObject>
+  <circle cx="420" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="461.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="398" y="63" width="44" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#ffffff">$\mathrm{O}$</div></foreignObject>
+  <foreignObject x="444.5" y="41.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
+  <foreignObject x="383" y="125.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{OH}^-$</div></foreignObject>
+  <foreignObject x="75" y="135.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}^{2+}$</div></foreignObject>
+  <path d="M222,30 Q205,80 222,130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M480,30 Q497,80 480,130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <foreignObject x="495" y="108" width="30" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$2$</div></foreignObject>
+  <rect x="40" y="196" width="281.5" height="56" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="321.5" y="196" width="224.5" height="56" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="546" y="196" width="14" height="56" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="140.5" y="209.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$\mathrm{Ca}$</div></foreignObject>
+  <foreignObject x="393.5" y="209.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$2\,\mathrm{O}$</div></foreignObject>
+  <line x1="553" y1="252" x2="553" y2="310" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="80.5" y="273.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40{,}08\,\text{g/mol}$</div></foreignObject>
+  <foreignObject x="329.5" y="273.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$32{,}00\,\text{g/mol}$</div></foreignObject>
+  <foreignObject x="345" y="311.5" width="250" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2\,\mathrm{H}\colon\ 2{,}016\,\text{g/mol}$</div></foreignObject>
+  <line x1="40" y1="344" x2="560" y2="344" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="40" y1="336" x2="40" y2="352" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="560" y1="336" x2="560" y2="352" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <foreignObject x="120" y="357.5" width="360" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$M \approx 74{,}10\,\text{g/mol}$</div></foreignObject>
+</svg>
 
 <svg data-fig="moolit" viewBox="0 0 600 510" role="img" aria-label="Yksi mooli neljää ainetta vierekkäin. Vettä on 18,02 g, hiiltä 12,01 g, ruokasuolaa 58,44 g ja sokeria 342,3 g. Jokaisessa on yhtä monta hiukkasta (vesimolekyyliä, hiiliatomia, kaavayksikköä, sokerimolekyyliä), mutta massat ovat erilaiset. Lasi ja kasat ovat havainnekuvia, eivät mittakaavassa." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="ke17m-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="ke17m-white" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ccd4"/></linearGradient></defs>
@@ -678,6 +715,65 @@ Hiukkasen laji riippuu aineesta. Heliumissa lasketaan atomeja ja vedessä moleky
   <foreignObject x="410" y="265.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kaavayksikkö}$</div></foreignObject>
   <foreignObject x="170" y="315.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ei mittakaavassa}$</div></foreignObject>
 </svg>
+
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-nacl-crystals.webp" alt="Värittömiä, neliömäisiä ja pyramidimaisia ruokasuolakiteitä vesikalvossa metallirenkaan sisällä tummalla taustalla."><figcaption>Natriumkloridikiteitä vesikalvossa kansainvälisellä avaruusasemalla. Kiteen ionihilassa ei ole erillisiä $\ce{NaCl}$-molekyylejä.</figcaption></figure>
+
+### Sama massa, eri määrä atomeja
+
+Kun massa on sama, ainemäärä $n = m/M$ on sitä suurempi, mitä pienempi moolimassa on. Alumiinin moolimassa on $26{,}98\,\text{g/mol}$ ja raudan $55{,}85\,\text{g/mol}$. Siksi $10\,\text{g}$:ssa alumiinia on noin kaksinkertainen määrä atomeja $10\,\text{g}$:aan rautaa verrattuna.
+
+<svg data-fig="al-fe" viewBox="0 0 600 420" role="img" aria-label="Kaksi vaakaa, kummallakin 10 g metallia. Malli: yksi piste on 10 potenssiin 22 atomia. Alumiinipisteitä on 22 ja rautapisteitä 11, koska yksi rauta-atomi on noin kaksi kertaa niin raskas kuin alumiiniatomi." style="max-width:100%;font-size:24px">
+  <circle cx="82.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="109.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="136.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="163.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="190.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="217.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="82.5" cy="163" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="109.5" cy="163" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="136.5" cy="163" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="163.5" cy="163" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="190.5" cy="163" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="217.5" cy="163" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="82.5" cy="136" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="109.5" cy="136" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="136.5" cy="136" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="163.5" cy="136" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="190.5" cy="136" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="217.5" cy="136" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="82.5" cy="109" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="109.5" cy="109" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="136.5" cy="109" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="163.5" cy="109" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <rect x="35" y="208" width="230" height="12.5" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="113" y="220.5" width="73.5" height="11" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <path d="M53.400000000000006,231.4 H246.6 L258.1,298 H41.900000000000006 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="104" y="244" width="92" height="38" rx="5" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="104" y="248.5" width="92" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10\,\text{g}$</div></foreignObject>
+  <foreignObject x="60" y="321.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alumiini}$</div></foreignObject>
+  <foreignObject x="30" y="359.5" width="240" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$n \approx 0{,}371\,\text{mol}$</div></foreignObject>
+  <circle cx="382.5" cy="190" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="409.5" cy="190" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="436.5" cy="190" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="463.5" cy="190" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="490.5" cy="190" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="517.5" cy="190" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="382.5" cy="163" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="409.5" cy="163" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="436.5" cy="163" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="463.5" cy="163" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="490.5" cy="163" r="11" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="335" y="208" width="230" height="12.5" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="413" y="220.5" width="73.5" height="11" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <path d="M353.4,231.4 H546.6 L558.1,298 H341.9 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="404" y="244" width="92" height="38" rx="5" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="404" y="248.5" width="92" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10\,\text{g}$</div></foreignObject>
+  <foreignObject x="360" y="321.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{rauta}$</div></foreignObject>
+  <foreignObject x="330" y="359.5" width="240" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$n \approx 0{,}179\,\text{mol}$</div></foreignObject>
+  <line x1="300" y1="40" x2="300" y2="390" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="10" y="393.5" width="580" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{yksi piste} = 10^{22}\,\text{atomia, ei mittakaavassa}$</div></foreignObject>
+</svg>
+
 
 ## Esimerkki
 
