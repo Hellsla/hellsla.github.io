@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["capacitance"], ["energy"], ["dielectric-strength"]],
+    "herata": [],
+    "rakenne": [["insulator"], ["uniform-field", "right4"]],
+    "kapasitanssi": [],
+    "lataus": [["charging", "right1"], ["discharging", "right3"]],
+    "levy": [],
+    "ennuste-u": [["capacitor"]],
+    "eriste": [["dielectric"], ["polarised"]],
+    "simu": [["dielectric"]],
+    "kytketty": [["dielectric"], ["capacitance"]],
+    "ennuste-w": [["capacitor"]],
+    "energia": [["capacitor"], ["electric-field", "left2"]],
+    "lapilyonti": [["dielectric-strength"], ["spark", "right1"]],
+    "esim": [["capacitor"], ["capacitance"]],
+    "ratk": [["capacitance", "left2"]],
+    "varattu": [["electric-charge"], ["insulator", "left4"]]
+  }
+}

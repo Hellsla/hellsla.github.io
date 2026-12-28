@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["electric-circuit"], ["electric-current"], ["voltage"]],
+    "liikkuu": [["charge", "left2"], ["free-electron", "left2"], ["energy", "left3"]],
+    "johteet": [["conductor-material"], ["insulator"]],
+    "virtapiiri": [["electric-circuit"], ["switch", "left2"], ["conventional-current", "left3"], ["electron", "left4"]],
+    "merkit": [],
+    "kaavio": [["circuit-diagram"], ["switch"], ["battery-cell", "left3"]],
+    "ennuste": [["charge"]],
+    "mittaa": [["charge"]],
+    "virta": [["electric-current"], ["charge"], ["cross-section"]],
+    "heti": [["electron"], ["free-electron", "left2"], ["disturbance", "left3"]],
+    "esim": [["electric-current"], ["charge"], ["electron"]],
+    "ratk": [["electric-current", "left2"], ["charge", "left5"], ["electron", "left5"]],
+    "toinen": [["electric-current"]],
+    "jannite": [["voltage"], ["energy"], ["charge"]],
+    "paristot": [["voltage"], ["energy"], ["charge"]],
+    "arvot": [["voltage"], ["electric-current", "left3"]]
+  }
+}
