@@ -85,6 +85,8 @@ def _local(html, own, subtitle_from, subtitle_to):
 def build(b, site):
     """Write site/ke/ with the build module `b` (its page(), home_tile() and chapter_cards(), in the source language).
     Returns the files written, relative to `site`."""
+    if not FILE.is_file():   # a test's small copy of the project; scripts/test_kemia.py requires the pages in the real one
+        print(f"WARNING no chemistry pages: {FILE} is missing", file=sys.stderr); return []
     d = load()
     errs = validate(d)
     if errs: sys.exit("ERROR: kemia/curriculum.json (scripts/kemia.py):\n" + "\n".join(errs))
