@@ -89,7 +89,7 @@
       },
       {
         "id": "ke1-8",
-        "title": "Konsentraatio ja pitoisuus"
+        "title": "Pitoisuus: massaprosentti ja konsentraatio"
       }
     ]
   },
@@ -134,7 +134,7 @@
         "first": "ke2-1"
       },
       {
-        "title": "Kemia ja kestävä elämäntapa",
+        "title": "Luonnontieteellinen tieto ja kestävä elämäntapa",
         "first": "ke2-7"
       }
     ],
@@ -157,11 +157,11 @@
       },
       {
         "id": "ke2-5",
-        "title": "Poolisuus ja molekyylien väliset heikot sidokset"
+        "title": "Elektronegatiivisuus ja poolisuus"
       },
       {
         "id": "ke2-6",
-        "title": "Aineen ominaisuuksien selittäminen rakenteen avulla"
+        "title": "Heikot sidokset ja aineen ominaisuudet"
       },
       {
         "id": "ke2-7",
@@ -219,73 +219,73 @@
       },
       {
         "title": "Hiilen yhdisteet",
-        "first": "ke3-4"
+        "first": "ke3-3"
       },
       {
         "title": "Rakenne, mallit ja isomeria",
-        "first": "ke3-11"
+        "first": "ke3-10"
       }
     ],
     "lessons": [
       {
         "id": "ke3-1",
-        "title": "Liuoksen valmistaminen"
+        "title": "Liuoksen valmistaminen ja laimentaminen"
       },
       {
         "id": "ke3-2",
-        "title": "Liuoksen laimentaminen"
-      },
-      {
-        "id": "ke3-3",
         "title": "Standardisuora ja pitoisuuden määrittäminen"
       },
       {
-        "id": "ke3-4",
+        "id": "ke3-3",
         "title": "Hiili ja hiilivedyt"
       },
       {
-        "id": "ke3-5",
+        "id": "ke3-4",
         "title": "Funktionaaliset ryhmät ja nimeämisen perusteet"
       },
       {
-        "id": "ke3-6",
+        "id": "ke3-5",
         "title": "Alkoholit, fenolit ja eetterit"
       },
       {
-        "id": "ke3-7",
+        "id": "ke3-6",
         "title": "Aldehydit ja ketonit"
       },
       {
-        "id": "ke3-8",
+        "id": "ke3-7",
         "title": "Karboksyylihapot ja esterit"
       },
       {
-        "id": "ke3-9",
+        "id": "ke3-8",
         "title": "Amiinit ja amidit"
       },
       {
-        "id": "ke3-10",
+        "id": "ke3-9",
         "title": "Hapettuminen ja pelkistyminen hiilen happiyhdisteissä"
       },
       {
-        "id": "ke3-11",
+        "id": "ke3-10",
         "title": "Rakenteiden mallintaminen ja ominaisuuksien selittäminen"
       },
       {
-        "id": "ke3-12",
+        "id": "ke3-11",
         "title": "Suhdekaava ja molekyylikaava"
       },
       {
-        "id": "ke3-13",
+        "id": "ke3-12",
         "title": "Rakenneisomeria"
       },
       {
-        "id": "ke3-14",
+        "id": "ke3-13",
         "title": "Kvanttimekaaninen atomimalli ja orbitaalit"
       },
       {
+        "id": "ke3-14",
+        "title": "Hybridisaatio ja molekyylin muoto"
+      },
+      {
         "id": "ke3-15",
-        "title": "Hybridisaatio ja stereoisomeria"
+        "title": "Stereoisomeria"
       },
       {
         "id": "ke3-16",
@@ -476,11 +476,11 @@
       },
       {
         "id": "ke5-2",
-        "title": "Muodostumisentalpia ja reaktioentalpia"
+        "title": "Hessin laki"
       },
       {
         "id": "ke5-3",
-        "title": "Hessin laki"
+        "title": "Muodostumisentalpia ja reaktioentalpia"
       },
       {
         "id": "ke5-4",
@@ -504,15 +504,15 @@
       },
       {
         "id": "ke5-9",
-        "title": "Kemiallisen energian varastointi: paristot, akut ja polttokennot"
-      },
-      {
-        "id": "ke5-10",
         "title": "Elektrolyysi"
       },
       {
+        "id": "ke5-10",
+        "title": "Sähkökemian laskut"
+      },
+      {
         "id": "ke5-11",
-        "title": "Elektrolyysin laskut"
+        "title": "Kemiallisen energian varastointi: paristot, akut ja polttokennot"
       },
       {
         "id": "ke5-12",
@@ -660,7 +660,7 @@
     "title": "Kemian ylioppilaskertaus",
     "type": "paikallinen",
     "question": "Kertaa, yhdistä ja harjoittele koetta varten.",
-    "kuvaus": "Koulun oma kertausjakso. Luvut 2–7 kertaavat moduulit KE1–KE6 aiheittain, ja luvut 1, 8 ja 9 harjoittelevat ylioppilaskokeen rakennetta: osa 1 on 20 pisteen monivalintatehtävä, osassa 2 on 15 pisteen tehtävät 2–8 ja osassa 3 20 pisteen tehtävät 9–11 (kokeet 2022–2026).",
+    "kuvaus": "Koulun oma kertausjakso. Luvut 2–8 kertaavat moduulit KE1–KE6 aiheittain, ja luvut 1, 9 ja 10 harjoittelevat ylioppilaskokeen rakennetta: osa 1 on 20 pisteen monivalintatehtävä, osassa 2 on 15 pisteen tehtävät 2–8 ja osassa 3 20 pisteen tehtävät 9–11 (kokeet 2022–2026).",
     "themes": [
       {
         "title": "Koe ja vastaaminen",
@@ -672,7 +672,7 @@
       },
       {
         "title": "Koeharjoittelu",
-        "first": "ke7-8"
+        "first": "ke7-9"
       }
     ],
     "lessons": [
@@ -694,22 +694,26 @@
       },
       {
         "id": "ke7-5",
-        "title": "Reaktiot ja stoikiometria"
+        "title": "Reaktioyhtälö, stoikiometria ja titraus"
       },
       {
         "id": "ke7-6",
-        "title": "Energia ja sähkökemia"
+        "title": "Orgaaniset reaktiot, biomolekyylit ja polymeerit"
       },
       {
         "id": "ke7-7",
-        "title": "Reaktionopeus, tasapaino, hapot ja emäkset"
+        "title": "Energia ja sähkökemia"
       },
       {
         "id": "ke7-8",
-        "title": "Kokeellisuus ja aineistotehtävät"
+        "title": "Reaktionopeus, tasapaino, hapot ja emäkset"
       },
       {
         "id": "ke7-9",
+        "title": "Kokeellisuus ja aineistotehtävät"
+      },
+      {
+        "id": "ke7-10",
         "title": "Harjoituskoe"
       }
     ]

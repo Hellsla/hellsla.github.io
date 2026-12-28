@@ -28,7 +28,7 @@ KE1 ja KE2: 8 lukua (1 op). KE3–KE6: 16 lukua (2 op). Sama mitoitus kuin fysii
 - KE4: eetterien, esterien ja amidien reaktiot, biomolekyylit ja polymeerit; ei reaktiomekanismeja; aktivoitumisenergia ja energianmuutokset vasta KE5:ssä ja KE6:ssa.
 - KE5: entalpia, Hessin laki, sähkökemia (myös It = nzF), reaktiosarja- ja seoslaskut, metallit ja kiertotalous; ei Gibbsin energiaa eikä siirtymämetallikomplekseja; energiantuotannon muodot kuuluvat fysiikkaan.
 - KE6: vain homogeeninen tasapaino konsentraatioilla (ei osapaineita: tukimateriaali; ei liukoisuustuloa: LOPSin sisältö on homogeeninen tasapaino); puskurit kvalitatiivisesti.
-- KE7: luvut 2–7 kertaavat KE1–KE6:n aiheittain; luvut 1, 8 ja 9 harjoittelevat kokeen rakennetta (osa 1: 20 p. monivalinta, osa 2: tehtävät 2–8, 15 p., osa 3: tehtävät 9–11, 20 p.).
+- KE7: luvut 2–8 kertaavat KE1–KE6:n aiheittain; luvut 1, 9 ja 10 harjoittelevat kokeen rakennetta (osa 1: 20 p. monivalinta, osa 2: tehtävät 2–8, 15 p., osa 3: tehtävät 9–11, 20 p.).
 
 ## Kemian asiantuntija (opettaja 2026-12-28, B 1127)
 
@@ -52,5 +52,5 @@ Kemian suunnitelmissa ja materiaaleissa on mukana kemian asiantuntija, samoin ku
 
 ## Opettajan päätökset (2026-12-28, B 1126)
 
-- Hyväksytty: ikonit KE1–KE7, johdantokysymykset, lukujako ja teemat (89 lukua), KE7:n nimi "Kemian ylioppilaskertaus" ja etusivun teksti "Lukion kemian moduulit KE1–KE7. Oppitunnit ovat tulossa."
+- Hyväksytty: ikonit KE1–KE7, johdantokysymykset, lukujako ja teemat (90 lukua, kemian asiantuntijan seitsemän muutosta mukana, B 1128; arvion S6-taulukon ja kappaleiden numerot ovat vanhan jaon mukaisia), KE7:n nimi "Kemian ylioppilaskertaus" ja etusivun teksti "Lukion kemian moduulit KE1–KE7. Oppitunnit ovat tulossa."
 - Linkki fysiikan etusivulta kemiaan lisätään vasta, kun ensimmäiset oppitunnit ovat valmiit; paikka ja teksti näytetään opettajalle.

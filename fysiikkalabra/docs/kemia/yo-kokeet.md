@@ -13,7 +13,7 @@ Kaikissa kymmenessä kokeessa rakenne on sama:
 | 2 | tehtävät 2–8 | 15 p. kukin |
 | 3 | tehtävät 9–11 | 20 p. kukin |
 
-KE7:n luvut 1, 8 ja 9 (`kemia/curriculum.json`) harjoittelevat tätä rakennetta. Tehtävien liittäminen moduuleihin ja lukuihin (kemian YO-hakemisto,
+KE7:n luvut 1, 9 ja 10 (`kemia/curriculum.json`) harjoittelevat tätä rakennetta. Tehtävien liittäminen moduuleihin ja lukuihin (kemian YO-hakemisto,
 vrt. fysiikan `yo/tehtavat.json`, työjono 47) on oma myöhempi vaiheensa kahdella lukijalla (`docs/KEMIA_PLAN.md`, vaihe 5).
 
 ## Kokeet
