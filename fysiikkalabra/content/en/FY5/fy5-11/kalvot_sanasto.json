@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["law-of-reflection"], ["huygens-principle"], ["diffraction"]],
+    "rintama": [["wavefront"], ["wave-ray", "left2"], ["perpendicular", "left2"], ["wavelength", "left3"]],
+    "ennuste": [["pulse"], ["inverted", "left3"]],
+    "koysi": [["pulse"], ["fixed-end"], ["free-end"]],
+    "paat": [["fixed-end", "left1"], ["free-end", "left2"], ["inverted", "left1"]],
+    "huygens": [["huygens-principle"], ["wavefront", "left1"], ["wavelet", "left1"]],
+    "heijastuslaki": [],
+    "miksi": [["wavelet", "left1"]],
+    "esim1": [["breakwater"], ["wavefront"], ["angle-of-incidence"], ["angle-of-reflection"]],
+    "ratk1": [["wave-ray", "left1"], ["wavefront", "left1"], ["surface-normal", "left1"]],
+    "ennuste-rako": [["slit"]],
+    "rako": [["slit"]],
+    "diffraktio": [["diffraction"], ["slit", "left1"], ["obstacle", "left1"]],
+    "esim2": [["breakwater"], ["frequency"], ["wavelength"]],
+    "ratk2": [["wave-equation", "left1"], ["wavelength", "left4"]],
+    "satama": [["wavelength"], ["wavelet", "left2"], ["reflection", "left3"]]
+  }
+}
