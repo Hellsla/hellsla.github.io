@@ -1,0 +1,17 @@
+{"slides": {
+  "otsikko": [["heat"], ["internal-energy"], ["change-of-state"]],
+  "ennuste": [["water-vapour"], ["boiling"]],
+  "kasitteet": [["temperature"], ["thermal-motion"], ["internal-energy", "left2"], ["heat", "left3"]],
+  "lampomaarat": [["change-of-state"], ["spec-heat", "left5"], ["spec-fusion", "left5"]],
+  "simulaatio": [["change-of-state"], ["temperature"]],
+  "tasapaino": [["energy-conservation"], ["insulated-container"], ["heat", "left2"]],
+  "siirtyminen": [["heat"], ["conduction"], ["convection"], ["thermal-radiation"]],
+  "tunnista": [],
+  "virhe-sulaminen": [["melting"], ["temperature", "left2"], ["interaction", "left3"]],
+  "virhe-keskiarvo": [["temperature"], ["insulated-container"]],
+  "virhe-reika": [["thermal-expansion", "left2"]],
+  "esim": [["efficiency"], ["vaporisation"]],
+  "ratk": [["efficiency"], ["heat", "left1"], ["vaporisation", "left4"]],
+  "hiki": [["evaporation"], ["vaporisation", "left2"]],
+  "kooste": []
+}}

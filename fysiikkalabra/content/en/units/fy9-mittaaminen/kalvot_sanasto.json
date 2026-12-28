@@ -1,0 +1,18 @@
+{"slides": {
+  "otsikko": [["uncertainty"], ["slope"], ["linearisation"]],
+  "ennuste": [["period"]],
+  "tulos": [["mean"], ["uncertainty"], ["significant-figure", "left4"]],
+  "virhelajit": [["random-error"], ["systematic-error", "left2"], ["gross-error", "left3"]],
+  "suora": [["slope", "left3"], ["constant-term", "left4"]],
+  "simulaatio": [["fitted-line"]],
+  "tunnista": [],
+  "linearisointi": [["linearisation"], ["slope", "left3"]],
+  "lukeminen": [["tangent"], ["slope"], ["range", "left3"]],
+  "virhe-pisteet": [["slope"], ["scatter", "left2"]],
+  "virhe-akselit": [],
+  "virhe-toisto": [["systematic-error", "left2"], ["mean"]],
+  "esim": [["uncertainty"]],
+  "ratk": [["mean", "left1"], ["range", "left1"]],
+  "ekstrapolointi": [["extrapolation", "left2"]],
+  "kooste": []
+}}
