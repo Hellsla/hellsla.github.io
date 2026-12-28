@@ -40,7 +40,7 @@ expect("every page with the shared header or the lesson template loads offline.j
 
 # manifest and icons (17a PR 2)
 import json, struct
-for d in [SITE] + [x for x in sorted(SITE.iterdir()) if x.is_dir() and (x / "index.html").is_file() and x.name not in ("vendor", "sims", "pics", "brand", "laskuri", "prosessi", "esitykset", "tyokalut", "kalvot")]:
+for d in [SITE] + [x for x in sorted(SITE.iterdir()) if x.is_dir() and (x / "index.html").is_file() and x.name not in ("vendor", "sims", "pics", "brand", "laskuri", "prosessi", "esitykset", "tyokalut", "kalvot", "ke")]:   # ke/: checked below
     try: m = json.loads((d / "manifest.webmanifest").read_text())
     except (OSError, ValueError): m = None
     nm = d.name if d != SITE else "root"
@@ -54,6 +54,10 @@ for d in [SITE] + [x for x in sorted(SITE.iterdir()) if x.is_dir() and (x / "ind
     pages = [x for x in d.glob("*.html") if "<main" in x.read_text(errors="ignore") and x.name != "404.html"]
     nolink = [x.name for x in pages if 'rel="manifest" href="manifest.webmanifest"' not in x.read_text(errors="ignore")]
     expect(f"{nm}: every page links the manifest", not nolink, nolink[:5])
+# the chemistry pages (scripts/kemia.py) are in the root app: its scope "./" covers ke/, and they link its manifest, not one of their own
+ke = sorted((SITE / "ke").glob("*.html"))
+nolink = [x.name for x in ke if 'rel="manifest" href="../manifest.webmanifest"' not in x.read_text(errors="ignore")]
+expect("ke: every chemistry page links the root's manifest", ke and not nolink, nolink[:5])
 
 OVERRIDE = {}
 
