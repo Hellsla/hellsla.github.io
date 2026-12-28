@@ -106,12 +106,14 @@ def heap(f, cx, base, half, height, fill, crystal):
     pts = " ".join(f"L{cx + half * i / 20:.1f},{top(i / 20):.1f}" for i in range(-19, 21))
     f.path(f"M{cx - half},{base} {pts} Z", fill, METAL_EDGE, 2)
     row, y = 0, base - 5.0
-    while y > base - height + 3:
+    while y > base - height + 2:
         t_max = math.sqrt(max(0.0, 1 - ((base - y) / height) ** 0.8))
         x, col = cx - half * t_max + 5 + 4 * (row % 2), 0
         while x <= cx + half * t_max - 4:
             k = row * 60 + col
-            crystal(x + (H.rnd(k, 5) - 0.5) * 3, y + (H.rnd(k + 500, 5) - 0.5) * 3, H.rnd(k + 900, 5))
+            cxk = x + (H.rnd(k, 5) - 0.5) * 3
+            cyk = max(y + (H.rnd(k + 500, 5) - 0.5) * 3, top((cxk - cx) / half) + 4.5)   # no crystal above the outline
+            crystal(cxk, cyk, H.rnd(k + 900, 5))
             x += 9; col += 1
         y -= 8; row += 1
     f.path(f"M{cx - half},{base} {pts}", stroke=INK, w=2.5)

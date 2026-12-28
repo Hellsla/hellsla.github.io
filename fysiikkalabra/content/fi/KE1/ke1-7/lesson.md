@@ -385,7 +385,7 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <rect x="160.5" y="332" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
   <rect x="170.5" y="333.5" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
   <rect x="179.5" y="333" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
-  <rect x="118" y="324" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
+  <rect x="118" y="324.5" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
   <rect x="127" y="323.5" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
   <rect x="137.5" y="324" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
   <rect x="146" y="323.5" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
@@ -396,7 +396,9 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <rect x="138.5" y="317.5" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
   <rect x="150" y="318" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
   <rect x="159.5" y="317.5" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
-  <rect x="168" y="316.5" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
+  <rect x="168" y="317" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
+  <rect x="138" y="311.5" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
+  <rect x="149" y="310" width="5" height="5" fill="#ffffff" stroke="#8a96a3" stroke-width="1"/>
   <path d="M86,364 L89.2,360.9 L92.4,357.0 L95.6,352.7 L98.8,348.4 L102.0,344.1 L105.2,339.9 L108.4,335.8 L111.6,331.9 L114.8,328.3 L118.0,324.9 L121.2,321.8 L124.4,319.0 L127.6,316.4 L130.8,314.2 L134.0,312.3 L137.2,310.8 L140.4,309.6 L143.6,308.7 L146.8,308.2 L150.0,308.0 L153.2,308.2 L156.4,308.7 L159.6,309.6 L162.8,310.8 L166.0,312.3 L169.2,314.2 L172.4,316.4 L175.6,319.0 L178.8,321.8 L182.0,324.9 L185.2,328.3 L188.4,331.9 L191.6,335.8 L194.8,339.9 L198.0,344.1 L201.2,348.4 L204.4,352.7 L207.6,357.0 L210.8,360.9 L214.0,364.0" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <line x1="78" y1="364" x2="222" y2="364" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M334,364 L339.8,358.3 L345.6,351.0 L351.4,343.1 L357.2,335.0 L363.0,327.0 L368.8,319.2 L374.6,311.6 L380.4,304.5 L386.2,297.7 L392.0,291.4 L397.8,285.6 L403.6,280.4 L409.4,275.7 L415.2,271.6 L421.0,268.1 L426.8,265.2 L432.6,262.9 L438.4,261.3 L444.2,260.3 L450.0,260.0 L455.8,260.3 L461.6,261.3 L467.4,262.9 L473.2,265.2 L479.0,268.1 L484.8,271.6 L490.6,275.7 L496.4,280.4 L502.2,285.6 L508.0,291.4 L513.8,297.7 L519.6,304.5 L525.4,311.6 L531.2,319.2 L537.0,327.0 L542.8,335.0 L548.6,343.1 L554.4,351.0 L560.2,358.3 L566.0,364.0 Z" fill="url(#ke17m-white)" stroke="#8a96a3" stroke-width="2" stroke-linejoin="round"/>
@@ -523,7 +525,7 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <path d="M498.5,316.7 L503.5,314.4 L506.5,318.1 L501.5,321.4 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M509.7,316.4 L514.7,315.3 L517.7,320.3 L512.7,322.3 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M517.6,317.5 L522.6,315.6 L525.6,319.7 L520.6,322.6 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
-  <path d="M375.0,308.0 L380.0,306.1 L383.0,310.1 L378.0,313.1 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M375.0,308.5 L380.0,306.6 L383.0,310.7 L378.0,313.6 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M386.1,309.9 L391.1,307.1 L394.1,310.3 L389.1,314.1 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M392.6,308.1 L397.6,306.2 L400.6,310.3 L395.6,313.2 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M402.2,308.3 L407.2,306.8 L410.2,311.2 L405.2,313.8 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
@@ -586,13 +588,16 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <path d="M460.0,277.3 L465.0,276.3 L468.0,281.2 L463.0,283.3 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M470.0,278.1 L475.0,275.4 L478.0,278.7 L473.0,282.4 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M479.7,277.6 L484.7,276.1 L487.7,280.6 L482.7,283.1 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
-  <path d="M420.4,268.1 L425.4,266.8 L428.4,271.4 L423.4,273.8 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M420.4,268.1 L425.4,266.8 L428.4,271.5 L423.4,273.8 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M430.3,269.4 L435.3,267.6 L438.3,271.7 L433.3,274.6 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M438.2,269.7 L443.2,267.1 L446.2,270.4 L441.2,274.1 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M447.2,268.2 L452.2,266.5 L455.2,270.8 L450.2,273.5 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M456.5,270.3 L461.5,268.2 L464.5,272.2 L459.5,275.2 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M467.3,268.4 L472.3,266.9 L475.3,271.3 L470.3,273.9 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
-  <path d="M475.0,270.3 L480.0,268.4 L483.0,272.5 L478.0,275.4 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M475.0,270.4 L480.0,268.5 L483.0,272.6 L478.0,275.5 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M433.5,263.2 L438.5,262.0 L441.5,266.8 L436.5,269.0 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M443.5,262.8 L448.5,260.6 L451.5,264.3 L446.5,267.6 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M452.3,262.0 L457.3,260.9 L460.3,265.8 L455.3,267.9 Z" fill="#eef5f9" stroke="#8a96a3" stroke-width="1" stroke-linejoin="round"/>
   <path d="M334,364 L339.8,358.3 L345.6,351.0 L351.4,343.1 L357.2,335.0 L363.0,327.0 L368.8,319.2 L374.6,311.6 L380.4,304.5 L386.2,297.7 L392.0,291.4 L397.8,285.6 L403.6,280.4 L409.4,275.7 L415.2,271.6 L421.0,268.1 L426.8,265.2 L432.6,262.9 L438.4,261.3 L444.2,260.3 L450.0,260.0 L455.8,260.3 L461.6,261.3 L467.4,262.9 L473.2,265.2 L479.0,268.1 L484.8,271.6 L490.6,275.7 L496.4,280.4 L502.2,285.6 L508.0,291.4 L513.8,297.7 L519.6,304.5 L525.4,311.6 L531.2,319.2 L537.0,327.0 L542.8,335.0 L548.6,343.1 L554.4,351.0 L560.2,358.3 L566.0,364.0" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <line x1="326" y1="364" x2="574" y2="364" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <foreignObject x="65" y="157.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesi}$</div></foreignObject>
