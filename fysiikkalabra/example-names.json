@@ -1,6 +1,7 @@
 {
   "_note": "Short names of the lessons' worked examples, shown as \"Esimerkki 1: <name>\" in Esimerkit (teacher 2026-11-06). Outside the lesson folders so that no review goes stale. A language without its own name shows the Finnish one (fi-easy) or none.",
   "fi": {
+    "ke1-7": "Vesilasin molekyylit",
     "fy1-1": "Vetyatomi ja protoni",
     "fy1-2": "Valo Auringosta Neptunukseen",
     "fy1-3": "Vierimisaika ja sen virhearvio",
