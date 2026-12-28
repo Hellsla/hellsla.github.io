@@ -955,5 +955,9 @@
   "satellite": {"en": "satellite", "fi": "satelliitti"},
   "gravitational-constant": {"en": "gravitational constant", "fi": "gravitaatiovakio"},
   "linear-expansion-coefficient": {"en": "coefficient of linear expansion", "fi": "pituuden lämpötilakerroin"},
-  "initial-velocity": {"en": "initial velocity", "fi": "alkunopeus"}
+  "initial-velocity": {"en": "initial velocity", "fi": "alkunopeus"},
+  "rolling-resistance": {"en": "rolling resistance", "fi": "vierimisvastus"},
+  "contact-force": {"en": "contact force", "fi": "kosketusvoima"},
+  "magnitude": {"en": "magnitude", "fi": "suuruus"},
+  "force-diagram": {"en": "force diagram", "fi": "voimakuvio"}
 }
