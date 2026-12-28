@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9b35a208c3134731
+CONTENT-HASH: 8eca55c8bac9f1f0
 
 ## Blocking
 
 ## Polish
-- [Minor] figure ke1-7/mn-kuvaaja (7-19) — the solid line runs past the last point, and the solution reads "$25{,}4\,\text{g}$" from a $5\,\text{g}$ grid — dash the part beyond $0{,}40\,\text{mol}$ and add finer gridlines or read "noin $25{,}5\,\text{g}$". For science: the reading precision.
-- [Minor] solutions.md L3-02 and L3-05 — 7-17's Sijoitus is one run-on sentence ("ja … josta"); 7-20 substitutes molar masses without units and writes "… g/mol ja $M = …$ ja …" — give each step its own chain with units. For science: the units.
-- [Minor] exercises.json L3-01 — "Alkuainenäytteen, jonka ainemäärä on …, massa on …" is heavy, and "Ilmoita moolimassa" repeats "Laske moolimassa" → "Alkuainenäytteen ainemäärä on $0{,}150\,\text{mol}$ ja massa $8{,}38\,\text{g}$. … Ilmoita vastaukseksi moolimassa."
-- [Minor] solutions.md L1-02 — "Moolimassa on yhden moolin hiukkasia massa" reads awkwardly → "Moolimassa on massa, joka on yhdellä moolilla hiukkasia."
-- [Minor] solutions.md L1-05 — "$0{,}30$ on vähän tätä pienempi" → "$0{,}30\,\text{mol}$ on hieman alle kolmasosa moolista".
+- [Minor] solutions.md 7-20, Sijoitus — bare "A:" appears twice and "B:" four times, each on its own line above a formula box, which fragments the comparison — head each part once ("Valmiste A:", "Valmiste B:") and let its chains follow without repeated labels.
+- [Minor] solutions.md 7-20 — after "$M(\ce{C4H2O4})$" the next chain is a bare "$M$" for the whole compound — write "$M(\ce{FeC4H2O4})$", likewise "$M(\ce{FeSO4})$" in A.
+- [Minor] exercises.json 7-18 — parts a) and b) run in one paragraph — start b) on its own line.
 
 ## Checked
-- stage-exercises-390-1…3 (core tasks, closed).
-- open-exercises-1280-1…3 (level 1 box).
-- open-exercises-L2-1280-1…5 (level 3 solutions, graph 7-19, table 7-20); contact-5.
-- Opened solutions of the core tasks (7-1, 7-3, 7-5, 7-8…7-15) are in no capture: their text was judged from source; the same solution component was seen opened elsewhere and layout checks pass with every solution open.
+- Delta. open-exercises-L2-1280-1, 2, 4, 5, 6; contact-4, contact-5; stage-exercises-390-1.
+- 7-16 wording and solution, 7-17 chain, 7-18 text, 7-19 dashed extension and "noin" reading, 7-20 solution: readable, no clipping.
+- 7-2 solution seen in contact-4; new level 2 mass task (L2-01), L1-05 and 7-18 answer wording judged from the diff where not captured opened.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
