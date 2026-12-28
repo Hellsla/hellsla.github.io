@@ -1,0 +1,16 @@
+{"slides": {
+  "otsikko": [["energy-conservation"], ["power"], ["efficiency"]],
+  "ennuste": [["power"]],
+  "laki": [["energy-conservation"], ["isolated-system"], ["power", "left3"], ["efficiency", "left4"]],
+  "lahteet": [["combustion"], ["work", "left3"]],
+  "tunnista": [],
+  "kuvaaja": [["power"], ["slope"]],
+  "virhe-kwh": [["power"]],
+  "virhe-ketju": [["efficiency"]],
+  "simulaatio": [["efficiency"]],
+  "virhe-nimittaja": [["efficiency", "left3"]],
+  "esim": [["efficiency"], ["density"], ["power"]],
+  "ratk": [["efficiency", "left1"], ["power", "left1"]],
+  "soveltava": [["heat", "left2"], ["internal-energy", "left2"]],
+  "kooste": []
+}}
