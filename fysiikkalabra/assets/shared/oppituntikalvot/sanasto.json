@@ -179,7 +179,6 @@
   "conduction-band": {"en": "conduction band", "fi": "johtavuusvyö"},
   "protective-resistor": {"en": "protective resistor", "fi": "suojavastus"},
   "slope": {"en": "slope", "fi": "kulmakerroin"},
-  "elementary-charge": {"en": "elementary charge", "fi": "alkeisvaraus"},
   "incandescent-lamp": {"en": "incandescent lamp", "fi": "hehkulamppu"},
   "laser-diode": {"en": "laser diode", "fi": "laserdiodi"},
   "stimulated-emission": {"en": "stimulated emission", "fi": "stimuloitu emissio"},
@@ -272,6 +271,5 @@
   "neutron-capture": {"en": "neutron capture", "fi": "neutronisieppaus"},
   "expansion": {"en": "expansion", "fi": "laajeneminen", "match": "expansion|expanding"},
   "internal-energy": {"en": "internal energy", "fi": "sisäenergia"},
-  "speed-of-light": {"en": "speed of light", "fi": "valon nopeus"},
-
+  "speed-of-light": {"en": "speed of light", "fi": "valon nopeus"}
 }

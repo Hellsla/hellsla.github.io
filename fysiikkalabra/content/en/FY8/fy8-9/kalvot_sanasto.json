@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["half-life"], ["activity"], ["radioactive"]],
+    "ennuste1": [["radioactive"], ["half-life"]],
+    "sim": [],
+    "ennuste2": [["isotope"], ["half-life"]],
+    "puoliintumisaika": [["half-life", "left2"], ["isotope", "left3"]],
+    "hajoamislaki": [["decay-law"], ["half-life", "left2"]],
+    "muisti": [["half-life"], ["probability"]],
+    "aktiivisuus": [["activity"], ["decay-constant", "left3"]],
+    "isotoopit": [["isotope"], ["decay-constant", "left3"]],
+    "sovitus": [["background-radiation", "left3"], ["decay-constant", "left3"], ["half-life"]],
+    "esim": [["activity"], ["half-life"]],
+    "ratk": [["decay-law", "left3"], ["activity", "left3"], ["decay-constant", "left6"]],
+    "kaksi-naytetta": [["activity"], ["radioactive"]],
+    "lopuksi": [["activity"], ["half-life"], ["probability", "left3"]]
+  }
+}

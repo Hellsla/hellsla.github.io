@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["fission"], ["fusion"], ["chain-reaction"]],
+    "alku": [["fission"]],
+    "fissio-fuusio": [["fission"], ["fusion", "left2"], ["binding-per-nucleon", "left4"]],
+    "rauta": [["binding-energy", "left2"], ["nucleon", "left2"]],
+    "uraani": [["fission"], ["neutron", "left3"], ["mass-number", "left3"]],
+    "ennuste": [["neutron"]],
+    "reaktorisimu": [],
+    "ketju": [["chain-reaction"], ["critical", "left5"]],
+    "reaktori": [["moderator"], ["control-rod", "left2"], ["coolant", "left3"], ["critical"]],
+    "reaktioenergia": [["reaction-energy"], ["speed-of-light", "left3"]],
+    "fuusio": [["fusion"], ["deuterium"], ["tritium"], ["plasma", "right1"]],
+    "esim": [["fission"], ["neutron"]],
+    "ratk": [["reaction-energy", "left3"], ["fission", "left7"]],
+    "jalkilampo": [["control-rod"], ["chain-reaction"], ["residual-heat", "g1"]],
+    "suomi": [["spent-fuel"], ["half-life", "left3"]],
+    "loppu": [["fission", "left3"], ["binding-energy", "left2"]]
+  }
+}
