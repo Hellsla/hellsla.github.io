@@ -1,0 +1,334 @@
+{
+ "title": "Living Beyond Earth",
+ "page": "../transatlantic-lesson-2.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 2",
+   "fig": "kalvo/worlds",
+   "keys": [
+    "Compare **Earth, the Moon and Mars**",
+    "What does a **body** need?",
+    "Design a **habitat**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Could you live there?",
+   "left": [
+    {
+     "fig": "kalvo/orientale",
+     "f": false,
+     "credit": "Orientale Basin, NASA/GSFC/Arizona State University (LRO mosaic, greyscale)"
+    },
+    {
+     "p": "**What would humans need to survive on the Moon or Mars?**",
+     "f": false
+    }
+   ],
+   "notes": "Pairs name as many needs as they can in two minutes. Keep the list and check it later.",
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "worlds",
+   "title": "Three worlds to scale",
+   "left": [
+    {
+     "fig": "kalvo/worlds",
+     "f": false
+    },
+    {
+     "p": "Compare size and surface **gravity**. What do you notice?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "table",
+   "title": "What is different?",
+   "left": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    },
+    {
+     "p": "**Which difference would be hardest for a habitat?** Choose one and say why.",
+     "f": false
+    }
+   ],
+   "notes": "The Moon's temperatures are for the equator. Earth's radiation figure is a person's dose from all sources.",
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "weight-predict",
+   "title": "What changes on Mars?",
+   "left": [
+    {
+     "p": "You travel to Mars. What changes?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "Your mass"
+      },
+      {
+       "text": "Your weight",
+       "right": true
+      },
+      {
+       "text": "Both"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Mass is the amount of matter; **weight** is the force of gravity on you.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "weight",
+   "title": "Weight on three worlds",
+   "left": [
+    {
+     "math": "W = mg",
+     "f": false
+    },
+    {
+     "math": "W_\\text{Mars} = 70\\,\\text{kg} \\cdot 3.71\\,\\text{m/s}^2 = 260\\,\\text{N}",
+     "f": "g1"
+    },
+    {
+     "p": "Earth $687\\,\\text{N}$, Moon $113\\,\\text{N}$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/weight",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "needs",
+   "title": "What does a body need?",
+   "left": [
+    {
+     "p": "Compare with your list. What did you miss?",
+     "f": false
+    },
+    {
+     "list": [
+      "**Air**: about $0.8\\,\\text{kg}$ of oxygen a day",
+      "**Water**: about $2.5\\,\\text{L}$ to drink a day",
+      "**Food and energy**"
+     ],
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "A safe **temperature**",
+      "Protection from **radiation**",
+      "**Gravity**: bones and muscles weaken without it"
+     ],
+     "f": "g2"
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ennusta",
+   "id": "pressure",
+   "title": "Why a strong wall?",
+   "left": [
+    {
+     "p": "Inside $101\\,\\text{kPa}$, outside almost a **vacuum**. Estimate the force on $1\\,\\text{m}^2$.",
+     "f": false
+    },
+    {
+     "math": "F = pA = 101\\,000\\,\\text{Pa} \\cdot 1\\,\\text{m}^2 \\approx 1.0 \\cdot 10^{5}\\,\\text{N}",
+     "f": "g1"
+    },
+    {
+     "p": "That is the weight of about $10\\,\\text{t}$ on Earth, on every square metre.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dome",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "radiation",
+   "title": "The shield you cannot see",
+   "left": [
+    {
+     "p": "On Earth, the **air** and Earth's **magnetic field** protect us.",
+     "f": false
+    },
+    {
+     "p": "Moon about $1.4\\,\\text{mSv/day}$, Mars about $0.64\\,\\text{mSv/day}$.",
+     "f": "g1"
+    },
+    {
+     "p": "**Discuss:** what could shield a base on the Moon?",
+     "f": "g2"
+    },
+    {
+     "p": "One proposal: cover the habitat with **regolith**. Studied, not yet built.",
+     "f": "g3"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "heat",
+   "title": "How heat moves",
+   "left": [
+    {
+     "fig": "kalvo/heat",
+     "f": false
+    },
+    {
+     "p": "Which way works through a **vacuum**?",
+     "f": false
+    },
+    {
+     "p": "**Thermal radiation.** On the Moon: no convection outside.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "insulation",
+   "title": "Slow the heat down",
+   "left": [
+    {
+     "p": "A wall is made twice as thick. What happens to the heat power through it?",
+     "f": false
+    },
+    {
+     "math": "P = \\frac{kA\\Delta T}{d}",
+     "f": "g1"
+    },
+    {
+     "p": "It halves. A small **thermal conductivity** $k$ or a thicker wall loses less heat.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Which wrapping keeps water warm?",
+   "left": [
+    {
+     "p": "Four cups of warm water, about $45\\,{}^\\circ\\text{C}$, $200\\,\\text{mL}$ each. Predict: **felt**, **bubble wrap**, **foil** or bare?",
+     "f": false
+    },
+    {
+     "p": "Write: \"I predict that … keeps the water warmest, because …\"",
+     "f": false
+    },
+    {
+     "p": "A **fair test**: change only the wrapping. Why is the bare cup needed?",
+     "f": "g1"
+    }
+   ],
+   "notes": "Safety: warm water only, never above 50 °C, no kettle at the table, cups on a tray with lids on.",
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "tulkitse",
+   "id": "graph",
+   "title": "Read the cooling curves",
+   "left": [
+    {
+     "fig": "kalvo/cooling",
+     "f": false
+    },
+    {
+     "p": "**Which cup cools faster? How do you know?**",
+     "f": false
+    },
+    {
+     "p": "Steeper curve: faster cooling. These are example values, not your results.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "challenge",
+   "title": "Design a habitat",
+   "left": [
+    {
+     "p": "A team of four, one lunar night of about $14$ days. Sketch with at least five labels.",
+     "f": false
+    },
+    {
+     "list": [
+      "How does it keep its **pressure**?",
+      "How does it keep its **temperature**?",
+      "How does it protect from **radiation**?",
+      "Which decision do your **data** justify?"
+     ],
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "share",
+   "title": "Compare, describe, justify",
+   "left": [
+    {
+     "p": "Choose one question. Answer in three sentences.",
+     "f": false
+    },
+    {
+     "list": [
+      "Which difference between Earth and the Moon is the hardest for a habitat, and why?",
+      "Mars has a little air, the Moon almost none. What changes?",
+      "Which need would you solve first? Justify."
+     ],
+     "f": false
+    },
+    {
+     "p": "Frames: \"[A] is higher than [B].\" · \"When …, …, because …\" · \"We chose … because …\"",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

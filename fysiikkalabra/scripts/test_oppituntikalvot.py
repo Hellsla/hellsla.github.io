@@ -129,7 +129,7 @@ def bilingual_static(p):
         check(f"{name} en-fi: the English deck's slides, none split", page.count('<section class="slide') == english)
         folder, deck = ok.bilingual(p)
         said = lambda o: {o} if isinstance(o, str) else set().union(*(said(v) for v in (o.values() if isinstance(o, dict) else o))) if isinstance(o, (dict, list)) else set()
-        alone = untranslated(deck, said(ok.load(ok.ROOT / "content/fi" / p.relative_to(ok.ROOT / "content/en"), "fi")[1]))
+        alone = untranslated(deck, said(ok.load(ok.finnish_of(p), "fi")[1]))
         dropped = sum(v == "" for own in parit.adjustments(folder)["slides"].values() for v in own.get("fi", {}).values())
         check(f"{name} en-fi: every English line has its Finnish one", len(alone) <= dropped, alone[:4])
         check(f"{name} en-fi: a bar and the translation's script", 'class="vbar' in page and '<script src="sanasto.js">' in page)
@@ -343,11 +343,12 @@ def main():
     common = a.shard == "common"
     si, sn = (0, 1) if common or not a.shard else (int(x) for x in a.shard.split("/"))
     if not 0 <= si < sn: ap.error(f"--shard {a.shard}: not common, nor i/n with 0 <= i < n")
-    paths = ok.sources()
+    paths = ok.sources() + ok.solo()     # an EN+FI-only deck (work queue 120) is its English source
     if a.deck:
         paths = [p for p in paths if p.parent.name == a.deck]
         check(f"there is a deck {a.deck}", paths)
         for p in paths:
+            if is_solo(p): solo_static(p); continue
             static(p)
             if p.parent.name in ok.BILINGUAL: bilingual_static(ok.ROOT / "content/en" / p.relative_to(ok.ROOT / "content/fi"))
         browser(paths, a.shots, template=False)
@@ -382,6 +383,18 @@ def report():
     if FAILED and not any(x == "--deck" for x in sys.argv): print("\nFAILED:\n  " + "\n  ".join(FAILED))
     print(f"test_oppituntikalvot: {passed} passed, {failed} failed")
     sys.exit(1 if failed else 0)
+
+
+def is_solo(p): return (p.parent / ok.OWN_FI).is_file()
+
+
+def solo_static(p):
+    """An EN+FI-only deck (work queue 120): what static() and bilingual_static() check, on its one page."""
+    name = p.parent.name
+    _, deck = ok.load(p, "en")
+    check(f"{name}: 12-16 slides", 12 <= len(deck["slides"]) <= 16, len(deck["slides"]))
+    pencils(name, deck)
+    bilingual_static(p)
 
 
 def pencils(lid, deck):
@@ -900,10 +913,10 @@ def parallel(paths, shots, jobs):
             for l in warn + bad: print(l)
 
 
-def links(b, url, lid, deck, lang):
+def links(b, url, lid, deck, lang, page=None):
     """The control row's two links (work queue 106.3): the list of decks and the chapter's own lesson page, in
     presentation and reading mode, at both sizes; full screen hides the whole row, and the slide itself has neither."""
-    lesson = f"../{'en/' if lang in ('en', ok.BI) else ''}{deck}.html"
+    lesson = page or f"../{'en/' if lang in ('en', ok.BI) else ''}{deck}.html"
     for size in ({"width": 1600, "height": 900}, {"width": 390, "height": 844}):
         for mode in ("", "?tila=lue"):
             pg = b.new_page(viewport=size, reduced_motion="reduce"); pg.goto(url + mode); pg.wait_for_function("window.kalvot")
@@ -924,8 +937,9 @@ def browser(paths, shots, template=True):
         with sync_playwright() as pw:
             b = _browser.launch(pw)
             names = {r.parent.name for r in paths}
-            decks = [(p, l) for l in ok.LANGS for p in (paths if l == "fi" else [q for q in ok.sources(lang=l) if q.parent.name in names])]
+            decks = [(p, l) for l in ok.LANGS for p in ([q for q in paths if not is_solo(q)] if l == "fi" else [q for q in ok.sources(lang=l) if q.parent.name in names])]
             decks += [(p, ok.BI) for p, l in decks if l == "en" and p.parent.name in ok.BILINGUAL]
+            decks += [(p, ok.BI) for p in paths if is_solo(p)]
             for p, lang in decks:
                 lid = p.parent.name + ok.suffix(lang); url = f"http://127.0.0.1:{srv.server_address[1]}/kalvot/{lid}.html"
                 errors = []
@@ -1003,7 +1017,7 @@ def browser(paths, shots, template=True):
                             m = pg.evaluate(OVERLAP)
                             check(f"{lid} slide {k + 1} at {w}x{h}: nothing on top of anything or past the edge", not m["bad"], m["bad"])
                         pg.close()
-                    bilingual_browser(b, url.rsplit("/kalvot/", 1)[0], p.parent.name)
+                    if not is_solo(p): bilingual_browser(b, url.rsplit("/kalvot/", 1)[0], p.parent.name)
                 ph = b.new_page(viewport={"width": 390, "height": 844}, reduced_motion="reduce"); ph.goto(url); ph.wait_for_function("window.kalvot")
                 wide = []
                 for k in range(ph.evaluate("kalvot.count")):
@@ -1011,8 +1025,8 @@ def browser(paths, shots, template=True):
                     if ph.evaluate("document.scrollingElement.scrollWidth > innerWidth + 1"): wide.append(k + 1)
                 check(f"{lid}: no sideways scroll on a phone", not wide, wide)
                 ph.close()
-                modes(b, url, lid)
-                links(b, url, lid, p.parent.name, lang)
+                if not is_solo(p): modes(b, url, lid)
+                links(b, url, lid, p.parent.name, lang, json.loads(p.read_text(encoding="utf-8")).get("page"))
             if template:
                 extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
                 graph_pair(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)

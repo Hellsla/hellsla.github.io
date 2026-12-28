@@ -12,7 +12,10 @@ figures.py, the same as on the page); "kalvo/x" is a figure of lessons/<COURSE>/
 page computes is written {n:<key>:<significant figures>} and comes from lesson-answers.py, answers.py or the source's own
 "calc" (name: expression), never typed. The engine is assets/shared/esitykset/kalvot.js (the presentations' own);
 the decks are not in the presentations' catalogue, have no link on the site and carry noindex.
-EN+FI (work queue 116.1): <id>-en-fi.html is generated from the two sources (kalvot_parit.py pairs them), never written."""
+EN+FI (work queue 116.1): <id>-en-fi.html is generated from the two sources (kalvot_parit.py pairs them), never written.
+EN+FI only (work queue 120): a deck whose page has no Finnish version holds its Finnish lines itself, in kalvot_fi.json beside
+the English source (content/en/…, or jaksot/<unit>/kalvot/<id>/ for a unit of jaksot/, with its kalvot_figures.py there). Only
+<id>-en-fi.html is written and the teacher's list does not name it."""
 import ast, base64, contextlib, html, importlib.util, io, json, math, os, pathlib, re, shutil, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -21,6 +24,7 @@ sys.path.insert(0, str(HERE))
 import courses, figlib, i18n, kalvot_parit as parit, kalvot_sanasto as sanasto
 
 SRC = "kalvot.json"
+OWN_FI = "kalvot_fi.json"               # the Finnish lines of a deck with no Finnish page (work queue 120)
 ASSETS = ROOT / "assets/shared/oppituntikalvot"
 OUT_DIR = "kalvot"
 # the paper colours a drawing may lay under itself: the opening illustrations' own (figlib.PAPER), its near twin and the
@@ -227,8 +231,10 @@ class Figures:
         self.text = md_file.read_text(encoding="utf-8") if md_file.is_file() else ""
         code = courses.code_dir(folder)
         with frozen():
+            drawn = folder / "kalvot_figures.py"      # a unit of jaksot/ keeps its drawings in its own folder
+            if not drawn.is_file(): drawn = code / "kalvot_figures.py"
             self.sets = {folder.name: module_of(code / "figures.py").FIGURES if (code / "figures.py").is_file() else {},
-                         "kalvo": module_of(code / "kalvot_figures.py").FIGURES if (code / "kalvot_figures.py").is_file() else {}}
+                         "kalvo": module_of(drawn).FIGURES if drawn.is_file() else {}}
 
     def __call__(self, ref, steps=None):
         own, name = ref.split("/", 1)
@@ -338,7 +344,9 @@ def block(b, figs, in_list=False):
         wide = block({k: v for k, v in b.items() if k != "narrow"}, figs)
         small = block({"fig": b["narrow"], **({"f": b["f"]} if "f" in b else {})}, figs)
         return wide.replace('class="fig', 'class="fig wide-only', 1) + small.replace('class="fig', 'class="fig narrow-only', 1)
-    if "fig" in b: return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}</figure>'
+    if "fig" in b:                          # "credit": the source line of a picture that photos.json does not list
+        by = f'<p class="credit">{md(b["credit"])}</p>' if b.get("credit") else ""
+        return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}{by}</figure>'
     if "img" in b: return photo(b, add("fig photo"), figs)
     if "options" in b:
         out = []
@@ -462,7 +470,7 @@ def deck_html(deck, figs, lang):
     slides = "\n".join(slide(n, s, figs, deck) for n, s in enumerate(deck["slides"], 1))
     main = "en" if lang == BI else lang          # the page's language; EN+FI is a way of showing it, not a language
     title = plain(f'{english_of(deck["title"])} ({W("decks")})')
-    lesson = f'../{"" if main == i18n.SOURCE else main + "/"}{deck["id"]}.html'     # the chapter's (or the FY9 unit's) own page
+    lesson = deck.get("page") or f'../{"" if main == i18n.SOURCE else main + "/"}{deck["id"]}.html'     # the chapter's (or the unit's) own page
     extra = '\n<script src="sanasto.js"></script>' if any(s.get("bar") for s in deck["slides"]) else ""     # the translation, key T
     modes = ""
     if deck["id"] in BILINGUAL:          # the switch inside the deck: the same slide and step in the other mode
@@ -517,7 +525,19 @@ def sources(lesson=None, lang=i18n.SOURCE):
     """Every deck's source of a language: the chapters' (content/<lang>/<COURSE>/<id>/) and the FY9 units' (content/<lang>/units/<id>/)."""
     base = ROOT / "content" / lang
     found = sorted(base.glob(f"*/*/{SRC}"))
-    return [p for p in found if lesson in (None, p.parent.name)]
+    return [p for p in found if lesson in (None, p.parent.name) and not (p.parent / OWN_FI).is_file()]
+
+
+def solo(lesson=None):
+    """The English sources of the decks that are EN+FI only (work queue 120)."""
+    found = sorted([*(ROOT / "content/en").glob(f"*/*/{SRC}"), *(ROOT / "jaksot").glob(f"*/kalvot/*/{SRC}")])
+    return [p for p in found if lesson in (None, p.parent.name) and (p.parent / OWN_FI).is_file()]
+
+
+def finnish_of(path):
+    """The Finnish source that pairs with the English source `path`."""
+    own = path.parent / OWN_FI
+    return own if own.is_file() else ROOT / "content/fi" / path.relative_to(ROOT / "content/en")
 
 
 def load(path, lang):
@@ -541,7 +561,7 @@ def words_of(folder):
 def bilingual(path):
     """(English folder, the EN+FI deck) of the English source `path` and its Finnish one (kalvot_parit.py)."""
     folder, en = load(path, "en")
-    fi_path = ROOT / "content/fi" / path.relative_to(ROOT / "content/en")
+    fi_path = finnish_of(path)
     _, fi = load(fi_path, "fi")
     choice = sanasto.of(folder)
     adjust = parit.adjustments(folder) if choice is None else sanasto.layout_free(parit.adjustments(folder))
@@ -556,6 +576,7 @@ def bilingual(path):
             nums = computed(fi_path.parent, fi.get("calc"))
             own["gloss"] = {fill_numbers(k, nums, "{,}"): v for k, v in own["gloss"].items()}
     deck = parit.merge(en, fi, adjust, lambda s, l: badge(s, {"slides": (en if l == "en" else fi)["slides"]}, l))
+    if "page" in en: deck["page"] = en["page"]     # the chapter's page under another name (a unit of jaksot/)
     return folder, deck if choice is None else sanasto.apply(deck, choice, sanasto.table(), sanasto.picture_words(folder))
 
 
@@ -658,7 +679,7 @@ def write(out, lesson=None, lang=None):
     lang: one language; None: every language that has a source."""
     out = pathlib.Path(out); dest = out / OUT_DIR
     todo = [(p, l) for l in ([lang] if lang else LANGS) for p in sources(lesson, l) if l != BI]
-    if lang in (None, BI): todo += [(p, BI) for p in sources(lesson, "en") if p.parent.name in BILINGUAL]
+    if lang in (None, BI): todo += [(p, BI) for p in [*(q for q in sources(lesson, "en") if q.parent.name in BILINGUAL), *solo(lesson)]]
     if not todo: return []
     if not ASSETS.is_dir():                                        # a test's copy of the tree without the slides' own files
         print(f"WARNING no lesson slides: {ASSETS} is missing", file=sys.stderr); return []
@@ -668,7 +689,7 @@ def write(out, lesson=None, lang=None):
     for p, l in todo:
         folder, deck = bilingual(p) if l == BI else load(p, l)
         # the list takes the chapter's number and course from the folder; the EN+FI deck has no folder of its own
-        decks.append((folder, deck, l))
+        if not (folder / OWN_FI).is_file(): decks.append((folder, deck, l))     # an EN+FI-only deck is not listed yet (work queue 120)
         for name, text in render(p, l).items():
             (dest / name).write_text(text, encoding="utf-8"); made.append(f"{OUT_DIR}/{name}")
             for ref in pics_of(text):
@@ -703,6 +724,7 @@ def main():
             files = render(p, lang)
             print(p.relative_to(ROOT).as_posix(), "->", ", ".join(files))
             if lang == "en" and p.parent.name in BILINGUAL: print(p.relative_to(ROOT).as_posix(), "->", ", ".join(render(p, BI)))
+    for p in solo(lesson): print(p.relative_to(ROOT).as_posix(), "->", ", ".join(render(p, BI)))
 
 
 if __name__ == "__main__":

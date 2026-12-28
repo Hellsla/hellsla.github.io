@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["fusion"]],
+  "why": [["fusion"], ["nucleus"]],
+  "barrier-predict": [["nucleus"], ["repulsion"], ["tunnelling", "left3"]],
+  "barrier": [["repulsion"], ["strong-force", "g1"], ["coulomb-barrier", "g2"]],
+  "tunnel": [["tunnelling"], ["kinetic-energy"], ["wave", "g1"]],
+  "copy-sun": [["proton"], ["hydrogen"]],
+  "pp": [["proton-proton-chain"], ["neutron", "g1"], ["weak-interaction", "g1"]],
+  "oliphant": [["deuterium"], ["tritium", "g1"]],
+  "share-predict": [["alpha-particle"], ["neutron"], ["reaction-energy"]],
+  "dt": [["momentum", "g1"], ["kinetic-energy", "g2"]],
+  "example": [["alpha-particle"], ["neutron"], ["kinetic-energy"]],
+  "solution": [["alpha-particle", "g3"], ["neutron", "g3"]],
+  "sun-iter": [["density"], ["magnetic-field"], ["gravity-force"]],
+  "answer-why": [["density"], ["plasma", "g2"], ["temperature", "g3"]],
+  "neutron": [["magnetic-field"], ["alpha-particle", "g1"], ["neutron", "g2"], ["tritium", "g2"]],
+  "check": [["nucleon", "left4"]]
+}}
