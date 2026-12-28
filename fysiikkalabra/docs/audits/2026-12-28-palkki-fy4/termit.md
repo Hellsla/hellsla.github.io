@@ -88,7 +88,7 @@ Lähde: tiedosto, jossa sana on (koneellinen haku, pieni kirjain ja suurkirjain 
 | fy4-3 | otsikko | alusta | Newton's first law | Newtonin ensimmäinen laki | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | otsikko | alusta | Newton's third law | Newtonin kolmas laki | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | otsikko | alusta | action–reaction pair | voima ja vastavoima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
-| fy4-3 | ennuste-kivi | alusta | free-body diagram | voimakuvio | en/fy4-11/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | ennuste-kivi | alusta | force diagram | voimakuvio | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | ennuste-kivi | alusta | air resistance | ilmanvastus | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | ennuste-kivi | left3 | friction | kitka | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | laatikko | alusta | friction | kitka | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
@@ -112,7 +112,7 @@ Lähde: tiedosto, jossa sana on (koneellinen haku, pieni kirjain ja suurkirjain 
 | fy4-3 | systeemi | alusta | system | systeemi | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | systeemi | alusta | external force | ulkoinen voima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | systeemi | left2 | internal force | sisäinen voima | en/fy4-3/lesson.md | fi/fy4-13/lesson.md |
-| fy4-3 | systeemi | left3 | free-body diagram | voimakuvio | en/fy4-11/lesson.md | fi/fy4-3/lesson.md |
+| fy4-3 | systeemi | left3 | force diagram | voimakuvio | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | ruukku | alusta | weight | paino | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | ruukku | alusta | normal force | tukivoima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
 | fy4-3 | ruukku | alusta | action–reaction pair | voima ja vastavoima | en/fy4-3/lesson.md | fi/fy4-3/lesson.md |
