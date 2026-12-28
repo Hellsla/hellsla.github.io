@@ -8,7 +8,7 @@
    "fig": "fy14-fusion-reactions/hero",
    "keys": [
     "Auringon **protoni–protoni-ketju**",
-    "Miten **potentiaalivalli** ohitetaan",
+    "Miten **sähköinen potentiaalivalli** ohitetaan",
     "Miten **D–T-fuusion** energia jakautuu"
    ]
   },
@@ -18,7 +18,7 @@
    "title": "Miksi paljon kuumempaa?",
    "left": [
     {
-     "p": "Auringon ydin on noin $15$ miljoonaa kelviniä. **ITER** tähtää noin $150$ miljoonaan kelviniin.",
+     "p": "Auringon ydin on noin $15{,}7$ miljoonaa kelviniä. **ITER** tähtää noin $150$ miljoonaan kelviniin.",
      "f": false
     },
     {
@@ -36,13 +36,14 @@
   {
    "type": "ennusta",
    "id": "barrier-predict",
-   "title": "Miten Aurinko voi fuusioida lainkaan?",
+   "title": "Miten fuusio on Auringossa mahdollinen?",
    "left": [
     {
-     "p": "Fuusioituakseen ytimien on päästävä noin $3\\,\\text{fm}$:n päähän toisistaan. Hylkiminen vastaa siellä noin $500\\,\\text{keV}$:a; Auringon tyypillisellä ytimellä on noin $2\\,\\text{keV}$.",
+     "p": "Fuusioituakseen ytimien on päästävä noin $3\\,\\text{fm}$:n päähän toisistaan. Hylkimisen voittamiseen tarvitaan siellä noin $500\\,\\text{keV}$; Auringon tyypillisellä ytimellä on noin $2\\,\\text{keV}$.",
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "Ydin on todellisuudessa paljon kuumempi."
@@ -66,7 +67,7 @@
   {
    "type": "teoria",
    "id": "barrier",
-   "title": "Coulombin potentiaalivalli",
+   "title": "Sähköinen potentiaalivalli",
    "left": [
     {
      "p": "Molemmat ytimet ovat positiivisia, joten ne **hylkivät** toisiaan.",
@@ -77,13 +78,13 @@
      "f": "g1"
     },
     {
-     "p": "Sillä etäisyydellä sähköinen potentiaalienergia on noin $0{,}5\\,\\text{MeV}$: **potentiaalivalli**.",
+     "p": "Sillä etäisyydellä sähköinen potentiaalienergia on noin $0{,}5\\,\\text{MeV}$: **sähköinen potentiaalivalli**.",
      "f": "g2"
     }
    ],
    "right": [
     {
-     "fig": "kalvo/barrier",
+     "fig": "kalvo/barrier0",
      "f": false
     }
    ],
@@ -128,6 +129,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "Sen ensimmäinen vaihe on äärimmäisen hidas jopa Auringossa.",
@@ -218,6 +220,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "Tasan: $8{,}8\\,\\text{MeV}$ kumpikin."
@@ -285,7 +288,7 @@
   {
    "type": "ratkaisu",
    "id": "solution",
-   "title": "Kevyempi saa suuremman osan",
+   "title": "Kevyempi hiukkanen saa suuremman osan",
    "left": [
     {
      "math": "E_\\text{n} = \\frac{m_\\alpha}{m_\\alpha + m_\\text{n}} \\cdot Q",
@@ -308,7 +311,14 @@
      "f": "g3"
     }
    ],
-   "pen": true
+   "right": [
+    {
+     "fig": "kalvo/dt-mass",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "layout": "side"
   },
   {
    "type": "vertaa",
@@ -316,32 +326,38 @@
    "title": "Aurinko ja reaktori",
    "left": [
     {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false,
+     "crop": "0 150 600 300"
+    },
+    {
      "h": "Auringon ydin",
      "f": false
     },
     {
      "list": [
-      "polttoaine: protonit",
-      "$1{,}6 \\cdot 10^{7}\\,\\text{K}$",
-      "tiheys $150\\,\\text{g/cm}^3$",
-      "koossa **painovoimalla**",
-      "teho $280\\,\\text{W}$ / $\\text{m}^3$"
+      "protonit, $1{,}57 \\cdot 10^{7}\\,\\text{K}$",
+      "$150\\,\\text{g/cm}^3$, koossa **painovoimalla**",
+      "$280\\,\\text{W}$ / $\\text{m}^3$"
      ],
      "f": false
     }
    ],
    "right": [
     {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false,
+     "crop": "600 150 600 300"
+    },
+    {
      "h": "ITER (suunnitelma)",
      "f": false
     },
     {
      "list": [
-      "polttoaine: D ja T",
-      "$1{,}5 \\cdot 10^{8}\\,\\text{K}$",
-      "tiheys $4 \\cdot 10^{-10}\\,\\text{g/cm}^3$",
-      "koossa **magneettikentillä**",
-      "teho $0{,}6\\,\\text{MW}$ / $\\text{m}^3$"
+      "D ja T, $1{,}5 \\cdot 10^{8}\\,\\text{K}$",
+      "$4 \\cdot 10^{-10}\\,\\text{g/cm}^3$, koossa **magneettikentillä**",
+      "$0{,}6\\,\\text{MW}$ / $\\text{m}^3$"
      ],
      "f": false
     }
@@ -353,15 +369,19 @@
    "title": "Miksi Aurinkoa kuumempi?",
    "left": [
     {
-     "p": "Kerro parillesi kahdella virkkeellä. Käytä sanoja **tiheys** ja **aika**.",
+     "p": "Kerro parillesi. Käytä sanoja **tiheys** ja **aika**.",
      "f": false
     },
     {
-     "p": "Auringon painovoima pitää tiheän ytimen koossa miljardeja vuosia, joten hyvin hidas reaktio riittää.",
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false
+    },
+    {
+     "p": "**Aurinko:** tiheä, miljardeja vuosia, joten hyvin hidas reaktio riittää.",
      "f": "g1"
     },
     {
-     "p": "Reaktori pitää harvaa **plasmaa** koossa sekunteja tai vähemmän: se tarvitsee nopeimman reaktion, D–T:n, ja enemmän lämpötilaa.",
+     "p": "**Reaktori:** harva **plasma**, sekunteja: D–T ja korkeampi lämpötila.",
      "f": "g2"
     },
     {
@@ -377,19 +397,19 @@
    "title": "Mitä tuotteille tapahtuu?",
    "left": [
     {
-     "p": "Plasmaa pidetään koossa magneettikentillä. Kumpi tuote jää ja kumpi karkaa?",
+     "p": "**Kumpi tuote jää magneettikenttään, kumpi karkaa?**",
      "f": false
     },
     {
-     "p": "**Alfahiukkanen** on varattu: se jää ja lämmittää plasmaa.",
+     "fig": "kalvo/escape",
+     "f": false
+    },
+    {
+     "p": "**Alfahiukkanen**: varattu, se jää ja lämmittää plasmaa.",
      "f": "g1"
     },
     {
-     "p": "**Neutronilla** ei ole varausta: se lähtee, vie $80\\,\\%$ energiasta ja lämmittää seinämää.",
-     "f": "g2"
-    },
-    {
-     "p": "Seinämässä se voi myös tuottaa uutta tritiumia litiumista.",
+     "p": "**Neutroni**: ei varausta, vie $80\\,\\%$ energiasta seinämään. Se voi tuottaa tritiumia.",
      "f": "g2"
     }
    ],
@@ -409,6 +429,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "$^{3}_{2}\\text{He}$",

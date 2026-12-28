@@ -18,7 +18,7 @@
    "title": "Why so much hotter?",
    "left": [
     {
-     "p": "The Sun's core is about $15$ million kelvin. **ITER** plans about $150$ million kelvin.",
+     "p": "The Sun's core is about $15.7$ million kelvin. **ITER** plans about $150$ million kelvin.",
      "f": false
     },
     {
@@ -43,6 +43,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "The core is really much hotter."
@@ -83,7 +84,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/barrier",
+     "fig": "kalvo/barrier0",
      "f": false
     }
    ],
@@ -128,6 +129,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "Its first step is extremely slow, even in the Sun.",
@@ -218,6 +220,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "Equally: $8.8\\,\\text{MeV}$ each."
@@ -308,7 +311,14 @@
      "f": "g3"
     }
    ],
-   "pen": true
+   "right": [
+    {
+     "fig": "kalvo/dt-mass",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "layout": "side"
   },
   {
    "type": "vertaa",
@@ -316,32 +326,38 @@
    "title": "The Sun and a reactor",
    "left": [
     {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false,
+     "crop": "0 150 600 300"
+    },
+    {
      "h": "Sun's core",
      "f": false
     },
     {
      "list": [
-      "fuel: protons",
-      "$1.6 \\cdot 10^{7}\\,\\text{K}$",
-      "density $150\\,\\text{g/cm}^3$",
-      "held by **gravity**",
-      "power $280\\,\\text{W}$ per $\\text{m}^3$"
+      "protons, $1.57 \\cdot 10^{7}\\,\\text{K}$",
+      "$150\\,\\text{g/cm}^3$, held by **gravity**",
+      "$280\\,\\text{W}$ per $\\text{m}^3$"
      ],
      "f": false
     }
    ],
    "right": [
     {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false,
+     "crop": "600 150 600 300"
+    },
+    {
      "h": "ITER (plan)",
      "f": false
     },
     {
      "list": [
-      "fuel: D and T",
-      "$1.5 \\cdot 10^{8}\\,\\text{K}$",
-      "density $4 \\cdot 10^{-10}\\,\\text{g/cm}^3$",
-      "held by **magnetic fields**",
-      "power $0.6\\,\\text{MW}$ per $\\text{m}^3$"
+      "D and T, $1.5 \\cdot 10^{8}\\,\\text{K}$",
+      "$4 \\cdot 10^{-10}\\,\\text{g/cm}^3$, held by **magnetic fields**",
+      "$0.6\\,\\text{MW}$ per $\\text{m}^3$"
      ],
      "f": false
     }
@@ -353,15 +369,19 @@
    "title": "Why hotter than the Sun?",
    "left": [
     {
-     "p": "Tell your partner in two sentences. Use **density** and **time**.",
+     "p": "Tell your partner. Use **density** and **time**.",
      "f": false
     },
     {
-     "p": "The Sun's gravity holds a dense core for billions of years, so a very slow reaction is enough.",
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false
+    },
+    {
+     "p": "**Sun:** dense, billions of years, so a very slow reaction is enough.",
      "f": "g1"
     },
     {
-     "p": "A reactor holds a thin **plasma** for seconds or less: it needs the fastest reaction, D–T, and more heat.",
+     "p": "**Reactor:** thin **plasma**, seconds: D–T and a higher temperature.",
      "f": "g2"
     },
     {
@@ -377,19 +397,19 @@
    "title": "What happens to the products?",
    "left": [
     {
-     "p": "The plasma is held by magnetic fields. Which product stays, which leaves?",
+     "p": "**Which product stays in the magnetic field, which leaves?**",
      "f": false
     },
     {
-     "p": "The **alpha particle** is charged: it stays and heats the plasma.",
+     "fig": "kalvo/escape",
+     "f": false
+    },
+    {
+     "p": "**Alpha particle**: charged, it stays and heats the plasma.",
      "f": "g1"
     },
     {
-     "p": "The **neutron** has no charge: it leaves with $80\\,\\%$ of the energy and heats the wall.",
-     "f": "g2"
-    },
-    {
-     "p": "In the wall it can also breed new tritium from lithium.",
+     "p": "**Neutron**: no charge, takes $80\\,\\%$ of the energy to the wall. It can breed tritium.",
      "f": "g2"
     }
    ],
@@ -409,6 +429,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "$^{3}_{2}\\text{He}$",

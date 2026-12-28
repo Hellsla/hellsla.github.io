@@ -50,14 +50,26 @@
   {
    "type": "vertaa",
    "id": "table",
-   "title": "What is different?",
+   "title": "What is different? Gravity and air",
    "left": [
     {
-     "fig": "kalvo/compare",
+     "fig": "kalvo/compare-a",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "table2",
+   "title": "What is different? Heat, days, radiation",
+   "left": [
+    {
+     "fig": "kalvo/compare-b",
      "f": false
     },
     {
-     "p": "**Which difference would be hardest for a habitat?** Choose one and say why.",
+     "p": "**Which difference would be hardest for a habitat?** Say why.",
      "f": false
     }
    ],
@@ -74,6 +86,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "Your mass"
@@ -184,7 +197,7 @@
    "title": "The shield you cannot see",
    "left": [
     {
-     "p": "On Earth, the **air** and Earth's **magnetic field** protect us.",
+     "p": "**Air** and a **magnetic field** shield the Earth.",
      "f": false
     },
     {
@@ -192,15 +205,26 @@
      "f": "g1"
     },
     {
-     "p": "**Discuss:** what could shield a base on the Moon?",
+     "p": "**Discuss:** what could shield a Moon base?",
      "f": "g2"
     },
     {
-     "p": "One proposal: cover the habitat with **regolith**. Studied, not yet built.",
+     "p": "**Regolith** on top: studied, not yet built.",
      "f": "g3"
     }
    ],
-   "layout": "hero"
+   "right": [
+    {
+     "fig": "kalvo/field",
+     "f": false
+    },
+    {
+     "fig": "kalvo/mound",
+     "f": "g3"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
   },
   {
    "type": "teoria",
@@ -228,16 +252,20 @@
    "title": "Slow the heat down",
    "left": [
     {
-     "p": "A wall is made twice as thick. What happens to the heat power through it?",
+     "p": "A wall twice as thick: what happens to the heat power?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/walls",
      "f": false
     },
     {
      "math": "P = \\frac{kA\\Delta T}{d}",
-     "f": "g1"
+     "f": "v"
     },
     {
-     "p": "It halves. A small **thermal conductivity** $k$ or a thicker wall loses less heat.",
-     "f": "g1"
+     "p": "It halves. A small **thermal conductivity** $k$ also helps.",
+     "f": "v"
     }
    ],
    "layout": "hero",
@@ -249,19 +277,23 @@
    "title": "Which wrapping keeps water warm?",
    "left": [
     {
-     "p": "Four cups of warm water, about $45\\,{}^\\circ\\text{C}$, $200\\,\\text{mL}$ each. Predict: **felt**, **bubble wrap**, **foil** or bare?",
+     "p": "**Predict:** felt, bubble wrap, foil or bare? Why?",
      "f": false
     },
     {
-     "p": "Write: \"I predict that … keeps the water warmest, because …\"",
+     "fig": "kalvo/cups",
      "f": false
     },
     {
-     "p": "A **fair test**: change only the wrapping. Why is the bare cup needed?",
+     "p": "About $45\\,{}^\\circ\\text{C}$, $200\\,\\text{mL}$ in each.",
+     "f": false
+    },
+    {
+     "p": "A **fair test**: change only the wrapping. Why the bare cup?",
      "f": "g1"
     }
    ],
-   "notes": "Safety: warm water only, never above 50 °C, no kettle at the table, cups on a tray with lids on.",
+   "notes": "Safety: warm water only, never above 50 °C, no kettle at the table, cups on a tray with lids on. Write: \"I predict that … keeps the water warmest, because …\"",
    "layout": "hero",
    "pen": true
   },
@@ -291,15 +323,18 @@
    "title": "Design a habitat",
    "left": [
     {
-     "p": "A team of four, one lunar night of about $14$ days. Sketch with at least five labels.",
+     "p": "Team of four: a lunar night of about $14$ days. Five labels.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/outline",
      "f": false
     },
     {
      "list": [
-      "How does it keep its **pressure**?",
-      "How does it keep its **temperature**?",
-      "How does it protect from **radiation**?",
-      "Which decision do your **data** justify?"
+      "How does it keep **pressure** and **temperature**?",
+      "How does it stop **radiation**?",
+      "What do your **data** justify?"
      ],
      "f": "g1"
     }
@@ -312,19 +347,27 @@
    "title": "Compare, describe, justify",
    "left": [
     {
-     "p": "Choose one question. Answer in three sentences.",
+     "p": "Choose one. Answer in three sentences.",
      "f": false
     },
     {
      "list": [
-      "Which difference between Earth and the Moon is the hardest for a habitat, and why?",
+      "Which difference between Earth and the Moon is hardest for a habitat, and why?",
       "Mars has a little air, the Moon almost none. What changes?",
       "Which need would you solve first? Justify."
      ],
      "f": false
     },
     {
-     "p": "Frames: \"[A] is higher than [B].\" · \"When …, …, because …\" · \"We chose … because …\"",
+     "p": "\"[A] is higher than [B].\"",
+     "f": "g1"
+    },
+    {
+     "p": "\"When …, …, because …\"",
+     "f": "g1"
+    },
+    {
+     "p": "\"We chose … because …\"",
      "f": "g1"
     }
    ],

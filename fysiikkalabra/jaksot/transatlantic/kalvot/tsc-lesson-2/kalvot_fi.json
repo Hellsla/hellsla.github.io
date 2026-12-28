@@ -50,14 +50,26 @@
   {
    "type": "vertaa",
    "id": "table",
-   "title": "Mikä on erilaista?",
+   "title": "Mikä on erilaista? Painovoima ja ilma",
    "left": [
     {
-     "fig": "kalvo/compare",
+     "fig": "kalvo/compare-a",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "table2",
+   "title": "Mikä on erilaista? Lämpö, päivät, säteily",
+   "left": [
+    {
+     "fig": "kalvo/compare-b",
      "f": false
     },
     {
-     "p": "**Mikä ero olisi asuinmoduulille vaikein?** Valitse yksi ja perustele.",
+     "p": "**Mikä ero olisi asuinmoduulille vaikein?** Perustele.",
      "f": false
     }
    ],
@@ -74,6 +86,7 @@
      "f": false
     },
     {
+     "row": true,
      "options": [
       {
        "text": "Massasi"
@@ -184,7 +197,7 @@
    "title": "Näkymätön suoja",
    "left": [
     {
-     "p": "Maassa meitä suojaavat **ilma** ja Maan **magneettikenttä**.",
+     "p": "**Ilma** ja **magneettikenttä** suojaavat Maata.",
      "f": false
     },
     {
@@ -196,11 +209,22 @@
      "f": "g2"
     },
     {
-     "p": "Yksi ehdotus: peitetään asuinmoduuli **regoliitilla**. Sitä on tutkittu, ei vielä rakennettu.",
+     "p": "**Regoliittia** päälle: tutkittu, ei vielä rakennettu.",
      "f": "g3"
     }
    ],
-   "layout": "hero"
+   "right": [
+    {
+     "fig": "kalvo/field",
+     "f": false
+    },
+    {
+     "fig": "kalvo/mound",
+     "f": "g3"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
   },
   {
    "type": "teoria",
@@ -228,16 +252,20 @@
    "title": "Hidasta lämmön karkaamista",
    "left": [
     {
-     "p": "Seinä tehdään kaksi kertaa paksummaksi. Mitä sen läpi siirtyvälle lämpöteholle käy?",
+     "p": "Seinä kaksi kertaa paksumpi: mitä lämpöteholle käy?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/walls",
      "f": false
     },
     {
      "math": "P = \\frac{kA\\Delta T}{d}",
-     "f": "g1"
+     "f": "v"
     },
     {
-     "p": "Se puolittuu. Pieni **lämmönjohtavuus** $k$ tai paksumpi seinä hukkaa vähemmän lämpöä.",
-     "f": "g1"
+     "p": "Se puolittuu. Myös pieni **lämmönjohtavuus** $k$ auttaa.",
+     "f": "v"
     }
    ],
    "layout": "hero",
@@ -249,19 +277,23 @@
    "title": "Mikä kääre pitää veden lämpimänä?",
    "left": [
     {
-     "p": "Neljä kuppia lämmintä vettä, noin $45\\,{}^\\circ\\text{C}$, kussakin $200\\,\\text{mL}$. Ennusta: **huopa**, **kuplamuovi**, **folio** vai paljas?",
+     "p": "**Ennusta:** huopa, kuplamuovi, folio vai paljas? Miksi?",
      "f": false
     },
     {
-     "p": "Kirjoita: ”Ennustan, että … pitää veden lämpimimpänä, koska …”",
+     "fig": "kalvo/cups",
      "f": false
     },
     {
-     "p": "**Vertailukelpoinen koe**: muuta vain käärettä. Miksi paljas kuppi tarvitaan?",
+     "p": "Noin $45\\,{}^\\circ\\text{C}$, $200\\,\\text{mL}$ kussakin.",
+     "f": false
+    },
+    {
+     "p": "**Vertailukelpoinen koe**: muuta vain käärettä. Miksi paljas kuppi?",
      "f": "g1"
     }
    ],
-   "notes": "Turvallisuus: vain lämmintä vettä, ei yli 50 °C, ei vedenkeitintä pöydälle, kupit tarjottimella kannet päällä.",
+   "notes": "Turvallisuus: vain lämmintä vettä, ei yli 50 °C, ei vedenkeitintä pöydälle, kupit tarjottimella kannet päällä. Kirjoitetaan: ”I predict that … keeps the water warmest, because …”",
    "layout": "hero",
    "pen": true
   },
@@ -291,15 +323,18 @@
    "title": "Suunnittele asuinmoduuli",
    "left": [
     {
-     "p": "Neljän hengen ryhmä, yksi noin $14$ päivän kuun yö. Piirrä luonnos ja siihen vähintään viisi nimeä.",
+     "p": "Neljän ryhmä: noin $14$ päivän kuun yö. Viisi nimeä.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/outline",
      "f": false
     },
     {
      "list": [
-      "Miten se pitää **paineen**?",
-      "Miten se pitää **lämpötilan**?",
-      "Miten se suojaa **säteilyltä**?",
-      "Minkä päätöksen **mittauksenne** perustelevat?"
+      "Miten se pitää **paineen** ja **lämpötilan**?",
+      "Miten se pysäyttää **säteilyn**?",
+      "Mitä **mittauksenne** perustelevat?"
      ],
      "f": "g1"
     }
@@ -312,7 +347,7 @@
    "title": "Vertaa, kuvaile, perustele",
    "left": [
     {
-     "p": "Valitse yksi kysymys. Vastaa kolmella virkkeellä.",
+     "p": "Valitse yksi. Vastaa kolmella virkkeellä.",
      "f": false
     },
     {
@@ -324,7 +359,15 @@
      "f": false
     },
     {
-     "p": "Lauserungot (vastaa englanniksi): ”[A] is higher than [B].” · ”When …, …, because …” · ”We chose … because …”",
+     "p": "”[A] is higher than [B].”",
+     "f": "g1"
+    },
+    {
+     "p": "”When …, …, because …”",
+     "f": "g1"
+    },
+    {
+     "p": "”We chose … because …”",
      "f": "g1"
     }
    ],
