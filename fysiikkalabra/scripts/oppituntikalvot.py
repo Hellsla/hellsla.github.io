@@ -382,7 +382,7 @@ def vocab_bar(s):
     for v in s["vocab"]:
         step = f' f" data-f="{html.escape(v["step"])}' if v["step"] else ""
         out += f'<span class="vt{step}"><span class="ve key-term">{md(v["en"])}</span> <span class="vf" lang="fi">{md(v["fi"])}</span></span>'
-    long = sum(len(v["en"]) + len(v["fi"]) for v in s["vocab"]) > s.get("bar_row", 80)          # too long for one row: English above Finnish
+    long = sum(len(v["en"]) + len(v["fi"]) for v in s["vocab"]) > 60          # too long for one row: English above Finnish; at 60 no pair breaks after its dash (122)
     said = "".join(f'<span><b>{html.escape(n)}</b> {html.escape(" · ".join(w))}</span>' for n, *w in s.get("choices", []))
     if said: out += f'<span class="vc" lang="fi">{said}</span>'
     return f'<div class="vbar{" two" if long else ""}">{out}</div>'
@@ -577,8 +577,6 @@ def bilingual(path):
             own["gloss"] = {fill_numbers(k, nums, "{,}"): v for k, v in own["gloss"].items()}
     deck = parit.merge(en, fi, adjust, lambda s, l: badge(s, {"slides": (en if l == "en" else fi)["slides"]}, l))
     if "page" in en: deck["page"] = en["page"]     # the chapter's page under another name (a unit of jaksot/)
-    if (folder / OWN_FI).is_file():     # a model deck: a long bar goes to two rows earlier, so no pair breaks after its dash (120)
-        for slide_ in deck["slides"]: slide_["bar_row"] = 60
     return folder, deck if choice is None else sanasto.apply(deck, choice, sanasto.table(), sanasto.picture_words(folder))
 
 
