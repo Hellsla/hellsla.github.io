@@ -300,6 +300,10 @@
 @media print{.slide [data-until]{visibility:hidden}}
 html:not(.js) .slide [data-until]{visibility:hidden}
 /* hero: a short question, one picture as large as the sheet lets it be */
+/* work queue 120: three or four short text choices side by side in one row (the model decks; "row" on the options block) */
+@media (min-width:760px){.slide .opts.text.row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:1fr}
+ .slide .opts.text.row li{justify-content:center;text-align:center;padding:2.2em .7em .8em}
+ .opts.text.row .opt-k{top:.5em;left:.6em;transform:none}}
 .slide.lay-hero .kbox>.stack.one{justify-content:flex-start;align-items:stretch;gap:.35em}
 .slide.lay-hero .stack.one>p,.slide.lay-compare .stack.one>p,.slide.lay-pick .stack.one>p{text-align:center}
 @media (min-width:760px){.slide.lay-hero .stack.one>p,.slide.lay-pick .stack.one>p{font-size:1.45em}

@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["habitat"]],
+  "question": [["habitat"]],
+  "worlds": [["gravitational-acceleration"]],
+  "table": [["gravitational-acceleration"], ["air-pressure"]],
+  "table2": [["habitat"], ["temperature"], ["radiation"]],
+  "weight-predict": [["mass"], ["weight"], ["gravity-force", "left3"]],
+  "weight": [["weight"], ["mass"], ["gravitational-acceleration"]],
+  "needs": [["oxygen", "g1"], ["temperature", "g2"], ["radiation", "g2"], ["gravity-force", "g2"]],
+  "pressure": [["vacuum"], ["air-pressure"], ["force", "g1"]],
+  "radiation": [["radiation-dose", "g1"], ["magnetic-field"], ["shielding", "g2"], ["regolith", "g3"]],
+  "heat": [["vacuum"], ["conduction", "g1"], ["convection", "g1"], ["thermal-radiation", "g1"]],
+  "insulation": [["heat-power"], ["thermal-conductivity", "v"], ["insulation"]],
+  "predict": [["prediction"], ["insulation"], ["fair-test", "g1"]],
+  "graph": [["cooling-curve"]],
+  "challenge": [["habitat"], ["air-pressure", "g1"], ["temperature", "g1"], ["radiation", "g1"]],
+  "share": [["habitat"], ["atmosphere"]]
+}}

@@ -1,0 +1,381 @@
+{
+ "title": "Elämä Maan ulkopuolella",
+ "page": "../transatlantic-lesson-2.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 2",
+   "fig": "kalvo/worlds",
+   "keys": [
+    "Vertaile **Maata, Kuuta ja Marsia**",
+    "Mitä **keho** tarvitsee?",
+    "Suunnittele **asuinmoduuli**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Voisitko asua siellä?",
+   "left": [
+    {
+     "fig": "kalvo/orientale",
+     "f": false,
+     "credit": "Orientale Basin, NASA/GSFC/Arizona State University (LRO mosaic, greyscale)"
+    },
+    {
+     "p": "**Mitä ihminen tarvitsisi selvitäkseen Kuussa tai Marsissa?**",
+     "f": false
+    }
+   ],
+   "notes": "Parit nimeävät kahdessa minuutissa niin monta tarvetta kuin voivat. Säilytä lista ja tarkista se myöhemmin.",
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "worlds",
+   "title": "Kolme maailmaa mittakaavassa",
+   "left": [
+    {
+     "fig": "kalvo/worlds",
+     "f": false
+    },
+    {
+     "p": "Vertaa kokoa ja **putoamiskiihtyvyyttä** $g$ pinnalla. Mitä huomaat?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "table",
+   "title": "Mikä on erilaista? Putoamiskiihtyvyys ja ilma",
+   "left": [
+    {
+     "fig": "kalvo/compare-a",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "table2",
+   "title": "Lämpötila, vuorokausi, säteily",
+   "left": [
+    {
+     "fig": "kalvo/compare-b",
+     "f": false
+    },
+    {
+     "p": "**Mikä ero olisi asuinmoduulille vaikein?** Perustele.",
+     "f": false
+    }
+   ],
+   "notes": "Kuun lämpötilat ovat päiväntasaajalta. Maan säteilyluku on ihmisen annos kaikista lähteistä.",
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "weight-predict",
+   "title": "Mikä muuttuu Marsissa?",
+   "left": [
+    {
+     "p": "Matkustat Marsiin. Mikä muuttuu?",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Massasi"
+      },
+      {
+       "text": "Painosi",
+       "right": true
+      },
+      {
+       "text": "Molemmat"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Massa on aineen määrä; **paino** on sinuun kohdistuva painovoima.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "weight",
+   "title": "Paino kolmessa maailmassa",
+   "left": [
+    {
+     "math": "W = mg",
+     "f": false
+    },
+    {
+     "math": "W_\\text{Mars} = 70\\,\\text{kg} \\cdot 3{,}71\\,\\text{m/s}^2 = 260\\,\\text{N}",
+     "f": "g1"
+    },
+    {
+     "p": "Maa $687\\,\\text{N}$, Kuu $113\\,\\text{N}$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/weight",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "needs",
+   "title": "Mitä keho tarvitsee?",
+   "left": [
+    {
+     "p": "Verratkaa listaanne. Mitä jäi pois?",
+     "f": false
+    },
+    {
+     "list": [
+      "**Ilma**: noin $0{,}8\\,\\text{kg}$ happea päivässä",
+      "**Vesi**: noin $2{,}5\\,\\text{L}$ juotavaa päivässä",
+      "**Ruoka ja energia**"
+     ],
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Turvallinen **lämpötila**",
+      "Suoja **säteilyltä**",
+      "**Painovoima**: ilman sitä luut ja lihakset heikkenevät"
+     ],
+     "f": "g2"
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ennusta",
+   "id": "pressure",
+   "title": "Miksi seinän pitää olla vahva?",
+   "left": [
+    {
+     "p": "Sisällä $101\\,\\text{kPa}$, ulkona lähes **tyhjiö**. Arvioi $1\\,\\text{m}^2$:n alaan kohdistuva voima.",
+     "f": false
+    },
+    {
+     "math": "\\begin{aligned}F &= pA = 101\\,000\\,\\text{Pa} \\cdot 1\\,\\text{m}^2 \\\\ &\\approx 1{,}0 \\cdot 10^{5}\\,\\text{N}\\end{aligned}",
+     "f": "g1"
+    },
+    {
+     "p": "Se vastaa noin $10\\,\\text{t}$:n massan painoa Maassa jokaista neliömetriä kohti.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dome",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "radiation",
+   "title": "Näkymätön suoja",
+   "left": [
+    {
+     "p": "**Ilma** ja **magneettikenttä** suojaavat Maata.",
+     "f": false
+    },
+    {
+     "p": "Säteilyannos: Kuussa noin $1{,}4\\,\\text{mSv}$ päivässä, Marsissa noin $0{,}64\\,\\text{mSv}$.",
+     "f": "g1"
+    },
+    {
+     "p": "**Keskustelkaa:** mikä voisi suojata tukikohtaa Kuussa?",
+     "f": "g2"
+    },
+    {
+     "p": "**Regoliittia** päälle: tutkittu, ei vielä rakennettu.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/field",
+     "f": false
+    },
+    {
+     "fig": "kalvo/mound",
+     "f": "g3"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "heat",
+   "title": "Miten lämpö siirtyy",
+   "left": [
+    {
+     "fig": "kalvo/heat",
+     "f": false
+    },
+    {
+     "p": "Mikä tapa toimii **tyhjiössä**?",
+     "f": false
+    },
+    {
+     "p": "**Lämpösäteily.** Kuussa ulkona ei ole konvektiota.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "insulation",
+   "title": "Hidasta lämmön siirtymistä",
+   "left": [
+    {
+     "p": "Sama aine, pinta-ala ja $\\Delta T$, paksuus kaksinkertainen: lämpöteho?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/walls",
+     "f": false
+    },
+    {
+     "math": "\\Large P = \\frac{kA\\Delta T}{d}",
+     "f": "v"
+    },
+    {
+     "p": "Se puolittuu. Myös pieni **lämmönjohtavuus** $k$ auttaa.",
+     "f": "v"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Mikä kääre pitää veden lämpimänä?",
+   "left": [
+    {
+     "p": "**Ennusta:** huopa, kuplamuovi, folio vai paljas? Miksi?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "Noin $45\\,{}^\\circ\\text{C}$, $200\\,\\text{mL}$ kussakin.",
+     "f": false
+    },
+    {
+     "p": "**Vertailukelpoinen koe**: muuta vain käärettä. Miksi paljas kuppi?",
+     "f": "g1"
+    }
+   ],
+   "notes": "Turvallisuus: vain lämmintä vettä, ei yli 50 °C, ei vedenkeitintä pöydälle, kupit tarjottimella kannet päällä. Kirjoitetaan: ”I predict that … keeps the water warmest, because …”",
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "tulkitse",
+   "id": "graph",
+   "title": "Lue jäähtymiskäyrät",
+   "left": [
+    {
+     "fig": "kalvo/cooling",
+     "f": false
+    },
+    {
+     "p": "**Kumpi kuppi jäähtyy nopeammin? Mistä tiedät?**",
+     "f": false
+    },
+    {
+     "p": "Esimerkkiarvoja, ei omia tuloksianne.",
+     "f": false
+    },
+    {
+     "p": "Jyrkempi käyrä: nopeampi jäähtyminen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "challenge",
+   "title": "Suunnittele asuinmoduuli",
+   "left": [
+    {
+     "p": "Neljän ryhmä: noin $14$ vuorokauden pituinen Kuun yö. Merkitkää kuvaan viisi selitettä.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/outline",
+     "f": false
+    },
+    {
+     "list": [
+      "Miten se pitää **paineen** ja **lämpötilan**?",
+      "Miten se pienentää **säteilyannosta**?",
+      "Mitä **mittauksenne** perustelevat?"
+     ],
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "share",
+   "title": "Vertaa, kuvaile, perustele",
+   "left": [
+    {
+     "p": "Valitse yksi. Vastaa kolmella virkkeellä.",
+     "f": false
+    },
+    {
+     "list": [
+      "Mikä ero Maan ja Kuun välillä on asuinmoduulille vaikein, ja miksi?",
+      "Marsissa on hieman ilmaa, Kuussa tuskin lainkaan. Mitä se muuttaa?",
+      "Minkä tarpeen ratkaisisit ensin? Perustele."
+     ],
+     "f": false
+    },
+    {
+     "p": "”[A] is higher than [B].”",
+     "f": "g1"
+    },
+    {
+     "p": "”When …, …, because …”",
+     "f": "g1"
+    },
+    {
+     "p": "”We chose … because …”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

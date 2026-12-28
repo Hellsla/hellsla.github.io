@@ -7,6 +7,7 @@ jaksot/<id>/
   jakso.json        jakso suomeksi
   kohteet/          yksi tiedosto per kohde (ohje, työpaja, projekti)
   kuvat/            jakson SVG-kuvat (`kuva`-lohko); käännös voi tarjota oman `<kieli>/kuvat/`-tiedoston samalla nimellä
+  kalvot/<id>/      opettajan oppituntikalvot, vain EN+FI (työjono 120; `scripts/oppituntikalvot.py`); sivuja ei rakenneta näistä
   en/, fi-easy/     käännös: jakso.json ja kohteet/ samoilla nimillä; puuttuva tiedosto näytetään suomeksi
 assets/sims/<id>/<nimi>/   jakson simulaatiot (`simulaatio`-lohko): sim.js, valinnainen model.js ja sim.css; julkaistaan polkuun sims/<id>/<nimi>/
 ```
