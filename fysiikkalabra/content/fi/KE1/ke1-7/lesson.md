@@ -219,7 +219,7 @@ Ainemäärän yhteydessä sanotaan aina, mitä hiukkasia lasketaan. $1\,\text{mo
   <foreignObject x="405" y="279.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6{,}022 \cdot 10^{23}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo, jollaisista Avogadron vakio määritettiin: kiteen mitoista ja massasta saadaan atomien lukumäärä.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo, jollaisten avulla Avogadron vakio määritettiin: atomien lukumäärä saadaan pallon tilavuudesta ja atomien välimatkoista kiteessä, ainemäärä massasta.</figcaption></figure>
 
 
 ## Kaava: Ainemäärä ja moolimassa
@@ -342,9 +342,6 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <foreignObject x="444.5" y="41.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
   <foreignObject x="383" y="125.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{OH}^-$</div></foreignObject>
   <foreignObject x="75" y="135.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}^{2+}$</div></foreignObject>
-  <path d="M222,30 Q205,80 222,130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M480,30 Q497,80 480,130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
-  <foreignObject x="495" y="108" width="30" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$2$</div></foreignObject>
   <rect x="40" y="196" width="281.5" height="56" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="321.5" y="196" width="224.5" height="56" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="546" y="196" width="14" height="56" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>

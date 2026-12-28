@@ -199,8 +199,6 @@ def moolimassa_osat():
         oh_group(f, x, 80, 34)
         f.tex(x + 8, 140, r"\mathrm{OH}^-", "middle", w=90)
     f.tex(120, 150, r"\mathrm{Ca}^{2+}", "middle", w=90)
-    f.path("M222,30 Q205,80 222,130", stroke=INK, w=4); f.path("M480,30 Q497,80 480,130", stroke=INK, w=4)
-    f.tex(510, 126, r"2", "middle", size=30, w=30)
     x0, k = 40.0, 520 / 74.096
     w_ca, w_o, w_h = 40.08 * k, 32.00 * k, 2.016 * k
     f.rect(x0, 196, w_ca, 56, GOOD, INK, 2.5)

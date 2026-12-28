@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8eca55c8bac9f1f0
+CONTENT-HASH: 37942a15dc20a5ba
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md 7-20, Sijoitus — bare "A:" appears twice and "B:" four times, each on its own line above a formula box, which fragments the comparison — head each part once ("Valmiste A:", "Valmiste B:") and let its chains follow without repeated labels.
-- [Minor] solutions.md 7-20 — after "$M(\ce{C4H2O4})$" the next chain is a bare "$M$" for the whole compound — write "$M(\ce{FeC4H2O4})$", likewise "$M(\ce{FeSO4})$" in A.
-- [Minor] exercises.json 7-18 — parts a) and b) run in one paragraph — start b) on its own line.
+- [Minor] exercises.json L1-02 — "Kuvassa on mallikuva" repeats itself — "Kuva on malli happikaasusta."
+- [Minor] exercises.json L2-03 — the comparison has no second term — "Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on kuin kuivajäänäytteessä?"
 
 ## Checked
-- Delta. open-exercises-L2-1280-1, 2, 4, 5, 6; contact-4, contact-5; stage-exercises-390-1.
-- 7-16 wording and solution, 7-17 chain, 7-18 text, 7-19 dashed extension and "noin" reading, 7-20 solution: readable, no clipping.
-- 7-2 solution seen in contact-4; new level 2 mass task (L2-01), L1-05 and 7-18 answer wording judged from the diff where not captured opened.
+- Delta. fig-8, 9, 10, 11 at 390; stage-exercises-390-2, 3.
+- open-exercises-1280-1 (happi figure and solution); contact-5 (L1-04 display chain, level 3 hints and solutions, L3-04 reading of 63 g/mol).
+- Figures folio, kaksi-vaakaa, caoh2, suolapakkaus and happi: legible, nothing clipped.
+- Opened level 2 solutions are not among the captures; their added units and aligned rows judged from the diff (layout checks pass).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

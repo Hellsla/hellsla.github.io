@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8eca55c8bac9f1f0
+CONTENT-HASH: 37942a15dc20a5ba
 
 ## Blocking
 
 ## Polish
-- solutions.md:32 — L1-04:n moolimassasummassa termeiltä puuttuu yksikkö ("40,08 + 12,01 + 3 · 16,00 = 100,09 g/mol"); sama L2-02, L2-04, L2-05, L2-07 ja L3-05 — kirjoita yksiköt termeihin kuten L1-01:ssä.
+- exercises.json, ke1-7-L2-03 — kuvassa astiat ovat vaa'alla, ja vain kuvan aria-label sanoo, että astioiden massa on vähennetty — lisää tehtävätekstiin "Astioiden massa on vähennetty."
+- Kuva ke1-7/caoh2 (L2-04) — Ca²⁺ on piirretty happea suuremmaksi eikä kuvassa lue "ei mittakaavassa" — pienennä ionia tai lisää merkintä.
+- solutions.md:193 (L3-05) — "48,04 + 2,016 + 64,00 = 114,06 g/mol": termeiltä puuttuu yksikkö — kirjoita yksikkö jokaiseen termiin.
 
 ## Checked
-- Kierroksen 1 Polish-kohdat on korjattu (L2-02, L3-01, L3-03, answers.py:n lähdemerkintä).
-- Laskin kaikki 17 numeerista vastausta omilla kaavoilla: suurin poikkeama 0,7 % (L3-04), kaikki toleranssin sisällä.
-- answers.py laskee tehtävän kysymän suureen; ratkaisujen välivaiheet ja muunnokset oikein.
-- Kidevesi: M = 249,69 g/mol, kerroin 5. Sulut: Ca(OH)₂ 74,096 ja Al₂(SO₄)₃ 342,14 g/mol; virheellinen lasku antaa 150,02.
-- L3-05: A 36,8 mg, B 32,9 mg; B jää toleranssin ulkopuolelle, "ei annosteluohje" sanottu.
-- L3-04: kuvan koodissa pisteet ovat suoralla m = 63,55 n; kupari erottuu raudasta ja alumiinista.
-- L1-02, L1-07, L1-08: yksi oikea, muut vääriä, palautteet oikein.
-- Merkitsevät numerot: rajoittava lähtöarvo perusteltu jokaisessa laskussa.
-- Laajuus: KE1:n peruslaskut, ei stoikiometriaa.
-- Avoinna opettajalle: atomimassojen vertailu MAOLin taulukkoon.
+- Laskin itse kaikki 17 numeerista vastausta tehtävien ja kuvien lähtöarvoista: täsmäävät vastauksiin, ratkaisuihin ja answers.py:hyn; toleranssit kattavat pyöristyksen.
+- Kuvatehtävät ratkeavat kuvasta: L1-02 kahden atomin molekyylit; L1-03 näyttö 54,0 g; L2-03 molemmat 18,0 g; L2-04 yksi Ca²⁺ ja kaksi OH⁻; L2-06 annos 150 g ja suola 1,2 g / 100 g.
+- L3-04 (kuva luettu koodista, ei kuvakaappauksesta): pisteet kuparin suoralla, ruudukko 5 g; luenta 25–25,4 g kohdassa 0,40 mol antaa 62,5–63,5 g/mol, toleranssin sisällä. Fe ja Al sulkeutuvat pois.
+- L1-02:n kuva luettu koodista: yhdeksän O₂-paria, "ei mittakaavassa".
+- Pakkausmerkinnän energia 520 kJ sopii ravintoaineisiin (noin 518 kJ).
+- Monivalinnat: yksi oikea, muut vääriä, palautteet oikein.
+- Kaavat ja nimet oikein: CuSO₄ · 5 H₂O, Al₂(SO₄)₃, FeSO₄, FeC₄H₂O₄, C₆H₈O₆.
+- L3-05 sanoo, ettei vertailu ole annosteluohje. Ei turvallisuusohjeita.
+- Avoinna opettajalle: atomimassojen vertailu MAOLin taulukkoon (ei repossa).

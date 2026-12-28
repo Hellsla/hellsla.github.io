@@ -1,17 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 0192019a981a5cbf
+VERDICT: FAIL
+CONTENT-HASH: 63d3be9efdcb98f8
 
 ## Blocking
+- [Critical] lesson.md figure moolimassa-osat (fig-4) — two OH⁻ ions are drawn inside the parentheses, which also carry the subscript 2. As notation this reads (OH OH)₂, that is four hydroxide ions and four oxygen atoms. — It contradicts the text ("kaksi O ja kaksi H"), the bar and M = 74,10 g/mol, and teaches the bracket rule wrongly exactly where it is explained. — Either remove both parentheses and the "2" (keep one Ca²⁺ and two OH⁻), or keep the parentheses with "2" around a single OH⁻ group.
 
 ## Polish
-- [Minor] inquiry.json exp-2 — Alkutila shows "$0{,}5\,\text{mol}$" while the intro says "$0{,}50\,\text{mol}$" — show two figures in both (shared component if it formats the value).
+- [Minor] fig-4 — Ca²⁺ is labelled both inside the circle and below it — drop one. "2 H: 2,016 g/mol" can read as a division — write "vety (2 H) 2,016 g/mol".
+- [Minor] theory-1280-3/4, NaCl photo — on a laptop it floats beside "Sama massa, eri määrä atomeja" (Al and Fe) — move it up, after the "Mitä hiukkasia lasketaan" paragraph.
+- [Minor] silicon-sphere caption — "jollaisista Avogadron vakio määritettiin" is awkward — "Puhtaasta piikiteestä hiottu pallo. Tällaisten pallojen avulla määritettiin Avogadron vakio: …".
 
 ## Checked
-- Delta. fig-1, 2, 3, 4, 5 at 390; theory-1280-1, 2; contact-4, contact-5.
-- open-tarkista-1280-1, open-exit-1280; exp-exp-1-390-1; stage-tutki-390-2; stage-sovella-390-1, 2.
-- Own capture of the opened "Etsi virhe" box (Al(OH)3, correct feedback) at 390, from the preview page.
-- Figure 4 now carries "ei mittakaavassa"; dot fields, arrow labels, table header and changed wording read cleanly, no layout damage seen.
-- Changed ennusta feedback and prior-knowledge line judged from the diff.
+- Delta. fig-4, fig-7 at 390; theory-1280-1, 2, 3, 4; stage-selita-390-3.
+- contact-5; open-tarkista-1280-2.
+- All three photographs seen (sphere, sugar, NaCl): sharp, credited, captioned.
+- "Etsi virhe" units change judged from the diff (layout checks pass).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 2 · typography 4 · Finnish 4 · accessibility 4
