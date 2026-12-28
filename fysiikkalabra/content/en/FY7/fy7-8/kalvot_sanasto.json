@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["transformer"], ["power-loss"]],
+    "miksi": [["power-loss", "left3"], ["electric-current", "left3"]],
+    "ennuste": [["primary-coil"], ["secondary-coil"]],
+    "muuntaja": [["transformer"], ["primary-coil", "left2"], ["secondary-coil", "left2"], ["magnetic-flux", "left4"]],
+    "vuo": [["magnetic-flux"], ["alternating-current"]],
+    "muuntosuhde": [["turns-ratio", "left5"], ["magnetic-flux"]],
+    "teho": [["efficiency", "left5"], ["internal-energy", "left5"]],
+    "muuntajat": [["transformer"]],
+    "esim1": [["transformer"], ["primary-coil"], ["secondary-coil"]],
+    "ratk1": [["turns-ratio"]],
+    "siirto": [["power-loss"]],
+    "haviot": [["power-loss"], ["conductor", "left4"]],
+    "verkko": [["transmission-grid", "left2"]],
+    "esim2": [["power-loss"], ["conductor"]],
+    "ratk2": [["power-loss", "left1"]],
+    "virhe": [["power-loss"]]
+  }
+}

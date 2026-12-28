@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["magnetic-dipole"], ["magnetic-field"], ["flux-density"]],
+    "ennuste": [["north-pole"], ["field-line", "left3"]],
+    "kierros": [],
+    "navat": [["north-pole", "left2"], ["south-pole", "left2"], ["magnetic-dipole", "left4"]],
+    "alkeisalueet": [["ferromagnetic"], ["magnetic-domain"]],
+    "kentta": [["magnetic-field"], ["field-line"]],
+    "viila": [],
+    "maa": [["south-pole", "left2"], ["inclination", "left4"]],
+    "vuontiheys": [["flux-density"]],
+    "summa": [["total-field", "left2"], ["perpendicular", "left3"]],
+    "esim1": [["horizontal-component"], ["south-pole"], ["total-field"]],
+    "ratk1": [["total-field", "left2"], ["perpendicular", "left5"]],
+    "esim2": [["flux-density"], ["inclination"], ["horizontal-component"], ["vertical-component"]],
+    "ratk2": [["horizontal-component", "left2"], ["vertical-component", "left5"]],
+    "etaisyys": [["magnetic-field"]],
+    "poikkeama": [["north-pole"]]
+  }
+}

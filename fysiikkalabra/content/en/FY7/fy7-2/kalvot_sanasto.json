@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["magnetic-force"], ["velocity-selector"], ["mass-spectrometer"]],
+    "ennuste": [["magnetic-field"], ["perpendicular", "left3"], ["right-hand-rule", "left3"]],
+    "kokeile-kentta": [["proton"], ["magnetic-field"]],
+    "voima": [["magnetic-force"], ["charge"], ["flux-density", "left5"]],
+    "suunta": [["right-hand-rule"], ["velocity"]],
+    "elektronisuihku": [],
+    "ymparata": [["uniform-field", "left2"], ["centripetal-force", "left2"], ["perpendicular"]],
+    "protoni-elektroni": [["charge", "left2"], ["path-radius", "left3"]],
+    "esim1": [["magnetic-force"], ["path-radius"]],
+    "ratk1": [["centripetal-force", "left5"]],
+    "valitsin": [["velocity-selector"]],
+    "kokeile-valitsin": [["velocity-selector"]],
+    "massaspektrometri": [["mass-spectrometer"], ["velocity-selector"]],
+    "esim2": [["velocity-selector"]],
+    "ratk2": [["centripetal-force", "left3"]],
+    "kiihdytin": [["accelerator"], ["electric-field", "right1"]]
+  }
+}
