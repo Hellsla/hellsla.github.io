@@ -16,5 +16,6 @@
     "simulaatio": [],
     "jarvi": [["spec-heat"], ["heat-capacity", "g1"], ["heat", "g2"]],
     "yhteen": []
-  }
+  },
+  "choices": {"ennuste": [["A", "vesi"], ["B", "alumiini"], ["C", "hiekka"], ["D", "kupari"]]}
 }

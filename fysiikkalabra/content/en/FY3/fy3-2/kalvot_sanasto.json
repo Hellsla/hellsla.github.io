@@ -16,5 +16,6 @@
     "ratk": [["area", "left2"], ["power", "left5"]],
     "voimat": [["weight", "right2"], ["normal-force", "right2"], ["perpendicular", "right3"]],
     "yhteenveto": []
-  }
+  },
+  "choices": {"ennuste": [["A", "kirja paikallaan"], ["B", "reppu käytävällä"], ["C", "laatikko ylös"], ["D", "seinä ei liiku"]]}
 }

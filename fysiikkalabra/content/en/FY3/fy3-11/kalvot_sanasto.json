@@ -16,5 +16,6 @@
     "yhteistuotanto": [["efficiency"], ["overall-efficiency"], ["district-heating", "left3"]],
     "pumppu": [["heat-pump"], ["cop", "left3"], ["efficiency", "left5"]],
     "kooste": []
-  }
+  },
+  "choices": {"ennuste": [["A", "kaasupullo", "hyllyllä"], ["B", "mäntä lukittu,", "lämmitys"], ["C", "mäntä nousee,", "lämmitys"], ["D", "raskas paino,", "mäntä paikallaan"]]}
 }

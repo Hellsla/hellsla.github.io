@@ -1,7 +1,7 @@
 {
   "slides": {
     "otsikko": [["energy-chain"], ["efficiency"], ["waste-heat"], ["combined-production"]],
-    "ennuste-vaihe": [["condenser"]],
+    "ennuste-vaihe": [],
     "maaritelma": [["energy-chain", "left2"], ["waste-heat", "left3"]],
     "sankey": [["condenser", "right2"]],
     "hyotysuhde": [],
