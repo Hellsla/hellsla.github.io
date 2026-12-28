@@ -199,7 +199,7 @@
     {
       "id": "ke1-7-L2-07",
       "level": 2,
-      "text": "Opiskelija laski alumiinisulfaatin $\\ce{Al2(SO4)3}$ moolimassan alla olevalla tavalla. Etsi virhe ja laske oikea moolimassa. $$\\begin{aligned} M &= 2 \\cdot 26{,}98 + 32{,}06 \\\\ &\\quad + 4 \\cdot 16{,}00 \\\\ &\\approx 150{,}0\\,\\text{g/mol} \\end{aligned}$$",
+      "text": "Opiskelija laski alumiinisulfaatin $\\ce{Al2(SO4)3}$ moolimassan alla olevalla tavalla. Etsi virhe ja laske oikea moolimassa. $$\\begin{aligned} M &= 2 \\cdot 26{,}98\\,\\text{g/mol} + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &\\approx 150{,}0\\,\\text{g/mol} \\end{aligned}$$",
       "answer": 342.14,
       "unit": "g/mol",
       "tolerance": 0.005,
@@ -249,9 +249,9 @@
       "id": "ke1-7-L3-04",
       "level": 3,
       "text": "Kuvaajassa on erään metallin näytteiden massa ainemäärän funktiona. Näytteet ovat alumiinia, rautaa tai kuparia. Määritä kuvaajasta moolimassa ja päättele, mikä metalli on kyseessä. Ilmoita moolimassa.",
-      "answer": 64,
+      "answer": 63,
       "unit": "g/mol",
-      "tolerance": 0.03,
+      "tolerance": 0.04,
       "figure": "ke1-7/mn-kuvaaja",
       "kind": [
         "graph",

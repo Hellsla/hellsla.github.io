@@ -24,7 +24,7 @@ a["ke1-7-L2-07"] = M(Al=2, S=3, O=12)                                  # M(Al2(S
 a["ke1-7-L3-01"] = 8.38 / 0.150                                        # unknown element: M = 8,38 g / 0,150 mol = 55,87 g/mol (iron)
 a["ke1-7-L3-02"] = NA * 25e-6                                          # 1 mol rice grains of 25 mg = 25e-6 kg each: 1,51e19 kg
 a["ke1-7-L3-03"] = (4.5 / 100) / M(H=2, O=1) * NA                      # 100 drops = 4,5 g: molecules in one drop = 1,504e21
-a["ke1-7-L3-04"] = 63.55                                               # slope of the graph m(n): copper, read off as about 64 g/mol
+a["ke1-7-L3-04"] = 25 / 0.40                                           # slope of the graph m(n) as read from its 5 g grid: copper
 a["ke1-7-L3-05"] = 100 * AR["Fe"] / M(Fe=1, S=1, O=4)                  # Fe in 100 mg FeSO4: 36,77 mg (fumarate FeC4H2O4: 32,87 mg)
 a["ke1-7-L3-05b"] = 100 * AR["Fe"] / M(Fe=1, C=4, H=2, O=4)
 a = {k: v for k, v in a.items() if not k.endswith("b")}

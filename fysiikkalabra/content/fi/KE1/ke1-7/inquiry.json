@@ -268,11 +268,11 @@
       "type": "choice",
       "optional": true,
       "title": "Etsi virhe",
-      "prompt": "Opiskelija laskee alumiinihydroksidin $\\ce{Al(OH)3}$ moolimassan näin. Missä virhe on? $$\\begin{aligned} M &= 26{,}98 + 16{,}00 \\\\ &\\quad + 1{,}008 \\\\ &= 43{,}99\\,\\text{g/mol} \\end{aligned}$$",
+      "prompt": "Opiskelija laskee alumiinihydroksidin $\\ce{Al(OH)3}$ moolimassan näin. Missä virhe on? $$\\begin{aligned} M &= 26{,}98\\,\\text{g/mol} + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 43{,}99\\,\\text{g/mol} \\end{aligned}$$",
       "choices": [
         {
           "text": "Sulkujen alaindeksi 3 jäi huomioimatta.",
-          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} M &= 26{,}98 + 3 \\cdot 17{,}008 \\\\ &\\approx 78{,}00\\,\\text{g/mol} \\end{aligned}$$.",
+          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} M &= 26{,}98\\,\\text{g/mol} + 3 \\cdot 17{,}008\\,\\text{g/mol} \\\\ &\\approx 78{,}00\\,\\text{g/mol} \\end{aligned}$$.",
           "correct": true
         },
         {
@@ -358,7 +358,7 @@
         },
         {
           "text": "Näytteen massa on $16{,}00\\,\\text{g}$.",
-          "feedback": "$16{,}00\\,\\text{g}$ on happiatomien moolimassa. Kaasussa on $\\ce{O2}$-molekyylejä, joten massa on $32{,}00\\,\\text{g}$."
+          "feedback": "$16{,}00\\,\\text{g}$ on happiatomimoolin massa, koska happiatomien moolimassa on $16{,}00\\,\\text{g/mol}$. Kaasussa on $\\ce{O2}$-molekyylejä, joten massa on $32{,}00\\,\\text{g}$."
         },
         {
           "text": "Näytteessä on $6{,}022 \\cdot 10^{23}$ elektronia.",
@@ -385,7 +385,7 @@
           "feedback": "Tämä on vetyatomien ainemäärä mooleina. Lukumäärä saadaan kertomalla vielä Avogadron vakiolla."
         }
       ],
-      "solution": "**Annettu:** ammoniakki $\\ce{NH3}$, $m = 3{,}4\\,\\text{g}$; taulukosta $M(\\ce{N}) = 14{,}01\\,\\text{g/mol}$, $M(\\ce{H}) = 1{,}008\\,\\text{g/mol}$\n\n**Kysytty:** vetyatomien lukumäärä $N_\\mathrm{H}$\n\n**Periaate:** Massasta saadaan molekyylien ainemäärä, ja jokaisessa $\\ce{NH3}$-molekyylissä on kolme vetyatomia.\n\n**Kaava:** $n = \\dfrac{m}{M}$ ja $N_\\mathrm{H} = n \\cdot 3 N_\\mathrm{A} = \\dfrac{m}{M} \\cdot 3 N_\\mathrm{A}$\n\n**Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\\text{g/mol}$.\n\n**Sijoitus:** $M = 14{,}01 + 3 \\cdot 1{,}008 = 17{,}034\\,\\text{g/mol}$ ja $N_\\mathrm{H} = \\dfrac{3 \\cdot 3{,}4\\,\\text{g} \\cdot 6{,}022 \\cdot 10^{23}\\,\\text{1/mol}}{17{,}034\\,\\text{g/mol}} = 3{,}61 \\cdot 10^{23}$\n\n**Vastaus:** $3{,}6 \\cdot 10^{23}$ vetyatomia, kaksi merkitsevää numeroa kuten massassa.\n\n**Järkevyys:** $3{,}4\\,\\text{g}$ on noin viidesosa ammoniakin moolimassasta $17\\,\\text{g/mol}$, joten molekyylejä on noin $0{,}2$ mol ja vetyatomeja noin $0{,}6$ mol eli $3{,}6 \\cdot 10^{23}$."
+      "solution": "**Annettu:** ammoniakki $\\ce{NH3}$, $m = 3{,}4\\,\\text{g}$; taulukosta $M(\\ce{N}) = 14{,}01\\,\\text{g/mol}$, $M(\\ce{H}) = 1{,}008\\,\\text{g/mol}$\n\n**Kysytty:** vetyatomien lukumäärä $N_\\mathrm{H}$\n\n**Periaate:** Massasta saadaan molekyylien ainemäärä, ja jokaisessa $\\ce{NH3}$-molekyylissä on kolme vetyatomia.\n\n**Kaava:** $n = \\dfrac{m}{M}$ ja $N_\\mathrm{H} = n \\cdot 3 N_\\mathrm{A} = \\dfrac{m}{M} \\cdot 3 N_\\mathrm{A}$\n\n**Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\\text{g/mol}$.\n\n**Sijoitus:** $M = 14{,}01\\,\\text{g/mol} + 3 \\cdot 1{,}008\\,\\text{g/mol} = 17{,}034\\,\\text{g/mol}$ ja $N_\\mathrm{H} = \\dfrac{3 \\cdot 3{,}4\\,\\text{g} \\cdot 6{,}022 \\cdot 10^{23}\\,\\text{1/mol}}{17{,}034\\,\\text{g/mol}} = 3{,}61 \\cdot 10^{23}$\n\n**Vastaus:** $3{,}6 \\cdot 10^{23}$ vetyatomia, kaksi merkitsevää numeroa kuten massassa.\n\n**Järkevyys:** $3{,}4\\,\\text{g}$ on noin viidesosa ammoniakin moolimassasta $17\\,\\text{g/mol}$, joten molekyylejä on noin $0{,}2$ mol ja vetyatomeja noin $0{,}6$ mol eli $3{,}6 \\cdot 10^{23}$."
     },
     {
       "id": "check-3",
