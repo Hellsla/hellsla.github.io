@@ -175,3 +175,7 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 ## 119. EN+FI-kalvot: englanti ja suomenkielinen sanastopalkki (opettaja 2026-12-27; toimeksianto `docs/briefs/kaksikielinen-sanastopalkki-2026-12-27.md`)
 - 119.1 Yhteinen komponentti ja pilotti fy1-3, fy3-7, fy4-4, fy5-12, fy7-5: ensin neljä mallikalvoa opettajalle, sitten viisi koko esitystä. FI- ja EN-sivut eivät muutu. **Varattu: claude/sanastopalkki**
 - 119.2 Laajennus muihin esityksiin vasta opettajan hyväksyttyä pilotin.
+
+## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
+- 120.1 Yksi FY14- ja yksi TSC-mallioppitunti EN+FI-kalvoina (raportti `docs/audits/2026-12-28-kalvot-fy14-tsc/`). Opettaja katsoo kuvat ja termit; mitään ei julkaista eikä jatketa ennen sitä. **Varattu: claude/kalvot-fy14-tsc-malli** (pohjautuu haaraan claude/sanastopalkki, PR #2182)
+- 120.2 Muut FY14- ja TSC-oppitunnit vasta opettajan hyväksyttyä mallit.

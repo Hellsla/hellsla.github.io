@@ -1,0 +1,454 @@
+{
+ "title": "Fusion reactions: from the Sun to D–T",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 3.2",
+   "fig": "fy14-fusion-reactions/hero",
+   "keys": [
+    "The Sun's **proton–proton chain**",
+    "Getting past the **Coulomb barrier**",
+    "How **D–T fusion** shares its energy"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Why so much hotter?",
+   "left": [
+    {
+     "p": "The Sun's core is about $15.7$ million kelvin. **ITER** plans about $150$ million kelvin.",
+     "f": false
+    },
+    {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false
+    },
+    {
+     "p": "**Why must a fusion machine on Earth be so much hotter than the Sun's core?**",
+     "f": false
+    }
+   ],
+   "notes": "Collect a first idea from each pair and leave it open. The deck returns to this question near the end.",
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "barrier-predict",
+   "title": "How can the Sun fuse at all?",
+   "left": [
+    {
+     "p": "To fuse, two nuclei must come within about $3\\,\\text{fm}$. Getting that close takes about $500\\,\\text{keV}$; a typical nucleus in the Sun has about $2\\,\\text{keV}$.",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "The core is really much hotter."
+      },
+      {
+       "text": "A few nuclei get through without enough energy.",
+       "right": true
+      },
+      {
+       "text": "Gravity squeezes them over the barrier."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** It is **quantum tunnelling**.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "barrier",
+   "title": "The Coulomb barrier",
+   "left": [
+    {
+     "p": "Both nuclei are positive, so they **repel** each other.",
+     "f": false
+    },
+    {
+     "p": "Within about $3\\,\\text{fm}$ the **strong force** takes over.",
+     "f": "g1"
+    },
+    {
+     "p": "At that distance the electric potential energy is about $0.5\\,\\text{MeV}$: the **Coulomb barrier**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/barrier0",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "tunnel",
+   "title": "Quantum tunnelling",
+   "left": [
+    {
+     "p": "In the Sun the average **kinetic energy** is only about $2\\,\\text{keV}$: more than $200$ times too little.",
+     "f": false
+    },
+    {
+     "p": "A nucleus behaves partly like a **wave**: it has a small probability of appearing on the other side.",
+     "f": "g1"
+    },
+    {
+     "p": "The **fastest** nuclei tunnel most easily.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/barrier",
+     "f": false
+    }
+   ],
+   "notes": "Temperature of the core: about 15.7 million K. D and T already fuse readily at collision energies of about 0.1 MeV.",
+   "layout": "graph",
+   "cols": "c46"
+  },
+  {
+   "type": "ennusta",
+   "id": "copy-sun",
+   "title": "Why not copy the Sun?",
+   "left": [
+    {
+     "p": "The Sun fuses ordinary hydrogen, which is cheap on Earth. Why will power plants **not** use the Sun's reaction?",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Its first step is extremely slow, even in the Sun.",
+       "right": true
+      },
+      {
+       "text": "It gives too little energy per reaction."
+      },
+      {
+       "text": "Ordinary hydrogen is too rare and too costly."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**A.** The next slide shows why.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "pp",
+   "title": "The proton–proton chain",
+   "left": [
+    {
+     "p": "Four **protons** become one helium-4 nucleus: $26.7\\,\\text{MeV}$.",
+     "f": false
+    },
+    {
+     "p": "Step 1 turns a proton into a **neutron**: it needs the **weak interaction**.",
+     "f": "g1"
+    },
+    {
+     "p": "An average proton in the core waits about $9$ billion years.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ppchain",
+     "f": false
+    }
+   ],
+   "notes": "About 2 % of the energy escapes with the neutrinos. Hans Bethe and Charles Critchfield worked out the first step in 1938.",
+   "layout": "graph",
+   "cols": "c46"
+  },
+  {
+   "type": "tilanne",
+   "id": "oliphant",
+   "title": "1934: the first fusion in a laboratory",
+   "left": [
+    {
+     "p": "**Mark Oliphant**, Paul Harteck and Ernest Rutherford fired **deuterons** at deuterium.",
+     "f": false
+    },
+    {
+     "p": "They discovered **tritium** and **helium-3**.",
+     "f": "g1"
+    },
+    {
+     "p": "They wrote: \"it is too early to draw definite conclusions\".",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/oliphant",
+     "f": false,
+     "credit": "Photo: Donald Cooksey, Lawrence Berkeley National Laboratory, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c64"
+  },
+  {
+   "type": "ennusta",
+   "id": "share-predict",
+   "title": "Who gets the energy?",
+   "left": [
+    {
+     "math": "{}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n} + 17.6\\,\\text{MeV}",
+     "f": false
+    },
+    {
+     "p": "The helium nucleus is about four times heavier than the neutron. How is the energy shared?",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Equally: $8.8\\,\\text{MeV}$ each."
+      },
+      {
+       "text": "The heavy helium nucleus gets most."
+      },
+      {
+       "text": "The light neutron gets most.",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** The next two slides show why.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "dt",
+   "title": "Equal and opposite momenta",
+   "left": [
+    {
+     "fig": "kalvo/dt",
+     "f": false
+    },
+    {
+     "p": "The fuel is almost at rest, so the total **momentum** is about zero.",
+     "f": "g1"
+    },
+    {
+     "p": "$E_\\text{k} = p^2/(2m)$",
+     "f": "g2"
+    },
+    {
+     "p": "Same $p$, smaller mass: **more kinetic energy**.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "How much does each get?",
+   "left": [
+    {
+     "p": "In D–T fusion $Q = 17.6\\,\\text{MeV}$. $m_\\alpha = 4.0015\\,\\text{u}$ and $m_\\text{n} = 1.0087\\,\\text{u}$.",
+     "f": false
+    },
+    {
+     "p": "Calculate the kinetic energy of the neutron and of the alpha particle.",
+     "f": false
+    },
+    {
+     "p": "**Think:** what stays the same for both products?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Lighter particle, larger share",
+   "left": [
+    {
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\text{n} = \\frac{m_\\alpha}{m_\\alpha + m_\\text{n}} \\cdot Q",
+     "f": false
+    },
+    {
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\text{n} = \\frac{4.0015\\,\\text{u}}{5.0102\\,\\text{u}} \\cdot 17.6\\,\\text{MeV} = 14.06\\,\\text{MeV}",
+     "f": "g1"
+    },
+    {
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\alpha = \\frac{1.0087\\,\\text{u}}{5.0102\\,\\text{u}} \\cdot 17.6\\,\\text{MeV} = 3.54\\,\\text{MeV}",
+     "f": "g2"
+    },
+    {
+     "answer": "Neutron $14.1\\,\\text{MeV}$, alpha particle $3.5\\,\\text{MeV}$.",
+     "f": "g3"
+    },
+    {
+     "p": "Check: $14.1 + 3.5 = 17.6\\,\\text{MeV}$, ratio about $4$.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dt-mass",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "cols": "c64"
+  },
+  {
+   "type": "vertaa",
+   "id": "sun-iter",
+   "title": "The Sun and a reactor",
+   "left": [
+    {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false,
+     "crop": "0 150 600 300"
+    },
+    {
+     "h": "Sun's core",
+     "f": false
+    },
+    {
+     "list": [
+      "protons, $1.57 \\cdot 10^{7}\\,\\text{K}$",
+      "$150\\,\\text{g/cm}^3$, held by **gravity**",
+      "fusion power $280\\,\\text{W/m}^3$"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false,
+     "crop": "600 150 600 300"
+    },
+    {
+     "h": "ITER (plan)",
+     "f": false
+    },
+    {
+     "list": [
+      "D and T, $1.5 \\cdot 10^{8}\\,\\text{K}$",
+      "$4 \\cdot 10^{-10}\\,\\text{g/cm}^3$, held by **magnetic fields**",
+      "fusion power $0.6\\,\\text{MW/m}^3$"
+     ],
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "answer-why",
+   "title": "Why hotter than the Sun?",
+   "left": [
+    {
+     "p": "Tell your partner. Use **density** and **time**.",
+     "f": false
+    },
+    {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false
+    },
+    {
+     "p": "**Sun:** dense, billions of years, so a very slow reaction is enough.",
+     "f": "g1"
+    },
+    {
+     "p": "**Reactor:** thin **plasma**, seconds or less: D–T and a higher temperature.",
+     "f": "g2"
+    },
+    {
+     "p": "\"Hotter than the Sun\" is about **temperature** only.",
+     "f": "g3"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "neutron",
+   "title": "What happens to the products?",
+   "left": [
+    {
+     "p": "**Which product stays in the magnetic field, which leaves?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/escape",
+     "f": false
+    },
+    {
+     "p": "**Alpha particle**: charged, it stays and heats the plasma.",
+     "f": "g1"
+    },
+    {
+     "p": "**Neutron**: no charge, takes $80\\,\\%$ of the energy to the wall. It can breed tritium from lithium.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "check",
+   "title": "Which particle is missing?",
+   "left": [
+    {
+     "p": "One of the reactions of 1934:",
+     "f": false
+    },
+    {
+     "math": "\\LARGE {}^{2}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\to \\,? + {}^{1}_{0}\\text{n}",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "$\\huge{}^{3}_{2}\\text{He}$",
+       "right": true
+      },
+      {
+       "text": "$\\huge{}^{3}_{1}\\text{H}$"
+      },
+      {
+       "text": "$\\huge{}^{4}_{2}\\text{He}$"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**A.** Nucleons $2+2=3+1$, charges $1+1=2+0$.",
+     "f": true
+    }
+   ]
+  }
+ ]
+}
