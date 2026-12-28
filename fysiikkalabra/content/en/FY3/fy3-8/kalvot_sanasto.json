@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["thermal-expansion"]],
+    "silta": [["expansion-joint"]],
+    "ennuste": [["particle"]],
+    "ilmio": [["thermal-expansion"], ["vibration", "left2"], ["particle", "left2"]],
+    "miksi": [["particle"], ["vibration", "left3"]],
+    "pituus": [],
+    "lammot": [["temperature", "left4"]],
+    "simulaatio": [],
+    "johdot": [["expansion-joint", "left3"], ["force", "left3"]],
+    "esim1": [["expansion-joint"], ["temperature"]],
+    "ratk1": [["thermal-expansion"]],
+    "reika": [["thermal-expansion"]],
+    "tilavuus": [["thermal-expansion"], ["volume-coefficient", "left2"]],
+    "mittari": [["volume", "left2"], ["temperature", "left3"]],
+    "vesi": [["density", "left2"]],
+    "kooste": []
+  }
+}

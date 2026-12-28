@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["thermal-equilibrium"], ["energy-conservation"], ["spec-fusion"]],
+    "ennuste": [["insulated-container"]],
+    "jaa-vai-vesi": [["melting", "left2"], ["temperature", "left2"]],
+    "tasapaino": [["thermal-equilibrium"], ["insulated-container", "left2"], ["spec-fusion", "left4"]],
+    "vaiheet": [["heat"], ["melting", "left2"], ["meltwater", "left3"], ["final-temperature", "left3"]],
+    "kaava": [["thermal-equilibrium"], ["insulated-container"], ["melting"]],
+    "saanto": [["quantity-of-heat"], ["melting", "left2"], ["freezing", "left4"], ["thermal-equilibrium", "left5"]],
+    "keskiarvo": [],
+    "esim": [["calorimeter"], ["thermal-equilibrium"]],
+    "ratk": [["quantity-of-heat", "left1"], ["energy-conservation", "b1"]],
+    "sovellus": [["melting", "end"]],
+    "simulaatio": [],
+    "jaatyy": [["freezing", "left3"]],
+    "kooste": []
+  }
+}
