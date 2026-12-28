@@ -1,0 +1,22 @@
+{
+  "slides": {
+    "otsikko": [["change-of-state"]],
+    "ennuste": [["melting"], ["boiling"]],
+    "olomuodot": [["change-of-state"], ["interaction"]],
+    "tasanteet": [],
+    "saanto": [["melting"], ["vaporisation"], ["freezing", "g1"], ["condensation", "g1"]],
+    "kaava": [["spec-fusion", "g2"], ["spec-vaporisation", "g2"], ["quantity-of-heat", "g2"]],
+    "osat": [["spec-heat", "g1"]],
+    "simulaatio": [],
+    "esim1": [["spec-vaporisation"], ["immersion-heater"]],
+    "ratk1": [["spec-vaporisation", "g4"]],
+    "ratk1-b": [],
+    "kyllainen": [["dynamic-equilibrium", "g1"], ["saturated", "left3"]],
+    "hoyrynpaine": [["sat-pressure"], ["external-pressure", "g1"], ["boiling", "g1"]],
+    "faasi": [["phase-diagram"], ["boiling-point", "g1"]],
+    "kosteus": [["water-vapour", "g1"], ["condensation", "g1"]],
+    "kastepiste": [["partial-pressure"], ["relative-humidity", "g1"], ["sat-pressure", "g1"], ["dew-point", "g3"]],
+    "kooste": [["interaction", "a"], ["pure-substance", "a"], ["boiling-point", "b"]]
+  },
+  "choices": {"ennuste": [["A–D", "sulaa", "kiehuu"]], "kosteus": [["A", "lasin läpi"], ["B", "reunan yli"], ["C", "huoneilmasta"]]}
+}

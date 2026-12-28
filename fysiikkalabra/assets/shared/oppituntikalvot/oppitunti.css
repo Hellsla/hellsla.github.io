@@ -332,3 +332,67 @@ html:not(.js) .slide [data-until]{visibility:hidden}
 /* a block's "narrow": one drawing on a wide screen, another on a phone */
 .slide figure.narrow-only{display:none}
 @media screen and (max-width:759px){.slide figure.wide-only{display:none}.slide figure.narrow-only{display:flex}}
+
+/* ---------- work queue 119: EN+FI as English with a Finnish vocabulary bar. Only a slide with the class "sb" is touched. ---------- */
+/* the Finnish lines stay on the page for reading mode and the translation (T); presenting shows the English slide */
+.js .slide.sb .fi,.js .slide.sb .gloss,.js .slide.sb .vbar .fi{display:none}
+/* the title slide's chapter name in Finnish under the English one is part of the slide */
+.js .slide.sb.k-title h1 .fi{display:block;font-size:.5em;font-weight:500;letter-spacing:0;line-height:1.2;margin-top:.15em;opacity:.9}
+.slide.sb .en{display:contents}
+.js .slide.sb.k-title h1{font-size:2.2em}.js .slide.sb.k-title .keys{margin:.6em 0 .4em}.js .slide.sb.k-title .keys li{margin:.15em 0}
+/* translation: each English line gives its place to its Finnish one; a line without one stays */
+.js .slide.sb.tr .en:has(+.fi){display:none}
+.js .slide.sb.tr .fi{display:contents}
+.js .slide.sb.tr .gloss{display:block}
+.js .slide.sb.tr.k-title h1 .fi{display:block;font-size:1em;opacity:1}
+/* the bar: the slide's terms, English bold over the page's highlighter stroke, Finnish plain beside it */
+.vbar{position:relative;flex:none;display:flex;align-items:center;justify-content:space-evenly;gap:.3em 1.6em;margin-top:.25em;min-height:2.1em;padding:.15em 3em;
+ background:var(--tint);border-top:.08em solid rgba(26,77,46,.35);border-radius:.3em;color:var(--ink);font-size:.95em;line-height:1.2;text-align:center}
+.vt{display:block;min-width:0}
+/* no term yet: the room is kept, the colour and the line come with the first term */
+.js .vbar:not(:has(>.vt:not(.f),>.vt.on)){background:transparent;border-top-color:transparent}
+.vt .ve{font-weight:700}
+.vt .vf{font-size:.9em;color:#2f4a3a}
+.vt .vf::before{content:"– "}
+.vbar.two .vt .vf{display:block}
+.vbar.two .vt .vf::before{content:none}
+.js .slide.sb .vbar .vf{display:inline}
+.js .slide.sb .vbar.two .vf{display:block}
+.slide.dark .vbar{color:var(--ink)}
+.kv-tr{position:absolute;right:.5em;bottom:.45em;z-index:3;min-width:2.4em;min-height:2em;padding:0 .4em;border:1px solid var(--line);border-radius:.45em;
+ background:var(--surface);color:var(--ink2);font:700 .55em var(--sans);cursor:pointer;pointer-events:auto}
+.vbar>.kv-tr{right:.4em;bottom:auto;top:50%;transform:translateY(-50%)}
+/* a touch area of at least 44 × 44 px around the small button; it stays inside the bar, which is never lower than that */
+.kv-tr{white-space:nowrap}
+.kv-tr::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+@media (min-width:760px){.js .vbar{min-height:max(2.1em,46px)}}
+/* the choices a picture holds, in Finnish: in the bar's place while the slide is translated */
+.vbar>.vc{display:none}
+.js .slide.sb.tr .vbar:has(>.vc)>.vt{display:none}
+.js .slide.sb.tr .vbar>.vc{display:flex;flex-wrap:wrap;justify-content:center;gap:.2em 1.6em;font-size:.9em;color:var(--ink)}
+.js .slide.sb.tr .vbar:has(>.vc){background:var(--surface);border-top-color:var(--line)}
+/* the bar takes a tenth of the height: the large question of "hero" and "pick" gives it, not the picture */
+@media (min-width:760px){.js .slide.sb.lay-hero .stack.one>p,.js .slide.sb.lay-pick .stack.one>p{font-size:1.2em}}
+.kv-tr[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.kv-read .kv-tr{display:none}
+@media print{.kv-tr{display:none}}
+/* reading mode: both languages, the Finnish under the English */
+.kv-read .slide.sb .en{display:block}
+.kv-read .slide.sb .fi{display:block;font-size:.87em;font-weight:400;color:#3b4050;line-height:1.3}
+.kv-read .slide.sb .gloss{margin:0;font-size:.87em;color:#3b4050}
+.kv-read .slide.sb .badge .en,.kv-read .slide.sb .badge .fi,.kv-read .slide.sb .ans-l .en,.kv-read .slide.sb .ans-l .fi,.kv-read .slide.sb .penline .en,.kv-read .slide.sb .penline .fi,.kv-read .slide.sb .eyebrow .en,.kv-read .slide.sb .eyebrow .fi,.kv-read .slide.sb .vbar .fi{display:inline;font-size:1em;font-weight:inherit;color:inherit}
+.kv-read .slide.sb .badge .fi::before,.kv-read .slide.sb .ans-l .fi::before,.kv-read .slide.sb .penline .fi::before,.kv-read .slide.sb .eyebrow .fi::before{content:"·";margin:0 .4em}
+.kv-read .slide.sb .vbar{flex-wrap:wrap}
+@media (max-width:759px){.vbar{flex-wrap:wrap;padding:.3em .5em}}
+/* a slide with a bar: the bar's height is first taken from the margins and the gaps, then from text the English deck enlarges */
+@media (min-width:760px){
+ .js .slide.sb:has(>.vbar){padding-top:.45em;padding-bottom:.3em}
+ .js .slide.sb:has(>.vbar) .kbox{gap:.3em;padding-top:.35em;padding-bottom:.4em}
+ .js .slide.sb:has(>.vbar) .cols>.stack,.js .slide.sb:has(>.vbar) .kbox>.stack.one{gap:.36em}
+ .js .slide.sb:has(>.vbar) p{line-height:1.2}
+ .js .slide.sb.k-esim:has(>.vbar) .cols>.stack:not(.side){font-size:1em;padding-top:.15em;gap:.5em}
+ .js .slide.sb.k-esim:has(>.vbar) .kbox.grow .cols>.stack:not(.side){font-size:calc(1em * var(--grow,1))}
+ .js .slide.sb:has(>.vbar) .math{margin:0}.js .slide.sb:has(>.vbar) .katex-display{margin:0}
+ /* a symbol list whose highlighted term is bold, so wider: a little smaller, so the term keeps one line */
+ .js .slide.sb:has(>.vbar) .sym{font-size:.86em}
+}

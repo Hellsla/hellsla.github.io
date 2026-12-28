@@ -171,3 +171,7 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - 117.13 FY8 (ja FY7, FY9): julkaistuja kuvia ilman kirjattua hyväksyntää: fy8-8 `chart`, `spectrum`; fy8-12 `energia`, `tuntematon`; FY8-koe `k1-stop`, `k2-graph`, `k3-graph`, `k6-graph`; FY7-koe `k1-flux`, `k2-graph`, `k7-graph`; FY9-koe `hero` ja kuvaajat. Yksi arkki opettajalle.
 - 117.14 Julkaistujen oppituntikalvojen pienet virheet (#2169:n raportti, `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`, "Julkaistujen esitysten virheet"): fy4-5 "An lift", fy2-7 lähdemerkintä, päällekkäiset kuvan nimet 14 luvussa, FY9:n katkeavat simulaatiolukemat, fy5-5 `miksi`: sama voima on englanniksi 2,0 N ja suomeksi 1,96 N. Kuvat opettajalle NYT/UUSI.
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
+
+## 119. EN+FI-kalvot: englanti ja suomenkielinen sanastopalkki (opettaja 2026-12-27; toimeksianto `docs/briefs/kaksikielinen-sanastopalkki-2026-12-27.md`)
+- 119.1 Yhteinen komponentti ja pilotti fy1-3, fy3-7, fy4-4, fy5-12, fy7-5: ensin neljä mallikalvoa opettajalle, sitten viisi koko esitystä. FI- ja EN-sivut eivät muutu. **Varattu: claude/sanastopalkki**
+- 119.2 Laajennus muihin esityksiin vasta opettajan hyväksyttyä pilotin.
