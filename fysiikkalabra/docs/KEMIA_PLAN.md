@@ -30,14 +30,23 @@ KE1 ja KE2: 8 lukua (1 op). KE3–KE6: 16 lukua (2 op). Sama mitoitus kuin fysii
 - KE6: vain homogeeninen tasapaino konsentraatioilla (ei osapaineita, ei liukoisuustuloa); puskurit kvalitatiivisesti.
 - KE7: luvut 2–7 kertaavat KE1–KE6:n aiheittain; luvut 1, 8 ja 9 harjoittelevat kokeen rakennetta (osa 1: 20 p. monivalinta, osa 2: tehtävät 2–8, 15 p., osa 3: tehtävät 9–11, 20 p.).
 
+## Kemian asiantuntija (opettaja 2026-12-28, B 1127)
+
+Kemian suunnitelmissa ja materiaaleissa on mukana kemian asiantuntija, samoin kuin fysiikassa on fysiikan asiantuntija (`.claude/agents/science-reviewer.md`).
+
+- **Kuka**: oma agentti `chemistry-reviewer` (Opus), kemian ainoa sisällön oikeellisuuden arvioija. Se on eri kuin tekijä eikä muuta tarkistettavaa tekstiä. Agentin tiedosto ja kemian ohjeet (`docs/chemistry-guardrails.md`) tehdään vaiheessa 2, ennen malliluvun kirjoittamista.
+- **Suunnitelmat**: asiantuntija tarkistaa lukujaon, lukujen järjestyksen, laajuuden (LOPS ja tukimateriaali), merkintäsäännöt ja jokaisen luvun suunnitelman ennen kirjoittamista ja ennen kuin ne näytetään opettajalle.
+- **Materiaalit**: jokainen luku, tehtäväsarja, koe, kuva, simulaatio, kokeellinen työ ja kalvosarja saa asiantuntijan hyväksyvän raportin ennen julkaisua: käsitteet ja mallien ehdot, reaktioyhtälöt, nimet ja rakennekaavat, olomuodot, luvut ja yksiköt (laskee itse uudelleen), merkitsevät numerot, taulukkoarvot, turvallisuus ja jätteet. Turvallisuusohjeet hyväksyy lisäksi opettaja.
+- Pedagogiikan ja ulkoasun katselmoinnit tehdään erikseen kuten fysiikassa.
+
 ## Vaiheet
 
 | Vaihe | Sisältö | Tila |
 |---|---|---|
 | 1 | Etusivu `/ke`, kurssisivut KE1–KE7, ikonit, rekisteri, lähteet, tarkistus ja testi | hyväksytty 2026-12-28 (B 1126), PR #2186 |
-| 2 | Kemian merkintäsäännöt ja arvot: reaktioyhtälöiden ja kaavojen ladonta (KaTeX mhchem), MAOL-taulukoiden arvot, olomuotomerkinnät, kemian `physics-guardrails`-vastine | ei aloitettu |
+| 2 | Kemian merkintäsäännöt ja arvot: reaktioyhtälöiden ja kaavojen ladonta (KaTeX mhchem), MAOL-taulukoiden arvot, olomuotomerkinnät, kemian `physics-guardrails`-vastine `docs/chemistry-guardrails.md`, agentti `chemistry-reviewer` | ei aloitettu |
 | 3 | Oppituntien tuotantolinja kemialle: `courses.py`, `build.py` ja tarkistukset lukemaan myös `kemia/curriculum.json`; sisältö `content/fi/KE1/…`, sivut `site/ke/ke1-1.html`. Noin sata skriptiä olettaa FY-koodin, joten muutos tehdään pieninä jaettuina PR:inä | ei aloitettu |
-| 4 | Pilottiluku ke1-7 Ainemäärä ja moolimassa koko putken läpi (teksti, tutkimus, tehtävät, kolme katselmointia) | ei aloitettu |
+| 4 | Pilottiluku ke1-7 Ainemäärä ja moolimassa koko putken läpi (teksti, tutkimus, tehtävät, katselmoinnit: kemian asiantuntija, pedagogiikka, ulkoasu) | ei aloitettu |
 | 5 | Kemian YO-hakemisto: kokeiden tehtävät moduuleihin ja lukuihin kahdella lukijalla | ei aloitettu |
 | 6 | KE1 ja KE2 kokonaan, sitten KE3–KE6 opettajan järjestyksessä; KE7:n valmentaja FY9:n mallilla | ei aloitettu |
 
