@@ -137,5 +137,12 @@
   "half-life": {"en": "half-life", "fi": "puoliintumisaika"},
   "range-of-force": {"en": "range", "fi": "kantama"},
   "stable": {"en": "stable", "fi": "stabiili"},
-  "radius": {"en": "radius", "fi": "säde"}
+  "radius": {"en": "radius", "fi": "säde"},
+  "mass-defect": {"en": "mass defect", "fi": "massavaje"},
+  "binding-energy": {"en": "binding energy", "fi": "sidosenergia"},
+  "binding-energy-per-nucleon": {"en": "binding energy per nucleon", "fi": "sidososuus"},
+  "fission": {"en": "fission", "fi": "fissio"},
+  "megaelectronvolt": {"en": "megaelectronvolt", "fi": "megaelektronivoltti"},
+  "q-value": {"en": "Q-value", "fi": "Q-arvo"},
+  "energy": {"en": "energy", "fi": "energia"}
 }
