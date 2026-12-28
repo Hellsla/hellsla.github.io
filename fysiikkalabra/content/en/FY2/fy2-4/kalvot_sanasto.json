@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["useful-energy"], ["energy-loss"], ["efficiency"]],
+    "lamput": [],
+    "hyoty": [["useful-energy"], ["energy-loss"], ["thermal-energy", "left2"]],
+    "tarkoitus": [["energy-loss"]],
+    "moottori": [],
+    "kaava": [],
+    "havio": [["energy-loss", "h"], ["efficiency", "left4"]],
+    "virrat": [["energy-loss"], ["efficiency"]],
+    "vertailu": [["efficiency", "right3"]],
+    "taulukko": [["efficiency"]],
+    "esim1": [["efficiency"], ["energy-loss"], ["electrical-energy"]],
+    "ratk1": [["energy-loss", "left2"], ["useful-energy", "left2"]],
+    "esim2": [["efficiency"], ["useful-energy"], ["electrical-energy"], ["energy-loss"]],
+    "ratk2": [["efficiency", "left2"]],
+    "virhe": [["energy-loss"], ["efficiency", "left3"]]
+  }
+}
