@@ -152,11 +152,13 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
 
 ## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
-**Varattu: claude/kemia-ke-etusivu** (vaihe 1, jaettu: `scripts/build.py`, `scripts/module_icons.py`, `scripts/deploy_site.py`, CI). Vaihe 1: kemian etusivu ja kurssisivut KE1–KE7 fysiikan sivupohjalla, ikonit, rekisteri `kemia/curriculum.json` (LOPS sanatarkasti, lukujako), lähteet ja testi. Hyväksytty 2026-12-28 (B 1126). Kemian asiantuntija (`chemistry-reviewer`) tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`). Seuraavaksi malliluku ke1-7 (vaiheet 2–4), alku viikkokiintiön nollauduttua 30.12. Vaiheet 2–6 suunnitelmassa; kukin oma rivinsä, kun edellinen on mainissa.
+Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 ja 3 (kemian ohje, `chemistry-reviewer`, tuotantolinja, mhchem) valmiit (#2199, #2201). Kemian asiantuntija tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`).
+- 121.4 Malliluku ke1-7 (`/lesson ke1-7`, suunnitelma `docs/kemia/ke1-7-suunnitelma.md`, B 1139). **Varattu: claude/lesson-ke1-7.** Luku, kuvat ja kotimittauksen ohje opettajalle ennen julkaisua; atomimassat opettaja vertaa MAOLiin.
+- 121.5 Linkki fysiikan etusivulta kemiaan, kun ensimmäiset oppitunnit ovat valmiit (paikka ja teksti opettajalle). Vaiheet 5–6 suunnitelmassa.
 
 ## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
 Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
-- 122.1 Kalvot, joilla palkki ei mahdu symboliluettelon kanssa (teksti alle 36 px), sekä kaavakalvot, joilta termejä jätettiin pois: yhteinen tyylikorjaus (`oppitunti.css`, symboliluettelon koko). Kuvat opettajalle ennen julkaisua.
+- 122.1 **Varattu: claude/palkki-symbolikalvot** (#2200). Kalvot, joilla palkki ei mahdu symboliluettelon kanssa (teksti alle 36 px), sekä kaavakalvot, joilta termejä jätettiin pois: yhteinen tyylikorjaus (`oppitunti.css`, symboliluettelon koko). Kuvat opettajalle ennen julkaisua.
 - 122.2 FY9:n `kooste`- ja `tunnista`-kalvot ilman palkkia: rivi kerrallaan paljastuva luettelo vaatii muutoksen yhteiseen koodiin.
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
