@@ -151,6 +151,9 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
 
+## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
+**Varattu: claude/kemia-ke-etusivu** (vaihe 1, jaettu: `scripts/build.py`, `scripts/module_icons.py`, `scripts/deploy_site.py`, CI). Vaihe 1: kemian etusivu ja kurssisivut KE1–KE7 fysiikan sivupohjalla, ikonit, rekisteri `kemia/curriculum.json` (LOPS sanatarkasti, lukujako ehdotuksena), lähteet ja testi. Odottaa opettajan hyväksyntää: ikonit, kysymykset, lukujako, etusivun tekstit. Vaiheet 2–6 suunnitelmassa; kukin oma rivinsä, kun edellinen on mainissa.
+
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
 - 117.3 Tarkistuksen korjauksista jäljellä jaetut kohdat (muu julkaistu #2171): nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki). `scripts/test_vastaus_nykykaytos.py`: valmiin sivun kerrosta CI ei aja (`--no-built`).
