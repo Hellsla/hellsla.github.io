@@ -26,7 +26,7 @@ Pienistä korjattiin 14 (mm. ”yksi vuoden 1934 reaktioista”, ”enintään s
 | FY14 3: ”ydin” kahdessa merkityksessä | korjattu (ks. yllä) |
 | FY14 3: ”repulsion … 500 keV” | ”Getting that close takes about 500 keV” |
 | FY14 13: ”W per m³” ilman suuretta | ”fuusioteho … W/m³” |
-| TSC 9: voimanuolet leijuivat kuvun sisällä | nuolet lähtevät seinästä ulospäin |
+| TSC 9: voimanuolet leijuivat kuvun sisällä | nuolet ovat kuvun sisällä ulospäin, kärki seinän sisäpinnassa (B 820) |
 | TSC säteily: ”Kuu noin …” | ”Säteilyannos: Kuussa noin …, Marsissa noin …” |
 
 Pienistä korjattiin kuppien nimet ja folio, kaavan koko, esimerkkiarvojen huomautus heti näkyviin, murtolukurivien väli ja sanamuodot.

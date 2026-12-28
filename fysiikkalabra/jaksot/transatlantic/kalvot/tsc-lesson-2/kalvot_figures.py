@@ -131,9 +131,11 @@ def cups():
             out += [f'<circle cx="{x + 34 + 23 * (k % 5)}" cy="{170 + 27 * (k // 5)}" r="10" fill="#cfe0ec" stroke="#6b8aa3" stroke-width="2"/>' for k in range(25)]
         elif kind == "foil":
             out.append(f'<path d="{wrap}" fill="#c3c9cf" stroke="{INK}" stroke-width="3"/>')
+            out.append(f'<clipPath id="tsc-kv-foil"><path d="{wrap}"/></clipPath><g clip-path="url(#tsc-kv-foil)">')
             for k in range(20):                                     # crumpled facets
                 cx, cy = x + 28 + 27 * (k % 5) + 7 * (k % 3), 168 + 33 * (k // 5) + 6 * (k % 2)
                 out.append(f'<path d="M{cx},{cy} l18,6 l-12,17 Z" fill="{("#eef1f4", "#9aa3ad", "#dde2e7")[k % 3]}"/>')
+            out.append('</g>')
         out.append(tex(x + 80, 372, r"\text{" + {"felt": "felt", "bubble": "bubble wrap", "foil": "foil", "bare": "bare"}[kind] + "}", 30))
         out.append(f'<rect x="{x - 8}" y="92" width="176" height="20" rx="8" fill="#4c5560"/>')
         out.append(f'<rect x="{x + 100}" y="20" width="12" height="150" rx="6" fill="#ffffff" stroke="{INK}" stroke-width="3"/><circle cx="{x + 106}" cy="170" r="11" fill="#e03131"/>'
@@ -153,13 +155,14 @@ def outline():
 
 
 def dome():
+    """The page's pressure dome with its arrows redrawn (teacher B 820): the air inside pushes, each tip touching the wall."""
     svg_ = page("fig-pressure")()
     svg_ = re.sub(r'<line x1="[\d.]+" y1="[\d.]+" x2="[\d.]+" y2="[\d.]+" stroke="#c92a2a" stroke-width="4"/><path d="[^"]*" fill="#c92a2a"/>', "", svg_)
     arrows = []
     for a in (150, 120, 90, 60, 30):
         c, q = math.cos(math.radians(a)), -math.sin(math.radians(a))
         at = lambda r, side=0: f"{220 + r * c - side * q:.1f},{240 + r * q + side * c:.1f}"
-        arrows.append(f'<path d="M{at(180)} L{at(204)}" stroke="#c92a2a" stroke-width="5"/><path d="M{at(218)} L{at(202, 8)} L{at(202, -8)} Z" fill="#c92a2a"/>')
+        arrows.append(f'<path d="M{at(132)} L{at(162)}" stroke="#c92a2a" stroke-width="5"/><path d="M{at(178)} L{at(160, 8)} L{at(160, -8)} Z" fill="#c92a2a"/>')
     return svg_.replace("</svg>", "".join(arrows) + "</svg>")
 
 
