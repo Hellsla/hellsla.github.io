@@ -55,7 +55,9 @@ check("card title: syllables", _h("Liukukitkakertoimen") == "Liu-ku-kit-ka-ker-t
 for _w, _want in (("Potentiaalienergia", "Po-ten-tiaa-li-ener-gia"), ("puoliintumisaika", "puo-liin-tu-mis-ai-ka"), ("desibeliasteikko", "de-si-be-li-as-teik-ko"), ("mikroaaltouunilla", "mik-ro-aal-to-uu-nil-la")):
     check(f"card title: the joint of the compound {_w}", _h(_w) == _want, _h(_w))
 # compound joints the syllable rule gets wrong (scripts/hyphen_joints.txt; external review 2026-12-25, item 29)
-for _w, _want in (("pätevyysalue", "pä-te-vyys-alue"), ("atomiydin", "ato-mi-ydin"), ("tilavuusyksikköä", "ti-la-vuus-yk-sik-köä"),
+for _w, _want in (("pätevyysalue", "pä-te-vyys-alue"), ("massaprosentti", "mas-sa-pro-sent-ti"), ("muodostumisentalpia", "muo-dos-tu-mis-en-tal-pia"), ("ioniyhdisteet", "io-ni-yh-dis-teet"),
+                   ("autoprotolyysi", "au-to-pro-to-lyy-si"), ("stereoisomeria", "ste-reo-iso-me-ria"),   # chemistry, work queue 121
+                   ("atomiydin", "ato-mi-ydin"), ("tilavuusyksikköä", "ti-la-vuus-yk-sik-köä"),
                   ("latausasema", "la-taus-ase-ma"), ("perusilmiöitä", "pe-rus-il-miöi-tä"), ("rakenneosa", "ra-ken-ne-osa"),
                   ("ylöskvarkkeja", "ylös-kvark-ke-ja"), ("pääasiassa", "pää-asias-sa"), ("mittausalue", "mit-taus-alue"),
                   ("Massaspektrometri", "Mas-sa-spekt-ro-met-ri"), ("kuvaajasta", "ku-vaa-jas-ta")):
