@@ -1,6 +1,6 @@
 """Figures only the lesson slides of fy4-8 use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures
-and force diagrams (scripts/fbd.py): velocity blue, force red, potential energy green, kinetic energy blue, work of the
-resistive force orange."""
+and force diagrams (scripts/fbd.py): velocity blue, force red, potential energy green, kinetic energy orange, work of the
+resistive force purple (B 1039; the resistive force itself keeps its colour on the other slides)."""
 import importlib.util
 import math
 import pathlib
@@ -10,6 +10,7 @@ from fbd import FBD, VELOCITY, FORCE
 
 spec = importlib.util.spec_from_file_location("fy48_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+EKT, WC = page.EKT, page.WC     # the page's own: kinetic energy as text, the work of friction (B 1039)
 
 
 def step(f, key, draw):
@@ -90,11 +91,11 @@ def title():
         xb, yb = _car(f, v, 0, 0)
         f.arrow(xb + 20, yb - 62, xb + 140, yb - 62, VELOCITY, 6, 20)
         f.tex(xb + 165, yb - 66, r"\overline{v}", "start", VELOCITY, 42)
-        f.rect(250, 390, 90, 120, COLD); f.tex(295, 540, r"E_\text{k}", "middle", COLD, 42)
+        f.rect(250, 390, 90, 120, HEAT); f.tex(295, 540, r"E_\text{k}", "middle", EKT, 42)
     def three():
-        f.rect(430, 420, 90, 90, COLD); f.rect(430, 390, 90, 30, HEAT)
-        f.tex(475, 540, r"E_\text{k}", "middle", COLD, 42)
-        f.tex(556, 405, r"|W|", "middle", HEAT, 40, 80)
+        f.rect(430, 420, 90, 90, HEAT); f.rect(430, 390, 90, 30, WC)
+        f.tex(475, 540, r"E_\text{k}", "middle", EKT, 42)
+        f.tex(556, 405, r"|W|", "middle", WC, 40, 80)
     step(f, "a", one); step(f, "b", two); step(f, "c", three)
     f.line(40, 510, 560, 510, INK, 3)
     return f.svg()
