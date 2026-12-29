@@ -1,0 +1,395 @@
+{
+ "title": "Auringon energian arvoitus",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 3.1",
+   "fig": "fy14-sun-puzzle/hero",
+   "keys": [
+    "Miksi **palaminen** ja **kutistuminen** eivät riitä",
+    "Miten helium paljasti vastauksen: **fuusio**",
+    "Kuinka kauan Aurinko voi loistaa?"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Miksi Aurinko ei ole palanut loppuun?",
+   "left": [
+    {
+     "p": "Aurinko lähettää joka sekunti $3{,}83 \\cdot 10^{26}\\,\\text{J}$. Se on enemmän kuin ihmiskunta käyttää puolessa miljoonassa vuodessa.",
+     "f": false
+    },
+    {
+     "fig": "fy14-sun-puzzle/hero",
+     "f": false
+    },
+    {
+     "p": "**Mikä voisi pitää Auringon loistamassa miljardeja vuosia?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Kivissä on fossiileja eliöistä, jotka tarvitsivat auringonvaloa satoja miljoonia vuosia sitten. Kerää ensimmäiset ajatukset."
+  },
+  {
+   "type": "ennusta",
+   "id": "coal",
+   "title": "Hiilestä tehty Aurinko",
+   "left": [
+    {
+     "p": "Koko Aurinko on hiiltä, happea riittää ja teho on nykyinen. Kuinka kauan se voisi loistaa?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/coal",
+     "f": false
+    },
+    {
+     "row": true,
+     "f": false,
+     "options": [
+      {
+       "text": "Muutama tuhat vuotta",
+       "right": true
+      },
+      {
+       "text": "Muutama miljoona vuotta"
+      },
+      {
+       "text": "Muutama miljardi vuotta"
+      }
+     ]
+    },
+    {
+     "p": "**A.** Vain noin $5000$ vuotta.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "coal-calc",
+   "title": "Kemiallisen selityksen testi",
+   "left": [
+    {
+     "math": "t = \\frac{E}{L} = \\frac{qM}{L}",
+     "f": false
+    },
+    {
+     "math": "t = \\frac{32{,}5 \\cdot 10^{6}\\,\\text{J/kg} \\cdot 1{,}99 \\cdot 10^{30}\\,\\text{kg}}{3{,}83 \\cdot 10^{26}\\,\\text{W}} = 1{,}69 \\cdot 10^{11}\\,\\text{s}",
+     "f": "g1"
+    },
+    {
+     "answer": "$t \\approx 5000$ vuotta: aivan liian vähän.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/anthracite",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "notes": "Antrasiitti on paras tapaus, eikä happea lasketa mukaan. Vuosi on 3,156 · 10⁷ s. Kemialliset reaktiot vapauttavat vain muutaman elektronivoltin molekyyliä kohti."
+  },
+  {
+   "type": "oivalla",
+   "id": "contraction",
+   "title": "Hitaasti kutistuva Aurinko",
+   "left": [
+    {
+     "p": "Helmholtz 1854: **gravitaatiokutistumisessa** gravitaatioenergia muuttuu sisäenergiaksi, kuten putoava kivi lämmittää maata.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/shrink",
+     "f": false
+    },
+    {
+     "p": "Kelvin: Aurinko on loistanut alle $100$ miljoonaa vuotta (1862), myöhemmin vain noin $20$ miljoonaa (1887).",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "conflict",
+   "title": "Kelvin vastaan geologit",
+   "left": [
+    {
+     "p": "**Miksi Kelvinin raja oli ristiriidassa geologian ja biologian kanssa?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/limits",
+     "f": false
+    },
+    {
+     "p": "Kivien muodostuminen ja lajien kehitys vievät satoja miljoonia vuosia. Kelvinin fysiikka oli oikein, mutta yksi energialaji oli vielä tuntematon.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vuonna 1903 Pierre Curie ja Albert Laborde huomasivat, että radium luovuttaa lämpöä ilman kemiallista reaktiota: atomien sisään oli kätketty energiaa."
+  },
+  {
+   "type": "ennusta",
+   "id": "models",
+   "title": "Paras selitys",
+   "left": [
+    {
+     "p": "Mikä voisi pitää Auringon loistamassa miljardeja vuosia?",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "fig": "kalvo/opt_shrink"
+      },
+      {
+       "fig": "kalvo/opt_cool"
+      },
+      {
+       "fig": "kalvo/opt_nuclear",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**A** hidas kutistuminen · **B** varastoitunut lämpö, joka hitaasti jäähtyy · **C** pieni osa massasta muuttuu energiaksi ytimissä",
+     "f": false
+    },
+    {
+     "p": "**C.** Kutistuminen ja jäähtyminen loppuvat aivan liian pian.",
+     "f": true
+    }
+   ],
+   "layout": "pick"
+  },
+  {
+   "type": "tulkitse",
+   "id": "source",
+   "title": "Eddington, Cardiff 1920",
+   "left": [
+    {
+     "p": "”Tähti ammentaa jostakin valtavasta energiavarastosta … Tämä varasto tuskin voi olla muuta kuin atomin sisäinen energia.”",
+     "f": false
+    },
+    {
+     "p": "”… heliumatomin massa on pienempi kuin niiden 4 vetyatomin massojen summa, joista se koostuu.”",
+     "f": false
+    },
+    {
+     "p": "**Millaista näyttöä tämä on?**",
+     "f": false
+    },
+    {
+     "p": "Laboratoriossa tehty atomien massojen mittaus.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eddington",
+     "f": false,
+     "credit": "Photo: Bain News Service, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c64",
+   "notes": "Lyhyitä otteita. Lukekaa ääneen pareittain. Vuonna 1920 kukaan ei ollut vielä fuusioinut vetyä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mass",
+   "title": "Puuttuva massa",
+   "left": [
+    {
+     "fig": "kalvo/balance",
+     "f": false,
+     "crop": "-240 60 1380 380"
+    },
+    {
+     "p": "$4 \\cdot 1{,}007825\\,\\text{u} > 4{,}002603\\,\\text{u}$: $0{,}71\\,\\%$ massasta poistuu energiana, $E = \\Delta m \\cdot c^2$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "Aston mittasi massaspektrografillaan, että helium on kevyempi. Massat ovat nykyiset AME2020-arvot."
+  },
+  {
+   "type": "tulkitse",
+   "id": "estimates",
+   "title": "Kolme elinikäarviota",
+   "left": [
+    {
+     "fig": "kalvo/estimates",
+     "f": false
+    },
+    {
+     "p": "Aika-akseli on logaritminen. Mikä pylväs yltää Auringon iän yli?",
+     "f": false
+    },
+    {
+     "p": "Vain fuusio.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Kuinka kauan Aurinko voi loistaa?",
+   "left": [
+    {
+     "p": "Oletetaan: vain ydin, $10\\,\\%$ massasta, käytetään, ja se on puhdasta vetyä.",
+     "f": false
+    },
+    {
+     "p": "$0{,}71\\,\\%$ fuusioituvasta massasta muuttuu energiaksi.",
+     "f": false
+    },
+    {
+     "p": "Aurinko säteilee koko ajan nykyisellä teholla.",
+     "f": false
+    },
+    {
+     "p": "**Laske aika $t$ vuosina.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/core",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "c = 3,00 · 10⁸ m/s. Vuosi on 3,156 · 10⁷ s."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Noin kymmenen miljardia vuotta",
+   "left": [
+    {
+     "math": "E = 0{,}0071 \\cdot 0{,}10 \\cdot Mc^2 = 1{,}27 \\cdot 10^{44}\\,\\text{J}",
+     "f": false
+    },
+    {
+     "math": "t = \\frac{E}{L} = \\frac{1{,}27 \\cdot 10^{44}\\,\\text{J}}{3{,}83 \\cdot 10^{26}\\,\\text{W}} = 3{,}32 \\cdot 10^{17}\\,\\text{s}",
+     "f": "g1"
+    },
+    {
+     "answer": "noin $10^{10}$ vuotta; nyt ikää on $4{,}6 \\cdot 10^{9}$ vuotta.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/core",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Vain yksi merkitsevä numero on mielekäs: 10 % on itsekin karkea arvio."
+  },
+  {
+   "type": "sovella",
+   "id": "mass-loss",
+   "title": "Kuinka nopeasti Auringon massa pienenee?",
+   "left": [
+    {
+     "p": "**Kuinka paljon massaa Aurinko muuttaa energiaksi joka sekunti?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/loss",
+     "f": false,
+     "crop": "-110 0 1360 420"
+    },
+    {
+     "p": "$\\Delta m = Lt/c^2 = 4{,}26 \\cdot 10^{9}\\,\\text{kg}$",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Noin 4 miljoonaa tonnia sekunnissa, mutta 4,6 miljardissa vuodessa vain noin 0,03 % Auringon massasta."
+  },
+  {
+   "type": "sovella",
+   "id": "find-error",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "p": "Opiskelija saa eliniäksi tuhat kertaa maailmankaikkeuden iän. Mikä on vialla?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/whole",
+     "f": false
+    },
+    {
+     "p": "Vain $0{,}71\\,\\%$ **fuusioituvasta** massasta muuttuu energiaksi, ja vain ytimen vety fuusioituu.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "end",
+   "title": "Käyttääkö Aurinko kaiken vetynsä?",
+   "left": [
+    {
+     "p": "**Sammuuko Aurinko vasta, kun kaikki vety on kulunut?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/giant",
+     "f": false
+    },
+    {
+     "p": "Ei. Vain ydin on kyllin kuuma ja tiheä. Kun sen vety loppuu, Auringosta tulee **punainen jättiläinen**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Takaisin kysymykseen",
+   "left": [
+    {
+     "p": "**Miksi Aurinko ei ole palanut loppuun?**",
+     "f": false
+    },
+    {
+     "fig": "fy14-sun-puzzle/hero",
+     "f": false
+    },
+    {
+     "p": "Se ei ole tulipalo: vety-ytimet fuusioituvat heliumiksi.",
+     "f": "g1"
+    },
+    {
+     "p": "Pieni massan väheneminen antaa energiaa noin $10^{10}$ vuodeksi.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Aikajana: Helmholtz 1854, Kelvin 1862 ja 1887, Curie ja Laborde 1903, Eddington 1920. Eddington ei osannut sanoa, miten protonit fuusioituvat; Gamow selitti tunneloitumisen 1928, Atkinson ja Houtermans sovelsivat sitä tähtiin 1929, Bethe selvitti reaktiot 1938–1939. Se on seuraava luku."
+  }
+ ]
+}

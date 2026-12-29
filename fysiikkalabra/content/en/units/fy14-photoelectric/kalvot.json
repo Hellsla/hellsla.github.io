@@ -1,0 +1,399 @@
+{
+ "title": "Light as particles: the photoelectric effect",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 4.2",
+   "fig": "fy14-photoelectric/hero",
+   "keys": [
+    "Why the **wave** model failed",
+    "Light in packets: **photons**",
+    "Measuring **Planck's constant**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Red or violet?",
+   "left": [
+    {
+     "p": "A very bright red lamp frees no electrons. A weak violet lamp frees them at once.",
+     "f": false
+    },
+    {
+     "fig": "fy14-photoelectric/hero",
+     "f": false
+    },
+    {
+     "p": "**Why can a dim violet lamp do what a bright red lamp cannot?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "The plate is in a tube with no air. Light freeing electrons from a metal is the photoelectric effect. Hertz noticed it in 1887."
+  },
+  {
+   "type": "pohdi",
+   "id": "wave-model",
+   "title": "What does a wave predict?",
+   "left": [
+    {
+     "p": "**A wave model: brighter light carries more energy. What should the electrons do?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/waves",
+     "f": false
+    },
+    {
+     "p": "The wave model predicts faster electrons. Experiments show **more** electrons, not faster ones.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Other failed predictions: bright red light should free electrons (none leave); very dim violet light should cause a delay (electrons at once); a higher frequency should change nothing (faster electrons). Lenard 1902: the electrons' energy does not depend on the intensity."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "A shorter wavelength",
+   "left": [
+    {
+     "p": "Light frees electrons from sodium. The **stopping voltage** just stops the fastest. Same intensity, shorter wavelength: what happens?",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "$U_\\text{s}$ grows.",
+       "right": true
+      },
+      {
+       "text": "It stays the same."
+      },
+      {
+       "text": "It falls."
+      }
+     ]
+    },
+    {
+     "p": "**A.** Each photon has more energy.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/p1",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Brighter violet light",
+   "left": [
+    {
+     "p": "Violet light, $400\\,\\text{nm}$, three times as intense. What happens to the current $I$ and to $E_\\text{k,max}$?",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Only $E_\\text{k,max}$ triples."
+      },
+      {
+       "text": "Only $I$ triples.",
+       "right": true
+      },
+      {
+       "text": "Both triple."
+      }
+     ]
+    },
+    {
+     "p": "**B.** More photons, but each with the same energy.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/p2",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "photon",
+   "title": "Photons",
+   "left": [
+    {
+     "p": "Einstein, 1905: light carries energy in packets, **photons**.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/photon",
+     "f": false,
+     "crop": "-100 0 1300 420"
+    },
+    {
+     "p": "$E = hf = hc/\\lambda$",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "h = 6.626 · 10⁻³⁴ J·s is Planck's constant, c = 2.998 · 10⁸ m/s. A visible photon has about 1.7–3.3 eV; 1 eV = 1.602 · 10⁻¹⁹ J."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "equation",
+   "title": "One photon, one electron",
+   "left": [
+    {
+     "p": "**Work function** $W$: the least energy to escape.",
+     "f": false
+    },
+    {
+     "math": "E_\\text{k,max} = hf - W",
+     "f": "g1"
+    },
+    {
+     "p": "**Threshold frequency**: $f_0 = W/h$.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "E_k,max is the largest kinetic energy; most electrons leave with less because they lose energy on the way to the surface."
+  },
+  {
+   "type": "pohdi",
+   "id": "too-small",
+   "title": "Many small photons?",
+   "left": [
+    {
+     "p": "**If one photon is too small, can many photons together free an electron?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/toosmall",
+     "f": false
+    },
+    {
+     "p": "No: an electron practically never collects the energy of two photons. It soon loses the energy as heat in the metal.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "stopping",
+   "title": "Stopping voltage",
+   "left": [
+    {
+     "p": "A **retarding voltage** pushes the electrons back.",
+     "f": false
+    },
+    {
+     "p": "The fastest ones turn back when",
+     "f": "g1"
+    },
+    {
+     "math": "eU_\\text{s} = E_\\text{k,max} = hf - W",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stopping",
+     "f": false,
+     "crop": "60 0 980 470"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "tulkitse",
+   "id": "usf",
+   "title": "Stopping voltage and frequency",
+   "left": [
+    {
+     "fig": "kalvo/usf",
+     "f": false
+    },
+    {
+     "p": "**Why are the two lines parallel?**",
+     "f": false
+    },
+    {
+     "p": "The slope is $h/e$ for every metal; $W$ only moves the line sideways.",
+     "f": true
+    }
+   ],
+   "layout": "graph"
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "A violet laser pointer",
+   "left": [
+    {
+     "p": "Violet light, $405\\,\\text{nm}$, falls on potassium, $W = 2.29\\,\\text{eV}$.",
+     "f": false
+    },
+    {
+     "p": "**Find the photon energy, $E_\\text{k,max}$ and the stopping voltage.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/potassium",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "What is left over",
+   "left": [
+    {
+     "math": "E = \\frac{hc}{\\lambda} = 4.90 \\cdot 10^{-19}\\,\\text{J} = 3.06\\,\\text{eV}",
+     "f": false
+    },
+    {
+     "math": "E_\\text{k,max} = E - W = 3.06\\,\\text{eV} - 2.29\\,\\text{eV} = 0.77\\,\\text{eV}",
+     "f": "g1"
+    },
+    {
+     "answer": "$U_\\text{s} \\approx 0.77\\,\\text{V}$",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/potassium",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "The threshold wavelength of potassium is hc/W ≈ 541 nm, longer than 405 nm, so electrons really leave."
+  },
+  {
+   "type": "sovella",
+   "id": "planck",
+   "title": "Measure Planck's constant",
+   "left": [
+    {
+     "p": "**Two points from an example measurement. Find $h$.**",
+     "f": false
+    },
+    {
+     "p": "$h = e\\,\\Delta U_\\text{s}/\\Delta f = 6.6 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/points",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "The numbers are an invented example, rounded like real readings. ΔU = 1.12 V, Δf = 2.72 · 10¹⁴ Hz. Millikan used this method and determined h in 1916."
+  },
+  {
+   "type": "sovella",
+   "id": "error",
+   "title": "Find the error",
+   "left": [
+    {
+     "p": "Caesium, $W = 2.14\\,\\text{eV}$, light $500\\,\\text{nm}$. **Where is the error?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/mistake",
+     "f": false
+    },
+    {
+     "p": "Joules and electronvolts are mixed. Convert one before subtracting.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "people",
+   "title": "Who believed it?",
+   "left": [
+    {
+     "p": "**Planck** (left) introduced energy packets $hf$ in 1900, but at first rejected light quanta.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/planck",
+     "f": false,
+     "credit": "Photo: Unknown author, public domain, via Wikimedia Commons"
+    }
+   ],
+   "right": [
+    {
+     "p": "**Einstein** (1905) proposed them. **Millikan** doubted, tested for ten years, and confirmed the line.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/einstein",
+     "f": false,
+     "credit": "Photo: Ferdinand Schmutzer, public domain, via Wikimedia Commons"
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the question",
+   "left": [
+    {
+     "p": "**Why can a dim violet lamp free electrons when a bright red lamp cannot?**",
+     "f": false
+    },
+    {
+     "fig": "fy14-photoelectric/hero",
+     "f": false
+    },
+    {
+     "p": "One photon frees one electron, and only a violet photon has enough energy.",
+     "f": "g1"
+    },
+    {
+     "p": "Brightness only changes the number of photons.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}
