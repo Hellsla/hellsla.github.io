@@ -3995,7 +3995,7 @@
   },
   "harjoittelu": {
     "pr_own": "✓ Ratkaisit itse",
-    "pr_hint": "◐ Ratkaisit vihjeen avulla",
+    "pr_hint": "Ratkaisit vihjeen avulla",
     "pr_solution": "▤ Katsoit ratkaisun",
     "pr_practise": "↻ Harjoiteltavaa",
     "pr_saved": "• Oma ratkaisu tallennettu"
