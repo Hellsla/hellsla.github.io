@@ -22,7 +22,7 @@ def expect(name, cond, detail=""):
 T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-generated-"))
 for f in SRC.iterdir():
     if f.name in ("docs", "curriculum.json") or f.name.startswith("."): continue
-    if f.name in ("lessons", "content", "scripts", "templates", "lang", "assets", "palautus"): (T / f.name).symlink_to(f)
+    if f.name in ("lessons", "content", "scripts", "templates", "lang", "assets", "palautus", "kemia"): (T / f.name).symlink_to(f)
     elif f.is_file(): shutil.copy(f, T / f.name)
 shutil.copy(SRC / "curriculum.json", T / "curriculum.json")
 (T / "docs").mkdir()

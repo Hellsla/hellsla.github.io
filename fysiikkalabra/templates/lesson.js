@@ -129,7 +129,7 @@
   // { v: 1, items: { "<task id>:<kind><n>": value } }. A choice, a written explanation and a reflection keep their own
   // keys (inquiry.js store), the solution editor its IndexedDB (padstore.js). Restored before the other scripts wire the
   // controls; nothing is checked or revealed again, the values are only back where the student left them.
-  const ANS_KEY = 'ruukkilabra:vastaukset:' + ((location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index');
+  const ANS_KEY = 'ruukkilabra:vastaukset:' + ((location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?(?:ke\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index');
   const ansRead = (key = ANS_KEY) => { try { const v = JSON.parse(localStorage.getItem(key)); return v && v.v === 1 && v.items && typeof v.items === 'object' ? v : { v: 1, items: {} }; } catch (e) { return { v: 1, items: {} }; } };
   const ANS_TASK = '#exercises li[id], .practice-task[id], .activity[id]';
   // a control's key: its task's id, its kind and its place among the same kind in that task ("fy3-1-L1-02:num0")
@@ -281,7 +281,7 @@
     update();
 
     // done stages
-    const page = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index';
+    const page = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?(?:ke\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index';
     const KEY = 'ruukkilabra:' + page;
     let saved = { done: [], answered: [] };
     try { const v = JSON.parse(localStorage.getItem(KEY)); if (v && Array.isArray(v.done)) saved = { done: v.done, answered: Array.isArray(v.answered) ? v.answered : [] }; } catch (e) { /* no storage */ }
@@ -297,7 +297,7 @@
     // n, of, t }, so that the module page and the front page can say where to go on. This browser only, nothing sent.
     if (stages.length) {
       saved.of = stages.length;
-      const pre = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)[^/]*$/) || [])[1] || '';
+      const pre = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)(?:ke\/)?[^/]*$/) || [])[1] || '';   // chemistry pages are one folder deeper (ke/)
       const file = location.pathname.split('/').pop().replace(/^([\w-]+)$/, '$1.html');   // an address without .html (72.1) is the same page
       const h1 = document.querySelector('main h1'), num = document.querySelector('.crumbs .ch-menu > summary .t');
       const mod = ((toc.querySelector('.toc-head span') || {}).textContent || '').trim();

@@ -1,0 +1,330 @@
+{
+ "title": "Tapaa transatlanttinen ryhmäsi",
+ "page": "../transatlantic-lesson-4.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 4",
+   "fig": "kalvo/team",
+   "keys": [
+    "Tapaa **ryhmäsi**",
+    "Vertaa **Ahjoa ja Garagea**",
+    "Valitkaa yksi yhteinen **tutkimuskysymys**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Mitä voimme saada aikaan yhdessä?",
+   "left": [
+    {
+     "fig": "kalvo/puzzle",
+     "f": false
+    },
+    {
+     "p": "**Mitä voimme saada aikaan yhdessä**, mitä emme saisi yksin?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "guess",
+   "title": "Arvaa ennen tapaamista",
+   "left": [
+    {
+     "fig": "kalvo/schools",
+     "f": false
+    },
+    {
+     "p": "Kirjoita kolme arvausta kumppanien koulusta: koulupäivä, projektityö tai jokin heille vaikea asia.",
+     "f": false
+    },
+    {
+     "p": "”I guess that …” Merkitse esittelyjen jälkeen jokainen: oikein, väärin tai en tiedä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "vertaa",
+   "id": "ahjo",
+   "title": "Ahjo ja Garage",
+   "left": [
+    {
+     "fig": "kalvo/workshops",
+     "f": false
+    },
+    {
+     "p": "Mikä on samaa? Mikä eroaa?",
+     "f": false
+    },
+    {
+     "p": "”Both …, but Ahjo … while the Garage …”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "tips",
+   "title": "Yhteistyö maiden välillä",
+   "left": [
+    {
+     "fig": "kalvo/tips",
+     "f": false
+    },
+    {
+     "p": "Kysy ja toista omin sanoin: ”Do you mean …?” Vältä sanontoja. Kirjoita molemmat ajat. Kysy, miten heidän koulunsa toimii.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "time",
+   "title": "Aikaero",
+   "left": [
+    {
+     "fig": "kalvo/time",
+     "f": false,
+     "crop": "0 10 640 320"
+    },
+    {
+     "p": "Suomessa 15:30. Entä kumppanilla itärannikolla?",
+     "f": false
+    },
+    {
+     "p": "**08.30**, aikaero $7\\,\\text{h}$. Tarkista päivä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "frames",
+   "title": "Englantia yhteistyöhön",
+   "left": [
+    {
+     "fig": "kalvo/bubbles",
+     "f": false
+    },
+    {
+     "p": "Valitse kaksi lausemallia ja kirjoita kummallakin yksi virke.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "plain",
+   "title": "Sano selvästi",
+   "left": [
+    {
+     "fig": "kalvo/message",
+     "f": false
+    },
+    {
+     "p": "Kirjoita tämä selkeällä englannilla: päivä, molemmat ajat ja yksi kysymys.",
+     "f": false
+    },
+    {
+     "p": "”Can we talk on Tuesday at 15:00 Finland time, 08:00 your time? I think the first test is easy. Thank you!”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "card",
+   "title": "Esittelykorttisi",
+   "left": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Kolmesta viiteen virkettä, lue kerran ääneen.",
+      "Kerro vain sellaista, minkä jaat mielelläsi.",
+      "Ei osoitetta, puhelinnumeroa eikä muita yksityisiä tietoja.",
+      "Käytä jokaiseen viestiin ja tiedostoon koulusi omaa kanavaa.",
+      "Ole ystävällinen. Jos viesti pahoittaa mielesi, kerro opettajalle."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "meet",
+   "title": "Kolme tapaa tavata ryhmä",
+   "left": [
+    {
+     "fig": "kalvo/ways",
+     "f": false
+    },
+    {
+     "p": "Kaikissa kolmessa sama tavoite: yksi tutkimuskysymys tai vertailu kahdelle ryhmälle.",
+     "f": false
+    },
+    {
+     "p": "Opettaja valitsee tavan. Kenenkään ei ole pakko osallistua videopuheluun.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "abc",
+   "title": "Mitä kaksi koulua voi tutkia?",
+   "left": [
+    {
+     "fig": "kalvo/letters",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Kuinka nopeasti raketti pääsee kiertoradalle?"
+      },
+      {
+       "text": "Miten villa, folio ja kuplamuovi muuttavat lämpimän veden jäähtymisnopeutta?",
+       "right": true
+      },
+      {
+       "text": "Kumpi taivas on kauniimpi, meidän vai heidän?"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Mitattava suure, sama menetelmä, tavalliset tarvikkeet.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "brainstorm",
+   "title": "Valitkaa kysymyksenne",
+   "left": [
+    {
+     "fig": "kalvo/checks",
+     "f": false
+    },
+    {
+     "p": "Vähintään kolme ideaa. Valitkaa se, jossa kaikkiin kolmeen vastaus on kyllä.",
+     "f": false
+    },
+    {
+     "p": "Esimerkki: mikä kääre pitää veden lämpimänä pisimpään? Lämpötila $5\\,\\text{min}$:n välein.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "editorial",
+   "title": "Lehden toimitus",
+   "left": [
+    {
+     "fig": "kalvo/roles",
+     "f": false
+    },
+    {
+     "p": "Valitse **roolisi** ja tehkää ensimmäinen aihelista.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "book",
+   "title": "Kirjapiiri I: avaruusnäkyjä",
+   "left": [
+    {
+     "fig": "kalvo/books",
+     "f": false
+    },
+    {
+     "p": "Miten kirjasi kuvaa avaruustutkimusta, ja kuinka hyvin se vastaa todellisuutta?",
+     "f": false
+    },
+    {
+     "p": "Lajittele kolme väitettä: tieteellinen tosiasia, tekninen suunnitelma vai mielikuvitus.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "plan",
+   "title": "Ryhmän ensimmäinen suunnitelma",
+   "left": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
+    },
+    {
+     "p": "Yksi sivu: testattava kysymys, menetelmä kolmessa vaiheessa, kuka tarvitsee vastauksen ja kuka tekee mitä.",
+     "f": false
+    },
+    {
+     "p": "Idea on alustava: tehtäväprojekti valitaan oppitunnilla 6.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Suomessa klo 16.00, aikaero $7\\,\\text{h}$: mitä kello on kumppanilla?",
+      "Sano selvästi: ”Let’s circle back after we crack this.”",
+      "Yhteinen koe: ”Onko villa lämmintä?” vai ”Kuinka paljon villaan käärityn kupin vesi jäähtyy $20\\,\\text{min}$:ssa?”"
+     ],
+     "f": false
+    },
+    {
+     "p": "Klo 09.00. ”Let’s talk again after we solve this.” Jälkimmäinen: sen voi mitata.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/letter",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

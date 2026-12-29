@@ -15,7 +15,7 @@ def expect(name, cond, detail=""):
 
 T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-practice-"))
 for f in ("curriculum.json", "competencies.json", "glossary.json", "NOTES.md"): shutil.copy(SRC / f, T / f)
-for d in ("scripts", "templates", "content", "lessons", "lang"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots*"))
+for d in ("scripts", "templates", "content", "lessons", "lang", "kemia"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots*"))
 for p in [*(T / "lang").glob("*.json"), *(T / "content").iterdir()]:     # Finnish only: the test adds its own "en"
     if p.stem not in ("fi", "_gold"): shutil.rmtree(p) if p.is_dir() else p.unlink()
 ENV = {**os.environ, "FYSIIKKALABRA_ROOT": str(T)}

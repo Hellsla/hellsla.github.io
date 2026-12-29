@@ -1,0 +1,26 @@
+{
+  "id": "ke1-7",
+  "course": "KE1",
+  "title": "Amount of substance and molar mass",
+  "goals": [
+    "LOPS KE1: amount of substance and concentration (concentration in chapter ke1-8)",
+    "LOPS KE1: learns to use the periodic table as an aid to chemical reasoning",
+    "Specification: molar mass from a formula, mass ↔ amount of substance ↔ number of particles; skills: unit conversions, significant figures, powers of ten, solving an equation for a quantity"
+  ],
+  "prerequisites": [
+    "ke1-3",
+    "ke1-4",
+    "ke1-5"
+  ],
+  "glossary": [
+    "amount of substance",
+    "mole",
+    "Avogadro constant",
+    "molar mass",
+    "atomic mass",
+    "formula unit"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}

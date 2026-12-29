@@ -2410,7 +2410,9 @@
       "varoitus": "<strong>The current exceeds the greatest permitted current of the LED, $30\\,\\text{mA}$: a real LED would be damaged.</strong>"
     },
     "fy7-8": {
-      "values": {"linja": "power line"},
+      "values": {
+        "linja": "power line"
+      },
       "nakyma": "View",
       "muuntaja": "transformer",
       "linja": "power line",
@@ -2575,7 +2577,9 @@
       "vari": "colour"
     },
     "fy7-13": {
-      "values": {"hila": "grating"},
+      "values": {
+        "hila": "grating"
+      },
       "raot": "Slits",
       "kaksi": "double slit",
       "yksi": "single slit",
@@ -2861,6 +2865,24 @@
       "tl_pohjalla": "$\\text{on the bottom}$",
       "tl_pito": "$\\text{held by the rod}$",
       "lukemat": "$\\rho_\\text{body} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{liquid} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{b} = {{Fn}}\\,\\text{N}$, $F_\\text{d} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positive direction up)<br>$V_\\text{disp} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{rod} = {{Fp}}\\,\\text{N}$, {{st}}"
+    },
+    "ke1-7": {
+      "alumiini": "aluminium",
+      "rauta": "iron",
+      "vesi": "water",
+      "suola": "table salt",
+      "aine_vasen": "Left scale",
+      "aine_oikea": "Right scale",
+      "vertailu": "Comparison",
+      "sama_massa": "same mass",
+      "sama_maara": "same amount of substance",
+      "massa": "Mass $m = {{m}}\\,\\text{g}$",
+      "maara": "Amount of substance $n = {{n}}\\,\\text{mol}$",
+      "atomia": "atoms",
+      "molekyylia": "molecules",
+      "yksikkoa": "formula units",
+      "piste": "$\\text{1 dot} = 10^{22}\\,\\text{particles (model)}$",
+      "lukemat": "<strong>{{aine}}</strong>: $M = {{M}}\\,\\text{g/mol}$, $m = {{m}}\\,\\text{g}$, $n = {{n}}\\,\\text{mol}$, $N = {{N}}$ {{lajit}}"
     }
   },
   "practice": {

@@ -24,7 +24,6 @@ def wire(f, *pts, w=3):
 
 def source(f, x, y, gap=16):
     """A source on a vertical wire at x, centred on y: the long thin plate (+) above, the short thick plate (−) below."""
-    f.rect(x - 28, y - gap / 2 - 3, 56, gap + 6, WHITE)
     f.line(x - 26, y - gap / 2, x + 26, y - gap / 2, INK, 3)
     f.line(x - 13, y + gap / 2, x + 13, y + gap / 2, INK, 7)
 

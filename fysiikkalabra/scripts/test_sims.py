@@ -301,7 +301,7 @@ def sweep(b, page_file):
 fails = 0
 with sync_playwright() as pw:
     b = launch(pw)
-    for page_file in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] + ["ke"] for f in sorted((OUT / lang).glob("*.html"))]:   # site/<lang>/ too
+    for page_file in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] + ["ke"] + [f"{l}/ke" for l in i18n.languages()[1:]] for f in sorted((OUT / lang).glob("*.html"))]:   # site/<lang>/ too
         lid = page_file.stem
         if only and lid not in only: continue
         if 'id="sim-root"' not in page_file.read_text(): continue   # a lesson page with a simulation, wherever its sim.js lives

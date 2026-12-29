@@ -16,9 +16,13 @@ No chemistry lesson is published here; the lesson pipeline comes to chemistry in
               never a national module), question (the tile's and the page's lead), tavoitteet, keskeiset_sisallot,
               themes [{title, first}] and lessons [{id, title}] as in curriculum.json
 
-Finnish only (docs/PORTAL_ARCHITECTURE.md: new content is Finnish first). The pages live in site/ke/ and share the
-assets of site/ the way a language folder does (build.rebase with UP = "../"); a link to a page that only the physics
-site has (Näin opiskelet, Tietosuoja, …) points one folder up. The folder is not a language of the site
+kemia/curriculum.json is Finnish. A translation is in content/<lang>/courses.json, beside the physics modules':
+"_chemistry" holds the SITE_TEXTS, and "KE1" … hold title, question, tavoitteet, keskeiset_sisallot, themes and lessons
+(TRANSLATED; scripts/check_i18n.py). A language without "_chemistry" has no chemistry pages and no language link to one.
+
+The pages live in site/ke/ (site/<lang>/ke/) and share the assets of site/ the way a language folder does
+(build.rebase with UP = "../", "../../"); a link to a page that only the physics site has (Näin opiskelet,
+Tietosuoja, …) points one folder up, to the same language's page. The folder is not a language of the site
 (scripts/deploy_site.py check_worker)."""
 import json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -26,10 +30,12 @@ from courses import ROOT
 import module_icons
 
 FILE = ROOT / "kemia/curriculum.json"
-FOLDER = "ke"                       # site/ke/
+FOLDER = "ke"                       # site/ke/, site/<lang>/ke/
 CODE = re.compile(r"^KE[1-9]\d?$")
 TYPES = ("pakollinen", "valinnainen", "paikallinen")
 SITE_TEXTS = ("label", "subtitle", "home_title", "home_sub", "home_description", "course_description", "contents")
+TRANSLATED = ("title", "question", "tavoitteet", "keskeiset_sisallot", "themes", "lessons")   # of a module
+TR_SITE = "_chemistry"              # the key of content/<lang>/courses.json that holds the SITE_TEXTS
 
 
 def load():
@@ -38,6 +44,11 @@ def load():
 
 def modules(d):
     return [(k, v) for k, v in d.items() if not k.startswith("_")]
+
+
+def translated(tr, lang):
+    """Has the language the chemistry pages? `tr` is its content/<lang>/courses.json ({} for Finnish)."""
+    return lang == "fi" or TR_SITE in tr
 
 
 def validate(d):
@@ -69,9 +80,9 @@ def validate(d):
 
 
 def _local(html, own, subtitle_from, subtitle_to):
-    """A page rendered for site/ke/: the header says the subject, no language menu, and every relative link to a page
-    the folder does not have (the physics site's shared pages, the manifest) points one folder up."""
-    html = re.sub(r"<!--fl-languages:[^>]*-->", "", html)
+    """A page rendered for site/ke/ (site/<lang>/ke/): the header says the subject, and every relative link to a page
+    the folder does not have (the physics site's shared pages, the manifest) points one folder up. The language menu's
+    marker stays for build.link_languages."""
     html = html.replace(f"<small>{subtitle_from}</small>", f"<small>{subtitle_to}</small>", 1)
     def fix(m):
         v = m.group(2)
@@ -99,33 +110,39 @@ def _own(d):
 
 
 def write_lesson(b, site, name, html):
-    """A chemistry chapter page, rendered by build.py like a physics one, into site/ke/ (`html` before rebase())."""
-    d = load(); s = d["_site"]
-    out = site / FOLDER; out.mkdir(exist_ok=True)
+    """A chemistry chapter page, rendered by build.py like a physics one, into the language's ke/ (`html` before rebase())."""
+    d = load(); s = d["_site"] if b.T.lang == "fi" else b.COURSES[TR_SITE]
     up, url = b.UP, b.URL
-    b.UP, b.URL = "../", b.BASE_URL + FOLDER + "/"
-    try: html = b.rebase(html.replace(f'"{b.BASE_URL}{name}"', f'"{b.URL}{name}"'))   # canonical and og:url
+    out = b.OUTS[b.T.lang] / FOLDER; out.mkdir(exist_ok=True)
+    b.UP, b.URL = up + "../", url + FOLDER + "/"
+    try: html = b.rebase(html.replace(f'"{url}{name}"', f'"{b.URL}{name}"'))   # canonical and og:url
     finally: b.UP, b.URL = up, url
     (out / name).write_text(_with_mhchem(_local(html, _own(d), b.esc(b.T("site.subtitle")), b.esc(s["subtitle"]))), encoding="utf-8")
 
 
-def build(b, site, built=None, cards=None):
-    """Write site/ke/ with the build module `b` (its page(), home_tile(), chapter_cards() and chapter_nav(), in the source
-    language); `built` = {KE module: [meta]} of the chapter pages already written there, `cards` their module-page cards.
-    Returns the files written, relative to `site`."""
+def build(b, site, lang="fi", built=None, cards=None):
+    """Write the chemistry front and module pages of `lang` with the build module `b`, set to that language (its page(),
+    home_tile(), chapter_cards(), course_text() and chapter_nav()); `built` = {KE module: [meta]} of the chapter pages
+    already written there, `cards` their module-page cards. Returns the files written, relative to `site`."""
     if not FILE.is_file():   # a test's small copy of the project; scripts/test_kemia.py requires the pages in the real one
         print(f"WARNING no chemistry pages: {FILE} is missing", file=sys.stderr); return []
     d = load()
     errs = validate(d)
     if errs: sys.exit("ERROR: kemia/curriculum.json (scripts/kemia.py):\n" + "\n".join(errs))
+    if not translated(b.COURSES, lang): return []
     T, esc, s = b.T, b.esc, d["_site"]
-    out = site / FOLDER; out.mkdir(exist_ok=True)
+    out = b.OUTS[lang] / FOLDER; out.mkdir(exist_ok=True)
     mods = modules(d)
+    if lang != "fi":
+        s = b.COURSES[TR_SITE]
+        mods = [(code, dict(b.course_text(code, m), **{k: b.COURSES.get(code, {}).get(k, m.get(k)) for k in ("question", "keskeiset_sisallot") if k in m}))
+                for code, m in mods]
+    several = any(TR_SITE in json.loads(f.read_text(encoding="utf-8")) for f in (ROOT / "content").glob("*/courses.json"))
     own = _own(d)
     built_ids = {m["id"] for ms in (built or {}).values() for m in ms}
     legacy_ids = {m["id"] for ms in (built or {}).values() for m in ms if m["state"] == "legacy"}
     up, url = b.UP, b.URL
-    b.UP, b.URL = "../", b.BASE_URL + FOLDER + "/"
+    b.UP, b.URL = up + "../", url + FOLDER + "/"
     try:
         home_crumb = f'<a href="../index.html">{T("site.name")}</a> › '
         def write(name, html):
@@ -139,11 +156,14 @@ def build(b, site, built=None, cards=None):
             eyebrow = code if local else f'{code} · {T("site.credits", n=m["op"])} · {kind}'
             goals = "".join(f"<li>{esc(g)}</li>" for g in m.get("tavoitteet", []))
             contents = "".join(f"<li>{esc(g)}</li>" for g in m.get("keskeiset_sisallot", []))
-            body = (f'<div class="mod-head">{module_icons.img(code, 56, "mod-head-icon")}<div><span class="eyebrow">{eyebrow}</span><h1>{esc(m["title"])}</h1></div></div>'
+            # a language link from a chapter page this language lacks lands here (build.link_languages)
+            notes = "".join(f'<p class="unavailable" id="unavailable-{l["id"]}" role="note" tabindex="-1">{T("site.unavailable_note", title=esc(l["title"]))}</p>'
+                            for l in slots if l["id"] not in built_ids) if several else ""
+            body = (notes + f'<div class="mod-head">{module_icons.img(code, 56, "mod-head-icon")}<div><span class="eyebrow">{eyebrow}</span><h1>{esc(m["title"])}</h1></div></div>'
                     f'<p class="lead">{esc(m["question"])}</p>'
                     f'<p class="mod-status">{T.count("site.lessons_planned", len(slots))}</p>'
                     f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, built_ids, legacy_ids, cards or {})}'
-                    + (f'<h2 id="tavoitteet">{T("site.course_goals")}</h2><p>{T("site.course_goals_lead")}</p><ul>{goals}</ul>' if goals else "")
+                    + (f'<h2 id="tavoitteet">{T("site.course_goals")}</h2><p>{esc(s["goals_lead"]) if "goals_lead" in s else T("site.course_goals_lead")}</p><ul>{goals}</ul>' if goals else "")
                     + (f'<h2 id="sisallot">{esc(s["contents"])}</h2><ul>{contents}</ul>' if contents else ""))
             desc = s["course_description"].replace("{{code}}", code).replace("{{title}}", m["title"]).replace("{{n}}", str(len(slots)))
             write(f"{code}.html", b.page(T("site.course_title", code=code, title=m["title"]), body,
@@ -157,7 +177,7 @@ def build(b, site, built=None, cards=None):
         b.chapter_nav(out, mods, built_ids, set())
     finally:
         b.UP, b.URL = up, url
-    return sorted(f"{FOLDER}/{n}" for n in ["index.html"] + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids])
+    return sorted((out / n).relative_to(site).as_posix() for n in ["index.html"] + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids])
 
 
 if __name__ == "__main__":

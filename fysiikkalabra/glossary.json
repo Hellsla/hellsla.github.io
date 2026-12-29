@@ -90,7 +90,8 @@
     "term": "Avogadron vakio",
     "definition": "Hiukkasten lukumäärä yhdessä moolissa, N_A = 6,022 · 10²³ 1/mol. Hiukkasmäärä saadaan ainemäärästä kertomalla: N = n · N_A.",
     "lessons": [
-      "fy3-10"
+      "fy3-10",
+      "ke1-7"
     ],
     "see_also": [
       "mooli",
@@ -250,7 +251,8 @@
     "term": "ainemäärä",
     "definition": "Suure, joka kertoo aineen määrän hiukkasten lukumääränä mooleina. Ainemäärän tunnus on n ja yksikkö mol, ja se saadaan massasta ja moolimassasta: n = m/M.",
     "lessons": [
-      "fy3-10"
+      "fy3-10",
+      "ke1-7"
     ],
     "see_also": [
       "mooli",
@@ -937,9 +939,10 @@
   },
   {
     "term": "mooli",
-    "definition": "Ainemäärän yksikkö mol. Yksi mooli ainetta sisältää 6,022 · 10²³ hiukkasta, ja tätä lukua sanotaan Avogadron vakioksi.",
+    "definition": "Ainemäärän yksikkö mol. Yksi mooli ainetta sisältää 6,022 · 10²³ hiukkasta, ja tämä hiukkasten lukumäärä moolia kohti on Avogadron vakio.",
     "lessons": [
-      "fy3-10"
+      "fy3-10",
+      "ke1-7"
     ],
     "see_also": [
       "ainemäärä"
@@ -950,7 +953,8 @@
     "term": "moolimassa",
     "definition": "Yhden aineen moolin massa M, yksikkö g/mol tai kg/mol. Esimerkiksi heliumin moolimassa on 4,0 g/mol ja ilman keskimäärin 29 g/mol.",
     "lessons": [
-      "fy3-10"
+      "fy3-10",
+      "ke1-7"
     ],
     "see_also": [
       "ainemäärä",
@@ -5825,6 +5829,29 @@
     "see_also": [
       "puoliintumispaksuus",
       "läpäisykyky"
+    ],
+    "locked": false
+  },
+  {
+    "term": "atomimassa",
+    "definition": "Yhden atomin massa atomimassayksiköissä (u). Jaksollisen järjestelmän arvo on alkuaineen isotooppien painotettu keskiarvo; moolimassalla (g/mol) on sama lukuarvo, mutta se on eri suure.",
+    "lessons": [
+      "ke1-7"
+    ],
+    "see_also": [
+      "moolimassa",
+      "atomimassayksikkö"
+    ],
+    "locked": false
+  },
+  {
+    "term": "kaavayksikkö",
+    "definition": "Ioniyhdisteen kaavan mukainen ioniryhmä, esimerkiksi yksi Na⁺- ja yksi Cl⁻-ioni (NaCl). Ioniyhdisteessä ei ole molekyylejä, vaan ionit muodostavat hilan.",
+    "lessons": [
+      "ke1-7"
+    ],
+    "see_also": [
+      "ainemäärä"
     ],
     "locked": false
   }

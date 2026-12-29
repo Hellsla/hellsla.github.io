@@ -663,6 +663,24 @@
     "palautus_open_failed": "Työtä ei voitu avata, koska selain ei salli tallentamista. Mitään ei muutettu."
   },
   "sims": {
+    "ke1-7": {
+      "alumiini": "alumiini",
+      "rauta": "rauta",
+      "vesi": "vesi",
+      "suola": "ruokasuola",
+      "aine_vasen": "Vasen vaaka",
+      "aine_oikea": "Oikea vaaka",
+      "vertailu": "Vertailu",
+      "sama_massa": "sama massa",
+      "sama_maara": "sama ainemäärä",
+      "massa": "Massa $m = {{m}}\\,\\text{g}$",
+      "maara": "Ainemäärä $n = {{n}}\\,\\text{mol}$",
+      "atomia": "atomia",
+      "molekyylia": "molekyyliä",
+      "yksikkoa": "kaavayksikköä",
+      "piste": "$\\text{1 piste} = 10^{22}\\,\\text{hiukkasta (malli)}$",
+      "lukemat": "<strong>{{aine}}</strong>: $M = {{M}}\\,\\text{g/mol}$, $m = {{m}}\\,\\text{g}$, $n = {{n}}\\,\\text{mol}$, $N = {{N}}$ {{lajit}}"
+    },
     "kuvamittari": {
       "avaa": "Avaa kuva",
       "tila": "Mitattava",

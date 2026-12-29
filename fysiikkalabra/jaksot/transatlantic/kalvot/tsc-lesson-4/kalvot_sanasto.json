@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["team"], ["research-question"]],
+  "question": [["team"]],
+  "guess": [["partner-school"]],
+  "ahjo": [["makerspace"]],
+  "tips": [["idiom"], ["time-zone"]],
+  "time": [["time-zone"]],
+  "frames": [["team"]],
+  "plain": [["idiom"]],
+  "card": [["partner-school"]],
+  "meet": [["asynchronous"], ["team"]],
+  "abc": [["comparable-test"]],
+  "brainstorm": [["comparable-test"], ["research-question"], ["variable"]],
+  "editorial": [["editorial-team"], ["role"], ["fact-check"]],
+  "book": [["vision"]],
+  "plan": [["research-question"], ["team"], ["role"]],
+  "check": [["time-zone"], ["idiom"]]
+}}

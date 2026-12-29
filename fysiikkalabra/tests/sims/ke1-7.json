@@ -1,0 +1,123 @@
+[
+ {
+  "expr": "(() => { const s=window.simState; return s.tila==='m' && s.aine==='H2O' && s.aine2==='NaCl' && s.m===20 && s.m2===20 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "on load: water and table salt, 20 g each, mode same mass"
+ },
+ {
+  "expr": "(() => { const q=[...document.querySelectorAll('#sim-root select')].map(x=>[...x.options].map(o=>o.value).join()); return q.join('|')==='Al,Fe,H2O,NaCl|Al,Fe,H2O,NaCl|m,n' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "three selects"
+ },
+ {
+  "expr": "(() => { const r=[...document.querySelectorAll('#sim-root input[type=range]')]; return r.length===2 && r[0].min==='5' && r[0].max==='50' && r[1].min==='0.1' && r[1].max==='1' && r[1].step==='0.05' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "mass 5–50 g, amount 0,10–1,00 mol"
+ },
+ {
+  "expr": "(() => { const P=window.simAdapter.params; return Object.keys(P).sort().join()==='aine,aine2,m,n,tila' && P.m.unit==='g' && P.n.unit==='mol' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "adapter params"
+ },
+ {
+  "expr": "(() => { const c=document.querySelector('#sim-root canvas'); return c.width===600 && c.height===400 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "canvas 600x400 on a wide screen"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'m'); I(Q[0],'Al'); I(Q[1],'Fe'); I(R[0],10);",
+  "expr": "window.simState.n",
+  "expected": 0.3706449,
+  "tol": 0.001,
+  "note": "10 g Al: n = 10/26,98 mol"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'m'); I(Q[0],'Al'); I(Q[1],'Fe'); I(R[0],10);",
+  "expr": "window.simState.n2",
+  "expected": 0.179051,
+  "tol": 0.001,
+  "note": "10 g Fe on the right pan: n = 10/55,85 mol"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'m'); I(Q[0],'Al'); I(R[0],10);",
+  "expr": "window.simState.N23",
+  "expected": 2.232024,
+  "tol": 0.001,
+  "note": "N of 10 g Al in 10^23"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'m'); I(Q[0],'Fe'); I(R[0],10);",
+  "expr": "window.simState.N23",
+  "expected": 1.078245,
+  "tol": 0.001,
+  "note": "N of 10 g Fe in 10^23"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'m'); I(Q[0],'Al'); I(R[0],10);",
+  "expr": "window.simState.dots",
+  "expected": 22,
+  "tol": 0,
+  "note": "one dot = 1e22 particles"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'m'); I(Q[0],'H2O'); I(R[0],36);",
+  "expr": "window.simState.n",
+  "expected": 1.998224,
+  "tol": 0.001,
+  "note": "36 g water = 1,998 mol"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'n'); I(Q[0],'NaCl'); I(R[1],0.5);",
+  "expr": "window.simState.m",
+  "expected": 29.22,
+  "tol": 0.001,
+  "note": "same amount mode: 0,50 mol NaCl = 29,22 g"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'n'); I(Q[0],'Al'); I(Q[1],'H2O'); I(R[1],0.5);",
+  "expr": "window.simState.m",
+  "expected": 13.49,
+  "tol": 0.001,
+  "note": "0,50 mol Al"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'n'); I(Q[0],'Fe'); I(Q[1],'H2O'); I(R[1],0.5);",
+  "expr": "window.simState.dots - window.simState.dots2",
+  "expected": 0,
+  "tol": 0,
+  "note": "same amount: the same number of dots in both pans"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'n'); I(R[1],0.75);",
+  "expr": "window.simState.n2",
+  "expected": 0.75,
+  "tol": 1e-09,
+  "note": "amount slider sets both pans"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'m'); I(Q[1],'Al'); I(R[0],27);",
+  "expr": "window.simState.m2",
+  "expected": 27,
+  "tol": 0,
+  "note": "mass slider sets the right pan"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'n');",
+  "expr": "(() => { const l=[...document.querySelectorAll('#sim-root label')]; return l.filter(x=>x.style.display==='none').length===1 && l[3].style.display==='none' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the unused slider is hidden"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')], Q=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(Q[2],'m'); I(Q[0],'Al'); I(R[0],10);",
+  "expr": "/kaavayksikk|molekyyli|atomi/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "readout names what N counts"
+ }
+]

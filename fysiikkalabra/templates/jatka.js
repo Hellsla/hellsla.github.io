@@ -19,7 +19,7 @@
   if (!box) return;
   const T = (() => { try { return JSON.parse(box.dataset.t || '{}'); } catch (e) { return {}; } })();
   const fmt = (s, v) => String(s || '').replace(/%(\w+)/g, (m, k) => (v && k in v ? String(v[k]) : m));
-  const PRE = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)[^/]*$/) || [])[1] || '';
+  const PRE = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)(?:ke\/)?[^/]*$/) || [])[1] || '';
   // Jatka goes to the stage where the reader was (82.1): file#stage-id from the chapter opened last (ruukkilabra:viimeisin.stage).
   // Stage 1 has no anchor, so that the chapter's opening (question, picture, goals) stays in view; an id that is not a plain id gives none.
   const withStage = (file, v) => file + (v && v.n > 1 && typeof v.stage === 'string' && /^[\w-]+$/.test(v.stage) ? '#' + v.stage : '');

@@ -1,0 +1,341 @@
+{
+ "title": "Tervetuloa avaruusleirille",
+ "page": "../transatlantic-lesson-1.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 1",
+   "fig": "kalvo/rover",
+   "keys": [
+    "Tutustu **avaruuden historiaan**",
+    "Tutustu **kurssiin**",
+    "Muotoile **tutkimuskysymys**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten avaruustiede voi muuttaa elämää Maassa?",
+   "left": [
+    {
+     "fig": "kalvo/iss",
+     "f": false,
+     "credit": "International Space Station from Space Shuttle Endeavour (STS-134), 2011. NASA"
+    },
+    {
+     "p": "**Avaruusasema:** siellä asuu ja työskentelee ihmisiä monesta maasta.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "guess",
+   "title": "Arvaa ennen kuin katsot",
+   "left": [
+    {
+     "fig": "kalvo/decades",
+     "f": false
+    },
+    {
+     "p": "Aikajanalla on **25 tapahtumaa** vuosilta 1957–2026. Millä vuosikymmenellä niitä on eniten? Kirjoita arvauksesi.",
+     "f": false
+    },
+    {
+     "p": "Tarkista arvauksesi oppitunnin sivulta.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "vertaa",
+   "id": "timeline",
+   "title": "Seitsemän avaruustutkimuksen tapahtumaa",
+   "left": [
+    {
+     "fig": "kalvo/timeline",
+     "f": false
+    },
+    {
+     "p": "Mikä niistä on tärkein? Miksi?",
+     "f": false
+    },
+    {
+     "p": "”I think [event] is the most important because [reason].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "eras",
+   "title": "Avaruustutkimuksen kolme aikakautta",
+   "left": [
+    {
+     "fig": "kalvo/eras",
+     "f": false
+    },
+    {
+     "p": "Minkä aikakauden olisit halunnut nähdä?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "everyday",
+   "title": "Avaruustiede arjessa",
+   "left": [
+    {
+     "fig": "kalvo/earthwatch",
+     "f": false
+    },
+    {
+     "p": "**Satelliitit** tarkkailevat pilviä, maata, jäätä ja merta. ESAn ensimmäinen Meteosat-**sääsatelliitti** lähti vuonna 1977.",
+     "f": false
+    },
+    {
+     "p": "**Mieti:** kolmas esimerkki omasta päivästäsi.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "missions",
+   "title": "Neljä tehtävää",
+   "left": [
+    {
+     "fig": "kalvo/missions",
+     "f": false,
+     "crop": "25 15 590 385"
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "A · koti tai kulkuneuvo Kuuhun tai Marsiin",
+      "B · tieteellistä dataa satelliitin tapaan",
+      "C · robotteja avuksi katastrofin jälkeen",
+      "D · tekoäly valvoo teknistä järjestelmää"
+     ],
+     "f": false
+    },
+    {
+     "p": "Valitset yhden oppitunnilla 6. Mikä kiinnostaa sinua tänään eniten?",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "course",
+   "title": "Lisäksi kolme asiaa",
+   "left": [
+    {
+     "fig": "kalvo/extras",
+     "f": false
+    },
+    {
+     "p": "Kysymyksestä **prototyyppiin** tai simulaatioon: rakennetaan, mitataan ja testataan.",
+     "f": false
+    },
+    {
+     "p": "Jos yhdysvaltalainen kumppanikoulu varmistuu, vaihdatte dataa ja palautetta.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "question-idea",
+   "title": "Haasteesta kysymykseen",
+   "left": [
+    {
+     "fig": "kalvo/zoom",
+     "f": false
+    },
+    {
+     "p": "**Haaste** on suuri ongelma. **Tutkimuskysymys** on pieni, testattava kysymys, joka auttaa sen yhdessä osassa.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "discuss",
+   "title": "Ratkaisemisen arvoinen haaste",
+   "left": [
+    {
+     "fig": "kalvo/challenges",
+     "f": false
+    },
+    {
+     "p": "Parin kanssa: kaksi haastetta seuraavilta kahdeltakymmeneltä vuodelta. Perustele ja valitse yksi. $6\\,\\text{min}$.",
+     "f": false
+    },
+    {
+     "p": "”[Problem] is a challenge because [reason].” Mikä tehtävä voisi auttaa?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "criteria",
+   "title": "Millainen on hyvä tutkimuskysymys?",
+   "left": [
+    {
+     "fig": "kalvo/criteria",
+     "f": false
+    },
+    {
+     "p": "”How does [A] change [B]?” Kirjoita omasi, tarkista se ja paranna kerran.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "abc",
+   "title": "Mitä kysymystä ryhmä voisi tutkia?",
+   "left": [
+    {
+     "fig": "kalvo/students",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Miten tiede voi ratkaista ilmastonmuutoksen?"
+      },
+      {
+       "text": "Miten vaahtomuovin paksuus muuttaa sitä, kuinka nopeasti lämmin vesi jäähtyy?",
+       "right": true
+      },
+      {
+       "text": "Kannattaako avaruustutkimus?"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Siinä muutetaan yhtä asiaa ja mitataan yhtä. **Kokeile:** kirjoita A uudelleen niin, että sitä voi testata.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "intro",
+   "title": "Esittele itsesi",
+   "left": [
+    {
+     "fig": "kalvo/postcard",
+     "f": false
+    },
+    {
+     "p": "Kolmesta viiteen virkettä: kiinnostuksen kohde, jotain opittavaa tai rakennettavaa ja kysymys kumppaneille.",
+     "f": false
+    },
+    {
+     "p": "”I am interested in [topic] because [reason]. I would like to learn [skill].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safe",
+   "title": "Pidä huolta turvallisuudesta",
+   "left": [
+    {
+     "fig": "kalvo/safe",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Käytä etunimeäsi vain, jos opettaja sallii. Älä kirjoita sukunimeä, osoitetta, puhelinnumeroa, luokkaa äläkä sometilejä.",
+      "Kirjoita kiinnostuksistasi ja ideoistasi, älä perheestäsi tai terveydestäsi.",
+      "Noudata videolla opettajan sääntöä kasvojen näkymisestä. Ääni ja piirros riittävät."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "fig": "kalvo/launch",
+     "f": false
+    },
+    {
+     "list": [
+      "Kummalla lennolla ei ollut ihmisiä: Apollo 11 vai Artemis I?",
+      "Kumpi on tutkimuskysymys: ”Miten pelastamme Kuun?” vai ”Miten aurinkopaneelin kulma muuttaa sen tehoa?”"
+     ],
+     "f": false
+    },
+    {
+     "p": "1. **Artemis I**. 2. **Aurinkopaneelikysymys**: yhtä asiaa muutetaan, yhtä mitataan.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "profile",
+   "title": "Oma tehtäväprofiili",
+   "left": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Tehtäväpäiväkirjan** ensimmäinen merkintä, $10\\,\\text{min}$:",
+     "f": false
+    },
+    {
+     "list": [
+      "esittelysi",
+      "haasteesi ja tutkimuskysymyksesi",
+      "sinua vetävä tehtävä (A–D) ja miksi",
+      "yksi asia, jonka haluat oppia tai rakentaa"
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true
+  }
+ ]
+}

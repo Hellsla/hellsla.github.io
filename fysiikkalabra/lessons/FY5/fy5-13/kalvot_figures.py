@@ -53,6 +53,17 @@ def modes():
     return _row_labels(P.string_modes(), "n")
 
 
+def putket():
+    """The page's figure with "ilman siirtymä" above "molemmat päät auki" (on the slide the two lines lay on each other)."""
+    svg = P.pipes()
+    words = figlib.TEXTS.get("ilman siirtymä", "ilman siirtymä")
+    svg, k = re.subn(r'(<foreignObject x="[\d.]+" y=")-1\.5("(?=[^>]*><div[^>]*>\$\\text\{%s\}\$</div>))' % re.escape(words), r"\g<1>-23\g<2>", svg)
+    assert k == 1, k
+    svg, k = re.subn(r'viewBox="0 0 600 400"', 'viewBox="0 -24 600 424"', svg, count=1)
+    assert k == 1, k
+    return svg
+
+
 def title():
     f = Fig("kal13-title", 520, "Kaavakuva: ylhäällä kahdesta päästä kiinnitetty kieli värähtelee yhtenä silmukkana, alhaalla "
             "toisesta päästä suljetun putken ilman siirtymän seisova aalto.", width=440, size=34)
@@ -174,4 +185,4 @@ def summary():
 
 
 FIGURES = {"title": title, "opt-big": opt_big, "opt-three": opt_three, "opt-two": opt_two, "opt-mess": opt_mess,
-           "thick": thick, "superpos": superpos, "modes": modes, "air": air, "guitar-ex": guitar_ex, "tube": tube, "summary": summary}
+           "thick": thick, "superpos": superpos, "modes": modes, "putket": putket, "air": air, "guitar-ex": guitar_ex, "tube": tube, "summary": summary}

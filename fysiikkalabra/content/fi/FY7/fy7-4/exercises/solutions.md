@@ -154,7 +154,7 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 **Annettu:** tangon massa $m = 12\,\text{g}$, pituus kentässä $l = 20\,\text{cm}$, $B = 0{,}25\,\text{T}$, tanko kohtisuorassa vaakasuoraa kenttää vastaan; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** virta $I$, jolla langat jäävät löysiksi
 **Periaate:** Langat ovat löysiä, kun niiden jännitysvoima on nolla. Silloin tankoon vaikuttavat vain paino alaspäin ja magneettinen voima. Tanko on levossa, joten Newtonin ensimmäisen lain mukaan voimien on kumottava toisensa: magneettisen voiman on osoitettava ylöspäin ja oltava painon suuruinen. Kenttä on vaakasuora ja tanko kohtisuorassa sitä vastaan, joten voima $I l B$ on pystysuora; virran suunta valitaan niin, että voima osoittaa ylöspäin.
-**Kaava:** $$\begin{aligned} \Sigma F_y &= F_\text{B} - m g = 0 \\ F_\text{B} &= I l B \\ I l B &= m g \\ I &= \dfrac{m g}{l B} \end{aligned}$$
+**Kaava:** $$\begin{aligned} \Sigma F_y &= F_\text{m} - m g = 0 \\ F_\text{m} &= I l B \\ I l B &= m g \\ I &= \dfrac{m g}{l B} \end{aligned}$$
 **Muunnokset:** $m = 12\,\text{g} = 12 \cdot 0{,}001\,\text{kg} = 0{,}012\,\text{kg}$ ja $$\begin{aligned} l &= 20\,\text{cm} \\ &= 20 \cdot 0{,}01\,\text{m} \\ &= 0{,}20\,\text{m} \end{aligned}$$
 **Sijoitus:** $I = \dfrac{0{,}012\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}20\,\text{m} \cdot 0{,}25\,\text{T}} = \dfrac{0{,}11772\,\text{N}}{0{,}050\,\text{T}\cdot\text{m}} = 2{,}354\,\text{A}$
 **Vastaus:** $2{,}4\,\text{A}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
@@ -174,7 +174,7 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 **Annettu:** langan pituus $l = 1{,}0\,\text{m}$, massa $m = 2{,}7\,\text{g}$, lanka vaakasuorassa kompassin mukaan itä–länsi-suunnassa; Maan kenttä $B = 53\,\mu\text{T}$ magneettiseen pohjoiseen ja alaspäin $74^\circ$:n kulmassa vaakatasoon nähden; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** virta $I$ kiloampeereina
 **Periaate:** Jaetaan kenttä vaaka- ja pystykomponenttiin. Lanka on kompassin mukaan itä–länsi-suunnassa, joten se on kohtisuorassa magneettiseen pohjoiseen osoittavaa vaakakomponenttia vastaan ja myös pystykomponenttia vastaan. Pystykomponentti kohdistaa lankaan vaakasuoran voiman, joka ei kannattele lankaa. Vaakakomponentti $B_\text{vaaka} = B \cos 74^\circ$ osoittaa magneettiseen pohjoiseen, ja oikean käden säännön mukaan itään kulkevaan virtaan kohdistuu siitä pystysuora voima ylöspäin. Paino kumoutuu, kun tämä voima on painon suuruinen. Pystykomponentin aiheuttama vaakasuora voima on noin $3{,}5$ kertaa painon suuruinen, joten lanka pysyy paikallaan vain, jos tuet estävät sitä liikkumasta sivulle.
-**Kaava:** $$\begin{aligned} \Sigma F_y &= F_\text{B} - m g = 0 \\ F_\text{B} &= I l B \cos 74^\circ \\ I l B \cos 74^\circ &= m g \\ I &= \dfrac{m g}{l B \cos 74^\circ} \end{aligned}$$
+**Kaava:** $$\begin{aligned} \Sigma F_y &= F_\text{m} - m g = 0 \\ F_\text{m} &= I l B \cos 74^\circ \\ I l B \cos 74^\circ &= m g \\ I &= \dfrac{m g}{l B \cos 74^\circ} \end{aligned}$$
 **Muunnokset:** $m = 2{,}7\,\text{g} = 2{,}7 \cdot 0{,}001\,\text{kg} = 0{,}0027\,\text{kg}$ ja $B = 53\,\mu\text{T} = 53 \cdot 10^{-6}\,\text{T}$. Lopuksi $1\,\text{kA} = 1000\,\text{A}$.
 **Sijoitus:** $I = \dfrac{0{,}0027\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{1{,}0\,\text{m} \cdot 53 \cdot 10^{-6}\,\text{T} \cdot \cos 74^\circ} = \dfrac{0{,}026487\,\text{N}}{1{,}4609 \cdot 10^{-5}\,\text{T}\cdot\text{m}} = 1813\,\text{A} = 1{,}813\,\text{kA}$
 **Vastaus:** $1{,}8\,\text{kA}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
