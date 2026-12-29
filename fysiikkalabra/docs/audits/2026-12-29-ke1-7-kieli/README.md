@@ -29,13 +29,13 @@ Merkitys, luvut ja oikeat vastaukset eivät muutu.
 
 Turvaohjetta ("Mitään ei kuumenneta, sekoiteta eikä maisteta") ei muuteta ilman opettajan hyväksyntää.
 
-## Kokeiden 1 ja 2 ohjeet (opettaja hyväksyi 2026-12-29, B 1161)
+## Kokeiden 1 ja 2 ohjeet (opettaja hyväksyi 2026-12-29, B 1161 ja B 1167)
 
 Opettaja 2026-12-29: "En ymmärrä mitä tässä edes kysytään" (koe 1) ja "ainemäärää ei voi mitata vaa'alla" (koe 2).
 Simulaatio kokeiltiin julkaistulla sivulla: kumpikin koe toimii, lukemat ovat oikein ja taulukko täyttyy. Vika on ohjeissa.
 
-- **Koe 1**, oikealle vaa'alle veden tilalle rauta: "Kummassa on enemmän atomeja, 10 g:ssa alumiinia vai 10 g:ssa rautaa? Tarkista ennusteesi. Paina *Alkutila* ja vertaa hiukkasten lukumääriä. Kirjaa alumiinin lukemat. Vaihda sitten vasemmalle vaa'alle rauta ja kirjaa sen lukemat."
-- **Koe 2**: "Kuinka paljon 0,50 mol eri aineita painaa? Vaaka mittaa vain massan. Simulaatio laskee, kuinka monta grammaa ainetta tarvitaan, jotta sitä on 0,50 mol. Vaihda vasemman vaa'an ainetta ja kirjaa vähintään kahden aineen massa. Mikä muuttuu ja mikä pysyy samana, kun aine vaihtuu?"
+- **Koe 1**, oikealle vaa'alle veden tilalle rauta: "Kummassa on enemmän atomeja, 10 g:ssa alumiinia vai 10 g:ssa rautaa? Tarkista ennusteesi. Paina *Alkutila*: vasemmalla vaa'alla on alumiinia ja oikealla rautaa. Vertaa hiukkasten lukumääriä. Kirjaa alumiinin lukemat. Vaihda sitten vasemmalle vaa'alle rauta ja kirjaa sen lukemat."
+- **Koe 2**: "Kuinka paljon 0,50 mol eri aineita painaa? Vaaka mittaa vain massan. Simulaatio laskee, kuinka monta grammaa ainetta tarvitaan, jotta sitä on 0,50 mol. Oikealla vaa'alla on vertailuna ruokasuolaa. Vaihda vasemman vaa'an ainetta ja kirjaa vähintään kahden aineen massa. Mikä muuttuu ja mikä pysyy samana, kun aine vaihtuu?"
 
 ## Moolimassat kaavoina (opettajan ohje 2026-12-29, B 1159)
 
