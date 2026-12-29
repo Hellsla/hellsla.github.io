@@ -121,8 +121,8 @@ def heap(f, cx, base, half, height, fill, crystal):
 
 
 def moolit():
-    f = Fig("ke17-moolit", 510, "Yksi mooli neljää ainetta vierekkäin. Vettä on 18,02 g, hiiltä 12,01 g, ruokasuolaa 58,44 g ja sokeria "
-            "342,3 g. Jokaisessa on yhtä monta hiukkasta (vesimolekyyliä, hiiliatomia, kaavayksikköä, sokerimolekyyliä), mutta "
+    f = Fig("ke17-moolit", 510, "Yksi mooli neljää ainetta vierekkäin. Vettä on 18,016 g, hiiltä 12,01 g, ruokasuolaa 58,44 g ja sokeria "
+            "342,296 g. Jokaisessa on yhtä monta hiukkasta (vesimolekyyliä, hiiliatomia, kaavayksikköä, sokerimolekyyliä), mutta "
             "massat ovat erilaiset. Lasi ja kasat ovat havainnekuvia, eivät mittakaavassa.")
     f.defs_add(f'<linearGradient id="ke17m-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{WATER_LIGHT}"/><stop offset="1" stop-color="{WATER}"/></linearGradient>'
                f'<linearGradient id="ke17m-white" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{WHITE}"/><stop offset="1" stop-color="{ALUMINIUM}"/></linearGradient>')
@@ -146,8 +146,8 @@ def moolit():
          lambda x, y, r: f.rect(x - 2.5, y - 2.5, 5, 5, WHITE, METAL_EDGE, 1))
     heap(f, 450, 364, 116, 104, "url(#ke17m-white)",
          lambda x, y, r: f.path(f"M{x - 4:.1f},{y - 1 - 2 * r:.1f} L{x + 1:.1f},{y - 4:.1f} L{x + 4:.1f},{y - 1 + 2 * r:.1f} L{x - 1:.1f},{y + 3:.1f} Z", GLASS, METAL_EDGE, 1))
-    for cx, y, name, mass in ((150, 172, r"\text{vesi}", r"18{,}02\,\text{g}"), (450, 172, r"\text{hiili}", r"12{,}01\,\text{g}"),
-                              (150, 388, r"\text{ruokasuola}", r"58{,}44\,\text{g}"), (450, 388, r"\text{sokeri}", r"342{,}3\,\text{g}")):
+    for cx, y, name, mass in ((150, 172, r"\text{vesi}", r"18{,}016\,\text{g}"), (450, 172, r"\text{hiili}", r"12{,}01\,\text{g}"),
+                              (150, 388, r"\text{ruokasuola}", r"58{,}44\,\text{g}"), (450, 388, r"\text{sokeri}", r"342{,}296\,\text{g}")):
         f.tex(cx, y, name, "middle", w=170)
         f.tex(cx, y + 30, mass, "middle", w=170)
     f.tex(300, 454, r"\text{kussakin } 1\,\text{mol hiukkasia}", "middle", w=400)
@@ -188,7 +188,7 @@ def oh_group(f, x, y, r, side=1):
 def moolimassa_osat():
     """Theory: the molar mass of Ca(OH)2 is built from its atoms; the bar is to scale."""
     f = Fig("ke17-osat", 414, "Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa "
-            "kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol "
+            "kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,096 g/mol "
             "koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol.")
     f.circle(300, 80, 25, GOOD, INK, 2.5)
     for x, side in ((216, -1), (384, 1)):
@@ -208,7 +208,7 @@ def moolimassa_osat():
     f.tex(x0 + w_ca + w_o / 2 - 14, 288, r"32{,}00\,\text{g/mol}", "middle", w=180)
     f.tex(440, 326, r"\text{vety } (2\,\mathrm{H})\text{: } 2{,}016\,\text{g/mol}", "middle", w=320)
     f.line(x0, 362, x0 + 520, 362, INK, 2.5); f.line(x0, 354, x0, 370, INK, 2.5); f.line(x0 + 520, 354, x0 + 520, 370, INK, 2.5)
-    f.tex(300, 392, r"M \approx 74{,}10\,\text{g/mol}", "middle", w=360)
+    f.tex(300, 392, r"M(\ce{Ca(OH)2}) = 74{,}096\,\text{g/mol}", "middle", w=460)
     return f.svg()
 
 

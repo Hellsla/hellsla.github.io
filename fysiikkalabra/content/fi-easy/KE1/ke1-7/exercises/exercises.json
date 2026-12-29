@@ -23,16 +23,16 @@
         },
         {
           "text": "$32{,}00\\,\\text{g/mol}$",
-          "feedback": "Oikein: molekyylissä on kaksi happiatomia, joten $M = 2 \\cdot 16{,}00\\,\\text{g/mol}$.",
+          "feedback": "Oikein: molekyylissä on kaksi happiatomia, joten: $$\\begin{aligned} M(\\ce{O2}) &= 2 \\cdot M(\\ce{O}) \\\\ &= 2 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 32{,}00\\,\\text{g/mol} \\end{aligned}$$",
           "correct": true
         },
         {
           "text": "$8{,}00\\,\\text{g/mol}$",
-          "feedback": "Moolimassa ei puolitu molekyylissä. Kahden atomin massa lasketaan yhteen."
+          "feedback": "Kahden atomin molekyylin moolimassaa ei jaeta kahdella. Atomien moolimassat lasketaan yhteen."
         },
         {
           "text": "$6{,}022 \\cdot 10^{23}\\,\\text{g/mol}$",
-          "feedback": "Tämä on Avogadron vakion lukuarvo, joka on lukumäärä eikä massa."
+          "feedback": "Tämä on Avogadron vakion lukuarvo. Avogadron vakio kertoo hiukkasten lukumäärän moolia kohti, ei massaa."
         }
       ],
       "kind": [
@@ -43,7 +43,7 @@
     {
       "id": "ke1-7-L1-03",
       "level": 1,
-      "text": "Vaa'alla on rypistetty alumiinifoliopallo. Kuinka suuri on pallon alumiinin ainemäärä?",
+      "text": "Vaa'alla on rypistetty alumiinifoliopallo. Kuinka monta moolia alumiinia pallossa on?",
       "answer": 2.0,
       "unit": "mol",
       "tolerance": 0.02,
@@ -168,7 +168,7 @@
     {
       "id": "ke1-7-L2-03",
       "level": 2,
-      "text": "Vaaoilla on vettä ja kuivajäätä. Kuivajää on kiinteää hiilidioksidia. Astioiden massa on jo vähennetty lukemista. Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on?",
+      "text": "Vaaoilla on vettä ja kuivajäätä. Kuivajää on kiinteää hiilidioksidia. Astioiden massa on jo vähennetty lukemista. Kuinka moninkertainen määrä molekyylejä vesinäytteessä on kuivajäänäytteeseen verrattuna?",
       "answer": 2.44,
       "unit": "",
       "tolerance": 0.02,
@@ -197,7 +197,7 @@
     {
       "id": "ke1-7-L2-05",
       "level": 2,
-      "text": "Sininen kuparisulfaatti on kidevettä sisältävä aine $\\ce{CuSO4.5H2O}$. Kuinka monta moolia vettä on $12{,}5\\,\\text{g}$:ssa sitä?",
+      "text": "Sininen kuparisulfaatti on kidevettä sisältävä aine $\\ce{CuSO4.5H2O}$. Kuinka monta moolia kidevettä on $12{,}5\\,\\text{g}$:n näytteessä?",
       "answer": 0.25,
       "unit": "mol",
       "tolerance": 0.02,
@@ -209,7 +209,7 @@
     {
       "id": "ke1-7-L2-06",
       "level": 2,
-      "text": "Kuvassa on valmisruoan pakkausmerkintä (esimerkki). Kuinka suuri on yhden annoksen ruokasuolan $\\ce{NaCl}$ ainemäärä?",
+      "text": "Kuvassa on valmisruoan pakkausmerkintä (esimerkki). Kuinka monta moolia ruokasuolaa $\\ce{NaCl}$ yhdessä annoksessa on?",
       "answer": 0.031,
       "unit": "mol",
       "tolerance": 0.03,
@@ -225,7 +225,7 @@
     {
       "id": "ke1-7-L2-07",
       "level": 2,
-      "text": "Opiskelija laski alumiinisulfaatin $\\ce{Al2(SO4)3}$ moolimassan näin. Etsi virhe ja laske oikea moolimassa. $$\\begin{aligned} M &= 2 \\cdot 26{,}98\\,\\text{g/mol} + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &\\approx 150{,}0\\,\\text{g/mol} \\end{aligned}$$",
+      "text": "Opiskelija laski alumiinisulfaatin $\\ce{Al2(SO4)3}$ moolimassan näin. Etsi virhe ja laske oikea moolimassa. $$\\begin{aligned} &M(\\ce{Al2(SO4)3}) \\\\ &= 2 \\cdot 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 150{,}02\\,\\text{g/mol} \\end{aligned}$$",
       "answer": 342.14,
       "unit": "g/mol",
       "tolerance": 0.005,
@@ -286,7 +286,7 @@
     {
       "id": "ke1-7-L3-04",
       "level": 3,
-      "text": "Kuvaajassa on erään metallin näytteiden massa ainemäärän funktiona. Metalli on alumiini, rauta tai kupari. Määritä moolimassa kuvaajasta ja päättele, mikä metalli on. Ilmoita moolimassa.",
+      "text": "Kuvaaja esittää erään metallin näytteiden massaa ainemäärän funktiona. Metalli on alumiini, rauta tai kupari. Määritä moolimassa kuvaajasta ja päättele, mikä metalli on. Ilmoita moolimassa.",
       "answer": 63,
       "unit": "g/mol",
       "tolerance": 0.04,
@@ -302,7 +302,7 @@
     {
       "id": "ke1-7-L3-05",
       "level": 3,
-      "text": "Taulukossa on tiedot kahdesta keksitystä rautavalmisteesta. Kumman yhdessä tabletissa on enemmän rautaa? Perustele laskemalla kummankin raudan massa. Kirjoita kenttään suurempi raudan massa. Vertailu on laskuharjoitus, ei annosteluohje.",
+      "text": "Taulukossa on tiedot kahdesta keksitystä rautavalmisteesta. Kumman valmisteen tabletissa on enemmän rautaa? Perustele laskemalla raudan massa kummassakin tabletissa. Kirjoita kenttään suurempi massoista. Vertailu on laskuharjoitus, ei annosteluohje.",
       "answer": 36.8,
       "unit": "mg",
       "tolerance": 0.02,

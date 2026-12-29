@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 428fdac794752443
+CONTENT-HASH: 4feec966a3f5a47a
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/KE1/ke1-7/inquiry.json:395 (check-3) — "ei sanota olevan" on S2-lukijalle vaikea rakenne — "Miksi emme sano, että ruokasuolassa on $\ce{NaCl}$-molekyylejä? Mitä $1\,\text{mol}$ $\ce{NaCl}$:a sisältää?"
+- content/fi-easy/KE1/ke1-7/exit-ticket.json:4 — "Grammassa sokeria olisi silloin eri määrä molekyylejä kuin grammassa vettä" — "Siksi grammassa sokeria on eri määrä molekyylejä kuin grammassa vettä."
 
 ## Checked
-- check-2 Järkevyys: yksiköt nyt LaTeXissa (aiempi huomio korjattu).
-- "Alkuaineen atomien moolimassa" rajaa väitteen oikein atomeihin, joten O2-esimerkki ei ole ristiriidassa.
-- "Mitä yleisempi isotooppi on, sitä enemmän..." on selkeämpi kuin aiempi lause ja pitää paikkansa.
+- Diff only (lesson.md:71): "lasket" corrects the earlier form; the grammar is right.
+- The new sentence on O₂ is clear and correct: one mole of O₂ molecules holds two moles of atoms.
+- The contrast between $\ce{O}$ and $\ce{O2}$ still follows without a jump; no new term or early disclosure.
