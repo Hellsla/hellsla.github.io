@@ -2,7 +2,7 @@
   "otsikko": [["oscillator"], ["wave"], ["interference"]],
   "ennuste": [["frequency"], ["rope-tension-narun-kireys"], ["wave"]],
   "varahtelija": [["period", "left1"], ["equilibrium-position", "left4"]],
-  "aallot": [],
+  "aallot": [["wave"], ["interference"], ["frequency", "left3"], ["wavelength", "left3"]],
   "seisova": [["standing-wave"], ["node"], ["frequency"]],
   "simulaatio": [["node"], ["antinode"]],
   "aani": [["longitudinal-wave"], ["doppler-effect", "left4"]],

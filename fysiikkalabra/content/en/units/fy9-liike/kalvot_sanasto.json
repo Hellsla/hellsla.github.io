@@ -1,7 +1,7 @@
 {"slides": {
   "otsikko": [["slope"], ["uniformly-accelerated"], ["velocity"]],
   "ennuste": [["velocity"]],
-  "mallit": [],
+  "mallit": [["uniformly-accelerated", "left3"], ["acceleration", "left3"], ["initial-position", "left6"]],
   "kaksi-toimintoa": [["slope"], ["velocity"], ["acceleration"], ["displacement-work", "left3"]],
   "simulaatio": [["uniformly-accelerated"], ["acceleration"]],
   "tunnista": [],

@@ -21,7 +21,8 @@ NAV = re.compile(r'<nav class="chapter-nav"[^>]*>(.*?)</nav>', re.S)
 CRUMBS = re.compile(r'<nav class="crumbs"[^>]*>(.*?)</nav>', re.S)
 A = re.compile(r'<a class="(prev|next)[^"]*" href="([^"]+)"')
 pages = 0
-for out in [root] + sorted(p for p in root.iterdir() if p.is_dir() and (p / "index.html").is_file() and len(p.name) <= 8 and p.name != "kalvot"):   # kalvot/: the teacher's slides, no chapter pages
+langs = [root] + sorted(p for p in root.iterdir() if p.is_dir() and (p / "index.html").is_file() and len(p.name) <= 8 and p.name not in ("kalvot", "ke"))   # kalvot/: the teacher's slides, no chapter pages
+for out, cur in [(o, cur) for o in langs] + [(o / "ke", courses.chemistry()) for o in langs if (o / "ke").is_dir()]:   # ke/: the chemistry chapters
     for code, mod in cur.items():
         if code.startswith("_"): continue
         seq = [l["id"] + ".html" for l in mod.get("lessons", []) if (out / f"{l['id']}.html").is_file()]
@@ -71,5 +72,5 @@ _cell = tablefit.fit("<td><strong>Lämpöenergia</strong> $E_\\text{lämpö}$</t
 check("table cell: the joint of the compound Lämpöenergia, Ydinenergia", "Läm-pö-ener-gia</strong> $E_\\text{lämpö}$" in _cell and "Ydin-ener-gia" in _cell, _cell)
 if (root / "FY10.html").is_file():
     check("FY10: the long card titles of the built page carry soft hyphens", "Liu\u00adku\u00adkit\u00adka\u00adker\u00adtoi\u00admen" in (root / "FY10.html").read_text())
-check("pages were checked", pages > 0)
+check("pages were checked", pages > 0)   # the chemistry ones too, once a chapter is published
 print(f"{pages} pages, {fails} failure(s)"); sys.exit(1 if fails else 0)

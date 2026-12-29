@@ -3,7 +3,7 @@
     "otsikko": [["intensity"], ["intensity-level"], ["combined-level"]],
     "ennuste": [],
     "testaa": [],
-    "intensiteetti": [],
+    "intensiteetti": [["intensity"], ["point-source", "left3"], ["sound-power", "left6"]],
     "kynnykset": [["hearing-threshold"], ["pain-threshold"], ["logarithmic", "left4"]],
     "taso": [["intensity-level"], ["intensity", "left3"], ["decibel", "left3"]],
     "erotus": [["intensity", "left2"], ["point-source", "left3"]],

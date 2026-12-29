@@ -77,8 +77,8 @@ def languages():
 
 
 def page_files(out):
-    """The pages as test_sims.py and check_layout.py walk them: <out>/*.html, then <out>/<lang>/*.html and <out>/ke/*.html (chemistry)."""
-    return sorted(out.glob("*.html")) + [f for lang in languages()[1:] + ["ke"] for f in sorted((out / lang).glob("*.html"))]
+    """The pages as test_sims.py and check_layout.py walk them: <out>/*.html, then <out>/<lang>/*.html, then the chemistry pages <out>/ke/ and <out>/<lang>/ke/."""
+    return sorted(out.glob("*.html")) + [f for lang in languages()[1:] + ["ke"] + [f"{l}/ke" for l in languages()[1:]] for f in sorted((out / lang).glob("*.html"))]
 
 
 def universe(kind, root=ROOT):

@@ -1,7 +1,7 @@
 {"slides": {
   "otsikko": [["electric-current"], ["voltage"], ["resistance"]],
   "ennuste": [["terminal-voltage"]],
-  "suureet": [],
+  "suureet": [["electric-current"], ["voltage"], ["resistance"], ["in-series", "left4"], ["in-parallel", "left4"]],
   "kytkennat": [["in-series"], ["in-parallel", "left3"]],
   "simulaatio": [["in-series"], ["in-parallel"]],
   "teho": [["power", "left5"], ["in-series", "left5"], ["in-parallel", "left5"]],

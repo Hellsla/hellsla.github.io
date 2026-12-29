@@ -3,7 +3,7 @@
     "otsikko": [["model"], ["order-of-magnitude"], ["power-of-ten"], ["fundamental-interaction"]],
     "herate": [["diameter"], ["universe"], ["model", "left3"], ["measurement", "left3"]],
     "malli": [["model"], ["prediction", "left3"], ["disprove", "left3"], ["measurement-result", "left5"]],
-    "kymmenpotenssi": [["scientific-notation"]],
+    "kymmenpotenssi": [["scientific-notation"], ["exponent", "left3"]],
     "suuruusluokka": [["order-of-magnitude"], ["power-of-ten"]],
     "pysahdy": [["order-of-magnitude"]],
     "zoomaus": [["proton"], ["universe"]],

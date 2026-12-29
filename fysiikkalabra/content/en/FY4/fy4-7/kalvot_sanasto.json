@@ -4,7 +4,7 @@
     "ramppi-sim": [["kinetic-energy"], ["potential-energy"]],
     "ennuste": [["initial-speed"], ["friction"], ["air-resistance"]],
     "energiat": [["kinetic-energy"], ["potential-energy", "left2"], ["zero-level", "left2"], ["mechanical-energy", "left3"]],
-    "kaavat": [["potential-energy"], ["kinetic-energy", "k"]],
+    "kaavat": [["potential-energy"], ["zero-level", "left5"], ["kinetic-energy", "k"]],
     "massa": [["friction"], ["air-resistance"], ["mass"]],
     "nelio": [["kinetic-energy"], ["mass"], ["speed-magnitude"]],
     "liikenne": [["speed-magnitude"], ["kinetic-energy", "right2"]],

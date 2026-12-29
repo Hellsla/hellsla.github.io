@@ -1,7 +1,7 @@
 # FY4: sanastopalkki EN+FI-kalvoille (työjono 122)
 
 Opettaja 2026-12-28: "haluan sanastopalkin vain noihin en+fi kursseihin", "Kaikkiin lukuihin" (B 1125).
-Palkki lisättiin FY4:n 15 lukuun (fy4-1, 2 ja 5–17; fy4-4:ssä se oli jo). Suomen- ja englanninkieliset esitykset,
+Palkki lisättiin FY4:n 16 lukuun (fy4-1–3 ja 5–17; fy4-4:ssä se oli jo). Suomen- ja englanninkieliset esitykset,
 kuvat, koodi ja tyylit ovat ennallaan.
 
 ## Tiedostot
@@ -10,6 +10,7 @@ kuvat, koodi ja tyylit ovat ennallaan.
 - `termit.md`: kalvo, askel, englanti, suomi ja lähdetiedosto.
 
 ## Luvut
+Ensimmäinen erä (15 lukua, ilman fy4-3:a):
 - 226 kalvoa, palkki 225:llä; 644 termiriviä, 107 eri termiä.
 - `sanasto.json`: 93 uutta termiä tiedoston lopussa yhtenä lohkona; vanhoja ei muutettu.
 - Termejä kalvoa kohti keskimäärin 2,6–3,1, enintään 4.
@@ -55,3 +56,10 @@ Sanaparit ovat luettavia. Korjaus vaatisi tyylimuutoksen.
 | floating – kelluminen, sinking – uppoaminen | teksti käyttää enimmäkseen verbejä float ja sink |
 | meet – kohdata | verbi, ei suure |
 | maximum static friction – lähtökitka | sivusto käyttää myös muotoa "täysin kehittynyt lepokitka" |
+
+## fy4-3 lisätty jälkikäteen
+Luku jäi ensimmäisestä erästä pois, koska luvut poimittiin `kalvot_enfi.json`-tiedoston perusteella, eikä fy4-3:lla
+sellaista ole. Sillä on silti EN+FI-esitys (`BILINGUAL` tiedostossa `oppituntikalvot.py`).
+- 16 kalvoa, palkki jokaisella. Uudet termit: rolling resistance – vierimisvastus, contact force – kosketusvoima,
+  magnitude – suuruus. Ajatusviivaa ei jäänyt yksin rivin lopussa.
+- `test_oppituntikalvot.py --deck fy4-3`: 796 läpi, 0 virhettä; `check_i18n.py --lesson fy4-3`: 0 virhettä.

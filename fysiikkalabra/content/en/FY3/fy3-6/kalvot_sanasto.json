@@ -4,7 +4,7 @@
     "ennuste": [["quantity-of-heat"], ["temperature"]],
     "ominais": [["spec-heat"]],
     "ranta": [],
-    "kaava": [],
+    "kaava": [["quantity-of-heat"], ["state-of-matter"], ["spec-heat", "left3"], ["temperature", "left3"]],
     "verrannollisuus": [["mass", "right3"], ["quantity-of-heat", "right3"]],
     "lampokapasiteetti": [["heat-capacity", "right1"], ["spec-heat", "right6"]],
     "virhe": [["temperature", "left4"]],

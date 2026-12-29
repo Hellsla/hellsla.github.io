@@ -6,7 +6,7 @@
     "koe": [["volume"], ["pressure", "left3"], ["temperature", "left2"]],
     "nollapiste": [["absolute-zero"], ["kinetic-energy", "left2"], ["extrapolation", "left3"]],
     "pisteet": [["measurement-uncertainty", "left2"]],
-    "kaava": [],
+    "kaava": [["dilute-gas"], ["pressure"], ["extrapolation", "left4"], ["slope", "left6"]],
     "epavarmuus": [["uncertainty"]],
     "tarkkuus": [["uncertainty"], ["slope", "left5"]],
     "esim": [["absolute-zero"], ["uncertainty"]],
