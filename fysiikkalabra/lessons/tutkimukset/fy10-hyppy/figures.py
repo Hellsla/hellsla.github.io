@@ -2,12 +2,14 @@
 figures fy10-hyppy` writes them into investigation.md. Forces are red and acceleration orange (fbd.py, teacher's rule:
 force, velocity and acceleration always in different colours). The force–time graph is a model shape only: no
 numbers, no measured or invented data points."""
-import math
+import math, pathlib, sys
 from figlib import Fig, Axes, INK, MUTED, WHITE, GLASS, ALUMINIUM, METAL_EDGE, IRON, SAND, SAND_DARK, SAND_LIGHT, GRAIN, \
     COLD, COLD_LIGHT, HEAT_LIGHT, n
 from fbd import FBD, ground
 import herolib as H
 from herolib import grad
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "FY10"))
+import people
 
 
 # --- the model shape of the force–time curve, N/G against t (time unit 1 s, g cancels: see model()) -----------------
@@ -77,20 +79,6 @@ def curve(t):
 
 # --- figures ---------------------------------------------------------------------------------------------------------
 
-def jumper(f, x, yfeet, shirt=COLD, trousers=INK, sc=1.0):
-    """herolib.person with the hands on the hips (the O procedure: no arm swing), elbows out."""
-    s = sc
-    f.path(f"M{n(x - 26 * s)},{n(yfeet)} L{n(x - 20 * s)},{n(yfeet - 150 * s)} H{n(x + 20 * s)} L{n(x + 26 * s)},{n(yfeet)} H{n(x + 6 * s)} L{n(x)},{n(yfeet - 100 * s)} L{n(x - 6 * s)},{n(yfeet)} Z", trousers)
-    for sgn in (-1, 1):
-        f.path(f"M{n(x + sgn * 28 * s)},{n(yfeet - 236 * s)} L{n(x + sgn * 66 * s)},{n(yfeet - 196 * s)} L{n(x + sgn * 34 * s)},{n(yfeet - 154 * s)}",
-               stroke=shirt, w=22 * s, extra='stroke-linecap="round" stroke-linejoin="round"')
-    f.path(f"M{n(x - 34 * s)},{n(yfeet - 140 * s)} Q{n(x - 38 * s)},{n(yfeet - 250 * s)} {n(x)},{n(yfeet - 256 * s)} Q{n(x + 38 * s)},{n(yfeet - 250 * s)} {n(x + 34 * s)},{n(yfeet - 140 * s)} Z", shirt)
-    for sgn in (-1, 1): f.circle(x + sgn * 32 * s, yfeet - 154 * s, 11 * s, SAND_LIGHT)
-    f.rect(x - 9 * s, yfeet - 276 * s, 18 * s, 24 * s, SAND_LIGHT)
-    f.circle(x, yfeet - 296 * s, 30 * s, SAND_LIGHT)
-    f.path(f"M{n(x - 31 * s)},{n(yfeet - 296 * s)} Q{n(x - 30 * s)},{n(yfeet - 332 * s)} {n(x)},{n(yfeet - 330 * s)} Q{n(x + 32 * s)},{n(yfeet - 330 * s)} {n(x + 31 * s)},{n(yfeet - 300 * s)} Q{n(x + 6 * s)},{n(yfeet - 312 * s)} {n(x - 31 * s)},{n(yfeet - 296 * s)} Z", INK)
-
-
 def hero():
     """The opening illustration: a student in mid-air above a force plate, hands on the hips, the plate wired to a laptop that
     shows empty axes: the curve is what the students predict in Ennusta."""
@@ -106,7 +94,10 @@ def hero():
     f.rect(342, 472, 276, 6, METAL_EDGE, None, rx=2)
     f.add(f'<ellipse cx="480" cy="465" rx="62" ry="7" fill="{INK}" fill-opacity="0.18"/>')
     # the jumper in mid-air, feet clearly above the plate
-    jumper(f, 480, 400, sc=1.05)
+    # hands on the hips, knees a little bent, the soles clear of the plate (the people of fy10-aanennopeus)
+    f.add(people.front(480, 402, 340, people.look(skin="tan", hair="brown", style="pony", shirt="blue", collar=False),
+                       arms=[((-52, -370), (-104, -316), (-54, -268), 30), ((52, -370), (104, -316), (54, -268), 150)],
+                       legs=[((-22, -250), (-38, -146), (-30, -36)), ((22, -250), (38, -146), (30, -36))], mouth="open", outline=2.6))
     # a few faint speed lines below the feet: moving up
     for dx, L in ((-28, 34), (0, 46), (28, 34)):
         f.path(f"M{480 + dx},{414} v{L}", stroke=MUTED, w=2.5, extra='stroke-linecap="round" stroke-opacity="0.5"')

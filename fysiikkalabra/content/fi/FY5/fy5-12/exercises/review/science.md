@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3cfab5d5d1af1002
+CONTENT-HASH: c386c25745bef1d1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review, round 2: only the packet's diff was judged, each change in the context of its task and solution.
-- L3-02 (earlier Blocking): settled. The two figures are now justified by the speed 24 cm/s and the frequency difference 4,0 Hz, which are the limiting data.
-- L3-02: 24/(14,0 − 10,0) = 6,0 cm; ratios 2,5 and 3,5, and 3,0 at 12 Hz; no other rest frequency between them. Task, solution and key agree.
-- L2-05: Δx = 1,25 m / 5 = 0,250 m, f = 680 Hz; the signed difference d − 2x changes by one wavelength between neighbouring minima, also across the midpoint.
-- L3-05: 4,2122 − 4,0128 = 0,1994 m, 852,6 Hz; 5,3217 − 4,7223 = 0,5994 m, 850,9 Hz.
-- answers.py: only a comment changed.
-- Hash 3cfab5d5d1af1002 at the start and the end.
+- Delta: only the changed model answer of L3-04 c) was judged, in the context of the whole task and solution.
+- Path difference 1,00 m: half a wavelength at 170 Hz (wavelength 2,00 m), 1,5 wavelengths at 510 Hz (0,667 m), one wavelength at 340 Hz. The new sentences are right and remove the earlier error.
+- Key 340 Hz recomputed: 340 m/s : 1,00 m.
+- The headphone paragraph (inverted wave, path difference near zero) is consistent with it.
+- Hash c386c25745bef1d1 at the start and the end.

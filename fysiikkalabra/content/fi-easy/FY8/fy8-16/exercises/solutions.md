@@ -486,7 +486,7 @@ $v = c\,z = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}035253 = 10\,569\,\text{
 b) $H_0 = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 c) $d = \dfrac{v}{H_0} = \dfrac{10\,569\,\text{km/s}}{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 146{,}8\,\text{Mpc}$
 
-**Vastaus:** $1{,}47 \cdot 10^{2}\,\text{Mpc}$ eli noin $147\,\text{Mpc}$, kolme merkitsevää numeroa kuten aallonpituuksissa $434{,}0\,\text{nm}$ ja $449{,}3\,\text{nm}$. Samalla $z = 0{,}0353$, $v = 1{,}06 \cdot 10^{4}\,\text{km/s}$ ja $H_0 = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+**Vastaus:** $1{,}47 \cdot 10^{2}\,\text{Mpc}$ eli noin $147\,\text{Mpc}$, kolme merkitsevää numeroa kuten aallonpituuksien erotuksessa $15{,}3\,\text{nm}$. Samalla $z = 0{,}0353$, $v = 1{,}06 \cdot 10^{4}\,\text{km/s}$ ja $H_0 = 72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 **Järkevyys:** Punasiirtymä $0{,}035$ on alle $0{,}1$, joten yhtälö $v = c\,z$ pätee. Nopeus $10\,569\,\text{km/s}$ on noin $3{,}5\,\%$ valon nopeudesta. Etäisyys $147\,\text{Mpc}$ on kuvan pisteiden $120\,\text{Mpc}$ ja $160\,\text{Mpc}$ välissä, ja niiden nopeudet $8300\,\text{km/s}$ ja $11\,900\,\text{km/s}$ ovat nopeuden $10\,569\,\text{km/s}$ molemmin puolin. Tarkistus kertomalla: $72{,}0 \cdot 146{,}8 = 10\,570\,\text{km/s}$.
 

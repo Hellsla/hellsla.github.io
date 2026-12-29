@@ -1,0 +1,21 @@
+{
+  "slides": {
+    "otsikko": [["tangent"], ["period-kierrosaika"], ["path-speed"]],
+    "kiekko": [],
+    "ennuste": [["anticlockwise"], ["tangent", "left3"]],
+    "katkaise": [],
+    "ympyraliike": [["uniform-circular-motion"], ["speed-magnitude"], ["velocity", "left2"], ["tangent", "left2"]],
+    "kiihtyvyys": [["velocity"], ["accelerated-motion", "left2"], ["net-force", "left3"]],
+    "naru": [],
+    "auto": [["static-friction", "right2"]],
+    "satelliitti": [["gravitational-force", "right2"]],
+    "ratanopeus": [["period-kierrosaika"], ["path-speed"], ["rotation-frequency", "left2"]],
+    "reunalla": [["path-speed"]],
+    "kaksisade": [["period-kierrosaika"]],
+    "esim1": [["period-kierrosaika"], ["path-speed"]],
+    "ratk1": [["period-kierrosaika", "left3"], ["frequency", "left3"], ["uniform-circular-motion", "left5"]],
+    "sade": [["period-kierrosaika"], ["path-speed"]],
+    "esim2": [["speed-magnitude"]],
+    "ratk2": [["period-kierrosaika", "left2"], ["path-speed", "left2"]]
+  }
+}

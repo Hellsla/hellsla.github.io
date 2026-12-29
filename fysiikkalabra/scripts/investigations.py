@@ -68,8 +68,9 @@ def content_hash(iid, lang=i18n.SOURCE, read=None):
     if b is not None: h.update(b"figures.py\0" + b + b"\0")
     import figimage
     for ref in courses.pic_refs_in([get(folder(iid, lang) / n) or "" for n in TEXTS]):   # the pictures of the module's own figures (pics/fy10/ for fy10-*; scripts/figimage.py): their bytes are in the hash
-        f = courses.pic_source(ref)
-        if ref.startswith(f"pics/{iid.split('-')[0]}/") and figimage.is_base(ref) and f.is_file(): h.update(ref.encode() + b"\0" + f.read_bytes() + b"\0")
+        if not ref.startswith(f"pics/{iid.split('-')[0]}/"): continue
+        b = figimage.hashed_bytes(ref, read)
+        if b is not None: h.update(ref.encode() + b"\0" + b + b"\0")
     return h.hexdigest()[:16]
 
 

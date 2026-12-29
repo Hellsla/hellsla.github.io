@@ -140,7 +140,7 @@
     {
       "id": "fy3-12-L1-09",
       "level": 1,
-      "text": "The wall of a log cabin is made of pine as a single layer of logs. The area of the wall is $10\\,\\text{m}^2$ and its thickness is $d = 0.20\\,\\text{m}$. The U-value of the wall is given by $U = \\dfrac{\\lambda}{d}$, where $\\lambda$ is the thermal conductivity of the material. It is $20\\,{}^\\circ\\text{C}$ in the cabin and $-10\\,{}^\\circ\\text{C}$ outdoors.\n\nLook up the thermal conductivity of pine in the MAFY table (mafytaulukot.fi). How large is the thermal power conducted out through the wall?",
+      "text": "The wall of a log cabin is made of pine as a single layer of logs. The area of the wall is $10\\,\\text{m}^2$ and its thickness is $d = 0.20\\,\\text{m}$. The U-value of the wall is estimated with $U = \\dfrac{\\lambda}{d}$, where $\\lambda$ is the thermal conductivity of the material. The formula leaves out the thermal resistance at the wall's surfaces, so the real U-value is slightly smaller. It is $20\\,{}^\\circ\\text{C}$ in the cabin and $-10\\,{}^\\circ\\text{C}$ outdoors.\n\nLook up the thermal conductivity of pine in the MAFY table (mafytaulukot.fi). How large is the thermal power conducted out through the wall?",
       "lookup": "MAFY",
       "answer": 210,
       "unit": "W",

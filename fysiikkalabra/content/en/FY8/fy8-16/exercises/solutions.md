@@ -504,7 +504,7 @@ $v = c\,z = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.035253 = 10\,569\,\text{km/s
 b) $H_0 = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$
 c) $d = \dfrac{v}{H_0} = \dfrac{10\,569\,\text{km/s}}{72.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 146.8\,\text{Mpc}$
 
-**Answer:** $1.47 \cdot 10^{2}\,\text{Mpc}$, about $147\,\text{Mpc}$, three significant figures, as in the wavelengths $434.0\,\text{nm}$ and $449.3\,\text{nm}$. Along the way $z = 0.0353$, $v = 1.06 \cdot 10^{4}\,\text{km/s}$ and $H_0 = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+**Answer:** $1.47 \cdot 10^{2}\,\text{Mpc}$, about $147\,\text{Mpc}$, three significant figures, as in the difference of the wavelengths, $15.3\,\text{nm}$. Along the way $z = 0.0353$, $v = 1.06 \cdot 10^{4}\,\text{km/s}$ and $H_0 = 72.0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 **Reasonableness:** The redshift $0.035$ is below $0.1$, so the formula $v = c\,z$ holds. The speed $10\,569\,\text{km/s}$ is about $3.5\,\%$ of the speed of light. The distance $147\,\text{Mpc}$ lies between the points $120\,\text{Mpc}$ and $160\,\text{Mpc}$ of the figure, whose speeds $8300\,\text{km/s}$ and $11\,900\,\text{km/s}$ are on either side of $10\,569\,\text{km/s}$. Check by multiplying: $72.0 \cdot 146.8 = 10\,570\,\text{km/s}$.
 

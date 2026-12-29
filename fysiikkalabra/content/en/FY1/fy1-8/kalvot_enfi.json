@@ -1,0 +1,14 @@
+{
+ "slides": {
+  "tutkimus": {
+   "cols": "c73"
+  },
+  "suunnittelu": {
+   "cols": "c64"
+  },
+  "raportti": {
+   "cols": "c46",
+   "class": "tight"
+  }
+ }
+}

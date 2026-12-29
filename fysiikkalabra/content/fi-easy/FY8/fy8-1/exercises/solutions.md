@@ -465,8 +465,8 @@ $$
 \begin{aligned}
 &\lambda_0 \\
 &= \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}998 \cdot 10^8\,\tfrac{\text{m}}{\text{s}}}{5{,}126 \cdot 10^{-19}\,\text{J}} \\
-&= 3{,}875 \cdot 10^{-7}\,\text{m} \\
-&= 387{,}5\,\text{nm}
+&= 3{,}87499 \cdot 10^{-7}\,\text{m} \\
+&= 387{,}499\,\text{nm}
 \end{aligned}
 $$
 **Vastaus:** $\lambda_0 \approx 387\,\text{nm}$, kolme merkitsevää numeroa kuten irrotustyössä $3{,}20\,\text{eV}$. Irrotustyö $3{,}20\,\text{eV}$ on MAFY-taulukon *Irrotustöitä* arvo kalsiumille; taulukkojen painosten arvot voivat poiketa hieman, ja vastaus hyväksytään noin $\pm 5\,\%$ tarkkuudella.

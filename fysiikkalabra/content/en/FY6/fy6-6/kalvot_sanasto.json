@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["electric-power"], ["joules-law"], ["in-series"], ["in-parallel"]],
+    "herata": [["resistance-wire"], ["electric-current-sahkovirta"]],
+    "sahkoteho": [["electric-power"], ["electrical-energy"]],
+    "kolme": [["resistance"], ["ohms-law"]],
+    "joule": [["internal-energy"], ["series-connection", "left3"], ["parallel-connection", "left4"]],
+    "ennuste1": [["in-series"]],
+    "koe1": [["in-series"], ["power"]],
+    "ennuste2": [["in-parallel"]],
+    "koe2": [["in-parallel"]],
+    "jako": [["in-series"], ["power"], ["in-parallel", "left2"]],
+    "virhe": [["in-series"], ["source-voltage", "left3"], ["power"]],
+    "esim1": [["in-parallel"], ["resistor"]],
+    "ratk1": [["power", "left1"], ["electrical-energy", "left4"]],
+    "tasaantuu": [["max-power", "left3"]],
+    "paahdin": [["power"], ["resistance-wire", "right3"]]
+  }
+}

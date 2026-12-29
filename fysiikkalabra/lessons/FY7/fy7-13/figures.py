@@ -255,7 +255,7 @@ def geometry():
     f.tex(F1[0] + 14, F1[1] - 26, r"\Delta s = d\sin\theta", "start")
     # d beside the wall
     dim(f, xs - 16, ya, xs - 16, yb)
-    f.tex(xs - 26, (ya + yb) / 2, r"d", "end", w=26, bg=True)
+    f.tex(xs - 26, (ya + yb) / 2 + 20, r"d", "end", w=26)    # between the two incoming rays
     f.tex(xs, 338, r"\text{hila}", "middle")
     f.tex(588, 330, r"\text{kohti varjostinta}", "end")
     return f.svg()

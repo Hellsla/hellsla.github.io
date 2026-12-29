@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["right-hand-rule"], ["magnetic-field"], ["coil"]],
+    "ennuste": [["electric-current-sahkovirta"], ["magnetic-field"]],
+    "kentta": [["electric-current-sahkovirta"], ["field-line", "left2"], ["concentric-circles", "left2"]],
+    "neulat": [["field-line", "right1"], ["charge", "right2"]],
+    "saanto": [["right-hand-rule"], ["field-line", "left2"]],
+    "alaspain": [["electric-current-sahkovirta"]],
+    "johdin": [["flux-density"], ["current-wire"]],
+    "esim1": [["flux-density"], ["electric-current-sahkovirta"]],
+    "ratk1": [["right-hand-rule", "left5"]],
+    "kaami": [["coil"], ["uniform-field"], ["north-pole", "left4"]],
+    "kaamikaava": [["coil"], ["turn-density", "left6"]],
+    "esim2": [["coil"], ["flux-density"]],
+    "ratk2": [["coil"]],
+    "venytys": [["coil"]],
+    "sahkomagneetti": [["electromagnet"], ["iron-core", "right1"], ["coil", "right1"]]
+  }
+}

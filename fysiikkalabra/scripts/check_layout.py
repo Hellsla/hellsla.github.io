@@ -83,8 +83,8 @@ def group(key):
     """The file a page's rows live in: its course (fy4-3, en/fy4-3, FY4-sovella, FY4-koe -> FY4), else the first part of
     its id (tvt-kulmakerroin -> tvt)."""
     page = key.split("/")[-1]
-    m = re.match(r"(?i)fy(\d+)\b", page)
-    return f"FY{m.group(1)}" if m else page.split("-")[0]
+    m = re.match(r"(?i)(fy|ke)(\d+)\b", page)
+    return f"{m.group(1).upper()}{m.group(2)}" if m else page.split("-")[0]
 
 
 def read_known(path):
@@ -441,7 +441,7 @@ STUDY = """() => { const out = [], gs = [...document.querySelectorAll('details.s
 bad = 0
 with sync_playwright() as pw:
     b = launch(pw)
-    for page_file in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] for f in sorted((OUT / lang).glob("*.html"))]:   # site/<lang>/ too
+    for page_file in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] + ["ke"] for f in sorted((OUT / lang).glob("*.html"))]:   # site/<lang>/ too
         lid = page_file.stem
         if only and lid not in only: continue
         if lid == "index" or "-" not in lid: continue

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a53e15f6c25d6727
+CONTENT-HASH: bb33328d51a06bf7
 
 Round: 1
 
@@ -8,5 +8,7 @@ Round: 1
 ## Polish
 
 ## Checked
-- Delta: microwave-photon principle and answer now claim only that one photon does not ionise; clear.
-- L2-05 check uses unrounded values (14,37 % : 3,162 = 4,5 %).
+- Delta, L2-09 Vastaus (solutions.md:539): the unit min⁻¹ matches the task's answer unit and is explained in clear words ("pulsseja minuutissa"), so an S2 student can connect it to the question and to the "pulssia/min" of the steps.
+- The value 140, the accepted 141,4 and the reason for two significant figures are unchanged; the calculation and Järkevyys still agree.
+- Finnish of the changed sentence is correct.
+- Hash identical at start and end.

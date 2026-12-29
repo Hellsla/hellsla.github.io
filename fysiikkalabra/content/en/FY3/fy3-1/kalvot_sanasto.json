@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["force"], ["force-meter"], ["mass"], ["weight"]],
+    "ennuste": [["mass"], ["weight"]],
+    "omena": [["interaction", "right3"], ["force", "right3"]],
+    "voima": [["force"], ["interaction"], ["newton", "left2"], ["weight", "left4"]],
+    "mittari": [["force-meter"], ["spring"], ["extension"], ["directly-proportional", "left2"]],
+    "venyma": [["force"], ["spring"], ["extension", "left3"]],
+    "kuvaaja": [["extension"], ["directly-proportional", "g1"]],
+    "massa-paino": [["mass"], ["weight", "left2"], ["force-meter", "left3"]],
+    "kiloa": [["mass", "left2"], ["weight", "left3"]],
+    "paino": [["weight"], ["mass"], ["free-fall-acceleration", "left3"]],
+    "simulaatio": [],
+    "suorat": [["weight"], ["mass"]],
+    "esim1": [["mass"], ["weight"]],
+    "ratk1": [["mass", "left3"], ["free-fall-acceleration"]],
+    "asema": [["weight"]],
+    "yhteenveto": [["mass"], ["weight"], ["interaction"]]
+  }
+}

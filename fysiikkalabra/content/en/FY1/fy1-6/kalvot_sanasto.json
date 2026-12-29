@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["free-fall"], ["free-fall-acceleration"]],
+    "herate": [["feather"], ["hammer"]],
+    "pudotus": [["free-fall"], ["air-resistance"], ["from-rest", "left2"], ["accelerate", "left3"]],
+    "pysahdy-nopeus": [["from-rest"]],
+    "kiihtyvyys": [["acceleration"], ["free-fall-acceleration", "left2"]],
+    "massa": [["mass"], ["free-fall"], ["air-resistance"], ["acceleration"]],
+    "pysahdy-hoyhen": [["free-fall"], ["feather"], ["air-resistance", "g1"]],
+    "kaava": [["from-rest", "left2"], ["free-fall-acceleration", "left4"], ["air-resistance", "left5"]],
+    "kuvaaja": [["from-rest"], ["origin"], ["slope", "left2"]],
+    "simulaatio": [["object"]],
+    "pysahdy-ei-levosta": [["from-rest"], ["air-resistance"]],
+    "esim1": [["from-rest"], ["air-resistance"]],
+    "ratk1": [],
+    "pomppu": [["acceleration"], ["time-interval", "right1"], ["accelerate", "right2"]],
+    "virhekasitys": [["air-resistance"], ["from-rest", "left3"]]
+  }
+}

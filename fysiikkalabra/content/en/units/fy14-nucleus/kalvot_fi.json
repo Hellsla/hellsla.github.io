@@ -1,0 +1,424 @@
+{
+ "title": "Ytimen rakenne: isotoopit ja merkinnät",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 2.1",
+   "fig": "fy14-nucleus/hero",
+   "keys": [
+    "**Nukleonit**, **isotoopit** ja ytimen merkintä",
+    "**Vahva vuorovaikutus**",
+    "Miksi **raskaissa ytimissä** on ylimääräisiä neutroneja"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Siemen stadionilla",
+   "left": [
+    {
+     "p": "Kuvittele atomi $100\\,\\text{m}$ leveäksi stadioniksi. Sen **ydin** on muutaman millimetrin siemen, jossa on melkein koko massa.",
+     "f": false
+    },
+    {
+     "fig": "fy14-nucleus/hero",
+     "f": false
+    },
+    {
+     "p": "**Mikä voisi pitää ytimen protonit koossa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Protonit ovat positiivisia ja hylkivät toisiaan. Kerää ensimmäiset ajatukset ja jätä ne auki."
+  },
+  {
+   "type": "tilanne",
+   "id": "inside",
+   "title": "Atomin sisällä",
+   "left": [
+    {
+     "fig": "kalvo/particles",
+     "f": false
+    },
+    {
+     "p": "**Ydin** koostuu **protoneista** ja **neutroneista**, **nukleoneista**. Sen ympärillä on **elektroneja**.",
+     "f": false
+    },
+    {
+     "p": "Miksi melkein koko massa on ytimessä?",
+     "f": "g1"
+    },
+    {
+     "p": "Protoni on $1836$ kertaa niin painava kuin elektroni. ($1\\,\\text{u}$ on **atomimassayksikkö**.)",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "1 u on atomimassayksikkö, 1,661·10⁻²⁷ kg. Rutherford 1911: ydin; Chadwick 1932: neutroni."
+  },
+  {
+   "type": "ennusta",
+   "id": "neutron-predict",
+   "title": "Lisää yksi neutroni",
+   "left": [
+    {
+     "p": "Vety-1:n ydin on pelkkä protoni. Lisäät yhden neutronin. Mitä sinulla nyt on?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/addn",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Heliumydin: siinä on kaksi hiukkasta."
+      },
+      {
+       "text": "Raskaampi vetyydin: yhä yksi protoni.",
+       "right": true
+      },
+      {
+       "text": "Vety ilman varausta: neutroni kumoaa sen."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Protonien määrä ratkaisee, mikä alkuaine on.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "notation",
+   "title": "Ytimen merkintä",
+   "left": [
+    {
+     "p": "**Järjestysluku** $Z$: protonit. Se ratkaisee alkuaineen.",
+     "f": false
+    },
+    {
+     "p": "**Neutroniluku** $N$: neutronit.",
+     "f": "g1"
+    },
+    {
+     "p": "**Massaluku** $A = Z + N$: kaikki nukleonit.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/notation",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Massaluku on lukumäärä, ei massa. Kemiallinen merkki ja Z kuuluvat yhteen, joten Z jätetään joskus pois: hiili-14."
+  },
+  {
+   "type": "teoria",
+   "id": "isotopes",
+   "title": "Vedyn isotoopit",
+   "left": [
+    {
+     "fig": "kalvo/hydrogen",
+     "f": false
+    },
+    {
+     "p": "**Isotoopit**: sama alkuaine, sama $Z$, eri $N$.",
+     "f": false
+    },
+    {
+     "p": "Deuterium ja tritium ovat fuusioreaktorien polttoainetta.",
+     "f": "g1"
+    },
+    {
+     "p": "Tritium on **radioaktiivinen**, muut ovat **pysyviä**.",
+     "f": "g2"
+    },
+    {
+     "p": "Miksi sitä ei ole juuri lainkaan luonnossa? Puolet siitä hajoaa jokaisessa **puoliintumisajassa**, $12{,}3$ vuodessa.",
+     "f": "g3"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Maapallolla noin yksi vetyatomi 6400:sta on deuteriumia, joten jokaisessa vesilitrassa (L) on sitä."
+  },
+  {
+   "type": "ennusta",
+   "id": "glue-predict",
+   "title": "Mikä pitää sen koossa?",
+   "left": [
+    {
+     "p": "Protonit hylkivät toisiaan voimakkaasti. Miksi ydin pysyy koossa?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/repel",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Painovoima, joka on hyvin voimakas pienillä etäisyyksillä."
+      },
+      {
+       "text": "Erillinen vetävä voima, jolla on hyvin lyhyt kantama.",
+       "right": true
+      },
+      {
+       "text": "Neutronit kumoavat positiivisen varauksen."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Painovoima on noin $10^{36}$ kertaa hylkimistä heikompi.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "strong",
+   "title": "Vahva vuorovaikutus",
+   "left": [
+    {
+     "p": "Vetää yhteen mitkä tahansa kaksi **nukleonia**.",
+     "f": false
+    },
+    {
+     "p": "**Lyhyt kantama**: hiipuu noin $2{,}5\\,\\text{fm}$:iin mennessä.",
+     "f": "g1"
+    },
+    {
+     "p": "Alle noin $0{,}7\\,\\text{fm}$:n etäisyydellä se **hylkii**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Alle 0,7 fm:n etäisyydelle nukleoneja ei voi puristaa. 1 fm = 10⁻¹⁵ m."
+  },
+  {
+   "type": "ennusta",
+   "id": "heavy-predict",
+   "title": "Raskas ydin",
+   "left": [
+    {
+     "p": "Hiili-12:ssa on $N = Z$. Mitä odotat lyijy-208:lle, jossa $Z = 82$?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/heavy",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "$N = Z$: sääntö pätee kaikille ytimille."
+      },
+      {
+       "text": "$N > Z$: vetoa ilman hylkimistä.",
+       "right": true
+      },
+      {
+       "text": "$N < Z$: ydin pysyy kevyenä."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Seuraavat kalvot näyttävät sen.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "nz",
+   "title": "Pysyviä ytimiä",
+   "left": [
+    {
+     "p": "Laske lyijy-208:n $N$ ja $N/Z$.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/nz",
+     "f": false
+    },
+    {
+     "p": "$N = 208 - 82 = 126$ ja $N/Z = 1{,}54$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "oivalla",
+   "id": "reach",
+   "title": "Naapurit ja kaikki muut",
+   "left": [
+    {
+     "fig": "kalvo/reach",
+     "f": false
+    },
+    {
+     "p": "Kutakin nukleonia pitävät kiinni vain sen **lähimmät naapurit**.",
+     "f": false
+    },
+    {
+     "p": "Jokaista protonia työntävät **kaikki muut protonit**.",
+     "f": "g1"
+    },
+    {
+     "p": "Raskaat ytimet tarvitsevat ylimääräisiä **neutroneja**. Lyijyä raskaammista yksikään ei ole täysin pysyvä.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Kuinka tiheä ydin on?",
+   "left": [
+    {
+     "p": "Rauta-56, $^{56}_{26}\\text{Fe}$: $m = 9{,}29 \\cdot 10^{-26}\\,\\text{kg}$, $R = r_0 A^{1/3}$ ja $r_0 = 1{,}2\\,\\text{fm}$.",
+     "f": false
+    },
+    {
+     "p": "Määritä $Z$, $N$, säde ja tiheys.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/iron",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c64"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Ytimen tiheys",
+   "left": [
+    {
+     "math": "Z = 26,\\quad N = 56 - 26 = 30",
+     "f": false
+    },
+    {
+     "math": "R = 1{,}2\\,\\text{fm} \\cdot 56^{1/3} = 4{,}59\\,\\text{fm}",
+     "f": "g1"
+    },
+    {
+     "math": "\\rho = \\frac{m}{V} = \\frac{3m}{4\\pi R^3}",
+     "f": "g2"
+    },
+    {
+     "math": "\\rho = \\frac{3 \\cdot 9{,}29 \\cdot 10^{-26}\\,\\text{kg}}{4\\pi \\cdot (4{,}59 \\cdot 10^{-15}\\,\\text{m})^3} = 2{,}29 \\cdot 10^{17}\\,\\text{kg/m}^3",
+     "f": "g3"
+    },
+    {
+     "answer": "$R \\approx 4{,}6\\,\\text{fm}$ ja $\\rho \\approx 2 \\cdot 10^{17}\\,\\text{kg/m}^3$.",
+     "f": "g4"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/iron",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "cols": "c64",
+   "notes": "Tiheys yhdellä merkitsevällä numerolla: R = r₀A^(1/3) on vain arvio. Teelusikallisen (5 cm³) ydinainetta massa olisi noin 10¹² kg."
+  },
+  {
+   "type": "sovella",
+   "id": "find-error",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "p": "Opiskelija sanoo: ”Happi-17:ssä on $8$ protonia ja $17$ neutronia.”",
+     "f": false
+    },
+    {
+     "fig": "kalvo/o17",
+     "f": false
+    },
+    {
+     "p": "$17$ on **kaikkien nukleonien** määrä: $N = 17 - 8 = 9$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "same-a",
+   "title": "Ovatko nämä isotooppeja?",
+   "left": [
+    {
+     "p": "Ystäväsi sanoo, että tritium ja helium-3 ovat **isotooppeja**, koska molemmilla $A = 3$. Oletko samaa mieltä?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/the3",
+     "f": false
+    },
+    {
+     "p": "Et: $Z$ on $1$ ja $2$, joten ne ovat eri alkuaineita. Deuterium on tritiumin isotooppi.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Miksi ydin ei hajoa?",
+   "left": [
+    {
+     "p": "**Miksi ytimen protonit eivät lennä erilleen?** Kerro parillesi.",
+     "f": false
+    },
+    {
+     "fig": "fy14-nucleus/hero",
+     "f": false
+    },
+    {
+     "p": "**Vahva vuorovaikutus** vetää yhteen aivan lähekkäin olevia nukleoneja.",
+     "f": "g1"
+    },
+    {
+     "p": "Fuusiossa kahden ytimen on päästävä näin lähelle **sähköistä hylkimistä** vastaan.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

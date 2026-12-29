@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: aad13d55847483d8
+CONTENT-HASH: 95b233c0b6237328
 
 ## Blocking
 
 ## Polish
-- lesson.md:115 against L3-05 — the exercise now writes $\overline{p}_\text{e}$, the lesson still $\overline{p}_e$ — use the upright index in the lesson too.
 
 ## Checked
-- Delta review: L2 Compton table task, only the verb "siroaa" changed.
-- L3-04 e: the path is now "tunnistettavissa olevan raon kautta"; the solution says the fringes cannot form if each photon's slit is known. This is the lesson's statement and claims nothing about an unmeasured path.
-- L3-05: only the index changed; p = p′ + p_e, recomputed p_e = 1,575 · 10⁻²³ kg·m/s, key 1,57 · 10⁻²³ holds.
-- No answer or tolerance changed. Hash the same at start and end.
+- Round: 1.
+- Delta review: L2-06 answer reason and L3-05 intermediate value.
+- L2-06: own fit through the origin gives k = 2,4262 pm and 4,852 pm at 180°; the largest residual is 0,039 pm and the standard uncertainty of the result 0,020 pm, both as stated. Three figures fit.
+- L3-05: p_e = 1,57480 · 10⁻²³ kg·m/s, so 1,5748 is right and rounds to 1,57; the 1,575 in the reasonableness check is the same value.
+- Kinetic energies 850 eV and 854 eV hold; keys unchanged.
+- Hash the same at start and end.

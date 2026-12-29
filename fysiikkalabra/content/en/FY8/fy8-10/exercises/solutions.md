@@ -169,7 +169,7 @@ So a nucleus cannot be thought of as an energy store from which energy would be 
 
 \end{aligned}
 
-$$. The mass of the electron is thousandths of an atomic mass unit, so the energy is less than one megaelectronvolt, whereas the binding energies of nuclei range from megaelectronvolts to almost two thousand megaelectronvolts.
+$$. The mass of the electron is about half a thousandth of an atomic mass unit, so the energy is less than one megaelectronvolt, whereas the binding energies of nuclei range from megaelectronvolts to almost two thousand megaelectronvolts.
 
 ## fy8-10-L1-08
 **Asked:** what the greatest value of the binding energy per nucleon (nickel-62, iron-56 almost as great) tells us.
@@ -463,7 +463,7 @@ The wrong options come from common mistakes: dividing the mass defect by $931.5$
 Reasonableness: a binding energy per nucleon of $7.9\,\text{MeV}$ is typical of heavy nuclei, for which it is slightly smaller than the iron value of about $8.8\,\text{MeV}$, and the mass defect $1.674\,\text{u}$ is about $0.8\,\%$ of the mass of the atom.
 
 ## fy8-10-L3-01
-**Given:** $m({}^{4}\text{He}) = 4.002603\,\text{u}$, $m({}^{3}\text{He}) = 3.016029\,\text{u}$, $m_\text{n} = 1.008665\,\text{u}$, $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$, reference value $\tfrac{E_\text{B}}{A} = 7.07\,\text{MeV}$
+**Given:** $m({}^{4}\text{He}) = 4.002603\,\text{u}$, $m({}^{3}\text{He}) = 3.016029\,\text{u}$, $m_\text{n} = 1.008665\,\text{u}$, $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$
 
 **Asked:** the energy $E$ needed to remove a neutron, in megaelectronvolts
 
@@ -557,7 +557,7 @@ $$. Energy is released because helium-4 is much higher in the graph than deuteri
 
 **Answer:** $2.80 \cdot 10^{-12}\,\text{kg}$, three significant figures like the mass, the specific heat capacity and the change of temperature.
 
-**Reasonableness:** The change of mass is about three trillionths of the mass of the water, far below the precision of any balance. This is why the equivalence of mass and energy shows in practice only in nuclear reactions, where the mass defect is almost one per cent.
+**Reasonableness:** The change of mass is about three trillionths of the mass of the water, far below the precision of any balance. This is why the change of mass is noticed in practice only in nuclear reactions: in the fission of uranium the mass decreases by about $0.1\,\%$ and in the fusion of hydrogen into helium by about $0.7\,\%$.
 
 ## fy8-10-L3-04
 **Given:** the atomic masses and the $\tfrac{E_\text{B}}{A}$ values of the table, $m_\text{n} = 1.008665\,\text{u}$, $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$, $1\,\text{u} = 1.66054 \cdot 10^{-27}\,\text{kg}$, $1\,\text{MeV} = 1.602177 \cdot 10^{-13}\,\text{J}$, mass of the sample $m = 1.00\,\text{g}$
@@ -793,7 +793,7 @@ $$ is used up, so the share is $\dfrac{4.9 \cdot 10^{29}\,\text{kg}}{1.4 \cdot 1
 
 We assume that all the hydrogen is available (in reality only the core fuses, so the share of the hydrogen of the core is greater).
 
-In a billion years only $3.5\,\%$ of the supply is used up, so the power does not change much because of the decrease in hydrogen, and the assumption of constant power is reasonable over this time span. The decrease in mass because of radiation, $3.5 \cdot 10^{18}\,\text{kg}$, is only $1.8 \cdot 10^{-13}$ of the mass of the star.
+In a billion years only $3.5\,\%$ of the whole supply is used up. If all the hydrogen were available, the assumption of constant power would be reasonable. If only the core fuses, for example a tenth of the mass of the star, about $35\,\%$ of the hydrogen of the core is used up in the same time. The power then probably does not stay the same, so the assumption is only a rough estimate. The decrease in mass because of radiation, $3.5 \cdot 10^{18}\,\text{kg}$ in a year, is only $1.8 \cdot 10^{-13}$ of the mass of the star.
 
 ## fy8-10-L1-09
 **Given:** from the MAFY table (*Hiukkasten ominaisuuksia*) $m_\text{p} = 1.007\,276\,466\,621\,\text{u}$, $m_\text{n} = 1.008\,664\,915\,95\,\text{u}$ and $m_\text{d} = 2.013\,553\,2001\,\text{u}$; $1\,\text{u} = 931.5\,\tfrac{\text{MeV}}{c^2}$

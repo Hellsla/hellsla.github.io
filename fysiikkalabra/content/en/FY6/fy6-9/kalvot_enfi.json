@@ -1,0 +1,24 @@
+{
+ "slides": {
+  "akku": {
+   "cols": "c64"
+  },
+  "potentiaali": {
+   "cols": "c55"
+  },
+  "ennuste2": {
+   "cols": "c73"
+  },
+  "energia": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "pikalataus": {
+   "cols": "c64",
+   "class": "tight",
+   "side": [
+    "A greater part of the energy becomes internal energy."
+   ]
+  }
+ }
+}

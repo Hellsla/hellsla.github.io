@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["fringe-pattern"], ["wave-particle"], ["momentum"]],
+    "kysymys": [["photon"], ["slit"]],
+    "simulaatio": [],
+    "kertyminen": [["fringe-pattern", "left2"], ["probability", "left2"]],
+    "ennuste1": [["slit"]],
+    "dualismi": [["wave-particle"], ["probability", "left2"], ["intensity", "left2"]],
+    "ennuste2": [["slit"]],
+    "liikemaara": [["photon"], ["momentum"], ["planck-constant", "left3"], ["wavelength", "left3"]],
+    "kumpi": [["photon"], ["momentum"], ["wavelength"]],
+    "compton": [["compton-effect"], ["momentum"], ["wavelength", "left2"]],
+    "mallit": [["interference", "a"], ["diffraction", "a"], ["photoelectric-effect", "b"]],
+    "esim": [["wavelength"], ["momentum"], ["photon"]],
+    "ratk": [["momentum", "left1"], ["wavelength", "left1"]],
+    "tyonto": [["momentum"], ["reflection", "left4"]],
+    "laserit": [["photon"], ["frequency", "left3"]],
+    "lopuksi": [["fringe-pattern", "left2"], ["probability", "left4"]]
+  }
+}

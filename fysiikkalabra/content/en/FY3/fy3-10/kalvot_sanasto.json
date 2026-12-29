@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["amount-substance"], ["mole"], ["equation-of-state"], ["collision"]],
+    "ennuste": [["particle"], ["pressure"], ["temperature"]],
+    "punnitus": [["molar-mass"], ["mole", "left4"]],
+    "ainemaara": [["amount-substance"], ["mole"], ["particle"], ["molar-mass", "left4"]],
+    "vakio": [["amount-substance"]],
+    "tilanyhtalo": [["equation-of-state"], ["ideal-gas"], ["pressure", "left2"], ["amount-substance", "left2"]],
+    "malli": [["ideal-gas"], ["particle"], ["collision", "g1"], ["kinetic-energy", "left3"]],
+    "ennuste-paine": [["pressure"], ["temperature"], ["volume"]],
+    "verrannollisuus": [["pressure"]],
+    "kaksi-muutosta": [["pressure"], ["particle", "left4"]],
+    "simulaatio": [],
+    "esim": [["mole"], ["pressure"], ["temperature"]],
+    "ratk": [["ideal-gas", "left2"], ["amount-substance", "left5"]],
+    "virheet": [["pressure", "a"], ["amount-substance", "c"]],
+    "kuumailma": [["pressure"], ["amount-substance", "left3"]],
+    "yhteenveto": [["equation-of-state", "left1"], ["amount-substance", "left2"], ["collision", "left4"]]
+  }
+}

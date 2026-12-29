@@ -1,0 +1,16 @@
+{
+ "slides": {
+  "malli": {
+   "cols": "c64"
+  },
+  "ratk1": {
+   "class": "tight",
+   "side": [
+    "A hydrogen atom is about ${n:kk:2}\\cdot10^{4}$ times larger than a proton. The orders of magnitude differ by ${n:dn:1}$ powers of ten."
+   ]
+  },
+  "vuorovaikutukset": {
+   "cols": "c55"
+  }
+ }
+}

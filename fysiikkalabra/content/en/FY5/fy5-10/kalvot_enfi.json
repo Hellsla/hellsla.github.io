@@ -1,0 +1,18 @@
+{
+ "slides": {
+  "lajit": {
+   "cols": "c28"
+  },
+  "perusyhtalo": {
+   "cols": "c64",
+   "class": "tight"
+  },
+  "saanto": {
+   "cols": "c64"
+  },
+  "ennuste-kireys": {},
+  "kuvaajat": {
+   "cols": "c28"
+  }
+ }
+}

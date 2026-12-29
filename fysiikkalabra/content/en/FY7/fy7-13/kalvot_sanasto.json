@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["diffraction"], ["interference"], ["grating"]],
+    "ennuste": [["grating"]],
+    "simu": [["grating"]],
+    "diffraktio": [["diffraction"], ["interference"], ["coherent", "left4"]],
+    "young": [["coherent"], ["bright-fringe", "right2"], ["dark-fringe", "right3"], ["path-difference", "right2"]],
+    "hila": [["grating"], ["grating-spacing", "left2"]],
+    "hilayhtalo": [["path-difference", "left2"], ["grating-spacing", "left2"], ["diffraction-order", "left2"], ["wavelength", "left4"]],
+    "mittaus": [["grating-spacing"]],
+    "esim1": [["grating"], ["wavelength"]],
+    "ratk1": [["grating", "left4"]],
+    "esim2": [["central-maximum"], ["wavelength"]],
+    "ratk2": [["central-maximum"]],
+    "valkoinen": [["central-maximum", "left3"], ["spectrum", "left3"]],
+    "aallonpituus": [["wavelength"]],
+    "cd": [["interference"], ["wavelength", "right3"]]
+  }
+}

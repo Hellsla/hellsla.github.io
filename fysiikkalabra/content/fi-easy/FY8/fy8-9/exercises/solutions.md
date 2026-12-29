@@ -439,7 +439,7 @@ $$. Kohdan c) perusteella biologinen poistuminen pienentää kehon jodi-131-akti
 
 **Sijoitus:** Nettopulssit ovat $y_0 - B = 380 - 5 = 375$ ja $y_1 - B = 58 - 5 = 53$. Siis $T_{1/2} = \dfrac{200\,\text{s} \cdot 0{,}69315}{\ln \dfrac{375}{53}} = \dfrac{138{,}63\,\text{s}}{1{,}9567} = 70{,}85\,\text{s}$
 
-**Vastaus:** $70{,}9\,\text{s}$, kolme merkitsevää numeroa, koska pulssimäärät ovat annettuja arvoja ja tulosta käytetään vain noin $2\,\%$:n tarkkuudella.
+**Vastaus:** noin $71\,\text{s}$. Vastauksessa on kaksi merkitsevää numeroa kuten pulssimäärässä $58$. Myös $70{,}9$ käy. Pulssimäärä $58$ vaihtelee satunnaisesti noin $\sqrt{58} \approx 8$ pulssia. Siksi puoliintumisajan epävarmuus on noin $\pm 5\,\text{s}$.
 
 **Järkevyys:** Netto putosi $375 \to 53$, eli noin kolme puolitusta ($375 : 8 \approx 47$), joten $T_{1/2} \approx 200\,\text{s} : 2{,}8 \approx 71\,\text{s}$. Ilman taustan vähennystä saataisiin $\tfrac{200\,\text{s} \cdot 0{,}69315}{\ln \dfrac{380}{58}} = 73{,}7\,\text{s}$, liian pitkä aika, koska tausta ei hajoa.
 

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ac9d49c4a61d5146
+CONTENT-HASH: c053c50d23bab0e5
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] figure `hero`, aria-label — "a huge ring-shaped machine ... a grey ring-shaped vacuum vessel" repeats "ring-shaped" — the second could be "a grey vacuum vessel".
+- [Minor] figure `hero`, aria-label (carried over, not part of this change) — "ring-shaped" is repeated — the second could be "a grey vacuum vessel".
 
 ## Checked
-- Delta review of commit bf0cff288 (aria-label of one figure) only, not a full review. unit.md is identical to 81d865dcc apart from the aria-label, and no file under assets/pics/fy14 or assets/units/fy14 changed, so nothing visible changed; no new build or captures. The picture is byte-identical to the one I viewed in the 81d865dcc review (360 and 1280 px and the file at full size); the new description was read against it.
-- Figure `hero`: ring vessel, blue coils around it, central column, two pipes on the left, box with a tube on the right and five people all match the picture. My earlier polish item ("D-shaped") is resolved.
+- Delta review of this change only (work queue 117.2): the answer field unit label changed from LaTeX to plain text ("· 10⁶ m/s"). Not a full review.
+- Built page preview/en/fy14-big-machines.html; the supplied 390 and 1280 px captures of the changed task opened, plus my own 2x close-ups of the field at both widths.
+- Label matches the prompt's unit, no clipping or wrapping, sits between field and button; no horizontal overflow or KaTeX error.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -337,6 +337,9 @@ def check(code, lang=i18n.SOURCE, seen=None, warns=None):
             if kind == "graph" and "<svg" not in body: P("a graph part's solution shows the model graph (<svg data-fig> from figures.py)")
             for a in answer_list(p):
                 if not (isinstance(a, dict) and isinstance(a.get("value"), (int, float)) and "unit" in a): P("answer must be {value, unit[, tolerance]} or a list of them, each with its `name`")
+                else:
+                    import inquiry
+                    if inquiry.unit_error(a["unit"]): P(f"answer unit: {inquiry.unit_error(a['unit'])}")
             if isinstance(p.get("answer"), list) and len({a.get("name") for a in p["answer"] if isinstance(a, dict)}) != len(p["answer"]): P("each answer of a list needs its own `name`")
         if not own:
             if tid not in sols: W("no `## " + tid + "` in solutions.md")

@@ -1,0 +1,21 @@
+{
+ "slides": {
+  "vaiheet": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "ennuste-varjo": {
+   "cols": "c64"
+  },
+  "varjo": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "ratk1": {
+   "class": "tight",
+   "side": [
+    "${n:ex-a-abs:3}\\,\\text{m/s}^2$ upward"
+   ]
+  }
+ }
+}

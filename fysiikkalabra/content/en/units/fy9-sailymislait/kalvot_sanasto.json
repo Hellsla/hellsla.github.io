@@ -1,0 +1,18 @@
+{"slides": {
+  "otsikko": [["energy-conservation"], ["momentum"], ["impulse"]],
+  "ennuste": [["impulse"], ["mass"], ["speed-magnitude"]],
+  "energia": [["work-energy-principle"], ["work", "left3"], ["friction", "left3"], ["mechanical-energy", "left4"]],
+  "liikemaara": [["momentum"], ["impulse"]],
+  "tunnista": [],
+  "tyypit": [["momentum"], ["elastic-collision", "left2"], ["perfectly-inelastic", "left3"], ["internal-energy", "left3"]],
+  "simulaatio": [],
+  "pysahtyminen": [["reaction-distance"], ["braking-distance"], ["constant-velocity"]],
+  "virhe-sailyminen": [["momentum"], ["internal-energy"], ["kinetic-energy", "left3"]],
+  "virhe-yksikko": [["speed-magnitude"]],
+  "virhe-ehto": [["momentum"], ["impulse", "left2"], ["work-energy-principle", "left3"]],
+  "esim": [["friction"], ["internal-energy"]],
+  "ratk": [["mechanical-energy", "left1"], ["momentum", "left4"]],
+  "voimalat": [["potential-energy"], ["kinetic-energy", "left3"]],
+  "raketti": [["momentum", "left3"]],
+  "kooste": []
+}}

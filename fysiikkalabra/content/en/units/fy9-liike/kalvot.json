@@ -161,7 +161,8 @@
      "f": false
     },
     {
-     "p": "The **position increases** steadily, then the car stays where it is. The height of the line is position, not a hill."
+     "p": "The **position increases** steadily, then the car stays where it is. The height of the line is position, not a hill.",
+     "f": "v"
     },
     {
      "p": "Also remember: velocity is $\\Delta x : \\Delta t$, not $x : t$."
@@ -185,7 +186,8 @@
      "f": false
     },
     {
-     "p": "**The upper one.** Speed decreases when $\\overline{a}$ and $\\overline{v}$ point in **opposite directions**."
+     "p": "**The upper one.** Speed decreases when $\\overline{a}$ and $\\overline{v}$ point in **opposite directions**.",
+     "f": "v"
     },
     {
      "p": "The lower car speeds up, because the directions are the same."
@@ -209,7 +211,8 @@
      "f": false
     },
     {
-     "p": "**$g = 9.81\\,\\text{m/s}^2$ downwards**, during the whole flight."
+     "p": "**$g = 9.81\\,\\text{m/s}^2$ downwards**, during the whole flight.",
+     "f": "v"
     },
     {
      "p": "At the highest point only the vertical component of the velocity, $v_y$, is zero. The horizontal velocity stays the same."

@@ -73,7 +73,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa. Moni atomi lähettä
 **Kaava:** $$\begin{aligned} P &= AQ \\ A &= \dfrac{P}{Q} \\ A &= \lambda N \\ \lambda &= \dfrac{\ln 2}{T_{1/2}} \\ N &= \dfrac{A}{\lambda} \\ m &= N m_\text{Pu} \end{aligned}$$
 **Muunnokset:** $Q = 5{,}594 \cdot 10^{6} \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 8{,}961 \cdot 10^{-13}\,\text{J}$. $T_{1/2} = 87{,}7 \cdot 365{,}25 \cdot 24 \cdot 3600\,\text{s} = 2{,}768 \cdot 10^{9}\,\text{s}$. $$\begin{aligned} m_\text{Pu} &= 238{,}049560 \\ &\cdot 1{,}66054 \cdot 10^{-27}\,\text{kg} \\ &= 3{,}953 \cdot 10^{-25}\,\text{kg} \end{aligned}$$.
 **Sijoitus:** $A = \dfrac{2000\,\text{W}}{8{,}961 \cdot 10^{-13}\,\text{J}} = 2{,}232 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, $\lambda = \dfrac{0{,}6931}{2{,}768 \cdot 10^{9}\,\text{s}} = 2{,}505 \cdot 10^{-10}\,\tfrac{1}{\text{s}}$, $N = \dfrac{2{,}232 \cdot 10^{15}\,\tfrac{1}{\text{s}}}{2{,}505 \cdot 10^{-10}\,\tfrac{1}{\text{s}}} = 8{,}911 \cdot 10^{24}$ ja $m = 8{,}911 \cdot 10^{24} \cdot 3{,}953 \cdot 10^{-25}\,\text{kg} = 3{,}52\,\text{kg}$. Plutoniumdioksidissa plutoniumia on $4{,}8\,\text{kg} \cdot \dfrac{238}{238 + 2 \cdot 16} = 4{,}23\,\text{kg}$, joten osuus on $3{,}52\,\text{kg} : 4{,}23\,\text{kg} = 0{,}83$.
-**Vastaus:** Generaattorissa on oltava noin $m \approx 3{,}5\,\text{kg}$ plutonium-238:aa. Vastauksessa on kaksi merkitsevää numeroa, koska polttoaineen massassa on kaksi. Se on noin $83\,\%$ generaattorin plutoniumista.
+**Vastaus:** Generaattorissa on oltava noin $m \approx 3{,}5\,\text{kg}$ plutonium-238:aa. Vastauksessa on kaksi merkitsevää numeroa, koska lämpöteho on likiarvo. Se on noin $83\,\%$ generaattorin plutoniumista.
 **Järkevyys:** Osuus jää alle $100\,\%$:n, kuten pitääkin. Valmistuksessa plutonium-238:n mukaan tulee muitakin plutoniumin isotooppeja, ja osa plutonium-238:sta on hajonnut ennen laukaisua. Tulos vastaa myös tunnettua lukua. Plutonium-238 tuottaa lämpöä noin $2000\,\text{W} : 3520\,\text{g} \approx 0{,}57\,\tfrac{\text{W}}{\text{g}}$.
 
 ### c)
@@ -93,7 +93,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa. Moni atomi lähettä
 **Periaate:** Lämpöteho on verrannollinen aktiivisuuteen, ja aktiivisuus on verrannollinen hajoamattomien ytimien määrään. Lämpöteho pienenee siksi samalla tavalla kuin ytimien määrä eli hajoamislain mukaan. Hyötysuhde kertoo, kuinka suuri osa lämmöstä muuttuu sähköksi. Jos hyötysuhde pysyy samana, sähköteho pienenee samassa suhteessa.
 **Kaava:** $P = P_0 \left(\tfrac{1}{2}\right)^{t / T_{1/2}}$
 **Muunnokset:** Ei tarvita, koska $t$ ja $T_{1/2}$ ovat samassa yksikössä.
-**Sijoitus:** $P = 2000\,\text{W} \cdot \left(\tfrac{1}{2}\right)^{14\,\text{a} / 87{,}7\,\text{a}} = 2000\,\text{W} \cdot 0{,}8953 = 1791\,\text{W}$ ja sähköteho $110\,\text{W} \cdot 0{,}8953 = 98{,}5\,\text{W}$
+**Sijoitus:** $P = 2000\,\text{W} \cdot \left(\tfrac{1}{2}\right)^{14\,\text{a} / 87{,}7\,\text{a}} = 2000\,\text{W} \cdot 0{,}8953 = 1791\,\text{W}$ ja sähköteho $110\,\text{W} \cdot 0{,}8953 = 98{,}48\,\text{W}$
 **Vastaus:** Lämpöteho on noin $P \approx 1790\,\text{W}$, ja samalla hyötysuhteella sähköteho olisi noin $98\,\text{W}$. Todellinen sähköteho pienenee nopeammin, koska lämpösähköparit vanhenevat ja hyötysuhde pienenee. Hajoamislaki antaa sähköteholle siksi vain ylärajan.
 **Järkevyys:** Aika $14$ vuotta on noin kuudesosa puoliintumisajasta. Tehosta on siis kadonnut noin $10\,\%$, selvästi alle puolet. Generaattori riittää siis vuosikymmenten lentoon.
 

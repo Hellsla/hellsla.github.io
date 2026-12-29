@@ -118,7 +118,7 @@ s &= \dfrac{c_\text{v}}{m_\text{j}} \\
 
 $$\begin{aligned} s &= \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 3{,}975\,\text{kg}\cdot\text{K}}{0{,}0500\,\text{kg}} \\ &= 333\,105\,\tfrac{\text{J}}{\text{kg}} \\ &= 333{,}1\,\tfrac{\text{kJ}}{\text{kg}} \end{aligned}$$
 
-**Vastaus:** $333\,\tfrac{\text{kJ}}{\text{kg}}$, kolme merkitsevää numeroa, koska jään massa $0{,}0500\,\text{kg}$, veden massa $0{,}200\,\text{kg}$ ja lämpötilaero $30{,}0\,{}^\circ\text{C} - 8{,}1\,{}^\circ\text{C} = 21{,}9\,\text{K}$ ovat kolmella numerolla.
+**Vastaus:** $333\,\tfrac{\text{kJ}}{\text{kg}}$, kolme merkitsevää numeroa, koska jään massa $0{,}0500\,\text{kg}$, veden massa $0{,}200\,\text{kg}$ ja lämpötilaero $30{,}0\,{}^\circ\text{C} - 8{,}1\,{}^\circ\text{C} = 21{,}9\,\text{K}$ ovat kolmella numerolla. Lämpötila $8{,}1\,{}^\circ\text{C}$ on kahdella numerolla, mutta se vaikuttaa muuten vain pieneen termiin $m_\text{j} T$, joten se ei rajoita tulosta.
 **Järkevyys:** Tulos on lähellä taulukkoarvoa $334\,\tfrac{\text{kJ}}{\text{kg}}$ (ero alle $0{,}3\,\%$). Pieni ero mahtuu jo lämpötilan lukematarkkuuden ($0{,}1\,\text{K}$) rajoihin, ja oikeassa kokeessa myös kalorimetrin lämpökapasiteetti ja lämpöhäviöt vaikuttaisivat: lukema $8{,}0\,{}^\circ\text{C}$ antaisi noin $335\,\tfrac{\text{kJ}}{\text{kg}}$. Tulos on positiivinen, kuten sulamislämmön kuuluu olla.
 
 ## fy3-14-L3-01
@@ -299,7 +299,7 @@ $$\begin{aligned} s_2' &= \dfrac{4190 \cdot 4{,}45\,\text{J} - 1890\,\text{J}}{0
 
 b) Syy on se, että pakastimesta otetun jään lämmittäminen $0\,{}^\circ\text{C}$:seen vei osan veden luovuttamasta lämmöstä, mutta lasku katsoi sen sulamisen lämmöksi, joten $s$ tuli liian suureksi.
 
-c) Korjattu sulamislämpö on $335\,\tfrac{\text{kJ}}{\text{kg}}$, kolme merkitsevää numeroa kuten massoissa ja lämpötiloissa; se poikkeaa taulukkoarvosta alle $1\,\%$.
+c) Korjattu sulamislämpö on $335\,\tfrac{\text{kJ}}{\text{kg}}$, kolme merkitsevää numeroa kuten massoissa ja lämpötilaerossa $23{,}8\,\text{K}$; se poikkeaa taulukkoarvosta alle $1\,\%$.
 
 **Järkevyys:** Korjaus on suuruusluokaltaan oikea: jään lämmittäminen vaatii $1890\,\text{J}$ ja sulattaminen $$\begin{aligned} &0{,}0500 \cdot 334\,000\,\text{J} \\ &= 16\,700\,\text{J} \end{aligned}$$, joten lämmitys on noin $11\,\%$ sulatuksen lämmöstä, ja virhe $373 - 335 = 38\,\tfrac{\text{kJ}}{\text{kg}}$ on sen verran. Korjattu tulos on lähellä mittauksen 1 tulosta ($331\,\tfrac{\text{kJ}}{\text{kg}}$), ja molemmat ovat lähellä taulukkoarvoa, kuten pitääkin, kun sama aine mitataan kahdesti.
 
@@ -334,7 +334,7 @@ c) $\Delta T_\text{v,min} = \dfrac{36\,704{,}4\,\text{J}}{4190\,\tfrac{\text{J}}
 
 b) Jään lämpötila oli noin $-16\,{}^\circ\text{C}$.
 
-c) Pienin veden alkulämpötila on $29\,{}^\circ\text{C}$, kaksi merkitsevää numeroa, koska mitattu $T = 8{,}1\,{}^\circ\text{C}$ ja massat ovat kahdella tai kolmella numerolla.
+c) Pienin veden alkulämpötila on $29\,{}^\circ\text{C}$, kaksi merkitsevää numeroa, koska veden alkulämpötila $40\,{}^\circ\text{C}$ on annettu asteen tarkkuudella.
 
 Taulukko on sopusoinnussa: $20\,{}^\circ\text{C} < 29\,{}^\circ\text{C}$ jäätä jää, ja $30\,{}^\circ\text{C} > 29\,{}^\circ\text{C}$ kaikki jää sulaa pienellä ylijäämällä ($T = 0{,}6\,{}^\circ\text{C}$).
 

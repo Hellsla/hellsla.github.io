@@ -1,0 +1,14 @@
+{
+ "slides": {
+  "ennuste-pulkat": {
+   "cols": "c73"
+  },
+  "hissi": {
+   "cols": "c73"
+  },
+  "tyokalu": {
+   "class": "tight",
+   "cols": "c37"
+  }
+ }
+}

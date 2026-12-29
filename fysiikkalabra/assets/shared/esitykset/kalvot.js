@@ -16,7 +16,10 @@
    replaced, never pushed, so Back leaves the deck. Reading mode (button, L, ?tila=lue or #lue): every slide one under another, every step shown, a list of
    the slides on top; the slide you were on stays in view when the mode is changed. Keys: shift+arrows a slide at a time, A all steps of the slide, R the steps
    of the slide again from the first, L reading mode, Esc leaves reading mode. Nothing is stored; the language comes from the address or the page, never from memory.
-   data-fi-alt / data-en-alt (also aria-label, title; on <html> data-fi-title, data-fi-description) carry the attributes. */
+   data-fi-alt / data-en-alt (also aria-label, title; on <html> data-fi-title, data-fi-description) carry the attributes.
+   Modes (the lesson slides, work queue 116.1): data-kv-modes="fi=a.html en=a-en.html en-fi=a-en-fi.html" and data-kv-mode (this page's)
+   on <html> add the links FI · EN · EN+FI to the control row. A link opens the sibling page with the same query, slide and
+   step; in reading mode the slide at the top of the window. */
 (function () {
   'use strict';
   var root = document.documentElement, wrap = document.getElementById('wrap'), stage = document.getElementById('stage');
@@ -68,6 +71,22 @@
   var links = [['data-kv-index', 'decks'], ['data-kv-lesson', 'lesson']].filter(function (l) { return root.getAttribute(l[0]); }).map(function (l) {
     var a = document.createElement('a'); a.className = 'kv-link'; a.href = root.getAttribute(l[0]); a.textContent = T[l[1]]; bar.appendChild(a); return a;
   });
+  // the same deck in another language or in both: a link each, the current one marked
+  var modes = (root.getAttribute('data-kv-modes') || '').split(' ').filter(Boolean).map(function (x) { return x.split('='); });
+  if (modes.length) {
+    var box = document.createElement('span'); box.className = 'kv-modes'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', own === 'en' ? 'Language of the slides' : 'Kalvojen kieli');
+    modes.forEach(function (m) {
+      var a = document.createElement('a'), here = m[0] === root.getAttribute('data-kv-mode'); a.href = m[1]; a.textContent = m[0].toUpperCase().replace('-', '+'); if (here) a.setAttribute('aria-current', 'page');
+      a.addEventListener('click', function (e) {
+        if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault(); if (here) return;
+        if (reading) { i = topSlide(); booting = false; addr(); }
+        location.assign(m[1] + location.search + placeOf());
+      });
+      box.appendChild(a);
+    });
+    bar.appendChild(box);
+  }
   if (useNotes && !winNotes) wrap.appendChild(panel);
   wrap.appendChild(bar);
   // the note of the slide on show goes into the panel (a copy: the language pairs inside it follow <html lang>)
@@ -143,7 +162,29 @@
   function parseHash() {
     var m = /^#([A-Za-z][\w-]*|\d+)(?:[\/.](\d+))?$/.exec(location.hash); if (!m) return null;
     var j = /^\d+$/.test(m[1]) ? parseInt(m[1], 10) - 1 : (m[1] in ids ? ids[m[1]] : -1);
-    return j >= 0 && j < n ? { j: j, k: m[2] ? parseInt(m[2], 10) : 0 } : null;
+    if (j < 0 || j >= n) return null;
+    var k = m[2] ? parseInt(m[2], 10) : 0, two = S[j + 1];
+    // a split slide (data-kv-of on its second half): the other decks count the steps of both halves as one slide's
+    if (two && two.getAttribute('data-kv-of') === S[j].id) {
+      var left = null; try { left = (sessionStorage.getItem('ruukkilabra:kv-part') || '').split('/'); sessionStorage.removeItem('ruukkilabra:kv-part'); } catch (e) {}
+      if (left && left[0] === two.id && k === +left[1]) { j++; k = +left[2]; }          // left from the second half: back to it
+      else if (k > ST[j].length) { k -= ST[j].length - shared(j + 1); j++; }
+    }
+    return { j: j, k: k };
+  }
+  // the address's fragment for another language's deck: the second half of a split slide is that slide, its steps after the first half's
+  // (a picture's step that stands on both halves is one step)
+  function shared(j) {
+    var keys = function (s) { return [].map.call(s.querySelectorAll('.f[data-f]'), function (e) { return e.getAttribute('data-f'); }); };
+    var one = keys(S[j - 1]);
+    return keys(S[j]).filter(function (k, x, all) { return all.indexOf(k) === x && one.indexOf(k) >= 0; }).length;
+  }
+  function placeOf() {
+    var of = S[i].getAttribute('data-kv-of'); if (!of) return location.hash;
+    var n1 = ST[ids[of]].length, k = reading ? 0 : n1 + shown[i] - shared(i);
+    // where the first half's steps do not tell the halves apart, this tab remembers that it was the second
+    try { if (!reading && k <= n1) sessionStorage.setItem('ruukkilabra:kv-part', S[i].id + '/' + k + '/' + shown[i]); else sessionStorage.removeItem('ruukkilabra:kv-part'); } catch (e) {}
+    return '#' + of + (k ? '/' + k : '');
   }
   function show(k, dir) {
     var old = i; i = Math.max(0, Math.min(n - 1, k));

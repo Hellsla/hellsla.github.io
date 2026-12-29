@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["change-of-state"]],
+    "ennuste": [["cool-bag"]],
+    "kirjanpito": [["energy-conservation"], ["temperature", "left3"], ["change-of-state", "left3"]],
+    "sulaminen": [],
+    "kaava": [["melting", "left3"], ["vaporisation", "left4"], ["insulated-container", "left5"]],
+    "loyly": [["vaporisation"], ["condensation", "left3"]],
+    "saanto": [["change-of-state"], ["pure-substance"], ["melting", "left2"]],
+    "sekoitus": [],
+    "laukku": [["thermal-power"]],
+    "esim": [["cool-bag"], ["u-value"]],
+    "ratk": [["heat"]],
+    "loppu": [["thermal-power", "left4"]],
+    "jaahdytys": [["mass-flow"], ["spec-heat"]],
+    "kooste": [["system", "left1"], ["change-of-state", "left4"]]
+  }
+}

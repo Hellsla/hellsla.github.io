@@ -1,0 +1,17 @@
+{"slides": {
+  "otsikko": [["magnetic-field"], ["charge"], ["magnetic-flux"], ["induced-voltage"]],
+  "ennuste": [["coil"]],
+  "kentta": [["magnetic-force"], ["perpendicular", "left3"], ["velocity", "left3"], ["charge", "left5"]],
+  "induktio": [["magnetic-flux"], ["lenz-law", "left2"], ["induced-current", "left2"]],
+  "simulaatio": [["induced-voltage"], ["coil"]],
+  "valo": [["frequency", "left5"], ["wavelength", "left5"]],
+  "tunnista": [],
+  "virhe-voima": [["electron"], ["charge", "left2"]],
+  "virhe-lenz": [["induced-current"], ["magnetic-flux", "left2"]],
+  "virhe-haviö": [["power-loss"], ["transmission-voltage"]],
+  "esim": [["flux-density"], ["induced-voltage"], ["resistance"]],
+  "ratk": [["induced-voltage", "left1"], ["lenz-law", "left5"], ["magnetic-force", "left5"]],
+  "siirto": [["transmission-voltage"], ["resistance"], ["power-loss", "left2"]],
+  "varit": [["prism"], ["grating"], ["refractive-index", "left2"], ["wavelength", "left3"]],
+  "kooste": []
+}}

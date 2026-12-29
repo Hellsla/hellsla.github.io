@@ -1,0 +1,15 @@
+{"slides": {
+  "otsikko": [["slope"], ["uniformly-accelerated"], ["velocity"]],
+  "ennuste": [["velocity"]],
+  "mallit": [["uniformly-accelerated", "left3"], ["acceleration", "left3"], ["initial-position", "left6"]],
+  "kaksi-toimintoa": [["slope"], ["velocity"], ["acceleration"], ["displacement-work", "left3"]],
+  "simulaatio": [["uniformly-accelerated"], ["acceleration"]],
+  "tunnista": [],
+  "virhe-radasta": [["position", "left2"], ["velocity", "left3"]],
+  "virhe-etumerkki": [["acceleration"], ["speed-magnitude", "left2"]],
+  "virhe-laki": [["acceleration"], ["air-resistance"], ["horizontal-velocity", "left3"]],
+  "esim": [["constant-velocity"], ["acceleration"]],
+  "ratk": [["uniformly-accelerated", "left1"], ["velocity", "left1"]],
+  "edella": [["position"]],
+  "kooste": []
+}}

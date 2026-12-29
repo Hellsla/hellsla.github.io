@@ -1,0 +1,22 @@
+{
+ "slides": {
+  "ennuste": {
+   "fi": {
+    "**C:** vain siinä kaasun **tilavuus muuttuu** ja mäntä liikkuu. Suuri paine ei yksin riitä.": "**C:** vain siinä kaasun **tilavuus** **muuttuu** ja mäntä liikkuu. Suuri paine ei yksin riitä."
+   }
+  },
+  "kooste": {
+   "cols": "c64"
+  },
+  "pumppu": {
+   "cols": "c37",
+   "fi": {
+    "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**: $Q_1 = Q_2 + W$.": "Sähkön avulla lämpöä siirretään **kylmästä lämpimään**."
+   },
+   "class": "tight",
+   "side": [
+    "$\\varepsilon$ **is not an efficiency**: it can be greater than 1, and no energy is created out of nothing."
+   ]
+  }
+ }
+}

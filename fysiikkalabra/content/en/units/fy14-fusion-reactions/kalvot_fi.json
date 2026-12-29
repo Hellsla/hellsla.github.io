@@ -1,0 +1,454 @@
+{
+ "title": "Fuusioreaktiot: Auringosta D–⁠T-fuusioon",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 3.2",
+   "fig": "fy14-fusion-reactions/hero",
+   "keys": [
+    "Auringon **protoni–protoni-ketju**",
+    "Miten **sähköinen potentiaalivalli** ohitetaan",
+    "Miten **D–T-fuusion** energia jakautuu"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Miksi paljon kuumempaa?",
+   "left": [
+    {
+     "p": "Auringon ydin on noin $15{,}7$ miljoonaa kelviniä. **ITER** tähtää noin $150$ miljoonaan kelviniin.",
+     "f": false
+    },
+    {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi maanpäällisen fuusiolaitteen pitää olla paljon Auringon ydintä kuumempi?**",
+     "f": false
+    }
+   ],
+   "notes": "Kerää kultakin parilta ensimmäinen ajatus ja jätä se auki. Esitys palaa kysymykseen lopussa.",
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "barrier-predict",
+   "title": "Miten fuusio on Auringossa mahdollinen?",
+   "left": [
+    {
+     "p": "Fuusioituakseen ytimien on päästävä noin $3\\,\\text{fm}$:n päähän toisistaan. Hylkimisen voittamiseen tarvitaan siellä noin $500\\,\\text{keV}$; tyypillisellä ytimellä Auringossa on noin $2\\,\\text{keV}$.",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Auringon ydin on todellisuudessa paljon kuumempi."
+      },
+      {
+       "text": "Muutama ydin pääsee läpi, vaikka energia ei riitä.",
+       "right": true
+      },
+      {
+       "text": "Painovoima puristaa ne vallin yli."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Kyse on **tunneloitumisesta**.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "barrier",
+   "title": "Sähköinen potentiaalivalli",
+   "left": [
+    {
+     "p": "Molemmat ytimet ovat positiivisia, joten ne **hylkivät** toisiaan.",
+     "f": false
+    },
+    {
+     "p": "Alle noin $3\\,\\text{fm}$:n etäisyydellä **vahva vuorovaikutus** ottaa vallan.",
+     "f": "g1"
+    },
+    {
+     "p": "Sillä etäisyydellä sähköinen potentiaalienergia on noin $0{,}5\\,\\text{MeV}$: **sähköinen potentiaalivalli**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/barrier0",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "tunnel",
+   "title": "Tunneloituminen",
+   "left": [
+    {
+     "p": "Auringossa keskimääräinen **liike-energia** on vain noin $2\\,\\text{keV}$: yli $200$ kertaa vähemmän kuin tarvitaan.",
+     "f": false
+    },
+    {
+     "p": "Ydin käyttäytyy osittain **aallon** tavoin: sillä on pieni todennäköisyys ilmestyä vallin toiselle puolelle.",
+     "f": "g1"
+    },
+    {
+     "p": "**Nopeimmat** ytimet tunneloituvat helpoimmin.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/barrier",
+     "f": false
+    }
+   ],
+   "notes": "Auringon ytimen lämpötila noin 15,7 miljoonaa K. D ja T fuusioituvat jo hyvin noin 0,1 MeV:n törmäysenergialla.",
+   "layout": "graph",
+   "cols": "c46"
+  },
+  {
+   "type": "ennusta",
+   "id": "copy-sun",
+   "title": "Miksei Aurinkoa kopioida?",
+   "left": [
+    {
+     "p": "Auringossa fuusioituu tavallinen vety, joka on Maassa halpaa. Miksi voimalat **eivät** käytä Auringon reaktiota?",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Sen ensimmäinen vaihe on äärimmäisen hidas jopa Auringossa.",
+       "right": true
+      },
+      {
+       "text": "Se antaa liian vähän energiaa reaktiota kohti."
+      },
+      {
+       "text": "Tavallinen vety on liian harvinaista ja kallista."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**A.** Seuraava kalvo näyttää miksi.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "pp",
+   "title": "Protoni–protoni-ketju",
+   "left": [
+    {
+     "p": "Neljästä **protonista** tulee yksi helium-4-ydin: $26{,}7\\,\\text{MeV}$.",
+     "f": false
+    },
+    {
+     "p": "Vaiheessa 1 protoni muuttuu **neutroniksi**: tarvitaan **heikko vuorovaikutus**.",
+     "f": "g1"
+    },
+    {
+     "p": "Keskimääräinen protoni odottaa Auringon ytimessä noin $9$ miljardia vuotta.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ppchain",
+     "f": false
+    }
+   ],
+   "notes": "Noin 2 % energiasta karkaa neutriinojen mukana. Hans Bethe ja Charles Critchfield selvittivät ensimmäisen vaiheen vuonna 1938.",
+   "layout": "graph",
+   "cols": "c46"
+  },
+  {
+   "type": "tilanne",
+   "id": "oliphant",
+   "title": "1934: ensimmäinen fuusio laboratoriossa",
+   "left": [
+    {
+     "p": "**Mark Oliphant**, Paul Harteck ja Ernest Rutherford ampuivat **deuteroneja** deuteriumiin.",
+     "f": false
+    },
+    {
+     "p": "He löysivät **tritiumin** ja **helium-3:n**.",
+     "f": "g1"
+    },
+    {
+     "p": "He kirjoittivat: ”on liian aikaista tehdä varmoja johtopäätöksiä”.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/oliphant",
+     "f": false,
+     "credit": "Photo: Donald Cooksey, Lawrence Berkeley National Laboratory, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c64"
+  },
+  {
+   "type": "ennusta",
+   "id": "share-predict",
+   "title": "Kumpi saa enemmän energiaa?",
+   "left": [
+    {
+     "math": "{}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n} + 17{,}6\\,\\text{MeV}",
+     "f": false
+    },
+    {
+     "p": "Heliumydin on noin neljä kertaa neutronia raskaampi. Miten energia jakautuu?",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Tasan: $8{,}8\\,\\text{MeV}$ kumpikin."
+      },
+      {
+       "text": "Raskas heliumydin saa suurimman osan."
+      },
+      {
+       "text": "Kevyt neutroni saa suurimman osan.",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C.** Seuraavat kaksi kalvoa näyttävät miksi.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "dt",
+   "title": "Yhtä suuret ja vastakkaissuuntaiset liikemäärät",
+   "left": [
+    {
+     "fig": "kalvo/dt",
+     "f": false
+    },
+    {
+     "p": "Polttoaine on lähes levossa, joten kokonais**liikemäärä** on noin nolla.",
+     "f": "g1"
+    },
+    {
+     "p": "$E_\\text{k} = p^2/(2m)$",
+     "f": "g2"
+    },
+    {
+     "p": "Sama $p$, pienempi massa: **enemmän liike-energiaa**.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Paljonko kumpikin saa?",
+   "left": [
+    {
+     "p": "D–T-fuusiossa $Q = 17{,}6\\,\\text{MeV}$. $m_\\alpha = 4{,}0015\\,\\text{u}$ ja $m_\\text{n} = 1{,}0087\\,\\text{u}$.",
+     "f": false
+    },
+    {
+     "p": "Laske neutronin ja alfahiukkasen liike-energia.",
+     "f": false
+    },
+    {
+     "p": "**Mieti:** mikä on sama kummallakin tuotteella?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Kevyempi hiukkanen saa suuremman osan",
+   "left": [
+    {
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\text{n} = \\frac{m_\\alpha}{m_\\alpha + m_\\text{n}} \\cdot Q",
+     "f": false
+    },
+    {
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\text{n} = \\frac{4{,}0015\\,\\text{u}}{5{,}0102\\,\\text{u}} \\cdot 17{,}6\\,\\text{MeV} = 14{,}06\\,\\text{MeV}",
+     "f": "g1"
+    },
+    {
+     "math": "\\rule[-1.05em]{0pt}{2.6em}E_\\alpha = \\frac{1{,}0087\\,\\text{u}}{5{,}0102\\,\\text{u}} \\cdot 17{,}6\\,\\text{MeV} = 3{,}54\\,\\text{MeV}",
+     "f": "g2"
+    },
+    {
+     "answer": "Neutroni $14{,}1\\,\\text{MeV}$, alfahiukkanen $3{,}5\\,\\text{MeV}$.",
+     "f": "g3"
+    },
+    {
+     "p": "Tarkistus: $14{,}1 + 3{,}5 = 17{,}6\\,\\text{MeV}$, suhde noin $4$.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dt-mass",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "cols": "c64"
+  },
+  {
+   "type": "vertaa",
+   "id": "sun-iter",
+   "title": "Aurinko ja reaktori",
+   "left": [
+    {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false,
+     "crop": "0 150 600 300"
+    },
+    {
+     "h": "Auringon ydin",
+     "f": false
+    },
+    {
+     "list": [
+      "protonit, $1{,}57 \\cdot 10^{7}\\,\\text{K}$",
+      "$150\\,\\text{g/cm}^3$, koossa pitää **painovoima**",
+      "fuusioteho $280\\,\\text{W/m}^3$"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false,
+     "crop": "600 150 600 300"
+    },
+    {
+     "h": "ITER (suunnitelma)",
+     "f": false
+    },
+    {
+     "list": [
+      "D ja T, $1{,}5 \\cdot 10^{8}\\,\\text{K}$",
+      "$4 \\cdot 10^{-10}\\,\\text{g/cm}^3$, koossa pitävät **magneettikentät**",
+      "fuusioteho $0{,}6\\,\\text{MW/m}^3$"
+     ],
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "answer-why",
+   "title": "Miksi Aurinkoa kuumempi?",
+   "left": [
+    {
+     "p": "Kerro parillesi. Käytä sanoja **tiheys** ja **aika**.",
+     "f": false
+    },
+    {
+     "fig": "fy14-fusion-reactions/hero",
+     "f": false
+    },
+    {
+     "p": "**Aurinko:** tiheä, miljardeja vuosia, joten hyvin hidas reaktio riittää.",
+     "f": "g1"
+    },
+    {
+     "p": "**Reaktori:** harva **plasma**, enintään sekunteja: D–T ja korkeampi lämpötila.",
+     "f": "g2"
+    },
+    {
+     "p": "”Aurinkoa kuumempi” koskee vain **lämpötilaa**.",
+     "f": "g3"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "neutron",
+   "title": "Mitä tuotteille tapahtuu?",
+   "left": [
+    {
+     "p": "**Kumpi tuote jää magneettikenttään, kumpi karkaa?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/escape",
+     "f": false
+    },
+    {
+     "p": "**Alfahiukkanen**: varattu, se jää ja lämmittää plasmaa.",
+     "f": "g1"
+    },
+    {
+     "p": "**Neutroni**: ei varausta, vie $80\\,\\%$ energiasta seinämään. Se voi tuottaa tritiumia litiumista.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "check",
+   "title": "Mikä hiukkanen puuttuu?",
+   "left": [
+    {
+     "p": "Yksi vuoden 1934 reaktioista:",
+     "f": false
+    },
+    {
+     "math": "\\LARGE {}^{2}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\to \\,? + {}^{1}_{0}\\text{n}",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "$\\huge{}^{3}_{2}\\text{He}$",
+       "right": true
+      },
+      {
+       "text": "$\\huge{}^{3}_{1}\\text{H}$"
+      },
+      {
+       "text": "$\\huge{}^{4}_{2}\\text{He}$"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**A.** Nukleonit $2+2=3+1$, varaukset $1+1=2+0$.",
+     "f": true
+    }
+   ]
+  }
+ ]
+}

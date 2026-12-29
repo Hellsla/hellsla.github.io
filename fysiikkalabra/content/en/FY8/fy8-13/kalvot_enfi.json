@@ -1,0 +1,22 @@
+{
+ "slides": {
+  "radon": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "suojautuminen": {
+   "cols": "c46",
+   "class": "tight",
+   "side": [
+    "The model is simplified: in a real shield some of the scattered photons still get through."
+   ]
+  },
+  "lopuksi": {
+   "cols": "c73",
+   "class": "tight",
+   "side": [
+    "**At work:** the dose is reduced with time, distance and shielding."
+   ]
+  }
+ }
+}

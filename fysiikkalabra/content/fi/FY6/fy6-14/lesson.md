@@ -88,9 +88,9 @@ Diodin ominaiskäyrä piirretään yleensä niin, että jännite $U_\text{D}$ on
   <line x1="108" y1="84" x2="136" y2="84" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <foreignObject x="144" y="69.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{piidiodi}$</div></foreignObject>
   <line x1="108" y1="120" x2="136" y2="120" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
-  <foreignObject x="144" y="105.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{punainen LED}$</div></foreignObject>
+  <foreignObject x="144" y="105.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{punainen}$</div></foreignObject>
   <line x1="108" y1="156" x2="136" y2="156" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
-  <foreignObject x="144" y="141.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{sininen LED}$</div></foreignObject>
+  <foreignObject x="144" y="141.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{sininen}$</div></foreignObject>
   <foreignObject x="123.5" y="263.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$I = 0$</span></div></foreignObject>
 </svg>
 

@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["mechanical-energy"], ["work"], ["work-energy-principle"]],
+    "rata": [["kinetic-energy"], ["potential-energy"]],
+    "ennuste-massa": [["friction"], ["air-resistance"], ["mass"]],
+    "testaa-massa": [["mass"], ["speed-magnitude"]],
+    "sailyminen": [["conservation-of-energy-mekaaninen-energia-sailyy"], ["weight"], ["work"], ["potential-energy", "left3"]],
+    "maelta": [["friction"], ["air-resistance"]],
+    "tyo": [["work", "w1"], ["force", "w1"]],
+    "pulkka": [["normal-force", "w"], ["weight", "w"], ["friction", "w"], ["work", "w"]],
+    "ennuste-vastus": [["mechanical-energy"], ["resistive-force", "left3"], ["total-energy", "left3"]],
+    "testaa-vastus": [["resistive-force"], ["mechanical-energy"]],
+    "reitti": [["work", "right1"], ["conservative-force", "right1"], ["non-conservative-force", "right2"], ["internal-energy", "right3"]],
+    "periaate": [["work-energy-principle"], ["work", "left2"], ["internal-energy", "left4"], ["total-energy", "left4"]],
+    "merkit": [["mechanical-energy", "right1"], ["work", "right3"]],
+    "esim1": [["work"], ["friction"], ["air-resistance"], ["speed-magnitude"]],
+    "ratk1": [["work", "left2"], ["normal-force", "a"], ["work-energy-principle", "left2"], ["zero-level", "left2"]],
+    "ketjuhissi": [["mechanical-energy", "right2"], ["resistive-force", "right3"]]
+  }
+}

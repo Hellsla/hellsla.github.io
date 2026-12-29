@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7de2d2bc469be2d1
+CONTENT-HASH: ca3edd276dee9ec3
 
 ## Blocking
 - none
@@ -8,10 +8,9 @@ CONTENT-HASH: 7de2d2bc469be2d1
 - none
 
 ## Checked
-- Delta review of commit 7cf42db1bc, not a full review. Built English preview served locally.
-- ZETA table at 360 and 1280 px: no word is hyphenated, table fits. The earlier Polish item (words breaking across lines) is fixed.
-- Find-the-error question answered at 360 px: new feedback ("even fusion in a hot plasma") complete and readable.
-- No KaTeX or page errors, no horizontal overflow.
+- Delta review of this change only (work queue 117.2): the answer field unit label changed from LaTeX to plain text ("eV"). Not a full review.
+- Built page preview/en/fy14-secret-fusion.html; the supplied 390 and 1280 px captures of the changed task opened, plus my own 2x close-ups of the field at both widths.
+- Label matches the prompt's unit, no clipping or wrapping, sits between field and button; no horizontal overflow or KaTeX error.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

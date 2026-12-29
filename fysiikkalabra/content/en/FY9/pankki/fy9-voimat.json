@@ -504,7 +504,7 @@
         {
           "text": "Air resistance equals the weight, so the sum of the forces is zero.",
           "correct": true,
-          "feedback": "Correct. At terminal speed the acceleration is zero, so $F_\\text{v} = G$. The skydiver still falls downward at a constant speed."
+          "feedback": "Correct. At terminal speed the acceleration is zero, so $F_\\text{d} = G$. The skydiver still falls downward at a constant speed."
         },
         {
           "text": "Air resistance is larger than the weight, because the skydiver no longer accelerates.",
@@ -516,9 +516,9 @@
         }
       ],
       "ratkaisu": [
-        "**Reading the figure:** in the right-hand stage the air resistance $\\overline{F}_\\text{v}$ and the weight $\\overline{G}$ are equally long, and the acceleration is zero.",
-        "**Principle:** The speed is constant, so $\\Sigma\\overline{F} = \\overline{0}$, that is $F_\\text{v} - G = 0$.",
-        "**Conclusion:** The air resistance equals the weight: $F_\\text{v} = G$. Air resistance grows with the speed until it reaches the weight."
+        "**Reading the figure:** in the right-hand stage the air resistance $\\overline{F}_\\text{d}$ and the weight $\\overline{G}$ are equally long, and the acceleration is zero.",
+        "**Principle:** The speed is constant, so $\\Sigma\\overline{F} = \\overline{0}$, that is $F_\\text{d} - G = 0$.",
+        "**Conclusion:** The air resistance equals the weight: $F_\\text{d} = G$. Air resistance grows with the speed until it reaches the weight."
       ]
     },
     {
@@ -569,7 +569,7 @@
         "fy4-14"
       ],
       "nimi": "Air resistance at terminal speed",
-      "kysymys": "The mass of a skydiver with equipment is $75\\,\\text{kg}$. The skydiver falls at terminal speed. Calculate the magnitude of the air resistance $F_\\text{v}$.",
+      "kysymys": "The mass of a skydiver with equipment is $75\\,\\text{kg}$. The skydiver falls at terminal speed. Calculate the magnitude of the air resistance $F_\\text{d}$.",
       "answer": 735.75,
       "unit": "N",
       "tolerance": 0.01,
@@ -584,9 +584,9 @@
         }
       ],
       "ratkaisu": [
-        "**Given and asked:** $m = 75\\,\\text{kg}$, $g = 9.81\\,\\text{m/s}^2$; find $F_\\text{v}$.",
-        "**Principle:** At terminal speed $a = 0$, so $\\Sigma F = G - F_\\text{v} = 0$, that is $F_\\text{v} = G = mg$.",
-        "**Substitution:** $F_\\text{v} = 75\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 = 735.75\\,\\text{N} \\approx 736\\,\\text{N}$.",
+        "**Given and asked:** $m = 75\\,\\text{kg}$, $g = 9.81\\,\\text{m/s}^2$; find $F_\\text{d}$.",
+        "**Principle:** At terminal speed $a = 0$, so $\\Sigma F = G - F_\\text{d} = 0$, that is $F_\\text{d} = G = mg$.",
+        "**Substitution:** $F_\\text{d} = 75\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 = 735.75\\,\\text{N} \\approx 736\\,\\text{N}$.",
         "**Reasonableness:** The air resistance is of the same order as the weight of a person, about $740\\,\\text{N}$."
       ]
     },
@@ -863,11 +863,11 @@
         }
       ],
       "ratkaisu": [
-        "**Given and asked:** $m = 80\\,\\text{kg}$, $a = 4.0\\,\\text{m/s}^2$ down, $g = 9.81\\,\\text{m/s}^2$; find $F_\\text{v}$.",
-        "**Force diagram and axis:** The forces on the skydiver are the weight $\\overline{G}$ down and the air resistance $\\overline{F}_\\text{v}$ up. Choose the axis downward (in the direction of the acceleration).",
-        "**Principle:** $\\Sigma F = ma$, that is $mg - F_\\text{v} = ma$.",
-        "**Solving symbolically:** $F_\\text{v} = m(g - a)$.",
-        "**Substitution:** $F_\\text{v} = 80\\,\\text{kg} \\cdot (9.81 - 4.0)\\,\\text{m/s}^2 = 464.8\\,\\text{N} \\approx 465\\,\\text{N}$.",
+        "**Given and asked:** $m = 80\\,\\text{kg}$, $a = 4.0\\,\\text{m/s}^2$ down, $g = 9.81\\,\\text{m/s}^2$; find $F_\\text{d}$.",
+        "**Force diagram and axis:** The forces on the skydiver are the weight $\\overline{G}$ down and the air resistance $\\overline{F}_\\text{d}$ up. Choose the axis downward (in the direction of the acceleration).",
+        "**Principle:** $\\Sigma F = ma$, that is $mg - F_\\text{d} = ma$.",
+        "**Solving symbolically:** $F_\\text{d} = m(g - a)$.",
+        "**Substitution:** $F_\\text{d} = 80\\,\\text{kg} \\cdot (9.81 - 4.0)\\,\\text{m/s}^2 = 464.8\\,\\text{N} \\approx 465\\,\\text{N}$.",
         "**Reasonableness:** The air resistance is smaller than the weight $784.8\\,\\text{N}$ because the skydiver still accelerates downward, and larger than zero."
       ]
     },

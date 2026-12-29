@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["fuse"], ["earthing"], ["rcd"]],
+    "keittio": [["fuse"], ["rated-current", "right2"]],
+    "ryhma": [["circuit-cable", "left2"], ["in-parallel"], ["fuse", "left3"]],
+    "kaava": [["mains-voltage"], ["rated-current", "left3"], ["fuse", "left3"]],
+    "lampo": [["thermal-power", "right1"], ["fuse", "right3"]],
+    "esim": [["fuse"], ["mains-voltage"]],
+    "ratk": [["in-parallel"], ["fuse"], ["overload", "left6"]],
+    "maadoitus": [["earthing"], ["line-conductor", "right1"], ["fault-current", "right1"]],
+    "luokat": [["double-insulation", "left2"]],
+    "kumpi": [["fuse"], ["rcd"]],
+    "vvs": [["rcd"], ["line-conductor", "right1"], ["neutral-conductor", "right1"]],
+    "keho": [["electric-current-sahkovirta"], ["voltage"], ["resistance"]],
+    "eriste": [["dielectric-strength", "right1"], ["electric-arc", "right4"]],
+    "lintu": [["potential", "right1"]],
+    "askel": [["step-voltage", "right1"]],
+    "toiminta": [["fuse", "right2"]]
+  }
+}

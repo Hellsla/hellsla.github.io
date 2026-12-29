@@ -1,0 +1,19 @@
+{
+ "slides": {
+  "ratk1": {
+   "gloss": {
+    "F_\\text{v} = F = mg \\quad \\text{(Newtonin III laki)}": "Newtonin III laki"
+   }
+  },
+  "harmoninen": {
+   "cols": "c64",
+   "class": "tight"
+  },
+  "pari": {
+   "cols": "c55"
+  },
+  "jousivakio": {
+   "cols": "c28"
+  }
+ }
+}

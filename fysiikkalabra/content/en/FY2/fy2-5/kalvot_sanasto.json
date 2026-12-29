@@ -1,0 +1,17 @@
+{
+  "slides": {
+    "otsikko": [["fuel"], ["chemical-energy"], ["heat-of-combustion"]],
+    "miksi": [],
+    "kemia": [["chemical-energy"], ["fuel"], ["nuclear-energy", "left4"]],
+    "ennuste": [["air-dry"], ["mass"]],
+    "lampoarvo": [["heat-of-combustion"], ["mass", "left3"], ["air-dry", "left5"]],
+    "kosteus": [["mass", "left2"]],
+    "ruoka": [["heat-of-combustion", "left3"]],
+    "hyoty": [["efficiency", "left2"], ["heat-of-combustion", "left3"]],
+    "esim1": [["air-dry"], ["heat-of-combustion"]],
+    "ratk1": [["heat-of-combustion", "left2"]],
+    "esim2": [["air-dry"]],
+    "ratk2": [["mass", "left3"]],
+    "loppu": [["flue-gas", "v"]]
+  }
+}

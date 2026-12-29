@@ -1,0 +1,18 @@
+{
+ "slides": {
+  "verkko": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "kaukolampo": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "varastointi": {
+   "cols": "c55"
+  },
+  "vertailu": {
+   "class": "tight"
+  }
+ }
+}

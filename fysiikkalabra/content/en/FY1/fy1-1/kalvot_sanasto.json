@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["model"], ["order-of-magnitude"], ["power-of-ten"], ["fundamental-interaction"]],
+    "herate": [["diameter"], ["universe"], ["model", "left3"], ["measurement", "left3"]],
+    "malli": [["model"], ["prediction", "left3"], ["disprove", "left3"], ["measurement-result", "left5"]],
+    "kymmenpotenssi": [["scientific-notation"], ["exponent", "left3"]],
+    "suuruusluokka": [["order-of-magnitude"], ["power-of-ten"]],
+    "pysahdy": [["order-of-magnitude"]],
+    "zoomaus": [["proton"], ["universe"]],
+    "aine": [["atom"], ["nucleus", "left2"], ["quark", "left4"], ["elementary-particle", "left5"]],
+    "stadion": [["nucleus"], ["atom"], ["mass", "right2"]],
+    "esim1": [["diameter"], ["hydrogen"], ["proton"], ["order-of-magnitude"]],
+    "ratk1": [["order-of-magnitude", "left4"], ["exponent", "left4"]],
+    "valovuosi": [["light-year"], ["vacuum"]],
+    "osoite": [["planet"], ["solar-system", "left2"], ["milky-way", "left2"], ["galaxy", "left3"]],
+    "kohteet": [["nebula", "right1"], ["neutron-star", "right2"], ["black-hole", "right3"]],
+    "vuorovaikutukset": [["gravitation"], ["electromagnetic-interaction", "left2"], ["strong-force", "left3"], ["weak-interaction", "left4"]],
+    "gravitaatio": [["electromagnetic-interaction"], ["gravitation"], ["neutral", "left2"]]
+  }
+}

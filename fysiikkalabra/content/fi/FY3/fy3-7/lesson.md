@@ -63,7 +63,7 @@ Kiehumispiste riippuu paineesta. Faasikaavio esittää, missä olomuodossa aine 
   <line x1="308.5" y1="229" x2="308.5" y2="296" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="96" y1="229" x2="308.5" y2="229" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <circle cx="308.5" cy="229" r="6.5" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="322.5" y="222.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{vuori}$</div></foreignObject>
+  <foreignObject x="228.5" y="200.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{vuori}$</div></foreignObject>
   <foreignObject x="318" y="305.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$100\,{}^\circ\text{C}$</div></foreignObject>
   <circle cx="210" cy="267" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <line x1="210" y1="267" x2="210" y2="296" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>

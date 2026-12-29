@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 280814a2c692b2a0
+CONTENT-HASH: 783755680084d258
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- L1-11 rewritten feedback covers both ways to reach 10^0 J and agrees with the solution.
+- Delta: the two-figure reason now rests on the given 12 V.
+- Delta: the glass/Teflon ratio steps (2.67, 18.4, 6.9) can now be reproduced by the student.
+- Delta: the four added figure-description translations describe graph shapes only and do not mark the correct option.
+- Diff and previous report only; unchanged tasks not re-read, no captures opened.

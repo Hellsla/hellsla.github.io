@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2d9ef573008f4f5b
+CONTENT-HASH: 674b704c892d27ed
 
 ## Blocking
 (none)
 
 ## Polish
-- solutions.md and exercises.json, order-of-magnitude task — "Kerroin 5,8 on yli noin $3$" is awkward — "Kerroin $5{,}8$ on suurempi kuin raja, noin $3$, joten ...".
+(none)
 
 ## Checked
-- Delta: opiskelija wording, the two-figure current, the graph-reading justification and the shortened limiting-data sentence are clear.
+- Delta: "kuusi sadasosaa kilowattitunnista" is exact for 0,060 kWh and clearer than the old order-of-magnitude wording.
 - Delta section and previous report only; unchanged tasks not re-read, no captures opened.

@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5f2d446460cc3c08
+CONTENT-HASH: 05035cfaa31510ba
 
 ## Blocking
-none
+(none)
 
 ## Polish
-none
+(none)
 
 ## Checked
-- Delta only: L2-05 answer 24 N/m with tolerance 0.03 accepts a student's 24,4; the solution says why two figures.
-- L3-04 check now compares the work with the triangle (0,24 J) and rectangle (0,48 J), a followable reasonableness test.
-- L3-05 reading point (0,25 m; 75,5 N) is not a measured point (data 20–50 cm) and gives 302 N/m.
-- L3-05 principle wording for the energy loss is clearer; 'eripainoisia' fixed.
+- Delta: rubber-band ratio wording "noin 60 % suurempi" matches 50 and 31 N/m and states the comparison base clearly.
+- Delta section and previous report only; unchanged tasks not re-read, no captures opened.

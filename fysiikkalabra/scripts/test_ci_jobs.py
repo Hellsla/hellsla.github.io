@@ -142,11 +142,15 @@ for n, cs in jobs.items():
 dup_in_job = {n: [c for c in set(cs) if cs.count(c) > 1 and c not in ON_PURPOSE] for n, cs in jobs.items()}
 check("no job repeats a command", not any(dup_in_job.values()), str(dup_in_job))
 
+COMMON = {"checks-17": "common"}   # beside its shards, a job of its own for the part that is not divided (116.3)
 # work queue 83 (B 437): a check divided between the jobs of a matrix (`--shard "${{ matrix.shard }}"`) has the shards 0/n … n-1/n, every one of them once, and the command runs once per shard
 for n, l in J.items():
     if n not in jobs: continue
     flagged = [c for c in commands(l) if SHARD_FLAG in c]
     sh = matrix_shards(l)
+    if n in COMMON:
+        check(f"{n}: the matrix has the job {COMMON[n]} once, beside the shards", (sh or []).count(COMMON[n]) == 1, str(sh))
+        sh = [x for x in sh or [] if x != COMMON[n]]
     check(f"{n}: a command with the shard flag has a matrix of shards 0/k … k-1/k, each once", not flagged or (sh is not None and len(sh) >= 2 and sh == [f"{i}/{len(sh)}" for i in range(len(sh))]), f"{flagged} {sh}")
     check(f"{n}: a matrix of shards has a command that takes the shard", sh is None or bool(flagged), str(sh))
     check(f"{n}: every check that is divided takes the shard and no other check of the job does by accident", not flagged or all(c.startswith("python scripts/") for c in flagged))
@@ -256,7 +260,7 @@ check("site: makes the grading page before the upload", "palautus_tasks.py" in S
 check("site: needs mode and plan, runs unless a draft", set(needs_of(J["site"]) or []) == {"mode", "plan"} and any("mode != 'draft'" in l for l in J["site"] if l.startswith("    if:")))
 
 # 83.4b: who opens what. site/ readers wait for plan, download it and verify it before their first check; preview/ readers the same with build-preview
-SITE_READERS = {"checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "figrow", "layout"}
+SITE_READERS = {"vastauskentat", "checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "figrow", "layout"}
 PREVIEW_READERS = {"checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "sims", "simtext"}
 for n in sorted(SITE_READERS | PREVIEW_READERS):
     cs, L = commands(J[n]), "\n".join(J[n])

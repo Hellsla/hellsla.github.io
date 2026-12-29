@@ -1,0 +1,424 @@
+{
+ "title": "Building nuclei",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 2.1",
+   "fig": "fy14-nucleus/hero",
+   "keys": [
+    "**Nucleons**, **isotopes** and **nuclear notation**",
+    "The **strong nuclear force**",
+    "Why **heavy nuclei** have extra neutrons"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "A seed in a stadium",
+   "left": [
+    {
+     "p": "Picture an atom as a $100\\,\\text{m}$ stadium. Its **nucleus** is a seed of a few millimetres, with almost all the mass.",
+     "f": false
+    },
+    {
+     "fig": "fy14-nucleus/hero",
+     "f": false
+    },
+    {
+     "p": "**What could keep the protons of a nucleus together?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "The protons are all positive and repel each other. Collect first ideas and leave them open."
+  },
+  {
+   "type": "tilanne",
+   "id": "inside",
+   "title": "Inside the atom",
+   "left": [
+    {
+     "fig": "kalvo/particles",
+     "f": false
+    },
+    {
+     "p": "The **nucleus** is made of **protons** and **neutrons**: **nucleons**. **Electrons** are around it.",
+     "f": false
+    },
+    {
+     "p": "Why is almost all the mass in the nucleus?",
+     "f": "g1"
+    },
+    {
+     "p": "A proton is $1836$ times as heavy as an electron. ($1\\,\\text{u}$ is the **atomic mass unit**.)",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "1 u is the atomic mass unit, 1.661·10⁻²⁷ kg. Rutherford 1911: nucleus; Chadwick 1932: neutron."
+  },
+  {
+   "type": "ennusta",
+   "id": "neutron-predict",
+   "title": "Add one neutron",
+   "left": [
+    {
+     "p": "A hydrogen-1 nucleus is a single proton. You add one neutron. What do you have now?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/addn",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "A helium nucleus: it has two particles."
+      },
+      {
+       "text": "A heavier hydrogen nucleus: still one proton.",
+       "right": true
+      },
+      {
+       "text": "Hydrogen with no charge: the neutron cancels it."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** The number of protons decides the element.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "notation",
+   "title": "Nuclear notation",
+   "left": [
+    {
+     "p": "**Atomic number** $Z$: protons. It decides the element.",
+     "f": false
+    },
+    {
+     "p": "**Neutron number** $N$: neutrons.",
+     "f": "g1"
+    },
+    {
+     "p": "**Mass number** $A = Z + N$: all nucleons.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/notation",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "The mass number is a count, not a mass. The symbol and Z belong together, so Z is sometimes left out: carbon-14."
+  },
+  {
+   "type": "teoria",
+   "id": "isotopes",
+   "title": "Isotopes of hydrogen",
+   "left": [
+    {
+     "fig": "kalvo/hydrogen",
+     "f": false
+    },
+    {
+     "p": "**Isotopes**: same element, same $Z$, different $N$.",
+     "f": false
+    },
+    {
+     "p": "Deuterium and tritium are the fuel of fusion reactors.",
+     "f": "g1"
+    },
+    {
+     "p": "Tritium is **radioactive**; the others are **stable**.",
+     "f": "g2"
+    },
+    {
+     "p": "Why is there almost none in nature? Half of it decays in each **half-life**, $12.3$ years.",
+     "f": "g3"
+    }
+   ],
+   "layout": "hero",
+   "notes": "About one hydrogen atom in 6400 on Earth is deuterium, so every litre (L) of water contains some."
+  },
+  {
+   "type": "ennusta",
+   "id": "glue-predict",
+   "title": "What holds it together?",
+   "left": [
+    {
+     "p": "Protons repel each other strongly. Why does a nucleus hold together?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/repel",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "Gravity, very strong at tiny distances."
+      },
+      {
+       "text": "A separate attractive force with a very short reach.",
+       "right": true
+      },
+      {
+       "text": "Neutrons cancel the positive charge."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** Gravity is about $10^{36}$ times weaker than the repulsion.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "strong",
+   "title": "The strong nuclear force",
+   "left": [
+    {
+     "p": "Attracts any two **nucleons**.",
+     "f": false
+    },
+    {
+     "p": "**Short range**: fades out by about $2.5\\,\\text{fm}$.",
+     "f": "g1"
+    },
+    {
+     "p": "Below about $0.7\\,\\text{fm}$ it **repels**.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    }
+   ],
+   "layout": "graph",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Below 0.7 fm nucleons cannot be squeezed together. 1 fm = 10⁻¹⁵ m."
+  },
+  {
+   "type": "ennusta",
+   "id": "heavy-predict",
+   "title": "A heavy nucleus",
+   "left": [
+    {
+     "p": "Carbon-12 has $N = Z$. What do you expect for lead-208, with $Z = 82$?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/heavy",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "$N = Z$: the rule holds for all nuclei."
+      },
+      {
+       "text": "$N > Z$: attraction without repulsion.",
+       "right": true
+      },
+      {
+       "text": "$N < Z$: the nucleus stays light."
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** The next slides show it.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "nz",
+   "title": "Stable nuclei",
+   "left": [
+    {
+     "p": "Calculate $N$ and $N/Z$ for lead-208.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/nz",
+     "f": false
+    },
+    {
+     "p": "$N = 208 - 82 = 126$ and $N/Z = 1.54$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "oivalla",
+   "id": "reach",
+   "title": "Neighbours and everyone",
+   "left": [
+    {
+     "fig": "kalvo/reach",
+     "f": false
+    },
+    {
+     "p": "Each nucleon is held only by its **nearest neighbours**.",
+     "f": false
+    },
+    {
+     "p": "Each proton is pushed by **every other proton**.",
+     "f": "g1"
+    },
+    {
+     "p": "Heavy nuclei need extra **neutrons**. Above lead, none is fully stable.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "How dense is a nucleus?",
+   "left": [
+    {
+     "p": "Iron-56, $^{56}_{26}\\text{Fe}$: $m = 9.29 \\cdot 10^{-26}\\,\\text{kg}$, $R = r_0 A^{1/3}$ and $r_0 = 1.2\\,\\text{fm}$.",
+     "f": false
+    },
+    {
+     "p": "Find $Z$, $N$, the radius and the density.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/iron",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c64"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Nuclear density",
+   "left": [
+    {
+     "math": "Z = 26,\\quad N = 56 - 26 = 30",
+     "f": false
+    },
+    {
+     "math": "R = 1.2\\,\\text{fm} \\cdot 56^{1/3} = 4.59\\,\\text{fm}",
+     "f": "g1"
+    },
+    {
+     "math": "\\rho = \\frac{m}{V} = \\frac{3m}{4\\pi R^3}",
+     "f": "g2"
+    },
+    {
+     "math": "\\rho = \\frac{3 \\cdot 9.29 \\cdot 10^{-26}\\,\\text{kg}}{4\\pi \\cdot (4.59 \\cdot 10^{-15}\\,\\text{m})^3} = 2.29 \\cdot 10^{17}\\,\\text{kg/m}^3",
+     "f": "g3"
+    },
+    {
+     "answer": "$R \\approx 4.6\\,\\text{fm}$ and $\\rho \\approx 2 \\cdot 10^{17}\\,\\text{kg/m}^3$.",
+     "f": "g4"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/iron",
+     "f": false
+    }
+   ],
+   "pen": true,
+   "cols": "c64",
+   "notes": "One significant figure for the density: R = r₀A^(1/3) is only an estimate. A teaspoon (5 cm³) of nuclear matter would have a mass of about 10¹² kg."
+  },
+  {
+   "type": "sovella",
+   "id": "find-error",
+   "title": "Find the error",
+   "left": [
+    {
+     "p": "A student says: \"Oxygen-17 has $8$ protons and $17$ neutrons.\"",
+     "f": false
+    },
+    {
+     "fig": "kalvo/o17",
+     "f": false
+    },
+    {
+     "p": "$17$ counts **all nucleons**: $N = 17 - 8 = 9$.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "same-a",
+   "title": "Are these isotopes?",
+   "left": [
+    {
+     "p": "Your friend says tritium and helium-3 are **isotopes**: both have $A = 3$. Do you agree?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/the3",
+     "f": false
+    },
+    {
+     "p": "No: $Z$ is $1$ and $2$, so they are different elements. Deuterium is an isotope of tritium.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Why not fly apart?",
+   "left": [
+    {
+     "p": "**Why do the protons in a nucleus not fly apart?** Tell your partner.",
+     "f": false
+    },
+    {
+     "fig": "fy14-nucleus/hero",
+     "f": false
+    },
+    {
+     "p": "The **strong force** attracts nucleons that are very close.",
+     "f": "g1"
+    },
+    {
+     "p": "In fusion, two nuclei must come that close, against the **electric repulsion**.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "slides": {
+  "kolmivaihe": {
+   "gloss": {
+    "P = UI \\quad\\text{(yksi vaihe)}": "yksi vaihe",
+    "P = 3UI \\quad\\text{(kolme vaihetta)}": "kolme vaihetta"
+   }
+  },
+  "kayra": {
+   "cols": "c37"
+  },
+  "jatkojohto": {
+   "cols": "c73"
+  }
+ }
+}

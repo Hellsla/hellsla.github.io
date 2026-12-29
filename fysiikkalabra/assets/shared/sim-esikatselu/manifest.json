@@ -60,9 +60,9 @@
   "settled": false
  },
  "fy2-8": {
-  "hash": "81757b8576b91088",
+  "hash": "edc3f6f4c640bcc7",
   "title": "Energiantuotanto, ympäristö ja ilmastonmuutos",
-  "bytes": 15644,
+  "bytes": 15490,
   "settled": false
  },
  "fy3-1": {
@@ -216,7 +216,7 @@
   "settled": true
  },
  "fy4-14": {
-  "hash": "a7c4e9cc4bff8af9",
+  "hash": "d8368dfc68078c56",
   "title": "Ilmanvastus ja putoaminen ilmassa",
   "bytes": 4260,
   "settled": true

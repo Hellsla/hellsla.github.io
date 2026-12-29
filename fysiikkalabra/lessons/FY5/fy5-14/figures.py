@@ -107,7 +107,7 @@ def ranges():
     f.tex((X(2e4) + X(1e7)) / 2, ya + 60, r"\text{ultraääni}", "middle")
     for fr, lab in ((20, r"20\,\text{Hz}"), (2e4, r"20\,\text{kHz}")):
         f.line(X(fr), ya - 30, X(fr), ya - 44, INK, 2)
-        f.tex(X(fr), ya - 56, lab, "middle")
+        f.tex(X(fr) + (4 if fr == 20 else -4), ya - 56, lab, "start" if fr == 20 else "end")
     marks = ((1, r"\text{maanjäristys}", 34, "start", 30), (15, r"\text{norsu}", 82, "middle", None),
              (1200, r"\text{puhe}", 34, "middle", None), (5e4, r"\text{lepakko}", 82, "middle", None),
              (3e6, r"\text{ultraäänikuvaus}", 34, "end", 572))
@@ -195,7 +195,7 @@ def beats():
     for u in (0, 0.5):
         f.line(x0 + W * u, yc - amp - 4, x0 + W * u, 286, MUTED, 1.5, "3 4")
     f.path(f"M{n(x0)},{n(282)} V{n(290)} H{n(x0 + W / 2)} V{n(282)}", stroke=INK, w=2)
-    f.tex(x0 + W / 4, 316, r"T_\text{H}", "middle", bg=True)
+    f.tex(x0 + W / 4, 320, r"T_\text{H}", "middle")
     return f.svg()
 
 
@@ -219,7 +219,7 @@ def doppler():
     f.add(f'<g clip-path="url(#fy514-clip1)">{"".join(g)}</g>')
     speaker(f, xs, ys, 0.9)
     f.arrow(xs + 14, ys - 40, xs + 76, ys - 40, VEL, 3, 14)
-    f.tex(xs + 84, ys - 40, r"\overline{v}_\text{L}", "start", color=VEL)
+    f.tex(xs + 84, ys - 40, r"\overline{v}_\text{L}", "start", color=VEL, bg=True)
     H.person(f, 566, ys + 34, IRON, INK, 0.2); f.tex(566, 160 + 8, r"\text{A}", "middle")   # drawn people as in the lessons
     H.person(f, 34, ys + 34, IRON, INK, 0.2); f.tex(34, 160 + 8, r"\text{B}", "middle")
     ra = [xs - m * vsT + m * vT for m in (2, 3)]

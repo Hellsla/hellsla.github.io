@@ -1,0 +1,32 @@
+{
+ "slides": {
+  "pimea": {
+   "cols": "c64"
+  },
+  "hubble": {
+   "cols": "c28",
+   "class": "tight"
+  },
+  "ratk": {
+   "cols": "c64",
+   "class": "tight",
+   "side": [
+    "$v \\approx {n:v4:3} \\cdot 10^{4}\\,\\text{km/s}$ and $H_0 \\approx {n:ex-H0:3}\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$"
+   ]
+  },
+  "taustasateily": {
+   "cols": "c46",
+   "class": "tight",
+   "side": [
+    "The spectrum now corresponds to a body at a temperature of $2.725\\,\\text{K}$: the **cosmic background radiation**."
+   ]
+  },
+  "alkurajahdys": {
+   "cols": "c28"
+  },
+  "alkuaineet": {
+   "cols": "c37",
+   "class": "tight"
+  }
+ }
+}

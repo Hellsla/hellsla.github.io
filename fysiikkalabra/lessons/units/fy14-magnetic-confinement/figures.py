@@ -96,7 +96,7 @@ def lorentz():
     f.path(f"M{n(cx + (r + 22) * math.cos(a1))},{n(cy + (r + 22) * math.sin(a1))} A{r + 22},{r + 22} 0 0 0 {n(cx + (r + 22) * math.cos(a0))},{n(cy + (r + 22) * math.sin(a0))}", stroke=INK, w=2.5)
     ex, ey = cx + (r + 22) * math.cos(a0), cy + (r + 22) * math.sin(a0)
     f.path(f"M{n(ex - 9)},{n(ey - 12)} L{n(ex)},{n(ey + 4)} L{n(ex + 9)},{n(ey - 10)} Z", INK)
-    f.rect(6, 8, 190, 88, WHITE, RULE, 2, 8)
+    f.rect(6, 8, 190, 88, "none", RULE, 2, 8)
     otimes(f, 28, 32, 9)
     f.tex(44, 32, r"\overline{B}\ \text{into}", "start", color=B_COL)
     f.tex(20, 70, r"\text{the page}", "start", color=B_COL)

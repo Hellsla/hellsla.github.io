@@ -208,9 +208,9 @@ Se kasvaa lämpötilan mukana ja on lähellä $4\,{}^\circ\text{C}$:ta nolla. Si
 
 Toisin kuin useimmat nesteet, vesi kutistuu lämmetessään välillä $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$.
 
-Talvella järven pintavesi jäähtyy, tihenee ja vajoaa. Tämä jatkuu, kunnes koko vesi on noin $4\,{}^\circ\text{C}$:ssa.
+Syksyllä järven pintavesi jäähtyy, tihenee ja vajoaa. Tämä jatkuu, kunnes koko vesi on noin $4\,{}^\circ\text{C}$:ssa.
 
-Sen jälkeen kylmempi vesi on kevyempää ja jää pintaan. Pohjan vesi pysyy noin $4\,{}^\circ\text{C}$:ssa, ja järvi jäätyy pinnalta.
+Sen jälkeen kylmempi vesi on kevyempää ja jää pintaan. Pohjan vesi pysyy talvellakin noin $4\,{}^\circ\text{C}$:ssa, ja järvi jäätyy pinnalta.
 **Järkevyys:** Kerroin $45 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on selvästi pienempi kuin kohdan c) vertailuarvo. Se on noin viidesosa siitä, koska $\gamma$ kasvaa lämpötilan mukana. Välillä $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ tilavuus pienenee, joten kerroin on siellä negatiivinen.
 
 ## fy3-8-L2-06
@@ -320,7 +320,7 @@ Asteikko olisi tiheä ja lukemisen epätarkkuus suuri. Lisäksi vesi kutistuu v�
 ## fy3-8-L2-09
 **Annettu:** pituuden muutos $\Delta l = 2{,}0\,\text{mm}$ alkulämpötilasta $20\,{}^\circ\text{C}$ alkaen; $(T,\Delta l)$-kuvaaja
 **Kysytty:** lämpötila $T$, jossa $\Delta l = 2{,}0\,\text{mm}$
-**Periaate:** Mittauspisteet ovat suoralla. Siksi pituuden muutos on suoraan verrannollinen lämpötilan muutokseen: $\Delta l = k\,\Delta T$. Kulmakerroin $k$ saadaan kuvaajan päätepisteistä. Sen avulla ratkaistaan $\Delta T$.
+**Periaate:** Kuvaaja on suora. Siksi pituuden muutos on suoraan verrannollinen lämpötilan muutokseen: $\Delta l = k\,\Delta T$. Kulmakerroin $k$ saadaan kuvaajan päätepisteistä. Sen avulla ratkaistaan $\Delta T$.
 **Kuvaajan lukeminen:** Suora alkaa ruudukon risteyksestä $(20\,{}^\circ\text{C};\ 0\,\text{mm})$. Se päättyy risteykseen $(70\,{}^\circ\text{C};\ 3{,}0\,\text{mm})$. Siis $\Delta T_\text{koko} = 70\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 50\,\text{K}$ ja $\Delta l_\text{koko} = 3{,}0\,\text{mm}$.
 **Kaava:** $$\begin{aligned} \Delta l_\text{koko} &= k\,\Delta T_\text{koko} \\
 k &= \dfrac{\Delta l_\text{koko}}{\Delta T_\text{koko}} \\
@@ -331,7 +331,7 @@ T &= 20\,{}^\circ\text{C} + \Delta T
 $$
 **Muunnokset:** Ei tarvita: kaikki pituudet ovat millimetreinä ja lämpötilan muutokset kelvineinä.
 **Sijoitus:** $k = \dfrac{3{,}0\,\text{mm}}{50\,\text{K}} = 0{,}060\,\dfrac{\text{mm}}{\text{K}}$, joten $\Delta T = \dfrac{2{,}0\,\text{mm}}{0{,}060\,\text{mm/K}} = 33{,}3\,\text{K}$ ja $T = 20\,{}^\circ\text{C} + 33{,}3\,\text{K} = 53{,}3\,{}^\circ\text{C}$
-**Vastaus:** $53\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten tiedossa $2{,}0\,\text{mm}$. Arvot luetaan ruudukon risteyksistä. Siksi hyväksytään $51{,}7\ldots54{,}9\,{}^\circ\text{C}$.
+**Vastaus:** $53\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten tiedossa $2{,}0\,\text{mm}$. Lämpötilan voi lukea myös suoraan kuvaajasta korkeudelta $2{,}0\,\text{mm}$. Lukemistarkkuuden vuoksi hyväksytään $51{,}7\ldots54{,}9\,{}^\circ\text{C}$.
 **Järkevyys:** Pituuden muutos $2{,}0\,\text{mm}$ on kaksi kolmasosaa koko muutoksesta $3{,}0\,\text{mm}$. Siksi lämpötilan pitää olla kaksi kolmasosaa tietä $20\,{}^\circ\text{C}$:sta $70\,{}^\circ\text{C}$:seen: $20 + \dfrac{2}{3} \cdot 50 \approx 53\,{}^\circ\text{C}$. Tulos on mitatulla välillä $20\ldots70\,{}^\circ\text{C}$.
 
 ## fy3-8-L2-10

@@ -1,0 +1,23 @@
+{
+ "slides": {
+  "ennuste1": {
+   "cols": "c73"
+  },
+  "tyonto": {
+   "cols": "c73"
+  },
+  "mallit": {
+   "cols": "c37",
+   "class": "tight",
+   "side": [
+    "The photon as mediator."
+   ]
+  },
+  "ratk": {
+   "class": "tight",
+   "side": [
+    "**b)** $N/t \\approx {n:N_m:2} \\cdot 10^{5}\\,\\tfrac{1}{\\text{s}}$"
+   ]
+  }
+ }
+}

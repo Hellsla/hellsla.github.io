@@ -82,6 +82,7 @@ def translations(jid):
 
 
 LESSONS = "lessons"
+SLIDES = "kalvot"       # the teacher's lesson slides of the unit (scripts/oppituntikalvot.py, work queue 120): no page is built from them
 LESSON_RE = re.compile(r"lesson-(\d{2})\.json")
 
 
@@ -251,8 +252,8 @@ def validate(icons=()):
             if h.get("status") == "planned" and isinstance(front, dict) and (set(t.get("front", {})) != set(front) or t["front"].get("icon") != front.get("icon")):
                 errs.append(f"{name}: front has the same keys and icon as {where}")
         for p in (DIR / jid).iterdir():
-            if p.is_dir() and p.name not in (ITEMS, PICS, LESSONS) and p.name not in i18n.languages():
-                errs.append(f"jaksot/{jid}/{p.name}/: a unit's folders are {ITEMS}/, {PICS}/, {LESSONS}/ and a language's code")
+            if p.is_dir() and p.name not in (ITEMS, PICS, LESSONS, SLIDES) and p.name not in i18n.languages():
+                errs.append(f"jaksot/{jid}/{p.name}/: a unit's folders are {ITEMS}/, {PICS}/, {LESSONS}/, {SLIDES}/ and a language's code")
         errs += validate_pages(jid)
     return errs
 

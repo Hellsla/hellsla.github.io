@@ -1,0 +1,14 @@
+{
+ "slides": {
+  "lineaarinen": {
+   "cols": "c64"
+  },
+  "sovitus": {
+   "cols": "c55",
+   "class": "tight",
+   "side": [
+    "The line **does not have to** pass through any point."
+   ]
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "slides": {
+    "otsikko": [["density"], ["unit"], ["water-displacement"]],
+    "herate": [["cube"], ["balance", "left2"], ["measuring-cylinder", "left2"]],
+    "tiheys": [["mass"], ["volume"], ["density", "left3"]],
+    "verrannollisuus": [["directly-proportional"], ["mass"], ["volume"], ["density", "left2"]],
+    "pysahdy-kolme": [["mass"], ["volume"], ["density"]],
+    "kaava": [["mass", "left2"], ["volume", "left2"], ["density", "left4"], ["directly-proportional", "left4"], ["slope", "left4"]],
+    "yksikot": [],
+    "sormenjalki": [["density"], ["pure-substance"], ["state-of-matter"], ["uncertainty", "left5"]],
+    "jaavuori": [["iceberg"], ["float"], ["density", "right2"]],
+    "siirtyma": [["volume"], ["water-displacement", "left2"], ["reading", "left4"], ["uncertainty", "left4"]],
+    "astia": [["container"], ["mass"], ["intercept", "left3"], ["slope", "left4"]],
+    "pysahdy-astia": [["intercept"], ["container"], ["slope", "left3"]],
+    "esim1": [["beam"], ["cross-section"], ["density"]],
+    "ratk1": [],
+    "virhekasitys": [["mass", "left2"], ["volume", "left2"], ["density", "left3"]]
+  }
+}

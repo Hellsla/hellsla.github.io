@@ -1,0 +1,13 @@
+{
+ "slides": {
+  "punnitus": {
+   "fi": {
+    "$\\dfrac{m}{M}$: ${n:inq-n-He:4}$, ${n:inq-n-N2:4}$, ${n:inq-n-ilma:4}$ ja ${n:inq-n-CO2:4}\\,\\text{mol}$": ""
+   },
+   "class": "tight",
+   "side": [
+    "Same $p$, $V$ and $T$: **the same number of moles**, whatever the gas."
+   ]
+  }
+ }
+}

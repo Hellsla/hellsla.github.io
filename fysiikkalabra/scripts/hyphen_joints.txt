@@ -28,6 +28,7 @@ asetus|arvo
 aste|asetu
 atomi|ydin
 atomi|ytim
+auto|proto
 avaruus|alu
 avaruus|asema
 betoni|element
@@ -53,6 +54,7 @@ energia|kvant
 energia|osa
 energia|osuu
 epävarmuus|arvi
+epä|orgaan
 etu|osa
 etäisyys|antur
 festivaali|alue
@@ -61,6 +63,7 @@ gamma|energ
 gamma|spektr
 giga|elektron
 happi|atom
+happi|yhd
 harjoitus|ympäris
 havainto|etäis
 heilahdus|aja
@@ -72,6 +75,7 @@ helium|ydin
 helium|ytim
 hiili|atom
 hiili|gramm
+hiili|yhd
 hiili|ytim
 hila|spektr
 huippu|asento
@@ -87,12 +91,14 @@ ilma|erist
 infrapuna|spektr
 intensiteetti|alue
 intensiteetti|ero
+ioni|yhd
 isotooppi|osa
 jakson|aiko
 jakson|aja
 jakson|ajo
 jarrutus|aine
 jarrutus|aja
+jatko-|opin
 johdin|aine
 johdin|osa
 johtavuus|elektron
@@ -252,6 +258,7 @@ maantie|ajo
 malli|atom
 massa|ero
 massa|osuu
+massa|prosent
 massa|spektr
 matala|energ
 matka|ero
@@ -265,6 +272,7 @@ metsä|alue
 mikro|elektron
 milliampeeri|alue
 milli|gramm
+mis|entalpia
 mitoitus|arvi
 mitoitus|arvo
 mittaus|aine
@@ -358,6 +366,7 @@ pää|osa
 radiohiili|ajo
 radon|atom
 radon|ytim
+rakenne|isom
 rakenne|osa
 rakenne|osi
 rakennus|aine
@@ -367,6 +376,8 @@ raskaus|aja
 rauta|ydin
 rauta|ytim
 reaktio|aja
+reaktio|entalpia
+reaktio|yht
 resistanssi|alue
 rinne|osa
 rontgen|spektr
@@ -388,6 +399,7 @@ sisä|osi
 sisä|planeet
 sovitus|ohje
 sovitus|yrity
+stereo|isom
 sulamis|aja
 suunta|ero
 suurempi|energ

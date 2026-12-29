@@ -1,0 +1,20 @@
+{
+  "slides": {
+    "otsikko": [["noise"], ["reverberation"], ["loudspeaker"], ["microphone"]],
+    "ennuste-taso": [["noise"], ["dose"], ["exposure"], ["action-value"]],
+    "melu": [["noise"], ["dose", "left2"], ["exposure", "left3"]],
+    "karvasolut": [["hair-cell", "left3"], ["tinnitus", "left4"]],
+    "vertailuaika": [["reference-time"], ["dose", "left2"]],
+    "tasolla115": [["dose"]],
+    "laki": [["exposure"], ["hearing-protectors"], ["limit-value", "left4"], ["action-value", "left5"]],
+    "esim1": [["noise"], ["hearing-protectors"], ["dose"], ["action-value"]],
+    "ratk1": [["reference-time"]],
+    "torjunta": [["noise-control"], ["hearing-protectors", "left3"]],
+    "huone": [["reflection"], ["internal-energy", "left3"]],
+    "jalkikaiunta": [["reverberation-time"]],
+    "ennuste-vastamelu": [["active-noise-cancelling"], ["microphone"], ["destructive", "left3"]],
+    "vastamelu": [["active-noise-cancelling"], ["opposite-phase"], ["hearing-protectors", "left4"]],
+    "kaiutin": [["loudspeaker"], ["microphone"]],
+    "tottuminen": [["hair-cell", "left3"]]
+  }
+}

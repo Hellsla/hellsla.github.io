@@ -140,7 +140,7 @@
     {
       "id": "fy3-12-L1-09",
       "level": 1,
-      "text": "Hirsimökin seinä on tehty männystä yhtenä hirsikerroksena. Seinän pinta-ala on $10\\,\\text{m}^2$ ja paksuus $d = 0{,}20\\,\\text{m}$. Seinän U-arvo saadaan kaavasta $U = \\dfrac{\\lambda}{d}$, jossa $\\lambda$ on aineen lämmönjohtavuus. Mökissä on $20\\,{}^\\circ\\text{C}$ ja ulkona $-10\\,{}^\\circ\\text{C}$.\n\nHae männyn lämmönjohtavuus MAFY-taulukosta (mafytaulukot.fi). Kuinka suuri lämpöteho johtuu seinän läpi ulos?",
+      "text": "Hirsimökin seinä on tehty männystä yhtenä hirsikerroksena. Seinän pinta-ala on $10\\,\\text{m}^2$ ja paksuus $d = 0{,}20\\,\\text{m}$. Seinän U-arvoa arvioidaan kaavalla $U = \\dfrac{\\lambda}{d}$, jossa $\\lambda$ on aineen lämmönjohtavuus. Kaava ei ota huomioon seinän pintojen lämmönvastusta, joten todellinen U-arvo on hieman pienempi. Mökissä on $20\\,{}^\\circ\\text{C}$ ja ulkona $-10\\,{}^\\circ\\text{C}$.\n\nHae männyn lämmönjohtavuus MAFY-taulukosta (mafytaulukot.fi). Kuinka suuri lämpöteho johtuu seinän läpi ulos?",
       "lookup": "MAFY",
       "answer": 210,
       "unit": "W",

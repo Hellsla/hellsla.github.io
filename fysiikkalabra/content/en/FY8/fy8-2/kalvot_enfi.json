@@ -1,0 +1,14 @@
+{
+ "slides": {
+  "spektrit": {
+   "cols": "c28"
+  },
+  "absorptio": {
+   "cols": "c55"
+  },
+  "fluoresenssi": {
+   "cols": "c28",
+   "class": "tight"
+  }
+ }
+}

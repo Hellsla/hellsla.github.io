@@ -149,21 +149,32 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 
 ## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
-- 116.1 Tekniikka, avainsanamerkintä, luettelon FI · EN · EN+FI ja pilotti: massa ja paino, Newtonin II laki, voiman momentti. Vertailukuvat opettajalle ennen julkaisua. **Varattu: claude/kalvot-en-fi**
 - 116.2 Pilotin korjaukset opettajan palautteen mukaan.
-- 116.3 Laajennus FY1–FY9:ään ja kattavuusraportti (puuttuvat kieliversiot, poikkeavat rakenteet, käsin tarkistettavat kohdat).
+
+## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
+Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 ja 3 (kemian ohje, `chemistry-reviewer`, tuotantolinja, mhchem) valmiit (#2199, #2201). Kemian asiantuntija tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`).
+- 121.4 Malliluku ke1-7 (`/lesson ke1-7`, suunnitelma `docs/kemia/ke1-7-suunnitelma.md`, B 1139). **Varattu: claude/lesson-ke1-7.** Luku, kuvat ja kotimittauksen ohje opettajalle ennen julkaisua; atomimassat opettaja vertaa MAOLiin.
+- 121.5 Linkki fysiikan etusivulta kemiaan, kun ensimmäiset oppitunnit ovat valmiit (paikka ja teksti opettajalle). Vaiheet 5–6 suunnitelmassa.
+
+## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
+Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
+- 122.1 Vielä ilman palkkia: fy4-13 kalvo 14 (`veto`) ja fy5-2 kalvo 15 (`kantaja-paahan`), sisältö ei mahdu palkin kanssa (raportti `docs/audits/2026-12-28-palkki-symbolikalvot/`).
+- 122.2 FY9:n `kooste`- ja `tunnista`-kalvot ilman palkkia: rivi kerrallaan paljastuva luettelo vaatii muutoksen yhteiseen koodiin.
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)
 Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryhmä 6 (FY6-27, KOE-07, UX-02, UX-06) odottaa.
-- 117.1 Tarkistukset loppuun, vain raportit (QA-03, QA-04, KOE-05): FY1–FY2, FY3–FY4, FY5–FY6, FY7–FY8. **Varattu: claude/tarkistus-fy1-2, -fy3-4, -fy5-6, -fy7-8**
-- 117.2 Numeeristen vastauskenttien selaintesti kaikille kentille (QA-05). **Varattu: claude/vastauskentat**
-- 117.3 Löydösten korjaukset kurssi kerrallaan 117.1:n ja 117.2:n raporteista. FY3–FY4 raportista #2155: **Varattu: claude/korjaukset-fy3-4** · FY7–FY8 raportista #2156: **Varattu: claude/korjaukset-fy7-8** · FY5–FY6 raportista #2157: **Varattu: claude/korjaukset-fy5-6**. Jaetut jäljelle: nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki)
-- 117.8 Englannin tunnukset F_d ja F_b (B 1100): FY4 haarassa claude/korjaukset-fy3-4, muut kurssit ja yhteiset paikat **Varattu: claude/en-tunnukset**
+- 117.3 Tarkistuksen korjauksista jäljellä jaetut kohdat (muu julkaistu #2171): nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki). `scripts/test_vastaus_nykykaytos.py`: valmiin sivun kerrosta CI ei aja (`--no-built`).
+- 117.8 Englannin tunnukset F_d ja F_b (B 1100) julkaistu #2171. Avoinna: jousen voiman F_v englanniksi (fy5-8, `sim.js:188`), fy5-2:n laatikon voima F_b ja sukeltajan F_d, FY6:n, FY7:n ja FY14:n iso alaindeksi F_B.
 - 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; ehdotukset opettajalle pieninä erinä.
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
-- 117.7 Kuvien fysiikan korjaukset FY1–FY2 raportista `docs/audits/2026-12-23-kuvien-fysiikka/FY1-2.md` (69 löydöstä, jäi jonosta pois): ensin fy2-7 sähköverkko ja fy1-4 vedenkeitin; kuvat opettajalle. **Varattu: claude/kuvakorjaukset-fy1-2**
-- 117.9 FY1–FY2:n kuvista tekemättä jääneet (lista `docs/audits/2026-12-26-kuvakorjaukset-fy1-2/TEKSTIT.md`, "Ei tehty"): uudet piirrokset (fy1-1 Magellanin pilvi, fy1-2 `hero`, fy1-3 `hero`, fy1-5 `two-friends`, fy1-6 `hero`, fy1-8 rinne, fy2-6 jäähdytystorni ja `hero`) opettajalle kuvapareina; FY1-koe (1), FY1-sovella (2) ja FY2-rutiinit (3) omien katselmointiensa kautta.
-- 117.10 FY9, FY10 ja FY14: piirrosten tasalaatuisuus (opettaja 2026-12-26 "could you check the quality of the drawn images after 8? seems the quality varies quite alot"; koordinaattori katsoi 467 kuvaa). a) Piirrosvirheet: fy10-kondensaattori `circuit` (kaksi plusmerkkiä päällekkäin), fy10-hyppy `forces` (G laatikon reunan päällä), fy14-fr-cadarache `map` (karkea, N-nuoli rantaviivan päällä, 20 km reunassa), fy9-energia-pankki `tikapuut-kohteet` (viiva tekstin läpi), (`kuvio-tehtava` ja `karuselli` korjataan #2162:ssa, B 1107). b) Tausta: FY10:n kuvaajissa vihreä ja beige sekaisin, vihreällä beiget laput; fy14-big-machines `budget` ja fy14-iron-curtain `thomson` valkoinen kortti. c) Henkilöt eri tyyleillä: fy10-hyppy, fy10-hissi, fy14-fusion-debate heikoimmat; tyyli fy10-aanennopeus `hero` (B 1106), uudet kuvat NYT/UUSI hyväksyttäviksi.
-- 117.11 FY6, pieniä kuvakorjauksia (#2162:n huomiot): fy6-4:n WebP-piireissä (series, mixed, task-parallel, task-mixed, siirto-mixed) rako johtimen ja pariston levyn välissä; fy6-13 `source()` valkoinen laatikko; fy6-1 valkoiset täytöt.
+- 117.9 FY1–FY2: FY1-koe (1), FY2-koe (tehtävän 2 b kaava kahdelle riville), FY1-sovella (2) ja FY2-rutiinit (3) omien katselmointiensa kautta (lista `docs/audits/2026-12-26-kuvakorjaukset-fy1-2/TEKSTIT.md`, "Ei tehty"). Uudet piirrokset on hyväksytty (B 1115) ja tulevat #2159:n mukana. Sama jäähdytystornin tunnus vielä: fy3-11 `hero`, FY14 fusion-society (`docs/audits/2026-12-26-piirrokset-fy1-2/README.md`).
+- 117.10 FY9: `fy9-energia-pankki` `tikapuut-kohteet` (viiva tekstin läpi). FY10 ja FY14 julkaistu #2171.
+- 117.11 FY6, pieniä kuvakorjauksia (#2162:n huomiot): fy6-4:n WebP-piireissä (series, mixed, task-parallel, task-mixed, siirto-mixed) rako johtimen ja pariston levyn välissä; fy6-13 `source()` valkoinen laatikko; fy6-1 valkoiset täytöt. Lisäksi fy4-5 `hissi-c`: nopeusnuoli on punainen kuten voimat; muualla nopeus on sininen. Rutiinitehtävien kuvat: `rutiini-energiahavio` (E_k on sininen ja W oranssi, B 1039: E_k oranssi) ja `fy9-rutiini-noste` (nostevoiman nuoli on kappaleen sisällä, B 820: ulkoa, kärki koskettaa kappaletta).
+- 117.12 FY1:n simulaatiot (haara `claude/simulaatiot-fy1-piirto`): Suuri Magellanin pilvi (hyväksytty, B 1115), fy1-3:n asteikon viivat, fy1-6:n pysäytys näytetylle kymmenesosalle. Täydet katselmoinnit kerralla kaikilla kolmella kielellä.
+- 117.13 FY8 (ja FY7, FY9): julkaistuja kuvia ilman kirjattua hyväksyntää: fy8-8 `chart`, `spectrum`; fy8-12 `energia`, `tuntematon`; FY8-koe `k1-stop`, `k2-graph`, `k3-graph`, `k6-graph`; FY7-koe `k1-flux`, `k2-graph`, `k7-graph`; FY9-koe `hero` ja kuvaajat. Yksi arkki opettajalle.
+- 117.14 Julkaistujen oppituntikalvojen pienet virheet (#2169:n raportti, `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`, "Julkaistujen esitysten virheet"): fy4-5 "An lift", fy2-7 lähdemerkintä, päällekkäiset kuvan nimet 14 luvussa, FY9:n katkeavat simulaatiolukemat, fy5-5 `miksi`: sama voima on englanniksi 2,0 N ja suomeksi 1,96 N. Lisäksi fy5-14 kalvo 6 ("20 Hz" ja "20 kHz") ja fy5-13 kalvo 10 ("displacement of the air" ja "open at both ends") päällekkäin. Kuvat opettajalle NYT/UUSI.
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
+
+## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
+- 120.2 Muut FY14- ja TSC-oppitunnit samalla tavalla erissä (mallit B 1124; FY14:n erä 1 B 1131). Kunkin erän kalvot ja termit opettajalle ennen julkaisua.

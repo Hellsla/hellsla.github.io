@@ -243,7 +243,7 @@ Pisteiden suhde $\tfrac{\Delta\lambda}{1 - \cos\theta}$ on $2{,}39\,\text{pm}$, 
 **Kaava:** $\Delta\lambda = k \cdot (1 - \cos\theta)$, missä $k$ on suoran kulmakerroin
 **Muunnokset:** Ei tarvita: kaikki aallonpituudet ovat pikometreinä. Luku $1 - \cos\theta$ on yksikötön.
 **Sijoitus:** Kulmalla $\theta = 180\,{}^\circ$ on $\cos 180\,{}^\circ = -1$, joten $1 - \cos\theta = 2$ ja $\Delta\lambda = 2{,}426\,\text{pm} \cdot 2 = 4{,}852\,\text{pm}$. Kulmakerroin $2{,}426\,\text{pm}$ on origon kautta kulkevan suoran sovitus kaikkiin viiteen pisteeseen. Arvo $2$ on hieman suurimman mitatun pisteen ($1{,}866$) ulkopuolella, joten tulos on suoran jatke. Jatke on perusteltu, koska pisteet asettuvat suoralle ja suora kulkee fysikaalisesti perustellusti origon kautta.
-**Vastaus:** $4{,}85\,\text{pm}$. Aallonpituuden muutokset tunnetaan noin $0{,}01\,\text{pm}$:n tarkkuudella, joten kolme merkitsevää numeroa on perusteltu.
+**Vastaus:** $4{,}85\,\text{pm}$. Pisteet poikkeavat suorasta enintään noin $0{,}04\,\text{pm}$. Viiden pisteen sovituksesta tuloksen epävarmuus on noin $0{,}02\,\text{pm}$, joten kolme merkitsevää numeroa on perusteltu.
 **Järkevyys:** Suurin kuvaajan piste $\theta = 150\,{}^\circ$ antaa $4{,}55\,\text{pm}$, ja takaisinsironta on vielä suurempi kulma, joten arvon on oltava vähän suurempi, $4{,}85\,\text{pm}$. Aallonpituus kasvaa vain noin $\tfrac{4{,}85}{71{,}10} \approx 6{,}8\,\%$, joten sironneen fotonin aallonpituus on noin $75{,}95\,\text{pm}$.
 
 ## fy8-4-L2-07
@@ -345,7 +345,7 @@ $$. Kulmalla $\theta = 120\,{}^\circ$ on $\cos 120\,{}^\circ = -0{,}5$.
 &\cdot 8{,}863) \cdot 10^{-48}\,\text{kg}^2\text{m}^2/\text{s}^2 \\
 &= 2{,}480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2
 \end{aligned}
-$$, joten $p_\text{e} = 1{,}575 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$. c) Liikemäärästä $E_\text{k} = \dfrac{2{,}480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2}{2 \cdot 9{,}109 \cdot 10^{-31}\,\text{kg}} = 1{,}361 \cdot 10^{-16}\,\text{J} = 850\,\text{eV}$. Energian säilymisestä $$
+$$, joten $p_\text{e} = 1{,}5748 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}$. c) Liikemäärästä $E_\text{k} = \dfrac{2{,}480 \cdot 10^{-46}\,\text{kg}^2\text{m}^2/\text{s}^2}{2 \cdot 9{,}109 \cdot 10^{-31}\,\text{kg}} = 1{,}361 \cdot 10^{-16}\,\text{J} = 850\,\text{eV}$. Energian säilymisestä $$
 \begin{aligned}
 E_\text{k} &= 2{,}794 \cdot 10^{-15}\,\text{J} \\
 &- 2{,}657 \cdot 10^{-15}\,\text{J} \\

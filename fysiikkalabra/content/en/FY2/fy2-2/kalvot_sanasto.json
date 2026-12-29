@@ -1,0 +1,18 @@
+{
+  "slides": {
+    "otsikko": [["prefix"]],
+    "pyora": [],
+    "ketju": [["radiation"], ["thermal-energy"], ["heat", "left2"]],
+    "ennuste": [["chemical-energy"]],
+    "joule": [["chemical-energy", "left3"], ["kinetic-energy", "left3"], ["thermal-energy", "left3"]],
+    "etuliitteet": [["prefix", "left3"]],
+    "tikapuut": [],
+    "tikkaat": [["order-of-magnitude"]],
+    "aurinko": [],
+    "esim1": [["chemical-energy"], ["thermal-energy"]],
+    "ratk1": [["thermal-energy", "left6"]],
+    "esim2": [["thermal-energy"]],
+    "ratk2": [["thermal-energy"]],
+    "loppu": [["heat", "v"], ["power", "left3"]]
+  }
+}

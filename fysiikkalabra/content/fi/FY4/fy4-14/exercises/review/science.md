@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c334c31e5875c037
+CONTENT-HASH: df9da0ecb395f14c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Mode: delta. Judged: L1-08, L2-05, L2-07, L2-08, L3-01, L3-02 and L3-04 where the diff touches them. The rest was not reviewed again.
-- L2-05 recomputed: a = 4.50 m/s², F_v = 0.1062 N. The new answer 0.11 N is 3.6 % off the key and inside the new 5 % tolerance.
-- L3-04 recomputed: a = -17.5 m/s², F_v = 2239 N, G = 804.4 N, ratio 2.78, net force 1435 N up. The new answer 2.2·10³ N is 1.8 % off, inside 3 %.
-- L2-08 recomputed: a = 1.50 m/s², F_v = 623 N, 84.7 % of G = 735.8 N. The answer 620 N is inside 5 %. Calling the mean over 6–10 s an estimate at 8 s is right.
-- L2-07 and L3-04, "varjo täyttyy vähitellen": consistent with the tables. In L3-04 a full canopy (terminal speed 5.6 m/s) would give about 15 times the weight at 22 m/s; the data give 2.8.
-- L2-07 still has exactly one right option.
-- L3-01 and L3-02 diagrams (data judged, not rendered): the added velocity arrows are right: down before and after the change of posture; up when rising, down when falling. Drag opposes each. Answers 4.91 and 6.00 m/s² confirmed.
-- L1-08: 1500/588.6 = 2.5, the reworded check is right.
+- Mode: delta. Judged: the Voimakuvio steps and diagrams of L1-05 and L2-04 with their solutions. The other tasks stand on the earlier PASS.
+- Both diagrams were rendered from their specs and looked at (labels unrendered, arrows and places as on the page).
+- L1-05: air resistance ends at the front face pointing back; the road's friction F forward and the rolling resistance F_r back both run along the ground at the lower face; G from the centre, N from the contact surface. Text and diagram agree. 24 = 18 + 6.0 N, so the net force is zero, as the constant speed requires.
+- L2-04: air resistance at the front, rolling resistance at the ground, both back; no forward force; acceleration drawn apart from the body, backwards. 630 N / 1200 kg = 0.525 m/s².
+- Rolling resistance acts from the road on the tyres, so moving it from the body's side to the lower face is a correction of the point of application.
+- The diagrams say that horizontal and vertical forces are drawn to different scales, so the lengths do not mislead.
+- No third-law pair, velocity or component is drawn as a force.
 - Hash the same at the start and the end.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6666a9104a20d7e4
+CONTENT-HASH: 89c9d8bbb0044e8c
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] answer fy6-9-L2-09 — after the answer box the text starts with the fragment "On lyhin latausaika." — kirjoita "Tämä on lyhin latausaika."
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-9 L1-02, L2-09.
-- no horizontal overflow, no KaTeX error on these.
+- Delta review of the packet's diff.
+- Own 390 px element captures of the current preview/fi-easy (card's answer and solution open): fy6-9-L3-03, changed Järkevyys ending "alle kymmenesosa siitä".
+- No KaTeX error, no horizontal overflow.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 5

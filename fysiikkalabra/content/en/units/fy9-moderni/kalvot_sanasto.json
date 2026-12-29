@@ -1,0 +1,17 @@
+{"slides": {
+  "otsikko": [["photon"], ["half-life"], ["radiation-dose"]],
+  "ennuste": [["electron"]],
+  "fotonit": [["photon"]],
+  "ydin": [["decay"], ["mass-number", "left4"], ["charge-number", "left4"]],
+  "simulaatio": [["half-life"]],
+  "sateily": [["radiation-dose"], ["radiation"], ["dose-rate", "left6"]],
+  "tunnista": [],
+  "virhe-taso": [["photon"], ["energy-level"]],
+  "virhe-puoli": [["nucleus"], ["half-life", "left3"]],
+  "virhe-etaisyys": [["dose-rate"], ["radiation", "left2"]],
+  "esim": [["activity"], ["half-life"], ["nucleus"]],
+  "ratk": [["activity", "left4"], ["half-life", "left1"]],
+  "kasvivalo": [["ionisation"], ["photon", "left2"], ["electron", "left2"]],
+  "sidos": [["fission"], ["fusion"], ["binding-energy", "left2"]],
+  "kooste": []
+}}
