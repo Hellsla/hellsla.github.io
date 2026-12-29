@@ -190,7 +190,9 @@ A: $m_\mathrm{Fe} = \dfrac{100\,\text{mg}}{151{,}91\,\text{g/mol}} \cdot 55{,}85
 
 B: hiiltä on $4$, vetyä $2$ ja happea $4$ atomia.
 
-B: $$\begin{aligned} M &= 55{,}85\,\text{g/mol} \\ &\quad + 48{,}04\,\text{g/mol} \\ &\quad + 2{,}016\,\text{g/mol} \\ &\quad + 64{,}00\,\text{g/mol} \\ &= 169{,}91\,\text{g/mol} \end{aligned}$$
+B: $$\begin{aligned} M(\ce{C4H2O4}) &= 48{,}04\,\text{g/mol} \\ &\quad + 2{,}016\,\text{g/mol} \\ &\quad + 64{,}00\,\text{g/mol} \\[4pt] &= 114{,}06\,\text{g/mol} \end{aligned}$$
+
+B: $M = 55{,}85\,\text{g/mol} + 114{,}06\,\text{g/mol} = 169{,}91\,\text{g/mol}$
 
 B: $m_\mathrm{Fe} = \dfrac{100\,\text{mg}}{169{,}91\,\text{g/mol}} \cdot 55{,}85\,\text{g/mol} = 32{,}9\,\text{mg}$
 **Vastaus:** Valmisteessa A on enemmän rautaa, $36{,}8\,\text{mg}$, kolme merkitsevää numeroa, koska yhdisteen massa on tabletin annettu tarkka määrä. Vertailu on laskuharjoitus, ei annosteluohje.
