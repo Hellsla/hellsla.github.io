@@ -9,6 +9,7 @@ In a browser on fy4-1:
     today is not solved by the next pick; a damaged store is left alone; ?ohjaus=0 switches it off
   - the records in the backup file, the QR packet and the whole-work file, and merged back, on the privacy page; none of
     it, and no sentence about it there, without the switch
+  - the module page's goals panel and practice results, and the task link under a chapter-end rating
 Exit status 1 on any failure."""
 import functools, http.server, json, pathlib, re, sys, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -170,6 +171,53 @@ with sync_playwright() as pw:
     expect("the newer outcome wins, an older one changes nothing", merged[0] == 1 and merged[1]["fy4-1-L1-01"]["c"] == "own" and merged[1]["fy4-1-L1-02"]["c"] == "own", merged)
     bad = page.evaluate("""() => { try { window.flTransfer.groups.find((g) => g.name === 'practice').check({ tasks: { 'fy4-1-L1-01': { c: '<b>', last: 'x' } } }); return 'taken'; } catch (e) { return 'refused'; } }""")
     expect("a wrong record is refused", bad == "refused", bad)
+
+    # ---- step 4: the module page's goals panel and practice results, and the link under a chapter-end rating ----
+    MOD = PAGE.replace("fy4-1.html", "FY4.html")
+    def rate(items):
+        return json.dumps({"v": 1, "items": {f"tavoite-{k}": {"level": v, "history": []} for k, v in items.items()}})
+    def done(**c):
+        return json.dumps({"v": 1, "tasks": {i.replace("_", "-"): {"c": v, "last": "2026-12-01"} for i, v in c.items()}})
+    seed({"ruukkilabra:itsearvio:fy4-1": rate({1: "c"})}, MOD)
+    page.click(".my-toggle")
+    page.wait_for_selector(".sm-grid")
+    expect("switch off: the grid is one picture, no buttons, panel or results",
+           page.evaluate("() => document.querySelector('.sm-grid').getAttribute('role')") == "img" and not page.query_selector(".oh-col, .oh-panel, .oh-res"))
+    seed({"ruukkilabra:ohjaus-kokeilu": "1", "ruukkilabra:itsearvio:fy4-1": rate({1: "c", 2: "b"}),
+          KEY: done(fy4_1_L1_05="own", fy4_1_L1_09="own", fy4_1_L2_04="own", fy4_1_L1_01="todo", fy4_1_L1_02="sol", fy4_1_L1_04="hint")}, MOD)
+    page.click(".my-toggle")
+    page.wait_for_selector(".oh-col")
+    expect("one button for each mapped chapter's column", page.eval_on_selector_all(".oh-col", "(b) => b.map((x) => x.dataset.ch)") == ["fy4-1", "fy4-2", "fy4-3"])
+    expect("a column's button reaches the grid's last row", page.evaluate("() => { const b = document.querySelector('.oh-col').getBoundingClientRect(), g = document.querySelector('.sm-grid').getBoundingClientRect(); return b.height >= g.height - 4; }"))
+    expect("every cell's name says its level", page.eval_on_selector_all(".sm-cell:not(.sm-gap)", "(c) => c.every((x) => x.getAttribute('role') === 'img' && /\\(.+\\)$/.test(x.getAttribute('aria-label')))"))
+    expect("the panel is closed until a chapter is chosen", not page.is_visible(".oh-panel"))
+    page.click('.oh-col[data-ch="fy4-1"]')
+    expect("the chapter's three goals", page.locator(".oh-goal").count() == 3 and page.inner_text(".oh-panel h3").startswith("Luku 1 · "))
+    page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
+    goals = [page.locator(".oh-goal").nth(i).inner_text() for i in range(3)]
+    expect("three own: one more; level in words", "Osaan osittain" in goals[0] and "3 itse" in goals[0] and "Kokeile vielä yhtä" in goals[0], goals[0])
+    expect("repeated difficulties with a known goal: check it", "1 vihjeen" not in goals[1] and "1 harjoiteltavaa" in goals[1] and "Varmista osaamisesi" in goals[1], goals[1])
+    expect("one task with a hint, not rated: do a task or two more", "ei vielä arvioitu" in goals[2] and "1 vihjeen avulla" in goals[2] and "Tee vielä tehtävä tai kaksi" in goals[2], goals[2])
+    href = page.eval_on_selector(".oh-goal:nth-of-type(2) .oh-go", "(a) => a.getAttribute('href')")
+    expect("the next task is the one to practise", href == "fy4-1.html#fy4-1-L1-01", href)
+    for t in [t for t in page.evaluate("() => [...document.querySelectorAll('.oh-links a, .oh-go')].map((a) => a.getAttribute('href'))") if t.startswith("fy4-1.html#")]:
+        anchor = t.split("#")[1]
+        if f'id="{anchor}"' not in (SITE / "fy4-1.html").read_text():
+            expect("a panel link leads to a place on the page", False, t)
+    res = page.inner_text(".oh-res")
+    expect("results are closed, and count each outcome", not page.evaluate("() => document.querySelector('.oh-res').open") and "Harjoittelun tulokset" in res)
+    page.click(".oh-res > summary")
+    res = [x.strip() for x in page.eval_on_selector_all(".oh-res li", "(l) => l.map((x) => x.textContent)")]
+    expect("3 own, 1 hint, 1 solution, 1 to practise", [x.split()[0] for x in res] == ["3", "1", "1", "1", "0"], res)
+    page.set_viewport_size({"width": 390, "height": 900})
+    expect("390 px: no horizontal scroll", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
+    page.set_viewport_size({"width": 1280, "height": 900})
+    seed({"ruukkilabra:ohjaus-kokeilu": "1"}, PAGE)
+    page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="d"]')
+    go = page.query_selector('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] .pr-go')
+    expect("a goal rated 'harjoittelen vielä' offers a task", go is not None and go.get_attribute("href") == "#fy4-1-L1-01" and "1-1" in go.inner_text())
+    page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="a"]')
+    expect("a goal rated 'osaan opettaa' offers none", page.query_selector('#itsearvio-tavoitteet .pr-go') is None)
 
     page.goto(PAGE + "?ohjaus=0")
     expect("?ohjaus=0 switches it off", page.evaluate("() => localStorage.getItem('ruukkilabra:ohjaus-kokeilu')") is None)

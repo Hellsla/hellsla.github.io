@@ -1,7 +1,8 @@
 /* Learning guidance, step 2 (work queue 115, B 1152): what happened at each chapter exercise, and a mark that says it:
    solved alone, solved with a hint, the solution looked at, to practise, own solution saved. A pilot: build.py adds this
    file to the chapters of the goal map (tavoitteet/<course>.json) only, and it does nothing until the trial is switched
-   on in this browser (?ohjaus=1; ?ohjaus=0 switches it off). "Done" (lesson.js, tehty.js) is not read or changed, and
+   on in this browser (?ohjaus=1; ?ohjaus=0 switches it off). Under a chapter-end goal rated c or d: a link to a task of it.
+   "Done" (lesson.js, tehty.js) is not read or changed, and
    nothing is concluded from work done before the trial.
    Kept on this device only, nothing sent: ruukkilabra:harjoittelu
      { v: 1, tasks: { <task id>: { c: own|hint|sol|todo|saved, w: wrong answers, last: day,
@@ -108,6 +109,24 @@
       r.c = day.s ? 'sol' : 'todo';
     });
   });
+
+  // under a chapter-end statement rated "osaan osittain" or "harjoittelen vielä": one link to a task of that goal
+  const G = (() => { try { return JSON.parse(script.dataset.g); } catch (e) { return {}; } })();
+  const offer = (fs) => {
+    const ids = (G[String(fs.dataset.sa).replace('tavoite-', '')] || []).filter((id) => tasks.some((li) => li.id === id));
+    const on = fs.querySelector('input:checked'), old = fs.querySelector('.pr-go');
+    if (old) old.remove();
+    if (!on || !/^[cd]$/.test(on.value) || !ids.length) return;
+    const all = (read() || { tasks: {} }).tasks, is = (c) => ids.find((id) => obj(all[id]) && all[id].c === c);
+    const li = document.getElementById(is('todo') || is('sol') || ids.find((id) => !(obj(all[id]) && all[id].c)) || ids[0]);
+    if (!li.dataset.num) return;
+    const a = document.createElement('a');
+    a.className = 'pr-go'; a.href = '#' + li.id; a.textContent = String(T.mx_practise || '').replace('{{num}}', li.dataset.num);
+    fs.append(a);
+  };
+  const rated = [...document.querySelectorAll('#itsearvio-tavoitteet fieldset.sa-rate')];
+  rated.forEach((fs) => fs.addEventListener('change', () => offer(fs)));
+  window.addEventListener('load', () => rated.forEach(offer));   // after inquiry.js has put back the chosen levels
 
   window.addEventListener('storage', (e) => { if (!e.key || e.key === KEY) draw(); });
   document.addEventListener('fl:pad-change', () => setTimeout(draw, 0));

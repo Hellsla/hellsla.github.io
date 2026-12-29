@@ -74,6 +74,7 @@
     // no legend under the map (teacher 2026-11-08: it took too much room); each cell's title names its level
     box.hidden = false;
     showWrap(box.closest('details'));
+    box.dispatchEvent(new CustomEvent('fl:selfmap', { bubbles: true }));   // ohjaus.js (the guidance trial) adds to the grid
   };
   draw();
   const wrap = box.closest('details');   // measured only when shown: the staircase is decided when the view opens

@@ -48,7 +48,7 @@ if SITE.name == "site.tmp":
 else:
     SITE.mkdir(exist_ok=True)                         # preview/ is shared by agents building at the same time, so it is never wiped
 TPL = ROOT / "templates"
-for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js", "harjoittelu.js"): shutil.copy(TPL / f, SITE / f)
+for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js", "harjoittelu.js", "ohjaus.js"): shutil.copy(TPL / f, SITE / f)
 (SITE / "kortit.js").write_text((TPL / "kortit.js").read_text().replace("/*FL_JOINTS*/", ",".join(json.dumps(f"{t[:n]}|{t[n:]}", ensure_ascii=False) for t, n in tablefit.JOINTS)))   # the cards hyphenate as tablefit.py does
 card_files = concept_cards.publish(SITE)   # site/kortit/<module>.json, read by Käsitetakomo (scripts/concept_cards.py)
 # p5 + KaTeX, no CDN needed. The read-aloud model and onnxruntime-web are not part of the site (teacher 2026-11-04,
@@ -181,9 +181,50 @@ def self_goals(course, lid, lang):
 
 def guidance_script(course, lid):
     """templates/harjoittelu.js (work queue 115) on the chapters of the course's goal map, with its texts; "" elsewhere."""
+    mine = {g["id"].rsplit("-t", 1)[1]: g["main"] for g in goal_map(course) if g["id"].startswith(lid + "-t")}
+    if not mine: return ""
+    return f'<script src="harjoittelu.js" data-t="{esc(json.dumps(T("harjoittelu"), ensure_ascii=False))}" data-g="{esc(json.dumps(mine))}"></script>'
+
+
+def goal_map(course):
     path = courses.ROOT / "tavoitteet" / f"{course.lower()}.json"
-    if not path.is_file() or not any(g["id"].startswith(lid + "-t") for g in json.loads(path.read_text(encoding="utf-8"))["goals"]): return ""
-    return f'<script src="harjoittelu.js" data-t="{esc(json.dumps(T("harjoittelu"), ensure_ascii=False))}"></script>'
+    return json.loads(path.read_text(encoding="utf-8"))["goals"] if path.is_file() else []
+
+
+def guidance_module(course, lang):
+    """The module page's part of the guidance trial (work queue 115, templates/ohjaus.js): the goal map by chapter, the
+    running numbers of the mapped tasks and the texts; "" for a course without a goal map."""
+    goals = goal_map(course)
+    if not goals: return ""
+    ids = [l["id"] for l in curriculum[course].get("lessons", [])]
+    chapters, nums = {}, {}
+    for g in goals:
+        lid = g["id"].rsplit("-", 1)[0]
+        if lid not in chapters:
+            meta = next(m for m in (courses.ROOT / "content" / l / course / lid / "meta.json" for l in (lang, i18n.SOURCE)) if m.is_file())
+            chapters[lid] = {"title": f'{T("site.chapter_n", n=ids.index(lid) + 1)} · {json.loads(meta.read_text(encoding="utf-8"))["title"]}', "goals": []}
+            k = 0
+            for items in (assigned.exercises(course, lid) or {}).values():
+                for e in items: k += 1; nums[e["id"]] = f"{ids.index(lid) + 1}-{k}"
+        chapters[lid]["goals"].append({"theory": bool(g["theory"]), "sim": g["sim"][0] if g["sim"] else "", "example": g["example"], "main": g["main"], "secondary": g["secondary"]})
+    data = {"t": T("harjoittelu"), "chapters": chapters, "nums": nums}
+    return ('<script id="fl-ohjaus" type="application/json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + '</script><script src="ohjaus.js"></script>')
+
+
+def theory_anchors(course, lid, md_text, folder):
+    """An anchor span-teoria-tN inside the ### heading a goal of the map names, for the module page's "Lue teoria". The
+    map names the Finnish heading; a translation is cut like the Finnish text, so its heading is found by its place."""
+    wanted = [g for g in goal_map(course) if g["id"].startswith(lid + "-t") and g["theory"]]
+    if not wanted: return md_text
+    heads = lambda t: re.findall(r"^### +(.+?)\s*$", t, re.M)
+    fi, own = heads((courses.ROOT / "content" / i18n.SOURCE / course / lid / "lesson.md").read_text(encoding="utf-8")), heads(md_text)
+    if len(fi) != len(own): return md_text
+    marks = {fi.index(g["theory"]): g["id"].rsplit("-", 1)[1] for g in wanted if g["theory"] in fi}
+    n = iter(range(len(own)))
+    def mark(m):
+        i = next(n)
+        return m.group(0).rstrip() + (f' <span id="teoria-{marks[i]}"></span>' if i in marks else "")
+    return re.sub(r"^### +.+$", mark, md_text, flags=re.M)
 
 
 def course_block(course, lang):
@@ -229,7 +270,7 @@ def progress_view(themes, given, block, always=False):
 def progress_section(course, lang, mod=None):
     """The module page's own part (teacher 2026-11-07), after the heading, before the chapters: progress_view and the
     buttons Tallenna työ tiedostoon and Avaa tallennettu työ (palautus.js)."""
-    block = course_block(course, lang)
+    block = course_block(course, lang) + guidance_module(course, lang)
     if not block: return ""
     ret = f' data-return="{FORMS_PAGE}"' if FORMS else ""
     themes = [{"t": th["title"], "first": th["first"]} for th in (mod or {}).get("themes", [])]
@@ -1547,7 +1588,7 @@ def build_language(lang):
             f"<li>{nbsp_units(q['q'])}<details class=\"answer\"><summary>{T('lesson.answer')}</summary><div class=\"answer-body\">{nbsp_units(render_md(mathlayout.display_chains(q['a'])))}</div></details></li>"
             for q in exit_q) + "</ol>"
         lesson_md = (folder / "lesson.md").read_text()
-        lesson_html = staged_example(fig_rows(named_sections(nbsp_units(render_md(example_md(lesson_md))))))
+        lesson_html = staged_example(fig_rows(named_sections(nbsp_units(render_md(example_md(theory_anchors(meta["course"], meta["id"], lesson_md, folder)))))))
         lesson_raw = lesson_html                          # the inquiry layout credits the photographs of the whole page (theory and tasks)
         lesson_html, photo_tail = photos(lesson_html)
         inq = inquiry.load(folder)
@@ -2162,7 +2203,7 @@ link_languages()
 i18n.set_lang(i18n.SOURCE)
 # Cache busting (teacher 2026-11-03: a page fetched just after a deploy showed new HTML with yesterday's cached site.css):
 # every link to a shared stylesheet or script carries ?v=<first 8 hex of its SHA-256>, so a changed file is a new URL.
-SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js", "harjoittelu.js")
+SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js", "harjoittelu.js", "ohjaus.js")
 _ver = {f: hashlib.sha256((SITE / f).read_bytes()).hexdigest()[:8] for f in SHARED if (SITE / f).is_file()}
 # Service worker (work queue 17a PR 1): site/sw.js at the root covers the language folders too. Its text carries the hash of the shared
 # files, so a new release is a new worker. FL_SW_KILL=1 publishes the self-removing worker instead (docs/audits/2026-11-15-kehitys-ilman-kirjautumista.md).
@@ -2211,7 +2252,7 @@ for _page in SITE.rglob("*.html"):
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")
     if _new != _old: _page.write_text(_new)
 if SITE.name == "site.tmp":                      # check the render, then swap it in; the old site comes back if the swap fails
-    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js", "harjoittelu.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets + _kalvot
+    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js", "harjoittelu.js", "ohjaus.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets + _kalvot
     broken = [n for n in expected if not (SITE / n).is_file() or (SITE / n).stat().st_size == 0]
     if broken or not (SITE / "vendor").is_dir(): sys.exit(f"build check failed, site/ left unchanged: missing or empty {broken or ['vendor/']}")
     old = ROOT / "site.old"
