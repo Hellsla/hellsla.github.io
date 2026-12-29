@@ -959,5 +959,16 @@
   "rolling-resistance": {"en": "rolling resistance", "fi": "vierimisvastus"},
   "contact-force": {"en": "contact force", "fi": "kosketusvoima"},
   "magnitude": {"en": "magnitude", "fi": "suuruus"},
-  "force-diagram": {"en": "force diagram", "fi": "voimakuvio"}
+  "force-diagram": {"en": "force diagram", "fi": "voimakuvio"},
+  "space-exploration": {"en": "space exploration", "fi": "avaruustutkimus"},
+  "space-station": {"en": "space station", "fi": "avaruusasema"},
+  "space-telescope": {"en": "space telescope", "fi": "avaruusteleskooppi"},
+  "uncrewed": {"en": "uncrewed", "fi": "miehittämätön"},
+  "rover": {"en": "rover", "fi": "mönkijä"},
+  "weather-satellite": {"en": "weather satellite", "fi": "sääsatelliitti"},
+  "mission": {"en": "mission", "fi": "tehtävä"},
+  "artificial-intelligence": {"en": "artificial intelligence", "fi": "tekoäly"},
+  "prototype": {"en": "prototype", "fi": "prototyyppi"},
+  "challenge": {"en": "challenge", "fi": "haaste"},
+  "mission-log": {"en": "Mission Log", "fi": "tehtäväpäiväkirja"}
 }
