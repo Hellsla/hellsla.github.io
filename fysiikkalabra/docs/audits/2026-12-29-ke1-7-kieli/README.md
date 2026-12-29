@@ -36,3 +36,14 @@ Simulaatio kokeiltiin julkaistulla sivulla: kumpikin koe toimii, lukemat ovat oi
 
 - **Koe 1**, oikealle vaa'alle veden tilalle rauta: "Kummassa on enemmän atomeja, 10 g:ssa alumiinia vai 10 g:ssa rautaa? Tarkista ennusteesi. Paina *Alkutila*. Vertaa vaakojen hiukkasmääriä. Kirjaa alumiinin lukemat, vaihda sitten vasemmalle vaa'alle rauta ja kirjaa sen lukemat."
 - **Koe 2**: "Kuinka paljon painaa 0,50 mol eri aineita? Vaaka näyttää vain massan. Ainemäärän simulaatio laskee massasta ja moolimassasta, ja se lisää astiaan ainetta, kunnes sitä on 0,50 mol. Vaihda vasemman vaa'an ainetta ja kirjaa vähintään kahden aineen massa. Mikä muuttuu ja mikä pysyy samana, kun aine vaihtuu?"
+
+## Moolimassat kaavoina (opettajan ohje 2026-12-29, B 1159)
+
+Opettaja merkitsi happikaasun lauseen ja sakkaroosin kaavan: "Ennemmin kaavana latex ja kertoimet mukaan moolimassan kaavaan. Laita muistiin".
+Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 (fi, fi-easy, en) omiksi kaavoikseen:
+
+- Happikaasu: M(O₂) = 2 · M(O) = 2 · 16,00 g/mol = 32,00 g/mol. Lause ennen kaavaa: "Happikaasu koostuu O₂-molekyyleistä, ja jokaisessa molekyylissä on kaksi happiatomia:"
+- Sakkaroosi: M(C₁₂H₂₂O₁₁) = 12 · M(C) + 22 · M(H) + 11 · M(O) = 12 · 12,01 g/mol + 22 · 1,008 g/mol + 11 · 16,00 g/mol ≈ 342,30 g/mol
+- Kalsiumhydroksidi: M(Ca(OH)₂) = M(Ca) + 2 · M(O) + 2 · M(H) = 40,08 g/mol + 2 · 16,00 g/mol + 2 · 1,008 g/mol ≈ 74,10 g/mol
+- Kidevesi: M(CuSO₄ · 5 H₂O) = M(CuSO₄) + 5 · M(H₂O) = 159,61 g/mol + 5 · 18,016 g/mol = 249,69 g/mol
+- Samat vaiheet tarkistetaan esimerkeistä, palautteista ja ratkaisuista (muun muassa M = 2 M(H) + M(O), 7-2, 7-14, NaCl).

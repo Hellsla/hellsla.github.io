@@ -61,6 +61,7 @@ ei jätä väärää kuvaa; se pidetään. (Talo, sama kuin fysiikassa.)
 - Lopputulos lähtöarvojen tarkkuudella, yksikön kanssa; välituloksia ei pyöristetä. (YTL; Talo)
 - Kaavan alaindeksit, kertoimet ja yksitellen lasketut lukumäärät ovat tarkkoja eivätkä rajoita tarkkuutta; mitattu tai laskettu *N* (esim. 8,36 · 10²⁴) noudattaa lähtöarvojen tarkkuutta. (K)
 - Atomimassat ja vakiot MAOL:n taulukoista (Talo: "MAOL, jos siellä on arvo"). **AVOIN:** MAOL:n kemian taulukkoa ei ole repossa. YTL:n arvostelutekstissä näkyvät 1,008 · 12,01 · 14,01 · 16,00 g/mol; muut arvot vahvistetaan taulukosta ennen julkaisua.
+- **Moolimassan lasku on aina oma kaavansa, ei lause** (opettaja 2026-12-29: "Ennemmin kaavana latex ja kertoimet mukaan moolimassan kaavaan"). Näkyvissä ovat vaiheet: kaava kertoimineen, sijoitus kertoimineen ja yksiköineen, tulos. Koskee teoriaa, esimerkkejä, palautteita ja ratkaisuja. Myös pieni kerroin ja sulkujen kerroin kirjoitetaan: `M(\ce{O2}) &= 2 \cdot M(\ce{O}) \\ &= 2 \cdot 16{,}00\,\text{g/mol} \\ &= 32{,}00\,\text{g/mol}`. Pyöristetyn tuloksen edessä on `\approx`. Pitkä sijoitus jaetaan riveille niin, että se mahtuu 360 px:n leveyteen.
 - **AVOIN:** yhteen- ja vähennyslaskun pyöristys (desimaalien mukaan) moolimassasummissa: ehdotus on laskea moolimassa vähintään yhtä tarkkana kuin muut lähtöarvot, mieluiten taulukon tarkkuudella, eikä pyöristää sitä kesken laskun.
 
 ## 5. Nimistö
