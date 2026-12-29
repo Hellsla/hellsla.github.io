@@ -47,3 +47,11 @@ Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 (fi, fi-easy, en) o
 - Kalsiumhydroksidi: M(Ca(OH)₂) = M(Ca) + 2 · M(O) + 2 · M(H) = 40,08 g/mol + 2 · 16,00 g/mol + 2 · 1,008 g/mol ≈ 74,10 g/mol
 - Kidevesi: M(CuSO₄ · 5 H₂O) = M(CuSO₄) + 5 · M(H₂O) = 159,61 g/mol + 5 · 18,016 g/mol = 249,69 g/mol
 - Samat vaiheet tarkistetaan esimerkeistä, palautteista ja ratkaisuista (muun muassa M = 2 M(H) + M(O), 7-2, 7-14, NaCl).
+
+## Aineen kaava sulkeisiin (opettajan ohje 2026-12-29, B 1160)
+
+"Sulkeisiin aineen kemiallinen kaava aina": opettaja merkitsi esimerkin 1 vaiheen 5 kohdan "M = 2 · 1,008 g/mol + …". Sääntö: `docs/chemistry-guardrails.md` §4.
+
+- Esimerkki 1, vaihe 3: M(H₂O) = 2 · M(H) + M(O); n(H₂O) = m(H₂O) / M(H₂O); N(H₂O) = n(H₂O) · N_A. Vaihe 5: M(H₂O) = 2 · 1,008 g/mol + 16,00 g/mol = 18,016 g/mol, ja n ja N samoin.
+- Kaikki tehtävät, ratkaisut, palautteet, "Etsi virhe" -laskut, tarkistustehtävät ja kuvien tekstit: myös alaindeksit N_H, N_O, n_v, M_Al, m_Fe, M_h ja M_v muutetaan sulkumerkinnäksi.
+- Yleiset kaavat n = N/N_A ja n = m/M, kuvaajan M = Δm/Δn sekä tuntemattoman aineen M (7-16, 7-19) jäävät ilman sulkeita.
