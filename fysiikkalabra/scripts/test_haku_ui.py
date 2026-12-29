@@ -3,7 +3,7 @@ the `/` key, in a browser on the built site.
 
   python scripts/test_haku_ui.py [site]
 
-Served over http (the index is fetched). Per language (fi, en, fi-easy): the field and the two shortcuts on the front
+Served over http (the index is fetched). Per language (fi, en, fi-easy): the field and the shortcuts on the front
 page and on haku.html; the index is not fetched before the field is used and fetched once; "paine"/"pressure" puts the
 chapter first with its actions, each a link to a stage the page has; arrows, Enter and Esc by keyboard; a tap on a phone;
 `/` goes to the field (a lesson page: to haku.html) and is an ordinary character inside a field; widths 320-1920 with no
@@ -38,6 +38,7 @@ BASE = f"http://127.0.0.1:{srv.server_address[1]}/"
 LANGS = {"fi": ("", "paine", "Ei tuloksia", ["Simulaatiot", "YO-kertaus"]),
          "en": ("en/", "pressure", "No results", None),
          "fi-easy": ("fi-easy/", "paine", "Mitään ei löytynyt", None)}
+KE = {"fi": "Kemia", "en": "Chemistry", "fi-easy": "Kemia"}
 ROWS = "#haku-r [role=row]"
 ACTIVE = "(() => { const i = document.querySelector('#haku-q').getAttribute('aria-activedescendant'); const c = i && document.getElementById(i); return c ? c.querySelector('a').getAttribute('href') : null; })()"
 SMALL = ("[...document.querySelectorAll('.haku input, .haku a, .shortcuts a, a.nav-search')].filter(e => e.offsetParent)"
@@ -63,8 +64,10 @@ with sync_playwright() as pw:
             pg.goto(BASE + pre + name); pg.wait_for_load_state("networkidle")
             check(f"{lang} {name}: the field shows", pg.is_visible("#haku-q"))
             hrefs = pg.eval_on_selector_all(".shortcuts a", "as => as.map(a => a.getAttribute('href'))")
-            check(f"{lang} {name}: two shortcuts that exist (Kaavat and Käsitetakomo are in the menu, teacher 2026-12-23)", len(hrefs) == 2 and all((SITE / pre / h).is_file() for h in hrefs), hrefs)
-            if names: check(f"{lang} {name}: the shortcuts' names", pg.eval_on_selector_all(".shortcuts a", "as => as.map(a => a.textContent)") == names)
+            ke = [("ke/index.html", KE[lang])] if name == "index.html" else []   # Kemia only on the front page (work queue 121.5, B 1153)
+            check(f"{lang} {name}: the shortcuts exist (Kaavat and Käsitetakomo are in the menu, teacher 2026-12-23)", len(hrefs) == 2 + len(ke) and hrefs[2:] == [h for h, _ in ke] and all((SITE / pre / h).is_file() for h in hrefs), hrefs)
+            if names: check(f"{lang} {name}: the shortcuts' names", pg.eval_on_selector_all(".shortcuts a", "as => as.map(a => a.textContent)") == names + [n for _, n in ke])
+            check(f"{lang} {name}: the chemistry link's name", pg.eval_on_selector_all(".shortcuts a", "as => as.map(a => a.textContent)")[2:] == [n for _, n in ke])
         log["requests"].clear()
         pg.goto(BASE + pre + "index.html"); pg.wait_for_load_state("networkidle")
         check(f"{lang}: the index is not fetched before the field is used", not [u for u in log["requests"] if u.endswith(".json") and "/haku/" in u])
