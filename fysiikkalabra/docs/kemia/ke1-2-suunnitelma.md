@@ -8,7 +8,7 @@ Tekstiä, kuvia tai tehtäviä ei ole vielä kirjoitettu. Merkinnät: `docs/chem
 - Tavoite: "saa kokemuksia, jotka herättävät ja syventävät kiinnostusta kemiaa ja sen opiskelua kohtaan, ja tutustuu kemian alan ammatteihin ja jatko-opintomahdollisuuksiin"
 - Tavoite: "saa valmiuksia osallistua kemiaan liittyvään yhteiskunnalliseen keskusteluun ja osaa arvioida tietolähteiden luotettavuutta"
 
-**Tukimateriaali** (r. 238–247): ammatit ja uratarinat; kemiaa hyödyntävien alojen moninaisuus (kosmetiikka, puhtaanapito, maatalous, ympäristölainsäädäntö, elintarviketurvallisuus) ja kemianteollisuuden kansantaloudellinen merkitys.
+**Tukimateriaali** (r. 238–247 ja 253–255): ammatit ja uratarinat; kemiaa hyödyntävien alojen moninaisuus (kosmetiikka, puhtaanapito, maatalous, ympäristölainsäädäntö, elintarviketurvallisuus) ja kemianteollisuuden kansantaloudellinen merkitys.
 
 **Tällä tunnilla opit** (ehdotus):
 - kuvaamaan, miten kemiaa käytetään eri ammateissa
@@ -23,7 +23,7 @@ Tekstiä, kuvia tai tehtäviä ei ole vielä kirjoitettu. Merkinnät: `docs/chem
 
 ## Luvun kulku
 1. **Pohdinta.** Hampurilaisen leipä, puhelimen akku ja hanavesi: kenen työtä niissä on?
-2. **Ennusta.** Mitkä näistä kahdeksasta ammatista käyttävät kemiaa? (kampaaja, palomies, lääkäri, kokki, maanviljelijä, ohjelmoija, hammashoitaja, ympäristötarkastaja). Vastaus perustellaan jokaiselle; sitten tarkistetaan lähteistä.
+2. **Ennusta.** Mitkä näistä kahdeksasta ammatista käyttävät kemiaa? (kampaaja, pelastaja, lääkäri, kokki, maanviljelijä, ohjelmoija, hammashoitaja, ympäristötarkastaja). Vastaus perustellaan jokaiselle; sitten tarkistetaan lähteistä.
 3. **Tutki** (alla).
 4. **Teoria** (lyhyt): missä kemian osaamista käytetään · kemianteollisuus ja sen merkitys (luvut vain nimetystä, päivätystä lähteestä) · opintopolut lukion jälkeen (ammattikorkeakoulu, yliopisto) ja ammatillinen koulutus · kemia pääsyvaatimuksissa vain voimassa olevasta lähteestä (Opintopolku) · kiertotalous ja uudet materiaalit esimerkkeinä.
 5. **Esimerkit:** (1) yhden tuotteen matka raaka-aineesta kierrätykseen ja siinä tarvittavat ammatit; (2) lähteen arviointi: oppilaitoksen sivu ja mainos.

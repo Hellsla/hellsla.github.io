@@ -16,7 +16,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 - selittämään liekin värin elektronien energiatilojen avulla
 
 ## Johdantokysymys
-"Miksi ilotulitteessa eri aineet hehkuvat eri väreissä?"
+"Miksi ilotulitteessa eri aineet antavat eri värejä?"
 
 ## Pohjatiedot
 - atomi, ydin ja elektroni (yläkoulu)
@@ -77,7 +77,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 Jaksollinen järjestelmä: ke1-4. Atomimassa ja moolimassa: ke1-7. Kvanttimekaaninen malli ja spektrit syvemmin KE3:ssa.
 
 ## Turvallisuus: opettajan hyväksyttävä
-- Liekkikoe vain opettajan näytöksenä: suojalasit, hiukset kiinni, vetokaappi tai hyvä ilmanvaihto.
+- Liekkikoe vain opettajan näytöksenä: suojalasit, hiukset kiinni, vetokaappi tai hyvä ilmanvaihto. Katsojat suojalaseissa ja riittävän etäällä, sammutusväline lähellä.
 - Liekkiin ei kaadeta eikä suihkuteta alkoholia tai muuta palavaa nestettä; metanolia ei käytetä.
 - Aineet ja pitoisuudet käyttöturvallisuustiedotteista; kuparisuolat ja litiumsuolat jätehuoltoon koulun ohjeen mukaan.
 - Ei kotikoetta avotulella.

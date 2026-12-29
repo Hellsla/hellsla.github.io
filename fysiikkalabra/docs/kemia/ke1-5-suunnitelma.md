@@ -18,7 +18,8 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 "Mehupurkissa lukee '100 % mehua'. Onko mehu kemian mielessä puhdas aine?"
 
 ## Pohjatiedot
-- alkuaineen merkit ja kaavat (luku *Jaksollinen järjestelmä kemiallisen päättelyn apuna*)
+- alkuaineen merkit (luku *Jaksollinen järjestelmä kemiallisen päättelyn apuna*)
+- kaavan lukeminen, esimerkiksi H₂O (yläkoulu)
 - olomuodot ja olomuodon muutokset (yläkoulu)
 
 ## Luvun kulku
@@ -36,7 +37,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 - Kirjataan: aika ja lämpötila 30 s välein, hetki, jolloin jäätä näkyy.
 - Mittalaite: digitaalilämpömittari mittaa anturia ympäröivän nesteen lämpötilan, ei koko näytteen. Neste voi alijäähtyä ennen kiteytymistä. Vesi pysyy jäätyessään lähes samassa lämpötilassa; suolaveden lämpötila laskee jäätymisen aikana.
 
-**Koe 2: Mitä hanavedestä jää?** (koti): pisara hanavettä ja pisara tislattua vettä tai sulatettua pakkaslunta puhtaalla lasilla kuivumaan.
+**Koe 2: Mitä hanavedestä jää?** (koti): pisara hanavettä ja pisara tislattua vettä puhtaalla lasilla kuivumaan.
 - Kirjataan: jääkö jälki. Silmä näyttää vain näkyvän jäämän; puuttuva jälki ei todista, että neste on puhdas aine.
 
 ## Simulaatio
@@ -45,7 +46,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 ## Valokuvat (lähteet ehdotuksia, tarkistetaan)
 1. Graniitin pinta läheltä, eri mineraalit näkyvät (Wikimedia Commons).
 2. Maito mikroskoopissa: rasvapisarat (Commons).
-3. Rautajauhe ja rikki seoksena ja rautasulfidi (Commons).
+3. Rautajauhe ja rikki seoksena ja rauta(II)sulfidi (Commons).
 4. Merijää (NASA).
 
 ## Piirrokset
@@ -55,7 +56,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 - jää-suolahauteen kytkentä
 - kaksi jäähtymiskäyrää rinnakkain
 
-## Tehtävien aiheet (8 + 7 + 5; **K** = kuva tarvitaan, 7/20)
+## Tehtävien aiheet (8 + 7 + 5; **K** = kuva tarvitaan, 8/20)
 - **Perus (8):** puhdas aine vai seos · alkuaine vai yhdiste kaavasta · hiukkaskuvan tunnistus (K, 2 tehtävää) · homogeeninen vai heterogeeninen · liuotin ja liuennut aine · kuva seoksesta ja sen tyyppi (K) · luokittelupuun aukko (K)
 - **Soveltava (7):** jäähtymiskäyrän tulkinta (K) · sulamisväli ja puhtaus · yhdisteen ja seoksen ero (rauta ja rikki) · elintarvikkeen ainesosaluettelo · hiukkaskuvan korjaaminen (K) · kahden näytteen vertailu mittaustaulukosta · arkikielen "puhdas" ja kemian "puhdas aine"
 - **Haastava (5):** koesuunnitelma: onko väritön neste vettä · kiehumiskäyrä ja virhelähteet (K) · alijäähtymisen selitys annetusta käyrästä (K) · ilma ei ole yhdiste: perustelu · kultaseoksen (karaatit) luokittelu
@@ -79,4 +80,4 @@ Erotusmenetelmät: ke1-6. Pitoisuus: ke1-8. Kaavat ja moolimassa: ke1-7.
 ## Turvallisuus: opettajan hyväksyttävä
 - Jää-suolahaude voi olla noin −20 °C: käsineet, haudetta ei kosketeta paljain käsin.
 - Digitaalilämpömittari (ei lasista elohopeamittaria), suojalasit.
-- Kotikokeessa vain vettä ja puhdasta lunta tai tislattua vettä; mitään ei maisteta.
+- Kotikokeessa vain hanavettä ja tislattua vettä; mitään ei maisteta.

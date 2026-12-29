@@ -25,9 +25,9 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 
 ## Luvun kulku
 1. **Pohdinta.** Kahvinsuodatin päästää läpi kahvin mutta ei puruja. Miksi?
-2. **Ennusta.** Musta tussi kastuu paperilla. Mitä arvelet näkeväsi, kun vesi kulkee paperia pitkin?
+2. **Ennusta.** Vesiliukoinen musta tussi kastuu paperilla. Mitä arvelet näkeväsi, kun vesi kulkee paperia pitkin?
 3. **Tutki** (kaksi koetta).
-4. **Teoria:** jokainen menetelmä käyttää jotakin ominaisuuseroa: hiukkaskoko (siivilöinti, suodatus) · tiheys (laskeutus, dekantointi, sentrifugointi) · liukoisuus (liuottaminen, uutto) · kiehumispiste (haihdutus, tislaus) · magneettisuus · aineiden erilainen kulkeutuminen (kromatografia; $R_\mathrm{f}$ = aineen kulkema matka / liuottimen kulkema matka). Erottamisessa aineet eivät muutu toisiksi aineiksi.
+4. **Teoria:** jokainen menetelmä käyttää jotakin ominaisuuseroa: hiukkaskoko (siivilöinti, suodatus) · tiheys (laskeutus, dekantointi, sentrifugointi) · liukoisuus (liuottaminen, uutto) · kiehumispiste (haihdutus, tislaus) · magneettisuus · puoliläpäisevä kalvo (käänteisosmoosi) · aineiden erilainen kulkeutuminen (kromatografia; $R_\mathrm{f}$ = aineen kulkema matka / liuottimen kulkema matka). Erottamisessa aineet eivät muutu toisiksi aineiksi.
 5. **Esimerkit:** (1) hiekan ja suolan erottaminen ja hiekan osuus massaprosentteina; (2) kromatogrammin $R_\mathrm{f}$-arvot.
 6. **Tehtävät.** 7. **Testaa ja arvioi.**
 
@@ -39,9 +39,10 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 - Mittalaite: vaaka mittaa vain sen massan, mitä kupilla on. Kosteaksi jäänyt näyte antaa liian suuren tuloksen; roiskeet ja suodattimeen jäänyt aine liian pienen. Hiekan ja suolan massojen summaa verrataan alkuperäiseen.
 
 **Koe 2: Mitä tussissa on?** (koti tai luokka)
-- Kysytään: onko musta tussin väri yksi aine?
+- Kysytään: onko vesiliukoisen mustan tussin väri yksi aine?
 - Opiskelija tekee: piirtää pisteen suodatinpaperille, kastaa paperin alareunan veteen (piste jää pinnan yläpuolelle).
 - Kirjataan: värit, niiden matkat ja liuottimen matka viivaimella.
+- Molemmat matkat mitataan lähtöviivasta (pisteestä): aineen matka täplän keskelle ja liuottimen matka liuotinrintamaan.
 - Huomio: $R_\mathrm{f}$ riippuu paperista, liuottimesta ja olosuhteista; vertaillaan vain samassa kokeessa.
 
 ## Simulaatio
@@ -62,7 +63,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 ## Tehtävien aiheet (8 + 7 + 5; **K** = kuva tarvitaan, 8/20)
 - **Perus (8):** menetelmä ja ominaisuus · välineen nimeäminen (K) · laitteiston menetelmä (K) · suodos ja sakka (K) · menetelmä seokselle (2 tehtävää) · kromatogrammin värien määrä (K) · häviävätkö aineet erottamisessa
 - **Soveltava (7):** $R_\mathrm{f}$ kromatogrammista (K) · hiekan osuus punnituksista · kolmen aineen seoksen erotussuunnitelma · tislauslaitteiston osat (K) · virhelähteen vaikutus tulokseen · sama väriaine kahdessa näytteessä (K) · kahvin valmistus erotusmenetelminä
-- **Haastava (5):** neljän aineen erotuskaavio (K) · juomavesi merivedestä: menetelmän valinta perusteluineen · miksi massojen summa poikkeaa alkuperäisestä · uuton selitys liukoisuudella · koesuunnitelma lääketabletin värikuoren väriaineille (vain kuvattuna)
+- **Haastava (5):** neljän aineen erotuskaavio (K) · juomavesi merivedestä: tislauksen ja käänteisosmoosin vertailu (käänteisosmoosi esitellään teoriassa) · miksi massojen summa poikkeaa alkuperäisestä · uuton selitys liukoisuudella · koesuunnitelma karkin värikuoren väriaineille (vain kuvattuna)
 
 ## Pohdintatehtävä ja tarkistukset
 - "Olet retkellä ja sinulla on sameaa järvivettä. Mitä saat erotettua suodattamalla ja mitä et? Onko vesi sen jälkeen juotavaa?"
@@ -77,7 +78,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 - $R_\mathrm{f}$ on aineelle aina sama
 
 ## Yhteydet
-Puhtaat aineet ja seokset: ke1-5. Massaprosentti ja konsentraatio: ke1-8. Kromatografia syvemmin KE3:ssa.
+Puhtaat aineet ja seokset: ke1-5. Massaprosentti ja konsentraatio: ke1-8.
 
 ## Turvallisuus: opettajan hyväksyttävä
 - Haihdutus: suojalasit, mieto lämmitys, ei kuivaksi asti kovalla lämmöllä (suola roiskuu); kuuma astia pihdeillä.

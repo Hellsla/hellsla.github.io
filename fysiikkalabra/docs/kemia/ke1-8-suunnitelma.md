@@ -15,7 +15,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 - vertaamaan liuosten pitoisuuksia
 
 ## Johdantokysymys
-"Kahdessa lasissa on sokerivettä. Miten kerrot toiselle täsmällisesti, kuinka vahvaa liuos on, ilman että kumpikaan maistaa?"
+"Kahdessa lasissa on sokerivettä. Miten kerrot toiselle täsmällisesti, kuinka väkevää liuos on, ilman että kumpikaan maistaa?"
 
 ## Pohjatiedot
 - liuos, liuotin ja liuennut aine (luku *Puhtaat aineet ja seokset*)
@@ -40,20 +40,20 @@ $$\begin{aligned} c(\ce{NaCl}) &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M
 
 ## Kokeet
 **Koe 1: Valmista 5,0-prosenttinen liuos** (koti tai luokka)
-- Kysytään: paljonko sokeria ja vettä tarvitaan 100 g:aan liuosta?
+- Kysytään: paljonko sokeria ja vettä tarvitaan 500 g:aan liuosta?
 - Opiskelija tekee: punnitsee sokerin ja veden.
 - Kirjataan: sokerin, veden ja liuoksen massa; massaprosentti.
-- Mittalaite: talousvaaka näyttää yleensä 1 g:n tarkkuudella, joten 5 g:n lukema on epätarkka; suurempi erä (esim. 25 g + 475 g) on parempi.
+- Ohje: 25 g sokeria ja 475 g vettä. Mittalaite: talousvaaka näyttää yleensä 1 g:n tarkkuudella, joten 5 g:n erällä ei saada tulosta 5,0 %.
 
 **Koe 2: Arvioi väristä** (luokassa): elintarvikevärin laimennossarja ja tuntematon näyte.
 - Kirjataan: mihin kahden tunnetun väliin näyte kuuluu.
 - Silmä vertaa vain värin voimakkuutta samanlaisissa astioissa samaa väriainetta käytettäessä; se ei anna lukuarvoa.
 
 ## Simulaatio
-**Liuos astiassa.** Kaksi näkymää: (a) massa: liuenneen aineen ja veden massa → massaprosentti; (b) tilavuus: aineen massa (NaCl, sakkaroosi, glukoosi) ja liuoksen tilavuus viivaan asti → *n* ja *c*. Näkymiä ei muunneta toisikseen, koska se vaatisi liuoksen tiheyden. NaCl:n määrä rajataan liukoisuuden alle. Moolimassat: NaCl 58,44, glukoosi 180,156, sakkaroosi 342,296 g/mol. Hiukkaset näytetään mallina.
+**Liuos astiassa.** Kaksi näkymää: (a) massa: liuenneen aineen ja veden massa → massaprosentti; (b) tilavuus: aineen massa (NaCl, sakkaroosi, glukoosi) ja liuoksen tilavuus viivaan asti → *n* ja *c*. Näkymiä ei muunneta toisikseen, koska se vaatisi liuoksen tiheyden. Jokaisen aineen määrä rajataan sen liukoisuuden alle. Moolimassat: NaCl 58,44, glukoosi 180,156, sakkaroosi 342,296 g/mol. Hiukkaset näytetään mallina.
 
 ## Valokuvat (lähteet ehdotuksia, tarkistetaan)
-1. Mittapullot, joissa eriväkevyisiä kupari(II)sulfaattiliuoksia (Wikimedia Commons).
+1. Mittapullot, joissa eri väkevyisiä kupari(II)sulfaattiliuoksia (Wikimedia Commons).
 2. Kuollutmeri tai suolajärvi (NASA).
 3. Mitta-astia ja keittiövaaka (Pexels tai Commons).
 
@@ -67,7 +67,7 @@ $$\begin{aligned} c(\ce{NaCl}) &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M
 ## Tehtävien aiheet (8 + 7 + 5; **K** = kuva tarvitaan, 6/20)
 - **Perus (8):** massaprosentti annetuista massoista · liuenneen aineen massa prosentista · *c* = *n*/*V* · *n* = *cV* · ml → l · liuotin vai liuos nimittäjään · hiukkaskuvien väkevyys (K) · mittapullon tilavuus kuvasta (K)
 - **Soveltava (7):** *m* → *c* · *c* → *m* · kaksi liuosta, kumpi väkevämpi (K) · näyte suuresta liuoksesta · etiketin pitoisuus ja aineen massa (K) · tilavuusprosentti tai ppm · virheen etsiminen (veden tilavuus)
-- **Haastava (5):** laimennossarjan tuntematon näyte (K) · kuvaaja *n*(*V*), kulmakerroin = *c* (K) · g/l ja massaprosentti eivät ole sama asia · koesuunnitelma meriveden suolapitoisuudelle (haihdutus) · juoman sokerimäärän arviointi
+- **Haastava (5):** laimennossarjan tuntematon näyte silmämääräisesti (K; laimennuslaskut KE3:ssa) · kuvaaja *n*(*V*), kulmakerroin = *c* (K) · g/l ja massaprosentti eivät ole sama asia · koesuunnitelma meriveden suolapitoisuudelle (haihdutus) · juoman sokerimäärän arviointi
 
 ## Pohdintatehtävä ja tarkistukset
 - "Kaveri valmistaa 1,0 mol/l suolaliuoksen lisäämällä 58,44 g suolaa litraan vettä. Mikä meni pieleen?"

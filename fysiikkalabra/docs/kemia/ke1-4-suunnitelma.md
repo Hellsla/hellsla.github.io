@@ -25,16 +25,16 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 1. **Pohdinta.** Kaupan hyllyt on järjestetty, jotta tavarat löytyvät. Millä perusteella alkuaineet on järjestetty?
 2. **Ennusta.** Kalium on samassa ryhmässä kuin natrium. Miten arvelet sen käyttäytyvän veden kanssa?
 3. **Tutki** (alla).
-4. **Teoria:** järjestys järjestysluvun mukaan · jaksot ja ryhmät · pääryhmät ja ulkoelektronit (ryhmät 1, 2, 13–18; heliumilla 2) · alkalimetallit, maa-alkalimetallit, halogeenit, jalokaasut · metallit, epämetallit ja puolimetallit · jalokaasujen pysyvyys ja ionien tyypilliset varaukset lyhyesti (sidokset KE2:ssa) · reaktiivisuus ryhmässä: alkalimetalleilla kasvaa alaspäin, halogeeneilla pienenee · atomimassa (isotooppien painotettu keskiarvo).
+4. **Teoria:** järjestys järjestysluvun mukaan · jaksot ja ryhmät · pääryhmät ja ulkoelektronit (ryhmät 1, 2, 13–18; heliumilla 2) · vety on ryhmässä 1, mutta se ei ole alkalimetalli · alkalimetallit, maa-alkalimetallit, halogeenit, jalokaasut · metallit, epämetallit ja puolimetallit · jalokaasujen pysyvyys ja ionien tyypilliset varaukset lyhyesti (sidokset KE2:ssa) · reaktiivisuus ryhmässä: alkalimetalleilla kasvaa alaspäin, halogeeneilla pienenee · atomimassa (isotooppien painotettu keskiarvo).
 5. **Esimerkit:** (1) kalsiumin tiedot taulukosta; (2) tuntemattoman alkuaineen paikka ominaisuuksista.
 6. **Tehtävät.** 7. **Testaa ja arvioi.**
 
 ## Kokeet
 **Koe 1: Johtaako se sähköä?** (luokassa, pareittain)
 - Kysytään: voiko metallin ja epämetallin erottaa sähkönjohtokyvyn avulla?
-- Opiskelija tekee: koskettaa näytteitä (Al, Cu, Fe, Zn, rikki, grafiitti, pii) johtimilla; virtapiiri paristo, näytekohta ja lamppu tai LED.
-- Kirjataan: aine, paikka järjestelmässä, ulkonäkö, palaako lamppu.
-- Mittalaite: lamppu näyttää vain, kulkeeko piirissä riittävä virta. Hapettunut pinta tai huono kosketus voi näyttää johteen eristeeksi. Grafiitti (hiili, epämetalli) johtaa, pii on puolijohde: yksi ominaisuus ei riitä luokitteluun.
+- Opiskelija tekee: koskettaa näytteitä (Al, Cu, Fe, Zn, rikki, grafiitti, pii) johtimilla; virtapiirissä paristo, näytekohta, etuvastus ja LED (napaisuus oikein päin).
+- Kirjataan: aine, paikka järjestelmässä, ulkonäkö, palaako LED.
+- Mittalaite: LED näyttää vain, kulkeeko piirissä riittävä virta. Hapettunut pinta tai huono kosketus voi näyttää johteen eristeeksi. Grafiitti (hiili, epämetalli) johtaa, pii on puolijohde: yksi ominaisuus ei riitä luokitteluun.
 
 **Koe 2: Alkalimetallit veteen** (video, ei luokkakoe)
 - Kirjataan: Li, Na, K: kuinka nopea reaktio, mitä syntyy (vetykaasu ja emäksinen liuos). Ennustus Rb:stä.
@@ -55,7 +55,7 @@ Tekstiä, kuvia, tehtäviä tai simulaatiota ei ole vielä kirjoitettu. Merkinn�
 - ryhmän 1 kuorimallit allekkain
 - johtavuuskokeen kytkentä
 
-## Tehtävien aiheet (8 + 7 + 5; **K** = kuva tarvitaan, 7/20)
+## Tehtävien aiheet (8 + 7 + 5; **K** = kuva tarvitaan, 8/20)
 - **Perus (8):** tiedot ruudusta (K) · merkki ja nimi · ryhmä ja jakso (K) · ulkoelektronit ryhmästä · metalli vai epämetalli (K) · ryhmän nimi · järjestysluku ja protonit · kuorimallin ja paikan yhdistäminen (K)
 - **Soveltava (7):** paikka kuorimallista (K) · saman ryhmän aineiden vertailu · tyypillinen ionin varaus · johtavuuskokeen tulokset (K) · ennuste Rb:n reaktiosta · miksi jalokaasut eivät juuri reagoi · virheen etsiminen päättelystä
 - **Haastava (5):** peitetty alkuaine vihjeistä (K) · taulukkoaineiston trendi ryhmässä (K) · miksi argon on ennen kaliumia, vaikka atomimassa on suurempi · Mendelejevin ennustama alkuaine · rajat: miksi paikka ei kerro kaikkea
