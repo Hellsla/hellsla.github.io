@@ -102,7 +102,7 @@ At the end the walker is $2\,\text{m}$ from the starting point. The reading $6\,
 **Given:** the line of part a
 **Find:** the shortening per minute, that is, the absolute value of the slope of the line, and the equation of the model
 **Principle:** The points are on a line, so the length changes steadily: the model is $L = kt + b$. The slope $k$ tells the change in length per minute, and it is calculated from two points on the line that are far apart.
-**Reading the graph:** The points $(0\,\text{min};\ 15.0\,\text{cm})$ and $(51\,\text{min};\ 9.0\,\text{cm})$ are read from the line. They are points of the line, not measurement points. The constant term is $b = 15.0\,\text{cm}$.
+**Reading the graph:** The points $(0\,\text{min};\ 15.0\,\text{cm})$ and $(51\,\text{min};\ 9.0\,\text{cm})$ are read from the line. Both are points of the line. The line passes through the first measurement point, but the second point is not a measurement point. The constant term is $b = 15.0\,\text{cm}$.
 **Formula:** $$\begin{aligned} k &= \dfrac{\Delta L}{\Delta t} \\ &= \dfrac{L_2 - L_1}{t_2 - t_1} \end{aligned}$$
 **Conversions:** Not needed: the shortening is asked in $\text{cm/min}$.
 **Substitution:** $k = \dfrac{9.0\,\text{cm} - 15.0\,\text{cm}}{51\,\text{min} - 0\,\text{min}} = \dfrac{-6.0\,\text{cm}}{51\,\text{min}} \approx -0.118\,\tfrac{\text{cm}}{\text{min}}$
