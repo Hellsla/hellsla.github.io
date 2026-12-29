@@ -68,7 +68,7 @@ new p5((p) => {
     lN.html(__('toistot', { n: n })); lSat.html(__('satunnaisvirhe', { v: tx(sat, 2) })); lSys.html(__('systemaattinen', { v: sg(sys, 2) }));
     const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     readout.html(__('lukema_rivi', { n: n, t: tx(rs[n - 1], 2) }) + __('keskiarvo_rivi', { m: tx(mean, 3), lo: tx(tmin, 2), hi: tx(tmax, 2) }) +
-      __('puolikas_rivi', { d: tx((tmax - tmin) / 2, 3), e: sg(mean - T, 3) }));
+      __('puolikas_rivi', { d: tx((tmax - tmin) / 2, 3), e: Math.abs(mean - T) < 0.0005 ? tx(0, 3) : sg(mean - T, 3) }));   // no sign on a shown zero
     window.simState = { n, T, sat, sys, last: rs[n - 1], mean, tmin, tmax, puoli: (tmax - tmin) / 2, vir: mean - T, rs, running, speed, labels: null };
 
     k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));
