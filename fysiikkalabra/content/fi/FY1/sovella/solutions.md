@@ -66,7 +66,7 @@
 **Annettu:** a-kohdan kuvaaja ja lattialla otetut pisteet $t = 0{,}4\text{–}2{,}0\,\text{s}$
 **Kysytty:** pallon nopeus $v$ lattialla
 **Periaate:** Lattialla pisteet ovat suoralla, joten pallo liikkuu tasaisesti: sen paikka on $s = s_0 + vt$, ja nopeus on sovitetun suoran kulmakerroin. Rampin pisteet jätetään pois, koska niissä nopeus vasta kasvaa.
-**Kuvaajan lukeminen:** Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä, $(0{,}6\,\text{s};\ 0{,}32\,\text{m})$ ja $(2{,}0\,\text{s};\ 1{,}44\,\text{m})$. Ne luetaan suoralta, vaikka mittauspisteet ovat tässä lähes samoissa kohdissa.
+**Kuvaajan lukeminen:** Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä, $(0{,}6\,\text{s};\ 0{,}32\,\text{m})$ ja $(2{,}0\,\text{s};\ 1{,}44\,\text{m})$. Arvot otetaan suoralta eikä mittaustaulukosta, vaikka mittauspisteet osuvat tässä lähes samoihin kohtiin.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Paikat on jo luettu metreinä: $320\,\text{mm} = 0{,}32\,\text{m}$ ja $1440\,\text{mm} = 1{,}44\,\text{m}$.
 **Sijoitus:** $v = \dfrac{1{,}44\,\text{m} - 0{,}32\,\text{m}}{2{,}0\,\text{s} - 0{,}6\,\text{s}} = \dfrac{1{,}12\,\text{m}}{1{,}4\,\text{s}} = 0{,}80\,\text{m/s}$

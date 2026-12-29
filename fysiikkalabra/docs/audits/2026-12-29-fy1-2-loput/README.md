@@ -19,7 +19,7 @@ Testit: `python scripts/test_sims.py` läpäisty fy1-1, fy1-3 ja fy1-6 (fi, en, 
 | Paikka | NYT (fi) | UUSI (fi) |
 | --- | --- | --- |
 | FY1-koe 2, `koe-fy1-2.png` | Ne ovat suoran pisteitä, eivät mittauspisteitä. | Molemmat ovat suoran pisteitä. Suora kulkee ensimmäisen mittauspisteen kautta, mutta jälkimmäinen piste ei ole mittauspiste. |
-| FY1-sovella 1, `sovella-fy1-1.png` | Ne ovat suoran pisteitä, eivät mittauspisteitä. | Ne luetaan suoralta, vaikka mittauspisteet ovat tässä lähes samoissa kohdissa. (raportin kevyempi vaihtoehto, kuvaa ei muutettu) |
+| FY1-sovella 1, `sovella-fy1-1.png` | Ne ovat suoran pisteitä, eivät mittauspisteitä. | Arvot otetaan suoralta eikä mittaustaulukosta, vaikka mittauspisteet osuvat tässä lähes samoihin kohtiin. (katselmoinnin korjaus; kuvaa ei muutettu) |
 | FY1-sovella 1, yleiset virheet | 0,7993 m/s | 0,7998 m/s (0,799 → 0,800 oli jo mainissa) |
 | FY2-koe 2 b, `koe-fy2-2b.png` | P = E/t ⇒ t = E/P yhdellä rivillä | kaksi riviä |
 | FY2-rutiinit, Siirtohäviö | (selite puuttui) | Lisätty: Kuvassa vihreä nuoli on perille tuleva energia ja oranssi nuoli siirtohäviö. |

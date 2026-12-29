@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cfdbc287b0a04420
+CONTENT-HASH: c02287f113477cd4
 
 ## Blocking
 None.
@@ -14,3 +14,4 @@ None.
 - Changed sentence 2: 0.7998 m/s is the four-digit slope of the fit from 0.4 s, the interval that part b, part c and the figure use (0.7993 belongs to the fit from 0.6 s). It agrees with 0.800 m/s in part c and with fy1-s1-fit-04 in answers.py.
 - Also agree: largest deviation from the line 1.9 mm (text: about 2 mm), 7.8 m at 10 s, extrapolation 8 s = 5 x 1.6 s.
 - The change says the same in fi, en and fi-easy. Hash the same at the start and the end.
+- Second delta (only its diff was read): the part b sentence now says that the values are taken from the line, not from the table, although the measurement points are at almost the same places. This is correct: the line gives 0.319 m and 1.439 m, the table 0.3209 m and 1.4396 m. No number changed, and the meaning agrees with the unchanged English sentence.

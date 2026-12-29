@@ -1,20 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e6866761180c1424
+CONTENT-HASH: dfdfe7bb8ca930c1
 
 ## Blocking
 None.
 
 ## Polish
+- k2 b, graph reading: "Suora kulkee ensimmäisen mittauspisteen kautta, mutta jälkimmäinen piste ei ole mittauspiste." leaves the reader to infer that the first point read, (0; 15.0), is itself a measurement. Possible: "Ensimmäinen piste on myös mittauspiste, koska suora kulkee sen kautta. Toinen piste ei ole mittauspiste."
 - k5 b: the aluminium tick has the copper alternative only in the detail, so a student who justified copper must infer that the tick counts.
-- k5 d (bubbles and weighed dry) holds two acts; a student with only one has to guess.
-- k2 b: the coordinates tick overlaps the graph_read tick, which already requires the points to be written or marked: one act earns 2 points.
-- k4 b: a student who in a keeps 16.8 s until the cause is confirmed has no follow-through and cannot tick the leave-out item.
-- Where one tick became two sentences, the second lacks "Kirjoitin" (k2 d, k4 a, k4 d, k5 d), so it is unclear whether the student must have written it too.
-- k6 a "Piirsin suodattimen käyrän: nopeuden kasvu hidastuu…" reads less clearly as a condition than "Piirsin käyrän niin, että…".
-- k3 c: "erotusnopeus" is a hard word for a plain-language tick.
-- k7 a (ticks 1 and 3) and the last tick of k7 b hold several acts; in k7 b the reason is a second sentence without "Kirjoitin", so a student who only answered that the line passes through the origin may tick it.
 
 ## Checked
-- Round 2, change since the last PASS (git diff): two sentences of task 7's solutions (b model answer, c answer); "lukeman epävarmuus" is now "mitatun paksuuden epävarmuus". They now match statement b, the tick of c and the sentence defining $\Delta d$, so the earlier Polish item on mixed terms is resolved. Data, numbers, points and method unchanged; no new jump.
-- Rest of the exam not re-reviewed; the other Polish items carry over.
-- practice.py hash e6866761180c1424 at start and end.
+Re-review. Read: the diff (one line, k2 b solution), the packet head and its report instruction, the part of the fi-easy diff and (for fi) the surrounding k2 a-c solution and the data table, answers.py lines for k2. The new statement is correct: (0; 15.0) is a measured point on the line, (51; 9.0) is not measured; it replaces the earlier false claim that neither was. The sentence is grammatical and followable. Task text, rubric and answers unchanged; the k5 note is carried over from the previous report, not rechecked.
