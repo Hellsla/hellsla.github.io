@@ -49,7 +49,7 @@ JS = """() => {
 fails = 0
 with sync_playwright() as pw:
     b = launch(pw)
-    for f in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] for f in sorted((OUT / lang).glob("*.html"))]:
+    for f in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] + ["ke"] + [f"{l}/ke" for l in i18n.languages()[1:]] for f in sorted((OUT / lang).glob("*.html"))]:
         if only and f.stem not in only: continue
         if 'id="sim-root"' not in f.read_text(): continue
         key = f"{OUT.name}/{f.relative_to(OUT).with_suffix('').as_posix()}"

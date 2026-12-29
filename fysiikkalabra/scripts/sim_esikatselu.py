@@ -151,7 +151,7 @@ def generate(ids, only_stale, built_dir):
                 return b.new_context(viewport={"width": 1280, "height": 900}, device_scale_factor=1, reduced_motion="no-preference")
             ctx = context()
             for cid, title, h in todo:
-                f = built_dir / f"{cid}.html"
+                f = built_dir / ("ke" if courses.is_chemistry(cid) else "") / f"{cid}.html"     # the chemistry chapters are in site/ke/
                 if not f.exists(): failed.append(f"{cid}: no built page {f}; build it first (python scripts/build.py {cid})"); continue
                 own = context() if cid in SCENES else None       # the stopped clock belongs to a whole context
                 page, errs = (own or ctx).new_page(), []

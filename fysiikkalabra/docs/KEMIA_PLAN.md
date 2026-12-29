@@ -39,6 +39,15 @@ Kemian suunnitelmissa ja materiaaleissa on mukana kemian asiantuntija, samoin ku
 - **Materiaalit**: jokainen luku, tehtäväsarja, koe, kuva, simulaatio, kokeellinen työ ja kalvosarja saa asiantuntijan hyväksyvän raportin ennen julkaisua: käsitteet ja mallien ehdot, reaktioyhtälöt, nimet ja rakennekaavat, olomuodot, luvut ja yksiköt (laskee itse uudelleen), merkitsevät numerot, taulukkoarvot, turvallisuus ja jätteet. Turvallisuusohjeet hyväksyy lisäksi opettaja.
 - Pedagogiikan ja ulkoasun katselmoinnit tehdään erikseen kuten fysiikassa.
 
+## Kuvat ja tehtävät jokaisessa kemian luvussa (opettaja 2026-12-28, B 1143)
+
+Opettajan sanat: "Remember same quality with che istry, actual photos and lots of drawi gs, same rewuireme ts for the exercices". Koskee kaikkia kemian lukuja, ke1-7 mukaan lukien:
+- **Valokuvia vähintään 3.** Vapaa lisenssi (CC0, public domain, CC BY, CC BY-SA, Pexels), lisenssi ja tekijä tarkistettu alkuperäiseltä sivulta, krediitti `photos.json`:ssa ja alt-teksti kuten fysiikassa. Kuva näyttää juuri sen aineen, jonka teksti nimeää. Ei tekoälykuvia eikä tunnistettavia ihmisiä.
+- **Piirroksia runsaasti**, fysiikan tarkassa piirrostyylissä, tausta sivun beige, ei valkoisia kortteja eikä päällekkäisiä hiukkasia.
+- **Kuvatehtäviä vähintään 25 %** tehtävistä, ja kuvaa tarvitaan oikeasti vastaamiseen.
+- **Tehtävien vaatimukset kuten fysiikassa**: 8 + 7 + 5, vihjeet, täydet ratkaisut, virhekohtainen palaute, monivalintojen vastauspaikat, yksiköt, lint.
+- Uudet valokuvat ja piirrokset näytetään opettajalle ennen julkaisua.
+
 ## Vaiheet
 
 | Vaihe | Sisältö | Tila |

@@ -87,7 +87,11 @@
       },
       {
         "id": "ke1-7",
-        "title": "Ainemäärä ja moolimassa"
+        "title": "Ainemäärä ja moolimassa",
+        "goals": ["LOPS KE1: ainemäärä ja konsentraatio (konsentraatio luvussa ke1-8)", "LOPS KE1: oppii käyttämään jaksollista järjestelmää kemiallisen päättelyn apuna", "Täsmennys: moolimassa kaavasta, massa ↔ ainemäärä ↔ hiukkasten lukumäärä; taidot: yksikkömuunnokset, merkitsevät numerot, kymmenpotenssit, suureyhtälön ratkaiseminen"],
+        "prerequisites": ["ke1-3", "ke1-4", "ke1-5"],
+        "glossary": ["ainemäärä", "mooli", "Avogadron vakio", "moolimassa", "atomimassa", "kaavayksikkö"],
+        "sim": true
       },
       {
         "id": "ke1-8",
