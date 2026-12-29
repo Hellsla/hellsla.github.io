@@ -155,7 +155,7 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 ja 3 (kemian ohje, `chemistry-reviewer`, tuotantolinja, mhchem) valmiit (#2199, #2201). Kemian asiantuntija tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`).
 - 121.4 KE1:n loput luvut mallin ke1-7 mukaan (sama laatu kuin fysiikassa, B 1143). Luvun ke1-7 pienet huomiot: Ca²⁺ on piirretty happea suuremmaksi (kuvat caoh2 ja moolimassa-osat; ioni on oikeasti pienempi kuin OH⁻), kuparisulfaattikuva puuttuu, muut PR:n #2202 kuvauksessa.
 - 121.5 Linkki fysiikan etusivulta kemiaan, kun ensimmäiset oppitunnit ovat valmiit (paikka ja teksti opettajalle). Vaiheet 5–6 suunnitelmassa.
-- 121.6 Luvun ke1-7 käännös englanniksi (en) ja selkosuomeksi (fi-easy), kun sen suomi on verkossa; sivun tallennusavain kielittäin tarkistetaan samalla (opettaja 2026-12-28 "Do the translatkons also", B 1144). Työkalut ja etusivu sekä KE1–KE7 on käännetty (B 1146).
+- 121.6 Luvun ke1-7 käännös englanniksi (en) ja selkosuomeksi (fi-easy), kun sen suomi on verkossa; sivun tallennusavain kielittäin tarkistetaan samalla (opettaja 2026-12-28 "Do the translatkons also", B 1144). Työkalut ja etusivu sekä KE1–KE7 on käännetty (B 1146). Varattu: claude/ke1-7-kielet.
 
 ## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
 Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
