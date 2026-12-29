@@ -2,7 +2,7 @@
   "otsikko": [["free-body"], ["equation-of-motion"], ["sliding-friction"]],
   "ennuste": [["reaction-force"], ["weight"]],
   "lait": [["net-force", "left2"], ["acceleration", "left2"], ["reaction-force", "left4"]],
-  "voimat": [],
+  "voimat": [["weight"], ["normal-force"], ["sliding-friction", "left2"], ["static-friction", "left4"]],
   "rinne": [["inclined-plane-kalteva-taso"], ["component"], ["weight"]],
   "simulaatio": [["inclined-plane-kalteva-taso"]],
   "tunnista": [],

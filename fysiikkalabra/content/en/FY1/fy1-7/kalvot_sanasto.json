@@ -5,7 +5,7 @@
     "tiheys": [["mass"], ["volume"], ["density", "left3"]],
     "verrannollisuus": [["directly-proportional"], ["mass"], ["volume"], ["density", "left2"]],
     "pysahdy-kolme": [["mass"], ["volume"], ["density"]],
-    "kaava": [["density", "left4"], ["directly-proportional", "left4"], ["slope", "left4"]],
+    "kaava": [["mass", "left2"], ["volume", "left2"], ["density", "left4"], ["directly-proportional", "left4"], ["slope", "left4"]],
     "yksikot": [],
     "sormenjalki": [["density"], ["pure-substance"], ["state-of-matter"], ["uncertainty", "left5"]],
     "jaavuori": [["iceberg"], ["float"], ["density", "right2"]],

@@ -11,7 +11,7 @@
     "merkitsevat": [["significant-figure"], ["trailing-zero"]],
     "tarkkuus": [["significant-figure"], ["trailing-zero", "left2"], ["scientific-notation", "left3"]],
     "aurinkokunta": [["pixel"]],
-    "valo": [["light-year"], ["vacuum"], ["astronomical-unit", "left4"]],
+    "valo": [["light-year"], ["vacuum"], ["travel-time", "left3"], ["astronomical-unit", "left4"]],
     "esim1": [["astronomical-unit"], ["scientific-notation"]],
     "ratk1": [["travel-time", "left6"]],
     "mittakaavat": [["unit"], ["size-scale"], ["diameter", "right2"]],

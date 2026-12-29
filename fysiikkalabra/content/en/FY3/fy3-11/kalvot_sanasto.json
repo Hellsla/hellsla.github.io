@@ -4,7 +4,7 @@
     "voimala": [["energy-conservation", "left3"], ["heat", "left3"]],
     "ennuste": [["volume", "left2"]],
     "tyo": [["gas-work"], ["compression-work", "left2"], ["volume", "left3"]],
-    "kaava": [],
+    "kaava": [["gas-work", "left3"], ["pressure", "left3"], ["volume", "left3"], ["area", "left4"]],
     "kumpi": [["pressure"], ["volume"], ["area", "left4"]],
     "paasaanto": [["first-law-thermo"], ["internal-energy", "g2"], ["work"]],
     "paluu": [["net-work", "b"], ["heat", "b"]],

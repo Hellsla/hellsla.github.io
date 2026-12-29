@@ -866,7 +866,7 @@ jobs:
     name: checks-17 ${{ matrix.shard }}
     needs: mode
     if: needs.mode.outputs.mode == 'full'
-    strategy: { fail-fast: false, matrix: { shard: ["common", "0/8", "1/8", "2/8", "3/8", "4/8", "5/8", "6/8", "7/8"] } }   # eight jobs for the decks since work queue 116.3 (six still took up to the 20 minute limit) and one, common, for the checks of all decks together and of the template (16 decks and those together did not fit): the EN+FI decks of every chapter came on top (three since 105: the lesson slides alone took 16 of the job's 20 minutes)
+    strategy: { fail-fast: false, matrix: { shard: ["common", "0/12", "1/12", "2/12", "3/12", "4/12", "5/12", "6/12", "7/12", "8/12", "9/12", "10/12", "11/12"] } }   # twelve jobs for the decks since 2026-12-29 (one of eight normally took 7-11 minutes and was cut at the job's 20 on a slow runner, run 52409653087); eight since work queue 116.3 (six still took up to the 20 minute limit) and one, common, for the checks of all decks together and of the template (16 decks and those together did not fit): the EN+FI decks of every chapter came on top (three since 105: the lesson slides alone took 16 of the job's 20 minutes)
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 20

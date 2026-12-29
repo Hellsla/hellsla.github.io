@@ -6,7 +6,7 @@
     "satelliitti": [["orbit"], ["net-force", "left2"], ["perpendicular", "left4"], ["speed-magnitude", "left4"]],
     "putoaa": [["gravitation"], ["tangent"], ["orbit"]],
     "massa": [["orbit"], ["gravitation-force", "left3"]],
-    "ratanopeus": [],
+    "ratanopeus": [["orbital-speed"], ["orbital-period"], ["net-force"], ["orbital-radius", "left4"]],
     "esim1": [["orbit"], ["orbital-speed"], ["orbital-period"]],
     "ratk1": [["gravitation-force", "left2"], ["net-force", "left2"]],
     "kauempana": [["orbital-radius"], ["orbital-speed"], ["orbital-period", "left2"]],

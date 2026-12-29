@@ -6,7 +6,7 @@
     "voima": [["electric-current-sahkovirta"], ["magnetic-field"], ["perpendicular", "left2"]],
     "saanto": [["right-hand-rule"], ["electric-current-sahkovirta"]],
     "kaanna": [["electric-current-sahkovirta"]],
-    "kaava": [["current-wire"], ["uniform-field"]],
+    "kaava": [["current-wire"], ["uniform-field"], ["flux-density", "left3"], ["perpendicular", "left5"]],
     "esim1": [["uniform-field"], ["flux-density"]],
     "ratk1": [],
     "kulma": [],

@@ -6,7 +6,7 @@
     "ilmio": [["photoelectric-effect"], ["work-function", "left2"]],
     "simulaatio": [],
     "viive": [["intensity"], ["wave"]],
-    "fotoni": [["quantum"], ["photon"]],
+    "fotoni": [["quantum"], ["photon"], ["planck-constant", "left3"], ["frequency", "left3"]],
     "energia": [["photon"], ["kinetic-energy", "right3"]],
     "yhtalo": [["work-function"], ["threshold-frequency", "left3"], ["threshold-wavelength", "left4"]],
     "kirkkaus": [["photon", "a"], ["kinetic-energy", "a"]],

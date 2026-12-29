@@ -7,7 +7,7 @@
     "koe2": [],
     "led": [["semiconductor"], ["conduction-band", "left2"], ["energy-gap", "left2"]],
     "vari": [["threshold-voltage"], ["energy-gap", "left3"], ["internal-energy", "left4"]],
-    "kynnys": [["threshold-voltage"], ["photon"]],
+    "kynnys": [["threshold-voltage"], ["photon"], ["elementary-charge", "left3"]],
     "mittaus": [["threshold-voltage"], ["protective-resistor"]],
     "planck": [["slope", "left3"], ["planck-constant"]],
     "origo": [["threshold-voltage"], ["planck-constant", "left3"]],
