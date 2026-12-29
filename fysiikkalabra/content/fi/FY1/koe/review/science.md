@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d386fecc2e724977
+CONTENT-HASH: 652033067ef907f2
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k7 c, tick 4 names one method; a justified estimate from the steepest and gentlest line cannot tick it literally. A `detail` could accept it (as before).
-- fy1-k3 b, tick 1: the accepted time from Aaro's start and the graph solution do not fit the tick literally (as before).
-- fy1-k4 a, tick 2: the task does not ask for the likely cause (as before).
+None new. Carried from the previous report on unchanged text, not judged again:
+- fy1-k7 c, tick 4 names one method; a justified estimate from the steepest and gentlest line cannot tick it literally.
+- fy1-k3 b, tick 1: the accepted time from Aaro's start and the graph solution do not fit the tick literally.
+- fy1-k4 a, tick 2: the task does not ask for the likely cause.
 
 ## Checked
-Round 2, after the round-1 FAIL.
-- Change since round 1 (hash 9e26981b54be17da, which is also the hash of HEAD): only the two sentences of solutions.md, fy1-k7 b (model answer) and c (answer). Both now say "mitatun paksuuden epävarmuus", so the round-1 blocking item is fixed.
-- fy1-k7 read again, tasks and solutions: the task text, the c tick, the principle, the formula note and both sentences all give 1 mm as the uncertainty of the measured thickness d. No sentence of k7 calls it a reading uncertainty any more. In k5 the uncertainty per reading (0.5 ml) is right and stays.
-- k7 recomputed: 51 mm / 500 = 102 µm; 1 mm / 500 = 2 µm; residuals from the line through the origin −0.2, 0.6, −0.6, 0.2 and 0.0 mm, within 1 mm; density 784 kg/m³.
-- Not repeated in this round, carried from round 1 on unchanged content: recomputation of k1–k6, points, scope and figures (in round 1 the code of all five figures was read, but only the Finnish captures of the walker and paper graphs were viewed).
+Round 1, re-review of one change: solutions.md, fy1-k2 b, the graph-reading step.
+- The new text ("Suora kulkee ensimmäisen mittauspisteen kautta, mutta jälkimmäinen piste ei ole mittauspiste") is right: (0 min; 15.0 cm) is both a point of the line and the first row of the task's table; (51 min; 9.0 cm) is on the line but not in the table, whose last row is (50 min; 9.1 cm). The old text wrongly denied that the first point is a measurement point.
+- Figure fy1-k2-graph, read as code and as the SVG coordinates in solutions.md (no capture viewed): the line starts at the first measurement point and passes (51; 9.0), where the guide lines meet. The label gives the same slope.
+- Recomputed: slope −6.0/51 = −0.118 cm/min; least squares −0.1174 cm/min and 15.02 cm; residuals from the drawn line 0.00, 0.08, −0.05, 0.03, 0.11 and −0.02 cm; 2.0 cm at 110.5 min, so 110 min holds.
+- Consistency: k2 a–d solutions and common errors, and the k2 table, agree with the new text. The b tick on points far apart on the line (read in the Finnish tasks.json) still fits: it rejects neighbouring measurement points, not a line point that is also a measurement.
+- Not repeated: k1, k3–k7, points, scope and the other figures; they rest on the earlier passes.
