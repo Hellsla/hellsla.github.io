@@ -1,17 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 0cb1603e1d0bd689
+VERDICT: FAIL
+CONTENT-HASH: bea495e95ca7da43
 
 ## Blocking
-(none)
+- [Major] (Important) solutions.md, fy1-s1 b) Reading the graph — "Two points far apart are read from the line … They are read from the line, even though the measurement points are at almost the same places here." — the second sentence repeats the first word for word, so the contrast it should make (line, not data) is missing, and "at almost the same places" is unidiomatic — replace the second sentence with: "The values are taken from the line, not from the data table, even though the measurement points here lie almost exactly where the line is read."
 
 ## Polish
-- [Minor] fy1-s1 b) c. — grey model values sit on their own line between the tick text and "1 p", so the point label looks detached (same in all languages; shared layout).
+(none)
 
 ## Checked
-- Delta: rubric point criteria turned into yes/no tick rows (diff against origin/main).
-- No stored captures; own 390 px rubric capture from preview/en/FY1-sovella.html: en-sovella-1 (fy1-s1). Other rubrics: DOM checks only, texts read from tasks.json.
-- All rubrics of this page at 390 px: scroll width 390, no KaTeX errors, no formula outside its row, no page errors.
-- Ticks and points align; not reopened: unchanged tasks, solutions, figures.
+- Delta on the two changed lines (reading-the-graph sentence, 0.7998 m/s), judged from the diffs and current source.
+- Capture: FY1-sovella-en-360 (reading-the-graph block): no clipping, maths renders. The 0.7998 line was checked in source only.
+- Figures and the rest of the page not reopened.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

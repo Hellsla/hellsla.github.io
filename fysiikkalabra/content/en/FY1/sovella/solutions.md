@@ -70,7 +70,7 @@ The points are not joined into a broken line, because every measurement has a sm
 **Given:** the graph from part a and the points taken on the floor, $t = 0.4\text{–}2.0\,\text{s}$
 **Find:** the speed $v$ of the ball on the floor
 **Principle:** On the floor the points lie on a line, so the ball moves uniformly: its position is $s = s_0 + vt$, and the speed is the slope of the fitted line. The points from the ramp are left out, because there the speed is still increasing.
-**Reading the graph:** Two points far apart are read from the line, $(0.6\,\text{s};\ 0.32\,\text{m})$ and $(2.0\,\text{s};\ 1.44\,\text{m})$. They are read from the line, even though the measurement points are at almost the same places here.
+**Reading the graph:** Two points far apart are read from the line, $(0.6\,\text{s};\ 0.32\,\text{m})$ and $(2.0\,\text{s};\ 1.44\,\text{m})$. The values are taken from the line, not from the data table, even though the measurement points here lie almost exactly where the line is read.
 **Formula:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Conversions:** The positions have already been read in metres: $320\,\text{mm} = 0.32\,\text{m}$ and $1440\,\text{mm} = 1.44\,\text{m}$.
 **Substitution:** $v = \dfrac{1.44\,\text{m} - 0.32\,\text{m}}{2.0\,\text{s} - 0.6\,\text{s}} = \dfrac{1.12\,\text{m}}{1.4\,\text{s}} = 0.80\,\text{m/s}$

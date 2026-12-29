@@ -1,18 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 40987571252f0832
+VERDICT: FAIL
+CONTENT-HASH: ee46d459dfb40656
 
 ## Blocking
-(none)
+- [Major] content/en/FY1/koe/solutions.md, task with the candle, part b, "The line passes through the first measurement point, but the second point is not a measurement point" (Important) — the two halves do not contrast, and it is never said that the first point read IS the first measurement point; 'Both are points of the line' is also unidiomatic — Replace the three sentences from "Both are points of the line." up to the constant term with: "Both points lie on the line. The first one is also the first measurement point, but the second one is not a measurement point."
 
 ## Polish
-- [Minor] koe fy1-k2 b), ticks 1 and 2 — both ask to write the points read from the line, so one act earns two ticks — narrow the first to choosing two far-apart points (needs teacher approval).
-- [Minor] koe fy1-k7 c), ticks — the unit-and-rounding tick (final answer) precedes the uncertainty tick — move it last so the order follows the solution (needs teacher approval).
-- [Minor] fy1-k3 c), last tick — "a greater speed of Elina" is unidiomatic — "that if Elina is faster, her head start grows and the difference in speeds shrinks".
+- [Minor] en-360 capture — the coordinate pairs break after the semicolon on a phone — keep each pair together if the renderer allows it.
 
 ## Checked
-- Round 2 delta: the two changed sentences of fy1-k7 solutions (b model answer, c Answer); both now read "uncertainty of the measured thickness", closing round 1's wording point.
-- Own renders of preview/en/FY1-koe.html (hints and solutions opened) around both sentences at 390 and 1280: clean wrapping, KaTeX renders, no KaTeX errors, page scroll width equals viewport.
-- Earlier Polish items above are carried over from round 1; the rest of the page was not re-judged.
+- FY1-koe-en-360.png and FY1-koe-en-1280.png (the changed step "reading the graph"); delta of one sentence only, the rest of the page was not re-reviewed.
+- Line graph SVG source: the first marker lies on the line at t = 0; the point at 51 min is not a marker.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · language 3 · accessibility 4
