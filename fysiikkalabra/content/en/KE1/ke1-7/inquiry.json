@@ -133,23 +133,23 @@
         "m": "g"
       },
       "names": {
-        "tila": "vertailu",
+        "tila": "comparison",
         "aine": "substance on the left scale",
         "aine2": "substance on the right scale",
-        "m": "massa"
+        "m": "mass"
       },
       "values": {
         "tila": {
           "m": "same mass"
         },
         "aine": {
-          "Al": "alumiini",
-          "Fe": "rauta",
-          "H2O": "vesi",
-          "NaCl": "ruokasuola"
+          "Al": "aluminium",
+          "Fe": "iron",
+          "H2O": "water",
+          "NaCl": "table salt"
         },
         "aine2": {
-          "H2O": "vesi"
+          "H2O": "water"
         }
       },
       "measure": [
@@ -189,7 +189,7 @@
         "n": "mol"
       },
       "names": {
-        "tila": "vertailu",
+        "tila": "comparison",
         "aine": "substance on the left scale",
         "aine2": "substance on the right scale",
         "n": "amount of substance"
@@ -199,13 +199,13 @@
           "n": "same amount of substance"
         },
         "aine": {
-          "Al": "alumiini",
-          "Fe": "rauta",
-          "H2O": "vesi",
-          "NaCl": "ruokasuola"
+          "Al": "aluminium",
+          "Fe": "iron",
+          "H2O": "water",
+          "NaCl": "table salt"
         },
         "aine2": {
-          "NaCl": "ruokasuola"
+          "NaCl": "table salt"
         }
       },
       "measure": [
