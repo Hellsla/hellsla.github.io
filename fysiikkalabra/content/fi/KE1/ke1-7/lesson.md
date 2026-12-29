@@ -66,7 +66,7 @@ Kemiassa hiukkaset lasketaan suurina erinä. Erän koko on sovittu samalla taval
 
 **Yksi mooli** ($1\,\text{mol}$) sisältää $6{,}022 \cdot 10^{23}$ hiukkasta. Hiukkasten lukumäärä moolia kohti on Avogadron vakio, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$. **Ainemäärä** $n$ kertoo, kuinka monta moolia hiukkasia näytteessä on.
 
-<figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo, jollaisten avulla Avogadron vakio määritettiin: atomien lukumäärä saadaan pallon tilavuudesta ja atomien välimatkoista kiteessä, ainemäärä massasta.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo. Tällaisten pallojen avulla määritettiin Avogadron vakio: atomien lukumäärä laskettiin pallon tilavuudesta ja atomien välisistä etäisyyksistä, ainemäärä massasta.</figcaption></figure>
 
 Ainemäärän yhteydessä sanotaan aina, mitä hiukkasia lasketaan. $1\,\text{mol}$ happiatomeja $\ce{O}$ on eri asia kuin $1\,\text{mol}$ happimolekyylejä $\ce{O2}$: happimolekyyleissä on yhteensä kaksi moolia atomeja.
 
@@ -232,7 +232,7 @@ Kun ainemäärä on $n$ ja hiukkasten lukumäärä $N$, ne riippuvat toisistaan 
 n = \frac{N}{N_\mathrm{A}}
 ```
 
-Tästä saadaan $N = n \cdot N_\mathrm{A}$. Yhtälössä $N_\mathrm{A}$ on Avogadron vakio (1/mol) ja $N$ pelkkä lukumäärä.
+Tästä saadaan $N = n \cdot N_\mathrm{A}$. Yhtälössä $N_\mathrm{A}$ on Avogadron vakio (1/mol) ja $N$ on lukumäärä, jolla ei ole yksikköä.
 
 ### Moolimassa muuntaa massan ainemääräksi
 
@@ -295,7 +295,15 @@ missä $n$ on ainemäärä (mol), $m$ massa (g) ja $M$ moolimassa (g/mol).
 
 Alkuaineen atomien moolimassa on lukuarvoltaan käytännössä sama kuin jaksollisen järjestelmän atomimassa, mutta yksikkö on $\text{g/mol}$. Atomimassa (yksikkö u) on yhden atomin massa, moolimassa yhden moolin. Jaksollisen järjestelmän arvo on alkuaineen isotooppien massojen painotettu keskiarvo.
 
-Happikaasun hiukkanen on $\ce{O2}$-molekyyli, jossa on kaksi atomia. Siksi $M(\ce{O2})$ on $2 \cdot 16{,}00\,\text{g/mol}$ eli $32{,}00\,\text{g/mol}$.
+Happikaasu koostuu $\ce{O2}$-molekyyleistä, ja jokaisessa molekyylissä on kaksi happiatomia:
+
+```latex
+\begin{aligned}
+M(\ce{O2}) &= 2 \cdot M(\ce{O}) \\
+&= 2 \cdot 16{,}00\,\text{g/mol} \\
+&= 32{,}00\,\text{g/mol}
+\end{aligned}
+```
 
 | Alkuaine | $M$ (g/mol) |
 | --- | --- |
@@ -318,17 +326,46 @@ Yhdisteen moolimassa on sen atomien moolimassojen summa. Alaindeksi kertoo, mont
 ```latex
 \begin{aligned}
 &M(\ce{C12H22O11}) \\
-&= 12 M(\ce{C}) + 22 M(\ce{H}) \\
-&\quad + 11 M(\ce{O}) \\
-&= 342{,}30\,\text{g/mol}
+&= 12 \cdot M(\ce{C}) + 22 \cdot M(\ce{H}) \\
+&\quad + 11 \cdot M(\ce{O}) \\
+&= 12 \cdot 12{,}01\,\text{g/mol} \\
+&\quad + 22 \cdot 1{,}008\,\text{g/mol} \\
+&\quad + 11 \cdot 16{,}00\,\text{g/mol} \\
+&= 342{,}296\,\text{g/mol}
 \end{aligned}
 ```
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-7-sugar-crystals.webp" alt="Valkoisia, höyhenmäisiä sokerikiteitä vesikalvossa pyöreän metallirenkaan sisällä."><figcaption>Sokerikiteitä vesikalvossa kansainvälisellä avaruusasemalla.</figcaption></figure>
 
-Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja. Kalsiumhydroksidissa $\ce{Ca(OH)2}$ on yksi $\ce{Ca}$, kaksi $\ce{O}$ ja kaksi $\ce{H}$, joten sen moolimassa on $74{,}10\,\text{g/mol}$. Kidevettä sisältävässä aineessa, kuten $\ce{CuSO4.5H2O}$, myös kidevesi lasketaan mukaan. Merkintä $\ce{CuSO4.5H2O}$ tarkoittaa, että yhtä $\ce{CuSO4}$-kaavayksikköä kohti on viisi vesimolekyyliä.
+Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja. Kalsiumhydroksidissa $\ce{Ca(OH)2}$ on yksi $\ce{Ca}$, kaksi $\ce{O}$ ja kaksi $\ce{H}$, joten sen moolimassa lasketaan näin:
 
-<svg data-fig="moolimassa-osat" viewBox="0 0 600 414" role="img" aria-label="Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol." style="max-width:100%;font-size:24px">
+```latex
+\begin{aligned}
+&M(\ce{Ca(OH)2}) \\
+&= M(\ce{Ca}) \\
+&\quad + 2 \cdot M(\ce{O}) \\
+&\quad + 2 \cdot M(\ce{H}) \\
+&= 40{,}08\,\text{g/mol} \\
+&\quad + 2 \cdot 16{,}00\,\text{g/mol} \\
+&\quad + 2 \cdot 1{,}008\,\text{g/mol} \\
+&= 74{,}096\,\text{g/mol}
+\end{aligned}
+```
+
+Kidevettä sisältävässä aineessa, kuten $\ce{CuSO4.5H2O}$, myös kidevesi lasketaan mukaan. Merkintä $\ce{CuSO4.5H2O}$ tarkoittaa, että yhtä $\ce{CuSO4}$-kaavayksikköä kohti on viisi vesimolekyyliä.
+
+```latex
+\begin{aligned}
+&M(\ce{CuSO4.5H2O}) \\
+&= M(\ce{CuSO4}) \\
+&\quad + 5 \cdot M(\ce{H2O}) \\
+&= 159{,}61\,\text{g/mol} \\
+&\quad + 5 \cdot 18{,}016\,\text{g/mol} \\
+&= 249{,}69\,\text{g/mol}
+\end{aligned}
+```
+
+<svg data-fig="moolimassa-osat" viewBox="0 0 600 414" role="img" aria-label="Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,096 g/mol koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol." style="max-width:100%;font-size:24px">
   <circle cx="300" cy="80" r="25" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
   <circle cx="216" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
   <circle cx="174.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
@@ -354,10 +391,10 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <line x1="40" y1="362" x2="560" y2="362" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="40" y1="354" x2="40" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="560" y1="354" x2="560" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <foreignObject x="120" y="377.5" width="360" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$M \approx 74{,}10\,\text{g/mol}$</div></foreignObject>
+  <foreignObject x="70" y="377.5" width="460" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$M(\ce{Ca(OH)2}) = 74{,}096\,\text{g/mol}$</div></foreignObject>
 </svg>
 
-<svg data-fig="moolit" viewBox="0 0 600 510" role="img" aria-label="Yksi mooli neljää ainetta vierekkäin. Vettä on 18,02 g, hiiltä 12,01 g, ruokasuolaa 58,44 g ja sokeria 342,3 g. Jokaisessa on yhtä monta hiukkasta (vesimolekyyliä, hiiliatomia, kaavayksikköä, sokerimolekyyliä), mutta massat ovat erilaiset. Lasi ja kasat ovat havainnekuvia, eivät mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="moolit" viewBox="0 0 600 510" role="img" aria-label="Yksi mooli neljää ainetta vierekkäin. Vettä on 18,016 g, hiiltä 12,01 g, ruokasuolaa 58,44 g ja sokeria 342,296 g. Jokaisessa on yhtä monta hiukkasta (vesimolekyyliä, hiiliatomia, kaavayksikköä, sokerimolekyyliä), mutta massat ovat erilaiset. Lasi ja kasat ovat havainnekuvia, eivät mittakaavassa." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="ke17m-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="ke17m-white" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ccd4"/></linearGradient></defs>
   <line x1="300" y1="20" x2="300" y2="414" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <line x1="20" y1="221" x2="580" y2="221" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
@@ -635,13 +672,13 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <path d="M334,364 L339.8,358.3 L345.6,351.0 L351.4,343.1 L357.2,335.0 L363.0,327.0 L368.8,319.2 L374.6,311.6 L380.4,304.5 L386.2,297.7 L392.0,291.4 L397.8,285.6 L403.6,280.4 L409.4,275.7 L415.2,271.6 L421.0,268.1 L426.8,265.2 L432.6,262.9 L438.4,261.3 L444.2,260.3 L450.0,260.0 L455.8,260.3 L461.6,261.3 L467.4,262.9 L473.2,265.2 L479.0,268.1 L484.8,271.6 L490.6,275.7 L496.4,280.4 L502.2,285.6 L508.0,291.4 L513.8,297.7 L519.6,304.5 L525.4,311.6 L531.2,319.2 L537.0,327.0 L542.8,335.0 L548.6,343.1 L554.4,351.0 L560.2,358.3 L566.0,364.0" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <line x1="326" y1="364" x2="574" y2="364" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <foreignObject x="65" y="157.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesi}$</div></foreignObject>
-  <foreignObject x="65" y="187.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$18{,}02\,\text{g}$</div></foreignObject>
+  <foreignObject x="65" y="187.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$18{,}016\,\text{g}$</div></foreignObject>
   <foreignObject x="365" y="157.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{hiili}$</div></foreignObject>
   <foreignObject x="365" y="187.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$12{,}01\,\text{g}$</div></foreignObject>
   <foreignObject x="65" y="373.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ruokasuola}$</div></foreignObject>
   <foreignObject x="65" y="403.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$58{,}44\,\text{g}$</div></foreignObject>
   <foreignObject x="365" y="373.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sokeri}$</div></foreignObject>
-  <foreignObject x="365" y="403.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$342{,}3\,\text{g}$</div></foreignObject>
+  <foreignObject x="365" y="403.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$342{,}296\,\text{g}$</div></foreignObject>
   <foreignObject x="100" y="439.5" width="400" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kussakin } 1\,\text{mol hiukkasia}$</div></foreignObject>
   <foreignObject x="170" y="475.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ei mittakaavassa}$</div></foreignObject>
 </svg>
@@ -778,9 +815,9 @@ Vaa'alla olevassa lasissa on $250\,\text{g}$ vettä. Kuinka suuri on veden ainem
 
 <!-- vaihe -->
 
-**Tunnetut ja kysytty.** Massa $m = 250\,\text{g}$ on vaa'an lukema. Moolimassat ovat $M(\ce{H}) = 1{,}008\,\text{g/mol}$ ja $M(\ce{O}) = 16{,}00\,\text{g/mol}$.
+**Tunnetut ja kysytty.** Massa $m(\ce{H2O}) = 250\,\text{g}$ on vaa'an lukema. Moolimassat ovat $M(\ce{H}) = 1{,}008\,\text{g/mol}$ ja $M(\ce{O}) = 16{,}00\,\text{g/mol}$.
 
-Kysytään ainemäärää $n$ ja molekyylien lukumäärää $N$.
+Kysytään ainemäärää $n(\ce{H2O})$ ja molekyylien lukumäärää $N(\ce{H2O})$.
 
 <!-- vaihe -->
 
@@ -792,9 +829,9 @@ Kysytään ainemäärää $n$ ja molekyylien lukumäärää $N$.
 
 ```latex
 \begin{aligned}
-M &= 2 M(\ce{H}) + M(\ce{O}) \\
-n &= \frac{m}{M} \\
-N &= n N_\mathrm{A} = \frac{m}{M} N_\mathrm{A}
+M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\
+n(\ce{H2O}) &= \frac{m(\ce{H2O})}{M(\ce{H2O})} \\
+N(\ce{H2O}) &= n(\ce{H2O}) \cdot N_\mathrm{A}
 \end{aligned}
 ```
 
@@ -804,14 +841,20 @@ N &= n N_\mathrm{A} = \frac{m}{M} N_\mathrm{A}
 
 <!-- vaihe -->
 
-**Sijoitus.** Veden moolimassa on $M = 2 \cdot 1{,}008\,\text{g/mol} + 16{,}00\,\text{g/mol} = 18{,}016\,\text{g/mol}$.
+**Sijoitus.**
 
 ```latex
 \begin{aligned}
-n &= \frac{m}{M} \\
-&= \frac{250\,\text{g}}{18{,}016\,\text{g/mol}} = 13{,}877\,\text{mol} \\
-N &= n N_\mathrm{A} \\
-&= 13{,}877\,\text{mol} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\
+M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\
+&= 2 \cdot 1{,}008\,\text{g/mol} \\
+&\quad + 16{,}00\,\text{g/mol} \\
+&= 18{,}016\,\text{g/mol} \\
+n(\ce{H2O}) &= \frac{m(\ce{H2O})}{M(\ce{H2O})} \\
+&= \frac{250\,\text{g}}{18{,}016\,\text{g/mol}} \\
+&= 13{,}877\,\text{mol} \\
+N(\ce{H2O}) &= n(\ce{H2O}) \cdot N_\mathrm{A} \\
+&= 13{,}877\,\text{mol} \\
+&\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\
 &= 8{,}357 \cdot 10^{24}
 \end{aligned}
 ```
@@ -828,7 +871,7 @@ N &= n N_\mathrm{A} \\
 
 Mooli ei ole molekyyli eikä massan yksikkö. Se on ainemäärän yksikkö, joka kertoo hiukkasten lukumäärän.
 
-Sama massa eri aineita ei sisällä samaa määrää hiukkasia, koska eri hiukkasten massat eroavat.
+Vaikka kahden eri aineen näytteiden massat olisivat samat, niissä on yleensä eri määrä hiukkasia, koska eri aineiden hiukkasilla on yleensä eri massa.
 
 $\ce{NaCl}$-molekyylejä ei ole, koska ruokasuola on ioniyhdiste. Yhdessä moolissa happimolekyylejä $\ce{O2}$ on kaksi moolia happiatomeja, ei yhtä moolia.
 

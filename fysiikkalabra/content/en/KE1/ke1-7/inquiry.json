@@ -116,12 +116,12 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 1: same mass, different substances",
-      "intro": "Test your prediction. The amount of substance gives the number of particles in moles (mol). The mass is $10\\,\\text{g}$ and water is on the right-hand scale. Change the substance on the left scale and record at least aluminium and iron.",
+      "intro": "Which has more atoms, $10\\,\\text{g}$ of aluminium or $10\\,\\text{g}$ of iron? Check your prediction. Press *Reset* and compare the numbers of particles. Record the readings for aluminium. Then switch the left scale to iron and record its readings.",
       "initial": {
         "tila": "m",
         "m": 10,
         "aine": "Al",
-        "aine2": "H2O"
+        "aine2": "Fe"
       },
       "locked": [
         "tila",
@@ -149,7 +149,7 @@
           "NaCl": "table salt"
         },
         "aine2": {
-          "H2O": "water"
+          "Fe": "iron"
         }
       },
       "measure": [
@@ -172,7 +172,7 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 2: same amount of substance, different masses",
-      "intro": "Now there is $0.50\\,\\text{mol}$ on each scale. Change the substance on the left scale and record the mass. Look at how many dots there are on each scale.",
+      "intro": "How much do $0.50\\,\\text{mol}$ of different substances weigh? A scale measures only mass. The simulation calculates how many grams of a substance are needed for there to be $0.50\\,\\text{mol}$ of it. Change the substance on the left scale and record the mass of at least two substances. What changes and what stays the same when the substance changes?",
       "initial": {
         "tila": "n",
         "n": 0.5,
@@ -268,11 +268,11 @@
       "type": "choice",
       "optional": true,
       "title": "Find the mistake",
-      "prompt": "A student calculates the molar mass of aluminium hydroxide $\\ce{Al(OH)3}$ like this. Where is the mistake? $$\\begin{aligned} M &= 26.98\\,\\text{g/mol} + 16.00\\,\\text{g/mol} \\\\ &\\quad + 1.008\\,\\text{g/mol} \\\\ &= 43.99\\,\\text{g/mol} \\end{aligned}$$",
+      "prompt": "A student calculates the molar mass of aluminium hydroxide $\\ce{Al(OH)3}$ like this. Where is the mistake? $$\\begin{aligned} &M(\\ce{Al(OH)3}) \\\\ &= 26.98\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &\\quad + 1.008\\,\\text{g/mol} \\\\ &= 43.988\\,\\text{g/mol} \\end{aligned}$$",
       "choices": [
         {
           "text": "The subscript 3 after the brackets was ignored.",
-          "feedback": "Correct. The subscript after the brackets applies to both oxygen and hydrogen, so $$\\begin{aligned} M &= 26.98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 17.008\\,\\text{g/mol} \\\\ &\\approx 78.00\\,\\text{g/mol} \\end{aligned}$$.",
+          "feedback": "Correct. The subscript after the brackets applies to both oxygen and hydrogen, so $$\\begin{aligned} &M(\\ce{Al(OH)3}) \\\\ &= M(\\ce{Al}) \\\\ &\\quad \\\\ &\\quad + 3 \\cdot M(\\ce{O}) \\\\ &\\quad + 3 \\cdot M(\\ce{H}) \\\\ &= 26.98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 16.00\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 1.008\\,\\text{g/mol} \\\\ &= 78.004\\,\\text{g/mol} \\end{aligned}$$",
           "correct": true
         },
         {
@@ -313,7 +313,7 @@
           "feedback": "You used only the molar mass of sodium. The formula unit also contains chlorine."
         }
       ],
-      "solution": "**Given:** $n = 0.150\\,\\text{mol}$, table salt $\\ce{NaCl}$; from the table $M(\\ce{Na}) = 22.99\\,\\text{g/mol}$ and $M(\\ce{Cl}) = 35.45\\,\\text{g/mol}$\n\n**Asked:** mass $m$ in grams\n\n**Principle:** Molar mass is the mass of one mole, so the amount of substance and the molar mass determine the mass. Table salt is a pure substance whose formula unit is $\\ce{NaCl}$.\n\n**Formula:** $n = \\dfrac{m}{M}$, so $m = nM$\n\n**Conversions:** None needed: the molar mass is in $\\text{g/mol}$, so the mass comes out in grams.\n\n**Substitution:** $M = 22.99\\,\\text{g/mol} + 35.45\\,\\text{g/mol} = 58.44\\,\\text{g/mol}$ and $m = 0.150\\,\\text{mol} \\cdot 58.44\\,\\text{g/mol} = 8.766\\,\\text{g}$\n\n**Answer:** $8.77\\,\\text{g}$, three significant figures as in the amount of substance.\n\n**Sense check:** $0.15$ moles is about one seventh of a mole, and a seventh of $58\\,\\text{g}$ is a little over $8\\,\\text{g}$."
+      "solution": "**Given:** $n(\\ce{NaCl}) = 0.150\\,\\text{mol}$, table salt $\\ce{NaCl}$; from the table $M(\\ce{Na}) = 22.99\\,\\text{g/mol}$ and $M(\\ce{Cl}) = 35.45\\,\\text{g/mol}$\n\n**Asked:** mass $m(\\ce{NaCl})$ in grams\n\n**Principle:** Molar mass is the mass of one mole, so the amount of substance and the molar mass determine the mass. Table salt is a pure substance whose formula unit is $\\ce{NaCl}$.\n\n**Formula:** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ m(\\ce{NaCl}) &= n(\\ce{NaCl}) \\cdot M(\\ce{NaCl}) \\end{aligned}$$\n\n**Conversions:** None needed: the molar mass is in $\\text{g/mol}$, so the mass comes out in grams.\n\n**Substitution:** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 35.45\\,\\text{g/mol} \\\\ &= 58.44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} m(\\ce{NaCl}) &= n(\\ce{NaCl}) \\cdot M(\\ce{NaCl}) \\\\ &= 0.150\\,\\text{mol} \\cdot 58.44\\,\\text{g/mol} \\\\ &= 8.766\\,\\text{g} \\end{aligned}$$\n\n**Answer:** $8.77\\,\\text{g}$, three significant figures as in the amount of substance.\n\n**Sense check:** $0.15$ moles is about one seventh of a mole, and a seventh of $58\\,\\text{g}$ is a little over $8\\,\\text{g}$."
     },
     {
       "id": "koti",
@@ -385,7 +385,7 @@
           "feedback": "This is the amount of substance of hydrogen atoms in moles. The number is found by also multiplying by the Avogadro constant."
         }
       ],
-      "solution": "**Given:** ammonia $\\ce{NH3}$, $m = 3.4\\,\\text{g}$; from the table $M(\\ce{N}) = 14.01\\,\\text{g/mol}$, $M(\\ce{H}) = 1.008\\,\\text{g/mol}$\n\n**Asked:** number of hydrogen atoms $N_\\mathrm{H}$\n\n**Principle:** The mass gives the amount of substance of the molecules, and each $\\ce{NH3}$ molecule has three hydrogen atoms.\n\n**Formula:** $n = \\dfrac{m}{M}$ and $N_\\mathrm{H} = n \\cdot 3 N_\\mathrm{A} = \\dfrac{m}{M} \\cdot 3 N_\\mathrm{A}$\n\n**Conversions:** None needed: the mass is in grams and the molar mass in $\\text{g/mol}$.\n\n**Substitution:** $M = 14.01\\,\\text{g/mol} + 3 \\cdot 1.008\\,\\text{g/mol} = 17.034\\,\\text{g/mol}$ and $N_\\mathrm{H} = \\dfrac{3 \\cdot 3.4\\,\\text{g} \\cdot 6.022 \\cdot 10^{23}\\,\\text{1/mol}}{17.034\\,\\text{g/mol}} = 3.61 \\cdot 10^{23}$\n\n**Answer:** $3.6 \\cdot 10^{23}$ hydrogen atoms, two significant figures as in the mass.\n\n**Sense check:** $3.4\\,\\text{g}$ is about a fifth of the molar mass of ammonia, $17\\,\\text{g/mol}$, so there are about $0.2\\,\\text{mol}$ of molecules and about $0.6\\,\\text{mol}$ of hydrogen atoms, or $3.6 \\cdot 10^{23}$."
+      "solution": "**Given:** ammonia $\\ce{NH3}$, $m(\\ce{NH3}) = 3.4\\,\\text{g}$; from the table $M(\\ce{N}) = 14.01\\,\\text{g/mol}$, $M(\\ce{H}) = 1.008\\,\\text{g/mol}$\n\n**Asked:** number of hydrogen atoms $N(\\ce{H})$\n\n**Principle:** The mass gives the amount of substance of the molecules, and each $\\ce{NH3}$ molecule has three hydrogen atoms.\n\n**Formula:** $$\\begin{aligned} M(\\ce{NH3}) &= M(\\ce{N}) + 3 \\cdot M(\\ce{H}) \\\\ n(\\ce{NH3}) &= \\dfrac{m(\\ce{NH3})}{M(\\ce{NH3})} \\\\ N(\\ce{H}) &= 3 \\cdot n(\\ce{NH3}) \\cdot N_\\mathrm{A} \\end{aligned}$$\n\n**Conversions:** None needed: the mass is in grams and the molar mass in $\\text{g/mol}$.\n\n**Substitution:** $$\\begin{aligned} M(\\ce{NH3}) &= M(\\ce{N}) + 3 \\cdot M(\\ce{H}) \\\\ &= 14.01\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 1.008\\,\\text{g/mol} \\\\ &= 17.034\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} N(\\ce{H}) &= \\dfrac{3 \\cdot m(\\ce{NH3}) \\cdot N_\\mathrm{A}}{M(\\ce{NH3})} \\\\ &= \\dfrac{3 \\cdot 3.4\\,\\text{g}}{17.034\\,\\text{g/mol}} \\\\ &\\quad \\cdot 6.022 \\cdot 10^{23}\\,\\text{1/mol} \\\\ &= 3.61 \\cdot 10^{23} \\end{aligned}$$\n\n**Answer:** $3.6 \\cdot 10^{23}$ hydrogen atoms, two significant figures as in the mass.\n\n**Sense check:** $3.4\\,\\text{g}$ is about a fifth of the molar mass of ammonia, $17\\,\\text{g/mol}$, so there are about $0.2\\,\\text{mol}$ of molecules and about $0.6\\,\\text{mol}$ of hydrogen atoms, or $3.6 \\cdot 10^{23}$."
     },
     {
       "id": "check-3",

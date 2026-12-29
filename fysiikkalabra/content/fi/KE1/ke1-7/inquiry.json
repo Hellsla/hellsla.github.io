@@ -89,7 +89,7 @@
         },
         {
           "text": "Rautanäytteessä on enemmän atomeja.",
-          "feedback": "Vertaa alumiinin ja raudan lukemia simulaatiossa: atomeja on enemmän alumiinissa. Raskas atomi ei lisää atomien määrää: samaan massaan mahtuu sitä vähemmän."
+          "feedback": "Vertaa alumiinin ja raudan lukemia simulaatiossa: atomeja on enemmän alumiinissa. Mitä raskaampia atomit ovat, sitä vähemmän niitä on samassa massassa."
         },
         {
           "text": "Näytteissä on yhtä monta atomia.",
@@ -97,7 +97,7 @@
         },
         {
           "text": "Näytteiden koko ratkaisee atomien määrän.",
-          "feedback": "Samassa massassa rautaa on pienempi tilavuus kuin alumiinia, mutta lukumäärän ratkaisee massa jaettuna atomin massalla, ei tilavuus."
+          "feedback": "Kun massa on sama, rauta vie vähemmän tilaa kuin alumiini, mutta lukumäärän ratkaisee massa jaettuna atomin massalla, ei tilavuus."
         }
       ]
     },
@@ -116,12 +116,12 @@
       "type": "experiment",
       "core": true,
       "title": "Koe 1: sama massa, eri aineet",
-      "intro": "Testaa ennustettasi. Ainemäärä kertoo hiukkasten lukumäärän mooleina (mol). Massa on $10\\,\\text{g}$ ja oikealla vaa'alla on vettä. Vaihda vasemman vaa'an ainetta ja kirjaa ainakin alumiini ja rauta.",
+      "intro": "Kummassa on enemmän atomeja, $10\\,\\text{g}$:ssa alumiinia vai $10\\,\\text{g}$:ssa rautaa? Tarkista ennusteesi. Paina *Alkutila* ja vertaa hiukkasten lukumääriä. Kirjaa alumiinin lukemat. Vaihda sitten vasemmalle vaa'alle rauta ja kirjaa sen lukemat.",
       "initial": {
         "tila": "m",
         "m": 10,
         "aine": "Al",
-        "aine2": "H2O"
+        "aine2": "Fe"
       },
       "locked": [
         "tila",
@@ -149,7 +149,7 @@
           "NaCl": "ruokasuola"
         },
         "aine2": {
-          "H2O": "vesi"
+          "Fe": "rauta"
         }
       },
       "measure": [
@@ -172,7 +172,7 @@
       "type": "experiment",
       "core": true,
       "title": "Koe 2: sama ainemäärä, eri massat",
-      "intro": "Nyt kummallakin vaa'alla on $0{,}50\\,\\text{mol}$. Vaihda vasemman vaa'an ainetta ja kirjaa massa. Katso, montako pistettä kummallakin vaa'alla on.",
+      "intro": "Kuinka paljon $0{,}50\\,\\text{mol}$ eri aineita painaa? Vaaka mittaa vain massan. Simulaatio laskee, kuinka monta grammaa ainetta tarvitaan, jotta sitä on $0{,}50\\,\\text{mol}$. Vaihda vasemman vaa'an ainetta ja kirjaa vähintään kahden aineen massa. Mikä muuttuu ja mikä pysyy samana, kun aine vaihtuu?",
       "initial": {
         "tila": "n",
         "n": 0.5,
@@ -268,11 +268,11 @@
       "type": "choice",
       "optional": true,
       "title": "Etsi virhe",
-      "prompt": "Opiskelija laskee alumiinihydroksidin $\\ce{Al(OH)3}$ moolimassan näin. Missä virhe on? $$\\begin{aligned} M &= 26{,}98\\,\\text{g/mol} + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 43{,}99\\,\\text{g/mol} \\end{aligned}$$",
+      "prompt": "Opiskelija laskee alumiinihydroksidin $\\ce{Al(OH)3}$ moolimassan näin. Missä virhe on? $$\\begin{aligned} &M(\\ce{Al(OH)3}) \\\\ &= 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 43{,}988\\,\\text{g/mol} \\end{aligned}$$",
       "choices": [
         {
           "text": "Sulkujen alaindeksi 3 jäi huomioimatta.",
-          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} M &= 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 17{,}008\\,\\text{g/mol} \\\\ &\\approx 78{,}00\\,\\text{g/mol} \\end{aligned}$$.",
+          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} &M(\\ce{Al(OH)3}) \\\\ &= M(\\ce{Al}) \\\\ &\\quad \\\\ &\\quad + 3 \\cdot M(\\ce{O}) \\\\ &\\quad + 3 \\cdot M(\\ce{H}) \\\\ &= 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 1{,}008\\,\\text{g/mol} \\\\ &= 78{,}004\\,\\text{g/mol} \\end{aligned}$$",
           "correct": true
         },
         {
@@ -313,7 +313,7 @@
           "feedback": "Käytit vain natriumin moolimassaa. Kaavayksikössä on myös kloori."
         }
       ],
-      "solution": "**Annettu:** $n = 0{,}150\\,\\text{mol}$, ruokasuola $\\ce{NaCl}$; taulukosta $M(\\ce{Na}) = 22{,}99\\,\\text{g/mol}$ ja $M(\\ce{Cl}) = 35{,}45\\,\\text{g/mol}$\n\n**Kysytty:** massa $m$ grammoina\n\n**Periaate:** Moolimassa kertoo yhden moolin massan, joten ainemäärä ja moolimassa määräävät massan. Ruokasuola on puhdas aine, jonka kaavayksikkö on $\\ce{NaCl}$.\n\n**Kaava:** $n = \\dfrac{m}{M}$, joten $m = nM$\n\n**Muunnokset:** Ei tarvita: moolimassa on yksikössä $\\text{g/mol}$, joten massa saadaan grammoina.\n\n**Sijoitus:** $M = 22{,}99\\,\\text{g/mol} + 35{,}45\\,\\text{g/mol} = 58{,}44\\,\\text{g/mol}$ ja $m = 0{,}150\\,\\text{mol} \\cdot 58{,}44\\,\\text{g/mol} = 8{,}766\\,\\text{g}$\n\n**Vastaus:** $8{,}77\\,\\text{g}$, kolme merkitsevää numeroa kuten ainemäärässä.\n\n**Järkevyys:** $0{,}15$ moolia on noin seitsemäsosa moolista, ja seitsemäsosa $58\\,\\text{g}$:sta on runsaat $8\\,\\text{g}$."
+      "solution": "**Annettu:** $n(\\ce{NaCl}) = 0{,}150\\,\\text{mol}$, ruokasuola $\\ce{NaCl}$; taulukosta $M(\\ce{Na}) = 22{,}99\\,\\text{g/mol}$ ja $M(\\ce{Cl}) = 35{,}45\\,\\text{g/mol}$\n\n**Kysytty:** massa $m(\\ce{NaCl})$ grammoina\n\n**Periaate:** Moolimassa kertoo yhden moolin massan, joten ainemäärä ja moolimassa määräävät massan. Ruokasuola on puhdas aine, jonka kaavayksikkö on $\\ce{NaCl}$.\n\n**Kaava:** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ m(\\ce{NaCl}) &= n(\\ce{NaCl}) \\cdot M(\\ce{NaCl}) \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: moolimassa on yksikössä $\\text{g/mol}$, joten massa saadaan grammoina.\n\n**Sijoitus:** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 35{,}45\\,\\text{g/mol} \\\\ &= 58{,}44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} m(\\ce{NaCl}) &= n(\\ce{NaCl}) \\cdot M(\\ce{NaCl}) \\\\ &= 0{,}150\\,\\text{mol} \\cdot 58{,}44\\,\\text{g/mol} \\\\ &= 8{,}766\\,\\text{g} \\end{aligned}$$\n\n**Vastaus:** $8{,}77\\,\\text{g}$, kolme merkitsevää numeroa kuten ainemäärässä.\n\n**Järkevyys:** $0{,}15$ moolia on noin seitsemäsosa moolista, ja seitsemäsosa $58\\,\\text{g}$:sta on runsaat $8\\,\\text{g}$."
     },
     {
       "id": "koti",
@@ -322,7 +322,7 @@
       "optional": true,
       "title": "Kotitutkimus: vesi ja sokeri",
       "prompt": "Punnitse talousvaa'alla desilitra vettä ja desilitra sokeria erillisissä astioissa. Vähennä astian massa. Mitään ei kuumenneta, sekoiteta eikä maisteta. Laske kummankin ainemäärä ja molekyylien lukumäärä (sokeri on sakkaroosia $\\ce{C12H22O11}$). Vertaa massojen suhdetta molekyylien lukumäärien suhteeseen ja selitä ero.",
-      "model": "Esimerkkiarvoilla vettä on $100\\,\\text{g}$ ja sokeria $85\\,\\text{g}$. Veden ainemäärä, massa jaettuna moolimassalla, on noin $5{,}55\\,\\text{mol}$ eli noin $3{,}3 \\cdot 10^{24}$ molekyyliä. Sokerin ainemäärä on noin $0{,}25\\,\\text{mol}$ eli noin $1{,}5 \\cdot 10^{23}$ molekyyliä. Massojen suhde on vain noin $1{,}2$, mutta molekyylien suhde noin $22$, koska sakkaroosimolekyyli on paljon raskaampi kuin vesimolekyyli. Sokerirakeiden väliin jää ilmaa, mutta punnittu massa on silti oikea.",
+      "model": "Esimerkkiarvoilla vettä on $100\\,\\text{g}$ ja sokeria $85\\,\\text{g}$. Veden ainemäärä (massa jaettuna moolimassalla) on noin $5{,}55\\,\\text{mol}$ eli noin $3{,}3 \\cdot 10^{24}$ molekyyliä. Sokerin ainemäärä on noin $0{,}25\\,\\text{mol}$ eli noin $1{,}5 \\cdot 10^{23}$ molekyyliä. Massojen suhde on vain noin $1{,}2$, mutta molekyylien suhde noin $22$, koska sakkaroosimolekyyli on paljon raskaampi kuin vesimolekyyli. Sokerirakeiden väliin jää ilmaa, mutta punnittu massa on silti oikea.",
       "criteria": [
         "Laskin kummankin ainemäärän punnitsemistani massoista ja moolimassoista.",
         "Vertasin massojen ja molekyylien lukumäärien suhteita.",
@@ -385,7 +385,7 @@
           "feedback": "Tämä on vetyatomien ainemäärä mooleina. Lukumäärä saadaan kertomalla vielä Avogadron vakiolla."
         }
       ],
-      "solution": "**Annettu:** ammoniakki $\\ce{NH3}$, $m = 3{,}4\\,\\text{g}$; taulukosta $M(\\ce{N}) = 14{,}01\\,\\text{g/mol}$, $M(\\ce{H}) = 1{,}008\\,\\text{g/mol}$\n\n**Kysytty:** vetyatomien lukumäärä $N_\\mathrm{H}$\n\n**Periaate:** Massasta saadaan molekyylien ainemäärä, ja jokaisessa $\\ce{NH3}$-molekyylissä on kolme vetyatomia.\n\n**Kaava:** $n = \\dfrac{m}{M}$ ja $N_\\mathrm{H} = n \\cdot 3 N_\\mathrm{A} = \\dfrac{m}{M} \\cdot 3 N_\\mathrm{A}$\n\n**Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\\text{g/mol}$.\n\n**Sijoitus:** $M = 14{,}01\\,\\text{g/mol} + 3 \\cdot 1{,}008\\,\\text{g/mol} = 17{,}034\\,\\text{g/mol}$ ja $N_\\mathrm{H} = \\dfrac{3 \\cdot 3{,}4\\,\\text{g} \\cdot 6{,}022 \\cdot 10^{23}\\,\\text{1/mol}}{17{,}034\\,\\text{g/mol}} = 3{,}61 \\cdot 10^{23}$\n\n**Vastaus:** $3{,}6 \\cdot 10^{23}$ vetyatomia, kaksi merkitsevää numeroa kuten massassa.\n\n**Järkevyys:** $3{,}4\\,\\text{g}$ on noin viidesosa ammoniakin moolimassasta $17\\,\\text{g/mol}$, joten molekyylejä on noin $0{,}2\\,\\text{mol}$ ja vetyatomeja noin $0{,}6\\,\\text{mol}$ eli $3{,}6 \\cdot 10^{23}$."
+      "solution": "**Annettu:** ammoniakki $\\ce{NH3}$, $m(\\ce{NH3}) = 3{,}4\\,\\text{g}$; taulukosta $M(\\ce{N}) = 14{,}01\\,\\text{g/mol}$, $M(\\ce{H}) = 1{,}008\\,\\text{g/mol}$\n\n**Kysytty:** vetyatomien lukumäärä $N(\\ce{H})$\n\n**Periaate:** Massasta saadaan molekyylien ainemäärä, ja jokaisessa $\\ce{NH3}$-molekyylissä on kolme vetyatomia.\n\n**Kaava:** $$\\begin{aligned} M(\\ce{NH3}) &= M(\\ce{N}) + 3 \\cdot M(\\ce{H}) \\\\ n(\\ce{NH3}) &= \\dfrac{m(\\ce{NH3})}{M(\\ce{NH3})} \\\\ N(\\ce{H}) &= 3 \\cdot n(\\ce{NH3}) \\cdot N_\\mathrm{A} \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\\text{g/mol}$.\n\n**Sijoitus:** $$\\begin{aligned} M(\\ce{NH3}) &= M(\\ce{N}) + 3 \\cdot M(\\ce{H}) \\\\ &= 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 1{,}008\\,\\text{g/mol} \\\\ &= 17{,}034\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} N(\\ce{H}) &= \\dfrac{3 \\cdot m(\\ce{NH3}) \\cdot N_\\mathrm{A}}{M(\\ce{NH3})} \\\\ &= \\dfrac{3 \\cdot 3{,}4\\,\\text{g}}{17{,}034\\,\\text{g/mol}} \\\\ &\\quad \\cdot 6{,}022 \\cdot 10^{23}\\,\\text{1/mol} \\\\ &= 3{,}61 \\cdot 10^{23} \\end{aligned}$$\n\n**Vastaus:** $3{,}6 \\cdot 10^{23}$ vetyatomia, kaksi merkitsevää numeroa kuten massassa.\n\n**Järkevyys:** $3{,}4\\,\\text{g}$ on noin viidesosa ammoniakin moolimassasta $17\\,\\text{g/mol}$, joten molekyylejä on noin $0{,}2\\,\\text{mol}$ ja vetyatomeja noin $0{,}6\\,\\text{mol}$ eli $3{,}6 \\cdot 10^{23}$."
     },
     {
       "id": "check-3",

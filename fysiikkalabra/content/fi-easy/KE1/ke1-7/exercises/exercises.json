@@ -23,7 +23,7 @@
         },
         {
           "text": "$32{,}00\\,\\text{g/mol}$",
-          "feedback": "Oikein: molekyylissä on kaksi happiatomia, joten $M = 2 \\cdot 16{,}00\\,\\text{g/mol}$.",
+          "feedback": "Oikein: molekyylissä on kaksi happiatomia, joten: $$\\begin{aligned} M(\\ce{O2}) &= 2 \\cdot M(\\ce{O}) \\\\ &= 2 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 32{,}00\\,\\text{g/mol} \\end{aligned}$$",
           "correct": true
         },
         {
@@ -225,7 +225,7 @@
     {
       "id": "ke1-7-L2-07",
       "level": 2,
-      "text": "Opiskelija laski alumiinisulfaatin $\\ce{Al2(SO4)3}$ moolimassan näin. Etsi virhe ja laske oikea moolimassa. $$\\begin{aligned} M &= 2 \\cdot 26{,}98\\,\\text{g/mol} + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &\\approx 150{,}0\\,\\text{g/mol} \\end{aligned}$$",
+      "text": "Opiskelija laski alumiinisulfaatin $\\ce{Al2(SO4)3}$ moolimassan näin. Etsi virhe ja laske oikea moolimassa. $$\\begin{aligned} &M(\\ce{Al2(SO4)3}) \\\\ &= 2 \\cdot 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 150{,}02\\,\\text{g/mol} \\end{aligned}$$",
       "answer": 342.14,
       "unit": "g/mol",
       "tolerance": 0.005,
