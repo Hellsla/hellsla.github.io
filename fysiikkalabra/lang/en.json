@@ -4034,7 +4034,7 @@
     "rv_title": "Do you still remember?",
     "rv_count_one": "1 task",
     "rv_count_many": "{{n}} tasks",
-    "rv_do": "Do {{num}}",
+    "rv_do": "Do task {{num}}",
     "rv_skip": "Skip for today",
     "rv_why_due": "Chapter {{ch}} · {{goal}} · time to revisit",
     "rv_why_self": "Chapter {{ch}} · you chose: {{level}}",

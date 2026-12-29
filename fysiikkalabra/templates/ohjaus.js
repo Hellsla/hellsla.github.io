@@ -23,8 +23,8 @@
   const SEVERAL = 3, REPEATED = 2, THIN = 3;
   // revision: days to the next one by step, and the most tasks offered in a day
   const INTERVALS = [1, 3, 7, 14, 30, 60], DAILY = 3;
-  // a count never ends a line apart from its word
-  const S = (k, v) => String(D.t[k] || '').replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m)).replace(/(\d) /g, '$1\u00a0').replace(/: (?=\d+$)/, ':\u00a0');
+  // a count never ends a line apart from its word, and a "·" goes to the next line with the words after it
+  const S = (k, v) => String(D.t[k] || '').replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m)).replace(/(\d) /g, '$1\u00a0').replace(/: (?=\d+$)/, ':\u00a0').replace(/ · /g, ' ·\u00a0');
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const obj = (v) => !!v && typeof v === 'object' && !Array.isArray(v);
   const read = (k) => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };

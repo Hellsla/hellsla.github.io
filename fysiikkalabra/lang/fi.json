@@ -4030,7 +4030,7 @@
     "rv_title": "Muistatko vielä?",
     "rv_count_one": "1 tehtävä",
     "rv_count_many": "{{n}} tehtävää",
-    "rv_do": "Tee {{num}}",
+    "rv_do": "Tee tehtävä {{num}}",
     "rv_skip": "Ohita tänään",
     "rv_why_due": "Luku {{ch}} · {{goal}} · kertauksen aika",
     "rv_why_self": "Luku {{ch}} · arvioit: {{level}}",
