@@ -84,16 +84,16 @@
       "choices": [
         {
           "text": "Alumiininäytteessä on enemmän atomeja.",
-          "feedback": "Simulaation lukemat näyttävät juuri tämän. Yksi alumiiniatomi on kevyempi, joten samaan massaan mahtuu enemmän atomeja.",
+          "feedback": "Vertaa alumiinin ja raudan lukemia simulaatiossa: alumiiniatomeja on enemmän. Yksi alumiiniatomi on kevyempi, joten samaan massaan mahtuu enemmän atomeja.",
           "correct": true
         },
         {
           "text": "Rautanäytteessä on enemmän atomeja.",
-          "feedback": "Simulaation lukemat näyttävät päinvastaista. Raskas atomi ei lisää atomien määrää: samaan massaan mahtuu sitä vähemmän."
+          "feedback": "Vertaa alumiinin ja raudan lukemia simulaatiossa: atomeja on enemmän alumiinissa. Raskas atomi ei lisää atomien määrää: samaan massaan mahtuu sitä vähemmän."
         },
         {
           "text": "Näytteissä on yhtä monta atomia.",
-          "feedback": "Massa on sama, mutta atomit eivät ole yhtä raskaita. Siksi lukumäärät eroavat, kuten simulaation lukemat näyttävät."
+          "feedback": "Massa on sama, mutta atomit eivät ole yhtä raskaita. Siksi lukumäärät eroavat. Vertaa alumiinin ja raudan lukemia simulaatiossa."
         },
         {
           "text": "Näytteiden koko ratkaisee atomien määrän.",

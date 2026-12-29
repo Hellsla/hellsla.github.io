@@ -1,0 +1,338 @@
+{
+  "level1": [
+    {
+      "id": "ke1-7-L1-01",
+      "level": 1,
+      "text": "Laske hiilidioksidin $\\ce{CO2}$ moolimassa. Ilmoita vastaus yksikössä $\\text{g/mol}$.",
+      "answer": 44.01,
+      "unit": "g/mol",
+      "tolerance": 0.005,
+      "core": true
+    },
+    {
+      "id": "ke1-7-L1-02",
+      "level": 1,
+      "text": "Kuva on malli happikaasusta. Mikä on happikaasun moolimassa?",
+      "answer": "$32{,}00\\,\\text{g/mol}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$16{,}00\\,\\text{g/mol}$",
+          "feedback": "Tämä on happiatomien moolimassa. Kaasumaisessa hapessa hiukkanen on kahden atomin molekyyli."
+        },
+        {
+          "text": "$32{,}00\\,\\text{g/mol}$",
+          "feedback": "Oikein: molekyylissä on kaksi happiatomia, joten $M = 2 \\cdot 16{,}00\\,\\text{g/mol}$.",
+          "correct": true
+        },
+        {
+          "text": "$8{,}00\\,\\text{g/mol}$",
+          "feedback": "Moolimassa ei puolitu molekyylissä. Kahden atomin massa lasketaan yhteen."
+        },
+        {
+          "text": "$6{,}022 \\cdot 10^{23}\\,\\text{g/mol}$",
+          "feedback": "Tämä on Avogadron vakion lukuarvo, joka on lukumäärä eikä massa."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "figure": "ke1-7/happi"
+    },
+    {
+      "id": "ke1-7-L1-03",
+      "level": 1,
+      "text": "Vaa'alla on rypistetty alumiinifoliopallo. Kuinka suuri on pallon alumiinin ainemäärä?",
+      "answer": 2.0,
+      "unit": "mol",
+      "tolerance": 0.02,
+      "core": true,
+      "figure": "ke1-7/folio",
+      "hints": [
+        "Lue massa vaa'an näytöstä. Alumiinin moolimassa on taulukossa."
+      ]
+    },
+    {
+      "id": "ke1-7-L1-04",
+      "level": 1,
+      "text": "Tarvitset $0{,}250\\,\\text{mol}$ kalsiumkarbonaattia $\\ce{CaCO3}$. Kuinka monta grammaa punnitset?",
+      "answer": 25.0,
+      "unit": "g",
+      "tolerance": 0.02
+    },
+    {
+      "id": "ke1-7-L1-05",
+      "level": 1,
+      "text": "Näytteessä on $0{,}30\\,\\text{mol}$ vettä. Kuinka monta vesimolekyyliä siinä on?",
+      "answer": 1.8e+23,
+      "unit": "",
+      "tolerance": 0.03,
+      "core": true
+    },
+    {
+      "id": "ke1-7-L1-06",
+      "level": 1,
+      "text": "Sakkaroosin kaava on $\\ce{C12H22O11}$. Kuinka monta atomia on yhdessä sakkaroosimolekyylissä?",
+      "answer": 45,
+      "unit": "",
+      "tolerance": 0.01
+    },
+    {
+      "id": "ke1-7-L1-07",
+      "level": 1,
+      "text": "Mikä on moolimassan yksikkö?",
+      "answer": "$\\text{g/mol}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$\\text{mol}$",
+          "feedback": "Mooli on ainemäärän yksikkö. Moolimassa kertoo massan moolia kohti."
+        },
+        {
+          "text": "$\\text{g/mol}$",
+          "feedback": "Oikein: moolimassa on yhden moolin massa, grammoja moolia kohti.",
+          "correct": true
+        },
+        {
+          "text": "$\\text{mol/g}$",
+          "feedback": "Suhde on väärin päin: massa jaetaan ainemäärällä, ei toisin päin."
+        },
+        {
+          "text": "$\\text{g}$",
+          "feedback": "Gramma on massan yksikkö. Moolimassa on massa yhtä moolia kohti."
+        }
+      ],
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-7-L1-08",
+      "level": 1,
+      "text": "Mikä väite kuvaa moolia oikein?",
+      "answer": "Mooli on ainemäärän yksikkö: tietty lukumäärä hiukkasia.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Mooli on ainemäärän yksikkö: tietty lukumäärä hiukkasia.",
+          "feedback": "Oikein. $1\\,\\text{mol}$ on $6{,}022 \\cdot 10^{23}$ hiukkasta.",
+          "correct": true
+        },
+        {
+          "text": "Mooli on molekyyli, joka koostuu kahdesta tai useammasta atomista.",
+          "feedback": "Molekyyli on hiukkanen. Mooli on näiden hiukkasten sovittu määrä."
+        },
+        {
+          "text": "Mooli on massan yksikkö, joka on sama kaikille aineille.",
+          "feedback": "Yhden moolin massa vaihtelee aineen mukaan: se on moolimassa."
+        },
+        {
+          "text": "Mooli on tilavuuden yksikkö nesteille ja kaasuille.",
+          "feedback": "Tilavuutta mitataan litroissa tai kuutiometreissä. Mooli kertoo hiukkasten lukumäärän."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-7-L2-01",
+      "level": 2,
+      "text": "Kuinka monta grammaa vettä sisältää $1{,}20 \\cdot 10^{24}$ molekyyliä?",
+      "answer": 35.9,
+      "unit": "g",
+      "tolerance": 0.02,
+      "core": true,
+      "hints": [
+        "Laske ensin ainemäärä molekyylien lukumäärästä ja sen jälkeen massa."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-02",
+      "level": 2,
+      "text": "C-vitamiinitabletissa on $250\\,\\text{mg}$ askorbiinihappoa $\\ce{C6H8O6}$. Kuinka monta askorbiinihappomolekyyliä tabletissa on?",
+      "answer": 8.55e+20,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "hints": [
+        "Muunna massa ensin grammoiksi."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-03",
+      "level": 2,
+      "text": "Vaaoilla on vettä ja kuivajäätä. Kuivajää on kiinteää hiilidioksidia. Astioiden massa on jo vähennetty lukemista. Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on?",
+      "answer": 2.44,
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning"
+      ],
+      "core": true,
+      "figure": "ke1-7/kaksi-vaakaa",
+      "hints": [
+        "Kun massat ovat samat, ainemäärien suhde riippuu vain moolimassoista."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-04",
+      "level": 2,
+      "text": "Kuvassa on yksi kalsiumhydroksidin kaavayksikkö. Kuinka monta happiatomia on $14{,}8\\,\\text{g}$:ssa kalsiumhydroksidia?",
+      "answer": 2.41e+23,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "figure": "ke1-7/caoh2",
+      "hints": [
+        "Laske kuvan ioneista, montako happiatomia yhdessä kaavayksikössä on."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-05",
+      "level": 2,
+      "text": "Sininen kuparisulfaatti on kidevettä sisältävä aine $\\ce{CuSO4.5H2O}$. Kuinka monta moolia vettä on $12{,}5\\,\\text{g}$:ssa sitä?",
+      "answer": 0.25,
+      "unit": "mol",
+      "tolerance": 0.02,
+      "core": true,
+      "hints": [
+        "Yhtä kaavayksikköä kohti on viisi vesimolekyyliä, ja niiden massa kuuluu moolimassaan."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-06",
+      "level": 2,
+      "text": "Kuvassa on valmisruoan pakkausmerkintä (esimerkki). Kuinka suuri on yhden annoksen ruokasuolan $\\ce{NaCl}$ ainemäärä?",
+      "answer": 0.031,
+      "unit": "mol",
+      "tolerance": 0.03,
+      "kind": [
+        "data"
+      ],
+      "core": true,
+      "figure": "ke1-7/suolapakkaus",
+      "hints": [
+        "Laske ensin, montako grammaa suolaa yhdessä annoksessa on."
+      ]
+    },
+    {
+      "id": "ke1-7-L2-07",
+      "level": 2,
+      "text": "Opiskelija laski alumiinisulfaatin $\\ce{Al2(SO4)3}$ moolimassan näin. Etsi virhe ja laske oikea moolimassa. $$\\begin{aligned} M &= 2 \\cdot 26{,}98\\,\\text{g/mol} + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &\\approx 150{,}0\\,\\text{g/mol} \\end{aligned}$$",
+      "answer": 342.14,
+      "unit": "g/mol",
+      "tolerance": 0.005,
+      "kind": [
+        "error"
+      ],
+      "core": true,
+      "hints": [
+        "Sulkujen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja."
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-7-L3-01",
+      "level": 3,
+      "text": "Näytteessä on yhtä alkuainetta. Atomien ainemäärä on $0{,}150\\,\\text{mol}$ ja näytteen massa $8{,}38\\,\\text{g}$. Päättele alkuaine jaksollisen järjestelmän avulla. Kirjoita vastaukseksi moolimassa.",
+      "answer": 55.9,
+      "unit": "g/mol",
+      "tolerance": 0.01,
+      "kind": [
+        "reasoning"
+      ],
+      "hints": [
+        "Laske, mikä on yhden moolin massa, ja etsi arvoa vastaava alkuaine."
+      ]
+    },
+    {
+      "id": "ke1-7-L3-02",
+      "level": 3,
+      "text": "Kuvittele yksi mooli riisinjyviä. Yksi jyvä painaa noin $25\\,\\text{mg}$. Kuinka suuri kaikkien jyvien yhteismassa olisi? Anna vastaus kilogrammoina.",
+      "answer": 1.5e+19,
+      "unit": "kg",
+      "tolerance": 0.04,
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "hints": [
+        "Yksi mooli jyviä on $N_\\mathrm{A}$ jyvää."
+      ]
+    },
+    {
+      "id": "ke1-7-L3-03",
+      "level": 3,
+      "text": "Haluat arvioida, montako molekyyliä on yhdessä vesipisarassa. Sinulla on tippapullo ja keittiövaaka. Vaaka näyttää massan $0{,}1\\,\\text{g}$:n tarkkuudella. a) Perustele, miksi punnitaan $100$ pisaraa eikä yhtä. Kerro, miten astian massa otetaan huomioon. b) Esimerkkiaineisto: $100$ pisaran massa on $4{,}5\\,\\text{g}$. Kuinka monta molekyyliä on yhdessä pisarassa? Kirjoita b-kohdan vastaus kenttään.",
+      "answer": 1.5e+21,
+      "unit": "",
+      "tolerance": 0.03,
+      "kind": [
+        "experiment",
+        "model"
+      ],
+      "hints": [
+        "Mieti, kuinka pienen massan vaaka pystyy näyttämään."
+      ]
+    },
+    {
+      "id": "ke1-7-L3-04",
+      "level": 3,
+      "text": "Kuvaajassa on erään metallin näytteiden massa ainemäärän funktiona. Metalli on alumiini, rauta tai kupari. Määritä moolimassa kuvaajasta ja päättele, mikä metalli on. Ilmoita moolimassa.",
+      "answer": 63,
+      "unit": "g/mol",
+      "tolerance": 0.04,
+      "figure": "ke1-7/mn-kuvaaja",
+      "kind": [
+        "graph",
+        "data"
+      ],
+      "hints": [
+        "Suoran kulmakerroin $\\Delta m/\\Delta n$ on moolimassa."
+      ]
+    },
+    {
+      "id": "ke1-7-L3-05",
+      "level": 3,
+      "text": "Taulukossa on tiedot kahdesta keksitystä rautavalmisteesta. Kumman yhdessä tabletissa on enemmän rautaa? Perustele laskemalla kummankin raudan massa. Kirjoita kenttään suurempi raudan massa. Vertailu on laskuharjoitus, ei annosteluohje.",
+      "answer": 36.8,
+      "unit": "mg",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "data": {
+        "caption": "Rautavalmisteet (esimerkkiaineisto)",
+        "columns": [
+          "Valmiste",
+          "Rautayhdiste",
+          "Yhdistettä (mg)"
+        ],
+        "rows": [
+          [
+            "A",
+            "$\\ce{FeSO4}$",
+            "100"
+          ],
+          [
+            "B",
+            "$\\ce{FeC4H2O4}$",
+            "100"
+          ]
+        ]
+      },
+      "hints": [
+        "Yhdessä moolissa kumpaakin yhdistettä on yksi mooli rautaa."
+      ]
+    }
+  ]
+}
