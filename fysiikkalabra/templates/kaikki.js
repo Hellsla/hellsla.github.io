@@ -5,7 +5,8 @@
      { format: "ruukkilabra-kaikki", version: 1, lang, created: ISO time, content_sha256,
        modules: { "FY3": { store: { local: { key: text }, solutions: [padstore record] } }, ... },   (modules with work only)
        progress: padstore readDone() { v: 1, done: { id: ISO }, log: [[id, ISO, 1|0]] } | null,
-       site: { "ruukkilabra:kortit": text, "ruukkilabra:kortit-suunta": text, "ruukkilabra:viimeisin": text } }   (keys present only)
+       site: { "ruukkilabra:kortit": text, "ruukkilabra:kortit-suunta": text, "ruukkilabra:viimeisin": text,
+               "ruukkilabra:harjoittelu": text } }   (keys present only; the last only where the guidance trial is on)
    Each module's store is exactly the one of the module's work file ("ruukkilabra-tyo" v1; padstore.js work()), so both
    files read and write a module with the same code and the same merge rule: what this browser lacks is added, and where
    both differ one question: the file replaces them (OK) or this browser's stay (Cancel). content_sha256 = SHA-256 of
@@ -17,7 +18,7 @@
   if (!host || !window.flPadStore) return;
   const ps = window.flPadStore;
   const FORMAT = 'ruukkilabra-kaikki', VERSION = 1;
-  const SITE_KEYS = ['ruukkilabra:kortit', 'ruukkilabra:kortit-suunta', 'ruukkilabra:viimeisin'];
+  const SITE_KEYS = ['ruukkilabra:kortit', 'ruukkilabra:kortit-suunta', 'ruukkilabra:viimeisin', 'ruukkilabra:harjoittelu'];
   const MODULE_ID = /(?:^|[:/])(fy\d+)-[a-z0-9]/i;
   const S = (k, v) => String(T[k] || '').replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
   const fail = (key) => { const e = new Error(S(key)); e.user = true; return e; };
@@ -45,7 +46,8 @@
       if (solutions.length || Object.keys(local).length) modules[code] = { store: { local, solutions } };
     });
     const site = {};
-    SITE_KEYS.forEach((k) => { const v = getItem(k); if (typeof v === 'string') site[k] = v; });
+    // the practice records of the guidance trial (work queue 115) are saved only where the trial is on; a file that holds them opens anywhere
+    SITE_KEYS.filter((k) => k !== 'ruukkilabra:harjoittelu' || getItem('ruukkilabra:ohjaus-kokeilu') === '1').forEach((k) => { const v = getItem(k); if (typeof v === 'string') site[k] = v; });
     const body = { modules, progress: ps.readDone(), site };
     const now = new Date();
     const text = JSON.stringify(Object.assign({ format: FORMAT, version: VERSION, lang: (document.documentElement.lang || 'fi').slice(0, 2), created: now.toISOString(), content_sha256: await sha256(JSON.stringify(body)) }, body));

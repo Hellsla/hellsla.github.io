@@ -621,6 +621,7 @@
     "siirto_prev_tasks": "Tehtäviä tiedostossa {{n}}: uusia {{new}}, jo tehtyjä {{same}}",
     "siirto_prev_stages": "Uusia luvun vaiheita: {{n}}",
     "siirto_prev_self": "Itsearvioita: uusia {{n}}, ristiriitaisia {{c}}",
+    "siirto_prev_practice": "Harjoittelutiedot: {{n}} tehtävää",
     "siirto_prev_other": "Lisäksi: kortteja {{cards}}, rutiinitehtäviä {{rout}}, Valmentajan kirjauksia {{coach}}",
     "siirto_prev_none": "Tiedostossa ei ole mitään uutta tälle selaimelle.",
     "siirto_conflicts": "Itsearviot, jotka ovat eri tavalla (uudempi on valittu)",

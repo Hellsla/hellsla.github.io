@@ -7,6 +7,8 @@ In a browser on fy4-1:
   - with it (?ohjaus=1): old saved work gives no mark; right alone, after a hint, after the solution, wrong, own solution;
     a reload keeps the mark and the day's hint; a later day can turn an aided success into an own one; a choice missed
     today is not solved by the next pick; a damaged store is left alone; ?ohjaus=0 switches it off
+  - the records in the backup file, the QR packet and the whole-work file, and merged back, on the privacy page; none of
+    it, and no sentence about it there, without the switch
 Exit status 1 on any failure."""
 import functools, http.server, json, pathlib, re, sys, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -131,6 +133,44 @@ with sync_playwright() as pw:
     page.evaluate("() => document.querySelectorAll('#exercises details.level').forEach((d) => { d.open = true; })")
     check("fy4-1-L1-03", "1")
     expect("a damaged store is left alone", page.evaluate(f"() => localStorage.getItem('{KEY}')") == "{broken" and not page.query_selector(".pr-chip"))
+    # ---- step 3: the records move with the backup, the QR packet and the whole-work file; only where the trial is on ----
+    REC = {"v": 1, "tasks": {"fy4-1-L1-01": {"c": "own", "w": 1, "last": "2026-12-01", "d": [["2026-12-01", "own"]], "day": {"d": "2026-12-01", "h": 1}}}}
+    PRIV = PAGE.replace("fy4-1.html", "tietosuoja.html")
+    COLLECT = "(c) => (window.flTransfer.collect(null, c) || {}).practice || null"
+    shown = "() => [...document.querySelectorAll('.ohjaus-vain')].map((n) => n.hidden)"
+    seed({KEY: json.dumps(REC)}, PRIV)
+    expect("switch off: no privacy sentence, nothing in a backup or a QR packet",
+           page.evaluate(shown) == [True, True, True] and page.evaluate(COLLECT, False) is None and page.evaluate(COLLECT, True) is None,
+           (page.evaluate(shown), page.evaluate(COLLECT, False)))
+    with page.expect_download() as dl:
+        page.click("#kaikki-tyo button")
+    expect("switch off: not in the whole-work file", KEY not in json.loads(pathlib.Path(dl.value.path()).read_text())["site"])
+    seed({KEY: json.dumps(REC), "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
+    expect("switch on: the privacy sentences show", page.evaluate(shown) == [False, False, False], page.evaluate(shown))
+    full, compact = page.evaluate(COLLECT, False), page.evaluate(COLLECT, True)
+    expect("a backup has outcome, days and history, not today's notes",
+           full["tasks"]["fy4-1-L1-01"] == {k: v for k, v in REC["tasks"]["fy4-1-L1-01"].items() if k != "day"}, full)
+    expect("a QR packet has the outcome and the day only", compact["tasks"]["fy4-1-L1-01"] == {"c": "own", "last": "2026-12-01"}, compact)
+    with page.expect_download() as dl:
+        page.click("#kaikki-tyo button")
+    expect("switch on: in the whole-work file", json.loads(json.loads(pathlib.Path(dl.value.path()).read_text())["site"][KEY]) == REC)
+    with page.expect_download() as dl:
+        page.click(".siirto .work-row button")
+    backup = dl.value.path()
+    seed({"ruukkilabra:ohjaus-kokeilu": "1", KEY: json.dumps({"v": 1, "tasks": {"fy4-1-L1-02": {"c": "todo", "last": "2026-12-02"}}})}, PRIV)
+    page.set_input_files(".siirto input[type=file]", backup)
+    page.wait_for_selector(".siirto-preview button")
+    page.click(".siirto-preview .work-row button")
+    page.wait_for_load_state("load"); page.wait_for_function(f"() => (localStorage.getItem('{KEY}') || '').includes('L1-01')")
+    got = json.loads(page.evaluate(f"() => localStorage.getItem('{KEY}')"))["tasks"]
+    expect("a backup adds its records and keeps this browser's own", got.get("fy4-1-L1-01", {}).get("c") == "own" and got.get("fy4-1-L1-02", {}).get("c") == "todo", got)
+    merged = page.evaluate("""() => { const X = window.flTransfer, data = { practice: X.groups.find((g) => g.name === 'practice').check({ tasks: {
+        'fy4-1-L1-01': { c: 'todo', last: '2026-11-30', d: [['2026-11-30', 'todo']] }, 'fy4-1-L1-02': { c: 'own', last: '2026-12-03' } } }) };
+        const pl = X.plan(data, null); X.apply(pl, { data }); return [pl.counts.practiceNew, JSON.parse(localStorage.getItem('ruukkilabra:harjoittelu')).tasks]; }""")
+    expect("the newer outcome wins, an older one changes nothing", merged[0] == 1 and merged[1]["fy4-1-L1-01"]["c"] == "own" and merged[1]["fy4-1-L1-02"]["c"] == "own", merged)
+    bad = page.evaluate("""() => { try { window.flTransfer.groups.find((g) => g.name === 'practice').check({ tasks: { 'fy4-1-L1-01': { c: '<b>', last: 'x' } } }); return 'taken'; } catch (e) { return 'refused'; } }""")
+    expect("a wrong record is refused", bad == "refused", bad)
+
     page.goto(PAGE + "?ohjaus=0")
     expect("?ohjaus=0 switches it off", page.evaluate("() => localStorage.getItem('ruukkilabra:ohjaus-kokeilu')") is None)
     expect("no page errors", not errors, errors[:3])

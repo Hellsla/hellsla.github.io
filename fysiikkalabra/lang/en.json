@@ -621,6 +621,7 @@
     "siirto_prev_tasks": "Tasks in the file {{n}}: {{new}} new, {{same}} already done",
     "siirto_prev_stages": "Chapter stages that are new: {{n}}",
     "siirto_prev_self": "Self-assessments: {{n}} new, {{c}} in conflict",
+    "siirto_prev_practice": "Practice records: {{n}} tasks",
     "siirto_prev_other": "Also: {{cards}} cards, {{rout}} routine tasks, {{coach}} Coach records",
     "siirto_prev_none": "The file has nothing new for this browser.",
     "siirto_conflicts": "Conflicting self-assessments (the newer one is selected)",
