@@ -88,7 +88,7 @@
 | 7 | r = R + h = 6.771\cdot10^{6}\,\text{m} | r = R + h = 6{,}771\cdot10^{6}\,\text{m} |
 | 7 | v = \sqrt{\frac{GM}{r}} = 7.67\cdot10^{3}\,\text{m/s} | v = \sqrt{\frac{GM}{r}} = 7{,}67\cdot10^{3}\,\text{m/s} |
 | 7 | T = \frac{2\pi r}{v} = 5.55\cdot10^{3}\,\text{s} = 92.4\,\text{min} | T = \frac{2\pi r}{v} = 5{,}55\cdot10^{3}\,\text{s} = 92{,}4\,\text{min} |
-| 8 | Your results: four orbits | Tuloksenne: neljä rataa |
+| 8 | Your results: the example and four more | Tulokset: esimerkki ja neljä muuta |
 | 8 | **Calculate** $v$ and $T$ for each height. Does your prediction hold? | **Laske** $v$ ja $T$ joka korkeudelle. Pitääkö ennusteesi paikkansa? |
 | 8 | Higher orbit: **slower** and a **longer period**. | Korkeampi rata: **hitaampi** ja **pidempi kiertoaika**. |
 | 9 | Choose the orbit for the job | Valitse rata tehtävän mukaan |

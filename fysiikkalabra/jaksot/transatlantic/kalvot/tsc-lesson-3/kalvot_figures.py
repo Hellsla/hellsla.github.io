@@ -16,6 +16,17 @@ def page(block):
     return draw
 
 
+def moved(block, *swaps):
+    """The page's drawing with a label moved off a line."""
+    def draw():
+        svg_ = page(block)()
+        for old, new in swaps:
+            assert old in svg_, old
+            svg_ = svg_.replace(old, new)
+        return svg_
+    return draw
+
+
 def svg(w, h, label, *body):
     return f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(label)}">{"".join(body)}</svg>'
 
@@ -67,7 +78,7 @@ def orbit_ring(x, y, r):
 
 def earthsat():
     return svg(900, 480, "The Earth with a satellite on a dashed orbit above it, looking down.", earth(450, 290, 170), orbit_ring(450, 290, 225),
-               satellite(450, 65, 1.2), line(420, 100, 370, 165, INK, 3, ' stroke-dasharray="10 8"'), line(480, 100, 530, 165, INK, 3, ' stroke-dasharray="10 8"'))
+               satellite(450, 65, 1.2), line(420, 100, 370, 165, INK, 3, ' stroke-dasharray="10 8"'), line(480, 100, 530, 165, INK, 3, ' stroke-dasharray="10 8"'), t(780, 450, "not to scale", 30, 220))
 
 
 def falling():
@@ -77,13 +88,14 @@ def falling():
                path("M650,150 Q730,150 748,218", stroke=ORANGE, width=6), path("M650,150 Q840,150 812,358", stroke=GREEN, width=6),
                satellite(650, 122, 0.8), arrow(720, 110, 860, 110, BLUE), t(1000, 110, "moves sideways", 34, 340),
                t(1040, 240, "slow: hits the ground", 34, 420, colour=ORANGE), t(1050, 390, "faster: hits farther", 34, 400, colour="#2f6b2f"),
-               t(230, 300, "fast enough:", 34, 320, True, NAVY), t(230, 350, "keeps missing: orbit", 34, 420, True, NAVY))
+               t(230, 300, "fast enough:", 34, 320, True, NAVY), t(230, 350, "keeps missing: orbit", 34, 420, True, NAVY),
+               t(150, 490, "not to scale", 30, 220))
 
 
 def twoorbits():
     return svg(900, 460, "The Earth with a low orbit and a much higher orbit, a satellite on each. Not to scale.",
-               earth(450, 230, 90), orbit_ring(450, 230, 120), orbit_ring(450, 230, 215), satellite(330, 230, 0.55), satellite(665, 230, 0.55),
-               t(150, 230, "400 km", 40, 220, True, NAVY), line(215, 230, 270, 230, NAVY, 3), t(790, 110, "much higher", 40, 280, True, NAVY),
+               earth(450, 230, 64), orbit_ring(450, 230, 142), orbit_ring(450, 230, 215), satellite(308, 230, 0.55), satellite(665, 230, 0.55),
+               t(150, 230, "400 km", 40, 220, True, NAVY), line(215, 230, 246, 230, NAVY, 3), t(790, 110, "much higher", 40, 280, True, NAVY),
                t(790, 160, "?", 56, 80, True, NAVY), t(120, 430, "not to scale", 30, 220))
 
 
@@ -128,10 +140,10 @@ def parts():
     out = []
     for i, n in enumerate(names):
         x = 15 + i * 300
-        out += [box(x, 20, 280, 350), t(x + 140, 325, n, 36, 270, True, NAVY)]
+        out += [box(x, 20, 280, 350), t(x + 140, 325, n, 32, 270, True, NAVY)]
     out += [box(60, 90, 190, 120, BLUE, r=4), "".join(line(60 + k * 47, 90, 60 + k * 47, 210, "#ffffff", 3) for k in range(1, 4)), line(60, 150, 250, 150, "#ffffff", 3),
             box(120, 230, 70, 40, "#ffd43b", r=4)]
-    out += [path("M400,110 Q455,230 560,210 Z", PAPER), line(470, 175, 530, 105), circle(535, 100, 9, INK), path("M555,70 q30,30 0,60 M580,52 q48,48 0,96", stroke=BLUE), line(460, 215, 460, 270), line(420, 270, 500, 270)]
+    out += ['<g transform="translate(-40,0)">', path("M400,110 Q455,230 560,210 Z", PAPER), line(470, 175, 530, 105), circle(535, 100, 9, INK), path("M555,70 q30,30 0,60 M580,52 q48,48 0,96", stroke=BLUE), line(460, 215, 460, 270), line(420, 270, 500, 270), "</g>"]
     out += [box(675, 120, 160, 110, "#d6dbe0"), circle(755, 175, 40, "#1f2933"), circle(755, 175, 18, "#74b9e8"), box(700, 95, 50, 28, "#d6dbe0", r=6)]
     out += [box(995, 100, 140, 140, "#d8efd3"), box(1030, 135, 70, 70, PAPER, r=6), "".join(line(1010 + k * 36, 80, 1010 + k * 36, 100) + line(1010 + k * 36, 240, 1010 + k * 36, 260) for k in range(4))]
     out += [box(1340, 70, 40, 180, "#ffffff", r=20), circle(1360, 252, 34, "#e03131"), line(1360, 140, 1360, 245, "#e03131", 14)]
@@ -160,10 +172,10 @@ def mission():
     out += [circle(175, 140, 80, PAPER, NAVY, 6), circle(175, 140, 48, PINK, NAVY, 6), circle(175, 140, 16, NAVY, NAVY), line(175, 140, 245, 70, width=8)]
     out += [box(455, 80, 180, 130, PAPER, r=6), "".join(box(470 + c * 40, 95 + r * 34, 30, 26, GREEN if (c + r) % 2 == 0 else "#d8efd3", r=2, width=2) for c in range(4) for r in range(3))]
     out += [earth(935, 145, 45), orbit_ring(935, 145, 90), satellite(935, 55, 0.5)]
-    out += [path("M1270,190 q10,-55 74,-35 q30,-48 74,-8 q60,-6 52,44 l-180,0 q-34,0 -20,-1 Z", "#d6dbe0")]
+    out += [path("M1224,190 q10,-55 74,-35 q30,-48 74,-8 q60,-6 52,44 l-180,0 q-34,0 -20,-1 Z", "#d6dbe0")]
     return svg(1500, 390, "A mission plan in four parts: the problem and who needs the answer, one measured quantity, the orbit with numbers, and one limit.", *out)
 
 
-FIGURES = {"orbits": page("fig-orbits"), "circular": page("fig-circular"), "sensors": page("fig-sensors"), "lake": page("fig-lake"),
+FIGURES = {"orbits": page("fig-orbits"), "circular": moved("fig-circular", ('x="219.24355652982143" y="28.717967697244916"', 'x="280" y="20"')), "sensors": moved("fig-sensors", ('x="250" y="196"', 'x="186" y="240"')), "lake": page("fig-lake"),
            "earthsat": earthsat, "falling": falling, "twoorbits": twoorbits, "station": station_icon, "results": results, "parts": parts,
            "asks": asks, "mission": mission, "jobs": jobs}

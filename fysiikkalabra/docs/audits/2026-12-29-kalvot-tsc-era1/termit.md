@@ -39,7 +39,7 @@ Uudet termit ovat sanasto.json:n lopussa yhtenä lohkona. ”Lähde”: missä s
 | remote-sensing | remote sensing | kaukokartoitus | uusi | 3: 12, 14 | ei lähdettä, vakiintunut |
 | team | team | ryhmä | uusi | 4: 1, 2, 7, 10, 15 | ei lähdettä, vakiintunut |
 | partner-school | partner school | kumppanikoulu | uusi | 4: 3, 9 | ei lähdettä, vakiintunut |
-| makerspace | makerspace | rakentelupaja | uusi | 4: 4 | **epävarma** (”makerspace”, ”pajatila”) |
+| makerspace | makerspace | makerspace (pajatila) | uusi | 4: 4 | koordinaattorin valinta: makerspace (pajatila) |
 | idiom | idiom | sanonta | uusi | 4: 5, 8, 16 | **epävarma** (täsmällisemmin ”idiomi”) |
 | time-zone | time zone | aikavyöhyke | uusi | 4: 5, 6, 16 | ei lähdettä, vakiintunut |
 | asynchronous | asynchronous | eriaikainen | uusi | 4: 10 | **epävarma** (myös ”asynkroninen”) |

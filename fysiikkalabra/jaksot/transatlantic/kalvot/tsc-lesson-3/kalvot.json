@@ -164,7 +164,7 @@
   {
    "type": "tulkitse",
    "id": "results",
-   "title": "Your results: four orbits",
+   "title": "Your results: the example and four more",
    "left": [
     {
      "fig": "kalvo/results",
@@ -283,7 +283,7 @@
     }
    ],
    "layout": "side",
-   "cols": "c46"
+   "cols": "c55"
   },
   {
    "type": "pohdi",

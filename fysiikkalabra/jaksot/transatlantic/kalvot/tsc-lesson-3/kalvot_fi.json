@@ -164,7 +164,7 @@
   {
    "type": "tulkitse",
    "id": "results",
-   "title": "Tuloksenne: neljä rataa",
+   "title": "Tulokset: esimerkki ja neljä muuta",
    "left": [
     {
      "fig": "kalvo/results",
@@ -283,7 +283,7 @@
     }
    ],
    "layout": "side",
-   "cols": "c46"
+   "cols": "c55"
   },
   {
    "type": "pohdi",

@@ -77,7 +77,7 @@ def workshops():
     for x, words in ((20, ("measure, build, test,", "find what fails, improve")), (770, ("invent, build, test, present;", "the teacher asks questions"))):
         out += [t(x + 345, 250, words[0], 36, 670), t(x + 345, 300, words[1], 36, 670)]
     out += [box(150, 90, 240, 50, "#ffd43b", r=6), "".join(line(170 + 25 * k, 90, 170 + 25 * k, 115, width=3) for k in range(9)),
-            box(450, 60, 90, 110, "#cfe8f7", r=8), path("M620,70 L690,150", width=22, stroke="#8a6d4b"), path("M590,95 L645,45 L680,80", GREY, width=6)]
+            box(450, 60, 90, 110, "#cfe8f7", r=8), path("M590,70 L660,150", width=22, stroke="#8a6d4b"), path("M560,95 L615,45 L650,80", GREY, width=6)]
     out += [circle(1000, 105, 55, "#ffd43b"), box(975, 160, 50, 28, GREY, r=4), path("M1190,90 L1260,60 L1330,90 L1330,160 L1260,190 L1190,160 Z", "#d8efd3"),
             line(1260, 120, 1260, 190), path("M1190,90 L1260,120 L1330,90")]
     return svg(1470, 460, "Two workshops. Ahjo in Finland: students measure, build, test, find what fails and improve it. The Garage, an idea from the United States: "

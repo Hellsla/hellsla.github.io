@@ -20,6 +20,7 @@ def missions():
     b = LESSON["missions-picture"]
     svg_ = (UNIT / "kuvat" / b["file"]).read_text(encoding="utf-8")
     svg_ = re.sub(r"<title>.*?</title>", "", svg_, flags=re.S).replace(' role="presentation"', "")
+    svg_ = svg_.replace('y="378"', 'y="392"')
     return svg_.replace("<svg ", f'<svg role="img" aria-label="{html.escape(b["alt"])}" ', 1).replace(' width="640" height="400"', "")
 
 
@@ -87,10 +88,10 @@ def timeline():
     out = [line(30, 215, 1530, 215, NAVY, 8)]
     for i, (year, name, what) in enumerate(events):
         x, up = 130 + i * 217, i % 2 == 0
-        y = 105 if up else 325
-        out += [line(x, 215, x, 160 if up else 270, NAVY, 4), circle(x, 215, 16, PINK, NAVY),
+        y = 105 if up else 355
+        out += [line(x, 215, x, 160 if up else 260, NAVY, 4), circle(x, 215, 16, PINK, NAVY),
                 t(x, y - 60, f"{year}", 46, 300, True, NAVY), t(x, y - 8, f"{name}", 34, 320, True), t(x, y + 34, f"{what}", 28, 420)]
-    return svg(1560, 400, LESSON["fig-timeline"]["alt"] + " The spacing is equal, not to scale.", *out)
+    return svg(1560, 430, LESSON["fig-timeline"]["alt"] + " The spacing is equal, not to scale.", *out)
 
 
 def eras():
@@ -145,8 +146,8 @@ def zoom():
     out += [circle(390, 340, 62, PINK, NAVY), path("M432,294 L1000,80", stroke=NAVY, width=3), path("M434,384 L1000,440", stroke=NAVY, width=3),
             circle(1180, 260, 220, PAPER, NAVY), t(1180, 130, "research question", 36, 440, True, NAVY), t(1180, 185, "small and testable", 32, 420)]
     # a ruler and a thermometer: something to measure with
-    out += [box(1070, 300, 230, 60, "#ffd43b", r=6), "".join(line(1088 + 20 * k, 300, 1088 + 20 * k, 320 + 10 * (k % 2 == 0), width=3) for k in range(10)),
-            box(1205, 205, 14, 80, "#ffffff", r=7, width=3), circle(1212, 282, 12, "#e03131"), line(1212, 235, 1212, 278, "#e03131", 6)]
+    out += ['<g transform="translate(0,40)">', box(1070, 300, 230, 60, "#ffd43b", r=6), "".join(line(1088 + 20 * k, 300, 1088 + 20 * k, 320 + 10 * (k % 2 == 0), width=3) for k in range(10)),
+            box(1205, 205, 14, 80, "#ffffff", r=7, width=3), circle(1212, 282, 12, "#e03131"), line(1212, 235, 1212, 278, "#e03131", 6), "</g>"]
     return svg(1420, 510, "A large circle, a challenge: a big problem. A small part of it is magnified into a second circle, a research question, small and testable, "
                "with a ruler and a thermometer.", *out)
 
@@ -163,8 +164,8 @@ def challenges():
     out += [path("M1210,40 L1160,120 L1200,120 L1180,170 L1250,85 L1205,85 L1235,40 Z", "#ffd43b")]
     out += [box(190, 290, 100, 120, PAPER), path("M240,315 L240,385 M205,350 L275,350", stroke="#e03131", width=22)]
     out += [path("M620,400 L680,300 L720,340 L770,290 L820,400 Z", "#d6b08a"), path("M735,305 L700,350 L735,365 L715,400", stroke=INK, width=6)]
-    out += [path("M1170,400 L1200,290 L1230,400 M1183,355 L1217,355", width=6), circle(1200, 285, 9, INK),
-            "".join(path(f"M{1200 - d},{285 - d * .7} Q{1200 - d * 1.5},285 {1200 - d},{285 + d * .7}", stroke=BLUE) + path(f"M{1200 + d},{285 - d * .7} Q{1200 + d * 1.5},285 {1200 + d},{285 + d * .7}", stroke=BLUE) for d in (25, 45))]
+    out += ['<g transform="translate(0,34)">', path("M1170,400 L1200,290 L1230,400 M1183,355 L1217,355", width=6), circle(1200, 285, 9, INK),
+            "".join(path(f"M{1200 - d},{285 - d * .7} Q{1200 - d * 1.5},285 {1200 - d},{285 + d * .7}", stroke=BLUE) + path(f"M{1200 + d},{285 - d * .7} Q{1200 + d * 1.5},285 {1200 + d},{285 + d * .7}", stroke=BLUE) for d in (25, 45)), "</g>"]
     return svg(1440, 520, "Six example challenges, each with a small picture: weather warnings, clean water, energy, health care, disasters, communication in remote places.", *out)
 
 
@@ -219,13 +220,37 @@ def safe():
 
 
 def launch():
-    out = []
-    for i, name in enumerate(("Apollo 11", "Artemis I")):
-        x = 260 + i * 520
-        out += [path(f"M{x},20 Q{x + 55},80 {x + 45},220 L{x - 45},220 Q{x - 55},80 {x},20 Z", PAPER), circle(x, 105, 22, "#cfe3f5"),
-                path(f"M{x - 45},160 L{x - 90},250 L{x - 45},225 Z", ORANGE), path(f"M{x + 45},160 L{x + 90},250 L{x + 45},225 Z", ORANGE),
-                path(f"M{x - 25},225 Q{x},310 {x + 25},225 Z", "#ffd43b"), t(x + 200, 150, f"{name}", 40, 260, True, NAVY)]
-    return svg(1180, 310, "Two rockets, labelled Apollo 11 and Artemis I.", *out)
+    """Two recognisably different rockets: Saturn V (stepped white stages, black bands, small fins) and SLS (orange core, two white boosters)."""
+    def part(x, top, bottom, half, fill="#f4f5f6", width=3):
+        return box(x - half, top, 2 * half, bottom - top, fill, r=3, width=width)
+
+    def nozzles(x, y, xs, w=11):
+        return "".join(path(f"M{x + d - w * .6},{y} L{x + d + w * .6},{y} L{x + d + w},{y + 22} L{x + d - w},{y + 22} Z", "#6b7076", width=3) for d in xs)
+
+    def tower(x, top):
+        return (line(x, top, x, top + 30, width=4) + path(f"M{x - 7},{top + 30} L{x + 7},{top + 30} L{x + 6},{top + 44} L{x - 6},{top + 44} Z", "#f4f5f6", width=2)
+                + line(x - 5, top + 44, x - 10, top + 58, width=2) + line(x + 5, top + 44, x + 10, top + 58, width=2))
+
+    x = 250
+    out = [tower(x, 6), path(f"M{x - 13},64 L{x + 13},64 L{x + 20},104 L{x - 20},104 Z", "#d6dbe0", width=3),
+           part(x, 104, 128, 20), part(x, 128, 180, 24), path(f"M{x - 24},180 L{x + 24},180 L{x + 34},198 L{x - 34},198 Z", "#f4f5f6", width=3),
+           part(x, 198, 262, 34), part(x, 262, 362, 40)]
+    out += [part(x, y, y + 12, h, INK, 2) for y, h in ((128, 24), (198, 34), (262, 40))]
+    out += [box(x - 40 + 20 * k, 330, 20, 30, INK, r=0, width=2) for k in (0, 2)]
+    out += [path(f"M{x - 40},336 L{x - 56},368 L{x - 40},362 Z", "#d6dbe0", width=3), path(f"M{x + 40},336 L{x + 56},368 L{x + 40},362 Z", "#d6dbe0", width=3),
+            nozzles(x, 362, (-26, 0, 26)), t(x + 205, 200, "Apollo 11", 40, 260, True, NAVY)]
+    x = 780
+    out += [tower(x, 14), path(f"M{x - 12},72 L{x + 12},72 L{x + 20},106 L{x - 20},106 Z", "#f4f5f6", width=3),
+            part(x, 106, 126, 20, "#d6dbe0"), path(f"M{x - 20},126 L{x + 20},126 L{x + 32},150 L{x - 32},150 Z", "#f4f5f6", width=3),
+            part(x, 150, 362, 32, "#e07b2a"), line(x - 32, 214, x + 32, 214, "#8a4020", 3), line(x - 32, 240, x + 32, 240, "#8a4020", 3),
+            line(x - 18, 156, x - 18, 356, "#f0a35e", 6)]
+    for d in (-50, 50):
+        cx = x + d
+        out += [path(f"M{cx},146 Q{cx + 16},166 {cx + 16},190 L{cx - 16},190 Q{cx - 16},166 {cx},146 Z", "#f4f5f6", width=3),
+                part(cx, 190, 362, 16), *(line(cx - 16, y, cx + 16, y, GREY, 3) for y in (226, 270, 314)), nozzles(cx, 362, (0,), 12)]
+    out += [nozzles(x, 362, (-16, 16), 10), t(x + 210, 200, "Artemis I", 40, 260, True, NAVY)]
+    return svg(1180, 390, "Two rockets. Apollo 11 rode a Saturn V: a tall white rocket in stepped stages with black bands. Artemis I rode an SLS: "
+               "an orange core stage with two white boosters at its sides.", *out)
 
 
 def logbook():

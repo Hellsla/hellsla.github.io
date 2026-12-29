@@ -36,8 +36,7 @@ Kuvat: `<id>-kaikki.jpg` (kaikki vaiheet näkyvissä) ja `<id>-T.jpg`; termit `t
 esitykset ilman skriptimuutoksia. Koko testiä ei ajettu paikallisesti.
 
 ## Avoimet asiat
-1. **Epävarmat suomennokset** (ks. `termit.md`): mönkijä, tehtävä (mission), tehtäväpäiväkirja, kuvauskaista,
-   rakentelupaja, sanonta (idiom), eriaikainen, visio / avaruusnäkyjä.
+1. **Epävarmat suomennokset:** mönkijä (rover), tehtävä (mission), tehtäväpäiväkirja (Mission Log), kuvauskaista (swath), sanonta (idiom), eriaikainen (asynchronous), visio (vision).
 2. **T-näkymä:** kuvien tekstit jäävät englanniksi ja pelkän kaavarivin desimaalierotin on piste (sama jaettu
    koneisto kuin mallissa).
 3. Kuvissa ei ole ihmishahmoja (pyydetty yksityiskohtaista tyyliä; korvattu esineillä).
