@@ -959,5 +959,15 @@
   "rolling-resistance": {"en": "rolling resistance", "fi": "vierimisvastus"},
   "contact-force": {"en": "contact force", "fi": "kosketusvoima"},
   "magnitude": {"en": "magnitude", "fi": "suuruus"},
-  "force-diagram": {"en": "force diagram", "fi": "voimakuvio"}
+  "force-diagram": {"en": "force diagram", "fi": "voimakuvio"},
+  "luminosity": {"en": "luminosity", "fi": "luminositeetti (säteilyteho)"},
+  "gravitational-contraction": {"en": "gravitational contraction", "fi": "gravitaatiokutistuminen", "match": "(?:gravitational )?contraction"},
+  "gravitational-energy": {"en": "gravitational energy", "fi": "gravitaatioenergia"},
+  "helium": {"en": "helium", "fi": "helium"},
+  "evidence": {"en": "evidence", "fi": "näyttö"},
+  "lifetime": {"en": "lifetime", "fi": "elinikä"},
+  "logarithmic-scale": {"en": "logarithmic axis", "fi": "logaritminen asteikko", "match": "logarithmic(?: axis| scale)?"},
+  "assumption": {"en": "assumption", "fi": "oletus", "match": "assumptions?|assume"},
+  "solar-core": {"en": "core", "fi": "(Auringon) ydin"},
+  "red-giant": {"en": "red giant", "fi": "punainen jättiläinen"}
 }

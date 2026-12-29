@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["combustion"], ["gravitational-contraction"], ["fusion"]],
+  "why": [["energy"], ["power"]],
+  "coal": [["combustion"], ["power"]],
+  "coal-calc": [["heat-of-combustion"], ["luminosity"]],
+  "contraction": [["gravitational-contraction"], ["gravitational-energy"]],
+  "conflict": [["gravitational-contraction"], ["form-of-energy", "left3"]],
+  "models": [["mass"], ["nucleus"]],
+  "source": [["helium"], ["hydrogen"], ["evidence"]],
+  "mass": [["helium"], ["mass", "g1"], ["atomic-mass-unit"]],
+  "estimates": [["estimate"], ["logarithmic-scale"]],
+  "example": [["assumption"], ["solar-core"], ["hydrogen"]],
+  "solution": [["luminosity"], ["estimate"]],
+  "mass-loss": [["mass"], ["luminosity"]],
+  "find-error": [["fusion"], ["solar-core", "left3"]],
+  "end": [["hydrogen"], ["solar-core", "g1"], ["red-giant", "g1"]],
+  "back": [["fusion", "g1"], ["helium", "g1"], ["mass", "g2"]]
+}}
