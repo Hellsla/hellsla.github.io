@@ -271,6 +271,8 @@ def _lift(name, N_over_G, desc, wrong=None, v_force=False):
     if v_force:                                                    # the error: the velocity drawn as one more red force arrow
         (FBD(f, 1.15, body=(cx, cy, w, h), draw_body=False, wrong="velocity as a force")
          .force("v", (0, 45), (cx + w / 2, cy - 10), "other", tex=r"\overline{v}", lab=(18, 8)).draw())
+        # a velocity is blue everywhere, also in the option that draws it as a force (work queue 117.11)
+        f.body = [b.replace(FORCE, VELOCITY) if r"\overline{v}" in b else b for b in f.body]
     return f.svg()
 
 
@@ -286,7 +288,7 @@ def hissi_b():
 
 
 def hissi_c():
-    return _lift("c", 1.3, LIFT + " Nuoli N on pidempi kuin G, ja kappaleen kyljestä lähtee lisäksi punainen nuoli v ylös.",
+    return _lift("c", 1.3, LIFT + " Nuoli N on pidempi kuin G, ja kappaleen kyljestä lähtee lisäksi sininen nuoli v ylös.",
                  wrong="the velocity v drawn as a force", v_force=True)
 
 
