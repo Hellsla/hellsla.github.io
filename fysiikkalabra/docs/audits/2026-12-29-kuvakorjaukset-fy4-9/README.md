@@ -50,4 +50,7 @@ Fysiikan virheitä en havainnut. Pieniä huomioita:
 
 ## Tarkistukset
 
-Kesken: täydennetään, kun ajot valmistuvat.
+- `check_lesson.py` fy6-4, fy6-1, fy7-4: kaikki läpi. fy6-13 ja fy4-5 samoin; hitaimmat leveydet ajettiin erikseen `check_layout.py`:llä aikarajan takia. Selain oli istunnon oma, ei CI:n kuva.
+- `fbdspec.py check`, `practice.py check`, `rutiini.py check`, `figcat.py build`, `test_figimage.py`, `test_notation.py`: läpi.
+- `figimage.py check` (11 ilmoitusta) ja `test_figcat.py` (puuttuva `preview/fy1-4.html`) epäonnistuvat samoin `main`-haarassa.
+- Jokainen kuvapari on katsottu 390 ja 1280 px:llä.
