@@ -206,7 +206,7 @@ def guidance_module(course, lang):
             k = 0
             for items in (assigned.exercises(course, lid) or {}).values():
                 for e in items: k += 1; nums[e["id"]] = f"{ids.index(lid) + 1}-{k}"
-        chapters[lid]["goals"].append({"theory": bool(g["theory"]), "sim": g["sim"][0] if g["sim"] else "", "example": g["example"], "main": g["main"], "secondary": g["secondary"]})
+        chapters[lid]["goals"].append({"theory": bool(g["theory"]), "sim": g["sim"][0] if g["sim"] else "", "example": g["example"], "id": g["id"], "main": g["main"], "secondary": g["secondary"]})
     data = {"t": T("harjoittelu"), "chapters": chapters, "nums": nums}
     return ('<script id="fl-ohjaus" type="application/json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + '</script><script src="ohjaus.js"></script>')
 

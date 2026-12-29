@@ -1365,9 +1365,15 @@ li.is-done .ex-done{color:var(--accent-deep)}
 .oh-links{display:flex;flex-wrap:wrap;gap:0 1.2rem}.oh-links a,.oh-go{display:inline-flex;align-items:center;min-height:44px}
 .oh-go{text-decoration:none;padding:0 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;font:600 var(--fs-ui) var(--sans)}
 .pr-go{display:inline-flex;align-items:center;min-height:44px}
+.oh-today,.oh-recall{margin:0 0 1rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}
+.oh-today>h2{margin:0 0 .35rem}.oh-today ul,.oh-recall ul{list-style:none;margin:0;padding:0}.oh-today li,.oh-recall li{margin:0 0 .5rem}
+.oh-what{display:inline-flex;align-items:center;min-height:44px;font-weight:700}.oh-why{display:block;color:var(--ink-2)}
+.oh-recall>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.oh-acts{display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0 0}
+.oh-skip{min-height:44px;padding:0 1.1rem;background:none;border:1px solid var(--line);border-radius:999px;font:600 var(--fs-ui) var(--sans);color:var(--ink-2);cursor:pointer}
 .oh-res{margin:.8rem 0 0}.oh-res>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
 .oh-res ul{list-style:none;margin:0 0 .6rem;padding:0}.oh-res b{display:inline-block;min-width:2rem;font-variant-numeric:tabular-nums}
-@media print{.ex-done,.ex-done-msg,.done-count,.my-progress,.my-selfmap{display:none!important}}
+@media print{#oh-tanaan,.ex-done,.ex-done-msg,.done-count,.my-progress,.my-selfmap{display:none!important}}
 .act-core{margin:0 0 .35rem}.act-core .ex-core{margin:0}
 /* Kokeelliset tutkimukset (teacher 2026-10-30, scripts/investigations.py): the lesson page's reading column; the goals
    and levels, the working-mode choice (radios; guidance blocks of other modes are hidden by investigation.js), the

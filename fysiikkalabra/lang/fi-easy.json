@@ -4030,6 +4030,26 @@
     "res_sol": "▤ Ratkaisun avulla",
     "res_todo": "↻ Harjoittele vielä",
     "res_none": "• Ei tarkistettu",
-    "res_again": "Harjoittele uudelleen"
+    "res_again": "Harjoittele uudelleen",
+    "rv_title": "Muistatko vielä?",
+    "rv_count_one": "1 tehtävä",
+    "rv_count_many": "{{n}} tehtävää",
+    "rv_do": "Tee tehtävä {{num}}",
+    "rv_skip": "Ohita tänään",
+    "rv_why_due": "Luku {{ch}} · {{goal}} · nyt on hyvä aika kerrata",
+    "rv_why_self": "Luku {{ch}} · valitsit: {{level}}",
+    "td_title": "Tänään sinulle",
+    "td_start": "Aloita harjoittelu",
+    "td_practise": "Harjoittele: {{goal}}",
+    "td_why_hard": "Luku {{ch}} · harjoiteltavia tehtäviä: {{n}}",
+    "g_fy4-1-t1": "paikka eri hetkinä",
+    "g_fy4-1-t2": "siirtymä, nopeus ja etumerkki",
+    "g_fy4-1-t3": "kuvaajan jyrkkyys",
+    "g_fy4-2-t1": "kiihtyvyyden etumerkki",
+    "g_fy4-2-t2": "tasaisesti kiihtyvän liikkeen laskut",
+    "g_fy4-2-t3": "putoamiskiihtyvyys mittauksista",
+    "g_fy4-3-t1": "Newtonin ensimmäinen laki",
+    "g_fy4-3-t2": "voima ja vastavoima",
+    "g_fy4-3-t3": "tuntematon voima, kun voimien summa on nolla"
   }
 }

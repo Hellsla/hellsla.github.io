@@ -10,8 +10,9 @@ In a browser on fy4-1:
   - the records in the backup file, the QR packet and the whole-work file, and merged back, on the privacy page; none of
     it, and no sentence about it there, without the switch
   - the module page's goals panel and practice results, and the task link under a chapter-end rating
+  - Tänään sinulle and Muistatko vielä?: the revision days, the limit of three, the skip for one day
 Exit status 1 on any failure."""
-import functools, http.server, json, pathlib, re, sys, threading
+import datetime, functools, http.server, json, pathlib, re, sys, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 from _browser import launch
@@ -212,6 +213,45 @@ with sync_playwright() as pw:
     page.set_viewport_size({"width": 390, "height": 900})
     expect("390 px: no horizontal scroll", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
     page.set_viewport_size({"width": 1280, "height": 900})
+    # ---- step 5: Tänään sinulle and Muistatko vielä?, only inside Näytä edistyminen ----
+    def ago(n):
+        return (datetime.date.today() - datetime.timedelta(days=n)).isoformat()
+    def hist(**c):   # task -> (outcome, days ago)
+        return {i.replace("_", "-"): {"c": v, "last": ago(n), "d": [[ago(n), v]]} for i, (v, n) in c.items()}
+    on = "ruukkilabra:ohjaus-kokeilu"
+    def plan(tasks, self_=None, **extra):
+        seed({on: "1", KEY: json.dumps({"v": 1, "tasks": tasks, **extra}), **({"ruukkilabra:itsearvio:fy4-3": rate(self_)} if self_ else {})}, MOD)
+        page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    texts = lambda sel: page.eval_on_selector_all(sel, "(l) => l.map((x) => x.textContent)")
+    seed({KEY: json.dumps({"v": 1, "tasks": hist(fy4_1_L1_01=("todo", 2))})}, MOD)
+    page.click(".my-toggle"); page.wait_for_selector(".sm-grid")
+    expect("switch off: no boxes for today", not page.query_selector("#oh-tanaan"))
+    plan({})
+    expect("nothing to revise: no box", page.inner_text("#oh-tanaan").strip() == "")
+    plan(hist(fy4_1_L1_01=("todo", 2), fy4_1_L1_05=("own", 1), fy4_1_L1_04=("own", 0)), {1: "d"})
+    today = texts(".oh-today li")
+    expect("a difficulty and an unsure goal today, in that order", len(today) == 2 and "siirtymä ja nopeus" in today[0] and "jäi vielä harjoiteltavaksi: 1" in today[0] and "Newtonin ensimmäinen" in today[1] and "Harjoittelen vielä" in today[1], today)
+    href = page.get_attribute(".oh-today .oh-go", "href")
+    expect("another task than the last one", href.startswith("fy4-1.html#fy4-1-L") and not href.endswith("L1-01"), href)
+    due = texts(".oh-recall li .oh-why")
+    expect("an own success a day ago is due; a goal practised today is not offered", len(due) == 1 and "paikka ajan funktiona" in due[0] and "1 tehtävä" in page.inner_text(".oh-recall summary") and not page.evaluate("() => document.querySelector('.oh-recall').open"), due)
+    page.click(".oh-recall summary"); page.click(".oh-recall .oh-skip")
+    expect("skipping hides it today", not page.query_selector(".oh-recall"))
+    page.reload(); page.wait_for_load_state("load"); page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    expect("the skip is remembered, the records unchanged", not page.query_selector(".oh-recall") and json.loads(page.evaluate(f"() => localStorage.getItem('{KEY}')"))["tasks"]["fy4-1-L1-05"]["c"] == "own")
+    plan(hist(fy4_1_L1_05=("own", 2)), None, skip={"d": ago(1), "g": ["fy4-1-t1"]})
+    expect("yesterday's skip does not count today", page.locator(".oh-recall li").count() == 1)
+    two = {"fy4-1-L1-05": {"c": "own", "last": ago(2), "d": [[ago(5), "own"], [ago(2), "own"]]}}
+    plan(two)
+    expect("two own days: next in three days, not after two", page.inner_text("#oh-tanaan").strip() == "")
+    plan(hist(fy4_1_L1_01=("todo", 3), fy4_1_L1_04=("todo", 3), fy4_2_L1_06=("todo", 3), fy4_3_L1_06=("todo", 3), fy4_3_L1_03=("own", 9)))
+    expect("at most three a day, one place for something not a difficulty", page.locator(".oh-today li").count() == 2 and page.locator(".oh-recall li").count() == 1,
+           (texts(".oh-today li"), texts(".oh-recall li")))
+    page.set_viewport_size({"width": 390, "height": 900})
+    page.click(".oh-recall summary")
+    expect("390 px: no horizontal scroll, today's boxes", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
+    page.set_viewport_size({"width": 1280, "height": 900})
+
     seed({"ruukkilabra:ohjaus-kokeilu": "1"}, PAGE)
     page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="d"]')
     go = page.query_selector('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] .pr-go')
