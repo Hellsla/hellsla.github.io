@@ -650,8 +650,6 @@ A subscript after brackets applies to all the atoms inside them. Calcium hydroxi
 
 The kind of particle depends on the substance. In helium you count atoms and in water molecules. In an ionic compound such as table salt $\ce{NaCl}$ there are no molecules; the ions form a lattice. Then you count **formula units**: one $\ce{NaCl}$ formula unit is one $\ce{Na+}$ ion and one $\ce{Cl-}$ ion.
 
-<figure class="unit-photo"><img src="pics/ke1/ke1-7-nacl-crystals.webp" alt="Colourless, square and pyramid-shaped table salt crystals in a film of water inside a metal ring on a dark background."><figcaption>Sodium chloride crystals in a film of water on the International Space Station. There are no separate $\ce{NaCl}$ molecules in the ionic lattice of the crystal.</figcaption></figure>
-
 <svg data-fig="hiukkaset" viewBox="0 0 600 356" role="img" aria-label="Which particles are counted, a model, not to scale: single atoms in helium, molecules in water and a lattice of sodium and chloride ions in table salt, where one sodium ion and one chloride ion make a formula unit." style="max-width:100%;font-size:24px">
   <line x1="200" y1="20" x2="200" y2="300" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <line x1="400" y1="20" x2="400" y2="300" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
@@ -714,6 +712,8 @@ The kind of particle depends on the substance. In helium you count atoms and in 
   <foreignObject x="410" y="265.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{formula unit}$</div></foreignObject>
   <foreignObject x="170" y="315.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{not to scale}$</div></foreignObject>
 </svg>
+
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-nacl-crystals.webp" alt="Colourless, square and pyramid-shaped table salt crystals in a film of water inside a metal ring on a dark background."><figcaption>Sodium chloride crystals in a film of water on the International Space Station. There are no separate $\ce{NaCl}$ molecules in the ionic lattice of the crystal.</figcaption></figure>
 
 ### Same mass, different number of atoms
 

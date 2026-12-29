@@ -648,9 +648,9 @@ Sulkujen jälkeen oleva alaindeksi koskee kaikkia sulkujen sisällä olevia atom
 
 ### Mitä hiukkasia lasketaan
 
-<figure class="unit-photo"><img src="pics/ke1/ke1-7-nacl-crystals.webp" alt="Värittömiä, neliömäisiä ja pyramidimaisia ruokasuolakiteitä vesikalvossa metallirenkaan sisällä tummalla taustalla."><figcaption>Natriumkloridikiteitä vesikalvossa kansainvälisellä avaruusasemalla. Kiteen ionihilassa ei ole erillisiä $\ce{NaCl}$-molekyylejä.</figcaption></figure>
-
 Hiukkasen laji riippuu aineesta. Heliumissa lasketaan atomeja ja vedessä molekyylejä. Ruokasuola $\ce{NaCl}$ on ioniyhdiste. Siinä ei ole molekyylejä. Ionit muodostavat hilan (säännöllisen rakenteen). Silloin lasketaan **kaavayksiköitä**. Yksi $\ce{NaCl}$-kaavayksikkö on yksi $\ce{Na+}$-ioni ja yksi $\ce{Cl-}$-ioni.
+
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-nacl-crystals.webp" alt="Värittömiä, neliömäisiä ja pyramidimaisia ruokasuolakiteitä vesikalvossa metallirenkaan sisällä tummalla taustalla."><figcaption>Natriumkloridikiteitä vesikalvossa kansainvälisellä avaruusasemalla. Kiteen ionihilassa ei ole erillisiä $\ce{NaCl}$-molekyylejä.</figcaption></figure>
 
 <svg data-fig="hiukkaset" viewBox="0 0 600 356" role="img" aria-label="Mitä hiukkasia lasketaan: heliumissa atomeja, vedessä molekyylejä. Ruokasuolassa on natrium- ja kloridi-ionien hila. Yksi natriumioni ja yksi kloridi-ioni muodostavat kaavayksikön. Malli, ei mittakaavassa." style="max-width:100%;font-size:24px">
   <line x1="200" y1="20" x2="200" y2="300" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
