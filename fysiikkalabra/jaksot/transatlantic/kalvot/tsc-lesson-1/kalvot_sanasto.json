@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["space-exploration"], ["research-question"]],
+  "question": [["space-station"]],
+  "guess": [["space-exploration"]],
+  "timeline": [["space-telescope"], ["space-station"], ["uncrewed"]],
+  "eras": [["space-exploration"], ["orbit"], ["space-telescope"], ["rover"]],
+  "everyday": [["satellite"], ["weather-satellite"], ["climate"]],
+  "missions": [["mission"], ["satellite"], ["artificial-intelligence"]],
+  "course": [["prototype"]],
+  "question-idea": [["challenge"], ["research-question"]],
+  "discuss": [["challenge"]],
+  "criteria": [["research-question"], ["variable"]],
+  "abc": [["research-question"]],
+  "intro": [],
+  "safe": [],
+  "check": [["uncrewed"]],
+  "profile": [["mission-log"]]
+}}

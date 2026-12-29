@@ -1,0 +1,341 @@
+{
+ "title": "Welcome to the Space Camp",
+ "page": "../transatlantic-lesson-1.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 1",
+   "fig": "kalvo/rover",
+   "keys": [
+    "Explore **space history**",
+    "Meet the **course**",
+    "Ask a **research question**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How can space science change life on Earth?",
+   "left": [
+    {
+     "fig": "kalvo/iss",
+     "f": false,
+     "credit": "International Space Station from Space Shuttle Endeavour (STS-134), 2011. NASA"
+    },
+    {
+     "p": "**The space station:** people from several countries live and work there.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "guess",
+   "title": "Guess before you look",
+   "left": [
+    {
+     "fig": "kalvo/decades",
+     "f": false
+    },
+    {
+     "p": "The timeline has **25 events** from 1957 to 2026. In which decade did the most happen? Write it down.",
+     "f": false
+    },
+    {
+     "p": "Check your guess on the lesson page.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "vertaa",
+   "id": "timeline",
+   "title": "Seven events of space exploration",
+   "left": [
+    {
+     "fig": "kalvo/timeline",
+     "f": false
+    },
+    {
+     "p": "Which is the most important? Why?",
+     "f": false
+    },
+    {
+     "p": "“I think [event] is the most important because [reason].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "vertaa",
+   "id": "eras",
+   "title": "Three eras of space exploration",
+   "left": [
+    {
+     "fig": "kalvo/eras",
+     "f": false
+    },
+    {
+     "p": "Which era would you have liked to see?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "everyday",
+   "title": "Space science in everyday life",
+   "left": [
+    {
+     "fig": "kalvo/earthwatch",
+     "f": false
+    },
+    {
+     "p": "**Satellites** watch clouds, land, ice and sea. ESA’s first Meteosat **weather satellite** flew in 1977.",
+     "f": false
+    },
+    {
+     "p": "**Think:** a third example from your own day.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "missions",
+   "title": "The four missions",
+   "left": [
+    {
+     "fig": "kalvo/missions",
+     "f": false,
+     "crop": "25 15 590 385"
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "A · a home or vehicle for the Moon or Mars",
+      "B · scientific data, the way a satellite does",
+      "C · robots that help after a disaster",
+      "D · AI watches a technical system"
+     ],
+     "f": false
+    },
+    {
+     "p": "You choose one in Lesson 6. Which interests you most today?",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "course",
+   "title": "And three more things",
+   "left": [
+    {
+     "fig": "kalvo/extras",
+     "f": false
+    },
+    {
+     "p": "From a question to a **prototype** or simulation: build, measure and test.",
+     "f": false
+    },
+    {
+     "p": "If a partner school in the United States is confirmed, you swap data and feedback.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "question-idea",
+   "title": "From a challenge to a question",
+   "left": [
+    {
+     "fig": "kalvo/zoom",
+     "f": false
+    },
+    {
+     "p": "A **challenge** is a big problem. A **research question** is a small, testable question that helps with one part of it.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "discuss",
+   "title": "A challenge worth solving",
+   "left": [
+    {
+     "fig": "kalvo/challenges",
+     "f": false
+    },
+    {
+     "p": "In pairs: two challenges of the next twenty years. Say why, then choose one. $6\\,\\text{min}$.",
+     "f": false
+    },
+    {
+     "p": "“[Problem] is a challenge because [reason].” Which mission could help?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "criteria",
+   "title": "What makes a good research question?",
+   "left": [
+    {
+     "fig": "kalvo/criteria",
+     "f": false
+    },
+    {
+     "p": "“How does [A] change [B]?” Write yours, check it, improve it once.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "abc",
+   "title": "Which question could a team investigate?",
+   "left": [
+    {
+     "fig": "kalvo/students",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "How can science solve climate change?"
+      },
+      {
+       "text": "How does foam thickness change how fast warm water cools?",
+       "right": true
+      },
+      {
+       "text": "Is space exploration worth it?"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** It changes one thing and measures one. **Try:** rewrite A so that it could be tested.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "intro",
+   "title": "Introduce yourself",
+   "left": [
+    {
+     "fig": "kalvo/postcard",
+     "f": false
+    },
+    {
+     "p": "Three to five sentences: an interest, a thing to learn or build, a question to your partners.",
+     "f": false
+    },
+    {
+     "p": "“I am interested in [topic] because [reason]. I would like to learn [skill].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safe",
+   "title": "Keep it safe",
+   "left": [
+    {
+     "fig": "kalvo/safe",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "First name only if your teacher agrees. No surname, address, telephone number, school class or social media accounts.",
+      "Write about interests and ideas, not about your family or your health.",
+      "In a video, follow your teacher’s rule on faces. A voice with a drawing is enough."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "fig": "kalvo/launch",
+     "f": false
+    },
+    {
+     "list": [
+      "Which flight had no people on board: Apollo 11 or Artemis I?",
+      "Which is a research question: “How can we save the Moon?” or “How does the angle of a solar panel change its power?”"
+     ],
+     "f": false
+    },
+    {
+     "p": "1. **Artemis I**. 2. The **solar panel** question: one thing changes, one is measured.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "profile",
+   "title": "Personal Mission Profile",
+   "left": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "First entry of your **Mission Log**, $10\\,\\text{min}$:",
+     "f": false
+    },
+    {
+     "list": [
+      "your introduction",
+      "your challenge and research question",
+      "the mission that pulls you, and why",
+      "one thing you want to learn or build"
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true
+  }
+ ]
+}
