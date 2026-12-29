@@ -10,7 +10,7 @@ Kuvat ovat NYT (`origin/main`) / UUSI (tämä haara); tehty `arkit.py`:llä. Kat
 | `sim-asteikko.png` | fy1-3: pitkät asteikon viivat luvuttujen arvojen kohdalle | ei kirjattua |
 | `sim-nolla.png` | fy1-3: näytettävä nolla ilman etumerkkiä (0,000 s, ei −0,000 s) | ei kirjattua |
 | `sim-tauko.png` | fy1-6: Tauko pysäyttää näytetylle kymmenesosalle, jolloin v = gt pätee luvuista | ei kirjattua |
-| `sim-dna.png`, `sim-valas.png`, `sim-lyijy.png` | fy1-1: DNA:n kierre, valaan uintisyvyys ja lyijy-ytimen protonit (haarassa jo ennestään, 117.7:stä; rivi 117.12 ei mainitse) | ei kirjattua |
+| `sim-dna.png`, `sim-valas.png`, `sim-lyijy.png` | fy1-1: DNA:n kierre, valaan uintisyvyys ja lyijy-ytimen protonit sekaisin, 82 protonia ja 126 neutronia (haarassa jo ennestään, 117.7:stä; rivi 117.12 ei mainitse) | ei kirjattua |
 
 Testit: `python scripts/test_sims.py` läpäisty fy1-1, fy1-3 ja fy1-6 (fi, en, fi-easy); uudet väittämät `tests/sims/fy1-3.json` ja `fy1-6.json`.
 
