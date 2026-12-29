@@ -526,3 +526,180 @@ Kaavoille, joissa vain desimaalimerkki eroaa, ei ole omaa riviä.
 - EN: Brightness only changes the number of photons.
   - FI: Kirkkaus muuttaa vain fotonien lukumäärää.
 
+
+## fy14-plasma
+
+**1. title**
+
+- EN: The **fourth state** of matter
+  - FI: Aineen **neljäs olomuoto**
+- EN: Pressure: $p = nkT$
+  - FI: Paine: $p = nkT$
+- EN: Fusion: the **triple product**
+  - FI: Fuusio: **kolmitulo**
+
+**2. why**
+
+- EN: One state, four places
+  - FI: Sama olomuoto, neljä paikkaa
+- EN: **Why do the northern lights, lightning, the Sun and fusion fuel count as the same state of matter?**
+  - FI: **Miksi revontulet, salama, Aurinko ja fuusiopolttoaine ovat samaa aineen olomuotoa?**
+
+**3. p1**
+
+- EN: Northern lights
+  - FI: Revontulet
+- EN: **What makes the northern lights glow?**
+  - FI: **Mikä saa revontulet hehkumaan?**
+- EN: Sunlight reflects off ice crystals.
+  - FI: Auringonvalo heijastuu jääkiteistä.
+- EN: Fast electrons from space hit the upper air.
+  - FI: Nopeat elektronit avaruudesta osuvat yläilmakehään.
+- EN: Very hot air glows like a flame.
+  - FI: Hyvin kuuma ilma hehkuu kuin liekki.
+- EN: **B.** The electrons make the air glow.
+  - FI: **B.** Elektronit saavat ilman hehkumaan.
+
+**4. p2**
+
+- EN: Hotter, but how much pressure?
+  - FI: Kuumempi, mutta millainen paine?
+- EN: ITER's plasma is about ten times hotter than the Sun's centre. **How does its pressure compare?**
+  - FI: ITERin plasma on noin kymmenen kertaa Auringon keskustaa kuumempaa. **Millainen sen paine on siihen verrattuna?**
+- EN: About ten times higher.
+  - FI: Noin kymmenkertainen.
+- EN: Far lower, only a few atmospheres.
+  - FI: Paljon pienempi, vain muutama ilmakehä.
+- EN: About the same.
+  - FI: Suunnilleen sama.
+- EN: **B.** The plasma is very thin.
+  - FI: **B.** Plasma on hyvin harvaa.
+
+**5. ionisation**
+
+- EN: From gas to plasma
+  - FI: Kaasusta plasmaksi
+- EN: **Ionisation** frees electrons: an atom becomes an **ion** and a free electron.
+  - FI: **Ionisaatiossa** elektroni irtoaa: atomista tulee **ioni** ja vapaa elektroni.
+- EN: Heating makes collisions hard enough to ionise. A **plasma** is ions and free electrons.
+  - FI: Kuumennettaessa törmäykset kovenevat niin, että ne ionisoivat. **Plasma** on ioneja ja vapaita elektroneja.
+- EN: A hydrogen atom needs at least 13.6 eV. The American chemist Irving Langmuir named plasma in 1928. Nuclei and ions are red, electrons blue.
+  - FI: Vetyatomin ionisointiin tarvitaan vähintään 13,6 eV. Yhdysvaltalainen kemisti Irving Langmuir antoi plasmalle nimen 1928. Ytimet ja ionit ovat punaisia, elektronit sinisiä.
+
+**6. states**
+
+- EN: The fourth state
+  - FI: Neljäs olomuoto
+- EN: A plasma is **quasi-neutral**: almost as much + as - charge in any large volume. It reacts strongly to **magnetic fields**.
+  - FI: Plasma on **kvasineutraalia**: suuressa tilavuudessa on lähes yhtä paljon + ja - varausta. Se reagoi voimakkaasti **magneettikenttään**.
+- EN: **Almost neutral: why does it still conduct electricity?**
+  - FI: **Lähes neutraali: miksi se silti johtaa sähköä?**
+- EN: Its free ions and electrons can move, and moving charges form a current.
+  - FI: Vapaat ionit ja elektronit voivat liikkua, ja liikkuvat varaukset muodostavat sähkövirran.
+- EN: Some scientists call plasma the fourth state of matter, after solid, liquid and gas.
+  - FI: Jotkut tutkijat kutsuvat plasmaa aineen neljänneksi olomuodoksi kiinteän, nesteen ja kaasun jälkeen.
+
+**7. sort**
+
+- EN: Plasma or not?
+  - FI: Onko se plasmaa?
+- EN: Pink frame: **plasma**. Each has many free charges. A neon sign is only partly ionised.
+  - FI: Vaaleanpunainen kehys: **plasmaa**. Niissä on paljon vapaita varauksia. Neonvalossa vain osa on ionisoitunut.
+- EN: Room air: collisions are far too gentle to free electrons. Lightning: about 30 000 °C. Sun's core: about 15.7 million K. Ice: its electrons stay bound. The aurora layer conducts currents of its own. ITER fuel: about 150 million K.
+  - FI: Huoneilma: törmäykset ovat aivan liian heikkoja irrottamaan elektroneja. Salama: noin 30 000 °C. Auringon ydin: noin 15,7 miljoonaa K. Jää: elektronit pysyvät sidottuina. Revontulikerroksessa kulkee omia sähkövirtoja. ITERin polttoaine: noin 150 miljoonaa K.
+
+**8. aurora**
+
+- EN: Where the aurora comes from
+  - FI: Mistä revontulet tulevat
+- EN: Stars are plasma. On Earth it is rare: **lightning**, about $30\,000\,\text{°C}$.
+  - FI: Tähdet ovat plasmaa. Maassa sitä on harvoin: **salama**, noin $30\,000\,\text{°C}$.
+- EN: Under the **auroral oval**: Utsjoki about 3 clear nights of 4, Helsinki about one night a month.
+  - FI: **Revontuliovaalin** alla: Utsjoella noin 3 kirkkaana yönä neljästä, Helsingissä noin yhtenä yönä kuussa.
+- EN: Most visible ordinary matter is plasma. The solar wind, a plasma from the Sun, disturbs the Earth's magnetic field; electrons of a few keV follow the field lines down and ionise or excite the air. Oxygen green (557.7 nm) and higher up red, nitrogen blue and violet. The oval is about 2500 km from the magnetic pole. Source: Finnish Meteorological Institute.
+  - FI: Suurin osa näkyvästä tavallisesta aineesta on plasmaa. Aurinkotuuli, Auringosta virtaava plasma, häiritsee Maan magneettikenttää; muutaman keV:n elektronit seuraavat kenttäviivoja alas ja ionisoivat tai virittävät ilmaa. Happi hehkuu vihreänä (557,7 nm) ja ylempänä punaisena, typpi sinisenä ja violettina. Ovaali on noin 2500 km:n päässä magneettisesta navasta. Lähde: Ilmatieteen laitos.
+
+**9. pressure**
+
+- EN: Pressure of a plasma
+  - FI: Plasman paine
+- EN: **Number density** $n$: particles per cubic metre. Ions **and** electrons push, so add them.
+  - FI: **Hiukkastiheys** $n$: hiukkasia kuutiometrissä. Sekä ionit **että** elektronit työntävät, joten ne lasketaan yhteen.
+- EN: $k = 1.381 \cdot 10^{-23}\,\text{J/K}$
+  - FI: $k = 1{,}381 \cdot 10^{-23}\,\text{J/K}$
+- EN: Hotter than the Sun is about temperature, not pressure or power. The Sun's gravity holds a dense plasma, about 150 000 kg/m³, for billions of years. A reactor has no such gravity.
+  - FI: ”Aurinkoa kuumempi” koskee lämpötilaa, ei painetta eikä tehoa. Auringon painovoima pitää tiheän plasman, noin 150 000 kg/m³, koossa miljardeja vuosia. Reaktorissa sellaista painovoimaa ei ole.
+
+**10. compare**
+
+- EN: Sun's core and ITER
+  - FI: Auringon ydin ja ITER
+- EN: **How are they alike, and how do they differ? Which has the higher pressure?**
+  - FI: **Miten ne ovat samanlaisia ja miten erilaisia? Kummassa paine on suurempi?**
+- EN: Both are plasma. ITER is hotter but far thinner, so its pressure is far lower.
+  - FI: Molemmat ovat plasmaa. ITER on kuumempi mutta paljon harvempi, joten sen paine on paljon pienempi.
+- EN: Classroom air has 2.5 · 10²⁵ molecules per m³, 250 000 times more than ITER has ions.
+  - FI: Luokan ilmassa on 2,5 · 10²⁵ molekyyliä kuutiometrissä, 250 000 kertaa enemmän kuin ITERissä ioneja.
+
+**11. example**
+
+- EN: Pressure in ITER
+  - FI: Paine ITERissä
+- EN: **Find the pressure of the plasma and compare it with air pressure**, $1.013 \cdot 10^{5}\,\text{Pa}$.
+  - FI: **Laske plasman paine ja vertaa sitä ilmanpaineeseen** $1{,}013 \cdot 10^{5}\,\text{Pa}$.
+
+**12. solution**
+
+- EN: Ions and electrons
+  - FI: Ionit ja elektronit
+- EN: p = 2 \cdot 1.0 \cdot 10^{20} \cdot 1.381 \cdot 10^{-23} \cdot 1.5 \cdot 10^{8}\,\text{Pa}
+  - FI: p = 2 \cdot 1{,}0 \cdot 10^{20} \cdot 1{,}381 \cdot 10^{-23} \cdot 1{,}5 \cdot 10^{8}\,\text{Pa}
+- EN: $p \approx 4.1 \cdot 10^{5}\,\text{Pa}$, about four times air pressure
+  - FI: $p \approx 4{,}1 \cdot 10^{5}\,\text{Pa}$, noin neljä kertaa ilmanpaine
+- EN: SI units throughout, so no conversions; J/m³ = Pa. Two significant figures. The Sun's core: about 2.7 · 10¹⁶ Pa, some 60 billion times higher.
+  - FI: Kaikki SI-yksiköissä, joten muunnoksia ei tarvita; J/m³ = Pa. Kaksi merkitsevää numeroa. Auringon ydin: noin 2,7 · 10¹⁶ Pa, noin 60 miljardia kertaa suurempi.
+
+**13. confinement**
+
+- EN: Keeping the heat
+  - FI: Lämmön pitäminen
+- EN: **Energy confinement time** $\tau_\text{E}$: stored energy divided by lost power.
+  - FI: **Energian koossapitoaika** $\tau_\text{E}$: varastoitu energia jaettuna häviöteholla.
+- EN: **What is $\tau_\text{E}$ here?**
+  - FI: **Kuinka suuri $\tau_\text{E}$ on tässä?**
+
+**14. triple**
+
+- EN: The triple product
+  - FI: Kolmitulo
+- EN: **Ignition** of D–T fuel, near $T \approx 14\,\text{keV}$:
+  - FI: D–T-polttoaineen **syttyminen**, kun $T \approx 14\,\text{keV}$:
+- EN: **Which $\tau_\text{E}$ is needed if $n = 1.0 \cdot 10^{20}\,\text{m}^{-3}$ and $T = 15\,\text{keV}$?**
+  - FI: **Mikä $\tau_\text{E}$ tarvitaan, kun $n = 1{,}0 \cdot 10^{20}\,\text{m}^{-3}$ ja $T = 15\,\text{keV}$?**
+- EN: $\tau_\text{E} \geq 2.0\,\text{s}$
+  - FI: $\tau_\text{E} \geq 2{,}0\,\text{s}$
+- EN: Lawson, a British engineer, worked out the condition in 1955. 1 keV corresponds to about 1.16 · 10⁷ K. At the same T, doubling n halves the τ needed.
+  - FI: Brittiläinen insinööri Lawson johti ehdon 1955. 1 keV vastaa noin 1,16 · 10⁷ K:n lämpötilaa. Samassa lämpötilassa tiheyden kaksinkertaistaminen puolittaa tarvittavan ajan τ.
+
+**15. headline**
+
+- EN: Judge the headline
+  - FI: Arvioi otsikko
+- EN: ”Fusion reactor will be hotter than the Sun, so it needs walls that survive 150 million degrees.”
+  - FI: ”Fuusioreaktorista tulee Aurinkoa kuumempi, joten sen seinien on kestettävä 150 miljoonaa astetta.”
+- EN: **What is right and what is wrong? Use $p = nkT$ and two numbers.**
+  - FI: **Mikä on oikein ja mikä väärin? Käytä kaavaa $p = nkT$ ja kahta lukuarvoa.**
+- EN: Hotter, yes. But the plasma is thin and magnetic fields keep it off the walls.
+  - FI: Kuumempi kyllä. Plasma on kuitenkin harvaa, ja magneettikentät pitävät sen irti seinistä.
+- EN: If the plasma touches the wall, it cools at once, but its stored energy can still damage the surface when lost suddenly. ITER: about 500 MW in 830 m³, about 0.6 MW/m³; the Sun's core only about 280 W/m³, yet the Sun's total power is 3.8 · 10²⁶ W.
+  - FI: Jos plasma koskettaa seinää, se jäähtyy heti, mutta äkillisesti vapautuva energia voi silti vaurioittaa pintaa. ITER: noin 500 MW tilavuudessa 830 m³, noin 0,6 MW/m³; Auringon ytimessä vain noin 280 W/m³, mutta Auringon kokonaisteho on 3,8 · 10²⁶ W.
+
+**16. back**
+
+- EN: Back to the question
+  - FI: Takaisin kysymykseen
+- EN: **What do the four have in common?**
+  - FI: **Mitä yhteistä näillä neljällä on?**
+- EN: Each holds free ions and electrons: it is a plasma.
+  - FI: Jokaisessa on vapaita ioneja ja elektroneja: ne ovat plasmaa.
+

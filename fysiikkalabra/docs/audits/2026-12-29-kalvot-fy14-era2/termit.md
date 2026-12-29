@@ -72,3 +72,27 @@ Uudet = lisätty sanasto.jsonin loppuun tässä erässä.
 | electronvolt | elektronivoltti |  |
 | quantum | kvantti |  |
 
+## fy14-plasma
+
+| en | fi | uusi |
+|---|---|---|
+| plasma | plasma |  |
+| pressure | paine |  |
+| triple product | kolmitulo | uusi |
+| northern lights | revontulet |  |
+| electron | elektroni |  |
+| ionisation | ionisaatio |  |
+| ion | ioni |  |
+| free electron | vapaa elektroni |  |
+| quasi-neutrality | kvasineutraalius | uusi |
+| magnetic field | magneettikenttä |  |
+| solar wind | aurinkotuuli | uusi |
+| field line | kenttäviiva |  |
+| auroral oval | revontuliovaali | uusi |
+| number density | hiukkastiheys | uusi |
+| Boltzmann constant | Boltzmannin vakio | uusi |
+| atmospheric pressure | ilmanpaine |  |
+| energy confinement time | energian koossapitoaika | uusi |
+| confinement | koossapito |  |
+| ignition | syttyminen | uusi |
+

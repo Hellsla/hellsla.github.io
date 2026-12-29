@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["plasma"], ["pressure"], ["triple-product"]],
+  "why": [["plasma"], ["aurora"]],
+  "p1": [["aurora"], ["electron"]],
+  "p2": [["plasma"], ["pressure"]],
+  "ionisation": [["ionisation"], ["ion"], ["free-electron"], ["plasma", "g1"]],
+  "states": [["plasma"], ["quasi-neutrality"], ["magnetic-field"]],
+  "sort": [["plasma"], ["ionisation", "g1"]],
+  "aurora": [["solar-wind"], ["field-line"], ["auroral-oval", "g1"]],
+  "pressure": [["number-density"], ["boltzmann-constant", "g1"]],
+  "compare": [["number-density"], ["pressure"]],
+  "example": [["number-density"], ["atmospheric-pressure"]],
+  "solution": [["boltzmann-constant"], ["pressure", "g3"]],
+  "confinement": [["confinement-time"], ["confinement"]],
+  "triple": [["triple-product"], ["ignition"], ["confinement-time"]],
+  "headline": [["plasma", "left4"], ["magnetic-field", "left4"]],
+  "back": [["plasma", "g1"], ["ion", "g1"]]
+}}

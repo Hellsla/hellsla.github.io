@@ -1,0 +1,404 @@
+{
+ "title": "Plasma: the fourth state of matter",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "The **fourth state** of matter",
+    "Pressure: $p = nkT$",
+    "Fusion: the **triple product**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "One state, four places",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why do the northern lights, lightning, the Sun and fusion fuel count as the same state of matter?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Northern lights",
+   "left": [
+    {
+     "p": "**What makes the northern lights glow?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Sunlight reflects off ice crystals."
+      },
+      {
+       "text": "Fast electrons from space hit the upper air.",
+       "right": true
+      },
+      {
+       "text": "Very hot air glows like a flame."
+      }
+     ]
+    },
+    {
+     "p": "**B.** The electrons make the air glow.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/aurora",
+     "f": false,
+     "credit": "Photo: WikiLucas00, CC BY-SA 4.0, via Wikimedia Commons"
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Hotter, but how much pressure?",
+   "left": [
+    {
+     "p": "ITER's plasma is about ten times hotter than the Sun's centre. **How does its pressure compare?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "About ten times higher."
+      },
+      {
+       "text": "Far lower, only a few atmospheres.",
+       "right": true
+      },
+      {
+       "text": "About the same."
+      }
+     ]
+    },
+    {
+     "p": "**B.** The plasma is very thin.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/p2",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ionisation",
+   "title": "From gas to plasma",
+   "left": [
+    {
+     "p": "**Ionisation** frees electrons: an atom becomes an **ion** and a free electron.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/ionisation",
+     "f": false
+    },
+    {
+     "p": "Heating makes collisions hard enough to ionise. A **plasma** is ions and free electrons.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "A hydrogen atom needs at least 13.6 eV. The American chemist Irving Langmuir named plasma in 1928. Nuclei and ions are red, electrons blue."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "states",
+   "title": "The fourth state",
+   "left": [
+    {
+     "fig": "kalvo/states",
+     "f": false
+    },
+    {
+     "p": "A plasma is **quasi-neutral**: almost as much + as - charge in any large volume. It reacts strongly to **magnetic fields**.",
+     "f": false
+    },
+    {
+     "p": "**Almost neutral: why does it still conduct electricity?**",
+     "f": false
+    },
+    {
+     "p": "Its free ions and electrons can move, and moving charges form a current.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Some scientists call plasma the fourth state of matter, after solid, liquid and gas."
+  },
+  {
+   "type": "pohdi",
+   "id": "sort",
+   "title": "Plasma or not?",
+   "left": [
+    {
+     "fig": "kalvo/sort",
+     "f": false
+    },
+    {
+     "p": "Pink frame: **plasma**. Each has many free charges. A neon sign is only partly ionised.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Room air: collisions are far too gentle to free electrons. Lightning: about 30 000 °C. Sun's core: about 15.7 million K. Ice: its electrons stay bound. The aurora layer conducts currents of its own. ITER fuel: about 150 million K."
+  },
+  {
+   "type": "teoria",
+   "id": "aurora",
+   "title": "Where the aurora comes from",
+   "left": [
+    {
+     "p": "Stars are plasma. On Earth it is rare: **lightning**, about $30\\,000\\,\\text{°C}$.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/solarwind",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/colours",
+     "f": false
+    },
+    {
+     "p": "Under the **auroral oval**: Utsjoki about 3 clear nights of 4, Helsinki about one night a month.",
+     "f": "g1"
+    }
+   ],
+   "cols": "c55",
+   "notes": "Most visible ordinary matter is plasma. The solar wind, a plasma from the Sun, disturbs the Earth's magnetic field; electrons of a few keV follow the field lines down and ionise or excite the air. Oxygen green (557.7 nm) and higher up red, nitrogen blue and violet. The oval is about 2500 km from the magnetic pole. Source: Finnish Meteorological Institute."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "pressure",
+   "title": "Pressure of a plasma",
+   "left": [
+    {
+     "p": "**Number density** $n$: particles per cubic metre. Ions **and** electrons push, so add them.",
+     "f": false
+    },
+    {
+     "math": "p = nkT",
+     "f": "g1"
+    },
+    {
+     "p": "$k = 1.381 \\cdot 10^{-23}\\,\\text{J/K}$",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pressure",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Hotter than the Sun is about temperature, not pressure or power. The Sun's gravity holds a dense plasma, about 150 000 kg/m³, for billions of years. A reactor has no such gravity."
+  },
+  {
+   "type": "tulkitse",
+   "id": "compare",
+   "title": "Sun's core and ITER",
+   "left": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    },
+    {
+     "p": "**How are they alike, and how do they differ? Which has the higher pressure?**",
+     "f": false
+    },
+    {
+     "p": "Both are plasma. ITER is hotter but far thinner, so its pressure is far lower.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Classroom air has 2.5 · 10²⁵ molecules per m³, 250 000 times more than ITER has ions."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Pressure in ITER",
+   "left": [
+    {
+     "p": "**Find the pressure of the plasma and compare it with air pressure**, $1.013 \\cdot 10^{5}\\,\\text{Pa}$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/box",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Ions and electrons",
+   "left": [
+    {
+     "math": "p = (n_\\text{i} + n_\\text{e})kT = 2nkT",
+     "f": false
+    },
+    {
+     "math": "p = 2 \\cdot 1.0 \\cdot 10^{20} \\cdot 1.381 \\cdot 10^{-23} \\cdot 1.5 \\cdot 10^{8}\\,\\text{Pa}",
+     "f": "g1"
+    },
+    {
+     "math": "\\frac{p}{p_\\text{air}} = \\frac{4.14 \\cdot 10^{5}\\,\\text{Pa}}{1.013 \\cdot 10^{5}\\,\\text{Pa}} = 4.09",
+     "f": "g2"
+    },
+    {
+     "answer": "$p \\approx 4.1 \\cdot 10^{5}\\,\\text{Pa}$, about four times air pressure",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/box",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "SI units throughout, so no conversions; J/m³ = Pa. Two significant figures. The Sun's core: about 2.7 · 10¹⁶ Pa, some 60 billion times higher."
+  },
+  {
+   "type": "pohdi",
+   "id": "confinement",
+   "title": "Keeping the heat",
+   "left": [
+    {
+     "p": "**Energy confinement time** $\\tau_\\text{E}$: stored energy divided by lost power.",
+     "f": false
+    },
+    {
+     "p": "**What is $\\tau_\\text{E}$ here?**",
+     "f": false
+    },
+    {
+     "math": "\\tau_\\text{E} = \\frac{60\\,\\text{MJ}}{30\\,\\text{MW}} = 2\\,\\text{s}",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/confine",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "triple",
+   "title": "The triple product",
+   "left": [
+    {
+     "p": "**Ignition** of D–T fuel, near $T \\approx 14\\,\\text{keV}$:",
+     "f": false
+    },
+    {
+     "math": "nT\\tau_\\text{E} \\geq 3 \\cdot 10^{21}\\,\\text{keV}\\cdot\\text{s/m}^3",
+     "f": false
+    },
+    {
+     "p": "**Which $\\tau_\\text{E}$ is needed if $n = 1.0 \\cdot 10^{20}\\,\\text{m}^{-3}$ and $T = 15\\,\\text{keV}$?**",
+     "f": false
+    },
+    {
+     "answer": "$\\tau_\\text{E} \\geq 2.0\\,\\text{s}$",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/triple",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true,
+   "notes": "Lawson, a British engineer, worked out the condition in 1955. 1 keV corresponds to about 1.16 · 10⁷ K. At the same T, doubling n halves the τ needed."
+  },
+  {
+   "type": "sovella",
+   "id": "headline",
+   "title": "Judge the headline",
+   "left": [
+    {
+     "p": "”Fusion reactor will be hotter than the Sun, so it needs walls that survive 150 million degrees.”",
+     "f": false
+    },
+    {
+     "fig": "kalvo/p2",
+     "f": false
+    },
+    {
+     "p": "**What is right and what is wrong? Use $p = nkT$ and two numbers.**",
+     "f": false
+    },
+    {
+     "p": "Hotter, yes. But the plasma is thin and magnetic fields keep it off the walls.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "If the plasma touches the wall, it cools at once, but its stored energy can still damage the surface when lost suddenly. ITER: about 500 MW in 830 m³, about 0.6 MW/m³; the Sun's core only about 280 W/m³, yet the Sun's total power is 3.8 · 10²⁶ W."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the question",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**What do the four have in common?**",
+     "f": false
+    },
+    {
+     "p": "Each holds free ions and electrons: it is a plasma.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

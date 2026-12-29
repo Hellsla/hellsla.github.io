@@ -982,5 +982,12 @@
   "boltzmann-constant": {"en": "Boltzmann constant", "fi": "Boltzmannin vakio"},
   "independent-verification": {"en": "independent verification", "fi": "riippumaton varmistus"},
   "stellarator": {"en": "stellarator", "fi": "stellaraattori"},
-  "retarding-voltage": {"en": "retarding voltage", "fi": "jarrujännite"}
+  "retarding-voltage": {"en": "retarding voltage", "fi": "jarrujännite"},
+  "quasi-neutrality": {"en": "quasi-neutrality", "fi": "kvasineutraalius"},
+  "solar-wind": {"en": "solar wind", "fi": "aurinkotuuli"},
+  "auroral-oval": {"en": "auroral oval", "fi": "revontuliovaali"},
+  "number-density": {"en": "number density", "fi": "hiukkastiheys"},
+  "confinement-time": {"en": "energy confinement time", "fi": "energian koossapitoaika"},
+  "triple-product": {"en": "triple product", "fi": "kolmitulo"},
+  "ignition": {"en": "ignition", "fi": "syttyminen"}
 }

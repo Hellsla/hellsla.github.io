@@ -1,0 +1,404 @@
+{
+ "title": "Plasma: aineen neljäs olomuoto",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Aineen **neljäs olomuoto**",
+    "Paine: $p = nkT$",
+    "Fuusio: **kolmitulo**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Sama olomuoto, neljä paikkaa",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi revontulet, salama, Aurinko ja fuusiopolttoaine ovat samaa aineen olomuotoa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Revontulet",
+   "left": [
+    {
+     "p": "**Mikä saa revontulet hehkumaan?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Auringonvalo heijastuu jääkiteistä."
+      },
+      {
+       "text": "Nopeat elektronit avaruudesta osuvat yläilmakehään.",
+       "right": true
+      },
+      {
+       "text": "Hyvin kuuma ilma hehkuu kuin liekki."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Elektronit saavat ilman hehkumaan.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/aurora",
+     "f": false,
+     "credit": "Photo: WikiLucas00, CC BY-SA 4.0, via Wikimedia Commons"
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Kuumempi, mutta millainen paine?",
+   "left": [
+    {
+     "p": "ITERin plasma on noin kymmenen kertaa Auringon keskustaa kuumempaa. **Millainen sen paine on siihen verrattuna?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Noin kymmenkertainen."
+      },
+      {
+       "text": "Paljon pienempi, vain muutama ilmakehä.",
+       "right": true
+      },
+      {
+       "text": "Suunnilleen sama."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Plasma on hyvin harvaa.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/p2",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ionisation",
+   "title": "Kaasusta plasmaksi",
+   "left": [
+    {
+     "p": "**Ionisaatiossa** elektroni irtoaa: atomista tulee **ioni** ja vapaa elektroni.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/ionisation",
+     "f": false
+    },
+    {
+     "p": "Kuumennettaessa törmäykset kovenevat niin, että ne ionisoivat. **Plasma** on ioneja ja vapaita elektroneja.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "Vetyatomin ionisointiin tarvitaan vähintään 13,6 eV. Yhdysvaltalainen kemisti Irving Langmuir antoi plasmalle nimen 1928. Ytimet ja ionit ovat punaisia, elektronit sinisiä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "states",
+   "title": "Neljäs olomuoto",
+   "left": [
+    {
+     "fig": "kalvo/states",
+     "f": false
+    },
+    {
+     "p": "Plasma on **kvasineutraalia**: suuressa tilavuudessa on lähes yhtä paljon + ja - varausta. Se reagoi voimakkaasti **magneettikenttään**.",
+     "f": false
+    },
+    {
+     "p": "**Lähes neutraali: miksi se silti johtaa sähköä?**",
+     "f": false
+    },
+    {
+     "p": "Vapaat ionit ja elektronit voivat liikkua, ja liikkuvat varaukset muodostavat sähkövirran.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Jotkut tutkijat kutsuvat plasmaa aineen neljänneksi olomuodoksi kiinteän, nesteen ja kaasun jälkeen."
+  },
+  {
+   "type": "pohdi",
+   "id": "sort",
+   "title": "Onko se plasmaa?",
+   "left": [
+    {
+     "fig": "kalvo/sort",
+     "f": false
+    },
+    {
+     "p": "Vaaleanpunainen kehys: **plasmaa**. Niissä on paljon vapaita varauksia. Neonvalossa vain osa on ionisoitunut.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Huoneilma: törmäykset ovat aivan liian heikkoja irrottamaan elektroneja. Salama: noin 30 000 °C. Auringon ydin: noin 15,7 miljoonaa K. Jää: elektronit pysyvät sidottuina. Revontulikerroksessa kulkee omia sähkövirtoja. ITERin polttoaine: noin 150 miljoonaa K."
+  },
+  {
+   "type": "teoria",
+   "id": "aurora",
+   "title": "Mistä revontulet tulevat",
+   "left": [
+    {
+     "p": "Tähdet ovat plasmaa. Maassa sitä on harvoin: **salama**, noin $30\\,000\\,\\text{°C}$.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/solarwind",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/colours",
+     "f": false
+    },
+    {
+     "p": "**Revontuliovaalin** alla: Utsjoella noin 3 kirkkaana yönä neljästä, Helsingissä noin yhtenä yönä kuussa.",
+     "f": "g1"
+    }
+   ],
+   "cols": "c55",
+   "notes": "Suurin osa näkyvästä tavallisesta aineesta on plasmaa. Aurinkotuuli, Auringosta virtaava plasma, häiritsee Maan magneettikenttää; muutaman keV:n elektronit seuraavat kenttäviivoja alas ja ionisoivat tai virittävät ilmaa. Happi hehkuu vihreänä (557,7 nm) ja ylempänä punaisena, typpi sinisenä ja violettina. Ovaali on noin 2500 km:n päässä magneettisesta navasta. Lähde: Ilmatieteen laitos."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "pressure",
+   "title": "Plasman paine",
+   "left": [
+    {
+     "p": "**Hiukkastiheys** $n$: hiukkasia kuutiometrissä. Sekä ionit **että** elektronit työntävät, joten ne lasketaan yhteen.",
+     "f": false
+    },
+    {
+     "math": "p = nkT",
+     "f": "g1"
+    },
+    {
+     "p": "$k = 1{,}381 \\cdot 10^{-23}\\,\\text{J/K}$",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pressure",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "”Aurinkoa kuumempi” koskee lämpötilaa, ei painetta eikä tehoa. Auringon painovoima pitää tiheän plasman, noin 150 000 kg/m³, koossa miljardeja vuosia. Reaktorissa sellaista painovoimaa ei ole."
+  },
+  {
+   "type": "tulkitse",
+   "id": "compare",
+   "title": "Auringon ydin ja ITER",
+   "left": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    },
+    {
+     "p": "**Miten ne ovat samanlaisia ja miten erilaisia? Kummassa paine on suurempi?**",
+     "f": false
+    },
+    {
+     "p": "Molemmat ovat plasmaa. ITER on kuumempi mutta paljon harvempi, joten sen paine on paljon pienempi.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Luokan ilmassa on 2,5 · 10²⁵ molekyyliä kuutiometrissä, 250 000 kertaa enemmän kuin ITERissä ioneja."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Paine ITERissä",
+   "left": [
+    {
+     "p": "**Laske plasman paine ja vertaa sitä ilmanpaineeseen** $1{,}013 \\cdot 10^{5}\\,\\text{Pa}$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/box",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Ionit ja elektronit",
+   "left": [
+    {
+     "math": "p = (n_\\text{i} + n_\\text{e})kT = 2nkT",
+     "f": false
+    },
+    {
+     "math": "p = 2 \\cdot 1{,}0 \\cdot 10^{20} \\cdot 1{,}381 \\cdot 10^{-23} \\cdot 1{,}5 \\cdot 10^{8}\\,\\text{Pa}",
+     "f": "g1"
+    },
+    {
+     "math": "\\frac{p}{p_\\text{ilma}} = \\frac{4{,}14 \\cdot 10^{5}\\,\\text{Pa}}{1{,}013 \\cdot 10^{5}\\,\\text{Pa}} = 4{,}09",
+     "f": "g2"
+    },
+    {
+     "answer": "$p \\approx 4{,}1 \\cdot 10^{5}\\,\\text{Pa}$, noin neljä kertaa ilmanpaine",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/box",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Kaikki SI-yksiköissä, joten muunnoksia ei tarvita; J/m³ = Pa. Kaksi merkitsevää numeroa. Auringon ydin: noin 2,7 · 10¹⁶ Pa, noin 60 miljardia kertaa suurempi."
+  },
+  {
+   "type": "pohdi",
+   "id": "confinement",
+   "title": "Lämmön pitäminen",
+   "left": [
+    {
+     "p": "**Energian koossapitoaika** $\\tau_\\text{E}$: varastoitu energia jaettuna häviöteholla.",
+     "f": false
+    },
+    {
+     "p": "**Kuinka suuri $\\tau_\\text{E}$ on tässä?**",
+     "f": false
+    },
+    {
+     "math": "\\tau_\\text{E} = \\frac{60\\,\\text{MJ}}{30\\,\\text{MW}} = 2\\,\\text{s}",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/confine",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "triple",
+   "title": "Kolmitulo",
+   "left": [
+    {
+     "p": "D–T-polttoaineen **syttyminen**, kun $T \\approx 14\\,\\text{keV}$:",
+     "f": false
+    },
+    {
+     "math": "nT\\tau_\\text{E} \\geq 3 \\cdot 10^{21}\\,\\text{keV}\\cdot\\text{s/m}^3",
+     "f": false
+    },
+    {
+     "p": "**Mikä $\\tau_\\text{E}$ tarvitaan, kun $n = 1{,}0 \\cdot 10^{20}\\,\\text{m}^{-3}$ ja $T = 15\\,\\text{keV}$?**",
+     "f": false
+    },
+    {
+     "answer": "$\\tau_\\text{E} \\geq 2{,}0\\,\\text{s}$",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/triple",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true,
+   "notes": "Brittiläinen insinööri Lawson johti ehdon 1955. 1 keV vastaa noin 1,16 · 10⁷ K:n lämpötilaa. Samassa lämpötilassa tiheyden kaksinkertaistaminen puolittaa tarvittavan ajan τ."
+  },
+  {
+   "type": "sovella",
+   "id": "headline",
+   "title": "Arvioi otsikko",
+   "left": [
+    {
+     "p": "”Fuusioreaktorista tulee Aurinkoa kuumempi, joten sen seinien on kestettävä 150 miljoonaa astetta.”",
+     "f": false
+    },
+    {
+     "fig": "kalvo/p2",
+     "f": false
+    },
+    {
+     "p": "**Mikä on oikein ja mikä väärin? Käytä kaavaa $p = nkT$ ja kahta lukuarvoa.**",
+     "f": false
+    },
+    {
+     "p": "Kuumempi kyllä. Plasma on kuitenkin harvaa, ja magneettikentät pitävät sen irti seinistä.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Jos plasma koskettaa seinää, se jäähtyy heti, mutta äkillisesti vapautuva energia voi silti vaurioittaa pintaa. ITER: noin 500 MW tilavuudessa 830 m³, noin 0,6 MW/m³; Auringon ytimessä vain noin 280 W/m³, mutta Auringon kokonaisteho on 3,8 · 10²⁶ W."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Takaisin kysymykseen",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Mitä yhteistä näillä neljällä on?**",
+     "f": false
+    },
+    {
+     "p": "Jokaisessa on vapaita ioneja ja elektroneja: ne ovat plasmaa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}
