@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "contribution": "Kemian ensimmäinen laskuluku. Hiukkaset lasketaan punnitsemalla. Moolimassa yhdistää massan, ainemäärän ja lukumäärän.",
+  "learn": [
+    "laskemaan yhdisteen moolimassan kaavasta.",
+    "muuntamaan massan ainemääräksi ja takaisin.",
+    "arvioimaan, montako hiukkasta näytteessä on."
+  ],
+  "prior": [
+    "Atomin rakenne ja atomimassa (luku *Atomin rakenne ja elektronikuorimalli*)",
+    "Alkuaineen merkit ja jaksollinen järjestelmä (luku *Jaksollinen järjestelmä kemiallisen päättelyn apuna*)",
+    "Puhdas aine, alkuaine ja yhdiste (luku *Puhtaat aineet ja seokset*)",
+    "Ioni on atomi tai atomiryhmä. Sillä on sähkövaraus (yläkoulu)",
+    "Suure ja yksikkö sekä kymmenpotenssit (yläkoulu)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "Riisipussissa on tuhansia jyviä. Vesilasissa on molekyylejä paljon enemmän. Molekyylejä ei voi nähdä, ei yhtäkään.",
+      "question": "Miten määrän voi saada selville, jos ei laske yksi kerrallaan?"
+    },
+    {
+      "id": "pr-riisi",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Kertaa: määrä massasta",
+      "prompt": "Punnitset $100$ riisinjyvää. Ne painavat $2{,}5\\,\\text{g}$. Pussissa on $1{,}0\\,\\text{kg}$ riisiä. Kuinka monta jyvää pussissa on noin?",
+      "choices": [
+        {
+          "text": "Noin $4000$ jyvää.",
+          "feedback": "Tarkista yksiköt: $1{,}0\\,\\text{kg} = 1000\\,\\text{g}$. Siinä on $400$ kertaa $2{,}5\\,\\text{g}$. Jyviä on $400 \\cdot 100 = 40\\,000$."
+        },
+        {
+          "text": "Noin $40\\,000$ jyvää.",
+          "feedback": "Juuri näin. $1000\\,\\text{g} : 2{,}5\\,\\text{g} = 400$ erää, ja jokaisessa erässä on sata jyvää. Jyviä on $40\\,000$. Määrä saatiin punnitsemalla.",
+          "correct": true
+        },
+        {
+          "text": "Noin $400\\,000$ jyvää.",
+          "feedback": "Sadan jyvän eriä on $1000\\,\\text{g} : 2{,}5\\,\\text{g} = 400$. Siksi jyviä on $400 \\cdot 100 = 40\\,000$."
+        },
+        {
+          "text": "Noin $2500$ jyvää.",
+          "feedback": "$2500$ on $1000 \\cdot 2{,}5$. Jaa massa sadan jyvän massalla: $1000\\,\\text{g} : 2{,}5\\,\\text{g} = 400$ erää."
+        }
+      ]
+    },
+    {
+      "id": "pr-kaava",
+      "stage": "herata",
+      "type": "choice",
+      "optional": true,
+      "title": "Kertaa yläkoulusta: kaava",
+      "prompt": "Mitä kaava $\\ce{H2O}$ kertoo yhdestä vesimolekyylistä?",
+      "choices": [
+        {
+          "text": "Siinä on kaksi vetyatomia ja yksi happiatomi.",
+          "feedback": "Juuri näin. Pieni numero 2 (alaindeksi) kuuluu vedylle. Hapella ei ole alaindeksiä, koska happiatomeja on yksi.",
+          "correct": true
+        },
+        {
+          "text": "Siinä on yksi vetyatomi ja kaksi happiatomia.",
+          "feedback": "Alaindeksi kirjoitetaan sen alkuaineen jälkeen, jota se koskee. Tässä 2 kuuluu vedylle."
+        },
+        {
+          "text": "Siinä on kaksi vesimolekyyliä yhdistyneinä.",
+          "feedback": "Kaava kuvaa yhtä molekyyliä. Kaavan eteen kirjoitettu luku (kerroin) kertoisi, montako molekyyliä on."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: sama massa",
+      "prompt": "Sinulla on $10\\,\\text{g}$ alumiinia $\\ce{Al}$ ja $10\\,\\text{g}$ rautaa $\\ce{Fe}$. Kummassa näytteessä on enemmän atomeja?",
+      "justify": true,
+      "reveal": {
+        "after": "exp-1",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "Alumiininäytteessä on enemmän atomeja.",
+          "feedback": "Vertaa alumiinin ja raudan lukemia simulaatiossa: alumiiniatomeja on enemmän. Yksi alumiiniatomi on kevyempi. Siksi samaan massaan mahtuu enemmän atomeja.",
+          "correct": true
+        },
+        {
+          "text": "Rautanäytteessä on enemmän atomeja.",
+          "feedback": "Vertaa alumiinin ja raudan lukemia simulaatiossa: atomeja on enemmän alumiinissa. Raskas atomi ei lisää atomien määrää. Samaan massaan mahtuu sitä vähemmän."
+        },
+        {
+          "text": "Näytteissä on yhtä monta atomia.",
+          "feedback": "Massa on sama. Atomit eivät kuitenkaan paina yhtä paljon. Siksi lukumäärät ovat erilaiset. Vertaa alumiinin ja raudan lukemia simulaatiossa."
+        },
+        {
+          "text": "Näytteiden koko ratkaisee atomien määrän.",
+          "feedback": "Kun massa on sama, raudan tilavuus on pienempi kuin alumiinin. Atomien lukumäärän ratkaisee silti massa jaettuna atomin massalla, ei tilavuus."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Kaksi vaakaa. Valitse aineet ja vertaa. Pisteet ovat malli hiukkasista.",
+      "howto": "Valitse kummallekin vaa'alle aine. *Vertailu* päättää, onko näytteillä sama massa vai sama ainemäärä. Säädä sitten massaa tai ainemäärää liukusäätimellä.",
+      "model": "Hiukkaset on piirretty mallina. Yksi piste vastaa $10^{22}$ hiukkasta molemmilla vaaoilla. Pisteet eivät ole mittakaavassa. Ne eivät myöskään näytä, miten hiukkaset ovat aineessa. Atomimassat ovat jaksollisen järjestelmän arvoja. Aineet oletetaan puhtaiksi.",
+      "calc": "Ainemäärä on $n = \\dfrac{m}{M}$ ja hiukkasten lukumäärä $N = n N_\\mathrm{A}$, missä $N_\\mathrm{A} = 6{,}022 \\cdot 10^{23}\\,\\text{1/mol}$. Sama ainemäärä -vertailussa massa lasketaan $m = nM$."
+    },
+    {
+      "id": "exp-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe 1: sama massa, eri aineet",
+      "intro": "Testaa ennustettasi. Ainemäärä kertoo hiukkasten lukumäärän mooleina (mol). Massa on $10\\,\\text{g}$. Oikealla vaa'alla on vettä. Vaihda vasemman vaa'an ainetta. Kirjaa ainakin alumiini ja rauta.",
+      "initial": {
+        "tila": "m",
+        "m": 10,
+        "aine": "Al",
+        "aine2": "H2O"
+      },
+      "locked": [
+        "tila",
+        "m",
+        "aine2"
+      ],
+      "vary": "aine",
+      "units": {
+        "m": "g"
+      },
+      "names": {
+        "tila": "vertailu",
+        "aine": "vasemman vaa'an aine",
+        "aine2": "oikean vaa'an aine",
+        "m": "massa"
+      },
+      "values": {
+        "tila": {
+          "m": "sama massa"
+        },
+        "aine": {
+          "Al": "alumiini",
+          "Fe": "rauta",
+          "H2O": "vesi",
+          "NaCl": "ruokasuola"
+        },
+        "aine2": {
+          "H2O": "vesi"
+        }
+      },
+      "measure": [
+        {
+          "key": "n",
+          "label": "n (mol)",
+          "decimals": 3
+        },
+        {
+          "key": "N23",
+          "label": "$N$ $(10^{23})$",
+          "decimals": 2
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe 2: sama ainemäärä, eri massat",
+      "intro": "Nyt kummallakin vaa'alla on $0{,}50\\,\\text{mol}$. Vaihda vasemman vaa'an ainetta ja kirjaa massa. Katso, montako pistettä kummallakin vaa'alla on.",
+      "initial": {
+        "tila": "n",
+        "n": 0.5,
+        "aine": "H2O",
+        "aine2": "NaCl"
+      },
+      "locked": [
+        "tila",
+        "n",
+        "aine2"
+      ],
+      "vary": "aine",
+      "units": {
+        "n": "mol"
+      },
+      "names": {
+        "tila": "vertailu",
+        "aine": "vasemman vaa'an aine",
+        "aine2": "oikean vaa'an aine",
+        "n": "ainemäärä"
+      },
+      "values": {
+        "tila": {
+          "n": "sama ainemäärä"
+        },
+        "aine": {
+          "Al": "alumiini",
+          "Fe": "rauta",
+          "H2O": "vesi",
+          "NaCl": "ruokasuola"
+        },
+        "aine2": {
+          "NaCl": "ruokasuola"
+        }
+      },
+      "measure": [
+        {
+          "key": "m",
+          "label": "m (g)",
+          "decimals": 2
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-1",
+        "exp-2"
+      ],
+      "title": "Johtopäätös",
+      "prompt": "Kirjoita kaksi tai kolme lausetta. Mitä taulukoistasi voi päätellä massan, ainemäärän ja hiukkasten lukumäärän yhteydestä?",
+      "model": "Kun massa oli sama, ainemäärä ja hiukkasten lukumäärä riippuivat aineesta. Kevyempien hiukkasten aineessa hiukkasia oli enemmän. Kun ainemäärä oli sama, hiukkasia oli yhtä monta. Massat olivat kuitenkin erilaiset moolimassan mukaan. Massa ja lukumäärä liittyvät toisiinsa moolimassan kautta. Lukemat ovat simulaation laskemia mallin arvoja.",
+      "criteria": [
+        "Vertasin ainemäärää tai lukumäärää, kun massa pysyi samana.",
+        "Vertasin massoja, kun ainemäärä pysyi samana.",
+        "Mainitsin, että hiukkasen massa (moolimassa) selittää eron."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Palaa ennusteeseesi",
+      "prompt": "Vertaa ennustettasi simulaation lukemiin ja teoriaan. Miten vastaisit nyt alun kysymykseen veden molekyyleistä?",
+      "predictions": [
+        "pred-1"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Etsi virhe",
+      "prompt": "Opiskelija laskee alumiinihydroksidin $\\ce{Al(OH)3}$ moolimassan näin. Missä on virhe? $$\\begin{aligned} M &= 26{,}98\\,\\text{g/mol} + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 43{,}99\\,\\text{g/mol} \\end{aligned}$$",
+      "choices": [
+        {
+          "text": "Sulkujen alaindeksi 3 jäi huomioimatta.",
+          "feedback": "Oikein. Sulkujen jälkeinen alaindeksi koskee sekä happea että vetyä. Siksi $$\\begin{aligned} M &= 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 17{,}008\\,\\text{g/mol} \\\\ &\\approx 78{,}00\\,\\text{g/mol} \\end{aligned}$$.",
+          "correct": true
+        },
+        {
+          "text": "Alumiinin moolimassa pitää kertoa kolmella.",
+          "feedback": "Kaavassa on yksi alumiiniatomi. Alaindeksi 3 on sulkujen jälkeen. Se koskee vain sulkujen sisällä olevia atomeja."
+        },
+        {
+          "text": "Moolimassat olisi pitänyt kertoa keskenään.",
+          "feedback": "Yhdisteen moolimassa on atomien moolimassojen summa, ei tulo."
+        },
+        {
+          "text": "Yksikön pitäisi olla mol, ei g/mol.",
+          "feedback": "Moolimassa on yhden moolin massa. Siksi yksikkö g/mol on oikea. Virhe on atomien määrässä."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Takaisin vaakaan",
+      "prompt": "Tarvitset $0{,}150\\,\\text{mol}$ ruokasuolaa $\\ce{NaCl}$. Kuinka monta grammaa punnitset?",
+      "answer": 8.77,
+      "unit": "g",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitä suuretta kysytään? Mitkä suureet tunnetaan? Katso kaavaa $n = m/M$.",
+        "Ratkaise massa: $m = n M$.",
+        "Laske ensin $M(\\ce{NaCl}) = M(\\ce{Na}) + M(\\ce{Cl})$ jaksollisen järjestelmän arvoilla."
+      ],
+      "mistakes": [
+        {
+          "value": 0.00257,
+          "feedback": "Jaoit ainemäärän moolimassalla. Massa saadaan kertomalla: $m = nM$."
+        },
+        {
+          "value": 3.45,
+          "feedback": "Käytit vain natriumin moolimassaa. Kaavayksikössä on myös kloori."
+        }
+      ],
+      "solution": "**Annettu:** $n = 0{,}150\\,\\text{mol}$, ruokasuola $\\ce{NaCl}$; taulukosta $M(\\ce{Na}) = 22{,}99\\,\\text{g/mol}$ ja $M(\\ce{Cl}) = 35{,}45\\,\\text{g/mol}$\n\n**Kysytty:** massa $m$ grammoina\n\n**Periaate:** Moolimassa kertoo yhden moolin massan, joten ainemäärä ja moolimassa määräävät massan. Ruokasuola on puhdas aine, jonka kaavayksikkö on $\\ce{NaCl}$.\n\n**Kaava:** $n = \\dfrac{m}{M}$, joten $m = nM$\n\n**Muunnokset:** Ei tarvita: moolimassa on yksikössä $\\text{g/mol}$, joten massa saadaan grammoina.\n\n**Sijoitus:** $M = 22{,}99\\,\\text{g/mol} + 35{,}45\\,\\text{g/mol} = 58{,}44\\,\\text{g/mol}$ ja $m = 0{,}150\\,\\text{mol} \\cdot 58{,}44\\,\\text{g/mol} = 8{,}766\\,\\text{g}$\n\n**Vastaus:** $8{,}77\\,\\text{g}$, kolme merkitsevää numeroa kuten ainemäärässä.\n\n**Järkevyys:** $0{,}15$ moolia on noin seitsemäsosa moolista, ja seitsemäsosa $58\\,\\text{g}$:sta on runsaat $8\\,\\text{g}$."
+    },
+    {
+      "id": "koti",
+      "stage": "sovella",
+      "type": "explain",
+      "optional": true,
+      "title": "Kotitutkimus: vesi ja sokeri",
+      "prompt": "Punnitse talousvaa'alla desilitra vettä ja desilitra sokeria eri astioissa. Vähennä astian massa. Mitään ei kuumenneta, sekoiteta eikä maisteta. Laske kummankin ainemäärä ja molekyylien lukumäärä. Sokeri on sakkaroosia $\\ce{C12H22O11}$. Vertaa massojen suhdetta molekyylien lukumäärien suhteeseen. Selitä, miksi ne eroavat.",
+      "model": "Esimerkki: vettä on $100\\,\\text{g}$ ja sokeria $85\\,\\text{g}$. Veden ainemäärä saadaan jakamalla massa moolimassalla. Se on noin $5{,}55\\,\\text{mol}$ eli noin $3{,}3 \\cdot 10^{24}$ molekyyliä. Sokerin ainemäärä on noin $0{,}25\\,\\text{mol}$ eli noin $1{,}5 \\cdot 10^{23}$ molekyyliä. Massojen suhde on vain noin $1{,}2$. Molekyylien suhde on noin $22$, koska sakkaroosimolekyyli on paljon raskaampi kuin vesimolekyyli. Sokerirakeiden väliin jää ilmaa, mutta punnittu massa on silti oikea.",
+      "criteria": [
+        "Laskin kummankin ainemäärän punnitsemistani massoista ja moolimassoista.",
+        "Vertasin massojen ja molekyylien lukumäärien suhteita.",
+        "Selitin eron molekyylien massoilla."
+      ]
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises",
+      "text": "Käytä teorian taulukon moolimassoja ja arvoa $N_\\mathrm{A} = 6{,}022 \\cdot 10^{23}\\,\\text{1/mol}$."
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Käsite",
+      "prompt": "Näytteessä on $1\\,\\text{mol}$ happikaasua $\\ce{O2}$. Mikä väite pitää paikkansa?",
+      "choices": [
+        {
+          "text": "Näytteessä on $6{,}022 \\cdot 10^{23}$ happiatomia.",
+          "feedback": "$1\\,\\text{mol}$ happikaasua sisältää $6{,}022 \\cdot 10^{23}$ molekyyliä, ja jokaisessa on kaksi atomia."
+        },
+        {
+          "text": "Näytteessä on $1{,}2 \\cdot 10^{24}$ happiatomia.",
+          "feedback": "Oikein. Molekyylejä on $6{,}022 \\cdot 10^{23}$ ja kussakin kaksi atomia, eli atomeja on noin $1{,}2 \\cdot 10^{24}$.",
+          "correct": true
+        },
+        {
+          "text": "Näytteen massa on $16{,}00\\,\\text{g}$.",
+          "feedback": "$16{,}00\\,\\text{g}$ on happiatomimoolin massa, koska happiatomien moolimassa on $16{,}00\\,\\text{g/mol}$. Kaasussa on $\\ce{O2}$-molekyylejä, joten massa on $32{,}00\\,\\text{g}$."
+        },
+        {
+          "text": "Näytteessä on $6{,}022 \\cdot 10^{23}$ elektronia.",
+          "feedback": "Mooli ei kerro elektronien määrää. Se kertoo laskettujen hiukkasten määrän. Tässä lasketaan molekyylejä."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Vetyatomit",
+      "prompt": "Ammoniakin kaava on $\\ce{NH3}$. Kuinka monta vetyatomia on $3{,}4\\,\\text{g}$:ssa ammoniakkia?",
+      "answer": 3.6e+23,
+      "unit": "",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 1.2e+23,
+          "feedback": "Tämä on ammoniakkimolekyylien lukumäärä. Jokaisessa molekyylissä on kolme vetyatomia."
+        },
+        {
+          "value": 0.6,
+          "feedback": "Tämä on vetyatomien ainemäärä mooleina. Lukumäärä saadaan kertomalla vielä Avogadron vakiolla."
+        }
+      ],
+      "solution": "**Annettu:** ammoniakki $\\ce{NH3}$, $m = 3{,}4\\,\\text{g}$; taulukosta $M(\\ce{N}) = 14{,}01\\,\\text{g/mol}$, $M(\\ce{H}) = 1{,}008\\,\\text{g/mol}$\n\n**Kysytty:** vetyatomien lukumäärä $N_\\mathrm{H}$\n\n**Periaate:** Massasta saadaan molekyylien ainemäärä, ja jokaisessa $\\ce{NH3}$-molekyylissä on kolme vetyatomia.\n\n**Kaava:** $n = \\dfrac{m}{M}$ ja $N_\\mathrm{H} = n \\cdot 3 N_\\mathrm{A} = \\dfrac{m}{M} \\cdot 3 N_\\mathrm{A}$\n\n**Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\\text{g/mol}$.\n\n**Sijoitus:** $M = 14{,}01\\,\\text{g/mol} + 3 \\cdot 1{,}008\\,\\text{g/mol} = 17{,}034\\,\\text{g/mol}$ ja $N_\\mathrm{H} = \\dfrac{3 \\cdot 3{,}4\\,\\text{g} \\cdot 6{,}022 \\cdot 10^{23}\\,\\text{1/mol}}{17{,}034\\,\\text{g/mol}} = 3{,}61 \\cdot 10^{23}$\n\n**Vastaus:** $3{,}6 \\cdot 10^{23}$ vetyatomia, kaksi merkitsevää numeroa kuten massassa.\n\n**Järkevyys:** $3{,}4\\,\\text{g}$ on noin viidesosa ammoniakin moolimassasta $17\\,\\text{g/mol}$, joten molekyylejä on noin $0{,}2\\,\\text{mol}$ ja vetyatomeja noin $0{,}6\\,\\text{mol}$ eli $3{,}6 \\cdot 10^{23}$."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Ruokasuola",
+      "prompt": "Ruokasuolassa ei sanota olevan $\\ce{NaCl}$-molekyylejä. Selitä, miksi. Mitä $1\\,\\text{mol}$ $\\ce{NaCl}$:a sisältää?",
+      "model": "Ruokasuola on ioniyhdiste. $\\ce{Na+}$- ja $\\ce{Cl-}$-ionit muodostavat hilan. Mikään ionipari ei ole erillinen molekyyli. Kaava $\\ce{NaCl}$ kertoo ionien suhteen. Sitä sanotaan kaavayksiköksi. $1\\,\\text{mol}$ $\\ce{NaCl}$:a sisältää $1\\,\\text{mol}$ kaavayksiköitä eli $1\\,\\text{mol}$ $\\ce{Na+}$-ioneja ja $1\\,\\text{mol}$ $\\ce{Cl-}$-ioneja.",
+      "criteria": [
+        "Kerroin, että ionit muodostavat hilan eikä erillisiä molekyylejä ole.",
+        "Käytin termiä kaavayksikkö tai kerroin ionien suhteen.",
+        "Nimesin, montako moolia kumpaakin ionia on."
+      ]
+    }
+  ]
+}

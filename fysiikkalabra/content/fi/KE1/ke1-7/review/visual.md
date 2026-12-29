@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b19d173c653e7bfa
+CONTENT-HASH: bcfba896284f2e88
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-4 (moolimassa-osat) — Ca²⁺ is labelled both inside the circle and below it — drop one.
-- [Minor] fig-4 — "2 H: 2,016 g/mol" can read as a division — write "vety (2 H) 2,016 g/mol".
-- [Minor] theory-1280-3, NaCl photo — floats beside "Sama massa, eri määrä atomeja" (Al and Fe) — move it up, after "Mitä hiukkasia lasketaan".
+- [Minor] theory (carried from round 1, unchanged) — the silicon sphere photo separates the pair/dozen/mole figure from its paragraph — place it after the $\ce{O2}$ paragraph and figure.
 
 ## Checked
-- Delta. Previous Critical (fig-4) fixed: one Ca²⁺ and two OH⁻, no parentheses or subscript.
-- fig-4-390; theory-1280-1, 2, 3 (sphere, sugar photos and captions; NaCl photo partly).
-- open-tarkista-1280-2 (NH₃ solution with units, aligned); contact-5.
-- "Etsi virhe" units change judged from the diff (layout checks pass).
+- Delta, round 2: open-tarkista-1280-2 and the inquiry.json diff.
+- "0,2 mol" and "0,6 mol" now render inside maths, upright with a thin space; lines wrap cleanly, nothing clipped.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

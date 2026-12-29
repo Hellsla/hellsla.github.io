@@ -190,7 +190,7 @@ A: $m_\mathrm{Fe} = \dfrac{100\,\text{mg}}{151{,}91\,\text{g/mol}} \cdot 55{,}85
 
 B: hiiltä on $4$, vetyä $2$ ja happea $4$ atomia.
 
-B: $$\begin{aligned} M(\ce{C4H2O4}) &= 48{,}04\,\text{g/mol} \\ &\quad + 2{,}016\,\text{g/mol} \\ &\quad + 64{,}00\,\text{g/mol} \\ &= 114{,}06\,\text{g/mol} \end{aligned}$$
+B: $$\begin{aligned} M(\ce{C4H2O4}) &= 48{,}04\,\text{g/mol} \\ &\quad + 2{,}016\,\text{g/mol} \\ &\quad + 64{,}00\,\text{g/mol} \\[4pt] &= 114{,}06\,\text{g/mol} \end{aligned}$$
 
 B: $M = 55{,}85\,\text{g/mol} + 114{,}06\,\text{g/mol} = 169{,}91\,\text{g/mol}$
 

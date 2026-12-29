@@ -66,6 +66,8 @@ Kemiassa hiukkaset lasketaan suurina erinä. Erän koko on sovittu, aivan kuten 
 
 **Yksi mooli** ($1\,\text{mol}$) sisältää $6{,}022 \cdot 10^{23}$ hiukkasta. Hiukkasten lukumäärä moolia kohti on Avogadron vakio, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$. **Ainemäärä** $n$ kertoo, kuinka monta moolia näytteessä on hiukkasia.
 
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo, jollaisten avulla Avogadron vakio määritettiin: atomien lukumäärä saadaan pallon tilavuudesta ja atomien välimatkoista kiteessä, ainemäärä massasta.</figcaption></figure>
+
 Ainemäärän yhteydessä sanotaan aina, mitä hiukkasia lasketaan. $1\,\text{mol}$ happiatomeja $\ce{O}$ on eri asia kuin $1\,\text{mol}$ happimolekyylejä $\ce{O2}$: molekyyleissä atomeja on kaksinkertainen määrä.
 
 <svg data-fig="maarat" viewBox="0 0 600 330" role="img" aria-label="Kolme sovittua määrää rinnakkain: pari on kaksi esinettä, tusina on kaksitoista (kananmunakennossa on 12 munaa) ja mooli on 6,022 kertaa kymmenen potenssiin 23 hiukkasta. Moolin astiaan piirretyt pisteet ovat vain esimerkki, eivät tarkka lukumäärä." style="max-width:100%;font-size:24px">
@@ -219,8 +221,6 @@ Ainemäärän yhteydessä sanotaan aina, mitä hiukkasia lasketaan. $1\,\text{mo
   <foreignObject x="405" y="279.5" width="190" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6{,}022 \cdot 10^{23}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo, jollaisten avulla Avogadron vakio määritettiin: atomien lukumäärä saadaan pallon tilavuudesta ja atomien välimatkoista kiteessä, ainemäärä massasta.</figcaption></figure>
-
 
 ## Kaava: Ainemäärä ja moolimassa
 
@@ -326,11 +326,10 @@ Yhdisteen moolimassa on sen atomien moolimassojen summa. Alaindeksi kertoo, mont
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-7-sugar-crystals.webp" alt="Valkoisia, höyhenmäisiä sokerikiteitä vesikalvossa pyöreän metallirenkaan sisällä."><figcaption>Sokerikiteitä vesikalvossa kansainvälisellä avaruusasemalla.</figcaption></figure>
 
-Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja. Kalsiumhydroksidissa $\ce{Ca(OH)2}$ on yksi $\ce{Ca}$, kaksi $\ce{O}$ ja kaksi $\ce{H}$, joten sen moolimassa on $74{,}10\,\text{g/mol}$. Kidevettä sisältävässä aineessa, kuten $\ce{CuSO4.5H2O}$, myös kidevesi lasketaan mukaan.
+Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja. Kalsiumhydroksidissa $\ce{Ca(OH)2}$ on yksi $\ce{Ca}$, kaksi $\ce{O}$ ja kaksi $\ce{H}$, joten sen moolimassa on $74{,}10\,\text{g/mol}$. Kidevettä sisältävässä aineessa, kuten $\ce{CuSO4.5H2O}$, myös kidevesi lasketaan mukaan. Merkintä $\ce{CuSO4.5H2O}$ tarkoittaa, että yhtä $\ce{CuSO4}$-kaavayksikköä kohti on viisi vesimolekyyliä.
 
 <svg data-fig="moolimassa-osat" viewBox="0 0 600 414" role="img" aria-label="Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol." style="max-width:100%;font-size:24px">
-  <circle cx="300" cy="80" r="46" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
-  <foreignObject x="260" y="64.5" width="80" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#ffffff">$\mathrm{Ca}^{2+}$</div></foreignObject>
+  <circle cx="300" cy="80" r="25" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
   <circle cx="216" cy="80" r="34" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
   <circle cx="174.5" cy="56" r="20.4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="194" y="63" width="44" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#ffffff">$\mathrm{O}$</div></foreignObject>
@@ -341,7 +340,8 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <foreignObject x="362" y="63" width="44" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px;color:#ffffff">$\mathrm{O}$</div></foreignObject>
   <foreignObject x="408.5" y="41.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
   <foreignObject x="344" y="130.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{OH}^-$</div></foreignObject>
-  <foreignObject x="260" y="133.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}^{2+}$</div></foreignObject>
+  <foreignObject x="260" y="130.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}^{2+}$</div></foreignObject>
+  <foreignObject x="60" y="159.5" width="480" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ionimalli, ei mittakaavassa}$</div></foreignObject>
   <rect x="40" y="196" width="281.5" height="56" fill="#2b8a3e" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="321.5" y="196" width="224.5" height="56" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
   <rect x="546" y="196" width="14" height="56" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
@@ -350,7 +350,7 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
   <line x1="553" y1="252" x2="553" y2="310" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="80.5" y="273.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40{,}08\,\text{g/mol}$</div></foreignObject>
   <foreignObject x="329.5" y="273.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$32{,}00\,\text{g/mol}$</div></foreignObject>
-  <foreignObject x="345" y="311.5" width="250" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2\,\mathrm{H}\colon\ 2{,}016\,\text{g/mol}$</div></foreignObject>
+  <foreignObject x="280" y="311.5" width="320" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vety } (2\,\mathrm{H})\text{: } 2{,}016\,\text{g/mol}$</div></foreignObject>
   <line x1="40" y1="362" x2="560" y2="362" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="40" y1="354" x2="40" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <line x1="560" y1="354" x2="560" y2="370" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -650,6 +650,8 @@ Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.
 
 Hiukkasen laji riippuu aineesta. Heliumissa lasketaan atomeja ja vedessä molekyylejä. Ioniyhdisteessä, kuten ruokasuolassa $\ce{NaCl}$, ei ole molekyylejä, vaan ionit muodostavat hilan. Silloin lasketaan **kaavayksiköitä**: yksi $\ce{NaCl}$-kaavayksikkö on yksi $\ce{Na+}$- ja yksi $\ce{Cl-}$-ioni.
 
+<figure class="unit-photo"><img src="pics/ke1/ke1-7-nacl-crystals.webp" alt="Värittömiä, neliömäisiä ja pyramidimaisia ruokasuolakiteitä vesikalvossa metallirenkaan sisällä tummalla taustalla."><figcaption>Natriumkloridikiteitä vesikalvossa kansainvälisellä avaruusasemalla. Kiteen ionihilassa ei ole erillisiä $\ce{NaCl}$-molekyylejä.</figcaption></figure>
+
 <svg data-fig="hiukkaset" viewBox="0 0 600 356" role="img" aria-label="Mitä hiukkasia lasketaan, malli, ei mittakaavassa: heliumissa yksittäisiä atomeja, vedessä molekyylejä ja ruokasuolassa natrium- ja kloridi-ionien hila, jossa yksi natriumioni ja yksi kloridi-ioni muodostavat kaavayksikön." style="max-width:100%;font-size:24px">
   <line x1="200" y1="20" x2="200" y2="300" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <line x1="400" y1="20" x2="400" y2="300" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
@@ -713,8 +715,6 @@ Hiukkasen laji riippuu aineesta. Heliumissa lasketaan atomeja ja vedessä moleky
   <foreignObject x="170" y="315.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ei mittakaavassa}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/ke1/ke1-7-nacl-crystals.webp" alt="Värittömiä, neliömäisiä ja pyramidimaisia ruokasuolakiteitä vesikalvossa metallirenkaan sisällä tummalla taustalla."><figcaption>Natriumkloridikiteitä vesikalvossa kansainvälisellä avaruusasemalla. Kiteen ionihilassa ei ole erillisiä $\ce{NaCl}$-molekyylejä.</figcaption></figure>
-
 ### Sama massa, eri määrä atomeja
 
 Kun massa on sama, ainemäärä $n = m/M$ on sitä suurempi, mitä pienempi moolimassa on. Alumiinin moolimassa on $26{,}98\,\text{g/mol}$ ja raudan $55{,}85\,\text{g/mol}$. Siksi $10\,\text{g}$:ssa alumiinia on noin kaksinkertainen määrä atomeja $10\,\text{g}$:aan rautaa verrattuna.
@@ -774,7 +774,7 @@ Kun massa on sama, ainemäärä $n = m/M$ on sitä suurempi, mitä pienempi mool
 
 ## Esimerkki
 
-Lasillisen veden massa vaa'alla on $250\,\text{g}$. Kuinka suuri on veden ainemäärä, ja kuinka monta vesimolekyyliä lasissa on?
+Vaa'alla olevassa lasissa on $250\,\text{g}$ vettä. Kuinka suuri on veden ainemäärä, ja kuinka monta vesimolekyyliä lasissa on?
 
 <!-- vaihe -->
 

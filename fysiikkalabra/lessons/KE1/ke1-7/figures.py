@@ -185,21 +185,17 @@ def oh_group(f, x, y, r, side=1):
     f.tex(hx, y - 0.7 * r, r"\mathrm{H}", "middle", size=24, w=34)
 
 
-def ca_ion(f, x, y, r):
-    f.circle(x, y, r, GOOD, INK, 2.5)
-    f.tex(x, y, r"\mathrm{Ca}^{2+}", "middle", WHITE, size=26, w=80)
-
-
 def moolimassa_osat():
     """Theory: the molar mass of Ca(OH)2 is built from its atoms; the bar is to scale."""
     f = Fig("ke17-osat", 414, "Kalsiumhydroksidin yksi kaavayksikkö, Ca(OH)2: yksi kalsiumioni ja kaksi hydroksidi-ionia, joissa "
             "kummassakin on happiatomi ja vetyatomi. Alla mittakaavassa piirretty palkki näyttää, miten moolimassa 74,10 g/mol "
             "koostuu: kalsium 40,08, kaksi happiatomia 32,00 ja kaksi vetyatomia 2,016 g/mol.")
-    ca_ion(f, 300, 80, 46)
+    f.circle(300, 80, 25, GOOD, INK, 2.5)
     for x, side in ((216, -1), (384, 1)):
         oh_group(f, x, 80, 34, side)
         f.tex(x, 145, r"\mathrm{OH}^-", "middle", w=80)
-    f.tex(300, 148, r"\mathrm{Ca}^{2+}", "middle", w=80)
+    f.tex(300, 145, r"\mathrm{Ca}^{2+}", "middle", w=80)
+    f.tex(300, 174, r"\text{ionimalli, ei mittakaavassa}", "middle", MUTED, size=24, w=480)
     x0, k = 40.0, 520 / 74.096
     w_ca, w_o, w_h = 40.08 * k, 32.00 * k, 2.016 * k
     f.rect(x0, 196, w_ca, 56, GOOD, INK, 2.5)
@@ -210,7 +206,7 @@ def moolimassa_osat():
     f.line(x0 + w_ca + w_o + w_h / 2, 252, x0 + w_ca + w_o + w_h / 2, 310, INK, 2)
     f.tex(x0 + w_ca / 2, 288, r"40{,}08\,\text{g/mol}", "middle", w=200)
     f.tex(x0 + w_ca + w_o / 2 - 14, 288, r"32{,}00\,\text{g/mol}", "middle", w=180)
-    f.tex(470, 326, r"2\,\mathrm{H}\colon\ 2{,}016\,\text{g/mol}", "middle", w=250)
+    f.tex(440, 326, r"\text{vety } (2\,\mathrm{H})\text{: } 2{,}016\,\text{g/mol}", "middle", w=320)
     f.line(x0, 362, x0 + 520, 362, INK, 2.5); f.line(x0, 354, x0, 370, INK, 2.5); f.line(x0 + 520, 354, x0 + 520, 370, INK, 2.5)
     f.tex(300, 392, r"M \approx 74{,}10\,\text{g/mol}", "middle", w=360)
     return f.svg()
@@ -284,9 +280,10 @@ def t_caoh2():
     """Task figure (L2-04): one formula unit of calcium hydroxide."""
     f = Fig("ke17-caoh2", 250, "Yksi kalsiumhydroksidin kaavayksikkö mallina: yksi kalsiumioni ja sen kummallakin puolella yksi "
             "hydroksidi-ioni. Hydroksidi-ionissa on yksi happiatomi ja yksi vetyatomi.")
-    oh_group(f, 193, 110, 44, -1); ca_ion(f, 300, 110, 56); oh_group(f, 407, 110, 44)
+    oh_group(f, 193, 110, 44, -1); f.circle(300, 110, 32, GOOD, INK, 2.5); oh_group(f, 407, 110, 44)
     for x, t in ((193, r"\mathrm{OH}^-"), (300, r"\mathrm{Ca}^{2+}"), (407, r"\mathrm{OH}^-")):
-        f.tex(x, 200, t, "middle", w=80)
+        f.tex(x, 196, t, "middle", w=80)
+    f.tex(300, 232, r"\text{ionimalli, ei mittakaavassa}", "middle", MUTED, size=24, w=480)
     return f.svg()
 
 

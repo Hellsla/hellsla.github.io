@@ -12,7 +12,7 @@
     {
       "id": "ke1-7-L1-02",
       "level": 1,
-      "text": "Kuvassa on mallikuva happikaasusta. Mikä on happikaasun moolimassa?",
+      "text": "Kuva on malli happikaasusta. Mikä on happikaasun moolimassa?",
       "answer": "$32{,}00\\,\\text{g/mol}$",
       "unit": "",
       "tolerance": 0.02,
@@ -168,7 +168,7 @@
     {
       "id": "ke1-7-L2-03",
       "level": 2,
-      "text": "Vaaoilla on vettä ja kuivajäätä eli kiinteää hiilidioksidia. Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on?",
+      "text": "Vaaoilla on vettä ja kuivajäätä eli kiinteää hiilidioksidia. Astioiden massa on jo vähennetty lukemista. Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on?",
       "answer": 2.44,
       "unit": "",
       "tolerance": 0.02,
@@ -178,7 +178,7 @@
       "core": true,
       "figure": "ke1-7/kaksi-vaakaa",
       "hints": [
-        "Kun massa on sama, ainemäärää vertaavat vain moolimassat."
+        "Kun massat ovat samat, ainemäärien suhde riippuu vain moolimassoista."
       ]
     },
     {
