@@ -293,7 +293,7 @@ missä $n$ on ainemäärä (mol), $m$ massa (g) ja $M$ moolimassa (g/mol).
 
 ### Moolimassa jaksollisesta järjestelmästä
 
-Alkuaineen moolimassan lukuarvo on käytännössä sama kuin atomimassa jaksollisessa järjestelmässä. Yksikkö on kuitenkin $\text{g/mol}$. Atomimassa (yksikkö u) on yhden atomin massa. Moolimassa on yhden moolin massa. Jaksollisen järjestelmän arvo on keskiarvo alkuaineen isotooppien (erimassaisten atomien) massoista. Yleisimmät isotoopit painavat keskiarvossa eniten.
+Alkuaineen atomien moolimassan lukuarvo on käytännössä sama kuin atomimassa jaksollisessa järjestelmässä. Yksikkö on kuitenkin $\text{g/mol}$. Atomimassa (yksikkö u) on yhden atomin massa. Moolimassa on yhden moolin massa. Jaksollisen järjestelmän arvo on keskiarvo alkuaineen isotooppien (erimassaisten atomien) massoista. Mitä yleisempi isotooppi on, sitä enemmän sen massa vaikuttaa keskiarvoon.
 
 Happikaasun hiukkanen on $\ce{O2}$-molekyyli, jossa on kaksi atomia. Siksi $M(\ce{O2})$ on $2 \cdot 16{,}00\,\text{g/mol}$ eli $32{,}00\,\text{g/mol}$.
 
