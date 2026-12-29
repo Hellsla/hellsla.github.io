@@ -176,3 +176,182 @@ Kaavoille, joissa vain desimaalimerkki eroaa, ei ole omaa riviä.
 - EN: The timeline: Helmholtz 1854, Kelvin 1862 and 1887, Curie and Laborde 1903, Eddington 1920. Eddington could not say how protons fuse; Gamow 1928 explained tunnelling, Atkinson and Houtermans applied it to stars in 1929, Bethe worked out the reactions in 1938–1939. That is the next unit.
   - FI: Aikajana: Helmholtz 1854, Kelvin 1862 ja 1887, Curie ja Laborde 1903, Eddington 1920. Eddington ei osannut sanoa, miten protonit fuusioituvat; Gamow selitti tunneloitumisen 1928, Atkinson ja Houtermans sovelsivat sitä tähtiin 1929, Bethe selvitti reaktiot 1938–1939. Se on seuraava luku.
 
+
+## fy14-iron-curtain
+
+**1. title**
+
+- EN: A **tokamak** result from behind the **Iron Curtain**
+  - FI: **Tokamakin** tulos **rautaesiripun** takaa
+- EN: How to measure a plasma with **laser** light
+  - FI: Miten plasmaa mitataan **laservalolla**
+- EN: Evidence or circumstances?
+  - FI: Näyttöä vai olosuhteita?
+
+**2. why**
+
+- EN: Whom do you believe?
+  - FI: Ketä uskot?
+- EN: August 1968, Novosibirsk: a Soviet physicist says his machine has heated a plasma to about ten million degrees.
+  - FI: Elokuu 1968, Novosibirsk: neuvostofyysikko kertoo, että hänen laitteensa on kuumentanut plasman noin kymmeneen miljoonaan asteeseen.
+- EN: **Why should a scientist believe a result from a rival country?**
+  - FI: **Miksi tutkijan pitäisi uskoa kilpailevan maan tulosta?**
+- EN: Western scientists could not visit the laboratory: their governments were rivals in the Cold War.
+  - FI: Lännen tutkijat eivät päässeet laboratorioon: heidän hallituksensa olivat kylmän sodan kilpailijoita.
+
+**3. curtain**
+
+- EN: Science across a wall
+  - FI: Tiede muurin yli
+- EN: The **Iron Curtain** divided East and West. Fusion research was open but stuck.
+  - FI: **Rautaesirippu** jakoi idän ja lännen. Fuusiotutkimus oli avointa mutta jumissa.
+- EN: If the fast **Bohm diffusion** were a law of nature, a fusion reactor would be impossible.
+  - FI: Jos nopea **Bohmin diffuusio** olisi luonnonlaki, fuusioreaktori olisi mahdoton.
+- EN: Fusion research had been open since the Geneva conference of 1958. In August 1968 Warsaw Pact armies invaded Czechoslovakia.
+  - FI: Fuusiotutkimus oli ollut avointa Geneven konferenssista 1958 lähtien. Elokuussa 1968 Varsovan liiton joukot miehittivät Tšekkoslovakian.
+
+**4. settle**
+
+- EN: Settling the question
+  - FI: Miten kysymys ratkaistaan?
+- EN: Which way would settle the doubt most convincingly?
+  - FI: Mikä tapa poistaisi epäilyn vakuuttavimmin?
+- EN: The Soviet team repeats its measurement many times.
+  - FI: Neuvostoryhmä toistaa mittauksensa monta kertaa.
+- EN: An outside team measures with a different method.
+  - FI: Ulkopuolinen ryhmä mittaa eri menetelmällä.
+- EN: The world's leading experts vote.
+  - FI: Maailman johtavat asiantuntijat äänestävät.
+- EN: **B.** Sources C and D show what happened.
+  - FI: **B.** Lähteet C ja D kertovat, mitä tapahtui.
+
+**5. source-a**
+
+- EN: Source A: Novosibirsk, 1968
+  - FI: Lähde A: Novosibirsk 1968
+- EN: **Lev Artsimovich**: the **T-3 tokamak** reached an electron temperature of about $1\,\text{keV}$.
+  - FI: **Lev Artsimovitš**: **T-3-tokamakissa** elektronien lämpötila oli noin $1\,\text{keV}$.
+- EN: It held its energy for more than $10\,\text{ms}$.
+  - FI: Se piti energiansa yli $10\,\text{ms}$.
+- EN: The temperature was **calculated** from the magnetic properties of the plasma.
+  - FI: Lämpötila **laskettiin** plasman magneettisista ominaisuuksista.
+- EN: This was many times better than the Bohm rate and about ten times better than any other machine.
+  - FI: Tulos oli moninkertaisesti Bohmin rajaa parempi ja noin kymmenen kertaa parempi kuin millään muulla laitteella.
+
+**6. source-b**
+
+- EN: Source B: why doubt?
+  - FI: Lähde B: miksi epäillä?
+- EN: **How could the magnetic method give a too high temperature?**
+  - FI: **Miten magneettinen menetelmä voisi antaa liian suuren lämpötilan?**
+- EN: It measures the **total** energy. A few fast **runaway electrons** could carry much of it while most electrons stay cold.
+  - FI: Se mittaa **kokonaisenergian**. Muutama nopea **karkuelektroni** voisi kantaa siitä suuren osan, vaikka useimmat elektronit ovat kylmiä.
+- EN: Already in 1965 Lyman Spitzer of Princeton had questioned the Soviet measurements. The Soviet answer: the plasma was in thermal equilibrium, but their method could not prove it.
+  - FI: Jo 1965 Lyman Spitzer Princetonista epäili neuvostoliittolaisia mittauksia. Neuvostoliittolaisten vastaus: plasma oli lämpötasapainossa, mutta heidän menetelmällään sitä ei voinut todistaa.
+
+**7. moscow**
+
+- EN: Sources C and D: Moscow
+  - FI: Lähteet C ja D: Moskova
+- EN: Artsimovich invited a British team from **Culham** to measure T-3 with a **ruby laser**.
+  - FI: Artsimovitš kutsui **Culhamista** brittiryhmän mittaamaan T-3:a **rubiinilaserilla**.
+- EN: On 22 July 1969 the signal appeared: about $1\,\text{keV}$.
+  - FI: 22. heinäkuuta 1969 signaali näkyi: noin $1\,\text{keV}$.
+- EN: The Culham Five: Peacock, Forrest, Wilcock, Robinson and a technician. A person with valuable knowledge could travel only if properly accompanied; the team felt watched. About 88 shots by early August; the paper in Nature, November 1969, had a Soviet co-author, V. V. Sannikov.
+  - FI: Culhamin viisikko: Peacock, Forrest, Wilcock, Robinson ja teknikko. Arvokasta tietoa hallitseva sai matkustaa vain asianmukaisesti saatettuna; ryhmä tunsi olevansa tarkkailtu. Elokuun alkuun mennessä noin 88 mittausta; Nature-artikkelissa marraskuussa 1969 oli mukana neuvostotutkija V. V. Sannikov.
+
+**8. spread**
+
+- EN: Hotter electrons?
+  - FI: Kuumemmat elektronit?
+- EN: Laser light scatters off moving electrons into a range of wavelengths. **Hotter** electrons: what happens to the range?
+  - FI: Laservalo siroaa liikkuvista elektroneista usealle aallonpituudelle. **Kuumemmat** elektronit: mitä alueelle tapahtuu?
+- EN: It gets wider.
+  - FI: Se levenee.
+- EN: It gets narrower.
+  - FI: Se kapenee.
+- EN: Same range, only brighter.
+  - FI: Sama alue, vain kirkkaampi.
+- EN: **A.** Faster electrons, wider spread.
+  - FI: **A.** Nopeammat elektronit, leveämpi hajonta.
+
+**9. doppler**
+
+- EN: The Doppler effect
+  - FI: Dopplerin ilmiö
+- EN: In **Thomson scattering** free electrons scatter the laser light.
+  - FI: **Thomsonin sironnassa** vapaat elektronit sirottavat laservaloa.
+- EN: Random motion in all directions spreads the light around $694\,\text{nm}$.
+  - FI: Satunnainen liike kaikkiin suuntiin levittää valoa aallonpituuden $694\,\text{nm}$ ympärille.
+- EN: Shorter towards the detector, if the electron does not also move along the laser beam.
+  - FI: Lyhyempi kohti ilmaisinta liikkuessa, jos elektroni ei samalla liiku lasersäteen suunnassa.
+
+**10. width**
+
+- EN: Width gives temperature
+  - FI: Leveys kertoo lämpötilan
+- EN: The hotter the electrons, the **wider** the spectrum. This is a **direct** measurement.
+  - FI: Mitä kuumemmat elektronit, sitä **leveämpi** spektri. Mittaus on **suora**.
+- EN: A few runaway electrons would add only a weak, far-away tail. The method does not depend on the Soviet magnetic measurements. Very little light is scattered, so a powerful laser was needed.
+  - FI: Muutama karkuelektroni lisäisi vain heikon, kaukaisen hännän. Menetelmä ei riipu neuvostoliittolaisten magneettisista mittauksista. Valoa siroaa hyvin vähän, joten tarvittiin tehokas laser.
+
+**11. read**
+
+- EN: Read the width
+  - FI: Lue leveys
+- EN: **About how hot were T-3's electrons?**
+  - FI: **Noin kuinka kuumia T-3:n elektronit olivat?**
+- EN: About $1\,\text{keV}$: $100\,\text{nm}$ lies between the two widest.
+  - FI: Noin $1\,\text{keV}$: $100\,\text{nm}$ on kahden leveimmän välissä.
+
+**12. kelvin**
+
+- EN: Ten million degrees?
+  - FI: Kymmenen miljoonaa astetta?
+- EN: Calculate $T$ for $k_\text{B}T = 1.00\,\text{keV}$.
+  - FI: Laske $T$, kun $k_\text{B}T = 1{,}00\,\text{keV}$.
+- EN: T = \frac{1.00 \cdot 10^{3} \cdot 1.602 \cdot 10^{-19}\,\text{J}}{1.381 \cdot 10^{-23}\,\text{J/K}}
+  - FI: T = \frac{1{,}00 \cdot 10^{3} \cdot 1{,}602 \cdot 10^{-19}\,\text{J}}{1{,}381 \cdot 10^{-23}\,\text{J/K}}
+- EN: $T \approx 11.6 \cdot 10^{6}\,\text{K}$
+  - FI: $T \approx 11{,}6 \cdot 10^{6}\,\text{K}$
+
+**13. evidence**
+
+- EN: Evidence or circumstance?
+  - FI: Näyttöä vai olosuhde?
+- EN: **Which one is scientific evidence about the plasma?**
+  - FI: **Kumpi on tieteellistä näyttöä plasmasta?**
+- EN: **A.** A measurement others can check. **B** is a political circumstance: it may explain doubt, but says nothing about nature.
+  - FI: **A.** Mittaus, jonka muut voivat tarkistaa. **B** on poliittinen olosuhde: se voi selittää epäilyä, mutta ei kerro luonnosta.
+
+**14. verify**
+
+- EN: Independent verification
+  - FI: Riippumaton varmistus
+- EN: **Independent verification**: a different team, its own equipment, a different method.
+  - FI: **Riippumaton varmistus**: eri ryhmä, omat laitteet, eri menetelmä.
+- EN: Repeating the same indirect measurement does not remove its weakness.
+  - FI: Saman epäsuoran mittauksen toistaminen ei poista sen heikkoutta.
+- EN: A common misconception: the result was accepted because East–West relations improved. They had not; it was accepted because the measurement was independent and direct.
+  - FI: Yleinen virhekäsitys: tulos hyväksyttiin, koska idän ja lännen suhteet paranivat. Eivät parantuneet; tulos hyväksyttiin, koska mittaus oli riippumaton ja suora.
+
+**15. after**
+
+- EN: The tokamak stampede
+  - FI: Tokamak-ryntäys
+- EN: After 1969, laboratories around the world built tokamaks. ITER is a tokamak.
+  - FI: Vuoden 1969 jälkeen laboratoriot eri puolilla maailmaa rakensivat tokamakeja. ITER on tokamak.
+- EN: Princeton shut Model C down in December 1969; the Symmetric Tokamak started in May 1970 and within months matched T-3.
+  - FI: Princeton sulki Model C:n joulukuussa 1969; symmetrinen tokamak käynnistyi toukokuussa 1970 ja ylsi kuukausissa T-3:n tasolle.
+
+**16. back**
+
+- EN: Back to the question
+  - FI: Takaisin kysymykseen
+- EN: **Why should a scientist believe a result from a rival country?**
+  - FI: **Miksi tutkijan pitäisi uskoa kilpailevan maan tulosta?**
+- EN: Judge the **evidence**, not the country.
+  - FI: Arvioi **näyttöä**, älä maata.
+- EN: An independent team with a different method can check it.
+  - FI: Riippumaton ryhmä voi tarkistaa sen eri menetelmällä.
+

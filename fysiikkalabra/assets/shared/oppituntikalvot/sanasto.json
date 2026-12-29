@@ -969,5 +969,17 @@
   "logarithmic-scale": {"en": "logarithmic axis", "fi": "logaritminen asteikko", "match": "logarithmic(?: axis| scale)?"},
   "assumption": {"en": "assumption", "fi": "oletus", "match": "assumptions?|assume"},
   "solar-core": {"en": "core", "fi": "(Auringon) ydin"},
-  "red-giant": {"en": "red giant", "fi": "punainen jättiläinen"}
+  "red-giant": {"en": "red giant", "fi": "punainen jättiläinen"},
+  "tokamak": {"en": "tokamak", "fi": "tokamak"},
+  "iron-curtain": {"en": "Iron Curtain", "fi": "rautaesirippu"},
+  "laser": {"en": "laser", "fi": "laser"},
+  "ruby-laser": {"en": "ruby laser", "fi": "rubiinilaser"},
+  "bohm-diffusion": {"en": "Bohm diffusion", "fi": "Bohmin diffuusio"},
+  "measurement-method": {"en": "method", "fi": "(mittaus)menetelmä"},
+  "electron-temperature": {"en": "electron temperature", "fi": "elektronien lämpötila"},
+  "runaway-electron": {"en": "runaway electron", "fi": "karkuelektroni"},
+  "thomson-scattering": {"en": "Thomson scattering", "fi": "Thomsonin sironta"},
+  "boltzmann-constant": {"en": "Boltzmann constant", "fi": "Boltzmannin vakio"},
+  "independent-verification": {"en": "independent verification", "fi": "riippumaton varmistus"},
+  "stellarator": {"en": "stellarator", "fi": "stellaraattori"}
 }

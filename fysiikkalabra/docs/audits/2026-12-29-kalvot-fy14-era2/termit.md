@@ -27,3 +27,26 @@ Uudet = lisätty sanasto.jsonin loppuun tässä erässä.
 | core | (Auringon) ydin | uusi |
 | red giant | punainen jättiläinen | uusi |
 
+## fy14-iron-curtain
+
+| en | fi | uusi |
+|---|---|---|
+| tokamak | tokamak | uusi |
+| Iron Curtain | rautaesirippu | uusi |
+| laser | laser | uusi |
+| plasma | plasma |  |
+| evidence | näyttö | uusi |
+| Bohm diffusion | Bohmin diffuusio | uusi |
+| method | (mittaus)menetelmä | uusi |
+| electron temperature | elektronien lämpötila | uusi |
+| runaway electron | karkuelektroni | uusi |
+| ruby laser | rubiinilaser | uusi |
+| electron | elektroni |  |
+| wavelength | aallonpituus |  |
+| Thomson scattering | Thomsonin sironta | uusi |
+| Doppler effect | Dopplerin ilmiö |  |
+| spectrum | spektri |  |
+| Boltzmann constant | Boltzmannin vakio | uusi |
+| independent verification | riippumaton varmistus | uusi |
+| stellarator | stellaraattori | uusi |
+

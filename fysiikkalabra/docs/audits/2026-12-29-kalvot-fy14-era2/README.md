@@ -7,3 +7,4 @@ Katsottavat: `<id>-kaikki.jpg`, `<id>-T.jpg`, `termit.md`, `suomennokset.md`.
 | Esitys | Kalvoja | Kalvotesti |
 |---|---|---|
 | fy14-sun-puzzle | 16 | 323 läpi, 0 virhettä |
+| fy14-iron-curtain | 16 | 323 läpi, 0 virhettä |
