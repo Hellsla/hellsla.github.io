@@ -3996,5 +3996,12 @@
     "ex_model": "Modelling",
     "in_chapter": "In the chapter {{title}}",
     "in_unit": "In the unit {{title}}"
+  },
+  "harjoittelu": {
+    "pr_own": "✓ You solved it on your own",
+    "pr_hint": "◐ You solved it with a hint",
+    "pr_solution": "▤ You looked at the solution",
+    "pr_practise": "↻ To practise",
+    "pr_saved": "• Your solution is saved"
   }
 }

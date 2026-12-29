@@ -1298,6 +1298,9 @@ nav.chapter-nav a{position:relative;justify-content:center}
 fieldset.choice[data-state="no"] .practice-hint,.numeric:has(output[data-state="no"]) .practice-hint{display:block}
 /* the exercise path (teacher 2026-10-29): which exercises are core, extra and challenging, said once and marked */
 .ex-path{max-width:calc(var(--measure) + 3rem);margin:0 0 1rem;font-size:var(--fs-ui);line-height:1.5;color:var(--ink-2)}
+.pr-chip{display:inline-block;padding:.05rem .55rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-tint);color:var(--ink);font:600 var(--fs-small)/1.6 var(--sans)}   /* what happened at the task (harjoittelu.js, work queue 115): words and a sign, not a colour alone */
+.pr-chip.pr-own{background:var(--accent-soft);border-color:var(--accent)}.pr-chip.pr-todo{background:transparent;border-style:dashed}
+@media print{.pr-chip{display:none}}
 .ex-core{display:inline-block;margin:0 .5rem .25rem 0;padding:.05rem .55rem;border-radius:999px;background:var(--accent-soft);border:1px solid var(--accent);color:var(--accent-deep);font-size:.8125rem;font-weight:700;vertical-align:.1em}
 .ex-core.ex-ext{background:transparent;border-style:dashed}
 /* Annetut tehtävät (teacher 2026-11-07, templates/tehty.js): an assigned exercise has a quiet green left edge and the tag
