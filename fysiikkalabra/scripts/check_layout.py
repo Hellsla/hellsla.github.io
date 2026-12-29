@@ -441,7 +441,7 @@ STUDY = """() => { const out = [], gs = [...document.querySelectorAll('details.s
 bad = 0
 with sync_playwright() as pw:
     b = launch(pw)
-    for page_file in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] + ["ke"] for f in sorted((OUT / lang).glob("*.html"))]:   # site/<lang>/ too
+    for page_file in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] + ["ke"] + [f"{l}/ke" for l in i18n.languages()[1:]] for f in sorted((OUT / lang).glob("*.html"))]:   # site/<lang>/ too
         lid = page_file.stem
         if only and lid not in only: continue
         if lid == "index" or "-" not in lid: continue

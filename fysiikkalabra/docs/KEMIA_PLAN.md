@@ -15,7 +15,7 @@ Toimeksianto: `docs/briefs/kemia-2026-12-28.md`. Tavoite: ruukkilab.fi/ke näytt
 
 - Kemia on sama sivusto ja sama rakennus: `scripts/build.py` kutsuu `scripts/kemia.py`:tä, joka kirjoittaa kansion `site/ke/`. Sivut käyttävät samaa sivupohjaa, tyylitiedostoa, laattoja ja lukukortteja kuin fysiikka. Kansio jakaa juuren tiedostot kuten kielikansio (`../site.css`).
 - `kemia/curriculum.json` on kemian ainoa rekisteri, muodoltaan sama kuin `curriculum.json`. Fysiikan `curriculum.json` pysyy vain fysiikan rekisterinä, joten fysiikan tarkistukset eivät muutu.
-- Vain suomeksi, kunnes opettaja pyytää käännökset.
+- Kielet kuten fysiikassa: suomi, englanti ja selkosuomi (opettaja 2026-12-28 "Do the translatkons also", työjono 121.6). Osoitteet `site/en/ke/…` ja `site/fi-easy/ke/…`; käännökset `content/<kieli>/courses.json` (README "Chemistry chapters").
 - Kemian sivujen murupolku on Ruukkilabra › Kemia › KE1. Fysiikan etusivulle ei lisätä linkkiä kemiaan ilman opettajan lupaa (uusi käyttöliittymäteksti).
 
 ## Lukujako (ehdotus)

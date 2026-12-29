@@ -217,5 +217,244 @@
       "fy8-15": "The Standard Model: elementary particles and interactions",
       "fy8-16": "The evolution of the universe"
     }
+  },
+  "_chemistry": {
+    "label": "Chemistry",
+    "subtitle": "Upper secondary chemistry",
+    "home_title": "Upper secondary chemistry by investigating.",
+    "home_sub": "Upper secondary chemistry modules KE1–KE7. The lessons are coming.",
+    "home_description": "Upper secondary chemistry modules KE1–KE7. The lessons are coming.",
+    "course_description": "{{code}} {{title}}: lessons, simulations and exercises of the upper secondary chemistry module. {{n}} lessons planned.",
+    "contents": "Core contents",
+    "goals_lead": "The students"
+  },
+  "KE1": {
+    "title": "Chemistry and I",
+    "question": "What are everyday substances, and how are their safety and amount assessed?",
+    "tavoitteet": [
+      "gain experiences that inspire and deepen their interest in chemistry and the study of chemistry, and learn about the professions and opportunities for further studies in the field of chemistry",
+      "gain the ability to participate in a social debate related to chemistry and can evaluate the reliability of information sources",
+      "learn to use the periodic table as a tool for chemical reasoning",
+      "are able to use and apply information about the properties of substances and their safety in everyday choices",
+      "are able to experimentally examine the chemical composition and concentration of a mixture and observe the occupational safety aspects."
+    ],
+    "keskeiset_sisallot": [
+      "evaluating the safety of everyday substances and the significance of chemistry for the students’ own lives",
+      "the importance of chemistry in the world of work and further studies",
+      "the periodic table and the structure of an atom with the electron shell model",
+      "pure substances, mixtures, and separation techniques",
+      "amount of substance and concentration"
+    ],
+    "themes": ["Chemistry, safety and the periodic table", "Substances, mixtures and amount of substance"],
+    "lessons": {
+      "ke1-1": "Chemistry in your own life and the safety of everyday substances",
+      "ke1-2": "Chemistry in working life and further studies",
+      "ke1-3": "The structure of the atom and the electron shell model",
+      "ke1-4": "The periodic table as a tool for chemical reasoning",
+      "ke1-5": "Pure substances and mixtures",
+      "ke1-6": "Separation techniques",
+      "ke1-7": "Amount of substance and molar mass",
+      "ke1-8": "Concentration: mass percentage and molar concentration"
+    }
+  },
+  "KE2": {
+    "title": "Chemistry and a sustainable future",
+    "question": "How do the structure of matter and its bonds explain the properties of substances?",
+    "tavoitteet": [
+      "gain experiences that inspire and deepen their interest in chemistry and the study of chemistry, and learn about the importance of chemistry in promoting a sustainable lifestyle",
+      "learn about the properties and development of natural-scientific knowledge and scientific methods for producing knowledge",
+      "are able to experimentally examine the properties of a substance",
+      "know how to apply the models for the chemical structure of a substance when comparing the properties of the substance",
+      "understand the significance of chemistry to the environment and society as a way of providing solutions together with other natural sciences."
+    ],
+    "keskeiset_sisallot": [
+      "exploring examples of promoting a sustainable lifestyle in natural sciences",
+      "presenting models for the chemical structure of a substance and the formula for a compound",
+      "weak and strong bonds and polarity of elements and compounds",
+      "examining experimentally the properties of substances and explaining them with the help of the chemical structure of a substance"
+    ],
+    "themes": ["Models of the structure of matter and bonds", "Scientific knowledge and a sustainable lifestyle"],
+    "lessons": {
+      "ke2-1": "Models of the structure of matter and the formula of a compound",
+      "ke2-2": "Ionic bonds and ionic compounds",
+      "ke2-3": "Covalent bonds and molecules",
+      "ke2-4": "Metallic bonds and the properties of metals",
+      "ke2-5": "Electronegativity and polarity",
+      "ke2-6": "Weak bonds and the properties of substances",
+      "ke2-7": "Scientific knowledge and the development of models",
+      "ke2-8": "Chemistry in promoting a sustainable lifestyle"
+    }
+  },
+  "KE3": {
+    "title": "Molecules and models",
+    "question": "How is the structure of carbon compounds found out, and what does it tell about their properties?",
+    "tavoitteet": [
+      "are able to use and apply their knowledge of carbon compounds to everyday phenomena",
+      "know how to apply the concepts of the amount of a substance and the concentration",
+      "are able to examine carbon compounds experimentally by using different models",
+      "understand how knowledge of carbon compounds is developed through experimental activities and related modelling",
+      "know how to use information and communication technology as a tool for modelling."
+    ],
+    "keskeiset_sisallot": [
+      "preparing and diluting a solution and adapting a standard curve to determine concentration",
+      "the functional groups of hydrocarbons, carbon-oxygen, and carbon-nitrogen compounds, and the basics of naming",
+      "oxidation and reduction in the carbon-oxygen compounds",
+      "modelling the structures of carbon compounds and explaining the properties with the help of the structure",
+      "determining the empirical formula and molecular formula by a numerical method and structural isomerism",
+      "quantum mechanical atomic model, hybridisation, and stereoisomerism in carbon compounds",
+      "exploring the information from spectra about the structure of matter"
+    ],
+    "themes": ["Solutions and determining concentration", "Carbon compounds", "Structure, models and isomerism"],
+    "lessons": {
+      "ke3-1": "Preparing and diluting a solution",
+      "ke3-2": "The standard curve and determining concentration",
+      "ke3-3": "Carbon and hydrocarbons",
+      "ke3-4": "Functional groups and the basics of naming",
+      "ke3-5": "Alcohols, phenols and ethers",
+      "ke3-6": "Aldehydes and ketones",
+      "ke3-7": "Carboxylic acids and esters",
+      "ke3-8": "Amines and amides",
+      "ke3-9": "Oxidation and reduction of organic oxygen compounds",
+      "ke3-10": "Modelling structures and explaining properties",
+      "ke3-11": "Empirical formula and molecular formula",
+      "ke3-12": "Structural isomerism",
+      "ke3-13": "The quantum mechanical atomic model and orbitals",
+      "ke3-14": "Hybridisation and the shape of a molecule",
+      "ke3-15": "Stereoisomerism",
+      "ke3-16": "Spectra and the structure of matter"
+    }
+  },
+  "KE4": {
+    "title": "Chemical reaction",
+    "question": "What happens to substances in a chemical reaction, and how much product is formed?",
+    "tavoitteet": [
+      "obtain an overall picture of the diversity of chemical reactions and their significance for our living environment",
+      "know how to use and employ the concepts of chemical reactions in everyday, environmental, and social phenomena and in the applications of modern technology",
+      "are able to examine chemical reactions experimentally and using different models",
+      "understand the significance of the conservation of matter in chemistry."
+    ],
+    "keskeiset_sisallot": [
+      "experimentally examining reactions and processing, interpreting, and presenting research results",
+      "symbolic representation and balancing of a chemical reaction, the formulas, and names of reaction products",
+      "yield and limiting reagent in a chemical reaction",
+      "equation of the state of an ideal gas and the amount of a substance",
+      "precipitation and decomposition reaction, combustion reaction",
+      "protolysis, neutralisation, and titration as methods for analysis",
+      "addition, elimination, substitution, condensation, and hydrolysis in carbon compounds and the formation of the most common biomolecules",
+      "polymerisation reactions and the properties, use, and lifecycle of polymers"
+    ],
+    "themes": ["Reaction equations and reaction calculations", "Inorganic reactions", "Reactions of carbon compounds and polymers"],
+    "lessons": {
+      "ke4-1": "A chemical reaction and examining it",
+      "ke4-2": "The reaction equation and balancing it",
+      "ke4-3": "Amounts of substance in a reaction and the conservation of matter",
+      "ke4-4": "The limiting reagent",
+      "ke4-5": "Yield",
+      "ke4-6": "The equation of state of an ideal gas and amount of substance",
+      "ke4-7": "Precipitation reactions",
+      "ke4-8": "Decomposition and combustion reactions",
+      "ke4-9": "Protolysis and neutralisation",
+      "ke4-10": "Titration as a method of analysis",
+      "ke4-11": "Addition and elimination",
+      "ke4-12": "Substitution",
+      "ke4-13": "Condensation and hydrolysis",
+      "ke4-14": "The formation of biomolecules",
+      "ke4-15": "Polymerisation reactions",
+      "ke4-16": "Properties, use and lifecycle of polymers"
+    }
+  },
+  "KE5": {
+    "title": "Chemical energy and the circular economy",
+    "question": "How is chemical energy released, stored and used?",
+    "tavoitteet": [
+      "understand the principles of storage and recovery of chemical energy, and can justify their opinions in a debate about energy solutions",
+      "understand the conservation of energy and the energy changes in chemical reactions",
+      "know the properties of significant metals and the production and refining processes and their environmental impacts",
+      "are able to experimentally examine phenomena associated with electrochemistry and describe them using models",
+      "know the principles of recycling metals which are important to society and of the circular economy as well as the related solutions."
+    ],
+    "keskeiset_sisallot": [
+      "energy absorbed or released in a reaction with the help of enthalpy of formation, binding energies and Hess’s law",
+      "the principles of calculations of reaction series and mixtures",
+      "oxidation numbers and oxidation-reduction reactions",
+      "properties and uses of metals, production and refining processes, sufficiency of supply and recyclability",
+      "the core principles of electrochemistry: voltage series, standard potential, chemical pair, electrolysis, and storage of chemical energy",
+      "exploring the natural-scientific research or the conception and planning of research and problem-solving"
+    ],
+    "themes": ["The energy of a reaction", "Oxidation, reduction and electrochemistry", "Calculations, metals and the circular economy"],
+    "lessons": {
+      "ke5-1": "Energy changes in a chemical reaction",
+      "ke5-2": "Hess’s law",
+      "ke5-3": "Enthalpy of formation and reaction enthalpy",
+      "ke5-4": "Bond energies",
+      "ke5-5": "Oxidation numbers",
+      "ke5-6": "Oxidation–reduction reactions and balancing them",
+      "ke5-7": "The electrochemical series of metals",
+      "ke5-8": "The electrochemical cell and standard potential",
+      "ke5-9": "Electrolysis",
+      "ke5-10": "Calculations in electrochemistry",
+      "ke5-11": "Storing chemical energy: disposable and rechargeable batteries and fuel cells",
+      "ke5-12": "Calculations for a series of reactions",
+      "ke5-13": "Mixture calculations",
+      "ke5-14": "Properties, production and refining of metals",
+      "ke5-15": "Sufficiency of metals, recycling and the circular economy",
+      "ke5-16": "Scientific research: ideas and planning"
+    }
+  },
+  "KE6": {
+    "title": "Chemical equilibrium",
+    "question": "Why does a reaction not always go to completion, and how can the equilibrium be influenced?",
+    "tavoitteet": [
+      "recognise the significance of chemistry for solving health and environmental problems",
+      "can experimentally examine phenomena related to reaction rate and chemical balance",
+      "can use numerical and graphical models in describing, explaining, and predicting reaction rate and chemical balance",
+      "can present research results graphically and evaluate the research results and the research process",
+      "learn about equilibrium reactions in industrial processes and in nature and their significance."
+    ],
+    "keskeiset_sisallot": [
+      "rate of chemical reaction and factors influencing it",
+      "qualitative and quantitative treatment of homogeneous equilibrium with concentrations, influencing the state of equilibrium",
+      "acids and bases and the associated concepts, the reactions of combustion products in water",
+      "numerical treatment of acid-base-equilibrium",
+      "the functional principle of buffer solutions, and the buffer systems in the body and in nature at a qualitative level",
+      "experimentally examining phenomena associated with reaction rate and equilibrium reactions, and modelling and analysing phenomena graphically with a computer application",
+      "exploring the opportunities offered by chemistry for solving a health or an environmental problem"
+    ],
+    "themes": ["Reaction rate and equilibrium", "Acids and bases", "Research and applications"],
+    "lessons": {
+      "ke6-1": "Reaction rate",
+      "ke6-2": "Factors affecting the reaction rate",
+      "ke6-3": "Reversible reactions and the state of equilibrium",
+      "ke6-4": "The equilibrium constant",
+      "ke6-5": "Calculating equilibrium concentrations",
+      "ke6-6": "Influencing the state of equilibrium",
+      "ke6-7": "Acids and bases",
+      "ke6-8": "Autoprotolysis of water and pH",
+      "ke6-9": "Strong acids and bases",
+      "ke6-10": "Weak acids and bases",
+      "ke6-11": "Reactions of combustion products in water",
+      "ke6-12": "Buffer solutions",
+      "ke6-13": "Titration curves",
+      "ke6-14": "Examining reaction rate and equilibrium and modelling them graphically",
+      "ke6-15": "Equilibrium reactions in industry and nature",
+      "ke6-16": "Chemistry in solving health and environmental problems"
+    }
+  },
+  "KE7": {
+    "title": "Chemistry matriculation revision",
+    "question": "Revise, connect and practise for the exam.",
+    "themes": ["The exam and answering", "Revision by topic", "Exam practice"],
+    "lessons": {
+      "ke7-1": "The matriculation examination and answering technique",
+      "ke7-2": "Structure of matter, bonds and properties",
+      "ke7-3": "Amount of substance, solutions and determining concentration",
+      "ke7-4": "Carbon compounds and their structure",
+      "ke7-5": "Reaction equations, stoichiometry and titration",
+      "ke7-6": "Organic reactions, biomolecules and polymers",
+      "ke7-7": "Energy and electrochemistry",
+      "ke7-8": "Reaction rate, equilibrium, acids and bases",
+      "ke7-9": "Practical work and material-based tasks",
+      "ke7-10": "Practice exam"
+    }
   }
 }
