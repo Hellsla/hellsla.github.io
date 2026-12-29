@@ -68,5 +68,6 @@ Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 (fi, fi-easy, en) o
 - sakkaroosi 342,30 → 342,296; Ca(OH)₂ 74,10 → 74,096; Al(OH)₃:n palaute 78,00 → 78,004 ja virheellinen lasku 43,99 → 43,988; Al₂(SO₄)₃:n virheellinen lasku 150,0 → 150,02 (kaikki g/mol, `=` eikä `≈`)
 - kuva `moolimassa-osat`: M ≈ 74,10 g/mol → M(Ca(OH)₂) = 74,096 g/mol; kuva 1 mol aineita: 18,02 g → 18,016 g ja 342,3 g → 342,296 g (yhden moolin massa on moolimassan luku)
 - simulaation lukemat M: 18,0 → 18,016; 58,4 → 58,44; 27,0 → 26,98; raudalle 55,85 (näytetään taulukon arvo tai tarkka summa)
+- ratkaisu 7-20: M(FeC₄H₂O₄) 169,91 → 169,906 g/mol ja välisumma 114,06 → 114,056 g/mol
 - myös muut kohdat, joissa ratkaisu mainitsee pyöristetyn moolimassan laskussa. Järkevyys-kohdan suuruusluokka-arvio ("noin 18 g") jää.
 - ennallaan: mitatusta tai luetusta datasta määritetty moolimassa (7-16: 55,9; 7-19: 63)

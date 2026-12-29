@@ -783,6 +783,7 @@ Opettajan vastaus sanatarkasti (kysymykseen, mitä "Vahvistan" koskee): "Hyväks
 | 1161 | ke1-7: kokeiden 1 ja 2 uudet ohjeet, kokeessa 1 oikealle vaa'alle rauta veden tilalle (fi, fi-easy, en); tekstit `docs/audits/2026-12-29-ke1-7-kieli/README.md`. | opettaja 2026-12-29: "Joo nyt hyvä" (vastaus kysymykseen "Kokeiden 1 ja 2 ohjeet odottavat vielä vastaustasi. Vaihdetaanko ne aiemmin ehdottamiini teksteihin?") |
 | 1162 | Kemia: sijoitusvaiheessa näkyy ensin suureyhtälö, sitten luvut yksiköineen ja tulos (`docs/chemistry-guardrails.md` §4). Luku ke1-7 (fi, fi-easy, en) ja tulevat kemian luvut. | opettaja 2026-12-29: "Sijoituksen tekemisessä kaava näkyviin" |
 | 1163 | Kemia: moolimassaa ei pyöristetä koskaan; alkuaineiden arvot taulukkokirjan tarkkuudella ja summa sellaisenaan (`docs/chemistry-guardrails.md` §4). Luvun ke1-7 tekstit, kuvat ja simulaation lukemat (fi, fi-easy, en) ja tulevat kemian luvut. | opettaja 2026-12-29: "Huom moolimassaa ei pyöristetä koskaan, taulukkokirja tarkkuus." |
+| 1164 | Rajaus: kemian merkintä- ja laskusäännöt B 1159, 1160, 1162 ja 1163 koskevat vain kemiaa; fysiikan ratkaisuja ei muuteta niiden mukaan. Fysiikan lukujen kielen läpiluku (työjono 121.8) odottaa opettajan pyyntöä. | opettaja 2026-12-29: "Nämä koskee nyt vain kemiaa" |
 
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-28 1–30, docs/hyvaksynnat.md`. Kohdat 1–29: PR #907; kohta 30: PR #903. Tarkistus: kirjattava suomenkielinen teksti on merkki merkiltä taulukon uusi-sarakkeen mukainen (näissä teksteissä ei sisältötiivistettä).
