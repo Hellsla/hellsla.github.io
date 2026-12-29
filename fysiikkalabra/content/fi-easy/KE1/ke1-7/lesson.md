@@ -68,7 +68,7 @@ Kemiassa hiukkaset lasketaan suurina ryhminä. Ryhmän koko on sovittu. Parissa 
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo. Tällaisilla palloilla määritettiin Avogadron vakio. Atomien lukumäärä saadaan pallon tilavuudesta ja atomien välimatkoista. Ainemäärä saadaan massasta.</figcaption></figure>
 
-Kerro aina, mitä hiukkasia lasket. $1\,\text{mol}$ happiatomeja $\ce{O}$ on eri asia kuin $1\,\text{mol}$ happimolekyylejä $\ce{O2}$. Happimolekyyleissä on yhteensä kaksi moolia atomeja.
+Kerro aina, mitä hiukkasia lasket. $1\,\text{mol}$ happiatomeja $\ce{O}$ on eri asia kuin $1\,\text{mol}$ happimolekyylejä $\ce{O2}$. Yhdessä moolissa happimolekyylejä on yhteensä kaksi moolia atomeja.
 
 <svg data-fig="maarat" viewBox="0 0 600 330" role="img" aria-label="Kolme sovittua määrää vierekkäin. Pari on kaksi esinettä. Tusina on kaksitoista (munakennossa on 12 munaa). Mooli on 6,022 kertaa kymmenen potenssiin 23 hiukkasta. Moolin astian pisteet ovat vain esimerkki." style="max-width:100%;font-size:24px">
   <line x1="200" y1="24" x2="200" y2="306" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
