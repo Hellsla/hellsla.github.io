@@ -45,7 +45,7 @@ Ei vastauksia eikä tekstiä. Uusi avain, joten vanhoihin ei kosketa. Vanhoista 
 
 ## Itsearvio ja suositus
 
-Sääntötaulukko (`tekstit.md`) näyttää arvion ja harjoittelutiedon erikseen ja yhden lauseen. Raja-arvot yhdessä kohdassa: "useita itsenäisiä" = vähintään 3 eri tehtävää, "toistuvia vaikeuksia" = vähintään 2 eri tehtävää harjoiteltavana tai ratkaisun avulla. Ei prosentteja eikä arvosanoja. Tavoitteet, joilta tehtäviä puuttuu (fy4-2-t1, fy4-2-t3), eivät koskaan saa lausetta "Voit siirtyä eteenpäin".
+Sääntötaulukko (`tekstit.md`) näyttää arvion ja harjoittelutiedon erikseen ja yhden lauseen. Raja-arvot yhdessä kohdassa: "useita itsenäisiä" = vähintään 3 eri tehtävää, "toistuvia vaikeuksia" = vähintään 2 eri tehtävää harjoiteltavana tai ratkaisun avulla. Ei prosentteja eikä arvosanoja. Kun opiskelija valitsee luvun lopussa "Harjoittelen vielä" tai "Osaan osittain", väitteen alle tulee yksi linkki "Harjoittele: tehtävä …" (PR 4; ei näy luonnoskuvissa). Tavoitteet, joilta tehtäviä puuttuu (fy4-2-t1, fy4-2-t3), eivät koskaan saa lausetta "Voit siirtyä eteenpäin".
 
 ## Ulkoasu
 
