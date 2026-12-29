@@ -3,7 +3,7 @@
   "contribution": "Kemian ensimmäinen laskuluku. Hiukkaset lasketaan punnitsemalla. Moolimassa yhdistää massan, ainemäärän ja lukumäärän.",
   "learn": [
     "laskemaan yhdisteen moolimassan kaavasta.",
-    "muuntamaan massan ainemääräksi ja takaisin.",
+    "muuntamaan massan ainemääräksi ja ainemäärän massaksi.",
     "arvioimaan, montako hiukkasta näytteessä on."
   ],
   "prior": [
@@ -19,14 +19,14 @@
       "stage": "herata",
       "type": "hook",
       "text": "Riisipussissa on tuhansia jyviä. Vesilasissa on molekyylejä paljon enemmän. Molekyylejä ei voi nähdä, ei yhtäkään.",
-      "question": "Miten määrän voi saada selville, jos ei laske yksi kerrallaan?"
+      "question": "Miten molekyylien määrän voi selvittää, kun niitä ei voi laskea yksitellen?"
     },
     {
       "id": "pr-riisi",
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa: määrä massasta",
-      "prompt": "Punnitset $100$ riisinjyvää. Ne painavat $2{,}5\\,\\text{g}$. Pussissa on $1{,}0\\,\\text{kg}$ riisiä. Kuinka monta jyvää pussissa on noin?",
+      "prompt": "Punnitset $100$ riisinjyvää. Ne painavat $2{,}5\\,\\text{g}$. Pussissa on $1{,}0\\,\\text{kg}$ riisiä. Kuinka monta jyvää pussissa on suunnilleen?",
       "choices": [
         {
           "text": "Noin $4000$ jyvää.",
@@ -65,7 +65,7 @@
           "feedback": "Alaindeksi kirjoitetaan sen alkuaineen jälkeen, jota se koskee. Tässä 2 kuuluu vedylle."
         },
         {
-          "text": "Siinä on kaksi vesimolekyyliä yhdistyneinä.",
+          "text": "Siinä on kaksi toisiinsa liittynyttä vesimolekyyliä.",
           "feedback": "Kaava kuvaa yhtä molekyyliä. Kaavan eteen kirjoitettu luku (kerroin) kertoisi, montako molekyyliä on."
         }
       ]
@@ -227,7 +227,7 @@
       ],
       "title": "Johtopäätös",
       "prompt": "Kirjoita kaksi tai kolme lausetta. Mitä taulukoistasi voi päätellä massan, ainemäärän ja hiukkasten lukumäärän yhteydestä?",
-      "model": "Kun massa oli sama, ainemäärä ja hiukkasten lukumäärä riippuivat aineesta. Kevyempien hiukkasten aineessa hiukkasia oli enemmän. Kun ainemäärä oli sama, hiukkasia oli yhtä monta. Massat olivat kuitenkin erilaiset moolimassan mukaan. Massa ja lukumäärä liittyvät toisiinsa moolimassan kautta. Lukemat ovat simulaation laskemia mallin arvoja.",
+      "model": "Kun massa oli sama, ainemäärä ja hiukkasten lukumäärä riippuivat aineesta. Mitä kevyempiä aineen hiukkaset olivat, sitä enemmän niitä oli. Kun ainemäärä oli sama, hiukkasia oli yhtä monta. Massat olivat kuitenkin erilaiset moolimassan mukaan. Massa ja lukumäärä liittyvät toisiinsa moolimassan kautta. Lukemat ovat simulaation laskemia mallin arvoja.",
       "criteria": [
         "Vertasin ainemäärää tai lukumäärää, kun massa pysyi samana.",
         "Vertasin massoja, kun ainemäärä pysyi samana.",
@@ -358,7 +358,7 @@
         },
         {
           "text": "Näytteen massa on $16{,}00\\,\\text{g}$.",
-          "feedback": "$16{,}00\\,\\text{g}$ on happiatomimoolin massa, koska happiatomien moolimassa on $16{,}00\\,\\text{g/mol}$. Kaasussa on $\\ce{O2}$-molekyylejä, joten massa on $32{,}00\\,\\text{g}$."
+          "feedback": "Yksi mooli happiatomeja painaa $16{,}00\\,\\text{g}$. Kaasussa on $\\ce{O2}$-molekyylejä, joten massa on $32{,}00\\,\\text{g}$."
         },
         {
           "text": "Näytteessä on $6{,}022 \\cdot 10^{23}$ elektronia.",

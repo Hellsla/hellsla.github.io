@@ -358,7 +358,7 @@
         },
         {
           "text": "The mass of the sample is $16.00\\,\\text{g}$.",
-          "feedback": "$16.00\\,\\text{g}$ is the mass of one mole of oxygen atoms, because the molar mass of oxygen atoms is $16.00\\,\\text{g/mol}$. The gas consists of $\\ce{O2}$ molecules, so the mass is $32.00\\,\\text{g}$."
+          "feedback": "One mole of oxygen atoms has a mass of $16.00\\,\\text{g}$. The gas consists of $\\ce{O2}$ molecules, so the mass is $32.00\\,\\text{g}$."
         },
         {
           "text": "The sample contains $6.022 \\cdot 10^{23}$ electrons.",

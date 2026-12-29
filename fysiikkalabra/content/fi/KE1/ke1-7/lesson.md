@@ -60,15 +60,15 @@
 
 Atomit, molekyylit ja ionit ovat aivan liian pieniä laskettaviksi yksi kerrallaan. Jos yhden hiukkasen massa tunnetaan, niiden lukumäärä saadaan näytteen massasta. Samalla tavalla kauppias voi arvioida ruuvien määrän punnitsemalla.
 
-Kemiassa hiukkaset lasketaan suurina erinä. Erän koko on sovittu, aivan kuten parissa on kaksi ja tusinassa kaksitoista.
+Kemiassa hiukkaset lasketaan suurina erinä. Erän koko on sovittu samalla tavalla kuin parissa on aina kaksi ja tusinassa kaksitoista kappaletta.
 
 ### Mooli on sovittu määrä
 
-**Yksi mooli** ($1\,\text{mol}$) sisältää $6{,}022 \cdot 10^{23}$ hiukkasta. Hiukkasten lukumäärä moolia kohti on Avogadron vakio, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$. **Ainemäärä** $n$ kertoo, kuinka monta moolia näytteessä on hiukkasia.
+**Yksi mooli** ($1\,\text{mol}$) sisältää $6{,}022 \cdot 10^{23}$ hiukkasta. Hiukkasten lukumäärä moolia kohti on Avogadron vakio, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$. **Ainemäärä** $n$ kertoo, kuinka monta moolia hiukkasia näytteessä on.
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-7-silicon-sphere.webp" alt="Kiiltävä sinertävä pallo kädessä. Pallon pinnassa heijastuu laboratorio."><figcaption>Puhtaasta piikiteestä hiottu pallo, jollaisten avulla Avogadron vakio määritettiin: atomien lukumäärä saadaan pallon tilavuudesta ja atomien välimatkoista kiteessä, ainemäärä massasta.</figcaption></figure>
 
-Ainemäärän yhteydessä sanotaan aina, mitä hiukkasia lasketaan. $1\,\text{mol}$ happiatomeja $\ce{O}$ on eri asia kuin $1\,\text{mol}$ happimolekyylejä $\ce{O2}$: molekyyleissä atomeja on kaksinkertainen määrä.
+Ainemäärän yhteydessä sanotaan aina, mitä hiukkasia lasketaan. $1\,\text{mol}$ happiatomeja $\ce{O}$ on eri asia kuin $1\,\text{mol}$ happimolekyylejä $\ce{O2}$: happimolekyyleissä on yhteensä kaksi moolia atomeja.
 
 <svg data-fig="maarat" viewBox="0 0 600 330" role="img" aria-label="Kolme sovittua määrää rinnakkain: pari on kaksi esinettä, tusina on kaksitoista (kananmunakennossa on 12 munaa) ja mooli on 6,022 kertaa kymmenen potenssiin 23 hiukkasta. Moolin astiaan piirretyt pisteet ovat vain esimerkki, eivät tarkka lukumäärä." style="max-width:100%;font-size:24px">
   <line x1="200" y1="24" x2="200" y2="306" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
@@ -717,7 +717,7 @@ Hiukkasen laji riippuu aineesta. Heliumissa lasketaan atomeja ja vedessä moleky
 
 ### Sama massa, eri määrä atomeja
 
-Kun massa on sama, ainemäärä $n = m/M$ on sitä suurempi, mitä pienempi moolimassa on. Alumiinin moolimassa on $26{,}98\,\text{g/mol}$ ja raudan $55{,}85\,\text{g/mol}$. Siksi $10\,\text{g}$:ssa alumiinia on noin kaksinkertainen määrä atomeja $10\,\text{g}$:aan rautaa verrattuna.
+Kun massa on sama, ainemäärä $n = m/M$ on sitä suurempi, mitä pienempi moolimassa on. Alumiinin moolimassa on $26{,}98\,\text{g/mol}$ ja raudan $55{,}85\,\text{g/mol}$. Siksi $10\,\text{g}$:ssa alumiinia on noin kaksi kertaa niin paljon atomeja kuin $10\,\text{g}$:ssa rautaa.
 
 <svg data-fig="al-fe" viewBox="0 0 600 446" role="img" aria-label="Kaksi vaakaa, kummallakin 10 g metallia. Malli: yksi piste on 10 potenssiin 22 atomia. Alumiinipisteitä on 22 ja rautapisteitä 11, koska yksi rauta-atomi on noin kaksi kertaa niin raskas kuin alumiiniatomi." style="max-width:100%;font-size:24px">
   <circle cx="82.5" cy="190" r="11" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
@@ -830,7 +830,7 @@ Mooli ei ole molekyyli eikä massan yksikkö. Se on ainemäärän yksikkö, joka
 
 Sama massa eri aineita ei sisällä samaa määrää hiukkasia, koska eri hiukkasten massat eroavat.
 
-$\ce{NaCl}$-molekyylejä ei ole, koska ruokasuola on ioniyhdiste. $1\,\text{mol}$ $\ce{O2}$ sisältää $2\,\text{mol}$ happiatomeja, ei yhtä.
+$\ce{NaCl}$-molekyylejä ei ole, koska ruokasuola on ioniyhdiste. Yhdessä moolissa happimolekyylejä $\ce{O2}$ on kaksi moolia happiatomeja, ei yhtä moolia.
 
 ## Tiivistelmä
 

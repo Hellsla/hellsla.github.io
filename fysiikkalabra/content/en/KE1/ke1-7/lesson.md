@@ -830,7 +830,7 @@ A mole is neither a molecule nor a unit of mass. It is the unit of amount of sub
 
 Equal masses of different substances do not contain equal numbers of particles, because the masses of the particles differ.
 
-There are no $\ce{NaCl}$ molecules, because table salt is an ionic compound. $1\,\text{mol}$ of $\ce{O2}$ contains $2\,\text{mol}$ of oxygen atoms, not one.
+There are no $\ce{NaCl}$ molecules, because table salt is an ionic compound. One mole of $\ce{O2}$ molecules contains two moles of oxygen atoms, not one mole.
 
 ## Summary
 

@@ -91,7 +91,7 @@
 **Kaava:** $N = \dfrac{m}{M} N_\mathrm{A}$, joten $\dfrac{N_\mathrm{v}}{N_\mathrm{h}} = \dfrac{M_\mathrm{h}}{M_\mathrm{v}}$
 **Muunnokset:** Ei tarvita: massat ja vakio supistuvat.
 **Sijoitus:** $\dfrac{N_\mathrm{v}}{N_\mathrm{h}} = \dfrac{44{,}01\,\text{g/mol}}{18{,}016\,\text{g/mol}} = 2{,}443$
-**Vastaus:** $2{,}44$ kertaa enemmän, kolme merkitsevää numeroa kuten massoissa.
+**Vastaus:** $2{,}44$-kertainen määrä, kolme merkitsevää numeroa kuten massoissa.
 **Järkevyys:** Vesimolekyyli on noin $2{,}4$ kertaa kevyempi kuin hiilidioksidimolekyyli, joten samaan massaan mahtuu niitä enemmän.
 
 ## ke1-7-L2-04
@@ -180,10 +180,10 @@ $m = 6{,}022 \cdot 10^{23} \cdot 25 \cdot 10^{-6}\,\text{kg} = 1{,}5055 \cdot 10
 ## ke1-7-L3-05
 **Annettu:** valmisteessa A $100\,\text{mg}$ $\ce{FeSO4}$, valmisteessa B $100\,\text{mg}$ $\ce{FeC4H2O4}$; $M(\ce{Fe}) = 55{,}85\,\text{g/mol}$, $M(\ce{S}) = 32{,}06\,\text{g/mol}$, $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$
 **Kysytty:** kumpi tabletti sisältää enemmän rautaa ja kuinka paljon
-**Periaate:** Kummassakin yhdessä kaavayksikössä on yksi rautaioni. Siksi raudan ainemäärä on sama kuin yhdisteen. Raudan osuus massasta riippuu yhdisteen moolimassasta.
+**Periaate:** Kummankin yhdisteen kaavayksikössä on yksi rautaioni. Siksi raudan ainemäärä on sama kuin yhdisteen. Raudan osuus massasta riippuu yhdisteen moolimassasta.
 **Taulukon lukeminen:** Taulukosta luetaan kummankin valmisteen yhdiste ja sen massa.
 **Kaava:** $m_\mathrm{Fe} = n M(\ce{Fe}) = \dfrac{m}{M} M(\ce{Fe})$
-**Muunnokset:** Ei tarvita: milligrammat säilyvät, koska moolimassojen suhde on paljas luku.
+**Muunnokset:** Ei tarvita: milligrammat säilyvät, koska moolimassojen suhteella ei ole yksikköä.
 **Sijoitus:** A: $$\begin{aligned} M &= 55{,}85\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 151{,}91\,\text{g/mol} \end{aligned}$$
 
 A: $m_\mathrm{Fe} = \dfrac{100\,\text{mg}}{151{,}91\,\text{g/mol}} \cdot 55{,}85\,\text{g/mol} = 36{,}8\,\text{mg}$

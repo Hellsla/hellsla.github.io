@@ -43,7 +43,7 @@
     {
       "id": "ke1-7-L1-03",
       "level": 1,
-      "text": "Vaa'alla on rypistetty alumiinifoliopallo. Kuinka suuri on pallon alumiinin ainemäärä?",
+      "text": "Vaa'alla on rypistetty alumiinifoliopallo. Kuinka monta moolia alumiinia pallossa on?",
       "answer": 2.0,
       "unit": "mol",
       "tolerance": 0.02,
@@ -168,7 +168,7 @@
     {
       "id": "ke1-7-L2-03",
       "level": 2,
-      "text": "Vaaoilla on vettä ja kuivajäätä eli kiinteää hiilidioksidia. Astioiden massa on jo vähennetty lukemista. Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on?",
+      "text": "Vaaoilla on vettä ja kuivajäätä eli kiinteää hiilidioksidia. Astioiden massa on jo vähennetty lukemista. Kuinka moninkertainen määrä molekyylejä vesinäytteessä on kuivajäänäytteeseen verrattuna?",
       "answer": 2.44,
       "unit": "",
       "tolerance": 0.02,
@@ -197,7 +197,7 @@
     {
       "id": "ke1-7-L2-05",
       "level": 2,
-      "text": "Sininen kuparisulfaatti on kidevettä sisältävä aine $\\ce{CuSO4.5H2O}$. Kuinka monta moolia vettä on $12{,}5\\,\\text{g}$:ssa sitä?",
+      "text": "Sininen kuparisulfaatti on kidevettä sisältävä aine $\\ce{CuSO4.5H2O}$. Kuinka monta moolia kidevettä on $12{,}5\\,\\text{g}$:n näytteessä?",
       "answer": 0.25,
       "unit": "mol",
       "tolerance": 0.02,
@@ -286,7 +286,7 @@
     {
       "id": "ke1-7-L3-04",
       "level": 3,
-      "text": "Kuvaajassa on erään metallin näytteiden massa ainemäärän funktiona. Näytteet ovat alumiinia, rautaa tai kuparia. Määritä kuvaajasta moolimassa ja päättele, mikä metalli on kyseessä. Ilmoita moolimassa.",
+      "text": "Kuvaaja esittää erään metallin näytteiden massaa ainemäärän funktiona. Näytteet ovat alumiinia, rautaa tai kuparia. Määritä kuvaajasta moolimassa ja päättele, mikä metalli on kyseessä. Ilmoita moolimassa.",
       "answer": 63,
       "unit": "g/mol",
       "tolerance": 0.04,
@@ -302,7 +302,7 @@
     {
       "id": "ke1-7-L3-05",
       "level": 3,
-      "text": "Kahdesta keksitystä rautavalmisteesta on tiedot taulukossa. Kummassa yhdessä tabletissa on enemmän rautaa? Perustele laskemalla kummankin raudan massa. Kirjoita kenttään suuremman raudan massa. Vertailu on laskuharjoitus, ei annosteluohje.",
+      "text": "Kahdesta keksitystä rautavalmisteesta on tiedot taulukossa. Kumman valmisteen tabletissa on enemmän rautaa? Perustele laskemalla raudan massa kummassakin tabletissa. Kirjoita kenttään suurempi massoista. Vertailu on laskuharjoitus, ei annosteluohje.",
       "answer": 36.8,
       "unit": "mg",
       "tolerance": 0.02,
