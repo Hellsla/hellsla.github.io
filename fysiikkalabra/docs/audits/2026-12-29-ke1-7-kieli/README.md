@@ -29,10 +29,45 @@ Merkitys, luvut ja oikeat vastaukset eivät muutu.
 
 Turvaohjetta ("Mitään ei kuumenneta, sekoiteta eikä maisteta") ei muuteta ilman opettajan hyväksyntää.
 
-## Kokeiden 1 ja 2 ohjeet: ehdotus, odottaa opettajan hyväksyntää
+## Kokeiden 1 ja 2 ohjeet (opettaja hyväksyi 2026-12-29, B 1161)
 
 Opettaja 2026-12-29: "En ymmärrä mitä tässä edes kysytään" (koe 1) ja "ainemäärää ei voi mitata vaa'alla" (koe 2).
 Simulaatio kokeiltiin julkaistulla sivulla: kumpikin koe toimii, lukemat ovat oikein ja taulukko täyttyy. Vika on ohjeissa.
 
-- **Koe 1**, oikealle vaa'alle veden tilalle rauta: "Kummassa on enemmän atomeja, 10 g:ssa alumiinia vai 10 g:ssa rautaa? Tarkista ennusteesi. Paina *Alkutila*. Vertaa vaakojen hiukkasmääriä. Kirjaa alumiinin lukemat, vaihda sitten vasemmalle vaa'alle rauta ja kirjaa sen lukemat."
-- **Koe 2**: "Kuinka paljon painaa 0,50 mol eri aineita? Vaaka näyttää vain massan. Ainemäärän simulaatio laskee massasta ja moolimassasta, ja se lisää astiaan ainetta, kunnes sitä on 0,50 mol. Vaihda vasemman vaa'an ainetta ja kirjaa vähintään kahden aineen massa. Mikä muuttuu ja mikä pysyy samana, kun aine vaihtuu?"
+- **Koe 1**, oikealle vaa'alle veden tilalle rauta: "Kummassa on enemmän atomeja, 10 g:ssa alumiinia vai 10 g:ssa rautaa? Tarkista ennusteesi. Paina *Alkutila* ja vertaa hiukkasten lukumääriä. Kirjaa alumiinin lukemat. Vaihda sitten vasemmalle vaa'alle rauta ja kirjaa sen lukemat."
+- **Koe 2**: "Kuinka paljon 0,50 mol eri aineita painaa? Vaaka mittaa vain massan. Simulaatio laskee, kuinka monta grammaa ainetta tarvitaan, jotta sitä on 0,50 mol. Vaihda vasemman vaa'an ainetta ja kirjaa vähintään kahden aineen massa. Mikä muuttuu ja mikä pysyy samana, kun aine vaihtuu?"
+
+## Moolimassat kaavoina (opettajan ohje 2026-12-29, B 1159)
+
+Opettaja merkitsi happikaasun lauseen ja sakkaroosin kaavan: "Ennemmin kaavana latex ja kertoimet mukaan moolimassan kaavaan. Laita muistiin".
+Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 (fi, fi-easy, en) omiksi kaavoikseen:
+
+- Happikaasu: M(O₂) = 2 · M(O) = 2 · 16,00 g/mol = 32,00 g/mol. Lause ennen kaavaa: "Happikaasu koostuu O₂-molekyyleistä, ja jokaisessa molekyylissä on kaksi happiatomia:"
+- Sakkaroosi: M(C₁₂H₂₂O₁₁) = 12 · M(C) + 22 · M(H) + 11 · M(O) = 12 · 12,01 g/mol + 22 · 1,008 g/mol + 11 · 16,00 g/mol = 342,296 g/mol
+- Kalsiumhydroksidi: M(Ca(OH)₂) = M(Ca) + 2 · M(O) + 2 · M(H) = 40,08 g/mol + 2 · 16,00 g/mol + 2 · 1,008 g/mol = 74,096 g/mol
+- Kidevesi: M(CuSO₄ · 5 H₂O) = M(CuSO₄) + 5 · M(H₂O) = 159,61 g/mol + 5 · 18,016 g/mol = 249,69 g/mol
+- Samat vaiheet tarkistetaan esimerkeistä, palautteista ja ratkaisuista (muun muassa M = 2 M(H) + M(O), 7-2, 7-14, NaCl).
+
+## Aineen kaava sulkeisiin (opettajan ohje 2026-12-29, B 1160)
+
+"Sulkeisiin aineen kemiallinen kaava aina": opettaja merkitsi esimerkin 1 vaiheen 5 kohdan "M = 2 · 1,008 g/mol + …". Sääntö: `docs/chemistry-guardrails.md` §4.
+
+- Esimerkki 1, vaihe 3: M(H₂O) = 2 · M(H) + M(O); n(H₂O) = m(H₂O) / M(H₂O); N(H₂O) = n(H₂O) · N_A. Vaihe 5: M(H₂O) = 2 · 1,008 g/mol + 16,00 g/mol = 18,016 g/mol, ja n ja N samoin.
+- Kaikki tehtävät, ratkaisut, palautteet, "Etsi virhe" -laskut, tarkistustehtävät ja kuvien tekstit: myös alaindeksit N_H, N_O, n_v, M_Al, m_Fe, M_h ja M_v muutetaan sulkumerkinnäksi.
+- Yleiset kaavat n = N/N_A ja n = m/M, kuvaajan M = Δm/Δn sekä tuntemattoman aineen M (7-16, 7-19) jäävät ilman sulkeita.
+
+## Sijoituksessa kaava näkyviin (opettajan ohje 2026-12-29, B 1162)
+
+"Sijoituksen tekemisessä kaava näkyviin". Sääntö: `docs/chemistry-guardrails.md` §4. Esimerkin 1 vaihe 5 ja kaikki ratkaisujen
+**Sijoitus**-kohdat (tehtävät, esimerkki 3, tarkistustehtävät): suureyhtälö, sijoitus yksiköineen, tulos, kukin omalla rivillään `aligned`-rakenteessa.
+
+## Moolimassaa ei pyöristetä (opettajan ohje 2026-12-29, B 1163)
+
+"Huom moolimassaa ei pyöristetä koskaan, taulukkokirja tarkkuus." Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 muuttuvat:
+
+- sakkaroosi 342,30 → 342,296; Ca(OH)₂ 74,10 → 74,096; Al(OH)₃:n palaute 78,00 → 78,004 ja virheellinen lasku 43,99 → 43,988; Al₂(SO₄)₃:n virheellinen lasku 150,0 → 150,02 (kaikki g/mol, `=` eikä `≈`)
+- kuva `moolimassa-osat`: M ≈ 74,10 g/mol → M(Ca(OH)₂) = 74,096 g/mol; kuva 1 mol aineita: 18,02 g → 18,016 g ja 342,3 g → 342,296 g (yhden moolin massa on moolimassan luku)
+- simulaation lukemat M: 18,0 → 18,016; 58,4 → 58,44; 27,0 → 26,98; raudalle 55,85 (näytetään taulukon arvo tai tarkka summa)
+- ratkaisu 7-20: M(FeC₄H₂O₄) 169,91 → 169,906 g/mol ja välisumma 114,06 → 114,056 g/mol
+- myös muut kohdat, joissa ratkaisu mainitsee pyöristetyn moolimassan laskussa. Järkevyys-kohdan suuruusluokka-arvio ("noin 18 g") jää.
+- ennallaan: mitatusta tai luetusta datasta määritetty moolimassa (7-16: 55,9; 7-19: 63)
