@@ -116,7 +116,7 @@
       "type": "experiment",
       "core": true,
       "title": "Experiment 1: same mass, different substances",
-      "intro": "Which has more atoms, $10\\,\\text{g}$ of aluminium or $10\\,\\text{g}$ of iron? Check your prediction. Press *Reset* and compare the numbers of particles. Record the readings for aluminium. Then switch the left scale to iron and record its readings.",
+      "intro": "Which has more atoms, $10\\,\\text{g}$ of aluminium or $10\\,\\text{g}$ of iron? Check your prediction. Press *Set up* and compare the numbers of particles. Record the readings for aluminium. Then switch the left scale to iron and record its readings.",
       "initial": {
         "tila": "m",
         "m": 10,
