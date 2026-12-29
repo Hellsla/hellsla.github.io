@@ -45,8 +45,8 @@ def doppler():
 
 
 def bands():
-    """The page's figure with "20 Hz" and "20 kHz" moved clear of the dashed leader lines."""
-    return _shift(_shift(_page().ranges(), r"20\,\text{Hz}", 36), r"20\,\text{kHz}", -36)
+    """The page's figure with "20 kHz" moved a little right. Nothing moves inward: that laid one limit on the other."""
+    return _shift(_page().ranges(), r"20\,\text{kHz}", 14)     # clear of the dashed line of "puhe"
 
 
 def speaker(f, x, y, s=1.0):

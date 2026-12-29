@@ -1,0 +1,376 @@
+{
+ "title": "Science across the Iron Curtain",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 5.1",
+   "fig": "kalvo/hero",
+   "keys": [
+    "A **tokamak** result from behind the **Iron Curtain**",
+    "How to measure a plasma with **laser** light",
+    "Evidence or circumstances?"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Whom do you believe?",
+   "left": [
+    {
+     "p": "August 1968, Novosibirsk: a Soviet physicist says his machine has heated a plasma to about ten million degrees.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why should a scientist believe a result from a rival country?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Western scientists could not visit the laboratory: their governments were rivals in the Cold War."
+  },
+  {
+   "type": "teoria",
+   "id": "curtain",
+   "title": "Science across a wall",
+   "left": [
+    {
+     "p": "The **Iron Curtain** divided East and West. Fusion research was open but stuck.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/curtain",
+     "f": false
+    },
+    {
+     "p": "If the fast **Bohm diffusion** were a law of nature, a fusion reactor would be impossible.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Fusion research had been open since the Geneva conference of 1958. In August 1968 Warsaw Pact armies invaded Czechoslovakia."
+  },
+  {
+   "type": "ennusta",
+   "id": "settle",
+   "title": "Settling the question",
+   "left": [
+    {
+     "p": "Which way would settle the doubt most convincingly?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/claim",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "The Soviet team repeats its measurement many times."
+      },
+      {
+       "text": "An outside team measures with a different method.",
+       "right": true
+      },
+      {
+       "text": "The world's leading experts vote."
+      }
+     ],
+     "row": true
+    },
+    {
+     "p": "**B.** Sources C and D show what happened.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "source-a",
+   "title": "Source A: Novosibirsk, 1968",
+   "left": [
+    {
+     "p": "**Lev Artsimovich**: the **T-3 tokamak** reached an electron temperature of about $1\\,\\text{keV}$.",
+     "f": false
+    },
+    {
+     "p": "It held its energy for more than $10\\,\\text{ms}$.",
+     "f": false
+    },
+    {
+     "p": "The temperature was **calculated** from the magnetic properties of the plasma.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/artsimovich",
+     "f": false,
+     "credit": "Photo: В. Савостьянов, Е. Кассин, CC BY 4.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "This was many times better than the Bohm rate and about ten times better than any other machine."
+  },
+  {
+   "type": "pohdi",
+   "id": "source-b",
+   "title": "Source B: why doubt?",
+   "left": [
+    {
+     "p": "**How could the magnetic method give a too high temperature?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/method",
+     "f": false
+    },
+    {
+     "p": "It measures the **total** energy. A few fast **runaway electrons** could carry much of it while most electrons stay cold.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Already in 1965 Lyman Spitzer of Princeton had questioned the Soviet measurements. The Soviet answer: the plasma was in thermal equilibrium, but their method could not prove it."
+  },
+  {
+   "type": "tilanne",
+   "id": "moscow",
+   "title": "Sources C and D: Moscow",
+   "left": [
+    {
+     "p": "Artsimovich invited a British team from **Culham** to measure T-3 with a **ruby laser**.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/moscow",
+     "f": false
+    },
+    {
+     "p": "On 22 July 1969 the signal appeared: about $1\\,\\text{keV}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "The Culham Five: Peacock, Forrest, Wilcock, Robinson and a technician. A person with valuable knowledge could travel only if properly accompanied; the team felt watched. About 88 shots by early August; the paper in Nature, November 1969, had a Soviet co-author, V. V. Sannikov."
+  },
+  {
+   "type": "ennusta",
+   "id": "spread",
+   "title": "Hotter electrons?",
+   "left": [
+    {
+     "p": "Laser light scatters off moving electrons into a range of wavelengths. **Hotter** electrons: what happens to the range?",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "It gets wider.",
+       "right": true
+      },
+      {
+       "text": "It gets narrower."
+      },
+      {
+       "text": "Same range, only brighter."
+      }
+     ]
+    },
+    {
+     "p": "**A.** Faster electrons, wider spread.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false,
+     "crop": "0 90 1070 360"
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "oivalla",
+   "id": "doppler",
+   "title": "The Doppler effect",
+   "left": [
+    {
+     "p": "In **Thomson scattering** free electrons scatter the laser light.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/doppler",
+     "f": false
+    },
+    {
+     "p": "Random motion in all directions spreads the light around $694\\,\\text{nm}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Shorter towards the detector, if the electron does not also move along the laser beam."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "width",
+   "title": "Width gives temperature",
+   "left": [
+    {
+     "fig": "kalvo/shape",
+     "f": false
+    },
+    {
+     "p": "The hotter the electrons, the **wider** the spectrum. This is a **direct** measurement.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "A few runaway electrons would add only a weak, far-away tail. The method does not depend on the Soviet magnetic measurements. Very little light is scattered, so a powerful laser was needed."
+  },
+  {
+   "type": "tulkitse",
+   "id": "read",
+   "title": "Read the width",
+   "left": [
+    {
+     "p": "**About how hot were T-3's electrons?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/widths",
+     "f": false
+    },
+    {
+     "p": "About $1\\,\\text{keV}$: $100\\,\\text{nm}$ lies between the two widest.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "kelvin",
+   "title": "Ten million degrees?",
+   "left": [
+    {
+     "p": "Calculate $T$ for $k_\\text{B}T = 1.00\\,\\text{keV}$.",
+     "f": false
+    },
+    {
+     "math": "T = \\frac{E}{k_\\text{B}}",
+     "f": "g1"
+    },
+    {
+     "math": "T = \\frac{1.00 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J}}{1.381 \\cdot 10^{-23}\\,\\text{J/K}}",
+     "f": "g2"
+    },
+    {
+     "answer": "$T \\approx 11.6 \\cdot 10^{6}\\,\\text{K}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kelvin",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "evidence",
+   "title": "Evidence or circumstance?",
+   "left": [
+    {
+     "p": "**Which one is scientific evidence about the plasma?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/evidence",
+     "f": false
+    },
+    {
+     "p": "**A.** A measurement others can check. **B** is a political circumstance: it may explain doubt, but says nothing about nature.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "verify",
+   "title": "Independent verification",
+   "left": [
+    {
+     "fig": "kalvo/verify",
+     "f": false
+    },
+    {
+     "p": "**Independent verification**: a different team, its own equipment, a different method.",
+     "f": "g1"
+    },
+    {
+     "p": "Repeating the same indirect measurement does not remove its weakness.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "A common misconception: the result was accepted because East–West relations improved. They had not; it was accepted because the measurement was independent and direct."
+  },
+  {
+   "type": "tilanne",
+   "id": "after",
+   "title": "The tokamak stampede",
+   "left": [
+    {
+     "fig": "kalvo/after",
+     "f": false
+    },
+    {
+     "p": "After 1969, laboratories around the world built tokamaks. ITER is a tokamak.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Princeton shut Model C down in December 1969; the Symmetric Tokamak started in May 1970 and within months matched T-3."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the question",
+   "left": [
+    {
+     "p": "**Why should a scientist believe a result from a rival country?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Judge the **evidence**, not the country.",
+     "f": "g1"
+    },
+    {
+     "p": "An independent team with a different method can check it.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

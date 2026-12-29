@@ -158,7 +158,7 @@ def drag():
     f.path("M470,160 q60,40 10,150 q-60,-60 -10,-150 Z", WHITE, INK, 3)
     f.arrow(205, 224, 205, 390, HEAT, 8, 26); f.circle(205, 224, 9, HEAT, WHITE, 2)
     f.arrow(474, 235, 474, 355, HEAT, 8, 22); f.circle(474, 235, 9, HEAT, WHITE, 2)
-    _t(f, 270, 372, "paino", HEAT, 32, 120); _t(f, 544, 320, "paino", HEAT, 32, 110)
+    _t(f, 270, 340, "paino", HEAT, 32, 120); _t(f, 544, 320, "paino", HEAT, 32, 110)
     # air resistance: the tip touches the object from outside (below), the arrow pushes upwards
     f.add('<g class="f" data-f="g1">')
     f.arrow(180, 262, 180, 236, COLD, 8, 14); f.arrow(457, 338, 457, 278, COLD, 8, 22)

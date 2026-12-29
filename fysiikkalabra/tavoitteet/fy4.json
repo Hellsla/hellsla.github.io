@@ -1,0 +1,11 @@
+{"v": 1, "course": "FY4", "goals": [
+  {"id": "fy4-1-t1", "theory": null, "sim": ["exp-2"], "example": "example", "main": ["fy4-1-L1-05", "fy4-1-L1-09", "fy4-1-L2-04", "fy4-1-L2-09", "fy4-1-L3-02"], "secondary": ["fy4-1-L2-05", "fy4-1-L2-06", "fy4-1-L3-05"]},
+  {"id": "fy4-1-t2", "theory": null, "sim": ["exp-3", "edestakainen"], "example": "example", "main": ["fy4-1-L1-01", "fy4-1-L1-02", "fy4-1-L1-03", "fy4-1-L1-07", "fy4-1-L2-01", "fy4-1-L2-02", "fy4-1-L2-03", "fy4-1-L3-01"], "secondary": ["fy4-1-L2-08", "fy4-1-L3-03"]},
+  {"id": "fy4-1-t3", "theory": null, "sim": ["exp-1", "data"], "example": "example", "main": ["fy4-1-L1-04", "fy4-1-L1-06", "fy4-1-L1-08", "fy4-1-L2-05", "fy4-1-L2-06", "fy4-1-L2-07", "fy4-1-L2-08", "fy4-1-L3-03", "fy4-1-L3-04", "fy4-1-L3-05"], "secondary": []},
+  {"id": "fy4-2-t1", "theory": "Kiihtyvyys kertoo, miten nopeus muuttuu", "sim": ["exp-2"], "example": "example", "main": ["fy4-2-L1-06"], "secondary": ["fy4-2-L1-01", "fy4-2-L1-02", "fy4-2-L3-05"]},
+  {"id": "fy4-2-t2", "theory": "Tasaisesti kiihtyvä liike ja $(t,v)$-kuvaaja", "sim": ["exp-1", "exp-3"], "example": "example", "main": ["fy4-2-L1-01", "fy4-2-L1-02", "fy4-2-L1-03", "fy4-2-L1-04", "fy4-2-L1-05", "fy4-2-L1-07", "fy4-2-L1-08", "fy4-2-L1-09", "fy4-2-L1-10", "fy4-2-L2-01", "fy4-2-L2-02", "fy4-2-L2-03", "fy4-2-L2-08", "fy4-2-L3-01", "fy4-2-L3-02", "fy4-2-L3-04", "fy4-2-L3-05"], "secondary": ["fy4-2-L2-05", "fy4-2-L2-06", "fy4-2-L2-07"]},
+  {"id": "fy4-2-t3", "theory": "Vapaa pudotus", "sim": ["putoaminen"], "example": "example", "main": ["fy4-2-L2-04", "fy4-2-L3-03"], "secondary": ["fy4-2-L2-06"]},
+  {"id": "fy4-3-t1", "theory": "Liike jatkuu ilman voimaa", "sim": ["exp-1"], "example": "example", "main": ["fy4-3-L1-06", "fy4-3-L2-06", "fy4-3-L3-05"], "secondary": ["fy4-3-L2-03"]},
+  {"id": "fy4-3-t2", "theory": "Voima ja vastavoima", "sim": ["tormays"], "example": "example", "main": ["fy4-3-L1-03", "fy4-3-L1-05", "fy4-3-L1-07", "fy4-3-L1-09", "fy4-3-L2-05", "fy4-3-L2-07", "fy4-3-L2-08", "fy4-3-L2-09"], "secondary": ["fy4-3-L3-04"]},
+  {"id": "fy4-3-t3", "theory": null, "sim": [], "example": "example", "main": ["fy4-3-L1-01", "fy4-3-L1-02", "fy4-3-L1-04", "fy4-3-L1-08", "fy4-3-L2-01", "fy4-3-L2-02", "fy4-3-L2-03", "fy4-3-L2-04", "fy4-3-L3-01", "fy4-3-L3-02", "fy4-3-L3-03", "fy4-3-L3-04"], "secondary": ["fy4-3-L3-05"]}
+]}
