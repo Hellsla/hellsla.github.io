@@ -28,11 +28,11 @@
         },
         {
           "text": "$8{,}00\\,\\text{g/mol}$",
-          "feedback": "Moolimassa ei puolitu molekyylissä. Kahden atomin massa lasketaan yhteen."
+          "feedback": "Kahden atomin molekyylin moolimassaa ei jaeta kahdella, vaan atomien moolimassat lasketaan yhteen."
         },
         {
           "text": "$6{,}022 \\cdot 10^{23}\\,\\text{g/mol}$",
-          "feedback": "Tämä on Avogadron vakion lukuarvo, joka on lukumäärä eikä massa."
+          "feedback": "Tämä on Avogadron vakion lukuarvo. Avogadron vakio kertoo hiukkasten lukumäärän moolia kohti, ei massaa."
         }
       ],
       "kind": [
@@ -209,7 +209,7 @@
     {
       "id": "ke1-7-L2-06",
       "level": 2,
-      "text": "Kuvassa on valmisruoan pakkausmerkintä (esimerkki). Kuinka suuri on yhden annoksen ruokasuolan $\\ce{NaCl}$ ainemäärä?",
+      "text": "Kuvassa on valmisruoan pakkausmerkintä (esimerkki). Kuinka monta moolia ruokasuolaa $\\ce{NaCl}$ yhdessä annoksessa on?",
       "answer": 0.031,
       "unit": "mol",
       "tolerance": 0.03,

@@ -58,7 +58,7 @@
 
 ### Hiukkaset lasketaan punnitsemalla
 
-Atomit, molekyylit ja ionit ovat aivan liian pieniä laskettaviksi yksi kerrallaan. Jos yhden hiukkasen massa tunnetaan, niiden lukumäärä saadaan näytteen massasta. Samalla tavalla kauppias voi arvioida ruuvien määrän punnitsemalla.
+Atomit, molekyylit ja ionit ovat aivan liian pieniä laskettaviksi yksi kerrallaan. Kun yhden hiukkasen massa tunnetaan, hiukkasten lukumäärä voidaan laskea näytteen massasta. Samalla tavalla kauppias voi arvioida ruuvien määrän punnitsemalla.
 
 Kemiassa hiukkaset lasketaan suurina erinä. Erän koko on sovittu samalla tavalla kuin parissa on aina kaksi ja tusinassa kaksitoista kappaletta.
 
@@ -226,7 +226,7 @@ Ainemäärän yhteydessä sanotaan aina, mitä hiukkasia lasketaan. $1\,\text{mo
 
 ### Hiukkasten lukumäärä ja ainemäärä
 
-Kun ainemäärä on $n$ ja hiukkasten lukumäärä $N$, ne riippuvat toisistaan näin:
+Kun ainemäärä on $n$ ja hiukkasten lukumäärä $N$, niiden välillä on tämä yhteys:
 
 ```latex
 n = \frac{N}{N_\mathrm{A}}
