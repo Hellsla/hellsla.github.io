@@ -45,7 +45,7 @@ def p2():
     sun(f, 250, 220, 160); f.circle(250, 220, 34, WHITE, SUN, 6)
     ring(f, 750, 220, 190, 110, METAL_EDGE, 70); ring(f, 750, 220, 190, 110, PINK, 26)
     word(f, 250, 430, "Sun's centre", 44, w=420); word(f, 750, 430, "ITER", 44, w=200)
-    tex(f, 500, 220, r"10\times", 48, w=130); arrow(f, 440, 270, 570, 270, SUN, 10, 30)
+    tex(f, 466, 180, r"10\times", 48, w=100); arrow(f, 422, 225, 515, 225, SUN, 10, 30)
     tex(f, 500, 520, r"p_\text{ITER} \text{ } ? \text{ } p_\text{Sun}", 60, w=700, h=90)
     return f.svg()
 
@@ -131,16 +131,19 @@ def aurora_path():
 
 
 def colours():
-    f = Fig("fy14pl-kv-co", 560, "Height above Finland: between about 100 and 150 kilometres electrons hit the air. Oxygen gives green light and higher up red light; nitrogen gives blue and violet light.", width=900)
-    f.rect(0, 0, 900, 470, "#0b1d3a")
+    f = Fig("fy14pl-kv-co", 520, "Height above Finland: electrons hit the air at about 100 to 150 kilometres. There oxygen gives green light and nitrogen blue and violet light; higher up oxygen gives red light.", width=900)
+    f.rect(0, 0, 900, 520, "#0b1d3a")
     for x in (80, 170, 260, 350):
-        f.line(x, 130, x, 400, "#40c057", 26); f.line(x, 80, x, 140, "#fa5252", 26); f.line(x, 395, x, 425, "#9775fa", 26)
+        f.line(x, 90, x, 200, "#fa5252", 26); f.line(x, 210, x, 420, "#40c057", 26); f.line(x, 420, x, 470, "#9775fa", 26)
     for x in (125, 215, 305):
-        ele(f, x, 45, 18); arrow(f, x, 66, x, 118, WHITE, 6, 20)
-    f.rect(0, 470, 900, 90, "#e7f5ff")
-    tex(f, 450, 515, r"100\text{–}150\,\text{km}\ \text{up}", 48, w=700)
-    for y, t, c in ((110, "red: oxygen", "#ffc9c9"), (270, "green: oxygen", "#d3f9d8"), (420, "blue, violet: nitrogen", "#e5dbff")):
-        word(f, 640, y, t, 42, c, w=470)
+        ele(f, x, 35, 18); arrow(f, x, 56, x, 108, WHITE, 6, 20)
+    word(f, 650, 130, "higher up, red: oxygen", 40, "#ffc9c9", w=470)
+    for y in (210, 470):
+        f.line(400, y, 440, y, WHITE, 5)
+    f.line(440, 210, 440, 470, WHITE, 5)
+    tex(f, 660, 245, r"100\text{–}150\,\text{km}", 48, WHITE, w=420)
+    word(f, 660, 340, "green: oxygen", 40, "#d3f9d8", w=420)
+    word(f, 660, 440, "blue, violet: nitrogen", 40, "#e5dbff", w=440)
     return f.svg()
 
 
@@ -159,7 +162,7 @@ def box():
 
 def compare():
     """The Sun's core and ITER's plasma side by side: hotter, and how many particles in a cubic metre."""
-    f = Fig("fy14pl-kv-cp", 520, "Two cubes of one cubic metre. The Sun's core: 15.7 million kelvins and 1.2 times 10 to the 32 particles. ITER's planned plasma: 150 million kelvins and 10 to the 20 ions.", width=1200)
+    f = Fig("fy14pl-kv-cp", 575, "Two cubes of one cubic metre. The Sun's core: 15.7 million kelvins and 1.2 times 10 to the 32 particles, ions and electrons. ITER's planned plasma: 150 million kelvins and 2 times 10 to the 20 particles, ions and electrons.", width=1200)
     for x, name, col in ((60, "Sun's core", "#ffe066"), (660, "ITER plasma", "#fcc2d7")):
         f.rect(x, 80, 480, 280, col, INK, 5, 12)
         word(f, x + 240, 40, name, 46, w=420)
@@ -169,7 +172,8 @@ def compare():
     for x, y in ((760, 160), (990, 130), (880, 270), (1070, 300)):
         f.circle(x, y, 8, INK)
     tex(f, 300, 420, r"1.57 \cdot 10^{7}\,\text{K}", 46, w=440); tex(f, 900, 420, r"1.5 \cdot 10^{8}\,\text{K}", 46, w=440)
-    tex(f, 300, 485, r"1.2 \cdot 10^{32}\ \text{per m}^3", 46, w=520); tex(f, 900, 485, r"1.0 \cdot 10^{20}\ \text{ions per m}^3", 46, w=580)
+    tex(f, 300, 485, r"1.2 \cdot 10^{32}\ \text{particles per m}^3", 40, w=580); tex(f, 900, 485, r"2.0 \cdot 10^{20}\ \text{particles per m}^3", 40, w=580)
+    word(f, 600, 545, "particles = ions + electrons", 36, MUTED, w=700)
     return f.svg()
 
 

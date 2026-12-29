@@ -109,7 +109,7 @@
    "title": "From gas to plasma",
    "left": [
     {
-     "p": "**Ionisation** frees electrons: an atom becomes an **ion** and a free electron.",
+     "p": "**Ionisation**: atom → **ion** + free electron.",
      "f": false
     },
     {
@@ -135,7 +135,7 @@
      "f": false
     },
     {
-     "p": "A plasma is **quasi-neutral**: almost as much + as - charge in any large volume. It reacts strongly to **magnetic fields**.",
+     "p": "A plasma is **quasi-neutral**: almost as much + as − charge in any large volume. It reacts strongly to **magnetic fields**.",
      "f": false
     },
     {
@@ -242,7 +242,7 @@
     }
    ],
    "layout": "graph",
-   "notes": "Classroom air has 2.5 · 10²⁵ molecules per m³, 250 000 times more than ITER has ions."
+   "notes": "Classroom air has 2.5 · 10²⁵ molecules per m³, 250 000 times more than ITER has ions (10²⁰ ions and as many electrons per m³)."
   },
   {
    "type": "esimerkki",
@@ -361,7 +361,7 @@
    "title": "Judge the headline",
    "left": [
     {
-     "p": "”Fusion reactor will be hotter than the Sun, so it needs walls that survive 150 million degrees.”",
+     "p": "“Fusion reactor will be hotter than the Sun, so it needs walls that survive 150 million degrees.”",
      "f": false
     },
     {

@@ -150,7 +150,7 @@ def potassium():
 
 
 def two_points():
-    f = Fig("fy14pe-kv-2p", 440, "Stopping voltage against frequency: two measured points, at 5.49 times ten to the 14 hertz 0.37 volts, and at 8.21 times ten to the 14 hertz 1.49 volts. A line passes through them.", width=700)
+    f = Fig("fy14pe-kv-2p", 480, "Stopping voltage against frequency: two measured points, at 5.49 times ten to the 14 hertz 0.37 volts, and at 8.21 times ten to the 14 hertz 1.49 volts. A line passes through them.", width=700)
     X = lambda v: 90 + (v - 5.0) * 160; Y = lambda u: 370 - u * 200
     arrow(f, 90, 370, 690, 370, INK, 4, 22); arrow(f, 90, 370, 90, 20, INK, 4, 22)
     f.line(X(5.2), Y(0.37 - .29 * 1.12 / 2.72), X(8.5), Y(1.49 + .29 * 1.12 / 2.72), COLD, 6)
@@ -158,7 +158,7 @@ def two_points():
         f.circle(X(v), Y(u), 13, HOT, WHITE, 3)
         f.line(X(v), Y(u), X(v), 370, MUTED, 2, "8 7"); f.line(90, Y(u), X(v), Y(u), MUTED, 2, "8 7")
         tex(f, X(v), 405, str(v), 36, w=130, h=48); tex(f, 48, Y(u), str(u), 36, w=90, h=48)
-    tex(f, 190, 40, r"U_\text{s}\,(\text{V})", 40, w=200); tex(f, 590, 330, r"f\,(10^{14}\,\text{Hz})", 36, w=220)
+    tex(f, 190, 40, r"U_\text{s}\,(\text{V})", 40, w=200); tex(f, 590, 450, r"f\,(10^{14}\,\text{Hz})", 36, w=220)
     return f.svg()
 
 

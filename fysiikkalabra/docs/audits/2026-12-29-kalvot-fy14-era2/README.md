@@ -27,9 +27,11 @@ Riippumatonta tiede- tai visuaalista arviota ei ole tehty.
 
 ## Huomattavaa
 - **Sivujen välinen ristiriita:** `fy14-sun-puzzle` (tiivistelmä) sanoo, että Auringon ydin on ”vain” 15 miljoonaa K. `fy14-plasma` sanoo 1,57 · 10⁷ K, ja `fy14-fusion-reactions` sekä `fy14-quantum-tunnelling` 15,7 miljoonaa K (fusion-reactionsin avauskysymys ja palaute myös ”noin 15”). Aurinko-esitys ei sano ytimen lämpötilaa lainkaan; Plasma-esitys käyttää oman sivunsa arvoa. Kumpi on oikea muoto sivuille, on sinun päätöksesi.
+- Plasma, kalvo 10: sivun taulukko antaa Auringon ytimelle 1,2 · 10³² ”hiukkasta” ja ITERille 1,0 · 10²⁰ ”ionia”. Kalvo vertaa kaikkia hiukkasia (ITER 2,0 · 10²⁰, ionit + elektronit). Että Auringon luku sisältää elektronit, ei lue sivulla; se on päätelty siitä, että p = nkT antaa sillä sivun paineen 2,7 · 10¹⁶ Pa.
+- Plasma, kalvo 8: sivu antaa 100–150 km korkeudeksi, jossa elektronit osuvat ilmaan, ja sanoo punaisen valon syntyvän ”ylempänä” ilman lukua; kalvo noudattaa tätä. Koordinaattorin mukaan punainen syntyy noin 200 km:n yläpuolella, jolloin sivun muotoilu kannattaa tarkistaa. Sivua ei muutettu.
 - Valosähkö, kalvo 12: kalvotesti varoittaa 47 % tyhjästä.
 - Kuvien tekstit jäävät T-näkymässä englanniksi, osassa kaavoja on desimaalipiste ja vastausrivin kirjain puuttuu (jaettu koneisto, sama kuin erässä 1).
-- Sanasto: uudet termit on lisätty `sanasto.json`:n loppuun, vanhoja ei muutettu. `lifetime` (elinikä) lisättiin, mutta mikään näistä esityksistä ei lopulta käytä sitä.
+- Sanasto: uudet termit on lisätty `sanasto.json`:n loppuun, vanhoja ei muutettu.
 
 ## Epävarmat suomennokset
 luminositeetti (säteilyteho), gravitaatiokutistuminen, logaritminen asteikko, karkuelektroni, Bohmin diffuusio, riippumaton varmistus, jarrujännite, kvasineutraalius, revontuliovaali, hiukkastiheys, energian koossapitoaika, kolmitulo, syttyminen.

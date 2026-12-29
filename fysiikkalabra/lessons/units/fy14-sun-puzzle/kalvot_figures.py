@@ -49,10 +49,10 @@ def flame(f, x, y, s):
 
 
 def coal():
-    f = Fig("fy14sp-kv-coal", 420, "A Sun made of coal: a ball of black lumps with flames on top, giving off energy in all directions. A question mark asks how long it lasts.", width=1100)
-    for k, dx in enumerate((-100, -40, 30, 95)): flame(f, 420 + dx, 82 + abs(dx) * .35, 34)
-    rays(f, 420, 230, 190, 275, 8, math.pi / 8)
-    lumps(f, 420, 230, 160)
+    f = Fig("fy14sp-kv-coal", 460, "A Sun made of coal: a ball of black lumps with flames on top, giving off energy in all directions. A question mark asks how long it lasts.", width=1100)
+    for k, dx in enumerate((-100, -40, 30, 95)): flame(f, 420 + dx * .8, 138 + abs(dx) * .3, 34)
+    rays(f, 420, 250, 150, 205, 8, math.pi / 8)
+    lumps(f, 420, 250, 125)
     tex(f, 920, 130, r"L = 3.83 \cdot 10^{26}\,\text{W}", 42, w=460)
     tex(f, 920, 260, r"t = \,?", 76, w=300, h=120)
     return f.svg()
@@ -147,10 +147,10 @@ def balance():
 def core():
     f = Fig("fy14sp-kv-core", 460, "The Sun cut open: a small hot core in the middle, about 10 percent of the mass, where hydrogen is turned into helium, and the large outer layers around it.", width=900)
     sun(f, 280, 230, 190)
-    f.circle(280, 230, 75, CORE, HEAT, 8)
-    tex(f, 280, 205, r"\text{H} \to \text{He}", 40, w=200)
-    f.line(330, 265, 570, 335, INK, 4)
-    tex(f, 720, 340, r"\text{core: } 10\,\% \text{ of } M", 40, w=300)
+    f.circle(280, 230, 105, CORE, HEAT, 8)
+    tex(f, 280, 230, r"\text{H} \to \text{He}", 38, w=200)
+    f.line(350, 300, 540, 350, INK, 4)
+    tex(f, 730, 360, r"\text{core: } 10\,\% \text{ of } M", 40, w=360)
     rays(f, 280, 230, 228, 275, 3, -math.pi / 6 - .4)
     tex(f, 720, 90, r"M = 1.99 \cdot 10^{30}\,\text{kg}", 36, w=320)
     tex(f, 720, 160, r"L = 3.83 \cdot 10^{26}\,\text{W}", 36, w=320)

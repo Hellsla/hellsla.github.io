@@ -81,9 +81,9 @@ Kaavoille, joissa vain desimaalimerkki eroaa, ei ole omaa riviä.
 
 **8. source**
 
-- EN: ”A star is drawing on some vast reservoir of energy … This reservoir can scarcely be other than the sub-atomic energy.”
+- EN: “A star is drawing on some vast reservoir of energy … This reservoir can scarcely be other than the sub-atomic energy.”
   - FI: ”Tähti ammentaa jostakin valtavasta energiavarastosta … Tämä varasto tuskin voi olla muuta kuin atomin sisäinen energia.”
-- EN: ”… the mass of the helium atom is less than the sum of the masses of the 4 hydrogen atoms which enter into it.”
+- EN: “… the mass of the helium atom is less than the sum of the masses of the 4 hydrogen atoms which enter into it.”
   - FI: ”… heliumatomin massa on pienempi kuin niiden 4 vetyatomin massojen summa, joista se koostuu.”
 - EN: **What kind of evidence is this?**
   - FI: **Millaista näyttöä tämä on?**
@@ -579,8 +579,8 @@ Kaavoille, joissa vain desimaalimerkki eroaa, ei ole omaa riviä.
 
 - EN: From gas to plasma
   - FI: Kaasusta plasmaksi
-- EN: **Ionisation** frees electrons: an atom becomes an **ion** and a free electron.
-  - FI: **Ionisaatiossa** elektroni irtoaa: atomista tulee **ioni** ja vapaa elektroni.
+- EN: **Ionisation**: atom → **ion** + free electron.
+  - FI: **Ionisaatio**: atomi → **ioni** + vapaa elektroni.
 - EN: Heating makes collisions hard enough to ionise. A **plasma** is ions and free electrons.
   - FI: Kuumennettaessa törmäykset kovenevat niin, että ne ionisoivat. **Plasma** on ioneja ja vapaita elektroneja.
 - EN: A hydrogen atom needs at least 13.6 eV. The American chemist Irving Langmuir named plasma in 1928. Nuclei and ions are red, electrons blue.
@@ -590,8 +590,8 @@ Kaavoille, joissa vain desimaalimerkki eroaa, ei ole omaa riviä.
 
 - EN: The fourth state
   - FI: Neljäs olomuoto
-- EN: A plasma is **quasi-neutral**: almost as much + as - charge in any large volume. It reacts strongly to **magnetic fields**.
-  - FI: Plasma on **kvasineutraalia**: suuressa tilavuudessa on lähes yhtä paljon + ja - varausta. Se reagoi voimakkaasti **magneettikenttään**.
+- EN: A plasma is **quasi-neutral**: almost as much + as − charge in any large volume. It reacts strongly to **magnetic fields**.
+  - FI: Plasma on **kvasineutraalia**: suuressa tilavuudessa on lähes yhtä paljon + ja − varausta. Se reagoi voimakkaasti **magneettikenttään**.
 - EN: **Almost neutral: why does it still conduct electricity?**
   - FI: **Lähes neutraali: miksi se silti johtaa sähköä?**
 - EN: Its free ions and electrons can move, and moving charges form a current.
@@ -638,8 +638,8 @@ Kaavoille, joissa vain desimaalimerkki eroaa, ei ole omaa riviä.
   - FI: **Miten ne ovat samanlaisia ja miten erilaisia? Kummassa paine on suurempi?**
 - EN: Both are plasma. ITER is hotter but far thinner, so its pressure is far lower.
   - FI: Molemmat ovat plasmaa. ITER on kuumempi mutta paljon harvempi, joten sen paine on paljon pienempi.
-- EN: Classroom air has 2.5 · 10²⁵ molecules per m³, 250 000 times more than ITER has ions.
-  - FI: Luokan ilmassa on 2,5 · 10²⁵ molekyyliä kuutiometrissä, 250 000 kertaa enemmän kuin ITERissä ioneja.
+- EN: Classroom air has 2.5 · 10²⁵ molecules per m³, 250 000 times more than ITER has ions (10²⁰ ions and as many electrons per m³).
+  - FI: Luokan ilmassa on 2,5 · 10²⁵ molekyyliä kuutiometrissä, 250 000 kertaa enemmän kuin ITERissä ioneja (kuutiometrissä 10²⁰ ionia ja yhtä monta elektronia).
 
 **11. example**
 
@@ -685,7 +685,7 @@ Kaavoille, joissa vain desimaalimerkki eroaa, ei ole omaa riviä.
 
 - EN: Judge the headline
   - FI: Arvioi otsikko
-- EN: ”Fusion reactor will be hotter than the Sun, so it needs walls that survive 150 million degrees.”
+- EN: “Fusion reactor will be hotter than the Sun, so it needs walls that survive 150 million degrees.”
   - FI: ”Fuusioreaktorista tulee Aurinkoa kuumempi, joten sen seinien on kestettävä 150 miljoonaa astetta.”
 - EN: **What is right and what is wrong? Use $p = nkT$ and two numbers.**
   - FI: **Mikä on oikein ja mikä väärin? Käytä kaavaa $p = nkT$ ja kahta lukuarvoa.**

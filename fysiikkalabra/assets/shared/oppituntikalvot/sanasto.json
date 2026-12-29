@@ -965,7 +965,6 @@
   "gravitational-energy": {"en": "gravitational energy", "fi": "gravitaatioenergia"},
   "helium": {"en": "helium", "fi": "helium"},
   "evidence": {"en": "evidence", "fi": "näyttö"},
-  "lifetime": {"en": "lifetime", "fi": "elinikä"},
   "logarithmic-scale": {"en": "logarithmic axis", "fi": "logaritminen asteikko", "match": "logarithmic(?: axis| scale)?"},
   "assumption": {"en": "assumption", "fi": "oletus", "match": "assumptions?|assume"},
   "solar-core": {"en": "core", "fi": "(Auringon) ydin"},

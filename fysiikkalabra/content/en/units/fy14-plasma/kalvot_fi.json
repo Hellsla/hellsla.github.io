@@ -109,7 +109,7 @@
    "title": "Kaasusta plasmaksi",
    "left": [
     {
-     "p": "**Ionisaatiossa** elektroni irtoaa: atomista tulee **ioni** ja vapaa elektroni.",
+     "p": "**Ionisaatio**: atomi → **ioni** + vapaa elektroni.",
      "f": false
     },
     {
@@ -135,7 +135,7 @@
      "f": false
     },
     {
-     "p": "Plasma on **kvasineutraalia**: suuressa tilavuudessa on lähes yhtä paljon + ja - varausta. Se reagoi voimakkaasti **magneettikenttään**.",
+     "p": "Plasma on **kvasineutraalia**: suuressa tilavuudessa on lähes yhtä paljon + ja − varausta. Se reagoi voimakkaasti **magneettikenttään**.",
      "f": false
     },
     {
@@ -242,7 +242,7 @@
     }
    ],
    "layout": "graph",
-   "notes": "Luokan ilmassa on 2,5 · 10²⁵ molekyyliä kuutiometrissä, 250 000 kertaa enemmän kuin ITERissä ioneja."
+   "notes": "Luokan ilmassa on 2,5 · 10²⁵ molekyyliä kuutiometrissä, 250 000 kertaa enemmän kuin ITERissä ioneja (kuutiometrissä 10²⁰ ionia ja yhtä monta elektronia)."
   },
   {
    "type": "esimerkki",

@@ -65,7 +65,7 @@ def claim():
 
 def method():
     """The magnetic measurement; the runaway electrons come with the answer."""
-    f = Fig("fy14ic-kv-me", 420, "A plasma column inside a magnetic coil connected to a meter that reads the total energy. With the answer: many slow electrons and a few extremely fast runaway electrons.", width=1100)
+    f = Fig("fy14ic-kv-me", 440, "A plasma column inside a magnetic coil connected to a meter that reads the total energy. With the answer: many slow electrons and a few extremely fast runaway electrons.", width=1100)
     f.rect(60, 110, 640, 180, PLASMA, METAL_EDGE, 6, 80)
     for x in (130, 630): f.add(f'<ellipse cx="{x}" cy="200" rx="34" ry="135" fill="none" stroke="{COIL}" stroke-width="16"/>')
     f.path("M630,335 C640,400 800,390 890,300", "none", INK, 4)
@@ -77,7 +77,7 @@ def method():
         x, y = 210 + (k % 5) * 80 + 30 * (k // 5), 160 + 80 * (k // 5)
         electron(f, x, y, 14); arrow(f, x + 14, y, x + 40, y - 6 + 12 * (k % 2), COLD, 4, 12)
     electron(f, 210, 200, 18); arrow(f, 228, 200, 580, 200, COLD, 12, 40)
-    word(f, 400, 360, "a few runaway electrons", 40, COLD, w=520)
+    word(f, 340, 405, "a few runaway electrons", 40, COLD, w=520)
     f.add("</g>")
     return f.svg()
 
@@ -178,9 +178,9 @@ def verify():
     ring(f, 600, 150, 190, 85); word(f, 600, 150, "T-3", 56, w=200)
     for x, a, b in ((180, "Soviet team", "magnetic method"), (1020, "Culham team", "laser light")):
         word(f, x, 60, a, 44, w=340); word(f, x, 115, b, 40, MUTED, w=340)
-    arrow(f, 300, 150, 385, 150, COIL, 12, 34); arrow(f, 900, 150, 815, 150, LASER, 12, 34)
+    arrow(f, 320, 182, 400, 182, COIL, 12, 34); arrow(f, 880, 182, 800, 182, LASER, 12, 34)
     f.add('<g class="f" data-f="g1">')
-    arrow(f, 210, 170, 470, 355, INK, 6, 24); arrow(f, 990, 170, 730, 355, INK, 6, 24)
+    arrow(f, 210, 200, 470, 355, INK, 6, 24); arrow(f, 990, 200, 730, 355, INK, 6, 24)
     f.rect(420, 360, 360, 72, "#d3f9d8", GOOD, 6, 14); tex(f, 600, 396, r"\text{both} \approx 1\,\text{keV}", 46, w=360)
     f.add("</g>")
     return f.svg()

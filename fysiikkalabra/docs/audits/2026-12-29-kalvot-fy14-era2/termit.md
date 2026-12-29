@@ -68,7 +68,6 @@ Uudet = lisätty sanasto.jsonin loppuun tässä erässä.
 | work function | irrotustyö |  |
 | threshold frequency | rajataajuus |  |
 | retarding voltage | jarrujännite | uusi |
-| threshold wavelength | raja-aallonpituus |  |
 | electronvolt | elektronivoltti |  |
 | quantum | kvantti |  |
 
