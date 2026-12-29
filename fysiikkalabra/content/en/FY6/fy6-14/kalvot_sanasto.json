@@ -7,7 +7,7 @@
     "led": [["source-voltage"]],
     "kynnys": [["diode"], ["forward-direction"], ["threshold-voltage", "right2"], ["ohms-law", "right3"]],
     "kaksinkertainen": [["resistor", "left4"]],
-    "etuvastus": [],
+    "etuvastus": [["series-resistor"], ["electric-current-sahkovirta"], ["source-voltage", "left3"]],
     "virhe": [["series-resistor"]],
     "esim": [["series-resistor"], ["internal-energy"]],
     "ratk": [["series-resistor"], ["in-series", "left2"], ["power", "left4"]],

@@ -11,7 +11,7 @@
     "koe2": [["voltmeter"], ["in-parallel"], ["in-series"]],
     "resistanssi": [["resistance"], ["ammeter"], ["voltmeter", "left2"]],
     "alue": [["measuring-range", "right1"]],
-    "virheraja": [["error-limit"]],
+    "virheraja": [["error-limit"], ["reading", "left3"], ["resolution", "left3"]],
     "osat": [["error-limit"], ["reading"], ["resolution"]],
     "esim": [["voltage"], ["error-limit"], ["reading"], ["measuring-range"]],
     "ratk": [["error-limit", "left4"], ["measuring-range", "left5"]],

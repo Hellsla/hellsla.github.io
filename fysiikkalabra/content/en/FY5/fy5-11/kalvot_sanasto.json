@@ -6,7 +6,7 @@
     "koysi": [["pulse"], ["fixed-end"], ["free-end"]],
     "paat": [["fixed-end", "left1"], ["free-end", "left2"], ["inverted", "left1"]],
     "huygens": [["huygens-principle"], ["wavefront", "left1"], ["wavelet", "left1"]],
-    "heijastuslaki": [],
+    "heijastuslaki": [["law-of-reflection"], ["angle-of-incidence", "left2"], ["angle-of-reflection", "left2"], ["surface-normal", "left3"]],
     "miksi": [["wavelet", "left1"]],
     "esim1": [["breakwater"], ["wavefront"], ["angle-of-incidence"], ["angle-of-reflection"]],
     "ratk1": [["wave-ray", "left1"], ["wavefront", "left1"], ["surface-normal", "left1"]],

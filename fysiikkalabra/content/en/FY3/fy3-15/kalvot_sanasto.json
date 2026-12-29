@@ -4,7 +4,7 @@
     "ennuste-vaihe": [],
     "maaritelma": [["energy-chain", "left2"], ["waste-heat", "left3"]],
     "sankey": [["condenser", "right2"]],
-    "hyotysuhde": [],
+    "hyotysuhde": [["efficiency"], ["power", "left3"], ["work", "left3"], ["waste-heat", "left4"]],
     "ketju": [["efficiency"]],
     "vesi": [["efficiency"], ["heat-engine", "g1"], ["kinetic-energy", "g1"]],
     "esim": [["efficiency"], ["waste-heat"]],

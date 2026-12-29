@@ -159,7 +159,7 @@ Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 
 
 ## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
 Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
-- 122.1 **Varattu: claude/palkki-symbolikalvot** (#2200). Kalvot, joilla palkki ei mahdu symboliluettelon kanssa (teksti alle 36 px), sekä kaavakalvot, joilta termejä jätettiin pois: yhteinen tyylikorjaus (`oppitunti.css`, symboliluettelon koko). Kuvat opettajalle ennen julkaisua.
+- 122.1 Vielä ilman palkkia: fy4-13 kalvo 14 (`veto`) ja fy5-2 kalvo 15 (`kantaja-paahan`), sisältö ei mahdu palkin kanssa (raportti `docs/audits/2026-12-28-palkki-symbolikalvot/`).
 - 122.2 FY9:n `kooste`- ja `tunnista`-kalvot ilman palkkia: rivi kerrallaan paljastuva luettelo vaatii muutoksen yhteiseen koodiin.
 
 ## 117. Korjauslistan avoimet kohdat (opettaja 2026-12-26, B 1098)

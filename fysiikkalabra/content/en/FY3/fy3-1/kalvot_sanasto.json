@@ -9,7 +9,7 @@
     "kuvaaja": [["extension"], ["directly-proportional", "g1"]],
     "massa-paino": [["mass"], ["weight", "left2"], ["force-meter", "left3"]],
     "kiloa": [["mass", "left2"], ["weight", "left3"]],
-    "paino": [],
+    "paino": [["weight"], ["mass"], ["free-fall-acceleration", "left3"]],
     "simulaatio": [],
     "suorat": [["weight"], ["mass"]],
     "esim1": [["mass"], ["weight"]],

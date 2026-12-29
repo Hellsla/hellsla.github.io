@@ -4,7 +4,7 @@
     "miksi": [],
     "kemia": [["chemical-energy"], ["fuel"], ["nuclear-energy", "left4"]],
     "ennuste": [["air-dry"], ["mass"]],
-    "lampoarvo": [],
+    "lampoarvo": [["heat-of-combustion"], ["mass", "left3"], ["air-dry", "left5"]],
     "kosteus": [["mass", "left2"]],
     "ruoka": [["heat-of-combustion", "left3"]],
     "hyoty": [["efficiency", "left2"], ["heat-of-combustion", "left3"]],

@@ -4,7 +4,7 @@
     "ennuste": [["interaction", "left3"], ["reaction-force", "left3"]],
     "lohkareet": [],
     "gravitaatio": [["gravitation-gravitaatio"], ["interaction"], ["acceleration", "left4"]],
-    "laki": [],
+    "laki": [["law-of-gravitation"], ["mass", "left2"], ["gravitational-constant", "left2"]],
     "etaisyys": [],
     "kaksinkertaista": [],
     "neliolaki": [],

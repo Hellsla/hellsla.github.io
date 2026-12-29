@@ -4,7 +4,7 @@
   "fotonit": [["photon"]],
   "ydin": [["decay"], ["mass-number", "left4"], ["charge-number", "left4"]],
   "simulaatio": [["half-life"]],
-  "sateily": [],
+  "sateily": [["radiation-dose"], ["radiation"], ["dose-rate", "left6"]],
   "tunnista": [],
   "virhe-taso": [["photon"], ["energy-level"]],
   "virhe-puoli": [["nucleus"], ["half-life", "left3"]],
