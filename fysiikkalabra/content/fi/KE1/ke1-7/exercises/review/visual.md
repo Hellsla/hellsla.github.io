@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 37942a15dc20a5ba
+CONTENT-HASH: 3a5c90f9804e85be
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json L1-02 — "Kuvassa on mallikuva" repeats itself — "Kuva on malli happikaasusta."
-- [Minor] exercises.json L2-03 — the comparison has no second term — "Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on kuin kuivajäänäytteessä?"
+- [Minor] exercises.json 7-2 — "Kuvassa on mallikuva" repeats itself — "Kuva on malli happikaasusta."
+- [Minor] solutions.md task 7-20, B — on the page the final "= 114,06 g/mol" shares a row with "+ 64,00 g/mol" and is not in the equals column — give the result its own aligned row.
 
 ## Checked
-- Delta. fig-8, 9, 10, 11 at 390; stage-exercises-390-2, 3.
-- open-exercises-1280-1 (happi figure and solution); contact-5 (L1-04 display chain, level 3 hints and solutions, L3-04 reading of 63 g/mol).
-- Figures folio, kaksi-vaakaa, caoh2, suolapakkaus and happi: legible, nothing clipped.
-- Opened level 2 solutions are not among the captures; their added units and aligned rows judged from the diff (layout checks pass).
+- Delta. fig-8 (foil ball) and fig-10 (Ca(OH)₂) at 390: clear, legible, nothing clipped.
+- open-exercises-L2-1280-6 (7-20 solution with units); contact-5; stage-exercises-390-2.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

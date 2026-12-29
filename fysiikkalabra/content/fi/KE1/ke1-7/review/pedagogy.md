@@ -1,22 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 63d3be9efdcb98f8
+CONTENT-HASH: b19d173c653e7bfa
 
 ## Blocking
 
 ## Polish
-- content/fi/KE1/ke1-7/inquiry.json:114 (exp-1) — "min 2" reveals the prediction also after recording only alumiini and vesi, without iron. — Start with water on the left (Al and Fe then both have to be chosen), or say in the intro "Kirjaa sekä alumiini että rauta" and require it if the format allows.
-- content/fi/KE1/ke1-7/inquiry.json:170 (exp-2 "measure") — only m is recorded, although the conclusion is that the counts stay equal. — Record N (10^23) too.
-- content/fi/KE1/ke1-7/inquiry.json:175 — "montako pistettä" asks the student to count about 30 small dots. — "Vertaa kummankin vaa'an pisteiden määrää ja lukua $N$."
-- content/fi/KE1/ke1-7/lesson.md:723 — clumsy comparison. — "Siksi $10\,\text{g}$:ssa alumiinia on noin kaksi kertaa niin paljon atomeja kuin $10\,\text{g}$:ssa rautaa."
-- content/fi/KE1/ke1-7/lesson.md:327 — the sugar-crystal photo (space station) illustrates neither the molar-mass sum nor the amount of substance. — Tie the caption to it (each crystal holds sakkaroosi molecules, 342,30 g/mol) or drop the photo.
+- lesson.md:222 ("Mooli on sovittu määrä") — at 1280 px the photo lands beside the Kaava section, away from the Avogadro text it belongs to — keep it with its paragraph (shared layout, or move the photo up).
+- lesson.md:329 ("Kidevettä sisältävässä aineessa") — the notation "· 5 H2O" is not explained — add: "Merkintä $\cdot 5\,\ce{H2O}$ tarkoittaa, että yhtä kaavayksikköä kohti on viisi vesimolekyyliä."
+- lesson.md:777 — "Lasillisen veden massa vaa'alla on" reads awkwardly — "Vaa'alla olevassa lasissa on $250\,\text{g}$ vettä."
+- inquiry.json:81 — recording only water and salt also meets min 2, and the feedback then cites Al/Fe readings the student has not seen — word it "Vertaa alumiinin ja raudan lukemia: ...".
 
 ## Checked
-- "Sama massa, eri määrä atomeja" does not give the prediction away: it sits in Teoria, after Ennusta and Tutki, and not in Pohdinta; its figure agrees with the simulation (22 and 11 dots).
-- Path: prerequisites suffice; the opening question is answered; staged seven-step example.
-- Prediction is refutable by koe 1; koe 2 shows equal amount, equal count, different masses; parameters locked.
-- Drawings and photos sit with their text and are legible at 390 px; non-scale models are marked.
-- Figure descriptions give the data without the answer.
-- Simulation picture, controls and readout are clear at 390 px.
-- Transfer task, checks and exit ticket address real misconceptions.
-- Workload fits one lesson.
-- Exercise findings are in exercises/review/pedagogy.md.
+- Path from retrieval through prediction, two experiments, theory and staged example fits the slot; opening question answered.
+- Experiment 1 can refute the Al/Fe prediction; variables are locked; dots carry the comparison.
+- Theory figures and the 390 px captures are legible; the simulation is usable at 390 and 1280 px.
+- Option feedback repairs misconceptions; the check tasks and exit ticket test the core idea; workload is one lesson.
