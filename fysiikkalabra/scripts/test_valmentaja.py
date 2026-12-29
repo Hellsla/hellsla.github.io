@@ -19,7 +19,7 @@ def expect(name, cond, detail=""):
 # ---- part 1: the check names what is broken -------------------------------------------------------------------------
 T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-valmentaja-"))
 for f in ("curriculum.json", "competencies.json", "glossary.json", "local-courses.json"): shutil.copy(SRC / f, T / f)
-for d in ("scripts", "content", "lessons", "lang", "kertaus"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots", "review"))
+for d in ("scripts", "content", "lessons", "lang", "kertaus", "kemia"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots", "review"))
 ENV = {**os.environ, "FYSIIKKALABRA_ROOT": str(T)}
 SIDE = T / "kertaus/FY9.json"; ORIG = SIDE.read_text(encoding="utf-8")
 GOOD = json.loads(ORIG)

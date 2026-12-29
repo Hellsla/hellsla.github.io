@@ -145,7 +145,7 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 - 111.7 Loppuraportti simulaatiokohtaisesti (ongelma, korjaus, perustelu, testit, jäljellä).
 
 ## 115. Henkilökohtainen oppimisen ohjaus, pilotti FY4 luvut 1–3 (opettaja 2026-12-26 "laita muistiin"; brief `docs/briefs/henkilokohtainen-ohjaus-2026-12-26.md`)
-**EI ALOITETTU.** Suoritettujen ja osattujen tehtävien erottaminen, hajautettu kertaus "Muistatko vielä?" ja itsearviointimatriisi, joka ohjaa harjoitteluun. Yksi järjestelmä nykyisten osien päälle, ei rinnakkaista. Jaettu muutos: alkaa aikaisintaan, kun rivien 110, 111 ja 114 paketit ovat mainissa. Liittyy riveihin 25, 82.4 ja 86.11–86.12. Ei julkaista ilman opettajan lupaa.
+Luonnos ja viisi suositusta hyväksytty (B 1152); suunnitelma `docs/audits/2026-12-29-oppimisen-ohjaus/suunnitelma.md`. Rakennetaan kuutena pienenä jaettuna PR:nä yksi kerrallaan: 1 tavoitekartta ja tarkistin (varattu), 2 merkintöjen keruu, 3 varmuuskopio, QR ja tietosuoja, 4 matriisi ja tulokset, 5 kertaus ja "Tänään sinulle", 6 dokumentit. Valmis pilotti opettajalle ennen julkaisua. Lisätehtävät tavoitteisiin fy4-2-t1, fy4-2-t3 ja fy4-3-t1 pilotin jälkeen. Liittyy riveihin 25, 82.4 ja 86.11–86.12.
 
 ## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
@@ -153,8 +153,9 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 
 ## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
 Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 ja 3 (kemian ohje, `chemistry-reviewer`, tuotantolinja, mhchem) valmiit (#2199, #2201). Kemian asiantuntija tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`).
-- 121.4 Malliluku ke1-7 (`/lesson ke1-7`, suunnitelma `docs/kemia/ke1-7-suunnitelma.md`, B 1139). **Varattu: claude/lesson-ke1-7.** Luku, kuvat ja kotimittauksen ohje opettajalle ennen julkaisua; atomimassat opettaja vertaa MAOLiin.
-- 121.5 Linkki fysiikan etusivulta kemiaan, kun ensimmäiset oppitunnit ovat valmiit (paikka ja teksti opettajalle). Vaiheet 5–6 suunnitelmassa.
+- 121.4 KE1:n loput luvut mallin ke1-7 mukaan (sama laatu kuin fysiikassa, B 1143). Luvun ke1-7 pienet huomiot: Ca²⁺ on piirretty happea suuremmaksi (kuvat caoh2 ja moolimassa-osat; ioni on oikeasti pienempi kuin OH⁻), kuparisulfaattikuva puuttuu, muut PR:n #2202 kuvauksessa.
+- 121.5 Linkki fysiikan etusivulta kemiaan: ei toistaiseksi (opettaja 2026-12-29, B 1153). Ei tehdä ilman opettajan uutta pyyntöä.
+- 121.6 Luvun ke1-7 käännös englanniksi (en) ja selkosuomeksi (fi-easy), kun sen suomi on verkossa; sivun tallennusavain kielittäin tarkistetaan samalla (opettaja 2026-12-28 "Do the translatkons also", B 1144). Työkalut ja etusivu sekä KE1–KE7 on käännetty (B 1146). Varattu: claude/ke1-7-kielet. Tarkistuksen puute (2026-12-29): `translate_kit.py` pitää yhden pienellä alkavan sanan tekstejä (kokeen `names` ja `values`, esim. vertailu, massa, alumiini) tunnisteina eikä anna niitä kääntäjälle, ja `check_i18n.py` hyväksyy ne suomeksi jääneinä; ke1-7:ssä korjattu käsin, työkalu korjattava erikseen.
 
 ## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
 Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
@@ -169,12 +170,11 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
 - 117.9 FY1–FY2: FY1-koe (1), FY2-koe (tehtävän 2 b kaava kahdelle riville), FY1-sovella (2) ja FY2-rutiinit (3) omien katselmointiensa kautta (lista `docs/audits/2026-12-26-kuvakorjaukset-fy1-2/TEKSTIT.md`, "Ei tehty"). Uudet piirrokset on hyväksytty (B 1115) ja tulevat #2159:n mukana. Sama jäähdytystornin tunnus vielä: fy3-11 `hero`, FY14 fusion-society (`docs/audits/2026-12-26-piirrokset-fy1-2/README.md`).
-- 117.10 FY9: `fy9-energia-pankki` `tikapuut-kohteet` (viiva tekstin läpi). FY10 ja FY14 julkaistu #2171.
-- 117.11 FY6, pieniä kuvakorjauksia (#2162:n huomiot): fy6-4:n WebP-piireissä (series, mixed, task-parallel, task-mixed, siirto-mixed) rako johtimen ja pariston levyn välissä; fy6-13 `source()` valkoinen laatikko; fy6-1 valkoiset täytöt. Lisäksi fy4-5 `hissi-c`: nopeusnuoli on punainen kuten voimat; muualla nopeus on sininen. Rutiinitehtävien kuvat: `rutiini-energiahavio` (E_k on sininen ja W oranssi, B 1039: E_k oranssi) ja `fy9-rutiini-noste` (nostevoiman nuoli on kappaleen sisällä, B 820: ulkoa, kärki koskettaa kappaletta).
-- 117.12 FY1:n simulaatiot (haara `claude/simulaatiot-fy1-piirto`): Suuri Magellanin pilvi (hyväksytty, B 1115), fy1-3:n asteikon viivat, fy1-6:n pysäytys näytetylle kymmenesosalle. Täydet katselmoinnit kerralla kaikilla kolmella kielellä.
-- 117.13 FY8 (ja FY7, FY9): julkaistuja kuvia ilman kirjattua hyväksyntää: fy8-8 `chart`, `spectrum`; fy8-12 `energia`, `tuntematon`; FY8-koe `k1-stop`, `k2-graph`, `k3-graph`, `k6-graph`; FY7-koe `k1-flux`, `k2-graph`, `k7-graph`; FY9-koe `hero` ja kuvaajat. Yksi arkki opettajalle.
-- 117.14 Julkaistujen oppituntikalvojen pienet virheet (#2169:n raportti, `docs/audits/2026-12-26-kalvot-en-fi-laajennus/README.md`, "Julkaistujen esitysten virheet"): fy4-5 "An lift", fy2-7 lähdemerkintä, päällekkäiset kuvan nimet 14 luvussa, FY9:n katkeavat simulaatiolukemat, fy5-5 `miksi`: sama voima on englanniksi 2,0 N ja suomeksi 1,96 N. Lisäksi fy5-14 kalvo 6 ("20 Hz" ja "20 kHz") ja fy5-13 kalvo 10 ("displacement of the air" ja "open at both ends") päällekkäin. Kuvat opettajalle NYT/UUSI.
+- 117.11 FY6:n ja rutiinitehtävien kuvakorjaukset sekä fy4-5 `hissi-c`: valmiina PR:ssä #2210, katselmoinnit ja kirjaukset puuttuvat.
+- 117.12 FY1:n simulaatiot (#2211): valmiina, täydet katselmoinnit kaikilla kolmella kielellä puuttuvat.
+- 117.13 Kuvat hyväksytty (B 1151); `approve-figure`-merkinnät PR:ssä #2210. Pieni parannus: fy8-8 `chart` "liian vähän: β⁺" → "liian vähän neutroneja: β⁺".
+- 117.14 Jäljellä (raportti `docs/audits/2026-12-29-kalvot-pienet-virheet/`): fy9-kaasut-kalvon simulaation valikko katkeaa englanniksi (simulaation tyyli tai `lang/en.json`).
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
 
 ## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
-- 120.2 Muut FY14- ja TSC-oppitunnit samalla tavalla erissä (mallit B 1124; FY14:n erä 1 B 1131). Kunkin erän kalvot ja termit opettajalle ennen julkaisua.
+- 120.2 Muut FY14- ja TSC-oppitunnit samalla tavalla erissä (mallit B 1124; FY14 erät 1–2 B 1131 ja B 1149, TSC 1, 3 ja 4 B 1150). Jäljellä 16 englanninkielistä ja viisi ranskankielistä FY14-esitystä sekä TSC:n oppitunnit 5–16. Kunkin erän kalvot ja termit opettajalle ennen julkaisua. FY14-sivujen ero: sun-puzzle sanoo Auringon ytimen lämpötilaksi 15, muut sivut 15,7 miljoonaa K.

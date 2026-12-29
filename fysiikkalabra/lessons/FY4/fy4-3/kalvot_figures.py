@@ -4,7 +4,7 @@ import pathlib
 import re
 import importlib.util
 import figlib
-from figlib import (Fig, INK, MUTED, WHITE, RULE, ICE, ICE_EDGE, GLASS, COLD, COLD_LIGHT, HOT, HOT_LIGHT, HEAT_LIGHT,
+from figlib import (translate, Fig, INK, MUTED, WHITE, RULE, ICE, ICE_EDGE, GLASS, COLD, COLD_LIGHT, HOT, HOT_LIGHT, HEAT_LIGHT,
                     GOOD, SAND_LIGHT, SAND, SAND_DARK, ALUMINIUM, METAL_EDGE, IRON, COPPER)
 from fbd import FBD, ground, VELOCITY
 
@@ -114,15 +114,20 @@ def pot_fbd():
     return f.svg()
 
 
+def _pair(sub):
+    """The interaction pair's label in italics; its letters are translated like a word (English: ER, RE, exhaust and rocket)."""
+    return r"\overline{F}_{%s}" % translate(r"\text{%s}" % sub)[6:-1]
+
+
 def rocket_pair():
     f = Fig("kal-rocket", 460, "Vuorovaikutuspari erikseen: kaasut työntävät rakettia ylöspäin ja raketti kaasuja alaspäin yhtä suurella voimalla.", size=34)
     f.tex(110, 40, r"\text{raketti}", "middle", INK, 34, 180)
     f.tex(360, 40, r"\text{kaasut}", "middle", INK, 34, 180)
     a = FBD(f, 1.0, body=(110, 180, 90, 150), a_dir=(0, 1))
-    a.force("F_KR", (0, 120), (110, 255), "applied", push=True, tex=r"\overline{F}_{KR}", lab=(58, -20))
+    a.force("F_KR", (0, 120), (110, 255), "applied", push=True, tex=_pair("KR"), lab=(58, -20))
     a.draw()
     b = FBD(f, 1.0, body=(360, 310, 130, 90), a_dir=(0, -1))
-    b.force("F_RK", (0, -120), (360, 265), "applied", push=True, tex=r"\overline{F}_{RK}", lab=(58, 20))
+    b.force("F_RK", (0, -120), (360, 265), "applied", push=True, tex=_pair("RK"), lab=(58, 20))
     b.draw()
     return f.svg()
 

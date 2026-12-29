@@ -55,9 +55,11 @@ for d in [SITE] + [x for x in sorted(SITE.iterdir()) if x.is_dir() and (x / "ind
     nolink = [x.name for x in pages if 'rel="manifest" href="manifest.webmanifest"' not in x.read_text(errors="ignore")]
     expect(f"{nm}: every page links the manifest", not nolink, nolink[:5])
 # the chemistry pages (scripts/kemia.py) are in the root app: its scope "./" covers ke/, and they link its manifest, not one of their own
-ke = sorted((SITE / "ke").glob("*.html"))
-nolink = [x.name for x in ke if 'rel="manifest" href="../manifest.webmanifest"' not in x.read_text(errors="ignore")]
-expect("ke: every chemistry page links the root's manifest", ke and not nolink, nolink[:5])
+# (another language's site/<lang>/ke/ links that language's manifest the same way)
+for folder in [SITE / "ke"] + sorted(SITE.glob("*/ke")):
+    ke = sorted(folder.glob("*.html"))
+    nolink = [x.name for x in ke if 'rel="manifest" href="../manifest.webmanifest"' not in x.read_text(errors="ignore")]
+    expect(f"{folder.relative_to(SITE)}: every chemistry page links its language's manifest", ke and not nolink and (folder.parent / "manifest.webmanifest").is_file(), nolink[:5])
 
 OVERRIDE = {}
 

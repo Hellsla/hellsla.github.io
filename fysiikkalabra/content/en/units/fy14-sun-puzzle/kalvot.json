@@ -1,0 +1,395 @@
+{
+ "title": "The puzzle of the Sun's energy",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion 3.1",
+   "fig": "fy14-sun-puzzle/hero",
+   "keys": [
+    "Why **burning** and **contraction** are not enough",
+    "How helium revealed the answer: **fusion**",
+    "How long can the Sun shine?"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Why hasn't the Sun burned out?",
+   "left": [
+    {
+     "p": "Every second the Sun sends out $3.83 \\cdot 10^{26}\\,\\text{J}$. That is more than humankind uses in half a million years.",
+     "f": false
+    },
+    {
+     "fig": "fy14-sun-puzzle/hero",
+     "f": false
+    },
+    {
+     "p": "**What could keep the Sun shining for billions of years?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Rocks hold fossils of living things that needed sunlight hundreds of millions of years ago. Collect first ideas."
+  },
+  {
+   "type": "ennusta",
+   "id": "coal",
+   "title": "A Sun made of coal",
+   "left": [
+    {
+     "p": "The whole Sun is coal, with plenty of oxygen, at today's power. How long could it shine?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/coal",
+     "f": false
+    },
+    {
+     "row": true,
+     "f": false,
+     "options": [
+      {
+       "text": "A few thousand years",
+       "right": true
+      },
+      {
+       "text": "A few million years"
+      },
+      {
+       "text": "A few billion years"
+      }
+     ]
+    },
+    {
+     "p": "**A.** Only about $5000$ years.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "coal-calc",
+   "title": "Test the chemical explanation",
+   "left": [
+    {
+     "math": "t = \\frac{E}{L} = \\frac{qM}{L}",
+     "f": false
+    },
+    {
+     "math": "t = \\frac{32.5 \\cdot 10^{6}\\,\\text{J/kg} \\cdot 1.99 \\cdot 10^{30}\\,\\text{kg}}{3.83 \\cdot 10^{26}\\,\\text{W}} = 1.69 \\cdot 10^{11}\\,\\text{s}",
+     "f": "g1"
+    },
+    {
+     "answer": "$t \\approx 5000$ years: far too short.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/anthracite",
+     "f": false
+    }
+   ],
+   "cols": "c64",
+   "notes": "Anthracite is the best case, and the oxygen is not counted. One year is 3.156 · 10⁷ s. Chemical reactions release only a few electronvolts per molecule."
+  },
+  {
+   "type": "oivalla",
+   "id": "contraction",
+   "title": "A slowly shrinking Sun",
+   "left": [
+    {
+     "p": "Helmholtz, 1854: in **gravitational contraction**, gravitational energy turns into heat, as when a falling stone warms the ground.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/shrink",
+     "f": false
+    },
+    {
+     "p": "Kelvin: the Sun has shone for under $100$ million years (1862), later only about $20$ million (1887).",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "conflict",
+   "title": "Kelvin against the geologists",
+   "left": [
+    {
+     "p": "**Why did Kelvin's limit conflict with geology and biology?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/limits",
+     "f": false
+    },
+    {
+     "p": "Rocks form and species evolve over hundreds of millions of years. Kelvin's physics was right, but one energy form was still unknown.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "In 1903 Pierre Curie and Albert Laborde found that radium gives off heat without any chemical reaction: energy was hidden inside atoms."
+  },
+  {
+   "type": "ennusta",
+   "id": "models",
+   "title": "The best explanation",
+   "left": [
+    {
+     "p": "Which could keep the Sun shining for billions of years?",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "fig": "kalvo/opt_shrink"
+      },
+      {
+       "fig": "kalvo/opt_cool"
+      },
+      {
+       "fig": "kalvo/opt_nuclear",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**A** slow shrinking · **B** stored heat, slowly cooling · **C** a little mass turns into energy in nuclei",
+     "f": false
+    },
+    {
+     "p": "**C.** Contraction and cooling run out far too soon.",
+     "f": true
+    }
+   ],
+   "layout": "pick"
+  },
+  {
+   "type": "tulkitse",
+   "id": "source",
+   "title": "Eddington, Cardiff 1920",
+   "left": [
+    {
+     "p": "“A star is drawing on some vast reservoir of energy … This reservoir can scarcely be other than the sub-atomic energy.”",
+     "f": false
+    },
+    {
+     "p": "“… the mass of the helium atom is less than the sum of the masses of the 4 hydrogen atoms which enter into it.”",
+     "f": false
+    },
+    {
+     "p": "**What kind of evidence is this?**",
+     "f": false
+    },
+    {
+     "p": "A laboratory measurement of the masses of atoms.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eddington",
+     "f": false,
+     "credit": "Photo: Bain News Service, public domain, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c64",
+   "notes": "Short extracts. Read them aloud in pairs. Nobody had fused hydrogen in 1920."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mass",
+   "title": "The missing mass",
+   "left": [
+    {
+     "fig": "kalvo/balance",
+     "f": false,
+     "crop": "-240 60 1380 380"
+    },
+    {
+     "p": "$4 \\cdot 1.007825\\,\\text{u} > 4.002603\\,\\text{u}$: $0.71\\,\\%$ of the mass leaves as energy, $E = \\Delta m \\cdot c^2$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "Aston measured with his mass spectrograph that helium is lighter. Masses here are today's AME2020 values."
+  },
+  {
+   "type": "tulkitse",
+   "id": "estimates",
+   "title": "Three lifetime estimates",
+   "left": [
+    {
+     "fig": "kalvo/estimates",
+     "f": false
+    },
+    {
+     "p": "The time axis is logarithmic. Which bar reaches past the Sun's age?",
+     "f": false
+    },
+    {
+     "p": "Only fusion.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "How long can the Sun shine?",
+   "left": [
+    {
+     "p": "Assume: only the core, $10\\,\\%$ of the mass, is used, as pure hydrogen.",
+     "f": false
+    },
+    {
+     "p": "$0.71\\,\\%$ of the fused mass becomes energy.",
+     "f": false
+    },
+    {
+     "p": "The Sun shines at today's power all the time.",
+     "f": false
+    },
+    {
+     "p": "**Find the time $t$ in years.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/core",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "c = 3.00 · 10⁸ m/s. One year is 3.156 · 10⁷ s."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "About ten billion years",
+   "left": [
+    {
+     "math": "E = 0.0071 \\cdot 0.10 \\cdot Mc^2 = 1.27 \\cdot 10^{44}\\,\\text{J}",
+     "f": false
+    },
+    {
+     "math": "t = \\frac{E}{L} = \\frac{1.27 \\cdot 10^{44}\\,\\text{J}}{3.83 \\cdot 10^{26}\\,\\text{W}} = 3.32 \\cdot 10^{17}\\,\\text{s}",
+     "f": "g1"
+    },
+    {
+     "answer": "about $10^{10}$ years; it is now $4.6 \\cdot 10^{9}$ years old.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/core",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Only one significant figure is meaningful: the 10 % is itself a rough estimate."
+  },
+  {
+   "type": "sovella",
+   "id": "mass-loss",
+   "title": "How fast does the Sun lose mass?",
+   "left": [
+    {
+     "p": "**How much mass does the Sun turn into energy every second?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/loss",
+     "f": false,
+     "crop": "-110 0 1360 420"
+    },
+    {
+     "p": "$\\Delta m = Lt/c^2 = 4.26 \\cdot 10^{9}\\,\\text{kg}$",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "About 4 million tonnes every second, yet over 4.6 billion years only about 0.03 % of the Sun's mass."
+  },
+  {
+   "type": "sovella",
+   "id": "find-error",
+   "title": "Find the error",
+   "left": [
+    {
+     "p": "A student gets a lifetime a thousand times the age of the Universe. What is wrong?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/whole",
+     "f": false
+    },
+    {
+     "p": "Only $0.71\\,\\%$ of the **fused** mass becomes energy, and only the core's hydrogen fuses.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "end",
+   "title": "Will the Sun use all its hydrogen?",
+   "left": [
+    {
+     "p": "**Does the Sun burn out only when all its hydrogen is gone?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/giant",
+     "f": false
+    },
+    {
+     "p": "No. Only the core is hot and dense enough. When its hydrogen runs out, the Sun becomes a **red giant**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the question",
+   "left": [
+    {
+     "p": "**Why hasn't the Sun burned out?**",
+     "f": false
+    },
+    {
+     "fig": "fy14-sun-puzzle/hero",
+     "f": false
+    },
+    {
+     "p": "It is not a fire: hydrogen nuclei fuse into helium.",
+     "f": "g1"
+    },
+    {
+     "p": "A small loss of mass gives enough energy for about $10^{10}$ years.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "The timeline: Helmholtz 1854, Kelvin 1862 and 1887, Curie and Laborde 1903, Eddington 1920. Eddington could not say how protons fuse; Gamow 1928 explained tunnelling, Atkinson and Houtermans applied it to stars in 1929, Bethe worked out the reactions in 1938–1939. That is the next unit."
+  }
+ ]
+}
