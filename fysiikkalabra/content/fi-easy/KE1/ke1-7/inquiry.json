@@ -30,7 +30,7 @@
       "choices": [
         {
           "text": "Noin $4000$ jyvää.",
-          "feedback": "Tarkista yksiköt: $1{,}0\\,\\text{kg} = 1000\\,\\text{g}$. Siinä on $400$ kertaa $2{,}5\\,\\text{g}$. Jyviä on $400 \\cdot 100 = 40\\,000$."
+          "feedback": "Tarkista yksiköt: $1{,}0\\,\\text{kg} = 1000\\,\\text{g}$. Siihen mahtuu $400$ kertaa $2{,}5\\,\\text{g}$. Jyviä on $400 \\cdot 100 = 40\\,000$."
         },
         {
           "text": "Noin $40\\,000$ jyvää.",
@@ -105,8 +105,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Kaksi vaakaa. Valitse aineet ja vertaa. Pisteet ovat malli hiukkasista.",
-      "howto": "Valitse kummallekin vaa'alle aine. *Vertailu* päättää, onko näytteillä sama massa vai sama ainemäärä. Säädä sitten massaa tai ainemäärää liukusäätimellä.",
+      "text": "Kaksi vaakaa. Valitse aineet ja vertaa. Pisteet ovat hiukkasten malli.",
+      "howto": "Valitse kummallekin vaa'alle aine. Valitse kohdassa *Vertailu*, onko näytteillä sama massa vai sama ainemäärä. Säädä sitten massaa tai ainemäärää liukusäätimellä.",
       "model": "Hiukkaset on piirretty mallina. Yksi piste vastaa $10^{22}$ hiukkasta molemmilla vaaoilla. Pisteet eivät ole mittakaavassa. Ne eivät myöskään näytä, miten hiukkaset ovat aineessa. Atomimassat ovat jaksollisen järjestelmän arvoja. Aineet oletetaan puhtaiksi.",
       "calc": "Ainemäärä on $n = \\dfrac{m}{M}$ ja hiukkasten lukumäärä $N = n N_\\mathrm{A}$, missä $N_\\mathrm{A} = 6{,}022 \\cdot 10^{23}\\,\\text{1/mol}$. Sama ainemäärä -vertailussa massa lasketaan $m = nM$."
     },

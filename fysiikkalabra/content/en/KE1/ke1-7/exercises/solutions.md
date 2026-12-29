@@ -31,7 +31,7 @@
 **Conversions:** None needed: the molar mass is in $\text{g/mol}$.
 **Substitution:** $$\begin{aligned} &M(\ce{CaCO3}) \\ &= M(\ce{Ca}) \\ &\quad + M(\ce{C}) \\ &\quad + 3 \cdot M(\ce{O}) \\ &= 40.08\,\text{g/mol} \\ &\quad + 12.01\,\text{g/mol} \\ &\quad + 3 \cdot 16.00\,\text{g/mol} \\ &= 100.09\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &m(\ce{CaCO3}) \\ &= n(\ce{CaCO3}) \cdot M(\ce{CaCO3}) \\ &= 0.250\,\text{mol} \cdot 100.09\,\text{g/mol} \\ &= 25.02\,\text{g} \end{aligned}$$
 **Answer:** $25.0\,\text{g}$, three significant figures as in the amount of substance.
-**Sense check:** A quarter of a mole of about $100\,\text{g}$ is about $25\,\text{g}$.
+**Sense check:** One mole weighs about $100\,\text{g}$, so a quarter of a mole weighs about $25\,\text{g}$.
 
 ## ke1-7-L1-05
 **Given:** $n(\ce{H2O}) = 0.30\,\text{mol}$ of water; $N_\mathrm{A} = 6.022 \cdot 10^{23}\,\text{1/mol}$
@@ -112,7 +112,7 @@
 **Conversions:** None needed: the mass is in grams and the molar mass in $\text{g/mol}$.
 **Substitution:** $$\begin{aligned} &M(\ce{CuSO4}) \\ &= M(\ce{Cu}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 63.55\,\text{g/mol} \\ &\quad + 32.06\,\text{g/mol} \\ &\quad + 4 \cdot 16.00\,\text{g/mol} \\ &= 159.61\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\ &= 2 \cdot 1.008\,\text{g/mol} \\ &\quad + 16.00\,\text{g/mol} \\ &= 18.016\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &M(\ce{CuSO4.5H2O}) \\ &= M(\ce{CuSO4}) \\ &\quad + 5 \cdot M(\ce{H2O}) \\ &= 159.61\,\text{g/mol} \\ &\quad + 5 \cdot 18.016\,\text{g/mol} \\ &= 249.69\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} n(\ce{H2O}) &= \dfrac{5 \cdot m(\ce{CuSO4.5H2O})}{M(\ce{CuSO4.5H2O})} \\ &= \dfrac{5 \cdot 12.5\,\text{g}}{249.69\,\text{g/mol}} \\ &= 0.2503\,\text{mol} \end{aligned}$$
 **Answer:** $0.250\,\text{mol}$, three significant figures as in the mass.
-**Sense check:** Water is more than a third of the molar mass, and $5 \cdot 0.05\,\text{mol} = 0.25\,\text{mol}$.
+**Sense check:** $12.5\,\text{g}$ is about $0.05\,\text{mol}$ of copper sulfate ($M \approx 250\,\text{g/mol}$), and five times that is about $0.25\,\text{mol}$ of water.
 
 ## ke1-7-L2-06
 **Given:** from the label salt $1.2\,\text{g}$ / $100\,\text{g}$, portion $150\,\text{g}$; $M(\ce{Na}) = 22.99\,\text{g/mol}$, $M(\ce{Cl}) = 35.45\,\text{g/mol}$
@@ -142,7 +142,7 @@
 **Conversions:** None needed: the mass is in grams and the amount of substance in moles.
 **Substitution:** $$\begin{aligned} M &= \dfrac{m}{n} \\ &= \dfrac{8.38\,\text{g}}{0.150\,\text{mol}} \\ &= 55.87\,\text{g/mol} \end{aligned}$$
 **Answer:** $55.9\,\text{g/mol}$, three significant figures. The element is iron ($55.85\,\text{g/mol}$).
-**Sense check:** The value is next to the table value of iron, $55.85\,\text{g/mol}$, within measurement accuracy.
+**Sense check:** The value agrees with the table value of iron, $55.85\,\text{g/mol}$, within measurement accuracy.
 
 ## ke1-7-L3-02
 **Given:** $n = 1\,\text{mol}$ of grains, mass of one grain $25\,\text{mg}$; $N_\mathrm{A} = 6.022 \cdot 10^{23}\,\text{1/mol}$
@@ -151,7 +151,7 @@
 **Formula:** $N = n N_\mathrm{A}$ and $m = N m_1 = n N_\mathrm{A} m_1$
 **Conversions:** $25\,\text{mg} = 25 \cdot 10^{-6}\,\text{kg}$
 **Substitution:** $$\begin{aligned} N &= n N_\mathrm{A} \\ &= 1\,\text{mol} \\ &\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 6.022 \cdot 10^{23} \\ m &= N m_1 \\ &= 6.022 \cdot 10^{23} \cdot 25 \cdot 10^{-6}\,\text{kg} \\ &= 1.5055 \cdot 10^{19}\,\text{kg} \end{aligned}$$
-**Answer:** $1.5 \cdot 10^{19}\,\text{kg}$, two significant figures as in the mass of a grain. The mass is so huge that the mole is used only for counting particles.
+**Answer:** $1.5 \cdot 10^{19}\,\text{kg}$, two significant figures as in the mass of a grain. The mass is huge: such large numbers are needed only for counting particles.
 **Sense check:** $6 \cdot 10^{23}$ grains of about $2.5 \cdot 10^{-5}\,\text{kg}$ each is about $1.5 \cdot 10^{19}\,\text{kg}$.
 
 ## ke1-7-L3-03
@@ -173,7 +173,7 @@
 **Conversions:** None needed: the axes are in grams and moles.
 **Substitution:** $$\begin{aligned} M &= \dfrac{\Delta m}{\Delta n} \\ &= \dfrac{25\,\text{g}}{0.40\,\text{mol}} \\ &= 62.5\,\text{g/mol} \end{aligned}$$
 **Answer:** about $63\,\text{g/mol}$, two significant figures according to the reading accuracy of the graph. The metal is copper.
-**Sense check:** Copper, $63.55\,\text{g/mol}$, is clearly closer than iron, $55.85\,\text{g/mol}$, or aluminium, $26.98\,\text{g/mol}$.
+**Sense check:** The result is clearly closer to the molar mass of copper, $63.55\,\text{g/mol}$, than to that of iron, $55.85\,\text{g/mol}$, or aluminium, $26.98\,\text{g/mol}$.
 
 ## ke1-7-L3-05
 **Given:** product A has $100\,\text{mg}$ of $\ce{FeSO4}$, product B $100\,\text{mg}$ of $\ce{FeC4H2O4}$; $M(\ce{Fe}) = 55.85\,\text{g/mol}$, $M(\ce{S}) = 32.06\,\text{g/mol}$, $M(\ce{C}) = 12.01\,\text{g/mol}$, $M(\ce{H}) = 1.008\,\text{g/mol}$, $M(\ce{O}) = 16.00\,\text{g/mol}$
@@ -181,7 +181,7 @@
 **Principle:** In both, one formula unit has one iron ion, so the amount of substance of iron equals that of the compound. The share of iron in the mass depends on the molar mass of the compound.
 **Reading the table:** The table gives the compound of each product and its mass.
 **Formula:** $m(\ce{Fe}) = n \cdot M(\ce{Fe}) = \dfrac{m}{M} M(\ce{Fe})$
-**Conversions:** None needed: milligrams remain, because the ratio of molar masses is a plain number.
+**Conversions:** None needed. The result comes directly in milligrams, because the ratio of molar masses has no unit.
 **Substitution:** A: $$\begin{aligned} M(\ce{FeSO4}) &= M(\ce{Fe}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 55.85\,\text{g/mol} \\ &\quad + 32.06\,\text{g/mol} \\ &\quad + 4 \cdot 16.00\,\text{g/mol} \\ &= 151.91\,\text{g/mol} \end{aligned}$$
 
 A: $$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeSO4}) \cdot M(\ce{Fe})}{M(\ce{FeSO4})} \\ &= \dfrac{100\,\text{mg} \cdot 55.85\,\text{g/mol}}{151.91\,\text{g/mol}} \\ &= 36.8\,\text{mg} \end{aligned}$$
@@ -194,5 +194,5 @@ B: $$\begin{aligned} &M(\ce{FeC4H2O4}) \\ &= M(\ce{Fe}) \\ &\quad + M(\ce{C4H2O4
 
 B: $$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeC4H2O4}) \cdot M(\ce{Fe})}{M(\ce{FeC4H2O4})} \\ &= \dfrac{100\,\text{mg} \cdot 55.85\,\text{g/mol}}{169.906\,\text{g/mol}} \\ &= 32.9\,\text{mg} \end{aligned}$$
 
-**Answer:** Product A contains more iron, $36.8\,\text{mg}$, three significant figures because the mass of the compound is the given exact amount in a tablet. The comparison is a calculation exercise, not dosing advice.
+**Answer:** Product A contains more iron, $36.8\,\text{mg}$, three significant figures because the mass of the compound in a tablet is given to three significant figures. The comparison is a calculation exercise, not dosing advice.
 **Sense check:** The sulfate has the smaller molar mass, so a larger part of its mass is iron.

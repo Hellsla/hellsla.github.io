@@ -71,3 +71,8 @@ Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 (fi, fi-easy, en) o
 - ratkaisu 7-20: M(FeC₄H₂O₄) 169,91 → 169,906 g/mol ja välisumma 114,06 → 114,056 g/mol
 - myös muut kohdat, joissa ratkaisu mainitsee pyöristetyn moolimassan laskussa. Järkevyys-kohdan suuruusluokka-arvio ("noin 18 g") jää.
 - ennallaan: mitatusta tai luetusta datasta määritetty moolimassa (7-16: 55,9; 7-19: 63)
+
+## Katselmuskierros 5: koordinaattorin päätökset (2026-12-29)
+
+- Tehtävä 7-11 pysyy ennallaan ("Kuinka moninkertainen määrä … verrattuna?"): ehdotettu muotoilu on kömpelömpi (koordinaattorin päätös).
+- Kokeiden 1 ja 2 lisäys oikeasta vaa'asta odottaa opettajan vastausta.

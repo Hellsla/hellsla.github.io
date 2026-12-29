@@ -60,7 +60,7 @@
 
 Atomit, molekyylit ja ionit ovat aivan liian pieniä laskettaviksi yksi kerrallaan. Kun yhden hiukkasen massa tunnetaan, hiukkasten lukumäärä voidaan laskea näytteen massasta. Samalla tavalla kauppias voi arvioida ruuvien määrän punnitsemalla.
 
-Kemiassa hiukkaset lasketaan suurina erinä. Erän koko on sovittu samalla tavalla kuin parissa on aina kaksi ja tusinassa kaksitoista kappaletta.
+Kemiassa hiukkaset lasketaan suurina erinä. Erän koko on sovittu, aivan kuten parissa on aina kaksi ja tusinassa kaksitoista kappaletta.
 
 ### Mooli on sovittu määrä
 
