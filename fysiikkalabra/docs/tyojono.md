@@ -153,7 +153,7 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 
 ## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
 Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 ja 3 (kemian ohje, `chemistry-reviewer`, tuotantolinja, mhchem) valmiit (#2199, #2201). Kemian asiantuntija tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`).
-- 121.4 Malliluku ke1-7 (`/lesson ke1-7`, suunnitelma `docs/kemia/ke1-7-suunnitelma.md`, B 1139). **Varattu: claude/lesson-ke1-7.** Luku, kuvat ja kotimittauksen ohje opettajalle ennen julkaisua; atomimassat opettaja vertaa MAOLiin.
+- 121.4 KE1:n loput luvut mallin ke1-7 mukaan (sama laatu kuin fysiikassa, B 1143). Luvun ke1-7 pienet huomiot: Ca²⁺ on piirretty happea suuremmaksi (kuvat caoh2 ja moolimassa-osat; ioni on oikeasti pienempi kuin OH⁻), kuparisulfaattikuva puuttuu, muut PR:n #2202 kuvauksessa.
 - 121.5 Linkki fysiikan etusivulta kemiaan, kun ensimmäiset oppitunnit ovat valmiit (paikka ja teksti opettajalle). Vaiheet 5–6 suunnitelmassa.
 - 121.6 Luvun ke1-7 käännös englanniksi (en) ja selkosuomeksi (fi-easy), kun sen suomi on verkossa; sivun tallennusavain kielittäin tarkistetaan samalla (opettaja 2026-12-28 "Do the translatkons also", B 1144). Työkalut ja etusivu sekä KE1–KE7 on käännetty (B 1146).
 
