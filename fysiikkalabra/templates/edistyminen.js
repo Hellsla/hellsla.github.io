@@ -119,7 +119,7 @@
       return { items, keys: [PK], counts: { practiceNew: items.length } }; },
     apply: (pl) => { const s = practice(); if (!s || !pl.items.length) return;
       pl.items.forEach(({ id, f }) => { const have = is.obj(s.tasks[id]) ? s.tasks[id] : {}, l = rec(have), days = new Map((l && l.d) || []);
-        (f.d || []).forEach(([d, c]) => days.set(d, c));
+        (f.d || [[f.last, f.c]]).forEach(([d, c]) => days.set(d, c));
         const d = [...days].sort((a, b) => (a[0] < b[0] ? -1 : 1)).slice(-8), w = Math.max((l && l.w) || 0, f.w || 0);
         s.tasks[id] = Object.assign({}, have, { c: f.c, last: f.last }, w ? { w } : {}, d.length ? { d } : {}); });
       set(PK, s); },

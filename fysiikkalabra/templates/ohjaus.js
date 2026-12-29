@@ -61,7 +61,7 @@
   const goalRow = (ch, map, k, text, all) => {
     const goal = map.goals[k - 1], lv = level(ch.id, k), d = el('details', 'oh-goal'), id = ch.id + '-' + k;
     d.open = opened.has(id); d.addEventListener('toggle', () => { opened[d.open ? 'add' : 'delete'](id); });
-    d.append(el('summary', null, text));
+    d.append(Object.assign(el('summary', null, text), { id: 'oh-goal-' + id }));
     const body = el('div', 'oh-body'); d.append(body);
     const line = (label, value) => { const p = el('p'); p.append(el('span', 'oh-lbl', label), ' ' + value); body.append(p); };
     line(S('mx_self'), lv ? String(L['sa_' + lv + '_short'] || '') : S('mx_none'));
@@ -99,7 +99,7 @@
     chs.forEach((ch, i) => {
       if (!D.chapters[ch.id]) return;
       const b = el('button', 'oh-col'); b.type = 'button'; b.style.gridColumn = String(i + 2); b.style.gridRow = '1 / span ' + Math.ceil(kids.length / cols);
-      b.dataset.ch = ch.id; b.setAttribute('aria-label', S('mx_col', { ch: ch.n })); b.setAttribute('aria-controls', panel.id);
+      b.dataset.ch = ch.id; b.id = 'oh-col-' + ch.id; b.setAttribute('aria-label', S('mx_col', { ch: ch.n })); b.setAttribute('aria-controls', panel.id);
       b.setAttribute('aria-expanded', String(chosen === ch.id));
       b.addEventListener('click', () => {
         chosen = chosen === ch.id ? null : ch.id;
@@ -134,8 +134,7 @@
   // down, something wrong or only the solution: the next day.
   const dueDay = (goal, all) => {
     const days = {};
-    goal.main.forEach((id) => { const r = all[id]; if (obj(r) && Array.isArray(r.d)) r.d.forEach(([d, c]) => { (days[d] = days[d] || new Set()).add(c); });
-      if (obj(r) && r.last && outcome(r)) (days[r.last] = days[r.last] || new Set()).add(outcome(r)); });
+    goal.main.forEach((id) => { const r = all[id]; if (obj(r) && Array.isArray(r.d)) r.d.filter(Array.isArray).forEach(([d, c]) => { (days[d] = days[d] || new Set()).add(c); }); });
     let step = 0, due = NaN;
     Object.keys(days).sort().forEach((d) => {
       const c = days[d]; let wait = 1;
@@ -180,6 +179,8 @@
     const s = store(); if (!s) return;
     const now = today(); s.skip = { d: now, g: [...new Set([...(obj(s.skip) && s.skip.d === now && Array.isArray(s.skip.g) ? s.skip.g : []), ...ids])] };
     save(s); drawToday();
+    const next = document.querySelector('#oh-tanaan .oh-go, #oh-tanaan summary') || document.querySelector('.my-toggle');
+    if (next) next.focus();                           // the pressed button is gone: focus stays by it
   };
   const taskLink = (x, cls, text) => { const a = el('a', cls, text); a.href = x.ch.id + '.html#' + x.task; return a; };
   const skipButton = (ids) => { const b = el('button', 'oh-skip', S('rv_skip')); b.type = 'button'; b.addEventListener('click', () => skipToday(ids)); return b; };
@@ -213,7 +214,12 @@
     }
   };
 
-  const draw = () => { upgrade(); const map = box.querySelector('.sm-map'); if (map && panel.previousElementSibling !== map) map.after(panel); drawPanel(); drawResults(); drawToday(); };
+  let focused = '';
+  document.addEventListener('focusin', (e) => { focused = /^oh-(col|goal)-/.test(e.target.id || '') ? e.target.id : ''; });
+  const draw = () => { upgrade(); const map = box.querySelector('.sm-map'); if (map && panel.previousElementSibling !== map) map.after(panel); drawPanel(); drawResults(); drawToday();
+    const back = focused && document.activeElement === document.body && document.getElementById(focused);
+    if (back) back.focus({ preventScroll: true });
+  };
   document.addEventListener('fl:selfmap', draw);
   window.addEventListener('storage', (e) => { if (!e.key || e.key === KEY) draw(); });
   window.addEventListener('pageshow', (e) => { if (e.persisted) draw(); });

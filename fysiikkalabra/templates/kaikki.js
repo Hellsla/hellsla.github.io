@@ -5,8 +5,9 @@
      { format: "ruukkilabra-kaikki", version: 1, lang, created: ISO time, content_sha256,
        modules: { "FY3": { store: { local: { key: text }, solutions: [padstore record] } }, ... },   (modules with work only)
        progress: padstore readDone() { v: 1, done: { id: ISO }, log: [[id, ISO, 1|0]] } | null,
-       site: { "ruukkilabra:kortit": text, "ruukkilabra:kortit-suunta": text, "ruukkilabra:viimeisin": text,
-               "ruukkilabra:harjoittelu": text } }   (keys present only; the last only where the guidance trial is on)
+       site: { "ruukkilabra:kortit": text, "ruukkilabra:kortit-suunta": text, "ruukkilabra:viimeisin": text } }   (keys present only)
+     and, only where the guidance trial is on, practice: text (ruukkilabra:harjoittelu; outside the checksum, so that a page
+     without the trial opens the file as before)
    Each module's store is exactly the one of the module's work file ("ruukkilabra-tyo" v1; padstore.js work()), so both
    files read and write a module with the same code and the same merge rule: what this browser lacks is added, and where
    both differ one question: the file replaces them (OK) or this browser's stay (Cancel). content_sha256 = SHA-256 of
@@ -18,7 +19,7 @@
   if (!host || !window.flPadStore) return;
   const ps = window.flPadStore;
   const FORMAT = 'ruukkilabra-kaikki', VERSION = 1;
-  const SITE_KEYS = ['ruukkilabra:kortit', 'ruukkilabra:kortit-suunta', 'ruukkilabra:viimeisin', 'ruukkilabra:harjoittelu'];
+  const SITE_KEYS = ['ruukkilabra:kortit', 'ruukkilabra:kortit-suunta', 'ruukkilabra:viimeisin'];
   const MODULE_ID = /(?:^|[:/])(fy\d+)-[a-z0-9]/i;
   const S = (k, v) => String(T[k] || '').replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
   const fail = (key) => { const e = new Error(S(key)); e.user = true; return e; };
@@ -27,6 +28,8 @@
   const fileName = (d) => `Ruukkilabra_kaikki_${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}_${pad2(d.getHours())}${pad2(d.getMinutes())}${pad2(d.getSeconds())}.json`;
   const getItem = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
 
+  const PRACTICE = 'ruukkilabra:harjoittelu';
+  const practiceOk = (t) => { try { const v = JSON.parse(t); return !!v && v.v === 1 && !!v.tasks && typeof v.tasks === 'object' && !Array.isArray(v.tasks); } catch (e) { return false; } };
   const make = async () => {
     let all;
     try { all = (await ps.all()).solutions; } catch (e) { throw fail('palautus_no_storage'); }
@@ -46,11 +49,12 @@
       if (solutions.length || Object.keys(local).length) modules[code] = { store: { local, solutions } };
     });
     const site = {};
-    // the practice records of the guidance trial (work queue 115) are saved only where the trial is on; a file that holds them opens anywhere
-    SITE_KEYS.filter((k) => k !== 'ruukkilabra:harjoittelu' || getItem('ruukkilabra:ohjaus-kokeilu') === '1').forEach((k) => { const v = getItem(k); if (typeof v === 'string') site[k] = v; });
+    SITE_KEYS.forEach((k) => { const v = getItem(k); if (typeof v === 'string') site[k] = v; });
     const body = { modules, progress: ps.readDone(), site };
+    // the guidance trial's practice records (work queue 115): a field of its own, only where the trial is on and the store is sound
+    const practice = getItem('ruukkilabra:ohjaus-kokeilu') === '1' && practiceOk(getItem(PRACTICE)) ? { practice: getItem(PRACTICE) } : {};
     const now = new Date();
-    const text = JSON.stringify(Object.assign({ format: FORMAT, version: VERSION, lang: (document.documentElement.lang || 'fi').slice(0, 2), created: now.toISOString(), content_sha256: await sha256(JSON.stringify(body)) }, body));
+    const text = JSON.stringify(Object.assign({ format: FORMAT, version: VERSION, lang: (document.documentElement.lang || 'fi').slice(0, 2), created: now.toISOString(), content_sha256: await sha256(JSON.stringify(body)) }, body, practice));
     return { text, name: fileName(now) };
   };
   const save = async () => {
@@ -84,15 +88,18 @@
     // the deck and the last chapter are JSON objects; the card direction is one short word (kortit.js)
     const okSite = (k, v) => typeof v === 'string' && (k === 'ruukkilabra:kortit-suunta' ? /^[\w-]{1,40}$/.test(v) : json(v));
     if (siteKeys.some((k) => !SITE_KEYS.includes(k) || !okSite(k, d.site[k]))) throw fail('palautus_broken');
+    // a practice entry that cannot be read is left out, never a reason to refuse the rest of the file
+    const site = Object.assign({}, d.site);
+    if (practiceOk(d.practice)) { site[PRACTICE] = d.practice; siteKeys.push(PRACTICE); }
     try {
       for (const p of parts) p.plan = await p.W.plan(p.sols, p.local);
-      const diffSite = siteKeys.filter((k) => getItem(k) !== null && getItem(k) !== d.site[k]);
+      const diffSite = siteKeys.filter((k) => getItem(k) !== null && getItem(k) !== site[k]);
       const differs = parts.reduce((n, p) => n + p.plan.differs, 0) + diffSite.length;
       const newer = parts.reduce((n, p) => n + p.plan.newer, 0);
       const replace = differs > 0 && window.confirm(S('palautus_conflict', { n: differs, newer }));
       let n = 0, m = 0;
       for (const p of parts) { const r = await p.W.apply(p.plan, replace); n += r.n; m += r.m; }
-      siteKeys.filter((k) => getItem(k) === null || (replace && getItem(k) !== d.site[k])).forEach((k) => { localStorage.setItem(k, d.site[k]); m++; });
+      siteKeys.filter((k) => getItem(k) === null || (replace && getItem(k) !== site[k])).forEach((k) => { localStorage.setItem(k, site[k]); m++; });
       const p = d.progress;
       if (p && isObj(p.done) && Array.isArray(p.log)) ps.mergeDone(p, replace);
       return { n, m };

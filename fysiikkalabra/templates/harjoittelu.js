@@ -58,31 +58,39 @@
     const store = read(); if (!store) return;
     const now = today(), r = obj(store.tasks[id]) ? store.tasks[id] : {};
     if (!obj(r.day) || r.day.d !== now) r.day = { d: now };
-    const before = r.c;
-    if (change(r, r.day) === false) return;
-    r.last = now;
-    if (r.c && (r.c !== before || r.day.a || r.day.t)) r.d = (Array.isArray(r.d) ? r.d : []).filter((e) => e[0] !== now).concat([[now, r.c]]).slice(-8);
+    const earned = change(r, r.day);                  // false: nothing to keep; true: an outcome was earned today
+    if (earned === false) return;
+    // only work done moves the day last practised and the history: looking, or opening a saved solution again, does not
+    if (earned && r.c) { r.last = now; r.d = (Array.isArray(r.d) ? r.d : []).filter((e) => Array.isArray(e) && e[0] !== now).concat([[now, r.c]]).slice(-8); }
     store.tasks[id] = r;
     try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { /* full or blocked storage: the page works without the mark */ }
     draw();
   };
 
   const solved = (day) => !!day.done;
+  // printing opens every box (lesson.js): that is not looking at a hint or a solution
+  let printing = false;
+  window.addEventListener('beforeprint', () => { printing = true; });
+  window.addEventListener('afterprint', () => setTimeout(() => { printing = false; }, 500));
   tasks.forEach((li) => {
     [...li.querySelectorAll('details.hint')].forEach((h, i) => h.addEventListener('toggle', () => {
-      if (h.open) record(li.id, (r, day) => { day.h = Math.max(day.h || 0, i + 1); });
+      if (h.open && !printing) record(li.id, (r, day) => { day.h = Math.max(day.h || 0, i + 1); });
     }));
     li.querySelectorAll('details.answer, details.solution').forEach((box) => box.addEventListener('toggle', () => {
-      if (!box.open) return;
+      if (!box.open || printing) return;
       record(li.id, (r, day) => {
-        if (solved(day) || day.t) return false;   // looking after a right answer or an own solution takes nothing away
-        day.s = 1;
-        if (!r.c || day.a) r.c = 'sol';           // a look alone does not undo an earlier day's success
+        if (solved(day)) return false;            // looking after a right answer takes nothing away
+        day.s = 1;                                // a later right answer today is "with the solution"
+        if (day.t || (r.c && !day.a)) return;     // an own solution keeps its mark; a look alone does not undo an earlier success
+        r.c = 'sol';
+        return true;
       });
     }));
     li.addEventListener('fl:written', () => record(li.id, (r, day) => {
       day.t = 1;
-      if (!r.c) r.c = 'saved';
+      if (r.c) return;
+      r.c = 'saved';
+      return true;
     }));
   });
 
@@ -99,7 +107,7 @@
       day.r = (Array.isArray(day.r) ? day.r : []).filter((n) => n !== k);
       if (d.state === 'ok' && !guessed) {
         day.r.push(k);
-        if (day.r.length >= all.length) { day.done = 1; r.c = day.s ? 'sol' : day.h ? 'hint' : 'own'; }
+        if (day.r.length >= all.length) { day.done = 1; r.c = day.s ? 'sol' : day.h ? 'hint' : 'own'; return true; }
         return;
       }
       if (d.state === 'no') {
@@ -107,6 +115,7 @@
         if (d.kind === 'choice') day.x = (Array.isArray(day.x) ? day.x : []).concat([k]);
       }
       r.c = day.s ? 'sol' : 'todo';
+      return true;
     });
   });
 

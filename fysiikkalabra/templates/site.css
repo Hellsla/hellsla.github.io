@@ -1299,7 +1299,7 @@ fieldset.choice[data-state="no"] .practice-hint,.numeric:has(output[data-state="
 /* the exercise path (teacher 2026-10-29): which exercises are core, extra and challenging, said once and marked */
 .ex-path{max-width:calc(var(--measure) + 3rem);margin:0 0 1rem;font-size:var(--fs-ui);line-height:1.5;color:var(--ink-2)}
 .pr-chip{display:inline-block;padding:.05rem .55rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-tint);color:var(--ink);font:600 var(--fs-small)/1.6 var(--sans)}   /* what happened at the task (harjoittelu.js, work queue 115): words and a sign, not a colour alone */
-.pr-chip.pr-own{background:var(--accent-soft);border-color:var(--accent)}.pr-chip.pr-todo{background:transparent;border-style:dashed}
+.pr-chip.pr-own{background:var(--accent-soft);border-color:var(--accent)}.pr-chip.pr-todo{background:transparent;border-style:dashed;border-color:var(--ink-2)}
 @media print{.pr-chip{display:none}}
 .ex-core{display:inline-block;margin:0 .5rem .25rem 0;padding:.05rem .55rem;border-radius:999px;background:var(--accent-soft);border:1px solid var(--accent);color:var(--accent-deep);font-size:.8125rem;font-weight:700;vertical-align:.1em}
 .ex-core.ex-ext{background:transparent;border-style:dashed}
@@ -1366,7 +1366,7 @@ li.is-done .ex-done{color:var(--accent-deep)}
 .oh-go{text-decoration:none;padding:0 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;font:600 var(--fs-ui) var(--sans)}
 .pr-go{display:inline-flex;align-items:center;min-height:44px}
 .oh-today,.oh-recall{margin:0 0 1rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}
-.oh-today>h2{margin:0 0 .35rem}.oh-today ul,.oh-recall ul{list-style:none;margin:0;padding:0}.oh-today li,.oh-recall li{margin:0 0 .5rem}
+.oh-today>h2{margin:0 0 .35rem}.oh-today ul,.oh-recall ul{list-style:none;margin:0;padding:0}.oh-today li{margin:0 0 .5rem}.oh-recall li{margin:0;padding:.6rem 0 .9rem}.oh-recall li+li{border-top:1px solid var(--line)}
 .oh-what{display:inline-flex;align-items:center;min-height:44px;font-weight:700}.oh-why{display:block;color:var(--ink-2)}
 .oh-recall>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
 .oh-acts{display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0 0}

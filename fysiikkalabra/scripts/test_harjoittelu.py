@@ -12,7 +12,7 @@ In a browser on fy4-1:
   - the module page's goals panel and practice results, and the task link under a chapter-end rating
   - Tänään sinulle and Muistatko vielä?: the revision days, the limit of three, the skip for one day
 Exit status 1 on any failure."""
-import datetime, functools, http.server, json, pathlib, re, sys, threading
+import datetime, tempfile, functools, http.server, json, pathlib, re, sys, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 from _browser import launch
@@ -135,6 +135,24 @@ with sync_playwright() as pw:
     page.evaluate("() => document.querySelectorAll('#exercises details.level').forEach((d) => { d.open = true; })")
     check("fy4-1-L1-03", "1")
     expect("a damaged store is left alone", page.evaluate(f"() => localStorage.getItem('{KEY}')") == "{broken" and not page.query_selector(".pr-chip"))
+    # ---- what the review found: looking is not practising ----
+    ON = {"ruukkilabra:ohjaus-kokeilu": "1"}
+    seed(ON)
+    page.evaluate("() => document.getElementById('fy4-1-L1-05').dispatchEvent(new CustomEvent('fl:written', { bubbles: true }))")
+    opened("fy4-1-L1-05", "details.solution")
+    check("fy4-1-L1-05", answer_of("fy4-1-L1-05"))
+    expect("a solution looked at after starting an own one: not 'on your own'", mark("fy4-1-L1-05") == "sol", (mark("fy4-1-L1-05"), record("fy4-1-L1-05")))
+    old_rec = {"c": "own", "last": "2026-12-01", "d": [["2026-12-01", "own"]]}
+    seed({**ON, KEY: json.dumps({"v": 1, "tasks": {"fy4-1-L1-02": old_rec}})})
+    opened("fy4-1-L1-02", "details.solution")
+    page.evaluate("() => document.getElementById('fy4-1-L1-02').dispatchEvent(new CustomEvent('fl:written', { bubbles: true }))")
+    r = record("fy4-1-L1-02")
+    expect("looking later moves neither the day last practised nor the history", r["last"] == "2026-12-01" and r["d"] == old_rec["d"] and r["c"] == "own", r)
+    seed(ON)
+    page.evaluate("() => { window.dispatchEvent(new Event('beforeprint')); document.querySelectorAll('#exercises details').forEach((d) => { d.open = true; }); }")
+    page.wait_for_timeout(200); page.evaluate("() => window.dispatchEvent(new Event('afterprint'))"); page.wait_for_timeout(700)
+    expect("printing records nothing", page.evaluate(f"() => localStorage.getItem('{KEY}')") is None, page.evaluate(f"() => localStorage.getItem('{KEY}')"))
+
     # ---- step 3: the records move with the backup, the QR packet and the whole-work file; only where the trial is on ----
     REC = {"v": 1, "tasks": {"fy4-1-L1-01": {"c": "own", "w": 1, "last": "2026-12-01", "d": [["2026-12-01", "own"]], "day": {"d": "2026-12-01", "h": 1}}}}
     PRIV = PAGE.replace("fy4-1.html", "tietosuoja.html")
@@ -146,7 +164,8 @@ with sync_playwright() as pw:
            (page.evaluate(shown), page.evaluate(COLLECT, False)))
     with page.expect_download() as dl:
         page.click("#kaikki-tyo button")
-    expect("switch off: not in the whole-work file", KEY not in json.loads(pathlib.Path(dl.value.path()).read_text())["site"])
+    doc = json.loads(pathlib.Path(dl.value.path()).read_text())
+    expect("switch off: not in the whole-work file", KEY not in doc["site"] and "practice" not in doc)
     seed({KEY: json.dumps(REC), "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
     expect("switch on: the privacy sentences show", page.evaluate(shown) == [False, False, False], page.evaluate(shown))
     full, compact = page.evaluate(COLLECT, False), page.evaluate(COLLECT, True)
@@ -155,7 +174,24 @@ with sync_playwright() as pw:
     expect("a QR packet has the outcome and the day only", compact["tasks"]["fy4-1-L1-01"] == {"c": "own", "last": "2026-12-01"}, compact)
     with page.expect_download() as dl:
         page.click("#kaikki-tyo button")
-    expect("switch on: in the whole-work file", json.loads(json.loads(pathlib.Path(dl.value.path()).read_text())["site"][KEY]) == REC)
+    doc = json.loads(pathlib.Path(dl.value.path()).read_text())
+    expect("switch on: in the whole-work file, outside the checksummed parts", json.loads(doc["practice"]) == REC and KEY not in doc["site"])
+    def open_work(changes):
+        f = pathlib.Path(tempfile.mkdtemp()) / "kaikki.json"
+        f.write_text(json.dumps({**doc, **changes}))
+        seed({}, PRIV)
+        page.set_input_files("#kaikki-tyo input[type=file]", str(f))
+        page.wait_for_timeout(1500)
+        return page.evaluate(f"() => localStorage.getItem('{KEY}')"), page.inner_text("#kaikki-tyo")
+    got, _ = open_work({})
+    expect("the whole-work file brings the records back", got is not None and json.loads(got) == REC, got)
+    got, said = open_work({"practice": "{broken"})
+    expect("a broken practice entry is left out, the file still opens", got is None and "vioitt" not in said, (got, said))
+    seed({KEY: "{broken", "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
+    with page.expect_download() as dl:
+        page.click("#kaikki-tyo button")
+    expect("a damaged store is not put in the file", "practice" not in json.loads(pathlib.Path(dl.value.path()).read_text()))
+    seed({KEY: json.dumps(REC), "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
     with page.expect_download() as dl:
         page.click(".siirto .work-row button")
     backup = dl.value.path()
@@ -239,11 +275,14 @@ with sync_playwright() as pw:
     expect("an own success a day ago is due; a goal practised today is not offered", len(due) == 1 and "paikka ajan funktiona" in due[0] and "1\xa0tehtävä" in page.text_content(".oh-recall summary") and not page.evaluate("() => document.querySelector('.oh-recall').open"), due)
     page.click(".oh-recall summary"); page.click(".oh-recall .oh-skip")
     expect("skipping hides it today", not page.query_selector(".oh-recall"))
+    expect("focus stays in the page's controls", page.evaluate("() => document.activeElement !== document.body"))
     page.reload(); page.wait_for_load_state("load"); page.click(".my-toggle"); page.wait_for_selector(".oh-col")
     expect("the skip is remembered, the records unchanged", not page.query_selector(".oh-recall") and json.loads(page.evaluate(f"() => localStorage.getItem('{KEY}')"))["tasks"]["fy4-1-L1-05"]["c"] == "own")
     plan(hist(fy4_1_L1_05=("own", 2)), None, skip={"d": ago(1), "g": ["fy4-1-t1"]})
     expect("yesterday's skip does not count today", page.locator(".oh-recall li").count() == 1)
     two = {"fy4-1-L1-05": {"c": "own", "last": ago(2), "d": [[ago(5), "own"], [ago(2), "own"]]}}
+    plan({"fy4-1-L1-05": {**two["fy4-1-L1-05"], "d": [None, *two["fy4-1-L1-05"]["d"]]}})
+    expect("a broken history entry does not empty the box by an error", not errors, errors[:2])
     plan(two)
     expect("two own days: next in three days, not after two", page.inner_text("#oh-tanaan").strip() == "")
     plan(hist(fy4_1_L1_01=("todo", 3), fy4_1_L1_04=("todo", 3), fy4_2_L1_06=("todo", 3), fy4_3_L1_06=("todo", 3), fy4_3_L1_03=("own", 9)))
