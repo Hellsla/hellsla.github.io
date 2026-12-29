@@ -43,8 +43,8 @@ Opettaja merkitsi happikaasun lauseen ja sakkaroosin kaavan: "Ennemmin kaavana l
 Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 (fi, fi-easy, en) omiksi kaavoikseen:
 
 - Happikaasu: M(O₂) = 2 · M(O) = 2 · 16,00 g/mol = 32,00 g/mol. Lause ennen kaavaa: "Happikaasu koostuu O₂-molekyyleistä, ja jokaisessa molekyylissä on kaksi happiatomia:"
-- Sakkaroosi: M(C₁₂H₂₂O₁₁) = 12 · M(C) + 22 · M(H) + 11 · M(O) = 12 · 12,01 g/mol + 22 · 1,008 g/mol + 11 · 16,00 g/mol ≈ 342,30 g/mol
-- Kalsiumhydroksidi: M(Ca(OH)₂) = M(Ca) + 2 · M(O) + 2 · M(H) = 40,08 g/mol + 2 · 16,00 g/mol + 2 · 1,008 g/mol ≈ 74,10 g/mol
+- Sakkaroosi: M(C₁₂H₂₂O₁₁) = 12 · M(C) + 22 · M(H) + 11 · M(O) = 12 · 12,01 g/mol + 22 · 1,008 g/mol + 11 · 16,00 g/mol = 342,296 g/mol
+- Kalsiumhydroksidi: M(Ca(OH)₂) = M(Ca) + 2 · M(O) + 2 · M(H) = 40,08 g/mol + 2 · 16,00 g/mol + 2 · 1,008 g/mol = 74,096 g/mol
 - Kidevesi: M(CuSO₄ · 5 H₂O) = M(CuSO₄) + 5 · M(H₂O) = 159,61 g/mol + 5 · 18,016 g/mol = 249,69 g/mol
 - Samat vaiheet tarkistetaan esimerkeistä, palautteista ja ratkaisuista (muun muassa M = 2 M(H) + M(O), 7-2, 7-14, NaCl).
 
@@ -60,3 +60,13 @@ Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 (fi, fi-easy, en) o
 
 "Sijoituksen tekemisessä kaava näkyviin". Sääntö: `docs/chemistry-guardrails.md` §4. Esimerkin 1 vaihe 5 ja kaikki ratkaisujen
 **Sijoitus**-kohdat (tehtävät, esimerkki 3, tarkistustehtävät): suureyhtälö, sijoitus yksiköineen, tulos, kukin omalla rivillään `aligned`-rakenteessa.
+
+## Moolimassaa ei pyöristetä (opettajan ohje 2026-12-29, B 1163)
+
+"Huom moolimassaa ei pyöristetä koskaan, taulukkokirja tarkkuus." Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 muuttuvat:
+
+- sakkaroosi 342,30 → 342,296; Ca(OH)₂ 74,10 → 74,096; Al(OH)₃:n palaute 78,00 → 78,004 ja virheellinen lasku 43,99 → 43,988; Al₂(SO₄)₃:n virheellinen lasku 150,0 → 150,02 (kaikki g/mol, `=` eikä `≈`)
+- kuva `moolimassa-osat`: M ≈ 74,10 g/mol → M(Ca(OH)₂) = 74,096 g/mol; kuva 1 mol aineita: 18,02 g → 18,016 g ja 342,3 g → 342,296 g (yhden moolin massa on moolimassan luku)
+- simulaation lukemat M: 18,0 → 18,016; 58,4 → 58,44; 27,0 → 26,98; raudalle 55,85 (näytetään taulukon arvo tai tarkka summa)
+- myös muut kohdat, joissa ratkaisu mainitsee pyöristetyn moolimassan laskussa. Järkevyys-kohdan suuruusluokka-arvio ("noin 18 g") jää.
+- ennallaan: mitatusta tai luetusta datasta määritetty moolimassa (7-16: 55,9; 7-19: 63)
