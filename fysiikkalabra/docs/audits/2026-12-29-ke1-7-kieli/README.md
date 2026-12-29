@@ -55,3 +55,8 @@ Sääntö: `docs/chemistry-guardrails.md` §4. Luvussa ke1-7 (fi, fi-easy, en) o
 - Esimerkki 1, vaihe 3: M(H₂O) = 2 · M(H) + M(O); n(H₂O) = m(H₂O) / M(H₂O); N(H₂O) = n(H₂O) · N_A. Vaihe 5: M(H₂O) = 2 · 1,008 g/mol + 16,00 g/mol = 18,016 g/mol, ja n ja N samoin.
 - Kaikki tehtävät, ratkaisut, palautteet, "Etsi virhe" -laskut, tarkistustehtävät ja kuvien tekstit: myös alaindeksit N_H, N_O, n_v, M_Al, m_Fe, M_h ja M_v muutetaan sulkumerkinnäksi.
 - Yleiset kaavat n = N/N_A ja n = m/M, kuvaajan M = Δm/Δn sekä tuntemattoman aineen M (7-16, 7-19) jäävät ilman sulkeita.
+
+## Sijoituksessa kaava näkyviin (opettajan ohje 2026-12-29, B 1162)
+
+"Sijoituksen tekemisessä kaava näkyviin". Sääntö: `docs/chemistry-guardrails.md` §4. Esimerkin 1 vaihe 5 ja kaikki ratkaisujen
+**Sijoitus**-kohdat (tehtävät, esimerkki 3, tarkistustehtävät): suureyhtälö, sijoitus yksiköineen, tulos, kukin omalla rivillään `aligned`-rakenteessa.
