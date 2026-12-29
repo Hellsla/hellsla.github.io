@@ -155,24 +155,24 @@ So the bolt pulls the rear end of the board down, and the support force is the s
 ### b)
 **Given:** $m_\text{b} = 40\,\text{kg}$, $m_\text{d} = 60\,\text{kg}$, length of the board $4.0\,\text{m}$, support B $1.2\,\text{m}$ from the rear end, $g = 9.81\,\text{m/s}^2$
 **Find:** the force from the bolt $F_\text{A}$ and the support force $N$
-**Principle:** The moment condition about the support B, because the unknown support force does not appear in it. The weight of the board acts at its middle, $2.0\,\text{m}$ from the rear end, that is $r_G = 0.8\,\text{m}$ from the support. The lever arm of the diver's force is $r_\text{d} = 2.8\,\text{m}$ and that of the force from the bolt $r_\text{A} = 1.2\,\text{m}$. The support force is then obtained from the balance of the vertical forces, with up as the positive direction: $N - F_\text{A} - G - F_\text{d} = 0$.
-**Formula:** $$\begin{aligned} \Sigma M_\text{B} &= 0 \\ F_\text{A} r_\text{A} &= G r_G + F_\text{d} r_\text{d} \\ F_\text{A} &= \dfrac{G r_G + F_\text{d} r_\text{d}}{r_\text{A}} \\ \Sigma F_y &= 0 \\ N &= F_\text{A} + G + F_\text{d} \end{aligned}$$
+**Principle:** The moment condition about the support B, because the unknown support force does not appear in it. The weight of the board acts at its middle, $2.0\,\text{m}$ from the rear end, that is $r_G = 0.8\,\text{m}$ from the support. The lever arm of the diver's force is $r_\text{diver} = 2.8\,\text{m}$ and that of the force from the bolt $r_\text{A} = 1.2\,\text{m}$. The support force is then obtained from the balance of the vertical forces, with up as the positive direction: $N - F_\text{A} - G - F_\text{diver} = 0$.
+**Formula:** $$\begin{aligned} \Sigma M_\text{B} &= 0 \\ F_\text{A} r_\text{A} &= G r_G + F_\text{diver} r_\text{diver} \\ F_\text{A} &= \dfrac{G r_G + F_\text{diver} r_\text{diver}}{r_\text{A}} \\ \Sigma F_y &= 0 \\ N &= F_\text{A} + G + F_\text{diver} \end{aligned}$$
 **Conversions:** Not needed.
-**Substitution:** $G = 40\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N}$ and $F_\text{d} = 60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 588.6\,\text{N}$. With the forces in newtons and the lever arms in metres, $F_\text{A} = \dfrac{392.4 \cdot 0.8 + 588.6 \cdot 2.8}{1.2}\,\text{N} \approx 1635\,\text{N}$ and $N = 1635\,\text{N} + 392.4\,\text{N} + 588.6\,\text{N} \approx 2616\,\text{N}$.
+**Substitution:** $G = 40\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N}$ and $F_\text{diver} = 60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 588.6\,\text{N}$. With the forces in newtons and the lever arms in metres, $F_\text{A} = \dfrac{392.4 \cdot 0.8 + 588.6 \cdot 2.8}{1.2}\,\text{N} \approx 1635\,\text{N}$ and $N = 1635\,\text{N} + 392.4\,\text{N} + 588.6\,\text{N} \approx 2616\,\text{N}$.
 **Answer:** The bolt pulls the board down with a force of about $1.6\,\text{kN}$, and the support pushes it up with a force of about $2.6\,\text{kN}$. Two significant figures, as in the masses and lengths.
 **Reasonableness:** The moment condition about the rear end A gives the same support force: $N = \dfrac{392.4 \cdot 2.0 + 588.6 \cdot 4.0}{1.2}\,\text{N} \approx 2616\,\text{N}$. The support force is more than two and a half times the combined weight of the board and the diver, $981\,\text{N}$, because the short rear part of the board acts as a lever that the bolt holds down.
 
 ### c)
-**Given:** $G = 392.4\,\text{N}$, $F_\text{d} = 588.6\,\text{N}$, the centre of mass of the board $r_G = 0.8\,\text{m}$ from the support B on the side of the tip, the support $1.2\,\text{m}$ from the rear end
+**Given:** $G = 392.4\,\text{N}$, $F_\text{diver} = 588.6\,\text{N}$, the centre of mass of the board $r_G = 0.8\,\text{m}$ from the support B on the side of the tip, the support $1.2\,\text{m}$ from the rear end
 **Find:** how the force from the bolt changes, and the position of the diver at which $F_\text{A} = 0$
-**Principle:** The moment condition about the support B: $$F_\text{A} \cdot 1.2\,\text{m} = G \cdot 0.8\,\text{m} + F_\text{d} r_\text{d}$$, where $r_\text{d}$ is the distance of the diver from the support on the side of the tip.
+**Principle:** The moment condition about the support B: $$F_\text{A} \cdot 1.2\,\text{m} = G \cdot 0.8\,\text{m} + F_\text{diver} r_\text{diver}$$, where $r_\text{diver}$ is the distance of the diver from the support on the side of the tip.
 
-When the diver walks towards the support, $r_\text{d}$ and therefore also the force from the bolt decrease.
+When the diver walks towards the support, $r_\text{diver}$ and therefore also the force from the bolt decrease.
 
-Above the support $r_\text{d} = 0$, but the weight of the board still requires a force from the bolt $392.4 \cdot 0.8 : 1.2\,\text{N} \approx 262\,\text{N}$.
+Above the support $r_\text{diver} = 0$, but the weight of the board still requires a force from the bolt $392.4 \cdot 0.8 : 1.2\,\text{N} \approx 262\,\text{N}$.
 
 The force from the bolt is zero only when the diver is behind the support at a distance $x$ such that the diver's moment cancels the moment of the weight of the board.
-**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{d} x &= G r_G \\ x &= \dfrac{G r_G}{F_\text{d}} \end{aligned}$$ The distance from the rear end is $1.2\,\text{m} - x$.
+**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{diver} x &= G r_G \\ x &= \dfrac{G r_G}{F_\text{diver}} \end{aligned}$$ The distance from the rear end is $1.2\,\text{m} - x$.
 **Conversions:** Not needed.
 **Substitution:** $x = \dfrac{392.4\,\text{N} \cdot 0.8\,\text{m}}{588.6\,\text{N}} \approx 0.533\,\text{m}$, so the distance from the rear end is $1.2\,\text{m} - 0.533\,\text{m} \approx 0.67\,\text{m}$.
 **Answer:** The force from the bolt decreases as the diver walks towards the support. It is zero when the diver stands between the support and the rear end about $0.67\,\text{m}$ from the rear end, that is about $0.53\,\text{m}$ behind the support.

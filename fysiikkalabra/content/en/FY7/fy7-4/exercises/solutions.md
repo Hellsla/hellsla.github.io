@@ -168,7 +168,7 @@ For example, with a current of $1.0\,\text{A}$ the force is $5.8\,\text{N}$, whi
 **Principle:** The wires are slack when their tension is zero. Then only the weight, downwards, and the magnetic force act on the rod. The rod is at rest, so by Newton's first law the forces must cancel: the magnetic force must point upwards and equal the weight.
 
 The field is horizontal and the rod is perpendicular to it, so the force $I l B$ is vertical; the direction of the current is chosen so that the force points upwards.
-**Formula:** $$\begin{aligned} \Sigma F_y &= F_\text{B} - m g = 0 \\ F_\text{B} &= I l B \\ I l B &= m g \\ I &= \dfrac{m g}{l B} \end{aligned}$$
+**Formula:** $$\begin{aligned} \Sigma F_y &= F_\text{m} - m g = 0 \\ F_\text{m} &= I l B \\ I l B &= m g \\ I &= \dfrac{m g}{l B} \end{aligned}$$
 **Conversions:** $m = 12\,\text{g} = 12 \cdot 0.001\,\text{kg} = 0.012\,\text{kg}$ and $$\begin{aligned} l &= 20\,\text{cm} \\ &= 20 \cdot 0.01\,\text{m} \\ &= 0.20\,\text{m} \end{aligned}$$
 **Substitution:** $I = \dfrac{0.012\,\text{kg} \cdot 9.81\,\text{m/s}^2}{0.20\,\text{m} \cdot 0.25\,\text{T}} = \dfrac{0.11772\,\text{N}}{0.050\,\text{T}\cdot\text{m}} = 2.354\,\text{A}$
 **Answer:** $2.4\,\text{A}$, two significant figures like the data.
@@ -190,7 +190,7 @@ The field is horizontal and the rod is perpendicular to it, so the force $I l B$
 **Principle:** Split the field into a horizontal and a vertical component. The wire runs east–west by the compass, so it is perpendicular to the horizontal component, which points to magnetic north, and also perpendicular to the vertical component.
 
 The vertical component exerts on the wire a horizontal force, which does not support the wire. The horizontal component $B_\text{horizontal} = B \cos 74^\circ$ points to magnetic north, and by the right-hand rule a current flowing east experiences from it a vertical force upwards. The weight is balanced when this force equals the weight. The horizontal force caused by the vertical component is about $3.5$ times the weight, so the wire stays in place only if supports stop it from moving sideways.
-**Formula:** $$\begin{aligned} \Sigma F_y &= F_\text{B} - m g = 0 \\ F_\text{B} &= I l B \cos 74^\circ \\ I l B \cos 74^\circ &= m g \\ I &= \dfrac{m g}{l B \cos 74^\circ} \end{aligned}$$
+**Formula:** $$\begin{aligned} \Sigma F_y &= F_\text{m} - m g = 0 \\ F_\text{m} &= I l B \cos 74^\circ \\ I l B \cos 74^\circ &= m g \\ I &= \dfrac{m g}{l B \cos 74^\circ} \end{aligned}$$
 **Conversions:** $m = 2.7\,\text{g} = 2.7 \cdot 0.001\,\text{kg} = 0.0027\,\text{kg}$ and $B = 53\,\mu\text{T} = 53 \cdot 10^{-6}\,\text{T}$. Finally $1\,\text{kA} = 1000\,\text{A}$.
 **Substitution:** $I = \dfrac{0.0027\,\text{kg} \cdot 9.81\,\text{m/s}^2}{1.0\,\text{m} \cdot 53 \cdot 10^{-6}\,\text{T} \cdot \cos 74^\circ} = \dfrac{0.026487\,\text{N}}{1.4609 \cdot 10^{-5}\,\text{T}\cdot\text{m}} = 1813\,\text{A} = 1.813\,\text{kA}$
 **Answer:** $1.8\,\text{kA}$, two significant figures like the data.

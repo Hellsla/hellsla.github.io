@@ -303,6 +303,14 @@ def kaavio_malli():
     return f.svg()
 
 
+def open_lamp(f, cx, cy, r=20):
+    """lamp() without the white fill: the caller stops the wire at the circle."""
+    f.circle(cx, cy, r, "none", INK, W)
+    d = r * 0.7071
+    f.line(cx - d, cy - d, cx + d, cy + d, INK, 2.5)
+    f.line(cx - d, cy + d, cx + d, cy - d, INK, 2.5)
+
+
 def virhe_kaavio():
     """Etsi virhe: a student's diagram in which both leads of the lamp end at the + terminal, so the loop does not pass
     through the cell (the − terminal is left unconnected)."""
@@ -311,14 +319,15 @@ def virhe_kaavio():
             "johto kääntyy ylös ja liittyy pisteessä yläreunan johtoon pariston plusnavan yläpuolella. Pariston miinusnavasta lähtee "
             "lyhyt johto alas, ja se päättyy tyhjään.")
     L, R, T, B = 120, 490, 70, 260
-    wire(f, [(L, 150), (L, T), (R, T), (R, B), (200, B), (200, T)])
+    # no white fills (work queue 117.11): the wires stop at each symbol instead of being painted over
+    wire(f, [(L, 174), (L, T), (255.5, T)]); wire(f, [(264.5, T), (315.5, T)])
+    wire(f, [(324.5, T), (390, T)]); wire(f, [(430, T), (R, T), (R, B), (200, B), (200, T)])
     node(f, 200, T)
-    wire(f, [(L, 150), (L, 210)])
-    cell(f, L, 180, vertical=True, plus_first=True)
-    wire(f, [(L, 210), (L, 236)])
-    f.circle(L, 238, 4.5, WHITE, INK, 2.5)
-    switch(f, 260, 320, T, closed=True)
-    lamp(f, 410, T)
+    wire(f, [(L, 186), (L, 233)])
+    f.line(L - 24, 174, L + 24, 174, INK, 3); f.line(L - 11, 186, L + 11, 186, INK, 7)
+    f.circle(L, 238, 4.5, "none", INK, 2.5)
+    f.circle(260, T, 4.5, "none", INK, 2.5); f.circle(320, T, 4.5, "none", INK, 2.5)
+    open_lamp(f, 410, T)
     f.tex(L - 44, 164, "+", "middle", w=22); f.tex(L - 44, 200, "-", "middle", w=22)
     return f.svg()
 
@@ -401,10 +410,13 @@ def lataus_kuvaaja():
 # --- task figures (teacher B 725): only the given situation ---
 def task_switch():
     f = Fig("fy61-task-switch", 280, "Kytkentäkaavio: paristo, avoin kytkin ja lamppu yhdessä silmukassa. Kytkimen vipu on irti.")
-    wire(f, [(150, 126), (150, 60), (262, 60)]); wire(f, [(338, 60), (450, 60), (450, 220), (150, 220), (150, 144)])
+    wire(f, [(150, 126), (150, 60), (257.5, 60)]); wire(f, [(342.5, 60), (450, 60), (450, 118)])
+    wire(f, [(450, 162), (450, 220), (150, 220), (150, 144)])
     f.line(124, 126, 176, 126, INK, 3); f.line(137, 144, 163, 144, INK, 7)
-    switch(f, 262, 338, 60)
-    lamp(f, 450, 140, 22)
+    ang = math.radians(28)
+    f.line(262 + 4.5 * math.cos(ang), 60 - 4.5 * math.sin(ang), 262 + 76 * math.cos(ang), 60 - 76 * math.sin(ang), INK, W, cap="round")
+    f.circle(262, 60, 4.5, "none", INK, 2.5); f.circle(338, 60, 4.5, "none", INK, 2.5)
+    open_lamp(f, 450, 140, 22)
     f.tex(114, 135, r"\text{paristo}", "end", w=110)
     f.tex(300, 100, r"\text{kytkin}", "middle", w=100)
     f.tex(486, 140, r"\text{lamppu}", "start", w=110)
