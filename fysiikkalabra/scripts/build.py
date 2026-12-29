@@ -765,13 +765,11 @@ def search_box(lang, autofocus=False):
             f'<div id="haku-r" class="haku-results" role="grid" aria-label="{esc(T("haku.results"))}" hidden></div></div>')
 
 
-def shortcuts(out, lang=None):
+def shortcuts(out):
     """Pikalinkit (work queue 86.3): Simulaatiot and YO-kertaus, each when the language really has the page. Kaavat and
-    Käsitetakomo are in the menu's Materiaalit (teacher 2026-12-23, templates/page.html and lesson.html). With `lang` (the front
-    page) also Kemia, the chemistry front page (work queue 121.5, B 1153), which kemia.build writes after this."""
-    links = [(h, n) for h, n in ((SIM_PAGE, T("simulaatiot.title")), ("FY9.html", T("haku.yo"))) if h and (out / h).is_file()]
-    if lang: links += kemia.shortcut(COURSES, lang)
-    items = "".join(f'<li><a href="{h}">{esc(n)}</a></li>' for h, n in links)
+    Käsitetakomo are in the menu's Materiaalit (teacher 2026-12-23, templates/page.html and lesson.html)."""
+    links = [(SIM_PAGE, T("simulaatiot.title")), ("FY9.html", T("haku.yo"))]
+    items = "".join(f'<li><a href="{h}">{esc(n)}</a></li>' for h, n in links if h and (out / h).is_file())
     return f'<nav aria-label="{esc(T("haku.shortcuts"))}"><ul class="shortcuts">{items}</ul></nav>' if items else ""
 
 
@@ -1995,7 +1993,7 @@ def build_language(lang):
         names = {c: course_text(c, curriculum[c])["title"] for c in concept_cards.modules(concept_cards.data_lang(lang))}
         (out / concept_cards.APP).write_text(page(T("cards.app_title"), concept_cards.app_page_body(T, lang, names, {k: v for c in names for k, v in chapter_titles(c).items()}, FORMULA_PAGE, SIM_PAGE),
                                              f'<a href="index.html">{T("site.name")}</a> › {T("cards.app_title")}', concept_cards.APP, T("cards.app_description"), main_class="reading kc-app-page"))
-    home = home.replace("<!--haku-->", f'<div class="home-search">{search_box(lang)}{shortcuts(out, lang)}</div>')
+    home = home.replace("<!--haku-->", f'<div class="home-search">{search_box(lang)}{shortcuts(out)}</div>')
     (out / "index.html").write_text(front_chrome(page(T("site.home_title"), home, "", "index.html", T("site.home_description"), main_class="home",
                                          full_title=f'{T("site.name")} — {T("site.subtitle")}')))
     (out / "haku.html").write_text(page(T("haku.title"), f'<h1>{esc(T("haku.title"))}</h1>{search_box(lang, autofocus=True)}{shortcuts(out)}',

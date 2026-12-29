@@ -51,12 +51,6 @@ def translated(tr, lang):
     return lang == "fi" or TR_SITE in tr
 
 
-def shortcut(tr, lang):
-    """The physics front page's link to the chemistry front page, [(href, name)], or [] when the language has no chemistry."""
-    if not FILE.is_file() or not translated(tr, lang): return []
-    return [(f"{FOLDER}/index.html", (load()["_site"] if lang == "fi" else tr[TR_SITE])["label"])]
-
-
 def validate(d):
     """Errors of kemia/curriculum.json: codes, required texts, lesson ids, themes and icons."""
     errs = [f"_site.{k} is missing" for k in SITE_TEXTS if not str(d.get("_site", {}).get(k, "")).strip()]
