@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: efc70cb89d24da7d
+CONTENT-HASH: 9b15c1b3db3d4f1b
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/KE1/ke1-7/exercises/solutions.md:186 (L3-05) — "paljas luku" on vaikea ilmaus — "koska moolimassojen suhteella ei ole yksikköä".
-- content/fi-easy/KE1/ke1-7/exercises/exercises.json:185 (L2-04) — teoriassa on jo tämä Ca(OH)2-yksikkö, "2 O" ja M = 74,10 g/mol — käytä toista hydroksidia, esim. Mg(OH)2.
-- content/fi-easy/KE1/ke1-7/exercises/solutions.md:159 (L3-03) — a)-kohdan vastaus on "Periaate"-kohdassa b:n kanssa — erota a) omaksi kappaleekseen mallivastaukseksi.
+- content/fi-easy/KE1/ke1-7/exercises/solutions.md (L1 task 7-6, Vastaus) — sivulla "45" jää kehykseen ja seuraava rivi alkaa irrallisella sanalla "Atomia." — "$45$. Molekyylissä on siis 45 atomia. Lukumäärä on tarkka, koska se lasketaan kaavasta."
+- content/fi-easy/KE1/ke1-7/exercises/solutions.md (L2-03, Annettu) — "$= 18{,}0\,\text{g}$ kumpaakin ainetta, vettä … ja hiilidioksidia" on sekava — "vaakojen näytöistä veden ja hiilidioksidin massat $m(\ce{H2O}) = m(\ce{CO2}) = 18{,}0\,\text{g}$".
 
 ## Checked
-- Same 8 + 7 + 5 tasks, levels and answers as fi; none repeats the worked example.
-- Long task texts and several principles are split into short sentences; terms are kept.
-- Task figures and table are needed and legible.
-- Solutions can be followed step by step; distractor feedback repairs misconceptions.
+- Changed task wordings are plainer and each still ends with a clear question.
+- Added symbolic steps and substance-labelled symbols make solutions easier to follow.
+- L3-05 B: the molar mass chain now shows every atom count.
+- L2-07 wrong calculation still has the intended single error.
+- Captures: multi-row substitutions render aligned and unclipped at 1280 px.
+- Levels, answers and task set unchanged; updated figure descriptions give no answer away.
