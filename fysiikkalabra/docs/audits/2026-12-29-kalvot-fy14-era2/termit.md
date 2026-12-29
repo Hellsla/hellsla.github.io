@@ -50,3 +50,25 @@ Uudet = lisätty sanasto.jsonin loppuun tässä erässä.
 | independent verification | riippumaton varmistus | uusi |
 | stellarator | stellaraattori | uusi |
 
+## fy14-photoelectric
+
+| en | fi | uusi |
+|---|---|---|
+| photoelectric effect | valosähköinen ilmiö |  |
+| photon | fotoni |  |
+| Planck constant | Planckin vakio |  |
+| electron | elektroni |  |
+| wave | aalto |  |
+| intensity | intensiteetti |  |
+| stopping voltage | pysäytysjännite |  |
+| wavelength | aallonpituus |  |
+| photocell | valokenno |  |
+| kinetic energy | liike-energia |  |
+| frequency | taajuus |  |
+| work function | irrotustyö |  |
+| threshold frequency | rajataajuus |  |
+| retarding voltage | jarrujännite | uusi |
+| threshold wavelength | raja-aallonpituus |  |
+| electronvolt | elektronivoltti |  |
+| quantum | kvantti |  |
+

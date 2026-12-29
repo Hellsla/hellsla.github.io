@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["photoelectric-effect"], ["photon"], ["planck-constant"]],
+  "why": [["electron"], ["photoelectric-effect"]],
+  "wave-model": [["wave"], ["intensity"]],
+  "p1": [["stopping-voltage"], ["wavelength"], ["photocell"]],
+  "p2": [["intensity"], ["kinetic-energy"]],
+  "photon": [["photon"], ["frequency"]],
+  "equation": [["work-function"], ["threshold-frequency", "g2"]],
+  "too-small": [["photon"], ["work-function"]],
+  "stopping": [["retarding-voltage"], ["stopping-voltage", "g1"]],
+  "usf": [["stopping-voltage"], ["frequency"], ["planck-constant", "left3"]],
+  "example": [["work-function"], ["stopping-voltage"]],
+  "solution": [["photon"], ["threshold-wavelength"]],
+  "planck": [["planck-constant"], ["stopping-voltage"]],
+  "error": [["work-function"], ["electronvolt", "left3"]],
+  "people": [["photon"], ["quantum"]],
+  "back": [["photon", "g1"], ["work-function", "g1"]]
+}}

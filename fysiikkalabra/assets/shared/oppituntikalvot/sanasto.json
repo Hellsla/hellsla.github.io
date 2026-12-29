@@ -981,5 +981,6 @@
   "thomson-scattering": {"en": "Thomson scattering", "fi": "Thomsonin sironta"},
   "boltzmann-constant": {"en": "Boltzmann constant", "fi": "Boltzmannin vakio"},
   "independent-verification": {"en": "independent verification", "fi": "riippumaton varmistus"},
-  "stellarator": {"en": "stellarator", "fi": "stellaraattori"}
+  "stellarator": {"en": "stellarator", "fi": "stellaraattori"},
+  "retarding-voltage": {"en": "retarding voltage", "fi": "jarrujännite"}
 }

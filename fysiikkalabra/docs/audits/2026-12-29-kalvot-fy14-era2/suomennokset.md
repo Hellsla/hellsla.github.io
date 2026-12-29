@@ -355,3 +355,174 @@ Kaavoille, joissa vain desimaalimerkki eroaa, ei ole omaa riviä.
 - EN: An independent team with a different method can check it.
   - FI: Riippumaton ryhmä voi tarkistaa sen eri menetelmällä.
 
+
+## fy14-photoelectric
+
+**1. title**
+
+- EN: Why the **wave** model failed
+  - FI: Miksi **aaltomalli** ei riittänyt
+- EN: Light in packets: **photons**
+  - FI: Valo paketteina: **fotonit**
+- EN: Measuring **Planck's constant**
+  - FI: **Planckin vakion** mittaaminen
+
+**2. why**
+
+- EN: Red or violet?
+  - FI: Punainen vai violetti?
+- EN: A very bright red lamp frees no electrons. A weak violet lamp frees them at once.
+  - FI: Hyvin kirkas punainen lamppu ei irrota elektroneja. Heikko violetti lamppu irrottaa niitä heti.
+- EN: **Why can a dim violet lamp do what a bright red lamp cannot?**
+  - FI: **Miksi himmeä violetti lamppu pystyy siihen, mihin kirkas punainen ei?**
+- EN: The plate is in a tube with no air. Light freeing electrons from a metal is the photoelectric effect. Hertz noticed it in 1887.
+  - FI: Levy on ilmattomassa putkessa. Kun valo irrottaa metallista elektroneja, ilmiö on valosähköinen ilmiö. Hertz huomasi sen 1887.
+
+**3. wave-model**
+
+- EN: What does a wave predict?
+  - FI: Mitä aaltomalli ennustaa?
+- EN: **A wave model: brighter light carries more energy. What should the electrons do?**
+  - FI: **Aaltomalli: kirkkaampi valo kuljettaa enemmän energiaa. Mitä elektronien pitäisi tehdä?**
+- EN: The wave model predicts faster electrons. Experiments show **more** electrons, not faster ones.
+  - FI: Aaltomalli ennustaa nopeampia elektroneja. Kokeissa elektroneja lähtee **enemmän**, mutta ne eivät ole nopeampia.
+- EN: Other failed predictions: bright red light should free electrons (none leave); very dim violet light should cause a delay (electrons at once); a higher frequency should change nothing (faster electrons). Lenard 1902: the electrons' energy does not depend on the intensity.
+  - FI: Muut pieleen menneet ennusteet: kirkkaan punaisen valon pitäisi irrottaa elektroneja (yhtään ei lähde); hyvin himmeän violetin valon pitäisi aiheuttaa viive (elektroneja lähtee heti); suuremman taajuuden ei pitäisi muuttaa mitään (elektronit ovat nopeampia). Lenard 1902: elektronien energia ei riipu intensiteetistä.
+
+**4. p1**
+
+- EN: A shorter wavelength
+  - FI: Lyhyempi aallonpituus
+- EN: Light frees electrons from sodium. The **stopping voltage** just stops the fastest. Same intensity, shorter wavelength: what happens?
+  - FI: Valo irrottaa natriumista elektroneja. **Pysäytysjännite** pysäyttää juuri ja juuri nopeimmat. Sama intensiteetti, lyhyempi aallonpituus: mitä tapahtuu?
+- EN: $U_\text{s}$ grows.
+  - FI: $U_\text{s}$ kasvaa.
+- EN: It stays the same.
+  - FI: Se pysyy samana.
+- EN: It falls.
+  - FI: Se pienenee.
+- EN: **A.** Each photon has more energy.
+  - FI: **A.** Jokaisella fotonilla on enemmän energiaa.
+
+**5. p2**
+
+- EN: Brighter violet light
+  - FI: Kirkkaampi violetti valo
+- EN: Violet light, $400\,\text{nm}$, three times as intense. What happens to the current $I$ and to $E_\text{k,max}$?
+  - FI: Violettia valoa, $400\,\text{nm}$, kolminkertainen intensiteetti. Mitä tapahtuu virralle $I$ ja energialle $E_\text{k,max}$?
+- EN: Only $E_\text{k,max}$ triples.
+  - FI: Vain $E_\text{k,max}$ × 3.
+- EN: Only $I$ triples.
+  - FI: Vain $I$ × 3.
+- EN: Both triple.
+  - FI: Molemmat × 3.
+- EN: **B.** More photons, but each with the same energy.
+  - FI: **B.** Enemmän fotoneja, mutta kussakin sama energia.
+
+**6. photon**
+
+- EN: Photons
+  - FI: Fotonit
+- EN: Einstein, 1905: light carries energy in packets, **photons**.
+  - FI: Einstein 1905: valo kuljettaa energiaa paketteina, **fotoneina**.
+- EN: h = 6.626 · 10⁻³⁴ J·s is Planck's constant, c = 2.998 · 10⁸ m/s. A visible photon has about 1.7–3.3 eV; 1 eV = 1.602 · 10⁻¹⁹ J.
+  - FI: h = 6,626 · 10⁻³⁴ J·s on Planckin vakio, c = 2,998 · 10⁸ m/s. Näkyvän valon fotonilla on noin 1,7–3,3 eV; 1 eV = 1,602 · 10⁻¹⁹ J.
+
+**7. equation**
+
+- EN: One photon, one electron
+  - FI: Yksi fotoni, yksi elektroni
+- EN: **Work function** $W$: the least energy to escape.
+  - FI: **Irrotustyö** $W$: pienin irtautumiseen tarvittava energia.
+- EN: **Threshold frequency**: $f_0 = W/h$.
+  - FI: **Rajataajuus**: $f_0 = W/h$.
+- EN: E_k,max is the largest kinetic energy; most electrons leave with less because they lose energy on the way to the surface.
+  - FI: E_k,max on suurin liike-energia; useimmat elektronit lähtevät pienemmällä, koska ne menettävät energiaa matkalla pintaan.
+
+**8. too-small**
+
+- EN: Many small photons?
+  - FI: Monta pientä fotonia?
+- EN: **If one photon is too small, can many photons together free an electron?**
+  - FI: **Jos yksi fotoni on liian pieni, voivatko monet fotonit yhdessä irrottaa elektronin?**
+- EN: No: an electron practically never collects the energy of two photons. It soon loses the energy as heat in the metal.
+  - FI: Eivät: elektroni ei käytännössä koskaan kerää kahden fotonin energiaa. Se luovuttaa energian pian lämpönä metalliin.
+
+**9. stopping**
+
+- EN: Stopping voltage
+  - FI: Pysäytysjännite
+- EN: A **retarding voltage** pushes the electrons back.
+  - FI: **Jarrujännite** työntää elektroneja takaisin.
+- EN: The fastest ones turn back when
+  - FI: Nopeimmatkin kääntyvät takaisin, kun
+
+**10. usf**
+
+- EN: Stopping voltage and frequency
+  - FI: Pysäytysjännite ja taajuus
+- EN: **Why are the two lines parallel?**
+  - FI: **Miksi suorat ovat yhdensuuntaiset?**
+- EN: The slope is $h/e$ for every metal; $W$ only moves the line sideways.
+  - FI: Kulmakerroin on kaikilla metalleilla $h/e$; $W$ vain siirtää suoraa sivusuunnassa.
+
+**11. example**
+
+- EN: A violet laser pointer
+  - FI: Violetti laserosoitin
+- EN: Violet light, $405\,\text{nm}$, falls on potassium, $W = 2.29\,\text{eV}$.
+  - FI: Violetti valo, $405\,\text{nm}$, osuu kaliumiin, $W = 2{,}29\,\text{eV}$.
+- EN: **Find the photon energy, $E_\text{k,max}$ and the stopping voltage.**
+  - FI: **Laske fotonin energia, $E_\text{k,max}$ ja pysäytysjännite.**
+
+**12. solution**
+
+- EN: What is left over
+  - FI: Mitä jää yli?
+- EN: E_\text{k,max} = E - W = 3.06\,\text{eV} - 2.29\,\text{eV} = 0.77\,\text{eV}
+  - FI: E_\text{k,max} = E - W = 3{,}06\,\text{eV} - 2{,}29\,\text{eV} = 0{,}77\,\text{eV}
+- EN: $U_\text{s} \approx 0.77\,\text{V}$
+  - FI: $U_\text{s} \approx 0{,}77\,\text{V}$
+- EN: The threshold wavelength of potassium is hc/W ≈ 541 nm, longer than 405 nm, so electrons really leave.
+  - FI: Kaliumin raja-aallonpituus on hc/W ≈ 541 nm, pidempi kuin 405 nm, joten elektroneja todella irtoaa.
+
+**13. planck**
+
+- EN: Measure Planck's constant
+  - FI: Mittaa Planckin vakio
+- EN: **Two points from an example measurement. Find $h$.**
+  - FI: **Kaksi pistettä esimerkkimittauksesta. Määritä $h$.**
+- EN: $h = e\,\Delta U_\text{s}/\Delta f = 6.6 \cdot 10^{-34}\,\text{J}\cdot\text{s}$
+  - FI: $h = e\,\Delta U_\text{s}/\Delta f = 6{,}6 \cdot 10^{-34}\,\text{J}\cdot\text{s}$
+- EN: The numbers are an invented example, rounded like real readings. ΔU = 1.12 V, Δf = 2.72 · 10¹⁴ Hz. Millikan used this method and determined h in 1916.
+  - FI: Luvut ovat keksitty esimerkki, pyöristetty kuten oikeat lukemat. ΔU = 1,12 V, Δf = 2,72 · 10¹⁴ Hz. Millikan käytti tätä menetelmää ja määritti h:n 1916.
+
+**14. error**
+
+- EN: Find the error
+  - FI: Etsi virhe
+- EN: Caesium, $W = 2.14\,\text{eV}$, light $500\,\text{nm}$. **Where is the error?**
+  - FI: Cesium, $W = 2{,}14\,\text{eV}$, valo $500\,\text{nm}$. **Missä on virhe?**
+- EN: Joules and electronvolts are mixed. Convert one before subtracting.
+  - FI: Joulet ja elektronivoltit ovat sekaisin. Muunna toinen ennen vähennystä.
+
+**15. people**
+
+- EN: Who believed it?
+  - FI: Kuka uskoi?
+- EN: **Planck** (left) introduced energy packets $hf$ in 1900, but at first rejected light quanta.
+  - FI: **Planck** (vasemmalla) esitti energiapaketit $hf$ vuonna 1900 mutta hylkäsi aluksi valokvantit.
+- EN: **Einstein** (1905) proposed them. **Millikan** doubted, tested for ten years, and confirmed the line.
+  - FI: **Einstein** (1905) ehdotti niitä. **Millikan** epäili, testasi kymmenen vuotta ja vahvisti suoran.
+
+**16. back**
+
+- EN: Back to the question
+  - FI: Takaisin kysymykseen
+- EN: **Why can a dim violet lamp free electrons when a bright red lamp cannot?**
+  - FI: **Miksi himmeä violetti lamppu irrottaa elektroneja, kun kirkas punainen ei irrota?**
+- EN: One photon frees one electron, and only a violet photon has enough energy.
+  - FI: Yksi fotoni irrottaa yhden elektronin, ja vain violetilla fotonilla on tarpeeksi energiaa.
+- EN: Brightness only changes the number of photons.
+  - FI: Kirkkaus muuttaa vain fotonien lukumäärää.
+
