@@ -1,0 +1,30 @@
+# ke1-7: kömpelöt lauseet (opettajan palaute 2026-12-29)
+
+Opettaja merkitsi julkaistusta luvusta kohdat 1–4: "nämä kielelliset kömpelyydet pitäisi jäädä haaviin. Ota opiksesi ja kirjaa muistiin."
+Koordinaattori luki luvun muut suomenkieliset tekstit saman mitan mukaan (kohdat 5–20). Sääntö: `docs/EDITORIAL_QUALITY_STANDARD.md` §9.
+Merkitys, luvut ja oikeat vastaukset eivät muutu.
+
+| # | Paikka | Nyt | Uusi |
+| --- | --- | --- | --- |
+| 1 | inquiry `learn` (myös fi-easy) | muuntamaan massan ainemääräksi ja takaisin. | muuntamaan massan ainemääräksi ja ainemäärän massaksi. |
+| 2 | inquiry `hook` | Lasillisessa vettä on molekyylejä vielä aivan toista suuruusluokkaa enemmän, eikä yhtäkään niistä näe. | Vesilasissa on molekyylejä valtavasti enemmän, eikä yhtäkään niistä voi nähdä. |
+| 3 | inquiry `hook` kysymys | Miten määrän saisi selville laskematta yksitellen? | Miten molekyylien määrän voi selvittää, kun niitä ei voi laskea yksitellen? |
+| 4 | inquiry `pr-riisi` (fi-easy: "Kuinka monta jyvää pussissa on noin?") | Noin montako jyvää pussissa on? | Kuinka monta jyvää pussissa on suunnilleen? |
+| 5 | lesson, Ydinajatus | Erän koko on sovittu, aivan kuten parissa on kaksi ja tusinassa kaksitoista. | Erän koko on sovittu samalla tavalla kuin parissa on aina kaksi ja tusinassa kaksitoista kappaletta. |
+| 6 | lesson, Ydinajatus | kertoo, kuinka monta moolia näytteessä on hiukkasia | kertoo, kuinka monta moolia hiukkasia näytteessä on |
+| 7 | lesson, Ydinajatus | molekyyleissä atomeja on kaksinkertainen määrä | happimolekyyleissä on yhteensä kaksi moolia atomeja |
+| 8 | lesson, Sama massa | Siksi 10 g:ssa alumiinia on noin kaksinkertainen määrä atomeja 10 g:aan rautaa verrattuna. | Siksi 10 g:ssa alumiinia on noin kaksi kertaa niin paljon atomeja kuin 10 g:ssa rautaa. |
+| 9 | lesson, Yleinen virhekäsitys | Sama massa eri aineita ei sisällä samaa määrää hiukkasia, koska eri hiukkasten massat eroavat. | Kahdessa eri aineen näytteessä ei ole yhtä monta hiukkasta, vaikka näytteiden massat ovat samat. Eri aineiden hiukkasilla on eri massa. |
+| 10 | lesson, Yleinen virhekäsitys | 1 mol O₂ sisältää 2 mol happiatomeja, ei yhtä. | Yhdessä moolissa happimolekyylejä O₂ on kaksi moolia happiatomeja, ei yhtä moolia. |
+| 11 | inquiry, H₂O-kysymyksen vaihtoehto | Siinä on kaksi vesimolekyyliä yhdistyneinä. | Siinä on kaksi toisiinsa liittynyttä vesimolekyyliä. |
+| 12 | inquiry, johtopäätöksen malli | kevyempien hiukkasten aineessa hiukkasia oli enemmän | mitä kevyempiä aineen hiukkaset olivat, sitä enemmän niitä oli |
+| 13 | inquiry, happikaasun palaute | 16,00 g on happiatomimoolin massa, koska … | Yksi mooli happiatomeja painaa 16,00 g. (loput ennallaan) |
+| 14 | tehtävä 7-3 | Kuinka suuri on pallon alumiinin ainemäärä? | Kuinka monta moolia alumiinia pallossa on? |
+| 15 | tehtävä 7-11 ja ratkaisu | Kuinka monta kertaa enemmän molekyylejä vesinäytteessä on? / 2,44 kertaa enemmän | Kuinka moninkertainen määrä molekyylejä vesinäytteessä on kuivajäänäytteeseen verrattuna? / 2,44-kertainen määrä |
+| 16 | tehtävä 7-13 | Kuinka monta moolia vettä on 12,5 g:ssa sitä? | Kuinka monta moolia kidevettä on 12,5 g:n näytteessä? |
+| 17 | tehtävä 7-20 | Kummassa yhdessä tabletissa on enemmän rautaa? Perustele laskemalla kummankin raudan massa. Kirjoita kenttään suuremman raudan massa. | Kumman valmisteen tabletissa on enemmän rautaa? Perustele laskemalla raudan massa kummassakin tabletissa. Kirjoita kenttään suurempi massoista. |
+| 18 | ratkaisu 7-20 | moolimassojen suhde on paljas luku | moolimassojen suhteella ei ole yksikköä |
+| 19 | ratkaisu 7-20 | Kummassakin yhdessä kaavayksikössä on yksi rautaioni | Kummankin yhdisteen kaavayksikössä on yksi rautaioni |
+| 20 | tehtävä 7-19 | Kuvaajassa on erään metallin näytteiden massa ainemäärän funktiona. | Kuvaaja esittää erään metallin näytteiden massaa ainemäärän funktiona. |
+
+Turvaohjetta ("Mitään ei kuumenneta, sekoiteta eikä maisteta") ei muuteta ilman opettajan hyväksyntää.
