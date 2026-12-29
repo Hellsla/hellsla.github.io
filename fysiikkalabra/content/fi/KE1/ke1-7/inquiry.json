@@ -272,7 +272,7 @@
       "choices": [
         {
           "text": "Sulkujen alaindeksi 3 jäi huomioimatta.",
-          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} &M(\\ce{Al(OH)3}) \\\\ &= M(\\ce{Al}) \\\\ &\\quad \\\\ &\\quad + 3 \\cdot M(\\ce{O}) \\\\ &\\quad + 3 \\cdot M(\\ce{H}) \\\\ &= 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 1{,}008\\,\\text{g/mol} \\\\ &= 78{,}004\\,\\text{g/mol} \\end{aligned}$$",
+          "feedback": "Oikein. Sulkujen alaindeksi koskee sekä happea että vetyä, joten $$\\begin{aligned} &M(\\ce{Al(OH)3}) \\\\ &= M(\\ce{Al}) \\\\ &\\quad + 3 \\cdot M(\\ce{O}) \\\\ &\\quad + 3 \\cdot M(\\ce{H}) \\\\ &= 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 3 \\cdot 1{,}008\\,\\text{g/mol} \\\\ &= 78{,}004\\,\\text{g/mol} \\end{aligned}$$",
           "correct": true
         },
         {
