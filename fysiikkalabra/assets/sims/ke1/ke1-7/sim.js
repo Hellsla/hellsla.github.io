@@ -66,7 +66,7 @@ new p5((p) => {
       p.stroke(...EDGE); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 6]); p.line(300, 14, 300, 360); p.drawingContext.setLineDash([]);
       lab(__('piste'), 300, 392, 'c', MUTED);
     }
-    readout.html([A, B].map((q) => __('lukemat', { aine: nameOf(q.key), M: sig(q.S.M), m: sig(q.m), n: sig(q.n), N: sci(q.N), lajit: kindWord(q.S.kind) })).join('<br>'));
+    readout.html([A, B].map((q) => __('lukemat', { aine: nameOf(q.key), M: tx(q.S.M, q.key === 'H2O' ? 3 : 2), m: sig(q.m), n: sig(q.n), N: sci(q.N), lajit: kindWord(q.S.kind) })).join('<br>'));
     window.simState = { tila: mode, aine: A.key, aine2: B.key, M: A.S.M, m: A.m, n: A.n, N23: A.N / 1e23, dots: A.dots,
       M2: B.S.M, m2: B.m, n2: B.n, N23_2: B.N / 1e23, dots2: B.dots, labels };
   };

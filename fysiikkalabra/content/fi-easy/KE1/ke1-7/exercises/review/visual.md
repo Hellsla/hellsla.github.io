@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: efc70cb89d24da7d
+CONTENT-HASH: 9b15c1b3db3d4f1b
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md 7-18, a-kohta — "Yksi pisara on kevyempi kuin vaa'an tarkkuus" compares a drop with a precision — "Yhden pisaran massa on pienempi kuin vaa'an näyttötarkkuus $0{,}1\,\text{g}$."
-- [Minor] solutions.md 7-20 — "A:" and "B:" are repeated before separate formulas — label each substitution once.
+- [Minor] exercises.json, iron-tablet task — "Kirjoita kenttään suurempi massoista." — "Kirjoita kenttään näistä kahdesta massasta suurempi."
+- [Minor] solutions.md, copper sulfate, Järkevyys — "ja viisinkertaisena se on noin 0,25 mol vettä" — "ja vettä on viisinkertainen määrä eli noin /bin/bash{,}25\,\text{mol}$."
 
 ## Checked
-- Full. contact-1, 2, 3, 5, 6 (exercise figures #10–13, exercise stage, open-exercises levels 1 and 3, level 2 end).
-- exercises.json and solutions.md read; wording clear, no clipped labels or formulas.
+- Delta: open-exercises-1280-2 (level 1), open-exercises-L2-1280-2; added Finnish lines of the diff (maths blocks read from source).
+- The aligned solution blocks in these captures render cleanly; no clipping.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -23,7 +23,7 @@
         },
         {
           "text": "$32.00\\,\\text{g/mol}$",
-          "feedback": "Correct: the molecule has two oxygen atoms, so $M = 2 \\cdot 16.00\\,\\text{g/mol}$.",
+          "feedback": "Correct: the molecule has two oxygen atoms, so: $$\\begin{aligned} M(\\ce{O2}) &= 2 \\cdot M(\\ce{O}) \\\\ &= 2 \\cdot 16.00\\,\\text{g/mol} \\\\ &= 32.00\\,\\text{g/mol} \\end{aligned}$$",
           "correct": true
         },
         {
@@ -225,7 +225,7 @@
     {
       "id": "ke1-7-L2-07",
       "level": 2,
-      "text": "A student calculated the molar mass of aluminium sulfate $\\ce{Al2(SO4)3}$ as shown below. Find the mistake and calculate the correct molar mass. $$\\begin{aligned} M &= 2 \\cdot 26.98\\,\\text{g/mol} + 32.06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16.00\\,\\text{g/mol} \\\\ &\\approx 150.0\\,\\text{g/mol} \\end{aligned}$$",
+      "text": "A student calculated the molar mass of aluminium sulfate $\\ce{Al2(SO4)3}$ as shown below. Find the mistake and calculate the correct molar mass. $$\\begin{aligned} &M(\\ce{Al2(SO4)3}) \\\\ &= 2 \\cdot 26.98\\,\\text{g/mol} \\\\ &\\quad + 32.06\\,\\text{g/mol} \\\\ &\\quad + 4 \\cdot 16.00\\,\\text{g/mol} \\\\ &= 150.02\\,\\text{g/mol} \\end{aligned}$$",
       "answer": 342.14,
       "unit": "g/mol",
       "tolerance": 0.005,
