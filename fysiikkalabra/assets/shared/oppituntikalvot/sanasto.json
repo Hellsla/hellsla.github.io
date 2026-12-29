@@ -975,5 +975,16 @@
   "polar-orbit": {"en": "polar orbit", "fi": "napakiertorata"},
   "sensor": {"en": "sensor", "fi": "anturi"},
   "swath": {"en": "swath", "fi": "kuvauskaista"},
-  "remote-sensing": {"en": "remote sensing", "fi": "kaukokartoitus"}
+  "remote-sensing": {"en": "remote sensing", "fi": "kaukokartoitus"},
+  "team": {"en": "team", "fi": "ryhmä"},
+  "partner-school": {"en": "partner school", "fi": "kumppanikoulu"},
+  "makerspace": {"en": "makerspace", "fi": "rakentelupaja"},
+  "idiom": {"en": "idiom", "fi": "sanonta"},
+  "time-zone": {"en": "time zone", "fi": "aikavyöhyke"},
+  "asynchronous": {"en": "asynchronous", "fi": "eriaikainen"},
+  "comparable-test": {"en": "comparable test", "fi": "vertailukelpoinen koe"},
+  "role": {"en": "role", "fi": "rooli"},
+  "editorial-team": {"en": "editorial team", "fi": "toimitus"},
+  "fact-check": {"en": "fact-check", "fi": "faktantarkistus"},
+  "vision": {"en": "vision", "fi": "visio"}
 }

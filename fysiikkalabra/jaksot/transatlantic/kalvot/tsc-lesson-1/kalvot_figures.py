@@ -136,8 +136,8 @@ def extras():
             "".join(line(x, y, x + 80, y, GREY, 5) for x in (135, 265) for y in (150, 180, 210)),
             box(620, 80, 200, 220, PAPER, r=6), box(640, 100, 160, 50, PINK, r=4), "".join(line(640, y, 800, y, GREY, 5) for y in (180, 205, 230, 255)),
             box(1060, 80, 250, 150, PAPER, r=6), path("M1090,195 L1140,160 L1185,180 L1275,110", stroke=BLUE, width=7),
-            circle(1350, 140, 26, "#e8b896"), path("M1310,270 Q1350,150 1390,270 Z", NAVY), line(1325, 205, 1285, 180, NAVY, 14)]
-    return svg(1440, 420, "Three more parts of the course: an open book for the Book Club, a magazine page, and a presenter pitching a graph.", *out)
+            box(1325, 110, 50, 100, GREY, r=25), path("M1305,185 Q1310,235 1350,235 Q1390,235 1395,185", width=6), line(1350, 235, 1350, 270, width=8), line(1320, 270, 1380, 270, width=8)]
+    return svg(1440, 420, "Three more parts of the course: an open book for the Book Club, a magazine page, and a screen with a graph and a microphone for the pitch.", *out)
 
 
 def zoom():

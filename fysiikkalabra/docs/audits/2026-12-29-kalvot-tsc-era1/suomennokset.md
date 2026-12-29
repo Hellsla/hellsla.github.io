@@ -117,3 +117,60 @@
 | 16 | Why is the mass of the satellite not in the formula for its speed? | Miksi satelliitin massa ei ole nopeuden kaavassa? |
 | 16 | A lake looks $48\,\%$ smaller. What do you check first? | Järvi näyttää $48\,\%$ pienemmältä. Mitä tarkistat ensin? |
 | 16 | **400 km:** faster, shorter period. Mass cancels. Season, clouds, sensor. | **400 km:** nopeampi, lyhyempi kiertoaika. Massa supistuu pois. Vuodenaika, pilvet, anturi. |
+
+## tsc-lesson-4: Meet Your Transatlantic Team / Tapaa transatlanttinen ryhmäsi
+
+| # | English | suomi |
+|---|---|---|
+| 1 | TSC · Lesson 4 | TSC · oppitunti 4 |
+| 1 | Meet your **team** | Tapaa **ryhmäsi** |
+| 1 | Compare **Ahjo and the Garage** | Vertaa **Ahjoa ja Garagea** |
+| 1 | Choose one shared **research question** | Valitkaa yksi yhteinen **tutkimuskysymys** |
+| 2 | What can we achieve together? | Mitä voimme saada aikaan yhdessä? |
+| 2 | **What can we achieve together** that we could not achieve alone? | **Mitä voimme saada aikaan yhdessä**, mitä emme saisi yksin? |
+| 3 | Guess before you meet | Arvaa ennen tapaamista |
+| 3 | Write three guesses about your partners’ school: a school day, project work, something they find difficult. | Kirjoita kolme arvausta kumppanien koulusta: koulupäivä, projektityö tai jokin heille vaikea asia. |
+| 3 | “I guess that …” After the introductions, mark each: right, wrong or I do not know. | ”I guess that …” Merkitse esittelyjen jälkeen jokainen: oikein, väärin tai en tiedä. |
+| 4 | Ahjo and the Garage | Ahjo ja Garage |
+| 4 | What is the same? What is different? | Mikä on samaa? Mikä eroaa? |
+| 4 | “Both …, but Ahjo … while the Garage …” | ”Both …, but Ahjo … while the Garage …” |
+| 5 | Working across countries | Yhteistyö maiden välillä |
+| 5 | Ask and say it back: “Do you mean …?” Use no idioms. Write both times. Ask how their school works. | Kysy ja toista omin sanoin: ”Do you mean …?” Vältä sanontoja. Kirjoita molemmat ajat. Kysy, miten heidän koulunsa toimii. |
+| 6 | The time gap | Aikaero |
+| 6 | Finland 15:30. US east coast partner? | Suomessa 15:30. Entä kumppanilla itärannikolla? |
+| 6 | **08:30**, gap $7\,\text{h}$. Check the date. | **08.30**, aikaero $7\,\text{h}$. Tarkista päivä. |
+| 7 | English for working together | Englantia yhteistyöhön |
+| 7 | Choose two frames and write one sentence with each. | Valitse kaksi lausemallia ja kirjoita kummallakin yksi virke. |
+| 8 | Say it plainly | Sano selvästi |
+| 8 | Rewrite this in plain English, with a day, both times and one question. | Kirjoita tämä selkeällä englannilla: päivä, molemmat ajat ja yksi kysymys. |
+| 8 | “Can we talk on Tuesday at 15:00 Finland time, 08:00 your time? I think the first test is easy. Thank you!” | ”Can we talk on Tuesday at 15:00 Finland time, 08:00 your time? I think the first test is easy. Thank you!” |
+| 9 | Your introduction card | Esittelykorttisi |
+| 9 | Three to five sentences; read it aloud once. | Kolmesta viiteen virkettä, lue kerran ääneen. |
+| 9 | Share only what you are happy to share. | Kerro vain sellaista, minkä jaat mielelläsi. |
+| 9 | No address, phone number or other private details. | Ei osoitetta, puhelinnumeroa eikä muita yksityisiä tietoja. |
+| 9 | Use your school’s own channel for every message and file. | Käytä jokaiseen viestiin ja tiedostoon koulusi omaa kanavaa. |
+| 9 | Be kind. If a message upsets you, tell your teacher. | Ole ystävällinen. Jos viesti pahoittaa mielesi, kerro opettajalle. |
+| 10 | Three ways to meet your team | Kolme tapaa tavata ryhmä |
+| 10 | All three have the same aim: one research question or comparison for two groups. | Kaikissa kolmessa sama tavoite: yksi tutkimuskysymys tai vertailu kahdelle ryhmälle. |
+| 10 | Your teacher chooses the way. No one has to be on a video call. | Opettaja valitsee tavan. Kenenkään ei ole pakko osallistua videopuheluun. |
+| 11 | Which can two schools test? | Mitä kaksi koulua voi tutkia? |
+| 11 | How fast does a rocket reach orbit? | Kuinka nopeasti raketti pääsee kiertoradalle? |
+| 11 | How do wool, foil and bubble wrap change how fast warm water cools? | Miten villa, folio ja kuplamuovi muuttavat lämpimän veden jäähtymisnopeutta? |
+| 11 | Which sky is more beautiful, ours or theirs? | Kumpi taivas on kauniimpi, meidän vai heidän? |
+| 11 | **B.** A quantity to measure, the same method, ordinary items. | **B.** Mitattava suure, sama menetelmä, tavalliset tarvikkeet. |
+| 12 | Choose your question | Valitkaa kysymyksenne |
+| 12 | At least three ideas. Choose the one where all three answers are yes. | Vähintään kolme ideaa. Valitkaa se, jossa kaikkiin kolmeen vastaus on kyllä. |
+| 12 | Example: which wrapping keeps warm water warm longest? Temperature every $5\,\text{min}$. | Esimerkki: mikä kääre pitää veden lämpimänä pisimpään? Lämpötila $5\,\text{min}$:n välein. |
+| 13 | The editorial team | Lehden toimitus |
+| 13 | Choose your **role** and a first list of topics. | Valitse **roolisi** ja tehkää ensimmäinen aihelista. |
+| 14 | Book Club I: visions of space | Kirjapiiri I: avaruusnäkyjä |
+| 14 | How does your book show space exploration, and how far does it fit reality? | Miten kirjasi kuvaa avaruustutkimusta, ja kuinka hyvin se vastaa todellisuutta? |
+| 14 | Sort three statements: scientific fact, engineering plan or imagination. | Lajittele kolme väitettä: tieteellinen tosiasia, tekninen suunnitelma vai mielikuvitus. |
+| 15 | Your team’s first plan | Ryhmän ensimmäinen suunnitelma |
+| 15 | One page: a testable question, a method in three steps, who needs the answer, and who does what. | Yksi sivu: testattava kysymys, menetelmä kolmessa vaiheessa, kuka tarvitsee vastauksen ja kuka tekee mitä. |
+| 15 | The idea is preliminary: you choose your Mission Project in Lesson 6. | Idea on alustava: tehtäväprojekti valitaan oppitunnilla 6. |
+| 16 | Check yourself | Testaa itsesi |
+| 16 | 16:00 in Finland, gap $7\,\text{h}$: what time for the partner? | Suomessa klo 16.00, aikaero $7\,\text{h}$: mitä kello on kumppanilla? |
+| 16 | Say plainly: “Let’s circle back after we crack this.” | Sano selvästi: ”Let’s circle back after we crack this.” |
+| 16 | Shared test: “Is wool warm?” or “How much does the wool-wrapped cup cool in $20\,\text{min}$?” | Yhteinen koe: ”Onko villa lämmintä?” vai ”Kuinka paljon villaan käärityn kupin vesi jäähtyy $20\,\text{min}$:ssa?” |
+| 16 | 09:00. “Let’s talk again after we solve this.” The second: it can be measured. | Klo 09.00. ”Let’s talk again after we solve this.” Jälkimmäinen: sen voi mitata. |

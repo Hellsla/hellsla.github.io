@@ -146,7 +146,7 @@ def asks():
         out += [box(x, 20, 440, 360), t(x + 220, 290, a, 36, 430, True, NAVY), t(x + 220, 340, b, 36, 430, True, NAVY)]
     out += [box(140, 60, 200, 170, PAPER, r=6), "".join(box(150 + c * 46, 70 + r * 38, 46, 38, BLUE if (c + r) % 3 == 0 or (c in (1, 2) and r in (1, 2)) else "#d6b08a", r=0, width=2) for c in range(4) for r in range(4))]
     out += [circle(700, 130, 70, "#cfe3f5"), line(750, 182, 800, 232, INK, 18), t(700, 132, "?", 70, 80, True, NAVY)]
-    out += [circle(1180, 100, 38, "#e8b896"), path("M1110,230 Q1180,100 1250,230 Z", NAVY)]
+    out += [box(1110, 70, 140, 170, PAPER, r=8), box(1150, 55, 60, 28, GREY, r=6), "".join(line(1130, y, 1230, y, GREY, 6) for y in (120, 150, 180, 210))]
     return svg(1460, 400, "Three questions to ask of any satellite image: what does it really show, how sure can I be, who needs this information?", *out)
 
 
@@ -157,7 +157,7 @@ def mission():
         x = 10 + i * 380
         out += [box(x, 20, 330, 350), t(x + 165, 280, a, 38, 320, True, NAVY), t(x + 165, 330, b, 38, 320, True, NAVY)]
         if i < 3: out.append(arrow(x + 332, 195, x + 378, 195, NAVY, 6, 20))
-    out += [circle(175, 90, 34, "#e8b896"), path("M105,210 Q175,90 245,210 Z", NAVY)]
+    out += [circle(175, 140, 80, PAPER, NAVY, 6), circle(175, 140, 48, PINK, NAVY, 6), circle(175, 140, 16, NAVY, NAVY), line(175, 140, 245, 70, width=8)]
     out += [box(455, 80, 180, 130, PAPER, r=6), "".join(box(470 + c * 40, 95 + r * 34, 30, 26, GREEN if (c + r) % 2 == 0 else "#d8efd3", r=2, width=2) for c in range(4) for r in range(3))]
     out += [earth(935, 145, 45), orbit_ring(935, 145, 90), satellite(935, 55, 0.5)]
     out += [path("M1270,190 q10,-55 74,-35 q30,-48 74,-8 q60,-6 52,44 l-180,0 q-34,0 -20,-1 Z", "#d6dbe0")]

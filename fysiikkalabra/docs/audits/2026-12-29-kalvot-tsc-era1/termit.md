@@ -5,7 +5,7 @@ Uudet termit ovat sanasto.json:n lopussa yhtenä lohkona. ”Lähde”: missä s
 | id | English | suomi | uusi | kalvot (oppitunti: kalvot) | huomio |
 |---|---|---|---|---|---|
 | space-exploration | space exploration | avaruustutkimus | uusi | 1: 1, 3, 5 | ei lähdettä, vakiintunut |
-| research-question | research question | tutkimuskysymys |  | 1: 1, 9, 11, 12 |  |
+| research-question | research question | tutkimuskysymys |  | 1: 1, 9, 11, 12; 4: 1, 12, 15 |  |
 | space-station | space station | avaruusasema | uusi | 1: 2, 4; 3: 3 | ei lähdettä, vakiintunut |
 | space-telescope | space telescope | avaruusteleskooppi | uusi | 1: 4, 5 | ei lähdettä, vakiintunut |
 | uncrewed | uncrewed | miehittämätön | uusi | 1: 4, 15 | ei lähdettä, vakiintunut |
@@ -18,7 +18,7 @@ Uudet termit ovat sanasto.json:n lopussa yhtenä lohkona. ”Lähde”: missä s
 | artificial-intelligence | artificial intelligence | tekoäly | uusi | 1: 7 | ei lähdettä, vakiintunut |
 | prototype | prototype | prototyyppi | uusi | 1: 8 | ei lähdettä, vakiintunut |
 | challenge | challenge | haaste | uusi | 1: 9, 10 | ei lähdettä, vakiintunut |
-| variable | variable | muuttuja |  | 1: 11 |  |
+| variable | variable | muuttuja |  | 1: 11; 4: 12 |  |
 | mission-log | Mission Log | tehtäväpäiväkirja | uusi | 1: 16 | **epävarma**, oma käännös kurssin nimikkeelle |
 | gravity-force | gravity | painovoima |  | 3: 3, 4 |  |
 | velocity | velocity | nopeus |  | 3: 4 |  |
@@ -37,3 +37,14 @@ Uudet termit ovat sanasto.json:n lopussa yhtenä lohkona. ”Lähde”: missä s
 | resolution | resolution | resoluutio |  | 3: 11 |  |
 | area | area | pinta-ala |  | 3: 12, 13 |  |
 | remote-sensing | remote sensing | kaukokartoitus | uusi | 3: 12, 14 | ei lähdettä, vakiintunut |
+| team | team | ryhmä | uusi | 4: 1, 2, 7, 10, 15 | ei lähdettä, vakiintunut |
+| partner-school | partner school | kumppanikoulu | uusi | 4: 3, 9 | ei lähdettä, vakiintunut |
+| makerspace | makerspace | rakentelupaja | uusi | 4: 4 | **epävarma** (”makerspace”, ”pajatila”) |
+| idiom | idiom | sanonta | uusi | 4: 5, 8, 16 | **epävarma** (täsmällisemmin ”idiomi”) |
+| time-zone | time zone | aikavyöhyke | uusi | 4: 5, 6, 16 | ei lähdettä, vakiintunut |
+| asynchronous | asynchronous | eriaikainen | uusi | 4: 10 | **epävarma** (myös ”asynkroninen”) |
+| comparable-test | comparable test | vertailukelpoinen koe | uusi | 4: 11, 12 | sama suomennos kuin fair test (B 1124) |
+| editorial-team | editorial team | toimitus | uusi | 4: 13 | ei lähdettä, vakiintunut |
+| role | role | rooli | uusi | 4: 13, 15 | ei lähdettä, vakiintunut |
+| fact-check | fact-check | faktantarkistus | uusi | 4: 13 | ei lähdettä, vakiintunut |
+| vision | vision | visio | uusi | 4: 14 | **epävarma**: ”visions of space” = ”avaruusnäkyjä” otsikossa |

@@ -1,0 +1,330 @@
+{
+ "title": "Meet Your Transatlantic Team",
+ "page": "../transatlantic-lesson-4.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 4",
+   "fig": "kalvo/team",
+   "keys": [
+    "Meet your **team**",
+    "Compare **Ahjo and the Garage**",
+    "Choose one shared **research question**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "What can we achieve together?",
+   "left": [
+    {
+     "fig": "kalvo/puzzle",
+     "f": false
+    },
+    {
+     "p": "**What can we achieve together** that we could not achieve alone?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "guess",
+   "title": "Guess before you meet",
+   "left": [
+    {
+     "fig": "kalvo/schools",
+     "f": false
+    },
+    {
+     "p": "Write three guesses about your partners’ school: a school day, project work, something they find difficult.",
+     "f": false
+    },
+    {
+     "p": "“I guess that …” After the introductions, mark each: right, wrong or I do not know.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "vertaa",
+   "id": "ahjo",
+   "title": "Ahjo and the Garage",
+   "left": [
+    {
+     "fig": "kalvo/workshops",
+     "f": false
+    },
+    {
+     "p": "What is the same? What is different?",
+     "f": false
+    },
+    {
+     "p": "“Both …, but Ahjo … while the Garage …”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "tips",
+   "title": "Working across countries",
+   "left": [
+    {
+     "fig": "kalvo/tips",
+     "f": false
+    },
+    {
+     "p": "Ask and say it back: “Do you mean …?” Use no idioms. Write both times. Ask how their school works.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "time",
+   "title": "The time gap",
+   "left": [
+    {
+     "fig": "kalvo/time",
+     "f": false,
+     "crop": "0 10 640 320"
+    },
+    {
+     "p": "Finland 15:30. US east coast partner?",
+     "f": false
+    },
+    {
+     "p": "**08:30**, gap $7\\,\\text{h}$. Check the date.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "frames",
+   "title": "English for working together",
+   "left": [
+    {
+     "fig": "kalvo/bubbles",
+     "f": false
+    },
+    {
+     "p": "Choose two frames and write one sentence with each.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "plain",
+   "title": "Say it plainly",
+   "left": [
+    {
+     "fig": "kalvo/message",
+     "f": false
+    },
+    {
+     "p": "Rewrite this in plain English, with a day, both times and one question.",
+     "f": false
+    },
+    {
+     "p": "“Can we talk on Tuesday at 15:00 Finland time, 08:00 your time? I think the first test is easy. Thank you!”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "card",
+   "title": "Your introduction card",
+   "left": [
+    {
+     "fig": "kalvo/card",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "list": [
+      "Three to five sentences; read it aloud once.",
+      "Share only what you are happy to share.",
+      "No address, phone number or other private details.",
+      "Use your school’s own channel for every message and file.",
+      "Be kind. If a message upsets you, tell your teacher."
+     ],
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "meet",
+   "title": "Three ways to meet your team",
+   "left": [
+    {
+     "fig": "kalvo/ways",
+     "f": false
+    },
+    {
+     "p": "All three have the same aim: one research question or comparison for two groups.",
+     "f": false
+    },
+    {
+     "p": "Your teacher chooses the way. No one has to be on a video call.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "abc",
+   "title": "Which can two schools test?",
+   "left": [
+    {
+     "fig": "kalvo/letters",
+     "f": false
+    },
+    {
+     "row": true,
+     "options": [
+      {
+       "text": "How fast does a rocket reach orbit?"
+      },
+      {
+       "text": "How do wool, foil and bubble wrap change how fast warm water cools?",
+       "right": true
+      },
+      {
+       "text": "Which sky is more beautiful, ours or theirs?"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** A quantity to measure, the same method, ordinary items.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "brainstorm",
+   "title": "Choose your question",
+   "left": [
+    {
+     "fig": "kalvo/checks",
+     "f": false
+    },
+    {
+     "p": "At least three ideas. Choose the one where all three answers are yes.",
+     "f": false
+    },
+    {
+     "p": "Example: which wrapping keeps warm water warm longest? Temperature every $5\\,\\text{min}$.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "editorial",
+   "title": "The editorial team",
+   "left": [
+    {
+     "fig": "kalvo/roles",
+     "f": false
+    },
+    {
+     "p": "Choose your **role** and a first list of topics.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "book",
+   "title": "Book Club I: visions of space",
+   "left": [
+    {
+     "fig": "kalvo/books",
+     "f": false
+    },
+    {
+     "p": "How does your book show space exploration, and how far does it fit reality?",
+     "f": false
+    },
+    {
+     "p": "Sort three statements: scientific fact, engineering plan or imagination.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "plan",
+   "title": "Your team’s first plan",
+   "left": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
+    },
+    {
+     "p": "One page: a testable question, a method in three steps, who needs the answer, and who does what.",
+     "f": false
+    },
+    {
+     "p": "The idea is preliminary: you choose your Mission Project in Lesson 6.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "16:00 in Finland, gap $7\\,\\text{h}$: what time for the partner?",
+      "Say plainly: “Let’s circle back after we crack this.”",
+      "Shared test: “Is wool warm?” or “How much does the wool-wrapped cup cool in $20\\,\\text{min}$?”"
+     ],
+     "f": false
+    },
+    {
+     "p": "09:00. “Let’s talk again after we solve this.” The second: it can be measured.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/letter",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

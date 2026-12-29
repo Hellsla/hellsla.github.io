@@ -22,3 +22,23 @@ Kuvat: `<id>-kaikki.jpg` (kaikki vaiheet näkyvissä) ja `<id>-T.jpg`; termit `t
 - Uudet kysymysmuodot: ”Name one thing a satellite could tell us”, ”Which one would your mission depend on most?”.
 - Kalvojen ulkopuolelle jäivät: harjoitukset 1–7, kuvatut lauserungot (muut kuin tiivistys ja perustelu), hankeyhteys.
 - Sivulla ei löytynyt ristiriitoja (tarkistetut luvut: ratataulukko, 700 km:n esimerkki, pikselilaskut).
+
+## Oppitunti 4
+- 16 kalvoa. Uudet piirrokset: palapeli, kaksi koulua, Ahjo ja Garage, neljä vinkkiä, puhekuplat, viesti,
+  esittelykortti, kolme tapaamistapaa, A–C, kolme tarkistusta, toimituksen roolit, kolme kirjaa, suunnitelman neljä
+  osaa, kirje. Sivun kuvat 1 ja 2 käytetty.
+- Uudet kysymysmuodot: ”Mitä kaksi koulua voi tutkia?” (sivun harjoitus 4, vaihtoehdot lyhennetty), aikaerokysymys
+  (harjoitus 1b), tarkistuskysymys 3 lyhennetty.
+- Sivulla ei löytynyt ristiriitoja (aikataulu, aikaerot, harjoituksen 6 pakonopeudet).
+
+## Testit
+`test_oppituntikalvot.py --deck`: oppitunti 1 319/0, oppitunti 3 323/0, oppitunti 4 319/0. Pakkalista löytää uudet
+esitykset ilman skriptimuutoksia. Koko testiä ei ajettu paikallisesti.
+
+## Avoimet asiat
+1. **Epävarmat suomennokset** (ks. `termit.md`): mönkijä, tehtävä (mission), tehtäväpäiväkirja, kuvauskaista,
+   rakentelupaja, sanonta (idiom), eriaikainen, visio / avaruusnäkyjä.
+2. **T-näkymä:** kuvien tekstit jäävät englanniksi ja pelkän kaavarivin desimaalierotin on piste (sama jaettu
+   koneisto kuin mallissa).
+3. Kuvissa ei ole ihmishahmoja (pyydetty yksityiskohtaista tyyliä; korvattu esineillä).
+4. Arvioijia (tiede, visuaalinen) ei ajettu: ei aliagentteja. Kalvot olen katsonut itse.
