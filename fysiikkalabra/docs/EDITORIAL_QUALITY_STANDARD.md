@@ -162,6 +162,11 @@ would not say it that way to a class, report it as Important with the corrected 
 | Kummassa yhdessä tabletissa | Kumman valmisteen tabletissa | the words are piled up in an order nobody says |
 
 The cause is usually an English sentence pattern or a sentence squeezed to a word limit. Fix the sentence, not only the word.
+
+**An instruction says what is asked** (teacher 2026-12-29 on ke1-7 experiments 1 and 2: "En ymmärrä mitä tässä edes kysytään",
+"ainemäärää ei voi mitata vaa'alla"). The text of an experiment answers three things in this order: which question the student
+answers, what to do step by step, what to record. Nothing in it is left unexplained (why is there water on the other scale?).
+An instrument is said to show only what it really measures: a balance shows mass, and the amount of substance is calculated.
 English and Selkeä suomi versions are judged in their own language by the same standard. Selkeä suomi is also judged
 for S2 students (NOTES.md §12): a difficult word or physics term explained where it first appears, abstract ideas made
 concrete with a correct example, instructions that say what to do in order, *Luvun tärkeät käsitteet* that name the

@@ -28,3 +28,11 @@ Merkitys, luvut ja oikeat vastaukset eivät muutu.
 | 20 | tehtävä 7-19 | Kuvaajassa on erään metallin näytteiden massa ainemäärän funktiona. | Kuvaaja esittää erään metallin näytteiden massaa ainemäärän funktiona. |
 
 Turvaohjetta ("Mitään ei kuumenneta, sekoiteta eikä maisteta") ei muuteta ilman opettajan hyväksyntää.
+
+## Kokeiden 1 ja 2 ohjeet: ehdotus, odottaa opettajan hyväksyntää
+
+Opettaja 2026-12-29: "En ymmärrä mitä tässä edes kysytään" (koe 1) ja "ainemäärää ei voi mitata vaa'alla" (koe 2).
+Simulaatio kokeiltiin julkaistulla sivulla: kumpikin koe toimii, lukemat ovat oikein ja taulukko täyttyy. Vika on ohjeissa.
+
+- **Koe 1**, oikealle vaa'alle veden tilalle rauta: "Kummassa on enemmän atomeja, 10 g:ssa alumiinia vai 10 g:ssa rautaa? Tarkista ennusteesi. Paina *Alkutila*. Vertaa vaakojen hiukkasmääriä. Kirjaa alumiinin lukemat, vaihda sitten vasemmalle vaa'alle rauta ja kirjaa sen lukemat."
+- **Koe 2**: "Kuinka paljon painaa 0,50 mol eri aineita? Vaaka näyttää vain massan. Ainemäärän simulaatio laskee massasta ja moolimassasta, ja se lisää astiaan ainetta, kunnes sitä on 0,50 mol. Vaihda vasemman vaa'an ainetta ja kirjaa vähintään kahden aineen massa. Mikä muuttuu ja mikä pysyy samana, kun aine vaihtuu?"
