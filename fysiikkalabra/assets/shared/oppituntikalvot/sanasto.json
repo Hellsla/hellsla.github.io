@@ -970,5 +970,10 @@
   "artificial-intelligence": {"en": "artificial intelligence", "fi": "tekoäly"},
   "prototype": {"en": "prototype", "fi": "prototyyppi"},
   "challenge": {"en": "challenge", "fi": "haaste"},
-  "mission-log": {"en": "Mission Log", "fi": "tehtäväpäiväkirja"}
+  "mission-log": {"en": "Mission Log", "fi": "tehtäväpäiväkirja"},
+  "orbit-height": {"en": "orbit height", "fi": "ratakorkeus"},
+  "polar-orbit": {"en": "polar orbit", "fi": "napakiertorata"},
+  "sensor": {"en": "sensor", "fi": "anturi"},
+  "swath": {"en": "swath", "fi": "kuvauskaista"},
+  "remote-sensing": {"en": "remote sensing", "fi": "kaukokartoitus"}
 }

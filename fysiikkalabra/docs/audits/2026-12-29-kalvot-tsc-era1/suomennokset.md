@@ -59,3 +59,61 @@
 | 16 | your challenge and research question | haasteesi ja tutkimuskysymyksesi |
 | 16 | the mission that pulls you, and why | sinua vetävä tehtävä (A–D) ja miksi |
 | 16 | one thing you want to learn or build | yksi asia, jonka haluat oppia tai rakentaa |
+
+## tsc-lesson-3: Satellites: Eyes in the Sky / Satelliitit: silmät taivaalla
+
+| # | English | suomi |
+|---|---|---|
+| 1 | TSC · Lesson 3 | TSC · oppitunti 3 |
+| 1 | Why a **satellite** stays up | Miksi **satelliitti** pysyy radallaan |
+| 1 | Height, **speed** and **period** | Korkeus, **nopeus** ja **kiertoaika** |
+| 1 | What a **sensor** sees | Mitä **anturi** näkee |
+| 2 | How can satellites help us understand our planet? | Miten satelliitit auttavat ymmärtämään planeettaamme? |
+| 2 | **Name one thing** a satellite could tell us. | **Nimeä yksi asia**, jonka satelliitti voisi kertoa. |
+| 3 | It keeps missing Earth | Se putoaa koko ajan Maan ohi |
+| 3 | **Gravity** pulls all the time. The satellite falls, but moves sideways so fast that the ground curves away below it. | **Painovoima** vetää koko ajan. Satelliitti putoaa, mutta liikkuu sivusuunnassa niin nopeasti, että maanpinta kaartuu pois sen alta. |
+| 3 | Why do astronauts float on the space station? | Miksi astronautit leijuvat avaruusasemalla? |
+| 3 | The station and they **fall together**. Gravity is not gone. | Asema ja he **putoavat yhdessä**. Painovoima ei ole kadonnut. |
+| 4 | Only one force | Vain yksi voima |
+| 4 | Gravity is the **only force** on the satellite. It points to the centre of Earth. | Painovoima on satelliitin **ainoa voima**. Se osoittaa kohti Maan keskipistettä. |
+| 4 | Velocity and force are at **right angles**. | Nopeus ja voima ovat **suorassa kulmassa** toisiinsa nähden. |
+| 5 | Predict: a higher orbit | Ennusta: korkeampi kiertorata |
+| 5 | At $400\,\text{km}$ one round takes about an hour and a half. Higher up: is the **speed** larger or smaller, the **period** longer or shorter? Why? | Korkeudella $400\,\text{km}$ yksi kierros kestää noin puolitoista tuntia. Ylempänä: onko **nopeus** suurempi vai pienempi ja **kiertoaika** pidempi vai lyhyempi? Miksi? |
+| 6 | Speed and period of a circular orbit | Ympyräradan nopeus ja kiertoaika |
+| 6 | $G = 6.674\cdot10^{-11}\,\text{N}\,\text{m}^2/\text{kg}^2$, $M = 5.97\cdot10^{24}\,\text{kg}$. | $G = 6{,}674\cdot10^{-11}\,\text{N}\,\text{m}^2/\text{kg}^2$, $M = 5{,}97\cdot10^{24}\,\text{kg}$. |
+| 6 | $r$ is measured from the **centre** of Earth: $R = 6371\,\text{km}$ plus the height $h$. | $r$ mitataan Maan **keskipisteestä**: $R = 6371\,\text{km}$ ja korkeus $h$. |
+| 6 | The satellite’s mass $m$ **cancels**. | Satelliitin massa $m$ **supistuu pois**. |
+| 7 | An orbit at the height of 400 km | Kiertorata 400 km:n korkeudella |
+| 7 | Find $v$ and $T$. | Laske $v$ ja $T$. |
+| 7 | r = R + h = 6.771\cdot10^{6}\,\text{m} | r = R + h = 6{,}771\cdot10^{6}\,\text{m} |
+| 7 | v = \sqrt{\frac{GM}{r}} = 7.67\cdot10^{3}\,\text{m/s} | v = \sqrt{\frac{GM}{r}} = 7{,}67\cdot10^{3}\,\text{m/s} |
+| 7 | T = \frac{2\pi r}{v} = 5.55\cdot10^{3}\,\text{s} = 92.4\,\text{min} | T = \frac{2\pi r}{v} = 5{,}55\cdot10^{3}\,\text{s} = 92{,}4\,\text{min} |
+| 8 | Your results: four orbits | Tuloksenne: neljä rataa |
+| 8 | **Calculate** $v$ and $T$ for each height. Does your prediction hold? | **Laske** $v$ ja $T$ joka korkeudelle. Pitääkö ennusteesi paikkansa? |
+| 8 | Higher orbit: **slower** and a **longer period**. | Korkeampi rata: **hitaampi** ja **pidempi kiertoaika**. |
+| 9 | Choose the orbit for the job | Valitse rata tehtävän mukaan |
+| 9 | **Geostationary:** over one spot, for weather and communication. **Low polar:** fine detail, sees every place over time. | **Geostationaarinen:** pysyy yhden kohdan yllä, säähän ja tietoliikenteeseen. **Matala napakiertorata:** tarkat yksityiskohdat, näkee ajan mittaan kaikki paikat. |
+| 9 | Navigation satellites on a **medium orbit** send time signals. | **Keskikorkean radan** navigointisatelliitit lähettävät aikasignaaleja. |
+| 10 | Inside a satellite | Satelliitin sisällä |
+| 10 | Five systems. Which one would your mission depend on most? | Viisi järjestelmää. Mikä niistä olisi tehtävällesi tärkein? |
+| 11 | How a sensor makes a picture | Miten anturi tekee kuvan |
+| 11 | A **sensor** measures reflected sunlight. One square is one **pixel**; the strip seen on a pass is the **swath**. | **Anturi** mittaa heijastunutta auringonvaloa. Yksi ruutu on yksi **kuvapiste**; yhdellä ylilennolla nähty kaistale on **kuvauskaista**. |
+| 11 | Lower satellite: finer **resolution**, but a narrower strip. | Matalampi satelliitti: parempi **resoluutio**, mutta kapeampi kaistale. |
+| 12 | Has the lake changed? | Onko järvi muuttunut? |
+| 12 | Count the water **pixels** in A and B. Side $a = 200\,\text{m}$, area $A = Na^2$. Find the change. | Laske vesi**pikselit** kuvista A ja B. Sivu $a = 200\,\text{m}$, pinta-ala $A = Na^2$. Määritä muutos. |
+| 13 | The lake: area and change | Järvi: pinta-ala ja muutos |
+| 13 | A_\text{A} = 46 \cdot 0.0400\,\text{km}^2 = 1.84\,\text{km}^2 | A_\text{A} = 46 \cdot 0{,}0400\,\text{km}^2 = 1{,}84\,\text{km}^2 |
+| 13 | A_\text{B} = 24 \cdot 0.0400\,\text{km}^2 = 0.960\,\text{km}^2 | A_\text{B} = 24 \cdot 0{,}0400\,\text{km}^2 = 0{,}960\,\text{km}^2 |
+| 13 | \Delta A = -0.88\,\text{km}^2 = -48\,\% | \Delta A = -0{,}88\,\text{km}^2 = -48\,\% |
+| 13 | Before claiming the lake shrank, check: **season**, clouds or shadows, sensor, time of day. | Ennen kuin väität järven pienentyneen, tarkista: **vuodenaika**, pilvet ja varjot, anturi ja kellonaika. |
+| 14 | Three questions about any image | Kolme kysymystä jokaisesta kuvasta |
+| 14 | Read “Eyes in the Sky” and summarise it in three sentences. | Lue ”Eyes in the Sky” ja tiivistä se kolmeen virkkeeseen. |
+| 14 | “The text is about [topic]. The main point is [idea]. One example is [example].” | ”The text is about [topic]. The main point is [idea]. One example is [example].” |
+| 15 | My Satellite Mission | Oma satelliittitehtäväni |
+| 15 | Plan it on one page: problem and user, one measured quantity, **orbit** with numbers, one limit. | Suunnittele yhdelle sivulle: ongelma ja käyttäjä, yksi mitattava suure, **kiertorata** lukuineen ja yksi rajoitus. |
+| 15 | “We chose [choice] because [reason]. The disadvantage is [limit].” | ”We chose [choice] because [reason]. The disadvantage is [limit].” |
+| 16 | Check yourself | Testaa itsesi |
+| 16 | Orbits at $400\,\text{km}$ and $800\,\text{km}$: which satellite is faster, which has the longer period? | Radat $400\,\text{km}$ ja $800\,\text{km}$: kumpi satelliitti on nopeampi, kummalla on pidempi kiertoaika? |
+| 16 | Why is the mass of the satellite not in the formula for its speed? | Miksi satelliitin massa ei ole nopeuden kaavassa? |
+| 16 | A lake looks $48\,\%$ smaller. What do you check first? | Järvi näyttää $48\,\%$ pienemmältä. Mitä tarkistat ensin? |
+| 16 | **400 km:** faster, shorter period. Mass cancels. Season, clouds, sensor. | **400 km:** nopeampi, lyhyempi kiertoaika. Massa supistuu pois. Vuodenaika, pilvet, anturi. |

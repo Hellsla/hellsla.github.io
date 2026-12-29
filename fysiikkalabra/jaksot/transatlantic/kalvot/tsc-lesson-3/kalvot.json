@@ -1,0 +1,357 @@
+{
+ "title": "Satellites: Eyes in the Sky",
+ "page": "../transatlantic-lesson-3.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · Lesson 3",
+   "fig": "kalvo/orbits",
+   "keys": [
+    "Why a **satellite** stays up",
+    "Height, **speed** and **period**",
+    "What a **sensor** sees"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "How can satellites help us understand our planet?",
+   "left": [
+    {
+     "fig": "kalvo/earthsat",
+     "f": false
+    },
+    {
+     "p": "**Name one thing** a satellite could tell us.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "falling",
+   "title": "It keeps missing Earth",
+   "left": [
+    {
+     "fig": "kalvo/falling",
+     "f": false
+    },
+    {
+     "p": "**Gravity** pulls all the time. The satellite falls, but moves sideways so fast that the ground curves away below it.",
+     "f": false
+    },
+    {
+     "p": "Why do astronauts float on the space station?",
+     "f": "g1"
+    },
+    {
+     "p": "The station and they **fall together**. Gravity is not gone.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "circle",
+   "title": "Only one force",
+   "left": [
+    {
+     "fig": "kalvo/circular",
+     "f": false
+    },
+    {
+     "p": "Gravity is the **only force** on the satellite. It points to the centre of Earth.",
+     "f": false
+    },
+    {
+     "p": "Velocity and force are at **right angles**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Predict: a higher orbit",
+   "left": [
+    {
+     "fig": "kalvo/twoorbits",
+     "f": false
+    },
+    {
+     "p": "At $400\\,\\text{km}$ one round takes about an hour and a half. Higher up: is the **speed** larger or smaller, the **period** longer or shorter? Why?",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "law",
+   "title": "Speed and period of a circular orbit",
+   "left": [
+    {
+     "math": "G\\frac{Mm}{r^2} = m\\frac{v^2}{r}",
+     "f": false
+    },
+    {
+     "math": "v = \\sqrt{\\frac{GM}{r}}",
+     "f": "g1"
+    },
+    {
+     "math": "T = \\frac{2\\pi r}{v}, \\quad r = R + h",
+     "f": "g2"
+    },
+    {
+     "p": "$G = 6.674\\cdot10^{-11}\\,\\text{N}\\,\\text{m}^2/\\text{kg}^2$, $M = 5.97\\cdot10^{24}\\,\\text{kg}$.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circular",
+     "f": false
+    },
+    {
+     "p": "$r$ is measured from the **centre** of Earth: $R = 6371\\,\\text{km}$ plus the height $h$.",
+     "f": "g2"
+    },
+    {
+     "p": "The satellite’s mass $m$ **cancels**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "iss",
+   "title": "An orbit at the height of 400 km",
+   "left": [
+    {
+     "p": "Find $v$ and $T$.",
+     "f": false
+    },
+    {
+     "math": "r = R + h = 6.771\\cdot10^{6}\\,\\text{m}",
+     "f": "g1"
+    },
+    {
+     "math": "v = \\sqrt{\\frac{GM}{r}} = 7.67\\cdot10^{3}\\,\\text{m/s}",
+     "f": "g2"
+    },
+    {
+     "math": "T = \\frac{2\\pi r}{v} = 5.55\\cdot10^{3}\\,\\text{s} = 92.4\\,\\text{min}",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/station",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "results",
+   "title": "Your results: four orbits",
+   "left": [
+    {
+     "fig": "kalvo/results",
+     "f": false
+    },
+    {
+     "p": "**Calculate** $v$ and $T$ for each height. Does your prediction hold?",
+     "f": false
+    },
+    {
+     "p": "Higher orbit: **slower** and a **longer period**.",
+     "f": "v"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "oivalla",
+   "id": "geo",
+   "title": "Choose the orbit for the job",
+   "left": [
+    {
+     "fig": "kalvo/jobs",
+     "f": false
+    },
+    {
+     "p": "**Geostationary:** over one spot, for weather and communication. **Low polar:** fine detail, sees every place over time.",
+     "f": false
+    },
+    {
+     "p": "Navigation satellites on a **medium orbit** send time signals.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "parts",
+   "title": "Inside a satellite",
+   "left": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    },
+    {
+     "p": "Five systems. Which one would your mission depend on most?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "havainnoi",
+   "id": "sensor",
+   "title": "How a sensor makes a picture",
+   "left": [
+    {
+     "fig": "kalvo/sensors",
+     "f": false
+    },
+    {
+     "p": "A **sensor** measures reflected sunlight. One square is one **pixel**; the strip seen on a pass is the **swath**.",
+     "f": false
+    },
+    {
+     "p": "Lower satellite: finer **resolution**, but a narrower strip.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "lake",
+   "title": "Has the lake changed?",
+   "left": [
+    {
+     "fig": "kalvo/lake",
+     "f": false
+    },
+    {
+     "p": "Count the water **pixels** in A and B. Side $a = 200\\,\\text{m}$, area $A = Na^2$. Find the change.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "ratkaisu",
+   "id": "lake-solution",
+   "title": "The lake: area and change",
+   "left": [
+    {
+     "math": "A_\\text{A} = 46 \\cdot 0.0400\\,\\text{km}^2 = 1.84\\,\\text{km}^2",
+     "f": false
+    },
+    {
+     "math": "A_\\text{B} = 24 \\cdot 0.0400\\,\\text{km}^2 = 0.960\\,\\text{km}^2",
+     "f": false
+    },
+    {
+     "math": "\\Delta A = -0.88\\,\\text{km}^2 = -48\\,\\%",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lake",
+     "f": false
+    },
+    {
+     "p": "Before claiming the lake shrank, check: **season**, clouds or shadows, sensor, time of day.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "article",
+   "title": "Three questions about any image",
+   "left": [
+    {
+     "fig": "kalvo/asks",
+     "f": false
+    },
+    {
+     "p": "Read “Eyes in the Sky” and summarise it in three sentences.",
+     "f": false
+    },
+    {
+     "p": "“The text is about [topic]. The main point is [idea]. One example is [example].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "mission",
+   "title": "My Satellite Mission",
+   "left": [
+    {
+     "fig": "kalvo/mission",
+     "f": false
+    },
+    {
+     "p": "Plan it on one page: problem and user, one measured quantity, **orbit** with numbers, one limit.",
+     "f": false
+    },
+    {
+     "p": "“We chose [choice] because [reason]. The disadvantage is [limit].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Check yourself",
+   "left": [
+    {
+     "list": [
+      "Orbits at $400\\,\\text{km}$ and $800\\,\\text{km}$: which satellite is faster, which has the longer period?",
+      "Why is the mass of the satellite not in the formula for its speed?",
+      "A lake looks $48\\,\\%$ smaller. What do you check first?"
+     ],
+     "f": false
+    },
+    {
+     "p": "**400 km:** faster, shorter period. Mass cancels. Season, clouds, sensor.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/earthsat",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["satellite"], ["orbit"]],
+  "question": [["satellite"]],
+  "falling": [["gravity-force"], ["orbit"], ["space-station", "g1"]],
+  "circle": [["orbit"], ["gravity-force"], ["velocity", "g1"]],
+  "predict": [["orbit"], ["orbital-period"], ["orbital-speed"]],
+  "law": [["gravitational-constant", "g2"], ["orbital-radius", "g2"], ["orbital-period", "g2"]],
+  "iss": [["orbital-speed"], ["orbital-period"]],
+  "results": [["orbit-height"], ["orbital-speed"], ["orbital-period"]],
+  "geo": [["geostationary-orbit"], ["polar-orbit"]],
+  "parts": [["satellite"], ["antenna"], ["solar-panel"]],
+  "sensor": [["sensor"], ["pixel"], ["swath"], ["resolution", "g1"]],
+  "lake": [["pixel"], ["area"], ["remote-sensing"]],
+  "lake-solution": [["pixel"], ["area"]],
+  "article": [["remote-sensing"], ["satellite"]],
+  "mission": [["mission"], ["orbit"], ["sensor"]],
+  "check": [["orbit"], ["orbital-period"]]
+}}

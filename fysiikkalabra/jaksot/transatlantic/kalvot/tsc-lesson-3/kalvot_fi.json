@@ -1,0 +1,357 @@
+{
+ "title": "Satelliitit: silmät taivaalla",
+ "page": "../transatlantic-lesson-3.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 3",
+   "fig": "kalvo/orbits",
+   "keys": [
+    "Miksi **satelliitti** pysyy radallaan",
+    "Korkeus, **nopeus** ja **kiertoaika**",
+    "Mitä **anturi** näkee"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten satelliitit auttavat ymmärtämään planeettaamme?",
+   "left": [
+    {
+     "fig": "kalvo/earthsat",
+     "f": false
+    },
+    {
+     "p": "**Nimeä yksi asia**, jonka satelliitti voisi kertoa.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "falling",
+   "title": "Se putoaa koko ajan Maan ohi",
+   "left": [
+    {
+     "fig": "kalvo/falling",
+     "f": false
+    },
+    {
+     "p": "**Painovoima** vetää koko ajan. Satelliitti putoaa, mutta liikkuu sivusuunnassa niin nopeasti, että maanpinta kaartuu pois sen alta.",
+     "f": false
+    },
+    {
+     "p": "Miksi astronautit leijuvat avaruusasemalla?",
+     "f": "g1"
+    },
+    {
+     "p": "Asema ja he **putoavat yhdessä**. Painovoima ei ole kadonnut.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "circle",
+   "title": "Vain yksi voima",
+   "left": [
+    {
+     "fig": "kalvo/circular",
+     "f": false
+    },
+    {
+     "p": "Painovoima on satelliitin **ainoa voima**. Se osoittaa kohti Maan keskipistettä.",
+     "f": false
+    },
+    {
+     "p": "Nopeus ja voima ovat **suorassa kulmassa** toisiinsa nähden.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta: korkeampi kiertorata",
+   "left": [
+    {
+     "fig": "kalvo/twoorbits",
+     "f": false
+    },
+    {
+     "p": "Korkeudella $400\\,\\text{km}$ yksi kierros kestää noin puolitoista tuntia. Ylempänä: onko **nopeus** suurempi vai pienempi ja **kiertoaika** pidempi vai lyhyempi? Miksi?",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "law",
+   "title": "Ympyräradan nopeus ja kiertoaika",
+   "left": [
+    {
+     "math": "G\\frac{Mm}{r^2} = m\\frac{v^2}{r}",
+     "f": false
+    },
+    {
+     "math": "v = \\sqrt{\\frac{GM}{r}}",
+     "f": "g1"
+    },
+    {
+     "math": "T = \\frac{2\\pi r}{v}, \\quad r = R + h",
+     "f": "g2"
+    },
+    {
+     "p": "$G = 6{,}674\\cdot10^{-11}\\,\\text{N}\\,\\text{m}^2/\\text{kg}^2$, $M = 5{,}97\\cdot10^{24}\\,\\text{kg}$.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circular",
+     "f": false
+    },
+    {
+     "p": "$r$ mitataan Maan **keskipisteestä**: $R = 6371\\,\\text{km}$ ja korkeus $h$.",
+     "f": "g2"
+    },
+    {
+     "p": "Satelliitin massa $m$ **supistuu pois**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "iss",
+   "title": "Kiertorata 400 km:n korkeudella",
+   "left": [
+    {
+     "p": "Laske $v$ ja $T$.",
+     "f": false
+    },
+    {
+     "math": "r = R + h = 6{,}771\\cdot10^{6}\\,\\text{m}",
+     "f": "g1"
+    },
+    {
+     "math": "v = \\sqrt{\\frac{GM}{r}} = 7{,}67\\cdot10^{3}\\,\\text{m/s}",
+     "f": "g2"
+    },
+    {
+     "math": "T = \\frac{2\\pi r}{v} = 5{,}55\\cdot10^{3}\\,\\text{s} = 92{,}4\\,\\text{min}",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/station",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "results",
+   "title": "Tuloksenne: neljä rataa",
+   "left": [
+    {
+     "fig": "kalvo/results",
+     "f": false
+    },
+    {
+     "p": "**Laske** $v$ ja $T$ joka korkeudelle. Pitääkö ennusteesi paikkansa?",
+     "f": false
+    },
+    {
+     "p": "Korkeampi rata: **hitaampi** ja **pidempi kiertoaika**.",
+     "f": "v"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "oivalla",
+   "id": "geo",
+   "title": "Valitse rata tehtävän mukaan",
+   "left": [
+    {
+     "fig": "kalvo/jobs",
+     "f": false
+    },
+    {
+     "p": "**Geostationaarinen:** pysyy yhden kohdan yllä, säähän ja tietoliikenteeseen. **Matala napakiertorata:** tarkat yksityiskohdat, näkee ajan mittaan kaikki paikat.",
+     "f": false
+    },
+    {
+     "p": "**Keskikorkean radan** navigointisatelliitit lähettävät aikasignaaleja.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "parts",
+   "title": "Satelliitin sisällä",
+   "left": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    },
+    {
+     "p": "Viisi järjestelmää. Mikä niistä olisi tehtävällesi tärkein?",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "havainnoi",
+   "id": "sensor",
+   "title": "Miten anturi tekee kuvan",
+   "left": [
+    {
+     "fig": "kalvo/sensors",
+     "f": false
+    },
+    {
+     "p": "**Anturi** mittaa heijastunutta auringonvaloa. Yksi ruutu on yksi **kuvapiste**; yhdellä ylilennolla nähty kaistale on **kuvauskaista**.",
+     "f": false
+    },
+    {
+     "p": "Matalampi satelliitti: parempi **resoluutio**, mutta kapeampi kaistale.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "lake",
+   "title": "Onko järvi muuttunut?",
+   "left": [
+    {
+     "fig": "kalvo/lake",
+     "f": false
+    },
+    {
+     "p": "Laske vesi**pikselit** kuvista A ja B. Sivu $a = 200\\,\\text{m}$, pinta-ala $A = Na^2$. Määritä muutos.",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "ratkaisu",
+   "id": "lake-solution",
+   "title": "Järvi: pinta-ala ja muutos",
+   "left": [
+    {
+     "math": "A_\\text{A} = 46 \\cdot 0{,}0400\\,\\text{km}^2 = 1{,}84\\,\\text{km}^2",
+     "f": false
+    },
+    {
+     "math": "A_\\text{B} = 24 \\cdot 0{,}0400\\,\\text{km}^2 = 0{,}960\\,\\text{km}^2",
+     "f": false
+    },
+    {
+     "math": "\\Delta A = -0{,}88\\,\\text{km}^2 = -48\\,\\%",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lake",
+     "f": false
+    },
+    {
+     "p": "Ennen kuin väität järven pienentyneen, tarkista: **vuodenaika**, pilvet ja varjot, anturi ja kellonaika.",
+     "f": "g1"
+    }
+   ],
+   "layout": "side",
+   "cols": "c46"
+  },
+  {
+   "type": "pohdi",
+   "id": "article",
+   "title": "Kolme kysymystä jokaisesta kuvasta",
+   "left": [
+    {
+     "fig": "kalvo/asks",
+     "f": false
+    },
+    {
+     "p": "Lue ”Eyes in the Sky” ja tiivistä se kolmeen virkkeeseen.",
+     "f": false
+    },
+    {
+     "p": "”The text is about [topic]. The main point is [idea]. One example is [example].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "mission",
+   "title": "Oma satelliittitehtäväni",
+   "left": [
+    {
+     "fig": "kalvo/mission",
+     "f": false
+    },
+    {
+     "p": "Suunnittele yhdelle sivulle: ongelma ja käyttäjä, yksi mitattava suure, **kiertorata** lukuineen ja yksi rajoitus.",
+     "f": false
+    },
+    {
+     "p": "”We chose [choice] because [reason]. The disadvantage is [limit].”",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Radat $400\\,\\text{km}$ ja $800\\,\\text{km}$: kumpi satelliitti on nopeampi, kummalla on pidempi kiertoaika?",
+      "Miksi satelliitin massa ei ole nopeuden kaavassa?",
+      "Järvi näyttää $48\\,\\%$ pienemmältä. Mitä tarkistat ensin?"
+     ],
+     "f": false
+    },
+    {
+     "p": "**400 km:** nopeampi, lyhyempi kiertoaika. Massa supistuu pois. Vuodenaika, pilvet, anturi.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/earthsat",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}
