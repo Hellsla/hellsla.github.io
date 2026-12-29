@@ -23,7 +23,8 @@
   const SEVERAL = 3, REPEATED = 2, THIN = 3;
   // revision: days to the next one by step, and the most tasks offered in a day
   const INTERVALS = [1, 3, 7, 14, 30, 60], DAILY = 3;
-  const S = (k, v) => String(D.t[k] || '').replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
+  // a count never ends a line apart from its word
+  const S = (k, v) => String(D.t[k] || '').replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m)).replace(/(\d) /g, '$1\u00a0').replace(/: (?=\d+$)/, ':\u00a0');
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const obj = (v) => !!v && typeof v === 'object' && !Array.isArray(v);
   const read = (k) => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
@@ -119,7 +120,9 @@
     const d = el('details', 'oh-res'); d.open = open; d.append(el('summary', null, S('res_title')));
     const ul = el('ul'); d.append(ul);
     [['own', 'res_own'], ['hint', 'res_hint'], ['sol', 'res_sol'], ['todo', 'res_todo'], ['saved', 'res_none']].forEach(([c, key]) => {
-      const li = el('li'); li.append(el('b', null, String(n[c])), ' ' + S(key)); ul.append(li);
+      // the symbol in a column of its own, so the texts line up whether a row has one or not
+      const li = el('li'), m = /^([^\p{L}\s])\s+(.*)$/u.exec(S(key)), sym = el('span', 'oh-sym', m ? m[1] : ''); sym.setAttribute('aria-hidden', 'true');
+      li.append(el('b', null, String(n[c])), ' ', sym, m ? m[2] : S(key)); ul.append(li);
     });
     const again = ids.find((id) => outcome(all[id]) === 'todo') || ids.find((id) => outcome(all[id]) === 'sol');
     if (again) { const p = el('p'), a = el('a', 'oh-go', S('res_again')); a.href = again.replace(/-L\d+-\d+$/, '') + '.html#' + again; p.append(a); d.append(p); }

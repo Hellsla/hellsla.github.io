@@ -195,7 +195,7 @@ with sync_playwright() as pw:
     page.click('.oh-col[data-ch="fy4-1"]')
     expect("the chapter's three goals", page.locator(".oh-goal").count() == 3 and page.inner_text(".oh-panel h3").startswith("Luku 1 · "))
     page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
-    goals = [page.locator(".oh-goal").nth(i).inner_text() for i in range(3)]
+    goals = [page.locator(".oh-goal").nth(i).inner_text().replace("\xa0", " ") for i in range(3)]
     expect("three own: one more; level in words", "Osaan osittain" in goals[0] and "3 itse" in goals[0] and "Kokeile vielä yhtä" in goals[0], goals[0])
     expect("repeated difficulties with a known goal: check it", "1 vihjeen" not in goals[1] and "1 harjoiteltavaa" in goals[1] and "Varmista osaamisesi" in goals[1], goals[1])
     expect("one task with a hint, not rated: do a task or two more", "ei vielä arvioitu" in goals[2] and "1 vihjeen avulla" in goals[2] and "Tee vielä tehtävä tai kaksi" in goals[2], goals[2])
@@ -210,6 +210,8 @@ with sync_playwright() as pw:
     page.click(".oh-res > summary")
     res = [x.strip() for x in page.eval_on_selector_all(".oh-res li", "(l) => l.map((x) => x.textContent)")]
     expect("3 own, 1 hint, 1 solution, 1 to practise", [x.split()[0] for x in res] == ["3", "1", "1", "1", "0"], res)
+    starts = page.eval_on_selector_all(".oh-res .oh-sym", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().right))")
+    expect("the results' texts line up, with and without a symbol", len(starts) == 5 and len(set(starts)) == 1, starts)
     page.set_viewport_size({"width": 390, "height": 900})
     expect("390 px: no horizontal scroll", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
     page.set_viewport_size({"width": 1280, "height": 900})
@@ -229,12 +231,12 @@ with sync_playwright() as pw:
     plan({})
     expect("nothing to revise: no box", page.inner_text("#oh-tanaan").strip() == "")
     plan(hist(fy4_1_L1_01=("todo", 2), fy4_1_L1_05=("own", 1), fy4_1_L1_04=("own", 0)), {1: "d"})
-    today = texts(".oh-today li")
+    today = [t.replace("\xa0", " ") for t in texts(".oh-today li")]
     expect("a difficulty and an unsure goal today, in that order", len(today) == 2 and "siirtymä ja nopeus" in today[0] and "jäi vielä harjoiteltavaksi: 1" in today[0] and "Newtonin ensimmäinen" in today[1] and "Harjoittelen vielä" in today[1], today)
     href = page.get_attribute(".oh-today .oh-go", "href")
     expect("another task than the last one", href.startswith("fy4-1.html#fy4-1-L") and not href.endswith("L1-01"), href)
     due = texts(".oh-recall li .oh-why")
-    expect("an own success a day ago is due; a goal practised today is not offered", len(due) == 1 and "paikka ajan funktiona" in due[0] and "1 tehtävä" in page.inner_text(".oh-recall summary") and not page.evaluate("() => document.querySelector('.oh-recall').open"), due)
+    expect("an own success a day ago is due; a goal practised today is not offered", len(due) == 1 and "paikka ajan funktiona" in due[0] and "1\xa0tehtävä" in page.text_content(".oh-recall summary") and not page.evaluate("() => document.querySelector('.oh-recall').open"), due)
     page.click(".oh-recall summary"); page.click(".oh-recall .oh-skip")
     expect("skipping hides it today", not page.query_selector(".oh-recall"))
     page.reload(); page.wait_for_load_state("load"); page.click(".my-toggle"); page.wait_for_selector(".oh-col")
