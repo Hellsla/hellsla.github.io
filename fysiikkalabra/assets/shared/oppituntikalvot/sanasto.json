@@ -1044,7 +1044,6 @@
  "pass-criterion": {"en": "pass criterion", "fi": "hyväksymisraja"},
  "margin": {"en": "margin", "fi": "turvamarginaali"},
  "outlier": {"en": "outlier", "fi": "poikkeava tulos"},
-<<<<<<< HEAD
   "fuel-cell": {"en": "fuel cell", "fi": "polttokenno"},
   "lunar-module": {"en": "lunar module", "fi": "kuumoduuli"},
   "cause": {"en": "cause", "fi": "syy", "match": "causes?"},
@@ -1095,8 +1094,6 @@
   "recorded-route": {"en": "recorded route", "fi": "tallennevaihtoehto"},
   "next-step": {"en": "next step", "fi": "seuraava askel"},
   "career": {"en": "career", "fi": "ura", "match": "careers?"},
-=======
->>>>>>> 06d4c9fbe713c16d59ab06d35b5e49f93fc10c68
   "stationary-state": {"en": "stationary state", "fi": "stationaarinen tila", "match": "stationary states?"},
   "energy-barrier": {"en": "energy barrier", "fi": "energiavalli", "match": "energy barriers?"},
   "de-broglie-wavelength": {"en": "de Broglie wavelength", "fi": "de Broglien aallonpituus"},
@@ -1124,7 +1121,6 @@
   "target-gain": {"en": "target gain", "fi": "kohtiovahvistus"},
   "spherical-tokamak": {"en": "spherical tokamak", "fi": "pallotokamak"},
   "aspect-ratio": {"en": "aspect ratio", "fi": "muotosuhde"},
-<<<<<<< HEAD
   "claim": {"en": "claim", "fi": "väite", "match": "claims?"},
   "uv-catastrophe": {"en": "ultraviolet catastrophe", "fi": "ultraviolettikatastrofi", "match": "ultraviolet catastrophe"},
   "energy-packet": {"en": "energy packet", "fi": "energiapaketti", "match": "packets?"},
@@ -1157,7 +1153,4 @@
  "primary-source": {"en": "primary source", "fi": "alkuperäislähde"},
  "paid-promotion": {"en": "paid promotion", "fi": "kaupallinen yhteistyö"},
  "lab-report": {"en": "lab report", "fi": "työselostus"}
-=======
-  "claim": {"en": "claim", "fi": "väite", "match": "claims?"}
->>>>>>> 06d4c9fbe713c16d59ab06d35b5e49f93fc10c68
 }
