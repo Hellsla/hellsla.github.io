@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c050306cb687cb82
+CONTENT-HASH: a6171b7b679dbcc6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fy4-4 [fi] exercises: vastauslaatikko-ohjeet, kysymysten uudet muodot ja järkevyystarkistukset.
+batch delta review, round 2: fy4-4 [fi] exercises: virheenetsintätehtävän ja ratkaisun termi opiskelija taipuu oikein.

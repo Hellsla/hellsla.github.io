@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 90a10639548d97fd
+CONTENT-HASH: 9d8464e14264946e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 368-380: drag 4.0-fold and speed about 2.1-fold agree with the reworded part b; 8.0/9.81 = 0.82 s, a fall of some 3 m; the rising ball slows faster than without drag; about 2 N upwards on 0.6 kg gives about 3.3 m/s2.
+- batch delta review, round 2: row 20: 8.0/9.81 = 0.82 s and a fall of 3.3 m in that time, now in the conditional because it is the case without drag; otherwise the term opiskelija.

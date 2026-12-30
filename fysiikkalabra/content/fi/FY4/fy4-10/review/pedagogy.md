@@ -6,4 +6,4 @@ CONTENT-HASH: d28fe646fc59ecc5
 ## Polish
 
 ## Checked
-batch delta review: fy4-10 [fi] lesson: Alkutila-johdannot, kriteerit ja säilymislain soveltamisen uudet lauseet.
+batch delta review, round 2: fy4-10 [fi] lesson: rivi 11 (säilymislain soveltaminen) ja kalvojen termi opiskelija taipuu oikein.

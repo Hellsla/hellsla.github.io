@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b06a338ffb09783a
+CONTENT-HASH: 866a554d90ef9ca9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 180-189: wood on wood, 2.0 kg and 35 degrees match `initial`; the limit angle is midway between the last resting and first sliding angle; the equal angles follow from two perpendicular pairs; mass is absent from tan(alpha0) = mu0.
+- batch delta review, round 2: row 7: the limit angle as the mean of the last resting and first sliding angle equals the midpoint of the old text, and mu0 = tan(alpha0) is unchanged.

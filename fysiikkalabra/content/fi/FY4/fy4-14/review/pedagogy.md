@@ -6,4 +6,4 @@ CONTENT-HASH: 0e336d7b0c35c673
 ## Polish
 
 ## Checked
-batch delta review: fy4-14 [fi] lesson: Alkutila-johdannot, kriteerit ja "painon suuruinen" -vertailut.
+batch delta review, round 2: fy4-14 [fi] lesson: kalvojen muistiinpanon termi opiskelija taipuu oikein.

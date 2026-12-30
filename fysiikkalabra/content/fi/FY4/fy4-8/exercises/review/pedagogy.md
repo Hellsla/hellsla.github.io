@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 525eaf7cd943b618
+CONTENT-HASH: 1c63be895f5aa409
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fy4-8 [fi] exercises: törmäys- ja kimmahdustehtävien uudet lauseet ja Kysytty-rivi.
+batch delta review, round 2: fy4-8 [fi] exercises: tehtävien ja ratkaisujen termi opiskelija taipuu oikein.

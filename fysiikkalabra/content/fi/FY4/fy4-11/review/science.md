@@ -6,4 +6,4 @@ CONTENT-HASH: 176a8375000cf67d
 ## Polish
 
 ## Checked
-- batch delta review: rows 298-312: 1.0 s, dry road, obstacle at 25 m and 80 km/h match `initial`; 24.6 m and 70.6 m give a ratio 2.9, "lähes kolme kertaa"; braking distance 10.7 to 42.9 m is fourfold (time twice, speed twice); 1.4 squared is about 2.
+- batch delta review, round 2: rows 12-14 (slides): from twice the speed the stop takes twice the time at twice the speed throughout, so the distance is fourfold; level road, constant deceleration and no drag are all still stated.

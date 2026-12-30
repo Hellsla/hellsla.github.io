@@ -1,11 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: 5ff91421a919ad5a
+VERDICT: PASS
+CONTENT-HASH: e3121648c9e97d29
 
 ## Blocking
-- Rivi 335 (exercises.json, L1-08): uusi kysymys pyytää "väitettä", mutta vaihtoehdot luettelevat voimia, ja ratkaisun Kysytty-rivi kysyy "mitkä voimat". Korvaa: "Kärrystä piirretään voimakuvio. Mitkä voimat vaikuttavat kärryyn pöydän suunnassa?"
 
 ## Polish
-- Rivi 338: "hetkellä, jolla" → "hetkellä, jolloin".
 
 ## Checked
-batch delta review: fy4-13 [fi] exercises: muuttuneet kysymykset avattuina (L1-08, väkipyörä, vaunut, L3-05) ja ratkaisujen Kysytty-rivit.
+batch delta review, round 2: fy4-13 [fi] exercises: L1-08 avattu: kysymys, vaihtoehdot, palautteet ja ratkaisu vastaavat toisiaan (rivin 335 korjaus, rivi 18); rivi 19 "jolloin"; termi opiskelija taipuu oikein.

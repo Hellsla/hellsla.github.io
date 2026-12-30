@@ -6,4 +6,4 @@ CONTENT-HASH: d0dbfa443fb1cd81
 ## Polish
 
 ## Checked
-batch delta review: fy4-5 [fi] lesson: tukivoimakysymys, Alkutila-johdannot, kriteerit ja voimakuvion ohjeet.
+batch delta review, round 2: fy4-5 [fi] lesson: rivi 6 (narun jännitysvoiman pystykomponentti) selkeä; kalvojen termi opiskelija taipuu oikein.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 80028e78846e9894
+CONTENT-HASH: 74a34790a741eb82
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: FY4 [fi] sovella: rivit 562–570: ratkaisujen uudet lauseet ovat selkeitä, eivätkä luvut muutu.
+batch delta review, round 2: sovella [fi]: rivi 29: itsearviointikriteeri on tarkistettavissa ja selkeä.

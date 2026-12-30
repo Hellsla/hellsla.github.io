@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f085521ddd1b0469
+CONTENT-HASH: 1a479271e221774b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fy4-13 [fi] lesson: jännitysvoimakysymys vaihtoehtoineen (avattu), Alkutila-johdannot, taulukkokysymys ja kriteerit.
+batch delta review, round 2: fy4-13 [fi] lesson: inquiry.json, lesson.md ja kuvan tekstivastine: termi opiskelija taipuu oikein.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8759243c9c31a544
+CONTENT-HASH: ee2b13e9ccfb38d8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 75-87: third-law partners act on the right bodies (the book on what supports it); 410 + 40 + 30 = 480 N; the force sensor is at the pulling end of the rope; the feedback still names the right error in each wrong option.
+- batch delta review, round 2: row 4: the contact time is the difference of the two moments, 0.10 s, as keyed; otherwise the term opiskelija, and in the rope tasks the third-law pairs keep their bodies.

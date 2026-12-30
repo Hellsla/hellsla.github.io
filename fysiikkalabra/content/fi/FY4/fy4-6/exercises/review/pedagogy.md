@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 894ff1513154c6b1
+CONTENT-HASH: 5823d1e718c24be1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fy4-6 [fi] exercises: uudet tehtävänannot (kaltevuuskulma, Kuu, kuvaaja) ja ratkaisujen perustelut.
+batch delta review, round 2: fy4-6 [fi] exercises: tehtävien ja ratkaisujen termi opiskelija taipuu oikein.

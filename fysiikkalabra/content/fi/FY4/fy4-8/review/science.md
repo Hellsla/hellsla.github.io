@@ -6,4 +6,4 @@ CONTENT-HASH: d7d72e71dd586fa3
 ## Polish
 
 ## Checked
-- batch delta review: rows 224-236: h = 10 m, curved track, 400 kg and 0 N match `initial`; twice the mass needs twice the kinetic energy for the same speed; energy lost equals the work of the resisting force and becomes internal energy; only some forces change the energy.
+- batch delta review, round 2: row 8 (slide): potential and kinetic energy change into each other, which is right on a track without resisting forces; otherwise the term opiskelija.

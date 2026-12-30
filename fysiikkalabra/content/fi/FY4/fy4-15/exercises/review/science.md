@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: eaafdb59203f0390
+CONTENT-HASH: 7758ac9b8dfdeeca
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 396-419: (9.0/6.0) cubed = 3.4 and (162/82) squared = 3.9 match the reworded questions; 1000 kg over 24.0 m gives 235 kJ; mass flow grows as v and energy per kilogram as v squared; 125 N is a force, not a power.
+- batch delta review, round 2: row 21: the feedback for the difference 620 kW asks the ratio, as the task does (key 1.6); otherwise the term opiskelija.

@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 3152e42ccc6d6331
+CONTENT-HASH: 7b1269329eec40c2
 
 ## Blocking
 
 ## Polish
-- row 420 (exit-ticket.json): "suurimman osan" is a new claim that the old text did not make and nothing in the chapter gives: write "kitka muuttaa siitä osan putkissa, turbiinissa ja generaattorissa sisäenergiaksi, ja osa jää alaveteen purkautuvan veden liike-energiaksi".
 
 ## Checked
-- batch delta review: rows 420-451: 1285/144 = 8.9, 24/7.8 = 3.1, 192/62 = 3.1, 1392/24 = 58 and (8/6) cubed = 2.4; the "moninkertainen" questions fit their options and keys; double wind speed gives twice the air and four times the energy per kilogram; half the flow at twice the head.
+- batch delta review, round 2: rows 22-25: (8/6) squared = 1.78, (120/82) squared = 2.14 and 2.14 x 1.02 MW = 2.2 MW; 2 x 4 = 8 on the slide; the loss of 6 MW is split without an unsupported share, so the round 1 Polish item is fixed.

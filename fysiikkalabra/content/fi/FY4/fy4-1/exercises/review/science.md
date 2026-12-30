@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8c01a11c6b5ae615
+CONTENT-HASH: 93c6c606741a9115
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 1-22: signs and directions of motion kept (runner, robot, carts A and B); recomputed 120/15 = 8.0 m/s, 1200/4.0 = 5.0 min, 12.0 km/50 min = 4.0 m/s and the closing speed 4.0 m/s; the reworded questions still ask for their answers.
+- batch delta review, round 2: rows 1-2: the feedback for 0.4 m/s now says average speed counts the whole distance with the return trip, which fits the key 2.0 m/s; 12.0 km/50 min = 4.0 m/s with two significant figures; otherwise the term opiskelija.

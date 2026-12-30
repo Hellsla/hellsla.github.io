@@ -6,4 +6,4 @@ CONTENT-HASH: e935dd9955a4cea5
 ## Polish
 
 ## Checked
-batch delta review: fy4-1 [fi] lesson: Alkutila-johdannot, omat kriteerit (Sanoin), virhepalautteet ja kuvaajatehtävän perustelut; ne sopivat kysymyksiinsä.
+batch delta review, round 2: fy4-1 [fi] lesson: kalvojen muistiinpanon termi opiskelija taipuu oikein; muuta muutosta tässä osassa ei arvioitavana.

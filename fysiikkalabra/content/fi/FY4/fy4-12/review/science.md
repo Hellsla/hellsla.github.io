@@ -6,4 +6,4 @@ CONTENT-HASH: c61d8a730cc9879d
 ## Polish
 
 ## Checked
-- batch delta review: rows 321-332: cases 1 and 3 match `initial`; prediction 2 fits its options (16 and 6.0 m/s at 8.0 s); the motorcycle starts as the lorry passes, so t = 8.0 s and v = 24 m/s; two positive roots can mean two meetings.
+- batch delta review, round 2: row 17 (slide): the car closes the gap only while it is faster, first the growth and then the original 16 m; this agrees with t = 3.0 s and 8.0 s in the simulation.

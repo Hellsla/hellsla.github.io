@@ -6,4 +6,4 @@ CONTENT-HASH: 176a8375000cf67d
 ## Polish
 
 ## Checked
-batch delta review: fy4-11 [fi] lesson: Miksi-kysymys, jarrutusmatkan selitykset, Alkutila-johdannot ja kriteerit.
+batch delta review, round 2: fy4-11 [fi] lesson: rivit 12–14 (kalvojen kokonaiset lauseet) selkeät; termi opiskelija taipuu oikein.

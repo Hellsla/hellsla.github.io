@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 44a5db02aee8d9aa
+CONTENT-HASH: 69db65bc4dbef36a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 515-530 and the figure text in 608: sqrt(4) = 2, 1.5/2.5 = 0.60 m/s, 5.42 squared/0.048 = 612 m/s2 (613 with unrounded speed), 950/613 = 1.55, 2.4 x 950 = 2280 m/s2; the lift and airbag questions each keep one correct option, and the solutions answer the new wording.
+- batch delta review, round 2: rows 27-28: 53 N is the weight without the buoyant force, 20 N the buoyant force alone and 73 N the sum; 3.1 kN/49 N is about 63, "noin 60 kertaa", and the criterion agrees with the solution.

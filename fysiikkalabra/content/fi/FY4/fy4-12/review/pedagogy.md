@@ -6,4 +6,4 @@ CONTENT-HASH: c61d8a730cc9879d
 ## Polish
 
 ## Checked
-batch delta review: fy4-12 [fi] lesson: ennuste 2:n kysymys vaihtoehtoineen (avattu), Alkutila-johdannot, kriteerit ja siirtotehtävä.
+batch delta review, round 2: fy4-12 [fi] lesson: rivi 17: "Vasta nopeampana auto kuroo etumatkan umpeen" sanoo ehdon selvästi.

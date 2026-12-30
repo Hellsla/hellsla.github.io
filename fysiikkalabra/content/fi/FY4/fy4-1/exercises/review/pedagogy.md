@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8c01a11c6b5ae615
+CONTENT-HASH: 93c6c606741a9115
 
 ## Blocking
 
 ## Polish
-- Rivi 13: "matkat $6{,}0\,\text{km}$ ovat myös kahdella" jää vajaaksi; "matkat $6{,}0\,\text{km}$ on myös annettu kahdella merkitsevällä numerolla".
 
 ## Checked
-batch delta review: fy4-1 [fi] exercises: uudet tehtävänannot ja merkitsevien numeroiden perustelut; kysymykset vastaavat ratkaisuja.
+batch delta review, round 2: fy4-1 [fi] exercises: rivit 1–2 (keskivauhdin palaute, merkitsevät numerot) selkeät; termi opiskelija taipuu oikein.

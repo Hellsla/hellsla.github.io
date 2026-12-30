@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: eccba2849ad2a551
+CONTENT-HASH: 87b52e753021a22c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: rows 474-483: scale reading 60.0 kg x 10.81 m/s2 = 649 N; the sled stops at horizontal distance h/mu with all four conditions kept; without friction both reach sqrt(2gh); 45 kJ/40 m = 1.1 kN, 1.5 weights.
+- batch delta review, round 2: only the term oppilas → opiskelija changed (inquiry and the description in meta.json); the choice of method is the same.
