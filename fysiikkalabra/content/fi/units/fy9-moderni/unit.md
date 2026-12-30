@@ -8,7 +8,7 @@
 
 ## Ydinajatus
 
-Moduulin ilmiöt yhdistää **kvantittunut energia**. Valo vaihtaa energiaa aineen kanssa fotoneina, joiden energia on $E = hf$, ja yksi fotoni luovuttaa energiansa yhdelle elektronille. Atomin elektronit ja ytimen nukleonit voivat olla vain tietyissä energiatiloissa, joten siirtymissä syntyy tai katoaa tietyn energian fotoni. Elektronien tasojen erot ovat elektronivoltteja, ytimen tasojen ja ydinreaktioiden energiat miljoonia elektronivoltteja. Ytimessä massa ja energia liittyvät toisiinsa: $E = mc^2$.
+Moduulin ilmiöt yhdistää **kvantittunut energia**. Valo vaihtaa energiaa aineen kanssa fotoneina, joiden energia on $E = hf$, ja yksi fotoni luovuttaa energiansa yhdelle elektronille. Atomin elektronit ja ytimen nukleonit voivat olla vain tietyissä energiatiloissa, joten siirtymissä syntyy tai katoaa fotoni, jolla on tietty energia. Elektronien tasojen erot ovat elektronivoltteja, ytimen tasojen ja ydinreaktioiden energiat miljoonia elektronivoltteja. Ytimessä massa ja energia liittyvät toisiinsa: $E = mc^2$.
 
 ```pysahdy
 Kuinka monelle elektronille yksi fotoni luovuttaa energiansa?
@@ -681,7 +681,7 @@ Kun etäisyys kaksinkertaistuu, annosnopeus pienenee neljäsosaan.
 
 - **Kirkkaampi valo, energisemmät fotonit.** Intensiteetti kertoo fotonien määrän; yhden fotonin energian määrää taajuus.
 - **Fotoni kantaa tason energian.** Fotonin energia on tasojen erotus $E_\text{y} - E_\text{a}$, ei $|E_n|$.
-- **Elektronivoltit kaavaan, jossa $h$ on jouleina.** Muunna ensin: $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
+- **Elektronivoltit kaavaan, jossa $h$ on yksikössä $\text{J}\,\text{s}$.** Muunna ensin: $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
 - **Kaksi puoliintumisaikaa hajottaa kaiken.** Kahden puoliintumisajan jälkeen jäljellä on neljäsosa, ja jokainen puoliintumisaika puolittaa jäljellä olevan.
 - **Massaluku ja massa sekaisin.** Massaluku säilyy, mutta massa pienenee, kun energiaa vapautuu.
 - **Taustaa ei vähennetä.** Pulssimäärästä vähennetään taustasäteily ennen kuin lasketaan suhteita.

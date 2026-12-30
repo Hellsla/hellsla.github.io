@@ -37,7 +37,7 @@
           "correct": true
         },
         {
-          "text": "Se nelinkertaistuu, koska hiukkaset liikkuvat kaksi kertaa nopeammin.",
+          "text": "Se nelinkertaistuu, koska hiukkasten nopeus kaksinkertaistuu.",
           "feedback": "Hiukkasten nopeus ei kaksinkertaistu. Keskimääräinen liike-energia on verrannollinen kelvinlämpötilaan, ja se kaksinkertaistuu."
         },
         {
@@ -206,7 +206,7 @@
       "id": "fy3-3-L2-04",
       "level": 2,
       "core": true,
-      "text": "Kuun yöpuolen lämpötila on $-173\\,{}^\\circ\\text{C}$. Päiväpuolen lämpötila on $127\\,{}^\\circ\\text{C}$. Laske molemmat lämpötilat kelvineinä. Kuinka monta kertaa suurempi päiväpuolen kelvinlämpötila on kuin yöpuolen kelvinlämpötila?",
+      "text": "Kuun yöpuolen lämpötila on $-173\\,{}^\\circ\\text{C}$. Päiväpuolen lämpötila on $127\\,{}^\\circ\\text{C}$. Laske molemmat lämpötilat kelvineinä. Kuinka moninkertainen päiväpuolen kelvinlämpötila on yöpuolen kelvinlämpötilaan verrattuna?",
       "answer": 4.0,
       "unit": "kertaa",
       "tolerance": 0.02
@@ -255,7 +255,7 @@
     {
       "id": "fy3-3-L2-06",
       "level": 2,
-      "text": "Kuumaa vettä kaadettiin termospulloon. Veden lämpötila mitattiin tunnin välein. Huoneen lämpötila oli koko ajan $20{,}0\\,{}^\\circ\\text{C}$. Taulukko on esimerkkiaineistoa.\n\na) Laske veden lämpötilan lasku ensimmäisen tunnin aikana ja viimeisen tunnin aikana.\n\nb) Kuinka monta kertaa suurempi lasku oli ensimmäisellä tunnilla kuin viimeisellä?\n\nc) Selitä taulukon avulla, miksi lämpötilan lasku hidastuu, kun vesi lähestyy huoneen lämpötilaa. Vihje: laske kunkin tunnin lasku jaettuna tunnin alun lämpötilaerolla huoneeseen.\n\nSyötä vastauslaatikkoon kohdan b) tulos.",
+      "text": "Kuumaa vettä kaadettiin termospulloon. Veden lämpötila mitattiin tunnin välein. Huoneen lämpötila oli koko ajan $20{,}0\\,{}^\\circ\\text{C}$. Taulukko on esimerkkiaineistoa.\n\na) Laske veden lämpötilan lasku ensimmäisen tunnin aikana ja viimeisen tunnin aikana.\n\nb) Kuinka moninkertainen ensimmäisen tunnin lasku oli viimeisen tunnin laskuun verrattuna?\n\nc) Selitä taulukon avulla, miksi lämpötilan lasku hidastuu, kun vesi lähestyy huoneen lämpötilaa. Vihje: laske kunkin tunnin lasku jaettuna tunnin alun lämpötilaerolla huoneeseen.\n\nSyötä vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"

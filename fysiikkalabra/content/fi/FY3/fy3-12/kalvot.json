@@ -27,7 +27,7 @@
   {
    "type": "ennusta",
    "id": "yo",
-   "title": "Kumpana talviyönä pakkanen kiristyy nopeammin?",
+   "title": "Kiristyykö pakkanen nopeammin kirkkaana vai pilvisenä talviyönä?",
    "box": "Ennusta",
    "left": [
     {
@@ -101,7 +101,7 @@
      "f": false
     },
     {
-     "p": "Metalleissa energiaa kuljettavat lisäksi ja pääosin **vapaat elektronit**.",
+     "p": "Metalleissa suurimman osan energiasta kuljettavat **vapaat elektronit**.",
      "f": "g1"
     },
     {
@@ -174,7 +174,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "**U-arvo** kertoo, kuinka monta wattia siirtyy $1\\,\\text{m}^2$:n läpi, kun lämpötilaero on $1\\,\\text{K}$. Pieni U eristää hyvin.",
+     "p": "**U-arvo** kertoo, kuinka monta wattia siirtyy $1\\,\\text{m}^2$:n läpi, kun lämpötilaero on $1\\,\\text{K}$. Kun U-arvo on pieni, rakenne eristää hyvin.",
      "f": false
     },
     {
@@ -206,7 +206,7 @@
      "f": false
     },
     {
-     "p": "Kuinka moninkertainen teho neliömetrin ikkunasta karkaa?",
+     "p": "Kuinka moninkertainen lämpöteho karkaa ikkunan neliömetrin läpi verrattuna seinän neliömetriin?",
      "f": false
     },
     {
@@ -301,7 +301,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Sisällä on yhä $21\\,{}^\\circ\\text{C}$, ja ulkolämpötila laskee $-15\\,{}^\\circ\\text{C}$:sta $-25\\,{}^\\circ\\text{C}$:een. Teho tulee noin …",
+     "p": "Sisällä on yhä $21\\,{}^\\circ\\text{C}$, ja ulkolämpötila laskee $-15\\,{}^\\circ\\text{C}$:sta $-25\\,{}^\\circ\\text{C}$:seen. Teho tulee noin …",
      "f": false
     },
     {
@@ -445,7 +445,7 @@
      "f": false
     }
    ],
-   "notes": "Exit-kysymys suullisesti: missä kolmessa kohdassa talosta karkaavaa energiaa voisi pienentää?"
+   "notes": "Lopetuskysymys suullisesti: missä kolmessa kohdassa talon lämpöhäviötä voisi pienentää?"
   }
  ]
 }

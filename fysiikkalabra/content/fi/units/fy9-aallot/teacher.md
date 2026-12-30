@@ -14,9 +14,9 @@ Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys va
 - Kysymys 1: heilurin jaksonaika ei riipu massasta (luku *Jousivärähtelijä ja heiluri*).
 - Kysymys 2: amplitudi ja jaksonaika (luvut *Jousivoima ja jousen energia* ja *Jousivärähtelijä ja heiluri*).
 - Kysymys 3: taajuus säilyy väliaineen vaihtuessa (luku *Aaltojen synty ja eteneminen*).
-- Kysymys 4: kuljettu matkaero ja vaimentava interferenssi (luku *Aaltojen yhteisvaikutus: superpositio ja interferenssi*).
+- Kysymys 4: kuljettu matkaero ja heikentävä interferenssi (luku *Aaltojen yhteisvaikutus: superpositio ja interferenssi*).
 - Kysymys 5: kahden yhtä voimakkaan lähteen äänitaso (luku *Intensiteetti ja desibeliasteikko*).
-- Kysymys 6: Doppler-ilmiö ohittavasta lähteestä (luku *Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö*).
+- Kysymys 6: Dopplerin ilmiö, kun lähde ohittaa kuulijan (luku *Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö*).
 
 Jos yli kolmannes ryhmästä vastaa väärin kysymykseen 5 (tyypillinen vastaus $160\,\text{dB}$), näytä taululla, että intensiteetit lasketaan yhteen ja kaksinkertainen intensiteetti lisää tasoa vain $10\,\text{dB} \cdot \lg 2 \approx 3\,\text{dB}$. Sovella-monivalinta *Perusteltu väite: kaksi konetta* palaa samaan virheeseen. Kysymyksen 3 virheisiin (”taajuus muuttuu vedessä”) palataan Pohdinnan vastauksessa.
 

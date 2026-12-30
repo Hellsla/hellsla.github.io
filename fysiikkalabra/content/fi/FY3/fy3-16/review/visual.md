@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0845eec90da732c1
+CONTENT-HASH: 902293e1bb7da33b
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: fig-1–5 and 8–11-390, fig-row-1280, stage-tutki-390-2–3 (the changed prompt).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+Muuttunut ennustekysymys (inquiry.json); teksti.

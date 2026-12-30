@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c699eccb29fe1639
+CONTENT-HASH: db633ecdbce721e9
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(ei ole)
+None.
 
 ## Polish
-- Aiemmat Polish-kohdat voi huomioida halutessa.
+None.
 
 ## Checked
-- Delta: yksikkö $\text{J}/(\text{kg}\cdot\text{K})$ / $\text{kJ}/(\text{kg}\cdot\text{K})$ luettavampi fi:ssä, fi-easyssä ja en:ssä; kaavat yhtenäiset laskurivin kanssa.
-- "joulejen" ja "Joulet" ovat oikeat muodot.
-- "kylpy" (fi, fi-easy): kaksi lyhyttä virkettä, selkeä ja sujuva; en ennallaan ja vastaa sisältöä.
+- 8 changed template rows read.
+- sanity check, tilanne and unit rows read.

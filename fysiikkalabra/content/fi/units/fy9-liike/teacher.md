@@ -18,7 +18,7 @@ Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys va
 Jos yli kolmannes ryhmästä vastaa väärin kysymyksiin 4 tai 5, käy etumerkit läpi taululla ennen Sovella-osaa: piirrä ylös heitetyn pallon $(t,v)$-kuvaaja ja kysy jokaisessa vaiheessa nopeuden ja kiihtyvyyden suunta. Kysymyksen 6 virheet korjautuvat yleensä Tutki-tehtävässä.
 
 ## Parityö
-- Tutki: toinen lukee kuvaajasta ja sanoo ääneen, toinen laskee; vaihdetaan vaiheen välein.
+- Tutki: toinen lukee kuvaajasta ja sanoo ääneen, toinen laskee; tehtäviä vaihdetaan jokaisen vaiheen jälkeen.
 - Sovella-monivalinnat: kumpikin valitsee ensin itse ja perustelee vasta sitten parilleen. Vastataan vasta, kun pari on samaa mieltä.
 - Pitkässä tehtävässä *Keskinopeusvalvonta* (sanallinen) parit voivat kirjoittaa a-kohdan yhdessä ja arvioida sen toisen parin kanssa pisteytyksellä.
 

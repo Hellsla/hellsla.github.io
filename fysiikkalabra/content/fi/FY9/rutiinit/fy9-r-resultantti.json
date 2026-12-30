@@ -4,9 +4,9 @@
  "variantit": {
   "res-n": {
    "tilanne": {
-    "laatikko": "Laatikkoa työnnetään vaakasuoraan lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vastustaa liikettä voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
-    "lapset": "Kaksi lasta vetää samaa köyttä vastakkaisiin suuntiin. Toinen vetää voimalla ${{f1}}\\,\\text{N}$ oikealle ja toinen voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
-    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{N}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi."
+    "laatikko": "Laatikkoa työnnetään vaakasuoraan lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vastustaa liikettä voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
+    "lapset": "Kaksi lasta vetää samaa köyttä vastakkaisiin suuntiin. Toinen vetää voimalla ${{f1}}\\,\\text{N}$ oikealle ja toinen voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
+    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{N}$ taaksepäin. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi."
    },
    "kysymys": "Laske kokonaisvoiman suuruus yksikössä $\\text{N}$.",
    "ratkaisu": [
@@ -21,9 +21,9 @@
   },
   "res-kn": {
    "tilanne": {
-    "kuorma": "Tie työntää kuorma-autoa vetopyörien kautta eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
-    "hinaaja": "Hinaaja vetää proomua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Veden vastus vastustaa liikettä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
-    "traktori": "Traktori vetää perävaunua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vastusvoimat vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi."
+    "kuorma": "Tie työntää kuorma-autoa vetopyörien kautta eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
+    "hinaaja": "Hinaaja vetää proomua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Veden vastus vastustaa liikettä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
+    "traktori": "Traktori vetää perävaunua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vastusvoimat vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi."
    },
    "kysymys": "Laske kokonaisvoiman suuruus yksikössä $\\text{kN}$.",
    "ratkaisu": [
@@ -55,9 +55,9 @@
   },
   "res-tuntematon": {
    "tilanne": {
-    "laatikko": "Laatikkoa työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vaikuttaa vasemmalle. Laatikkoon vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ oikealle. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
-    "karry": "Kauppakärryä työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Vastusvoimat vaikuttavat taaksepäin. Kärryyn vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
-    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vaikuttavat taaksepäin. Kelkkaan vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi."
+    "laatikko": "Laatikkoa työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vaikuttaa vasemmalle. Laatikkoon vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ oikealle. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
+    "karry": "Kauppakärryä työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Vastusvoimat vaikuttavat taaksepäin. Kärryyn vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
+    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vaikuttavat taaksepäin. Kelkkaan vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Merkitään ensimmäistä voimaa symbolilla $F_1$ ja vastakkaista symbolilla $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi."
    },
    "kysymys": "Laske vastakkaiseen suuntaan vaikuttavan voiman $F_2$ suuruus yksikössä $\\text{N}$.",
    "ratkaisu": [
@@ -78,6 +78,6 @@
   "res-kn-vain-f1": "Vastakkainen voima $F_2$ puuttuu laskusta. Kokonaisvoima on molempien voimien vaikutus yhdessä: $\\Sigma F=F_1-F_2$.",
   "res-sama-vain-f1": "Toinen voima puuttuu laskusta. Kun voimat vaikuttavat samaan suuntaan, molemmat lasketaan mukaan: $\\Sigma F=F_1+F_2$.",
   "res-tuntematon-summa": "Kokonaisvoima on pienempi kuin $F_1$, joten $F_2$ ei voi olla summa. Ratkaise yhtälöstä $\\Sigma F=F_1-F_2$: $F_2=F_1-\\Sigma F$.",
-  "res-tuntematon-vain-f1": "Kokonaisvoima puuttuu laskusta. Vastakkainen voima on se osa $F_1$:stä, joka ei tule kokonaisvoimaksi: $F_2=F_1-\\Sigma F$."
+  "res-tuntematon-vain-f1": "Kokonaisvoima puuttuu laskusta. Osa voimasta $F_1$ kumoaa vastakkaisen voiman ja loput on kokonaisvoima, joten $F_2=F_1-\\Sigma F$."
  }
 }

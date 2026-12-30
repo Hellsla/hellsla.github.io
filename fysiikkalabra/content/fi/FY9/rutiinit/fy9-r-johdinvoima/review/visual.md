@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d9d61d50a67968a6
+CONTENT-HASH: 253d8087efa04d5d
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- [Minor] content/fi-easy, variants virta/pituus — "Kenttä kohdistaa kentässä olevaan osaan voiman" is clumsy — "Johtimen kentässä olevaan osaan kohdistuu voima ...".
-- [Minor] content/en, rod context — the text calls the same object a "rod" and then "the wire" — use "the rod" or "the conductor".
+None.
 
 ## Checked
-- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
-- substitution now breaks between factors; neutral reasonableness text; all variants at 390 px in fi, en and fi-easy, voima at 360 px.
+- Read 2 changed rows (fi, fi-easy): virheet/voima-mt.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
 
 ## Scores
 illustrations n/a · typography 4 · Finnish 4 · accessibility 4

@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 0872f061c429e851
+CONTENT-HASH: 88bdaa669741f20f
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- [Minor] content/fi-easy question — "aikayksikössä" is a hard word for plain Finnish — "kuinka paljon säteilyannosta kertyy tietyssä ajassa".
+None.
 
 ## Checked
-- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
-- new left side of the substitution fits its box; all variants at 390 px in fi, en and fi-easy and 360 px.
+- Read 8 changed rows (fi, fi-easy): variantit/kauemmas/ratkaisu/1; variantit/kauemmas/ratkaisu/3; variantit/lahemmas/ratkaisu/1; variantit/lahemmas/ratkaisu/3; virheet/kauemmas-ei-nelio and others.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+- Round 2: judged the follow-up wording changes to this item from the old/new list (no captures opened for them).
+- Sign-off: judged the final wording of one sentence from the diff (no captures opened for it).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

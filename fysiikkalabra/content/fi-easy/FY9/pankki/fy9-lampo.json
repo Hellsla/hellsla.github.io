@@ -301,7 +301,7 @@
         },
         {
           "text": "Se kasvattaa jään hiukkasten liike-energiaa, mutta lämpömittari ei näytä sitä.",
-          "feedback": "Jos liike-energia kasvaisi, lämpötila nousisi. Lämpötila mittaa juuri liike-energiaa."
+          "feedback": "Jos liike-energia kasvaisi, lämpötila nousisi. Lämpötila kuvaa juuri liike-energiaa."
         },
         {
           "text": "Se kasvattaa hiukkasten välistä vuorovaikutusenergiaa, kun jää sulaa.",
@@ -734,7 +734,7 @@
       ],
       "figure": "fy3-14/energy-bars",
       "nimi": "Kuinka paljon jäätä sulaa",
-      "kysymys": "Kuvassa on veden luovuttama lämpö jäähtyessään $0\\,{}^\\circ\\text{C}$:een ja jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:een tarvittava lämpö. Loppu veden luovuttamasta lämmöstä sulattaa jäätä. Kuinka monta grammaa jäätä sulaa? $s = 333\\,\\text{kJ/kg}$.",
+      "kysymys": "Kuvassa on lämpö, jonka vesi luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:een, ja lämpö, joka tarvitaan jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:een. Loppu veden luovuttamasta lämmöstä sulattaa jäätä. Kuinka monta grammaa jäätä sulaa? $s = 333\\,\\text{kJ/kg}$.",
       "answer": 60.06,
       "unit": "g",
       "tolerance": 0.03,
@@ -876,7 +876,7 @@
       ],
       "figure": "fy3-8/length-graph",
       "nimi": "Lämpötilakerroin kuvaajasta",
-      "kysymys": "Kuvassa metallipalkin pituuden muutos on lämpötilan funktiona. Palkin alkuperäinen pituus on $2{,}5\\,\\text{m}$. Laske palkin materiaalin pituuden lämpötilakerroin $\\alpha$ kuvaajan päätepisteistä.",
+      "kysymys": "Kuvassa on metallipalkin pituuden muutos lämpötilan funktiona. Palkin alkuperäinen pituus on $2{,}5\\,\\text{m}$. Laske palkin materiaalin pituuden lämpötilakerroin $\\alpha$ kuvaajan päätepisteistä.",
       "answer": 2.4e-05,
       "unit": "1/K",
       "tolerance": 0.03,
@@ -917,7 +917,7 @@
       "mistakes": [
         {
           "value": 63.0,
-          "feedback": "Käytit lämpötilaeroon vain sisälämpötilaa. Ulkona on $-9\\,{}^\\circ\\text{C}$, joten ero on $21 - (-9) = 30\\,\\text{K}$."
+          "feedback": "Käytit lämpötilaerona pelkkää sisälämpötilaa. Ulkona on $-9\\,{}^\\circ\\text{C}$, joten ero on $21 - (-9) = 30\\,\\text{K}$."
         },
         {
           "value": 36.0,

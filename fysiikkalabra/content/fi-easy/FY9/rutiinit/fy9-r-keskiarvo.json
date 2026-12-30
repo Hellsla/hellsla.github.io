@@ -6,7 +6,7 @@
    "tilanne": {
     "heilahdus": "Mittaat heilurin 10 heilahduksen ajan neljä kertaa: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
     "pallo": "Pudotat pallon kahden metrin korkeudesta ja mittaat putoamisajan neljä kertaa: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "juoksu": "Mittaat sekuntikellolla saman oppilaan 50 metrin juoksuajan neljällä juoksulla: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+    "juoksu": "Mittaat sekuntikellolla saman opiskelijan 50 metrin juoksuajan neljällä juoksulla: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
    },
    "kysymys": "Laske keskiarvo yksikössä $\\text{s}$.",
    "ratkaisu": [

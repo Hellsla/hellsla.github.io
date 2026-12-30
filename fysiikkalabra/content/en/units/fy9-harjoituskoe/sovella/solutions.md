@@ -88,7 +88,7 @@ The only horizontal force is static friction, and it must point backwards, becau
 **Conversions:** None needed.
 **Substitution:** $a_\text{max} = 0.45 \cdot 9.81\,\text{m/s}^2 = 4.4145\,\text{m/s}^2$
 **Answer:** $a_\text{max} \approx 4.4\,\text{m/s}^2$, two significant figures like the coefficient of friction.
-**Reasonableness:** The deceleration is a little less than half the free-fall acceleration, which is gentle braking. In emergency braking on dry asphalt the deceleration is about $7$–$9\,\text{m/s}^2$, so the box would then slide.
+**Reasonableness:** The deceleration is a little less than half the free-fall acceleration, which is fairly hard braking. In emergency braking on dry asphalt the deceleration is about $7$–$9\,\text{m/s}^2$, so the box would then slide.
 
 ### c)
 **Given:** initial speed $v_0 = 80\,\text{km/h}$, final speed $0$, deceleration at most $a_\text{max} = 4.4145\,\text{m/s}^2$ (part b)
@@ -826,8 +826,8 @@ With the planned water flow the heating power comes out at about $6.3\,\text{MW}
 
 ### f)
 **Find:** how radioactive decay heats the rock
-**Principle:** In decay, binding energy of the nucleus is released as kinetic energy of particles and radiation, which is transferred to the surrounding matter.
-**Model answer:** When a uranium, thorium or potassium-40 nucleus in the rock decays, energy is released as the energy of the alpha or beta particles produced, of the daughter nucleus and of the gamma radiation. The particles and the radiation collide with the atoms of the surrounding rock and give up their energy within millimetres or centimetres.
+**Principle:** In decay, binding energy of the nucleus is released as kinetic energy of particles and energy of gamma radiation, which is transferred to the surrounding matter.
+**Model answer:** When a uranium, thorium or potassium-40 nucleus in the rock decays, energy is released as the energy of the alpha or beta particles produced, of the daughter nucleus and of the gamma radiation. The particles and the radiation collide with the atoms of the surrounding rock and give up their energy within a few tens of centimetres at most.
 
 The motion of the particles of the rock increases, that is the internal energy and the temperature of the rock increase. Decays happen continuously everywhere in the rock, so the rock produces heat all the time.
 

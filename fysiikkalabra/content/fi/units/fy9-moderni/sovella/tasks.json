@@ -11,7 +11,7 @@
     "fy8-9",
     "fy8-13"
    ],
-   "text": "Tšernobylin onnettomuuden laskeumasta jäi Suomen metsiin cesium-137:ää, joka kertyy erityisesti sieniin. Cesium-137 hajoaa beeta miinus -hajoamisella barium-137m:ksi, joka on bariumin virittynyt ydin. Se purkautuu perustilaan lähettämällä gammafotonin, jonka energia on $662\\,\\text{keV}$. Eräällä hämäläisellä metsäalueella suppilovahverojen cesium-137-pitoisuudeksi mitattiin vuonna 1990 $2400\\,\\tfrac{\\text{Bq}}{\\text{kg}}$ tuoreena.\n\n- cesiumin järjestysluku $55$, bariumin $56$\n- cesium-137:n puoliintumisaika $30{,}1\\,\\text{a}$, $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$\n- annoskerroin: syöty becquerel cesium-137:ää aiheuttaa aikuiselle efektiivisen annoksen $1{,}3 \\cdot 10^{-8}\\,\\text{Sv}$\n- suomalaisen keskimääräinen efektiivinen annos on noin $5{,}9\\,\\text{mSv}$ vuodessa\n- oletetaan, että cesiumia poistuu sienistä vain hajoamalla",
+   "text": "Tšernobylin onnettomuuden laskeumasta jäi Suomen metsiin cesium-137:ää, joka kertyy erityisesti sieniin. Cesium-137 hajoaa beeta miinus -hajoamisella barium-137m:ksi, joka on bariumin virittynyt ydin. Se purkautuu perustilaan lähettämällä gammafotonin, jonka energia on $662\\,\\text{keV}$. Eräällä hämäläisellä metsäalueella tuoreiden suppilovahveroiden cesium-137-pitoisuus oli vuoden 1990 mittauksessa $2400\\,\\tfrac{\\text{Bq}}{\\text{kg}}$.\n\n- cesiumin järjestysluku $55$, bariumin $56$\n- cesium-137:n puoliintumisaika $30{,}1\\,\\text{a}$, $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$\n- annoskerroin: syöty becquerel cesium-137:ää aiheuttaa aikuiselle efektiivisen annoksen $1{,}3 \\cdot 10^{-8}\\,\\text{Sv}$\n- suomalaisen keskimääräinen efektiivinen annos on noin $5{,}9\\,\\text{mSv}$ vuodessa\n- oletetaan, että cesiumia poistuu sienistä vain hajoamalla",
    "parts": [
     {
      "id": "a",
@@ -298,7 +298,7 @@
      "text": "Selitä, miksi galaksin spektrissä vedyn viivat ovat tummia eivätkä kirkkaita.",
      "hints": [
       "Millainen spektri on valolla, ennen kuin se kulkee tähden uloimpien kaasukerrosten läpi? Mitä kaasukerroksessa tapahtuu valolle?",
-      "Mieti, minkä energisen fotonin vetyatomi voi absorboida. Mihin energiaan viivan paikka spektrissä liittyy (a-kohta)?",
+      "Mieti, kuinka suuri absorboituvan fotonin energia voi vetyatomissa olla. Mihin energiaan viivan paikka spektrissä liittyy (a-kohta)?",
       "Atomi lähettää absorboimansa energian myöhemmin uudelleen. Mihin suuntiin? Vertaa, kuinka paljon valoa tulee meidän suuntaamme viivan kohdalla ja viereisillä aallonpituuksilla."
      ],
      "criteria": [
@@ -373,7 +373,7 @@
      "points": 5,
      "text": "Perustele, miksi pisteisiin sopii suora, ja sovita pisteisiin suora. Jatka suoraa niin, että se leikkaa molemmat akselit.",
      "hints": [
-      "Kun valovirta juuri lakkaa, mitä nopeimman elektronin liike-energialle on tapahtunut sähkökentässä? Mikä energia on säilynyt?",
+      "Kun valovirta juuri lakkaa, mitä nopeimman elektronin liike-energialle on tapahtunut sähkökentässä? Miksi energiaksi se on muuttunut?",
       "Yhdistä kaksi yhtälöä: valosähköinen yhtälö, jossa fotonin energia $hf$ jakautuu irrotustyöhön $W$ ja liike-energiaan, sekä pysäytysjännitteen ehto. Minkä muotoinen funktio $U$ on taajuuden $f$ suhteen?",
       "Piirrä suora pisteiden lomitse niin, että pisteitä on sen molemmin puolin. Jatka suoraa katkoviivana vaaka-akselin yli ja pystyakselille asti, jossa $f = 0$."
      ],
@@ -442,7 +442,7 @@
      "id": "d",
      "kind": "calc",
      "points": 5,
-     "text": "Määritä kuvaajasta kaliumin irrotustyö elektronivoltteina ja rajataajuus. Selitä, miksi aallonpituudella $590\\,\\text{nm}$ valovirtaa ei synny, ja muuttuisiko tilanne, jos $590\\,\\text{nm}$:n valoa olisi kymmenen kertaa enemmän.",
+     "text": "Määritä kuvaajasta kaliumin irrotustyö elektronivoltteina ja rajataajuus. Selitä, miksi aallonpituudella $590\\,\\text{nm}$ valovirtaa ei synny, ja muuttuisiko tilanne, jos $590\\,\\text{nm}$:n valon intensiteetti olisi kymmenkertainen.",
      "hints": [
       "Mitä suoran ja pystyakselin leikkauskohta kertoo, ja mitä suoran ja vaaka-akselin leikkauskohta? Mikä on $U$ rajataajuudella?",
       "Vakiotermi on $-\\dfrac{W}{e}$, ja rajataajuudella fotonin energia riittää juuri irrotustyöhön: $hf_0 = W$.",
@@ -633,7 +633,7 @@
      "text": "Määritä puoliintumisaika aineistosta niin, että taustasäteily otetaan huomioon.",
      "hints": [
       "GM-putki laskee myös taustasäteilyn pulssit. Mitä jokaiselle lukemalle pitää tehdä, ennen kuin etsit puoliintumisaikaa?",
-      "Näytteen pulssimäärä noudattaa hajoamislakia, joten $\\ln N$ on ajan suora. Puoliintumisaika saadaan hajoamisvakiosta:\n$$\nN = N_0\\,e^{-\\lambda t}, \\quad T_{1/2} = \\dfrac{\\ln 2}{\\lambda}\n$$",
+      "Näytteen pulssimäärä noudattaa hajoamislakia, joten $\\ln N$ riippuu ajasta lineaarisesti. Puoliintumisaika saadaan hajoamisvakiosta:\n$$\nN = N_0\\,e^{-\\lambda t}, \\quad T_{1/2} = \\dfrac{\\ln 2}{\\lambda}\n$$",
       "Laske $\\ln N$ jokaiselle taustasta vähennetylle lukemalle ja piirrä pisteet $(t,\\ \\ln N)$. Suoran kulmakerroin on $-\\lambda$. Sovita suora kaikkiin pisteisiin, älä vain ensimmäiseen ja viimeiseen."
      ],
      "answer": {
@@ -698,7 +698,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Ero $166\\,\\text{s}$ vastaan $153\\,\\text{s}$ johtuu mittaus- ja lukutavasta, ei näytteestä; koko aineisto antaa noin $151$–$153\\,\\text{s}$."
+       "detail": "Arvojen $166\\,\\text{s}$ ja $153\\,\\text{s}$ ero johtuu mittaus- ja lukutavasta, ei näytteestä; koko aineisto antaa noin $151$–$153\\,\\text{s}$."
       }
      ]
     },
@@ -889,7 +889,7 @@
      "points": 3,
      "text": "Kuinka monta tonnia kivihiiltä hiilivoimala polttaisi vuodessa, jos se tuottaisi saman sähköenergian?",
      "hints": [
-      "Kuinka paljon sähköenergiaa voimala tuottaa vuodessa? Kuinka paljon lämpöenergiaa hiilivoimalan pitää polttaa sen tuottamiseen?",
+      "Kuinka paljon sähköenergiaa voimala tuottaa vuodessa? Kuinka paljon energiaa hiilen palamisessa on sitä varten vapauduttava?",
       "Sähköenergia on teho kertaa aika, ja hiilivoimalan hyötysuhde yhdistää sen hiilen lämpöarvoon $H$:\n$$\nE_\\text{s} = P_\\text{s}\\,t, \\quad \\eta_\\text{h} H m_\\text{h} = E_\\text{s}\n$$",
       "Muunna $1600\\,\\text{MW} = 1600 \\cdot 10^{6}\\,\\text{W}$ ja $24\\,\\dfrac{\\text{MJ}}{\\text{kg}} = 24 \\cdot 10^{6}\\,\\dfrac{\\text{J}}{\\text{kg}}$. Muunna vastaus lopuksi kilogrammoista tonneiksi, $1\\,\\text{t} = 1000\\,\\text{kg}$."
      ],
@@ -944,7 +944,7 @@
      "hints": [
       "Mitä kahta energialukua aineistossa mainitaan ja mihin kumpikin liittyy?",
       "Kumpi energia on syöte ja kumpi tulos? Mieti, kumman suuruus riippuu siitä, että fuusioreaktio todella tapahtuu.",
-      "Lue aineistosta kohta, joka kertoo, mitä toinen energia sisältää tai jättää pois. Kuuluuko siihen laserilaitteiston toimintaan kulunut energia?"
+      "Lue aineistosta kohta, joka kertoo, mitä toinen energia sisältää tai jättää pois. Kuuluuko siihen laserlaitteiston toimintaan kulunut energia?"
      ],
      "criteria": [
       {
@@ -1292,7 +1292,7 @@
      "points": 4,
      "text": "Määritä kuvaajan avulla Hubblen vakio $H_0$.",
      "hints": [
-      "Mikä kuvaajan suoran ominaisuus on Hubblen vakio? Missä pisteessä suora kulkee?",
+      "Mikä kuvaajan suoran ominaisuus on Hubblen vakio? Minkä pisteen kautta suora kulkee?",
       "Hubblen lain $v = H_0\\,d$ mukaan $H_0 = \\dfrac{v}{d}$. Suoralta luettujen kahden pisteen avulla:\n$$\nH_0 = \\dfrac{v_2 - v_1}{d_2 - d_1}\n$$",
       "Valitse suoralta ruudukon piste, jonka arvot voi lukea tarkasti ja joka on kaukana origosta. Lue sekä $v$ että $d$. Älä käytä mittauspistettä, joka ei ole suoralla. Anna tulos kahden merkitsevän numeron tarkkuudella, kuten kuvaajasta luetut arvot."
      ],
@@ -1362,9 +1362,9 @@
      "kind": "calc",
      "check": false,
      "points": 5,
-     "text": "Arvioi, kuinka kauan sitten galaksien väliset etäisyydet olivat nollia, kun oletetaan, että etäisyydet ovat kasvaneet koko ajan samalla nopeudella. Anna vastaus vuosina.",
+     "text": "Arvioi, kuinka kauan sitten galaksien väliset etäisyydet olivat nolla, kun oletetaan, että etäisyydet ovat kasvaneet koko ajan samalla nopeudella. Anna vastaus vuosina.",
      "hints": [
-      "Jos etäisyys kasvaa koko ajan samalla nopeudella, kuinka kauan siltä kuluu, että etäisyys kasvaa nollasta nykyiseen arvoonsa?",
+      "Jos etäisyys kasvaa koko ajan samalla nopeudella, kuinka kauan kestää, että etäisyys kasvaa nollasta nykyiseen arvoonsa?",
       "Aika on matka jaettuna nopeudella. Mitä on $\\dfrac{d}{v}$, kun $v = H_0\\,d$?",
       "Muunna $H_0$ yksikköön $1/\\text{s}$: $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$, jolloin $\\text{km}$ supistuu. Muunna aika lopuksi vuosiksi, $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$. Tarkista lopuksi tuloksen suuruusluokka: onko aika sekunteja, miljoonia vai miljardeja vuosia?"
      ],
@@ -1405,15 +1405,15 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "Selitä, miksi havainto, että kaikki kaukaiset galaksit etääntyvät meistä, ei tarkoita, että Linnunrata olisi maailmankaikkeuden keskipiste.",
+     "text": "Havaintojen mukaan kaikki kaukaiset galaksit etääntyvät meistä. Selitä, miksi tämä ei tarkoita, että Linnunrata olisi maailmankaikkeuden keskipiste.",
      "hints": [
       "Mitä kuvaajan suoruus kertoo siitä, miten nopeus riippuu etäisyydestä? Mitä havaitsisit, jos katsoisit jostakin toisesta galaksista?",
-      "Kuvittele ilmapallo, jonka pintaan on piirretty pisteitä, ja täytä sitä ilmalla. Miltä mikä tahansa piste näkee muut pisteet?",
+      "Kuvittele ilmapallo, jonka pintaan on piirretty pisteitä, ja täytä sitä ilmalla. Miltä muiden pisteiden liike näyttää mistä tahansa pisteestä katsottuna?",
       "Liikkuvatko galaksit avaruuden läpi vai venyykö avaruus niiden välillä? Onko ilmapallon pinnalla keskipistettä, josta laajeneminen alkaa?"
      ],
      "criteria": [
       {
-       "text": "Selittää, että kuvaajan mukaan nopeus on suoraan verrannollinen etäisyyteen, ja sama laki havaittaisiin mistä tahansa galaksista katsoen: jokainen galaksi näkee muiden etääntyvän itsestään.",
+       "text": "Selittää, että kuvaajan mukaan nopeus on suoraan verrannollinen etäisyyteen, ja sama laki havaittaisiin mistä tahansa galaksista katsoen: jokaisesta galaksista katsottuna muut galaksit etääntyvät.",
        "tag": "concept",
        "points": 1
       },

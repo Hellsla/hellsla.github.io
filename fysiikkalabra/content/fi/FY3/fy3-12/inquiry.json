@@ -12,14 +12,14 @@
       "stage": "herata",
       "type": "hook",
       "text": "Kuu on keskimäärin yhtä kaukana Auringosta kuin Maa, ja auringonvaloa osuu sen pinnalle neliömetriä kohti yhtä paljon. Kuulla ei kuitenkaan ole ilmakehää eikä meriä, ja se pyörii hitaasti. Siksi sen pinta jäähtyy yöllä hyvin kylmäksi. Kirkkaana talviyönä pakkanen kiristyy nopeasti, mutta pilvisenä yönä lämpötila laskee vain vähän.",
-      "question": "Ilmakehä ei itse tuota energiaa. Miten se silti voi pitää maanpinnan lämpimämpänä kuin ilman sitä?"
+      "question": "Ilmakehä ei itse tuota energiaa. Miten maanpinta voi silti olla lämpimämpi kuin ilman ilmakehää?"
     },
     {
       "id": "pr-tasapaino",
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa aiemmalta tunnilta",
-      "prompt": "Luvussa *Sisäenergia, lämpömäärä ja energian säilyminen* sisäenergian muutos kirjoitettiin muotoon $\\Delta U = Q + W$. Talviyönä maan pinnan kerros luovuttaa ympäristöön lämpönä $4{,}0\\,\\text{kJ}$ ja saa samalla ympäristöstä lämpönä $1{,}0\\,\\text{kJ}$. Työtä ei tehdä, eikä olomuoto muutu. Mitä kerroksen sisäenergialle ja lämpötilalle tapahtuu?",
+      "prompt": "Luvussa *Sisäenergia, lämpömäärä ja energian säilyminen* sisäenergian muutos kirjoitettiin muotoon $\\Delta U = Q + W$. Talviyönä maan pintakerros luovuttaa ympäristöön lämpönä $4{,}0\\,\\text{kJ}$ ja saa samalla ympäristöstä lämpönä $1{,}0\\,\\text{kJ}$. Työtä ei tehdä, eikä olomuoto muutu. Mitä kerroksen sisäenergialle ja lämpötilalle tapahtuu?",
       "choices": [
         {
           "text": "Sisäenergia pysyy samana, koska energia säilyy, ja lämpötila pysyy samana.",
@@ -57,7 +57,7 @@
         {
           "text": "Bea: Ilmakehän kaasut säteilevät osan maanpinnan lämpösäteilystä takaisin alas, joten pinta saa energiaa Auringon lisäksi.",
           "correct": true,
-          "feedback": "Tutki-vaiheen taulukko testaa tätä: vertaa, kuinka paljon tehoa maanpinnalle tulee ja kuinka paljon se säteilee ilmakehän kanssa ja ilman sitä."
+          "feedback": "Tutki-vaiheen taulukosta voit tarkistaa tämän: vertaa, kuinka paljon tehoa maanpinnalle tulee ja kuinka paljon se säteilee ilmakehän kanssa ja ilman sitä."
         },
         {
           "text": "Cem: Ilmakehä varastoi Auringon energiaa ja sitä kertyy koko ajan lisää, joten maanpinta on lämmin.",
@@ -81,7 +81,7 @@
         {
           "text": "Aino: Avaruuteen lähtee aluksi vähemmän tehoa kuin tulee. Maapallo lämpenee, kunnes lähtevä teho on taas yhtä suuri.",
           "correct": true,
-          "feedback": "Tutki-vaiheen toinen taulukko testaa tätä: seuraa, miten avaruuteen lähtevä teho ja ylimääräinen teho muuttuvat, kun maapallo lämpenee."
+          "feedback": "Tutki-vaiheen toisesta taulukosta voit tarkistaa tämän: seuraa, miten avaruuteen lähtevä teho ja ylimääräinen teho muuttuvat, kun maapallo lämpenee."
         },
         {
           "text": "Cem: Maapallo lämpenee loputtomasti, koska lisähiilidioksidi pidättää energiaa koko ajan lisää.",
@@ -112,7 +112,7 @@
           "feedback": "Laskit tehot yhteen. Tasapainossa tuleva teho on yhtä suuri kuin lähtevä $390\\,\\text{W/m}^2$, joten ilmakehän osuus on lähtevä miinus Auringosta tuleva."
         }
       ],
-      "solution": "**Annettu:** maanpinnan tasapainossa Auringosta imeytyy $P_\\text{aur} = 240\\,\\tfrac{\\text{W}}{\\text{m}^2}$ ja pinta säteilee $P_\\text{säteily} = 390\\,\\tfrac{\\text{W}}{\\text{m}^2}$; pinta luovuttaa energiaa vain lämpösäteilynä\n\n**Kysytty:** ilmakehän alas säteilemä teho $P_\\text{alas}$ yksikössä $\\tfrac{\\text{W}}{\\text{m}^2}$\n\n**Periaate:** Pinnan lämpötila pysyy vakiona ($+15\\,{}^\\circ\\text{C}$), joten energia ei kerry pintaan eikä vähene: pintaan tuleva teho on yhtä suuri kuin siitä lähtevä. Tuloa on kaksi, Aurinko ja ilmakehän alas säteilemä lämpösäteily, ja lähtöä vain pinnan oma säteily.\n\n**Kaava:** Tasapainossa tuleva teho on yhtä suuri kuin lähtevä:\n\n$$P_\\text{aur} + P_\\text{alas} = P_\\text{säteily}$$\n\n$$P_\\text{alas} = P_\\text{säteily} - P_\\text{aur}$$\n\n**Muunnokset:** Muunnoksia ei tarvita, koska kaikki tehot on annettu samassa yksikössä $\\tfrac{\\text{W}}{\\text{m}^2}$.\n\n**Sijoitus:** $P_\\text{alas} = 390\\,\\tfrac{\\text{W}}{\\text{m}^2} - 240\\,\\tfrac{\\text{W}}{\\text{m}^2} = 150\\,\\tfrac{\\text{W}}{\\text{m}^2}$\n\n**Vastaus:** $150\\,\\tfrac{\\text{W}}{\\text{m}^2}$, kolme merkitsevää numeroa. Esimerkkiarvot $390$ ja $240\\,\\tfrac{\\text{W}}{\\text{m}^2}$ on annettu kokonaislukuina, joten erotuksella on sama W/m²:n tarkkuus; mikään tieto ei rajoita sitä enempää.\n\n**Järkevyys:** Tase kuntoon: tulee $240 + 150 = 390\\,\\tfrac{\\text{W}}{\\text{m}^2}$ ja lähtee $390\\,\\tfrac{\\text{W}}{\\text{m}^2}$. Tulos on positiivinen ja pienempi kuin pinnan säteily, koska osan lähtevästä tehosta kattaa jo Aurinko. Ilman ilmakehää $P_\\text{alas} = 0$ ja pinta säteilisi vain $240\\,\\tfrac{\\text{W}}{\\text{m}^2}$, mikä vastaa kylmempää tilannetta."
+      "solution": "**Annettu:** maanpinnan tasapainossa Auringosta imeytyy $P_\\text{aur} = 240\\,\\tfrac{\\text{W}}{\\text{m}^2}$ ja pinta säteilee $P_\\text{säteily} = 390\\,\\tfrac{\\text{W}}{\\text{m}^2}$; pinta luovuttaa energiaa vain lämpösäteilynä\n\n**Kysytty:** ilmakehän alas säteilemä teho $P_\\text{alas}$ yksikössä $\\tfrac{\\text{W}}{\\text{m}^2}$\n\n**Periaate:** Pinnan lämpötila pysyy vakiona ($+15\\,{}^\\circ\\text{C}$), joten energia ei kerry pintaan eikä vähene: pintaan tuleva teho on yhtä suuri kuin siitä lähtevä. Tuloa on kaksi, Aurinko ja ilmakehän alas säteilemä lämpösäteily, ja lähtöä vain pinnan oma säteily.\n\n**Kaava:** Tasapainossa tuleva teho on yhtä suuri kuin lähtevä:\n\n$$P_\\text{aur} + P_\\text{alas} = P_\\text{säteily}$$\n\n$$P_\\text{alas} = P_\\text{säteily} - P_\\text{aur}$$\n\n**Muunnokset:** Muunnoksia ei tarvita, koska kaikki tehot on annettu samassa yksikössä $\\tfrac{\\text{W}}{\\text{m}^2}$.\n\n**Sijoitus:** $P_\\text{alas} = 390\\,\\tfrac{\\text{W}}{\\text{m}^2} - 240\\,\\tfrac{\\text{W}}{\\text{m}^2} = 150\\,\\tfrac{\\text{W}}{\\text{m}^2}$\n\n**Vastaus:** $150\\,\\tfrac{\\text{W}}{\\text{m}^2}$, kolme merkitsevää numeroa. Esimerkkiarvot $390$ ja $240\\,\\tfrac{\\text{W}}{\\text{m}^2}$ on annettu kokonaislukuina, joten myös erotus annetaan kokonaislukuna.\n\n**Järkevyys:** Tarkistetaan tase: tulee $240 + 150 = 390\\,\\tfrac{\\text{W}}{\\text{m}^2}$ ja lähtee $390\\,\\tfrac{\\text{W}}{\\text{m}^2}$. Tulos on positiivinen ja pienempi kuin pinnan säteily, koska osan lähtevästä tehosta kattaa jo Aurinko. Ilman ilmakehää $P_\\text{alas} = 0$ ja pinta säteilisi vain $240\\,\\tfrac{\\text{W}}{\\text{m}^2}$, mikä vastaa kylmempää tilannetta."
     },
     {
       "id": "tase",
@@ -160,7 +160,7 @@
         "tolerance": 0.02,
         "hints": [
           "Kuinka paljon lähtevän tehon on vielä kasvettava rivin ”heti jälkeen” arvosta, jotta ylimäärä on nolla?",
-          "Lähtevä teho kasvaa $1{,}2\\,\\text{W/m}^2$ jokaista lämpenemisen kelviniä kohti. Ylimäärä on heti muutoksen jälkeen $3{,}6\\,\\text{W/m}^2$.",
+          "Lähtevä teho kasvaa $1{,}2\\,\\text{W/m}^2$ jokaista kelviniä kohti, jonka maapallo lämpenee. Ylimäärä on heti muutoksen jälkeen $3{,}6\\,\\text{W/m}^2$.",
           "Tarvittava lämpeneminen on $\\dfrac{3{,}6\\,\\text{W/m}^2}{1{,}2\\,\\text{W/(m}^2\\text{K)}}$."
         ],
         "mistakes": [
@@ -173,7 +173,7 @@
             "feedback": "Kerroit ylimäärän ja $1{,}2\\,\\text{W/m}^2$ kelviniä kohti. Kysytään, montako kelviniä tarvitaan, jotta $3{,}6\\,\\text{W/m}^2$ kuroutuu umpeen: jaa ylimäärä luvulla $1{,}2\\,\\text{W/m}^2$ kelviniä kohti."
           }
         ],
-        "solution": "**Annettu:** taulukon rivi \"heti jälkeen\": lähtevä teho $236{,}4\\,\\tfrac{\\text{W}}{\\text{m}^2}$ ja ylimäärä $3{,}6\\,\\tfrac{\\text{W}}{\\text{m}^2}$; imeytyvä teho $240{,}0\\,\\tfrac{\\text{W}}{\\text{m}^2}$; mallissa lähtevä teho kasvaa $k = 1{,}2\\,\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}$ jokaista lämpenemisen kelviniä kohti\n\n**Kysytty:** kokonaislämpeneminen $\\Delta T$ kelvineinä, kun lähtevä teho on taas yhtä suuri kuin imeytyvä\n\n**Periaate:** Pitoisuus pysyy vakiona, joten imeytyvä teho pysyy samana $240{,}0\\,\\tfrac{\\text{W}}{\\text{m}^2}$. Maapallo lämpenee, kun ylimäärä on positiivinen, ja lämmetessään se säteilee enemmän. Tasapaino saavutetaan, kun lämpeneminen on kasvattanut lähtevää tehoa täsmälleen ylimäärän verran.\n\n**Kaava:** Lähtevän tehon on kasvettava ylimäärän $\\Delta P$ verran, ja kasvu on $k\\,\\Delta T$:\n\n$$k\\,\\Delta T = \\Delta P \\quad\\Rightarrow\\quad \\Delta T = \\frac{\\Delta P}{k}$$\n\n**Muunnokset:** Muunnoksia ei tarvita, koska ylimäärä ja kerroin on annettu yksiköissä $\\tfrac{\\text{W}}{\\text{m}^2}$ ja $\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}$ ja neliömetrit supistuvat.\n\n**Sijoitus:** $\\Delta T = \\dfrac{3{,}6\\,\\tfrac{\\text{W}}{\\text{m}^2}}{1{,}2\\,\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}} = 3{,}0\\,\\text{K}$\n\n**Vastaus:** $3{,}0\\,\\text{K}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat ylimäärä $240{,}0 - 236{,}4 = 3{,}6\\,\\tfrac{\\text{W}}{\\text{m}^2}$ (erotuksella on yksi desimaali ja kaksi numeroa) ja kerroin $1{,}2\\,\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}$ (kaksi numeroa).\n\n**Järkevyys:** Tase kuntoon: lähtevä teho on $$\\begin{aligned} &236{,}4 + 1{,}2 \\cdot 3{,}0 \\\\ &= 240{,}0\\,\\tfrac{\\text{W}}{\\text{m}^2} \\end{aligned}$$, yhtä suuri kuin imeytyvä. Tulos sopii taulukkoon: kahden kelvinin kohdalla ylimäärä on vielä $1{,}2\\,\\tfrac{\\text{W}}{\\text{m}^2}$ ja kolmannen kelvinin jälkeen nolla. Lämpeneminen jatkuu siis vielä pitkään sen jälkeen, kun pitoisuus on lakannut kasvamasta, mutta se pysähtyy uuteen tasapainoon."
+        "solution": "**Annettu:** taulukon rivi \"heti jälkeen\": lähtevä teho $236{,}4\\,\\tfrac{\\text{W}}{\\text{m}^2}$ ja ylimäärä $3{,}6\\,\\tfrac{\\text{W}}{\\text{m}^2}$; imeytyvä teho $240{,}0\\,\\tfrac{\\text{W}}{\\text{m}^2}$; mallissa lähtevä teho kasvaa $k = 1{,}2\\,\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}$ jokaista lämpenemisen kelviniä kohti\n\n**Kysytty:** kokonaislämpeneminen $\\Delta T$ kelvineinä, kun lähtevä teho on taas yhtä suuri kuin imeytyvä\n\n**Periaate:** Pitoisuus pysyy vakiona, joten imeytyvä teho pysyy samana $240{,}0\\,\\tfrac{\\text{W}}{\\text{m}^2}$. Maapallo lämpenee, kun ylimäärä on positiivinen, ja lämmetessään se säteilee enemmän. Tasapaino saavutetaan, kun lämpeneminen on kasvattanut lähtevää tehoa täsmälleen ylimäärän verran.\n\n**Kaava:** Lähtevän tehon on kasvettava ylimäärän $\\Delta P$ verran, ja kasvu on $k\\,\\Delta T$:\n\n$$k\\,\\Delta T = \\Delta P \\quad\\Rightarrow\\quad \\Delta T = \\frac{\\Delta P}{k}$$\n\n**Muunnokset:** Muunnoksia ei tarvita, koska ylimäärä ja kerroin on annettu yksiköissä $\\tfrac{\\text{W}}{\\text{m}^2}$ ja $\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}$ ja neliömetrit supistuvat.\n\n**Sijoitus:** $\\Delta T = \\dfrac{3{,}6\\,\\tfrac{\\text{W}}{\\text{m}^2}}{1{,}2\\,\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}} = 3{,}0\\,\\text{K}$\n\n**Vastaus:** $3{,}0\\,\\text{K}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat ylimäärä $240{,}0 - 236{,}4 = 3{,}6\\,\\tfrac{\\text{W}}{\\text{m}^2}$ (erotuksella on yksi desimaali ja kaksi numeroa) ja kerroin $1{,}2\\,\\tfrac{\\text{W}}{\\text{m}^2\\cdot\\text{K}}$ (kaksi numeroa).\n\n**Järkevyys:** Tarkistetaan tase: lähtevä teho on $$\\begin{aligned} &236{,}4 + 1{,}2 \\cdot 3{,}0 \\\\ &= 240{,}0\\,\\tfrac{\\text{W}}{\\text{m}^2} \\end{aligned}$$, yhtä suuri kuin imeytyvä. Tulos sopii taulukkoon: kahden kelvinin kohdalla ylimäärä on vielä $1{,}2\\,\\tfrac{\\text{W}}{\\text{m}^2}$ ja kolmannen kelvinin jälkeen nolla. Lämpeneminen jatkuu siis vielä pitkään sen jälkeen, kun pitoisuus on lakannut kasvamasta, mutta se pysähtyy uuteen tasapainoon."
       },
       "source": "model"
     },
@@ -183,7 +183,7 @@
       "type": "explain",
       "title": "Johtopäätös: miksi lisätty hiilidioksidi lämmittää?",
       "prompt": "Kirjoita taulukoiden perusteella lyhyesti, miksi maanpinta on ilmakehän kanssa lämpimämpi ja mitä tapahtuu, kun hiilidioksidia lisätään. Käytä sanoja *tasapaino*, *ylimäärä* ja *lämpeneminen*. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
-      "model": "Ilmakehän kanssa maanpinnalle tulee Auringon $240\\,\\text{W/m}^2$:n lisäksi ilmakehän säteilyä $150\\,\\text{W/m}^2$, ja tasapainossa pinta säteilee yhtä paljon eli $390\\,\\text{W/m}^2$. Se onnistuu vain lämpimämmältä pinnalta, $+15\\,{}^\\circ\\text{C}$ eikä $-18\\,{}^\\circ\\text{C}$. Ilmakehä ei tuota energiaa, vaan palauttaa osan pinnan säteilystä. Kun hiilidioksidia lisätään, avaruuteen lähtee aluksi vähemmän kuin imeytyy ($3{,}6\\,\\text{W/m}^2$ ylimäärä). Ylimäärä lämmittää maapalloa, ja lämpenevä maapallo säteilee enemmän, joten ylimäärä pienenee. Uusi tasapaino saavutetaan, kun lämpenemistä on $3{,}6 / 1{,}2 = 3{,}0\\,\\text{K}$. Taulukot ovat yksinkertaisen mallin esimerkkiarvoja; todelliset arvot perustuvat satelliitti- ja pintamittauksiin ja ilmastomalleihin.",
+      "model": "Ilmakehän kanssa maanpinnalle tulee Auringon $240\\,\\text{W/m}^2$:n lisäksi ilmakehän säteilyä $150\\,\\text{W/m}^2$, ja tasapainossa pinta säteilee yhtä paljon eli $390\\,\\text{W/m}^2$. Se onnistuu vain lämpimämmältä pinnalta, $+15\\,{}^\\circ\\text{C}$ eikä $-18\\,{}^\\circ\\text{C}$. Ilmakehä ei tuota energiaa, vaan palauttaa osan pinnan säteilystä. Kun hiilidioksidia lisätään, avaruuteen lähtee aluksi vähemmän kuin imeytyy ($3{,}6\\,\\text{W/m}^2$ ylimäärä). Ylimäärä lämmittää maapalloa, ja lämpenevä maapallo säteilee enemmän, joten ylimäärä pienenee. Uusi tasapaino saavutetaan, kun maapallo on lämmennyt $3{,}6 / 1{,}2 = 3{,}0\\,\\text{K}$. Taulukot ovat yksinkertaisen mallin esimerkkiarvoja; todelliset arvot perustuvat satelliitti- ja pintamittauksiin ja ilmastomalleihin.",
       "criteria": [
         "Selitin lämpimämmän pinnan energiataseella (tuleva = lähtevä).",
         "Totesin, ettei ilmakehä tuota energiaa.",
@@ -364,15 +364,15 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Ystäväsi väittää: ”Maapallo säteilee avaruuteen yhtä paljon energiaa kuin imee Auringosta, joten lisähiilidioksidi ei voi muuttaa sen lämpötilaa. Sitä paitsi kasvihuoneilmiö on kokonaan haitallinen.” Selitä energiatasapainon ja lämpösäteilyn avulla, mikä väitteessä on oikein ja mikä väärin.",
       "criteria": [
-        "Sanon, että tasapainossa tuleva ja lähtevä teho ovat yhtä suuret ja lämpötila pysyy vakiona.",
-        "Selitän, että lisähiilidioksidi imee enemmän maanpinnan lämpösäteilyä, joten avaruuteen lähtee hetkellisesti vähemmän kuin imeytyy.",
-        "Selitän, että maapallo lämpenee, kunnes se säteilee taas yhtä paljon kuin imee, eli uusi tasapaino asettuu korkeampaan lämpötilaan.",
-        "Totean, että luonnollinen kasvihuoneilmiö pitää maanpinnan noin $+15\\,{}^\\circ\\text{C}$:ssa noin $-18\\,{}^\\circ\\text{C}$:n sijaan, ja ongelma on sen voimistuminen."
+        "Kerroin, että tasapainossa tuleva ja lähtevä teho ovat yhtä suuret ja lämpötila pysyy vakiona.",
+        "Selitin, että lisähiilidioksidi imee enemmän maanpinnan lämpösäteilyä, joten avaruuteen lähtee hetkellisesti vähemmän kuin imeytyy.",
+        "Selitin, että maapallo lämpenee, kunnes se säteilee taas yhtä paljon kuin imee, eli uusi tasapaino asettuu korkeampaan lämpötilaan.",
+        "Totesin, että luonnollisen kasvihuoneilmiön ansiosta maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$ eikä noin $-18\\,{}^\\circ\\text{C}$, ja että ongelma on ilmiön voimistuminen."
       ],
-      "model": "Väitteen alkuosa pitää paikkansa tasapainotilassa: kun maapallo säteilee avaruuteen yhtä suuren tehon kuin imee Auringosta, sen lämpötila pysyy vakiona. Tasapaino ei kuitenkaan ole pysyvä. Kun hiilidioksidia lisätään, ilmakehä imee enemmän maanpinnan lämpösäteilyä ja säteilee osan siitä takaisin alas, ja avaruuteen pääsee hetkellisesti vähemmän tehoa kuin maapallo imee. Ylimääräinen teho lämmittää meriä, maata ja ilmaa. Lämpimämpi maapallo säteilee enemmän, joten lämpeneminen jatkuu, kunnes lähtevä teho on taas yhtä suuri kuin imeytyvä. Uusi tasapaino asettuu siis korkeampaan lämpötilaan. Kasvihuoneilmiö ei myöskään ole kokonaan haitallinen: luonnollinen kasvihuoneilmiö nostaa maanpinnan keskilämpötilan noin $-18\\,{}^\\circ\\text{C}$:sta noin $+15\\,{}^\\circ\\text{C}$:een. Ongelma on sen voimistuminen ihmisen päästöjen vuoksi."
+      "model": "Väitteen alkuosa pitää paikkansa tasapainotilassa: kun maapallo säteilee avaruuteen yhtä suuren tehon kuin imee Auringosta, sen lämpötila pysyy vakiona. Tasapaino ei kuitenkaan ole pysyvä. Kun hiilidioksidia lisätään, ilmakehä imee enemmän maanpinnan lämpösäteilyä ja säteilee osan siitä takaisin alas, ja avaruuteen pääsee hetkellisesti vähemmän tehoa kuin maapallo imee. Ylimääräinen teho lämmittää meriä, maata ja ilmaa. Lämpimämpi maapallo säteilee enemmän, joten lämpeneminen jatkuu, kunnes lähtevä teho on taas yhtä suuri kuin imeytyvä. Uusi tasapaino asettuu siis korkeampaan lämpötilaan. Kasvihuoneilmiö ei myöskään ole kokonaan haitallinen: luonnollinen kasvihuoneilmiö nostaa maanpinnan keskilämpötilan noin $-18\\,{}^\\circ\\text{C}$:sta noin $+15\\,{}^\\circ\\text{C}$:seen. Ongelma on sen voimistuminen ihmisen päästöjen vuoksi."
     },
     {
       "id": "lahtolippu",

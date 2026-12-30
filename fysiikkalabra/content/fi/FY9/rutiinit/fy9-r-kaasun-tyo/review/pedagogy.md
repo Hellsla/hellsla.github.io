@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c73a2d9029434560
+CONTENT-HASH: 73111c26f9e95d10
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- kuumailma context is now 'suuren ilmapussin ilma'; vague but physically harmless.
-- manta/sylinteri contexts still near-duplicates.
+None.
 
 ## Checked
-- Delta: "joulina" corrected to "jouleina" everywhere in fi and fi-easy (conversions, substitution, three feedbacks); no old form left.
-- en unchanged and still matches ("in joules").
+- 2 changed template rows read.
+- sanity step: 1 kPa times 1 l = 1 J.

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 3161fbad21f12504
+CONTENT-HASH: e9ca39e8a9a41b32
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,8 @@ None.
 None.
 
 ## Checked
-- Changed criterion text of fy9-liike (en): every number carries its unit in LaTeX with a thin space, decimal separator matches the language, formulas well formed, no clipped display blocks.
-- Wording of the changed criterion matches the other language versions and the model solution.
+- Read all 1 changed en rows outside the task bank in the old/new list (Sovella 1): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- No en capture of this unit opened: judged from the list only, rendering not inspected.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

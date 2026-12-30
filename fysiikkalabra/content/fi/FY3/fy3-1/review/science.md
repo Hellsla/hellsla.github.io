@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ede6e0987f25d882
+CONTENT-HASH: e658aedd110f067c
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: the dynamometer held at rest reads the weight (condition now stated; Jupiter 24,8 · 10 = 248 N); neglecting the bottle's own mass leaves the same single correct option.
+Delta, kierros 2: check-3:n malli ja yhteenvetokalvon otsikko: 1,62/9,81 ≈ 0,165 ≈ 1/6, vertailukohta on nyt saman kappaleen paino Maassa.

@@ -295,7 +295,7 @@ s &= \dfrac{21\,537\,\text{J} - 1890\,\text{J} - 2996\,\text{J}}{0{,}0500\,\text
 &= 333\,\text{kJ/kg}
 \end{aligned}
 $$
-**Vastaus:** $333\,\text{kJ/kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten mittaustuloksissa. Ryhmän johtopäätös ei pidä. Korjattu tulos on sama kuin taulukkoarvo $334\,\text{kJ/kg}$. Ero johtui väärästä oletuksesta, ei taulukosta. Muki ei myöskään selitä eroa. Muki oli alussa huoneenlämpöinen ($21{,}0\,{}^\circ\text{C}$). Loppulämpötila $14{,}3\,{}^\circ\text{C}$ on alempi, joten muki jäähtyy ja antaa energiaa jäälle. Ryhmä ei laskenut tätä mukaan. Siksi ryhmän tulos on liian pieni, ei liian suuri. Muki ei siis voi selittää liian suurta tulosta. Styroksimuki painaa lisäksi vain muutaman gramman, ja sen lämpökapasiteetti on vain muutama $\text{J/K}$. Lisäksi korjattu arvo on jo sama kuin taulukossa.
+**Vastaus:** $333\,\text{kJ/kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten mittaustuloksissa. Ryhmän johtopäätös ei pidä paikkaansa. Korjattu tulos on sama kuin taulukkoarvo $334\,\text{kJ/kg}$. Ero johtui väärästä oletuksesta, ei taulukosta. Muki ei myöskään selitä eroa. Muki oli alussa huoneenlämpöinen ($21{,}0\,{}^\circ\text{C}$). Loppulämpötila $14{,}3\,{}^\circ\text{C}$ on alempi, joten muki jäähtyy ja antaa energiaa jäälle. Ryhmä ei laskenut tätä mukaan. Siksi ryhmän tulos on liian pieni, ei liian suuri. Muki ei siis voi selittää liian suurta tulosta. Styroksimuki painaa lisäksi vain muutaman gramman, ja sen lämpökapasiteetti on vain muutama $\text{J/K}$. Lisäksi korjattu arvo on jo sama kuin taulukossa.
 **Järkevyys:** Jään lämpeneminen vie $1890\,\text{J}$. Se on vain noin $9\,\%$ veden luovuttamasta lämmöstä. Kun se jaetaan pienellä jään massalla, saadaan $38\,\text{kJ/kg}$. Se on juuri tulosten ero $371 - 333$. Korjattu arvo poikkeaa taulukosta alle prosentin. Se on mittausten tarkkuuden rajoissa.
 
 ### c)
@@ -417,7 +417,7 @@ $$
 &= 0{,}4\,\%
 \end{aligned}
 $$ Se on mittaustarkkuuden sisällä, joten kappale voi olla alumiinia. Kuvaaja ei kuitenkaan todista sitä, koska muillakin aineilla voi olla lähes sama arvo.
-**Järkevyys:** Metallien ominaislämpökapasiteetit ovat satoja joulea kilogrammaa ja kelviniä kohti, ja tulos on samaa suuruusluokkaa; vesi ($4190\,\text{J/(kg}\cdot\text{K)}$) lämpenisi tällä teholla paljon hitaammin.
+**Järkevyys:** Metallien ominaislämpökapasiteetit ovat satoja jouleja kilogrammaa ja kelviniä kohti, ja tulos on samaa suuruusluokkaa; vesi ($4190\,\text{J/(kg}\cdot\text{K)}$) lämpenisi tällä teholla paljon hitaammin.
 
 ### c)
 **Annettu:** $m = 0{,}50\,\text{kg}$, $P = 100\,\text{W}$, $c = 900\,\text{J/(kg}\cdot\text{K)}$ b-kohdasta; alkulämpötila $20\,{}^\circ\text{C}$ ja loppulämpötila $100\,{}^\circ\text{C}$
@@ -433,11 +433,11 @@ t &= \dfrac{900\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}50\,\text{kg} \cdot 80\,\t
 \end{aligned}
 $$
 **Vastaus:** $t \approx 3{,}6 \cdot 10^{2}\,\text{s}$ eli $6{,}0\,\text{min}$, kaksi merkitsevää numeroa. Siirretty energia on $36\,\text{kJ}$.
-**Järkevyys:** Kuvaajan mukaan $40\,\text{K}$ nousu vie $180\,\text{s}$. Nousu $80\,\text{K}$ on kaksinkertainen, joten aika on $2 \cdot 180\,\text{s} = 360\,\text{s}$, sama tulos. Alumiinin taulukkoarvolla saataisiin $358\,\text{s}$.
+**Järkevyys:** Kuvaajan mukaan $40\,\text{K}$:n nousu vie $180\,\text{s}$. Nousu $80\,\text{K}$ on kaksinkertainen, joten aika on $2 \cdot 180\,\text{s} = 360\,\text{s}$, sama tulos. Alumiinin taulukkoarvolla saataisiin $358\,\text{s}$.
 
 ### d)
 **Kysytty:** miksi todellinen kuvaaja kaartuisi loivemmaksi
-**Periaate:** Energia säilyy. Vastuksen teho ei kaikki jää kappaleeseen, vaan lämmin kappale siirtää lämpönä energiaa ympäröivään ilmaan ja alustaan (luku *Lämmön siirtyminen, energiatasapaino ja ilmastonmuutos*).
+**Periaate:** Energia säilyy. Kaikki vastuksen luovuttama energia ei jää kappaleeseen, vaan lämmin kappale siirtää lämpönä energiaa ympäröivään ilmaan ja alustaan (luku *Lämmön siirtyminen, energiatasapaino ja ilmastonmuutos*).
 **Mallivastaus:** Mitä lämpimämpi kappale on suhteessa ympäristöön, sitä suurempi on ympäristöön siirtyvä lämpöteho. Alussa kappale on ympäristön lämpöinen ja siirtyvä teho on pieni, joten lähes koko teho $100\,\text{W}$ kasvattaa sisäenergiaa. Kappaleen lämmetessä ympäristöön siirtyy enemmän ja enemmän, ja sisäenergiaa kasvattava teho (vastuksen teho miinus ympäristöön siirtyvä teho) pienenee. Siksi lämpötila nousee yhä hitaammin ja kuvaaja loivenee. Kappaleen lämpötila lopulta tasaantuu arvoon, jossa ympäristöön siirtyvä teho on yhtä suuri kuin vastuksen teho. Tämän vuoksi a–c-kohdan idealisoitu aika $360\,\text{s}$ on todellisessa kokeessa liian lyhyt.
 
 ### Yleisiä virheitä
@@ -471,7 +471,7 @@ Q &= 2100\,\text{J/(kg}\cdot\text{K)} \\
 \end{aligned}
 $$
 **Vastaus:** $Q \approx 53{,}9\,\text{kJ}$, kolme merkitsevää numeroa kuten lähtötiedot.
-**Järkevyys:** Jään sulattaminen ($50{,}1\,\text{kJ}$) vie yli kymmenkertaisesti sen energian, joka tarvitaan jään lämmittämiseen ($3{,}78\,\text{kJ}$), vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe.
+**Järkevyys:** Jään sulattaminen ($50{,}1\,\text{kJ}$) vaatii yli kymmenen kertaa niin paljon energiaa kuin jään lämmittäminen ($3{,}78\,\text{kJ}$), vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe.
 
 ### b)
 **Annettu:** $m_\text{v} = 0{,}200\,\text{kg}$, $\Delta T_\text{v} = 24{,}0\,\text{K}$ (lämpötilasta $24{,}0\,{}^\circ\text{C}$ lämpötilaan $0\,{}^\circ\text{C}$), $c_\text{v} = 4190\,\text{J/(kg}\cdot\text{K)}$

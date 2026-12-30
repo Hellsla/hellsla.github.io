@@ -133,7 +133,7 @@
         "**Annettu ja kysytty:** $\\Sigma F = 45\\,\\text{N}$, $m = 15\\,\\text{kg}$; kysytään $a$.",
         "**Periaate ja ratkaisu symbolisesti:** $\\Sigma F = ma$, joten $a = \\dfrac{\\Sigma F}{m}$.",
         "**Sijoitus:** $a = \\dfrac{45\\,\\text{N}}{15\\,\\text{kg}} = 3{,}0\\,\\text{m/s}^2$.",
-        "**Järkevyys:** Kiloon kohdistuu $3\\,\\text{N}$ kutakin kilogrammaa kohti, ja $1\\,\\text{N}/\\text{kg} = 1\\,\\text{m/s}^2$."
+        "**Järkevyys:** Kelkkaan vaikuttaa $3\\,\\text{N}$:n voima kutakin kilogrammaa kohti, ja $1\\,\\text{N}/\\text{kg} = 1\\,\\text{m/s}^2$."
       ]
     },
     {
@@ -198,7 +198,7 @@
         },
         {
           "text": "Kärryt kiihtyvät yhtä paljon, koska kokonaisvoima on sama.",
-          "feedback": "Sama voima ei anna samaa kiihtyvyyttä. Kiihtyvyys riippuu myös massasta, ja kuvassa suorat ovat eri jyrkkiä."
+          "feedback": "Sama voima ei anna samaa kiihtyvyyttä. Kiihtyvyys riippuu myös massasta, ja kuvassa suorat eivät ole yhtä jyrkkiä."
         }
       ],
       "ratkaisu": [
@@ -234,7 +234,7 @@
         },
         {
           "text": "Voimat kumoavat toisensa, joten kumpikaan luistelija ei liiku.",
-          "feedback": "Voimat vaikuttavat eri kappaleisiin, joten ne eivät kumoa toisiaan. Kumpikin luistelija kiihtyy omasta voimastaan."
+          "feedback": "Voimat vaikuttavat eri kappaleisiin, joten ne eivät kumoa toisiaan. Kumpikin luistelija kiihtyy, koska häneen vaikuttaa toisen voima."
         }
       ],
       "ratkaisu": [
@@ -518,7 +518,7 @@
       "ratkaisu": [
         "**Kuvaajan lukeminen:** oikeanpuoleisessa vaiheessa ilmanvastus $\\overline{F}_\\text{v}$ ja paino $\\overline{G}$ ovat yhtä pitkät, ja kiihtyvyys on nolla.",
         "**Periaate:** Nopeus on vakio, joten $\\Sigma\\overline{F} = \\overline{0}$ eli $F_\\text{v} - G = 0$.",
-        "**Päätelmä:** Ilmanvastus on yhtä suuri kuin paino: $F_\\text{v} = G$. Ilmanvastus kasvaa nopeuden mukana, kunnes se saavuttaa painon."
+        "**Päätelmä:** Ilmanvastus on yhtä suuri kuin paino: $F_\\text{v} = G$. Ilmanvastus kasvaa nopeuden mukana, kunnes se on yhtä suuri kuin paino."
       ]
     },
     {
@@ -553,7 +553,7 @@
       ],
       "ratkaisu": [
         "**Kuvaajan lukeminen:** nuolet $\\overline{T}_1$ ja $\\overline{T}_2$ ovat yhtä pitkät, ja $\\overline{T}_2$ on lyhyempi kuin paino $\\overline{G}_2$.",
-        "**Periaate:** Kevyen langan ja kitkattoman väkipyörän jännitysvoima on joka kohdassa sama. Punnuksen liikeyhtälö alas: $G_2 - T_2 = m_2 a$.",
+        "**Periaate:** Kun lanka on kevyt ja väkipyörä kitkaton, langan jännitysvoima on joka kohdassa sama. Punnuksen liikeyhtälö alas: $G_2 - T_2 = m_2 a$.",
         "**Päätelmä:** Koska $a > 0$, $G_2 - T_2 > 0$ eli $T_2 < G_2$, ja $T_2 = T_1$."
       ]
     },
@@ -637,7 +637,7 @@
         "fy4-6",
         "fy4-4"
       ],
-      "nimi": "Laatikon veto kitkalliselle lattialle",
+      "nimi": "Laatikon veto lattialla, jossa on kitkaa",
       "kysymys": "Laatikon massa on $20\\,\\text{kg}$. Sitä vedetään vaakasuoralla voimalla $60\\,\\text{N}$ lattialla, jonka liukukitkakerroin on $0{,}15$. Laske laatikon kiihtyvyys.",
       "answer": 1.528,
       "unit": "m/s²",
@@ -824,7 +824,7 @@
         },
         {
           "value": 516.6,
-          "feedback": "Vähensit kiihtyvyyden. Kiihtyessä ylös tukivoima on painoa suurempi, joten kiihtyvyys lisätään."
+          "feedback": "Vähensit kiihtyvyyden. Hissin kiihtyessä ylös tukivoima on painoa suurempi, joten kiihtyvyys lisätään."
         }
       ],
       "ratkaisu": [
@@ -833,7 +833,7 @@
         "**Periaate:** $\\Sigma F_y = ma_y$, eli $N - mg = ma$.",
         "**Ratkaisu symbolisesti:** $N = m(g + a)$.",
         "**Sijoitus:** $N = 60\\,\\text{kg} \\cdot (9{,}81 + 1{,}2)\\,\\text{m/s}^2 = 660{,}6\\,\\text{N} \\approx 661\\,\\text{N}$.",
-        "**Järkevyys:** Tulos on suurempi kuin paino $588{,}6\\,\\text{N}$, koska hissi kiihtyy ylös. Henkilö tuntuu hetken painavammalta."
+        "**Järkevyys:** Tulos on suurempi kuin paino $588{,}6\\,\\text{N}$, koska hissi kiihtyy ylös. Henkilö tuntee itsensä hetken painavammaksi."
       ]
     },
     {
@@ -886,7 +886,7 @@
       ],
       "figure": "fy4-13/karry-vt-points",
       "nimi": "Kärryn kokonaisvoima mittauspisteistä",
-      "kysymys": "Kuvan pisteet ovat kärryn nopeus ajan funktiona, kun kärry päästetään levosta. Kärryn massa on $0{,}50\\,\\text{kg}$. Määritä kärryyn vaikuttava kokonaisvoima pisteiden perusteella.",
+      "kysymys": "Kuvan pisteissä on kärryn nopeus ajan funktiona, kun kärry päästetään levosta. Kärryn massa on $0{,}50\\,\\text{kg}$. Määritä kärryyn vaikuttava kokonaisvoima pisteiden perusteella.",
       "answer": 0.975,
       "unit": "N",
       "tolerance": 0.06,

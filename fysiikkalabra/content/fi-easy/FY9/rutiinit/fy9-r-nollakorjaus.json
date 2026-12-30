@@ -39,7 +39,7 @@
   "viivain": {
    "tilanne": {
     "kyna": "Viivaimen pää on kulunut, joten asteikko alkaa vasta lukemasta ${{z}}\\,\\text{mm}$. Lyijykynänpätkän alkupää on viivaimen päässä ja loppupää kohdassa ${{x}}\\,\\text{mm}$. Todellinen arvo on lukema miinus nollalukema: $\\ell=x-z$.",
-    "ruuvi": "Viivaimen pää on kulunut, joten asteikko alkaa vasta lukemasta ${{z}}\\,\\text{mm}$. Ruuvin alkupää on viivaimen päässä ja pää kohdassa ${{x}}\\,\\text{mm}$. Todellinen arvo on lukema miinus nollalukema: $\\ell=x-z$.",
+    "ruuvi": "Viivaimen pää on kulunut, joten asteikko alkaa vasta lukemasta ${{z}}\\,\\text{mm}$. Ruuvin alkupää on viivaimen päässä ja loppupää kohdassa ${{x}}\\,\\text{mm}$. Todellinen arvo on lukema miinus nollalukema: $\\ell=x-z$.",
     "tikku": "Viivaimen pää on kulunut, joten asteikko alkaa vasta lukemasta ${{z}}\\,\\text{mm}$. Askartelutikun alkupää on viivaimen päässä ja loppupää kohdassa ${{x}}\\,\\text{mm}$. Todellinen arvo on lukema miinus nollalukema: $\\ell=x-z$."
    },
    "kysymys": "Laske kappaleen todellinen pituus yksikössä $\\text{mm}$.",

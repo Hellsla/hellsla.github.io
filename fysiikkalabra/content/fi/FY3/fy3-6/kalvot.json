@@ -167,7 +167,7 @@
    "box": "Ajattele",
    "left": [
     {
-     "p": "Vertaa kattiloita B ja C kattilaan A. Montako kertaa enemmän energiaa veteen pitää siirtää?",
+     "p": "Vertaa kattiloita B ja C kattilaan A. Kuinka moninkertainen energia veteen pitää siirtää?",
      "f": false
     },
     {
@@ -319,7 +319,7 @@
      "f": false
     },
     {
-     "p": "**A.** Kylmää vettä on kolme kertaa enemmän, joten sen lämpötila muuttuu vähemmän."
+     "p": "**A.** Kylmää vettä on kolminkertainen määrä, joten sen lämpötila muuttuu vähemmän."
     }
    ],
    "right": [

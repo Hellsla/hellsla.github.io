@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 30648554e3fd6a55
+CONTENT-HASH: 78c855e9b5f7bfdc
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-5/exercises/exercises.json:333 — "murtoviiva" on selkosuomessa vaikea sana — "... pisteet yhdistävän murtoviivan (peräkkäisten suorien janojen) alle."
+None.
 
 ## Checked
-- Delta: työn määritelmä taulukkoaineistolle on nyt täsmällisempi.
-- "Taulukon lukeminen" vastaa aineiston muotoa; "naru" ja "sisäenergia ei muutu" selkeyttävät.
-- Kuvakaappauksia ei avattu.
+Tehtävien L1-06, L2-06, L2-07 ja ratkaisujen sanamuutokset.

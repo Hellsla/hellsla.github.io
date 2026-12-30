@@ -6,7 +6,7 @@
 ### b)
 **Perustelu:** Työ on $(s, F)$-kuvaajan ja vaaka-akselin väliin jäävä pinta-ala. Välillä $0$–$3{,}0\,\text{m}$ se on suorakulmio $40\,\text{N} \cdot 3{,}0\,\text{m} = 120\,\text{J}$ ja välillä $3{,}0$–$5{,}0\,\text{m}$ kolmio $\tfrac{1}{2} \cdot 2{,}0\,\text{m} \cdot 40\,\text{N} = 40\,\text{J}$. Työ on yhteensä $160\,\text{J}$.
 
-Vaihtoehto $200\,\text{J}$ syntyy, jos voimaa $40\,\text{N}$ pidetään vakiona koko matkalla, $120\,\text{J}$ jättää kolmion pois ja $100\,\text{J}$ kertoo matkan alku- ja loppuvoiman keskiarvolla $20\,\text{N}$, vaikka voima ei pienene tasaisesti koko matkalla.
+Vaihtoehto $200\,\text{J}$ syntyy, jos voimaa $40\,\text{N}$ pidetään vakiona koko matkalla, ja $120\,\text{J}$, jos kolmio jätetään pois. Vaihtoehto $100\,\text{J}$ syntyy, jos matka kerrotaan alku- ja loppuvoiman keskiarvolla $20\,\text{N}$, vaikka voima ei pienene tasaisesti koko matkalla.
 
 ### c)
 **Perustelu:** Yön aikana lusikat ovat asettuneet lämpötasapainoon huoneen kanssa, joten niiden lämpötila on sama. Lämmin käsi luovuttaa lämpöä kumpaankin, mutta metalli johtaa lämpöä paljon paremmin kuin puu ja vie sitä kädestä nopeammin pois.
@@ -14,10 +14,10 @@ Vaihtoehto $200\,\text{J}$ syntyy, jos voimaa $40\,\text{N}$ pidetään vakiona 
 Iho jäähtyy, ja metalli tuntuu kylmältä. Kylmä ei ole ainetta, joka siirtyisi. Ominaislämpökapasiteetti ei yksin selitä tuntemusta, ja metallin ominaislämpökapasiteetti massaa kohti on itse asiassa pienempi kuin puun.
 
 ### d)
-**Perustelu:** Hydrostaattinen paine on $p = \rho g h$, joten $$\begin{aligned} h &= \dfrac{p}{\rho g} \\ &= \dfrac{101\,000\,\text{Pa}}{1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \\ &\approx 10\,\text{m} \end{aligned}$$. Vaihtoehto $1\,\text{m}$ on kymmenen kertaa liian pieni: metrin vesipatsaan paine on vain noin $9{,}8\,\text{kPa}$.
+**Perustelu:** Hydrostaattinen paine on $p = \rho g h$, joten $$\begin{aligned} h &= \dfrac{p}{\rho g} \\ &= \dfrac{101\,000\,\text{Pa}}{1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \\ &\approx 10\,\text{m} \end{aligned}$$. Vaihtoehto $1\,\text{m}$ on vain kymmenesosa oikeasta syvyydestä: metrin vesipatsaan paine on vain noin $9{,}8\,\text{kPa}$.
 
 ### e)
-**Perustelu:** Sisäenergian muutos on $\Delta U = Q + W$, missä $W$ on kaasuun tehty työ. Lämpöä ei siirry, joten $Q = 0$, mutta mäntä tekee ilmaan työtä, joten $W > 0$ ja sisäenergia kasvaa. Siksi ilman lämpötila nousee, kuten pyörän pumppu lämpenee. Vastaus ”sisäenergia ei muutu” unohtaa, että energiaa voi siirtyä myös työnä.
+**Perustelu:** Sisäenergian muutos on $\Delta U = Q + W$, missä $W$ on kaasuun tehty työ. Lämpöä ei siirry, joten $Q = 0$, mutta mäntä tekee ilmaan työtä, joten $W > 0$ ja sisäenergia kasvaa. Siksi ilman lämpötila nousee, kuten pyöräpumppu lämpenee. Jos vastaa, että sisäenergia ei muutu, unohtaa, että energiaa voi siirtyä myös työnä.
 
 ### f)
 **Perustelu:** Lämpötilan muutos on $\Delta T = \dfrac{Q}{cm}$: kun $Q$ ja $m$ ovat samat, pienimmän ominaislämpökapasiteetin aine lämpenee eniten. Esimerkiksi lämpömäärä $1{,}0\,\text{kJ}$ lämmittää kilogramman alumiinia noin $1{,}1\,\text{K}$, kuparia noin $2{,}6\,\text{K}$ ja lyijyä noin $7{,}7\,\text{K}$. Järjestys on alumiini, kupari, lyijy. Käänteinen järjestys syntyy, jos ajatellaan, että suuri ominaislämpökapasiteetti tarkoittaa nopeaa lämpenemistä. Tilavuuksia ei tarvita, koska massat ovat samat.
@@ -179,7 +179,7 @@ $\Delta h = 30{,}12\,\text{cm} - 25{,}0\,\text{cm} \approx 5{,}1\,\text{cm}$
 
 $W_\text{k} = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
 **Vastaus:** Ilma tekee työn $W_\text{k} \approx 27\,\text{J}$, kaksi merkitsevää numeroa, kuten männän nousussa.
-**Järkevyys:** Työstä noin $6\,\text{J}$ nostaa mäntää ja punnusta ($117{,}7\,\text{N} \cdot 0{,}0512\,\text{m}$) ja noin $21\,\text{J}$ työntää ulkoilmaa pois tieltä. Pieni sylinteri tekee pienen työn.
+**Järkevyys:** Työstä noin $6\,\text{J}$ nostaa mäntää ja punnusta ($117{,}7\,\text{N} \cdot 0{,}0512\,\text{m}$) ja noin $21\,\text{J}$ työntää ulkoilmaa pois tieltä. Työ on pieni, koska sylinteri on pieni.
 
 ### d)
 **Annettu:** $Q = 93\,\text{J}$ ja ilman tekemä työ $26{,}7\,\text{J}$ (kohta c)
@@ -213,7 +213,7 @@ $Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{k
 
 $Q = 20{,}06\,\text{kJ} + 399{,}6\,\text{kJ} + 502{,}8\,\text{kJ} \approx 922\,\text{kJ}$
 **Vastaus:** Lumi ja vesi saavat energiaa $922\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
-**Järkevyys:** Sulaminen vie lähes yhtä paljon energiaa kuin veden lämmittäminen nollasta kiehuvaksi, mikä sopii siihen, että $333\,\tfrac{\text{kJ}}{\text{kg}}$ on lähes yhtä suuri kuin $419\,\tfrac{\text{kJ}}{\text{kg}}$ sadan asteen lämpenemiseen.
+**Järkevyys:** Sulaminen vie lähes yhtä paljon energiaa kuin veden lämmittäminen nollasta kiehuvaksi: sulamiseen tarvitaan $333\,\tfrac{\text{kJ}}{\text{kg}}$ ja sadan asteen lämpenemiseen $419\,\tfrac{\text{kJ}}{\text{kg}}$.
 
 ### b)
 **Annettu:** $Q = 922\,\text{kJ}$, kaasusäiliön lukemat $352\,\text{g}$ ja $310\,\text{g}$, lämpöarvo $H = 46\,\tfrac{\text{MJ}}{\text{kg}}$
@@ -402,7 +402,7 @@ Hiukkasten keskimääräinen liike-energia ja siksi lämpötila eivät muutu. Ni
 **Sijoitus:** $k = \dfrac{42{,}9\,{}^\circ\text{C} - 11{,}2\,{}^\circ\text{C}}{240\,\text{s}} \approx 0{,}132\,\tfrac{\text{K}}{\text{s}}$
 
 $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0{,}500\,\text{kg} \cdot 0{,}132\,\tfrac{\text{K}}{\text{s}} \approx 277\,\text{W}$
-**Vastaus:** Vastus luovuttaa veteen energiaa noin teholla $280\,\text{W}$. Kaksi merkitsevää numeroa, koska suoralta luettu lämpötilaero tunnetaan noin puolen asteen tarkkuudella.
+**Vastaus:** Vastus luovuttaa veteen energiaa teholla, joka on noin $280\,\text{W}$. Kaksi merkitsevää numeroa, koska suoralta luettu lämpötilaero tunnetaan noin puolen asteen tarkkuudella.
 **Järkevyys:** Vesi lämpenee noin $8\,{}^\circ\text{C}$ minuutissa. Puolen kilogramman vesimäärään se vaatii noin $4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 0{,}5\,\text{kg} \cdot 8\,\text{K} \approx 17\,\text{kJ}$ minuutissa eli noin $280\,\text{W}$, mikä on tavallisen uppokuumentimen luokkaa.
 
 ### d)
@@ -422,13 +422,13 @@ $s = \dfrac{126\,300\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\te
 **Periaate:** Verrataan tulosta taulukkoarvoon ja käydään läpi, miten kukin mallin oletus poikkeaa todellisuudesta ja mihin suuntaan se muuttaa tulosta.
 **Mallivastaus:** Tulos $316\,\tfrac{\text{kJ}}{\text{kg}}$ on noin $5\,\%$ pienempi kuin taulukkoarvo $333\,\tfrac{\text{kJ}}{\text{kg}}$. Ero selittyy useilla virhelähteillä, jotka kaikki pienentävät tulosta:
 
-- Sulamisen aikana $0\,{}^\circ\text{C}$:n seos sai lämpöä myös $21\,{}^\circ\text{C}$:n huoneilmasta. Sulamiseen kului siis enemmän energiaa kuin $P\,\Delta t$, joten sulaminen loppui aiemmin ja tulos jää liian pieneksi.
+- Sulamisen aikana $0\,{}^\circ\text{C}$:n seos sai lämpöä myös $21\,{}^\circ\text{C}$:n huoneilmasta. Jää sai siis enemmän energiaa kuin $P\,\Delta t$, joten se suli nopeammin kuin pelkän vastuksen energialla ja tulos jää liian pieneksi.
 - Lämpenemisvaiheessa osa vastuksen energiasta lämmitti astiaa ja vastusta, ja yli $21\,{}^\circ\text{C}$:n vesi luovutti lämpöä huoneeseen. Vesi lämpeni siksi hitaammin kuin vastuksen teho edellyttäisi, ja kulmakertoimesta saatu teho on todellista pienempi.
 - Jos murskatussa jäässä oli sulamisvettä, jäätä oli vähemmän kuin punnittiin, ja tulos jää liian pieneksi. Koska virhelähteet vaikuttavat samaan suuntaan, ne sopivat havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Tulosta parantaisivat esimerkiksi astian kansi, astian parempi eristäminen ja jään kuivaaminen ennen punnitusta.
 
 ### Yleisiä virheitä
 - Kohdassa c käytetään vain jään tai vain alkuperäisen veden massaa, vaikka lämpenemisvaiheessa lämpenee koko $0{,}500\,\text{kg}$ vettä.
-- Kulmakertoimessa minuutteja ei muuteta sekunneiksi, jolloin teho on $60$ kertaa liian suuri.
+- Kulmakertoimessa minuutteja ei muuteta sekunneiksi, jolloin teho on $60$-kertainen oikeaan verrattuna.
 - Sulamisajaksi luetaan hetki, jolloin viimeinen nollan lähellä oleva piste on mitattu, tai siirtymävaiheen piste $7\,\text{min}$ otetaan mukaan vaakasuoraan tai nousevaan suoraan.
 - Kohdassa e virhelähteet luetellaan kertomatta, kumpaan suuntaan ne vaikuttavat.
 

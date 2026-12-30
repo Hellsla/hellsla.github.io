@@ -51,7 +51,7 @@
      "p": "**D:** kiehuminen kestää noin seitsemän kertaa niin kauan kuin sulaminen: hiukkaset irrotetaan kokonaan toisistaan."
     }
    ],
-   "notes": "Jokainen valitsee ja perustelee hiukkasten avulla ennen paljastusta. Oletus: kuumentimen energia siirtyy kokonaan aineeseen. Kaikki kuumentimen energia siirtyy aineeseen.",
+   "notes": "Jokainen valitsee ja perustelee hiukkasten avulla ennen paljastusta. Oletus: kuumentimen energia siirtyy kokonaan aineeseen.",
    "layout": "pick"
   },
   {
@@ -401,7 +401,7 @@
      "f": "g1"
     },
     {
-     "p": "Vuorella vesi kiehuu alle $100\\,{}^\\circ\\text{C}$:ssa.",
+     "p": "Vuorella vesi kiehuu alle $100\\,{}^\\circ\\text{C}$:n lämpötilassa.",
      "f": "g2"
     },
     {

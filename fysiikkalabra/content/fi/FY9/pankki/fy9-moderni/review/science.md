@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 7ea1aeb8384eccee
+CONTENT-HASH: f7bfd484bd0a5bf3
 
-Delta review 2026-12-24 against #2039 (8255b78357): the thickness symbol in the exponent of the concrete wall task (fi, en, fi-easy); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,6 @@ None.
 None.
 
 ## Checked
-- Shield task: the exponent is now d/d₁⸝₂ with d the wall thickness, as in the unit and beside d₁⸝₂. 80 µSv/h · (1/2)^(15/5.0) = 10 µSv/h. d is not defined in words, but the next sentence computes d/d₁⸝₂ = 15 cm / 5.0 cm, so it cannot be misread. No x is left in the task.
-- Same change in all three languages.
+- Changed photon, level and decay sentences checked; 2.55 eV = 486 nm is cyan, so the new Finnish colour name is right.
+- All changed sentences of the bank read old against new in the changed languages.
+- Round 2: p-13 names the 486 nm line cyan in all three languages; p-25 about a million times the energy of a chemical reaction: right.
