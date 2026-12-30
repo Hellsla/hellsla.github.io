@@ -11,7 +11,7 @@
 ### Paristo ja akku
 Paristossa ja akussa kemiallinen reaktio pitää napojen välillä lähdejännitteen $E$ (luku *Lähdejännite ja sisäinen resistanssi*), ja kun piiri suljetaan, kemiallista energiaa muuttuu sähköenergiaksi. **Paristo** on kertakäyttöinen: kun sen aineet ovat reagoineet, reaktiota ei voi turvallisesti kääntää. **Akku** on ladattava: ulkoinen jännitelähde voi ajaa sen reaktion takaisin, jolloin akkuun varastoituu taas kemiallista energiaa. Puhelimissa, kannettavissa tietokoneissa ja sähköautoissa on yleensä litiumioniakku, auton käynnistysakkuna lyijyakku.
 
-Akku ei varastoi sähkövarausta. Se on sähköisesti neutraali sekä täynnä että tyhjänä: purkautuessaan se vain siirtää varauksia piirin ympäri, ja jokainen varaus, joka lähtee plusnavasta, palaa miinusnapaan. Ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan ja akun sisällä miinusnavalta plusnavalle.
+Akku ei varastoi sähkövarausta. Se on sähköisesti neutraali sekä täynnä että tyhjänä: purkautuessaan se vain siirtää varauksia piirin ympäri, ja jokainen varaus, joka lähtee plusnavasta, palaa miinusnapaan. Ulkoisessa piirissä virta kulkee plusnavalta miinusnavalle ja akun sisällä miinusnavalta plusnavalle.
 
 ```pysahdy
 Mitä akussa muuttuu, kun se ladataan? Muuttuuko sen kokonaisvaraus?
@@ -241,7 +241,7 @@ U = E + R_\text{s} I
 ```
 missä $U$ on akun napojen välinen jännite (V). Latauksessa napajännite on suurempi kuin lähdejännite, purkautuessa pienempi, $U = E - R_\text{s} I$.
 
-Kuvaajassa latauspiirin silmukka on kierretty, kun $U_\text{lat} = 4{,}5\,\text{V}$, $R = 0{,}40\,\Omega$, $E = 3{,}40\,\text{V}$ ja $R_\text{s} = 0{,}10\,\Omega$, jolloin latausvirta on $2{,}2\,\text{A}$. Laturin nousu $4{,}5\,\text{V}$ on yhtä suuri kuin laskujen $0{,}88\,\text{V}$, $0{,}22\,\text{V}$ ja $3{,}40\,\text{V}$ summa. Akun plusnavan potentiaali $3{,}62\,\text{V}$ on napajännite.
+Kuvaajassa latauspiirin silmukka on kierretty, kun $U_\text{lat} = 4{,}5\,\text{V}$, $R = 0{,}40\,\Omega$, $E = 3{,}40\,\text{V}$ ja $R_\text{s} = 0{,}10\,\Omega$, jolloin latausvirta on $2{,}2\,\text{A}$. Potentiaalin nousu laturissa, $4{,}5\,\text{V}$, on yhtä suuri kuin laskujen $0{,}88\,\text{V}$, $0{,}22\,\text{V}$ ja $3{,}40\,\text{V}$ summa. Akun plusnavan potentiaali $3{,}62\,\text{V}$ on napajännite.
 
 <svg data-fig="potentiaali" viewBox="0 0 600 372" role="img" aria-label="Potentiaalikuvaaja, pystyakseli mittakaavassa, vaaka-akseli kaavamainen: latauspiirin silmukka kierretään laturin miinusnavasta A laturin, vastuksen R ja akun kautta takaisin A:han, kun laturin jännite on 4,5 V, R = 0,40 ohmia, akun lähdejännite 3,40 V ja sisäinen resistanssi 0,10 ohmia, jolloin virta on 2,2 A. Laturissa potentiaali nousee 4,5 volttia. Vastuksessa R se laskee 0,88 V ja on akun plusnavassa B 3,62 V, mikä on napajännite. Akun sisäisessä resistanssissa se laskee 0,22 V arvoon 3,40 V kohdassa C ja akun lähdejännitteen kohdalla 3,40 V nollaan. Virta kulkee akun läpi plusnavalta miinusnavalle, joten potentiaali laskee akussa." style="max-width:100%;font-size:24px">
   <line x1="96" y1="245.5" x2="500" y2="245.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -300,13 +300,13 @@ Kuvaajassa latauspiirin silmukka on kierretty, kun $U_\text{lat} = 4{,}5\,\text{
 </svg>
 
 ### Energia latauksessa
-Laturin teho on $P = U_\text{lat} I$ (luku *Sähköteho ja vastuksen lämpeneminen*), joten vakiojännitteinen laturi antaa energian $W_\text{lat} = U_\text{lat} Q$, kun akun läpi kulkee varaus $Q$. Akkuun varastoituu kemiallisena energiana vain lähdejännitteen osuus, ja loput muuttuvat resistanssien $R$ ja $R_\text{s}$ sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Latauksen hyötysuhde on
+Laturin teho on $P = U_\text{lat} I$ (luku *Sähköteho ja vastuksen lämpeneminen*), joten vakiojännitteinen laturi antaa energian $W_\text{lat} = U_\text{lat} Q$, kun akun läpi kulkee varaus $Q$. Akkuun varastoituu kemiallisena energiana vain lähdejännitettä vastaava osa tästä energiasta, ja loput muuttuvat resistanssien $R$ ja $R_\text{s}$ sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Latauksen hyötysuhde on
 ```kaavat
 hyötysuhde :: \eta = \frac{W_\text{akku}}{W_\text{lat}}
 ```
 missä $W_\text{akku}$ on akkuun kemiallisena energiana varastoitunut energia (Wh) ja $W_\text{lat}$ laturin antama energia (Wh).
 
-Hyötysuhde on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei päädy määriteltyyn hyödylliseen käyttötarkoitukseen. Latauksessa näin käy aina, koska virta lämmittää resistansseja $R$ ja $R_\text{s}$. Kuvassa akku, jonka kapasiteetti on $2{,}0\,\text{Ah}$, ladataan tyhjästä täyteen $4{,}5\,\text{V}$:n laturilla. Latauksen aikana akun lähdejännite kasvaa arvosta $3{,}40\,\text{V}$ arvoon $4{,}20\,\text{V}$ eli on keskimäärin $3{,}8\,\text{V}$. Laturi antaa $9{,}0\,\text{Wh}$, ja akkuun varastoituu $7{,}6\,\text{Wh}$, joten hyötysuhde on noin $84\,\%$. Mitä suurempi laturin jännite on akun lähdejännitteeseen verrattuna, sitä suurempi on virta ja sitä nopeampi lataus, mutta sitä suurempi osa energiasta muuttuu sisäenergiaksi.
+Hyötysuhde on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei päädy siihen, mihin sitä halutaan käyttää. Latauksessa näin käy aina, koska virta lämmittää resistansseja $R$ ja $R_\text{s}$. Kuvassa akku, jonka kapasiteetti on $2{,}0\,\text{Ah}$, ladataan tyhjästä täyteen $4{,}5\,\text{V}$:n laturilla. Latauksen aikana akun lähdejännite kasvaa arvosta $3{,}40\,\text{V}$ arvoon $4{,}20\,\text{V}$ eli on keskimäärin $3{,}8\,\text{V}$. Laturi antaa $9{,}0\,\text{Wh}$, ja akkuun varastoituu $7{,}6\,\text{Wh}$, joten hyötysuhde on noin $84\,\%$. Mitä suurempi laturin jännite on akun lähdejännitteeseen verrattuna, sitä suurempi on virta ja sitä nopeampi lataus, mutta sitä suurempi osa energiasta muuttuu sisäenergiaksi.
 
 <svg data-fig="energia" viewBox="0 0 600 340" role="img" aria-label="Energiavirtakaavio mittakaavassa: nuolten leveys on verrannollinen energiaan. Laturi antaa täydessä latauksessa tyhjästä täyteen 9,0 Wh energiaa, kun laturin jännite on 4,5 V ja akun kapasiteetti 2,0 Ah. Siitä 7,6 Wh varastoituu akkuun kemialliseksi energiaksi ja jatkaa nuolena oikealle. Alaspäin erkanee kaksi kapeaa nuolta: 1,1 Wh muuttuu laturin ja johtojen sisäenergiaksi ja 0,3 Wh akun sisäenergiaksi, ja ne siirtyvät lämpönä ympäristöön." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-9-energia.webp" x="1.2" y="2.5" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -368,7 +368,7 @@ Kysytään latausvirtaa $I$ ja napajännitettä $U$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Laturin puolelta laskettuna napajännite on $4{,}20\,\text{V} - 0{,}15\,\Omega \cdot 2{,}0\,\text{A} = 3{,}90\,\text{V}$, sama tulos. Napajännite on lähdejännitteen ja laturin jännitteen välissä, kuten latauksessa pitääkin. Jos lähdejännite jätettäisiin pois, virraksi tulisi $16{,}8\,\text{A}$, mikä on yli kahdeksan kertaa liikaa.
+**Järkevyys.** Laturin puolelta laskettuna napajännite on $4{,}20\,\text{V} - 0{,}15\,\Omega \cdot 2{,}0\,\text{A} = 3{,}90\,\text{V}$, sama tulos. Napajännite on lähdejännitteen ja laturin jännitteen välissä, kuten latauksessa pitääkin. Jos lähdejännite jätettäisiin pois, virraksi tulisi $16{,}8\,\text{A}$, mikä on yli kahdeksankertainen oikeaan arvoon verrattuna.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että akkuun ladataan sähkövarausta ja että tyhjästä akusta varaus on loppunut. Akku on kuitenkin sähköisesti neutraali koko ajan. Ladattaessa siihen varastoituu kemiallista energiaa, ja kapasiteetti kertoo, kuinka suuri varaus akun läpi voi kulkea, kun se purkautuu.

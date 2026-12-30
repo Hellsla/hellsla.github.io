@@ -12,7 +12,7 @@
       "id": "fy6-6-L1-02",
       "level": 1,
       "core": true,
-      "text": "The resistance of a resistor is $47\\,\\Omega$, and a current of $0.20\\,\\text{A}$ flows through it. How large a power is transformed into internal energy in the resistor?",
+      "text": "The resistance of a resistor is $47\\,\\Omega$, and a current of $0.20\\,\\text{A}$ flows through it. At what power is electrical energy transformed into internal energy in the resistor?",
       "answer": 1.88,
       "unit": "W",
       "tolerance": 0.02,
@@ -402,7 +402,7 @@
     {
       "id": "fy6-6-L3-05",
       "level": 3,
-      "text": "During renovation a heater of $2.0\\,\\text{kW}$ and $230\\,\\text{V}$ is connected to a socket with a $50\\,\\text{m}$ extension cord that is completely coiled on a reel. The table gives the total resistance of the conductors of two cord types (the outgoing conductor and the return conductor). The heater and the extension cord are in series, the voltage of the socket is $230\\,\\text{V}$, and the resistance of the heater is the same as at the rated values.\n\na) Calculate the resistance of the heater and the current when the thin cord is used.\n\nb) How large a power is transformed into internal energy in the thin cord? Calculate the same for the thick cord.\n\nc) Explain why the thin coiled cord warms up much more than the thick one, although the current through the heater is almost the same with both cords.\n\nEnter in the box the power of the thin cord in part b).",
+      "text": "During renovation a heater of $2.0\\,\\text{kW}$ and $230\\,\\text{V}$ is connected to a socket with a $50\\,\\text{m}$ extension cord that is completely coiled on a reel. The table gives the total resistance of the conductors of two cord types (the outgoing conductor and the return conductor). The heater and the extension cord are in series, the voltage of the socket is $230\\,\\text{V}$, and the resistance of the heater is the same as at the rated values.\n\na) Calculate the resistance of the heater and the current when the thin cord is used.\n\nb) At what power is electrical energy transformed into internal energy in the thin cord? Calculate the same for the thick cord.\n\nc) Explain why the thin coiled cord warms up much more than the thick one, although the current through the heater is almost the same with both cords.\n\nEnter in the box the power of the thin cord in part b).",
       "kind": [
         "data",
         "model",

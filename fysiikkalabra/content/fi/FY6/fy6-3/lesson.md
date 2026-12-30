@@ -142,7 +142,7 @@ Saman aineen tasapaksun johtimen resistanssi on suoraan verrannollinen johtimen 
 ```kaavat
 johtimen resistanssi :: R = \rho \frac{l}{A}
 ```
-missä $R$ on johtimen resistanssi ($\Omega$), $l$ pituus ($\text{m}$), $A$ poikkipinta-ala ($\text{m}^2$) ja $\rho$ aineen **resistiivisyys** ($\Omega\cdot\text{m}$). Kaksi kertaa pidempi lanka on kuin kaksi lankaa peräkkäin, joten resistanssi kaksinkertaistuu. Lanka, jonka poikkipinta-ala on kaksinkertainen, on kuin kaksi lankaa rinnakkain, joten virta pääsee kulkemaan kahta reittiä ja resistanssi puolittuu. Poikkipinta-ala ilmoitetaan usein neliömillimetreinä, ja $1\,\text{mm}^2 = (10^{-3}\,\text{m})^2 = 10^{-6}\,\text{m}^2$.
+missä $R$ on johtimen resistanssi ($\Omega$), $l$ pituus ($\text{m}$), $A$ poikkipinta-ala ($\text{m}^2$) ja $\rho$ aineen **resistiivisyys** ($\Omega\cdot\text{m}$). Kaksi kertaa niin pitkä lanka on kuin kaksi lankaa peräkkäin, joten resistanssi kaksinkertaistuu. Lanka, jonka poikkipinta-ala on kaksinkertainen, on kuin kaksi lankaa rinnakkain, joten virta pääsee kulkemaan kahta reittiä ja resistanssi puolittuu. Poikkipinta-ala ilmoitetaan usein neliömillimetreinä, ja $1\,\text{mm}^2 = (10^{-3}\,\text{m})^2 = 10^{-6}\,\text{m}^2$.
 
 <svg data-fig="wire" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva kolmesta saman aineen langasta, pituudet mittakaavassa. Ylimpänä lanka, jonka pituus on l ja poikkipinta-ala A, ja sen resistanssi on R. Keskellä kaksi kertaa pidempi lanka, jonka poikkipinta-ala on sama: resistanssi on 2R. Alimpana yhtä pitkä lanka, jonka poikkipinta-ala on kaksinkertainen: resistanssi on puolet eli R jaettuna kahdella. Poikkipinta on korostettu oranssilla langan vasemmassa päässä." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="fy63-cu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc078"/><stop offset="0.4" stop-color="#b8622d"/><stop offset="1" stop-color="#b8622d"/></linearGradient></defs>
@@ -253,7 +253,7 @@ l &= \frac{R A}{\rho} \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Yksi metri tätä lankaa on $$\begin{aligned} &5{,}0 \cdot 10^{-7}\,\Omega\cdot\text{m} \cdot 1{,}0\,\text{m} \\ &: (0{,}20 \cdot 10^{-6}\,\text{m}^2) \\ &= 2{,}5\,\Omega \end{aligned}$$, joten $12\,\Omega$ vaatii vajaat viisi metriä: $12\,\Omega : 2{,}5\,\Omega = 4{,}8$. Yksiköt menevät oikein: $\Omega \cdot \text{m}^2 : (\Omega\cdot\text{m}) = \text{m}$. Valmis vastus päästäisi jännitteellä $6{,}0\,\text{V}$ läpi virran $6{,}0\,\text{V} : 12\,\Omega = 0{,}50\,\text{A}$.
+**Järkevyys.** Metrin pituisen langan resistanssi on $$\begin{aligned} &5{,}0 \cdot 10^{-7}\,\Omega\cdot\text{m} \cdot 1{,}0\,\text{m} \\ &: (0{,}20 \cdot 10^{-6}\,\text{m}^2) \\ &= 2{,}5\,\Omega \end{aligned}$$, joten $12\,\Omega$ vaatii vajaat viisi metriä: $12\,\Omega : 2{,}5\,\Omega = 4{,}8$. Yksiköt menevät oikein: $\Omega \cdot \text{m}^2 : (\Omega\cdot\text{m}) = \text{m}$. Valmis vastus päästäisi jännitteellä $6{,}0\,\text{V}$ läpi virran $6{,}0\,\text{V} : 12\,\Omega = 0{,}50\,\text{A}$.
 
 ## Yleinen virhekäsitys
 Moni päättelee kaavasta $R = U : I$, että resistanssi kasvaa, kun jännite kasvaa. Ohmisen vastuksen resistanssi pysyy kuitenkin likimain vakiona, kun lämpötila ja muut olosuhteet pysyvät samoina. Tällöin virta on suoraan verrannollinen jännitteeseen: kun jännite kaksinkertaistuu, myös virta kaksinkertaistuu, ja suhde pysyy samana. Resistanssi riippuu johtimen aineesta, pituudesta, paksuudesta ja lämpötilasta. Hehkulampun resistanssi kasvaa jännitteen mukana vain siksi, että suurempi virta kuumentaa lankaa.

@@ -70,7 +70,7 @@ Virran suunnaksi on sovittu suunta, johon positiivinen varaus liikkuisi: ulkoise
 </svg>
 
 ### Kytkentäkaavio
-Virtapiiri piirretään **kytkentäkaaviona**, jossa jokaisella komponentilla on oma piirrosmerkkinsä. Paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa. Lamppu on ympyrä, jonka sisällä on risti, ja vastus on suorakulmio. Mittarit piirretään ympyröinä, joiden sisällä on mittarin kirjain: ampeerimittari $\text{A}$ ja volttimittari $\text{V}$. Johtimet piirretään suorina vaakasuorina ja pystysuorina viivoina. Kahden johtimen liitoskohta merkitään pisteellä.
+Virtapiiri piirretään **kytkentäkaaviona**, jossa jokaisella komponentilla on oma piirrosmerkkinsä. Paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa. Lamppu on ympyrä, jonka sisällä on risti, ja vastus on suorakulmio. Mittarit piirretään ympyröinä, joiden sisällä on mittarin kirjain: virtamittari eli ampeerimittari $\text{A}$ ja jännitemittari eli volttimittari $\text{V}$. Johtimet piirretään suorina vaakasuorina ja pystysuorina viivoina. Kahden johtimen liitoskohta merkitään pisteellä.
 
 <svg data-fig="symbolit" viewBox="0 0 600 390" role="img" aria-label="Kytkentäkaavion piirrosmerkit kahdessa sarakkeessa. Vasemmalla ylhäältä alas: paristo, jossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa; lamppu, ympyrä jonka sisällä on risti; vastus, suorakulmio; ampeerimittari, ympyrä jonka sisällä on A. Oikealla: avoin kytkin, jonka vipu on nostettu irti, suljettu kytkin, jonka vipu on kosketuksissa, johdin, liitoskohta pisteenä ja volttimittari, ympyrä jonka sisällä on V." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-1-symbolit.webp" x="0" y="1.2" width="600" height="398.8" preserveAspectRatio="none"/>
@@ -89,7 +89,7 @@ Virtapiiri piirretään **kytkentäkaaviona**, jossa jokaisella komponentilla on
   <foreignObject x="416" y="341.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{volttimittari}$</div></foreignObject>
 </svg>
 
-Kaavio näyttää, mitkä komponentit on kytketty toisiinsa, ei sitä, miltä laitteet näyttävät tai kuinka pitkiä johdot ovat. Samasta virtapiiristä voi siksi piirtää monta oikean näköistä kaaviota. Tärkeää on, että virta kulkee kaaviossa samojen komponenttien kautta samassa järjestyksessä kuin todellisessa piirissä. Virran suunta merkitään johtimen viereen nuolella plusnavasta miinusnapaan.
+Kaavio näyttää, mitkä komponentit on kytketty toisiinsa, ei sitä, miltä laitteet näyttävät tai kuinka pitkiä johdot ovat. Samasta virtapiiristä voi siksi piirtää monta erinäköistä kaaviota, jotka kaikki ovat oikein. Tärkeää on, että virta kulkee kaaviossa samojen komponenttien kautta samassa järjestyksessä kuin todellisessa piirissä. Virran suunta merkitään johtimen viereen nuolella plusnavasta miinusnapaan.
 
 <svg data-fig="kaavio" viewBox="0 0 600 320" role="img" aria-label="Kuvan 2 virtapiiri kytkentäkaaviona. Suorakulmion muotoinen silmukka. Alareunassa vasemmalla kaksi paristokennoa peräkkäin, pitkä viiva eli plusnapa oikealla. Alareunassa oikealla suljettu kytkin, yläreunan keskellä lamppu, ympyrä jossa on risti. Violetti nuoli oikean reunan vieressä osoittaa ylöspäin ja on merkitty I: virta kulkee plusnavasta kytkimen ja lampun kautta miinusnapaan." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-1-kaavio.webp" x="10.8" y="9.6" width="576.9" height="319.7" preserveAspectRatio="none"/>
@@ -148,7 +148,7 @@ missä $U$ on jännite ($\text{V}$), $E$ siirtynyt energia ($\text{J}$) ja $Q$ v
 </svg>
 
 ```pysahdy
-Kaksi paristoa, $1{,}5\,\text{V}$ ja $3{,}0\,\text{V}$, siirtävät kumpikin saman varauksen lamppuun. Kumpi siirtää enemmän energiaa ja kuinka monta kertaa enemmän?
+Kaksi paristoa, $1{,}5\,\text{V}$ ja $3{,}0\,\text{V}$, siirtävät kumpikin saman varauksen lamppuun. Kumpi siirtää enemmän energiaa, ja kuinka moninkertaisen energian se siirtää toiseen verrattuna?
 ---
 Kaavasta $U = E : Q$ saadaan $E = UQ$. Kun $Q$ on sama, energia on verrannollinen jännitteeseen, joten $3{,}0\,\text{V}$:n paristo siirtää kaksinkertaisen energian.
 ```

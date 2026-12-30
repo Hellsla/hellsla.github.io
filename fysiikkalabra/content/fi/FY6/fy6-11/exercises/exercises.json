@@ -94,8 +94,8 @@
           "feedback": "Voima on $\\overline{F} = q\\overline{E}$, joten negatiivisella varauksella voima on kentän suuntaa vastaan. Vain positiiviseen varaukseen voima osoittaa kentän suuntaan."
         },
         {
-          "text": "Oikealle, koska negatiivinen hiukkanen vetäytyy kohti negatiivista levyä, joka on oikealla.",
-          "feedback": "Samanmerkkiset varaukset hylkivät toisiaan. Negatiivinen hiukkanen hylkiytyy negatiiviselta levyltä ja vetäytyy positiiviselle levylle, joka on kentän lähtöpuolella vasemmalla."
+          "text": "Oikealle, koska negatiivinen levy, joka on oikealla, vetää negatiivista hiukkasta puoleensa.",
+          "feedback": "Samanmerkkiset varaukset hylkivät toisiaan. Negatiivinen levy hylkii negatiivista hiukkasta ja positiivinen levy vetää sitä puoleensa. Positiivinen levy on vasemmalla, koska kenttä osoittaa siitä poispäin oikealle."
         },
         {
           "text": "Mihinkään, koska homogeenisessa kentässä voimat kumoavat toisensa, kun kenttä on joka kohdassa sama.",
@@ -114,19 +114,19 @@
     {
       "id": "fy6-11-L1-09",
       "level": 1,
-      "text": "Kaksi metallilevyä on ilmassa $2{,}5\\,\\text{mm}$:n etäisyydellä toisistaan, ja niiden välillä on homogeeninen sähkökenttä. Ilma eristää vain tiettyyn sähkökentän voimakkuuteen asti: kun raja ylittyy, ilmaan syntyy kipinä. Rajaa kutsutaan läpilyöntikestävyydeksi. Hae ilman läpilyöntikestävyys MAFY-taulukosta (mafytaulukot.fi). Laske suurin jännite levyjen välillä ennen kuin ilmaan syntyy kipinä. Vastaa kilovoltteina.",
+      "text": "Kaksi metallilevyä on ilmassa $2{,}5\\,\\text{mm}$:n etäisyydellä toisistaan, ja niiden välillä on homogeeninen sähkökenttä. Ilma eristää vain tiettyyn sähkökentän voimakkuuteen asti: kun raja ylittyy, ilmaan syntyy kipinä. Rajaa kutsutaan läpilyöntikestävyydeksi. Hae ilman läpilyöntikestävyys MAFY-taulukosta (mafytaulukot.fi). Laske, kuinka suuri levyjen välinen jännite voi enintään olla, ennen kuin ilmaan syntyy kipinä. Vastaa kilovoltteina.",
       "lookup": "MAFY",
       "answer": 7.5,
       "unit": "kV",
       "tolerance": 0.1,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Eristeiden läpilyöntikestävyyksiä*."
+        "Arvo löytyy MAFY-taulukosta *Eristeiden läpilyöntikestävyyksiä*."
       ]
     },
     {
       "id": "fy6-11-L1-10",
       "level": 1,
-      "text": "Kun riisut villapaidan pimeässä, kipinä hyppää ilman läpi noin $5\\,\\text{mm}$:n matkan. Ilma pettää ja kipinä syntyy MAFY-taulukon mukaan, kun kenttä on noin $3{,}0\\,\\text{kV/mm}$. Arvioi ensin päässä, minkä suuruusluokan jännite kipinään tarvitaan.",
+      "text": "Kun riisut villapaidan pimeässä, kipinä hyppää ilman läpi noin $5\\,\\text{mm}$:n matkan. MAFY-taulukon mukaan ilman eristyskyky pettää ja kipinä syntyy, kun kenttä on noin $3{,}0\\,\\text{kV/mm}$. Arvioi ensin päässä, minkä suuruusluokan jännite kipinään tarvitaan.",
       "kind": [
         "model",
         "reasoning"
@@ -137,7 +137,7 @@
       "choices": [
         {
           "text": "$10^{2}\\,\\text{V}$",
-          "feedback": "Tämä on lähellä kodin pistorasian jännitettä ($230\\,\\text{V}$), joka ei hyppää ilman läpi. Jännite $100\\,\\text{V}$ viiden millimetrin raossa tekisi kentän $0{,}020\\,\\text{kV/mm}$, sata viisikymmentä kertaa heikomman kuin $3{,}0\\,\\text{kV/mm}$."
+          "feedback": "Tämä on lähellä kodin pistorasian jännitettä ($230\\,\\text{V}$), joka ei riitä synnyttämään kipinää viiden millimetrin ilmarakoon. Jännitteellä $100\\,\\text{V}$ kentän voimakkuus olisi raossa vain $0{,}020\\,\\text{kV/mm}$ eli alle sadasosa arvosta $3{,}0\\,\\text{kV/mm}$."
         },
         {
           "text": "$10^{3}\\,\\text{V}$",
@@ -182,7 +182,7 @@
     {
       "id": "fy6-11-L2-03",
       "level": 2,
-      "text": "Ilmanpuhdistimen levyjen välinen jännite on $3{,}0\\,\\text{kV}$, ja levyjen etäisyys on $6{,}0\\,\\text{mm}$. Levyjen väliin tulevan pölyhiukkasen varaus on $1{,}6 \\cdot 10^{-17}\\,\\text{C}$ ja massa $4{,}0 \\cdot 10^{-14}\\,\\text{kg}$. Kuinka monta kertaa suurempi hiukkaseen kohdistuva sähköinen voima on kuin sen paino?",
+      "text": "Ilmanpuhdistimen levyjen välinen jännite on $3{,}0\\,\\text{kV}$, ja levyjen etäisyys on $6{,}0\\,\\text{mm}$. Levyjen väliin tulevan pölyhiukkasen varaus on $1{,}6 \\cdot 10^{-17}\\,\\text{C}$ ja massa $4{,}0 \\cdot 10^{-14}\\,\\text{kg}$. Kuinka moninkertainen hiukkaseen kohdistuva sähköinen voima on hiukkasen painoon verrattuna?",
       "answer": 20.38736,
       "unit": "kertaa",
       "tolerance": 0.03,
@@ -214,7 +214,7 @@
       "unit": "V",
       "tolerance": 0.03,
       "data": {
-        "caption": "Testivarauksen voima eri levyjen etäisyyksillä",
+        "caption": "Testivaraukseen kohdistuva voima levyjen eri etäisyyksillä",
         "columns": [
           "$d\\,(\\text{cm})$",
           "$F\\,(\\mu\\text{N})$"
@@ -270,12 +270,12 @@
         "data",
         "experiment"
       ],
-      "text": "Opiskelija haluaa selvittää, onko kenttä homogeeninen levyjen välissä.\n\nLeveiden levyjen etäisyys on $2{,}0\\,\\text{cm}$, jännite $600\\,\\text{V}$ ja levyjen reunat ovat $10\\,\\text{cm}$:n päässä keskikohdasta.\n\nTestivaraus $q = 2{,}0\\,\\text{nC}$ viedään levyjen puoliväliin, ja siihen kohdistuva voima $F$ mitataan levyjen suuntaisella suoralla eri etäisyyksillä $x$ keskikohdasta. Taulukon mittaukset ovat esimerkkiaineistoa.\n\na) Laske sähkökentän voimakkuus $E = F : q$ jokaisessa mittauspisteessä.\n\nb) Kenttää pidetään homogeenisena niissä pisteissä, joissa $E$ poikkeaa keskikohdan arvosta alle $3\\,\\%$. Mitkä pisteet ovat tällaisia, ja miten kenttä käyttäytyy muualla? Laske poikkeamat.\n\nc) Laske homogeenisten pisteiden voimien summa ensin ja sitten niiden sähkökentän voimakkuuden keskiarvo. Vertaa tulosta arvoon $U : d$.\n\nAnna vastauslaatikkoon c)-kohdan keskiarvo yksikössä $\\text{V/m}$.",
+      "text": "Opiskelija haluaa selvittää, onko kenttä homogeeninen levyjen välissä.\n\nLeveiden levyjen etäisyys on $2{,}0\\,\\text{cm}$, jännite $600\\,\\text{V}$ ja levyjen reunat ovat $10\\,\\text{cm}$:n päässä keskikohdasta.\n\nTestivaraus $q = 2{,}0\\,\\text{nC}$ viedään levyjen puoliväliin, ja siihen kohdistuva voima $F$ mitataan levyjen suuntaisella suoralla eri etäisyyksillä $x$ keskikohdasta. Taulukon mittaukset ovat esimerkkiaineistoa.\n\na) Laske sähkökentän voimakkuus $E = F : q$ jokaisessa mittauspisteessä.\n\nb) Kenttää pidetään homogeenisena niissä pisteissä, joissa $E$ poikkeaa keskikohdan arvosta alle $3\\,\\%$. Mitkä pisteet ovat tällaisia, ja miten kenttä käyttäytyy muualla? Laske poikkeamat.\n\nc) Laske ensin voimien summa niissä pisteissä, joissa kenttä on homogeeninen, ja sitten näiden pisteiden sähkökentän voimakkuuksien keskiarvo. Vertaa tulosta arvoon $U : d$.\n\nAnna vastauslaatikkoon c)-kohdan keskiarvo yksikössä $\\text{V/m}$.",
       "answer": 29812.5,
       "unit": "V/m",
       "tolerance": 0.03,
       "data": {
-        "caption": "Testivarauksen voima levyjen suuntaisella suoralla",
+        "caption": "Testivaraukseen kohdistuva voima levyjen suuntaisella suoralla",
         "columns": [
           "$x\\,(\\text{cm})$",
           "$F\\,(\\mu\\text{N})$"
@@ -340,7 +340,7 @@
         {
           "text": "Voimakuvio D",
           "figure": "fy6-11/pick-ilman",
-          "feedback": "Tässä paino on jätetty pois kuin elektronilla. Hiukkasen paino $mg \\approx 9{,}8 \\cdot 10^{-12}\\,\\text{N}$ on kuitenkin noin puolet sähköisestä voimasta $2{,}0 \\cdot 10^{-11}\\,\\text{N}$, joten sitä ei voi jättää huomiotta."
+          "feedback": "Tässä paino on jätetty pois, kuten elektronin tapauksessa tehdään. Hiukkasen paino $mg \\approx 9{,}8 \\cdot 10^{-12}\\,\\text{N}$ on kuitenkin noin puolet sähköisestä voimasta $2{,}0 \\cdot 10^{-11}\\,\\text{N}$, joten sitä ei voi jättää huomiotta."
         }
       ]
     }
@@ -434,7 +434,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Esimerkkitilanne: mustesuihkukirjoittimessa pieni mustepisara varataan ja ohjataan kahden vaakasuoran levyn väliin, jolloin kenttä poikkeuttaa sitä sivuun.\n\nPisaran massa on $3{,}0 \\cdot 10^{-11}\\,\\text{kg}$ ja varaus $1{,}0 \\cdot 10^{-12}\\,\\text{C}$. Pisara tulee levyjen väliin levyjen puolivälistä vaakasuoraan nopeudella $20\\,\\text{m/s}$.\n\nLevyjen pituus on $10\\,\\text{mm}$, niiden etäisyys $5{,}0\\,\\text{mm}$ ja jännite $2{,}0\\,\\text{kV}$. Ilmanvastus jätetään huomiotta. Käytä arvoa $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Laske pisaraan kohdistuva sähköinen voima ja vertaa sitä pisaran painoon. Voiko painon jättää huomiotta?\n\nb) Laske pisaran kiihtyvyys levyjen välissä.\n\nc) Kuinka kauan pisara on levyjen välissä?\n\nd) Kuinka paljon pisara poikkeaa alkuperäisestä suunnastaan levyjen päässä?\n\ne) Osuuko pisara levyyn? Entä jos jännite kaksinkertaistetaan? Perustele laskemalla.\n\nAnna vastauslaatikkoon d)-kohdan poikkeama millimetreinä.",
+      "text": "Esimerkkitilanne: mustesuihkukirjoittimessa pieni mustepisara varataan ja ohjataan kahden vaakasuoran levyn väliin, jolloin kenttä poikkeuttaa sitä sivuun.\n\nPisaran massa on $3{,}0 \\cdot 10^{-11}\\,\\text{kg}$ ja varaus $1{,}0 \\cdot 10^{-12}\\,\\text{C}$. Pisara tulee levyjen väliin levyjen puolivälistä vaakasuoraan nopeudella $20\\,\\text{m/s}$.\n\nLevyjen pituus on $10\\,\\text{mm}$, niiden etäisyys $5{,}0\\,\\text{mm}$ ja jännite $2{,}0\\,\\text{kV}$. Ilmanvastus jätetään huomiotta. Käytä arvoa $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Laske pisaraan kohdistuva sähköinen voima ja vertaa sitä pisaran painoon. Voiko painon jättää huomiotta?\n\nb) Laske pisaran kiihtyvyys levyjen välissä.\n\nc) Kuinka kauan pisara on levyjen välissä?\n\nd) Kuinka kauas alkuperäisestä suorasta radastaan pisara on poikennut, kun se tulee levyjen päähän?\n\ne) Osuuko pisara levyyn? Entä jos jännite kaksinkertaistetaan? Perustele laskemalla.\n\nAnna vastauslaatikkoon d)-kohdan poikkeama millimetreinä.",
       "answer": 1.6667,
       "unit": "mm",
       "tolerance": 0.03,

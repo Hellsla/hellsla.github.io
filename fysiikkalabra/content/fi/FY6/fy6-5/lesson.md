@@ -94,9 +94,9 @@ Kirchhoffin 2. laki :: \sum \Delta V = 0
 missä $\Delta V$ (V) on potentiaalin muutos silmukan kussakin osassa, kun silmukka kierretään kerran. Lähteessä miinusnavalta plusnavalle $\Delta V = +U$, vastuksessa virran suuntaan $\Delta V = -RI$, virtaa vastaan $\Delta V = +RI$ ja johtimessa $\Delta V = 0$. Yhden silmukan piirissä, jossa on kaksi vastusta, laki antaa $U - R_1 I - R_2 I = 0$ eli $U = R_1 I + R_2 I$.
 
 ```pysahdy
-Yhden silmukan piirissä vastukset ovat $R_1 = 20\,\Omega$ ja $R_2 = 10\,\Omega$. Kuinka monta kertaa suurempi on vastuksen $R_1$ jännite kuin vastuksen $R_2$ jännite ja miksi?
+Yhden silmukan piirissä vastukset ovat $R_1 = 20\,\Omega$ ja $R_2 = 10\,\Omega$. Kuinka moninkertainen vastuksen $R_1$ jännite on vastuksen $R_2$ jännitteeseen verrattuna, ja miksi?
 ---
-Kaksi kertaa suurempi. Molempien läpi kulkee sama virta $I$, joten kaavan $U = RI$ mukaan jännite on verrannollinen resistanssiin. Jännitteet muodostavat yhdessä lähteen jännitteen, $U = R_1 I + R_2 I$.
+Kaksinkertainen. Molempien läpi kulkee sama virta $I$, joten kaavan $U = RI$ mukaan jännite on verrannollinen resistanssiin. Jännitteet muodostavat yhdessä lähteen jännitteen, $U = R_1 I + R_2 I$.
 ```
 
 **Potentiaalikuvaaja** näyttää potentiaalin silmukan eri kohdissa. Kuvaajassa kierretään pisteillä $A$–$F$ merkityn piirin silmukka miinusnavasta $F$ vastusten $R_1$ ja $R_2$ kautta takaisin pisteeseen $F$. Lähteen nousu $9{,}0\,\text{V}$ on yhtä suuri kuin vastusten laskut $3{,}0\,\text{V}$ ja $6{,}0\,\text{V}$ yhteensä, ja johtimissa kuvaaja on vaakasuora.

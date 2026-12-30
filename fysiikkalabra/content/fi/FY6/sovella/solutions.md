@@ -95,12 +95,12 @@ Pystyakselin asteikko alkaa arvosta $3{,}6\,\text{V}$, jotta pisteiden vähäine
 ### b)
 **Annettu:** a-kohdan suora, jolta luetaan pisteet $(0{,}10\,\text{A};\ 4{,}48\,\text{V})$ ja $(0{,}60\,\text{A};\ 3{,}88\,\text{V})$
 **Kysytty:** lähdejännite $E$ ja sisäinen resistanssi $R_\text{s}$
-**Periaate:** Mallin mukaan napajännite on $U = E - R_\text{s} I$. Suoran leikkauskohta pystyakselilla on virran arvolla nolla, jolloin pariston sisällä ei synny jännitehäviötä, joten leikkauskohta on $E$. Kulmakerroin kertoo, kuinka paljon napajännite laskee virran kasvaessa, joten se on $-R_\text{s}$.
+**Periaate:** Mallin mukaan napajännite on $U = E - R_\text{s} I$. Suora leikkaa pystyakselin, kun virta on nolla. Silloin pariston sisällä ei synny jännitehäviötä, joten leikkauskohta on $E$. Kulmakerroin kertoo, kuinka paljon napajännite laskee virran kasvaessa, joten se on $-R_\text{s}$.
 **Kuvaajan lukeminen:** Kulmakerroin luetaan piirretyn suoran kahdesta kaukana toisistaan olevasta pisteestä eikä vierekkäisistä mittauspisteistä: $(0{,}10\,\text{A};\ 4{,}48\,\text{V})$ ja $(0{,}60\,\text{A};\ 3{,}88\,\text{V})$. Niiden välillä $\Delta I = 0{,}50\,\text{A}$ ja $\Delta U = -0{,}60\,\text{V}$ (kuvaajan kulmakertoimen kolmio). Suora leikkaa pystyakselin kohdassa $4{,}60\,\text{V}$.
 **Kaava:** $$\begin{aligned} U &= E - R_\text{s} I \\ \dfrac{\Delta U}{\Delta I} &= -R_\text{s} \\ R_\text{s} &= -\dfrac{\Delta U}{\Delta I} \\ E &= U + R_\text{s} I \end{aligned}$$
 **Muunnokset:** Ei tarvita: jännite on voltteina ja virta ampeereina, ja $1\,\text{V/A} = 1\,\Omega$.
 **Sijoitus:** $R_\text{s} = -\dfrac{-0{,}60\,\text{V}}{0{,}50\,\text{A}} = 1{,}2\,\Omega$ ja $E = 4{,}48\,\text{V} + 1{,}2\,\Omega \cdot 0{,}10\,\text{A} = 4{,}48\,\text{V} + 0{,}12\,\text{V} = 4{,}60\,\text{V}$
-**Vastaus:** $E \approx 4{,}6\,\text{V}$ ja $R_\text{s} \approx 1{,}2\,\Omega$, kaksi merkitsevää numeroa, koska kulmakerroin luetaan kuvaajalta eikä sitä voi lukea tarkemmin kuin kahden numeron tarkkuudella.
+**Vastaus:** $E \approx 4{,}6\,\text{V}$ ja $R_\text{s} \approx 1{,}2\,\Omega$, kaksi merkitsevää numeroa, koska kulmakerroin luetaan kuvaajasta eikä sitä voi lukea tarkemmin kuin kahden numeron tarkkuudella.
 **Järkevyys:** Lähdejännite on hieman pariston nimellisjännitettä $4{,}5\,\text{V}$ suurempi, mikä sopii uudelle paristolle. Sisäinen resistanssi on ohmin luokkaa, kuten litteillä taskulamppuparistoilla. Oikosulkuvirta olisi $\dfrac{E}{R_\text{s}} \approx 3{,}8\,\text{A}$.
 
 ### c)
@@ -124,7 +124,7 @@ Koska aika ja virta kasvavat yhtä aikaa, ajan vaikutus sekoittuu kulmakertoimee
 
 Lämpeneminen muuttaa myös $R_\text{s}$:ää mittauksen aikana (yleensä pienentää sitä), joten sen vaikutuksen suunta on epävarma.
 
-Lähdejännitteeseen vaikutus on pieni, koska pienimmällä virralla mitattiin ensin tuoreella paristolla.
+Lähdejännitteeseen vaikutus on pieni, koska pienimmän virran mittaus tehtiin ensimmäisenä, kun paristo oli vielä tuore.
 
 *Ryöminnän suuruus.* Ryömintä tarkoittaa jännitteen hidasta muutosta ajan kuluessa silloin, kun virta pysyy samana, ja ryöminnän suuruutta kuvaa jännitteen muutosnopeus eli muutos aikayksikössä. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa, joka on vain alle millimetri sekunnissa (noin $0{,}07\,\text{mm/s}$ kuparijohtimessa, jonka poikkipinta-ala on $0{,}5\,\text{mm}^2$ ja virta $0{,}5\,\text{A}$). Ryömintä osoittaa, että malli on idealisoitu: se käsittelee $E$:tä ja $R_\text{s}$:ää vakioina, vaikka todellinen paristo purkautuu ja lämpenee mittauksen aikana. Uusi mittaus virralla $0{,}10\,\text{A}$ antoi $4{,}45\,\text{V}$ eli $0{,}03\,\text{V}$ vähemmän kuin sarjan alussa. Sarjassa oli kuusi lukemaa, kukin noin minuutin ajan, joten jännitteen muutosnopeus on noin $\dfrac{0{,}03\,\text{V}}{6\,\text{min}} \approx 0{,}005\,\text{V/min}$. Pahimmillaan viimeinen piste on siis noin $0{,}03\,\text{V}$ liian alhaalla, ja kulmakerroin on liian suuri enintään $\dfrac{0{,}03\,\text{V}}{0{,}50\,\text{A}} = 0{,}06\,\Omega$.
 
@@ -204,7 +204,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 - Rinnankytkennän resistanssi lasketaan summana $6{,}0\,\Omega + 12\,\Omega$ tai korvaavaksi resistanssiksi saadaan käänteisluku, jota ei muuteta takaisin ($\tfrac{1}{4{,}0\,\Omega} = 0{,}25\,\text{S}$ kirjoitetaan resistanssiksi $0{,}25\,\Omega$).
 - Lamppujen jännitteeksi otetaan koko akuston jännite $12{,}0\,\text{V}$, ja kaapelin jännitehäviö unohdetaan.
 - c-kohdassa päätellään, että lamppu A ei muutu lainkaan, koska se on rinnan: unohdetaan, että kaapeli on sarjassa.
-- d-kohdassa sulakkeen ylittyminen todetaan, mutta sulakkeen tarkoitusta kaapelin suojaajana ei selitetä.
+- d-kohdassa sulakkeen nimellisvirran ylittyminen todetaan, mutta sulakkeen tarkoitusta kaapelin suojaajana ei selitetä.
 
 ## fy6-s3
 
@@ -236,7 +236,7 @@ Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaal
 
 ### b)
 **Annettu:** $q = 6{,}0 \cdot 10^{-13}\,\text{C}$, $U = 6{,}0 \cdot 10^{4}\,\text{V}$, $m = 4{,}0 \cdot 10^{-10}\,\text{kg}$ ja pisara lähtee levosta
-**Kysytty:** pisaran nopeus $v$ osuessaan työkappaleeseen; oletus: paino ja ilmanvastus jätetään pois
+**Kysytty:** pisaran nopeus $v$, kun pisara osuu työkappaleeseen; oletus: paino ja ilmanvastus jätetään pois
 **Periaate:** Sähkökentän pisaraan tekemä työ on varaus kertaa potentiaaliero, $W = qU$, ja se kasvattaa pisaran liike-energiaa. Paino ja ilmanvastus jätetään pois, joten muita voimia ei ole. Tällä tavalla riittää tietää potentiaaliero, eikä kentän voimakkuutta tai kiihtyvyyttä tarvita.
 **Kaava:** $$\begin{aligned} W &= qU \\ W &= \Delta E_\text{k} = \dfrac{1}{2} m v^2 - 0 \\ qU &= \dfrac{1}{2} m v^2 \\ v &= \sqrt{\dfrac{2 q U}{m}} \end{aligned}$$
 **Muunnokset:** Ei tarvita, kaikki suureet ovat perusyksiköissä; $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
@@ -246,7 +246,7 @@ Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaal
 
 ### c)
 **Kysytty:** miksi mitattu osumanopeus $5{,}0\,\text{m/s}$ on paljon pienempi kuin b-kohdan tulos ja minne sähkökentän tekemä työ jää
-**Periaate:** B-kohdan malli jätti ilmanvastuksen pois. Ilmanvastus vaikuttaa pisaran liikkeen suuntaa vastaan, ja sen tekemä työ on negatiivista. Kun pisaran nopeus kasvaa, ilmanvastus kasvaa, ja pisara etenee nopeudella, jolla ilmanvastus ja sähkövoima ovat likimain yhtä suuret. Energian säilymisen mukaan sähkökentän tekemä työ ei häviä, vaan se siirtyy muualle.
+**Periaate:** B-kohdan malli jätti ilmanvastuksen pois. Ilmanvastus vaikuttaa pisaran liikkeen suuntaa vastaan, ja sen tekemä työ on negatiivista. Kun pisaran nopeus kasvaa, ilmanvastus kasvaa, ja pisara etenee nopeudella, jolla ilmanvastus ja sähköinen voima ovat likimain yhtä suuret. Energian säilymisen mukaan sähkökentän tekemä työ ei häviä, vaan se siirtyy muualle.
 **Mallivastaus:** *Selitys.* B-kohdan nopeus $13\,\text{m/s}$ olisi mahdollinen vain tyhjiössä. Ilmassa ilmanvastus rajoittaa nopeuden paljon pienemmäksi, joten b-kohdan tulos on pisaran suurin mahdollinen nopeus eli yläraja.
 
 *Laskenta.* Pisaran todellinen liike-energia on $$\begin{aligned} \dfrac{1}{2} m v^2 &= \dfrac{1}{2} \cdot 4{,}0 \cdot 10^{-10}\,\text{kg} \\ &\cdot (5{,}0\,\text{m/s})^2 \\ &= 5{,}0 \cdot 10^{-9}\,\text{J} \end{aligned}$$. Sähkökentän tekemä työ on $3{,}6 \cdot 10^{-8}\,\text{J}$, joten liike-energiaksi päätyy vain $\dfrac{5{,}0 \cdot 10^{-9}\,\text{J}}{3{,}6 \cdot 10^{-8}\,\text{J}} \approx 14\,\%$.
@@ -270,7 +270,7 @@ Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaal
 - b-kohdan voi ratkaista myös kiihtyvyydestä: $a = \tfrac{F}{m} = 450\,\text{m/s}^2$ ja $v = \sqrt{2 a d}$, kunhan ratkaisu perustuu a-kohdan voimaan ja matkaan $0{,}20\,\text{m}$. Täyttää rastit *Käytin energiaperiaatetta tai voiman…* (b), *Kirjoitin lähtöyhtälön ja ratkaisin…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 
 ### Yleisiä virheitä
-- Potentiaaliero $60\,\text{kV}$ sijoitetaan kilovoltteina, jolloin kenttä saadaan väärin tuhatkertaisena tai tuhannesosana.
+- Potentiaaliero $60\,\text{kV}$ sijoitetaan kilovoltteina, jolloin kentän voimakkuudeksi saadaan tuhatkertainen arvo tai tuhannesosa oikeasta.
 - Voimaksi lasketaan $U : d$, jolloin kentän voimakkuus sekoitetaan voimaan.
 - b-kohdassa käytetään kaavaa $v = \sqrt{2 a d}$ kiihtyvyydellä $g$ tai lasketaan työ painosta.
 - Pisaran energian ilmoitetaan "häviävän" tai "hukkuvan"; energia siirtyy ilmaan, jonka sisäenergia kasvaa, ja sieltä lämpönä ympäristöön.

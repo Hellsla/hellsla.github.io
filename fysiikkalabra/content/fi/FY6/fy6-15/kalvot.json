@@ -14,7 +14,7 @@
     "**Maadoitus** ja **vikavirtasuoja**",
     "Kehon läpi kulkeva virta $I = U : R$"
    ],
-   "notes": "Paljasta käsitteet yksi kerrallaan. Kysy, mitä oppilaat tietävät sulakkeesta jo nyt."
+   "notes": "Paljasta käsitteet yksi kerrallaan. Kysy, mitä opiskelijat tietävät sulakkeesta jo nyt."
   },
   {
    "type": "pohdi",
@@ -155,7 +155,7 @@
      "f": false
     }
    ],
-   "notes": "Oppilaat laskevat ensin itse."
+   "notes": "Opiskelijat laskevat ensin itse."
   },
   {
    "type": "ratkaisu", "pen": true,

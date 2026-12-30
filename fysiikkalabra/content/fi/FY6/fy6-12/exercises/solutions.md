@@ -50,13 +50,13 @@
 **Järkevyys:** Kuvaajan kulmakerroin on $50\,\text{V}$ senttimetriä kohti, ja $3{,}0\,\text{cm}$:n matkalla potentiaali muuttuu $150\,\text{V}$. Protoni liikkuu kohti negatiivista levyä eli kentän suuntaan, joten sen liike-energia kasvaa, kuten positiiviselle varaukselle kuuluu.
 
 ## fy6-12-L2-01
-**Annettu:** kentänvoimakkuus $E = 2{,}5\,\text{kV/m}$, siirtymä kentän suuntaan $s = 3{,}0\,\text{cm}$, protonin varaus $e$
+**Annettu:** sähkökentän voimakkuus $E = 2{,}5\,\text{kV/m}$, siirtymä kentän suuntaan $s = 3{,}0\,\text{cm}$, protonin varaus $e$
 **Kysytty:** potentiaalienergian muutos $\Delta E_\text{p}$ elektronivoltteina etumerkkeineen
 **Periaate:** Homogeenisessa kentässä potentiaali muuttuu tasaisesti, ja kentän suuntaan se pienenee määrän $Es$. Protonin potentiaalienergia on $eV$, joten se pienenee yhtä monta elektronivolttia kuin potentiaali pienenee voltteja.
 **Kaava:** $$\begin{aligned} \Delta V &= -Es \\ \Delta E_\text{p} &= e\Delta V \\ \Delta E_\text{p} &= -eEs \end{aligned}$$
 **Muunnokset:** $E = 2{,}5\,\text{kV/m} = 2{,}5 \cdot 1000\,\text{V/m} = 2500\,\text{V/m}$ ja $s = 3{,}0\,\text{cm} = 3{,}0 \cdot 0{,}01\,\text{m} = 0{,}030\,\text{m}$
 **Sijoitus:** $\Delta V = -2500\,\text{V/m} \cdot 0{,}030\,\text{m} = -75\,\text{V}$ ja $\Delta E_\text{p} = e \cdot (-75\,\text{V}) = -75\,\text{eV}$
-**Vastaus:** $-75\,\text{eV}$, kaksi merkitsevää numeroa kuten kentänvoimakkuudessa ja matkassa.
+**Vastaus:** $-75\,\text{eV}$, kaksi merkitsevää numeroa kuten sähkökentän voimakkuudessa ja matkassa.
 **Järkevyys:** Positiivinen varaus liikkuu itsestään kentän suuntaan, ja silloin sen potentiaalienergia pienenee, joten etumerkki on oikea. Jouleina muutos on $-75 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} \approx -1{,}2 \cdot 10^{-17}\,\text{J}$, mikä vastaa kentän työtä $eEs$.
 
 ## fy6-12-L2-02
@@ -117,7 +117,7 @@
 **Muunnokset:** $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ ja lopuksi $1\,\text{m} = 1000\,\text{mm}$.
 **Sijoitus:** $$\begin{aligned} E_{\text{k},0} &= \tfrac{1}{2} \cdot 1{,}673 \cdot 10^{-27}\,\text{kg} \\ &\cdot (3{,}0 \cdot 10^{5}\,\text{m/s})^2 \\ &= 7{,}529 \cdot 10^{-17}\,\text{J} \end{aligned}$$, $x = \dfrac{7{,}529 \cdot 10^{-17}\,\text{J} \cdot 0{,}020\,\text{m}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 600\,\text{V}} = 0{,}01566\,\text{m}$ ja $d - x = 0{,}020\,\text{m} - 0{,}01566\,\text{m} = 0{,}00434\,\text{m} = 4{,}34\,\text{mm}$
 **Vastaus:** $4{,}3\,\text{mm}$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Alussa liike-energia on noin $470\,\text{eV}$, joten protoni voi nousta $470\,\text{V}$ potentiaalia ylöspäin. Se on alle $600\,\text{V}$, joten protoni kääntyy ennen positiivista levyä: $470 : 600 \approx 0{,}78$ matkasta eli noin $16\,\text{mm}$ negatiivisesta levystä ja noin $4\,\text{mm}$ positiivisesta.
+**Järkevyys:** Alussa liike-energia on noin $470\,\text{eV}$, joten protoni pääsee kohtaan, jonka potentiaali on $470\,\text{V}$. Se on alle $600\,\text{V}$, joten protoni kääntyy ennen positiivista levyä. Kääntymiskohta on $470 : 600 \approx 0{,}78$ matkasta eli noin $16\,\text{mm}$ negatiivisesta levystä ja noin $4\,\text{mm}$ positiivisesta.
 
 ## fy6-12-L1-06
 **Kysytty:** miten positiivisen ja negatiivisen varauksen sähköinen potentiaalienergia muuttuu, kun kumpikin siirtyy saman matkan kentän suuntaan.
@@ -132,7 +132,7 @@ Väite, jonka mukaan kummankin energia pienenee, unohtaa varauksen etumerkin.
 
 Väite, jonka mukaan energia pysyy samana, unohtaa, että potentiaali muuttuu tasaisesti matkan funktiona.
 
-Väite, jonka mukaan positiivisen energia kasvaa, kääntää potentiaalin suunnan.
+Väitteessä, jonka mukaan positiivisen varauksen energia kasvaa, potentiaalin muutoksen suunta on väärin päin.
 **Järkevyys:** Esimerkiksi potentiaalin laskiessa $100\,\text{V}$ varauksen $+e$ energia muuttuu $-100\,\text{eV}$ ja varauksen $-e$ energia $+100\,\text{eV}$, yhtä paljon vastakkaisiin suuntiin.
 
 ## fy6-12-L1-07
@@ -159,13 +159,13 @@ Kenttä osoittaa edelleen positiiviselta levyltä negatiiviselle.
 
 ## fy6-12-L2-05
 **Annettu:** levyjen väli $d = 6{,}0\,\text{cm}$; taulukon pisteet $(x, V)$; negatiivinen levy on nollakohta, joten $V = 0$ kohdassa $x = 0$
-**Kysytty:** kentänvoimakkuus $E$ yksikössä $\text{V/m}$ ja levyjen välinen jännite $U$ voltteina
+**Kysytty:** sähkökentän voimakkuus $E$ yksikössä $\text{V/m}$ ja levyjen välinen jännite $U$ voltteina
 **Periaate:** Homogeenisessa kentässä potentiaali kasvaa tasaisesti negatiivisesta levystä, $V = Ex$, joten pisteet ovat suoralla, joka kulkee origon kautta ja jonka kulmakerroin on $E$. Mittaushajonta tasoittuu, kun suora sovitetaan kaikkiin pisteisiin pienimmän neliösumman menetelmällä ja $E$ luetaan suoran kulmakertoimesta. Jännite on potentiaali positiivisella levyllä eli $U = Ed$.
 **Taulukon tulkinta:** Pisteet nousevat tasaisesti ja ovat suoran lähellä, mutta eivät tarkasti sen päällä. Piirretyltä suoralta luetaan piste, esimerkiksi $(5{,}0\,\text{cm};\ 25{,}1\,\text{V})$, jolloin $k = 25{,}1\,\text{V} : 5{,}0\,\text{cm} = 5{,}02\,\text{V/cm}$. Laskimen sovitus antaa $5{,}013\,\text{V/cm}$.
 **Kaava:** $E = k$ ja $U = Ed$
 **Muunnokset:** $1\,\text{V/cm} = 1\,\text{V} : 0{,}01\,\text{m} = 100\,\text{V/m}$ ja $d = 6{,}0\,\text{cm} = 0{,}060\,\text{m}$.
 **Sijoitus:** $k = 5{,}013\,\text{V/cm}$, joten $E = 5{,}013\,\text{V/cm} = 501\,\text{V/m}$ ja $U = Ed = 501\,\text{V/m} \cdot 0{,}060\,\text{m} = 30{,}1\,\text{V}$
-**Vastaus:** a) $E \approx 5{,}0 \cdot 10^{2}\,\text{V/m}$; b) $U \approx 30\,\text{V}$ (laatikkoon $30{,}1\,\text{V}$), kaksi merkitsevää numeroa kuten levyjen välissä $6{,}0\,\text{cm}$.
+**Vastaus:** a) $E \approx 5{,}0 \cdot 10^{2}\,\text{V/m}$; b) $U \approx 30\,\text{V}$ (laatikkoon $30{,}1\,\text{V}$), kaksi merkitsevää numeroa kuten levyjen etäisyydessä $6{,}0\,\text{cm}$.
 **Järkevyys:** Sovitussuora antaa kohdassa $5{,}0\,\text{cm}$ arvon $25{,}1\,\text{V}$, mikä on lähellä mitattua $25{,}3\,\text{V}$, ja kohdassa $6{,}0\,\text{cm}$ arvon $30{,}1\,\text{V}$. Positiivisen levyn potentiaali on sama kuin jännite $U$, koska nollakohta on negatiivisella levyllä.
 
 ## fy6-12-L2-06
@@ -190,16 +190,16 @@ Voima vaikuttaa varaukseen joka kohdassa, ei vasta nollakohdassa.
 **Muunnokset:** Taulukon nopeus $6{,}88$ yksikössä $10^{4}\,\text{m/s}$ on $6{,}88 \cdot 10^{4}\,\text{m/s}$; muuten suureet ovat perusyksiköissä.
 **Sijoitus:** Rivin $U = 100\,\text{V}$ massa on $m_1 = \dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 100\,\text{V}}{(6{,}88 \cdot 10^{4}\,\text{m/s})^2} = 6{,}77 \cdot 10^{-27}\,\text{kg}$. Muut rivit antavat $m_2 = 6{,}47 \cdot 10^{-27}\,\text{kg}$, $m_3 = 6{,}68 \cdot 10^{-27}\,\text{kg}$, $m_4 = 6{,}63 \cdot 10^{-27}\,\text{kg}$ ja $m_5 = 6{,}75 \cdot 10^{-27}\,\text{kg}$. Massojen summa on $33{,}30 \cdot 10^{-27}\,\text{kg}$, joten $m = 33{,}30 \cdot 10^{-27}\,\text{kg} : 5 = 6{,}66 \cdot 10^{-27}\,\text{kg}$
 **Vastaus:** a) $6{,}66 \cdot 10^{-27}\,\text{kg}$, kolme merkitsevää numeroa kuten nopeuksissa; b) ioni on yksinkertaisesti varautunut heliumioni (He$^+$), jonka massa on $6{,}646 \cdot 10^{-27}\,\text{kg}$.
-**Järkevyys:** Tulos poikkeaa heliumionin massasta alle $1\,\%$, kun taas protonin massa olisi noin $4$ kertaa pienempi ja deuteronin noin kaksi kertaa pienempi, joten vaihtoehto on selvä. Rivien massat vaihtelevat noin $\pm 3\,\%$, mikä sopii nopeuksien kolmen numeron hajontaan.
+**Järkevyys:** Tulos poikkeaa heliumionin massasta alle $1\,\%$, kun taas protonin massa on noin neljäsosa ja deuteronin noin puolet tuloksesta, joten vaihtoehto on selvä. Rivien massat vaihtelevat noin $\pm 3\,\%$, mikä sopii nopeuksien kolmen numeron hajontaan.
 
 ## fy6-12-L2-08
-**Kysytty:** onko oppilaan laskussa virhe ja millä rivillä, kun lasketaan levosta lähteneen elektronin liike-energia kohdassa B.
+**Kysytty:** onko opiskelijan laskussa virhe ja millä rivillä, kun lasketaan levosta lähteneen elektronin liike-energia kohdassa B.
 **Periaate:** Vain sähköinen voima tekee työtä, joten liike-energian ja potentiaalienergian summa säilyy. Liike-energia kasvaa yhtä paljon kuin potentiaalienergia $E_\text{p} = qV$ pienenee. Muutos riippuu kohtien potentiaalierosta $V_B - V_A$, ei yksittäisen kohdan potentiaalista, jonka arvo riippuu nollakohdan valinnasta.
 **Mallivastaus:** Rivi 1 on oikein: elektroniin vaikuttava voima osoittaa kenttää vastaan, joten se lähtee kohti suurempaa potentiaalia, kohdasta A kohtaan B.
 
 Rivi 2 on oikein: elektronin varaus on $q = -e$, joten $E_{\text{p},A} = -30\,\text{eV}$ ja $E_{\text{p},B} = -120\,\text{eV}$. Potentiaalienergia pienenee.
 
-Rivi 3 on väärin. Oppilas on käyttänyt kohdan B potentiaalia $120\,\text{V}$ potentiaalieron paikalla. Elektroni lähti kohdasta A, jonka potentiaali on $30\,\text{V}$, joten se kulkee potentiaalieron läpi:
+Rivi 3 on väärin. Opiskelija on käyttänyt kohdan B potentiaalia $120\,\text{V}$ potentiaalieron paikalla. Elektroni lähti kohdasta A, jonka potentiaali on $30\,\text{V}$, joten se kulkee potentiaalieron läpi:
 
 $U = V_B - V_A$
 
@@ -236,7 +236,7 @@ Liike-energia on $90\,\text{eV}$ eli $1{,}4 \cdot 10^{-17}\,\text{J}$ kahden mer
 **Taulukon tulkinta:** Osuus pienenee vastajännitteen kasvaessa: $100\,\%$ arvolla $0\,\text{V}$ ja $0\,\%$ arvolla $100\,\text{V}$. Jyrkimmin se laskee välillä $40\,\text{V}$–$60\,\text{V}$.
 **Kaava:** $E_\text{k,ka} = \sum p_i E_i$, missä $p_i$ on välin osuus ja $E_i$ välin keskikohta, ja $v = \sqrt{\dfrac{2E_\text{k,ka}}{m}}$
 **Muunnokset:** $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, ja vastajännite $U_\text{v}$ voltteina vastaa energiaa $eU_\text{v}$, siis saman verran elektronivoltteina.
-**Sijoitus:** a) Vähintään $40\,\text{eV}$ energian omistaa $71\,\%$ ja vähintään $60\,\text{eV}$ energian $22\,\%$, joten väliin kuuluu $71\,\% - 22\,\% = 49\,\%$.
+**Sijoitus:** a) Liike-energia on vähintään $40\,\text{eV}$ elektroneista $71\,\%$:lla ja vähintään $60\,\text{eV}$ elektroneista $22\,\%$:lla, joten väliin kuuluu $71\,\% - 22\,\% = 49\,\%$.
 
 b) Osuudet väleille $0$–$20$, $20$–$40$, $40$–$60$, $60$–$80$ ja $80$–$100\,\text{eV}$ ovat $2\,\%$, $27\,\%$, $49\,\%$, $19\,\%$ ja $3\,\%$, ja ne ovat yhteensä $100\,\%$. Keskikohdat ovat $10$, $30$, $50$, $70$ ja $90\,\text{eV}$, joten painotettu summa on $$\begin{aligned} &0{,}02 \cdot 10\,\text{eV} + 0{,}27 \cdot 30\,\text{eV} \\ &+ 0{,}49 \cdot 50\,\text{eV} + 0{,}19 \cdot 70\,\text{eV} \\ &+ 0{,}03 \cdot 90\,\text{eV} \\ &= 48{,}8\,\text{eV} \end{aligned}$$.
 

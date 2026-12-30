@@ -12,7 +12,7 @@
       "id": "fy6-6-L1-02",
       "level": 1,
       "core": true,
-      "text": "Vastuksen resistanssi on $47\\,\\Omega$, ja sen läpi kulkee virta $0{,}20\\,\\text{A}$. Kuinka suuri teho vastuksessa muuttuu sisäenergiaksi?",
+      "text": "Vastuksen resistanssi on $47\\,\\Omega$, ja sen läpi kulkee virta $0{,}20\\,\\text{A}$. Kuinka suurella teholla sähköenergiaa muuttuu vastuksessa sisäenergiaksi?",
       "answer": 1.88,
       "unit": "W",
       "tolerance": 0.02,
@@ -96,7 +96,7 @@
     {
       "id": "fy6-6-L1-08",
       "level": 1,
-      "text": "Vastuksen yli on jännite $2{,}0\\,\\text{V}$, ja vastuksessa muuttuu sisäenergiaksi teho $0{,}80\\,\\text{W}$. Jännite nostetaan kolminkertaiseksi, arvoon $6{,}0\\,\\text{V}$, ja vastuksen resistanssi pysyy samana. Kuinka suuri teho vastuksessa on nyt?",
+      "text": "Vastuksen yli on jännite $2{,}0\\,\\text{V}$, ja vastuksen teho on $0{,}80\\,\\text{W}$. Jännite nostetaan kolminkertaiseksi, arvoon $6{,}0\\,\\text{V}$, ja vastuksen resistanssi pysyy samana. Kuinka suuri teho vastuksessa on nyt?",
       "kind": [
         "model"
       ],
@@ -145,7 +145,7 @@
     {
       "id": "fy6-6-L2-04",
       "level": 2,
-      "text": "Uppokuumentimen teho on $200\\,\\text{W}$. Se lämmittää $0{,}80\\,\\text{kg}$ vettä, jonka lämpötila on aluksi $20\\,{}^\\circ\\text{C}$, $5{,}0\\,\\text{min}$:n ajan. Oleta, että koko sähköenergia lämmittää vettä eikä vettä höyrysty. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$. Kuinka paljon veden lämpötila nousee?",
+      "text": "Uppokuumentimen teho on $200\\,\\text{W}$. Se lämmittää vettä $5{,}0\\,\\text{min}$:n ajan. Vettä on $0{,}80\\,\\text{kg}$, ja sen lämpötila on aluksi $20\\,{}^\\circ\\text{C}$. Oleta, että koko sähköenergia lämmittää vettä eikä vettä höyrysty. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$. Kuinka paljon veden lämpötila nousee?",
       "answer": 17.9,
       "unit": "K",
       "tolerance": 0.02,
@@ -157,7 +157,7 @@
       "id": "fy6-6-L2-05",
       "level": 2,
       "core": true,
-      "text": "Vastus oli ilmassa, jonka lämpötila oli $22{,}0\\,{}^\\circ\\text{C}$. Vastukseen kytkettiin eri jännitteitä, ja kullakin jännitteellä odotettiin, kunnes vastuksen pinnan lämpötila $T$ ei enää muuttunut. Taulukossa on jännite $U$, virta $I$ ja vakiintunut lämpötila $T$.\n\na) Laske teho $P = UI$ jokaiselle mittaukselle ja piirrä kuvaaja, jossa lämpötilan nousu $\\Delta T = T - 22{,}0\\,{}^\\circ\\text{C}$ on tehon $P$ funktio. Sovita pisteisiin suora.\n\nb) Kuinka monta kelviniä vastuksen pinta lämpenee yhtä wattia kohti?\n\nc) Selitä, miksi lämpötila vakiintuu eikä nouse loputtomiin.\n\nVastaa laatikkoon kohdan b) tulos.",
+      "text": "Vastus oli ilmassa, jonka lämpötila oli $22{,}0\\,{}^\\circ\\text{C}$. Vastukseen kytkettiin eri jännitteitä, ja kullakin jännitteellä odotettiin, kunnes vastuksen pinnan lämpötila $T$ ei enää muuttunut. Taulukossa on jännite $U$, virta $I$ ja vakiintunut lämpötila $T$.\n\na) Laske teho $P = UI$ jokaiselle mittaukselle ja piirrä kuvaaja, jossa lämpötilan nousu $\\Delta T = T - 22{,}0\\,{}^\\circ\\text{C}$ on tehon $P$ funktio. Sovita pisteisiin suora.\n\nb) Kuinka monta kelviniä vastuksen pinta lämpenee yhtä wattia kohti?\n\nc) Selitä, miksi lämpötila vakiintuu eikä nouse loputtomiin.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "graph",
@@ -205,7 +205,7 @@
     {
       "id": "fy6-6-L2-06",
       "level": 2,
-      "text": "Taulukossa on pienen hehkulampun jännite $U$ ja virta $I$ mitattuna eri jännitteillä.\n\na) Laske lampun teho $P = UI$ jokaiselle mittaukselle.\n\nb) Kuinka monta prosenttia lampun teho kasvaa, kun jännite kasvaa arvosta $3{,}0\\,\\text{V}$ arvoon $6{,}0\\,\\text{V}$?\n\nc) Jos lampun resistanssi pysyisi vakiona, teho kasvaisi tässä $300\\,\\%$. Selitä, miksi teho kasvaa vähemmän.\n\nVastaa laatikkoon kohdan b) tulos.",
+      "text": "Taulukossa on pienen hehkulampun jännite $U$ ja virta $I$ mitattuna eri jännitteillä.\n\na) Laske lampun teho $P = UI$ jokaiselle mittaukselle.\n\nb) Kuinka monta prosenttia lampun teho kasvaa, kun jännite kasvaa arvosta $3{,}0\\,\\text{V}$ arvoon $6{,}0\\,\\text{V}$?\n\nc) Jos lampun resistanssi pysyisi vakiona, teho kasvaisi tässä $300\\,\\%$. Selitä, miksi teho kasvaa vähemmän.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -254,7 +254,7 @@
     {
       "id": "fy6-6-L2-07",
       "level": 2,
-      "text": "Opiskelija kytki kaksi erilaista hehkulamppua A ja B sarjaan ja mittasi virran sekä kummankin lampun jännitteen. Lamppu A loisti kirkkaammin kuin lamppu B. Opiskelija päätteli: ”Kirkkaampi lamppu A kuluttaa vähemmän virtaa kuin lamppu B, joten sen teho on pienempi.”\n\na) Mikä opiskelijan päättelyssä on virheellistä? Perustele taulukon mittaustuloksilla.\n\nb) Kuinka monta wattia suurempi on lampun A teho kuin lampun B teho?\n\nVastaa laatikkoon kohdan b) tulos.",
+      "text": "Opiskelija kytki kaksi erilaista hehkulamppua A ja B sarjaan ja mittasi virran sekä kummankin lampun jännitteen. Lamppu A loisti kirkkaammin kuin lamppu B. Opiskelija päätteli: ”Kirkkaampi lamppu A kuluttaa vähemmän virtaa kuin lamppu B, joten sen teho on pienempi.”\n\na) Mikä opiskelijan päättelyssä on virheellistä? Perustele taulukon mittaustuloksilla.\n\nb) Kuinka monta wattia suurempi on lampun A teho kuin lampun B teho?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "error",
@@ -368,7 +368,7 @@
     {
       "id": "fy6-6-L3-04",
       "level": 3,
-      "text": "Paahtimessa on kaksi lämmitysvastusta, $R_1$ ja $R_2$. Niiden tehoa mitattiin $230\\,\\text{V}$:n verkkojännitteellä kolmessa eri kytkennässä. Vastusten resistanssien oletetaan pysyvän vakioina. Valmistaja sallii vastukselle $R_1$ enintään $1{,}4\\,\\text{kW}$:n ja vastukselle $R_2$ enintään $0{,}75\\,\\text{kW}$:n tehon.\n\na) Laske vastusten resistanssit $R_1$ ja $R_2$.\n\nb) Paahtimessa vastukset ovat rinnan. Verkkojännite nousee $10\\,\\%$ eli arvoon $253\\,\\text{V}$. Päättele laskemalla, kumpi vastus ylittää sallitun tehonsa.\n\nc) Selitä, miksi ylikuormittuu juuri tämä vastus, vaikka toisessa vastuksessa muuttuu enemmän energiaa.\n\nVastaa laatikkoon kohdan b) ylikuormittuvan vastuksen teho jännitteellä $253\\,\\text{V}$.",
+      "text": "Paahtimessa on kaksi lämmitysvastusta, $R_1$ ja $R_2$. Niiden tehoa mitattiin $230\\,\\text{V}$:n verkkojännitteellä kolmessa eri kytkennässä. Vastusten resistanssien oletetaan pysyvän vakioina. Valmistaja sallii vastukselle $R_1$ enintään $1{,}4\\,\\text{kW}$:n ja vastukselle $R_2$ enintään $0{,}75\\,\\text{kW}$:n tehon.\n\na) Laske vastusten resistanssit $R_1$ ja $R_2$.\n\nb) Paahtimessa vastukset ovat rinnan. Verkkojännite nousee $10\\,\\%$ eli arvoon $253\\,\\text{V}$. Päättele laskemalla, kumman vastuksen teho ylittää sallitun arvon.\n\nc) Selitä, miksi ylikuormittuu juuri tämä vastus, vaikka toisessa vastuksessa muuttuu enemmän energiaa.\n\nKirjoita vastauslaatikkoon kohdan b) ylikuormittuvan vastuksen teho jännitteellä $253\\,\\text{V}$.",
       "kind": [
         "data",
         "model",
@@ -402,7 +402,7 @@
     {
       "id": "fy6-6-L3-05",
       "level": 3,
-      "text": "Remontissa $2{,}0\\,\\text{kW}$:n ja $230\\,\\text{V}$:n lämmitin kytketään pistorasiaan $50\\,\\text{m}$:n jatkojohdolla, joka on kokonaan rullalla. Taulukossa on kahden johtotyypin johtimien yhteenlaskettu resistanssi (menojohdin ja paluujohdin). Lämmitin ja jatkojohto ovat sarjassa, pistorasian jännite on $230\\,\\text{V}$ ja lämmittimen resistanssi on sama kuin nimellisarvoilla.\n\na) Laske lämmittimen resistanssi sekä virta, kun käytössä on ohut johto.\n\nb) Kuinka suuri teho muuttuu sisäenergiaksi ohuessa johdossa? Laske sama paksulle johdolle.\n\nc) Selitä, miksi ohut rullattu johto lämpenee paljon enemmän kuin paksu, vaikka lämmittimen läpi kulkeva virta on kummallakin johdolla lähes sama.\n\nVastaa laatikkoon kohdan b) ohuen johdon teho.",
+      "text": "Remontissa $2{,}0\\,\\text{kW}$:n ja $230\\,\\text{V}$:n lämmitin kytketään pistorasiaan $50\\,\\text{m}$:n jatkojohdolla, joka on kokonaan rullalla. Taulukossa on kahden johtotyypin johtimien yhteenlaskettu resistanssi (menojohdin ja paluujohdin). Lämmitin ja jatkojohto ovat sarjassa, pistorasian jännite on $230\\,\\text{V}$ ja lämmittimen resistanssi on sama kuin nimellisarvoilla.\n\na) Laske lämmittimen resistanssi sekä virta, kun käytössä on ohut johto.\n\nb) Kuinka suurella teholla sähköenergiaa muuttuu sisäenergiaksi ohuessa johdossa? Laske sama paksulle johdolle.\n\nc) Selitä, miksi ohut rullattu johto lämpenee paljon enemmän kuin paksu, vaikka lämmittimen läpi kulkeva virta on kummallakin johdolla lähes sama.\n\nKirjoita vastauslaatikkoon kohdan b) ohuen johdon teho.",
       "kind": [
         "data",
         "model",

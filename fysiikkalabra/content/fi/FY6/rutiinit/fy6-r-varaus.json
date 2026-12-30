@@ -4,8 +4,8 @@
  "variantit": {
   "varaus": {
    "tilanne": {
-    "lamppu": "Lampun läpi kulkee ${{I}}\\,\\text{A}$ virta ${{t}}\\,\\text{min}$ ajan.",
-    "laturi": "Laturi antaa akkuun ${{I}}\\,\\text{A}$ virran ${{t}}\\,\\text{min}$ ajan."
+    "lamppu": "Lampun läpi kulkee ${{I}}\\,\\text{A}$:n virta ${{t}}\\,\\text{min}$:n ajan.",
+    "laturi": "Laturi syöttää akkuun ${{I}}\\,\\text{A}$:n virran ${{t}}\\,\\text{min}$:n ajan."
    },
    "kysymys": "Kuinka suuri sähkövaraus siirtyy tässä ajassa?",
    "ratkaisu": [
@@ -19,16 +19,16 @@
    ]
   },
   "aika": {
-   "tilanne": "Lampun läpi kulkee ${{I}}\\,\\text{A}$ virta, kunnes siirtynyt varaus on ${{Q}}\\,\\text{C}$.",
+   "tilanne": "Lampun läpi kulkee ${{I}}\\,\\text{A}$:n virta, kunnes siirtynyt varaus on ${{Q}}\\,\\text{C}$.",
    "kysymys": "Kuinka monta minuuttia tämä kestää?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $Q={{Q}}\\,\\text{C}$ ja $I={{I}}\\,\\text{A}$. Kysytty: aika $t$.",
     "**Periaate.** Sähkövirta on varaus jaettuna ajalla.",
     "**Kaava.** $I=\\dfrac{Q}{t}$, josta $t=\\dfrac{Q}{I}$.",
     "**Muunnos.** Tulos saadaan sekunteina ja jaetaan lopuksi luvulla $60$.",
-    "**Sijoitus.** $t=\\dfrac{ {{Q}}\\,\\text{C} }{ {{I}}\\,\\text{A} }$, ja minuutteina jaetaan vielä luvulla $60$.",
+    "**Sijoitus.** $t=\\dfrac{ {{Q}}\\,\\text{C} }{ {{I}}\\,\\text{A} }$, ja tulos muunnetaan minuuteiksi jakamalla se vielä luvulla $60$.",
     "**Vastaus.** $t={{a}}\\,\\text{min}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
-    "**Järkevyys.** $\\text{C}:\\text{A}=\\text{s}$, joten yksikkö on aika."
+    "**Järkevyys.** $\\text{C}:\\text{A}=\\text{s}$, joten tuloksen yksikkö on ajan yksikkö."
    ]
   }
  },
@@ -36,6 +36,6 @@
   "varaus-min": "Aika on vielä minuutteina. Muunna se sekunneiksi ennen kertomista.",
   "varaus-jako": "Aika on jaettu virralla. Ratkaise yhtälöstä $I=Q:t$ varaus kertomalla $t$:llä.",
   "aika-s": "Tulos on sekunteina. Kysymys pyytää ajan minuutteina.",
-  "aika-kerto": "Varaus on kerrottu virralla. Ajassa varaus jaetaan virralla."
+  "aika-kerto": "Varaus on kerrottu virralla. Aika saadaan, kun varaus jaetaan virralla."
  }
 }

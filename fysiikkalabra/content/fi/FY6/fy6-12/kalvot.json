@@ -4,7 +4,7 @@
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY6 · luku 12", "fig": "kalvo/title", "keys": ["**Potentiaali** $V$ ja potentiaaliero", "Kentän tekemä **työ** $W = qU$", "**Elektronivoltti**"], "notes": "Paljasta nuolet yksi kerrallaan: ensin voima, sitten nopeus. Kysy ensin, mihin suuntaan nuoli osoittaa."},
 
-    {"type": "tilanne", "id": "revontulet", "title": "Miksi revontulielektronit ovat niin nopeita?", "left": [{"img": "pics/fy6/fy6-12-hero.webp", "alt": "Kuvitus: revontulet talvisen Lapin yllä.", "f": false}, {"p": "Elektronit kulkevat muutaman kilovoltin potentiaalieron läpi ja törmäävät ilman atomeihin ${100\\text{–}300\\,\\text{km}}$:n korkeudella."}], "notes": "Kerää oppilaiden selityksiä. Palaa kysymykseen esimerkissä."},
+    {"type": "tilanne", "id": "revontulet", "title": "Miksi revontulielektronit ovat niin nopeita?", "left": [{"img": "pics/fy6/fy6-12-hero.webp", "alt": "Kuvitus: revontulet talvisen Lapin yllä.", "f": false}, {"p": "Elektronit kulkevat muutaman kilovoltin potentiaalieron läpi ja törmäävät ilman atomeihin ${100\\text{–}300\\,\\text{km}}$:n korkeudella."}], "notes": "Kerää opiskelijoiden selityksiä. Palaa kysymykseen esimerkissä."},
 
     {"type": "tilanne", "id": "painovoima", "title": "Sähkökenttä tekee työtä kuten painovoima", "left": [{"fig": "kalvo/kentta", "crop": "0 0 620 346", "f": false}, {"p": "Maan pinnan lähellä paino $m\\overline{g}$ ja levyjen välisessä **homogeenisessa** kentässä voima $\\qf{q\\overline{E}}$ ovat joka kohdassa samat. Kumpikin tekee työtä."}], "notes": "Ylempi levy on positiivinen. Voima ja siirtymä ovat samansuuntaiset, joten työ on positiivinen. Kuva ei ole mittakaavassa."},
 

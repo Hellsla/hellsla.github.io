@@ -7,7 +7,7 @@
 **Muunnokset:** $Q = 4{,}8\,\mu\text{C} = 4{,}8 \cdot 10^{-6}\,\text{C}$
 **Sijoitus:** $C = \dfrac{4{,}8 \cdot 10^{-6}\,\text{C}}{12\,\text{V}} = 0{,}40 \cdot 10^{-6}\,\text{F} = 0{,}40\,\mu\text{F}$
 **Vastaus:** $0{,}40\,\mu\text{F}$, kaksi merkitsevää numeroa kuten varauksessa ja jännitteessä.
-**Järkevyys:** Kapasitanssin $0{,}40\,\mu\text{F}$ kondensaattoriin tulee $0{,}40\,\mu\text{C}$ jokaista volttia kohti, ja $12 \cdot 0{,}40\,\mu\text{C} = 4{,}8\,\mu\text{C}$. Kymmenesosamikrofaradeja on tavallinen kapasitanssi pienelle kondensaattorille.
+**Järkevyys:** Kondensaattoriin, jonka kapasitanssi on $0{,}40\,\mu\text{F}$, tulee $0{,}40\,\mu\text{C}$ jokaista volttia kohti, ja $12 \cdot 0{,}40\,\mu\text{C} = 4{,}8\,\mu\text{C}$. Muutama kymmenesosa mikrofaradia on pienelle kondensaattorille tavallinen kapasitanssi.
 
 ## fy6-13-L1-02
 **Annettu:** kapasitanssi $C = 470\,\mu\text{F}$, jännite $U = 9{,}0\,\text{V}$
@@ -43,7 +43,7 @@
 **Annettu:** kuvaajan jännite varauksen funktiona, jännite $U = 12\,\text{V}$
 **Kysytty:** varastoitunut energia $W$ mikrojouleina
 **Periaate:** Latauksessa jännite kasvaa samassa suhteessa kuin varaus. Energia on kuvaajan ja varausakselin väliin jäävän kolmion pinta-ala eli puolet varauksen ja jännitteen tulosta.
-**Kuvaajan lukeminen:** Jännitteen $12\,\text{V}$ ruudukkoviiva kohtaa suoran varauksen $60\,\mu\text{C}$ ruudukkoviivalla. Kolmion kanta on siis $60\,\mu\text{C}$ ja korkeus $12\,\text{V}$.
+**Kuvaajan lukeminen:** Kuvaaja leikkaa jännitteen $12\,\text{V}$ ruudukkoviivan varauksen $60\,\mu\text{C}$ kohdalla. Kolmion kanta on siis $60\,\mu\text{C}$ ja korkeus $12\,\text{V}$.
 **Kaava:** $W = \tfrac{1}{2} Q U$
 **Muunnokset:** Ei tarvita: $\mu\text{C} \cdot \text{V} = \mu\text{J}$, koska $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
 **Sijoitus:** $W = \tfrac{1}{2} \cdot 60\,\mu\text{C} \cdot 12\,\text{V} = 3{,}6 \cdot 10^{2}\,\mu\text{J}$
@@ -193,15 +193,15 @@ Virta ei ole suurin silloin, kun jännite tai varaus on suurin, vaan silloin, ku
 **Kuvaajan lukeminen:** Jännitteen kasvu sekunnin aikana on $3{,}5\,\text{V}$ välillä $0\text{–}1\,\text{s}$, $2{,}0\,\text{V}$ välillä $1\text{–}2\,\text{s}$, $1{,}4\,\text{V}$ välillä $2\text{–}3\,\text{s}$, $0{,}8\,\text{V}$ välillä $3\text{–}4\,\text{s}$, $0{,}5\,\text{V}$ välillä $4\text{–}5\,\text{s}$ ja $0{,}3\,\text{V}$ välillä $5\text{–}6\,\text{s}$. Kuvaaja on jyrkimmillään alussa ja muuttuu koko ajan loivemmaksi.
 
 ## fy6-13-L2-07
-**Annettu:** kapasitanssi $C = 220\,\mu\text{F}$, lähteen jännite $U = 24\,\text{V}$, oppilaan tulos $QU = 127\,\text{mJ}$
-**Kysytty:** a) oppilaan päättelyn virhe, b) varastoitunut energia $W$ millijouleina
+**Annettu:** kapasitanssi $C = 220\,\mu\text{F}$, lähteen jännite $U = 24\,\text{V}$, opiskelijan tulos $QU = 127\,\text{mJ}$
+**Kysytty:** a) opiskelijan päättelyn virhe, b) varastoitunut energia $W$ millijouleina
 **Periaate:** Lähde siirtää varauksen $Q$ levystä toiseen koko jännitteensä $U$ yli ja antaa siis energian $QU$. Kondensaattorin jännite kasvaa latauksessa nollasta arvoon $U$, joten varaus siirtyy keskimäärin jännitteen $\tfrac{U}{2}$ yli ja kondensaattoriin varastoituu vain puolet lähteen antamasta energiasta.
 **Kaava:** $W = \tfrac{1}{2} C U^2$
 **Muunnokset:** $C = 220\,\mu\text{F} = 220 \cdot 10^{-6}\,\text{F}$
 **Sijoitus:** $W = \tfrac{1}{2} \cdot 220 \cdot 10^{-6}\,\text{F} \cdot (24\,\text{V})^2 = 0{,}0634\,\text{J} = 63{,}4\,\text{mJ}$
 **Vastaus:** $63\,\text{mJ}$, kaksi merkitsevää numeroa, koska rajoittava tieto on jännite $24\,\text{V}$; kapasitanssissa $220\,\mu\text{F}$ on kolme.
-**Mallivastaus virheestä:** Oppilaan laskema $QU = 127\,\text{mJ}$ on lähteen antama energia, mutta kondensaattoriin varastoituu siitä vain puolet. Latauksen aikana kondensaattorin jännite on aluksi nolla ja kasvaa vasta vähitellen arvoon $24\,\text{V}$, joten varaus ei siirry koko ajan täyden jännitteen yli. Toinen puoli, noin $63\,\text{mJ}$, muuttuu johtimien ja vastusten sisäenergiaksi ja siirtyy lämpönä ympäristöön.
-**Järkevyys:** Varastoitunut energia on $$\begin{aligned} &\tfrac{1}{2} \cdot 5{,}28\,\text{mC} \cdot 24\,\text{V} \\ &= 63{,}4\,\text{mJ} \end{aligned}$$, sama tulos, ja se on tasan puolet oppilaan luvusta $127\,\text{mJ}$.
+**Mallivastaus virheestä:** Opiskelijan laskema $QU = 127\,\text{mJ}$ on lähteen antama energia, mutta kondensaattoriin varastoituu siitä vain puolet. Latauksen aikana kondensaattorin jännite on aluksi nolla ja kasvaa vasta vähitellen arvoon $24\,\text{V}$, joten varaus ei siirry koko ajan täyden jännitteen yli. Toinen puoli, noin $63\,\text{mJ}$, muuttuu johtimien ja vastusten sisäenergiaksi ja siirtyy lämpönä ympäristöön.
+**Järkevyys:** Varastoitunut energia on $$\begin{aligned} &\tfrac{1}{2} \cdot 5{,}28\,\text{mC} \cdot 24\,\text{V} \\ &= 63{,}4\,\text{mJ} \end{aligned}$$, sama tulos, ja se on tasan puolet opiskelijan luvusta $127\,\text{mJ}$.
 
 ## fy6-13-L3-04
 **Annettu:** latausvirta $I = 15\,\text{mA}$, taulukon pisteet $(t;\ U)$: $(0\,\text{s};\ 0\,\text{V})$, $(2\,\text{s};\ 203\,\text{V})$, $(4\,\text{s};\ 396\,\text{V})$, $(6\,\text{s};\ 607\,\text{V})$, $(8\,\text{s};\ 805\,\text{V})$, $(10\,\text{s};\ 992\,\text{V})$ ja $(12\,\text{s};\ 1201\,\text{V})$, iskun jännite $1{,}8\,\text{kV}$, purkautumisaika $5{,}0\,\text{ms}$
@@ -223,7 +223,7 @@ Virta ei ole suurin silloin, kun jännite tai varaus on suurin, vaan silloin, ku
 **Muunnokset:** $A = 100\,\text{cm}^2 = 1{,}0 \cdot 10^{-2}\,\text{m}^2$, $d = 0{,}050\,\text{mm} = 5{,}0 \cdot 10^{-5}\,\text{m}$, $60\,\text{MV/m} = 60 \cdot 10^{6}\,\text{V/m}$ ja $14\,\text{MV/m} = 14 \cdot 10^{6}\,\text{V/m}$
 **Sijoitus:** Teflon: $U = \tfrac{1}{2} \cdot 60 \cdot 10^{6}\,\tfrac{\text{V}}{\text{m}} \cdot 5{,}0 \cdot 10^{-5}\,\text{m} = 1500\,\text{V}$, $\varepsilon_0 \varepsilon_\text{r} A = 1{,}86 \cdot 10^{-13}\,\text{F} \cdot \text{m}$, josta $C = \dfrac{1{,}86 \cdot 10^{-13}\,\text{F} \cdot \text{m}}{5{,}0 \cdot 10^{-5}\,\text{m}} = 3{,}72\,\text{nF}$ ja $W = \tfrac{1}{2} \cdot 3{,}72 \cdot 10^{-9}\,\text{F} \cdot (1500\,\text{V})^2 = 4{,}18\,\text{mJ}$. Lasille $U = 350\,\text{V}$, $C = 9{,}92\,\text{nF}$ ja $W = \tfrac{1}{2} \cdot 9{,}92 \cdot 10^{-9}\,\text{F} \cdot (350\,\text{V})^2 = 0{,}607\,\text{mJ}$. Suhde on $\dfrac{4{,}18\,\text{mJ}}{0{,}607\,\text{mJ}} = 6{,}89$.
 **Vastaus:** $6{,}9$, kaksi merkitsevää numeroa kuten taulukon arvoissa. Suhde on pelkkä luku, jolla ei ole yksikköä.
-**Mallivastaus c):** Sijoittamalla $C$ ja $U$ energian kaavaan saadaan $W = \tfrac{1}{8} \varepsilon_0 \varepsilon_\text{r} E_\text{max}^2 A d$, joten samoilla mitoilla energia on verrannollinen suureeseen $\varepsilon_\text{r} E_\text{max}^2$. Lasin suhteellinen permittiivisyys on teflonia $\tfrac{5{,}6}{2{,}1} \approx 2{,}67$-kertainen, mutta teflonin läpilyöntilujuus on lasia $\tfrac{60}{14} = 4{,}3$-kertainen ja se tulee kaavaan neliönä: $\left(\tfrac{60}{14}\right)^2 \approx 18{,}4$. Suhde on $\tfrac{18{,}4}{2{,}67} \approx 6{,}9$: teflon kestää paljon suuremman jännitteen ja varastoi siksi enemmän energiaa, vaikka lasin kapasitanssi on suurempi.
+**Mallivastaus c):** Sijoittamalla $C$ ja $U$ energian kaavaan saadaan $W = \tfrac{1}{8} \varepsilon_0 \varepsilon_\text{r} E_\text{max}^2 A d$, joten samoilla mitoilla energia on verrannollinen suureeseen $\varepsilon_\text{r} E_\text{max}^2$. Lasin suhteellinen permittiivisyys on $\tfrac{5{,}6}{2{,}1} \approx 2{,}67$-kertainen teflonin arvoon verrattuna, mutta teflonin läpilyöntilujuus on $\tfrac{60}{14} = 4{,}3$-kertainen lasin arvoon verrattuna, ja läpilyöntilujuus on kaavassa toisessa potenssissa: $\left(\tfrac{60}{14}\right)^2 \approx 18{,}4$. Suhde on $\tfrac{18{,}4}{2{,}67} \approx 6{,}9$: teflon kestää paljon suuremman jännitteen ja varastoi siksi enemmän energiaa, vaikka lasin kapasitanssi on suurempi.
 **Järkevyys:** Teflonilla jännite on $1500\,\text{V}$ ja lasilla $350\,\text{V}$, ja kapasitanssit ovat $3{,}72\,\text{nF}$ ja $9{,}92\,\text{nF}$. Suhde saadaan myös näistä: $\tfrac{3{,}72}{9{,}92} \cdot \left(\tfrac{1500}{350}\right)^2 = 0{,}375 \cdot 18{,}4 = 6{,}9$.
 
 ## fy6-13-L1-10
@@ -233,11 +233,11 @@ Virta ei ole suurin silloin, kun jännite tai varaus on suurin, vaan silloin, ku
 **Kaava:** $C = \dfrac{\varepsilon_0 \varepsilon_\text{r} A}{d}$
 **Muunnokset:** $A = 250\,\text{cm}^2 = 250 \cdot 10^{-4}\,\text{m}^2 = 0{,}025\,\text{m}^2$, $d = 0{,}10\,\text{mm} = 1{,}0 \cdot 10^{-4}\,\text{m}$ ja lopuksi $1\,\text{nF} = 10^{-9}\,\text{F}$
 **Sijoitus:** $C = \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 2{,}3 \cdot 0{,}025\,\text{m}^2}{1{,}0 \cdot 10^{-4}\,\text{m}} = 5{,}09 \cdot 10^{-9}\,\text{F} = 5{,}09\,\text{nF}$
-**Vastaus:** $C \approx 5{,}1\,\text{nF}$, kaksi merkitsevää numeroa kuten paksuudessa ja taulukon arvossa $\varepsilon_\text{r} = 2{,}3$. Arvo $\varepsilon_\text{r}$ on MAFY-taulukosta *Eristeiden suhteellisia permittiivisyyksiä*; vastaus hyväksytään noin $\pm 5\,\%$ tarkkuudella.
-**Järkevyys:** Ilmalla ($\varepsilon_\text{r} = 1$) saataisiin $\tfrac{8{,}854 \cdot 10^{-12} \cdot 0{,}025}{1{,}0 \cdot 10^{-4}}\,\text{F} \approx 2{,}2\,\text{nF}$, ja polyeteeni kertoo sen luvulla $2{,}3$, joten tulos on noin $5\,\text{nF}$. Ohut eriste ja suuri pinta-ala antavat nanofaradien suuruusluokan.
+**Vastaus:** $C \approx 5{,}1\,\text{nF}$, kaksi merkitsevää numeroa kuten paksuudessa ja taulukon arvossa $\varepsilon_\text{r} = 2{,}3$. Arvo $\varepsilon_\text{r}$ on MAFY-taulukosta *Eristeiden suhteellisia permittiivisyyksiä*; vastaus hyväksytään noin $\pm 5\,\%$:n tarkkuudella.
+**Järkevyys:** Ilmalla ($\varepsilon_\text{r} = 1$) saataisiin $\tfrac{8{,}854 \cdot 10^{-12} \cdot 0{,}025}{1{,}0 \cdot 10^{-4}}\,\text{F} \approx 2{,}2\,\text{nF}$, ja polyeteeni kasvattaa sen $2{,}3$-kertaiseksi, joten tulos on noin $5\,\text{nF}$. Ohut eriste ja suuri pinta-ala antavat nanofaradien suuruusluokan.
 
 ## fy6-13-L2-08
-**Annettu:** kuvaaja: suora origosta pisteeseen $(120\,\mu\text{C};\ 8\,\text{V})$, ladattu jännite $U = 7{,}0\,\text{V}$
+**Annettu:** kuvaaja: suora origosta pisteeseen $(120\,\mu\text{C};\ 8\,\text{V})$, latausjännite $U = 7{,}0\,\text{V}$
 **Kysytty:** varastoitunut energia $W$ mikrojouleina
 **Periaate:** Kondensaattorin kapasitanssi on varauksen ja jännitteen suhde, joka on vakio, ja siksi $(Q, U)$-kuvaaja on origon kautta kulkeva suora. Kapasitanssi saadaan siis mistä tahansa suoran pisteestä. Energia lasketaan kapasitanssista ja jännitteestä.
 **Kuvaajan lukeminen:** Suoran päätepiste on ruudukon kohdalla $Q = 120\,\mu\text{C}$ ja $U = 8\,\text{V}$. Kapasitanssi lasketaan tästä pisteestä, ja jännite $7{,}0\,\text{V}$ on tehtävän tieto.
@@ -309,4 +309,4 @@ Akku sopii käyttöön, jossa energiaa tarvitaan paljon ja pitkään: puhelin, s
 
 **Vastaus:** $10^{1}\,\text{J}$.
 
-**Järkevyys:** Ääriarvoilla $C = 90\ldots110\,\mu\text{F}$ ja $U = 270\ldots330\,\text{V}$ energia on $3{,}3\ldots6{,}0\,\text{J}$ eli aina sama suuruusluokka. Luku on järkevä: omenan ($100\,\text{g}$) nosto metrin korkeuteen vaatii noin $1\,\text{J}$, ja salamavalo välähtää hetken yhtä suurella energialla kuin nostaisi muutaman omenan metrin ylös.
+**Järkevyys:** Ääriarvoilla $C = 90\ldots110\,\mu\text{F}$ ja $U = 270\ldots330\,\text{V}$ energia on $3{,}3\ldots6{,}0\,\text{J}$ eli aina sama suuruusluokka. Luku on järkevä: omenan ($100\,\text{g}$) nosto metrin korkeuteen vaatii noin $1\,\text{J}$, ja salamavalon välähdyksen energialla nostaisi muutaman omenan metrin korkeuteen.

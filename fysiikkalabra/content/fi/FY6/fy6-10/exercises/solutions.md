@@ -16,7 +16,7 @@
 **Muunnokset:** $q_1 = 15 \cdot 10^{-9}\,\text{C}$, $q_2 = 25 \cdot 10^{-9}\,\text{C}$ ja $r = 4{,}0 \cdot 0{,}01\,\text{m} = 0{,}040\,\text{m}$; lopuksi $1\,\text{N} = 1000\,\text{mN}$.
 **Sijoitus:** $$\begin{aligned} F &= 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{15 \cdot 10^{-9}\,\text{C} \cdot 25 \cdot 10^{-9}\,\text{C}}{(0{,}040\,\text{m})^2} \\ &= 2{,}107 \cdot 10^{-3}\,\text{N} \\ &= 2{,}107\,\text{mN} \end{aligned}$$
 **Vastaus:** $2{,}1\,\text{mN}$, kaksi merkitsevää numeroa kuten varauksissa ja etäisyydessä.
-**Järkevyys:** Varausten tulo on $3{,}75 \cdot 10^{-16}\,\text{C}^2$ ja $r^2 = 1{,}6 \cdot 10^{-3}\,\text{m}^2$, joten arvio $9 \cdot 10^{9} \cdot 4 \cdot 10^{-16} : 1{,}6 \cdot 10^{-3} \approx 2 \cdot 10^{-3}\,\text{N}$ on lähellä. Simulaatiossa kaksi $20\,\text{nC}$:n palloa $3{,}0\,\text{cm}$:n päässä toisistaan hylkivät voimalla $4{,}0\,\text{mN}$, joten muutaman millinewtonin voima on uskottava.
+**Järkevyys:** Varausten tulo on $3{,}75 \cdot 10^{-16}\,\text{C}^2$ ja $r^2 = 1{,}6 \cdot 10^{-3}\,\text{m}^2$, joten arvio $9 \cdot 10^{9} \cdot 4 \cdot 10^{-16} : 1{,}6 \cdot 10^{-3} \approx 2 \cdot 10^{-3}\,\text{N}$ on lähellä. Simulaatiossa kaksi $20\,\text{nC}$:n palloa $3{,}0\,\text{cm}$:n päässä toisistaan hylkii toisiaan voimalla $4{,}0\,\text{mN}$, joten muutaman millinewtonin voima on uskottava.
 
 ## fy6-10-L1-03
 **Annettu:** salamassa siirtynyt varaus $Q = 5{,}0\,\text{C}$, aika $t = 0{,}20\,\text{ms}$
@@ -56,17 +56,17 @@
 **Muunnokset:** $q_1 = q_2 = 30 \cdot 10^{-9}\,\text{C}$ ja $F = 2{,}0\,\text{mN} = 2{,}0 \cdot 10^{-3}\,\text{N}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
 **Sijoitus:** $$\begin{aligned} r^2 &= 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{(30 \cdot 10^{-9}\,\text{C})^2}{2{,}0 \cdot 10^{-3}\,\text{N}} \\ &= 4{,}045 \cdot 10^{-3}\,\text{m}^2 \end{aligned}$$, joten $r = \sqrt{4{,}045 \cdot 10^{-3}\,\text{m}^2} = 0{,}0636\,\text{m} = 6{,}36\,\text{cm}$
 **Vastaus:** $6{,}4\,\text{cm}$, kaksi merkitsevää numeroa kuten varauksissa ja voimassa.
-**Järkevyys:** Sijoitetaan takaisin: $$\begin{aligned} &8{,}988 \cdot 10^{9} \cdot 9{,}0 \cdot 10^{-16} \\ &: 0{,}0636^2\,\text{N} \\ &= 2{,}0 \cdot 10^{-3}\,\text{N} \end{aligned}$$. Lisäksi $20\,\text{nC}$:n pallot $6{,}0\,\text{cm}$:n päässä hylkivät voimalla $1{,}0\,\text{mN}$, joten suuremmilla varauksilla kaksinkertainen voima samalla etäisyydellä on uskottava.
+**Järkevyys:** Sijoitetaan takaisin: $$\begin{aligned} &8{,}988 \cdot 10^{9} \cdot 9{,}0 \cdot 10^{-16} \\ &: 0{,}0636^2\,\text{N} \\ &= 2{,}0 \cdot 10^{-3}\,\text{N} \end{aligned}$$. Lisäksi $20\,\text{nC}$:n pallot $6{,}0\,\text{cm}$:n päässä toisistaan hylkivät toisiaan voimalla $1{,}0\,\text{mN}$, joten suuremmilla varauksilla kaksinkertainen voima samalla etäisyydellä on uskottava.
 
 ## fy6-10-L2-02
 **Annettu:** voima $F_1 = 3{,}6\,\text{mN}$ etäisyydellä $r_1 = 4{,}0\,\text{cm}$, uusi etäisyys $r_2 = 10\,\text{cm}$; varaukset pysyvät samoina
 **Kysytty:** voima $F_2$ millinewtoneina
-**Periaate:** Coulombin laissa varaukset ja $k$ pysyvät samoina, joten voima on kääntäen verrannollinen etäisyyden neliöön. Kun lait kirjoitetaan molemmille etäisyyksille ja jaetaan, tuntemattomat varaukset supistuvat.
+**Periaate:** Coulombin laissa varaukset ja $k$ pysyvät samoina, joten voima on kääntäen verrannollinen etäisyyden neliöön. Kun laki kirjoitetaan molemmille etäisyyksille ja yhtälöt jaetaan keskenään, tuntemattomat varaukset supistuvat.
 **Kaava:** $$\begin{aligned} F_1 &= k\,\dfrac{\lvert q_1 q_2 \rvert}{r_1^2} \\ F_2 &= k\,\dfrac{\lvert q_1 q_2 \rvert}{r_2^2} \\ \dfrac{F_2}{F_1} &= \dfrac{r_1^2}{r_2^2} \\ F_2 &= F_1 \left(\dfrac{r_1}{r_2}\right)^2 \end{aligned}$$
 **Muunnokset:** Ei tarvita: etäisyyksien suhteessa senttimetrit supistuvat, ja voima saadaan samassa yksikössä kuin $F_1$.
 **Sijoitus:** $F_2 = 3{,}6\,\text{mN} \cdot \left(\dfrac{4{,}0\,\text{cm}}{10\,\text{cm}}\right)^2 = 3{,}6\,\text{mN} \cdot 0{,}16 = 0{,}576\,\text{mN}$
 **Vastaus:** $0{,}58\,\text{mN}$, kaksi merkitsevää numeroa kuten voimassa ja etäisyydessä $4{,}0\,\text{cm}$.
-**Järkevyys:** Etäisyys kasvaa $2{,}5$-kertaiseksi, joten voima pienenee $2{,}5^2 = 6{,}25$:nteen osaan: $3{,}6\,\text{mN} : 6{,}25 = 0{,}58\,\text{mN}$. Voima pieneni selvästi enemmän kuin etäisyys kasvoi, kuten etäisyyden neliöstä seuraa.
+**Järkevyys:** Etäisyys kasvaa $2{,}5$-kertaiseksi, joten voima jaetaan luvulla $2{,}5^2 = 6{,}25$: $3{,}6\,\text{mN} : 6{,}25 = 0{,}58\,\text{mN}$. Voima pieneni selvästi enemmän kuin etäisyys kasvoi, kuten etäisyyden neliöstä seuraa.
 
 ## fy6-10-L2-03
 **Annettu:** varaukset ennen kosketusta $Q_1 = +18\,\text{nC}$ ja $Q_2 = -6{,}0\,\text{nC}$, etäisyys kosketuksen jälkeen $r = 4{,}0\,\text{cm}$; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
@@ -127,7 +127,7 @@ Väite, jonka mukaan villa jäisi neutraaliksi, on väärä, koska sauvan saamat
 
 Väite varauksen häviämisestä on väärä, koska varaus säilyy.
 
-Väite, jonka mukaan myös villa olisi negatiivinen, on väärä, koska molemmat kappaleet eivät voi saada elektroneja ilman, että ne tulevat jostain.
+Väite, jonka mukaan myös villa olisi negatiivinen, on väärä, koska molemmat kappaleet eivät voi saada elektroneja, ilman että ne tulevat jostain.
 
 ## fy6-10-L1-07
 **Kysytty:** mitä sähköiselle voimalle tapahtuu, kun varausten etäisyys kaksinkertaistetaan
@@ -148,7 +148,7 @@ Väite, jonka mukaan myös villa olisi negatiivinen, on väärä, koska molemmat
 **Annettu:** taulukon mittaukset $F$ etäisyyksillä $r = 2{,}0$; $3{,}0$; $4{,}0$; $5{,}0$; $6{,}0$ ja $8{,}0\,\text{cm}$; pallojen varaukset ovat yhtä suuret; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Kysytty:** a) kuvaajan avulla osoitus, että $F \propto r^{-2}$; b) kummankin pallon varaus $q$ nanocoulombeina
 **Periaate:** Jos Coulombin laki pätee, $F = k\,\dfrac{q^2}{r^2} = k q^2 \cdot \dfrac{1}{r^2}$, joten voima on suoraan verrannollinen suureeseen $1 : r^2$. Silloin pisteet $(1 : r^2,\, F)$ ovat suoralla, joka kulkee origon kautta, ja suoran kulmakerroin on $k q^2$.
-**Kuvaajan lukeminen:** Suureet $1 : r^2$ ovat $2500$; $1111$; $625$; $400$; $278$ ja $156\,\text{m}^{-2}$.
+**Kuvaajan lukeminen:** Suureen $1 : r^2$ arvot ovat $2500$; $1111$; $625$; $400$; $278$ ja $156\,\text{m}^{-2}$.
 
 Pisteet $(1 : r^2,\, F)$ asettuvat hajonnan puitteissa origon kautta kulkevalle suoralle, joten $F$ on kääntäen verrannollinen etäisyyden neliöön.
 
@@ -165,7 +165,7 @@ Kulmakerroin luetaan sovitetulta suoralta kaukana origosta olevasta pisteestä, 
 **Annettu:** parin A varaukset $20\,\text{nC}$ ja $20\,\text{nC}$; parin B varaukset $20\,\text{nC}$ ja $q_\text{B}$; voimat taulukossa viidellä etäisyydellä; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Kysytty:** a) voimien suhteet $F_\text{B} : F_\text{A}$ ja miksi ne ovat suunnilleen samat; b) varaus $q_\text{B}$ nanocoulombeina
 **Periaate:** Samalla etäisyydellä $F = k\,\dfrac{\lvert q_1 q_2 \rvert}{r^2}$, joten $$\begin{aligned} &F_\text{B} : F_\text{A} \\ &= (k \cdot 20\,\text{nC} \cdot q_\text{B} : r^2) \\ &: (k \cdot 20\,\text{nC} \cdot 20\,\text{nC} : r^2) \\ &= q_\text{B} : 20\,\text{nC} \end{aligned}$$. Etäisyys $r$ ja vakio $k$ supistuvat, joten suhde on sama kaikilla etäisyyksillä; taulukossa vaihtelu johtuu mittaushajonnasta.
-**Taulukon lukeminen:** Suhteet ovat $\dfrac{31{,}0}{9{,}1} = 3{,}41$; $\dfrac{14{,}4}{3{,}9} = 3{,}69$; $\dfrac{7{,}6}{2{,}3} = 3{,}30$; $\dfrac{3{,}5}{1{,}0} = 3{,}50$ ja $\dfrac{1{,}95}{0{,}55} = 3{,}55$. Ne ovat kaikilla etäisyyksillä lähellä samaa arvoa, joten voima on molemmilla pareilla etäisyyden suhteen samanlainen ja parin B voima on aina noin $3{,}5$-kertainen parin A voimaan verrattuna.
+**Taulukon lukeminen:** Suhteet ovat $\dfrac{31{,}0}{9{,}1} = 3{,}41$; $\dfrac{14{,}4}{3{,}9} = 3{,}69$; $\dfrac{7{,}6}{2{,}3} = 3{,}30$; $\dfrac{3{,}5}{1{,}0} = 3{,}50$ ja $\dfrac{1{,}95}{0{,}55} = 3{,}55$. Ne ovat kaikilla etäisyyksillä lähellä samaa arvoa, joten voima riippuu etäisyydestä samalla tavalla molemmissa pareissa ja parin B voima on aina noin $3{,}5$-kertainen parin A voimaan verrattuna.
 **Kaava:** $$\begin{aligned} \dfrac{F_\text{B}}{F_\text{A}} &= \dfrac{q_\text{B}}{20\,\text{nC}} \\ q_\text{B} &= 20\,\text{nC} \cdot \left(F_\text{B} : F_\text{A}\right)_\text{ka} \end{aligned}$$
 **Muunnokset:** Ei tarvita: voimat ovat samassa yksikössä ja suhde on yksikötön; varaus saadaan nanocoulombeina.
 **Sijoitus:** Suhteiden summa on $17{,}45$, joten keskiarvo on $\left(F_\text{B} : F_\text{A}\right)_\text{ka} = 17{,}45 : 5 = 3{,}49$ ja $q_\text{B} = 20\,\text{nC} \cdot 3{,}49 = 69{,}8\,\text{nC}$
@@ -175,7 +175,7 @@ Kulmakerroin luetaan sovitetulta suoralta kaukana origosta olevasta pisteestä, 
 ## fy6-10-L2-07
 **Annettu:** $q_1 = +8{,}0\,\text{nC}$, $q_2 = +12\,\text{nC}$, $r = 3{,}0\,\text{cm}$; opiskelijan tulos $0{,}029\,\text{mN}$; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Kysytty:** a) virhe opiskelijan ratkaisussa; b) voiman suuruus $F$ millinewtoneina
-**Periaate:** Opiskelija on jakanut etäisyydellä $r$ eikä sen neliöllä $r^2$. Coulombin lain mukaan voima on kääntäen verrannollinen etäisyyden neliöön, joten nimittäjässä on oltava $r^2$. Virhe tekee tuloksesta kymmeniä kertoja liian pienen, koska etäisyys $0{,}030\,\text{m}$ on pieni luku: jakaminen luvulla $0{,}030$ suurentaa tulosta vähemmän kuin jakaminen luvulla $0{,}030^2 = 9{,}0 \cdot 10^{-4}$.
+**Periaate:** Opiskelija on jakanut etäisyydellä $r$ eikä sen neliöllä $r^2$. Coulombin lain mukaan voima on kääntäen verrannollinen etäisyyden neliöön, joten nimittäjässä on oltava $r^2$. Virheen takia tulos on vain noin kolme sadasosaa oikeasta, koska etäisyys $0{,}030\,\text{m}$ on pieni luku: jakaminen luvulla $0{,}030$ suurentaa tulosta vähemmän kuin jakaminen luvulla $0{,}030^2 = 9{,}0 \cdot 10^{-4}$.
 **Kaava:** $F = k\,\dfrac{\lvert q_1 q_2 \rvert}{r^2}$
 **Muunnokset:** $q_1 = 8{,}0\,\text{nC} = 8{,}0 \cdot 10^{-9}\,\text{C}$; $q_2 = 12\,\text{nC} = 12 \cdot 10^{-9}\,\text{C}$; $r = 3{,}0\,\text{cm} = 3{,}0 \cdot 0{,}01\,\text{m} = 0{,}030\,\text{m}$; lopuksi $1\,\text{N} = 1000\,\text{mN}$.
 **Sijoitus:** $$\begin{aligned} F &= 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{8{,}0 \cdot 10^{-9}\,\text{C} \cdot 12 \cdot 10^{-9}\,\text{C}}{(0{,}030\,\text{m})^2} \\ &= 9{,}587 \cdot 10^{-4}\,\text{N} \\ &= 0{,}9587\,\text{mN} \end{aligned}$$
@@ -247,7 +247,7 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 **Muunnokset:** $q_1 = 5{,}0\,\text{nC} = 5{,}0 \cdot 10^{-9}\,\text{C}$; $q_2 = 8{,}0\,\text{nC} = 8{,}0 \cdot 10^{-9}\,\text{C}$; $r = 4{,}0\,\text{cm} = 4{,}0 \cdot 0{,}01\,\text{m} = 0{,}040\,\text{m}$; lopuksi $1\,\text{N} = 1000\,\text{mN}$.
 **Sijoitus:** $$\begin{aligned} F &= 8{,}987\,55 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{5{,}0 \cdot 10^{-9}\,\text{C} \cdot 8{,}0 \cdot 10^{-9}\,\text{C}}{(0{,}040\,\text{m})^2} \\ &= 2{,}247 \cdot 10^{-4}\,\text{N} \\ &= 0{,}2247\,\text{mN} \end{aligned}$$
 **Vastaus:** $0{,}22\,\text{mN}$, kaksi merkitsevää numeroa kuten varauksissa ja etäisyydessä. Voima on hylkivä, koska varaukset ovat samanmerkkisiä. Vastaus hyväksytään taulukon painoksesta riippumattomalla toleranssilla.
-**Järkevyys:** Arvio: $$\begin{aligned} &9 \cdot 10^{9} \cdot 40 \cdot 10^{-18} \\ &: 1{,}6 \cdot 10^{-3}\,\text{N} \\ &\approx 2{,}3 \cdot 10^{-4}\,\text{N} \end{aligned}$$ on sama suuruusluokka. Voima on pieni, kuten nanocoulombin varauksilla odottaa.
+**Järkevyys:** Arvio: $$\begin{aligned} &9 \cdot 10^{9} \cdot 40 \cdot 10^{-18} \\ &: 1{,}6 \cdot 10^{-3}\,\text{N} \\ &\approx 2{,}3 \cdot 10^{-4}\,\text{N} \end{aligned}$$ on sama suuruusluokka. Voima on pieni, kuten nanocoulombien varauksilla voi odottaa.
 
 ## fy6-10-L2-09
 **Annettu:** kuvaaja kahden samanlaisen, yhtä suuresti varatun pallon välisestä voimasta $F$ etäisyyden $r$ funktiona, $r = 4{,}0\,\text{cm}$; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
@@ -280,4 +280,4 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 **Arvio päässä.** $$\begin{aligned} F &\approx 9 \cdot 10^{9} \cdot \dfrac{(1{,}6 \cdot 10^{-19})^2}{(5 \cdot 10^{-11})^2}\,\text{N} \\ &= 9 \cdot 10^{9} \cdot 2{,}6 \cdot 10^{-38} : 2{,}5 \cdot 10^{-21}\,\text{N} \\ &\approx 10^{-7}\,\text{N} \end{aligned}$$
 **Tarkempi lasku.** $$\begin{aligned} F &= 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{(1{,}602 \cdot 10^{-19}\,\text{C})^2}{(5{,}3 \cdot 10^{-11}\,\text{m})^2} \\ &= 8{,}2 \cdot 10^{-8}\,\text{N} \end{aligned}$$
 **Vastaus:** $10^{-7}\,\text{N}$. Perustelu: $F = k e^2 : r^2$, kumpikin varaus $e$ ja etäisyys metreinä neliöitynä.
-**Järkevyys:** Etäisyys $0{,}50 \ldots 0{,}60 \cdot 10^{-10}\,\text{m}$ antaa $6{,}4 \ldots 9{,}2 \cdot 10^{-8}\,\text{N}$, aina suuruusluokkaa $10^{-7}\,\text{N}$. Voima on newtoneina pieni, mutta elektronin massalla $9{,}1 \cdot 10^{-31}\,\text{kg}$ se antaa kiihtyvyyden $a = F : m \approx 9 \cdot 10^{22}\,\text{m/s}^2$, siis noin $10^{23}\,\text{m/s}^2$. Hiukkasten välinen painovoima on mitätön, joten sähköinen voima määrää atomin.
+**Järkevyys:** Etäisyys $0{,}50 \ldots 0{,}60 \cdot 10^{-10}\,\text{m}$ antaa $6{,}4 \ldots 9{,}2 \cdot 10^{-8}\,\text{N}$, aina suuruusluokkaa $10^{-7}\,\text{N}$. Voima on newtoneina pieni, mutta elektronin massalla $9{,}1 \cdot 10^{-31}\,\text{kg}$ se antaa kiihtyvyyden $a = F : m \approx 9 \cdot 10^{22}\,\text{m/s}^2$, siis noin $10^{23}\,\text{m/s}^2$. Hiukkasten välinen painovoima on mitätön, joten atomin pitää koossa sähköinen voima.

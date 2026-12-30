@@ -42,7 +42,7 @@
 **Annettu:** vihreän LEDin ominaiskäyrä, virta $I = 10\,\text{mA}$
 **Kysytty:** LEDin teho $P_\text{D}$ milliwatteina
 **Periaate:** Ominaiskäyrä kertoo, mikä jännite LEDin yli on kullakin virralla. Teho on jännite kertaa virta, joten tarvitaan virtaa $10\,\text{mA}$ vastaava jännite.
-**Kuvaajan lukeminen:** Kuljetaan pystyakselin kohdasta $10\,\text{mA}$ vaakasuoraan käyrälle. Käyrä leikkaa $10\,\text{mA}$:n ruudukkoviivan pystysuoralla ruudukkoviivalla, joka on $2{,}0\,\text{V}$:n kohdasta yhden $0{,}2\,\text{V}$:n ruudun oikealla, joten $U_\text{D} = 2{,}2\,\text{V}$.
+**Kuvaajan lukeminen:** Kuljetaan pystyakselin kohdasta $10\,\text{mA}$ vaakasuoraan käyrälle. Käyrä leikkaa $10\,\text{mA}$:n ruudukkoviivan pystysuoralla ruudukkoviivalla, joka on yhden ruudun eli $0{,}2\,\text{V}$ kohdasta $2{,}0\,\text{V}$ oikealle, joten $U_\text{D} = 2{,}2\,\text{V}$.
 **Kaava:** $P_\text{D} = U_\text{D} I$
 **Muunnokset:** $I = 10\,\text{mA} = 0{,}010\,\text{A}$
 **Sijoitus:** $P_\text{D} = 2{,}2\,\text{V} \cdot 0{,}010\,\text{A} = 0{,}022\,\text{W} = 22\,\text{mW}$
@@ -117,17 +117,17 @@
 **Muunnokset:** Ei tarvita: virta supistuu, ja jännitteiden suhde on suhdeluku. Lopuksi kerrotaan sadalla.
 **Sijoitus:** $\dfrac{12\,\text{V} - 3 \cdot 3{,}0\,\text{V}}{12\,\text{V}} = \dfrac{3{,}0\,\text{V}}{12\,\text{V}} = 0{,}25 = 25\,\%$
 **Vastaus:** $25\,\%$, kaksi merkitsevää numeroa kuten LEDin jännitteessä $3{,}0\,\text{V}$.
-**Järkevyys:** Yhden ryhmän teho on $12\,\text{V} \cdot 0{,}020\,\text{A} = 0{,}24\,\text{W}$, ja vastuksen $3{,}0\,\text{V} \cdot 0{,}020\,\text{A} = 0{,}060\,\text{W}$, joka on neljäsosa. Siksi nauhassa on kolme LEDiä sarjassa: yhdellä LEDillä vastukseen muuttuisi $9{,}0\,\text{V} : 12\,\text{V} = 75\,\%$ tehosta.
+**Järkevyys:** Yhden ryhmän teho on $12\,\text{V} \cdot 0{,}020\,\text{A} = 0{,}24\,\text{W}$, ja vastuksen $3{,}0\,\text{V} \cdot 0{,}020\,\text{A} = 0{,}060\,\text{W}$, joka on neljäsosa. Siksi nauhassa on kolme LEDiä sarjassa: yhden LEDin ryhmässä vastuksen osuus tehosta olisi $9{,}0\,\text{V} : 12\,\text{V} = 75\,\%$.
 
 ## fy6-14-L1-06
 **Kysytty:** mitä piirissä tapahtuu, kun pariston jännite on $9{,}0\,\text{V}$ ja diodin symbolin kolmio osoittaa kohti vastusta, joka on kytketty miinusnapaan
 **Periaate:** Virran suunnaksi sovitaan plusnavasta miinusnapaan. Diodi päästää virran läpi, kun virran suunta on sama kuin symbolin kolmion osoittama suunta (päästösuunta), ja estää sen vastakkaiseen suuntaan (estosuunta). Päästösuunnassa diodin jännite on pieni, ja loput pariston jännitteestä jää sarjassa olevalle vastukselle Kirchhoffin jännitelain mukaan.
-**Mallivastaus:** Kolmio osoittaa kohti miinusnapaa eli virran kulkusuuntaan, joten diodi on päästösuunnassa. Virta kulkee piirissä, ja diodin yli on vain pieni jännite (korkeintaan noin $1\,\text{V}$), koska vastus ottaa suurimman osan pariston $9{,}0\,\text{V}$:n jännitteestä. Muut vaihtoehdot ovat vääriä: ne joko pitävät diodia estosuunnassa tai antavat päästösuunnassa olevalle diodille koko pariston jännitteen.
+**Mallivastaus:** Kolmio osoittaa kohti miinusnapaa eli virran kulkusuuntaan, joten diodi on päästösuunnassa. Virta kulkee piirissä, ja diodin yli on vain pieni jännite (korkeintaan noin $1\,\text{V}$), koska vastus ottaa suurimman osan pariston $9{,}0\,\text{V}$:n jännitteestä. Muut vaihtoehdot ovat vääriä: niissä joko väitetään, että diodi on estosuunnassa, tai että päästösuunnassa olevan diodin yli on koko pariston jännite.
 
 ## fy6-14-L1-07
 **Kysytty:** miksi LEDin kanssa sarjaan tarvitaan etuvastus
 **Periaate:** LEDin jännite pysyy päästösuunnassa lähes samana, vaikka virta muuttuu paljon: ominaiskäyrä nousee jyrkästi. Jos LED kytketään suoraan pariston napoihin, ylimääräiselle jännitteelle ei ole paikkaa muualla, ja virta kasvaa niin suureksi, että LED palaa loppuun. Sarjaan kytketty vastus ottaa Kirchhoffin jännitelain mukaan osan jännitteestä ($U = U_R + U_\text{D}$), ja Ohmin lain mukaan sen jännite määrää virran: $I = U_R : R$.
-**Mallivastaus:** Etuvastus tarvitaan, koska LEDin virta kasvaa jyrkästi, kun LEDin jännite kasvaa vähänkin. Vastus ottaa pariston ylimääräisen jännitteen itselleen ja pitää virran sopivana. Väärät vaihtoehdot ovat virheellisiä: vastus ei lisää virtaa, ei muuta jännitteen lajia eikä estä virtaa väärään suuntaan.
+**Mallivastaus:** Etuvastus tarvitaan, koska LEDin virta kasvaa jyrkästi, kun LEDin jännite kasvaa vähänkin. Vastus ottaa pariston ylimääräisen jännitteen itselleen ja pitää virran sopivana. Muut vaihtoehdot ovat vääriä: vastus ei lisää virtaa, ei muuta jännitteen lajia eikä estä virtaa väärään suuntaan.
 
 ## fy6-14-L1-08
 **Annettu:** pinta-ala $A = 12\,\text{cm}^2$, irradianssi $G = 1000\,\text{W/m}^2$, jännite $U = 2{,}0\,\text{V}$, virta $I = 100\,\text{mA}$
@@ -142,12 +142,12 @@
 ## fy6-14-L2-05
 **Annettu:** LEDien jännitteet virralla $15\,\text{mA}$: sininen $3{,}10\,\text{V}$, punainen $1{,}90\,\text{V}$, keltainen $2{,}10\,\text{V}$, lähteen jännite $U = 5{,}0\,\text{V}$, virta $I = 15\,\text{mA}$
 **Kysytty:** a) mikä LED tarvitsee suurimman etuvastuksen, b) sen etuvastuksen resistanssi $R$ ohmeina
-**Periaate:** Lähde, vastus ja LED ovat sarjassa, joten sama virta kulkee molempien läpi ja $U = U_R + U_\text{D}$. Vastuksen jännite $U_R = U - U_\text{D}$ on sitä suurempi, mitä pienempi LEDin jännite on. Koska virta on kaikilla sama, Ohmin lain $R = U_R : I$ mukaan suurin vastuksen jännite antaa suurimman resistanssin. Suurin etuvastus tarvitaan siis LEDille, jonka jännite on pienin, eli punaiselle LEDille.
+**Periaate:** Lähde, vastus ja LED ovat sarjassa, joten sama virta kulkee kaikkien läpi ja $U = U_R + U_\text{D}$. Vastuksen jännite $U_R = U - U_\text{D}$ on sitä suurempi, mitä pienempi LEDin jännite on. Koska virta on kaikilla sama, Ohmin lain $R = U_R : I$ mukaan suurin vastuksen jännite antaa suurimman resistanssin. Suurin etuvastus tarvitaan siis LEDille, jonka jännite on pienin, eli punaiselle LEDille.
 **Kaava:** $$\begin{aligned} U &= U_R + U_\text{D} \\ U_R &= RI \\ R &= \dfrac{U - U_\text{D}}{I} \end{aligned}$$
 **Muunnokset:** $I = 15\,\text{mA} = 0{,}015\,\text{A}$
 **Sijoitus:** Punaiselle LEDille $R = \dfrac{5{,}0\,\text{V} - 1{,}90\,\text{V}}{0{,}015\,\text{A}} = \dfrac{3{,}1\,\text{V}}{0{,}015\,\text{A}} = 207\,\Omega$
 **Vastaus:** $2{,}1 \cdot 10^{2}\,\Omega$ (punaisen LEDin etuvastus), kaksi merkitsevää numeroa kuten virrassa.
-**Järkevyys:** Tarkistus: $207\,\Omega \cdot 0{,}015\,\text{A} = 3{,}1\,\text{V}$, ja $3{,}1\,\text{V} + 1{,}90\,\text{V} = 5{,}0\,\text{V}$. Muille LEDeille tulee pienemmät vastukset: keltaiselle $2{,}9\,\text{V} : 0{,}015\,\text{A} = 193\,\Omega$ ja siniselle $1{,}9\,\text{V} : 0{,}015\,\text{A} = 127\,\Omega$, joten punainen on suurin.
+**Järkevyys:** Tarkistus: $207\,\Omega \cdot 0{,}015\,\text{A} = 3{,}1\,\text{V}$, ja $3{,}1\,\text{V} + 1{,}90\,\text{V} = 5{,}0\,\text{V}$. Muille LEDeille tulee pienemmät vastukset: keltaiselle $2{,}9\,\text{V} : 0{,}015\,\text{A} = 193\,\Omega$ ja siniselle $1{,}9\,\text{V} : 0{,}015\,\text{A} = 127\,\Omega$, joten punaisen LEDin etuvastus on suurin.
 
 ## fy6-14-L2-06
 **Annettu:** taulukon mittausparit $(R;\ U;\ I)$ kahdeksalla kuormitusvastuksella
@@ -180,7 +180,7 @@ Haara 2: LEDin katodi on plusnavan puolella, joten LED B on estosuunnassa. Virta
 
 Haara 3: piidiodin katodi on plusnavan puolella, joten diodi on estosuunnassa. Lampun lanka johtaisi kumpaankin suuntaan, mutta sarjassa lampun ja diodin läpi kulkee sama virta, ja diodi pysäyttää sen. Lamppu C ei pala.
 
-Perustelu on siis, että diodi johtaa vain anodi plusnavan puolella ja jokainen rinnakkainen haara toimii omana virtapiirinään. Etuvastuksen tarve on tosi asia, mutta se ei kerro virran suunnasta. Jos haarat olisivat sarjassa, yksikin estosuuntainen diodi katkaisisi koko piirin virran, eikä mikään valo palaisi.
+Perustelu on siis, että diodi johtaa vain, kun sen anodi on plusnavan puolella, ja jokainen rinnakkainen haara toimii omana virtapiirinään. On totta, että etuvastus tarvitaan, mutta se ei kerro virran suunnasta. Jos haarat olisivat sarjassa, yksikin estosuuntainen diodi katkaisisi koko piirin virran, eikä mikään valo palaisi.
 
 ## fy6-14-L3-04
 **Annettu:** pinta-ala $A = 24\,\text{m}^2$, hyötysuhde $\eta = 19\,\%$, kuukausittaiset säteilyenergiat $H$ ja kulutukset $E_\text{kul}$ taulukossa
@@ -194,7 +194,7 @@ b) Kulutusten summa on $\sum E_\text{kul} = 5340\,\text{kWh}$, joten omavaraisuu
 
 c) Kuukausituotanto on $E_\text{kk} = 0{,}19 \cdot 24\,\text{m}^2 \cdot H = 4{,}56\,\text{m}^2 \cdot H$. Se on pienempi kuin kulutus tammi-, helmi- ja maaliskuussa sekä loka-, marras- ja joulukuussa: esimerkiksi tammikuussa $4{,}56\,\text{m}^2 \cdot 12\,\tfrac{\text{kWh}}{\text{m}^2} = 55\,\text{kWh}$, kun kulutus on $620\,\text{kWh}$, ja joulukuussa $36\,\text{kWh}$, kun kulutus on $650\,\text{kWh}$. Näiden kuuden kuukauden kulutus on yhteensä $3370\,\text{kWh}$ ja tuotanto yhteensä $853\,\text{kWh}$, joten vajaus on $2517\,\text{kWh}$.
 **Vastaus:** $88\,\%$, kaksi merkitsevää numeroa kuten hyötysuhteessa $19\,\%$. Vuosituotanto on noin $4{,}7 \cdot 10^{3}\,\text{kWh}$.
-**Järkevyys:** Tuotanto on noin $4{,}7\,\text{MWh}$, mikä sopii $24\,\text{m}^2$:n paneelistolle Suomessa, ja se on vähän alle talon kulutuksen $5340\,\text{kWh}$, joten omavaraisuusaste on alle $100\,\%$. Omavaraisuusaste on vuosisumma. Kesän ylijäämää ei voi käyttää talvella ilman varastointia, ja talven vajaus $2517\,\text{kWh}$ on $2517 : 5340 = 47\,\%$ vuosikulutuksesta. Verkosta ostetaan siis vähintään tämä osuus, vaikka omavaraisuusaste on $88\,\%$.
+**Järkevyys:** Tuotanto on noin $4{,}7\,\text{MWh}$, mikä sopii $24\,\text{m}^2$:n paneelistolle Suomessa, ja se on vähän alle talon kulutuksen $5340\,\text{kWh}$, joten omavaraisuusaste on alle $100\,\%$. Omavaraisuusaste on laskettu koko vuoden energioista. Kesän ylijäämää ei voi käyttää talvella ilman varastointia, ja talven vajaus $2517\,\text{kWh}$ on $2517 : 5340 = 47\,\%$ vuosikulutuksesta. Verkosta ostetaan siis vähintään tämä osuus, vaikka omavaraisuusaste on $88\,\%$.
 
 ## fy6-14-L3-05
 **Annettu:** LEDin ominaiskäyrän mittauspisteet $(U_\text{D};\ I)$, pariston jännite $U = 4{,}5\,\text{V}$, etuvastus $R = 180\,\Omega$, suurin sallittu virta $25\,\text{mA}$
@@ -203,17 +203,17 @@ c) Kuukausituotanto on $E_\text{kk} = 0{,}19 \cdot 24\,\text{m}^2 \cdot H = 4{,}
 **Kuvaajan lukeminen:** a) Ominaiskäyrän jyrkkä suora osa on taulukon kahden viimeisen pisteen välissä: virta kasvaa $20\,\text{mA}$:sta $41\,\text{mA}$:iin, kun jännite kasvaa $2{,}05\,\text{V}$:sta $2{,}10\,\text{V}$:iin, joten suoran kulmakerroin on $\dfrac{41\,\text{mA} - 20\,\text{mA}}{2{,}10\,\text{V} - 2{,}05\,\text{V}} = 420\,\tfrac{\text{mA}}{\text{V}}$. Suora leikkaa jänniteakselin kohdassa $2{,}05\,\text{V} - \dfrac{20\,\text{mA}}{420\,\text{mA/V}} = 2{,}05\,\text{V} - 0{,}048\,\text{V} = 2{,}00\,\text{V}$. Kynnysjännite on noin $2{,}0\,\text{V}$.
 **Kaava:** $$\begin{aligned} U &= U_R + U_\text{D} \\ U_R &= RI \\ I &= \dfrac{U - U_\text{D}}{R} \\ I_\text{LED} &= f(U_\text{D}) \text{ (taulukko)} \end{aligned}$$
 **Muunnokset:** Ei tarvita: jännitteet ovat voltteina ja resistanssi ohmeina, ja tulos $\text{V} : \Omega = \text{A}$ muutetaan milliampeereiksi kertomalla luvulla $1000$.
-**Sijoitus:** Vastuksen kautta tuleva virta on jännitteellä $2{,}00\,\text{V}$ $\dfrac{4{,}5\,\text{V} - 2{,}00\,\text{V}}{180\,\Omega} = 13{,}9\,\text{mA}$ ja jännitteellä $2{,}05\,\text{V}$ $\dfrac{4{,}5\,\text{V} - 2{,}05\,\text{V}}{180\,\Omega} = 13{,}6\,\text{mA}$. LEDin virta on näillä jännitteillä $9{,}8\,\text{mA}$ ja $20\,\text{mA}$. Jännitteellä $2{,}00\,\text{V}$ vastuksen kautta tuleva virta on LEDin virtaa suurempi, jännitteellä $2{,}05\,\text{V}$ pienempi, joten leikkaus on välillä. Suorina kuvattuna leikkaus on kohdassa $U_\text{D} \approx 2{,}02\,\text{V}$ ja $I \approx 13{,}8\,\text{mA}$. Tarkistus: $\dfrac{4{,}5\,\text{V} - 2{,}02\,\text{V}}{180\,\Omega} = 13{,}8\,\text{mA}$.
+**Sijoitus:** Vastuksen kautta tuleva virta on jännitteellä $2{,}00\,\text{V}$ $\dfrac{4{,}5\,\text{V} - 2{,}00\,\text{V}}{180\,\Omega} = 13{,}9\,\text{mA}$ ja jännitteellä $2{,}05\,\text{V}$ $\dfrac{4{,}5\,\text{V} - 2{,}05\,\text{V}}{180\,\Omega} = 13{,}6\,\text{mA}$. LEDin virta on näillä jännitteillä $9{,}8\,\text{mA}$ ja $20\,\text{mA}$. Jännitteellä $2{,}00\,\text{V}$ vastuksen kautta tuleva virta on LEDin virtaa suurempi, jännitteellä $2{,}05\,\text{V}$ pienempi, joten leikkauspiste on näiden jännitteiden välillä. Kun kummankin virran kuvaajaa pidetään pisteiden välissä suorana, leikkauspiste on kohdassa $U_\text{D} \approx 2{,}02\,\text{V}$ ja $I \approx 13{,}8\,\text{mA}$. Tarkistus: $\dfrac{4{,}5\,\text{V} - 2{,}02\,\text{V}}{180\,\Omega} = 13{,}8\,\text{mA}$.
 
 c) Kun virta kasvaa arvosta $9{,}8\,\text{mA}$ arvoon $41\,\text{mA}$, eli yli nelinkertaiseksi, jännite muuttuu arvosta $2{,}00\,\text{V}$ arvoon $2{,}10\,\text{V}$ eli $0{,}10\,\text{V}$.
-**Vastaus:** $14\,\text{mA}$, kaksi merkitsevää numeroa, koska taulukon pisteiden väli on karkea ja tulos on luettu kahden pisteen väliltä. Toimintapisteen jännite on noin $2{,}0\,\text{V}$. Virta on sallittua pienempi kuin $25\,\text{mA}$.
+**Vastaus:** $14\,\text{mA}$, kaksi merkitsevää numeroa, koska taulukon pisteiden väli on karkea ja tulos on luettu kahden pisteen väliltä. Toimintapisteen jännite on noin $2{,}0\,\text{V}$. Virta on pienempi kuin suurin sallittu virta $25\,\text{mA}$.
 **Järkevyys:** Virta $13{,}8\,\text{mA}$ on pienempi kuin sallittu $25\,\text{mA}$, joten LED kestää.
 
 Jännite $2{,}02\,\text{V}$ on vihreän LEDin tavallisella alueella, ja toimintapisteen jännite on hieman kynnysjännitettä $2{,}0\,\text{V}$ suurempi, kuten jyrkällä käyrällä kuuluukin.
 
 Perustelu c): jännite muuttuu vain $0{,}10\,\text{V}$ eli noin $5\,\%$, vaikka virta kasvaa yli nelinkertaiseksi.
 
-Siksi LEDin jännite voidaan pitää vakiona, ja etuvastukselle jää jännite $U - U_\text{D}$, joka määrää virran.
+Siksi LEDin jännitettä voidaan pitää vakiona, ja etuvastukselle jää jännite $U - U_\text{D}$, joka määrää virran.
 
 Ilman vastusta virta määräytyisi pelkästään jyrkästä käyrästä, ja jo pieni jännitteen kasvu tekisi virrasta suuren.
 

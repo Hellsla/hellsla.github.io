@@ -71,7 +71,7 @@ Kuvaaja päättyy siihen, mihin mittaukset päättyvät; oikosulkuvirta saadaan 
 
 Myös Coulombin laki $F = k\tfrac{\lvert q_1 q_2 \rvert}{r^2}$ antaa molemmille saman arvon, koska siinä on varausten tulo.
 
-Voima on kääntäen verrannollinen etäisyyden neliöön, joten kaksinkertainen etäisyys pienentää kumpaakin voimaa $2^2 = 4$ kertaa eli neljäsosaan.
+Voima on kääntäen verrannollinen etäisyyden neliöön, joten kun etäisyys kaksinkertaistuu, kumpikin voima jaetaan luvulla $2^2 = 4$ eli pienenee neljäsosaan.
 
 Puolittuminen syntyisi, jos voima olisi kääntäen verrannollinen etäisyyteen eikä sen neliöön.
 
@@ -216,7 +216,7 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 **Muunnokset:** $300\,\text{mA} = 0{,}300\,\text{A}$
 **Sijoitus:** $R = \dfrac{5{,}4\,\text{V}}{0{,}300\,\text{A}} = 18\,\Omega$
 **Vastaus:** Vastuksen resistanssi on noin $18\,\Omega$.
-**Järkevyys:** Suurimmalla mittauksella $6{,}0\,\text{V} : 0{,}334\,\text{A} \approx 18\,\Omega$, ja origon kautta kulkeva pienimmän neliösumman suora antaa saman arvon.
+**Järkevyys:** Suurimman virran mittauksessa $6{,}0\,\text{V} : 0{,}334\,\text{A} \approx 18\,\Omega$, ja origon kautta kulkeva pienimmän neliösumman suora antaa saman arvon.
 
 ### c)
 **Annettu:** $U = 1{,}0\,\text{V}$, $I_\text{L} = 112\,\text{mA}$ ja $U = 6{,}0\,\text{V}$, $I_\text{L} = 300\,\text{mA}$
@@ -264,11 +264,11 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 ### b)
 **Annettu:** $U_R = 2{,}98\,\text{V}$, resoluutio $0{,}01\,\text{V}$, virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$, $R = 220\,\Omega \pm 5\,\%$
 **Kysytty:** LEDin virta $I$ ja sen epävarmuus $\Delta I$ sekä kumpi epävarmuus vaikuttaa enemmän
-**Periaate:** LEDin virta on sama kuin vastuksen virta, joka saadaan Ohmin laista. Mittarin virheraja, prosenttiosuus lukemasta lisättynä numeroiden osuudella, ja vastuksen toleranssi käytetään mittausten epävarmuuksina. Kun suure lasketaan jakamalla, suhteelliset epävarmuudet lasketaan yhteen.
+**Periaate:** LEDin virta on sama kuin vastuksen virta, joka saadaan Ohmin laista. Epävarmuuksina käytetään mittarin virherajaa (prosenttiosuus lukemasta ja siihen lisätty numeroiden osuus) ja vastuksen toleranssia. Kun suure lasketaan jakamalla, suhteelliset epävarmuudet lasketaan yhteen.
 **Kaava:** $$\begin{aligned} U_R &= RI \\ I &= \dfrac{U_R}{R} \\ \Delta U &= p \cdot U_R + n \cdot r \\ \dfrac{\Delta I}{I} &= \dfrac{\Delta U}{U_R} + \dfrac{\Delta R}{R} \end{aligned}$$
 **Muunnokset:** $0{,}5\,\% = 0{,}005$
 **Sijoitus:** $I = \dfrac{2{,}98\,\text{V}}{220\,\Omega} \approx 0{,}01355\,\text{A}$. Mittarin virheraja on $\Delta U = 0{,}005 \cdot 2{,}98\,\text{V} + 2 \cdot 0{,}01\,\text{V} \approx 0{,}035\,\text{V}$, eli $\tfrac{0{,}035}{2{,}98} \approx 1{,}2\,\%$. Yhteensä $\tfrac{\Delta I}{I} \approx 1{,}2\,\% + 5\,\% \approx 6{,}2\,\%$, joten $\Delta I \approx 0{,}062 \cdot 13{,}55\,\text{mA} \approx 0{,}8\,\text{mA}$.
-**Vastaus:** LEDin virta on $I = (13{,}5 \pm 0{,}8)\,\text{mA}$. Vastuksen toleranssi $5\,\%$ vaikuttaa tulokseen noin nelinkertaisesti mittarin virherajaan nähden.
+**Vastaus:** LEDin virta on $I = (13{,}5 \pm 0{,}8)\,\text{mA}$. Vastuksen toleranssi $5\,\%$ vaikuttaa tulokseen noin neljä kertaa niin paljon kuin mittarin virheraja.
 **Järkevyys:** Tulos sopii a-kohdan arvioon $13{,}6\,\text{mA}$. LEDin jännite on $5{,}0\,\text{V} - 2{,}98\,\text{V} \approx 2{,}0\,\text{V}$, kuten valmistaja ilmoittaa.
 
 ### c)
@@ -304,7 +304,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 
 ### Hyväksytään myös
 - Kohdassa b ääriarvomenetelmä: $\tfrac{2{,}945\,\text{V}}{231\,\Omega} \approx 12{,}7\,\text{mA}$ ja $\tfrac{3{,}015\,\text{V}}{209\,\Omega} \approx 14{,}4\,\text{mA}$, eli $I \approx (13{,}6 \pm 0{,}8)\,\text{mA}$. Täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin mittauksen epävarmuudelle suuruuden…* (b).
-- Kohdassa d kumpi tahansa suositus, kun se perustellaan virran vaihtelulla ja tehon kulutuksella. Täyttää rastin *Annoin suosituksen ja kirjoitin…* (d).
+- Kohdassa d kumpi tahansa suositus, kun se perustellaan virran vaihtelulla ja tehonkulutuksella. Täyttää rastin *Annoin suosituksen ja kirjoitin…* (d).
 
 ## fy6-k4
 
@@ -396,7 +396,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 **Kaava:** $$\begin{aligned} W_\text{käyt} &= \tfrac{1}{2}C\left(U_1^2 - U_2^2\right) \\ t &= \dfrac{W_\text{käyt}}{P} \\ &= \dfrac{C\left(U_1^2 - U_2^2\right)}{2P} \end{aligned}$$
 **Muunnokset:** $15\,\text{mW} = 0{,}015\,\text{W}$
 **Sijoitus:** Vaihtoehto 1: $\tfrac{1}{2} \cdot 0{,}47 \cdot (5{,}5^2 - 2{,}0^2)\,\text{J} \approx 6{,}2\,\text{J}$, joten $t_1 = \dfrac{6{,}17\,\text{J}}{0{,}015\,\text{W}} \approx 410\,\text{s}$. Vaihtoehto 2: $\tfrac{1}{2} \cdot 1{,}0 \cdot (4{,}5^2 - 2{,}0^2)\,\text{J} \approx 8{,}1\,\text{J}$, joten $t_2 = \dfrac{8{,}13\,\text{J}}{0{,}015\,\text{W}} \approx 540\,\text{s}$.
-**Vastaus:** Vaihtoehdossa 1 valo palaa noin $410\,\text{s}$ ja vaihtoehdossa 2 noin $540\,\text{s}$. Jo $1\,\text{V}$:n jännitteen nosto pidentää paloaikaa noin $1{,}6$-kertaiseksi, koska energia kasvaa jännitteen neliön mukana. Vaihtoehto 2 on kuitenkin parempi: se antaa pidemmän ajan, eikä kondensaattoria tarvitse ladata suurimpaan sallittuun jännitteeseensä. Dynamon jännite vaihtelee ajonopeuden mukana, ja jos kondensaattori ladataan aivan rajalle, pienikin ylitys voi vaurioittaa sitä.
+**Vastaus:** Vaihtoehdossa 1 valo palaa noin $410\,\text{s}$ ja vaihtoehdossa 2 noin $540\,\text{s}$. Jo jännitteen nostaminen $1\,\text{V}$:lla pidentää paloaikaa noin $1{,}6$-kertaiseksi, koska energia kasvaa jännitteen neliön mukana. Vaihtoehto 2 on kuitenkin parempi: se antaa pidemmän ajan, eikä kondensaattoria tarvitse ladata sen suurimpaan sallittuun jännitteeseen. Dynamon jännite vaihtelee ajonopeuden mukana, ja jos kondensaattori ladataan aivan rajalle, pienikin ylitys voi vaurioittaa sitä.
 **Järkevyys:** Vaihtoehdon 2 paloaika on $\tfrac{1{,}0}{0{,}47} \approx 2{,}1$ kertaa b-kohdan aika, koska energia on verrannollinen kapasitanssiin: $2{,}1 \cdot 255\,\text{s} \approx 540\,\text{s}$.
 
 ### Yleisiä virheitä
@@ -570,7 +570,7 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 **Muunnokset:** $95\,\% = 0{,}95$ ja $90\,\% = 0{,}90$
 **Sijoitus:** $W_\text{talo} = 1{,}2\,\text{kW} \cdot 6{,}0\,\text{h} = 7{,}2\,\text{kWh}$ ja $W_\text{akusto} = \dfrac{7{,}2\,\text{kWh}}{0{,}95} \approx 7{,}6\,\text{kWh}$. Käytettävissä on $0{,}90 \cdot 10{,}24\,\text{kWh} \approx 9{,}2\,\text{kWh}$.
 **Vastaus:** Akustosta tarvitaan illan aikana noin $7{,}6\,\text{kWh}$. Täyteen ladattu akusto riittää, ja varaa jää noin $1{,}6\,\text{kWh}$.
-**Järkevyys:** Ilta käyttää noin kolme neljäsosaa akuston energiasta, joten akusto on mitoitettu juuri tällaiseen kulutukseen; pilvisen päivän jälkeen akusto ei välttämättä ole täynnä.
+**Järkevyys:** Illan aikana kuluu noin kolme neljäsosaa akuston energiasta, joten akusto on mitoitettu juuri tällaiseen kulutukseen; pilvisen päivän jälkeen akusto ei välttämättä ole täynnä.
 
 ### c)
 **Annettu:** $P = 5{,}0\,\text{kW}$, $U = 51{,}2\,\text{V}$, $16$ kennoa, joiden kunkin sisäinen resistanssi on $0{,}50\,\text{m}\Omega$, kaapelin resistanssi $4{,}0\,\text{m}\Omega$
@@ -630,7 +630,7 @@ Jännitteen nostamista rajoittaa turvallisuus: yli $120\,\text{V}$:n tasajännit
 
 Kun ratkaistaan $P = (E - RI)\,I$, missä $R = 4{,}5\,\text{m}\Omega$, virraksi saadaan noin $470\,\text{A}$ ja kaapelin lämpötehoksi noin $870\,\text{W}$, joten johtopäätös vain vahvistuu.
 
-Saman kaapelin häviöiden pitäminen ennallaan vaatisi $16$ kertaa pienemmän resistanssin eli $16$ kertaa suuremman poikkipinta-alan, mikä ei ole käytännöllistä.
+Jos kaapelin häviöt haluttaisiin pitää ennallaan, sen resistanssin pitäisi olla kuudestoistaosa nykyisestä eli poikkipinta-alan $16$-kertainen, mikä ei ole käytännöllistä.
 
 Siksi tehoa siirretään suurella jännitteellä myös sähköverkossa.
 

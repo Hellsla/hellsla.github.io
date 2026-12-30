@@ -52,23 +52,23 @@
         "after": "teoria-osa",
         "pending": "Palaute avautuu, kun olet laskenut latausajat taulukosta ja Teoriatiivistelmä on näkyvissä."
       },
-      "prompt": "Kaksi latausasemaa ottavat kumpikin virran $16\\,\\text{A}$ jokaisesta vaihejohtimesta, jota ne käyttävät. Toinen käyttää yhtä vaihetta, toinen kolmea. Vaihejännite on $230\\,\\text{V}$. Kuinka nopeasti kolmivaiheinen asema lataa saman akun yksivaiheiseen verrattuna?",
+      "prompt": "Kumpikin kahdesta latausasemasta ottaa $16\\,\\text{A}$:n virran jokaisesta käyttämästään vaihejohtimesta. Toinen käyttää yhtä vaihetta, toinen kolmea. Vaihejännite on $230\\,\\text{V}$. Kuinka nopeasti kolmivaiheinen asema lataa saman akun yksivaiheiseen verrattuna?",
       "choices": [
         {
           "text": "Yhtä nopeasti, koska molempien asemien virta on $16\\,\\text{A}$.",
           "feedback": "Kolmivaiheinen asema ottaa virran $16\\,\\text{A}$ jokaisesta kolmesta vaihejohtimesta, ja jokainen vaihe siirtää tehon $230\\,\\text{V} \\cdot 16\\,\\text{A} \\approx 3{,}7\\,\\text{kW}$. Teho on siis $P = 3UI \\approx 11\\,\\text{kW}$, kolminkertainen, ja taulukon latausaika kolmasosa."
         },
         {
-          "text": "Noin kolme kertaa nopeammin, koska jokainen vaihe siirtää yhtä suuren tehon.",
+          "text": "Noin kolminkertaisella nopeudella, koska jokainen vaihe siirtää yhtä suuren tehon.",
           "correct": true,
-          "feedback": "Taulukon laskut tukevat tätä: yksivaiheinen asema lataa teholla $230\\,\\text{V} \\cdot 16\\,\\text{A} \\approx 3{,}7\\,\\text{kW}$ ja kolmivaiheinen teholla $3 \\cdot 230\\,\\text{V} \\cdot 16\\,\\text{A} \\approx 11\\,\\text{kW}$. Sama $40\\,\\text{kWh}$ vie noin $12\\,\\text{h}$ tai noin $4\\,\\text{h}$."
+          "feedback": "Taulukon laskut tukevat tätä: yksivaiheinen asema lataa teholla $230\\,\\text{V} \\cdot 16\\,\\text{A} \\approx 3{,}7\\,\\text{kW}$ ja kolmivaiheinen teholla $3 \\cdot 230\\,\\text{V} \\cdot 16\\,\\text{A} \\approx 11\\,\\text{kW}$. Saman $40\\,\\text{kWh}$:n lataus kestää yksivaiheisella asemalla noin $12\\,\\text{h}$ ja kolmivaiheisella noin $4\\,\\text{h}$."
         },
         {
           "text": "Hitaammin, koska virta jakautuu kolmeen johtimeen ja kussakin on vähemmän virtaa.",
           "feedback": "Virta ei jakaudu: jokaisessa kolmessa vaihejohtimessa kulkee $16\\,\\text{A}$. Jokainen vaihe siirtää tehon $UI$, joten kokonaisteho on $3UI \\approx 11\\,\\text{kW}$, kolme kertaa yksivaiheisen aseman teho."
         },
         {
-          "text": "Noin $1{,}7$ kertaa nopeammin, koska kolmivaiheinen jännite on $400\\,\\text{V}$ eikä $230\\,\\text{V}$.",
+          "text": "Noin $1{,}7$-kertaisella nopeudella, koska kolmivaiheinen jännite on $400\\,\\text{V}$ eikä $230\\,\\text{V}$.",
           "feedback": "Vaihejohtimien välinen jännite on $400\\,\\text{V}$, mutta asema ottaa jokaisesta vaiheesta virran jännitteellä $230\\,\\text{V}$ nollajohtimeen nähden. Kolme vaihetta siirtävät kukin tehon $230\\,\\text{V} \\cdot 16\\,\\text{A}$, joten teho on kolminkertainen, noin $11\\,\\text{kW}$."
         }
       ]
@@ -95,7 +95,7 @@
           "feedback": "Taulukon laskut tukevat tätä: kiuas ottaa jokaisesta vaiheesta $13{,}0\\,\\text{A}$ ja asema $16\\,\\text{A}$, joten vaiheissa $\\text{L}_2$ ja $\\text{L}_3$ kulkee $29{,}0\\,\\text{A}$ ja vaiheessa $\\text{L}_1$ keittimen kanssa $37{,}7\\,\\text{A}$. Kuormanhallinta pienentää latausvirtaa, ettei näin käy."
         },
         {
-          "text": "Vain vaiheen $\\text{L}_1$ virta ylittyy, koska vedenkeitin on vain siinä vaiheessa.",
+          "text": "Virta ylittää $25\\,\\text{A}$ vain vaiheessa $\\text{L}_1$, koska vedenkeitin on vain siinä vaiheessa.",
           "feedback": "Keitin kasvattaa vaiheen $\\text{L}_1$ virtaa eniten, mutta jo kiuas ja asema yhdessä ottavat jokaisesta vaiheesta $13{,}0\\,\\text{A} + 16\\,\\text{A} = 29{,}0\\,\\text{A}$, mikä on yli $25\\,\\text{A}$:n kaikissa kolmessa vaiheessa."
         },
         {
@@ -165,7 +165,7 @@
             "feedback": "Laskit kaikkien laitteiden tehon yhden $230\\,\\text{V}$:n vaiheen kautta. Kolmivaiheiset laitteet jakavat tehonsa kolmeen vaihejohtimeen, joten niiden virta yhdessä vaiheessa on $P : (3U)$."
           }
         ],
-        "solution": "**Annettu:** kiuas $P_\\text{k} = 9{,}0\\,\\text{kW}$ ja latausasema $P_\\text{a} = 11\\,\\text{kW}$ kolmessa vaiheessa, vedenkeitin $P_\\text{v} = 2{,}0\\,\\text{kW}$ vaiheessa $\\text{L}_1$, $U = 230\\,\\text{V}$\n\n**Kysytty:** vaihejohtimen $\\text{L}_1$ virta $I_1$ ampeereina\n\n**Periaate:** Kolmivaiheinen laite ottaa jokaisesta vaiheesta saman virran, joten sen teho on $P = 3UI$; yksivaiheisen laitteen teho on $P = UI$. Kaikki laitteet saavat virtansa saman vaihejohtimen kautta, joten virrat lasketaan yhteen (luku *Kirchhoffin lait ja potentiaali virtapiirissä*).\n\n**Kaava:** $I_1 = \\dfrac{P_\\text{k}}{3U} + \\dfrac{P_\\text{a}}{3U} + \\dfrac{P_\\text{v}}{U}$\n\n**Muunnokset:** $P_\\text{k} = 9000\\,\\text{W}$, $P_\\text{a} = 11\\,000\\,\\text{W}$ ja $P_\\text{v} = 2000\\,\\text{W}$; $3U = 690\\,\\text{V}$\n\n**Sijoitus:** $$\\begin{aligned} I_1 &= \\dfrac{9000\\,\\text{W}}{690\\,\\text{V}} + \\dfrac{11\\,000\\,\\text{W}}{690\\,\\text{V}} \\\\ &+ \\dfrac{2000\\,\\text{W}}{230\\,\\text{V}} \\\\ &= 13{,}04\\,\\text{A} + 15{,}94\\,\\text{A} + 8{,}70\\,\\text{A} \\\\ &= 37{,}7\\,\\text{A} \\end{aligned}$$\n\n**Vastaus:** $38\\,\\text{A}$, kaksi merkitsevää numeroa kuten tehoissa $9{,}0\\,\\text{kW}$ ja $11\\,\\text{kW}$.\n\n**Järkevyys:** Kiuas ja asema ottavat yhdessä $20\\,\\text{kW}$ kolmesta vaiheesta, noin $6{,}7\\,\\text{kW}$ vaihetta kohti eli noin $29\\,\\text{A}$, ja keitin lisää noin $9\\,\\text{A}$. Virta on noin puolitoistakertainen pääsulakkeen $25\\,\\text{A}$:iin verrattuna, joten ilman kuormanhallintaa sulake voisi palaa."
+        "solution": "**Annettu:** kiuas $P_\\text{k} = 9{,}0\\,\\text{kW}$ ja latausasema $P_\\text{a} = 11\\,\\text{kW}$ kolmessa vaiheessa, vedenkeitin $P_\\text{v} = 2{,}0\\,\\text{kW}$ vaiheessa $\\text{L}_1$, $U = 230\\,\\text{V}$\n\n**Kysytty:** vaihejohtimen $\\text{L}_1$ virta $I_1$ ampeereina\n\n**Periaate:** Kolmivaiheinen laite ottaa jokaisesta vaiheesta saman virran, joten sen teho on $P = 3UI$; yksivaiheisen laitteen teho on $P = UI$. Kaikki laitteet saavat virtansa saman vaihejohtimen kautta, joten virrat lasketaan yhteen (luku *Kirchhoffin lait ja potentiaali virtapiirissä*).\n\n**Kaava:** $I_1 = \\dfrac{P_\\text{k}}{3U} + \\dfrac{P_\\text{a}}{3U} + \\dfrac{P_\\text{v}}{U}$\n\n**Muunnokset:** $P_\\text{k} = 9000\\,\\text{W}$, $P_\\text{a} = 11\\,000\\,\\text{W}$ ja $P_\\text{v} = 2000\\,\\text{W}$; $3U = 690\\,\\text{V}$\n\n**Sijoitus:** $$\\begin{aligned} I_1 &= \\dfrac{9000\\,\\text{W}}{690\\,\\text{V}} + \\dfrac{11\\,000\\,\\text{W}}{690\\,\\text{V}} \\\\ &+ \\dfrac{2000\\,\\text{W}}{230\\,\\text{V}} \\\\ &= 13{,}04\\,\\text{A} + 15{,}94\\,\\text{A} + 8{,}70\\,\\text{A} \\\\ &= 37{,}7\\,\\text{A} \\end{aligned}$$\n\n**Vastaus:** $38\\,\\text{A}$, kaksi merkitsevää numeroa kuten tehoissa $9{,}0\\,\\text{kW}$ ja $11\\,\\text{kW}$.\n\n**Järkevyys:** Kiuas ja asema ottavat yhdessä $20\\,\\text{kW}$ kolmesta vaiheesta, noin $6{,}7\\,\\text{kW}$ vaihetta kohti eli noin $29\\,\\text{A}$, ja keitin lisää noin $9\\,\\text{A}$. Virta on noin puolitoistakertainen pääsulakkeen nimellisvirtaan $25\\,\\text{A}$ verrattuna, joten ilman kuormanhallintaa sulake voisi palaa."
       }
     },
     {
@@ -178,7 +178,7 @@
       "criteria": [
         "Vastaus vertaa latausaikoja ja perustelee niillä, miksi pistorasialataus ei mahdu yöhön.",
         "Vastaus selittää, että kolmivaiheinen asema lataa kolminkertaisella teholla, koska jokainen vaihe siirtää tehon $UI$.",
-        "Vastaus laskee tai arvioi saman vaiheen virrat yhteen ja vertaa summaa pääsulakkeen kokoon.",
+        "Vastauksessa on laskettu tai arvioitu saman vaiheen virtojen summa ja verrattu sitä pääsulakkeen kokoon.",
         "Vastaus nimeää ratkaisuksi latausvirran pienentämisen tai latauksen ajoittamisen, kuten kuormanhallinnan."
       ]
     },
@@ -225,7 +225,7 @@
         },
         {
           "text": "Hyötysuhde pitää ensin muuntaa: $90\\,\\%$ on $90$, ei $0{,}90$.",
-          "feedback": "Prosentti tarkoittaa sadasosaa, joten $90\\,\\% = 0{,}90$ on oikein. Kertominen luvulla $90$ antaisi yli $3000\\,\\text{kWh}$, mikä on mahdoton. Virhe on siinä, että hyötysuhteella kerrottiin: oikein on $$\\begin{aligned} W_\\text{verkko} &= 38{,}4\\,\\text{kWh} : 0{,}90 \\\\ &\\approx 42{,}7\\,\\text{kWh} \\end{aligned}$$."
+          "feedback": "Prosentti tarkoittaa sadasosaa, joten $90\\,\\% = 0{,}90$ on oikein. Kertominen luvulla $90$ antaisi yli $3000\\,\\text{kWh}$, mikä on mahdotonta. Virhe on siinä, että hyötysuhteella kerrottiin: oikein on $$\\begin{aligned} W_\\text{verkko} &= 38{,}4\\,\\text{kWh} : 0{,}90 \\\\ &\\approx 42{,}7\\,\\text{kWh} \\end{aligned}$$."
         },
         {
           "text": "Laskussa ei ole virhettä, koska häviöt pienentävät energiaa.",
@@ -238,7 +238,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Yksivaiheinen latausasema on kytketty sähkökeskukseen $25\\,\\text{m}$ pitkällä kaapelilla, jonka kuparijohtimien poikkipinta-ala on $2{,}5\\,\\text{mm}^2$. Latausvirta on $16\\,\\text{A}$. Virta kulkee asemalle vaihejohdinta ja palaa nollajohdinta pitkin. Kuparin resistiivisyys on $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$. Kuinka suuri teho kaapeliin tulee? Vastaa watteina.",
+      "prompt": "Yksivaiheinen latausasema on kytketty sähkökeskukseen $25\\,\\text{m}$ pitkällä kaapelilla, jonka kuparijohtimien poikkipinta-ala on $2{,}5\\,\\text{mm}^2$. Latausvirta on $16\\,\\text{A}$. Virta kulkee asemalle vaihejohdinta ja palaa nollajohdinta pitkin. Kuparin resistiivisyys on $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$. Kuinka suurella teholla kaapeli lämpenee? Vastaa watteina.",
       "answer": 87.04,
       "unit": "W",
       "tolerance": 0.02,
@@ -257,7 +257,7 @@
           "feedback": "Kerroit resistanssin virralla, jolloin saat jännitteen $RI$ voltteina. Teho on Joulen lain mukaan $P = RI^2 = 0{,}34\\,\\Omega \\cdot (16\\,\\text{A})^2 \\approx 87\\,\\text{W}$."
         }
       ],
-      "solution": "**Annettu:** kaapelin pituus $l = 25\\,\\text{m}$, poikkipinta-ala $A = 2{,}5\\,\\text{mm}^2$, virta $I = 16\\,\\text{A}$, kuparin resistiivisyys $\\rho = 1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$\n\n**Kysytty:** kaapeliin tuleva lämpenemisteho $P_\\text{johto}$ watteina\n\n**Periaate:** Kaapelin kuparijohtimet ovat vastus, jonka läpi kulkee latausvirta. Virta kulkee meno- ja paluujohtimessa, joten kuparin pituus on $2l$. Joulen lain mukaan vastukseen tuleva teho on $RI^2$, ja se muuttuu kaapelin sisäenergiaksi, joka siirtyy lämpönä ympäristöön.\n\n**Kaava:** $P_\\text{johto} = RI^2$ ja $R = \\rho \\dfrac{2l}{A}$, joten $P_\\text{johto} = \\rho \\dfrac{2l}{A} I^2$\n\n**Muunnokset:** $A = 2{,}5\\,\\text{mm}^2 = 2{,}5 \\cdot (10^{-3}\\,\\text{m})^2 = 2{,}5 \\cdot 10^{-6}\\,\\text{m}^2$\n\n**Sijoitus:** $$\\begin{aligned} R &= 1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m} \\\\ &\\cdot \\dfrac{2 \\cdot 25\\,\\text{m}}{2{,}5 \\cdot 10^{-6}\\,\\text{m}^2} \\\\ &= 0{,}34\\,\\Omega \\end{aligned}$$ ja $P_\\text{johto} = 0{,}34\\,\\Omega \\cdot (16\\,\\text{A})^2 = 0{,}34\\,\\Omega \\cdot 256\\,\\text{A}^2 = 87{,}0\\,\\text{W}$\n\n**Vastaus:** $87\\,\\text{W}$, kaksi merkitsevää numeroa kuten resistiivisyydessä $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$ ja poikkipinta-alassa $2{,}5\\,\\text{mm}^2$.\n\n**Järkevyys:** Teho on $87\\,\\text{W} : 3680\\,\\text{W} \\approx 2{,}4\\,\\%$ latausaseman tehosta, ja se jakautuu $25\\,\\text{m}$:n matkalle, noin $3{,}5\\,\\text{W}$ metriä kohti, joten kiinteä kaapeli lämpenee vain vähän. Puolella virralla teho olisi neljäsosa, noin $22\\,\\text{W}$."
+      "solution": "**Annettu:** kaapelin pituus $l = 25\\,\\text{m}$, poikkipinta-ala $A = 2{,}5\\,\\text{mm}^2$, virta $I = 16\\,\\text{A}$, kuparin resistiivisyys $\\rho = 1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$\n\n**Kysytty:** kaapeliin tuleva lämpenemisteho $P_\\text{johto}$ watteina\n\n**Periaate:** Kaapelin kuparijohtimet ovat vastus, jonka läpi kulkee latausvirta. Virta kulkee meno- ja paluujohtimessa, joten kuparin pituus on $2l$. Joulen lain mukaan vastukseen tuleva teho on $RI^2$, ja sähköenergia muuttuu kaapelin sisäenergiaksi, joka siirtyy lämpönä ympäristöön.\n\n**Kaava:** $P_\\text{johto} = RI^2$ ja $R = \\rho \\dfrac{2l}{A}$, joten $P_\\text{johto} = \\rho \\dfrac{2l}{A} I^2$\n\n**Muunnokset:** $A = 2{,}5\\,\\text{mm}^2 = 2{,}5 \\cdot (10^{-3}\\,\\text{m})^2 = 2{,}5 \\cdot 10^{-6}\\,\\text{m}^2$\n\n**Sijoitus:** $$\\begin{aligned} R &= 1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m} \\\\ &\\cdot \\dfrac{2 \\cdot 25\\,\\text{m}}{2{,}5 \\cdot 10^{-6}\\,\\text{m}^2} \\\\ &= 0{,}34\\,\\Omega \\end{aligned}$$ ja $P_\\text{johto} = 0{,}34\\,\\Omega \\cdot (16\\,\\text{A})^2 = 0{,}34\\,\\Omega \\cdot 256\\,\\text{A}^2 = 87{,}0\\,\\text{W}$\n\n**Vastaus:** $87\\,\\text{W}$, kaksi merkitsevää numeroa kuten resistiivisyydessä $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$ ja poikkipinta-alassa $2{,}5\\,\\text{mm}^2$.\n\n**Järkevyys:** Teho on $87\\,\\text{W} : 3680\\,\\text{W} \\approx 2{,}4\\,\\%$ latausaseman tehosta, ja se jakautuu $25\\,\\text{m}$:n matkalle, noin $3{,}5\\,\\text{W}$ metriä kohti, joten kiinteä kaapeli lämpenee vain vähän. Puolella virralla teho olisi neljäsosa, noin $22\\,\\text{W}$."
     },
     {
       "id": "harjoitukset",
@@ -320,9 +320,9 @@
       "title": "3. Selitä jatkojohdon vaara",
       "optional": true,
       "prompt": "Naapuri lataa autoaan $10\\,\\text{A}$:n virralla kelalla olevan jatkojohdon kautta vanhasta pistorasiasta koko yön. Selitä Joulen lain avulla, mitkä kohdat kuumenevat ja miksi, ja miten lataus kannattaisi järjestää turvallisesti.",
-      "model": "Joulen lain mukaan johtoon ja liitokseen tulee teho $RI^2$, ja se muuttuu niiden sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Kelalla olevan $25\\,\\text{m}$:n jatkojohdon resistanssi on noin $0{,}57\\,\\Omega$, joten virralla $10\\,\\text{A}$ siihen tulee noin $57\\,\\text{W}$. Kelalta siirtyy energiaa lämpönä ympäristöön huonosti, joten johto kuumenee ja eriste vanhenee. Vanhan pistorasian löystyneen liitoksen kosketusresistanssi voi olla esimerkiksi $0{,}10\\,\\Omega$, jolloin pieneen kohtaan keskittyy $10\\,\\text{W}$ koko yön. Lämpenemisteho kasvaa virran neliössä. Turvallisinta on asentaa latausasema, jolla on oma ryhmä ja vikavirtasuoja; jos on pakko käyttää pistorasiaa, latausvirta pidetään pienenä eikä jatkojohtoa käytetä.",
+      "model": "Joulen lain mukaan johtoon ja liitokseen tulee teho $RI^2$, ja sähköenergia muuttuu niiden sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Kelalla olevan $25\\,\\text{m}$:n jatkojohdon resistanssi on noin $0{,}57\\,\\Omega$, joten virralla $10\\,\\text{A}$ siihen tulee noin $57\\,\\text{W}$. Kelalta siirtyy energiaa lämpönä ympäristöön huonosti, joten johto kuumenee ja eriste vanhenee. Vanhan pistorasian löystyneen liitoksen kosketusresistanssi voi olla esimerkiksi $0{,}10\\,\\Omega$, jolloin pieneen kohtaan keskittyy $10\\,\\text{W}$ koko yön. Lämpenemisteho kasvaa virran neliössä. Turvallisinta on asentaa latausasema, jolla on oma ryhmä ja vikavirtasuoja; jos on pakko käyttää pistorasiaa, latausvirta pidetään pienenä eikä jatkojohtoa käytetä.",
       "criteria": [
-        "Vastaus käyttää Joulen lakia $P = RI^2$ ja kertoo, että teho muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+        "Vastauksessa käytetään Joulen lakia $P = RI^2$ ja kerrotaan, että sähköenergia muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
         "Vastaus selittää, miksi kelattu johto kuumenee: kelalta siirtyy huonosti lämpöä ympäristöön.",
         "Vastaus selittää, miksi löystynyt liitos on vaarallinen: teho keskittyy pieneen kohtaan pitkäksi aikaa.",
         "Vastaus ehdottaa turvallisen ratkaisun, kuten latausaseman omalla ryhmällä ja vikavirtasuojalla."

@@ -83,7 +83,7 @@ Pariston napojen välistä jännitettä sanotaan **napajännitteeksi** $U$. Kun 
   <foreignObject x="149.5" y="331.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{paristo}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy6/lithium-ion-cells.webp" alt="Kaksi vaaleansinistä sylinterimäistä akkukennoa keltaisissa pidikkeissä puupöydällä; kyljissä tekstit INR21700 ja INR18650."><figcaption>Litiumioniakkukennot 21700 ja 18650. Numerot kertovat kennon mitat: halkaisija $21\,\text{mm}$ ja pituus $70\,\text{mm}$ tai $18\,\text{mm}$ ja $65\,\text{mm}$. Kennon sisäinen resistanssi on vain kymmeniä milliohmeja, joten se voi antaa suuren virran ilman, että napajännite laskee paljon.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy6/lithium-ion-cells.webp" alt="Kaksi vaaleansinistä sylinterimäistä akkukennoa keltaisissa pidikkeissä puupöydällä; kyljissä tekstit INR21700 ja INR18650."><figcaption>Litiumioniakkukennot 21700 ja 18650. Numerot kertovat kennon mitat: halkaisija $21\,\text{mm}$ ja pituus $70\,\text{mm}$ tai $18\,\text{mm}$ ja $65\,\text{mm}$. Kennon sisäinen resistanssi on vain kymmeniä milliohmeja, joten kenno voi antaa suuren virran, ilman että napajännite laskee paljon.</figcaption></figure>
 
 ```pysahdy
 Pariston sisällä kulkee virta $2{,}0\,\text{A}$, ja sisäinen resistanssi on $0{,}10\,\Omega$. Kuinka suuri on sisäisen resistanssin jännite?
@@ -98,12 +98,12 @@ Kun paristosta ei oteta virtaa, sisäisen resistanssin jännite $R_\text{s} I$ o
 Auton akun sisäinen resistanssi on hyvin pieni, vain sadasosaohmien luokkaa. Käynnistysmoottori ottaa kuitenkin hetken aikaa satojen ampeerien virran, joten akun sisäisen resistanssin jännite $R_\text{s} I$ on voltteja, ja napajännite laskee selvästi. Ajovalot on kytketty samoihin napoihin, joten niiden jännite ja teho pienenevät samaksi hetkeksi, ja ne himmenevät. Kylmässä akun kemialliset reaktiot hidastuvat ja sisäinen resistanssi kasvaa, joten ilmiö on pakkasella voimakkaampi.
 
 ### Oikosulku
-**Oikosulussa** pariston navat yhdistetään johtimella, jonka resistanssi on lähes nolla. Silloin napajännite on lähes nolla, ja virtaa rajoittaa vain sisäinen resistanssi. Oikosulkuvirta on suurin virta, jonka paristosta voi saada: uudelle AA-paristolle se on noin $1{,}60\,\text{V} : 0{,}20\,\Omega = 8{,}0\,\text{A}$ ja auton akulle yli tuhat ampeeria. Lähteen koko teho muuttuu silloin pariston ja johtimen sisäenergiaksi. Johdin voi kuumeta hehkuvaksi, ja paristo voi vuotaa tai kuumeta vaarallisesti; litiumparisto voi jopa syttyä palamaan. Pariston napoja ei siksi saa yhdistää suoraan johtimella, eikä irtoparistoja pidetä taskussa avainten tai kolikoiden kanssa.
+**Oikosulussa** pariston navat yhdistetään johtimella, jonka resistanssi on lähes nolla. Silloin napajännite on lähes nolla, ja virtaa rajoittaa vain sisäinen resistanssi. Oikosulkuvirta on suurin virta, jonka paristosta voi saada: uudelle AA-paristolle se on noin $1{,}60\,\text{V} : 0{,}20\,\Omega = 8{,}0\,\text{A}$ ja auton akulle yli tuhat ampeeria. Kaikki lähteen antama energia muuttuu silloin pariston ja johtimen sisäenergiaksi. Johdin voi kuumeta hehkuvaksi, ja paristo voi vuotaa tai kuumeta vaarallisesti; litiumparisto voi jopa syttyä palamaan. Pariston napoja ei siksi saa yhdistää suoraan johtimella, eikä irtoparistoja pidetä taskussa avainten tai kolikoiden kanssa.
 
 ```pysahdy
 Miksi oikosulussa napajännite on lähes nolla, vaikka virta on suurimmillaan?
 ---
-Napojen välinen johdin on lähes vastukseton, joten sen jännite $RI$ on lähes nolla. Lähdejännite kuluu sisäiseen resistanssiin.
+Napojen välinen johdin on lähes vastukseton, joten sen jännite $RI$ on lähes nolla. Koko lähdejännite jää pariston sisäiselle resistanssille.
 ```
 
 ## Kaava: Napajännite ja oikosulkuvirta
@@ -197,13 +197,13 @@ E &= E_1 + E_2 + \dots \\
 R_\text{s} &= R_{\text{s}1} + R_{\text{s}2} + \dots
 \end{aligned}
 ```
-missä $E_1$, $E_2$, … ovat yksittäisten paristojen lähdejännitteet ($\text{V}$) ja $R_{\text{s}1}$, $R_{\text{s}2}$, … niiden sisäiset resistanssit ($\Omega$). Taskulampun kolme sarjaan kytkettyä paristoa antavat noin $4{,}5\,\text{V}$. Väärin päin asetetun pariston lähdejännite vähennetään muiden paristojen lähdejännitteiden summasta. Ryhmän lähdejännite on siis väärin päin olevan pariston lähdejännitteen kaksinkertaisen verran pienempi kuin silloin, kun kaikki paristot ovat oikein päin. Väärin päin olevan pariston sisäinen resistanssi lisätään silti muihin.
+missä $E_1$, $E_2$, … ovat yksittäisten paristojen lähdejännitteet ($\text{V}$) ja $R_{\text{s}1}$, $R_{\text{s}2}$, … niiden sisäiset resistanssit ($\Omega$). Taskulampun kolme sarjaan kytkettyä paristoa antavat noin $4{,}5\,\text{V}$. Väärin päin asetetun pariston lähdejännite vähennetään muiden paristojen lähdejännitteiden summasta. Jos yksi paristo on väärin päin, ryhmän lähdejännite on siis pienempi kuin silloin, kun kaikki paristot ovat oikein päin, ja ero on kaksi kertaa väärin päin olevan pariston lähdejännite. Väärin päin olevan pariston sisäinen resistanssi lisätään silti muihin.
 
 Kun $n$ samanlaista paristoa kytketään **rinnan**, plusnavat yhteen ja miinusnavat yhteen, ryhmän lähdejännite on sama kuin yhden pariston. Sisäiset resistanssit ovat rinnakkaisia haaroja, joihin virta jakautuu tasan, joten ryhmän sisäinen resistanssi on
 ```latex
 R_\text{s} = \frac{R_{\text{s}1}}{n}
 ```
-missä $R_{\text{s}1}$ on yhden pariston sisäinen resistanssi ($\Omega$). Kaksi uutta AA-paristoa antaa sarjassa lähdejännitteen $3{,}20\,\text{V}$ ja sisäisen resistanssin $0{,}40\,\Omega$, rinnan taas $1{,}60\,\text{V}$ ja $0{,}10\,\Omega$. Rinnankytkentä ei siis nosta jännitettä, mutta se antaa suuremman virran pienemmällä napajännitteen laskulla. Rinnan kytketään vain samanlaisia ja yhtä täysiä paristoja: muuten suuremman lähdejännitteen paristo ajaa virtaa toisen läpi, ja molemmat lämpenevät turhaan.
+missä $R_{\text{s}1}$ on yhden pariston sisäinen resistanssi ($\Omega$). Kaksi uutta AA-paristoa antaa sarjassa lähdejännitteen $3{,}20\,\text{V}$ ja sisäisen resistanssin $0{,}40\,\Omega$, rinnan taas $1{,}60\,\text{V}$ ja $0{,}10\,\Omega$. Rinnankytkentä ei siis nosta jännitettä, mutta paristoista voi ottaa suuremman virran niin, että napajännite laskee vähemmän. Rinnan kytketään vain samanlaisia ja yhtä täysiä paristoja: muuten suuremman lähdejännitteen paristo ajaa virtaa toisen läpi, ja molemmat lämpenevät turhaan.
 
 <svg data-fig="connections" viewBox="0 0 600 360" role="img" aria-label="Kaksi kytkentäkaaviota vierekkäin, ei mittakaavassa. Kumpikin paristo on piirretty mallinaan: lähdejännite E ja sisäinen resistanssi Rs katkoviivan sisällä. Vasemmalla kaksi samanlaista paristoa on sarjassa päällekkäin, ylemmän miinusnapa alemman plusnapaan. Kokonaisuuden lähdejännite on 2E ja sisäinen resistanssi 2Rs. Oikealla kaksi samanlaista paristoa on rinnan vierekkäin, plusnavat yhdessä ja miinusnavat yhdessä. Kokonaisuuden lähdejännite on E ja sisäinen resistanssi puolet Rs:stä." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-8-connections.webp" x="0" y="0" width="600" height="371.2" preserveAspectRatio="none"/>

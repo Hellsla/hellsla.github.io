@@ -40,7 +40,7 @@
      "left": [
        {"p": "Molemmat asemat ottavat $16\\,\\text{A}$ jokaisesta käyttämästään vaiheesta. Kuinka nopeasti kolmivaiheinen lataa saman akun?", "f": false},
        {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b"}, {"fig": "kalvo/opt-c", "right": true}, {"fig": "kalvo/opt-d"}], "f": false},
-       {"p": "**C:** noin kolme kertaa nopeammin: jokainen vaihe siirtää yhtä suuren tehon."}
+       {"p": "**C:** noin kolminkertaisella nopeudella: jokainen vaihe siirtää yhtä suuren tehon."}
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vaihejohtimien välistä 400 V:n jännitettä ei tässä tarvita: B on tyypillinen virhe."},
 

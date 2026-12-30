@@ -42,7 +42,7 @@
 **Annettu:** kuvaajan potentiaalit silmukan kohdissa; nollakohta on lähteen miinusnapa
 **Kysytty:** vastuksen $R_2$ jännite $U_2$ voltteina
 **Periaate:** Vastuksen jännite on sen päiden potentiaaliero. Vastus $R_2$ on kohtien $B$ ja $C$ välissä, joten sen jännite on potentiaalin lasku kohdasta $B$ kohtaan $C$.
-**Kuvaajan lukeminen:** Kohdassa $B$ potentiaali on vaakasuoralla viivalla $7\,\text{V}$:n ruudukkoviivalla ja kohdassa $C$ $3\,\text{V}$:n ruudukkoviivalla. Vastuksen $R_2$ kohdalla viiva laskee näiden välillä.
+**Kuvaajan lukeminen:** Kuvaajan vaakasuora osa on kohdassa $B$ $7\,\text{V}$:n ruudukkoviivalla ja kohdassa $C$ $3\,\text{V}$:n ruudukkoviivalla. Vastuksen $R_2$ kohdalla viiva laskee näiden välillä.
 **Kaava:** $U_2 = V_B - V_C$
 **Muunnokset:** Ei tarvita: potentiaalit luetaan voltteina.
 **Sijoitus:** $U_2 = 7{,}0\,\text{V} - 3{,}0\,\text{V} = 4{,}0\,\text{V}$
@@ -57,7 +57,7 @@
 **Muunnokset:** $I = 25\,\text{mA} = 25 \cdot 0{,}001\,\text{A} = 0{,}025\,\text{A}$
 **Sijoitus:** $V_B = 9{,}0\,\text{V} - 220\,\Omega \cdot 0{,}025\,\text{A} = 9{,}0\,\text{V} - 5{,}5\,\text{V} = 3{,}5\,\text{V}$
 **Vastaus:** $3{,}5\,\text{V}$, yhden desimaalin tarkkuudella kuten potentiaali $9{,}0\,\text{V}$.
-**Järkevyys:** Potentiaali laskee vastuksessa, ja $3{,}5\,\text{V}$ on pienempi kuin $9{,}0\,\text{V}$. Ilman milliampeerien muuntamista lasku olisi $5500\,\text{V}$, mikä on mahdoton $9\,\text{V}$:n piirissä.
+**Järkevyys:** Potentiaali laskee vastuksessa, ja $3{,}5\,\text{V}$ on pienempi kuin $9{,}0\,\text{V}$. Ilman milliampeerien muuntamista lasku olisi $5500\,\text{V}$, mikä on mahdotonta $9\,\text{V}$:n piirissä.
 
 ## fy6-5-L2-02
 **Annettu:** $U = 12{,}0\,\text{V}$, $R_1 = 200\,\Omega$ (plusnavan puolella), $R_2 = 400\,\Omega$ (miinusnavan puolella); miinusnapa on nollakohta
@@ -127,7 +127,7 @@
 ## fy6-5-L1-07
 **Kysytty:** mitä tapahtuu potentiaaleille, jännitteille ja virralle, kun nollakohdaksi valitaan toinen kohta.
 **Periaate:** Potentiaali on kohdan jännite valittuun nollakohtaan nähden, ja jännite on kahden kohdan potentiaalien erotus $U_{AB} = V_A - V_B$. Kun kaikki potentiaalit mitataan uudesta nollakohdasta, jokainen muuttuu saman verran, ja erotuksessa muutos kumoutuu. Virran määräävät lähde ja vastukset, eivät nollakohdan valinta.
-**Mallivastaus:** Kaikkien kohtien potentiaalit muuttuvat saman verran. Kun nollakohdaksi valitaan plusnapa, plusnavan potentiaali on $0$ ja miinusnavan potentiaali on lähteen jännitteen verran negatiivinen. Kohtien väliset jännitteet, myös vastusten jännitteet, pysyvät samoina, koska ne ovat potentiaalien erotuksia. Virta vastuksissa ei muutu, koska nollakohta on vain laskennallinen valinta eikä muuta piirin toimintaa. Muuttumattomia eivät siis ole potentiaalit vaan jännitteet ja virrat.
+**Mallivastaus:** Kaikkien kohtien potentiaalit muuttuvat saman verran. Kun nollakohdaksi valitaan plusnapa, plusnavan potentiaali on $0$ ja miinusnavan potentiaali on lähteen jännitteen verran negatiivinen. Kohtien väliset jännitteet, myös vastusten jännitteet, pysyvät samoina, koska ne ovat potentiaalien erotuksia. Virta vastuksissa ei muutu, koska nollakohta on vain laskennallinen valinta eikä muuta piirin toimintaa. Samoina pysyvät siis jännitteet ja virrat, eivät potentiaalit.
 
 ## fy6-5-L1-08
 **Annettu:** $V_A = 9{,}0\,\text{V}$, $R_1 = 60\,\Omega$, $R_2 = 90\,\Omega$, $I = 0{,}040\,\text{A}$
@@ -178,7 +178,7 @@ Vasen silmukka (lähde $U_1$, vastukset $R_1$ ja $R_2$) ja oikea silmukka (lähd
 
 Kolme yhtälöä riittää kolmelle tuntemattomalle virralle.
 
-Energiataseessa lähteiden tuottama teho muuttuu täysin vastusten sisäenergiaksi, koska ideaalisissa lähteissä ja johtimissa ei häviä energiaa.
+Energiataseessa lähteiden tuottama energia muuttuu kokonaan vastusten sisäenergiaksi, koska ideaalisissa lähteissä ja johtimissa ei häviä energiaa.
 **Kaava:** $$\begin{aligned} I_1 + I_3 &= I_2 \\ R_1 I_1 + R_2 I_2 &= U_1 \\ R_3 I_3 + R_2 I_2 &= U_2 \\ I_1 &= \dfrac{U_1 - R_2 I_2}{R_1} \\ I_3 &= \dfrac{U_2 - R_2 I_2}{R_3} \\ R_1 R_3 I_2 &= R_3 (U_1 - R_2 I_2) \\ &\quad + R_1 (U_2 - R_2 I_2) \\ D &= R_1 R_3 + R_2 R_3 + R_1 R_2 \\ I_2 D &= U_1 R_3 + U_2 R_1 \\ I_2 &= \dfrac{U_1 R_3 + U_2 R_1}{D} \\ P_\text{lähde} &= UI \\ P_\text{vastus} &= RI^2 \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki suureet ovat jo SI-yksiköissä ilman etuliitteitä.
 **Sijoitus:** Osoittaja on $12\,\text{V} \cdot 30\,\Omega + 9{,}0\,\text{V} \cdot 30\,\Omega = 630\,\text{V}\,\Omega$. Nimittäjä on $$\begin{aligned} D &= 30\,\Omega \cdot 30\,\Omega + 20\,\Omega \cdot 30\,\Omega \\ &\quad + 30\,\Omega \cdot 20\,\Omega = 2100\,\Omega^2. \end{aligned}$$ Siten $I_2 = \dfrac{630\,\text{V}\,\Omega}{2100\,\Omega^2} = 0{,}30\,\text{A}$.
@@ -198,7 +198,7 @@ Kuormitettaessa virtalain mukaan vastuksen $R_1$ virta jakautuu vastuksen $R_2$ 
 
 Kuorma pienentää haaran resistanssia, kokonaisvirta kasvaa, vastuksen $R_1$ jännite kasvaa ja jännitelain mukaan $V_P = U - R_1 I$ pienenee.
 
-Kysytty resistanssi saadaan kääntämällä jakajan kaava: ensin haaran resistanssi $R_\text{p}$, josta kuorma.
+Kysytty resistanssi saadaan jännitteenjakajan kaavasta: siitä ratkaistaan ensin haaran resistanssi $R_\text{p}$ ja sitten kuorman resistanssi $R_\text{k}$.
 **Kaava:** Kuormittamaton: $$\begin{aligned} I &= \dfrac{U}{R_1 + R_2} \\ V_P &= R_2 I \\ V_P &= \dfrac{R_2}{R_1 + R_2}\, U \end{aligned}$$
 
 Kuormitettu: $$\begin{aligned} \dfrac{1}{R_\text{p}} &= \dfrac{1}{R_2} + \dfrac{1}{R_\text{k}} \\ I &= \dfrac{U}{R_1 + R_\text{p}} \\ V_P &= R_\text{p} I \\ V_P &= \dfrac{R_\text{p}}{R_1 + R_\text{p}}\, U \end{aligned}$$
@@ -241,6 +241,6 @@ Virtalaki toteutuu: haarojen virtojen summa on $0{,}15\,\text{A} + 0{,}10\,\text
 
 Perustelu: haaroilla on sama jännite, joten haaran virta on kääntäen verrannollinen sen resistanssiin, ja suurimman resistanssin haaraan kulkee pienin virta.
 
-Virta ei jakaudu tasan, eikä jännite jakaudu rinnakkaisille haaroille kuten sarjakytkennässä.
+Virta ei jakaudu tasan, eikä jännite jakaudu rinnakkaisille haaroille kuten sarjaankytkennässä.
 
 Väite, että haaroista palaa yhteensä $0{,}30\,\text{A}$, on tosi, mutta se ei kerro, miten virta jakautuu.

@@ -26,7 +26,7 @@
 **Muunnokset:** Ei tarvita: jännitteet ovat voltteina.
 **Sijoitus:** $E = 4 \cdot 1{,}55\,\text{V} = 6{,}20\,\text{V}$
 **Vastaus:** $6{,}20\,\text{V}$, kolme merkitsevää numeroa kuten pariston lähdejännitteessä $1{,}55\,\text{V}$.
-**Järkevyys:** Neljän $1{,}5\,\text{V}$:n pariston ryhmältä odottaa noin $6\,\text{V}$, ja tulos on sitä hieman suurempi, koska uuden pariston lähdejännite on vähän yli merkinnän $1{,}5\,\text{V}$.
+**Järkevyys:** Neljän $1{,}5\,\text{V}$:n pariston ryhmältä voi odottaa noin $6\,\text{V}$, ja tulos on sitä hieman suurempi, koska uuden pariston lähdejännite on vähän yli merkinnän $1{,}5\,\text{V}$.
 
 ## fy6-8-L1-04
 **Annettu:** kolme samanlaista paristoa rinnan, kunkin sisäinen resistanssi $R_{\text{s}1} = 0{,}45\,\Omega$
@@ -97,7 +97,7 @@
 **Muunnokset:** Ei tarvita: kaikki suureet ovat SI-yksiköissä.
 **Sijoitus:** $R_\text{s} = \dfrac{0{,}40\,\Omega}{2} = 0{,}20\,\Omega$, $I = \dfrac{1{,}5\,\text{V}}{0{,}80\,\Omega + 0{,}20\,\Omega} = 1{,}5\,\text{A}$ ja $I_1 = \dfrac{1{,}5\,\text{A}}{2} = 0{,}75\,\text{A}$
 **Vastaus:** $0{,}75\,\text{A}$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Napajännite on $0{,}80\,\Omega \cdot 1{,}5\,\text{A} = 1{,}2\,\text{V}$. Kunkin pariston yli tämä on $$\begin{aligned} &1{,}5\,\text{V} - 0{,}40\,\Omega \cdot 0{,}75\,\text{A} \\ &= 1{,}2\,\text{V} \end{aligned}$$, joten molemmat haarat antavat saman jännitteen. Yksi paristo yksinään antaisi vain $1{,}5\,\text{V} : 1{,}20\,\Omega = 1{,}25\,\text{A}$ ja joutuisi antamaan sen kokonaan itse.
+**Järkevyys:** Lampun jännitteestä laskettu napajännite on $0{,}80\,\Omega \cdot 1{,}5\,\text{A} = 1{,}2\,\text{V}$. Pariston puolelta laskettuna se on $$\begin{aligned} &1{,}5\,\text{V} - 0{,}40\,\Omega \cdot 0{,}75\,\text{A} \\ &= 1{,}2\,\text{V} \end{aligned}$$, joten molemmat haarat antavat saman jännitteen. Yksi paristo yksinään antaisi vain $1{,}5\,\text{V} : 1{,}20\,\Omega = 1{,}25\,\text{A}$ ja joutuisi antamaan sen kokonaan itse.
 
 ## fy6-8-L3-02
 **Annettu:** kolme paristoa sarjassa, yksi väärin päin; kunkin $E_1 = 1{,}5\,\text{V}$ ja $R_{\text{s}1} = 0{,}25\,\Omega$; lampun resistanssi $R = 4{,}0\,\Omega$
@@ -128,7 +128,7 @@ Jos virta on suuri, jännitehäviö on suuri ja navoille jää lähdejännitett�
 
 Kun kuormitusvastus on yhtä suuri kuin sisäinen resistanssi, napajännite on vain puolet lähdejännitteestä.
 
-Väite, jonka mukaan jännitteet ovat aina yhtä suuret, ei pidä: lähdejännite on pariston ominaisuus, mutta napajännite riippuu otettavasta virrasta.
+Väite, jonka mukaan jännitteet ovat aina yhtä suuret, ei pidä paikkaansa: lähdejännite on pariston ominaisuus, mutta napajännite riippuu otettavasta virrasta.
 
 ## fy6-8-L1-07
 **Kysytty:** mitä pariston oikosulussa tapahtuu.
@@ -143,7 +143,7 @@ Väite, jonka mukaan jännitteet ovat aina yhtä suuret, ei pidä: lähdejännit
 **Muunnokset:** Ei tarvita: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 **Sijoitus:** $R_\text{s} = \dfrac{1{,}50\,\text{V} - 1{,}31\,\text{V}}{0{,}50\,\text{A}} = \dfrac{0{,}19\,\text{V}}{0{,}50\,\text{A}} = 0{,}38\,\Omega$
 **Vastaus:** $0{,}38\,\Omega$, kaksi merkitsevää numeroa kuten virrassa $0{,}50\,\text{A}$.
-**Järkevyys:** Jännitehäviö on $0{,}38\,\Omega \cdot 0{,}50\,\text{A} = 0{,}19\,\text{V}$, ja $1{,}50\,\text{V} - 0{,}19\,\text{V} = 1{,}31\,\text{V}$ on annettu napajännite. Oikosulkuvirta olisi $1{,}50\,\text{V} : 0{,}38\,\Omega \approx 3{,}9\,\text{A}$, mikä on tavallinen suuruus uudelle pariston kennolle.
+**Järkevyys:** Jännitehäviö on $0{,}38\,\Omega \cdot 0{,}50\,\text{A} = 0{,}19\,\text{V}$, ja $1{,}50\,\text{V} - 0{,}19\,\text{V} = 1{,}31\,\text{V}$ on annettu napajännite. Oikosulkuvirta olisi $1{,}50\,\text{V} : 0{,}38\,\Omega \approx 3{,}9\,\text{A}$, mikä on uudelle paristolle tavallinen arvo.
 
 ## fy6-8-L2-05
 **Annettu:** taulukon mittauspisteet $(I;\ U)$: $(0{,}20\,\text{A};\ 1{,}43\,\text{V})$, $(0{,}40\,\text{A};\ 1{,}31\,\text{V})$, $(0{,}60\,\text{A};\ 1{,}20\,\text{V})$, $(0{,}80\,\text{A};\ 1{,}10\,\text{V})$, $(1{,}00\,\text{A};\ 0{,}99\,\text{V})$ ja $(1{,}20\,\text{A};\ 0{,}86\,\text{V})$ (esimerkkiaineisto)
@@ -154,7 +154,7 @@ Väite, jonka mukaan jännitteet ovat aina yhtä suuret, ei pidä: lähdejännit
 **Muunnokset:** Ei tarvita: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 **Sijoitus:** $R_\text{s} = \dfrac{1{,}54\,\text{V} - 0{,}87\,\text{V}}{1{,}20\,\text{A} - 0\,\text{A}} = \dfrac{0{,}67\,\text{V}}{1{,}20\,\text{A}} = 0{,}558\,\Omega$
 **Vastaus:** a) $E \approx 1{,}54\,\text{V}$; b) $R_\text{s} \approx 0{,}56\,\Omega$, kaksi merkitsevää numeroa, koska suora sovitetaan silmämääräisesti. Silmämääräinen sovitus vaihtelee: kulmakerroin voi muuttua noin $\pm 0{,}03\,\Omega$, joten arvo väliltä $0{,}53\text{–}0{,}59\,\Omega$ on hyvä vastaus.
-**Järkevyys:** Mallin mukaan virralla $0{,}60\,\text{A}$ napajännite on $$\begin{aligned} &1{,}54\,\text{V} - 0{,}56\,\Omega \cdot 0{,}60\,\text{A} \\ &= 1{,}20\,\text{V} \end{aligned}$$, ja se on taulukon kolmas arvo. Lähdejännite on suurempi kuin yksikään mitattu napajännite, kuten pitää. Oikosulkuvirta olisi $1{,}54\,\text{V} : 0{,}56\,\Omega \approx 2{,}8\,\text{A}$, mutta se on suoran jatke mittausalueen ulkopuolelle eikä sitä mitata.
+**Järkevyys:** Mallin mukaan virralla $0{,}60\,\text{A}$ napajännite on $$\begin{aligned} &1{,}54\,\text{V} - 0{,}56\,\Omega \cdot 0{,}60\,\text{A} \\ &= 1{,}20\,\text{V} \end{aligned}$$, ja se on taulukon kolmas arvo. Lähdejännite on suurempi kuin yksikään mitattu napajännite, kuten pitää. Oikosulkuvirta olisi $1{,}54\,\text{V} : 0{,}56\,\Omega \approx 2{,}8\,\text{A}$, mutta se perustuu suoran jatkamiseen mittausalueen ulkopuolelle eikä sitä mitata.
 
 ## fy6-8-L2-06
 **Annettu:** taulukon mittauspisteet $(I;\ U_\text{A};\ U_\text{B})$ virroilla $0{,}10\,\text{A}$ … $1{,}00\,\text{A}$: A-pariston napajännite pienenee arvosta $1{,}55\,\text{V}$ arvoon $1{,}10\,\text{V}$ ja B-pariston arvosta $1{,}47\,\text{V}$ arvoon $1{,}27\,\text{V}$ (esimerkkiaineisto)
@@ -170,9 +170,9 @@ b) Suurella virralla parempi on paristo B, koska sen sisäinen resistanssi $0{,}
 **Järkevyys:** Virralla $0{,}40\,\text{A}$ pariston A napajännite on $$\begin{aligned} &1{,}60\,\text{V} - 0{,}50\,\Omega \cdot 0{,}40\,\text{A} \\ &= 1{,}40\,\text{V} \end{aligned}$$ ja pariston B $$\begin{aligned} &1{,}49\,\text{V} - 0{,}22\,\Omega \cdot 0{,}40\,\text{A} \\ &= 1{,}40\,\text{V} \end{aligned}$$, ja tämä on taulukon rivien $0{,}30\,\text{A}$ ja $0{,}50\,\text{A}$ välissä, kuten pitää. Oikosulkuvirta on paristolla B $1{,}49\,\text{V} : 0{,}22\,\Omega \approx 6{,}8\,\text{A}$ ja paristolla A $1{,}60\,\text{V} : 0{,}50\,\Omega = 3{,}2\,\text{A}$, joten B pystyy antamaan suuremman virran.
 
 ## fy6-8-L2-07
-**Kysytty:** mikä väite oppilaan päätelmästä, että sisäinen resistanssi on nolla, on oikein.
+**Kysytty:** mikä väite opiskelijan päätelmästä, että sisäinen resistanssi on nolla, on oikein.
 **Periaate:** Napajännite on $U = E - R_\text{s} I$. Kun jännitemittari on kytketty ilman kuormaa, sen läpi kulkee häviävän pieni virta, joten $I \approx 0$ ja jännitehäviö sisäisessä resistanssissa on nolla. Silloin $U = E$ riippumatta siitä, kuinka suuri sisäinen resistanssi on.
-**Mallivastaus:** Oppilaan päätelmä on virheellinen.
+**Mallivastaus:** Opiskelijan päätelmä on virheellinen.
 
 Ilman kuormaa mitattu jännite $1{,}58\,\text{V}$ on pariston lähdejännite, koska virta on nolla eikä sisäisessä resistanssissa synny jännitehäviötä.
 
@@ -186,8 +186,8 @@ Sisäinen resistanssi saadaan mittaamalla napajännite ja virta kuormitettuna, m
 
 ## fy6-8-L3-04
 **Annettu:** taulukon mittauspisteet virroilla $0{,}10\,\text{A}$ … $0{,}50\,\text{A}$: uuden pariston napajännite pienenee arvosta $1{,}56\,\text{V}$ arvoon $1{,}46\,\text{V}$ ja ikääntyneen arvosta $1{,}41\,\text{V}$ arvoon $0{,}97\,\text{V}$ (esimerkkiaineisto); kuormitusvastus $R = 2{,}0\,\Omega$
-**Kysytty:** a) kummankin pariston $E$ ja $R_\text{s}$; b) osuus ikääntyneen pariston kehittämästä sähkötehosta, joka muuttuu pariston sisäenergiaksi, prosentteina; c) vastukseen siirtyvä teho vastuksilla $0{,}55\,\Omega$, $1{,}1\,\Omega$, $2{,}2\,\Omega$ ja $4{,}4\,\Omega$ sekä suurimman tehon kuorma
-**Periaate:** Kummankin pariston napajännite noudattaa mallia $U = E - R_\text{s} I$, joten sovitetun suoran leikkaus pystyakselilla on $E$ ja kulmakerroin on $-R_\text{s}$. Kuormitettuna virta on $I = E : (R + R_\text{s})$. Pariston kehittämä teho on $P = EI$, sisäiseen resistanssiin muuttuu teho $R_\text{s} I^2$ ja kuormaan teho $RI^2$. Tehon lauseke saadaan sähkötehon kaavasta (luku *Sähköteho ja vastuksen lämpeneminen*).
+**Kysytty:** a) kummankin pariston $E$ ja $R_\text{s}$; b) osuus ikääntyneen pariston kehittämästä sähköenergiasta, joka muuttuu pariston sisäenergiaksi, prosentteina; c) vastukseen siirtyvä teho vastuksilla $0{,}55\,\Omega$, $1{,}1\,\Omega$, $2{,}2\,\Omega$ ja $4{,}4\,\Omega$ sekä suurimman tehon kuorma
+**Periaate:** Kummankin pariston napajännite noudattaa mallia $U = E - R_\text{s} I$, joten sovitetun suoran leikkaus pystyakselilla on $E$ ja kulmakerroin on $-R_\text{s}$. Kuormitettuna virta on $I = E : (R + R_\text{s})$. Pariston kehittämä teho on $P = EI$, sisäisen resistanssin teho $R_\text{s} I^2$ ja kuorman teho $RI^2$. Tehon lauseke saadaan sähkötehon kaavasta (luku *Sähköteho ja vastuksen lämpeneminen*).
 **Kuvaajan lukeminen:** Uuden pariston suora kulkee pisteiden $(0{,}10\,\text{A};\ 1{,}56\,\text{V})$ ja $(0{,}50\,\text{A};\ 1{,}46\,\text{V})$ kautta ja ikääntyneen pisteiden $(0{,}10\,\text{A};\ 1{,}41\,\text{V})$ ja $(0{,}50\,\text{A};\ 0{,}97\,\text{V})$ kautta. Kummankin pisteet ovat suoralla tai enintään $0{,}01\,\text{V}$:n päässä siitä.
 **Kaava:** $$\begin{aligned} U_1 &= E - R_\text{s} I_1 \\ U_2 &= E - R_\text{s} I_2 \\ U_1 - U_2 &= R_\text{s}(I_2 - I_1) \\ R_\text{s} &= \dfrac{U_1 - U_2}{I_2 - I_1} \\ E &= U_1 + R_\text{s} I_1 \end{aligned}$$
 
@@ -203,8 +203,8 @@ c) Ikääntyneelle ($E = 1{,}52\,\text{V}$, $R_\text{s} = 1{,}10\,\Omega$): $R =
 **Vastaus:** Vastauslaatikkoon $35\,\%$.
 
 a) Uusi paristo: $E = 1{,}58\,\text{V}$, $R_\text{s} = 0{,}25\,\Omega$; ikääntynyt paristo: $E = 1{,}52\,\text{V}$, $R_\text{s} = 1{,}1\,\Omega$.
-b) Vastauslaatikkoon: noin $35\,\%$ ikääntyneen pariston kehittämästä tehosta muuttuu pariston sisäenergiaksi, kaksi merkitsevää numeroa kuten kuorman $2{,}0\,\Omega$ tarkkuus. Uudella paristolla osuus on vain noin $11\,\%$, koska sen sisäinen resistanssi $0{,}25\,\Omega$ on paljon pienempi.
-c) Teho on suurin, noin $0{,}53\,\text{W}$, kuormalla $1{,}1\,\Omega$, joka on yhtä suuri kuin sisäinen resistanssi. Silloin puolet kehitetystä tehosta muuttuu pariston sisäenergiaksi.
+b) Vastauslaatikkoon: noin $35\,\%$ ikääntyneen pariston kehittämästä sähköenergiasta muuttuu pariston sisäenergiaksi, kaksi merkitsevää numeroa kuten kuorman $2{,}0\,\Omega$ tarkkuus. Uudella paristolla osuus on vain noin $11\,\%$, koska sen sisäinen resistanssi $0{,}25\,\Omega$ on paljon pienempi.
+c) Teho on suurin, noin $0{,}53\,\text{W}$, kuormalla $1{,}1\,\Omega$, joka on yhtä suuri kuin sisäinen resistanssi. Silloin puolet pariston kehittämästä sähköenergiasta muuttuu pariston sisäenergiaksi.
 **Järkevyys:** Tehot täsmäävät: $0{,}264\,\text{W} + 2{,}0\,\Omega \cdot (0{,}490\,\text{A})^2 = 0{,}264\,\text{W} + 0{,}481\,\text{W} = 0{,}745\,\text{W}$, kuten kehitetty teho.
 
 Ikääntyneen pariston lähdejännite on vain hieman pienempi kuin uuden, mutta sisäinen resistanssi on yli nelinkertainen, ja siksi se lämpenee paljon enemmän ja antaa kuormalle vähemmän tehoa.
@@ -212,9 +212,9 @@ Ikääntyneen pariston lähdejännite on vain hieman pienempi kuin uuden, mutta 
 Tehon maksimi on loiva, kuten arvot $0{,}47\,\text{W}$, $0{,}53\,\text{W}$ ja $0{,}47\,\text{W}$ näyttävät, mutta suurimmallakin teholla puolet energiasta menee hukkaan, joten laitteissa kuorma valitaan yleensä suuremmaksi kuin $R_\text{s}$.
 
 ## fy6-8-L3-05
-**Annettu:** taulukon mittauspisteet $(I;\ U)$ virroilla $0{,}50\,\text{A}$ … $3{,}00\,\text{A}$: jännite pienenee arvosta $5{,}56\,\text{V}$ arvoon $2{,}79\,\text{V}$ (esimerkkiaineisto); johtimien yhteenlaskettu resistanssi $R_\text{j} = 0{,}30\,\Omega$; oppilaan kulmakerroin $1{,}1\,\Omega$ ja oikosulkuvirta $5{,}6\,\text{A}$
-**Kysytty:** a) lähdejännite $E$; b) oppilaan virhe ja paristoryhmän oikea sisäinen resistanssi; c) paristoryhmän oikea oikosulkuvirta $I_\text{k}$ ampeereina
-**Periaate:** Jännitemittari on kuormitusvastuksen napoissa, joten se näyttää paristoryhmän napajännitteestä vielä johtimien jännitehäviön $R_\text{j} I$ verran pienemmän jännitteen: $$\begin{aligned} U &= E - R_\text{s} I - R_\text{j} I \\ &= E - (R_\text{s} + R_\text{j}) I \end{aligned}$$. Kuvaajan kulmakerroin on siis $-(R_\text{s} + R_\text{j})$, ja oppilaan luku sisältää johtimien resistanssin. Paristoryhmän oma sisäinen resistanssi saadaan vähentämällä $R_\text{j}$, ja oikosulkuvirta lasketaan siitä.
+**Annettu:** taulukon mittauspisteet $(I;\ U)$ virroilla $0{,}50\,\text{A}$ … $3{,}00\,\text{A}$: jännite pienenee arvosta $5{,}56\,\text{V}$ arvoon $2{,}79\,\text{V}$ (esimerkkiaineisto); johtimien yhteenlaskettu resistanssi $R_\text{j} = 0{,}30\,\Omega$; opiskelijan kulmakerroin $1{,}1\,\Omega$ ja oikosulkuvirta $5{,}6\,\text{A}$
+**Kysytty:** a) lähdejännite $E$; b) opiskelijan virhe ja paristoryhmän oikea sisäinen resistanssi; c) paristoryhmän oikea oikosulkuvirta $I_\text{k}$ ampeereina
+**Periaate:** Jännitemittari on kuormitusvastuksen napoissa, joten se näyttää jännitteen, joka on johtimien jännitehäviön $R_\text{j} I$ verran pienempi kuin paristoryhmän napajännite: $$\begin{aligned} U &= E - R_\text{s} I - R_\text{j} I \\ &= E - (R_\text{s} + R_\text{j}) I \end{aligned}$$. Kuvaajan kulmakerroin on siis $-(R_\text{s} + R_\text{j})$, ja opiskelijan luku sisältää johtimien resistanssin. Paristoryhmän oma sisäinen resistanssi saadaan vähentämällä $R_\text{j}$, ja oikosulkuvirta lasketaan siitä.
 **Kuvaajan lukeminen:** Sovitettu suora kulkee pisteiden $(0{,}50\,\text{A};\ 5{,}56\,\text{V})$ ja $(3{,}00\,\text{A};\ 2{,}80\,\text{V})$ kautta. Pisteet jäävät suoran molemmille puolille. Suora leikkaa pystyakselin kohdassa $6{,}11\,\text{V}$, joka on lähdejännite, koska virran ollessa nolla johtimissa ei ole jännitehäviötä.
 **Kaava:** $$\begin{aligned} U &= E - (R_\text{s} + R_\text{j}) I \\ U_1 - U_2 &= (R_\text{s} + R_\text{j})(I_2 - I_1) \\ R_\text{s} + R_\text{j} &= \dfrac{U_1 - U_2}{I_2 - I_1} \\ E &= U_1 + (R_\text{s} + R_\text{j}) I_1 \\ R_\text{s} &= (R_\text{s} + R_\text{j}) - R_\text{j} \\ 0 &= E - R_\text{s} I_\text{k} \\ I_\text{k} &= \dfrac{E}{R_\text{s}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
@@ -226,8 +226,8 @@ c) $I_\text{k} = \dfrac{6{,}11\,\text{V}}{0{,}80\,\Omega} = 7{,}64\,\text{A}$
 **Vastaus:** Vastauslaatikkoon: c) $7{,}6\,\text{A}$, kaksi merkitsevää numeroa kuten johtimien resistanssissa $0{,}30\,\Omega$.
 
 Mittaus olisi pitänyt tehdä kytkemällä jännitemittari suoraan paristoryhmän napoihin, jolloin johtimien jännitehäviö ei sisälly mitattuun jännitteeseen.
-Muut kohdat: a) paristoryhmän lähdejännite on $E \approx 6{,}11\,\text{V}$. b) Oppilaan sisäinen resistanssi on liian suuri, koska kulmakerroin sisältää johtimien resistanssin; paristoryhmän sisäinen resistanssi on $0{,}80\,\Omega$. Oppilaan oikosulkuvirta $5{,}6\,\text{A}$ on liian pieni, koska hän jakoi lähdejännitteen liian suurella resistanssilla.
-**Järkevyys:** Mallin mukaan virralla $2{,}00\,\text{A}$ paristoryhmän napajännite on $$\begin{aligned} &6{,}11\,\text{V} - 0{,}80\,\Omega \cdot 2{,}00\,\text{A} \\ &= 4{,}51\,\text{V} \end{aligned}$$ ja johtimien jälkeen $$\begin{aligned} &4{,}51\,\text{V} - 0{,}30\,\Omega \cdot 2{,}00\,\text{A} \\ &= 3{,}91\,\text{V} \end{aligned}$$, mikä on taulukon neljäs arvo. Oikea oikosulkuvirta on suurempi kuin oppilaan, koska paristoryhmän sisäinen resistanssi on pienempi kuin hänen saamansa $1{,}1\,\Omega$. Jos navat yhdistettäisiin johtimilla, virta olisi pienempi, $6{,}11\,\text{V} : 1{,}10\,\Omega \approx 5{,}6\,\text{A}$ eli oppilaan luku, mutta se on virta johtimien kanssa, ei paristoryhmän oikosulkuvirta.
+Muut kohdat: a) paristoryhmän lähdejännite on $E \approx 6{,}11\,\text{V}$. b) Opiskelijan sisäinen resistanssi on liian suuri, koska kulmakerroin sisältää johtimien resistanssin; paristoryhmän sisäinen resistanssi on $0{,}80\,\Omega$. Opiskelijan oikosulkuvirta $5{,}6\,\text{A}$ on liian pieni, koska hän jakoi lähdejännitteen liian suurella resistanssilla.
+**Järkevyys:** Mallin mukaan virralla $2{,}00\,\text{A}$ paristoryhmän napajännite on $$\begin{aligned} &6{,}11\,\text{V} - 0{,}80\,\Omega \cdot 2{,}00\,\text{A} \\ &= 4{,}51\,\text{V} \end{aligned}$$ ja johtimien jälkeen $$\begin{aligned} &4{,}51\,\text{V} - 0{,}30\,\Omega \cdot 2{,}00\,\text{A} \\ &= 3{,}91\,\text{V} \end{aligned}$$, mikä on taulukon neljäs arvo. Oikea oikosulkuvirta on suurempi kuin opiskelijan, koska paristoryhmän sisäinen resistanssi on pienempi kuin hänen saamansa $1{,}1\,\Omega$. Jos navat yhdistettäisiin johtimilla, virta olisi pienempi, $6{,}11\,\text{V} : 1{,}10\,\Omega \approx 5{,}6\,\text{A}$ eli opiskelijan luku, mutta se on virta johtimien kanssa, ei paristoryhmän oikosulkuvirta.
 
 ## fy6-8-L2-08
 **Kysytty:** mikä johtopäätös pariston lähdejännitteestä $E$ ja sisäisestä resistanssista $R_\text{s}$ on taulukon mittausten perusteella perusteltu.

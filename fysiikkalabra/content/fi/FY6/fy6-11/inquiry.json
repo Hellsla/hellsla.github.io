@@ -517,7 +517,7 @@
       "type": "choice",
       "title": "2. Lue kenttäviivakuvaa",
       "figure": "fy6-11/abc",
-      "prompt": "Kuvan kohtiin $A$, $B$ ja $C$ tuodaan vuorotellen sama pieni positiivinen varaus. Miten varaukseen kohdistuvat sähköiset voimat vertautuvat toisiinsa?",
+      "prompt": "Kuvan kohtiin $A$, $B$ ja $C$ tuodaan vuorotellen sama pieni positiivinen varaus. Vertaa varaukseen kohdistuvan sähköisen voiman suuruutta näissä kolmessa kohdassa.",
       "choices": [
         {
           "text": "Kohdissa $A$ ja $B$ voima on yhtä suuri, ja kohdassa $C$ se on pienempi.",
@@ -545,7 +545,7 @@
       "title": "3. Selitä ilmanpuhdistin",
       "optional": true,
       "prompt": "Selitä sähkökentän avulla, miksi ilmanpuhdistimen varatut pölyhiukkaset päätyvät levyjen pintaan, vaikka ilma virtaa levyjen ohi. Miksi puhdistimen levyt ovat lähellä toisiaan?",
-      "model": "Levyjen välillä on jännite, joten toinen levy on positiivinen ja toinen negatiivinen, ja niiden välissä on homogeeninen sähkökenttä. Varattuun pölyhiukkaseen kohdistuu voima $\\overline{F} = q\\overline{E}$, joka on levyjä vastaan kohtisuora ja yhtä suuri kaikkialla levyjen välissä. Ilma kuljettaa hiukkasta levyjen suuntaisesti, mutta sähköinen voima työntää sitä koko matkan kohti toista levyä, positiivista hiukkasta negatiivista levyä kohti ja negatiivista positiivista kohti. Hiukkanen ehtii ajautua levyn pintaan ennen kuin ilma kuljettaa sen levyjen ohi, ja se jää kiinni levyyn. Levyt ovat lähellä toisiaan, koska sähkökentän voimakkuus on $E = U : d$: pieni etäisyys antaa samalla jännitteellä voimakkaan kentän, ja hiukkasen matka levylle on lyhyt.",
+      "model": "Levyjen välillä on jännite, joten toinen levy on positiivinen ja toinen negatiivinen, ja niiden välissä on homogeeninen sähkökenttä. Varattuun pölyhiukkaseen kohdistuu voima $\\overline{F} = q\\overline{E}$, joka on levyjä vastaan kohtisuora ja yhtä suuri kaikkialla levyjen välissä. Ilma kuljettaa hiukkasta levyjen suuntaisesti, mutta sähköinen voima työntää sitä koko matkan kohti toista levyä, positiivista hiukkasta negatiivista levyä kohti ja negatiivista positiivista kohti. Hiukkanen ehtii ajautua levyn pintaan, ennen kuin ilma kuljettaa sen levyjen välistä pois, ja se jää kiinni levyyn. Levyt ovat lähellä toisiaan, koska sähkökentän voimakkuus on $E = U : d$: pieni etäisyys antaa samalla jännitteellä voimakkaan kentän, ja hiukkasen matka levylle on lyhyt.",
       "criteria": [
         "Vastaus kertoo, että levyjen välillä on jännitteen takia sähkökenttä, joka on homogeeninen.",
         "Vastaus kertoo, että varattuun hiukkaseen kohdistuu levyjä kohti sähköinen voima $qE$, jonka suunta riippuu varauksen merkistä.",

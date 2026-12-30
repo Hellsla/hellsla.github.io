@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Kondensaattori kahtena varattuna levynä: kapasitanssi varauksen ja jännitteen suhteena, levykondensaattorin rakenne ja eristeen vaikutus, energia (Q, U)-kuvaajan pinta-alana, latautuminen ja purkautuminen laadullisesti sekä läpilyöntilujuus; malli selittää, miksi salama latautuu hitaasti ja välähtää nopeasti.",
   "learn": [
-    "laskemaan kondensaattorin varauksen, kapasitanssin ja levykondensaattorin kapasitanssin levyjen mitoista ja eristeestä.",
+    "laskemaan kondensaattorin varauksen ja kapasitanssin sekä levykondensaattorin kapasitanssin levyjen mitoista ja eristeestä.",
     "laskemaan kondensaattorin energian ja selittämään, miten eriste muuttaa varausta, jännitettä ja energiaa.",
     "kuvailemaan kondensaattorin latautumista ja purkautumista sekä arvioimaan suurimman sallitun jännitteen läpilyöntilujuudesta."
   ],
@@ -100,7 +100,7 @@
         },
         {
           "text": "Jännite häviää kokonaan, koska lasi on eriste ja katkaisee kentän.",
-          "feedback": "Eriste heikentää kenttää mutta ei poista sitä. Mallissa jännite laskee noin $0{,}18\\,\\text{kV}$:iin eli $5{,}6$-kertaisesti pienemmäksi, kuten lasin suhteellinen permittiivisyys."
+          "feedback": "Eriste heikentää kenttää mutta ei poista sitä. Mallissa jännite laskee noin $0{,}18\\,\\text{kV}$:iin: alkuperäinen jännite jaetaan luvulla $5{,}6$, joka on lasin suhteellinen permittiivisyys."
         }
       ]
     },
@@ -469,7 +469,7 @@
         },
         {
           "text": "Kerroin $\\tfrac{1}{2}$ on turha, koska lähde antaa energian $QU$, joten energia on $67\\,680\\,\\text{J}$.",
-          "feedback": "Kun tyhjä kondensaattori ladataan vakiojännitelähteellä, lähde antaa energian $QU$, mutta kondensaattoriin varastoituu siitä vain puolet; toinen puoli muuttuu johtimien ja vastusten sisäenergiaksi. Kerroin $\\tfrac{1}{2}$ kuuluu kaavaan. Virhe on mikrofaradien muuntamatta jättäminen."
+          "feedback": "Kun tyhjä kondensaattori ladataan vakiojännitelähteellä, lähde antaa energian $QU$, mutta kondensaattoriin varastoituu siitä vain puolet; toinen puoli muuttuu johtimien ja vastusten sisäenergiaksi. Kerroin $\\tfrac{1}{2}$ kuuluu kaavaan. Virhe on siinä, että mikrofaradeja ei ole muunnettu faradeiksi."
         },
         {
           "text": "Jännitettä ei pidä korottaa toiseen potenssiin, joten energia on $\\tfrac{1}{2} \\cdot 470 \\cdot 12\\,\\text{J} = 2820\\,\\text{J}$.",
@@ -580,7 +580,7 @@
       "model": "Kun televisio irrotetaan verkosta, kondensaattorin levyjen välille ei synny reittiä, jota pitkin varaus pääsisi levystä toiseen, joten varaus ja jännite säilyvät pitkään. Kondensaattorissa on yhä $330\\,\\text{V}$:n jännite, ja sen energia on $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. Jos ihminen koskettaa molempia napoja, kondensaattori purkautuu hänen kehonsa kautta, ja virta on suurin heti alussa. Siksi avattua laitetta ei kosketa, ennen kuin kondensaattori on purettu.",
       "criteria": [
         "Vastaus kertoo, että irrotetun kondensaattorin varaus ja jännite säilyvät pitkään, koska varauksella ei ole reittiä levystä toiseen.",
-        "Vastaus laskee energian kaavalla $W = \\tfrac{1}{2} C U^2$ ja saa noin $12\\,\\text{J}$.",
+        "Vastauksessa on laskettu energia kaavalla $W = \\tfrac{1}{2} C U^2$, ja tulos on noin $12\\,\\text{J}$.",
         "Vastaus kertoo, että koskettaessa kondensaattori purkautuu kehon kautta, ja päättelee, että kondensaattori on purettava ennen laitteen käsittelyä."
       ]
     },

@@ -40,7 +40,7 @@
  "virheet": {
   "aika-ei-hyotysuhdetta": "Hyötysuhde puuttuu: akkuun menee vain osa verkosta otetusta energiasta.",
   "aika-kerto": "Hyötysuhteella on kerrottu, kun sillä pitää jakaa: verkosta otetaan enemmän kuin akkuun menee.",
-  "energia-ei-hyotysuhdetta": "Laskit verkosta otetun energian. Akkuun päätyy siitä vain hyötysuhteen osa.",
+  "energia-ei-hyotysuhdetta": "Laskit verkosta otetun energian. Akkuun päätyy siitä vain hyötysuhteen osoittama osa.",
   "energia-jako": "Hyötysuhteella on jaettu, kun sillä pitää kertoa."
  }
 }

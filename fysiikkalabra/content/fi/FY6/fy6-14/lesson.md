@@ -1,6 +1,6 @@
 # Puolijohteet, diodi, LED ja aurinkokenno
 
-> **Miksi** LED syttyy vain toisin päin kytkettynä, ja miksi LEDin virtaa pitää rajoittaa, vaikka hehkulampun voi kytkeä paristoon suoraan?
+> **Miksi** LED syttyy vain oikein päin kytkettynä, ja miksi LEDin virtaa pitää rajoittaa, vaikka hehkulampun voi kytkeä paristoon suoraan?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: koulun työpöydällä on kytkentälevy. Vasemmalla on kolmen AA-pariston paristokotelo, josta punainen ja musta johto kulkevat kytkentälevylle. Levyllä on vastus ja kaksi punaista LEDiä. Ensimmäinen LED loistaa kirkkaasti, toinen samanlainen LED on kytketty toisin päin, eikä se pala. Taustalla ikkunan takana paistaa aurinko, ja ikkunalaudalla on pieni aurinkopaneeli." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-14-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Puolijohteet ovat johteiden ja eristeiden välissä
-Metallit johtavat sähköä hyvin, ja eristeet, kuten muovi ja lasi, eivät juuri lainkaan. **Puolijohde**, esimerkiksi pii, on niiden välissä. Sen kykyä johtaa sähköä voidaan muuttaa lisäämällä siihen hyvin pieniä määriä muita aineita, ja se riippuu myös lämpötilasta ja valosta. Puolijohteista valmistetaan elektroniikan komponentit: diodit, LEDit, aurinkokennot sekä puhelinten ja tietokoneiden transistorit. Tässä luvussa puolijohteita tarkastellaan komponentteina: mitä ne tekevät virtapiirissä ja miten niiden jännite ja virta riippuvat toisistaan.
+Metallit johtavat sähköä hyvin, ja eristeet, kuten muovi ja lasi, eivät juuri lainkaan. **Puolijohde**, esimerkiksi pii, johtaa sähköä paremmin kuin eristeet mutta huonommin kuin metallit. Sen kykyä johtaa sähköä voidaan muuttaa lisäämällä siihen hyvin pieniä määriä muita aineita, ja se riippuu myös lämpötilasta ja valosta. Puolijohteista valmistetaan elektroniikan komponentit: diodit, LEDit, aurinkokennot sekä puhelinten ja tietokoneiden transistorit. Tässä luvussa puolijohteita tarkastellaan komponentteina: mitä ne tekevät virtapiirissä ja miten niiden jännite ja virta riippuvat toisistaan.
 
 ### Diodi päästää virran vain yhteen suuntaan
 **Diodissa** on kaksi erilaista puolijohdekerrosta, ja niiden rajapinta päästää virran läpi vain yhteen suuntaan. Diodin piirrosmerkki on kolmio ja poikkiviiva: kolmio osoittaa suuntaan, johon virta pääsee kulkemaan. Kolmion puoleinen napa on **anodi** ja poikkiviivan puoleinen napa **katodi**, joka on komponenttiin yleensä merkitty renkaalla.
@@ -310,7 +310,7 @@ Kennon hyötysuhde on sen antama sähköteho jaettuna kennolle tulevan valon teh
 missä $\eta$ on hyötysuhde, $P$ kennon sähköteho ($\text{W}$), $G$ pinnalle tulevan säteilyn irradianssi eli säteilyteho pinta-alayksikköä kohti ($\text{W/m}^2$) ja $A$ kennon pinta-ala ($\text{m}^2$). Kirkkaana kesäpäivänä, kun aurinko paistaa kohtisuoraan kennoon, $G$ on noin $1000\,\text{W/m}^2$. Kuvan paneelin pinta-ala on $60\,\text{cm}^2 = 0{,}0060\,\text{m}^2$, joten siihen tulee valoa $1000\,\tfrac{\text{W}}{\text{m}^2} \cdot 0{,}0060\,\text{m}^2 = 6{,}0\,\text{W}$, ja hyötysuhde on $0{,}92\,\text{W} : 6{,}0\,\text{W} \approx 15\,\%$. Tavallisten piikennojen hyötysuhde on noin $15$–$22\,\%$.
 
 ## Esimerkki
-Polkupyörän takavalon punaista LEDiä käytetään $6{,}0\,\text{V}$:n paristolla. LEDin jännite on $2{,}0\,\text{V}$, kun sen virta on $20\,\text{mA}$. Kuinka suuri etuvastus tarvitaan, ja kuinka suuri teho muuttuu vastuksessa sen sisäenergiaksi?
+Polkupyörän takavalon punaista LEDiä käytetään $6{,}0\,\text{V}$:n paristolla. LEDin jännite on $2{,}0\,\text{V}$, kun sen virta on $20\,\text{mA}$. Kuinka suuri etuvastus tarvitaan, ja kuinka suurella teholla sähköenergiaa muuttuu vastuksen sisäenergiaksi?
 
 <!-- vaihe -->
 
@@ -351,7 +351,7 @@ Kysytään etuvastuksen resistanssia $R$ ja vastuksen tehoa $P_R$.
 
 <!-- vaihe -->
 
-**Tulos.** Etuvastuksen resistanssi on $200\,\Omega$, ja vastuksessa sisäenergiaksi muuttuva teho on $0{,}080\,\text{W}$, kaksi merkitsevää numeroa kuten jännitteissä ja virrassa.
+**Tulos.** Etuvastuksen resistanssi on $200\,\Omega$, ja vastuksen teho on $0{,}080\,\text{W}$, kaksi merkitsevää numeroa kuten jännitteissä ja virrassa.
 
 <!-- vaihe -->
 
@@ -364,7 +364,7 @@ Toinen virhe on ajatella, että diodi on vastus, jolla on vakioresistanssi. Diod
 
 ## Tiivistelmä
 - Puolijohteet, kuten pii, johtavat sähköä huonommin kuin metallit ja paremmin kuin eristeet. Niistä valmistetaan diodit, LEDit ja aurinkokennot.
-- Diodi päästää virran vain yhteen suuntaan. Päästösuunnassa anodi on lähteen plusnavan puolella ja virta kulkee, estosuunnassa virta on hyvin pieni, ja koko lähteen jännite on käytännössä diodin yli, kunhan jännite pysyy alle läpilyöntijännitteen.
+- Diodi päästää virran vain yhteen suuntaan. Päästösuunnassa anodi on lähteen plusnavan puolella ja virta kulkee. Estosuunnassa virta on hyvin pieni, ja koko lähteen jännite on käytännössä diodin yli, kunhan jännite pysyy alle läpilyöntijännitteen.
 - Virta kasvaa merkittäväksi, kun diodin jännite on noin kynnysjännitteen suuruinen: piidiodilla noin $0{,}6$–$0{,}7\,\text{V}$, LEDeillä värin mukaan noin $1{,}8$–$3{,}3\,\text{V}$. Diodi ei noudata Ohmin lakia.
 - LEDin virtaa on rajoitettava. Yksinkertaisessa vakiojännitelähteeseen kytketyssä piirissä LEDin kanssa kytketään sarjaan etuvastus: $R = \tfrac{U - U_\text{D}}{I}$. LED-laitteissa virtaa voi ohjata myös vakiovirtalähde.
 - Aurinkokenno on tasajännitelähde. Oikosulkuvirta on suoraan verrannollinen irradianssiin, tyhjäkäyntijännite muuttuu vain vähän. Teho $P = UI$ on suurin maksimitehopisteessä, ja hyötysuhde on $\eta = \tfrac{P}{GA}$.

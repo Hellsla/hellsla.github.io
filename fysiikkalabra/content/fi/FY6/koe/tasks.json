@@ -167,7 +167,7 @@
      "id": "j",
      "kind": "choice",
      "points": 2,
-     "text": "Kodin ryhmäjohto on suojattu $10\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$. Ryhmän laitteet ovat rinnan, ja niiden tehot ovat ottotehoja verkosta. Laske virta tässä mallissa kaavalla $I = P : U$. Missä tapauksessa samaan aikaan päällä olevat laitteet ylikuormittavat ryhmän eli niiden yhteinen virta on suurempi kuin sulakkeen nimellisvirta?",
+     "text": "Kodin ryhmäjohto on suojattu $10\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$. Ryhmän laitteet ovat rinnan, ja annetut tehot ovat laitteiden verkosta ottamia tehoja. Laske virta tässä mallissa kaavalla $I = P : U$. Missä tapauksessa samaan aikaan päällä olevat laitteet ylikuormittavat ryhmän eli niiden yhteinen virta on suurempi kuin sulakkeen nimellisvirta?",
      "options": [
       "kolme $700\\,\\text{W}$:n lämpöpatteria",
       "pölynimuri $1600\\,\\text{W}$ ja televisio $150\\,\\text{W}$",
@@ -204,7 +204,7 @@
    "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia.",
-   "text": "Opiskelija mittasi vastuksen ja pienen hehkulampun ominaiskäyrät. Hän kytki komponentin vuorotellen säädettävään jännitelähteeseen ja mittasi komponentin jännitteen $U$ jännitemittarilla ja virran virtamittarilla. Taulukossa ovat vastuksen virta $I_R$ ja lampun virta $I_\\text{L}$ samoilla jännitteillä.\n\n| $U\\ (\\text{V})$ | $I_R\\ (\\text{mA})$ | $I_\\text{L}\\ (\\text{mA})$ |\n|---|---|---|\n| $0$ | $0$ | $0$ |\n| $0{,}50$ | $28$ | $76$ |\n| $1{,}0$ | $55$ | $112$ |\n| $2{,}0$ | $112$ | $165$ |\n| $3{,}0$ | $166$ | $204$ |\n| $4{,}0$ | $223$ | $241$ |\n| $5{,}0$ | $277$ | $270$ |\n| $6{,}0$ | $334$ | $300$ |",
+   "text": "Opiskelija mittasi vastuksen ja pienen hehkulampun ominaiskäyrät. Hän kytki komponentit vuorotellen säädettävään jännitelähteeseen ja mittasi kummankin komponentin jännitteen $U$ jännitemittarilla ja virran virtamittarilla. Taulukossa ovat vastuksen virta $I_R$ ja lampun virta $I_\\text{L}$ samoilla jännitteillä.\n\n| $U\\ (\\text{V})$ | $I_R\\ (\\text{mA})$ | $I_\\text{L}\\ (\\text{mA})$ |\n|---|---|---|\n| $0$ | $0$ | $0$ |\n| $0{,}50$ | $28$ | $76$ |\n| $1{,}0$ | $55$ | $112$ |\n| $2{,}0$ | $112$ | $165$ |\n| $3{,}0$ | $166$ | $204$ |\n| $4{,}0$ | $223$ | $241$ |\n| $5{,}0$ | $277$ | $270$ |\n| $6{,}0$ | $334$ | $300$ |",
    "parts": [
     {
      "id": "a",
@@ -267,7 +267,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Laske lampun resistanssi, kun sen jännite on $1{,}0\\,\\text{V}$, ja kun se on $6{,}0\\,\\text{V}$. Selitä, miksi resistanssi muuttuu.",
+     "text": "Laske lampun resistanssi, kun lampun jännite on $1{,}0\\,\\text{V}$ ja kun se on $6{,}0\\,\\text{V}$. Selitä, miksi resistanssi muuttuu.",
      "answer": [
       {
        "name": "cold",
@@ -868,7 +868,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Vaihtoehto 2 on parempi: paloaika on pidempi, eikä kondensaattoria ladata suurimpaan sallittuun jännitteeseensä, jonka ylittyminen dynamon jännitteen vaihdellessa voisi vaurioittaa kondensaattoria."
+       "detail": "Vaihtoehto 2 on parempi: paloaika on pidempi, eikä kondensaattoria ladata sen suurimpaan sallittuun jännitteeseen, jonka ylittyminen dynamon jännitteen vaihdellessa voisi vaurioittaa kondensaattoria."
       }
      ]
     }
@@ -892,7 +892,7 @@
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi tällaisesta mittauksesta, eivätkä ne ole oikean mittauksen tuloksia.",
    "figure": "fy6-koe/fy6-k6-setup",
-   "text": "Opiskelija tutki kahden varatun pallon välistä sähköistä voimaa. Kaksi samanlaista metallipinnoitettua palloa, joiden säde on $1{,}0\\,\\text{cm}$, varattiin samanmerkkisiksi koskettamalla niitä samaan varattuun kappaleeseen ja sitten toisiinsa, joten niiden varaukset olivat yhtä suuret. Alempi pallo oli pitkän eristetangon päässä digitaalivaa'an päällä, ja vaaka nollattiin. Ylempi pallo oli kiinni eristetangossa, ja se tuotiin suoraan alemman pallon yläpuolelle (kuva). Opiskelija mittasi pallojen keskipisteiden etäisyyden $r$ viivoittimella $\\pm 1\\,\\text{mm}$:n tarkkuudella ja luki vaa'an lukeman $m$. Vaa'an resoluutio on $0{,}001\\,\\text{g}$.\n\n| $r\\ (\\text{cm})$ | $m\\ (\\text{g})$ |\n|---|---|\n| $3{,}0$ | $0{,}558$ |\n| $4{,}0$ | $0{,}339$ |\n| $5{,}0$ | $0{,}228$ |\n| $6{,}0$ | $0{,}160$ |\n| $8{,}0$ | $0{,}090$ |\n| $10{,}0$ | $0{,}057$ |\n| $12{,}0$ | $0{,}041$ |",
+   "text": "Opiskelija tutki kahden varatun pallon välistä sähköistä voimaa. Kaksi samanlaista metallipinnoitettua palloa, joiden säde on $1{,}0\\,\\text{cm}$, varattiin samanmerkkisesti: kummallakin pallolla kosketettiin samaa varattua kappaletta, ja sitten pallojen annettiin koskettaa toisiaan, joten niiden varaukset olivat yhtä suuret. Alempi pallo oli pitkän eristetangon päässä digitaalivaa'an päällä, ja vaaka nollattiin. Ylempi pallo oli kiinni eristetangossa, ja se tuotiin suoraan alemman pallon yläpuolelle (kuva). Opiskelija mittasi pallojen keskipisteiden etäisyyden $r$ viivoittimella $\\pm 1\\,\\text{mm}$:n tarkkuudella ja luki vaa'an lukeman $m$. Vaa'an resoluutio on $0{,}001\\,\\text{g}$.\n\n| $r\\ (\\text{cm})$ | $m\\ (\\text{g})$ |\n|---|---|\n| $3{,}0$ | $0{,}558$ |\n| $4{,}0$ | $0{,}339$ |\n| $5{,}0$ | $0{,}228$ |\n| $6{,}0$ | $0{,}160$ |\n| $8{,}0$ | $0{,}090$ |\n| $10{,}0$ | $0{,}057$ |\n| $12{,}0$ | $0{,}041$ |",
    "parts": [
     {
      "id": "a",
@@ -1027,7 +1027,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että pallot ovat johteita, joten samanmerkkiset varaukset hylkivät toisiaan pallojen kauimmaisille puolille.",
+       "text": "Kirjoitin, että pallot ovat johteita, joten samanmerkkiset varaukset hylkivät toisiaan ja siirtyvät pallojen kauimmaisille puolille.",
        "tag": "concept",
        "points": 1
       },
@@ -1214,7 +1214,7 @@
      "id": "e",
      "kind": "calc",
      "points": 5,
-     "text": "Samat $16$ kennoa voidaan kytkeä myös $12{,}8\\,\\text{V}$:n akustoksi, jossa on neljä rinnakkaista ryhmää ja kussakin ryhmässä neljä kennoa sarjassa. Arvioi nimellisjännitteen avulla, kuten c-kohdassa, tämän akuston virta sekä kaapelissa ja akuston sisäisessä resistanssissa sisäenergiaksi muuttuvat tehot, kun vaihtosuuntaaja ottaa samaa kaapelia pitkin tehon $5{,}0\\,\\text{kW}$. Arvioi tulosten perusteella, kumpi kytkentä on parempi ja mikä rajoittaa akuston jännitteen nostamista vielä suuremmaksi. Vertaa virtaa kaapelin sulakkeen nimellisvirtaan.",
+     "text": "Samat $16$ kennoa voidaan kytkeä myös $12{,}8\\,\\text{V}$:n akustoksi, jossa on neljä rinnakkaista ryhmää ja kussakin ryhmässä neljä kennoa sarjassa. Vaihtosuuntaaja ottaa samaa kaapelia pitkin tehon $5{,}0\\,\\text{kW}$. Arvioi tämän akuston virta nimellisjännitteen avulla, kuten c-kohdassa. Arvioi myös, kuinka suurella teholla energiaa muuttuu sisäenergiaksi kaapelissa ja kuinka suurella teholla akuston sisäisessä resistanssissa. Arvioi tulosten perusteella, kumpi kytkentä on parempi ja mikä rajoittaa akuston jännitteen nostamista vielä suuremmaksi. Vertaa virtaa kaapelin sulakkeen nimellisvirtaan.",
      "answer": [
       {
        "name": "I",

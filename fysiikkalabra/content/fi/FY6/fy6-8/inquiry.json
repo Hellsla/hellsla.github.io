@@ -120,14 +120,14 @@
       "text": "Valitse paristo ja kytkentä, säädä kuormitusvastusta ja merkitse mittarien lukemat kuvaajaan. Mistä kuvaajan kohdasta lähdejännite ja sisäinen resistanssi löytyvät?",
       "howto": "*Paristo* valitsee uuden tai käytetyn pariston ja *Kytkentä* yhden pariston, kaksi sarjaan tai kaksi rinnan. Katkoviivan sisällä paristo on piirretty mallinaan: lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s}$. *Kytkin* avaa tai sulkee virtapiirin, ja liukusäädin asettaa kuormitusvastuksen $R$. Jännitemittari on kytketty pariston napoihin, joten se näyttää napajännitteen $U$, ja virtamittari näyttää virran $I$. *Merkitse piste* lisää lukemat oikealla (puhelimessa alla) olevaan $(I, U)$-kuvaajaan. Kun samalla paristolla ja kytkennällä on vähintään kaksi pistettä, kuvaajaan piirtyy pisteisiin sovitettu sininen katkoviiva, jota on jatkettu akseleille. Violetit pisteet näyttävät virran suunnan, ja oranssi hehku kertoo, kuinka paljon sähköenergiaa muuttuu pariston sisäenergiaksi.",
       "model": "Paristo on ideaalinen jännitelähde, jonka kanssa on sarjassa vakiona pysyvä sisäinen resistanssi. Johtimilla ja virtamittarilla ei ole resistanssia, eikä jännitemittari ota virtaa. Todellisen pariston lähdejännite ja sisäinen resistanssi muuttuvat hieman virran, lämpötilan ja käytön mukana, ja mittarien lukemissa on epävarmuutta, joten oikeat mittauspisteet eivät asetu täsmälleen suoralle. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
-      "calc": "Kun kytkin on kiinni, Kirchhoffin jännitelaki antaa silmukalle $E - R_\\text{s} I - R I = 0$, joten virta on\n\n$$I = \\frac{E}{R + R_\\text{s}}$$\n\nJännitemittari näyttää napajännitteen $U = E - R_\\text{s} I$, joka on myös kuormitusvastuksen jännite $RI$. Kun kytkin on auki, $I = 0$ ja $U = E$. Kahden pariston sarjaankytkennässä lähdejännite on $2E$ ja sisäinen resistanssi $2R_\\text{s}$, rinnankytkennässä lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s} : 2$. Hehku kasvaa pariston sisäisessä resistanssissa muuttuvan tehon $R_\\text{s} I^2$ mukana. Sovitettu suora on pienimmän neliösumman suora merkittyjen pisteiden kautta."
+      "calc": "Kun kytkin on kiinni, Kirchhoffin jännitelaki antaa silmukalle $E - R_\\text{s} I - R I = 0$, joten virta on\n\n$$I = \\frac{E}{R + R_\\text{s}}$$\n\nJännitemittari näyttää napajännitteen $U = E - R_\\text{s} I$, joka on myös kuormitusvastuksen jännite $RI$. Kun kytkin on auki, $I = 0$ ja $U = E$. Kahden pariston sarjaankytkennässä lähdejännite on $2E$ ja sisäinen resistanssi $2R_\\text{s}$, rinnankytkennässä lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s} : 2$. Hehku voimistuu, kun pariston sisäisen resistanssin teho $R_\\text{s} I^2$ kasvaa. Sovitettu suora on pienimmän neliösumman suora merkittyjen pisteiden kautta."
     },
     {
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: napajännite virran funktiona",
-      "intro": "Testaa ennuste 1. Uusi paristo, yksi paristo ja suljettu kytkin pysyvät vakioina; muuta vain kuormitusvastusta $R$. Kirjaa napajännite ja virta ainakin kolmella vastuksella, esimerkiksi $1{,}0\\,\\Omega$, $2{,}0\\,\\Omega$, $4{,}0\\,\\Omega$ ja $8{,}0\\,\\Omega$, ja merkitse jokainen piste myös kuvaajaan. Miten napajännite muuttuu, kun virta kasvaa?",
+      "intro": "Testaa ennuste 1. Pidä valintoina *uusi paristo* ja *yksi paristo* ja kytkin suljettuna; muuta vain kuormitusvastusta $R$. Kirjaa napajännite ja virta ainakin kolmella vastuksella, esimerkiksi $1{,}0\\,\\Omega$, $2{,}0\\,\\Omega$, $4{,}0\\,\\Omega$ ja $8{,}0\\,\\Omega$, ja merkitse jokainen piste myös kuvaajaan. Miten napajännite muuttuu, kun virta kasvaa?",
       "initial": {
         "paristo": "uusi",
         "kennot": "yksi",
@@ -198,7 +198,7 @@
             "feedback": "Laskit lähdejännitteen ja virran suhteen $E : I$ yhdellä rivillä. Se on koko silmukan resistanssi $R + R_\\text{s}$. Sisäinen resistanssi on napajännitteen muutos jaettuna virran muutoksella."
           }
         ],
-        "solution": "**Annettu:** mallin lukemat uudelle paristolle, esimerkiksi rivillä $R = 1{,}0\\,\\Omega$ virta $I_1 = 1{,}333\\,\\text{A}$ ja napajännite $U_1 = 1{,}333\\,\\text{V}$ sekä rivillä $R = 4{,}0\\,\\Omega$ virta $I_2 = 0{,}381\\,\\text{A}$ ja napajännite $U_2 = 1{,}524\\,\\text{V}$\n\n**Kysytty:** sisäinen resistanssi $R_\\text{s}$ ohmeina\n\n**Periaate:** Malli on sama kaikilla kuormilla: lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s}$ pysyvät vakioina. Silloin napajännite $U = E - R_\\text{s} I$ pienenee jokaista virran ampeeria kohti $R_\\text{s}$:n verran, joten kahden rivin erotuksesta $E$ häviää ja jää vain $R_\\text{s}$. Kaukana toisistaan olevat rivit antavat suuret erotukset, joten lukemien pyöristys vaikuttaa vähiten.\n\n**Kaava:** $U_1 = E - R_\\text{s} I_1$ ja $U_2 = E - R_\\text{s} I_2$, joten vähentämällä $U_2 - U_1 = R_\\text{s}(I_1 - I_2)$ ja $R_\\text{s} = \\dfrac{U_2 - U_1}{I_1 - I_2}$\n\n**Muunnokset:** Ei tarvita: $1\\,\\text{V} : 1\\,\\text{A} = 1\\,\\Omega$.\n\n**Sijoitus:** $R_\\text{s} = \\dfrac{1{,}524\\,\\text{V} - 1{,}333\\,\\text{V}}{1{,}333\\,\\text{A} - 0{,}381\\,\\text{A}} = \\dfrac{0{,}191\\,\\text{V}}{0{,}952\\,\\text{A}} = 0{,}2006\\,\\Omega$\n\n**Vastaus:** $0{,}20\\,\\Omega$, kaksi merkitsevää numeroa kuten jännitteiden erotuksessa $0{,}19\\,\\text{V}$.\n\n**Järkevyys:** Lähdejännite on $E = U_1 + R_\\text{s} I_1 = 1{,}333\\,\\text{V} + 0{,}20\\,\\Omega \\cdot 1{,}333\\,\\text{A} = 1{,}60\\,\\text{V}$, ja juuri tähän arvoon kuvaajan sovitettu suora osuu pystyakselilla. Sisäinen resistanssi on pieni verrattuna kuormiin $1$–$8\\,\\Omega$, joten napajännite jää aina lähelle lähdejännitettä, kuten uudelta paristolta odottaa."
+        "solution": "**Annettu:** mallin lukemat uudelle paristolle, esimerkiksi rivillä $R = 1{,}0\\,\\Omega$ virta $I_1 = 1{,}333\\,\\text{A}$ ja napajännite $U_1 = 1{,}333\\,\\text{V}$ sekä rivillä $R = 4{,}0\\,\\Omega$ virta $I_2 = 0{,}381\\,\\text{A}$ ja napajännite $U_2 = 1{,}524\\,\\text{V}$\n\n**Kysytty:** sisäinen resistanssi $R_\\text{s}$ ohmeina\n\n**Periaate:** Malli on sama kaikilla kuormilla: lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s}$ pysyvät vakioina. Silloin napajännite $U = E - R_\\text{s} I$ pienenee jokaista virran ampeeria kohti $R_\\text{s}$:n verran, joten kahden rivin erotuksesta $E$ häviää ja jää vain $R_\\text{s}$. Kaukana toisistaan olevat rivit antavat suuret erotukset, joten lukemien pyöristys vaikuttaa vähiten.\n\n**Kaava:** $U_1 = E - R_\\text{s} I_1$ ja $U_2 = E - R_\\text{s} I_2$, joten vähentämällä $U_2 - U_1 = R_\\text{s}(I_1 - I_2)$ ja $R_\\text{s} = \\dfrac{U_2 - U_1}{I_1 - I_2}$\n\n**Muunnokset:** Ei tarvita: $1\\,\\text{V} : 1\\,\\text{A} = 1\\,\\Omega$.\n\n**Sijoitus:** $R_\\text{s} = \\dfrac{1{,}524\\,\\text{V} - 1{,}333\\,\\text{V}}{1{,}333\\,\\text{A} - 0{,}381\\,\\text{A}} = \\dfrac{0{,}191\\,\\text{V}}{0{,}952\\,\\text{A}} = 0{,}2006\\,\\Omega$\n\n**Vastaus:** $0{,}20\\,\\Omega$, kaksi merkitsevää numeroa kuten jännitteiden erotuksessa $0{,}19\\,\\text{V}$.\n\n**Järkevyys:** Lähdejännite on $E = U_1 + R_\\text{s} I_1 = 1{,}333\\,\\text{V} + 0{,}20\\,\\Omega \\cdot 1{,}333\\,\\text{A} = 1{,}60\\,\\text{V}$, ja juuri tähän arvoon kuvaajan sovitettu suora osuu pystyakselilla. Sisäinen resistanssi on pieni verrattuna kuormiin $1$–$8\\,\\Omega$, joten napajännite jää aina lähelle lähdejännitettä, kuten uudelta paristolta voi odottaa."
       }
     },
     {
@@ -206,7 +206,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: yksi paristo, sarjaan ja rinnan",
-      "intro": "Testaa ennuste 2. Uusi paristo, suljettu kytkin ja kuormitusvastus $1{,}0\\,\\Omega$ pysyvät vakioina; vaihda vain kytkentää. Kirjaa napajännite ja virta kaikilla kolmella kytkennällä. Mikä kytkentä antaa suurimman napajännitteen, ja kuinka paljon rinnankytkentä muuttaa sitä yhteen paristoon verrattuna?",
+      "intro": "Testaa ennuste 2. Pidä valintana *uusi paristo*, kytkin suljettuna ja kuormitusvastuksena $1{,}0\\,\\Omega$; vaihda vain kytkentää. Kirjaa napajännite ja virta kaikilla kolmella kytkennällä. Mikä kytkentä antaa suurimman napajännitteen, ja kuinka paljon rinnankytkentä muuttaa sitä yhteen paristoon verrattuna?",
       "initial": {
         "paristo": "uusi",
         "kennot": "yksi",
@@ -263,7 +263,7 @@
       "type": "experiment",
       "title": "Koe 3: käytetty paristo",
       "optional": true,
-      "intro": "Käytetty paristo, yksi paristo ja suljettu kytkin pysyvät vakioina; muuta vain kuormitusvastusta. Kirjaa napajännite ja virta ainakin kolmella vastuksella ja merkitse pisteet kuvaajaan. Avaa lopuksi kytkin ja katso, mitä jännitemittari näyttää. Miten käytetyn pariston suora eroaa uuden pariston suorasta?",
+      "intro": "Pidä valintoina *käytetty paristo* ja *yksi paristo* ja kytkin suljettuna; muuta vain kuormitusvastusta. Kirjaa napajännite ja virta ainakin kolmella vastuksella ja merkitse pisteet kuvaajaan. Avaa lopuksi kytkin ja katso, mitä jännitemittari näyttää. Miten käytetyn pariston suora eroaa uuden pariston suorasta?",
       "initial": {
         "paristo": "kaytetty",
         "kennot": "yksi",
@@ -428,7 +428,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Jännitemittari näyttää taskulampusta otetun käytetyn pariston napojen välillä $1{,}45\\,\\text{V}$, kun paristoon ei ole kytketty muuta. Uuden pariston lukema olisi $1{,}60\\,\\text{V}$. Lampussa käytetty paristo saa kuitenkin aikaan vain heikon hehkun. Mikä selittää tämän?",
+      "prompt": "Jännitemittari näyttää taskulampusta otetun käytetyn pariston napojen välillä $1{,}45\\,\\text{V}$, kun paristoon ei ole kytketty muuta. Uuden pariston lukema olisi $1{,}60\\,\\text{V}$. Kun käytetty paristo laitetaan takaisin taskulamppuun, lamppu hehkuu kuitenkin vain heikosti. Mikä selittää tämän?",
       "choices": [
         {
           "text": "Sen sisäinen resistanssi on kasvanut, joten kuormitettuna napajännite laskee paljon.",
@@ -488,7 +488,7 @@
         "Vastaus perustelee sarjaankytkennän lähdejännitteen $2E$ sillä, että varaus kulkee molempien lähteiden läpi ja nousut summautuvat.",
         "Vastaus perustelee rinnankytkennän lähdejännitteen $E$ sillä, että kukin varaus kulkee vain yhden pariston kautta.",
         "Vastaus kertoo, että sisäinen resistanssi kaksinkertaistuu sarjassa ja puolittuu rinnan.",
-        "Vastaus nimeää rinnankytkennän hyödyn: suurempi virta pienemmällä napajännitteen laskulla tai pidempi käyttöaika."
+        "Vastaus nimeää rinnankytkennän hyödyn: napajännite laskee vähemmän suurella virralla, tai käyttöaika on pidempi."
       ]
     },
     {

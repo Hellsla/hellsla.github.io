@@ -69,7 +69,7 @@
         },
         {
           "text": "Kumpikaan ei katkaise, koska $0{,}1\\,\\text{A}$ on niin pieni virta.",
-          "feedback": "Sulakkeelle virta on liian pieni, mutta vikavirtasuojalle ei: se laukeaa, kun noin $30\\,\\text{mA}$ katoaa maahan, ja $0{,}1\\,\\text{A} = 100\\,\\text{mA}$ on yli kolminkertainen. Kehon läpi kulkevana $100\\,\\text{mA}$ on hengenvaarallinen virta."
+          "feedback": "Sulakkeelle virta on liian pieni, mutta vikavirtasuojalle ei: se laukeaa, kun noin $30\\,\\text{mA}$ katoaa maahan, ja $0{,}1\\,\\text{A} = 100\\,\\text{mA}$ on siihen verrattuna yli kolminkertainen. Kehon läpi kulkevana $100\\,\\text{mA}$ on hengenvaarallinen virta."
         }
       ]
     },
@@ -166,7 +166,7 @@
             "feedback": "Et muuntanut kilo-ohmeja ohmeiksi. $1{,}0\\,\\text{k}\\Omega = 1000\\,\\Omega$, joten virta on $0{,}23\\,\\text{A} = 230\\,\\text{mA}$."
           }
         ],
-        "solution": "**Annettu:** kosketusjännite $U = 230\\,\\text{V}$, virtatien resistanssi märissä oloissa $R = 1{,}0\\,\\text{k}\\Omega$\n\n**Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina\n\n**Periaate:** Keho on osa virtapiiriä laitteen rungon ja maan välillä, joten sen läpi kulkeva virta saadaan Ohmin laista koko virtatien resistanssin avulla.\n\n**Kaava:** $U = RI$, josta $I = \\dfrac{U}{R}$\n\n**Muunnokset:** $R = 1{,}0\\,\\text{k}\\Omega = 1{,}0 \\cdot 1000\\,\\Omega = 1000\\,\\Omega$; $1\\,\\text{A} = 1000\\,\\text{mA}$.\n\n**Sijoitus:** $I = \\dfrac{230\\,\\text{V}}{1000\\,\\Omega} = 0{,}23\\,\\text{A} = 230\\,\\text{mA}$\n\n**Vastaus:** $230\\,\\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $1{,}0\\,\\text{k}\\Omega$.\n\n**Järkevyys:** Virta on yli nelinkertainen kammiovärinän vaaran rajaan $50\\,\\text{mA}$ verrattuna. Kumipohjaisin kengin virta olisi $230\\,\\text{V} : 200\\,\\text{k}\\Omega = 1{,}15\\,\\text{mA}$ ja paljain jaloin kuivalla lattialla $11{,}5\\,\\text{mA}$; resistanssi pienenee märissä oloissa $200$-osaan, joten virta kasvaa $200$-kertaiseksi. Kengät pienentävät virtaa näin vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla hanaan tai maadoitettuun laitteeseen; muuten virta kulkee kenkien ohi, eikä kenkiä saa pitää suojana."
+        "solution": "**Annettu:** kosketusjännite $U = 230\\,\\text{V}$, virtatien resistanssi märissä oloissa $R = 1{,}0\\,\\text{k}\\Omega$\n\n**Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina\n\n**Periaate:** Keho on osa virtapiiriä laitteen rungon ja maan välillä, joten sen läpi kulkeva virta saadaan Ohmin laista koko virtatien resistanssin avulla.\n\n**Kaava:** $U = RI$, josta $I = \\dfrac{U}{R}$\n\n**Muunnokset:** $R = 1{,}0\\,\\text{k}\\Omega = 1{,}0 \\cdot 1000\\,\\Omega = 1000\\,\\Omega$; $1\\,\\text{A} = 1000\\,\\text{mA}$.\n\n**Sijoitus:** $I = \\dfrac{230\\,\\text{V}}{1000\\,\\Omega} = 0{,}23\\,\\text{A} = 230\\,\\text{mA}$\n\n**Vastaus:** $230\\,\\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $1{,}0\\,\\text{k}\\Omega$.\n\n**Järkevyys:** Virta on yli nelinkertainen kammiovärinän vaaran rajaan $50\\,\\text{mA}$ verrattuna. Kumipohjaisin kengin virta olisi $230\\,\\text{V} : 200\\,\\text{k}\\Omega = 1{,}15\\,\\text{mA}$ ja paljain jaloin kuivalla lattialla $11{,}5\\,\\text{mA}$; resistanssi pienenee märissä oloissa kahdessadasosaan, joten virta kasvaa $200$-kertaiseksi. Kengät pienentävät virtaa näin vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla hanaan tai maadoitettuun laitteeseen; muuten virta kulkee kenkien ohi, eikä kenkiä saa pitää suojana."
       }
     },
     {
@@ -180,7 +180,7 @@
         "Vastaus kertoo, että rinnankytkettyjen laitteiden virrat summautuvat sulakkeessa, ja perustelee sen keittiötaulukon luvuilla.",
         "Vastaus selittää, että sulake suojaa johtoa ylikuumenemiselta eikä huomaa ihmiselle vaarallista milliampeerien virtaa.",
         "Vastaus nimeää suojan, joka reagoi milliampeerien virtoihin, esimerkiksi vikavirtasuojan.",
-        "Vastaus perustelee märän ihon vaaran Ohmin lailla: pienempi resistanssi, suurempi virta, ja vertaa virtaa vaikutusrajoihin."
+        "Vastaus kertoo, että märän ihon pienempi resistanssi antaa Ohmin lain mukaan suuremman virran, ja vertaa virtaa vaikutusrajoihin."
       ]
     },
     {
@@ -226,7 +226,7 @@
         },
         {
           "text": "Virrat on laskettu väärin: virta on jännite jaettuna teholla.",
-          "feedback": "Virrat on laskettu oikein, sillä $P = UI$ antaa $I = P : U$. Virhe on johtopäätöksessä: sulake kantaa molempien laitteiden virran, $8{,}7\\,\\text{A} + 3{,}9\\,\\text{A} \\approx 12{,}6\\,\\text{A}$, joka ylittää $10\\,\\text{A}$."
+          "feedback": "Virrat on laskettu oikein, sillä $P = UI$ antaa $I = P : U$. Virhe on johtopäätöksessä: sulakkeen läpi kulkee molempien laitteiden virta, $8{,}7\\,\\text{A} + 3{,}9\\,\\text{A} \\approx 12{,}6\\,\\text{A}$, joka ylittää $10\\,\\text{A}$."
         },
         {
           "text": "Virheitä ei ole, koska jokaisella laitteella on oma pistorasiansa.",

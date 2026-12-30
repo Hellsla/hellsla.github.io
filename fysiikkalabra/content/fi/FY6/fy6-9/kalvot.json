@@ -134,7 +134,7 @@
    "left": [
      {"p": "Laturin antama energia:", "f": false},
      {"math": "W_\\text{lat} = U_\\text{lat} Q", "f": false},
-     {"p": "Vain lähdejännitteen osuus varastoituu kemialliseksi energiaksi."},
+     {"p": "Vain lähdejännitettä vastaava osa varastoituu kemialliseksi energiaksi."},
      {"p": "Loput muuttuvat resistanssien $R$ ja $R_\\text{s}$ sisäenergiaksi."},
      {"math": "\\eta = \\frac{W_\\text{akku}}{W_\\text{lat}}", "main": true, "f": "e"},
      {"p": "Kuvan akku: $\\eta \\approx {n:full-eta:2}\\,\\%$", "f": "e"}
@@ -142,7 +142,7 @@
    "right": [{"fig": "fy6-9/energia", "crop": "24 24 560 310", "f": false}],
    "notes": "Kuvassa $2{,}0\\,\\text{Ah}$:n akku ladataan tyhjästä täyteen $4{,}5\\,\\text{V}$:n laturilla: $9{,}0\\,\\text{Wh}$ laturista, $7{,}6\\,\\text{Wh}$ akkuun."},
 
-  {"type": "pohdi", "id": "pikalataus", "title": "Mitä nopeampi lataus maksaa?", "cols": "c46",
+  {"type": "pohdi", "id": "pikalataus", "title": "Mitä haittaa nopeammasta latauksesta on?", "cols": "c46",
    "left": [
      {"p": "Tyhjä kenno ladataan täyteen laturilla $4{,}4\\,\\text{V}$, $4{,}6\\,\\text{V}$ tai $5{,}0\\,\\text{V}$.", "f": false},
      {"p": "Mallin kenno: $2{,}0\\,\\text{Ah}$, $R + R_\\text{s} = 0{,}50\\,\\Omega$.", "f": false},

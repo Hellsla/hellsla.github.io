@@ -361,7 +361,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Heating of an extension cord",
-      "prompt": "The two conductors of an extension cord have a combined resistance of $0.20\\,\\Omega$. A current of $8.0\\,\\text{A}$ flows through the cord to a fan heater. How large a power is transformed into internal energy in the cord? Give the answer in watts.",
+      "prompt": "The two conductors of an extension cord have a combined resistance of $0.20\\,\\Omega$. A current of $8.0\\,\\text{A}$ flows through the cord to a fan heater. At what power is electrical energy transformed into internal energy in the cord? Give the answer in watts.",
       "answer": 12.8,
       "unit": "W",
       "tolerance": 0.02,

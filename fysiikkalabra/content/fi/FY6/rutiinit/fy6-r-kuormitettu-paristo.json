@@ -4,8 +4,8 @@
  "variantit": {
   "virta": {
    "tilanne": {
-    "aa": "AA-pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$.",
-    "yhdeksan": "Yhdeksän voltin pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$."
+    "aa": "AA-pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään ${{R}}\\,\\Omega$:n vastus.",
+    "yhdeksan": "Yhdeksän voltin pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään ${{R}}\\,\\Omega$:n vastus."
    },
    "kysymys": "Kuinka suuri virta paristosta otetaan? Vastaa ampeereina.",
    "ratkaisu": [
@@ -21,8 +21,8 @@
   },
   "napajannite": {
    "tilanne": {
-    "aa": "AA-pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$.",
-    "yhdeksan": "Yhdeksän voltin pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään vastus ${{R}}\\,\\Omega$."
+    "aa": "AA-pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään ${{R}}\\,\\Omega$:n vastus.",
+    "yhdeksan": "Yhdeksän voltin pariston lähdejännite on ${{E}}\\,\\text{V}$ ja sisäinen resistanssi ${{rs}}\\,\\Omega$. Paristoon kytketään ${{R}}\\,\\Omega$:n vastus."
    },
    "kysymys": "Mikä on pariston napajännite?",
    "ratkaisu": [

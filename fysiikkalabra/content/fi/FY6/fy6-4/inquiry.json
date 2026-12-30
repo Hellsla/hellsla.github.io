@@ -17,7 +17,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Joulukuun iltana ikkunassa roikkuu vanha valosarja, jonka kaikki lamput sammuivat yhtä aikaa, kun yksi pieni lamppu irtosi kannastaan. Samaan jatkojohtoon kytketyt lattiavalaisin ja pöytävalaisin palavat kuitenkin edelleen, ja kumman tahansa niistä voi sammuttaa toisesta riippumatta.",
-      "question": "Miten lamppujen kytkentätapa ratkaisee, mihin kaikkiin lamppuihin virta lakkaa kulkemasta, kun yksi lamppu sammuu?"
+      "question": "Miten lamppujen kytkentätapa vaikuttaa siihen, mitkä muut lamput sammuvat, kun yksi lamppu sammuu?"
     },
     {
       "id": "kertaus",
@@ -61,7 +61,7 @@
         {
           "text": "Kummankin läpi kulkee sama virta, ja suurempi jännite on vastuksen $R_1$ yli.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: kun $R_2 = 50\\,\\Omega$, kummankin vastuksen läpi kulkee $40{,}0\\,\\text{mA}$, ja jännitteet ovat $U_1 = 4{,}00\\,\\text{V}$ ja $U_2 = 2{,}00\\,\\text{V}$. Sama virta tekee kaksinkertaiseen resistanssiin kaksinkertaisen jännitteen, ja jännitteiden summa on aina pariston $6{,}0\\,\\text{V}$."
+          "feedback": "Mallissa käy juuri näin: kun $R_2 = 50\\,\\Omega$, kummankin vastuksen läpi kulkee $40{,}0\\,\\text{mA}$, ja jännitteet ovat $U_1 = 4{,}00\\,\\text{V}$ ja $U_2 = 2{,}00\\,\\text{V}$. Kun virta on sama, kaksinkertaisen resistanssin yli on kaksinkertainen jännite, ja jännitteiden summa on aina pariston $6{,}0\\,\\text{V}$."
         },
         {
           "text": "Vastuksen $R_1$ läpi kulkee suurempi virta, koska se on ensimmäisenä ja kuluttaa osan virrasta.",
@@ -82,7 +82,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: rinnankytkentä",
-      "prompt": "Kun vastus $R_1 = 100\\,\\Omega$ on yksin kytketty $6{,}0\\,\\text{V}$:n ihanteelliseen paristoon, paristosta lähtee virta $60\\,\\text{mA}$. Sen rinnalle kytketään toinen samanlainen vastus, $R_2 = 100\\,\\Omega$. Kuinka suuri virta paristosta nyt lähtee?",
+      "prompt": "Kun vastus $R_1 = 100\\,\\Omega$ on yksin kytketty $6{,}0\\,\\text{V}$:n ideaaliseen paristoon, paristosta lähtee virta $60\\,\\text{mA}$. Sen rinnalle kytketään toinen samanlainen vastus, $R_2 = 100\\,\\Omega$. Kuinka suuri virta paristosta nyt lähtee?",
       "justify": true,
       "reveal": {
         "after": "koe-2",
@@ -109,8 +109,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Kytke vastukset sarjaan tai rinnan ja seuraa, miten virta ja jännitteet jakautuvat ja kuinka suuri virta paristosta lähtee.",
-      "howto": "Valitse *Kytkentä*: yksi vastus, kaksi vastusta sarjaan tai kaksi vastusta rinnan. Säädä pariston jännitettä $U$ sekä vastuksia $R_1$ ja $R_2$. Virtamittari $\\text{A}$ näyttää paristosta lähtevän virran $I$. Vastusten vieressä näkyvät niiden jännitteet ja rinnankytkennässä haaravirrat. Violettien pisteiden nopeus kuvaa virran suuruutta kussakin johtimen osassa. Mitä suurempi teho vastuksessa muuttuu sisäenergiaksi, sitä oranssimpana se hehkuu. *Nopeus* muuttaa vain pisteiden liikkeen tahtia, ei lukemia.",
-      "model": "Paristo on ihanteellinen: sen napojen välinen jännite $U$ pysyy samana virrasta riippumatta. Johtimien ja virtamittarin resistanssi on nolla, ja vastusten resistanssit eivät muutu lämmetessä. Kaikki lukemat ovat mallin laskemia arvoja, eivät mittauksia. Pisteet kuvaavat sovittua virran suuntaa plusnavasta miinusnapaan; metallijohtimessa elektronit liikkuvat vastakkaiseen suuntaan. Pisteiden nopeus on vain havainnollistus: elektronien todellinen keskimääräinen liike johtimessa on hyvin hidasta.",
+      "howto": "Valitse *Kytkentä*: yksi vastus, kaksi vastusta sarjaan tai kaksi vastusta rinnan. Säädä pariston jännitettä $U$ sekä vastuksia $R_1$ ja $R_2$. Virtamittari $\\text{A}$ näyttää paristosta lähtevän virran $I$. Vastusten vieressä näkyvät niiden jännitteet ja rinnankytkennässä haaravirrat. Violettien pisteiden nopeus kuvaa virran suuruutta kussakin johtimen osassa. Mitä suurempi vastuksen teho on, sitä oranssimpana se hehkuu. *Nopeus* muuttaa vain pisteiden liikkeen tahtia, ei lukemia.",
+      "model": "Paristo on ideaalinen: sen napojen välinen jännite $U$ pysyy samana virrasta riippumatta. Johtimien ja virtamittarin resistanssi on nolla, ja vastusten resistanssit eivät muutu lämmetessä. Kaikki lukemat ovat mallin laskemia arvoja, eivät mittauksia. Pisteet kuvaavat sovittua virran suuntaa plusnavasta miinusnapaan; metallijohtimessa elektronit liikkuvat vastakkaiseen suuntaan. Pisteiden nopeus on vain havainnollistus: elektronien todellinen keskimääräinen liike johtimessa on hyvin hidasta.",
       "calc": "Sarjaankytkennässä $R = R_1 + R_2$ ja koko piirissä kulkee sama virta $I = U : R$. Vastusten jännitteet ovat $U_1 = R_1 I$ ja $U_2 = R_2 I$.\n\nRinnankytkennässä kummankin vastuksen yli on pariston jännite $U$, joten haaravirrat ovat $I_1 = U : R_1$ ja $I_2 = U : R_2$. Paristosta lähtevä virta on $I = I_1 + I_2$ ja kokonaisresistanssi $R = U : I$, mikä on sama kuin\n\n$$R = \\frac{R_1 R_2}{R_1 + R_2}$$\n\nVastuksen hehku seuraa tehoa $P = UI$, jota käsitellään luvussa *Sähköteho ja vastuksen lämpeneminen*."
     },
     {
@@ -282,13 +282,13 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: mikä suure oli sarjaankytkennässä sama kummassakin vastuksessa ja mikä jakautui niiden kesken? Mikä suure oli rinnankytkennässä sama kummassakin haarassa, ja miten paristosta lähtevä virta riippui haaravirroista? Miten kokonaisresistanssi muuttui, kun toinen vastus kytkettiin rinnan? Mainitse lopuksi, että luvut ovat mallin arvoja, ja mitä oletuksia ne vaativat.",
-      "model": "Sarjaankytkennässä virta oli sama kummassakin vastuksessa, esimerkiksi $40{,}0\\,\\text{mA}$, kun $R_2 = 50\\,\\Omega$, ja $20{,}0\\,\\text{mA}$, kun $R_2 = 200\\,\\Omega$. Pariston jännite jakautui vastusten kesken resistanssien suhteessa: $4{,}00\\,\\text{V} + 2{,}00\\,\\text{V} = 6{,}0\\,\\text{V}$. Rinnankytkennässä kummankin haaran yli oli pariston jännite, joten haaravirta $I_1$ pysyi $60{,}0\\,\\text{mA}$:ssa, vaikka $R_2$ muuttui. Paristosta lähtevä virta oli haaravirtojen summa, esimerkiksi $$\\begin{aligned} &60{,}0\\,\\text{mA} + 30{,}0\\,\\text{mA} \\\\ &= 90{,}0\\,\\text{mA} \\end{aligned}$$. Kokonaisresistanssi oli aina pienempi kuin pienempi vastuksista, esimerkiksi $50{,}0\\,\\Omega$ kahdella $100\\,\\Omega$:n vastuksella. Arvot ovat mallin laskemia: paristo on ihanteellinen eikä johtimissa ole resistanssia.",
+      "prompt": "Kirjoita taulukoidesi perusteella: mikä suure oli sarjaankytkennässä sama kummassakin vastuksessa ja mikä jakautui niiden kesken? Mikä suure oli rinnankytkennässä sama kummassakin haarassa, ja miten paristosta lähtevä virta riippui haaravirroista? Miten kokonaisresistanssi muuttui, kun toinen vastus kytkettiin rinnan? Mainitse lopuksi, että luvut ovat mallin arvoja, ja kerro, mihin oletuksiin ne perustuvat.",
+      "model": "Sarjaankytkennässä virta oli sama kummassakin vastuksessa, esimerkiksi $40{,}0\\,\\text{mA}$, kun $R_2 = 50\\,\\Omega$, ja $20{,}0\\,\\text{mA}$, kun $R_2 = 200\\,\\Omega$. Pariston jännite jakautui vastusten kesken resistanssien suhteessa: $4{,}00\\,\\text{V} + 2{,}00\\,\\text{V} = 6{,}0\\,\\text{V}$. Rinnankytkennässä kummankin haaran yli oli pariston jännite, joten haaravirta $I_1$ pysyi $60{,}0\\,\\text{mA}$:ssa, vaikka $R_2$ muuttui. Paristosta lähtevä virta oli haaravirtojen summa, esimerkiksi $$\\begin{aligned} &60{,}0\\,\\text{mA} + 30{,}0\\,\\text{mA} \\\\ &= 90{,}0\\,\\text{mA} \\end{aligned}$$. Kokonaisresistanssi oli aina pienempi kuin pienempi vastuksista, esimerkiksi $50{,}0\\,\\Omega$ kahdella $100\\,\\Omega$:n vastuksella. Arvot ovat mallin laskemia: paristo on ideaalinen eikä johtimissa ole resistanssia.",
       "criteria": [
         "Sanoin, että sarjaankytkennässä virta on sama ja jännite jakautuu, ja perustelin sen lukuarvoilla.",
         "Sanoin, että rinnankytkennässä jännite on sama ja paristosta lähtevä virta on haaravirtojen summa.",
         "Totesin, että rinnan kytketty vastus pienensi kokonaisresistanssia, ja annoin esimerkin taulukosta.",
-        "Mainitsin, että arvot ovat mallin arvoja ihanteellisella paristolla."
+        "Mainitsin, että arvot ovat mallin arvoja ideaalisella paristolla."
       ]
     },
     {
@@ -298,7 +298,7 @@
       "title": "Rakenna piiri ja mittaa",
       "optional": true,
       "prompt": "**Turvallisuus:** Käytä vain $4{,}5\\,\\text{V}$:n paristoa, älä koskaan pistorasiaa. Älä yhdistä pariston napoja suoraan johtimella. Kytke virtamittari aina sarjaan. Jos jokin kuumenee, irrota paristo heti. Irrota paristo aina ennen kuin muutat kytkentää tai siirrät virtamittaria.\n\n**Välineet:** $4{,}5\\,\\text{V}$:n paristo, vastukset $150\\,\\Omega$ ja $330\\,\\Omega$ (vähintään $0{,}25\\,\\text{W}$), kytkentäalusta, johtimet ja yleismittari (tasajännite $20\\,\\text{V}$:n alue, tasavirta $200\\,\\text{mA}$:n alue).\n\n**Tehtävä:** Pitävätkö sarja- ja rinnankytkennän lait paikkansa oikeassa piirissä?\n\n1. Laske ensin vastusten nimellisarvoista virrat ja jännitteet kummassakin kytkennässä, kun paristo on $4{,}5\\,\\text{V}$.\n2. Kytke vastukset sarjaan. Näytä kytkentä opettajalle ennen pariston liittämistä.\n3. Mittaa pariston napajännite, kummankin vastuksen jännite ja piirin virta.\n4. Irrota paristo ja kytke vastukset rinnan.\n5. Mittaa jännite kummankin vastuksen yli, kummankin haaran virta ja pariston virta.\n6. Vertaa mittauksia laskuihin. Mikä suure on sama kummassakin vastuksessa ja mikä jakautuu?\n\n**Kirjaa:** kytkentä, $U_1$, $U_2$, $I_1$, $I_2$, $I$ ja pariston napajännite $U$.",
-      "model": "**Esimerkkiaineisto:**\n\n| kytkentä | sarja | rinnan |\n|---|---|---|\n| $U$ (V) | $4{,}47$ | $4{,}40$ |\n| $U_1$ (V) | $1{,}40$ | $4{,}40$ |\n| $U_2$ (V) | $3{,}07$ | $4{,}40$ |\n| $I_1$ (mA) | $9{,}3$ | $29{,}1$ |\n| $I_2$ (mA) | $9{,}3$ | $13{,}2$ |\n| $I$ (mA) | $9{,}3$ | $42{,}4$ |\n\nSarjassa virta on sama ja jännitteet lasketaan yhteen: $1{,}40\\,\\text{V} + 3{,}07\\,\\text{V} = 4{,}47\\,\\text{V}$. Rinnan jännite on sama ja virrat lasketaan yhteen: $$\\begin{aligned} &29{,}1\\,\\text{mA} + 13{,}2\\,\\text{mA} \\\\ &= 42{,}3\\,\\text{mA} \\end{aligned}$$, mikä vastaa mitattua virtaa $42{,}4\\,\\text{mA}$. Nimellisarvoista laskettuna sarjavirta on $9{,}4\\,\\text{mA}$ ja rinnankytkennän virta $43{,}6\\,\\text{mA}$.\n\n**Jos tulos on väärä**\n\n- Virtamittari on kytketty vastuksen rinnalle. Silloin se oikosulkee vastuksen, ja sulake voi palaa.\n- Mittarin alue tai liitin on väärä (virta mitataan mA-liittimestä).\n- Pariston jännite pienenee hieman, kun virta kasvaa: oikea paristo ei ole ihanteellinen. Siksi napajännite on rinnankytkennässä pienempi. Heikossa paristossa jännite pienenee enemmän.\n- Vastuksen todellinen arvo poikkeaa nimellisarvosta muutaman prosentin.",
+      "model": "**Esimerkkiaineisto:**\n\n| kytkentä | sarja | rinnan |\n|---|---|---|\n| $U$ (V) | $4{,}47$ | $4{,}40$ |\n| $U_1$ (V) | $1{,}40$ | $4{,}40$ |\n| $U_2$ (V) | $3{,}07$ | $4{,}40$ |\n| $I_1$ (mA) | $9{,}3$ | $29{,}1$ |\n| $I_2$ (mA) | $9{,}3$ | $13{,}2$ |\n| $I$ (mA) | $9{,}3$ | $42{,}4$ |\n\nSarjassa virta on sama ja jännitteet lasketaan yhteen: $1{,}40\\,\\text{V} + 3{,}07\\,\\text{V} = 4{,}47\\,\\text{V}$. Rinnan jännite on sama ja virrat lasketaan yhteen: $$\\begin{aligned} &29{,}1\\,\\text{mA} + 13{,}2\\,\\text{mA} \\\\ &= 42{,}3\\,\\text{mA} \\end{aligned}$$, mikä vastaa mitattua virtaa $42{,}4\\,\\text{mA}$. Nimellisarvoista laskettuna sarjavirta on $9{,}4\\,\\text{mA}$ ja rinnankytkennän virta $43{,}6\\,\\text{mA}$.\n\n**Jos tulos on väärä**\n\n- Virtamittari on kytketty vastuksen rinnalle. Silloin se oikosulkee vastuksen, ja sulake voi palaa.\n- Mittarin alue tai liitin on väärä (virta mitataan mA-liittimestä).\n- Pariston jännite pienenee hieman, kun virta kasvaa: oikea paristo ei ole ideaalinen. Siksi napajännite on rinnankytkennässä pienempi. Heikossa paristossa jännite pienenee enemmän.\n- Vastuksen todellinen arvo poikkeaa nimellisarvosta muutaman prosentin.",
       "criteria": [
         "Vertasin mitattuja virtoja ja jännitteitä nimellisarvoista laskettuihin.",
         "Totesin mittaustuloksilla, että sarjassa virta on sama ja jännitteet lasketaan yhteen.",
@@ -365,13 +365,13 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Kuvan kytkennässä paristo on ihanteellinen, ja johtimien resistanssi jätetään huomiotta. Kuinka suuri virta paristosta lähtee? Vastaa ampeereina.",
+      "prompt": "Kuvan kytkennässä paristo on ideaalinen, ja johtimien resistanssi jätetään huomiotta. Kuinka suuri virta paristosta lähtee? Vastaa ampeereina.",
       "figure": "fy6-4/siirto-mixed",
       "answer": 0.3,
       "unit": "A",
       "tolerance": 0.02,
       "hints": [
-        "Mitkä vastukset ovat samojen kahden haarautumispisteen välissä, ja mikä vastus on niiden kanssa samalla reitillä, jonka koko virta kulkee?",
+        "Mitkä vastukset ovat samojen kahden haarautumispisteen välissä, ja minkä vastuksen läpi kulkee paristosta lähtevä koko virta?",
         "Korvaa rinnakkaiset vastukset ensin yhdellä vastuksella: $R_{23} = \\dfrac{R_2 R_3}{R_2 + R_3}$. Se on sarjassa $20\\,\\Omega$:n vastuksen kanssa.",
         "$R_{23} = \\dfrac{60\\,\\Omega \\cdot 30\\,\\Omega}{90\\,\\Omega} = 20\\,\\Omega$, joten $R = 40\\,\\Omega$ ja $I = 12\\,\\text{V} : 40\\,\\Omega$."
       ],
@@ -385,7 +385,7 @@
           "feedback": "Virta on liian suuri. Joko otit huomioon vain rinnakkaisosan, jolloin $20\\,\\Omega$ antaisi $0{,}60\\,\\text{A}$, tai et kääntänyt rinnankytkennän käänteislukua: $\\tfrac{1}{60\\,\\Omega} + \\tfrac{1}{30\\,\\Omega}$ on $\\tfrac{1}{R_{23}}$, ei $R_{23}$. Koko virta kulkee myös sarjaan kytketyn $20\\,\\Omega$:n vastuksen läpi, ja rinnakkaisosan resistanssi on $20\\,\\Omega$, joten kokonaisresistanssi on $20\\,\\Omega + 20\\,\\Omega = 40\\,\\Omega$."
         }
       ],
-      "solution": "**Annettu:** kuvasta pariston jännite $U = 12\\,\\text{V}$, sarjavastus $R_1 = 20\\,\\Omega$ ja rinnakkaiset vastukset $R_2 = 60\\,\\Omega$ ja $R_3 = 30\\,\\Omega$; paristo ihanteellinen, johtimissa ei resistanssia\n\n**Kysytty:** paristosta lähtevä virta $I$ ampeereina\n\n**Periaate:** Rinnakkaiset vastukset korvataan yhdellä vastuksella $R_{23}$, jonka kanssa $20\\,\\Omega$:n vastus on sarjassa, koska koko virta kulkee sen läpi. Kokonaisresistanssi on näiden summa, ja Ohmin laki antaa paristosta lähtevän virran.\n\n**Kuvan lukeminen:** Kuvasta luetaan $12\\,\\text{V}$ ja vastukset. $60\\,\\Omega$ ja $30\\,\\Omega$ ovat samojen kahden haarautumispisteen välissä eli rinnan, ja $20\\,\\Omega$ on pariston kanssa samassa silmukassa ennen haarautumista eli sarjassa.\n\n**Kaava:** $R_{23} = \\dfrac{R_2 R_3}{R_2 + R_3}$, $R = R_1 + R_{23}$ ja $U = RI$, josta\n\n$$I = \\frac{U}{R_1 + \\dfrac{R_2 R_3}{R_2 + R_3}}$$\n\n**Muunnokset:** Ei tarvita: jännite on voltteina ja resistanssit ohmeina, ja $\\tfrac{\\text{V}}{\\Omega} = \\text{A}$.\n\n**Sijoitus:** $R_{23} = \\dfrac{60\\,\\Omega \\cdot 30\\,\\Omega}{90\\,\\Omega} = 20\\,\\Omega$, $R = 20\\,\\Omega + 20\\,\\Omega = 40\\,\\Omega$ ja $I = \\dfrac{12\\,\\text{V}}{40\\,\\Omega} = 0{,}30\\,\\text{A}$\n\n**Vastaus:** $0{,}30\\,\\text{A}$, kaksi merkitsevää numeroa kuten jännitteessä $12\\,\\text{V}$.\n\n**Järkevyys:** Sarjavastuksen yli on $20\\,\\Omega \\cdot 0{,}30\\,\\text{A} = 6{,}0\\,\\text{V}$ ja rinnakkaisosan yli loput $6{,}0\\,\\text{V}$. Haaravirrat ovat $6{,}0\\,\\text{V} : 60\\,\\Omega = 0{,}10\\,\\text{A}$ ja $6{,}0\\,\\text{V} : 30\\,\\Omega = 0{,}20\\,\\text{A}$, yhteensä $0{,}30\\,\\text{A}$, sama kuin paristosta lähtevä virta."
+      "solution": "**Annettu:** kuvasta pariston jännite $U = 12\\,\\text{V}$, sarjavastus $R_1 = 20\\,\\Omega$ ja rinnakkaiset vastukset $R_2 = 60\\,\\Omega$ ja $R_3 = 30\\,\\Omega$; paristo ideaalinen, johtimissa ei resistanssia\n\n**Kysytty:** paristosta lähtevä virta $I$ ampeereina\n\n**Periaate:** Rinnakkaiset vastukset korvataan yhdellä vastuksella $R_{23}$, jonka kanssa $20\\,\\Omega$:n vastus on sarjassa, koska koko virta kulkee sen läpi. Kokonaisresistanssi on näiden summa, ja Ohmin laki antaa paristosta lähtevän virran.\n\n**Kuvan lukeminen:** Kuvasta luetaan $12\\,\\text{V}$ ja vastukset. $60\\,\\Omega$ ja $30\\,\\Omega$ ovat samojen kahden haarautumispisteen välissä eli rinnan, ja $20\\,\\Omega$ on pariston kanssa samassa silmukassa ennen haarautumista eli sarjassa.\n\n**Kaava:** $R_{23} = \\dfrac{R_2 R_3}{R_2 + R_3}$, $R = R_1 + R_{23}$ ja $U = RI$, josta\n\n$$I = \\frac{U}{R_1 + \\dfrac{R_2 R_3}{R_2 + R_3}}$$\n\n**Muunnokset:** Ei tarvita: jännite on voltteina ja resistanssit ohmeina, ja $\\tfrac{\\text{V}}{\\Omega} = \\text{A}$.\n\n**Sijoitus:** $R_{23} = \\dfrac{60\\,\\Omega \\cdot 30\\,\\Omega}{90\\,\\Omega} = 20\\,\\Omega$, $R = 20\\,\\Omega + 20\\,\\Omega = 40\\,\\Omega$ ja $I = \\dfrac{12\\,\\text{V}}{40\\,\\Omega} = 0{,}30\\,\\text{A}$\n\n**Vastaus:** $0{,}30\\,\\text{A}$, kaksi merkitsevää numeroa kuten jännitteessä $12\\,\\text{V}$.\n\n**Järkevyys:** Sarjavastuksen yli on $20\\,\\Omega \\cdot 0{,}30\\,\\text{A} = 6{,}0\\,\\text{V}$ ja rinnakkaisosan yli loput $6{,}0\\,\\text{V}$. Haaravirrat ovat $6{,}0\\,\\text{V} : 60\\,\\Omega = 0{,}10\\,\\text{A}$ ja $6{,}0\\,\\text{V} : 30\\,\\Omega = 0{,}20\\,\\text{A}$, yhteensä $0{,}30\\,\\text{A}$, sama kuin paristosta lähtevä virta."
     },
     {
       "id": "harjoitukset",
@@ -407,7 +407,7 @@
         },
         {
           "text": "Jääkaapin virta pienenee, koska kokonaisvirta jakautuu nyt useammalle laitteelle.",
-          "feedback": "Virta ei jakaudu kiinteästä määrästä. Jokaisen rinnakkaisen haaran yli on sama verkkojännite, joten jääkaapin virta $I = U : R$ ei muutu. Uusi haara kasvattaa kokonaisvirtaa."
+          "feedback": "Laitteille ei ole jaettavana kiinteää määrää virtaa. Jokaisen rinnakkaisen haaran yli on sama verkkojännite, joten jääkaapin virta $I = U : R$ ei muutu. Uusi haara kasvattaa kokonaisvirtaa."
         },
         {
           "text": "Jääkaapin virta pysyy samana, ja kokonaisvirta pienenee, koska piirissä on enemmän resistanssia.",

@@ -25,7 +25,7 @@
       "type": "choice",
       "title": "Kertaa: Ohmin laki",
       "optional": true,
-      "prompt": "Pieni lintu istuu paljaalla johdolla. Oletetaan, että linnun kehon yli olisi jännite $4{,}0\\,\\text{V}$ ja kehon resistanssi on $2{,}0\\,\\text{k}\\Omega$. Kuinka suuri virta linnun läpi kulkisi?",
+      "prompt": "Pieni lintu istuu paljaalla johdolla. Oletetaan, että linnun kehon yli on jännite $4{,}0\\,\\text{V}$ ja että kehon resistanssi on $2{,}0\\,\\text{k}\\Omega$. Kuinka suuri virta linnun läpi kulkisi?",
       "choices": [
         {
           "text": "$2{,}0\\,\\text{mA}$",
@@ -187,7 +187,7 @@
       "id": "koe-2",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Koe 2: kierros potentiaalimittarin kanssa",
+      "title": "Koe 2: potentiaalit piirin eri kohdissa",
       "intro": "Testaa ennuste 2. Nollakohta on lähteen miinusnapa, ja piirin arvot pysyvät vakioina; siirrä vain mittauskohtaa. Kirjaa potentiaali ainakin kolmessa kohdassa, mieluiten kaikissa kohdissa $A$–$F$. Missä kohdissa lukema on sama, ja missä se muuttuu?",
       "initial": {
         "U": 9,
@@ -327,7 +327,7 @@
         "Vastaus kertoo, että haarojen virtojen summa on joka rivillä pääjohtimen virta, ja perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että pienemmän resistanssin haaraan kulkee suurempi virta.",
         "Vastaus kertoo, että potentiaali on saman johtimen kohdissa sama ja muuttuu vain lähteessä ja vastuksissa.",
-        "Vastaus kertoo, että vastusten potentiaalin laskut ovat yhteensä yhtä suuret kuin lähteen nousu.",
+        "Vastaus kertoo, että potentiaalin laskut vastuksissa ovat yhteensä yhtä suuret kuin potentiaalin nousu lähteessä.",
         "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
@@ -393,13 +393,13 @@
       "tolerance": 0.02,
       "hints": [
         "Linnun jalkojen välinen jännite on sama kuin jalkojen välisen johtimen pätkän jännite. Kuinka pitkä tuo pätkä on, ja mikä on sen resistanssi?",
-        "Pätkän resistanssi on $0{,}12\\,\\Omega$ jaettuna kilometrillä ja kerrottuna pätkän pituudella. Muunna sekä $1\\,\\text{km} = 1000\\,\\text{m}$ että $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$.",
+        "Laske ensin yhden metrin resistanssi ja kerro se pätkän pituudella metreinä. Muista, että $1\\,\\text{km} = 1000\\,\\text{m}$ ja $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$.",
         "$R = \\dfrac{0{,}12\\,\\Omega}{1000\\,\\text{m}} \\cdot 0{,}040\\,\\text{m} = 4{,}8 \\cdot 10^{-6}\\,\\Omega$, ja jännite on $U = RI$."
       ],
       "mistakes": [
         {
           "value": 192,
-          "feedback": "Käytit pituutena $4{,}0\\,\\text{m}$. Jalkojen väli on $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$, joten jännite on sata kertaa pienempi."
+          "feedback": "Käytit pituutena $4{,}0\\,\\text{m}$. Jalkojen väli on $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$, joten oikea jännite on sadasosa tästä."
         },
         {
           "value": 1920,

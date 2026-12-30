@@ -122,7 +122,7 @@
 ## fy6-7-L1-06
 **Kysytty:** mitä suuretta kilowattitunti mittaa.
 **Periaate:** Laitteen teho kertoo, kuinka nopeasti se käyttää energiaa, ja energia saadaan kertomalla teho ajalla, $E = Pt$. Kun teho on kilowatteina ja aika tunteina, tulon yksikkö on kilowatti kertaa tunti eli kilowattitunti. Yksikkö kuuluu siis suureelle, joka on teho kertaa aika.
-**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus, koska teho kertoo vauhdin ja sen yksikkö on kilowatti ilman aikaa tulona. Virta ei ole oikea vastaus, koska sen yksikkö on ampeeri ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus, koska kilowattitunti on energian yksikkö, ja hinta saadaan vasta kertomalla energia hinnalla.
+**Mallivastaus:** Kilowattitunti mittaa energiaa, koska se on teho kerrottuna käyttöajalla: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Teho ei ole oikea vastaus, koska teho kertoo, kuinka nopeasti energiaa käytetään, ja sen yksikkö on kilowatti, ei kilowattitunti. Virta ei ole oikea vastaus, koska sen yksikkö on ampeeri ja sähkölaskussa laskutetaan energiaa. Hinta ei ole oikea vastaus, koska kilowattitunti on energian yksikkö, ja hinta saadaan vasta kertomalla energia hinnalla.
 
 ## fy6-7-L1-07
 **Annettu:** teho $P = 0{,}90\,\text{kW}$, käyttöaika $15\,\text{min}$ vuorokaudessa, $30$ vuorokautta, hinta $a = 18\,\text{snt/kWh}$
@@ -155,13 +155,13 @@
 
 b) $7{,}3 \cdot 10^{2}\,\text{kWh}$, kaksi merkitsevää numeroa. Rajoittavat lähtötiedot ovat tehot $90\,\text{W}$ ja $60\,\text{W}$ sekä käyttöajat.
 
-c) Säästökohteeksi sopii valaistus, koska se on toiseksi suurin erä ja sen tehoa voi pienentää vaihtamalla lamput LED-lamppuihin, kun taas pölynimurin käyttöaikaa ei voi lyhentää ilman, että siivous kärsii.
+c) Säästökohteeksi sopii valaistus, koska se on toiseksi suurin erä ja sen tehoa voi pienentää vaihtamalla lamput LED-lamppuihin, kun taas pölynimurin käyttöaikaa ei voi lyhentää, ilman että siivous kärsii.
 **Järkevyys:** Vuorokauden energialla $2{,}01\,\text{kWh}$ keskiteho on $2{,}01\,\text{kWh} : 24\,\text{h} = 0{,}084\,\text{kW} = 84\,\text{W}$, mikä on kohtuullinen koti-iltojen laitteille. Vuodessa $$\begin{aligned} &365 \cdot 2\,\text{kWh} \\ &= 7{,}3 \cdot 10^{2}\,\text{kWh} \end{aligned}$$ täsmää tulokseen. Pölynimuri käyttää enemmän kuin valaistus, koska sen teho on $13$-kertainen ($1200\,\text{W} : 90\,\text{W}$) mutta aika vain kymmenesosa.
 
 ## fy6-7-L2-06
 **Annettu:** mittarin lukemat $12\,437{,}2\,\text{kWh}$ alussa ja $12\,493{,}5\,\text{kWh}$ seitsemän vuorokauden kuluttua, hinta $a = 16\,\text{snt/kWh}$
 **Kysytty:** viikon energia $E$ ja energia vuorokaudessa, keskiteho $P_\text{ka}$ watteina ja viikon hinta $K$
-**Periaate:** Sähkömittari laskee kulutetun energian yhteen, joten viikon energia on loppulukeman ja alkulukeman erotus. Keskiteho on energia jaettuna ajalla, ja hinta on hinta kertaa energia.
+**Periaate:** Sähkömittari laskee kulutetun energian yhteen, joten viikon energia on loppulukeman ja alkulukeman erotus. Keskiteho on energia jaettuna ajalla, ja viikon sähkön hinta on kilowattitunnin hinta kertaa energia.
 **Taulukon lukeminen:** Vuorokauden energia on peräkkäisten lukemien erotus: $7{,}7$; $7{,}2$; $8{,}2$; $7{,}5$; $9{,}1$; $9{,}2$ ja $7{,}4\,\text{kWh}$. Erotukset ovat positiivisia, joten mittari toimii oikein.
 **Kaava:** $E = E_\text{loppu} - E_\text{alku}$, $P_\text{ka} = \dfrac{E}{t}$ ja $K = aE$
 **Muunnokset:** $t = 7 \cdot 24\,\text{h} = 168\,\text{h}$; $a = 16\,\text{snt/kWh} = 0{,}16\,\text{€/kWh}$; lopuksi $1\,\text{kW} = 1000\,\text{W}$
@@ -199,7 +199,7 @@ c) Huoneen lämpötila on mittauksen aikana toinen kuin vuoden keskiarvo, ja ove
 
 b) $0{,}93\,\text{€}$ vuorokaudessa, kaksi merkitsevää numeroa kuten varaajan tehossa $2{,}0\,\text{kW}$.
 
-c) Säästö syntyy, koska sama energia $6{,}0\,\text{kWh}$ ostetaan halvemmalla hinnalla, ei pienemmällä energialla. Siirto ei välttämättä onnistu joka vuorokausi, koska hinnat muuttuvat päivittäin eikä halvin jakso ole aina yöllä.
+c) Säästö syntyy, koska sama energia $6{,}0\,\text{kWh}$ ostetaan halvemmalla hinnalla; energiaa ei kulu vähemmän. Siirto ei välttämättä onnistu joka vuorokausi, koska hinnat muuttuvat päivittäin eikä halvin jakso ole aina yöllä.
 **Järkevyys:** Siirron jälkeen kustannus on $$\begin{aligned} &267{,}44\,\text{snt} - 93{,}0\,\text{snt} \\ &= 174{,}44\,\text{snt} \end{aligned}$$ eli $1{,}74\,\text{€}$. Keskihinta $14\,\text{snt/kWh}$ on halvimman ja kalleimman jakson hinnan välissä.
 
 ## fy6-7-L3-05
@@ -215,7 +215,7 @@ Käyttöiän aikana säästö on $15\,\text{a} \cdot 37{,}74\,\text{€/a} = 566
 
 b) $13\,\text{a}$, kaksi merkitsevää numeroa kuten hinnassa $17\,\text{snt/kWh}$ ja energiassa $98\,\text{kWh}$.
 
-c) Käyttöiän aikana laite säästää ostohinnan jälkeen noin $77\,\text{€}$. Vaihto on vain niukasti kannattava, koska takaisinmaksuaika on lähellä käyttöikää $15\,\text{a}$ ja voitto on noin $16\,\%$ ostohinnasta. Malli ei ota huomioon sitä, että vanha jääkaappi lämmittää asuntoa enemmän, joten sähkölämmityksen aikana talvella osa säästöstä menetetään.
+c) Käyttöiän aikana laite säästää noin $77\,\text{€}$, kun ostohinta on vähennetty. Vaihto on vain niukasti kannattava, koska takaisinmaksuaika on lähellä käyttöikää $15\,\text{a}$ ja voitto on noin $16\,\%$ ostohinnasta. Malli ei ota huomioon sitä, että vanha jääkaappi lämmittää asuntoa enemmän, joten sähkölämmityksen aikana talvella osa säästöstä menetetään.
 **Järkevyys:** Tarkistus: $13\,\text{a} \cdot 37{,}74\,\text{€/a} = 490{,}6\,\text{€} \approx 489\,\text{€}$. Uusi laite käyttää vain $98 : 320 \approx 31\,\%$ vanhan energiasta, joten suuri säästö on uskottava.
 
 ## fy6-7-L1-09
@@ -241,13 +241,13 @@ Uuni käyttää noin $0{,}060\,\text{kWh}$ eli $60\,\text{Wh}$ sähköenergiaa. 
 **Kaava:** $E = Pt$
 **Muunnokset:** $1\,\text{kWh} = 3{,}6 \cdot 10^{6}\,\text{J} = 3{,}6\,\text{MJ}$
 **Sijoitus:** $E = 1{,}5\,\text{kW} \cdot 2{,}0\,\text{h} = 3{,}0\,\text{kWh}$ ja $3{,}0\,\text{kWh} \cdot 3{,}6\,\tfrac{\text{MJ}}{\text{kWh}} = 10{,}8\,\text{MJ}$
-**Vastaus:** $11\,\text{MJ}$, kaksi merkitsevää numeroa kuten tehossa $1{,}5\,\text{kW}$ ja ajassa $2{,}0\,\text{h}$. Muunnoskerroin on MAFY-taulukosta (Yksikkömuunnoksia), ja muunnos $1\,\text{kWh} = 3{,}6\,\text{MJ}$ on tarkka. Vastaus kelpaa, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** $11\,\text{MJ}$, kaksi merkitsevää numeroa kuten tehossa $1{,}5\,\text{kW}$ ja ajassa $2{,}0\,\text{h}$. Muunnoskerroin on MAFY-taulukosta (Yksikkömuunnoksia), ja muunnos $1\,\text{kWh} = 3{,}6\,\text{MJ}$ on tarkka. Vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Yksi kilowattitunti on $3{,}6\,\text{MJ}$, joten $3{,}0\,\text{kWh}$ on noin $3 \cdot 4\,\text{MJ} = 12\,\text{MJ}$, hieman vähemmän. Tulos $10{,}8\,\text{MJ}$ sopii tähän.
 
 ## fy6-7-L2-08
 **Annettu:** kuvaajan $(t, P)$ tehot ja ajat kuivausohjelman kolmessa vaiheessa; hinta $a = 18\,\text{snt/kWh}$
 **Kysytty:** ohjelman sähkön hinta $K$ euroina
-**Periaate:** Jokaisessa vaiheessa teho on vakio, joten vaiheen energia on teho kertaa vaiheen kesto eli kuvaajan alle jäävän suorakulmion pinta-ala. Koko energia on vaiheiden energioiden summa, ja hinta on hinta kertaa energia.
+**Periaate:** Jokaisessa vaiheessa teho on vakio, joten vaiheen energia on teho kertaa vaiheen kesto eli kuvaajan alle jäävän suorakulmion pinta-ala. Koko energia on vaiheiden energioiden summa, ja ohjelman sähkön hinta on kilowattitunnin hinta kertaa energia.
 **Kuvaajan lukeminen:** Kuumennuksessa teho on $2{,}4\,\text{kW}$ välillä $0$–$0{,}5\,\text{h}$, joten kesto on $0{,}5\,\text{h}$. Kuivauksessa teho on $1{,}2\,\text{kW}$ välillä $0{,}5$–$1{,}5\,\text{h}$ eli $1{,}0\,\text{h}$. Jäähdytyksessä teho on $0{,}2\,\text{kW}$ välillä $1{,}5$–$2{,}0\,\text{h}$ eli $0{,}5\,\text{h}$.
 **Kaava:** $$\begin{aligned} E_i &= P_i t_i \\ E &= E_1 + E_2 + E_3 \\ E &= P_1 t_1 + P_2 t_2 + P_3 t_3 \\ K &= aE \end{aligned}$$
 **Muunnokset:** $a = 18\,\text{snt/kWh} = 0{,}18\,\text{€/kWh}$
@@ -297,7 +297,7 @@ d) Kompressori käy jaksoissa, joten sen ottoteho käynnin aikana on keskitehoa 
 **Järkevyys:** Tarkistus: $$\begin{aligned} &0{,}0393\,\text{kW} \cdot 8760\,\text{h} \\ &\approx 344\,\text{kWh} \end{aligned}$$, mikä on mallin A vuosikulutus. Muutaman kymmenen watin keskiteho sopii jääkaapille, jonka kompressori käy vain osan ajasta. Kustannus on noin $$\begin{aligned} &350\,\text{kWh} \cdot 0{,}20\,\text{€/kWh} \\ &= 70\,\text{€} \end{aligned}$$ vuodessa eli noin $700\,\text{€}$ kymmenessä vuodessa, samaa luokkaa kuin lasketut arvot. Todellinen kustannus poikkeaa tästä, koska kulutus kotona riippuu huoneen lämpötilasta ja oven avauksista eikä sähkön hinta pysy kymmentä vuotta samana.
 
 ## fy6-7-L2-10
-**Kysytty:** sähkökiukaan jouleina käyttämän energian $E$ suuruusluokka.
+**Kysytty:** sähkökiukaan käyttämän energian $E$ suuruusluokka jouleina.
 **Periaate:** Teho on energiaa aikayksikössä, joten kiukaan käyttämä energia on teho kertaa aika, $E = Pt$. Kun teho on kilowatteina ja aika tunteina, energia tulee kilowattitunteina, ja joulet saadaan muunnoskertoimesta $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$ (MAFY).
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 

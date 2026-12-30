@@ -135,7 +135,7 @@ Ryhmän laitteet ovat rinnan samassa jännitteessä, joten jokaisen laitteen vir
 ```latex
 I = \frac{P_1 + P_2 + P_3 + \dots}{U}
 ```
-missä $I$ on ryhmäjohdon kokonaisvirta ($\text{A}$), $P_1, P_2, \dots$ samaan aikaan päällä olevien laitteiden tehot ($\text{W}$) ja $U$ verkkojännite $230\,\text{V}$. Se on vaihtojännitettä. Lämmittävissä laitteissa, kuten vedenkeittimessä ja kiukaassa, teho lasketaan tällä arvolla samoin kuin tasajännitteellä: $P = UI$. Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tässä kurssissa niidenkin teho ja virta arvioidaan kaavalla $P = UI$. Ryhmä ei ole ylikuormitettu, kun $I$ on enintään sulakkeen nimellisvirta $I_\text{s}$. Laitteiden yhteisteho saa siis olla $10\,\text{A}$:n ryhmässä enintään $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$ ja $16\,\text{A}$:n ryhmässä $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$.
+missä $I$ on ryhmäjohdon kokonaisvirta ($\text{A}$), $P_1, P_2, \dots$ samaan aikaan päällä olevien laitteiden tehot ($\text{W}$) ja $U$ verkkojännite $230\,\text{V}$. Se on vaihtojännitettä. Lämmittävissä laitteissa, kuten vedenkeittimessä ja kiukaassa, teho lasketaan tällä arvolla samoin kuin tasajännitteellä: $P = UI$. Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tällä kurssilla niidenkin teho ja virta arvioidaan kaavalla $P = UI$. Ryhmä ei ole ylikuormitettu, kun $I$ on enintään sulakkeen nimellisvirta $I_\text{s}$. Laitteiden yhteisteho saa siis olla $10\,\text{A}$:n ryhmässä enintään $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$ ja $16\,\text{A}$:n ryhmässä $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$.
 
 ```pysahdy
 Samassa ryhmässä ovat päällä silitysrauta ($1{,}1\,\text{kW}$) ja kahvinkeitin ($0{,}70\,\text{kW}$). Kuinka suuri on ryhmäjohdon virta?
@@ -238,7 +238,7 @@ I &= \frac{P_1 + P_2 + P_3}{U} \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Laitteiden omat virrat ovat $9{,}6\,\text{A}$, $4{,}3\,\text{A}$ ja $5{,}7\,\text{A}$, ja niiden summa on sama $19{,}6\,\text{A}$. Arvio $4500\,\text{W} : 200\,\text{V} = 22{,}5\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Yksikään laite ei yksin ylitä $16\,\text{A}$:ä; vain yhteinen virta ylittää.
+**Järkevyys.** Laitteiden omat virrat ovat $9{,}6\,\text{A}$, $4{,}3\,\text{A}$ ja $5{,}7\,\text{A}$, ja niiden summa on sama $19{,}6\,\text{A}$. Arvio $4500\,\text{W} : 200\,\text{V} = 22{,}5\,\text{A}$ on hieman suurempi, koska jakaja on pienempi. Minkään laitteen virta ei yksin ylitä $16\,\text{A}$:a; vasta yhteinen virta ylittää sen.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että sulake suojaa ihmistä sähköiskulta. Sulake suojaa johtoja: sen nimellisvirta on $10\,\text{A}$ tai $16\,\text{A}$, kun taas jo noin $50\,\text{mA}$:n virta kehon läpi voi aiheuttaa sydämen kammiovärinän. Sulake ei huomaa ihmisen kautta kulkevaa niin pientä virtaa lainkaan. Ihmistä se suojaa vain yhdessä suojamaadoituksen kanssa: runkoviassa suuri vikavirta kulkee suojajohdinta pitkin takaisin sähkönsyöttöön, ja sulake katkaisee sen. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta.

@@ -3,11 +3,11 @@
  "nimi": "LEDin etuvastus",
  "variantit": {
   "resistanssi": {
-   "tilanne": "LED kytketään ${{U}}\\,\\text{V}$ lähteeseen. LEDin jännite on ${{ud}}\\,\\text{V}$, ja virran pitää olla ${{I}}\\,\\text{mA}$.",
+   "tilanne": "LED kytketään ${{U}}\\,\\text{V}$:n lähteeseen. LEDin jännite on ${{ud}}\\,\\text{V}$, ja virran pitää olla ${{I}}\\,\\text{mA}$.",
    "kysymys": "Kuinka suuri etuvastus tarvitaan?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $U_\\text{D}={{ud}}\\,\\text{V}$ ja $I={{I}}\\,\\text{mA}$. Kysytty: resistanssi $R$.",
-    "**Periaate.** Sarjakytkennässä lähteen jännite jakautuu vastukselle ja LEDille.",
+    "**Periaate.** Sarjaankytkennässä lähteen jännite jakautuu vastukselle ja LEDille.",
     "**Kaava.** $U_R=U-U_\\text{D}$ ja $R=\\dfrac{U-U_\\text{D}}{I}$",
     "**Muunnos.** $1\\,\\text{mA}=10^{-3}\\,\\text{A}$",
     "**Sijoitus.** $R=\\dfrac{ {{U}}\\,\\text{V}-{{ud}}\\,\\text{V} }{ {{I}}\\cdot 10^{-3}\\,\\text{A} }$",
@@ -17,7 +17,7 @@
    "kuva_alt": "Kytkentäkaavio: jännitelähde U, etuvastus R ja LED, jonka jännite on U_D, sarjassa."
   },
   "virta": {
-   "tilanne": "LED ja ${{R}}\\,\\Omega$ etuvastus on kytketty sarjaan ${{U}}\\,\\text{V}$ lähteeseen. LEDin jännite on ${{ud}}\\,\\text{V}$.",
+   "tilanne": "LED ja ${{R}}\\,\\Omega$:n etuvastus on kytketty sarjaan ${{U}}\\,\\text{V}$:n lähteeseen. LEDin jännite on ${{ud}}\\,\\text{V}$.",
    "kysymys": "Kuinka suuri virta LEDin läpi kulkee milliampeereina?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $U_\\text{D}={{ud}}\\,\\text{V}$ ja $R={{R}}\\,\\Omega$. Kysytty: virta $I$.",

@@ -14,7 +14,7 @@ Luvussa *Sähkövaraus ja Coulombin laki* kaksi varausta vaikuttivat toisiinsa v
 ### Sähkökentän voimakkuus
 Kenttää tutkitaan pienellä positiivisella **testivarauksella** $q$, joka on niin pieni, ettei se muuta kenttää aiheuttavien varausten paikkoja. Kun testivaraukseen kohdistuu voima $\overline{F}$, kohdan **sähkökentän voimakkuus** on voima jaettuna testivarauksella: $\overline{E} = \overline{F} : q$. Sähkökentän voimakkuus kertoo siis, kuinka suuri voima kohdistuu yhteen coulombiin, ja sen yksikkö on $\text{N/C}$. Jos $2{,}0\,\text{nC}$:n varaukseen kohdistuu voima $100\,\mu\text{N}$, kentän voimakkuus on $5{,}0 \cdot 10^{4}\,\text{N/C}$. Suure ei riipu testivarauksesta: kaksinkertainen varaus saa kaksinkertaisen voiman, mutta osamäärä pysyy samana. Symboli $E$ on sama kuin luvun *Lähdejännite ja sisäinen resistanssi* lähdejännitteellä, joten tässä luvussa puhutaan aina sähkökentän voimakkuudesta $E$.
 
-Sähkökenttä on vektori. Sen suunta on se suunta, johon kenttä työntää positiivista varausta. Negatiiviseen varaukseen, esimerkiksi elektroniin, kohdistuu voima kenttää vastaan. Kuvassa kohdan $P$ kenttä on sama molemmissa tilanteissa, mutta voiman suunta riippuu testivarauksen merkistä.
+Sähkökentän voimakkuus on vektorisuure. Sen suunta on se suunta, johon kenttä työntää positiivista varausta. Negatiiviseen varaukseen, esimerkiksi elektroniin, kohdistuu voima kenttää vastaan. Kuvassa kohdan $P$ kenttä on sama molemmissa tilanteissa, mutta voiman suunta riippuu testivarauksen merkistä.
 
 ```pysahdy
 Kentän voimakkuus mitataan testivarauksella. Testivaraus kaksinkertaistetaan samassa kohdassa. Muuttuuko kentän voimakkuus?
@@ -41,7 +41,7 @@ Ei muutu. Voima kaksinkertaistuu, mutta $E = F : q$ pysyy samana, koska varaus k
 ### Kenttäviivat
 Kenttää havainnollistetaan **kenttäviivoilla**. Kenttäviivan suunta kussakin kohdassa on kentän suunta, eli nuoli näyttää, mihin suuntaan positiiviseen varaukseen kohdistuva voima osoittaa. Kenttäviivat lähtevät positiivisista varauksista ja päättyvät negatiivisiin varauksiin. Viiva voi myös jatkua tarkasteltavan alueen ulkopuolelle, jopa äärettömän kauas, tai tulla sieltä. Missä viivat ovat tiheässä, kenttä on voimakas, ja missä ne ovat harvassa, kenttä on heikko. Kaksi kenttäviivaa ei koskaan leikkaa toisiaan, koska kentällä on jokaisessa kohdassa vain yksi suunta. Kenttäviiva ei ole varauksen rata: se näyttää voiman suunnan, ei sitä, mihin suuntaan varaus liikkuu.
 
-Pistevarauksen kenttäviivat ovat säteittäisiä suoria, ja ne harvenevat kauempana varauksesta, koska kenttä heikkenee etäisyyden kasvaessa kuten Coulombin laki kertoo. Kahden erimerkkisen varauksen kenttäviivat kaartuvat positiivisesta varauksesta negatiiviseen.
+Pistevarauksen kenttäviivat ovat säteittäisiä suoria, ja ne harvenevat kauempana varauksesta, koska kenttä heikkenee etäisyyden kasvaessa, kuten Coulombin laki kertoo. Kahden erimerkkisen varauksen kenttäviivat kaartuvat positiivisesta varauksesta negatiiviseen.
 
 <svg data-fig="lines" viewBox="0 0 600 340" role="img" aria-label="Kaksi kenttäviivakuvaa vierekkäin, kaavakuva. Vasemmalla positiivinen pistevaraus, josta lähtee tasaisesti joka suuntaan kaksitoista vihreää suoraa kenttäviivaa nuolet ulospäin; viivat harvenevat kauempana varauksesta. Oikealla positiivinen ja yhtä suuri negatiivinen varaus vierekkäin. Kenttäviivat lähtevät positiivisesta varauksesta ja kaartuvat negatiiviseen varaukseen; viivat ovat tiheimmillään varausten lähellä ja niiden välissä. Viivat eivät leikkaa toisiaan. Kuvan reunaan katkeavat viivat jatkuvat kuvan ulkopuolella, ja negatiiviseen varaukseen tulee yhtä monta viivaa kuin positiivisesta lähtee." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-11-lines.webp" x="0" y="0" width="600" height="347.5" preserveAspectRatio="none"/>
@@ -78,7 +78,7 @@ Homogeenisen kentän voimakkuuden voi laskea levyjen välisestä jännitteestä.
 ```kaavat
 jännite homogeenisessa sähkökentässä :: E = \frac{U}{d}
 ```
-missä $E$ on sähkökentän voimakkuus ($\text{V/m}$), $U$ levyjen välinen jännite ($\text{V}$) ja $d$ levyjen välinen etäisyys ($\text{m}$). Tunnus $E$ on tästä luvusta alkaen sähkökentän voimakkuus ($\text{V/m}$), ei lähdejännite. Yksiköt $\text{V/m}$ ja $\text{N/C}$ ovat sama yksikkö, sillä $1\,\text{V/m} = 1\,\tfrac{\text{J}}{\text{C} \cdot \text{m}} = 1\,\tfrac{\text{N} \cdot \text{m}}{\text{C} \cdot \text{m}} = 1\,\text{N/C}$. Esimerkiksi jännite $2{,}0\,\text{kV}$ levyjen välillä $4{,}0\,\text{cm}$ antaa kentän $2000\,\text{V} : 0{,}040\,\text{m} = 5{,}0 \cdot 10^{4}\,\text{V/m}$.
+missä $E$ on sähkökentän voimakkuus ($\text{V/m}$), $U$ levyjen välinen jännite ($\text{V}$) ja $d$ levyjen välinen etäisyys ($\text{m}$). Tunnus $E$ on tästä luvusta alkaen sähkökentän voimakkuus ($\text{V/m}$), ei lähdejännite. Yksiköt $\text{V/m}$ ja $\text{N/C}$ ovat sama yksikkö, sillä $1\,\text{V/m} = 1\,\tfrac{\text{J}}{\text{C} \cdot \text{m}} = 1\,\tfrac{\text{N} \cdot \text{m}}{\text{C} \cdot \text{m}} = 1\,\text{N/C}$. Esimerkiksi kun levyjen välinen jännite on $2{,}0\,\text{kV}$ ja etäisyys $4{,}0\,\text{cm}$, sähkökentän voimakkuus on $2000\,\text{V} : 0{,}040\,\text{m} = 5{,}0 \cdot 10^{4}\,\text{V/m}$.
 
 ```pysahdy
 Levyjen välinen jännite on $600\,\text{V}$ ja etäisyys $3{,}0\,\text{cm}$. Kuinka voimakas kenttä levyjen välissä on?

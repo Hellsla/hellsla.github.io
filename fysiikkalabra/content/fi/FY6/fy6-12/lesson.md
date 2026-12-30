@@ -131,7 +131,7 @@ Kun negatiivinen levy on nollakohta, homogeenisen kentän potentiaali on
 ```latex
 V = Ex
 ```
-missä $E$ on kentänvoimakkuus ($\text{V/m}$) ja $x$ kohdan etäisyys negatiivisesta levystä ($\text{m}$). Kuvaaja $(x, V)$ on suora, jonka kulmakerroin on kentänvoimakkuus. Kuvan levyjen välissä potentiaali muuttuu $100\,\text{V}$ matkalla $2{,}0\,\text{cm}$, joten $E = 100\,\text{V} : 0{,}020\,\text{m} = 5000\,\text{V/m}$.
+missä $E$ on sähkökentän voimakkuus ($\text{V/m}$) ja $x$ kohdan etäisyys negatiivisesta levystä ($\text{m}$). Kuvaaja $(x, V)$ on suora, jonka kulmakerroin on sähkökentän voimakkuus. Kuvan levyjen välissä potentiaali muuttuu $100\,\text{V}$ matkalla $2{,}0\,\text{cm}$, joten $E = 100\,\text{V} : 0{,}020\,\text{m} = 5000\,\text{V/m}$.
 
 <svg data-fig="vx-graph" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: potentiaali V volteissa etäisyyden x funktiona senttimetreinä, kun x mitataan negatiivisesta levystä, jonka potentiaali on nolla. Levyjen väli on 4,0 cm ja jännite 200 V. Kuvaaja on origon kautta kulkeva nouseva suora, joka päättyy positiivisen levyn kohdalle pisteeseen (4,0 cm; 200 V). Kulmakerroinkolmio näyttää, että kahden senttimetrin matkalla potentiaali muuttuu 100 V, joten kentänvoimakkuus on 5000 V/m." style="max-width:100%;font-size:24px">
   <line x1="186.5" y1="280" x2="186.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -178,7 +178,7 @@ Kun vain sähköinen voima tekee työtä, liike-energian ja potentiaalienergian 
 ```latex
 \frac{1}{2}mv^2 = |q|U
 ```
-missä $m$ on hiukkasen massa ($\text{kg}$), $v$ sen nopeus ($\text{m/s}$) ja $|q|$ varauksen suuruus ($\text{C}$). Tässä $U$ on potentiaalieron suuruus eli positiivinen luku, toisin kuin etumerkillinen $U_{AB}$. Lauseke $\tfrac{1}{2}mv^2$ pätee, kun nopeus on paljon pienempi kuin valon nopeus. Painovoima jätetään huomiotta: esimerkiksi protonin paino on kuvan kentässä kymmeniä miljardeja kertoja pienempi kuin sähköinen voima. Hiukkasen energian yksikkö elektronivoltti on
+missä $m$ on hiukkasen massa ($\text{kg}$), $v$ sen nopeus ($\text{m/s}$) ja $|q|$ varauksen suuruus ($\text{C}$). Tässä $U$ on potentiaalieron suuruus eli positiivinen luku, toisin kuin etumerkillinen $U_{AB}$. Lauseke $\tfrac{1}{2}mv^2$ pätee, kun nopeus on paljon pienempi kuin valon nopeus. Painovoima jätetään huomiotta: esimerkiksi sähköinen voima on kuvan kentässä yli kymmenmiljardikertainen protonin painoon verrattuna. Hiukkasen energian yksikkö elektronivoltti on
 ```latex
 1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}
 ```

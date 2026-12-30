@@ -92,7 +92,7 @@
       "id": "fy6-16-L1-08",
       "level": 1,
       "core": true,
-      "text": "Latauskaapelin johtimien yhteenlaskettu resistanssi on $0{,}25\\,\\Omega$ ja latausvirta $16\\,\\text{A}$. Kuinka suuri teho muuttuu kaapelissa sisäenergiaksi eli lämmittää kaapelia? Vastaa watteina.",
+      "text": "Latauskaapelin johtimien yhteenlaskettu resistanssi on $0{,}25\\,\\Omega$ ja latausvirta $16\\,\\text{A}$. Kuinka suurella teholla sähköenergiaa muuttuu kaapelin sisäenergiaksi? Vastaa watteina.",
       "answer": 64.0,
       "unit": "W",
       "tolerance": 0.02,
@@ -270,7 +270,7 @@
       "choices": [
         {
           "text": "noin $5{,}1\\,\\text{h}$",
-          "feedback": "Tulos syntyy, kun teho lasketaan kolmivaiheisen laitteen kaavalla $P = 3UI$. Tavallinen pistorasia on yksivaiheinen, joten teho on $P = UI = 1{,}84\\,\\text{kW}$ ja latausaika kolme kertaa pidempi."
+          "feedback": "Tulos syntyy, kun teho lasketaan kolmivaiheisen laitteen kaavalla $P = 3UI$. Tavallinen pistorasia on yksivaiheinen, joten teho on $P = UI = 1{,}84\\,\\text{kW}$ ja latausaika kolminkertainen tähän verrattuna."
         },
         {
           "text": "noin $11\\,\\text{h}$",
@@ -304,7 +304,7 @@
     {
       "id": "fy6-16-L3-01",
       "level": 3,
-      "text": "Perhe lataa autonsa akkuun vuodessa yhteensä $3000\\,\\text{kWh}$. Latauskaapelilla tavallisesta pistorasiasta latauksen hyötysuhde on $82\\,\\%$, latausasemalla $92\\,\\%$. Sähkö maksaa siirtoineen $15\\,\\text{snt/kWh}$. Kuinka paljon perhe säästää vuodessa, jos se lataa aina latausasemalla? Vastaa euroina.",
+      "text": "Perhe lataa autonsa akkuun vuodessa yhteensä $3000\\,\\text{kWh}$. Kun auto ladataan latauskaapelilla tavallisesta pistorasiasta, latauksen hyötysuhde on $82\\,\\%$. Latausasemalla se on $92\\,\\%$. Sähkö maksaa siirtoineen $15\\,\\text{snt/kWh}$. Kuinka paljon perhe säästää vuodessa, jos se lataa aina latausasemalla? Vastaa euroina.",
       "answer": 59.650053,
       "unit": "€",
       "tolerance": 0.02,
@@ -339,7 +339,7 @@
     {
       "id": "fy6-16-L3-04",
       "level": 3,
-      "text": "Perhe harkitsee bensiiniauton vaihtamista sähköautoon. Taulukossa on perheen ajamat kuukausimatkat viime vuonna (esimerkkiaineisto).\n\nSähköauto kuluttaa akusta $16{,}0\\,\\text{kWh}$ sadalla kilometrillä, ja latauksen hyötysuhde on $90{,}0\\,\\%$. Kotilatauksen hinta on siirtoineen $15\\,\\text{snt/kWh}$. Bensiiniauto kuluttaa $6{,}50\\,\\textsf{l}$ sadalla kilometrillä, ja bensiinin hinta on $1{,}85\\,\\text{€/}\\textsf{l}$ (esimerkkihinta).\n\na) Laske perheen vuosittainen ajomatka taulukosta.\n\nb) Kuinka paljon enemmän bensiiniauton käyttökustannukset ovat vuodessa kuin sähköauton kotilatauksella?\n\nc) Olisiko sähköauto edelleen edullisempi, jos kaikki lataus tehtäisiin julkisella pikalatauksella hintaan $0{,}45\\,\\text{€/kWh}$? Perustele laskemalla.\n\nVastauskenttään tulee kohdan b) tulos euroina.",
+      "text": "Perhe harkitsee bensiiniauton vaihtamista sähköautoon. Taulukossa on perheen ajamat kuukausimatkat viime vuonna (esimerkkiaineisto).\n\nSähköauto kuluttaa akusta $16{,}0\\,\\text{kWh}$ sadalla kilometrillä, ja latauksen hyötysuhde on $90{,}0\\,\\%$. Kotilatauksen hinta on siirtoineen $15\\,\\text{snt/kWh}$. Bensiiniauto kuluttaa $6{,}50\\,\\textsf{l}$ sadalla kilometrillä, ja bensiinin hinta on $1{,}85\\,\\text{€/}\\textsf{l}$ (esimerkkihinta).\n\na) Laske perheen vuosittainen ajomatka taulukosta.\n\nb) Kuinka paljon suuremmat bensiiniauton käyttökustannukset ovat vuodessa kuin kotona ladattavan sähköauton?\n\nc) Olisiko sähköauto edelleen edullisempi, jos kaikki lataus tehtäisiin julkisella pikalatauksella hintaan $0{,}45\\,\\text{€/kWh}$? Perustele laskemalla.\n\nVastauskenttään tulee kohdan b) tulos euroina.",
       "kind": [
         "data",
         "model"
@@ -398,7 +398,7 @@
     {
       "id": "fy6-16-L3-05",
       "level": 3,
-      "text": "Omakotitalon pääsulakkeet ovat $3 \\cdot 25\\,\\text{A}$. Illan ruuhka-aikaan päällä ovat kiuas $6{,}0\\,\\text{kW}$, uuni ja liesi yhteensä $3{,}3\\,\\text{kW}$, astianpesukone $1{,}8\\,\\text{kW}$ sekä valaistus ja viihde-elektroniikka $0{,}90\\,\\text{kW}$ (esimerkkiaineisto). Oletetaan, että nämä kuormat jakautuvat tasan kolmelle vaiheelle. Vaihejännite on $230\\,\\text{V}$.\n\nPerhe asentaa yksivaiheisen latausaseman yhteen vaiheeseen. Asema on $30\\,\\text{m}$ pitkän kaapelin päässä, ja kaapelin kuparijohtimien poikkipinta-ala on $2{,}5\\,\\text{mm}^2$. Virta kulkee asemalle vaihejohdinta ja palaa nollajohdinta pitkin. Kuparin resistiivisyys on $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$.\n\na) Laske talon kuormien yhteinen virta yhdessä vaihejohtimessa.\n\nb) Kuinka suuren latausvirran asemalle saa enintään antaa ruuhka-aikaan sillä vaiheella, johon se on kytketty?\n\nc) Laske kaapelin lämpenemisteho tällä virralla ja virralla $16\\,\\text{A}$. Perustele laskun avulla, miksi latausvirtaa kannattaa rajoittaa illalla.\n\nVastauskenttään tulee kohdan b) tulos ampeereina.",
+      "text": "Omakotitalon pääsulakkeet ovat $3 \\cdot 25\\,\\text{A}$. Illan ruuhka-aikaan päällä ovat kiuas $6{,}0\\,\\text{kW}$, uuni ja liesi yhteensä $3{,}3\\,\\text{kW}$, astianpesukone $1{,}8\\,\\text{kW}$ sekä valaistus ja viihde-elektroniikka $0{,}90\\,\\text{kW}$ (esimerkkiaineisto). Oletetaan, että nämä kuormat jakautuvat tasan kolmelle vaiheelle. Vaihejännite on $230\\,\\text{V}$.\n\nPerhe asentaa yksivaiheisen latausaseman yhteen vaiheeseen. Asema on $30\\,\\text{m}$ pitkän kaapelin päässä, ja kaapelin kuparijohtimien poikkipinta-ala on $2{,}5\\,\\text{mm}^2$. Virta kulkee asemalle vaihejohdinta ja palaa nollajohdinta pitkin. Kuparin resistiivisyys on $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$.\n\na) Laske talon kuormien yhteinen virta yhdessä vaihejohtimessa.\n\nb) Kuinka suuren virran asema saa enintään ottaa ruuhka-aikaan siitä vaiheesta, johon se on kytketty?\n\nc) Laske kaapelin lämpenemisteho tällä virralla ja virralla $16\\,\\text{A}$. Perustele laskun avulla, miksi latausvirtaa kannattaa rajoittaa illalla.\n\nVastauskenttään tulee kohdan b) tulos ampeereina.",
       "kind": [
         "model",
         "reasoning"

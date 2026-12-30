@@ -467,7 +467,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavaan $R = \\tfrac{U - U_\\text{D}}{I}$. Palaa sitten alun kysymykseen. Miksi LED syttyy vain toisin päin kytkettynä, miksi sen virtaa pitää rajoittaa, ja miten etuvastus sen tekee?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavaan $R = \\tfrac{U - U_\\text{D}}{I}$. Palaa sitten alun kysymykseen. Miksi LED syttyy vain oikein päin kytkettynä, miksi sen virtaa pitää rajoittaa, ja miten etuvastus sen tekee?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

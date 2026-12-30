@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Virtapiirissä on usein useampi kuin yksi vastus tai lamppu. Kaksi vastusta voidaan kytkeä paristoon kahdella tavalla: peräkkäin samaan silmukkaan eli sarjaan tai eri haaroihin samojen kahden pisteen väliin eli rinnan. Kytkentätapa ratkaisee, miten virta ja jännite jakautuvat vastusten kesken ja kuinka suuri virta paristosta lähtee. Tässä luvussa paristo on ihanteellinen eli sen napojen välinen jännite ei riipu virrasta, ja johtimien resistanssi jätetään huomiotta.
+Virtapiirissä on usein useampi kuin yksi vastus tai lamppu. Kaksi vastusta voidaan kytkeä paristoon kahdella tavalla: peräkkäin samaan silmukkaan eli sarjaan tai eri haaroihin samojen kahden pisteen väliin eli rinnan. Kytkentätapa ratkaisee, miten virta ja jännite jakautuvat vastusten kesken ja kuinka suuri virta paristosta lähtee. Tässä luvussa paristo on ideaalinen eli sen napojen välinen jännite ei riipu virrasta, ja johtimien resistanssi jätetään huomiotta.
 
 ### Sarjaankytkentä
 Sarjaankytkennässä vastukset ovat peräkkäin, ja varauksilla on vain yksi kulkureitti. Siksi sama virta $I$ kulkee jokaisen vastuksen läpi. Virta ei kulu vastuksessa: varausta ei katoa eikä kasaannu mihinkään piirin kohtaan. Vastuksen jännite kertoo, kuinka paljon sähköenergiaa muuttuu siinä vastuksen sisäenergiaksi kutakin kulkenutta varausyksikköä kohti. Sisäenergia siirtyy lämpönä ympäristöön. Pariston jännite jakautuu vastusten kesken, $U = U_1 + U_2$. Ohmin lain mukaan $U_1 = R_1 I$ ja $U_2 = R_2 I$, joten suuremman resistanssin yli on suurempi jännite.
@@ -74,7 +74,7 @@ Uusi rinnakkainen haara ei muuta muiden haarojen virtoja, koska niiden jännite 
 <figure class="unit-photo"><img src="pics/fy6/christmas-lights.webp" alt="Omakotitalo illalla. Räystäällä, puussa ja pihalla palaa satoja pieniä valoja."><figcaption>Jouluvaloja omakotitalon pihalla. Pitkässä valosarjassa on kymmeniä lamppuja, ja kytkentätapa ratkaisee, mitä tapahtuu, kun yksi niistä rikkoutuu.</figcaption></figure>
 
 ### Kokonaisresistanssi
-Vastusten kytkentä voidaan korvata yhdellä vastuksella, josta paristo antaa saman virran. Tämän vastuksen resistanssi on kytkennän kokonaisresistanssi $R$: sille pätee $U = RI$, missä $I$ on paristosta lähtevä virta. Sarjaankytkennässä varaukset kulkevat jokaisen vastuksen läpi, joten kokonaisresistanssi on suurempi kuin yksikään vastuksista. Rinnankytkennässä jokainen haara on uusi kulkureitti, joten kokonaisresistanssi on pienempi kuin pienin haarojen resistansseista.
+Vastusten kytkentä voidaan korvata yhdellä vastuksella niin, että paristosta lähtevä virta pysyy samana. Tämän vastuksen resistanssi on kytkennän kokonaisresistanssi $R$: sille pätee $U = RI$, missä $I$ on paristosta lähtevä virta. Sarjaankytkennässä varaukset kulkevat jokaisen vastuksen läpi, joten kokonaisresistanssi on suurempi kuin yksikään vastuksista. Rinnankytkennässä jokainen haara on uusi kulkureitti, joten kokonaisresistanssi on pienempi kuin pienin haarojen resistansseista.
 
 ```pysahdy
 Vastukset $10\,\Omega$ ja $1000\,\Omega$ kytketään rinnan. Onko kokonaisresistanssi suurempi vai pienempi kuin $10\,\Omega$?
@@ -216,7 +216,7 @@ Kaavan $R = \tfrac{R_1 R_2}{R_1 + R_2}$ mukaan $R = \tfrac{12\,\Omega \cdot 4{,}
 ```
 
 ### Sekakytkentä
-Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu etenee vaiheittain, sisältä ulospäin: korvataan kerrallaan yksi selvästi sarjaan tai rinnan kytketty osa yhdellä vastuksella (kaikki piirit eivät yksinkertaistu näin). Alla olevassa kytkennässä:
+Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu etenee vaiheittain, sisältä ulospäin: korvataan kerrallaan yksi selvästi sarjaan tai rinnan kytketty osa yhdellä vastuksella (kaikki piirit eivät yksinkertaistu näin). Kuvan kytkennässä ratkaisun vaiheet ovat:
 
 1. Korvaa rinnakkaiset vastukset $R_2$ ja $R_3$ yhdellä vastuksella $R_{23}$ rinnankytkennän kaavalla.
 2. Vastus $R_1$ on sarjassa sen kanssa, joten kokonaisresistanssi on $R = R_1 + R_{23}$.
@@ -242,7 +242,7 @@ Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu 
 </svg>
 
 ## Esimerkki
-Vastus $R_1 = 60\,\Omega$ on kytketty sarjaan kahden rinnakkaisen vastuksen, $R_2 = 90\,\Omega$ ja $R_3 = 45\,\Omega$, kanssa. Kytkentä on $9{,}0\,\text{V}$:n paristossa. Kuinka suuri virta paristosta lähtee ja kuinka suuri virta kulkee vastuksen $R_2$ läpi? Paristoa pidetään ihanteellisena, ja johtimien resistanssi jätetään huomiotta.
+Vastus $R_1 = 60\,\Omega$ on kytketty sarjaan kahden rinnakkaisen vastuksen, $R_2 = 90\,\Omega$ ja $R_3 = 45\,\Omega$, kanssa. Kytkentä on liitetty $9{,}0\,\text{V}$:n paristoon. Kuinka suuri virta paristosta lähtee ja kuinka suuri virta kulkee vastuksen $R_2$ läpi? Paristoa pidetään ideaalisena, ja johtimien resistanssi jätetään huomiotta.
 
 <!-- vaihe -->
 
@@ -296,7 +296,7 @@ I_2 &= \frac{3{,}0\,\text{V}}{90\,\Omega} \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Vastuksen $R_3$ läpi kulkee virta $3{,}0\,\text{V} : 45\,\Omega = 0{,}067\,\text{A}$, ja $0{,}033\,\text{A} + 0{,}067\,\text{A} = 0{,}10\,\text{A}$ eli haaravirrat summautuvat paristosta lähtevän virran suuruisiksi.
+**Järkevyys.** Vastuksen $R_3$ läpi kulkee virta $3{,}0\,\text{V} : 45\,\Omega = 0{,}067\,\text{A}$, ja $0{,}033\,\text{A} + 0{,}067\,\text{A} = 0{,}10\,\text{A}$ eli haaravirtojen summa on yhtä suuri kuin paristosta lähtevä virta.
 
 Vastuksen $R_1$ yli on jännite $U_1 = R_1 I = 6{,}0\,\text{V}$. Yhdessä jännitteen $U_{23} = 3{,}0\,\text{V}$ kanssa se antaa pariston jännitteen $9{,}0\,\text{V}$.
 
