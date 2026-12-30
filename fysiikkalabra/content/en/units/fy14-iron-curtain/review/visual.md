@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e2a4d8a70739a3af
+CONTENT-HASH: 83d18009b5762787
 
 ## Blocking
 - none
@@ -8,9 +8,9 @@ CONTENT-HASH: e2a4d8a70739a3af
 - none
 
 ## Checked
-- Delta review of this change only (work queue 117.2): the answer field unit label changed from LaTeX to plain text ("· 10⁶ K"). Not a full review.
-- Built page preview/en/fy14-iron-curtain.html; the supplied 390 and 1280 px captures of the changed task opened, plus my own 2x close-ups of the field at both widths.
-- Label matches the prompt's unit, no clipping or wrapping, sits between field and button; no horizontal overflow or KaTeX error.
+- Delta review of one number in the temperature task's solution ("15" to "15.7 million kelvin"), not a full review.
+- Opened: stage-sovella-390-2 (Reasonableness at readable size), contact-1, contact-2.
+- LaTeX renders, no overflow; "nearly as hot as the Sun's core" (11.6 against 15.7) still reads sensibly.
 
 ## Scores (delta; unchanged content not re-judged)
-illustrations 4 · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English wording) 4 · accessibility 4

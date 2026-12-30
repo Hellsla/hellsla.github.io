@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 579d80655ff4ade3
+CONTENT-HASH: ab54be25964658bb
 
 ## Blocking
 
 ## Polish
+- inquiry.json (Prediction 2, prompt) — the bare observation "almost all galaxies recede" does not by itself rule out the centre option, which its feedback rejects because the Big Bang was not an explosion at one point; the old prompt had the same limit — asking which explanation agrees with the present understanding of the universe would make the choice exact.
 
 ## Checked
-- batch delta review: the diff only (option feedback, reflection model answer, graph solution, helium sentence and summary line). 18 000 : 250 = 72,0 (km/s)/Mpc and 1/H₀ = 13,6 billion years recomputed; the 25 % / 75 % shares are now said of ordinary (baryonic) matter, which is right, in both theory and summary; "Suora verrannollisuus" removes the reading as relativity; the changed prediction still has exactly one correct option and every feedback is right. Hash the same at the start and the end.
+- batch delta review: Prediction 2 prompt and gravity option; both claims right (almost all, not all, galaxies recede; repulsion by gravity is wrong at any distance), one option marked correct, every feedback still answers its option, and it agrees with the Theory part on expansion.

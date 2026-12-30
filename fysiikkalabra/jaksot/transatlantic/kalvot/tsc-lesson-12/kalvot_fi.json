@@ -1,0 +1,356 @@
+{
+ "title": "Insinöörilabra III: parantaminen",
+ "page": "../transatlantic-lesson-12.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 12",
+   "fig": "kalvo/title",
+   "keys": [
+    "Testaa, lue **näyttö**, muuta, testaa uudelleen",
+    "Muuta **yhtä** asiaa",
+    "Näytä tulos **ennen ja jälkeen**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Miten parannamme ratkaisuamme?",
+   "left": [
+    {
+     "fig": "kalvo/versions",
+     "f": false
+    },
+    {
+     "p": "Tänään tiiminne tekee oppituntien 7 ja 8 prototyypistä **version** 2.",
+     "f": false
+    },
+    {
+     "p": "Mistä tiedätte, että se on parempi? **Näytöstä** ja palautteesta.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "loop",
+   "title": "Parannussilmukka",
+   "left": [
+    {
+     "fig": "kalvo/loop",
+     "f": false
+    },
+    {
+     "p": "Yksi silmukan kierros on **iteraatio**. Prototyypin jokainen vaihe on versio.",
+     "f": false
+    },
+    {
+     "p": "Versio 1 on oppitunnilla 7 rakentamanne. Tänään teette version 2.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "feedback",
+   "title": "Mitä palautetta voit käyttää?",
+   "left": [
+    {
+     "fig": "kalvo/bubbles",
+     "f": false
+    },
+    {
+     "p": "Mitä teet kullekin näistä neljästä **palautteesta**?",
+     "f": false
+    },
+    {
+     "p": "Vesi: tarkista suunnitelma. Kansi: kirjaa **heikkous**. ”Looks bad”: kysy, mitä he näkivät. Akku: testaa sitä yhtenä muutoksena.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "list",
+   "title": "Listaa heikkoudet",
+   "left": [
+    {
+     "p": "Kirjaa kaksi–viisi heikkoutta ja jokaiselle näyttö: mittaustulos, vika tai kysymys.",
+     "f": false
+    },
+    {
+     "p": "Valitse se, josta on näyttöä, joka on **käyttäjälle** tärkein ja jonka voi muuttaa tänään.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/weak",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "two",
+   "title": "Kaksi muutosta kerralla?",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "Lisäät paksumman eristeen ja samalla uuden kannen. Kuppi pysyy lämpimänä kauemmin. Kumpi muutos sen teki?",
+     "f": false
+    },
+    {
+     "p": "Sitä ei voi tietää. Muuta yhtä asiaa kerrallaan.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Valitse yksi muutos ja ennusta",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "”I predict that version 2 will [result], because [reason]. The mean [quantity] will be about [value with unit].”",
+     "f": false
+    },
+    {
+     "p": "Nimeä myös **kompromissi**: paksumpi seinä pitää kupin lämpimänä kauemmin, mutta painaa enemmän.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Turvallisuus ensin",
+   "left": [
+    {
+     "list": [
+      "USB tai paristot, enintään $5\\,\\text{V}$. Ei koskaan verkkovirtaa.",
+      "Irrota virta ennen kuin vaihdat johtoa tai osaa.",
+      "Leikkaa, poraa ja liimaa vain opettajan ohjeiden mukaan. Ei juottamista eikä kuumailmapistoolia.",
+      "Vain lämmintä vettä, ei kiehuvaa. Kuumenee, haisee tai savuaa: irrota ja kerro."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "teoria",
+   "id": "same",
+   "title": "Testaa versio 2 samalla tavalla",
+   "left": [
+    {
+     "fig": "kalvo/same",
+     "f": false
+    },
+    {
+     "p": "Sama suunnitelma, sama mittari, samat asiat vakioina, vähintään viisi mittauskertaa.",
+     "f": false
+    },
+    {
+     "p": "Ovatko olosuhteet muuttuneet oppitunnista 8? Testaa silloin myös versio 1 uudelleen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "change",
+   "title": "Keskiarvon muutos",
+   "left": [
+    {
+     "p": "$$\\Delta x=x_\\text{jälkeen}-x_\\text{ennen}$$",
+     "f": false
+    },
+    {
+     "p": "Suhteellinen muutos:",
+     "f": false
+    },
+    {
+     "p": "$$\\frac{\\Delta x}{x_\\text{ennen}}\\cdot100\\,\\%$$",
+     "f": false
+    },
+    {
+     "p": "Keskiarvot $15{,}0\\,\\text{s}$ ja $13{,}0\\,\\text{s}$. Mikä on $\\Delta x$?",
+     "f": false
+    },
+    {
+     "p": "$\\Delta x=-2{,}0\\,\\text{s}$ eli $-13\\,\\%$. Lyhyempi aika tarkoittaa nopeampaa.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "tulkitse",
+   "id": "graph",
+   "title": "Auttoiko muutos?",
+   "left": [
+    {
+     "fig": "kalvo/ba",
+     "f": false
+    },
+    {
+     "p": "Viisi mittaustulosta ennen ja jälkeen. Kummassa kuvassa voit sanoa, että muutos auttoi?",
+     "f": false
+    },
+    {
+     "p": "A: muutos on suurempi kuin kumpikin **vaihteluväli**. B: pienempi, joten testi ei kerro.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "decide",
+   "title": "Näin päätät",
+   "left": [
+    {
+     "list": [
+      "Muutos suurempi kuin kumpikin vaihteluväli ja toivottuun suuntaan: se todennäköisesti auttoi.",
+      "Pienempi kuin yksi tai molemmat: et voi sanoa.",
+      "Tee silloin muutos suuremmaksi tai selvitä, miksi tulokset hajoavat.",
+      "Tulos on sekin, ettei muutos auttanut. Kirjaa se."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "table",
+   "title": "Ennen ja jälkeen -taulukko",
+   "left": [
+    {
+     "fig": "kalvo/table",
+     "f": false
+    },
+    {
+     "p": "Täytä samat rivit versiolle 1 ja versiolle 2. Kirjaa yksiköt.",
+     "f": false
+    },
+    {
+     "p": "Lisää, kuka hyötyy ja mikä huononi. Päätä sitten: auttoiko se?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "share",
+   "title": "Jaa ja kysy",
+   "left": [
+    {
+     "fig": "kalvo/camera",
+     "f": false
+    },
+    {
+     "p": "Näytä versio 2 ja taulukko. ”We noticed … . Could you tell us … ?”",
+     "f": false
+    },
+    {
+     "p": "Kuvat vain esineistä, ei ihmisistä. Opettaja jakaa ne.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Miksi muuttaa vain yhtä asiaa?",
+      "Keskiarvot $20{,}1\\,\\text{s}$ ja $19{,}3\\,\\text{s}$, vaihteluvälit $0{,}6$ ja $0{,}5\\,\\text{s}$. Lyhyempi on parempi. Auttoiko?",
+      "Kumppani kirjoittaa ”Your design is bad”. Mitä teet?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Vain yksi syy. $-0{,}8\\,\\text{s}$: todennäköisesti kyllä. Kysy, mitä he näkivät.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch2",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Tehtäväpäiväkirjan merkintä",
+   "left": [
+    {
+     "list": [
+      "Heikkous, muutos ja näyttö sanalla ”because”.",
+      "Kummankin version keskiarvo ja vaihteluväli sekä muutos yksikköineen.",
+      "Auttoiko se käyttäjää, mitä se maksoi ja mitä seuraavaksi?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

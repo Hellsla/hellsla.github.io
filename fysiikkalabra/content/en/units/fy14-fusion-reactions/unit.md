@@ -159,7 +159,7 @@ A power plant cannot simply copy the Sun:
 | | Sun's core | ITER (plan) |
 | --- | --- | --- |
 | fuel | protons | D and T |
-| how hot | $1.6 \cdot 10^{7}\ \text{K}$ | $1.5 \cdot 10^{8}\ \text{K}$ |
+| how hot | $1.57 \cdot 10^{7}\ \text{K}$ | $1.5 \cdot 10^{8}\ \text{K}$ |
 | density | $150\ \text{g/cm}^3$ | $4 \cdot 10^{-10}\ \text{g/cm}^3$ |
 | held by | gravity | magnetic fields |
 | power per $\text{m}^3$ | $280\ \text{W}$ | $0.6\ \text{MW}$ |

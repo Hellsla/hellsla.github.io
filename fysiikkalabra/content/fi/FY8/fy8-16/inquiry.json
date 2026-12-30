@@ -92,7 +92,7 @@
         "after": "teoria-osa",
         "pending": "Palaute avautuu, kun olet lukenut Teorian kohdan Maailmankaikkeus laajenee."
       },
-      "prompt": "Lähes kaikki galaksit loittonevat meistä, ja sitä nopeammin, mitä kauempana ne ovat. Mikä selitys sopii havaintoon?",
+      "prompt": "Lähes kaikki galaksit loittonevat meistä. Mikä selitys sopii havaintoon?",
       "choices": [
         {
           "text": "Linnunrata on keskipisteessä, josta alkuräjähdys lähti, ja muut galaksit lentävät siitä poispäin.",
@@ -104,7 +104,7 @@
           "feedback": "Oikein. Kun kaikki etäisyydet kasvavat samassa suhteessa, kaksi kertaa kauempana oleva galaksi siirtyy samassa ajassa kaksi kertaa pidemmän matkan, olipa tarkastelija missä galaksissa tahansa. Laajenemisella ei ole keskipistettä."
         },
         {
-          "text": "Linnunradan painovoima hylkii muita galakseja, ja hylkiminen on sitä suurempi, mitä kauempana ne ovat.",
+          "text": "Linnunradan painovoima hylkii muita galakseja ja työntää niitä poispäin.",
           "feedback": "Painovoima vetää kappaleita toisiaan kohti eikä hylji niitä, ja se heikkenee etäisyyden kasvaessa. Galaksit loittonevat, koska avaruus itse laajenee; painovoima päinvastoin pitää galaksit ja galaksijoukot koossa."
         }
       ]

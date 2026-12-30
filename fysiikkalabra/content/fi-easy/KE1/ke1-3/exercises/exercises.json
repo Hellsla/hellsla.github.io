@@ -1,0 +1,498 @@
+{
+  "level1": [
+    {
+      "id": "ke1-3-L1-01",
+      "level": 1,
+      "text": "Kuinka monta neutronia on atomin $\\ce{^{27}_{13}Al}$ ytimessä?",
+      "answer": 14,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true,
+      "hints": [
+        "Massaluku kertoo protonit ja neutronit yhteensä."
+      ]
+    },
+    {
+      "id": "ke1-3-L1-02",
+      "level": 1,
+      "text": "Atomin ytimessä on kahdeksan protonia ja kahdeksan neutronia. Mikä on sen massaluku?",
+      "answer": 16,
+      "unit": "",
+      "tolerance": 0.02,
+      "core": true
+    },
+    {
+      "id": "ke1-3-L1-03",
+      "level": 1,
+      "text": "Alkuaineiden järjestysluvut ovat: magnesium $12$, alumiini $13$, pii $14$ ja fosfori $15$. Kuvan kuorimalli esittää yhtä näistä alkuaineista. Mikä alkuaine on kyseessä?",
+      "answer": "alumiini",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "alumiini",
+          "feedback": "Oikein: ytimessä on $13$ protonia, ja järjestysluku $13$ on alumiinin.",
+          "correct": true
+        },
+        {
+          "text": "magnesium",
+          "feedback": "Magnesiumin järjestysluku on $12$. Laske protonit kuvan ytimestä."
+        },
+        {
+          "text": "fosfori",
+          "feedback": "Fosforin järjestysluku on $15$. Kuvan ytimessä on $13$ protonia."
+        },
+        {
+          "text": "pii",
+          "feedback": "Piin järjestysluku on $14$. Kuvan ytimessä on $13$ protonia."
+        }
+      ],
+      "figure": "ke1-3/tunnista",
+      "core": true,
+      "kind": [
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-3-L1-04",
+      "level": 1,
+      "text": "Natriumatomin järjestysluku on $11$. Miten sen elektronit jakautuvat kuorille K, L ja M?",
+      "answer": "$2$, $8$, $1$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$2$, $8$, $1$",
+          "feedback": "Oikein: kaksi K-kuorella, kahdeksan L-kuorella ja yksi M-kuorella.",
+          "correct": true
+        },
+        {
+          "text": "$2$, $9$",
+          "feedback": "L-kuorelle mahtuu enintään kahdeksan elektronia."
+        },
+        {
+          "text": "$2$, $8$, $2$",
+          "feedback": "Elektroneja olisi silloin $12$, mutta natriumilla niitä on $11$."
+        },
+        {
+          "text": "$1$, $8$, $2$",
+          "feedback": "K-kuori täyttyy ensin, ja sille mahtuu kaksi elektronia."
+        }
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L1-05",
+      "level": 1,
+      "text": "Kuvassa on erään atomin kuorimalli. Kuinka monta ulkoelektronia atomilla on?",
+      "answer": 5,
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-3/ulko",
+      "hints": [
+        "Ulkoelektronit ovat uloimmalla kuorella."
+      ]
+    },
+    {
+      "id": "ke1-3-L1-06",
+      "level": 1,
+      "text": "Ionissa on $16$ protonia ja $18$ elektronia. Mikä on ionin varaus?",
+      "answer": "$-2$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$-2$",
+          "feedback": "Oikein: elektroneja on kaksi enemmän kuin protoneja.",
+          "correct": true
+        },
+        {
+          "text": "$+2$",
+          "feedback": "Positiivinen varaus syntyy, kun protoneja on enemmän kuin elektroneja. Tässä elektroneja on enemmän."
+        },
+        {
+          "text": "$-18$",
+          "feedback": "Protonit kumoavat $16$ elektronin varauksen. Vain ylimääräiset elektronit näkyvät varauksessa."
+        },
+        {
+          "text": "$0$",
+          "feedback": "Atomi on neutraali vain, kun protoneja ja elektroneja on yhtä monta."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L1-07",
+      "level": 1,
+      "text": "Kuvassa on kolme ydintä. Mitkä kaksi ovat saman alkuaineen isotooppeja?",
+      "answer": "A ja B",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A ja B",
+          "feedback": "Oikein: kummassakin on viisi protonia, mutta neutroneja on eri määrä.",
+          "correct": true
+        },
+        {
+          "text": "A ja C",
+          "feedback": "A:ssa on viisi protonia ja C:ssä kuusi, joten ne ovat eri alkuaineita."
+        },
+        {
+          "text": "B ja C",
+          "feedback": "B:n ja C:n massaluku on sama, mutta protonien määrä on eri. Ne eivät ole saman alkuaineen isotooppeja."
+        }
+      ],
+      "figure": "ke1-3/t-isotoopit",
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L1-08",
+      "level": 1,
+      "text": "Mikä atomin hiukkanen on varaukseton?",
+      "answer": "neutroni",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "neutroni",
+          "feedback": "Oikein: neutronilla ei ole varausta.",
+          "correct": true
+        },
+        {
+          "text": "protoni",
+          "feedback": "Protonilla on positiivinen varaus."
+        },
+        {
+          "text": "elektroni",
+          "feedback": "Elektronilla on negatiivinen varaus."
+        }
+      ],
+      "kind": [
+        "concept"
+      ]
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-3-L2-01",
+      "level": 2,
+      "text": "Alumiiniatomi $\\ce{^{27}_{13}Al}$ muodostaa ionin $\\ce{Al^3+}$. Miten ionin elektronit ovat jakautuneet kuorille?",
+      "answer": "$2$, $8$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$2$, $8$",
+          "feedback": "Oikein: neutraalissa atomissa on $13$ elektronia, ja ionista puuttuu kolme, joten jäljellä on $10$.",
+          "correct": true
+        },
+        {
+          "text": "$2$, $8$, $3$",
+          "feedback": "Tämä on neutraalin alumiiniatomin kuorimalli. Ioni $\\ce{Al^3+}$ on luovuttanut kolme elektronia."
+        },
+        {
+          "text": "$2$, $8$, $6$",
+          "feedback": "Elektroneja olisi $16$. Positiivisessa ionissa elektroneja on vähemmän kuin protoneja."
+        },
+        {
+          "text": "$2$, $8$, $8$",
+          "feedback": "Elektroneja olisi $18$, mutta ionissa niitä on $13 - 3 = 10$."
+        }
+      ],
+      "core": true,
+      "hints": [
+        "Laske ensin elektronien määrä ionissa."
+      ]
+    },
+    {
+      "id": "ke1-3-L2-02",
+      "level": 2,
+      "text": "Kuvassa on neutraalin atomin kuorimalli, ja ytimen neutronien määrä on merkitty kuvaan. Mikä on atomin massaluku?",
+      "answer": 39,
+      "unit": "",
+      "tolerance": 0.02,
+      "figure": "ke1-3/tuntematon",
+      "core": true,
+      "kind": [
+        "reasoning"
+      ],
+      "hints": [
+        "Neutraalissa atomissa protoneja on yhtä monta kuin elektroneja."
+      ]
+    },
+    {
+      "id": "ke1-3-L2-03",
+      "level": 2,
+      "text": "Vertaa isotooppien hiili-12 ja hiili-14 protonien, neutronien ja elektronien lukumääriä. Mikä niissä on samaa ja mikä erilaista?",
+      "answer": "Protoneja ja elektroneja on yhtä monta, neutroneja eri määrä.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L2-04",
+      "level": 2,
+      "text": "Opiskelija on piirtänyt kuvaan magnesiumatomin kuorimallin. Mikä virhe piirroksessa on?",
+      "answer": "L-kuorella on yhdeksän elektronia, mutta sille mahtuu enintään kahdeksan.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "L-kuorella on yhdeksän elektronia, mutta sille mahtuu enintään kahdeksan.",
+          "feedback": "Oikein: oikea jako on $2$, $8$, $2$.",
+          "correct": true
+        },
+        {
+          "text": "Magnesiumilla pitäisi olla vain $11$ elektronia.",
+          "feedback": "Neutraalilla magnesiumatomilla on $12$ elektronia, koska järjestysluku on $12$."
+        },
+        {
+          "text": "K-kuorella pitäisi olla kahdeksan elektronia.",
+          "feedback": "K-kuorelle mahtuu enintään kaksi elektronia."
+        },
+        {
+          "text": "Ytimessä pitäisi olla $24$ protonia.",
+          "feedback": "$24$ on magnesiumin yleisimmän isotoopin massaluku. Protoneja on järjestysluvun verran eli $12$."
+        }
+      ],
+      "figure": "ke1-3/virhe",
+      "kind": [
+        "error"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L2-05",
+      "level": 2,
+      "text": "Liekkikokeessa tutkittiin kolme tunnettua suolaa ja tuntematon näyte X. Mitä näytteestä X voi päätellä kuvan perusteella?",
+      "answer": "Siinä on todennäköisesti litiumia, koska liekin väri on sama kuin litiumkloridilla.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Siinä on todennäköisesti litiumia, koska liekin väri on sama kuin litiumkloridilla.",
+          "feedback": "Oikein: liekin väri on sama kuin litiumkloridilla. Päätelmä koskee näytteen metallia, ja väriarvio on silmämääräinen.",
+          "correct": true
+        },
+        {
+          "text": "Siinä on natriumia, koska natriumin väri näkyy aina.",
+          "feedback": "Näytteen X liekki ei ole keltainen. Natrium värjäisi liekin keltaiseksi."
+        },
+        {
+          "text": "Siinä on kaliumia, koska kaliumin liekki on myös punainen.",
+          "feedback": "Kaliumin liekki on kuvassa vaaleanvioletti, ei punainen."
+        },
+        {
+          "text": "Näytteestä ei voi päätellä mitään, koska liekin väri ei riipu aineesta.",
+          "feedback": "Metallien atomit antavat liekille ominaisia värejä, joten väri antaa vihjeen."
+        }
+      ],
+      "figure": "ke1-3/liekkitulos",
+      "kind": [
+        "data",
+        "experiment"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-3-L2-06",
+      "level": 2,
+      "text": "Taulukossa on neljän hiukkasen protonien, neutronien ja elektronien lukumäärät. Mitkä kaksi ovat saman alkuaineen neutraaleja isotooppeja?",
+      "answer": "A ja B",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A ja B",
+          "feedback": "Oikein: kummassakin on $17$ protonia ja $17$ elektronia, mutta neutroneja on eri määrä.",
+          "correct": true
+        },
+        {
+          "text": "A ja C",
+          "feedback": "C:ssä on $18$ elektronia mutta $17$ protonia, joten se on negatiivinen ioni."
+        },
+        {
+          "text": "B ja D",
+          "feedback": "D:ssä on $18$ protonia, joten se on eri alkuaine kuin B."
+        },
+        {
+          "text": "C ja D",
+          "feedback": "C ja D ovat eri alkuaineita, koska protonien määrä on eri."
+        }
+      ],
+      "kind": [
+        "data"
+      ],
+      "core": true,
+      "data": {
+        "caption": "Hiukkasten lukumäärät (esimerkkiaineisto)",
+        "columns": [
+          "Hiukkanen",
+          "Protonit",
+          "Neutronit",
+          "Elektronit"
+        ],
+        "rows": [
+          [
+            "A",
+            "17",
+            "18",
+            "17"
+          ],
+          [
+            "B",
+            "17",
+            "20",
+            "17"
+          ],
+          [
+            "C",
+            "17",
+            "18",
+            "18"
+          ],
+          [
+            "D",
+            "18",
+            "22",
+            "18"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ke1-3-L2-07",
+      "level": 2,
+      "text": "Kaliumatomin $\\ce{K}$ yhdeksästoista elektroni menee N-kuorelle, vaikka M-kuorelle mahtuisi $18$ elektronia. Selitä, miksi näin käy.",
+      "answer": "Elektroni asettuu kuorelle, jossa sen energia on pienin; kaliumilla se on N-kuorella.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning"
+      ],
+      "core": true
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-3-L3-01",
+      "level": 3,
+      "text": "Elektronikuorimalli on hyödyllinen mutta yksinkertaistettu. Nimeä kaksi asiaa, joita malli ei kuvaa oikein tai ei kerro. Kerro myös, mihin malli silti sopii.",
+      "answer": "Malli ei kerro esimerkiksi elektronien tarkkaa paikkaa eikä energiatasojen hienorakennetta (tarkempaa rakennetta).",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "model",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-3-L3-02",
+      "level": 3,
+      "text": "Opiskelija näki liekkikokeessa vain kirkkaan keltaisen värin. Hän päätteli, että näytteessä ei ole kaliumia. Miksi päätelmä voi olla väärä? Ehdota, miten näytettä voisi tutkia tarkemmin.",
+      "answer": "Natriumin keltainen voi peittää kaliumin värin.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "error",
+        "experiment"
+      ]
+    },
+    {
+      "id": "ke1-3-L3-03",
+      "level": 3,
+      "text": "Boorin atomimassa on jaksollisessa järjestelmässä $10{,}81$. Luonnon boorissa on kahta isotooppia, boori-10:tä ja boori-11:tä. Selitä, miksi atomimassa ei ole kokonaisluku. Arvioi myös, kuinka suuri osa boorin atomeista on boori-11:tä.",
+      "answer": "Atomimassa on isotooppien painotettu keskiarvo (yleisempi isotooppi vaikuttaa enemmän), ja noin neljä viidesosaa atomeista on boori-11:tä.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "concept"
+      ]
+    },
+    {
+      "id": "ke1-3-L3-04",
+      "level": 3,
+      "text": "Kuvaan on piirretty vedyn, heliumin ja natriumin viivaspektrit sekä näytteen X spektri. Mitä alkuaineita näytteessä X on?",
+      "answer": "vetyä ja natriumia",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "vetyä ja natriumia",
+          "feedback": "Oikein: X:n viivat ovat samoissa kohdissa kuin vedyn ja natriumin viivat.",
+          "correct": true
+        },
+        {
+          "text": "vetyä ja heliumia",
+          "feedback": "Heliumin viivoja (esimerkiksi $502\\,\\text{nm}$) ei näy X:n spektrissä."
+        },
+        {
+          "text": "heliumia ja natriumia",
+          "feedback": "Heliumin viivat kohdissa $447$ ja $668\\,\\text{nm}$ puuttuvat X:stä. Natriumin viivan lisäksi X:ssä näkyvät vedyn viivat."
+        },
+        {
+          "text": "vain natriumia",
+          "feedback": "Natriumilla on kuvassa vain yksi viiva, mutta X:ssä on useita."
+        }
+      ],
+      "figure": "ke1-3/spektri",
+      "kind": [
+        "data",
+        "graph"
+      ]
+    },
+    {
+      "id": "ke1-3-L3-05",
+      "level": 3,
+      "text": "Taulukossa on kolmen metallin spektriviivojen aallonpituudet. Siinä on myös kahden metallisuolaliuoksen spektreistä luetut viivat. Mitä metalleja näytteet 1 ja 2 sisältävät? Perustele vastauksesi. Selitä myös, miksi jokaisella alkuaineella on omat viivansa.",
+      "answer": "Näyte 1 sisältää litiumia ja näyte 2 natriumia ja kaliumia.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "data": {
+        "caption": "Spektriviivat (pyöristetyt arvot)",
+        "columns": [
+          "Aine tai näyte",
+          "Viivat (nm)"
+        ],
+        "rows": [
+          [
+            "litium",
+            "610, 671"
+          ],
+          [
+            "natrium",
+            "589"
+          ],
+          [
+            "kalium",
+            "404, 766, 770"
+          ],
+          [
+            "näyte 1",
+            "610, 671"
+          ],
+          [
+            "näyte 2",
+            "404, 589, 766, 770"
+          ]
+        ]
+      }
+    }
+  ]
+}

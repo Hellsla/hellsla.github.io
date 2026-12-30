@@ -76,4 +76,7 @@ a["exit-1"] = h * 1.0e15                                    # f = 1,0e15 Hz: 6,6
 a["exit-1-eV"] = h * 1.0e15 / e                             # 4,1 eV
 a["exit-2-yellow"] = E_eV(590)                              # 2,10 eV < 2,36 eV: brighter yellow frees none
 a["exit-2-blue"] = E_eV(470)                                # 2,64 eV > 2,36 eV: blue light frees electrons
+a["exit-3-E"] = E_eV(350)                                   # calcium (W = 3,20 eV, MAFY), 350 nm: photon 3,54 eV
+a["exit-3-Ek"] = E_eV(350) - 3.20                           # E_k,max = 0,34 eV
+a["exit-3-lam0"] = h * c / (3.20 * e) * 1e9                 # 387,5 nm -> 387 nm
 print(json.dumps({k: round(v, 6) if abs(v) >= 1e-3 else float(f"{v:.6g}") for k, v in a.items()}))

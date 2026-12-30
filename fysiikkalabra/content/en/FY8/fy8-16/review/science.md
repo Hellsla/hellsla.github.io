@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: f1c1fbf63d6ce24c
+CONTENT-HASH: f7e1133143ca289f
 
 ## Blocking
 
 ## Polish
+- inquiry.json (Prediction 2, prompt) — the bare observation "almost all galaxies recede" does not by itself rule out the centre option, which its feedback rejects because the Big Bang was not an explosion at one point; the old prompt had the same limit — asking which explanation agrees with the present understanding of the universe would make the choice exact.
 
 ## Checked
-- batch delta review: option feedback, explain model answer, graph solution (18 000 / 250 = 72.0; 125 Mpc and 9000 km/s agree; 1/H0 = 13.6 billion years), galaxy values 2840/45, 7560/110, 19 030/275 km/s per Mpc near 70, one correct option, and the baryonic-mass wording in the theory and the summary (1 neutron to 7 protons gives 25 % helium by mass). No contradiction with the rest of the lesson. Hash the same at the start and the end.
+- batch delta review: Prediction 2 prompt and gravity option; both claims right (almost all, not all, galaxies recede; repulsion by gravity is wrong at any distance), one option marked correct, every feedback still answers its option, and it agrees with the Theory part on expansion.

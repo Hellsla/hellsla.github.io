@@ -34,12 +34,15 @@
       cv.font = cs.fontWeight + ' ' + size + 'px ' + cs.fontFamily;
       var longest = Math.max.apply(null, [].map.call(s.options, function (o) { return cv.measureText(o.text).width; }));
       var room = s.clientWidth - 2.2 * size;
-      if (longest > room) s.style.fontSize = Math.max(size * room / longest, size * 0.75) + 'px';
+      if (longest > room) s.style.fontSize = Math.max(size * room / longest, size * 0.6) + 'px';          // 0.6 is still over 18 px on a 1920 px slide (117.14)
       /* still too long: the chosen words stand under the select, on as many lines as they need */
       var under = s.nextElementSibling;
       if (under && under.className !== 'chosen') under = null;
       var chosen = s.selectedIndex >= 0 ? s.options[s.selectedIndex].text : '';
-      if (longest * 0.75 > room && !under) { under = document.createElement('small'); under.className = 'chosen'; s.insertAdjacentElement('afterend', under); }
+      var px = parseFloat(getComputedStyle(s).fontSize);
+      var fits = longest * px / size <= s.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - px;   // px: the arrow
+      if (under && fits) { under.remove(); under = null; }
+      if (!fits && !under) { under = document.createElement('small'); under.className = 'chosen'; s.insertAdjacentElement('afterend', under); }
       if (under && under.textContent !== chosen) under.textContent = chosen;
     });
   }

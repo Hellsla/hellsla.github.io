@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f1c1fbf63d6ce24c
+CONTENT-HASH: f7e1133143ca289f
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] simulation card (unchanged part) — two similar closed boxes, "Assumptions of the model and explanation" and "Assumptions of the model" — merge or rename the first.
-- [Minor] for science: inquiry.json solution — "three significant figures, because the line passes through the grid point" treats a graph reading as that precise.
+(none)
 
 ## Checked
-- batch delta review: sim-390, figs 1-13 and 15, fig-row-1280; feedback and solution wording from the diff.
+- batch delta review: own 390 px element captures of the current preview page: Prediction 2 prompt and options; natural wording, maths renders, no clipping, no KaTeX errors, page width 390 px.
