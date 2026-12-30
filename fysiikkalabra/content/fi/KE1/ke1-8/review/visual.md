@@ -1,26 +1,22 @@
 VERDICT: FAIL
-CONTENT-HASH: 7358e273456398ef
+CONTENT-HASH: 57b1a32edc2d4077
 
 ## Blocking
-- [Critical] sim (exp-2/3, sim-1280) — NaCl ions form chains in rows, two unlabelled colours; sucrose is paired circles, while legend says "1 piste" — reads as undissolved strings, doubled amount — scatter particles evenly; sucrose one dot, ions separate with Na⁺/Cl⁻ legend.
-- [Major] fig sarja, mittapullo, sim — round-bottomed flasks, unlike the photo and a real mittapullo — draw the flat base; photo alt "Pyöreäpohjainen" → "Tasapohjainen".
-- [Major] sim canvas — "viiva", "aineen osuus massasta" plain sans, not KaTeX — use `$\text{…}$`.
-- [Major] opening — "toiselle" reads as "the other glass" — "Miten voit kertoa kaverille täsmällisesti, kuinka väkevää liuos on, ilman että kumpikaan teistä maistaa sitä?"
-- [Major] Ydinajatus — "näyte on samanlaista" → "jokaisesta kohdasta otettu näyte on samanlainen."
-- [Major] pred-1 — "Onko … kaksi kertaa … massaprosentti?" → "Onko lasin B liuoksen massaprosentti kaksi kertaa niin suuri kuin lasin A?"
-- [Major] exp-3 — "liuotetaan … 250 ml:aan liuosta" is impossible Finnish — "pulloon liuotetaan $15\,\text{g}$ ainetta ja liuosta tehdään $250\,\textsf{ml}$."
-- [Major] siirto Järkevyys — "0,20-molaarista … 0,15 litraan" (untaught term) — "Litraan liuosta, jonka konsentraatio on $0{,}20\,\text{mol/}\textsf{l}$, tarvittaisiin noin $36\,\text{g}$, joten $0{,}15\,\textsf{l}$:aan noin $5\,\text{g}$."
-- [Major] koti — "$5\,\text{g}$:n erällä ei saada tulosta" is unintelligible — "Siksi näin pienellä vaa'alla ei kannata punnita vain $5\,\text{g}$ sokeria: tulos ei olisi tarkka."
-- [Major] Esimerkit — "Esimerkki 3: Koe 1: sokeriliuos", "Koe 2" clash with Tutki's Koe 1/2 — retitle "Kotikoe: sokeriliuos", "Luokkakoe: arvio väristä".
+- [Major] inquiry.json simulaatio `model` (box Mallin oletukset) — "Näkymiä ei muunneta toisikseen, koska siihen tarvittaisiin liuoksen tiheys." Views are not what gets converted; the sentence is unclear — "Simulaatio ei muunna massaprosenttia konsentraatioksi eikä päinvastoin, koska siihen tarvittaisiin liuoksen tiheys."
+- [Major] inquiry.json `vari` prompt (Esimerkki 4), first sentence — "Luokassa: elintarvikevärin laimennossarja, … lasiastioissa." is a verbless list that repeats Välineet and does not say what is to be found out (stage-sovella, source) — "Tässä kokeessa selvität, mihin kahden tunnetun liuoksen väliin tuntematon näyte kuuluu. Vertaat värejä elintarvikevärin laimennossarjaan."
+- [Major] inquiry.json check-2 solution, Järkevyys (open-tarkista-1280-2) — "Litrassa samaa liuosta olisi $12{,}5$-kertainen määrä eli $0{,}50\,\text{mol}$": the reader cannot tell what is 12.5-fold — "Litra on $12{,}5$ kertaa niin paljon kuin $80\,\textsf{ml}$, joten litrassa olisi sakkaroosia $12{,}5 \cdot 0{,}040\,\text{mol} = 0{,}50\,\text{mol}$, mikä vastaa tulosta."
 
 ## Polish
-- [Minor] exp-2 intro — "kolmella pullolla" → "kolmessa pullossa".
-- [Minor] exp tables — "aineen massa", "liuoksen tilavuus" lack units; add (g), (ml).
-- [Minor] for science: model "ionipari" — ions in water are separate.
+- [Minor] experiment tables (stage-tutki-390-2, exp-3) — columns "aineen massa" and "liuoksen tilavuus" have no unit while the others do — add (g), (ml).
+- [Minor] Esimerkit headings "Esimerkki 3: Kotikoe: sokeriliuos" and "Esimerkki 4: Luokkakoe: …" — double colon — "Sokeriliuos kotikokeena", "Värin arviointi luokassa".
+- [Minor] lesson.md Yleinen virhekäsitys — "Myös suurempi määrä samaa liuosta on yhtä väkevää kuin pieni." — "Samoin suuri määrä samaa liuosta on yhtä väkevää kuin pieni."
+- [Minor] sim flask at 390 px (exp-2, exp-3) — ion dots are tiny and their +/− signs unreadable, so the two ions differ mainly by colour; a larger flask would use the empty canvas above it.
+- [Minor] shared experiment status text (exp captures) — "Säädä aine, anna simulaation pyöriä" does not fit a menu choice in a still simulation — fix in the shared component, not in this lesson.
 
 ## Checked
-- contact-1…5; fig-1…11-390; sim-390, sim-1280 (flask enlarged); exp-2, exp-3-390; example-390-1; stage-tutki-390-2.
-- theory-1280-1…3, intro-1280, open-ennusta, open-tarkista 1–2; mittapullo photo.
+- contact-1…5; fig-1…11-390; top-390, intro-1280, theory-1280-1…3.
+- sim-390, sim-1280; exp-2-390-1, exp-3-390-1; stage-tutki-390-2; example-390-1; stage-sovella-390-2.
+- open-ennusta-1280, open-tarkista-1280-1 and -2.
 
 ## Scores
-illustrations 2 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

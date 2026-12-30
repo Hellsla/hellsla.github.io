@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 348f12a5efe33955
+CONTENT-HASH: 57b1a32edc2d4077
 
 ## Blocking
 
 ## Polish
-- `lesson.md:126`, `lesson.md:452`, `inquiry.json:3` — "Pitoisuus on osuus": massaprosentti on osuus, mutta konsentraatio (mol/l) on ainemäärän ja tilavuuden suhde. Teorian määritelmä ("suhteessa liuoksen määrään") on oikein. — "Pitoisuus on suhde, ei määrä" ja tiivistelmään "Pitoisuus on suhde: se ei muutu, kun…".
-- `lesson.md:342` — kuvassa pinta on selvästi viivan alapuolella ja kirjoitus näkyy peilikuvana, vaikka teksti juuri opettaa täyttämään viivaan. — Lisää kuvatekstiin: "Pulloa ei ole täytetty viivaan asti. Kirjoitus näkyy lasin läpi takaapäin."
-- `inquiry.json:353` (Luokkakoe) — ohjeesta puuttuvat maistamiskielto, toiminta lasin rikkoutuessa ja liuosten hävitys (ohje §7). Kehittäjä jätti ne pois päätöksellä. — Opettaja ratkaisee ja hyväksyy kotikokeen ja luokkakokeen turvallisuustekstit ennen julkaisua; tämä raportti ei hyväksy niitä.
+- `inquiry.json:340` (Kotikoe) — ohje käskee ensin kerätä sirut harjalla ja vasta sitten sanoo, että koulussa kerrotaan opettajalle; Luokkakoe neuvoo toisin päin. — "Kotona kerää sirut harjalla ja rikkalapiolla. Koulussa kerro heti opettajalle, äläkä kerää siruja itse."
+- `inquiry.json:340` (Kotikoe) — koe voidaan tehdä myös luokassa, mutta suojalaseja ei mainita (ohje §7: vähintään suojalasit labratyössä). — Opettaja päättää; esimerkiksi "Luokassa käytä suojalaseja, jos astiat ovat lasia."
+- `inquiry.json:340`, `inquiry.json:353` — uudet kohdat Turvallisuus, Jos jotain sattuu ja Jätteet ovat ehdotuksia. — Opettajan lupa tarvitaan ennen julkaisua (ohje §7); tämä raportti ei hyväksy niitä.
 
 ## Checked
-- Kierroksen 1 este on korjattu: Na⁺ ja Cl⁻ on piirretty erilleen, selite nimeää ne ja mallin teksti sanoo ionien olevan toisistaan erillään.
-- Luvut laskettu itse: esimerkki 0,684 mol/l; ennusteet 18,2 %, 2,05 ja 0,411 mol/l; siirto 5,4 g; tarkistus 0,50 mol/l; kotikoe 5,0 %. Täsmäävät.
-- Moolimassat 58,44, 180,156 ja 342,296 g/mol pyöristämättä; vertailu MAOL-taulukkoon on yhä avoin.
-- Simulaation koodi laskee kuten teoria, eikä näkymiä muunneta toisikseen; määrät ovat liukoisuuden alapuolella.
-- Kokeissa 1–3 muuttuu vain yksi suure.
-- Kuva naytteet: pistetiheys on nyt sama kummassakin astiassa (alle 1 % ero).
-- Monivalinnoissa on yksi oikea vaihtoehto, ja väärien palautteet ovat oikein.
-- Pohdintatehtävä: litraan vettä tehty liuos jää vähän alle 1,0 mol/l; oikein.
-- Valtameri, ppm:n massaehto sekä väkevän ja vahvan ero ovat oikein.
-- Laajuus: LOPS ja tukimateriaali r. 266–275; ei laimennuslaskuja.
+- Vain muutokset kierroksen 2 jälkeen on arvioitu; muu luku on ennallaan hyväksytty.
+- "Pitoisuus on suhde" on oikein sekä massaprosentille että konsentraatiolle ja sama otsikossa, tiivistelmässä ja johdannossa; massaprosentti on yhä oikein massan osuus.
+- Kuvateksti vastaa kuvaa: pinta on pullon vatsassa, kaulan viivan alapuolella, ja kirjoitus näkyy peilikuvana.
+- Kotikoe laskettu itse: 25 g sokeria, 475 g vettä, 5,0 %; 100 g:n erässä 5 g. Täsmää mallivastaukseen.
+- Kotikoe on hyväksyttyjen kotitutkimusten listalla (B 1168): ei kuumennusta, ei kemikaaleja, ei maistamista.
+- Luokkakoe: neljä tunnettua liuosta ja näyte täyttävät viisi astiaa; sama tilavuus samanlaisissa astioissa tekee värien vertailusta reilun.
+- Jätteet: laimean sokeri- ja elintarvikeväriliuoksen voi kaataa viemäriin; juomalasi ei kuulu pakkauslasin keräykseen.
+- Laajuus ennallaan: ei laimennuslaskuja.

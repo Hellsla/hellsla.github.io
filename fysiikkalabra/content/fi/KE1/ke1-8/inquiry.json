@@ -76,7 +76,7 @@
    "prompt": "Liuotat $12\\,\\text{g}$ ruokasuolaa ensin niin, että liuosta on $100\\,\\textsf{ml}$, ja sitten niin, että liuosta on $500\\,\\textsf{ml}$. Miten konsentraatio muuttuu?",
    "reveal": {
     "after": "exp-2",
-    "min": 2
+    "min": 3
    },
    "choices": [
     {
@@ -100,7 +100,7 @@
    "type": "sim",
    "text": "Kaksi näkymää: massaprosentti massoista ja konsentraatio mittapullossa.",
    "howto": "Valitse näkymä ja aine. Säädä aineen massaa. Massanäkymässä säädät lisäksi veden massaa, tilavuusnäkymässä valitset mittapullon.",
-   "model": "Hiukkaset on piirretty mallina. Liuoksessa ruokasuolan natrium- ja kloridi-ionit ovat toisistaan erillään: yksi $\\ce{Na+}$-ympyrä ja yksi $\\ce{Cl-}$-ympyrä vastaavat yhdessä $0{,}01\\,\\text{mol}$ ruokasuolaa. Sakkaroosilla ja glukoosilla yksi ympyrä vastaa $0{,}01\\,\\text{mol}$ ainetta. Ympyröitä on vähintään yksi kutakin lajia. Koot eivät ole mittakaavassa, ja nesteen korkeus massanäkymässä on piirretty likimäärin. Aineiden määrät pysyvät liukoisuuden alapuolella. Näkymiä ei muunneta toisikseen, koska siihen tarvittaisiin liuoksen tiheys.",
+   "model": "Hiukkaset on piirretty mallina. Liuoksessa ruokasuolan natrium- ja kloridi-ionit ovat toisistaan erillään: yksi $\\ce{Na+}$-ympyrä ja yksi $\\ce{Cl-}$-ympyrä vastaavat yhdessä $0{,}01\\,\\text{mol}$ ruokasuolaa. Sakkaroosilla ja glukoosilla yksi ympyrä vastaa $0{,}01\\,\\text{mol}$ ainetta. Ympyröitä on vähintään yksi kutakin lajia. Koot eivät ole mittakaavassa, ja nesteen korkeus massanäkymässä on piirretty likimäärin. Aineiden määrät pysyvät liukoisuuden alapuolella. Simulaatio ei muunna massaprosenttia konsentraatioksi eikä päinvastoin, koska siihen tarvittaisiin liuoksen tiheys.",
    "calc": "Massanäkymässä $m(\\text{liuos}) = m(\\text{aine}) + m(\\text{vesi})$ ja massaprosentti on $\\tfrac{m(\\text{aine})}{m(\\text{liuos})} \\cdot 100\\,\\%$. Tilavuusnäkymässä $n = \\tfrac{m}{M}$ ja $c = \\tfrac{n}{V}$."
   },
   {
@@ -205,7 +205,7 @@
      "decimals": 3
     }
    ],
-   "min": 2
+   "min": 3
   },
   {
    "id": "exp-3",
@@ -337,7 +337,7 @@
    "type": "explain",
    "optional": true,
    "title": "Kotikoe: sokeriliuos",
-   "prompt": "Kuinka paljon sokeria ja vettä tarvitaan $500\\,\\text{g}$:aan liuosta, jonka massaprosentti on $5{,}0\\,\\%$? Laske ensin sokerin ja veden massa. Punnitse ne sitten kotona tai luokassa ja liuota sokeri veteen. Kirjaa sokerin, veden ja liuoksen massa ja laske massaprosentti. Talousvaaka näyttää massan yleensä $1\\,\\text{g}$:n tarkkuudella. Jos valmistaisit liuosta vain $100\\,\\text{g}$ (sokeria $5\\,\\text{g}$), punnitusvirhe olisi suuri. Tee siksi $500\\,\\text{g}$:n erä.\n\n**Välineet:** talousvaaka, kulho, lusikka, sokeri ja vesi.\n\n**Turvallisuus:** kokeessa käytetään vain sokeria, vettä ja talousvaakaa. Mitään ei kuumenneta, eikä koeastioista maisteta mitään.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, älä koske siruihin paljain käsin, vaan kerää ne harjalla. Koulussa kerro asiasta opettajalle.\n\n**Jätteet:** kaada sokeriliuos lopuksi viemäriin. Kääri lasinsirut paperiin ja laita ne sekajätteeseen, sillä juomalasin sirut eivät kuulu lasinkeräykseen. Koulussa anna sirut opettajalle.",
+   "prompt": "Kuinka paljon sokeria ja vettä tarvitaan $500\\,\\text{g}$:aan liuosta, jonka massaprosentti on $5{,}0\\,\\%$? Laske ensin sokerin ja veden massa. Punnitse ne sitten kotona tai luokassa ja liuota sokeri veteen. Kirjaa sokerin, veden ja liuoksen massa ja laske massaprosentti. Talousvaaka näyttää massan yleensä $1\\,\\text{g}$:n tarkkuudella. Jos valmistaisit liuosta vain $100\\,\\text{g}$, sokeria olisi niin vähän, että punnitusvirhe olisi suuri. Tee siksi $500\\,\\text{g}$:n erä.\n\n**Välineet:** talousvaaka, kulho, lusikka, sokeri ja vesi.\n\n**Turvallisuus:** kokeessa käytetään vain sokeria, vettä ja talousvaakaa. Mitään ei kuumenneta, eikä koeastioista maisteta mitään.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, älä koske siruihin paljain käsin. Kotona kerää ne harjalla ja rikkalapiolla. Koulussa kerro heti opettajalle äläkä kerää siruja.\n\n**Jätteet:** kaada sokeriliuos lopuksi viemäriin. Kotona kääri lasinsirut paperiin ja laita ne sekajätteeseen, sillä juomalasin sirut eivät kuulu lasinkeräykseen.",
    "model": "Sokeria tarvitaan $5{,}0\\,\\%$ massasta $500\\,\\text{g}$ eli $25\\,\\text{g}$. Vettä tarvitaan loput, $475\\,\\text{g}$. Liuoksen massa on silloin $500\\,\\text{g}$ ja massaprosentti $25 : 500 \\cdot 100\\,\\% = 5{,}0\\,\\%$. Suuressa erässä vaa'an $1\\,\\text{g}$:n tarkkuus vaikuttaa tulokseen vähän.",
    "criteria": [
     "Kirjasin sokerin, veden ja liuoksen massan.",
@@ -350,7 +350,7 @@
    "type": "explain",
    "optional": true,
    "title": "Luokkakoe: arvio väristä",
-   "prompt": "Luokassa: elintarvikevärin laimennossarja, jonka pitoisuudet tunnetaan, ja tuntematon näyte samanlaisissa lasiastioissa.\n\n**Välineet:** viisi samanlaista lasiastiaa, neljä elintarvikeväriliuosta, joiden pitoisuudet tunnetaan, tuntematon näyte ja valkoinen paperi taustaksi. Kaada jokaiseen astiaan yhtä paljon liuosta, noin $50\\,\\textsf{ml}$.\n\nVertaa näytteen väriä sarjaan. Kirjaa tunnettujen liuosten pitoisuudet ja se, mihin kahden tunnetun liuoksen väliin näyte kuuluu. Selitä, mitä silmä voi verrata ja mitä se ei kerro.\n\n**Turvallisuus:** käytössä on vain elintarvikeväriä ja vettä. Käytä suojalaseja, koska astiat ovat lasia. Liuoksia ei maisteta.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, kerro opettajalle äläkä koske siruihin paljain käsin.\n\n**Jätteet:** liuokset voi kaataa viemäriin. Anna lasinsirut opettajalle, älä laita niitä lasinkeräykseen.",
+   "prompt": "Tässä kokeessa selvität, mihin kahden tunnetun liuoksen väliin tuntematon näyte kuuluu. Vertaat värejä elintarvikevärin laimennossarjaan.\n\n**Välineet:** viisi samanlaista lasiastiaa, neljä elintarvikeväriliuosta, joiden pitoisuudet tunnetaan, tuntematon näyte ja valkoinen paperi taustaksi. Kaada jokaiseen astiaan yhtä paljon liuosta, noin $50\\,\\textsf{ml}$.\n\nVertaa näytteen väriä sarjaan. Kirjaa tunnettujen liuosten pitoisuudet ja se, mihin kahden tunnetun liuoksen väliin näyte kuuluu. Selitä, mitä silmä voi verrata ja mitä se ei kerro.\n\n**Turvallisuus:** käytössä on vain elintarvikeväriä ja vettä. Käytä suojalaseja, koska astiat ovat lasia. Liuoksia ei maisteta.\n\n**Jos jotain sattuu:** pyyhi läikkynyt liuos liinalla. Jos lasiastia rikkoutuu, kerro opettajalle äläkä koske siruihin paljain käsin.\n\n**Jätteet:** liuokset voi kaataa viemäriin. Anna lasinsirut opettajalle, älä laita niitä lasinkeräykseen.",
    "model": "Näyte kuuluu niiden kahden liuoksen väliin, joista toinen on sitä vaaleampi ja toinen voimakkaamman värinen. Silmä vertaa vain värin voimakkuutta samanlaisissa astioissa, kun väriaine on sama. Silmä ei anna pitoisuudelle lukuarvoa.",
    "criteria": [
     "Kirjasin, mihin kahden tunnetun liuoksen väliin näyte kuuluu.",
@@ -409,7 +409,7 @@
      "feedback": "Jaoit tilavuuden ainemäärällä. Konsentraatio on $c = n/V$."
     }
    ],
-   "solution": "**Annettu:** $n(\\ce{C12H22O11}) = 0{,}040\\,\\text{mol}$, $V = 80\\,\\textsf{ml}$\n\n**Kysytty:** konsentraatio $c(\\ce{C12H22O11})$ yksikössä $\\text{mol/}\\textsf{l}$\n\n**Periaate:** Konsentraatio on liuenneen aineen ainemäärä liuoksen tilavuutta kohti.\n\n**Kaava:** $c(\\ce{C12H22O11}) = \\dfrac{n(\\ce{C12H22O11})}{V}$\n\n**Muunnokset:** $V = 80\\,\\textsf{ml} = 0{,}080\\,\\textsf{l}$\n\n**Sijoitus:** $$\\begin{aligned} c(\\ce{C12H22O11}) &= \\dfrac{n(\\ce{C12H22O11})}{V} \\\\ &= \\dfrac{0{,}040\\,\\text{mol}}{0{,}080\\,\\textsf{l}} \\\\ &= 0{,}50\\,\\text{mol/}\\textsf{l} \\end{aligned}$$\n\n**Vastaus:** $0{,}50\\,\\text{mol/}\\textsf{l}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.\n\n**Järkevyys:** Litrassa samaa liuosta olisi $12{,}5$-kertainen määrä eli $0{,}50\\,\\text{mol}$, mikä vastaa tulosta."
+   "solution": "**Annettu:** $n(\\ce{C12H22O11}) = 0{,}040\\,\\text{mol}$, $V = 80\\,\\textsf{ml}$\n\n**Kysytty:** konsentraatio $c(\\ce{C12H22O11})$ yksikössä $\\text{mol/}\\textsf{l}$\n\n**Periaate:** Konsentraatio on liuenneen aineen ainemäärä liuoksen tilavuutta kohti.\n\n**Kaava:** $c(\\ce{C12H22O11}) = \\dfrac{n(\\ce{C12H22O11})}{V}$\n\n**Muunnokset:** $V = 80\\,\\textsf{ml} = 0{,}080\\,\\textsf{l}$\n\n**Sijoitus:** $$\\begin{aligned} c(\\ce{C12H22O11}) &= \\dfrac{n(\\ce{C12H22O11})}{V} \\\\ &= \\dfrac{0{,}040\\,\\text{mol}}{0{,}080\\,\\textsf{l}} \\\\ &= 0{,}50\\,\\text{mol/}\\textsf{l} \\end{aligned}$$\n\n**Vastaus:** $0{,}50\\,\\text{mol/}\\textsf{l}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.\n\n**Järkevyys:** Litra on $12{,}5$ kertaa niin paljon kuin $80\\,\\textsf{ml}$, joten litrassa olisi sakkaroosia $12{,}5 \\cdot 0{,}040\\,\\text{mol} = 0{,}50\\,\\text{mol}$, mikä vastaa tulosta."
   },
   {
    "id": "check-3",

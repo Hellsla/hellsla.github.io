@@ -248,7 +248,7 @@ def t_pullo():
 
 def t_kaksi():
     f = Fig("ke18-kaksi", 390, "Kaksi liuosta. Astiassa A on 20 g sokeria ja 180 g vettä, astiassa B 30 g sokeria ja 370 g vettä. "
-            "Astian B liuosta on kaksi kertaa A:n massan verran.")
+            "Liuosta B on massaltaan kaksi kertaa niin paljon kuin liuosta A.")
     beaker(f, 70, 80, 130, 180, 0.6)
     beaker(f, 360, 30, 170, 230, 0.72)
     for cx, name, s, w in ((135, "A", 20, 180), (445, "B", 30, 370)):
