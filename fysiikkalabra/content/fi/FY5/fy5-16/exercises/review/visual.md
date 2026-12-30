@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 877185151c2a7788
+CONTENT-HASH: 9795b933565723f0
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 877185151c2a7788
 - none
 
 ## Checked
-- Batch delta review: L168 inverse-square feedback; L359 part c question, read against part c of the solution, which answers it; solutions L3-05 "as in the duration" after removing the attenuation reference (Finnish). Text only; no new captures, as the packet says.
+- Batch delta review: Finnish solutions.md L246: the new "koska tasot on annettu kokonaisina desibeleinä" is natural, matches the b-part data (112, 8 and 85 dB). Text judged from source; no captures opened (delta of one plain sentence, none required).

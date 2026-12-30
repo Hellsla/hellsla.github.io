@@ -6522,21 +6522,21 @@
   "tiedosto": "content/fi/FY5/fy5-16/exercises/solutions.md",
   "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
   "vanha": "kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa.",
-  "uusi": "kaksi merkitsevää numeroa kuten kestossa."
+  "uusi": "kaksi merkitsevää numeroa, koska tasot on annettu kokonaisina desibeleinä."
  },
  {
   "id": "b1220/33",
   "tiedosto": "content/fi-easy/FY5/fy5-16/exercises/solutions.md",
   "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
   "vanha": "kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa.",
-  "uusi": "kaksi merkitsevää numeroa kuten kestossa."
+  "uusi": "kaksi merkitsevää numeroa, koska tasot on annettu kokonaisina desibeleinä."
  },
  {
   "id": "b1220/34",
   "tiedosto": "content/en/FY5/fy5-16/exercises/solutions.md",
   "kohta": "opettajan hyväksymä B 1220 (kohdat 44–55) ja sama asia muualla",
   "vanha": "two significant figures as in the attenuation and the duration.",
-  "uusi": "two significant figures as in the duration."
+  "uusi": "two significant figures because the levels are given in whole decibels."
  },
  {
   "id": "b1220/35",

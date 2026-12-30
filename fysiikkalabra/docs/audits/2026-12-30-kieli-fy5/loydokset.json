@@ -7529,7 +7529,8 @@
   "paino": 1,
   "k": 1,
   "myos": "",
-  "tila": "tehty (B 1220)"
+  "tila": "tehty (B 1220)",
+  "tehty_muodossa": "kaksi merkitsevää numeroa, koska tasot on annettu kokonaisina desibeleinä."
  },
  {
   "id": "fy5-16/42",

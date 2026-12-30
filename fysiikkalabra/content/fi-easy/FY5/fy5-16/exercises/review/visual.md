@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3c41595c5c9fd54b
+CONTENT-HASH: 29daf9d00b03ad56
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 3c41595c5c9fd54b
 - none
 
 ## Checked
-- Batch delta review: L168 inverse-square feedback; L359 part c question, read against part c of the solution, which answers it; solutions L3-05 "as in the duration" after removing the attenuation reference (easy Finnish). Text only; no new captures, as the packet says.
+- Batch delta review: fi-easy solutions.md L248: the causal clause is clear for S2 readers and matches the Finnish; the b-part data are whole decibels. Text judged from source; no captures opened (delta of one plain sentence, none required).

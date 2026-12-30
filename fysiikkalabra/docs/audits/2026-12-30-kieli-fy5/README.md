@@ -252,9 +252,9 @@ Luokan A 650 rivistä on tehty 646 ja jätetty tekemättä 4 (perusteet alla). L
 | fi/FY5/fy5-16/exercises/exercises.json | Mitä siitä aineiston mukaan seuraa työpaikalla? | Mitä työpaikalla on aineiston mukaan tehtävä, kun altistus saavuttaa tai ylittää sen? |
 | fi-easy/FY5/fy5-16/exercises/exercises.json | Mitä siitä aineiston mukaan seuraa työpaikalla? | Mitä työpaikalla on aineiston mukaan tehtävä, kun altistus on yhtä suuri kuin se tai suurempi? |
 | en/FY5/fy5-16/exercises/exercises.json | What follows from it at a workplace according to the source, and where | According to the source, what must be done at a workplace when the exposure reaches or exceeds it, and where |
-| fi/FY5/fy5-16/exercises/solutions.md | kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa. | kaksi merkitsevää numeroa kuten kestossa. |
-| fi-easy/FY5/fy5-16/exercises/solutions.md | kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa. | kaksi merkitsevää numeroa kuten kestossa. |
-| en/FY5/fy5-16/exercises/solutions.md | two significant figures as in the attenuation and the duration. | two significant figures as in the duration. |
+| fi/FY5/fy5-16/exercises/solutions.md | kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa. | kaksi merkitsevää numeroa, koska tasot on annettu kokonaisina desibeleinä. |
+| fi-easy/FY5/fy5-16/exercises/solutions.md | kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa. | kaksi merkitsevää numeroa, koska tasot on annettu kokonaisina desibeleinä. |
+| en/FY5/fy5-16/exercises/solutions.md | two significant figures as in the attenuation and the duration. | two significant figures because the levels are given in whole decibels. |
 | fi/FY5/koe/tasks.json | Mitä tulokset kertovat sopivasta etäisyydestä? | Millainen etäisyys mittaukseen kannattaa tulosten perusteella valita? Perustele. |
 | fi-easy/FY5/koe/tasks.json | Mitä tulokset kertovat sopivasta etäisyydestä? | Millainen etäisyys mittaukseen kannattaa tulosten perusteella valita? Perustele. |
 | en/FY5/koe/tasks.json | What do the results tell about a suitable distance? | On the basis of the results, what kind of distance should be chosen for the measurement? Justify your answer. |

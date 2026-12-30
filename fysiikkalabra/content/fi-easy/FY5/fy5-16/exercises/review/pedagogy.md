@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3c41595c5c9fd54b
+CONTENT-HASH: 29daf9d00b03ad56
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:248 — "kuten kestossa" viittaa konsertin kestoon, jota b-kohdassa ei käytetä — perustele esim. "koska tasot on annettu kokonaisina desibeleinä"
+- none
 
 ## Checked
-- Batch delta review: easy Finnish L2-03 feedback ("inversely proportional"), L2-10 c (new question on workplace duties: solutions.md L2-10 c answers it, hearing protectors and, if exceeded, a noise-control programme) and the L3-05 solution's significant-figure sentence.
+- Batch delta review: Selkeä suomi answer b of fy5-16-L3-05: "koska tasot on annettu kokonaisina desibeleinä" is plain, clearer than "kuten kestossa", and fits the solution (112 dB, vaimennus 8 dB, 1,59 h rounded to 1,6 h).

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 877185151c2a7788
+CONTENT-HASH: 9795b933565723f0
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:246 — "kuten kestossa" viittaa konsertin kestoon, jota b-kohdassa ei käytetä — perustele esim. "koska tasot on annettu kokonaisina desibeleinä"
+- none
 
 ## Checked
-- Batch delta review: Finnish L2-03 feedback ("inversely proportional"), L2-10 c (new question on workplace duties: solutions.md L2-10 c answers it, hearing protectors and, if exceeded, a noise-control programme) and the L3-05 solution's significant-figure sentence.
+- Batch delta review: Finnish answer b of fy5-16-L3-05: the new reason is natural and clearer than "kuten kestossa", consistent with the data (112 dB, 8 dB) and with the whole-decibel reasoning used in the neighbouring solutions; rounding 1,59 h to 1,6 h is unchanged.

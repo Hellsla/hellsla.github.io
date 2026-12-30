@@ -263,7 +263,7 @@ t_\text{ref} &= \frac{8\,\text{h}}{2^{\,2.33}} \\
 &= 1.59\,\text{h}
 \end{aligned}$$
 Part c: the dose is $\dfrac{3.0\,\text{h}}{1.59\,\text{h}} = 1.89$, that is, $190\,\%$. At a distance of $16\,\text{m}$ the level is $100\,\text{dB} - 6\,\text{dB} = 94\,\text{dB}$ and with the earplugs in the ears $86\,\text{dB}$. Then $n = \dfrac{1}{3}$, $t_\text{ref} = \dfrac{8\,\text{h}}{2^{1/3}} = 6.35\,\text{h}$ and the dose is $\dfrac{3.0\,\text{h}}{6.35\,\text{h}} = 0.47$, that is, $47\,\%$.
-**Answer:** a) $100\,\text{dB}$. b) $1.6\,\text{h}$, two significant figures as in the duration.
+**Answer:** a) $100\,\text{dB}$. b) $1.6\,\text{h}$, two significant figures because the levels are given in whole decibels.
 
 c) Standing still at a distance of $8.0\,\text{m}$ the dose is $190\,\%$ of the reference dose. If the listener keeps the earplugs in also at a distance of $16\,\text{m}$, the dose falls to about $47\,\%$, below the reference dose.
 

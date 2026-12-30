@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c541153e95690ad9
+CONTENT-HASH: 6948904dedceae7b
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json:359 — two questions joined with ", and where does" make a long sentence — "... reaches or exceeds it? Where does $94\,\text{dB}$ lie compared with the limit value of the table if ...?"
+- none
 
 ## Checked
-- Batch delta review: L168 inverse-square feedback; L359 part c question, read against part c of the solution, which answers it; solutions L3-05 "as in the duration" after removing the attenuation reference (English). Text only; no new captures, as the packet says.
+- Batch delta review: English solutions.md L266: "because the levels are given in whole decibels" is idiomatic and matches the Finnish. Text judged from source; no captures opened (delta of one plain sentence, none required).

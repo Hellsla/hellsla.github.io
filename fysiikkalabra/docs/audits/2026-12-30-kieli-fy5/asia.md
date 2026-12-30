@@ -1,6 +1,6 @@
 # FY5: kohdat, jotka opettaja päätti (työjono 121.8)
 
-Opettaja hyväksyi nämä 12 ehdotusta 2026-12-30 (B 1220, kohdat 44–55), ja ne on tehty kaikilla kielillä. Muutokset ovat tiedostossa `README.md`.
+Opettaja hyväksyi nämä 12 ehdotusta 2026-12-30 (B 1220, kohdat 44–55), ja ne on tehty kaikilla kielillä. Muutokset ovat tiedostossa `README.md`. Kohdan fy5-16/41 perustelu vaihtui vielä: "kaksi merkitsevää numeroa, koska tasot on annettu kokonaisina desibeleinä." (B 1224).
 
 | Id | Kohta | Nyt | Ehdotus | Miksi |
 | --- | --- | --- | --- | --- |
