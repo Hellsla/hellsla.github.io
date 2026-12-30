@@ -1,0 +1,27 @@
+{
+  "id": "ke1-5",
+  "course": "KE1",
+  "title": "Pure substances and mixtures",
+  "goals": [
+    "LOPS KE1: pure substances, mixtures and separation techniques (the techniques are in the chapter Separation techniques)",
+    "LOPS KE1: learns to investigate the composition of a mixture experimentally and takes occupational safety into account"
+  ],
+  "prerequisites": [],
+  "glossary": [
+    "pure substance",
+    "mixture",
+    "element",
+    "compound",
+    "homogeneous mixture",
+    "heterogeneous mixture",
+    "solution",
+    "solvent",
+    "solute",
+    "suspension",
+    "emulsion",
+    "supercooling"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}

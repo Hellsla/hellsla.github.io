@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "contribution": "The basis of classification in chemistry: pure substance and mixture, particle diagrams and the freezing curve as measured evidence.",
+  "learn": [
+    "classify substances as pure substances and mixtures.",
+    "tell an element, a compound and a mixture apart in a particle model.",
+    "decide from a measurement whether a liquid is a pure substance or a mixture."
+  ],
+  "prior": [
+    "Elements have symbols, and the nucleus of an atom contains protons (chapter *The structure of the atom and the electron shell model*)",
+    "A formula tells which atoms a molecule consists of (lower secondary school)",
+    "A substance can be a solid, a liquid or a gas (lower secondary school)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "A juice carton says “$100\\,\\%$ juice”. Tap water looks completely pure too. What would be left in a glass if you let a glassful of tap water evaporate?",
+      "question": "What is a pure substance in chemistry?"
+    },
+    {
+      "id": "pr-kaava",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Review from lower secondary school: a formula",
+      "prompt": "Juice contains a lot of water. What does the formula $\\ce{H2O}$ tell us about one water molecule?",
+      "choices": [
+        {
+          "text": "It has two hydrogen atoms and one oxygen atom.",
+          "feedback": "That's right. The subscript $2$ belongs to hydrogen, and no subscript is written for oxygen when there is one atom.",
+          "correct": true
+        },
+        {
+          "text": "It has one hydrogen atom and two oxygen atoms.",
+          "feedback": "A subscript is written after the element it applies to. Here the $2$ belongs to hydrogen."
+        },
+        {
+          "text": "It has two water molecules that are joined together.",
+          "feedback": "The formula describes one molecule. A coefficient in front of the formula would tell how many molecules there are."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: at what temperature does it freeze?",
+      "prompt": "Which starts to freeze at a lower temperature: pure water or salt water?",
+      "justify": true,
+      "reveal": {
+        "after": "exp-suola",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "Salt water starts to freeze at a lower temperature.",
+          "feedback": "Look at your table: the more salt, the lower the temperature at which freezing starts. A dissolved substance lowers the freezing point.",
+          "correct": true
+        },
+        {
+          "text": "Pure water starts to freeze at a lower temperature.",
+          "feedback": "Look at your table: pure water starts to freeze at zero, and salt lowers the freezing point below that."
+        },
+        {
+          "text": "Both start to freeze at the same temperature.",
+          "feedback": "Look at your table: adding salt lowers the temperature at which freezing starts."
+        }
+      ]
+    },
+    {
+      "id": "pred-2",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: during freezing",
+      "prompt": "What happens to the temperature of salt water while it is freezing?",
+      "reveal": {
+        "after": "exp-suolavesi",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "It stays the same during the whole freezing.",
+          "feedback": "Compare your salt water measurements: the temperature falls as ice forms. The temperature stays constant for a pure substance."
+        },
+        {
+          "text": "It falls gradually during the whole freezing.",
+          "feedback": "That is exactly what happens in the model: the ice is almost pure water, and the remaining solution becomes more concentrated.",
+          "correct": true
+        },
+        {
+          "text": "It rises during the whole freezing.",
+          "feedback": "In your measurements the temperature falls. During freezing the solution becomes more concentrated, and its freezing point drops."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Cool water or salt water and follow how the temperature changes with time.",
+      "howto": "Adjust the amount of salt and the time with the sliders. *Start* shows the cooling as motion, and you can choose the speed. Below the picture you see the temperature, where freezing starts and the fraction of water that has frozen.",
+      "model": "This is a model, not a measurement. The sample is a dilute solution of table salt or pure water in a bath at $-20\\,{}^\\circ\\text{C}$. There is no supercooling. The salt stays in the solution, and the ice is pure water. The particles are not to scale, and their number is only an example. In the solution the salt is in the form of ions; the square is a simplification.",
+      "calc": "The larger the temperature difference, the faster heat flows from the sample to the bath. The more concentrated a salt solution is, the lower its freezing point, and the solution becomes more concentrated as water freezes."
+    },
+    {
+      "id": "exp-suola",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment A: amount of salt",
+      "intro": "At what temperature does freezing start? Press *Set up*: the time is $8\\,\\text{min}$, and there is already ice in the sample. Change the amount of salt and record at least three times the temperature, the fraction of water that has frozen and the temperature at which freezing started. Include pure water too.",
+      "initial": {
+        "suola": 0,
+        "aika": 8
+      },
+      "locked": [
+        "aika"
+      ],
+      "vary": "suola",
+      "units": {
+        "suola": "g",
+        "aika": "min"
+      },
+      "names": {
+        "suola": "salt in $100\\,\\text{g}$ of water",
+        "aika": "time"
+      },
+      "measure": [
+        {
+          "key": "T",
+          "label": "$T$ ($^\\circ\\text{C}$)",
+          "decimals": 1
+        },
+        {
+          "key": "jaa",
+          "label": "ice ($\\%$)",
+          "decimals": 0
+        },
+        {
+          "key": "tAlku",
+          "label": "freezing starts ($^\\circ\\text{C}$)",
+          "decimals": 1
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-vesi",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment B: pure water freezes",
+      "intro": "How does the temperature of pure water change? Press *Set up*: there is no salt. Change the time and record the temperature and the fraction of water that has frozen at four points at least, for example at $0$, $5$, $15$ and $25\\,\\text{min}$.",
+      "initial": {
+        "suola": 0,
+        "aika": 0
+      },
+      "locked": [
+        "suola"
+      ],
+      "vary": "aika",
+      "units": {
+        "suola": "g",
+        "aika": "min"
+      },
+      "names": {
+        "suola": "salt in $100\\,\\text{g}$ of water",
+        "aika": "time"
+      },
+      "measure": [
+        {
+          "key": "T",
+          "label": "$T$ ($^\\circ\\text{C}$)",
+          "decimals": 1
+        },
+        {
+          "key": "jaa",
+          "label": "ice ($\\%$)",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-suolavesi",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment C: salt water freezes",
+      "intro": "How does the temperature of salt water change? Press *Set up*: there is $3.0\\,\\text{g}$ of salt. Change the time and record the temperature and the fraction of water that has frozen at four points at least. Compare the readings with pure water.",
+      "initial": {
+        "suola": 3,
+        "aika": 0
+      },
+      "locked": [
+        "suola"
+      ],
+      "vary": "aika",
+      "units": {
+        "suola": "g",
+        "aika": "min"
+      },
+      "names": {
+        "suola": "salt in $100\\,\\text{g}$ of water",
+        "aika": "time"
+      },
+      "measure": [
+        {
+          "key": "T",
+          "label": "$T$ ($^\\circ\\text{C}$)",
+          "decimals": 1
+        },
+        {
+          "key": "jaa",
+          "label": "ice ($\\%$)",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-suola",
+        "exp-vesi",
+        "exp-suolavesi"
+      ],
+      "title": "Conclusion",
+      "prompt": "Write in two or three sentences how the cooling curves of pure water and salt water differ.",
+      "model": "Pure water starts to freeze at zero, and its temperature stays the same during the whole freezing. Salt water starts to freeze lower, and its temperature falls during freezing. The readings are values of the simulation model.",
+      "criteria": [
+        "I said that the temperature of pure water stays the same during freezing.",
+        "I said that salt water starts to freeze at a lower temperature.",
+        "I said that the temperature of salt water falls during freezing."
+      ]
+    },
+    {
+      "id": "koe1",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Experiment 1: does salt water freeze like water?",
+      "figure": "ke1-5/haude",
+      "prompt": "Make the bath in a beaker: mix crushed ice and table salt so that the mass of ice is about three times the mass of salt.\n\nMeasure $10\\,\\text{ml}$ of distilled water into one test tube and, into another, $10\\,\\text{ml}$ of salt water with $3\\,\\text{g}$ of table salt in $100\\,\\text{g}$ of water.\n\nCool two test tubes, one containing distilled water and the other salt water, in the ice–salt bath. Stir the samples.\n\nRecord the temperature every $30\\,\\text{s}$. Also record the moment when you first see ice.\n\nStop when the sample is slushy. Do not freeze it completely, as the test tube may break.\n\nFinally, write down how the temperatures of the samples changed during freezing and how they differ.\n\nA thermometer measures the temperature of the liquid around its probe, not of the whole sample. A liquid can supercool before ice starts to form.\n\n*Safety:* the ice–salt bath can be about $-20\\,{}^\\circ\\text{C}$: wear gloves and do not touch the bath with bare hands. Wear safety goggles and use a digital thermometer, not a mercury-in-glass thermometer.\n\nIf glass breaks, do not touch the pieces, but tell your teacher immediately. If your skin turns white or numb, stop working, warm the skin with lukewarm water and tell your teacher immediately. Do not rub the skin.\n\nAt the end, pour the bath and the samples down the drain and rinse with plenty of water. If there are pieces of glass in the bath, do not pour it down the drain.",
+      "model": "The temperature of pure water stays almost the same during freezing. Salt water starts to freeze lower, and its temperature falls during freezing. The measured numbers depend on the amount of salt and on how you measure.",
+      "criteria": [
+        "I recorded the temperatures of both samples against time.",
+        "I marked the moment when ice appeared.",
+        "I compared the temperatures of the samples during freezing."
+      ]
+    },
+    {
+      "id": "koe2",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Experiment 2: what is left from tap water? (at home)",
+      "prompt": "Put a drop of tap water on a clean sheet of glass and, separately, a drop of distilled water. Let the drops dry and record whether a mark is left on the glass. Work out what the observation tells you.\n\n*Safety:* use only tap water and distilled water. Nothing is tasted.",
+      "model": "If a drop of tap water leaves a mark, the water contained dissolved substances that stayed on the glass when the water evaporated. So tap water is a mixture. By eye you only notice a visible residue. Even if no mark is visible, that does not prove that the liquid is a pure substance.",
+      "criteria": [
+        "I recorded the mark left by each drop.",
+        "I concluded that a visible mark is dissolved substances.",
+        "I mentioned that a missing mark does not prove purity."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Return to your prediction",
+      "prompt": "Compare your predictions with the simulation readings and the theory. How would you now answer the question about juice?",
+      "predictions": [
+        "pred-1",
+        "pred-2"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Find the mistake",
+      "prompt": "A student says: “The salt dissolved in the water and cannot be seen any more, so the liquid is pure water.” What is wrong with the reasoning?",
+      "choices": [
+        {
+          "text": "The salt is still in the solution, so the liquid is a mixture.",
+          "feedback": "Correct. A dissolved substance does not disappear. You can make it visible by evaporating the water.",
+          "correct": true
+        },
+        {
+          "text": "The salt turned into water when it dissolved.",
+          "feedback": "Substances do not turn into other substances when they dissolve. The salt is still in the liquid."
+        },
+        {
+          "text": "Salt and water form a new compound.",
+          "feedback": "A salt solution is a mixture: the substances have not reacted with each other, and their ratio can vary."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "From a measurement table",
+      "prompt": "A molten sample was cooled while being stirred all the time. At what temperature does the sample freeze?\n\n| time (min) | $0$ | $2$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|\n| $T$ ($^\\circ\\text{C}$) | $40$ | $33$ | $27$ | $27$ | $27$ | $22$ |",
+      "answer": 27,
+      "unit": "°C",
+      "tolerance": 0.02,
+      "hints": [
+        "Where does the temperature not change?",
+        "While a pure substance freezes, its temperature stays the same."
+      ],
+      "mistakes": [
+        {
+          "value": 40,
+          "feedback": "This is the temperature at the start of the measurement. Look for the point where the temperature stays the same."
+        },
+        {
+          "value": 22,
+          "feedback": "Here the temperature is already falling after freezing. Look for the flat part."
+        }
+      ],
+      "solution": "**Given:** the temperatures in the table: $40$, $33$, $27$, $27$, $27$ and $22\\,{}^\\circ\\text{C}$\n\n**Asked:** freezing point $T$ in $^\\circ\\text{C}$\n\n**Principle:** A pure substance freezes at a definite temperature, which stays the same during freezing. That is why the curve has a flat section.\n\n**Formula:** $T = T_\\text{flat}$\n\n**Conversions:** None needed: the temperatures are already in degrees Celsius.\n\n**Substitution:** $$\\begin{aligned} T &= T_\\text{flat} \\\\ &= 27\\,{}^\\circ\\text{C} \\end{aligned}$$\n\n**Answer:** $27\\,{}^\\circ\\text{C}$, two significant figures as in the table.\n\n**Sense check:** The temperature stayed the same in three consecutive measurements and only fell after that, which fits freezing."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Water",
+      "prompt": "Why is water not a mixture of hydrogen and oxygen?",
+      "choices": [
+        {
+          "text": "The atoms of hydrogen and oxygen are bonded into molecules, and the substance has properties of its own.",
+          "feedback": "Correct. Water is a compound: the ratio of atoms is always the same, and hydrogen and oxygen cannot be separated from it by stirring.",
+          "correct": true
+        },
+        {
+          "text": "Water is a liquid, and mixtures are always either solids or gases.",
+          "feedback": "A mixture can also be a liquid, like salt water. The state of matter does not decide it."
+        },
+        {
+          "text": "Water looks clear, and in mixtures the different substances can always be seen separately.",
+          "feedback": "Even in a homogeneous mixture you cannot tell the parts apart by eye. Appearance does not decide it."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "2. Appearance",
+      "prompt": "Can a mixture look the same everywhere?",
+      "choices": [
+        {
+          "text": "Yes, because a homogeneous mixture has the same composition everywhere.",
+          "feedback": "Correct. For example, the parts of sugar water cannot be told apart even with a microscope.",
+          "correct": true
+        },
+        {
+          "text": "No, because in a mixture the different substances always show as separate grains.",
+          "feedback": "That is true only for a heterogeneous mixture, such as granite."
+        },
+        {
+          "text": "Yes, but then it is a pure substance, not a mixture.",
+          "feedback": "Appearance does not make a substance pure. Sugar water looks uniform although it has two substances."
+        }
+      ]
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Particle model",
+      "prompt": "Explain how you tell an element, a compound and a mixture apart in a particle diagram.",
+      "model": "A diagram of an element has particles of only one element, either single atoms or identical molecules. A diagram of a molecular compound has only one kind of molecule, and the molecules contain atoms of different elements. A mixture has at least two kinds of particles that are not joined to each other.",
+      "criteria": [
+        "I said that an element contains only one element.",
+        "I said that the molecules of a molecular compound are all alike and contain different elements.",
+        "I said that a mixture has particles of different substances mixed together."
+      ]
+    }
+  ]
+}

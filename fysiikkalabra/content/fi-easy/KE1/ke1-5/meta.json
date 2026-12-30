@@ -1,0 +1,49 @@
+{
+  "id": "ke1-5",
+  "course": "KE1",
+  "title": "Puhtaat aineet ja seokset",
+  "goals": [
+    "LOPS KE1: puhtaat aineet, seokset ja erotusmenetelmät (menetelmät luvussa Erotusmenetelmät)",
+    "LOPS KE1: osaa tutkia kokeellisesti seoksen koostumusta ja ottaa huomioon työturvallisuusnäkökohdat"
+  ],
+  "prerequisites": [],
+  "glossary": [
+    "puhdas aine",
+    "seos",
+    "alkuaine",
+    "yhdiste",
+    "homogeeninen seos",
+    "heterogeeninen seos",
+    "liuos",
+    "liuotin",
+    "liuennut aine",
+    "suspensio",
+    "emulsio",
+    "alijäähtyminen"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false,
+  "key_concepts": [
+    {
+      "term": "puhdas aine",
+      "explain": "Puhtaassa aineessa on vain yhtä ainetta."
+    },
+    {
+      "term": "seos",
+      "explain": "Seoksessa on vähintään kaksi ainetta, jotka ovat sekaisin mutta eivät ole reagoineet keskenään."
+    },
+    {
+      "term": "yhdiste",
+      "explain": "Yhdisteessä eri alkuaineiden atomit ovat liittyneet toisiinsa aina samassa suhteessa."
+    },
+    {
+      "term": "homogeeninen seos",
+      "explain": "Homogeeninen seos on joka kohdasta samanlainen."
+    },
+    {
+      "term": "liuos",
+      "explain": "Liuos on homogeeninen seos, jossa aine on liuennut nesteeseen tai muuhun aineeseen."
+    }
+  ]
+}

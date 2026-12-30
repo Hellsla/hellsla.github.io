@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "contribution": "Kemian luokittelun perusta: puhdas aine ja seos, hiukkaskuvat ja jäätymiskäyrä mittausnäyttönä.",
+  "learn": [
+    "luokittelemaan (jakamaan ryhmiin) aineita puhtaisiin aineisiin ja seoksiin.",
+    "erottamaan hiukkasmallista alkuaineen, yhdisteen ja seoksen.",
+    "päättelemään mittauksesta, onko neste puhdas aine vai seos."
+  ],
+  "prior": [
+    "Alkuaineilla on merkit, ja atomin ytimessä on protoneja (luku *Atomin rakenne ja elektronikuorimalli*)",
+    "Kaavasta voi lukea, mistä atomeista molekyyli koostuu (yläkoulu)",
+    "Aine voi olla kiinteää, nestettä tai kaasua (yläkoulu)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "Mehupurkissa lukee ”$100\\,\\%$ mehua”. Myös hanavesi näyttää täysin puhtaalta. Kuvittele, että lasillinen hanavettä haihtuu (muuttuu kaasuksi). Mitä lasiin jäisi?",
+      "question": "Mikä on kemian mielessä puhdas aine?"
+    },
+    {
+      "id": "pr-kaava",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Kertaa yläkoulusta: kaava",
+      "prompt": "Mehussa on paljon vettä. Mitä kaava $\\ce{H2O}$ kertoo yhdestä vesimolekyylistä?",
+      "choices": [
+        {
+          "text": "Siinä on kaksi vetyatomia ja yksi happiatomi.",
+          "feedback": "Juuri näin. Alaindeksi $2$ kuuluu vedylle, ja hapella alaindeksiä ei merkitä, kun atomeja on yksi.",
+          "correct": true
+        },
+        {
+          "text": "Siinä on yksi vetyatomi ja kaksi happiatomia.",
+          "feedback": "Alaindeksi kirjoitetaan sen alkuaineen perään, jota se koskee. Tässä $2$ kuuluu vedylle."
+        },
+        {
+          "text": "Siinä on kaksi toisiinsa liittynyttä vesimolekyyliä.",
+          "feedback": "Kaava kuvaa yhtä molekyyliä. Kaavan edessä oleva kerroin kertoisi molekyylien määrän."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: missä lämpötilassa jäätyy?",
+      "prompt": "Kumpi alkaa jäätyä kylmemmässä lämpötilassa: puhdas vesi vai suolavesi?",
+      "justify": true,
+      "reveal": {
+        "after": "exp-suola",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "Suolavesi alkaa jäätyä kylmemmässä lämpötilassa.",
+          "feedback": "Katso taulukkoasi. Kun suolaa on enemmän, jäätyminen alkaa kylmemmässä lämpötilassa. Liuennut aine laskee jäätymislämpötilaa.",
+          "correct": true
+        },
+        {
+          "text": "Puhdas vesi alkaa jäätyä kylmemmässä lämpötilassa.",
+          "feedback": "Katso taulukkoasi. Puhdas vesi alkaa jäätyä nollassa. Suola laskee jäätymislämpötilan nollan alapuolelle."
+        },
+        {
+          "text": "Kumpikin alkaa jäätyä samassa lämpötilassa.",
+          "feedback": "Katso taulukkoasi. Kun suolaa lisätään, jäätyminen alkaa kylmemmässä lämpötilassa."
+        }
+      ]
+    },
+    {
+      "id": "pred-2",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Ennuste: jäätymisen aikana",
+      "prompt": "Mitä suolaveden lämpötilalle tapahtuu sillä aikaa, kun se jäätyy?",
+      "reveal": {
+        "after": "exp-suolavesi",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "Se pysyy samana koko jäätymisen ajan.",
+          "feedback": "Vertaa suolaveden mittauksia: lämpötila laskee, kun jäätä muodostuu. Puhtaalla aineella lämpötila pysyy vakiona eli samana."
+        },
+        {
+          "text": "Se laskee vähitellen koko jäätymisen ajan.",
+          "feedback": "Juuri näin mallissa käy. Jää on lähes puhdasta vettä. Jäljelle jäävä liuos väkevöityy eli siinä on suhteessa enemmän suolaa.",
+          "correct": true
+        },
+        {
+          "text": "Se nousee koko jäätymisen ajan.",
+          "feedback": "Mittauksissasi lämpötila laskee. Kun liuos jäätyy, se väkevöityy. Silloin sen jäätymislämpötila laskee."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Jäähdytä vettä tai suolavettä ja seuraa, miten lämpötila muuttuu ajan kuluessa.",
+      "howto": "Säädä suolan määrä ja aika liukusäätimillä. Painike *Käynnistä* näyttää jäähtymisen liikkeenä. Voit valita nopeuden. Kuvan alla näet lämpötilan, jäätymisen alun ja jäätyneen veden osuuden.",
+      "model": "Tämä on malli, ei mittaus. Näyte on laimea ruokasuolaliuos (suolaa on vähän) tai puhdas vesi. Näyte on hauteessa eli astiassa, jonka lämpötila on $-20\\,{}^\\circ\\text{C}$. Alijäähtymistä ei ole. Suola jää liuokseen, ja jää on puhdasta vettä. Hiukkaset eivät ole mittakaavassa, ja niiden lukumäärä on vain esimerkki. Suola on liuoksessa ioneina; neliö on yksinkertaistus.",
+      "calc": "Lämpöä siirtyy näytteestä hauteeseen. Mitä suurempi lämpötilaero on, sitä nopeammin lämpöä siirtyy. Mitä väkevämpi suolaliuos on, sitä kylmemmässä se jäätyy. Liuos väkevöityy, kun vettä jäätyy."
+    },
+    {
+      "id": "exp-suola",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe A: suolan määrä",
+      "intro": "Missä lämpötilassa jäätyminen alkaa? Paina ensin *Alkutila*. Silloin aika on $8\\,\\text{min}$ ja näytteessä on jo jäätä. Muuta suolan määrää. Kirjaa joka kerta lämpötila, jäätyneen veden osuus ja lämpötila, jossa jäätyminen alkoi. Kirjaa vähintään kolme mittausta. Ota mukaan myös puhdas vesi.",
+      "initial": {
+        "suola": 0,
+        "aika": 8
+      },
+      "locked": [
+        "aika"
+      ],
+      "vary": "suola",
+      "units": {
+        "suola": "g",
+        "aika": "min"
+      },
+      "names": {
+        "suola": "suola $100\\,\\text{g}$:ssa vettä",
+        "aika": "aika"
+      },
+      "measure": [
+        {
+          "key": "T",
+          "label": "$T$ ($^\\circ\\text{C}$)",
+          "decimals": 1
+        },
+        {
+          "key": "jaa",
+          "label": "jäätä ($\\%$)",
+          "decimals": 0
+        },
+        {
+          "key": "tAlku",
+          "label": "jäätyminen alkaa ($^\\circ\\text{C}$)",
+          "decimals": 1
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-vesi",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe B: puhdas vesi jäätyy",
+      "intro": "Miten puhtaan veden lämpötila muuttuu? Paina *Alkutila*. Silloin suolaa ei ole. Muuta aikaa. Kirjaa lämpötila ja jäätyneen veden osuus vähintään neljässä kohdassa, esimerkiksi $0$, $5$, $15$ ja $25\\,\\text{min}$ kohdalla.",
+      "initial": {
+        "suola": 0,
+        "aika": 0
+      },
+      "locked": [
+        "suola"
+      ],
+      "vary": "aika",
+      "units": {
+        "suola": "g",
+        "aika": "min"
+      },
+      "names": {
+        "suola": "suola $100\\,\\text{g}$:ssa vettä",
+        "aika": "aika"
+      },
+      "measure": [
+        {
+          "key": "T",
+          "label": "$T$ ($^\\circ\\text{C}$)",
+          "decimals": 1
+        },
+        {
+          "key": "jaa",
+          "label": "jäätä ($\\%$)",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-suolavesi",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Koe C: suolavesi jäätyy",
+      "intro": "Miten suolaveden lämpötila muuttuu? Paina *Alkutila*. Silloin suolaa on $3{,}0\\,\\text{g}$. Muuta aikaa. Kirjaa lämpötila ja jäätyneen veden osuus vähintään neljässä kohdassa. Vertaa lukemia puhtaaseen veteen.",
+      "initial": {
+        "suola": 3,
+        "aika": 0
+      },
+      "locked": [
+        "suola"
+      ],
+      "vary": "aika",
+      "units": {
+        "suola": "g",
+        "aika": "min"
+      },
+      "names": {
+        "suola": "suola $100\\,\\text{g}$:ssa vettä",
+        "aika": "aika"
+      },
+      "measure": [
+        {
+          "key": "T",
+          "label": "$T$ ($^\\circ\\text{C}$)",
+          "decimals": 1
+        },
+        {
+          "key": "jaa",
+          "label": "jäätä ($\\%$)",
+          "decimals": 0
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-suola",
+        "exp-vesi",
+        "exp-suolavesi"
+      ],
+      "title": "Johtopäätös",
+      "prompt": "Kirjoita kahdella tai kolmella lauseella, miten puhtaan veden ja suolaveden jäähtymiskäyrät eroavat toisistaan. Jäähtymiskäyrä näyttää, miten lämpötila muuttuu ajan kuluessa.",
+      "model": "Puhdas vesi alkaa jäätyä nollassa. Sen lämpötila pysyy samana koko jäätymisen ajan. Suolavesi alkaa jäätyä kylmemmässä lämpötilassa. Sen lämpötila laskee jäätymisen aikana. Lukemat ovat simulaation mallin arvoja.",
+      "criteria": [
+        "Kerroin, että puhtaan veden lämpötila pysyy samana jäätymisen ajan.",
+        "Kerroin, että suolavesi alkaa jäätyä kylmemmässä lämpötilassa.",
+        "Kerroin, että suolaveden lämpötila laskee jäätymisen aikana."
+      ]
+    },
+    {
+      "id": "koe1",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Koe 1: jäätyykö suolavesi samoin kuin vesi?",
+      "figure": "ke1-5/haude",
+      "prompt": "Tee haude (kylmä astia) dekantterilasiin: sekoita jäämurskaa ja ruokasuolaa. Jäätä pitää olla massaltaan noin kolme kertaa niin paljon kuin suolaa.\n\nMittaa toiseen koeputkeen $10\\,\\text{ml}$ tislattua vettä. Mittaa toiseen $10\\,\\text{ml}$ suolavettä, jossa on $3\\,\\text{g}$ ruokasuolaa $100\\,\\text{g}$:ssa vettä.\n\nJäähdytä kaksi koeputkea jää-suolahauteessa: toisessa on tislattua vettä ja toisessa suolavettä. Sekoita näytteitä.\n\nKirjaa lämpötila $30\\,\\text{s}$:n välein. Kirjaa myös hetki, jolloin näet ensimmäisen kerran jäätä.\n\nLopeta, kun näyte on jäähileinen eli siinä on paljon pieniä jääkiteitä. Älä jäädytä sitä kokonaan, sillä koeputki voi rikkoutua.\n\nKirjoita lopuksi, miten näytteiden lämpötilat muuttuivat jäätymisen aikana ja miten ne eroavat toisistaan.\n\nLämpömittari mittaa sen nesteen lämpötilan, joka on anturin (mittaavan pään) ympärillä. Se ei mittaa koko näytettä. Neste voi alijäähtyä eli jäähtyä alle jäätymislämpötilan ennen kuin jäätä alkaa muodostua.\n\n*Turvallisuus:* jää-suolahaude voi olla noin $-20\\,{}^\\circ\\text{C}$: käytä käsineitä. Älä koske hauteeseen paljain käsin. Käytä suojalaseja. Käytä digitaalilämpömittaria, älä lasista elohopeamittaria.\n\nJos lasi rikkoutuu, älä koske siruihin eli lasinpaloihin, vaan kerro heti opettajalle. Jos iho muuttuu valkoiseksi tai tunnottomaksi (et tunne ihoa), lopeta työ, lämmitä ihoa haalealla vedellä ja kerro heti opettajalle. Älä hiero ihoa.\n\nKaada haude ja näytteet lopuksi viemäriin ja huuhtele runsaalla vedellä. Jos hauteessa on lasinsiruja, älä kaada sitä viemäriin.",
+      "model": "Puhtaan veden lämpötila pysyy jäätymisen ajan lähes samana. Suolavesi alkaa jäätyä kylmemmässä lämpötilassa, ja sen lämpötila laskee jäätymisen aikana. Mitatut luvut riippuvat suolan määrästä ja mittaustavasta.",
+      "criteria": [
+        "Kirjasin kummankin näytteen lämpötilat ajan mukaan.",
+        "Merkitsin hetken, jolloin jäätä näkyi.",
+        "Vertasin näytteiden lämpötilaa jäätymisen aikana."
+      ]
+    },
+    {
+      "id": "koe2",
+      "stage": "tutki",
+      "type": "explain",
+      "optional": true,
+      "title": "Koe 2: mitä hanavedestä jää? (kotona)",
+      "prompt": "Laita puhtaalle lasille pisara hanavettä. Laita eri kohtaan pisara tislattua vettä. Anna pisaroiden kuivua. Kirjaa, jääkö lasiin jälki. Päättele, mitä havainto kertoo.\n\n*Turvallisuus:* käytä vain hanavettä ja tislattua vettä. Mitään ei maisteta.",
+      "model": "Jos hanaveden pisarasta jää jälki, vedessä on ollut liuenneita aineita. Ne jäivät lasille, kun vesi haihtui. Hanavesi on siis seos. Silmällä huomaa vain näkyvän jäämän (jäljelle jääneen aineen). Vaikka jälkeä ei näkyisi, se ei todista, että neste on puhdas aine.",
+      "criteria": [
+        "Kirjasin kummankin pisaran jäljen.",
+        "Päättelin, että näkyvä jälki on liuenneita aineita.",
+        "Mainitsin, ettei puuttuva jälki todista puhtautta."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Palaa ennusteeseesi",
+      "prompt": "Vertaa ennusteitasi simulaation lukemiin ja teoriaan. Miten vastaisit nyt mehua koskevaan kysymykseen?",
+      "predictions": [
+        "pred-1",
+        "pred-2"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Etsi virhe",
+      "prompt": "Opiskelija sanoo: ”Suola liukeni veteen eikä näy enää, joten neste on puhdasta vettä.” Mikä päättelyssä on vialla?",
+      "choices": [
+        {
+          "text": "Suola on yhä liuoksessa, joten neste on seos.",
+          "feedback": "Oikein. Liuennut aine ei häviä. Saat sen näkyviin, kun haihdutat veden pois.",
+          "correct": true
+        },
+        {
+          "text": "Suola on muuttunut liuetessaan vedeksi.",
+          "feedback": "Aineet eivät muutu liuetessaan (sekoittuessaan nesteeseen) toisiksi aineiksi. Suola on yhä nesteessä."
+        },
+        {
+          "text": "Suola ja vesi muodostavat uuden yhdisteen.",
+          "feedback": "Suolaliuos on seos: aineet eivät ole reagoineet keskenään, ja niiden suhde voi vaihdella."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Mittaustaulukosta",
+      "prompt": "Sulaa näytettä jäähdytettiin. Näytettä sekoitettiin koko ajan. Missä lämpötilassa näyte jäätyy?\n\n| aika (min) | $0$ | $2$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|\n| $T$ ($^\\circ\\text{C}$) | $40$ | $33$ | $27$ | $27$ | $27$ | $22$ |",
+      "answer": 27,
+      "unit": "°C",
+      "tolerance": 0.02,
+      "hints": [
+        "Missä kohdassa lämpötila ei muutu?",
+        "Kun puhdas aine jäätyy, sen lämpötila pysyy samana."
+      ],
+      "mistakes": [
+        {
+          "value": 40,
+          "feedback": "Tämä on lämpötila mittauksen alussa. Etsi kohta, jossa lämpötila pysyy samana."
+        },
+        {
+          "value": 22,
+          "feedback": "Tässä lämpötila laskee jo jäätymisen jälkeen. Etsi tasainen osa."
+        }
+      ],
+      "solution": "**Annettu:** taulukon lämpötilat: $40$, $33$, $27$, $27$, $27$ ja $22\\,{}^\\circ\\text{C}$\n\n**Kysytty:** jäätymislämpötila $T$ yksikössä $^\\circ\\text{C}$\n\n**Periaate:** Puhdas aine jäätyy tietyssä lämpötilassa, ja lämpötila pysyy jäätymisen ajan samana. Siksi käyrässä on tasainen kohta.\n\n**Kaava:** $T = T_\\text{tasainen}$\n\n**Muunnokset:** Ei tarvita: lämpötilat ovat valmiiksi celsiusasteina.\n\n**Sijoitus:** $$\\begin{aligned} T &= T_\\text{tasainen} \\\\ &= 27\\,{}^\\circ\\text{C} \\end{aligned}$$\n\n**Vastaus:** $27\\,{}^\\circ\\text{C}$, kaksi merkitsevää numeroa kuten taulukossa.\n\n**Järkevyys:** Lämpötila pysyi samana kolmessa peräkkäisessä mittauksessa ja laski vasta sen jälkeen. Tämä sopii jäätymiseen."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Vesi",
+      "prompt": "Miksi vesi ei ole vedyn ja hapen seos?",
+      "choices": [
+        {
+          "text": "Vedyn ja hapen atomit ovat sitoutuneet molekyyleiksi, ja aineella on omat ominaisuutensa.",
+          "feedback": "Oikein. Vesi on yhdiste: atomien suhde on aina sama, eikä vety tai happi erotu siitä sekoittamalla.",
+          "correct": true
+        },
+        {
+          "text": "Vesi on neste, ja seokset ovat aina joko kiinteitä aineita tai kaasuja.",
+          "feedback": "Seos voi olla myös neste, kuten suolavesi. Olomuoto ei ratkaise."
+        },
+        {
+          "text": "Vesi näyttää kirkkaalta, ja seoksissa näkyy aina eri aineita erikseen.",
+          "feedback": "Homogeenisessakin seoksessa osia ei erota silmällä. Ulkonäkö ei ratkaise."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "2. Ulkonäkö",
+      "prompt": "Voiko seos näyttää joka kohdasta samalta?",
+      "choices": [
+        {
+          "text": "Voi, sillä homogeenisen seoksen koostumus on sama joka kohdassa.",
+          "feedback": "Oikein. Esimerkiksi sokeriveden osia ei erota edes mikroskoopilla.",
+          "correct": true
+        },
+        {
+          "text": "Ei voi, sillä seoksessa eri aineet näkyvät aina erillisinä rakeina.",
+          "feedback": "Näin on vain heterogeenisessa seoksessa, esimerkiksi graniitissa."
+        },
+        {
+          "text": "Voi, mutta silloin kyse on puhtaasta aineesta eikä seoksesta.",
+          "feedback": "Ulkonäkö ei tee aineesta puhdasta. Sokerivesi näyttää tasaiselta, vaikka siinä on kaksi ainetta."
+        }
+      ]
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Hiukkasmalli",
+      "prompt": "Selitä, miten erotat hiukkasmallikuvasta alkuaineen, yhdisteen ja seoksen toisistaan.",
+      "model": "Alkuaineen kuvassa on vain yhden alkuaineen hiukkasia. Ne ovat joko yksittäisiä atomeja tai samanlaisia molekyylejä. Molekyyliyhdisteen kuvassa on vain yhdenlaisia molekyylejä, joissa on eri alkuaineiden atomeja. Seoksessa on vähintään kahdenlaisia hiukkasia, jotka eivät ole liittyneet toisiinsa.",
+      "criteria": [
+        "Kerroin, että alkuaineessa on vain yhtä alkuainetta.",
+        "Kerroin, että molekyyliyhdisteen molekyylit ovat keskenään samanlaisia ja niissä on eri alkuaineita.",
+        "Kerroin, että seoksessa on eri aineiden hiukkasia sekaisin."
+      ]
+    }
+  ]
+}
