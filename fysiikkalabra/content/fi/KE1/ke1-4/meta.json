@@ -1,0 +1,29 @@
+{
+  "id": "ke1-4",
+  "course": "KE1",
+  "title": "Jaksollinen järjestelmä kemiallisen päättelyn apuna",
+  "goals": [
+    "LOPS KE1: jaksollinen järjestelmä ja atomin rakenne elektronikuorimallin avulla",
+    "LOPS KE1: oppii käyttämään jaksollista järjestelmää kemiallisen päättelyn apuna",
+    "Täsmennys: pääryhmät, ulkoelektronit, metallit, epämetallit ja puolimetallit, tyypilliset ionit ja reaktiivisuus"
+  ],
+  "prerequisites": [
+    "ke1-3"
+  ],
+  "glossary": [
+    "jaksollinen järjestelmä",
+    "ryhmä",
+    "jakso",
+    "järjestysluku",
+    "ulkoelektroni",
+    "alkalimetalli",
+    "maa-alkalimetalli",
+    "halogeeni",
+    "jalokaasu",
+    "puolimetalli",
+    "atomimassa"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}
