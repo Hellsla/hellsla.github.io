@@ -118,7 +118,7 @@ Biomassan osuus energiasta on vain noin $11\,\%$.
 *Oletukset.* Oletin, että käyttöasteet ovat joka vuosi samat. Tuulisuus ja sademäärä vaihtelevat, joten huonona vuonna biomassavoimala käy enemmän ja päästö kasvaa. Oletin myös, että kulutus pysyy $380\,\text{GWh}$:ssa. Jos lämmitys ja liikenne sähköistyvät, kulutus kasvaa ja tuulivoimaloita tarvitaan lisää. Hinta ja sähköverkon vahvistaminen jäivät laskematta, vaikka ne voivat ratkaista päätöksen.
 
 ### Hyväksytään myös
-Mikä tahansa tuotantotapa tai yhdistelmä saa täydet pisteet, kun suositus kattaa vuoden energian ja joko kattaa talven huipun tai kertoo, kuinka paljon tehoa puuttuu ja miten se hankitaan. Lisäksi päästö on laskettu oikein, rajoitukset on käsitelty ja vastaperuste ja oletukset on esitetty. Esimerkiksi:
+Mikä tahansa tuotantotapa tai yhdistelmä saa täydet pisteet, kun suositus kattaa vuoden energian ja joko kattaa talven huipun tai kertoo, kuinka paljon tehoa puuttuu ja miten se hankitaan. Lisäksi edellytetään, että päästö on laskettu oikein, rajoitukset on käsitelty ja vastaperuste ja oletukset on esitetty. Esimerkiksi:
 
 - *Pieni ydinvoimala.* Se tuottaa $$ \begin{aligned} &0{,}90 \cdot 60\,\text{MW} \\ &\cdot 8760\,\text{h} \\ &\approx 473\,\text{GWh} \end{aligned} $$ vuodessa eli enemmän kuin kaupunki tarvitsee, ja koko kulutuksen päästö olisi vain $$ \begin{aligned} &12\,\text{g/kWh} \\ &\cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 4{,}6 \cdot 10^{3}\,\text{t} \end{aligned} $$. Perustelussa on käsiteltävä, että voimalaa ei vielä ole saatavilla ja rakentaminen kestää yli kymmenen vuotta (mitä kaupunki tekee sillä välin), että huipusta puuttuu $20\,\text{MW}$ ja että käytetty polttoaine on loppusijoitettava.
 - *Tuulivoima ja maakaasuvoimala varavoimana.* Kun kaasuvoimala käy vain tyynillä jaksoilla, päästö jää pieneksi. Perustelussa arvioidaan, kuinka suuri osa energiasta tuotetaan kaasulla, ja lasketaan sen päästö.
@@ -210,7 +210,7 @@ m &= 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 2\,460\,000\
 \end{aligned}
 $$
 Siksi ero on vain $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1{,}3\,\%$ kivihiilen päästöstä. Lähteen 1 oma vaihteluväli $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$ antaisi tulokseksi $21\,\text{kg}\text{–}168\,\text{kg}$, joten lähteen sisäinen epävarmuus on suurempi kuin lähteiden välinen ero.
-Johtopäätös: ero lähteiden välillä ei muuta sitä, että tuulivoiman päästö on vain murto-osa kivihiilen päästöstä, joten se ei vaikuta tuotantotapojen vertailuun. Se vaikuttaa vain siihen, voiko tuulivoimaa kutsua päästöttömäksi: käytön osalta voi, koko elinkaaren osalta ei.
+Johtopäätös: ero lähteiden välillä ei muuta sitä, että tuulivoiman päästö on vain murto-osa kivihiilen päästöstä, joten ero ei vaikuta tuotantotapojen vertailuun. Se vaikuttaa vain siihen, voiko tuulivoimaa kutsua päästöttömäksi: käytön osalta voi, koko elinkaaren osalta ei.
 
 ### Hyväksytään myös
 

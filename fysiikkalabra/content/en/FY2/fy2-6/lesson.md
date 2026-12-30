@@ -98,7 +98,7 @@ Different ways of producing energy are compared with the same questions:
 - **Cost:** how much it costs to produce the electricity.
 - **Power:** how large a single power plant is.
 - **Transportability:** whether the energy source can be brought to the plant, like fuel, or whether the plant has to be built where the wind or flowing water is.
-- **Storability:** fuel and a water reservoir can be stored, but wind and solar radiation cannot.
+- **Storability:** fuel can be stored and water can be collected in a reservoir, but wind and solar radiation cannot be stored.
 - **Safety:** the effect and risk of an accident.
 - **Environment:** emissions, land use, nature and waste.
 

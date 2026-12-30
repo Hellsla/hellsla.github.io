@@ -143,7 +143,7 @@ $$
 **Muunnokset:** $E_\text{hyöty} = 18\,000 \cdot 3{,}6\,\text{MJ} = 64\,800\,\text{MJ}$; $1\,000\,\text{g} = 1\,\text{kg}$
 **Sijoitus:** Pelletit: $m = \dfrac{112\,\tfrac{\text{g}}{\text{MJ}} \cdot 64\,800\,\text{MJ}}{0{,}85} \approx 8{,}54 \cdot 10^{6}\,\text{g} \approx 8540\,\text{kg}$. Öljy: $m = \dfrac{74\,\tfrac{\text{g}}{\text{MJ}} \cdot 64\,800\,\text{MJ}}{0{,}90} \approx 5{,}33 \cdot 10^{6}\,\text{g} \approx 5330\,\text{kg}$
 **Vastaus:** Pelletit vapauttavat poltettaessa noin $8500\,\text{kg} = 8{,}5\,\text{t}$ ja öljy noin $5300\,\text{kg} = 5{,}3\,\text{t}$ hiilidioksidia vuodessa. Vastaus on annettu kahdella merkitsevällä numerolla, koska päästökerroin $74\,\text{g/MJ}$ on annettu kahdella.
-**Järkevyys:** Pellettien päästö on noin $1{,}6$-kertainen, ja päästökertoimien suhde $\tfrac{112}{74} \approx 1{,}5$ on lähes sama. Loppu tulee pelletin pienemmästä hyötysuhteesta. Tonnien suuruusluokka sopii omakotitalon lämmitykseen.
+**Järkevyys:** Pellettien päästö on noin $1{,}6$-kertainen, ja päästökertoimien suhde $\tfrac{112}{74} \approx 1{,}5$ on lähes sama. Loppu tulee pellettikattilan pienemmästä hyötysuhteesta. Tonnien suuruusluokka sopii omakotitalon lämmitykseen.
 
 ### d)
 **Kysytty:** millä ehdoilla pellettilämmitys voi olla ilmaston kannalta öljylämmitystä parempi

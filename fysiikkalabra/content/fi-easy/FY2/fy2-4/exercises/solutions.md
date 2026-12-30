@@ -223,7 +223,7 @@ Ero otetussa energiassa johtuu hyötysuhteesta. Sähköauto hyödyntää $90\,\%
 **Järkevyys:** Hyötysuhteiden suhde $0{,}90 : 0{,}25 = 3{,}6$ ja hyötyenergioiden suhde $15{,}3 : 13{,}3 = 1{,}15$ antavat $3{,}6 : 1{,}15 = 3{,}1$, kuten pitääkin. Tarkastelu koskee vain autojen omaa energiankäyttöä. Sähkön ja bensiinin tuotannon häviöt eivät ole mukana. Tulos ei siis yksin ratkaise, kumpi on ympäristön kannalta parempi.
 
 ## fy2-4-L3-05
-**Annettu:** taulukosta ledilampun otettu sähköenergia $E_\text{o}$ ja lämpöenergiaksi muuttunut energia $E_\text{h}$. Viimeisellä rivillä $t = 240\,\text{s}$, $E_\text{o} = 2160\,\text{J}$ ja $E_\text{h} = 1510\,\text{J}$. Opiskelijan tulos $\eta = 70\,\%$. Käyttöaika $3{,}0\,\text{h}$ vuorokaudessa, $365$ vuorokautta. Hinta $0{,}20\,\text{€/kWh}$
+**Annettu:** taulukosta ledilampun ottama sähköenergia $E_\text{o}$ ja lämpöenergiaksi muuttunut energia $E_\text{h}$. Viimeisellä rivillä $t = 240\,\text{s}$, $E_\text{o} = 2160\,\text{J}$ ja $E_\text{h} = 1510\,\text{J}$. Opiskelijan tulos $\eta = 70\,\%$. Käyttöaika $3{,}0\,\text{h}$ vuorokaudessa, $365$ vuorokautta. Hinta $0{,}20\,\text{€/kWh}$
 **Kysytty:** opiskelijan virhe, lampun oikea hyötysuhde $\eta$, vuodessa lämpöenergiaksi muuttuva sähköenergia $E_\text{h,v}$ kilowattitunteina ja sen hinta
 **Periaate:** Hyötysuhde on hyötyenergian osuus otetusta energiasta. Mitattu lämpö on häviöenergiaa eikä hyötyä. Ledilampun hyöty on valo.
 

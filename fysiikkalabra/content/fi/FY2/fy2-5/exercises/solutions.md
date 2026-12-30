@@ -195,7 +195,7 @@ $$. Opiskelijan tulos $78\,\text{MJ}$ on tuhat kertaa liian pieni. Kaava, kivihi
 ## fy2-5-L2-07
 **Annettu:** taulukko $(t, m)$, pellettien lämpöarvo $H = 17\,\tfrac{\text{MJ}}{\text{kg}}$; pelletit palavat tasaisesti
 **Kysytty:** teho $P$, jolla palamisessa vapautuu energiaa, kilowatteina
-**Periaate:** Poltin palaa tasaisesti, joten massa pienenee tasaisesti ja kuvaaja $m(t)$ on suora; sen kulmakerroin kertoo palavan massan minuutissa. Poltetusta massasta vapautuu energia $E = Hm$, ja teho on energia aikayksikköä kohti, $P = E : t$ (luku *Teho*).
+**Periaate:** Pelletit palavat tasaisesti, joten massa pienenee tasaisesti ja kuvaaja $m(t)$ on suora; sen kulmakerroin kertoo palavan massan minuutissa. Poltetusta massasta vapautuu energia $E = Hm$, ja teho on energia aikayksikköä kohti, $P = E : t$ (luku *Teho*).
 **Kuvaajan lukeminen:** Kun pisteet $(t, m)$ piirretään, ne asettuvat likimain samalle laskevalle suoralle, koska massa pienenee joka $10$ minuutissa noin $0{,}65\,\text{kg}$ (mittauspisteiden pieni hajonta kuuluu mittaukseen).
 
 Piirretään pisteiden kautta sopiva suora ja luetaan sen kulmakerroin suoran päistä, jotka osuvat pisteisiin $(0\,\text{min}, 12{,}00\,\text{kg})$ ja $(40\,\text{min}, 9{,}40\,\text{kg})$: $k = \dfrac{9{,}40\,\text{kg} - 12{,}00\,\text{kg}}{40\,\text{min} - 0\,\text{min}} = -0{,}065\,\tfrac{\text{kg}}{\text{min}}$.

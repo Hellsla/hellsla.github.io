@@ -95,8 +95,8 @@ Eri tuotantotapoja vertaillaan samoilla kysymyksillä:
 
 - **Hinta:** kuinka paljon sähkön tuottaminen maksaa.
 - **Teho:** kuinka suuri yksi voimala on.
-- **Kuljetettavuus:** voiko energialähteen tuoda voimalaan, kuten polttoaineen. Tai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on.
-- **Varastoitavuus:** polttoaineen ja vesialtaan voi varastoida. Tuulta ja auringonsäteilyä ei voi.
+- **Kuljetettavuus:** voiko energialähteen, kuten polttoaineen, tuoda voimalaan? Vai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on?
+- **Varastoitavuus:** polttoainetta voi varastoida ja vettä voi kerätä altaaseen. Tuulta ja auringonsäteilyä ei voi varastoida.
 - **Turvallisuus:** onnettomuuden vaikutus ja riski.
 - **Ympäristö:** päästöt, maankäyttö, luonto ja jätteet.
 
@@ -328,4 +328,4 @@ Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Ajatella
 - Voimaloita kuvataan ominaisuuksilla, jotka eivät sulje toisiaan pois: sääriippuvainen (tuuli, aurinko), hyvin säädettävä (vesi, polttoaine) ja yleensä tasaisesti ajettava perusvoima (ydinvoima).
 - Vakioteholla tuotettu energia on $E = P \cdot t$. Jos teho vaihtelee, $P$ on keskiteho. Keskiteho on vuosienergia jaettuna vuoden tuntimäärällä $8760\,\text{h}$.
 - Voimaloita vertaillaan hinnan, tehon, kuljetettavuuden, varastoitavuuden, turvallisuuden ja ympäristövaikutusten mukaan.
-- Suuruusluokat vertaillaan kymmenen potensseilla. Olkiluoto 3:n nimellisteho on yli kolmesataa kertaa tuulivoimalan nimellisteho.
+- Suuruusluokkia vertaillaan kymmenen potensseilla. Olkiluoto 3:n nimellisteho on yli kolmesataa kertaa tuulivoimalan nimellisteho.

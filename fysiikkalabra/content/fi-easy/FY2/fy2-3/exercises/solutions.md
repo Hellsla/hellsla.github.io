@@ -92,7 +92,7 @@ $$. Vedenkeittimen tyypillinen teho on noin $2\,\text{kW}$. Tulos sopii siis hyv
 **Muunnokset:** $6 \cdot 1{,}5\,\text{W} = 9{,}0\,\text{W}$. Sijoitetaan $1\,\text{W} = 10^{-3}\,\text{kW}$, jolloin saadaan $9{,}0\,\text{W} = 9{,}0 \cdot 10^{-3}\,\text{kW} = 0{,}0090\,\text{kW}$.
 **Sijoitus:** $E = 0{,}0090\,\text{kW} \cdot 8760\,\text{h} = 78{,}84\,\text{kWh}$
 **Vastaus:** $79\,\text{kWh}$. Siinä on kaksi merkitsevää numeroa, kuten tehossa $1{,}5\,\text{W}$.
-**Järkevyys:** Yhdeksän wattia kuluttaa vuorokaudessa $9\,\text{W} \cdot 24\,\text{h} = 216\,\text{Wh} \approx 0{,}22\,\text{kWh}$. Vuodessa eli $365\,\text{vrk}$ aikana se on noin $80\,\text{kWh}$. Hinta olisi noin $16\,\text{€}$ vuodessa. Pienikin teho maksaa, kun se kestää koko vuoden.
+**Järkevyys:** Yhdeksän wattia kuluttaa vuorokaudessa $9\,\text{W} \cdot 24\,\text{h} = 216\,\text{Wh} \approx 0{,}22\,\text{kWh}$. Vuodessa eli $365\,\text{vrk}$:n aikana se on noin $80\,\text{kWh}$. Hinta olisi noin $16\,\text{€}$ vuodessa. Pienikin teho maksaa, kun se kestää koko vuoden.
 
 ## fy2-3-L3-01
 **Annettu:** hehkulampun teho $60\,\text{W}$, LEDin teho $8{,}0\,\text{W}$, käyttöaika $4{,}0\,\text{h}$ vuorokaudessa $365\,\text{vrk}$, hinta $0{,}20\,\text{€/kWh}$
@@ -187,7 +187,7 @@ $$. Siis $E_\text{yht} = 1960 \cdot 10^{-3}\,\text{kWh} = 1{,}96\,\text{kWh}$.
 **Muunnokset:** $1\,\text{min} = 1\,\text{h} : 60$, joten $90\,\text{min} = 90 \cdot (1\,\text{h} : 60) = 1{,}5\,\text{h}$.
 **Sijoitus:** $E = 2{,}0\,\text{kW} \cdot 1{,}5\,\text{h} = 3{,}0\,\text{kWh}$
 **Vastaus:** $3{,}0\,\text{kWh}$. Siinä on kaksi merkitsevää numeroa, kuten tehossa. Virhe oli se, että aikaa ei muutettu tunneiksi.
-**Järkevyys:** Tunnissa uuni kuluttaa $2{,}0\,\text{kWh}$. Puolessatoista tunnissa kuluu vähän enemmän, $3{,}0\,\text{kWh}$. Opiskelijan tulos olisi $60$ kertaa liian suuri, koska minuutteja on $60$ kertaa niin monta kuin tunteja.
+**Järkevyys:** Tunnissa uuni kuluttaa $2{,}0\,\text{kWh}$. Puolessatoista tunnissa kuluu puolitoista kertaa niin paljon, $3{,}0\,\text{kWh}$. Opiskelijan tulos olisi $60$ kertaa liian suuri, koska minuutteja on $60$ kertaa niin monta kuin tunteja.
 
 ## fy2-3-L2-07
 **Annettu:** taulukon mittauspisteet $(t;\ E)$: $(0\,\text{min};\ 0{,}00\,\text{kWh})$, $(10\,\text{min};\ 0{,}31\,\text{kWh})$, $(20\,\text{min};\ 0{,}59\,\text{kWh})$, $(30\,\text{min};\ 0{,}91\,\text{kWh})$, $(40\,\text{min};\ 1{,}19\,\text{kWh})$ ja $(50\,\text{min};\ 1{,}51\,\text{kWh})$

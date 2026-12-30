@@ -237,7 +237,7 @@
       "min": 3,
       "question": {
         "type": "choice",
-        "prompt": "Lue simulaation näytöstä hyötyteho $P_\\text{a}$ ja laske tehojen suhde $P_\\text{a} : P_\\text{o}$. Valitse taulukosta vähintään kaksi riviä, joilla aika on eri, ja laske kummaltakin energioiden suhde $E_\\text{a} : E_\\text{o}$. Mitä havaitset?",
+        "prompt": "Lue simulaation näytöstä hyötyteho $P_\\text{a}$ ja laske tehojen suhde $P_\\text{a} : P_\\text{o}$. Valitse taulukosta vähintään kaksi riviä, joilla aika on eri, ja laske jokaiselta energioiden suhde $E_\\text{a} : E_\\text{o}$. Mitä havaitset?",
         "choices": [
           {
             "text": "Energioiden suhde on jokaisella rivillä $5\\,\\%$ eli sama kuin tehojen suhde. Energiat kuitenkin kasvavat ajan mukana.",

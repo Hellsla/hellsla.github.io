@@ -284,7 +284,7 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 **Muunnokset:** Ei tarvita: massat ovat kilogrammoina.
 **Sijoitus:** $m_\text{p} = \dfrac{H_\text{b}m_\text{b}}{H_\text{p}} = \dfrac{43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 12\,\text{kg}}{15\,\tfrac{\text{MJ}}{\text{kg}}} = 34{,}4\,\text{kg}$ (väliarvo $E = 516\,\text{MJ}$)
 **Vastaus:** $m_\text{p} \approx 34\,\text{kg}$, kaksi merkitsevää numeroa kuten massassa $12\,\text{kg}$.
-**Järkevyys:** Bensiinin lämpöarvo on noin kolme kertaa polttopuun lämpöarvo ($43 : 15 \approx 2{,}9$). Siksi puuta tarvitaan noin kolme kertaa enemmän: $3 \cdot 12\,\text{kg} \approx 36\,\text{kg}$. Tulos sopii tähän.
+**Järkevyys:** Bensiinin lämpöarvo on noin kolme kertaa polttopuun lämpöarvo ($43 : 15 \approx 2{,}9$). Siksi puuta tarvitaan noin kolme kertaa niin paljon: $3 \cdot 12\,\text{kg} \approx 36\,\text{kg}$. Tulos sopii tähän.
 
 ## fy2-5-L1-10
 **Kysytty:** täyden bensiinitankin palamisessa vapautuvan energian $E$ suuruusluokka.

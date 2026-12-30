@@ -197,14 +197,14 @@ Moni laite käyttää energiaa myös silloin, kun se näyttää olevan pois pä�
 Sähkölaskun yksi osa riippuu kulutuksesta. Se on kulutettu energia kertaa yksikköhinta. Laskussa on yleensä myös perusmaksuja. Ne eivät riipu kulutuksesta. Joissakin sopimuksissa on myös tehomaksu. Se riippuu suurimmasta käytetystä tehosta. Tässä luvussa käytetään pyöreää esimerkkihintaa $20\,\text{snt/kWh}$ eli $0{,}20\,\text{€/kWh}$. Hinta on samaa suuruusluokkaa kuin kotitalouden sähkön kokonaishinta vuonna 2025. Tilastokeskuksen mukaan kokonaishinta oli noin $18\,\text{snt/kWh}$, kun energia, siirto ja verot lasketaan yhteen. Esimerkkihinta on pyöristetty ylöspäin. Todellinen hinta vaihtelee sopimuksen ja vuodenajan mukaan.
 
 ## Esimerkki
-Television teho on $80\,\text{W}$, ja se on päällä $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$ ajan. Mitä television katsominen maksaa kuukaudessa, kun sähkön hinta on $20\,\text{snt/kWh}$?
+Television teho on $80\,\text{W}$, ja se on päällä $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$:n ajan. Mitä television katsominen maksaa kuukaudessa, kun sähkön hinta on $20\,\text{snt/kWh}$?
 
 <!-- vaihe -->
 
 **Tunnetut ja kysytty.**
 
 - Teho $P = 80\,\text{W}$,
-- käyttöaika $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$ ajan ja
+- käyttöaika $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$:n ajan ja
 - hinta $20\,\text{snt/kWh}$.
 
 Kysytään kuukauden sähkön hintaa.

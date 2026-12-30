@@ -279,7 +279,7 @@ $$
 **Kaava:** $E = P_\text{ka}\, t$ ja $P_\text{ka} = o\, P_\text{nim}$, joten $E = o\, P_\text{nim}\, t$ ja $\dfrac{E_\text{ydin}}{E_\text{tuuli}} = \dfrac{o_\text{ydin} P_\text{nim}\, t}{o_\text{tuuli} P_\text{nim}\, t} = \dfrac{o_\text{ydin}}{o_\text{tuuli}}$
 **Muunnokset:** Ei tarvita: nimellisteho ja aika supistuvat pois.
 **Sijoitus:** $\dfrac{E_\text{ydin}}{E_\text{tuuli}} = \dfrac{0{,}90}{0{,}33} = 2{,}727$
-**Vastaus:** Ydinvoimala tuottaa vuodessa $2{,}7$-kertaisen energian tuulipuistoon verrattuna, kaksi merkitsevää numeroa kuten osuuksissa $0{,}90$ ja $0{,}33$.
+**Vastaus:** $2{,}7$-kertainen energia tuulipuistoon verrattuna, kaksi merkitsevää numeroa kuten osuuksissa $0{,}90$ ja $0{,}33$.
 **Järkevyys:** Tarkistus vuosienergioilla: ydinvoima $$
 \begin{aligned}
 &0{,}90 \cdot 600\,\text{MW} \cdot 8760\,\text{h} \\
@@ -370,7 +370,7 @@ Tuulivoima kattaa viikon kulutuksesta vain $490 : 1615 = 0{,}30$ eli $30\,\%$, v
 
 ## fy2-6-L3-05
 **Annettu:** tuulipuisto $P_\text{nim} = 100\,\text{MW}$, keskiteho $33\,\%$, $K = 120$ milj. euroa, käyttöikä $25\,\text{a}$, $12\,\text{g/kWh}$; ydinvoimala $1200\,\text{MW}$, $90\,\%$, $K = 6000$ milj. euroa, $60\,\text{a}$, $12\,\text{g/kWh}$; vuosi $8760\,\text{h}$
-**Kysytty:** a) vuosienergiat; b) rakennuskustannus tuotettua megawattituntia kohti, tuulipuisto laatikkoon; c) elinkaaren päästöistä vuoden tuotannolle kuuluva päästö hiilidioksidiekvivalentteina; d) perusteltu vertailu
+**Kysytty:** a) vuosienergiat; b) rakennuskustannus tuotettua megawattituntia kohti, tuulipuisto laatikkoon; c) vuosituotannon elinkaaripäästöt hiilidioksidiekvivalentteina; d) perusteltu vertailu
 **Periaate:** Vuosienergia on keskiteho kerrottuna vuoden pituudella, ja keskiteho on osuus nimellistehosta. Koko käyttöiän aikana tuotettu energia on vuosienergia kerrottuna käyttöiällä.
 
 Kustannus energiaa kohti on rakennuskustannus jaettuna käyttöiän energialla. Päästö on päästökerroin kerrottuna energialla.

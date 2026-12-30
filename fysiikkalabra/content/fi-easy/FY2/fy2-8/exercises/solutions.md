@@ -37,7 +37,7 @@ $$. Tämä on lähellä tulosta. Päästö on vain vajaa neljännes kilogrammaa 
 **Kaava:** $m_1 = e_1 \cdot E$ ja $m_2 = e_2 \cdot E$. Energia $E$ on sama, joten $\dfrac{m_2}{m_1} = \dfrac{e_2 \cdot E}{e_1 \cdot E} = \dfrac{e_2}{e_1}$
 **Muunnokset:** Ei tarvita: kertoimet ovat samassa yksikössä $\text{g/kWh}$, joten yksikkö supistuu.
 **Sijoitus:** $e_2 : e_1 = 490\,\text{g/kWh} : 41\,\text{g/kWh} = 11{,}95$
-**Vastaus:** noin $12$ kertaa. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimessa $41\,\text{g/kWh}$.
+**Vastaus:** noin $12$-kertainen. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimessa $41\,\text{g/kWh}$.
 **Järkevyys:** Pyöristetyillä luvuilla $500 : 40 = 12{,}5$. Tämä on lähellä tulosta. Tarkistus kertolaskulla: yhdestä kilowattitunnista syntyy kattopaneeleilla $41\,\text{g}$. Lisäksi $12 \cdot 41\,\text{g} = 492\,\text{g}$. Se on lähes maakaasun $490\,\text{g}$.
 ## fy2-8-L1-05
 **Annettu:** energia $E = 2{,}4\,\text{kWh}$; maakaasusähkön päästökerroin $e = 490\,\text{g/kWh}$ luetaan kuvasta
@@ -134,7 +134,7 @@ $$.
 **Kaava:** polttoaineen energia $E = V \cdot h$ ja päästö $m = e \cdot E$; bussin päästö matkustajaa kohti $m_\text{bussi} = \dfrac{e_\text{b} \cdot V_\text{b} \cdot h_\text{b}}{N}$, auton $m_\text{auto} = e_\text{a} \cdot V_\text{a} \cdot h_\text{a}$ ja suhde $\dfrac{m_\text{auto}}{m_\text{bussi}} = \dfrac{e_\text{a} \cdot V_\text{a} \cdot h_\text{a} \cdot N}{e_\text{b} \cdot V_\text{b} \cdot h_\text{b}}$, missä $N$ on bussin matkustajien määrä, $e$ päästökerroin, $V$ polttoaineen määrä ja $h$ energiasisältö litraa kohti
 **Muunnokset:** Ei tarvita: litrat ja megajoulet supistuvat, ja päästöt tulevat grammoina.
 **Sijoitus:** $m_\text{bussi} = 74\,\text{g/MJ} \cdot 30\,\textsf{l} \cdot 36\,\text{MJ/}\textsf{l} : 25 = 79\,920\,\text{g} : 25 = 3196{,}8\,\text{g}$, $m_\text{auto} = 69\,\text{g/MJ} \cdot 6{,}0\,\textsf{l} \cdot 32\,\text{MJ/}\textsf{l} = 13\,248\,\text{g}$, ja $13\,248\,\text{g} : 3196{,}8\,\text{g} = 4{,}14$
-**Vastaus:** $4{,}1$ kertaa. Tuloksessa on kaksi merkitsevää numeroa, kuten kulutuksissa $6{,}0\,\textsf{l}$ ja $30\,\textsf{l}$.
+**Vastaus:** noin $4{,}1$-kertainen. Tuloksessa on kaksi merkitsevää numeroa, kuten kulutuksissa $6{,}0\,\textsf{l}$ ja $30\,\textsf{l}$.
 **Järkevyys:** Bussi kuluttaa viisi kertaa enemmän polttoainetta kuin auto. Sen päästö jakautuu kuitenkin $25$ matkustajalle, joten matkustajaa kohti päästö on pienempi. Pyöristetyillä luvuilla $13\,000 : 3200 \approx 4$.
 
 ## fy2-8-L1-06

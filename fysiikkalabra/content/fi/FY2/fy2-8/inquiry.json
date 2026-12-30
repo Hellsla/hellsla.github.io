@@ -29,7 +29,7 @@
         {
           "text": "Kemiallinen energia muuttuu lämpöenergiaksi, ja kivihiilen hiili poistuu hiilidioksidina savukaasuissa.",
           "correct": true,
-          "feedback": "Oikein. Palaessa kemiallinen energia vapautuu (luku *Polttoaineet ja lämpöarvo*), ja polttoaineen hiiliatomit yhtyvät happeen: $\\text{C} + \\text{O}_2 \\rightarrow \\text{CO}_2$. Siksi hiilipitoisen polttoaineen polttamisessa syntyy aina energian lisäksi hiilidioksidia."
+          "feedback": "Oikein. Palaessa kemiallinen energia vapautuu (luku *Polttoaineet ja lämpöarvo*), ja polttoaineen hiiliatomit yhtyvät happeen: $\\text{C} + \\text{O}_2 \\rightarrow \\text{CO}_2$. Siksi hiilipitoisen polttoaineen palaessa vapautuu energian lisäksi aina hiilidioksidia."
         },
         {
           "text": "Kivihiili muuttuu palaessaan kokonaan energiaksi, joten savukaasuihin ei jää lainkaan hiiltä tai muuta ainetta.",

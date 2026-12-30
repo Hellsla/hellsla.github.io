@@ -64,7 +64,7 @@ Takassa poltettavasta puusta halutaan saada energiaa $43\,\text{MJ}$. Puun lämp
 Enemmän. Yhdestä kilogrammasta vapautuu vain $15\,\text{MJ}$. Siksi puuta tarvitaan noin $2{,}9\,\text{kg}$.
 ```
 
-Lämpöarvo on energia massayksikköä kohti. Siksi vapautuva energia on suoraan verrannollinen palaneen polttoaineen massaan: kaksi kertaa enemmän polttoainetta vapauttaa kaksi kertaa enemmän energiaa. Tästä saadaan laki, jolla vapautuva energia lasketaan.
+Lämpöarvo on energia massayksikköä kohti. Siksi vapautuva energia on suoraan verrannollinen palaneen polttoaineen massaan: kun massa kaksinkertaistuu, myös vapautuva energia kaksinkertaistuu. Tästä saadaan laki, jolla vapautuva energia lasketaan.
 
 <figure class="unit-photo"><img src="pics/fy2/garzweiler-excavator.webp" alt="Valtava kaivinkone isossa hiekkaisessa kaivoksessa."><figcaption>Kaivinkone Garzweilerin kaivoksessa Saksassa. Kaivoksesta kaivetaan ruskohiiltä. Se on kosteaa, ja sen lämpöarvo on pieni.</figcaption></figure>
 

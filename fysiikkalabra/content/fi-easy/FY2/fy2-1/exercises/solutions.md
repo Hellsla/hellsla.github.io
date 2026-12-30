@@ -286,7 +286,7 @@ b) Kulutus on noin $2{,}2 \cdot 10^{2}\,\text{GJ}$ eli $220\,\text{GJ}$ asukasta
 
 c) Fossiilista energiaa on korvattava yli $70\,\text{PJ}$ (kaksi merkitsevää numeroa kuten tiedoissa), esimerkiksi $71\,\text{PJ}$. Silloin fossiilista energiaa jää $399\,\text{PJ}$ eli $33{,}25\,\%$, ja osuus on alle kolmanneksen.
 
-Energian säilymislaki ei selitä, miksi kokonaiskulutus pysyy samana. Se on tehtävän oletus. Laki kertoo, mitä oletuksesta seuraa. Energiaa ei synny eikä katoa. Siksi korvattava fossiilinen energia on tuotettava toisesta lähteestä. Vesi- ja tuulivoiman on tuotettava yli $70\,\text{PJ}$ nykyistä enemmän eli yli $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
+Energian säilymislaki ei selitä, miksi kokonaiskulutus pysyy samana. Se on tehtävän oletus. Laki kertoo, mitä oletuksesta seuraa. Energiaa ei synny eikä katoa. Siksi korvattavaa fossiilista energiaa vastaava määrä on tuotettava toisella energialähteellä. Vesi- ja tuulivoiman on tuotettava yli $70\,\text{PJ}$ nykyistä enemmän eli yli $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
 **Järkevyys:** Osuus on alle $100\,\%$. Takaisinlasku: $$
 \begin{aligned}
 &218\,\text{GJ} \cdot 5{,}5 \cdot 10^{6} \\

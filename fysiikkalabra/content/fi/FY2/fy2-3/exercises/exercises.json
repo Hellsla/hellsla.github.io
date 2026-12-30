@@ -333,7 +333,7 @@
         },
         {
           "text": "Teho kasvaa nelinkertaiseksi.",
-          "feedback": "Kun aika puolittuu, teho kaksinkertaistuu, sillä teho on kääntäen verrannollinen aikaan, ei ajan neliöön. Ajan puolittuminen kaksinkertaistaa tehon, ei nelinkertaista sitä."
+          "feedback": "Teho on kääntäen verrannollinen aikaan, ei ajan neliöön. Siksi ajan puolittuminen kaksinkertaistaa tehon eikä nelinkertaista sitä."
         }
       ]
     },

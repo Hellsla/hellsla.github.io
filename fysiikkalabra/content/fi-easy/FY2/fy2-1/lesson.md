@@ -151,7 +151,7 @@ Kysytään lämpöenergiaa $E_\text{lämpö}$. Kitka muuttaa laskun aikana mekaa
 
 <!-- vaihe -->
 
-**Periaate.** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Alussa kaikki energia on potentiaalienergiaa. Pohjalla energia on jakautunut kahtia. Osa on liike-energiaa ja osa on lämpöenergiaa. Kitka on muuttanut osan energiasta lämpöenergiaksi.
+**Periaate.** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Alussa kaikki energia on potentiaalienergiaa. Pohjalla energia on jakautunut kahteen osaan. Osa on liike-energiaa ja osa on lämpöenergiaa. Kitka on muuttanut osan energiasta lämpöenergiaksi.
 
 <!-- vaihe -->
 

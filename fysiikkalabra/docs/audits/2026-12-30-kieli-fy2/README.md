@@ -12,7 +12,8 @@ Työjonon kohta 121.8 (B 1190). Vaihe 1 teki luettelon ja vaihe 2 korjaukset; ri
 - **Yhteiset sanamuodot:** ”Arvo löytyy MAFY-taulukosta *X*.”, ”noin $\pm 4\,\%$:n tarkkuudella” ja ”Miten päättelit vastauksesi?”.
 - Vastaukset, lukuarvot, tunnukset, tarkistimen arvot ja vaihtoehtojen järjestys ovat ennallaan. Kaavat ovat joka virkkeessä samat kuin ennen, koska käännöstarkistin vertaa niitä muihin kieliin.
 - **Englanti:** kolme muutosta, koska samassa kohdassa oli sama virhe tai epäselvyys: fy2-6:n kuvan ”unit-power” vaihtoteksti, fy2-1-L3-04 c (”the replaced energy” → ”the replacement energy”) ja fy2-6-L2-07 b (kysymys siitä, mitä taulukosta puuttuu). Muissa painon 3 kohdissa englanti on selvä.
-- **Selkosuomi:** 139 muutosta kohtiin, joissa oli täsmälleen sama epäselvä tai virheellinen virke. Ne luetellaan lopussa.
+- **Katselmoinnit:** kaikkien osien kolme katselmointia tehtiin; kaksi pakollista ja noin 30 selvää kielikorjausta tehtiin, loput ehdotukset ovat tiedostossa `katselmointi-ehdotukset.md`.
+- **Selkosuomi:** 164 muutosta kohtiin, joissa oli täsmälleen sama epäselvä tai virheellinen virke. Ne luetellaan lopussa.
 
 ## Yhteenveto
 
@@ -758,3 +759,28 @@ Luetteloon ei otettu makuasioita, desimaalipilkkuja, kaavojen merkintätapaa eik
 | fy2-4/inquiry.json | `Sanon, että hehkulampussa suurin osa sähköenergiasta muuttuu lämpöenergiaksi eikä valoksi.` | `Sanoin, että hehkulampussa suurin osa sähköenergiasta muuttuu lämpöenergiaksi eikä valoksi.` |
 | fy2-4/inquiry.json | `Sanon, että lämpö on tässä häviö, koska lampun tehtävä on valaista.` | `Sanoin, että lämpö on tässä häviö, koska lampun tehtävä on valaista.` |
 | fy2-4/inquiry.json | `Annan esimerkin luvuilla, esimerkiksi $60\,\text{W}$ otettu teho, $3\,\text{W}$ valoa ja $57\,\text{W}$ lämpöä.` | `Annoin esimerkin luvuilla, esimerkiksi $60\,\text{W}$ otettu teho, $3\,\text{W}$ valoa ja $57\,\text{W}$ lämpöä.` |
+| fy2-2/exercises/solutions.md | `eivät ole samassa yksikössä, vaikka niiden lukuarvot laskee yhteen.` | `eivät ole samassa yksikössä. Siksi niiden lukuarvoja ei voi laskea suoraan yhteen.` |
+| fy2-4/inquiry.json | `laske kummaltakin energioiden` | `laske jokaiselta energioiden` |
+| fy2-6/lesson.md | `polttoaineen ja vesialtaan voi varastoida. Tuulta ja auringonsäteilyä ei voi.` | `polttoainetta voi varastoida ja vettä voi kerätä altaaseen. Tuulta ja auringonsäteilyä ei voi varastoida.` |
+| fy2-6/lesson.md | `Suuruusluokat vertaillaan` | `Suuruusluokkia vertaillaan` |
+| fy2-6/lesson.md | `voiko energialähteen tuoda voimalaan, kuten polttoaineen. Tai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on.` | `voiko energialähteen, kuten polttoaineen, tuoda voimalaan? Vai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on?` |
+| fy2-8/exit-ticket.json | `Kuinka paljon pienemmät sen päästöt ovat kuin kivihiilellä?` | `Kuinka moninkertaiset kivihiilen päästöt ovat tuulivoiman päästöihin verrattuna?` |
+| fy2-5/inquiry.json | `kertaa enemmän. Vapautuneesta` | `kertaa niin paljon energiaa kuin pelleteistä. Vapautuneesta` |
+| fy2-5/lesson.md | `kaksi kertaa enemmän polttoainetta vapauttaa kaksi kertaa enemmän energiaa.` | `kun massa kaksinkertaistuu, myös vapautuva energia kaksinkertaistuu.` |
+| fy2-5/exercises/solutions.md | `noin kolme kertaa enemmän:` | `noin kolme kertaa niin paljon:` |
+| fy2-5/exercises/exercises.json | `$10\,\text{min}$ välein` | `$10\,\text{min}$:n välein` |
+| fy2-3/lesson.md | `$30\,\text{vrk}$ ajan` | `$30\,\text{vrk}$:n ajan` |
+| fy2-3/exercises/solutions.md | `$365\,\text{vrk}$ aikana` | `$365\,\text{vrk}$:n aikana` |
+| fy2-3/exercises/solutions.md | `kuluu vähän enemmän, $3{,}0` | `kuluu puolitoista kertaa niin paljon, $3{,}0` |
+| fy2-1/lesson.md | `energia on jakautunut kahtia.` | `energia on jakautunut kahteen osaan.` |
+| fy2-1/exercises/solutions.md | `Siksi korvattava fossiilinen energia on tuotettava toisesta lähteestä.` | `Siksi korvattavaa fossiilista energiaa vastaava määrä on tuotettava toisella energialähteellä.` |
+| koe/tasks.json | `noin neljäsosa ravinnon energiasta muuttuu polkemiseksi.` | `noin neljäsosa ravinnon energiasta saadaan polkemisessa hyötyenergiaksi.` |
+| koe/solutions.md | `Loppu tulee pelletin pienemmästä` | `Loppu tulee pellettikattilan pienemmästä` |
+| fy2-4/exercises/exercises.json | `kuinka suuri sähköenergia muuttuu` | `kuinka paljon sähköenergiaa muuttuu` |
+| fy2-4/exercises/solutions.md | `ledilampun otettu sähköenergia` | `ledilampun ottama sähköenergia` |
+| fy2-7/lesson.md | `Pitkät matkat kulkevat kantaverkon` | `Pitkät matkat sähkö kulkee kantaverkon` |
+| fy2-7/lesson.md | `Siksi pitkä matka siirretään suurella` | `Siksi sähkö siirretään pitkät matkat suurella` |
+| fy2-7/inquiry.json | `Tämä osa on muuttunut lämmöksi ympäristöön.` | `Tämä osa on siirtynyt lämpönä ympäristöön.` |
+| fy2-7/inquiry.json | `Häviö ei katoa vaan muuttuu lämmöksi ympäristöön.` | `Häviöenergia ei katoa vaan siirtyy lämpönä ympäristöön.` |
+| fy2-8/exercises/solutions.md | `**Vastaus:** $4{,}1$ kertaa. Tuloksessa` | `**Vastaus:** noin $4{,}1$-kertainen. Tuloksessa` |
+| fy2-8/exercises/solutions.md | `**Vastaus:** noin $12$ kertaa. Tuloksessa` | `**Vastaus:** noin $12$-kertainen. Tuloksessa` |
