@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 08941ab6475d6532
+CONTENT-HASH: 62cc9c73d7b98560
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Diff; kuvat: itsearviointi 1280.
+Muuttuneet kolme virkettä ja otsikkoa (inquiry.json); teksti.

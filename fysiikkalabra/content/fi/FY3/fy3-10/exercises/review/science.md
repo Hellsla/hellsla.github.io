@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3ad8cc5db625f3c9
+CONTENT-HASH: b23dcf254fc3c069
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Muuttuneet virkkeet. L1-08 0,120 mol; L2-01 179,6 bar; L2-03 555 °C, suhteet 16,7 ja 45,5; L3-03 0,72 kg ja 27 %; L3-05 suhteet 0,26 ja 0,77.
+Delta, kierros 4: L1-08: 1,2·10⁻⁴ mol, oikein 0,12 mol, yksi oikea vaihtoehto; väärien vastausten palautteet 2,3·10³, 1,0·10⁵ ja 6,9·10⁵ mol; L1-09: M on yhden moolin massa, p = 3,05 MPa.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: dfba1f82c8121d2b
+CONTENT-HASH: 627a560a0dc40f98
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Kierros 2, kolme korjattua kohtaa: lämpötilan lasku 40 K on nyt suuruus ja sopii kaavaan $g_\text{max} = g_\text{raja} - \alpha l_0 \Delta T_\text{talvi}$ (12,0 mm, 18 mm); metrin kappale 50 K:lla: teräs 0,60, kupari 0,85 ja alumiini 1,15 mm; veden laajeneminen 0,84 l.
+Delta, kierros 4: kiskotehtävän järkevyys: 12·10⁻⁶ · 25,0 · 24 = 7,2 mm, ja kisko pitenee vain lämmetessään, joten lämpötila on alkulämpötilaa korkeampi.

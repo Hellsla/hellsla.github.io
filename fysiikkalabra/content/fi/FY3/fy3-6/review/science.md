@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 31910d3d167f1926
+CONTENT-HASH: 5b0486fba12d7ecc
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Kierros 2, yksi korjattu virke: sama energia nostaa hiekan lämpötilaa monta kertaa niin paljon kuin veden; 4190/800 = 5,2.
+Delta, kierros 4: aloituskysymys: massat ja siirtyvä energia ovat yhtä suuret, joten vain ominaislämpökapasiteetti erottaa aineet; ehto on ennallaan.

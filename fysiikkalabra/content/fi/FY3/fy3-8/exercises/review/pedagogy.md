@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: dfba1f82c8121d2b
+CONTENT-HASH: 627a560a0dc40f98
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Ratkaisujen säiliö-, lämpötilan lasku- ja järkevyyslauseet; lasku 40 K vastaa sanaa.
+Järkevyystarkistuksen "korkeampi kuin alkulämpötila" kappaleessaan; selvä.

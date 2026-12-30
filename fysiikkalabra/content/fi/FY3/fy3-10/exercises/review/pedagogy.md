@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3ad8cc5db625f3c9
+CONTENT-HASH: b23dcf254fc3c069
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Tehtävänannot L2-04–L3-05, väärien rivien palautteet ja ratkaisujen suhdeilmaukset.
+Viisi listattua virkettä kappaleissaan; luontevia ja ristiriidattomia.

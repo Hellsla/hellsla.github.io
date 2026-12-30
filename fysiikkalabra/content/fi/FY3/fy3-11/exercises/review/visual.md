@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ca139264e34ab6e7
+CONTENT-HASH: 775e77f1325a259d
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Diff; suomen tason 2 ratkaisukuva(t) 1280.
+Muuttunut sana (solutions.md); teksti.

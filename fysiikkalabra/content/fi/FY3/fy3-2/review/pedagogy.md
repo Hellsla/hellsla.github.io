@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 08941ab6475d6532
+CONTENT-HASH: 62cc9c73d7b98560
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Kolme Teoria-osaan viittaavaa ja voiman komponenttia koskevaa lausetta; selviä ja yhdenmukaisia.
+Simulaation arvojen selitys ja painon kertaustehtävän otsikko ja kysymys kappaleissaan; selviä ja termi on oikea.

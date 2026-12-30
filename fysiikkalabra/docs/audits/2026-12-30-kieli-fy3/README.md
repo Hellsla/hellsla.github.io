@@ -72,7 +72,7 @@ Suuri osa toistuu: "n kertaa enemmän/suurempi/pienempi" ja vajaat kertaa-vertai
 
 Kaikki osat katselmoitiin deltana: fysiikka, pedagogiikka ja ulkoasu, luvut 1–16, koe, Sovella ja rutiinit kaikilla muuttuneilla kielillä. Fysiikan katselmoijat tarkistivat lisäksi koko vanha → uusi -luettelon rivi riviltä (673 riviä).
 
-| Rooli | Kierros 1 | Kierrokset 2 ja 3 (vain korjatut osat) |
+| Rooli | Kierros 1 | Kierrokset 2–4 (vain muuttuneet osat) |
 | --- | --- | --- |
 | Fysiikka | läpi muut paitsi fy3-2 luku (suomi), fy3-8 tehtävät (suomi) ja fy3-12 tehtävät (kaikki kielet, vanha virhe) | kaikki läpi |
 | Pedagogiikka | läpi muut paitsi fy3-14 luku (suomi) | kaikki läpi |

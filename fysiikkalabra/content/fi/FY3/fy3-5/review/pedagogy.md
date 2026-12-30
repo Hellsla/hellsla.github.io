@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7e46250fc16064fc
+CONTENT-HASH: f7af5d4473d5b912
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Kokeen selitys ja johtopäätöksen mallivastaus; selviä.
+Ydinajatuksen jaettu virke sulamisesimerkkeineen; selvä.

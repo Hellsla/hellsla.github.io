@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7e46250fc16064fc
+CONTENT-HASH: f7af5d4473d5b912
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:114 ja 225 – "$3{,}5$-kertainen" ja "noin neljäsosa" ovat sama suhde kahdella pyöristyksellä – sama luku molempiin.
+- `inquiry.json`:114 ja 225: "$3{,}5$-kertainen" ja "noin neljäsosa" ovat sama suhde kahdella pyöristyksellä; sama luku molempiin (avoin edelliseltä kierrokselta).
 
 ## Checked
-- Kierros 2, kaksi korjattua kohtaa: $\Delta T = W/C$ on verrannollisuus (2,78 ja 2,82 K/J); lämpötila riippui siitä, jäikö energia kaasuun.
+Delta, kierros 4: sisäenergian kappale: virkkeen jako ei muuta väitettä; puhtaan jään sulaessa normaalipaineessa sisäenergia kasvaa ja lämpötila pysyy 0 °C:ssa.

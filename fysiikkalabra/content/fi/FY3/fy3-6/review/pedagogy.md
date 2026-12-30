@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 31910d3d167f1926
+CONTENT-HASH: 5b0486fba12d7ecc
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Ydinajatuksen hiekkaa ja vettä vertaava virke.
+Pysähdyskysymyksen uusi alkuvirke; ehdot (sama massa ja energia) ovat selvät.
