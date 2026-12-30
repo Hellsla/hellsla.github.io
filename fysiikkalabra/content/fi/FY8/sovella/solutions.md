@@ -85,7 +85,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 **Periaate:** Polttoaineelta vaaditaan kolmea asiaa: teho ei saa pienentyä paljon lennon aikana, pienenkin massan aktiivisuuden on oltava suuri, ja säteilyn energian on muututtava sisäenergiaksi polttoaineen sisällä ilman raskasta suojaa. Aktiivisuus ytimien määrää kohti on $\lambda = \tfrac{\ln 2}{T_{1/2}}$, joten se on kääntäen verrannollinen puoliintumisaikaan.
 **Mallivastaus:** *Polonium-210.* Puoliintumisaika $138\,\text{d}$ on lyhyt. Vuoden kuluttua tehosta on jäljellä $\left(\tfrac{1}{2}\right)^{365{,}25 / 138} \approx 0{,}16$ eli noin kuudesosa, joten vuosikymmenten lentoon se ei sovi.
 
-*Uraani-238.* Puoliintumisaika on $4{,}47 \cdot 10^{9}\,\text{a} : 87{,}7\,\text{a} \approx 5 \cdot 10^{7}$ kertaa niin pitkä kuin plutonium-238:lla, joten aktiivisuus ytimien määrää kohti on vastaavasti vain noin $\tfrac{1}{5 \cdot 10^{7}}$ plutonium-238:n arvosta. Saman tehon tuottamiseen tarvittaisiin satoja miljoonia kilogrammoja uraania.
+*Uraani-238.* Puoliintumisaika on $4{,}47 \cdot 10^{9}\,\text{a} : 87{,}7\,\text{a} \approx 5 \cdot 10^{7}$ kertaa niin pitkä kuin plutonium-238:lla, joten aktiivisuus ytimien määrää kohti on samassa suhteessa pienempi. Saman tehon tuottamiseen tarvittaisiin satoja miljoonia kilogrammoja uraania.
 
 *Koboltti-60.* Puoliintumisaika on lyhyehkö, ja voimakas gammasäteily läpäisee ainetta: se vaatisi tonneittain lyijysuojaa ja vaurioittaisi mönkijän elektroniikkaa ja mittalaitteita. Plutonium-238:n alfahiukkaset taas pysähtyvät jo polttoaineeseen, jolloin niiden energia muuttuu sisäenergiaksi siellä, missä lämpöä tarvitaan. Plutonium-238 on siis riittävän pitkäikäinen ja silti riittävän aktiivinen.
 
@@ -112,14 +112,14 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 **Järkevyys:** Kehon ulkopuolella sama $10\,\text{Bq}$:n alfasäteilijä olisi lähes vaaraton, koska alfahiukkaset pysähtyvät ihon kuolleeseen pintakerrokseen. Keuhkoissa kerroin $20$ kasvattaa annoksen, ja kerroin $0{,}12$ pienentää sen koko kehon riskiksi. Tulos on samaa suuruusluokkaa kuin väestön annosraja säteilyn käytöstä, $1\,\text{mSv}$ vuodessa.
 
 ### Hyväksytään myös
-- b-kohdassa hajoamisvakion voi laskea yksikössä $\tfrac{1}{\text{a}}$ ja muuntaa vasta lopuksi yksikköön $\tfrac{1}{\text{s}}$, ja massan voi laskea ainemäärän avulla moolimassasta $238\,\tfrac{\text{g}}{\text{mol}}$; vastaukseksi hyväksytään $3{,}5\,\text{kg}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
+- b-kohdassa hajoamisvakion voi laskea niin, että ajan yksikkönä on vuosi, ja muuntaa vasta lopuksi vuodet sekunneiksi. Massan voi laskea ainemäärän avulla moolimassasta $238\,\tfrac{\text{g}}{\text{mol}}$; vastaukseksi hyväksytään $3{,}5\,\text{kg}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 - d-kohdassa voi käyttää muotoa $P = P_0 e^{-\lambda t}$. Täyttää rastin *Kirjoitin, että lämpöteho pienenee hajoamislain mukaan …*.
 - e-kohdassa hajoamisen energiaksi hyväksytään myös alfahiukkasen liike-energia noin $5{,}5\,\text{MeV}$, jolloin annos on noin $0{,}56\,\text{mSv}$. Täyttää rastit *Kirjoitin, että alfahiukkaset pysähtyvät keuhkokudokseen, ja …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 - c-kohdassa koboltti-60:n voi hylätä myös puoliintumisajan $5{,}27\,\text{a}$ perusteella: $20$ vuodessa tehosta on jäljellä noin $7\,\%$. Täyttää rastin *Hylkäsin koboltti-60:n …*.
 
 ### Yleisiä virheitä
 - a-kohdassa elektronien massat vähennetään atomimassoista erikseen vain toiselta puolelta.
-- b-kohdassa hajoamisvakio lasketaan yksikössä $\tfrac{1}{\text{a}}$ mutta aktiivisuus yksikössä $\tfrac{1}{\text{s}}$.
+- b-kohdassa ajan yksikkönä on hajoamisvakiossa vuosi mutta aktiivisuudessa sekunti.
 - b-kohdassa kaikki $4{,}8\,\text{kg}$ oletetaan plutonium-238:ksi eikä happea vähennetä.
 - c-kohdassa pitkää puoliintumisaikaa pidetään aina parempana, vaikka se tarkoittaa pientä aktiivisuutta.
 - c-kohdassa alfasäteilyä pidetään vaarattomana, vaikka se on hyvin vaarallista elimistön sisällä.
@@ -367,7 +367,7 @@ Neutroni on siis raskaampi kuin tuotteet yhteensä, ja hajoamisessa vapautuu noi
 **Muunnokset:** $24{,}5\,\% = 0{,}245$
 **Sijoitus:** $\dfrac{N_p}{N_n} = \dfrac{2 - 0{,}245}{0{,}245} = \dfrac{1{,}755}{0{,}245} = 7{,}16$
 **Vastaus:** Kun ytimiä syntyi, jokaista neutronia kohti oli noin $7{,}2$ protonia. Oletuksena oli, että nukleonien massat ovat yhtä suuret ja että deuteriumiin, helium-3:een ja litiumiin jäävien neutronien määrä on pieni.
-**Järkevyys:** Hetkellä $1\,\text{s}$ jokaista neutronia kohti oli $6$ protonia, ja suhde kasvaa neutronien hajotessa, joten on järkevää, että tulos $7{,}2$ on suurempi kuin $6$. Jos jokaista neutronia kohti olisi ollut tasan $7$ protonia, heliumia olisi ollut $\tfrac{2}{8} = 25\,\%$ massasta, mikä on lähellä havaittua.
+**Järkevyys:** Hetkellä $1\,\text{s}$ jokaista neutronia kohti oli $6$ protonia, ja suhde kasvaa neutronien hajotessa, joten on järkevää, että tulos $7{,}2$ on suurempi kuin alussa. Jos jokaista neutronia kohti olisi ollut tasan $7$ protonia, heliumia olisi ollut $\tfrac{2}{8} = 25\,\%$ massasta, mikä on lähellä havaittua.
 
 ### c)
 **Annettu:** hetkellä $t = 1\,\text{s}$ suhde $1 : 6$, b-kohdan suhde $1 : 7{,}16$ ja $T_{1/2} = 609\,\text{s}$

@@ -602,7 +602,7 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt se
 **Muunnokset:** Ei tarvita; paksuus pysyy millimetreinä.
 **Sijoitus:** $\mu = -\dfrac{2{,}05 - 4{,}78}{24\,\text{mm} - 0} = 0{,}114\,\text{mm}^{-1}$ ja $d_{1/2} = \dfrac{0{,}693}{0{,}114\,\text{mm}^{-1}} \approx 6{,}1\,\text{mm}$
 **Vastaus:** Vaimennuskerroin on noin $0{,}114\,\text{mm}^{-1}$ ja puoliintumispaksuus noin $6{,}1\,\text{mm}$.
-**Järkevyys:** Mittausalue $24\,\text{mm}$ on noin neljä puoliintumispaksuutta, ja pulssinopeus on pienentynyt arvosta $120\,\text{s}^{-1}$ arvoon $7{,}9\,\text{s}^{-1}$, joten alkuarvo on siihen verrattuna noin $2^{4} = 16$-kertainen ($120 : 7{,}9 \approx 15$).
+**Järkevyys:** Mittausalue $24\,\text{mm}$ on noin neljä puoliintumispaksuutta, ja pulssinopeus on pienentynyt ($120 \to 7{,}9$), joten alkuarvo on loppuarvoon verrattuna noin $2^{4} = 16$-kertainen ($120 : 7{,}9 \approx 15$).
 
 ### d)
 **Annettu:** $\dot{H}_0 = 160\,\mu\text{Sv/h}$ etäisyydellä $1{,}0\,\text{m}$, etäisyys $3{,}0\,\text{m}$, oleskelu $2000\,\text{h/a}$, raja $1\,\text{mSv/a}$, $\mu = 0{,}114\,\text{mm}^{-1}$

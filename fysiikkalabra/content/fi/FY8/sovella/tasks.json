@@ -648,7 +648,7 @@
        "text": "Laskin kummankin isotoopin ytimien määrän ajassa taaksepäin sen omalla puoliintumisajalla.",
        "tag": "transfer",
        "points": 1,
-       "detail": "Lähtöarvoina voi käyttää esimerkiksi nykyisiä määriä $0{,}720$ ja $99{,}274$, kun uraaniytimiä on $100$."
+       "detail": "Lähtöarvoina voi käyttää esimerkiksi nykyisiä määriä $0{,}720$ ja $99{,}274$, kun uraaniytimiä on sata."
       },
       {
        "key": "equation",

@@ -337,7 +337,7 @@
    "title": "Lyhytikäisen näytteen hajoaminen",
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia.",
-   "text": "Opiskelija seurasi lyhytikäisen radioaktiivisen näytteen hajoamista Geiger-mittarilla, joka rekisteröi suuren osan näytteen lähettämistä hiukkasista. Jokaisesta taulukon hetkestä $t$ alkaen hän laski, kuinka monta pulssia $N$ mittari rekisteröi $30\\,\\text{s}$:n aikana. Taustasäteilyn osuus on merkityksetön.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
+   "text": "Opiskelija seurasi lyhytikäisen radioaktiivisen näytteen hajoamista Geiger-mittarilla, joka rekisteröi suuren osan näytteen lähettämistä hiukkasista. Jokaisesta taulukon hetkestä alkaen hän laski, kuinka monta pulssia mittari rekisteröi $30\\,\\text{s}$:n aikana. Pulssien lukumäärä on $N$. Taustasäteilyn osuus on merkityksetön.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
    "parts": [
     {
      "id": "a",
@@ -819,7 +819,7 @@
      "text": "Tutki sopivan kuvaajan avulla, miten nettopulssinopeus riippuu lyijyn paksuudesta.",
      "criteria": [
       {
-       "text": "Valitsin esitystavan, jolla eksponentiaalinen riippuvuus näkyy: $\\ln R$ paksuuden $d$ funktiona tai $R$ paksuuden $d$ funktiona ja siihen eksponenttisovite.",
+       "text": "Valitsin esitystavan, jolla eksponentiaalinen riippuvuus näkyy: $\\ln R$ paksuuden $d$ funktiona tai riippuvuuteen $R(d)$ tehty eksponenttisovite.",
        "tag": "transfer",
        "points": 1
       },
@@ -975,7 +975,7 @@
    "title": "PET-merkkiaine sairaalan ulkopuolelta",
    "source": "example",
    "source_note": "Tilanne ja annoskerroin $0{,}019\\,\\text{mSv/MBq}$ on laadittu esimerkiksi; fluori-18:n puoliintumisaika on taulukkoarvo ja suomalaisen keskimääräinen annos on julkaisusta STUK-A263 (2020).",
-   "text": "Sairaalan PET-kuvauksissa käytetään fluori-18-merkkiainetta, jonka puoliintumisaika on $109{,}8\\,\\text{min}$. Merkkiaine valmistetaan syklotronilaitoksessa ja kuljetetaan sieltä sairaalaan. Valmistuksesta injektioon kuluu yhteensä $4{,}5\\,\\text{h}$, josta kuljetuksen osuus on $3{,}0\\,\\text{h}$. Injektiohetkellä merkkiaineen aktiivisuuden on oltava $280\\,\\text{MBq}$. Merkkiaine hajoaa beeta plus -hajoamisella: ydin lähettää positronin, joka annihiloituu lähellä olevan elektronin kanssa. Arvioidaan, että potilaan efektiivinen annos on $0{,}019\\,\\text{mSv}$ jokaista injisoitua megabecquerelia kohti. Suomalaisen keskimääräinen efektiivinen annos on noin $5{,}9\\,\\text{mSv}$ vuodessa (STUK-A263, 2020). Elektronin massa on $m_\\text{e} = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$.",
+   "text": "Sairaalan PET-kuvauksissa käytetään fluori-18-merkkiainetta, jonka puoliintumisaika on $109{,}8\\,\\text{min}$. Merkkiaine valmistetaan syklotronilaitoksessa ja kuljetetaan sieltä sairaalaan. Valmistuksesta injektioon kuluu yhteensä $4{,}5\\,\\text{h}$, josta kuljetuksen osuus on $3{,}0\\,\\text{h}$. Merkkiaineen aktiivisuuden on oltava $280\\,\\text{MBq}$ injektiohetkellä eli $4{,}5\\,\\text{h}$ valmistuksen jälkeen. Merkkiaine hajoaa beeta plus -hajoamisella: ydin lähettää positronin, joka annihiloituu lähellä olevan elektronin kanssa. Arvioidaan, että potilaan efektiivinen annos on $0{,}019\\,\\text{mSv}$ jokaista injisoitua megabecquerelia kohti. Suomalaisen keskimääräinen efektiivinen annos on noin $5{,}9\\,\\text{mSv}$ vuodessa (STUK-A263, 2020). Elektronin massa on $m_\\text{e} = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$.",
    "parts": [
     {
      "id": "a",
