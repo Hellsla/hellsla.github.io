@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 01823697171af99c
+CONTENT-HASH: d6461a5c611cf799
 
 ## Blocking
 
 ## Polish
+- content/fi/FY4/fy4-6/inquiry.json:302 — m in μ = F/(mg) is the block and the weights together; only step 2 implies it (palikan massa (step 6 of the text)) — at the next edit of this teacher-approved text, add "kun palikan päällä on punnuksia, m on niiden yhteinen massa".
 
 ## Checked
-- `aineisto`, earlier Blocking finding: the "Voimakuvio" step now names the object as the block and the weights on it taken as one body, which is the object the four drawn forces belong to. Resolved.
-- Table header now defines m as the block and the weights together; it agrees with N = mg in the hints, the solution and the diagram.
-- Diagram spec: m = 1,00 kg gives G = N = 9,81 N; F = F_μ = 3,5 N as in the table; horizontal and vertical sums are zero, as constant velocity requires; friction opposes the sliding on the table; no internal force between the weights and the block is drawn, correct for the combined body.
-- Equations F − μN = 0 and N − mg = 0 match the diagram, axes and signs.
-- Recomputed μ: 0,347, 0,357, 0,347, 0,352; mean 0,350, answer 0,35; the common-mistake value 3,4375 is the mean of F/m; load ratio 4 against reading ratio 4,06.
+- `koe-oikea`, model: horizontal pull at constant velocity on a horizontal table gives F = F_μ and N = mg, so μ = F/(mg); the conditions are stated.
+- Recomputed: means 1.167, 1.167 and 2.333 N; μ = 0.297 in all three rows with g = 9.81 m/s², rounded to 0.30; doubled mass gives doubled friction.
+- Readings of 1.1 to 2.4 N fit the 0–5 N scale; μ = 0.30 is plausible for wood on a table.
+- One variable is changed at a time; "independent of contact area and mass" agrees with the theory section's empirical model for dry surfaces.
+- The data is labelled example data, not presented as a measurement; it has no row for the material, and the closing sentence on material agrees with the theory.
+- Error sources are right: a reading at the start of motion gives the larger static friction; non-horizontal pull, zeroing and an uneven surface are real causes.
+- The three criteria ask only what the task and its record prompt ask.
+- Safety text: consistent with the setup, no physical error.
+- Figure `kalteva-ydin` (new picture): G vertical from the centre, N perpendicular from the contact surface, friction up the slope from the corner, dashed components; measured lengths agree with equilibrium at about 40° (G_x = F_μ, G_y = N).

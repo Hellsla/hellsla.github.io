@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 270e7c3d8490c7c8
+CONTENT-HASH: 10c64ac5b17b186f
 
 ## Blocking
 
 ## Polish
-- lesson.md:12 — "Tasa-aineisella ja symmetrisellä" and "mallisuorakulmio" are unexplained. — "Jos kappale on joka kohdasta samaa ainetta ja säännöllisen muotoinen, painopiste on sen keskellä. Siksi paino piirretään suorakulmion keskeltä."
-- lesson.md:25, :267, :375 — "mukautuu" and "supistuu" are unexplained. — "Lepokitka mukautuu tilanteeseen eli muuttuu vedon mukana." / "Massa supistuu pois eli se ei vaikuta tulokseen."
-- lesson.md:200 — the truck figure follows the walking paragraph, and at 1280 px it sits beside walking and noste, not the truck text. — Move it directly after the truck paragraph.
-- lesson.md:232–236, :272 — $F_{\mu 0}$ stands for both any static friction and its maximum, which is hard for an S2 reader. — Say once: "$F_{\mu 0}$ on suurimmillaan $\mu_0 N$. Silloin sen nimi on lähtökitka."
+- inquiry.json:307 (koe-oikea, developer-written criteria) — step 5 asks for at least two situations, but criterion 2 is met by three readings from one — "Vastaus kirjaa jokaisesta mitatusta tilanteesta massan $m$, kolme lukemaa $F$ ja kitkakertoimen $\mu$."
+- inquiry.json:306 (koe-oikea model answer, teacher-approved text; teacher's call) — the statement that the surface material changes the coefficient is not shown by the example data, which uses only the table, so a student who varied the material gets no example numbers — if the teacher wishes, add an example row for paper or cloth.
 
 ## Checked
-- Previous blocking fixed: the "Mittaus jousivaa'alla" solution has a force diagram with axes and named forces before the equations (rendered at 360 px, legible, no overflow).
-- Path: the opening question is answered through committed predictions, two experiments and Johtopäätös; theory and a staged example follow.
-- Predictions can be refuted by their experiments; option feedback repairs the misconceptions.
-- Simulation at 390 and 1280 px: picture, force diagram, graph and readout are clear.
-- Worked example: eight stages, diagram before equations.
-- Force diagrams: select, error, draw and equations present; each distractor has one error that its feedback names.
-- Theory figures stand beside their text at 1280 px and are legible at 390 px.
-- Exit ticket and checks test the core ideas; optional tasks keep the workload near one lesson.
+- The change to the lesson text files since HEAD~1 is the added koe-oikea activity only (no removed lines in inquiry.json).
+- Placement: optional, last in Tutki inside the closed "more to investigate" box; core workload unchanged.
+- Fits the goal (experimental determination of the friction coefficient): prediction, one changed variable, others constant, repeats, comparison; it can refute a prediction about area or mass.
+- Model answer opens only after the student writes (lock seen in preview); safety note comes first.
+- Criteria 1 and 3 are observable and match task steps.
+- Example means and coefficient 0,30 agree with the readings.
+- Rendered at 390 px in the preview: list, table, formula and self-assessment fit.

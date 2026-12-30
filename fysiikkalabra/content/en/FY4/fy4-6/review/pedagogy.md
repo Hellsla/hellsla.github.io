@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: dd4b3f09103cd8d8
+CONTENT-HASH: fb9802c3245cf72d
 
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-6/inquiry.json:293 — the diagram draws the horizontal forces on a different scale from the vertical ones (3.5 N looks long beside 9.81 N), and only the text alternative says so — add "The horizontal and vertical forces are drawn to different scales."
+- inquiry.json:307 (koe-oikea, developer-written criteria) — step 5 asks for at least two situations, but criterion 2 is met by three readings from one — "For each situation measured, the answer records the mass $m$, three readings of $F$ and the coefficient of friction $\mu$."
+- inquiry.json:306 (koe-oikea model answer, teacher-approved text; teacher's call) — the statement that the surface material changes the coefficient is not shown by the example data, which uses only the table, so a student who varied the material gets no example numbers — if the teacher wishes, add an example row for paper or cloth.
 
 ## Checked
-- Table header "block and weights together" removes the doubt about what m means; it matches N = mg in the hints and solution, and the diagram's row m = 1.00 kg.
-- "Free-body diagram:" matches the other solutions; one rectangle for block and weights is consistent; diagram still comes before the equations.
-- The table with the longer header fits at 360 px without scrolling.
+- The change to the lesson text files since HEAD~1 is the added koe-oikea activity only (no removed lines in inquiry.json).
+- Placement: optional, last in Tutki inside the closed "more to investigate" box; core workload unchanged.
+- Fits the goal (experimental determination of the friction coefficient): prediction, one changed variable, others constant, repeats, comparison; it can refute a prediction about area or mass.
+- Model answer opens only after the student writes (lock seen in preview); safety note comes first.
+- Criteria 1 and 3 are observable and match task steps.
+- Example means and coefficient 0,30 agree with the readings.
+- Rendered at 390 px in the preview: list, table, formula and self-assessment fit.

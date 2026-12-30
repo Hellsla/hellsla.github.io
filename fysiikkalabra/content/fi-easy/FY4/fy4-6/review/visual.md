@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 270e7c3d8490c7c8
+CONTENT-HASH: 10c64ac5b17b186f
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] koe 1:n ratkaisu (inquiry.json) — "Kuvassa on rivi $m = 1{,}00\,\text{kg}$" on hämärä — "Kuva on piirretty taulukon riville $m = 1{,}00\,\text{kg}$."
-- [Minor] mittaustehtävän taulukko — pitkä otsikkosolu katkeaa 390 px:llä neljälle riville — lyhennä otsikoksi "$m$ (kg) yhteensä" ja selitä tekstissä, että massaan kuuluvat palikka ja punnukset.
+- [Minor] Lisää tutkittavaa — "Mittaus jousivaa'alla" ja "Tutki liukukitkaa jousivaa'alla" ovat peräkkäin ja kuulostavat samalta; harkittavaksi opettajalle erottuvampi otsikko (hyväksytty teksti, ei muuteta ilman lupaa).
 
 ## Checked
-- batch delta review: sim-390, figs 1, 8–12, 14–18, fig-row-1280 (before a later inquiry.json-only edit); after it, own 390 px captures of the new table header and voimakuvio solution (nothing clipped).
+- delta: stage-tutki-390-3 (suljettu laatikko), fig-9-390 (kalteva-ydin)
+- oma kuva: koe-oikea avattuna mallivastauksineen 390 px:llä; ei vaakavieritystä 360, 390, 1280 px:llä
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
