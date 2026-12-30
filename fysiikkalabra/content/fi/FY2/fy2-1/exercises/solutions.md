@@ -33,7 +33,7 @@ E_\text{lämpö} &= (700\,\text{J} + 0\,\text{J}) \\
 \end{aligned}
 $$
 **Vastaus:** $200\,\text{J}$, sadan joulen tarkkuudella, koska pylväiden pituudet luetaan ruudukon $100\,\text{J}$:n viivoilta.
-**Järkevyys:** Mekaaninen energia pienenee $700\,\text{J}$:stä $500\,\text{J}$:iin, kuten kitkallisessa radassa pitää. Kohdassa B mekaanista energiaa on $300\,\text{J} + 300\,\text{J} = 600\,\text{J}$, eli sen kohdalla on muuttunut lämpöenergiaksi vasta $100\,\text{J}$, ja lämpöenergia kasvaa koko matkan. Tarkistus: $500\,\text{J} + 200\,\text{J} = 700\,\text{J}$.
+**Järkevyys:** Mekaaninen energia pienenee $700\,\text{J}$:sta $500\,\text{J}$:een, kuten kitkallisessa radassa pitää. Kohdassa B mekaanista energiaa on $300\,\text{J} + 300\,\text{J} = 600\,\text{J}$, eli sen kohdalla on muuttunut lämpöenergiaksi vasta $100\,\text{J}$, ja lämpöenergia kasvaa koko matkan. Tarkistus: $500\,\text{J} + 200\,\text{J} = 700\,\text{J}$.
 
 ## fy2-1-L1-04
 **Kysytty:** kussakin tilanteessa energialaji alussa ja hyödyllinen energialaji, joksi energia muuttuu
@@ -49,7 +49,7 @@ Alun energialajit ovat siis a) kemiallinen energia, b) säteilyenergia ja c) pot
 ## fy2-1-L1-05
 **Annettu:** pulkan potentiaalienergia ylhäällä $E_\text{p} = 600\,\text{J}$, kitkan lämpöenergiaksi muuttama energia $E_\text{lämpö} = 90\,\text{J}$, potentiaalienergia mäen alla $0\,\text{J}$
 **Kysytty:** liike-energia $E_\text{k}$ mäen alla yksikössä $\text{J}$
-**Periaate:** Pulkka, mäki ja ympäristö muodostavat eristetyn systeemin, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Alussa kaikki energia on potentiaalienergiaa, lopussa se on liike-energiaa ja lämpöenergiaa, johon kitka on muuttanut osan siitä.
+**Periaate:** Pulkka, mäki ja ympäristö muodostavat eristetyn systeemin, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Alussa kaikki energia on potentiaalienergiaa, lopussa se on liike-energiaa ja lämpöenergiaa, joksi kitka on muuttanut osan siitä.
 **Kaava:** $E_\text{alussa} = E_\text{lopussa}$, eli $E_\text{p} = E_\text{k} + E_\text{lämpö}$, joten $E_\text{k} = E_\text{p} - E_\text{lämpö}$
 **Muunnokset:** Kaikki energiat ovat jouleina, joten muunnoksia ei tarvita.
 **Sijoitus:** $E_\text{k} = 600\,\text{J} - 90\,\text{J} = 510\,\text{J}$
@@ -58,7 +58,7 @@ Alun energialajit ovat siis a) kemiallinen energia, b) säteilyenergia ja c) pot
 
 ## fy2-1-L1-06
 **Kysytty:** akkuun varastoituneen energian energialaji
-**Periaate:** Energialaji kertoo, missä muodossa energia on. Akku on laite, johon energia on varastoitu kemiallisten aineiden sidoksiin, ja se vapautuu sähköenergiaksi, kun laite otetaan käyttöön. Liike-energia kuuluu liikkuvalle kappaleelle, potentiaalienergia riippuu kappaleen korkeudesta ja säteilyenergia on valoa ja muuta säteilyä.
+**Periaate:** Energialaji kertoo, missä muodossa energia on. Akussa energia on varastoituna aineiden kemiallisiin sidoksiin, ja se muuttuu sähköenergiaksi, kun akkua käytetään. Liike-energia kuuluu liikkuvalle kappaleelle, potentiaalienergia riippuu kappaleen korkeudesta ja säteilyenergia on valoa ja muuta säteilyä.
 **Mallivastaus:** Kemiallinen energia. Levossa oleva puhelin ei liiku (ei liike-energiaa), sen energia ei riipu korkeudesta (ei potentiaalienergiaa) eikä se säteile valoa (ei säteilyenergiaa). Energia on akun aineissa kemiallisena energiana, ja puhelinta käytettäessä se muuttuu sähköenergiaksi ja siitä valoksi, ääneksi ja lämpöenergiaksi.
 
 ## fy2-1-L1-07
@@ -93,12 +93,12 @@ Väitteet 2 ja 4 ovat epätosia: energia ei kulu loppuun, ja lämpöenergia on o
 **Kaava:** Lämpöarvo on vapautuvan energian suhde polttoaineen massaan, $H = \dfrac{E}{m}$, joten $E = Hm$
 **Muunnokset:** Lämpöarvo on jo yksikössä $\text{MJ/kg}$ ja massa kilogrammoina, joten vastaus tulee suoraan megajouleina eikä muunnoksia tarvita.
 **Sijoitus:** $E = 43{,}4\,\dfrac{\text{MJ}}{\text{kg}} \cdot 2{,}0\,\text{kg} = 86{,}8\,\text{MJ}$
-**Vastaus:** $E \approx 87\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $2{,}0\,\text{kg}$. Lämpöarvo $H = 43{,}4\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, bensiini); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $E \approx 87\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $2{,}0\,\text{kg}$. Lämpöarvo $H = 43{,}4\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, bensiini); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Karkea arvio: $40\,\text{MJ/kg} \cdot 2\,\text{kg} = 80\,\text{MJ}$, joten tulos on oikean kokoluokan. Koska $1\,\text{kWh} = 3{,}6\,\text{MJ}$, $87\,\text{MJ}$ on noin $24\,\text{kWh}$, ja bensiinin energiatiheys on suuri verrattuna esimerkiksi kuivaan puuhun, jonka lämpöarvo on MAFY-taulukon mukaan $16{,}2\,\text{MJ/kg}$.
 
 ## fy2-1-L1-11
 **Kysytty:** vapautuvan kemiallisen energian $E$ suuruusluokka yksikössä $\text{J}$.
-**Periaate:** Palamisessa puun kemiallinen energia vapautuu ja muuttuu lämpöenergiaksi, ja vapautuva energia on $E = Hm$. Suuruusluokan arvioimiseen ei tarvita tarkkaa massaa: riittää, että massa on oikeaa kymmenpotenssia ja lämpöarvo on oikeassa yksikössä.
+**Periaate:** Palamisessa puun kemiallinen energia vapautuu ja muuttuu lämpöenergiaksi, ja vapautuva energia on $E = Hm$. Suuruusluokan arvioimiseen ei tarvita tarkkaa massaa: riittää, että massan suuruusluokka on oikea ja lämpöarvo on oikeassa yksikössä.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Halkojen lukumäärä on $4$ ja lämpöarvo $H = 16{,}2\,\text{MJ/kg}$ (molemmat annettu). Yhden kuivan halon massa on noin $1\,\text{kg}$ (arkikokemus: takkaan sopiva halko on noin kyynärpään mittainen ja kämmenen levyinen; järkevä väli $0{,}8\ldots1{,}5\,\text{kg}$).
@@ -111,7 +111,7 @@ Väitteet 2 ja 4 ovat epätosia: energia ei kulu loppuun, ja lämpöenergia on o
 
 **Vastaus:** $10^{8}\,\text{J}$.
 
-**Järkevyys:** Eri massoilla ($0{,}8\ldots1{,}5\,\text{kg}$ per halko) tulos on $5{,}2 \cdot 10^{7}\ldots9{,}7 \cdot 10^{7}\,\text{J}$, eli aina sama suuruusluokka $10^{8}\,\text{J}$. Tulos on järkevä: $65\,\text{MJ}$ vastaa bensiiniä noin $1{,}5\,\text{kg}$, kun bensiinin lämpöarvo on $43{,}4\,\text{MJ/kg}$, koska puun lämpöarvo on selvästi bensiiniä pienempi.
+**Järkevyys:** Eri massoilla ($0{,}8\ldots1{,}5\,\text{kg}$ per halko) tulos on $5{,}2 \cdot 10^{7}\ldots9{,}7 \cdot 10^{7}\,\text{J}$, eli aina sama suuruusluokka $10^{8}\,\text{J}$. Tulos on järkevä: saman energian $65\,\text{MJ}$ saa noin $1{,}5\,\text{kg}$:sta bensiiniä, jonka lämpöarvo on $43{,}4\,\text{MJ/kg}$. Puuta tarvitaan enemmän, koska sen lämpöarvo on selvästi pienempi.
 
 ## fy2-1-L2-01
 **Annettu:** akusta vapautuva kemiallinen energia $E_\text{kem} = 3{,}00\,\text{kJ}$, potkulaudan ja kuljettajan liike-energia $E_\text{k} = 2150\,\text{J}$
@@ -177,8 +177,8 @@ $$, joten osuus on $\dfrac{36{,}0\,\text{GJ}}{60{,}0\,\text{GJ}} = 0{,}600 = 60{
 ## fy2-1-L2-06
 **Annettu:** putoavan veden potentiaalienergian väheneminen $100\,\text{J}$ kierroksella, generaattorin sähköenergia $100\,\text{J}$, pumpun käyttämä sähköenergia $80\,\text{J}$, vesi palaa yläaltaaseen
 **Kysytty:** kierroksella tyhjästä syntyvä energia $E_\text{luotu}$ yksikössä $\text{J}$ ja se, mikä energiaperiaate rikkoutuu
-**Periaate:** Energia säilyy: eristetyssä systeemissä $E_\text{alussa} = E_\text{lopussa}$. Kierroksen lopussa vesi on taas yläaltaassa, joten veden energia on sama kuin alussa. Koko laitteen kokonaisenergia ei saa muuttua, kun mikään ei tule ulkopuolelta.
-**Kaava:** Energian säilymislain mukaan laite ei voi tuottaa energiaa tyhjästä. Lamppuun jäävä energia on $E_\text{lamppu} = E_\text{sähkö} - E_\text{pumppu}$, ja koska vesi on kierroksen jälkeen ennallaan, sama energia on laitteeseen luotua energiaa: $E_\text{luotu} = E_\text{lamppu}$
+**Periaate:** Energia säilyy: eristetyssä systeemissä $E_\text{alussa} = E_\text{lopussa}$. Kierroksen lopussa vesi on taas yläaltaassa, joten veden energia on sama kuin alussa. Koko laitteen kokonaisenergia ei saa muuttua, kun energiaa ei tule ulkopuolelta.
+**Kaava:** Energian säilymislain mukaan laite ei voi tuottaa energiaa tyhjästä. Lamppuun jäävä energia on $E_\text{lamppu} = E_\text{sähkö} - E_\text{pumppu}$, ja koska vesi on kierroksen jälkeen ennallaan, laitteen pitäisi luoda tämä energia tyhjästä: $E_\text{luotu} = E_\text{lamppu}$
 **Muunnokset:** Kaikki energiat ovat jouleina, joten muunnoksia ei tarvita.
 **Sijoitus:** $E_\text{luotu} = E_\text{lamppu} = 100\,\text{J} - 80\,\text{J} = 20\,\text{J}$
 **Vastaus:** $20\,\text{J}$ kierrosta kohti, kaksi merkitsevää numeroa kuten tiedoissa. Väite rikkoo energian säilymislakia, koska energiaa ei voi syntyä tyhjästä: laitteessa pitäisi syntyä $20\,\text{J}$ lisää energiaa joka kierroksella.
@@ -235,7 +235,7 @@ E_\text{k,B} &= 2400\,\text{J} - 1200\,\text{J} \\
 \end{aligned}
 $$
 **Vastaus:** $E_\text{k,B} = 9{,}0 \cdot 10^{2}\,\text{J}$, kahden merkitsevän numeron tarkkuudella, koska lähtötiedot on annettu kahdella merkitsevällä numerolla.
-**Järkevyys:** Liike-energia kasvaa huipun nollasta ($0$) arvoon $900\,\text{J}$ ja edelleen arvoon $1800\,\text{J}$, kuten laskussa kuuluukin, ja kasvu on pienempi kuin potentiaalienergian väheneminen kitkan takia. Tarkistus kohdassa B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
+**Järkevyys:** Liike-energia kasvaa arvosta $0$ arvoon $900\,\text{J}$ ja edelleen arvoon $1800\,\text{J}$, kuten laskussa kuuluukin. Kitkan takia kasvu on pienempi kuin potentiaalienergian väheneminen. Tarkistus kohdassa B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
 
 ## fy2-1-L3-02
 **Annettu:** alkuenergia $E_0 = 5{,}00\,\text{J}$; jokaisessa pompussa viidesosa pallon silloisesta mekaanisesta energiasta muuttuu lämpöenergiaksi, joten pomppu jättää palloon $\tfrac{4}{5}$ energiasta; raja $E_\text{raja} = 2{,}00\,\text{J}$
@@ -268,8 +268,8 @@ Noin kaksi kolmannesta päätyy siis lämpöenergiaksi, joka on levinnyt laajall
 
 ## fy2-1-L3-04
 **Annettu:** kulutus lähteittäin: bioenergia $380\,\text{PJ}$, öljy $290\,\text{PJ}$, ydinenergia $230\,\text{PJ}$, vesi- ja tuulivoima $120\,\text{PJ}$, kivihiili $100\,\text{PJ}$, maakaasu $80\,\text{PJ}$; asukkaita $N = 5{,}5 \cdot 10^{6}$; $1\,\text{PJ} = 10^{15}\,\text{J}$ ja $1\,\text{GJ} = 10^{9}\,\text{J}$
-**Kysytty:** a) fossiilisten polttoaineiden osuus kokonaiskulutuksesta prosentteina; b) kokonaiskulutus asukasta kohti yksikössä $\text{GJ}$; c) fossiilisen energian vähimmäiskorvaus petajouleina, kun fossiilisten osuus jää alle kolmanneksen
-**Periaate:** Kokonaiskulutus on kaikkien lähteiden energioiden summa, ja osuus on osan suhde kokonaisuuteen. Asukasta kohti saadaan jakamalla kokonaisenergia asukasluvulla. Kohdassa c kokonaiskulutuksen oletetaan pysyvän samana. Energia säilyy, joten korvattaessa fossiilista energiaa sen on tultava jostakin muusta lähteestä.
+**Kysytty:** a) fossiilisten polttoaineiden osuus kokonaiskulutuksesta prosentteina; b) kokonaiskulutus asukasta kohti yksikössä $\text{GJ}$; c) kuinka monta petajoulea fossiilista energiaa on vähintään korvattava, jotta fossiilisten osuus jää alle kolmanneksen
+**Periaate:** Kokonaiskulutus on kaikkien lähteiden energioiden summa, ja osuus on osan suhde kokonaisuuteen. Asukasta kohti saadaan jakamalla kokonaisenergia asukasluvulla. Kohdassa c kokonaiskulutuksen oletetaan pysyvän samana. Energia säilyy, joten fossiilista energiaa korvaavan energian on tultava jostakin muusta lähteestä.
 **Kaava:** $E_\text{yht} = \sum E$, osuus $= \dfrac{E_\text{fossiilinen}}{E_\text{yht}}$ ja $E_\text{asukas} = \dfrac{E_\text{yht}}{N}$; ehto c): $E_\text{fossiilinen} - E_\text{korvattu} < \dfrac{E_\text{yht}}{3}$
 **Muunnokset:** Etuliitteet: $1\,\text{PJ} = 10^{15}\,\text{J}$ ja $1\,\text{GJ} = 10^{9}\,\text{J}$, joten $1\,\text{PJ} = 10^{15} : 10^{9}\,\text{GJ} = 10^{6}\,\text{GJ}$.
 **Sijoitus:** Kokonaiskulutus on $$
@@ -286,7 +286,7 @@ b) Kulutus on noin $2{,}2 \cdot 10^{2}\,\text{GJ}$ eli $220\,\text{GJ}$ asukasta
 
 c) Fossiilista energiaa on korvattava yli $70\,\text{PJ}$ (kaksi merkitsevää numeroa kuten tiedoissa), esimerkiksi $71\,\text{PJ}$, jolloin fossiilisia jää $399\,\text{PJ}$ eli $33{,}25\,\%$ ja osuus on alle kolmanneksen.
 
-Energian säilymislaki ei selitä, miksi kokonaiskulutus pysyy samana: se on tehtävän oletus. Laki kertoo, mitä oletuksesta seuraa: energiaa ei synny eikä katoa, joten korvattavan fossiilisen energian määrä on tuotettava toisesta lähteestä. Vesi- ja tuulivoiman on siis tuotettava yli $70\,\text{PJ}$ nykyistä enemmän eli yli $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
+Energian säilymislaki ei selitä, miksi kokonaiskulutus pysyy samana: se on tehtävän oletus. Laki kertoo, mitä oletuksesta seuraa: energiaa ei synny eikä katoa, joten korvattavaa fossiilista energiaa vastaava määrä on tuotettava toisella energialähteellä. Vesi- ja tuulivoiman on siis tuotettava yli $70\,\text{PJ}$ nykyistä enemmän eli yli $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
 **Järkevyys:** Osuus on alle $100\,\%$. Takaisinlasku: $$
 \begin{aligned}
 &218\,\text{GJ} \cdot 5{,}5 \cdot 10^{6} \\
@@ -297,7 +297,7 @@ $$. Raja-arvo: jos korvataan täsmälleen $70\,\text{PJ}$, fossiilisia on $400\,
 ## fy2-1-L3-05
 **Annettu:** vaiheiden tulo ja hyödyllinen energia: paneeli $5{,}00\,\text{MJ} \to 0{,}80\,\text{MJ}$, latausohjain ja akku $0{,}80\,\text{MJ} \to 0{,}64\,\text{MJ}$, akun purku ja johdot $0{,}64\,\text{MJ} \to 0{,}56\,\text{MJ}$, LED-lamppu $0{,}56\,\text{MJ} \to 0{,}14\,\text{MJ}$
 **Kysytty:** a) lämpöenergia $E_\text{lämpö}$ jokaisessa vaiheessa ja yhteensä yksikössä $\text{MJ}$; b) vaihe, jossa lämpöenergiaa syntyy eniten, ja sen osuus prosentteina; c) säilymislain tarkistus ja perustelu
-**Periaate:** Jokaisessa vaiheessa energia säilyy: $E_\text{tulo} = E_\text{ulos} + E_\text{lämpö}$. Mallissa oletetaan, että loppu energia muuttuu lämpöenergiaksi, joten lämpöenergiaksi lasketaan se osa, joka ei jatka hyödyllisenä energiana eteenpäin. Koko ketjun lämpöenergia on vaiheiden lämpöenergioiden summa.
+**Periaate:** Jokaisessa vaiheessa energia säilyy: $E_\text{tulo} = E_\text{ulos} + E_\text{lämpö}$. Mallissa oletetaan, että muu kuin hyödyllinen energia muuttuu lämpöenergiaksi, joten lämpöenergiaksi lasketaan se osa, joka ei jatka hyödyllisenä energiana eteenpäin. Koko ketjun lämpöenergia on vaiheiden lämpöenergioiden summa.
 **Kaava:** $E_\text{tulo} = E_\text{ulos} + E_\text{lämpö}$, joten $E_\text{lämpö} = E_\text{tulo} - E_\text{ulos}$ kussakin vaiheessa ja $E_\text{lämpö,yht}$ on vaiheiden summa
 **Muunnokset:** Kaikki energiat ovat megajouleina, joten muunnoksia ei tarvita.
 **Sijoitus:** Paneelissa $5{,}00\,\text{MJ} - 0{,}80\,\text{MJ} = 4{,}20\,\text{MJ}$, latausohjaimessa ja akussa $0{,}80\,\text{MJ} - 0{,}64\,\text{MJ} = 0{,}16\,\text{MJ}$, akun purussa ja johdoissa $0{,}64\,\text{MJ} - 0{,}56\,\text{MJ} = 0{,}08\,\text{MJ}$ ja lampussa $0{,}56\,\text{MJ} - 0{,}14\,\text{MJ} = 0{,}42\,\text{MJ}$. Summa on $$
@@ -318,4 +318,4 @@ c) Tarkistus: $0{,}14\,\text{MJ} + 4{,}86\,\text{MJ} = 5{,}00\,\text{MJ}$ eli yh
 Energiaa ei ole kulunut loppuun: se on muuttunut valoksi ja lämpöenergiaksi, joka siirtyy ympäristöön.
 
 Valo on vain $2{,}8\,\%$ alkuenergiasta, koska jokaisessa vaiheessa osa muuttuu lämpöenergiaksi, jota ei saa takaisin hyödylliseen muotoon.
-**Järkevyys:** Kunkin vaiheen ulos-energia on pienempi kuin sen tulo-energia, esimerkiksi $0{,}80 < 5{,}00$ ja $0{,}14 < 0{,}56$, kuten pitääkin. Lampun valoa on $0{,}14\,\text{MJ} : 5{,}00\,\text{MJ} = 0{,}028$ eli $2{,}8\,\%$ paneeliin tulleesta. Aurinkopaneelin suuri lämpöosuus on uskottava, koska suurin osa auringonvalosta ei muutu sähköksi.
+**Järkevyys:** Kustakin vaiheesta lähtevä hyödyllinen energia on pienempi kuin siihen tuleva energia, esimerkiksi $0{,}80 < 5{,}00$ ja $0{,}14 < 0{,}56$, kuten pitääkin. Lampun valoa on $0{,}14\,\text{MJ} : 5{,}00\,\text{MJ} = 0{,}028$ eli $2{,}8\,\%$ paneeliin tulleesta. Aurinkopaneelin suuri lämpöosuus on uskottava, koska suurin osa auringonvalosta ei muutu sähköksi.

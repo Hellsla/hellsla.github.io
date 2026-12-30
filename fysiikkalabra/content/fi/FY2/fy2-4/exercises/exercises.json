@@ -125,7 +125,7 @@
       "unit": "%",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Polttoaineiden LHV-lämpöarvoja*."
+        "Arvo löytyy MAFY-taulukosta *Polttoaineiden LHV-lämpöarvoja*."
       ]
     }
   ],
@@ -228,7 +228,7 @@
       "id": "fy2-4-L2-06",
       "level": 2,
       "core": true,
-      "text": "Esimerkkimittauksessa sähkömoottorin käyntiä seurattiin $40\\,\\text{s}$ ajan. Sähkömittari näytti moottoriin otetun sähköenergian $E_\\text{o}$ ja anturi moottorin antaman liike-energian $E_\\text{a}$, kun moottori käy tasaisesti. Laske hyötysuhde jokaiselta nollasta poikkeavalta riviltä ja määritä niiden perusteella moottorin hyötysuhde prosentteina.",
+      "text": "Esimerkkimittauksessa sähkömoottorin käyntiä seurattiin $40\\,\\text{s}$:n ajan. Moottori kävi tasaisesti. Sähkömittari näytti moottorin ottaman sähköenergian $E_\\text{o}$ ja anturi moottorin antaman liike-energian $E_\\text{a}$. Laske hyötysuhde jokaiselta taulukon riviltä, jolla energiat eivät ole nollia, ja määritä tulosten perusteella moottorin hyötysuhde prosentteina.",
       "kind": [
         "data",
         "experiment"
@@ -299,7 +299,7 @@
         },
         {
           "text": "Moottoreiden hyötysuhteita ei voi verrata, koska niiden ottamat tehot ovat aivan eri suuret.",
-          "feedback": "Hyötysuhde on suhdeluku, joten eri kokoisten laitteiden hyötysuhteet voi verrata. Juuri siksi suhdeluku on hyödyllinen."
+          "feedback": "Hyötysuhde on suhdeluku, joten erikokoisten laitteiden hyötysuhteita voi verrata. Juuri siksi suhdeluku on hyödyllinen."
         }
       ]
     },
@@ -321,7 +321,7 @@
         },
         {
           "text": "Rivi 2: otetun energian laskeminen",
-          "feedback": "Rivi 2 on oikein: tasaisella teholla energia on teho kerrottuna ajalla, $2500 \\cdot 240 = 600\\,000$, ja $600\\,000\\,\\text{J} = 600\\,\\text{kJ}$. Joulet ja watit ovat johdonmukaiset, koska $1\\,\\text{W} \\cdot 1\\,\\text{s} = 1\\,\\text{J}$."
+          "feedback": "Rivi 2 on oikein: tasaisella teholla energia on teho kerrottuna ajalla, $2500 \\cdot 240 = 600\\,000$, ja $600\\,000\\,\\text{J} = 600\\,\\text{kJ}$. Yksiköt sopivat yhteen, koska $1\\,\\text{W} \\cdot 1\\,\\text{s} = 1\\,\\text{J}$."
         },
         {
           "text": "Rivi 3: häviöenergian laskeminen",
@@ -356,7 +356,7 @@
     {
       "id": "fy2-4-L3-01",
       "level": 3,
-      "text": "Tehtaalla vertaillaan kahta pumppua. Niiden energiavirtakuvioiden tiedot on koottu taulukkoon. Insinööri voi puolittaa tarkalleen yhden häviön yhdessä pumpussa. Oletetaan, että pumpun otettu energia pysyy samana ja että puolitetun häviön energia muuttuu hyötyenergiaksi.\n\nPumppu B on huonompi, joten insinööri ehdottaa pumpun B suurimman häviön puolittamista. Selvitä laskemalla, mikä häviö kannattaa puolittaa, jotta hyötyenergia kasvaa eniten. Kummankin pumpun arvot koskevat samaa käyntiaikaa. Anna hyötyenergian kasvu kilojouleina ja perustele valinta kummankin pumpun saamalla hyötyenergian lisäyksellä kilojouleina.",
+      "text": "Tehtaalla vertaillaan kahta pumppua. Niiden energiavirtakuvioiden tiedot on koottu taulukkoon. Insinööri voi puolittaa vain yhden häviön yhdessä pumpussa. Oletetaan, että pumpun ottama energia pysyy samana ja että häviöstä säästyvä energia muuttuu hyötyenergiaksi.\n\nPumppu B on huonompi, joten insinööri ehdottaa pumpun B suurimman häviön puolittamista. Selvitä laskemalla, mikä häviö kannattaa puolittaa, jotta hyötyenergia kasvaa eniten. Kummankin pumpun arvot koskevat samaa käyntiaikaa. Anna hyötyenergian kasvu kilojouleina. Perustele valintasi vertaamalla, kuinka monta kilojoulea hyötyenergia voi enintään kasvaa kummassakin pumpussa.",
       "kind": [
         "data",
         "reasoning"
@@ -449,7 +449,7 @@
     {
       "id": "fy2-4-L3-05",
       "level": 3,
-      "text": "Esimerkkimittauksessa oppilas seurasi ledilampun energian muuttumista. Sähkömittari näytti lampun ottaman sähköenergian $E_\\text{o}$, ja lämpömittaus antoi lampusta ympäristöön siirtyneen lämpöenergian $E_\\text{h}$. Lamppu käy tasaisella teholla. Oppilas päätteli: ”Viimeisellä rivillä $\\eta = \\dfrac{E_\\text{h}}{E_\\text{o}} = \\dfrac{1510\\,\\text{J}}{2160\\,\\text{J}} = 0{,}70 = 70\\,\\%$, joten lampun hyötysuhde on $70\\,\\%$.”\n\nEtsi oppilaan virhe ja laske lampun oikea hyötysuhde prosentteina. Lamppu palaa kotona $3{,}0\\,\\text{h}$ vuorokaudessa koko vuoden ($365$ vuorokautta). Määritä taulukon avulla lampun ottama teho ja laske, kuinka suuri sähköenergia muuttuu vuodessa lämpöenergiaksi. Anna vastaus kilowattitunteina. Laske myös lämpöenergiaksi muuttuvan sähkön hinta, kun sähkön hinta on $0{,}20\\,\\text{€/kWh}$. Perustele, miksi oppilaan $70\\,\\%$ on silti hyödyllinen luku tähän laskuun.",
+      "text": "Esimerkkimittauksessa oppilas seurasi ledilampun energian muuttumista. Sähkömittari näytti lampun ottaman sähköenergian $E_\\text{o}$, ja lämpömittaus antoi lampusta ympäristöön siirtyneen lämpöenergian $E_\\text{h}$. Lamppu palaa tasaisella teholla. Oppilas päätteli: ”Viimeisellä rivillä $\\eta = \\dfrac{E_\\text{h}}{E_\\text{o}} = \\dfrac{1510\\,\\text{J}}{2160\\,\\text{J}} = 0{,}70 = 70\\,\\%$, joten lampun hyötysuhde on $70\\,\\%$.”\n\nEtsi oppilaan virhe ja laske lampun oikea hyötysuhde prosentteina. Lamppu palaa kotona $3{,}0\\,\\text{h}$ vuorokaudessa koko vuoden ($365$ vuorokautta). Määritä taulukon avulla lampun ottama teho ja laske, kuinka paljon sähköenergiaa muuttuu vuodessa lämpöenergiaksi. Anna vastaus kilowattitunteina. Laske myös lämpöenergiaksi muuttuvan sähkön hinta, kun sähkön hinta on $0{,}20\\,\\text{€/kWh}$. Perustele, miksi oppilaan $70\\,\\%$ on silti hyödyllinen luku tähän laskuun.",
       "kind": [
         "data",
         "model",

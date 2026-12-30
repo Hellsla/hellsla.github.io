@@ -121,7 +121,7 @@
         },
         {
           "text": "$1\\,000\\,000\\,\\text{kJ}$",
-          "feedback": "Tässä miljoonakertainen kerroin on lisätty kilojouleihin, jotka ovat jo tuhatkertaisia. Tämä arvo on $1\\,\\text{GJ}$. Megajoule on tuhat kilojoulea."
+          "feedback": "Tässä kerrointa miljoona on käytetty kilojouleihin, vaikka kilojoule on jo tuhat joulea. Tämä arvo on $1\\,\\text{GJ}$. Megajoule on tuhat kilojoulea."
         },
         {
           "text": "$1000\\,\\text{kJ}$",
@@ -143,13 +143,13 @@
       "unit": "kJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Yksikkömuunnoksia*."
+        "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
     },
     {
       "id": "fy2-2-L1-11",
       "level": 1,
-      "text": "Asteikolla jokainen pieni väli on kymmenkertainen edelliseen, ja siihen on merkitty kolme energiaa. Lue kuvasta, kuinka paljon energiaa teeveden kiehauttaminen vaatii. Anna vastaus kilojouleina.",
+      "text": "Kuvan asteikolla energia kymmenkertaistuu jokaisella pienellä välillä. Asteikolle on merkitty kolme energiaa. Lue kuvasta, kuinka paljon energiaa teeveden kiehauttaminen vaatii. Anna vastaus kilojouleina.",
       "figure": "fy2-2/tikapuut-kohteet",
       "answer": 100,
       "unit": "kJ",
@@ -158,7 +158,7 @@
     {
       "id": "fy2-2-L1-12",
       "level": 1,
-      "text": "Ravinnon energia ilmoitetaan pakkauksissa usein kilokaloreina. Aikuisen ruoasta saama energia on vuorokaudessa noin $2000\\,\\text{kcal}$. Kalorin ja joulen suhde on $1\\,\\text{cal} = 4{,}1868\\,\\text{J}$ (MAFY) ja $1\\,\\text{kcal} = 1000\\,\\text{cal}$. Arvioi ensin päässä, minkä suuruusluokan energia vuorokaudessa on jouleina.",
+      "text": "Ravinnon energia ilmoitetaan pakkauksissa usein kilokaloreina. Aikuisen ruoasta saama energia on vuorokaudessa noin $2000\\,\\text{kcal}$. Kalorin ja joulen suhde on $1\\,\\text{cal} = 4{,}1868\\,\\text{J}$ (MAFY) ja $1\\,\\text{kcal} = 1000\\,\\text{cal}$. Arvioi ensin päässä, mitä suuruusluokkaa vuorokauden ruoasta saatava energia on jouleina.",
       "kind": [
         "model",
         "reasoning"
@@ -173,7 +173,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{J}$",
-          "feedback": "Virhe: yksikköä $\\text{kcal}$ pidettiin yhtenä kilojoulena, jolloin kerroin $4{,}19$ unohtui. Silloin $2000\\,\\text{kJ} = 2{,}0\\cdot10^{6}\\,\\text{J}$. Kerroin $4{,}19$ nostaa tuloksen $8{,}4\\cdot10^{6}\\,\\text{J}$:iin, ja se kuuluu jo seuraavaan kymmenpotenssiin."
+          "feedback": "Virhe: yksikkö $\\text{kcal}$ tulkittiin yhdeksi kilojouleksi, jolloin kerroin $4{,}19$ unohtui. Silloin $2000\\,\\text{kJ} = 2{,}0\\cdot10^{6}\\,\\text{J}$. Kerroin $4{,}19$ nostaa tuloksen $8{,}4\\cdot10^{6}\\,\\text{J}$:iin, ja se kuuluu jo seuraavaan kymmenpotenssiin."
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
@@ -230,7 +230,7 @@
     {
       "id": "fy2-2-L2-05",
       "level": 2,
-      "text": "Aamupala koostuu taulukon ruoista. Taulukon $E_{100}$ on energia $100\\,\\text{g}$:ssa ruokaa. Laske aamupalan energia yhteensä megajouleina. Kuinka pitkän kävelymatkan energia vastaa, kun kävely kuluttaa energiaa $220\\,\\text{kJ}$ kilometriä kohti? Anna vastaus kilometreinä.",
+      "text": "Aamupala koostuu taulukon ruoista. Taulukon $E_{100}$ on energia $100\\,\\text{g}$:ssa ruokaa. Laske aamupalan energia yhteensä megajouleina. Kuinka pitkää kävelymatkaa aamupalan energia vastaa, kun kävely kuluttaa energiaa $220\\,\\text{kJ}$ kilometriä kohti? Anna vastaus kilometreinä.",
       "kind": [
         "data"
       ],
@@ -360,7 +360,7 @@
     {
       "id": "fy2-2-L3-04",
       "level": 3,
-      "text": "Taulukossa on neljän kohteen vuotuinen energia ilmoitettuna kunkin alan omalla yksiköllä.\n\nMuunna energiat gigajouleiksi, kun $1\\,\\text{MWh} = 3{,}6\\,\\text{GJ}$, $1\\,\\text{toe} = 42\\,\\text{GJ}$ ja $1\\,\\text{PJ} = 1\\,000\\,000\\,\\text{GJ}$. Järjestä kohteet pienimmästä suurimpaan. Kuinka monta kertaa suurempi suurin energia on kuin pienin? Perustele, miksi taulukon luvut ($18$, $12$, $1200$ ja $3{,}2$) antavat harhaanjohtavan kuvan energioiden suuruudesta.",
+      "text": "Taulukossa on neljän kohteen vuotuinen energia ilmoitettuna kunkin alan omalla yksiköllä.\n\nMuunna energiat gigajouleiksi, kun $1\\,\\text{MWh} = 3{,}6\\,\\text{GJ}$, $1\\,\\text{toe} = 42\\,\\text{GJ}$ ja $1\\,\\text{PJ} = 1\\,000\\,000\\,\\text{GJ}$. Järjestä kohteet pienimmästä suurimpaan. Kuinka moninkertainen suurin energia on pienimpään verrattuna? Perustele, miksi taulukon luvut ($18$, $12$, $1200$ ja $3{,}2$) antavat harhaanjohtavan kuvan energioiden suuruudesta.",
       "kind": [
         "data",
         "reasoning"
@@ -402,7 +402,7 @@
     {
       "id": "fy2-2-L3-05",
       "level": 3,
-      "text": "Henkilön päivän ruoan energia on taulukossa. Hän kuluttaa päivässä perusaineenvaihduntaan ja arkitoimiin $10{,}2\\,\\text{MJ}$ ja lisäksi kävelee joka päivä $5{,}0\\,\\text{km}$, mikä kuluttaa energiaa $250\\,\\text{kJ}$ kilometriä kohti.\n\nYlimääräinen tai puuttuva energia varastoituu kehoon rasvana tai kuluu rasvasta, ja yhdessä kilossa puhdasta rasvaa on kemiallista energiaa $37\\,\\text{MJ}$.\n\nKuinka paljon rasvaa kuluu $30$ vuorokauden aikana, jos tilanne pysyy samana? Anna vastaus kilogrammoina. Perustele energian säilymisen avulla, mihin kuluva rasva muuttuu.",
+      "text": "Henkilön päivän ruoan energia on taulukossa. Hän kuluttaa päivässä perusaineenvaihduntaan ja arkitoimiin $10{,}2\\,\\text{MJ}$ ja lisäksi kävelee joka päivä $5{,}0\\,\\text{km}$, mikä kuluttaa energiaa $250\\,\\text{kJ}$ kilometriä kohti.\n\nYlimääräinen energia varastoituu kehoon rasvana, ja puuttuva energia otetaan kehon rasvasta. Yhdessä kilossa puhdasta rasvaa on kemiallista energiaa $37\\,\\text{MJ}$.\n\nKuinka paljon rasvaa kuluu $30$ vuorokauden aikana, jos tilanne pysyy samana? Anna vastaus kilogrammoina. Perustele energian säilymisen avulla, mihin kuluva rasva muuttuu.",
       "kind": [
         "data",
         "model",

@@ -93,7 +93,7 @@ Väitteet 2 ja 4 ovat epätosia. Energia ei kulu loppuun. Lämpöenergia kuuluu 
 **Kaava:** Lämpöarvo on vapautuvan energian suhde polttoaineen massaan, $H = \dfrac{E}{m}$, joten $E = Hm$
 **Muunnokset:** Lämpöarvo on jo yksikössä $\text{MJ/kg}$ ja massa kilogrammoina, joten vastaus tulee suoraan megajouleina eikä muunnoksia tarvita.
 **Sijoitus:** $E = 43{,}4\,\dfrac{\text{MJ}}{\text{kg}} \cdot 2{,}0\,\text{kg} = 86{,}8\,\text{MJ}$
-**Vastaus:** $E \approx 87\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $2{,}0\,\text{kg}$. Lämpöarvo $H = 43{,}4\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, bensiini); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $E \approx 87\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $2{,}0\,\text{kg}$. Lämpöarvo $H = 43{,}4\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, bensiini); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Karkea arvio: $40\,\text{MJ/kg} \cdot 2\,\text{kg} = 80\,\text{MJ}$, joten tulos on oikean kokoluokan. Koska $1\,\text{kWh} = 3{,}6\,\text{MJ}$, $87\,\text{MJ}$ on noin $24\,\text{kWh}$, ja bensiinin energiatiheys on suuri verrattuna esimerkiksi kuivaan puuhun, jonka lämpöarvo on MAFY-taulukon mukaan $16{,}2\,\text{MJ/kg}$.
 
 ## fy2-1-L1-11
@@ -177,7 +177,7 @@ $$, joten osuus on $\dfrac{36{,}0\,\text{GJ}}{60{,}0\,\text{GJ}} = 0{,}600 = 60{
 ## fy2-1-L2-06
 **Annettu:** putoavan veden potentiaalienergian väheneminen $100\,\text{J}$ kierroksella, generaattorin sähköenergia $100\,\text{J}$, pumpun käyttämä sähköenergia $80\,\text{J}$, vesi palaa yläaltaaseen
 **Kysytty:** kierroksella tyhjästä syntyvä energia $E_\text{luotu}$ yksikössä $\text{J}$ ja se, mikä energiaperiaate rikkoutuu
-**Periaate:** Energia säilyy: eristetyssä systeemissä $E_\text{alussa} = E_\text{lopussa}$. Kierroksen lopussa vesi on taas yläaltaassa. Veden energia on siis sama kuin alussa. Koko laitteen kokonaisenergia ei saa muuttua, kun mikään ei tule ulkopuolelta.
+**Periaate:** Energia säilyy: eristetyssä systeemissä $E_\text{alussa} = E_\text{lopussa}$. Kierroksen lopussa vesi on taas yläaltaassa. Veden energia on siis sama kuin alussa. Koko laitteen kokonaisenergia ei saa muuttua, kun energiaa ei tule ulkopuolelta.
 **Kaava:** Energian säilymislain mukaan laite ei voi tuottaa energiaa tyhjästä. Lamppuun jäävä energia on $E_\text{lamppu} = E_\text{sähkö} - E_\text{pumppu}$. Vesi on kierroksen jälkeen ennallaan, joten sama energia on laitteeseen luotua energiaa: $E_\text{luotu} = E_\text{lamppu}$
 **Muunnokset:** Kaikki energiat ovat jouleina, joten muunnoksia ei tarvita.
 **Sijoitus:** $E_\text{luotu} = E_\text{lamppu} = 100\,\text{J} - 80\,\text{J} = 20\,\text{J}$
@@ -235,7 +235,7 @@ E_\text{k,B} &= 2400\,\text{J} - 1200\,\text{J} \\
 \end{aligned}
 $$
 **Vastaus:** $E_\text{k,B} = 9{,}0 \cdot 10^{2}\,\text{J}$, kahden merkitsevän numeron tarkkuudella, koska lähtötiedot on annettu kahdella merkitsevällä numerolla.
-**Järkevyys:** Liike-energia kasvaa huipun nollasta ($0$) arvoon $900\,\text{J}$ ja edelleen arvoon $1800\,\text{J}$, kuten laskussa kuuluukin, ja kasvu on pienempi kuin potentiaalienergian väheneminen kitkan takia. Tarkistus kohdassa B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
+**Järkevyys:** Liike-energia kasvaa arvosta $0$ arvoon $900\,\text{J}$ ja edelleen arvoon $1800\,\text{J}$, kuten laskussa kuuluukin. Kitkan takia kasvu on pienempi kuin potentiaalienergian väheneminen. Tarkistus kohdassa B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
 
 ## fy2-1-L3-02
 **Annettu:** alkuenergia $E_0 = 5{,}00\,\text{J}$; jokaisessa pompussa viidesosa pallon silloisesta mekaanisesta energiasta muuttuu lämpöenergiaksi, joten pomppu jättää palloon $\tfrac{4}{5}$ energiasta; raja $E_\text{raja} = 2{,}00\,\text{J}$

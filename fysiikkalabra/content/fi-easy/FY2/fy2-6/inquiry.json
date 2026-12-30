@@ -234,7 +234,7 @@
         },
         {
           "text": "Laskussa ei ole virhettä, koska voimala on iso.",
-          "feedback": "Yksittäisen tuulivoimalan keskiteho on megawattien luokkaa. Tulos $123\\,000\\,\\text{GW}$ olisi kymmeniä kertoja koko maailman voimaloiden keskiteho."
+          "feedback": "Yksittäisen tuulivoimalan keskiteho on megawattien luokkaa. Tulos $123\\,000\\,\\text{GW}$ olisi kymmeniä kertoja niin suuri kuin koko maailman voimaloiden yhteenlaskettu keskiteho."
         }
       ],
       "optional": true
@@ -256,7 +256,7 @@
       "mistakes": [
         {
           "value": 14016,
-          "feedback": "Tulos on oikea gigawattitunteina. Teravattitunti on tuhat kertaa gigawattituntia suurempi: $14\\,016\\,\\text{GWh} = 14{,}016 \\cdot 1000\\,\\text{GWh} = 14{,}0\\,\\text{TWh}$."
+          "feedback": "Tulos on oikea gigawattitunteina. Yksi teravattitunti on tuhat gigawattituntia: $14\\,016\\,\\text{GWh} = 14{,}016 \\cdot 1000\\,\\text{GWh} = 14{,}0\\,\\text{TWh}$."
         },
         {
           "value": 0.00018,
@@ -368,7 +368,7 @@
       "mistakes": [
         {
           "value": 8760,
-          "feedback": "Tulos on oikea megawattitunteina. Gigawattitunti on tuhat kertaa megawattituntia suurempi: $8760\\,\\text{MWh} = 8{,}76 \\cdot 1000\\,\\text{MWh} = 8{,}76\\,\\text{GWh}$."
+          "feedback": "Tulos on oikea megawattitunteina. Yksi gigawattitunti on tuhat megawattituntia: $8760\\,\\text{MWh} = 8{,}76 \\cdot 1000\\,\\text{MWh} = 8{,}76\\,\\text{GWh}$."
         }
       ],
       "solution": "**Annettu:** keskiteho $P = 1{,}0\\,\\text{MW}$, aika $t = 8760\\,\\text{h}$\n\n**Kysytty:** vuosienergia $E$ gigawattitunteina\n\n**Periaate:** Keskiteho on teho, jolla voimala tuottaisi saman energian tasaisesti, joten $E = P t$.\n\n**Kaava:** $E = P t$\n\n**Muunnokset:** $1{,}0\\,\\text{MW} = 1{,}0 \\cdot 1000\\,\\text{kW} = 1000\\,\\text{kW}$ ja lopuksi $1\\,\\text{GWh} = 10^{6}\\,\\text{kWh}$.\n\n**Sijoitus:** $E = 1000\\,\\text{kW} \\cdot 8760\\,\\text{h} = 8\\,760\\,000\\,\\text{kWh} = 8{,}76 \\cdot 10^{6}\\,\\text{kWh} = 8{,}76\\,\\text{GWh}$\n\n**Vastaus:** $8{,}8\\,\\text{GWh}$, kaksi merkitsevää numeroa kuten keskitehossa $1{,}0\\,\\text{MW}$.\n\n**Järkevyys:** Arvio: $1\\,\\text{MW} \\cdot 9000\\,\\text{h} = 9000\\,\\text{MWh} = 9 \\cdot 1000\\,\\text{MWh} = 9\\,\\text{GWh}$. Yhden tuulivoimalan vuosienergia on gigawattitunteja eikä teravattitunteja. Tulos sopii yhden tuulivoimalan kokoon."

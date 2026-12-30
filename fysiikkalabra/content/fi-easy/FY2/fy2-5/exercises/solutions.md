@@ -122,7 +122,7 @@ $$
 **Kysytty:** sähköteho $P$ megawatteina
 **Periaate:** Turve vapauttaa tunnissa energian $E_\text{sisään} = Hm$. Hyötysuhteen mukaan vain osa $\eta$ siitä tulee sähköksi (luku *Hyötysuhde*). Teho on energia aikayksikköä kohti. Siksi teho = energia : aika (luku *Teho: $P = \Delta E/\Delta t$*).
 **Kaava:** $P = \dfrac{E_\text{hyöty}}{t}$ (eli $E_\text{hyöty} = Pt$), $E_\text{hyöty} = \eta\, E_\text{sisään}$ ja $E_\text{sisään} = Hm$, yhdessä $P = \dfrac{\eta H m}{t}$
-**Muunnokset:** $36\,\text{t} = 36 \cdot 1000\,\text{kg} = 36\,000\,\text{kg}$ ja $1\,\text{h} = 3600\,\text{s}$. Koska $1\,\text{MJ/s} = 1\,\text{MW}$, tehon yksikkö tulee suoraan megawatteina.
+**Muunnokset:** $36\,\text{t} = 36 \cdot 1000\,\text{kg} = 36\,000\,\text{kg}$ ja $1\,\text{h} = 3600\,\text{s}$. Koska $1\,\text{MJ/s} = 1\,\text{MW}$, teho saadaan suoraan megawatteina.
 **Sijoitus:** $P = \dfrac{\eta H m}{t} = \dfrac{0{,}35 \cdot 10\,\tfrac{\text{MJ}}{\text{kg}} \cdot 36\,000\,\text{kg}}{3600\,\text{s}} = 35\,\text{MJ/s} = 35\,\text{MW}$ (väliarvo $E_\text{sisään} = 360\,000\,\text{MJ}$)
 **Vastaus:** $35\,\text{MW}$, kaksi merkitsevää numeroa kuten tiedoissa $10\,\tfrac{\text{MJ}}{\text{kg}}$ ja $35\,\%$.
 **Järkevyys:** Jos kaikki turpeen energia muuttuisi sähköksi, teho olisi $$

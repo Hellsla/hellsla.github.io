@@ -96,7 +96,7 @@ $$. Vedenkeittimen tyypillinen teho on noin $2\,\text{kW}$. Tulos sopii siis hyv
 
 ## fy2-3-L3-01
 **Annettu:** hehkulampun teho $60\,\text{W}$, LEDin teho $8{,}0\,\text{W}$, käyttöaika $4{,}0\,\text{h}$ vuorokaudessa $365\,\text{vrk}$, hinta $0{,}20\,\text{€/kWh}$
-**Kysytty:** vuodessa säästyvä hinta euroina
+**Kysytty:** vuodessa säästyvä rahamäärä euroina
 **Periaate:** Lasketaan, kuinka paljon vähemmän energiaa LED-lamppu kuluttaa. Säästö on tämä energian erotus kertaa hinta. Molempien lamppujen teho on tasainen. Siksi energia on teho kertaa aika.
 **Kaava:** $E = P\,t$, joten $\Delta E = E_1 - E_2 = P_1\,t - P_2\,t = (P_1 - P_2)\,t$, ja $\text{säästö} = \Delta E \cdot \text{yksikköhinta}$
 **Muunnokset:** $P_1 - P_2 = 60\,\text{W} - 8{,}0\,\text{W} = 52\,\text{W} = 52 \cdot 10^{-3}\,\text{kW} = 0{,}052\,\text{kW}$ ja $t = 4{,}0\,\text{h} \cdot 365 = 1460\,\text{h}$.

@@ -16,7 +16,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Keittiössä vedenkeitin humisee ja vesi kuumenee parissa minuutissa. Samaan aikaan eteisessä palaa pieni lamppu, jonka valoa kukaan ei tarvitse. Sähkömittarin lukema kasvaa molempien takia, mutta keittimen kohdalla se kasvaa selvästi nopeammin. Silti lamppu on usein päällä tuntikausia, kun keitin on päällä vain hetken.",
-      "question": "Kumpi käyttää sähköenergiaa enemmän, nopeasti toimiva laite vai pitkään päällä oleva laite, ja miten sitä voi verrata?"
+      "question": "Kumpi käyttää enemmän sähköenergiaa, nopeasti toimiva laite vai pitkään päällä oleva laite, ja miten laitteiden energiankulutusta voi verrata?"
     },
     {
       "id": "kertaus",
@@ -27,7 +27,7 @@
       "choices": [
         {
           "text": "Sähköenergia katoaa, kun laite on päällä, joten energiaa on lopuksi vähemmän kuin alussa.",
-          "feedback": "Energia ei katoa. Luvussa *Energialajit ja energian säilyminen* sovittiin, että energia vain muuntuu toiseen muotoon: keittimessä sähköenergia muuttuu veden lämpöenergiaksi ja lampussa valoksi ja lämmöksi."
+          "feedback": "Energia ei katoa. Luvussa *Energialajit ja energian säilyminen* todettiin, että energia vain muuntuu toiseen muotoon: keittimessä sähköenergia muuttuu veden lämpöenergiaksi ja lampussa valoksi ja lämmöksi."
         },
         {
           "text": "Laitteissa sähköenergia muuntuu toisiksi energialajeiksi, joita mitataan jouleina.",
@@ -60,11 +60,11 @@
         {
           "text": "Noin $15\\,\\text{h}$.",
           "correct": true,
-          "feedback": "Oikein: lampun teho on 180 kertaa pienempi kuin kuivaimen, joten aikaa tarvitaan 180 kertaa enemmän kuin $300\\,\\text{s}$, eli $54\\,000\\,\\text{s} = 15\\,\\text{h}$. Laskettuna $t = E : P = 540\\,000\\,\\text{J} : 10\\,\\text{W}$."
+          "feedback": "Oikein: kuivaimen teho on 180-kertainen lampun tehoon verrattuna, joten lamppu tarvitsee 180-kertaisen ajan. Kuivaimen aika on $300\\,\\text{s}$, joten lampun aika on $54\\,000\\,\\text{s} = 15\\,\\text{h}$. Laskettuna $t = E : P = 540\\,000\\,\\text{J} : 10\\,\\text{W}$."
         },
         {
           "text": "Noin $150\\,\\text{h}$.",
-          "feedback": "Niin kauan lamppu muuntaisi $$\n\\begin{aligned}\n&10\\,\\text{J/s} \\cdot 540\\,000\\,\\text{s} \\\\\n&= 5\\,400\\,000\\,\\text{J}\n\\end{aligned}\n$$, kymmenkertaisesti kuivaimen energian. Tarvittava aika on kymmenesosa tästä."
+          "feedback": "Niin kauan lamppu muuntaisi $$\n\\begin{aligned}\n&10\\,\\text{J/s} \\cdot 540\\,000\\,\\text{s} \\\\\n&= 5\\,400\\,000\\,\\text{J}\n\\end{aligned}\n$$, kymmenen kertaa niin paljon kuin kuivain. Tarvittava aika on kymmenesosa tästä."
         }
       ],
       "reveal": {
@@ -77,7 +77,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Vertaa kahden laitteen energiamittareita ja kuvaajan suoria: kumpi muuntaa energiaa nopeammin, kumpi enemmän?",
-      "howto": "Valitse laitteet A ja B valikoista ja säädä kummankin käyttöaikaa liukusäätimellä (vetämällä 15 minuutin välein, nuolinäppäimillä minuutin välein), enintään vuorokausi eli $1440\\,\\text{min}$. Energiamittarin kiekko pyörii sitä nopeammin, mitä suurempi laitteen teho on. Kuvaajassa on kummankin laitteen energia ajan funktiona: yhtenäinen viiva päättyy laitteen käyttöaikaan, ja katkoviiva jatkaa samaa suoraa. Lukemissa energia on jouleina ja kilowattitunteina. Nopeus muuttaa vain kiekkojen pyörimistä.",
+      "howto": "Valitse laitteet A ja B valikoista ja säädä kummankin käyttöaikaa liukusäätimellä (vetämällä 15 minuutin välein, nuolinäppäimillä minuutin välein), enintään vuorokausi eli $1440\\,\\text{min}$. Energiamittarin kiekko pyörii sitä nopeammin, mitä suurempi laitteen teho on. Kuvaajassa on kummankin laitteen energia ajan funktiona: yhtenäinen viiva päättyy laitteen käyttöaikaan, ja katkoviiva jatkaa samaa suoraa. Lukemissa energia on jouleina ja kilowattitunteina. Valinta *Nopeus* vaikuttaa vain siihen, kuinka nopeasti kiekot pyörivät.",
       "model": "Laitteiden tehot ovat tyypillisiä pyöristettyjä arvoja, eivät minkään tietyn laitteen mittauksia: lamppu $10\\,\\text{W}$, televisio $80\\,\\text{W}$, jääkaappi $100\\,\\text{W}$, tosteri $1000\\,\\text{W}$, hiustenkuivain $1800\\,\\text{W}$, vedenkeitin $2000\\,\\text{W}$ ja sähkökiuas $8000\\,\\text{W}$. Malli olettaa, että laite käy koko käyttöajan tasaisella teholla. Todellinen jääkaappi käy vain osan ajasta, ja kiukaan tai keittimen termostaatti katkaisee virran välillä. Energiamittarin kiekko pyörii samalla tavalla kuin vanhoissa sähkömittareissa: sama määrä kierroksia jokaista kilowattituntia kohti. Simulaation lukemat ovat mallin arvoja, eivät mittauksia.",
       "calc": "Kun laite käy tasaisella teholla $P$ ajan $t$, se muuntaa energian $E = P\\,t$. Simulaatio muuntaa ensin minuutit sekunneiksi, $1\\,\\text{min} = 60\\,\\text{s}$, ja kilowattitunnit saadaan sijoittamalla $1\\,\\text{kWh} = 3\\,600\\,000\\,\\text{J}$. Kuvaajan suoran kulmakerroin on teho: energia kasvaa joka tunnissa määrän $P \\cdot 1\\,\\text{h}$."
     },
@@ -139,7 +139,7 @@
         "hints": [
           "Etsi taulukosta rivi, jolla $E_\\text{B}$ on yhtä suuri kuin $E_\\text{A}$, ja lue siltä lampun käyttöaika $t_\\text{B}$ minuutteina.",
           "Liukusäätimen aika on minuutteina. Tunneiksi muunnetaan sijoittamalla $1\\,\\text{min} = \\dfrac{1}{60}\\,\\text{h}$.",
-          "Laskemalla: kuivaimen energia on $E = P\\,t = 1800\\,\\text{W} \\cdot 300\\,\\text{s} = 540\\,000\\,\\text{J}$, ja lampulta sama energia vie ajan $t = E : P$."
+          "Laskemalla: kuivaimen energia on $E = P\\,t = 1800\\,\\text{W} \\cdot 300\\,\\text{s} = 540\\,000\\,\\text{J}$, ja lamppu muuntaa saman energian ajassa $t = E : P$."
         ],
         "mistakes": [
           {
@@ -155,7 +155,7 @@
             "feedback": "Viidessä minuutissa lamppu muuntaa vain $10\\,\\text{W} \\cdot 300\\,\\text{s} = 3000\\,\\text{J}$. Katso taulukosta, millä käyttöajalla $E_\\text{B}$ on yhtä suuri kuin $E_\\text{A}$."
           }
         ],
-        "solution": "**Annettu:** hiustenkuivaimen teho $P_\\text{A} = 1800\\,\\text{W}$ ja käyttöaika $t_\\text{A} = 5{,}0\\,\\text{min}$; lampun teho $P_\\text{B} = 10\\,\\text{W}$ (mallin tyypilliset tehot). Taulukossa $E_\\text{B} = E_\\text{A} = 540\\,\\text{kJ}$, kun $t_\\text{B} = 900\\,\\text{min}$.\n\n**Kysytty:** lampun käyttöaika $t_\\text{B}$ tunteina, kun $E_\\text{B} = E_\\text{A}$\n\n**Periaate:** Molemmat laitteet käyvät tasaisella teholla, joten kumpikin muuntaa energian $E = P\\,t$. Ensin lasketaan kuivaimen energia, sitten aika, jossa lamppu muuntaa saman energian.\n\n**Kaava:** $E_\\text{A} = P_\\text{A}\\,t_\\text{A}$ ja $t_\\text{B} = \\dfrac{E_\\text{A}}{P_\\text{B}}$\n\n**Muunnokset:** Sijoitetaan $1\\,\\text{min} = 60\\,\\text{s}$: $5{,}0\\,\\text{min} = 5{,}0 \\cdot 60\\,\\text{s} = 300\\,\\text{s}$. Lopuksi sijoitetaan $1\\,\\text{h} = 3600\\,\\text{s}$ eli $1\\,\\text{s} = \\dfrac{1}{3600}\\,\\text{h}$.\n\n**Sijoitus:** $E_\\text{A} = 1800\\,\\text{W} \\cdot 300\\,\\text{s} = 540\\,000\\,\\text{J}$ ja $t_\\text{B} = \\dfrac{540\\,000\\,\\text{J}}{10\\,\\text{W}} = 54\\,000\\,\\text{s} = 54\\,000 \\cdot \\dfrac{1}{3600}\\,\\text{h} = 15\\,\\text{h}$\n\n**Vastaus:** $t_\\text{B} = 15\\,\\text{h}$, kaksi merkitsevää numeroa kuten lampun tehossa $10\\,\\text{W}$ ja käyttöajassa $5{,}0\\,\\text{min}$. Sama tulos luetaan simulaation taulukosta: $900\\,\\text{min} = 900 \\cdot \\dfrac{1}{60}\\,\\text{h} = 15\\,\\text{h}$.\n\n**Järkevyys:** Lampun teho on $1800 : 10 = 180$ kertaa pienempi kuin kuivaimen, joten saman energian muuntamiseen kuluu $180$ kertaa pidempi aika: $180 \\cdot 5{,}0\\,\\text{min} = 900\\,\\text{min}$. Kuvaajassa lampun loiva suora nousee kuivaimen pisteen korkeudelle vasta paljon myöhemmin."
+        "solution": "**Annettu:** hiustenkuivaimen teho $P_\\text{A} = 1800\\,\\text{W}$ ja käyttöaika $t_\\text{A} = 5{,}0\\,\\text{min}$; lampun teho $P_\\text{B} = 10\\,\\text{W}$ (mallin tyypilliset tehot). Taulukossa $E_\\text{B} = E_\\text{A} = 540\\,\\text{kJ}$, kun $t_\\text{B} = 900\\,\\text{min}$.\n\n**Kysytty:** lampun käyttöaika $t_\\text{B}$ tunteina, kun $E_\\text{B} = E_\\text{A}$\n\n**Periaate:** Molemmat laitteet käyvät tasaisella teholla, joten kumpikin muuntaa energian $E = P\\,t$. Ensin lasketaan kuivaimen energia, sitten aika, jossa lamppu muuntaa saman energian.\n\n**Kaava:** $E_\\text{A} = P_\\text{A}\\,t_\\text{A}$ ja $t_\\text{B} = \\dfrac{E_\\text{A}}{P_\\text{B}}$\n\n**Muunnokset:** Sijoitetaan $1\\,\\text{min} = 60\\,\\text{s}$: $5{,}0\\,\\text{min} = 5{,}0 \\cdot 60\\,\\text{s} = 300\\,\\text{s}$. Lopuksi sijoitetaan $1\\,\\text{h} = 3600\\,\\text{s}$ eli $1\\,\\text{s} = \\dfrac{1}{3600}\\,\\text{h}$.\n\n**Sijoitus:** $E_\\text{A} = 1800\\,\\text{W} \\cdot 300\\,\\text{s} = 540\\,000\\,\\text{J}$ ja $t_\\text{B} = \\dfrac{540\\,000\\,\\text{J}}{10\\,\\text{W}} = 54\\,000\\,\\text{s} = 54\\,000 \\cdot \\dfrac{1}{3600}\\,\\text{h} = 15\\,\\text{h}$\n\n**Vastaus:** $t_\\text{B} = 15\\,\\text{h}$, kaksi merkitsevää numeroa kuten lampun tehossa $10\\,\\text{W}$ ja käyttöajassa $5{,}0\\,\\text{min}$. Sama tulos luetaan simulaation taulukosta: $900\\,\\text{min} = 900 \\cdot \\dfrac{1}{60}\\,\\text{h} = 15\\,\\text{h}$.\n\n**Järkevyys:** Kuivaimen teho on $1800 : 10 = 180$ kertaa niin suuri kuin lampun, joten lampulta kuluu saman energian muuntamiseen $180$-kertainen aika: $180 \\cdot 5{,}0\\,\\text{min} = 900\\,\\text{min}$. Kuvaajassa lampun loiva suora nousee kuivaimen pisteen korkeudelle vasta paljon myöhemmin."
       }
     },
     {
@@ -165,7 +165,7 @@
       "title": "Energiamittarin lukemat",
       "source": "model",
       "source_note": "Laskettu laitteiden nimellistehoista (vedenkeitin $2000\\,\\text{W}$, tosteri $1000\\,\\text{W}$, televisio $80\\,\\text{W}$); esimerkkiaineisto, ei mittaus.",
-      "text": "Kolmeen laitteeseen kytketään energiamittari, ja lukema merkitään $20\\,\\text{s}$ välein. Taulukossa on mittarin lukema kilojouleina ($\\text{kJ}$) laitteen käynnistämisen jälkeen.\n\n| $t$ (s) | keitin | tosteri | televisio |\n| --- | --- | --- | --- |\n| $0$ | $0$ | $0$ | $0$ |\n| $20$ | $40$ | $20$ | $1{,}6$ |\n| $40$ | $80$ | $40$ | $3{,}2$ |\n| $60$ | $120$ | $60$ | $4{,}8$ |\n\nLukema kasvaa tasaisesti. Piirrettynä aikaa vastaan lukemat muodostavat suoran, jonka jyrkkyyden voi lukea taulukosta.",
+      "text": "Kolmeen laitteeseen kytketään kuhunkin oma energiamittari, ja lukemat kirjataan $20\\,\\text{s}$:n välein. Taulukossa on mittarin lukema kilojouleina ($\\text{kJ}$) laitteen käynnistämisen jälkeen.\n\n| $t$ (s) | keitin | tosteri | televisio |\n| --- | --- | --- | --- |\n| $0$ | $0$ | $0$ | $0$ |\n| $20$ | $40$ | $20$ | $1{,}6$ |\n| $40$ | $80$ | $40$ | $3{,}2$ |\n| $60$ | $120$ | $60$ | $4{,}8$ |\n\nLukema kasvaa tasaisesti. Kun kunkin laitteen lukemat piirretään ajan funktiona, saadaan suora, jonka jyrkkyyden voi laskea taulukosta.",
       "question": {
         "type": "choice",
         "prompt": "Mistä taulukon luvuista nähdään, kuinka nopeasti tosteri muuntaa energiaa?",
@@ -181,7 +181,7 @@
           },
           {
             "text": "Ajasta $60\\,\\text{s}$, koska pitkä käyttöaika tarkoittaa, että tosterin teho on suuri.",
-            "feedback": "Aika yksin ei kerro tehoa. Teho on energia aikaa kohti: sama teho tuottaa lisää energiaa koko ajan."
+            "feedback": "Aika yksin ei kerro tehoa. Teho on energia aikayksikköä kohti: samallakin teholla energiaa muuntuu koko ajan lisää."
           }
         ]
       }
@@ -261,10 +261,10 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: teho ja aika",
-      "prompt": "Kirjoita simulaation lukemien ja kuvaajan perusteella: miksi $10\\,\\text{W}$:n lamppu voi muuntaa enemmän energiaa kuin $1800\\,\\text{W}$:n hiustenkuivain? Miten teho ja aika ratkaisevat yhdessä muuntuneen energian? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
+      "prompt": "Kirjoita simulaation lukemien ja kuvaajan perusteella: miksi $10\\,\\text{W}$:n lamppu voi muuntaa enemmän energiaa kuin $1800\\,\\text{W}$:n hiustenkuivain? Miten muuntunut energia riippuu tehosta ja ajasta? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Teho kertoo, kuinka paljon energiaa muuntuu sekunnissa: kuivaimella $1800\\,\\text{J}$ ja lampulla $10\\,\\text{J}$. Muuntunut energia on teho kertaa aika, joten pieni teho riittää, kun aikaa on paljon. Kokeessa kuivain muunsi viidessä minuutissa $540\\,\\text{kJ}$, ja lampun energia oli yhtä suuri, kun $t_\\text{B} = 900\\,\\text{min} = 15\\,\\text{h}$. Pidemmällä käyttöajalla lamppu muuntaa enemmän: vuorokaudessa $864\\,\\text{kJ}$. Kuvaajassa lampun suora on loiva, koska teho on pieni, mutta se jatkuu pitkälle. Luvut ovat simulaation mallin arvoja nimellistehoista, eivät mittauksia.",
       "criteria": [
-        "Sanoin, että teho on energia sekunnissa.",
+        "Sanoin, että teho kertoo, kuinka paljon energiaa muuntuu sekunnissa.",
         "Käytin yhtälöä $E = P\\,t$ ja otin ajan huomioon.",
         "Perustelin simulaation lukemilla, millä käyttöajalla lamppu muuntaa saman tai enemmän energiaa.",
         "Muistin, että simulaation luvut ovat mallin arvoja."
@@ -287,7 +287,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteeseesi",
-      "prompt": "Vertaa ennustettasi lukuihin $E = P\\,t$. Mitä teho kertoo ja mitä se ei kerro? Palaa alun kysymykseen: miksi sähkölaskua ei voi päätellä pelkästä tehosta?",
+      "prompt": "Vertaa ennustettasi energioihin, jotka saat kaavalla $E = P\\,t$. Mitä teho kertoo ja mitä se ei kerro? Palaa alun kysymykseen: miksi sähkölaskua ei voi päätellä pelkästä tehosta?",
       "predictions": [
         "ennuste-1"
       ],
@@ -311,7 +311,7 @@
         {
           "text": "Tehoa ei muutettu kilowateiksi: $1{,}5\\,\\text{kW} \\cdot 3{,}0\\,\\text{h} = 4{,}5\\,\\text{kWh}$ ja hinta $0{,}90\\,\\text{€}$.",
           "correct": true,
-          "feedback": "Oikein. Kilowattituntia saadaan vain, kun teho on kilowatteina: $1500\\,\\text{W} = 1{,}5\\,\\text{kW}$. Virheen huomaa myös järkevyydestä: $900\\,\\text{€}$ kolmen tunnin lämmityksestä olisi mahdoton."
+          "feedback": "Oikein. Kilowattituntia saadaan vain, kun teho on kilowatteina: $1500\\,\\text{W} = 1{,}5\\,\\text{kW}$. Virheen huomaa myös, kun arvioi tuloksen järkevyyttä: $900\\,\\text{€}$ kolmen tunnin lämmityksestä olisi mahdoton."
         },
         {
           "text": "Aika olisi pitänyt muuttaa sekunneiksi ennen laskua, koska tunti ei ole SI-yksikkö.",
@@ -352,7 +352,7 @@
           "feedback": "Käytit aikana $365\\,\\text{h}$. Vuodessa on $365\\,\\text{vrk}$ eli $365 \\cdot 24\\,\\text{h} = 8760\\,\\text{h}$."
         }
       ],
-      "solution": "**Annettu:** teho $P = 2{,}5\\,\\text{W}$ (vakio), aika $365\\,\\text{vrk}$\n\n**Kysytty:** energia $E$ kilowattitunteina\n\n**Periaate:** Valmiustilan teho on tasainen, joten muuntunut energia on teho kertaa aika.\n\n**Kaava:** $E = P\\,t$\n\n**Muunnokset:** $2{,}5\\,\\text{W} = 2{,}5 \\cdot 10^{-3}\\,\\text{kW} = 0{,}0025\\,\\text{kW}$ (sijoitetaan $1\\,\\text{W} = 10^{-3}\\,\\text{kW}$) ja $365\\,\\text{vrk} = 365 \\cdot 24\\,\\text{h} = 8760\\,\\text{h}$.\n\n**Sijoitus:** $E = 0{,}0025\\,\\text{kW} \\cdot 8760\\,\\text{h} = 21{,}9\\,\\text{kWh}$\n\n**Vastaus:** $22\\,\\text{kWh}$, kaksi merkitsevää numeroa kuten tehossa $2{,}5\\,\\text{W}$.\n\n**Järkevyys:** Vuorokaudessa kuluu noin $2{,}5\\,\\text{W} \\cdot 24\\,\\text{h} = 60\\,\\text{Wh} = 0{,}06\\,\\text{kWh}$, ja $365\\,\\text{vrk}$ aikana noin $22\\,\\text{kWh}$. Hinta olisi noin $22 \\cdot 0{,}20\\,\\text{€} \\approx 4{,}4\\,\\text{€}$: pieni mutta turha."
+      "solution": "**Annettu:** teho $P = 2{,}5\\,\\text{W}$ (vakio), aika $365\\,\\text{vrk}$\n\n**Kysytty:** energia $E$ kilowattitunteina\n\n**Periaate:** Valmiustilan teho on tasainen, joten muuntunut energia on teho kertaa aika.\n\n**Kaava:** $E = P\\,t$\n\n**Muunnokset:** $2{,}5\\,\\text{W} = 2{,}5 \\cdot 10^{-3}\\,\\text{kW} = 0{,}0025\\,\\text{kW}$ (sijoitetaan $1\\,\\text{W} = 10^{-3}\\,\\text{kW}$) ja $365\\,\\text{vrk} = 365 \\cdot 24\\,\\text{h} = 8760\\,\\text{h}$.\n\n**Sijoitus:** $E = 0{,}0025\\,\\text{kW} \\cdot 8760\\,\\text{h} = 21{,}9\\,\\text{kWh}$\n\n**Vastaus:** $22\\,\\text{kWh}$, kaksi merkitsevää numeroa kuten tehossa $2{,}5\\,\\text{W}$.\n\n**Järkevyys:** Vuorokaudessa kuluu noin $2{,}5\\,\\text{W} \\cdot 24\\,\\text{h} = 60\\,\\text{Wh} = 0{,}06\\,\\text{kWh}$, ja $365\\,\\text{vrk}$:n aikana noin $22\\,\\text{kWh}$. Hinta olisi noin $22 \\cdot 0{,}20\\,\\text{€} \\approx 4{,}4\\,\\text{€}$: pieni mutta turha."
     },
     {
       "id": "harjoitukset",
@@ -399,12 +399,12 @@
           "feedback": "Pienempi teho tarkoittaa, että energiaa muuntuu sekunnissa vähemmän, ei että sitä kuluisi yhteensä vähemmän. Vesi tarvitsee saman energian, joten B on päällä kaksi kertaa niin kauan, ja tulo $Pt$ on molemmilla sama."
         },
         {
-          "text": "A kuluttaa kaksi kertaa enemmän energiaa, koska sen teho on kaksinkertainen.",
+          "text": "A kuluttaa kaksi kertaa niin paljon energiaa kuin B, koska sen teho on kaksinkertainen.",
           "feedback": "Suurempi teho muuntaa energiaa nopeammin, mutta A on päällä vain puolet B:n ajasta. Tulo $E = Pt$ on molemmilla sama, koska vettä lämmitetään yhtä paljon."
         },
         {
           "text": "Molemmat ovat päällä yhtä kauan, koska ne lämmittävät yhtä paljon vettä.",
-          "feedback": "Sama vesimäärä tarvitsee saman energian, mutta A muuntaa sen kaksi kertaa nopeammin. Aika on $t = E : P$, joten puolet pienemmällä teholla B tarvitsee kaksinkertaisen ajan."
+          "feedback": "Sama vesimäärä tarvitsee saman energian, mutta A muuntaa sen puolet lyhyemmässä ajassa kuin B. Aika on $t = E : P$, joten puolet pienemmällä teholla B tarvitsee kaksinkertaisen ajan."
         }
       ]
     },
@@ -439,12 +439,12 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "4. Pesukoneen teho",
-      "prompt": "Pesukone kuluttaa pesuohjelman aikana energiaa $1{,}2\\,\\text{kWh}$ $90\\,\\text{min}$:n aikana. Mikä on sen keskiteho? Vastaa watteina.",
+      "prompt": "Pesuohjelma kestää $90\\,\\text{min}$, ja sen aikana pesukone kuluttaa energiaa $1{,}2\\,\\text{kWh}$. Mikä on sen keskiteho? Vastaa watteina.",
       "answer": 800,
       "unit": "W",
       "tolerance": 0.02,
       "hints": [
-        "Teho on energia jaettuna ajalla. Missä yksiköissä energia ja aika pitää olla, jotta tulos on wateissa?",
+        "Teho on energia jaettuna ajalla. Missä yksiköissä energian ja ajan pitää olla, jotta tulos on watteina?",
         "$P = E : t$. Muunna $1{,}2\\,\\text{kWh}$ jouleiksi ja $90\\,\\text{min}$ sekunneiksi.",
         "$1{,}2\\,\\text{kWh} = 1{,}2 \\cdot 3\\,600\\,000\\,\\text{J}$ ja $90\\,\\text{min} = 5400\\,\\text{s}$."
       ],
@@ -458,7 +458,7 @@
           "feedback": "Jaoit wattitunteina annetun energian minuuteilla ($1200\\,\\text{Wh} : 90\\,\\text{min}$). Aika pitää muuttaa tunneiksi, $90\\,\\text{min} = 1{,}5\\,\\text{h}$, tai energia jouleiksi ja aika sekunneiksi."
         }
       ],
-      "solution": "**Annettu:** energia $E = 1{,}2\\,\\text{kWh}$, aika $t = 90\\,\\text{min}$\n\n**Kysytty:** keskiteho $P$ watteina\n\n**Periaate:** Teho on muuntunut energia jaettuna siihen kuluneella ajalla; keskiteho kuvaa pesun koko ajalta.\n\n**Kaava:** $P = \\dfrac{E}{t}$\n\n**Muunnokset:** $1{,}2\\,\\text{kWh} = 1{,}2 \\cdot 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 4\\,320\\,000\\,\\text{J}$ ja $90\\,\\text{min} = 90 \\cdot 60\\,\\text{s} = 5400\\,\\text{s}$.\n\n**Sijoitus:** $P = \\dfrac{4\\,320\\,000\\,\\text{J}}{5400\\,\\text{s}} = 800\\,\\dfrac{\\text{J}}{\\text{s}} = 800\\,\\text{W}$\n\n**Vastaus:** $8{,}0 \\cdot 10^{2}\\,\\text{W}$, kaksi merkitsevää numeroa kuten energiassa $1{,}2\\,\\text{kWh}$.\n\n**Järkevyys:** Kilowattitunteina ja tunteina $1{,}2\\,\\text{kWh} : 1{,}5\\,\\text{h} = 0{,}8\\,\\text{kW} = 800\\,\\text{W}$. Se on pienempi kuin vedenkeittimen $2000\\,\\text{W}$ mutta suurempi kuin television $80\\,\\text{W}$, mikä sopii pesukoneeseen, joka lämmittää vettä vain osan ajasta."
+      "solution": "**Annettu:** energia $E = 1{,}2\\,\\text{kWh}$, aika $t = 90\\,\\text{min}$\n\n**Kysytty:** keskiteho $P$ watteina\n\n**Periaate:** Teho on muuntunut energia jaettuna siihen kuluneella ajalla; keskiteho kuvaa koko pesuohjelmaa.\n\n**Kaava:** $P = \\dfrac{E}{t}$\n\n**Muunnokset:** $1{,}2\\,\\text{kWh} = 1{,}2 \\cdot 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 4\\,320\\,000\\,\\text{J}$ ja $90\\,\\text{min} = 90 \\cdot 60\\,\\text{s} = 5400\\,\\text{s}$.\n\n**Sijoitus:** $P = \\dfrac{4\\,320\\,000\\,\\text{J}}{5400\\,\\text{s}} = 800\\,\\dfrac{\\text{J}}{\\text{s}} = 800\\,\\text{W}$\n\n**Vastaus:** $8{,}0 \\cdot 10^{2}\\,\\text{W}$, kaksi merkitsevää numeroa kuten energiassa $1{,}2\\,\\text{kWh}$.\n\n**Järkevyys:** Kilowattitunteina ja tunteina $1{,}2\\,\\text{kWh} : 1{,}5\\,\\text{h} = 0{,}8\\,\\text{kW} = 800\\,\\text{W}$. Se on pienempi kuin vedenkeittimen $2000\\,\\text{W}$ mutta suurempi kuin television $80\\,\\text{W}$, mikä sopii pesukoneeseen, joka lämmittää vettä vain osan ajasta."
     },
     {
       "id": "tarkistus-3",
@@ -472,7 +472,7 @@
         "Annan kaksi keinoa: esimerkiksi pienempi teho tai lyhyempi käyttöaika.",
         "Mainitsen valmiustilan tai pitkään päällä olevan pienen laitteen."
       ],
-      "model": "Sähkölaskun kulutuksesta riippuva osa on kulutettu energia kilowattitunteina kertaa hinta, ja energia on teho kertaa aika. Siksi suuri teho lyhyen aikaa, kuten hiustenkuivain, ja pieni teho pitkään, kuten valmiustilassa oleva laite, voivat kuluttaa yhtä paljon. Kulutusta voi vähentää valitsemalla pienitehoisen laitteen, esimerkiksi LED-lampun $8\\,\\text{W}$ hehkulampun $60\\,\\text{W}$ tilalle, tai lyhentämällä aikaa sammuttamalla valo ja laitteet, joita ei käytetä. Valmiustilan voi katkaista virtakytkimestä.",
+      "model": "Sähkölaskun kulutuksesta riippuva osa on kulutettu energia kilowattitunteina kertaa hinta, ja energia on teho kertaa aika. Siksi suuri teho lyhyen aikaa, kuten hiustenkuivain, ja pieni teho pitkään, kuten valmiustilassa oleva laite, voivat kuluttaa yhtä paljon. Kulutusta voi vähentää valitsemalla pienitehoisen laitteen, esimerkiksi $8\\,\\text{W}$:n LED-lampun $60\\,\\text{W}$:n hehkulampun tilalle, tai lyhentämällä aikaa sammuttamalla valo ja laitteet, joita ei käytetä. Valmiustilan voi katkaista virtakytkimestä.",
       "optional": true
     },
     {

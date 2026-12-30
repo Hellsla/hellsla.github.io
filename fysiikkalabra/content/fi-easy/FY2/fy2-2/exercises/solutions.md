@@ -267,7 +267,7 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 
 ## fy2-2-L1-12
 **Kysytty:** vuorokauden ruoan energian $E$ suuruusluokka jouleina.
-**Periaate:** Kaloreissa ilmoitettu energia muutetaan jouleiksi kertomalla kalorien lukumäärä yhden kalorin energialla, $E = N \cdot 1\,\text{cal}$. Suuruusluokan arvioimiseen ei tarvita tarkkaa kulutusta: riittää, että kertoimet ovat oikeaa kymmenpotenssia.
+**Periaate:** Kaloreina ilmoitettu energia muutetaan jouleiksi kertomalla kalorien lukumäärä yhden kalorin energialla, $E = N \cdot 1\,\text{cal}$. Suuruusluokan arvioimiseen ei tarvita tarkkaa kulutusta: riittää, että kertoimet ovat oikeaa kymmenpotenssia.
 **Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
 
 **Oletukset.** Vuorokauden energia $2000\,\text{kcal}$ (annettu; järkevä väli $1800\ldots2500\,\text{kcal}$). $1\,\text{cal} = 4{,}1868\,\text{J}$ ja $1\,\text{kcal} = 1000\,\text{cal}$ (annettu).

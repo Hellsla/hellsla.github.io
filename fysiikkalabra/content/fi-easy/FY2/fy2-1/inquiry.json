@@ -3,7 +3,7 @@
   "contribution": "Kurssin ensimmäinen luku antaa energian peruskäsitteet: seitsemän energialajia, joulen ja energian säilymislain eristetyssä systeemissä. Simulaatiossa näet jouleina, että kokonaisenergia pysyy samana, kun kitka muuttaa mekaanisen energian lämpöenergiaksi.",
   "learn": [
     "nimeämään energialajit ja tunnistamaan, missä muodossa energia on.",
-    "laskemaan tuntemattoman energian säilymislain $E_\\text{alussa} = E_\\text{lopussa}$ avulla.",
+    "laskemaan tuntemattoman energian, kun eristetyn systeemin energia säilyy: $E_\\text{alussa} = E_\\text{lopussa}$.",
     "selittämään, miksi energian kuluminen tarkoittaa muuttumista eikä häviämistä."
   ],
   "prior": [
@@ -172,7 +172,7 @@
       "min": 3,
       "question": {
         "type": "choice",
-        "prompt": "Mitä taulukko osoittaa half-pipessä ilman kitkaa?",
+        "prompt": "Mitä taulukko osoittaa skeittarin energioista, kun half-pipessä ei ole kitkaa?",
         "choices": [
           {
             "text": "Kun $E_\\text{p}$ pienenee, $E_\\text{k}$ kasvaa yhtä paljon. Toisinpäin käy samoin. Siksi summa pysyy samana.",
@@ -326,7 +326,7 @@
         "exp-2"
       ],
       "title": "Johtopäätös kokeista",
-      "prompt": "Kirjoita kokeidesi perusteella johtopäätös. Mitä tapahtui potentiaalienergialle ja liike-energialle? Mitä kitka muutti? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
+      "prompt": "Kirjoita kokeidesi perusteella johtopäätös. Mitä tapahtui potentiaalienergialle ja liike-energialle? Miten energiat muuttuivat, kun kitka oli mukana? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
         "Sanon, että ilman kitkaa potentiaalienergia ja liike-energia muuttuvat toisikseen ja niiden summa pysyy samana.",
         "Sanon, että kitkan kanssa mekaaninen energia pienenee ja lämpöenergia kasvaa saman verran.",
@@ -400,7 +400,7 @@
       "unit": "kJ",
       "tolerance": 0.02,
       "hints": [
-        "Mihin energialajeihin lihasten kemiallinen energia muuttuu? Nimeä ne kaikki.",
+        "Mihin muotoihin lihasten kemiallinen energia muuttuu? Nimeä ne kaikki.",
         "Kirjoita energian säilymislaki sanoin: kemiallinen energia on potentiaalienergian kasvu plus lämpöenergia. Ratkaise tästä lämpöenergia.",
         "Molemmat energiat ovat kilojouleina, joten voit vähentää suoraan: kemiallinen energia miinus potentiaalienergian kasvu."
       ],
@@ -484,7 +484,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "hints": [
-        "Mihin lampun sähköenergia muuttuu? Mikä tieto sinulla on valosta?",
+        "Mihin muotoihin lampun sähköenergia muuttuu? Mikä tieto sinulla on valosta?",
         "Energian säilymislaki: $E_\\text{sähkö} = E_\\text{valo} + E_\\text{lämpö}$. Ratkaise tästä $E_\\text{lämpö}$. Katso lopuksi, missä yksikössä vastaus kysytään.",
         "Muunna ensin jouleiksi: $2{,}5\\,\\text{kJ} = 2{,}5 \\cdot 1000\\,\\text{J}$ ja $0{,}12\\,\\text{kJ} = 0{,}12 \\cdot 1000\\,\\text{J}$."
       ],
@@ -516,7 +516,7 @@
         "Sanon, että eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, eli kokonaisenergia pysyy samana.",
         "Sanon, että kun energiaa sanotaan kuluvan, se tarkoittaa muuttumista muotoon, jota on vaikea hyödyntää."
       ],
-      "model": "Kun pallo on pudotettu, sillä on korkealla potentiaalienergiaa. Putoamisen aikana potentiaalienergia muuttuu liike-energiaksi. Törmäyksessä lattiaan osa liike-energiasta muuttuu lämpöenergiaksi, ja pallo ja lattia lämpenevät hieman. Siksi seuraava pomppu on aina matalampi. Lopulta pallon mekaaninen energia on kokonaan muuttunut lämpöenergiaksi, ja pallo on levossa. Energia ei kuitenkaan ole kadonnut. Pallon, lattian ja ilman muodostamassa eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, joten kokonaisenergia on sama kuin alussa. Energian kuluminen tarkoittaa tässä sitä, että hyödyllinen mekaaninen energia on muuttunut lämpöenergiaksi, joka on levinnyt ympäristöön."
+      "model": "Ennen pudotusta pallo on korkealla, ja sillä on potentiaalienergiaa. Putoamisen aikana potentiaalienergia muuttuu liike-energiaksi. Törmäyksessä lattiaan osa liike-energiasta muuttuu lämpöenergiaksi, ja pallo ja lattia lämpenevät hieman. Siksi seuraava pomppu on aina matalampi. Lopulta pallon mekaaninen energia on kokonaan muuttunut lämpöenergiaksi, ja pallo on levossa. Energia ei kuitenkaan ole kadonnut. Pallon, lattian ja ilman muodostamassa eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, joten kokonaisenergia on sama kuin alussa. Energian kuluminen tarkoittaa tässä sitä, että hyödyllinen mekaaninen energia on muuttunut lämpöenergiaksi, joka on levinnyt ympäristöön."
     },
     {
       "id": "lahtolippu",

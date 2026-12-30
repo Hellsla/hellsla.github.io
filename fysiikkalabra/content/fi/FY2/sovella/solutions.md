@@ -56,7 +56,7 @@ $$
 **Järkevyys:** Talvi on neljännes vuodesta, ja sille osuu noin kolmannes sekä tuotannosta että kulutuksesta, joten talven keskitehot ovat vuoden keskitehoja ($45\,\text{MW}$ ja $43\,\text{MW}$) suurempia, kuten kuuluukin. Kumpikin keskiteho on huipputehoa $80\,\text{MW}$ pienempi, kuten keskiarvon pitääkin olla.
 
 ### c)
-**Kysytty:** kuinka paljon aurinkopuistot auttavat huippuiltana, ja mitkä tuotantotavat voisivat tuottaa tehoa tyynenä pakkasiltana rajoituksineen
+**Kysytty:** kuinka paljon aurinkopuistot auttavat huippuiltana, mitkä tuotantotavat voisivat tuottaa tehoa tyynenä pakkasiltana ja mitä rajoituksia niillä on
 **Periaate:** Vuoden energia ei kerro, onko tehoa saatavilla juuri silloin, kun sitä tarvitaan. Huippuiltana ratkaisee teho sillä hetkellä. Sen voivat tuottaa voimalat, joiden tehoa voi säätää tai jotka käyvät tasaisesti säästä riippumatta. Säädettävyys ja sääriippuvuus ovat ominaisuuksia, joilla on rajansa, eivät ehdottomia luokkia.
 **Mallivastaus:** Yhden aurinkopuiston vuosienergia on $$
 \begin{aligned}
@@ -75,7 +75,7 @@ Tyynenä pakkasiltana tehoa voisivat tuottaa
 
 ### d)
 **Kysytty:** perusteltu suositus kaupungin sähköntuotannoksi laskelmineen, vastaperusteineen ja oletuksineen
-**Periaate:** Hyvä suositus kattaa kaksi eri vaatimusta: vuoden energian (a-kohdan laskut) ja talven huipputehon (b- ja c-kohdat). Päästö lasketaan jokaiselle tuotantotavalle erikseen kaavalla $m = e \cdot E$ ja lasketaan yhteen. Valinta on arvovalinta, jossa päästöjen lisäksi painavat säädettävyys, polttoaine, maankäyttö, jäte ja aikataulu. Siksi yhtä oikeaa tuotantotapaa ei ole, vaan vastaus arvioidaan perustelujen perusteella. Alla on yksi mahdollinen suositus.
+**Periaate:** Hyvä suositus kattaa kaksi eri vaatimusta: vuoden energian (a-kohdan laskut) ja talven huipputehon (b- ja c-kohdat). Päästö lasketaan jokaiselle tuotantotavalle erikseen kaavalla $m = e \cdot E$, ja päästöt lasketaan yhteen. Valinta on arvovalinta, jossa päästöjen lisäksi painavat säädettävyys, polttoaine, maankäyttö, jäte ja aikataulu. Siksi yhtä oikeaa tuotantotapaa ei ole, vaan vastaus arvioidaan perustelujen perusteella. Alla on yksi mahdollinen suositus.
 **Mallivastaus:** Suosittelen yhdistelmää: $18$ tuulivoimalaa, kaupungin osuus vesivoimalasta ja yksi biomassavoimala, joka käy pääasiassa silloin, kun tuuli ei riitä.
 
 *Energia.* Tuulivoimalat tuottavat $18 \cdot 14{,}0\,\text{GWh} \approx 252\,\text{GWh}$ ja vesivoimaosuus $$
@@ -107,7 +107,7 @@ Se on noin $95\,\%$ vähemmän kuin kivihiilellä ($3{,}1 \cdot 10^{5}\,\text{t}
 
 *Huippu.* Tyynenä pakkasiltana biomassavoimala ($40\,\text{MW}$), vesivoima ($20\,\text{MW}$) ja tuulivoimalat (alle $0{,}05 \cdot 90\,\text{MW} \approx 4{,}5\,\text{MW}$) antavat yhteensä vähintään $60\,\text{MW}$ ja enintään noin $65\,\text{MW}$. Loput noin $15$–$20\,\text{MW}$ ostetaan verkosta, tai osa kulutuksesta, kuten sähkölämmitys, siirretään muutamaksi tunniksi myöhemmäksi.
 
-*Muut perusteet.* Yhdistelmä ei ole yhden polttoaineen tai yhden sään varassa: tuulivoimalla ei ole polttoainetta, ja vesi- ja biomassavoiman tehoa voi säätää. Tuulivoimalat vievät maata ja muuttavat maisemaa. Biomassavoimala tarvitsee haketta, mutta vain noin kuudesosan siitä, mitä se tarvitsisi taulukon tyypillisellä käyttöasteella $0{,}70$.
+*Muut perusteet.* Yhdistelmä ei ole yhden polttoaineen tai tietynlaisen sään varassa: tuulivoima ei tarvitse polttoainetta, ja vesi- ja biomassavoiman tehoa voi säätää. Tuulivoimalat vievät maata ja muuttavat maisemaa. Biomassavoimala tarvitsee haketta, mutta vain noin kuudesosan siitä, mitä se tarvitsisi taulukon tyypillisellä käyttöasteella $0{,}70$.
 
 *Vahvin vastaperuste* on, että biomassavoimala seisoo suuren osan vuodesta, joten sen rakentaminen on kallista tuotettua energiaa kohti, ja biomassan polton hiilidioksidi sitoutuu takaisin vasta vuosikymmenten kuluessa, joten todellinen päästö voi olla laskentaoletuksen $230\,\text{g/kWh}$ mukaista suurempi.
 
@@ -118,7 +118,7 @@ Biomassan osuus energiasta on vain noin $11\,\%$.
 *Oletukset.* Oletin, että käyttöasteet ovat joka vuosi samat. Tuulisuus ja sademäärä vaihtelevat, joten huonona vuonna biomassavoimala käy enemmän ja päästö kasvaa. Oletin myös, että kulutus pysyy $380\,\text{GWh}$:ssa. Jos lämmitys ja liikenne sähköistyvät, kulutus kasvaa ja tuulivoimaloita tarvitaan lisää. Hinta ja sähköverkon vahvistaminen jäivät laskematta, vaikka ne voivat ratkaista päätöksen.
 
 ### Hyväksytään myös
-Mikä tahansa tuotantotapa tai yhdistelmä saa täydet pisteet, kun suositus kattaa vuoden energian ja kattaa talven huipun tai arvioi puuttuvan tehon ja sen hoitamisen, päästö on laskettu oikein, rajoitukset on käsitelty ja vastaperuste ja oletukset on esitetty. Esimerkiksi:
+Mikä tahansa tuotantotapa tai yhdistelmä saa täydet pisteet, kun suositus kattaa vuoden energian ja joko kattaa talven huipun tai kertoo, kuinka paljon tehoa puuttuu ja miten se hankitaan. Lisäksi päästö on laskettu oikein, rajoitukset on käsitelty ja vastaperuste ja oletukset on esitetty. Esimerkiksi:
 
 - *Pieni ydinvoimala.* Se tuottaa $$ \begin{aligned} &0{,}90 \cdot 60\,\text{MW} \\ &\cdot 8760\,\text{h} \\ &\approx 473\,\text{GWh} \end{aligned} $$ vuodessa eli enemmän kuin kaupunki tarvitsee, ja koko kulutuksen päästö olisi vain $$ \begin{aligned} &12\,\text{g/kWh} \\ &\cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 4{,}6 \cdot 10^{3}\,\text{t} \end{aligned} $$. Perustelussa on käsiteltävä, että voimalaa ei vielä ole saatavilla ja rakentaminen kestää yli kymmenen vuotta (mitä kaupunki tekee sillä välin), että huipusta puuttuu $20\,\text{MW}$ ja että käytetty polttoaine on loppusijoitettava.
 - *Tuulivoima ja maakaasuvoimala varavoimana.* Kun kaasuvoimala käy vain tyynillä jaksoilla, päästö jää pieneksi. Perustelussa arvioidaan, kuinka suuri osa energiasta tuotetaan kaasulla, ja lasketaan sen päästö.
@@ -159,7 +159,7 @@ Lähde 2 on energiayhtiön verkkosivu, jolla yhtiö esittelee tuulipuistojaan. S
 
 ### b)
 **Kysytty:** lähteiden julkaisuaika, aineiston ajanjakso sekä luvut suureineen ja yksikköineen samassa yksikössä
-**Periaate:** Julkaisuaika ja aineiston ajanjakso ovat eri asioita: uusi julkaisu voi käyttää vanhaa aineistoa. Tuotantotavat ja niiden laitteet muuttuvat, joten eri vuosien luvut voivat erota jo siksi. Lukuja voi verrata vain, kun ne ovat samaa suuretta ja samassa yksikössä. Päästökertoimen yksiköt muunnetaan toisikseen, kun sekä massan että energian etuliitteet muunnetaan.
+**Periaate:** Julkaisuaika ja aineiston ajanjakso ovat eri asioita: uusi julkaisu voi käyttää vanhaa aineistoa. Tuotantotavat ja niiden laitteet muuttuvat, joten eri vuosien luvut voivat erota jo siksi. Lukuja voi verrata vain, kun ne ovat samaa suuretta ja samassa yksikössä. Päästökertoimen yksikkö muunnetaan toiseksi muuntamalla sekä massan että energian etuliite.
 **Mallivastaus:** *Rakenne.* Kummastakin lähteestä julkaisuvuosi ja aineiston vuodet, luku suureineen ja yksikköineen ja tarvittaessa muunnos samaan yksikköön.
 
 *Esimerkki.* Lähde 1 on julkaistu vuonna 2014, ja se kokoaa sitä ennen julkaistuja tutkimuksia. Lähde 2 on päivitetty viime vuonna, mutta se ei kerro, miltä vuodelta luku on.
@@ -175,20 +175,20 @@ Jos toinen lähde ilmoittaisi päästön yksikössä $\tfrac{\text{t}}{\text{GWh
 
 *Esimerkki.* Molemmat lähteet koskevat sähköä. Lähde 1 laskee elinkaaren päästöt, eli siinä ovat mukana voimaloiden valmistus, rakentaminen ja purkaminen. Lähde 2 tarkoittaa käytönaikaisia päästöjä: pyörivä tuulivoimala ei polta mitään.
 
-Lähde 1 olettaa tutkimuksistaan saadut käyttöasteet ja voimaloiden käyttöiät, ja tulos riippuu niistä: pidempi käyttöikä jakaa rakentamisen päästöt suuremmalle energiamäärälle.
+Lähteen 1 oletuksina ovat sen kokoamista tutkimuksista saadut käyttöasteet ja voimaloiden käyttöiät, ja tulos riippuu niistä: kun käyttöikä on pidempi, rakentamisen päästöt jakautuvat suuremmalle energiamäärälle.
 
 Lähde 1 ilmoittaa mediaanin lisäksi tutkimusten vaihteluvälin, maatuulivoimalle $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$, joten sen epävarmuus näkyy. Lähde 2 ei kerro epävarmuutta, mutta käytönaikainen päästö on nolla jo määritelmän mukaan.
 
 ### d)
 **Kysytty:** lähteiden vertailukelpoisuus ja perusteltu johtopäätös
-**Periaate:** Luvut ovat vertailukelpoisia, kun ne ovat samaa suuretta samassa yksikössä, samalta ajanjaksolta tai ainakin ajanjaksolta, jolla asia ei ole ehtinyt muuttua, ja samalla tarkastelurajalla ja samoilla keskeisillä oletuksilla. Jos jokin näistä eroaa, ero voi selittää lukujen eron. Johtopäätös erottaa sen, mitä lähteet sanovat, siitä, mitä niistä voi päätellä.
+**Periaate:** Luvut ovat vertailukelpoisia, kun ne ilmaisevat samaa suuretta samassa yksikössä ja niiden tarkasteluraja ja keskeiset oletukset ovat samat. Niiden pitää myös olla samalta ajanjaksolta tai ainakin ajanjaksolta, jonka aikana asia ei ole ehtinyt muuttua. Jos jokin näistä eroaa, ero voi selittää lukujen eron. Johtopäätöksessä erotetaan se, mitä lähteet sanovat, siitä, mitä niistä voi päätellä.
 **Mallivastaus:** *Rakenne.* Vertailukelpoisuus kohta kohdalta, lukujen eron selitys ja johtopäätös, joka vastaa kysymykseen tai perustelee, miksi lähteet eivät riitä siihen.
 
 *Esimerkki.* Luvut ovat samassa yksikössä, ja molemmat koskevat sähköä. Suure on lähes sama: lähde 1 laskee kaikki kasvihuonekaasut hiilidioksidiekvivalenttina ja lähde 2 vain hiilidioksidin. Luvut eivät silti ole suoraan vertailukelpoisia, koska tarkasteluraja on eri: lähde 1 antaa elinkaaren päästön ja lähde 2 käytönaikaisen. Ero $11\,\tfrac{\text{g}}{\text{kWh}}$ ja $0\,\tfrac{\text{g}}{\text{kWh}}$ selittyy tällä, eikä kumpikaan lähde ole väärässä.
 
 Johtopäätökseni on, että tuulivoimalla ei ole käytönaikaisia hiilidioksidipäästöjä ja että sen elinkaaren kasvihuonekaasupäästö on lähteen 1 mukaan noin $11\,\tfrac{\text{g}}{\text{kWh}}$ hiilidioksidiekvivalenttina.
 
-Tuotantotapoja vertaillessa käytän elinkaaren päästöjä, koska niissä kaikki tuotantotavat lasketaan samalla rajauksella. Väite, että tuulivoima on päästötöntä, pitää paikkansa vain käytön aikana.
+Tuotantotapoja vertaillessani käytän elinkaaren päästöjä, koska niissä kaikki tuotantotavat lasketaan samalla rajauksella. Väite, että tuulivoima on päästötöntä, pitää paikkansa vain käytön aikana.
 
 Toinen yhtä hyvä johtopäätös olisi esimerkiksi tämä: lähteet eivät ole vertailukelpoisia, koska lähde 2 ei kerro rajaustaan eikä vuottaan, ja vastaukseen tarvitaan lähde, joka ilmoittaa elinkaaren päästön samalla rajauksella kuin lähde 1.
 
@@ -210,14 +210,14 @@ m &= 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 2\,460\,000\
 \end{aligned}
 $$
 Siksi ero on vain $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1{,}3\,\%$ kivihiilen päästöstä. Lähteen 1 oma vaihteluväli $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$ antaisi tulokseksi $21\,\text{kg}\text{–}168\,\text{kg}$, joten lähteen sisäinen epävarmuus on suurempi kuin lähteiden välinen ero.
-Johtopäätös: ero lähteiden välillä ei muuta sitä, että tuulivoimalla päästö on moninkertaisesti pienempi kuin kivihiilellä, joten lähteiden ero ei vaikuta vertailuun tuotantotapojen välillä. Se vaikuttaa vain siihen, voiko tuulivoimaa kutsua päästöttömäksi: käytönaikaisesti voi, elinkaarella ei.
+Johtopäätös: ero lähteiden välillä ei muuta sitä, että tuulivoiman päästö on vain murto-osa kivihiilen päästöstä, joten se ei vaikuta tuotantotapojen vertailuun. Se vaikuttaa vain siihen, voiko tuulivoimaa kutsua päästöttömäksi: käytön osalta voi, koko elinkaaren osalta ei.
 
 ### Hyväksytään myös
 
 - Mikä tahansa energiantuotannon kysymys, johon vastataan luvulla, ja mitkä tahansa kaksi julkaisua, joilla on eri julkaisija. Pisteet tulevat arvioinnista, ei lähteiden valinnasta.
 - Perusteltu johtopäätös, että luvut eivät ole vertailukelpoisia, esimerkiksi koska toinen koskee sähköä ja toinen kaikkea energiaa tai koska aineistot ovat eri vuosikymmeniltä. Silloin d-kohdassa kerrotaan, millainen lähde tarvittaisiin vertailuun.
 - Johtopäätös, että lähteet ovat vertailukelpoisia ja tukevat toisiaan, kun se on perusteltu kohta kohdalta.
-- Eri johtopäätökset samoista lähteistä, kun ne on perusteltu lähteiden tiedoilla eivätkä väitä enempää kuin lähteet tukevat.
+- Eri johtopäätökset samoista lähteistä, kun ne on perusteltu lähteiden tiedoilla eikä niissä väitetä enempää kuin lähteistä voi päätellä.
 
 ### Yleisiä virheitä
 
@@ -227,4 +227,4 @@ Johtopäätös: ero lähteiden välillä ei muuta sitä, että tuulivoimalla pä
 - Julkaisuaika ja aineiston ajanjakso sekoitetaan.
 - Lukuja verrataan eri yksiköissä, tai muunnoksessa muunnetaan vain massan tai vain energian etuliite.
 - Sähköä ja kokonaisenergiaa tai käytönaikaisia ja elinkaaren päästöjä verrataan keskenään huomaamatta rajauksen eroa.
-- Johtopäätös valitsee lähteistä toisen oikeaksi perustelematta, tai se väittää lähteiden perusteella enemmän kuin niissä sanotaan.
+- Johtopäätöksessä toinen lähteistä valitaan oikeaksi perustelematta, tai siinä väitetään lähteiden perusteella enemmän kuin niissä sanotaan.

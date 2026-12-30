@@ -12,7 +12,7 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään: voimalaitos 
 
 ### Sähköverkko
 
-**Sähköverkko** vie sähköenergian voimalaitokselta kotiin. Pitkät matkat kulkevat kantaverkon voimalinjoissa, joiden jännite on $110\text{–}400\,\text{kV}$. Lähempänä käyttäjää jännite lasketaan ensin $20\,\text{kV}$:iin ja lopuksi pienjänniteverkon $0{,}4\,\text{kV}$:iin, josta kodin pistorasiat saavat $230\,\text{V}$. Jännitteen muuttaminen tapahtuu muuntajissa.
+**Sähköverkko** vie sähköenergian voimalaitokselta kotiin. Pitkät matkat sähkö kulkee kantaverkon voimalinjoissa, joiden jännite on $110\text{–}400\,\text{kV}$. Lähempänä käyttäjää jännite lasketaan ensin $20\,\text{kV}$:iin ja lopuksi pienjänniteverkon $0{,}4\,\text{kV}$:iin, josta kodin pistorasiat saavat $230\,\text{V}$. Jännitteen muuttaminen tapahtuu muuntajissa.
 
 <svg data-fig="grid" viewBox="0 0 600 332" role="img" aria-label="Kaavakuva sähköverkon reitistä voimalaitokselta kotiin. Vasemmalta oikealle: voimalaitos ja muuntaja, joka nostaa jännitteen; kantaverkon voimalinja (110–400 kV); sähköasema, jonka muuntaja laskee jännitteen 20 kV:iin; jakeluverkon pylväät (20 kV); pylväsmuuntaja, joka laskee jännitteen 0,4 kV:iin; ja koti (pistorasiassa 230 V). Alla oranssi nuoli kuvaa energian kulkua voimalaitokselta kotiin. Kuva ei ole mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-7-grid.webp" x="0" y="-1.2" width="600" height="338.8" preserveAspectRatio="none"/>
@@ -26,11 +26,11 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään: voimalaitos 
   <foreignObject x="450" y="247.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{jakeluverkko}$</div></foreignObject>
 </svg>
 
-### Miksi pitkä matka siirretään korkealla jännitteellä
+### Miksi sähkö siirretään pitkät matkat korkealla jännitteellä
 
-Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa; sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa siirtyy sähkövarauksen yksikköä kohti; sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista: mitä enemmän energiaa siirtyy varausyksikköä kohti, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla: pienellä jännitteellä ja suurella sähkövirralla tai suurella jännitteellä ja pienellä sähkövirralla. Johdin lämpenee sitä enemmän, mitä suurempi virta siinä kulkee, ja lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä, jolloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
+Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa; sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa siirtyy sähkövarauksen yksikköä kohti; sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista: mitä enemmän energiaa siirtyy varausyksikköä kohti, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla: pienellä jännitteellä ja suurella sähkövirralla tai suurella jännitteellä ja pienellä sähkövirralla. Johdin lämpenee sitä enemmän, mitä suurempi virta siinä kulkee, ja johtimen lämpenemiseen kuluva energia on häviötä. Siksi sähkö siirretään pitkät matkat suurella jännitteellä, jolloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
 
-Kuva on kaaviokuva eikä mittakaavassa: johdin on kummassakin samanlainen.
+Kuva on kaaviokuva, eikä se ole mittakaavassa. Johdin on kummassakin voimalinjassa samanlainen.
 
 <svg data-fig="lines" viewBox="0 0 600 620" role="img" aria-label="Kaaviokuva, ei mittakaavassa: kaksi voimalinjaa, joissa on samanlainen johdin, siirtää saman tehon P. Ylemmässä jännite on pieni ja sähkövirta suuri (leveä nuoli), ja johdin lämpenee paljon (monta lämpönuolta). Alemmassa jännite on suuri ja sähkövirta pieni (kapea nuoli), ja johdin lämpenee vähän (yksi lämpönuoli)." style="max-width:100%;font-size:24px">
   <foreignObject x="165" y="7" width="270" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{sama siirretty teho } P$</div></foreignObject>
@@ -93,9 +93,9 @@ Pienemmän jännitteen linjassa. Siellä virta on suurempi, ja suuri virta lämm
 
 ### Siirtohäviö
 
-Sähköverkossa osa sähköenergiasta muuttuu johtimissa ja muissa laitteissa lämmöksi, joka siirtyy ympäristöön. Kaukolämpöverkossa puolestaan kuumasta vedestä siirtyy energiaa lämpönä putkiston ja eristeiden läpi ympäristöön. Molemmissa tapauksissa käyttäjälle saadaan vähemmän energiaa kuin verkkoon syötetään. Tätä kutsutaan **siirtohäviöksi**. Energia ei katoa (luku *Energialajit ja energian säilyminen*), mutta häviö on käyttäjälle hyödytöntä.
+Sähköverkossa osa sähköenergiasta muuttuu johtimissa ja muissa laitteissa lämmöksi, joka siirtyy ympäristöön. Kaukolämpöverkossa puolestaan kuumasta vedestä siirtyy energiaa lämpönä putkiston ja eristeiden läpi ympäristöön. Molemmissa tapauksissa käyttäjälle saadaan vähemmän energiaa kuin verkkoon syötetään. Tätä kutsutaan **siirtohäviöksi**. Energia ei katoa (luku *Energialajit ja energian säilyminen*), mutta käyttäjä ei voi hyödyntää häviöenergiaa.
 
-Suomessa sähköverkon häviöt olivat vuonna 2024 noin $4\,\%$ sähkön kulutuksesta, kun kulutus oli noin $83\,\text{TWh}$ (Energiateollisuus, Sähkövuosi 2024). Tilaston kulutukseen kuuluvat myös verkon häviöt, joten tässä luvussa kulutusta käytetään sähköverkon lähtevänä energiana ja $4\,\%$ on osuus siitä. Käyttäjille toimitetaan häviöiden verran vähemmän. Kaukolämpöverkkoon hankittiin vuonna 2024 noin $36\,\text{TWh}$ lämpöä, ja asiakkaat käyttivät noin $32{,}7\,\text{TWh}$, joten noin $9\,\%$ verkkoon hankitusta energiasta jäi matkalle (Energiateollisuus, Kaukolämpötilasto 2024; osuus on laskettu erotuksesta, joten se on arvio). Kaukolämmön häviö on suhteessa suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää: mitä suurempi lämpötilaero ympäristöön on, sitä enemmän lämpöä karkaa, ja lämpöä pääsee eristeen läpi koko putkiston pituudella.
+Suomessa sähköverkon häviöt olivat vuonna 2024 noin $4\,\%$ sähkön kulutuksesta, kun kulutus oli noin $83\,\text{TWh}$ (Energiateollisuus, Sähkövuosi 2024). Tilaston kulutukseen kuuluvat myös verkon häviöt, joten tässä luvussa kulutusta käytetään sähköverkkoon lähtevänä energiana, ja $4\,\%$ on osuus siitä. Käyttäjille toimitetaan häviöiden verran vähemmän. Kaukolämpöverkkoon hankittiin vuonna 2024 noin $36\,\text{TWh}$ lämpöä, ja asiakkaat käyttivät noin $32{,}7\,\text{TWh}$, joten noin $9\,\%$ verkkoon hankitusta energiasta jäi matkalle (Energiateollisuus, Kaukolämpötilasto 2024; osuus on laskettu erotuksesta, joten se on arvio). Kaukolämmön häviö on suhteessa suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää: mitä suurempi lämpötilaero ympäristöön on, sitä enemmän lämpöä karkaa, ja lämpöä pääsee eristeen läpi koko putkiston pituudella.
 
 ```pysahdy
 Verkkoon syötetään $100\,\text{GWh}$ ja käyttäjille tulee $91\,\text{GWh}$. Paljonko on siirtohäviö, ja katosiko häviöön mennyt energia?
@@ -157,7 +157,7 @@ Kuvassa virran leveys kuvaa energian määrää. Sähköverkossa $4\,\%$ lähtev
 
 ### Laskeminen häviöprosentista
 
-Häviöprosentti kerrotaan aina lähtevästä energiasta. Jos häviö on $9{,}0\,\%$, perille tulee $100\,\% - 9{,}0\,\% = 91{,}0\,\%$ lähtevästä, ja $91{,}0\,\% = 91{,}0 : 100 = 0{,}910$. Kaavasta ratkaistaan tarvittava energia: $E_\text{perille} = \eta\, E_\text{lähtö}$ ja $E_\text{lähtö} = E_\text{perille} : \eta$.
+Häviöprosentti lasketaan aina lähtevästä energiasta. Jos häviö on $9{,}0\,\%$, perille tulee $100\,\% - 9{,}0\,\% = 91{,}0\,\%$ lähtevästä, ja $91{,}0\,\% = 91{,}0 : 100 = 0{,}910$. Kaavasta ratkaistaan tarvittava energia: $E_\text{perille} = \eta\, E_\text{lähtö}$ ja $E_\text{lähtö} = E_\text{perille} : \eta$.
 
 Sama koskee tehoa: perille tuleva teho on $\eta$ kertaa lähtevä teho. Energia ja teho liittyvät toisiinsa kaavalla $P = \tfrac{E}{t}$ (luku *Teho*), joten tasaisella häviöteholla $P_\text{häviö}$ aikana $t$ häviää energiaa $E_\text{häviö} = P_\text{häviö} \cdot t$.
 
@@ -223,7 +223,7 @@ $$, eli energia säilyy.
 
 ## Yleinen virhekäsitys
 
-Moni ajattelee, että siirtohäviössä energia katoaa. Energia ei katoa. Sähköverkossa osa sähköenergiasta muuttuu johtimissa lämmöksi, ja kaukolämpöverkossa kuumasta vedestä siirtyy energiaa putkien läpi. Kummassakin tapauksessa energia siirtyy lopulta lämpönä ympäristöön, eikä käyttäjä saa sitä hyötyyn.
+Moni ajattelee, että siirtohäviössä energia katoaa. Energia ei katoa. Sähköverkossa osa sähköenergiasta muuttuu johtimissa lämmöksi, ja kaukolämpöverkossa kuumasta vedestä siirtyy energiaa putkien läpi. Kummassakin tapauksessa energia siirtyy lopulta lämpönä ympäristöön, eikä käyttäjä voi hyödyntää sitä.
 
 Toinen virhe on laskea häviöprosentti perille tulevasta energiasta. Prosentti kuuluu laskea lähtevästä energiasta: jos häviö on $9{,}0\,\%$ ja perille tulee $245\,\text{MWh}$, lähtevä energia ei ole $245\,\text{MWh} + 0{,}090 \cdot 245\,\text{MWh}$ vaan $245\,\text{MWh} : 0{,}910$.
 

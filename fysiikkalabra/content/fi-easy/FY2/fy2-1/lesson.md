@@ -166,7 +166,7 @@ E_\text{lämpö} &= E_\text{p} - E_\text{k}
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Liike-energia on annettu kilojouleina ja potentiaalienergia jouleina. Etuliite kilo tarkoittaa tuhatta, joten se sijoitetaan yksikön paikalle: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.
+**Yksikkömuunnokset.** Liike-energia on annettu kilojouleina ja potentiaalienergia jouleina. Etuliite kilo tarkoittaa tuhatta, joten kilon paikalle sijoitetaan luku tuhat: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.
 
 <!-- vaihe -->
 

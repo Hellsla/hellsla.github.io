@@ -59,7 +59,7 @@ Eri polttoaineet sisältävät eri määrän kemiallista energiaa samaa massaa k
 <figure class="unit-photo"><img src="pics/fy2/fireplace-wood-burning.webp" alt="Takassa palaa puita kirkkain liekein."><figcaption>Kun puu palaa, sen kemiallinen energia vapautuu lämpönä ja valona.</figcaption></figure>
 
 ```pysahdy
-Takassa tarvitaan puusta $43\,\text{MJ}$ energiaa. Puun lämpöarvo on $15\,\text{MJ/kg}$. Pitääkö puuta polttaa enemmän vai vähemmän kuin $1{,}0\,\text{kg}$?
+Takassa poltettavasta puusta halutaan saada energiaa $43\,\text{MJ}$. Puun lämpöarvo on $15\,\text{MJ/kg}$. Pitääkö puuta polttaa enemmän vai vähemmän kuin $1{,}0\,\text{kg}$?
 ---
 Enemmän. Yhdestä kilogrammasta vapautuu vain $15\,\text{MJ}$. Siksi puuta tarvitaan noin $2{,}9\,\text{kg}$.
 ```
@@ -225,7 +225,7 @@ Vastaus on annettu kahdella merkitsevällä numerolla. Syy on se, että sekä ma
 
 **Järkevyys.** Yksi kilogramma puuta antaa $15\,\text{MJ}$ eli noin $4\,\text{kWh}$. Kuusi kilogrammaa antaa noin kuusi kertaa niin paljon: $6 \cdot 4\,\text{kWh} = 24\,\text{kWh}$. Tämä sopii tulokseen.
 
-Energia vastaa yhden kilowatin ($1\,\text{kW}$) lämmitintä, joka on päällä $25\,\text{h}$.
+Yhtä paljon energiaa kuluu, kun yhden kilowatin ($1\,\text{kW}$) lämmitin on päällä $25\,\text{h}$.
 
 Takasta ei kuitenkaan saada koko määrää huoneen lämmöksi. Osa lämmöstä poistuu savukaasujen mukana (luku *Hyötysuhde*).
 

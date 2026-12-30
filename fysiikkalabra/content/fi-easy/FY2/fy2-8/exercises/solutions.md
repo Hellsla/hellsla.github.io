@@ -104,7 +104,7 @@ $$
 ## fy2-8-L3-01
 **Annettu:** bensiiniauto $V = 6{,}0\,\textsf{l}$ sadalla kilometrillä, $32\,\text{MJ/}\textsf{l}$, $69\,\text{g/MJ}$; sähköauto $E = 18\,\text{kWh}$ sadalla kilometrillä
 **Kysytty:** sähkön päästökerroin $e$ yksikössä $\text{g/kWh}$, jolla päästöt ovat yhtä suuret
-**Periaate:** Lasketaan bensiiniauton päästö sadalta kilometriltä kertoimella kertaa energia. Sähköauton päästö on $e \cdot E$. Se asetetaan yhtä suureksi kuin bensiiniauton päästö.
+**Periaate:** Lasketaan bensiiniauton päästö sadalta kilometriltä kertomalla energia päästökertoimella. Sähköauton päästö on $e \cdot E$. Se asetetaan yhtä suureksi kuin bensiiniauton päästö.
 **Kaava:** bensiinin energia $E_\text{b} = V \cdot h$ ja päästö $m_\text{bensa} = e_\text{b} \cdot E_\text{b} = e_\text{b} \cdot V \cdot h$; sähköauton päästö $m = e \cdot E$. Päästöt ovat yhtä suuret, $e \cdot E = e_\text{b} \cdot V \cdot h$, josta $e = \dfrac{e_\text{b} \cdot V \cdot h}{E}$, missä $e_\text{b}$ on bensiinin päästökerroin ja $h$ sen energiasisältö litraa kohti
 **Muunnokset:** Ei tarvita: litrat ja megajoulet supistuvat, ja päästö tulee grammoina.
 **Sijoitus:** $m_\text{bensa} = 69\,\text{g/MJ} \cdot 6{,}0\,\textsf{l} \cdot 32\,\text{MJ/}\textsf{l} = 13\,248\,\text{g}$, ja $e = 13\,248\,\text{g} : 18\,\text{kWh} = 736\,\text{g/kWh}$
@@ -252,8 +252,8 @@ c) Jos koko kivihiilisähkö korvattaisiin tuulella, uusi summa olisi $14\,700\,
 Päästökerroin ei kerro esimerkiksi sitä, että tuulisähkö riippuu säästä. Kun ei tuule, tarvitaan säätövoimaa tai varastointia. Myös maankäyttö, maisemavaikutukset ja sähkön saatavuus punnitaan erikseen.
 
 ## fy2-8-L2-08
-**Kysytty:** mikä päätelmä on se, jonka taulukon aineisto ja annettu epävarmuus $\Delta m = 10\,\text{kt}$ tukevat.
-**Periaate:** Kahden mittausarvon eron voi pitää todellisena vasta, kun ero on selvästi suurempi kuin arvojen epävarmuus. Aineisto näyttää vain sen, mitä siinä on. Se ei kerro syytä. Aineiston ulkopuolelle ennustaminen on epävarmaa. Päätelmän pitää lukea oikeaa saraketta.
+**Kysytty:** mitä päätelmää taulukon aineisto tukee, kun epävarmuus $\Delta m = 10\,\text{kt}$ otetaan huomioon.
+**Periaate:** Kahden mittausarvon eron voi pitää todellisena vasta, kun ero on selvästi suurempi kuin arvojen epävarmuus. Aineisto näyttää vain sen, mitä siinä on. Se ei kerro syytä. Aineiston ulkopuolelle ennustaminen on epävarmaa. Päätelmä pitää tehdä oikean sarakkeen luvuista.
 **Mallivastaus:** Päästö on sarakkeessa $m$. Vuosien $2020$ ja $2024$ ero on $520\,\text{kt} - 420\,\text{kt} = 100\,\text{kt}$. Se on kymmenkertainen epävarmuuteen $10\,\text{kt}$ verrattuna, joten pieneneminen on todennäköisesti todellista. Myös epävarmuusvälit $510$–$530\,\text{kt}$ ja $410$–$430\,\text{kt}$ ovat erillään. Ne eivät mene päällekkäin. Muut päätelmät eivät kestä.
 
 Ero $520\,\text{kt} - 515\,\text{kt} = 5\,\text{kt}$ jää epävarmuuden $10\,\text{kt}$ sisään. Siksi vuosien $2020$ ja $2021$ välistä pienenemistä ei voi osoittaa. Taulukossa ei ole tietoa polttoaineesta, joten syytä ei voi päätellä. Ennuste vuodelle $2034$ jatkaisi suoraa $10$ vuotta viiden vuoden aineiston ulkopuolelle. Tuotanto $1000\,\text{GWh}$ on eri sarakkeessa kuin päästö.
@@ -293,7 +293,7 @@ $$
 **Kysytty:** a) kunkin maan kaksi suurinta tuotantomuotoa; b) suurimman ja pienimmän päästökertoimen suhde; c) päästö $m$ kussakin maassa yksikössä $\text{kg}$ (vastauskenttään Puola); d) miksi päästökerroin ei yksin ratkaise ympäristöystävällisyyttä
 **Periaate:** Päästökerroin kertoo päästön yhtä energiayksikköä kohti. Siksi päästö on päästökerroin kertaa energia, $m = eE$. Kaikissa maissa energia on sama, $5{,}0\,\text{kWh}$. Siksi päästöjen suhde on sama kuin päästökertoimien suhde. Laskenta on malli: se olettaa, että laite käyttää maan keskimääräistä sähköä.
 **Kaava:** $m = eE$ ja suhde $\dfrac{e_\text{suurin}}{e_\text{pienin}}$
-**Muunnokset:** $1\,\text{kg} = 1000\,\text{g}$, joten gramman tulos jaetaan luvulla $1000$. Päästökerroin on yksikössä $\text{g/kWh}$ ja energia yksikössä $\text{kWh}$, joten muita muunnoksia ei tarvita.
+**Muunnokset:** $1\,\text{kg} = 1000\,\text{g}$, joten grammoina saatu tulos jaetaan luvulla $1000$. Päästökerroin on yksikössä $\text{g/kWh}$ ja energia yksikössä $\text{kWh}$, joten muita muunnoksia ei tarvita.
 **Sijoitus:**
 b) $\dfrac{e_\text{Puola}}{e_\text{Ruotsi}} = \dfrac{588{,}6}{35{,}26} = 16{,}69$
 c) Puola: $m = 588{,}6\,\text{g/kWh} \cdot 5{,}0\,\text{kWh} = 2943\,\text{g} = 2{,}943\,\text{kg}$
@@ -334,7 +334,7 @@ b) Klo 10:00: $m = 15{,}0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 c) Tuulivoimalassa ei polteta polttoainetta, joten sen päästö käytön aikana on käytännössä nolla (koko elinkaarenkin päästökerroin on vain $11\text{–}12\,\text{g/kWh}$). Fingridin arvio ei ole elinkaariarvio. Siksi mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$. Kolmesta hetkestä näkee yhteyden mutta ei kaikkia syitä, koska arvio on koko tuotannon ja tuonnin keskiarvo.
 
 ## fy2-8-L2-12
-**Kysytty:** maakaasun massan $m$ suuruusluokka, jonka omakotitalo polttaa vuodessa.
+**Kysytty:** omakotitalossa vuodessa poltettavan maakaasun massan $m$ suuruusluokka.
 
 **Periaate:** Kun polttoaine palaa, siitä vapautuu energia $E = Hm$. Kattila saa siitä lämmöksi vain osan. Hyötysuhde $\eta$ kertoo, kuinka suuri osa energiasta menee hyötykäyttöön: $\eta = \tfrac{E_\text{hyöty}}{E}$. Polttoaineen energia on siis suurempi kuin talon tarvitsema lämpö.
 

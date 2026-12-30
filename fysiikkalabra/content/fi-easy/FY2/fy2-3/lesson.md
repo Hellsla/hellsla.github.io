@@ -192,7 +192,7 @@ Taulukossa on kotitalouslaitteiden tyypillisiä tehoja. Ne on pyöristetty valmi
 | vedenkeitin | $2000\,\text{W}$ |
 | sähkökiuas | $8\,\text{kW}$ |
 
-Moni laite käyttää energiaa myös silloin, kun se näyttää olevan pois päältä. Valmiustilan teho on tyypillisesti alle wattista muutamaan wattiin laitetta kohti. Se on pieni, mutta valmiustila kestää kaikki $8760\,\text{h}$ vuodessa.
+Moni laite käyttää energiaa myös silloin, kun se näyttää olevan pois päältä. Valmiustilassa yhden laitteen teho on tyypillisesti alle watista muutamaan wattiin. Se on pieni, mutta valmiustila kestää kaikki $8760\,\text{h}$ vuodessa.
 
 Sähkölaskun yksi osa riippuu kulutuksesta. Se on kulutettu energia kertaa yksikköhinta. Laskussa on yleensä myös perusmaksuja. Ne eivät riipu kulutuksesta. Joissakin sopimuksissa on myös tehomaksu. Se riippuu suurimmasta käytetystä tehosta. Tässä luvussa käytetään pyöreää esimerkkihintaa $20\,\text{snt/kWh}$ eli $0{,}20\,\text{€/kWh}$. Hinta on samaa suuruusluokkaa kuin kotitalouden sähkön kokonaishinta vuonna 2025. Tilastokeskuksen mukaan kokonaishinta oli noin $18\,\text{snt/kWh}$, kun energia, siirto ja verot lasketaan yhteen. Esimerkkihinta on pyöristetty ylöspäin. Todellinen hinta vaihtelee sopimuksen ja vuodenajan mukaan.
 

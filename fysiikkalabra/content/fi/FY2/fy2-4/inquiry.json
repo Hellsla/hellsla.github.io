@@ -9,7 +9,7 @@
   "prior": [
     "Energia ei synny eikä katoa, vaan se muuttaa muotoaan, ja osa muuttuu usein lämpöenergiaksi (luku *Energialajit ja energian säilyminen*)",
     "Energian yksikkö on joule, ja energian muuntumisessa osa energiasta päätyy lämpöenergiaksi (luku *Energian muuntuminen ja yksikkö joule*)",
-    "Teho kertoo energian siirtymisen nopeuden, yksikkö watti, ja tasaisella teholla energia on teho kerrottuna ajalla (luku *Teho*)"
+    "Teho kertoo energian siirtymisen nopeuden, ja sen yksikkö on watti. Tasaisella teholla energia on teho kerrottuna ajalla (luku *Teho*)"
   ],
   "activities": [
     {
@@ -61,7 +61,7 @@
         {
           "text": "Noin $90\\,\\%$, koska nykyaikainen moottori hukkaa energiaa vain vähän.",
           "figure": "fy2-4/opt-eta-90",
-          "feedback": "Ei osu. Bensiinimoottorin tyypillinen hyötysuhde on noin $25\\,\\%$ (simulaation mallin arvo). Noin $90\\,\\%$ on tyypillinen sähkömoottorille ja vedenkeittimelle, mutta bensiinimoottorissa suurin osa polttoaineen energiasta vapautuu kuumina pakokaasuina ja moottorin lämpönä."
+          "feedback": "Ei osu. Bensiinimoottorin tyypillinen hyötysuhde on noin $25\\,\\%$ (simulaation mallin arvo). Noin $90\\,\\%$ on tyypillinen sähkömoottorille ja vedenkeittimelle, mutta bensiinimoottorissa suurin osa polttoaineen energiasta poistuu kuumien pakokaasujen mukana ja moottorin lämpönä."
         },
         {
           "text": "Noin $60\\,\\%$.",
@@ -124,7 +124,7 @@
       "type": "sim",
       "text": "Valitse laite ja säädä otettua tehoa. Katso, miten tuleva nuoli jakautuu hyötyyn ja häviöihin.",
       "howto": "Valitse laite valikosta. Säädä otettua tehoa $P_\\text{o}$ ja aikaa $t$ liukusäätimillä. Vihreä nuoli on hyötyteho $P_\\text{a}$ ja oranssi nuoli häviöteho $P_\\text{h}$. Lukemat näyttävät tehot sekä energiat ajassa $t$. Nopeus muuttaa vain nuolissa kulkevien raitojen vauhtia.",
-      "model": "Kullakin laitteella on mallissa vakio hyötysuhde. Arvot ovat tyypillisiä pyöristettyjä arvoja, eivät minkään tietyn laitteen mittauksia: hehkulamppu $5\\,\\%$, ledilamppu $30\\,\\%$, vedenkeitin $90\\,\\%$, sähkömoottori $90\\,\\%$, auton bensiinimoottori $25\\,\\%$ ja aurinkopaneeli $20\\,\\%$. Todellisen laitteen hyötysuhde riippuu kuormituksesta: bensiinimoottorilla voimakkaasti, sillä pienellä kuormalla se on selvästi pienempi, ja sähkömoottorilla vain vähän, kun se käy lähellä tehoa, jolle se on suunniteltu. Malli ei siis kerro, miten hyötysuhde riippuu otetusta tehosta. Malli olettaa laitteen käyvän tasaisella teholla. Häviöiksi luetaan se osa energiasta, joka ei päädy laitteen määriteltyyn hyötyyn. Monissa laitteissa häviöt muuttuvat pääosin lämpöenergiaksi. Aurinkopaneelissa osa tulevasta säteilyenergiasta myös heijastuu ympäristöön. Simulaation lukemat ovat mallin arvoja, eivät mittauksia.",
+      "model": "Kullakin laitteella on mallissa vakio hyötysuhde. Arvot ovat tyypillisiä pyöristettyjä arvoja, eivät minkään tietyn laitteen mittauksia: hehkulamppu $5\\,\\%$, ledilamppu $30\\,\\%$, vedenkeitin $90\\,\\%$, sähkömoottori $90\\,\\%$, auton bensiinimoottori $25\\,\\%$ ja aurinkopaneeli $20\\,\\%$. Todellisen laitteen hyötysuhde riippuu kuormituksesta: bensiinimoottorilla voimakkaasti, sillä pienellä kuormalla se on selvästi pienempi, ja sähkömoottorilla vain vähän, kun se käy lähellä tehoa, jolle se on suunniteltu. Malli ei siis kerro, miten hyötysuhde riippuu otetusta tehosta. Malli olettaa laitteen käyvän tasaisella teholla. Häviöiksi luetaan se osa energiasta, joka ei ole laitteen hyötyenergiaa. Monissa laitteissa häviöt muuttuvat pääosin lämpöenergiaksi. Aurinkopaneelissa osa tulevasta säteilyenergiasta myös heijastuu ympäristöön. Simulaation lukemat ovat mallin arvoja, eivät mittauksia.",
       "calc": "Hyötyteho on $P_\\text{a} = \\eta \\cdot P_\\text{o}$ ja häviöteho $P_\\text{h} = P_\\text{o} - P_\\text{a}$. Ajassa $t$ energiat ovat $E_\\text{o} = P_\\text{o} \\cdot t$, $E_\\text{a} = \\eta \\cdot E_\\text{o}$ ja $E_\\text{h} = E_\\text{o} - E_\\text{a}$. Kuvassa tuleva nuoli on aina $100\\,\\text{px}$ paksu, hyötynuoli $\\eta \\cdot 100\\,\\text{px}$ ja häviönuoli $(1 - \\eta) \\cdot 100\\,\\text{px}$."
     },
     {
@@ -189,7 +189,7 @@
             "feedback": "Suhdeluku $0{,}75$ on oikein, mutta kysyttiin prosentteja. Kerro se luvulla $100\\,\\%$: $0{,}75 \\cdot 100\\,\\% = 75\\,\\%$."
           }
         ],
-        "solution": "**Annettu:** taulukon rivi, jolla aika $t = 10\\,\\text{s}$, otettu energia $E_\\text{o} = 600\\,000\\,\\text{J}$ ja häviöenergia $E_\\text{h} = 450\\,000\\,\\text{J}$ (mallin arvoja, otettu teho lukittu arvoon $60\\,\\text{kW}$)\n\n**Kysytty:** häviöiden osuus otetusta energiasta prosentteina\n\n**Periaate:** Osuus lasketaan jakamalla häviöenergia otetulla energialla. Jokaisella rivillä osuus on sama, koska moottori käy tasaisella teholla: kumpikin energia on teho kerrottuna ajalla, ja aika supistuu suhteesta.\n\n**Kaava:** $\\text{osuus} = \\dfrac{E_\\text{h}}{E_\\text{o}}$\n\n**Muunnokset:** Ei tarvita: molemmat energiat ovat jouleina, joten yksiköt supistuvat. Suhdeluku muutetaan prosenteiksi kertomalla se luvulla $100\\,\\%$.\n\n**Sijoitus:** $\\text{osuus} = \\dfrac{450\\,000\\,\\text{J}}{600\\,000\\,\\text{J}} = 0{,}75 = 0{,}75 \\cdot 100\\,\\% = 75\\,\\%$\n\n**Vastaus:** $75\\,\\%$, kaksi merkitsevää numeroa, koska mallin hyötysuhde on annettu kahden numeron tarkkuudella. Hyötysuhde on loput: $100\\,\\% - 75\\,\\% = 25\\,\\%$.\n\n**Järkevyys:** Hyötyenergia $E_\\text{a} = 150\\,000\\,\\text{J}$ ja $$\n\\begin{aligned}\n&150\\,000\\,\\text{J} + 450\\,000\\,\\text{J} \\\\\n&= 600\\,000\\,\\text{J}\n\\end{aligned}\n$$. Osuus on alle $100\\,\\%$ ja suurin osa, kuten bensiinimoottorilla, jonka pakokaasut ja jäähdytys vievät suuren osan energiasta."
+        "solution": "**Annettu:** taulukon rivi, jolla aika $t = 10\\,\\text{s}$, otettu energia $E_\\text{o} = 600\\,000\\,\\text{J}$ ja häviöenergia $E_\\text{h} = 450\\,000\\,\\text{J}$ (mallin arvoja, otettu teho lukittu arvoon $60\\,\\text{kW}$)\n\n**Kysytty:** häviöiden osuus otetusta energiasta prosentteina\n\n**Periaate:** Osuus lasketaan jakamalla häviöenergia otetulla energialla. Jokaisella rivillä osuus on sama, koska moottori käy tasaisella teholla: kumpikin energia on teho kerrottuna ajalla, ja aika supistuu suhteesta.\n\n**Kaava:** $\\text{osuus} = \\dfrac{E_\\text{h}}{E_\\text{o}}$\n\n**Muunnokset:** Ei tarvita: molemmat energiat ovat jouleina, joten yksiköt supistuvat. Suhdeluku muutetaan prosenteiksi kertomalla se luvulla $100\\,\\%$.\n\n**Sijoitus:** $\\text{osuus} = \\dfrac{450\\,000\\,\\text{J}}{600\\,000\\,\\text{J}} = 0{,}75 = 0{,}75 \\cdot 100\\,\\% = 75\\,\\%$\n\n**Vastaus:** $75\\,\\%$, kaksi merkitsevää numeroa, koska mallin hyötysuhde on annettu kahden numeron tarkkuudella. Hyötysuhde on loput: $100\\,\\% - 75\\,\\% = 25\\,\\%$.\n\n**Järkevyys:** Hyötyenergia $E_\\text{a} = 150\\,000\\,\\text{J}$ ja $$\n\\begin{aligned}\n&150\\,000\\,\\text{J} + 450\\,000\\,\\text{J} \\\\\n&= 600\\,000\\,\\text{J}\n\\end{aligned}\n$$. Osuus on alle $100\\,\\%$. Häviöitä on suurin osa energiasta, kuten bensiinimoottorissa kuuluukin olla: pakokaasut ja jäähdytys vievät energiasta suuren osan."
       },
       "values": {
         "laite": {
@@ -237,7 +237,7 @@
       "min": 3,
       "question": {
         "type": "choice",
-        "prompt": "Lue simulaation näytöstä hyötyteho $P_\\text{a}$ ja laske tehojen suhde $P_\\text{a} : P_\\text{o}$. Laske taulukon vähintään kahdelta eri aikaa vastaavalta riviltä energioiden suhde $E_\\text{a} : E_\\text{o}$. Mitä havaitset?",
+        "prompt": "Lue simulaation näytöstä hyötyteho $P_\\text{a}$ ja laske tehojen suhde $P_\\text{a} : P_\\text{o}$. Valitse taulukosta vähintään kaksi riviä, joilla aika on eri, ja laske kummaltakin energioiden suhde $E_\\text{a} : E_\\text{o}$. Mitä havaitset?",
         "choices": [
           {
             "text": "Energioiden suhde on jokaisella rivillä $5\\,\\%$ eli sama kuin tehojen suhde, vaikka energiat kasvavat ajan mukana.",

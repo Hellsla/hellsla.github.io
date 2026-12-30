@@ -1,6 +1,6 @@
 [
   {
-    "q": "Leluauton paristosta vapautuu kemiallista energiaa $5{,}0\\,\\text{kJ}$, ja auto saa liike-energiaa $1{,}2\\,\\text{kJ}$. Mihin loput energiasta muuttuu, ja kuinka paljon sitä on?",
+    "q": "Leluauton paristosta vapautuu kemiallista energiaa $5{,}0\\,\\text{kJ}$, ja auto saa liike-energiaa $1{,}2\\,\\text{kJ}$. Mihin muotoon loput energiasta muuttuvat, ja kuinka paljon tätä energiaa on?",
     "a": "Lämpöenergiaksi, koska energia säilyy: $E_\\text{lämpö} = E_\\text{alussa} - E_\\text{k} = 5{,}0\\,\\text{kJ} - 1{,}2\\,\\text{kJ} = 3{,}8\\,\\text{kJ}$."
   },
   {

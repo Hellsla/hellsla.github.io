@@ -26,7 +26,7 @@
 **Muunnokset:** $\text{TJ}$ korvataan arvolla $1000\,\text{GJ}$.
 **Sijoitus:** $E = 0{,}14 \cdot 1000\,\text{GJ} = 140\,\text{GJ}$
 **Vastaus:** $140\,\text{GJ}$, kaksi merkitsevää numeroa kuten annetussa arvossa $0{,}14\,\text{TJ}$.
-**Järkevyys:** Terajoule on gigajoulea suurempi yksikkö, joten lukuarvo kasvaa. Bensiinitankullinen on noin $1{,}6\,\text{GJ}$, joten $140\,\text{GJ} : 1{,}6\,\text{GJ} \approx 90$ eli $140\,\text{GJ}$ vastaa noin $90$ tankullista. Se on pienen tuulipuiston vuorokauden tuotanto; ydinvoimalayksikkö tuottaa vuorokaudessa noin tuhat kertaa enemmän, $140\,\text{TJ}$.
+**Järkevyys:** Terajoule on gigajoulea suurempi yksikkö, joten lukuarvo kasvaa. Bensiinitankullinen on noin $1{,}6\,\text{GJ}$, joten $140\,\text{GJ} : 1{,}6\,\text{GJ} \approx 90$ eli $140\,\text{GJ}$ vastaa noin $90$ tankullista. Se on pienen tuulipuiston vuorokauden tuotanto; ydinvoimalayksikkö tuottaa vuorokaudessa noin tuhat kertaa niin paljon, $140\,\text{TJ}$.
 
 ## fy2-2-L1-04
 **Annettu:** kemiallinen energia $E_\text{alussa} = 12\,\text{MJ}$ ja veteen siirtynyt energia $E_\text{vesi} = 9{,}0\,\text{MJ}$
@@ -57,7 +57,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 ## fy2-2-L2-01
 **Annettu:** suklaalevy ($100\,\text{g}$) $E_1 = 2{,}2\,\text{MJ}$ ja pähkinät $E_2 = 800\,\text{kJ}$
 **Kysytty:** kokonaisenergia $E$ megajouleina
-**Periaate:** Energiat lasketaan yhteen, ja energia on additiivinen. Yhteenlasku onnistuu vain samassa yksikössä, joten kilojoulet muunnetaan megajouleiksi.
+**Periaate:** Kokonaisenergia on suklaan ja pähkinöiden energioiden summa. Yhteenlasku onnistuu vain samassa yksikössä, joten kilojoulet muunnetaan megajouleiksi.
 **Kaava:** $E = E_1 + E_2$
 **Muunnokset:** Kirjoitetaan luku tuhannen avulla ja korvataan $1000\,\text{kJ}$ megajoulella: $800\,\text{kJ} = 0{,}80 \cdot 1000\,\text{kJ} = 0{,}80\,\text{MJ}$
 **Sijoitus:** $E = 2{,}2\,\text{MJ} + 0{,}80\,\text{MJ} = 3{,}0\,\text{MJ}$
@@ -92,7 +92,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 **Muunnokset:** Korvataan gigajoulen etuliite sen arvolla: $4{,}2\,\text{GJ} = 4{,}2 \cdot 1000\,\text{MJ} = 4200\,\text{MJ}$
 **Sijoitus:** $N = 4200\,\text{MJ} : 4{,}4\,\text{MJ} \approx 954{,}5$
 **Vastaus:** Noin $950$ suklaalevyä, kaksi merkitsevää numeroa kuten tiedoissa $4{,}2\,\text{GJ}$ ja $4{,}4\,\text{MJ}$.
-**Järkevyys:** Gigajoule on tuhat megajoulea, ja levyn energia on suunnilleen sama luku kuin TNT-tonnin gigajoulet ($4{,}4$ ja $4{,}2$), joten suhde on vähän alle tuhat. Räjähde ei sisällä erityisen paljon energiaa, mutta se vapauttaa sen hyvin nopeasti.
+**Järkevyys:** Gigajoule on tuhat megajoulea. Levyn energia megajouleina ($4{,}4$) ja TNT-tonnin energia gigajouleina ($4{,}2$) ovat lukuarvoiltaan lähes samat, joten suhde on vähän alle tuhat. Räjähde ei sisällä erityisen paljon energiaa, mutta se vapauttaa sen hyvin nopeasti.
 
 ## fy2-2-L3-01
 **Annettu:** Suomen sähkönkulutus $E_\text{Suomi} = 790\,\text{TJ}$ vuorokaudessa ja yhden yksikön tuotanto $E_\text{yksikkö} = 140\,\text{TJ}$ vuorokaudessa
@@ -131,7 +131,7 @@ $$ litraa, joten kymmenisen miljoonaa litraa on oikea suuruusluokka. Litrat jä�
 
 ## fy2-2-L1-06
 **Kysytty:** mikä neljästä eri yksiköissä ilmoitetusta energiasta on suurin.
-**Periaate:** Energioita voi verrata vain samassa yksikössä, koska etuliite on kerroin. Suuri lukuarvo ei kerro suurta energiaa, jos yksikkö on pieni, eikä pieni lukuarvo pientä energiaa, jos yksikkö on suuri. Kaikki energiat muunnetaan siis ensin megajouleiksi.
+**Periaate:** Energioita voi verrata vain samassa yksikössä, koska etuliite on kerroin. Suuri lukuarvo ei tarkoita suurta energiaa, jos yksikkö on pieni, eikä pieni lukuarvo tarkoita pientä energiaa, jos yksikkö on suuri. Kaikki energiat muunnetaan siis ensin megajouleiksi.
 **Mallivastaus:** Muunnetaan: $2900\,\text{kJ} = 2{,}9\,\text{MJ}$, $3{,}1\,\text{MJ}$, $3\,000\,000\,\text{J} = 3{,}0\,\text{MJ}$ ja $0{,}0033\,\text{GJ} = 3{,}3\,\text{MJ}$. Suurin on $0{,}0033\,\text{GJ}$. Sillä on pienin lukuarvo mutta suurin yksikkö, ja jouleina ilmoitetulla energialla on suurin lukuarvo mutta pienin yksikkö.
 
 ## fy2-2-L1-07
@@ -157,7 +157,7 @@ $$ litraa, joten kymmenisen miljoonaa litraa on oikea suuruusluokka. Litrat jä�
 ## fy2-2-L1-09
 **Annettu:** energia $1\,\text{MJ}$
 **Kysytty:** mikä neljästä arvosta on yhtä suuri kuin $1\,\text{MJ}$.
-**Periaate:** Etuliite on kerroin, ja energia pysyy samana, kun sen ilmoitustapa vaihtuu. Kilo tarkoittaa tuhatta, mega miljoonaa ja giga miljardia, joten jokainen näistä on tuhat kertaa edellistä suurempi.
+**Periaate:** Etuliite on kerroin, ja energia pysyy samana, kun sen ilmoitustapa vaihtuu. Kilo tarkoittaa tuhatta, mega miljoonaa ja giga miljardia, joten jokainen näistä on tuhatkertainen edelliseen verrattuna.
 **Kaava:** $1\,\text{kJ} = 1000\,\text{J}$ ja $1\,\text{MJ} = 1000\,\text{kJ}$
 **Muunnokset:** Megajoule muutetaan kilojouleiksi: $1\,\text{MJ} = 1\,000\,000\,\text{J} = 1\,000\,000 : 1000\,\text{kJ}$.
 **Sijoitus:** $1\,\text{MJ} = 1000\,\text{kJ}$
@@ -172,7 +172,7 @@ $$.
 ## fy2-2-L2-05
 **Annettu:** taulukon ruoat: kaurapuuro $250\,\text{g}$ ($300\,\text{kJ}$ sadassa grammassa), banaani $120\,\text{g}$ ($400\,\text{kJ}$) ja appelsiinimehu $200\,\text{g}$ ($190\,\text{kJ}$); kävelyn kulutus $220\,\text{kJ}$ kilometriä kohti
 **Kysytty:** aamupalan energia $E$ megajouleina ja sitä vastaava kävelymatka $s$ kilometreinä
-**Periaate:** Jokaisen ruoan energia saadaan kertomalla sen massa sadan gramman energialla jaettuna sadalla grammalla. Energiat lasketaan yhteen samassa yksikössä. Kävelymatka saadaan jakamalla energia energialla kilometriä kohti, koska jokainen kilometri kuluttaa saman energian.
+**Periaate:** Jokaisen ruoan energia saadaan jakamalla sen massa sadalla grammalla ja kertomalla tulos sadan gramman energialla. Energiat lasketaan yhteen samassa yksikössä. Kävelymatka saadaan jakamalla aamupalan energia yhden kilometrin kävelyyn kuluvalla energialla, koska jokaisella kilometrillä kuluu yhtä paljon energiaa.
 **Kaava:** Energia on suoraan verrannollinen massaan: $\dfrac{E_\text{ruoka}}{m} = \dfrac{E_{100}}{100\,\text{g}}$, josta $E_\text{ruoka} = \dfrac{m}{100\,\text{g}} \cdot E_{100}$, $$
 \begin{aligned}
 E &= E_\text{puuro} + E_\text{banaani} \\
@@ -187,7 +187,7 @@ $$ ja $E = s \cdot E_\text{km}$, josta $s = E : E_\text{km}$
 ## fy2-2-L2-06
 **Annettu:** aamupala $0{,}85\,\text{MJ}$, lounas $1200\,\text{kJ}$ ja välipala $450\,\text{kJ}$; oppilaan tulos $1650{,}85\,\text{kJ}$
 **Kysytty:** oppilaan virhe ja oikea energia $E$ megajouleina
-**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin, joten $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä, vaikka niiden lukuarvot yhdistetään. Oppilas laski lukuarvot yhteen ja liitti summaan yhden yksikön.
+**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin, joten $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä eikä niiden lukuarvoja voi laskea suoraan yhteen. Oppilas laski lukuarvot yhteen ja liitti summaan yhden yksikön.
 **Kaava:** $$\begin{aligned} E &= E_\text{aamu} + E_\text{lounas} \\
 &+ E_\text{väli}
 \end{aligned}
@@ -221,7 +221,7 @@ $$
 \end{aligned}
 $$. Järjestys pienimmästä suurimpaan: omakotitalo, maatila, vesivoimala, kaukolämpö. Suhde on $N = 3\,200\,000\,\text{GJ} : 64{,}8\,\text{GJ} \approx 49\,000$.
 **Vastaus:** Suurin energia on noin $49\,000$ kertaa pienin (kaksi merkitsevää numeroa kuten tiedoissa). Taulukon luvut antavat harhaanjohtavan kuvan, koska yksiköt ovat eri kokoisia: $\text{PJ}$ on miljoona gigajoulea, $\text{toe}$ $42\,\text{GJ}$ ja $\text{MWh}$ vain $3{,}6\,\text{GJ}$. Siksi kaukolämmön pienin lukuarvo $3{,}2$ on energialtaan suurin ja vesivoimalan lukuarvo $1200$ ei tee siitä suurinta.
-**Järkevyys:** Arvio: $3\,000\,000 : 60 = 50\,000$, joten suhde noin $50\,000$ on oikea suuruusluokka. Kaupungin kaukolämpö on kymmenien tuhansien talojen vuoden lämmitys (noin $$
+**Järkevyys:** Arvio: $3\,000\,000 : 60 = 50\,000$, joten suhde noin $50\,000$ on oikea suuruusluokka. Kaupungin kaukolämpö vastaa kymmenien tuhansien talojen vuoden lämmitystä (noin $$
 \begin{aligned}
 &3\,200\,000\,\text{GJ} : 70\,\text{GJ} \\
 &\approx 46\,000
@@ -251,13 +251,13 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 **Kaava:** $E = N \cdot 4{,}1868\,\text{J}$, missä $N$ on kalorien lukumäärä
 **Muunnokset:** $180\,\text{kcal} = 180 \cdot 1000\,\text{cal} = 180\,000\,\text{cal}$ ja lopuksi $\text{J} \to \text{kJ}$: $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E = 180\,000 \cdot 4{,}1868\,\text{J} = 753\,624\,\text{J} = 753{,}624\,\text{kJ} \approx 754\,\text{kJ}$
-**Vastaus:** Patukka sisältää energiaa noin $754\,\text{kJ}$ eli noin $0{,}75\,\text{MJ}$. Kalorin arvo $4{,}1868\,\text{J}$ on MAFY-taulukosta (yksikkömuunnoksia); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** Patukka sisältää energiaa noin $754\,\text{kJ}$ eli noin $0{,}75\,\text{MJ}$. Kalorin arvo $4{,}1868\,\text{J}$ on MAFY-taulukosta (yksikkömuunnoksia); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Yksi kilokalori on noin $4{,}2\,\text{kJ}$, joten $180 \cdot 4{,}2\,\text{kJ} \approx 756\,\text{kJ}$. Joulet ovat pieniä, joten kilojoulelukema on noin nelinkertainen kilokalorilukemaan verrattuna.
 
 ## fy2-2-L1-11
 **Annettu:** kuvasta luettu teeveden kiehautuksen piste asteikolla; asteikon kohdat $1\,\text{J}$, $1\,\text{kJ}$, $1\,\text{MJ}$, $1\,\text{GJ}$ ja $1\,\text{TJ}$
 **Kysytty:** teeveden kiehauttamisen energia $E$ kilojouleina
-**Periaate:** Kymmenpotenssiasteikolla jokainen pieni väli on kymmenkertainen, joten energia saadaan kertomalla lähtökohdan arvo kymmenellä aina yhden välin verran.
+**Periaate:** Kymmenpotenssiasteikolla jokainen pieni väli on kymmenkertainen, joten energia saadaan kertomalla lähtökohdan arvo kymmenellä jokaista väliä kohti.
 **Kuvaajan lukeminen:** Teeveden piste on kaksi pientä väliä kohdan $1\,\text{kJ}$ oikealla puolella. Ensimmäinen väli kymmenkertaistaa arvon: $10\,\text{kJ}$. Toinen väli kymmenkertaistaa sen uudelleen: $100\,\text{kJ}$.
 **Kaava:** $E = 1\,\text{kJ} \cdot 10 \cdot 10$
 **Muunnokset:** Luettu arvo on suoraan kilojouleina, joten muunnoksia ei tarvita. Tarkistus jouleina: $100\,\text{kJ} = 100 \cdot 1000\,\text{J} = 10^{5}\,\text{J}$.
@@ -267,7 +267,7 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 
 ## fy2-2-L1-12
 **Kysytty:** vuorokauden ruoan energian $E$ suuruusluokka jouleina.
-**Periaate:** Kaloreissa ilmoitettu energia muutetaan jouleiksi kertomalla kalorien lukumäärä yhden kalorin energialla, $E = N \cdot 1\,\text{cal}$. Suuruusluokan arvioimiseen ei tarvita tarkkaa kulutusta: riittää, että kertoimet ovat oikeaa kymmenpotenssia.
+**Periaate:** Kaloreina ilmoitettu energia muutetaan jouleiksi kertomalla kalorien lukumäärä yhden kalorin energialla, $E = N \cdot 1\,\text{cal}$. Suuruusluokan arvioimiseen ei tarvita tarkkaa kulutusta: riittää, että kertoimien suuruusluokka on oikea.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Vuorokauden energia $2000\,\text{kcal}$ (annettu; järkevä väli $1800\ldots2500\,\text{kcal}$). $1\,\text{cal} = 4{,}1868\,\text{J}$ ja $1\,\text{kcal} = 1000\,\text{cal}$ (annettu).

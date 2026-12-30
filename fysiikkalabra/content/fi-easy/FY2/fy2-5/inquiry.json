@@ -65,12 +65,12 @@
           "feedback": "Palamisen kesto ei kerro vapautuvan energian määrää. Mittausten mukaan kilogramma puuta vapauttaa noin $15\\,\\text{MJ}$ ja kilogramma bensiiniä noin $43\\,\\text{MJ}$. Puu on siis tässä heikompi."
         },
         {
-          "text": "Bensiinistä vapautuu noin kolme kertaa enemmän energiaa.",
+          "text": "Bensiinistä vapautuu noin kolme kertaa niin paljon energiaa kuin puusta.",
           "feedback": "Oikein. Bensiinin lämpöarvo on noin $43\\,\\text{MJ/kg}$ ja ilmakuivan puun noin $15\\,\\text{MJ/kg}$, ja $43 : 15 \\approx 2{,}9$. Arvot ovat pyöristettyjä tyypillisiä lukuja (lähteet ovat taulukon alla luvun Kaava-osassa).",
           "correct": true
         },
         {
-          "text": "Bensiinistä vapautuu noin sata kertaa enemmän energiaa.",
+          "text": "Bensiinistä vapautuu noin sata kertaa niin paljon energiaa kuin puusta.",
           "feedback": "Ero on paljon pienempi. Tavallisimpien polttoaineiden lämpöarvot ovat kaikki samaa suuruusluokkaa, noin $10$–$50\\,\\text{MJ/kg}$. Bensiinin ja puun suhde on vain $43 : 15 \\approx 2{,}9$."
         }
       ]
@@ -275,7 +275,7 @@
       "unit": "MJ",
       "tolerance": 0.02,
       "hints": [
-        "Kuinka paljon energiaa kaasusta vapautuu palaessaan? Mikä laki kertoo sen?",
+        "Kuinka paljon energiaa vapautuu, kun kaasu palaa? Mikä laki kertoo sen?",
         "Vapautuva energia on $E_\\text{sisään} = Hm$. Hyötysuhde on $\\eta = \\dfrac{E_\\text{hyöty}}{E_\\text{sisään}}$ (luku *Hyötysuhde*), josta $E_\\text{hyöty} = \\eta\\, E_\\text{sisään}$.",
         "$$\n\\begin{aligned}\nE_\\text{sisään} &= 46\\,\\text{MJ/kg} \\\\\n&\\cdot 0{,}230\\,\\text{kg}\n\\end{aligned}\n$$ ja $E_\\text{hyöty} = 0{,}60 \\cdot E_\\text{sisään}$."
       ],
@@ -394,7 +394,7 @@
           "feedback": "Kerroit luvulla $3{,}6$. Yksi kilowattitunti on kuitenkin suuri energia, $3{,}6\\,\\text{MJ}$. Kilowattitunteja on siis vähemmän kuin megajoulea."
         }
       ],
-      "solution": "**Annettu:** bensiinin lämpöarvo $H = 43\\,\\text{MJ/kg}$ ja massa $m = 1{,}0\\,\\text{kg}$\n\n**Kysytty:** vapautuva energia $E$ kilowattitunteina\n\n**Periaate:** Bensiinin kemiallinen energia vapautuu palaessa. Lämpöarvo kertoo energian yhtä kilogrammaa kohti. Ensin lasketaan energia megajouleina. Sitten se muutetaan kilowattitunneiksi.\n\n**Kaava:** $E = Hm$\n\n**Muunnokset:** $1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3{,}6\\,\\text{MJ}$, joten $1\\,\\text{MJ} = 1\\,\\text{kWh} : 3{,}6$.\n\n**Sijoitus:** $E = 43\\,\\text{MJ/kg} \\cdot 1{,}0\\,\\text{kg} = 43\\,\\text{MJ} = 43 \\cdot (1\\,\\text{kWh} : 3{,}6) = 11{,}94\\,\\text{kWh}$\n\n**Vastaus:** $12\\,\\text{kWh}$, kaksi merkitsevää numeroa kuten tiedoissa $43\\,\\text{MJ/kg}$ ja $1{,}0\\,\\text{kg}$.\n\n**Järkevyys:** Kilowattitunti on suuri yksikkö, joten lukua tulee vähemmän kuin megajoulea. Tarkistus: $3{,}6 \\cdot 12 = 43{,}2$, mikä on $43\\,\\text{MJ}$. Tulos $12\\,\\text{kWh}$ on siis oikein."
+      "solution": "**Annettu:** bensiinin lämpöarvo $H = 43\\,\\text{MJ/kg}$ ja massa $m = 1{,}0\\,\\text{kg}$\n\n**Kysytty:** vapautuva energia $E$ kilowattitunteina\n\n**Periaate:** Bensiinin kemiallinen energia vapautuu palaessa. Lämpöarvo kertoo energian yhtä kilogrammaa kohti. Ensin lasketaan energia megajouleina. Sitten se muutetaan kilowattitunneiksi.\n\n**Kaava:** $E = Hm$\n\n**Muunnokset:** $1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3{,}6\\,\\text{MJ}$, joten $1\\,\\text{MJ} = 1\\,\\text{kWh} : 3{,}6$.\n\n**Sijoitus:** $E = 43\\,\\text{MJ/kg} \\cdot 1{,}0\\,\\text{kg} = 43\\,\\text{MJ} = 43 \\cdot (1\\,\\text{kWh} : 3{,}6) = 11{,}94\\,\\text{kWh}$\n\n**Vastaus:** $12\\,\\text{kWh}$, kaksi merkitsevää numeroa kuten tiedoissa $43\\,\\text{MJ/kg}$ ja $1{,}0\\,\\text{kg}$.\n\n**Järkevyys:** Kilowattitunti on suurempi yksikkö kuin megajoule, joten kilowattitunteja on vähemmän kuin megajouleja. Tarkistus: $3{,}6 \\cdot 12 = 43{,}2$, mikä on $43\\,\\text{MJ}$. Tulos $12\\,\\text{kWh}$ on siis oikein."
     },
     {
       "id": "tarkistus-3",

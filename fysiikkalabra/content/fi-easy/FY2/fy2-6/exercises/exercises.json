@@ -152,7 +152,7 @@
     {
       "id": "fy2-6-L2-04",
       "level": 2,
-      "text": "Olkiluoto 3 ($1{,}6\\,\\text{GW}$) toimii koko vuoden ($8760\\,\\text{h}$) täydellä teholla. Esimerkkinä oleva sähkölämmittämätön kotitalous kuluttaa vuodessa $5000\\,\\text{kWh}$. Kuinka monen kotitalouden vuosikulutuksen laitos kattaisi? Anna vastaus miljoonina kotitalouksina.",
+      "text": "Olkiluoto 3 ($1{,}6\\,\\text{GW}$) toimii koko vuoden ($8760\\,\\text{h}$) täydellä teholla. Esimerkkikotitalous, jossa ei ole sähkölämmitystä, kuluttaa sähköä vuodessa $5000\\,\\text{kWh}$. Kuinka monen kotitalouden vuosikulutuksen laitos kattaisi? Anna vastaus miljoonina kotitalouksina.",
       "answer": 2.8,
       "unit": "milj.",
       "tolerance": 0.02
@@ -167,7 +167,7 @@
       "answer": 23,
       "unit": "prosenttiyksikköä",
       "tolerance": 0.02,
-      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto, ei oikean maan tilasto). Se kertoo maan sähköntuotannon lähteittäin kahtena vuonna. Vuosien välissä on kymmenen vuotta. Laske tuulivoiman osuus kokonaistuotannosta kummallekin vuodelle. Laske myös osuuden muutos. Anna vastaus muutoksena prosenttiyksikköinä. Minkä tuotantotavan energia väheni eniten? Mitä tämä kertoo tuotantorakenteen muutoksesta?",
+      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto, ei oikean maan tilasto). Se kertoo maan sähköntuotannon lähteittäin kahtena vuonna. Vuosien välissä on kymmenen vuotta. Laske tuulivoiman osuus kokonaistuotannosta kummallekin vuodelle. Laske myös osuuden muutos. Anna vastauksena osuuden muutos prosenttiyksikköinä. Minkä tuotantotavan energia väheni eniten? Mitä tämä kertoo tuotantorakenteen muutoksesta?",
       "data": {
         "caption": "Esimerkkimaan sähköntuotanto lähteittäin",
         "columns": [
@@ -254,7 +254,7 @@
       "answer": 1.705,
       "unit": "milj. t",
       "tolerance": 0.02,
-      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto) neljästä tuotantotavasta. Taulukon päästökertoimet kertovat koko elinkaaren kasvihuonekaasupäästöt yhtä tuotettua sähkön kilowattituntia kohti. Päästöt on ilmoitettu hiilidioksidiekvivalentteina. Se tarkoittaa, että kaikki kasvihuonekaasut on muutettu hiilidioksidin määräksi, jolla on sama lämmittävä vaikutus. Taulukossa on myös voimalan käyttöikä. Esimerkkikaupunki käyttää sähköä $2{,}2\\,\\text{TWh}$ vuodessa.\n\na) Kuinka monta miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa säästyisi, jos kaupungin sähkö tuotettaisiin kivihiilen sijasta aurinkosähköllä? Laske elinkaaren päästöistä se osa, joka kuuluu yhden vuoden sähköntuotannolle. Käytä päästökertoimia ja muunna $1\\,\\text{t} = 10^{6}\\,\\text{g}$.\n\nb) Mikä tuotantotapa olisi päästöjen ja käyttöiän perusteella paras valinta? Mitä taulukko ei kerro, vaikka valinta pitäisi tehdä?",
+      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto) neljästä tuotantotavasta. Taulukon päästökertoimet kertovat koko elinkaaren kasvihuonekaasupäästöt yhtä tuotettua sähkön kilowattituntia kohti. Päästöt on ilmoitettu hiilidioksidiekvivalentteina. Se tarkoittaa, että kaikki kasvihuonekaasut on muutettu hiilidioksidin määräksi, jolla on sama lämmittävä vaikutus. Taulukossa on myös voimalan käyttöikä. Esimerkkikaupunki käyttää sähköä $2{,}2\\,\\text{TWh}$ vuodessa.\n\na) Kuinka monta miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa säästyisi, jos kaupungin sähkö tuotettaisiin kivihiilen sijasta aurinkosähköllä? Laske elinkaaren päästöistä se osa, joka kuuluu yhden vuoden sähköntuotannolle. Käytä päästökertoimia ja muunna $1\\,\\text{t} = 10^{6}\\,\\text{g}$.\n\nb) Mikä tuotantotapa olisi päästöjen ja käyttöiän perusteella paras valinta? Mitä muita valintaan vaikuttavia asioita pitäisi tietää, joita taulukko ei kerro?",
       "data": {
         "caption": "Tuotantotapojen elinkaaripäästöt ja käyttöikä",
         "columns": [
@@ -301,7 +301,7 @@
     {
       "id": "fy2-6-L2-09",
       "level": 2,
-      "text": "Tuulivoimalan suurin teho eli nimellisteho on $3{,}0\\,\\text{MW}$. Vuoden aikana voimalan keskiteho on $33\\,\\%$ nimellistehosta.\n\nOmakotitalo kuluttaa sähköä $5000\\,\\text{kWh}$ vuodessa.\n\nNoin kuinka monen omakotitalon vuosikulutuksen voimala tuottaa vuodessa ($8760\\,\\text{h}$)? Valitse lähin arvo.",
+      "text": "Tuulivoimalan suurin teho eli nimellisteho on $3{,}0\\,\\text{MW}$. Vuoden aikana voimalan keskiteho on $33\\,\\%$ nimellistehosta.\n\nOmakotitalo kuluttaa sähköä $5000\\,\\text{kWh}$ vuodessa.\n\nKuinka monen omakotitalon vuosikulutuksen voimala suunnilleen tuottaa vuodessa ($8760\\,\\text{h}$)? Valitse lähin arvo.",
       "kind": [
         "reasoning"
       ],
@@ -357,7 +357,7 @@
     {
       "id": "fy2-6-L3-02",
       "level": 3,
-      "text": "Esimerkkinä olevan tuulipuiston ja ydinvoimalan nimellisteho on sama, $600\\,\\text{MW}$. Tuulipuiston keskiteho on $33\\,\\%$ nimellistehosta. Ydinvoimalan keskiteho on $90\\,\\%$ nimellistehosta. Kuinka monta kertaa suuremman energian ydinvoimala tuottaa vuodessa? Anna vastaus kertoimena.",
+      "text": "Esimerkkinä olevan tuulipuiston ja ydinvoimalan nimellisteho on sama, $600\\,\\text{MW}$. Tuulipuiston keskiteho on $33\\,\\%$ nimellistehosta. Ydinvoimalan keskiteho on $90\\,\\%$ nimellistehosta. Kuinka moninkertaisen energian ydinvoimala tuottaa vuodessa tuulipuistoon verrattuna? Anna vastaus kertoimena.",
       "answer": 2.7,
       "unit": "kertaa",
       "tolerance": 0.02,
