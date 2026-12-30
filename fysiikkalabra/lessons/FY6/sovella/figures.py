@@ -165,16 +165,16 @@ def field3():
 
 # --- fy6-s3 a, model free-body diagram: the droplet in flight; lengths show only which is longest and shortest -----
 def forces3():
-    f = Fig("fy6-s3-forces", 240, "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.", width=300)
-    cx, cy, r, dx = 150, 36, 34, 28
+    f = Fig("fy6-s3-forces", 296, "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.", width=300)
+    cx, cy, r, dx = 150, 60, 55, 44
     f.circle(cx, cy, r, BODY, INK, 2.5)                      # a round droplet; FBD's rectangle is only its bounding box
     d = FBD(f, 1, body=(cx, cy, 2 * r, 2 * r), a_dir=(0, -1), draw_body=False)        # drawn lengths, not newtons
-    d.force("F", (0, -170), (cx - 15, cy), "electric", lab=(-22, -8))
-    d.force("G", (0, -55), (cx, cy), "gravity", lab=(11, -6))
+    d.force("F", (0, -200), (cx - 28, cy), "electric", lab=(-26, -10))
+    d.force("G", (0, -85), (cx, cy), "gravity", lab=(26, -8))
     d.force("F_v", (0, 95), (cx + dx, cy + (r * r - dx * dx) ** 0.5), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}",
-            lab=(22, -8), push=True)
+            lab=(24, -10), push=True)
     d.draw()
-    f.tex(150, 227, r"\text{Nuolet eivät ole mittakaavassa.}", "middle", INK, size=18, w=300)
+    f.tex(150, 283, r"\text{Nuolet eivät ole mittakaavassa.}", "middle", INK, size=18, w=300)
     return f.svg()
 
 

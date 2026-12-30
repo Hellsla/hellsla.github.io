@@ -213,18 +213,18 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 **Kysytty:** pisaran voimakuvio, sähköisen voiman suuruus $F$, voimien merkitys ja se, kestääkö ilma kentän
 **Periaate:** Voimakuviossa pisaraan vaikuttavat sähköinen voima $F = qE$ alaspäin, paino $G = mg$ alaspäin ja ilmanvastus liikkeen suuntaa vastaan eli ylöspäin.
 
-<svg data-fig="fy6-s3-forces" viewBox="0 0 300 240" role="img" aria-label="Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta." style="max-width:100%;font-size:24px">
-  <circle cx="150" cy="36" r="34" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
-  <line x1="135" y1="36" x2="135" y2="189" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M135,206 L127,188 L143,188 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="96.5" y="183.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
-  <line x1="150" y1="36" x2="150" y2="74" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M150,91 L142,73 L158,73 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="144.5" y="70.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
-  <line x1="178" y1="150.5" x2="178" y2="72.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M178,55.5 L186,73.5 L170,73.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="177.5" y="128" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{v}$</div></foreignObject>
-  <foreignObject x="0" y="216" width="300" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:18px">$\text{Nuolet eivät ole mittakaavassa.}$</div></foreignObject>
+<svg data-fig="fy6-s3-forces" viewBox="0 0 300 296" role="img" aria-label="Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta." style="max-width:100%;font-size:24px">
+  <circle cx="150" cy="60" r="55" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="122" y1="60" x2="122" y2="243" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M122,260 L114,242 L130,242 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="79.5" y="235.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="150" y1="60" x2="150" y2="128" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,145 L142,127 L158,127 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="159.5" y="122.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="194" y1="188" x2="194" y2="110" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M194,93 L202,111 L186,111 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="195.5" y="163.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{v}$</div></foreignObject>
+  <foreignObject x="0" y="272" width="300" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:18px">$\text{Nuolet eivät ole mittakaavassa.}$</div></foreignObject>
 </svg>
 
 Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaaliero jaettuna etäisyydellä.
