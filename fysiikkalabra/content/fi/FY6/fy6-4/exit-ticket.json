@@ -6,5 +6,9 @@
   {
     "q": "Kaksi samanlaista $80\\,\\Omega$:n vastusta kytketään rinnan. Kuinka suuri on kokonaisresistanssi, ja miksi se on pienempi kuin yhden vastuksen resistanssi?",
     "a": "$\\tfrac{1}{R} = \\tfrac{1}{80\\,\\Omega} + \\tfrac{1}{80\\,\\Omega} = \\tfrac{2}{80\\,\\Omega}$, joten $R = 40\\,\\Omega$. Rinnan kytketty vastus on uusi kulkureitti: samalla jännitteellä paristosta lähtee kaksinkertainen virta, joten kokonaisresistanssi on puolet."
+  },
+  {
+    "q": "$90\\,\\Omega$:n ja $45\\,\\Omega$:n vastukset on kytketty rinnan, ja niiden kanssa sarjaan on kytketty $60\\,\\Omega$:n vastus. Kytkentä on liitetty $9{,}0\\,\\text{V}$:n paristoon. Kuinka suuri virta kulkee $45\\,\\Omega$:n vastuksen läpi? Pariston sisäinen resistanssi on merkityksetön.",
+    "a": "Rinnankytkennän resistanssi on $30\\,\\Omega$ ja koko piirin $90\\,\\Omega$, joten pariston virta on $9{,}0\\,\\text{V} : 90\\,\\Omega = 0{,}10\\,\\text{A}$. Rinnankytkennän jännite on $0{,}10\\,\\text{A} \\cdot 30\\,\\Omega = 3{,}0\\,\\text{V}$, joten $45\\,\\Omega$:n vastuksen virta on $3{,}0\\,\\text{V} : 45\\,\\Omega \\approx 67\\,\\text{mA}$. Yleinen virhe on jakaa koko pariston jännite haaran resistanssilla."
   }
 ]

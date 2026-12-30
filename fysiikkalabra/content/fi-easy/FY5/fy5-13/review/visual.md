@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ffaf3970ec19483e
+CONTENT-HASH: af76d334088b0e88
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — the vibrator box is cut off at the canvas's left edge — move the drawing a few px right.
-- [Minor] sim-1280 — "Tilanne", the main choice, comes after all sliders and "Nopeus" — place it first, as at 390 px.
+- [Minor] inquiry.json oikea-koe model: "noin kaksi tai kolme kertaa liian suuri" is awkward — "noin kaksi tai kolme kertaa niin suuri kuin pitäisi".
 
 ## Checked
-- sim-390, sim-t50-390, sim-1280 (new Tauko button), contact-4 (experiments, motion frames).
-- theory-1280-1…3 (silmukka, päätykorjaus, pressure sentence, parittomat monikerrat), stage-ennusta-390-1/2.
-- Feedback, closed boxes, model answer and Pysähdy answer judged from the diff.
+- batch delta review: diff text read; table layout judged from the Finnish opened-box captures (puhelin390 and kannettava1280 -mallivastaus, same table structure); this language's page not re-captured. Round 1 misspelling is fixed.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -308,35 +308,35 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka suuri sähkövoima pisaraan vaikuttaa? Arvioi, mitä muita voimia pisaraan vaikuttaa ja ovatko ne merkittäviä, ja arvioi, kestääkö ilma kentän.",
+          "text": "Pisara on matkalla suutinlevyltä alas kohti työkappaletta. Piirrä pisaran voimakuvio ja nimeä voimat. Laske sähköisen voiman suuruus ja arvioi, mitkä voimista ovat merkittäviä. Kestääkö ilma levyjen välisen kentän?",
           "answer": {
             "value": 1.8e-07,
             "unit": "N",
             "tolerance": 0.03
           },
           "criteria": [
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "Homogeenisessa kentässä $E = \\tfrac{U}{d}$ ja pisaraan vaikuttaa voima $F = qE$."
-            },
-            {
-              "key": "calculation",
-              "points": 1,
-              "detail": "$E = \\tfrac{60\\,000\\,\\text{V}}{0{,}20\\,\\text{m}} = 3{,}0 \\cdot 10^{5}\\,\\text{V/m}$"
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$F \\approx 1{,}8 \\cdot 10^{-7}\\,\\text{N}$"
-            },
-            {
-              "text": "Vertasin pisaran painoa sähkövoimaan, mainitsin ilmanvastuksen ja vertasin kentän voimakkuutta ilman läpilyöntilujuuteen.",
-              "tag": "math",
-              "points": 1,
-              "detail": "Paino $mg \\approx 3{,}9 \\cdot 10^{-9}\\,\\text{N}$ on vain noin $2\\,\\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny."
-            }
-          ]
+    {
+     "key": "fbd_directions",
+     "points": 1,
+     "detail": "Voimakuviossa sähköinen voima ja paino osoittavat alaspäin ja ilmanvastus ylöspäin, ja voimat on nimetty."
+    },
+    {
+     "key": "equation",
+     "points": 1,
+     "detail": "$E = U : d$ ja $F = qE$ on ratkaistu oikein."
+    },
+    {
+     "key": "units_precision",
+     "points": 1,
+     "detail": "$F \\approx 1{,}8 \\cdot 10^{-7}\\,\\text{N}$ oikealla yksiköllä."
+    },
+    {
+     "text": "Vertasin pisaran painoa sähkövoimaan, mainitsin ilmanvastuksen ja vertasin kentän voimakkuutta ilman läpilyöntilujuuteen.",
+     "tag": "math",
+     "points": 1,
+     "detail": "Painoa on verrattu sähköiseen voimaan, ilmanvastuksen merkitys on arvioitu (kasvaa nopeuden mukana) ja kenttää on verrattu läpilyöntilujuuteen."
+    }
+   ]
         },
         {
           "id": "b",

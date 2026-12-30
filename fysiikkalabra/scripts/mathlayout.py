@@ -20,6 +20,7 @@ module only decides how it shows:
 """
 import re
 
+ARROWS = ("\\Rightarrow", "\\Leftrightarrow", "\\implies", "\\iff")      # between two statements, not inside a chain
 RELS = ("\\approx", "\\neq", "=", "<", ">", "\\le", "\\ge")
 ALIGN_FIT = 28       # visible characters an aligned block may have, even when aligning makes it wider than as written (equals signs aligned, teacher 2026-11-13; fy4-2 overflowed a 360 px phone at 33)
 HINT_LONG = 40      # a hint box is narrower than the text (its padding and left rule): a formula with a relation sign this long is shown as rows there too, not as one line that scrolls (fy9-lampo, 2026-11-28)
@@ -28,8 +29,8 @@ DISPLAY_STEPS = ("Kaava", "Muunnokset", "Sijoitus", "Järkevyys", "Kuvaajan luke
                  "Yksikkömuunnokset", "Tulos", "Kaava ratkaistuna")                          # worked example stages
 
 
-def _top_relations(tex):
-    """Positions (start, end) of the relation signs at the top level of tex, or None when unsure."""
+def _top_relations(tex, signs=RELS, chars="=<>"):
+    """Positions (start, end) of the relation signs (or of `signs`) at the top level of tex, or None when unsure."""
     if re.search(r"&|\\\\|\\begin|\\end", tex): return None
     out, depth, lr, i = [], 0, 0, 0
     while i < len(tex):
@@ -39,19 +40,35 @@ def _top_relations(tex):
             name = m.group(1)
             if name == "left": lr += 1
             elif name == "right": lr -= 1
-            if depth == 0 and lr == 0 and "\\" + name in RELS and not re.match(r"[A-Za-z]", tex[i + len(m.group(0)):i + len(m.group(0)) + 1] or " "):
+            if depth == 0 and lr == 0 and "\\" + name in signs and not re.match(r"[A-Za-z]", tex[i + len(m.group(0)):i + len(m.group(0)) + 1] or " "):
                 out.append((i, i + len(m.group(0))))
             i += len(m.group(0)); continue
         if c == "{": depth += 1
         elif c == "}":
             depth -= 1
             if depth < 0: return None
-        elif c in "=<>" and depth == 0 and lr == 0: out.append((i, i + 1))
+        elif c in chars and depth == 0 and lr == 0: out.append((i, i + 1))
         i += 1
     return out if depth == 0 and lr == 0 else None
 
 
 def chain_rows(tex):
+    """The rows of `_chain_rows`; an implication arrow between two calculations (`a = b \\Rightarrow c = d`) starts a
+    statement of its own, the arrow before its left side, so that side never reads as part of the line above (117.3)."""
+    arrows = _top_relations(tex, ARROWS, "")
+    cut = next(((a, b) for a, b in arrows or [] if _top_relations(tex[:a])), None)
+    if not cut: return _chain_rows(tex)
+    space = r"(?:\\[,;:!]|\\ |\\q?quad(?![A-Za-z])|\s)*"
+    head = _chain_rows(re.sub(space + "$", "", tex[:cut[0]]))
+    tail = re.sub("^" + space, "", tex[cut[1]:])
+    if head is None or not tail: return None
+    said = tex[cut[0]:cut[1]] + " "
+    rest = chain_rows(tail)
+    if rest is None or not rest[0][0]: return head + [("", said + tail)]
+    return head + [(said + rest[0][0], rest[0][1])] + rest[1:]
+
+
+def _chain_rows(tex):
     """`a = b \\approx c` -> [("a", "= b"), ("", "\\approx c")]: the rows of a calculation, each relation sign starting
     the row it belongs to, or None when tex is not a chain to split. Every part is balanced LaTeX on its own."""
     rels = _top_relations(tex)

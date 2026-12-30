@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8cabdac7309570b8
+CONTENT-HASH: 96cefe84db9e3538
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 - The feedback says ITER had said since October 2020 that 2025 could not be reached; the theory text never says so. One sentence in the dates paragraph would give the student the background.
 
 ## Checked
-Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the claims table, the paragraph after it, the summary and both changed questions with all options and feedback. The correct answers are unchanged; "not a lie, but already known to be unreachable" is understandable and agrees with check-3.
+Delta review only: the Sun's core temperature, now $15.7$ million $^\circ\text{C}$ in the paragraph after the claims table and in the answer to the self-check question below it. Both agree, "ten times hotter" remains a fair round figure, and the question's point (density) is unchanged. The rest was not re-reviewed.

@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5f0f07bc1d5ae624
+CONTENT-HASH: 69656b95548c1985
 
-Round: 1
+Round: 2
+Mode: delta
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta, L3 binding-energy Järkevyys: "as in the fission of heavy nuclei" gives a precise comparison in place of the vague "nuclear reactions"; consistent with the lesson.
+- Delta: "Kaksi ... pistettä ... antaa" is the correct singular agreement with a numeral subject.
 - Hash identical at start and end.

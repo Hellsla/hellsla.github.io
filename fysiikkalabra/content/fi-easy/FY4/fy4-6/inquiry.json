@@ -294,6 +294,24 @@
       }
     },
     {
+      "id": "koe-oikea",
+      "stage": "tutki",
+      "type": "interpret",
+      "title": "Tutki liukukitkaa jousivaa'alla",
+      "optional": true,
+      "text": "**Turvallisuus:** Vedä palikkaa rauhallisesti. Älä anna punnusten pudota pöydältä, ja älä pidä jalkoja punnusten alla.\n\n**Välineet:**\n\n- puupalikka, jossa on koukku ja erikokoiset sivut\n- jousivaaka eli newtonmittari (asteikko $0$–$5\\,\\text{N}$)\n- punnuksia\n- vaaka\n- eri pintoja (pöytä, paperi, kangas)\n\n**Tehtävä:** Mistä liukukitkakerroin riippuu? Valitse yksi asia, jota muutat: kosketuspinnan koko, pinnan materiaali tai palikan massa. Kirjoita ensin ennusteesi eli mitä arvelet tapahtuvan.\n\n1. Nollaa jousivaaka, kun se on vaakasuorassa.\n2. Punnitse palikka (ja punnukset).\n3. Vedä palikkaa vaakasuoraan tasaisella nopeudella. Lue voima $F$.\n4. Toista mittaus kolme kertaa. Laske keskiarvo.\n5. Muuta valitsemaasi asiaa. Pidä muut asiat samoina. Mittaa uudestaan.\n6. Laske jokaisesta tilanteesta $\\mu = \\dfrac{F}{mg}$. Massa $m$ sisältää myös punnukset. Vertaa tuloksia ennusteeseesi.",
+      "question": {
+        "type": "explain",
+        "prompt": "**Kirjaa:** mitä muutit, mitä pidit samana, $m$, kolme lukemaa $F$ ja $\\mu$ jokaisesta tilanteesta.",
+        "model": "Palikka liikkuu tasaisesti, joten vetovoima on yhtä suuri kuin liukukitka. Vaakasuoralla pöydällä tukivoima on $mg$, joten $\\mu = \\dfrac{F}{mg}$.\n\n**Esimerkkiaineisto**, palikka $0{,}400\\,\\text{kg}$, pöytä:\n\n| tilanne | $m$ (kg) | lukemat $F$ (N) | tulos $F$ (N) | $\\mu$ |\n|---|---|---|---|---|\n| leveä sivu | $0{,}400$ | $1{,}1$; $1{,}2$; $1{,}2$ | $1{,}17$ | $0{,}30$ |\n| kapea sivu | $0{,}400$ | $1{,}2$; $1{,}1$; $1{,}2$ | $1{,}17$ | $0{,}30$ |\n| punnus päällä | $0{,}800$ | $2{,}3$; $2{,}4$; $2{,}3$ | $2{,}33$ | $0{,}30$ |\n\nKitkakerroin ei riippunut siitä, kuinka suuri kosketuspinta oli tai kuinka suuri massa oli. Kun massa kaksinkertaistui, myös kitkavoima kaksinkertaistui. Pinnan materiaali muuttaa kitkakerrointa.\n\n**Jos tulos on väärä**\n\n- Nopeus ei ollut tasainen. Tai luit lukeman, kun palikka lähti liikkeelle. Silloin mittaat lepokitkaa, joka on suurempi.\n- Et vetänyt vaakasuoraan, tai et nollannut jousivaakaa vaakasuorassa.\n- Pinta oli eri kohdissa erilainen (siinä oli esimerkiksi pölyä tai naarmuja).",
+        "criteria": [
+          "Vastauksessa kerrotaan, mitä muutettiin ja mitä pidettiin samana.",
+          "Vastauksessa on massa $m$, kolme lukemaa $F$ ja kitkakerroin $\\mu$ jokaisesta tilanteesta.",
+          "Vastauksessa verrataan tuloksia ennusteeseen."
+        ]
+      }
+    },
+    {
       "id": "theory",
       "stage": "selita",
       "type": "theory",

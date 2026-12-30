@@ -55,3 +55,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-26T02:35Z	fy4-6	FY4	pedagogy-reviewer	review	claude-sonnet-5-6		full	1	1595008	32	12311	1454893	127772	132175	16	638	25		0.7336	transcript	af496a2c5398
 2026-12-26T02:35Z	fy4-6	FY4	science-reviewer	review	claude-opus-5-6		batch/2	1	5853	1	218	3156	2478	5852	1	18	3		0.0174	transcript	ad01354393b6
 2026-12-26T02:35Z	fy4-6	FY4	orchestrator	orchestrate	claude-sonnet-5-6		session		250525286	1967	588105	247021784	2913430	363706	982	64715	1139		66.9431	transcript	5072d175675d
+2026-12-30T13:25Z	fy4-6	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	delta	1	748239	24	7901	662235	78079	85787	11	125	28		0.4067	transcript	683a2f48314c
+2026-12-30T13:25Z	fy4-6	FY4	science-reviewer	review	claude-opus-5-6	medium	delta	1	308188	14	3625	236913	67636	74633	6	58	10		0.4581	transcript	f8ff5dcd753d
+2026-12-30T13:25Z	fy4-6	FY4	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	901900	26	6300	795436	100138	107340	11	126	16		0.4725	transcript	f12802d74e7f
+2026-12-30T13:25Z	fy4-6	FY4	orchestrator	orchestrate	claude-sonnet-5-6		session	2	25625644	235	57381	25310494	257534	317024	109	10903	116		6.6665	transcript	c70e3661f538
+2026-12-30T13:25Z	fy4-6	FY4	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/2	1	158124	7	1324	120024	36769	36906	6	1676	8		0.1292	transcript	33960afc9c48
+2026-12-30T13:25Z	fy4-6	FY4	science-reviewer	review	claude-opus-5-6	medium	batch/2	1	78235	5	1398	56824	20008	20320	5	1673	6		0.1394	transcript	9f75659390ce
+2026-12-30T13:25Z	fy4-6	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/2	1	390026	13	3812	343870	42331	42596	12	1732	19		0.2127	transcript	050a8ff65704
+2026-12-30T13:25Z	fy4-6	FY4	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/2	1	72942	5	1162	53120	18655	18869	5	2703	5		0.0689	transcript	26e6fbd02289
+2026-12-30T13:25Z	fy4-6	FY4	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/2	1	263632	11	3094	223913	36614	36904	10	2742	13		0.1673	transcript	60b451bacea4
+2026-12-30T13:25Z	fy4-6	FY4	science-reviewer	review	claude-opus-5-6	medium	batch/2	1	83063	6	1504	64864	16689	17038	6	2712	6		0.1265	transcript	37cace373772

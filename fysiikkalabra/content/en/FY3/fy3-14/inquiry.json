@@ -265,6 +265,24 @@
       "optional": true
     },
     {
+      "id": "koe-oikea",
+      "stage": "tutki",
+      "type": "interpret",
+      "title": "Measure the specific latent heat of fusion of ice",
+      "optional": true,
+      "text": "**Safety:** Use water no hotter than $50\\,{}^\\circ\\text{C}$. Check the temperature before you pour the water. Wipe up splashes at once so that nobody slips. Do not touch ice for a long time with bare hands.\n\n**Equipment:** a polystyrene cup and a lid with a hole for the thermometer, a balance (reading in grams, accuracy $0.1\\,\\text{g}$), a thermometer ($0.1\\,{}^\\circ\\text{C}$), water at about $45$ degrees Celsius, ice cubes in a container that also has water in it, and kitchen paper.\n\n**Task:** How much energy does it take to melt one kilogram of ice?\n\n1. Leave the ice cubes in the iced water for at least five minutes. Then the temperature of the ice is $0\\,{}^\\circ\\text{C}$.\n2. Put the empty cup on the balance and zero the balance. Pour about $200\\,\\text{g}$ of warm water into the cup and record the mass of the water $m_\\text{w}$.\n3. Stir and record the initial temperature of the water $T_1$.\n4. Take about $40\\,\\text{g}$ of ice cubes, dry them with paper and put them into the cup at once. Close the lid and push the thermometer through the hole into the water.\n5. Mix by gently swirling the cup. When all the ice has melted, record the final temperature $T_2$.\n6. Take off the lid and the thermometer and weigh the cup again. The increase in mass is the mass of the ice $m_\\text{i}$.\n7. Calculate the specific latent heat of fusion $s$. Compare it with the table value $333\\,\\text{kJ/kg}$ and explain what may cause the difference.",
+      "question": {
+        "type": "explain",
+        "prompt": "**Record:** $m_\\text{w}$, $T_1$, $m_\\text{i}$, $T_2$, $s$ and the reason for the difference from the table value.",
+        "model": "The warm water gives off energy. It melts the ice, and the meltwater, at $0$ degrees Celsius, warms up to the final temperature:\n\n$$\\begin{gathered} c m_\\text{w}(T_1 - T_2) \\\\ = s m_\\text{i} + c m_\\text{i}(T_2 - 0\\,{}^\\circ\\text{C}) \\end{gathered}$$\n\nwhere $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$. From this\n\n$$s = \\dfrac{\\begin{gathered} c m_\\text{w}(T_1 - T_2) \\\\ - c m_\\text{i}(T_2 - 0\\,{}^\\circ\\text{C}) \\end{gathered}}{m_\\text{i}}$$\n\n**Example data:**\n\n| $m_\\text{w}$ (g) | $T_1$ (°C) | $m_\\text{i}$ (g) | $T_2$ (°C) |\n|---|---|---|---|\n| $200.0$ | $45.0$ | $40.0$ | $23.9$ |\n\nThe water gives off $17.7\\,\\text{kJ}$, and warming the melted ice takes $4.0\\,\\text{kJ}$. That leaves $13.7\\,\\text{kJ}$ for melting, so $s \\approx 342\\,\\text{kJ/kg}$. The result is about $3\\,\\%$ larger than the table value.\n\n**If the result is wrong**\n\n- **Too large:** the water also gave off energy to the air, so $T_2$ ended up too low.\n- **Too small:** there was water on the ice that no longer needed energy to melt. Even $2\\,\\text{g}$ of water with the ice can lower the result by about $5\\,\\%$. A warm cup also gives off energy.",
+        "criteria": [
+          "I recorded $m_\\text{w}$, $T_1$, $m_\\text{i}$ and $T_2$.",
+          "I calculated the specific latent heat of fusion $s$.",
+          "I compared the result with the table value $333\\,\\text{kJ/kg}$ and explained what may cause the difference."
+        ]
+      }
+    },
+    {
       "id": "teoria-osa",
       "stage": "selita",
       "type": "theory",

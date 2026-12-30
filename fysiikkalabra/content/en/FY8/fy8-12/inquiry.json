@@ -266,6 +266,24 @@
       ]
     },
     {
+      "id": "koe-kcl",
+      "stage": "tutki",
+      "type": "interpret",
+      "optional": true,
+      "title": "Measure the radiation of salt",
+      "text": "**Safety:** Do not use other radioactive sources. Potassium chloride is weakly radioactive by nature. Do not taste it, and wash your hands afterwards. Do not touch the measuring window of the counter, because it is very thin and breaks easily.\n\n**Equipment:** a Geiger counter with a thin measuring window and a pulse counter, $10\\,\\text{g}$ of potassium chloride (KCl) and $10\\,\\text{g}$ of table salt (NaCl) in shallow dishes, a sheet of paper, an aluminium plate about $3\\,\\text{mm}$ thick, a stand and a stopwatch. The measurements take about $30$ minutes.\n\n**Task:** What kind of radiation does potassium chloride emit?\n\n1. Fix the counter to the stand so that the window is about $1\\,\\text{cm}$ above the dish. Keep the distance the same.\n2. Measure the background radiation without a sample for $5$ minutes. Write down the number of pulses.\n3. Measure the table salt and the potassium chloride in the same way.\n4. Put the paper between the KCl and the window and measure. Replace the paper with the aluminium plate and measure.\n5. Subtract the background from each result and calculate the pulses per minute.\n6. Deduce what radiation KCl emits.\n\n**Record:** sample, shield, pulses in $5$ minutes.",
+      "question": {
+        "type": "explain",
+        "prompt": "Write your conclusion.",
+        "model": "Potassium naturally contains a little of the radioactive isotope ${}^{40}\\text{K}$, which emits mostly beta radiation.\n\nExample data:\n\n| sample and shield | pulses in $5$ min | pulses/min | without background (1/min) |\n|---|---|---|---|\n| background | $98$ | $19.6$ | – |\n| NaCl | $101$ | $20.2$ | $0.6$ |\n| KCl | $312$ | $62.4$ | $42.8$ |\n| KCl and paper | $297$ | $59.4$ | $39.8$ |\n| KCl and aluminium | $108$ | $21.6$ | $2.0$ |\n\nTable salt cannot be told apart from the background. KCl is radioactive; paper does not stop the radiation, but $3\\,\\text{mm}$ of aluminium stops almost all of it. So the radiation is mostly beta radiation. The small remainder is consistent with random variation and the gamma radiation of ${}^{40}\\text{K}$.\n\n**If the result is wrong**\n\n- Radioactive decay is random, so the result of a short measurement varies. Measure for longer.\n- The distance or the amount of salt changed between the measurements.\n- The window of the counter has a protective cover that stops beta radiation. Ask the teacher whether it may be removed.\n- There is another radiation source nearby, or the meter is not suited to beta radiation (for example a dose rate meter).",
+        "criteria": [
+          "I subtracted the background from each result.",
+          "I compared potassium chloride with table salt.",
+          "I deduced from the results with paper and aluminium what radiation KCl emits."
+        ]
+      }
+    },
+    {
       "id": "teoria-osa",
       "stage": "selita",
       "type": "theory",

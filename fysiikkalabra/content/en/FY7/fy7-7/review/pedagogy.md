@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 320a77a733d28c90
+CONTENT-HASH: abb031d84121df16
 
 ## Blocking
 (none)
@@ -7,10 +7,8 @@ CONTENT-HASH: 320a77a733d28c90
 ## Polish
 - lesson.md "Why the voltage is sinusoidal"/"Where the peak value comes from" — the coil's turning angle is $\varphi$ in the Key idea but $\theta$ (velocity to field) in the derivation and the simulation — add in the derivation that $\theta$ equals the turning angle $\varphi$.
 - inquiry.json koe-1 `intro` — pausing exactly at the voltage peak is hard at normal speed — add "set the animation speed to slow".
+- exit-ticket.json, second answer — at 390 px the substitution row is cut off after "2π · 1" (the 12 Hz needs sideways scrolling; capture 5) — re-break the chain or fix the shared component.
+- exit-ticket.json, second question — the same peak-value calculation as Esimerkki and siirto; a reversed question would test more (teacher-approved wording).
 
 ## Checked
-- Opening question is answered (change of flux reverses every half turn; 50 Hz); slot goals including sinusoidal justification and wind power covered.
-- Both predictions are arguable beforehand and refuted or confirmed by experiment 1; theory comes after.
-- Simulation captures: position, flux and voltage consistent (θ = 90° gives Φ = 0, e = 2.51 V); controls and readout usable at 390 and 1280 px.
-- Figures sit with their text and are legible at 366 px; worked example staged, seven steps.
-- Checks, transfer hints and mistake feedback address real misconceptions; exit ticket tests the core idea; workload one lesson.
+Delta review of work item 117.4 only: the new second exit question and its model answer (values recomputed; the answer names the missing 2π error). Changed en text read in the diff; en 390 capture viewed. Unchanged content carries the earlier reading.
