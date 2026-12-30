@@ -96,7 +96,7 @@
           },
           {
             "text": "Nopeudesta ei voi sanoa mitään, koska saman matkan kolme aikaa eroavat toisistaan.",
-            "feedback": "Toistojen ero ei estä päättelyä. Se on epävarmuuden mitta. Puolet vaihteluvälistä $\\Delta t$ kertoo, kuinka paljon tulos voi vaihdella. Sen perusteella voi arvioida, mitkä erot ovat todellisia."
+            "feedback": "Toistojen ero ei estä päättelyä. Se on epävarmuuden mitta. Puolet vaihteluvälistä $\\Delta t$ kertoo likimain, kuinka paljon tulos voi poiketa keskiarvosta. Sen perusteella voi arvioida, mitkä erot ovat todellisia."
           }
         ]
       }

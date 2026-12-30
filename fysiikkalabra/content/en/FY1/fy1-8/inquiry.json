@@ -96,7 +96,7 @@
           },
           {
             "text": "You cannot say anything about the speed, because the three times for the same distance differ from each other.",
-            "feedback": "The difference between repeats does not prevent a conclusion; it is a measure of the uncertainty. Half of the range $\\Delta t$ tells how much the result can vary, and you can use it to judge which differences are real."
+            "feedback": "The difference between repeats does not prevent a conclusion; it is a measure of the uncertainty. Half of the range $\\Delta t$ tells roughly how far a result can be from the mean, and you can use it to judge which differences are real."
           }
         ]
       }
