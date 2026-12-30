@@ -16,7 +16,7 @@ Päivä 2026-12-30. Luettelo tehtiin ensin, ja korjaukset samaan pull requestiin
 
 ### Katselmoinnit ja tarkistukset
 
-Kolme deltakatselmointia: 97 kohdetta (45 osiota kieliversioineen, 14 tehtäväpankkia, 38 rutiinimallia). Fysiikka, pedagogiikka ja visuaalinen katselmointi antoivat lopuksi kaikille PASS.
+Kolme deltakatselmointia: 98 kohdetta (46 osiota kieliversioineen, 14 tehtäväpankkia, 38 rutiinimallia). Fysiikka, pedagogiikka ja visuaalinen katselmointi antoivat lopuksi kaikille PASS.
 
 - Fysiikan katselmoija sai koko vanha → uusi -luettelon ja tarkisti kaikki 38 sisältöriviä laskemalla tai tehtävän tiedoista. Yhtään riviä ei peruttu.
 - Kielen katselmoija antoi ensin kolme FAILia (liike s6 d, voimat s7 d selkosuomi, moderni röntgen). Ne korjattiin, samoin kaikkien katselmoijien pienet huomiot muutamaa makuasiaa lukuun ottamatta.
