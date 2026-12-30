@@ -1,0 +1,82 @@
+[
+ {
+  "expr": "(() => { const s=window.simState; return s.p===6&&s.n===6&&s.e===6&&s.Z===6&&s.A===12&&s.q===0&&s.sym==='C' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "on load: carbon-12 atom"
+ },
+ {
+  "expr": "(() => { const r=[...document.querySelectorAll('#sim-root input[type=range]')]; return r.length===3 && r.map(x=>x.min+'-'+x.max).join()==='1-20,0-24,0-20' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "three sliders"
+ },
+ {
+  "expr": "Object.keys(window.simAdapter.params).sort().join()==='e,n,p' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "adapter params"
+ },
+ {
+  "expr": "(() => { const c=document.querySelector('#sim-root canvas'); return c.width===600 && c.height===400 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "canvas 600x400 on a wide screen"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));};I(R[0],11); I(R[1],12);",
+  "expr": "window.simState.A",
+  "expected": 23,
+  "tol": 0,
+  "note": "protons set Z and A"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));};I(R[0],11);",
+  "expr": "window.simState.sym==='Na' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "11 protons is sodium"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));};I(R[0],6); I(R[1],8);",
+  "expr": "window.simState.A",
+  "expected": 14,
+  "tol": 0,
+  "note": "neutrons change A"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));};I(R[0],11); I(R[2],10);",
+  "expr": "window.simState.q",
+  "expected": 1,
+  "tol": 0,
+  "note": "Na+ has one electron less"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));};I(R[0],17); I(R[2],18);",
+  "expr": "window.simState.q",
+  "expected": -1,
+  "tol": 0,
+  "note": "Cl- has one electron more"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));};I(R[0],20); I(R[2],20);",
+  "expr": "[window.simState.K,window.simState.L,window.simState.M,window.simState.N].join()==='2,8,8,2' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "calcium shells"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));};I(R[0],11); I(R[2],11);",
+  "expr": "[window.simState.K,window.simState.L,window.simState.M,window.simState.N].join()==='2,8,1,0' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "sodium shells"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));};I(R[0],11);",
+  "expr": "/natrium/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "readout names the element"
+ }
+]
