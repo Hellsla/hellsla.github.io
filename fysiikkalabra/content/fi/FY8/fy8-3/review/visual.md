@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d0d693e6fa65d834
+CONTENT-HASH: 2da5229ab8030d8d
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-batch delta review: two changed sentences read in source; opened contact-1, theory-1280-2 and -4 (first sentence only partly in frame, summary box closed).
+batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.

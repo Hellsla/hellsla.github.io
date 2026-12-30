@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d42343da1ab89937
+CONTENT-HASH: c4776614aca5016f
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: d42343da1ab89937
 - none
 
 ## Checked
-batch delta review: solutions L90; clear, natural and consistent.
+batch delta review: solutions and criteria wording clear, consistent and answering.

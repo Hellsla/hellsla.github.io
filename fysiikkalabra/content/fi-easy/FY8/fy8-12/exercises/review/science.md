@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 22e723d63e3f4083
+CONTENT-HASH: b22429ac6ca2fbe4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: half-thickness layer halves the net rate; part d) still asks for two assumptions.
+- batch delta review: model answer c) covers every part asked: meter, distance, background, dose as dose rate times time, and type of radiation by absorbers. Part b) untouched.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6c2a0e9b1cee7e4b
+CONTENT-HASH: a6a830a95c09f067
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.
+batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.

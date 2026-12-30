@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d3062efeb25aec29
+CONTENT-HASH: 55abf99dcac7424b
 
 ## Blocking
 
 ## Polish
-- None.
+- none
 
 ## Checked
-batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.
+batch delta review: item c) request clear; model answer c) covers meter, distance, background, dose and radiation type.

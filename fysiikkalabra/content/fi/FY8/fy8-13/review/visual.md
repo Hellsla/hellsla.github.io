@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c3b210cd81d84a0b
+CONTENT-HASH: 0015f6aaeb5316c3
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- batch delta review: all changed Finnish rows of this part read in the diff; captures opened: contact-2.
+batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.

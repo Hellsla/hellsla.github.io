@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5a9e25e82c2a3520
+CONTENT-HASH: 5f54ade57b7454e3
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 5a9e25e82c2a3520
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+batch delta review: wrong choice still wrong and its feedback repairs it; antiparticle sentence clear.

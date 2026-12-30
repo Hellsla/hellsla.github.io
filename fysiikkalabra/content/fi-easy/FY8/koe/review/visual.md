@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: cf37b8491c3e27e0
+CONTENT-HASH: 4c6ff5eb2bfaa20b
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] solutions.md: "paksumpi kuin mallilla laskettu arvo" vertaa suojaa arvoon; "paksumpi kuin mallilla laskettu paksuus".
 
 ## Checked
-- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.
+batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.

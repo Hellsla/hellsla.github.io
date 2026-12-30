@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d42343da1ab89937
+CONTENT-HASH: c4776614aca5016f
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] page-390-55 (c, Järkevyys; also the matching criterion) — at 390 px the line breaks between "43 000" and "-kertainen", so a line starts with a hyphen — glue a "-suffix" to the preceding formula in the shared math-gluing script (not per text).
+(none)
 
 ## Checked
-- batch delta review: all changed rows of solutions.md and tasks.json read in the diff; captures opened: contact-1, contact-5, page-390-55.
+batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.

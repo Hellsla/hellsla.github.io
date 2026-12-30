@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: cf37b8491c3e27e0
+CONTENT-HASH: 4c6ff5eb2bfaa20b
 
 ## Blocking
 
 ## Polish
-- None.
+- none
 
 ## Checked
-batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.
+batch delta review: shield-thickness sentence clear and consistent.
