@@ -1046,7 +1046,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$F \\approx 3{,}1\\,\\text{kN}$, noin $60$ kertaa päämallin paino."
+       "detail": "$F \\approx 3{,}1\\,\\text{kN}$, noin $60$ kertaa päämallin painon suuruinen."
       }
      ]
     },

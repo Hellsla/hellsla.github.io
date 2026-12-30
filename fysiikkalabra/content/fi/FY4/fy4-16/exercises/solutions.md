@@ -237,9 +237,9 @@ Väite, että se säilyisi, koska paino ja ilmanvastus kumoavat toisensa, sekoit
 Mekaaninen energia ei kasva, koska painon työ vain muuttaa potentiaalienergiaa ja ilmanvastus vie saman määrän pois.
 
 ## fy4-16-L1-08
-**Annettu:** $m = 20{,}0\,\text{kg}$, $\alpha = 30{,}0\,{}^\circ$, $\mu = 0{,}200$, pulkka liukuu rinnettä alas; oppilaan tulos $39{,}2\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** oppilaan virhe ja oikea liukukitkavoima $F_\mu$ yksikössä $\text{N}$
-**Periaate:** Liukukitka on $F_\mu = \mu N$, ja tukivoima $N$ saadaan voimakuviosta rinteen suuntaa vastaan kohtisuorassa. Pulkka ei kiihdy tähän suuntaan, joten tukivoima kumoaa vain painon rinnettä vastaan kohtisuoran komponentin. Oppilas oletti, että tukivoima kumoaa koko painon, mikä pätee vain vaakasuoralla pinnalla.
+**Annettu:** $m = 20{,}0\,\text{kg}$, $\alpha = 30{,}0\,{}^\circ$, $\mu = 0{,}200$, pulkka liukuu rinnettä alas; opiskelijan tulos $39{,}2\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** opiskelijan virhe ja oikea liukukitkavoima $F_\mu$ yksikössä $\text{N}$
+**Periaate:** Liukukitka on $F_\mu = \mu N$, ja tukivoima $N$ saadaan voimakuviosta rinteen suuntaa vastaan kohtisuorassa. Pulkka ei kiihdy tähän suuntaan, joten tukivoima kumoaa vain painon rinnettä vastaan kohtisuoran komponentin. Opiskelija oletti, että tukivoima kumoaa koko painon, mikä pätee vain vaakasuoralla pinnalla.
 **Voimakuvio:** Pulkka suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan rinteestä ulos. Paino $\overline{G}$ keskipisteestä suoraan alas, tukivoima $\overline{N}$ alapinnasta kohtisuoraan rinteestä ulos, painoa lyhyempänä, ja liukukitka $\overline{F}_\mu$ alapinnan ylemmästä kulmasta rinnettä ylös. Painon komponentit katkoviivoin.
 ```voimakuvio
 pinta -30
@@ -253,8 +253,8 @@ komponentit G
 **Kaava:** Liukukitka $F_\mu = \mu N$. Rinnettä vastaan kohtisuorassa suunnassa ei ole kiihtyvyyttä, joten $\Sigma F_y = 0$: $N - mg\cos\alpha = 0$ ja $N = mg\cos\alpha$, joten $F_\mu = \mu N = \mu mg\cos\alpha$
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $N = 20{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2\cdot\cos 30{,}0\,{}^\circ = 169{,}9\,\text{N}$, joten $F_\mu = 0{,}200\cdot 169{,}9\,\text{N} = 33{,}98\,\text{N}$
-**Vastaus:** $34{,}0\,\text{N}$ rinnettä ylös. Oppilaan virhe oli kirjoittaa $N = mg$ rinteellä; oikein $N = mg\cos\alpha$. Kolme merkitsevää numeroa kuten massassa $20{,}0\,\text{kg}$ ja kulmassa $30{,}0\,{}^\circ$.
-**Järkevyys:** Rinteellä tukivoima on pienempi kuin paino $196{,}2\,\text{N}$, koska painon rinteen suuntainen osa ei paina pintaa vasten. Oppilaan tulos $39{,}2\,\text{N}$ on $1 : \cos 30{,}0\,{}^\circ \approx 1{,}15$ kertaa oikean tuloksen suuruinen, ja $34{,}0\,\text{N}\cdot 1{,}155 \approx 39{,}2\,\text{N}$. Painon rinteen suuntainen komponentti on $mg\sin\alpha = 98{,}1\,\text{N}$, joten pulkka kiihtyy alas, kuten pitää.
+**Vastaus:** $34{,}0\,\text{N}$ rinnettä ylös. Opiskelijan virhe oli kirjoittaa $N = mg$ rinteellä; oikein $N = mg\cos\alpha$. Kolme merkitsevää numeroa kuten massassa $20{,}0\,\text{kg}$ ja kulmassa $30{,}0\,{}^\circ$.
+**Järkevyys:** Rinteellä tukivoima on pienempi kuin paino $196{,}2\,\text{N}$, koska painon rinteen suuntainen osa ei paina pintaa vasten. Opiskelijan tulos $39{,}2\,\text{N}$ on $1 : \cos 30{,}0\,{}^\circ \approx 1{,}15$ kertaa oikean tuloksen suuruinen, ja $34{,}0\,\text{N}\cdot 1{,}155 \approx 39{,}2\,\text{N}$. Painon rinteen suuntainen komponentti on $mg\sin\alpha = 98{,}1\,\text{N}$, joten pulkka kiihtyy alas, kuten pitää.
 
 ## fy4-16-L2-05
 **Annettu:** $m = 62{,}0\,\text{kg}$; taulukosta $v = 0$ hetkellä $t = 0$ ja $v = 1{,}20\,\text{m/s}$ hetkellä $t = 3{,}0\,\text{s}$; $g = 9{,}81\,\text{m/s}^2$

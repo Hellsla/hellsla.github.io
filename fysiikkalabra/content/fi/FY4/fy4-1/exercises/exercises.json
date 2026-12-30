@@ -105,7 +105,7 @@
     {
       "id": "fy4-1-L1-08",
       "level": 1,
-      "text": "Oppilas laskee kärryn nopeuden $(t, x)$-kuvaajan suoralta, jonka pisteet ovat $(2{,}0\\,\\text{s};\\, 5{,}0\\,\\text{m})$ ja $(6{,}0\\,\\text{s};\\, 13\\,\\text{m})$.\n\nOppilaan ratkaisu: $v = \\dfrac{13\\,\\text{m}}{6{,}0\\,\\text{s}} = 2{,}2\\,\\text{m/s}$.\n\nMikä virhe oppilaan ratkaisussa on?",
+      "text": "Opiskelija laskee kärryn nopeuden $(t, x)$-kuvaajan suoralta, jonka pisteet ovat $(2{,}0\\,\\text{s};\\, 5{,}0\\,\\text{m})$ ja $(6{,}0\\,\\text{s};\\, 13\\,\\text{m})$.\n\nOppilaan ratkaisu: $v = \\dfrac{13\\,\\text{m}}{6{,}0\\,\\text{s}} = 2{,}2\\,\\text{m/s}$.\n\nMikä virhe opiskelijan ratkaisussa on?",
       "kind": [
         "error",
         "concept"
@@ -347,7 +347,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.4, "feedback": "Jaoit siirtymän ajalla, jolloin paluumatka pienentää tulosta. Vauhdissa lasketaan koko kuljettu matka, myös takaisin päin."},
+        {"value": 0.4, "feedback": "Jaoit siirtymän ajalla, jolloin paluumatka pienentää tulosta. Keskivauhtia varten lasketaan koko kuljettu matka, myös paluumatka."},
         {"value": 1.2, "feedback": "Jätit paluumatkan pois. Kärry kulkee matkaa myös silloin, kun se palaa takaisin."},
         {"value": 1.667, "feedback": "Laskit osien vauhtien keskiarvon. Osat kestävät eri ajan, joten jaa koko matka koko ajalla."},
         {"value": 20, "feedback": "Tämä on kuljettu matka. Kysyttiin keskivauhtia: mihin matka vielä jaetaan?"}

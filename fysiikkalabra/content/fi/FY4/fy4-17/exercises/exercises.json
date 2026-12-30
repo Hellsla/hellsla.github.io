@@ -138,7 +138,7 @@
     {
       "id": "fy4-17-L1-08",
       "level": 1,
-      "text": "Kappaleen tilavuus on $2{,}00\\,\\text{dm}^3$, ja se kelluu vedessä niin, että tasan puolet tilavuudesta on veden alla.\n\nOppilas laski nosteen näin: \"Noste on syrjäytetyn veden paino, joten $F_\\text{noste} = \\rho V g = 19{,}6\\,\\text{N}$.\"\n\nEtsi oppilaan ajatusvirhe ja laske noste oikein. Vastauslaatikkoon tulee oikea noste.",
+      "text": "Kappaleen tilavuus on $2{,}00\\,\\text{dm}^3$, ja se kelluu vedessä niin, että tasan puolet tilavuudesta on veden alla.\n\nOppilas laski nosteen näin: \"Noste on syrjäytetyn veden paino, joten $F_\\text{noste} = \\rho V g = 19{,}6\\,\\text{N}$.\"\n\nEtsi opiskelijan ajatusvirhe ja laske noste oikein. Vastauslaatikkoon tulee oikea noste.",
       "kind": [
         "error"
       ],
@@ -180,7 +180,7 @@
     {
       "id": "fy4-17-L2-04",
       "level": 2,
-      "text": "Jousivaa'asta riippuvaa metallikappaletta lasketaan hitaasti veteen. Kuvaajassa on vaa'an lukema $T$ sen syvyyden funktiona, jolla kappaleen alapinta on veden pinnan alapuolella. Pisteet ovat esimerkkiaineistoa.\n\nLue kuvaajasta kappaleen paino ja nosteen suuruus, kun kappale on kokonaan veden alla. Laske kappaleen tiheys. Vastaa yksikössä $\\text{kg/m}^3$.",
+      "text": "Jousivaa'asta riippuvaa metallikappaletta lasketaan hitaasti veteen. Kuvaajassa on vaa'an lukema $T$ kappaleen alapinnan syvyyden funktiona. Syvyys mitataan veden pinnasta. Pisteet ovat esimerkkiaineistoa.\n\nLue kuvaajasta kappaleen paino ja nosteen suuruus, kun kappale on kokonaan veden alla. Laske kappaleen tiheys. Vastaa yksikössä $\\text{kg/m}^3$.",
       "kind": [
         "data",
         "graph",

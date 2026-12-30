@@ -1,0 +1,15 @@
+# FY4: rivit, joissa sisältö tarkentuu (työjono 121.8)
+
+Näitä ei ole tehty: opettaja päättää erikseen.
+
+| # | Paikka | Nyt | Ehdotus | Miksi |
+| --- | --- | --- | --- | --- |
+| 1 | fy4-6, `exercises/solutions.md`: fy4-6-L2-07 / Vastaus | 0,47, kaksi merkitsevää numeroa kuten kulmien keskiarvon tarkkuus antaa. | 0,47, kaksi merkitsevää numeroa, koska kulmat on luettu asteen tarkkuudella. | "antaa" ilman kohdetta; ehdotus kertoo perusteen, jota nykyinen teksti ei sano |
+| 2 | fy4-7, `inquiry.json`: check-1 / prompt | Jousipyssyn jousi jännitetään ja pallo ammutaan. | Lelupyssyn jousi jännitetään, ja jousi ampuu pallon liikkeelle. | "jousipyssyn jousi" on väärä sana, ja lauseesta puuttuu, mikä ampuu pallon |
+| 3 | fy4-9, `inquiry.json`: exp-3 / intro | Miten impulssi riippuu massasta, kun nopeus pysyy samana? | Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun kärry on pysähtynyt. Miten impulssi riippuu massasta, kun nopeus pysyy samana? | ohje ei sano, että mittaus pitää käynnistää ja kirjata |
+| 4 | fy4-10, `exercises/solutions.md`: fy4-10-L3-04 / Periaate | Vain kitka tekee työtä, joten energiaperiaatteen mukaan liike-energia muuttuu kitkan tekemäksi työksi. | Vain kitka tekee työtä, joten energiaperiaatteen mukaan liike-energian pieneneminen on yhtä suuri kuin kitkan tekemän työn itseisarvo. | energia ei muutu työksi: työ on energian siirtymistä |
+| 5 | fy4-10, `exercises/solutions.md`: fy4-10-L3-04 / Kaava | Liukumisessa liike-energia muuttuu kitkan tekemäksi työksi: | Liukumisessa liike-energian pieneneminen on yhtä suuri kuin kitkan tekemän työn itseisarvo: | sama kuin edellinen, Kaava-kohdassa |
+| 6 | fy4-11, `exercises/exercises.json`: fy4-11-L3-02 / text | Vyöhön kiinnitetty 70,0 kg:n matkustaja liikkuu auton suhteen ja auton mukana yhteensä 0,600 m ennen kuin hän pysähtyy. | **A (vain selventää):** Törmäyksen alusta pysähtymiseen vyöhön kiinnitetty 70,0 kg:n matkustaja liikkuu tien suhteen yhteensä 0,600 m.<br>**B (lisää tiedon keulan rypistymisestä):** Auton keula rypistyy ja vyö joustaa, joten vyöhön kiinnitetty 70,0 kg:n matkustaja liikkuu törmäyksen alusta vielä yhteensä 0,600 m, ennen kuin hän pysähtyy. | ei selviä, minkä suhteen 0,600 m on mitattu, ja pilkku puuttuu |
+| 7 | fy4-17, `inquiry.json`: pred-3 / prompt | Alumiinikuutiota pidetään tangolla veden alla, ja sitä työnnetään yhä syvemmälle, kunnes se on kokonaan veden alla. | Alumiinikuutio lasketaan tangon varassa vähitellen veteen, kunnes se on kokonaan veden alla. | ristiriita: kuutiota "pidetään veden alla" jo alussa, mutta se työnnetään "kunnes se on kokonaan veden alla" |
+| 8 | fy4-17, `inquiry.json`: siirto / prompt | Vene on makeassa vedessä, ja se voi kellua korkeintaan niin, että koko vene on veden alla. | Vene on makeassa vedessä. Kuorma on suurimmillaan, kun vene kelluu vielä mutta on juuri ja juuri kokonaan veden alla. | "voi kellua korkeintaan niin" ei kerro rajatilannetta selvästi |
+| 9 | fy4-17, `exercises/exercises.json`: fy4-17-L2-06 / text | Mitä laivan syväykselle tapahtuu? | Miten laivan syväys eli rungon pohjan syvyys veden pinnasta muuttuu? | "syväys" on uusi sana, jota tehtävä ei selitä; ehdotus lisää selityksen |

@@ -137,9 +137,9 @@ Jyrkässä mäessä kiihtyvyys on suurempi mutta matka lyhyempi, ja loivassa kii
 **Järkevyys:** Työ on negatiivinen, koska kitka ja ilmanvastus vastustavat liikettä ja liike-energia pienenee. Alussa liike-energia on $\tfrac12 \cdot 58 \cdot 7{,}50^2\,\text{J} \approx 1630\,\text{J}$ ja lopussa $\tfrac12 \cdot 58 \cdot 4{,}50^2\,\text{J} \approx 590\,\text{J}$; erotus on noin $-1040\,\text{J}$.
 
 ## fy4-8-L1-08
-**Kysytty:** mikä oppilaan ratkaisussa on virheellistä
+**Kysytty:** mikä opiskelijan ratkaisussa on virheellistä
 **Periaate:** Voiman tekemä työ on $W = F s$, missä $s$ on kuljettu matka voiman suunnassa. Kitkavoima osoittaa koko matkan ajan liikettä vastaan, joten kitkan työ on $-F_\mu s$, jossa $s$ on matka pitkin lankkua. Korkeusero kuuluu painon työhön eli potentiaalienergian muutokseen, ei kitkan työhön.
-**Mallivastaus:** Oppilas on kertonut kitkavoiman lankun päiden korkeuserolla, vaikka kitkan työhön tarvitaan laatikon kulkema matka pitkin lankkua. Kitkavoima toimii koko lankun pituudella, joten oikea työ on $W = -8{,}0\,\text{N} \cdot 5{,}0\,\text{m} = -40\,\text{J}$. Etumerkki $-$ oli oikein, koska kitka vastustaa liikettä; vain matka oli väärä. Oppilaan tulos $-12\,\text{J}$ on itseisarvoltaan liian pieni.
+**Mallivastaus:** Opiskelija on kertonut kitkavoiman lankun päiden korkeuserolla, vaikka kitkan työhön tarvitaan laatikon kulkema matka pitkin lankkua. Kitkavoima toimii koko lankun pituudella, joten oikea työ on $W = -8{,}0\,\text{N} \cdot 5{,}0\,\text{m} = -40\,\text{J}$. Etumerkki $-$ oli oikein, koska kitka vastustaa liikettä; vain matka oli väärä. Opiskelijan tulos $-12\,\text{J}$ on itseisarvoltaan liian pieni.
 
 ## fy4-8-L2-05
 **Annettu:** kuulan korkeus alimmasta kohdasta $h$ ja nopeus alimmassa kohdassa $v$ taulukon kuudessa mittauksessa; alkunopeus $0$; kitka ja ilmanvastus jätetään huomiotta

@@ -75,7 +75,7 @@
           ],
           "criteria": [
             {
-              "text": "Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta merkitystä suoran pisteestä, tai sovitin suoran laskimella ja kirjoitin kulmakertoimen.",
+              "text": "Luin kulmakertoimen tai muun suureen kuvaajalta kahden suoralle merkityn, kaukana toisistaan olevan pisteen avulla, tai sovitin suoran laskimella ja kirjoitin kulmakertoimen.",
               "tag": "graph",
               "points": 1,
               "detail": "Kiihtyvyydet suorien kulmakertoimina: $a_\\text{A} \\approx 0{,}39\\,\\text{m/s}^2$ ja $a_\\text{B} \\approx 0{,}245\\,\\text{m/s}^2$."

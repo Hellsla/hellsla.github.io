@@ -111,7 +111,7 @@
     {
       "id": "fy4-14-L1-08",
       "level": 1,
-      "text": "Laskuvarjohyppääjän massa varusteineen on $60{,}0\\,\\text{kg}$. Varjon auetessa hän liikkuu yhä alaspäin, ja ilmanvastus on $1500\\,\\text{N}$.\n\nOppilas ratkaisi kokonaisvoiman suuruuden näin: \"Hyppääjä liikkuu alas, joten kokonaisvoima osoittaa alas ja sen suuruus on $mg + F_\\text{v} = 2089\\,\\text{N}$.\"\n\nEtsi oppilaan ajatusvirhe ja laske kokonaisvoiman suuruus oikein. Vastauslaatikkoon tulee oikea kokonaisvoiman suuruus.",
+      "text": "Laskuvarjohyppääjän massa varusteineen on $60{,}0\\,\\text{kg}$. Varjon auetessa hän liikkuu yhä alaspäin, ja ilmanvastus on $1500\\,\\text{N}$.\n\nOppilas ratkaisi kokonaisvoiman suuruuden näin: \"Hyppääjä liikkuu alas, joten kokonaisvoima osoittaa alas ja sen suuruus on $mg + F_\\text{v} = 2089\\,\\text{N}$.\"\n\nEtsi opiskelijan ajatusvirhe ja laske kokonaisvoiman suuruus oikein. Vastauslaatikkoon tulee oikea kokonaisvoiman suuruus.",
       "kind": [
         "error"
       ],
@@ -254,7 +254,7 @@
     {
       "id": "fy4-14-L2-06",
       "level": 2,
-      "text": "Oppilaat pudottivat korkealta samanmuotoisia paperikartioita. Raskaammat kartiot tehtiin panemalla useita kartioita sisäkkäin. Kokeessa mitattiin kunkin kartion nopeus, kun se oli lakannut kiihtymästä. Taulukko on esimerkkiaineisto.\n\na) Kuinka suuri ilmanvastus kartioon 4 vaikuttaa rajanopeudella?\n\nb) Kuinka moninkertainen tämä ilmanvastus on kartioon 1 vaikuttavaan verrattuna, ja mitä vertailu kertoo ilmanvastuksen riippuvuudesta nopeudesta?\n\nVastauslaatikkoon tulee kohdan a) tulos.",
+      "text": "Opiskelijat pudottivat korkealta samanmuotoisia paperikartioita. Raskaammat kartiot tehtiin panemalla useita kartioita sisäkkäin. Kokeessa mitattiin kunkin kartion nopeus, kun se oli lakannut kiihtymästä. Taulukko on esimerkkiaineisto.\n\na) Kuinka suuri ilmanvastus kartioon 4 vaikuttaa rajanopeudella?\n\nb) Kuinka moninkertainen tämä ilmanvastus on kartioon 1 vaikuttavaan verrattuna, ja mitä vertailu kertoo ilmanvastuksen riippuvuudesta nopeudesta?\n\nVastauslaatikkoon tulee kohdan a) tulos.",
       "kind": [
         "data",
         "experiment"

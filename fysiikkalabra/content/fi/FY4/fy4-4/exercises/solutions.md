@@ -266,7 +266,7 @@ v ylös
 **Järkevyys:** Hissi pysähtyy: $$\begin{aligned} &3{,}0\,\text{m/s} \\ &- 0{,}75\,\text{m/s}^2 \cdot 4{,}0\,\text{s} \\ &= 0 \end{aligned}$$. Tukivoiman ja painon erotus on $686{,}7\,\text{N} - 634{,}2\,\text{N} = 52{,}5\,\text{N} = 70\,\text{kg}\cdot 0{,}75\,\text{m/s}^2$, joten voimat täsmäävät liikeyhtälön kanssa. Vaiheessa 1 tukivoima olisi vastaavasti painoa suurempi, $$\begin{aligned} &70\,\text{kg}\cdot 10{,}81\,\text{m/s}^2 \\ &= 756{,}7\,\text{N} \end{aligned}$$, ja tasaisessa vaiheessa 2 yhtä suuri kuin paino.
 
 ## fy4-4-L2-08
-**Kysytty:** onko oppilaan laskussa virhe ja millä rivillä, kun lasketaan vaakasuoraan työnnetyn ostoskärryn kiihtyvyys $a$.
+**Kysytty:** onko opiskelijan laskussa virhe ja millä rivillä, kun lasketaan vaakasuoraan työnnetyn ostoskärryn kiihtyvyys $a$.
 **Periaate:** Newtonin toisen lain mukaan $\Sigma F = ma$, joten kiihtyvyys on kokonaisvoima jaettuna massalla. Ensin valitaan positiivinen suunta ja kirjoitetaan kokonaisvoima etumerkkeineen: työntövoima liikkeen suuntaan ja kitkavoima sitä vastaan. Vaakasuoralla lattialla paino ja tukivoima kumoavat toisensa, joten paino ei vastusta liikettä; kiihtyvyyttä pienentää massa. Laskun voi tarkistaa rivi riviltä: kokonaisvoiman lauseke, sen arvo, paino ja kiihtyvyys.
 **Mallivastaus:** Rivi 1: $\Sigma F = F - F_\mu$ on oikein, koska kitka osoittaa työntövoimaa vastaan.
 

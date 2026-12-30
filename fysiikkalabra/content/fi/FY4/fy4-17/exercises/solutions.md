@@ -98,8 +98,8 @@ Väite 2 on epätosi, koska noste ei riipu esineen aineesta tai painosta. Väite
 
 ## fy4-17-L1-08
 **Annettu:** $V = 2{,}00\,\text{dm}^3$, veden alla on puolet tilavuudesta, taulukosta $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$ ja oppilaan virhe
-**Periaate:** Noste on syrjäytetyn nesteen paino, ja syrjäytetty neste on vain kappaleen nesteen sisällä olevan osan paikalla. Oppilas käytti koko tilavuutta $V$, vaikka kelluva kappale syrjäyttää vain veden alla olevan osansa verran. Oppilaan tulos olisi oikea vain kokonaan veden alla olevalle kappaleelle.
+**Kysytty:** noste $F_\text{noste}$ yksikössä $\text{N}$ ja opiskelijan virhe
+**Periaate:** Noste on syrjäytetyn nesteen paino, ja syrjäytetty neste on vain kappaleen nesteen sisällä olevan osan paikalla. Opiskelija käytti koko tilavuutta $V$, vaikka kelluva kappale syrjäyttää vain veden alla olevan osansa verran. Opiskelijan tulos olisi oikea vain kokonaan veden alla olevalle kappaleelle.
 **Voimakuvio:** Kappale suorakulmiona, positiivinen suunta ylös. Kappale on levossa, joten paino $\overline{G}$ ja noste $\overline{F}_\text{noste}$ ovat yhtä pitkät.
 ```voimakuvio
 G 9,81
@@ -109,7 +109,7 @@ a 0
 **Kaava:** $F_\text{noste} = \rho V_\text{syrj} g$ ja $V_\text{syrj} = \dfrac{1}{2}V$, joten $F_\text{noste} = \dfrac{1}{2}\rho V g$
 **Muunnokset:** $V = 2{,}00\,\text{dm}^3 = 0{,}00200\,\text{m}^3$, joten $V_\text{syrj} = 0{,}00100\,\text{m}^3$.
 **Sijoitus:** $m_\text{syrj} = 1000\,\text{kg/m}^3 \cdot 0{,}00100\,\text{m}^3 = 1{,}00\,\text{kg}$ ja $F_\text{noste} = 1{,}00\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 9{,}81\,\text{N}$
-**Vastaus:** $9{,}81\,\text{N}$, kolme merkitsevää numeroa kuten tilavuudessa. Oppilaan virhe oli käyttää koko tilavuutta syrjäytetyn tilavuuden tilalla; hänen tuloksensa $19{,}6\,\text{N}$ on kaksinkertainen.
+**Vastaus:** $9{,}81\,\text{N}$, kolme merkitsevää numeroa kuten tilavuudessa. Opiskelijan virhe oli käyttää koko tilavuutta syrjäytetyn tilavuuden tilalla; hänen tuloksensa $19{,}6\,\text{N}$ on kaksinkertainen.
 **Järkevyys:** Kelluvan kappaleen noste on yhtä suuri kuin sen paino. Noste $9{,}81\,\text{N}$ vastaa kappaleen massaa $1{,}00\,\text{kg}$, ja tilavuus $2{,}00\,\text{dm}^3$ antaisi tiheydeksi $0{,}50\,\text{kg/dm}^3$, joten kappaleen tiheys on puolet veden tiheydestä, ja se kelluu puoliksi veden alla.
 
 ## fy4-17-L2-01

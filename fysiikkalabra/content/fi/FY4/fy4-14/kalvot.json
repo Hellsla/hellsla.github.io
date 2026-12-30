@@ -110,7 +110,7 @@
        {"p": "**b)** Mihin suuntaan se osoittaa?", "f": false}
      ],
      "right": [{"fig": "kalvo/ex-scene", "f": false}],
-     "notes": "Anna oppilaiden piirtää ensin voimakuvio itse."},
+     "notes": "Anna opiskelijoiden piirtää ensin voimakuvio itse."},
 
     {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: varjo avautuu", "cols": "c64",
      "left": [

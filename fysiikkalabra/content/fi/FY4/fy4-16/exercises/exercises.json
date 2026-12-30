@@ -110,7 +110,7 @@
   {
    "id": "fy4-16-L1-08",
    "level": 1,
-   "text": "Oppilas laskee pulkan liukukitkavoiman suoralla rinteellä. Pulkan massa lapsineen on $20{,}0\\,\\text{kg}$, rinteen kaltevuuskulma $30{,}0\\,{}^\\circ$ ja liukukitkakerroin $0{,}200$. Pulkka liukuu rinnettä alas.\n\nOppilaan ratkaisu: ”Tukivoima on yhtä suuri kuin paino, $N = mg$, joten kitkavoima on $$\\begin{aligned} &F_\\mu = \\mu mg \\\\ &= 0{,}200 \\cdot 20{,}0\\,\\text{kg} \\\\ &\\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &= 39{,}2\\,\\text{N} \\end{aligned}$$.”\n\nPiirrä pulkan voimakuvio ja etsi oppilaan ratkaisun virhe. Kuinka suuri liukukitkavoima on oikeasti? Vastauslaatikkoon tulee oikea liukukitkavoima.",
+   "text": "Opiskelija laskee pulkan liukukitkavoiman suoralla rinteellä. Pulkan massa lapsineen on $20{,}0\\,\\text{kg}$, rinteen kaltevuuskulma $30{,}0\\,{}^\\circ$ ja liukukitkakerroin $0{,}200$. Pulkka liukuu rinnettä alas.\n\nOppilaan ratkaisu: ”Tukivoima on yhtä suuri kuin paino, $N = mg$, joten kitkavoima on $$\\begin{aligned} &F_\\mu = \\mu mg \\\\ &= 0{,}200 \\cdot 20{,}0\\,\\text{kg} \\\\ &\\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &= 39{,}2\\,\\text{N} \\end{aligned}$$.”\n\nPiirrä pulkan voimakuvio ja etsi opiskelijan ratkaisun virhe. Kuinka suuri liukukitkavoima on oikeasti? Vastauslaatikkoon tulee oikea liukukitkavoima.",
    "kind": [
     "error"
    ],
@@ -257,7 +257,7 @@
   {
    "id": "fy4-16-L2-07",
    "level": 2,
-   "text": "Oppilas määrittää puisen laatikon ja laudan välisen liukukitkakertoimen. Hän asettaa laudan kaltevaksi, tönäisee laatikon liikkeelle ja säätää kaltevuutta, kunnes tönäisty laatikko jatkaa liukumista tasaisella nopeudella. Sitten hän mittaa laudan kaltevuuskulman. Hän toistaa mittauksen viisi kertaa. Taulukko on esimerkkiaineisto.\n\na) Laske kulman keskiarvo $\\alpha_{\\text{ka}}$ ja sen avulla liukukitkakerroin.\n\nb) Arvioi liukukitkakertoimen vaihteluväli laskemalla kerroin kulmien pienimmästä ja suurimmasta arvosta. Kuinka suuri on kertoimen vaihtelu keskiarvon ympärillä?\n\nVastauslaatikkoon tulee kohdan a) tulos.",
+   "text": "Opiskelija määrittää puisen laatikon ja laudan välisen liukukitkakertoimen. Hän asettaa laudan kaltevaksi, tönäisee laatikon liikkeelle ja säätää kaltevuutta, kunnes tönäisty laatikko jatkaa liukumista tasaisella nopeudella. Sitten hän mittaa laudan kaltevuuskulman. Hän toistaa mittauksen viisi kertaa. Taulukko on esimerkkiaineisto.\n\na) Laske kulman keskiarvo $\\alpha_{\\text{ka}}$ ja sen avulla liukukitkakerroin.\n\nb) Arvioi liukukitkakertoimen vaihteluväli laskemalla kerroin kulmien pienimmästä ja suurimmasta arvosta. Kuinka suuri on kertoimen vaihtelu keskiarvon ympärillä?\n\nVastauslaatikkoon tulee kohdan a) tulos.",
    "kind": [
     "experiment",
     "data"
@@ -303,7 +303,7 @@
     "data",
     "reasoning"
    ],
-   "text": "Oppilaat laskivat pulkalla samaa suoraa rinnettä, joka jatkuu tasaisena lumikenttänä. Pulkka lähti levosta korkeudelta $h$ kentän yläpuolelta, ja pulkan ja kuorman massaa $m$ vaihdeltiin. Joka laskusta mitattiin vaakasuora matka $x$ lähtökohdasta pysähtymiskohtaan.\n\nJokaisen matkalukeman epävarmuus on $\\Delta x = 1{,}0\\,\\text{m}$. Massan ja korkeuden epävarmuudet ovat niin pienet, että ne jätetään huomiotta.\n\nMitä seuraavista päätelmistä aineisto tukee pelkän taulukon perusteella?",
+   "text": "Opiskelijat laskivat pulkalla samaa suoraa rinnettä, joka jatkuu tasaisena lumikenttänä. Pulkka lähti levosta korkeudelta $h$ kentän yläpuolelta, ja pulkan ja kuorman massaa $m$ vaihdeltiin. Joka laskusta mitattiin vaakasuora matka $x$ lähtökohdasta pysähtymiskohtaan.\n\nJokaisen matkalukeman epävarmuus on $\\Delta x = 1{,}0\\,\\text{m}$. Massan ja korkeuden epävarmuudet ovat niin pienet, että ne jätetään huomiotta.\n\nMitä seuraavista päätelmistä aineisto tukee pelkän taulukon perusteella?",
    "answer": "Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistaminen pidensi matkaa yli $19\\,\\text{m}$.",
    "unit": "",
    "tolerance": 0.02,

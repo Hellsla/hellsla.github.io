@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Soveltava tunti: moduulin työkalut yhdistetään kolmessa arkisessa tilanteessa. Jokainen ratkaisu alkaa voimakuviosta, ja oppilas valitsee kysymyksen mukaan liikeyhtälön tai energiaperiaatteen: hississä vaaka mittaa tukivoimaa $N = m(g + a)$, rajanopeudella ilmanvastuksen työ on $-mgh$, ja suoralla rinteellä liukukitkan työ $-\\mu mgx$ riippuu vaakamatkasta, joten pulkka pysähtyy vaakamatkan $h/\\mu$ päähän huipusta.",
+  "contribution": "Soveltava tunti: moduulin työkalut yhdistetään kolmessa arkisessa tilanteessa. Jokainen ratkaisu alkaa voimakuviosta, ja opiskelija valitsee kysymyksen mukaan liikeyhtälön tai energiaperiaatteen: hississä vaaka mittaa tukivoimaa $N = m(g + a)$, rajanopeudella ilmanvastuksen työ on $-mgh$, ja suoralla rinteellä liukukitkan työ $-\\mu mgx$ riippuu vaakamatkasta, joten pulkka pysähtyy vaakamatkan $h/\\mu$ päähän huipusta.",
   "learn": [
     "valitsemaan voimakuvion perusteella, ratkaisetko tilanteen liikeyhtälöllä vai energiaperiaatteella.",
     "piirtämään voimakuvion ja laskemaan tukivoiman tai kiihtyvyyden kiihtyvässä hississä.",

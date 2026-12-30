@@ -169,16 +169,16 @@ $$\begin{aligned}E &= 26{,}12\,\text{MW} \cdot 720\,\text{h} \\ &= 18\,804\,\tex
 **Järkevyys:** Keskivirtaama on $348 : 6 = 58\,\text{m}^3\text{/s}$, ja sillä teho olisi $0{,}85 \cdot 1000 \cdot 58 \cdot 9{,}81 \cdot 9{,}0\,\text{W} \approx 4{,}35\,\text{MW}$. Kuuden kuukauden ($4320\,\text{h}$) aikana energia olisi $$\begin{aligned} &4{,}35\,\text{MW} \cdot 4320\,\text{h} \\ &\approx 18{,}8\,\text{GWh} \end{aligned}$$, sama tulos.
 
 ## fy4-15-L2-07
-**Annettu:** halkaisija $d = 60\,\text{m}$, tuulen nopeus $v = 7{,}0\,\text{m/s}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, hyötysuhde $\eta = 0{,}40$; oppilaan tulos $4{,}9\,\text{kW}$
-**Kysytty:** oppilaan virhe ja oikea sähköteho $P$ yksikössä $\text{kW}$
-**Periaate:** Häiriötön tuuli kuljettaa pyyhkäisypinta-alan läpi sekunnissa ilmaa, jonka massa on verrannollinen nopeuteen $v$, ja jokaisen ilmakilogramman liike-energia on verrannollinen nopeuden neliöön $v^2$. Tuulen teho on siksi verrannollinen nopeuden kolmanteen potenssiin $v^3$. Oppilas käytti nopeutta ensimmäisessä potenssissa.
+**Annettu:** halkaisija $d = 60\,\text{m}$, tuulen nopeus $v = 7{,}0\,\text{m/s}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, hyötysuhde $\eta = 0{,}40$; opiskelijan tulos $4{,}9\,\text{kW}$
+**Kysytty:** opiskelijan virhe ja oikea sähköteho $P$ yksikössä $\text{kW}$
+**Periaate:** Häiriötön tuuli kuljettaa pyyhkäisypinta-alan läpi sekunnissa ilmaa, jonka massa on verrannollinen nopeuteen $v$, ja jokaisen ilmakilogramman liike-energia on verrannollinen nopeuden neliöön $v^2$. Tuulen teho on siksi verrannollinen nopeuden kolmanteen potenssiin $v^3$. Opiskelija käytti nopeutta ensimmäisessä potenssissa.
 **Kaava:** $m = \rho A v t$, $E_\text{k} = \tfrac{1}{2}mv^2$, $P_{\text{tuuli}} = \dfrac{E_\text{k}}{t} = \dfrac{\tfrac{1}{2}\rho A v t\, v^2}{t} = \tfrac{1}{2}\rho A v^3$ ja $\eta = \dfrac{P}{P_{\text{tuuli}}}$, joten $P = \eta P_{\text{tuuli}} = \tfrac{1}{2}\eta\rho A v^3$, $A = \pi r^2$
-**Muunnokset:** Säde on $r = 60\,\text{m} : 2 = 30\,\text{m}$. Pinta-ala on $A = \pi \cdot (30\,\text{m})^2 = 2827\,\text{m}^2$, kuten oppilaalla. Lopuksi $1\,\text{kW} = 1000\,\text{W}$.
+**Muunnokset:** Säde on $r = 60\,\text{m} : 2 = 30\,\text{m}$. Pinta-ala on $A = \pi \cdot (30\,\text{m})^2 = 2827\,\text{m}^2$, kuten opiskelijalla. Lopuksi $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** Oikea teho on
 $$\begin{aligned}P &= 0{,}5 \cdot 0{,}40 \cdot 1{,}25\,\tfrac{\text{kg}}{\text{m}^3} \\ &\quad \cdot 2827\,\text{m}^2 \cdot \left(7{,}0\,\tfrac{\text{m}}{\text{s}}\right)^3 \\ &= 242\,452\,\text{W}\end{aligned}$$
 **Vastaus:** $240\,\text{kW}$ eli $2{,}4 \cdot 10^{2}\,\text{kW}$, kaksi merkitsevää numeroa kuten tuulen nopeudessa $7{,}0\,\text{m/s}$ ja hyötysuhteessa $0{,}40$.
-**Mallivastaus virheestä:** Oppilaan kaavassa tuulen nopeus on ensimmäisessä potenssissa, vaikka sen pitää olla kolmannessa potenssissa. Virheen huomaa yksiköistä: $\tfrac{\text{kg}}{\text{m}^3} \cdot \text{m}^2 \cdot \tfrac{\text{m}}{\text{s}}$ on $\tfrac{\text{kg}}{\text{s}}$, ei watti $\tfrac{\text{kg} \cdot \text{m}^2}{\text{s}^3}$: tulosta puuttuu tekijä $v^2$ eli yksikkö $\tfrac{\text{m}^2}{\text{s}^2}$. Oikea teho on $7{,}0^2 = 49$ kertaa oppilaan tulos.
-**Järkevyys:** Oppilaan tulos $4948\,\text{W}$ kerrottuna luvulla $49$ on $242\,452\,\text{W}$, sama kuin oikea tulos. Tuulen teho on $240 : 0{,}40 = 600\,\text{kW}$, ja sähköksi muuttuu sen $40\,\%$, kuten pitääkin.
+**Mallivastaus virheestä:** Opiskelijan kaavassa tuulen nopeus on ensimmäisessä potenssissa, vaikka sen pitää olla kolmannessa potenssissa. Virheen huomaa yksiköistä: $\tfrac{\text{kg}}{\text{m}^3} \cdot \text{m}^2 \cdot \tfrac{\text{m}}{\text{s}}$ on $\tfrac{\text{kg}}{\text{s}}$, ei watti $\tfrac{\text{kg} \cdot \text{m}^2}{\text{s}^3}$: tulosta puuttuu tekijä $v^2$ eli yksikkö $\tfrac{\text{m}^2}{\text{s}^2}$. Oikea teho on $7{,}0^2 = 49$ kertaa opiskelijan tulos.
+**Järkevyys:** Opiskelijan tulos $4948\,\text{W}$ kerrottuna luvulla $49$ on $242\,452\,\text{W}$, sama kuin oikea tulos. Tuulen teho on $240 : 0{,}40 = 600\,\text{kW}$, ja sähköksi muuttuu sen $40\,\%$, kuten pitääkin.
 
 ## fy4-15-L3-04
 **Annettu:** taulukko: nopeudet $v = 4$–$9\,\text{m/s}$ ja tehot $P = 80$–$905\,\text{kW}$ (esimerkkiaineisto), halkaisija $d = 80\,\text{m}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, nimellisteho $2{,}0\,\text{MW}$

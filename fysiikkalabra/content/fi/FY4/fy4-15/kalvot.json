@@ -71,7 +71,7 @@
      "left": [
        {"p": "Sama voimala, hyötysuhde pysyy samana ja teho jää alle nimellistehon.", "f": false},
        {"list": ["**A:** kaksinkertaistuu", "**B:** nelinkertaistuu", "**C:** kahdeksankertaistuu"], "f": false},
-       {"p": "**C:** ilmaa virtaa sekunnissa $2$ kertaa enemmän, ja jokaisella kilogrammalla on $4$ kertaa enemmän liike-energiaa: $2 \\cdot 4 = 2^3 = 8$."}
+       {"p": "**C:** ilmaa virtaa sekunnissa $2$ kertaa niin paljon, ja jokaisella kilogrammalla on $4$ kertaa niin paljon liike-energiaa: $2 \\cdot 4 = 2^3 = 8$."}
      ],
      "right": [{"fig": "kalvo/double", "f": false}],
      "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta."},

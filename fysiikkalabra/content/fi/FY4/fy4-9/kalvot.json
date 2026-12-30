@@ -46,7 +46,7 @@
      "f": false
     },
     {
-     "p": "**C** yhtä suuren",
+     "p": "**C** kumpikin yhtä suuren",
      "f": false
     },
     {
@@ -334,7 +334,7 @@
      "f": false
     }
    ],
-   "notes": "Anna oppilaiden valita positiivinen suunta ennen ratkaisua."
+   "notes": "Anna opiskelijoiden valita positiivinen suunta ennen ratkaisua."
   },
   {
    "type": "ratkaisu", "pen": true,

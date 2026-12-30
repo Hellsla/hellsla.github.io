@@ -93,7 +93,7 @@
     {
       "id": "fy4-2-L1-08",
       "level": 1,
-      "text": "Oppilas ratkaisee tehtävän: kivi pudotetaan levosta kaivoon ja se putoaa pohjaan $2{,}0\\,\\text{s}$:ssa. Ilmanvastus on pieni. Kuinka syvä kaivo on?\n\nOppilaan ratkaisu: nopeus hetkellä $2{,}0\\,\\text{s}$ on $$\\begin{aligned} &v = g\\,t \\\\ &= 9{,}81\\,\\text{m/s}^2 \\cdot 2{,}0\\,\\text{s} \\\\ &\\approx 19{,}6\\,\\text{m/s} \\end{aligned}$$\n\nSyvyys on $s = v\\,t = 19{,}6\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\approx 39\\,\\text{m}$.\n\nMikä oppilaan ratkaisussa on virheellistä?",
+      "text": "Opiskelija ratkaisee tehtävän: kivi pudotetaan levosta kaivoon ja se putoaa pohjaan $2{,}0\\,\\text{s}$:ssa. Ilmanvastus on pieni. Kuinka syvä kaivo on?\n\nOppilaan ratkaisu: nopeus hetkellä $2{,}0\\,\\text{s}$ on $$\\begin{aligned} &v = g\\,t \\\\ &= 9{,}81\\,\\text{m/s}^2 \\cdot 2{,}0\\,\\text{s} \\\\ &\\approx 19{,}6\\,\\text{m/s} \\end{aligned}$$\n\nSyvyys on $s = v\\,t = 19{,}6\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\approx 39\\,\\text{m}$.\n\nMikä opiskelijan ratkaisussa on virheellistä?",
       "kind": [
         "error"
       ],
@@ -296,7 +296,7 @@
     {
       "id": "fy4-2-L2-07",
       "level": 2,
-      "text": "Kärry vierii kaltevalla radalla. Oppilas haluaa tutkia, onko kärryn kiihtyvyys koko matkan ajan vakio. Hänellä on kaksi mittaustapaa. Valoportit mittaavat ajan kahden portin välillä millisekunnin tarkkuudella. Videoanalyysi antaa kärryn paikan jokaisesta kuvasta, esimerkiksi kolmekymmentä kertaa sekunnissa.\n\nMillä mittaustavalla kysymykseen saadaan parempi vastaus?",
+      "text": "Kärry vierii kaltevalla radalla. Opiskelija haluaa tutkia, onko kärryn kiihtyvyys koko matkan ajan vakio. Hänellä on kaksi mittaustapaa. Valoportit mittaavat ajan kahden portin välillä millisekunnin tarkkuudella. Videoanalyysi antaa kärryn paikan jokaisesta kuvasta, esimerkiksi kolmekymmentä kertaa sekunnissa.\n\nMillä mittaustavalla kysymykseen saadaan parempi vastaus?",
       "kind": [
         "experiment",
         "reasoning"

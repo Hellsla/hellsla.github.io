@@ -288,7 +288,7 @@
       "optional": true,
       "source": "example",
       "fbd": "equations",
-      "text": "Oppilas tutkii kärryn ja riippuvan punnuksen liikettä. Kärryn massa on $1{,}0\\,\\text{kg}$ ja punnuksen massa $0{,}50\\,\\text{kg}$. Kärry lähtee levosta ja kulkee $0{,}80\\,\\text{m}$. Kulkuaika mitataan viidellä toistolla: $0{,}69\\,\\text{s}$, $0{,}71\\,\\text{s}$, $0{,}70\\,\\text{s}$, $0{,}70\\,\\text{s}$ ja $0{,}70\\,\\text{s}$, keskimäärin $0{,}70\\,\\text{s}$. Kitka ja ilmanvastus ovat niin pieniä, että ne jätetään huomiotta. Piirrä kärryn voimakuvio vihkoon ennen kuin vastaat.",
+      "text": "Opiskelija tutkii kärryn ja riippuvan punnuksen liikettä. Kärryn massa on $1{,}0\\,\\text{kg}$ ja punnuksen massa $0{,}50\\,\\text{kg}$. Kärry lähtee levosta ja kulkee $0{,}80\\,\\text{m}$. Kulkuaika mitataan viidellä toistolla: $0{,}69\\,\\text{s}$, $0{,}71\\,\\text{s}$, $0{,}70\\,\\text{s}$, $0{,}70\\,\\text{s}$ ja $0{,}70\\,\\text{s}$, keskimäärin $0{,}70\\,\\text{s}$. Kitka ja ilmanvastus ovat niin pieniä, että ne jätetään huomiotta. Piirrä kärryn voimakuvio vihkoon ennen kuin vastaat.",
       "question": {
         "type": "numeric",
         "prompt": "Kuinka suuri on langan jännitysvoima? Laske ensin kärryn kiihtyvyys kulkuajasta ja käytä sitten kärryn liikeyhtälöä. Vastaa newtoneina.",

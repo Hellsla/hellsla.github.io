@@ -334,7 +334,7 @@
         "Yhdistin nämä tehoksi $P \\propto v^3$ ja laskin kertoimen $(8 : 6)^3 \\approx 2{,}4$.",
         "Mainitsin ehdon: voimalat ovat samanlaiset (sama roottori ja hyötysuhde), ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa."
       ],
-      "model": "Tuulivoimalan teho on roottorin läpi sekunnissa virtaavan ilman liike-energiasta saatu osuus. Kun tuuli on $8\\,\\text{m/s}$ eikä $6\\,\\text{m/s}$, roottorin läpi virtaa sekunnissa $8 : 6 \\approx 1{,}33$ kertaa niin paljon ilmaa. Lisäksi jokaisella ilmakilogrammalla on liike-energiaa $\\tfrac{1}{2}mv^2$ $(8 : 6)^2 \\approx 1{,}78$ kertaa niin paljon. Teho kasvaa siis $(8 : 6)^3 \\approx 2{,}4$ -kertaiseksi. Tämä pätee, kun voimalat ovat samanlaiset eli roottorin pinta-ala ja hyötysuhde ovat samat, ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa."
+      "model": "Tuulivoimalan teho on roottorin läpi sekunnissa virtaavan ilman liike-energiasta saatu osuus. Kun tuuli on $8\\,\\text{m/s}$ eikä $6\\,\\text{m/s}$, roottorin läpi virtaa sekunnissa $8 : 6 \\approx 1{,}33$ kertaa niin paljon ilmaa. Lisäksi jokaisen ilmakilogramman liike-energia $\\tfrac{1}{2}mv^2$ on $(8 : 6)^2 \\approx 1{,}78$ kertaa niin suuri. Teho kasvaa siis $(8 : 6)^3 \\approx 2{,}4$ -kertaiseksi. Tämä pätee, kun voimalat ovat samanlaiset eli roottorin pinta-ala ja hyötysuhde ovat samat, ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa."
     },
     {
       "id": "lahtolippu",

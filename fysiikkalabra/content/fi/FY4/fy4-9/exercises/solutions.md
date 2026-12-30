@@ -164,7 +164,7 @@ Väite, jonka mukaan liikemäärä osoittaa aina valittuun positiiviseen suuntaa
 **Muunnokset:** $6{,}0\,\text{ms} = 0{,}0060\,\text{s}$ ja $80\,\text{ms} = 0{,}080\,\text{s}$; liikemäärän muutoksen suuruus on $mv_0 = 0{,}50\,\text{kg} \cdot 0{,}80\,\text{m/s} = 0{,}40\,\text{kg}\cdot\text{m/s}$
 **Sijoitus:** a) $F_\text{ka} = \dfrac{0{,}40\,\text{kg}\cdot\text{m/s}}{0{,}0060\,\text{s}} = 67\,\text{N}$ ja b) $F_\text{ka} = \dfrac{0{,}40\,\text{kg}\cdot\text{m/s}}{0{,}080\,\text{s}} = 5{,}0\,\text{N}$
 **Vastaus:** b) $5{,}0\,\text{N}$; a-kohdassa metallipuskurin voima on $67\,\text{N}$. Tulokset ovat kahden merkitsevän numeron tarkkuudella kuten massa ja nopeus.
-**Järkevyys:** Aika on $80 : 6{,}0 \approx 13$-kertainen, joten alkuperäinen voima on noin $13$ kertaa niin suuri: $67\,\text{N} : 5{,}0\,\text{N} \approx 13$. Selitys c): impulssiperiaatteen mukaan kokonaisvoiman impulssi $F_\text{ka}\,\Delta t$ on yhtä suuri kuin liikemäärän muutos, ja se on kaikissa mittauksissa sama. Kun pehmeä puskuri pidentää pysähtymisaikaa $\Delta t$, tulon pitää pysyä samana, ja keskimääräinen voima pienenee.
+**Järkevyys:** Aika on $80 : 6{,}0 \approx 13$-kertainen, joten metallipuskurin voima on noin $13$ kertaa niin suuri kuin vaahtomuovipuskurin: $67\,\text{N} : 5{,}0\,\text{N} \approx 13$. Selitys c): impulssiperiaatteen mukaan kokonaisvoiman impulssi $F_\text{ka}\,\Delta t$ on yhtä suuri kuin liikemäärän muutos, ja se on kaikissa mittauksissa sama. Kun pehmeä puskuri pidentää pysähtymisaikaa $\Delta t$, tulon pitää pysyä samana, ja keskimääräinen voima pienenee.
 
 Turvatyyny toimii samalla tavalla: se ei vähennä liikemäärän muutosta vaan pidentää pysähtymistä.
 

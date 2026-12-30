@@ -137,9 +137,9 @@
 **Järkevyys:** Keskinopeus on $$\begin{aligned} &(2{,}0\,\text{m/s} + 7{,}0\,\text{m/s}) : 2 \\ &= 4{,}5\,\text{m/s} \end{aligned}$$, ja $4{,}5\,\text{m/s} \cdot 5{,}0\,\text{s} = 22{,}5\,\text{m}$. Matka on suurempi kuin alkunopeudella kuljettu $10\,\text{m}$ ja pienempi kuin loppunopeudella kuljettu $35\,\text{m}$, kuten pitääkin.
 
 ## fy4-2-L1-08
-**Kysytty:** mikä oppilaan ratkaisussa on virheellistä.
+**Kysytty:** mikä opiskelijan ratkaisussa on virheellistä.
 **Periaate:** Kivi putoaa vakiokiihtyvyydellä $g$, joten nopeus $v = g\,t$ kasvaa tasaisesti nollasta arvoon $19{,}6\,\text{m/s}$. Matka $v\,t$ pätee vain, jos nopeus on koko ajan sama. Tässä nopeus muuttuu koko ajan, joten matka on $(t,v)$-kuvaajan kolmion ala eli keskinopeus kertaa aika.
-**Mallivastaus:** Virhe on se, että matka laskettiin loppunopeudella, vaikka kiven nopeus kasvaa koko putoamisen ajan. Nopeuden laskenta oli oikein. Oikea matka saadaan keskinopeudesta: $\tfrac{1}{2} \cdot 19{,}6\,\text{m/s} \cdot 2{,}0\,\text{s} \approx 20\,\text{m}$, mikä on puolet oppilaan tuloksesta. Kaivon syvyys on siis noin $20\,\text{m}$. Massaa ei tarvita, koska putoamiskiihtyvyys on kaikille kappaleille sama, kun ilmanvastus on pieni.
+**Mallivastaus:** Virhe on se, että matka laskettiin loppunopeudella, vaikka kiven nopeus kasvaa koko putoamisen ajan. Nopeuden laskenta oli oikein. Oikea matka saadaan keskinopeudesta: $\tfrac{1}{2} \cdot 19{,}6\,\text{m/s} \cdot 2{,}0\,\text{s} \approx 20\,\text{m}$, mikä on puolet opiskelijan tuloksesta. Kaivon syvyys on siis noin $20\,\text{m}$. Massaa ei tarvita, koska putoamiskiihtyvyys on kaikille kappaleille sama, kun ilmanvastus on pieni.
 
 ## fy4-2-L2-05
 **Annettu:** taulukon $(t,v)$-pisteet, seitsemän mittausta välillä $0 \ldots 3{,}0\,\text{s}$; kärry kiihtyy tasaisesti

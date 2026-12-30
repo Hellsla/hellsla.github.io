@@ -315,9 +315,9 @@ a alas
 **Järkevyys:** Kaksi tapaa antaa $3{,}4\,\text{N}$ ja $3{,}5\,\text{N}$, eli ne eroavat noin $2\,\%$, mikä sopii mittauksen tarkkuuteen. Teorian mukaan $a = \dfrac{0{,}50 \cdot 9{,}81}{1{,}70}\,\text{m/s}^2 = 2{,}89\,\text{m/s}^2$, joten mitattu $2{,}84\,\text{m/s}^2$ on hieman pienempi. Jännitysvoima on pienempi kuin punnuksen paino $4{,}9\,\text{N}$, kuten pitääkin.
 
 ## fy4-13-L2-07
-**Annettu:** kärry $m_1 = 2{,}0\,\text{kg}$, punnus $m_2 = 0{,}50\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$; kitka ja ilmanvastus jätetään huomiotta, lanka ja väkipyörä ovat kevyet; oppilaan tulos $2{,}5\,\text{m/s}^2$
-**Kysytty:** oppilaan ratkaisun virhe ja oikea kiihtyvyys $a$ yksikössä $\text{m/s}^2$
-**Periaate:** Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö, ja koko systeemi kiihtyy: sekä kärry että punnus. Oppilaan yhtälöt $T = m_1 a$ ja $m_2 g - T = m_2 a$ ovat oikeat, mutta ratkaisussa on virhe.
+**Annettu:** kärry $m_1 = 2{,}0\,\text{kg}$, punnus $m_2 = 0{,}50\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$; kitka ja ilmanvastus jätetään huomiotta, lanka ja väkipyörä ovat kevyet; opiskelijan tulos $2{,}5\,\text{m/s}^2$
+**Kysytty:** opiskelijan ratkaisun virhe ja oikea kiihtyvyys $a$ yksikössä $\text{m/s}^2$
+**Periaate:** Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö, ja koko systeemi kiihtyy: sekä kärry että punnus. Opiskelijan yhtälöt $T = m_1 a$ ja $m_2 g - T = m_2 a$ ovat oikeat, mutta ratkaisussa on virhe.
 **Voimakuvio:** Kärry suorakulmiona, positiivinen suunta oikealle: $\overline{G}_1$ ja $\overline{N}$ kumoavat toisensa, ja vaakasuunnassa vaikuttaa vain $\overline{T}_1$. Punnus suorakulmiona, positiivinen suunta alas: $\overline{G}_2$ alas ja $\overline{T}_2$ ylös.
 ```voimakuvio
 pinta 0
@@ -330,11 +330,11 @@ G_2 4,905
 T_2 3,924 ylös
 a alas
 ```
-**Kaava:** Virhe: sijoituksen jälkeen yhtälö on $m_2 g - m_1 a = m_2 a$, ja punnuksen massa kuuluu myös nimittäjään: $m_2 g = m_1 a + m_2 a = (m_1 + m_2)\,a$. Oppilas unohti punnuksen massan: koko liikkuvan systeemin massa on $m_1 + m_2$. Oikein $a = \dfrac{m_2 g}{m_1 + m_2}$
+**Kaava:** Virhe: sijoituksen jälkeen yhtälö on $m_2 g - m_1 a = m_2 a$, ja punnuksen massa kuuluu myös nimittäjään: $m_2 g = m_1 a + m_2 a = (m_1 + m_2)\,a$. Opiskelija unohti punnuksen massan: koko liikkuvan systeemin massa on $m_1 + m_2$. Oikein $a = \dfrac{m_2 g}{m_1 + m_2}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{0{,}50\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{2{,}0\,\text{kg} + 0{,}50\,\text{kg}} = \dfrac{4{,}905\,\text{N}}{2{,}5\,\text{kg}} = 1{,}962\,\text{m/s}^2$
-**Vastaus:** $2{,}0\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten tiedoissa $2{,}0\,\text{kg}$ ja $0{,}50\,\text{kg}$. Oppilaan tulos oli liian suuri, koska hän jakoi vain kärryn massalla.
-**Järkevyys:** Jännitysvoima $T = m_1 a = 2{,}0\,\text{kg} \cdot 1{,}962\,\text{m/s}^2 = 3{,}92\,\text{N}$ on pienempi kuin punnuksen paino $4{,}9\,\text{N}$, ja erotus $0{,}98\,\text{N}$ on $$\begin{aligned} &m_2 a \\ &= 0{,}50\,\text{kg} \cdot 1{,}962\,\text{m/s}^2 \end{aligned}$$. Oppilaan arvolla $a = 2{,}45\,\text{m/s}^2$ olisi $T = m_1 a = 4{,}9\,\text{N}$ ja $m_2 g - T \approx 0$, mutta punnuksen liikeyhtälö vaatisi $m_2 a = 1{,}2\,\text{N}$, joten arvo on väärä.
+**Vastaus:** $2{,}0\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten tiedoissa $2{,}0\,\text{kg}$ ja $0{,}50\,\text{kg}$. Opiskelijan tulos oli liian suuri, koska hän jakoi vain kärryn massalla.
+**Järkevyys:** Jännitysvoima $T = m_1 a = 2{,}0\,\text{kg} \cdot 1{,}962\,\text{m/s}^2 = 3{,}92\,\text{N}$ on pienempi kuin punnuksen paino $4{,}9\,\text{N}$, ja erotus $0{,}98\,\text{N}$ on $$\begin{aligned} &m_2 a \\ &= 0{,}50\,\text{kg} \cdot 1{,}962\,\text{m/s}^2 \end{aligned}$$. Opiskelijan arvolla $a = 2{,}45\,\text{m/s}^2$ olisi $T = m_1 a = 4{,}9\,\text{N}$ ja $m_2 g - T \approx 0$, mutta punnuksen liikeyhtälö vaatisi $m_2 a = 1{,}2\,\text{N}$, joten arvo on väärä.
 
 ## fy4-13-L3-04
 **Annettu:** vaunujen massat $m_1 = 24\,\text{t}$, $m_2 = 18\,\text{t}$ ja $m_3 = 12\,\text{t}$; taulukosta nopeus $v = 0$ hetkellä $t = 0$ ja $v = 10{,}02\,\text{m/s}$ hetkellä $t = 20{,}0\,\text{s}$ (esimerkkiaineisto); kytkimen suurin sallittu voima $20\,\text{kN}$; vastusvoimat jätetään huomiotta

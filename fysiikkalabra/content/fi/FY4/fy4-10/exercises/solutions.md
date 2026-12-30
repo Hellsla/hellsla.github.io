@@ -180,18 +180,18 @@ c) Liike-energia ennen on $\tfrac12 \cdot 0{,}40 \cdot 0{,}51^2\,\text{J} = 0{,}
 **Järkevyys:** Liikemäärä säilyy mittaustarkkuuden rajoissa, koska $0{,}204$ ja $0{,}206\,\text{kg}\cdot\text{m/s}$ eroavat alle $1\,\%$. Liike-energiaa jää alle puolet, joten törmäys ei ole kimmoisa. Se ei ole täysin kimmotonkaan, koska vaunut liikkuvat eri nopeuksilla ja erkanevat toisistaan: täysin kimmottomassa törmäyksessä jäisi $\tfrac{m_\text{A}}{m_\text{A} + m_\text{B}} = 40\,\%$.
 
 ## fy4-10-L2-07
-**Annettu:** $m_1 = 0{,}60\,\text{kg}$, $v_1 = +0{,}80\,\text{m/s}$ (oikealle), $m_2 = 0{,}20\,\text{kg}$, $v_2 = -0{,}40\,\text{m/s}$ (vasemmalle); vaunut jäävät kiinni toisiinsa; oppilaan tulos $0{,}70\,\text{m/s}$
-**Kysytty:** oppilaan virhe ja oikea yhteinen nopeus $v'$ etumerkkeineen yksikössä $\text{m/s}$
+**Annettu:** $m_1 = 0{,}60\,\text{kg}$, $v_1 = +0{,}80\,\text{m/s}$ (oikealle), $m_2 = 0{,}20\,\text{kg}$, $v_2 = -0{,}40\,\text{m/s}$ (vasemmalle); vaunut jäävät kiinni toisiinsa; opiskelijan tulos $0{,}70\,\text{m/s}$
+**Kysytty:** opiskelijan virhe ja oikea yhteinen nopeus $v'$ etumerkkeineen yksikössä $\text{m/s}$
 **Periaate:** Valitaan systeemiksi molemmat vaunut ja positiiviseksi suunnaksi oikea. Paino ja tukivoima kumoavat toisensa ja kitka jätetään huomiotta, joten kokonaisliikemäärä säilyy. Vaunut jatkavat yhdessä, joten törmäys on täysin kimmoton. Liikemäärä on vektorisuure, joten vasemmalle liikkuvan vaunun nopeus on negatiivinen.
 **Kaava:** $p_\text{ennen} = p_\text{jälkeen}$, missä $p = mv$ ja kokonaisliikemäärä on osien summa, joten $m_1 v_1 + m_2 v_2 = (m_1 + m_2)\,v'$, joten $v' = \dfrac{m_1 v_1 + m_2 v_2}{m_1 + m_2}$
 **Muunnokset:** Massat ovat kilogrammoina ja nopeudet yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** $v' = \dfrac{0{,}60 \cdot 0{,}80 + 0{,}20 \cdot (-0{,}40)}{0{,}60 + 0{,}20}\,\text{m/s} = \dfrac{0{,}48 - 0{,}08}{0{,}80}\,\text{m/s} = 0{,}50\,\text{m/s}$
 **Vastaus:** $0{,}50\,\text{m/s}$ oikealle, kaksi merkitsevää numeroa kuten lähtötiedoissa.
 **Järkevyys:** Oikealle liikkuvan vaunun liikemäärä $0{,}48\,\text{kg}\cdot\text{m/s}$ on suurempi kuin vasemmalle liikkuvan $0{,}08\,\text{kg}\cdot\text{m/s}$, joten vaunut jatkavat oikealle ja kokonaisliikemäärä on $0{,}40\,\text{kg}\cdot\text{m/s}$. Tulos on pienempi kuin raskaamman vaunun alkunopeus, kuten pitää, koska vastakkaissuuntainen liike hidastaa yhteistä liikettä.
-**Mallivastaus virheestä:** Oppilas unohti vasemmalle liikkuvan vaunun nopeuden etumerkin ja laski sen liikemäärän positiivisena, vaikka vaunu liikkuu vastakkaiseen suuntaan kuin positiivinen suunta. Siksi liikemäärät laskettiin yhteen, vaikka niiden pitäisi osittain kumota toisensa. Oikea laskenta on $0{,}48 - 0{,}08 = 0{,}40$ eikä $0{,}48 + 0{,}08 = 0{,}56$. Oppilaan tulos on liian suuri, ja se vastaisi tilannetta, jossa molemmat vaunut liikkuvat oikealle.
+**Mallivastaus virheestä:** Opiskelija unohti vasemmalle liikkuvan vaunun nopeuden etumerkin ja laski sen liikemäärän positiivisena, vaikka vaunu liikkuu vastakkaiseen suuntaan kuin positiivinen suunta. Siksi liikemäärät laskettiin yhteen, vaikka niiden pitäisi osittain kumota toisensa. Oikea laskenta on $0{,}48 - 0{,}08 = 0{,}40$ eikä $0{,}48 + 0{,}08 = 0{,}56$. Opiskelijan tulos on liian suuri, ja se vastaisi tilannetta, jossa molemmat vaunut liikkuvat oikealle.
 
 ## fy4-10-L2-08
-**Kysytty:** mikä oppilaan laskun riveistä on väärin, kun lasketaan vaunun B nopeus $v_\text{B}'$ törmäyksen jälkeen ja oikealle on positiivinen suunta
+**Kysytty:** mikä opiskelijan laskun riveistä on väärin, kun lasketaan vaunun B nopeus $v_\text{B}'$ törmäyksen jälkeen ja oikealle on positiivinen suunta
 **Periaate:** Kitka jätetään huomiotta, ja paino ja radan tukivoima kumoavat toisensa, joten vaunujen kokonaisliikemäärä säilyy törmäyksessä. Yhdessä ulottuvuudessa jokainen nopeus on etumerkillinen luku: vasemmalle eli negatiiviseen suuntaan liikkuvan vaunun nopeus ja liikemäärä ovat negatiivisia. Laskun voi tarkistaa rivi riviltä: liikemäärä ennen, yhtälö, nopeuksien etumerkit ja ratkaiseminen.
 **Mallivastaus:** Rivi 1 on oikein: $m_\text{A} v_\text{A} = 0{,}24\,\text{kg}\cdot\text{m/s}$, ja levossa olevan B:n liikemäärä on nolla.
 
@@ -207,7 +207,7 @@ $v_\text{B}' = \dfrac{m_\text{A} v_\text{A} - m_\text{A} v_\text{A}'}{m_\text{B}
 
 $v_\text{B}' = \dfrac{0{,}24 - (-0{,}060)}{0{,}50}\,\text{m/s}$, eli $v_\text{B}' = 0{,}60\,\text{m/s}$
 
-Oikea vastaus on rivi 3. Tarkistus: kun A kimpoaa taaksepäin, B:n liikemäärän on oltava suurempi kuin kokonaisliikemäärä $0{,}24\,\text{kg}\cdot\text{m/s}$. Oikealla tuloksella se on $$\begin{aligned} &0{,}50\,\text{kg} \cdot 0{,}60\,\text{m/s} \\ &= 0{,}30\,\text{kg}\cdot\text{m/s} \end{aligned}$$, oppilaan tuloksella vain $0{,}18\,\text{kg}\cdot\text{m/s}$, mikä on mahdotonta.
+Oikea vastaus on rivi 3. Tarkistus: kun A kimpoaa taaksepäin, B:n liikemäärän on oltava suurempi kuin kokonaisliikemäärä $0{,}24\,\text{kg}\cdot\text{m/s}$. Oikealla tuloksella se on $$\begin{aligned} &0{,}50\,\text{kg} \cdot 0{,}60\,\text{m/s} \\ &= 0{,}30\,\text{kg}\cdot\text{m/s} \end{aligned}$$, opiskelijan tuloksella vain $0{,}18\,\text{kg}\cdot\text{m/s}$, mikä on mahdotonta.
 
 ## fy4-10-L3-04
 **Annettu:** $m_\text{A} = 1100\,\text{kg}$, $m_\text{B} = 1400\,\text{kg}$, $v_\text{B} = 0$, liukumismatka $s = 8{,}0\,\text{m}$, $\mu = 0{,}60$, $g = 9{,}81\,\text{m/s}^2$, nopeusrajoitus $50\,\text{km/h}$
@@ -237,12 +237,12 @@ Liikemäärän säilymislakia voi soveltaa vain itse törmäykseen, joten tarvit
 **Muunnokset:** $m_\text{A} + m_\text{B} = 0{,}40\,\text{kg} + 0{,}20\,\text{kg} = 0{,}60\,\text{kg}$. Muita muunnoksia ei tarvita.
 **Sijoitus:** b) $F_\mu = 0{,}60\,\text{kg} \cdot 1{,}958\,\text{m/s}^2 = 1{,}175\,\text{N}$
 
-c) Liikemäärä ennen törmäystä on $$\begin{aligned} &0{,}40 \cdot 1{,}50\,\text{kg}\cdot\text{m/s} \\ &= 0{,}600\,\text{kg}\cdot\text{m/s} \end{aligned}$$ ja heti sen jälkeen $$\begin{aligned} &0{,}60 \cdot 1{,}00\,\text{kg}\cdot\text{m/s} \\ &= 0{,}600\,\text{kg}\cdot\text{m/s} \end{aligned}$$, joten liikemäärä säilyy. Oppilaan käyttämä ensimmäinen mittauspiste antaisi $$\begin{aligned} &0{,}60 \cdot 0{,}88\,\text{kg}\cdot\text{m/s} \\ &= 0{,}528\,\text{kg}\cdot\text{m/s} \end{aligned}$$, mikä on $12\,\%$ liian pieni.
+c) Liikemäärä ennen törmäystä on $$\begin{aligned} &0{,}40 \cdot 1{,}50\,\text{kg}\cdot\text{m/s} \\ &= 0{,}600\,\text{kg}\cdot\text{m/s} \end{aligned}$$ ja heti sen jälkeen $$\begin{aligned} &0{,}60 \cdot 1{,}00\,\text{kg}\cdot\text{m/s} \\ &= 0{,}600\,\text{kg}\cdot\text{m/s} \end{aligned}$$, joten liikemäärä säilyy. Opiskelijan käyttämä ensimmäinen mittauspiste antaisi $$\begin{aligned} &0{,}60 \cdot 0{,}88\,\text{kg}\cdot\text{m/s} \\ &= 0{,}528\,\text{kg}\cdot\text{m/s} \end{aligned}$$, mikä on $12\,\%$ liian pieni.
 **Vastaus:** $1{,}2\,\text{N}$, kaksi merkitsevää numeroa kuten nopeuksissa ja massoissa. Vastaava liukukitkakerroin on $\mu = \dfrac{F_\mu}{(m_\text{A} + m_\text{B})\,g} = 0{,}20$.
 **Järkevyys:** Kitkavoima $1{,}2\,\text{N}$ on $20\,\%$ vaunuparin painosta $0{,}60 \cdot 9{,}81\,\text{N} = 5{,}9\,\text{N}$, mikä on tavallinen liukukitkakertoimen suuruus. Vaunupari pysähtyisi ajassa $\dfrac{1{,}00\,\text{m/s}}{1{,}96\,\text{m/s}^2} = 0{,}51\,\text{s}$, joten mittaus loppuu ennen pysähtymistä, kuten pitää.
-**Mallivastaus virheestä:** Oppilaan päättely oli väärin, koska ensimmäinen mittauspiste on hetkellä $0{,}06\,\text{s}$ törmäyksen jälkeen, ja siihen mennessä kitka on jo ehtinyt hidastaa vaunuja. Liikemäärän säilymislaki koskee hetkiä juuri ennen ja juuri jälkeen törmäyksen, ei myöhempää hetkeä, jolloin ulkoinen kitka on vaikuttanut.
+**Mallivastaus virheestä:** Opiskelijan päättely oli väärin, koska ensimmäinen mittauspiste on hetkellä $0{,}06\,\text{s}$ törmäyksen jälkeen, ja siihen mennessä kitka on jo ehtinyt hidastaa vaunuja. Liikemäärän säilymislaki koskee hetkiä juuri ennen ja juuri jälkeen törmäyksen, ei myöhempää hetkeä, jolloin ulkoinen kitka on vaikuttanut.
 
-Kun nopeus ekstrapoloidaan hetkeen $t = 0$, saadaan $1{,}00\,\text{m/s}$ ja liikemäärä säilyy. Oppilaan havaitsema liikemäärän pieneneminen johtui kitkan impulssista mittausvälillä, ei itse törmäyksestä.
+Kun nopeus ekstrapoloidaan hetkeen $t = 0$, saadaan $1{,}00\,\text{m/s}$ ja liikemäärä säilyy. Opiskelijan havaitsema liikemäärän pieneneminen johtui kitkan impulssista mittausvälillä, ei itse törmäyksestä.
 
 ## fy4-10-L2-09
 **Annettu:** $m_\text{A} = 0{,}50\,\text{kg}$; kuvaajasta vaunujen nopeudet ennen ja jälkeen törmäyksen

@@ -6,7 +6,7 @@
 
     {"type": "kokeile", "id": "karry", "start": {"Vetävä voima F": 0}, "title": "Kärry radalla: mikä muuttaa nopeutta?", "poster": "kalvo/cart", "notes": "Aja ensin nollavoimalla: kärry levossa ja liikkeessä. Lisää sitten voima. Mitä (t, v)-kuvaajan kulmakerroin kertoo?"},
 
-    {"type": "ennusta", "id": "ennuste-massa", "title": "Massa kaksinkertaistuu, kokonaisvoima sama", "box": "Ennusta", "left": [{"p": "Katkoviiva on kärry ennen lisämassaa. Mikä sininen viiva kuvaa raskaampaa kärryä?", "f": false}, {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-same"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-const"}], "f": false}, {"p": "**C:** kiihtyvyys puolittuu, joten suora on puolet loivempi."}], "notes": "Jokainen valitsee ja perustelee parille. Tarkistetaan seuraavaksi simulaatiolla."},
+    {"type": "ennusta", "id": "ennuste-massa", "title": "Massa kaksinkertaistuu, kokonaisvoima sama", "box": "Ennusta", "left": [{"p": "Katkoviiva on kärry ennen lisämassaa. Mikä sininen viiva kuvaa raskaampaa kärryä?", "f": false}, {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-same"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-const"}], "f": false}, {"p": "**C:** kiihtyvyys puolittuu, joten suoran kulmakerroin puolittuu."}], "notes": "Jokainen valitsee ja perustelee parille. Tarkistetaan seuraavaksi simulaatiolla."},
 
     {"type": "kokeile", "id": "testaa", "title": "Testaa ennuste: sama voima, eri massa", "poster": "kalvo/cart", "notes": "Aja $F$ samana ensin massalla 1,0 kg ja sitten 0,50 kg. Kirjaa kummankin ajon jälkeen $a_x$ taululle, koska kuvaaja tyhjenee, kun massa vaihtuu. Vertaa kulmakertoimia."},
 

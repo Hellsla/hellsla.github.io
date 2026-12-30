@@ -172,7 +172,7 @@
         "hints": [
           "Juuri ennen liukumista lepokitka on suurimmillaan, eli $F_\\mu = \\mu_0 N$. Mitkä voimat ovat silloin tasapainossa rinteen suunnassa?",
           "Rinteen suunnassa $mg\\sin\\alpha_0 = \\mu_0\\,mg\\cos\\alpha_0$, ja massa supistuu.",
-          "$\\mu_0 = \\tan\\alpha_0$, missä $\\alpha_0$ on puolivälissä kahta kulmaa: viimeistä, jolla laatikko pysyy paikallaan, ja ensimmäistä, jolla se liukuu."
+          "$\\mu_0 = \\tan\\alpha_0$, missä $\\alpha_0$ on kahden kulman keskiarvo: viimeisen, jolla laatikko pysyy paikallaan, ja ensimmäisen, jolla se liukuu."
         ],
         "mistakes": [
           {

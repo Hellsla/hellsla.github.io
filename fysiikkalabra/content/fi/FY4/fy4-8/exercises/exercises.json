@@ -84,7 +84,7 @@
   {
    "id": "fy4-8-L1-08",
    "level": 1,
-   "text": "Oppilas ratkaisee tehtävän: \"Laatikko liukuu kaltevaa lankkua alas $5{,}0\\,\\text{m}$:n matkan. Lankun päiden korkeusero on $1{,}5\\,\\text{m}$, ja liikettä vastustava kitkavoima on $8{,}0\\,\\text{N}$. Kuinka suuren työn kitka tekee laatikkoon?\"\n\nOppilaan ratkaisu: $$\\begin{aligned} &W = -F_\\mu h \\\\ &= -8{,}0\\,\\text{N} \\cdot 1{,}5\\,\\text{m} \\\\ &= -12\\,\\text{J} \\end{aligned}$$.\n\nMikä oppilaan ratkaisussa on virheellistä?",
+   "text": "Opiskelija ratkaisee tehtävän: \"Laatikko liukuu kaltevaa lankkua alas $5{,}0\\,\\text{m}$:n matkan. Lankun päiden korkeusero on $1{,}5\\,\\text{m}$, ja liikettä vastustava kitkavoima on $8{,}0\\,\\text{N}$. Kuinka suuren työn kitka tekee laatikkoon?\"\n\nOppilaan ratkaisu: $$\\begin{aligned} &W = -F_\\mu h \\\\ &= -8{,}0\\,\\text{N} \\cdot 1{,}5\\,\\text{m} \\\\ &= -12\\,\\text{J} \\end{aligned}$$.\n\nMikä opiskelijan ratkaisussa on virheellistä?",
    "kind": [
     "error",
     "concept"
@@ -100,7 +100,7 @@
     },
     {
      "text": "Etumerkki on väärä, koska kitka kasvattaa laatikon mekaanista energiaa.",
-     "feedback": "Kitka vastustaa liikettä, joten sen työ on negatiivinen ja mekaaninen energia pienenee. Oppilaan etumerkki on oikein."
+     "feedback": "Kitka vastustaa liikettä, joten sen työ on negatiivinen ja mekaaninen energia pienenee. Opiskelijan etumerkki on oikein."
     },
     {
      "text": "Kitkavoima pitää kertoa laatikon painolla eikä korkeuserolla.",
@@ -219,7 +219,7 @@
   {
    "id": "fy4-8-L2-05",
    "level": 2,
-   "text": "Oppilaat tutkivat heilurin energiaa valoportilla. Heilurin kuula päästetään levosta eri korkeuksilta $h$ mitattuna heilurin alimmasta kohdasta, ja alimmassa kohdassa oleva valoportti mittaa kuulan nopeuden $v$. Kitka ja ilmanvastus jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaisesta mittauksesta $v^2$, piirrä pisteet $(h, v^2)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Määritä suoran kulmakerroin.\n\nb) Johda säilymislaista kulmakertoimen ja putoamiskiihtyvyyden $g$ yhteys ja laske $g$.\n\nc) Perustele, miksi suoran pitää kulkea origon kautta.\n\nVastauskenttään tulee kohdan b) tulos.",
+   "text": "Opiskelijat tutkivat heilurin energiaa valoportilla. Heilurin kuula päästetään levosta eri korkeuksilta $h$ mitattuna heilurin alimmasta kohdasta, ja alimmassa kohdassa oleva valoportti mittaa kuulan nopeuden $v$. Kitka ja ilmanvastus jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaisesta mittauksesta $v^2$, piirrä pisteet $(h, v^2)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Määritä suoran kulmakerroin.\n\nb) Johda säilymislaista kulmakertoimen ja putoamiskiihtyvyyden $g$ yhteys ja laske $g$.\n\nc) Perustele, miksi suoran pitää kulkea origon kautta.\n\nVastauskenttään tulee kohdan b) tulos.",
    "kind": [
     "data",
     "graph",
@@ -313,7 +313,7 @@
   {
    "id": "fy4-8-L2-07",
    "level": 2,
-   "text": "Oppilaat määrittävät kitkavoiman kokeella. Puupalikka, jonka massa on $0{,}50\\,\\text{kg}$, annetaan liukua vaakasuoralla pöydällä eri alkunopeuksilla $v_0$, ja jokaisella kerralla mitataan palikan pysähtymismatka $s$. Ilmanvastus jätetään huomiotta ja kitkavoiman oletetaan olevan vakio. Taulukko on esimerkkiaineisto.\n\na) Laske $v_0^2$, piirrä pisteet $(v_0^2, s)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Määritä suoran kulmakerroin.\n\nb) Johda energiaperiaatteesta kulmakertoimen ja kitkavoiman $F_\\mu$ yhteys ja laske kitkavoima.\n\nVastauskenttään tulee kohdan b) tulos newtoneina.",
+   "text": "Opiskelijat määrittävät kitkavoiman kokeella. Puupalikka, jonka massa on $0{,}50\\,\\text{kg}$, annetaan liukua vaakasuoralla pöydällä eri alkunopeuksilla $v_0$, ja jokaisella kerralla mitataan palikan pysähtymismatka $s$. Ilmanvastus jätetään huomiotta ja kitkavoiman oletetaan olevan vakio. Taulukko on esimerkkiaineisto.\n\na) Laske $v_0^2$, piirrä pisteet $(v_0^2, s)$-koordinaatistoon ja sovita niihin origon kautta kulkeva suora. Määritä suoran kulmakerroin.\n\nb) Johda energiaperiaatteesta kulmakertoimen ja kitkavoiman $F_\\mu$ yhteys ja laske kitkavoima.\n\nVastauskenttään tulee kohdan b) tulos newtoneina.",
    "kind": [
     "data",
     "graph",

@@ -177,8 +177,8 @@ Kohta c): mekaanisten energioiden summa on $7{,}062\,\text{J}$, joten $E_{\text{
 
 ## fy4-7-L2-06
 **Annettu:** massa $m = 70\,\text{kg}$, syvyys $1{,}5\,\text{m}$ nollatason eli vedenpinnan alapuolella, nopeus $v = 4{,}0\,\text{m/s}$, $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** oppilaan virhe ja sukeltajan mekaaninen energia $E_\text{mek}$ jouleina
-**Periaate:** Potentiaalienergia lasketaan korkeudesta nollatason yläpuolella. Vedenpinnan alapuolella korkeus on negatiivinen, $h = -1{,}5\,\text{m}$, joten potentiaalienergia on negatiivinen. Oppilas sijoitti kaavaan syvyyden positiivisena lukuna ja sai positiivisen potentiaalienergian. Liike-energia on positiivinen suunnasta riippumatta.
+**Kysytty:** opiskelijan virhe ja sukeltajan mekaaninen energia $E_\text{mek}$ jouleina
+**Periaate:** Potentiaalienergia lasketaan korkeudesta nollatason yläpuolella. Vedenpinnan alapuolella korkeus on negatiivinen, $h = -1{,}5\,\text{m}$, joten potentiaalienergia on negatiivinen. Opiskelija sijoitti kaavaan syvyyden positiivisena lukuna ja sai positiivisen potentiaalienergian. Liike-energia on positiivinen suunnasta riippumatta.
 **Kaava:** $E_\text{mek} = E_\text{k} + E_\text{p} = \tfrac{1}{2}\,mv^2 + m g h$, missä $h = -1{,}5\,\text{m}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** Korkeus on $h = -1{,}5\,\text{m}$, joten
@@ -192,8 +192,8 @@ E_\text{mek} &= 560\,\text{J} - 1030\,\text{J} \\
 &= -470\,\text{J}
 \end{aligned}
 ```
-**Vastaus:** $-4{,}7 \cdot 10^{2}\,\text{J}$ eli kahdella merkitsevällä numerolla, kuten massassa ja nopeudessa. Virhe: oppilas käytti syvyyttä positiivisena korkeutena, vaikka $h < 0$ nollatason alapuolella.
-**Järkevyys:** Sukeltaja on nollatason alapuolella, joten potentiaalienergia on negatiivinen ja sen itseisarvo $1030\,\text{J}$ on suurempi kuin liike-energia $560\,\text{J}$. Siksi myös summa on negatiivinen. Oppilaan positiivinen tulos $1590\,\text{J}$ ei voi pitää paikkaansa, koska nollatason alapuolella potentiaalienergia pienentää mekaanista energiaa.
+**Vastaus:** $-4{,}7 \cdot 10^{2}\,\text{J}$ eli kahdella merkitsevällä numerolla, kuten massassa ja nopeudessa. Virhe: opiskelija käytti syvyyttä positiivisena korkeutena, vaikka $h < 0$ nollatason alapuolella.
+**Järkevyys:** Sukeltaja on nollatason alapuolella, joten potentiaalienergia on negatiivinen ja sen itseisarvo $1030\,\text{J}$ on suurempi kuin liike-energia $560\,\text{J}$. Siksi myös summa on negatiivinen. Opiskelijan positiivinen tulos $1590\,\text{J}$ ei voi pitää paikkaansa, koska nollatason alapuolella potentiaalienergia pienentää mekaanista energiaa.
 
 ## fy4-7-L2-07
 **Annettu:** esimerkkiaineiston viisi mittausta $(v, E_\text{k})$: $(0{,}40\,\text{m/s};\,0{,}043\,\text{J})$, $(0{,}80\,\text{m/s};\,0{,}17\,\text{J})$, $(1{,}20\,\text{m/s};\,0{,}37\,\text{J})$, $(1{,}60\,\text{m/s};\,0{,}66\,\text{J})$ ja $(2{,}00\,\text{m/s};\,1{,}04\,\text{J})$

@@ -96,7 +96,7 @@
 **Kaava:** $v_\text{vauhti} = \dfrac{s}{\Delta t}$, missä $s = s_1 + s_2$ ja $\Delta t = \Delta t_1 + \Delta t_2$. Siis $v_\text{vauhti} = \dfrac{s_1 + s_2}{\Delta t_1 + \Delta t_2}$
 **Muunnokset:** $6{,}0\,\text{km} = 6000\,\text{m}$ ja $20\,\text{min} = 1200\,\text{s}$, $30\,\text{min} = 1800\,\text{s}$.
 **Sijoitus:** $v_\text{vauhti} = \dfrac{6000\,\text{m} + 6000\,\text{m}}{1200\,\text{s} + 1800\,\text{s}} = \dfrac{12\,000\,\text{m}}{3000\,\text{s}} = 4{,}0\,\text{m/s}$
-**Vastaus:** $4{,}0\,\text{m/s}$, kaksi merkitsevää numeroa, koska ajat $20\,\text{min}$ ja $30\,\text{min}$ (summa $50\,\text{min}$) on annettu kahdella merkitsevällä numerolla; matkat $6{,}0\,\text{km}$ ovat myös kahdella, ja niiden summa $12{,}0\,\text{km}$ rajoittaa vähemmän.
+**Vastaus:** $4{,}0\,\text{m/s}$, kaksi merkitsevää numeroa, koska ajat $20\,\text{min}$ ja $30\,\text{min}$ (summa $50\,\text{min}$) on annettu kahdella merkitsevällä numerolla; matkat $6{,}0\,\text{km}$ on myös annettu kahdella merkitsevällä numerolla, ja niiden summa $12{,}0\,\text{km}$ rajoittaa vähemmän.
 **Järkevyys:** Menon vauhti on $\dfrac{6000\,\text{m}}{1200\,\text{s}} = 5{,}0\,\text{m/s}$ ja paluun vauhti $\dfrac{6000\,\text{m}}{1800\,\text{s}} \approx 3{,}3\,\text{m/s}$, ja arvo on niiden välissä, kuten keskivauhdin kuuluu. Pyöräilijä palasi lähtöpaikkaansa, joten siirtymä on $0$ ja keskinopeus $0\,\text{m/s}$, vaikka keskivauhti ei ole nolla. Noin $14\,\text{km/h}$ on rauhallista pyöräilyä.
 
 ## fy4-1-L3-02
@@ -142,9 +142,9 @@ Aika kasvaa aina oikealle mentäessä, joten ajassa taaksepäin kulkevaa kappale
 **Mallivastaus:** Kävelijä palaa lähtöpaikkaansa, joten loppupaikka on sama kuin alkupaikka ja siirtymä on $0\,\text{m}$. Samaan tulokseen pääsee summaamalla osasiirtymät: $+40\,\text{m} + (-40\,\text{m}) = 0\,\text{m}$. Kuljettu matka on $40\,\text{m} + 40\,\text{m} = 80\,\text{m}$, mutta matka ei ole siirtymä. Väite, jonka mukaan siirtymä on $-40\,\text{m}$, pitäisi paikkansa vain viimeiselle osuudelle, ei koko kävelylle. Väite, jonka mukaan vain menomatka lasketaan, unohtaa paluun, joka kumoaa menomatkan.
 
 ## fy4-1-L1-08
-**Kysytty:** mikä virhe oppilaan nopeuden laskussa on.
+**Kysytty:** mikä virhe opiskelijan nopeuden laskussa on.
 **Periaate:** Suoran kulmakerroin on paikan muutos jaettuna ajan muutoksella, $v = \dfrac{x_2 - x_1}{t_2 - t_1}$. Muutos on aina erotus loppu miinus alku, joten pelkkä toisen pisteen paikka ei kelpaa osoittajaksi eikä pelkkä toisen pisteen aika nimittäjäksi.
-**Mallivastaus:** Oppilas jakoi toisen pisteen paikan $13\,\text{m}$ sen ajalla $6{,}0\,\text{s}$ eikä laskenut erotuksia. Oikein: $$\begin{aligned} &v = \dfrac{13\,\text{m} - 5{,}0\,\text{m}}{6{,}0\,\text{s} - 2{,}0\,\text{s}} \\ &= \dfrac{8{,}0\,\text{m}}{4{,}0\,\text{s}} \\ &= 2{,}0\,\text{m/s} \end{aligned}$$. Oppilaan tapa toimisi vain, jos suora lähtisi origosta hetkellä nolla, mutta tässä alkupiste on $(2{,}0\,\text{s};\, 5{,}0\,\text{m})$. Etumerkki ei ole väärin, koska paikka kasvaa ja nopeus on positiivinen. Nopeus ei ole paikkojen summa jaettuna aikojen summalla, koska summa ei kuvaa muutosta.
+**Mallivastaus:** Opiskelija jakoi toisen pisteen paikan $13\,\text{m}$ sen ajalla $6{,}0\,\text{s}$ eikä laskenut erotuksia. Oikein: $$\begin{aligned} &v = \dfrac{13\,\text{m} - 5{,}0\,\text{m}}{6{,}0\,\text{s} - 2{,}0\,\text{s}} \\ &= \dfrac{8{,}0\,\text{m}}{4{,}0\,\text{s}} \\ &= 2{,}0\,\text{m/s} \end{aligned}$$. Opiskelijan tapa toimisi vain, jos suora lähtisi origosta hetkellä nolla, mutta tässä alkupiste on $(2{,}0\,\text{s};\, 5{,}0\,\text{m})$. Etumerkki ei ole väärin, koska paikka kasvaa ja nopeus on positiivinen. Nopeus ei ole paikkojen summa jaettuna aikojen summalla, koska summa ei kuvaa muutosta.
 **Kuvaajan lukeminen:** Suoralta luetaan kaksi pistettä: $(t_1;\, x_1) = (2{,}0\,\text{s};\, 5{,}0\,\text{m})$ ja $(t_2;\, x_2) = (6{,}0\,\text{s};\, 13\,\text{m})$. Nousu on $x_2 - x_1$ ja eteneminen $t_2 - t_1$.
 
 ## fy4-1-L2-05

@@ -162,7 +162,7 @@
     {
       "id": "fy4-3-L2-05",
       "level": 2,
-      "text": "Oppilas vetää köyttä, jonka toinen pää on kiinni seinässä. Voima-anturi A on oppilaan päässä ja voima-anturi B seinän päässä. Köysi on koko mittauksen ajan paikallaan, ja sen paino jätetään huomiotta. Taulukossa on esimerkkiaineisto antureiden lukemista.\n\nMillä voimalla seinä vetää köyttä sillä hetkellä, kun anturi A näyttää suurimman lukemansa? Perustele vastauksesi Newtonin laeilla. Vastauslaatikkoon tulee voiman suuruus.",
+      "text": "Opiskelija vetää köyttä, jonka toinen pää on kiinni seinässä. Voima-anturi A on opiskelijan päässä ja voima-anturi B seinän päässä. Köysi on koko mittauksen ajan paikallaan, ja sen paino jätetään huomiotta. Taulukossa on esimerkkiaineisto antureiden lukemista.\n\nMillä voimalla seinä vetää köyttä sillä hetkellä, kun anturi A näyttää suurimman lukemansa? Perustele vastauksesi Newtonin laeilla. Vastauslaatikkoon tulee voiman suuruus.",
       "kind": [
         "data",
         "experiment"
@@ -255,7 +255,7 @@
       "id": "fy4-3-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas perustelee: \"Kun nyrkki osuu seinään, seinä työntää nyrkkiä takaisin yhtä suurella voimalla. Voimat ovat vastakkaiset ja yhtä suuret, joten ne kumoavat toisensa eikä nyrkin liike muutu.\"\n\nMikä virhe oppilaan päättelyssä on?",
+      "text": "Opiskelija perustelee: \"Kun nyrkki osuu seinään, seinä työntää nyrkkiä takaisin yhtä suurella voimalla. Voimat ovat vastakkaiset ja yhtä suuret, joten ne kumoavat toisensa eikä nyrkin liike muutu.\"\n\nMikä virhe opiskelijan päättelyssä on?",
       "kind": [
         "concept"
       ],
@@ -338,7 +338,7 @@
       "tolerance": 0.1,
       "figure": "fy4-3/anturit",
       "mistakes": [
-        {"value": 0.05, "feedback": "Vaikutusaika alkaa, kun lukema lähtee nollasta, ja päättyy, kun se palaa nollaan. Lue molemmat hetket ja vähennä ne."},
+        {"value": 0.05, "feedback": "Vaikutusaika alkaa, kun lukema lähtee nollasta, ja päättyy, kun se palaa nollaan. Lue molemmat hetket ja laske niiden erotus."},
         {"value": 0.15, "feedback": "Tämä on hetki kuvaajan aika-akselilla, ei kesto. Kesto on loppuhetken ja alkuhetken erotus."}
       ]
     }
@@ -371,7 +371,7 @@
     {
       "id": "fy4-3-L3-04",
       "level": 3,
-      "text": "Hevonen vetää kärryä vaakasuoralla tiellä suoraan eteenpäin tasaisella nopeudella. Kärryyn vaikuttaa tien vierimisvastus $410\\,\\text{N}$ ja ilmanvastus $40\\,\\text{N}$. Hevoseen vaikuttaa ilmanvastus $30\\,\\text{N}$. Köyden massa jätetään huomiotta. Arvot ovat esimerkkiaineistoa.\n\na) Laske köyden voima kärryyn.\n\nb) Laske voima, jolla tie työntää hevosen kavioita eteenpäin. Hevosen jalat eivät liu'u tiellä.\n\nc) Oppilas sanoo: \"Hevonen vetää kärryä ja kärry vetää hevosta yhtä lujaa taaksepäin, joten ne kumoavat toisensa eikä mikään voi liikkua.\" Selitä, miksi päättely on väärä ja mikä saa hevosen ja kärryn liikkeelle.\n\nVastauslaatikkoon tulee kohdan b) voima.",
+      "text": "Hevonen vetää kärryä vaakasuoralla tiellä suoraan eteenpäin tasaisella nopeudella. Kärryyn vaikuttaa tien vierimisvastus $410\\,\\text{N}$ ja ilmanvastus $40\\,\\text{N}$. Hevoseen vaikuttaa ilmanvastus $30\\,\\text{N}$. Köyden massa jätetään huomiotta. Arvot ovat esimerkkiaineistoa.\n\na) Laske köyden voima kärryyn.\n\nb) Laske voima, jolla tie työntää hevosen kavioita eteenpäin. Hevosen jalat eivät liu'u tiellä.\n\nc) Opiskelija sanoo: \"Hevonen vetää kärryä ja kärry vetää hevosta yhtä lujaa taaksepäin, joten ne kumoavat toisensa eikä mikään voi liikkua.\" Selitä, miksi päättely on väärä ja mikä saa hevosen ja kärryn liikkeelle.\n\nVastauslaatikkoon tulee kohdan b) voima.",
       "kind": [
         "model",
         "reasoning"
@@ -383,7 +383,7 @@
     {
       "id": "fy4-3-L3-05",
       "level": 3,
-      "text": "Oppilas vetää kärryä vaakasuoralla pöydällä köydellä. Köyden siinä päässä, josta oppilas vetää, on voima-anturi, ja liikeanturi mittaa kärryn nopeuden. Köysi on koko ajan vaakasuorassa, ja sen massa jätetään huomiotta. Taulukossa on esimerkkiaineisto mittauksesta.\n\na) Päättele taulukosta, milloin kärryyn vaikuttavien voimien summa on nolla. Perustele ensimmäisellä lailla.\n\nb) Määritä pöydän kitkavoima kärryyn. Nopeuden ollessa vakio kärryn liikettä vastustavat voimat ovat yhtä suuria kuin köyden voima.\n\nc) Selitä, miksi anturin lukema on alussa suurempi kuin kitka, ja millä voimalla kärry vetää tällöin köyttä.\n\nVastauslaatikkoon tulee kohdan b) kitkavoima.",
+      "text": "Opiskelija vetää kärryä vaakasuoralla pöydällä köydellä. Köyden siinä päässä, josta opiskelija vetää, on voima-anturi, ja liikeanturi mittaa kärryn nopeuden. Köysi on koko ajan vaakasuorassa, ja sen massa jätetään huomiotta. Taulukossa on esimerkkiaineisto mittauksesta.\n\na) Päättele taulukosta, milloin kärryyn vaikuttavien voimien summa on nolla. Perustele ensimmäisellä lailla.\n\nb) Määritä pöydän kitkavoima kärryyn. Nopeuden ollessa vakio kärryn liikettä vastustavat voimat ovat yhtä suuria kuin köyden voima.\n\nc) Selitä, miksi anturin lukema on alussa suurempi kuin kitka, ja millä voimalla kärry vetää tällöin köyttä.\n\nVastauslaatikkoon tulee kohdan b) kitkavoima.",
       "kind": [
         "data",
         "model",

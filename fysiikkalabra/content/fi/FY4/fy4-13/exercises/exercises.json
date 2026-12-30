@@ -89,7 +89,7 @@
     {
       "id": "fy4-13-L1-08",
       "level": 1,
-      "text": "Kärry on kitkattomalla pöydällä ja sidottu langalla väkipyörän yli punnukseen, joka laskee. Kärrystä piirretään voimakuvio. Mikä väite on oikein, kun tarkastellaan kärryyn pöydän suunnassa vaikuttavia voimia?",
+      "text": "Kärry on kitkattomalla pöydällä ja sidottu langalla väkipyörän yli punnukseen, joka laskee. Kärrystä piirretään voimakuvio. Mitkä voimat vaikuttavat kärryyn pöydän suunnassa?",
       "kind": [
         "concept"
       ],
@@ -245,7 +245,7 @@
     {
       "id": "fy4-13-L2-07",
       "level": 2,
-      "text": "Kitkattomalla pöydällä on kärry, jonka massa on $2{,}0\\,\\text{kg}$. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa on $0{,}50\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja ilmanvastus jätetään huomiotta.\n\nOppilaan ratkaisu: ”Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Punnukselle $m_2 g - T = m_2 a$. Sijoitin ensimmäisen jälkimmäiseen: $m_2 g - m_1 a = m_2 a$. Siitä ratkaisin $a = \\dfrac{m_2 g}{m_1} = 2{,}5\\,\\text{m/s}^2$.”\n\nEtsi virhe oppilaan ratkaisusta ja laske oikea kiihtyvyys. Piirrä myös kummankin kappaleen voimakuvio.\n\nVastauslaatikkoon tulee oikea kiihtyvyys.",
+      "text": "Kitkattomalla pöydällä on kärry, jonka massa on $2{,}0\\,\\text{kg}$. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa on $0{,}50\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja ilmanvastus jätetään huomiotta.\n\nOppilaan ratkaisu: ”Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Punnukselle $m_2 g - T = m_2 a$. Sijoitin ensimmäisen jälkimmäiseen: $m_2 g - m_1 a = m_2 a$. Siitä ratkaisin $a = \\dfrac{m_2 g}{m_1} = 2{,}5\\,\\text{m/s}^2$.”\n\nEtsi virhe opiskelijan ratkaisusta ja laske oikea kiihtyvyys. Piirrä myös kummankin kappaleen voimakuvio.\n\nVastauslaatikkoon tulee oikea kiihtyvyys.",
       "kind": [
         "error"
       ],
@@ -396,7 +396,7 @@
     {
       "id": "fy4-13-L3-05",
       "level": 3,
-      "text": "Kitkattomalla radalla on kärry, jonka massa $m_1$ on tuntematon. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa $m_2$ vaihtelee. Kärry päästetään liikkeelle levosta, ja mitataan aika $t$, jonka punnus laskeutuu matkan $0{,}80\\,\\text{m}$ lattiaan asti. Taulukossa on esimerkkiaineisto mittauksista.\n\na) Laske jokaisesta mittauksesta punnuksen kiihtyvyys. Johda kummankin kappaleen liikeyhtälöistä kaava, jolla kärryn massa lasketaan massasta $m_2$ ja kiihtyvyydestä $a$.\n\nb) Määritä kärryn massa jokaisesta mittauksesta ja laske niiden keskiarvo.\n\nc) Punnus, jonka massa on $0{,}200\\,\\text{kg}$, osuu lattiaan; rata on riittävän pitkä, joten kärry ei osu väkipyörään. Mitä kärrylle tapahtuu sen jälkeen? Perustele ja laske kärryn nopeus hetkellä, jolla punnus osuu lattiaan.\n\nVastauslaatikkoon tulee kohdan b) kärryn massan keskiarvo.",
+      "text": "Kitkattomalla radalla on kärry, jonka massa $m_1$ on tuntematon. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa $m_2$ vaihtelee. Kärry päästetään liikkeelle levosta, ja mitataan aika $t$, jonka punnus laskeutuu matkan $0{,}80\\,\\text{m}$ lattiaan asti. Taulukossa on esimerkkiaineisto mittauksista.\n\na) Laske jokaisesta mittauksesta punnuksen kiihtyvyys. Johda kummankin kappaleen liikeyhtälöistä kaava, jolla kärryn massa lasketaan massasta $m_2$ ja kiihtyvyydestä $a$.\n\nb) Määritä kärryn massa jokaisesta mittauksesta ja laske niiden keskiarvo.\n\nc) Punnus, jonka massa on $0{,}200\\,\\text{kg}$, osuu lattiaan; rata on riittävän pitkä, joten kärry ei osu väkipyörään. Mitä kärrylle tapahtuu sen jälkeen? Perustele ja laske kärryn nopeus hetkellä, jolloin punnus osuu lattiaan.\n\nVastauslaatikkoon tulee kohdan b) kärryn massan keskiarvo.",
       "kind": [
         "data",
         "model",

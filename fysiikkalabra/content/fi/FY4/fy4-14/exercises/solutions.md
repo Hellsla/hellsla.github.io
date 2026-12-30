@@ -223,9 +223,9 @@ a alas
 **Mallivastaus:** Hiekkapallo saavuttaa suuremman rajanopeuden. Sen paino on suurempi, joten ilmanvastuksen täytyy kasvaa suuremmaksi ennen kuin se kumoaa painon. Ilmanvastus kasvaa vasta nopeuden kasvaessa, joten raskaamman pallon on kiihdyttävä suurempaan nopeuteen. Tyhjä pallo tasaantuu pienemmällä nopeudella, koska sen paino on pienempi. Väite, että kaikki kappaleet putoavat samalla tavalla, pätee vain ilman ilmanvastusta. Ilmassa painon ero näkyy rajanopeudessa.
 
 ## fy4-14-L1-08
-**Annettu:** $m = 60{,}0\,\text{kg}$, ilmanvastus $F_\text{v} = 1500\,\text{N}$, hyppääjä liikkuu alas; oppilaan tulos $2089\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** kokonaisvoiman suuruus $\Sigma F$ yksikössä $\text{N}$ ja oppilaan virhe
-**Periaate:** Kokonaisvoima on kappaleeseen vaikuttavien voimien summa, ja sen suunta on kiihtyvyyden suunta, ei liikkeen suunta. Ilmanvastus osoittaa nopeutta vastaan eli ylös, vaikka hyppääjä liikkuu alas. Oppilas lisäsi ilmanvastuksen painoon, ikään kuin se osoittaisi alas liikkeen mukana.
+**Annettu:** $m = 60{,}0\,\text{kg}$, ilmanvastus $F_\text{v} = 1500\,\text{N}$, hyppääjä liikkuu alas; opiskelijan tulos $2089\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** kokonaisvoiman suuruus $\Sigma F$ yksikössä $\text{N}$ ja opiskelijan virhe
+**Periaate:** Kokonaisvoima on kappaleeseen vaikuttavien voimien summa, ja sen suunta on kiihtyvyyden suunta, ei liikkeen suunta. Ilmanvastus osoittaa nopeutta vastaan eli ylös, vaikka hyppääjä liikkuu alas. Opiskelija lisäsi ilmanvastuksen painoon, ikään kuin se osoittaisi alas liikkeen mukana.
 **Voimakuvio:** Hyppääjä varjoineen suorakulmiona, positiivinen suunta alas. Paino $\overline{G}$ keskipisteestä alas ja ilmanvastus $\overline{F}_\text{v}$ yläpinnasta ylös, painoa pidempänä. Nopeus alas merkitään erikseen kuvion viereen.
 ```voimakuvio
 G 588,6
@@ -313,7 +313,7 @@ a 0
 **Muunnokset:** $m = 0{,}0140\,\text{g} = 1{,}40 \cdot 10^{-5}\,\text{kg}$ ja $h = 1{,}50\,\text{km} = 1500\,\text{m}$
 **Sijoitus:** a) $F_\text{v} = 1{,}40 \cdot 10^{-5}\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 1{,}373 \cdot 10^{-4}\,\text{N}$. b) $v = \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1500\,\text{m}} = \sqrt{29430\,\text{m}^2/\text{s}^2} = 171{,}55\,\text{m/s}$
 **Vastaus:** a) $1{,}37 \cdot 10^{-4}\,\text{N}$ ylöspäin. b) $172\,\text{m/s}$, kolme merkitsevää numeroa kuten korkeudessa $1{,}50\,\text{km}$. c) Ilman ilmanvastusta nopeus olisi noin $620\,\text{km/h}$, yli $20$-kertainen todelliseen $8{,}0\,\text{m/s}$ nähden, ja pisara olisi vaarallinen. Pisaran pudotessa ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on painon suuruinen. Silloin kokonaisvoima on nolla ja nopeus pysyy vakiona. Pisaran paino on vain noin $1{,}4 \cdot 10^{-4}\,\text{N}$, joten pieni ilmanvastus riittää kumoamaan sen jo pienellä nopeudella.
-**Järkevyys:** Kiihtyvyydellä $g$ pisara saavuttaisi nopeuden $8{,}0\,\text{m/s}$ ajassa $$\begin{aligned} &8{,}0\,\text{m/s} : 9{,}81\,\text{m/s}^2 \\ &= 0{,}82\,\text{s} \end{aligned}$$, jossa se putoaa vain muutaman metrin, vaikka matkaa on $1500\,\text{m}$. Todellisuudessa ilmanvastus rajoittaa nopeuden jo heti alussa, joten pisara kulkee lähes koko matkan vakionopeudella ja putoaminen kestää noin $190\,\text{s}$. Tulos $171{,}55\,\text{m/s}$ on suuruusluokaltaan oikea, sillä $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
+**Järkevyys:** Kiihtyvyydellä $g$ pisara saavuttaisi nopeuden $8{,}0\,\text{m/s}$ ajassa $$\begin{aligned} &8{,}0\,\text{m/s} : 9{,}81\,\text{m/s}^2 \\ &= 0{,}82\,\text{s} \end{aligned}$$, ja siinä ajassa se putoaisi vain muutaman metrin, vaikka matkaa on $1500\,\text{m}$. Todellisuudessa ilmanvastus rajoittaa nopeuden jo heti alussa, joten pisara kulkee lähes koko matkan vakionopeudella ja putoaminen kestää noin $190\,\text{s}$. Tulos $171{,}55\,\text{m/s}$ on suuruusluokaltaan oikea, sillä $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
 
 ## fy4-14-L1-09
 **Kysytty:** mitkä viidestä väitteestä ylös heitetystä ja korkealta pudotetusta lentopallosta ovat tosia.

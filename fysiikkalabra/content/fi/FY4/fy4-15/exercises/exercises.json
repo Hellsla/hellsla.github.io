@@ -230,7 +230,7 @@
       "id": "fy4-15-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas laski tuulivoimalan sähkötehon ja sai oudon pienen tuloksen. Hänen ratkaisunsa on tässä.\n\n”Roottorin halkaisija on $60\\,\\text{m}$, tuulen nopeus $7{,}0\\,\\text{m/s}$, ilman tiheys $1{,}25\\,\\text{kg/m}^3$ ja hyötysuhde $0{,}40$. Pinta-ala on $A = \\pi r^2 = 2827\\,\\text{m}^2$ ja teho $P = \\tfrac{1}{2}\\eta\\rho A v$ $= 0{,}5 \\cdot 0{,}40 \\cdot 1{,}25 \\cdot 2827 \\cdot 7{,}0$ $= 4948\\,\\text{W}$ $\\approx 4{,}9\\,\\text{kW}$.”\n\nSelitä, mikä oppilaan kaavassa on virhe, ja laske voimalan oikea sähköteho. Vastauskenttään tulee oikea teho kilowatteina.",
+      "text": "Opiskelija laski tuulivoimalan sähkötehon ja sai oudon pienen tuloksen. Hänen ratkaisunsa on tässä.\n\n”Roottorin halkaisija on $60\\,\\text{m}$, tuulen nopeus $7{,}0\\,\\text{m/s}$, ilman tiheys $1{,}25\\,\\text{kg/m}^3$ ja hyötysuhde $0{,}40$. Pinta-ala on $A = \\pi r^2 = 2827\\,\\text{m}^2$ ja teho $P = \\tfrac{1}{2}\\eta\\rho A v$ $= 0{,}5 \\cdot 0{,}40 \\cdot 1{,}25 \\cdot 2827 \\cdot 7{,}0$ $= 4948\\,\\text{W}$ $\\approx 4{,}9\\,\\text{kW}$.”\n\nSelitä, mikä opiskelijan kaavassa on virhe, ja laske voimalan oikea sähköteho. Vastauskenttään tulee oikea teho kilowatteina.",
       "kind": [
         "error"
       ],
@@ -295,7 +295,7 @@
         {"value": 2.37, "feedback": "Tämä on kuutiomallin antama suhde. Ensin kysyttiin kuvaajasta luettujen tehojen suhdetta."},
         {"value": 1.333, "feedback": "Tämä on tuulennopeuksien suhde. Lue kuvaajasta tehot ja vertaa niitä."},
         {"value": 0.6213, "feedback": "Kysyttiin, kuinka moninkertaiseksi teho kasvaa. Vertaa tehoja suoraan toisiinsa, älä niiden erotusta. Kun teho kasvaa, suhteen pitää olla suurempi kuin 1."},
-        {"value": 620, "feedback": "Laskit erotuksen. Kysyttiin, kuinka monta kertaa suuremmaksi teho kasvaa."}
+        {"value": 620, "feedback": "Laskit erotuksen. Kysyttiin, kuinka moninkertaiseksi teho kasvaa."}
       ]
     },
     {
