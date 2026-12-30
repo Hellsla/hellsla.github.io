@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 369bce76b40bc4f6
+CONTENT-HASH: c2c27b189c1a2fda
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] exercises.json level2[4] — "Anna kohdan a tulos" while other tasks of the set keep "Anna b)-kohdan tulos" — use one form in the set.
 
 ## Checked
-- Delta only: own 390 px element capture of the rebuilt preview, opened solution "Järkevyys" (comma removed before "kuin"): correct, wraps cleanly.
-- No KaTeX or page errors, page width 390 px; unchanged cards not opened.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: all changed Finnish rows of this part read in the diff; captures opened: contact-2, stage-exercises-390-1.

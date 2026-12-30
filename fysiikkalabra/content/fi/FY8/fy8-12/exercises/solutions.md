@@ -198,7 +198,7 @@ $$\begin{aligned}
 
 **Vastaus:** $71\,\text{mm}$, kaksi merkitsevää numeroa kuten puoliintumispaksuuksissa.
 
-**Järkevyys:** Betonin puoliintumispaksuus on noin seitsemän kertaa niin suuri kuin lyijyn, joten betonikerroksen on oltava noin seitsemän kertaa niin paksu kuin lyijykerroksen: $7 \cdot 10\,\text{mm} = 70\,\text{mm}$. Lyijy on siis samanpaksuisena tehokkaampi suoja, mutta betoni on usein käytännöllisempi rakennusmateriaali, vaikka sitä tarvitaan paksumpi kerros.
+**Järkevyys:** Betonin puoliintumispaksuus on noin seitsemän kertaa niin suuri kuin lyijyn, joten betonikerroksen on oltava noin seitsemän kertaa niin paksu kuin lyijykerros: $7 \cdot 10\,\text{mm} = 70\,\text{mm}$. Lyijy on siis samanpaksuisena tehokkaampi suoja, mutta betoni on usein käytännöllisempi rakennusmateriaali, vaikka sitä tarvitaan paksumpi kerros.
 
 ## fy8-12-L3-01
 **Annettu:** alfahiukkasen energia $E_\alpha = 5{,}49\,\text{MeV}$ ja matka $s_\alpha = 4{,}1\,\text{cm}$; beetahiukkasen energia $E_\beta = 1{,}0\,\text{MeV}$ ja matka $s_\beta = 3{,}6\,\text{m}$; ioniparin energia $W = 34\,\text{eV}$

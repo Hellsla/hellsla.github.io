@@ -157,7 +157,7 @@
       "id": "fy8-16-L2-05",
       "level": 2,
       "core": true,
-      "text": "Tähtitieteilijä on mitannut yhdeksän galaksin etäisyyden $d$ ja etääntymisnopeuden $v$. Tulokset ovat taulukossa.\n\na) Piirrä $(d, v)$-kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue Hubblen vakio $H_0$ suoran kulmakertoimesta. Anna vastaus yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$.\n\nb) Pisteet eivät ole täsmälleen suoralla. Mikä piste poikkeaa suorasta suhteellisesti eniten, ja mistä poikkeama voi johtua?\n\nAnna kohdan a tulos vastauskenttään.",
+      "text": "Tähtitieteilijä on mitannut yhdeksän galaksin etäisyyden $d$ ja etääntymisnopeuden $v$. Tulokset ovat taulukossa.\n\na) Piirrä $(d, v)$-kuvaaja ja sovita pisteisiin origon kautta kulkeva suora. Lue Hubblen vakio $H_0$ suoran kulmakertoimesta. Anna vastaus yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$.\n\nb) Pisteet eivät ole täsmälleen suoralla. Mikä piste poikkeaa suorasta suhteellisesti eniten, ja mistä poikkeama voi johtua?\n\nAnna a)-kohdan tulos vastauskenttään.",
       "kind": [
         "data",
         "graph"
