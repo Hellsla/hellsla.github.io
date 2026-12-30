@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6262a867dc8beec6
+CONTENT-HASH: 9670a91353240a19
 
 ## Blocking
 
 ## Polish
+- [Minor] inquiry.json, safety line: "other" comes before the only allowed source is named. Suggestion: "Use no radioactive source other than potassium chloride."
 
 ## Checked
-- batch delta review: all eight fy8-12 figure captures at 390 px, sim-390, fig-row-1280 (reworded ionising sentence beside figure); changed wording judged from the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the opened optional activity with model answer and self-assessment at 390 px, captured from preview/ into the scratchpad; changed wording, numbers and criteria render correctly, natural language, nothing clipped.

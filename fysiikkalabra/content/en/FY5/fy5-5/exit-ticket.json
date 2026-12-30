@@ -6,5 +6,9 @@
   {
     "q": "Why do a heavy and a light stone fall in a vacuum with the same acceleration, although a greater gravitational force acts on the heavier one?",
     "a": "The gravitational force $F = \\gamma \\tfrac{Mm}{R^2}$ is directly proportional to the mass $m$ of the stone, but the inertia of the stone also grows with its mass. The acceleration $a = \\tfrac{F}{m} = \\gamma \\tfrac{M}{R^2} = g$ therefore does not depend on the mass of the stone."
+  },
+  {
+    "q": "A jumper of mass $70\\,\\text{kg}$ is in the air above a trampoline. With how large a force does the jumper pull the Earth, and how large an acceleration does this force give the Earth? The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$. Air resistance is ignored.",
+    "a": "By Newton's third law the jumper pulls the Earth with a force as large as the force with which the Earth pulls the jumper: $F = mg \\approx 0.69\\,\\text{kN}$. The acceleration of the Earth is $a = F : M \\approx 1.2 \\cdot 10^{-22}\\,\\text{m/s}^2$. The jumper's acceleration $9.81\\,\\text{m/s}^2$ is much larger because the jumper's mass is much smaller."
   }
 ]

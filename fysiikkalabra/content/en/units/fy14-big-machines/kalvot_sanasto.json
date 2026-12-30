@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["neutral-beam"], ["superconducting"], ["summit"]],
+  "why": [["tokamak"]],
+  "problems": [["plasma"], ["density"], ["temperature"]],
+  "p1": [["plasma-current"], ["resistance"], ["ohmic-heating", "left3"]],
+  "heating": [["neutral-beam"], ["radio-wave-heating", "g1"]],
+  "neutral": [["neutral-beam"], ["confinement"]],
+  "magnets": [["coil"], ["resistance"], ["superconductor", "g1"]],
+  "p2": [["oil-crisis"]],
+  "budget": [["oil-crisis"]],
+  "machines": [["tokamak"]],
+  "size": [["major-radius"], ["minor-radius"], ["confinement-time"]],
+  "beam-ex": [["neutral-beam"], ["kinetic-energy"], ["deuterium"]],
+  "beam-sol": [["kinetic-energy"]],
+  "geneva": [["summit"]],
+  "easier": [["summit"]],
+  "news-err": [["claim"], ["density", "left3"], ["confinement-time"]]
+}}

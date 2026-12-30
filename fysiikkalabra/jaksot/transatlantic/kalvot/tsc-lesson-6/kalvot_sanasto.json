@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["mission-project"]],
+  "question": [],
+  "problem": [["user-person"], ["user-need"], ["research-question", "g1"]],
+  "abc": [],
+  "variables": [["independent-variable"], ["dependent-variable"], ["controlled-variable"], ["fair-test"]],
+  "hypothesis": [["hypothesis"], ["thermal-power", "g1"]],
+  "scope": [["run-test"], ["setting"], ["repeat-run"]],
+  "count": [["repeat-run"], ["run-test", "g1"]],
+  "big": [["user-need", "g1"]],
+  "shrink": [["model"], ["user-person"], ["user-need"]],
+  "choose": [["mission-project"]],
+  "safety": [],
+  "proposal": [["proposal"]],
+  "review": [],
+  "check": [["independent-variable"], ["dependent-variable"], ["controlled-variable"]],
+  "log": [["research-question"], ["mission-project"]]
+}}

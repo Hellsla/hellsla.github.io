@@ -1,8 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: 4723ddb10982531b
+CONTENT-HASH: 5a5271479f39b41e
 
 ## Blocking
-None.
+(none)
 
 ## Polish
 - k7 a: "Wienin siirtymälain mukainen suora" names the model in an Osa 3 task (exam guidelines). Ask for a graph that gives a straight line and let the student choose the model.
@@ -14,4 +14,4 @@ None.
 - k5 b: the conclusion detail expects the remark about orders 2 and 3 differing by more than the reading uncertainties, which the task does not ask; mark it as optional.
 
 ## Checked
-Full exam read: structure and points (10 MC, 2 of 4, 1 of 2; rubric sums), terms explained where first used without giving answers (apart from the note on k3 b), distractors and common mistakes real, parts of rising demand, observable rubric, complete worked solutions in clear Finnish, workload fits 120 min, varied competencies. Task figures k1 d and k4 a seen at 360 px: legible, decimal commas, needed for the answer and not giving it away.
+Delta review of work item 117.4 only: tasks 1 b (long coil) and 1 h (Snell): distractors recomputed, each a real error explained in the solution; level fits Part 1; captures 1 and 2. Changed skill tags and common-mistake list read in the Finnish diff. Changed fi-easy text read in the diff; captures of this language not viewed except where noted. Unchanged content carries the earlier reading.

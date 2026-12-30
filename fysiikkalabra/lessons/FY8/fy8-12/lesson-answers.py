@@ -142,5 +142,11 @@ a["check2-quarter"] = 2 * CHK_D                                 # 200 pulses/min
 # ---------------------------------------------------------------- exit ticket
 a["exit-vis"] = h * c / 500e-9 / e                              # 2,5 eV green light: not ionising
 
+# ---------------------------------------------------------------- optional experiment koe-kcl (inquiry, example data)
+counts = {"tausta": 98, "nacl": 101, "kcl": 312, "paperi": 297, "alumiini": 108}   # pulses in 5 min
+for name, n in counts.items():
+    a[f"kcl-{name}-rate"] = n / 5                               # 19,6 / 20,2 / 62,4 / 59,4 / 21,6 per min
+    if name != "tausta": a[f"kcl-{name}-net"] = (n - counts["tausta"]) / 5   # 0,6 / 42,8 / 39,8 / 2,0
+
 if __name__ == "__main__":
     print(json.dumps({k: (round(v, 6) if isinstance(v, float) and abs(v) > 1e-3 else v) for k, v in a.items()}))

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9f756992b8c03e55
+CONTENT-HASH: fee568dc4255067c
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: 9f756992b8c03e55
 - none
 
 ## Checked
-- Delta: open-ennusta-1280, stage-tutki-390-2 (experiments and tables intact).
-- The new feedback openings ("Mallissa käy toisin / juuri näin"), the longer conclusion prompt and the figure descriptions read in the diff (feedback not shown in the captures): clear and consistent.
+- Delta review: new exit-ticket item 3 only, with its answer opened, in fy5-5-open-exit-1280; the equations render, the decimal mark is right, nothing is clipped, the wording reads naturally.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

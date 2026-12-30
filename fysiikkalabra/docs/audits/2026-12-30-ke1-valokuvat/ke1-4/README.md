@@ -1,0 +1,19 @@
+# ke1-4 Jaksollinen järjestelmä: valokuvaehdokkaat
+
+Ehdokkaita lukujen kirjoittajille (työjono 121.4). Opettaja hyväksyy kuvat ennen julkaisua. Lisenssi ja tekijä on luettu tiedoston omalta lähdesivulta 30.12.2026. Kaikki kuvat on lisäksi pienennetty enintään 1440 px:n levyisiksi tai korkuisiksi, jos lähde oli suurempi. CC BY- ja BY-SA-kuvissa mainitaan tekijä, lisenssi ja tehdyt muutokset; muokattu BY-SA-kuva pysyy samalla lisenssillä.
+
+Yleiskuva: `kooste.webp`.
+
+| Tiedosto | Mitä näkyy | Suunnitelman kohta | Tekijä | Lisenssi | Lähde | Muutokset |
+|---|---|---|---|---|---|---|
+| `natrium-oljyssa.webp` | Harmaita, särmikkäitä natriumkappaleita öljyssä lasipurkissa, jossa on musta teipattu kansi. Lähde: natriumia mineraaliöljyssä. | Valokuva 1: natrium öljyssä | Justin Urgitis | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) | [sivu](https://commons.wikimedia.org/wiki/File:Chunks_of_sodium_metal_in_mineral_oil.jpg) | muunnettu WebP:ksi |
+| `kloorikaasu-pullo.webp` | Suljettu lasipullo, jossa on vaalean kellanvihreää kaasua. Väri on heikko. Lähde: kloorikaasua pullossa. | Valokuva 2: kloori suljetussa astiassa | W. Oelen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [sivu](https://commons.wikimedia.org/wiki/File:Chlorine_in_bottle.jpg) | rajattu ylä- ja alareunasta; muunnettu WebP:ksi |
+| `bromi-ampulli.webp` | Suljettu lasiampulli akryylikuutiossa: tummaa nestettä pohjalla, oranssinruskeaa höyryä yläpuolella, merkintä 35 Br. Lähde: bromi, puhtaus 99,8 %, noin 2 g. | Valokuva 2: bromi (vaihtoehto kloorille) | Alchemist-hp (pse-mendelejew.de) | [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/) | [sivu](https://commons.wikimedia.org/wiki/File:Bromine_vial_in_acrylic_cube.jpg) | muunnettu WebP:ksi |
+| `jalokaasuputket.webp` | Viisi hehkuvaa purkausputkea, muotoiltu merkeiksi He, Ne, Ar, Kr ja Xe mustalla taustalla. Värit: He vaalean oranssinpunertava, Ne punaoranssi, Ar violetti, Kr vaalea, Xe sinertävänvalkoinen. Kuvan värit ovat valokuvan värejä, eivät spektrimittaus. | Valokuva 3: hehkuvat jalokaasuputket | Pslawinski | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) | [1](https://commons.wikimedia.org/wiki/File:HeTube.jpg) [2](https://commons.wikimedia.org/wiki/File:NeTube.jpg) [3](https://commons.wikimedia.org/wiki/File:ArTube.jpg) [4](https://commons.wikimedia.org/wiki/File:KrTube.jpg) [5](https://commons.wikimedia.org/wiki/File:XeTube.jpg) | viisi erillistä kuvaa koottu 3 + 2 -ruudukoksi mustalle pohjalle; muunnettu WebP:ksi; koosteella sama lisenssi CC BY-SA 2.5 |
+| `rikki.webp` | Keltaisia rikkikiteitä kivialustalla (näyte 4,8 × 3,5 × 3 cm, El Desierton kaivos, Bolivia). | Valokuva 4: rikki | Ivar Leidus | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [sivu](https://commons.wikimedia.org/wiki/File:Sulfur_-_El_Desierto_mine,_San_Pablo_de_Napa,_Daniel_Campos_Province,_Potos%C3%AD,_Bolivia.jpg) | muunnettu WebP:ksi |
+| `pii.webp` | Tumma, metallinkiiltävä, särmikäs piikappale vaalealla pohjalla (2 × 2 cm, erittäin puhdasta piitä). | Valokuva 4: pii | Jurii | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [sivu](https://commons.wikimedia.org/wiki/File:Silicon.jpg) | muunnettu WebP:ksi |
+| `kupari.webp` | Punertavanruskea, nystyräinen kappale luonnonkuparia (noin 4 cm). | Valokuva 4: kupari | Jonathan Zander (Digon3), muokkaus Materialscientist | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) | [sivu](https://commons.wikimedia.org/wiki/File:NatCopper.jpg) | muunnettu WebP:ksi |
+
+## Huomioita
+- Kuvat 4 (rikki, pii, kupari) ovat kolme erillistä kuvaa, koska lisenssit eroavat; sivulla ne voi asettaa vierekkäin.
+- Natrium, kloori ja bromi näkyvät vain valokuvina suljetuissa tai säilytysastioissa. Kuvista ei kirjoiteta toimintaohjetta.

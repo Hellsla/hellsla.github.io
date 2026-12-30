@@ -6,7 +6,7 @@
   "erikoistapaukset": [["amount-of-substance"]],
   "simulaatio": [],
   "kone": [["heat-engine"], ["work"], ["efficiency", "left4"], ["internal-energy", "left3"]],
-  "tunnista": [],
+  "tunnista": [["pressure"], ["amount-of-substance"]],
   "virhe-ylipaine": [["total-pressure", "left2"], ["gauge-pressure", "left3"], ["atmospheric-pressure", "left2"]],
   "virhe-celsius": [["pressure"], ["temperature", "left2"]],
   "virhe-imu": [["atmospheric-pressure", "left2"]],
@@ -14,5 +14,5 @@
   "ratk": [["atmospheric-pressure", "left1"]],
   "pumppu": [["work", "left2"], ["internal-energy", "left4"], ["temperature", "left4"]],
   "pato": [["pressure", "left2"]],
-  "kooste": []
+  "kooste": [["pressure", "left1.1"], ["total-pressure", "left1.2"], ["efficiency", "left1.5"]]
 }}

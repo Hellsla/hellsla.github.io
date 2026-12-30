@@ -217,7 +217,12 @@ li{margin:.4rem 0}
 .fig-tex{font-size:.85em;line-height:1.25;color:inherit;white-space:nowrap}.fig-tex .katex{font-size:1.1em}
 .fig-tex[style*="font-size"] .katex{font-size:1em}   /* a figlib label (scripts/figlib.py) is exactly as large as the font-size its box sets */
 article svg{max-width:100%;height:auto;background:transparent;padding:.4rem;border:1px solid transparent}   /* the page's own colour behind a drawn figure (the .4 rem padding and a 1 px transparent border stay, so the figure's box is what it was: a label may overhang the drawing by a few px and check_layout measures it against the figure's box); a label's white patch (figlib bg) takes it too: */
-article svg .fig-tex span[style*="background"]{background:var(--bg)!important}   /* no frame (border, rounding, padding) round a drawn figure (teacher 2026-12-05, work queue 52.1) */
+article svg .fig-tex span[style*="background"]{background:var(--paper,var(--bg))!important}   /* no frame (border, rounding, padding) round a drawn figure (teacher 2026-12-05, work queue 52.1) */
+/* a label's patch is the colour of what is behind the figure (K18, 117.3): a white card or a tinted step hands its colour down */
+.task-card,.core-card,.example-task,details.level,details.opt[open],ul.choices label{--paper:var(--surface)}
+ul.choices label:hover{--paper:var(--bg-tint)}ul.choices label:has(input:checked){--paper:var(--accent-soft)}
+.sol-step[data-step=järkevyys]{--paper:color-mix(in srgb,var(--fig-sand-light) 35%,var(--surface))}
+details.solution .steps,.reveal-body .steps,.rubric-part,.exp-setup,article svg:has(> image){--paper:var(--bg)}
 article svg:has(> image){padding:0;background:var(--bg);overflow:hidden}
 article svg:has(> image):not(.fig-hero){overflow:visible}   /* 2026-12-07 (layout run 47726569135): the picture is cut on its own element below, not the whole svg, so a label near the figure's edge is no longer clipped (fy3-15 "=100 MW") */   /* a raster picture fills the card to its edge: no white gap between the cream picture and the frame (teacher 2026-12-04); native line drawings keep their white card */
 article svg:has(> image):not(.fig-hero)>image{clip-path:inset(3% 1.5%)}   /* a raster figure carries a drawn 3-4 px edge and rounded corners in the picture itself: the svg's outer 3 % (top, bottom) and 1.5 % (sides) is cut away (not a transform: check_layout measures the picture inside its figure; work queue 52.1) */

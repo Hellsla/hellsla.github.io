@@ -266,6 +266,24 @@
       ]
     },
     {
+      "id": "koe-kcl",
+      "stage": "tutki",
+      "type": "interpret",
+      "optional": true,
+      "title": "Mittaa suolan säteilyä",
+      "text": "**Turvallisuus:** Älä käytä muita radioaktiivisia lähteitä. Kaliumkloridi säteilee heikosti luonnostaan. Älä maista sitä, ja pese kädet lopuksi. Älä koske mittarin mittausikkunaan, koska se on hyvin ohut ja rikkoutuu helposti.\n\n**Välineet:** Geiger-mittari, jossa on ohut mittausikkuna ja pulssilaskuri, $10\\,\\text{g}$ kaliumkloridia (KCl) ja $10\\,\\text{g}$ ruokasuolaa (NaCl) matalissa astioissa, paperiarkki, noin $3\\,\\text{mm}$:n alumiinilevy, statiivi ja sekuntikello. Mittauksiin kuluu noin $30$ minuuttia.\n\n**Tehtävä:** Millaista säteilyä kaliumkloridi lähettää?\n\n1. Kiinnitä mittari statiiviin niin, että ikkuna on noin $1\\,\\text{cm}$ astian yläpuolella. Pidä etäisyys samana.\n2. Mittaa taustasäteily ilman näytettä $5$ minuuttia. Kirjaa pulssien määrä.\n3. Mittaa samalla tavalla ruokasuola ja kaliumkloridi.\n4. Aseta KCl:n ja ikkunan väliin paperi ja mittaa. Vaihda paperin tilalle alumiinilevy ja mittaa.\n5. Vähennä jokaisesta tuloksesta tausta ja laske pulssit minuutissa.\n6. Päättele, mitä säteilyä KCl lähettää.\n\n**Kirjaa:** näyte, suoja, pulssit $5$ minuutissa.",
+      "question": {
+        "type": "explain",
+        "prompt": "Kirjoita johtopäätöksesi.",
+        "model": "Kaliumissa on luonnostaan vähän radioaktiivista isotooppia ${}^{40}\\text{K}$, joka lähettää enimmäkseen beetasäteilyä.\n\nEsimerkkiaineisto:\n\n| näyte ja suoja | pulssit $5$ min | pulssit/min | ilman taustaa (1/min) |\n|---|---|---|---|\n| tausta | $98$ | $19{,}6$ | – |\n| NaCl | $101$ | $20{,}2$ | $0{,}6$ |\n| KCl | $312$ | $62{,}4$ | $42{,}8$ |\n| KCl ja paperi | $297$ | $59{,}4$ | $39{,}8$ |\n| KCl ja alumiini | $108$ | $21{,}6$ | $2{,}0$ |\n\nRuokasuola ei erotu taustasta. KCl säteilee, paperi ei pysäytä säteilyä mutta $3\\,\\text{mm}$ alumiinia pysäyttää melkein kaiken. Säteily on siis enimmäkseen beetasäteilyä. Pieni jäännös sopii satunnaisvaihteluun ja ${}^{40}\\text{K}$:n gammasäteilyyn.\n\n**Jos tulos on väärä**\n\n- Radioaktiivinen hajoaminen on satunnaista, joten lyhyen mittauksen tulos vaihtelee. Mittaa pidempään.\n- Etäisyys tai suolan määrä muuttui mittausten välillä.\n- Mittarin ikkunassa on suojus, joka pysäyttää beetasäteilyn. Kysy opettajalta, saako sen poistaa.\n- Lähellä on muu säteilylähde, tai mittari ei sovellu beetasäteilyn mittaamiseen (esimerkiksi annosnopeusmittari).",
+        "criteria": [
+          "Vähensin taustan jokaisesta tuloksesta.",
+          "Vertasin kaliumkloridia ruokasuolaan.",
+          "Päättelin paperin ja alumiinin tuloksista, mitä säteilyä KCl lähettää."
+        ]
+      }
+    },
+    {
       "id": "teoria-osa",
       "stage": "selita",
       "type": "theory",

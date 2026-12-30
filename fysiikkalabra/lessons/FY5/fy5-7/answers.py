@@ -34,4 +34,5 @@ a["fy5-7-L3-04"] = (1 / T_ex - 1 / T_rest) / (1 / T_rest) * 100   # pulse 72,58 
 D_fit, A_fit, T_fit = (46.0 + 34.0) / 2, (46.0 - 34.0) / 2, 1.6   # table: D = 40,0 cm, A = 6,0 cm, T = 1,6 s
 a["fy5-7-L3-05"] = D_fit + A_fit * math.sin(2 * pi * 5.0 / T_fit)  # t = 5,0 s = 3,125 periods: 40,0 + 6,0 · sin 45° = 44,24 cm
 assert abs(3 * 0.60 - 2 * 0.90) < 1e-12 and all(abs(k * 0.60 - m * 0.90) > 1e-9 for k in (1, 2) for m in (1,))
+a["fy5-7-L3-06"] = 4.0 * math.cos(2 * pi * 0.50 / 1.2)       # released at x = +A: x = A cos(2πt/T) = 4,0 · cos(5π/6) = -3,46 cm
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

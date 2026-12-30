@@ -32,7 +32,7 @@
         },
         {
           "text": "$6.022 \\cdot 10^{23}\\,\\text{g/mol}$",
-          "feedback": "This is the value of the Avogadro constant, which is a number, not a mass."
+          "feedback": "This is the numerical value of the Avogadro constant, which gives the number of particles per mole, not a mass."
         }
       ],
       "kind": [
@@ -197,7 +197,7 @@
     {
       "id": "ke1-7-L2-05",
       "level": 2,
-      "text": "Blue copper sulfate is the hydrated substance $\\ce{CuSO4.5H2O}$. How many moles of water are in $12.5\\,\\text{g}$ of it?",
+      "text": "The blue substance $\\ce{CuSO4.5H2O}$ is hydrated copper(II) sulfate. How many moles of water are in $12.5\\,\\text{g}$ of it?",
       "answer": 0.25,
       "unit": "mol",
       "tolerance": 0.02,

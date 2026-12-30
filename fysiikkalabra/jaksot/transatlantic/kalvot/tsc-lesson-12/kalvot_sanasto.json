@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["iteration"], ["design-version"]],
+  "question": [["design-version"], ["evidence", "g1"]],
+  "loop": [["iteration"]],
+  "feedback": [["feedback"], ["weakness", "g1"]],
+  "list": [["user-person", "g1"]],
+  "two": [],
+  "predict": [["prediction"], ["trade-off", "g1"]],
+  "safety": [],
+  "same": [["design-version"]],
+  "change": [["mean"]],
+  "graph": [["range", "g1"]],
+  "decide": [["range"]],
+  "table": [["design-version"]],
+  "share": [["design-version"]],
+  "check": [["cause", "g1"], ["range"]],
+  "log": [["weakness"], ["range"]]
+}}

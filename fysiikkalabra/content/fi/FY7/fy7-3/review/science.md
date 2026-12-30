@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6099efd2e9f82136
+CONTENT-HASH: aab42fceb4aabe6c
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- inquiry.json:326 (`koe-maa`) — the model answer covers only the choice "vary I", although step 7 now names the distance too — add one sentence: if r is varied, tan θ is plotted against 1/r.
+- inquiry.json:326 (`koe-maa`) — "Pienellä etäisyydellä … $5\,\%$" for a 1 mm error is the value at r = 2.0 cm; with the new range it is 2 % at 5 cm — name the distance.
 
 ## Checked
-- batch delta review: the added request matches the fourth criterion, and the model answer names an assumption (no iron core, no Earth's field). The formula now stands in the measurement text with its condition (middle of a long coil) and in the theory's form; hint 1 agrees with it. Own fit: k = 2,465 mT/A, B0 = 0,035 mT, µ0 = 1,233 · 10⁻⁶ Vs/(Am). Coil ratios agree with the model answer.
+- batch delta review: step 7 and the three criteria judged. Range 2–5 cm recomputed with B_h = 14 µT and I = 2 A: θ = 55°, 44°, 36°, 30° at 2, 3, 4, 5 cm, inside the recommended 30°–60°; the long-wire formula is at most 3 % high for a 40 cm wire; a return wire at 50 cm changes the field by at most 4–10 %, as the model answer says (larger at larger r). Example data unchanged and right (13.7, 14.8, 14.5, 14.5 µT; k = 0.688 1/A). The criteria keep their content and match the task. Hash identical at the start and the end.

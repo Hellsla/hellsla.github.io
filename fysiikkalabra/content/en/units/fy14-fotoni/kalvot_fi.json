@@ -1,0 +1,409 @@
+{
+ "title": "Fotoni-käynti: modernin fysiikan kokeita",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Modernin fysiikan** työasemat",
+    "Suunnittele, mittaa, **sovita**",
+    "Epävarmuus ja **työselostus**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Lamppu ja jännitemittari",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi pieni lasiputki, lamppu ja jännitemittari voivat kertoa koko kvanttifysiikan maailmasta?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "stations",
+   "title": "Työasemat",
+   "left": [
+    {
+     "fig": "kalvo/stations",
+     "f": false
+    },
+    {
+     "p": "Opettaja sopii työasemat Fotonin kanssa; ryhmä tekee kaksi noin tunnissa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Fotoni on Helsingin yliopiston avoin fysiikan opetuslaboratorio. Välineet voivat päivänä erota: tarkista ohjaajalta."
+  },
+  {
+   "type": "ennusta",
+   "id": "p-current",
+   "title": "Kirkkaampi LED",
+   "left": [
+    {
+     "p": "Punaisen LEDin pysäytysjännitteellä virta on nolla. **Lisäät intensiteettiä. Mitä virralle tapahtuu?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Kasvaa: enemmän fotoneja"
+      },
+      {
+       "text": "Kasvaa hitaasti"
+      },
+      {
+       "text": "Pysyy nollana",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Jokaisella fotonilla on yhä sama energia $hf$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/led",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-radius",
+   "title": "Voimakkaampi kenttä",
+   "left": [
+    {
+     "p": "Elektronisuihku kulkee ympyrää. **Sama jännite, enemmän käämivirtaa: mitä ympyrälle tapahtuu?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Pienenee",
+       "right": true
+      },
+      {
+       "text": "Suurenee"
+      },
+      {
+       "text": "Pysyy samana"
+      }
+     ]
+    },
+    {
+     "p": "**A.** $r = \\frac{mv}{eB}$: voimakkaampi kenttä taivuttaa suihkua enemmän.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/em",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-photons",
+   "title": "Yksi fotoni kerrallaan",
+   "left": [
+    {
+     "p": "Valo on niin himmeää, että laitteessa on käytännössä aina enintään yksi fotoni. **Mitä laskuri näyttää kahden raon takana?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Pulsseja vain rakojen takana"
+      },
+      {
+       "text": "Samat kirkkaat ja tummat juovat",
+       "right": true
+      },
+      {
+       "text": "Sama määrä kaikkialla"
+      }
+     ]
+    },
+    {
+     "p": "**B.** Fotoni saapuu yhteen pisteeseen, mutta todennäköisyys noudattaa aaltokuviota.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/slits",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p-peak",
+   "title": "Kuumempi hehkulanka",
+   "left": [
+    {
+     "p": "Lampun jännite nousee arvosta $7$ arvoon $10\\,\\text{V}$. Lanka on volframia (sulaa $3695\\,\\text{K}$:ssa); $\\lambda_\\text{max} T = b$. **Mitä huipulle käy?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Näkyvän valon alueelle"
+      },
+      {
+       "text": "Pidemmät aallonpituudet"
+      },
+      {
+       "text": "Lyhyemmät aallonpituudet, yhä infrapunassa",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Valo näyttää valkoisemmalta, mutta suurin osa energiasta ei ole yhä näkyvää.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bulb",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "variables",
+   "title": "Mittauksen suunnittelu",
+   "left": [
+    {
+     "p": "**Tutkimuskysymys**: mitä haluat selvittää?",
+     "f": false
+    },
+    {
+     "list": [
+      "**Riippumaton** muuttuja: mitä muutat (LED)",
+      "**Riippuva** muuttuja: mitä mittaat (pysäytysjännite)",
+      "**Vakioitu** muuttuja: pidetään samana (intensiteetti)"
+     ],
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/led",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "reading",
+   "title": "Lukeman epävarmuus",
+   "left": [
+    {
+     "p": "**Digitaalinen jännitemittari näyttää $0{,}93\\,\\text{V}$. Mikä on lukeman epävarmuus?**",
+     "f": false
+    },
+    {
+     "p": "Noin puolet pienimmästä askeleesta, $0{,}005\\,\\text{V}$: $(0{,}930 \\pm 0{,}005)\\,\\text{V}$, ellei lukema heilu enemmän.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/meter",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Toistomittauksista käytetään keskiarvoa; puolet vaihteluvälistä arvioi yksittäisen lukeman hajontaa, ei keskiarvon epävarmuutta."
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Turvallisuus työasemilla",
+   "left": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    },
+    {
+     "p": "Älä pidä hehkulamppua pitkään $10\\,\\text{V}$:ssa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Korkeita jännitteitä: elektroniputki jopa 300 V, öljypisaralevyt noin 500 V sekä kaasuputket. Alfalähde pysyy laitteen sisällä."
+  },
+  {
+   "type": "teoria",
+   "id": "planck",
+   "title": "Planckin vakio suorasta",
+   "left": [
+    {
+     "math": "eU_\\text{s} = hf - W",
+     "f": false
+    },
+    {
+     "math": "U_\\text{s} = \\frac{h}{e}\\,f - \\frac{W}{e}",
+     "f": "g1"
+    },
+    {
+     "p": "Sovitetun suoran kulmakerroin on $k = \\frac{h}{e}$, joten $h = ek$.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fitplain",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "notes": "Elektronisuihku: 2U = (e/m)·B²r² on origon kautta kulkeva suora, jonka kulmakerroin on e/m."
+  },
+  {
+   "type": "esimerkki",
+   "id": "q",
+   "title": "Määritä h",
+   "left": [
+    {
+     "p": "Viisi LEDiä, $\\Delta U_\\text{s} = 0{,}02\\,\\text{V}$ (keksitty esimerkki). **Määritä Planckin vakio ja sen epävarmuus.** Kirjallisuusarvo: $6{,}626 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/data",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "sol",
+   "title": "Kulmakerroin antaa h:n",
+   "left": [
+    {
+     "math": "h = ek",
+     "f": false
+    },
+    {
+     "p": "Viiden pisteen sovitus: $k = 3{,}964 \\cdot 10^{-15}\\,\\text{V}\\cdot\\text{s}$.",
+     "f": "g1"
+    },
+    {
+     "math": "h = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 3{,}964 \\cdot 10^{-15}\\,\\text{V}\\cdot\\text{s}",
+     "f": "g2"
+    },
+    {
+     "math": "= 6{,}351 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/data",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "ratkaisu",
+   "id": "sol2",
+   "title": "Epävarmuus",
+   "left": [
+    {
+     "math": "k_\\text{max} = \\frac{(U_5 + \\Delta U_\\text{s}) - (U_1 - \\Delta U_\\text{s})}{f_5 - f_1}",
+     "f": false
+    },
+    {
+     "math": "k_\\text{min} = \\frac{(U_5 - \\Delta U_\\text{s}) - (U_1 + \\Delta U_\\text{s})}{f_5 - f_1}",
+     "f": false
+    },
+    {
+     "math": "\\Delta h = e\\,\\frac{k_\\text{max} - k_\\text{min}}{2} \\approx 0{,}25 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}",
+     "f": "g1"
+    },
+    {
+     "answer": "$h = (6{,}4 \\pm 0{,}3) \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fit",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "k_max = 4,192·10⁻¹⁵ V·s, k_min = 3,885·10⁻¹⁵ V·s. Noin 4 % kirjallisuusarvoa pienempi; yhtenevyys juuri ja juuri epävarmuuden rajalla. Epävarmuus pyöristetään ylöspäin yhteen merkitsevään numeroon."
+  },
+  {
+   "type": "pohdi",
+   "id": "mistake",
+   "title": "Epävarmuus vai virhe?",
+   "left": [
+    {
+     "p": "”Saamamme arvo $e/m$ oli $1{,}74 \\cdot 10^{11}\\,\\text{C/kg}$, $1\\,\\%$ alle kirjallisuusarvon, joten koe epäonnistui.” **Oletko samaa mieltä?**",
+     "f": false
+    },
+    {
+     "p": "En. Jokaisessa mittauksessa on epävarmuus; virheen voi löytää ja korjata.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/em",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Jo 1 mm:n virhe 4 cm:n säteessä muuttaa e/m:ää noin 5 %. Koe epäonnistuu vain, jos kirjallisuusarvo on kaukana välin x ± Δx ulkopuolella tai tapahtui virhe."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "report",
+   "title": "Työselostus",
+   "left": [
+    {
+     "fig": "kalvo/report",
+     "f": false
+    },
+    {
+     "p": "Älä väitä enempää kuin aineisto osoittaa.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

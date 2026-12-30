@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e665e54eb7580443
+CONTENT-HASH: 15aaddd92a9dd9ae
 
 ## Blocking
 None.
 
 ## Polish
-- k5 b: the aluminium tick has the copper alternative only in the detail, so a student who justified copper must infer that the tick counts.
+- 1 j: the correct option is the longest and the only one with both several heights and repeats, so it can be picked by its form.
+- 1 e: 10^3 and 10^9 do not stand for a named mistake; the solution only says they do not match.
+- Still open, not rechecked: k5 b, the aluminium tick gives the copper alternative only in the detail.
 
 ## Checked
-Mode: delta. Judged only the change since the last PASS (one sentence group in solutions.md, k2 b graph reading): "Molemmat pisteet ovat suoralla. Ensimmäinen niistä on samalla ensimmäinen mittauspiste, mutta toinen ei ole mittauspiste." The wording is natural and followable, and states outright that the first point read is also a measurement point while the second is not (the earlier polish on this is resolved). Task, rubric and answers are not touched by the diff. The k5 note is carried over, not rechecked.
+Mode: delta. Parts 1 e and 1 j, their solutions, the common-mistake line and skill fy1-8: e tests scale and order of magnitude (2.7e5, so 10^5; 10^27 is a real exponent error); j tests variable control with plausible distractors (only repeats, changing ball, changing floor) and its justification repairs each. No answer shown before the solution is opened; legible at 390 px.

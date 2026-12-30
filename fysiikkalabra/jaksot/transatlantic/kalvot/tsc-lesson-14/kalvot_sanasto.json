@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["science-fiction"], ["consequence"]],
+  "question": [["science-fiction"], ["plausible", "g1"]],
+  "planner": [["plot"], ["conflict", "g1"]],
+  "labels": [["speculation", "g1"], ["fiction", "g1"]],
+  "label": [["established-knowledge", "g1"], ["technological-possibility", "g1"]],
+  "ftl": [["speed-of-light", "g1"], ["fiction", "g1"]],
+  "plausible": [["plausible"], ["world-building", "g1"]],
+  "guess": [["delay"]],
+  "delay": [["delay"], ["speed-of-light"]],
+  "sun": [["delay"]],
+  "needs": [["plot"], ["consequence"]],
+  "robot": [["consequence"]],
+  "write": [["plot"]],
+  "feedback": [["sketch"], ["feedback", "g1"]],
+  "log": [["technological-possibility"]],
+  "check": []
+}}

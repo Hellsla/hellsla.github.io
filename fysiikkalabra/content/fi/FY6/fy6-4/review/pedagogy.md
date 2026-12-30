@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4382f64601fbcdb3
+CONTENT-HASH: 3eacfd8f9e946576
 
 ## Blocking
+(none)
 
 ## Polish
-- lang/fi.json, sims.fy6-4.samavirta — the series circuit is labelled "sama virta" on the canvas, stating Koe 1's finding before the student compares $I_1$ and $I_2$ — drop the label; the readings show it.
-- lesson.md:93 — the lamp-and-resistor load-line graph gives no way to find $I \approx 0{,}18\,\text{A}$, a step beyond the chapter's formulas — add "Virta on se arvo, jolla kahden jännitteen summa on $5{,}0\,\text{V}$; se etsitään kuvaajasta kokeilemalla."
-- inquiry.json:285 — the Johtopäätös prompt packs five questions and a disclaimer into one paragraph — number three: virta ja jännite sarjassa; rinnan; kokonaisresistanssi.
-- inquiry.json:20 — "mihin kaikkiin lamppuihin virta lakkaa kulkemasta" — "mitkä lamput jäävät ilman virtaa".
+- lang/fi.json sims.fy6-4.samavirta — canvas "sama virta" gives away Koe 1's finding — remove the label.
+- content/fi/FY6/fy6-4/lesson.md "Kaava", lamp paragraph — how $0{,}18\,\text{A}$ is found is missing — add "Virta on se arvo, jolla jännitteiden summa on $5{,}0\,\text{V}$; se etsitään kuvaajasta kokeilemalla."
+- content/fi/FY6/fy6-4/inquiry.json siirto, mistake 0.6 — wrong wording — "tai et kääntänyt summaa: se on $\tfrac{1}{R_{23}}$, ei $R_{23}$."
+- content/fi/FY6/fy6-4/inquiry.json johtopaatos — five questions in one paragraph — number them.
 
 ## Checked
-- Packet read (lesson, inquiry, exit ticket, sim spec); both halves of the Miksi question are answered in Sarjaankytkentä and Rinnankytkentä.
-- Contact sheets 1–4 at three-quarter size, 5–7 (exercise solutions) at half size only.
-- Full size: simulation 390, Tutki 1280, theory 1280 parts 1–2.
-- Each prediction has its own experiment with locked variables and can be refuted; wrong-option feedback repairs the current-consumption and fixed-current ideas.
-- Figures sit with their paragraphs and are legible; worked example has seven stages and differs from the transfer task's values.
-- Not checked: simulation operated in a browser; exercises; theory 1280 parts 3–4 at full size.
+- Delta: one sentence added to the safety paragraph of the optional real experiment (inquiry.json:298).
+- It is clear, correct and in the right place; it covers steps 4-5 (disconnect before changing connections or moving the ammeter), resolving the earlier ammeter note.
+- Nothing disclosed; workload and path unchanged. Captures not opened.
