@@ -1,16 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 0ff3fb573e1b62fa
+CONTENT-HASH: f7fd036f4b7dc9b3
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- delta: new optional activity koe-oikea only. Own 390 px render of it opened, after a typed answer, with model answer, table and self-check criteria; packet capture stage-tutki-390-2 (closed box in place under Tutki).
-- Both line-broken equations (energy balance; s with a two-line numerator) read unambiguously, no overflow or KaTeX errors, page width 390 px.
-- Text and criteria are clear English.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+- batch delta review: koe-oikea wording only; own 390 px capture of the opened koe-oikea box from preview/ (model answer and self-assessment); maths renders, nothing clipped, no horizontal overflow seen.

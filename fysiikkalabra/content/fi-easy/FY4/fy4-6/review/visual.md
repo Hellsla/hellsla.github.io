@@ -1,14 +1,10 @@
-VERDICT: PASS
-CONTENT-HASH: 10c64ac5b17b186f
+VERDICT: FAIL
+CONTENT-HASH: 32dc7e2db1f12ffe
 
 ## Blocking
+- [Major] inquiry.json, activity koe-oikea, model-answer table, third row — the new row name "massa $2\times$" (rendered "2×") uses the × sign, which the notation rule forbids (\cdot only, never \times; teacher 2026-10-28), and reads as an unfinished product — replace with "kaksinkertainen massa" (the table stacks on a phone, so the longer name fits).
 
 ## Polish
-- [Minor] Lisää tutkittavaa — "Mittaus jousivaa'alla" ja "Tutki liukukitkaa jousivaa'alla" ovat peräkkäin ja kuulostavat samalta; harkittavaksi opettajalle erottuvampi otsikko (hyväksytty teksti, ei muuteta ilman lupaa).
 
 ## Checked
-- delta: stage-tutki-390-3 (suljettu laatikko), fig-9-390 (kalteva-ydin)
-- oma kuva: koe-oikea avattuna mallivastauksineen 390 px:llä; ei vaakavieritystä 360, 390, 1280 px:llä
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: koe-oikea wording only; own 390 px capture of the opened koe-oikea box from preview/ (model answer and self-assessment); maths renders, nothing clipped, no horizontal overflow seen.

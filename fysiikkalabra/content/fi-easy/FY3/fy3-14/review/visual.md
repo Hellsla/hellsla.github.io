@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 322b265f23418021
+CONTENT-HASH: 34d59efa69943ab2
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] koe-oikea, "Kirjaa:" — "syy eroon taulukkoarvosta" is slightly stiff (and "eroon" reads at first as "get rid of"); suggest "... $s$ ja mistä ero taulukkoarvoon voi johtua."
 
 ## Checked
-- delta: new optional activity koe-oikea only. Own 390 px render of it opened, after a typed answer, with model answer, table and self-check criteria; packet capture stage-tutki-390-2 (closed box in place under Tutki).
-- Both line-broken equations (energy balance; s with a two-line numerator) read unambiguously, no overflow or KaTeX errors, page width 390 px.
-- Text and criteria are clear selkeä suomi; the equipment list reads well on a phone.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+- batch delta review: koe-oikea wording only; own 390 px capture of the opened koe-oikea box from preview/ (model answer and self-assessment); maths renders, nothing clipped, no horizontal overflow seen.

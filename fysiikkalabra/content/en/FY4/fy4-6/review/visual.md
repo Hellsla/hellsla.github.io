@@ -1,14 +1,10 @@
-VERDICT: PASS
-CONTENT-HASH: fb9802c3245cf72d
+VERDICT: FAIL
+CONTENT-HASH: e1a8ba9c06ac4626
 
 ## Blocking
+- [Major] inquiry.json, activity koe-oikea, model-answer table, third row — the new row name "mass $2\times$" (rendered "2×") uses the × sign, which the notation rule forbids (\cdot only, never \times; teacher 2026-10-28), and reads as an unfinished product — replace with "double mass" (the table stacks on a phone, so the longer name fits).
 
 ## Polish
-- [Minor] koe-oikea and "Measurement with a spring balance" sit next to each other with near-identical titles; for the teacher to consider a more distinct title (approved text, not to be changed without permission).
 
 ## Checked
-- delta: stage-tutki-390-3 (closed box), fig-9-390 (kalteva-ydin)
-- own render: koe-oikea opened with model answer and self-check at 360 px; no page overflow at 360, 390, 1280 px
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: koe-oikea wording only; own 390 px capture of the opened koe-oikea box from preview/ (model answer and self-assessment); maths renders, nothing clipped, no horizontal overflow seen.
