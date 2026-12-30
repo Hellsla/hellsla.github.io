@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 57f2090f11bb8d23
+CONTENT-HASH: a1819b6426e99d6c
 
 ## Blocking
 
 ## Polish
-- none
+- None.
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+batch delta review: optional koe-kcl fits the chapter (penetration logic, safety, observable criteria, answer gated).
