@@ -119,6 +119,7 @@
     "fy8-16": "Galaksin punasiirtymä"
   },
   "en": {
+    "ke1-5": "Four substances and two cooling curves",
     "ke1-7": "Molecules in a glass of water",
     "ke1-3": "Sodium atom and calcium ion",
     "fy1-1": "Hydrogen atom and proton",
@@ -234,5 +235,8 @@
     "fy8-14": "Attenuation of an X-ray beam",
     "fy8-15": "Decay of a neutron",
     "fy8-16": "Redshift of a galaxy"
+  },
+  "fi-easy": {
+    "ke1-5": "Neljä ainetta ja kaksi käyrää"
   }
 }

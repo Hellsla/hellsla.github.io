@@ -35,7 +35,7 @@
 
 ## ke1-5-L1-08
 **Asked:** the box that bronze belongs to
-**Principle:** A mixture contains at least two substances, and an even mixture is homogeneous.
+**Principle:** A mixture contains at least two substances, and a uniform mixture is homogeneous.
 **Model answer:** There are two substances, so bronze is not a pure substance. The composition is the same everywhere, so it belongs to box $3$.
 
 ## ke1-5-L2-01
@@ -104,9 +104,9 @@ Evaporation also works: when a drop dries on a clean sheet of glass, salt water 
 ## ke1-5-L3-04
 **Asked:** two arguments
 **Principle:** In a compound the elements are always in the same ratio and do not keep their own properties. The composition of a mixture can vary.
-**Model answer:** First, the composition of air varies: for example, the amount of water vapour is different in a sauna and in freezing weather. The composition of a compound does not vary. Second, oxygen keeps its properties in air: it keeps burning going even though other gases are present. The uniform appearance only tells that air is homogeneous.
+**Model answer:** First, the composition of air varies: for example, the amount of water vapour is different in a sauna and in freezing weather. The composition of a compound does not vary. Second, oxygen keeps its properties in air: it still supports combustion even though other gases are present. The uniform appearance shows only that air is homogeneous.
 
 ## ke1-5-L3-05
 **Asked:** class of the material and its melting
 **Principle:** A mixture contains several substances whose ratio can vary. A mixture usually melts over a temperature range.
-**Model answer:** The ring contains gold and other metals, so it is not a pure substance. The ratio of the metals can vary, so it is not a compound but a mixture. As an even alloy it is homogeneous. That is why it usually melts over a temperature range and not at one temperature.
+**Model answer:** The ring contains gold and other metals, so it is not a pure substance. The ratio of the metals can vary, so it is not a compound but a mixture. As a uniform alloy it is homogeneous. That is why it usually melts over a temperature range and not at one temperature.

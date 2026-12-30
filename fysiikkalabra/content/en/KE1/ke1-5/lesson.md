@@ -167,7 +167,7 @@ When iron and sulfur are stirred together, a mixture forms. Each substance keeps
 
 <div class="tbl-pair">
 <figure class="unit-photo"><img src="pics/ke1/ke1-5-fe-s-mixture.webp" alt="Yellow sulfur grains and dark, shiny iron filings mixed together in a glass dish."><figcaption>A mixture of iron and sulfur. The grains of each substance can be seen separately.</figcaption></figure>
-<figure class="unit-photo"><img src="pics/ke1/ke1-5-fe-s-magnet.webp" alt="A magnet under a glass dish gathers the iron filings into a cluster, and the yellow sulfur stays in the lower dish."><figcaption>A magnet pulls the iron away from the sulfur.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/ke1/ke1-5-fe-s-magnet.webp" alt="A magnet above a glass dish holds the iron filings in a cluster under the dish, and the yellow sulfur stays in the lower dish."><figcaption>A magnet pulls the iron away from the sulfur.</figcaption></figure>
 </div>
 
 When the mixture is heated, the substances react and a compound forms, iron(II) sulfide $\ce{FeS}$. It is a new substance with properties of its own. The iron can no longer be separated from it with a magnet.
@@ -318,7 +318,7 @@ In a **suspension** a liquid contains solid grains, as in muddy water. In an **e
 
 ### A pure substance melts and boils at a definite temperature
 
-At a given pressure a pure substance melts and boils at a **definite temperature**. While a pure substance melts or freezes, its temperature stays constant. A mixture usually melts, freezes or boils over a **temperature range**. That is why a measurement can reveal that a clear-looking liquid is not a pure substance. An impurity often shows as the substance melting at a lower temperature than the pure substance and over a wider temperature range.
+At a given pressure a pure substance melts and boils at a **definite temperature**. While a pure substance melts or freezes, its temperature stays constant. A mixture usually melts, freezes or boils over a **temperature range**. That is why a measurement can reveal that a clear-looking liquid is not a pure substance. An impurity often shows up in melting: the substance melts at a lower temperature than the pure substance and over a wider range.
 
 A dissolved substance lowers the freezing point of a solution. When salt water freezes, the ice is almost pure water. The remaining solution becomes more concentrated, and so the temperature falls during the whole freezing.
 

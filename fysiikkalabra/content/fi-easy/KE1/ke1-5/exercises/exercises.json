@@ -228,7 +228,7 @@
     {
       "id": "ke1-5-L1-08",
       "level": 1,
-      "text": "Pronssi on metalliseos eli metallien seos. Siinä on kuparia ja tinaa tasaisesti. Mihin kuvan lokeroon pronssi kuuluu?",
+      "text": "Pronssi on metalliseos eli metallien seos. Siinä kupari ja tina ovat sekoittuneet tasaisesti. Mihin kuvan lokeroon pronssi kuuluu?",
       "answer": "lokeroon $3$",
       "unit": "",
       "tolerance": 0.02,
@@ -499,21 +499,21 @@
       "id": "ke1-5-L2-07",
       "level": 2,
       "text": "Kaksi pullotettua vettä, X ja Y, haihdutettiin kuiviksi. Taulukossa on näytteen tilavuus ja jäljelle jääneen kiinteän aineen massa. Kummassa vedessä on litraa kohti enemmän liuennutta kiinteää ainetta? Onko kumpikaan vesi puhdas aine?",
-      "answer": "Veteen X, eikä kumpikaan vesi ole puhdas aine.",
+      "answer": "Vedessä X, eikä kumpikaan vesi ole puhdas aine.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Veteen X, eikä kumpikaan vesi ole puhdas aine.",
+          "text": "Vedessä X, eikä kumpikaan vesi ole puhdas aine.",
           "feedback": "Oikein. Vedestä X jäisi litraa kohti enemmän ainetta, ja kummastakin vedestä jää jotain, joten molemmat ovat seoksia.",
           "correct": true
         },
         {
-          "text": "Veteen Y, eikä kumpikaan vesi ole puhdas aine.",
+          "text": "Vedessä Y, eikä kumpikaan vesi ole puhdas aine.",
           "feedback": "Näytteestä Y jäi enemmän ainetta, mutta näytteen tilavuus oli kaksinkertainen. Vertaa massoja samaa tilavuutta kohti."
         },
         {
-          "text": "Veteen X, mutta vesi Y on silti puhdas aine.",
+          "text": "Vedessä X, mutta vesi Y on silti puhdas aine.",
           "feedback": "Myös vedestä Y jäi kiinteää ainetta, joten siinä on veden lisäksi muita aineita. Pienikin määrä tekee vedestä seoksen."
         }
       ],

@@ -46,7 +46,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste: missä lämpötilassa jäätyy?",
-      "prompt": "Kumpi alkaa jäätyä kylmemmässä lämpötilassa: puhdas vesi vai suolavesi?",
+      "prompt": "Kumpi alkaa jäätyä alemmassa lämpötilassa: puhdas vesi vai suolavesi?",
       "justify": true,
       "reveal": {
         "after": "exp-suola",
@@ -54,17 +54,17 @@
       },
       "choices": [
         {
-          "text": "Suolavesi alkaa jäätyä kylmemmässä lämpötilassa.",
-          "feedback": "Katso taulukkoasi. Kun suolaa on enemmän, jäätyminen alkaa kylmemmässä lämpötilassa. Liuennut aine laskee jäätymislämpötilaa.",
+          "text": "Suolavesi alkaa jäätyä alemmassa lämpötilassa.",
+          "feedback": "Katso taulukkoasi. Kun suolaa on enemmän, jäätyminen alkaa alemmassa lämpötilassa. Liuennut aine laskee jäätymislämpötilaa.",
           "correct": true
         },
         {
-          "text": "Puhdas vesi alkaa jäätyä kylmemmässä lämpötilassa.",
+          "text": "Puhdas vesi alkaa jäätyä alemmassa lämpötilassa.",
           "feedback": "Katso taulukkoasi. Puhdas vesi alkaa jäätyä nollassa. Suola laskee jäätymislämpötilan nollan alapuolelle."
         },
         {
           "text": "Kumpikin alkaa jäätyä samassa lämpötilassa.",
-          "feedback": "Katso taulukkoasi. Kun suolaa lisätään, jäätyminen alkaa kylmemmässä lämpötilassa."
+          "feedback": "Katso taulukkoasi. Kun suolaa lisätään, jäätyminen alkaa alemmassa lämpötilassa."
         }
       ]
     },
@@ -100,8 +100,8 @@
       "type": "sim",
       "text": "Jäähdytä vettä tai suolavettä ja seuraa, miten lämpötila muuttuu ajan kuluessa.",
       "howto": "Säädä suolan määrä ja aika liukusäätimillä. Painike *Käynnistä* näyttää jäähtymisen liikkeenä. Voit valita nopeuden. Kuvan alla näet lämpötilan, jäätymisen alun ja jäätyneen veden osuuden.",
-      "model": "Tämä on malli, ei mittaus. Näyte on laimea ruokasuolaliuos (suolaa on vähän) tai puhdas vesi. Näyte on hauteessa eli astiassa, jonka lämpötila on $-20\\,{}^\\circ\\text{C}$. Alijäähtymistä ei ole. Suola jää liuokseen, ja jää on puhdasta vettä. Hiukkaset eivät ole mittakaavassa, ja niiden lukumäärä on vain esimerkki. Suola on liuoksessa ioneina; neliö on yksinkertaistus.",
-      "calc": "Lämpöä siirtyy näytteestä hauteeseen. Mitä suurempi lämpötilaero on, sitä nopeammin lämpöä siirtyy. Mitä väkevämpi suolaliuos on, sitä kylmemmässä se jäätyy. Liuos väkevöityy, kun vettä jäätyy."
+      "model": "Tämä on malli, ei mittaus. Näyte on laimea ruokasuolaliuos (suolaa on vähän) tai puhdas vesi. Näyte on hauteessa eli kylmässä seoksessa, jonka lämpötila on $-20\\,{}^\\circ\\text{C}$. Alijäähtymistä ei ole. Suola jää liuokseen, ja jää on puhdasta vettä. Hiukkaset eivät ole mittakaavassa, ja niiden lukumäärä on vain esimerkki. Liuoksessa suola on ioneina (sähköisesti varattuina hiukkasina). Kuvassa suola on piirretty yksinkertaisesti neliöksi.",
+      "calc": "Lämpöä siirtyy näytteestä hauteeseen. Mitä suurempi lämpötilaero on, sitä nopeammin lämpöä siirtyy. Mitä väkevämpi suolaliuos on, sitä alemmassa lämpötilassa se jäätyy. Liuos väkevöityy, kun vettä jäätyy."
     },
     {
       "id": "exp-suola",
@@ -230,10 +230,10 @@
       ],
       "title": "Johtopäätös",
       "prompt": "Kirjoita kahdella tai kolmella lauseella, miten puhtaan veden ja suolaveden jäähtymiskäyrät eroavat toisistaan. Jäähtymiskäyrä näyttää, miten lämpötila muuttuu ajan kuluessa.",
-      "model": "Puhdas vesi alkaa jäätyä nollassa. Sen lämpötila pysyy samana koko jäätymisen ajan. Suolavesi alkaa jäätyä kylmemmässä lämpötilassa. Sen lämpötila laskee jäätymisen aikana. Lukemat ovat simulaation mallin arvoja.",
+      "model": "Puhdas vesi alkaa jäätyä nollassa. Sen lämpötila pysyy samana koko jäätymisen ajan. Suolavesi alkaa jäätyä alemmassa lämpötilassa. Sen lämpötila laskee jäätymisen aikana. Lukemat ovat simulaation mallin arvoja.",
       "criteria": [
         "Kerroin, että puhtaan veden lämpötila pysyy samana jäätymisen ajan.",
-        "Kerroin, että suolavesi alkaa jäätyä kylmemmässä lämpötilassa.",
+        "Kerroin, että suolavesi alkaa jäätyä alemmassa lämpötilassa.",
         "Kerroin, että suolaveden lämpötila laskee jäätymisen aikana."
       ]
     },
@@ -243,8 +243,8 @@
       "type": "explain",
       "title": "Koe 1: jäätyykö suolavesi samoin kuin vesi?",
       "figure": "ke1-5/haude",
-      "prompt": "Tee haude (kylmä astia) dekantterilasiin: sekoita jäämurskaa ja ruokasuolaa. Jäätä pitää olla massaltaan noin kolme kertaa niin paljon kuin suolaa.\n\nMittaa toiseen koeputkeen $10\\,\\text{ml}$ tislattua vettä. Mittaa toiseen $10\\,\\text{ml}$ suolavettä, jossa on $3\\,\\text{g}$ ruokasuolaa $100\\,\\text{g}$:ssa vettä.\n\nJäähdytä kaksi koeputkea jää-suolahauteessa: toisessa on tislattua vettä ja toisessa suolavettä. Sekoita näytteitä.\n\nKirjaa lämpötila $30\\,\\text{s}$:n välein. Kirjaa myös hetki, jolloin näet ensimmäisen kerran jäätä.\n\nLopeta, kun näyte on jäähileinen eli siinä on paljon pieniä jääkiteitä. Älä jäädytä sitä kokonaan, sillä koeputki voi rikkoutua.\n\nKirjoita lopuksi, miten näytteiden lämpötilat muuttuivat jäätymisen aikana ja miten ne eroavat toisistaan.\n\nLämpömittari mittaa sen nesteen lämpötilan, joka on anturin (mittaavan pään) ympärillä. Se ei mittaa koko näytettä. Neste voi alijäähtyä eli jäähtyä alle jäätymislämpötilan ennen kuin jäätä alkaa muodostua.\n\n*Turvallisuus:* jää-suolahaude voi olla noin $-20\\,{}^\\circ\\text{C}$: käytä käsineitä. Älä koske hauteeseen paljain käsin. Käytä suojalaseja. Käytä digitaalilämpömittaria, älä lasista elohopeamittaria.\n\nJos lasi rikkoutuu, älä koske siruihin eli lasinpaloihin, vaan kerro heti opettajalle. Jos iho muuttuu valkoiseksi tai tunnottomaksi (et tunne ihoa), lopeta työ, lämmitä ihoa haalealla vedellä ja kerro heti opettajalle. Älä hiero ihoa.\n\nKaada haude ja näytteet lopuksi viemäriin ja huuhtele runsaalla vedellä. Jos hauteessa on lasinsiruja, älä kaada sitä viemäriin.",
-      "model": "Puhtaan veden lämpötila pysyy jäätymisen ajan lähes samana. Suolavesi alkaa jäätyä kylmemmässä lämpötilassa, ja sen lämpötila laskee jäätymisen aikana. Mitatut luvut riippuvat suolan määrästä ja mittaustavasta.",
+      "prompt": "Tee haude (kylmä seos, jossa näytteet jäähtyvät) dekantterilasiin: sekoita jäämurskaa ja ruokasuolaa. Jäätä pitää olla massaltaan noin kolme kertaa niin paljon kuin suolaa.\n\nMittaa ensimmäiseen koeputkeen $10\\,\\text{ml}$ tislattua vettä. Mittaa toiseen koeputkeen $10\\,\\text{ml}$ suolavettä, jossa on $3\\,\\text{g}$ ruokasuolaa $100\\,\\text{g}$:ssa vettä.\n\nJäähdytä kaksi koeputkea jää-suolahauteessa: toisessa on tislattua vettä ja toisessa suolavettä. Sekoita näytteitä.\n\nKirjaa lämpötila $30\\,\\text{s}$:n välein. Kirjaa myös hetki, jolloin näet ensimmäisen kerran jäätä.\n\nLopeta, kun näyte on jäähileinen eli siinä on paljon pieniä jääkiteitä. Älä jäädytä sitä kokonaan, sillä koeputki voi rikkoutua.\n\nKirjoita lopuksi, miten näytteiden lämpötilat muuttuivat jäätymisen aikana ja miten ne eroavat toisistaan.\n\nLämpömittari mittaa sen nesteen lämpötilan, joka on anturin (mittaavan pään) ympärillä. Se ei mittaa koko näytettä. Neste voi alijäähtyä eli jäähtyä alle jäätymislämpötilan ennen kuin jäätä alkaa muodostua.\n\n*Turvallisuus:* jää-suolahaude voi olla noin $-20\\,{}^\\circ\\text{C}$: käytä käsineitä. Älä koske hauteeseen paljain käsin. Käytä suojalaseja. Käytä digitaalilämpömittaria, älä lasista elohopeamittaria.\n\nJos lasi rikkoutuu, älä koske siruihin eli lasinpaloihin, vaan kerro heti opettajalle. Jos iho muuttuu valkoiseksi tai tunnottomaksi (et tunne ihoa), lopeta työ, lämmitä ihoa haalealla vedellä ja kerro heti opettajalle. Älä hiero ihoa.\n\nKaada haude ja näytteet lopuksi viemäriin ja huuhtele runsaalla vedellä. Jos hauteessa on lasinsiruja, älä kaada sitä viemäriin.",
+      "model": "Puhtaan veden lämpötila pysyy jäätymisen ajan lähes samana. Suolavesi alkaa jäätyä alemmassa lämpötilassa, ja sen lämpötila laskee jäätymisen aikana. Mitatut luvut riippuvat suolan määrästä ja mittaustavasta.",
       "criteria": [
         "Kirjasin kummankin näytteen lämpötilat ajan mukaan.",
         "Merkitsin hetken, jolloin jäätä näkyi.",
@@ -309,7 +309,7 @@
         },
         {
           "text": "Suola on muuttunut liuetessaan vedeksi.",
-          "feedback": "Aineet eivät muutu liuetessaan (sekoittuessaan nesteeseen) toisiksi aineiksi. Suola on yhä nesteessä."
+          "feedback": "Aineet eivät muutu liuetessaan (sekoittuessaan nesteeseen niin, ettei ainetta enää näe) toisiksi aineiksi. Suola on yhä nesteessä."
         },
         {
           "text": "Suola ja vesi muodostavat uuden yhdisteen.",

@@ -228,7 +228,7 @@
     {
       "id": "ke1-5-L1-08",
       "level": 1,
-      "text": "Bronze is an even alloy of copper and tin. Which box in the picture does bronze belong to?",
+      "text": "Bronze is a uniform (homogeneous) alloy of copper and tin. Which box in the picture does bronze belong to?",
       "answer": "box $3$",
       "unit": "",
       "tolerance": 0.02,
@@ -248,7 +248,7 @@
         },
         {
           "text": "box $4$",
-          "feedback": "In the mixture of box $4$ the composition varies from place to place. Bronze is an even mixture."
+          "feedback": "In the mixture of box $4$ the composition varies from place to place. Bronze is a homogeneous mixture."
         }
       ],
       "figure": "ke1-5/puu",
@@ -412,7 +412,7 @@
           "correct": true
         },
         {
-          "text": "Water is a liquid, so the molecules should be tightly in rows in the drawing.",
+          "text": "Water is a liquid, so the molecules should be packed tightly in rows in the drawing.",
           "feedback": "The arrangement of particles does not tell what substance they are. Here the fault is in the structure of the molecules."
         },
         {
@@ -598,7 +598,7 @@
     {
       "id": "ke1-5-L3-05",
       "level": 3,
-      "text": "A gold ring is $14$ carat gold. Pure gold is $24$ carats, and in $14$ carat gold $14$ parts out of $24$ are gold and the rest are other metals, such as silver and copper. Is the material of the ring a pure substance, a compound or a mixture? Justify. Why does the ring probably not melt at one exact temperature?",
+      "text": "A gold ring is $14$-carat gold. Pure gold is $24$ carats, and in $14$-carat gold $14$ parts out of $24$ are gold and the rest are other metals, such as silver and copper. Is the material of the ring a pure substance, a compound or a mixture? Justify your answer. Why does the ring probably not melt at one exact temperature?",
       "answer": "It is a homogeneous alloy, so it usually melts over a temperature range.",
       "unit": "",
       "tolerance": 0.02,

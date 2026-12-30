@@ -167,7 +167,7 @@ Kun rautaa ja rikkiä sekoitetaan, syntyy seos. Kummankin aineen ominaisuudet s�
 
 <div class="tbl-pair">
 <figure class="unit-photo"><img src="pics/ke1/ke1-5-fe-s-mixture.webp" alt="Lasimaljassa keltaisia rikkirakeita ja tummia, kiiltäviä rautahiutaleita sekaisin."><figcaption>Raudan ja rikin seos. Kummankin aineen rakeet näkyvät erikseen.</figcaption></figure>
-<figure class="unit-photo"><img src="pics/ke1/ke1-5-fe-s-magnet.webp" alt="Magneetti on lasimaljan alla ja kerää rautahiutaleet yhteen kasaan. Keltainen rikki jää alempaan maljaan."><figcaption>Magneetti vetää raudan erilleen rikistä.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/ke1/ke1-5-fe-s-magnet.webp" alt="Magneetti on ylemmän lasimaljan päällä. Rautahiutaleet ovat kasana maljan alla. Keltainen rikki jää alempaan maljaan."><figcaption>Magneetti vetää raudan erilleen rikistä.</figcaption></figure>
 </div>
 
 Kun seosta kuumennetaan, aineet reagoivat. Syntyy yhdiste, rauta(II)sulfidi $\ce{FeS}$. Se on uusi aine, jolla on omat ominaisuutensa. Rautaa ei enää saa siitä erilleen magneetilla.
@@ -316,9 +316,9 @@ Kun seosta kuumennetaan, aineet reagoivat. Syntyy yhdiste, rauta(II)sulfidi $\ce
   <foreignObject x="110" y="10.5" width="380" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{malli, ei mittakaavassa}$</div></foreignObject>
 </svg>
 
-### Puhdas aine sulaa ja kiehuu tietyssä lämpötilassa
+### Puhdas aine sulaa ja kiehuu aina samassa lämpötilassa
 
-Puhdas aine sulaa ja kiehuu tietyssä paineessa **tietyssä lämpötilassa**. Kun puhdas aine sulaa tai jäätyy, sen lämpötila pysyy vakiona eli samana. Seos sulaa, jäätyy tai kiehuu yleensä **lämpötilavälillä** eli usean lämpötilan alueella. Siksi mittaus voi paljastaa, että kirkkaalta näyttävä neste ei ole puhdas aine. Epäpuhtaus (mukana oleva toinen aine) näkyy usein sulamisessa. Aine sulaa silloin alemmassa lämpötilassa kuin puhdas aine ja leveämmällä lämpötilavälillä.
+Tietyssä paineessa puhdas aine sulaa ja kiehuu **aina samassa lämpötilassa**. Kun puhdas aine sulaa tai jäätyy, sen lämpötila pysyy vakiona eli samana. Seos sulaa, jäätyy tai kiehuu yleensä **lämpötilavälillä** eli usean lämpötilan alueella. Siksi mittaus voi paljastaa, että kirkkaalta näyttävä neste ei ole puhdas aine. Epäpuhtaus (mukana oleva toinen aine) näkyy usein sulamisessa. Aine sulaa silloin alemmassa lämpötilassa kuin puhdas aine ja leveämmällä lämpötilavälillä.
 
 Liuennut aine laskee liuoksen jäätymislämpötilaa. Kun suolavesi jäätyy, jää on lähes puhdasta vettä. Jäljelle jäävä liuos väkevöityy eli siinä on suhteessa enemmän suolaa. Siksi lämpötila laskee koko jäätymisen ajan.
 
@@ -468,5 +468,5 @@ Näyte 1 on todennäköisesti puhdas aine, koska lämpötila pysyy vakiona. Näy
 - Puhdas aine on alkuaine tai yhdiste. Yhdisteessä eri alkuaineiden atomit ovat sitoutuneet toisiinsa.
 - Seos on homogeeninen, jos koostumus on sama joka kohdassa. Muuten seos on heterogeeninen.
 - Liuos on homogeeninen seos. Suspensiossa on kiinteitä rakeita ja emulsiossa toisen nesteen pisaroita.
-- Puhdas aine sulaa ja kiehuu tietyssä paineessa tietyssä lämpötilassa. Seos sulaa ja kiehuu yleensä lämpötilavälillä.
+- Tietyssä paineessa puhdas aine sulaa ja kiehuu aina samassa lämpötilassa. Seos sulaa ja kiehuu yleensä lämpötilavälillä.
 - Liuennut aine laskee liuoksen jäätymislämpötilaa.

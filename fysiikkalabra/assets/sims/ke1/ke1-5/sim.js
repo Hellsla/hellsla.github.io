@@ -56,7 +56,8 @@ new p5((p) => {
     });
   };
 
-  const fmt = (v, d) => { const r = Number(v.toFixed(d)); return (r === 0 ? 0 : r).toFixed(d).replace('.', '{,}'); };
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (e) { return '{,}'; } })();
+  const fmt = (v, d) => { const r = Number(v.toFixed(d)); return (r === 0 ? 0 : r).toFixed(d).replace('.', DEC); };
   const plain = (v, d) => { const r = Number(v.toFixed(d)); return r === 0 ? 0 : r; };
 
   p.draw = () => {
