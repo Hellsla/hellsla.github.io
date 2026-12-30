@@ -1015,5 +1015,16 @@
   "number-density": {"en": "number density", "fi": "hiukkastiheys"},
   "confinement-time": {"en": "energy confinement time", "fi": "energian koossapitoaika"},
   "triple-product": {"en": "triple product", "fi": "kolmitulo"},
-  "ignition": {"en": "ignition", "fi": "syttyminen"}
+  "ignition": {"en": "ignition", "fi": "syttyminen"},
+ "technical-system": {"en": "system", "fi": "järjestelmä"},
+ "input-part": {"en": "input", "fi": "syöte"},
+ "process-part": {"en": "process", "fi": "käsittely"},
+ "output-part": {"en": "output", "fi": "ulostulo"},
+ "program": {"en": "program", "fi": "ohjelma"},
+ "board": {"en": "board", "fi": "mikrokontrollerikortti"},
+ "voltage-divider": {"en": "voltage divider", "fi": "jännitteenjako"},
+ "fault": {"en": "fault", "fi": "vika"},
+ "threshold": {"en": "threshold", "fi": "kynnysarvo"},
+ "test-log": {"en": "test log", "fi": "testiloki"},
+ "supply-source": {"en": "supply", "fi": "syöttö", "match": "supply"}
 }
