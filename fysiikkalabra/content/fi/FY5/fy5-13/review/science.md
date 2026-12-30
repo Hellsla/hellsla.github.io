@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ae43fbf0aa391fa5
+CONTENT-HASH: ed886b7674323be8
 
 ## Blocking
 None.
 
 ## Polish
-- `oikea-koe`, model answer: "ylä-ääntä" — the lesson and later FY5 chapters use the term **yläsävel**; write "Sovellus näyttää yläsäveltä."
+None.
 
 ## Checked
-batch delta review: new optional experiment `oikea-koe` only. Recomputed from the table: least-squares line through the origin 127.9 m/s, v = 256 m/s; every frequency within 1 % of v/(2L); the lengths are those of frets 0, 3, 5, 7 and 12; f1 = v/(2L), the line through the origin, constant v on one string, the overtone, finger and length errors, and the three criteria are right and agree with the lesson.
+batch delta review: the example table of `oikea-koe` is now upright with the same five (L, f) pairs; f·2L recomputed gives 254.8–256.1 m/s, slope about 128 m/s, v = 256 m/s, 196 to 394 Hz for half the length. The overtone is now called yläsävel, as in the lesson.

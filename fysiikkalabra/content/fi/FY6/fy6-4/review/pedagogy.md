@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8e95166df6350d75
+CONTENT-HASH: 1af6eeae401e364e
 
 ## Blocking
 (none)
 
 ## Polish
-- lang/fi.json, sims.fy6-4.samavirta — the series circuit is labelled "sama virta" on the canvas, stating Koe 1's finding before the student compares $I_1$ and $I_2$ — drop the label; the readings show it.
-- lesson.md:93 — the lamp-and-resistor load-line graph gives no way to find $I \approx 0{,}18\,\text{A}$, a step beyond the chapter's formulas — add "Virta on se arvo, jolla kahden jännitteen summa on $5{,}0\,\text{V}$; se etsitään kuvaajasta kokeilemalla."
-- inquiry.json:285 — the Johtopäätös prompt packs five questions and a disclaimer into one paragraph — number three: virta ja jännite sarjassa; rinnan; kokonaisresistanssi.
-- inquiry.json:20 — "mihin kaikkiin lamppuihin virta lakkaa kulkemasta" — "mitkä lamput jäävät ilman virtaa".
+- lang/fi.json:2026 (sims.fy6-4.samavirta) — the series canvas says "sama virta", giving Koe 1's finding before the student compares $I_1$ and $I_2$ — remove the label.
+- content/fi/FY6/fy6-4/lesson.md "Kaava", lamp paragraph — it does not say how $0{,}18\,\text{A}$ is found — add "Virta on se arvo, jolla jännitteiden summa on $5{,}0\,\text{V}$; se etsitään kuvaajasta kokeilemalla."
+- content/fi/FY6/fy6-4/inquiry.json siirto, mistake 0.6 — "et kääntänyt rinnankytkennän käänteislukua" is wrong wording — "tai et kääntänyt summaa: ... on $\tfrac{1}{R_{23}}$, ei $R_{23}$."
+- content/fi/FY6/fy6-4/inquiry.json oikea-koe, steps 4–5 — moving the ammeter between branches is not guarded — add "Irrota paristo aina ennen kuin muutat kytkentää."
+- content/fi/FY6/fy6-4/inquiry.json johtopaatos — five questions in one paragraph — number three: sarja; rinnan; kokonaisresistanssi.
 
 ## Checked
-Delta review of work item 117.4 only: the new second exit question and its model answer (values recomputed; mixed circuit is taught under Sekakytkentä; names the usual error). Unchanged content carries the earlier reading.
+- Full review: predictions, two controlled experiments, conclusion, theory, staged example, checks, exit ticket; slot goal met in one lesson.
+- Opening question answered (series and parallel, reflect and theory).
+- Experiments can refute both predictions; option feedback repairs the misconceptions.
+- Optional real experiment: safety, resistor power and example values consistent.
+- Siirto figure legible and needed; its description not checked beyond the packet.
+- Captures: contact sheet 1 only (opening, simulation, figures, example).
