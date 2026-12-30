@@ -199,7 +199,7 @@
      "p": "Jännitemittarin resistanssi on **hyvin suuri**, esimerkiksi $10\\,\\text{M}\\Omega$."
     },
     {
-     "p": "Virtamittaria **ei saa** kytkeä jännitelähteen napojen rinnalle."
+     "p": "Virtamittaria **ei saa** kytkeä jännitelähteen napojen väliin."
     }
    ],
    "right": [
@@ -209,7 +209,7 @@
      "f": false
     }
    ],
-   "notes": "Koululaboratoriossa mittaukset tehdään opettajan ohjeistamilla turvallisilla pienjännitelähteillä."
+   "notes": "Koululaboratoriossa mittaukset tehdään opettajan ohjeiden mukaan turvallisilla pienjännitelähteillä."
   },
   {
    "type": "tilanne",

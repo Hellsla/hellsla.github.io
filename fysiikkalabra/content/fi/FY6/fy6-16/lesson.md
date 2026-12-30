@@ -292,7 +292,7 @@ Kysytään latausaikaa $t$ ja kustannusta $K$.
 **Järkevyys.** Arvio: noin $40\,\text{kWh}$:n lataus noin $10\,\text{kW}$:n teholla kestää noin $4\,\text{h}$. Ilman häviöitä lataus kestäisi $38{,}4\,\text{kWh} : 11{,}04\,\text{kW} \approx 3{,}5\,\text{h}$, joten häviöt pidentävät sitä, kuten pitääkin. Hinta vastaa noin $210\,\text{km}$:n ajoa, noin $3\,\text{€}$ sadalta kilometriltä, ja lataus mahtuu hyvin yhteen yöhön.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että kun sulake palaa toistuvasti, sen tilalle voi vaihtaa suuremman. Sulake ei kuitenkaan suojaa laitetta vaan johtoa: sen koko on valittu niin, että johto ei kuumene vaarallisesti. Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin johto kestää, ja eriste voi sulaa tai syttyä. Oikea ratkaisu on oma ryhmä, kuten latausasemalle, tai kuormien vuorottelu.
+Moni ajattelee, että kun sulake palaa toistuvasti, sen tilalle voi vaihtaa suuremman. Sulake ei kuitenkaan suojaa laitetta vaan johtoa: sen koko on valittu niin, että johto ei kuumene vaarallisesti. Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin johto kestää, ja eriste voi sulaa tai syttyä. Oikea ratkaisu on oma ryhmä, kuten latausasemalla, tai laitteiden käyttäminen vuorotellen.
 
 Toinen yleinen virhe on olettaa, että $64\,\text{kWh}$:n akun täyttäminen vie verkosta $64\,\text{kWh}$. Häviöiden vuoksi verkosta otetaan enemmän: akkuun menevä energia jaetaan hyötysuhteella, ei kerrota sillä.
 

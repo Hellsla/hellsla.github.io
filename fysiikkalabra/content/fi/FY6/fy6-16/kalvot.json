@@ -109,7 +109,7 @@
 
     {"type": "muistiinpano", "id": "ryhma", "title": "Latausasemalla oma ryhmä ja suoja", "cols": "c46",
      "left": [
-       {"p": "**Sulake** suojaa johtoa: koko johdon poikkipinta-alan mukaan.", "f": false},
+       {"p": "**Sulake** suojaa johtoa: sulakkeen koko valitaan johdon poikkipinta-alan mukaan.", "f": false},
        {"p": "Lataus on pitkä, suuri kuorma: latausasemalla on **oma ryhmä**."},
        {"p": "Oma **vikavirtasuoja** katkaisee virran, jos vuotovirta on yli $30\\,\\text{mA}$."}
      ],
@@ -140,7 +140,7 @@
        {"p": "Ystävä ehdottaa: ”Laitetaan vain isompi sulake.”", "f": false},
        {"p": "**Ei.** Sulake suojaa johtoa: se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti."},
        {"p": "Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin johto kestää, ja eriste voi sulaa tai syttyä.", "f": "a"},
-       {"p": "Oikea ratkaisu on **oma ryhmä**, kuten latausasemalle, tai kuormien **vuorottelu**.", "f": "b"}
+       {"p": "Oikea ratkaisu on **oma ryhmä**, kuten latausasemalla, tai laitteiden käyttäminen **vuorotellen**.", "f": "b"}
      ],
      "right": [{"fig": "kalvo/fuse", "f": false}],
      "notes": "Palaa alun kysymykseen: miksi naapurin jatkojohto ei ole hyvä ratkaisu, vaikka se toimii?"}

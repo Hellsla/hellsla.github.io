@@ -16,7 +16,7 @@
 **Muunnokset:** Tulos watteina muunnetaan kilowateiksi: $1\,\text{W} = 0{,}001\,\text{kW}$.
 **Sijoitus:** $P = 230\,\text{V} \cdot 8{,}0\,\text{A} = 1840\,\text{W} \approx 1{,}8\,\text{kW}$
 **Vastaus:** $1{,}8\,\text{kW}$, kaksi merkitsevää numeroa kuten virrassa $8{,}0\,\text{A}$.
-**Järkevyys:** Teho on samaa suuruusluokkaa kuin vedenkeittimen teho, mutta lataus kestää tunteja. $40\,\text{kWh}$:n lataukseen kuluisi tällä teholla yli $21\,\text{h}$, joten pistorasialataus sopii lähinnä satunnaiseen käyttöön, kuten mökille. Tavallisesta pistorasiasta ladataan enintään $8\,\text{A}$:n virralla, ja pistorasian on oltava hyväkuntoinen, koska pitkä suuri virta lämmittää liitoksia.
+**Järkevyys:** Teho on samaa suuruusluokkaa kuin vedenkeittimen teho, mutta lataus kestää tunteja. $40\,\text{kWh}$:n lataukseen kuluisi tällä teholla yli $21\,\text{h}$, joten pistorasialataus sopii lähinnä satunnaiseen käyttöön, kuten mökille. Tavallisesta pistorasiasta ladataan enintään $8\,\text{A}$:n virralla, ja pistorasian on oltava hyväkuntoinen, koska pitkään jatkuva suuri virta lämmittää liitoksia.
 
 ## fy6-16-L1-03
 **Annettu:** teho $P = 11\,\text{kW}$, kolme vaihetta, vaihejännite $U = 230\,\text{V}$

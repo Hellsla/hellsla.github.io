@@ -21,6 +21,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 |---|---|---|---|
 | fy6-1/17 | koska lampun toinen kanta ja pariston miinusnapa eivät ole yhteydessä, | koska lampun toinen napa ja pariston miinusnapa eivät ole yhteydessä, | lampussa yksi kanta, kaksi napaa |
 | fy6-1/19 | yhdistämällä lampun toinen kanta johdolla | yhdistämällä lampun toinen napa johdolla | lampussa yksi kanta, kaksi napaa |
+| fy6-1/18 | Lamppu on ohitettu paksulla johdolla, ja varaus kulkee silmukan suljettuna pitävän johdon kautta lampun ohi. Lampun läpi ei kulje virtaa, joten siihen ei siirry energiaa. Johto yhdistää lampun kannat, joten se ohittaa lampun; tämä on oikosulku, jota ei saa tehdä todellisella paristolla, | Paksu johto yhdistää lampun navat, joten varaus kulkee johtoa pitkin lampun ohi. Lampun läpi ei juuri kulje virtaa, joten siihen ei juuri siirry energiaa. Tämä on oikosulku, jota ei saa tehdä todellisella paristolla, | vaikeaselkoinen ja toistava |
 
 ## content/fi/FY6/fy6-1/inquiry.json
 
@@ -58,6 +59,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-2/39 | (suuri mittarin resistanssi verrattuna vastukseen $118\,\Omega$) | (mittarin resistanssi on hyvin suuri vastuksen resistanssiin $118\,\Omega$ verrattuna) | käännösmäinen lauseke |
 | fy6-2/37 | sillä mittari mittaa vain oman johtimensa läpi kulkevan virran. | sillä mittari mittaa vain sen virran, joka kulkee mittarin läpi. | oma johdin on epäselvä |
 | fy6-2/35 (×2) | **Kuvaajan lukeminen:** | **Kuvan lukeminen:** | kuvassa on mittari, ei kuvaaja |
+| fy6-2/22 | joten valitaan suurempi virta-alue, virta katkaistaan tai piiri avataan, ja vasta sitten punainen johto siirretään suurille virroille tarkoitettuun liittimeen. | joten tarvitaan suurempi virta-alue. Ensin virta katkaistaan tai piiri avataan. Vasta sitten punainen johto siirretään suurille virroille tarkoitettuun liittimeen ja valitsin käännetään suuremmalle alueelle. | työjärjestys on epäselvä |
 
 ## content/fi/FY6/fy6-2/inquiry.json
 
@@ -71,6 +73,8 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
 | fy6-2/30 | ja alueella $2\,\text{V}$ $1{,}500\,\text{V}$. | ja alueella $2\,\text{V}$ lukeman $1{,}500\,\text{V}$. | kaksi lukuarvoa peräkkäin |
+| fy6-2/10 | Koululaboratoriossa mittaukset tehdään opettajan ohjeistamilla turvallisilla pienjännitelähteillä. | Koululaboratoriossa mittaukset tehdään opettajan ohjeiden mukaan turvallisilla pienjännitelähteillä. | lähteitä ei ohjeisteta |
+| fy6-2/27 | Virtamittaria **ei saa** kytkeä jännitelähteen napojen rinnalle. | Virtamittaria **ei saa** kytkeä jännitelähteen napojen väliin. | rinnalle vaatii komponentin, ei napoja |
 
 ## content/fi/FY6/fy6-2/lesson.md
 
@@ -78,6 +82,8 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 |---|---|---|---|
 | fy6-2/29 | ja alueella $2\,\text{V}$ $1{,}500\,\text{V} \pm 0{,}010\,\text{V}$. | ja alueella $2\,\text{V}$ se on $1{,}500\,\text{V} \pm 0{,}010\,\text{V}$. | kaksi lukuarvoa peräkkäin |
 | fy6-2/28 | $0{,}02\,\text{A}$:n virta alueella $10\,\text{A}$ on lähes arvaus, | $0{,}02\,\text{A}$:n virran mittaaminen alueella $10\,\text{A}$ on lähes arvaamista, | virta ei ole arvaus |
+| fy6-2/10 | Koululaboratoriossa mittaukset tehdään opettajan ohjeistamilla turvallisilla pienjännitelähteillä. | Koululaboratoriossa mittaukset tehdään opettajan ohjeiden mukaan turvallisilla pienjännitelähteillä. | lähteitä ei ohjeisteta |
+| fy6-2/26 | Virtamittaria ei saa kytkeä jännitelähteen napojen rinnalle. | Virtamittaria ei saa kytkeä jännitelähteen napojen väliin. | rinnalle vaatii komponentin, ei napoja |
 
 ## content/fi/FY6/fy6-3/exercises/exercises.json
 
@@ -198,6 +204,12 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-5/kriteeri 17.1 | Vastaus kertoo, että lasku on vastuksessa ja sen suuruus on vastuksen jännite $RI$. | Kerroin, että lasku on vastuksessa ja sen suuruus on vastuksen jännite $RI$. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-5/kriteeri 17.2 | Vastaus kertoo, että vaakasuora osa on johdin, jonka kaikissa kohdissa potentiaali on sama. | Kerroin, että vaakasuora osa on johdin, jonka kaikissa kohdissa potentiaali on sama. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-5/kriteeri 17.3 | Vastaus perustelee paluun samaan arvoon sillä, että samalla kohdalla on yksi potentiaali, ja nimeää jännitelain. | Perustelin paluun samaan arvoon sillä, että samalla kohdalla on yksi potentiaali, ja nimesin jännitelain. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
+
+## content/fi/FY6/fy6-5/lesson.md
+
+| tunnus | vanha | uusi | miksi |
+|---|---|---|---|
+| fy6-5/6 | Ihmiselle tilanne ei ole vertailukelpoinen: suurjännitejohtoa | Ihmisen tilannetta ei voi verrata linnun tilanteeseen: suurjännitejohtoa | kömpelö; turvallisuusohje ennallaan |
 
 ## content/fi/FY6/fy6-6/exercises/exercises.json
 
@@ -340,6 +352,8 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 |---|---|---|---|
 | fy6-9/31 | **Vastaus:** $1{,}3$ kertaa, kaksi | **Vastaus:** $1{,}3$ kertaa niin paljon, kaksi | vajaa vertaus |
 | fy6-9/34 | Akkuun kulkee latauksessa noin | Akkuun siirtyy latauksessa energiaa noin | puuttuu, mikä siirtyy |
+| fy6-9/16 | Toinen tyypillinen ohje on, että akkua ladataan paikalla ollessa ja palamattomalla alustalla. | Toinen tyypillinen ohje on, että akku ladataan palamattomalla alustalla ja niin, että joku on paikalla. | kuka on paikalla? kömpelö |
+| fy6-9/17 | Kolmantena esimerkkinä: kylmää akkua ei tyypillisesti ladata. | Kolmas tyypillinen ohje on, että kylmää akkua ei ladata. | kuulostaa tavalta, ei ohjeelta |
 
 ## content/fi/FY6/fy6-9/inquiry.json
 
@@ -552,6 +566,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-13/46 | Eriste kasvattaa kapasitanssia kertoimella $\varepsilon_\text{r}$ ilmaan verrattuna. | Eriste kasvattaa kapasitanssin $\varepsilon_\text{r}$-kertaiseksi ilmaan verrattuna. | kömpelö 'kasvattaa kertoimella' |
 | fy6-13/48 | Suoran päätepiste on ruudukon kohdalla $Q = 120\,\mu\text{C}$ ja $U = 8\,\text{V}$. | Suora päättyy ruudukkoviivojen risteykseen, jossa $Q = 120\,\mu\text{C}$ ja $U = 8\,\text{V}$. | 'ruudukon kohdalla' epäselvä |
 | fy6-13/44 | jännite kasvaa suoraan ajan mukana, | jännite on suoraan verrannollinen aikaan, | epätarkka 'suoraan ajan mukana' |
+| fy6-13/5 | lisäksi latausaika ja perustelu kondensaattorin koskemattomuudelle | lisäksi latausaika ja perustelu sille, miksi kondensaattoriin ei saa koskea | koskemattomuus = eri asia |
 
 ## content/fi/FY6/fy6-13/inquiry.json
 
@@ -571,11 +586,19 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-13/kriteeri 19.1 | Vastauksessa on laskettu energia kaavalla $W = \tfrac{1}{2} C U^2$, ja tulos on noin $12\,\text{J}$. | Laskin energian kaavalla $W = \tfrac{1}{2} C U^2$, ja tulos on noin $12\,\text{J}$. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-13/kriteeri 19.2 | Vastaus kertoo, että koskettaessa kondensaattori purkautuu kehon kautta, ja päättelee, että kondensaattori on purettava ennen laitteen käsittelyä. | Kerroin, että koskettaessa kondensaattori purkautuu kehon kautta, ja päättelin, että kondensaattori on purettava ennen laitteen käsittelyä. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 
+## content/fi/FY6/fy6-13/kalvot.json
+
+| tunnus | vanha | uusi | miksi |
+|---|---|---|---|
+| fy6-13/36 | Avattua laitetta ei kosketa ennen kuin kondensaattorit on purettu. | Avattua laitetta ei kosketa, ennen kuin kondensaattorit on purettu. | pilkku ennen kuin -lauseesta |
+
 ## content/fi/FY6/fy6-13/lesson.md
 
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
 | fy6-13/33 | Ne vähentävät kenttää, joten | Ne heikentävät kenttää, joten | kenttä heikkenee, ei vähene |
+| fy6-13/13 | koska varattu kondensaattori voi olla vaarallinen vielä irrottamisen jälkeen. | koska ladattu kondensaattori voi olla vaarallinen vielä irrottamisen jälkeen. | termi ladattu; kokonaisvaraus nolla |
+| fy6-13/35 | joten avattua laitetta ei kosketa ennen kuin kondensaattorit on purettu. | joten avattua laitetta ei kosketa, ennen kuin kondensaattorit on purettu. | pilkku ennen kuin -lauseesta |
 
 ## content/fi/FY6/fy6-14/exercises/exercises.json
 
@@ -626,6 +649,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
 | fy6-15/52 | Laske virta, jolla tämä raja tulee vastaan. | Laske virta, jolla tämä raja saavutetaan. | puhekielinen |
+| fy6-15/49 | eikä luokan II hiustenkuivaajaa saa silti käyttää suihkussa. | eikä luokan II hiustenkuivaajaa saa käyttää suihkussa. | 'silti' ilman vastakohtaa |
 | fy6-15/51 | Mitä virtatiellä on sen kanssa sarjassa? | Mitkä muut resistanssit ovat kehon kanssa sarjassa? | 'sen' viittaa epäselvästi |
 | fy6-15/29 | Mikä osa siitä kuuluu muille osille? | Kuinka suuri osa siitä on ihmisen virtatien resistanssia? | 'kuuluu muille osille' epäselvä |
 
@@ -639,6 +663,18 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-15/56 | b) kylpyammeen ja kumikenkien virtojen suhde | b) kylpyammeessa ja kumikengät jalassa kulkevien virtojen suhde | kumikenkien virta? |
 | fy6-15/54 | Teho on kuin pienen hehkulampun, mutta | Teho on yhtä suuri kuin pienen hehkulampun teho, mutta | vajaa vertailu |
 | fy6-15/58 | lukemistarkkuus | lukematarkkuus | väärä yhdyssana |
+| fy6-15/35 | Märkä lattia, vahingoittunut kenkä tai samanaikainen kosketus esimerkiksi hanaan tai maadoitettuun laitteeseen ohittaisi kengät kokonaan, joten kengät eivät ole suoja. | Jos lattia olisi märkä, kenkä vaurioitunut tai ihminen koskisi samalla esimerkiksi hanaan tai maadoitettuun laitteeseen, kengät eivät enää rajoittaisi virtaa. Siksi kenkiä ei saa pitää suojana. | lattia ei ohita kenkiä |
+| fy6-15/34 | märkä lattia, vaurioitunut kenkä tai samanaikainen hanan kosketus ohittaa ne, | ne eivät suojaa, jos lattia on märkä, kenkä on vaurioitunut tai ihminen koskee samalla hanaan, | lattia ei ohita kenkiä |
+| fy6-15/40 | johto saisi kuumentua vaarallisen kuumaksi, ennen kuin | johto ehtisi kuumeta vaarallisesti, ennen kuin | 'saisi kuumentua kuumaksi' |
+| fy6-15/31 | joten märin käsin kosketus on hengenvaarallinen. | joten koskettaminen märin käsin on hengenvaarallista. | sanajärjestys ja kongruenssi |
+| fy6-15/32 | jolloin virta on kymmenkertainen. | jolloin virta on vähintään kymmenkertainen. | 'kymmenesosa tai vähemmän' vaatii vähintään |
+| fy6-15/33 | Kenkiä ei pidä pitää suojana. | Kenkiä ei saa pitää suojana. | 'pidä pitää' kömpelö |
+
+## content/fi/FY6/fy6-15/exit-ticket.json
+
+| tunnus | vanha | uusi | miksi |
+|---|---|---|---|
+| fy6-15/10 | Johto ja liitokset voivat kuumeta, eriste vaurioitua ja syttyä tulipalo. | Johto ja liitokset voivat kuumeta ja eriste vaurioitua, ja seurauksena voi olla tulipalo. | 'syttyä tulipalo' jää irralleen |
 
 ## content/fi/FY6/fy6-15/inquiry.json
 
@@ -653,6 +689,8 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-15/kriteeri 15.1 | Vastaus selittää, että vikavirta on suuri, joten sulake katkaisee virran. | Selitin, että vikavirta on suuri, joten sulake katkaisee virran. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-15/kriteeri 15.2 | Vastaus kertoo, mitä tapahtuisi ilman maadoitusta: virta kulkisi ihmisen kautta. | Kerroin, mitä tapahtuisi ilman maadoitusta: virta kulkisi ihmisen kautta. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-15/kriteeri 15.3 | Vastaus perustelee luokan II laitteen turvallisuuden kaksinkertaisella tai vahvistetulla eristyksellä. | Perustelin luokan II laitteen turvallisuuden kaksinkertaisella tai vahvistetulla eristyksellä. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
+| fy6-15/1 | Kerroin, että suojamaadoitusjohdin yhdistää rungon suojajohtimeen ja vikavirta kulkee sitä pitkin takaisin sähkönsyöttöön. | Kerroin, että suojamaadoitus yhdistää rungon suojajohtimeen ja vikavirta kulkee suojajohdinta pitkin takaisin sähkönsyöttöön. | suojamaadoitusjohdin on sama kuin suojajohdin |
+| fy6-15/6 | miksi laitteita ei pidä käyttää samaan aikaan, vaikka mikään niistä ei ole rikki, ja | miksi vedenkeitintä ja mikroaaltouunia ei pidä käyttää samaan aikaan, vaikka kumpikaan ei ole rikki, ja | mitä laitteita tarkoitetaan? |
 | fy6-15/2 | lyhyin askelin jalat yhdessä | hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin | miten askelletaan jalat yhdessä? |
 
 ## content/fi/FY6/fy6-15/kalvot.json
@@ -660,6 +698,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
 | fy6-15/61 | Yhdessä ne **ylittävät sulakkeen nimellisvirran**. | Niiden yhteinen virta **ylittää sulakkeen nimellisvirran**. | laitteet eivät ylitä virtaa |
+| fy6-15/9 | johto ja sen liitokset kuumenevat, eriste vaurioituu ja voi syttyä tulipalo. | johto ja sen liitokset kuumenevat ja eriste vaurioituu, ja seurauksena voi olla tulipalo. | luetaan: eriste syttyy tulipalo |
 | fy6-15/2 | lyhyin askelin jalat yhdessä | hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin | miten askelletaan jalat yhdessä? |
 
 ## content/fi/FY6/fy6-15/lesson.md
@@ -668,6 +707,12 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 |---|---|---|---|
 | fy6-15/46 | Se on vaihtojännitettä. | Verkkojännite on vaihtojännitettä. | 'se' viittaa epäselvästi |
 | fy6-15/3 | lattia on kuiva eikä ihminen koske samalla mihinkään muuhun maadoitettuun, kuten hanaan tai maadoitettuun laitteeseen: silloin virta kulkee kenkien ohi. | lattia on kuiva eikä ihminen koske samalla mihinkään maadoitettuun, kuten hanaan tai maadoitettuun laitteeseen. Jos hän koskee, virta kulkee kenkien ohi. | 'silloin' viittaa väärään ehtoon |
+| fy6-15/11 | Tulppasulakkeessa ohut lanka sulaa omasta lämpenemisestään, johdonsuojakatkaisija taas laukeaa ja käännetään takaisin päälle. | Tulppasulakkeessa ohut lanka kuumenee ja sulaa. Johdonsuojakatkaisija taas laukeaa, ja sen voi kääntää takaisin päälle. | 'sulaa lämpenemisestään' kömpelö |
+| fy6-15/12 | enintään $50\,\text{V}$ vaihtojännitteellä tai $120\,\text{V}$ tasajännitteellä, | enintään $50\,\text{V}$:n vaihtojännitteellä tai $120\,\text{V}$:n tasajännitteellä, | genetiivi puuttuu |
+| fy6-15/9 | johto ja sen liitokset kuumenevat, eriste vaurioituu ja voi syttyä tulipalo. | johto ja sen liitokset kuumenevat ja eriste vaurioituu, ja seurauksena voi olla tulipalo. | luetaan: eriste syttyy tulipalo |
+| fy6-15/14 | Keltaisesta TEST-painikkeesta suojan toiminta kokeillaan säännöllisesti. | Suojan toiminta kokeillaan säännöllisesti painamalla keltaista TEST-painiketta. | ohjeen sanajärjestys ja verbi |
+| fy6-15/13 | Tavallisissa oloissa sen kosketus ei aiheuta vaarallista virtaa. | Tavallisissa oloissa sen jännitteisen osan koskettaminen ei aiheuta vaarallista virtaa. | 'sen kosketus' epäselvä |
+| fy6-15/48 | kouristaa lihakset niin, ettei otteesta välttämättä pääse irti: | supistaa lihakset niin, ettei otetta välttämättä saa irti: | 'otteesta pääse irti' epäluonteva |
 | fy6-15/2 | lyhyin askelin jalat yhdessä | hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin | miten askelletaan jalat yhdessä? |
 
 ## content/fi/FY6/fy6-16/exercises/exercises.json
@@ -683,6 +728,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 |---|---|---|---|
 | fy6-16/44 | ja akkuun siitä varastoituu hyötysuhteen osuus. | ja akkuun siitä varastoituu hyötysuhteen mukainen osuus. | 'hyötysuhteen osuus' epäselvä |
 | fy6-16/45 | koska virta on neliössä. | koska teho on verrannollinen virran neliöön. | 'on neliössä' puhekieltä |
+| fy6-16/30 | koska pitkä suuri virta lämmittää liitoksia. | koska pitkään jatkuva suuri virta lämmittää liitoksia. | 'pitkä virta' epäselvä |
 
 ## content/fi/FY6/fy6-16/inquiry.json
 
@@ -698,6 +744,14 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | fy6-16/kriteeri 15.1 | Vastaus selittää, miksi kelattu johto kuumenee: kelalta siirtyy huonosti lämpöä ympäristöön. | Selitin, miksi kelattu johto kuumenee: kelalta siirtyy huonosti lämpöä ympäristöön. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-16/kriteeri 15.2 | Vastaus selittää, miksi löystynyt liitos on vaarallinen: teho keskittyy pieneen kohtaan pitkäksi aikaa. | Selitin, miksi löystynyt liitos on vaarallinen: teho keskittyy pieneen kohtaan pitkäksi aikaa. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
 | fy6-16/kriteeri 15.3 | Vastaus ehdottaa turvallisen ratkaisun, kuten latausaseman omalla ryhmällä ja vikavirtasuojalla. | Ehdotin turvallisen ratkaisun, kuten latausaseman omalla ryhmällä ja vikavirtasuojalla. | itsearviointi minä-muotoon ja menneeseen aikaan (B 253) |
+| fy6-16/2 | Ehdotin turvallisen ratkaisun, kuten latausaseman omalla ryhmällä ja vikavirtasuojalla. | Ehdotin turvallista ratkaisua, kuten latausasemaa, jolla on oma ryhmä ja vikavirtasuoja. | ehdottaa jotakin: partitiivi |
+
+## content/fi/FY6/fy6-16/kalvot.json
+
+| tunnus | vanha | uusi | miksi |
+|---|---|---|---|
+| fy6-16/23 | Oikea ratkaisu on **oma ryhmä**, kuten latausasemalle, tai kuormien **vuorottelu**. | Oikea ratkaisu on **oma ryhmä**, kuten latausasemalla, tai laitteiden käyttäminen **vuorotellen**. | väärä sija, kuormien vuorottelu epäselvä |
+| fy6-16/3 | **Sulake** suojaa johtoa: koko johdon poikkipinta-alan mukaan. | **Sulake** suojaa johtoa: sulakkeen koko valitaan johdon poikkipinta-alan mukaan. | luetaan 'koko johdon' |
 
 ## content/fi/FY6/fy6-16/lesson.md
 
@@ -705,6 +759,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 |---|---|---|---|
 | fy6-16/42 | Arvio: noin $40\,\text{kWh}$ noin $10\,\text{kW}$:n teholla kestää noin $4\,\text{h}$. | Arvio: noin $40\,\text{kWh}$:n lataus noin $10\,\text{kW}$:n teholla kestää noin $4\,\text{h}$. | energia ei kestä, lataus kestää |
 | fy6-16/41 | lataa teholla noin $3{,}7\,\text{kW}$, ja | lataa noin $3{,}7\,\text{kW}$:n teholla, ja | sanajärjestys |
+| fy6-16/22 | Oikea ratkaisu on oma ryhmä, kuten latausasemalle, tai kuormien vuorottelu. | Oikea ratkaisu on oma ryhmä, kuten latausasemalla, tai laitteiden käyttäminen vuorotellen. | väärä sija, kuormien vuorottelu epäselvä |
 
 ## content/fi/FY6/koe/solutions.md
 
@@ -718,6 +773,7 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | koe/18 | ja vertailu ionien liike-energiaan sekunnissa | ja sen vertailu ionien sekunnissa saamaan liike-energiaan | ”liike-energia sekunnissa” epäselvä |
 | koe/22 | jolloin energia on $16$ kertaa liian suuri. | jolloin energiaksi saadaan $16$-kertainen arvo. | ”kertaa liian suuri” |
 | koe/21 | jolloin varaus on sata kertaa liian suuri. | jolloin varaukseksi saadaan satakertainen arvo. | ”kertaa liian suuri” |
+| koe/12 | yli $120\,\text{V}$:n tasajännitteen kosketus voi ajaa kehon läpi vaarallisen virran, | yli $120\,\text{V}$:n tasajännitteen koskettaminen voi aiheuttaa kehon läpi vaarallisen virran, | käännösmäinen ”ajaa virran” |
 
 ## content/fi/FY6/koe/tasks.json
 
@@ -765,6 +821,8 @@ Tunnus on sama kuin tiedostossa README.md; + on lisätty erän aikana. Ensimmäi
 | sovella/19 | Tällä tavalla riittää tietää potentiaaliero, eikä | Silloin riittää tietää potentiaaliero, eikä | kömpelö sidossana |
 | sovella/21 | kuten keston $1{,}0\,\text{ms}$ tarkkuus. | kuten kestossa $1{,}0\,\text{ms}$. | epälooginen vertailu |
 | sovella/18 | Silmukkasäännön mukaan akun jännite | Silmukkasäännön mukaan akuston jännite | tehtävässä ”akusto” |
+| sovella/10 | Kondensaattori on pariston irrottamisen jälkeen edelleen $300\,\text{V}$:ssa, ja siinä on noin $15\,\text{J}$. Laite ei saa jännitettä pienestä paristosta, vaan kondensaattorista, joka | Kondensaattorin jännite on pariston irrottamisen jälkeen edelleen $300\,\text{V}$, ja kondensaattoriin on varastoitunut noin $15\,\text{J}$ energiaa. Vaarallinen jännite ei ole peräisin pienestä paristosta vaan kondensaattorista, joka | puhekielinen, vajaa; energia mainitsematta |
+| sovella/11 | että kondensaattorin varattu energia poistetaan | että kondensaattoriin varastoitunut energia poistetaan | energia ei ole varattu |
 
 ## content/fi/FY6/sovella/tasks.json
 

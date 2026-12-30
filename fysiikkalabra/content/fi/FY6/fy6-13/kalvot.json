@@ -373,7 +373,7 @@
      "p": "**Suuri kondensaattori voi olla vaarallinen myös irrotetussa laitteessa.**"
     }
    ],
-   "notes": "Esimerkki: $0{,}010\\,\\text{mm}$:n paperikerros kestää noin ${n:paper-Umax-V:3}\\,\\text{V}$. Avattua laitetta ei kosketa ennen kuin kondensaattorit on purettu."
+   "notes": "Esimerkki: $0{,}010\\,\\text{mm}$:n paperikerros kestää noin ${n:paper-Umax-V:3}\\,\\text{V}$. Avattua laitetta ei kosketa, ennen kuin kondensaattorit on purettu."
   },
   {
    "type": "esimerkki",

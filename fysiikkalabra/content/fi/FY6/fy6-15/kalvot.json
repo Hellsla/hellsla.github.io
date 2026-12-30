@@ -124,7 +124,7 @@
      "p": "Teho kasvaa $3^2 = 9$-kertaiseksi."
     },
     {
-     "p": "Jos virta on pitkään suurempi, johto ja sen liitokset kuumenevat, eriste vaurioituu ja voi syttyä tulipalo. Sulake katkaisee virran ennen sitä."
+     "p": "Jos virta on pitkään suurempi, johto ja sen liitokset kuumenevat ja eriste vaurioituu, ja seurauksena voi olla tulipalo. Sulake katkaisee virran ennen sitä."
     }
    ],
    "notes": "Pyydä ennuste (3 vai 9) ennen paljastusta. Sulakkeen koko valitaan johdon mukaan: johto määrää, kuinka suuren virran sulake saa päästää läpi."

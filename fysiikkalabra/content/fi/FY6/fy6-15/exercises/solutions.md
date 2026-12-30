@@ -26,7 +26,7 @@
 **Muunnokset:** $R = 2{,}3\,\text{k}\Omega = 2{,}3 \cdot 1000\,\Omega = 2300\,\Omega$; tulos ampeereista milliampeereiksi: $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{2300\,\Omega} = 0{,}100\,\text{A} = 100\,\text{mA}$
 **Vastaus:** $100\,\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $2{,}3\,\text{k}\Omega$.
-**Järkevyys:** Resistanssin $2300\,\Omega$ lukuarvo on kymmenkertainen jännitteen $230\,\text{V}$ lukuarvoon verrattuna, joten virta on kymmenesosa ampeerista eli noin $0{,}1\,\text{A}$. Virta on kaksinkertainen kammiovärinän vaaran rajaan noin $50\,\text{mA}$ verrattuna, joten märin käsin kosketus on hengenvaarallinen.
+**Järkevyys:** Resistanssin $2300\,\Omega$ lukuarvo on kymmenkertainen jännitteen $230\,\text{V}$ lukuarvoon verrattuna, joten virta on kymmenesosa ampeerista eli noin $0{,}1\,\text{A}$. Virta on kaksinkertainen kammiovärinän vaaran rajaan noin $50\,\text{mA}$ verrattuna, joten koskettaminen märin käsin on hengenvaarallista.
 
 ## fy6-15-L1-04
 **Annettu:** kosketusjännite $U = 230\,\text{V}$, virtatien resistanssi $R = 50\,\text{k}\Omega$
@@ -36,7 +36,7 @@
 **Muunnokset:** $R = 50\,\text{k}\Omega = 50 \cdot 1000\,\Omega = 50\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{50\,000\,\Omega} = 0{,}0046\,\text{A} = 4{,}6\,\text{mA}$
 **Vastaus:** $4{,}6\,\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $50\,\text{k}\Omega$.
-**Järkevyys:** Virta tuntuu selvästi, koska se on lähes kymmenkertainen tuntokynnykseen $0{,}5\,\text{mA}$ verrattuna, mutta se jää alle irrottamiskynnyksen $10\,\text{mA}$. Märin käsin resistanssi voi olla kymmenesosa tai vähemmän, jolloin virta on kymmenkertainen. Tulos pätee vain ehjillä, kuivilla kengillä ja kuivalla lattialla, kun ihminen ei koske samalla mihinkään maadoitettuun, kuten hanaan; muuten virta ohittaa kengät. Kenkiä ei pidä pitää suojana.
+**Järkevyys:** Virta tuntuu selvästi, koska se on lähes kymmenkertainen tuntokynnykseen $0{,}5\,\text{mA}$ verrattuna, mutta se jää alle irrottamiskynnyksen $10\,\text{mA}$. Märin käsin resistanssi voi olla kymmenesosa tai vähemmän, jolloin virta on vähintään kymmenkertainen. Tulos pätee vain ehjillä, kuivilla kengillä ja kuivalla lattialla, kun ihminen ei koske samalla mihinkään maadoitettuun, kuten hanaan; muuten virta ohittaa kengät. Kenkiä ei saa pitää suojana.
 
 ## fy6-15-L1-05
 **Annettu:** johtimien resistanssi $R = 0{,}20\,\Omega$, virta $I = 16\,\text{A}$
@@ -85,7 +85,7 @@ Virta $I_\text{C}$ on ilmoitettu kahdella merkitsevällä numerolla kuten resist
 
 Jännitteen mukaan järjestys olisi eri: ensin A, sitten B ja C, joiden jännite on sama, ja viimeisenä D. Tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise: tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
 
-Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näillä arvoilla alle irrottamiskynnyksen $10\,\text{mA}$, mutta kenkiä ei voi pitää sähköiskulta suojaavina: märkä lattia, vaurioitunut kenkä tai samanaikainen hanan kosketus ohittaa ne, eikä mitään virtaa voi pitää varmasti turvallisena. Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$, ja tilanteen C virta ylittää kammiovärinän vaaran rajan $50\,\text{mA}$.
+Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näillä arvoilla alle irrottamiskynnyksen $10\,\text{mA}$, mutta kenkiä ei voi pitää sähköiskulta suojaavina: ne eivät suojaa, jos lattia on märkä, kenkä on vaurioitunut tai ihminen koskee samalla hanaan, eikä mitään virtaa voi pitää varmasti turvallisena. Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$, ja tilanteen C virta ylittää kammiovärinän vaaran rajan $50\,\text{mA}$.
 
 ## fy6-15-L2-01
 **Annettu:** nimellisvirta $I_\text{s} = 16\,\text{A}$, jännite $U = 230\,\text{V}$, päällä olevat tehot $P_1 = 2000\,\text{W}$ ja $P_2 = 1200\,\text{W}$
@@ -239,7 +239,7 @@ Rakennuksen kiinteään sähköverkkoon liitettävän laitteiston asentaa sähk�
 **Muunnokset:** $R_\text{keho} = 1{,}5 \cdot 1000\,\Omega = 1500\,\Omega$ ja $R_\text{k} = 30 \cdot 1000\,\Omega = 30\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 30\,000\,\Omega} = \dfrac{230\,\text{V}}{31\,500\,\Omega} = 0{,}007302\,\text{A} = 7{,}3\,\text{mA}$
 **Vastaus:** $7{,}3\,\text{mA}$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$.
-**Järkevyys:** Ilman kenkiä virta olisi $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, yli kammiovärinän vaaran rajan. Kengät ja kuiva lattia pienentävät virran alle irrottamiskynnyksen $10\,\text{mA}$, mutta virta tuntuu, koska se on yli tuntokynnyksen $0{,}5\,\text{mA}$. Raja on suuntaa antava, ja joillakin ihmisillä se on pienempi. Märkä lattia, vahingoittunut kenkä tai samanaikainen kosketus esimerkiksi hanaan tai maadoitettuun laitteeseen ohittaisi kengät kokonaan, joten kengät eivät ole suoja.
+**Järkevyys:** Ilman kenkiä virta olisi $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, yli kammiovärinän vaaran rajan. Kengät ja kuiva lattia pienentävät virran alle irrottamiskynnyksen $10\,\text{mA}$, mutta virta tuntuu, koska se on yli tuntokynnyksen $0{,}5\,\text{mA}$. Raja on suuntaa antava, ja joillakin ihmisillä se on pienempi. Jos lattia olisi märkä, kenkä vaurioitunut tai ihminen koskisi samalla esimerkiksi hanaan tai maadoitettuun laitteeseen, kengät eivät enää rajoittaisi virtaa. Siksi kenkiä ei saa pitää suojana.
 
 ## fy6-15-L3-03
 **Annettu:** kuvaajan $(r, V)$ maan potentiaali; jalat etäisyyksillä $r_1 = 2{,}0\,\text{m}$ ja $r_2 = 3{,}0\,\text{m}$; virtatien resistanssi $R = 4{,}0\,\text{k}\Omega$
@@ -266,7 +266,7 @@ Kauempana käyrä loivenee: kohtien $4{,}0\,\text{m}$ ja $6{,}0\,\text{m}$ väli
 **Kaava:** $$\begin{aligned} P &= RI^2 \\ \Delta T &= kP \\ &= kRI^2 \\ I_\text{max}^2 &= \dfrac{\Delta T_\text{max}}{kR} \\ I_\text{max} &= \sqrt{\dfrac{\Delta T_\text{max}}{kR}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: lämpötilan nousu on sama kelvineinä ja celsiusasteina, ja tuloksen yksikkö $1\,\text{K/W}$ saadaan suoraan taulukon yksiköistä.
 **Sijoitus:** Virta on $I_\text{max} = \sqrt{\dfrac{50\,\text{K}}{0{,}2974\,\text{K/W} \cdot 0{,}40\,\Omega}} = \sqrt{420{,}3\,\text{A}^2} = 20{,}50\,\text{A}$
-**Vastaus:** $20\,\text{A}$, kaksi merkitsevää numeroa kuten rajassa $50\,\text{K}$ (kohta a: $k \approx 0{,}30\,\text{K/W}$). Raja-arvo pyöristetään alaspäin, jotta raja ei ylity. c) Virralla $16\,\text{A}$ lämpötilan nousu on $$\begin{aligned} \Delta T &= 0{,}2974 \cdot 0{,}40 \cdot 16^2\,\text{K} \\ &= 30\,\text{K} \end{aligned}$$, alle rajan $50\,\text{K}$, ja $16\,\text{A}$ on pienempi kuin johdon sallima noin $20\,\text{A}$, joten $16\,\text{A}$:n sulake sopii tälle johdolle. Virralla $25\,\text{A}$ nousu olisi $0{,}2974 \cdot 0{,}40 \cdot 25^2\,\text{K} = 74\,\text{K}$, yli rajan, joten $25\,\text{A}$:n sulake ei suojaisi johtoa: johto saisi kuumentua vaarallisen kuumaksi, ennen kuin sulake laukeaa.
+**Vastaus:** $20\,\text{A}$, kaksi merkitsevää numeroa kuten rajassa $50\,\text{K}$ (kohta a: $k \approx 0{,}30\,\text{K/W}$). Raja-arvo pyöristetään alaspäin, jotta raja ei ylity. c) Virralla $16\,\text{A}$ lämpötilan nousu on $$\begin{aligned} \Delta T &= 0{,}2974 \cdot 0{,}40 \cdot 16^2\,\text{K} \\ &= 30\,\text{K} \end{aligned}$$, alle rajan $50\,\text{K}$, ja $16\,\text{A}$ on pienempi kuin johdon sallima noin $20\,\text{A}$, joten $16\,\text{A}$:n sulake sopii tälle johdolle. Virralla $25\,\text{A}$ nousu olisi $0{,}2974 \cdot 0{,}40 \cdot 25^2\,\text{K} = 74\,\text{K}$, yli rajan, joten $25\,\text{A}$:n sulake ei suojaisi johtoa: johto ehtisi kuumeta vaarallisesti, ennen kuin sulake laukeaa.
 **Järkevyys:** Tarkistus: virralla $20{,}5\,\text{A}$ teho on $0{,}40 \cdot 20{,}5^2\,\text{W} = 168\,\text{W}$ ja nousu $0{,}2974 \cdot 168\,\text{K} = 50\,\text{K}$. Raja $20{,}5\,\text{A}$ on suurempi kuin suurin mitattu virta $16\,\text{A}$, joten se on ekstrapolaatio. Virta kasvaa $20{,}5 : 16 = 1{,}28$-kertaiseksi, joten teho ja lämpötilan nousu kasvavat $1{,}28^2 = 1{,}64$-kertaisiksi, joten $30{,}4\,\text{K} \cdot 1{,}64 = 50\,\text{K}$.
 
 ## fy6-15-L3-05

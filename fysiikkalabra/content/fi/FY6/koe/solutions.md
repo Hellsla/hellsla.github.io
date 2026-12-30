@@ -625,7 +625,7 @@ Häviöt ovat yhteensä noin $14\,\%$ siirrettävästä tehosta, kun $51{,}2\,\t
 
 Akusto, jonka jännite on $51{,}2\,\text{V}$, on siis parempi: samalla teholla virta on pienempi, häviöt ovat pienemmät ja kaapeli voi olla ohuempi.
 
-Jännitteen nostamista rajoittaa turvallisuus: yli $120\,\text{V}$:n tasajännitteen kosketus voi ajaa kehon läpi vaarallisen virran, joten suurjänniteakusto tarvitsee paremman eristyksen ja suojauksen.
+Jännitteen nostamista rajoittaa turvallisuus: yli $120\,\text{V}$:n tasajännitteen koskettaminen voi aiheuttaa kehon läpi vaarallisen virran, joten suurjänniteakusto tarvitsee paremman eristyksen ja suojauksen.
 **Järkevyys:** Nimellisjännitteen käyttö aliarvioi virran: resistansseissa jännite pienenee jo noin $1{,}8\,\text{V}$ eli $14\,\%$.
 
 Kun ratkaistaan $P = (E - RI)\,I$, missä $R = 4{,}5\,\text{m}\Omega$, virraksi saadaan noin $470\,\text{A}$ ja kaapelin lämpötehoksi noin $870\,\text{W}$, joten johtopäätös vain vahvistuu.

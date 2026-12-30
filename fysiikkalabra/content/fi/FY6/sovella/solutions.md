@@ -311,11 +311,11 @@ Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaal
 ### d)
 **Kysytty:** miksi kondensaattori voi olla vaarallinen pariston irrottamisen jälkeen, kuinka suuri virta kulkisi laskennallisesti kehon läpi ja miksi huolto kuuluu ammattilaiselle
 **Periaate:** Kondensaattorin levyillä on varaukset $+Q$ ja $-Q$, ja energia on varastoitunut levyjen väliseen sähkökenttään. Jännite ei katoa, kun lataava paristo irrotetaan. Vaara riippuu varastoituneesta energiasta ja jännitteestä, ei paristosta. Virran suuruus kehon läpi saadaan jännitteestä ja resistanssista.
-**Mallivastaus:** *Vaara.* Kondensaattori on pariston irrottamisen jälkeen edelleen $300\,\text{V}$:ssa, ja siinä on noin $15\,\text{J}$. Laite ei saa jännitettä pienestä paristosta, vaan kondensaattorista, joka voi purkautua korjaajan kehon kautta.
+**Mallivastaus:** *Vaara.* Kondensaattorin jännite on pariston irrottamisen jälkeen edelleen $300\,\text{V}$, ja kondensaattoriin on varastoitunut noin $15\,\text{J}$ energiaa. Vaarallinen jännite ei ole peräisin pienestä paristosta vaan kondensaattorista, joka voi purkautua korjaajan kehon kautta.
 
 *Virta.* Lasketaan idealisoitu arvio kuvitellussa kosketustilanteessa. Jos kehon resistanssi on $1{,}0\,\text{k}\Omega$, virta olisi aluksi $I = \dfrac{U}{R} = \dfrac{300\,\text{V}}{1{,}0 \cdot 10^{3}\,\Omega} = 0{,}30\,\text{A}$. Se on moninkertainen verrattuna muutamaan kymmeneen milliampeeriin, jotka voivat jo olla vaarallisia. Virta pienenee kondensaattorin purkautuessa, mutta alun virta riittää vaaralliseen sähköiskuun.
 
-*Huolto kuuluu ammattilaiselle.* Turvallinen huolto edellyttää, että kondensaattorin varattu energia poistetaan hallitusti ja jännitteettömyys varmistetaan luotettavasti ennen kuin laitteen sisäosiin kosketaan. Tämä vaatii perehtymistä laitteeseen sekä oikeat välineet ja menettelyt, joten huoltoa ei saa yrittää ilman asianmukaista pätevyyttä.
+*Huolto kuuluu ammattilaiselle.* Turvallinen huolto edellyttää, että kondensaattoriin varastoitunut energia poistetaan hallitusti ja jännitteettömyys varmistetaan luotettavasti ennen kuin laitteen sisäosiin kosketaan. Tämä vaatii perehtymistä laitteeseen sekä oikeat välineet ja menettelyt, joten huoltoa ei saa yrittää ilman asianmukaista pätevyyttä.
 
 *Johtopäätös.* Laitetta ei saa avata heti. Vaara johtuu kondensaattorin varastoimasta energiasta ja jännitteestä eikä pariston koosta. Laskettu virta on idealisoitu suuruusluokka-arvio eikä kuvaus todellisesta sähköiskusta: kehon resistanssi vaihtelee esimerkiksi ihon kosteuden mukaan, ja virta pienenee kondensaattorin purkautuessa.
 

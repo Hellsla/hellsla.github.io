@@ -205,7 +205,7 @@ Virta ei ole suurin silloin, kun jännite tai varaus on suurin, vaan silloin, ku
 
 ## fy6-13-L3-04
 **Annettu:** latausvirta $I = 15\,\text{mA}$, taulukon pisteet $(t;\ U)$: $(0\,\text{s};\ 0\,\text{V})$, $(2\,\text{s};\ 203\,\text{V})$, $(4\,\text{s};\ 396\,\text{V})$, $(6\,\text{s};\ 607\,\text{V})$, $(8\,\text{s};\ 805\,\text{V})$, $(10\,\text{s};\ 992\,\text{V})$ ja $(12\,\text{s};\ 1201\,\text{V})$, iskun jännite $1{,}8\,\text{kV}$, purkautumisaika $5{,}0\,\text{ms}$
-**Kysytty:** iskun keskimääräinen teho $P$ kilowatteina, lisäksi latausaika ja perustelu kondensaattorin koskemattomuudelle
+**Kysytty:** iskun keskimääräinen teho $P$ kilowatteina, lisäksi latausaika ja perustelu sille, miksi kondensaattoriin ei saa koskea
 **Periaate:** Vakiovirralla varaus on $Q = It$ ja kondensaattorille $Q = CU$, joten $U = \tfrac{I}{C} t$: jännite on suoraan verrannollinen aikaan, ja suoran kulmakerroin on $\tfrac{I}{C}$. Kun kapasitanssi tunnetaan, iskussa vapautuva energia on kondensaattorin energia $\tfrac{1}{2} C U^2$, ja keskimääräinen teho saadaan jakamalla se purkautumisajalla.
 **Kuvaajan lukeminen:** Pisteet asettuvat origon kautta kulkevalle suoralle, ja jännite kasvaa noin $100\,\text{V}$ sekunnissa. Kulmakerroin luetaan sovitetun suoran kahdesta kaukana toisistaan olevasta pisteestä, origosta ja pisteestä $(12\,\text{s};\ 1200\,\text{V})$: $\tfrac{1200\,\text{V}}{12\,\text{s}} = 100\,\tfrac{\text{V}}{\text{s}}$.
 **Kaava:** $$\begin{aligned} Q &= I t \\ Q &= C U \\ U &= \dfrac{I}{C}\,t = k t \\ C &= \dfrac{I}{k} \\ W &= \tfrac{1}{2} Q U \\ Q &= C U \\ W &= \tfrac{1}{2} C U^2 \\ P &= \dfrac{W}{t} \end{aligned}$$

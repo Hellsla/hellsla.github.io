@@ -1,6 +1,6 @@
 # FY6: turvallisuustekstien kieliehdotukset (B-rivit, opettajalle)
 
-Mitään näistä ei ole tehty. Ehdotukset eivät muuta ohjeen sisältöä, ellei miksi-sarake sano sitä. Tunnukset ovat samat kuin tiedostossa README.md.
+Tehty 2026-12-30: fy6-15/2 ja /3 (B 1197, B 1207) ja 36 muuta (B 1199). fy6-15/45 jää ennalleen. Kriteerien 15/1 ja 16/2 lopullinen sanamuoto on tiedostossa `muutokset-lisaera.md`. Ehdotukset eivät muuta ohjeen sisältöä, ellei miksi-sarake sano sitä. Tunnukset ovat samat kuin tiedostossa README.md.
 
 ## Ohje, jonka voi ymmärtää väärin (tärkeimmät ensin)
 

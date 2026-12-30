@@ -171,7 +171,7 @@ Väite, jonka mukaan elektronit liikkuvat kytkimen raon yli, on väärin, koska 
 **Periaate:** Sähkövirta kulkee vain suljetussa virtapiirissä, jossa varaus kiertää paristosta komponentin läpi takaisin paristoon. Virta ei kulu lampussa, vaan sama virta tulee lamppuun ja lähtee siitä. Paksu johto päästää virran kulkemaan paljon helpommin kuin lampun hehkulanka, joten lähes koko virta kulkee johdon kautta.
 **Mallivastaus:** a) Lamppu ei pala piirissä A. Silmukka ei ole suljettu, koska lampun toinen napa ja pariston miinusnapa eivät ole yhteydessä, joten varaus ei pääse kiertämään eikä virta kulje missään. Opiskelijan virhe on ajatella, että virta kuluu lampussa loppuun: virta ei kulu, vaan varaus kiertää ja palaa paristoon, ja siksi paluujohto tarvitaan.
 
-b) Lamppu ei pala piirissä B. Lamppu on ohitettu paksulla johdolla, ja varaus kulkee silmukan suljettuna pitävän johdon kautta lampun ohi. Lampun läpi ei kulje virtaa, joten siihen ei siirry energiaa. Johto yhdistää lampun kannat, joten se ohittaa lampun; tämä on oikosulku, jota ei saa tehdä todellisella paristolla, koska paristo ja johto voivat lämmetä.
+b) Lamppu ei pala piirissä B. Paksu johto yhdistää lampun navat, joten varaus kulkee johtoa pitkin lampun ohi. Lampun läpi ei juuri kulje virtaa, joten siihen ei juuri siirry energiaa. Tämä on oikosulku, jota ei saa tehdä todellisella paristolla, koska paristo ja johto voivat lämmetä.
 
 c) Piiri A korjataan yhdistämällä lampun toinen napa johdolla pariston miinusnapaan, jolloin syntyy suljettu silmukka ja virta kulkee lampun läpi.
 

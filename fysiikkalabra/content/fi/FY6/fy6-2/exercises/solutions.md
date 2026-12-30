@@ -174,7 +174,7 @@ $\Delta U_{200} = 0{,}005 \cdot 1{,}8\,\text{V} + 2 \cdot 0{,}1\,\text{V} = 0{,}
 ## fy6-2-L2-06
 **Kysytty:** mitä tehdään, kun virta-alueella $200\,\text{mA}$ mittarin näytössä lukee OL.
 **Periaate:** OL tarkoittaa, että mitattava arvo on yli valitun mittausalueen. Se ei ole vikailmoitus eikä tarkoita nollaa. Kun suuruusluokkaa ei tiedetä, mittaus aloitetaan suurimmalta alueelta ja siirrytään pienimmälle alueelle, jolle lukema mahtuu.
-**Mallivastaus:** Lampun virta on suurempi kuin $200\,\text{mA}$, joten valitaan suurempi virta-alue, virta katkaistaan tai piiri avataan, ja vasta sitten punainen johto siirretään suurille virroille tarkoitettuun liittimeen.
+**Mallivastaus:** Lampun virta on suurempi kuin $200\,\text{mA}$, joten tarvitaan suurempi virta-alue. Ensin virta katkaistaan tai piiri avataan. Vasta sitten punainen johto siirretään suurille virroille tarkoitettuun liittimeen ja valitsin käännetään suuremmalle alueelle.
 
 Kun lukema saadaan, voidaan siirtyä pienimmälle alueelle, jolle lukema mahtuu, jotta virheraja pienenee.
 
