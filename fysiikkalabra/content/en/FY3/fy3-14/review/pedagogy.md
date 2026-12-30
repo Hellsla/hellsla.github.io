@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 18eae900b2cd486b
+CONTENT-HASH: f7fd036f4b7dc9b3
 
 ## Blocking
 
 ## Polish
-- content/en/FY3/fy3-14/inquiry.json:245 — the task still says "measurements" although the hint now says "recorded" and the numbers are model values — "record both results in the table".
+- None.
 
 ## Checked
-- batch delta review: "if there is enough water", "unless all the water freezes" and "all the ice" correctly narrow the limiting cases and agree with the four final states; "recorded" is clear.
+batch delta review: koe-oikea diff (prompt now asks for s and the reason for the difference; criteria in first person, observable and matching the prompt and task); subscripts now w/i, matching the rest of the English lesson.
