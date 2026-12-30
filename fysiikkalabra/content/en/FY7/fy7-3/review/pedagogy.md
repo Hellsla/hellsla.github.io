@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 03ea164fcdf5c12f
+CONTENT-HASH: 90306474982e3e20
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-B 1220 content corrections, items 68–75, delta (en rows): compass set-up steps and the new question.
+B 1224 delta: koe-maa step 7 now says how to change the distance (raise the compass on a thin book); it works with the set-up of step 2.

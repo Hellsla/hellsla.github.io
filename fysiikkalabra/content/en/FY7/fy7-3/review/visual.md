@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 03ea164fcdf5c12f
+CONTENT-HASH: 90306474982e3e20
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: judged from the text diff, without captures of this language.
+Delta review of the B 1220 corrections and the B 1224 sentence (plain text at the end of koe-maa step 7), judged from the text diff; no new capture was needed. No captures of this language were opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
