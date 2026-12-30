@@ -48,7 +48,7 @@
       "id": "fy8-2-L1-06",
       "level": 1,
       "core": true,
-      "text": "Oppilas katsoo spektroskoopilla valonlähdettä ja näkee jatkuvan värikaistan, jonka päällä on useita kapeita tummia viivoja. Mikä seuraavista selittää tämän spektrin?",
+      "text": "Opiskelija katsoo spektroskoopilla valonlähdettä ja näkee jatkuvan värikaistan, jonka päällä on useita kapeita tummia viivoja. Mikä seuraavista selittää tämän spektrin?",
       "kind": [
         "concept"
       ],
@@ -90,12 +90,12 @@
     {
       "id": "fy8-2-L1-08",
       "level": 1,
-      "text": "Oppilas ratkaisi tehtävän näin: ”Vetyatomi siirtyy tilasta $n = 2$, jonka energia on $E_2 = -3{,}40\\,\\text{eV}$, tilaan $n = 3$, jonka energia on $E_3 = -1{,}51\\,\\text{eV}$. Fotonin energia on tilojen erotus $$\n\\begin{aligned}\nE_3 - E_2 &= -1{,}51\\,\\text{eV} \\\\\n&- (-3{,}40\\,\\text{eV})\n\\end{aligned}\n$$, eli $E_3 - E_2 = 1{,}89\\,\\text{eV}$, joten atomi lähettää fotonin, jonka energia on $1{,}89\\,\\text{eV}$.”\n\nLukuarvo on oikein, mutta johtopäätös ei ole. Mikä oppilaan päättelyssä on virhe?",
+      "text": "Opiskelija ratkaisi tehtävän näin: ”Vetyatomi siirtyy tilasta $n = 2$, jonka energia on $E_2 = -3{,}40\\,\\text{eV}$, tilaan $n = 3$, jonka energia on $E_3 = -1{,}51\\,\\text{eV}$. Fotonin energia on tilojen erotus $$\n\\begin{aligned}\nE_3 - E_2 &= -1{,}51\\,\\text{eV} \\\\\n&- (-3{,}40\\,\\text{eV})\n\\end{aligned}\n$$, eli $E_3 - E_2 = 1{,}89\\,\\text{eV}$, joten atomi lähettää fotonin, jonka energia on $1{,}89\\,\\text{eV}$.”\n\nLukuarvo on oikein, mutta johtopäätös ei ole. Mikä opiskelijan päättelyssä on virhe?",
       "kind": [
         "error",
         "concept"
       ],
-      "answer": "Siirtymässä ylemmälle tilalle atomin energia kasvaa, joten atomi absorboi fotonin eikä lähetä sitä.",
+      "answer": "Siirtymässä ylempään tilaan atomin energia kasvaa, joten atomi absorboi fotonin eikä lähetä sitä.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -108,9 +108,9 @@
           "feedback": "Tilojen energioiden erotus on suoraan fotonin energia $hf$. Planckin vakiota tarvitaan vasta, kun energiasta lasketaan taajuus tai aallonpituus, eikä erotusta jaeta sillä."
         },
         {
-          "text": "Siirtymässä ylemmälle tilalle atomin energia kasvaa, joten atomi absorboi fotonin eikä lähetä sitä.",
+          "text": "Siirtymässä ylempään tilaan atomin energia kasvaa, joten atomi absorboi fotonin eikä lähetä sitä.",
           "correct": true,
-          "feedback": "Oikein: tila $n = 3$ on ylempi kuin tila $n = 2$. Atomi voi nousta ylemmälle tilalle vain ottamalla vastaan fotonin, jonka energia on tilojen erotus $1{,}89\\,\\text{eV}$. Lähettäminen vaatisi siirtymän ylemmästä alempaan."
+          "feedback": "Oikein: tila $n = 3$ on ylempi kuin tila $n = 2$. Atomi voi nousta ylempään tilaan vain ottamalla vastaan fotonin, jonka energia on tilojen erotus $1{,}89\\,\\text{eV}$. Lähettäminen vaatisi siirtymän ylemmästä alempaan."
         },
         {
           "text": "Näkyvän valon fotonin energia on yli $3\\,\\text{eV}$, joten näin pieni energiaero ei voi tuottaa valoa.",
@@ -137,13 +137,13 @@
     {
       "id": "fy8-2-L2-02",
       "level": 2,
-      "text": "Malliatomilla on kolme energiatilaa: perustila $0$ sekä viritystilat $1{,}85\\,\\text{eV}$ ja $4{,}00\\,\\text{eV}$. Kuuma kaasu, jossa on tällaisia atomeja, lähettää kolmea eri viivaa. Mikä on viivoista pisimmän aallonpituus? Anna vastaus nanometreinä.",
+      "text": "Malliatomilla on kolme energiatilaa: perustila $0$ sekä viritystilat $1{,}85\\,\\text{eV}$ ja $4{,}00\\,\\text{eV}$. Kun tällaisista atomeista koostuva kaasu on kuumaa, sen emissiospektrissä on kolme viivaa. Mikä on viivojen aallonpituuksista pisin? Anna vastaus nanometreinä.",
       "answer": 670,
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
         {"value": 310, "feedback": "Tämä on lyhimmän aallonpituuden viiva. Miten fotonin energia ja aallonpituus riippuvat toisistaan?"},
-        {"value": 576.7, "feedback": "Tämä viiva ei ole pisin. Käy läpi kaikki kolme siirtymää ja vertaa niiden energioita."}
+        {"value": 576.7, "feedback": "Tämä ei ole aallonpituuksista pisin. Käy läpi kaikki kolme siirtymää ja vertaa niiden energioita."}
       ]
     },
     {
@@ -218,7 +218,7 @@
     {
       "id": "fy8-2-L2-06",
       "level": 2,
-      "text": "Auringon spektristä, jossa on kirkkaalla jatkuvalla taustalla tummia viivoja, mitattiin seitsemän tummaa viivaa (esimerkkiaineisto). Vertailuna ovat alkuaineiden viivojen aallonpituudet: vety $434{,}0\\,\\text{nm}$, $486{,}1\\,\\text{nm}$ ja $656{,}3\\,\\text{nm}$, kalsium (kalsiumioni) $393{,}4\\,\\text{nm}$, magnesium $518{,}4\\,\\text{nm}$ ja natrium $589{,}0\\,\\text{nm}$.\n\na) Mitkä viivat A–G voi tunnistaa ja mitä alkuaineita Auringon ilmakehässä siis on? Miksi viivat ovat tummia? Mikä viivoista jää tunnistamatta?\n\nb) Vedyn viivat syntyvät, kun atomi nousee tilasta $n = 2$, jonka energia on $-3{,}40\\,\\text{eV}$, ylemmälle tilalle. Mikä on sen tilan energia, jolle atomi nousee absorboidessaan viivan C fotonin? Anna vastaus elektronivoltteina.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Auringon spektristä, jossa on kirkkaalla jatkuvalla taustalla tummia viivoja, mitattiin seitsemän tummaa viivaa (esimerkkiaineisto). Vertailuna ovat alkuaineiden viivojen aallonpituudet: vety $434{,}0\\,\\text{nm}$, $486{,}1\\,\\text{nm}$ ja $656{,}3\\,\\text{nm}$, kalsium (kalsiumioni) $393{,}4\\,\\text{nm}$, magnesium $518{,}4\\,\\text{nm}$ ja natrium $589{,}0\\,\\text{nm}$.\n\na) Mitkä viivat A–G voi tunnistaa ja mitä alkuaineita Auringon ilmakehässä siis on? Miksi viivat ovat tummia? Mikä viivoista jää tunnistamatta?\n\nb) Vedyn viivat syntyvät, kun atomi nousee tilasta $n = 2$, jonka energia on $-3{,}40\\,\\text{eV}$, ylempään tilaan. Mikä on sen tilan energia, johon atomi nousee absorboidessaan viivan C fotonin? Anna vastaus elektronivoltteina.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -267,7 +267,7 @@
     {
       "id": "fy8-2-L2-07",
       "level": 2,
-      "text": "Oppilas tutkii spektroskoopilla kahta valonlähdettä: hehkulamppua ja elohopeakaasupurkausputkea. Spektroskoopin okulaarin asteikon lukema $x$ on millimetreinä.\n\na) Millaisen spektrin oppilas näkee kummastakin lähteestä ja miten ne erottaa toisistaan?\n\nb) Asteikko kalibroidaan elohopeaputken tunnetuilla viivoilla (taulukko, esimerkkiaineisto). Toisessa putkessa on tuntematon kaasu, ja sen sinivihreän viivan kohdalla lukema on $x = 16{,}4\\,\\text{mm}$. Piirrä kalibrointikuvaaja $(x, \\lambda)$, sovita siihen suora ja määritä viivan aallonpituus nanometreinä.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Opiskelija tutkii spektroskoopilla kahta valonlähdettä: hehkulamppua ja elohopeakaasupurkausputkea. Spektroskoopin okulaarin asteikon lukema $x$ on millimetreinä.\n\na) Millaisen spektrin opiskelija näkee kummastakin lähteestä ja miten ne erottaa toisistaan?\n\nb) Asteikko kalibroidaan elohopeaputken tunnetuilla viivoilla (taulukko, esimerkkiaineisto). Toisessa putkessa on tuntematon kaasu, ja sen sinivihreän viivan kohdalla lukema on $x = 16{,}4\\,\\text{mm}$. Piirrä kalibrointikuvaaja $(x, \\lambda)$, sovita siihen suora ja määritä viivan aallonpituus nanometreinä.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "experiment",
         "data",
@@ -323,7 +323,7 @@
         {
           "text": "Spektri B",
           "figure": "fy8-2/pick-kolme",
-          "feedback": "Viiva $653\\,\\text{nm}$ vastaa siirtymää tilasta $2$ tilaan $4$. Kylmän kaasun atomit ovat perustilassa, joten ne absorboivat vain perustilasta lähteviä siirtymiä, eikä tätä viivaa synny."
+          "feedback": "Viiva $653\\,\\text{nm}$ vastaa siirtymää tilasta $2$ tilaan $4$. Kylmän kaasun atomit ovat perustilassa, joten ne absorboivat vain fotoneja, joiden energia vastaa perustilasta lähtevää siirtymää. Siksi tätä viivaa ei synny."
         },
         {
           "text": "Spektri C",
@@ -356,7 +356,7 @@
     {
       "id": "fy8-2-L3-01",
       "level": 3,
-      "text": "Vedyn näkyvät spektriviivat syntyvät, kun atomi siirtyy ylemmältä tasolta tasolle $n = 2$, jonka energia on $-3{,}40\\,\\text{eV}$. Mitä ylempää tasoa käytetään, sitä lyhyempi on viivan aallonpituus, mutta viivat eivät koskaan ylitä tiettyä rajaa. Hyvin ylhäällä olevien tasojen energia on lähes nolla.\n\nMikä on tämän sarjan lyhin mahdollinen aallonpituus? Anna vastaus nanometreinä.",
+      "text": "Vedyn näkyvät spektriviivat syntyvät, kun atomi siirtyy ylemmältä tasolta tasolle $n = 2$, jonka energia on $-3{,}40\\,\\text{eV}$. Mitä ylemmältä tasolta siirtymä alkaa, sitä lyhyempi on viivan aallonpituus, mutta aallonpituus ei ole koskaan tiettyä rajaa lyhyempi. Hyvin ylhäällä olevien tasojen energia on lähes nolla.\n\nMikä on tämän sarjan lyhin mahdollinen aallonpituus? Anna vastaus nanometreinä.",
       "answer": 365,
       "unit": "nm",
       "tolerance": 0.02,
@@ -373,7 +373,7 @@
         "concept",
         "reasoning"
       ],
-      "answer": "Fotonin energia on $E = \\tfrac{hc}{\\lambda} \\approx 0{,}083\\,\\text{eV}$, mikä on värähtelytilojen energiaerojen alueella $0{,}08$–$0{,}5\\,\\text{eV}$, joten molekyyli voi absorboida fotonin: absorptio vaatii, että fotonin energia on täsmälleen kahden tilan erotus. Näkyvän valon fotonin energia $1{,}7$–$3{,}3\\,\\text{eV}$ on yli kolme kertaa suurempi kuin suurinkaan värähtelytilojen ero, joten mikään värähtelysiirtymä ei vastaa sitä ja näkyvä valo kulkee läpi.",
+      "answer": "Fotonin energia on $E = \\tfrac{hc}{\\lambda} \\approx 0{,}083\\,\\text{eV}$, mikä on värähtelytilojen energiaerojen alueella $0{,}08$–$0{,}5\\,\\text{eV}$, joten molekyyli voi absorboida fotonin: absorptio vaatii, että fotonin energia on täsmälleen kahden tilan erotus. Näkyvän valon fotonin energia $1{,}7$–$3{,}3\\,\\text{eV}$ on yli kolme kertaa niin suuri kuin suurinkin värähtelytilojen ero, joten mikään värähtelysiirtymä ei vastaa sitä ja näkyvä valo kulkee läpi.",
       "unit": "",
       "tolerance": 0.02
     },
@@ -388,7 +388,7 @@
     {
       "id": "fy8-2-L3-04",
       "level": 3,
-      "text": "Malliatomissa on perustila ja kolme viritystilaa, ja kaikki kuusi siirtymää tilojen välillä ovat mahdollisia. Kuuma kaasu, jossa on tällaisia atomeja, lähettää kuutta viivaa. Niistä viisi mitattiin (taulukko, esimerkkiaineisto). Kuudes viiva syntyy alimmalta viritystilalta perustilaan. Se on viivoista aallonpituudeltaan pisin ja niin kaukana infrapunassa, ettei ilmaisin havaitse sitä.\n\na) Laske mitattujen viivojen fotonien energiat elektronivoltteina.\n\nb) Päättele viritystilojen energiat perustilan yläpuolella ja piirrä atomin energiatasokaavio, johon merkitset, mikä viiva on mikin siirtymä.\n\nc) Mikä on kuudennen viivan aallonpituus? Perustele päättelysi.\n\nVastauslaatikkoon tulee kohdan c) tulos nanometreinä.",
+      "text": "Malliatomissa on perustila ja kolme viritystilaa, ja kaikki kuusi siirtymää tilojen välillä ovat mahdollisia. Kuuma kaasu, jossa on tällaisia atomeja, lähettää kuutta viivaa. Niistä viisi mitattiin (taulukko, esimerkkiaineisto). Kuudes viiva syntyy siirtymässä alimmasta viritystilasta perustilaan. Se on viivoista aallonpituudeltaan pisin ja niin kaukana infrapunassa, ettei ilmaisin havaitse sitä.\n\na) Laske mitattujen viivojen fotonien energiat elektronivoltteina.\n\nb) Päättele viritystilojen energiat perustilan yläpuolella ja piirrä atomin energiatasokaavio. Merkitse kaavioon, mitä siirtymää kukin viiva vastaa.\n\nc) Mikä on kuudennen viivan aallonpituus? Perustele päättelysi.\n\nVastauslaatikkoon tulee kohdan c) tulos nanometreinä.",
       "kind": [
         "data",
         "model",
@@ -468,7 +468,7 @@
     {
       "id": "fy8-2-L3-06",
       "level": 3,
-      "text": "Kuvassa on elohopeaa sisältävän kaasupurkauslampun emissiospektri. Violetti ja vihreä viiva syntyvät siirtymistä samalta ylemmältä energiatilalta kahdelle eri alemmalle energiatilalle.\n\na) Lue kuvasta violetin ja vihreän viivan aallonpituudet ja laske niiden fotonien energiat elektronivoltteina.\n\nb) Kuinka suuri on näiden kahden alemman energiatilan energiaero? Anna vastaus elektronivoltteina.\n\nc) Selitä, miksi energiaeroa ei saa laskea fotonien energioiden summana.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Kuvassa on elohopeaa sisältävän kaasupurkauslampun emissiospektri. Violetti ja vihreä viiva syntyvät siirtymistä samasta ylemmästä energiatilasta kahteen eri alempaan energiatilaan.\n\na) Lue kuvasta violetin ja vihreän viivan aallonpituudet ja laske niiden fotonien energiat elektronivoltteina.\n\nb) Kuinka suuri on näiden kahden alemman energiatilan energiaero? Anna vastaus elektronivoltteina.\n\nc) Selitä, miksi energiaeroa ei saa laskea fotonien energioiden summana.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "figure": "fy8-2/lamp-spectrum",
       "kind": [
         "graph",

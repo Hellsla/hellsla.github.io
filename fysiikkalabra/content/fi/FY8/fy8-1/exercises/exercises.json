@@ -163,7 +163,7 @@
       "unit": "nm",
       "tolerance": 0.05,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Irrotustöitä*."
+        "Arvo löytyy MAFY-taulukosta *Irrotustöitä*."
       ]
     }
   ],
@@ -257,7 +257,7 @@
     {
       "id": "fy8-1-L2-06",
       "level": 2,
-      "text": "Kahden metallin, A:n ja B:n, pinnoille osuu valoa eri taajuuksilla, ja irtoavien elektronien suurin liike-energia $E_\\text{k,max}$ mitataan. Taulukko on esimerkkiaineisto. Piirrä paperille molempien metallien $E_\\text{k,max}(f)$ samaan kuvaajaan.\n\na) Laske jokaisella taajuudella erotus $E_\\text{k,A} - E_\\text{k,B}$ ja sen keskiarvo $D$.\n\nb) Kumpi metalli, A vai B, on se, jonka irrotustyö on suurempi? Laske, kuinka monta elektronivolttia suurempi se on kuin toisen metallin irrotustyö. Käytä valosähköistä yhtälöä.\n\nc) Selitä, miksi kuvaajan suorat ovat yhdensuuntaisia.\n\nVastaa laatikkoon kohdan b) irrotustöiden erotus elektronivoltteina.",
+      "text": "Kahden metallin, A:n ja B:n, pinnoille osuu valoa eri taajuuksilla, ja irtoavien elektronien suurin liike-energia $E_\\text{k,max}$ mitataan. Taulukko on esimerkkiaineisto. Piirrä paperille molempien metallien $E_\\text{k,max}(f)$ samaan kuvaajaan.\n\na) Laske jokaisella taajuudella erotus $E_\\text{k,A} - E_\\text{k,B}$ ja sen keskiarvo $D$.\n\nb) Kumman metallin, A:n vai B:n, irrotustyö on suurempi? Laske, kuinka monta elektronivolttia suurempi se on kuin toisen metallin irrotustyö. Käytä valosähköistä yhtälöä.\n\nc) Selitä, miksi kuvaajan suorat ovat yhdensuuntaisia.\n\nVastaa laatikkoon kohdan b) irrotustöiden erotus elektronivoltteina.",
       "kind": [
         "data",
         "graph",
@@ -300,7 +300,7 @@
     {
       "id": "fy8-1-L2-07",
       "level": 2,
-      "text": "Opiskelija mittaa metallin irtoavien elektronien suurimman liike-energian $E_\\text{k,max}$ kolmella taajuudella (esimerkkiaineisto). Hän piirtää pisteisiin suoran ja sanoo: ”Suora leikkaa pystyakselin kohdassa $-2{,}1\\,\\text{eV}$, joten metallin rajataajuus on $-2{,}1\\,\\text{eV}$.”\n\na) Mikä virhe opiskelijan päättelyssä on? Mitä suoran ja pystyakselin leikkauspiste kertoo ja mistä rajataajuus luetaan?\n\nb) Laske suoran kulmakerroin ensimmäisen ja viimeisen pisteen avulla. Laske sen avulla rajataajuus $f_0$ ja metallin irrotustyö $W$.\n\nVastaa laatikkoon kohdan b) irrotustyö elektronivoltteina.",
+      "text": "Opiskelija mittaa metallista irtoavien elektronien suurimman liike-energian $E_\\text{k,max}$ kolmella taajuudella (esimerkkiaineisto). Hän piirtää pisteisiin suoran ja sanoo: ”Suora leikkaa pystyakselin kohdassa $-2{,}1\\,\\text{eV}$, joten metallin rajataajuus on $-2{,}1\\,\\text{eV}$.”\n\na) Mikä virhe opiskelijan päättelyssä on? Mitä suoran ja pystyakselin leikkauspiste kertoo ja mistä rajataajuus luetaan?\n\nb) Laske suoran kulmakerroin ensimmäisen ja viimeisen pisteen avulla. Laske sen avulla rajataajuus $f_0$ ja metallin irrotustyö $W$.\n\nVastaa laatikkoon kohdan b) irrotustyö elektronivoltteina.",
       "kind": [
         "data",
         "error"
@@ -338,7 +338,7 @@
         "graph"
       ],
       "figure": "fy8-1/kuvaaja-ab",
-      "text": "Kuvassa on kahden metallin A ja B irtoavien elektronien suurin liike-energia valon taajuuden funktiona. Metallia A valaistaan valolla, jonka taajuus on $12 \\cdot 10^{14}\\,\\text{Hz}$. Lue kuvaajasta, kuinka suuri on irtoavien elektronien suurin liike-energia $E_\\text{k,max}$. Anna vastaus elektronivoltteina.",
+      "text": "Kuvassa on kahdesta metallista, A:sta ja B:stä, irtoavien elektronien suurin liike-energia valon taajuuden funktiona. Metallia A valaistaan valolla, jonka taajuus on $12 \\cdot 10^{14}\\,\\text{Hz}$. Lue kuvaajasta, kuinka suuri on irtoavien elektronien suurin liike-energia $E_\\text{k,max}$. Anna vastaus elektronivoltteina.",
       "answer": 2.66,
       "unit": "eV",
       "tolerance": 0.05,
@@ -354,7 +354,7 @@
         "graph"
       ],
       "figure": "fy8-1/kuvaaja-ab",
-      "text": "Kuvassa on kahden metallin A ja B irtoavien elektronien suurin liike-energia valon taajuuden funktiona. Käytä valon nopeutta $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$. Lue kuvaajasta metallin B rajataajuus $f_0$ ja laske sitä vastaava raja-aallonpituus $\\lambda_0$. Anna vastaus nanometreinä.",
+      "text": "Kuvassa on kahdesta metallista, A:sta ja B:stä, irtoavien elektronien suurin liike-energia valon taajuuden funktiona. Käytä valon nopeutta $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$. Lue kuvaajasta metallin B rajataajuus $f_0$ ja laske sitä vastaava raja-aallonpituus $\\lambda_0$. Anna vastaus nanometreinä.",
       "answer": 428,
       "unit": "nm",
       "tolerance": 0.04,
@@ -370,7 +370,7 @@
         "experiment",
         "model"
       ],
-      "text": "Aineisto: <a href=\"https://phet.colorado.edu/en/simulations/photoelectric\" target=\"_blank\" rel=\"noopener\">PhET – Photoelectric Effect (Valosähköinen ilmiö)</a> (luettu 16. marraskuuta 2026)\n\nSimulaatiossa valo osuu metallilevyyn, ja levystä irtoavat elektronit näkyvät virtana. Valon aallonpituus ($\\text{nm}$) ja intensiteetti ($\\%$) asetetaan liukusäätimillä; taajuutta ei aseteta. Simulaatio toimii selaimessa.\n\na) Valitse kohdemetalliksi natrium ja pidä akun jännite nollassa. Muuta aallonpituutta liukusäätimen koko alueella ja selvitä, millä aallonpituuksilla elektroneja irtoaa. Voit halutessasi kokeilla myös muita metalleja.\n\nb) Etsi pisin aallonpituus $\\lambda_0$, jolla elektroneja vielä irtoaa, ja kirjaa se ylös. Muunna se rajataajuudeksi $f_0 = \\tfrac{c}{\\lambda_0}$ ja laske rajataajuutta vastaava fotonin energia $hf_0$ elektronivoltteina. Käytä arvoja $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nc) Valitse aallonpituus, jolla elektroneja irtoaa. Muuta ensin intensiteettiä ja sitten aallonpituutta lyhyemmäksi. Kirjaa, miten virta eli irtoavien elektronien määrä ja elektronien suurin liike-energia muuttuvat. Liike-energian saat selville säätämällä akun jännitettä, kunnes virta pysähtyy (pysäytysjännite), tai simulaation energiakuvaajasta.\n\nd) Selitä, miksi pelkkä klassinen aaltomalli, jossa valon energia jakautuu tasaisesti pinnalle, ei selitä kohtien a) ja c) havaintoja.\n\nVastaa laatikkoon kohdan b) rajataajuutta vastaava fotonin energia $hf_0$ natriumille yksikössä $\\text{eV}$.",
+      "text": "Aineisto: <a href=\"https://phet.colorado.edu/en/simulations/photoelectric\" target=\"_blank\" rel=\"noopener\">PhET – Photoelectric Effect (Valosähköinen ilmiö)</a> (luettu 16. marraskuuta 2026)\n\nSimulaatiossa valo osuu metallilevyyn, ja levystä irtoavat elektronit näkyvät virtana. Valon aallonpituus ($\\text{nm}$) ja intensiteetti ($\\%$) asetetaan liukusäätimillä; taajuutta ei aseteta. Simulaatio toimii selaimessa.\n\na) Valitse kohdemetalliksi natrium ja pidä akun jännite nollassa. Muuta aallonpituutta liukusäätimen koko alueella ja selvitä, millä aallonpituuksilla elektroneja irtoaa. Voit halutessasi kokeilla myös muita metalleja.\n\nb) Etsi pisin aallonpituus $\\lambda_0$, jolla elektroneja vielä irtoaa, ja kirjaa se ylös. Muunna se rajataajuudeksi $f_0 = \\tfrac{c}{\\lambda_0}$ ja laske rajataajuutta vastaava fotonin energia $hf_0$ elektronivoltteina. Käytä arvoja $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\nc) Valitse aallonpituus, jolla elektroneja irtoaa. Muuta ensin intensiteettiä. Lyhennä sen jälkeen aallonpituutta. Kirjaa, miten virta eli irtoavien elektronien määrä ja elektronien suurin liike-energia muuttuvat. Liike-energian saat selville säätämällä akun jännitettä, kunnes virta lakkaa (pysäytysjännite), tai simulaation energiakuvaajasta.\n\nd) Selitä, miksi pelkkä klassinen aaltomalli, jossa valon energia jakautuu tasaisesti pinnalle, ei selitä kohtien a) ja c) havaintoja.\n\nVastaa laatikkoon kohdan b) rajataajuutta vastaava fotonin energia $hf_0$ natriumille yksikössä $\\text{eV}$.",
       "answer": 2.3,
       "unit": "eV",
       "tolerance": 0.05
@@ -378,7 +378,7 @@
     {
       "id": "fy8-1-L2-11",
       "level": 2,
-      "text": "Aurinko paistaa kirkkaana päivänä vaakasuoraan neliömetriin noin $700\\,\\text{W/m}^2$ teholla. Oletetaan yksinkertaisuuden vuoksi, että kaikki valo on keltavihreää ja sen aallonpituus on noin $550\\,\\text{nm}$. Arvioi ensin päässä, minkä suuruusluokan fotonivirta (fotonien lukumäärä sekunnissa) osuu yhteen neliömetriin.",
+      "text": "Kirkkaana päivänä Auringon säteilyn intensiteetti vaakasuoralla pinnalla on noin $700\\,\\text{W/m}^2$. Oletetaan yksinkertaisuuden vuoksi, että kaikki valo on keltavihreää ja sen aallonpituus on noin $550\\,\\text{nm}$. Arvioi ensin päässä, minkä suuruusluokan fotonivirta (fotonien lukumäärä sekunnissa) osuu yhteen neliömetriin.",
       "kind": [
         "model",
         "reasoning"
@@ -393,7 +393,7 @@
         },
         {
           "text": "$10^{17}\\,\\text{s}^{-1}$",
-          "feedback": "Tämä on fotonivirta yhtä neliösenttiä kohti: $1{,}9\\cdot10^{17}\\,\\text{s}^{-1}$. Neliömetri on $10^{4}\\,\\text{cm}^2$, joten kysytty virta on kymmenentuhatta kertaa suurempi."
+          "feedback": "Tämä on fotonivirta yhtä neliösenttiä kohti: $1{,}9\\cdot10^{17}\\,\\text{s}^{-1}$. Neliömetri on $10^{4}\\,\\text{cm}^2$, joten kysytty virta on kymmenentuhatkertainen."
         },
         {
           "text": "$10^{21}\\,\\text{s}^{-1}$",
@@ -405,7 +405,7 @@
           "feedback": "Tämä syntyy, kun $550\\,\\text{nm}$ kirjoitetaan väärin metreiksi, $550\\cdot10^{-6}\\,\\text{m}$ ($550\\,\\mu\\text{m}$) luvun $550\\cdot10^{-9}\\,\\text{m}$ sijaan. Silloin fotonin energia olisi tuhannesosa oikeasta ja virraksi tulisi $1{,}9\\cdot10^{24}\\,\\text{s}^{-1}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Fotonin energia on $E = hc/\\lambda$. Fotonivirta saadaan jakamalla teho yhden fotonin energialla, $N = P/E$.",
@@ -464,7 +464,7 @@
     {
       "id": "fy8-1-L3-04",
       "level": 3,
-      "text": "Valokennon katodia valaistaan valolla, jonka aallonpituus on $400\\,\\text{nm}$. Valon teho on ensin $P_1 = 1{,}0\\,\\text{mW}$ ja sitten $P_2 = 2{,}0\\,\\text{mW}$. Taulukko on esimerkkiaineisto: se antaa kennon virran $I_1$ ja $I_2$ jännitteen $U$ funktiona. Negatiivinen jännite hidastaa elektroneja matkalla katodilta anodille, ja suuri positiivinen jännite kerää kaikki irtoavat elektronit, jolloin virta saavuttaa kyllästysarvonsa. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Lue taulukosta pysäytysjännite $U_\\text{s}$ ja laske katodin irrotustyö $W$.\n\nb) Laske, kuinka monta fotonia katodille osuu sekunnissa teholla $P_1$ ja kuinka monta elektronia sekunnissa kyllästysvirta $I_1$ vastaa. Laske näiden avulla, kuinka suuri osuus fotoneista irrottaa elektronin (kvanttisaanto).\n\nc) Laske kvanttisaanto myös teholla $P_2$ ja selitä, miksi pysäytysjännite pysyy samana, vaikka kyllästysvirta kaksinkertaistuu.\n\nVastaa laatikkoon kohdan b) kvanttisaanto prosentteina.",
+      "text": "Valokennon katodia valaistaan valolla, jonka aallonpituus on $400\\,\\text{nm}$. Valon teho on ensin $P_1 = 1{,}0\\,\\text{mW}$ ja sitten $P_2 = 2{,}0\\,\\text{mW}$. Taulukko on esimerkkiaineisto: se antaa kennon virran $I_1$ ja $I_2$ jännitteen $U$ funktiona. Negatiivinen jännite hidastaa elektroneja matkalla katodilta anodille, ja suuri positiivinen jännite kerää kaikki irtoavat elektronit, jolloin virta saavuttaa kyllästysarvonsa. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Lue taulukosta pysäytysjännite $U_\\text{s}$ ja laske katodin irrotustyö $W$.\n\nb) Laske, kuinka monta fotonia katodille osuu sekunnissa teholla $P_1$ ja kuinka montaa elektronia sekunnissa kyllästysvirta $I_1$ vastaa. Laske näiden avulla, kuinka suuri osuus fotoneista irrottaa elektronin (kvanttisaanto).\n\nc) Laske kvanttisaanto myös teholla $P_2$ ja selitä, miksi pysäytysjännite pysyy samana, vaikka kyllästysvirta kaksinkertaistuu.\n\nVastaa laatikkoon kohdan b) kvanttisaanto prosentteina.",
       "kind": [
         "data",
         "model",
@@ -542,7 +542,7 @@
     {
       "id": "fy8-1-L3-05",
       "level": 3,
-      "text": "Valokennon katodi on kaliumia, jonka irrotustyö on $2{,}29\\,\\text{eV}$. Katodia valaistaan kolmella LED-lähteellä yhtä aikaa (taulukko, esimerkkiaineisto). Oletetaan, että jokaista tuhatta katodille osuvaa fotonia kohti, jonka energia riittää irrottamaan elektronin, irtoaa keskimäärin yksi elektroni ja että kennoon on kytketty niin suuri positiivinen jännite, että kaikki irronneet elektronit päätyvät anodille. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Laske jokaisen lähteen fotonin energia elektronivoltteina ja päättele, mitkä lähteet irrottavat elektroneja.\n\nb) Laske kennon virta, kun kaikki kolme lähdettä ovat päällä.\n\nc) Laske pysäytysjännite tässä tilanteessa ja selitä, miksi punaisen lähteen suuri teho ei vaikuta virtaan eikä pysäytysjännitteeseen.\n\nVastaa laatikkoon kohdan b) kennon virta mikroampeereina.",
+      "text": "Valokennon katodi on kaliumia, jonka irrotustyö on $2{,}29\\,\\text{eV}$. Katodia valaistaan kolmella LED-lähteellä yhtä aikaa (taulukko, esimerkkiaineisto). Oletetaan, että fotoneista, joiden energia riittää irrottamaan elektronin, keskimäärin joka tuhannes irrottaa elektronin. Oletetaan lisäksi, että kennoon on kytketty niin suuri positiivinen jännite, että kaikki irronneet elektronit päätyvät anodille. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Laske jokaisen lähteen fotonin energia elektronivoltteina ja päättele, mitkä lähteet irrottavat elektroneja.\n\nb) Laske kennon virta, kun kaikki kolme lähdettä ovat päällä.\n\nc) Laske pysäytysjännite tässä tilanteessa ja selitä, miksi punaisen lähteen suuri teho ei vaikuta virtaan eikä pysäytysjännitteeseen.\n\nVastaa laatikkoon kohdan b) kennon virta mikroampeereina.",
       "kind": [
         "data",
         "model",

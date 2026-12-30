@@ -1,12 +1,12 @@
 ## fy8-2-L1-01
 **Annettu:** lähetetyn fotonin energia $E = 4{,}50 \cdot 10^{-19}\,\text{J}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** energiatilojen erotus $\Delta E = E_\text{y} - E_\text{a}$ elektronivoltteina
-**Periaate:** Atomi lähettää fotonin siirtyessään ylemmästä energiatilasta alempaan. Energia säilyy, joten fotonin energia on tilojen energioiden erotus: $\Delta E = E$. Tehtävässä vain yksikkö muutetaan jouleista elektronivoltteihin.
+**Periaate:** Atomi lähettää fotonin siirtyessään ylemmästä energiatilasta alempaan. Energia säilyy, joten fotonin energia on tilojen energioiden erotus: $\Delta E = E$. Tehtävässä vain yksikkö muutetaan jouleista elektronivolteiksi.
 **Kaava:** $\Delta E = E$ ja $E[\text{eV}] = \dfrac{E[\text{J}]}{1{,}602 \cdot 10^{-19}\,\text{J/eV}}$
 **Muunnokset:** $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, joten jouleina annettu energia jaetaan luvulla $1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
 **Sijoitus:** $\Delta E = E = 4{,}50 \cdot 10^{-19}\,\text{J} = \dfrac{4{,}50 \cdot 10^{-19}}{1{,}602 \cdot 10^{-19}}\,\text{eV} = 2{,}8090\,\text{eV}$
 **Vastaus:** $2{,}81\,\text{eV}$, kolme merkitsevää numeroa kuten energiassa $4{,}50 \cdot 10^{-19}\,\text{J}$.
-**Järkevyys:** Arviolla $1\,\text{eV} \approx 1{,}6 \cdot 10^{-19}\,\text{J}$ saadaan $\tfrac{4{,}5}{1{,}6}\,\text{eV} \approx 2{,}8\,\text{eV}$. Tämä on näkyvän valon fotonin energia ($1{,}7$–$3{,}3\,\text{eV}$), joten viiva on valoa, kuten atomin spektriviiva usein on.
+**Järkevyys:** Arviolla $1\,\text{eV} \approx 1{,}6 \cdot 10^{-19}\,\text{J}$ saadaan $\tfrac{4{,}5}{1{,}6}\,\text{eV} \approx 2{,}8\,\text{eV}$. Tämä on näkyvän valon fotonin energia ($1{,}7$–$3{,}3\,\text{eV}$), joten viiva on näkyvän valon alueella, kuten atomin spektriviiva usein on.
 
 ## fy8-2-L1-02
 **Annettu:** energiatilojen erotus $\Delta E = 2{,}86\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -93,7 +93,7 @@ $$ ja $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{4{,}0851 \c
 
 ## fy8-2-L2-02
 **Annettu:** malliatomin energiatilat $E_1 = 0$, $E_2 = 1{,}85\,\text{eV}$ ja $E_3 = 4{,}00\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** pisimmän viivan aallonpituus $\lambda_\text{max}$ nanometreinä
+**Kysytty:** viivojen aallonpituuksista pisin, $\lambda_\text{max}$ nanometreinä
 **Periaate:** Jokainen tilapari antaa yhden viivan, jonka fotonin energia on tilojen erotus. Aallonpituus on kääntäen verrannollinen energiaan, joten pisin aallonpituus syntyy pienimmästä erotuksesta. Erotukset ovat $E_2 - E_1 = 1{,}85\,\text{eV}$, $E_3 - E_2 = 2{,}15\,\text{eV}$ ja $E_3 - E_1 = 4{,}00\,\text{eV}$, joten pienin on $1{,}85\,\text{eV}$.
 **Kaava:** $$\begin{aligned} \Delta E_\text{min} &= hf_\text{min} \\
 c &= f_\text{min}\lambda_\text{max} \\
@@ -110,7 +110,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$ ja $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{2{,}9637 \cdot 10^{-19}\,\text{J}} = 6{,}7027 \cdot 10^{-7}\,\text{m} = 670{,}27\,\text{nm}$
 **Vastaus:** $670\,\text{nm}$, kolme merkitsevää numeroa kuten energiassa $1{,}85\,\text{eV}$.
-**Järkevyys:** Muut viivat ovat $\tfrac{1240}{2{,}15}\,\text{nm} \approx 577\,\text{nm}$ ja $\tfrac{1240}{4{,}00}\,\text{nm} \approx 310\,\text{nm}$, molemmat lyhyempiä. Pisin viiva on punainen, kuten pienimmän energian fotonille kuuluu.
+**Järkevyys:** Muiden viivojen aallonpituudet ovat $\tfrac{1240}{2{,}15}\,\text{nm} \approx 577\,\text{nm}$ ja $\tfrac{1240}{4{,}00}\,\text{nm} \approx 310\,\text{nm}$, molemmat lyhyempiä. Viiva, jonka aallonpituus on pisin, on punainen, kuten pitääkin, koska sen fotonin energia on pienin.
 
 ## fy8-2-L2-03
 **Annettu:** vetyatomin perustilan energia $E_1 = -13{,}6\,\text{eV}$ ja seuraavan tilan energia $E_2 = -3{,}40\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -183,7 +183,7 @@ E &= \dfrac{hc}{\lambda} \\
 \end{aligned}
 $$ ($82{,}7\,\text{meV}$). Tämä on värähtelytilojen energiaerojen alueella $0{,}08$–$0{,}5\,\text{eV}$, joten hiilidioksidimolekyylillä on tilat, joiden erotus vastaa fotonia, ja molekyyli absorboi sen (tämä vertailu vaaditaan: pelkkä toteamus ”fotoni sopii” ei riitä).
 
-Näkyvän valon fotonin energia on $1{,}7$–$3{,}3\,\text{eV}$, eli yli kolme kertaa suurempi kuin suurinkaan värähtelytilojen ero $0{,}5\,\text{eV}$. Mikään värähtelytilojen erotus ei vastaa näin suurta energiaa, joten molekyyli ei absorboi näkyvää valoa vaan se kulkee ilmakehän läpi.
+Näkyvän valon fotonin energia on $1{,}7$–$3{,}3\,\text{eV}$, eli se on yli kolme kertaa niin suuri kuin suurinkin värähtelytilojen ero $0{,}5\,\text{eV}$. Mikään värähtelytilojen erotus ei vastaa näin suurta energiaa, joten molekyyli ei absorboi näkyvää valoa vaan se kulkee ilmakehän läpi.
 **Järkevyys:** Suhde $\tfrac{1{,}7\,\text{eV}}{0{,}083\,\text{eV}} \approx 20$ vastaa aallonpituuksien suhdetta $15\,000\,\text{nm} : 730\,\text{nm} \approx 20$, kuten pitää.
 
 ## fy8-2-L3-03
@@ -224,7 +224,7 @@ $$ ja $E_\text{UV} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{365 \cd
 Koska erotukset ovat eri alkuaineilla erilaiset, myös fotonien aallonpituudet ja siis spektriviivat ovat erilaiset. Siksi alkuaineen voi tunnistaa spektristä kuin sormenjäljestä.
 
 ## fy8-2-L1-08
-**Kysytty:** mikä oppilaan päättelyssä on virhe, kun hän päättelee siirtymän $n = 2 \to n = 3$ lähettävän fotonin.
+**Kysytty:** mikä opiskelijan päättelyssä on virhe, kun hän päättelee siirtymän $n = 2 \to n = 3$ lähettävän fotonin.
 **Periaate:** Tilan $n = 3$ energia $-1{,}51\,\text{eV}$ on suurempi kuin tilan $n = 2$ energia $-3{,}40\,\text{eV}$, joten siirtymässä atomin energia kasvaa. Energia säilyy, joten kasvun täytyy tulla jostakin: atomi ottaa sen vastaan absorboimalla fotonin. Fotoni lähtee atomista vain siirtymässä ylemmästä tilasta alempaan.
 **Mallivastaus:** Erotuksen lukuarvo $1{,}89\,\text{eV}$ on oikein, mutta siirtymässä alemmasta tilasta ylempään atomi absorboi fotonin eikä lähetä sitä. Fotonin energian täytyy olla täsmälleen tämä erotus. Fotonin energia on tilojen erotus eikä summa, ja erotusta ei jaeta Planckin vakiolla, koska erotus on jo fotonin energia. Energia $1{,}89\,\text{eV}$ on näkyvää punaista valoa eikä liian pieni valoksi.
 
@@ -287,7 +287,7 @@ Tuntemattoman viivan aallonpituus luetaan suoralta kohdasta $x = 16{,}4\,\text{m
 
 ## fy8-2-L2-08
 **Kysytty:** mikä neljästä spektristä on huoneenlämpöisen kaasun läpi kulkeneen hehkulampun valon spektri alueella $380$–$720\,\text{nm}$.
-**Periaate:** Hehkulamppu antaa jatkuvan spektrin. Kaasun atomi absorboi fotonin vain, jos fotonin energia on täsmälleen kahden energiatilan erotus, ja se voi lähteä vain tilasta, jossa atomeja on. Huoneenlämpöisessä kaasussa lähes kaikki atomit ovat perustilassa, joten absorptioviivat syntyvät vain perustilasta lähtevistä siirtymistä. Viivan aallonpituus on $\lambda = \dfrac{hc}{E_\text{y} - E_\text{a}}$.
+**Periaate:** Hehkulamppu antaa jatkuvan spektrin. Kaasun atomi absorboi fotonin vain, jos fotonin energia on täsmälleen kahden energiatilan erotus, ja siirtymä voi alkaa vain tilasta, jossa atomeja on. Huoneenlämpöisessä kaasussa lähes kaikki atomit ovat perustilassa, joten absorptioviivat syntyvät vain perustilasta lähtevistä siirtymistä. Viivan aallonpituus on $\lambda = \dfrac{hc}{E_\text{y} - E_\text{a}}$.
 **Mallivastaus:** Oikea on spektri C. Perustilasta lähtevien siirtymien energiat ja aallonpituudet ovat
 
 $E_2 - E_1 = (-2{,}50 + 5{,}00)\,\text{eV}$
@@ -319,11 +319,11 @@ Viiva $282\,\text{nm}$ on ultraviolettia eikä näy tutkitulla alueella, joten j
 Spektrin B viiva $653\,\text{nm}$ tulee siirtymästä $2 \to 4$, joka alkaa viritystilasta. Siinä tilassa ei kylmässä kaasussa ole atomeja. Spektri D syntyisi, jos atomi absorboisi kaikki fotonit, joiden energia on vähintään $2{,}50\,\text{eV}$. Atomi absorboi kuitenkin vain fotonit, joiden energia on täsmälleen tilojen erotus.
 
 ## fy8-2-L3-04
-**Annettu:** viivojen aallonpituudet $318\,\text{nm}$, $443\,\text{nm}$, $517\,\text{nm}$, $827\,\text{nm}$ ja $954\,\text{nm}$, kuudes viiva syntyy alimmalta viritystilalta perustilaan ja on pisin, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
+**Annettu:** viivojen aallonpituudet $318\,\text{nm}$, $443\,\text{nm}$, $517\,\text{nm}$, $827\,\text{nm}$ ja $954\,\text{nm}$, kuudes viiva syntyy siirtymässä alimmasta viritystilasta perustilaan ja on pisin, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** a) viivojen fotonien energiat, b) viritystilojen energiat ja tasokaavio, c) kuudennen viivan aallonpituus $\lambda_6$ nanometreinä
 **Periaate:** Jokainen viiva on kahden tilan erotus $\tfrac{hc}{\lambda}$. Viritystilojen energiat perustilasta ovat $E_1 < E_2 < E_3$, ja kuusi viivaa ovat $E_1$, $E_2$, $E_3$, $E_2 - E_1$, $E_3 - E_2$ ja $E_3 - E_1$. Lyhin aallonpituus on suurin energia $E_3$. Kuudes viiva on siirtymä $E_1 \to 0$ eli energia $E_1$, joten sitä ei ole mitattujen joukossa.
 
-Pareilla $E_1$ ja $E_3 - E_1$ sekä $E_2$ ja $E_3 - E_2$ on kummallakin summa $E_3$; koska $E_1$ puuttuu, sen pari $E_3 - E_1$ on mitattu ilman paria, ja toinen pari on mitattu kokonaan.
+Energioiden $E_1$ ja $E_3 - E_1$ summa ja samoin energioiden $E_2$ ja $E_3 - E_2$ summa on $E_3$. Koska energiaa $E_1$ vastaavaa viivaa ei mitattu, ensimmäisestä parista on mitattu vain $E_3 - E_1$, mutta toisesta parista molemmat.
 **Kaava:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
 E &= \frac{hc}{\lambda} \\
@@ -340,7 +340,7 @@ Siirtymät: A $3{,}90\,\text{eV}$ on $E_3 \to 0$; B $2{,}80\,\text{eV}$ on $E_3 
 
 c) $\lambda_6 = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}10 \cdot 1{,}602 \cdot 10^{-19}\,\text{J}} = 1{,}127 \cdot 10^{-6}\,\text{m} = 1127\,\text{nm}$
 **Vastaus:** a) $3{,}90\,\text{eV}$, $2{,}80\,\text{eV}$, $2{,}40\,\text{eV}$, $1{,}50\,\text{eV}$, $1{,}30\,\text{eV}$; b) viritystilat $1{,}10\,\text{eV}$, $2{,}40\,\text{eV}$ ja $3{,}90\,\text{eV}$ perustilan yläpuolella; c) $1{,}13 \cdot 10^{3}\,\text{nm}$ ($1127\,\text{nm}$), kolme merkitsevää numeroa kuten mitatuissa aallonpituuksissa.
-**Järkevyys:** Peilikuvatasojärjestelmä $1{,}50\,\text{eV}$, $2{,}80\,\text{eV}$, $3{,}90\,\text{eV}$ sopisi samoihin viiteen energiaan, mutta silloin puuttuva viiva olisi $E_3 - E_2 = 1{,}10\,\text{eV}$ eikä siirtymä alimmalta viritystilalta perustilaan, ja alimman tilan siirtymä perustilaan ($1{,}50\,\text{eV}$) olisi mitattu; tämä on ristiriidassa tehtävänannon kanssa. Välit $1{,}10\,\text{eV}$, $1{,}30\,\text{eV}$ ja $1{,}50\,\text{eV}$ summautuvat arvoon $3{,}90\,\text{eV}$, ja kaikki viisi mitattua viivaa löytyvät tasoista.
+**Järkevyys:** Myös päinvastaiset tasovälit eli viritystilat $1{,}50\,\text{eV}$, $2{,}80\,\text{eV}$ ja $3{,}90\,\text{eV}$ sopisivat samoihin viiteen energiaan, mutta silloin puuttuva viiva olisi $E_3 - E_2 = 1{,}10\,\text{eV}$ eikä siirtymä alimmasta viritystilasta perustilaan, ja alimman tilan siirtymä perustilaan ($1{,}50\,\text{eV}$) olisi mitattu; tämä on ristiriidassa tehtävänannon kanssa. Välit $1{,}10\,\text{eV}$, $1{,}30\,\text{eV}$ ja $1{,}50\,\text{eV}$ summautuvat arvoon $3{,}90\,\text{eV}$, ja kaikki viisi mitattua viivaa löytyvät tasoista.
 
 Aallonpituus on pidempi kuin pisin mitattu $954\,\text{nm}$ ja yli $780\,\text{nm}$, eli infrapunaa, kuten tehtävässä sanotaan.
 
@@ -367,9 +367,9 @@ $$
 **Annettu:** kuvasta luettu sinisen viivan aallonpituus $\lambda = 436\,\text{nm}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** sinisen viivan fotonin energia $E$ elektronivoltteina
 **Periaate:** Kaasun atomi lähettää fotonin siirtyessään ylemmästä energiatilasta alempaan, ja fotonin energia on tilojen energioiden erotus: $E = hf = \dfrac{hc}{\lambda}$, kun $f = \dfrac{c}{\lambda}$.
-**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Sininen viiva on viiva, joka on lähimpänä arvoa $436\,\text{nm}$: se on hieman luvun $450\,\text{nm}$ vasemmalla puolella, $14\,\text{nm}$ sen alapuolella. Muut viivat ovat violetti noin $405\,\text{nm}$, vihreä noin $546\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$.
+**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Sininen viiva on viiva, joka on lähimpänä arvoa $436\,\text{nm}$: se on hieman luvun $450\,\text{nm}$ vasemmalla puolella, eli sen aallonpituus on $14\,\text{nm}$ lyhyempi. Muut viivat ovat violetti noin $405\,\text{nm}$, vihreä noin $546\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$.
 
-Luetun arvon epävarmuus on muutaman nanometrin luokkaa, joten energia on varma noin $\pm 0{,}02\,\text{eV}$ tarkkuudella.
+Luetun arvon epävarmuus on muutaman nanometrin luokkaa, joten energia tunnetaan noin $\pm 0{,}02\,\text{eV}$:n tarkkuudella.
 **Kaava:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
 E &= \frac{hc}{\lambda}
@@ -397,10 +397,10 @@ $$\begin{aligned}
  saadaan sama tulos. Violetin ($405\,\text{nm}$) fotonin energia on suurempi ja vihreän ($546\,\text{nm}$) pienempi, ja sininen sijoittuu niiden väliin kuten pitääkin.
 
 ## fy8-2-L3-06
-**Annettu:** kuvasta luetut aallonpituudet violetti $\lambda_\text{viol} = 405\,\text{nm}$ ja vihreä $\lambda_\text{vihr} = 546\,\text{nm}$, molemmat lähtevät samalta ylemmältä tilalta $E_\text{y}$ ja päättyvät eri alempiin tiloihin, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
+**Annettu:** kuvasta luetut aallonpituudet violetti $\lambda_\text{viol} = 405\,\text{nm}$ ja vihreä $\lambda_\text{vihr} = 546\,\text{nm}$, molemmat siirtymät alkavat samasta ylemmästä tilasta $E_\text{y}$ ja päättyvät eri alempiin tiloihin, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** a) fotonien energiat $E_\text{viol}$ ja $E_\text{vihr}$, b) alempien tilojen energiaero $\Delta E$ elektronivoltteina, c) miksi $\Delta E$ ei ole energioiden summa
-**Periaate:** Fotonin energia on siirtymän lähtö- ja päätetilan energioiden erotus. Kun kaksi siirtymää alkaa samalta ylemmältä tilalta $E_\text{y}$, niiden fotonien energioiden erotus on alempien tilojen erotus, koska $E_\text{y}$ supistuu pois.
-**Kuvaajan lukeminen:** Asteikon pienet jakoviivat ovat $10\,\text{nm}$ välein. Violetti viiva on lähellä arvoa $405\,\text{nm}$ ja vihreä lähellä arvoa $546\,\text{nm}$; muita viivoja ei tarvita. Luettujen arvojen epävarmuus on muutaman nanometrin luokkaa, mikä muuttaa fotonin energiaa noin $0{,}02\,\text{eV}$, joten erotus on varma vain kahden merkitsevän numeron tarkkuudella.
+**Periaate:** Fotonin energia on siirtymän lähtö- ja päätetilan energioiden erotus. Kun kaksi siirtymää alkaa samasta ylemmästä tilasta $E_\text{y}$, niiden fotonien energioiden erotus on alempien tilojen erotus, koska $E_\text{y}$ supistuu pois.
+**Kuvaajan lukeminen:** Asteikon pienet jakoviivat ovat $10\,\text{nm}$ välein. Violetti viiva on lähellä arvoa $405\,\text{nm}$ ja vihreä lähellä arvoa $546\,\text{nm}$; muita viivoja ei tarvita. Luettujen arvojen epävarmuus on muutaman nanometrin luokkaa, mikä muuttaa fotonin energiaa noin $0{,}02\,\text{eV}$, joten erotus tunnetaan vain kahden merkitsevän numeron tarkkuudella.
 **Kaava:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
 E &= \frac{hc}{\lambda} \\
@@ -428,6 +428,6 @@ E_\text{vihr} &= \\
 \end{aligned}$$. b) $\Delta E = 3{,}0617\,\text{eV} - 2{,}2711\,\text{eV} = 0{,}7907\,\text{eV}$
 **Vastaus:** a) $3{,}06\,\text{eV}$ ja $2{,}27\,\text{eV}$; b) $0{,}79\,\text{eV}$, kaksi merkitsevää numeroa, koska muutaman nanometrin lukuvirhe muuttaa erotusta noin $0{,}02\,\text{eV}$, joten jo toinen desimaali on epävarma; c) katso mallivastaus.
 **Järkevyys:** Erotus on pienempi kuin kumpikaan fotonin energia. Elohopean alempien tilojen taulukkoarvoilla $5{,}461\,\text{eV} - 4{,}667\,\text{eV}$ on $0{,}794\,\text{eV}$, joka on sama kuin tulos kahden numeron tarkkuudella. Jos atomi voisi siirtyä näiden tilojen välillä, fotonin aallonpituus olisi noin $\lambda = \dfrac{1240\,\text{eV}\,\text{nm}}{0{,}79\,\text{eV}}$ eli $1570\,\text{nm}$, infrapunaa, joten sellaista viivaa ei näkyvällä alueella ole.
-**Mallivastaus:** Violetti ja vihreä fotoni ovat vaihtoehtoisia siirtymiä samalta ylemmältä tilalta: yksittäinen atomi lähettää toisen niistä, ei kumpaakin peräkkäin. Fotonin energia on oman siirtymänsä lähtö- ja päätetilan erotus, joten kahden fotonin erotuksesta ylemmän tilan energia supistuu pois ja jäljelle jää alempien tilojen erotus.
+**Mallivastaus:** Violetti ja vihreä fotoni syntyvät vaihtoehtoisissa siirtymissä samasta ylemmästä tilasta: yksittäinen atomi lähettää niistä jommankumman, ei molempia peräkkäin. Fotonin energia on oman siirtymänsä lähtö- ja päätetilan erotus, joten kahden fotonin erotuksesta ylemmän tilan energia supistuu pois ja jäljelle jää alempien tilojen erotus.
 
 Summaa ei saa käyttää, koska energiat eivät ole peräkkäisiä askelia: summa olisi kahden peräkkäisen siirtymän kokonaisenergia, ja tässä ylempi tila $E_\text{y}$ olisi siinä mukana kahdesti.

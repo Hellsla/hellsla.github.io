@@ -83,7 +83,7 @@ Atomi ionisoituu, koska $15{,}0\,\text{eV}$ on enemmän kuin ionisaatioenergia $
 ```
 
 ### Bohrin malli historiallisena välivaiheena
-Tanskalainen Niels Bohr esitti vuonna 1913 mallin, jossa elektroni kiertää protonia ympyräradalla, mutta vain tietyillä sallituilla radoilla. Sallitulla radalla elektroni ei säteile, vaikka klassisen fysiikan mukaan kiertävän varauksen pitäisi menettää energiaa säteilynä. Valoa syntyy vain, kun elektroni siirtyy radalta toiselle, ja fotonin energia on ratojen energioiden erotus. Radan säde kasvaa kuten $n^2$: perustilan säde on noin $0{,}053\,\text{nm}$, radan $n = 2$ neljä kertaa ja radan $n = 3$ yhdeksän kertaa suurempi.
+Tanskalainen Niels Bohr esitti vuonna 1913 mallin, jossa elektroni kiertää protonia ympyräradalla, mutta vain tietyillä sallituilla radoilla. Sallitulla radalla elektroni ei säteile, vaikka klassisen fysiikan mukaan kiertävän varauksen pitäisi menettää energiaa säteilynä. Valoa syntyy vain, kun elektroni siirtyy radalta toiselle, ja fotonin energia on ratojen energioiden erotus. Radan säde kasvaa kuten $n^2$: perustilan säde on noin $0{,}053\,\text{nm}$, radan $n = 2$ säde on siihen verrattuna nelinkertainen ja radan $n = 3$ yhdeksänkertainen.
 
 <svg data-fig="bohr" viewBox="0 0 600 360" role="img" aria-label="Bohrin malli vetyatomista. Keskellä ydin eli protoni, sen ympärillä elektronin sallitut ympyräradat n = 1, 2 ja 3, joiden säteet ovat mittakaavassa suhteessa 1 : 4 : 9. Elektroni siirtyy radalta n = 3 radalle n = 2, ja atomista lähtee fotoni, jonka energia hf on tasojen energioiden erotus E3 − E2." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-3-bohr.webp" x="1.2" y="0" width="597" height="366.9" preserveAspectRatio="none"/>
@@ -200,7 +200,7 @@ Kysytään fotonin aallonpituutta $\lambda$.
 
 <!-- vaihe -->
 
-**Kaava ratkaistuna.** Merkitään fotonin energia tasojen erotukseksi ja ratkaistaan aallonpituus:
+**Kaava ratkaistuna.** Merkitään fotonin energia yhtä suureksi kuin tasojen erotus ja ratkaistaan aallonpituus:
 ```latex
 \begin{aligned}
 &\frac{hc}{\lambda} = E_3 - E_2 \\

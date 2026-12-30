@@ -16,7 +16,7 @@
 **Muunnokset:** $0{,}0711\,\text{nm} = 0{,}0711 \cdot 10^{-9}\,\text{m}$
 **Sijoitus:** $p = \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}}{0{,}0711 \cdot 10^{-9}\,\text{m}} = 9{,}3193 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}$
 **Vastaus:** $9{,}32 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}$, kolme merkitsevää numeroa kuten aallonpituudessa $0{,}0711\,\text{nm}$.
-**Järkevyys:** Aallonpituus on noin $7000$ kertaa lyhyempi kuin näkyvän valon $500\,\text{nm}$, joten liikemäärä on noin $7000$ kertaa suurempi: $7000 \cdot 1{,}3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s} \approx 9 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}$.
+**Järkevyys:** Näkyvän valon aallonpituus $500\,\text{nm}$ on noin $7000$-kertainen röntgensäteilyn aallonpituuteen verrattuna, joten röntgenfotonin liikemäärä on noin $7000$-kertainen näkyvän valon fotonin liikemäärään verrattuna: $7000 \cdot 1{,}3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s} \approx 9 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}$.
 
 ## fy8-4-L1-03
 **Annettu:** fotonin liikemäärä $p = 3{,}60 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -130,7 +130,7 @@ $$, joten $hf = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10
 ## fy8-4-L3-01
 **Annettu:** aallonpituus $\lambda = 589\,\text{nm}$, atomin massa $m = 3{,}82 \cdot 10^{-26}\,\text{kg}$, alkunopeus $v_0 = 3{,}00 \cdot 10^2\,\text{m/s}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
 **Kysytty:** tarvittavien fotonien lukumäärä $N$ yksikössä $10^4$
-**Periaate:** Liikemäärä säilyy. Kun atomi imee vastaan tulevan fotonin, atomin liikemäärä pienenee fotonin liikemäärän $\tfrac{h}{\lambda}$ verran, joten sen nopeus pienenee määrän $\Delta v = \tfrac{h}{\lambda m}$. Atomi pysähtyy, kun $N$ fotonia on pienentänyt sen liikemäärän $m v_0$ nollaan. Uudelleen lähetetyt fotonit lähtevät satunnaisiin suuntiin, joten ne kumoavat toistensa vaikutuksen keskimäärin.
+**Periaate:** Liikemäärä säilyy. Kun atomi absorboi vastaan tulevan fotonin, atomin liikemäärä pienenee fotonin liikemäärän $\tfrac{h}{\lambda}$ verran, joten sen nopeus pienenee määrän $\Delta v = \tfrac{h}{\lambda m}$. Atomi pysähtyy, kun $N$ fotonia on pienentänyt sen liikemäärän $m v_0$ nollaan. Uudelleen lähetetyt fotonit lähtevät satunnaisiin suuntiin, joten ne kumoavat toistensa vaikutuksen keskimäärin.
 **Kaava:** $m v_0 = N p$, missä $p = \dfrac{h}{\lambda}$, joten $N = \dfrac{m v_0}{p}$
 **Muunnokset:** $589\,\text{nm} = 589 \cdot 10^{-9}\,\text{m}$
 **Sijoitus:** $p = \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}}{589 \cdot 10^{-9}\,\text{m}} = 1{,}1250 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$ ja $$
@@ -141,7 +141,7 @@ m v_0 &= 3{,}82 \cdot 10^{-26}\,\text{kg} \\
 \end{aligned}
 $$, joten $N = \dfrac{1{,}146 \cdot 10^{-23}\,\text{kg}\cdot\text{m/s}}{1{,}1250 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}} = 1{,}0187 \cdot 10^4$
 **Vastaus:** $1{,}02 \cdot 10^4$ fotonia, kolme merkitsevää numeroa kuten massassa, nopeudessa ja aallonpituudessa.
-**Järkevyys:** Yksi fotoni muuttaa atomin nopeutta $\tfrac{1{,}1250 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}}{3{,}82 \cdot 10^{-26}\,\text{kg}} \approx 0{,}029\,\text{m/s}$, joten $300\,\text{m/s}$:n pysäyttämiseen tarvitaan noin $300 : 0{,}029 \approx 10\,000$ fotonia. Atomi voi imeä ja lähettää fotoneja miljoonia kertoja sekunnissa, joten jarrutus kestää vain noin millisekunnin.
+**Järkevyys:** Yksi fotoni muuttaa atomin nopeutta $\tfrac{1{,}1250 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}}{3{,}82 \cdot 10^{-26}\,\text{kg}} \approx 0{,}029\,\text{m/s}$, joten $300\,\text{m/s}$:n pysäyttämiseen tarvitaan noin $300 : 0{,}029 \approx 10\,000$ fotonia. Atomi voi absorboida ja lähettää fotoneja miljoonia kertoja sekunnissa, joten jarrutus kestää vain noin millisekunnin.
 
 ## fy8-4-L3-02
 **Annettu:** tulevan fotonin aallonpituus $\lambda = 0{,}0500\,\text{nm}$, elektronin liike-energia $E_\text{k} = 1{,}00\,\text{keV}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -211,7 +211,7 @@ $$ ja elektronivoltteina $E = \dfrac{4{,}905 \cdot 10^{-19}\,\text{J}}{1{,}602 \
 **Järkevyys:** Aallonpituuden $500\,\text{nm}$ fotonin energia on noin $2{,}5\,\text{eV}$. Aallonpituus $405\,\text{nm}$ on noin $0{,}81$-kertainen, joten energia on noin $2{,}5\,\text{eV} : 0{,}81 \approx 3{,}1\,\text{eV}$. Violetti valo on suurienergiaisempaa kuin vihreä, kuten pitääkin.
 
 ## fy8-4-L1-08
-**Kysytty:** mikä oppilaan päättelyssä on virheellistä.
+**Kysytty:** mikä opiskelijan päättelyssä on virheellistä.
 **Periaate:** Fotonin liikemäärä ei johdu massasta vaan energiasta: $p = \tfrac{E}{c} = \tfrac{h}{\lambda}$. Liikemäärä säilyy, joten heijastuksessa fotonin menettämä liikemäärä siirtyy peiliin.
 **Mallivastaus:** Virhe on oletus, että liikemäärä vaatii massaa. Fotonilla ei ole massaa, mutta sillä on liikemäärä, joka riippuu sen energiasta. Kun fotoni heijastuu peilistä, sen liikemäärä kääntyy vastakkaiseksi, ja peili saa muutoksen verran liikemäärää. Valo siis työntää peiliä. Työntöä ei selitä lämpö eikä fotonin massa, eikä liikemäärä katoa heijastuksessa.
 
@@ -222,9 +222,9 @@ $$ ja elektronivoltteina $E = \dfrac{4{,}905 \cdot 10^{-19}\,\text{J}}{1{,}602 \
 **Kaava:** Osuus $= \dfrac{n_4}{N} \cdot 100\,\%$ ja suhde $= \dfrac{n_4}{n_3}$, missä $n_4$ ja $n_3$ ovat kaistojen 4 ja 3 osumamäärät.
 **Muunnokset:** Ei tarvita: osumamäärät ovat lukumääriä, ja osuus ilmoitetaan prosentteina kertomalla sadalla.
 **Sijoitus:** a) $\dfrac{22}{50} \cdot 100\,\% = 44\,\%$, $\dfrac{248}{500} \cdot 100\,\% = 49{,}6\,\%$ ja $\dfrac{2377}{5000} \cdot 100\,\% = 47{,}5\,\%$. b) $\dfrac{n_4}{n_3} = \dfrac{2377}{208} = 11{,}43$. c) Kun $N = 500$, kirkkailla kaistoilla on $88$, $248$ ja $87$ osumaa ja tummilla $22$, $18$, $23$ ja $14$. Kun $N = 50$, kirkkailla sivukaistoilla on $6$ ja $7$ osumaa ja tummilla $3$, $3$, $5$ ja $4$.
-**Vastaus:** b) noin $11$ kertaa (laskettu $11{,}43$). Osumamäärä on satunnainen: $n$ osumalla vaihtelu on suuruusluokkaa $\sqrt{n}$, joten $208 \pm 14$ on noin $\pm 7\,\%$ ja suhde tunnetaan vain kahden merkitsevän numeron tarkkuudella.
+**Vastaus:** b) osumamäärä on noin $11$-kertainen (laskettu $11{,}43$). Osumamäärä on satunnainen: $n$ osumalla vaihtelu on suuruusluokkaa $\sqrt{n}$, joten $208 \pm 14$ on noin $\pm 7\,\%$ ja suhde tunnetaan vain kahden merkitsevän numeron tarkkuudella.
 
-c) Raidat erottuvat selvästi, kun $N = 500$: kirkkaiden kaistojen osumamäärät ($88$, $248$, $87$; vaihtelu noin $\pm 9$ ja $\pm 16$) ovat monikertaisia tummiin ($14$–$23$; vaihtelu noin $\pm 4$) verrattuna.
+c) Raidat erottuvat selvästi, kun $N = 500$: kirkkaiden kaistojen osumamäärät ($88$, $248$, $87$; vaihtelu noin $\pm 9$ ja $\pm 16$) ovat moninkertaisia tummiin ($14$–$23$; vaihtelu noin $\pm 4$) verrattuna.
 
 Kun $N = 50$, sivukaistojen $6$ ja $7$ ($\pm 2{,}5$) ero tummiin ($3$–$5$; $\pm 2$) on pienempi kuin vaihtelu, joten raidat eivät erotu.
 **Järkevyys:** Jokaisen sarakkeen osumamäärien summa on $N$, esimerkiksi $$
@@ -248,7 +248,7 @@ Pisteiden suhde $\tfrac{\Delta\lambda}{1 - \cos\theta}$ on $2{,}39\,\text{pm}$, 
 
 ## fy8-4-L2-07
 **Annettu:** laserin aallonpituus $\lambda = 633\,\text{nm}$ ja teho $P = 2{,}0\,\text{mW}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$
-**Kysytty:** a) oppilaan virheen paikantaminen ja b) fotonien lukumäärä sekunnissa $\tfrac{N}{t}$ yksikössä $10^{15}\,\tfrac{1}{\text{s}}$
+**Kysytty:** a) opiskelijan virheen paikantaminen ja b) fotonien lukumäärä sekunnissa $\tfrac{N}{t}$ yksikössä $10^{15}\,\tfrac{1}{\text{s}}$
 **Periaate:** Teho on sekunnissa lähtevien fotonien yhteenlaskettu energia, joten $\tfrac{N}{t} = \tfrac{P}{hf}$ ja $hf = \tfrac{hc}{\lambda}$. Kaavassa aallonpituus on metreinä, koska $h$ ja $c$ ovat SI-yksiköissä.
 **Kaava:** $P = \dfrac{N}{t} \cdot hf$ ja $$
 \begin{aligned}
@@ -258,7 +258,7 @@ hf &= \dfrac{hc}{\lambda} \\
 \dfrac{N}{t} &= \dfrac{P\lambda}{hc}
 \end{aligned}
 $$
-**Muunnokset:** Oppilas sijoitti aallonpituuden nanometreinä: $633\,\text{nm} = 633 \cdot 10^{-9}\,\text{m}$, ja virhe on $10^{-9}$-kertainen fotonin energiassa. Teho: $2{,}0\,\text{mW} = 2{,}0 \cdot 10^{-3}\,\text{W}$.
+**Muunnokset:** Opiskelija sijoitti aallonpituuden nanometreinä: $633\,\text{nm} = 633 \cdot 10^{-9}\,\text{m}$, joten fotonin energiaksi tuli $10^{-9}$-kertainen arvo oikeaan verrattuna. Teho: $2{,}0\,\text{mW} = 2{,}0 \cdot 10^{-3}\,\text{W}$.
 **Sijoitus:** $$
 \begin{aligned}
 &hf \\
@@ -266,8 +266,8 @@ $$
 &= 3{,}138 \cdot 10^{-19}\,\text{J}
 \end{aligned}
 $$ ja $\dfrac{N}{t} = \dfrac{2{,}0 \cdot 10^{-3}\,\text{J/s}}{3{,}138 \cdot 10^{-19}\,\text{J}} = 6{,}37 \cdot 10^{15}\,\tfrac{1}{\text{s}}$
-**Vastaus:** a) Oppilas sijoitti aallonpituuden nanometreinä metrien sijaan, joten nimittäjässä oli $633$ eikä $633 \cdot 10^{-9}$ ja fotonin energia jäi $10^{9}$-kertaa liian pieneksi ($3{,}14 \cdot 10^{-28}\,\text{J}$ oikean $3{,}14 \cdot 10^{-19}\,\text{J}$:n sijaan). Fotonivirta tuli siksi $10^{9}$-kertaisena. b) $6{,}4 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{mW}$.
-**Järkevyys:** Luvun $1\,\text{mW}$:n laserosoitin lähettää noin $3 \cdot 10^{15}$ fotonia sekunnissa, joten $2{,}0\,\text{mW}$ antaa noin $2 \cdot 3 \cdot 10^{15}\,\tfrac{1}{\text{s}} = 6 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, mikä sopii tulokseen. Oppilaan luku $6{,}4 \cdot 10^{24}\,\tfrac{1}{\text{s}}$ olisi miljardikertainen tähän verrattuna, ja jo näin voi päätellä sen virheelliseksi.
+**Vastaus:** a) Opiskelija sijoitti aallonpituuden nanometreinä metrien sijaan, joten nimittäjässä oli $633$ eikä $633 \cdot 10^{-9}$ ja fotonin energia jäi tekijän $10^{9}$ verran liian pieneksi ($3{,}14 \cdot 10^{-28}\,\text{J}$ oikean $3{,}14 \cdot 10^{-19}\,\text{J}$:n sijaan). Fotonivirta tuli siksi $10^{9}$-kertaisena. b) $6{,}4 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{mW}$.
+**Järkevyys:** Luvun $1\,\text{mW}$:n laserosoitin lähettää noin $3 \cdot 10^{15}$ fotonia sekunnissa, joten $2{,}0\,\text{mW}$ antaa noin $2 \cdot 3 \cdot 10^{15}\,\tfrac{1}{\text{s}} = 6 \cdot 10^{15}\,\tfrac{1}{\text{s}}$, mikä sopii tulokseen. Opiskelijan luku $6{,}4 \cdot 10^{24}\,\tfrac{1}{\text{s}}$ olisi miljardikertainen tähän verrattuna, ja jo näin voi päätellä sen virheelliseksi.
 
 ## fy8-4-L2-08
 **Kysytty:** onko sironneen fotonin aallonpituus $\lambda'$ pidempi, lyhyempi vai yhtä suuri kuin tulevan fotonin aallonpituus $\lambda$, ja mikä perustelu sen selittää.
@@ -288,7 +288,7 @@ $\dfrac{\lambda'}{\lambda} = \dfrac{17{,}4\,\text{keV}}{16{,}85\,\text{keV}} \ap
 
 Aallonpituus kasvaa siis noin $3\,\%$. Tarkistus arvolla $hc = 1240\,\text{eV}\,\text{nm}$: $\lambda \approx 0{,}0713\,\text{nm}$ ja $\lambda' \approx 0{,}0736\,\text{nm}$.
 
-Oikea perustelu on, että sironneen fotonin energia on pienempi ja fotonin energia on kääntäen verrannollinen aallonpituuteen. Jos riippuvuus luettaisiin suoraan verrannolliseksi, pienempi energia antaisi väärin lyhyemmän aallonpituuden. Aaltomallin mukaan elektroni säteilisi samalla taajuudella kuin tuleva säteily, jolloin aallonpituus ei muuttuisi, mutta Compton mittasi aallonpituuden kasvavan. Fotonin liikemäärä $p = \tfrac{h}{\lambda}$ on tosi tieto, mutta se ei yksin kerro muutoksen suuntaa.
+Oikea perustelu on, että sironneen fotonin energia on pienempi ja fotonin energia on kääntäen verrannollinen aallonpituuteen. Jos energian luultaisiin olevan suoraan verrannollinen aallonpituuteen, pienemmästä energiasta pääteltäisiin virheellisesti lyhyempi aallonpituus. Aaltomallin mukaan elektroni säteilisi samalla taajuudella kuin tuleva säteily, jolloin aallonpituus ei muuttuisi, mutta Compton mittasi aallonpituuden kasvavan. Fotonin liikemäärä $p = \tfrac{h}{\lambda}$ on tosi tieto, mutta se ei yksin kerro muutoksen suuntaa.
 
 ## fy8-4-L3-04
 **Annettu:** aallonpituus $\lambda = 532\,\text{nm}$, rakoihin tulevan valon teho $P = 1{,}5 \cdot 10^{-15}\,\text{W}$. Rakoihin tulevista fotoneista $20\,\%$ kulkee rakojen läpi ja osuu ilmaisimen alueelle, ja ilmaisin rekisteröi $40\,\%$ siihen osuvista fotoneista; tavoite $5000$ osumaa, laitteen pituus $1{,}5\,\text{m}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$
@@ -360,14 +360,14 @@ $$.
 &= 0{,}00366\,\text{nm} \\
 &= 3{,}66\,\text{pm}
 \end{aligned}
-$$ tunnetaan kolmella numerolla. Kaksi liike-energian arvoa, $850\,\text{eV}$ ja $854\,\text{eV}$, poikkeavat toisistaan vain noin $0{,}5\,\%$, joten ne sopivat yhteen: liikemäärän ja energian säilyminen antavat saman tuloksen. Pieni ero johtuu siitä, että aallonpituuden muutos $3{,}66\,\text{pm}$ tunnetaan vain kolmen numeron tarkkuudella.
-**Järkevyys:** Kolmion sivun $p_\text{e}$ täytyy olla fotonien liikemäärien erotusta suurempi ja summaa pienempi: $0{,}046 \cdot 10^{-23} < 1{,}575 \cdot 10^{-23} < 1{,}818 \cdot 10^{-23}$ (yksikkö $\text{kg}\cdot\text{m/s}$). Kulma $120\,{}^\circ$ on lähellä takaisinsirontaa, joten tulos on lähempänä summaa, kuten pitääkin. Elektroni sai noin $850\,\text{eV}$ eli noin $5\,\%$ tulevan fotonin energiasta $17{,}4\,\text{keV}$ ($E = \dfrac{hc}{\lambda} = 2{,}794 \cdot 10^{-15}\,\text{J}$), ja aallonpituus kasvoi noin $5\,\%$, mikä on saman suuruusluokan.
+$$ tunnetaan kolmen numeron tarkkuudella. Kaksi liike-energian arvoa, $850\,\text{eV}$ ja $854\,\text{eV}$, poikkeavat toisistaan vain noin $0{,}5\,\%$, joten ne sopivat yhteen: liikemäärän ja energian säilyminen antavat saman tuloksen. Pieni ero johtuu siitä, että aallonpituuden muutos $3{,}66\,\text{pm}$ tunnetaan vain kolmen numeron tarkkuudella.
+**Järkevyys:** Kolmion sivun $p_\text{e}$ täytyy olla fotonien liikemäärien erotusta suurempi ja summaa pienempi: $0{,}046 \cdot 10^{-23} < 1{,}575 \cdot 10^{-23} < 1{,}818 \cdot 10^{-23}$ (yksikkö $\text{kg}\cdot\text{m/s}$). Kulma $120\,{}^\circ$ on lähellä takaisinsirontaa, joten tulos on lähempänä summaa, kuten pitääkin. Elektroni sai noin $850\,\text{eV}$ eli noin $5\,\%$ tulevan fotonin energiasta $17{,}4\,\text{keV}$ ($E = \dfrac{hc}{\lambda} = 2{,}794 \cdot 10^{-15}\,\text{J}$), ja aallonpituus kasvoi noin $5\,\%$, mikä on samaa suuruusluokkaa.
 
 ## fy8-4-L1-09
 **Annettu:** kuvasta luettu vihreän viivan aallonpituus $\lambda = 546\,\text{nm}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
 **Kysytty:** vihreän viivan fotonin liikemäärä $p$ yksikössä $10^{-27}\,\text{kg}\cdot\text{m/s}$
 **Periaate:** Fotonilla ei ole massaa, mutta sillä on liikemäärä, joka riippuu vain aallonpituudesta. Emissioviivan kaikilla fotoneilla on sama aallonpituus, joten yhden fotonin liikemäärä saadaan viivan aallonpituudesta.
-**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Vihreä viiva on luvun $550\,\text{nm}$ vasemmalla puolella, noin $4\,\text{nm}$ sen alapuolella, eli $\lambda = 546\,\text{nm}$. Muut viivat ovat violetti noin $405\,\text{nm}$, sininen noin $436\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$. Lukema on varma muutaman nanometrin tarkkuudella, joten liikemäärä on varma alle $1\,\%$:n tarkkuudella.
+**Kuvaajan lukeminen:** Aallonpituusasteikon pienet jakoviivat ovat $10\,\text{nm}$ välein ja luvut $50\,\text{nm}$ välein. Vihreä viiva on luvun $550\,\text{nm}$ vasemmalla puolella, ja sen aallonpituus on noin $4\,\text{nm}$ lyhyempi, eli $\lambda = 546\,\text{nm}$. Muut viivat ovat violetti noin $405\,\text{nm}$, sininen noin $436\,\text{nm}$ ja keltaiset noin $577\,\text{nm}$ ja $579\,\text{nm}$. Lukeman epävarmuus on muutama nanometri, joten liikemäärän epävarmuus on alle $1\,\%$.
 **Kaava:** $p = \dfrac{h}{\lambda}$
 **Muunnokset:** $546\,\text{nm} = 546 \cdot 10^{-9}\,\text{m}$. Yksikkö: $\tfrac{\text{J}\,\text{s}}{\text{m}} = \text{kg}\cdot\text{m/s}$.
 **Sijoitus:** $$
@@ -422,7 +422,7 @@ $$
 &= 3{,}413\,\%
 \end{aligned}
 $$
-**Vastaus:** $3{,}41\,\%$, kolme merkitsevää numeroa kuten aallonpituudessa $0{,}0711\,\text{nm}$ ja lepoenergiassa $0{,}511\,\text{MeV}$. Lepomassa on MAFY-taulukon arvo; taulukkojen painosten arvot voivat poiketa hieman, ja vastaus hyväksytään noin $\pm 3\,\%$ tarkkuudella.
+**Vastaus:** $3{,}41\,\%$, kolme merkitsevää numeroa kuten aallonpituudessa $0{,}0711\,\text{nm}$ ja lepoenergiassa $0{,}511\,\text{MeV}$. Lepomassa on MAFY-taulukon arvo; taulukkojen painosten arvot voivat poiketa hieman, ja vastaus hyväksytään noin $\pm 3\,\%$:n tarkkuudella.
 **Järkevyys:** Pika-arvio: $$
 \begin{aligned}
 E &\approx \dfrac{1240\,\text{eV}\,\text{nm}}{0{,}0711\,\text{nm}} \\
@@ -430,13 +430,13 @@ E &\approx \dfrac{1240\,\text{eV}\,\text{nm}}{0{,}0711\,\text{nm}} \\
 \dfrac{E}{m_\text{e}c^2} &\approx \dfrac{17{,}4\,\text{keV}}{511\,\text{keV}} \\
 &\approx 0{,}034
 \end{aligned}
-$$ Fotonin energia on vain noin kolme prosenttia lepoenergiasta, joten elektroni saa törmäyksessä vain pienen osan energiasta: Comptonin ilmiössä aallonpituus kasvaa tällöin vain muutaman prosentin, kuten sirontakokeessa, jossa aallonpituus $0{,}0711\,\text{nm}$ kasvoi arvoon $0{,}0735\,\text{nm}$ eli noin $3{,}4\,\%$. Näkyvän valon fotonin energia on vielä tuhansia kertoja pienempi.
+$$ Fotonin energia on vain noin kolme prosenttia lepoenergiasta, joten elektroni saa törmäyksessä vain pienen osan energiasta: Comptonin ilmiössä aallonpituus kasvaa tällöin vain muutaman prosentin, kuten sirontakokeessa, jossa aallonpituus $0{,}0711\,\text{nm}$ kasvoi arvoon $0{,}0735\,\text{nm}$ eli noin $3{,}4\,\%$. Näkyvän valon fotonin energia on alle tuhannesosa röntgenfotonin energiasta.
 
 ## fy8-4-L2-09
 **Annettu:** kuvasta luetut energiatasot $E_3 = -3{,}0\,\text{eV}$ ja $E_1 = -8{,}0\,\text{eV}$; $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** lähetetyn fotonin liikemäärä $p$ yksikössä $10^{-27}\,\text{kg}\cdot\text{m/s}$
 **Periaate:** Atomi lähettää siirtyessään tasolta toiselle yhden fotonin, jonka energia on tasojen energioiden erotus, koska energia säilyy (takaisku jätetään huomiotta). Fotonin liikemäärä saadaan sen energiasta: $p = \dfrac{E}{c}$.
-**Kuvaajan lukeminen:** Pystyakselilla on energia elektronivoltteina nollasta $-9\,\text{eV}$:iin, ja ruudukon väli on $1\,\text{eV}$. Taso $E_3$ on kolmannen ruudukon viivan kohdalla, $-3{,}0\,\text{eV}$, ja taso $E_1$ alimpana kohdassa $-8{,}0\,\text{eV}$. Tasojen etäisyys on viisi ruudukon väliä, joten fotonin energia on $5{,}0\,\text{eV}$.
+**Kuvaajan lukeminen:** Pystyakselilla on energia elektronivoltteina nollasta $-9\,\text{eV}$:iin, ja ruudukon väli on $1\,\text{eV}$. Taso $E_3$ on ruudukon kolmannen viivan kohdalla, $-3{,}0\,\text{eV}$, ja taso $E_1$ alimpana kohdassa $-8{,}0\,\text{eV}$. Tasojen etäisyys on viisi ruudukon väliä, joten fotonin energia on $5{,}0\,\text{eV}$.
 **Kaava:** $E = E_3 - E_1$ ja $p = \dfrac{E}{c}$
 **Muunnokset:** Energia jouleina: $E = 5{,}0\,\text{eV} = 5{,}0 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 8{,}01 \cdot 10^{-19}\,\text{J}$.
 **Sijoitus:** Ensin fotonin energia:

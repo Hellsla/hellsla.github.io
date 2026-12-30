@@ -15,8 +15,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Melkein jokaisen asunnon katossa on savuilmaisin, ja monen sisällä on pieni americium-241-näyte. Siitä lähtee joka sekunti kymmeniätuhansia alfahiukkasia, jotka ionisoivat ilmaa kahden metallilevyn välissä ja tekevät siitä hieman sähköä johtavaa. Kun savu pääsee kammioon, virta pienenee ja hälytin soi. Näyte toimii näin vuosikymmeniä.",
-      "question": "Mitä americiumytimelle tapahtuu, kun alfahiukkanen lähtee, ja miksi ytimestä tulee lisäksi gammasäteilyä?"
+      "text": "Melkein jokaisen asunnon katossa on savuilmaisin, ja monen sisällä on pieni amerikium-241-näyte. Siitä lähtee joka sekunti kymmeniätuhansia alfahiukkasia, jotka ionisoivat ilmaa kahden metallilevyn välissä ja tekevät siitä hieman sähköä johtavaa. Kun savu pääsee kammioon, virta pienenee ja hälytin soi. Näyte toimii näin vuosikymmeniä.",
+      "question": "Mitä amerikiumytimelle tapahtuu, kun alfahiukkanen lähtee, ja miksi ytimestä tulee lisäksi gammasäteilyä?"
     },
     {
       "id": "kertaus",
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: uraani-238:n hajoamissarja",
-      "intro": "Testaa ennusteet. Aloita uraani-238:sta ($k = 0$) ja kirjaa jokainen vaihe: muuta vaihetta yksi kerrallaan tai paina *Hajoa* ja kirjaa sitten. Etene sarjan loppuun asti ja kirjaa myös viimeinen vaihe ($k = 14$). Vertaa peräkkäisiä rivejä: kuinka paljon $Z$, $N$ ja $A$ muuttuvat alfahajoamisessa ja kuinka paljon beeta miinus -hajoamisessa?",
+      "intro": "Testaa ennusteet. Aloita uraani-238:sta ($k = 0$) ja kirjaa lukemat jokaisessa vaiheessa: siirry aina yksi vaihe eteenpäin liukusäätimellä tai painikkeella *Hajoa*. Etene sarjan loppuun asti ja kirjaa myös viimeinen vaihe ($k = 14$). Vertaa peräkkäisiä rivejä: kuinka paljon $Z$, $N$ ja $A$ muuttuvat alfahajoamisessa ja kuinka paljon beeta miinus -hajoamisessa?",
       "initial": {
         "k": 0
       },
@@ -204,7 +204,7 @@
             "feedback": "Fotonien energioiden erotus ei ole minkään tason energia. Ydin menettää molempien fotonien energian, joten energiat lasketaan yhteen."
           }
         ],
-        "solution": "**Annettu:** gammafotonien energiat $E_1 = 1173{,}2\\,\\text{keV}$ ja $E_2 = 1332{,}5\\,\\text{keV}$, jotka ydin lähettää peräkkäin palatessaan viritystilasta perustilaan\n\n**Kysytty:** viritystilan energia $E^{\\ast}$ perustilan yläpuolella kiloelektronivoltteina\n\n**Kuvaajan lukeminen:** Spektrin kaksi piikkiä ovat kohdissa $1173{,}2\\,\\text{keV}$ ja $1332{,}5\\,\\text{keV}$. Muita vahvoja piikkejä ei ole, joten ydin lähettää lähes aina nämä kaksi fotonienergiaa. Kaksi kapeaa piikkiä eikä jatkuvaa jakaumaa kertoo, että ytimen tasot ovat erillisiä, kuten vedyn spektrissä.\n\n**Periaate:** Ytimen energia on kvantittunut, ja kumpikin fotoni vie tasojen erotuksen. Energia säilyy: ydin putoaa viritystilasta välitasolle ja välitasolta perustilaan, joten pudotusten summa on viritystilan energia perustilan yläpuolella.\n\n**Kaava:** $E^{\\ast} - E_\\text{v} = E_1$ ja $E_\\text{v} - 0 = E_2$, joista $E^{\\ast} = E_1 + E_2$\n\n**Muunnokset:** Ei tarvita, koska energiat ja vastaus ovat kiloelektronivoltteina.\n\n**Sijoitus:** $E^{\\ast} = 1173{,}2\\,\\text{keV} + 1332{,}5\\,\\text{keV} = 2505{,}7\\,\\text{keV}$\n\n**Vastaus:** $2505{,}7\\,\\text{keV}$ eli noin $2{,}51\\,\\text{MeV}$; yhteenlaskussa tarkkuus on yhden desimaalin, kuten fotonienergioissa.\n\n**Järkevyys:** Tulos on suurempi kuin kumpikaan fotonienergia, kuten yhteen tasoon kahdessa vaiheessa palaavalle ytimelle pitää. NNDC:n tietokannan mukaan nikkeli-60:n viritystila on $2505{,}8\\,\\text{keV}$ perustilan yläpuolella. Fotonien summa jää siitä noin $0{,}1\\,\\text{keV}$. Ero on suurimmaksi osaksi pyöristystä: rekyyli eli ytimen saama pieni liike-energia kahden fotonin lähtiessä on vain noin $0{,}03\\,\\text{keV}$. Energiat ovat satojatuhansia kertoja atomin siirtymien elektronivoltteja suurempia."
+        "solution": "**Annettu:** gammafotonien energiat $E_1 = 1173{,}2\\,\\text{keV}$ ja $E_2 = 1332{,}5\\,\\text{keV}$, jotka ydin lähettää peräkkäin palatessaan viritystilasta perustilaan\n\n**Kysytty:** viritystilan energia $E^{\\ast}$ perustilan yläpuolella kiloelektronivoltteina\n\n**Kuvaajan lukeminen:** Spektrin kaksi piikkiä ovat kohdissa $1173{,}2\\,\\text{keV}$ ja $1332{,}5\\,\\text{keV}$. Muita vahvoja piikkejä ei ole, joten ydin lähettää lähes aina fotonit, joilla on nämä kaksi energiaa. Kaksi kapeaa piikkiä eikä jatkuvaa jakaumaa kertoo, että ytimen tasot ovat erillisiä, kuten vedyn spektrissä.\n\n**Periaate:** Ytimen energia on kvantittunut, ja kumpikin fotoni vie tasojen erotuksen. Energia säilyy: ydin putoaa viritystilasta välitasolle ja välitasolta perustilaan, joten pudotusten summa on viritystilan energia perustilan yläpuolella.\n\n**Kaava:** $E^{\\ast} - E_\\text{v} = E_1$ ja $E_\\text{v} - 0 = E_2$, joista $E^{\\ast} = E_1 + E_2$\n\n**Muunnokset:** Ei tarvita, koska energiat ja vastaus ovat kiloelektronivoltteina.\n\n**Sijoitus:** $E^{\\ast} = 1173{,}2\\,\\text{keV} + 1332{,}5\\,\\text{keV} = 2505{,}7\\,\\text{keV}$\n\n**Vastaus:** $2505{,}7\\,\\text{keV}$ eli noin $2{,}51\\,\\text{MeV}$; yhteenlaskussa tarkkuus on yhden desimaalin, kuten fotonienergioissa.\n\n**Järkevyys:** Tulos on suurempi kuin kumpikaan fotonienergia, kuten pitää, kun ydin palaa perustilaan kahdessa vaiheessa. NNDC:n tietokannan mukaan nikkeli-60:n viritystila on $2505{,}8\\,\\text{keV}$ perustilan yläpuolella. Fotonien energioiden summa on noin $0{,}1\\,\\text{keV}$ tätä pienempi. Ero on suurimmaksi osaksi pyöristystä: rekyyli eli ytimen saama pieni liike-energia kahden fotonin lähtiessä on vain noin $0{,}03\\,\\text{keV}$. Energiat ovat satojatuhansia kertoja niin suuria kuin atomin siirtymien energiat, jotka ovat elektronivoltteja."
       }
     },
     {
@@ -222,7 +222,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi sarjan tietoihin. Palaa sitten alun kysymykseen: mikä ydin syntyy, kun americium-241 ${}^{241}_{95}\\text{Am}$ lähettää alfahiukkasen, ja miksi samalla voi syntyä gammafotoni?",
+      "prompt": "Vertaa ennusteitasi sarjan tietoihin. Palaa sitten alun kysymykseen: mikä ydin syntyy, kun amerikium-241 ${}^{241}_{95}\\text{Am}$ lähettää alfahiukkasen, ja miksi samalla voi syntyä gammafotoni?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -274,8 +274,8 @@
       "tolerance": 0.02,
       "exact": true,
       "hints": [
-        "Mikä hajoamislaji muuttaa massalukua, ja kuinka paljon?",
-        "Beeta miinus -hajoaminen ei muuta massalukua, joten koko massaluvun muutos tulee alfahajoamisista, kukin $4$.",
+        "Mikä hajoamistapa muuttaa massalukua, ja kuinka paljon?",
+        "Beeta miinus -hajoaminen ei muuta massalukua, joten koko massaluvun muutos johtuu alfahajoamisista, joista kukin pienentää massalukua $4$:llä.",
         "Massaluku pienenee $235 - 207 = 28$. Jaa tämä yhden alfahajoamisen muutoksella."
       ],
       "mistakes": [
@@ -343,10 +343,10 @@
       "mistakes": [
         {
           "value": 8826,
-          "feedback": "Käytit energiana elektronivoltteja kiloelektronivolttien sijaan: kerroin $1000$ puuttuu. Gammafotonin aallonpituus on tuhat kertaa lyhyempi."
+          "feedback": "Käytit energiana elektronivoltteja kiloelektronivolttien sijaan: kerroin $1000$ puuttuu. Gammafotonin aallonpituus on tuhannesosa saamastasi arvosta."
         }
       ],
-      "solution": "**Annettu:** gammafotonin energia $E_\\gamma = 140{,}5\\,\\text{keV}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$\n\n**Kysytty:** fotonin aallonpituus $\\lambda$ pikometreinä\n\n**Periaate:** Gammasäteily on sähkömagneettista säteilyä, joten sen fotonin energia ja aallonpituus liittyvät toisiinsa kuten näkyvän valon fotonilla: mitä suurempi energia, sitä lyhyempi aallonpituus.\n\n**Kaava:** $E_\\gamma = \\dfrac{hc}{\\lambda}$, josta $\\lambda = \\dfrac{hc}{E_\\gamma}$\n\n**Muunnokset:** $E_\\gamma = 140{,}5\\,\\text{keV} = 140{,}5 \\cdot 1000 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 2{,}2508 \\cdot 10^{-14}\\,\\text{J}$; lopuksi $1\\,\\text{m} = 10^{12}\\,\\text{pm}$.\n\n**Sijoitus:** Tulo $$\n\\begin{aligned}\nhc &= 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\\\\n&\\cdot 2{,}998 \\cdot 10^{8}\\,\\text{m/s} \\\\\n&= 1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}\n\\end{aligned}\n$$. $\\lambda = \\dfrac{1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}}{2{,}2508 \\cdot 10^{-14}\\,\\text{J}} = 8{,}8256 \\cdot 10^{-12}\\,\\text{m} = 8{,}8256\\,\\text{pm}$\n\n**Vastaus:** $8{,}826\\,\\text{pm}$ eli noin $8{,}83 \\cdot 10^{-12}\\,\\text{m}$, neljä merkitsevää numeroa kuten energiassa $140{,}5\\,\\text{keV}$.\n\n**Järkevyys:** Esimerkin cesiumin fotoni $661{,}7\\,\\text{keV}$ on noin $4{,}7$ kertaa energisempi, ja sen aallonpituus $1{,}874\\,\\text{pm}$ on noin $4{,}7$ kertaa lyhyempi: $8{,}83 : 1{,}874 \\approx 4{,}7$. Aallonpituus on paljon pienempi kuin atomin koko $10^{-10}\\,\\text{m} = 100\\,\\text{pm}$, kuten gammasäteilylle kuuluu.",
+      "solution": "**Annettu:** gammafotonin energia $E_\\gamma = 140{,}5\\,\\text{keV}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$\n\n**Kysytty:** fotonin aallonpituus $\\lambda$ pikometreinä\n\n**Periaate:** Gammasäteily on sähkömagneettista säteilyä, joten sen fotonin energia ja aallonpituus liittyvät toisiinsa kuten näkyvän valon fotonilla: mitä suurempi energia, sitä lyhyempi aallonpituus.\n\n**Kaava:** $E_\\gamma = \\dfrac{hc}{\\lambda}$, josta $\\lambda = \\dfrac{hc}{E_\\gamma}$\n\n**Muunnokset:** $E_\\gamma = 140{,}5\\,\\text{keV} = 140{,}5 \\cdot 1000 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 2{,}2508 \\cdot 10^{-14}\\,\\text{J}$; lopuksi $1\\,\\text{m} = 10^{12}\\,\\text{pm}$.\n\n**Sijoitus:** Tulo $$\n\\begin{aligned}\nhc &= 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\\\\n&\\cdot 2{,}998 \\cdot 10^{8}\\,\\text{m/s} \\\\\n&= 1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}\n\\end{aligned}\n$$. $\\lambda = \\dfrac{1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}}{2{,}2508 \\cdot 10^{-14}\\,\\text{J}} = 8{,}8256 \\cdot 10^{-12}\\,\\text{m} = 8{,}8256\\,\\text{pm}$\n\n**Vastaus:** $8{,}826\\,\\text{pm}$ eli noin $8{,}83 \\cdot 10^{-12}\\,\\text{m}$, neljä merkitsevää numeroa kuten energiassa $140{,}5\\,\\text{keV}$.\n\n**Järkevyys:** Esimerkin cesiumin gammafotonin energia $661{,}7\\,\\text{keV}$ on noin $4{,}7$-kertainen tämän fotonin energiaan verrattuna, ja vastaavasti tämän fotonin aallonpituus on noin $4{,}7$-kertainen cesiumin fotonin aallonpituuteen $1{,}874\\,\\text{pm}$ verrattuna: $8{,}83 : 1{,}874 \\approx 4{,}7$. Aallonpituus on paljon pienempi kuin atomin koko $10^{-10}\\,\\text{m} = 100\\,\\text{pm}$, kuten gammasäteilylle kuuluu.",
       "practice": "Harjoittele gammafotonin energian ja aallonpituuden laskemista tason 1 ja 2 tehtävissä."
     },
     {
@@ -359,7 +359,7 @@
       "model": "Beeta miinus -hajoamisessa ytimen neutroni muuttuu protoniksi heikon vuorovaikutuksen vaikutuksesta. Muutoksessa syntyvät elektroni ja antineutriino, jotka lähtevät ytimestä; elektroni ei ollut ytimessä valmiina. Koska ytimeen tulee yksi protoni lisää, järjestysluku kasvaa yhdellä ja alkuaine vaihtuu. Nukleonien määrä ei muutu, joten massaluku pysyy, ja varaus säilyy, koska protonin $+e$ ja elektronin $-e$ kumoavat toisensa.",
       "criteria": [
         "Kerroin, että ytimen neutroni muuttuu protoniksi ja elektroni syntyy hajoamisessa.",
-        "Selitin järjestysluvun kasvun yhdellä protonien määrän kasvulla.",
+        "Selitin, että järjestysluku kasvaa yhdellä, koska protonien määrä kasvaa yhdellä.",
         "Mainitsin, että massaluku pysyy tai että varaus säilyy."
       ]
     },

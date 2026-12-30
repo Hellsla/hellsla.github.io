@@ -42,7 +42,7 @@
  "virheet": {
   "akt-e": "Käytit potenssissa lukua $e$ ja eksponenttina $-t/T_{1/2}$. Puoliintumisajalla kantaluku on $\\tfrac{1}{2}$. Jos käytät lukua $e$, eksponentissa on myös $\\ln 2$.",
   "akt-kaannetty": "Eksponentissa on osamäärä väärin päin. Puoliintumisaikojen määrä on $t/T_{1/2}$ eli kulunut aika jaettuna puoliintumisajalla.",
-  "aika-lineaarinen": "Oletit, että aktiivisuus vähenee saman verran joka minuutti. Aktiivisuus vähenee samalla osuudella, joten tarvitaan logaritmi.",
+  "aika-lineaarinen": "Oletit, että aktiivisuus vähenee saman verran joka minuutti. Aktiivisuus pienenee yhtä pitkinä aikoina aina yhtä suurella osuudella, joten tarvitaan logaritmi.",
   "aika-kaannetty": "Osamäärä on väärin päin. Yhtälöstä $\\ln(A_0/A)=(t/T_{1/2})\\ln 2$ saadaan $t=T_{1/2}\\ln(A_0/A)/\\ln 2$."
  }
 }

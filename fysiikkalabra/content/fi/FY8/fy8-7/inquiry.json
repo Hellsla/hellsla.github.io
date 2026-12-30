@@ -101,7 +101,7 @@
         {
           "text": "Enintään puolet, koska pumppausvalo saa ylätilan atomit myös emittoimaan.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: $33{,}3\\,\\%$, $40{,}0\\,\\%$ ja $45{,}5\\,\\%$. Sama fotoni virittää perustilan atomin tai aiheuttaa viritetyssä atomissa stimuloidun emission yhtä todennäköisesti, joten ylätila ei voi täyttyä alatilaa enemmän. Siksi monissa atomi- ja ionilasereissa käytetään kolmea tai neljää tasoa."
+          "feedback": "Mallissa käy juuri näin: $33{,}3\\,\\%$, $40{,}0\\,\\%$ ja $45{,}5\\,\\%$. Sama fotoni virittää perustilan atomin tai aiheuttaa viritetyssä atomissa stimuloidun emission yhtä todennäköisesti, joten ylätilassa ei voi olla enemmän atomeja kuin alatilassa. Siksi monissa atomi- ja ionilasereissa käytetään kolmea tai neljää tasoa."
         },
         {
           "text": "Ei yhtään atomia, koska kaksitasoinen atomi ei voi absorboida pumppausvaloa.",
@@ -127,7 +127,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: kolmitasoinen laser",
-      "intro": "Testaa ennuste 1. Laseraine on kolmitasoinen ja peilit ovat paikallaan; muuta vain pumppaustehoa. Kirjaa ainakin tehot $1{,}0\\,\\text{W}$, $1{,}5\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $3{,}0\\,\\text{W}$. Seuraa myös, miten $N_2$ muuttuu, kun säde syntyy.",
+      "intro": "Testaa ennuste 1. Laseraine on kolmitasoinen ja peilit ovat paikallaan; muuta vain pumppaustehoa. Kirjaa lukemat ainakin pumppaustehoilla $1{,}0\\,\\text{W}$, $1{,}5\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $3{,}0\\,\\text{W}$. Seuraa myös, miten $N_2$ muuttuu, kun säde syntyy.",
       "initial": {
         "levels": 3,
         "mirrors": 1,
@@ -181,7 +181,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: kaksitasoinen aine",
-      "intro": "Testaa ennuste 2. Laseraine on nyt kaksitasoinen, ja peilit ovat paikallaan. Kirjaa ainakin tehot $1{,}0\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $5{,}0\\,\\text{W}$. Mitä arvoa osuus $N_2$ lähestyy?",
+      "intro": "Testaa ennuste 2. Laseraine on nyt kaksitasoinen, ja peilit ovat paikallaan. Kirjaa lukemat ainakin pumppaustehoilla $1{,}0\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $5{,}0\\,\\text{W}$. Mitä arvoa osuus $N_2$ lähestyy?",
       "initial": {
         "levels": 2,
         "mirrors": 1,
@@ -236,7 +236,7 @@
       "type": "experiment",
       "title": "Koe 3: ilman peilejä",
       "optional": true,
-      "intro": "Poista peilit ja toista koe kolmitasoisella aineella. Kirjaa ainakin tehot $2{,}0\\,\\text{W}$ ja $5{,}0\\,\\text{W}$. Syntyykö populaatioinversio? Entä lasersäde?",
+      "intro": "Poista peilit ja toista koe kolmitasoisella aineella. Kirjaa lukemat ainakin pumppaustehoilla $2{,}0\\,\\text{W}$ ja $5{,}0\\,\\text{W}$. Syntyykö populaatioinversio? Entä lasersäde?",
       "initial": {
         "levels": 3,
         "mirrors": 0,
@@ -295,7 +295,7 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: milloin laser alkaa lähettää sädettä, ja miksi kaksitasoisesta aineesta ei saa laseria?",
-      "model": "Kolmitasoisessa aineessa sädettä ei synny pumppaustehoilla $1{,}0\\,\\text{W}$ ja sen alle; silloin $N_2 \\leq 50\\,\\%$, eikä inversiota ole. Kynnyksen jälkeen, mallissa noin $1{,}22\\,\\text{W}$:sta alkaen, säteen teho kasvaa tasaisesti: $12{,}5\\,\\text{mW}$, $35\\,\\text{mW}$ ja $80\\,\\text{mW}$ tehoilla $1{,}5\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $3{,}0\\,\\text{W}$. Samalla $N_2$ pysähtyy arvoon $55\\,\\%$, koska stimuloitu emissio purkaa ylätasoa yhtä nopeasti kuin pumppaus täyttää sitä, ja ylimääräinen pumppausteho menee säteeseen. Kaksitasoisessa aineessa $N_2$ jää alle $50\\,\\%$:n ($33{,}3\\,\\%$, $40{,}0\\,\\%$, $45{,}5\\,\\%$), koska pumppausvalo saa viritetyt atomit emittoimaan yhtä todennäköisesti kuin se virittää perustilan atomeja. Ilman inversiota valo ei vahvistu. Valinnaisen kokeen 3 mukaan inversio ei yksin riitä: ilman peilejä valo ei kulje aineen läpi tarpeeksi monta kertaa. Arvot ovat mallin laskemia.",
+      "model": "Kolmitasoisessa aineessa sädettä ei synny, kun pumppausteho on enintään $1{,}0\\,\\text{W}$; silloin $N_2 \\leq 50\\,\\%$, eikä inversiota ole. Kynnyksen jälkeen, mallissa noin $1{,}22\\,\\text{W}$:sta alkaen, säteen teho kasvaa tasaisesti: $12{,}5\\,\\text{mW}$, $35\\,\\text{mW}$ ja $80\\,\\text{mW}$ tehoilla $1{,}5\\,\\text{W}$, $2{,}0\\,\\text{W}$ ja $3{,}0\\,\\text{W}$. Samalla $N_2$ pysähtyy arvoon $55\\,\\%$, koska stimuloitu emissio purkaa ylätasoa yhtä nopeasti kuin pumppaus täyttää sitä, ja ylimääräinen pumppausteho menee säteeseen. Kaksitasoisessa aineessa $N_2$ jää alle $50\\,\\%$:n ($33{,}3\\,\\%$, $40{,}0\\,\\%$, $45{,}5\\,\\%$), koska pumppausvalo saa viritetyt atomit emittoimaan yhtä todennäköisesti kuin se virittää perustilan atomeja. Ilman inversiota valo ei vahvistu. Valinnaisen kokeen 3 mukaan inversio ei yksin riitä: ilman peilejä valo ei kulje aineen läpi tarpeeksi monta kertaa. Arvot ovat mallin laskemia.",
       "criteria": [
         "Nimesin kynnyksen: säde syntyy vasta tietyn pumppaustehon jälkeen ja kasvaa sitten tasaisesti.",
         "Yhdistin säteen syntymisen populaatioinversioon $N_2 > N_1$.",
@@ -424,7 +424,7 @@
           "feedback": "Tämä on pienin pumppausteho. Jäähdytykseen siirtyvä lämpöteho on vain pumppaustehon ja säteen tehon erotus."
         }
       ],
-      "solution": "**Annettu:** säteen teho $P_\\text{L} = 1{,}0\\,\\text{kW}$, laservalon aallonpituus $\\lambda_\\text{L} = 1070\\,\\text{nm}$, pumppausvalon aallonpituus $\\lambda_\\text{p} = 976\\,\\text{nm}$; yksi pumppausfotoni tuottaa enintään yhden laserfotonin\n\n**Kysytty:** kuidusta jäähdytykseen siirtyvä lämpöteho $P_\\text{lämpö}$ watteina, pienin mahdollinen arvo\n\n**Periaate:** Energia säilyy: pumppausvalon teho jakautuu säteeseen ja kuidun sisäenergiaksi muuttuvaan osaan, joka siirtyy lämpönä jäähdytykseen, koska kuidun lämpötila pysyy vakiona. Lämpöteho on pienin, kun jokainen pumppausfotoni tuottaa laserfotonin. Silloin fotoneja on sekunnissa yhtä paljon, ja koska $P = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda}$, tehot suhtautuvat kuten fotonien energiat.\n\n**Kaava:** $\\tfrac{N}{t} = \\tfrac{P_\\text{L} \\lambda_\\text{L}}{hc}$ ja $P_\\text{p} = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda_\\text{p}} = P_\\text{L} \\cdot \\tfrac{\\lambda_\\text{L}}{\\lambda_\\text{p}}$, joten\n\n$$P_\\text{lämpö} = P_\\text{p} - P_\\text{L} = P_\\text{L} \\left(\\frac{\\lambda_\\text{L}}{\\lambda_\\text{p}} - 1\\right)$$\n\n**Muunnokset:** $P_\\text{L} = 1{,}0\\,\\text{kW} = 1{,}0 \\cdot 1000\\,\\text{W} = 1000\\,\\text{W}$. Aallonpituudet ovat samassa yksikössä, joten niiden suhde voidaan laskea nanometreinä.\n\n**Sijoitus:** $P_\\text{lämpö} = 1000\\,\\text{W} \\cdot \\left(\\dfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} - 1\\right) = 1000\\,\\text{W} \\cdot 0{,}096311 = 96{,}311\\,\\text{W}$\n\n**Vastaus:** $97\\,\\text{W}$, kaksi merkitsevää numeroa kuten säteen teho $1{,}0\\,\\text{kW}$; koska kysytään vähintään-arvoa, pyöristetään ylöspäin ($96{,}3\\,\\text{W} \\to 97\\,\\text{W}$): $96\\,\\text{W}$:n jäähdytys ei riittäisi.\n\n**Järkevyys:** Pumppaus- ja laserfotonin energiat ovat $1{,}27\\,\\text{eV}$ ja $1{,}16\\,\\text{eV}$, eli ne eroavat noin $10\\,\\%$, joten lämpöteho on noin kymmenesosa säteen tehosta. Todellisuudessa kaikki pumppausfotonit eivät tuota laserfotonia, joten lämpöteho on suurempi."
+      "solution": "**Annettu:** säteen teho $P_\\text{L} = 1{,}0\\,\\text{kW}$, laservalon aallonpituus $\\lambda_\\text{L} = 1070\\,\\text{nm}$, pumppausvalon aallonpituus $\\lambda_\\text{p} = 976\\,\\text{nm}$; yksi pumppausfotoni tuottaa enintään yhden laserfotonin\n\n**Kysytty:** kuidusta jäähdytykseen siirtyvä lämpöteho $P_\\text{lämpö}$ watteina, pienin mahdollinen arvo\n\n**Periaate:** Energia säilyy: pumppausvalon teho jakautuu säteeseen ja kuidun sisäenergiaksi muuttuvaan osaan, joka siirtyy lämpönä jäähdytykseen, koska kuidun lämpötila pysyy vakiona. Lämpöteho on pienin, kun jokainen pumppausfotoni tuottaa laserfotonin. Silloin fotoneja on sekunnissa yhtä paljon, ja koska $P = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda}$, tehot suhtautuvat kuten fotonien energiat.\n\n**Kaava:** $\\tfrac{N}{t} = \\tfrac{P_\\text{L} \\lambda_\\text{L}}{hc}$ ja $P_\\text{p} = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda_\\text{p}} = P_\\text{L} \\cdot \\tfrac{\\lambda_\\text{L}}{\\lambda_\\text{p}}$, joten\n\n$$P_\\text{lämpö} = P_\\text{p} - P_\\text{L} = P_\\text{L} \\left(\\frac{\\lambda_\\text{L}}{\\lambda_\\text{p}} - 1\\right)$$\n\n**Muunnokset:** $P_\\text{L} = 1{,}0\\,\\text{kW} = 1{,}0 \\cdot 1000\\,\\text{W} = 1000\\,\\text{W}$. Aallonpituudet ovat samassa yksikössä, joten niiden suhde voidaan laskea nanometreinä.\n\n**Sijoitus:** $P_\\text{lämpö} = 1000\\,\\text{W} \\cdot \\left(\\dfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} - 1\\right) = 1000\\,\\text{W} \\cdot 0{,}096311 = 96{,}311\\,\\text{W}$\n\n**Vastaus:** $97\\,\\text{W}$, kaksi merkitsevää numeroa kuten säteen teho $1{,}0\\,\\text{kW}$; koska kysytään pienintä riittävää arvoa, pyöristetään ylöspäin ($96{,}3\\,\\text{W} \\to 97\\,\\text{W}$): $96\\,\\text{W}$:n jäähdytys ei riittäisi.\n\n**Järkevyys:** Pumppaus- ja laserfotonin energiat ovat $1{,}27\\,\\text{eV}$ ja $1{,}16\\,\\text{eV}$, eli ne eroavat noin $10\\,\\%$, joten lämpöteho on noin kymmenesosa säteen tehosta. Todellisuudessa kaikki pumppausfotonit eivät tuota laserfotonia, joten lämpöteho on suurempi."
     },
     {
       "id": "harjoitukset",
@@ -491,7 +491,7 @@
       "type": "explain",
       "title": "3. Kvanttipisteen väri",
       "prompt": "Kaksi kvanttipistettä on tehty samasta aineesta, mutta toinen hohtaa sinisenä ja toinen punaisena. Selitä kolmella tai neljällä virkkeellä, mistä ero johtuu ja kumpi pisteistä on pienempi.",
-      "model": "Kvanttipisteessä elektronit on suljettu muutaman nanometrin kokoiseen tilaan. Samaan tapaan kuin lyhyemmän kielen seisovat aallot ovat korkeampia, pienemmässä pisteessä elektronin sallitut energiat ovat kauempana toisistaan ja energia-aukko on suurempi. Pisteen lähettämän fotonin energia on energia-aukon suuruinen, ja sinisen valon fotonin energia on suurempi kuin punaisen. Siksi sinisenä hohtava piste on pienempi.",
+      "model": "Kvanttipisteessä elektronit on suljettu muutaman nanometrin kokoiseen tilaan. Samaan tapaan kuin lyhyemmän kielen värähtelytaajuudet ovat suurempia, pienemmässä pisteessä elektronin sallitut energiat ovat kauempana toisistaan ja energia-aukko on suurempi. Pisteen lähettämän fotonin energia on energia-aukon suuruinen, ja sinisen valon fotonin energia on suurempi kuin punaisen. Siksi sinisenä hohtava piste on pienempi.",
       "criteria": [
         "Kerroin, että elektronit on suljettu nanometrien kokoiseen tilaan, jolloin niiden energiat riippuvat koosta.",
         "Perustelin, että pienemmässä pisteessä energia-aukko ja fotonin energia ovat suuremmat.",

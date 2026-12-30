@@ -9,7 +9,7 @@
     {"type": "pohdi", "id": "kysymys", "title": "Mitä kemian kirjan orbitaalikuva esittää?", "cols": "c46",
      "left": [
        {"p": "Kemian kirjassa hiiliatomin elektronit on piirretty sinisinä pilvinä eikä ratoina.", "f": false},
-       {"p": "Bohrin mallissa elektroni kiertää ydintä ympyrärataa.", "f": false},
+       {"p": "Bohrin mallissa elektroni kiertää ydintä ympyrärataa pitkin.", "f": false},
        {"p": "Aaltomallissa elektronilla **ei ole rataa**. Pilvi kertoo, missä elektroni **todennäköisesti havaitaan**."}
      ],
      "right": [{"fig": "kalvo/hook", "crop": "25 30 560 325", "f": false}],
@@ -44,7 +44,7 @@
     {"type": "pohdi", "id": "kuori", "title": "Pilvi on tihein ytimen kohdalla. Miksi yleisin etäisyys ei ole nolla?",
      "left": [
        {"p": "Vertaa pientä palloa ytimen ympärillä ja ohutta pallokuorta kauempana.", "f": false},
-       {"p": "Pallokuoreen mahtuu **enemmän tilavuutta**, mutta kauempana pilvi harvenee."},
+       {"p": "Pallokuoren **tilavuus on suurempi**, mutta kauempana pilvi harvenee."},
        {"p": "Siksi $1\\text{s}$-elektroni havaitaan useimmin noin $0{,}053\\,\\text{nm}$:n etäisyydellä. Se on Bohrin mallin pienimmän radan säde."},
        {"p": "Se on **yleisin etäisyys**, ei elektronin kulkema reitti."}
      ],

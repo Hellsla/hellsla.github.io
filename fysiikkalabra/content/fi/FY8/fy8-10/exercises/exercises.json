@@ -130,7 +130,7 @@
       "unit": "MeV",
       "tolerance": 0.02,
       "hints": [
-        "Arvot löytyvät MAFY-taulukon taulukosta *Hiukkasten ominaisuuksia*."
+        "Arvot löytyvät MAFY-taulukosta *Hiukkasten ominaisuuksia*."
       ]
     }
   ],
@@ -176,7 +176,7 @@
       "id": "fy8-10-L2-05",
       "level": 2,
       "core": true,
-      "text": "Taulukossa on kahdeksan nuklidin atomimassat. Käytä vetyatomin massaa $m_\\text{H} = 1{,}007825\\,\\text{u}$, neutronin massaa $m_\\text{n} = 1{,}008665\\,\\text{u}$ ja muuntoa $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$. Voit käyttää taulukkolaskentaa.\n\na) Laske jokaisen nuklidin massavaje, sidosenergia ja sidosenergia nukleonia kohti. Järjestä nuklidit sidosenergian nukleonia kohti mukaan pienimmästä suurimpaan.\n\nb) Mikä nuklideista on tiiviimmin sidottu kuin kaikki muut, ja kuinka suuri on sen sidosenergia nukleonia kohti? Vastauslaatikkoon tulee b-kohdan arvo megaelektronivoltteina.",
+      "text": "Taulukossa on kahdeksan nuklidin atomimassat. Käytä vetyatomin massaa $m_\\text{H} = 1{,}007825\\,\\text{u}$, neutronin massaa $m_\\text{n} = 1{,}008665\\,\\text{u}$ ja muuntoa $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$. Voit käyttää taulukkolaskentaa.\n\na) Laske jokaisen nuklidin massavaje, sidosenergia ja sidosenergia nukleonia kohti. Järjestä nuklidit pienimmästä suurimpaan sen mukaan, kuinka suuri niiden sidosenergia nukleonia kohti on.\n\nb) Mikä nuklideista on tiiviimmin sidottu kuin kaikki muut, ja kuinka suuri on sen sidosenergia nukleonia kohti? Vastauslaatikkoon tulee b-kohdan arvo megaelektronivoltteina.",
       "kind": [
         "data",
         "reasoning"
@@ -283,7 +283,7 @@
         {
           "text": "Syntyvissä ytimissä nukleonit olisivat keskimäärin löyhemmin sidottuja, joten sidosenergia pienenisi ja reaktio vaatisi energiaa.",
           "correct": true,
-          "feedback": "Oikein: energiaa vapautuu vain, jos syntyvien ytimien sidosenergia on yhteensä suurempi kuin alkuperäisten. Huipun molemmin puolin $\\tfrac{E_\\text{B}}{A}$ on pienempi, joten rautaytimien yhdistäminen tai halkaiseminen veisi nukleonit kohti löyhempää sidosta ja vaatisi energiaa. Muiden ytimien kanssa reaktio voi silti vapauttaa energiaa."
+          "feedback": "Oikein: energiaa vapautuu vain, jos syntyvien ytimien sidosenergia on yhteensä suurempi kuin alkuperäisten. Huipun molemmin puolin $\\tfrac{E_\\text{B}}{A}$ on pienempi, joten rautaytimien yhdistämisessä tai halkaisemisessa nukleonit jäisivät löyhemmin sidotuiksi ja reaktio vaatisi energiaa. Muiden ytimien kanssa reaktio voi silti vapauttaa energiaa."
         }
       ]
     },
@@ -333,7 +333,7 @@
     {
       "id": "fy8-10-L2-10",
       "level": 2,
-      "text": "Hehkulamppu, jonka teho on $60\\,\\text{W}$, palaa yhtäjaksoisesti vuoden. Massa-energia-ekvivalenssin mukaan käytetyn energian voi ilmoittaa massana, $m = E/c^2$. Arvioi ensin päässä, minkä suuruusluokan massaa vuoden aikana käytetty energia vastaa kilogrammoina.",
+      "text": "Hehkulamppu, jonka teho on $60\\,\\text{W}$, palaa yhtäjaksoisesti vuoden. Massan ja energian ekvivalenssin mukaan käytetyn energian voi ilmoittaa massana, $m = E/c^2$. Arvioi ensin päässä, mitä suuruusluokkaa vuoden aikana käytettyä energiaa vastaava massa on kilogrammoina.",
       "kind": [
         "model",
         "reasoning"
@@ -344,7 +344,7 @@
       "choices": [
         {
           "text": "$10^{-11}\\,\\text{kg}$",
-          "feedback": "Tämä syntyy, kun vuosi sijoitetaan tunteina, $8760\\,\\text{h}$, mutta energiaksi lasketaan $P t$ yksiköllä $\\text{W h}$ jouleina: $E = 5{,}3\\cdot10^{5}$ ja $m = 5{,}8\\cdot10^{-12}\\,\\text{kg}$. Jouleihin tarvitaan aika sekunteina, $3{,}15\\cdot10^{7}\\,\\text{s}$."
+          "feedback": "Tämä syntyy, kun vuosi sijoitetaan tunteina, $8760\\,\\text{h}$, mutta tulon $P t$ wattitunteja ($\\text{W h}$) käsitellään kuin ne olisivat jouleja: $E = 5{,}3\\cdot10^{5}$ ja $m = 5{,}8\\cdot10^{-12}\\,\\text{kg}$. Jouleihin tarvitaan aika sekunteina, $3{,}15\\cdot10^{7}\\,\\text{s}$."
         },
         {
           "text": "$10^{-8}\\,\\text{kg}$",
@@ -353,7 +353,7 @@
         },
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Tässä $c$ on jäänyt ilman neliötä: $m = E/c = 6{,}3$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{kg}$. Massa-energia-ekvivalenssi on $E = mc^2$, joten $m = E/c^2$."
+          "feedback": "Tässä $c$ on jäänyt ilman neliötä: $m = E/c = 6{,}3$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{kg}$. Massan ja energian ekvivalenssi on $E = mc^2$, joten $m = E/c^2$."
         },
         {
           "text": "$10^{26}\\,\\text{kg}$",

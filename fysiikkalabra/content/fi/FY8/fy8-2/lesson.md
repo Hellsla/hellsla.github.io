@@ -86,7 +86,7 @@ Atomin elektroniverho voi olla vain tietyissä **energiatiloissa**. Alin niistä
 
 Absorptio on käänteinen tapahtuma. Atomi absorboi fotonin vain, jos fotonin energia on täsmälleen jonkin kahden tilan erotus; muut fotonit kulkevat kaasun läpi. Virittynyt atomi palaa pian alempaan tilaan ja lähettää fotonin, mutta satunnaiseen suuntaan. Siksi alkuperäiseen suuntaan kulkevasta valosta puuttuu juuri nuo aallonpituudet, ja spektriin jää tumma viiva.
 
-Kaasu absorboi vain siirtymiä, jotka lähtevät tiloista, joissa sen atomeja on. Kylmässä kaasussa lähes kaikki atomit ovat perustilassa, joten absorptioviivoja on vähemmän kuin emissioviivoja. Auringon kaasukehä on niin kuuma, että pieni osa vetyatomeista on ensimmäisessä viritystilassa. Ne absorboivat näkyvän valon aallonpituuksia, ja siksi vedyn punainen viiva $656\,\text{nm}$ näkyy Auringon spektrissä tummana. Elektronin energiatilat ovat kvantittuneet, ja spektrit ovat siitä suorin todiste.
+Kaasu absorboi vain fotoneja, joita vastaavat siirtymät alkavat tiloista, joissa kaasun atomeja on. Kylmässä kaasussa lähes kaikki atomit ovat perustilassa, joten absorptioviivoja on vähemmän kuin emissioviivoja. Auringon kaasukehä on niin kuuma, että pieni osa vetyatomeista on ensimmäisessä viritystilassa. Ne absorboivat näkyvän valon aallonpituuksia, ja siksi vedyn punainen viiva $656\,\text{nm}$ näkyy Auringon spektrissä tummana. Elektronin energiatilat ovat kvantittuneet, ja spektrit ovat siitä suorin todiste.
 
 ```pysahdy
 Kylmän kaasun atomit ovat perustilassa, jonka energia on $-5{,}0\,\text{eV}$. Seuraavat tilat ovat $-3{,}1\,\text{eV}$ ja $-1{,}6\,\text{eV}$. Jatkuvan spektrin valo kulkee kaasun läpi. Mitkä aallonpituuksista $653\,\text{nm}$, $500\,\text{nm}$ ja $365\,\text{nm}$ puuttuvat läpi tulleesta valosta?
@@ -99,7 +99,7 @@ Energiatilojen erotus on välttämätön ehto, mutta kaikki siirtymät eivät ol
 Spektrin voi mitata itse. Spektroskoopissa valo kulkee kapean raon ja hilan läpi, ja viivojen aallonpituudet luetaan asteikolta. Puhelimen kameran eteen kiinnitetty hila tai valmis spektrometri toimii samoin: kaasupurkausputken, loisteputken tai LED-lampun valosta näkee heti, onko spektri jatkuva vai viivoista koostuva. Kaasupurkausputki toimii korkealla jännitteellä ja kuumenee, joten sitä käytetään opettajan ohjeiden mukaan eikä siihen kosketa sen ollessa päällä.
 
 ```pysahdy
-Atomilla on vain kaksi energiatilaa, $-5{,}0\,\text{eV}$ ja $-3{,}1\,\text{eV}$, joten niiden erotus on $1{,}9\,\text{eV}$. Atomi on alemmalla tilalla, ja siihen osuu fotoni, jonka energia on $2{,}4\,\text{eV}$. Absorboiko atomi fotonin?
+Atomilla on vain kaksi energiatilaa, $-5{,}0\,\text{eV}$ ja $-3{,}1\,\text{eV}$, joten niiden erotus on $1{,}9\,\text{eV}$. Atomi on alemmassa tilassa, ja siihen osuu fotoni, jonka energia on $2{,}4\,\text{eV}$. Absorboiko atomi fotonin?
 ---
 Ei. Fotonin energia $2{,}4\,\text{eV}$ ei ole sama kuin tilojen erotus $1{,}9\,\text{eV}$, joten atomi ei voi siirtyä ylempään tilaan. Fotoni ei myöskään irrota elektronia, koska $-5{,}0\,\text{eV} + 2{,}4\,\text{eV} = -2{,}6\,\text{eV} < 0$: elektroni olisi yhä sidottu. Fotoni kulkee atomin ohi.
 ```
@@ -170,7 +170,7 @@ Vedyn voimakkaimmat näkyvät viivat syntyvät, kun vetyatomi siirtyy tasolta $3
 </svg>
 
 ```pysahdy
-Atomin siirtymässä A energiaero on $2{,}0\,\text{eV}$ ja siirtymässä B $4{,}0\,\text{eV}$. Kumman siirtymän fotonin aallonpituus on lyhyempi, ja kuinka paljon?
+Atomin siirtymässä A energiaero on $2{,}0\,\text{eV}$ ja siirtymässä B $4{,}0\,\text{eV}$. Kumman siirtymän fotonin aallonpituus on lyhyempi? Kuinka suuri osa se on toisen fotonin aallonpituudesta?
 ---
 Siirtymän B. Koska $\lambda = \tfrac{hc}{E_\text{y} - E_\text{a}}$, aallonpituus on kääntäen verrannollinen energiaeroon, ja kaksinkertainen energiaero antaa aallonpituuden, joka on puolet niin pitkä.
 ```

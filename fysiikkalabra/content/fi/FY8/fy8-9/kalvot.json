@@ -65,7 +65,7 @@
        {"math": "\\lambda = \\frac{\\ln 2}{T_{1/2}}"},
        {"p": "$\\lambda$ on **hajoamisvakio**, yksikkö $\\tfrac{1}{\\text{s}}$."},
        {"math": "N = N_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}} = N_0\\,e^{-\\lambda t}"},
-       {"p": "Aktiivisuus pienenee samaa lakia: $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$."}
+       {"p": "Aktiivisuus pienenee saman lain mukaan: $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$."}
      ],
      "right": [{"fig": "kalvo/geiger", "f": false}, {"p": "Mittari laskee **pulsseja**, ei aktiivisuutta.", "f": false}],
      "notes": "Huom: tässä $A$ ja $N$ eivät ole massa- ja neutroniluku, eikä $\\lambda$ aallonpituus. Mittari ei mittaa aktiivisuutta suoraan: se laskee pulsseja, ja mukana on taustasäteily."},

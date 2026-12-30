@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Ytimestä irrotettu vapaa neutroni ei säily: keskimäärin noin $15\\,\\text{min}$ kuluttua se on muuttunut protoniksi, elektroniksi ja antineutriinoksi. Protonin hajoamista on etsitty vuosikymmeniä valtavilla vesisäiliöillä, joissa on yli $10^{33}$ protonia, eikä yhtään hajoamista ole nähty. Protoni ja neutroni ovat kuitenkin lähes yhtä raskaita, ja molemmat koostuvat kolmesta kvarkista.",
+      "text": "Ytimestä irrotettu vapaa neutroni ei ole pysyvä: se muuttuu keskimäärin noin $15\\,\\text{min}$ kuluttua protoniksi, elektroniksi ja antineutriinoksi. Protonin hajoamista on etsitty vuosikymmeniä valtavien vesisäiliöiden avulla. Säiliöissä on yli $10^{33}$ protonia, mutta yhtään hajoamista ei ole havaittu. Protoni ja neutroni ovat kuitenkin lähes yhtä raskaita, ja molemmat koostuvat kolmesta kvarkista.",
       "question": "Mikä tekee neutronista epävakaan mutta protonista niin pysyvän?"
     },
     {
@@ -90,7 +90,7 @@
       "prompt": "Opiskelijat selittävät, miksi neutroni hajoaa mutta protoni ei. Kenen selitys on mielestäsi oikea?",
       "choices": [
         {
-          "text": "Aino: Protoni on kevyin kolmen kvarkin hiukkanen. Baryonien määrä ei muutu, ja protoni on kevyin baryoni, joten protonille ei ole kevyempää tuotetta.",
+          "text": "Aino: Protoni on kevyin baryoni eli kolmen kvarkin hiukkanen. Baryonien määrä ei muutu, joten protoni ei voi hajota miksikään kevyemmäksi baryoniksi.",
           "correct": true,
           "feedback": "Teoria tukee tätä: standardimallin tavallisissa reaktioissa baryoniluku säilyy, joten protonin hajoamistuotteissa pitäisi olla baryoni. Protoni on kevyin baryoni, ja hajoaminen vaatii, että tuotteet ovat kevyempiä. Neutroni on protonia raskaampi, joten se voi hajota protoniksi."
         },
@@ -181,8 +181,8 @@
       "model": "Kaikissa havaituissa reaktioissa varauksen, baryoniluvun ja leptoniluvun summa on alussa ja lopussa sama. Esimerkiksi $\\bar{\\nu}_e + p \\to n + e^+$: $q$ on $0 + 1 = 0 + 1$, $B$ on $0 + 1 = 1 + 0$ ja $L$ on $-1 + 0 = 0 + (-1)$. Havaitsemattomissa reaktioissa jokin luku muuttuu: reaktiossa $n \\to p + e^-$ leptoniluku muuttuu arvosta $0$ arvoon $1$, reaktiossa $p + p \\to p + p + n$ baryoniluku muuttuu arvosta $2$ arvoon $3$, ja reaktiossa $p \\to e^+ + \\pi^0$ baryoniluku muuttuu arvosta $1$ arvoon $0$ ja leptoniluku arvosta $0$ arvoon $-1$. Varaus säilyy kaikissa taulukon reaktioissa, joten pelkkä varaus ei riitä erottamaan niitä. Säilymislait ovat välttämättömiä ehtoja: niiden toteutuminen ei yksin takaa, että reaktio tapahtuu.",
       "criteria": [
         "Totesin, että havaituissa reaktioissa varaus, baryoniluku ja leptoniluku säilyvät.",
-        "Nimesin reaktiolle $n \\to p + e^-$ leptoniluvun ja reaktiolle $p + p \\to p + p + n$ baryoniluvun.",
-        "Nimesin reaktiolle $p \\to e^+ + \\pi^0$ baryoniluvun tai leptoniluvun."
+        "Totesin, että reaktiossa $n \\to p + e^-$ ei säily leptoniluku ja reaktiossa $p + p \\to p + p + n$ baryoniluku.",
+        "Totesin, että reaktiossa $p \\to e^+ + \\pi^0$ ei säily baryoniluku tai leptoniluku."
       ]
     },
     {
@@ -220,7 +220,7 @@
       "type": "choice",
       "title": "Syventävä: etsi virhe",
       "optional": true,
-      "prompt": "Opiskelija kirjoittaa elektronikaappauksen, jossa ytimen protoni sieppaa atomin elektronin, näin:\n\n$$p + e^- \\to n + \\bar{\\nu}_e$$\n\nHän perustelee, että beetahajoamisessakin syntyy antineutriino. Missä on virhe?",
+      "prompt": "Elektronikaappauksessa ytimen protoni sieppaa atomin elektronin. Opiskelija kirjoittaa reaktioyhtälön näin:\n\n$$p + e^- \\to n + \\bar{\\nu}_e$$\n\nHän perustelee, että beetahajoamisessakin syntyy antineutriino. Missä on virhe?",
       "choices": [
         {
           "text": "Leptoniluku ei säily: vasemmalla $L = 1$, oikealla $L = -1$.",
@@ -265,7 +265,7 @@
           "feedback": "Tämä on pionin koko lepoenergia. Myoni on lopputilassa, joten sen massaa $105{,}658\\,\\tfrac{\\text{MeV}}{c^2}$ vastaava energia ei vapaudu; vähennä se."
         }
       ],
-      "solution": "**Annettu:** $\\pi^- \\to \\mu^- + \\bar{\\nu}_\\mu$, $m_\\pi = 139{,}570\\,\\tfrac{\\text{MeV}}{c^2}$, $m_\\mu = 105{,}658\\,\\tfrac{\\text{MeV}}{c^2}$, antineutriinon massa merkityksettömän pieni\n\n**Kysytty:** hajoamisessa vapautuva energia $Q$ megaelektronivoltteina\n\n**Periaate:** Hajoavan hiukkasen massa on suurempi kuin syntyvien hiukkasten massojen summa, ja erotusta vastaava energia vapautuu syntyvien hiukkasten liike-energiaksi ($E = mc^2$). Hajoaminen on sallittu: varaus $-1 = -1 + 0$ ja leptoniluku $0 = 1 + (-1)$ säilyvät.\n\n**Kaava:** $Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2$, josta $Q = (m_\\pi - m_\\mu)\\,c^2$\n\n**Muunnokset:** Ei tarvita: massat ovat yksikössä $\\tfrac{\\text{MeV}}{c^2}$, joten $c^2$ supistuu ja $Q$ saadaan megaelektronivoltteina.\n\n**Sijoitus:** $Q = (139{,}570 - 105{,}658)\\,\\tfrac{\\text{MeV}}{c^2} \\cdot c^2 = 33{,}912\\,\\text{MeV}$\n\n**Vastaus:** $33{,}912\\,\\text{MeV}$, tuhannesosan tarkkuudella kuten annetut massat.\n\n**Järkevyys:** Myonin massa on noin kolme neljäsosaa pionin massasta, joten pionin noin $140\\,\\text{MeV}$:n lepoenergiasta vapautuu noin neljäsosa. Energia on yli neljäkymmentä kertaa neutronin hajoamisen $0{,}782\\,\\text{MeV}$, koska pionin ja myonin massaero on paljon suurempi kuin neutronin ja protonin."
+      "solution": "**Annettu:** $\\pi^- \\to \\mu^- + \\bar{\\nu}_\\mu$, $m_\\pi = 139{,}570\\,\\tfrac{\\text{MeV}}{c^2}$, $m_\\mu = 105{,}658\\,\\tfrac{\\text{MeV}}{c^2}$, antineutriinon massa merkityksettömän pieni\n\n**Kysytty:** hajoamisessa vapautuva energia $Q$ megaelektronivoltteina\n\n**Periaate:** Hajoavan hiukkasen massa on suurempi kuin syntyvien hiukkasten massojen summa, ja erotusta vastaava energia vapautuu syntyvien hiukkasten liike-energiaksi ($E = mc^2$). Hajoaminen on sallittu: varaus $-1 = -1 + 0$ ja leptoniluku $0 = 1 + (-1)$ säilyvät.\n\n**Kaava:** $Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2$, josta $Q = (m_\\pi - m_\\mu)\\,c^2$\n\n**Muunnokset:** Ei tarvita: massat ovat yksikössä $\\tfrac{\\text{MeV}}{c^2}$, joten $c^2$ supistuu ja $Q$ saadaan megaelektronivoltteina.\n\n**Sijoitus:** $Q = (139{,}570 - 105{,}658)\\,\\tfrac{\\text{MeV}}{c^2} \\cdot c^2 = 33{,}912\\,\\text{MeV}$\n\n**Vastaus:** $33{,}912\\,\\text{MeV}$, tuhannesosan tarkkuudella kuten annetut massat.\n\n**Järkevyys:** Myonin massa on noin kolme neljäsosaa pionin massasta, joten pionin noin $140\\,\\text{MeV}$:n lepoenergiasta vapautuu noin neljäsosa. Energia on yli neljäkymmentä kertaa niin suuri kuin neutronin hajoamisessa vapautuva $0{,}782\\,\\text{MeV}$, koska pionin ja myonin massaero on paljon suurempi kuin neutronin ja protonin."
     },
     {
       "id": "harjoitukset",
@@ -295,7 +295,7 @@
         },
         {
           "text": "Elektronit vaikuttavat toisiinsa suoraan ilman välittäjää, koska ne ovat alkeishiukkasia.",
-          "feedback": "Standardimallissa jokainen vuorovaikutus välittyy välittäjähiukkasilla. Sähkömagneettisen vuorovaikutuksen välittäjä on fotoni."
+          "feedback": "Standardimallissa jokainen vuorovaikutus välittyy välittäjähiukkasten avulla. Sähkömagneettisen vuorovaikutuksen välittäjä on fotoni."
         }
       ]
     },

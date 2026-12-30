@@ -198,12 +198,12 @@ $$\begin{aligned}
 
 **Vastaus:** $71\,\text{mm}$, kaksi merkitsevää numeroa kuten puoliintumispaksuuksissa.
 
-**Järkevyys:** Betonin puoliintumispaksuus on noin seitsemän kertaa lyijyn, joten betonia tarvitaan noin seitsemän kertaa paksumpi kerros: $7 \cdot 10\,\text{mm} = 70\,\text{mm}$. Lyijy on siis tehokkaampi suoja samalla paksuudella, mutta betonia tarvitaan paksumpi kerros, ja se on usein käytännöllisempi rakennusmateriaali.
+**Järkevyys:** Betonin puoliintumispaksuus on noin seitsemän kertaa niin suuri kuin lyijyn, joten betonikerroksen on oltava noin seitsemän kertaa niin paksu kuin lyijykerroksen: $7 \cdot 10\,\text{mm} = 70\,\text{mm}$. Lyijy on siis tehokkaampi suoja samalla paksuudella, mutta betonia tarvitaan paksumpi kerros, ja se on usein käytännöllisempi rakennusmateriaali.
 
 ## fy8-12-L3-01
 **Annettu:** alfahiukkasen energia $E_\alpha = 5{,}49\,\text{MeV}$ ja matka $s_\alpha = 4{,}1\,\text{cm}$; beetahiukkasen energia $E_\beta = 1{,}0\,\text{MeV}$ ja matka $s_\beta = 3{,}6\,\text{m}$; ioniparin energia $W = 34\,\text{eV}$
 
-**Kysytty:** kuinka monta kertaa enemmän ionipareja senttimetrillä alfahiukkanen muodostaa kuin beetahiukkanen, eli suhde $\tfrac{n_\alpha / s_\alpha}{n_\beta / s_\beta}$
+**Kysytty:** kuinka monta kertaa niin paljon ionipareja alfahiukkanen muodostaa senttimetrin matkalla kuin beetahiukkanen, eli suhde $\tfrac{n_\alpha / s_\alpha}{n_\beta / s_\beta}$
 
 **Periaate:** Kumpikin hiukkanen luovuttaa koko energiansa ionisoimalla, joten ioniparien määrä on $n_\text{i} = \tfrac{E}{W}$. Kun ionipareja syntyy tasaisesti, niiden määrä senttimetrillä on kokonaismäärä jaettuna radan pituudella. Tämä ionisaatiotiheys kertoo, kuinka keskittyneesti hiukkanen vaurioittaa ainetta.
 
@@ -213,7 +213,7 @@ $$\begin{aligned}
 
 **Sijoitus:** $\dfrac{E_\alpha s_\beta}{E_\beta s_\alpha} = \dfrac{5{,}49\,\text{MeV} \cdot 360\,\text{cm}}{1{,}0\,\text{MeV} \cdot 4{,}1\,\text{cm}} = \dfrac{1976{,}4}{4{,}1} = 482{,}05$
 
-**Vastaus:** noin $4{,}8 \cdot 10^{2}$ kertaa, kaksi merkitsevää numeroa kuten matkassa $4{,}1\,\text{cm}$ ja energiassa $1{,}0\,\text{MeV}$.
+**Vastaus:** noin $4{,}8 \cdot 10^{2}$ kertaa niin paljon ionipareja, kaksi merkitsevää numeroa kuten matkassa $4{,}1\,\text{cm}$ ja energiassa $1{,}0\,\text{MeV}$.
 
 **Järkevyys:** Alfahiukkanen muodostaa senttimetrillä noin $$
 
@@ -269,16 +269,16 @@ $$\begin{aligned}
 
 **Sijoitus:** $E = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}45 \cdot 10^{9}\,\tfrac{1}{\text{s}} = 1{,}6234 \cdot 10^{-24}\,\text{J} = \dfrac{1{,}6234 \cdot 10^{-24}\,\text{J}}{1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} = 1{,}0134 \cdot 10^{-5}\,\text{eV}$ ja $\dfrac{E_\text{i}}{E} = \dfrac{12{,}6\,\text{eV}}{1{,}0134 \cdot 10^{-5}\,\text{eV}} = 1{,}2434 \cdot 10^{6}$
 
-**Vastaus:** $1{,}24 \cdot 10^{6}$ kertaa, kolme merkitsevää numeroa kuten taajuudessa ja ionisaatioenergiassa. Yhden mikroaaltofotonin energia on yli miljoona kertaa liian pieni ionisoimaan vesimolekyyliä, joten mikroaaltofotoni ei ionisoi sitä, vaikka säteily olisi tehokasta: säteily lämmittää ainetta, kun fotonien energia siirtyy molekyylien liikkeeksi.
+**Vastaus:** Ionisaatioenergia on $1{,}24 \cdot 10^{6}$ kertaa niin suuri kuin fotonin energia, kolme merkitsevää numeroa kuten taajuudessa ja ionisaatioenergiassa. Yhden mikroaaltofotonin energia on alle miljoonasosa vesimolekyylin ionisoimiseen tarvittavasta energiasta, joten mikroaaltofotoni ei ionisoi sitä, vaikka säteily olisi tehokasta: säteily lämmittää ainetta, kun fotonien energia siirtyy molekyylien liikkeeksi.
 
-**Järkevyys:** Näkyvän valon fotonin energia on noin $2\,\text{eV}$ ja taajuus noin $5 \cdot 10^{14}\,\text{Hz}$; mikroaaltojen taajuus on noin $2 \cdot 10^{5}$ kertaa pienempi, joten fotonin energia on noin $2\,\text{eV} : (2 \cdot 10^{5}) = 10^{-5}\,\text{eV}$, kuten laskettiin.
+**Järkevyys:** Näkyvän valon fotonin energia on noin $2\,\text{eV}$ ja taajuus noin $5 \cdot 10^{14}\,\text{Hz}$; se on noin $2 \cdot 10^{5}$-kertainen mikroaaltojen taajuuteen verrattuna, joten mikroaaltofotonin energia on noin $2\,\text{eV} : (2 \cdot 10^{5}) = 10^{-5}\,\text{eV}$, kuten laskettiin.
 
 ## fy8-12-L1-06
 **Kysytty:** mikä suojista pysäyttää alfasäteilyn mutta päästää osan beetasäteilystä läpi
 
 **Periaate:** Alfa- ja beetahiukkaset luovuttavat energiansa ionisoimalla ainetta, ja siksi niillä on kantama. Alfahiukkanen on raskas ja kaksinkertaisesti varautunut, joten se ionisoi tiheästi ja pysähtyy hyvin lyhyellä matkalla. Beetahiukkanen ionisoi harvemmin, joten sen kantama on paljon pidempi.
 
-**Mallivastaus:** Paperiarkki on oikea suoja, koska alfahiukkanen luovuttaa energiansa tiheän ionisaation vuoksi jo ohuessa paperikerroksessa, kun taas beetahiukkanen ionisoi harvemmin ja osa siitä pääsee paperin läpi. Alumiinilevy, lyijylevy ja betoniseinä ovat paksumpia, joten ne pysäyttävät alfahiukkasten lisäksi myös beetahiukkaset. Hiukkasen nopeus tai kevyt massa ei estä sitä menettämästä energiaa ionisoimalla, ja pysäyttäminen perustuu ionisaatioon eikä sähköiseen hylkimiseen.
+**Mallivastaus:** Paperiarkki on oikea suoja, koska alfahiukkanen luovuttaa energiansa tiheän ionisaation vuoksi jo ohuessa paperikerroksessa, kun taas beetahiukkanen ionisoi harvemmin ja osa siitä pääsee paperin läpi. Alumiinilevy, lyijylevy ja betoniseinä ovat paksumpia, joten ne pysäyttävät alfahiukkasten lisäksi myös beetahiukkaset. Hiukkasen suuri nopeus tai pieni massa ei estä sitä menettämästä energiaa ionisoimalla, ja pysäyttäminen perustuu ionisaatioon eikä sähköiseen hylkimiseen.
 
 ## fy8-12-L1-07
 **Annettu:** mittausaika $t = 45\,\text{s}$, pulssimäärä $N = 1215$, taustasäteilyn pulssitaajuus $R_\text{t} = 90\,\text{min}^{-1}$
@@ -345,7 +345,7 @@ Järkevyys: rautasuojassa on vain kaksi ja puoli puoliintumispaksuutta, ja $18\,
 
 **Vastaus:** $4{,}5\,\%$, kaksi merkitsevää numeroa. Kokonaispulssimäärän $484$ epävarmuus on noin $\pm 22$ pulssia. Yksittäisen jakson epävarmuus on suhteellisesti paljon suurempi: $\dfrac{7{,}0}{48{,}4} = 14\,\%$.
 
-**Järkevyys:** Pulsseja on kymmenkertaisesti yhden jakson verran, joten suhteellinen epävarmuus pienenee tekijällä $\sqrt{10} = 3{,}16$: $14{,}37\,\% : 3{,}162 = 4{,}5\,\%$, kuten laskettiin. Pidempi mittaus antaa siis tarkemman tuloksen.
+**Järkevyys:** Pulsseja on noin kymmenen kertaa niin paljon kuin yhdessä jaksossa, joten yhden jakson suhteellinen epävarmuus jaetaan luvulla $\sqrt{10} = 3{,}16$: $14{,}37\,\% : 3{,}162 = 4{,}5\,\%$, kuten laskettiin. Pidempi mittaus antaa siis tarkemman tuloksen.
 
 ## fy8-12-L2-06
 **Annettu:** lyijyn paksuudet $d = 0$, $3$, $6$, $9$, $12$ ja $15\,\text{mm}$ ja pulssit $60\,\text{s}$:ssa $1850$, $1290$, $890$, $640$, $440$ ja $315$; taustasäteilyn pulssimäärä $N_\text{t} = 50$
@@ -377,7 +377,7 @@ $$\begin{aligned}
 
 **Periaate:** Beetahiukkasella on kantama, koska se luovuttaa energiansa ionisoimalla, ja muutaman millimetrin alumiini pysäyttää sen. Gammasäteily vaimenee kerros kerrokselta, ja esimerkiksi alumiinin puoliintumispaksuus on kymmeniä millimetrejä. GM-putki laskee tapahtumat mutta ei erota säteilylajeja.
 
-**Mallivastaus:** Lajit erottaa vertaamalla nettopulssimäärää ilman estettä ja ohuen alumiinilevyn takana. Jos nettopulssimäärä putoaa lähes nollaan, lähde on beetalähde, koska levy pysäyttää beetahiukkaset. Jos pulssimäärä pienenee vain vähän, lähde on gammalähde, koska ohut alumiinilevy päästää suurimman osan gammafotoneista läpi. Paperiarkki ei erota lajeja, koska se ei pysäytä beetahiukkasia.
+**Mallivastaus:** Säteilylajit voi erottaa vertaamalla nettopulssimääriä ilman estettä ja ohuen alumiinilevyn takana. Jos nettopulssimäärä putoaa lähes nollaan, lähde on beetalähde, koska levy pysäyttää beetahiukkaset. Jos pulssimäärä pienenee vain vähän, lähde on gammalähde, koska ohut alumiinilevy päästää suurimman osan gammafotoneista läpi. Paperiarkki ei erota lajeja, koska se ei pysäytä beetahiukkasia.
 
 Lyijylevy ei erota niitä, koska se vaimentaa molempia, ja GM-putken pulssit ovat aina yhtä suuria, joten pulssin korkeudesta lajia ei voi päätellä.
 
@@ -429,9 +429,9 @@ Lisäksi tarvittaisiin kontrolloituja sokkotutkimuksia, joissa on oikea ja saman
 
 Riipus ei siis suojaa 5G:ltä, mutta se tuo ihon lähelle ionisoivaa säteilyä, ja se on todellinen vaikutus, jonka viranomainen havaitsi. Luokittelu: suojaväite on fysikaalisesti väärä, ja todellinen vaikutus on tuotteen oma ionisoiva säteily.
 
-**Vastaus:** $14\,\mu\text{eV}$, kaksi merkitsevää numeroa. Taajuudessa $3{,}5\,\text{GHz}$ on kaksi merkitsevää numeroa, ja laatikko hyväksyy myös arvon $14{,}5\,\mu\text{eV}$. Radioaaltofotonin energia on noin miljoona kertaa pienempi kuin elektronin irrottamiseen tarvittava energia, joten radioaallot eivät ionisoi, vaikka intensiteetti olisi suuri. Gammafotonit ionisoivat, koska niiden energia on yli $10^{5}\,\text{eV}$.
+**Vastaus:** $14\,\mu\text{eV}$, kaksi merkitsevää numeroa. Taajuudessa $3{,}5\,\text{GHz}$ on kaksi merkitsevää numeroa, ja laatikko hyväksyy myös arvon $14{,}5\,\mu\text{eV}$. Radioaaltofotonin energia on noin miljoonasosa elektronin irrottamiseen tarvittavasta energiasta, joten radioaallot eivät ionisoi, vaikka intensiteetti olisi suuri. Gammafotonit ionisoivat, koska niiden energia on yli $10^{5}\,\text{eV}$.
 
-**Järkevyys:** Suuruusluokka: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, ja jakaminen luvulla $1{,}6 \cdot 10^{-19}$ antaa noin $1{,}5 \cdot 10^{-5}\,\text{eV}$, kuten laskettiin. Radiotaajuuden fotonin energia on miljoonasosia elektronivoltista, ja ionisaatioon tarvittava energia (suuruusluokkaa $10\,\text{eV}$) on satojatuhansia kertoja suurempi.
+**Järkevyys:** Suuruusluokka: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, ja jakaminen luvulla $1{,}6 \cdot 10^{-19}$ antaa noin $1{,}5 \cdot 10^{-5}\,\text{eV}$, kuten laskettiin. Radiotaajuuden fotonin energia on miljoonasosia elektronivoltista, ja ionisaatioon tarvittava energia (suuruusluokkaa $10\,\text{eV}$) on satojatuhansia kertoja niin suuri.
 
 ## fy8-12-L3-04
 **Annettu:** lähde cesium-137 ($662\,\text{keV}$), paksuudet $d = 0$, $6$, $12$, $18$, $24$ ja $30\,\text{mm}$ ja pulssit $60\,\text{s}$:ssa $2640$, $1895$, $1330$, $950$, $685$ ja $495$; tausta $N_\text{t} = 40$; taulukon puoliintumispaksuudet lyijy $5{,}5\,\text{mm}$, rauta $12\,\text{mm}$, alumiini $34\,\text{mm}$, betoni $39\,\text{mm}$, vesi $81\,\text{mm}$
@@ -458,9 +458,9 @@ Paksuus tietylle osuudelle $p$: $\left(\tfrac{1}{2}\right)^{d/d_{1/2}} = p$, jos
 
 **Vastaus:** $12{,}0\,\text{mm}$, kolme merkitsevää numeroa. Arvo on lähellä raudan puoliintumispaksuutta $12\,\text{mm}$ eikä muiden taulukon aineiden arvoja ($5{,}5\,\text{mm}$, $34\,\text{mm}$, $39\,\text{mm}$ tai $81\,\text{mm}$), joten levyt ovat rautaa. Nettopulssimäärän pudottamiseen yhteen prosenttiin tarvitaan noin $80\,\text{mm}$ rautaa. 
 
-**Järkevyys:** Tarkistus: paksuudella $24\,\text{mm}$ on kaksi puoliintumispaksuutta, joten nettopulssimäärän pitäisi olla $\tfrac{2600}{4} = 650$, ja mitattu $645$ on lähellä. Yhteen prosenttiin pudottaminen vaatii $6{,}6$ puoliintumispaksuutta, koska $\left(\tfrac{1}{2}\right)^{6} = 1{,}6\,\%$ ja $\left(\tfrac{1}{2}\right)^{7} = 0{,}78\,\%$; paksuus $79{,}6\,\text{mm}$ on näiden välissä. Kohdan d) perustelu: paksuimmalla levyllä pulsseja on vähän, joten satunnaisvaihtelu $\sqrt{495} = 22$ pulssia on suhteessa nettoon $455$ suuri, $\dfrac{22}{455} = 4{,}9\,\%$, kun se ilman levyä on $\dfrac{\sqrt{2640}}{2600} = 2{,}0\,\%$.
+**Järkevyys:** Tarkistus: $24\,\text{mm}$:n kerroksessa on kaksi puoliintumispaksuutta, joten nettopulssimäärän pitäisi olla $\tfrac{2600}{4} = 650$, ja mitattu $645$ on lähellä. Yhteen prosenttiin pudottaminen vaatii $6{,}6$ puoliintumispaksuutta, koska $\left(\tfrac{1}{2}\right)^{6} = 1{,}6\,\%$ ja $\left(\tfrac{1}{2}\right)^{7} = 0{,}78\,\%$; paksuus $79{,}6\,\text{mm}$ on näiden välissä. Kohdan d) perustelu: paksuimmalla levyllä pulsseja on vähän, joten satunnaisvaihtelu $\sqrt{495} = 22$ pulssia on suhteessa nettoon $455$ suuri, $\dfrac{22}{455} = 4{,}9\,\%$, kun se ilman levyä on $\dfrac{\sqrt{2640}}{2600} = 2{,}0\,\%$.
 
-Pidempi mittausaika kasvattaa pulssien määrää, ja suhteellinen epävarmuus pienenee tekijällä $\tfrac{1}{\sqrt{N}}$.
+Pidempi mittausaika kasvattaa pulssien määrää, ja suhteellinen epävarmuus, joka on suunnilleen $\tfrac{1}{\sqrt{N}}$, pienenee.
 
 ## fy8-12-L3-05
 **Annettu:** lyijyseinän paksuus $d = 8{,}0\,\text{mm}$ ja puoliintumispaksuus $d_{1/2} = 5{,}5\,\text{mm}$, geometrinen hyötysuhde $\eta = 1{,}5\,\% = 0{,}015$, viiden $60\,\text{s}$:n jakson pulssit lähteen kanssa $1010$, $987$, $1032$, $1001$ ja $1020$ sekä ilman lähdettä $24$, $29$, $22$, $27$ ja $28$
@@ -481,7 +481,7 @@ A &= \dfrac{R}{T \cdot \eta}
 
 **Sijoitus:** a) Lähteen kanssa pulsseja on yhteensä $5050$ ja ilman lähdettä $130$, joten keskiarvot ovat $\dfrac{5050}{5} = 1010$ ja $\dfrac{130}{5} = 26$, ja $R = \dfrac{1010 - 26}{60\,\text{s}} = \dfrac{984}{60\,\text{s}} = 16{,}4\,\tfrac{1}{\text{s}}$. b) $T = \left(\tfrac{1}{2}\right)^{8{,}0\,\text{mm} / 5{,}5\,\text{mm}} = \left(\tfrac{1}{2}\right)^{1{,}4545} = 0{,}3649$. c) $A = \dfrac{16{,}4\,\tfrac{1}{\text{s}}}{0{,}3649 \cdot 0{,}015} = \dfrac{16{,}4\,\tfrac{1}{\text{s}}}{0{,}005473} = 2997\,\text{Bq} = 3{,}0\,\text{kBq}$
 
-**Vastaus:** $3{,}0\,\text{kBq}$, kaksi merkitsevää numeroa kuten paksuudessa $8{,}0\,\text{mm}$ ja hyötysuhteessa $1{,}5\,\%$. Nettopulssitaajuus on $16{,}4\,\tfrac{1}{\text{s}}$ (a), ja seinän läpäisee noin $36\,\%$ fotoneista (b). Kohdassa d) todellinen aktiivisuus on suurempi, koska putki ei laske jokaista fotonia ja jokaiseen hajoamiseen ei liity yhtä fotonia.
+**Vastaus:** $3{,}0\,\text{kBq}$, kaksi merkitsevää numeroa kuten paksuudessa $8{,}0\,\text{mm}$ ja hyötysuhteessa $1{,}5\,\%$. Nettopulssitaajuus on $16{,}4\,\tfrac{1}{\text{s}}$ (a), ja seinän läpäisee noin $36\,\%$ fotoneista (b). Kohdassa d) todellinen aktiivisuus on suurempi, koska putki ei havaitse jokaista siihen osuvaa fotonia eikä jokaisessa hajoamisessa synny gammafotonia.
 
 **Järkevyys:** Seinässä on $1{,}45$ puoliintumispaksuutta, joten läpäisevä osuus on kahden arvon $\tfrac{1}{2}$ ja $\tfrac{1}{4}$ välissä, kuten $0{,}36$. Takaisinlasku: $$
 
@@ -493,7 +493,7 @@ A &= \dfrac{R}{T \cdot \eta}
 
 \end{aligned}
 
-$$, kuten mitattiin. Kohdan d) perustelu: GM-putki havaitsee gammafotoneista vain pienen osan, joten kaikkien putkeen osuvien fotonien laskeminen pulsseiksi aliarvioi hajoamiset; lisäksi cesium-137:n hajoamisista vain noin $85\,\%$ lähettää gammafotonin. Kumpikin oletus tekee arviosta liian pienen.
+$$, kuten mitattiin. Kohdan d) perustelu: GM-putki havaitsee gammafotoneista vain pienen osan, joten oletus, että jokainen putkeen osuva fotoni tuottaa pulssin, antaa hajoamisten määrälle liian pienen arvon. Lisäksi vain noin $85\,\%$ cesium-137:n hajoamisista tuottaa gammafotonin. Kumpikin oletus tekee arviosta liian pienen.
 
 ## fy8-12-L3-06
 **Annettu:** taulukon osuudet vedessä ja lyijyssä energioilla $0{,}05$–$20\,\text{MeV}$; tilanteet (1) $50\,\text{keV}$ pehmytkudoksessa, (2) $50\,\text{keV}$ lyijyssä, (3) $662\,\text{keV}$ vedessä, (4) $20\,\text{MeV}$ lyijyssä; parinmuodostuksen fotonin energia $E_\gamma = 5{,}0\,\text{MeV}$ ja $m_ec^2 = 0{,}511\,\text{MeV}$
@@ -525,7 +525,7 @@ Röntgenkuvauksen fotonit ovat juuri tällä energia-alueella, joten ohutkin lyi
 ## fy8-12-L2-09
 **Annettu:** kuvaaja: nettopulssitaajuus $R$ levyjen takana, kun levyjä ei ole, $R_0 = 800\,\text{pulssia/min}$; levyjen paksuus $d = 30\,\text{mm}$
 
-**Kysytty:** nettopulssitaajuus $R$ paksuuden $d$ takana pulsseina minuutissa
+**Kysytty:** nettopulssitaajuus $R$ pulsseina minuutissa, kun levyjen paksuus on $d$
 
 **Periaate:** Gammasäteily vaimenee eksponentiaalisesti: jokainen puoliintumispaksuuden verran ainetta puolittaa nettopulssitaajuuden. Kuvaaja kuvaa nettopulssitaajuutta, joten taustasäteily on jo vähennetty ja vaimenemislaki pätee sellaisenaan.
 
@@ -538,7 +538,7 @@ Röntgenkuvauksen fotonit ovat juuri tällä energia-alueella, joten ohutkin lyi
 Puoliintumispaksuuksien lukumäärä on $\dfrac{30\,\text{mm}}{12\,\text{mm}} = 2{,}5$.
 
 **Sijoitus:** $R = 800\,\text{pulssia/min} \cdot \left(\tfrac{1}{2}\right)^{2{,}5} = 800\,\text{pulssia/min} \cdot 0{,}17678 = 141{,}42\,\text{pulssia/min}$
-**Vastaus:** $140\,\text{min}^{-1}$ eli pulsseja minuutissa ($141{,}4$ käy myös), kaksi merkitsevää numeroa kuten luetussa puoliintumispaksuudessa $12\,\text{mm}$.
+**Vastaus:** $140\,\text{min}^{-1}$ eli pulssia minuutissa (myös $141{,}4$ hyväksytään), kaksi merkitsevää numeroa kuten luetussa puoliintumispaksuudessa $12\,\text{mm}$.
 **Järkevyys:** Paksuudessa $24\,\text{mm}$ on kaksi puoliintumispaksuutta ja pulssitaajuus $200\,\text{pulssia/min}$, paksuudessa $36\,\text{mm}$ kolme ja $100\,\text{pulssia/min}$. Paksuus $30\,\text{mm}$ on näiden puolivälissä, joten tulos $140\,\text{pulssia/min}$ on arvojen $200$ ja $100$ välissä.
 
 ## fy8-12-L3-07

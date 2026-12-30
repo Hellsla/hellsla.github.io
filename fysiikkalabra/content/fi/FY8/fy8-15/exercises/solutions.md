@@ -30,7 +30,7 @@
 
 **Vastaus:** $-1\,e$. Tulos on tarkka, koska kvarkkien varaukset ovat tarkkoja murtolukuja.
 
-**Järkevyys:** Antiprotonin varauksen on oltava protonin $+e$ vastakkainen, koska antihiukkasella on sama massa mutta vastakkainen varaus. Tulos täsmää.
+**Järkevyys:** Antiprotonin varauksen on oltava vastakkainen kuin protonin varaus $+e$, koska antihiukkasella on sama massa mutta vastakkainen varaus. Tulos täsmää.
 
 ## fy8-15-L1-03
 **Annettu:** antineutroni $\bar{n} = \bar{u}\,\bar{d}\,\bar{d}$: kvarkkeja $n_\text{q} = 0$, antikvarkkeja $n_{\bar{\text{q}}} = 3$
@@ -201,7 +201,7 @@ $$
 
 **Vastaus:** $37{,}841\,\text{MeV}$, tuhannesosan tarkkuudella kuten annetut massat.
 
-**Järkevyys:** Pyöristettynä $1116 - 938 - 140 = 38$, lähellä tulosta. Energia on positiivinen, joten hajoaminen on energian puolesta mahdollinen, ja se on vain noin $3\,\%$ lambdan lepoenergiasta, koska tuotteet ovat lähes yhtä raskaat.
+**Järkevyys:** Pyöristettynä $1116 - 938 - 140 = 38$, lähellä tulosta. Energia on positiivinen, joten hajoaminen on energian puolesta mahdollinen. Vapautuva energia on vain noin $3\,\%$ lambdan lepoenergiasta, koska tuotteet ovat lähes yhtä raskaat.
 
 ## fy8-15-L2-03
 **Annettu:** fotonin pienin energia $E = 2 \cdot 0{,}511\,\text{MeV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
@@ -232,7 +232,7 @@ $$
 
 **Vastaus:** $1{,}21\,\text{pm}$, kolme merkitsevää numeroa kuten lepoenergiassa $0{,}511\,\text{MeV}$.
 
-**Järkevyys:** Gammafotonin aallonpituus on pikometrien luokkaa, kuten luvun *Atomiydin ja radioaktiivinen hajoaminen* gammasäteilyllä. Pidempiaaltoinen fotoni ei riitä parin syntymiseen, koska sen energia on pienempi kuin $1{,}022\,\text{MeV}$.
+**Järkevyys:** Gammafotonin aallonpituus on pikometrien luokkaa, kuten luvun *Atomiydin ja radioaktiivinen hajoaminen* gammasäteilyllä. Pidempiaaltoisen fotonin energia ei riitä parin syntymiseen, koska se on pienempi kuin $1{,}022\,\text{MeV}$.
 
 ## fy8-15-L2-04
 **Annettu:** neutroni $udd$, $m_u = 2{,}16\,\tfrac{\text{MeV}}{c^2}$, $m_d = 4{,}70\,\tfrac{\text{MeV}}{c^2}$, $m_n = 939{,}565\,\tfrac{\text{MeV}}{c^2}$
@@ -249,14 +249,14 @@ $$
 
 **Vastaus:** $1{,}23\,\%$, kolme merkitsevää numeroa kuten kvarkkien massoissa.
 
-**Järkevyys:** Kvarkkien massat ovat muutamia $\tfrac{\text{MeV}}{c^2}$, neutronin lähes $1000\,\tfrac{\text{MeV}}{c^2}$, joten osuus on noin prosentin luokkaa. Loput noin $99\,\%$ neutronin massasta on kvarkkeja sitovan vahvan vuorovaikutuksen energiaa.
+**Järkevyys:** Kvarkkien massat ovat muutamia $\tfrac{\text{MeV}}{c^2}$, neutronin lähes $1000\,\tfrac{\text{MeV}}{c^2}$, joten osuus on prosentin luokkaa. Loput noin $99\,\%$ neutronin massasta on kvarkkeja sitovan vahvan vuorovaikutuksen energiaa.
 
 ## fy8-15-L2-05
 **Annettu:** taulukosta seitsemän yhdistelmää: (1) $u\,u\,d$, (2) $u\,d$, (3) $d\,\bar{s}$, (4) $u\,u\,\bar{d}$, (5) $\bar{u}\,\bar{u}\,\bar{d}$, (6) $s\,s\,s$, (7) $u\,\bar{s}$; $q_u = +\tfrac{2}{3}e$, $q_d = q_s = -\tfrac{1}{3}e$
 
 **Kysytty:** niiden yhdistelmien lukumäärä $N$, jotka voivat olla hadroneja
 
-**Periaate:** Hadronin varaus ja baryoniluku ovat kokonaislukuja. Varaus on osien varausten summa, ja baryoniluku lasketaan kvarkkien ja antikvarkkien määristä. Yhdistelmä, jonka toinen luku on murtoluku, ei ole hadroni.
+**Periaate:** Hadronin varaus ja baryoniluku ovat kokonaislukuja. Varaus on osien varausten summa, ja baryoniluku lasketaan kvarkkien ja antikvarkkien määristä. Jos yhdistelmän varaus (alkeisvarauksina) tai baryoniluku on murtoluku, yhdistelmä ei ole hadroni.
 
 **Kaava:** $q = \sum q_i$ ja $B = \dfrac{n_\text{q} - n_{\bar{\text{q}}}}{3}$; hadroni, kun sekä $q$ että $B$ ovat kokonaislukuja
 
@@ -277,7 +277,7 @@ Kyllä-rivejä on yhteensä $N = 5$ kappaletta.
 **Järkevyys:** Kyllä-rivit ovat hiukkasia, jotka tunnetaan: protoni (1), kaoni $K^0$ (3), antiprotoni (5), omegabaryoni (6) ja kaoni $K^+$ (7). Rivit 2 ja 4 eivät ole hadroneja, koska niiden varaus ja baryoniluku ovat murtolukuja, ja $5 + 2 = 7$ riviä.
 
 ## fy8-15-L2-06
-**Annettu:** taulukosta seitsemän reaktiota; $\nu$: $L = +1$, $\bar{\nu}$: $L = -1$; muiden hiukkasten luvut luvun taulukosta
+**Annettu:** taulukosta seitsemän reaktiota; $\nu$: $L = +1$, $\bar{\nu}$: $L = -1$; muiden hiukkasten varaukset, baryoniluvut ja leptoniluvut luvun taulukosta
 
 **Kysytty:** niiden reaktioiden lukumäärä $N$, joissa jokin säilymislaki rikkoutuu
 
@@ -332,7 +332,7 @@ $$. Osa perushiukkasista hajoaa (myoni). Hajoamisen ratkaisevat säilymislait ja
 
 **Periaate:** Reaktio on mahdollinen vain, jos varaus, baryoniluku ja leptoniluku säilyvät ja vapautuva energia on positiivinen, koska levossa oleva hiukkanen ei voi tuottaa itseään raskaampia tuotteita. Varaukset ja baryoniluvut lasketaan kvarkeista. Leptoneja ei ole mukana, joten $L = 0$ kaikkialla. Varaukset: $\Omega^-$: $3 \cdot \left(-\tfrac{1}{3}\right)e = -e$; $\Lambda^0$ ja $\Sigma^0$: $\left(\tfrac{2}{3} - \tfrac{1}{3} - \tfrac{1}{3}\right)e = 0$; $K^-$: $\left(-\tfrac{1}{3} - \tfrac{2}{3}\right)e = -e$.
 
-Baryoniluku on baryoneille $\tfrac{3 - 0}{3} = 1$ ja mesoneille $\tfrac{1 - 1}{3} = 0$.
+Baryonien baryoniluku on $\tfrac{3 - 0}{3} = 1$ ja mesonien $\tfrac{1 - 1}{3} = 0$.
 
 **Kaava:** $q_\text{alku} = q_\text{loppu}$, $B_\text{alku} = B_\text{loppu}$ ja $Q = (m_\text{alku} - m_\text{loppu})\,c^2 > 0$; reaktiolle (3) $Q = (m_\Omega - m_\Lambda - m_K)\,c^2$
 
@@ -356,7 +356,7 @@ $$
 
 **Vastaus:** Reaktio (3) $\Omega^- \to \Lambda^0 + K^-$ on mahdollinen, ja siinä vapautuu $63{,}09\,\text{MeV}$, sadasosan tarkkuudella kuten omegan massa.
 
-**Järkevyys:** Pyöristettynä $1672 - 1116 - 494 = 62$, lähellä tulosta. Reaktiot (2) ja (3) eroavat vain baryonin massaltaan: kevyempi $\Lambda^0$ jättää energiaa yli, raskaampi $\Sigma^0$ ei. Pelkkä varaus ei kerro kvarkkien lajia: myös $\Delta^- = d\,d\,d$ on varaukseltaan $-e$, mutta sen massa on vain noin $1232\,\tfrac{\text{MeV}}{c^2}$, koska $d$-kvarkki on kevyempi kuin $s$-kvarkki. Havaittu $\Omega^-$ hajoaa useimmiten juuri reaktiolla (3).
+**Järkevyys:** Pyöristettynä $1672 - 1116 - 494 = 62$, lähellä tulosta. Reaktiot (2) ja (3) eroavat vain baryonin massaltaan: kun syntyy kevyempi $\Lambda^0$, energiaa vapautuu, mutta raskaamman $\Sigma^0$:n syntymiseen energia ei riitä. Pelkkä varaus ei kerro kvarkkien lajia: myös $\Delta^- = d\,d\,d$ on varaukseltaan $-e$, mutta sen massa on vain noin $1232\,\tfrac{\text{MeV}}{c^2}$, koska $d$-kvarkki on kevyempi kuin $s$-kvarkki. Havaittu $\Omega^-$ hajoaa useimmiten juuri reaktiolla (3).
 
 ## fy8-15-L3-02
 **Annettu:** antiaineen massa $1{,}0\,\text{g}$ ja tavallisen aineen massa $1{,}0\,\text{g}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
@@ -403,12 +403,12 @@ $$. Tavallinen virhe olisi käyttää vain antiaineen massaa, jolloin tulos olis
 
 **Vastaus:** $L_X = -1$. Tulos on tarkka kokonaisluku. Hiukkanen, jonka $q = +1$, $B = 0$ ja $L = -1$, on antileptoni eli positroni $e^+$: $\bar{\nu}_e + p \to n + e^+$.
 
-**Järkevyys:** Reaktio on beeta plus -hajoamisen kaltainen: protoni muuttuu neutroniksi ja syntyy positroni. Cowanin ja Reinesin koe havaitsi juuri positronin annihilaatiosta syntyneet $511\,\text{keV}$:n fotonit ja neutronin sieppauksen.
+**Järkevyys:** Reaktio on beeta plus -hajoamisen kaltainen: protoni muuttuu neutroniksi ja syntyy positroni. Cowanin ja Reinesin kokeessa havaittiin juuri positronin annihilaatiossa syntyneet $511\,\text{keV}$:n fotonit ja neutronin sieppaus.
 
 ## fy8-15-L3-04
 **Annettu:** taulukosta fotonien energiat $0{,}662$; $1{,}173$; $1{,}332$; $1{,}461$ ja $2{,}615\,\text{MeV}$; lepoenergia $m_e c^2 = 0{,}511\,\text{MeV}$ sekä elektronille että positronille
 
-**Kysytty:** a) fotonit, jotka voivat synnyttää parin; b) elektronin liike-energia $E_k$ megaelektronivoltteina suurienergisimmästä fotonista; c) annihilaatiofotonien energia ja sen riippumattomuus
+**Kysytty:** a) fotonit, jotka voivat synnyttää parin; b) suurienergisimmän fotonin synnyttämän elektronin liike-energia $E_k$ megaelektronivoltteina; c) annihilaatiofotonien energia ja sen riippumattomuus
 
 **Periaate:** Parinmuodostuksessa fotonin energiasta syntyvät hiukkasten lepoenergiat, joten fotonin energian on oltava vähintään $2\,m_e c^2$. Ylimenevä energia on hiukkasten liike-energiaa, ja energia säilyy. Ytimen liike-energia jätetään huomiotta, ja tehtävän oletuksen mukaan liike-energia jakautuu tasan elektronin ja positronin kesken.
 
@@ -418,16 +418,16 @@ $$. Tavallinen virhe olisi käyttää vain antiaineen massaa, jolloin tulos olis
 
 **Sijoitus:** a) $E_\text{min} = 2 \cdot 0{,}511\,\text{MeV} = 1{,}022\,\text{MeV}$. Fotonit $1{,}173$, $1{,}332$, $1{,}461$ ja $2{,}615\,\text{MeV}$ ylittävät kynnyksen, mutta $0{,}662\,\text{MeV}$ ei. b) $E_k = \dfrac{2{,}615\,\text{MeV} - 1{,}022\,\text{MeV}}{2} = \dfrac{1{,}593\,\text{MeV}}{2} = 0{,}7965\,\text{MeV} \approx 0{,}797\,\text{MeV}$. c) Annihilaatiossa levossa olevat positroni ja elektroni muuttuvat kahdeksi fotoniksi. Kokonaisliikemäärä on nolla, joten fotonit lentävät vastakkaisiin suuntiin ja niillä on yhtä suuri energia. Kumpikin saa puolet energiasta $2\,m_e c^2$, joten $E_\gamma = m_e c^2 = 0{,}511\,\text{MeV}$.
 
-**Vastaus:** $0{,}797\,\text{MeV}$; vähennys $2{,}615 - 1{,}022$ on annettu tuhannesosan tarkkuudella. Parin voivat synnyttää neljä fotonia: $1{,}173$, $1{,}332$, $1{,}461$ ja $2{,}615\,\text{MeV}$. Annihilaatiofotoneilla on energia $0{,}511\,\text{MeV}$, ja se ei riipu alkuperäisestä fotonista, koska levossa olevien hiukkasten koko energia on niiden lepoenergia: liike-energia on jo kulunut hidastumiseen.
+**Vastaus:** $0{,}797\,\text{MeV}$; vähennys $2{,}615 - 1{,}022$ on annettu tuhannesosan tarkkuudella. Parin voivat synnyttää neljä fotonia: $1{,}173$, $1{,}332$, $1{,}461$ ja $2{,}615\,\text{MeV}$. Annihilaatiofotoneilla on energia $0{,}511\,\text{MeV}$, ja se ei riipu alkuperäisestä fotonista, koska levossa olevien hiukkasten koko energia on niiden lepoenergia: positroni on jo menettänyt liike-energiansa hidastuessaan.
 
-**Järkevyys:** Liike-energia ja lepoenergiat yhdessä: $2 \cdot 0{,}7965 + 1{,}022 = 2{,}615$, joten energia täsmää fotoniin. Liike-energia on noin $61\,\%$ fotonin energiasta, koska $1{,}593 : 2{,}615 = 0{,}609$, ja se kasvaa fotonin energian kasvaessa. Kynnyksen alla oleva fotoni ($0{,}662\,\text{MeV} < 1{,}022\,\text{MeV}$) ei riitä lepoenergioihin.
+**Järkevyys:** Liike-energia ja lepoenergiat yhdessä: $2 \cdot 0{,}7965 + 1{,}022 = 2{,}615$, joten energia täsmää fotoniin. Liike-energia on noin $61\,\%$ fotonin energiasta, koska $1{,}593 : 2{,}615 = 0{,}609$, ja se kasvaa fotonin energian kasvaessa. Kynnyksen alle jäävän fotonin energia ($0{,}662\,\text{MeV} < 1{,}022\,\text{MeV}$) ei riitä lepoenergioihin.
 
 ## fy8-15-L3-05
-**Annettu:** taulukosta $\pi^-$: $d\,\bar{u}$, $p$: $u\,u\,d$, $\Lambda^0$: $u\,d\,s$, $K^0$: $d\,\bar{s}$, $m_{K} = 497{,}611\,\tfrac{\text{MeV}}{c^2}$, $m_\pi = 139{,}570\,\tfrac{\text{MeV}}{c^2}$ ($\pi^+$ ja $\pi^-$ yhtä massaiset)
+**Annettu:** taulukosta $\pi^-$: $d\,\bar{u}$, $p$: $u\,u\,d$, $\Lambda^0$: $u\,d\,s$, $K^0$: $d\,\bar{s}$, $m_{K} = 497{,}611\,\tfrac{\text{MeV}}{c^2}$, $m_\pi = 139{,}570\,\tfrac{\text{MeV}}{c^2}$ ($\pi^+$:n ja $\pi^-$:n massat ovat yhtä suuret)
 
-**Kysytty:** a) säilymislakien ja kvarkkilajin nettomäärän tarkistus; b) hajoamisessa $K^0 \to \pi^+ + \pi^-$ vapautuva energia $Q$ megaelektronivoltteina; c) selitys kuvan jäljille
+**Kysytty:** a) säilymislakien ja kvarkkilajien nettomäärien tarkistus; b) hajoamisessa $K^0 \to \pi^+ + \pi^-$ vapautuva energia $Q$ megaelektronivoltteina; c) selitys kuvan jäljille
 
-**Periaate:** Törmäyksessä hiukkaset syntyvät vahvan vuorovaikutuksen kautta, ja se säilyttää jokaisen kvarkkilajin nettomäärän. Reaktio voi siis tapahtua vain, jos varaus ja baryoniluku säilyvät ja jokaisen kvarkkilajin nettomäärä on sama alussa ja lopussa (antikvarkki vähentää nettomäärää yhdellä). Ehdot ovat välttämättömiä, ja lisäksi törmäyksessä on oltava riittävästi energiaa.
+**Periaate:** Törmäyksessä hiukkaset syntyvät vahvan vuorovaikutuksen kautta, ja siinä jokaisen kvarkkilajin nettomäärä säilyy. Reaktio voi siis tapahtua vain, jos varaus ja baryoniluku säilyvät ja jokaisen kvarkkilajin nettomäärä on sama alussa ja lopussa (antikvarkki vähentää nettomäärää yhdellä). Ehdot ovat välttämättömiä, ja lisäksi törmäyksessä on oltava riittävästi energiaa.
 
 Hajoamisessa vapautuva energia on massojen erotus kerrottuna $c^2$:lla, koska massat ovat yksikössä $\tfrac{\text{MeV}}{c^2}$.
 
@@ -452,7 +452,7 @@ $$
 
 c) Varauksettomat hiukkaset $\Lambda^0$ ja $K^0$ eivät ionisoi kammion nestettä, joten ne eivät jätä jälkeä. Ne jättävät jäljen vasta hajotessaan varatuiksi hiukkasiksi V:n kärjessä. Varaus säilyy, joten hajoamisessa syntyvien hiukkasten varaukset ovat vastakkaiset ($+1$ ja $-1$), ja magneettikenttä taivuttaa ne vastakkaisiin suuntiin.
 
-**Vastaus:** $218{,}471\,\text{MeV}$; vähennyksessä on tuhannesosat, joten tulos annetaan tuhannesosan tarkkuudella. Reaktio $\pi^- + p \to \Lambda^0 + K^0$ säilyttää kaiken tarkistetun, ja jäljettömyys ja haarojen vastakkainen kaareutuminen selittyvät varauksella.
+**Vastaus:** $218{,}471\,\text{MeV}$; vähennyksessä on tuhannesosat, joten tulos annetaan tuhannesosan tarkkuudella. Reaktiossa $\pi^- + p \to \Lambda^0 + K^0$ säilyvät kaikki tarkistetut suureet. Jäljen puuttuminen ja haarojen kaareutuminen vastakkaisiin suuntiin selittyvät hiukkasten varauksilla.
 
 **Järkevyys:** Pyöristettynä $498 - 280 = 218$, lähellä tulosta. Energia on positiivinen, joten hajoaminen on energian puolesta mahdollinen, ja se on noin $44\,\%$ kaonin lepoenergiasta, koska $218{,}5 : 497{,}6 = 0{,}439$. Tulos on suurempi kuin lambdan hajoamisen $37{,}8\,\text{MeV}$, koska pionit ovat kevyitä verrattuna kaoniin. Itse törmäyksessä $$
 \begin{aligned}
@@ -461,4 +461,4 @@ Q &= (139{,}570 + 938{,}272 \\
 &- 497{,}611)\,\text{MeV} \\
 &= -535{,}452\,\text{MeV}
 \end{aligned}
-$$, joten pionin liike-energia maksaa uusien hiukkasten massan.
+$$, joten uusien hiukkasten syntymiseen tarvittava energia saadaan pionin liike-energiasta.

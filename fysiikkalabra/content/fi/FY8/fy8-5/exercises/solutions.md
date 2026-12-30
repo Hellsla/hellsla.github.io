@@ -11,7 +11,7 @@
 ## fy8-5-L1-02
 **Annettu:** mittauksia $N = 8000$, solmupallon sisäpuolelle osuneita $k = 421$
 **Kysytty:** todennäköisyys $P$ havaita $2\text{s}$-elektroni solmupallon sisäpuolella, prosentteina
-**Periaate:** Todennäköisyystulkinnan mukaan aallosta voidaan laskea vain todennäköisyyksiä, ja monessa samassa tilassa olevassa atomissa tehdyistä mittauksista todennäköisyys arvioidaan alueeseen osuneiden osuutena. Arvio on sitä tarkempi, mitä enemmän mittauksia on.
+**Periaate:** Todennäköisyystulkinnan mukaan aallosta voidaan laskea vain todennäköisyyksiä. Kun mittaus tehdään monessa samassa tilassa olevassa atomissa, todennäköisyyden arvio on alueeseen osuneiden mittausten osuus. Arvio on sitä tarkempi, mitä enemmän mittauksia on.
 **Kaava:** todennäköisyyden arvio on $P = \dfrac{k}{N}$
 **Muunnokset:** Osuus muunnetaan prosenteiksi kertomalla sadalla: $1 = 100\,\%$.
 **Sijoitus:** $P = \dfrac{421}{8000} = 0{,}052\,625 = 5{,}2625\,\%$
@@ -78,7 +78,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$ ja sitten $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}9366 \cdot 10^{-18}\,\text{J}} = 1{,}0257 \cdot 10^{-7}\,\text{m} = 102{,}57\,\text{nm}$
 **Vastaus:** $103\,\text{nm}$, kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
-**Järkevyys:** Fotonin energia on noin $12\,\text{eV}$, enemmän kuin siirtymän $2\text{p} \to 1\text{s}$ energia $10{,}2\,\text{eV}$, joten aallonpituuden on oltava lyhyempi kuin tämän siirtymän $122\,\text{nm}$. Säteily on ultraviolettia, kuten vedyn kaikki perustilaan päättyvät viivat.
+**Järkevyys:** Fotonin energia on noin $12\,\text{eV}$, enemmän kuin siirtymän $2\text{p} \to 1\text{s}$ energia $10{,}2\,\text{eV}$, joten aallonpituuden on oltava lyhyempi kuin tämän siirtymän $122\,\text{nm}$. Säteily on ultraviolettia, kuten kaikissa vedyn siirtymissä perustilaan.
 
 ## fy8-5-L2-02
 **Annettu:** argonissa $18$ elektronia; täyttöjärjestys $1\text{s}$, $2\text{s}$, $2\text{p}$, $3\text{s}$, $3\text{p}$; orbitaalille enintään kaksi elektronia
@@ -155,7 +155,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 $$, fotonin energia on $\tfrac{hc}{\lambda} = \tfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{97{,}3 \cdot 10^{-9}\,\text{m}} = 2{,}0416 \cdot 10^{-18}\,\text{J}$. Elektronivolteiksi se muunnetaan sijoittamalla $1\,\text{J} = \tfrac{1}{1{,}602 \cdot 10^{-19}}\,\text{eV}$: $\tfrac{2{,}0416 \cdot 10^{-18}}{1{,}602 \cdot 10^{-19}}\,\text{eV} = 12{,}744\,\text{eV}$.
 **Sijoitus:** $E_n = -13{,}6\,\text{eV} + 12{,}744\,\text{eV} = -0{,}856\,\text{eV}$ ja $n = \sqrt{\dfrac{13{,}6\,\text{eV}}{0{,}856\,\text{eV}}} = \sqrt{15{,}9} = 3{,}99 \approx 4$, joten orbitaaleja on $4^2 = 16$
 **Vastaus:** $16$ orbitaalia (kuori $n = 4$: $4\text{s}$, kolme $4\text{p}$, viisi $4\text{d}$ ja seitsemän $4\text{f}$); $n$ on kokonaisluku, joten pyöristys $3{,}99 \to 4$ on luotettava.
-**Järkevyys:** Kuoren $n = 4$ energia $-\tfrac{13{,}6\,\text{eV}}{16} = -0{,}85\,\text{eV}$ on yhtä kuin laskettu $-0{,}856\,\text{eV}$ aallonpituuden kolmen numeron tarkkuudella. Kuorien $n = 3$ ($-1{,}51\,\text{eV}$) ja $n = 5$ ($-0{,}54\,\text{eV}$) energiat ovat selvästi kauempana, joten muu kuori ei sovi.
+**Järkevyys:** Kuoren $n = 4$ energia $-\tfrac{13{,}6\,\text{eV}}{16} = -0{,}85\,\text{eV}$ on sama kuin laskettu $-0{,}856\,\text{eV}$, kun otetaan huomioon, että aallonpituus tunnetaan kolmen numeron tarkkuudella. Kuorien $n = 3$ ($-1{,}51\,\text{eV}$) ja $n = 5$ ($-0{,}54\,\text{eV}$) energiat ovat selvästi kauempana, joten muu kuori ei sovi.
 
 ## fy8-5-L3-02
 **Annettu:** täyttöjärjestys $1\text{s}$, $2\text{s}$, $2\text{p}$, $3\text{s}$, $3\text{p}$; orbitaalille enintään kaksi elektronia; $3\text{p}$-alikuori puoliksi täynnä
@@ -167,7 +167,7 @@ $$, fotonin energia on $\tfrac{hc}{\lambda} = \tfrac{1{,}9865 \cdot 10^{-25}\,\t
 **Muunnokset:** Ei tarvita, koska kysytään lukumäärää.
 **Sijoitus:** $N = 2 + 2 + 6 + 2 + \dfrac{6}{2} = 2 + 2 + 6 + 2 + 3 = 15$
 **Vastaus:** $15$ elektronia (alkuaine on fosfori, konfiguraatio $1\text{s}^2\,2\text{s}^2\,2\text{p}^6\,3\text{s}^2\,3\text{p}^3$); tulos on tarkka kokonaisluku.
-**Järkevyys:** Täysiin kuoriin $n = 1$ ja $n = 2$ mahtuu $2 + 8 = 10$ elektronia, ja kuorella $n = 3$ on $2 + 3 = 5$ elektronia, yhteensä $15$. Jaksollisessa järjestelmässä järjestysluku $15$ on fosfori, joka on kolmannen jakson keskellä, kuten puolillaan oleva $3\text{p}$-alikuori antaa odottaa.
+**Järkevyys:** Täysiin kuoriin $n = 1$ ja $n = 2$ mahtuu $2 + 8 = 10$ elektronia, ja kuorella $n = 3$ on $2 + 3 = 5$ elektronia, yhteensä $15$. Jaksollisessa järjestelmässä järjestysluku $15$ on fosforilla, joka on kolmannen jakson keskellä, kuten puolillaan oleva $3\text{p}$-alikuori antaa odottaa.
 
 ## fy8-5-L3-03
 **Annettu:** mittauksia $N = 5000$; orbitaalin raja $90\,\%$; solmupallon sisäpuolelle osuu $5{,}3\,\%$ mittauksista, ja tämä sisäosa kuuluu käytännössä kokonaan orbitaalin alueeseen
@@ -180,11 +180,11 @@ k &= PN \\
 $$
 **Muunnokset:** $p = 90\,\% = 0{,}90$ ja $p_\text{sisä} = 5{,}3\,\% = 0{,}053$
 **Sijoitus:** $k = (0{,}90 - 0{,}053) \cdot 5000 = 0{,}847 \cdot 5000 = 4235$
-**Vastaus:** noin $4240$ mittausta; luku on odotusarvo, jonka todellinen sarja toteuttaa vain likimain, ja sisäosan osuus $5{,}3\,\%$ rajaa tarkkuuden noin kahteen tai kolmeen merkitsevään numeroon.
+**Vastaus:** noin $4240$ mittausta; luku on odotusarvo, josta todellisen mittaussarjan tulos poikkeaa hieman, ja se on tarkka noin kahden tai kolmen merkitsevän numeron tarkkuudella, koska sisäosan osuus on $5{,}3\,\%$.
 **Järkevyys:** Alueeseen osuu kaikkiaan noin $0{,}90 \cdot 5000 = 4500$ mittausta, ja solmupallon sisään niistä noin $0{,}053 \cdot 5000 = 265$; erotus $4235$ on selvästi suurin osa. Se sopii siihen, että $2\text{s}$-elektronin yleisin etäisyys on solmupallon ulkopuolella.
 
 ## fy8-5-L1-06
-**Kysytty:** mikä on aaltomekaanisen atomimallin orbitaalin olennainen ero Bohrin mallin rataan verrattuna.
+**Kysytty:** mikä on aaltomekaanisen atomimallin orbitaalin ja Bohrin mallin radan olennainen ero.
 **Periaate:** Aaltomallissa elektronin tilaa kuvaa ytimen ympärille levittäytyvä seisova aalto, ja aalto kertoo, kuinka todennäköisesti elektroni havaitaan kussakin kohdassa. Orbitaali piirretään alueena, jonka sisällä elektroni havaitaan valitulla todennäköisyydellä, tavallisesti $90\,\%$.
 **Mallivastaus:** Orbitaali ei ole rata vaan alue, jonka sisällä elektroni havaitaan valitulla todennäköisyydellä, eikä elektronille voi piirtää reittiä. Bohrin mallissa elektronilla on tarkka rata, mutta aaltomallissa mittaus antaa aina yhden pisteen ja orbitaali kuvaa vasta monen mittauksen jakaumaa. Väite, että orbitaali olisi epätarkka rata, on väärä, koska rataa ei ole lainkaan.
 
@@ -227,7 +227,7 @@ Kirjaimen perusteella ei voi järjestää: $3\text{d}$-tila on alempana kuin $4\
 ## fy8-5-L2-05
 **Annettu:** mittauksia $N = 400$; luokan leveys $0{,}05\,\text{nm}$; luokkien lukumäärät $k$: $118$, $171$, $79$, $23$, $7$ ja $2$; $90\,\%$:n rajan säde $0{,}14\,\text{nm}$
 **Kysytty:** a) yleisin luokka, b) alle $0{,}10\,\text{nm}$:n etäisyydelle osuvien mittausten osuus $P$ prosentteina, c) aineiston sopivuus $90\,\%$:n rajaan
-**Periaate:** Todennäköisyys arvioidaan alueeseen osuneiden mittausten osuutena kaikista mittauksista, $P \approx \tfrac{k}{N}$. Alle $0{,}10\,\text{nm}$ kuuluvat kaksi ensimmäistä luokkaa. $90\,\%$:n raja on etäisyys, jonka sisään osuu $90\,\%$ mittauksista.
+**Periaate:** Todennäköisyys arvioidaan alueeseen osuneiden mittausten osuutena kaikista mittauksista, $P \approx \tfrac{k}{N}$. Alle $0{,}10\,\text{nm}$:n etäisyydet kuuluvat kahteen ensimmäiseen luokkaan. $90\,\%$:n raja on etäisyys, jonka sisään osuu $90\,\%$ mittauksista.
 **Kuvaajan lukeminen:** Taulukosta luetaan lukumäärät luokittain: luokissa $0{,}00$–$0{,}05\,\text{nm}$ ja $0{,}05$–$0{,}10\,\text{nm}$ on $118$ ja $171$ mittausta. Luokka $0{,}05$–$0{,}10\,\text{nm}$ on yleisin, koska siinä on suurin lukumäärä $171$.
 **Kaava:** $P = \dfrac{k}{N}$, missä $k$ on alueeseen osuneiden mittausten summa
 **Muunnokset:** Osuus muunnetaan prosenteiksi kertomalla sadalla: $1 = 100\,\%$.
@@ -244,7 +244,7 @@ c) Alle $0{,}10\,\text{nm}$:n etäisyydelle osuu $72{,}3\,\%$ ja alle $0{,}15\,\
 &+ \tfrac{90{,}0 - 72{,}3}{92{,}0 - 72{,}3} \cdot 0{,}05\,\text{nm} \\
 &= 0{,}145\,\text{nm}
 \end{aligned}
-$$, mikä on lähellä arvoa $0{,}14\,\text{nm}$. Aineisto on siis sopusoinnussa rajan kanssa. Rajan ulkopuolellakin on osumia: etäisyydellä yli $0{,}15\,\text{nm}$ on $23 + 7 + 2 = 32$ mittausta, eli $8{,}0\,\%$.
+$$, mikä on lähellä arvoa $0{,}14\,\text{nm}$. Aineisto on siis sopusoinnussa rajan kanssa. Rajan ulkopuolellakin on osumia: yli $0{,}15\,\text{nm}$:n etäisyydellä on $23 + 7 + 2 = 32$ mittausta, eli $8{,}0\,\%$.
 **Järkevyys:** Yleisin luokka $0{,}05$–$0{,}10\,\text{nm}$ sisältää Bohrin säteen $0{,}053\,\text{nm}$, ja ydintä lähinnä oleva luokka on toiseksi yleisin. Lukumäärät pienenevät nopeasti ulospäin, ja yhteensä $$
 \begin{aligned}
 &118 + 171 + 79 + 23 + 7 + 2 \\
@@ -256,7 +256,7 @@ $$, kuten pitää.
 **Annettu:** kielen pituus $L = 0{,}80\,\text{m}$; aallon nopeus $v = 64\,\text{m/s}$; kielen päät kiinnitetty
 **Kysytty:** a) aallonpituus $\lambda$ kussakin tilassa, b) taajuus $f$ kussakin tilassa, c) selitys solmujen ja taajuuden yhteydestä
 **Periaate:** Kielen päät pysyvät paikallaan, joten päät ovat solmuja ja kieleen mahtuu kokonainen määrä kupuja. Kun kupuja on $m$, kunkin kuvun pituus on puoli aallonpituutta, joten $L = m \cdot \tfrac{\lambda}{2}$. Aallolle pätee $v = f\lambda$.
-**Kuvaajan lukeminen:** Kuvassa ylimmässä tilassa on yksi kupu ja ei solmua päiden välissä, keskimmäisessä kaksi kupua ja yksi solmu ja alimmassa kolme kupua ja kaksi solmua. Kupuja on siis aina yksi enemmän kuin solmuja: $m = 1, 2, 3$. Kuvan aallonpituudet eivät ole luettavissa, joten ne lasketaan kielen pituudesta.
+**Kuvaajan lukeminen:** Kuvassa ylimmässä tilassa on yksi kupu eikä päiden välissä ole solmua, keskimmäisessä kaksi kupua ja yksi solmu ja alimmassa kolme kupua ja kaksi solmua. Kupuja on siis aina yksi enemmän kuin solmuja: $m = 1, 2, 3$. Kuvan aallonpituudet eivät ole luettavissa, joten ne lasketaan kielen pituudesta.
 **Kaava:** $$\begin{aligned} L &= m\,\frac{\lambda}{2} \\
 \lambda &= \frac{2L}{m} \\
 v &= f\lambda \\
@@ -273,24 +273,24 @@ b) Taajuudet ovat $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$.
 
 c) Solmujen lisääntyessä kupuja mahtuu kieleen enemmän, joten aallonpituus lyhenee ja taajuus kasvaa: aallonpituudet $1{,}6\,\text{m}$, $0{,}80\,\text{m}$ ja $0{,}53\,\text{m}$ antavat taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$. Atomin elektronin tilaa kuvaa myös seisova aalto, joten vain tietyt aallon muodot ovat mahdollisia ja energia on kvantittunut.
 
-Vetyatomissa mitä enemmän solmuja, sitä suurempi energia, aivan kuten kielellä mitä enemmän solmuja, sitä suurempi taajuus.
+Vetyatomin tilan energia on sitä suurempi, mitä enemmän solmuja tilassa on, aivan kuten kielen värähtelyn taajuus on sitä suurempi, mitä enemmän kielessä on solmuja.
 
 **Järkevyys:** Tilassa $m = 2$ aallonpituus $0{,}80\,\text{m}$ on yhtä kuin kielen pituus, ja sen taajuus $\dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$ on välissä $40\,\text{Hz}$ ja $120\,\text{Hz}$. Taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$ ovat peräkkäisiä perustaajuuden $40\,\text{Hz}$ monikertoja, kuten kupujen lukumäärän mukaan pitääkin.
 
 ## fy8-5-L2-07
-**Kysytty:** mikä oppilaan päättelyssä on virheellistä.
+**Kysytty:** mikä opiskelijan päättelyssä on virheellistä.
 **Periaate:** Orbitaalin raja on sovittu todennäköisyysraja eikä seinä. $90\,\%$:n rajan sisään osuu keskimäärin $90\,\%$ mittauksista, joten ulkopuolelle osuu $1 - 0{,}90 = 0{,}10$ eli joka kymmenes mittaus. Monessa mittauksessa osuus on likimain tämä todennäköisyys, $P \approx \tfrac{k}{N}$.
 **Mallivastaus:** Raja on sovittu todennäköisyysraja: sen sisään osuu noin yhdeksän kymmenesosaa mittauksista, loput osuvat ulkopuolelle. Ulkopuolelle odotetaan $0{,}10 \cdot 2000 = 200$ osumaa, ja havaittu luku $205$ sopii tähän: $\tfrac{205}{2000} = 10{,}25\,\%$. Simulaatio toimii siis oikein, ja osumat rajan ulkopuolella kuuluvat aaltomallin todennäköisyysjakaumaan.
 
-Ne eivät johdu elektronin nopeasta kiitämisestä eivätkä mittausvirheestä, koska jokainen mittaus antaa yhden pisteen ja tarkempikin mittaus löytäisi elektronin joka kymmenennellä kerralla rajan ulkopuolelta.
+Rajan ulkopuoliset osumat eivät johdu siitä, että elektroni liikkuisi nopeasti, eivätkä mittausvirheestä, koska jokainen mittaus antaa yhden pisteen ja tarkempikin mittaus löytäisi elektronin joka kymmenennellä kerralla rajan ulkopuolelta.
 
 ## fy8-5-L3-04
 **Annettu:** aallonpituudet $\lambda$: $657{,}1\,\text{nm}$, $485{,}4\,\text{nm}$, $433{,}5\,\text{nm}$ ja $410{,}6\,\text{nm}$; loppukuori $n = 2$; $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** a) fotonien energiat $E_\text{f}$, b) alkukuorten numerot $n$, c) kuvaajan suoran kulmakerroin, d) kuoresta $n = 7$ lähtevän viivan aallonpituus
+**Kysytty:** a) fotonien energiat $E_\text{f}$, b) alkukuorten numerot $n$, c) kuvaajan suoran kulmakerroin, d) kuorelta $n = 7$ alkavan siirtymän viivan aallonpituus
 **Periaate:** Atomin energia pienenee tilojen energioiden erotuksen verran, ja sama energia lähtee fotonina: $E_\text{f} = \tfrac{hc}{\lambda} = E_n - E_2$. Sijoittamalla energiatasokaava saadaan $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$. Jos pisteet piirretään tämän yhtälön mukaisesti, ne asettuvat suoralle, jonka kulmakerroin on energiatasokaavan vakio.
 **Kuvaajan lukeminen:** Vaaka-akselin arvot ovat $\tfrac{1}{4} - \tfrac{1}{n^2} = 0{,}139$, $0{,}188$, $0{,}210$ ja $0{,}222$ kuorille $n = 3, 4, 5, 6$ ja pystyakselin arvot kohdan a) energiat. Pisteet asettuvat likimain suoralle, joka kulkee origon kautta; mittauspisteet vaihtelevat hieman suoran ympärillä.
 
-Tarkistuksena ensimmäisen ja viimeisen mittauspisteen $(0{,}1389;\ 1{,}887\,\text{eV})$ ja $(0{,}2222;\ 3{,}020\,\text{eV})$ kautta laskettu kulmakerroin on $\dfrac{3{,}020\,\text{eV} - 1{,}887\,\text{eV}}{0{,}2222 - 0{,}1389} = 13{,}6\,\text{eV}$, ja kaikkiin pisteisiin sovitettu suora, jonka kulmakerrointa käytetään vastauksena, antaa $13{,}62\,\text{eV}$ ja vakiotermiksi $-0{,}003\,\text{eV}$.
+Tarkistuksena ensimmäisen ja viimeisen mittauspisteen $(0{,}1389;\ 1{,}887\,\text{eV})$ ja $(0{,}2222;\ 3{,}020\,\text{eV})$ kautta laskettu kulmakerroin on $\dfrac{3{,}020\,\text{eV} - 1{,}887\,\text{eV}}{0{,}2222 - 0{,}1389} = 13{,}6\,\text{eV}$, ja kaikkiin pisteisiin sovitetun suoran kulmakerroin, jota käytetään vastauksena, on $13{,}62\,\text{eV}$ ja vakiotermi $-0{,}003\,\text{eV}$.
 
 **Kaava:** $$\begin{aligned} E_\text{f} &= hf \\
 c &= f\lambda \\
@@ -316,11 +316,11 @@ $$. Joulet muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-1
 
 b) Ensimmäiselle viivalle $\dfrac{1}{n^2} = \dfrac{1}{4} - \dfrac{1{,}887\,\text{eV}}{13{,}6\,\text{eV}} = 0{,}2500 - 0{,}1388 = 0{,}1112$, joten $n = \sqrt{\dfrac{1}{0{,}1112}} = 3{,}00$. Samoin muille viivoille $n = 4{,}01$, $5{,}02$ ja $5{,}98$.
 
-d) Kuoresta $n = 7$ lähtevän fotonin energia on $13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{49}\right) = 3{,}122\,\text{eV} = 5{,}002 \cdot 10^{-19}\,\text{J}$ ja aallonpituus $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}002 \cdot 10^{-19}\,\text{J}} = 3{,}971 \cdot 10^{-7}\,\text{m} = 397{,}1\,\text{nm}$.
+d) Kuorelta $n = 7$ alkavassa siirtymässä syntyvän fotonin energia on $13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{49}\right) = 3{,}122\,\text{eV} = 5{,}002 \cdot 10^{-19}\,\text{J}$ ja aallonpituus $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}002 \cdot 10^{-19}\,\text{J}} = 3{,}971 \cdot 10^{-7}\,\text{m} = 397{,}1\,\text{nm}$.
 
 **Vastaus:** a) $1{,}887\,\text{eV}$, $2{,}555\,\text{eV}$, $2{,}860\,\text{eV}$ ja $3{,}020\,\text{eV}$; b) alkukuoret ovat $n = 3, 4, 5$ ja $6$, koska $n$ on kuoren numero ja siksi kokonaisluku, ja lasketut arvot $3{,}00$, $4{,}01$, $5{,}02$ ja $5{,}98$ poikkeavat kokonaisluvuista vain mittausepävarmuuden verran; c) kulmakerroin on $13{,}6\,\text{eV}$, ja se on energiatasokaavan vakio eli vetyatomin perustilan energian itseisarvo; d) noin $397\,\text{nm}$.
 
-**Järkevyys:** Kulmakerroin $13{,}6\,\text{eV}$ on sama kuin energiatasokaavan vakio, ja suora kulkee origon kautta, kuten $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ edellyttää. Ennustettu aallonpituus $397\,\text{nm}$ on lyhyempi kuin neljännen viivan $410{,}6\,\text{nm}$, ja viivat tihenevät kohti rajaa, jossa $n \to \infty$: tällöin $E_\text{f} = \tfrac{13{,}6\,\text{eV}}{4} = 3{,}40\,\text{eV}$ ja $\lambda = 364\,\text{nm}$. Raja $364{,}70\,\text{nm}$ on pyöristetty alaspäin, kuten kuorelta $n = 2$ irrottavan fotonin suurin aallonpituus. Viivat ovat erillisiä, koska elektronin sallitut tilat ovat seisovia aaltoja ja energia on kvantittunut.
+**Järkevyys:** Kulmakerroin $13{,}6\,\text{eV}$ on sama kuin energiatasokaavan vakio, ja suora kulkee origon kautta, kuten $E_\text{f} = 13{,}6\,\text{eV} \cdot \left(\tfrac{1}{4} - \tfrac{1}{n^2}\right)$ edellyttää. Ennustettu aallonpituus $397\,\text{nm}$ on lyhyempi kuin neljännen viivan $410{,}6\,\text{nm}$, ja viivat tihenevät kohti rajaa, jossa $n \to \infty$: tällöin $E_\text{f} = \tfrac{13{,}6\,\text{eV}}{4} = 3{,}40\,\text{eV}$ ja $\lambda = 364\,\text{nm}$. Raja $364{,}70\,\text{nm}$ on pyöristetty alaspäin, kuten suurin aallonpituus, jolla fotoni irrottaa elektronin kuorelta $n = 2$. Viivat ovat erillisiä, koska elektronin sallitut tilat ovat seisovia aaltoja ja energia on kvantittunut.
 
 ## fy8-5-L3-05
 **Annettu:** $Z = 11$; ionisaatioenergiat $E_\text{i}$ (NIST Atomic Spectra Database): Li $5{,}39\,\text{eV}$ ($n = 2$), Na $5{,}14\,\text{eV}$ ($n = 3$), K $4{,}34\,\text{eV}$ ($n = 4$); siirtymän $3\text{s} \to 3\text{p}$ energia $\Delta E = 2{,}10\,\text{eV}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -347,15 +347,15 @@ $$. Kohdassa c) $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{3
 
 b) Valenssielektroni on litiumilla kuorella $n = 2$, natriumilla kuorella $n = 3$ ja kaliumilla kuorella $n = 4$. Se on sitä kauempana ytimestä, mitä korkeampi kuori on, ja sen ja ytimen välissä on yhä useampi täysi kuori, jonka elektronit hylkivät sitä.
 
-Ytimen varaus kasvaa lukujen $3$, $11$ ja $19$ mukaan, mutta ionisaatioenergia silti pienenee arvoista $5{,}39\,\text{eV}$ ja $5{,}14\,\text{eV}$ arvoon $4{,}34\,\text{eV}$, joten kuoren kasvun vaikutus on suurempi kuin ytimen varauksen.
+Ytimen varausluku kasvaa ($3$, $11$ ja $19$), mutta ionisaatioenergia silti pienenee ($5{,}39\,\text{eV}$, $5{,}14\,\text{eV}$ ja $4{,}34\,\text{eV}$), joten kuoren numeron kasvu vaikuttaa enemmän kuin ytimen varauksen kasvu.
 
 Vetyatomin kaava $\tfrac{13{,}6\,\text{eV}}{n^2}$ antaisi samalla tavalla pienenevät arvot $3{,}40\,\text{eV}$, $1{,}51\,\text{eV}$ ja $0{,}85\,\text{eV}$; alkalimetalleilla arvot ovat suurempia, koska sisäkuorten elektronit eivät varjosta ytimen varausta täysin, joten valenssielektroniin vaikuttaa suurempi varaus kuin vedyssä.
 
 c) Fotonin aallonpituus on $590\,\text{nm}$, kolme merkitsevää numeroa kuten luvussa $2{,}10\,\text{eV}$.
 
-d) Ionisaatioon kelpaa fotoni, jonka aallonpituus on enintään $241\,\text{nm}$. Fotonin energia $2{,}10\,\text{eV}$ on pienempi kuin $E_\text{i} = 5{,}14\,\text{eV}$, joten c)-kohdan fotoni ei riitä irrottamaan elektronia; se vain siirtää elektronin tilalle $3\text{p}$.
+d) Ionisaatioon kelpaa fotoni, jonka aallonpituus on enintään $241\,\text{nm}$. Fotonin energia $2{,}10\,\text{eV}$ on pienempi kuin $E_\text{i} = 5{,}14\,\text{eV}$, joten c)-kohdan fotoni ei riitä irrottamaan elektronia; se vain siirtää elektronin tilaan $3\text{p}$.
 
-**Järkevyys:** Aallonpituus $590\,\text{nm}$ on näkyvän valon alueella, keltaisen valon kohdalla, ja natriumlamppu hohtaa keltaisena. Energiat ovat johdonmukaisia: ionisoiva fotoni tarvitsee energian $5{,}14\,\text{eV}$, mikä on $\tfrac{5{,}14}{2{,}10} = 2{,}45$ kertaa viritysfotonin energia, ja aallonpituus on vastaavasti $\tfrac{590{,}5\,\text{nm}}{241{,}2\,\text{nm}} = 2{,}45$ kertaa niin pitkä. Ionisaatioraja $241\,\text{nm}$ on ultraviolettia, kuten pitääkin.
+**Järkevyys:** Aallonpituus $590\,\text{nm}$ on näkyvän valon alueella, keltaisen valon kohdalla, ja natriumlamppu hohtaa keltaisena. Energiat ovat johdonmukaisia: ionisoivan fotonin energian on oltava vähintään $5{,}14\,\text{eV}$, mikä on $\tfrac{5{,}14}{2{,}10} = 2{,}45$ kertaa viritysfotonin energia, ja viritysfotonin aallonpituus on vastaavasti $\tfrac{590{,}5\,\text{nm}}{241{,}2\,\text{nm}} = 2{,}45$ kertaa ionisoivan fotonin suurin aallonpituus. Ionisaatioraja $241\,\text{nm}$ on ultraviolettia, kuten pitääkin.
 
 ## fy8-5-L2-08
 **Annettu:** kuvassa orbitaalit $1\text{s}$, $2\text{s}$ ja $2\text{p}$; kuvan $2\text{p}$-orbitaali on yksi kolmesta $2\text{p}$-orbitaalista; orbitaalilla enintään $2$ elektronia
@@ -375,7 +375,7 @@ b) Solmussa aalto on nolla, joten todennäköisyys havaita elektroni on siellä 
 
 ## fy8-5-L2-09
 **Annettu:** kuvan energiat $E_4 = -0{,}850\,\text{eV}$ ($4\text{s}$) ja $E_2 = -3{,}40\,\text{eV}$ ($2\text{p}$); $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** a) fotonin energia $E_\text{f}$ eV, b) aallonpituus $\lambda$, c) kuoren $n = 4$ orbitaalien lukumäärä ja perustelu aallonpituuden samuudelle
+**Kysytty:** a) fotonin energia $E_\text{f}$ elektronivoltteina, b) aallonpituus $\lambda$, c) kuoren $n = 4$ orbitaalien lukumäärä ja perustelu sille, miksi aallonpituus olisi sama
 **Periaate:** Energia säilyy: atomin energia pienenee tilojen energioiden erotuksen verran, ja sama energia lähtee fotonina, jonka energia on $E_\text{f} = \tfrac{hc}{\lambda}$. Vetyatomissa tilan energia riippuu vain pääkvanttiluvusta.
 **Kuvaajan lukeminen:** Kuvassa $4\text{s}$-orbitaalin laatikko on energia-akselin kohdalla $-0{,}850\,\text{eV}$ ja $2\text{p}$-orbitaalien laatikot kohdalla $-3{,}40\,\text{eV}$. Nuoli alkaa ylemmältä tasolta ja päättyy alemmalle, joten fotoni syntyy siirtymässä $E_4 \to E_2$. Kuorella $n = 4$ kuva näyttää alikuoret $4\text{s}$, $4\text{p}$, $4\text{d}$ ja $4\text{f}$, joissa on $1$, $3$, $5$ ja $7$ laatikkoa.
 **Kaava:** $$\begin{aligned} E_\text{f} &= hf \\
@@ -421,5 +421,5 @@ a) Fotonin energia on $E_\text{f} = 2{,}55\,\text{eV}$.
 
 b) Aallonpituus on $\lambda = 486\,\text{nm}$.
 
-c) Kuoren $n = 4$ orbitaalien lukumäärä on $1 + 3 + 5 + 7 = 16 = 4^2$. Vetyatomissa tilan energia riippuu vain pääkvanttiluvusta, joten kaikilla $16$ orbitaalilla on sama energia $-0{,}850\,\text{eV}$. Siirtymä $4\text{d} \to 2\text{p}$ alkaa samalta energialta ja päättyy samalle energialle kuin $4\text{s} \to 2\text{p}$, joten energiaero $2{,}55\,\text{eV}$ ja aallonpituus $486\,\text{nm}$ ovat samat.
+c) Kuoren $n = 4$ orbitaalien lukumäärä on $1 + 3 + 5 + 7 = 16 = 4^2$. Vetyatomissa tilan energia riippuu vain pääkvanttiluvusta, joten kaikilla $16$ orbitaalilla on sama energia $-0{,}850\,\text{eV}$. Siirtymä $4\text{d} \to 2\text{p}$ alkaa samalta energiatasolta ja päättyy samalle energiatasolle kuin $4\text{s} \to 2\text{p}$, joten energiaero $2{,}55\,\text{eV}$ ja aallonpituus $486\,\text{nm}$ ovat samat.
 **Järkevyys:** Aallonpituus $486\,\text{nm}$ on näkyvän valon alueella, sinivihreää valoa, ja se on vedyn Balmer-sarjan toinen viiva. Se on lyhyempi kuin siirtymän $3 \to 2$ viiva $656\,\text{nm}$, koska energiaero $2{,}55\,\text{eV}$ on suurempi kuin $1{,}89\,\text{eV}$.

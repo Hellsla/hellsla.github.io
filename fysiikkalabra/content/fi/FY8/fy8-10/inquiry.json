@@ -72,7 +72,7 @@
         {
           "text": "Se on kaikilla ytimillä suunnilleen sama, koska kaikki nukleonit sitoo sama vahva vuorovaikutus.",
           "figure": "fy8-10/opt-vakio",
-          "feedback": "Mallissa käy toisin: deuteriumilla arvo on $1{,}112\\,\\text{MeV}$ ja rauta-56:lla $8{,}790\\,\\text{MeV}$, lähes kahdeksan kertaa enemmän. Pienessä ytimessä nukleonilla on vähän naapureita, joihin se sitoutuu."
+          "feedback": "Mallissa käy toisin: deuteriumilla arvo on $1{,}112\\,\\text{MeV}$ ja rauta-56:lla $8{,}790\\,\\text{MeV}$ eli lähes kahdeksankertainen. Pienessä ytimessä nukleonilla on vähän naapureita, joihin se sitoutuu."
         },
         {
           "text": "Se pienenee koko ajan, koska protonien sähköinen hylkiminen kasvaa ytimen kasvaessa.",
@@ -104,7 +104,7 @@
         },
         {
           "text": "Yhtä suuri, koska kummassakin on vain muutama nukleoni.",
-          "feedback": "Mallissa käy toisin: helium-4:llä $7{,}074\\,\\text{MeV}$ ja litium-7:llä $5{,}607\\,\\text{MeV}$, eroa on noin $1{,}5\\,\\text{MeV}$ nukleonia kohti. Kevyiden ytimien arvot vaihtelevat paljon ytimestä toiseen."
+          "feedback": "Mallissa käy toisin: helium-4:llä $7{,}074\\,\\text{MeV}$ ja litium-7:llä $5{,}607\\,\\text{MeV}$, joten eroa on noin $1{,}5\\,\\text{MeV}$ nukleonia kohti. Kevyiden ytimien arvot vaihtelevat paljon ytimestä toiseen."
         }
       ]
     },
@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse ydin. Vaaka vertaa erillisten nukleonien massaa atomin massaan, ja kuvaaja näyttää jokaisen tutkimasi ytimen sidosenergian nukleonia kohti.",
-      "howto": "Valitse *Ydin* -valikosta ydinlaji. Vasemmassa kupissa ovat ytimen $Z$ vetyatomia ja $N$ neutronia erillään (punainen protoni, harmaa neutroni), oikeassa kupissa sama atomi, jonka nukleonit ovat sitoutuneet tiiviiksi ytimeksi. Kuppien alla ovat niiden massat ja yläreunassa massavaje $\\Delta m$. Vaaka kallistuu raskaamman eli erillisten nukleonien puolelle; kallistus on liioiteltu, jotta sen näkee. Kuvaajaan jää piste jokaisesta tutkimastasi ytimestä, ja nykyinen ydin on rengastettu. *Näytä kaikki ytimet* piirtää myös taulukon muut ytimet vaaleina renkaina, ja *Tyhjennä kuvaaja* poistaa tutkitut pisteet.",
+      "howto": "Valitse *Ydin*-valikosta ydinlaji. Vasemmassa kupissa on erillään $Z$ vetyatomia ja $N$ neutronia (punainen protoni, harmaa neutroni), oikeassa kupissa sama atomi, jonka nukleonit ovat sitoutuneet tiiviiksi ytimeksi. Kuppien alla ovat niiden massat ja yläreunassa massavaje $\\Delta m$. Vaaka kallistuu raskaamman eli erillisten nukleonien puolelle; kallistus on liioiteltu, jotta sen näkee. Kuvaajaan jää piste jokaisesta tutkimastasi ytimestä, ja nykyinen ydin on rengastettu. *Näytä kaikki ytimet* piirtää myös taulukon muut ytimet vaaleina renkaina, ja *Tyhjennä kuvaaja* poistaa tutkitut pisteet.",
       "model": "Atomien massat ovat atomimassataulukon AME2020 arvoja (IAEA:n Atomic Mass Data Center) kuuden desimaalin tarkkuudella. Massavaje lasketaan vetyatomien ${}^{1}\\text{H}$ eikä protonien massoista, jotta elektronien massat kumoutuvat. Elektronien omaa, hyvin pientä sidosenergiaa atomissa ei oteta huomioon. Taulukossa on $32$ ydinlajia, yksi tai kaksi kustakin alkuaineesta. Lukemat ovat näistä massoista laskettuja mallin arvoja eivätkä omia mittauksia.",
       "calc": "Erillisten nukleonien massa on $Z\\,m_\\text{H} + N\\,m_\\text{n}$, missä $m_\\text{H} = 1{,}007825\\,\\text{u}$ ja $m_\\text{n} = 1{,}008665\\,\\text{u}$. Massavaje on $\\Delta m = Z\\,m_\\text{H} + N\\,m_\\text{n} - m_\\text{atomi}$, ja sidosenergia saadaan sijoittamalla $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$ yhtälöön $E_\\text{B} = \\Delta m\\,c^2$. Kuvaajan pystyakselilla on $\\tfrac{E_\\text{B}}{A}$ ja vaaka-akselilla massaluku $A$."
     },
@@ -122,7 +122,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: kevyet ytimet",
-      "intro": "Testaa ennuste 2. Valitse ytimet järjestyksessä vety-2 (deuterium), helium-4, litium-7, hiili-12 ja happi-16. Kirjaa jokaisesta massavaje $\\Delta m$, sidosenergia $E_\\text{B}$ ja sidosenergia nukleonia kohti $\\tfrac{E_\\text{B}}{A}$, ainakin kolmesta ensimmäisestä.",
+      "intro": "Testaa ennuste 2. Valitse ytimet järjestyksessä vety-2 (deuterium), helium-4, litium-7, hiili-12 ja happi-16. Kirjaa ainakin kolmesta ensimmäisestä massavaje $\\Delta m$, sidosenergia $E_\\text{B}$ ja sidosenergia nukleonia kohti $\\tfrac{E_\\text{B}}{A}$.",
       "initial": {
         "ydin": "H2"
       },
@@ -238,7 +238,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: mihin helium-4-atomista puuttuva massa $0{,}030377\\,\\text{u}$ on mennyt, ja miksi helium-4 on kevyempi kuin sen osat?",
+      "prompt": "Vertaa ennusteitasi arvoihin, jotka kirjasit simulaation kokeissa. Palaa sitten alun kysymykseen: mihin helium-4-atomista puuttuva massa $0{,}030377\\,\\text{u}$ on mennyt, ja miksi helium-4 on kevyempi kuin sen osat?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -271,7 +271,7 @@
         },
         {
           "text": "Hiili-12-atomin massa on tasan $12\\,\\text{u}$, joten massavajeen pitäisi olla nolla.",
-          "feedback": "Hiili-12-atomin massa on määritelmän mukaan tasan $12\\,\\text{u}$, mutta kuusi vetyatomia ja kuusi neutronia painavat yhteensä $12{,}098940\\,\\text{u}$. Massavaje $0{,}098940\\,\\text{u}$ on siis oikein. Virhe on siinä, että $c^2$ on otettu mukaan kahdesti."
+          "feedback": "Hiili-12-atomin massa on määritelmän mukaan tasan $12\\,\\text{u}$, mutta kuuden vetyatomin ja kuuden neutronin yhteinen massa on $12{,}098940\\,\\text{u}$. Massavaje $0{,}098940\\,\\text{u}$ on siis oikein. Virhe on siinä, että $c^2$ on otettu mukaan kahdesti."
         },
         {
           "text": "Sidosenergia olisi pitänyt jakaa nukleonien määrällä $12$.",
@@ -307,7 +307,7 @@
           "feedback": "Tämä on massojen erotus atomimassayksikköinä. Muunna se energiaksi sijoittamalla $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$."
         }
       ],
-      "solution": "**Annettu:** $m({}^{210}\\text{Po}) = 209{,}982874\\,\\text{u}$, $m({}^{206}\\text{Pb}) = 205{,}974465\\,\\text{u}$, $m({}^{4}\\text{He}) = 4{,}002603\\,\\text{u}$ (AME2020), $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$\n\n**Kysytty:** hajoamisessa vapautuva energia eli reaktioenergia $Q$ megaelektronivoltteina\n\n**Periaate:** Alfahajoamisessa ${}^{210}_{84}\\text{Po} \\to {}^{206}_{82}\\text{Pb} + {}^{4}_{2}\\text{He}$ massaluku ja varausluku säilyvät, mutta syntyvien atomien massa on pienempi kuin poloniumatomin. Massan vähenemistä vastaava energia vapautuu, lähinnä alfahiukkasen liike-energiaksi. Atomimassat käyvät, koska elektroneja on molemmin puolin $84$: lyijyatomissa $82$ ja heliumatomissa $2$.\n\n**Kaava:** $Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2$, missä $m_\\text{alku} = m({}^{210}\\text{Po})$ ja $m_\\text{loppu} = m({}^{206}\\text{Pb}) + m({}^{4}\\text{He})$\n\n**Muunnokset:** Massaa ei muunneta kilogrammoiksi: yksikön $\\text{u}$ paikalle sijoitetaan $931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$, jolloin $c^2$ supistuu.\n\n**Sijoitus:** $$\n\\begin{aligned}\n&m_\\text{alku} - m_\\text{loppu} \\\\\n&= 209{,}982874\\,\\text{u} \\\\\n&- 205{,}974465\\,\\text{u} - 4{,}002603\\,\\text{u} \\\\\n&= 0{,}005806\\,\\text{u}\n\\end{aligned}\n$$, joten $Q = 0{,}005806\\,\\text{u} \\cdot c^2 = 0{,}005806 \\cdot 931{,}5\\,\\text{MeV} = 5{,}4083\\,\\text{MeV}$\n\n**Vastaus:** $5{,}408\\,\\text{MeV}$, neljä merkitsevää numeroa kuten massojen erotuksessa $0{,}005806\\,\\text{u}$.\n\n**Järkevyys:** $Q > 0$, kuten itsestään tapahtuvassa hajoamisessa pitää. Liikemäärän säilymisen vuoksi kevyt alfahiukkanen saa energiasta noin osuuden $\\tfrac{206}{210}$ eli noin $5{,}30\\,\\text{MeV}$; mitattu alfahiukkasten energia $5{,}30\\,\\text{MeV}$ täsmää. Tulos on samaa suuruusluokkaa kuin uraani-238:n alfahajoamisen $4{,}27\\,\\text{MeV}$."
+      "solution": "**Annettu:** $m({}^{210}\\text{Po}) = 209{,}982874\\,\\text{u}$, $m({}^{206}\\text{Pb}) = 205{,}974465\\,\\text{u}$, $m({}^{4}\\text{He}) = 4{,}002603\\,\\text{u}$ (AME2020), $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$\n\n**Kysytty:** hajoamisessa vapautuva energia eli reaktioenergia $Q$ megaelektronivoltteina\n\n**Periaate:** Alfahajoamisessa ${}^{210}_{84}\\text{Po} \\to {}^{206}_{82}\\text{Pb} + {}^{4}_{2}\\text{He}$ massaluku ja varausluku säilyvät, mutta syntyvien atomien massa on pienempi kuin poloniumatomin. Massan vähenemistä vastaava energia vapautuu, lähinnä alfahiukkasen liike-energiaksi. Atomimassat käyvät, koska elektroneja on molemmin puolin $84$: lyijyatomissa $82$ ja heliumatomissa $2$.\n\n**Kaava:** $Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2$, missä $m_\\text{alku} = m({}^{210}\\text{Po})$ ja $m_\\text{loppu} = m({}^{206}\\text{Pb}) + m({}^{4}\\text{He})$\n\n**Muunnokset:** Massaa ei muunneta kilogrammoiksi: yksikön $\\text{u}$ paikalle sijoitetaan $931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$, jolloin $c^2$ supistuu.\n\n**Sijoitus:** $$\n\\begin{aligned}\n&m_\\text{alku} - m_\\text{loppu} \\\\\n&= 209{,}982874\\,\\text{u} \\\\\n&- 205{,}974465\\,\\text{u} - 4{,}002603\\,\\text{u} \\\\\n&= 0{,}005806\\,\\text{u}\n\\end{aligned}\n$$, joten $Q = 0{,}005806\\,\\text{u} \\cdot c^2 = 0{,}005806 \\cdot 931{,}5\\,\\text{MeV} = 5{,}4083\\,\\text{MeV}$\n\n**Vastaus:** $5{,}408\\,\\text{MeV}$, neljä merkitsevää numeroa kuten massojen erotuksessa $0{,}005806\\,\\text{u}$.\n\n**Järkevyys:** $Q > 0$, kuten itsestään tapahtuvassa hajoamisessa pitää. Liikemäärän säilymisen vuoksi kevyt alfahiukkanen saa energiasta osuuden, joka on noin $\\tfrac{206}{210}$, eli noin $5{,}30\\,\\text{MeV}$; mitattu alfahiukkasten energia $5{,}30\\,\\text{MeV}$ täsmää. Tulos on samaa suuruusluokkaa kuin uraani-238:n alfahajoamisen $4{,}27\\,\\text{MeV}$."
     },
     {
       "id": "harjoitukset",
@@ -352,7 +352,7 @@
         {
           "text": "Ydin, jonka massaluku on noin $240$, halkeaa kahdeksi ytimeksi, joiden massaluku on noin $120$.",
           "correct": true,
-          "feedback": "Oikein. Kuvaajasta $\\tfrac{E_\\text{B}}{A}$ on noin $7{,}6\\,\\text{MeV}$, kun $A \\approx 240$, ja noin $8{,}5\\,\\text{MeV}$, kun $A \\approx 120$. Syntyvät ytimet ovat tiiviimmin sidottuja, joten sidosenergiaa vapautuu noin $240 \\cdot 0{,}9\\,\\text{MeV} \\approx 200\\,\\text{MeV}$. Tämä on fissio."
+          "feedback": "Oikein. Kuvaajasta luettuna $\\tfrac{E_\\text{B}}{A}$ on noin $7{,}6\\,\\text{MeV}$, kun $A \\approx 240$, ja noin $8{,}5\\,\\text{MeV}$, kun $A \\approx 120$. Syntyvät ytimet ovat tiiviimmin sidottuja, joten energiaa vapautuu noin $240 \\cdot 0{,}9\\,\\text{MeV} \\approx 200\\,\\text{MeV}$. Tämä on fissio."
         },
         {
           "text": "Ydin, jonka massaluku on noin $60$, halkeaa kahdeksi ytimeksi, joiden massaluku on noin $30$.",
@@ -375,10 +375,10 @@
       "title": "3. Selitä ja vertaa",
       "optional": true,
       "prompt": "Kun hiili palaa, $\\text{C} + \\text{O}_2 \\to \\text{CO}_2$, jokaista $44{,}0\\,\\text{g}$:aa lähtöaineita kohti vapautuu $393{,}5\\,\\text{kJ}$ energiaa. Muuttuuko massa palamisessa? Miksi kemiassa sanotaan, että massa säilyy, kun taas ydinreaktioissa energia lasketaan massan muutoksesta?",
-      "model": "Massa muuttuu, koska massan ja energian ekvivalenssi koskee kaikkia energian muutoksia. Palamistuotteiden massa on pienempi määrällä $$\n\\begin{aligned}\n\\Delta m &= \\tfrac{E}{c^2} \\\\\n&= \\tfrac{393{,}5 \\cdot 10^{3}\\,\\text{J}}{(2{,}998 \\cdot 10^{8}\\,\\text{m/s})^2} \\\\\n&\\approx 4{,}4 \\cdot 10^{-12}\\,\\text{kg}\n\\end{aligned}\n$$, mikä on noin $10^{-10}$ eli kymmenesmiljardisosa lähtöaineiden massasta. Niin pientä muutosta ei voi punnita, joten kemiassa massa säilyy käytännössä. Ydinreaktioissa suhteellinen massan muutos on satojatuhansia tai miljoonia kertoja suurempi: uraani-238:n alfahajoamisessa noin $2 \\cdot 10^{-5}$ ja uraani-235:n fissiossa noin $10^{-3}$ lähtöaineiden massasta. Siksi ydinreaktion energia lasketaan massojen erotuksesta.",
+      "model": "Massa muuttuu, koska massan ja energian ekvivalenssi koskee kaikkia energian muutoksia. Palamistuotteiden massa on pienempi määrällä $$\n\\begin{aligned}\n\\Delta m &= \\tfrac{E}{c^2} \\\\\n&= \\tfrac{393{,}5 \\cdot 10^{3}\\,\\text{J}}{(2{,}998 \\cdot 10^{8}\\,\\text{m/s})^2} \\\\\n&\\approx 4{,}4 \\cdot 10^{-12}\\,\\text{kg}\n\\end{aligned}\n$$, mikä on noin $10^{-10}$ eli kymmenesmiljardisosa lähtöaineiden massasta. Niin pientä muutosta ei voi punnita, joten kemiassa massa säilyy käytännössä. Ydinreaktioissa suhteellinen massan muutos on satojatuhansia tai miljoonia kertoja niin suuri: uraani-238:n alfahajoamisessa noin $2 \\cdot 10^{-5}$ ja uraani-235:n fissiossa noin $10^{-3}$ lähtöaineiden massasta. Siksi ydinreaktion energia lasketaan massojen erotuksesta.",
       "criteria": [
         "Totean, että massa pienenee myös palamisessa määrällä $\\tfrac{E}{c^2}$, ja arvioin sen suuruusluokan.",
-        "Vertaan suhteellisia massan muutoksia: kemiallisessa reaktiossa noin $10^{-10}$, ydinreaktiossa noin $10^{-5}$–$10^{-3}$, satojatuhansia tai miljoonia kertoja enemmän.",
+        "Vertaan suhteellisia massan muutoksia: kemiallisessa reaktiossa noin $10^{-10}$, ydinreaktiossa noin $10^{-5}$–$10^{-3}$, eli satojatuhansia tai miljoonia kertoja niin suuri.",
         "Selitän, että kemiassa massan muutos on mittaamattoman pieni, joten massan säilymistä voi käyttää."
       ]
     },

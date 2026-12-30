@@ -84,7 +84,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Massa on sama kuin elektronilla, varaus ja leptoniluku kääntyvät",
+      "answer": "Massa on sama kuin elektronilla, varaus ja leptoniluku vastakkaiset",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -93,7 +93,7 @@
           "feedback": "Antihiukkasen massa on sama kuin hiukkasen. Siksi positronin ja elektronin annihilaatiossa vapautuu kahden elektronin lepoenergiaa vastaava energia."
         },
         {
-          "text": "Varaus on sama kuin elektronilla, koska vain leptoniluku kääntyy",
+          "text": "Varaus on sama kuin elektronilla, koska vain leptoniluku on vastakkainen",
           "feedback": "Antihiukkasella on vastakkainen varaus: positronin varaus on $+e$, elektronin $-e$. Pelkkä leptoniluvun merkki ei erota antihiukkasta, vaan kaikki varaukset kääntyvät."
         },
         {
@@ -101,7 +101,7 @@
           "feedback": "Positronin varaus on $+e$. Varaukset kumoavat toisensa vasta, kun positroni ja elektroni ovat samassa systeemissä, ei yhden hiukkasen sisällä."
         },
         {
-          "text": "Massa on sama kuin elektronilla, varaus ja leptoniluku kääntyvät",
+          "text": "Massa on sama kuin elektronilla, varaus ja leptoniluku vastakkaiset",
           "correct": true,
           "feedback": "Oikein: antihiukkasella on sama massa kuin hiukkasella, mutta varaus ja leptoniluku ovat vastakkaiset. Positronin varaus on $+e$ ja leptoniluku $-1$."
         }
@@ -166,7 +166,7 @@
         "graph"
       ],
       "figure": "fy8-15/taulukko",
-      "text": "Kuvassa ovat standardimallin perushiukkaset ruutuina, ja jokaisen hiukkasen varaus on merkitty. Jokainen ruutu on yksi hiukkanen, eikä antihiukkasia lasketa mukaan.\n\na) Lue kuvasta, kuinka monta ruutua on sähköisesti neutraaleja hiukkasia.\n\nb) Kuinka moni näistä neutraaleista hiukkasista on leptoni?\n\nVastauslaatikkoon tulee a-kohdan tulos.",
+      "text": "Kuvassa ovat standardimallin perushiukkaset ruutuina, ja jokaisen hiukkasen varaus on merkitty. Jokainen ruutu on yksi hiukkanen, eikä antihiukkasia lasketa mukaan.\n\na) Lue kuvasta, kuinka monta sähköisesti neutraalia hiukkasta siinä on.\n\nb) Kuinka moni näistä neutraaleista hiukkasista on leptoni?\n\nVastauslaatikkoon tulee a-kohdan tulos.",
       "answer": 7,
       "unit": "",
       "tolerance": 0.02,
@@ -271,7 +271,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Syventävä tehtävä.\n\nTaulukon seitsemässä reaktiossa on oikeita hiukkasia, mutta kaikki reaktiot eivät ole mahdollisia (esimerkkiaineisto). Varaus, baryoniluku ja leptoniluku säilyvät kaikissa havaituissa reaktioissa. Neutriinon $\\nu$ leptoniluku on $+1$ ja antineutriinon $\\bar{\\nu}$ $-1$.\n\nEnergiaa ei tarvitse tarkastella. Kuinka monessa reaktiossa jokin kolmesta säilymislaista rikkoutuu?",
+      "text": "Syventävä tehtävä.\n\nTaulukon seitsemän reaktion hiukkaset ovat todellisia, mutta kaikki reaktiot eivät ole mahdollisia (esimerkkiaineisto). Varaus, baryoniluku ja leptoniluku säilyvät kaikissa havaituissa reaktioissa. Neutriinon $\\nu$ leptoniluku on $+1$ ja antineutriinon $\\bar{\\nu}$ $-1$.\n\nEnergiaa ei tarvitse tarkastella. Kuinka monessa reaktiossa jokin kolmesta säilymislaista rikkoutuu?",
       "answer": 3,
       "unit": "",
       "tolerance": 0.02,
@@ -342,7 +342,7 @@
         },
         {
           "text": "Neutronilla ei ole antihiukkasta, joten se ei voi hajota",
-          "feedback": "Neutronilla on antihiukkanen, antineutroni. Hajoaminen ei vaadi antihiukkasen olemassaoloa vaan säilymislakien täyttymistä ja positiivista $Q$:ta."
+          "feedback": "Neutronilla on antihiukkanen, antineutroni. Hajoaminen ei vaadi antihiukkasen olemassaoloa vaan sen, että säilymislait toteutuvat ja vapautuva energia $Q$ on positiivinen."
         }
       ]
     },
@@ -373,7 +373,7 @@
     {
       "id": "fy8-15-L3-02",
       "level": 3,
-      "text": "Tieteiskirjallisuudessa avaruusalukset kulkevat antiaineella. Kuinka paljon energiaa vapautuisi, kun $1{,}0\\,\\text{g}$ antiainetta annihiloituu $1{,}0\\,\\text{g}$:n kanssa tavallista ainetta ja kaikki massa muuttuu säteilyn energiaksi ($c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$)?",
+      "text": "Tieteiskirjallisuudessa avaruusalukset kulkevat antiaineella. Kuinka paljon energiaa vapautuisi, kun $1{,}0\\,\\text{g}$ antiainetta ja $1{,}0\\,\\text{g}$ tavallista ainetta annihiloituvat ja kaikki massa muuttuu säteilyn energiaksi ($c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$)?",
       "answer": 1.8,
       "unit": "10¹⁴ J",
       "tolerance": 0.02,
@@ -445,7 +445,7 @@
         "experiment",
         "model"
       ],
-      "text": "Syventävä tehtävä.\n\nKuplakammiokuvassa (kuvitteellinen mittaus, kuvaus tekstinä) negatiivinen pioni $\\pi^-$ osuu vety-ytimeen eli protoniin $p$. Törmäyspisteestä ei lähde yhtään jälkeä.\n\nHieman kauempana kahdessa eri kohdassa alkaa V:n muotoinen jälkipari: kohdassa 1 pari on protoni ja negatiivinen pioni, kohdassa 2 positiivinen ja negatiivinen pioni. Kummassakin parissa jäljet kaareutuvat kammion magneettikentässä vastakkaisiin suuntiin.\n\nTutkijan tulkinta on, että törmäyksessä syntyi kaksi varauksetonta hiukkasta, $\\Lambda^0$ ja $K^0$, jotka hajosivat V-kohdissa.\n\nHiukkasten kvarkkikoostumus ja massat ovat taulukossa.\n\na) Näytä, että reaktio $\\pi^- + p \\to \\Lambda^0 + K^0$ säilyttää varauksen ja baryoniluvun ja että $u$-, $d$- ja $s$-kvarkkien nettomäärät ovat reaktion kummallakin puolella samat. Antikvarkki vähentää nettomäärää yhdellä.\n\nb) Laske energia, joka vapautuu, kun $K^0$ hajoaa reaktiolla $K^0 \\to \\pi^+ + \\pi^-$. Vastaa megaelektronivoltteina.\n\nc) Selitä, miksi törmäyspisteestä ei lähde jälkeä ja miksi V:n haarat kaareutuvat vastakkaisiin suuntiin.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Syventävä tehtävä.\n\nKuplakammiokuvassa (kuvitteellinen mittaus, kuvaus tekstinä) negatiivinen pioni $\\pi^-$ osuu vety-ytimeen eli protoniin $p$. Törmäyspisteestä ei lähde yhtään jälkeä.\n\nHieman kauempana kahdessa eri kohdassa alkaa V:n muotoinen jälkipari: kohdassa 1 pari on protoni ja negatiivinen pioni, kohdassa 2 positiivinen ja negatiivinen pioni. Kummassakin parissa jäljet kaareutuvat kammion magneettikentässä vastakkaisiin suuntiin.\n\nTutkijan tulkinta on, että törmäyksessä syntyi kaksi varauksetonta hiukkasta, $\\Lambda^0$ ja $K^0$, jotka hajosivat V-kohdissa.\n\nHiukkasten kvarkkikoostumukset ja massat ovat taulukossa.\n\na) Näytä, että varaus ja baryoniluku säilyvät reaktiossa $\\pi^- + p \\to \\Lambda^0 + K^0$ ja että $u$-, $d$- ja $s$-kvarkkien nettomäärät ovat reaktion kummallakin puolella samat. Antikvarkki vähentää nettomäärää yhdellä.\n\nb) Laske energia, joka vapautuu, kun $K^0$ hajoaa reaktiolla $K^0 \\to \\pi^+ + \\pi^-$. Vastaa megaelektronivoltteina.\n\nc) Selitä, miksi törmäyspisteestä ei lähde jälkeä ja miksi V:n haarat kaareutuvat vastakkaisiin suuntiin.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "answer": 218.5,
       "unit": "MeV",
       "tolerance": 0.005,

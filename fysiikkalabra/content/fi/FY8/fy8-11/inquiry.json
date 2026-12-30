@@ -16,7 +16,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Olkiluodon kolmas yksikkö tuottaa yksinään sähkötehoa $1600\\,\\text{MW}$, ja sen reaktorin sydämessä on noin $130$ tonnia uraania. Hiilivoimala polttaisi saman sähkön tuottamiseen noin $12\\,000$ tonnia hiiltä joka päivä. Ydinvoimalan energia tulee atomiytimistä, jotka jakautuvat kahtia. Jokainen jakautuminen vapauttaa neutroneja, jotka voivat jakaa uusia ytimiä.",
-      "question": "Mistä ytimen jakautumisessa vapautuva energia on peräisin, ja miten reaktori estää neutronien ketjua karkaamasta käsistä?"
+      "question": "Mistä ytimen jakautumisessa vapautuva energia on peräisin, ja miten reaktorissa estetään ketjureaktiota karkaamasta hallinnasta?"
     },
     {
       "id": "kertaus",
@@ -114,7 +114,7 @@
       "text": "Reaktorin sydämessä on alussa $1000$ neutronia. Säädä säätösauvojen syvyyttä ja seuraa, miten neutronien määrä muuttuu sukupolvesta toiseen.",
       "howto": "*Käynnistä* ajaa ketjua sukupolvi kerrallaan, ja *Tauko* pysäyttää sen; sukupolven voi valita myös liukusäätimellä *Sukupolvi* $0$–$30$. *Säätösauvat sisällä* $s$ säätää sauvojen syvyyttä $0$–$100\\,\\%$. *Arvonta* valitsee yhden kolmesta satunnaisesta sarjasta: sama sarja antaa aina saman tuloksen. Vasemmalla (kapealla näytöllä ylhäällä) harmaat pisteet ovat sukupolven neutroneja, enintään $160$ kerrallaan. Ajon aikana neutroni joko aiheuttaa fission (oranssi välähdys), katoaa säätösauvaan tai karkaa. Kuvaajassa oranssit pisteet ovat neutronien määrä $N$ kussakin sukupolvessa ja vaalea katkoviiva mallin ennuste $N_0 k^g$. *Nopeus* muuttaa vain ajon tahtia.",
       "model": "Malli kuvaa ketjureaktiota sukupolvina, ei neutronien todellisia ratoja eikä aikaa: todellisessa reaktorissa sukupolvi kestää noin kymmenestuhannesosasekunnin. Jokainen neutroni aiheuttaa fission samalla todennäköisyydellä riippumatta muista neutroneista, ja fissio tuottaa $2$ tai $3$ uutta neutronia, keskimäärin $2{,}5$. Säätösauvat pienentävät fission todennäköisyyttä. Mallissa ei ole viivästyneitä neutroneja, lämpötilan vaikutusta eikä polttoaineen kulumista. Lukemat ovat mallin arvoja eivätkä mittauksia.",
-      "calc": "Neutroni aiheuttaa fission todennäköisyydellä $P_\\text{f} = (1{,}2 - 0{,}008\\,s) : 2{,}5$, kun $s$ on sauvojen syvyys prosentteina. Muuten se katoaa: säätösauvaan todennäköisyydellä $0{,}0032\\,s$, muuten karkaamalla tai absorboitumalla muualle. Fissio tuottaa $2$ tai $3$ neutronia yhtä todennäköisesti, joten kasvukerroin on $k = 2{,}5\\,P_\\text{f} = 1{,}2 - 0{,}008\\,s$. Seuraavan sukupolven neutronit ovat fissioissa syntyneet neutronit. Lukema $N_g : N_{g-1}$ on sarjan toteutunut kasvu edelliseen sukupolveen, ja $N_0 k^g$ mallin keskimääräinen ennuste."
+      "calc": "Neutroni aiheuttaa fission todennäköisyydellä $P_\\text{f} = (1{,}2 - 0{,}008\\,s) : 2{,}5$, kun $s$ on sauvojen syvyys prosentteina. Muuten se katoaa: säätösauvaan todennäköisyydellä $0{,}0032\\,s$, muuten karkaamalla tai absorboitumalla muualle. Fissio tuottaa $2$ tai $3$ neutronia yhtä todennäköisesti, joten kasvukerroin on $k = 2{,}5\\,P_\\text{f} = 1{,}2 - 0{,}008\\,s$. Seuraavan sukupolven neutronit ovat fissioissa syntyneet neutronit. Lukema $N_g : N_{g-1}$ on sarjan toteutunut kasvu edelliseen sukupolveen verrattuna, ja $N_0 k^g$ mallin keskimääräinen ennuste."
     },
     {
       "id": "koe-1",
@@ -212,9 +212,9 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: Millä kasvukertoimen arvolla neutronien määrä pysyi suunnilleen vakiona, ja mitä tapahtui pienemmillä ja suuremmilla arvoilla? Miten neutronien määrä kasvoi, kun $k = 1{,}04$? Miksi reaktorin kasvukerroin on pidettävä hyvin tarkasti arvossa $1$?",
-      "model": "Kokeessa 1 sukupolvessa $20$ neutroneja oli mallin arvoina $39\\,387$, kun sauvat olivat ulkona ($k = 1{,}20$), $934$, kun ne olivat $25\\,\\%$ sisällä ($k = 1{,}00$), ja vain $7$, kun ne olivat $50\\,\\%$ sisällä ($k = 0{,}80$). Kun jokainen neutroni tuottaa keskimäärin tasan yhden uuden fission neutronin, ketju pysyy tasaisena; satunnaisuuden vuoksi määrä vaihtelee hieman. Kokeessa 2, kun $k = 1{,}04$, neutroneja oli $1000$, $1437$, $1987$ ja $3264$ sukupolvissa $0$, $10$, $20$ ja $30$: määrä kerrottiin joka sukupolvessa luvulla $1{,}04$, joten kasvu kiihtyi. Koska sukupolvi kestää todellisessa reaktorissa vain noin kymmenestuhannesosasekunnin, pienikin ylitys kasvattaisi tehoa nopeasti. Siksi kasvukerroin pidetään säätösauvoilla tarkasti arvossa $1$, ja viivästyneet neutronit antavat säädölle aikaa.",
+      "model": "Kokeessa 1 sukupolvessa $20$ neutroneja oli mallin arvoina $39\\,387$, kun sauvat olivat ulkona ($k = 1{,}20$), $934$, kun ne olivat $25\\,\\%$ sisällä ($k = 1{,}00$), ja vain $7$, kun ne olivat $50\\,\\%$ sisällä ($k = 0{,}80$). Kun jokainen neutroni tuottaa keskimäärin tasan yhden uuden neutronin, ketju pysyy tasaisena; satunnaisuuden vuoksi määrä vaihtelee hieman. Kokeessa 2, kun $k = 1{,}04$, neutroneja oli $1000$, $1437$, $1987$ ja $3264$ sukupolvissa $0$, $10$, $20$ ja $30$: määrä kerrottiin joka sukupolvessa luvulla $1{,}04$, joten kasvu kiihtyi. Koska sukupolvi kestää todellisessa reaktorissa vain noin kymmenestuhannesosasekunnin, pienikin ylitys kasvattaisi tehoa nopeasti. Siksi kasvukerroin pidetään säätösauvoilla tarkasti arvossa $1$, ja viivästyneet neutronit antavat säädölle aikaa.",
       "criteria": [
-        "Kerron mallin arvoilla, että määrä pysyi vakiona, kun $k = 1$, sammui, kun $k < 1$, ja kasvoi, kun $k > 1$.",
+        "Kerron mallin arvoilla, että neutronien määrä pysyi vakiona, kun $k = 1$, ketju sammui, kun $k < 1$, ja määrä kasvoi, kun $k > 1$.",
         "Kuvaan kokeen 2 arvoilla, että kasvu kertautui sukupolvesta toiseen eikä ollut tasaista.",
         "Perustelen, että lyhyen sukupolven vuoksi pienikin ylitys kasvattaisi tehoa nopeasti.",
         "Kutsun simulaation lukuja mallin arvoiksi enkä mittauksiksi."
@@ -236,7 +236,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: mistä uraaniytimen jakautumisessa vapautuva energia on peräisin, ja miksi gramma uraania vastaa tonneja hiiltä?",
+      "prompt": "Vertaa ennusteitasi arvoihin, jotka kirjasit simulaation kokeissa. Palaa sitten alun kysymykseen: mistä uraaniytimen jakautumisessa vapautuva energia on peräisin, ja miksi gramma uraania vastaa tonneja hiiltä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -331,13 +331,13 @@
       "prompt": "Miksi energiaa vapautuu sekä silloin, kun uraaniydin jakautuu, että silloin, kun vety-ytimet yhtyvät heliumiksi?",
       "choices": [
         {
-          "text": "Kummassakin tuotteiden nukleonit ovat tiukemmin sidottuja kuin lähtöaineiden.",
+          "text": "Kummassakin tuotteiden nukleonit ovat tiiviimmin sidottuja kuin lähtöaineiden.",
           "correct": true,
           "feedback": "Oikein. Sidosenergia nukleonia kohti on suurimmillaan keskiraskailla ytimillä. Raskaan ytimen jakautuessa ja kevyiden yhtyessä siirrytään kuvaajalla ylöspäin, joten massa pienenee ja energiaa vapautuu."
         },
         {
           "text": "Kummassakin osa nukleoneista muuttuu energiaksi.",
-          "feedback": "Nukleonien määrä säilyy molemmissa reaktioissa. Energia vapautuu, koska tuotteiden nukleonit ovat tiukemmin sidottuja ja niiden kokonaismassa siksi pienempi."
+          "feedback": "Nukleonien määrä säilyy molemmissa reaktioissa. Energia vapautuu, koska tuotteiden nukleonit ovat tiiviimmin sidottuja ja niiden kokonaismassa siksi pienempi."
         },
         {
           "text": "Raskaissa ytimissä on vähemmän sidosenergiaa kuin kevyissä.",
@@ -362,7 +362,7 @@
       "hints": [
         "Lue kuvaajasta sidosenergia nukleonia kohti, kun $A = 236$ ja kun $A = 118$.",
         "Kuinka paljon sidosenergia nukleonia kohti kasvaa jakautumisessa? Nukleonien määrä säilyy.",
-        "Sidosenergia nousee noin arvosta $7{,}6\\,\\text{MeV}$ arvoon $8{,}5\\,\\text{MeV}$ nukleonia kohti. Kerro kasvu nukleonien määrällä $236$."
+        "Sidosenergia nukleonia kohti kasvaa noin $7{,}6\\,\\text{MeV}$:sta noin $8{,}5\\,\\text{MeV}$:iin. Kerro kasvu nukleonien määrällä $236$."
       ],
       "mistakes": [
         {
@@ -374,7 +374,7 @@
           "feedback": "Kerroit vain toisen tuotteen $118$ nukleonilla. Molempien tuotteiden nukleonit sitoutuvat tiukemmin, joten kerro kaikkien $236$ nukleonin määrällä."
         }
       ],
-      "solution": "**Annettu:** kuvaaja sidosenergiasta nukleonia kohti $\\tfrac{E_\\text{B}}{A}$ massaluvun $A$ funktiona, ruudukon väli $0{,}1\\,\\text{MeV}$; lähtöydin $A = 236$, tuotteet $A = 118$ ja $A = 118$\n\n**Kysytty:** vapautuva energia $Q$ megaelektronivoltteina\n\n**Periaate:** Nukleonien määrä säilyy, ja vapautuva energia on tuotteiden ja lähtöytimen sidosenergioiden erotus. Kun kaikilla tuotteilla on sama sidosenergia nukleonia kohti, erotus on nukleonien määrä kertaa sidosenergian kasvu nukleonia kohti.\n\n**Kuvaajan lukeminen:** Kohdassa $A = 236$ käyrä on noin arvossa $7{,}6\\,\\text{MeV}$ ja kohdassa $A = 118$ noin arvossa $8{,}5\\,\\text{MeV}$. Lukemat ovat noin $0{,}05\\,\\text{MeV}$:n tarkkuudella.\n\n**Kaava:** $Q = E_\\text{B,loppu} - E_\\text{B,alku} = A\\left(\\tfrac{E_\\text{B}}{A}\\right)_\\text{loppu} - A\\left(\\tfrac{E_\\text{B}}{A}\\right)_\\text{alku}$, josta $Q = A\\left[\\left(\\tfrac{E_\\text{B}}{A}\\right)_\\text{loppu} - \\left(\\tfrac{E_\\text{B}}{A}\\right)_\\text{alku}\\right]$\n\n**Muunnokset:** Ei tarvita: sidosenergiat luetaan megaelektronivoltteina.\n\n**Sijoitus:** $Q = 236 \\cdot (8{,}5\\,\\text{MeV} - 7{,}6\\,\\text{MeV}) = 236 \\cdot 0{,}9\\,\\text{MeV} = 212{,}4\\,\\text{MeV}$\n\n**Vastaus:** noin $210\\,\\text{MeV}$, kaksi merkitsevää numeroa, koska kuvaajasta luettu ero $0{,}9\\,\\text{MeV}$ on epävarma noin $0{,}1\\,\\text{MeV}$:n verran.\n\n**Järkevyys:** Arvio on samaa suuruusluokkaa kuin atomimassoista lasketut fissioenergiat, esimerkiksi $173\\,\\text{MeV}$ ja $185\\,\\text{MeV}$, ja keskimääräinen fissioenergia noin $200\\,\\text{MeV}$."
+      "solution": "**Annettu:** kuvaaja sidosenergiasta nukleonia kohti $\\tfrac{E_\\text{B}}{A}$ massaluvun $A$ funktiona, ruudukon väli $0{,}1\\,\\text{MeV}$; lähtöydin $A = 236$, tuotteet $A = 118$ ja $A = 118$\n\n**Kysytty:** vapautuva energia $Q$ megaelektronivoltteina\n\n**Periaate:** Nukleonien määrä säilyy, ja vapautuva energia on tuotteiden ja lähtöytimen sidosenergioiden erotus. Kun kaikilla tuotteilla on sama sidosenergia nukleonia kohti, erotus on nukleonien määrä kertaa sidosenergian kasvu nukleonia kohti.\n\n**Kuvaajan lukeminen:** Kohdassa $A = 236$ käyrän arvo on noin $7{,}6\\,\\text{MeV}$ ja kohdassa $A = 118$ noin $8{,}5\\,\\text{MeV}$. Lukemat ovat noin $0{,}05\\,\\text{MeV}$:n tarkkuudella.\n\n**Kaava:** $Q = E_\\text{B,loppu} - E_\\text{B,alku} = A\\left(\\tfrac{E_\\text{B}}{A}\\right)_\\text{loppu} - A\\left(\\tfrac{E_\\text{B}}{A}\\right)_\\text{alku}$, josta $Q = A\\left[\\left(\\tfrac{E_\\text{B}}{A}\\right)_\\text{loppu} - \\left(\\tfrac{E_\\text{B}}{A}\\right)_\\text{alku}\\right]$\n\n**Muunnokset:** Ei tarvita: sidosenergiat luetaan megaelektronivoltteina.\n\n**Sijoitus:** $Q = 236 \\cdot (8{,}5\\,\\text{MeV} - 7{,}6\\,\\text{MeV}) = 236 \\cdot 0{,}9\\,\\text{MeV} = 212{,}4\\,\\text{MeV}$\n\n**Vastaus:** noin $210\\,\\text{MeV}$, kaksi merkitsevää numeroa, koska kuvaajasta luettu ero $0{,}9\\,\\text{MeV}$ on epävarma noin $0{,}1\\,\\text{MeV}$:n verran.\n\n**Järkevyys:** Arvio on samaa suuruusluokkaa kuin atomimassoista lasketut fissioenergiat, esimerkiksi $173\\,\\text{MeV}$ ja $185\\,\\text{MeV}$, ja keskimääräinen fissioenergia noin $200\\,\\text{MeV}$."
     },
     {
       "id": "tarkistus-3",

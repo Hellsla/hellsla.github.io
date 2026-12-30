@@ -73,7 +73,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$. $E_5 - E_2 = -\dfrac{13{,}6\,\text{eV}}{25} + \dfrac{13{,}6\,\text{eV}}{4} = 2{,}856\,\text{eV} = 2{,}856 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 4{,}5753 \cdot 10^{-19}\,\text{J}$ ja $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{4{,}5753 \cdot 10^{-19}\,\text{J}} = 4{,}3417 \cdot 10^{-7}\,\text{m} = 434{,}17\,\text{nm}$
 **Vastaus:** $434\,\text{nm}$, kolme merkitsevää numeroa kuten arvossa $13{,}6\,\text{eV}$.
-**Järkevyys:** Siirtymä päättyy tasolle $n = 2$, joten viiva kuuluu Balmerin sarjaan ja on näkyvää valoa. Se on lyhyempi kuin siirtymän $4 \to 2$ viiva $486\,\text{nm}$, koska energiaero on suurempi, ja vedyn spektrissä on sininen viiva juuri kohdassa $434\,\text{nm}$.
+**Järkevyys:** Siirtymä päättyy tasolle $n = 2$, joten viiva kuuluu Balmerin sarjaan ja on näkyvää valoa. Sen aallonpituus on lyhyempi kuin siirtymän $4 \to 2$ viivan aallonpituus $486\,\text{nm}$, koska energiaero on suurempi, ja vedyn spektrissä on sininen viiva juuri kohdassa $434\,\text{nm}$.
 
 ## fy8-3-L2-02
 **Annettu:** aallonpituus $\lambda = 410\,\text{nm}$, alempi taso $n_\text{a} = 2$, $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -95,7 +95,7 @@ E_6 - E_2 &= -0{,}378\,\text{eV} \\
 &+ 3{,}40\,\text{eV} \\
 &= 3{,}02\,\text{eV}
 \end{aligned}
-$$, mikä vastaa aallonpituutta $410\,\text{nm}$. Violetti viiva on Balmerin näkyvistä viivoista lyhin, joten sen ylemmän tason on oltava korkein näistä neljästä.
+$$, mikä vastaa aallonpituutta $410\,\text{nm}$. Violetin viivan aallonpituus on Balmerin sarjan neljän näkyvän viivan aallonpituuksista lyhin, joten sen siirtymän lähtötason on oltava korkein.
 
 ## fy8-3-L2-03
 **Annettu:** kuvitteellisen atomin energiatasokaavio, siirtymä tasolta $E_3$ tasolle $E_2$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -117,7 +117,7 @@ $$. $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{3{,}204 \cdot
 ## fy8-3-L2-04
 **Annettu:** fotonin aallonpituus $\lambda = 80{,}0\,\text{nm}$, vedyn ionisaatioenergia perustilasta $E_\text{ion} = 13{,}6\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** irronneen elektronin liike-energia $E_\text{k}$ elektronivoltteina
-**Periaate:** Energia säilyy. Fotonin energiasta kuluu ionisaatioenergian verran elektronin irrottamiseen, ja loppu jää vapaan elektronin liike-energiaksi. Ionisaatiossa fotonin energian ei tarvitse vastata mitään tasoparin erotusta, kunhan se on vähintään ionisaatioenergia.
+**Periaate:** Energia säilyy. Fotonin energiasta kuluu ionisaatioenergian verran elektronin irrottamiseen, ja loppu jää vapaan elektronin liike-energiaksi. Ionisaatiossa fotonin energian ei tarvitse olla minkään tasoparin erotus, kunhan se on vähintään ionisaatioenergia.
 **Kaava:** $$\begin{aligned} hf &= E_\text{ion} + E_\text{k} \\ c &= f\lambda \\ \frac{hc}{\lambda} &= E_\text{ion} + E_\text{k} \\ E_\text{k} &= \frac{hc}{\lambda} - E_\text{ion} \end{aligned}$$
 **Muunnokset:** $\lambda = 80{,}0 \cdot 10^{-9}\,\text{m}$; fotonin energia muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J}$.
 **Sijoitus:** Tulo $$
@@ -244,11 +244,11 @@ $$, fotoni $413\,\text{nm}$: $3{,}00\,\text{eV}$, fotoni $500\,\text{nm}$: $2{,}
 **Järkevyys:** Absorboituvien fotonien energiat ovat alle ionisaatioenergian $8{,}0\,\text{eV}$, joten atomi jää sidotuksi. Fotoni $300\,\text{nm}$ ($4{,}13\,\text{eV}$) on kahden sallitun erotuksen $3{,}0\,\text{eV}$ ja $5{,}0\,\text{eV}$ välissä, joten se menee atomin läpi.
 
 ## fy8-3-L2-07
-**Annettu:** siirtymä $n = 5 \to n = 1$, $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, oppilaan tulos $340\,\text{eV}$
-**Kysytty:** a) oppilaan virhe, b) fotonin energia $hf$ elektronivoltteina
-**Periaate:** Oppilaan virhe on kaksinkertainen. Väite radan koosta voi pitää paikkansa Bohrin mallissa, jossa säde kasvaa luvun $n^2$ mukaan, mutta fotonin energia ei riipu radan koosta vaan tasojen energioiden erotuksesta, $hf = E_\text{y} - E_\text{a}$. Lisäksi tason energian itseisarvo ei kasva luvun $n^2$ mukaan vaan pienenee: $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$ on negatiivinen ja nousee kohti nollaa, kun $n$ kasvaa.
+**Annettu:** siirtymä $n = 5 \to n = 1$, $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, opiskelijan tulos $340\,\text{eV}$
+**Kysytty:** a) opiskelijan virhe, b) fotonin energia $hf$ elektronivoltteina
+**Periaate:** Opiskelijan virhe on kaksinkertainen. Väite radan koosta voi pitää paikkansa Bohrin mallissa, jossa säde kasvaa luvun $n^2$ mukaan, mutta fotonin energia ei riipu radan koosta vaan tasojen energioiden erotuksesta, $hf = E_\text{y} - E_\text{a}$. Lisäksi tason energian itseisarvo ei kasva luvun $n^2$ mukaan vaan pienenee: $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$ on negatiivinen ja nousee kohti nollaa, kun $n$ kasvaa.
 
-Oppilaan tulos $340\,\text{eV}$ olisi suurempi kuin atomin ionisaatioenergia $13{,}6\,\text{eV}$, mikä on mahdotonta siirtymälle sidotulta tasolta.
+Opiskelijan tulos $340\,\text{eV}$ olisi suurempi kuin atomin ionisaatioenergia $13{,}6\,\text{eV}$, mikä on mahdotonta siirtymälle sidotulta tasolta.
 **Kaava:** $hf = E_5 - E_1$
 **Muunnokset:** Ei tarvita, koska energiat ja vastaus ovat elektronivoltteina.
 **Sijoitus:** $hf = -\dfrac{13{,}6\,\text{eV}}{25} - \left(-13{,}6\,\text{eV}\right) = -0{,}544\,\text{eV} + 13{,}6\,\text{eV} = 13{,}056\,\text{eV}$
@@ -289,9 +289,9 @@ Molemmat ovat Paschenin sarjan infrapunaa. Kasvu $1{,}7$-kertaiseksi syntyisi, j
 ## fy8-3-L2-09
 **Annettu:** NIST:n taulukon vedyn viivoja; $1\,\text{Å} = 0{,}1\,\text{nm}$; $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$. Valinta on sinun: esimerkkinä taulukon näkyvän valon viivat, joiden ilma-aallonpituudet 16. marraskuuta 2026 olivat $6562{,}8518\,\text{Å}$ (punainen) ja $4861{,}3615\,\text{Å}$ (sinivihreä).
 **Kysytty:** a) aallonpituudet $\lambda$ nanometreinä, b) fotonien energiat $E$ elektronivoltteina, c) energiaerot $\Delta E_{3 \to 2}$ ja $\Delta E_{4 \to 2}$ elektronivoltteina, d) viivojen ja siirtymien yhdistäminen sekä viivaspektrin selitys. Laatikkoon tulee $\Delta E_{3 \to 2}$ yksikössä $\text{eV}$.
-**Periaate:** Atomin energia on kvantittunut, ja fotoni syntyy, kun elektroni siirtyy ylemmältä tasolta alemmalle. Energia säilyy, joten fotonin energia on tasojen erotus, $E = E_\text{y} - E_\text{a}$, ja toisaalta $E = \tfrac{hc}{\lambda}$. Näin mitattu aallonpituus ja tasomalli voidaan vertailla samalla energialla.
+**Periaate:** Atomin energia on kvantittunut, ja fotoni syntyy, kun elektroni siirtyy ylemmältä tasolta alemmalle. Energia säilyy, joten fotonin energia on tasojen erotus, $E = E_\text{y} - E_\text{a}$, ja toisaalta $E = \tfrac{hc}{\lambda}$. Näin mitattua aallonpituutta ja tasomallia voidaan verrata toisiinsa energian avulla.
 **Kaava:** $\lambda = \lambda_\text{Å} \cdot 0{,}1\,\tfrac{\text{nm}}{\text{Å}}$, $E = hf$ ja $c = f\lambda$, joten $E = \dfrac{hc}{\lambda}$ ja $\Delta E = E_\text{y} - E_\text{a} = 13{,}6\,\text{eV} \cdot \left(\dfrac{1}{n_\text{a}^2} - \dfrac{1}{n_\text{y}^2}\right)$
-**Muunnokset:** $6562{,}8518\,\text{Å} = 6562{,}8518 \cdot 0{,}1\,\text{nm} = 656{,}3\,\text{nm}$ ja $4861{,}3615\,\text{Å} = 486{,}1\,\text{nm}$. Fotonin energia muunnetaan jouleista elektronivoltteihin jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J/eV}$.
+**Muunnokset:** $6562{,}8518\,\text{Å} = 6562{,}8518 \cdot 0{,}1\,\text{nm} = 656{,}3\,\text{nm}$ ja $4861{,}3615\,\text{Å} = 486{,}1\,\text{nm}$. Fotonin energia muunnetaan jouleista elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J/eV}$.
 **Sijoitus:** Kohta a) on muunnoksissa. Kohta b), punainen viiva:
 
 $$\begin{aligned}
@@ -312,15 +312,15 @@ $$\begin{aligned}
 &= 13{,}6\,\text{eV} \cdot \frac{3}{16} = 2{,}550\,\text{eV}
 \end{aligned}$$
 
-**Kohta d):** Punaisen viivan fotonin energia $1{,}889\,\text{eV}$ vastaa siirtymää $3 \to 2$ ja sinivihreän viivan $2{,}551\,\text{eV}$ siirtymää $4 \to 2$. Mallin mukaan aallonpituudet olisivat $656{,}5\,\text{nm}$ ja $486{,}3\,\text{nm}$, ja ne poikkeavat taulukon arvoista alle $0{,}1\,\%$ ($656{,}3\,\text{nm}$ on ilma-aallonpituus, ja yksinkertainen malli arvolla $13{,}6\,\text{eV}$ ei ole aivan tarkka). Yhteensopivuus pitää siis paikkansa.
+**Kohta d):** Punaisen viivan fotonin energia $1{,}889\,\text{eV}$ vastaa siirtymää $3 \to 2$ ja sinivihreän viivan $2{,}551\,\text{eV}$ siirtymää $4 \to 2$. Mallin mukaan aallonpituudet olisivat $656{,}5\,\text{nm}$ ja $486{,}3\,\text{nm}$, ja ne poikkeavat taulukon arvoista alle $0{,}1\,\%$ ($656{,}3\,\text{nm}$ on ilma-aallonpituus, ja yksinkertainen malli arvolla $13{,}6\,\text{eV}$ ei ole aivan tarkka). Malli sopii siis hyvin yhteen mitattujen arvojen kanssa.
 
-Viivaspektri syntyy, koska atomin energiatasot ovat kvantittuneet: elektroni voi siirtyä vain tasolta toiselle, jolloin fotonin energia on aina jonkin tasoparin erotus. Vain tietyt energiat, siis tietyt aallonpituudet, ovat mahdollisia, eikä spektri ole jatkuva. Jos valitset muut taulukon viivat, esimerkiksi $434{,}0\,\text{nm}$, ne vastaavat siirtymiä $5 \to 2$ ja $6 \to 2$ samalla tavalla.
+Viivaspektri syntyy, koska atomin energiatasot ovat kvantittuneet: elektroni voi siirtyä vain tasolta toiselle, jolloin fotonin energia on aina jonkin tasoparin erotus. Vain tietyt energiat, siis tietyt aallonpituudet, ovat mahdollisia, eikä spektri ole jatkuva. Jos valitsit taulukosta muita viivoja, esimerkiksi viivan $434{,}0\,\text{nm}$, ne yhdistetään siirtymiin $5 \to 2$ ja $6 \to 2$ samalla tavalla.
 **Vastaus:** $\Delta E_{3 \to 2} = 1{,}89\,\text{eV}$, kolme merkitsevää numeroa kuten vakiossa $13{,}6\,\text{eV}$. Mittausviivan energia $1{,}889\,\text{eV}$ on sama, joten vastaus ei riipu siitä, minkä taulukon rinnakkaisarvon valitset.
 **Järkevyys:** Punainen valo on näkyvän alueen pienienergisin pää, ja $1{,}9\,\text{eV}$ on sille oikea suuruusluokka. Arvio pyöreillä luvuilla: $\tfrac{1240\,\text{eV nm}}{656\,\text{nm}} \approx 1{,}89\,\text{eV}$. Energiaero on pienempi kuin ionisaatioenergia $13{,}6\,\text{eV}$, kuten sidottujen tasojen välillä pitää olla, ja siirtymä $4 \to 2$ antaa suuremman energian eli lyhyemmän aallonpituuden kuin $3 \to 2$.
 
 ## fy8-3-L3-04
 **Annettu:** emissioviivat $\lambda = 1876$; $1282$ ja $1094\,\text{nm}$ ($\pm 1\,\text{nm}$), $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, kaikki viivat päättyvät samalle tasolle, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** vähimmäistaajuus $f_\text{ion}$ terahertseinä, jolla fotoni ionisoi atomin siitä tasosta, jolle siirtymät päättyvät
+**Kysytty:** vähimmäistaajuus $f_\text{ion}$ terahertseinä, jolla fotoni ionisoi atomin, jonka elektroni on sillä tasolla, jolle siirtymät päättyvät
 **Periaate:** Jokaisen viivan fotonin energia on lähtö- ja päätetason energioiden erotus, $\tfrac{hc}{\lambda} = E_\text{y} - E_m$, missä $m$ on yhteinen päätetaso. Kokeillaan päätetasoa: ylempi taso on $E_\text{y} = E_m + \tfrac{hc}{\lambda}$, ja siitä saadaan $n_\text{y} = \sqrt{\tfrac{13{,}6\,\text{eV}}{-E_\text{y}}}$, jonka on oltava kokonaisluku. Ionisaatioon tilasta $m$ tarvitaan energia $0 - E_m$, ja fotonin energia on $hf$.
 **Kaava:** $$\begin{aligned} hf &= E_\text{y} - E_m \\ c &= f\lambda \\ \frac{hc}{\lambda} &= E_\text{y} - E_m \\ hf_\text{ion} &= 0 - E_m \\ E_m &= -\frac{13{,}6\,\text{eV}}{m^2} \\ f_\text{ion} &= \frac{13{,}6\,\text{eV}}{m^2 h} \end{aligned}$$
 **Muunnokset:** Fotonien energiat lasketaan jouleina ja muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J}$. Ionisaatioenergia muunnetaan jouleiksi kertomalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J}$ ja lopuksi $1\,\text{THz} = 10^{12}\,\text{Hz}$.
@@ -333,7 +333,7 @@ Viivaspektri syntyy, koska atomin energiatasot ovat kvantittuneet: elektroni voi
 
 Ionisaatioon tilasta $3$ tarvitaan $1{,}5111\,\text{eV} = 1{,}5111 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 2{,}4209 \cdot 10^{-19}\,\text{J}$ ja $f_\text{ion} = \dfrac{2{,}4209 \cdot 10^{-19}\,\text{J}}{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 3{,}653 \cdot 10^{14}\,\text{Hz} = 365{,}3\,\text{THz}$
 **Vastaus:** $366\,\text{THz}$ eli $3{,}66 \cdot 10^{14}\,\text{Hz}$. Kysytään pienintä riittävää taajuutta, joten $365{,}3\,\text{THz}$ pyöristetään ylöspäin: $365\,\text{THz}$ ei vielä riittäisi. Kolme merkitsevää numeroa kuten arvossa $13{,}6\,\text{eV}$; aallonpituuksien epävarmuus $\pm 1\,\text{nm}$ on alle $0{,}1\,\%$. Rajaa vastaa aallonpituus $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, joka on lähi-infrapunaa.
-**Järkevyys:** Raja-aallonpituus $821\,\text{nm}$ on lyhyempi kuin mikään havaituista viivoista ($1094$–$1876\,\text{nm}$), kuten sarjan pitää olla: sarjan lyhin mahdollinen aallonpituus vastaa siirtymää äärettömän korkealta tasolta. Viiva $4 \to 3$ on sarjan pisin ja energialtaan pienin, $0{,}661\,\text{eV}$, joten sekin täsmää.
+**Järkevyys:** Raja-aallonpituus $821\,\text{nm}$ on lyhyempi kuin mikään havaituista viivoista ($1094$–$1876\,\text{nm}$), kuten sarjan rajan pitää olla: sarjan lyhin mahdollinen aallonpituus vastaa siirtymää äärettömän korkealta tasolta. Viiva $4 \to 3$ on sarjan pisin ja energialtaan pienin, $0{,}661\,\text{eV}$, joten sekin täsmää.
 
 ## fy8-3-L3-05
 **Annettu:** viivat $\lambda = 102{,}6$; $121{,}6$; $486{,}1$; $656{,}3$ ja $1875\,\text{nm}$ ($\pm 1\,\text{nm}$), atomit perustilassa, $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -345,7 +345,7 @@ Ionisaatioon tilasta $3$ tarvitaan $1{,}5111\,\text{eV} = 1{,}5111 \cdot 1{,}602
 
 Tasolta $n = 5$ lähtisi viivoja $\lambda = 95{,}0$; $434$; $1282$ tai $4052\,\text{nm}$, mutta taulukossa ei ole yhtäkään, joten atomit eivät virittyneet ylemmäs kuin tasolle $n = 4$. Suora siirtymä $4 \to 1$ lähettää lähteen aallonpituuden $97{,}3\,\text{nm}$, joka suodatettiin pois, joten sitä ei ole taulukossa. Lähteen fotonin energia on $E_4 - E_1 = 13{,}6\,\text{eV} - \dfrac{13{,}6\,\text{eV}}{16} = 12{,}75\,\text{eV} = 12{,}75 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 2{,}0426 \cdot 10^{-18}\,\text{J}$ ja $\lambda_\text{L} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{2{,}0426 \cdot 10^{-18}\,\text{J}} = 9{,}725 \cdot 10^{-8}\,\text{m} = 97{,}25\,\text{nm}$
 **Vastaus:** $97{,}3\,\text{nm}$, kolme merkitsevää numeroa kuten arvossa $13{,}6\,\text{eV}$.
-**Järkevyys:** Lähteen fotonin energia $12{,}75\,\text{eV}$ on pienempi kuin ionisaatioenergia $13{,}6\,\text{eV}$, joten atomit eivät ionisoidu, ja aallonpituus on lyhyempi kuin lyhin havaittu viiva $102{,}6\,\text{nm}$. Kaskadin $4 \to 3 \to 2 \to 1$ fotonien energioiden summa on $$
+**Järkevyys:** Lähteen fotonin energia $12{,}75\,\text{eV}$ on pienempi kuin ionisaatioenergia $13{,}6\,\text{eV}$, joten atomit eivät ionisoidu, ja aallonpituus on lyhyempi kuin lyhin havaittu aallonpituus $102{,}6\,\text{nm}$. Kaskadin $4 \to 3 \to 2 \to 1$ fotonien energioiden summa on $$
 \begin{aligned}
 &0{,}661\,\text{eV} + 1{,}889\,\text{eV} \\
 &+ 10{,}20\,\text{eV} \\

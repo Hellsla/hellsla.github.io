@@ -67,9 +67,9 @@
      "id": "c",
      "kind": "choice",
      "points": 2,
-     "text": "Valkoinen valo kulkee kylmän, harvan kaasun läpi, ja spektrissä näkyy jatkuvan taustan seassa tummia viivoja. Mikä päätelmä on oikein?",
+     "text": "Valkoinen valo kulkee kylmän, harvan kaasun läpi, ja jatkuvassa spektrissä näkyy tummia viivoja. Mikä päätelmä on oikea?",
      "options": [
-      "Kaasu on itse lähettänyt viivojen aallonpituudet, joten ne ovat kaasun emissioviivoja.",
+      "Kaasu on itse lähettänyt valoa viivojen aallonpituuksilla, joten ne ovat kaasun emissioviivoja.",
       "Kaasun atomit absorboivat vain fotoneja, joiden energia vastaa energiatasojen eroa; viivat paljastavat alkuaineen.",
       "Viivojen aallonpituudet riippuvat kaasun tiheydestä mutta eivät siitä, mitä alkuainetta kaasu on.",
       "Valonlähde ei lähetä tummien viivojen kohdalla lainkaan valoa, joten viivat kertovat lähteen koostumuksesta."
@@ -81,7 +81,7 @@
      "id": "d",
      "kind": "choice",
      "points": 2,
-     "text": "Vetyatomin energiatasot ovat $E_n = -13{,}6\\,\\text{eV} / n^2$. Atomi siirtyy ensimmäisessä tapauksessa tasolta $n = 2$ perustilalle $n = 1$ ja toisessa tapauksessa tasolta $n = 3$ tasolle $n = 2$. Kuinka moninkertainen on ensimmäisessä siirtymässä lähtevän fotonin energia toisen siirtymän fotoniin verrattuna?",
+     "text": "Vetyatomin energiatasot ovat $E_n = -13{,}6\\,\\text{eV} / n^2$. Atomi siirtyy ensimmäisessä tapauksessa tasolta $n = 2$ perustilalle $n = 1$ ja toisessa tapauksessa tasolta $n = 3$ tasolle $n = 2$. Kuinka moninkertainen on ensimmäisessä siirtymässä lähtevän fotonin energia toisen siirtymän fotonin energiaan verrattuna?",
      "options": [
       "noin $1{,}0$-kertainen",
       "noin $3{,}0$-kertainen",
@@ -137,7 +137,7 @@
      "id": "h",
      "kind": "choice",
      "points": 2,
-     "text": "Uraani-235-ytimen fissiossa vapautuu energiaa noin $200\\,\\text{MeV}$ ja hiiliatomin palamisessa hiilidioksidiksi noin $4\\,\\text{eV}$. Kuinka monta kertaa suurempi energia vapautuu yhtä fissiota kohti kuin yhtä palavaa hiiliatomia kohti?",
+     "text": "Uraani-235-ytimen fissiossa vapautuu energiaa noin $200\\,\\text{MeV}$ ja hiiliatomin palamisessa hiilidioksidiksi noin $4\\,\\text{eV}$. Kuinka moninkertainen on yhdessä fissiossa vapautuva energia yhden hiiliatomin palamisessa vapautuvaan energiaan verrattuna?",
      "options": [
       "noin $50$",
       "noin $5 \\cdot 10^{4}$",
@@ -153,9 +153,9 @@
      "points": 2,
      "text": "Kudokseen absorboituu sama energia kahdessa tapauksessa: gammasäteilynä ja alfasäteilynä. Absorboitunut annos on molemmissa $1{,}0\\,\\text{mGy}$. Säteilyn painotuskerroin on gammasäteilylle $1$ ja alfasäteilylle $20$. Mikä väite pitää paikkansa?",
      "options": [
-      "Absorboitunut annos on alfasäteilylle $20$ kertaa suurempi, koska alfahiukkanen on raskas ja hidas.",
+      "Alfasäteilyn absorboitunut annos on $20$-kertainen, koska alfahiukkanen on raskas ja hidas.",
       "Ekvivalenttiannokset ovat yhtä suuret, koska kudokseen absorboitui sama energia ja annos on sama.",
-      "Ekvivalenttiannos on gammasäteilylle suurempi, koska gammasäteily läpäisee kudoksen syvemmälle.",
+      "Gammasäteilyn ekvivalenttiannos on suurempi, koska gammasäteily tunkeutuu kudoksessa syvemmälle.",
       "Alfasäteilyn ekvivalenttiannos on $20\\,\\text{mSv}$ ja gammasäteilyn $1{,}0\\,\\text{mSv}$."
      ],
      "correct": 3,
@@ -165,7 +165,7 @@
      "id": "j",
      "kind": "choice",
      "points": 2,
-     "text": "Neutroni hajoaa beeta-miinushajoamisessa protoniksi, elektroniksi ja elektronin antineutriinoksi. Mikä kuvaa tapahtumaa kvarkkitasolla?",
+     "text": "Neutroni hajoaa beeta miinus -hajoamisessa protoniksi, elektroniksi ja elektronin antineutriinoksi. Mikä kuvaa tapahtumaa kvarkkitasolla?",
      "options": [
       "Vahva vuorovaikutus muuttaa neutronin kvarkin $\\text{d}$ kvarkiksi $\\text{u}$, ja syntyy protoni.",
       "Heikko vuorovaikutus muuttaa neutronin kvarkin $\\text{u}$ kvarkiksi $\\text{d}$.",
@@ -295,7 +295,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Tulos on $(6{,}8 \\pm 0{,}6) \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, ja tunnettu arvo kuuluu väliin: mittaus on sopusoinnussa."
+       "detail": "Tulos on $(6{,}8 \\pm 0{,}6) \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, ja tunnettu arvo on tällä välillä: mittaus on sopusoinnussa tunnetun arvon kanssa."
       }
      ]
     },
@@ -315,7 +315,7 @@
        "text": "Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen ja siten $h$:n arvoon.",
        "tag": "experiment",
        "points": 1,
-       "detail": "Suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:ssa. Jos virhe muuttuu värin mukana, se voi muuttaa myös kulmakerrointa."
+       "detail": "Suora leikkaa pystyakselin noin kohdassa $-0{,}1\\,\\text{V}$. Jos virhe muuttuu värin mukana, se voi muuttaa myös kulmakerrointa."
       }
      ]
     }
@@ -337,7 +337,7 @@
    "title": "Lyhytikäisen näytteen hajoaminen",
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia.",
-   "text": "Opiskelija seurasi lyhytikäisen radioaktiivisen näytteen hajoamista Geiger-mittarilla, joka rekisteröi suuren osan näytteen lähettämistä hiukkasista. Hän laski taulukon hetkistä alkaen $30\\,\\text{s}$:n aikana rekisteröityjen pulssien lukumäärän $N$. Taustasäteilyn osuus on merkityksetön.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
+   "text": "Opiskelija seurasi lyhytikäisen radioaktiivisen näytteen hajoamista Geiger-mittarilla, joka rekisteröi suuren osan näytteen lähettämistä hiukkasista. Jokaisesta taulukon hetkestä $t$ alkaen hän laski, kuinka monta pulssia $N$ mittari rekisteröi $30\\,\\text{s}$:n aikana. Taustasäteilyn osuus on merkityksetön.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
    "parts": [
     {
      "id": "a",
@@ -444,7 +444,7 @@
      "id": "d",
      "kind": "calc",
      "points": 3,
-     "text": "Ensimmäinen mittaus $N = 803$ on satunnaismuuttuja, jonka hajonta on likimain $\\sqrt{N}$. Laske sen suhteellinen epävarmuus prosentteina. Vertaa pisteiden poikkeamia käyrästä hajontaan $\\sqrt{N}$ ja selitä, miksi pisteet eivät ole täsmälleen käyrällä, vaikka hajoamislaki pätee.",
+     "text": "Pulssien lukumäärä vaihtelee satunnaisesti, ja sen hajonta on likimain $\\sqrt{N}$. Laske ensimmäisen mittaustuloksen $N = 803$ suhteellinen epävarmuus prosentteina. Vertaa pisteiden poikkeamia käyrästä hajontaan $\\sqrt{N}$ ja selitä, miksi pisteet eivät ole täsmälleen käyrällä, vaikka hajoamislaki pätee.",
      "answer": {
       "value": 3.5,
       "unit": "%",
@@ -487,8 +487,8 @@
    "rasti": true,
    "title": "Deuterium-tritiumfuusio",
    "source": "example",
-   "source_note": "Atomimassat ovat taulukkoarvoja (AME2020, pyöristetty), ja hiilen palamislämpö on likiarvo.",
-   "text": "Tulevaisuuden fuusiovoimalan polttoaineena on suunniteltu käytettävän vedyn isotooppeja deuteriumia ja tritiumia. Reaktio on $\\,{}^{2}_{1}\\text{D} + {}^{3}_{1}\\text{T} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$. Atomimassat: $m({}^{1}\\text{H}) = 1{,}007825\\,\\text{u}$, $m({}^{2}\\text{D}) = 2{,}014102\\,\\text{u}$, $m({}^{3}\\text{T}) = 3{,}016049\\,\\text{u}$, $m({}^{4}\\text{He}) = 4{,}002603\\,\\text{u}$ ja neutronin massa $m_\\text{n} = 1{,}008665\\,\\text{u}$. Kivihiilen palamislämpö on likimain $30\\,\\text{MJ/kg}$.",
+   "source_note": "Atomimassat ovat taulukkoarvoja (AME2020, pyöristetty), ja kivihiilen palamislämpö on likiarvo.",
+   "text": "Tulevaisuuden fuusiovoimaloiden polttoaineeksi on suunniteltu vedyn isotooppeja deuteriumia ja tritiumia. Reaktio on $\\,{}^{2}_{1}\\text{D} + {}^{3}_{1}\\text{T} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$. Atomimassat: $m({}^{1}\\text{H}) = 1{,}007825\\,\\text{u}$, $m({}^{2}\\text{D}) = 2{,}014102\\,\\text{u}$, $m({}^{3}\\text{T}) = 3{,}016049\\,\\text{u}$, $m({}^{4}\\text{He}) = 4{,}002603\\,\\text{u}$ ja neutronin massa $m_\\text{n} = 1{,}008665\\,\\text{u}$. Kivihiilen palamislämpö on likimain $30\\,\\text{MJ/kg}$.",
    "parts": [
     {
      "id": "a",
@@ -522,7 +522,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$E_\\text{s} \\approx 28{,}3\\,\\text{MeV}$ ja $7{,}07\\,\\text{MeV}$ nukleonia kohti; sekä atomimassayksikkö ja $931{,}5\\,\\text{MeV}$ että kilogrammat ja $c^2$ hyväksytään."
+       "detail": "$E_\\text{s} \\approx 28{,}3\\,\\text{MeV}$ ja $7{,}07\\,\\text{MeV}$ nukleonia kohti; laskun voi tehdä joko atomimassayksiköissä ja muunnoksella $931{,}5\\,\\text{MeV}$ tai kilogrammoina ja kertoimella $c^2$."
       }
      ]
     },
@@ -540,7 +540,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$Q = (m_\\text{alku} - m_\\text{loppu})c^2$ atomimassoilla; elektronit ovat molemmin puolin yhtä monta."
+       "detail": "$Q = (m_\\text{alku} - m_\\text{loppu})c^2$ atomimassoilla; elektroneja on molemmin puolin yhtä monta."
       },
       {
        "text": "Laskin lähtöhiukkasten ja tuotteiden massojen summat tai D:n, T:n ja He-4:n sidosenergiat.",
@@ -565,7 +565,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka paljon energiaa vapautuu, kun fuusioituu yksi kilogramma deuterium–tritium-seosta, jossa on yhtä monta deuteriumia ja tritiumia? Vertaa kivihiilen palamislämpöön.",
+     "text": "Kuinka paljon energiaa vapautuu, kun fuusioituu yksi kilogramma deuterium–tritium-seosta, jossa on yhtä monta deuterium- ja tritiumatomia? Vertaa tulosta kivihiilen palamislämpöön.",
      "answer": {
       "value": 337000000000000.0,
       "unit": "J/kg",
@@ -590,7 +590,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Energiaa vapautuu noin $10^{7}$-kertaisesti kivihiileen verrattuna."
+       "detail": "Energiaa vapautuu noin $10^{7}$-kertainen määrä samaan massaan kivihiiltä verrattuna."
       }
      ]
     },
@@ -601,7 +601,7 @@
      "text": "Sidosenergia nukleonia kohti on deuteriumilla $1{,}11\\,\\text{MeV}$ ja tritiumilla $2{,}83\\,\\text{MeV}$. Selitä näiden ja a-kohdassa laskemasi helium-4:n arvon avulla, miksi reaktio vapauttaa energiaa, ja miksi fuusion käynnistäminen vaatii noin sadan miljoonan kelvinin lämpötilan.",
      "criteria": [
       {
-       "text": "Vertasin sidosenergioita nukleonia kohti (helium $7{,}07\\,\\text{MeV}$, deuterium $1{,}11\\,\\text{MeV}$, tritium $2{,}83\\,\\text{MeV}$) ja kirjoitin, että helium on tiukemmin sidottu.",
+       "text": "Vertasin sidosenergioita nukleonia kohti (helium $7{,}07\\,\\text{MeV}$, deuterium $1{,}11\\,\\text{MeV}$, tritium $2{,}83\\,\\text{MeV}$) ja kirjoitin, että helium on tiiviimmin sidottu.",
        "tag": "concept",
        "points": 1
       },
@@ -720,7 +720,7 @@
      },
      "criteria": [
       {
-       "text": "Vertasin fotonin energiaa tason $n = 2$ ionisaatioenergiaan $3{,}4\\,\\text{eV}$ ja kirjoitin, että atomi ionisoituu.",
+       "text": "Vertasin fotonin energiaa energiaan $3{,}4\\,\\text{eV}$, joka tarvitaan tilassa $n = 2$ olevan atomin ionisoimiseen, ja kirjoitin, että atomi ionisoituu.",
        "tag": "concept",
        "points": 1
       },
@@ -782,7 +782,7 @@
    "title": "Lyijysuoja gammalähteelle",
    "source": "example",
    "source_note": "Mittaustulokset ja lähteen annosnopeus on laadittu esimerkiksi; väestön vuosiannosraja on $1\\,\\text{mSv}$ (valtioneuvoston asetus 1034/2018, 14 §).",
-   "text": "Tutkimuslaboratorio asentaa gammalähteen kellarihuoneeseen. Viereisessä huoneessa, $3{,}0\\,\\text{m}$ lähteestä, oleskelee työntekijöitä $2000\\,\\text{h}$ vuodessa; heidän vuosiannoksensa lähteestä ei saa ylittää väestön annosrajaa $1\\,\\text{mSv}$. Lähteen annosnopeus ilman suojaa on $160\\,\\mu\\text{Sv/h}$ etäisyydellä $1{,}0\\,\\text{m}$. Lähde on pieni (pistemäinen), eikä ilma juuri vaimenna säteilyä. Lähteen eteen aiotaan laittaa lyijylevy. Lyijyn vaikutuksen mittaamiseksi lähteen ja Geiger-mittarin väliin asetettiin eripaksuisia lyijylevyjä, ja mittari laski pulssinopeuden $R$, kun jokainen mittaus kesti $100\\,\\text{s}$. Ilman lähdettä mitattiin myös taustapulssinopeus, $0{,}8\\,\\text{s}^{-1}$, samoin $100\\,\\text{s}$:n ajan. Mittaukset:\n\n| $d\\ (\\text{mm})$ | $0$ | $3$ | $6$ | $9$ | $12$ | $18$ | $24$ |\n|---|---|---|---|---|---|---|---|\n| $R\\ (\\text{s}^{-1})$ | $120{,}9$ | $85{,}7$ | $61{,}3$ | $43{,}2$ | $31{,}4$ | $16{,}0$ | $8{,}7$ |",
+   "text": "Tutkimuslaboratorio asentaa gammalähteen kellarihuoneeseen. Viereisessä huoneessa, $3{,}0\\,\\text{m}$ lähteestä, oleskelee työntekijöitä $2000\\,\\text{h}$ vuodessa; heidän vuosiannoksensa lähteestä ei saa ylittää väestön annosrajaa $1\\,\\text{mSv}$. Lähteen annosnopeus ilman suojaa on $160\\,\\mu\\text{Sv/h}$ etäisyydellä $1{,}0\\,\\text{m}$. Lähde on pieni (pistemäinen), eikä ilma juuri vaimenna säteilyä. Lähteen eteen aiotaan laittaa lyijylevy. Lyijyn vaikutuksen mittaamiseksi lähteen ja Geiger-mittarin väliin asetettiin eripaksuisia lyijylevyjä, ja mittarilla mitattiin pulssinopeus $R$. Jokainen mittaus kesti $100\\,\\text{s}$. Ilman lähdettä mitattiin myös taustapulssinopeus, $0{,}8\\,\\text{s}^{-1}$, samoin $100\\,\\text{s}$:n ajan. Mittaukset:\n\n| $d\\ (\\text{mm})$ | $0$ | $3$ | $6$ | $9$ | $12$ | $18$ | $24$ |\n|---|---|---|---|---|---|---|---|\n| $R\\ (\\text{s}^{-1})$ | $120{,}9$ | $85{,}7$ | $61{,}3$ | $43{,}2$ | $31{,}4$ | $16{,}0$ | $8{,}7$ |",
    "parts": [
     {
      "id": "a",
@@ -819,7 +819,7 @@
      "text": "Tutki sopivan kuvaajan avulla, miten nettopulssinopeus riippuu lyijyn paksuudesta.",
      "criteria": [
       {
-       "text": "Valitsin esitystavan, jolla eksponentiaalinen riippuvuus näkyy: $\\ln R$ paksuuden $d$ funktiona tai eksponenttisovite $R(d)$:hen.",
+       "text": "Valitsin esitystavan, jolla eksponentiaalinen riippuvuus näkyy: $\\ln R$ paksuuden $d$ funktiona tai $R$ paksuuden $d$ funktiona ja siihen eksponenttisovite.",
        "tag": "transfer",
        "points": 1
       },
@@ -944,7 +944,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Malli on testattu vain alueella $0$–$24\\,\\text{mm}$ ja olettaa kapean, yhden energian säteilykimpun; tulos $32\\,\\text{mm}$ on ekstrapolointia."
+       "detail": "Malli on testattu vain alueella $0$–$24\\,\\text{mm}$, ja siinä säteilykimppu oletetaan kapeaksi ja fotonien energiat yhtä suuriksi; tulos $32\\,\\text{mm}$ on ekstrapolointia."
       },
       {
        "key": "conclusion",
@@ -974,14 +974,14 @@
    "rasti": true,
    "title": "PET-merkkiaine sairaalan ulkopuolelta",
    "source": "example",
-   "source_note": "Tilanne ja annoskerroin $0{,}019\\,\\text{mSv/MBq}$ on laadittu esimerkiksi; fluori-18:n puoliintumisaika on taulukkoarvo ja suomalaisen keskimääräinen annos on STUK-A263 (2020).",
-   "text": "Sairaalan PET-kuvauksissa käytetään fluori-18-merkkiainetta, jonka puoliintumisaika on $109{,}8\\,\\text{min}$. Merkkiaine valmistetaan syklotronilaitoksessa, ja siitä kuljetetaan sairaalaan; valmistuksen ja injektion välinen aika on yhteensä $4{,}5\\,\\text{h}$, josta kuljetus on $3{,}0\\,\\text{h}$. Potilaan injektioon tarvitaan injektiohetkellä aktiivisuus $280\\,\\text{MBq}$; injektio tapahtuu $4{,}5\\,\\text{h}$ valmistuksen jälkeen. Merkkiaine hajoaa beeta-plus-hajoamisella: ydin lähettää positronin, joka annihiloituu lähellä olevan elektronin kanssa. Arvioidaan, että potilaan efektiivinen annos on $0{,}019\\,\\text{mSv}$ jokaista injisoitua megabecquerelia kohti. Suomalaisen keskimääräinen efektiivinen annos on noin $5{,}9\\,\\text{mSv}$ vuodessa (STUK-A263, 2020). Elektronin massa on $m_\\text{e} = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$.",
+   "source_note": "Tilanne ja annoskerroin $0{,}019\\,\\text{mSv/MBq}$ on laadittu esimerkiksi; fluori-18:n puoliintumisaika on taulukkoarvo ja suomalaisen keskimääräinen annos on julkaisusta STUK-A263 (2020).",
+   "text": "Sairaalan PET-kuvauksissa käytetään fluori-18-merkkiainetta, jonka puoliintumisaika on $109{,}8\\,\\text{min}$. Merkkiaine valmistetaan syklotronilaitoksessa ja kuljetetaan sieltä sairaalaan. Valmistuksesta injektioon kuluu yhteensä $4{,}5\\,\\text{h}$, josta kuljetuksen osuus on $3{,}0\\,\\text{h}$. Injektiohetkellä merkkiaineen aktiivisuuden on oltava $280\\,\\text{MBq}$. Merkkiaine hajoaa beeta plus -hajoamisella: ydin lähettää positronin, joka annihiloituu lähellä olevan elektronin kanssa. Arvioidaan, että potilaan efektiivinen annos on $0{,}019\\,\\text{mSv}$ jokaista injisoitua megabecquerelia kohti. Suomalaisen keskimääräinen efektiivinen annos on noin $5{,}9\\,\\text{mSv}$ vuodessa (STUK-A263, 2020). Elektronin massa on $m_\\text{e} = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$.",
    "parts": [
     {
      "id": "a",
      "kind": "calc",
      "points": 3,
-     "text": "Kuinka suuri osa kuljetuksen alussa olleista fluori-18-ytimistä on jäljellä, kun kuljetuksessa on kulunut $3{,}0\\,\\text{h}$?",
+     "text": "Kuinka suuri osa kuljetuksen alussa olleista fluori-18-ytimistä on jäljellä, kun kuljetus on kestänyt $3{,}0\\,\\text{h}$?",
      "answer": {
       "value": 0.321,
       "unit": "",
@@ -1010,7 +1010,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka suuri aktiivisuus merkkiainetta on valmistettava, jotta injektiohetkellä, $4{,}5\\,\\text{h}$ valmistuksen jälkeen, aktiivisuus on $280\\,\\text{MBq}$?",
+     "text": "Kuinka suuri merkkiaineen aktiivisuuden on oltava valmistushetkellä, jotta se on injektiohetkellä eli $4{,}5\\,\\text{h}$ myöhemmin $280\\,\\text{MBq}$?",
      "answer": {
       "value": 1540,
       "unit": "MBq",
@@ -1113,7 +1113,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Annos on suuri mutta kertaluokaltaan tavallisen vuosiannoksen suuruinen; tutkimus on perusteltu, kun diagnostinen hyöty on suurempi kuin säteilyn haitta."
+       "detail": "Annos on suuri mutta samaa suuruusluokkaa kuin tavallinen vuosiannos; tutkimus on perusteltu, kun diagnostinen hyöty on suurempi kuin säteilyn haitta."
       }
      ]
     },
@@ -1121,7 +1121,7 @@
      "id": "e",
      "kind": "word",
      "points": 4,
-     "text": "Sairaala voisi käyttää fluori-18:n sijasta hiili-11:tä, jonka puoliintumisaika on $20{,}4\\,\\text{min}$. Arvioi, kumpi merkkiaine soveltuu paremmin, kun syklotroni on kolmen tunnin matkan päässä. Perustele laskulla kuljetuksen ($3{,}0\\,\\text{h}$) ja koko valmistus–injektio-ajan ($4{,}5\\,\\text{h}$) avulla. Mainitse myös yksi oletus, jonka teet.",
+     "text": "Sairaala voisi käyttää fluori-18:n sijasta hiili-11:tä, jonka puoliintumisaika on $20{,}4\\,\\text{min}$. Arvioi, kumpi merkkiaine soveltuu paremmin, kun syklotroni on kolmen tunnin matkan päässä. Perustele laskulla sekä kuljetusajan ($3{,}0\\,\\text{h}$) että valmistuksesta injektioon kuluvan ajan ($4{,}5\\,\\text{h}$) avulla. Mainitse myös yksi oletus, jonka teet.",
      "criteria": [
       {
        "text": "Vertasin jäljelle jäävää osuutta $3{,}0\\,\\text{h}$:n kuluttua: fluori-18 noin $0{,}32$ ja hiili-11 noin $0{,}002$.",
@@ -1135,12 +1135,12 @@
        "detail": "Esimerkiksi: merkkiaineiden kemia, valmistus ja hinta ovat samanlaisia tai valmistus ja kuvaus kestävät saman ajan."
       },
       {
-       "text": "Kirjoitin, että fluori-18 sopii kuljetettavaksi ja hiili-11 vain syklotronin viereen.",
+       "text": "Kirjoitin, että fluori-18 sopii kuljetettavaksi mutta hiili-11 vain käytettäväksi syklotronin vieressä.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "Laskin $4{,}5\\,\\text{h}$:n ajalle hiili-11:n jäljellä olevan osuuden tai tarvittavan määrän ja kirjoitin, että hiili-11 ei siksi ole käytännöllinen.",
+       "text": "Laskin $4{,}5\\,\\text{h}$:n ajalle hiili-11:n jäljellä olevan osuuden tai tarvittavan määrän ja kirjoitin, ettei hiili-11 ole siksi käytännöllinen.",
        "tag": "communication",
        "points": 1,
        "detail": "Jäljellä noin $1{,}0 \\cdot 10^{-4}$; valmistettava noin $2{,}7\\,\\text{TBq}$."

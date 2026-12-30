@@ -17,7 +17,7 @@
      "left": [
        {"p": "**Fissio**: raskas ydin jakautuu kahdeksi keskiraskaaksi ytimeksi.", "f": false},
        {"p": "**Fuusio**: kaksi kevyttä ydintä yhtyy raskaammaksi ytimeksi."},
-       {"p": "Energiaa **vapautuu**, kun tuotteiden nukleonit ovat **tiukemmin sidottuja** kuin lähtöaineiden."},
+       {"p": "Energiaa **vapautuu**, kun tuotteiden nukleonit ovat **tiiviimmin sidottuja** kuin lähtöaineiden."},
        {"p": "$\\tfrac{E_\\text{B}}{A}$ on sidosenergia nukleonia kohti."}
      ],
      "right": [{"fig": "kalvo/binding", "crop": "40 0 520 362", "f": false}]},
@@ -62,7 +62,7 @@
     {"type": "tilanne", "id": "reaktori", "title": "Ydinreaktori pidetään kriittisenä", "cols": "c46",
      "left": [
        {"p": "**Hidastin** (kevytvesireaktorissa vesi): hidas neutroni jakaa uraani-235:n paljon todennäköisemmin kuin nopea.", "f": false},
-       {"p": "**Säätösauvat** (esim. booria) absorboivat neutroneja: syvemmälle työnnettyinä $k$ pienenee."},
+       {"p": "**Säätösauvat** (esim. booria) absorboivat neutroneja: kun sauvat työnnetään syvemmälle, $k$ pienenee."},
        {"p": "**Jäähdyte** (sama vesi) kuljettaa lämmön pois."}
      ],
      "right": [{"fig": "kalvo/reaktori", "crop": "20 20 560 360", "f": false}],
@@ -133,7 +133,7 @@
     {"type": "pohdi", "id": "loppu", "title": "Takaisin alkuun: miksi gramma riittää?", "cols": "c46",
      "left": [
        {"p": "Kerro parille: mistä energia on peräisin?", "f": false},
-       {"p": "Tuotteiden nukleonit ovat tiukemmin sidottuja: massa pienenee, ja erotusta vastaava energia vapautuu."},
+       {"p": "Tuotteiden nukleonit ovat tiiviimmin sidottuja: massa pienenee, ja erotusta vastaava energia vapautuu."},
        {"p": "Grammassa uraani-235:tä on $2{,}56 \\cdot 10^{21}$ ydintä. Jos kaikki fissioituvat ja kustakin vapautuu $200\\,\\text{MeV}$, energiaa saadaan noin ${n:miksi-E-GJ:2}\\,\\text{GJ}$."},
        {"p": "Palamisessa muuttuvat elektronien sidokset (**eV**), ydinreaktiossa energiat ovat **miljoonia eV** yhtä reaktiota kohti."}
      ],

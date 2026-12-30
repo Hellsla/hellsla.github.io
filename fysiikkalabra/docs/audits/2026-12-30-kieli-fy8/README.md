@@ -1,7 +1,26 @@
-# FY8: suomenkielisten tekstien kieliluku (jonorivi 121.8, vaihe 1)
+# FY8: suomenkielisten tekstien kieliluku (jonorivi 121.8)
 
-Päivä 2026-12-30, opettajan hyväksyntä B 1190. **Tämä on vain lista: yhtään sisältötiedostoa ei ole muutettu.**
+Päivä 2026-12-30, opettajan hyväksyntä B 1190. Vaihe 1 teki listan, vaihe 2 korjasi tekstit (tulos alla). Taulukoiden ”nyt” tarkoittaa tekstiä ennen korjausta.
 Mitta: `docs/EDITORIAL_QUALITY_STANDARD.md` §9.
+
+## Vaihe 2: mitä tehtiin
+
+| Ryhmä | Rivejä |
+|---|---|
+| Tehty (paino 3–5 kokonaan, painoista 1–2 todelliset virheet, neljä epäselvää ohjetta B 910:n nojalla) | 776 |
+| Ei tehdä: makuasia (paino 1–2) | 186 |
+| Odottaa riviä B 1192 mainissa | 14 |
+| Opettaja päättää (`asia.md`) | 9 |
+| Jaettu tiedosto `lang/fi.json` (`jaetut.json`) | 1 |
+
+- **Koko kurssin valinnat:** *opiskelija* (ei oppilas), *amerikium*, *tiiviimmin sidottu*, otsikko *Selitä ja sovella*, ”Arvo löytyy MAFY-taulukosta *X*.”, ”noin ±4 %:n tarkkuudella”, ”Miten päättelit vastauksesi?”, kriteerit menneessä muodossa.
+- **B 910:** 6.5, 6.6, 11.20 ja 13.44.
+- **Osa ehdotuksista sai toisen sanamuodon** kuin listassa: suomen virkkeen kaavat pidettiin samoina ja samassa järjestyksessä kuin en- ja fi-easy-versioissa, joten kieliversioita ei tarvinnut muuttaa. fi-easy käyttää yhä sanoja *americium* ja *oppilas* sekä otsikkoa *Selitä ja siirrä*.
+- Vastaukset, lukuarvot, id:t, tarkistimen arvot, avaimet ja valintojen järjestys ovat ennallaan.
+
+**Ei tehdä: makuasia (186):** 1.1, 1.12, 1.23, 1.40, 1.41, 1.9, 1.26, 1.30, 1.36, 1.45, 2.1, 2.19, 2.5, 2.6, 2.8, 2.15, 2.30, 2.50, 3.2, 3.4, 3.6, 3.19, 3.20, 3.33, 3.27, 3.34, 3.39, 3.42, 4.2, 4.5, 4.10, 4.11, 4.12, 4.14, 4.17, 4.18, 4.19, 4.20, 4.27, 4.15, 4.26, 4.30, 4.43, 4.44, 5.1, 5.2, 5.4, 5.21, 5.23, 5.24, 5.33, 5.38, 5.42, 5.45, 6.9, 6.11, 7.6, 7.18, 7.19, 7.7, 7.14, 7.15, 7.46, 7.50, 8.3, 8.5, 8.8, 8.14, 8.25, 8.29, 9.10, 9.17, 9.18, 9.30, 9.31, 9.39, 10.3, 10.6, 10.7, 10.9, 10.14, 10.21, 10.24, 10.28, 10.33, 11.4, 11.6, 11.10, 11.14, 11.17, 11.18, 11.22, 12.5, 12.11, 12.13, 12.14, 12.15, 12.16, 12.17, 12.29, 12.31, 12.39, 12.49, 13.1, 13.2, 13.17, 13.3, 13.18, 13.21, 13.33, 13.34, 13.46, 14.20, 14.29, 14.32, 14.33, 14.38, 14.40, 15.2, 15.4, 15.9, 15.10, 15.15, 15.19, 15.20, 15.27, 15.29, 15.36, 15.39, 15.41, 15.42, 15.43, 15.48, 15.50, 15.51, 15.54, 15.55, 16.18, 16.23, 16.25, 16.27, 16.30, 16.33, 16.34, 16.39, 16.42, 16.43, 16.55, 16.57, 16.61, 16.67, 16.68, 16.71, koe.2, koe.4, koe.11, koe.20, koe.23, koe.32, koe.35, koe.38, koe.45, koe.52, koe.82, sovella.8, sovella.9, sovella.14, sovella.18, sovella.22, sovella.23, sovella.35, sovella.25, sovella.27, sovella.38, sovella.46, sovella.54, sovella.56, sovella.71, sovella.73, rutiinit.4, rutiinit.8, rutiinit.41, rutiinit.12, rutiinit.26, rutiinit.27, rutiinit.33.
+
+**Odottaa (14):** 1.2, 1.22, 6.21, 6.22, 6.23, 7.8, 14.17, 16.6, 16.66, koe.73, koe.74, koe.76, sovella.64, sovella.67.
 
 ## Yhteenveto
 

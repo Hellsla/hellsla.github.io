@@ -25,7 +25,7 @@ Alfahiukkanen jättää lyhyelle matkalle tiheän ionisaatiojäljen, kun taas ga
 <figure class="unit-photo"><img src="pics/fy8/radiacode-dosimeter.webp" alt="Musta taskukokoinen säteilymittari vihreällä pohjalla; näytöllä on lukema ja yksikkö CPS."><figcaption>Taskukokoinen säteilymittari, jonka näytöllä on pulssitaajuus $4{,}45$ pulssia sekunnissa. Taustasäteily antaa mittariin pulsseja jatkuvasti, vaikka lähellä ei olisi mitään säteilylähdettä.</figcaption></figure>
 
 ### Mistä suomalaisen säteilyannos tulee
-Säteilyturvakeskuksen (STUK) arvion mukaan suomalainen saa keskimäärin noin $5{,}9\,\text{mSv}$ efektiivisen annoksen vuodessa. Valtaosa tulee luonnosta: noin $5{,}1\,\text{mSv}$ eli noin $85\,\%$. Ydinvoimalaitosten, Tšernobylin laskeuman ja ydinasekokeiden yhteinen osuus on alle $0{,}1\,\text{mSv}$. Taulukossa ja sen alla olevassa pylväskuviossa ovat samat luvut.
+Säteilyturvakeskuksen (STUK) arvion mukaan suomalainen saa keskimäärin noin $5{,}9\,\text{mSv}$:n efektiivisen annoksen vuodessa. Valtaosa tulee luonnosta: noin $5{,}1\,\text{mSv}$ eli noin $85\,\%$. Ydinvoimalaitosten, Tšernobylin laskeuman ja ydinasekokeiden yhteinen osuus on alle $0{,}1\,\text{mSv}$. Taulukossa ja sen alla olevassa pylväskuviossa ovat samat luvut.
 
 | Lähde | Annos vuodessa |
 | --- | --- |
@@ -78,7 +78,7 @@ Radonpitoisuus ilmoitetaan becquereleinä kuutiometrissä: $1\,\tfrac{\text{Bq}}
 <figure class="unit-photo"><img src="pics/fy8/dosimeter-japan.webp" alt="Ulkona metallijalustalla seisova laite, jonka yläosassa on punaiset numeronäytöt ja japaninkielistä tekstiä sekä päällä punainen ja vihreä merkkivalo; taustalla on kivipatsas ja puita."><figcaption>Ulkona oleva säteilyn valvontamittari Japanissa. Suuri näyttö kertoo ohikulkijoille ympäristön annosnopeuden, jotta jokainen voi arvioida, kuinka kauan alueella kannattaa oleskella.</figcaption></figure>
 
 ```pysahdy
-Radon-222:n puoliintumisaika on $3{,}82\,\text{d}$ ja yksi sisäänhengitys on keuhkoissa noin $5\,\text{s}$. Arvioi suuruusluokka osuudelle radonatomeista, jotka hajoavat yhden hengityksen aikana, ja päättele, mistä keuhkojen annos tulee.
+Radon-222:n puoliintumisaika on $3{,}82\,\text{d}$ ja kerralla sisään hengitetty ilma on keuhkoissa noin $5\,\text{s}$. Arvioi, mitä suuruusluokkaa on niiden radonatomien osuus, jotka hajoavat tässä ajassa, ja päättele, mistä keuhkojen annos tulee.
 ---
 $3{,}82\,\text{d} \approx 3{,}3 \cdot 10^{5}\,\text{s}$, joten osuus on suuruusluokkaa $\tfrac{5\,\text{s}}{3{,}3 \cdot 10^{5}\,\text{s}} \approx 10^{-5}$. Lähes kaikki radon hengitetään ulos hajoamatta, joten keuhkojen annos tulee pääosin hengitysteihin jäävistä kiinteistä hajoamistuotteista.
 ```

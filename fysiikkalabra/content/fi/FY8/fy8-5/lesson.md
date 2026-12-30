@@ -1102,7 +1102,7 @@ Kun mittaustulokset merkitään pisteiksi, syntyy elektronipilvi, joka on tihein
   <foreignObject x="438" y="339.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{läpivalaisu}$</div></foreignObject>
 </svg>
 
-Pilvi on tihein ytimen kohdalla, mutta yleisin etäisyys ytimestä ei ole nolla. Ohueen pallokuoreen kauempana ytimestä mahtuu enemmän tilavuutta kuin pieneen palloon aivan ytimen ympärillä, joten $1\text{s}$-elektroni havaitaan useimmin noin $0{,}053\,\text{nm}$:n etäisyydellä. Se on sama kuin Bohrin mallin pienimmän radan säde: Bohrin rata on aaltomallissa yleisin etäisyys, ei elektronin kulkema reitti.
+Pilvi on tihein ytimen kohdalla, mutta yleisin etäisyys ytimestä ei ole nolla. Ohuen pallokuoren tilavuus kauempana ytimestä on suurempi kuin pienen pallon tilavuus aivan ytimen ympärillä, joten $1\text{s}$-elektroni havaitaan useimmin noin $0{,}053\,\text{nm}$:n etäisyydellä. Se on sama kuin Bohrin mallin pienimmän radan säde: Bohrin rata on aaltomallissa yleisin etäisyys, ei elektronin kulkema reitti.
 
 <figure class="unit-photo"><img src="pics/fy8/stm-laboratory.webp" alt="Suuri laboratoriolaite, jonka osat on kääritty alumiinifolioon. Ympärillä on putkia, johtoja ja pumppuja."><figcaption>Tunnelointimikroskooppi laboratoriossa Soulissa. Sen terävä kärki liikkuu aivan näytteen pinnan yläpuolella, ja kärjen ja pinnan välisestä pienestä sähkövirrasta saadaan kuva pinnan yksittäisistä atomeista.</figcaption></figure>
 
@@ -1129,7 +1129,7 @@ elektronia, missä $N_\text{max}$ on elektronien enimmäismäärä ja $n$ kuoren
 ```pysahdy
 Montako elektronia mahtuu enintään $3\text{p}$-alikuorelle?
 ---
-P-alikuorella on kolme orbitaalia, ja kullakin orbitaalilla voi olla enintään kaksi elektronia. Enintään $3 \cdot 2 = 6$ elektronia.
+Tällä p-alikuorella on kolme orbitaalia, ja kullakin orbitaalilla voi olla enintään kaksi elektronia. Enintään $3 \cdot 2 = 6$ elektronia.
 ```
 
 Kun elektroni siirtyy ylemmästä tilasta alempaan, atomi lähettää fotonin, jonka energia on tilojen energioiden erotus (luku *Spektrit paljastavat atomin energiatasot*). Vetyatomissa saman kuoren tiloilla on sama energia, joten esimerkiksi siirtymät $3\text{d} \to 2\text{p}$ ja $3\text{s} \to 2\text{p}$ tuottavat saman spektriviivan.

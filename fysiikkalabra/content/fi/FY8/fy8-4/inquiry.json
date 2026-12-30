@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Fotoni saa liikemäärän $p = \\tfrac{h}{\\lambda}$ ja neljä mallia; kaksoisrakokoe yksittäisillä fotoneilla ja elektroneilla näyttää aalto-hiukkasdualismin ja todennäköisyystulkinnan, ja Comptonin ilmiö todistaa fotonin liikemäärän.",
+  "contribution": "Luvussa esitellään fotonin liikemäärä $p = \\tfrac{h}{\\lambda}$ ja fotonin neljä mallia; kaksoisrakokoe yksittäisillä fotoneilla ja elektroneilla näyttää aalto-hiukkasdualismin ja todennäköisyystulkinnan, ja Comptonin ilmiö todistaa fotonin liikemäärän.",
   "learn": [
     "selittämään, miten kaksoisrakokokeen raitakuvio syntyy yksittäisten fotonien ja elektronien osumista.",
     "kuvaamaan fotonia eri malleilla ja selittämään Comptonin ilmiön fotonin energian ja liikemäärän avulla.",
@@ -31,7 +31,7 @@
           "feedback": "Yhden fotonin energia on $hf$, ja se riippuu vain taajuudesta (luku *Valosähköinen ilmiö ja fotoni*). Sama aallonpituus tarkoittaa samaa fotonin energiaa. Lisääntyvä energia tulee fotonien suuremmasta määrästä."
         },
         {
-          "text": "Fotoneja osuu sekunnissa noin kaksi kertaa enemmän, mutta jokaisen fotonin energia pysyy samana.",
+          "text": "Fotoneja osuu sekunnissa noin kaksi kertaa niin paljon, mutta jokaisen fotonin energia pysyy samana.",
           "correct": true,
           "feedback": "Oikein. Kaksinkertainen intensiteetti tarkoittaa kaksinkertaista fotonien määrää sekunnissa. Fotonin energia $hf$ ei muutu (luku *Valosähköinen ilmiö ja fotoni*). Tällä tunnilla katsotaan, miten fotonit käyttäytyvät, kun niitä on hyvin vähän."
         },
@@ -68,7 +68,7 @@
         {
           "text": "Osuus pienenee lähes nollaan, koska kahden raon aallot heikentävät toisiaan.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: yhden raon kanssa laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), kahden raon kanssa $3$ ($0{,}3\\,\\%$). Kohta $x_0 = 1{,}0\\,\\text{mm}$ on tumma raita: rakojen matkaero on siinä puolikas aallonpituus. Toisen raon avaaminen vähentää osumia, mitä kuulamalli ei selitä."
+          "feedback": "Mallissa käy juuri näin: yhden raon kanssa laskentaväliin osui $43$ fotonia $1000$:sta ($4{,}3\\,\\%$), kahden raon kanssa $3$ ($0{,}3\\,\\%$). Kohta $x_0 = 1{,}0\\,\\text{mm}$ on tumma raita: raoista tulevien aaltojen matkaero on siinä puolikas aallonpituus. Toisen raon avaaminen vähentää osumia, mitä kuulamalli ei selitä."
         }
       ]
     },
@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Lähetä fotoneja tai elektroneja yksi kerrallaan kahden raon läpi ja katso, miten yksittäisistä osumista syntyy kuvio.",
-      "howto": "*Käynnistä* lähettää kvantteja yksi kerrallaan: haalea aalto leviää lähteestä rakojen läpi, ja kvantti havaitaan varjostimella yhtenä pisteenä. *+1000 osumaa* lisää tuhat osumaa kerralla. *Tyhjennä* tyhjentää varjostimen. Valitse *Hiukkaset*, *Raot* (vain vasen, molemmat tai vain oikea) ja *Kulkureitin mittaus*. Kun mittaus on päällä, rakojen vieressä olevista lampuista syttyy se, jonka kautta kvantti kulki. Ylhäällä on laite ylhäältä katsottuna, keskellä varjostin edestä ja alhaalla osumien pylväskuvaaja $0{,}5\\,\\text{mm}$:n väleissä. Liukusäädin siirtää vihreää laskentaväliä $x_0 \\pm 0{,}2\\,\\text{mm}$. Kun vaihdat hiukkasia, rakoja tai mittausta, varjostin tyhjenee. *Nopeus* muuttaa vain animaation tahtia.",
+      "howto": "*Käynnistä* lähettää kvantteja yksi kerrallaan: haalea aalto leviää lähteestä rakojen läpi, ja kvantti havaitaan varjostimella yhtenä pisteenä. *+1000 osumaa* lisää tuhat osumaa kerralla. *Tyhjennä* tyhjentää varjostimen. Valitse *Hiukkaset*, *Raot* (vain vasen, molemmat tai vain oikea) ja *Kulkureitin mittaus*. Kun mittaus on päällä, syttyy lamppu sen raon vieressä, jonka kautta kvantti kulki. Ylhäällä on laite ylhäältä katsottuna, keskellä varjostin edestä ja alhaalla osumien pylväskuvaaja $0{,}5\\,\\text{mm}$:n väleissä. Liukusäädin siirtää vihreää laskentaväliä $x_0 \\pm 0{,}2\\,\\text{mm}$. Kun vaihdat hiukkasia, rakoja tai mittausta, varjostin tyhjenee. *Nopeus* muuttaa vain animaation tahtia.",
       "model": "Osumapaikat arvotaan mallin todennäköisyysjakaumasta, joten luvut ovat mallin arvoja eivätkä mittauksia. Arvonta alkaa jokaisen tyhjennyksen jälkeen samasta kohdasta, joten sama koe antaa aina samat luvut. Fotonien ja elektronien kuviot on piirretty samaan mittakaavaan vertailun helpottamiseksi; todellisissa kokeissa raitaväli on aivan erilainen. Rakojen leveys ja etäisyys on piirretty suurennettuina. Kulkureitin mittaus on ihanteellinen: se kertoo aina oikean raon. Laitteessa on kerrallaan vain yksi kvantti, eikä kvantteja katoa matkalla. Haalea aalto havainnollistaa todennäköisyysaaltoa eikä ole mitattava suure.",
       "calc": "Kun molemmat raot ovat auki eikä reittiä mitata, osumien todennäköisyys kohdassa $x$ on verrannollinen aaltomallin intensiteettiin\n\n$$I(x) \\propto \\cos^2\\!\\left(\\frac{\\pi x}{s}\\right) \\cdot \\left(\\frac{\\sin(\\pi x / a)}{\\pi x / a}\\right)^2$$\n\nmissä raitojen väli on $s = 2{,}0\\,\\text{mm}$ ja yhden raon kuvion ensimmäinen nollakohta on $a = 10\\,\\text{mm}$. Yhdellä raolla tai mitatulla reitillä ensimmäinen tekijä puuttuu, joten raitoja ei ole. Tumma raita on siellä, missä $\\cos^2$-tekijä on nolla: $x = \\pm 1{,}0\\,\\text{mm}, \\pm 3{,}0\\,\\text{mm}, \\ldots$. Osuus on $n : N$, missä $n$ on laskentavälin osumat ja $N$ kaikki osumat. Katkoviiva on odotettu osumamäärä $N$ kertaa välin todennäköisyys."
     },
@@ -294,7 +294,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: kulkeeko jokainen elektroni vain toisen raon kautta, ja mistä raidat tulevat?",
+      "prompt": "Vertaa ennusteitasi arvoihin, jotka kirjasit simulaation kokeissa. Palaa sitten alun kysymykseen: kulkeeko jokainen elektroni vain toisen raon kautta, ja mistä raidat tulevat?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -322,7 +322,7 @@
         {
           "text": "Aallonpituus on sijoitettu nanometreinä eikä metreinä.",
           "correct": true,
-          "feedback": "Oikein. SI-yksiköissä $\\lambda = 520 \\cdot 10^{-9}\\,\\text{m}$, jolloin $$\n\\begin{aligned}\np &= \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}}{520 \\cdot 10^{-9}\\,\\text{m}} \\\\\n&= 1{,}27 \\cdot 10^{-27}\\,\\text{kg}\\cdot\\text{m/s}\n\\end{aligned}\n$$. Opiskelijan tulos on miljardi kertaa liian pieni, ja yksikkö olisi paljastanut virheen: $\\tfrac{\\text{J}\\,\\text{s}}{\\text{nm}}$ ei ole $\\text{kg}\\cdot\\text{m/s}$."
+          "feedback": "Oikein. SI-yksiköissä $\\lambda = 520 \\cdot 10^{-9}\\,\\text{m}$, jolloin $$\n\\begin{aligned}\np &= \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}}{520 \\cdot 10^{-9}\\,\\text{m}} \\\\\n&= 1{,}27 \\cdot 10^{-27}\\,\\text{kg}\\cdot\\text{m/s}\n\\end{aligned}\n$$. Opiskelijan tulos on vain miljardisosa oikeasta, ja yksikkö olisi paljastanut virheen: $\\tfrac{\\text{J}\\,\\text{s}}{\\text{nm}}$ ei ole $\\text{kg}\\cdot\\text{m/s}$."
         },
         {
           "text": "Kaavassa pitää olla myös valon nopeus: $p = \\tfrac{hc}{\\lambda}$.",
@@ -342,12 +342,12 @@
       "hints": [
         "Mikä on voiman ja liikemäärän yhteys? Kuinka paljon yhden fotonin liikemäärä muuttuu, kun se heijastuu suoraan takaisin?",
         "Sekunnissa purjeeseen tulee energia $P = IA$. Kaikkien näiden fotonien liikemäärä yhteensä on $\\tfrac{P}{c}$, koska jokaisella fotonilla $p = \\tfrac{E}{c}$.",
-        "Heijastuksessa liikemäärä muuttuu kaksinkertaisesti: $F = \\dfrac{2IA}{c} = \\dfrac{2 \\cdot 1361 \\cdot 32}{2{,}998 \\cdot 10^8}\\,\\text{N}$."
+        "Heijastuksessa liikemäärän muutos on kaksi kertaa niin suuri kuin fotonien liikemäärä: $F = \\dfrac{2IA}{c} = \\dfrac{2 \\cdot 1361 \\cdot 32}{2{,}998 \\cdot 10^8}\\,\\text{N}$."
       ],
       "mistakes": [
         {
           "value": 145.3,
-          "feedback": "Tämä olisi voima, jos purje imisi valon. Heijastuessa fotonin liikemäärä kääntyy vastakkaiseksi, joten liikemäärän muutos ja voima ovat kaksinkertaiset."
+          "feedback": "Tämä olisi voima, jos purje absorboisi valon. Heijastuessa fotonin liikemäärä kääntyy vastakkaiseksi, joten liikemäärän muutos ja voima ovat kaksinkertaiset."
         },
         {
           "value": 9.08,
@@ -358,7 +358,7 @@
           "feedback": "Laskusi on oikein, mutta vastaus on newtoneina. Muunna mikronewtoneiksi: $1\\,\\text{N} = 10^6\\,\\mu\\text{N}$."
         }
       ],
-      "solution": "**Annettu:** auringonvalon intensiteetti $I = 1361\\,\\tfrac{\\text{W}}{\\text{m}^2}$, purjeen pinta-ala $A = 32\\,\\text{m}^2$, valo heijastuu kohtisuoraan takaisin; $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$\n\n**Kysytty:** valon purjeeseen kohdistama voima $F$ mikronewtoneina\n\n**Periaate:** Voima on liikemäärän muutos aikayksikössä. Jokaisen fotonin liikemäärä on $p = \\tfrac{E}{c}$. Kun fotoni heijastuu suoraan takaisin, sen liikemäärä muuttuu arvosta $p$ arvoon $-p$, joten purje saa liikemäärän $2p$. Sekunnissa purjeeseen tulee energia $P = IA$, joten fotonien liikemäärää tulee sekunnissa $\\tfrac{P}{c}$.\n\n**Kaava:** $F = \\dfrac{\\Delta p}{\\Delta t} = 2 \\cdot \\dfrac{P}{c}$, missä $P = IA$, joten $F = \\dfrac{2IA}{c}$\n\n**Muunnokset:** $\\tfrac{\\text{W}}{\\text{m}^2} \\cdot \\text{m}^2 = \\text{W} = \\tfrac{\\text{J}}{\\text{s}}$ ja $\\tfrac{\\text{J/s}}{\\text{m/s}} = \\tfrac{\\text{J}}{\\text{m}} = \\text{N}$. Lopuksi $1\\,\\text{N} = 10^6\\,\\mu\\text{N}$.\n\n**Sijoitus:** $F = \\dfrac{2 \\cdot 1361\\,\\tfrac{\\text{W}}{\\text{m}^2} \\cdot 32\\,\\text{m}^2}{2{,}998 \\cdot 10^8\\,\\text{m/s}} = \\dfrac{87\\,104\\,\\text{W}}{2{,}998 \\cdot 10^8\\,\\text{m/s}} = 2{,}905 \\cdot 10^{-4}\\,\\text{N} = 290{,}5\\,\\mu\\text{N}$\n\n**Vastaus:** $2{,}9 \\cdot 10^2\\,\\mu\\text{N}$, kaksi merkitsevää numeroa kuten pinta-alassa $32\\,\\text{m}^2$.\n\n**Järkevyys:** Voima on noin $0{,}3\\,\\text{mN}$, suunnilleen $30\\,\\text{mg}$:n kappaleen, esimerkiksi riisinjyvän, paino. Se on pieni, mutta tyhjiössä se vaikuttaa jatkuvasti, joten kevyt luotain kiihtyy kuukausien aikana suureen nopeuteen. Jos purje imisi valon, voima olisi puolet, $145\\,\\mu\\text{N}$."
+      "solution": "**Annettu:** auringonvalon intensiteetti $I = 1361\\,\\tfrac{\\text{W}}{\\text{m}^2}$, purjeen pinta-ala $A = 32\\,\\text{m}^2$, valo heijastuu kohtisuoraan takaisin; $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$\n\n**Kysytty:** valon purjeeseen kohdistama voima $F$ mikronewtoneina\n\n**Periaate:** Voima on liikemäärän muutos aikayksikössä. Jokaisen fotonin liikemäärä on $p = \\tfrac{E}{c}$. Kun fotoni heijastuu suoraan takaisin, sen liikemäärä muuttuu arvosta $p$ arvoon $-p$, joten purje saa liikemäärän $2p$. Sekunnissa purjeeseen tulee energia $P = IA$, joten fotonien liikemäärää tulee sekunnissa $\\tfrac{P}{c}$.\n\n**Kaava:** $F = \\dfrac{\\Delta p}{\\Delta t} = 2 \\cdot \\dfrac{P}{c}$, missä $P = IA$, joten $F = \\dfrac{2IA}{c}$\n\n**Muunnokset:** $\\tfrac{\\text{W}}{\\text{m}^2} \\cdot \\text{m}^2 = \\text{W} = \\tfrac{\\text{J}}{\\text{s}}$ ja $\\tfrac{\\text{J/s}}{\\text{m/s}} = \\tfrac{\\text{J}}{\\text{m}} = \\text{N}$. Lopuksi $1\\,\\text{N} = 10^6\\,\\mu\\text{N}$.\n\n**Sijoitus:** $F = \\dfrac{2 \\cdot 1361\\,\\tfrac{\\text{W}}{\\text{m}^2} \\cdot 32\\,\\text{m}^2}{2{,}998 \\cdot 10^8\\,\\text{m/s}} = \\dfrac{87\\,104\\,\\text{W}}{2{,}998 \\cdot 10^8\\,\\text{m/s}} = 2{,}905 \\cdot 10^{-4}\\,\\text{N} = 290{,}5\\,\\mu\\text{N}$\n\n**Vastaus:** $2{,}9 \\cdot 10^2\\,\\mu\\text{N}$, kaksi merkitsevää numeroa kuten pinta-alassa $32\\,\\text{m}^2$.\n\n**Järkevyys:** Voima on noin $0{,}3\\,\\text{mN}$, suunnilleen $30\\,\\text{mg}$:n kappaleen, esimerkiksi riisinjyvän, paino. Se on pieni, mutta tyhjiössä se vaikuttaa jatkuvasti, joten kevyt luotain kiihtyy kuukausien aikana suureen nopeuteen. Jos purje absorboisi valon, voima olisi puolet, $145\\,\\mu\\text{N}$."
     },
     {
       "id": "harjoitukset",

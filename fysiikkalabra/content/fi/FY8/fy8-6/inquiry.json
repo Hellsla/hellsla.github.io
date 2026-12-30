@@ -85,18 +85,18 @@
         {
           "text": "Virta kasvaa tasaisesti ja suoraan verrannollisena jännitteeseen nollasta alkaen, kuten vastuksessa.",
           "figure": "fy8-6/opt-suora",
-          "feedback": "Mallissa käy toisin: jännitteellä $1{,}50\\,\\text{V}$ virta on käytännössä nolla ja vielä $1{,}80\\,\\text{V}$:ssä vain $0{,}19\\,\\text{mA}$. Vasta noin $1{,}9\\,\\text{V}$:n yläpuolella virta kasvaa, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti. LED ei noudata Ohmin lakia."
+          "feedback": "Mallissa käy toisin: jännitteellä $1{,}50\\,\\text{V}$ virta on käytännössä nolla ja vielä jännitteellä $1{,}80\\,\\text{V}$ vain $0{,}19\\,\\text{mA}$. Vasta noin $1{,}9\\,\\text{V}$:n yläpuolella virta kasvaa, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti. LED ei noudata Ohmin lakia."
         },
         {
           "text": "Virta on lähes nolla tiettyyn jännitteeseen asti ja kasvaa sitten jyrkästi ja lähes suoraviivaisesti.",
           "figure": "fy8-6/opt-kynnys",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: välillä $1{,}50$–$1{,}80\\,\\text{V}$ virta on alle $0{,}2\\,\\text{mA}$, mutta $2{,}00\\,\\text{V}$:ssä se on $6{,}7\\,\\text{mA}$ ja $2{,}40\\,\\text{V}$:ssä $28{,}9\\,\\text{mA}$. Energian säilymisen vuoksi elektronin on saatava vähintään likimain fotonin energia, ennen kuin LED säteilee selvästi."
+          "feedback": "Mallissa käy juuri näin: välillä $1{,}50$–$1{,}80\\,\\text{V}$ virta on alle $0{,}2\\,\\text{mA}$, mutta jännitteellä $2{,}00\\,\\text{V}$ se on $6{,}7\\,\\text{mA}$ ja jännitteellä $2{,}40\\,\\text{V}$ jo $28{,}9\\,\\text{mA}$. Energian säilymisen vuoksi elektronin on saatava vähintään likimain fotonin energia, ennen kuin LED säteilee selvästi."
         },
         {
           "text": "Virta kasvaa, kunnes LED syttyy, ja pysyy sen jälkeen samana, vaikka jännitettä nostetaan edelleen.",
           "figure": "fy8-6/opt-tasanne",
-          "feedback": "Mallissa käy toisin: syttymisen jälkeen virta kasvaa edelleen, $6{,}7\\,\\text{mA}$:sta $2{,}00\\,\\text{V}$:ssä $28{,}9\\,\\text{mA}$:iin $2{,}40\\,\\text{V}$:ssä, ja LED kirkastuu. Jokainen elektroni synnyttää enintään yhden fotonin, joten suurempi virta tarkoittaa useampia fotoneja."
+          "feedback": "Mallissa käy toisin: syttymisen jälkeen virta kasvaa edelleen: jännitteellä $2{,}00\\,\\text{V}$ se on $6{,}7\\,\\text{mA}$ ja jännitteellä $2{,}40\\,\\text{V}$ jo $28{,}9\\,\\text{mA}$, ja LED kirkastuu. Jokainen elektroni synnyttää enintään yhden fotonin, joten suurempi virta tarkoittaa useampia fotoneja."
         },
         {
           "text": "Virta kasvaa koko ajan mutta yhä hitaammin, kuten hehkulampussa.",
@@ -119,7 +119,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: sama jännite, kuusi LEDiä",
-      "intro": "Testaa ennuste 1. Jännite on lukittu arvoon $2{,}20\\,\\text{V}$; vaihda vain LEDiä. Kirjaa virta jokaisella kuudella LEDillä, ainakin viidellä. Mitkä LEDit syttyvät, ja mikä on niiden järjestys?",
+      "intro": "Testaa ennuste 1. Jännite on lukittu arvoon $2{,}20\\,\\text{V}$; vaihda vain LEDiä. Kirjaa virta mieluiten kaikilla kuudella LEDillä, mutta ainakin viidellä. Mitkä LEDit syttyvät, ja missä järjestyksessä ne ovat virran suuruuden mukaan?",
       "initial": {
         "lambda": 630,
         "U": 2.2
@@ -202,12 +202,12 @@
         "hints": [
           "Kynnysjännite on jännite, jossa kuvaajan suoran osan jatke leikkaa jänniteakselin eli kohdan $I = 0$.",
           "Suoralla osalla virta kasvaa noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:n lisäystä kohti, eli kulmakerroin on noin $55\\,\\tfrac{\\text{mA}}{\\text{V}}$.",
-          "Jännitteellä $2{,}40\\,\\text{V}$ virta on $28{,}9\\,\\text{mA}$. Suoran mukaan virta laskee nollaan, kun jännitettä pienennetään $28{,}9\\,\\text{mA} : 55{,}5\\,\\tfrac{\\text{mA}}{\\text{V}}$."
+          "Jännitteellä $2{,}40\\,\\text{V}$ virta on $28{,}9\\,\\text{mA}$. Suoran mukaan virta laskee nollaan, kun jännitettä pienennetään määrällä $28{,}9\\,\\text{mA} : 55{,}5\\,\\tfrac{\\text{mA}}{\\text{V}}$."
         ],
         "mistakes": [
           {
             "value": 1.7,
-            "feedback": "Luit jännitteen, jolla virtaa alkaa ensimmäisen kerran näkyä. Se riippuu siitä, kuinka pieniä virtoja mittari erottaa. Kynnysjännite saadaan jatkamalla kuvaajan *suora osa* jänniteakselille."
+            "feedback": "Luit jännitteen, jolla mittari näyttää ensimmäisen kerran virtaa. Se riippuu siitä, kuinka pieniä virtoja mittari erottaa. Kynnysjännite saadaan jatkamalla kuvaajan *suora osa* jänniteakselille."
           }
         ],
         "solution": "**Annettu:** punaisen LEDin mallin lukemat taulukosta: $2{,}00\\,\\text{V}$: $6{,}73\\,\\text{mA}$; $2{,}10\\,\\text{V}$: $12{,}23\\,\\text{mA}$; $2{,}20\\,\\text{V}$: $17{,}78\\,\\text{mA}$; $2{,}30\\,\\text{V}$: $23{,}33\\,\\text{mA}$; $2{,}40\\,\\text{V}$: $28{,}89\\,\\text{mA}$; jännitteillä $1{,}90\\,\\text{V}$ ja sen alle virta on alle $2\\,\\text{mA}$\n\n**Kysytty:** kynnysjännite $U_\\text{k}$ voltteina\n\n**Periaate:** Kynnysjännitteen yläpuolella LEDin virta kasvaa lähes suoraviivaisesti. Kynnysjännite määritellään jännitteeksi, jossa tämän suoran osan jatke leikkaa jänniteakselin ($I = 0$). Kaarevan alkuosan pisteet eivät kuulu suoraan, joten ne jätetään sovituksesta pois.\n\n**Kuvaajan lukeminen:** Pisteet välillä $2{,}00$–$2{,}40\\,\\text{V}$ ovat suoralla, ja pisteet $1{,}90\\,\\text{V}$:n alapuolella kaartuvat kohti nollaa. Suoralta valitaan kaksi kaukana toisistaan olevaa pistettä, $(2{,}10\\,\\text{V};\\ 12{,}23\\,\\text{mA})$ ja $(2{,}40\\,\\text{V};\\ 28{,}89\\,\\text{mA})$.\n\n**Kaava:** kulmakerroin $k = \\dfrac{I_2 - I_1}{U_2 - U_1}$ ja suora $I = k\\,(U - U_\\text{k})$; kohdassa $I = I_2$ saadaan $U_\\text{k} = U_2 - \\dfrac{I_2}{k}$\n\n**Muunnokset:** Ei tarvita: milliampeerit supistuvat, kun virta jaetaan kulmakertoimella yksikössä $\\tfrac{\\text{mA}}{\\text{V}}$.\n\n**Sijoitus:** $k = \\dfrac{28{,}89\\,\\text{mA} - 12{,}23\\,\\text{mA}}{2{,}40\\,\\text{V} - 2{,}10\\,\\text{V}} = 55{,}53\\,\\tfrac{\\text{mA}}{\\text{V}}$, joten $U_\\text{k} = 2{,}40\\,\\text{V} - \\dfrac{28{,}89\\,\\text{mA}}{55{,}53\\,\\text{mA/V}} = 2{,}40\\,\\text{V} - 0{,}520\\,\\text{V} = 1{,}880\\,\\text{V}$\n\n**Vastaus:** $1{,}88\\,\\text{V}$, sadasosavoltin tarkkuudella kuten jännitteen lukemat.\n\n**Järkevyys:** Punaisen valon fotonin energia on $$\n\\begin{aligned}\n&1240\\,\\text{eV}\\,\\text{nm} : 630\\,\\text{nm} \\\\\n&\\approx 1{,}97\\,\\text{eV}\n\\end{aligned}\n$$, joten kynnysjännitteen pitää olla lähellä $1{,}97\\,\\text{V}$. Saatu arvo on noin $0{,}1\\,\\text{V}$ pienempi, kuten oikeillakin LEDeillä. Taulukossa virta on myös lähes nolla juuri tämän jännitteen alapuolella."
@@ -222,7 +222,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: missä järjestyksessä LEDit syttyivät samalla jännitteellä? Miten punaisen LEDin virta muuttui jännitteen kasvaessa? Selitä fotonin energian avulla, miksi lyhyemmän aallonpituuden LED tarvitsee suuremman jännitteen.",
+      "prompt": "Kirjoita taulukoidesi perusteella: mitkä LEDit syttyivät samalla jännitteellä, ja missä järjestyksessä ne ovat virran suuruuden mukaan? Miten punaisen LEDin virta muuttui jännitteen kasvaessa? Selitä fotonin energian avulla, miksi lyhyemmän aallonpituuden LED tarvitsee suuremman jännitteen.",
       "model": "Jännitteellä $2{,}20\\,\\text{V}$ punaisen LEDin virta oli $17{,}8\\,\\text{mA}$, oranssin $13{,}9\\,\\text{mA}$, keltaisen $11{,}1\\,\\text{mA}$ ja vihreän vain $0{,}11\\,\\text{mA}$; sininen ja violetti eivät johtaneet lainkaan. Mitä lyhyempi aallonpituus, sitä suurempi jännite tarvittiin. Punaisen LEDin virta oli lähes nolla noin $1{,}9\\,\\text{V}$:iin asti ja kasvoi sitten suoraviivaisesti, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti. Suoran osan jatke leikkasi jänniteakselin noin $1{,}88\\,\\text{V}$:n kohdalla: se on punaisen LEDin kynnysjännite. Selitys: jännite $U$ antaa elektronille energian $eU$, ja elektroni synnyttää fotonin vasta, kun tämä energia on likimain fotonin energia $hf$. Lyhyemmän aallonpituuden fotonin energia on suurempi, joten kynnysjännitekin on suurempi. Arvot ovat mallin laskemia.",
       "criteria": [
         "Kerroin, että samalla jännitteellä punainen LED johti eniten ja sininen ja violetti eivät lainkaan, ja annoin taulukosta luvut.",
@@ -413,7 +413,7 @@
         "Perustelen, että sinisen valon fotonin energia on suurempi kuin punaisen, koska sen aallonpituus on lyhyempi ($E = \\tfrac{hc}{\\lambda}$).",
         "Päättelen, että LED syttyy, kun $eU_\\text{k} \\approx hf$, joten sinisen LEDin kynnysjännite on suurempi."
       ],
-      "model": "LEDissä elektroni putoaa johtavuusvyöstä valenssivyön aukkoon ja synnyttää yhden fotonin, jonka energia on likimain puolijohteen energia-aukon $E_\\text{g}$ suuruinen. Jännite $U$ antaa jokaiselle LEDin läpi kulkevalle elektronille energian $eU$, joten fotoneja syntyy runsaasti vasta, kun $eU$ on likimain fotonin energia $hf$. Sinisen valon aallonpituus on lyhyempi kuin punaisen, joten sen fotonin energia $\\tfrac{hc}{\\lambda}$ on suurempi: noin $2{,}6\\,\\text{eV}$ punaisen noin $2{,}0\\,\\text{eV}$:n sijaan. Sinisen LEDin puolijohteen energia-aukko on siksi suurempi, ja sen kynnysjännite on noin $2{,}5\\,\\text{V}$, kun punaisen on noin $1{,}9\\,\\text{V}$."
+      "model": "LEDissä elektroni putoaa johtavuusvyöstä valenssivyön aukkoon ja synnyttää yhden fotonin, jonka energia on likimain puolijohteen energia-aukon $E_\\text{g}$ suuruinen. Jännite $U$ antaa jokaiselle LEDin läpi kulkevalle elektronille energian $eU$, joten fotoneja syntyy runsaasti vasta, kun $eU$ on likimain fotonin energia $hf$. Sinisen valon aallonpituus on lyhyempi kuin punaisen, joten sen fotonin energia $\\tfrac{hc}{\\lambda}$ on suurempi: noin $2{,}6\\,\\text{eV}$, kun punaisen valon fotonin energia on noin $2{,}0\\,\\text{eV}$. Sinisen LEDin puolijohteen energia-aukko on siksi suurempi, ja sen kynnysjännite on noin $2{,}5\\,\\text{V}$, kun punaisen on noin $1{,}9\\,\\text{V}$."
     },
     {
       "id": "lahtolippu",

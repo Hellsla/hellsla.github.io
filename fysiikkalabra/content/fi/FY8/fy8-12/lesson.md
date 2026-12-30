@@ -83,9 +83,9 @@ Säteilyn lajit (luku *Atomiydin ja radioaktiivinen hajoaminen*) eroavat siinä,
 <figure class="unit-photo"><img src="pics/fy8/hfir-refueling.webp" alt="Ylhäältä kuvattu syvä vesiallas sinisessä valossa; pohjalla on pyöreä reaktorisydän, josta loistaa kirkas sininen hohde, ja ympärillä on pyöreitä kansia."><figcaption>Tutkimusreaktorin sydän vesialtaan pohjalla polttoaineen vaihdon aikana. Sininen hohde on Tšerenkovin säteilyä: varatut hiukkaset, enimmäkseen elektronit, kulkevat vedessä nopeammin kuin valo vedessä. Paksu vesikerros vaimentaa säteilyä, joten altaan reunalla voi työskennellä.</figcaption></figure>
 
 ```pysahdy
-Alfa- ja beetahiukkasen liike-energia on molemmilla $4{,}0\,\text{MeV}$ ja ne pysähtyvät ilmaan; oleta molemmille sama $W \approx 34\,\text{eV}$. Vertaa niiden tuottamia ionipareja ensin yhteensä ja sitten yhden sentin matkalla.
+Alfahiukkasella ja beetahiukkasella on kummallakin liike-energiaa $4{,}0\,\text{MeV}$, ja ne pysähtyvät ilmaan. Oleta, että $W \approx 34\,\text{eV}$ on kummallekin sama. Vertaa niiden tuottamia ionipareja ensin yhteensä ja sitten yhden sentin matkalla.
 ---
-Kumpikin tuottaa $\tfrac{4{,}0 \cdot 10^{6}\,\text{eV}}{34\,\text{eV}} \approx 1{,}2 \cdot 10^{5}$ ionipareja, koska $n_\text{i} = E/W$ riippuu vain energiasta. Beeta kulkee metrejä ja alfa muutaman senttimetrin, joten beeta tuottaa senttimetrin matkalla paljon vähemmän ionipareja.
+Kumpikin tuottaa $\tfrac{4{,}0 \cdot 10^{6}\,\text{eV}}{34\,\text{eV}} \approx 1{,}2 \cdot 10^{5}$ ioniparia, koska $n_\text{i} = E/W$ riippuu vain energiasta. Beeta kulkee metrejä ja alfa muutaman senttimetrin, joten beeta tuottaa senttimetrin matkalla paljon vähemmän ionipareja.
 ```
 
 ### Läpäisykyky
@@ -115,7 +115,7 @@ Gammasäteilyllä ei ole kantamaa: jokainen kerros vaimentaa siitä saman osuude
 </svg>
 
 ### Säteilyn havaitseminen Geigerin ja Müllerin putkella
-Ihminen ei aisti ionisoivaa säteilyä, joten se havaitaan mittalaitteella. Tavallisin on **Geiger–Müller-putki** eli GM-putki. Se on jalokaasulla täytetty metallilieriö, jonka keskellä on ohut lanka. Langan ja seinän välillä on noin $500\,\text{V}$:n jännite, lanka positiivisena. Kun ionisoiva hiukkanen kulkee kaasun läpi, se irrottaa elektronin. Sähkökenttä kiihdyttää elektronia kohti lankaa niin, että se irrottaa uusia elektroneja, ja langan lähelle syntyy **elektronivyöry**. Vyöry näkyy virtapulssina, jonka laskuri laskee tai kaiutin naksauttaa. Putken toisessa päässä on ohut ikkuna, jonka läpi myös alfahiukkaset pääsevät kaasuun.
+Ihminen ei aisti ionisoivaa säteilyä, joten se havaitaan mittalaitteella. Tavallisin on **Geiger–Müller-putki** eli GM-putki. Se on jalokaasulla täytetty metallilieriö, jonka keskellä on ohut lanka. Langan ja seinän välillä on noin $500\,\text{V}$:n jännite, lanka positiivisena. Kun ionisoiva hiukkanen kulkee kaasun läpi, se irrottaa elektronin. Sähkökenttä kiihdyttää elektronia kohti lankaa niin, että se irrottaa uusia elektroneja, ja langan lähelle syntyy **elektronivyöry**. Vyöry näkyy virtapulssina, jonka laskuri laskee ja josta kaiutin naksahtaa. Putken toisessa päässä on ohut ikkuna, jonka läpi myös alfahiukkaset pääsevät kaasuun.
 
 <svg data-fig="gm" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa: Geigerin ja Müllerin putki pitkittäin leikattuna. Putki on metallinen lieriö, joka on täytetty jalokaasulla. Vasemmassa päässä on ohut ikkuna, ja keskellä kulkee ohut metallilanka. Lanka on positiivisessa ja seinä negatiivisessa jännitteessä, noin 500 volttia. Sininen beetahiukkanen tulee ikkunan läpi ja irrottaa kaasuatomista elektronin. Elektroni kiihtyy kohti lankaa ja irrottaa matkalla uusia elektroneja, joten langan lähelle syntyy elektronivyöry. Vyöry näkyy virtapulssina, jonka laskuri laskee." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-12-gm.webp" x="-2.5" y="0" width="603" height="351.8" preserveAspectRatio="none"/>
@@ -228,7 +228,7 @@ $6{,}0\,\text{cm}$ on kolme puoliintumispaksuutta: $\tfrac{I}{I_0} = \left(\tfra
 ```
 
 ### Puoliintumispaksuus riippuu aineesta ja energiasta
-Puoliintumispaksuus riippuu aineen tiheydestä, koostumuksesta ja säteilyn energiasta. Lyijy vaimentaa monilla energia-alueilla gammasäteilyä tehokkaasti suuren tiheytensä ja järjestyslukunsa vuoksi: sama vaimennus vaatii betonia noin seitsemän kertaa paksumman kerroksen. Gammasäteilyn läpäisykyky riippuu fotonien energiasta ja väliaineesta. Energian kasvaessa eri vuorovaikutusmekanismien merkitys muuttuu, joten läpäisykyky ei kasva kaikilla energia-alueilla. Taulukon arvot koskevat cesium-137:n $662\,\text{keV}$:n gammasäteilyä.
+Puoliintumispaksuus riippuu aineen tiheydestä, koostumuksesta ja säteilyn energiasta. Lyijy vaimentaa monilla energia-alueilla gammasäteilyä tehokkaasti suuren tiheytensä ja järjestyslukunsa vuoksi: samaan vaimennukseen tarvitaan betonikerros, joka on noin seitsemän kertaa niin paksu. Gammasäteilyn läpäisykyky riippuu fotonien energiasta ja väliaineesta. Energian kasvaessa eri vuorovaikutusmekanismien merkitys muuttuu, joten läpäisykyky ei kasva kaikilla energia-alueilla. Taulukon arvot koskevat cesium-137:n $662\,\text{keV}$:n gammasäteilyä.
 
 | Aine | $d_{1/2}$ |
 | --- | --- |

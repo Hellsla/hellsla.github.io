@@ -1,6 +1,6 @@
 # Atomiydin ja radioaktiivinen hajoaminen
 
-> **Miksi** savuilmaisimen pienestä americiumnäytteestä lähtee jatkuvasti hiukkasia, ja mitä americiumytimelle tapahtuu, kun hiukkanen lähtee?
+> **Miksi** savuilmaisimen pienestä amerikiumnäytteestä lähtee jatkuvasti hiukkasia, ja mitä amerikiumytimelle tapahtuu, kun hiukkanen lähtee?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: olohuoneen katossa on valkoinen pyöreä savuilmaisin, josta osa on piirretty auki. Sisällä kahden metallilevyn välisessä kammiossa on pieni americiumnäyte, josta lähtee lyhyitä violetteja hiukkasratoja ilmaan. Huoneessa on ikkuna ja kattovalaisin." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-8-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Ydin koostuu nukleoneista
-Atomin massasta lähes kaikki on sen keskellä olevassa ytimessä. Ytimen halkaisija on luokkaa $10^{-15}$–$10^{-14}\,\text{m}$, kun atomin halkaisija on noin $10^{-10}\,\text{m}$: ydin on kymmeniätuhansia kertoja atomia pienempi. Ydin koostuu protoneista ja neutroneista, joiden yhteinen nimi on **nukleoni**. Protonin varaus on $+e$, neutroni on sähköisesti neutraali.
+Atomin massasta lähes kaikki on sen keskellä olevassa ytimessä. Ytimen halkaisija on luokkaa $10^{-15}$–$10^{-14}\,\text{m}$, kun atomin halkaisija on noin $10^{-10}\,\text{m}$: se on kymmeniätuhansia kertoja niin suuri kuin ytimen halkaisija. Ydin koostuu protoneista ja neutroneista, joiden yhteinen nimi on **nukleoni**. Protonin varaus on $+e$, neutroni on sähköisesti neutraali.
 
 Ydintä kuvataan kahdella luvulla. **Järjestysluku** $Z$ on protonien määrä, ja se määrää alkuaineen. **Massaluku** $A$ on nukleonien määrä, joten neutroniluku on $N = A - Z$. Ydin merkitään ${}^{A}_{Z}\text{X}$, missä X on alkuaineen tunnus. Saman alkuaineen ytimiä, joissa on eri määrä neutroneja, sanotaan alkuaineen **isotoopeiksi**: hiili-12 ${}^{12}_{6}\text{C}$ ja hiili-14 ${}^{14}_{6}\text{C}$ ovat hiilen isotooppeja. Tietyn ydinlajin nimi on nuklidi.
 
@@ -94,7 +94,7 @@ Vain tietyt protonien ja neutronien yhdistelmät ovat pysyviä. Kun ytimiä piir
 <figure class="unit-photo"><img src="pics/fy8/cloud-chamber-alpha.webp" alt="Mustalla pohjalla paljon lyhyitä, paksuja ja suoria valkoisia jälkiä eri suuntiin sekä joitakin ohuita mutkittelevia jälkiä."><figcaption>Alfahiukkasten jälkiä sumukammiossa. Alfahiukkanen ionisoi ilmaa voimakkaasti ja menettää energiansa muutaman senttimetrin matkalla, joten sen jälki on lyhyt, paksu ja suora.</figcaption></figure>
 
 ### Alfa-, beeta- ja gammahajoaminen
-**Alfahajoamisessa** ytimestä lähtee alfahiukkanen eli heliumydin ${}^{4}_{2}\text{He}$, jossa on kaksi protonia ja kaksi neutronia. Se on tyypillistä raskaille ytimille, kuten uraanille, radiumille ja savuilmaisimen americiumille.
+**Alfahajoamisessa** ytimestä lähtee alfahiukkanen eli heliumydin ${}^{4}_{2}\text{He}$, jossa on kaksi protonia ja kaksi neutronia. Se on tyypillistä raskaille ytimille, kuten uraanille, radiumille ja savuilmaisimen amerikiumille.
 
 **Beetahajoamisessa** ytimessä on liikaa tai liian vähän neutroneja suhteessa protoneihin. Beeta miinus -hajoamisessa ytimen neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Elektroni ei ole ollut ytimessä valmiina, vaan se syntyy hajoamisessa. Beeta plus -hajoamisessa protoni muuttuu neutroniksi, ja ytimestä lähtee positroni eli elektronin antihiukkanen sekä neutriino. Beetahajoamisen aiheuttaa heikko vuorovaikutus.
 
@@ -128,9 +128,9 @@ missä X on emoydin, Y tytärydin ja $Z$ järjestysluku. Esimerkiksi ${}^{7}_{4}
 </svg>
 
 ### Ytimen energiatasot ja gammaspektri
-Ytimen energia on kvantittunut kuten atomin elektronien energia. Kun ydin siirtyy ylemmältä energiatasolta alemmalle, lähtevän gammafotonin energia on tasojen erotus, aivan kuten vetyatomin siirtymässä luvussa *Vetyatomin energiatasot ja Bohrin malli*. Siksi ytimen gammaspektri on viivaspektri: jokainen piikki kertoo yhden tasoparin erotuksen. Ero on mittakaavassa. Atomin siirtymät ovat elektronivoltteja, ytimen tasojen erot tyypillisesti kymmeniä kiloelektronivoltteja tai enemmän, eli kymmeniätuhansia tai satojatuhansia kertoja enemmän.
+Ytimen energia on kvantittunut kuten atomin elektronien energia. Kun ydin siirtyy ylemmältä energiatasolta alemmalle, lähtevän gammafotonin energia on tasojen erotus, aivan kuten vetyatomin siirtymässä luvussa *Vetyatomin energiatasot ja Bohrin malli*. Siksi ytimen gammaspektri on viivaspektri: jokainen piikki kertoo yhden tasoparin erotuksen. Ero on suuruusluokassa. Atomin siirtymien energiat ovat elektronivoltteja, mutta ytimen tasojen erot ovat tyypillisesti kymmeniä kiloelektronivoltteja tai enemmän eli kymmeniä- tai satojatuhansia kertoja niin suuria.
 
-Esimerkiksi koboltti-60 hajoaa beeta miinus -hajoamisella nikkeli-60:n viritystilaan, jonka energia on $2505{,}8\,\text{keV}$ perustilan yläpuolella. Ydin palaa perustilaan välitason $1332{,}5\,\text{keV}$ kautta, ja gammaspektrissä näkyy kaksi viivaa: $1173{,}2\,\text{keV}$ ja $1332{,}5\,\text{keV}$ (NNDC:n NuDat 3 -tietokanta, ENSDF-arvot). Fotonienergioiden summa jää tasosta noin $0{,}1\,\text{keV}$. Suurin osa tästä erosta on pyöristystä, sillä rekyyli eli ytimen saama pieni liike-energia kahden fotonin lähtiessä on vain noin $0{,}03\,\text{keV}$. Alfahiukkasilla on samoin vain tietyt energiat. Beetahiukkasten energiat sen sijaan jakautuvat jatkuvasti, koska hajoamisenergia jakautuu elektronin ja antineutriinon kesken.
+Esimerkiksi koboltti-60 hajoaa beeta miinus -hajoamisella nikkeli-60:n viritystilaan, jonka energia on $2505{,}8\,\text{keV}$ perustilan yläpuolella. Ydin palaa perustilaan välitason $1332{,}5\,\text{keV}$ kautta, ja gammaspektrissä näkyy kaksi viivaa: $1173{,}2\,\text{keV}$ ja $1332{,}5\,\text{keV}$ (NNDC:n NuDat 3 -tietokanta, ENSDF-arvot). Fotonienergioiden summa on noin $0{,}1\,\text{keV}$ pienempi kuin tason energia. Suurin osa tästä erosta on pyöristystä, sillä rekyyli eli ytimen saama pieni liike-energia kahden fotonin lähtiessä on vain noin $0{,}03\,\text{keV}$. Alfahiukkasilla on samoin vain tietyt energiat. Beetahiukkasten energiat sen sijaan jakautuvat jatkuvasti, koska hajoamisenergia jakautuu elektronin ja antineutriinon kesken.
 
 <svg data-fig="levels" viewBox="0 0 600 380" role="img" aria-label="Energiatasokaavio, energiat mittakaavassa: koboltti-60 hajoaa beeta miinus -hajoamisella nikkeli-60:n viritystilaan, jonka energia on 2505,8 keV perustilan yläpuolella. Ydin palaa perustilaan kahdessa vaiheessa: ensin tasolle 1332,5 keV, jolloin lähtee gammafotoni 1173,2 keV, ja sitten perustilaan, jolloin lähtee gammafotoni 1332,5 keV. Tiedot NNDC:n NuDat-tietokannasta." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-8-levels.webp" x="3.7" y="1.2" width="594.1" height="386.1" preserveAspectRatio="none"/>

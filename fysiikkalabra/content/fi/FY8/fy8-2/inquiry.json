@@ -23,7 +23,7 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa: fotonin energia",
-      "prompt": "Auringon valon spektrin punaisessa päässä aallonpituus on $650\\,\\text{nm}$ ja violetissa päässä $410\\,\\text{nm}$. Mikä väite niiden fotoneista on oikein?",
+      "prompt": "Auringon valon spektrin punaisessa päässä aallonpituus on $650\\,\\text{nm}$ ja violetissa päässä $410\\,\\text{nm}$. Mikä väite punaisen ja violetin valon fotoneista on oikein?",
       "choices": [
         {
           "text": "Violetin valon fotonilla on suurempi energia, koska lyhyempi aallonpituus tarkoittaa suurempaa taajuutta.",
@@ -61,7 +61,7 @@
           "text": "Aallonpituus lyhenee, ja peräkkäisten viivojen välit pienenevät.",
           "figure": "fy8-2/opt-loivenee",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Välit ovat $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Ylempi lähtötaso antaa suuremman energiaeron ja siksi lyhyemmän aallonpituuden, mutta koska ylimmät tasot ovat lähellä toisiaan, energiaero kasvaa yhä vähemmän ja viivat tihenevät violetin pään lähelle."
+          "feedback": "Mallissa käy juuri näin: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Välit ovat $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Ylempi lähtötaso antaa suuremman energiaeron ja siksi lyhyemmän aallonpituuden, mutta koska ylimmät tasot ovat lähellä toisiaan, energiaero kasvaa yhä vähemmän ja viivat tihenevät spektrin violettia päätä kohti."
         },
         {
           "text": "Aallonpituus pitenee, koska elektroni putoaa pidemmän matkan.",
@@ -95,7 +95,7 @@
         {
           "text": "Vain ultraviolettialueella; näkyvän valon kohdalla ei ole tummia viivoja.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: siirtymät tasolta $1$ tasoille $2$–$6$ vaativat fotonit $122\\,\\text{nm}$, $103\\,\\text{nm}$, $97\\,\\text{nm}$, $95\\,\\text{nm}$ ja $94\\,\\text{nm}$. Perustilasta lähin taso on $10{,}2\\,\\text{eV}$ ylempänä, mutta näkyvän valon fotonien energia on vain noin $1{,}7$–$3{,}3\\,\\text{eV}$. Siksi kylmä vetykaasu on näkyvälle valolle läpinäkyvää."
+          "feedback": "Mallissa käy juuri näin: siirtymät tasolta $1$ tasoille $2$–$6$ vaativat fotoneja, joiden aallonpituudet ovat $122\\,\\text{nm}$, $103\\,\\text{nm}$, $97\\,\\text{nm}$, $95\\,\\text{nm}$ ja $94\\,\\text{nm}$. Perustilasta lähin taso on $10{,}2\\,\\text{eV}$ ylempänä, mutta näkyvän valon fotonien energia on vain noin $1{,}7$–$3{,}3\\,\\text{eV}$. Siksi kylmä vetykaasu on näkyvälle valolle läpinäkyvää."
         },
         {
           "text": "Samoissa kohdissa kuin kuuman vetykaasun neljä näkyvää kirkasta viivaa.",
@@ -107,7 +107,7 @@
         },
         {
           "text": "Kaikkialla spektrissä, koska kylmä kaasu absorboi enemmän kuin kuuma.",
-          "feedback": "Mallissa käy toisin: kylmä kaasu absorboi vain perustilasta lähtevien siirtymien aallonpituudet, jotka ovat kaikki ultraviolettia ($94$–$122\\,\\text{nm}$). Kylmyys ei lisää absorptiota: kaasu absorboi vain siirtymiä, jotka lähtevät tiloista, joissa sen atomeja on, ja kylmässä vedyssä atomit ovat perustilassa."
+          "feedback": "Mallissa käy toisin: kylmä kaasu absorboi vain perustilasta lähtevien siirtymien aallonpituudet, jotka ovat kaikki ultraviolettia ($94$–$122\\,\\text{nm}$). Kylmyys ei lisää absorptiota: kaasu absorboi vain fotoneja, joita vastaavat siirtymät alkavat tiloista, joissa sen atomeja on, ja kylmässä vedyssä atomit ovat perustilassa."
         }
       ]
     },
@@ -116,7 +116,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse vetyatomin kaksi energiatasoa ja tila. Seuraa, millainen fotoni syntyy tai absorboituu ja mihin sen viiva tulee spektrissä.",
-      "howto": "Valitse *Tila*: *emissio* tarkoittaa kuumaa vetykaasua, jossa atomi siirtyy ylemmältä tasolta alemmalle ja lähettää fotonin spektroskooppiin; *absorptio* tarkoittaa lampun valkoista valoa vetykaasun läpi, jolloin atomi absorboi fotonin ja siirtyy alemmalta tasolta ylemmälle. Alempi taso $n_\\text{a} = 1$ vastaa kylmää kaasua; suurempi $n_\\text{a}$ vastaa kuumaa kaasua, kuten tähden kaasukehää. Valitse *Ylempi taso* $n_\\text{y}$ ja *Alempi taso* $n_\\text{a}$. Energiatasokaaviossa nuoli näyttää siirtymän ja sininen piste elektroniverhon tilan. Alla olevaan spektriin jää viiva jokaisesta siirtymästä, jota kokeilet samassa tilassa: emissiossa kirkas viiva tummalla pohjalla, absorptiossa tumma viiva jatkuvassa spektrissä. Kolmio viivan alla merkitsee valittua siirtymää. Ultravioletti- ja infrapunaviivat on piirretty harmaina, koska silmä ei näe niitä. *Tyhjennä spektri* poistaa viivat. *Nopeus* muuttaa vain animaation tahtia. Lähekkäiset ultraviolettiviivat voivat kuvassa yhtyä yhdeksi leveäksi viivaksi.",
+      "howto": "Valitse *Tila*: *emissio* tarkoittaa kuumaa vetykaasua, jossa atomi siirtyy ylemmältä tasolta alemmalle ja lähettää fotonin spektroskooppiin; *absorptio* tarkoittaa, että lampun valkoinen valo kulkee vetykaasun läpi ja atomi absorboi fotonin ja siirtyy alemmalta tasolta ylemmälle. Alempi taso $n_\\text{a} = 1$ vastaa kylmää kaasua; suurempi $n_\\text{a}$ vastaa kuumaa kaasua, kuten tähden kaasukehää. Valitse *Ylempi taso* $n_\\text{y}$ ja *Alempi taso* $n_\\text{a}$. Energiatasokaaviossa nuoli näyttää siirtymän ja sininen piste elektroniverhon tilan. Alla olevaan spektriin jää viiva jokaisesta siirtymästä, jota kokeilet samassa tilassa: emissiossa kirkas viiva tummalla pohjalla, absorptiossa tumma viiva jatkuvassa spektrissä. Kolmio viivan alla merkitsee valittua siirtymää. Ultravioletti- ja infrapunaviivat on piirretty harmaina, koska silmä ei näe niitä. *Tyhjennä spektri* poistaa viivat. *Nopeus* muuttaa vain animaation tahtia. Lähekkäiset ultraviolettiviivat voivat kuvassa yhtyä yhdeksi leveäksi viivaksi.",
       "model": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, missä $n = 1, 2, \\ldots, 6$; ne ovat mitattuja arvoja, ja niiden alkuperä käsitellään luvussa *Vetyatomin energiatasot ja Bohrin malli*. Malli näyttää yhden atomin yhden siirtymän kerrallaan; todellisessa kaasussa miljardit atomit tekevät kaikkia mahdollisia siirtymiä yhtä aikaa, ja viivojen kirkkaus riippuu siitä, kuinka usein kukin siirtymä tapahtuu. Kirkkautta malli ei kuvaa. Kylmässä kaasussa atomit ovat käytännössä kaikki perustilassa $n = 1$; mallissa voit silti valita absorptiolle muunkin alemman tason, mikä vastaa kuumaa kaasua, kuten tähden kaasukehää. Aallonpituudet ovat mallin laskemia arvoja.",
       "calc": "Fotonin energia on tasojen erotus $\\Delta E = E_\\text{y} - E_\\text{a}$. Aallonpituus on $\\lambda = \\tfrac{hc}{\\Delta E}$, missä $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $\\Delta E$ muutetaan jouleiksi kertoimella $1{,}602 \\cdot 10^{-19}\\,\\tfrac{\\text{J}}{\\text{eV}}$. Spektrin asteikko on $80$–$900\\,\\text{nm}$; näkyvä valo on katkoviivojen välissä $380$–$750\\,\\text{nm}$. Infrapunaviiva, joka on yli $900\\,\\text{nm}$, näkyy nuolena asteikon oikeassa reunassa."
     },
@@ -206,7 +206,7 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: mikä määrää, mihin kohtaan spektriä viiva tulee? Miksi viivat tasolle $2$ tihenevät lyhyitä aallonpituuksia kohti? Miksi kylmä vetykaasu ei tee tummia viivoja näkyvän valon alueelle?",
-      "model": "Viivan paikan määrää tasojen energiaero $\\Delta E = E_\\text{y} - E_\\text{a}$: fotonin energia on juuri tämä erotus, ja aallonpituus on $\\lambda = \\tfrac{hc}{\\Delta E}$, joten suurempi ero antaa lyhyemmän aallonpituuden. Kokeessa 1 siirtymät tasoilta $3$–$6$ tasolle $2$ antoivat mallin arvot $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$; ylimmät tasot ovat lähellä toisiaan, joten energiaero kasvaa yhä vähemmän ja viivat tihenevät. Kokeessa 2 perustilasta lähtevät siirtymät vaativat vähintään $10{,}2\\,\\text{eV}$:n fotonin, ja aallonpituudet olivat $94$–$122\\,\\text{nm}$ eli ultraviolettia. Näkyvän valon fotonien energia, noin $1{,}7$–$3{,}3\\,\\text{eV}$, ei vastaa mitään perustilasta lähtevää erotusta, joten kylmä vety päästää näkyvän valon läpi. Tasojen välimatkat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$ olivat annettua aineistoa, joten koe ei selvittänyt niitä vaan sen, mitä ne tarkoittavat viivojen paikoille.",
+      "model": "Viivan paikan määrää tasojen energiaero $\\Delta E = E_\\text{y} - E_\\text{a}$: fotonin energia on juuri tämä erotus, ja aallonpituus on $\\lambda = \\tfrac{hc}{\\Delta E}$, joten suurempi ero antaa lyhyemmän aallonpituuden. Kokeessa 1 siirtymät tasoilta $3$–$6$ tasolle $2$ antoivat mallin arvot $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$; ylimmät tasot ovat lähellä toisiaan, joten energiaero kasvaa yhä vähemmän ja viivat tihenevät. Kokeessa 2 perustilasta lähtevät siirtymät vaativat vähintään $10{,}2\\,\\text{eV}$:n fotonin, ja aallonpituudet olivat $94$–$122\\,\\text{nm}$ eli ultraviolettia. Näkyvän valon fotonien energia, noin $1{,}7$–$3{,}3\\,\\text{eV}$, ei vastaa mitään perustilasta lähtevää erotusta, joten kylmä vety päästää näkyvän valon läpi. Tasojen välimatkat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$ olivat annettua aineistoa, joten koe ei selvittänyt niitä vaan sen, miten ne määräävät viivojen paikat.",
       "criteria": [
         "Sanon, että viivan paikan määrää kahden tason energiaero eikä kumpikaan taso yksinään.",
         "Käytän yhtälöä $\\lambda = \\tfrac{hc}{\\Delta E}$ ja kerron, että suurempi ero antaa lyhyemmän aallonpituuden.",
@@ -262,7 +262,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi Auringon valosta puuttuu juuri ne aallonpituudet, joita sama kaasu kuumana lähettää? Miksi Auringon spektrissä voi näkyä vedyn punainen viiva $656\\,\\text{nm}$ tummana, vaikka kylmä vetykaasu ei absorboi näkyvää valoa?",
+      "prompt": "Vertaa ennusteitasi arvoihin, jotka kirjasit simulaation kokeissa. Palaa sitten alun kysymykseen: miksi Auringon valosta puuttuu juuri ne aallonpituudet, joita sama kaasu kuumana lähettää? Miksi Auringon spektrissä voi näkyä vedyn punainen viiva $656\\,\\text{nm}$ tummana, vaikka kylmä vetykaasu ei absorboi näkyvää valoa?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -362,7 +362,7 @@
         {
           "text": "Atomilla on vain tietyt energiatilat, joten fotonin energia voi olla vain jokin tilojen erotus.",
           "correct": true,
-          "feedback": "Oikein. Siirtymässä syntyvän fotonin energia on $hf = E_\\text{y} - E_\\text{a}$. Koska tiloja on vain tietyt, erotuksiakin on vain tietyt, ja jokainen erotus antaa yhden viivan."
+          "feedback": "Oikein. Siirtymässä syntyvän fotonin energia on $hf = E_\\text{y} - E_\\text{a}$. Koska vain tietyt tilat ovat mahdollisia, myös vain tietyt erotukset ovat mahdollisia, ja jokainen erotus antaa yhden viivan."
         },
         {
           "text": "Kaasu suodattaa valosta suurimman osan väreistä, ja vain muutama väri pääsee kaasun läpi.",
@@ -408,14 +408,14 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "optional": true,
       "prompt": "Helium löydettiin vuonna 1868 Auringon spektristä ennen kuin sitä oli löydetty Maasta: spektrissä oli keltainen viiva aallonpituudella, jota yhdenkään tunnetun alkuaineen spektrissä ei ollut. Selitä energiatilojen avulla, miksi tämä viiva oli todiste uudesta alkuaineesta.",
       "model": "Jokaisen alkuaineen atomeilla on omat energiatilansa, ja spektriviivan aallonpituus määräytyy kahden tilan erotuksesta: $\\lambda = \\tfrac{hc}{E_\\text{y} - E_\\text{a}}$. Saman alkuaineen kaikki atomit tuottavat aina samat viivat, ja eri alkuaineiden tilat ja siksi viivat ovat erilaiset. Kun Auringon spektrissä oli viiva, jota yhdenkään tunnetun alkuaineen viivoissa ei ollut, sen täytyi syntyä atomeista, joiden energiatilat poikkeavat kaikista tunnetuista. Myöhemmin heliumkaasu löydettiin myös Maasta, ja sen spektrissä oli sama viiva.",
       "criteria": [
         "Kerron, että spektriviivan aallonpituus määräytyy kahden energiatilan erotuksesta.",
         "Kerron, että jokaisella alkuaineella on omat energiatilansa ja siksi omat viivansa.",
-        "Päättelen, että tuntematon viiva vaatii atomin, jonka energiatilat poikkeavat tunnetuista alkuaineista."
+        "Päättelen, että tuntematon viiva voi syntyä vain atomeista, joiden energiatilat poikkeavat tunnettujen alkuaineiden energiatiloista."
       ]
     },
     {

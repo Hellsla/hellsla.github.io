@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Kemian kirjan sivulla hiiliatomin elektronit eivät kierrä ydintä siistejä ratoja pitkin. Ne on piirretty sinisinä pilvinä ja kaksilohkoisina muotoina, ja kuvatekstissä puhutaan alueesta, jossa elektroni todennäköisesti havaitaan. Fysiikassa vetyatomin energiatasot laskettiin kuitenkin Bohrin mallilla, jossa elektroni kiertää ydintä ympyrärataa.",
+      "text": "Kemian kirjan sivulla hiiliatomin elektronit eivät kierrä ydintä siistejä ratoja pitkin. Ne on piirretty sinisinä pilvinä ja kaksilohkoisina muotoina, ja kuvatekstissä puhutaan alueesta, jossa elektroni todennäköisesti havaitaan. Fysiikassa vetyatomin energiatasot laskettiin kuitenkin Bohrin mallilla, jossa elektroni kiertää ydintä ympyrärataa pitkin.",
       "question": "Mitä orbitaalin kuva oikeastaan esittää, jos se ei ole elektronin rata?"
     },
     {
@@ -99,7 +99,7 @@
         {
           "text": "Yleisin etäisyys on lähes nolla, koska pilvi on tihein ytimen kohdalla.",
           "figure": "fy8-5/opt-laskeva",
-          "feedback": "Mallissa käy toisin: aivan ytimen lähellä osumia on vähän. Pilvi on tihein ytimen kohdalla, mutta pieneen palloon ytimen ympärillä mahtuu vähän tilavuutta. Kauempana oleviin pallokuoriin mahtuu enemmän, joten yleisin etäisyys on noin $0{,}05\\,\\text{nm}$."
+          "feedback": "Mallissa käy toisin: aivan ytimen lähellä osumia on vähän. Pilvi on tihein ytimen kohdalla, mutta pienen pallon tilavuus ytimen ympärillä on pieni. Kauempana olevien pallokuorten tilavuus on suurempi, joten yleisin etäisyys on noin $0{,}05\\,\\text{nm}$."
         },
         {
           "text": "Etäisyydet jakautuvat tasaisesti nollan ja suurimman mitatun etäisyyden välille.",
@@ -113,8 +113,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Mittaa elektronin paikka yhä uudelleen ja katso, miten satunnaisista osumista syntyy orbitaali.",
-      "howto": "Valitse elektronin tila ($1\\text{s}$, $2\\text{s}$ tai $2\\text{p}$) ja mittausten määrä $N$. Jokainen piste on yhden paikanmittauksen tulos. Liukusäädin valitsee rajan kynnyksen $p$: raja piirretään niin, että sen sisällä elektroni havaitaan todennäköisyydellä $p$. Rajan sisään osuneet pisteet ovat sinisiä ja ulkopuolelle osuneet harmaita. Oikealla oleva histogrammi näyttää, kuinka monta osumaa on kullakin etäisyydellä ytimestä $0{,}02\\,\\text{nm}$:n väleissä; tummin pylväs on yleisin etäisyys ja katkoviiva mallin odotusarvo. *Uusi mittaussarja* arpoo uudet mittaustulokset. Kun $N$ kasvaa, aiempiin osumiin lisätään uusia.",
-      "model": "Malli on vetyatomi, jonka elektroni on $1\\text{s}$-, $2\\text{s}$- tai $2\\text{p}$-tilassa. Jokainen mittaus tehdään uudessa samassa tilassa olevassa atomissa, ja tulos arvotaan tilan todennäköisyysjakaumasta. Kuva on läpivalaisu: kolmiulotteiset mittaustulokset ja raja on piirretty yhteen tasoon, joten osa rajan kohdalle piirretyistä harmaista pisteistä on todellisuudessa rajan edessä tai takana. $2\\text{s}$-tilassa solmupallon ympärillä on rako, joka ei kuulu alueeseen, joten sen raja piirretään kolmena ympyränä. $2\\text{p}$-tilan lohkot ovat pystysuunnassa. Todellisessa kokeessa yksittäisen atomin elektronin paikkaa ei mitata näin suoraan; malli havainnollistaa todennäköisyystulkintaa.",
+      "howto": "Valitse elektronin tila ($1\\text{s}$, $2\\text{s}$ tai $2\\text{p}$) ja mittausten määrä $N$. Jokainen piste on yhden paikanmittauksen tulos. Liukusäätimellä valitaan rajan kynnys $p$: raja piirretään niin, että sen sisällä elektroni havaitaan todennäköisyydellä $p$. Rajan sisään osuneet pisteet ovat sinisiä ja ulkopuolelle osuneet harmaita. Oikealla oleva histogrammi näyttää, kuinka monta osumaa on kullakin $0{,}02\\,\\text{nm}$:n levyisellä etäisyysvälillä ytimestä mitattuna; tummin pylväs on yleisin etäisyys ja katkoviiva mallin odotusarvo. *Uusi mittaussarja* arpoo uudet mittaustulokset. Kun $N$ kasvaa, aiempiin osumiin lisätään uusia.",
+      "model": "Malli on vetyatomi, jonka elektroni on $1\\text{s}$-, $2\\text{s}$- tai $2\\text{p}$-tilassa. Jokainen mittaus tehdään uudessa atomissa, joka on samassa tilassa, ja tulos arvotaan tilan todennäköisyysjakaumasta. Kuva on läpivalaisu: kolmiulotteiset mittaustulokset ja raja on piirretty yhteen tasoon, joten osa rajan kohdalle piirretyistä harmaista pisteistä on todellisuudessa rajan edessä tai takana. $2\\text{s}$-tilassa solmupallon ympärillä on rako, joka ei kuulu alueeseen, joten sen raja piirretään kolmena ympyränä. $2\\text{p}$-tilan lohkot ovat pystysuunnassa. Todellisessa kokeessa yksittäisen atomin elektronin paikkaa ei mitata näin suoraan; malli havainnollistaa todennäköisyystulkintaa.",
       "calc": "Osuus rajan sisällä on $k : N$, missä $k$ on sinisten pisteiden määrä. Raja on pinta, jolla todennäköisyystiheys on kaikkialla sama ja jonka sisään jää todennäköisyys $p$. Rajan suurin etäisyys $R$ mitataan ytimestä siihen suuntaan, johon alue ulottuu kauimmas; $2\\text{p}$-tilassa se on lohkon kärki. Yleisin etäisyys on histogrammin korkeimman pylvään keskikohta. Pituudet on laskettu Bohrin säteen $0{,}0529\\,\\text{nm}$ avulla."
     },
     {
@@ -217,10 +217,10 @@
       "prompt": "Kirjoita taulukoidesi perusteella: mitä yksittäinen mittaus kertoo elektronin paikasta, ja mikä näkyy vasta monesta mittauksesta? Mitä orbitaalin $90\\,\\%$:n raja tarkoittaa? Miten $1\\text{s}$-orbitaali eroaa $2\\text{s}$- ja $2\\text{p}$-orbitaaleista?",
       "model": "Yksittäinen mittaus antaa yhden satunnaisen pisteen. Pienillä $N$:n arvoilla rajan sisään osuneiden osuus vaihteli selvästi, ja uusi mittaussarja antoi eri luvut. Kun mittauksia oli $1000$ tai $5000$, osuus asettui lähelle $90\\,\\%$:a. Raja on siis todennäköisyysraja: noin kymmenesosa osumista jää sen ulkopuolelle. Mallin arvojen mukaan $1\\text{s}$-elektronin yleisin etäisyys ytimestä oli noin $0{,}05\\,\\text{nm}$, Bohrin radan säteen verran, ja $1\\text{s}$-orbitaalin raja oli $0{,}14\\,\\text{nm}$:n päässä. $2\\text{s}$- ja $2\\text{p}$-tiloissa yleisin etäisyys oli noin $0{,}2$–$0{,}3\\,\\text{nm}$ ja raja ulottui noin $0{,}48\\,\\text{nm}$:n päähän: kuoren $n = 2$ elektroni havaitaan keskimäärin kauempana ytimestä, ja sen energia on suurempi.",
       "criteria": [
-        "Vastaus kertoo, että yksittäinen mittaustulos on satunnainen ja jakauma näkyy vasta monesta mittauksesta.",
-        "Vastaus käyttää taulukon lukuja: osuus rajan sisällä lähestyy $90\\,\\%$:a, kun $N$ kasvaa.",
-        "Vastaus selittää, että orbitaalin raja on sovittu todennäköisyysraja eikä seinä tai rata.",
-        "Vastaus vertaa tiloja: kuoren $n = 2$ orbitaalit ulottuvat kauemmas ytimestä kuin $1\\text{s}$-orbitaali."
+        "Kerroin, että yksittäinen mittaustulos on satunnainen ja jakauma näkyy vasta monesta mittauksesta.",
+        "Käytin taulukon lukuja: osuus rajan sisällä lähestyy $90\\,\\%$:a, kun $N$ kasvaa.",
+        "Selitin, että orbitaalin raja on sovittu todennäköisyysraja eikä seinä tai rata.",
+        "Vertasin tiloja: kuoren $n = 2$ orbitaalit ulottuvat kauemmas ytimestä kuin $1\\text{s}$-orbitaali."
       ]
     },
     {
@@ -238,7 +238,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: mitä kemian kirjan orbitaalikuva esittää, jos se ei ole elektronin rata?",
+      "prompt": "Vertaa ennusteitasi arvoihin, jotka kirjasit simulaation kokeissa. Palaa sitten alun kysymykseen: mitä kemian kirjan orbitaalikuva esittää, jos se ei ole elektronin rata?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -297,7 +297,7 @@
       "mistakes": [
         {
           "value": 5400,
-          "feedback": "Laskit kaikki rajan sisälle osuvat. Ne jakautuvat tasan kahden lohkon kesken, joten ylempään lohkoon osuu niistä puolet."
+          "feedback": "Laskit kaikki rajan sisälle osuvat mittaukset. Ne jakautuvat tasan kahden lohkon kesken, joten ylempään lohkoon osuu niistä puolet."
         },
         {
           "value": 3000,
@@ -401,9 +401,9 @@
       "prompt": "Ystäväsi sanoo: ”Elektroni kiitää $1\\text{s}$-orbitaalilla niin nopeasti, että sen rata näyttää sumealta pilveltä.” Selitä aaltomallin avulla, mitä orbitaalin kuva todella esittää ja miksi sen reuna on sovittu.",
       "model": "Aaltomallissa elektronilla ei ole rataa, jota se kulkisi, joten pilvi ei ole sumentunut rata. Elektronin tilaa kuvaa seisova aalto, ja aallon amplitudin neliö kertoo, kuinka todennäköisesti elektroni havaitaan kussakin kohdassa. Kun paikka mitataan, tulos on yksi satunnainen piste. Pilvi syntyy vasta, kun mittaus toistetaan monessa samassa tilassa olevassa atomissa ja tulokset merkitään samaan kuvaan. Pilvi harvenee ulospäin, mutta sillä ei ole terävää reunaa. Siksi orbitaalin raja piirretään sovitulla todennäköisyydellä, tavallisesti niin, että sen sisällä elektroni havaitaan $90\\,\\%$:n todennäköisyydellä; noin joka kymmenes mittaus osuu rajan ulkopuolelle.",
       "criteria": [
-        "Vastaus kertoo, että elektronilla ei aaltomallissa ole rataa.",
-        "Vastaus selittää, että pilvi kuvaa monen paikanmittauksen tulosten jakaumaa ja että yksi mittaus antaa yhden pisteen.",
-        "Vastaus kertoo, että raja piirretään valitulla todennäköisyydellä, esimerkiksi $90\\,\\%$, ja osa mittauksista osuu sen ulkopuolelle."
+        "Kerroin, että elektronilla ei aaltomallissa ole rataa.",
+        "Selitin, että pilvi kuvaa monen paikanmittauksen tulosten jakaumaa ja että yksi mittaus antaa yhden pisteen.",
+        "Kerroin, että raja piirretään valitulla todennäköisyydellä, esimerkiksi $90\\,\\%$, ja osa mittauksista osuu sen ulkopuolelle."
       ]
     },
     {

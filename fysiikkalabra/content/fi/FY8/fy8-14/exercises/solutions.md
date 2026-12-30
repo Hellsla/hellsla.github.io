@@ -132,7 +132,7 @@
 
 **Vastaus:** noin $570\,\text{d}$, kaksi merkitsevää numeroa kuten annoksissa $8{,}0\,\text{mSv}$ ja $5{,}1\,\text{mSv}$.
 
-**Järkevyys:** TT-tutkimuksen annos on hieman suurempi kuin luonnon vuosiannos, joten ajan pitää olla vähän yli vuoden: $572\,\text{d}$ on noin puolitoista vuotta. Annos on merkittävä, ja siksi TT-tutkimuksen on oltava oikeutettu.
+**Järkevyys:** TT-tutkimuksen annos on suurempi kuin luonnon säteilyn vuosiannos, joten ajan pitää olla vähän yli vuoden: $572\,\text{d}$ on noin puolitoista vuotta. Annos on merkittävä, ja siksi TT-tutkimuksen on oltava oikeutettu.
 
 ## fy8-14-L2-04
 **Annettu:** annosnopeus $\dot{H}_1 = 30\,\mu\text{Sv/h}$ etäisyydellä $r_1 = 1{,}0\,\text{m}$, hoitajan etäisyys $r_2 = 0{,}50\,\text{m}$, aika $t = 5{,}0\,\text{min}$
@@ -268,7 +268,7 @@ Fotonien energia on aina $511\,\text{keV}$, joten se ei kerro syvyydestä vaan v
 
 **Kysytty:** röntgenfotonin suurin mahdollinen energia $E_\text{max}$ jouleina
 
-**Periaate:** Jännite $U$ antaa elektronille liike-energian $eU$. Suurin energia, jonka fotoni voi saada, syntyy, kun elektroni luovuttaa fotonille koko liike-energiansa jarruttaessaan anodissa.
+**Periaate:** Jännite $U$ antaa elektronille liike-energian $eU$. Suurin energia, jonka fotoni voi saada, syntyy, kun elektroni luovuttaa fotonille koko liike-energiansa pysähtyessään anodiin.
 
 **Kaava:** $E_\text{max} = eU$
 
@@ -278,14 +278,14 @@ Fotonien energia on aina $511\,\text{keV}$, joten se ei kerro syvyydestä vaan v
 
 **Vastaus:** $1{,}3 \cdot 10^{-14}\,\text{J}$, kaksi merkitsevää numeroa kuten jännitteessä $80\,\text{kV}$.
 
-**Järkevyys:** Elektronin energia on $80\,\text{keV}$, ja $80\,000 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 1{,}28 \cdot 10^{-14}\,\text{J}$. Kuvauksessa fotonien energia on kymmeniä kiloelektronivoltteja, joten tulos on oikeaa suuruusluokkaa. Useimmat fotonit saavat tätä pienemmän energian, koska elektroni luovuttaa jarruttaessaan usein vain osan energiastaan.
+**Järkevyys:** Elektronin energia on $80\,\text{keV}$, ja $80\,000 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 1{,}28 \cdot 10^{-14}\,\text{J}$. Kuvauksessa fotonien energia on kymmeniä kiloelektronivoltteja, joten tulos on oikeaa suuruusluokkaa. Useimmat fotonit saavat tätä pienemmän energian, koska elektroni luovuttaa yhdelle fotonille usein vain osan energiastaan.
 
 ## fy8-14-L2-05
 **Annettu:** taulukosta hammaskuva $0{,}010\,\text{mSv}$ kolme kertaa, keuhkokuva $0{,}10\,\text{mSv}$ kaksi kertaa ja pään TT $2{,}0\,\text{mSv}$ kerran; luonnon säteilyn vuosiannos $H_\text{luonto} = 5{,}1\,\text{mSv}$ (STUK-A263, 2020)
 
 **Kysytty:** kokonaisannoksen osuus $p$ luonnon säteilyn vuosiannoksesta prosentteina
 
-**Periaate:** Efektiiviset annokset ovat suoraan vertailukelpoisia ja laskettavissa yhteen, joten kokonaisannos on jokaisen tutkimuksen annos kertaa tutkimusten lukumäärä, summattuna. Vertailu tehdään yhdellä jakolaskulla.
+**Periaate:** Efektiiviset annokset ovat suoraan vertailukelpoisia ja laskettavissa yhteen, joten kokonaisannos saadaan kertomalla kunkin tutkimustyypin annos tutkimusten lukumäärällä ja laskemalla tulot yhteen. Vertailu tehdään yhdellä jakolaskulla.
 
 **Kaava:** $H = n_1 H_1 + n_2 H_2 + n_3 H_3$ ja $p = \dfrac{H}{H_\text{luonto}} \cdot 100\,\%$
 
@@ -330,9 +330,9 @@ b) $A_\text{hajoaminen} = 500\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{12{,}
 ## fy8-14-L2-07
 **Annettu:** läpi päästettävä osuus ${I : I_0} = 1{,}0\,\% = 0{,}010$, lyijyn puoliintumispaksuus $511\,\text{keV}$:n fotoneille $d_{1/2} = 3{,}9\,\text{mm}$ ja $140\,\text{keV}$:n fotoneille $0{,}26\,\text{mm}$
 
-**Kysytty:** oppilaan virhe ja lyijysuojan oikea paksuus $d$ millimetreinä
+**Kysytty:** opiskelijan virhe ja lyijysuojan oikea paksuus $d$ millimetreinä
 
-**Periaate:** Puoliintumispaksuus riippuu fotonien energiasta. Suojan on pysäytettävä $511\,\text{keV}$:n fotonit, joten laskuun kuuluu niiden puoliintumispaksuus $3{,}9\,\text{mm}$. Oppilas käytti $140\,\text{keV}$:n fotonien arvoa $0{,}26\,\text{mm}$, joten suoja olisi liian ohut. Muuten oppilaan luku $n = 6{,}64$ on oikein.
+**Periaate:** Puoliintumispaksuus riippuu fotonien energiasta. Suojan on pysäytettävä $511\,\text{keV}$:n fotonit, joten laskuun kuuluu niiden puoliintumispaksuus $3{,}9\,\text{mm}$. Opiskelija käytti $140\,\text{keV}$:n fotonien arvoa $0{,}26\,\text{mm}$, joten suoja olisi liian ohut. Muuten opiskelijan luku $n = 6{,}64$ on oikein.
 
 **Kaava:** $\left(\tfrac{1}{2}\right)^{n} = \dfrac{I}{I_0}$, josta $n = \dfrac{\ln (I_0 : I)}{\ln 2}$ ja $d = n \, d_{1/2}$
 
@@ -340,16 +340,16 @@ b) $A_\text{hajoaminen} = 500\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{12{,}
 
 **Sijoitus:** $n = \dfrac{\ln 100}{\ln 2} = \dfrac{4{,}6052}{0{,}69315} = 6{,}644$ ja $d = 6{,}644 \cdot 3{,}9\,\text{mm} = 25{,}91\,\text{mm}$
 
-**Vastaus:** oikea paksuus on $26\,\text{mm}$, kaksi merkitsevää numeroa kuten puoliintumispaksuudessa $3{,}9\,\text{mm}$. Oppilaan tulos $1{,}7\,\text{mm}$ on väärä, koska se perustuu energian $140\,\text{keV}$ arvoon.
+**Vastaus:** oikea paksuus on $26\,\text{mm}$, kaksi merkitsevää numeroa kuten puoliintumispaksuudessa $3{,}9\,\text{mm}$. Opiskelijan tulos $1{,}7\,\text{mm}$ on väärä, koska se perustuu energian $140\,\text{keV}$ arvoon.
 
-**Järkevyys:** Seitsemän puoliintumispaksuutta päästäisi läpi $\left(\tfrac{1}{2}\right)^{7} = \tfrac{1}{128} \approx 0{,}78\,\%$ ja kuusi $\tfrac{1}{64} \approx 1{,}6\,\%$, joten paksuuden on oltava $6 \cdot 3{,}9\,\text{mm} = 23{,}4\,\text{mm}$:n ja $7 \cdot 3{,}9\,\text{mm} = 27{,}3\,\text{mm}$:n välissä. Oppilaan $1{,}7\,\text{mm}$ on $511\,\text{keV}$:n fotoneille vain $1{,}7 : 3{,}9 \approx 0{,}44$ puoliintumispaksuutta, eli läpi pääsisi noin $74\,\%$ eikä $1{,}0\,\%$.
+**Järkevyys:** Seitsemän puoliintumispaksuutta päästäisi läpi $\left(\tfrac{1}{2}\right)^{7} = \tfrac{1}{128} \approx 0{,}78\,\%$ ja kuusi $\tfrac{1}{64} \approx 1{,}6\,\%$, joten paksuuden on oltava $6 \cdot 3{,}9\,\text{mm} = 23{,}4\,\text{mm}$:n ja $7 \cdot 3{,}9\,\text{mm} = 27{,}3\,\text{mm}$:n välissä. Opiskelijan $1{,}7\,\text{mm}$ on $511\,\text{keV}$:n fotoneille vain $1{,}7 : 3{,}9 \approx 0{,}44$ puoliintumispaksuutta, eli läpi pääsisi noin $74\,\%$ eikä $1{,}0\,\%$.
 
 ## fy8-14-L3-04
 **Annettu:** taulukosta massa $m = 75\,\text{kg}$, vaadittu aktiivisuus kuvauksen alussa $a = 2{,}0\,\tfrac{\text{MBq}}{\text{kg}}$, odotusaika $t = 60\,\text{min}$, fluori-$18$:n puoliintumisaika $T_{1/2} = 110\,\text{min}$, annoskerroin $k = 0{,}019\,\tfrac{\text{mSv}}{\text{MBq}}$, TT-osan annos $H_\text{TT} = 6{,}0\,\text{mSv}$; luonnon säteilyn vuosiannos $5{,}1\,\text{mSv}$
 
 **Kysytty:** a) potilaan efektiivinen kokonaisannos $H$ millisieverteinä; b) vertailu luonnon säteilyyn ja tutkimuksen oikeutus
 
-**Periaate:** Kuvaukseen tarvittava aktiivisuus $A_\text{kuv} = a m$ on oltava jäljellä odotusajan jälkeen, ja aktiivisuus pienenee odotusaikana vain hajoamalla. Siksi ruiskutettava aktiivisuus $A_0$ on suurempi kuin $A_\text{kuv}$, ja pienin sopiva arvo saadaan hajoamislaista. Annos riippuu ruiskutetusta aktiivisuudesta, ja PET-osan ja TT-osan annokset lasketaan yhteen.
+**Periaate:** Kuvaukseen tarvittavan aktiivisuuden $A_\text{kuv} = a m$ on oltava jäljellä odotusajan jälkeen, ja aktiivisuus pienenee odotusaikana vain hajoamalla. Siksi ruiskutettava aktiivisuus $A_0$ on suurempi kuin $A_\text{kuv}$, ja pienin sopiva arvo saadaan hajoamislaista. Annos riippuu ruiskutetusta aktiivisuudesta, ja PET-osan ja TT-osan annokset lasketaan yhteen.
 
 **Kaava:** Kuvauksen aktiivisuus on $A_\text{kuv} = a m$. Ruiskutettava $A_0$ ratkaistaan hajoamislaista, ja annos on PET-osan ja TT-osan summa:
 
@@ -417,7 +417,7 @@ $$
 
 **Vastaus:** c) $12\,\text{mm}$, kaksi merkitsevää numeroa, koska puoliintumispaksuus $d_{1/2}$ on määritetty kalibroinnista, jossa mittausten satunnaisvaihtelu rajoittaa tarkkuuden noin kahteen numeroon (suhteet $0{,}68 \pm 0{,}01$). Kohdassa b) alumiinin puoliintumispaksuus on $9{,}1\,\text{mm}$.
 
-**Järkevyys:** Laskentataajuus $402\,\tfrac{1}{\text{s}}$ on taulukon arvojen $468$ ($10{,}0\,\text{mm}$) ja $327$ ($15{,}0\,\text{mm}$) välissä, joten paksuuden on oltava $10{,}0\,\text{mm}$:n ja $15{,}0\,\text{mm}$:n välissä, ja $12{,}1\,\text{mm}$ on. Tarkistus: $12{,}1\,\text{mm}$ on $12{,}1 : 9{,}147 = 1{,}32$ puoliintumispaksuutta, ja $1006 \cdot \left(\tfrac{1}{2}\right)^{1{,}32} = 403$, kuten mitattu $402$. Tulos pätee vain kalibroidulla välillä, ja taustasäteily on vähennettävä, koska se ei vaimene levyssä.
+**Järkevyys:** Laskentataajuus $402\,\tfrac{1}{\text{s}}$ on taulukon arvojen $468$ ($10{,}0\,\text{mm}$) ja $327$ ($15{,}0\,\text{mm}$) välissä, joten paksuuden on oltava $10{,}0\,\text{mm}$:n ja $15{,}0\,\text{mm}$:n välissä, ja $12{,}1\,\text{mm}$ on. Tarkistus: $12{,}1\,\text{mm}$ on $12{,}1 : 9{,}147 = 1{,}32$ puoliintumispaksuutta, ja $1006 \cdot \left(\tfrac{1}{2}\right)^{1{,}32} = 403$, mikä on hyvin lähellä mitattua arvoa $402$. Tulos pätee vain kalibroidulla välillä, ja taustasäteily on vähennettävä, koska se ei vaimene levyssä.
 
 ## fy8-14-L1-09
 **Kysytty:** lauseke lähtöaktiivisuudelle $A_0$, kun ruiskutushetkellä tarvitaan aktiivisuus $A$ ja kuljetus kestää ajan $t$.
@@ -458,7 +458,7 @@ $$
 \end{aligned}
 $$
 **Vastaus:** c) $d_\text{luu} = 1{,}6\,\text{cm}$, kaksi merkitsevää numeroa kuten paksuudessa $5{,}0\,\text{cm}$ ja puoliintumispaksuuksissa. Kuvaajasta: luun käyrä on arvossa $0{,}36$ kohdassa $d \approx 1{,}6\,\text{cm}$, joten tulokset täsmäävät.
-**Järkevyys:** Luu vaimentaa noin kolme kertaa enemmän kuin pehmytkudos ($3{,}4 : 1{,}1 = 3{,}1$), joten luukerroksen pitää olla noin kolmasosa pehmytkudoskerroksen paksuudesta: $5{,}0\,\text{cm} : 3{,}1 = 1{,}6\,\text{cm}$.
+**Järkevyys:** Pehmytkudoksen puoliintumispaksuus on noin kolme kertaa niin suuri kuin luun ($3{,}4 : 1{,}1 = 3{,}1$), joten luukerroksen pitää olla noin kolmasosa pehmytkudoskerroksen paksuudesta: $5{,}0\,\text{cm} : 3{,}1 = 1{,}6\,\text{cm}$.
 
 ## fy8-14-L2-09
 **Annettu:** kuvaaja: FDG-ruiskun aktiivisuus ajan funktiona, raja-aktiivisuus $A = 60\,\text{MBq}$
