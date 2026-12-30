@@ -6,5 +6,9 @@
   {
     "q": "Pulkka liukuu tasaisella lumella ja pysähtyy. Mihin sen liike-energia meni, ja säilyikö energia?",
     "a": "Kitka ja ilmanvastus tekivät negatiivista työtä, ja liike-energia muuttui lumen, jalasten ja ilman sisäenergiaksi. Mekaaninen energia pieneni, mutta kokonaisenergia säilyi."
+  },
+  {
+    "q": "Laskija lähtee kelkalla levosta mäen päältä. Kelkan ja laskijan yhteismassa on $40\\,\\text{kg}$. Lähtöpaikka on $5{,}0\\,\\text{m}$ korkeammalla kuin mäen alapää, ja alhaalla vauhti on $8{,}0\\,\\text{m/s}$. Kuinka suuren työn kitka ja ilmanvastus tekivät yhteensä? Ilmoita työ etumerkkeineen.",
+    "a": "Energiaperiaatteen mukaan $mgh + W = \\tfrac{1}{2}mv^2$, joten\n\n$$\\begin{aligned} W &= \\tfrac{1}{2}mv^2 - mgh \\\\ &= 1280\\,\\text{J} - 1962\\,\\text{J} \\\\ &\\approx -0{,}68\\,\\text{kJ} \\end{aligned}$$\n\nTyö on negatiivinen, koska vastusvoimat osoittavat liikettä vastaan. Mekaanista energiaa muuttui tämän verran sisäenergiaksi."
   }
 ]

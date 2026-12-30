@@ -1,0 +1,427 @@
+{
+ "title": "ITERin sisällä: laite ja fuusiovahvistus",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Tokamakin** osat",
+    "**Fuusiovahvistus** $Q$",
+    "Vahvistus ei ole sähköä"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Enemmän ulos kuin sisään?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi fuusioplasmasta on niin vaikea saada enemmän energiaa kuin siihen syötetään?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Ilmaa harvempi kaasu kuumennetaan noin 150 miljoonaan asteeseen, kymmenen kertaa kuumemmaksi kuin Auringon keskusta. Muutaman metrin päässä magneetit ovat noin −269 °C:ssa."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Kuumin pinta",
+   "left": [
+    {
+     "p": "Minkä ITERin osan pitää kestää suurin lämpövirta neliömetriä kohti?",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Diverttori, kohtiot pohjalla.",
+       "right": true
+      },
+      {
+       "text": "Keskussolenoidi."
+      },
+      {
+       "text": "Toroidaalikäämit."
+      }
+     ]
+    },
+    {
+     "p": "**A.** **Diverttori**: noin $10\\text{–}20\\,\\text{MW/m}^2$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parts",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "magnets",
+   "title": "Magneetit",
+   "left": [
+    {
+     "p": "$18$ toroidaalikäämiä: enintään $11{,}8\\,\\text{T}$. Kuusi poloidaalikäämiä muotoilee plasman.",
+     "f": false
+    },
+    {
+     "p": "**Keskussolenoidi** ajaa plasmaan jopa $15\\,\\text{MA}$:n virran.",
+     "f": "g1"
+    },
+    {
+     "p": "Kaikki **suprajohtavia**, heliumilla jäähdytettyjä noin $4\\,\\text{K}$:iin.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cross",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "vessel",
+   "title": "Plasman ympärillä",
+   "left": [
+    {
+     "p": "**Tyhjiöastia**: kaksiseinäinen teräs, $19{,}4\\,\\text{m}$ leveä; tritiumin ensimmäinen este.",
+     "f": false
+    },
+    {
+     "p": "**Vaippa**: $440$ moduulia ottaa vastaan lämmön ja neutronit.",
+     "f": "g1"
+    },
+    {
+     "p": "**Diverttori**: $54$ volframikasettia kerää lämmön ja heliumtuhkan.",
+     "f": "g2"
+    },
+    {
+     "p": "**Kryostaatti**: noin $30\\,\\text{m}$ korkea tyhjiösäiliö eristää kylmät magneetit.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false,
+     "credit": "Photo: Lauri Hellsten"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Lämmitys: nopeiden neutraaliatomien suihkut ja kahdenlaiset radioaallot, suunniteltu 50 MW. Yksi tyhjiöastian sektori on noin nelikerroksisen talon korkuinen."
+  },
+  {
+   "type": "pohdi",
+   "id": "neutron",
+   "title": "Kuka jää?",
+   "left": [
+    {
+     "p": "D–T-fuusiossa heliumydin saa $3{,}5\\,\\text{MeV}$ ja **neutroni** $14{,}1\\,\\text{MeV}$.",
+     "f": false
+    },
+    {
+     "p": "**Miksi magneettikenttä pitää heliumytimen muttei neutronia?**",
+     "f": false
+    },
+    {
+     "p": "Neutronilla ei ole varausta, joten siihen ei kohdistu magneettista voimaa.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coil",
+     "f": false,
+     "credit": "Photo: Johannes Reimer, CC BY 4.0, via Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Valokuvassa rakennetaan poloidaalikäämiä ITERin työmaalla."
+  },
+  {
+   "type": "teoria",
+   "id": "leaks",
+   "title": "Plasma vuotaa lämpöä",
+   "left": [
+    {
+     "fig": "kalvo/leak",
+     "f": false
+    },
+    {
+     "p": "Mitä kuumempi, sitä nopeammin se vuotaa. **Energian koossapitoaika**: kuinka kauan plasma pitää energiansa lämmityksen loputtua.",
+     "f": "g1"
+    },
+    {
+     "p": "Suurempi plasma menettää lämpöä hitaammin: siksi ITER on niin iso.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "gain",
+   "title": "Fuusiovahvistus",
+   "left": [
+    {
+     "math": "Q = \\frac{P_\\text{fusion}}{P_\\text{heating}}",
+     "f": false
+    },
+    {
+     "p": "$Q = 1$: **tieteellinen nollapiste**.",
+     "f": "g1"
+    },
+    {
+     "p": "JET 1997: $16\\,\\text{MW}$ $24\\,\\text{MW}$:sta, $Q \\approx 0{,}67$.",
+     "f": "g2"
+    },
+    {
+     "p": "ITERin tavoite: $Q = 10$, $500\\,\\text{MW}$ $50\\,\\text{MW}$:sta: **palava plasma**.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/power",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "Yksikään magneettinen fuusiokoe ei ole vielä saavuttanut Q = 1:tä oikealla D–T-polttoaineella. Tämä Q ei ole yhden reaktion 17,6 MeV vaan koko plasman kahden tehon suhde."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Sähköä verkkoon?",
+   "left": [
+    {
+     "p": "Jos ITERillä olisi turbiinit, jotka muuttaisivat kolmanneksen $500\\,\\text{MW}$:n lämmöstä sähköksi. **Jäisikö sähköä verkkoon?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Kyllä, noin $450\\,\\text{MW}$."
+      },
+      {
+       "text": "Kyllä, noin $170\\,\\text{MW}$."
+      },
+      {
+       "text": "Ei: laitos kuluttaisi enemmän.",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Laitos tarvitsee $110$–$620\\,\\text{MW}$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/power",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "ITERin mukaan laitos tarvitsee vähintään 110 MW ja 30 s:n huipuissa jopa 620 MW. ITERissä ei ole turbiineja eikä se tuota sähköä."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "ITERin suunniteltu pulssi",
+   "left": [
+    {
+     "p": "$P_\\text{lämmitys} = 50\\,\\text{MW}$, $P_\\text{fuusio} = 500\\,\\text{MW}$. **Laske $Q$ ja heliumydinten teho.**",
+     "f": false
+    },
+    {
+     "p": "Lämmittävätkö ne plasmaa enemmän kuin ulkoinen lämmitys?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leak",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Jokaisessa D–T-reaktiossa vapautuu 17,6 MeV ja heliumydin saa 3,5 MeV."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Tehojen ja energioiden suhteet",
+   "left": [
+    {
+     "math": "Q = \\frac{500\\,\\text{MW}}{50\\,\\text{MW}} = 10",
+     "f": "g1"
+    },
+    {
+     "math": "P_\\alpha = \\frac{3{,}5\\,\\text{MeV}}{17{,}6\\,\\text{MeV}} \\cdot 500\\,\\text{MW} = 99{,}4\\,\\text{MW}",
+     "f": "g2"
+    },
+    {
+     "answer": "$Q = 10$ ja $P_\\alpha \\approx 99\\,\\text{MW}$, noin kaksi kertaa ulkoinen lämmitys",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leak",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Heliumydin on noin neljä kertaa neutronia raskaampi, joten liikemäärän säilymisen mukaan se saa noin viidesosan energiasta."
+  },
+  {
+   "type": "oivalla",
+   "id": "electricity",
+   "title": "Vahvistus ei ole sähköä",
+   "left": [
+    {
+     "p": "$Q$ kuvaa vain plasmaa. ITER **ei tuota sähköä**.",
+     "f": false
+    },
+    {
+     "p": "Voimalaitos tarvitsee lisäksi pitkän käyntiajan, oman tritiumin, neutronien kestävyyttä ja hinnan, jonka ostajat maksavat.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/power",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "ITER on rakennettu testaamaan fysiikkaa ja tekniikkaa, ei osoittamaan, että fuusiosähkö on halpaa."
+  },
+  {
+   "type": "sovella",
+   "id": "smaller",
+   "title": "Pienempi suunnitelma",
+   "left": [
+    {
+     "p": "Suunnitteluselvitys: $80\\,\\text{MW}$ lämmitystä, $240\\,\\text{MW}$ fuusiota. **Laske $Q$ ja heliumydinten teho.**",
+     "f": false
+    },
+    {
+     "math": "Q = \\frac{240\\,\\text{MW}}{80\\,\\text{MW}} = 3{,}0",
+     "f": "g1"
+    },
+    {
+     "math": "P_\\alpha = \\frac{3{,}5}{17{,}6} \\cdot 240\\,\\text{MW}",
+     "f": "g2"
+    },
+    {
+     "answer": "$P_\\alpha \\approx 48\\,\\text{MW}$",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leak",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Osuus otetaan fuusiotehosta, ei lämmitystehosta."
+  },
+  {
+   "type": "teoria",
+   "id": "fuel",
+   "title": "Polttoainekierto",
+   "left": [
+    {
+     "fig": "kalvo/loop",
+     "f": false
+    },
+    {
+     "p": "Palamaton polttoaine käytetään uudelleen. **Tritium** on harvinaista: voimalaitoksen pitää **hyötää** sitä litiumista.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "Tritium on radioaktiivista (puoliintumisaika 12,3 v, heikko beetasäteilijä). Neutronit aktivoivat astian ja vaipan, joten robotit vaihtavat osat; betoninen biosuoja ympäröi laitetta. Reaktio pysähtyy itsestään, jos jokin vikaantuu. ITERillä on Ranskan ydinlaitoslupa (2012)."
+  },
+  {
+   "type": "sovella",
+   "id": "plant",
+   "title": "Tuleva voimalaitos",
+   "left": [
+    {
+     "p": "$Q = 20$, $100\\,\\text{MW}$ lämmitystä. Lämmitysjärjestelmien hyötysuhde on $40\\,\\%$, turbiinit muuttavat kolmanneksen sähköksi. **Riittääkö sähköä verkkoon?**",
+     "f": false
+    },
+    {
+     "math": "P_\\text{el} = \\frac{20 \\cdot 100\\,\\text{MW}}{3} \\approx 670\\,\\text{MW}",
+     "f": "g1"
+    },
+    {
+     "math": "P_\\text{draw} = \\frac{100\\,\\text{MW}}{0{,}40} = 250\\,\\text{MW}",
+     "f": "g2"
+    },
+    {
+     "answer": "Jää noin $420\\,\\text{MW}$ ennen jäähdytystä ja pumppuja",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plant",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Takaisin kysymykseen",
+   "left": [
+    {
+     "p": "**Miksi fuusioplasmasta on niin vaikea saada enemmän kuin siihen syötetään?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/cross",
+     "f": false
+    },
+    {
+     "p": "Plasma vuotaa lämpöä, joten sen on oltava kuumaa, tiheää ja koossa riittävän kauan; suuret laitteet auttavat.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

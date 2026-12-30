@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["wave"], ["de-broglie-wavelength"], ["tunnelling"]],
+  "why": [["proton"]],
+  "p1": [["slit"], ["wave", "left3"]],
+  "dots": [["probability", "left3"]],
+  "duality": [["wave-particle", "g1"], ["probability", "g2"]],
+  "broglie": [["de-broglie-wavelength"], ["kinetic-energy", "g1"], ["momentum", "g1"]],
+  "compare": [["electron", "left3"], ["de-broglie-wavelength"], ["kinetic-energy"]],
+  "diffraction": [["electron"], ["wavelength"]],
+  "solution": [["diffraction", "g4"], ["kinetic-energy"]],
+  "p2": [["energy"]],
+  "tunnel": [["energy-barrier", "g1"], ["tunnelling", "g1"]],
+  "table": [["electron"]],
+  "sunbarrier": [["proton"]],
+  "protonwave": [["proton"], ["de-broglie-wavelength"]],
+  "slow": [["weak-interaction", "g1"], ["proton", "g2"], ["neutron", "g1"]],
+  "back": [["tunnelling"], ["probability"]]
+}}

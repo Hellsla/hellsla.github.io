@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["user-person"], ["pitch-talk"]],
+  "question": [],
+  "spinoff": [["spin-off"]],
+  "two": [["spin-off"], ["carbon-dioxide", "g1"]],
+  "user": [["user-person"], ["customer"], ["value-proposition"]],
+  "who": [["user-person"], ["customer"]],
+  "claims": [["claim", "g1"]],
+  "canvas": [["evidence"]],
+  "predict": [["user-person"], ["user-need"]],
+  "side": [["user-person"]],
+  "impact": [["impact"], ["limitation", "g1"]],
+  "cost": [["cost"], ["resource", "g1"]],
+  "pitch": [["pitch-talk"]],
+  "listener": [],
+  "check": [["evidence"], ["cost"]],
+  "log": [["user-person"], ["evidence"]]
+}}

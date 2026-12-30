@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9f756992b8c03e55
+CONTENT-HASH: fee568dc4255067c
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta read from the fi-easy files against 0aec8e1f34 (last earlier report).
-- inquiry.json "Mallissa käy toisin / juuri näin" is clear and matches each option.
-- The conclusion prompt now asks whether the numbers are model values; model answer and criterion answer exactly that.
-- Hero description "syyskuun illan": no conflicting season in lesson or inquiry text.
+- Delta review: one added exit-ticket item (jumper pulls the Earth).
+- The item tests Newton's third law against unequal accelerations, a real misconception; data are sufficient.
+- Model answer names the third law, gives 0.69 kN and 1.2e-22 m/s^2 and explains the difference by mass.

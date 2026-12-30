@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa moduulin pääsisällöt: tasaisen ja tasaisesti kiihtyvän liikkeen, Newtonin lait, voimakuvion ja liikeyhtälön, painon ja kitkan, mekaanisen energian ja energiaperiaatteen sekä liikemäärän, impulssin ja törmäykset. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Pisteytyksessä sama virhe vähentää pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket myöhemmät vaiheet oikein, saat niistä pisteet.",
+ "intro": "Koe kattaa moduulin pääsisällöt: tasaisen ja tasaisesti kiihtyvän liikkeen, Newtonin lait, voimakuvion ja liikeyhtälön, painon ja kitkan, nosteen, mekaanisen energian ja energiaperiaatteen sekä liikemäärän, impulssin ja törmäykset. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Pisteytyksessä sama virhe vähentää pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket myöhemmät vaiheet oikein, saat niistä pisteet.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -153,14 +153,14 @@
      "id": "i",
      "kind": "choice",
      "points": 2,
-     "text": "Vaunu A, jonka massa on $2{,}0\\,\\text{kg}$, liikkuu nopeudella $3{,}0\\,\\text{m/s}$. Se törmää paikallaan olevaan vaunuun B, jonka massa on $1{,}0\\,\\text{kg}$. Vaunut tarttuvat yhteen eli jäävät kiinni toisiinsa ja jatkavat yhdessä. Kuinka suuri osa vaunun A liike-energiasta on törmäyksen jälkeen vaunujen yhteistä liike-energiaa?",
+     "text": "Alumiinipunnuksen tilavuus on $2{,}0\\,\\text{dm}^3$ ja massa $5{,}4\\,\\text{kg}$. Punnus riippuu levossa langan varassa kokonaan veden alla. Se ei kosketa astian pohjaa. Kuinka suurella voimalla lanka vetää punnusta? Veden tiheys on $1000\\,\\text{kg/m}^3$.",
      "options": [
-      "$33\\,\\%$",
-      "$44\\,\\%$",
-      "$67\\,\\%$",
-      "$100\\,\\%$"
+      "$20\\,\\text{N}$",
+      "$33\\,\\text{N}$",
+      "$53\\,\\text{N}$",
+      "$73\\,\\text{N}$"
      ],
-     "correct": 2,
+     "correct": 1,
      "tag": "math"
     },
     {
@@ -187,7 +187,7 @@
     "fy4-6",
     "fy4-8",
     "fy4-9",
-    "fy4-10",
+    "fy4-17",
     "fy4-11"
    ],
    "links": {

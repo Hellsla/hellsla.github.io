@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 15bbabb5cff93a2f
+CONTENT-HASH: 9ccf4df9c6df9bf4
 
 ## Blocking
 - none
@@ -8,7 +8,7 @@ CONTENT-HASH: 15bbabb5cff93a2f
 - none
 
 ## Checked
-- batch delta review: fig-1–11 and 16, fig-row, sim-390, sim-t25/50/100-390 (Alusta, readout), theory-1280-1 (Jaksonaika), open-ennusta-1280-1; feedback and solution text read from diff.
+- Delta review: fy5-7-theory-1280-1 to -3: the new cosine sentence (part 2) and the changed "unless stated otherwise" sentence (part 3); both render cleanly, layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a437da699268af99
+CONTENT-HASH: 0ec8150a1d0fd4b7
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy1-4-pohdinta-fi-easy-390, question 2 (unchanged text) — "$y$-akselin" breaks between y and the hyphen — keep them on one line in the shared component.
 
 ## Checked
-- batch delta review: sim-390, fig-1…9-390, fig-row-1280, exp-koe-1/2/3-390-1 (the three changed intros read naturally, maths typeset, nothing clipped).
+- Mode: delta (third exit question only).
+- fy1-4-pohdinta-fi-easy-390/1280 opened, answers open: nothing clipped, natural plain Finnish, decimal comma.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

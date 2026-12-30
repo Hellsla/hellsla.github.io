@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ac3ec3da71dc3600
+CONTENT-HASH: 4289cd3eb9a1f015
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json johtopaatos criteria — "omaa simulaation lukemien riviä" stacks genitives — "omaa riviä simulaation lukemista".
-- [Minor] lesson.md Energiaperiaate — "Yleisesti muutos on niiden voimien työ, …" — "Yleisesti muutos on yhtä suuri kuin niiden voimien työ, …".
-- [Minor] fig-2, fig-4 — small orange $E_\text{k}$ labels are paler than the simulation's orange text — use `#b84700` for label text if the figure palette allows.
+- none
 
 ## Checked
-- batch delta review: sim-390, t25/t100-390, sim-1280, t50-1280; figs 1–4 (390), fig-row, theory-1280-1…4; own 390 px renders of the opened Johtopäätös model answer and Tiivistelmä; bar and label colours match the figures; nothing clipped.
+- Delta review: new exit-ticket item 3 only, with its answer opened, in fy4-8-open-exit-1280; the equations render, the decimal mark is right, nothing is clipped, the wording reads naturally.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 73c909c685321706
+CONTENT-HASH: c7e7bb57e2ab36e4
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] inquiry.json arviointikriteeri: "käyttää omaa simulaation lukemien riviä" on kömpelö. Kirjoita "käyttää yhtä omaa lukemariviä simulaatiosta".
+- none
 
 ## Checked
-- batch delta review: theory-1280-1 (changed sentence), sim-390, figs 1–4, fig-row-1280, open-ennusta-1280, stage-selita-390-5/6; the changed feedback (closed) and explanation prompt were judged from the diff.
+- Delta review: new exit-ticket item 3 only, with its answer opened, in fy4-8-open-exit-1280; the equations render, the decimal mark is right, nothing is clipped, the wording reads naturally.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
