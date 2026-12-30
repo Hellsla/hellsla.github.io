@@ -1,6 +1,6 @@
-# FY2: rivit, jotka opettaja päättää erikseen
+# FY2: sisältöä tai ohjetta muuttavat rivit
 
-Näissä muuttuisi asiasisältö tai ohje, ei vain kieli. Näitä sisältömuutoksia ei ole tehty. Numerot ovat tiedostosta `README.md`.
+Opettaja hyväksyi nämä 11 riviä 2026-12-30 (B 1220, kohdat 9–19), ja ne on tehty suomeksi, selkosuomeksi ja englanniksi. Rivi fy2-2/35 tehtiin muodossa ”…ydinreaktioissa vapautuu kilogrammaa kohti paljon enemmän energiaa kuin palamisessa.” Numerot ovat tiedostosta `README.md`.
 
 | Nro | Paikka | Nyt | Ehdotus | Miksi |
 | --- | --- | --- | --- | --- |
