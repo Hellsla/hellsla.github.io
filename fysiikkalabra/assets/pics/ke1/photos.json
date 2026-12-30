@@ -64,5 +64,60 @@
     "checked": "2026-12-30",
     "width": 1440,
     "height": 360
+  },
+  "ke1-6-suola-altaat-avaruudesta.webp": {
+    "title": "Evaporation ponds in Botswana, photographed from the International Space Station (ISS014-E-15732)",
+    "creator": "NASA",
+    "source": "https://images.nasa.gov/details/iss014e15732",
+    "licence": "public domain",
+    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "edit": "Alareunan tunnusrivi rajattu pois, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 931
+  },
+  "ke1-6-suola-altaat-rannikolla.webp": {
+    "title": "Aerial image of the salt evaporation ponds in Margherita di Savoia (view from the west)",
+    "creator": "Carsten Steger",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_salt_evaporation_ponds_in_Margherita_di_Savoia_(view_from_the_west).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 864
+  },
+  "ke1-6-tislauslaitteisto.webp": {
+    "title": "Distillation Apparatus",
+    "creator": "Baminnick",
+    "source": "https://commons.wikimedia.org/wiki/File:Distillation_Apparatus.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "edit": "Rajattu vasemmasta reunasta, valmistajien nimet sumennettu, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1431,
+    "height": 1440
+  },
+  "ke1-6-kromatogrammi-varit.webp": {
+    "title": "Paper chromatography in progress",
+    "creator": "Amitchell125",
+    "source": "https://commons.wikimedia.org/wiki/File:Paper_chromatography_in_progress.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edit": "Rajattu reunoista, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1205,
+    "height": 1440
+  },
+  "ke1-6-puhdistamon-altaat.webp": {
+    "title": "Marlborough East Wastewater Treatment Plant Aerial",
+    "creator": "Nick Allen",
+    "source": "https://commons.wikimedia.org/wiki/File:Marlborough_East_Wastewater_Treatment_Plant_Aerial.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 960
   }
 }
