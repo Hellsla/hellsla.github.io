@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d4868cc746edca8d
+CONTENT-HASH: a8536af57cdb1aac
 
-Round 2: delta by the same reviewer (change list and new captures).
+Delta by the same reviewer (packet diff).
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Fixed: L1-06 and L2-06 questions are natural.
-- L1-05, L2-02, L3-02 and L3-03 rewordings keep the data, the question and the answer.
-- Levels, ids and solutions otherwise unchanged.
+- L3-04 model answer: the added ethanol and open-flame sentence is clear, correct and follows the separation step.
+- Question, answer and level unchanged.

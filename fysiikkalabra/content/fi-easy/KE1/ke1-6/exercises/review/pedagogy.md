@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ce4ec81d255b2827
+CONTENT-HASH: dacd157f0be704fb
 
-Round 2: delta by the same reviewer (change list and new captures).
+Delta by the same reviewer (packet diff).
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Fixed: L1-07 "mitä aineille tapahtuu" and the "fysikaalista" explanation.
-- Fixed: L3-04 explains "kuoriraaste"; L3-03 answer has "kerralla".
-- Data, answers and solutions otherwise unchanged.
+- L3-04 model answer: the added sentence on ethanol and open flames is plain, natural S2 Finnish and follows the separation step.
+- Question, answer and level unchanged.
