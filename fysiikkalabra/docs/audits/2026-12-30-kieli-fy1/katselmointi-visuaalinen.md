@@ -1,6 +1,6 @@
 VERDICT: PASS
 
-First batch: FAIL (findings below), all four fixed and confirmed in the second batch. Overall verdict: PASS.
+First batch: FAIL (findings below), all four fixed and confirmed in the second batch. Second and third batch: PASS. Overall verdict: PASS.
 
 Visual and editorial delta review of the FY1 language edit (`git diff f127a512 HEAD`), from the built preview pages.
 
@@ -44,3 +44,14 @@ Range `git diff 499d09f4 HEAD -- content lessons`, pages rebuilt from HEAD.
 - The added Finnish and fi-easy text of the diff was read once as changed segments (word diff): no spelling or typing errors seen.
 
 No new findings. Layout checks over the pages were not repeated.
+
+## Third batch
+
+VERDICT: PASS
+
+Range `git diff --word-diff d1f0595d HEAD -- content` (HEAD 27d30054). Every changed Finnish, fi-easy and English sentence was read: no spelling, inflection or typography errors.
+
+**Looked at** (own captures, 390 px unless said): fi-easy fy1-1 check-c2 options; the fy1-3 question "Mihin keskiarvo asettuu …"; the fy1-6 Teoria definition of acceleration; fy1-8 exit ticket, the Teoria question "Kuinka pitkä mitattavan ajan …" and the opened "poiketa keskiarvosta" feedback (fi and en); the past-tense lists in fy1-2 and fy1-7; both changed FY1-sovella passages; the changed fy1-8 slide at 1920x1080 and in 390 px reading mode. All wrap cleanly, with no clipping or overlap. Nothing seen on fy1-7 or en/fy1-8 (a look at the changed blocks, not a layout check).
+
+**Optional (Minor, wording older than this batch, does not block)**
+- `content/fi-easy/FY1/fy1-7/exercises/solutions.md:125`: "alumiinia on kaksi kertaa niin paljon tilavuutena" is stiff. Fix: "alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan".

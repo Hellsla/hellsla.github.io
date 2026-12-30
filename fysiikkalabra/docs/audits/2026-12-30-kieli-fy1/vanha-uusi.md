@@ -2069,6 +2069,9 @@ Jokainen tehty muutos. Ensin suomi, sitten kaikkien kurssien yhteinen kysymys, l
 - content/fi-easy/FY1/fy1-8/lesson.md
   - VANHA: Kuinka pitkä aika pitää vähintään mitata?
   - UUSI: Kuinka pitkä mitattavan ajan pitää vähintään olla?
+- content/fi-easy/FY1/fy1-7/exercises/solutions.md
+  - VANHA: alumiinia on kaksi kertaa niin paljon tilavuutena
+  - UUSI: alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan
 
 ## Englanti
 

@@ -12,11 +12,12 @@ Työjonon kohta 121.8, vaiheet 1 ja 2 (B 1190). Luettiin kurssin FY1 suomenkieli
 | Jaettu tiedosto `lang/fi.json`: `jaetut.json` | 5 |
 
 - Sarake Tila kertoo kunkin rivin tilan. Sarakkeessa Ehdotus on lopullinen sanamuoto; osa sanamuodoista tarkentui vaiheessa 2 ja katselmoinneissa.
+- **Katselmointien kirjaus:** lukujen omiin `review/`-kansioihin ei tehdä erillisiä raportteja. Kirjaus tehdään kolmen deltaraportin (`katselmointi-fysiikka.md`, `katselmointi-pedagogiikka.md`, `katselmointi-visuaalinen.md`) perusteella komennoilla `reviews.py approve-text` ja `approve-figures`, kun hyväksyntärivi B 1208 on mainissa.
 - B-rivien puhtaat kielikorjaukset on tehty koordinaattorin rivin B 1192 perusteella (Tila: tehty (B 1192)).
 - Kalvokuvan (fy1-3, maalitaulut) tekstit ovat lyhyemmät kuin luettelon alkuperäinen ehdotus, koska ”toistettavuus huono” samalla rivillä muiden kanssa ei mahtunut puhelimella.
 - Koko kurssissa: oppilas → opiskelija, 163 kohtaa (suomi 84, selkosuomi 79); itsearvioinnin kriteerit menneeseen muotoon, 116 kohtaa; ”Selitä ja siirrä” → ”Selitä ja sovella”, 2 kohtaa.
 - ”Mikä päättely tuottaa vastauksesi?” on nyt ”Miten päättelit vastauksesi?” kaikissa kursseissa (suomi ja selkosuomi).
-- Selkosuomessa korjattiin 104 ja englannissa 9 kohtaa, joissa oli sama epäselvyys. Luettelo on tiedoston `vanha-uusi.md` lopussa. Englannin ”times larger” jätettiin: se on vakiintunut ilmaus.
+- Selkosuomessa korjattiin 105 ja englannissa 9 kohtaa, joissa oli sama epäselvyys. Luettelo on tiedoston `vanha-uusi.md` lopussa. Englannin ”times larger” jätettiin: se on vakiintunut ilmaus.
 - Vanha → uusi kaikista tehdyistä riveistä: `vanha-uusi.md`.
 
 ## Yhteenveto
