@@ -349,7 +349,7 @@ Atoms of the same element whose nuclei have different numbers of neutrons are ca
 
 Isotopes of the same element react in almost the same way, because they have the same number of electrons.
 
-The atomic mass in the periodic table is the weighted average of the element's natural isotopes. Chlorine has two common isotopes, chlorine-35 and chlorine-37, and about three quarters of it is the former. That is why the atomic mass of chlorine, $35.45$, is not close to a whole number.
+The atomic mass in the periodic table is the weighted average of the element's natural isotopes. Chlorine has two common isotopes, chlorine-35 and chlorine-37, and about three quarters of natural chlorine is chlorine-35. That is why the atomic mass of chlorine, $35.45$, is not close to a whole number.
 
 ### Electrons are in shells
 

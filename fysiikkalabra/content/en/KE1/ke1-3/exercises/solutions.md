@@ -32,9 +32,9 @@
 **Given:** from the picture: $2$, $8$ and $5$ electrons in the shells
 **Asked:** number of outer electrons
 **Principle:** The outer electrons are in the outermost shell that has electrons.
-**Formula:** $N_\text{u} = N_\text{M}$, where $N_\text{M}$ is the number of electrons in the outermost shell, the M shell.
+**Formula:** $N_\text{outer} = N_\text{M}$, where $N_\text{M}$ is the number of electrons in the outermost shell, the M shell.
 **Conversions:** None needed: numbers of particles are counted.
-**Substitution:** $$\begin{aligned} N_\text{u} &= N_\text{M} \\ &= 5 \end{aligned}$$
+**Substitution:** $$\begin{aligned} N_\text{outer} &= N_\text{M} \\ &= 5 \end{aligned}$$
 **Answer:** $5$ outer electrons. The number is exact.
 **Sense check:** The outermost shell in the picture has five dots, and $2 + 8 + 5 = 15$ matches phosphorus.
 
