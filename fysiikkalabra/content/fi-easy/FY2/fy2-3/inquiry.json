@@ -192,7 +192,7 @@
       "type": "experiment",
       "title": "Koe 2: kilowattitunti",
       "optional": true,
-      "intro": "Laite A on vedenkeitin ($2000\\,\\text{W}$). Muuta vain sen käyttöaikaa $t_\\text{A}$ ja kirjaa simulaation lukemat vähintään kolmella käyttöajalla. Seuraa kilowattitunteina ilmoitettua energiaa $E_\\text{A}$.",
+      "intro": "Laite A on vedenkeitin ($2000\\,\\text{W}$). Muuta vain sen käyttöaikaa $t_\\text{A}$ ja kirjaa simulaation lukemat vähintään kolmella käyttöajalla. Seuraa kilowattitunteina ilmoitettua energiaa $E_\\text{A}$. Etsi käyttöaika, jolla se on $1\\,\\text{kWh}$.",
       "initial": {
         "A": "keitin",
         "tA": 10,

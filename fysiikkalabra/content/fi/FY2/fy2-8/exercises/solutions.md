@@ -285,7 +285,7 @@ Tuotanto $1000\,\text{GWh}$ on eri sarakkeessa kuin päästö, ja päästö muut
 &= 6{,}6\,\text{t}
 \end{aligned}
 $$
-**Vastaus:** $\Delta m \approx 6{,}6\,\text{t}$, kaksi merkitsevää numeroa, koska päästökertoimien erotus $330\,\tfrac{\text{g}}{\text{kWh}}$ on luettu kahden luvun erotuksena.
+**Vastaus:** $\Delta m \approx 6{,}6\,\text{t}$, kaksi merkitsevää numeroa, koska kuvasta luetut päästökertoimet $820$ ja $490\,\tfrac{\text{g}}{\text{kWh}}$ on pyöristetty kahteen merkitsevään numeroon.
 **Järkevyys:** Kivihiilellä päästö on $820 \cdot 20\,000\,\text{g} = 16{,}4\,\text{t}$ ja kaasulla $490 \cdot 20\,000\,\text{g} = 9{,}8\,\text{t}$. Erotus $16{,}4\,\text{t} - 9{,}8\,\text{t} = 6{,}6\,\text{t}$ vastaa tulosta, ja se on noin $40\,\%$ kivihiilen päästöstä.
 
 ## fy2-8-L2-10
@@ -381,7 +381,7 @@ Jos vertailu tehdään vain voimalaitoksella syntyvillä päästöillä, tuulivo
 
 Pelkkä voimalaitoksen päästö aliarvioisi siis puhtaiden tuotantotapojen päästöt ja ohittaisi esimerkiksi polttoaineketjun päästöt.
 
-e) Väite ei pidä. Taulukossa on vain kaksi vuotta, $2000$ ja $2025$, joten se osoittaa kokonaismuutoksen mutta ei sitä, mitä välivuosina tapahtui.
+e) Väitettä ei voi osoittaa todeksi taulukon avulla. Taulukossa on vain kaksi vuotta, $2000$ ja $2025$, joten se osoittaa kokonaismuutoksen mutta ei sitä, mitä välivuosina tapahtui.
 
 Kehitys on voinut olla tasaista, mutta päästökerroin on voinut myös muuttua äkillisesti esimerkiksi uuden voimalan tai sään (tuuli, vesi) takia ja jopa kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin kaikki vuodet, jotka sivu näyttää. Luku koskee lisäksi vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
 

@@ -127,7 +127,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 &400\,000\,000 : 40 \\
 &= 10\,000\,000
 \end{aligned}
-$$ litraa, joten kymmenisen miljoonaa litraa on oikea suuruusluokka. Litrat jäävät tulokseen, koska megajoulet supistuvat. Ero uraaniin on valtava, mikä sopii siihen, että ydinenergiaa vapautuu samasta ainemäärästä paljon enemmän kuin palamisessa.
+$$ litraa, joten kymmenisen miljoonaa litraa on oikea suuruusluokka. Litrat jäävät tulokseen, koska megajoulet supistuvat. Ero uraaniin on valtava, mikä sopii siihen, että ydinreaktioissa vapautuu kilogrammaa kohti paljon enemmän energiaa kuin palamisessa.
 
 ## fy2-2-L1-06
 **Kysytty:** mikä neljästä eri yksiköissä ilmoitetusta energiasta on suurin.

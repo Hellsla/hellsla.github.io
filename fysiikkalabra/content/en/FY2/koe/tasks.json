@@ -921,7 +921,7 @@
      "id": "d",
      "kind": "calc",
      "points": 7,
-     "text": "Assess the claim: “Finland already has more wind power than nuclear power, so wind power could replace nuclear power.” Justify your answer by calculating the necessary quantities from the information below the table.",
+     "text": "Assess the claim: “Finland already has more wind power than nuclear power, so wind power could replace nuclear power.” Justify your answer by calculating the annual production of wind power and nuclear power from the information given after the table.",
      "answer": [
       {
        "name": "wind",

@@ -222,7 +222,7 @@ Johtopäätös: ero lähteiden välillä ei muuta johtopäätöstä. Tuulivoiman
 ### Yleisiä virheitä
 
 - Lähteenä on hakukoneen tulossivu, tekoälyn vastaus tai sivuston etusivu, josta lukua ei löydy. Lähdemerkinnästä puuttuu julkaisija, vuosi tai lukupäivä.
-- Lähteillä on sama julkaisija. Esimerkiksi lähteet ovat saman yhtiön kaksi sivua. Toinen esimerkki on uutinen, joka vain toistaa toisen lähteen luvun.
+- Lähteet eivät ole toisistaan riippumattomia. Niillä on sama julkaisija, esimerkiksi saman yhtiön kaksi sivua. Tai toinen on uutinen, joka vain toistaa toisen lähteen luvun.
 - Lähde hylätään vain julkaisijan takia, esimerkiksi koska se on yrityksen sivu. Sen luku voi kuitenkin pitää paikkansa omalla rajauksellaan.
 - Julkaisuaika ja aineiston ajanjakso sekoitetaan.
 - Lukuja verrataan eri yksiköissä. Toinen virhe on, että muunnoksessa muunnetaan vain massan etuliite tai vain energian etuliite.

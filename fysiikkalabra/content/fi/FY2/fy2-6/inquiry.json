@@ -230,7 +230,7 @@
         },
         {
           "text": "Teho olisi pitänyt ilmoittaa megawatteina gigawattien sijaan, ja kaava on muuten oikein.",
-          "feedback": "Yksikkö ei korjaa tulosta. Jos teho laskettaisiin oikein, saataisiin $1{,}6\\,\\text{MW}$; kertolasku antaa väärän suureen, koska energia kerrottiin ajalla tehon sijaan."
+          "feedback": "Yksikkö ei korjaa tulosta. Jos teho laskettaisiin oikein, saataisiin $1{,}6\\,\\text{MW}$. Kertolaskun tulos ei ole teho lainkaan: energia pitää jakaa ajalla, ei kertoa."
         },
         {
           "text": "Laskussa ei ole virhettä, koska voimala on iso.",

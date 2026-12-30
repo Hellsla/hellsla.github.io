@@ -387,7 +387,7 @@
       "answer": 6.7,
       "unit": "GW",
       "tolerance": 0.02,
-      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto). Siinä on viikon jokaisen päivän keskimääräinen tuulivoiman teho ja sähkön kulutus. Tuulivoimaloiden nimellisteho on yhteensä $9{,}0\\,\\text{GW}$. Ydinvoimalat tuottavat koko viikon tasaisesti $3{,}5\\,\\text{GW}$. Oletetaan, että muu tuotanto ja tuonti kattavat sen, mitä tuuli- ja ydinvoima eivät kata.\n\na) Laske tuulivoiman viikossa tuottama energia gigawattitunteina. Laske myös tuulivoiman keskiteho prosentteina nimellistehosta.\n\nb) Laske jokaiselle päivälle teho, joka muiden voimalaitosten ja tuonnin pitää tuottaa. Vastaa laatikkoon suurin tällainen teho gigawatteina.\n\nc) Mitä tuulivoiman vaihtelu vaatii muulta sähköjärjestelmältä? Perustele taulukon luvuilla. Ota kantaa myös sunnuntaihin.",
+      "text": "Taulukossa on esimerkkilukuja (esimerkkiaineisto). Siinä on viikon jokaisen päivän keskimääräinen tuulivoiman teho ja sähkön kulutus. Tuulivoimaloiden nimellisteho on yhteensä $9{,}0\\,\\text{GW}$. Ydinvoimalat tuottavat koko viikon tasaisesti $3{,}5\\,\\text{GW}$. Oletetaan, että muu tuotanto ja tuonti kattavat sen, mitä tuuli- ja ydinvoima eivät kata.\n\na) Laske tuulivoiman viikossa tuottama energia gigawattitunteina. Laske myös tuulivoiman keskiteho prosentteina nimellistehosta.\n\nb) Laske jokaiselle päivälle teho, joka muiden voimalaitosten ja tuonnin pitää tuottaa. Vastaa laatikkoon suurin tällainen teho gigawatteina.\n\nc) Mitä tuulivoiman vaihtelu vaatii muulta sähköjärjestelmältä? Perustele taulukon luvuilla. Selitä myös, mitä b-kohdan tulos kertoo sunnuntaista.",
       "data": {
         "caption": "Tuulivoiman teho ja sähkön kulutus viikon aikana",
         "columns": [

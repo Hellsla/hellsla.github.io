@@ -921,7 +921,7 @@
      "id": "d",
      "kind": "calc",
      "points": 7,
-     "text": "Arvioi väitettä: ”Suomessa on jo enemmän tuulivoimaa kuin ydinvoimaa, joten tuulivoima voisi korvata ydinvoiman.” Perustele laskemalla tarvittavat suureet taulukon alla olevista tiedoista.",
+     "text": "Arvioi väitettä: ”Suomessa on jo enemmän tuulivoimaa kuin ydinvoimaa, joten tuulivoima voisi korvata ydinvoiman.” Perustele laskemalla tuulivoiman ja ydinvoiman vuosituotannot taulukon jälkeen annetuista tiedoista.",
      "answer": [
       {
        "name": "wind",
