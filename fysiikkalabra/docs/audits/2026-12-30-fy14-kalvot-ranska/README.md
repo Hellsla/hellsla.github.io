@@ -47,7 +47,15 @@ Yksi erillinen tarkastaja luki kaikki viisi sarjaa (noin 149 k). Oikeinkirjoituk
 - bonjour: sidonta on ”usein”, ei aina; nasaalivokaalisääntö (ei ennen n:ää tai m:ää); loppu-e (ei je, le); ”sinun nimesi”.
 - lire: päätetaulukon jako electric-ité. Lisäksi ”olkaa hyvä” (cadarache) ja ”Je vais bien, merci” -selitys.
 
-Sivun `fy14-fr-bonjour/unit.md` riveillä 50 ja 53 on sama liian yleinen nasaali- ja sidontasääntö; sivua ei muutettu.
+Sivun `fy14-fr-bonjour/unit.md` nasaali- ja sidontasääntö korjattiin myöhemmin samoiksi kuin kalvoissa (delta-katselmoinnit science, pedagogy, visual: PASS).
+
+## Ehdotus: sivun kartta (`kartta-nyt-uusi.png`)
+
+Sivun kartassa N-nuoli koskee nimeä Aix-en-Provence ja Toulon on rantaviivalla. Sivun kuvaa ei ole muutettu. Ehdotettu muutos `lessons/units/fy14-fr-cadarache/figures.py`:hyn: Toulon-nimi pisteen alle (`("Toulon", 5.928, 43.124, "end", 0, 62)`) ja nuoli kohtaan `P(5.90, 43.27)` (nyt `P(5.93, 43.34)`).
+
+## Sama yleistys muualla (ei muutettu)
+
+- `fy14-fr-bonjour/unit.md` r. 43–44: ”neither is a final -e” (kalvoissa rajattu: ei sanoissa je tai le).
 
 ## Mikä ei ole sanasta sanaan sivulta
 
