@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ffaf3970ec19483e
+CONTENT-HASH: 361d3e4dad94a3dc
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-13/inquiry.json:55 (ennuste-1) — vastaus seuraa suoraan yhtälöstä v = fλ, joten vain yksi vaihtoehto koettelee "voimakkaampi heilutus" -ajatusta. — Kysy myös, mitä tapahtuu välitaajuudella.
-- content/fi-easy/FY5/fy5-13/inquiry.json:126 (koe-1, koe-2) — vain taajuutta muutetaan; Miksi-kysymyksen lyhenemistä ja kiristämistä ei tutkita. — Lisää valinnainen koe, jossa L muuttuu.
-- content/fi-easy/FY5/fy5-13/lesson.md:175 — "siirtymän solmu" ja "siirtymä" otetaan käyttöön selittämättä, kun aiemmin puhuttiin poikkeamasta. — "Siirtymä tarkoittaa sitä, kuinka paljon ilma on siirtynyt paikaltaan eli sen poikkeamaa."
-- assets/sims/fy5/fy5-13/sim.js — 50 Hz:llä lukema "Solmuja 1, kupuja 1", vaikka 1,0 mm:n pakkovärähtely ei ole seisova aalto. — Mainitse käyttöohjeessa tai näytä "ei selvää seisovaa aaltoa".
-- content/fi-easy/FY5/fy5-13/inquiry.json:359 — 113 Hz:n palaute niputtaa kaksi eri virhettä. — Kysy, kumman opiskelija teki.
+- content/fi-easy/FY5/fy5-13/inquiry.json:294 (oikea-koe) — spelling "yläääntä". — "Sovellus näyttää ylä-ääntä, ei perustaajuutta."
+- content/fi-easy/FY5/fy5-13/inquiry.json:293 — the wave speed must be found from the slope before the theory stage, with no pointer to the relation. — Add to step 6: "Käytä kokeen 1 tulosta: perustaajuudella $\lambda = 2L$, ja $v = f\lambda$."
+- content/fi-easy/FY5/fy5-13/inquiry.json:294 — the data hold the open string and four frets, but the task asks for at least five frets. — "Mittaa vapaan kielen lisäksi ainakin neljällä eri nauhalla."
+- content/fi-easy/FY5/fy5-13/lesson.md:175 — "siirtymä" is used without explanation. — "Siirtymä tarkoittaa sitä, kuinka paljon ilma on siirtynyt paikaltaan."
+- content/fi-easy/FY5/fy5-13/inquiry.json:76 — "puolet suurempi" can be read as double. — "Taajuudella $150\,\text{Hz}$, joka on puolitoistakertainen."
 
 ## Checked
-- Luettu paketin oppitunti, tutkimuspolku ja lähtölippu; kaappauksista contact-1. Simulaatiota ajettiin suomenkielisellä sivulla 390 px:ssä (kieli ja suljettu putki, 300 Hz); en-version 390 ja 1280 px:n näkymät katsottiin.
-- Oppimispolku ja hook vastaavat slotin tavoitteita; Miksi-kysymyksiin vastataan.
-- Ennusteet ennen näyttöä, kokeet voivat kumota väärät vaihtoehdot.
-- Vaihtoehtokuvissa kussakin yksi tunnistettava virhe ja sitä nimeävä palaute.
-- Esimerkki vaiheistettu; lähtölippu testaa ydinasian.
+- Read the packet; checked the new optional experiment (safety, steps, model, criteria) with its answer opened at 360 px in all three languages; table and text fit.
+- Example data gives v = 256 m/s consistently; the frequencies follow 1/L.
+- The experiment tests the "shorter string, higher pitch" part of the opening question; it discloses neither prediction's answer (200 Hz string, 300 Hz closed pipe).
+- Optional and folded under further investigation, so the core path stays within one lesson.
+- Core path (predictions, two experiments, theory, staged example, checks, exit ticket) as in the last pass; exercises not judged.

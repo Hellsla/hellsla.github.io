@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2e73983215c0307c
+CONTENT-HASH: 50c45a8b82b9551c
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, tube paragraph - "the pressure varies the opposite way" is unclear - "the pressure variation follows the opposite pattern: greatest at a displacement node, smallest at an antinode".
-- [Minor] sim canvas, 390 px - the vibrator case is still cut at the left edge (as before) - add a few px of margin.
+- [Minor] inquiry.json oikea-koe model, 390 px — the stacked table shows the $L$ values small and grey, like labels, beside large $f$ values — make it a vertical two-column table ($L$, $f$ as columns).
+- [Minor] inquiry.json oikea-koe safety — "Pluck calmly" sounds translated — "Pluck gently."
+- [Minor] fy5-13-sim-390 — the vibrator case is cut off at the canvas's left edge (as before) — shift the drawing a few px right.
 
 ## Checked
-- Delta. Opened: sim-390, sim-1280, exp-koe-1-390-1, intro-1280, theory-1280-1 and -3, open-ennusta-1280-1.
-- The new Pause button fits the controls at both widths; "loop" is defined in the theory and matches the prediction text; no clipping or overflow from the changed text.
-- Feedback and model-answer wording (closed in the captures) judged from the diff.
+- batch delta review: listed sim/figure/fig-row captures; new experiment with model answer opened at 390 and 1280 px (own captures).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

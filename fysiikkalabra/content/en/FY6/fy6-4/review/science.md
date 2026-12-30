@@ -1,14 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: a17d38e0c363125e
+VERDICT: FAIL
+CONTENT-HASH: 9b428834719a40de
 
 ## Blocking
-None.
+- **A (causality)** `inquiry.json`, `oikea-koe`, model answer, third bullet: "The battery is weak: its voltage drops when the current grows. That is why the terminal voltage is smaller in the parallel connection." — the cause is wrong. The terminal voltage of every real battery drops when the current grows (internal resistance, taught in fy6-8), not only that of a weak one. The example data (4.47 V to 4.40 V for 33 mA more, about 2 ohm) show an ordinary battery. The lesson's theory calls its battery ideal, so the student would conclude that a good battery keeps its voltage and that this normal result is a fault. Suggested: "The voltage of the battery drops slightly when the current grows: a real battery is not ideal. That is why the terminal voltage is smaller in the parallel connection. In a weak battery the voltage drops more."
 
 ## Polish
-- inquiry.json:112 (with assets/sims/fy6/fy6-4/sim.js, `kk`) — above a total current of 0.6 A all dot speeds are scaled down together, so in parallel the dots of branch 1 slow down when R2 is made smaller although I1 is unchanged; the readings stay right and the suggested experiment values (at most 0.18 A) are not affected — add one sentence to the howto: compare speeds within one picture, read sizes from the meters.
+None.
 
 ## Checked
-- Delta review of 117.4: only the changed lines were judged, in context. The rest stands on the PASS of version a136957f0d715a14.
-- New exit question recomputed from its text: 90 and 45 ohm in parallel 30 ohm, whole circuit 90 ohm, 0.10 A, 3.0 V, 66.7 mA. Agrees; negligible internal resistance is stated; the named mistake (9.0 V : 45 ohm = 0.20 A) is a real one.
-- Scope: series and parallel connection and Ohm's law only.
-- Numbers of the changed files compared across fi, en and fi-easy by script: no difference.
+batch delta review: new optional experiment `oikea-koe` only. Recomputed: nominal series 9.4 mA (1.41 V and 3.09 V), nominal parallel 30.0 + 13.6 = 43.6 mA; example data give 150.5 and 330 ohm in series, 151 and 333 ohm in parallel (within a few per cent); 1.40 + 3.07 = 4.47 V, 29.1 + 13.2 = 42.3 mA; largest power 0.135 W < 0.25 W; meter ranges, ammeter short circuit and criteria right.

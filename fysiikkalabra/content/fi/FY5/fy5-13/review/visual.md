@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5564a6e61f2b3182
+CONTENT-HASH: ae43fbf0aa391fa5
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, closed-pipe prediction, 150 Hz feedback — "ovat perustaajuuden kokonaislukukertoja ... joten ... parittomia kertoja" says nearly the same twice and reads as a contradiction — "Koska putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä, ominaistaajuudet ovat vain perustaajuuden parittomia monikertoja."
-- [Minor] lesson.md, Ilmapatsas putkessa — "paine vaihtelee päinvastoin" is terse — "Paineen vaihtelu on päinvastainen: suurinta siirtymän solmussa ja pienintä kuvussa."
+- [Minor] inquiry.json oikea-koe model, 390 px — the stacked table shows the $L$ values small and grey, like labels, beside large $f$ values — make it a vertical two-column table ($L$, $f$ as columns).
+- [Minor] fy5-13-sim-390 — the vibrator case is cut off at the canvas's left edge (as before) — shift the drawing a few px right.
 
 ## Checked
-- batch delta review: sim-390, sim-1280 (Tauko button), all fig-*-390 (incl. changed pipe figure title), theory-1280-2 and -3; text diffs.
+- batch delta review: listed sim/figure/fig-row captures; new experiment with model answer opened at 390 and 1280 px (own captures).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
