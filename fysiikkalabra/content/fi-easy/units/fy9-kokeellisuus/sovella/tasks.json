@@ -50,8 +50,8 @@
           "points": 4,
           "text": "Miten lasket tuloksen mittauksistasi? Miten osoitat, että kenkien ero on todellinen eikä vain mittausten vaihtelua?",
           "hints": [
-            "Minkä suureen mittaus antaa suoraan, ja minkä suureen siitä lasketaan? Miten yksi mittaus muuttuu pidon luvuksi?",
-            "Kallistuksessa liukumisen raja on lepokitkan raja $\\mu_0 N$. Mitkä voimat ovat silloin tasapainossa lautaa pitkin? Vedossa raja on myös $\\mu_0 N$, missä $N = mg$.",
+            "Minkä suureen mittaus antaa suoraan, ja minkä suureen siitä lasketaan? Miten yhdestä mittauksesta lasketaan pitoa kuvaava luku?",
+            "Kallistuksessa liukumisen raja on lepokitkan raja $\\mu_0 N$. Mitkä voimat ovat silloin tasapainossa laudan suunnassa? Vedossa raja on myös $\\mu_0 N$, missä $N = mg$.",
             "Laske kummallekin kengälle keskiarvo ja vaihteluvälin puolikas. Piirrä kummankin tulos lukusuoralle välinä. Miltä välit näyttävät, jos ero on todellinen? Miltä ne näyttävät, jos ero ei ole todellinen?"
           ],
           "criteria": [
@@ -228,7 +228,7 @@
           "points": 3,
           "text": "Lämpöä häviää kokeen aikana ympäristöön. Tuleeko ominaislämpökapasiteetista liian suuri vai liian pieni? Perustele. Kerro myös, miten vaikutusta pienennetään.",
           "hints": [
-            "Osa vastuksen energiasta häviää ympäristöön. Lämmittääkö öljy silloin saman energian kuin laskussa oletetaan? Mitä se tekee lämpötilan nousunopeudelle?",
+            "Osa vastuksen energiasta häviää ympäristöön. Lämmittääkö öljy silloin saman energian kuin laskussa oletetaan? Miten se vaikuttaa lämpötilan nousunopeuteen?",
             "Tulos lasketaan kaavalla $c = \\dfrac{P}{mk}$. Miten $c$ muuttuu, jos todellinen kulmakerroin $k$ on pienempi kuin silloin, kun lämpöä ei häviä?",
             "Keksi yksi toimenpide, joka pienentää häviöitä. Keksi myös yksi keino, jolla häviöiden vaikutuksen voi arvioida mittauksesta."
           ],
@@ -721,7 +721,7 @@
           "hints": [
             "Jos hidastuvuus on vakio, millainen liike on kyseessä? Mikä yhtälö yhdistää nopeuden, hidastuvuuden ja matkan ilman aikaa?",
             "Tasaisesti hidastuvassa liikkeessä pysähtyvälle pyörälle pätee $v^2 = 2as$. Ratkaise tästä $s$. Katso, miten $s$ riippuu nopeudesta $v$.",
-            "Mitä jarrutusmatkalle tapahtuu, kun nopeus kaksinkertaistuu? Valitse akseleiksi suureet, joilla kuvaaja on suora. Mihin suora kulkee, kun nopeus on nolla?"
+            "Mitä jarrutusmatkalle tapahtuu, kun nopeus kaksinkertaistuu? Valitse akseleiksi suureet, joilla kuvaaja on suora. Minkä pisteen kautta suora kulkee, kun nopeus on nolla?"
           ],
           "criteria": [
             {
@@ -1099,7 +1099,7 @@
           "hints": [
             "Mitä suora kertoo $B$:n ja $I$:n yhteydestä? Kuinka kaukana mitatusta virta-alueesta tarvittava arvo on?",
             "Suora kulkee käytännössä origon kautta, joten $B = kI$ ja $I = \\dfrac{B}{k}$. Mikä on kulmakerroin $k$ a-kohdasta?",
-            "Käytä samoja yksiköitä kuin kulmakertoimessa. Laske virta. Vertaa tulosta suurimpaan mitattuun virtaan. Mieti, mitä se tekee tuloksen luotettavuudelle."
+            "Käytä samoja yksiköitä kuin kulmakertoimessa. Laske virta. Vertaa tulosta suurimpaan mitattuun virtaan. Mieti, miten se vaikuttaa tuloksen luotettavuuteen."
           ],
           "answer": {
             "value": 4.9,
@@ -1223,7 +1223,7 @@
         "fy6-2",
         "fy1-3"
       ],
-      "text": "Opiskelija tutkii vanhan $4{,}5\\,\\text{V}$:n pariston lähdejännitettä $E$ ja sisäistä resistanssia $R_\\text{s}$. Pariston napoihin on kytketty muuttuva vastus, jonka resistanssia säätämällä virtaa $I$ muutetaan. Ampeerimittari on pariston ja muuttuvan vastuksen välisessä johdossa, ja volttimittari on kytketty muuttuvan vastuksen rinnalle. Ampeerimittarin kyljessä ilmoitettu resistanssi on $0{,}50\\,\\Omega$. Mittarit näyttivät seuraavat lukemat.\n\n| $I\\ (\\text{A})$ | $0{,}10$ | $0{,}20$ | $0{,}30$ | $0{,}40$ | $0{,}50$ |\n|---|---|---|---|---|---|\n| $U\\ (\\text{V})$ | $4{,}29$ | $4{,}06$ | $3{,}84$ | $3{,}60$ | $3{,}37$ |\n\nMittausten malli on $U = E - R I$, missä $R$ on virran kulkemisen vuoksi jännitettä pienentävä resistanssi.",
+      "text": "Opiskelija tutkii vanhan $4{,}5\\,\\text{V}$:n pariston lähdejännitettä $E$ ja sisäistä resistanssia $R_\\text{s}$. Pariston napoihin on kytketty muuttuva vastus, jonka resistanssia säätämällä virtaa $I$ muutetaan. Ampeerimittari on pariston ja muuttuvan vastuksen välisessä johdossa, ja volttimittari on kytketty muuttuvan vastuksen rinnalle. Ampeerimittarin kyljessä ilmoitettu resistanssi on $0{,}50\\,\\Omega$. Mittarit näyttivät seuraavat lukemat.\n\n| $I\\ (\\text{A})$ | $0{,}10$ | $0{,}20$ | $0{,}30$ | $0{,}40$ | $0{,}50$ |\n|---|---|---|---|---|---|\n| $U\\ (\\text{V})$ | $4{,}29$ | $4{,}06$ | $3{,}84$ | $3{,}60$ | $3{,}37$ |\n\nMittausten malli on $U = E - R I$, missä $R$ on resistanssi, jonka vuoksi jännite pienenee virran kasvaessa.",
       "parts": [
         {
           "id": "a",
@@ -1259,7 +1259,7 @@
           "points": 4,
           "text": "Määritä pariston lähdejännite ja sisäinen resistanssi mittauksista.",
           "hints": [
-            "Mikä suure on kulmakerroin, kun $U$ piirretään virran $I$ funktiona? Mikä suoran kohta kertoo suuruuden $E$?",
+            "Mikä suure on kulmakerroin, kun $U$ piirretään virran $I$ funktiona? Mikä suoran kohta kertoo lähdejännitteen $E$?",
             "$U = E - R I$ on suoran yhtälö, jonka kulmakerroin on $-R$. Sovita pisteisiin suora ja laske $\\dfrac{\\Delta U}{\\Delta I}$ kahdesta kaukana toisistaan olevasta suoran pisteestä.",
             "Ratkaise $E$ yhden rivin arvoista: $E = U + R I$."
           ],
@@ -1306,7 +1306,7 @@
           "points": 4,
           "text": "Mikä osa b-kohdan tuloksesta ei kuulu paristolle? Laske pariston oma sisäinen resistanssi. Kuinka monta prosenttia b-kohdan tulos on liian suuri pariston omaan sisäiseen resistanssiin verrattuna?",
           "hints": [
-            "Mikä virtaa läpi sekä ampeerimittarin että pariston? Mihin kohtaan piiriä volttimittari on kytketty, ja mitkä resistanssit sen ja pariston välissä ovat?",
+            "Kulkeeko ampeerimittarin ja pariston läpi sama virta? Mihin kohtaan piiriä volttimittari on kytketty, ja mitkä resistanssit sen ja pariston välissä ovat?",
             "Virran $I$ kulkiessa jännite pienenee pariston sisäisen resistanssin ja ampeerimittarin resistanssin yli: $R = R_\\text{s} + R_\\text{A}$.",
             "$R_\\text{s} = R - R_\\text{A}$. Virhe suhteessa oikeaan arvoon on $\\dfrac{R - R_\\text{s}}{R_\\text{s}} \\cdot 100\\,\\%$."
           ],
@@ -1328,7 +1328,7 @@
             {
               "key": "error_sources",
               "points": 1,
-              "detail": "Ampeerimittari on pariston ja volttimittarin välissä, joten volttimittarin näyttämä pienenee myös ampeerimittarin yli: $R = R_\\text{s} + R_\\text{A}$."
+              "detail": "Ampeerimittari on pariston ja volttimittarin välissä, joten osa jännitteestä on ampeerimittarin yli ja volttimittarin lukema pienenee myös sen verran: $R = R_\\text{s} + R_\\text{A}$."
             },
             {
               "key": "equation",
@@ -1430,7 +1430,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$n = \\dfrac{0{,}576}{0{,}397} \\approx 1{,}45$ ilman yksikköä; kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: kun jokaista lukemaa siirretään $\\pm 0{,}5^\\circ$ haitallisimmalla tavalla, $n$ vaihtelee välillä noin $1{,}37\\text{–}1{,}54$, joten epävarmuus on noin $\\pm 0{,}08$. Väliarvo $1{,}45$ pidetään mukana d-kohdan vertailua varten."
+              "detail": "$n = \\dfrac{0{,}576}{0{,}397} \\approx 1{,}45$ ilman yksikköä; kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: kun jokaista lukemaa siirretään $\\pm 0{,}5^\\circ$ haitallisimmalla tavalla, $n$ vaihtelee välillä noin $1{,}37\\text{–}1{,}54$, joten epävarmuus on noin $\\pm 0{,}08$. Välitulos $1{,}45$ pidetään mukana d-kohdan vertailua varten."
             },
             {
               "key": "reasonableness",
@@ -1471,7 +1471,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Kulmakiekon lukeman epävarmuus on puoli asteikkoväliä, $\\Delta\\alpha = 0{,}5^\\circ$. Laske, kuinka monta prosenttia $\\sin\\alpha_1$ muuttuu, kun kulma muuttuu $0{,}5^\\circ$ (prosentti koskee siis sinin muutosta, ei itse $0{,}5^\\circ$:ta), kun tulokulma on $20^\\circ$ ja kun se on $70^\\circ$. Kummalla kulmalla mittaus on tarkempi, ja mitä se kertoo mittausalueen valinnasta?",
+          "text": "Kulmakiekon lukeman epävarmuus on puoli asteikkoväliä, $\\Delta\\alpha = 0{,}5^\\circ$. Laske, kuinka monta prosenttia $\\sin\\alpha_1$:n arvo muuttuu, kun kulma muuttuu $0{,}5^\\circ$ (prosentit koskevat sinin arvoa, eivät itse $0{,}5^\\circ$:ta). Tee lasku kahdella tulokulmalla, $20^\\circ$ ja $70^\\circ$. Kummalla kulmalla mittaus on tarkempi, ja mitä se kertoo mittausalueen valinnasta?",
           "hints": [
             "Kuinka paljon $\\sin\\alpha$ muuttuu, kun kulma muuttuu hieman? Muunna epävarmuus asteista radiaaneiksi.",
             "$\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$, kun $\\Delta\\alpha$ on radiaaneina, ja $\\varepsilon = \\dfrac{\\Delta(\\sin\\alpha)}{\\sin\\alpha}$.",
@@ -1505,12 +1505,12 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Tulokset ovat prosentteja ja kahden merkitsevän numeron tarkkuudella, koska tulokulmat $20^\\circ$ ja $70^\\circ$ on annettu kahdella numerolla. Epävarmuuden $0{,}5^\\circ$ arvio on karkea, joten tuloksen kaksi numeroa kertovat lähinnä suhteen $7{,}5$."
+              "detail": "Tulokset ovat prosentteja ja kahden merkitsevän numeron tarkkuudella, koska tulokulmat $20^\\circ$ ja $70^\\circ$ on annettu kahdella numerolla. Epävarmuuden $0{,}5^\\circ$ arvio on karkea, joten tuloksista kannattaa lukea lähinnä se, että epävarmuuksien suhde on noin $7{,}5$."
             },
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Suurella kulmalla suhteellinen epävarmuus on noin $7{,}5$ kertaa pienempi, joten mittaus tehdään pääosin suurilla tulokulmilla. Aivan lähellä $90^\\circ$ säde kulkee pinnan suuntaisesti ja sen suunta on vaikea lukea."
+              "detail": "Pienellä kulmalla suhteellinen epävarmuus on noin $7{,}5$-kertainen suureen kulmaan verrattuna, joten mittaus tehdään pääosin suurilla tulokulmilla. Aivan lähellä $90^\\circ$ säde kulkee pinnan suuntaisesti ja sen suunta on vaikea lukea."
             }
           ]
         },

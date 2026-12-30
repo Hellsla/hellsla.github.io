@@ -483,7 +483,7 @@ m(g + a) &= 72{,}0\,\text{kg} \\
 \end{aligned}
 $$, $\Delta p_\text{m} = \dfrac{792{,}7\,\text{N}}{0{,}30 \cdot 0{,}070\,69\,\text{m}^2} = 37\,380\,\text{Pa}$ ja $s = \dfrac{60\,000\,\text{Pa}}{37\,380\,\text{Pa}} = 1{,}6$
 **Mallivastaus:** Märällä lasilla tarvitaan $\Delta p_\text{m} \approx 37\,\text{kPa}$. Vastauksessa on kaksi merkitsevää numeroa, kuten kitkakertoimessa $0{,}30$. Nostimen $60\,\text{kPa}$ riittää juuri ja juuri pitämään levyn. Varmuuskerroin on kuitenkin vain $s \approx 1{,}6$, ja ohje vaatii vähintään kaksi. Pystynosto märällä lasilla ei täytä ohjetta. Asentaja ei saa nostaa märkää levyä pystyssä tällä nostimella. Lasi on kuivattava, tai on käytettävä kahta laikkaa, jolloin ala kaksinkertaistuu.
-**Järkevyys:** Märkä kitka on puolet kuivasta, joten alipaine on kaksinkertainen kuivaan $18{,}7\,\text{kPa}$:iin verrattuna ($2 \cdot 18{,}7 \approx 37$). Kuivana varmuuskerroin on $60 : 18{,}7 \approx 3{,}2$ ja vaakanostossa $60 : 11{,}2 \approx 5{,}4$. Pystyasento on vaativampi, koska paineen voima on kohtisuorassa lasin pintaa vastaan eli vaakasuora. Se ei kannata painoa lainkaan. Painon kantaa kitka.
+**Järkevyys:** Märän lasin kitkakerroin on puolet kuivan lasin kitkakertoimesta, joten alipaine on kaksinkertainen kuivaan $18{,}7\,\text{kPa}$:iin verrattuna ($2 \cdot 18{,}7 \approx 37$). Kuivana varmuuskerroin on $60 : 18{,}7 \approx 3{,}2$ ja vaakanostossa $60 : 11{,}2 \approx 5{,}4$. Pystyasento on vaativampi, koska paineen voima on kohtisuorassa lasin pintaa vastaan eli vaakasuora. Se ei kannata painoa lainkaan. Painon kantaa kitka.
 
 ### Yleisiä virheitä
 - a-kohdassa pinta-ala lasketaan halkaisijasta eikä säteestä.
@@ -773,7 +773,7 @@ G &= 1{,}103\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 10{,}8\,\text{N} \\
 a &= \dfrac{18{,}0\,\text{N} - 10{,}8\,\text{N}}{1{,}103\,\text{kg}} \\ &= 6{,}51\,\text{m/s}^2
 \end{aligned}
 $$
-**Vastaus:** Alkukiihtyvyys on $a \approx 6{,}5\,\text{m/s}^2$ ylöspäin (laskettu arvo $6{,}51\,\text{m/s}^2$). Tulos on kaksi tai kolme merkitsevää numeroa, koska kuoren massa $0{,}85\,\text{kg}$ on annettu kahdella.
+**Vastaus:** Alkukiihtyvyys on $a \approx 6{,}5\,\text{m/s}^2$ ylöspäin (laskettu arvo $6{,}51\,\text{m/s}^2$). Tulokseen jätetään kaksi tai kolme merkitsevää numeroa, koska kuoren massa $0{,}85\,\text{kg}$ on annettu kahdella.
 **Järkevyys:** Noste on $18{,}0\,\text{N} : 10{,}8\,\text{N} \approx 1{,}7$-kertainen kokonaispainoon verrattuna. Siksi pallo nousee jyrkästi. Tarkistus: pallo syrjäyttää ilmaa $1{,}223 \cdot 1{,}5\,\text{kg} = 1{,}83\,\text{kg}$. Sen paino on $18{,}0\,\text{N}$. Todellinen alkukiihtyvyys on pienempi. Ilmanvastus ja pallon mukana liikkuva ilma jarruttavat.
 
 ### c)
@@ -794,7 +794,7 @@ Oletukset: heliumin paine ja lämpötila ovat samat kuin ympäröivän ilman. Ku
 
 ### Yleisiä virheitä
 - a-kohdassa lämpötilaa ei muuteta kelvineiksi tai painetta pascaleiksi.
-- b-kohdassa ilman tiheytenä käytetään luvun arvoa $1{,}29\,\text{kg/m}^3$, joka on $0\,{}^\circ\text{C}$:n arvo. Lämpötilassa $15\,{}^\circ\text{C}$ tiheys on $1{,}22\,\text{kg/m}^3$, ja ero kasvattaa kiihtyvyyttä noin $14\,\%$ ($7{,}4\,\text{m/s}^2$).
+- b-kohdassa ilman tiheytenä käytetään luvussa *Noste* annettua arvoa $1{,}29\,\text{kg/m}^3$, joka on $0\,{}^\circ\text{C}$:n arvo. Lämpötilassa $15\,{}^\circ\text{C}$ tiheys on $1{,}22\,\text{kg/m}^3$, ja ero kasvattaa kiihtyvyyttä noin $14\,\%$ ($7{,}4\,\text{m/s}^2$).
 - b-kohdassa nosteeksi lasketaan heliumin paino $\rho_\text{He} V g$ syrjäytetyn ilman painon sijasta.
 - b-kohdassa kiihtyvään massaan otetaan vain kuoren massa tai painoon ei lasketa heliumin painoa.
 - c-kohdassa väitetään nosteen pienenevän, koska ilma ohenee, vaikka pallo laajenee samalla.

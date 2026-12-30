@@ -50,7 +50,7 @@ $$. Vastauksessa on kolme merkitsevää numeroa kuten puoliintumisajassa.
 
 ### Yleisiä virheitä
 - a-kohdassa beeta miinus -hajoamisessa järjestysluku pienennetään tai massaluku muutetaan. Joskus antineutriino unohdetaan.
-- a-kohdassa energia sijoitetaan kiloelektronivoltteina kaavaan, jossa $h$ on jouleina.
+- a-kohdassa energia sijoitetaan kiloelektronivoltteina kaavaan, jossa $h$ on yksikössä $\text{J}\,\text{s}$.
 - b-kohdassa aktiivisuus puolitetaan vain kerran, koska aikaa on ”noin yksi puoliintumisaika”. Joskus aktiivisuutta vähennetään lineaarisesti eli tasaisesti.
 - c-kohdassa unohdetaan kertoa massalla, tai sievertit muunnetaan millisieverteiksi väärään suuntaan.
 - d-kohdassa puoliintumisaika sijoitetaan vuosina. Silloin ytimiä saadaan $3{,}2 \cdot 10^{7}$-kertaisesti liian vähän (vuoden sekuntimäärä).
@@ -104,7 +104,7 @@ Kirkkaita viivoja nähtäisiin, jos katsottaisiin harvaa kuumaa kaasua ilman jat
 
 ### Yleisiä virheitä
 - a-kohdassa lasketaan yhden tason energia, esimerkiksi $|E_3| = 1{,}51\,\text{eV}$, eikä tasojen erotusta.
-- a-kohdassa elektronivoltit sijoitetaan kaavaan, jossa $h$ on jouleina. Silloin aallonpituudeksi tulee noin $10^{-25}\,\text{m}$, eli tulos on noin $10^{19}$ kertaa liian pieni.
+- a-kohdassa elektronivoltit sijoitetaan kaavaan, jossa $h$ on yksikössä $\text{J}\,\text{s}$. Silloin aallonpituudeksi tulee noin $10^{-25}\,\text{m}$, eli tulos on noin $10^{19}$ kertaa liian pieni.
 - b-kohdassa punasiirtymä lasketaan jakamalla havaitulla aallonpituudella, tai jakaminen unohdetaan. Silloin $z = 15{,}5$.
 - b-kohdassa nopeus sijoitetaan metreinä sekunnissa Hubblen lakiin, vaikka $H_0$ on yksikössä $\tfrac{\text{km/s}}{\text{Mpc}}$.
 - c-kohdassa syaaniin viivaan lisätään sama $15{,}5\,\text{nm}$ kuin punaiseen viivaan. Sama on kuitenkin vain suhteellinen muutos.
@@ -478,7 +478,7 @@ Polttoaineeseen päätyi laserien ottamasta energiasta vain $\dfrac{2{,}05\,\tex
 
 Lisäksi vapautunutta energiaa ei muutettu sähköksi. Oletetaan, että energia otettaisiin talteen lämpönä ja lämpövoimala muuttaisi siitä kolmasosan sähköksi. Silloin sähköä saataisiin noin $\tfrac{1}{3} \cdot 3{,}15\,\text{MJ} = 1{,}05\,\text{MJ}$. Se on noin $0{,}35\,\%$ eli alle puoli prosenttia energiasta, joka otettiin verkosta.
 
-Koko laitteisto kulutti siis noin sata kertaa enemmän energiaa kuin fuusiossa vapautui. Voimalassa fuusiosta saadun sähköenergian pitäisi olla selvästi suurempi kuin sähköenergia, jonka laitteisto ottaa. Lisäksi laukauksia pitäisi toistaa jatkuvasti.
+Koko laitteisto kulutti siis noin satakertaisen määrän energiaa fuusiossa vapautuneeseen verrattuna. Voimalassa fuusiosta saadun sähköenergian pitäisi olla selvästi suurempi kuin sähköenergia, jonka laitteisto ottaa. Lisäksi laukauksia pitäisi toistaa jatkuvasti.
 
 ### e)
 **Kysytty:** mitä keksityssä otsikossa pitäisi täsmentää ja miksi tulos ei riko energian säilymistä
@@ -529,7 +529,7 @@ $$ Se on noin $35$ nanogrammaa.
 \end{aligned}
 $$
 **Vastaus:** $\mu \approx 0{,}14\,\dfrac{1}{\text{cm}}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa. Seuraavissa kohdissa käytetään tarkempaa arvoa $\mu = 0{,}1386\,\dfrac{1}{\text{cm}}$. Silloin pyöristys ei kasva.
-**Järkevyys:** Kun $d = 1/\mu \approx 7{,}2\,\text{cm}$, annosnopeus on pudonnut tekijään $1/e \approx 0{,}37$. Puoliintumispaksuus on $\dfrac{\ln 2}{\mu} \approx 5{,}0\,\text{cm}$. Kuvaajassa annosnopeus on kohdassa $5\,\text{cm}$ noin $40\,\mu\text{Sv/h}$ eli puolet alkuarvosta. Se sopii tulokseen.
+**Järkevyys:** Kun $d = 1/\mu \approx 7{,}2\,\text{cm}$, annosnopeus on pienentynyt alkuarvostaan osuuteen $1/e \approx 0{,}37$. Puoliintumispaksuus on $\dfrac{\ln 2}{\mu} \approx 5{,}0\,\text{cm}$. Kuvaajassa annosnopeus on kohdassa $5\,\text{cm}$ noin $40\,\mu\text{Sv/h}$ eli puolet alkuarvosta. Se sopii tulokseen.
 
 ### b)
 **Annettu:** $\dot{H}_0 = 80\,\mu\text{Sv/h}$, $\mu = 0{,}1386\,\dfrac{1}{\text{cm}}$ ja $d = 18\,\text{cm}$
@@ -588,7 +588,7 @@ d &= \dfrac{\ln(80\,\mu\text{Sv/h} : 3{,}03\,\mu\text{Sv/h})}{0{,}1386\,\text{1/
 \end{aligned}
 $$
 **Vastaus:** Seinän pitää olla vähintään $24\,\text{cm}$ paksu. Tulos pyöristetään ylöspäin. Paksuus $23\,\text{cm}$ antaisi annosnopeuden $3{,}3\,\mu\text{Sv/h}$ ja annoksen, joka on yli $1{,}0\,\text{mSv}$. Tuloksessa on kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Paksuus $24\,\text{cm}$ on kuvaajan alueella, koska kuvaaja päättyy kohtaan $25\,\text{cm}$. Kuvaajalla annosnopeus on siinä noin $2{,}9\,\mu\text{Sv/h}$. Se on alle rajan $3{,}03\,\mu\text{Sv/h}$. Seinän pitää olla paksumpi kuin nykyinen $18\,\text{cm}$, koska nykyinen seinä ylitti rajan.
+**Järkevyys:** Paksuus $24\,\text{cm}$ on kuvaajan alueella, koska kuvaaja päättyy kohtaan $25\,\text{cm}$. Kuvaajalla annosnopeus on siinä noin $2{,}9\,\mu\text{Sv/h}$. Se on alle rajan $3{,}03\,\mu\text{Sv/h}$. Seinän pitää olla paksumpi kuin nykyinen $18\,\text{cm}$, koska nykyisen seinän takana annos ylittää rajan.
 **Oletukset:** Malli ei ota sirontaa huomioon. Seinästä ja ympäristöstä sironnut säteily antaa lisäannoksen, joten todellinen annosnopeus on laskettua suurempi. Tulos on liian pieni myös, jos lähde vaihdetaan vahvempaan tai oleskeluaika pitenee. Siksi oikea seinä kannattaa tehdä tulosta paksummaksi, esimerkiksi $25\,\text{cm}$ tai enemmän.
 
 ### Yleisiä virheitä

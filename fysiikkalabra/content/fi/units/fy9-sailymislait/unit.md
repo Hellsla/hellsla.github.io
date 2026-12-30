@@ -604,13 +604,13 @@ Hyötysuhteen $\eta = \tfrac{P_\text{a}}{P_\text{o}}$ avulla sähköteho on
 
 $$P_\text{tuuli} = \eta P_\text{o} = \tfrac12\,\eta\rho A v^3$$
 
-Nopeus on kolmannessa potenssissa, koska nopeampi tuuli tuo roottorin läpi sekä enemmän ilmaa että enemmän energiaa jokaista ilmakilogrammaa kohden. Tulos olettaa hyötysuhteen vakioksi, joten se pätee, kun voimala toimii nimellistehoaan pienemmällä teholla.
+Nopeus on kolmannessa potenssissa, koska nopeampi tuuli tuo roottorin läpi sekä enemmän ilmaa että enemmän energiaa jokaista ilmakilogrammaa kohden. Tuloksessa hyötysuhde on oletettu vakioksi, joten se pätee, kun voimala toimii nimellistehoaan pienemmällä teholla.
 ```
 
 ## Yleisiä virheitä {Virheet}
 
 - **Liike-energia ja liikemäärä sekaisin.** Törmäyksessä liikemäärä säilyy, liike-energia vain kimmoisassa törmäyksessä. Liikemäärä ei muutu sisäenergiaksi: sisäenergiaksi muuttuu liike-energiaa.
-- **Etumerkit unohtuvat.** Kimpoava pallo muuttaa liikemääräänsä enemmän kuin pysähtyvä: samalla nopeudella kimpoavalle pallolle $\Delta p = -mv - mv = -2mv$.
+- **Etumerkit unohtuvat.** Kimpoavan pallon liikemäärä muuttuu enemmän kuin pysähtyvän: samalla nopeudella kimpoavalle pallolle $\Delta p = -mv - mv = -2mv$.
 - **Kitka katoaa energiaperiaatteesta.** Kitkan työ on negatiivinen, ja se muuttaa mekaanista energiaa sisäenergiaksi; se ei synnytä eikä hävitä energiaa.
 - **Kilometrit tunnissa sijoitetaan suoraan.** $72\,\text{km/h} = 72 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 20\,\text{m/s}$, ennen kuin nopeus korotetaan toiseen.
 - **Nopeuden neliö unohtuu.** Kaksinkertainen nopeus nelinkertaistaa liike-energian ja jarrutusmatkan, ja tuulen teho kasvaa kahdeksankertaiseksi.

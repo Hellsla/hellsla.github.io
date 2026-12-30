@@ -8,10 +8,10 @@
 
 ## Ydinajatus
 
-Tunnin tehtävät alkavat samasta ajatuksesta: **varaus synnyttää ympärilleen sähkökentän, ja kenttä kohdistaa toiseen varaukseen voiman** $\overline{F} = q\overline{E}$. Positiiviseen varaukseen voima osoittaa kentän suuntaan ja negatiiviseen kenttää vastaan. Kun kenttä siirtää varausta, se tekee työtä, ja varauksen potentiaalienergia muuttuu kuten pallon korkeusenergia painovoimakentässä. Kondensaattori varastoi energiaa levyjensä väliseen kenttään. Puolijohdekomponentit ja sähköturvallisuus palaavat samoihin suureisiin: jännite, virta ja eristeen kestämä kenttä.
+Tunnin tehtävät alkavat samasta ajatuksesta: **varaus synnyttää ympärilleen sähkökentän, ja kenttä kohdistaa toiseen varaukseen voiman** $\overline{F} = q\overline{E}$. Positiiviseen varaukseen kohdistuva voima osoittaa kentän suuntaan ja negatiiviseen kohdistuva kenttää vastaan. Kun kenttä siirtää varausta, se tekee työtä, ja varauksen potentiaalienergia muuttuu kuten pallon korkeusenergia painovoimakentässä. Kondensaattori varastoi energiaa levyjensä väliseen kenttään. Puolijohdekomponentit ja sähköturvallisuus palaavat samoihin suureisiin: jännite, virta ja eristeen kestämä kenttä.
 
 ```pysahdy
-Mihin suuntaan sähkökentän voima osoittaa elektroniin, kun kenttä osoittaa oikealle?
+Mihin suuntaan elektroniin kohdistuva sähköinen voima osoittaa, kun kenttä osoittaa oikealle?
 ---
 Elektronin varaus on negatiivinen, joten voima osoittaa kenttää vastaan eli vasemmalle.
 ```
@@ -478,7 +478,7 @@ Kuinka suuri jännite on noin $2\,\text{mm}$:n kipinän yli, kun ilman läpilyö
 Jännite on $U = Ed \approx 3\,\text{MV/m} \cdot 2\,\text{mm} = 6\,\text{kV}$.
 ```
 
-Jännite on suuri, mutta keho on pieni kondensaattori, jonka kapasitanssi on noin $100\,\text{pF}$, joten varausta on vain noin $0{,}9\,\mu\text{C}$ ja energiaa noin $4\,\text{mJ}$. Purkaus kestää noin mikrosekunnin. Vaarallinen virta, noin $50\,\text{mA}$ sekunnin ajan, kuljettaisi kehon läpi $0{,}05\,\text{C}$, yli $50\,000$ kertaa enemmän varausta.
+Jännite on suuri, mutta keho on pieni kondensaattori, jonka kapasitanssi on noin $100\,\text{pF}$, joten varausta on vain noin $0{,}9\,\mu\text{C}$ ja energiaa noin $4\,\text{mJ}$. Purkaus kestää noin mikrosekunnin. Vaarallinen virta, noin $50\,\text{mA}$ sekunnin ajan, kuljettaisi kehon läpi $0{,}05\,\text{C}$, yli $50\,000$-kertaisen varauksen kipinään verrattuna.
 
 <svg data-fig="kipina" viewBox="0 0 600 540" role="img" aria-label="Kaavakuva, ei mittakaavassa. Vasemmalla sormenpää, jonka pinnalla on negatiivisia varauksia. Oikealla oven kahvan metallilevy, jonka sormen puoleiselle pinnalle on influenssin vuoksi siirtynyt positiivisia varauksia. Niiden välissä on noin 3 millimetrin ilmaväli, jonka poikki kulkee vihreitä kenttäviivoja levystä sormeen ja kirkas sinivalkoinen kipinä; kenttä on noin 3 MV/m, ilman läpilyöntilujuus. Alla laskelma: jännite U = E kertaa d on noin 9 kV, keho on kondensaattori, jonka kapasitanssi on noin 100 pF, joten varaus Q = C U on noin 0,9 mikrocoulombia ja energia W = puoli C U toiseen noin 4 millijoulea." style="max-width:100%;font-size:24px">
   <image href="pics/fy9/fy9-sahkokentta-kipina.webp" x="0" y="0" width="600" height="541.2" preserveAspectRatio="none"/>
@@ -633,7 +633,7 @@ Vastuksen yli on siis vain se osa lähteen jännitteestä, joka ei jää LEDin y
 
 ## Yleisiä virheitä {Virheet}
 
-- **Kenttä ja voima samaan suuntaan aina.** Negatiiviseen varaukseen, kuten elektroniin, voima osoittaa kenttää vastaan.
+- **Kenttä ja voima samaan suuntaan aina.** Negatiiviseen varaukseen, kuten elektroniin, kohdistuva voima osoittaa kenttää vastaan.
 - **Etäisyys ilman neliötä.** Kaksinkertainen etäisyys antaa Coulombin laissa neljäsosan voimasta.
 - **Kenttä kasvaa levyä lähestyttäessä.** Levyjen välissä kenttä on homogeeninen: voima on sama kaikkialla.
 - **Energia $QU$.** Kondensaattoriin varastoituu $\tfrac12 QU$; toinen puoli muuttuu latauksessa johtimien sisäenergiaksi.

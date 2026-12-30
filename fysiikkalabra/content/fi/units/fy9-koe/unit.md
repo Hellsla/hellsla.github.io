@@ -164,9 +164,9 @@ Kokeen tehtävät eivät ole yhtä ainoaa lajia. Tunnista tehtävän tyyppi ensi
 | Graafinen | kuvaaja tai tulos kuvaajasta | akselit, pisteet, sovite ja sen tulkinta ja tarkkuus |
 | Aineisto | väite tai päätelmä aineistosta | viittaa aineistoon, yhdistä se fysiikkaan ja arvioi kriittisesti |
 | Kokeellinen | tutkimuksen suunnittelu tai arviointi | menetelmä, välineet, muuttujat, suureen määritys ja luotettavuus |
-| Aihealueita yhdistävä | tilanne, jossa tarvitaan useita lukujen asioita | tunnista tilanteen osat ja valitse kuhunkin sopiva malli |
+| Aihealueita yhdistävä | tilanne, jossa tarvitaan usean luvun asioita | tunnista tilanteen osat ja valitse kuhunkin sopiva malli |
 
-Seuraavat luvut näyttävät, miten kukin tyyppi vastataan.
+Seuraavat luvut näyttävät, miten kunkin tyypin tehtävään vastataan.
 
 ## Täydellinen ratkaisu {Ydinajatus}
 
@@ -219,7 +219,7 @@ Seuraavat luvut näyttävät, miten kukin tyyppi vastataan.
 Tämän kirjan mallivastauksissa vaiheet on otsikoitu lyhyesti: **Annettu** ja **Kysytty** ovat vaihe 1, **Periaate** vaihe 2, **Kaava** vaihe 3, **Muunnokset** vaihe 4, **Sijoitus** vaihe 5, **Vastaus** vaihe 6 ja **Järkevyys** vaihe 7. Kun näet nämä otsikot ratkaisussa, tunnistat samat seitsemän vaihetta.
 
 ### Ilmiöstä tulokseen
-Seitsemän vaihetta kantaa ajatusta, joka kulkee ilmiöstä tulokseen. Taulukko näyttää, minne ajatuksen osat sijoittuvat.
+Seitsemän vaihetta vie ajattelun ilmiöstä tulokseen. Taulukko näyttää, minne ajatuksen osat sijoittuvat.
 
 | Mitä vastauksessa osoitat | Vaihe |
 |---|---|
@@ -280,7 +280,7 @@ Käytä käsitteitä niiden fysikaalisessa merkityksessä: voima, energia ja lä
 Suureyhtälö kannattaa liittää perusteluun silloin, kun se näyttää, mistä riippuvuus tulee.
 
 ### Makro- ja mikrotaso
-Ilmiön voi selittää kahdella tasolla, ja hyvä vastaus yhdistää ne. Esimerkiksi kaasun paine kasvaa tilavuuden pysyessä samana lämpötilan noustessa, koska hiukkasten liike-energia kasvaa. Hiukkaset törmäävät seinään useammin ja voimakkaammin, ja seinään kohdistuva voima pinta-alaa kohti kasvaa.
+Ilmiön voi selittää kahdella tasolla, ja hyvä vastaus yhdistää ne. Esimerkiksi kaasun paine kasvaa, kun lämpötila nousee ja tilavuus pysyy samana, koska hiukkasten liike-energia kasvaa. Hiukkaset törmäävät seinään useammin ja voimakkaammin, ja seinään kohdistuva voima pinta-alaa kohti kasvaa.
 
 ### Tehtävänannon rajaukset
 Lue, millä perusteella selitys pyydetään. *Selitä energiaperiaatteella* ei tarkoita Newtonin lakeja, ja *ilman laskemista* tarkoittaa, ettei lukuarvoja tarvita. Vastaa siihen, mitä kysytään, äläkä kirjoita kaikkea, minkä tiedät aiheesta.
@@ -385,14 +385,14 @@ Kuvaajan laatiminen ei yksin riitä. Kirjoita vastaukseen myös:
 
 ## Aineisto- ja kokeelliset tehtävät {Aineisto}
 
-Aineisto- ja kokeellisessa tehtävässä vastaus rakentuu aineiston tai suunnitelman varaan. Pisteitä ei tule siitä, että kirjoitat kaiken, minkä aiheesta tiedät, vaan siitä, että käytät fysiikkaa juuri tämän aineiston tai tilanteen kanssa.
+Aineisto- ja kokeellisessa tehtävässä vastaus rakentuu aineiston tai suunnitelman varaan. Pisteitä ei tule siitä, että kirjoitat kaiken, minkä aiheesta tiedät, vaan siitä, että sovellat fysiikkaa juuri tähän aineistoon tai tilanteeseen.
 
 ### Aineistotehtävä
 - **Tunnista olennainen.** Aineistossa voi olla paljon, mikä ei liity kysymykseen. Alleviivaa kysytyn kannalta tarpeellinen tieto.
 - **Viittaa aineistoon.** Kirjoita, mistä luku tai havainto on: *taulukon toisen rivin mukaan*, *kuvaajan pisteestä*. Lukija näkee silloin, mihin päätelmä nojaa.
 - **Käytä aineistoa aktiivisesti.** Laske, vertaa tai piirrä aineiston arvoista. Pelkkä aineiston toistaminen omin sanoin ei ole vastaus.
 - **Yhdistä omaan osaamiseesi.** Kerro, mikä fysiikan laki tai malli tekee aineistosta ymmärrettävän.
-- **Arvioi väitteitä kriittisesti.** Kysy, mistä väite on peräisin, onko mittakaava tai yksikkö harhaanjohtava ja onko vertailukohta. Väite voi olla osittain oikea.
+- **Arvioi väitteitä kriittisesti.** Kysy, mistä väite on peräisin, onko mittakaava tai yksikkö harhaanjohtava ja onko vertailukohta kerrottu. Väite voi olla osittain oikea.
 
 ### Kokeellinen tehtävä
 Kokeellinen tehtävä vaatii suunnitelman, jonka toinen voi toistaa. Vastauksessa:
@@ -416,8 +416,8 @@ Esimerkki: putoamiskiihtyvyyden määritys. Mittaat pudotusajan $t$ eri korkeuks
 - Selitykseksi kirjoitetaan kaava ilman syy-seuraus-ketjua.
 - Tulosta ei verrata kokemukseen, jolloin selvä laskuvirhe jää huomaamatta.
 - Vastaukseksi jää pelkkä luku tai ohjelman antama tulos, eikä siitä näy, mikä malli pätee ja miksi.
-- Tehtävän sana jää huomaamatta: *selitä* vastataan laskemalla tai *osoita* antamalla vain tulos.
-- Vastaukseksi jätetään enemmän tehtäviä kuin sallittu, ja pienin pistesumma jää laskuun.
+- Tehtävän sana jää huomaamatta: *selitä*-tehtävään vastataan laskemalla tai *osoita*-tehtävään antamalla vain tulos.
+- Vastaukseksi jätetään enemmän tehtäviä kuin sallittu, ja kokeen pisteiksi lasketaan pienin mahdollinen pistesumma.
 
 ## Kertaa tarvittaessa {Kertaa}
 

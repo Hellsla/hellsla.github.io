@@ -671,7 +671,7 @@ Siirtojohtoa pitkin siirretään teho $P$ ($\text{W}$). Siirtojännite on $U$ ($
 ```johda
 Siirtojohtoa pitkin siirretään teho $P$ jännitteellä $U$. Johdon resistanssi on $R$. Johda johdon häviöteho $P_\text{h}$ ensin virran $I$ avulla ja sitten tehon $P$ ja jännitteen $U$ avulla.
 ---
-Johdossa kulkeva virta saadaan siirrettävästä tehosta. Tehonkulutus johtimessa on $P = UI$. Siksi
+Johdossa kulkeva virta saadaan siirrettävästä tehosta. Siirrettävä teho on $P = UI$. Siksi
 
 $$I = \frac{P}{U}$$
 
@@ -738,7 +738,7 @@ Jos tulokulma on suurempi, taittumislaista tulisi $\sin\alpha_2 > 1$. Se on mahd
 - **Huippuarvo ja tehollinen arvo sekaisin.** Pistorasian $230\,\text{V}$ on tehollinen arvo.
 - **Kulma pinnasta.** Tulokulma ja taitekulma mitataan normaalista.
 - **Pieni kulma hilassa.** Laske kulma ensin tangentista $\tan\theta = \tfrac{x}{L}$. Laske sini vasta sitten.
-- **Wien celsiusasteina.** Lämpötila on kelvineinä.
+- **Wien celsiusasteina.** Wienin siirtymälaissa lämpötila on kelvineinä.
 
 ## Kertaa tarvittaessa {Kertaa}
 

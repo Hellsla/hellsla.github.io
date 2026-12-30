@@ -32,7 +32,7 @@
   {"type": "teoria", "id": "erikoistapaukset", "title": "Yksi suure vakiona, sama kaasumäärä",
    "left": [{"fig": "kalvo/lait", "f": false},
      {"math": "p_1V_1 = p_2V_2, \\qquad V \\propto T, \\qquad p \\propto T", "main": true}],
-   "notes": "Boylen laki vakiolämpötilassa, muut suoraan verrannollisuuksia vain kelvinlämpötilalla."},
+   "notes": "Boylen laki vakiolämpötilassa, muut ovat suoria verrannollisuuksia vain, kun lämpötila on kelvineinä."},
 
     {"type": "kokeile", "id": "simulaatio", "title": "Millainen kuvaaja syntyy?", "sim": "fy3-9", "poster": "kalvo/hero", "notes": "Kysy ensin, millainen kuvaaja syntyy, ja valitse tilanmuutos vasta sitten. Tallenna muutama mittaus ja piirrä isotermisessä muutoksessa myös p luvun 1/V funktiona."},
 
@@ -46,7 +46,7 @@
 
   {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
    "left": [{"fig": "kalvo/tunnista", "f": false}],
-   "notes": "Kaasutehtävissä kaksi tarkistusta ennen lukuja: kelvinit ja kokonaispaine."},
+   "notes": "Tarkista kaasutehtävissä kaksi asiaa ennen lukujen sijoittamista: kelvinit ja kokonaispaine."},
 
   {"type": "pohdi", "id": "virhe-ylipaine", "title": "Virhe 1: mikä paine kaasulakiin?", "cols": "c46",
    "left": [{"p": "Renkaan mittari näyttää $180\\,\\text{kPa}$. Mikä paine sijoitetaan tilanyhtälöön?", "f": false},
@@ -68,7 +68,7 @@
    "right": [{"fig": "kalvo/pilli", "f": false}]},
 
   {"type": "esimerkki", "id": "esim", "title": "Ilmakupla nousee pintaan", "cols": "c64",
-   "left": [{"p": "Sukeltaja puhaltaa $15\\,\\text{m}$:n syvyydessä ilmakuplan, jonka tilavuus on $2{,}0\\,\\text{cm}^3$. Vesi on siellä $6\\,{}^\\circ\\text{C}$ ja pinnalla $18\\,{}^\\circ\\text{C}$. Veden tiheys on $1000\\,\\text{kg/m}^3$ ja ilmanpaine $101\\,\\text{kPa}$.", "f": false},
+   "left": [{"p": "Sukeltaja puhaltaa $15\\,\\text{m}$:n syvyydessä ilmakuplan, jonka tilavuus on $2{,}0\\,\\text{cm}^3$. Veden lämpötila on siellä $6\\,{}^\\circ\\text{C}$ ja pinnalla $18\\,{}^\\circ\\text{C}$. Veden tiheys on $1000\\,\\text{kg/m}^3$ ja ilmanpaine $101\\,\\text{kPa}$.", "f": false},
      {"p": "**a)** Kuinka suuri on kuplan ilman kokonaispaine syvällä?", "f": false},
      {"p": "**b)** Kuinka suuri on kuplan tilavuus juuri pinnan alla?", "f": false}],
    "right": [{"fig": "kalvo/kupla", "f": false}],
@@ -93,7 +93,7 @@
    "right": [{"fig": "kalvo/pumppu", "f": false}]},
 
   {"type": "pohdi", "id": "pato", "title": "Missä vesi painaa patoa eniten?", "cols": "c46",
-   "left": [{"p": "Vettä on padon takana. Missä kohdassa vesi painaa seinän yhtä suuria osia suurimmalla voimalla?", "f": false},
+   "left": [{"p": "Vettä on padon takana. Seinä jaetaan yhtä suuriin osiin. Mihin osaan vesi kohdistaa suurimman voiman?", "f": false},
      {"p": "**Alhaalla.** Paine $\\rho g h$ kasvaa syvyyden mukana.", "f": "x"},
      {"p": "Siksi alaosan pitää kestää suurempi voima samaa pinta-alaa kohti.", "f": "x"}],
    "right": [{"fig": "kalvo/pato", "f": false}]},

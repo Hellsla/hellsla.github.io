@@ -18,10 +18,10 @@ Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys va
 - Kysymys 5: jään ja veden seos (luku *Lämpötasapaino olomuodon muuttuessa*).
 - Kysymys 6: lämpölaajeneminen (luku *Lämpölaajeneminen*).
 
-Jos yli kolmannes ryhmästä vastaa väärin kysymyksiin 4 tai 5, käy taululla läpi yksi tasapainotehtävä, jossa ensin tarkistetaan, riittääkö lämmin vesi sulattamaan kaiken jään. Tämä on ylioppilaskokeen yleisin kompastus. Kysymyksen 2 virheet korjautuvat yleensä Tutki-tehtävässä ja Sovella-osan väitetehtävissä.
+Jos yli kolmannes ryhmästä vastaa väärin kysymyksiin 4 tai 5, käy taululla läpi yksi tasapainotehtävä, jossa ensin tarkistetaan, riittääkö lämmin vesi sulattamaan kaiken jään. Tämä on ylioppilaskokeen yleisin kompastuskivi. Kysymyksen 2 virheet korjautuvat yleensä Tutki-tehtävässä ja Sovella-osan väitetehtävissä.
 
 ## Parityö
-- Tutki: toinen lukee käyrästä ja sanoo lukemat ääneen, toinen laskee. Roolit vaihtuvat vaiheen välein.
+- Tutki: toinen lukee käyrästä ja sanoo lukemat ääneen, toinen laskee. Roolit vaihtuvat jokaisen vaiheen jälkeen.
 - Sovella-monivalinnat: kumpikin valitsee ensin itse ja perustelee vasta sitten parilleen. Pari vastaa vasta, kun on samaa mieltä.
 - Pitkä tehtävä *Järvi talvella* (sanallinen): parit kirjoittavat yhden kohdan yhdessä ja arvioivat sen toisen parin kanssa pisteytyksen avulla.
 

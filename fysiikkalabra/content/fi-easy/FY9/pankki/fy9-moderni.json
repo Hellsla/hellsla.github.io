@@ -31,7 +31,7 @@
     },
     {
      "text": "Elektroneja irtoaa, kun levyä valaistaan riittävän pitkään.",
-     "feedback": "Ilmiö ei kerry ajan mukana. Jos yksi fotoni riittää, elektroni irtoaa heti. Jos yksikään fotoni ei riitä, elektroni ei irtoa koskaan."
+     "feedback": "Elektroni ei kerää energiaa ajan mittaan. Jos yksi fotoni riittää, elektroni irtoaa heti. Jos yksikään fotoni ei riitä, elektroni ei irtoa koskaan."
     }
    ],
    "ratkaisu": [
@@ -168,7 +168,7 @@
     "fy8-9"
    ],
    "nimi": "Kaksi puoliintumisaikaa",
-   "kysymys": "Radioaktiivisen näytteen puoliintumisaika on $T_{1/2}$. Kuinka suuri osa alun hajoamattomista ytimistä on jäljellä ajan $2T_{1/2}$ kuluttua?",
+   "kysymys": "Radioaktiivisen näytteen puoliintumisaika on $T_{1/2}$. Kuinka suuri osa ytimistä on hajoamatta ajan $2T_{1/2}$ kuluttua?",
    "choices": [
     {
      "text": "Ei yhtään, koska kaksi puoliintumisaikaa hajottaa kaiken.",
@@ -261,7 +261,7 @@
     },
     {
      "text": "Sitä ei voi vertailla, koska yksiköt ovat eri.",
-     "feedback": "Absorboitunut annos mitataan grayeina ($\\text{Gy}$) ja ekvivalenttiannos siverteinä ($\\text{Sv}$). Kertoimella $w_\\text{R}$ pääsee yksiköstä toiseen."
+     "feedback": "Absorboitunut annos mitataan grayeina ($\\text{Gy}$) ja ekvivalenttiannos sieverteinä ($\\text{Sv}$). Kertoimella $w_\\text{R}$ pääsee yksiköstä toiseen."
     }
    ],
    "ratkaisu": [
@@ -528,7 +528,7 @@
     "fy8-9"
    ],
    "nimi": "Aktiivisuus kolmen puoliintumisajan jälkeen",
-   "kysymys": "Radioaktiivisen näytteen aktiivisuus on aluksi $1600\\,\\text{Bq}$. Puoliintumisaika on $6{,}0\\,\\text{h}$. Laske aktiivisuus $18\\,\\text{h}$ kuluttua.",
+   "kysymys": "Radioaktiivisen näytteen aktiivisuus on aluksi $1600\\,\\text{Bq}$. Puoliintumisaika on $6{,}0\\,\\text{h}$. Laske aktiivisuus $18\\,\\text{h}$:n kuluttua.",
    "answer": 200.0,
    "unit": "Bq",
    "tolerance": 0.02,
@@ -771,7 +771,7 @@
    ],
    "figure": "fy8-8/spectrum",
    "nimi": "Gammafotonin aallonpituus",
-   "kysymys": "Kuvassa on koboltti-60-lähteen gammaspektri. Siinä on kaksi kapeaa piikkiä. Laske korkeaenergisemmän piikin fotonin aallonpituus pikometreinä ($1\\,\\text{pm} = 10^{-12}\\,\\text{m}$). Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J s}$, $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.",
+   "kysymys": "Kuvassa on koboltti-60-lähteen gammaspektri. Siinä on kaksi kapeaa piikkiä. Laske suurempaa energiaa vastaavan piikin fotonin aallonpituus pikometreinä ($1\\,\\text{pm} = 10^{-12}\\,\\text{m}$). Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J s}$, $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.",
    "answer": 0.9312,
    "unit": "pm",
    "tolerance": 0.03,
@@ -789,7 +789,7 @@
     "**Kuvasta:** Korkeaenergisempi piikki on kohdassa $E = 1332{,}5\\,\\text{keV} = 1332{,}5 \\cdot 10^{3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 2{,}135 \\cdot 10^{-13}\\,\\text{J}$.",
     "**Periaate:** Fotonin energia on $E = \\dfrac{hc}{\\lambda}$. Siitä saadaan $\\lambda = \\dfrac{hc}{E}$.",
     "**Sijoitus:** $\\lambda = \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{2{,}135 \\cdot 10^{-13}\\,\\text{J}} = 9{,}31 \\cdot 10^{-13}\\,\\text{m} = 0{,}93\\,\\text{pm}$.",
-    "**Järkevyys:** Aallonpituus on paljon pienempi kuin atomin koko ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gammafotonit ovat erittäin energisiä."
+    "**Järkevyys:** Aallonpituus on paljon pienempi kuin atomin koko ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gammafotonin energia on hyvin suuri."
    ]
   },
   {
@@ -806,7 +806,7 @@
    ],
    "figure": "fy8-14/fdg",
    "nimi": "FDG-ruiskun aktiivisuus",
-   "kysymys": "Kuvassa on FDG-ruiskun aktiivisuus ajan funktiona. Lue kuvasta puoliintumisaika. Laske sitten ruiskun aktiivisuus $3{,}0\\,\\text{h}$ kuluttua alkuhetkestä.",
+   "kysymys": "Kuvassa on FDG-ruiskun aktiivisuus ajan funktiona. Lue kuvasta puoliintumisaika. Laske sitten ruiskun aktiivisuus $3{,}0\\,\\text{h}$:n kuluttua alkuhetkestä.",
    "answer": 154.4,
    "unit": "MBq",
    "tolerance": 0.03,
@@ -841,7 +841,7 @@
    ],
    "figure": "fy8-14/kontrasti-points",
    "nimi": "Luu ja pehmytkudos röntgenkuvassa",
-   "kysymys": "Kuvassa on röntgensäteilyn läpäisevä osuus pehmytkudoksen ja luun kerroksen paksuuden funktiona. Lue kuvasta kummankin puoliintumispaksuus. Kuinka paksu pehmytkudoskerros heikentää säteilyä yhtä paljon kuin $2{,}0\\,\\text{cm}$ luuta?",
+   "kysymys": "Kuvassa on pehmytkudoksen ja luun läpi pääsevän röntgensäteilyn osuus kerroksen paksuuden funktiona. Lue kuvasta kummankin puoliintumispaksuus. Kuinka paksu pehmytkudoskerros heikentää säteilyä yhtä paljon kuin $2{,}0\\,\\text{cm}$ luuta?",
    "answer": 6.18182,
    "unit": "cm",
    "tolerance": 0.06,
@@ -857,7 +857,7 @@
    ],
    "ratkaisu": [
     "**Kuvasta:** Läpäisevä osuus on $0{,}5$ luulle paksuudella $d_{1/2,\\text{luu}} \\approx 1{,}1\\,\\text{cm}$. Pehmytkudokselle se on $0{,}5$ paksuudella $d_{1/2,\\text{pk}} \\approx 3{,}4\\,\\text{cm}$.",
-    "**Periaate:** Samaan heikennykseen tarvitaan sama määrä puolituksia. Luussa $2{,}0\\,\\text{cm}$ on $n = \\dfrac{2{,}0}{1{,}1} = 1{,}82$ puolituspaksuutta.",
+    "**Periaate:** Samaan heikennykseen tarvitaan sama määrä puolituksia. Luussa $2{,}0\\,\\text{cm}$ on $n = \\dfrac{2{,}0}{1{,}1} = 1{,}82$ puoliintumispaksuutta.",
     "**Sijoitus:** Pehmytkudoksessa tarvitaan $x = n\\,d_{1/2,\\text{pk}} = 1{,}82 \\cdot 3{,}4\\,\\text{cm} = 6{,}2\\,\\text{cm}$.",
     "**Järkevyys:** Pehmytkudoksen kerros on kolme kertaa luuta paksumpi. Se vastaa suhdetta $\\dfrac{3{,}4}{1{,}1} \\approx 3{,}1$. Siksi luu näkyy röntgenkuvassa selvästi."
    ]
@@ -893,7 +893,7 @@
     "**Massaero:** Lähtöaineiden massa on $2{,}01355\\,\\text{u} + 3{,}01550\\,\\text{u} = 5{,}02905\\,\\text{u}$. Tuotteiden massa on $4{,}00151\\,\\text{u} + 1{,}00866\\,\\text{u} = 5{,}01017\\,\\text{u}$. Siis $\\Delta m = 0{,}01888\\,\\text{u}$.",
     "**Periaate:** Vapautuva energia on $E = \\Delta mc^2$. Yhtä atomimassayksikköä vastaa energia $931{,}5\\,\\text{MeV}$.",
     "**Sijoitus:** $E = 0{,}01888\\,\\text{u} \\cdot 931{,}5\\,\\dfrac{\\text{MeV}}{\\text{u}} = 17{,}6\\,\\text{MeV}$.",
-    "**Järkevyys:** Tulos on noin $17{,}6\\,\\text{MeV}$. Se on deuteriumin ja tritiumin fuusion tunnettu energia. Sitä käytetään fuusiovoimaloiden suunnittelussa. Ydinreaktiossa vapautuu noin miljoona kertaa enemmän energiaa kuin kemiallisessa reaktiossa."
+    "**Järkevyys:** Tulos on noin $17{,}6\\,\\text{MeV}$. Se on deuteriumin ja tritiumin fuusion tunnettu energia. Sitä käytetään fuusiovoimaloiden suunnittelussa. Ydinreaktiossa vapautuu noin miljoonakertainen määrä energiaa kemialliseen reaktioon verrattuna."
    ]
   },
   {
@@ -972,7 +972,7 @@
    ],
    "ratkaisu": [
     "**Kuvasta:** Atomin koko on noin $10^{-10}\\,\\text{m}$ ja ytimen noin $10^{-14}\\,\\text{m}$. Suhde on $\\dfrac{10^{-10}\\,\\text{m}}{10^{-14}\\,\\text{m}} = 10^{4}$.",
-    "**Periaate:** Mittakaavassa kaikki mitat kerrotaan samalla luvulla. Jos ydin on $1\\,\\text{cm}$, atomi on $10^{4}$ kertaa suurempi.",
+    "**Periaate:** Mittakaavassa kaikki mitat kerrotaan samalla luvulla. Jos ydin on $1\\,\\text{cm}$, atomi on $10^{4}$ kertaa niin suuri.",
     "**Päätelmä:** $10^{4} \\cdot 1\\,\\text{cm} = 10^{4}\\,\\text{cm} = 100\\,\\text{m}$. Atomi on lähes tyhjää tilaa. Lähes kaikki massa on pienessä ytimessä."
    ]
   },
@@ -989,7 +989,7 @@
     "fy8-12"
    ],
    "nimi": "Taustasäteily mittauksessa",
-   "kysymys": "Oppilas mittaa gammasäteilyn pulssitaajuutta eri paksuisten levyjen takana. Ilman näytettä laskuri rekisteröi taustasäteilystä $12$ pulssia minuutissa. Levyn takana mitataan $62$ pulssia minuutissa. Miten tulos pitää käsitellä, ennen kuin puoliintumispaksuus määritetään?",
+   "kysymys": "Opiskelija mittaa gammasäteilyn pulssitaajuutta eripaksuisten levyjen takana. Ilman näytettä laskuri rekisteröi taustasäteilystä $12$ pulssia minuutissa. Levyn takana mitataan $62$ pulssia minuutissa. Miten tulos pitää käsitellä, ennen kuin puoliintumispaksuus määritetään?",
    "choices": [
     {
      "text": "Käytetään mitattua arvoa $62$ suoraan, koska tausta on pieni.",

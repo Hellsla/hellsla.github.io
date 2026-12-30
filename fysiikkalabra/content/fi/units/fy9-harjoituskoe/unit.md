@@ -313,7 +313,7 @@ Harjoituskoe noudattaa fysiikan ylioppilaskokeen yleistä rakennetta. Aikaa on k
 
 Oikeassa kokeessa Osassa II on seitsemän tehtävää, joista valitaan neljä. Tässä harjoituskokeessa tehtäviä on kahdeksan, jotta valinnanvaraa on enemmän.
 
-Kokeen enimmäispistemäärä on $120\,\text{p}$. Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin. Harjoitusta arvioidessasi toimi samoin: laske mukaan vain niin monta vastausta kuin ohje sallii, ne joiden pistesumma on pienin. Jos käytät koetilaa, sivu laskee pisteet yhteen, kun olet merkinnyt pisteytysohjeen kohdat. Muuten laske pisteet itse.
+Kokeen enimmäispistemäärä on $120\,\text{p}$. Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin. Harjoitusta arvioidessasi toimi samoin: laske mukaan vain niin monta vastausta kuin ohje sallii, ja valitse ne, joiden pistesumma on pienin. Jos käytät koetilaa, sivu laskee pisteet yhteen, kun olet merkinnyt pisteytysohjeen kohdat. Muuten laske pisteet itse.
 
 ### Osan I pisteet
 Osan I kymmenen kohtaa ovat kukin $2\,\text{p}$, yhteensä $20\,\text{p}$:
@@ -325,10 +325,10 @@ Osan I kymmenen kohtaa ovat kukin $2\,\text{p}$, yhteensä $20\,\text{p}$:
 Jako kymmeneen kahden pisteen kohtaan on tämän harjoituskokeen ratkaisu. Varsinaisen ylioppilaskokeen Osassa I kohtien määrä, pisteytys ja kysymysmuodot voivat olla toisenlaiset.
 
 ### Osat II ja III
-Osan II ja III tehtävät ovat sivun lopussa kohdassa Tehtävät, ja niiden otsikossa lukee, kumpaan osaan tehtävä kuuluu. Osan II tehtävät ovat $15\,\text{p}$ ja Osan III aineistotehtävät $20\,\text{p}$. Kunkin tehtävän kohtien pisteet on merkitty kohtaan. Kirjoita jokaiseen laskuun täydellinen ratkaisu: annetut ja kysytyt suureet, periaate, kaava ratkaistuna, sijoitus yksikköineen, vastaus oikealla tarkkuudella ja järkevyystarkastelu.
+Osan II ja III tehtävät ovat sivun lopussa kohdassa Tehtävät, ja niiden otsikossa lukee, kumpaan osaan tehtävä kuuluu. Osan II tehtävät ovat $15\,\text{p}$ ja Osan III aineistotehtävät $20\,\text{p}$. Kunkin kohdan pisteet on merkitty kohdan yhteyteen. Kirjoita jokaiseen laskuun täydellinen ratkaisu: annetut ja kysytyt suureet, periaate, kaava ratkaistuna, sijoitus yksikköineen, vastaus oikealla tarkkuudella ja järkevyystarkastelu.
 
 ### Apuvälineet
-Käytä samoja apuvälineitä kuin oikeassa kokeessa: tietokoneen laskinohjelmaa, taulukkolaskentaa, kuvaajaohjelmaa ja kaavaeditoria sekä kokeen taulukoita ja kaavoja. Erillistä laskinta tai taulukkokirjaa fysiikan kokeessa ei saa käyttää. Muistiinpanot, oppikirja, internet ja tämän sivun mallivastaukset ovat kiinni koko kokeen ajan. Oikean kokeen sallitut ohjelmat ja aineistot kerrotaan ylioppilastutkintolautakunnan määräyksissä, joten tarkista ne ennen koetta.
+Käytä samoja apuvälineitä kuin oikeassa kokeessa: tietokoneen laskinohjelmaa, taulukkolaskentaa, kuvaajaohjelmaa ja kaavaeditoria sekä kokeen taulukoita ja kaavoja. Erillistä laskinta tai taulukkokirjaa fysiikan kokeessa ei saa käyttää. Muistiinpanot, oppikirja, internet ja tämän sivun mallivastaukset pidetään suljettuina koko kokeen ajan. Oikean kokeen sallitut ohjelmat ja aineistot kerrotaan ylioppilastutkintolautakunnan määräyksissä, joten tarkista ne ennen koetta.
 
 ## Aikasuunnitelma {Aikataulu}
 
@@ -372,13 +372,13 @@ Kuudessa tunnissa on $360\,\text{min}$. Jaa aika suunnilleen pisteiden mukaan ja
   <line x1="560.5" y1="140" x2="560.5" y2="196" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
 </svg>
 
-- **Lue ja valitse, $25\,\text{min}$.** Lue kaikki tehtävät. Valitse Osasta II ne neljä ja Osasta III ne kaksi, joiden ilmiön tunnistat ja joiden kaikkiin kohtiin osaat aloittaa vastauksen.
+- **Lue ja valitse, $25\,\text{min}$.** Lue kaikki tehtävät. Valitse Osasta II ne neljä ja Osasta III ne kaksi, joiden ilmiön tunnistat ja joiden jokaiseen kohtaan osaat ainakin aloittaa vastauksen.
 - **Osa I, $60\,\text{min}$.** Noin kuusi minuuttia kohtaa kohti. Jos kohta ei aukea, siirry seuraavaan ja palaa siihen lopuksi.
 - **Osa II, $140\,\text{min}$.** Noin $35\,\text{min}$ tehtävää kohti.
 - **Osa III, $110\,\text{min}$.** Noin $55\,\text{min}$ tehtävää kohti. Aineistotehtävässä kuvaajan teko vie aikaa, joten aloita siitä.
-- **Tarkista, $25\,\text{min}$.** Käy läpi yksiköt, merkitsevät numerot ja se, että jokainen kysymys on vastattu.
+- **Tarkista, $25\,\text{min}$.** Tarkista yksiköt ja merkitsevät numerot sekä se, että olet vastannut jokaiseen kysymykseen.
 
-Kirjaa kokeen aikana, kuinka kauan kukin tehtävä kesti. Itsearvioinnissa näet, missä aika kului.
+Kirjaa kokeen aikana, kuinka kauan kukin tehtävä kesti. Itsearvioinnissa näet, mihin aika kului.
 
 ## Itsearviointi
 
@@ -390,7 +390,7 @@ Sivu tarkistaa Osan I kohdat. Anna itsellesi monivalinnasta ja väitteestä $2\,
 ### Osat II ja III
 1. Avaa tehtävän mallivastaus ja pisteytysohje vasta, kun olet merkinnyt tehtävän tehdyksi.
 2. Käy pisteytysohje läpi kohta kohdalta. Anna kriteerin pisteet vain, jos vastauksessasi on se, mitä kriteeri vaatii. Hyvä aikomus tai oikea luku ilman perustelua ei riitä.
-3. Lue kohta *Yleisiä virheitä*: jos teit jonkin niistä, tarkista, ettei se tuonut pisteitä. Kohta *Hyväksytään myös* kertoo, mitkä muut ratkaisut ovat oikein.
+3. Lue kohta *Yleisiä virheitä*: jos teit jonkin niistä, tarkista, ettet antanut siitä itsellesi pisteitä. Kohta *Hyväksytään myös* kertoo, mitkä muut ratkaisut ovat oikein.
 4. Laske kunkin tehtävän pisteet ja koko kokeen pisteet yhteen, enintään $120\,\text{p}$.
 
 ### Mitä seuraavaksi

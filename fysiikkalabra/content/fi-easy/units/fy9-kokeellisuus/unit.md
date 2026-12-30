@@ -557,7 +557,7 @@ Jos kaksi muuttujaa muuttuisi yhtä aikaa, et voisi päätellä tuloksen muutoks
 Satunnaisvirhe näkyy hajontana: toistettujen mittausten tulokset vaihtelevat. Keskiarvossa satunnaisvirheen vaikutus vaimenee eli heikkenee. **Systemaattinen virhe** siirtää kaikkia tuloksia samaan suuntaan. Toistaminen ei poista sitä. Systemaattisen virheen huomaa, kun tulosta verrataan tunnettuun arvoon. Sen voi huomata myös kuvaajasta: suora ei kulje origon kautta, vaikka mallin mukaan sen pitäisi.
 
 ```pysahdy
-Käsin otetun ajan kello näyttää sadasosasekunnit. Onko mittausepävarmuus siksi sadasosasekunnin luokkaa?
+Aika otetaan käsin kellolla, joka näyttää sadasosasekunnit. Onko mittausepävarmuus siksi sadasosasekunnin luokkaa?
 ---
 Ei ole. Resoluutio ei yksin kerro epävarmuutta. Reaktioajan takia käsin otetun ajan epävarmuus on sekunnin kymmenesosien luokkaa.
 ```

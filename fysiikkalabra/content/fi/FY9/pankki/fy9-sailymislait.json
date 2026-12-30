@@ -167,7 +167,7 @@
         "**Kuvaajan lukeminen:** pisteessä $v = 4{,}0\\,\\text{m/s}$ liike-energia on $E_\\text{k} = 4{,}0\\,\\text{J}$.",
         "**Periaate ja ratkaisu symbolisesti:** $E_\\text{k} = \\tfrac{1}{2}mv^2$, joten $m = \\dfrac{2E_\\text{k}}{v^2}$.",
         "**Sijoitus:** $m = \\dfrac{2 \\cdot 4{,}0\\,\\text{J}}{(4{,}0\\,\\text{m/s})^2} = 0{,}50\\,\\text{kg}$.",
-        "**Järkevyys:** Toinen piste $(2{,}0\\,\\text{m/s};\\ 1{,}0\\,\\text{J})$ antaa $2 \\cdot 1{,}0 / 2{,}0^2 = 0{,}50\\,\\text{kg}$ myös."
+        "**Järkevyys:** Toinen piste $(2{,}0\\,\\text{m/s};\\ 1{,}0\\,\\text{J})$ antaa tuloksen $2 \\cdot 1{,}0 / 2{,}0^2 = 0{,}50\\,\\text{kg}$."
       ]
     },
     {
@@ -217,7 +217,7 @@
         "fy4-7"
       ],
       "nimi": "Hyllylle nostetun laatikon energia",
-      "kysymys": "Laatikon massa on $2{,}5\\,\\text{kg}$. Se nostetaan lattialta hyllylle, joka on $1{,}2\\,\\text{m}$ korkeudella. Laske laatikon painovoiman potentiaalienergia hyllyllä, kun nollataso on lattia.",
+      "kysymys": "Laatikon massa on $2{,}5\\,\\text{kg}$. Se nostetaan lattialta hyllylle, joka on $1{,}2\\,\\text{m}$:n korkeudella. Laske laatikon painovoiman potentiaalienergia hyllyllä, kun nollataso on lattia.",
       "answer": 29.43,
       "unit": "J",
       "tolerance": 0.01,
@@ -228,7 +228,7 @@
         },
         {
           "value": 14.7,
-          "feedback": "Jätit tuloksen puoleen. Potentiaalienergiassa ei ole tekijää $\\tfrac{1}{2}$: $E_\\text{p} = mgh$."
+          "feedback": "Puolitit tuloksen. Potentiaalienergiassa ei ole tekijää $\\tfrac{1}{2}$: $E_\\text{p} = mgh$."
         }
       ],
       "ratkaisu": [
@@ -289,7 +289,7 @@
       "choices": [
         {
           "text": "Se on suurin jyrkimmällä rinteellä, koska kiihtyvyys on siellä suurin.",
-          "feedback": "Jyrkällä rinteellä kiihtyvyys on suurempi, mutta matka on lyhyempi. Mekaanisen energian säilymisestä nopeus ei riipu reitistä."
+          "feedback": "Jyrkällä rinteellä kiihtyvyys on suurempi, mutta matka on lyhyempi. Koska mekaaninen energia säilyy, nopeus ei riipu reitistä."
         },
         {
           "text": "Se on suurin loivimmalla rinteellä, koska painovoima vaikuttaa pidempään.",
@@ -318,7 +318,7 @@
         "fy4-8"
       ],
       "nimi": "Putoamisnopeus korkeudesta",
-      "kysymys": "Kivi putoaa levosta $5{,}0\\,\\text{m}$ korkeudelta maahan. Ilmanvastus jätetään huomiotta. Laske kiven nopeus juuri ennen maahan osumista.",
+      "kysymys": "Kivi putoaa levosta $5{,}0\\,\\text{m}$:n korkeudelta maahan. Ilmanvastus jätetään huomiotta. Laske kiven nopeus juuri ennen maahan osumista.",
       "answer": 9.905,
       "unit": "m/s",
       "tolerance": 0.01,
@@ -352,7 +352,7 @@
         "fy4-8"
       ],
       "nimi": "Jarruttavan auton energia",
-      "kysymys": "Auto jarruttaa pysähtymään vaakasuoralla tiellä. Mihin auton liike-energia muuttuu?",
+      "kysymys": "Auto jarruttaa vaakasuoralla tiellä, kunnes se pysähtyy. Mihin auton liike-energia muuttuu?",
       "choices": [
         {
           "text": "Potentiaalienergiaksi, koska auto pysähtyy.",
@@ -489,14 +489,14 @@
         "fy4-9"
       ],
       "nimi": "Pallon kiinniotto",
-      "kysymys": "Koripalloa otetaan kiinni viemällä kädet pallon mukana taaksepäin. Miksi se tuntuu lempeämmältä kuin kiinniotto käsiä paikallaan pitäen?",
+      "kysymys": "Koripalloa otetaan kiinni viemällä kädet pallon mukana taaksepäin. Miksi se tuntuu lempeämmältä kuin silloin, kun kädet pidetään paikallaan?",
       "choices": [
         {
           "text": "Pallon liikemäärän muutos on pienempi.",
           "feedback": "Pallo pysähtyy kummassakin tapauksessa samasta nopeudesta, joten $\\Delta\\overline{p}$ on sama."
         },
         {
-          "text": "Pallon liike-energia katoaa taaksepäin liikuttaessa.",
+          "text": "Pallon liike-energia katoaa, kun käsiä liikutetaan taaksepäin.",
           "feedback": "Energia ei katoa. Ratkaisevaa on voima, ja se riippuu pysäytysajasta."
         },
         {
@@ -525,7 +525,7 @@
       ],
       "figure": "fy4-11/ex-tv-tyyny",
       "nimi": "Nuken keskivoima kokeessa A",
-      "kysymys": "Kuvaajassa on törmäyskokeessa nuken nopeus ajan funktiona kahdessa kokeessa. Nuken massa on $75\\,\\text{kg}$. Laske nuken keskimääräinen pysäytysvoima kokeessa A, jossa suora on jyrkempi.",
+      "kysymys": "Kuvaajassa on törmäysnuken nopeus ajan funktiona kahdessa törmäyskokeessa. Nuken massa on $75\\,\\text{kg}$. Laske nuken keskimääräinen pysäytysvoima kokeessa A, jossa suora on jyrkempi.",
       "answer": 18750.0,
       "unit": "N",
       "tolerance": 0.02,
@@ -707,7 +707,7 @@
       "mistakes": [
         {
           "value": 0.4,
-          "feedback": "Se on vaunun A massa. Vaunu B on eri massainen, koska nopeus ei puolitu vaan pienenee kolmasosaan."
+          "feedback": "Se on vaunun A massa. Vaunun B massa on eri, koska nopeus ei puolitu vaan pienenee kolmasosaan."
         },
         {
           "value": 1.2,
@@ -824,7 +824,7 @@
         "**Kuvaajan lukeminen:** nopeudella $10\\,\\text{m/s}$ sähköteho on $P_\\text{sähkö} = 1285\\,\\text{kW}$.",
         "**Periaate ja ratkaisu symbolisesti:** Pinta-alan läpi kulkevan tuulen teho on $P_\\text{tuuli} = \\tfrac{1}{2}\\rho A v^3$, missä $A = \\pi r^2$, ja hyötysuhde $\\eta = P_\\text{sähkö}/P_\\text{tuuli}$.",
         "**Sijoitus:** $A = \\pi(41\\,\\text{m})^2 = 5281\\,\\text{m}^2$, $P_\\text{tuuli} = \\tfrac{1}{2} \\cdot 1{,}2\\,\\text{kg/m}^3 \\cdot 5281\\,\\text{m}^2 \\cdot (10\\,\\text{m/s})^3 = 3{,}169\\,\\text{MW}$, joten $\\eta = \\dfrac{1{,}285\\,\\text{MW}}{3{,}169\\,\\text{MW}} = 0{,}4055 \\approx 41\\,\\%$.",
-        "**Järkevyys:** Tulos on alle $100\\,\\%$, koska roottori ei voi pysäyttää kaikkea tuulta, ja tyypillinen tuulivoimalalle."
+        "**Järkevyys:** Tulos on alle $100\\,\\%$, koska roottori ei voi ottaa tuulesta kaikkea liike-energiaa. Hyötysuhde on tuulivoimalalle tyypillinen."
       ]
     },
     {
@@ -859,7 +859,7 @@
       ],
       "ratkaisu": [
         "**Periaate:** Energiaperiaate: $E_\\text{p0} + E_\\text{k0} + W = E_\\text{p} + E_\\text{k}$, missä $W$ on muiden kuin painovoiman tekemä työ.",
-        "**Päätelmä:** Kitkan työ on negatiivinen, joten loppu-mekaaninen energia on pienempi. Ero muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+        "**Päätelmä:** Kitkan työ on negatiivinen, joten mekaaninen energia on lopussa pienempi kuin alussa. Ero muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
       ]
     },
     {
@@ -894,7 +894,7 @@
       ],
       "ratkaisu": [
         "**Laskenta:** ennen törmäystä $p = 0{,}50 \\cdot 2{,}0 = 1{,}0\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k} = \\tfrac{1}{2} \\cdot 0{,}50 \\cdot 2{,}0^2 = 1{,}0\\,\\text{J}$; jälkeen $p = 1{,}0 \\cdot 1{,}0 = 1{,}0\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k} = \\tfrac{1}{2} \\cdot 1{,}0 \\cdot 1{,}0^2 = 0{,}50\\,\\text{J}$.",
-        "**Päätelmä:** Liikemäärä säilyy, mutta mekaaninen energia ei. Törmäys on epäkimmoinen, ja puuttuva $0{,}50\\,\\text{J}$ muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+        "**Päätelmä:** Liikemäärä säilyy, mutta mekaaninen energia ei. Törmäys on täysin kimmoton, ja puuttuva $0{,}50\\,\\text{J}$ muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
       ]
     },
     {
@@ -927,7 +927,7 @@
       ],
       "ratkaisu": [
         "**Periaate:** Liikemäärän säilyminen tarkoittaa, että $m_1 v_1 + m_2 v_2$ on sama ennen ja jälkeen törmäyksen, kun ulkoisten voimien summa on nolla.",
-        "**Päätelmä:** Tarvitaan massat ja nopeudet molemmilla hetkillä. Voima tai kesto ei ole tarpeen tähän vertailuun."
+        "**Päätelmä:** Tarvitaan massat ja nopeudet molemmilla hetkillä. Voimaa tai törmäyksen kestoa ei tarvita tähän vertailuun."
       ]
     },
     {
@@ -945,11 +945,11 @@
         "fy3-2"
       ],
       "nimi": "Jarrutusmatka kaksinkertaisella nopeudella",
-      "kysymys": "Auto jarruttaa vakiojarruvoimalla pysähtymään nopeudesta $50\\,\\text{km/h}$ matkalla $10\\,\\text{m}$. Kuinka pitkä on jarrutusmatka samalla jarruvoimalla nopeudesta $100\\,\\text{km/h}$?",
+      "kysymys": "Auto pysähtyy vakiojarruvoimalla nopeudesta $50\\,\\text{km/h}$ matkalla $10\\,\\text{m}$. Kuinka pitkä on jarrutusmatka samalla jarruvoimalla nopeudesta $100\\,\\text{km/h}$?",
       "choices": [
         {
           "text": "Noin $20\\,\\text{m}$, koska nopeus on kaksinkertainen.",
-          "feedback": "Matka ei ole suoraan verrannollinen nopeuteen. Työ $Fs$ on yhtä suuri kuin liike-energia $\\tfrac{1}{2}mv^2$, ja se kasvaa nopeuden neliössä."
+          "feedback": "Matka ei ole suoraan verrannollinen nopeuteen. Työ $Fs$ on yhtä suuri kuin liike-energia $\\tfrac{1}{2}mv^2$, ja se on verrannollinen nopeuden neliöön."
         },
         {
           "text": "Noin $40\\,\\text{m}$, koska liike-energia nelinkertaistuu ja $Fs = \\tfrac{1}{2}mv^2$.",
@@ -957,7 +957,7 @@
           "feedback": "Oikein. Kun $F$ on vakio, $s = \\dfrac{mv^2}{2F}$ on verrannollinen nopeuden neliöön, joten $2^2 \\cdot 10\\,\\text{m} = 40\\,\\text{m}$."
         },
         {
-          "text": "Noin $80\\,\\text{m}$, koska matka kasvaa nopeuden kuutiossa.",
+          "text": "Noin $80\\,\\text{m}$, koska matka on verrannollinen nopeuden kuutioon.",
           "feedback": "Nopeus on liike-energiassa toisessa potenssissa, ei kolmannessa. Kuutiossa on esimerkiksi tuulen teho. Matka on nelinkertainen."
         }
       ],

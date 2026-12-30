@@ -98,7 +98,7 @@
      "id": "c",
      "kind": "calc",
      "points": 3,
-     "text": "Toista palloa kosketetaan hetken kolmannella samanlaisella, varauksettomalla pallolla, joka viedään sitten pois. Kuinka suuri sähköinen voima palloihin vaikuttaisi, jos niiden etäisyys olisi edelleen $8{,}0\\,\\text{cm}$? Ovatko pallojen voimat yhtä suuret?",
+     "text": "Toista palloa kosketetaan hetken kolmannella samanlaisella, varauksettomalla pallolla, joka viedään sitten pois. Kuinka suuri sähköinen voima palloihin vaikuttaisi, jos niiden etäisyys olisi edelleen $8{,}0\\,\\text{cm}$? Ovatko palloihin kohdistuvat voimat yhtä suuret?",
      "hints": [
       "Mitä varaukselle tapahtuu, kun varattu pallo koskettaa samanlaista varauksetonta palloa? Mikä suure säilyy, ja miten varaus jakautuu kahden samanlaisen pallon kesken?",
       "Varaus säilyy, ja Coulombin voiman suuruus on $F_\\text{s} = k\\dfrac{Q_1 Q_2}{r^2}$, jossa $Q_1$ ja $Q_2$ ovat pallojen varaukset.",
@@ -281,7 +281,7 @@
      "hints": [
       "Kondensaattori irrotetaan lähteestä. Mikä suure ei voi silloin muuttua, kun varauksella ei ole reittiä minnekään? Mitä lasilevy muuttaa?",
       "Irrotetun kondensaattorin varaus $Q$ pysyy samana. Lasi kasvattaa kapasitanssin $\\varepsilon_\\text{r}$-kertaiseksi: $C' = \\varepsilon_\\text{r}C$. Jännite on $U' = \\dfrac{Q}{C'}$ ja energia $W' = \\tfrac12 QU'$.",
-      "Laske ensin uusi kapasitanssi $C'$ ja sitten jännite $U'$ a-kohdan varauksella. Voit myös selvittää symbolein, kuinka monta kertaa pienempi $U'$ on kuin $U$. Laske lopuksi energia ja vertaa sitä b-kohdan energiaan."
+      "Laske ensin uusi kapasitanssi $C'$ ja sitten jännite $U'$ a-kohdan varauksella. Voit myös selvittää symbolein, kuinka suuri osa $U'$ on jännitteestä $U$. Laske lopuksi energia ja vertaa sitä b-kohdan energiaan."
      ],
      "answer": [
       {
@@ -326,7 +326,7 @@
      "points": 3,
      "text": "Mihin c-kohdan energia on kadonnut? Opiskelija sanoo: ”Lähde on irrotettu, joten levyihin voi nyt koskea paljain käsin.” Arvioi väite.",
      "hints": [
-      "Mihin suuntaan levyjen kenttä vaikuttaa lasilevyyn, kun se työnnetään väliin? Kuka tai mikä tekee työtä ja mitä sille tapahtuu?",
+      "Mihin suuntaan levyjen kenttä vaikuttaa lasilevyyn, kun se työnnetään väliin? Mikä tekee työtä, ja mihin kondensaattorin energiaa siirtyy?",
       "Energia ei häviä: kondensaattorin energian muutos $W' - W$ näkyy muuna energiana. Irrotetulla kondensaattorilla varaus $Q$ on pysynyt, ja jännite on $U' = \\dfrac{Q}{C'}$.",
       "Onko jännite $U'$ edelleen suuri? Mitä tapahtuisi kädelle, joka koskettaa levyjä? Miten kondensaattorin voisi tehdä turvalliseksi ennen koskettamista?"
      ],
@@ -714,7 +714,7 @@
      "hints": [
       "Mitä raportin teho $6{,}10\\,\\text{V} \\cdot 0{,}210\\,\\text{A}$ oikeastaan kuvaa? Mitataanko nämä kaksi lukemaa yhtä aikaa samalla kuormalla? Vertaa taulukon tehoihin.",
       "Paneelin teho tietyllä kuormalla on $P = UI$ samalla hetkellä mitatuista $U$:sta ja $I$:stä. Hyötysuhde $\\eta = \\dfrac{P}{GA}$ tarvitsee myös valon voimakkuuden $G$.",
-      "Käy raportti läpi kohta kohdalta: mitä mitattiin, mitä vain oletettiin ja miten tulos on ilmoitettu. Montako merkitsevää numeroa tuloksessa $21{,}35\\,\\%$ on, kun lähtötiedot ovat annetut? Vertaa korjattua hyötysuhdetta valmistajan arvoon ja arvioi johtopäätös."
+      "Käy raportti läpi kohta kohdalta: mitä mitattiin, mitä vain oletettiin ja miten tulos on ilmoitettu. Montako merkitsevää numeroa tuloksessa $21{,}35\\,\\%$ on, ja montako niitä on lähtötiedoissa? Vertaa korjattua hyötysuhdetta valmistajan arvoon ja arvioi johtopäätös."
      ],
      "criteria": [
       {
@@ -730,7 +730,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Raportista puuttuu epävarmuus: $21{,}35\\,\\%$ ilmoittaa liikaa numeroita, kun valon voimakkuus on arvioitu ja pinta-ala annettu kahdella numerolla."
+       "detail": "Raportista puuttuu epävarmuus: tulos $21{,}35\\,\\%$ on ilmoitettu liian monella numerolla, kun valon voimakkuus on arvioitu ja pinta-ala annettu kahdella numerolla."
       },
       {
        "key": "conclusion",
@@ -849,7 +849,7 @@
      },
      "criteria": [
       {
-       "text": "Perustelee impulssiperiaatteella: sekunnissa lähtevien ionien liikemäärän muutoksen antaa moottorin voima, ja vastavoima työntää satelliittia.",
+       "text": "Perustelee impulssiperiaatteella: moottorin voima muuttaa sekunnissa lähtevien ionien liikemäärää, ja vastavoima työntää satelliittia.",
        "tag": "transfer",
        "points": 1
       },
@@ -925,7 +925,7 @@
      "hints": [
       "Kuinka suuri sähköteho ionisuihkulla on, ja mihin luku pitää verrata? Mikä rajoittaa työntövoimaa, kun nopeus on suuri?",
       "Suihkun teho on $P = UI$. Ionien liike-energia sekunnissa on $P = \\tfrac12 \\dfrac{\\Delta m}{\\Delta t}\\,v^2$ ja työntövoima $F = \\dfrac{\\Delta m}{\\Delta t}\\,v$.",
-      "Laske suihkun teho ja vertaa sitä paneelien tehoon. Jaa sitten kaksi viimeistä yhtälöä: mitä yhtälö kertoo työntövoimasta, kun teho on annettu ja nopeus suuri? Millaiseen tehtävään pieni työntövoima riittää, kun aikaa on viikkoja?"
+      "Laske suihkun teho ja vertaa sitä paneelien tehoon. Jaa sitten tehon yhtälö työntövoiman yhtälöllä: mitä tulos kertoo työntövoimasta, kun teho on annettu ja nopeus suuri? Millaiseen tehtävään pieni työntövoima riittää, kun aikaa on viikkoja?"
      ],
      "criteria": [
       {
@@ -1296,7 +1296,7 @@
        "points": 1
       },
       {
-       "text": "Selittää, että jännite muuttuu lähes ei lainkaan, kun virta muuttuu paljon. Siksi LEDiä ei voi kytkeä suoraan jännitelähteeseen, vaan etuvastus ottaa ylimääräisen jännitteen ja määrää virran.",
+       "text": "Selittää, että jännite ei muutu juuri lainkaan, kun virta muuttuu paljon. Siksi LEDiä ei voi kytkeä suoraan jännitelähteeseen, vaan etuvastus ottaa ylimääräisen jännitteen ja määrää virran.",
        "tag": "communication",
        "points": 1
       }

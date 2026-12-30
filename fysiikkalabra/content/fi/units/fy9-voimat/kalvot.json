@@ -55,7 +55,7 @@
    "right": [{"fig": "kalvo/car-trailer", "f": false}]},
 
   {"type": "pohdi", "id": "virhe-tuki", "title": "Virhe 3: onko $N$ aina $mg$?", "cols": "c46",
-   "left": [{"p": "Matkustaja seisoo hississä, joka lähtee ylöspäin. Miten lattian tukivoima ja matkustajan paino vertautuvat?", "f": false},
+   "left": [{"p": "Matkustaja seisoo hississä, joka lähtee ylöspäin. Kuinka suuri lattian tukivoima on matkustajan painoon verrattuna?", "f": false},
      {"p": "**$N > mg$**, koska kokonaisvoiman pitää osoittaa ylöspäin.", "f": "v"},
      {"math": "N - mg = ma \\;\\Rightarrow\\; N = m(g + a)"},
      {"p": "Myös rinteessä ja vinossa vedossa $N \\neq mg$."}],

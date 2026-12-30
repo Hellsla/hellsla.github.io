@@ -64,7 +64,7 @@
    "right": [{"fig": "kalvo/aineet", "f": false}]},
 
   {"type": "pohdi", "id": "virhe-kaiku", "title": "Virhe 3: kuinka kaukana kallio on?", "cols": "c46",
-   "left": [{"p": "Huuto ja kaiku erottaa aika $t$. Kuinka kaukana kallio on?", "f": false},
+   "left": [{"p": "Huudon ja kaiun välinen aika on $t$. Kuinka kaukana kallio on?", "f": false},
      {"math": "d = \\frac{vt}{2}", "main": true, "f": "x"},
      {"p": "Ääni kulkee **sinne ja takaisin**, siis matkan $2d$."}],
    "right": [{"fig": "kalvo/kaiku-q", "f": false}]},
@@ -87,7 +87,7 @@
 
   {"type": "pohdi", "id": "putki", "title": "Mitä täyttyvän koeputken sävelelle käy?", "cols": "c46",
    "left": [{"p": "Koeputken suulle puhalletaan. Kun vettä lisätään, sävel muuttuu. Kumpaan suuntaan ja miksi?", "f": false},
-     {"p": "**Sävel nousee.** Ilmapatsas lyhenee, joten siihen mahtuu lyhyempi aalto.", "f": "x"},
+     {"p": "**Sävel nousee.** Ilmapatsas lyhenee, joten siihen syntyvän seisovan aallon aallonpituus lyhenee.", "f": "x"},
      {"p": "Koeputki on likimain toisesta päästä suljettu putki: $f_1 = \\tfrac{v}{4L}$, joten $L$ pienenee ja $f_1$ kasvaa."}],
    "right": [{"fig": "kalvo/putket", "f": false}],
    "notes": "Malli on likimääräinen: putken pään korjausta ei oteta huomioon."},

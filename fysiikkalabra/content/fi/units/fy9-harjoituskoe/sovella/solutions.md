@@ -42,7 +42,7 @@ Q &= 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 1{,}2\,\text{kg} \cd
 \end{aligned}
 $$
 **Vastaus:** $Q \approx 3{,}1\,\text{MJ}$, kaksi merkitsevää numeroa kuten veden määrässä $1{,}2\,\text{l}$.
-**Järkevyys:** Höyrystyminen vie lähes $90\,\%$ energiasta, mikä sopii siihen, että höyrystymislämpö on yli viisinkertainen veden lämmittämiseen kiehumispisteeseen verrattuna. Ilman kiukaan lämmitystä kivet jäähtyisivät $\tfrac{3{,}12\,\text{MJ}}{25\,\text{kg} \cdot 800\,\text{J/(kg K)}} \approx 160\,\text{K}$; kiuas tuottaa saman energian $\tfrac{3{,}12\,\text{MJ}}{6000\,\text{W}} \approx 9\,\text{min}$:ssa, joten kiuas pitää kivet kuumina, kun löylyä heitetään harvakseltaan.
+**Järkevyys:** Höyrystyminen vie lähes $90\,\%$ energiasta, mikä sopii siihen, että veden höyrystäminen vaatii yli viisi kertaa niin paljon energiaa kuin sen lämmittäminen kiehumispisteeseen. Ilman kiukaan lämmitystä kivet jäähtyisivät $\tfrac{3{,}12\,\text{MJ}}{25\,\text{kg} \cdot 800\,\text{J/(kg K)}} \approx 160\,\text{K}$; kiuas tuottaa saman energian $\tfrac{3{,}12\,\text{MJ}}{6000\,\text{W}} \approx 9\,\text{min}$:ssa, joten kiuas pitää kivet kuumina, kun löylyä heitetään harvakseltaan.
 
 ### e)
 **Kysytty:** miksi iho tuntuu polttavan löylyn jälkeen, vaikka ilman lämpötila ei juuri nouse
@@ -66,7 +66,7 @@ Iho saa siksi lyhyessä ajassa paljon energiaa, vaikka saunan ilman lämpötila 
 
 ### a)
 **Kysytty:** laatikon voimakuvio jarrutuksen aikana, kun laatikko pysyy paikallaan lavan suhteen
-**Periaate:** Voimakuvioon piirretään vain laatikkoon kohdistuvat vuorovaikutukset: Maa (paino), lava (tukivoima ja kitka). Laatikko hidastuu yhdessä kärryn kanssa, joten sen kiihtyvyys osoittaa taaksepäin, ja Newtonin II lain mukaan kokonaisvoiman on osoitettava samaan suuntaan.
+**Periaate:** Voimakuvioon piirretään vain laatikkoon kohdistuvat voimat: Maan aiheuttama paino sekä lavan aiheuttamat tukivoima ja kitka. Laatikko hidastuu yhdessä kärryn kanssa, joten sen kiihtyvyys osoittaa taaksepäin, ja Newtonin II lain mukaan kokonaisvoiman on osoitettava samaan suuntaan.
 **Mallivastaus:** Laatikkoon vaikuttavat paino $\overline{G}$ alas, lavan tukivoima $\overline{N}$ ylös ja lavan lepokitka $\overline{F}_{\mu 0}$ vaakasuoraan taaksepäin, eli auton kulkusuuntaa vastaan. Pystysuunnassa laatikko ei kiihdy, joten $N = G$.
 
 Ainoa vaakasuora voima on lepokitka, ja sen täytyy osoittaa taaksepäin, koska se hidastaa laatikkoa yhtä paljon kuin jarrut hidastavat kärryä. Eteenpäin osoittavaa ”liikkeen voimaa” ei ole: laatikko jatkaisi liikettään eteenpäin, jos kitkaa ei olisi.
@@ -83,12 +83,12 @@ Ainoa vaakasuora voima on lepokitka, ja sen täytyy osoittaa taaksepäin, koska 
 ### b)
 **Annettu:** lepokitkakerroin $\mu_0 = 0{,}45$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** suurin hidastuvuus $a_\text{max}$, jolla laatikko ei liu'u
-**Periaate:** Laatikko pysyy lavan suhteen paikallaan, jos sillä on sama hidastuvuus kuin kärryllä. Sen antaa ainoa vaakasuora voima, lepokitka. Lepokitka voi olla enintään $\mu_0 N$, ja vaakasuoralla lavalla $N = mg$.
+**Periaate:** Laatikko pysyy lavan suhteen paikallaan, jos sillä on sama hidastuvuus kuin kärryllä. Hidastuvuuden aiheuttaa ainoa vaakasuora voima, lepokitka. Lepokitka voi olla enintään $\mu_0 N$, ja vaakasuoralla lavalla $N = mg$.
 **Kaava:** $F_{\mu 0} = ma$ ja $F_{\mu 0} \le \mu_0 N = \mu_0 mg$, joten $ma \le \mu_0 mg$ eli $a_\text{max} = \mu_0 g$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $a_\text{max} = 0{,}45 \cdot 9{,}81\,\text{m/s}^2 = 4{,}4145\,\text{m/s}^2$
 **Vastaus:** $a_\text{max} \approx 4{,}4\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten kitkakertoimessa.
-**Järkevyys:** Hidastuvuus on vajaa puolet putoamiskiihtyvyydestä, mikä on rauhallinen jarrutus. Hätäjarrutuksessa kuivalla asfaltilla hidastuvuus on noin $7$–$9\,\text{m/s}^2$, joten laatikko liukuisi silloin.
+**Järkevyys:** Hidastuvuus on vajaa puolet putoamiskiihtyvyydestä, mikä vastaa melko voimakasta jarrutusta. Hätäjarrutuksessa kuivalla asfaltilla hidastuvuus on noin $7$–$9\,\text{m/s}^2$, joten laatikko liukuisi silloin.
 
 ### c)
 **Annettu:** alkunopeus $v_0 = 80\,\text{km/h}$, loppunopeus $0$, hidastuvuus enintään $a_\text{max} = 4{,}4145\,\text{m/s}^2$ (b-kohta)
@@ -111,7 +111,7 @@ Massa supistuu ehdosta $ma \le \mu_0 mg$, joten suurin sallittu hidastuvuus $a_\
 - Voimakuvioon piirretään eteenpäin osoittava voima, joka ”vie laatikkoa eteenpäin”, tai kitka piirretään eteenpäin.
 - b-kohdassa massa yritetään laskea tai arvata, vaikka se supistuu yhtälöstä.
 - c-kohdassa nopeus jätetään yksikköön $\text{km/h}$, jolloin matkaksi tulee $725$ ilman järkevää yksikköä.
-- c-kohdassa käytetään kaavaa $s = \tfrac{1}{2}at^2$ ilman, että aika on laskettu.
+- c-kohdassa käytetään kaavaa $s = \tfrac{1}{2}at^2$, vaikka aikaa ei ole laskettu.
 - d-kohdassa todetaan vain, että ”raskas pysyy paremmin”, perustelematta voimien suhdetta.
 
 ### Hyväksytään myös
@@ -154,7 +154,7 @@ Massa supistuu ehdosta $ma \le \mu_0 mg$, joten suurin sallittu hidastuvuus $a_\
 &= -0{,}362\,\text{mm}
 \end{aligned}
 $$ ja $\dfrac{\Delta L}{L_0} = \dfrac{-3{,}62 \cdot 10^{-4}\,\text{m}}{1{,}31\,\text{m}} = -2{,}8 \cdot 10^{-4} = -0{,}028\,\%$ ja $\dfrac{\Delta f}{f_0} \approx -\alpha \Delta T = -2{,}3 \cdot 10^{-5}\,\tfrac{1}{\text{K}} \cdot (-12\,\text{K}) = +2{,}8 \cdot 10^{-4}$
-**Vastaus:** Pilli lyhenee noin $0{,}36\,\text{mm}$ (kaksi merkitsevää numeroa kuten lämpötilakertoimessa). Se nostaisi taajuutta vain noin $0{,}03\,\%$, kun ilman jäähtyminen laskee sitä noin $2{,}1\,\%$, eli noin $75$ kertaa enemmän. Urkujen madaltuminen johtuu siis ilmasta, ei metallin kutistumisesta.
+**Vastaus:** Pilli lyhenee noin $0{,}36\,\text{mm}$ (kaksi merkitsevää numeroa kuten lämpötilakertoimessa). Se nostaisi taajuutta vain noin $0{,}03\,\%$, kun ilman jäähtyminen laskee sitä noin $2{,}1\,\%$, eli noin $75$ kertaa niin paljon. Urkujen madaltuminen johtuu siis ilmasta, ei metallin kutistumisesta.
 **Järkevyys:** Metallien lämpölaajeneminen on arkikokemuksen mukaan pieni: metrin mittainen tanko muuttuu kymmenen asteen muutoksessa vain kymmenesosamillimetrejä.
 
 ### d)
@@ -166,7 +166,7 @@ Lisäksi tulpatussa pillissä voi syntyä vain perustaajuuden parittomia kerrann
 
 ### Yleisiä virheitä
 - a-kohdassa avoimelle putkelle käytetään neljäsosa-aallonpituutta, jolloin taajuudeksi tulee $65{,}5\,\text{Hz}$.
-- b-kohdassa oletetaan, että äänen nopeus ei riipu lämpötilasta, tai lasketaan uusi taajuus lämpölaajenemisen kautta.
+- b-kohdassa oletetaan, että äänen nopeus ei riipu lämpötilasta, tai lasketaan uusi taajuus pelkän lämpölaajenemisen perusteella.
 - c-kohdassa lämpötilan muutos muunnetaan kelvineiksi lisäämällä $273$, jolloin muutos ($261\,\text{K}$ eikä $12\,\text{K}$) ja tulos tulevat noin $20$-kertaisiksi.
 - c-kohdassa unohdetaan, että lyhenevä pilli nostaa taajuutta eikä laske sitä.
 - d-kohdassa todetaan vain ”sävel madaltuu”, kertomatta kuinka paljon ja miksi.
@@ -180,7 +180,7 @@ Lisäksi tulpatussa pillissä voi syntyä vain perustaajuuden parittomia kerrann
 ### a)
 **Annettu:** johdon pituus $l = 25{,}0\,\text{m}$, kaksi johdinta, poikkipinta-ala $A = 1{,}5\,\text{mm}^2$, resistiivisyys $\rho = 1{,}68 \cdot 10^{-8}\,\Omega \cdot \text{m}$
 **Kysytty:** jatkojohdon resistanssi $R_\text{j}$
-**Periaate:** Johtimen resistanssi on verrannollinen sen pituuteen ja kääntäen verrannollinen poikkipinta-alaan. Virta kulkee laitteelle yhtä johdinta ja palaa toista pitkin, joten virran kulkema johdin on kaksi kertaa johdon pituus.
+**Periaate:** Johtimen resistanssi on verrannollinen sen pituuteen ja kääntäen verrannollinen poikkipinta-alaan. Virta kulkee laitteelle yhtä johdinta ja palaa toista pitkin, joten virran kulkeman johtimen pituus on kaksi kertaa johdon pituus.
 **Kaava:** $R_\text{j} = \rho \dfrac{2l}{A}$
 **Muunnokset:** $A = 1{,}5\,\text{mm}^2 = 1{,}5 \cdot (10^{-3}\,\text{m})^2 = 1{,}5 \cdot 10^{-6}\,\text{m}^2$ ja $2l = 2 \cdot 25{,}0\,\text{m} = 50{,}0\,\text{m}$
 **Sijoitus:** $$
@@ -206,7 +206,7 @@ $$
 ### c)
 **Annettu:** $R_\text{j} = 0{,}560\,\Omega$, $I = 14{,}27\,\text{A}$ (a- ja b-kohdat)
 **Kysytty:** johdon sisäenergiaksi muuttuva teho $P_\text{j}$
-**Periaate:** Johdon resistanssin läpi kulkeva virta muuttaa sähköenergiaa johtimen sisäenergiaksi. Johdon teho saadaan sen omasta resistanssista ja sen läpi kulkevasta virrasta.
+**Periaate:** Kun johdossa kulkee virta, sähköenergiaa muuttuu johtimen resistanssin vuoksi sisäenergiaksi. Johdon teho saadaan sen omasta resistanssista ja sen läpi kulkevasta virrasta.
 **Kaava:** $P_\text{j} = U_\text{j} I$ ja $U_\text{j} = R_\text{j} I$ (Ohmin laki), joten $P_\text{j} = R_\text{j} I^2$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $P_\text{j} = 0{,}560\,\Omega \cdot (14{,}27\,\text{A})^2 = 114{,}0\,\text{W}$
@@ -231,7 +231,7 @@ $$
 Lämpötila nousee siksi paljon korkeammaksi ennen kuin luovutettu teho on yhtä suuri kuin syntyvä teho. Kuparin resistanssi kasvaa lämpötilan noustessa, mikä lisää lämpenemistä hieman. Kuuma eristys voi pehmetä ja sulaa, jolloin syntyy oikosulku tai tulipalo. Siksi jatkojohto kelataan kokonaan auki, kun siihen kytketään suuri kuorma.
 
 ### Yleisiä virheitä
-- a-kohdassa käytetään vain yhden johtimen pituutta $25{,}0\,\text{m}$, jolloin resistanssi tulee puoleen.
+- a-kohdassa käytetään vain yhden johtimen pituutta $25{,}0\,\text{m}$, jolloin resistanssiksi saadaan vain puolet oikeasta arvosta.
 - a-kohdassa neliömillimetrit muunnetaan kertoimella $10^{-3}$ eikä $10^{-6}$.
 - b-kohdassa laitteiden resistanssit lasketaan yhteen kuin sarjaankytkennässä.
 - c-kohdassa johdon teho lasketaan koko verkkojännitteellä, $P = \tfrac{U^2}{R_\text{j}}$, jolloin tulos on kymmeniä kilowatteja.
@@ -266,7 +266,7 @@ Lämpötila nousee siksi paljon korkeammaksi ennen kuin luovutettu teho on yhtä
 ### c)
 **Kysytty:** mitä sukeltaja näkee vedenpinnassa kirkkaan alueen ulkopuolella ja miksi
 **Periaate:** Kun valo osuu vedestä pintaan rajakulmaa suuremmassa tulokulmassa, taittunutta sädettä ei synny, ja kaikki valo heijastuu takaisin veteen.
-**Mallivastaus:** Sukeltaja näkee kirkkaan alueen ulkopuolella vedenpinnan peilinä. Altaan pohjasta ja seinistä pintaan osuva valo tulee sinne rajakulmaa $48{,}8^\circ$ suuremmassa tulokulmassa, joten se heijastuu kokonaan takaisin veteen. Sukeltaja näkee pinnassa altaan pohjan, seinät ja muiden uimareiden peilikuvat. Myöskään ilmasta ei voi tulla valoa sukeltajan silmään näistä suunnista, joten hallin kattoa hän ei näe kirkkaan alueen ulkopuolelta.
+**Mallivastaus:** Sukeltaja näkee kirkkaan alueen ulkopuolella vedenpinnan peilinä. Altaan pohjasta ja seinistä pintaan osuva valo tulee sinne rajakulmaa $48{,}8^\circ$ suuremmassa tulokulmassa, joten se heijastuu kokonaan takaisin veteen. Sukeltaja näkee pinnassa altaan pohjan, seinien ja muiden uimareiden peilikuvat. Myöskään ilmasta ei voi tulla valoa sukeltajan silmään näistä suunnista, joten hallin kattoa hän ei näe kirkkaan alueen ulkopuolelta.
 
 ### d)
 **Annettu:** syvyys $h = 2{,}40\,\text{m}$, ikkunan halkaisija $d = 25{,}0\,\text{cm}$, veden tiheys $\rho = 1000\,\tfrac{\text{kg}}{\text{m}^3}$, $g = 9{,}81\,\text{m/s}^2$
@@ -284,8 +284,8 @@ Lämpötila nousee siksi paljon korkeammaksi ennen kuin luovutettu teho on yhtä
 **Mallivastaus:** Valaisimesta lähtevät säteet taittuvat vedenpinnassa poispäin normaalista, eli niiden suunta loivenee. Kun taittunut säde tulee silmään, silmä jatkaa sitä suoraan taaksepäin, ja jatkeet leikkaavat valaisimen todellista paikkaa ylempänä. Siksi valaisin ja altaan pohja näyttävät olevan lähempänä pintaa kuin $2{,}40\,\text{m}$:n syvyydessä.
 
 ### Yleisiä virheitä
-- a-kohdassa taitekertoimet vaihdetaan, jolloin sinin arvoksi tulee yli yksi.
-- b-kohdassa käytetään sinifunktiota tai tangenttia väärin päin, jolloin säteeksi tulee $1{,}80\,\text{m}$ tai $2{,}10\,\text{m}$.
+- a-kohdassa taitekertoimet vaihdetaan keskenään, jolloin sinin arvoksi tulee yli yksi.
+- b-kohdassa käytetään tangentin sijasta siniä tai käytetään tangenttia väärin päin, jolloin säteeksi tulee $1{,}80\,\text{m}$ tai $2{,}10\,\text{m}$.
 - b-kohdassa tulokulma mitataan vedenpinnasta eikä normaalista.
 - d-kohdassa voima lasketaan koko paineella $p_0 + \rho g h$, vaikka sisäpuolella on ilmanpaine.
 - d-kohdassa halkaisija käytetään säteenä, jolloin pinta-ala on nelinkertainen.
@@ -318,7 +318,7 @@ Lämpötila nousee siksi paljon korkeammaksi ennen kuin luovutettu teho on yhtä
 **Kaava:** $t = T_{1/2} \cdot \dfrac{\ln(A_0 / A)}{\ln 2}$ ja $\Delta t = \dfrac{t_\text{vanhin} - t_\text{nuorin}}{2}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $t_\text{nuorin} = 5730\,\text{a} \cdot \dfrac{\ln(0{,}226 / 0{,}202)}{\ln 2} = 928\,\text{a}$, $t_\text{vanhin} = 5730\,\text{a} \cdot \dfrac{\ln(0{,}226 / 0{,}194)}{\ln 2} = 1262\,\text{a}$ ja $\Delta t = \dfrac{1262\,\text{a} - 928\,\text{a}}{2} = 167\,\text{a}$
-**Vastaus:** $\Delta t \approx 170$ vuotta, joten ikä on $(1{,}09 \pm 0{,}17) \cdot 10^3$ vuotta. Epävarmuus ilmoitetaan kahdella merkitsevällä numerolla, ja ikä samaan tarkkuuteen.
+**Vastaus:** $\Delta t \approx 170$ vuotta, joten ikä on $(1{,}09 \pm 0{,}17) \cdot 10^3$ vuotta. Epävarmuus ilmoitetaan kahdella merkitsevällä numerolla, ja ikä samalla tarkkuudella.
 **Järkevyys:** Aktiivisuuden suhteellinen epävarmuus on $\tfrac{0{,}004}{0{,}198} \approx 2\,\%$, mutta iän suhteellinen epävarmuus on noin $15\,\%$, koska aktiivisuus muuttuu tuhannessa vuodessa vain vähän. Siksi pienikin mittausepävarmuus näkyy iässä selvästi.
 
 ### d)
@@ -343,7 +343,7 @@ Lisäksi 1950- ja 1960-lukujen ydinasekokeet kasvattivat ilman hiili-14-pitoisuu
 
 ### a)
 **Kysytty:** kokeen suunnitelma: tutkimuskysymys, muuttujat, vakiot, lämpötilan asettaminen ja mittaaminen, pomppukorkeuden mittaus ja tulosten käsittely
-**Periaate:** Hyvässä kokeessa muutetaan yhtä muuttujaa ja pidetään muut vakioina, mitataan riippuvaa muuttujaa toistaen ja esitetään tulokset kuvaajana. Pallo vaihtaa lämpöä ympäristön kanssa, joten lämpötila on mitattava juuri ennen pudotusta.
+**Periaate:** Hyvässä kokeessa muutetaan yhtä muuttujaa ja pidetään muut vakioina, toistetaan riippuvan muuttujan mittaus ja esitetään tulokset kuvaajana. Pallo vaihtaa lämpöä ympäristön kanssa, joten lämpötila on mitattava juuri ennen pudotusta.
 **Mallivastaus:** Tutkimuskysymys: miten squashpallon pomppukorkeus riippuu pallon lämpötilasta, kun pudotuskorkeus pysyy samana? Riippumaton muuttuja on pallon lämpötila ja riippuva muuttuja pomppukorkeus $h_2$ tai suhde $\tfrac{h_2}{h_1}$. Vakioina pidetään pudotuskorkeus $h_1 = 1{,}50\,\text{m}$, sama pallo, sama kohta betonilattiaa ja pudotus levosta ilman pyörimistä.
 
 Pallo jäähdytetään pakastimessa ja lämmitetään vesihauteessa eri lämpötiloihin, esimerkiksi noin $0$, $10$, $20$, $30$, $40$ ja $50\,{}^\circ\text{C}$:een, ja sen annetaan olla kussakin lämpötilassa muutama minuutti, jotta se lämpenee tai jäähtyy läpikotaisin. Pallo kuivataan paperipyyhkeellä, sen pinnan lämpötila mitataan infrapunalämpömittarilla ja se pudotetaan heti, koska pallo alkaa lähestyä huoneen lämpötilaa.
@@ -353,7 +353,7 @@ Pudotus kuvataan puhelimella jalustalta niin, että mittanauha on pystyssä pall
 ### b)
 **Annettu:** pudotuskorkeus $h_1 = 1{,}50\,\text{m}$, pomppukorkeus $h_2 = 0{,}36\,\text{m}$
 **Kysytty:** muiksi energiamuodoiksi muuttuvan mekaanisen energian osuus
-**Periaate:** Ylimmissä kohdissa pallo on hetken levossa, joten sen mekaaninen energia on pelkkää potentiaalienergiaa. Ilmanvastus on näin lyhyellä matkalla pieni, joten energiaa muuttuu muuksi lähinnä pompussa, kun pallo ja lattia muuttavat muotoaan ja lämpenevät.
+**Periaate:** Ylimmissä kohdissa pallo on hetken levossa, joten sen mekaaninen energia on pelkkää potentiaalienergiaa. Ilmanvastus on näin lyhyellä matkalla pieni, joten mekaanista energiaa muuttuu muiksi energiamuodoiksi lähinnä pompussa, kun pallo ja lattia muuttavat muotoaan ja lämpenevät.
 **Kaava:** $E_1 = mgh_1$ ja $E_2 = mgh_2$, joten osuus $= \dfrac{E_1 - E_2}{E_1} = 1 - \dfrac{h_2}{h_1}$; massa supistuu
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** osuus $$
@@ -364,7 +364,7 @@ Pudotus kuvataan puhelimella jalustalta niin, että mittanauha on pystyssä pall
 \end{aligned}
 $$
 **Vastaus:** Noin $76\,\%$ mekaanisesta energiasta muuttuu pompussa muiksi energiamuodoiksi, kaksi merkitsevää numeroa kuten pomppukorkeudessa.
-**Järkevyys:** Squashpallo pomppaa tunnetusti huonosti, joten suuri osuus sopii. Tennispallo pomppaa samalta korkeudelta yli puoleen korkeuteen, jolloin osuus olisi alle $50\,\%$.
+**Järkevyys:** Squashpallo pomppaa tunnetusti huonosti, joten suuri osuus sopii. Samalta korkeudelta pudotettu tennispallo pomppaa yli puoleen pudotuskorkeudesta, jolloin osuus olisi alle $50\,\%$.
 
 ### c)
 **Annettu:** pomppukorkeus $h_2 = 0{,}36\,\text{m}$, $g = 9{,}81\,\text{m/s}^2$
@@ -392,12 +392,12 @@ Kokonaisuutena pomppukorkeus saadaan noin $1\,\text{cm}$:n tarkkuudella. Suurin 
 - a-kohdassa muutetaan samanaikaisesti useaa muuttujaa, esimerkiksi pudotuskorkeutta ja lämpötilaa.
 - a-kohdassa lämpötila mitataan vesihauteesta eikä pallosta juuri ennen pudotusta.
 - b-kohdassa osuudeksi ilmoitetaan $24\,\%$, joka on jäljelle jäävä osuus.
-- c-kohdassa lasketaan nopeus pudotuskorkeudesta $1{,}50\,\text{m}$, joka on nopeus ennen pomppua.
+- c-kohdassa lasketaan nopeus pudotuskorkeudesta $1{,}50\,\text{m}$, jolloin tulos on nopeus ennen pomppua.
 - d-kohdassa todetaan vain, että ”video on epätarkka”, arvioimatta tarkkuutta lukuna.
 
 ### Hyväksytään myös
 - a-kohdassa lämpötilan asettaminen lämpökaapissa tai kylmässä ulkoilmassa, kun lämpötila mitataan pallosta.
-- d-kohdassa valoportti tai nopeampi kuvanopeus parannuksena.
+- d-kohdassa valoportti tai suurempi kuvanopeus parannuksena.
 
 ## fy9-harjoituskoe-s11
 
@@ -415,7 +415,7 @@ B_0 &= \dfrac{0{,}75\,\text{V}}{400 \cdot 3{,}14 \cdot 10^{-4}\,\text{m}^2 \cdot
 \end{aligned}
 $$
 **Vastaus:** $B_0 \approx 19\,\text{mT}$, kaksi merkitsevää numeroa kuten jännitteessä ja halkaisijassa.
-**Järkevyys:** Tulos on noin $400$ kertaa Maan magneettikentän suuruus ($\approx 50\,\mu\text{T}$), mikä sopii voimakkaalle laboratoriokäämille. Yksiköt täsmäävät: $1\,\text{V} \cdot \text{s}/\text{m}^2 = 1\,\text{T}$.
+**Järkevyys:** Tulos on noin $400$ kertaa niin suuri kuin Maan magneettikenttä ($\approx 50\,\mu\text{T}$), mikä sopii voimakkaalle laboratoriokäämille. Yksiköt täsmäävät: $1\,\text{V} \cdot \text{s}/\text{m}^2 = 1\,\text{T}$.
 
 ### b)
 **Kysytty:** vuon tiheyden $B(t)$ ja hakukäämin jännitteen $e(t)$ kuvaajat samalla aika-akselilla sekä kuvaajien välinen ero
@@ -502,12 +502,12 @@ $$
   <line x1="440" y1="174.5" x2="440" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
 </svg>
 
-**Mallivastaus:** Vuon tiheys ja jännite ovat saman jakson siniaaltoja, mutta jännitteen vaihe on neljänneksen jaksoa eli $5\,\text{ms}$ erilainen. Syy on induktiolaissa: jännite ei riipu vuon tiheyden arvosta vaan sen muutosnopeudesta eli $B(t)$-kuvaajan kulmakertoimesta. Kuvaajan huipulla ($5\,\text{ms}$, $15\,\text{ms}$, …) kuvaajan tangentti on vaakasuora, joten muutosnopeus ja jännite ovat nolla. Nollakohdassa ($0$, $10\,\text{ms}$, …) kuvaaja on jyrkimmillään, joten jännite on suurimmillaan, $\pm 0{,}75\,\text{V}$. Kun $B$ kasvaa, jännite on negatiivinen, ja kun $B$ pienenee, positiivinen. Merkin saa valita toisinkin, kunhan vaihe-ero on neljännesjakso.
+**Mallivastaus:** Vuon tiheys ja jännite ovat saman jakson siniaaltoja, mutta niiden välillä on neljännesjakson eli $5\,\text{ms}$:n vaihe-ero. Syy on induktiolaissa: jännite ei riipu vuon tiheyden arvosta vaan sen muutosnopeudesta eli $B(t)$-kuvaajan kulmakertoimesta. Kuvaajan huipulla ($5\,\text{ms}$, $15\,\text{ms}$, …) kuvaajan tangentti on vaakasuora, joten muutosnopeus ja jännite ovat nolla. Nollakohdassa ($0$, $10\,\text{ms}$, …) kuvaaja on jyrkimmillään, joten jännite on suurimmillaan, $\pm 0{,}75\,\text{V}$. Kun $B$ kasvaa, jännite on negatiivinen, ja kun $B$ pienenee, positiivinen. Merkin saa valita toisinkin, kunhan vaihe-ero on neljännesjakso.
 
 ### c)
 **Annettu:** $f = 50\,\text{Hz}$, $d = 2{,}0\,\text{cm}$, langan poikkipinta-ala $A_\text{l} = 1{,}0\,\text{mm}^2$, $\rho = 2{,}65 \cdot 10^{-8}\,\Omega \cdot \text{m}$, $B_0 = 19\,\text{mT}$ (a-kohta)
 **Kysytty:** renkaassa sisäenergiaksi muuttuva keskimääräinen teho $P$
-**Periaate:** Rengas on yksi kierros samassa kentässä kuin hakukäämi, joten sen jännite on $N = 1$:n induktiojännite. Se ajaa renkaan resistanssin läpi virran, ja sähköenergia muuttuu renkaan sisäenergiaksi. Vaihtovirran keskimääräinen teho lasketaan tehollisella jännitteellä, koska huippuarvo vallitsee vain hetken jokaisella jaksolla.
+**Periaate:** Rengas on yksi kierros samassa kentässä kuin hakukäämi, joten sen jännite on $N = 1$:n induktiojännite. Se synnyttää renkaaseen virran, ja sähköenergia muuttuu renkaan sisäenergiaksi. Vaihtovirran keskimääräinen teho lasketaan tehollisella jännitteellä, koska huippuarvo vallitsee vain hetken jokaisella jaksolla.
 **Kaava:** $e_0' = B_0 A \cdot 2\pi f$, $e_\text{eff} = \dfrac{e_0'}{\sqrt{2}}$, $R = \rho \dfrac{\pi d}{A_\text{l}}$ ja $P = \dfrac{e_\text{eff}^2}{R}$, joten $P = \dfrac{(B_0 A \cdot 2\pi f)^2}{2R}$
 **Muunnokset:** $A_\text{l} = 1{,}0\,\text{mm}^2 = 1{,}0 \cdot 10^{-6}\,\text{m}^2$. Renkaan pituus on ympyrän kehä $\pi d = \pi \cdot 0{,}020\,\text{m} = 0{,}0628\,\text{m}$. Lopuksi $1\,\text{W} = 10^3\,\text{mW}$.
 **Sijoitus:** $$
@@ -527,21 +527,21 @@ P &= \dfrac{\left(\dfrac{1{,}88 \cdot 10^{-3}\,\text{V}}{\sqrt{2}}\right)^2}{1{,
 \end{aligned}
 $$
 **Vastaus:** $P \approx 1{,}1\,\text{mW}$, kaksi merkitsevää numeroa kuten a-kohdan tuloksessa ja halkaisijassa.
-**Järkevyys:** Renkaan jännite on sama kuin hakukäämin $\dfrac{0{,}75\,\text{V}}{400} = 1{,}9\,\text{mV}$, koska rengas on yksi kierros ja muu on samaa. Pienen jännitteen ja pienen resistanssin renkaassa kulkee silti virta $I_\text{eff} = \dfrac{e_\text{eff}}{R} \approx 0{,}8\,\text{A}$, ja teho on vain noin milliwatti, joten rengas lämpenee hitaasti.
+**Järkevyys:** Renkaan jännite on sama kuin hakukäämin yhden kierroksen jännite $\dfrac{0{,}75\,\text{V}}{400} = 1{,}9\,\text{mV}$, koska rengas on yksi kierros ja muut suureet ovat samat. Pienen jännitteen ja pienen resistanssin renkaassa kulkee silti virta $I_\text{eff} = \dfrac{e_\text{eff}}{R} \approx 0{,}8\,\text{A}$, ja teho on vain noin milliwatti, joten rengas lämpenee hitaasti.
 
 ### d)
-**Kysytty:** induktiovirran suunta, vuon muutoksen vastustuksen luonne ja energian lähde
+**Kysytty:** induktiovirran suunta, miksi virta ei kumoa vuon muutosta kokonaan ja mistä energia on peräisin
 **Periaate:** Lenzin laki: induktiovirran oma magneettikenttä vastustaa sitä vuon muutosta, joka virran synnyttää. Virran suunta määräytyy sen kentän suunnasta oikean käden säännöllä.
 **Mallivastaus:** Kun ulkoinen kenttä osoittaa ylöspäin ja vahvistuu, renkaan läpi kulkeva vuo kasvaa ylöspäin. Lenzin lain mukaan renkaan virta vastustaa kasvua, joten sen oma kenttä osoittaa renkaan sisällä alaspäin. Oikean käden säännön mukaan alaspäin osoittavan kentän synnyttää virta, joka kiertää ylhäältä katsottuna myötäpäivään. Kun kenttä pienenee, virran suunta kääntyy.
 
-Rengas ei kumoa vuon muutosta kokonaan. Virta syntyy vain siksi, että kokonaisvuo muuttuu: jos renkaan oma kenttä pitäisi kokonaisvuon vakiona, virran syy katoaisi. Oma kenttä on pieni verrattuna ulkoiseen kenttään, ja kokonaisvuo muuttuu edelleen. Renkaan sisäenergia on peräisin kentän lähteestä: vaihtovirtakäämi ottaa virtalähteestä hieman enemmän energiaa kuin ilman rengasta. Jos induktiovirran kenttä vahvistaisi vuon muutosta, virta kasvaisi itsestään ja energiaa syntyisi tyhjästä, mikä rikkoisi energian säilymisen.
+Rengas ei kumoa vuon muutosta kokonaan. Virta syntyy vain siksi, että kokonaisvuo muuttuu: jos renkaan oma kenttä pitäisi kokonaisvuon vakiona, virran syy katoaisi. Oma kenttä on pieni verrattuna ulkoiseen kenttään, ja kokonaisvuo muuttuu edelleen. Renkaan sisäenergia on peräisin kentän lähteestä: vaihtovirtakäämi ottaa virtalähteestä hieman enemmän energiaa kuin ilman rengasta. Jos induktiovirran kenttä vahvistaisi vuon muutosta, virta kasvaisi itsestään ja energiaa syntyisi tyhjästä, mikä olisi vastoin energian säilymislakia.
 
 ### Yleisiä virheitä
 - a-kohdassa halkaisija $2{,}0\,\text{cm}$ sijoitetaan säteenä, jolloin pinta-ala on nelinkertainen ja $B_0$ neljäsosa oikeasta.
 - a-kohdassa unohdetaan kierrosluku $N$ tai kulmataajuuden kerroin $2\pi$ ($f$ sijoitetaan sellaisenaan).
 - b-kohdassa jännitteen kuvaaja piirretään samaan vaiheeseen vuon tiheyden kanssa, vaikka jännite riippuu vuon muutosnopeudesta, ei vuosta.
 - c-kohdassa teho lasketaan huippujännitteellä, $P = \tfrac{e_0'^2}{R}$, jolloin tulos on kaksinkertainen.
-- d-kohdassa sanotaan, että induktiovirran kenttä ”vastustaa ulkoista kenttää” sen sijaan, että se vastustaa kentän muutosta. Kentän pienentyessä virran kenttä on saman suuntainen kuin ulkoinen kenttä.
+- d-kohdassa sanotaan, että induktiovirran kenttä ”vastustaa ulkoista kenttää” sen sijaan, että se vastustaa kentän muutosta. Kentän pienentyessä virran kenttä on samansuuntainen kuin ulkoinen kenttä.
 
 ### Hyväksytään myös
 - a-kohdassa tulos $0{,}019\,\text{T}$ tai $1{,}9 \cdot 10^{-2}\,\text{T}$.
@@ -611,7 +611,7 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten kokonaisvoima ja kiihtyvyys pienene
 | $5$ | $58{,}9$ | $5{,}71$ |
 | $6$ | $70{,}6$ | $6{,}45$ |
 
-Jos Ainon malli pätisi, pisteet $(v, F_\text{v})$ olisivat origon kautta kulkevalla suoralla. Ne kuitenkin kaartuvat ylöspäin, ja niihin sovitettu suora $F_\text{v} = 38{,}6\,\tfrac{\text{mN} \cdot \text{s}}{\text{m}} \cdot v - 31{,}9\,\text{mN}$ leikkaisi nopeusakselin kohdassa $0{,}83\,\text{m/s}$: malli väittäisi, että tätä hitaammin liikkuvaan pinoon ei vaikuta ilmanvastusta lainkaan, mikä on mahdotonta.
+Jos Ainon malli pätisi, pisteet $(v, F_\text{v})$ olisivat origon kautta kulkevalla suoralla. Ne kuitenkin kaartuvat ylöspäin, ja niihin sovitettu suora $F_\text{v} = 38{,}6\,\tfrac{\text{mN} \cdot \text{s}}{\text{m}} \cdot v - 31{,}9\,\text{mN}$ leikkaisi nopeusakselin kohdassa $0{,}83\,\text{m/s}$: mallin mukaan tätä hitaammin liikkuvaan pinoon ei vaikuta ilmanvastusta lainkaan, mikä on mahdotonta.
 
 Eetun mallin testaamiseksi piirretään $F_\text{v}$ nopeuden neliön $v^2$ funktiona. Suora kulkee origon kautta, koska levossa ilmanvastus on nolla.
 
@@ -698,7 +698,7 @@ Eetun mallin testaamiseksi piirretään $F_\text{v}$ nopeuden neliön $v^2$ funk
 **Kaava:** $kv_{10}^2 = Nmg$, joten $v_{10} = \sqrt{\dfrac{Nmg}{k}}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $v_{10} = \sqrt{\dfrac{10 \cdot 1{,}20 \cdot 10^{-3}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}01070\,\text{kg/m}}} = \sqrt{11{,}00\,\text{m}^2/\text{s}^2} = 3{,}317\,\text{m/s}$
-**Vastaus:** $v_{10} \approx 3{,}3\,\text{m/s}$, kaksi merkitsevää numeroa, koska ennuste on ekstrapolaatio ja sen epävarmuus on suurempi kuin mittausten. Ennuste on mitatun alueen ($v \le 2{,}54\,\text{m/s}$) ulkopuolella, joten se olettaa mallin pätevän myös suuremmilla nopeuksilla.
+**Vastaus:** $v_{10} \approx 3{,}3\,\text{m/s}$, kaksi merkitsevää numeroa, koska ennuste on ekstrapolaatio ja sen epävarmuus on suurempi kuin mittausten. Ennuste on mitatun alueen ($v \le 2{,}54\,\text{m/s}$) ulkopuolella, joten siinä oletetaan mallin pätevän myös suuremmilla nopeuksilla.
 
 Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan rajanopeuden saavuttamiseen, eikä $2{,}5\,\text{m}$:n pudotus ehkä riitä: mitattu nopeus voisi jäädä ennustetta pienemmäksi.
 **Järkevyys:** Nopeus kasvaa massan neliöjuuren mukaan: $\sqrt{\tfrac{10}{6}} \cdot 2{,}54\,\text{m/s} \approx 3{,}3\,\text{m/s}$, mikä vastaa tulosta.
@@ -708,7 +708,7 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan rajanopeude
 - b-kohdassa massa jätetään grammoiksi, jolloin ilmanvastukseksi tulee $47\,\text{N}$.
 - c-kohdassa pisteet yhdistetään murtoviivaksi tai sovitetaan suora, joka ei kulje origon kautta, ja malli valitaan pelkän kuvan perusteella.
 - d-kohdassa kulmakerroin lasketaan kahdesta mittauspisteestä tai $(v, F_\text{v})$-kuvaajasta.
-- e-kohdassa ennuste tehdään kertomalla kuuden pussin nopeus suhteella $\tfrac{10}{6}$, kuin nopeus olisi verrannollinen massaan.
+- e-kohdassa ennuste tehdään kertomalla kuuden pussin nopeus suhteella $\tfrac{10}{6}$, ikään kuin nopeus olisi verrannollinen massaan.
 
 ### Hyväksytään myös
 - c-kohdassa kuvaaja $v^2$ pussien määrän $N$ funktiona, kun perustellaan, että $N$ on verrannollinen ilmanvastukseen.
@@ -718,7 +718,7 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan rajanopeude
 
 ### a)
 **Kysytty:** mittausten kuvaaja ja siihen sovitettu malli
-**Kuvaaja:** Lämpötila piirretään pystyakselille ja syvyys vaaka-akselille. Pisteet ovat lähes suoralla, joten niihin sovitetaan suora. Suoraa ei pakoteta origon kautta, koska maanpinnan lämpötila ei ole $0\,{}^\circ\text{C}$. Ohjelman sovite on $T = 17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot z + 6{,}7\,{}^\circ\text{C}$. Suoraa jatketaan katkoviivalla syvyyteen $6{,}0\,\text{km}$, ja jatko merkitään ekstrapolaatioksi, koska sillä välillä ei ole mittauksia.
+**Kuvaaja:** Lämpötila piirretään pystyakselille ja syvyys vaaka-akselille. Pisteet ovat lähes suoralla, joten niihin sovitetaan suora. Suoraa ei pakoteta kulkemaan origon kautta, koska maanpinnan lämpötila ei ole $0\,{}^\circ\text{C}$. Ohjelman sovite on $T = 17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot z + 6{,}7\,{}^\circ\text{C}$. Suoraa jatketaan katkoviivalla syvyyteen $6{,}0\,\text{km}$, ja jatko merkitään ekstrapolaatioksi, koska sillä välillä ei ole mittauksia.
 
 <svg data-fig="fy9-harjoituskoe-s9-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: kallion lämpötila T celsiusasteina syvyyden z funktiona kilometreinä. Kuusi mittauspistettä syvyyksillä 0,5–3,0 km nousee suoraan 15 asteesta 58 asteeseen. Sovitettu suora alkaa pystyakselilta noin 6,7 asteesta ja on yhtenäinen mitatulla välillä ja katkoviiva syvyydestä 3 km syvyyteen 6 km, jossa se on noin 109 astetta. Suoralta luetut pisteet (0,75 km; 19,5 °C) ja (2,75 km; 53,7 °C) on ympyröity." style="max-width:100%;font-size:24px">
   <line x1="150" y1="380" x2="150" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -784,7 +784,7 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan rajanopeude
   <foreignObject x="212" y="112" width="154" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ekstrapolaatio}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Kallion lämpötila nousee mitatulla välillä tasaisesti syvyyden mukana: pisteet poikkeavat suorasta vain muutamia kymmenyksiä asteita. Sovitteen vakiotermi $6{,}7\,{}^\circ\text{C}$ on lämpötila, johon suora ekstrapoloituu maanpinnalla, ja se on lähellä Suomen vuoden keskilämpötilaa. Kulmakerroin kertoo, kuinka paljon lämpötila nousee kilometriä kohti.
+**Mallivastaus:** Kallion lämpötila nousee mitatulla välillä tasaisesti syvyyden mukana: pisteet poikkeavat suorasta vain muutamia kymmenyksiä asteita. Sovitteen vakiotermi $6{,}7\,{}^\circ\text{C}$ on lämpötila, jonka suora antaa maanpinnalle, kun sitä jatketaan syvyyteen nolla, ja se on lähellä Suomen vuoden keskilämpötilaa. Kulmakerroin kertoo, kuinka paljon lämpötila nousee kilometriä kohti.
 
 ### b)
 **Annettu:** a-kohdan sovitettu suora
@@ -800,11 +800,11 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan rajanopeude
 ### c)
 **Annettu:** sovite $T = 17{,}11\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot z + 6{,}67\,{}^\circ\text{C}$, syvyys $z = 6{,}0\,\text{km}$
 **Kysytty:** kallion lämpötila $T$ syvyydellä $6{,}0\,\text{km}$
-**Periaate:** Lämpötila arvioidaan jatkamalla sovitettua suoraa mitatun alueen ulkopuolelle. Arvio olettaa, että kallio ja sen lämmöntuotto ovat samanlaisia myös välillä $3$–$6\,\text{km}$.
+**Periaate:** Lämpötila arvioidaan jatkamalla sovitettua suoraa mitatun alueen ulkopuolelle. Arviossa oletetaan, että kallio ja sen lämmöntuotto ovat samanlaisia myös välillä $3$–$6\,\text{km}$.
 **Kaava:** $T = kz + T_0$, missä $k = 17{,}11\,\tfrac{{}^\circ\text{C}}{\text{km}}$ on suoran kulmakerroin ja $T_0 = 6{,}67\,{}^\circ\text{C}$ vakiotermi
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $T = 17{,}11\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot 6{,}0\,\text{km} + 6{,}67\,{}^\circ\text{C} = 109{,}4\,{}^\circ\text{C}$
-**Vastaus:** $T \approx 110\,{}^\circ\text{C}$, kaksi merkitsevää numeroa, koska syvyys $6{,}0\,\text{km}$ on annettu kahdella numerolla ja arvio on ekstrapolaatio mitatun alueen kaksinkertaiseen syvyyteen.
+**Vastaus:** $T \approx 110\,{}^\circ\text{C}$, kaksi merkitsevää numeroa, koska syvyys $6{,}0\,\text{km}$ on annettu kahdella numerolla ja arvio on ekstrapolaatio syvyyteen, joka on kaksi kertaa niin suuri kuin mittausten suurin syvyys.
 **Järkevyys:** Lämpötila on lähes kaksinkertainen $3\,\text{km}$:n syvyyden lämpötilaan $58\,{}^\circ\text{C}$ verrattuna, kuten pitää, koska syvyys kaksinkertaistuu ja vakiotermi on pieni.
 
 ### d)
@@ -822,17 +822,17 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan rajanopeude
 **Periaate:** Verrataan väitteitä mittauksiin perustuvaan malliin ja d-kohdan laskuun ja kerrotaan, mitä väite vaatisi.
 **Mallivastaus:** Koekaivon mittausten perusteella kallion lämpötila on $6{,}0\,\text{km}$:n syvyydessä noin $110\,{}^\circ\text{C}$. Väite ”yli $120\,{}^\circ\text{C}$” vaatisi, että lämpötila nousee mittaamattomalla välillä $3$–$6\,\text{km}$ nopeammin kuin koekaivossa; samalla nousulla $120\,{}^\circ\text{C}$ saavutettaisiin vasta noin $6{,}6\,\text{km}$:n syvyydessä.
 
-Lämpötehoksi saadaan suunnitelman vesivirralla noin $6{,}3\,\text{MW}$. Teho $10\,\text{MW}$ vaatisi samalla lämpötilan nousulla vesivirran $\tfrac{10 \cdot 10^6\,\text{W}}{4190\,\text{J/(kg K)} \cdot 50\,\text{K}} \approx 48\,\tfrac{\text{kg}}{\text{s}}$ tai suuremman lämpötilaeron. Kumpikaan väite ei siis seuraa annetuista tiedoista: ne ovat liian optimistisia, ellei syvemmältä ole muita mittauksia tai suunnitelmassa muuta muutosta.
+Lämpötehoksi saadaan suunnitelman vesivirralla noin $6{,}3\,\text{MW}$. Teho $10\,\text{MW}$ vaatisi samalla lämpötilan nousulla vesivirran $\tfrac{10 \cdot 10^6\,\text{W}}{4190\,\text{J/(kg K)} \cdot 50\,\text{K}} \approx 48\,\tfrac{\text{kg}}{\text{s}}$ tai suuremman lämpötilaeron. Kumpikaan väite ei siis seuraa annetuista tiedoista: ne ovat liian optimistisia, ellei syvemmältä ole muita mittauksia tai ellei suunnitelmaa muuteta.
 
 ### f)
 **Kysytty:** miten radioaktiivinen hajoaminen lämmittää kalliota
-**Periaate:** Hajoamisessa ytimen sidosenergiaa vapautuu hiukkasten ja säteilyn liike-energiaksi, joka siirtyy ympäröivään aineeseen.
-**Mallivastaus:** Kun kallion uraani-, torium- tai kalium-40-ydin hajoaa, vapautuu energiaa, joka on syntyvien alfa- tai beetahiukkasten, tytärytimen ja gammasäteilyn energiaa. Hiukkaset ja säteily törmäilevät ympäröivän kallion atomeihin ja luovuttavat energiansa jo millimetrien tai senttimetrien matkalla.
+**Periaate:** Hajoamisessa ytimen sidosenergiaa vapautuu hiukkasten liike-energiaksi ja gammasäteilyn energiaksi, joka siirtyy ympäröivään aineeseen.
+**Mallivastaus:** Kun kallion uraani-, torium- tai kalium-40-ydin hajoaa, vapautuu energiaa, joka on syntyvien alfa- tai beetahiukkasten, tytärytimen ja gammasäteilyn energiaa. Hiukkaset ja säteily törmäilevät ympäröivän kallion atomeihin ja luovuttavat energiansa enimmillään joidenkin kymmenien senttimetrien matkalla.
 
 Kallion hiukkasten liike lisääntyy, eli kallion sisäenergia ja lämpötila kasvavat. Hajoamisia tapahtuu kaikkialla kalliossa jatkuvasti, joten kallio tuottaa lämpöä koko ajan.
 
 ### Yleisiä virheitä
-- a-kohdassa suora pakotetaan origon kautta, jolloin kulmakerroin ja ekstrapolaatio ovat liian suuria.
+- a-kohdassa suora pakotetaan kulkemaan origon kautta, jolloin kulmakerroin ja ekstrapolaatio ovat liian suuria.
 - b-kohdassa kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä.
 - c-kohdassa lämpötila arvioidaan kertomalla $3\,\text{km}$:n lämpötila kahdella, jolloin vakiotermi lasketaan kahteen kertaan ($116\,{}^\circ\text{C}$).
 - d-kohdassa lämpötilaerona käytetään kallion lämpötilaa $110\,{}^\circ\text{C}$ tai veden loppulämpötilaa $90\,{}^\circ\text{C}$.
@@ -840,7 +840,7 @@ Kallion hiukkasten liike lisääntyy, eli kallion sisäenergia ja lämpötila ka
 
 ### Hyväksytään myös
 - c-kohdassa vastaus $109\,{}^\circ\text{C}$, kun kerrotaan, että se on ekstrapolaatio.
-- e-kohdassa johtopäätös, että väitteet voivat pitää paikkansa vain, jos syvemmällä kallio on lämpimämpää tai vesivirta suurempi, kun perustelu on laskettu.
+- e-kohdassa johtopäätös, että väitteet voivat pitää paikkansa vain, jos syvemmällä kallio on lämpimämpää tai vesivirta suurempi, kun perustelu pohjautuu laskuun.
 
 ## fy9-harjoituskoe-s10
 
@@ -857,7 +857,7 @@ Kallion hiukkasten liike lisääntyy, eli kallion sisäenergia ja lämpötila ka
 | $0{,}500$ | $0{,}903$ | $0{,}815$ |
 | $0{,}600$ | $0{,}990$ | $0{,}980$ |
 
-Suoraa ei pakoteta origon kautta, koska myös jousi itse värähtelee.
+Suoraa ei pakoteta kulkemaan origon kautta, koska myös jousi itse värähtelee.
 
 <svg data-fig="fy9-harjoituskoe-s10-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: värähdysjakson neliö T² neliösekunteina punnuksen massan m funktiona kilogrammoina. Kuusi mittauspistettä massoilla 0,100–0,600 kg nousee suoraan. Sovitettu suora leikkaa pystyakselin hieman origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja (0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg." style="max-width:100%;font-size:24px">
   <line x1="154.5" y1="380" x2="154.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -934,7 +934,7 @@ Suoraa ei pakoteta origon kautta, koska myös jousi itse värähtelee.
 ### c)
 **Annettu:** a-kohdan suora: kulmakerroin $1{,}578\,\tfrac{\text{s}^2}{\text{kg}}$, vakiotermi $b = 0{,}0324\,\text{s}^2$; jousen massa $61\,\text{g}$
 **Kysytty:** miksi suora ei kulje origon kautta ja kuinka monta grammaa ($m_\text{j}$) jousen omasta massasta värähtelee punnuksen mukana
-**Periaate:** Punnuksen lisäksi myös jousi liikkuu: sen alapää liikkuu punnuksen mukana ja yläpää on paikallaan. Jousen liike vaikuttaa siis kuin osa sen massasta olisi punnuksessa, ja värähtelevä massa on $m + m_\text{j}$. Silloin $T^2 = \tfrac{4\pi^2}{k}(m + m_\text{j})$, ja suora leikkaa massa-akselin kohdassa $m = -m_\text{j}$.
+**Periaate:** Punnuksen lisäksi myös jousi liikkuu: sen alapää liikkuu punnuksen mukana ja yläpää on paikallaan. Jousen liike vaikuttaa siis samoin kuin jos osa sen massasta olisi punnuksessa, ja värähtelevä massa on $m + m_\text{j}$. Silloin $T^2 = \tfrac{4\pi^2}{k}(m + m_\text{j})$, ja suora leikkaa massa-akselin kohdassa $m = -m_\text{j}$.
 **Kuvaajan lukeminen:** Kun $T^2 = 0$, sovitteesta $0 = 1{,}578\,\tfrac{\text{s}^2}{\text{kg}} \cdot m + 0{,}0324\,\text{s}^2$, joten suora leikkaa massa-akselin kohdassa $m = -\tfrac{b}{\text{kulmakerroin}}$.
 **Kaava:** $T^2 = \dfrac{4\pi^2}{k}(m + m_\text{j}) = am + am_\text{j}$, joten $b = am_\text{j}$ ja $m_\text{j} = \dfrac{b}{a}$
 **Muunnokset:** Lopuksi $1\,\text{kg} = 1000\,\text{g}$.
@@ -954,13 +954,13 @@ Suoraa ei pakoteta origon kautta, koska myös jousi itse värähtelee.
 
 ### e)
 **Kysytty:** kaksinkertaistuuko jaksonaika, kun massa kaksinkertaistetaan
-**Periaate:** Verrataan aineiston jaksonaikoja massoilla, joista toinen on toisen kaksinkertainen, ja mallia $T \propto \sqrt{m + m_\text{j}}$.
-**Mallivastaus:** Aineistossa massa kaksinkertaistuu esimerkiksi $0{,}300\,\text{kg}$:sta $0{,}600\,\text{kg}$:aan, ja jaksonaika kasvaa $0{,}713\,\text{s}$:sta $0{,}990\,\text{s}$:iin eli vain $\tfrac{0{,}990}{0{,}713} \approx 1{,}39$-kertaiseksi. Väite on väärä: jaksonaika on verrannollinen värähtelevän massan neliöjuureen, joten massan kaksinkertaistuminen kasvattaisi ilman jousen massaa jaksonaikaa $\sqrt{2} \approx 1{,}41$-kertaiseksi.
+**Periaate:** Verrataan aineiston jaksonaikoja kahdella massalla, joista toinen on kaksinkertainen toiseen verrattuna, ja mallia $T \propto \sqrt{m + m_\text{j}}$.
+**Mallivastaus:** Aineistossa massa kaksinkertaistuu esimerkiksi $0{,}300\,\text{kg}$:sta $0{,}600\,\text{kg}$:aan, ja jaksonaika kasvaa $0{,}713\,\text{s}$:sta $0{,}990\,\text{s}$:iin eli vain $\tfrac{0{,}990}{0{,}713} \approx 1{,}39$-kertaiseksi. Väite on väärä: jaksonaika on verrannollinen värähtelevän massan neliöjuureen, joten massan kaksinkertaistuminen kasvattaisi massattoman jousen tapauksessa jaksonajan $\sqrt{2} \approx 1{,}41$-kertaiseksi.
 
 Kun c-kohdan jousen massan vaikutus $m_\text{j} \approx 0{,}020\,\text{kg}$ lisätään kumpaankin massaan, malli antaa $\sqrt{0{,}620 : 0{,}320} \approx 1{,}39$, mikä vastaa aineistoa. Ero johtuu siis jousen omasta massasta, joka ei kaksinkertaistu.
 
 ### Yleisiä virheitä
-- a-kohdassa piirretään $T$ massan funktiona ja sovitetaan suora käyrään pisteistöön.
+- a-kohdassa piirretään $T$ massan funktiona ja sovitetaan suora kaareutuvaan pisteistöön.
 - a-kohdassa unohdetaan jakaa kymmenellä, jolloin $T^2$ on sata kertaa liian suuri ja jousivakio sadasosa.
 - b-kohdassa jousivakioksi tulkitaan kulmakerroin itse tai sen käänteisluku ilman tekijää $4\pi^2$.
 - c-kohdassa poikkeama origosta selitetään pelkällä mittausvirheellä, vaikka kaikki pisteet ovat johdonmukaisesti suoralla.

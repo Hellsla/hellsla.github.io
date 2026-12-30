@@ -18,7 +18,7 @@
 
 **Periaate:** Valitaan kappaleeksi toinen pallo. Siihen vaikuttavat paino $\overline{G}$ alas, langan jännitysvoima $\overline{T}$ lankaa pitkin kohti koukkua ja toisen pallon sähköinen voima $\overline{F}_\text{s}$.
 
-Pallot ovat samalla korkeudella, joten sähköinen voima on vaakasuora ja osoittaa poispäin toisesta pallosta: samanmerkkiset varaukset hylkivät. Pallo on levossa, joten voimien summa on nolla. Langan voiman vaakakomponentti kumoaa sähköisen voiman ja pystykomponentti painon.
+Pallot ovat samalla korkeudella, joten sähköinen voima on vaakasuora ja osoittaa poispäin toisesta pallosta: samanmerkkiset varaukset hylkivät toisiaan. Pallo on levossa, joten voimien summa on nolla. Langan voiman vaakakomponentti kumoaa sähköisen voiman ja pystykomponentti painon.
 
 Langan kulma $\alpha$ pystysuorasta saadaan geometriasta, koska pallo on puolen etäisyyden päässä koukun pystysuorasta (luku *Voimakuvio ja voimien yhteisvaikutus*).
 **Kaava:** $T\sin\alpha = F_\text{s}$ ja $T\cos\alpha = mg$, joten $F_\text{s} = mg\tan\alpha$, missä $\sin\alpha = \dfrac{r/2}{L}$
@@ -53,7 +53,7 @@ $$ ja $n = \dfrac{1{,}874 \cdot 10^{-8}\,\text{C}}{1{,}602 \cdot 10^{-19}\,\text
 **Muunnokset:** Ei tarvita: voima saadaan a-kohdan voiman osana.
 **Sijoitus:** $F' = \tfrac12 \cdot 0{,}493\,\text{mN} = 0{,}2465\,\text{mN}$
 **Vastaus:** $F' \approx 0{,}25\,\text{mN}$, kaksi merkitsevää numeroa. Kumpaankin palloon vaikuttaa yhtä suuri voima, vaikka varaukset ovat $q$ ja $\tfrac{q}{2}$.
-**Järkevyys:** Kaavassa varaukset ovat symmetrisesti, joten sama luku antaa kummankin pallon voiman. Kun voimat ja massat ovat samat, langat jäävät edelleen symmetrisiksi, vaikka varaukset ovat erisuuret.
+**Järkevyys:** Kaavassa molemmat varaukset ovat samassa asemassa, joten sama lasku antaa kummankin pallon voiman. Kun voimat ja massat ovat samat, langat jäävät edelleen symmetrisiksi, vaikka varaukset ovat erisuuret.
 
 ### d)
 **Annettu:** c-kohdan varaukset $q$ ja $\tfrac{q}{2}$; alkuperäinen etäisyys $r_0 = 8{,}0\,\text{cm}$; $L = 40{,}0\,\text{cm}$; massat samat kuin ennen
@@ -67,9 +67,9 @@ $$ ja $n = \dfrac{1{,}874 \cdot 10^{-8}\,\text{C}}{1{,}602 \cdot 10^{-19}\,\text
 
 ### Yleisiä virheitä
 - Kulman sinissä käytetään koko etäisyyttä $8{,}0\,\text{cm}$ eikä puolta etäisyydestä, jolloin voima tulee kaksinkertaiseksi.
-- Sähköinen voima piirretään lankaa pitkin tai kohti toista palloa, vaikka samanmerkkiset varaukset hylkivät.
+- Sähköinen voima piirretään lankaa pitkin tai kohti toista palloa, vaikka samanmerkkiset varaukset hylkivät toisiaan.
 - Coulombin laista unohtuu etäisyyden neliö, tai etäisyys sijoitetaan senttimetreinä.
-- c-kohdassa varaus siirtyy kokonaan kolmanteen palloon tai sen ajatellaan pysyvän ennallaan, vaikka samanlaiset pallot jakavat varauksen tasan.
+- c-kohdassa varauksen ajatellaan siirtyvän kokonaan kolmanteen palloon tai pysyvän ennallaan, vaikka samanlaiset pallot jakavat varauksen tasan.
 - c-kohdassa suuremman varauksen palloon ajatellaan vaikuttavan suurempi voima.
 
 ### Hyväksytään myös
@@ -124,7 +124,7 @@ $$. Energia on pieni, mutta marginaali läpilyöntiin on vain kaksinkertainen, j
 **Muunnokset:** Ei tarvita: suureet ovat SI-yksiköissä, ja lopuksi $1\,\text{J} = 1000\,\text{mJ}$.
 **Sijoitus:** $C' = 5{,}6 \cdot 1{,}845 \cdot 10^{-10}\,\text{F} = 1{,}033 \cdot 10^{-9}\,\text{F}$, $U' = \dfrac{8{,}30 \cdot 10^{-7}\,\text{C}}{1{,}033 \cdot 10^{-9}\,\text{F}} = 803{,}6\,\text{V}$ ja $W' = \tfrac12 \cdot 8{,}30 \cdot 10^{-7}\,\text{C} \cdot 803{,}6\,\text{V} = 3{,}335 \cdot 10^{-4}\,\text{J} = 0{,}334\,\text{mJ}$
 **Vastaus:** $U' \approx 8{,}0 \cdot 10^{2}\,\text{V}$ ja $W' \approx 0{,}33\,\text{mJ}$, kaksi merkitsevää numeroa kuten $\varepsilon_\text{r} = 5{,}6$.
-**Järkevyys:** Sekä jännite että energia pienenevät $5{,}6$-kertaisesti: $\tfrac{4500\,\text{V}}{5{,}6} \approx 804\,\text{V}$ ja $\tfrac{1{,}87\,\text{mJ}}{5{,}6} \approx 0{,}33\,\text{mJ}$. Lasin sisällä kenttä on $\tfrac{804\,\text{V}}{0{,}00300\,\text{m}} \approx 0{,}27\,\text{MV/m}$, paljon alle lasin läpilyöntilujuuden $14\,\text{MV/m}$.
+**Järkevyys:** Sekä jännite että energia jaetaan luvulla $5{,}6$: $\tfrac{4500\,\text{V}}{5{,}6} \approx 804\,\text{V}$ ja $\tfrac{1{,}87\,\text{mJ}}{5{,}6} \approx 0{,}33\,\text{mJ}$. Lasin sisällä kenttä on $\tfrac{804\,\text{V}}{0{,}00300\,\text{m}} \approx 0{,}27\,\text{MV/m}$, paljon alle lasin läpilyöntilujuuden $14\,\text{MV/m}$.
 
 ### d)
 **Kysytty:** mihin energia meni, ja voiko irrotetun kondensaattorin levyihin koskea
@@ -148,7 +148,7 @@ Tämän kondensaattorin energia on pieni, mutta suurempien kondensaattorien isku
 
 ### Hyväksytään myös
 - b-kohdassa energia muodosta $\tfrac12 QU$, sama tulos.
-- c-kohdassa suora päättely: kun $Q$ pysyy ja $C$ kasvaa $5{,}6$-kertaiseksi, sekä $U$ että $W = \tfrac{Q^2}{2C}$ pienenevät $5{,}6$-kertaisiksi.
+- c-kohdassa suora päättely: kun $Q$ pysyy ja $C$ kasvaa $5{,}6$-kertaiseksi, sekä $U$ että $W = \tfrac{Q^2}{2C}$ jaetaan luvulla $5{,}6$.
 
 ## fy9-sahkokentta-s3
 
@@ -296,7 +296,7 @@ Vaaka-akselilla on $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$ ja pystyakselilla $C\ 
   <foreignObject x="120.5" y="69.5" width="130" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 354\,\text{pF}\cdot\text{mm}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet ovat lähes suoralla, joten malli $C = k \cdot \tfrac{1}{d} + b$ sopii aineistoon. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Suora ei kulje origon kautta, vaan sen jatke leikkaa pystyakselin noin $22\,\text{pF}$:n kohdalla. Kulmakerroin kertoo, kuinka paljon kapasitanssi kasvaa suureen $\tfrac{1}{d}$ yksikköä kohti, ja mallin mukaan se on $\varepsilon_0 A$.
+**Mallivastaus:** Pisteet ovat lähes suoralla, joten malli $C = k \cdot \tfrac{1}{d} + b$ sopii aineistoon. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Suora ei kulje origon kautta, vaan sen jatke leikkaa pystyakselin noin $22\,\text{pF}$:n kohdalla. Kulmakerroin kertoo, kuinka paljon kapasitanssi kasvaa, kun $\tfrac{1}{d}$ kasvaa yhdellä yksiköllä, ja mallin mukaan se on $\varepsilon_0 A$.
 
 ### c)
 **Annettu:** sovitetun suoran pisteet $(0{,}40\,\tfrac{1}{\text{mm}}; 164\,\text{pF})$ ja $(0{,}90\,\tfrac{1}{\text{mm}}; 341\,\text{pF})$; levyn sivu $20{,}0\,\text{cm}$; ilmalle $\varepsilon_\text{r} \approx 1{,}0$
@@ -375,7 +375,7 @@ Linjan nimellisjännite $20\,\text{kV}$ on kahden vaihejohtimen välinen, ja yks
 
 Arvio on alaraja turvaetäisyydelle eikä turvallinen etäisyys: ohuen johtimen ja vavan kärjen lähellä kenttä on paljon voimakkaampi kuin $\tfrac{U}{d}$, ja kostea ilma, lika ja siima heikentävät eristystä, joten valokaari voi syttyä selvästi pidemmästäkin välistä.
 
-Läpilyönnin jälkeen ilma johtaa, ja virta kulkee valokaaren, vavan ja kalastajan kehon kautta maahan. Jos virtatien resistanssi on esimerkiksi $10\,\text{k}\Omega$, $12\,\text{kV}$ ajaa kehon läpi noin $1{,}2\,\text{A}$:n virran, kymmeniä kertoja suuremman kuin kammiovärinään riittävä noin $50\,\text{mA}$.
+Läpilyönnin jälkeen ilma johtaa, ja virta kulkee valokaaren, vavan ja kalastajan kehon kautta maahan. Jos virtatien resistanssi on esimerkiksi $10\,\text{k}\Omega$, $12\,\text{kV}$ ajaa kehon läpi noin $1{,}2\,\text{A}$:n virran, yli kaksikymmentä kertaa niin suuren kuin kammiovärinään riittävä noin $50\,\text{mA}$:n virta.
 
 Siksi johtojen alla ei kalasteta eikä lennätetä leijaa, eikä johtimia lähestytä millään esineellä.
 
@@ -388,7 +388,7 @@ Jos ihminen seisoo jalat erillään, jalkojen välillä on askeljännite, ja vir
 
 Siksi pudonnutta johdinta ei lähestytä. Jos on jo lähellä, poistutaan lyhyin, jalat yhdessä otetuin askelin tai tasajalkaa hyppien, jolloin jalat ovat lähes samassa potentiaalissa. Vahingosta ilmoitetaan hätänumeroon $112$, eikä alueelle palata, ennen kuin verkkoyhtiö on katkaissut virran.
 
-Lehmän etu- ja takajalkojen väli on yli metrin, joten niiden välillä on paljon suurempi jännite kuin ihmisen lyhyen askeleen yli. Lisäksi virta kulkee lehmän etujaloista takajalkoihin rintakehän ja sydämen kautta, joten jo pienempi jännite on vaarallinen.
+Lehmän etu- ja takajalkojen väli on yli metrin, joten niiden välillä on paljon suurempi jännite kuin lyhyin askelin kulkevan ihmisen jalkojen välillä. Lisäksi virta kulkee lehmän etujaloista takajalkoihin rintakehän ja sydämen kautta, joten jo pienempi jännite on vaarallinen.
 
 ### Yleisiä virheitä
 - Linnun turvallisuus selitetään sillä, että lintu ei ole maadoitettu, mainitsematta, että jalkojen välillä ei ole jännitettä.
@@ -428,7 +428,7 @@ Tyhjäkäynnissä virta on nolla ja oikosulussa jännite on nolla, joten paneeli
 
 Toinen puute on se, että valon voimakkuutta ei mitattu. Arvo $1000\,\text{W/m}^2$ on vain oletus, ja todellinen arvo riippuu auringon korkeudesta, paneelin kulmasta auringon säteisiin nähden ja ohuista pilvistä; toukokuussa Suomessa se voi olla selvästi pienempi. Raportista puuttuu myös tieto paneelin suuntauksesta ja lämpötilasta.
 
-Kolmanneksi raportissa ei ole epävarmuutta: $21{,}35\,\%$ ilmoittaa neljä numeroa, vaikka pinta-ala on annettu kahdella numerolla ja valon voimakkuus on arvio.
+Kolmanneksi raportissa ei ole arvioitu epävarmuutta: tulos $21{,}35\,\%$ on ilmoitettu neljällä numerolla, vaikka pinta-ala on annettu kahdella numerolla ja valon voimakkuus on arvio.
 
 Johtopäätökselle ei ole riittäviä perusteita: raportin olettamalla valon voimakkuudella oikein laskettu hyötysuhde on noin $16\,\%$ eli lähellä valmistajan arvoa $15\,\%$. Koska valon voimakkuutta ei mitattu, mittaus ei osoita, että paneeli olisi ilmoitettua parempi.
 
@@ -439,7 +439,7 @@ Johtopäätökselle ei ole riittäviä perusteita: raportin olettamalla valon vo
 
 Paneeliin kytketään säädettävä vastus, ja jännite ja virta mitataan esimerkiksi $15$–$20$ kuormalla, tiheimmin tehon huipun ympäriltä, noin $20$–$35\,\Omega$:n alueelta. Mittaus tehdään nopeasti, jotta valon voimakkuus ja paneelin lämpötila pysyvät mahdollisimman samoina, ja sarja toistetaan.
 
-Jokaisesta pisteestä lasketaan $P = UI$, ja tehon kuvaaja piirretään jännitteen funktiona. Suurin teho luetaan kuvaajan huipusta. Hyötysuhde lasketaan $\eta = \tfrac{P_\text{max}}{GA}$, kun pinta-ala mitataan viivaimella kennojen osalta.
+Jokaisesta pisteestä lasketaan $P = UI$, ja tehon kuvaaja piirretään jännitteen funktiona. Suurin teho luetaan kuvaajan huipusta. Hyötysuhde lasketaan $\eta = \tfrac{P_\text{max}}{GA}$, kun kennojen pinta-ala on mitattu viivaimella.
 
 Epävarmuus arvioidaan valon voimakkuuden, pinta-alan ja tehon epävarmuuksista sekä toistojen hajonnasta, ja tulosta verrataan valmistajan arvoon epävarmuuksineen.
 
@@ -466,7 +466,7 @@ v &= \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1100\,\text{V}}
 \end{aligned}
 $$ ja $E = \dfrac{1100\,\text{V}}{0{,}0010\,\text{m}} = 1{,}1 \cdot 10^{6}\,\text{V/m}$
 **Vastaus:** $v \approx 40{,}2\,\text{km/s}$, kolme merkitsevää numeroa kuten jännitteessä $1{,}10\,\text{kV}$, ja $E \approx 1{,}1\,\text{MV/m}$, kaksi merkitsevää numeroa kuten etäisyydessä $1{,}0\,\text{mm}$.
-**Järkevyys:** Ionin liike-energia on $1100\,\text{eV}$. Elektroni saisi saman energian, mutta ksenonioni on noin $2{,}4 \cdot 10^{5}$ kertaa raskaampi, joten sen nopeus on $\sqrt{2{,}4 \cdot 10^{5}} \approx 490$ kertaa pienempi. Silti nopeus on noin kymmenkertainen kemiallisen rakettimoottorin pakokaasujen noin $3\text{–}4\,\text{km/s}$:iin verrattuna. Kenttä $1{,}1\,\text{MV/m}$ on vain noin kolmasosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, eikä tyhjiössä ole kaasua, joka voisi johtaa.
+**Järkevyys:** Ionin liike-energia on $1100\,\text{eV}$. Elektroni saisi saman energian, mutta ksenonionin massa on noin $2{,}4 \cdot 10^{5}$-kertainen elektronin massaan verrattuna, joten elektronin nopeus olisi $\sqrt{2{,}4 \cdot 10^{5}} \approx 490$-kertainen ksenonionin nopeuteen verrattuna. Silti ksenonionin nopeus on noin kymmenkertainen kemiallisen rakettimoottorin pakokaasujen nopeuteen verrattuna, joka on noin $3\text{–}4\,\text{km/s}$. Kenttä $1{,}1\,\text{MV/m}$ on vain noin kolmasosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, eikä tyhjiössä ole kaasua, joka voisi johtaa.
 
 ### b)
 **Annettu:** ionisuihkun virta $I = 1{,}60\,\text{A}$; a-kohdasta $v = 4{,}021 \cdot 10^{4}\,\text{m/s}$; $m = 2{,}180 \cdot 10^{-25}\,\text{kg}$; $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
@@ -520,7 +520,7 @@ m_\text{Xe} &= 2{,}177 \cdot 10^{-6}\,\text{kg/s} \\
 \end{aligned}
 $$
 **Vastaus:** $\Delta v \approx 349\,\text{m/s}$ ja $m_\text{Xe} \approx 5{,}64\,\text{kg}$, kolme merkitsevää numeroa kuten työntövoimassa.
-**Järkevyys:** Ksenonia kuluu alle $1\,\%$ satelliitin massasta, joten vakiomassan oletus on hyvä. Kemiallinen moottori, jonka pakokaasujen nopeus on noin $3\,\text{km/s}$, tarvitsisi saman nopeuden muutokseen impulssiperiaatteen mukaan noin $\tfrac{650\,\text{kg} \cdot 349\,\text{m/s}}{3000\,\text{m/s}} \approx 76\,\text{kg}$ polttoainetta, yli kymmenkertaisesti. Todellisuudessa rata nousee vähitellen, ja satelliitin ratanopeus pienenee gravitaation takia.
+**Järkevyys:** Ksenonia kuluu alle $1\,\%$ satelliitin massasta, joten vakiomassan oletus on hyvä. Kemiallinen moottori, jonka pakokaasujen nopeus on noin $3\,\text{km/s}$, tarvitsisi saman nopeuden muutokseen impulssiperiaatteen mukaan noin $\tfrac{650\,\text{kg} \cdot 349\,\text{m/s}}{3000\,\text{m/s}} \approx 76\,\text{kg}$ polttoainetta eli yli kymmenen kertaa niin paljon kuin ionimoottori. Todellisuudessa rata nousee vähitellen, ja satelliitin ratanopeus pienenee gravitaation takia.
 
 ### d)
 **Kysytty:** riittävätkö aurinkopaneelit, miksi työntövoima on pieni suuresta tehosta huolimatta, ja miksi ionimoottoria silti käytetään
@@ -548,7 +548,7 @@ Toisaalta suuri nopeus tarkoittaa, että jokainen ajomassan kilogramma antaa pal
 ### Yleisiä virheitä
 - a-kohdassa ionin massana käytetään elektronin massaa, tai kilovoltteja ei muunneta voltiksi.
 - b-kohdassa virta tulkitaan suoraan ionien lukumääräksi sekunnissa jakamatta sitä alkeisvarauksella.
-- b-kohdassa työntövoima lasketaan sähköisestä voimasta $eE$ yhteen ioniin eikä kaikkien sekunnissa lähtevien ionien liikemäärästä.
+- b-kohdassa työntövoimaksi otetaan yhteen ioniin kohdistuva sähköinen voima $eE$, vaikka se pitäisi laskea kaikkien sekunnissa lähtevien ionien liikemäärästä.
 - c-kohdassa vuorokaudet muunnetaan sekunneiksi väärin, esimerkiksi $30 \cdot 3600\,\text{s}$.
 - d-kohdassa suuren tehon oletetaan tarkoittavan suurta työntövoimaa.
 
@@ -578,7 +578,7 @@ E &= \dfrac{250\,\text{V} - 50\,\text{V}}{0{,}050\,\text{m} - 0{,}010\,\text{m}}
 \end{aligned}
 $$
 **Vastaus:** $E = 5{,}0\,\text{kV/m}$. Kenttä osoittaa positiivisesta levystä negatiiviseen, koska potentiaali pienenee siihen suuntaan: $x$-akselia vastaan. Tuloksessa on kaksi merkitsevää numeroa kuten luetuissa arvoissa.
-**Järkevyys:** Koko levyvälillä $250\,\text{V} : 0{,}050\,\text{m}$ = $5{,}0\,\text{kV/m}$, sama tulos, kuten homogeenisessa kentässä pitääkin. Levyt ovat tyhjiössä, joten ilman läpilyönti ei rajoita kenttää. Vertailuksi: kenttä on vain noin $0{,}2\,\%$ ilman läpilyöntikentästä, noin $3\,\text{MV/m}$, joten se on helppo tuottaa.
+**Järkevyys:** Koko levyvälillä $250\,\text{V} : 0{,}050\,\text{m}$ = $5{,}0\,\text{kV/m}$, sama tulos, kuten homogeenisessa kentässä pitääkin. Levyt ovat tyhjiössä, joten ilman läpilyönti ei rajoita kenttää. Vertailuksi: kenttä on vain noin $0{,}2\,\%$ ilman läpilyöntilujuudesta, noin $3\,\text{MV/m}$, joten se on helppo tuottaa.
 
 ### b)
 **Annettu:** $E = 5{,}0\,\text{kV/m}$ a-kohdasta; alfahiukkasen varaus $q = +2e = 2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C}$ ja massa $m = 6{,}645 \cdot 10^{-27}\,\text{kg}$; vain sähköinen voima
@@ -598,7 +598,7 @@ a &= \dfrac{1{,}602 \cdot 10^{-15}\,\text{N}}{6{,}645 \cdot 10^{-27}\,\text{kg}}
 \end{aligned}
 $$
 **Vastaus:** $a \approx 2{,}4 \cdot 10^{11}\,\text{m/s}^2$, kentän suuntaan eli kohti negatiivista levyä ($x$ pienenee). Kaksi merkitsevää numeroa kuten kentän voimakkuudessa.
-**Järkevyys:** Hiukkasen paino $mg \approx 6{,}5 \cdot 10^{-26}\,\text{N}$ on noin $2{,}5 \cdot 10^{10}$ kertaa pienempi kuin sähköinen voima, joten painovoiman voi jättää huomiotta. Suuri kiihtyvyys johtuu hiukkasen pienestä massasta.
+**Järkevyys:** Hiukkasen paino $mg \approx 6{,}5 \cdot 10^{-26}\,\text{N}$ on mitättömän pieni sähköiseen voimaan verrattuna: sähköinen voima on noin $2{,}5 \cdot 10^{10}$-kertainen, joten painovoiman voi jättää huomiotta. Suuri kiihtyvyys johtuu hiukkasen pienestä massasta.
 
 ### c)
 **Annettu:** alfahiukkanen lähtee levosta kohdasta $x = 4{,}0\,\text{cm}$; $q = 2e$ ja $m$ kuten b-kohdassa; vain sähköinen voima tekee työtä

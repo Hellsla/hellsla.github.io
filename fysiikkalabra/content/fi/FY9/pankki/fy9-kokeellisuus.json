@@ -30,7 +30,7 @@
     },
     {
      "text": "Rinteen pinnan materiaali",
-     "feedback": "Pinnan materiaali pidetään vakiona. Muutettavaa muuttujaa vaihdetaan vain yksi."
+     "feedback": "Pinnan materiaali pidetään vakiona. Kokeessa muutetaan vain yhtä muuttujaa."
     }
    ],
    "ratkaisu": [
@@ -104,7 +104,7 @@
     },
     {
      "text": "Jotta virhettä ei synny.",
-     "feedback": "Virheitä syntyy aina. Rajaaminen vain estää syyn sekoittumisen."
+     "feedback": "Virheitä syntyy aina. Rajaaminen vain estää eri muuttujien vaikutuksia sekoittumasta toisiinsa."
     }
    ],
    "ratkaisu": [
@@ -161,7 +161,7 @@
     "fy1-3"
    ],
    "nimi": "Sadasosat ja käsin otettu aika",
-   "kysymys": "Sekuntikello näyttää ajan sadasosasekunnin tarkkuudella, mutta ajan ottaja pysäyttää kellon käsin. Minkä suuruusluokkaa mittausepävarmuus on?",
+   "kysymys": "Sekuntikello näyttää ajan sadasosasekunnin tarkkuudella, mutta ajanottaja pysäyttää kellon käsin. Minkä suuruusluokkaa mittausepävarmuus on?",
    "choices": [
     {
      "text": "Sekunnin sadasosia",
@@ -270,7 +270,7 @@
     {
      "text": "Satunnaisvirhe: sen vaikutusta pienennetään toistamalla mittaus ja laskemalla keskiarvo.",
      "correct": true,
-     "feedback": "Oikein. Tulokset hajaantuvat vuoroin toiseen ja vuoroin toiseen suuntaan, ja keskiarvossa poikkeamat osittain kumoavat toisensa."
+     "feedback": "Oikein. Tulokset hajaantuvat vuoroin yhteen ja vuoroin toiseen suuntaan, ja keskiarvossa poikkeamat osittain kumoavat toisensa."
     },
     {
      "text": "Systemaattinen virhe: sen vaikutus poistuu, kun lasketaan keskiarvo.",
@@ -507,7 +507,7 @@
    "ratkaisu": [
     "**Periaate:** Sähkövirta kulkee vain suljetussa piirissä pariston plusnavasta miinusnapaan.",
     "**Tarkastus:** Kaaviossa lampun molemmat päät yhdistyvät pariston plusnapaan, ja miinusnavan johto päättyy tyhjään.",
-    "**Päätelmä:** Lampun yli ei ole jännitettä eikä virtaa, joten se ei pala. Korjaus: yhdistä lampun toinen pää miinusnapaan."
+    "**Päätelmä:** Lampun yli ei ole jännitettä eikä sen läpi kulje virta, joten se ei pala. Korjaus: yhdistä lampun toinen pää miinusnapaan."
    ]
   },
   {
@@ -821,7 +821,7 @@
    "choices": [
     {
      "text": "$s$ pystyakselille ja $t$ vaaka-akselille",
-     "feedback": "Kuvaaja on kaareva, koska $s$ riippuu ajasta toisessa potenssissa. Piirrä toinen akseli ajan neliönä."
+     "feedback": "Kuvaaja on kaareva, koska $s$ riippuu ajasta toisessa potenssissa. Valitse vaaka-akselin suureeksi ajan neliö."
     },
     {
      "text": "$s$ pystyakselille ja $t^2$ vaaka-akselille; kulmakerroin on $g/2$",
@@ -838,7 +838,7 @@
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Suora syntyy, kun pystyakselin suure on vaaka-akselin suureen kerrannainen: $y = kx$.",
+    "**Periaate:** Suora syntyy, kun pystyakselin suure on suoraan verrannollinen vaaka-akselin suureeseen: $y = kx$.",
     "**Päätelmä:** Valitaan $y = s$ ja $x = t^2$. Silloin $s = \\tfrac{g}{2}\\,x$, kulmakerroin on $k = \\tfrac{g}{2}$ ja $g = 2k$."
    ]
   },
@@ -855,7 +855,7 @@
    ],
    "figure": "fy5-2/virhe",
    "nimi": "Lankun tukivoimat",
-   "kysymys": "Tasa-aineinen lankku lepää kahden tuen varassa. Tuki 1 on $1{,}5\\,\\text{m}$ ja tuki 2 $1{,}0\\,\\text{m}$ päässä lankun keskikohdasta, eri puolilla. Kuvassa on opiskelijan piirtämä voimakuvio. Mikä siinä on vialla?",
+   "kysymys": "Tasa-aineinen lankku lepää kahden tuen varassa. Tuki 1 on $1{,}5\\,\\text{m}$:n ja tuki 2 $1{,}0\\,\\text{m}$:n päässä lankun keskikohdasta, eri puolilla. Kuvassa on opiskelijan piirtämä voimakuvio. Mikä siinä on vialla?",
    "choices": [
     {
      "text": "Tukivoimat $\\overline{N}_1$ ja $\\overline{N}_2$ on piirretty yhtä pitkiksi, vaikka lähempänä keskikohtaa oleva tuki kantaa enemmän.",
@@ -911,11 +911,11 @@
     },
     {
      "text": "Mitataan yhden heilahduksen aika kerran yhdellä pituudella.",
-     "feedback": "Yksi mittaus yhdellä pituudella ei kerro riippuvuudesta, eikä se arvioi epävarmuutta."
+     "feedback": "Yksi mittaus yhdellä pituudella ei kerro riippuvuudesta, eikä siitä voi arvioida epävarmuutta."
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Muutetaan yhtä muuttujaa, pidetään muut vakiona, ja mitataan niin suuri aika, että suhteellinen epävarmuus jää pieneksi.",
+    "**Periaate:** Muutetaan yhtä muuttujaa, pidetään muut vakiona, ja mitataan niin pitkä aika, että suhteellinen epävarmuus jää pieneksi.",
     "**Päätelmä:** Muutettava on pituus, mitattava jaksonaika (monesta heilahduksesta), vakioita massa ja heilahduskulma."
    ]
   },
@@ -951,7 +951,7 @@
     "**Annettu ja kysytty:** suoran kaksi pistettä; kysytään jousivakio $k = \\dfrac{\\Delta F}{\\Delta x}$ yksikössä $\\text{N/m}$.",
     "**Muunnos:** $\\Delta x = 5{,}0\\,\\text{cm} - 1{,}0\\,\\text{cm} = 4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$ ja $\\Delta F = 10{,}0\\,\\text{N} - 2{,}0\\,\\text{N} = 8{,}0\\,\\text{N}$.",
     "**Sijoitus:** $k = \\dfrac{8{,}0\\,\\text{N}}{0{,}040\\,\\text{m}} = 200\\,\\text{N/m}$.",
-    "**Järkevyys:** Jousi venyy $1\\,\\text{cm}$ kahden newtonin voimalla, mikä on tavallisen kokeilujousen luokkaa."
+    "**Järkevyys:** Jousi venyy $1\\,\\text{cm}$ kahden newtonin voimalla, mikä on tavallisen koulun mittauksissa käytetyn jousen luokkaa."
    ]
   },
   {
@@ -1022,7 +1022,7 @@
    ],
    "ratkaisu": [
     "**Lukeminen:** nopeus kasvaa tasaisesti arvosta $2{,}0\\,\\text{m/s}$ arvoon $7{,}0\\,\\text{m/s}$ ajassa $5{,}0\\,\\text{s}$.",
-    "**Periaate:** $(t, v)$-kuvaajan ja aika-akselin väliin jäävä pinta-ala on kuljettu matka. Kuvio on suorakulmainen trapetsi: $s = \\dfrac{v_1 + v_2}{2}\\,t$.",
+    "**Periaate:** $(t, v)$-kuvaajan ja aika-akselin väliin jäävä pinta-ala on kuljettu matka. Kuvio on suorakulmainen puolisuunnikas: $s = \\dfrac{v_1 + v_2}{2}\\,t$.",
     "**Sijoitus:** $s = \\dfrac{2{,}0\\,\\text{m/s} + 7{,}0\\,\\text{m/s}}{2} \\cdot 5{,}0\\,\\text{s} = 22{,}5\\,\\text{m}$.",
     "**Järkevyys:** Keskinopeus $4{,}5\\,\\text{m/s}$ ajassa $5{,}0\\,\\text{s}$ antaa saman matkan."
    ]

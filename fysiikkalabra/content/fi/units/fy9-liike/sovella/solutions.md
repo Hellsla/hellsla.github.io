@@ -276,7 +276,7 @@ $$, kuten c-kohdan päättely edellyttää. Pallo A nousee vielä, koska sen lak
 
 **Mallivastaus:** Pisteistä näkyy kaksi vaihetta. Hetkinä $0$, $4$ ja $8\,\text{s}$ nopeus pysyy noin $90\,\text{km/h}$:ssa: vaihtelu $\pm 1\,\text{km/h}$ on sovelluksen epävarmuuden suuruinen, joten juna kulkee tasaisesti, ja näille pisteille piirretään vaakasuora suora.
 
-Hetkestä $12\,\text{s}$ alkaen nopeus pienenee joka neljässä sekunnissa suunnilleen yhtä paljon, joten juna jarruttaa tasaisesti, ja näihin pisteisiin sovitetaan laskeva suora niin, että pisteet jäävät sen molemmille puolille. Kolmea ensimmäistä pistettä ei oteta mukaan jarrutussuoraan, koska ne kuuluvat eri vaiheeseen ja kääntäisivät suoran väärin. Laskevaa suoraa jatketaan katkoviivana aika-akselille c-kohtaa varten.
+Hetkestä $12\,\text{s}$ alkaen nopeus pienenee joka neljässä sekunnissa suunnilleen yhtä paljon, joten juna jarruttaa tasaisesti, ja näihin pisteisiin sovitetaan laskeva suora niin, että pisteet jäävät sen molemmille puolille. Kolmea ensimmäistä pistettä ei oteta mukaan jarrutussuoraan, koska ne kuuluvat eri vaiheeseen ja tekisivät suorasta liian loivan. Laskevaa suoraa jatketaan katkoviivana aika-akselille c-kohtaa varten.
 
 ### b)
 **Annettu:** a-kohdan jarrutussuora; siltä luetaan pisteet $(12\,\text{s};\ 85\,\text{km/h})$ ja $(40\,\text{s};\ 20\,\text{km/h})$
@@ -287,7 +287,7 @@ Hetkestä $12\,\text{s}$ alkaen nopeus pienenee joka neljässä sekunnissa suunn
 **Muunnokset:** Nopeuden muutos metreiksi sekunnissa sijoittamalla: $20\,\text{km/h} - 85\,\text{km/h} = -65\,\text{km/h} = \dfrac{-65 \cdot 1000\,\text{m}}{3600\,\text{s}} = -18{,}06\,\text{m/s}$
 **Sijoitus:** $a = \dfrac{-18{,}06\,\text{m/s}}{40\,\text{s} - 12\,\text{s}} = \dfrac{-18{,}06\,\text{m/s}}{28\,\text{s}} = -0{,}645\,\text{m/s}^2$
 **Vastaus:** $a \approx -0{,}65\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska suoralta luetut nopeudet tunnetaan noin kahden numeron tarkkuudella. Tulokset $-0{,}61$…$-0{,}68\,\text{m/s}^2$ ovat sovituksen vaihteluvälin sisällä.
-**Järkevyys:** Kiihtyvyys on negatiivinen eli nopeudelle vastakkainen, joten vauhti pienenee, kuten jarrutuksessa pitää. Suuruus $0{,}65\,\text{m/s}^2$ on tavallinen junan palvelujarrutus: matkustajat pysyvät pystyssä. Taulukkolaskennan sovitus antaa $-2{,}31\,\text{km/h}$ sekunnissa eli $-0{,}642\,\text{m/s}^2$, lähes saman.
+**Järkevyys:** Kiihtyvyys on negatiivinen eli nopeudelle vastakkainen, joten vauhti pienenee, kuten jarrutuksessa pitää. Suuruus $0{,}65\,\text{m/s}^2$ sopii junan tavalliseen jarrutukseen asemalle tultaessa: matkustajat pysyvät pystyssä. Taulukkolaskennan sovitus antaa $-2{,}31\,\text{km/h}$ sekunnissa eli $-0{,}642\,\text{m/s}^2$, lähes saman.
 
 ### c)
 **Annettu:** a-kohdan kuvaaja: jarrutus alkaa vaakasuoran ja laskevan suoran leikkauskohdassa, nopeus siinä $v_0 = 90\,\text{km/h}$
@@ -306,7 +306,7 @@ Hetkestä $12\,\text{s}$ alkaen nopeus pienenee joka neljässä sekunnissa suunn
 **Mallivastaus:** Päätelmä on suuruusluokaltaan hyvä mutta ei tarkka. Tallennus päättyi hetkellä $40\,\text{s}$, kun nopeus oli vielä noin $20\,\text{km/h}$, joten pysähtymishetki $48{,}5\,\text{s}$ ja viimeisten noin $9\,\text{s}$:n matka perustuvat oletukseen, että juna jarrutti samalla kiihtyvyydellä loppuun asti. Todellisuudessa kuljettaja usein keventää jarrutusta juuri ennen pysähtymistä, jolloin juna kulkee vähän pidemmälle. Lisäksi kulmakertoimen epävarmuus siirtyy tulokseen: jyrkin ja loivin pisteisiin sopiva suora antavat pysähtymishetkelle noin sekunnin ja matkalle noin $\pm 20\,\text{m}$:n vaihteluvälin. Sovelluksen nopeuden epävarmuus $\pm 1\,\text{km/h}$ on pieni verrattuna nopeuden muutokseen $70\,\text{km/h}$, joten se ei ole suurin epävarmuuden lähde. Tulos kannattaa ilmoittaa muodossa ”noin $480\,\text{m}$, epävarmuus muutamia kymmeniä metrejä”, ei ”tarkalleen”.
 
 ### Yleisiä virheitä
-- Kaikki pisteet yhdistetään murtoviivaksi tai kaikkiin yhteentoista pisteeseen sovitetaan yksi suora, jolloin tasaisen vaiheen pisteet kääntävät kulmakerrointa.
+- Kaikki pisteet yhdistetään murtoviivaksi tai kaikkiin yhteentoista pisteeseen sovitetaan yksi suora, jolloin tasaisen vaiheen pisteet loiventavat suoraa.
 - Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä tai taulukon arvoista suoran sijaan.
 - Kiihtyvyys jätetään yksikköön $\text{km/h}$ sekunnissa, tai muunnoksessa kerrotaan luvulla $3{,}6$ jakamisen sijaan.
 - Jarrutusmatkaksi lasketaan suorakulmio $25\,\text{m/s} \cdot 38{,}5\,\text{s}$ kolmion sijaan, tai matka lasketaan hetkestä $0$ alkaen.
@@ -320,7 +320,7 @@ Hetkestä $12\,\text{s}$ alkaen nopeus pienenee joka neljässä sekunnissa suunn
 ### a)
 **Kysytty:** todistaako yli $80\,\text{km/h}$:n keskinopeus, että kuljettaja on jossain kohdassa ajanut ylinopeutta
 **Periaate:** Keskinopeus on siirtymä jaettuna ajalla, eli $(t,x)$-kuvaajassa osuuden alku- ja loppupisteen kautta kulkevan suoran kulmakerroin. Hetkellinen nopeus on kuvaajan tangentin kulmakerroin, ja siirtymä on $(t,v)$-kuvaajan alle jäävä pinta-ala (luvut *Paikka, nopeus ja tasainen liike kuvaajina* ja *Kiihtyvyys ja tasaisesti kiihtyvä liike*).
-**Mallivastaus:** Kannanotto on väärä. Jos auton nopeus olisi koko ajan enintään $80\,\text{km/h}$, sen $(t,v)$-kuvaaja olisi koko ajan vaakasuoran viivan $v = 80\,\text{km/h}$ alapuolella tai sillä. Silloin kuvaajan alle jäävä pinta-ala eli kuljettu matka olisi enintään $80\,\text{km/h}$ kertaa kulkuaika, ja keskinopeus olisi enintään $80\,\text{km/h}$. Sama $(t,x)$-kuvaajalla: kuvaaja ei voi nousta alusta loppuun keskimäärin jyrkemmin kuin sen jyrkin kohta. Kun keskinopeus on yli $80\,\text{km/h}$, nopeus on siis välttämättä ollut jossain kohdassa yli $80\,\text{km/h}$. Päinvastainen päätelmä ei kuitenkaan pidä: kuljettaja voi ajaa osan matkasta ylinopeutta ja hidastella toisaalla, jolloin keskinopeus jää alle rajan. Valvonta ei siis tuomitse syyttömiä, mutta se ei myöskään huomaa kaikkia ylinopeuksia.
+**Mallivastaus:** Kannanotto on väärä. Jos auton nopeus olisi koko ajan enintään $80\,\text{km/h}$, sen $(t,v)$-kuvaaja olisi koko ajan vaakasuoran viivan $v = 80\,\text{km/h}$ alapuolella tai sillä. Silloin kuvaajan alle jäävä pinta-ala eli kuljettu matka olisi enintään $80\,\text{km/h}$ kertaa kulkuaika, ja keskinopeus olisi enintään $80\,\text{km/h}$. Sama $(t,x)$-kuvaajalla: kuvaaja ei voi nousta alusta loppuun keskimäärin jyrkemmin kuin sen jyrkin kohta. Kun keskinopeus on yli $80\,\text{km/h}$, nopeus on siis välttämättä ollut jossain kohdassa yli $80\,\text{km/h}$. Päinvastainen päätelmä ei kuitenkaan pidä paikkaansa: kuljettaja voi ajaa osan matkasta ylinopeutta ja hidastella toisaalla, jolloin keskinopeus jää alle rajan. Valvonta ei siis tuomitse syyttömiä, mutta se ei myöskään huomaa kaikkia ylinopeuksia.
 
 ### b)
 **Annettu:** osuudet $\Delta x_1 = 2{,}0\,\text{km}$ nopeudella $v_1 = 100\,\text{km/h}$ ja $\Delta x_2 = 1{,}0\,\text{km}$ nopeudella $v_2 = 60\,\text{km/h}$; koko osuus $\Delta x = 3{,}0\,\text{km}$
@@ -346,12 +346,12 @@ $$ pitkän osuuden kulkuaika on $3000\,\text{m} : 22{,}2\,\text{m/s} = 135\,\tex
 &80\,\text{km/h} \cdot 1\,\text{s} : 135\,\text{s} \\
 &\approx 0{,}6\,\text{km/h}
 \end{aligned}
-$$. Lyhyellä osuudella kulkuaika on vain $100\,\text{m} : 22{,}2\,\text{m/s} = 4{,}5\,\text{s}$, ja sekunnin virhe on siitä yli $20\,\%$: keskinopeus voisi olla mitattuna noin $65$–$103\,\text{km/h}$, eli epävarmuus on noin $18\,\text{km/h}$. Kolmas kannanotto ei siis pidä. Lyhyellä osuudella järjestelmä ei pystyisi erottamaan rajoitusnopeutta ajavaa ylinopeutta ajavasta, ja tulos voisi mennä kumpaan suuntaan tahansa. Valvontaosuuden on oltava pitkä, jotta ajanoton epävarmuus on pieni verrattuna kulkuaikaan.
+$$. Lyhyellä osuudella kulkuaika on vain $100\,\text{m} : 22{,}2\,\text{m/s} = 4{,}5\,\text{s}$, ja sekunnin virhe on siitä yli $20\,\%$: keskinopeus voisi olla mitattuna noin $65$–$103\,\text{km/h}$, eli epävarmuus on noin $18\,\text{km/h}$. Kolmas kannanotto ei siis pidä paikkaansa. Lyhyellä osuudella järjestelmä ei pystyisi erottamaan rajoitusnopeutta ajavaa ylinopeutta ajavasta, ja tulos voisi mennä kumpaan suuntaan tahansa. Valvontaosuuden on oltava pitkä, jotta ajanoton epävarmuus on pieni verrattuna kulkuaikaan.
 
 ### Yleisiä virheitä
 - b-kohdassa lasketaan nopeuksien keskiarvo, painotettu keskiarvo matkoilla ($\tfrac{2}{3} \cdot 100 + \tfrac{1}{3} \cdot 60 \approx 87\,\text{km/h}$) tai jaetaan matka väärällä nopeudella.
 - a-kohdassa sekoitetaan keskinopeus ja hetkellinen nopeus tai väitetään, että keskinopeus yli rajan voi syntyä ilman ylinopeutta.
-- c-kohdassa ajanoton epävarmuus verrataan matkaan tai nopeuteen eikä kulkuaikaan.
+- c-kohdassa ajanoton epävarmuutta verrataan matkaan tai nopeuteen eikä kulkuaikaan.
 
 ### Hyväksytään myös
 - b-kohta sekunteina ja metreinä: $$
@@ -378,11 +378,11 @@ $$.
 ### b)
 **Kysytty:** onko ryhmän johtopäätös perusteltu ja mitkä ovat mittauksen tärkeimmät heikkoudet
 **Periaate:** Mallin sopivuuden voi osoittaa vain vertaamalla mallia moneen mittauspisteeseen. Tasaisesti kiihtyvässä liikkeessä $(t,x)$-pisteet osuvat paraabelille ja $(t,v)$-pisteet suoralle (luvut *Kiihtyvyys ja tasaisesti kiihtyvä liike* ja *Graafinen esitys ja suoran sovittaminen*).
-**Mallivastaus:** Johtopäätös ei ole perusteltu. Ryhmä käytti kaavaa $a = \dfrac{2x}{t^2}$, joka on johdettu olettaen tasainen kiihtyvyys, joten kaavalla saatu luku ei voi todistaa oletusta: yhdestä matkasta ja ajasta saadaan aina jokin luku, olipa liike millainen tahansa. Kyse on kehäpäätelmästä. Yksi $(t,x)$-piste sopii mihin tahansa kiihtyvään liikkeeseen; tarvitaan useita pisteitä eri hetkiltä. Lisäksi mittauksessa on heikkouksia: käsin tehdyssä ajanotossa reaktioaika vaikuttaa sekä alussa että lopussa, kärryn lähtöhetki ja ohituskohta arvioidaan silmällä ja sivulta katsottuna, kärry on voinut saada vauhtia lähtiessään, ja mittaus tehtiin vain kerran, joten satunnaisen virheen suuruutta ei tiedetä. Luku $0{,}94\,\text{m/s}^2$ on parhaimmillaankin karkea arvio kiihtyvyydestä, jos liike on tasaisesti kiihtyvää.
+**Mallivastaus:** Johtopäätös ei ole perusteltu. Ryhmä käytti kaavaa $a = \dfrac{2x}{t^2}$, joka on johdettu olettamalla, että kiihtyvyys on vakio, joten kaavalla saatu luku ei voi todistaa oletusta: yhdestä matkasta ja ajasta saadaan aina jokin luku, olipa liike millainen tahansa. Kyse on kehäpäätelmästä. Yksi $(t,x)$-piste sopii mihin tahansa kiihtyvään liikkeeseen; tarvitaan useita pisteitä eri hetkiltä. Lisäksi mittauksessa on heikkouksia: käsin tehdyssä ajanotossa reaktioaika vaikuttaa sekä alussa että lopussa, kärryn lähtöhetki ja ohituskohta arvioidaan silmällä ja sivulta katsottuna, kärry on voinut saada vauhtia lähtiessään, ja mittaus tehtiin vain kerran, joten satunnaisen virheen suuruutta ei tiedetä. Luku $0{,}94\,\text{m/s}^2$ on parhaimmillaankin karkea arvio kiihtyvyydestä, jos liike on tasaisesti kiihtyvää.
 
 ### c)
 **Kysytty:** koesuunnitelma, jolla selvitetään luotettavasti, onko liike tasaisesti kiihtyvää, ja määritetään kiihtyvyys
-**Periaate:** Malli testataan mittaamalla paikka monella hetkellä ja sovittamalla mittauspisteisiin mallin mukainen käyrä; kiihtyvyys saadaan sovituksen kertoimesta. Muuttujat pidetään vakioina ja mittaukset toistetaan (luvut *Kiihtyvyys ja tasaisesti kiihtyvä liike*, *Graafinen esitys ja suoran sovittaminen* ja *Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi*).
+**Periaate:** Malli testataan mittaamalla paikka monella hetkellä ja sovittamalla mittauspisteisiin mallin mukainen käyrä; kiihtyvyys saadaan sovituksen kertoimesta. Muut muuttujat pidetään vakioina ja mittaukset toistetaan (luvut *Kiihtyvyys ja tasaisesti kiihtyvä liike*, *Graafinen esitys ja suoran sovittaminen* ja *Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi*).
 **Mallivastaus:** Kuvataan kärryn liike videolle kameralla, joka on jalustalla kohtisuoraan rataa vastaan, ja asetetaan mittakaava radan tasossa olevan mittanauhan avulla. Videoanalyysillä luetaan kärryn paikka esimerkiksi joka kolmannesta kuvasta, jolloin saadaan kymmeniä $(t,x)$-pisteitä. Vaihtoehtoisesti radalle asetetaan valoportteja eri etäisyyksille ja mitataan ajat elektronisesti. Kärry päästetään levosta ilman tönäisyä, esimerkiksi irrottamalla pidike, ja radan kaltevuus pidetään samana kaikissa toistoissa. Pisteet esitetään $(t,x)$-kuvaajana ja niihin sovitetaan toisen asteen polynomi $x = A\,t^2 + B\,t + C$; jos pisteet osuvat käyrälle ilman järjestelmällistä poikkeamaa, liike on tasaisesti kiihtyvää, ja kiihtyvyys on $a = 2A$. Toinen tapa on laskea nopeudet peräkkäisistä pisteistä ja tarkastella, ovatko $(t,v)$-pisteet suoralla. Koe toistetaan vähintään kolme kertaa, ja kiihtyvyyden epävarmuus arvioidaan toistojen hajonnasta tai sovituksen antamasta kertoimen epävarmuudesta.
 
 ### Yleisiä virheitä
@@ -432,17 +432,17 @@ $$
 ### c)
 **Annettu:** mittakaava asetettiin metrimitan tasossa $3{,}00\,\text{m}$:n päässä kamerasta, pallo putosi $3{,}30\,\text{m}$:n päässä kamerasta; a- ja b-kohdasta $a = (8{,}88 \pm 0{,}10)\,\text{m/s}^2$
 **Kysytty:** systemaattisen virheen syy ja suunta sekä korjattu kiihtyvyys $a_\text{k}$
-**Periaate:** Kauempana oleva kohde näkyy kuvassa pienempänä samassa suhteessa kuin sen etäisyys kamerasta on suurempi. Ohjelma muuntaa pallon kuvassa kulkemat matkat metreiksi mitan tasossa asetetulla mittakaavalla, joten se antaa pallon matkoiksi liian pienet arvot. Kiihtyvyys on verrannollinen matkaan, joten se korjataan samalla suhteella (luku *Mittaaminen ja mittauksen luotettavuus*).
+**Periaate:** Kauempana oleva kohde näkyy kuvassa pienempänä: kun etäisyys kamerasta kaksinkertaistuu, koko kuvassa puolittuu. Ohjelma muuntaa pallon kuvassa kulkemat matkat metreiksi mitan tasossa asetetulla mittakaavalla, joten se antaa pallon matkoiksi liian pienet arvot. Kiihtyvyys on verrannollinen matkaan, joten se korjataan samalla suhteella (luku *Mittaaminen ja mittauksen luotettavuus*).
 **Kaava:** $a_\text{k} = \dfrac{d_\text{pallo}}{d_\text{mitta}}\,a$ ja $\Delta a_\text{k} = \dfrac{d_\text{pallo}}{d_\text{mitta}}\,\Delta a$
 **Muunnokset:** Etäisyydet ovat samassa yksikössä, joten niiden suhde on yksikötön.
 **Sijoitus:** $a_\text{k} = \dfrac{3{,}30\,\text{m}}{3{,}00\,\text{m}} \cdot 8{,}88\,\text{m/s}^2 = 1{,}10 \cdot 8{,}88\,\text{m/s}^2 = 9{,}768\,\text{m/s}^2$ ja $\Delta a_\text{k} = 1{,}10 \cdot 0{,}10\,\text{m/s}^2 = 0{,}11\,\text{m/s}^2$
-**Vastaus:** Korjattu putoamiskiihtyvyys on $a_\text{k} \approx (9{,}8 \pm 0{,}1)\,\text{m/s}^2$, kahden desimaalin sijaan yhdellä, koska epävarmuus on noin $0{,}1\,\text{m/s}^2$. Virhe pienensi tulosta noin $9\,\%$.
+**Vastaus:** Korjattu putoamiskiihtyvyys on $a_\text{k} \approx (9{,}8 \pm 0{,}1)\,\text{m/s}^2$, yhden desimaalin tarkkuudella, koska epävarmuus on noin $0{,}1\,\text{m/s}^2$. Virhe pienensi tulosta noin $9\,\%$.
 **Järkevyys:** Korjattu tulos poikkeaa taulukkoarvosta $9{,}81\,\text{m/s}^2$ vain $0{,}04\,\text{m/s}^2$, alle epävarmuuden, joten mittakaavavirhe selittää koko eron. Myös virheen suunta on oikea: liian pieni mittakaava antaa liian pienen kiihtyvyyden.
 
 ### d)
 **Kysytty:** onko kiihtyvyyden laskeminen vain ensimmäisestä ja viimeisestä pisteestä hyvä menetelmä
 **Periaate:** Jokaisessa mittauspisteessä on pieni satunnainen virhe. Sovitus käyttää kaikkia pisteitä yhtä aikaa, joten yksittäisen pisteen virhe vaikuttaa siihen vähemmän, ja sovitus antaa myös kertoimen epävarmuuden (luku *Graafinen esitys ja suoran sovittaminen*).
-**Mallivastaus:** Ehdotus on huonompi kuin sovitus. Kahden pisteen laskulla saadaan tässä $a = \dfrac{2 \cdot 1{,}115\,\text{m}}{(0{,}50\,\text{s})^2} \approx 8{,}92\,\text{m/s}^2$, lähes sama kuin sovituksesta, mutta tulos riippuu kokonaan kahdesta pisteestä: muutaman millimetrin virhe tai väärin valittu lähtöhetki muuttaisi sitä suoraan, eikä menetelmä kerro tuloksen epävarmuutta. Kaava olettaa myös, että pallo on täsmälleen levossa hetkellä $0$. Sovitus käyttää kaikkia yhtätoista pistettä, sallii pienen alkunopeuden kertoimessa $B$, antaa epävarmuuden $\Delta A$ ja näyttää, sopiiko malli pisteisiin. Kumpikaan menetelmä ei kuitenkaan korjaa mittakaavan systemaattista virhettä, vaan se on korjattava erikseen tai asetettava mittakaava pallon putoamistasoon.
+**Mallivastaus:** Ehdotus on huonompi kuin sovitus. Kahden pisteen laskulla saadaan tässä $a = \dfrac{2 \cdot 1{,}115\,\text{m}}{(0{,}50\,\text{s})^2} \approx 8{,}92\,\text{m/s}^2$, lähes sama kuin sovituksesta, mutta tulos riippuu kokonaan kahdesta pisteestä: muutaman millimetrin virhe tai väärin valittu lähtöhetki muuttaisi sitä suoraan, eikä menetelmä kerro tuloksen epävarmuutta. Kaava olettaa myös, että pallo on täsmälleen levossa hetkellä $0$. Sovitus käyttää kaikkia yhtätoista pistettä, sallii pienen alkunopeuden kertoimessa $B$, antaa epävarmuuden $\Delta A$ ja näyttää, sopiiko malli pisteisiin. Kumpikaan menetelmä ei kuitenkaan korjaa mittakaavan systemaattista virhettä, vaan virhe on korjattava erikseen tai mittakaava on asetettava tasossa, jossa pallo putoaa.
 
 ### Yleisiä virheitä
 - Kiihtyvyydeksi luetaan suoraan $A = 4{,}44\,\text{m/s}^2$ ilman kerrointa $2$.

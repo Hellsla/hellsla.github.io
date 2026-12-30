@@ -99,7 +99,7 @@
     },
     {
      "value": 25.0,
-     "feedback": "Oletit, että tasapaino vaatii yhtä suuret massat. Tasapainossa momentit ovat yhtä suuret, ja eri vartta kompensoi eri massa."
+     "feedback": "Oletit, että tasapaino vaatii yhtä suuret massat. Tasapainossa momentit ovat yhtä suuret, ja lyhyempää vartta vastaa suurempi massa."
     }
    ],
    "ratkaisu": [
@@ -125,7 +125,7 @@
    "choices": [
     {
      "text": "Voimien summa on nolla.",
-     "feedback": "Se ei yksin riitä. Kaksi vastakkaista voimaa eri vaikutussuorilla muodostaa parin, joka kiertää kappaletta, vaikka voimien summa on nolla."
+     "feedback": "Se ei yksin riitä. Kaksi vastakkaista voimaa eri vaikutussuorilla muodostaa voimaparin, joka kiertää kappaletta, vaikka voimien summa on nolla."
     },
     {
      "text": "Momenttien summa on nolla.",
@@ -228,7 +228,7 @@
     {
      "text": "Suoraan sen radan tangentin suuntaan, jossa se oli narun katketessa.",
      "correct": true,
-     "feedback": "Oikein. Katkenneen narun jälkeen kiekkoon ei vaikuta vaakasuuntaista voimaa. Se jatkaa suoraan siihen suuntaan, johon se juuri liikkui."
+     "feedback": "Oikein. Kun naru on katkennut, kiekkoon ei vaikuta vaakasuuntaista voimaa. Se jatkaa suoraan siihen suuntaan, johon se juuri liikkui."
     },
     {
      "text": "Suoraan ulospäin, radan keskipisteestä poispäin.",
@@ -295,7 +295,7 @@
    ],
    "figure": "fy5-4/virhe",
    "nimi": "Virhe nyppylän voimakuviossa",
-   "kysymys": "Opiskelija piirsi kuvaan auton voimakuvion, kun auto ajaa nyppylän huipun yli tasaisella vauhdilla. Kuviossa on painon $\\overline{G}$ ja tukivoiman $\\overline{N}$ lisäksi ylöspäin osoittava nuoli $\\overline{F}_\\text{kp}$. Mikä kuviossa on virhe?",
+   "kysymys": "Opiskelija piirsi kuvaan auton voimakuvion, kun auto ajaa nyppylän huipun yli tasaisella vauhdilla. Kuviossa on painon $\\overline{G}$ ja tukivoiman $\\overline{N}$ lisäksi ylöspäin osoittava nuoli $\\overline{F}_\\text{kp}$. Mikä kuviossa on väärin?",
    "choices": [
     {
      "text": "Tukivoima $\\overline{N}$ pitäisi piirtää yhtä pitkäksi kuin paino $\\overline{G}$.",
@@ -303,12 +303,12 @@
     },
     {
      "text": "Paino $\\overline{G}$ pitäisi piirtää ylöspäin, koska auto kaartuu ylöspäin.",
-     "feedback": "Painovoima osoittaa aina alas. Radan keskipiste on nyppylän huipulla alapuolella, joten kokonaisvoima osoittaa alas."
+     "feedback": "Painovoima osoittaa aina alas. Nyppylän huipulla radan keskipiste on auton alapuolella, joten kokonaisvoima osoittaa alas."
     },
     {
      "text": "Nuolta $\\overline{F}_\\text{kp}$ ei saa olla: autoon vaikuttavat vain paino ja tukivoima, ja niiden summa osoittaa alas kohti radan keskipistettä.",
      "correct": true,
-     "feedback": "Oikein. Keskipakovoimaa ei ole autoon kohdistuvana voimana, koska mikään kappale ei vedä sitä ylös. Kun $N < G$, kokonaisvoima $G - N$ antaa normaalikiihtyvyyden alas."
+     "feedback": "Oikein. Autoon ei vaikuta keskipakoisvoimaa, koska mikään kappale ei vedä sitä ylös. Kun $N < G$, kokonaisvoima $G - N$ antaa normaalikiihtyvyyden alas."
     },
     {
      "text": "Kuvioon pitäisi lisätä nopeusnuoli voimien joukkoon.",
@@ -477,7 +477,7 @@
    "kysymys": "Kuvassa on Maan ja Halleyn komeetan rata Auringon ympäri. Maan etäisyys Auringosta vaihtelee välillä $147{,}1$–$152{,}1$ miljoonaa kilometriä ja komeetan välillä $88$–$5250$ miljoonaa kilometriä. Mikä väite pitää paikkansa?",
    "choices": [
     {
-     "text": "Molempien ratojen etäisyys Auringosta muuttuu yhtä paljon, joten kumpaakin voi kuvata ympyrärataa.",
+     "text": "Molempien ratojen etäisyys Auringosta muuttuu yhtä paljon, joten kumpaakin voi kuvata ympyräradalla.",
      "feedback": "Maan etäisyys muuttuu noin $3\\,\\%$, komeetan lähes kuusikymmenkertaiseksi. Ympyrämalli sopii vain Maalle."
     },
     {
@@ -545,8 +545,8 @@
    "review": [
     "fy5-4"
    ],
-   "nimi": "Mikä kaartaa autoa?",
-   "kysymys": "Auto ajaa tasaisella, vaakasuoralla tiellä kaarteen läpi vakionopeudella. Mikä voima kaartaa autoa kohti kaarteen keskipistettä?",
+   "nimi": "Mikä voima kääntää auton kaarteessa?",
+   "kysymys": "Auto ajaa tasaisella, vaakasuoralla tiellä kaarteen läpi vakionopeudella. Mikä voima kääntää autoa kohti kaarteen keskipistettä?",
    "choices": [
     {
      "text": "Renkaiden ja tien välinen lepokitka, joka osoittaa kohti kaarteen keskipistettä.",
@@ -554,8 +554,8 @@
      "feedback": "Oikein. Tasaisella tiellä vain kitka voi tuottaa sivuttaisen voiman. Se on kokonaisvoima, joka antaa normaalikiihtyvyyden."
     },
     {
-     "text": "Keskipakovoima, joka vetää autoa ulospäin.",
-     "feedback": "Autoon ei kohdistu sellaista voimaa, jonka mikään kappale aiheuttaisi. Ulospäin tuntuva työntö johtuu siitä, että kappale pyrkii jatkamaan suoraan, eikä se ole voima."
+     "text": "Keskipakoisvoima, joka vetää autoa ulospäin.",
+     "feedback": "Mikään kappale ei kohdista autoon tällaista voimaa. Ulospäin tuntuva työntö johtuu siitä, että kappale pyrkii jatkamaan suoraan, eikä se ole voima."
     },
     {
      "text": "Moottorin työntövoima, joka osoittaa eteenpäin.",
@@ -564,7 +564,7 @@
    ],
    "ratkaisu": [
     "**Periaate:** Ympyräradalla kokonaisvoima osoittaa kohti keskipistettä ja antaa normaalikiihtyvyyden: $\\Sigma F = ma_\\text{n}$.",
-    "**Päätelmä:** Vaakasuoralla tiellä ainoa sivuttaisvoima on renkaiden lepokitka, joten se kaartaa autoa."
+    "**Päätelmä:** Vaakasuoralla tiellä ainoa sivuttaisvoima on renkaiden lepokitka, joten se kääntää autoa."
    ]
   },
   {
@@ -591,9 +591,9 @@
      "feedback": "Korkeus $420\\,\\text{km}$ on pieni verrattuna Maan säteeseen $6371\\,\\text{km}$, joten gravitaatio on lähes yhtä voimakas kuin pinnalla."
     },
     {
-     "text": "Gravitaatio on edelleen voimassa ja ainoa voima. Astronautti ja asema putoavat yhdessä ympyrärataa, joten tukivoima on nolla.",
+     "text": "Gravitaatio vaikuttaa edelleen ja on ainoa voima. Astronautti ja asema putoavat yhdessä ympyrärataa, joten tukivoima on nolla.",
      "correct": true,
-     "feedback": "Oikein. Gravitaatio antaa kummallekin saman normaalikiihtyvyyden, joten astronautti ei paina lattiaa vasten. Painottomuuden tunne johtuu nollasta tukivoimasta."
+     "feedback": "Oikein. Gravitaatio antaa kummallekin saman normaalikiihtyvyyden, joten astronautti ei paina lattiaa vasten. Painottomuuden tunne johtuu siitä, että tukivoima on nolla."
     }
    ],
    "ratkaisu": [
@@ -654,14 +654,14 @@
    ],
    "figure": "fy5-2/lauta",
    "nimi": "Hyppylaudan tukivoima",
-   "kysymys": "Kuvan hyppylauta on tasa-aineinen, vaakasuora ja massaltaan $30\\,\\text{kg}$. Laudan etupäässä seisoo $60\\,\\text{kg}$:n hyppääjä. Laske tuen laudalle kohdistama voima.",
+   "kysymys": "Kuvan hyppylauta on tasa-aineinen, vaakasuora ja massaltaan $30\\,\\text{kg}$. Laudan etupäässä seisoo $60\\,\\text{kg}$:n hyppääjä. Laske voima, jonka tuki kohdistaa lautaan.",
    "answer": 1962.0,
    "unit": "N",
    "tolerance": 0.02,
    "mistakes": [
     {
      "value": 1569.6,
-     "feedback": "Jätit laudan oman painon huomiotta. Se vaikuttaa laudan keskipisteessä, $2{,}00\\,\\text{m}$ päässä pultista, ja kiertää lautaa samaan suuntaan kuin hyppääjä."
+     "feedback": "Jätit laudan oman painon huomiotta. Se vaikuttaa laudan keskipisteessä, $2{,}00\\,\\text{m}$:n päässä pultista, ja kiertää lautaa samaan suuntaan kuin hyppääjä."
     },
     {
      "value": 882.9,
@@ -672,7 +672,7 @@
     "**Kuvasta:** Laudan pituus on $4{,}00\\,\\text{m}$ ja tuki on $1{,}50\\,\\text{m}$:n päässä pultista. Laudan paino vaikuttaa keskipisteessä $2{,}00\\,\\text{m}$:n päässä ja hyppääjän paino $4{,}00\\,\\text{m}$:n päässä pultista.",
     "**Periaate ja ratkaisu symbolisesti:** Valitaan kiertoakseliksi pultti, jolloin sen voima ei anna momenttia. Tasapainossa $\\Sigma M = 0$: $N \\cdot 1{,}50\\,\\text{m} = G_\\text{l} \\cdot 2{,}00\\,\\text{m} + G_\\text{h} \\cdot 4{,}00\\,\\text{m}$, joten $N = \\dfrac{G_\\text{l} \\cdot 2{,}00\\,\\text{m} + G_\\text{h} \\cdot 4{,}00\\,\\text{m}}{1{,}50\\,\\text{m}}$.",
     "**Sijoitus:** $G_\\text{l} = 30 \\cdot 9{,}81\\,\\text{N} = 294{,}3\\,\\text{N}$ ja $G_\\text{h} = 60 \\cdot 9{,}81\\,\\text{N} = 588{,}6\\,\\text{N}$. Siis $N = \\dfrac{294{,}3 \\cdot 2{,}00 + 588{,}6 \\cdot 4{,}00}{1{,}50}\\,\\text{N} = 1962\\,\\text{N}$.",
-    "**Järkevyys:** Kokonaispaino on $883\\,\\text{N}$. Tuki on vain $1{,}50\\,\\text{m}$ päässä pultista, joten sen voima on yli kaksinkertainen kokonaispainoon verrattuna."
+    "**Järkevyys:** Kokonaispaino on $883\\,\\text{N}$. Tuki on vain $1{,}50\\,\\text{m}$:n päässä pultista, joten sen voima on yli kaksinkertainen kokonaispainoon verrattuna."
    ]
   },
   {
@@ -896,7 +896,7 @@
     "fy5-2"
    ],
    "nimi": "Miksi korkea laatikko kaatuu?",
-   "kysymys": "Kaksi laatikkoa, joilla on sama pohjan leveys, sama tasa-aineinen rakenne ja kitka estää liukumisen, asetetaan samalle kalteelle. Korkea laatikko kaatuu, matala ei. Mikä selittää eron?",
+   "kysymys": "Kaksi laatikkoa asetetaan samalle kaltevalle tasolle. Laatikot ovat tasa-aineisia ja niiden pohjat yhtä leveät, ja kitka estää liukumisen. Korkea laatikko kaatuu, matala ei. Mikä selittää eron?",
    "choices": [
     {
      "text": "Korkeaan laatikkoon kohdistuu suurempi paino.",
@@ -942,12 +942,12 @@
      "feedback": "Oikein. Ympyräradalla pysyminen vaatii voimaa kohti keskipistettä. Reiässä sitä ei ole, joten pisara jatkaa suoraan ilman ympyrärataa."
     },
     {
-     "text": "Keskipakovoima painaa veden voimalla reikien läpi.",
+     "text": "Keskipakoisvoima painaa veden voimalla reikien läpi.",
      "feedback": "Vettä ei paina ulos erityinen voima. Pisara jatkaa liikettään suoraan, kun seinä ei enää kaarra sitä."
     },
     {
      "text": "Vesi putoaa alas painovoiman vaikutuksesta rummun pohjalle.",
-     "feedback": "Painovoima vetää vettä alas, mutta nopeassa linkouksessa seinän suuntaiset ja kohtisuorat voimat ovat paljon suurempia. Vesi poistuu sivulle, ei pohjalle."
+     "feedback": "Painovoima vetää vettä alas, mutta nopeassa linkouksessa voima, jolla seinä työntää vettä, on paljon suurempi. Vesi poistuu sivulle, ei pohjalle."
     },
     {
      "text": "Rummun seinä työntää veden ulos reiästä.",
@@ -956,7 +956,7 @@
    ],
    "ratkaisu": [
     "**Periaate:** Ympyräradalla pysyvään kappaleeseen on koko ajan kohdistuttava voima kohti keskipistettä. Jos voima puuttuu, kappale jatkaa suoraan tangentin suuntaan.",
-    "**Päätelmä:** Vaatteet ja vesi tarvitsevat rummun seinän työntämän voiman. Reiässä seinä ei työnnä pisaraa, joten se jatkaa suoraan ja lentää ulos."
+    "**Päätelmä:** Vaatteet ja vesi tarvitsevat voiman, jolla rummun seinä työntää niitä. Reiässä seinä ei työnnä pisaraa, joten se jatkaa suoraan ja lentää ulos."
    ]
   },
   {
@@ -993,7 +993,7 @@
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Gravitaatio kaartaa rataa: $v = \\sqrt{\\dfrac{\\gamma M}{r}}$ ja $T = \\dfrac{2\\pi r}{v}$. Satelliitin massa supistuu pois.",
+    "**Periaate:** Gravitaatio pitää satelliitin ympyräradalla: $v = \\sqrt{\\dfrac{\\gamma M}{r}}$ ja $T = \\dfrac{2\\pi r}{v}$. Satelliitin massa supistuu pois.",
     "**Päätelmä:** Kun $r$ kasvaa, $v$ pienenee ja matka $2\\pi r$ kasvaa. Siksi $T$ kasvaa."
    ]
   }

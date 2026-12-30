@@ -92,7 +92,7 @@
    "notes": "Haihtumista tapahtuu myös kiehumispisteen alapuolella."},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
-   "left": [{"list": ["Lämpö on **siirtyvää** energiaa. Sisäenergia on kappaleella.", "$Q = cm\\Delta T$ vain, kun olomuoto ei muutu.", "Sulaminen $Q = sm$, höyrystyminen $Q = rm$.", "Eristetyssä astiassa luovutettu = vastaanotettu.", "Lämpötilaerot kelvineinä tai celsiusasteina, suhteet kelvineinä."]}],
+   "left": [{"list": ["Lämpö on **siirtyvää** energiaa. Sisäenergia on kappaleen omaa energiaa.", "$Q = cm\\Delta T$ vain, kun olomuoto ei muutu.", "Sulaminen $Q = sm$, höyrystyminen $Q = rm$.", "Eristetyssä astiassa luovutettu = vastaanotettu.", "Lämpötilaerot kelvineinä tai celsiusasteina, suhteet kelvineinä."]}],
    "right": [{"fig": "kalvo/hiukkaset", "f": false}]}
  ]
 }

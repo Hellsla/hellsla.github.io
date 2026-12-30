@@ -63,7 +63,7 @@
     },
     {
      "text": "Ei mitään, koska oikea kaava kertoo jo itse, mikä periaate on käytössä.",
-     "feedback": "Kaava ei kerro, pätevätkö sen ehdot. Jos mäessä olisi kitkaa, sama rivi antaisi liian suuren nopeuden. Periaate ja sen ehto kirjoitetaan näkyviin. Kertaa luvussa [*Mekaanisen energian säilyminen ja energiaperiaate*](fy4-8.html)."
+     "feedback": "Kaava ei kerro, täyttyvätkö sen ehdot. Jos mäessä olisi kitkaa, sama rivi antaisi liian suuren nopeuden. Periaate ja sen ehto kirjoitetaan näkyviin. Kertaa luvussa [*Mekaanisen energian säilyminen ja energiaperiaate*](fy4-8.html)."
     },
     {
      "text": "Kuva kelkasta ja mäestä, koska kuva korvaa sanallisen perustelun.",
@@ -105,17 +105,17 @@
    "prompt": "Kappaleen massa on $2{,}0\\,\\text{kg}$ ja kiihtyvyys $1{,}5\\,\\text{m/s}^2$. Laskin näyttää kokonaisvoimalle $F = ma$ luvun $3$. Miten lopputulos kirjoitetaan?",
    "choices": [
     {
-     "text": "$F = 3{,}0\\,\\text{N}$, kuten lähtöarvojen kaksi merkitsevää numeroa.",
+     "text": "$F = 3{,}0\\,\\text{N}$, koska lähtöarvoissa on kaksi merkitsevää numeroa.",
      "correct": true,
      "feedback": "Oikein. Lopputuloksessa on yhtä monta merkitsevää numeroa kuin epätarkimmassa lähtöarvossa. Laskin ei näytä loppunollaa, mutta $3{,}0\\,\\text{N}$ kertoo, että tulos tunnetaan kymmenesosan tarkkuudella. Kertaa luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html)."
     },
     {
      "text": "$F = 3\\,\\text{N}$, koska laskin näyttää juuri tämän luvun.",
-     "feedback": "Laskin jättää loppunollat pois. $3\\,\\text{N}$ näyttää yhden merkitsevän numeron tarkkuuden, vaikka lähtöarvoissa on kaksi. Kirjoita $3{,}0\\,\\text{N}$. Kertaa luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html)."
+     "feedback": "Laskin jättää loppunollat pois. $3\\,\\text{N}$ on ilmoitettu yhden merkitsevän numeron tarkkuudella, vaikka lähtöarvoissa on kaksi. Kirjoita $3{,}0\\,\\text{N}$. Kertaa luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html)."
     },
     {
      "text": "$F = 3{,}000\\,\\text{N}$, koska tarkempi luku on aina parempi tulos.",
-     "feedback": "Neljä merkitsevää numeroa väittää tulosta tarkemmaksi kuin mittaukset ovat. Massa $2{,}0\\,\\text{kg}$ tunnetaan vain kahden numeron tarkkuudella, joten vastaus on $3{,}0\\,\\text{N}$. Kertaa luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html)."
+     "feedback": "Neljällä merkitsevällä numerolla tulos näyttäisi tarkemmalta kuin mittaukset ovat. Massa $2{,}0\\,\\text{kg}$ tunnetaan vain kahden numeron tarkkuudella, joten vastaus on $3{,}0\\,\\text{N}$. Kertaa luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html)."
     },
     {
      "text": "$F = 3{,}0$, koska yksikön näkee jo kaavasta $F = ma$ suoraan.",
@@ -131,7 +131,7 @@
    "prompt": "Tehtävässä pyydetään määrittämään kärryn nopeus graafisesti $(t, x)$-kuvaajasta. Mittauspisteitä on seitsemän, ja niihin on sovitettu suora. Mistä nopeus kannattaa lukea?",
    "choices": [
     {
-     "text": "Sovitetun suoran kulmakertoimesta, kahdesta kaukana olevasta suoran pisteestä.",
+     "text": "Sovitetun suoran kulmakertoimesta, kahdesta kaukana toisistaan olevasta suoran pisteestä.",
      "correct": true,
      "feedback": "Oikein. Sovite kokoaa kaikkien pisteiden tiedon, ja kaukana toisistaan olevat pisteet pienentävät lukemisen suhteellista virhettä. Näytä lukemasi pisteet vastauksessa. Kertaa luvussa [*Graafinen esitys ja suoran sovittaminen*](fy1-4.html)."
     },
@@ -171,7 +171,7 @@
     },
     {
      "text": "Mahdollisimman tarkka tulos, esimerkiksi viiden merkitsevän numeron tarkkuudella.",
-     "feedback": "Kun lähtöarvot ovat omia arvioita, tarkka tulos väittää tietoa, jota ei ole. Ilmoita tulos karkeasti, esimerkiksi noin $5\\,\\text{MJ}$. Kertaa luvussa [*Aineen lämpeneminen ja jäähtyminen*](fy3-6.html)."
+     "feedback": "Kun lähtöarvot ovat omia arvioita, monen numeron tulos näyttää tarkemmalta kuin se on. Ilmoita tulos karkeasti, esimerkiksi noin $5\\,\\text{MJ}$. Kertaa luvussa [*Aineen lämpeneminen ja jäähtyminen*](fy3-6.html)."
     }
    ]
   },
@@ -186,12 +186,12 @@
     "type": "explain",
     "prompt": "Pisteytä kumpikin vastaus ohjeen mukaan. Kumpi saa enemmän pisteitä, ja mitä kummankin pitäisi lisätä tai korjata?",
     "criteria": [
-     "Vastaus kertoo, että A saa vain muunnoksen pisteen, koska siitä puuttuvat periaate, symbolinen kaava, yksiköt ja järkevyys.",
-     "Vastaus kertoo, että B saa periaatteen, kaavan, muunnoksen ja sijoituksen pisteet, mutta vastaus $7{,}1\\,\\text{N}$ on laskuvirhe.",
-     "Vastaus kertoo, että B saa enemmän pisteitä, vaikka A:n luku $71$ on lähempänä oikeaa tulosta $71\\,\\text{N}$.",
-     "Vastaus kertoo, että järkevyystarkastelu olisi paljastanut B:n virheen, esimerkiksi vertaamalla tulosta painoon tai kiihtyvyyteen."
+     "Kerroin, että A saa vain muunnoksen pisteen, koska siitä puuttuvat periaate, symbolinen kaava, yksiköt ja järkevyys.",
+     "Kerroin, että B saa periaatteen, kaavan, muunnoksen ja sijoituksen pisteet, mutta vastaus $7{,}1\\,\\text{N}$ on laskuvirhe.",
+     "Kerroin, että B saa enemmän pisteitä, vaikka A:n luku $71$ on lähempänä oikeaa tulosta $71\\,\\text{N}$.",
+     "Kerroin, että järkevyystarkastelu olisi paljastanut B:n virheen, esimerkiksi vertaamalla tulosta painoon tai kiihtyvyyteen."
     ],
-    "model": "Vastaus A saa yhden pisteen: siinä on muunnos $20 : 3{,}6$. Periaate ja sen perustelu puuttuvat, kaavaa ei ole ratkaistu symboleilla, sijoituksessa ei ole yksiköitä, ja lopputuloksesta $71{,}04$ puuttuu yksikkö ja siinä on liikaa numeroita. Järkevyystarkastelua ei ole.\n\nVastaus B saa neljä pistettä: periaate on perusteltu, kaava on ratkaistu, muunnos ja sijoitus yksikköineen ovat oikein. Viimeisessä kertolaskussa on kuitenkin pilkkuvirhe, sillä $64 \\cdot 1{,}111 \\approx 71$, joten vastauspiste menee. Järkevyystarkastelua ei ole, ja juuri se olisi paljastanut virheen: voima $7{,}1\\,\\text{N}$ antaisi $64\\,\\text{kg}$:n kappaleelle vain kiihtyvyyden $0{,}11\\,\\text{m/s}^2$, ei laskettua $1{,}1\\,\\text{m/s}^2$. B saa siis enemmän pisteitä, vaikka A:n luku on oikeampi.\n\nA:n pitäisi kirjoittaa periaate ja vaiheet yksikköineen ja vastaus $F \\approx 71\\,\\text{N}$. B:n pitäisi tarkistaa tulos vertaamalla sitä kokemukseen tai laskemalla kiihtyvyys takaisin.",
+    "model": "Vastaus A saa yhden pisteen: siinä on muunnos $20 : 3{,}6$. Periaate ja sen perustelu puuttuvat, kaavaa ei ole ratkaistu symboleilla, sijoituksessa ei ole yksiköitä, ja lopputuloksesta $71{,}04$ puuttuu yksikkö ja siinä on liikaa numeroita. Järkevyystarkastelua ei ole.\n\nVastaus B saa neljä pistettä: periaate on perusteltu, kaava on ratkaistu, muunnos ja sijoitus yksikköineen ovat oikein. Viimeisessä kertolaskussa on kuitenkin pilkkuvirhe, sillä $64 \\cdot 1{,}111 \\approx 71$, joten vastauksen piste jää saamatta. Järkevyystarkastelua ei ole, ja juuri se olisi paljastanut virheen: voima $7{,}1\\,\\text{N}$ antaisi $64\\,\\text{kg}$:n kappaleelle vain kiihtyvyyden $0{,}11\\,\\text{m/s}^2$, ei laskettua $1{,}1\\,\\text{m/s}^2$. B saa siis enemmän pisteitä, vaikka A:n luku on lähempänä oikeaa.\n\nA:n pitäisi kirjoittaa periaate ja vaiheet yksikköineen ja vastaus $F \\approx 71\\,\\text{N}$. B:n pitäisi tarkistaa tulos vertaamalla sitä kokemukseen tai laskemalla kiihtyvyys takaisin.",
     "practice": "Kertaa täydellisen ratkaisun vaiheet luvussa [*Aineen lämpeneminen ja jäähtyminen*](fy3-6.html) ja Newtonin toinen laki luvussa [*Newtonin toinen laki*](fy4-4.html)."
    }
   },
@@ -231,7 +231,7 @@
    "type": "choice",
    "fold": "Kertaustesti FY1",
    "title": "1. Virheen laji",
-   "prompt": "Ajanottaja mittaa kuulan vierimisajan kourua pitkin sekuntikellolla ja käynnistää kellon joka kerta hieman myöhässä. Mittaus toistetaan kymmenen kertaa, ja tuloksista lasketaan keskiarvo. Mikä väite on oikein?",
+   "prompt": "Ajanottaja mittaa sekuntikellolla ajan, jossa kuula vierii kourun päästä päähän, ja käynnistää kellon joka kerta hieman myöhässä. Mittaus toistetaan kymmenen kertaa, ja tuloksista lasketaan keskiarvo. Mikä väite on oikein?",
    "choices": [
     {
      "text": "Virhe on systemaattinen: jokainen aika on liian lyhyt, eikä toistaminen auta.",
@@ -263,7 +263,7 @@
     {
      "text": "Tavallista: mittausepävarmuuden takia pisteet eivät yleensä ole samalla suoralla.",
      "correct": true,
-     "feedback": "Oikein. Sovite kuvaa mallia, ja pisteiden pieni heilunta sen molemmin puolin on mittauksen satunnaista vaihtelua. Suora saa kulkea pisteen kautta, mutta sen ei tarvitse. Kertaa luvussa [*Graafinen esitys ja suoran sovittaminen*](fy1-4.html)."
+     "feedback": "Oikein. Sovite kuvaa mallia, ja pisteiden pieni hajonta sen molemmin puolin on mittauksen satunnaista vaihtelua. Suora saa kulkea pisteen kautta, mutta sen ei tarvitse. Kertaa luvussa [*Graafinen esitys ja suoran sovittaminen*](fy1-4.html)."
     },
     {
      "text": "Sovite on väärä, sillä hyvän suoran pitää kulkea mahdollisimman monen pisteen kautta.",
@@ -451,7 +451,7 @@
      "feedback": "Käänsit lämpötilojen suhteen. Kun kaasu jäähtyy, paine pienenee: $p_2 = p_1 \\tfrac{T_2}{T_1}$. Kertaa luvussa [*Ideaalikaasun tilanyhtälö*](fy3-10.html)."
     }
    ],
-   "solution": "**Annettu:** $p_1 = 315\\,\\text{kPa}$, $T_1 = 20{,}0\\,{}^\\circ\\text{C}$, $T_2 = -15{,}0\\,{}^\\circ\\text{C}$; tilavuus ja ainemäärä vakiot\n\n**Kysytty:** paine $p_2$ kilopascaleina\n\n**Periaate:** Renkaan ilma on harvaa kaasua kaukana tiivistymisestä, joten se noudattaa ideaalikaasun tilanyhtälöä $pV = nRT$. Kun $V$ ja $n$ ovat vakioita, paine on verrannollinen absoluuttiseen lämpötilaan.\n\n**Kaava:** $\\dfrac{p_1}{T_1} = \\dfrac{p_2}{T_2}$, josta $p_2 = \\dfrac{p_1 T_2}{T_1}$\n\n**Muunnokset:** Lämpötilat kelvineiksi, koska paine on verrannollinen absoluuttiseen lämpötilaan: $T_1 = (20{,}0 + 273{,}15)\\,\\text{K} = 293{,}15\\,\\text{K}$ ja $T_2 = (-15{,}0 + 273{,}15)\\,\\text{K} = 258{,}15\\,\\text{K}$\n\n**Sijoitus:** $p_2 = \\dfrac{315\\,\\text{kPa} \\cdot 258{,}15\\,\\text{K}}{293{,}15\\,\\text{K}} = 277{,}39\\,\\text{kPa}$\n\n**Vastaus:** $p_2 \\approx 277\\,\\text{kPa}$, kolme merkitsevää numeroa kuten paineessa $315\\,\\text{kPa}$.\n\n**Järkevyys:** Kylmässä paine pienenee, kuten pitää. Absoluuttinen lämpötila pienenee noin $12\\,\\%$, ja paine pienenee saman verran, $315\\,\\text{kPa}$:sta noin $38\\,\\text{kPa}$."
+   "solution": "**Annettu:** $p_1 = 315\\,\\text{kPa}$, $T_1 = 20{,}0\\,{}^\\circ\\text{C}$, $T_2 = -15{,}0\\,{}^\\circ\\text{C}$; tilavuus ja ainemäärä vakiot\n\n**Kysytty:** paine $p_2$ kilopascaleina\n\n**Periaate:** Renkaan ilma on harvaa kaasua kaukana tiivistymisestä, joten se noudattaa ideaalikaasun tilanyhtälöä $pV = nRT$. Kun $V$ ja $n$ ovat vakioita, paine on verrannollinen absoluuttiseen lämpötilaan.\n\n**Kaava:** $\\dfrac{p_1}{T_1} = \\dfrac{p_2}{T_2}$, josta $p_2 = \\dfrac{p_1 T_2}{T_1}$\n\n**Muunnokset:** Lämpötilat kelvineiksi, koska paine on verrannollinen absoluuttiseen lämpötilaan: $T_1 = (20{,}0 + 273{,}15)\\,\\text{K} = 293{,}15\\,\\text{K}$ ja $T_2 = (-15{,}0 + 273{,}15)\\,\\text{K} = 258{,}15\\,\\text{K}$\n\n**Sijoitus:** $p_2 = \\dfrac{315\\,\\text{kPa} \\cdot 258{,}15\\,\\text{K}}{293{,}15\\,\\text{K}} = 277{,}39\\,\\text{kPa}$\n\n**Vastaus:** $p_2 \\approx 277\\,\\text{kPa}$, kolme merkitsevää numeroa kuten paineessa $315\\,\\text{kPa}$.\n\n**Järkevyys:** Kylmässä paine pienenee, kuten pitää. Absoluuttinen lämpötila pienenee noin $12\\,\\%$. Paine pienenee samassa suhteessa: $315\\,\\text{kPa}$:n paine laskee noin $38\\,\\text{kPa}$."
   },
   {
    "id": "testi-9",
@@ -505,7 +505,7 @@
      "feedback": "Jaoit nopeuden matkalla, mikä ei ole kiihtyvyys. Käytä yhtälöä $v^2 = v_0^2 + 2as$. Kertaa luvussa [*Kiihtyvyys ja tasaisesti kiihtyvä liike*](fy4-2.html)."
     }
    ],
-   "solution": "**Annettu:** alkunopeus $v_0 = 25{,}0\\,\\text{m/s}$, loppunopeus $v = 0$, jarrutusmatka $s = 40{,}0\\,\\text{m}$; kiihtyvyys vakio\n\n**Kysytty:** kiihtyvyyden itseisarvo $|a|$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Auto jarruttaa tasaisesti, joten kiihtyvyys on vakio ja tasaisesti kiihtyvän liikkeen yhtälöt pätevät. Aikaa ei tunneta, joten käytetään yhtälöä, jossa sitä ei ole.\n\n**Kaava:** $v^2 = v_0^2 + 2as$, josta $v = 0$ antaa $a = -\\dfrac{v_0^2}{2s}$\n\n**Muunnokset:** Ei tarvita: nopeus on yksikössä $\\text{m/s}$ ja matka metreinä.\n\n**Sijoitus:** $a = -\\dfrac{(25{,}0\\,\\text{m/s})^2}{2 \\cdot 40{,}0\\,\\text{m}} = -\\dfrac{625\\,\\text{m}^2/\\text{s}^2}{80{,}0\\,\\text{m}} = -7{,}8125\\,\\text{m/s}^2$\n\n**Vastaus:** $|a| \\approx 7{,}81\\,\\text{m/s}^2$, kolme merkitsevää numeroa kuten nopeudessa ja matkassa. Miinusmerkki kertoo, että kiihtyvyys on liikettä vastaan.\n\n**Järkevyys:** Hidastuvuus on noin $0{,}8\\,g$, mikä on kuivalla asfaltilla mahdollinen hätäjarrutus. Jarrutusaika olisi $\\tfrac{25{,}0}{7{,}81}\\,\\text{s} \\approx 3{,}2\\,\\text{s}$, ja keskinopeus $12{,}5\\,\\text{m/s}$ kertaa $3{,}2\\,\\text{s}$ antaa matkaksi $40\\,\\text{m}$."
+   "solution": "**Annettu:** alkunopeus $v_0 = 25{,}0\\,\\text{m/s}$, loppunopeus $v = 0$, jarrutusmatka $s = 40{,}0\\,\\text{m}$; kiihtyvyys vakio\n\n**Kysytty:** kiihtyvyyden itseisarvo $|a|$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Auto jarruttaa tasaisesti, joten kiihtyvyys on vakio ja tasaisesti kiihtyvän liikkeen yhtälöt pätevät. Aikaa ei tunneta, joten käytetään yhtälöä, jossa sitä ei ole.\n\n**Kaava:** $v^2 = v_0^2 + 2as$, josta $v = 0$ antaa $a = -\\dfrac{v_0^2}{2s}$\n\n**Muunnokset:** Ei tarvita: nopeus on yksikössä $\\text{m/s}$ ja matka metreinä.\n\n**Sijoitus:** $a = -\\dfrac{(25{,}0\\,\\text{m/s})^2}{2 \\cdot 40{,}0\\,\\text{m}} = -\\dfrac{625\\,\\text{m}^2/\\text{s}^2}{80{,}0\\,\\text{m}} = -7{,}8125\\,\\text{m/s}^2$\n\n**Vastaus:** $|a| \\approx 7{,}81\\,\\text{m/s}^2$, kolme merkitsevää numeroa kuten nopeudessa ja matkassa. Miinusmerkki kertoo, että kiihtyvyys on liikettä vastaan.\n\n**Järkevyys:** Hidastuvuus on noin $0{,}8\\,g$, mikä on mahdollista hätäjarrutuksessa kuivalla asfaltilla. Jarrutusaika olisi $\\tfrac{25{,}0}{7{,}81}\\,\\text{s} \\approx 3{,}2\\,\\text{s}$, ja keskinopeus $12{,}5\\,\\text{m/s}$ kertaa $3{,}2\\,\\text{s}$ antaa matkaksi $40\\,\\text{m}$."
   },
   {
    "id": "testi-11",
@@ -513,7 +513,7 @@
    "type": "choice",
    "fold": "Kertaustesti FY4",
    "title": "11. Törmäys",
-   "prompt": "Raskas kuorma-auto ja pieni henkilöauto törmäävät. Miten kuorma-auton henkilöautoon kohdistama voima vertautuu henkilöauton kuorma-autoon kohdistamaan voimaan törmäyksen aikana?",
+   "prompt": "Raskas kuorma-auto ja pieni henkilöauto törmäävät. Vertaa törmäyksen aikana voimaa, jonka kuorma-auto kohdistaa henkilöautoon, ja voimaa, jonka henkilöauto kohdistaa kuorma-autoon. Mikä väite pitää paikkansa?",
    "choices": [
     {
      "text": "Yhtä suuret ja vastakkaiset; henkilöauto kiihtyy enemmän pienemmän massansa takia.",
@@ -522,15 +522,15 @@
     },
     {
      "text": "Kuorma-auton voima on suurempi, koska kuorma-autolla on paljon enemmän massaa.",
-     "feedback": "Massa ei tee vuorovaikutuksen voimista erisuuria. Voimapari on aina yhtä suuri; massa vaikuttaa vain siihen, kuinka paljon kumpikin kiihtyy. Kertaa luvussa [*Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*](fy4-3.html)."
+     "feedback": "Massa ei tee vuorovaikutuksen voimista erisuuria. Voimaparin voimat ovat aina yhtä suuret; massa vaikuttaa vain siihen, kuinka paljon kumpikin kiihtyy. Kertaa luvussa [*Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*](fy4-3.html)."
     },
     {
      "text": "Nopeammin liikkuneen auton voima on suurempi, koska sillä on enemmän vauhtia.",
-     "feedback": "Nopeus ei tee voimapareista erisuuria. Vuorovaikutuksen voimat ovat yhtä suuret ja vastakkaissuuntaiset liiketilasta riippumatta. Kertaa luvussa [*Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*](fy4-3.html)."
+     "feedback": "Nopeus ei tee voimaparin voimista erisuuria. Vuorovaikutuksen voimat ovat yhtä suuret ja vastakkaissuuntaiset liiketilasta riippumatta. Kertaa luvussa [*Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*](fy4-3.html)."
     },
     {
      "text": "Henkilöauton voima on suurempi, koska henkilöauto vaurioituu törmäyksessä enemmän.",
-     "feedback": "Vauriot kertovat kiihtyvyydestä ja rakenteesta, eivät voimien erosta. Henkilöauto saa saman voiman, mutta sen pienempi massa kiihtyy enemmän. Kertaa luvussa [*Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*](fy4-3.html)."
+     "feedback": "Vauriot kertovat kiihtyvyydestä ja rakenteesta, eivät voimien erosta. Henkilöautoon vaikuttaa yhtä suuri voima, mutta sen pienempi massa kiihtyy enemmän. Kertaa luvussa [*Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*](fy4-3.html)."
     }
    ]
   },
@@ -539,8 +539,8 @@
    "stage": "sovella",
    "type": "numeric",
    "fold": "Kertaustesti FY4",
-   "title": "12. Kytkeytyvä törmäys",
-   "prompt": "Liukkaalla tiellä auto, jonka massa on $1250\\,\\text{kg}$ ja nopeus $15{,}0\\,\\text{m/s}$, törmää paikallaan olevaan $850\\,\\text{kg}$:n autoon. Autot jäävät kiinni toisiinsa. Kuinka suuri on autojen yhteinen nopeus heti törmäyksen jälkeen? Renkaiden kitka jätetään törmäyksen lyhyen keston ajalta huomiotta.",
+   "title": "12. Autot jäävät kiinni toisiinsa",
+   "prompt": "Liukkaalla tiellä auto, jonka massa on $1250\\,\\text{kg}$ ja nopeus $15{,}0\\,\\text{m/s}$, törmää paikallaan olevaan $850\\,\\text{kg}$:n autoon. Autot jäävät kiinni toisiinsa. Kuinka suuri on autojen yhteinen nopeus heti törmäyksen jälkeen? Renkaiden kitka jätetään huomiotta, koska törmäys kestää vain lyhyen ajan.",
    "answer": 8.9286,
    "unit": "m/s",
    "tolerance": 0.02,
@@ -560,7 +560,7 @@
     },
     {
      "value": 11.57,
-     "feedback": "Tämä tulisi liike-energian säilymisestä. Kiinni jäävässä törmäyksessä liike-energia ei säily, vaan liikemäärä. Kertaa luvussa [*Liikemäärän säilyminen ja yksiulotteiset törmäykset*](fy4-10.html)."
+     "feedback": "Tämän tuloksen saisi, jos liike-energia säilyisi. Kiinni jäävässä törmäyksessä liike-energia ei säily, vaan liikemäärä. Kertaa luvussa [*Liikemäärän säilyminen ja yksiulotteiset törmäykset*](fy4-10.html)."
     }
    ],
    "solution": "**Annettu:** $m_1 = 1250\\,\\text{kg}$, $v_1 = 15{,}0\\,\\text{m/s}$, $m_2 = 850\\,\\text{kg}$, $v_2 = 0$; autot jäävät kiinni toisiinsa\n\n**Kysytty:** yhteinen nopeus $v'$ heti törmäyksen jälkeen\n\n**Periaate:** Törmäys kestää lyhyen ajan, ja ulkoiset vaakavoimat, kuten renkaiden kitka, ovat pieniä autojen välisiin voimiin verrattuna. Siksi autojen yhteinen liikemäärä säilyy. Liike-energia ei säily, koska autot muovautuvat.\n\n**Kaava:** $$\nm_1 v_1 + m_2 v_2 = (m_1 + m_2)v'\n$$, josta $v' = \\dfrac{m_1 v_1}{m_1 + m_2}$, kun $v_2 = 0$\n\n**Muunnokset:** Ei tarvita: massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$.\n\n**Sijoitus:** $v' = \\dfrac{1250\\,\\text{kg} \\cdot 15{,}0\\,\\text{m/s}}{1250\\,\\text{kg} + 850\\,\\text{kg}} = \\dfrac{18\\,750\\,\\text{kg}\\cdot\\text{m/s}}{2100\\,\\text{kg}} = 8{,}9286\\,\\text{m/s}$\n\n**Vastaus:** $v' \\approx 8{,}93\\,\\text{m/s}$, kolme merkitsevää numeroa kuten nopeudessa $15{,}0\\,\\text{m/s}$.\n\n**Järkevyys:** Yhteinen nopeus on pienempi kuin törmäävän auton nopeus, koska sama liikemäärä jakautuu suuremmalle massalle. Massa kasvaa $1{,}68$-kertaiseksi, ja nopeus pienenee samassa suhteessa: $15{,}0 : 1{,}68 \\approx 8{,}9$."
@@ -574,7 +574,7 @@
    "prompt": "Auto ajaa liikenneympyrää tasaisella vauhdilla. Mikä väite auton kiihtyvyydestä on oikein?",
    "choices": [
     {
-     "text": "Kohti ympyrän keskipistettä, koska nopeuden suunta muuttuu koko ajan.",
+     "text": "Kiihtyvyys osoittaa kohti ympyrän keskipistettä, koska nopeuden suunta muuttuu koko ajan.",
      "correct": true,
      "feedback": "Oikein. Nopeus on vektori, ja sen suunnan muutos on kiihtyvyyttä. Tasaisessa ympyräliikkeessä kiihtyvyys on normaalikiihtyvyys, joka osoittaa radan keskipistettä kohti. Kertaa luvussa [*Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*](fy5-4.html)."
     },
@@ -583,11 +583,11 @@
      "feedback": "Nopeuden suuruus pysyy samana, mutta suunta muuttuu, ja sekin on kiihtyvyyttä. Ilman kiihtyvyyttä auto jatkaisi suoraan. Kertaa luvussa [*Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*](fy5-4.html)."
     },
     {
-     "text": "Poispäin keskipisteestä, koska matkustajat painuvat kaarteessa ulospäin.",
+     "text": "Kiihtyvyys osoittaa poispäin keskipisteestä, koska matkustajat painuvat kaarteessa ulospäin.",
      "feedback": "Matkustajat pyrkivät jatkamaan suoraan, ja auto kääntyy heidän altaan. Auton kiihtyvyys osoittaa keskipistettä kohti, ja sen aiheuttaa renkaiden ja tien välinen kitka. Kertaa luvussa [*Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*](fy5-4.html)."
     },
     {
-     "text": "Liikkeen suuntaan, koska auto liikkuu koko ajan eteenpäin ympyrää pitkin.",
+     "text": "Kiihtyvyys osoittaa liikkeen suuntaan, koska auto liikkuu koko ajan eteenpäin ympyrää pitkin.",
      "feedback": "Liikkeen suuntainen kiihtyvyys muuttaisi vauhtia, mutta vauhti on vakio. Kiihtyvyys on kohtisuorassa nopeutta vastaan, kohti keskipistettä. Kertaa luvussa [*Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*](fy5-4.html)."
     }
    ]
@@ -669,7 +669,7 @@
     },
     {
      "text": "Molemmat mittarit rinnan lampun kanssa, koska mittari ei saa muuttaa piiriä.",
-     "feedback": "Rinnan kytketty virtamittari oikosulkee lampun. Virtamittari on sarjassa, jännitemittari rinnan; kumpikin muuttaa piiriä vain vähän juuri siksi. Kertaa luvussa [*Mittaukset virtapiirissä*](fy6-2.html)."
+     "feedback": "Rinnan kytketty virtamittari oikosulkee lampun. Virtamittari on sarjassa, jännitemittari rinnan; juuri siksi kumpikin muuttaa piiriä vain vähän. Kertaa luvussa [*Mittaukset virtapiirissä*](fy6-2.html)."
     }
    ]
   },
@@ -688,11 +688,11 @@
     },
     {
      "text": "Virta puolittuu, koska suurempi jännite vastustaa virtaa enemmän.",
-     "feedback": "Jännite ei vastusta virtaa; se ajaa virtaa piirissä. Vastus on resistanssi, ja kun se on vakio, virta kasvaa jännitteen mukana: $I = \\tfrac{U}{R}$. Kertaa luvussa [*Resistanssi ja Ohmin laki*](fy6-3.html)."
+     "feedback": "Jännite ei vastusta virtaa; se ajaa virtaa piirissä. Virran kulkua vastustaa resistanssi, ja kun se on vakio, virta kasvaa jännitteen mukana: $I = \\tfrac{U}{R}$. Kertaa luvussa [*Resistanssi ja Ohmin laki*](fy6-3.html)."
     },
     {
      "text": "Virta pysyy samana, koska jännitelähde antaa aina saman virran.",
-     "feedback": "Virran määrää piirin jännite ja resistanssi, ei lähde yksin. Kun jännite kaksinkertaistuu ja resistanssi pysyy samana, virta kaksinkertaistuu. Kertaa luvussa [*Resistanssi ja Ohmin laki*](fy6-3.html)."
+     "feedback": "Virran määräävät piirin jännite ja resistanssi, ei lähde yksin. Kun jännite kaksinkertaistuu ja resistanssi pysyy samana, virta kaksinkertaistuu. Kertaa luvussa [*Resistanssi ja Ohmin laki*](fy6-3.html)."
     },
     {
      "text": "Virta nelinkertaistuu, koska virta riippuu jännitteen neliöstä.",
@@ -827,7 +827,7 @@
     },
     {
      "text": "Punaista valoa on liian vähän; vielä voimakkaampi punainen valo irrottaisi elektroneja.",
-     "feedback": "Voimakkaampi valo tuo enemmän fotoneja, mutta jokaisen fotonin energia pysyy samana. Jos yksi punainen fotoni ei riitä, ei riitä moni erikseenkään. Kertaa luvussa [*Valosähköinen ilmiö ja fotoni*](fy8-1.html)."
+     "feedback": "Voimakkaampi valo tuo enemmän fotoneja, mutta jokaisen fotonin energia pysyy samana. Jos yhden punaisen fotonin energia ei riitä, elektroneja ei irtoa, vaikka fotoneja olisi paljon. Kertaa luvussa [*Valosähköinen ilmiö ja fotoni*](fy8-1.html)."
     },
     {
      "text": "Punainen valo lämmittää levyä, ja lämpö sitoo elektronit tiukemmin metalliin.",
@@ -901,7 +901,7 @@
    "prompt": "Tehtävässä annetaan taulukko jousen venymästä eri kuormilla ja pyydetään määrittämään jousivakio graafisesti. Mikä vastaus täyttää tehtävänannon?",
    "choices": [
     {
-     "text": "Pisteet kuvaajaan, jossa voima on pystyakselilla ja venymä vaaka-akselilla, niihin sovitetaan suora, ja jousivakio on suoran kulmakerroin.",
+     "text": "Pisteet merkitään kuvaajaan, jossa voima on pystyakselilla ja venymä vaaka-akselilla, niihin sovitetaan suora, ja jousivakio on suoran kulmakerroin.",
      "correct": true,
      "feedback": "Oikein. Graafinen määritys tarkoittaa, että tulos luetaan kuvaajaan sovitetusta suorasta ja lukeminen näytetään: kaksi suoran pistettä tai ohjelman sovitteen yhtälö."
     },
@@ -958,10 +958,10 @@
    "title": "3. Selitä",
    "prompt": "Pyöräilijä kaatuu ja lyö päänsä katuun. Selitä fysiikan käsittein, miksi pyöräilykypärä pienentää päähän kohdistuvaa voimaa.",
    "criteria": [
-    "Vastaus kertoo, että pään liikemäärä muuttuu iskussa samalla tavalla kypärän kanssa ja ilman: nopeus muuttuu nollaksi.",
-    "Vastaus kertoo, että liikemäärän muutos on yhtä suuri kuin voiman impulssi $F\\Delta t$.",
-    "Vastaus kertoo, että kypärän pehmeä kerros painuu kasaan ja pidentää pysähtymisaikaa.",
-    "Vastaus päättelee, että kun aika pitenee, sama liikemäärän muutos vaatii pienemmän keskimääräisen voiman."
+    "Kerroin, että pään liikemäärä muuttuu iskussa samalla tavalla kypärän kanssa ja ilman: nopeus muuttuu nollaksi.",
+    "Kerroin, että liikemäärän muutos on yhtä suuri kuin voiman impulssi $F\\Delta t$.",
+    "Kerroin, että kypärän pehmeä kerros painuu kasaan ja pidentää pysähtymisaikaa.",
+    "Päättelin, että kun aika pitenee, sama liikemäärän muutos vaatii pienemmän keskimääräisen voiman."
    ],
    "model": "Iskussa pään nopeus muuttuu lyhyessä ajassa nollaksi, joten sen liikemäärä muuttuu saman verran kypärän kanssa ja ilman. Impulssiperiaatteen mukaan liikemäärän muutos on yhtä suuri kuin päähän kohdistuvan voiman impulssi: $F\\Delta t = \\Delta p$.\n\nKypärän kova kuori levittää iskun, ja sen alla oleva solumuovi painuu kasaan. Silloin pään pysähtyminen kestää kauemmin, eli $\\Delta t$ kasvaa. Koska $\\Delta p$ pysyy samana, keskimääräinen voima $F = \\tfrac{\\Delta p}{\\Delta t}$ pienenee. Pienempi voima tarkoittaa pienempää hidastuvuutta ja vähemmän vammoja.",
    "practice": "Kertaa impulssi luvussa [*Liikemäärä ja impulssi*](fy4-9.html) ja turvavarusteet luvussa [*Liikenneturvallisuus: jarrutus, turvavyö ja turvatyyny*](fy4-11.html)."

@@ -182,7 +182,7 @@
    "title": "Magneetti kolmessa putkessa",
    "source": "example",
    "source_note": "Keksitty esimerkki: muoviputken aika on laskettu vapaasta pudotuksesta, ja metalliputkien ajat ovat koulukokeiden suuruusluokkaa.",
-   "text": "Fysiikan tunnilla sama $12{,}0\\,\\text{g}$:n neodyymimagneetti pudotettiin kolmeen pystysuoraan putkeen, joiden pituus on $1{,}00\\,\\text{m}$. Putkien halkaisijat ovat samat, eikä magneetti tartu yhteenkään niistä. Putoamisaika luettiin puhelimen hidastetusta videosta.\n\n| Putki | $t\\ (\\text{s})$ |\n|---|---|\n| muovi | $0{,}46$ |\n| alumiini | $3{,}4$ |\n| kupari | $6{,}3$ |\n\nPohdi ensin, miksi metalliputket hidastavat magneettia, vaikka se ei tartu niihin. Vastaa alla kupariputken luvulla. Mallivastauksessa verrataan kaikkia putkia.",
+   "text": "Fysiikan tunnilla sama $12{,}0\\,\\text{g}$:n neodyymimagneetti pudotettiin kolmeen pystysuoraan putkeen, joiden pituus on $1{,}00\\,\\text{m}$. Putkien halkaisijat ovat samat, eikä magneetti tartu yhteenkään niistä. Putoamisaika luettiin puhelimen hidastetusta videosta.\n\n| Putki | $t\\ (\\text{s})$ |\n|---|---|\n| muovi | $0{,}46$ |\n| alumiini | $3{,}4$ |\n| kupari | $6{,}3$ |\n\nPohdi ensin, miksi metalliputket hidastavat magneettia, vaikka se ei tartu niihin. Laske vastaukseksi kupariputken teho. Mallivastauksessa verrataan kaikkia putkia.",
    "question": {
     "type": "numeric",
     "prompt": "Millä teholla magneetin potentiaalienergiaa muuttuu kupariputken sisäenergiaksi? Vastaa milliwatteina.",
@@ -201,7 +201,7 @@
      },
      {
       "value": 34.62,
-      "feedback": "Tämä on alumiiniputken teho. Kysytään kupariputkea, jossa putoamisaika on $6{,}3\\,\\text{s}$."
+      "feedback": "Tämä on alumiiniputken teho. Tehtävässä kysytään kupariputken tehoa. Siinä putoamisaika on $6{,}3\\,\\text{s}$."
      },
      {
       "value": 0.01869,
@@ -276,7 +276,7 @@
    "prompt": "Kuvassa hiukkanen tulee vasemmalta tyhjiökammion magneettikenttään, joka osoittaa paperiin sisään, ja sen rata kaartuu alaspäin. Hiukkanen on protoni, elektroni tai neutroni. Mikä väite on oikein?",
    "choices": [
     {
-     "text": "Hiukkanen on elektroni, koska protoniin voima osoittaisi ylöspäin.",
+     "text": "Hiukkanen on elektroni, koska protoniin kohdistuva voima osoittaisi ylöspäin.",
      "feedback": "Oikein. Oikean käden sääntö antaa oikealle liikkuvaan positiiviseen varaukseen paperiin osoittavassa kentässä voiman ylöspäin. Rata kaartuu alaspäin, joten varaus on negatiivinen. Kertaa tarvittaessa luvussa *Varatun hiukkasen liike sähkö- ja magneettikentässä*.",
      "correct": true
     },
@@ -354,7 +354,7 @@
      "feedback": "Käytit kerrointa $10^{-6}$, joka kuuluu mikrometreille. $1\\,\\text{nm} = 10^{-9}\\,\\text{m}$, joten $292\\,\\text{nm} = 2{,}92 \\cdot 10^{-7}\\,\\text{m}$."
     }
    ],
-   "solution": "**Annettu:** spektrin huipun aallonpituus $\\lambda_\\text{max} = 292\\,\\text{nm}$, Wienin vakio $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$; tähti säteilee likimain kuin musta kappale\n\n**Kysytty:** pintalämpötila $T$ yksikössä $\\text{K}$\n\n**Periaate:** Mustan kappaleen spektrin huippu on sitä lyhyemmällä aallonpituudella, mitä kuumempi kappale on, ja huipun aallonpituus on kääntäen verrannollinen absoluuttiseen lämpötilaan (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*). Tähden pinta säteilee likimain kuin musta kappale.\n\n**Kaava:** $\\lambda_\\text{max} T = b$, joten $T = \\dfrac{b}{\\lambda_\\text{max}}$\n\n**Muunnokset:** $292\\,\\text{nm} = 292 \\cdot 10^{-9}\\,\\text{m} = 2{,}92 \\cdot 10^{-7}\\,\\text{m}$\n\n**Sijoitus:** $T = \\dfrac{2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{2{,}92 \\cdot 10^{-7}\\,\\text{m}} = 9925\\,\\text{K}$\n\n**Vastaus:** $T \\approx 9{,}92 \\cdot 10^3\\,\\text{K}$, kolme merkitsevää numeroa kuten aallonpituus $292\\,\\text{nm}$.\n\n**Järkevyys:** Auringon pintalämpötila on noin $5800\\,\\text{K}$, ja sen huippu on noin $500\\,\\text{nm}$:n kohdalla. Sirius on lähes kaksi kertaa kuumempi, joten huippu on lähes puolet lyhyemmällä aallonpituudella, ultraviolettialueella. Siksi Sirius näyttää sinivalkoiselta."
+   "solution": "**Annettu:** spektrin huipun aallonpituus $\\lambda_\\text{max} = 292\\,\\text{nm}$, Wienin vakio $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$; tähti säteilee likimain kuin musta kappale\n\n**Kysytty:** pintalämpötila $T$ yksikössä $\\text{K}$\n\n**Periaate:** Mustan kappaleen spektrin huippu on sitä lyhyemmällä aallonpituudella, mitä kuumempi kappale on, ja huipun aallonpituus on kääntäen verrannollinen absoluuttiseen lämpötilaan (luku *Sähkömagneettinen säteily ja mustan kappaleen spektri*). Tähden pinta säteilee likimain kuin musta kappale.\n\n**Kaava:** $\\lambda_\\text{max} T = b$, joten $T = \\dfrac{b}{\\lambda_\\text{max}}$\n\n**Muunnokset:** $292\\,\\text{nm} = 292 \\cdot 10^{-9}\\,\\text{m} = 2{,}92 \\cdot 10^{-7}\\,\\text{m}$\n\n**Sijoitus:** $T = \\dfrac{2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{2{,}92 \\cdot 10^{-7}\\,\\text{m}} = 9925\\,\\text{K}$\n\n**Vastaus:** $T \\approx 9{,}92 \\cdot 10^3\\,\\text{K}$, kolme merkitsevää numeroa kuten aallonpituus $292\\,\\text{nm}$.\n\n**Järkevyys:** Auringon pintalämpötila on noin $5800\\,\\text{K}$, ja sen huippu on noin $500\\,\\text{nm}$:n kohdalla. Siriuksen pintalämpötila on lähes kaksinkertainen Auringon pintalämpötilaan verrattuna, joten huippu on lähes puolet lyhyemmällä aallonpituudella, ultraviolettialueella. Siksi Sirius näyttää sinivalkoiselta."
   },
   {
    "id": "ikkuna",
@@ -475,10 +475,10 @@
    "title": "3. Selitä",
    "prompt": "Sähkömagneetin pystysuoran rautasydämen ympärille on pujotettu kevyt alumiinirengas. Kun sähkömagneetin tasavirta kytketään, rengas hyppää ylös ja putoaa takaisin. Kun virta on jo kytkettynä, rengas lepää paikallaan. Jos renkaassa on kapea rako, se ei hyppää lainkaan. Selitä havainnot.",
    "criteria": [
-    "Vastaus toteaa, että kytkettäessä renkaan läpi kulkeva magneettivuo kasvaa nopeasti, joten renkaaseen syntyy induktiojännite ja suljetussa renkaassa induktiovirta.",
-    "Vastaus perustelee Lenzin lailla, että induktiovirran kenttä vastustaa vuon kasvua, joten rengas ja sähkömagneetti hylkivät toisiaan.",
-    "Vastaus selittää, että tasaisella virralla vuo ei muutu, joten induktiovirtaa ja voimaa ei ole.",
-    "Vastaus selittää, että rako katkaisee virran kulkureitin: jännite syntyy, mutta virtaa ja siksi voimaa ei synny."
+    "Totesin, että kytkettäessä renkaan läpi kulkeva magneettivuo kasvaa nopeasti, joten renkaaseen syntyy induktiojännite ja suljetussa renkaassa induktiovirta.",
+    "Perustelin Lenzin lailla, että induktiovirran kenttä vastustaa vuon kasvua, joten rengas ja sähkömagneetti hylkivät toisiaan.",
+    "Selitin, että tasaisella virralla vuo ei muutu, joten induktiovirtaa ja voimaa ei ole.",
+    "Selitin, että rako katkaisee virran kulkureitin: jännite syntyy, mutta virtaa ja siksi voimaa ei synny."
    ],
    "model": "Kun virta kytketään, sähkömagneetin kenttä ja renkaan läpi kulkeva magneettivuo kasvavat nopeasti. Induktiolain mukaan renkaaseen syntyy jännite, ja koska rengas on suljettu johdin, siinä kulkee induktiovirta. Lenzin lain mukaan induktiovirran oma kenttä vastustaa vuon kasvua: renkaan alapuolelle syntyy samanniminen napa kuin sähkömagneetin yläpäässä, ja ne hylkivät toisiaan. Hetken ajan hylkivä voima on renkaan painoa suurempi, ja rengas hyppää. Kun virta on tasainen, vuo ei enää muutu, joten induktiovirtaa ei ole, eikä renkaaseen kohdistu magneettista voimaa. Raolliseen renkaaseen syntyy jännite, mutta virta ei pääse kiertämään, joten voimaa ei synny. Hypyn energia tulee sähkömagneetin virtalähteestä.",
    "practice": "Kertaa Lenzin laki luvussa [*Lenzin laki ja pyörrevirrat*](fy7-6.html) ja induktiolaki luvussa [*Sähkömagneettinen induktio*](fy7-5.html)."

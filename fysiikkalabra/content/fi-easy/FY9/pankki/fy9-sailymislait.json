@@ -318,7 +318,7 @@
         "fy4-8"
       ],
       "nimi": "Putoamisnopeus korkeudesta",
-      "kysymys": "Kivi putoaa levosta $5{,}0\\,\\text{m}$ korkeudelta maahan. Ilmanvastusta ei oteta huomioon. Laske kiven nopeus juuri ennen maahan osumista.",
+      "kysymys": "Kivi putoaa levosta $5{,}0\\,\\text{m}$:n korkeudelta maahan. Ilmanvastusta ei oteta huomioon. Laske kiven nopeus juuri ennen maahan osumista.",
       "answer": 9.905,
       "unit": "m/s",
       "tolerance": 0.01,
@@ -352,7 +352,7 @@
         "fy4-8"
       ],
       "nimi": "Jarruttavan auton energia",
-      "kysymys": "Auto jarruttaa pysähtymään vaakasuoralla tiellä. Mihin auton liike-energia muuttuu? Sisäenergia on aineen pienten hiukkasten energiaa. Kun sisäenergia kasvaa, aine lämpenee.",
+      "kysymys": "Auto jarruttaa vaakasuoralla tiellä, kunnes se pysähtyy. Mihin auton liike-energia muuttuu? Sisäenergia on aineen pienten hiukkasten energiaa. Kun sisäenergia kasvaa, aine lämpenee.",
       "choices": [
         {
           "text": "Potentiaalienergiaksi, koska auto pysähtyy.",
@@ -945,11 +945,11 @@
         "fy3-2"
       ],
       "nimi": "Jarrutusmatka kaksinkertaisella nopeudella",
-      "kysymys": "Auto jarruttaa vakiojarruvoimalla pysähtymään nopeudesta $50\\,\\text{km/h}$ matkalla $10\\,\\text{m}$. Kuinka pitkä on jarrutusmatka samalla jarruvoimalla nopeudesta $100\\,\\text{km/h}$? Vakiojarruvoima tarkoittaa, että voima ei muutu jarrutuksen aikana.",
+      "kysymys": "Auto pysähtyy vakiojarruvoimalla nopeudesta $50\\,\\text{km/h}$ matkalla $10\\,\\text{m}$. Kuinka pitkä on jarrutusmatka samalla jarruvoimalla nopeudesta $100\\,\\text{km/h}$? Vakiojarruvoima tarkoittaa, että voima ei muutu jarrutuksen aikana.",
       "choices": [
         {
           "text": "Noin $20\\,\\text{m}$, koska nopeus on kaksinkertainen.",
-          "feedback": "Matka ei ole suoraan verrannollinen nopeuteen. Työ $Fs$ on yhtä suuri kuin liike-energia $\\tfrac{1}{2}mv^2$. Liike-energia kasvaa nopeuden neliössä."
+          "feedback": "Matka ei ole suoraan verrannollinen nopeuteen. Työ $Fs$ on yhtä suuri kuin liike-energia $\\tfrac{1}{2}mv^2$. Liike-energia on verrannollinen nopeuden neliöön."
         },
         {
           "text": "Noin $40\\,\\text{m}$, koska liike-energia nelinkertaistuu ja $Fs = \\tfrac{1}{2}mv^2$.",
@@ -957,7 +957,7 @@
           "feedback": "Oikein. Kun $F$ on vakio, $s = \\dfrac{mv^2}{2F}$ on verrannollinen nopeuden neliöön. Siksi $2^2 \\cdot 10\\,\\text{m} = 40\\,\\text{m}$."
         },
         {
-          "text": "Noin $80\\,\\text{m}$, koska matka kasvaa nopeuden kuutiossa.",
+          "text": "Noin $80\\,\\text{m}$, koska matka on verrannollinen nopeuden kuutioon.",
           "feedback": "Liike-energiassa nopeus on toisessa potenssissa, ei kolmannessa. Kolmas potenssi on esimerkiksi tuulen tehossa. Matka on nelinkertainen."
         }
       ],

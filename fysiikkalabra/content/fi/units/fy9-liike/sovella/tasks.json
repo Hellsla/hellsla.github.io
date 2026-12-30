@@ -134,7 +134,7 @@
      ],
      "criteria": [
       {
-       "text": "Selittää, että auto on koko kaistan ajan rekkaa hitaampi ($72\\,\\text{km/h} < 81\\,\\text{km/h}$), joten $(t,v)$-kuvaajassa rekan suorakulmion ala kasvaa auton alaa nopeammin, ja perustelee määrällisesti: kiihdytys kestää noin $15{,}4\\,\\text{s}$, auton keskinopeus on $17{,}5\\,\\text{m/s}$, joten rekka kulkee keskimäärin noin $5\\,\\text{m/s}$ nopeammin ja kuroo noin $77\\,\\text{m}$ eli enemmän kuin $40\\,\\text{m}$:n eron.",
+       "text": "Selittää, että auto on koko kaistan ajan rekkaa hitaampi ($72\\,\\text{km/h} < 81\\,\\text{km/h}$), joten $(t,v)$-kuvaajassa rekan suorakulmion ala kasvaa auton alaa nopeammin, ja perustelee määrällisesti: kiihdytys kestää noin $15{,}4\\,\\text{s}$, auton keskinopeus on $17{,}5\\,\\text{m/s}$, joten rekka kulkee keskimäärin noin $5\\,\\text{m/s}$ nopeammin ja kuroo umpeen noin $77\\,\\text{m}$ eli enemmän kuin $40\\,\\text{m}$:n eron.",
        "tag": "concept",
        "points": 2
       },
@@ -257,7 +257,7 @@
      "hints": [
       "Katso b-kohdan yhtälöä. Mikä termi supistui pois, ja miksi se on sama kummallekin pallolle?",
       "Kummallakin pallolla on sama kiihtyvyys. Miten niiden nopeuksien erotus silloin muuttuu ajan kuluessa?",
-      "Ohitushetki riippuu vain alkuvälimatkasta ja alkunopeuksien erotuksesta. Mieti erikseen, muuttuuko ohituskorkeus, kun kumpikin pallo putoaa samassa ajassa vähemmän."
+      "Ohitushetki riippuu vain alkuvälimatkasta ja alkunopeuksien erotuksesta. Mieti erikseen, muuttuuko ohituskorkeus, kun kumpikin pallo putoaa Kuussa samassa ajassa vähemmän kuin Maassa."
      ],
      "criteria": [
       {
@@ -530,7 +530,7 @@
      "points": 5,
      "text": "Arvioi toinen kannanotto laskemalla kuljettajan keskinopeus osuudella.",
      "hints": [
-      "Ajoiko kuljettaja kumpaakin nopeutta yhtä kauan?",
+      "Ajoiko kuljettaja kummallakin nopeudella yhtä kauan?",
       "Keskinopeus on koko siirtymä jaettuna koko ajalla: $v_\\text{ka} = \\dfrac{\\Delta x}{t_1 + t_2}$. Nopeuksien keskiarvo ei ole sama asia.",
       "Laske kummankin osan aika erikseen: $t_1 = \\dfrac{\\Delta x_1}{v_1}$ ja $t_2 = \\dfrac{\\Delta x_2}{v_2}$."
      ],
@@ -558,7 +558,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Kannanotto on väärä: nopeuksien keskiarvo kelpaisi vain, jos kumpaakin nopeutta ajettaisiin yhtä kauan. Kuljettaja ajoi nopeammin pidemmän matkan, ja keskinopeus ylittää rajan."
+       "detail": "Kannanotto on väärä: nopeuksien keskiarvo kelpaisi vain, jos kummallakin nopeudella ajettaisiin yhtä kauan. Kuljettaja ajoi pidemmän matkan suuremmalla nopeudella, ja keskinopeus ylittää rajan."
       }
      ]
     },
@@ -586,7 +586,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Kannanotto ei pidä: lyhyellä osuudella ajanoton epävarmuus on liian suuri suhteessa kulkuaikaan, joten valvontaosuuden on oltava pitkä."
+       "detail": "Kannanotto ei pidä paikkaansa: lyhyellä osuudella ajanoton epävarmuus on liian suuri suhteessa kulkuaikaan, joten valvontaosuuden on oltava pitkä."
       }
      ]
     }
@@ -664,7 +664,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Esimerkiksi reaktioaika ajanoton alussa ja lopussa, kärryn lähtö mahdollisesti tönäisten, ohituskohdan arviointi sivulta katsoen, vain yksi mittaus ilman toistoja."
+       "detail": "Esimerkiksi reaktioaika ajanoton alussa ja lopussa, kärryn mahdollinen tönäisy lähdössä, ohituskohdan arviointi sivulta katsoen, vain yksi mittaus ilman toistoja."
       },
       {
        "key": "conclusion",
@@ -785,7 +785,7 @@
       {
        "key": "conclusion",
        "points": 2,
-       "detail": "Ero taulukkoarvoon on $0{,}93\\,\\text{m/s}^2$, noin yhdeksän kertaa epävarmuus, joten tulos ei sovi taulukkoarvoon. Pisteiden pieni hajonta ei kerro systemaattisesta virheestä."
+       "detail": "Ero taulukkoarvoon on $0{,}93\\,\\text{m/s}^2$, noin yhdeksänkertainen epävarmuuteen verrattuna, joten tulos ei sovi taulukkoarvoon. Pisteiden pieni hajonta ei kerro systemaattisesta virheestä."
       }
      ]
     },
@@ -829,7 +829,7 @@
      "text": "Opiskelijan pari ehdottaa, että kiihtyvyys laskettaisiin vain ensimmäisestä ja viimeisestä pisteestä kaavalla $a = \\dfrac{2\\,\\Delta y}{t^2}$. Arvioi ehdotus.",
      "hints": [
       "Kuinka monta mittauspistettä kumpikin tapa käyttää?",
-      "Mieti, mitä yhden pisteen satunnainen virhe tekee tulokselle kummassakin tavassa ja kummasta tavasta saadaan myös epävarmuus.",
+      "Mieti, miten yhden pisteen satunnainen virhe vaikuttaa tulokseen kummassakin tavassa ja kummasta tavasta saadaan myös epävarmuus.",
       "Kokeile ehdotusta taulukon ensimmäisellä ja viimeisellä pisteellä: $a = \\dfrac{2\\,\\Delta y}{t^2}$. Vertaa tulosta sovituksen tulokseen ja mieti, korjaako kumpikaan tapa mittakaavavirhettä."
      ],
      "criteria": [

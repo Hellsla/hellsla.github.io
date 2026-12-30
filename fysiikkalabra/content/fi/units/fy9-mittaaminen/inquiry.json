@@ -161,7 +161,7 @@
      "feedback": "Mittaukset osoittavat suoran päteväksi vain alueella $0$–$10\\,\\text{N}$. Suuri voima voi venyttää jousen pysyvästi, jolloin riippuvuus ei ole enää suora. Ekstrapoloinnista kerrotaan luvussa *Graafinen esitys ja suoran sovittaminen*."
     },
     {
-     "text": "Suoran jatke on vain arvio, sillä yli $10\\,\\text{N}$:n voimia ei mitattu.",
+     "text": "Suoran jatke on vain arvio, sillä yli $10\\,\\text{N}$:n voimilla ei mitattu.",
      "correct": true,
      "feedback": "Oikein. Ekstrapolointi olettaa, että riippuvuus pysyy samanlaisena mitatun alueen ulkopuolella. Arvio on perusteltu vain, jos tiedetään, että jousi kestää $40\\,\\text{N}$ venymättä pysyvästi. Tästä kerrotaan luvussa *Graafinen esitys ja suoran sovittaminen*."
     },
@@ -170,7 +170,7 @@
      "feedback": "Arvion voi tehdä jatkamalla suoraa, kunhan muistaa sen olevan vain arvio. Ekstrapoloinnin luotettavuus on perusteltava, esimerkiksi tiedolla siitä, missä jousi alkaa venyä pysyvästi. Kertaa luvussa *Graafinen esitys ja suoran sovittaminen*."
     },
     {
-     "text": "Venymä on pienempi, koska jousen kulmakerroin pienenee aina kuorman kasvaessa.",
+     "text": "Venymä on pienempi, koska suoran kulmakerroin pienenee aina kuorman kasvaessa.",
      "feedback": "Mikään mittauksissa ei kerro kulmakertoimen pienenevän. Ylikuormitettu jousi voi päinvastoin venyä enemmän ja pysyvästi. Mitatun alueen ulkopuolella tulos on vain arvio. Kertaa luvussa *Graafinen esitys ja suoran sovittaminen*."
     }
    ]
@@ -197,7 +197,7 @@
     "mistakes": [
      {
       "value": 270,
-      "feedback": "Lukuarvo on oikean suuruinen, mutta merkki puuttuu. Suora laskee vasemmalle, joten se kohtaa vaaka-akselin negatiivisella lämpötilalla: $\\theta_0 = -\\tfrac{b}{k}$."
+      "feedback": "Lukuarvo on oikean suuruinen, mutta merkki puuttuu. Suora laskee vasemmalle päin, joten se leikkaa vaaka-akselin negatiivisessa lämpötilassa: $\\theta_0 = -\\tfrac{b}{k}$."
      },
      {
       "value": -75,
@@ -426,7 +426,7 @@
    "mistakes": [
     {
      "value": 13.0,
-     "feedback": "Jaoit lämpötilan $60\\,{}^\\circ\\text{C}$ kulmakertoimella. Vesi ei ollut alussa $0\\,{}^\\circ\\text{C}$:ista vaan $14\\,{}^\\circ\\text{C}$:ista, joten vakiotermi vähennetään ensin: $t = \\tfrac{\\theta - b}{k}$."
+     "feedback": "Jaoit lämpötilan $60\\,{}^\\circ\\text{C}$ kulmakertoimella. Veden lämpötila ei ollut alussa $0\\,{}^\\circ\\text{C}$ vaan $14\\,{}^\\circ\\text{C}$, joten vakiotermi vähennetään ensin: $t = \\tfrac{\\theta - b}{k}$."
     },
     {
      "value": 16.1,
@@ -503,10 +503,10 @@
    "prompt": "Auton nopeus kasvaa tasaisesti arvosta $0$ arvoon $12\\,\\text{m/s}$ ajassa $6{,}0\\,\\text{s}$, joten $(t, v)$-kuvaaja on suora (keksitty aineisto). Kirjoita koevastaus: kuinka pitkän matkan auto kulkee tänä aikana ja mikä on sen kiihtyvyys? Perustele kuvaajan avulla.",
    "practice": "Kertaa pinta-ala ja kulmakerroin tämän yksikön *Taitopolku*-osasta ja kuvaajat luvusta [*Kiihtyvyys ja tasaisesti kiihtyvä liike*](fy4-2.html).",
    "criteria": [
-    "Vastaus kertoo, että matka on $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala, koska nopeus kertaa aika on matka.",
-    "Vastaus laskee pinta-alan kolmiona $\\tfrac{1}{2} \\cdot 6{,}0\\,\\text{s} \\cdot 12\\,\\text{m/s} = 36\\,\\text{m}$ ja antaa matkan yksikköineen.",
-    "Vastaus kertoo, että kiihtyvyys on suoran kulmakerroin $\\tfrac{\\Delta v}{\\Delta t} = \\tfrac{12\\,\\text{m/s}}{6{,}0\\,\\text{s}} = 2{,}0\\,\\text{m/s}^2$ ja antaa sen yksikön.",
-    "Vastaus sanoo, mistä kuvaajan kohdista luvut luettiin, ennen kuin laskee."
+    "Kerroin, että matka on $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala, koska nopeus kertaa aika on matka.",
+    "Laskin pinta-alan kolmiona $\\tfrac{1}{2} \\cdot 6{,}0\\,\\text{s} \\cdot 12\\,\\text{m/s} = 36\\,\\text{m}$ ja annoin matkan yksikköineen.",
+    "Kerroin, että kiihtyvyys on suoran kulmakerroin $\\tfrac{\\Delta v}{\\Delta t} = \\tfrac{12\\,\\text{m/s}}{6{,}0\\,\\text{s}} = 2{,}0\\,\\text{m/s}^2$ ja annoin sen yksikön.",
+    "Kerroin, mistä kuvaajan kohdista luin luvut, ennen kuin laskin."
    ],
    "model": "Kuvaaja $(t, v)$ on origosta nouseva suora, joten luen siitä kaksi suuretta. Matka on suoran ja vaaka-akselin välisen alueen pinta-ala, koska nopeus kertaa aika on matka. Alue on kolmio, jonka kanta on $6{,}0\\,\\text{s}$ ja korkeus $12\\,\\text{m/s}$: $s = \\tfrac{1}{2} \\cdot 6{,}0\\,\\text{s} \\cdot 12\\,\\text{m/s} = 36\\,\\text{m}$. Kiihtyvyys on suoran kulmakerroin, jonka luen pisteistä $(0;\\ 0)$ ja $(6{,}0\\,\\text{s};\\ 12\\,\\text{m/s})$: $a = \\tfrac{\\Delta v}{\\Delta t} = \\tfrac{12\\,\\text{m/s}}{6{,}0\\,\\text{s}} = 2{,}0\\,\\text{m/s}^2$. Auto kulkee siis $36\\,\\text{m}$ ja kiihtyvyys on $2{,}0\\,\\text{m/s}^2$. Tarkistus: $$\\begin{aligned} s &= \\tfrac{1}{2}at^2 \\\\ &= \\tfrac{1}{2} \\cdot 2{,}0\\,\\text{m/s}^2 \\cdot (6{,}0\\,\\text{s})^2 \\\\ &= 36\\,\\text{m} \\end{aligned}$$"
   },
@@ -520,7 +520,7 @@
    "choices": [
     {
      "text": "Ryhmän A tulos on oikeampi, koska sen tulokset ovat lähempänä toisiaan.",
-     "feedback": "Tiivis ryhmä kertoo hyvästä toistettavuudesta, ei oikeellisuudesta. Ryhmän A keskiarvo $1{,}803\\,\\text{m}$ on $3\\,\\text{mm}$ tarkistusarvosta, mikä on moninkertainen sen hajontaan nähden. Kertaa luvussa *Mittaaminen ja mittauksen luotettavuus*."
+     "feedback": "Tiivis ryhmä kertoo hyvästä toistettavuudesta, ei oikeellisuudesta. Ryhmän A keskiarvo $1{,}803\\,\\text{m}$ on $3\\,\\text{mm}$:n päässä tarkistusarvosta, mikä on moninkertainen sen hajontaan nähden. Kertaa luvussa *Mittaaminen ja mittauksen luotettavuus*."
     },
     {
      "text": "Ryhmän A mittaus on toistettava, mutta siinä on systemaattinen virhe.",
@@ -562,7 +562,7 @@
      "feedback": "Lukuarvo on oikein yksikössä $\\text{g/cm}^3$. Muunna se yksikköön $\\text{kg/m}^3$ kertomalla tuhannella."
     }
    ],
-   "solution": "**Annettu:** sovitetun suoran kulmakerroin $k = 0{,}920\\,\\tfrac{\\text{g}}{\\text{cm}^3}$, jyrkimmän suoran $k_\\text{max} = 0{,}948\\,\\tfrac{\\text{g}}{\\text{cm}^3}$ ja loivimman $k_\\text{min} = 0{,}892\\,\\tfrac{\\text{g}}{\\text{cm}^3}$\n\n**Kysytty:** tiheyden epävarmuus $\\Delta\\rho$ yksikössä $\\text{kg/m}^3$\n\n**Periaate:** $(V, m)$-suoran kulmakerroin on tiheys. Jyrkin ja loivin suora, jotka vielä kulkevat epävarmuusjanojen kautta, rajaavat kulmakertoimen arvioidun vaihteluvälin, ja epävarmuudeksi otetaan sen puolikas.\n\n**Kaava:** $\\Delta\\rho = \\dfrac{k_\\text{max} - k_\\text{min}}{2}$\n\n**Muunnokset:** $1\\,\\tfrac{\\text{g}}{\\text{cm}^3} = \\dfrac{10^{-3}\\,\\text{kg}}{10^{-6}\\,\\text{m}^3} = 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3}$\n\n**Sijoitus:** $\\Delta\\rho = \\dfrac{0{,}948\\,\\tfrac{\\text{g}}{\\text{cm}^3} - 0{,}892\\,\\tfrac{\\text{g}}{\\text{cm}^3}}{2} = 0{,}028\\,\\tfrac{\\text{g}}{\\text{cm}^3} = 0{,}028 \\cdot 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} = 28\\,\\tfrac{\\text{kg}}{\\text{m}^3}$\n\n**Vastaus:** $\\Delta\\rho \\approx 30\\,\\text{kg/m}^3$, kun epävarmuus pyöristetään yhteen merkitsevään numeroon ($28\\,\\text{kg/m}^3$ ennen pyöristystä). Tulos ilmoitetaan muodossa $\\rho = (920 \\pm 30)\\,\\text{kg/m}^3$.\n\n**Järkevyys:** Suhteellinen epävarmuus on $28 : 920 \\approx 3\\,\\%$, mikä on tavallinen koulumittaukselle. Sovitetun suoran kulmakerroin on lähes jyrkimmän ja loivimman puolivälissä, kuten yleensä."
+   "solution": "**Annettu:** sovitetun suoran kulmakerroin $k = 0{,}920\\,\\tfrac{\\text{g}}{\\text{cm}^3}$, jyrkimmän suoran $k_\\text{max} = 0{,}948\\,\\tfrac{\\text{g}}{\\text{cm}^3}$ ja loivimman $k_\\text{min} = 0{,}892\\,\\tfrac{\\text{g}}{\\text{cm}^3}$\n\n**Kysytty:** tiheyden epävarmuus $\\Delta\\rho$ yksikössä $\\text{kg/m}^3$\n\n**Periaate:** $(V, m)$-suoran kulmakerroin on tiheys. Jyrkin ja loivin suora, jotka vielä kulkevat epävarmuusjanojen kautta, rajaavat kulmakertoimen arvioidun vaihteluvälin, ja epävarmuudeksi otetaan sen puolikas.\n\n**Kaava:** $\\Delta\\rho = \\dfrac{k_\\text{max} - k_\\text{min}}{2}$\n\n**Muunnokset:** $1\\,\\tfrac{\\text{g}}{\\text{cm}^3} = \\dfrac{10^{-3}\\,\\text{kg}}{10^{-6}\\,\\text{m}^3} = 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3}$\n\n**Sijoitus:** $\\Delta\\rho = \\dfrac{0{,}948\\,\\tfrac{\\text{g}}{\\text{cm}^3} - 0{,}892\\,\\tfrac{\\text{g}}{\\text{cm}^3}}{2} = 0{,}028\\,\\tfrac{\\text{g}}{\\text{cm}^3} = 0{,}028 \\cdot 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} = 28\\,\\tfrac{\\text{kg}}{\\text{m}^3}$\n\n**Vastaus:** $\\Delta\\rho \\approx 30\\,\\text{kg/m}^3$, kun epävarmuus pyöristetään yhteen merkitsevään numeroon ($28\\,\\text{kg/m}^3$ ennen pyöristystä). Tulos ilmoitetaan muodossa $\\rho = (920 \\pm 30)\\,\\text{kg/m}^3$.\n\n**Järkevyys:** Suhteellinen epävarmuus on $28 : 920 \\approx 3\\,\\%$, mikä on tavallinen koulumittaukselle. Sovitetun suoran kulmakerroin on jyrkimmän ja loivimman kulmakertoimen puolivälissä."
   },
   {
    "id": "tarkista-3",
@@ -572,10 +572,10 @@
    "prompt": "Palaa tunnin alun tehtävään. Selitä, miksi nesteen tiheys kannattaa määrittää $(V, m)$-kuvaajan kulmakertoimesta eikä laskemalla jokaiselta riviltä suhdetta $m : V$, kun vaaka punnitsee mittalasin ja nesteen yhdessä.",
    "practice": "Kertaa astian massa vakiotermina luvussa [*Tiheys*](fy1-7.html) ja kulmakertoimen lukeminen luvussa [*Graafinen esitys ja suoran sovittaminen*](fy1-4.html).",
    "criteria": [
-    "Vastaus kertoo, että punnittuun massaan sisältyy mittalasin massa, joten suhde $m : V$ on liian suuri ja muuttuu tilavuuden mukana.",
-    "Vastaus kertoo, että kulmakerroin $\\tfrac{\\Delta m}{\\Delta V}$ syntyy vain nesteen massan muutoksesta, joten mittalasin massa supistuu pois.",
-    "Vastaus kertoo, että suoran vakiotermi on tyhjän mittalasin massa.",
-    "Vastaus kertoo, että suora sovitetaan kaikkiin pisteisiin, joten yksittäisten pisteiden satunnaisvirheet vaikuttavat tulokseen vähemmän."
+    "Kerroin, että punnittuun massaan sisältyy mittalasin massa, joten suhde $m : V$ on liian suuri ja muuttuu tilavuuden mukana.",
+    "Kerroin, että kulmakerroin $\\tfrac{\\Delta m}{\\Delta V}$ syntyy vain nesteen massan muutoksesta, joten mittalasin massa supistuu pois.",
+    "Kerroin, että suoran vakiotermi on tyhjän mittalasin massa.",
+    "Kerroin, että suora sovitetaan kaikkiin pisteisiin, joten yksittäisten pisteiden satunnaisvirheet vaikuttavat tulokseen vähemmän."
    ],
    "model": "Vaaka punnitsee mittalasin ja nesteen yhdessä: $m = \\rho V + m_0$, missä $m_0$ on mittalasin massa. Suhde $m : V = \\rho + \\tfrac{m_0}{V}$ on siksi aina tiheyttä suurempi, ja se pienenee, kun nestettä lisätään, joten Ainon keskiarvo on väärin. Kun nestettä lisätään, mittalasin massa pysyy samana, joten massan muutos johtuu vain nesteestä: kulmakerroin $\\tfrac{\\Delta m}{\\Delta V}$ on nesteen tiheys, ja $m_0$ supistuu pois. Suoran vakiotermi kertoo tyhjän mittalasin massan. Lisäksi suora sovitetaan kaikkiin pisteisiin, joten yhden pisteen satunnaisvirhe vaikuttaa tulokseen vähemmän kuin yhdestä rivistä lasketussa arvossa. Eetun tapa antaa siis tiheyden."
   },

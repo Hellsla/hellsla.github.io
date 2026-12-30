@@ -20,11 +20,11 @@
       "mistakes": [
         {
           "value": 25,
-          "feedback": "Se on celsiusluku. Kelvineihin pääsee lisäämällä $273{,}15$."
+          "feedback": "Se on celsiusluku. Lämpötila kelvineinä saadaan, kun celsiuslukuun lisätään $273{,}15$."
         },
         {
           "value": -248.15,
-          "feedback": "Vähensit $273{,}15$. Celsiusluvusta kelvineihin lisätään."
+          "feedback": "Vähensit $273{,}15$. Kun celsiusasteet muutetaan kelvineiksi, luku lisätään."
         }
       ],
       "ratkaisu": [
@@ -53,7 +53,7 @@
       "mistakes": [
         {
           "value": 350.15,
-          "feedback": "Lisäsit $273{,}15$. Kelvineista celsiusasteisiin vähennetään."
+          "feedback": "Lisäsit $273{,}15$. Kun kelvinit muutetaan celsiusasteiksi, luku vähennetään."
         },
         {
           "value": 196.1,
@@ -206,7 +206,7 @@
       "ratkaisu": [
         "**Kuvaajan lukeminen:** veden $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$ ja kuparin $c = 385\\,\\text{J/(kg}\\cdot\\text{K)}$.",
         "**Periaate:** $\\Delta T = \\dfrac{Q}{cm}$. Kun $Q$ ja $m$ ovat samat, pienempi $c$ antaa suuremman lämpötilan muutoksen.",
-        "**Päätelmä:** Kuparin $c$ on noin $11$ kertaa pienempi, joten kupari lämpenee noin $11$ kertaa enemmän."
+        "**Päätelmä:** Veden $c$ on noin $11$-kertainen kuparin arvoon verrattuna, joten kupari lämpenee noin $11$ kertaa niin paljon kuin vesi."
       ]
     },
     {
@@ -257,7 +257,7 @@
       ],
       "figure": "fy3-7/melting-curve",
       "nimi": "Sulamiseen kuluva energia",
-      "kysymys": "Kuvassa on $0{,}60\\,\\text{kg}$ jäätä lämmitettäessä jään lämpötila siirretyn energian funktiona. Kuinka paljon energiaa siirtyy sen aikana, kun lämpötila pysyy vakiona $0\\,{}^\\circ\\text{C}$:ssa? Vastaa kilojouleina.",
+      "kysymys": "Kuvassa on jään lämpötila siirretyn energian funktiona, kun $0{,}60\\,\\text{kg}$ jäätä lämmitetään. Kuinka paljon energiaa siirtyy sen aikana, kun lämpötila pysyy vakiona $0\\,{}^\\circ\\text{C}$:ssa? Vastaa kilojouleina.",
       "answer": 200,
       "unit": "kJ",
       "tolerance": 0.02,
@@ -273,7 +273,7 @@
       ],
       "ratkaisu": [
         "**Kuvaajan lukeminen:** vaakasuora osa alkaa kohdasta $20\\,\\text{kJ}$ ja päättyy kohtaan $220\\,\\text{kJ}$.",
-        "**Periaate:** Energia on siirtynyt vaakasuoran osan aikana yhtä paljon kuin on vaakasuoran osan pituus akselilla.",
+        "**Periaate:** Vaakasuoran osan aikana siirtynyt energia on yhtä suuri kuin osan pituus energia-akselilla.",
         "**Sijoitus:** $Q = 220\\,\\text{kJ} - 20\\,\\text{kJ} = 200\\,\\text{kJ}$.",
         "**Järkevyys:** Sulaminen vie paljon enemmän energiaa kuin jään lämmittäminen ($20\\,\\text{kJ}$), mikä sopii siihen, että vaakasuora osa on kuvaajan pisin."
       ]
@@ -301,7 +301,7 @@
         },
         {
           "text": "Se kasvattaa jään hiukkasten liike-energiaa, mutta lämpömittari ei näytä sitä.",
-          "feedback": "Jos liike-energia kasvaisi, lämpötila nousisi. Lämpötila mittaa juuri liike-energiaa."
+          "feedback": "Jos liike-energia kasvaisi, lämpötila nousisi. Lämpötila kuvaa juuri liike-energiaa."
         },
         {
           "text": "Se kasvattaa hiukkasten välistä vuorovaikutusenergiaa, kun jää sulaa.",
@@ -337,7 +337,7 @@
         },
         {
           "value": 0.0015,
-          "feedback": "Jaoit massan sulamislämmöllä. Lämpömäärä on $Q = sm$, tulo."
+          "feedback": "Jaoit massan sulamislämmöllä. Lämpömäärä on tulo $Q = sm$."
         }
       ],
       "ratkaisu": [
@@ -531,7 +531,7 @@
       ],
       "figure": "fy3-12/opt-rad",
       "nimi": "Tulen lämpö kasvoilla",
-      "kysymys": "Kuvassa kolme suoraa nuolta kulkee tulesta kasvoille. Millä tavalla kasvot saavat lämpöä, vaikka tulen ja kasvojen välissä on vain ohutta ilmaa?",
+      "kysymys": "Kuvassa kolme suoraa nuolta kulkee tulesta kasvoille. Millä tavalla kasvot saavat lämpöä, vaikka tulen ja kasvojen välissä on vain ilmaa?",
       "choices": [
         {
           "text": "Johtumalla ilman hiukkasten ketjussa.",
@@ -639,7 +639,7 @@
       "mistakes": [
         {
           "value": 250.9,
-          "feedback": "Käytit lämpötilan muutoksen sijasta lopputulosta $100\\,{}^\\circ\\text{C}$. Muutos on $100 - 12 = 88\\,\\text{K}$."
+          "feedback": "Käytit lämpötilan muutoksen sijasta loppulämpötilaa $100\\,{}^\\circ\\text{C}$. Muutos on $100 - 12 = 88\\,\\text{K}$."
         },
         {
           "value": 883238400.0,
@@ -734,7 +734,7 @@
       ],
       "figure": "fy3-14/energy-bars",
       "nimi": "Kuinka paljon jäätä sulaa",
-      "kysymys": "Kuvassa on veden luovuttama lämpö jäähtyessään $0\\,{}^\\circ\\text{C}$:een ja jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:een tarvittava lämpö. Loppu veden luovuttamasta lämmöstä sulattaa jäätä. Kuinka monta grammaa jäätä sulaa? $s = 333\\,\\text{kJ/kg}$.",
+      "kysymys": "Kuvassa on lämpö, jonka vesi luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:een, ja lämpö, joka tarvitaan jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:een. Loppu veden luovuttamasta lämmöstä sulattaa jäätä. Kuinka monta grammaa jäätä sulaa? $s = 333\\,\\text{kJ/kg}$.",
       "answer": 60.06,
       "unit": "g",
       "tolerance": 0.03,
@@ -823,7 +823,7 @@
         "**Periaate:** Eristetyssä astiassa $Q_\\text{luovutettu} = Q_\\text{vastaanotettu}$. Kuuma vesi luovuttaa $cm_1(T_1 - T)$ ja kylmä vesi vastaanottaa $cm_2(T - T_2)$.",
         "**Ratkaisu symbolisesti:** $cm_1(T_1 - T) = cm_2(T - T_2)$. Veden $c$ supistuu pois, ja $T = \\dfrac{m_1T_1 + m_2T_2}{m_1 + m_2}$.",
         "**Sijoitus:** $T = \\dfrac{0{,}20 \\cdot 60 + 0{,}30 \\cdot 20}{0{,}20 + 0{,}30}\\,{}^\\circ\\text{C} = 36\\,{}^\\circ\\text{C}$.",
-        "**Järkevyys:** Lämpötila on alku lämpötilojen välissä ja lähempänä kylmän veden lämpötilaa, koska kylmää vettä on enemmän."
+        "**Järkevyys:** Lämpötila on alkulämpötilojen välissä ja lähempänä kylmän veden lämpötilaa, koska kylmää vettä on enemmän."
       ]
     },
     {
@@ -859,7 +859,7 @@
         "**Periaate:** Eristetyssä astiassa $Q_\\text{luovutettu} = Q_\\text{vastaanotettu}$: alumiini luovuttaa $c_\\text{Al}m_\\text{Al}(T_\\text{Al} - T)$ ja vesi vastaanottaa $c_\\text{v}m_\\text{v}(T - T_\\text{v})$. Kumpikaan ei muuta olomuotoaan.",
         "**Ratkaisu symbolisesti:** $T = \\dfrac{c_\\text{Al}m_\\text{Al}T_\\text{Al} + c_\\text{v}m_\\text{v}T_\\text{v}}{c_\\text{Al}m_\\text{Al} + c_\\text{v}m_\\text{v}}$.",
         "**Sijoitus:** $T = \\dfrac{896 \\cdot 0{,}10 \\cdot 80 + 4182 \\cdot 0{,}50 \\cdot 20}{896 \\cdot 0{,}10 + 4182 \\cdot 0{,}50}\\,{}^\\circ\\text{C} = 22{,}5\\,{}^\\circ\\text{C} \\approx 22\\,{}^\\circ\\text{C}$.",
-        "**Järkevyys:** Vettä on viisi kertaa enemmän ja sen $c$ on suurempi, joten lopputilan lämpötila on vain vähän veden alkulämpötilan yläpuolella."
+        "**Järkevyys:** Vettä on viisi kertaa niin paljon kuin alumiinia, ja sen $c$ on suurempi, joten lopputilan lämpötila on vain vähän veden alkulämpötilan yläpuolella."
       ]
     },
     {
@@ -876,7 +876,7 @@
       ],
       "figure": "fy3-8/length-graph",
       "nimi": "Lämpötilakerroin kuvaajasta",
-      "kysymys": "Kuvassa metallipalkin pituuden muutos on lämpötilan funktiona. Palkin alkuperäinen pituus on $2{,}5\\,\\text{m}$. Laske palkin materiaalin pituuden lämpötilakerroin $\\alpha$ kuvaajan päätepisteistä.",
+      "kysymys": "Kuvassa on metallipalkin pituuden muutos lämpötilan funktiona. Palkin alkuperäinen pituus on $2{,}5\\,\\text{m}$. Laske palkin materiaalin pituuden lämpötilakerroin $\\alpha$ kuvaajan päätepisteistä.",
       "answer": 2.4e-05,
       "unit": "1/K",
       "tolerance": 0.03,
@@ -917,7 +917,7 @@
       "mistakes": [
         {
           "value": 63.0,
-          "feedback": "Käytit lämpötilaeroon vain sisälämpötilaa. Ulkolämpötila on $-9\\,{}^\\circ\\text{C}$, joten ero on $21 - (-9) = 30\\,\\text{K}$."
+          "feedback": "Käytit lämpötilaerona pelkkää sisälämpötilaa. Ulkolämpötila on $-9\\,{}^\\circ\\text{C}$, joten ero on $21 - (-9) = 30\\,\\text{K}$."
         },
         {
           "value": 36.0,
@@ -963,7 +963,7 @@
         "**Annettu ja kysytty:** $m = 0{,}050\\,\\text{kg}$, $\\Delta T = 100 - 20 = 80\\,\\text{K}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$, $r = 2260\\,\\text{kJ/kg}$; kysytään $Q$.",
         "**Periaate:** Prosessissa on kaksi vaihetta: lämpeneminen $Q_1 = cm\\Delta T$ ja höyrystyminen $Q_2 = rm$. Kokonaislämpö on $Q = Q_1 + Q_2$.",
         "**Sijoitus:** $Q_1 = 4182 \\cdot 0{,}050 \\cdot 80\\,\\text{J} = 16{,}73\\,\\text{kJ}$ ja $Q_2 = 2260 \\cdot 0{,}050\\,\\text{kJ} = 113\\,\\text{kJ}$. Yhteensä $Q = 129{,}7\\,\\text{kJ} \\approx 130\\,\\text{kJ}$.",
-        "**Järkevyys:** Höyrystyminen vie suurimman osan energiasta. Siksi löylyvesi sitoo kiviltä paljon energiaa ja kivet jäähtyvät nopeasti."
+        "**Järkevyys:** Höyrystyminen vie suurimman osan energiasta. Siksi löylyvesi ottaa kivistä paljon energiaa ja kivet jäähtyvät nopeasti."
       ]
     }
   ]

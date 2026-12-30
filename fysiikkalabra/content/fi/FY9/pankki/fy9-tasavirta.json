@@ -71,9 +71,9 @@
     }
    ],
    "ratkaisu": [
-    "**Annettu:** Kuvassa lamppu ja suljettu kytkin ovat plusnavasta lähtevässä johdossa, ja johto palaa takaisin plusnapaan. Miinusnapa päättyy tyhjään.",
+    "**Annettu:** Kuvassa lamppu ja suljettu kytkin ovat plusnavasta lähtevässä johdossa, ja johto palaa takaisin plusnapaan. Miinusnapaa ei ole kytketty mihinkään.",
     "**Periaate:** Virta kulkee vain suljetussa silmukassa, joka kulkee pariston plusnavasta komponenttien kautta miinusnapaan.",
-    "**Päätelmä:** Silmukka ei kulje miinusnavan kautta, joten pariston yli ei synny virtapiiriä. Virhe on irti oleva miinusnapa."
+    "**Päätelmä:** Silmukka ei kulje miinusnavan kautta, joten suljettua virtapiiriä ei synny. Virhe on irti oleva miinusnapa."
    ]
   },
   {
@@ -205,7 +205,7 @@
     {
      "text": "Resistanssi kasvaa virran kasvaessa: noin $6{,}7\\,\\Omega$ jännitteellä $1{,}0\\,\\text{V}$ ja $12\\,\\Omega$ jännitteellä $3{,}0\\,\\text{V}$.",
      "correct": true,
-     "feedback": "Oikein. Käyrältä $I = 0{,}15\\,\\text{A}$ kohdassa $U = 1{,}0\\,\\text{V}$ ja $I = 0{,}25\\,\\text{A}$ kohdassa $3{,}0\\,\\text{V}$. Suuremmalla virralla lanka kuumenee ja sen resistanssi kasvaa."
+     "feedback": "Oikein. Käyrältä luetaan $I = 0{,}15\\,\\text{A}$ kohdassa $U = 1{,}0\\,\\text{V}$ ja $I = 0{,}25\\,\\text{A}$ kohdassa $3{,}0\\,\\text{V}$. Suuremmalla virralla lanka kuumenee ja sen resistanssi kasvaa."
     },
     {
      "text": "Resistanssi pienenee virran kasvaessa, koska virta kasvaa nopeammin kuin jännite.",
@@ -271,15 +271,15 @@
    ],
    "figure": "fy6-2/multimeter-task",
    "nimi": "Mittausalueen valinta",
-   "kysymys": "Yleismittarin valitsin on $20\\,\\text{V}$ alueella ja näyttö näyttää jännitteen $1{,}37\\,\\text{V}$. Mitä kannattaa tehdä, jos haluat tarkemman tuloksen?",
+   "kysymys": "Yleismittarin valitsin on $20\\,\\text{V}$:n alueella ja näyttö näyttää jännitteen $1{,}37\\,\\text{V}$. Mitä kannattaa tehdä, jos haluat tarkemman tuloksen?",
    "choices": [
     {
-     "text": "Siirtää valitsin $2\\,\\text{V}$ alueelle: lukema mahtuu alueelle ja näyttö antaa yhden numeron enemmän.",
+     "text": "Siirtää valitsin $2\\,\\text{V}$:n alueelle: lukema mahtuu alueelle ja näyttö antaa yhden numeron enemmän.",
      "correct": true,
      "feedback": "Oikein. Kun lukema mahtuu pienemmälle alueelle, resoluutio paranee ja virheraja pienenee. Pienin alue, jolle lukema mahtuu, on paras."
     },
     {
-     "text": "Siirtää valitsin $200\\,\\text{mA}$ alueelle, koska se on pienin alue.",
+     "text": "Siirtää valitsin $200\\,\\text{mA}$:n alueelle, koska se on pienin alue.",
      "feedback": "Alue $200\\,\\text{mA}$ on virran mittausalue. Jännitettä mitataan jännitealueilla, ja virta-alueella mittaus voi rikkoa mittarin tai sulakkeen."
     },
     {
@@ -443,7 +443,7 @@
    "ratkaisu": [
     "**Annettu:** Kaksi kodin laitetta samassa pistorasiassa. Kysytään, miksi ne kytketään rinnan.",
     "**Periaate:** Rinnankytkennässä jokaisen haaran yli on sama jännite kuin lähteellä, ja haarat toimivat toisistaan riippumatta. Sarjassa jännite jakautuisi laitteiden kesken.",
-    "**Päätelmä:** Rinnankytkennässä kumpikin laite saa verkkojännitteen ja toimii omalla teholla, vaikka toinen sammutetaan."
+    "**Päätelmä:** Rinnankytkennässä kumpikin laite saa verkkojännitteen ja toimii omalla tehollaan, vaikka toinen sammutetaan."
    ]
   },
   {
@@ -504,12 +504,12 @@
      "feedback": "Oikein. Sarjassa virta on sama, joten teho on suoraan verrannollinen resistanssiin. Lampun B teho on nelinkertainen lampun A tehoon verrattuna."
     },
     {
-     "text": "Kummatkin saavat saman tehon, koska niiden läpi kulkee sama virta.",
+     "text": "Kumpikin saa yhtä suuren tehon, koska niiden läpi kulkee sama virta.",
      "feedback": "Sama virta ei tarkoita samaa tehoa. Teho $P = RI^2$ riippuu myös resistanssista, ja lampun B resistanssi on suurempi."
     },
     {
      "text": "Lamppu A, koska pienempi resistanssi tarkoittaa suurempaa tehoa.",
-     "feedback": "Pienempi resistanssi antaa suuremman tehon silloin, kun jännite on sama, esimerkiksi rinnankytkennässä, jossa jännite on sama ($P = U^2/R$). Sarjassa virta on sama."
+     "feedback": "Pienempi resistanssi antaa suuremman tehon silloin, kun jännite on sama, esimerkiksi rinnankytkennässä ($P = U^2/R$). Sarjassa virta on sama."
     }
    ],
    "ratkaisu": [
@@ -543,7 +543,7 @@
     },
     {
      "value": 2.0,
-     "feedback": "Vastasit vain tehon $2{,}0\\,\\text{kW}$. Teho kertoo, kuinka nopeasti energiaa muuttuu. Energia saadaan kertomalla teho ajalla."
+     "feedback": "Annoit vastaukseksi vain tehon $2{,}0\\,\\text{kW}$. Teho kertoo, kuinka nopeasti energiaa muuttuu. Energia saadaan kertomalla teho ajalla."
     }
    ],
    "ratkaisu": [
@@ -579,7 +579,7 @@
     },
     {
      "text": "Teho, koska $\\text{mAh}$ kertoo, kuinka nopeasti akku tyhjenee.",
-     "feedback": "Teho ilmoitetaan watteina. $\\text{mAh}$ sisältää ajan tulona, ei jakajana, joten se ei ole nopeutta kuvaava suure."
+     "feedback": "Teho ilmoitetaan watteina. Yksikössä $\\text{mAh}$ aika on kertojana, ei jakajana, joten se ei ole nopeutta kuvaava suure."
     },
     {
      "text": "Virta, koska yksikössä on ampeeri.",
@@ -678,7 +678,7 @@
    ],
    "figure": "fy6-4/task-mixed",
    "nimi": "Sarja- ja rinnankytkentä yhdessä",
-   "kysymys": "Kuvassa $12\\,\\text{V}$:n paristoon on kytketty vastus $R_1 = 40\\,\\Omega$ ja sen kanssa sarjaan rinnan vastukset $R_2 = 60\\,\\Omega$ ja $R_3 = 120\\,\\Omega$. Laske paristosta kulkeva virta.",
+   "kysymys": "Kuvassa $12\\,\\text{V}$:n paristoon on kytketty vastus $R_1 = 40\\,\\Omega$ ja sen kanssa sarjaan rinnankytketyt vastukset $R_2 = 60\\,\\Omega$ ja $R_3 = 120\\,\\Omega$. Laske paristosta kulkeva virta.",
    "answer": 0.15,
    "unit": "A",
    "tolerance": 0.02,
@@ -696,7 +696,7 @@
     "**Kuvasta:** $U = 12\\,\\text{V}$, $R_1 = 40\\,\\Omega$ on sarjassa ryhmän kanssa, jossa $R_2 = 60\\,\\Omega$ ja $R_3 = 120\\,\\Omega$ ovat rinnan. Kysytään pariston virta $I$.",
     "**Periaate ja ratkaisu symbolisesti:** Rinnankytkentä korvataan yhdellä vastuksella $R_{23} = \\dfrac{R_2 R_3}{R_2 + R_3}$. Se on sarjassa vastuksen $R_1$ kanssa, joten $R_\\text{kok} = R_1 + R_{23}$. Ohmin lain mukaan $I = \\dfrac{U}{R_\\text{kok}}$.",
     "**Sijoitus:** $R_{23} = \\dfrac{60\\,\\Omega \\cdot 120\\,\\Omega}{60\\,\\Omega + 120\\,\\Omega} = 40\\,\\Omega$ ja $R_\\text{kok} = 40\\,\\Omega + 40\\,\\Omega = 80\\,\\Omega$. Siis $I = \\dfrac{12\\,\\text{V}}{80\\,\\Omega} = 0{,}15\\,\\text{A}$.",
-    "**Järkevyys:** Vastukseen $R_1$ tulee jännite $0{,}15\\,\\text{A} \\cdot 40\\,\\Omega = 6{,}0\\,\\text{V}$ ja rinnakkaisryhmään loput $6{,}0\\,\\text{V}$. Jännitteet summautuvat lähteen $12\\,\\text{V}$:ksi."
+    "**Järkevyys:** Vastuksen $R_1$ yli on jännite $0{,}15\\,\\text{A} \\cdot 40\\,\\Omega = 6{,}0\\,\\text{V}$ ja rinnakkaisryhmän yli loput $6{,}0\\,\\text{V}$. Jännitteet summautuvat lähteen $12\\,\\text{V}$:ksi."
    ]
   },
   {
@@ -830,7 +830,7 @@
     },
     {
      "value": 2.5,
-     "feedback": "Vastasit ohjelman energian $2{,}5\\,\\text{kWh}$ etkä kertonut sitä hinnalla. Kysytty on hinta euroina."
+     "feedback": "Annoit vastaukseksi ohjelman energian $2{,}5\\,\\text{kWh}$ etkä kertonut sitä hinnalla. Kysytty on hinta euroina."
     }
    ],
    "ratkaisu": [
@@ -901,7 +901,7 @@
     },
     {
      "value": 5.5,
-     "feedback": "Vastasit varauksen $5{,}5\\,\\text{Ah}$ etkä kertonut sitä jännitteellä. Energia on varaus kerrottuna jännitteellä, $W = UQ$."
+     "feedback": "Annoit vastaukseksi varauksen $5{,}5\\,\\text{Ah}$ etkä kertonut sitä jännitteellä. Energia on varaus kerrottuna jännitteellä, $W = UQ$."
     }
    ],
    "ratkaisu": [
@@ -1018,11 +1018,11 @@
     },
     {
      "text": "$I = \\dfrac{U_\\text{lat}}{R + R_\\text{s}}$",
-     "feedback": "Tämä unohtaa akun lähdejännitteen. Ladattava akku on piirissä jännitelähde, joka vastustaa latausta, joten sen jännite $E$ on otettava huomioon."
+     "feedback": "Tästä lausekkeesta puuttuu akun lähdejännite. Ladattava akku on piirissä jännitelähde, joka vastustaa latausta, joten sen jännite $E$ on otettava huomioon."
     },
     {
      "text": "$I = \\dfrac{U_\\text{lat} - E}{R}$",
-     "feedback": "Tämä unohtaa akun sisäisen resistanssin $R_\\text{s}$. Virta kulkee myös sen läpi, joten nimittäjässä on $R + R_\\text{s}$."
+     "feedback": "Tästä lausekkeesta puuttuu akun sisäinen resistanssi $R_\\text{s}$. Virta kulkee myös sen läpi, joten nimittäjässä on $R + R_\\text{s}$."
     }
    ],
    "ratkaisu": [
