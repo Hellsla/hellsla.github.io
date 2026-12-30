@@ -11,12 +11,21 @@ local server; pages built in the session (`preview/`). A simulated phone, not a 
 
 | Page | First paint (s) | Page usable, DOMContentLoaded (s) | Load event (s) | Sim ready after jumping to it at once (s) | kB transferred |
 |---|---|---|---|---|---|
-| fy1-4 | 2.66 → 2.26 | 6.93 → 4.91 | 8.08 → 5.14 | 8.0 → 8.3 | 803 → 810 |
-| fy4-14 | 2.60 → 2.57 | 6.75 → 4.85 | 7.20 → 4.99 | 8.2 → 10.1 | 915 → 917 |
-| fy6-12 | 2.66 → 2.38 | 6.76 → 5.71 | 7.34 → 5.82 | 7.8 → 8.4 | 815 → 817 |
+| fy1-4 | 2.64 → 2.16 | 6.24 → 4.47 | 7.14 → 4.68 | 7.4 → 7.1 | 803 → 810 |
+| fy4-14 | 2.58 → 2.53 | 6.56 → 4.57 | 6.95 → 4.68 | 8.1 → 7.6 | 915 → 917 |
+| fy6-12 | 2.58 → 2.34 | 6.40 → 4.52 | 6.83 → 4.63 | 7.3 → 7.4 | 815 → 817 |
 
-- The page is usable sooner. A reader who stays gets the simulation in the background: scrolling to it 2 s after the load
-  event it was ready in about 0.2 s, as before.
-- A reader who jumps straight to the simulation waits 0.3–1.9 s longer than before.
+- Before and after were measured one after the other on the final code. The page is usable about 2 s sooner.
+- The time to a working simulation after jumping straight to it is about the same (-0.5 to +0.1 s). An earlier series,
+  before the height was reserved, gave 0.3–1.9 s slower, so read this as "no clear change", not as a gain.
+- A reader who stays gets the simulation in the background: scrolling to it 2 s after the load event it was ready in about
+  0.2 s, as before.
 - Total bytes do not change: the files still load, only later. Loading on approach only (no idle load) was also measured:
   about 270 kB less until the simulation is needed, but 2.8–4.2 s wait when it is; not chosen.
+
+## Layout, deep link, keyboard, failed load
+- The simulation's place is reserved before it loads (`scripts/sim_heights.json`, measured by `scripts/sim_heights.py` at
+  phone and laptop width; 97 simulations). The simulation card was as tall at DOMContentLoaded as after loading on fy1-4,
+  fy4-14 and fy6-12, and opening the pages with `#sim` or `#tutki` gave no layout shift (CLS 0).
+- If a file fails to load, the reserved space is released and the existing message about the simulation not starting is
+  shown. `scripts/test_sim_load.py` covers this and keyboard focus.

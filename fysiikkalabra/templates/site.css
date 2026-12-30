@@ -602,6 +602,7 @@ p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is
 #sim>h3{margin:.9rem 0 .6rem;font:700 var(--fs-small)/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-deep)}   /* a label, not a heading that competes with the task's */
 .sim-context{margin:-.3rem 0 .6rem;font-size:var(--fs-small);color:var(--ink-2)}.sim-context:empty{display:none}
 .sim-context strong{color:var(--ink)}
+#sim-root:not(:has(canvas))[style*="--sim-h"]{min-height:var(--sim-h)}@media (min-width:37.5625rem){#sim-root:not(:has(canvas))[style*="--sim-h"]{min-height:var(--sim-hw)}}   /* the card keeps its height while the simulation loads (work queue 117.6, scripts/simload.py) */
 #sim-root{position:relative}#sim-root canvas{max-width:100%;height:auto!important;display:block;border-radius:10px}
 .sim-canvas{position:relative;margin-inline:auto}.sim-tex-layer{position:absolute;inset:0;pointer-events:none;overflow:visible}.sim-tex{position:absolute;white-space:nowrap;line-height:1.15}.sim-tex .katex{font-size:1em}#sim-root .readout .katex,#sim-root label .katex{font-size:1.05em}
 #sim-root .readout{font-size:var(--fs-ui);line-height:1.5;margin:.6rem 0;font-variant-numeric:tabular-nums}

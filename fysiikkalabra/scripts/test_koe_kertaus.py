@@ -28,6 +28,12 @@ bad = [(t, p, mapping[t][p]) for (t, p), code in items.items() if p in mapping.g
        and (courses.course_of(mapping[t][p]) != code or not (ROOT / "content/fi" / code / mapping[t][p] / "meta.json").is_file())]
 expect("every chapter is a chapter of the exam's own course", not bad, bad[:10])
 
+langs = [d.name for d in sorted((ROOT / "content").iterdir()) if any(d.glob("FY*/koe/tasks.json"))]
+expect("the exams are in Finnish, English and Selkeä suomi", {"fi", "en", "fi-easy"} <= set(langs), langs)
+missing = sorted({(lang, lid) for lang in langs for t, parts in mapping.items() for lid in parts.values()
+                  if (ROOT / "content" / lang / courses.course_of(t.split("-")[0] + "-1") / "koe/tasks.json").is_file()
+                  and not (ROOT / "content" / lang / courses.course_of(lid) / lid / "meta.json").is_file()})
+expect("every linked chapter exists in every language that has that exam", not missing, missing[:10])
 i18n.set_lang("fi")
 body, _ = practice.render_exam("FY1/koe", "fi", lambda s: f"<p>{s}</p>", lambda s: f"<p>{s}</p>")
 expect("the exam page holds one hidden link per item", len(re.findall(r'<p class="mc-more" hidden>[^<]*<a href="fy1-\d+\.html">', body)) == 10,

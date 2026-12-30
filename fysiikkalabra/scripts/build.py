@@ -1417,7 +1417,7 @@ def build_units(lang, out, unit_pub):
             shutil.copytree(sf, SITE / pub, dirs_exist_ok=True); assets.append(f"{pub}/sim.js")
             css = f'<link rel="stylesheet" href="{pub}/sim.css">' if (sf / "sim.css").is_file() else ""
             model = (sf / "model.js").is_file()
-            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"></div>' +
+            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"{simload.reserve([f"{pub}/sim.js"])}></div>' +
                    simload.tag(SIM_LIBS + ([f"{pub}/model.js"] if model else []) + [f"{pub}/sim.js"]) + '<!--sim-info--></section>')
         exit_html = ""
         if (f / "exit-ticket.json").is_file():
@@ -1600,7 +1600,7 @@ def build_language(lang):
         where = courses.sim_dir(folder, meta)
         if where and where[0] == "lesson":                # FY3: sim.js in the lesson folder, published as <id>-sim.js
             shutil.copy(courses.lesson_file(folder, "sim.js"), SITE / f"{meta['id']}-sim.js"); assets.append(f"{meta['id']}-sim.js")
-            sim = (f'<section id="sim">{sim_head(inq)}<div id="sim-root"></div>' +
+            sim = (f'<section id="sim">{sim_head(inq)}<div id="sim-root"{simload.reserve([meta["id"] + "-sim.js"])}></div>' +
                    simload.tag(SIM_LIBS + [f"{meta['id']}-sim.js"]) + '<!--sim-info--></section>')
         elif where:                                       # a simulation folder of the course (or shared): published whole
             src, pub = where[1], where[2]
@@ -1610,7 +1610,7 @@ def build_language(lang):
             # model.js: the physics without drawing (README "Simulation models"), loaded first and tested by test_models.py
             model = (src / "model.js").is_file()
             if model: assets.append(f"{pub}/model.js")
-            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"></div>' +
+            sim = (f'<section id="sim">{sim_head(inq)}{css}<div id="sim-root" data-base="{pub}/"{simload.reserve([f"{pub}/sim.js"])}></div>' +
                    simload.tag(SIM_LIBS + ([f"{pub}/model.js"] if model else []) + [f"{pub}/sim.js"]) + '<!--sim-info--></section>')
         copy_pics(meta["id"], [(courses.lesson_file(folder, n).read_text() if courses.lesson_file(folder, n).exists() else "") for n in courses.LESSON_TEXTS] + [ex_text, sol_text])   # pictures the text refers to, at the same relative path
         name = f"{meta['id']}.html"

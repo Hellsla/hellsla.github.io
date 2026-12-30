@@ -2,9 +2,12 @@
    before the page was usable. Inline in the sim section (scripts/simload.py); data-sim lists the files in the order they
    run. They load when the simulation comes near the screen, at once for ?demo, and otherwise when the page has finished
    loading and the browser is idle, so the picture is ready before the reader gets there. window.flSimLoaded resolves when
-   they have run (inquiry.js and offline.js wait for it). Nothing is stored or sent. */
+   they have run (inquiry.js and offline.js wait for it). Until the picture is there the card keeps its measured height
+   (--sim-h, site.css and scripts/simload.py), so nothing under it jumps; a file that fails gives the room back. Nothing is
+   stored or sent. */
 (() => {
   const tag = document.currentScript, files = tag.dataset.sim.split(' '), sim = tag.closest('section');
+  const root = sim.querySelector('#sim-root'), release = () => root && root.removeAttribute('style');   // nothing to hold room for
   let started = false, done;
   window.flSimLoaded = new Promise((resolve) => { done = resolve; });
   const load = () => {
@@ -13,7 +16,8 @@
     files.forEach((src, i) => {
       const s = document.createElement('script');
       s.src = src; s.async = false;                              // downloaded together, run in this order
-      if (i === files.length - 1) s.onload = s.onerror = () => done();
+      s.onerror = release;
+      if (i === files.length - 1) { s.onload = () => done(); s.onerror = () => { release(); done(); }; }
       document.body.appendChild(s);
     });
   };
