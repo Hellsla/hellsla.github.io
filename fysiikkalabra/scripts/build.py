@@ -31,6 +31,7 @@ import kemia
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
 import esitykset, oppituntikalvot, virhe_saannot, rutiini_sivu, koetila, polku, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, simload, luvut, tyomaara, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
+figcat.OWNER_CACHE = {}                        # the tree does not change during a build, and owner() lists every lesson folder per call
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
 BASE_URL = "https://ruukkilab.fi/"

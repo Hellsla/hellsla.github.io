@@ -13,7 +13,7 @@ slide's "same": {"left 1": "why"} says that a person has read both and the pairi
 "split": "a block's English text" makes the slide two, from that block on, for a slide too full for both languages (116.3);
 the Finnish and English decks keep the one slide, and the switch keeps the place.
 """
-import collections, json, pathlib, re, sys
+import collections, functools, json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -225,9 +225,16 @@ def split(s, a, at, chapter):
 
 # ---------- key terms ----------
 
+@functools.lru_cache(maxsize=4)
+def _compiled(source):
+    """The table of one text of the terms file. Kept, because the slides ask for it at every **bold** piece, and `re`'s own
+    cache holds only 512 patterns: with more terms than that every call compiled all of them again (most of the build's time)."""
+    return tuple((t["id"], {l: re.compile(rf"(?:the |a |an )?(?:{t[l]})" if l == "en" else t[l], re.I) for l in ("en", "fi")})
+                 for t in json.loads(source))
+
+
 def terms():
-    return [(t["id"], {l: re.compile(rf"(?:the |a |an )?(?:{t[l]})" if l == "en" else t[l], re.I) for l in ("en", "fi")})
-            for t in json.loads(TERMS.read_text(encoding="utf-8"))]
+    return _compiled(TERMS.read_text(encoding="utf-8"))   # read every time: a changed file is compiled again
 
 
 def term_of(bold, lang, table):

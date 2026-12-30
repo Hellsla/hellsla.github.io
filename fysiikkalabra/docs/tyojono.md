@@ -153,9 +153,10 @@ Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteis
 
 ## 121. Kemia: ruukkilab.fi/ke, moduulit KE1–KE6 ja kertausjakso KE7 (opettaja 2026-12-28; brief `docs/briefs/kemia-2026-12-28.md`, suunnitelma `docs/KEMIA_PLAN.md`)
 Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 ja 3 (kemian ohje, `chemistry-reviewer`, tuotantolinja, mhchem) valmiit (#2199, #2201). Kemian asiantuntija tarkistaa kaikki kemian suunnitelmat ja materiaalit (B 1127, `docs/KEMIA_PLAN.md`).
-- 121.4 KE1:n loput luvut mallin ke1-7 mukaan (sama laatu kuin fysiikassa, B 1143). Luvun ke1-7 pienet huomiot: kuparisulfaattikuva puuttuu, muut PR:n #2202 kuvauksessa. Lukusuunnitelmat ja turvallisuuskohdat on hyväksytty (B 1168, `docs/kemia/ke1-kooste.md`). Kirjoitusjärjestys: 4, 5, 6, 8, 1, 2 (ke1-3 valmis #2221), yksi luku kerrallaan. Kuvat, tekstit ja kotikokeiden ohjeet näytetään opettajalle ennen julkaisua.
+- 121.4 KE1:n loput luvut mallin ke1-7 mukaan (sama laatu kuin fysiikassa, B 1143). Luvun ke1-7 pienet huomiot: kuparisulfaattikuva puuttuu, muut PR:n #2202 kuvauksessa. Lukusuunnitelmat ja turvallisuuskohdat on hyväksytty (B 1168, `docs/kemia/ke1-kooste.md`). Luku 3 valmis (#2221, parannukset #2241); luvut 4 (#2240), 5 (#2243), 6 (#2242) ja 8 (#2244) työn alla rinnakkain (B 1193), sitten 1 ja 2. Kuvat, tekstit ja kotikokeiden ohjeet näytetään opettajalle ennen julkaisua.
 - 121.5 Linkki fysiikan etusivulta kemiaan: ei toistaiseksi (opettaja 2026-12-29, B 1153). Ei tehdä ilman opettajan uutta pyyntöä.
-- 121.8 ODOTTAA opettajan pyyntöä (B 1164 "Nämä koskee nyt vain kemiaa"). Sama kielen läpiluku fysiikan luvuille (B 1157): tavoitteet, avaukset, kysymykset, palautteet. Ensin haku ja luettelo kursseittain (muun muassa 36 kohtaa mallia "n kertaa suurempi/enemmän" ja fy8-9 "Noin kuinka monta"), sitten korjaukset valtuutuksella B 910. Viikkorajan nollauduttua.
+- 121.8 Fysiikan lukujen kielen läpiluku (B 1190, B 1192, B 1195): kaikki yhdeksän kurssia luettu, 6 710 huomiota; korjaukset kurssikohtaisissa PR:issä (FY1 #2245, FY2 #2248, FY3 #2247, FY4 #2251, FY5 #2246, FY6 #2250, FY7 #2253, FY8 #2252, FY9 #2255). Yhdistetään #2230:n jälkeen kurssi kerrallaan. Sisältörivit (`asia.md`) opettajalle yhtenä listana, `jaetut.json`-rivit yhtenä jaettuna pakettina.
+- 121.9 Selkosuomen "oppilas" → "opiskelija" kaikille kursseille yhtenä pakettina (B 1192; FY4:ssä 33 tiedostoa, FY6:ssa 45 kohtaa). Rivin 121.8 jälkeen.
 
 ## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
 Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
@@ -177,4 +178,8 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
 
 ## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
-- 120.2 FY14:n ranskankieliset esitykset puuttuvat vielä (fr-bonjour, fr-cadarache, fr-cafe, fr-lire, fr-nombres); muut FY14- ja TSC-esitykset on tehty (B 1124, B 1131, B 1149, B 1150, B 1173–1175, B 1178, B 1179 ja B 1181). Kalvot ja termit opettajalle ennen julkaisua.
+- 120.2 FY14:n ranskankieliset esitykset (fr-bonjour, fr-cadarache, fr-cafe, fr-lire, fr-nombres) on hyväksytty (B 1203), #2249 odottaa yhdistämistä; muut FY14- ja TSC-esitykset on tehty (B 1124, B 1131, B 1149, B 1150, B 1173–1175, B 1178, B 1179 ja B 1181).
+
+## 124. CI:n `plan`-työn nopeutus (koordinaattori 2026-12-30)
+Varattu: claude/124-ci-plan-nopeutus
+`plan` rakentaa pään ja vertailukohdan sivuston rinnakkain samalla koneella (ajo 52794511456: noin 48 min), ja muut työt odottavat sitä. Lyhennetään poistamatta yhtään testiä tai tarkistusta. Jaettu muutos, yhdistetään yksin. Ensimmäinen korjaus (#2259): `build.py` 2237 s → 706 s istunnossa. Jäljellä: seuraavat hitaat kohdat, sitten tarvittaessa töiden jako; docs-ohitusehdotus odottaa opettajaa (`docs/audits/2026-12-30-124-ci-plan/README.md`).
