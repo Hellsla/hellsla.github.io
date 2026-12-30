@@ -230,7 +230,7 @@
       "criteria": [
         "I wrote down each salt and its flame colour.",
         "I compared the unknown sample with the known colours.",
-        "I mentioned that sodium can hide other colours."
+        "I said what I based my identification of the sample on."
       ]
     },
     {
@@ -289,30 +289,30 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Electrons in an ion",
-      "prompt": "The notation of an ion is $\\ce{^{35}_{17}Cl^-}$. How many electrons does the ion have?",
-      "answer": 18,
+      "prompt": "The notation of an ion is $\\ce{^{19}_{9}F^-}$. How many electrons does the ion have?",
+      "answer": 10,
       "unit": "",
       "tolerance": 0.02,
       "hints": [
-        "What does the subscript $17$ tell you?",
+        "What does the subscript $9$ tell you?",
         "A charge of $-1$ means that there is one more electron than protons.",
         "Solve $N_\\mathrm{e} = Z - q$. The charge is $q = -1$."
       ],
       "mistakes": [
         {
-          "value": 17,
-          "feedback": "This is the number of electrons in a neutral chlorine atom. The ion has a charge of $-1$."
+          "value": 9,
+          "feedback": "This is the number of electrons in a neutral fluorine atom. The ion has a charge of $-1$."
         },
         {
-          "value": 16,
+          "value": 8,
           "feedback": "A negative ion has more electrons than protons, not fewer."
         },
         {
-          "value": 35,
-          "feedback": "$35$ is the mass number, which tells you the protons and neutrons together."
+          "value": 19,
+          "feedback": "$19$ is the mass number, which tells you how many protons and neutrons there are in total."
         }
       ],
-      "solution": "**Given:** $\\ce{^{35}_{17}Cl^-}$: atomic number $Z = 17$ and charge $q = -1$\n\n**Asked:** number of electrons $N_\\mathrm{e}$\n\n**Principle:** The charge is the difference between the numbers of protons and electrons. A negative ion has more electrons than protons.\n\n**Formula:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Conversions:** None needed: particles are counted.\n\n**Substitution:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 17 - (-1) \\\\ &= 18 \\end{aligned}$$\n\n**Answer:** $18$ electrons. The number is exact because it is worked out from the notation.\n\n**Sense check:** There is one more electron than protons, so the charge of the ion is $-1$. The shells $2$, $8$, $8$ fit this."
+      "solution": "**Given:** $\\ce{^{19}_{9}F^-}$: atomic number $Z = 9$ and charge $q = -1$\n\n**Asked:** number of electrons $N_\\mathrm{e}$\n\n**Principle:** The charge is the difference between the numbers of protons and electrons. A negative ion has more electrons than protons.\n\n**Formula:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Conversions:** None needed: particles are counted.\n\n**Substitution:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 9 - (-1) \\\\ &= 10 \\end{aligned}$$\n\n**Answer:** $10$ electrons. The number is exact because it is worked out from the notation.\n\n**Sense check:** There is one more electron than protons, so the charge of the ion is $-1$. The shells $2$, $8$ fit this."
     },
     {
       "id": "harjoitukset",
@@ -362,7 +362,7 @@
       "mistakes": [
         {
           "value": 37,
-          "feedback": "The mass number $37$ tells you the protons and neutrons together."
+          "feedback": "The mass number $37$ tells you how many protons and neutrons there are in total."
         },
         {
           "value": 17,

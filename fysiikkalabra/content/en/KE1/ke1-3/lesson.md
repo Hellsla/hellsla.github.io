@@ -353,7 +353,7 @@ The atomic mass in the periodic table is the weighted average of the element's n
 
 ### Electrons are in shells
 
-Electrons are arranged in the **shells** K, L, M and N. A shell is an **energy level**, not a hard ball or a circular orbit. The K shell is closest to the nucleus, and its electrons have the lowest energy. The electrons in the outermost shell are called **outer electrons**. To a large extent they decide how the element reacts.
+Electrons are arranged in the **shells** K, L, M and N. A shell is an **energy level**, not a hard ball or a circular orbit. The K shell is closest to the nucleus, and its electrons have the lowest energy. The electrons in the outermost shell are called **outer electrons**. To a large extent they decide how the element reacts. In the pictures the electrons in the outermost shell are orange.
 
 <svg data-fig="kuorimallit" viewBox="0 0 600 560" role="img" aria-label="Shell models of five atoms, not to scale: hydrogen 1, carbon 2 and 4, sodium 2, 8 and 1, chlorine 2, 8 and 7, and calcium 2, 8, 8 and 2. The electrons in the outermost shell are orange." style="max-width:100%;font-size:24px">
   <circle cx="90" cy="130" r="44" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
@@ -444,7 +444,7 @@ Electrons are arranged in the **shells** K, L, M and N. A shell is an **energy l
 
 ### An ion forms when the number of electrons changes
 
-When an atom gives up an electron, it is left with more protons than electrons, and a **positive ion** forms. When an atom gains an electron, a **negative ion** forms. The number of protons does not change, so the element stays the same. In the next picture the electrons in the outermost shell are orange.
+When an atom gives up an electron, it is left with more protons than electrons, and a **positive ion** forms. When an atom gains an electron, a **negative ion** forms. The number of protons does not change, so the element stays the same.
 
 <svg data-fig="ionit" viewBox="0 0 600 600" role="img" aria-label="Formation of an ion, model, not to scale. At the top a sodium atom (2, 8, 1) gives up its outermost electron, and a sodium ion Na plus (2, 8) forms. At the bottom a chlorine atom (2, 8, 7) gains an electron, and a chloride ion Cl minus (2, 8, 8) forms." style="max-width:100%;font-size:24px">
   <circle cx="130" cy="140" r="36" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
@@ -572,6 +572,8 @@ The shell model gives only a rough outline of the energy levels: in reality ther
 </svg>
 
 The red, green and yellow colours of fireworks arise on the same principle: the atoms and molecules formed from metal salts become excited and give off light.
+
+The bright yellow of sodium can hide the colours of other substances. The flame can then be viewed through blue cobalt glass, which filters out the yellow light.
 
 <figure class="unit-photo wide"><img src="pics/ke1/ke1-3-fireworks.webp" alt="White and golden firework bursts in the night sky."><figcaption>Fireworks in Washington in July 2026. The white and golden light is mainly the glow of hot particles.</figcaption></figure>
 

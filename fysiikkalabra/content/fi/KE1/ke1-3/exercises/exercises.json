@@ -9,7 +9,7 @@
    "tolerance": 0.02,
    "core": true,
    "hints": [
-    "Massaluku kertoo protonit ja neutronit yhteensä."
+    "Massaluku kertoo, montako protonia ja neutronia on yhteensä."
    ]
   },
   {
@@ -56,26 +56,26 @@
   {
    "id": "ke1-3-L1-04",
    "level": 1,
-   "text": "Natriumatomin järjestysluku on $11$. Miten sen elektronit jakautuvat kuorille K, L ja M?",
-   "answer": "$2$, $8$, $1$",
+   "text": "Rikkiatomin järjestysluku on $16$. Miten sen elektronit jakautuvat kuorille K, L ja M?",
+   "answer": "$2$, $8$, $6$",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "$2$, $8$, $1$",
-     "feedback": "Oikein: kaksi K-kuorella, kahdeksan L-kuorella ja yksi M-kuorella.",
+     "text": "$2$, $8$, $6$",
+     "feedback": "Oikein: kaksi K-kuorella, kahdeksan L-kuorella ja kuusi M-kuorella.",
      "correct": true
     },
     {
-     "text": "$2$, $9$",
+     "text": "$2$, $14$",
      "feedback": "L-kuorelle mahtuu enintään kahdeksan elektronia."
     },
     {
-     "text": "$2$, $8$, $2$",
-     "feedback": "Elektroneja olisi silloin $12$, mutta natriumilla niitä on $11$."
+     "text": "$2$, $8$, $8$",
+     "feedback": "Elektroneja olisi silloin $18$, mutta rikkiatomilla niitä on $16$."
     },
     {
-     "text": "$1$, $8$, $2$",
+     "text": "$1$, $8$, $7$",
      "feedback": "K-kuori täyttyy ensin, ja sille mahtuu kaksi elektronia."
     }
    ],

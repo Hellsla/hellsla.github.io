@@ -9,7 +9,7 @@
       "tolerance": 0.02,
       "core": true,
       "hints": [
-        "The mass number tells you the protons and neutrons together."
+        "The mass number tells you how many protons and neutrons there are in total."
       ]
     },
     {
@@ -56,26 +56,26 @@
     {
       "id": "ke1-3-L1-04",
       "level": 1,
-      "text": "The atomic number of a sodium atom is $11$. How are its electrons divided between the shells K, L and M?",
-      "answer": "$2$, $8$, $1$",
+      "text": "The atomic number of a sulfur atom is $16$. How are its electrons divided between the shells K, L and M?",
+      "answer": "$2$, $8$, $6$",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "$2$, $8$, $1$",
-          "feedback": "Correct: two in the K shell, eight in the L shell and one in the M shell.",
+          "text": "$2$, $8$, $6$",
+          "feedback": "Correct: two in the K shell, eight in the L shell and six in the M shell.",
           "correct": true
         },
         {
-          "text": "$2$, $9$",
+          "text": "$2$, $14$",
           "feedback": "The L shell holds at most eight electrons."
         },
         {
-          "text": "$2$, $8$, $2$",
-          "feedback": "There would then be $12$ electrons, but sodium has $11$."
+          "text": "$2$, $8$, $8$",
+          "feedback": "There would then be $18$ electrons, but a sulfur atom has $16$."
         },
         {
-          "text": "$1$, $8$, $2$",
+          "text": "$1$, $8$, $7$",
           "feedback": "The K shell fills first, and it holds two electrons."
         }
       ],

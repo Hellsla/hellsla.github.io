@@ -1,6 +1,6 @@
 [
   {
-    "q": "Elektronikuorimalli on monessa kohdassa yksinkertaistus. Miksi sitä silti käytetään?",
-    "a": "Kuorimalli kertoo, kuinka monta elektronia on millakin energiatasolla ja kuinka monta on uloimmalla. Sillä voi kuvata, miten ioni syntyy, kun atomi luovuttaa tai vastaanottaa elektroneja, ja selittää pääpiirteittäin, miksi kuumennettu atomi lähettää valoa. Malli ei kuitenkaan kerro elektronin tarkkaa paikkaa eikä kaikkia energiatasoja, joten sen rajat on hyvä muistaa."
+    "q": "Miksi natriumsuola ja litiumsuola värjäävät liekin eri väriseksi?",
+    "a": "Kuumuus virittää atomin: elektroni siirtyy ylemmälle energiatasolle. Kun elektroni palaa alemmalle tasolle, atomi lähettää energian valona. Jokaisella alkuaineella on omat energiatasonsa, joten tasojen erot ja siksi valon värit ovat erilaiset."
   }
 ]

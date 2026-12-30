@@ -353,7 +353,7 @@ Jaksollisen järjestelmän atomimassa on alkuaineen luonnossa esiintyvien isotoo
 
 ### Elektronit ovat kuorilla
 
-Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso** eli tietty energian määrä, joka elektronilla voi olla. Kuori ei ole kova pallo eikä ympyränmuotoinen rata. K-kuori on lähinnä ydintä, ja sen elektroneilla on pienin energia. Uloimman kuoren elektroneja sanotaan **ulkoelektroneiksi**. Ulkoelektronit ratkaisevat suurelta osin, miten alkuaine reagoi.
+Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso** eli tietty energian määrä, joka elektronilla voi olla. Kuori ei ole kova pallo eikä ympyränmuotoinen rata. K-kuori on lähinnä ydintä, ja sen elektroneilla on pienin energia. Uloimman kuoren elektroneja sanotaan **ulkoelektroneiksi**. Ulkoelektronit ratkaisevat suurelta osin, miten alkuaine reagoi. Uloimman kuoren elektronit ovat kuvissa oransseja.
 
 <svg data-fig="kuorimallit" viewBox="0 0 600 560" role="img" aria-label="Viiden atomin kuorimallit, ei mittakaavassa: vety 1, hiili 2 ja 4, natrium 2, 8 ja 1, kloori 2, 8 ja 7 sekä kalsium 2, 8, 8 ja 2. Uloimman kuoren elektronit ovat oransseja." style="max-width:100%;font-size:24px">
   <circle cx="90" cy="130" r="44" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
@@ -444,7 +444,7 @@ Elektronit sijoittuvat **kuorille** K, L, M ja N. Kuori on **energiataso** eli t
 
 ### Ioni syntyy, kun elektronien määrä muuttuu
 
-Kun atomi luovuttaa eli antaa pois elektronin, sille jää enemmän protoneja kuin elektroneja, ja syntyy **positiivinen ioni**. Kun atomi vastaanottaa eli saa elektronin, syntyy **negatiivinen ioni**. Protonien määrä ei muutu, joten alkuaine pysyy samana. Seuraavassa kuvassa uloimman kuoren elektronit ovat oransseja.
+Kun atomi luovuttaa eli antaa pois elektronin, sille jää enemmän protoneja kuin elektroneja, ja syntyy **positiivinen ioni**. Kun atomi vastaanottaa eli saa elektronin, syntyy **negatiivinen ioni**. Protonien määrä ei muutu, joten alkuaine pysyy samana.
 
 <svg data-fig="ionit" viewBox="0 0 600 600" role="img" aria-label="Ionin synty, malli, ei mittakaavassa. Ylhäällä natriumatomi (2, 8, 1) luovuttaa uloimman elektronin, ja syntyy natriumioni Na plus (2, 8). Alhaalla klooriatomi (2, 8, 7) vastaanottaa elektronin, ja syntyy kloridi-ioni Cl miinus (2, 8, 8)." style="max-width:100%;font-size:24px">
   <circle cx="130" cy="140" r="36" fill="none" stroke="#6b7480" stroke-width="2" stroke-dasharray="6 5"/>
@@ -572,6 +572,8 @@ Kuorimalli kertoo energiatasoista vain pääpiirteet: todellisuudessa energiatas
 </svg>
 
 Ilotulitteiden punainen, vihreä ja keltainen väri syntyvät samalla periaatteella: metallisuoloista muodostuu atomeja ja molekyylejä, jotka virittyvät ja lähettävät valoa.
+
+Natriumin kirkas keltainen voi peittää muiden aineiden värit. Silloin liekkiä voi katsoa sinisen kobolttilasin läpi. Lasi suodattaa eli poistaa keltaisen valon.
 
 <figure class="unit-photo wide"><img src="pics/ke1/ke1-3-fireworks.webp" alt="Valkoisia ja kullanvärisiä ilotulituspurkauksia yötaivaalla."><figcaption>Ilotulitus Washingtonissa heinäkuussa 2026. Valkoinen ja kullanvärinen valo on pääosin kuumien hiukkasten hehkua.</figcaption></figure>
 
