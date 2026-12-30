@@ -27,7 +27,7 @@
 **Annettu:** $n(\ce{CaCO3}) = 0{,}250\,\text{mol}$; taulukosta $M(\ce{Ca}) = 40{,}08\,\text{g/mol}$, $M(\ce{C}) = 12{,}01\,\text{g/mol}$ ja $M(\ce{O}) = 16{,}00\,\text{g/mol}$
 **Kysytty:** massa $m(\ce{CaCO3})$ grammoina
 **Periaate:** Ainemäärä ja moolimassa määräävät massan. Yhdisteen moolimassa on atomien moolimassojen summa.
-**Kaava:** $$\begin{aligned} &M(\ce{CaCO3}) \\ &= M(\ce{Ca}) \\ &\quad + M(\ce{C}) \\ &\quad + 3 \cdot M(\ce{O}) \\ &m(\ce{CaCO3}) \\ &= n(\ce{CaCO3}) \cdot M(\ce{CaCO3}) \end{aligned}$$
+**Kaava:** $$\begin{aligned} &M(\ce{CaCO3}) \\ &= M(\ce{Ca}) \\ &\quad + M(\ce{C}) \\ &\quad + 3 \cdot M(\ce{O}) \\ &n(\ce{CaCO3}) \\ &= \dfrac{m(\ce{CaCO3})}{M(\ce{CaCO3})} \\ &m(\ce{CaCO3}) \\ &= n(\ce{CaCO3}) \cdot M(\ce{CaCO3}) \end{aligned}$$
 **Muunnokset:** Ei tarvita: moolimassa on yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} &M(\ce{CaCO3}) \\ &= M(\ce{Ca}) \\ &\quad + M(\ce{C}) \\ &\quad + 3 \cdot M(\ce{O}) \\ &= 40{,}08\,\text{g/mol} \\ &\quad + 12{,}01\,\text{g/mol} \\ &\quad + 3 \cdot 16{,}00\,\text{g/mol} \\ &= 100{,}09\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &m(\ce{CaCO3}) \\ &= n(\ce{CaCO3}) \cdot M(\ce{CaCO3}) \\ &= 0{,}250\,\text{mol} \cdot 100{,}09\,\text{g/mol} \\ &= 25{,}02\,\text{g} \end{aligned}$$
 **Vastaus:** $25{,}0\,\text{g}$, kolme merkitsevää numeroa kuten ainemäärässä.
@@ -112,7 +112,7 @@
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} &M(\ce{CuSO4}) \\ &= M(\ce{Cu}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 63{,}55\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 159{,}61\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\ &= 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 16{,}00\,\text{g/mol} \\ &= 18{,}016\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &M(\ce{CuSO4.5H2O}) \\ &= M(\ce{CuSO4}) \\ &\quad + 5 \cdot M(\ce{H2O}) \\ &= 159{,}61\,\text{g/mol} \\ &\quad + 5 \cdot 18{,}016\,\text{g/mol} \\ &= 249{,}69\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} n(\ce{H2O}) &= \dfrac{5 \cdot m(\ce{CuSO4.5H2O})}{M(\ce{CuSO4.5H2O})} \\ &= \dfrac{5 \cdot 12{,}5\,\text{g}}{249{,}69\,\text{g/mol}} \\ &= 0{,}2503\,\text{mol} \end{aligned}$$
 **Vastaus:** $0{,}250\,\text{mol}$, kolme merkitsevää numeroa kuten massassa.
-**Järkevyys:** $12{,}5\,\text{g}$ on noin $0{,}05\,\text{mol}$ kuparisulfaattia ($M \approx 250\,\text{g/mol}$), ja viisinkertaisena se on noin $0{,}25\,\text{mol}$ vettä.
+**Järkevyys:** Kidevedellisen kupari(II)sulfaatin moolimassa on $$\begin{aligned} &M(\ce{CuSO4.5H2O}) \\ &= 249{,}69\,\text{g/mol} \end{aligned}$$ joten $12{,}5\,\text{g}$ on noin $0{,}05\,\text{mol}$ sitä. Viisinkertaisena se on noin $0{,}25\,\text{mol}$ vettä.
 
 ## ke1-7-L2-06
 **Annettu:** pakkausmerkinnästä suolaa $1{,}2\,\text{g}$ / $100\,\text{g}$, annos $150\,\text{g}$; $M(\ce{Na}) = 22{,}99\,\text{g/mol}$, $M(\ce{Cl}) = 35{,}45\,\text{g/mol}$
@@ -182,17 +182,23 @@
 **Taulukon lukeminen:** Taulukosta luetaan kummankin valmisteen yhdiste ja sen massa.
 **Kaava:** $m(\ce{Fe}) = n \cdot M(\ce{Fe}) = \dfrac{m}{M} M(\ce{Fe})$
 **Muunnokset:** Ei tarvita. Tulos saadaan suoraan milligrammoina, koska moolimassojen suhteella ei ole yksikköä.
-**Sijoitus:** A: $$\begin{aligned} M(\ce{FeSO4}) &= M(\ce{Fe}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 151{,}91\,\text{g/mol} \end{aligned}$$
+**Sijoitus:**
 
-A: $$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeSO4}) \cdot M(\ce{Fe})}{M(\ce{FeSO4})} \\ &= \dfrac{100\,\text{mg} \cdot 55{,}85\,\text{g/mol}}{151{,}91\,\text{g/mol}} \\ &= 36{,}8\,\text{mg} \end{aligned}$$
+**Valmiste A** ($\ce{FeSO4}$):
 
-B: hiiltä on $4$, vetyä $2$ ja happea $4$ atomia.
+$$\begin{aligned} M(\ce{FeSO4}) &= M(\ce{Fe}) \\ &\quad + M(\ce{S}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 32{,}06\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 151{,}91\,\text{g/mol} \end{aligned}$$
 
-B: $$\begin{aligned} &M(\ce{C4H2O4}) \\ &= 4 \cdot M(\ce{C}) \\ &\quad + 2 \cdot M(\ce{H}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 4 \cdot 12{,}01\,\text{g/mol} \\ &\quad + 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 114{,}056\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeSO4}) \cdot M(\ce{Fe})}{M(\ce{FeSO4})} \\ &= \dfrac{100\,\text{mg} \cdot 55{,}85\,\text{g/mol}}{151{,}91\,\text{g/mol}} \\ &= 36{,}8\,\text{mg} \end{aligned}$$
 
-B: $$\begin{aligned} &M(\ce{FeC4H2O4}) \\ &= M(\ce{Fe}) \\ &\quad + M(\ce{C4H2O4}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 114{,}056\,\text{g/mol} \\ &= 169{,}906\,\text{g/mol} \end{aligned}$$
+**Valmiste B** ($\ce{FeC4H2O4}$):
 
-B: $$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeC4H2O4}) \cdot M(\ce{Fe})}{M(\ce{FeC4H2O4})} \\ &= \dfrac{100\,\text{mg} \cdot 55{,}85\,\text{g/mol}}{169{,}906\,\text{g/mol}} \\ &= 32{,}9\,\text{mg} \end{aligned}$$
+Hiiltä on $4$, vetyä $2$ ja happea $4$ atomia.
+
+$$\begin{aligned} &M(\ce{C4H2O4}) \\ &= 4 \cdot M(\ce{C}) \\ &\quad + 2 \cdot M(\ce{H}) \\ &\quad + 4 \cdot M(\ce{O}) \\ &= 4 \cdot 12{,}01\,\text{g/mol} \\ &\quad + 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 4 \cdot 16{,}00\,\text{g/mol} \\ &= 114{,}056\,\text{g/mol} \end{aligned}$$
+
+$$\begin{aligned} &M(\ce{FeC4H2O4}) \\ &= M(\ce{Fe}) \\ &\quad + M(\ce{C4H2O4}) \\ &= 55{,}85\,\text{g/mol} \\ &\quad + 114{,}056\,\text{g/mol} \\ &= 169{,}906\,\text{g/mol} \end{aligned}$$
+
+$$\begin{aligned} m(\ce{Fe}) &= \dfrac{m(\ce{FeC4H2O4}) \cdot M(\ce{Fe})}{M(\ce{FeC4H2O4})} \\ &= \dfrac{100\,\text{mg} \cdot 55{,}85\,\text{g/mol}}{169{,}906\,\text{g/mol}} \\ &= 32{,}9\,\text{mg} \end{aligned}$$
 
 **Vastaus:** Valmisteessa A on enemmän rautaa, $36{,}8\,\text{mg}$, kolme merkitsevää numeroa, koska tabletin sisältämän yhdisteen massa on annettu kolmen numeron tarkkuudella. Vertailu on laskuharjoitus, ei annosteluohje.
 **Järkevyys:** Sulfaatin moolimassa on pienempi, joten sen massasta suurempi osa on rautaa.
