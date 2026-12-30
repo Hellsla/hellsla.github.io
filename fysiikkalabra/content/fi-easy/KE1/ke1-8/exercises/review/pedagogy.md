@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5dc2f212adfbfecd
+CONTENT-HASH: 27547d05999f8e14
 
 ## Blocking
 
@@ -7,7 +7,6 @@ CONTENT-HASH: 5dc2f212adfbfecd
 - solutions.md:173 — "suuruusluokkaa" is not explained (NOTES.md §12). — "… tulos on samaa suuruusluokkaa eli suunnilleen saman kokoinen."
 - solutions.md:146 — "suoraan verrannollinen" is not explained. — "… suoraan verrannollinen tilavuuteen: kun tilavuus kaksinkertaistuu, myös ainemäärä kaksinkertaistuu."
 - exercises.json:271 — "näytteiden ainemäärää" does not say of what. — "Kuvaaja esittää, kuinka paljon glukoosia (ainemääränä) on samasta liuoksesta otetuissa näytteissä, joiden tilavuus vaihtelee."
-- solutions.md:168 — model answer a) switches from "Punnitaan" to "Haihdutan". — "Punnitsen tyhjän astian, …" (safety sentences unchanged).
 - exercises.json:54 — "nimittäjässä" is unexplained in the question. — "… nimittäjässä eli jakoviivan alla?"
 
 ## Checked
@@ -16,3 +15,5 @@ CONTENT-HASH: 5dc2f212adfbfecd
 - Choice feedback names the specific misconception.
 - Solutions can be followed step by step.
 - Task figures are needed and legible.
+- delta: changed lines only
+- L3-04 model answer: the passive matches "Punnitaan"; same steps and precautions, clear.

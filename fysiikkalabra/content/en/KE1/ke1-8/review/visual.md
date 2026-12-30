@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3bddcb81b5823c60
+CONTENT-HASH: d9490f31045c644c
 
 ## Blocking
 
 ## Polish
-- [Minor] theory photo credit — "STS-102-miehistö (NASA)" — Finnish on the English page; "STS-102 crew (NASA)".
 - [Minor] sim canvas — "share of substance in mass" — "substance's share of the mass".
 - [Minor] inquiry.json `vari.model` — "The eye only compares…" — "The eye can only compare the intensity of the colour in identical containers when the colouring is the same."
 
 ## Checked
-- delta: changes since your round 1 (hook question, home-experiment prompt, conversion figure label, sim legend); both round 1 Major findings fixed.
-- fig-8-390, theory-1280-3 (headings "mass (g)", "amount (mol)", "concentration" are clearly apart), stage-herata-390, sim-390; home-experiment text read from the diff.
+- delta: changed places only (conversion figure heading, "Set up" in the experiment intros, home-experiment model answer, photo credit).
+- fig-8-390, theory-1280-3: the two-line "molar concentration" is clear of the other headings; credit reads "NASA (STS-102)".
+- exp-exp-1-390-1: "Press Set up" matches the button name; model answer read from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 5
