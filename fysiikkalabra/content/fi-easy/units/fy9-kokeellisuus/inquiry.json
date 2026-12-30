@@ -186,11 +186,11 @@
         "type": "explain",
         "prompt": "Arvioi ryhmän johtopäätöstä. Tee nämä asiat: 1) Etsi aineistosta kaksi erilaista virhettä. 2) Kerro, mistä kumpikin virhe tunnistetaan. 3) Ehdota, miten jousivakio pitäisi määrittää.",
         "criteria": [
-          "Vastaus kertoo, että rivin $200\\,\\text{g}$ lukema $6{,}85\\,\\text{cm}$ on pienempi kuin kevyemmällä punnuksella. Siksi se on todennäköisesti kirjattu väärin, esimerkiksi $8{,}85\\,\\text{cm}$:n sijasta (karkea virhe).",
-          "Vastaus kertoo, että poikkeava lukema tarkistetaan ja mitataan uudelleen. Sitä ei poisteta ilman selitystä.",
-          "Vastaus kertoo, että alkulukemaa $1{,}0\\,\\text{cm}$ ei vähennetty lukemista. Siksi jokainen venymä on liian suuri ja jokainen $k$ liian pieni (systemaattinen virhe). Virhe näkyy siinä, että $k$ kasvaa, kun massa kasvaa.",
-          "Vastaus kertoo, että keskiarvoa ei voi käyttää vertailuun, koska molemmat virheet ovat mukana. Siksi johtopäätös valmistajan virheestä ei ole perusteltu.",
-          "Vastaus ehdottaa $(F, x)$-kuvaajaa, jonka kulmakertoimesta jousivakio lasketaan, ja toistoja jokaisella punnuksella."
+          "Kerroin, että rivin $200\\,\\text{g}$ lukema $6{,}85\\,\\text{cm}$ on pienempi kuin kevyemmällä punnuksella. Siksi se on todennäköisesti kirjattu väärin, esimerkiksi $8{,}85\\,\\text{cm}$:n sijasta (karkea virhe).",
+          "Kerroin, että poikkeava lukema tarkistetaan ja mitataan uudelleen. Sitä ei poisteta ilman selitystä.",
+          "Kerroin, että alkulukemaa $1{,}0\\,\\text{cm}$ ei vähennetty lukemista. Siksi jokainen venymä on liian suuri ja jokainen $k$ liian pieni (systemaattinen virhe). Virhe näkyy siinä, että $k$ kasvaa, kun massa kasvaa.",
+          "Kerroin, että keskiarvoa ei voi käyttää vertailuun, koska molemmat virheet ovat mukana. Siksi johtopäätös valmistajan virheestä ei ole perusteltu.",
+          "Ehdotin $(F, x)$-kuvaajaa, jonka kulmakertoimesta jousivakio lasketaan, ja toistoja jokaisella punnuksella."
         ],
         "model": "*Karkea virhe.* Rivillä $200\\,\\text{g}$ lukema $6{,}85\\,\\text{cm}$ on pienempi kuin $150\\,\\text{g}$:n rivillä. Raskaampi punnus venyttää jousta kuitenkin enemmän. Tulos $28{,}6\\,\\text{N/m}$ poikkeaa selvästi muista. Todennäköisesti lukema oli $8{,}85\\,\\text{cm}$, mikä sopisi rivien väliin. Lukema tarkistetaan ja mitataan uudelleen. Sitä ei poisteta vain siksi, että se poikkeaa muista, vaan syy kirjataan.\n\n*Systemaattinen virhe.* Venymä on lukeman ja alkulukeman erotus. Ryhmä ei kuitenkaan vähentänyt alkulukemaa $1{,}0\\,\\text{cm}$. Siksi jokainen venymä on $1{,}0\\,\\text{cm}$ liian suuri ja jokainen $k$ liian pieni. Virheen tunnistaa siitä, että $k$ kasvaa massan mukana ($16{,}4 \\to 22{,}7\\,\\text{N/m}$). Sama $1{,}0\\,\\text{cm}$ on suurempi osa lukemasta, kun venymä on pieni.\n\n*Johtopäätös.* Keskiarvossa $21{,}8\\,\\text{N/m}$ ovat mukana molemmat virheet. Siksi valmistajan arvoa ei voi hylätä keskiarvon perusteella. Parempi tapa on piirtää $(F, x)$-kuvaaja. Suoran kulmakerroin on $\\tfrac{1}{k}$. Alkulukeman virhe siirtää suoraa, mutta se ei muuta kulmakerrointa. Kun virheellinen rivi jätetään perustellusti pois, kulmakerroin antaa näistä mittauksista $k \\approx 25\\,\\text{N/m}$. Lisäksi jokainen lukema mitataan kolme kertaa. Silloin poikkeava lukema huomataan heti."
       }
@@ -433,13 +433,13 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Lämpötilan nousun valinta",
-      "prompt": "Opiskelija lämmittää $0{,}300\\,\\text{kg}$ vettä vastuksella, jonka teho on $60{,}0\\,\\text{W}$ ja jonka energia siirtyy kokonaan veteen. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$. Digitaalisen lämpömittarin resoluutio on $0{,}1\\,\\text{K}$, joten lämpötilaeron $\\Delta T = T_2 - T_1$ epävarmuus on kahden lukeman epävarmuus eli $0{,}2\\,\\text{K}$. Suhteellisen epävarmuuden pitää olla enintään $2{,}0\\,\\%$. Kuinka kauan vettä pitää vähintään lämmittää? Vastaa sekunteina.",
+      "prompt": "Opiskelija lämmittää $0{,}300\\,\\text{kg}$ vettä vastuksella, jonka teho on $60{,}0\\,\\text{W}$ ja jonka energia siirtyy kokonaan veteen. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$. Digitaalisen lämpömittarin resoluutio on $0{,}1\\,\\text{K}$, joten lämpötilaeron $\\Delta T = T_2 - T_1$ epävarmuus on kahden lukeman epävarmuuksien summa eli $0{,}2\\,\\text{K}$. Suhteellisen epävarmuuden pitää olla enintään $2{,}0\\,\\%$. Kuinka kauan vettä pitää vähintään lämmittää? Vastaa sekunteina.",
       "answer": 210,
       "unit": "s",
       "tolerance": 0.03,
       "hints": [
         "Mikä lämpötilan muutos $\\Delta T$ tarvitaan, jotta epävarmuus $0{,}2\\,\\text{K}$ on enintään $2{,}0\\,\\%$ siitä? Käytä $\\varepsilon = \\tfrac{\\Delta(\\Delta T)}{\\Delta T}$.",
-        "Kun $\\Delta T$ on tiedossa, veden saama energia on $Q = cm\\Delta T$. Kuinka kauan teho $P$ tuottaa tämän energian?",
+        "Kun $\\Delta T$ on tiedossa, veden saama energia on $Q = cm\\Delta T$. Kuinka kauan vastuksen pitää lämmittää teholla $P$, jotta vesi saa tämän energian?",
         "$t = \\tfrac{cm\\Delta T}{P}$, kun $\\Delta T = \\tfrac{0{,}2\\,\\text{K}}{0{,}020} = 10\\,\\text{K}$."
       ],
       "mistakes": [
@@ -463,7 +463,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Mikä virhe ja mikä muutos?",
-      "prompt": "Ryhmä mittaa vastuksen resistanssia mittaamalla jännitteen $U$ ja virran $I$ ja sovittaa pisteisiin suoran. Pisteet ovat suoran molemmin puolin, mutta suora leikkaa jänniteakselin kohdassa $U = 0{,}20\\,\\text{V}$ eikä origossa, vaikka Ohmin lain mukaan jännite on nolla, kun virta on nolla. Mikä virhelähde selittää tämän ja mikä muutos mittaukseen poistaa sen?",
+      "prompt": "Ryhmä määrittää vastuksen resistanssin mittaamalla jännitteen $U$ ja virran $I$ ja sovittaa pisteisiin suoran. Pisteet ovat suoran molemmin puolin, mutta suora leikkaa jänniteakselin kohdassa $U = 0{,}20\\,\\text{V}$ eikä origossa, vaikka Ohmin lain mukaan jännite on nolla, kun virta on nolla. Mikä virhelähde selittää tämän ja mikä muutos mittaukseen poistaa sen?",
       "choices": [
         {
           "text": "Satunnainen lukemisvirhe; mittaukset toistetaan monta kertaa ja lasketaan keskiarvo, jolloin suora siirtyy origoon.",
@@ -492,10 +492,10 @@
       "prompt": "Opiskelija mittaa lasilevyn taitekertoimen lasersäteellä. Hän lukee kulmat kulmakiekolta pinnan suuntaisesta viivasta eikä pinnan normaalista, ja laskee jokaiselta riviltä taitekertoimen $n = \\tfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$ (keksitty aineisto).\n\n| $\\alpha_1$ | $60^\\circ$ | $50^\\circ$ | $40^\\circ$ | $30^\\circ$ |\n|---|---|---|---|---|\n| $\\alpha_2$ | $71^\\circ$ | $65^\\circ$ | $59^\\circ$ | $55^\\circ$ |\n| $n$ | $0{,}92$ | $0{,}85$ | $0{,}75$ | $0{,}61$ |\n\nKirjoita koevastauksen parannuskappale: nimeä virhelähde ja sen laji, arvioi virheen suunta ja suuruus, kuvaile sädekuvio, jolla mittaus tehdään oikein, ja kerro, miten parannus näkyisi aineistossa.",
       "practice": "Kertaa taittumislaki ja sädekuvion piirtäminen luvussa [*Valon heijastuminen ja taittuminen*](fy7-10.html) ja virhelajit luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html). Piirrosten vaatimukset ovat tämän yksikön *Taitopolku*-osassa.",
       "criteria": [
-        "Vastaus nimeää virheen: kulmat on mitattu pinnasta eikä normaalista, ja kertoo, että virhe on systemaattinen, koska se on samanlainen jokaisella rivillä.",
-        "Vastaus arvioi suunnan ja suuruuden: tulokset $0{,}92 \\ldots 0{,}61$ ovat liian pieniä ja alle $1$, mikä on mahdotonta, ja arvo muuttuu kulman mukana.",
-        "Vastaus kuvaa piirroksen: pinnan normaali katkoviivalla, säteet nuolineen ja kulmat normaalista, esimerkiksi $90^\\circ - 60^\\circ = 30^\\circ$.",
-        "Vastaus sanoo, miten parannus näkyisi: kulmat olisivat $30^\\circ \\ldots 60^\\circ$ ja $19^\\circ \\ldots 35^\\circ$ ja $n$ olisi kaikilla riveillä noin $1{,}5$; toistaminen ei olisi korjannut virhettä."
+        "Nimesin virheen: kulmat on mitattu pinnasta eikä normaalista, ja kerroin, että virhe on systemaattinen, koska se on samanlainen jokaisella rivillä.",
+        "Arvioin suunnan ja suuruuden: tulokset $0{,}92 \\ldots 0{,}61$ ovat liian pieniä ja alle $1$, mikä on mahdotonta, ja arvo muuttuu kulman mukana.",
+        "Kuvasin piirroksen: pinnan normaali katkoviivalla, säteet nuolineen ja kulmat normaalista, esimerkiksi $90^\\circ - 60^\\circ = 30^\\circ$.",
+        "Kerroin, miten parannus näkyisi: kulmat olisivat $30^\\circ \\ldots 60^\\circ$ ja $19^\\circ \\ldots 35^\\circ$ ja $n$ olisi kaikilla riveillä noin $1{,}5$; toistaminen ei olisi korjannut virhettä."
       ],
       "model": "Virhelähde on kulmien mittaus pinnan suuntaisesta viivasta normaalin sijasta. Se on systemaattinen virhe, koska se toistuu samanlaisena jokaisella rivillä, joten toistaminen ja keskiarvo eivät poista sitä. Virhe vie tuloksen liian pieneksi: lasketut arvot $0{,}92$, $0{,}85$, $0{,}75$ ja $0{,}61$ ovat kaikki alle $1$, vaikka taitekerroin on aina yli $1$, ja ne muuttuvat kulman mukana, vaikka $n$ on vakio. Parannukseksi piirrän ensin pinnalle kohtisuoran normaalin katkoviivalla ja mittaan kulmat siitä: tuleva säde nuolineen normaalin toisella puolella ja taittunut säde nuolineen toisella. Tulokulmat ovat silloin $90^\\circ - 60^\\circ = 30^\\circ$, $40^\\circ$, $50^\\circ$ ja $60^\\circ$ ja taitekulmat noin $19^\\circ$, $25^\\circ$, $31^\\circ$ ja $35^\\circ$. Aineistossa $n$ olisi kaikilla riveillä noin $1{,}5$ ($1{,}54$; $1{,}52$; $1{,}49$ ja $1{,}51$) eikä enää muuttuisi kulman mukana."
     },
@@ -566,9 +566,9 @@
       "title": "3. Perustele",
       "prompt": "Jousivakio voidaan määrittää kahdella tavalla. Voit laskea jokaisesta mittauksesta oman $k = F : x$ ja niiden keskiarvon. Voit myös käyttää $(F, x)$-kuvaajan kulmakerrointa. Selitä, miksi kulmakerroin on parempi tapa.",
       "criteria": [
-        "Vastaus kertoo, että kulmakerroin käyttää kaikkia pisteitä yhtä aikaa. Siksi yhden pisteen satunnaisvirhe vaikuttaa vähemmän.",
-        "Vastaus kertoo, että virhe, joka on jokaisessa lukemassa sama (esimerkiksi viivaimen nollakohta), siirtää suoraa mutta ei muuta kulmakerrointa.",
-        "Vastaus kertoo, että kuvaajasta näkee, sopiiko malli (pisteet ovat suoralla) ja onko joukossa selvästi poikkeava piste."
+        "Kerroin, että kulmakerroin käyttää kaikkia pisteitä yhtä aikaa. Siksi yhden pisteen satunnaisvirhe vaikuttaa vähemmän.",
+        "Kerroin, että virhe, joka on jokaisessa lukemassa sama (esimerkiksi viivaimen nollakohta), siirtää suoraa mutta ei muuta kulmakerrointa.",
+        "Kerroin, että kuvaajasta näkee, sopiiko malli (pisteet ovat suoralla) ja onko joukossa selvästi poikkeava piste."
       ],
       "model": "Kun $k$ lasketaan erikseen jokaisesta mittauksesta, jokaisen lukeman virhe menee suoraan tulokseen. Oletetaan, että venymä on joka kerta luettu $1\\,\\text{cm}$ liian suureksi. Silloin jokainen $k$ on liian pieni, eikä keskiarvo korjaa sitä.\n\nKuvaajassa sama virhe siirtää koko suoraa, mutta kulmakerroin ei muutu. Siksi $k$ saadaan oikein, ja virhe näkyy vakioterminä. Suora sovitetaan kaikkien pisteiden lomaan, joten yhden pisteen satunnaisvirhe vaikuttaa vähemmän. Lisäksi kuvaajasta näkee heti, ovatko pisteet suoralla eli sopiiko malli. Kuvaajasta näkee myös, onko joukossa poikkeava piste, joka pitää tarkistaa.",
       "practice": "Kertaa suoran sovittaminen ja vakiotermi luvussa [*Graafinen esitys ja suoran sovittaminen*](fy1-4.html)."

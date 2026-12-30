@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4cd40d018dfaa612
+CONTENT-HASH: 299e495442c5d5d9
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY3/fy3-10/inquiry.json:71 — "Simulaation … Simulaatiossa" repeats. — "Lukemissa paine kaksinkertaistui. Simulaatiossa hiukkaset …"
+None.
 
 ## Checked
-- batch delta review: "simulation readings" wording, solution phrase and ideal-gas qualifier are clear and consistent; figures and simulation legible.
+Ydinajatuksen pallokuvaus, palautteet, check-2:n kerroinvirkkeet, kriteerit ja kalvot.

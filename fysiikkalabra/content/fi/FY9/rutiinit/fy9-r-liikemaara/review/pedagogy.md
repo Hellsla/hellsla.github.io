@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 2e7254e27d73dba2
+CONTENT-HASH: 869117323902bc2a
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,4 +10,5 @@ None.
 None.
 
 ## Checked
-Situation, question, seven solution steps and error feedback in fi, en and fi-easy; ranges and sample rows of every variant. Masses and speeds are realistic; unit conversions are practised one at a time; each feedback matches its error formula and reveals no number.
+- 1 changed template rows read.
+- km/h conversion feedback read.

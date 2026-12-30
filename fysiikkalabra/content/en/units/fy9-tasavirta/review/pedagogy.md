@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5a9fadec88faa789
+CONTENT-HASH: 3ad5d9ee14f4e713
 
-Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-none
+None.
 
 ## Polish
-none
+None.
 
 ## Checked
-s-tehtävän pisteytys: t = 10,4/7,5 = 1,387 h ja s = 27,7 km, laskettu; vanhaa 1,39 h -muotoa ei jäänyt jakson md- eikä json-teksteihin. figures.py:n piiri-johdinmuutos: sivun kuva on webp-kuvitus, jossa sarjapiiri on katkeamaton (katsottu); unit.md ei muuttunut. Aiemmasta deltasta: energia on W koko jaksossa (myös exit-ticket ja s6 d), jäljelle jäävät E:t ovat lähdejännitettä. en vastaa fi-lähdettä muutetuilla riveillä (pisteet, luvut, desimaalipiste).
+- 2 changed en rows in the list read.
+- s2 a and s6 b sanity rows read: battery comparison and 30 tank heatings replace vaguer wording.

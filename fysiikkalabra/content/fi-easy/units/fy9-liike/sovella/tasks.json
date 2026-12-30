@@ -530,7 +530,7 @@
           "points": 5,
           "text": "Arvioi toinen kannanotto. Laske kuljettajan keskinopeus osuudella.",
           "hints": [
-            "Ajoiko kuljettaja kumpaakin nopeutta yhtä kauan?",
+            "Ajoiko kuljettaja kummallakin nopeudella yhtä kauan?",
             "Keskinopeus on koko siirtymä jaettuna koko ajalla: $v_\\text{ka} = \\dfrac{\\Delta x}{t_1 + t_2}$. Nopeuksien keskiarvo on eri asia.",
             "Laske kummankin osan aika erikseen: $t_1 = \\dfrac{\\Delta x_1}{v_1}$ ja $t_2 = \\dfrac{\\Delta x_2}{v_2}$."
           ],
@@ -558,7 +558,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Kannanotto on väärä. Nopeuksien keskiarvo olisi oikein vain, jos kumpaakin nopeutta ajettaisiin yhtä kauan. Kuljettaja ajoi nopeammin pidemmän matkan, ja keskinopeus ylittää rajan."
+              "detail": "Kannanotto on väärä. Nopeuksien keskiarvo olisi oikein vain, jos kummallakin nopeudella ajettaisiin yhtä kauan. Kuljettaja ajoi pidemmän matkan suuremmalla nopeudella, ja keskinopeus ylittää rajan."
             }
           ]
         },

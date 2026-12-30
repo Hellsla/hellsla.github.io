@@ -102,7 +102,7 @@
           "hints": [
             "Mihin raitoihin katkeaminen vaikuttaa? Muuttuuko ehjien raitojen jännite, kun yksi haara poistuu?",
             "Rinnankytkennässä jokaisen haaran yli on sama jännite. Kokonaisvirta on haarojen virtojen summa: $I = I_1 + I_2 + \\dots$",
-            "Päättele ensin, mitä yhdelle ehjälle raidalle tapahtuu. Laske sitten, montako raitaa johtaa virtaa. Käytä lauseketta $P = UI$. Mieti lopuksi, minkä lasin kohdan lämmitys loppuu."
+            "Päättele ensin, mitä yhdelle ehjälle raidalle tapahtuu. Laske sitten, montako raitaa johtaa virtaa. Käytä lauseketta $P = UI$. Mieti lopuksi, missä kohdassa lasi ei enää lämpene."
           ],
           "criteria": [
             {
@@ -485,7 +485,7 @@
           "hints": [
             "Lamppu ja paristojen sisäinen resistanssi ovat samassa silmukassa. Mikä on silloin piirin kokonaisresistanssi?",
             "Virta on $I = \\dfrac{E}{R + R_\\text{s}}$. Lampun teho on $P = RI^2$ ja paristojen lähdeteho on $EI$. Osuus on lampun teho jaettuna lähdeteholla.",
-            "Laske ensin virta $I$ b-kohdan arvoilla. Laske sitten lampun teho ja lähdeteho erikseen ja jaa ne."
+            "Laske ensin virta $I$ b-kohdan arvoilla. Laske sitten lampun teho ja lähdeteho erikseen ja jaa lampun teho lähdeteholla."
           ],
           "answer": {
             "value": 4.11,
@@ -701,7 +701,7 @@
           "points": 5,
           "text": "Arvioi ryhmän johtopäätös.",
           "hints": [
-            "Kuinka tarkkoja kolme resistanssia ovat? Mahtuvatko ne virherajojen puitteissa samalle arvolle?",
+            "Kuinka tarkkoja kolme resistanssia ovat? Sopiiko sama resistanssin arvo kaikkiin kolmeen tulokseen virherajojen puitteissa?",
             "Laske mittauksille 2 ja 3 virherajat kuten a-kohdassa. Merkitse jokaisen resistanssin väli $R \\pm \\Delta R$. Ohmin lain mukaan resistanssi $R = \\dfrac{U}{I}$ ei riipu jännitteestä.",
             "Onko resistanssin muutos virherajoja suurempi? Jos on, mikä sen voisi aiheuttaa? Tarkista tehon $P = UI$ avulla."
           ],
@@ -899,11 +899,11 @@
           "id": "d",
           "kind": "calc",
           "points": 3,
-          "text": "Suihkussa käytetään $10\\,\\text{min}$ ajan $40\\,{}^\\circ\\text{C}$:n vettä $8{,}0\\,\\text{l}$ minuutissa. Vesi on lämmitetty $15\\,{}^\\circ\\text{C}$:sta. Kuinka paljon sähköenergiaa suihkun lämmin vesi vastaa?",
+          "text": "Suihkussa käytetään $10\\,\\text{min}$:n ajan $40\\,{}^\\circ\\text{C}$:n vettä $8{,}0\\,\\text{l}$ minuutissa. Vesi on lämmitetty $15\\,{}^\\circ\\text{C}$:sta. Kuinka paljon sähköenergiaa suihkun lämmin vesi vastaa?",
           "hints": [
-            "Mitä suihkuun lämmitettävälle vedelle tapahtuu? Kuinka suuri on veden massa? Kuinka paljon lämpötila nousee kylmästä vedestä?",
+            "Mihin energiaa kuluu, kun suihkun vesi lämmitetään? Kuinka suuri on veden massa? Kuinka paljon lämpötila nousee kylmästä vedestä?",
             "Veden lämmittämiseen tarvittava energia on $W = cm\\Delta T$. Sähköenergia kilowattitunteina saadaan jouleista: $1\\,\\text{kWh} = 3{,}6 \\cdot 10^6\\,\\text{J}$.",
-            "Laske massa. Vettä kuluu $8{,}0\\,\\text{l}$ minuutissa $10\\,\\text{min}$ ajan, ja yhden litran massa on $1{,}0\\,\\text{kg}$. Lämpötilan muutos on suihkuveden ja kylmän veden lämpötilojen erotus. Muunna lopuksi joulet kilowattitunneiksi."
+            "Laske massa. Vettä kuluu $8{,}0\\,\\text{l}$ minuutissa $10\\,\\text{min}$:n ajan, ja yhden litran massa on $1{,}0\\,\\text{kg}$. Lämpötilan muutos on suihkuveden ja kylmän veden lämpötilojen erotus. Muunna lopuksi joulet kilowattitunneiksi."
           ],
           "answer": {
             "value": 2.328,
@@ -1050,7 +1050,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Laske lampun ja vastuksen teho c-kohdan kytkennässä. Kuinka suuri osa pariston tehosta muuttuu lampussa?",
+          "text": "Laske lampun ja vastuksen teho c-kohdan kytkennässä. Kuinka suuren osan pariston tehosta lamppu ottaa?",
           "hints": [
             "Mistä pariston teho muodostuu? Mitä tehoa verrataan mihin, kun lasketaan lampussa muuttuva osuus?",
             "Teho on jännitteen ja virran tulo: $P = UI$. Laske se lampulle, vastukselle ja paristolle kunkin omalla jännitteellä.",

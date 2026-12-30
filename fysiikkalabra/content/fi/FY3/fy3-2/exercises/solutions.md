@@ -92,7 +92,7 @@
 
 ## fy3-2-L3-01
 **Annettu:** huippuvoima $F = 40\,\text{N}$; voima kasvaa nollasta arvoon $F$ matkalla $s_1 = 0{,}50\,\text{m}$, pysyy vakiona matkalla $s_2 = 1{,}0\,\text{m}$ ja pienenee nollaan matkalla $s_3 = 0{,}50\,\text{m}$; koko matka $s = 2{,}0\,\text{m}$
-**Kysytty:** voiman matkan suhteen keskimääräinen suuruus $F_\text{ka}$ newtoneina
+**Kysytty:** voiman keskiarvo $F_\text{ka}$ matkan suhteen newtoneina
 **Periaate:** Voima muuttuu, joten työ on $(s,F)$-kuvaajan pinta-ala. Keskimääräinen voima on se vakiovoima, joka tekisi saman työn samalla matkalla, joten $W = F_\text{ka}\, s$.
 **Kuvaajan lukeminen:** Kuvaaja on puolisuunnikas: nouseva kolmio ($0\ldots 0{,}50\,\text{m}$, korkeus $40\,\text{N}$), vaakasuora osa suorakulmiona ($0{,}50\ldots 1{,}5\,\text{m}$, korkeus $40\,\text{N}$) ja laskeva kolmio ($1{,}5\ldots 2{,}0\,\text{m}$, korkeus $40\,\text{N}$). Työ on näiden kolmen pinta-alan summa.
 **Kaava:** $$\begin{aligned} W &= \tfrac{1}{2} F s_1 + F s_2 + \tfrac{1}{2} F s_3 \\ W &= F_\text{ka}\, s \\ F_\text{ka} &= \dfrac{W}{s} \end{aligned}$$
@@ -165,7 +165,7 @@ $$\begin{aligned} W_1 &= 0{,}5 \cdot (18{,}0 + 17{,}2)\,\text{N} \\ &\quad \cdot
 ## fy3-2-L2-06
 **Annettu:** massa $m = 62\,\text{kg}$, askelmia 18 kappaletta, askelman korkeus $0{,}17\,\text{m}$, nousuajat $8{,}1\,\text{s}$, $7{,}8\,\text{s}$ ja $8{,}4\,\text{s}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** keskimääräinen teho $P$ watteina
-**Periaate:** Tasaisella vauhdilla nostovoima on yhtä suuri kuin oppilaan paino, ja työ lasketaan vain painon nostamisesta portaiden korkeudelle: $W = m g h$. Teho on tämä työ jaettuna nousuajalla. Toistetuista ajoista käytetään keskiarvoa, koska yksittäisen ajanoton satunnaisvirhe pienenee keskiarvossa.
+**Periaate:** Tasaisella vauhdilla nostovoima on yhtä suuri kuin opiskelijan paino, ja työ lasketaan vain painon nostamisesta portaiden korkeudelle: $W = m g h$. Teho on tämä työ jaettuna nousuajalla. Toistetuista ajoista käytetään keskiarvoa, koska yksittäisen ajanoton satunnaisvirhe pienenee keskiarvossa.
 **Kaava:** $$\begin{aligned} P &= \dfrac{W}{t_\text{ka}} \\ W &= m g h \\ h &= n\, h_1 \\ P &= \dfrac{m g h}{t_\text{ka}} \\ &= \dfrac{m g\, n\, h_1}{t_\text{ka}} \end{aligned}$$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:**
@@ -175,17 +175,17 @@ $$\begin{aligned} \textstyle\sum t &= 8{,}1\,\text{s} + 7{,}8\,\text{s} + 8{,}4\
 **Järkevyys:** Karkea arvio: paino on noin $600\,\text{N}$ ja korkeus noin $3\,\text{m}$, joten työ on noin $1800\,\text{J}$ ja teho $\tfrac{1800\,\text{J}}{8\,\text{s}} \approx 225\,\text{W}$. Kolmen aikamittauksen vaihteluväli $7{,}8\ldots 8{,}4\,\text{s}$ vastaa tehoa $222\ldots 239\,\text{W}$, joten tulos $230\,\text{W}$ on tämän välin sisällä. Portaita nopeasti nousevan ihmisen teho on satoja watteja.
 
 ## fy3-2-L2-07
-**Annettu:** massa $m = 40\,\text{kg}$, nostokorkeus $h = 1{,}5\,\text{m}$, nosto hidas, $g = 9{,}81\,\text{m/s}^2$; oppilaan tulos $60\,\text{J}$
-**Mallivastaus:** Virhe: oppilas käytti kaavassa $W = F s$ voimana massan lukuarvoa $40$, vaikka massa ei ole voima. Nostovoima on painon suuruinen, $F = m g$, ja se on laskettava newtoneina. Oikea työ on $W = m g h \approx 590\,\text{J}$.
-**Kysytty:** oppilaan virhe ja nostovoiman tekemä oikea työ $W$ jouleina
-**Periaate:** Oppilas sijoitti kaavaan $W = F s$ voiman paikalle massan luvun $40$. Massa ei ole voima: hitaassa nostossa nostovoima on yhtä suuri kuin paino $G = m g$, ja se on tuotava laskuun newtoneina. Työ on tämän voiman ja nostokorkeuden tulo.
+**Annettu:** massa $m = 40\,\text{kg}$, nostokorkeus $h = 1{,}5\,\text{m}$, nosto hidas, $g = 9{,}81\,\text{m/s}^2$; opiskelijan tulos $60\,\text{J}$
+**Mallivastaus:** Virhe: opiskelija käytti kaavassa $W = F s$ voimana massan lukuarvoa $40$, vaikka massa ei ole voima. Nostovoima on painon suuruinen, $F = m g$, ja se on laskettava newtoneina. Oikea työ on $W = m g h \approx 590\,\text{J}$.
+**Kysytty:** opiskelijan virhe ja nostovoiman tekemä oikea työ $W$ jouleina
+**Periaate:** Opiskelija sijoitti kaavaan $W = F s$ voiman paikalle massan luvun $40$. Massa ei ole voima: hitaassa nostossa nostovoima on yhtä suuri kuin paino $G = m g$, ja se on tuotava laskuun newtoneina. Työ on tämän voiman ja nostokorkeuden tulo.
 **Kaava:** $$\begin{aligned} W &= F h \\ F &= G \\ G &= m g \\ W &= m g h \end{aligned}$$
 **Muunnokset:** Massa on kilogrammoina ja korkeus metreinä, joten muunnoksia ei tarvita. Painon yksikkö on newton: $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$.
 **Sijoitus:**
 
 $$\begin{aligned} G &= 40\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2} = 392{,}4\,\text{N} \\ W &= 392{,}4\,\text{N} \cdot 1{,}5\,\text{m} = 588{,}6\,\text{J} \end{aligned}$$
 **Vastaus:** $590\,\text{J}$, kaksi merkitsevää numeroa kuten massassa $40\,\text{kg}$ ja korkeudessa $1{,}5\,\text{m}$.
-**Järkevyys:** Oppilaan tulos on lähes kymmenesosa oikeasta, mikä vastaa tekijää $g \approx 9{,}81\,\text{m/s}^2$, joka jäi pois. Karkea arvio: paino on noin $400\,\text{N}$, joten $400\,\text{N} \cdot 1{,}5\,\text{m} = 600\,\text{J}$. Yksiköt: oppilaan luku $40$ oli massa kilogrammoina eikä newtoneina, joten tulo ei voinut olla jouleja.
+**Järkevyys:** Opiskelijan tulos on noin kymmenesosa oikeasta, koska laskusta jäi pois tekijä $g \approx 9{,}81\,\text{m/s}^2$. Karkea arvio: paino on noin $400\,\text{N}$, joten $400\,\text{N} \cdot 1{,}5\,\text{m} = 600\,\text{J}$. Yksiköt: opiskelijan luku $40$ oli massa kilogrammoina eikä newtoneina, joten tulo ei voinut olla jouleja.
 
 ## fy3-2-L3-04
 **Annettu:** taulukosta $(s, F)$: $(2{,}0\,\text{cm};\ 1{,}9\,\text{N})$, $(4{,}0\,\text{cm};\ 4{,}2\,\text{N})$, $(6{,}0\,\text{cm};\ 5{,}8\,\text{N})$, $(8{,}0\,\text{cm};\ 8{,}1\,\text{N})$, $(10{,}0\,\text{cm};\ 10{,}0\,\text{N})$; venymä $s_\text{max} = 10{,}0\,\text{cm}$; nostettava massa $m = 0{,}20\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$
@@ -224,7 +224,7 @@ $$\begin{aligned} G &= 450\,\text{kg} \cdot 9{,}81\,\dfrac{\text{m}}{\text{s}^2}
 **Järkevyys:** Karkea arvio: paino on noin $4400\,\text{N}$ ja nopeus noin $0{,}8\,\text{m/s}$, joten teho on noin $3500\,\text{W}$. Vertailu d) on johdonmukainen: sovitetun suoran antama työ $P t$ ja taulukon pisteestä laskettu $m g h$ eroavat alle prosentin. Kilowattien teho on uskottava rakennusnosturin nostomoottorille, kun vain nostotyö otetaan huomioon.
 
 ## fy3-2-L2-08
-**Kysytty:** kuinka monta kertaa $W_1$ on työ, kun kuminauha venytetään $20\,\text{cm}$:iin alusta lukien, ja miksi
+**Kysytty:** kuinka moninkertainen työ on $W_1$:een verrattuna, kun kuminauha venytetään alusta $20\,\text{cm}$:iin, ja miksi
 **Periaate:** Voima kasvaa tasaisesti nollasta, joten työ ei ole tulo $F s$ vaan $(s,F)$-kuvaajan pinta-ala. Ala on kolmio, jonka kanta on venytys $s$ ja korkeus voiman suurin arvo $F$, joten työ on $W = \dfrac{1}{2} F s$.
 **Mallivastaus:** Venytys $10\,\text{cm}$:iin:
 
@@ -243,8 +243,8 @@ Suhde on $4{,}0\,\text{J} : 1{,}0\,\text{J} = 4$, joten työ on $4\,W_1$. Syy on
 **Kaava:** $$\begin{aligned} m &= \rho V \\ G &= m g \\ W &= G h \\ &= m g h \\ &= \rho V g h \end{aligned}$$
 **Muunnokset:** Tiheys on jo yksikössä $\text{kg/m}^3$: $7{,}8 \cdot 10^{3}\,\text{kg/m}^3 = 7800\,\text{kg/m}^3$. Lopuksi $\text{J}$ muutetaan kilojouleiksi: $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $m = 7800\,\text{kg/m}^3 \cdot 0{,}020\,\text{m}^3 = 156\,\text{kg}$ ja $W = 156\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 12\,\text{m} = 18\,364\,\text{J} = 18{,}4\,\text{kJ}$
-**Vastaus:** $18\,\text{kJ}$, kaksi merkitsevää numeroa kuten tiheydessä ja tilavuudessa. Tiheys $\rho = 7{,}8 \cdot 10^{3}\,\text{kg/m}^3$ on MAFY-taulukosta *Tiheyksiä: Kiinteiden aineiden tiheyksiä*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Palkin massa $156\,\text{kg}$ on järkevä: kuutiometri terästä painaa noin $7{,}8$ tonnia, ja palkin tilavuus on vain $0{,}020$ tästä. Paino on noin $1{,}5\,\text{kN}$, ja nosto $12\,\text{m}$ korkeuteen vaatii noin $1{,}5\,\text{kN} \cdot 12\,\text{m} \approx 18\,\text{kJ}$.
+**Vastaus:** $18\,\text{kJ}$, kaksi merkitsevää numeroa kuten tiheydessä ja tilavuudessa. Tiheys $\rho = 7{,}8 \cdot 10^{3}\,\text{kg/m}^3$ on MAFY-taulukosta *Tiheyksiä: Kiinteiden aineiden tiheyksiä*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
+**Järkevyys:** Palkin massa $156\,\text{kg}$ on järkevä: kuutiometri terästä painaa noin $7{,}8$ tonnia, ja palkin tilavuus on vain $0{,}020$ tästä. Paino on noin $1{,}5\,\text{kN}$, ja nosto $12\,\text{m}$:n korkeuteen vaatii noin $1{,}5\,\text{kN} \cdot 12\,\text{m} \approx 18\,\text{kJ}$:n työn.
 
 ## fy3-2-L2-09
 **Annettu:** kuvaajasta luettuna voima $F_1 = 25\,\text{N}$ matkalla $0\ldots 6\,\text{m}$ ja $F_2 = 10\,\text{N}$ matkalla $6\ldots 10\,\text{m}$; kokonaismatka $s = 10\,\text{m}$

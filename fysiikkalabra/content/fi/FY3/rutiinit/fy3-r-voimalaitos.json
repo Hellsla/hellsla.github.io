@@ -12,7 +12,7 @@
     "**Muunnokset.** Ei muunnoksia: tehojen suhteessa yksiköt supistuvat.",
     "**Sijoitus.** $E_\\text{o}=\\dfrac{{{po}}\\,\\text{MW}}{{{pe}}\\,\\text{MW}}\\cdot {{e}}\\,\\text{MWh}$",
     "**Vastaus.** $E_\\text{o}\\approx {{a}}\\,\\text{MWh}$ (kolme merkitsevää numeroa).",
-    "**Järkevyys.** Polttoainetta kuluu enemmän energiaa kuin sähköä saadaan, noin kolminkertaisesti."
+    "**Järkevyys.** Polttoaineen energiaa kuluu noin kolme kertaa niin paljon kuin sähköenergiaa saadaan."
    ],
    "kuva_alt": "Pylväskuvaaja: teho 400 MW polttoaineessa, 350 MW kattilan jälkeen, 150 MW höyrykierron jälkeen ja 140 MW sähkönä."
   },
@@ -26,13 +26,13 @@
     "**Muunnokset.** Prosentit desimaalilukuina: esimerkiksi $50\\,\\%=0{,}50$.",
     "**Sijoitus.** $P_\\text{s}={{e1}}\\,\\%\\cdot {{e2}}\\,\\%\\cdot {{e3}}\\,\\%\\cdot {{p}}\\,\\text{MW}$",
     "**Vastaus.** $P_\\text{s}\\approx {{a}}\\,\\text{MW}$ (kolme merkitsevää numeroa).",
-    "**Järkevyys.** Sähköteho on pienempi kuin heikoimman vaiheen antama osuus polttoainetehosta."
+    "**Järkevyys.** Sähköteho on pienempi kuin polttoaineteho kerrottuna pienimmällä hyötysuhteella."
    ]
   }
  },
  "virheet": {
   "kertoi": "Kerroit hyötysuhteella. Polttoaineen energiaa kuluu enemmän kuin sähköä saadaan, joten hyötysuhteella jaetaan.",
   "pylvas": "Luit väärän pylvään. Sähköteho on viimeinen pylväs $P_3$.",
-  "yksi": "Käytit vain yhtä hyötysuhdetta. Kerro kaikkien vaiheiden hyötysuhteet."
+  "yksi": "Käytit vain yhtä hyötysuhdetta. Kerro kaikkien vaiheiden hyötysuhteet keskenään."
  }
 }

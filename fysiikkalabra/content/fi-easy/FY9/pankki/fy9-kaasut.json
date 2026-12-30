@@ -154,7 +154,7 @@
         "fy3-4",
         "fy3-10"
       ],
-      "nimi": "Rengaspaineen mittari",
+      "nimi": "Autonrenkaan painemittari",
       "kysymys": "Autonrenkaan mittari näyttää $180\\,\\text{kPa}$. Ilmanpaine on $101\\,\\text{kPa}$. Mikä on renkaan ilman koko paine?",
       "choices": [
         {
@@ -244,7 +244,7 @@
         "**Kuvan lukeminen:** Asteikkojen askeleet ovat yhtä suuret. Kelvinasteikon luku on $273{,}15$ suurempi kuin celsiusasteikon.",
         "**Periaate:** $T = \\theta + 273{,}15$.",
         "**Sijoitus:** $T = 37 + 273{,}15 = 310{,}15\\,\\text{K} \\approx 310\\,\\text{K}$.",
-        "**Järkevyys:** Ruumiinlämpö on yli $0\\,{}^\\circ\\text{C}$. Siksi kelvinluku on yli $273$."
+        "**Järkevyys:** Ruumiinlämpö on $37$ astetta yli $0\\,{}^\\circ\\text{C}$:n. Siksi kelvinluku on $37$ suurempi kuin $273{,}15$."
       ]
     },
     {
@@ -423,7 +423,7 @@
         "**Periaate:** Käytetään tilanyhtälöä $pV = nRT$. Siitä $p = \\dfrac{nRT}{V}$.",
         "**Muunnos:** $V = 10{,}0\\,\\text{l} = 0{,}0100\\,\\text{m}^3$.",
         "**Sijoitus:** $p = \\dfrac{0{,}50\\,\\text{mol} \\cdot 8{,}31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 300\\,\\text{K}}{0{,}0100\\,\\text{m}^3} = 124\\,650\\,\\text{Pa} \\approx 125\\,\\text{kPa}$.",
-        "**Järkevyys:** Paine on vähän ilmanpainetta suurempi. Se sopii pieneen kaasumäärään."
+        "**Järkevyys:** Yksi mooli kaasua täyttää huoneenlämmössä ja ilmanpaineessa noin $24$ litraa. Puoli moolia kymmenessä litrassa on vähän ahtaammalla. Siksi paine on vähän ilmanpainetta suurempi."
       ]
     },
     {

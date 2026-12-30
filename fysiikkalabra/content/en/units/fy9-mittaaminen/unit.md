@@ -836,7 +836,7 @@ The chain for handling data is *table → calculated column → graph → analys
 |---|---|---|
 | slope of a line $\tfrac{\Delta y}{\Delta x}$ | rate of change, if the dependence is linear | $[y]/[x]$ |
 | slope of the tangent of a curve (graphical differentiation) | rate of change at that moment: speed $v$ from an $s(t)$ graph, acceleration $a$ from a $v(t)$ graph | $[y]/[x]$ |
-| area between the curve and the horizontal axis (graphical integration) | the sum of the products $y \cdot x$: distance $s$ from a $v(t)$ graph, work $W$ from an $F(x)$ graph | $[y] \cdot [x]$ |
+| area between the curve and the horizontal axis (graphical integration) | the sum of the products $y \cdot \Delta x$: distance $s$ from a $v(t)$ graph, work $W$ from an $F(x)$ graph | $[y] \cdot [x]$ |
 
 Draw the tangent at the point of contact and read its slope from two points of the tangent far apart, not from measured points. Split the area into rectangles and triangles. In an exam answer write where you read from and what it means: “The tangent passes through the points $(\ldots)$ and $(\ldots)$, so the speed is $v = \tfrac{\Delta s}{\Delta t} = \ldots$” or “The triangle under the line: distance $s = \tfrac{1}{2} \cdot \ldots \cdot \ldots = \ldots$”.
 

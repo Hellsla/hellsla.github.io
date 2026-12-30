@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 36ce3341337e515a
+CONTENT-HASH: 4aed58582c8cb007
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: "its temperature change is three times as large" is clear and matches the ratio 30 K : 10 K = 3 in the same solution.
-- Judged from the packet diff and the surrounding solution; captures not opened.
+Järkevyyslauseen "About a millimetre per metre" -muutos; englanti on luontevaa.

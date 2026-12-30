@@ -49,7 +49,7 @@
       "id": "pred-n",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste: kaksi kertaa enemmän hiukkasia",
+      "title": "Ennuste: hiukkasmäärä kaksinkertaistuu",
       "prompt": "Laatikossa on 100 hiukkasta $300\\,\\text{K}$:n lämpötilassa. Hiukkasia lisätään, kunnes niitä on 200. Lämpötila ja tilavuus pysyvät samoina. Miten kaasun paine muuttuu?",
       "justify": true,
       "reveal": {
@@ -59,12 +59,12 @@
       "choices": [
         {
           "text": "Paine ei muutu, koska lämpötila ja tilavuus pysyvät samoina.",
-          "feedback": "Simulaation lukemissa paine kasvoi hiukkasmäärän mukana. Paine syntyy, kun hiukkaset osuvat seiniin. Hiukkasia on kaksi kertaa enemmän, ja ne liikkuvat yhtä nopeasti. Silloin osumia on sekunnissa kaksi kertaa enemmän. Kaksinkertainen hiukkasmäärä antaa kaksinkertaisen paineen."
+          "feedback": "Simulaation lukemissa paine kasvoi hiukkasmäärän mukana. Paine syntyy, kun hiukkaset osuvat seiniin. Hiukkasia on kaksi kertaa niin paljon, ja ne liikkuvat yhtä nopeasti. Silloin osumia on sekunnissa kaksi kertaa niin paljon. Kaksinkertainen hiukkasmäärä antaa kaksinkertaisen paineen."
         },
         {
           "text": "Paine kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin. Samassa lämpötilassa ja tilavuudessa paine on verrannollinen hiukkasmäärään. Hiukkasia on kaksi kertaa enemmän, joten seiniin osuu sekunnissa kaksi kertaa enemmän hiukkasia. Jokainen osuma on samanlainen kuin ennen."
+          "feedback": "Mallissa käy juuri näin. Samassa lämpötilassa ja tilavuudessa paine on verrannollinen hiukkasmäärään. Hiukkasia on kaksi kertaa niin paljon, joten seiniin osuu sekunnissa kaksi kertaa niin monta hiukkasta. Jokainen osuma on samanlainen kuin ennen."
         },
         {
           "text": "Paine kasvaa, mutta vähemmän kuin kaksinkertaiseksi, koska hiukkaset ovat toistensa tiellä.",
@@ -381,7 +381,7 @@
       "choices": [
         {
           "text": "Paine pitäisi sijoittaa kilopascaleina, $101\\,\\text{kPa}$.",
-          "feedback": "Paine on sijoitettu oikein. Tilavuus on kuutiometreinä. Silloin paine sijoitetaan pascaleina, koska $1\\,\\text{Pa}\\cdot\\text{m}^3 = 1\\,\\text{J}$ sopii yhteen $R$:n yksikön kanssa. Kilopascaleilla ja kuutiometreillä tulos olisi tuhat kertaa väärä. Virhe on jossakin muualla."
+          "feedback": "Paine on sijoitettu oikein. Tilavuus on kuutiometreinä. Silloin paine sijoitetaan pascaleina, koska $1\\,\\text{Pa}\\cdot\\text{m}^3 = 1\\,\\text{J}$ sopii yhteen $R$:n yksikön kanssa. Kilopascaleilla ja kuutiometreillä tulos olisi vain tuhannesosa oikeasta. Virhe on jossakin muualla."
         },
         {
           "text": "Lämpötila on celsiusasteina.",
@@ -513,12 +513,12 @@
       "title": "4. Selitä punnituksen avulla",
       "prompt": "Selitä punnituksen ja tilanyhtälön avulla, miksi kahdessa yhtä suuressa astiassa on yhtä monta moolia kaasua, kun paine ja lämpötila ovat samat. Kaasun laji ei vaikuta tähän. Miksi kaasut silti painavat eri verran?",
       "criteria": [
-        "Sanon, että punnituksessa $m/M$ eli ainemäärä oli kaikilla kaasuilla lähes sama.",
-        "Sanon, että tilanyhtälöstä saadaan $n = pV/(RT)$. Siinä ei ole kaasun laatuun liittyvää suuretta: $R$ on sama kaikille kaasuille.",
-        "Sanon, että mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta.",
-        "Selitän massojen eron moolimassalla: $m = nM$, ja raskaamman kaasun hiukkaset ovat raskaampia."
+        "Kerroin, että punnituksessa $m/M$ eli ainemäärä oli kaikilla kaasuilla lähes sama.",
+        "Kerroin, että tilanyhtälöstä saadaan $n = pV/(RT)$. Siinä ei ole kaasun laatuun liittyvää suuretta: $R$ on sama kaikille kaasuille.",
+        "Kerroin, että mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta.",
+        "Selitin massojen eron moolimassalla: $m = nM$, ja raskaamman kaasun hiukkaset ovat raskaampia."
       ],
-      "model": "Punnituksessa jokaisella neljällä kaasulla oli sama paine, tilavuus ja lämpötila. Osamäärä $m/M$ oli kaikilla lähes sama: heliumilla $0{,}2075\\,\\text{mol}$ ja hiilidioksidilla $0{,}2068\\,\\text{mol}$. Tilanyhtälö selittää tämän. Siinä $n = pV/(RT)$, ja moolinen kaasuvakio $R$ on sama kaikille kaasuille. Samat $p$, $V$ ja $T$ antavat siis saman ainemäärän kaasun laadusta riippumatta. Mooli on aina sama hiukkasmäärä, joten hiukkasia on yhtä monta. Massat eroavat, koska $m = nM$. Hiilidioksidihiukkanen on paljon raskaampi kuin heliumhiukkanen. Siksi sama ainemäärä hiilidioksidia painaa noin 11 kertaa enemmän.",
+      "model": "Punnituksessa jokaisella neljällä kaasulla oli sama paine, tilavuus ja lämpötila. Osamäärä $m/M$ oli kaikilla lähes sama: heliumilla $0{,}2075\\,\\text{mol}$ ja hiilidioksidilla $0{,}2068\\,\\text{mol}$. Tilanyhtälö selittää tämän. Siinä $n = pV/(RT)$, ja moolinen kaasuvakio $R$ on sama kaikille kaasuille. Samat $p$, $V$ ja $T$ antavat siis saman ainemäärän kaasun laadusta riippumatta. Mooli on aina sama hiukkasmäärä, joten hiukkasia on yhtä monta. Massat eroavat, koska $m = nM$. Hiilidioksidihiukkanen on paljon raskaampi kuin heliumhiukkanen. Siksi sama ainemäärä hiilidioksidia painaa noin 11 kertaa niin paljon.",
       "optional": true
     },
     {

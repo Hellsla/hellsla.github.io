@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: db55be7fdad9ec46
+CONTENT-HASH: e6caf2027a052c49
 
-Delta review (24.12.2026, claude/fy9-vastausrajat against 8255b78357 (#2039)): the cyclist inquiry task (initial speed 5.0 m/s, new answer, mistake values and one new feedback), beside #2039's unit.md; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,10 +10,8 @@ None.
 None.
 
 ## Checked
-- Source diff (sailymislait2.diff), including the new feedback (not visible in captures; wording is correct).
-- sailymislait-pyoraily-en-360, all 3 pieces (opened in round 1; not re-opened now): formulas fit, nothing clipped.
-- #2039's change to the recognition chart's aria-label does not touch the task; both use the energy principle. No conflict.
-- 1280 px captures not opened.
+- Read all 1 changed en rows outside the task bank in the old/new list (Sovella 1): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- No en capture of this unit opened: judged from the list only, rendering not inspected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

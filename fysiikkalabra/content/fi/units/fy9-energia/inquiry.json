@@ -2,7 +2,7 @@
  "version": 1,
  "contribution": "Kertaustunti kokoaa FY2-moduulin energian säilymisen, tehon, kilowattitunnin, hyötysuhteen, lämpöarvon ja tuotantotapojen vertailun sekä FY3:n työn ja voimalaitoksen energiaketjun yhdeksi malliksi ja harjoittaa niistä ylioppilaskokeen tyyppisiä tehtäviä: energiavirtakuviot, kerrottavat hyötysuhteet, tehon ja energian erottaminen, yksikkömuunnokset sijoittamalla, aineiston kuvaaja ja tuotantotapojen perusteltu vertailu.",
  "learn": [
-  "ratkaisemaan energia-, teho- ja hyötysuhdetehtäviä yksiköt sijoittaen",
+  "ratkaisemaan energia-, teho- ja hyötysuhdetehtäviä ja sijoittamaan yksiköt laskuihin",
   "laatimaan ja tulkitsemaan energiavirtakuvioita, energiaketjuja ja kulutusaineiston kuvaajia",
   "arvioimaan energiantuotantotapoja ja väitteitä perustellusti"
  ],
@@ -121,7 +121,7 @@
    "prompt": "Ilmakuivan polttopuun lämpöarvo on $15\\,\\text{MJ/kg}$ ja bensiinin $43\\,\\text{MJ/kg}$. Kumpi vapauttaa palaessaan enemmän energiaa: $2{,}0\\,\\text{kg}$ puuta vai $1{,}0\\,\\text{kg}$ bensiiniä?",
    "choices": [
     {
-     "text": "Puu, koska sitä on kaksi kertaa enemmän massaa.",
+     "text": "Puu, koska sen massa on kaksinkertainen.",
      "feedback": "Massa on kaksinkertainen, mutta lämpöarvo on alle puolet. Vapautuva energia on $Q = Hm$: puu $30\\,\\text{MJ}$, bensiini $43\\,\\text{MJ}$. Kertaa luvussa *Polttoaineet ja lämpöarvo*."
     },
     {
@@ -261,7 +261,7 @@
    "choices": [
     {
      "text": "Pumpun hyötysuhde on $350\\,\\%$, joten se tuottaa osan energiasta tyhjästä.",
-     "feedback": "Energiaa ei synny tyhjästä. Pumppu siirtää huoneeseen ulkoilman lämpöä, noin $2{,}5\\,\\text{kW}$, ja sähkö tuo loput $1{,}0\\,\\text{kW}$. Hyötysuhteeksi ei siksi kutsuta lukua $3{,}5$, vaan sitä sanotaan lämpökertoimeksi."
+     "feedback": "Energiaa ei synny tyhjästä. Pumppu siirtää huoneeseen ulkoilman lämpöä, noin $2{,}5\\,\\text{kW}$, ja sähkö tuo loput $1{,}0\\,\\text{kW}$. Lukua $3{,}5$ ei siksi kutsuta hyötysuhteeksi vaan lämpökertoimeksi."
     },
     {
      "text": "Pumppu siirtää ulkoilman lämpöä sisälle, joten lämpöteho voi olla sähkötehoa suurempi.",
@@ -331,7 +331,7 @@
    "stage": "sovella",
    "type": "numeric",
    "title": "Polttoaineesta pyöriin",
-   "prompt": "Sähköauton moottori antaa maantiellä mekaanista tehoa $15\\,\\text{kW}$. Sähkö tuotetaan lauhdevoimalassa (hyötysuhde $38\\,\\%$), sähköverkon siirron hyötysuhde on $96\\,\\%$, latauksen ja akun $90\\,\\%$ ja moottorin $90\\,\\%$. Kuinka suuri polttoaineteho voimalassa tarvitaan tämän ajon ylläpitämiseen? Vastaa kilowatteina.",
+   "prompt": "Sähköauton moottori antaa maantiellä mekaanista tehoa $15\\,\\text{kW}$. Sähkö tuotetaan lauhdevoimalassa (hyötysuhde $38\\,\\%$), sähköverkon siirron hyötysuhde on $96\\,\\%$, latauksen ja akun $90\\,\\%$ ja moottorin $90\\,\\%$. Kuinka suuri polttoaineteho voimalassa tarvitaan, jotta auto voi ajaa tällä teholla? Vastaa kilowatteina.",
    "answer": 50.76,
    "unit": "kW",
    "tolerance": 0.03,
@@ -354,7 +354,7 @@
      "feedback": "Otit huomioon vain voimalan hyötysuhteen. Myös siirto, lataus ja moottori hukkaavat osan tehosta."
     }
    ],
-   "solution": "**Annettu:** moottorin antama teho $P_\\text{a} = 15\\,\\text{kW}$; hyötysuhteet $\\eta_1 = 38\\,\\%$ (voimala), $\\eta_2 = 96\\,\\%$ (siirto), $\\eta_3 = 90\\,\\%$ (lataus ja akku) ja $\\eta_4 = 90\\,\\%$ (moottori)\n\n**Kysytty:** voimalan polttoaineteho $P_0$ kilowatteina\n\n**Periaate:** Vaiheet ovat peräkkäin: kunkin vaiheen hyötyteho on seuraavan ottama teho. Hyötysuhteen määritelmästä $\\eta = \\tfrac{P_\\text{a}}{P_\\text{o}}$ saadaan kunkin vaiheen antama teho sen ottamasta tehosta, ja tehot sijoitetaan peräkkäin (luku *Energiantuotanto ja voimalaitosten hyötysuhde*).\n\n**Kaava:** Vaiheiden antamat tehot ovat $P_1 = \\eta_1 P_0$, $P_2 = \\eta_2 P_1$, $P_3 = \\eta_3 P_2$ ja $P_\\text{a} = \\eta_4 P_3$. Sijoittamalla peräkkäin $P_\\text{a} = \\eta_1\\,\\eta_2\\,\\eta_3\\,\\eta_4\\,P_0$, joten $P_0 = \\dfrac{P_\\text{a}}{\\eta_1\\,\\eta_2\\,\\eta_3\\,\\eta_4}$\n\n**Muunnokset:** Prosentit desimaaliluvuiksi: $38\\,\\% = 0{,}38$, $96\\,\\% = 0{,}96$ ja $90\\,\\% = 0{,}90$. Teho voi jäädä kilowateiksi, koska vastaus kysytään kilowatteina.\n\n**Sijoitus:** $P_0 = \\dfrac{15\\,\\text{kW}}{0{,}38 \\cdot 0{,}96 \\cdot 0{,}90 \\cdot 0{,}90} = \\dfrac{15\\,\\text{kW}}{0{,}2955} = 50{,}76\\,\\text{kW}$\n\n**Vastaus:** $51\\,\\text{kW}$, kaksi merkitsevää numeroa kuten teho $15\\,\\text{kW}$ ja hyötysuhteet.\n\n**Järkevyys:** Ketjun hyötysuhde $0{,}30$ on pienempi kuin heikoimman vaiheen $0{,}38$, kuten kertolaskussa pitää. Polttoainetehoa tarvitaan noin kolminkertaisesti moottorin tehoon nähden, ja tarkistus $$\n0{,}2955 \\cdot 50{,}76\\,\\text{kW} = 15{,}0\\,\\text{kW}\n$$ täsmää."
+   "solution": "**Annettu:** moottorin antama teho $P_\\text{a} = 15\\,\\text{kW}$; hyötysuhteet $\\eta_1 = 38\\,\\%$ (voimala), $\\eta_2 = 96\\,\\%$ (siirto), $\\eta_3 = 90\\,\\%$ (lataus ja akku) ja $\\eta_4 = 90\\,\\%$ (moottori)\n\n**Kysytty:** voimalan polttoaineteho $P_0$ kilowatteina\n\n**Periaate:** Vaiheet ovat peräkkäin: kunkin vaiheen hyötyteho on seuraavan ottama teho. Hyötysuhteen määritelmästä $\\eta = \\tfrac{P_\\text{a}}{P_\\text{o}}$ saadaan kunkin vaiheen antama teho sen ottamasta tehosta, ja tehot sijoitetaan peräkkäin (luku *Energiantuotanto ja voimalaitosten hyötysuhde*).\n\n**Kaava:** Vaiheiden antamat tehot ovat $P_1 = \\eta_1 P_0$, $P_2 = \\eta_2 P_1$, $P_3 = \\eta_3 P_2$ ja $P_\\text{a} = \\eta_4 P_3$. Sijoittamalla peräkkäin $P_\\text{a} = \\eta_1\\,\\eta_2\\,\\eta_3\\,\\eta_4\\,P_0$, joten $P_0 = \\dfrac{P_\\text{a}}{\\eta_1\\,\\eta_2\\,\\eta_3\\,\\eta_4}$\n\n**Muunnokset:** Prosentit desimaaliluvuiksi: $38\\,\\% = 0{,}38$, $96\\,\\% = 0{,}96$ ja $90\\,\\% = 0{,}90$. Teho voi jäädä kilowateiksi, koska vastaus kysytään kilowatteina.\n\n**Sijoitus:** $P_0 = \\dfrac{15\\,\\text{kW}}{0{,}38 \\cdot 0{,}96 \\cdot 0{,}90 \\cdot 0{,}90} = \\dfrac{15\\,\\text{kW}}{0{,}2955} = 50{,}76\\,\\text{kW}$\n\n**Vastaus:** $51\\,\\text{kW}$, kaksi merkitsevää numeroa kuten teho $15\\,\\text{kW}$ ja hyötysuhteet.\n\n**Järkevyys:** Ketjun hyötysuhde $0{,}30$ on pienempi kuin heikoimman vaiheen $0{,}38$, kuten kertolaskussa pitää. Polttoainetehon on oltava yli kolminkertainen moottorin tehoon verrattuna, ja tarkistus $$\n0{,}2955 \\cdot 50{,}76\\,\\text{kW} = 15{,}0\\,\\text{kW}\n$$ täsmää."
   },
   {
    "id": "pelletti",
@@ -414,7 +414,7 @@
      "feedback": "Tämä on nostotyö kilojouleina. Teho on työ jaettuna ajalla $30\\,\\text{s}$."
     }
    ],
-   "solution": "**Annettu:** massa $m = 800\\,\\text{kg}$, nostokorkeus $h = 24\\,\\text{m}$, aika $t = 30\\,\\text{s}$, hyötysuhde $\\eta = 75\\,\\%$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** moottorin ottama teho $P_\\text{o}$ kilowatteina\n\n**Periaate:** Kuorma nousee tasaisella nopeudella, joten nostovoima on yhtä suuri kuin paino $mg$ ja nostotyö on $mgh$ (luku *Työ ja energia*). Hyötyteho on työ jaettuna ajalla, ja moottori ottaa tehon, josta vain osa $\\eta$ tulee hyödyksi.\n\n**Kaava:** $P_\\text{a} = \\dfrac{mgh}{t}$ ja $\\eta = \\dfrac{P_\\text{a}}{P_\\text{o}}$, joten $P_\\text{o} = \\dfrac{mgh}{\\eta\\,t}$\n\n**Muunnokset:** $75\\,\\% = 0{,}75$ ja lopuksi $1\\,\\text{W} = 0{,}001\\,\\text{kW}$. Muut suureet ovat perusyksiköissä.\n\n**Sijoitus:** $P_\\text{o} = \\dfrac{800\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 24\\,\\text{m}}{0{,}75 \\cdot 30\\,\\text{s}} = \\dfrac{188\\,352\\,\\text{J}}{22{,}5\\,\\text{s}} = 8371\\,\\text{W} = 8{,}371\\,\\text{kW}$\n\n**Vastaus:** $8{,}4\\,\\text{kW}$, kaksi merkitsevää numeroa kuten korkeus $24\\,\\text{m}$, aika $30\\,\\text{s}$ ja hyötysuhde $75\\,\\%$.\n\n**Järkevyys:** Hyötyteho on $188\\,352\\,\\text{J} : 30\\,\\text{s} \\approx 6{,}3\\,\\text{kW}$, ja moottori ottaa siitä neljä kolmasosaa, noin $8{,}4\\,\\text{kW}$. Teho on sähkökiukaan luokkaa, mikä sopii tavarahissin moottorille."
+   "solution": "**Annettu:** massa $m = 800\\,\\text{kg}$, nostokorkeus $h = 24\\,\\text{m}$, aika $t = 30\\,\\text{s}$, hyötysuhde $\\eta = 75\\,\\%$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** moottorin ottama teho $P_\\text{o}$ kilowatteina\n\n**Periaate:** Kuorma nousee tasaisella nopeudella, joten nostovoima on yhtä suuri kuin paino $mg$ ja nostotyö on $mgh$ (luku *Työ ja energia*). Hyötyteho on työ jaettuna ajalla, ja moottori ottaa tehon, josta vain osa $\\eta$ tulee hyödyksi.\n\n**Kaava:** $P_\\text{a} = \\dfrac{mgh}{t}$ ja $\\eta = \\dfrac{P_\\text{a}}{P_\\text{o}}$, joten $P_\\text{o} = \\dfrac{mgh}{\\eta\\,t}$\n\n**Muunnokset:** $75\\,\\% = 0{,}75$ ja lopuksi $1\\,\\text{W} = 0{,}001\\,\\text{kW}$. Muut suureet ovat perusyksiköissä.\n\n**Sijoitus:** $P_\\text{o} = \\dfrac{800\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 24\\,\\text{m}}{0{,}75 \\cdot 30\\,\\text{s}} = \\dfrac{188\\,352\\,\\text{J}}{22{,}5\\,\\text{s}} = 8371\\,\\text{W} = 8{,}371\\,\\text{kW}$\n\n**Vastaus:** $8{,}4\\,\\text{kW}$, kaksi merkitsevää numeroa kuten korkeus $24\\,\\text{m}$, aika $30\\,\\text{s}$ ja hyötysuhde $75\\,\\%$.\n\n**Järkevyys:** Hyötyteho on $188\\,352\\,\\text{J} : 30\\,\\text{s} \\approx 6{,}3\\,\\text{kW}$, ja moottorin ottama teho on siitä neljä kolmasosaa, noin $8{,}4\\,\\text{kW}$. Teho on sähkökiukaan luokkaa, mikä sopii tavarahissin moottorille."
   },
   {
    "id": "lisaa",
@@ -483,12 +483,12 @@
    "title": "3. Selitä",
    "prompt": "Kaupungin yhteistuotantovoimalan kokonaishyötysuhde on $88\\,\\%$ ja sähköhyötysuhde $30\\,\\%$. Valtuutettu sanoo: ”Lauhdevoimalan hyötysuhde on vain $40\\,\\%$, joten yhteistuotanto on yli kaksi kertaa parempi tapa tuottaa sähköä.” Arvioi väite. Selitä, mistä hyötysuhteiden ero johtuu ja miksi lukuja ei voi suoraan verrata.",
    "criteria": [
-    "Vastaus kertoo, että kokonaishyötysuhteessa hyödyksi lasketaan sekä sähkö että kaukolämpö, lauhdevoimalassa vain sähkö.",
-    "Vastaus kertoo, että lauhdevoimalassa lauhduttimen lämpö menee hukkaan, yhteistuotannossa se lämmittää kaukolämpövettä.",
-    "Vastaus vertaa sähköhyötysuhteita: yhteistuotannossa $30\\,\\%$ on jopa pienempi kuin lauhdevoimalan $40\\,\\%$.",
-    "Vastaus perustelee, että sähkö on arvokkaampaa kuin kaukolämpö, joten väite ”kaksi kertaa parempi” ei pidä sähkön osalta."
+    "Kerroin, että kokonaishyötysuhteessa hyödyksi lasketaan sekä sähkö että kaukolämpö, lauhdevoimalassa vain sähkö.",
+    "Kerroin, että lauhdevoimalassa lauhduttimen lämpö menee hukkaan, yhteistuotannossa se lämmittää kaukolämpövettä.",
+    "Vertasin sähköhyötysuhteita: yhteistuotannossa $30\\,\\%$ on jopa pienempi kuin lauhdevoimalan $40\\,\\%$.",
+    "Perustelin, että sähkö on arvokkaampaa kuin kaukolämpö, joten väite ”kaksi kertaa parempi” ei pidä paikkaansa sähkön osalta."
    ],
-   "model": "Väite ei pidä. Yhteistuotannon $88\\,\\%$ on kokonaishyötysuhde: hyödyksi lasketaan sekä sähkö ($30\\,\\%$ polttoainetehosta) että kaukolämpö ($58\\,\\%$). Lauhdevoimalan $40\\,\\%$ on pelkkä sähköhyötysuhde. Ero johtuu lauhduttimen lämmöstä: lauhdevoimalassa se siirtyy mereen tai järveen hukkalämpönä, yhteistuotannossa sillä lämmitetään kaukolämpövettä. Sähköä yhteistuotanto tuottaa samasta polttoaineesta jopa vähemmän, koska höyry lauhdutetaan korkeammassa lämpötilassa. Sähkö ja lämpö eivät myöskään ole yhtä arvokkaita: sähköllä voi tehdä mitä tahansa ja sitä voi siirtää kauas, kaukolämpö kelpaa vain lämmitykseen lähellä. Yhteistuotanto on siis tehokas tapa tuottaa sähköä *ja* lämpöä, kun lämpöä tarvitaan, mutta ei kaksi kertaa parempi sähkön tuottaja.",
+   "model": "Väite ei pidä paikkaansa. Yhteistuotannon $88\\,\\%$ on kokonaishyötysuhde: hyödyksi lasketaan sekä sähkö ($30\\,\\%$ polttoainetehosta) että kaukolämpö ($58\\,\\%$). Lauhdevoimalan $40\\,\\%$ on pelkkä sähköhyötysuhde. Ero johtuu lauhduttimen lämmöstä: lauhdevoimalassa se siirtyy mereen tai järveen hukkalämpönä, yhteistuotannossa sillä lämmitetään kaukolämpövettä. Sähköä yhteistuotanto tuottaa samasta polttoaineesta jopa vähemmän, koska höyry lauhdutetaan korkeammassa lämpötilassa. Sähkö ja lämpö eivät myöskään ole yhtä arvokkaita: sähköllä voi tehdä mitä tahansa ja sitä voi siirtää kauas, kaukolämpö kelpaa vain lämmitykseen lähellä. Yhteistuotanto on siis tehokas tapa tuottaa sähköä *ja* lämpöä, kun lämpöä tarvitaan, mutta ei kaksi kertaa parempi sähkön tuottaja.",
    "practice": "Kertaa yhteistuotanto ja kokonaishyötysuhde luvussa [*Energiantuotanto ja voimalaitosten hyötysuhde*](fy3-15.html)."
   },
   {

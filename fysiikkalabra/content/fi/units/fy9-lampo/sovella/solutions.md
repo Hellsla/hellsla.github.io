@@ -21,7 +21,7 @@ Q &= 54\,000\,\text{kg} \cdot (4190 \cdot 15{,}0 \\
 \end{aligned}
 $$
 **Vastaus:** $21{,}9\,\text{GJ}$, kolme merkitsevää numeroa kuten kerroksen paksuus $3{,}00\,\text{cm}$ ja veden lämpötila $15{,}0\,{}^\circ\text{C}$. Jään jäähtymisen $4{,}0\,\text{K}$ kaksi numeroa koskee vain pientä termiä.
-**Järkevyys:** Vaiheittain $Q_\text{v} = 3{,}39\,\text{GJ}$, $Q_\text{s} = 18{,}0\,\text{GJ}$ ja $Q_\text{j} = 0{,}454\,\text{GJ}$, ja summa on sama $21{,}9\,\text{GJ}$. Pyöristetyillä luvuilla $54\,\text{t} \cdot 400\,\text{kJ/kg} \approx 22\,\text{GJ}$. Kilowattitunteina se on noin $6100\,\text{kWh}$, saman verran kuin omakotitalon sähkö noin vuodessa, mikä sopii suureen jääalaan.
+**Järkevyys:** Vaiheittain $Q_\text{v} = 3{,}39\,\text{GJ}$, $Q_\text{s} = 18{,}0\,\text{GJ}$ ja $Q_\text{j} = 0{,}454\,\text{GJ}$, ja summa on sama $21{,}9\,\text{GJ}$. Pyöristetyillä luvuilla $54\,\text{t} \cdot 400\,\text{kJ/kg} \approx 22\,\text{GJ}$. Kilowattitunteina se on noin $6100\,\text{kWh}$, saman verran kuin omakotitalossa kuluu sähköä noin vuodessa, mikä sopii suureen jääalaan.
 
 ### b)
 **Annettu:** a-kohdan $Q = 2{,}188 \cdot 10^{10}\,\text{J}$, kylmäkoneen teho $P = 350\,\text{kW}$
@@ -73,7 +73,7 @@ $$
 ### c)
 **Annettu:** lämpöhäviö $k_\text{h} = 150\,\text{W/K}$ eli $150\,\text{W}$ kelviniä kohti, sisällä $21\,{}^\circ\text{C}$, ulkona $-10\,{}^\circ\text{C}$; b-kohdan $P = 1667\,\text{W}$
 **Kysytty:** takan osuus lämmöntarpeesta prosentteina
-**Periaate:** Sisälämpötila pysyy vakiona, kun lämmitys antaa yhtä suuren tehon kuin taloa lähtee. Lähtevä teho on verrannollinen sisä- ja ulkolämpötilan eroon kuten $P = UA\Delta T$ (luku *Lämmön siirtyminen, energiatasapaino ja ilmastonmuutos*).
+**Periaate:** Sisälämpötila pysyy vakiona, kun lämmitysteho on yhtä suuri kuin teho, jolla lämpöä siirtyy talosta ulos. Lähtevä teho on verrannollinen sisä- ja ulkolämpötilan eroon kuten $P = UA\Delta T$ (luku *Lämmön siirtyminen, energiatasapaino ja ilmastonmuutos*).
 **Kaava:** $P_\text{h} = k_\text{h}\,(T_\text{sisä} - T_\text{ulko})$ ja osuus $= \dfrac{P}{P_\text{h}} = \dfrac{P}{k_\text{h}\,(T_\text{sisä} - T_\text{ulko})}$
 **Muunnokset:** Lämpötilaero on sama kelvineinä: $21\,{}^\circ\text{C} - (-10\,{}^\circ\text{C}) = 31\,\text{K}$. Suhdeluku muutetaan prosenteiksi kertomalla luvulla $100\,\%$.
 **Sijoitus:** $P_\text{h} = 150\,\tfrac{\text{W}}{\text{K}} \cdot 31\,\text{K} = 4650\,\text{W}$ ja osuus $= \dfrac{1667\,\text{W}}{4650\,\text{W}} = 0{,}358 = 35{,}8\,\%$
@@ -295,13 +295,13 @@ s &= \dfrac{21\,537\,\text{J} - 1890\,\text{J} - 2996\,\text{J}}{0{,}0500\,\text
 &= 333\,\text{kJ/kg}
 \end{aligned}
 $$
-**Vastaus:** $333\,\text{kJ/kg}$, kolme merkitsevää numeroa kuten mittaustulokset. Ryhmän johtopäätös ei pidä: korjattu tulos on taulukkoarvon $334\,\text{kJ/kg}$ mukainen, ja ero johtui virheellisestä oletuksesta, ei taulukosta. Muki ei myöskään selitä eroa. Muki oli alussa huoneenlämpöinen ($21{,}0\,{}^\circ\text{C}$) ja loppulämpötila $14{,}3\,{}^\circ\text{C}$ on sitä alempi, joten muki jäähtyy ja luovuttaa energiaa jäälle. Kun ryhmä jättää mukin huomiotta, jäälle laskettu energia jää liian pieneksi ja ryhmän tulos liian pieneksi, ei liian suureksi. Muki ei siis voi selittää liian suurta tulosta. Lisäksi sen lämpökapasiteetti on vain muutama $\text{J/K}$ ja korjattu arvo on jo taulukon mukainen.
+**Vastaus:** $333\,\text{kJ/kg}$, kolme merkitsevää numeroa kuten mittaustulokset. Ryhmän johtopäätös ei pidä paikkaansa: korjattu tulos on taulukkoarvon $334\,\text{kJ/kg}$ mukainen, ja ero johtui virheellisestä oletuksesta, ei taulukosta. Muki ei myöskään selitä eroa. Muki oli alussa huoneenlämpöinen ($21{,}0\,{}^\circ\text{C}$) ja loppulämpötila $14{,}3\,{}^\circ\text{C}$ on sitä alempi, joten muki jäähtyy ja luovuttaa energiaa jäälle. Kun ryhmä jättää mukin huomiotta, jäälle laskettu energia jää liian pieneksi ja ryhmän tulos liian pieneksi, ei liian suureksi. Muki ei siis voi selittää liian suurta tulosta. Lisäksi sen lämpökapasiteetti on vain muutama $\text{J/K}$ ja korjattu arvo on jo taulukon mukainen.
 **Järkevyys:** Jään lämpeneminen vie $1890\,\text{J}$ eli vain noin $9\,\%$ veden luovuttamasta lämmöstä, mutta jaettuna pienellä jäämassalla se on $38\,\text{kJ/kg}$, juuri tulosten ero $371 - 333$. Korjattu arvo poikkeaa taulukosta alle prosentin, mikä on mittausten tarkkuuden rajoissa.
 
 ### c)
 **Kysytty:** kolme parannusta mittaukseen ja niiden perustelut
 **Periaate:** Luotettava mittaus poistaa systemaattiset virheet tai ottaa ne huomioon ja pienentää satunnaisvirhettä toistoilla (luku *Mittaaminen ja mittauksen luotettavuus*).
-**Mallivastaus:** Ensiksi jää otetaan jäävesiastiasta, jossa se on sulamassa ja siis tasan $0\,{}^\circ\text{C}$:ista, ja sen pinta kuivataan paperilla juuri ennen kuin se pudotetaan veteen. Silloin laskun oletus pätee, eikä jään pinnalla oleva vesi kasvata mitattua jäämassaa. Toinen tapa on mitata jään lämpötila ja ottaa lämpeneminen huomioon kuten b-kohdassa. Toiseksi jään massa määritetään erotuksena: muki ja vesi punnitaan ennen jään lisäämistä ja sulamisen jälkeen, jolloin punnittu massa on juuri se jää, joka päätyi veteen eikä käsittelyn aikana sulanut tai pudonnut jää vääristä tulosta. Kolmanneksi lämmönvaihtoa ympäristön kanssa pienennetään: mukissa on kansi, ja alkulämpötila valitaan niin, että se on yhtä paljon huoneenlämmön yläpuolella kuin loppulämpötila sen alapuolella, jolloin huoneesta tuleva ja huoneeseen lähtevä lämpö lähes kumoavat toisensa. Lopuksi mittaus toistetaan useita kertoja, ja tuloksena ilmoitetaan keskiarvo ja tulosten vaihtelu.
+**Mallivastaus:** Ensiksi jää otetaan jäävesiastiasta, jossa se on sulamassa ja siis tasan $0\,{}^\circ\text{C}$:ista, ja sen pinta kuivataan paperilla juuri ennen kuin se pudotetaan veteen. Silloin laskun oletus pätee, eikä jään pinnalla oleva vesi kasvata mitattua jäämassaa. Toinen tapa on mitata jään lämpötila ja ottaa lämpeneminen huomioon kuten b-kohdassa. Toiseksi jään massa määritetään erotuksena: muki ja vesi punnitaan ennen jään lisäämistä ja sulamisen jälkeen, jolloin punnittu massa on juuri se jää, joka päätyi veteen. Käsittelyn aikana sulanut tai pudonnut jää ei silloin vääristä tulosta. Kolmanneksi lämmönvaihtoa ympäristön kanssa pienennetään: mukissa on kansi, ja alkulämpötila valitaan niin, että se on yhtä paljon huoneenlämmön yläpuolella kuin loppulämpötila sen alapuolella, jolloin huoneesta tuleva ja huoneeseen lähtevä lämpö lähes kumoavat toisensa. Lopuksi mittaus toistetaan useita kertoja, ja tuloksena ilmoitetaan keskiarvo ja tulosten vaihtelu.
 
 ### Yleisiä virheitä
 - Sulamisveden lämpeneminen $0\,{}^\circ\text{C}$:sta lopputilaan unohdetaan, jolloin a-kohdassa saadaan noin $431\,\text{kJ/kg}$.
@@ -338,7 +338,7 @@ $$ ja $85\,\% = 0{,}85$.
 **Muunnokset:** $4{,}0\,\text{km} = 4{,}0 \cdot 1000\,\text{m} = 4000\,\text{m}$.
 **Sijoitus:** $mgh = 1600\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 250\,\text{m} = 3\,924\,000\,\text{J}$, $Fs = 450\,\text{N} \cdot 4000\,\text{m} = 1\,800\,000\,\text{J}$ ja $\Delta T = \dfrac{0{,}85 \cdot 2\,124\,000\,\text{J}}{13\,500\,\tfrac{\text{J}}{\text{K}}} = \dfrac{1\,805\,400\,\text{J}}{13\,500\,\tfrac{\text{J}}{\text{K}}} = 133{,}7\,\text{K}$
 **Vastaus:** noin $1{,}3 \cdot 10^{2}\,\text{K}$ eli $130\,\text{K}$, kaksi merkitsevää numeroa kuten matka $4{,}0\,\text{km}$.
-**Järkevyys:** Alamäki vapauttaa noin neljä kertaa enemmän energiaa jarruihin kuin yksi pysäytys nopeudesta $90\,\text{km/h}$ ($1{,}81\,\text{MJ}$ ja $0{,}43\,\text{MJ}$), joten nousu on noin neljä kertaa suurempi. Ilman jäähtymistä levyt kuumenisivat noin $150\,{}^\circ\text{C}$:seen, mikä on mahdollista: jarrulevyt kuumenevat ajossa usein satoihin asteisiin.
+**Järkevyys:** Alamäessä jarrulevyihin siirtyy noin neljä kertaa niin paljon energiaa kuin yhdessä pysäytyksessä nopeudesta $90\,\text{km/h}$ ($1{,}81\,\text{MJ}$ ja $0{,}43\,\text{MJ}$), joten lämpötila nousee noin neljä kertaa niin paljon. Ilman jäähtymistä levyt kuumenisivat noin $150\,{}^\circ\text{C}$:seen, mikä on mahdollista: jarrulevyt kuumenevat ajossa usein satoihin asteisiin.
 
 ### c)
 **Annettu:** b-kohdan levyihin tullut energia $Q = 1{,}805\,\text{MJ}$; levyjen lämpötila nousi $80\,\text{K}$; $c\,m_\text{l} = 13\,500\,\text{J/K}$
@@ -417,7 +417,7 @@ $$
 &= 0{,}4\,\%
 \end{aligned}
 $$ Se on mittaustarkkuuden sisällä, joten kappale voi olla alumiinia. Kuvaaja ei kuitenkaan todista sitä, koska muillakin aineilla voi olla lähes sama arvo.
-**Järkevyys:** Metallien ominaislämpökapasiteetit ovat satoja joulea kilogrammaa ja kelviniä kohti, ja tulos on samaa suuruusluokkaa; vesi ($4190\,\text{J/(kg}\cdot\text{K)}$) lämpenisi tällä teholla paljon hitaammin.
+**Järkevyys:** Metallien ominaislämpökapasiteetit ovat satoja jouleja kilogrammaa ja kelviniä kohti, ja tulos on samaa suuruusluokkaa; vesi ($4190\,\text{J/(kg}\cdot\text{K)}$) lämpenisi tällä teholla paljon hitaammin.
 
 ### c)
 **Annettu:** $m = 0{,}50\,\text{kg}$, $P = 100\,\text{W}$, $c = 900\,\text{J/(kg}\cdot\text{K)}$ b-kohdasta; alkulämpötila $20\,{}^\circ\text{C}$ ja loppulämpötila $100\,{}^\circ\text{C}$
@@ -433,11 +433,11 @@ t &= \dfrac{900\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}50\,\text{kg} \cdot 80\,\t
 \end{aligned}
 $$
 **Vastaus:** $t \approx 3{,}6 \cdot 10^{2}\,\text{s}$ eli $6{,}0\,\text{min}$, kaksi merkitsevää numeroa. Siirretty energia on $36\,\text{kJ}$.
-**Järkevyys:** Kuvaajan mukaan $40\,\text{K}$ nousu vie $180\,\text{s}$. Nousu $80\,\text{K}$ on kaksinkertainen, joten aika on $2 \cdot 180\,\text{s} = 360\,\text{s}$, sama tulos. Alumiinin taulukkoarvolla saataisiin $358\,\text{s}$.
+**Järkevyys:** Kuvaajan mukaan $40\,\text{K}$:n nousu vie $180\,\text{s}$. Nousu $80\,\text{K}$ on kaksinkertainen, joten aika on $2 \cdot 180\,\text{s} = 360\,\text{s}$, sama tulos. Alumiinin taulukkoarvolla saataisiin $358\,\text{s}$.
 
 ### d)
 **Kysytty:** miksi todellinen kuvaaja kaartuisi loivemmaksi
-**Periaate:** Energia säilyy. Vastuksen teho ei kaikki jää kappaleeseen, vaan lämmin kappale siirtää lämpönä energiaa ympäröivään ilmaan ja alustaan (luku *Lämmön siirtyminen, energiatasapaino ja ilmastonmuutos*).
+**Periaate:** Energia säilyy. Kaikki vastuksen luovuttama energia ei jää kappaleeseen, vaan lämmin kappale siirtää lämpönä energiaa ympäröivään ilmaan ja alustaan (luku *Lämmön siirtyminen, energiatasapaino ja ilmastonmuutos*).
 **Mallivastaus:** Mitä lämpimämpi kappale on suhteessa ympäristöön, sitä suurempi on ympäristöön siirtyvä lämpöteho. Alussa kappale on ympäristön lämpöinen ja siirtyvä teho on pieni, joten lähes koko teho $100\,\text{W}$ kasvattaa sisäenergiaa. Kappaleen lämmetessä ympäristöön siirtyy enemmän ja enemmän, ja sisäenergiaa kasvattava teho (vastuksen teho miinus ympäristöön siirtyvä teho) pienenee. Siksi lämpötila nousee yhä hitaammin ja kuvaaja loivenee. Kappaleen lämpötila lopulta tasaantuu arvoon, jossa ympäristöön siirtyvä teho on yhtä suuri kuin vastuksen teho. Tämän vuoksi a–c-kohdan idealisoitu aika $360\,\text{s}$ on todellisessa kokeessa liian lyhyt.
 
 ### Yleisiä virheitä
@@ -471,7 +471,7 @@ Q &= 2100\,\text{J/(kg}\cdot\text{K)} \\
 \end{aligned}
 $$
 **Vastaus:** $Q \approx 53{,}9\,\text{kJ}$, kolme merkitsevää numeroa kuten lähtötiedot.
-**Järkevyys:** Jään sulattaminen ($50{,}1\,\text{kJ}$) vie yli kymmenkertaisesti sen energian, joka tarvitaan jään lämmittämiseen ($3{,}78\,\text{kJ}$), vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe.
+**Järkevyys:** Jään sulattaminen ($50{,}1\,\text{kJ}$) vaatii yli kymmenkertaisen energian jään lämmittämiseen verrattuna ($3{,}78\,\text{kJ}$), vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe.
 
 ### b)
 **Annettu:** $m_\text{v} = 0{,}200\,\text{kg}$, $\Delta T_\text{v} = 24{,}0\,\text{K}$ (lämpötilasta $24{,}0\,{}^\circ\text{C}$ lämpötilaan $0\,{}^\circ\text{C}$), $c_\text{v} = 4190\,\text{J/(kg}\cdot\text{K)}$
@@ -640,14 +640,14 @@ p' &= 125{,}6\,\text{kPa} + 101{,}325\,\text{kPa} \\ &= 226{,}9\,\text{kPa}
 \end{aligned}
 $$
 **Vastaus:** Kokonaispaine on $p' \approx 227\,\text{kPa}$.
-**Järkevyys:** Paine on yli kaksinkertainen ilmanpaineeseen verrattuna, joten astian on kestettävä noin $126\,\text{kPa}$:n ylipaine. Höyryn tarvitsema vesi on vähän: $n = \dfrac{101\,325\,\text{Pa} \cdot 1{,}0 \cdot 10^{-3}\,\text{m}^3}{8{,}31\,\text{J/(mol K)} \cdot 373{,}15\,\text{K}} = 0{,}033\,\text{mol} \approx 0{,}6\,\text{g}$, joten jo muutama gramma nestettä riittää pitämään höyryn kylläisenä.
+**Järkevyys:** Paine on yli kaksinkertainen ilmanpaineeseen verrattuna, joten astian on kestettävä noin $126\,\text{kPa}$:n ylipaine. Höyryn syntymiseen tarvitaan vain vähän vettä: $n = \dfrac{101\,325\,\text{Pa} \cdot 1{,}0 \cdot 10^{-3}\,\text{m}^3}{8{,}31\,\text{J/(mol K)} \cdot 373{,}15\,\text{K}} = 0{,}033\,\text{mol} \approx 0{,}6\,\text{g}$, joten jo muutama gramma nestettä riittää pitämään höyryn kylläisenä.
 
 ### d)
 **Kysytty:** kuinka paljon ilman osapaine ja vesihöyryn paine kasvavat lämpötilasta $20\,{}^\circ\text{C}$ lämpötilaan $100\,{}^\circ\text{C}$, ja miksi höyryn paine kasvaa enemmän
 **Periaate:** Ilman ainemäärä ja tilavuus ovat vakioita, joten ilman paine kasvaa suoraan kelvinlämpötilan mukana: lämpötilasta $293{,}15\,\text{K}$ lämpötilaan $373{,}15\,\text{K}$ on kasvua $27\,\%$. Vesihöyryn määrä ei ole vakio: nesteen pinnalta haihtuu lisää hiukkasia, kunnes höyry on taas kylläistä.
 **Mallivastaus:** Ilman osapaine kasvaa $125{,}6 - 98{,}7 \approx 27\,\text{kPa}$. Vesihöyryn paine kasvaa $101{,}3 - 2{,}3 \approx 99\,\text{kPa}$, eli noin neljä kertaa niin paljon kuin ilman osapaine, ja se on noin $80\,\%$ kokonaispaineen kasvusta ($99 : 126$).
 
-Syy: ilmahiukkasia on koko ajan yhtä paljon, joten ilman paine kasvaa vain siksi, että hiukkaset liikkuvat nopeammin. Vesihöyryllä hiukkaset liikkuvat myös nopeammin, mutta lisäksi lämpimämmästä nesteestä irtoaa enemmän hiukkasia höyryyn, joten höyryn hiukkasmäärä kasvaa. Siksi kylläisen höyryn paine kasvaa paljon nopeammin kuin lämpötila: se on $101{,}325\,\text{kPa}$ eli yli 40 kertaa $2{,}339\,\text{kPa}$, vaikka kelvinlämpötila kasvoi vain $27\,\%$.
+Syy: ilmahiukkasia on koko ajan yhtä paljon, joten ilman paine kasvaa vain siksi, että hiukkaset liikkuvat nopeammin. Myös vesihöyryn hiukkaset liikkuvat nopeammin, mutta lisäksi lämpimämmästä nesteestä irtoaa enemmän hiukkasia höyryyn, joten höyryn hiukkasmäärä kasvaa. Siksi kylläisen höyryn paine kasvaa paljon nopeammin kuin lämpötila: se on $101{,}325\,\text{kPa}$ eli yli 40 kertaa $2{,}339\,\text{kPa}$, vaikka kelvinlämpötila kasvoi vain $27\,\%$.
 
 ### Yleisiä virheitä
 - a-kohdassa ilman osapaineeksi otetaan koko kokonaispaine $101\,\text{kPa}$ ja vesihöyry unohdetaan.

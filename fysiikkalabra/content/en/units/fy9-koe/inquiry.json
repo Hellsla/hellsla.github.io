@@ -652,7 +652,7 @@
       "type": "choice",
       "fold": "Review test FY6",
       "title": "16. Meters",
-      "prompt": "A student wants to measure the electric current through a desk lamp and the voltage across the lamp's terminals with multimeters. How are the meters connected?",
+      "prompt": "A student wants to measure the electric current through a small lamp connected to a battery and the voltage across the lamp's terminals with multimeters. How are the meters connected?",
       "choices": [
         {
           "text": "The ammeter in series with the lamp and the voltmeter in parallel with the lamp.",

@@ -19,7 +19,7 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa: Boylen laki",
-      "prompt": "Heliumia on mäntäsylinterissä $3{,}0\\,\\textsf{l}$ $100\\,\\text{kPa}$:n paineessa. Mäntää painetaan, kunnes kaasun tilavuus on $2{,}0\\,\\textsf{l}$. Lämpötila ja kaasun määrä eivät muutu. Mikä on kaasun paine nyt?",
+      "prompt": "Mäntäsylinterissä on $3{,}0\\,\\textsf{l}$ heliumia, jonka paine on $100\\,\\text{kPa}$. Mäntää painetaan, kunnes kaasun tilavuus on $2{,}0\\,\\textsf{l}$. Lämpötila ja kaasun määrä eivät muutu. Mikä on kaasun paine nyt?",
       "choices": [
         {
           "text": "$67\\,\\text{kPa}$",
@@ -45,7 +45,7 @@
       "id": "pred-n",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste: kaksi kertaa enemmän hiukkasia",
+      "title": "Ennuste: hiukkasmäärä kaksinkertaistuu",
       "prompt": "Laatikossa on 100 hiukkasta $300\\,\\text{K}$:n lämpötilassa. Hiukkasia lisätään, kunnes niitä on 200. Lämpötila ja tilavuus pysyvät samoina. Miten kaasun paine muuttuu?",
       "justify": true,
       "reveal": {
@@ -55,12 +55,12 @@
       "choices": [
         {
           "text": "Paine ei muutu, koska lämpötila ja tilavuus pysyvät samoina.",
-          "feedback": "Simulaation lukemissa paine kasvoi hiukkasmäärän mukana. Paine syntyy seiniin osuvista hiukkasista: kun hiukkasia on kaksi kertaa enemmän ja ne liikkuvat yhtä nopeasti, osumia on sekunnissa kaksi kertaa enemmän. Kaksinkertainen hiukkasmäärä antaa kaksinkertaisen paineen."
+          "feedback": "Simulaation lukemissa paine kasvoi hiukkasmäärän mukana. Paine syntyy seiniin osuvista hiukkasista: kun hiukkasia on kaksi kertaa niin paljon ja ne liikkuvat yhtä nopeasti, osumiakin on sekunnissa kaksi kertaa niin paljon. Kaksinkertainen hiukkasmäärä antaa kaksinkertaisen paineen."
         },
         {
           "text": "Paine kaksinkertaistuu.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: samassa lämpötilassa ja tilavuudessa paine on verrannollinen hiukkasmäärään. Kun hiukkasia on kaksi kertaa enemmän, seiniin osuu sekunnissa kaksi kertaa enemmän hiukkasia, ja jokainen osuma on samanlainen kuin ennen."
+          "feedback": "Mallissa käy juuri näin: samassa lämpötilassa ja tilavuudessa paine on verrannollinen hiukkasmäärään. Kun hiukkasia on kaksi kertaa niin paljon, seiniin osuu sekunnissa kaksi kertaa niin monta hiukkasta, ja jokainen osuma on samanlainen kuin ennen."
         },
         {
           "text": "Paine kasvaa, mutta vähemmän kuin kaksinkertaiseksi, koska hiukkaset ovat toistensa tiellä.",
@@ -126,7 +126,7 @@
         },
         {
           "text": "$m/M$ kasvaa samassa suhteessa kuin massa.",
-          "feedback": "Hiilidioksidi on noin 11 kertaa heliumia raskaampaa, mutta $m/M$ on molemmilla lähes sama, $0{,}2068\\,\\text{mol}$ ja $0{,}2075\\,\\text{mol}$. Moolimassa kasvaa samassa suhteessa kuin massa, joten osamäärä pysyy samana."
+          "feedback": "Hiilidioksidin massa on noin 11 kertaa niin suuri kuin heliumin, mutta $m/M$ on molemmilla lähes sama, $0{,}2068\\,\\text{mol}$ ja $0{,}2075\\,\\text{mol}$. Moolimassa kasvaa samassa suhteessa kuin massa, joten osamäärä pysyy samana."
         }
       ]
     },
@@ -139,7 +139,7 @@
       "choices": [
         {
           "text": "Ilmapallossa, koska ilmapallo on raskaampi.",
-          "feedback": "Punnituksessa ilman massa oli noin 7 kertaa heliumin massa ($6{,}02\\,\\text{g}$ ja $0{,}83\\,\\text{g}$), mutta kun massa jaetaan moolimassalla, kummastakin tulee lähes sama ainemäärä, $0{,}2076\\,\\text{mol}$ ja $0{,}2075\\,\\text{mol}$. Mooli on aina sama hiukkasmäärä, joten hiukkasia on yhtä monta. Massa kertoo hiukkasmäärän vain, jos hiukkaset ovat samanlaisia."
+          "feedback": "Punnituksessa ilman massa oli noin 7 kertaa niin suuri kuin heliumin massa ($6{,}02\\,\\text{g}$ ja $0{,}83\\,\\text{g}$), mutta kun massa jaetaan moolimassalla, kummastakin tulee lähes sama ainemäärä, $0{,}2076\\,\\text{mol}$ ja $0{,}2075\\,\\text{mol}$. Mooli on aina sama hiukkasmäärä, joten hiukkasia on yhtä monta. Massa kertoo hiukkasmäärän vain, jos hiukkaset ovat samanlaisia."
         },
         {
           "text": "Yhtä monta.",
@@ -208,7 +208,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: kuumempi kaasu, sama paine",
-      "intro": "Ratkaise haaste. Lämpötila on nyt $600\\,\\text{K}$ eli kaksi kertaa vertailutilan $300\\,\\text{K}$. Kirjaa ensin rivi $N = 100$ ja vertaa painetta Kokeen 1 riviin $N = 100$. Etsi sitten hiukkasmäärä, jolla mitattu paine on taas noin 1,00, ja kirjaa se. Paina joka muutoksen jälkeen *Nollaa mittaus* ja odota noin $2\\,\\text{s}$:n keskiarvo ennen kirjaamista.",
+      "intro": "Ratkaise haaste. Lämpötila on nyt $600\\,\\text{K}$ eli kaksi kertaa niin korkea kuin vertailutilassa ($300\\,\\text{K}$). Kirjaa ensin rivi $N = 100$ ja vertaa painetta Kokeen 1 riviin $N = 100$. Etsi sitten hiukkasmäärä, jolla mitattu paine on taas noin 1,00, ja kirjaa se. Paina joka muutoksen jälkeen *Nollaa mittaus* ja odota noin $2\\,\\text{s}$:n keskiarvo ennen kirjaamista.",
       "initial": {
         "N": 100,
         "T": 600,
@@ -250,7 +250,7 @@
         "mistakes": [
           {
             "value": 200,
-            "feedback": "Kun lämpötila nousee, paine kasvaa jo itsessään. Hiukkasmäärää pitää pienentää, ei kasvattaa: 200 hiukkasella $600\\,\\text{K}$:ssä paine olisi 4,00."
+            "feedback": "Jo lämpötilan nousu kasvattaa painetta. Hiukkasmäärää pitää pienentää, ei kasvattaa: 200 hiukkasella $600\\,\\text{K}$:ssä paine olisi 4,00."
           },
           {
             "value": 71,
@@ -336,7 +336,7 @@
         "Kerroin, että ainemäärä oli kaikilla kaasuilla sama.",
         "Kerroin, miten paine riippui hiukkasmäärästä ja lämpötilasta.",
         "Yhdistin havainnot tilanyhtälöön $pV = nRT$.",
-        "Erotin mallin tulokset ja esimerkkiaineiston."
+        "Erotin toisistaan mallin tulokset ja esimerkkiaineiston tulokset."
       ]
     },
     {
@@ -377,7 +377,7 @@
       "choices": [
         {
           "text": "Paine pitäisi sijoittaa kilopascaleina, $101\\,\\text{kPa}$.",
-          "feedback": "Paine on sijoitettu oikein. Kun tilavuus on kuutiometreinä, paine sijoitetaan pascaleina, koska $1\\,\\text{Pa}\\cdot\\text{m}^3 = 1\\,\\text{J}$ sopii yhteen $R$:n yksikön kanssa. Kilopascalit ja kuutiometrit yhdessä antaisivat tuhatkertaisesti väärän tuloksen. Virhe on muualla."
+          "feedback": "Paine on sijoitettu oikein. Kun tilavuus on kuutiometreinä, paine sijoitetaan pascaleina, koska $1\\,\\text{Pa}\\cdot\\text{m}^3 = 1\\,\\text{J}$ sopii yhteen $R$:n yksikön kanssa. Jos paine olisi kilopascaleina ja tilavuus kuutiometreinä, tulos olisi vain tuhannesosa oikeasta. Virhe on muualla."
         },
         {
           "text": "Lämpötila on celsiusasteina.",
@@ -396,7 +396,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Kuumailmapallon kuoren tilavuus on $2{,}80 \\cdot 10^3\\,\\text{m}^3$. Kuoren alaosa on auki, joten sisäilman paine on sama kuin ulkoilman, $101\\,\\text{kPa}$. Poltin lämmittää sisäilman $100\\,{}^\\circ\\text{C}$:een. Kuinka monta kilogrammaa ilmaa kuoren sisällä on? Ilman moolimassa on $29{,}0\\,\\text{g/mol}$, ja $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Oleta, että ilma on ideaalikaasua.",
+      "prompt": "Kuumailmapallon kuoren tilavuus on $2{,}80 \\cdot 10^3\\,\\text{m}^3$. Kuoren alaosa on auki, joten sisäilman paine on sama kuin ulkoilman, $101\\,\\text{kPa}$. Poltin lämmittää sisäilman $100\\,{}^\\circ\\text{C}$:seen. Kuinka monta kilogrammaa ilmaa kuoren sisällä on? Ilman moolimassa on $29{,}0\\,\\text{g/mol}$, ja $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Oleta, että ilma on ideaalikaasua.",
       "answer": 2640,
       "unit": "kg",
       "tolerance": 0.02,
@@ -415,14 +415,14 @@
           "feedback": "Sijoitit paineen kilopascaleina. $R$:n yksikkö on joule, ja $1\\,\\text{Pa}\\cdot\\text{m}^3 = 1\\,\\text{J}$, joten paine on pascaleina: $101\\,000\\,\\text{Pa}$."
         }
       ],
-      "solution": "**Annettu:** kuumailmapallon sisäilma, $V = 2{,}80 \\cdot 10^3\\,\\text{m}^3$, $p = 101\\,\\text{kPa}$, $\\theta = 100\\,{}^\\circ\\text{C}$, $M = 29{,}0\\,\\text{g/mol}$; $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$\n\n**Kysytty:** ilman massa $m$ kilogrammoina\n\n**Periaate:** Kuoren alaosa on auki, joten paine on sama kuin ulkoilmassa ja tilavuus on kuoren tilavuus. Tilanyhtälö ei anna massaa suoraan vaan ainemäärän, ja moolimassa muuttaa ainemäärän massaksi. Ilma käyttäytyy ideaalikaasuna.\n\n**Kaava:** $pV = nRT$ ja $m = nM$, joten $n = \\dfrac{pV}{RT}$ ja $m = \\dfrac{pVM}{RT}$\n\n**Muunnokset:** $p = 101\\,\\text{kPa} = 101\\,000\\,\\text{Pa}$, $T = (100 + 273{,}15)\\,\\text{K} = 373{,}15\\,\\text{K}$ ja $M = 29{,}0\\,\\text{g/mol} = 0{,}0290\\,\\text{kg/mol}$, jotta massa tulee kilogrammoina.\n\n**Sijoitus:**\n\n$$\\begin{aligned} n &= \\frac{101\\,000\\,\\text{Pa} \\cdot 2{,}80 \\cdot 10^3\\,\\text{m}^3}{8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}} \\cdot 373{,}15\\,\\text{K}} \\\\ &= 91\\,200\\,\\text{mol} \\\\ m &= 91\\,200\\,\\text{mol} \\cdot 0{,}0290\\,\\tfrac{\\text{kg}}{\\text{mol}} \\\\ &= 2644{,}8\\,\\text{kg} \\end{aligned}$$\n\n**Vastaus:** $2{,}64 \\cdot 10^3\\,\\text{kg}$, kolme merkitsevää numeroa. Rajoittavat tiedot ovat moolimassa $29{,}0\\,\\text{g/mol}$ ja tilavuus $2{,}80 \\cdot 10^3\\,\\text{m}^3$ (kolme numeroa); paine $101\\,\\text{kPa}$ ja lämpötila $373\\,\\text{K}$ (kokonaisasteesta $100\\,{}^\\circ\\text{C}$) ovat myös kolmen numeron arvoja.\n\n**Järkevyys:** Tavallinen ilma painaa noin $1{,}2\\,\\text{kg/m}^3$, joten $2{,}80 \\cdot 10^3\\,\\text{m}^3$ painaisi $20\\,{}^\\circ\\text{C}$:ssa noin $1{,}2 \\cdot 2800 = 3360\\,\\text{kg}$. Kuumassa ilmassa on samassa paineessa ja tilavuudessa vähemmän moolia, koska $T$ on suurempi: $3360\\,\\text{kg} \\cdot \\tfrac{293\\,\\text{K}}{373\\,\\text{K}} \\approx 2640\\,\\text{kg}$. Sisäilma on noin $3360\\,\\text{kg} - 2640\\,\\text{kg}$ eli $720\\,\\text{kg}$ kevyempää kuin sen syrjäyttämä ulkoilma, ja tämä ero kantaa pallon, korin ja matkustajat.",
+      "solution": "**Annettu:** kuumailmapallon sisäilma, $V = 2{,}80 \\cdot 10^3\\,\\text{m}^3$, $p = 101\\,\\text{kPa}$, $\\theta = 100\\,{}^\\circ\\text{C}$, $M = 29{,}0\\,\\text{g/mol}$; $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$\n\n**Kysytty:** ilman massa $m$ kilogrammoina\n\n**Periaate:** Kuoren alaosa on auki, joten paine on sama kuin ulkoilmassa ja tilavuus on kuoren tilavuus. Tilanyhtälö ei anna massaa suoraan vaan ainemäärän, ja moolimassa muuttaa ainemäärän massaksi. Ilma käyttäytyy ideaalikaasuna.\n\n**Kaava:** $pV = nRT$ ja $m = nM$, joten $n = \\dfrac{pV}{RT}$ ja $m = \\dfrac{pVM}{RT}$\n\n**Muunnokset:** $p = 101\\,\\text{kPa} = 101\\,000\\,\\text{Pa}$, $T = (100 + 273{,}15)\\,\\text{K} = 373{,}15\\,\\text{K}$ ja $M = 29{,}0\\,\\text{g/mol} = 0{,}0290\\,\\text{kg/mol}$, jotta massa tulee kilogrammoina.\n\n**Sijoitus:**\n\n$$\\begin{aligned} n &= \\frac{101\\,000\\,\\text{Pa} \\cdot 2{,}80 \\cdot 10^3\\,\\text{m}^3}{8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}} \\cdot 373{,}15\\,\\text{K}} \\\\ &= 91\\,200\\,\\text{mol} \\\\ m &= 91\\,200\\,\\text{mol} \\cdot 0{,}0290\\,\\tfrac{\\text{kg}}{\\text{mol}} \\\\ &= 2644{,}8\\,\\text{kg} \\end{aligned}$$\n\n**Vastaus:** $2{,}64 \\cdot 10^3\\,\\text{kg}$, kolme merkitsevää numeroa. Rajoittavat tiedot ovat moolimassa $29{,}0\\,\\text{g/mol}$ ja tilavuus $2{,}80 \\cdot 10^3\\,\\text{m}^3$ (kolme numeroa); paine $101\\,\\text{kPa}$ ja lämpötila $373\\,\\text{K}$ (kokonaisasteesta $100\\,{}^\\circ\\text{C}$) ovat myös kolmen numeron arvoja.\n\n**Järkevyys:** Huoneenlämpöisen ilman tiheys on noin $1{,}2\\,\\text{kg/m}^3$, joten $2{,}80 \\cdot 10^3\\,\\text{m}^3$ painaisi $20\\,{}^\\circ\\text{C}$:ssa noin $1{,}2 \\cdot 2800 = 3360\\,\\text{kg}$. Kuumassa ilmassa on samassa paineessa ja tilavuudessa vähemmän moolia, koska $T$ on suurempi: $3360\\,\\text{kg} \\cdot \\tfrac{293\\,\\text{K}}{373\\,\\text{K}} \\approx 2640\\,\\text{kg}$. Sisäilma on noin $3360\\,\\text{kg} - 2640\\,\\text{kg}$ eli $720\\,\\text{kg}$ kevyempää kuin sen syrjäyttämä ulkoilma, ja tämä ero kantaa pallon, korin ja matkustajat.",
       "optional": true
     },
     {
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä ratkaistaan yksi suure tilanyhtälöstä, taso 3 vaatii päättelyä."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävissä ratkaistaan yksi suure tilanyhtälöstä, tason 3 tehtävissä tarvitaan päättelyä."
     },
     {
       "id": "check-1",
@@ -455,7 +455,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Kelvinlämpötila",
-      "prompt": "Jäykkään, suljettuun astiaan on suljettu ilmaa, jonka lämpötila on $20\\,{}^\\circ\\text{C}$. Astiaa lämmitetään, kunnes ilman lämpötila on $40\\,{}^\\circ\\text{C}$. Mitä ilman paineelle tapahtuu?",
+      "prompt": "Jäykässä, suljetussa astiassa on ilmaa, jonka lämpötila on $20\\,{}^\\circ\\text{C}$. Astiaa lämmitetään, kunnes ilman lämpötila on $40\\,{}^\\circ\\text{C}$. Mitä ilman paineelle tapahtuu?",
       "choices": [
         {
           "text": "Paine kaksinkertaistuu, koska lämpötila kaksinkertaistuu.",
@@ -480,7 +480,7 @@
       "id": "check-2",
       "stage": "tarkista",
       "type": "numeric",
-      "title": "3. Ennuste simulaation tilalle",
+      "title": "3. Ennusta simulaation paine",
       "prompt": "Simulaation vertailutilassa ($N = 100$, $T = 300\\,\\text{K}$, $V = 100\\,\\%$) paine on $p/p_\\text{ref} = 1{,}00$. Hiukkasmäärä kasvatetaan 150:een, lämpötila nostetaan $450\\,\\text{K}$:iin ja tilavuus pienennetään $75\\,\\%$:iin. Mikä on tilanyhtälön ennuste $p/p_\\text{ref}$?",
       "answer": 3.0,
       "unit": "",
@@ -493,14 +493,14 @@
       "mistakes": [
         {
           "value": 2.25,
-          "feedback": "Otit huomioon hiukkasmäärän ja lämpötilan mutta et tilavuutta. Pienempi tilavuus kasvattaa painetta kertoimella $100\\,\\% / 75\\,\\% \\approx 1{,}33$."
+          "feedback": "Otit huomioon hiukkasmäärän ja lämpötilan mutta et tilavuutta. Tilavuuden pienentäminen kasvattaa paineen $100\\,\\% / 75\\,\\% \\approx 1{,}33$-kertaiseksi."
         },
         {
           "value": 1.69,
           "feedback": "Kerroit tilavuuden suhteella 0,75, mutta paine on kääntäen verrannollinen tilavuuteen: pienempi tilavuus suurentaa painetta. Jaa luvulla 0,75."
         }
       ],
-      "solution": "**Annettu:** vertailutila $N_1 = 100$, $T_1 = 300\\,\\text{K}$, $V_1 = 100\\,\\%$, $p_1/p_\\text{ref} = 1{,}00$; uusi tila $N_2 = 150$, $T_2 = 450\\,\\text{K}$, $V_2 = 75\\,\\%$\n\n**Kysytty:** paineen suhde $p_2/p_\\text{ref}$\n\n**Periaate:** Tilanyhtälöstä $pV = nRT$ seuraa keskimääräiselle paineelle $p \\propto \\dfrac{NT}{V}$, koska hiukkasmäärä $N$ on verrannollinen ainemäärään $n$. Hiukkasmäärä ja kelvinlämpötila kasvattavat painetta, ja pienempi tilavuus kasvattaa sitä myös, koska hiukkaset törmäävät seinään useammin. Vertailutilassa suhde on $1{,}00$, joten riittää laskea muutosten kertoimet.\n\n**Kaava:** $\\dfrac{p_2}{p_1} = \\dfrac{N_2}{N_1} \\cdot \\dfrac{T_2}{T_1} \\cdot \\dfrac{V_1}{V_2}$, ja koska $p_1 = p_\\text{ref}$, on $\\dfrac{p_2}{p_\\text{ref}} = \\dfrac{p_2}{p_1}$\n\n**Muunnokset:** Lämpötilat ovat jo kelvineinä, ja tilavuudet ovat prosentteina saman vertailutilavuuden suhteen, joten kaikki yksiköt supistuvat suhteissa.\n\n**Sijoitus:** $\\dfrac{p_2}{p_\\text{ref}} = \\dfrac{150}{100} \\cdot \\dfrac{450\\,\\text{K}}{300\\,\\text{K}} \\cdot \\dfrac{100\\,\\%}{75\\,\\%} = 1{,}5 \\cdot 1{,}5 \\cdot 1{,}333 = 3{,}0$\n\n**Vastaus:** $p_2/p_\\text{ref} = 3{,}0$, kaksi merkitsevää numeroa. Hiukkasmäärät $100$ ja $150$ ovat tarkkoja lukumääriä, joten rajoittavat tiedot ovat tilavuus $75\\,\\%$ (kaksi numeroa) ja lämpötilat $300\\,\\text{K}$ ja $450\\,\\text{K}$ (vähintään kaksi numeroa).\n\n**Järkevyys:** Kaikki kolme muutosta kasvattavat painetta, joten tuloksen pitää olla yli $1$: tulo $1{,}5 \\cdot 1{,}5 = 2{,}25$ kasvaa vielä tilavuuden pienentämisestä kertoimella $1{,}33$ arvoon $3{,}0$. Ennuste kannattaa tarkistaa simulaatiosta asettamalla samat arvot."
+      "solution": "**Annettu:** vertailutila $N_1 = 100$, $T_1 = 300\\,\\text{K}$, $V_1 = 100\\,\\%$, $p_1/p_\\text{ref} = 1{,}00$; uusi tila $N_2 = 150$, $T_2 = 450\\,\\text{K}$, $V_2 = 75\\,\\%$\n\n**Kysytty:** paineen suhde $p_2/p_\\text{ref}$\n\n**Periaate:** Tilanyhtälöstä $pV = nRT$ seuraa keskimääräiselle paineelle $p \\propto \\dfrac{NT}{V}$, koska hiukkasmäärä $N$ on verrannollinen ainemäärään $n$. Hiukkasmäärä ja kelvinlämpötila kasvattavat painetta, ja pienempi tilavuus kasvattaa sitä myös, koska hiukkaset törmäävät seinään useammin. Vertailutilassa suhde on $1{,}00$, joten riittää laskea muutosten kertoimet.\n\n**Kaava:** $\\dfrac{p_2}{p_1} = \\dfrac{N_2}{N_1} \\cdot \\dfrac{T_2}{T_1} \\cdot \\dfrac{V_1}{V_2}$, ja koska $p_1 = p_\\text{ref}$, on $\\dfrac{p_2}{p_\\text{ref}} = \\dfrac{p_2}{p_1}$\n\n**Muunnokset:** Lämpötilat ovat jo kelvineinä, ja tilavuudet ovat prosentteina saman vertailutilavuuden suhteen, joten kaikki yksiköt supistuvat suhteissa.\n\n**Sijoitus:** $\\dfrac{p_2}{p_\\text{ref}} = \\dfrac{150}{100} \\cdot \\dfrac{450\\,\\text{K}}{300\\,\\text{K}} \\cdot \\dfrac{100\\,\\%}{75\\,\\%} = 1{,}5 \\cdot 1{,}5 \\cdot 1{,}333 = 3{,}0$\n\n**Vastaus:** $p_2/p_\\text{ref} = 3{,}0$, kaksi merkitsevää numeroa. Hiukkasmäärät $100$ ja $150$ ovat tarkkoja lukumääriä, joten rajoittavat tiedot ovat tilavuus $75\\,\\%$ (kaksi numeroa) ja lämpötilat $300\\,\\text{K}$ ja $450\\,\\text{K}$ (vähintään kaksi numeroa).\n\n**Järkevyys:** Kaikki kolme muutosta kasvattavat painetta, joten tuloksen pitää olla yli $1$: tulo on $1{,}5 \\cdot 1{,}5 = 2{,}25$, ja tilavuuden pienentäminen kasvattaa sen vielä $1{,}33$-kertaiseksi eli arvoon $3{,}0$. Ennuste kannattaa tarkistaa simulaatiosta asettamalla samat arvot."
     },
     {
       "id": "check-3",
@@ -509,12 +509,12 @@
       "title": "4. Selitä punnituksen avulla",
       "prompt": "Selitä punnituksen ja tilanyhtälön avulla, miksi kahdessa yhtä suuressa astiassa on samassa paineessa ja lämpötilassa yhtä monta moolia kaasua, olipa kaasu mikä tahansa. Miksi kaasut silti painavat eri verran?",
       "criteria": [
-        "Sanon, että punnituksessa $m/M$ eli ainemäärä oli kaikilla kaasuilla lähes sama.",
-        "Sanon, että tilanyhtälöstä $n = pV/(RT)$, eikä siinä ole kaasun laatuun liittyvää suuretta: $R$ on sama kaikille kaasuille.",
-        "Sanon, että mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta.",
-        "Selitän massojen eron moolimassalla: $m = nM$, ja raskaamman kaasun hiukkaset ovat raskaampia."
+        "Kerroin, että punnituksessa $m/M$ eli ainemäärä oli kaikilla kaasuilla lähes sama.",
+        "Kerroin, että tilanyhtälöstä saadaan $n = pV/(RT)$, eikä siinä ole kaasun laatuun liittyvää suuretta: $R$ on sama kaikille kaasuille.",
+        "Kerroin, että mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta.",
+        "Selitin massojen eron moolimassalla: $m = nM$, ja raskaamman kaasun hiukkaset ovat raskaampia."
       ],
-      "model": "Punnituksessa jokaisella neljällä kaasulla oli sama paine, tilavuus ja lämpötila, ja osamäärä $m/M$ oli kaikilla lähes sama, heliumilla $0{,}2075\\,\\text{mol}$ ja hiilidioksidilla $0{,}2068\\,\\text{mol}$. Tilanyhtälö selittää tämän: $n = pV/(RT)$, ja moolinen kaasuvakio $R$ on sama kaikille kaasuille, joten samat $p$, $V$ ja $T$ antavat saman ainemäärän kaasun laadusta riippumatta. Mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta. Massat eroavat, koska $m = nM$: hiilidioksidihiukkanen on paljon raskaampi kuin heliumhiukkanen, joten sama ainemäärä hiilidioksidia painaa noin 11 kertaa enemmän.",
+      "model": "Punnituksessa jokaisella neljällä kaasulla oli sama paine, tilavuus ja lämpötila, ja osamäärä $m/M$ oli kaikilla lähes sama, heliumilla $0{,}2075\\,\\text{mol}$ ja hiilidioksidilla $0{,}2068\\,\\text{mol}$. Tilanyhtälö selittää tämän: $n = pV/(RT)$, ja moolinen kaasuvakio $R$ on sama kaikille kaasuille, joten samat $p$, $V$ ja $T$ antavat saman ainemäärän kaasun laadusta riippumatta. Mooli on aina sama hiukkasmäärä, joten hiukkasiakin on yhtä monta. Massat eroavat, koska $m = nM$: hiilidioksidihiukkanen on paljon raskaampi kuin heliumhiukkanen, joten sama ainemäärä hiilidioksidia painaa noin 11 kertaa niin paljon.",
       "optional": true
     },
     {

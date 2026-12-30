@@ -32,7 +32,7 @@
     "**Muunnokset.** $1\\,\\text{m}^{3}=1000\\,\\text{dm}^{3}$.",
     "**Sijoitus.** $V=\\dfrac{ {{F}} }{ {{rho}}\\cdot{{g}} }\\cdot1000\\,\\text{dm}^{3}$",
     "**Vastaus.** $V={{a}}\\,\\text{dm}^{3}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Vedessä noin $10\\,\\text{N}$ noste vastaa yhtä kuutiodesimetriä, joten tulos on uskottava."
+    "**Järkevyys.** Vedessä noin $10\\,\\text{N}$:n noste vastaa yhtä kuutiodesimetriä, joten tulos on uskottava."
    ],
    "kuva_alt": "Nesteessä riippuva kappale: noste F n ylös, paino G alas ja narun voima F ylös. Nesteen tiheys on rho ja kappaleen tilavuus V."
   },
@@ -41,7 +41,7 @@
     "vesi": "Kappale, jonka massa on ${{m}}\\,\\text{kg}$ ja tilavuus ${{vk}}\\,\\text{dm}^{3}$, riippuu jousivaa'assa ja on kokonaan veden alla. Veden tiheys on ${{rho}}\\,\\text{kg/m}^{3}$.",
     "etanoli": "Kappale, jonka massa on ${{m}}\\,\\text{kg}$ ja tilavuus ${{vk}}\\,\\text{dm}^{3}$, riippuu jousivaa'assa ja on kokonaan etanolissa. Etanolin tiheys on ${{rho}}\\,\\text{kg/m}^{3}$."
    },
-   "kysymys": "Laske, mitä jousivaaka näyttää (voimana).",
+   "kysymys": "Kuinka suuren voiman jousivaaka näyttää?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $V={{vk}}\\,\\text{dm}^{3}$, $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: jousivaa'an voima $F$.",
     "**Periaate.** Kappale on levossa, joten vaa'an voima ja noste yhdessä kumoavat painon.",

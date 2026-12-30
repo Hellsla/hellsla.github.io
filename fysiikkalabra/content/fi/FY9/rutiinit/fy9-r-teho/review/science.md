@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b3b633c3c4be4f73
-Round: 1
+CONTENT-HASH: 969d227be12932c0
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None from this change.
+None.
 
 ## Checked
-- "An electric motor" without "small": power 30.1–329 W, so dropping "small" is right; the same change in fi, en, fi-easy.
-- All 20 tests and 1200 rows recomputed: 0 deviations. Numbers unchanged.
+- Minutes are multiplied by 60 and the time is the divisor; energy converted in the time t: right.

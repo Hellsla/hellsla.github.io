@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ca293c0ddb70ef17
+CONTENT-HASH: e19eaf42abbaea97
 
 ## Blocking
 None.
 
 ## Polish
-1. lessons/FY3/fy3-2/answers.py, L3-03 comment says 45 min; the answer is 46 min.
+None.
 
 ## Checked
-- L3-03 recomputed: 490 500 J / 180 W = 2725 s = 45.4 min; as the time needed is a lower limit, 46 min is right. The tolerance accepts 45.4 and 46 and rejects 45.
-- The solution, the reason for rounding up and the stored answer agree.
-- Every stored numeric answer was compared with the answers.py output: all are within tolerance; every choice item has exactly one correct option.
+Delta: muuttuneet rivit; h = 25,48 cm, P ≈ 3598 W, Pt ≈ 28 780 J, mgh ≈ 28 690 J, puolisuunnikkaan ala, 60/588,6 ≈ 0,10.

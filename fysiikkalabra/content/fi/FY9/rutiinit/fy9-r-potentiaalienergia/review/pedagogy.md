@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 163b14eb9cbb4906
-Round: 2
+CONTENT-HASH: 84d6e77a7038d559
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Diff in fi, en, fi-easy: "less than 20 J" is true for every `ep-g-cm` range (maximum about 17.6 J); the round 1 point is resolved.
+- 2 changed template rows read.
+- sanity sentence: energy to lift m kg to h m.

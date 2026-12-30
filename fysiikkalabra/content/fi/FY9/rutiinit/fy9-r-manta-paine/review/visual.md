@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: bea533113ccb1954
+CONTENT-HASH: c6bc0b2d90e1e576
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] fy9-rutiini-manta-paine.webp: the gas has the pale blue used for water in the other figures. Use a neutral or dotted gas fill.
-- [Minor] en mp-m at 360 px: the boxed conversion leaves "and 1 cm² = ..." as a lower-case fragment. Put both conversions in one sentence or one display.
-- [Minor] fi-easy: "Männän päällä on punnus, massa …" is a fragment. Write "Männän päällä on punnus. Sen massa on …".
+None.
 
 ## Checked
-- Delta review of the changed mp-m-ei-g feedback: rendered in fi at 360 px and looked at it; maths typeset, no clipping or overflow. en and fi-easy read in source only, not rendered.
-- Earlier in this delta: fi 360 px card (solution open), re-rendered with the repository picture.
+- Read 1 changed rows (fi): variantit/mp-kok/ratkaisu/1.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

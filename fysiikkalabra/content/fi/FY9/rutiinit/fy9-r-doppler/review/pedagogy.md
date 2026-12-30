@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f3ba3745f530d38d
-Round: 2
+CONTENT-HASH: aefe9649877ad47c
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Diff in fi, en, fi-easy: a roof microphone replaces the driver, so the round 1 plausibility point is resolved.
-- `dp-havaitsija` situation, question, principle, reasonableness line and `-h` error feedback read consistently with the observer now being the microphone.
-- fi reasonableness line now names the microphone, not the observer.
+- 3 changed template rows read.
+- train tilanne and receding principle read.

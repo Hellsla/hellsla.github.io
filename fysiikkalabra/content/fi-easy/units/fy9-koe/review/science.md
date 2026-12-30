@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 440e89cd78fed6cb
+CONTENT-HASH: 3d9504721af360fd
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei huomautettavaa.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- Osuudet laskettu uudelleen: piirakan kappalemäärät 4, 9, 24, 25, 27, 22, 24, 25 (yhteensä 160) antavat 2,5; 5,6; 15,0; 15,6; 16,9; 13,75; 15,0; 15,6 %, pyöristettyinä 3, 6, 15, 16, 17, 14, 15, 16 % eli 102 %. Uusi virke ja sen syy ovat oikein, ja luvut ovat samat kuvassa ja aria-labelissa.
-- Vaihekaavion teksti ja aria-label sanovat saman; seitsemän vaiheen sisältö ei muuttunut.
-- yksikköineen-korjaukset taulukoissa ja tehtävissä: fysiikka, pisteytys ja luvut ennallaan (64 · 1,111 ≈ 71).
+- All changed easy-Finnish sentences read old against new. No statement became false and no condition was lost.
+- Round 5, testi-16 (small lamp on a battery): ammeter in series and voltmeter in parallel is still the only correct option; the feedback on the other three (meter resistances, short circuit) holds for this circuit.

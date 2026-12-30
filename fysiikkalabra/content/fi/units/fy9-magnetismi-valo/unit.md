@@ -617,7 +617,7 @@ pitkän käämin magneettivuon tiheys :: B = N\,\frac{\mu_0}{\ell}\,I
 
 missä $F_\text{M}$ on magneettinen voima ($\text{N}$), $Q$ varaus ($\text{C}$), $v$ vauhti ($\text{m/s}$), $B$ magneettivuon tiheys ($\text{T}$), $B_\perp = B\sin\alpha$ sen nopeutta tai johdinta vastaan kohtisuora komponentti, kun $\alpha$ on nopeuden tai johtimen ja kentän välinen kulma, $r$ etäisyys johtimesta ($\text{m}$), $I$ virta ($\text{A}$), $\ell$ johtimen tai käämin pituus ($\text{m}$), $N$ kierrosten lukumäärä ja $\mu_0 = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Magneettinen voima ei muuta vauhtia. Johtimen kaava pätee pitkälle suoralle johtimelle ja käämin kaava pitkän käämin keskelle.
 
-Kun varattu hiukkanen, jonka massa on $m$ ($\text{kg}$) ja varaus $Q$, liikkuu vauhdilla $v$ kohtisuoraan homogeenista magneettikenttää vastaan, magneettinen voima on koko ajan kohtisuorassa nopeutta vastaan. Hiukkanen kulkee silloin tasaista ympyräliikettä radalla, jonka säde on $r$ ($\text{m}$).
+Kun varattu hiukkanen, jonka massa on $m$ ($\text{kg}$) ja varaus $Q$, liikkuu vauhdilla $v$ kohtisuoraan homogeenista magneettikenttää vastaan, magneettinen voima on koko ajan kohtisuorassa nopeutta vastaan. Hiukkanen on silloin tasaisessa ympyräliikkeessä radalla, jonka säde on $r$ ($\text{m}$).
 
 ```pysahdy
 Miksi magneettinen voima ei muuta varatun hiukkasen vauhtia?
@@ -671,7 +671,7 @@ Siirtojohtoa pitkin siirretään teho $P$ ($\text{W}$) siirtojännitteellä $U$ 
 ```johda
 Siirtojohtoa pitkin siirretään teho $P$ jännitteellä $U$, ja johdon resistanssi on $R$. Johda johdon häviöteho $P_\text{h}$ ensin virran $I$ avulla ja sitten tehon $P$ ja jännitteen $U$ avulla.
 ---
-Johdossa kulkeva virta saadaan siirrettävästä tehosta. Tehonkulutus johtimessa on $P = UI$, joten
+Johdossa kulkeva virta saadaan siirrettävästä tehosta. Siirrettävä teho on $P = UI$, joten
 
 $$I = \frac{P}{U}$$
 
@@ -738,7 +738,7 @@ Suuremmalla tulokulmalla taittumislaista tulisi $\sin\alpha_2 > 1$, mikä on mah
 - **Huippuarvo ja tehollinen arvo sekaisin.** Pistorasian $230\,\text{V}$ on tehollinen arvo.
 - **Kulma pinnasta.** Tulo- ja taitekulmat mitataan normaalista.
 - **Pieni kulma hilassa.** Laske kulma ensin tangentista $\tan\theta = \tfrac{x}{L}$ ja vasta sitten sini.
-- **Wien celsiusasteina.** Lämpötila on kelvineinä.
+- **Wien celsiusasteina.** Wienin siirtymälaissa lämpötila on kelvineinä.
 
 ## Kertaa tarvittaessa {Kertaa}
 

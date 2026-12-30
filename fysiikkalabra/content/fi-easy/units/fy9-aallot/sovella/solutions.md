@@ -512,7 +512,7 @@ $$
 
 ### d)
 **Annettu:** $\Delta s = 0{,}50\,\text{m}$ ja $v = 343{,}4\,\text{m/s}$; alussa $f = 343\,\text{Hz}$, jolloin $\Delta s = \tfrac{1}{2}\lambda$
-**Kysytty:** pienin taajuus alkuperäistä suurempana, jolla pisteessä $\text{P}$ on voimakas ääni
+**Kysytty:** pienin alkuperäistä suurempi taajuus, jolla pisteessä $\text{P}$ on voimakas ääni
 **Periaate:** Matkaero $\Delta s$ riippuu vain paikoista. Se ei riipu taajuudesta. Voimakas ääni kuuluu, kun $\Delta s$ on kokonainen määrä aallonpituuksia, $\Delta s = n\lambda$. Kun taajuutta nostetaan, aallonpituus lyhenee. Seuraava voimakas kohta tulee, kun $\Delta s = 1\cdot\lambda$.
 **Kaava:** $\lambda = \dfrac{v}{f} = \Delta s$, joten $f = \dfrac{v}{\Delta s}$
 **Muunnokset:** Ei tarvita.

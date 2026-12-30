@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d22610887db3a439
+CONTENT-HASH: e445c3350efdeee9
 
 ## Blocking
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-batch delta review: sim-390, figures 1–7, theory 390 (parts 1–6), opened Summary, conclusion and the new optional task with model answer, open-ennusta-1280.
+Diff; kuvat: englannin teoria 1280.

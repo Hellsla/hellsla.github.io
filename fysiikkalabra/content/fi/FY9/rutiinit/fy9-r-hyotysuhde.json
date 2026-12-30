@@ -56,10 +56,10 @@
  },
  "virheet": {
   "hy-eta-jarjestys": "Jako on väärin päin. Hyötyenergia $W_\\text{a}$ jaetaan otetulla energialla $W_\\text{o}$, joten tulos on alle $100\\,\\%$.",
-  "hy-eta-ei-prosentteja": "Tulos on suhdeluku, ei prosentteina. Kerro se vielä luvulla $100\\,\\%$.",
-  "hy-hyoty-ei-prosentteja": "Prosentti puuttuu: $\\eta={{eta}}\\,\\%$ on sadasosia, joten se jaetaan luvulla $100$.",
+  "hy-eta-ei-prosentteja": "Tulos on desimaalilukuna, ei prosentteina. Kerro se vielä luvulla $100\\,\\%$.",
+  "hy-hyoty-ei-prosentteja": "Prosenttimuunnos puuttuu: $\\eta={{eta}}\\,\\%$ on sadasosia, joten lukuarvo jaetaan luvulla $100$.",
   "hy-hyoty-jako": "Jaoit otetun energian hyötysuhteella. Hyötyenergia on $W_\\text{a}=\\eta W_\\text{o}$, joten energia kerrotaan hyötysuhteella.",
   "hy-otto-kertolasku": "Kerroit hyötyenergian hyötysuhteella. Otettu energia on $W_\\text{o}=W_\\text{a}/\\eta$, joten se on suurempi kuin hyötyenergia.",
-  "hy-otto-ei-prosentteja": "Prosentti puuttuu: jaa hyötysuhde ensin luvulla $100$."
+  "hy-otto-ei-prosentteja": "Prosenttimuunnos puuttuu: jaa hyötysuhde ensin luvulla $100$."
  }
 }

@@ -1430,7 +1430,7 @@
           "text": "How large a load may the barge carry in the river?",
           "hints": [
             "What limits the size of the load? How deep may the bottom sink at most?",
-            "The greatest draught is the height of the hull minus the freeboard. The total mass for the greatest draught follows from the floating condition $m_\\text{tot} = \\rho A h_\\text{max}$."
+            "The draught is the depth of the bottom below the water surface, and the freeboard is the height of the edge of the deck above it. The greatest draught is the height of the hull minus the freeboard. The total mass for the greatest draught follows from the floating condition $m_\\text{tot} = \\rho A h_\\text{max}$."
           ],
           "answer": {
             "value": 43.8,
@@ -1464,7 +1464,7 @@
           "id": "c",
           "kind": "calc",
           "points": 6,
-          "text": "The loaded barge is towed from the river to the sea. Its total mass is the same as in part b. Calculate how deep the bottom is below the sea surface, and justify why the draught differs from that in the river although the buoyant force is the same in both.",
+          "text": "The loaded barge is towed from the river to the sea. Its total mass is the same as in part b. Calculate how deep the bottom is below the sea surface, and justify why the draught (the depth of the bottom below the water surface) differs from that in the river although the buoyant force is the same in both.",
           "hints": [
             "What is the buoyant force in the river and what at sea? What is different between them?",
             "At sea floating gives the same condition $\\rho_\\text{sea} A h = m_\\text{tot}$. Solve $h$ and compare it with the $1.10\\,\\text{m}$ in river water."

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 213a17afbc6fb7ae
+CONTENT-HASH: b477592863fff45b
 
-Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-F_b is introduced as "the buoyant force" at its first appearance (hint 2 of the balloon task, the force-diagram principle) and in the barge principle; the barge and balloon chains read consistently. Diff of solutions.md and tasks.json; text of preview/en/fy9-kaasut.html. No captures needed (symbol only).
+- 3 changed en rows in the list read.
+- Three rows (suction cup s6 b, barge s11 draught and freeboard definitions): definitions help and do not give the answer.

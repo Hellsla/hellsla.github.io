@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c73a2d9029434560
+CONTENT-HASH: 73111c26f9e95d10
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (conversions, reasonableness); shared page generator, being fixed elsewhere.
+None.
 
 ## Checked
-- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy (one variant each). "jouleina" reads correctly in conversions and calculation; no red macro, clipping or broken formula. Feedback strings checked in the diff only.
+- Read 1 changed rows (fi, fi-easy): variantit/tyo-j/ratkaisu/6.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4
