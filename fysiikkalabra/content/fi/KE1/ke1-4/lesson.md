@@ -71,24 +71,24 @@
 
 Jaksollisessa järjestelmässä alkuaineet on järjestetty **järjestysluvun** $Z$ mukaan eli ytimen protonien lukumäärän mukaan. Jokaisella alkuaineella on oma ruutunsa. Siitä luet järjestysluvun, merkin, nimen ja atomimassan.
 
-<svg data-fig="ruutu" viewBox="0 0 600 340" role="img" aria-label="Natriumin ruutu jaksollisesta järjestelmästä: ylhäällä järjestysluku 11, keskellä merkki Na, sen alla nimi natrium ja alimpana atomimassa 22,99. Jokaisen kohdan vieressä on sen nimi." style="max-width:100%;font-size:24px">
-  <rect x="40" y="24" width="220" height="292" rx="14" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
-  <foreignObject x="100" y="45.5" width="100" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$11$</div></foreignObject>
-  <foreignObject x="60" y="103.5" width="180" height="77" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:64px">$\mathrm{Na}$</div></foreignObject>
-  <foreignObject x="55" y="204" width="190" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{natrium}$</div></foreignObject>
-  <foreignObject x="75" y="262" width="150" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$22{,}99$</div></foreignObject>
-  <line x1="235" y1="66" x2="320" y2="66" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="235" cy="66" r="4" fill="#1f2933"/>
-  <foreignObject x="332" y="51.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{järjestysluku } Z$</div></foreignObject>
-  <line x1="235" y1="142" x2="320" y2="142" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="235" cy="142" r="4" fill="#1f2933"/>
-  <foreignObject x="332" y="127.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{merkki}$</div></foreignObject>
-  <line x1="235" y1="222" x2="320" y2="222" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="235" cy="222" r="4" fill="#1f2933"/>
-  <foreignObject x="332" y="207.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{nimi}$</div></foreignObject>
-  <line x1="235" y1="280" x2="320" y2="280" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="235" cy="280" r="4" fill="#1f2933"/>
-  <foreignObject x="332" y="265.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{atomimassa}$</div></foreignObject>
+<svg data-fig="ruutu" viewBox="0 0 600 264" role="img" aria-label="Natriumin ruutu jaksollisesta järjestelmästä: ylhäällä järjestysluku 11, keskellä merkki Na, sen alla nimi natrium ja alimpana atomimassa 22,99. Jokaisen kohdan vieressä on sen nimi." style="max-width:100%;font-size:24px">
+  <rect x="40" y="12" width="220" height="240" rx="14" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="100" y="23.5" width="100" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$11$</div></foreignObject>
+  <foreignObject x="60" y="69.5" width="180" height="77" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:64px">$\mathrm{Na}$</div></foreignObject>
+  <foreignObject x="55" y="158" width="190" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$\text{natrium}$</div></foreignObject>
+  <foreignObject x="75" y="202" width="150" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$22{,}99$</div></foreignObject>
+  <line x1="235" y1="44" x2="320" y2="44" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="235" cy="44" r="4" fill="#1f2933"/>
+  <foreignObject x="332" y="29.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{järjestysluku } Z$</div></foreignObject>
+  <line x1="235" y1="108" x2="320" y2="108" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="235" cy="108" r="4" fill="#1f2933"/>
+  <foreignObject x="332" y="93.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{merkki}$</div></foreignObject>
+  <line x1="235" y1="176" x2="320" y2="176" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="235" cy="176" r="4" fill="#1f2933"/>
+  <foreignObject x="332" y="161.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{nimi}$</div></foreignObject>
+  <line x1="235" y1="220" x2="320" y2="220" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="235" cy="220" r="4" fill="#1f2933"/>
+  <foreignObject x="332" y="205.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{atomimassa}$</div></foreignObject>
 </svg>
 
 Neutraalissa atomissa elektroneja on yhtä monta kuin protoneja. Siksi järjestysluku kertoo myös elektronien lukumäärän.
@@ -221,19 +221,27 @@ Vety on ryhmässä $1$, koska sillä on yksi ulkoelektroni. Se on kuitenkin kaas
   <foreignObject x="405" y="250.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2,\ 8,\ 8,\ 1$</div></foreignObject>
 </svg>
 
-Ryhmän $1$ atomeilla on kaikilla uloimmalla kuorella yksi elektroni. Siksi ne käyttäytyvät kemiallisesti samalla tavalla.
+Alkalimetallien atomeilla on kaikilla yksi ulkoelektroni. Siksi ne käyttäytyvät kemiallisesti samankaltaisesti.
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-4-natrium-oljyssa.webp" alt="Harmaita, särmikkäitä natriumkappaleita öljyssä lasipurkissa, jossa on musta kansi."><figcaption>Natriumia öljyssä. Öljy pitää ilman ja kosteuden poissa natriumin pinnalta.</figcaption></figure>
 
-<figure class="unit-photo"><img src="pics/ke1/ke1-4-bromi-ampulli.webp" alt="Suljettu lasiampulli akryylikuutiossa: pohjalla tummaa nestettä ja sen yläpuolella oranssinruskeaa höyryä."><figcaption>Bromia suljetussa lasiampullissa. Bromi on ryhmän $17$ alkuaine eli halogeeni.</figcaption></figure>
-
-<figure class="unit-photo"><img src="pics/ke1/ke1-4-jalokaasuputket.webp" alt="Viisi hehkuvaa purkausputkea, jotka on taivutettu merkeiksi He, Ne, Ar, Kr ja Xe mustalla taustalla."><figcaption>Sähkövirralla hehkuvia jalokaasuputkia: helium, neon, argon, krypton ja ksenon. Värit ovat valokuvan värejä, eivät spektrimittauksia.</figcaption></figure>
-
 ### Metallit, epämetallit ja puolimetallit
 
-Suurin osa alkuaineista on **metalleja**. Ne ovat yleensä kiiltäviä ja johtavat hyvin sähköä. Metallit ovat järjestelmän vasemmalla puolella ja keskellä, **epämetallit** oikealla ylhäällä. Niiden rajalla on **puolimetalleja**, kuten boori ja pii.
+Suurin osa alkuaineista on **metalleja**. Ne ovat yleensä kiiltäviä ja johtavat hyvin sähköä.
 
-<svg data-fig="luokat" viewBox="0 0 600 420" role="img" aria-label="Alkuaineet 1–20 luokiteltuina. Kirjain m tarkoittaa metallia, e epämetallia ja p puolimetallia: metalleja ovat Li, Be, Na, Mg, Al, K ja Ca, puolimetalleja B ja Si ja epämetalleja muut." style="max-width:100%;font-size:24px">
+<figure class="unit-photo"><img src="pics/ke1/ke1-4-kupari.webp" alt="Punertavanruskea, nystyräinen kappale luonnonkuparia."><figcaption>Kupari on metalli, joka johtaa hyvin sähköä.</figcaption></figure>
+
+Metallit ovat järjestelmän vasemmalla puolella ja keskellä, **epämetallit** oikealla ylhäällä.
+
+<figure class="unit-photo"><img src="pics/ke1/ke1-4-rikki.webp" alt="Keltaisia rikkikiteitä kivialustalla."><figcaption>Rikki on keltainen epämetalli.</figcaption></figure>
+
+Niiden rajalla on **puolimetalleja**, kuten boori ja pii.
+
+<figure class="unit-photo"><img src="pics/ke1/ke1-4-pii.webp" alt="Tumma, metallin tavoin kiiltävä ja särmikäs piikappale vaalealla pohjalla."><figcaption>Pii kiiltää kuin metalli, mutta se on puolimetalli.</figcaption></figure>
+
+Metallien ja epämetallien raja piirretään usein **porrasviivana**. Tässä kuvassa viiva kulkee boorin ja piin vasemmalta puolelta ja alta. Metallit ovat viivan vasemmalla puolella (vetyä lukuun ottamatta), ja heti viivan oikealla puolella ovat puolimetallit boori ja pii.
+
+<svg data-fig="luokat" viewBox="0 0 600 452" role="img" aria-label="Alkuaineet 1–20 luokiteltuina. Kunkin ruudun alarivillä m tarkoittaa metallia, e epämetallia ja p puolimetallia: metalleja ovat Li, Be, Na, Mg, Al, K ja Ca, puolimetalleja B ja Si ja epämetalleja muut. Paksu porrasviiva kulkee boorin vasemmalta puolelta ja alta sekä piin vasemmalta puolelta ja alta." style="max-width:100%;font-size:24px">
   <foreignObject x="70" y="33.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$1$</div></foreignObject>
   <foreignObject x="132" y="33.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$2$</div></foreignObject>
   <foreignObject x="194" y="33.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$13$</div></foreignObject>
@@ -242,62 +250,85 @@ Suurin osa alkuaineista on **metalleja**. Ne ovat yleensä kiiltäviä ja johtav
   <foreignObject x="380" y="33.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$16$</div></foreignObject>
   <foreignObject x="442" y="33.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$17$</div></foreignObject>
   <foreignObject x="504" y="33.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$18$</div></foreignObject>
-  <foreignObject x="30" y="82.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$1$</div></foreignObject>
-  <foreignObject x="30" y="144.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$2$</div></foreignObject>
-  <foreignObject x="30" y="206.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$3$</div></foreignObject>
-  <foreignObject x="30" y="268.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$4$</div></foreignObject>
-  <rect x="72" y="68" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="72" y="82.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}\,\text{e}$</div></foreignObject>
-  <rect x="506" y="68" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="506" y="82.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{He}\,\text{e}$</div></foreignObject>
-  <rect x="72" y="130" width="58" height="58" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="72" y="144.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Li}\,\text{m}$</div></foreignObject>
-  <rect x="134" y="130" width="58" height="58" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="134" y="144.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Be}\,\text{m}$</div></foreignObject>
-  <rect x="196" y="130" width="58" height="58" rx="6" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="196" y="144.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{B}\,\text{p}$</div></foreignObject>
-  <rect x="258" y="130" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="258" y="144.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{C}\,\text{e}$</div></foreignObject>
-  <rect x="320" y="130" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="320" y="144.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{N}\,\text{e}$</div></foreignObject>
-  <rect x="382" y="130" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="382" y="144.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{O}\,\text{e}$</div></foreignObject>
-  <rect x="444" y="130" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="444" y="144.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{F}\,\text{e}$</div></foreignObject>
-  <rect x="506" y="130" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="506" y="144.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ne}\,\text{e}$</div></foreignObject>
-  <rect x="72" y="192" width="58" height="58" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="72" y="206.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Na}\,\text{m}$</div></foreignObject>
-  <rect x="134" y="192" width="58" height="58" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="134" y="206.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Mg}\,\text{m}$</div></foreignObject>
-  <rect x="196" y="192" width="58" height="58" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="196" y="206.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Al}\,\text{m}$</div></foreignObject>
-  <rect x="258" y="192" width="58" height="58" rx="6" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="258" y="206.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Si}\,\text{p}$</div></foreignObject>
-  <rect x="320" y="192" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="320" y="206.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{P}\,\text{e}$</div></foreignObject>
-  <rect x="382" y="192" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="382" y="206.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{S}\,\text{e}$</div></foreignObject>
-  <rect x="444" y="192" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="444" y="206.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Cl}\,\text{e}$</div></foreignObject>
-  <rect x="506" y="192" width="58" height="58" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="506" y="206.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ar}\,\text{e}$</div></foreignObject>
-  <rect x="72" y="254" width="58" height="58" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="72" y="268.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{K}\,\text{m}$</div></foreignObject>
-  <rect x="134" y="254" width="58" height="58" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="134" y="268.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}\,\text{m}$</div></foreignObject>
-  <rect x="70" y="334" width="28" height="28" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="106" y="333.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{m = metalli}$</div></foreignObject>
-  <rect x="330" y="334" width="28" height="28" rx="4" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="366" y="333.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{e = epämetalli}$</div></foreignObject>
-  <rect x="70" y="378" width="28" height="28" rx="4" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="106" y="377.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{p = puolimetalli}$</div></foreignObject>
+  <foreignObject x="30" y="86.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$1$</div></foreignObject>
+  <foreignObject x="30" y="156.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$2$</div></foreignObject>
+  <foreignObject x="30" y="226.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$3$</div></foreignObject>
+  <foreignObject x="30" y="296.5" width="26" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$4$</div></foreignObject>
+  <rect x="72" y="68" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="72" y="73.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{H}$</div></foreignObject>
+  <foreignObject x="72" y="102.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="506" y="68" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="506" y="73.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{He}$</div></foreignObject>
+  <foreignObject x="506" y="102.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="72" y="138" width="58" height="66" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="72" y="143.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Li}$</div></foreignObject>
+  <foreignObject x="72" y="172.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{m}$</div></foreignObject>
+  <rect x="134" y="138" width="58" height="66" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="134" y="143.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Be}$</div></foreignObject>
+  <foreignObject x="134" y="172.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{m}$</div></foreignObject>
+  <rect x="196" y="138" width="58" height="66" rx="6" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="196" y="143.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{B}$</div></foreignObject>
+  <foreignObject x="196" y="172.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{p}$</div></foreignObject>
+  <rect x="258" y="138" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="258" y="143.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{C}$</div></foreignObject>
+  <foreignObject x="258" y="172.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="320" y="138" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="320" y="143.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{N}$</div></foreignObject>
+  <foreignObject x="320" y="172.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="382" y="138" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="382" y="143.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{O}$</div></foreignObject>
+  <foreignObject x="382" y="172.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="444" y="138" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="444" y="143.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{F}$</div></foreignObject>
+  <foreignObject x="444" y="172.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="506" y="138" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="506" y="143.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ne}$</div></foreignObject>
+  <foreignObject x="506" y="172.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="72" y="208" width="58" height="66" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="72" y="213.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Na}$</div></foreignObject>
+  <foreignObject x="72" y="242.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{m}$</div></foreignObject>
+  <rect x="134" y="208" width="58" height="66" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="134" y="213.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Mg}$</div></foreignObject>
+  <foreignObject x="134" y="242.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{m}$</div></foreignObject>
+  <rect x="196" y="208" width="58" height="66" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="196" y="213.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Al}$</div></foreignObject>
+  <foreignObject x="196" y="242.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{m}$</div></foreignObject>
+  <rect x="258" y="208" width="58" height="66" rx="6" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="258" y="213.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Si}$</div></foreignObject>
+  <foreignObject x="258" y="242.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{p}$</div></foreignObject>
+  <rect x="320" y="208" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="320" y="213.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{P}$</div></foreignObject>
+  <foreignObject x="320" y="242.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="382" y="208" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="382" y="213.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{S}$</div></foreignObject>
+  <foreignObject x="382" y="242.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="444" y="208" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="444" y="213.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Cl}$</div></foreignObject>
+  <foreignObject x="444" y="242.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="506" y="208" width="58" height="66" rx="6" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="506" y="213.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ar}$</div></foreignObject>
+  <foreignObject x="506" y="242.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{e}$</div></foreignObject>
+  <rect x="72" y="278" width="58" height="66" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="72" y="283.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{K}$</div></foreignObject>
+  <foreignObject x="72" y="312.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{m}$</div></foreignObject>
+  <rect x="134" y="278" width="58" height="66" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="134" y="283.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\mathrm{Ca}$</div></foreignObject>
+  <foreignObject x="134" y="312.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{m}$</div></foreignObject>
+  <path d="M194,136 V206 H256 V276 H318" fill="none" stroke="#1971c2" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="70" y="366" width="28" height="28" rx="4" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="106" y="365.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{m = metalli}$</div></foreignObject>
+  <rect x="330" y="366" width="28" height="28" rx="4" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="366" y="365.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{e = epämetalli}$</div></foreignObject>
+  <rect x="70" y="410" width="28" height="28" rx="4" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="106" y="409.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{p = puolimetalli}$</div></foreignObject>
+  <line x1="330" y1="424" x2="368" y2="424" stroke="#1971c2" stroke-width="7" stroke-linecap="butt"/>
+  <foreignObject x="376" y="409.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{porrasviiva}$</div></foreignObject>
 </svg>
 
 Sähkönjohtavuutta voi testata virtapiirillä. Näytekohtaan asetetaan tutkittava kappale, ja jos riittävä virta kulkee, LED palaa.
 
-<svg data-fig="kytkenta" viewBox="0 0 600 360" role="img" aria-label="Johtavuuskokeen kytkentä: paristo, vastus, LED ja näytekohta sarjassa. Näytekohdassa kaksi johdinta koskettaa tutkittavaa kappaletta. LEDin napaisuus on oikein päin." style="max-width:100%;font-size:24px">
-  <path d="M100,90 H250 M350,90 H470 V150 M470,210 V270 H360 M240,270 H100 V220 M100,150 V90" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+<svg data-fig="kytkenta" viewBox="0 0 600 360" role="img" aria-label="Johtavuuskokeen kytkentä: paristo, vastus, LED ja näytekohta sarjassa. Näytekohdassa kaksi johdinta koskettaa tutkittavaa kappaletta. LED on kytketty oikein päin." style="max-width:100%;font-size:24px">
+  <path d="M100,90 H250 M350,90 H470 V150 M470,194 V270 H360 M240,270 H100 V220 M100,150 V90" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
   <rect x="70" y="150" width="60" height="70" rx="6" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="84" y1="164" x2="116" y2="164" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <line x1="92" y1="204" x2="108" y2="204" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
@@ -325,15 +356,9 @@ Sähkönjohtavuutta voi testata virtapiirillä. Näytekohtaan asetetaan tutkitta
 | grafiitti (hiiltä) | epämetalli | kyllä |
 | pii | puolimetalli | heikosti |
 
-Grafiitti on epämetalli, vaikka se johtaa sähköä. Pii on **puolijohde**, joten sen näytös voi jäädä heikoksi. Yksi ominaisuus ei siis riitä luokitteluun.
+Grafiitti on epämetalli, vaikka se johtaa sähköä. Pii on **puolijohde**, joten LED saattaa palaa vain heikosti. Yksi ominaisuus ei siis riitä luokitteluun.
 
 Hapettunut pinta tai huono kosketus voi myös saada johtavan aineen näyttämään eristeeltä.
-
-<figure class="unit-photo"><img src="pics/ke1/ke1-4-rikki.webp" alt="Keltaisia rikkikiteitä kivialustalla."><figcaption>Rikki on keltainen epämetalli.</figcaption></figure>
-
-<figure class="unit-photo"><img src="pics/ke1/ke1-4-pii.webp" alt="Tumma, metallin tavoin kiiltävä ja särmikäs piikappale vaalealla pohjalla."><figcaption>Pii kiiltää kuin metalli, mutta se on puolimetalli.</figcaption></figure>
-
-<figure class="unit-photo"><img src="pics/ke1/ke1-4-kupari.webp" alt="Punertavanruskea, nystyräinen kappale luonnonkuparia."><figcaption>Kupari on metalli, joka johtaa hyvin sähköä.</figcaption></figure>
 
 ## Kaava: Ulkoelektronien lukumäärä
 
@@ -423,9 +448,13 @@ Tässä $N_\mathrm{u}$ on ulkoelektronien lukumäärä ja $G$ ryhmän numero. Po
 
 ### Jalokaasut ja ionit
 
-Jalokaasuilla uloin kuori on täynnä: heliumilla kaksi ja muilla kahdeksan elektronia. Siksi ne eivät yleensä reagoi. Muut atomit saavat usein samanlaisen elektronirakenteen luovuttamalla tai vastaanottamalla elektroneja. Silloin syntyy **ioni**.
+Jalokaasun elektronirakenne on pysyvä: heliumilla on uloimmalla kuorella kaksi ja muilla kahdeksan elektronia. Siksi jalokaasut eivät yleensä reagoi.
 
-<svg data-fig="ionit" viewBox="0 0 600 320" role="img" aria-label="Ryhmän tyypillinen ionin varaus: ryhmässä 1 plus 1, ryhmässä 2 plus 2, ryhmässä 13 plus 3, ryhmässä 16 miinus 2 ja ryhmässä 17 miinus 1. Ryhmän 18 jalokaasut eivät tavallisesti muodosta ioneja." style="max-width:100%;font-size:24px">
+<figure class="unit-photo"><img src="pics/ke1/ke1-4-jalokaasuputket.webp" alt="Viisi hehkuvaa purkausputkea, jotka on taivutettu merkeiksi He, Ne, Ar, Kr ja Xe mustalla taustalla."><figcaption>Sähkövirralla hehkuvia jalokaasuputkia: helium, neon, argon, krypton ja ksenon. Värit ovat valokuvan värejä, eivät spektrimittauksia.</figcaption></figure>
+
+Muut atomit saavat usein samanlaisen elektronirakenteen luovuttamalla tai vastaanottamalla elektroneja. Silloin syntyy **ioni**.
+
+<svg data-fig="ionit" viewBox="0 0 600 356" role="img" aria-label="Ryhmän tyypillinen ionin varaus: ryhmässä 1 plus 1, ryhmässä 2 plus 2, ryhmässä 13 alumiinilla plus 3, ryhmässä 16 miinus 2 ja ryhmässä 17 miinus 1. Ryhmän 18 jalokaasut eivät tavallisesti muodosta ioneja." style="max-width:100%;font-size:24px">
   <foreignObject x="15" y="25.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ryhmä}$</div></foreignObject>
   <foreignObject x="30" y="54" width="60" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$1$</div></foreignObject>
   <rect x="20" y="100" width="80" height="100" rx="8" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
@@ -457,9 +486,10 @@ Jalokaasuilla uloin kuori on täynnä: heliumilla kaksi ja muilla kahdeksan elek
   <foreignObject x="502" y="129.5" width="76" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:34px">$0$</div></foreignObject>
   <foreignObject x="495" y="215" width="90" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\mathrm{Ne}$</div></foreignObject>
   <foreignObject x="10" y="275.5" width="580" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{luovuttaa elektroneja: +, vastaanottaa: −}$</div></foreignObject>
+  <foreignObject x="10" y="315.5" width="580" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{ryhmän 13 varaus koskee alumiinia, ei booria}$</div></foreignObject>
 </svg>
 
-Ryhmän $1$ atomi luovuttaa tyypillisesti yhden elektronin ($\ce{Na+}$) ja ryhmän $2$ atomi kaksi ($\ce{Mg^2+}$). Ryhmän $17$ atomi vastaanottaa yhden ($\ce{Cl-}$) ja ryhmän $16$ atomi kaksi ($\ce{O^2-}$). Alumiini muodostaa ionin $\ce{Al^3+}$. Ionien muodostamia sidoksia opit lisää myöhemmin.
+Ryhmän $1$ atomi luovuttaa tyypillisesti yhden elektronin ($\ce{Na+}$) ja ryhmän $2$ atomi kaksi ($\ce{Mg^2+}$). Ryhmän $17$ atomi vastaanottaa yhden ($\ce{Cl-}$) ja ryhmän $16$ atomi kaksi ($\ce{O^2-}$). Alumiini muodostaa ionin $\ce{Al^3+}$. Ionien muodostamista sidoksista opit lisää myöhemmin.
 
 ### Reaktiivisuus muuttuu ryhmässä
 
@@ -494,13 +524,17 @@ Alkalimetallien ja veden reaktiota ei saa kokeilla itse. Se katsotaan vain video
   <foreignObject x="320" y="351.5" width="240" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kasvaa ylöspäin}$</div></foreignObject>
 </svg>
 
-Halogeeneilla suunta on päinvastainen: fluori on reaktiivisin, ja reaktiivisuus pienenee alaspäin. Alaspäin siirryttäessä atomilla on enemmän kuoria, joten ulkoelektronit ovat kauempana ytimestä. Alkalimetalli luovuttaa tällöin elektroninsa helpommin, ja halogeeni vastaanottaa uuden heikommin.
+Halogeeneilla suunta on päinvastainen: fluori on reaktiivisin, ja reaktiivisuus pienenee alaspäin. Alaspäin siirryttäessä atomilla on enemmän kuoria, joten ulkoelektronit ovat kauempana ytimestä. Alkalimetalli luovuttaa tällöin elektroninsa helpommin, ja halogeeni puolestaan vetää uutta elektronia puoleensa heikommin.
+
+<figure class="unit-photo"><img src="pics/ke1/ke1-4-bromi-ampulli.webp" alt="Suljettu lasiampulli akryylikuutiossa: pohjalla tummaa nestettä ja sen yläpuolella oranssinruskeaa höyryä."><figcaption>Bromia suljetussa lasiampullissa. Bromi on ryhmän $17$ alkuaine eli halogeeni.</figcaption></figure>
 
 ### Atomimassa ja paikan rajat
 
-Ruudun atomimassa on alkuaineen luonnossa esiintyvien isotooppien massojen painotettu keskiarvo. Siksi se ei yleensä ole kokonaisluku. Esimerkiksi kloorin atomimassa on $35{,}45$, koska luonnon kloorissa on noin kolme neljäsosaa isotooppia $\ce{^{35}Cl}$ ja noin neljäsosa isotooppia $\ce{^{37}Cl}$.
+Ruudun atomimassa on alkuaineen luonnossa esiintyvien isotooppien massojen painotettu keskiarvo. Atomimassan yksikkö on atomimassayksikkö u; ruudussa on vain lukuarvo.
 
-Järjestys ei perustu atomimassaan. Argon ($Z = 18$, atomimassa $39{,}95$) on ennen kaliumia ($Z = 19$, atomimassa $39{,}10$), koska järjestysluku ratkaisee.
+Esimerkiksi kloorin atomimassa $35{,}45\,\text{u}$ ei ole kokonaisluku, koska luonnon kloorissa on noin kolme neljäsosaa isotooppia $\ce{^{35}Cl}$ ja noin neljäsosa isotooppia $\ce{^{37}Cl}$.
+
+Järjestys ei perustu atomimassaan. Argon ($Z = 18$, atomimassa $39{,}95\,\text{u}$) on ennen kaliumia ($Z = 19$, atomimassa $39{,}10\,\text{u}$), koska järjestysluku ratkaisee.
 
 Dmitri Mendelejev järjesti vuonna 1869 alkuaineet lähinnä atomimassan mukaan ja jätti tyhjiä paikkoja alkuaineille, joita ei vielä tunnettu. Hän ennusti niiden ominaisuuksia paikan perusteella.
 
@@ -549,13 +583,13 @@ Kohdassa b alkuaine on jalokaasu, koska se on reagoimaton kaasu. Kolme kuorta ke
 
 <!-- vaihe -->
 
-**Tulos.** a) Kalsiumissa on $20$ protonia ja $20$ elektronia, joista $2$ on ulkoelektroneja. Se on maa-alkalimetalli ja muodostaa ionin $\ce{Ca^2+}$.
+**Tulos.** a) Kalsiumatomissa on $20$ protonia ja $20$ elektronia, joista $2$ on ulkoelektroneja. Se on maa-alkalimetalli ja muodostaa ionin $\ce{Ca^2+}$.
 
 b) Alkuaine on jakson $3$ jalokaasu eli argon.
 
 <!-- vaihe -->
 
-**Järkevyys.** Kalsiumin kuorimalli on $2$, $8$, $8$, $2$, joten uloimmalla kuorella on kaksi elektronia neljännellä kuorella. Argonin kuorimalli on $2$, $8$, $8$: uloin kuori on täynnä, kuten jalokaasulla pitää.
+**Järkevyys.** Kalsiumin kuorimalli on $2$, $8$, $8$, $2$, joten uloimmalla eli neljännellä kuorella on kaksi elektronia. Argonin kuorimalli on $2$, $8$, $8$: uloimmalla kuorella on kahdeksan elektronia, kuten jalokaasulla pitää.
 
 ## Yleinen virhekäsitys
 
@@ -565,7 +599,7 @@ Ryhmän numero $17$ ei tarkoita $17$ ulkoelektronia. Halogeenilla on $17 - 10 = 
 
 Kaikki sähköä johtavat aineet eivät ole metalleja: grafiitti johtaa, vaikka hiili on epämetalli.
 
-Atomimassa ei määrää järjestystä, vaan järjestysluku. Heliumilla on vain kaksi ulkoelektronia eikä kahdeksan.
+Järjestyksen määrää järjestysluku, ei atomimassa. Heliumilla on vain kaksi ulkoelektronia eikä kahdeksan.
 
 ## Tiivistelmä
 

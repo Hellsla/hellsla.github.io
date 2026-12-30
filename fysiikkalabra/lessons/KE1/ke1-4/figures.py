@@ -18,7 +18,13 @@ FILL = {"m": ALUMINIUM, "p": SAND_LIGHT, "e": GOOD_LIGHT}
 Z = {s: i + 1 for i, s in enumerate(x for r in ROWS for x in r if x)}
 
 
-def grid(f, x0, y0, cw, ch, fill=lambda s: WHITE, label=lambda s: r"\mathrm{%s}" % s, groups=True, size=24):
+def stair_path(x0, y0, cw, ch):
+    """The staircase line between metals and nonmetals: left of and below B, then left of and below Si."""
+    return "M%d,%d V%d H%d V%d H%d" % (x0 + cw * 2, y0 + ch, y0 + ch * 2, x0 + cw * 3, y0 + ch * 3, x0 + cw * 4)
+
+
+def grid(f, x0, y0, cw, ch, fill=lambda s: WHITE, label=lambda s: r"\mathrm{%s}" % s, groups=True, size=24,
+         sub=None):
     """The main-group table; returns {symbol: (x, y)} of each cell's top-left corner."""
     pos = {}
     if groups:
@@ -32,7 +38,8 @@ def grid(f, x0, y0, cw, ch, fill=lambda s: WHITE, label=lambda s: r"\mathrm{%s}"
             x, y = x0 + cw * i, y0 + ch * j
             pos[s] = (x, y)
             f.rect(x + 2, y + 2, cw - 4, ch - 4, fill(s), INK, 2, 6)
-            if label(s): f.tex(x + cw / 2, y + ch / 2, label(s), "middle", size=size, w=cw - 4)
+            if label(s): f.tex(x + cw / 2, y + (22 if sub else ch / 2), label(s), "middle", size=size, w=cw - 4)
+            if sub: f.tex(x + cw / 2, y + ch - 19, sub(s), "middle", MUTED, size=size, w=cw - 4)
     return pos
 
 
@@ -72,14 +79,14 @@ def hero():
 
 
 def ruutu():
-    f = Fig("ke14-ruutu", 340, "Natriumin ruutu jaksollisesta järjestelmästä: ylhäällä järjestysluku 11, keskellä merkki Na, sen alla nimi natrium "
+    f = Fig("ke14-ruutu", 264, "Natriumin ruutu jaksollisesta järjestelmästä: ylhäällä järjestysluku 11, keskellä merkki Na, sen alla nimi natrium "
             "ja alimpana atomimassa 22,99. Jokaisen kohdan vieressä on sen nimi.")
-    f.rect(40, 24, 220, 292, WHITE, INK, 3, 14)
-    f.tex(150, 66, "11", "middle", size=34, w=100)
-    f.tex(150, 142, r"\mathrm{Na}", "middle", size=64, w=180)
-    f.tex(150, 222, r"\text{natrium}", "middle", size=30, w=190)
-    f.tex(150, 280, r"22{,}99", "middle", size=30, w=150)
-    for y, name in ((66, r"\text{järjestysluku } Z"), (142, r"\text{merkki}"), (222, r"\text{nimi}"), (280, r"\text{atomimassa}")):
+    f.rect(40, 12, 220, 240, WHITE, INK, 3, 14)
+    f.tex(150, 44, "11", "middle", size=34, w=100)
+    f.tex(150, 108, r"\mathrm{Na}", "middle", size=64, w=180)
+    f.tex(150, 176, r"\text{natrium}", "middle", size=30, w=190)
+    f.tex(150, 220, r"22{,}99", "middle", size=30, w=150)
+    for y, name in ((44, r"\text{järjestysluku } Z"), (108, r"\text{merkki}"), (176, r"\text{nimi}"), (220, r"\text{atomimassa}")):
         f.line(235, y, 320, y, MUTED, 2)
         f.circle(235, y, 4, INK)
         f.tex(332, y, name, "start", w=260)
@@ -125,17 +132,21 @@ def ulkoelektronit():
 
 
 def luokat():
-    f = Fig("ke14-luokat", 420, "Alkuaineet 1–20 luokiteltuina. Kirjain m tarkoittaa metallia, e epämetallia ja p puolimetallia: metalleja "
-            "ovat Li, Be, Na, Mg, Al, K ja Ca, puolimetalleja B ja Si ja epämetalleja muut.")
-    grid(f, 70, 66, 62, 62, lambda s: FILL[CLASS[s]], lambda s: r"\mathrm{%s}\,\text{%s}" % (s, CLASS[s]))
-    for x, y, key, name in ((70, 334, "m", "m = metalli"), (330, 334, "e", "e = epämetalli"), (70, 378, "p", "p = puolimetalli")):
+    f = Fig("ke14-luokat", 452, "Alkuaineet 1–20 luokiteltuina. Kunkin ruudun alarivillä m tarkoittaa metallia, e epämetallia ja p puolimetallia: metalleja "
+            "ovat Li, Be, Na, Mg, Al, K ja Ca, puolimetalleja B ja Si ja epämetalleja muut. Paksu porrasviiva kulkee boorin vasemmalta puolelta ja "
+            "alta sekä piin vasemmalta puolelta ja alta.")
+    grid(f, 70, 66, 62, 70, lambda s: FILL[CLASS[s]], sub=lambda s: r"\text{%s}" % CLASS[s])
+    f.path(stair_path(70, 66, 62, 70), stroke=COLD, w=7)
+    for x, y, key, name in ((70, 366, "m", "m = metalli"), (330, 366, "e", "e = epämetalli"), (70, 410, "p", "p = puolimetalli")):
         f.rect(x, y, 28, 28, FILL[key], INK, 2, 4)
         f.tex(x + 36, y + 14, r"\text{%s}" % name, "start", size=24, w=220)
+    f.line(330, 424, 368, 424, COLD, 7)
+    f.tex(376, 424, r"\text{porrasviiva}", "start", size=24, w=200)
     return f.svg()
 
 
 def ionit():
-    f = Fig("ke14-ionit", 320, "Ryhmän tyypillinen ionin varaus: ryhmässä 1 plus 1, ryhmässä 2 plus 2, ryhmässä 13 plus 3, ryhmässä 16 miinus 2 ja "
+    f = Fig("ke14-ionit", 356, "Ryhmän tyypillinen ionin varaus: ryhmässä 1 plus 1, ryhmässä 2 plus 2, ryhmässä 13 alumiinilla plus 3, ryhmässä 16 miinus 2 ja "
             "ryhmässä 17 miinus 1. Ryhmän 18 jalokaasut eivät tavallisesti muodosta ioneja.")
     for i, (g, q, ex) in enumerate(((1, "1+", "Na^+"), (2, "2+", "Mg^{2+}"), (13, "3+", "Al^{3+}"), (16, "2-", "O^{2-}"), (17, "1-", "Cl^-"), (18, "0", "Ne"))):
         x = 60 + 96 * i
@@ -145,6 +156,7 @@ def ionit():
         f.tex(x, 150, q, "middle", size=34, w=76)
         f.tex(x, 232, r"\mathrm{%s}" % ex, "middle", size=28, w=90)
     f.tex(300, 290, r"\text{luovuttaa elektroneja: +, vastaanottaa: −}", "middle", w=580)
+    f.tex(300, 330, r"\text{ryhmän 13 varaus koskee alumiinia, ei booria}", "middle", MUTED, w=580)
     return f.svg()
 
 
@@ -166,8 +178,8 @@ def reaktiivisuus():
 
 def kytkenta():
     f = Fig("ke14-kytkenta", 360, "Johtavuuskokeen kytkentä: paristo, vastus, LED ja näytekohta sarjassa. Näytekohdassa kaksi johdinta koskettaa "
-            "tutkittavaa kappaletta. LEDin napaisuus on oikein päin.")
-    f.path("M100,90 H250 M350,90 H470 V150 M470,210 V270 H360 M240,270 H100 V220 M100,150 V90", stroke=INK, w=4)
+            "tutkittavaa kappaletta. LED on kytketty oikein päin.")
+    f.path("M100,90 H250 M350,90 H470 V150 M470,194 V270 H360 M240,270 H100 V220 M100,150 V90", stroke=INK, w=4)
     f.rect(70, 150, 60, 70, SAND, INK, 2.5, 6)
     f.line(84, 164, 116, 164, INK, 3); f.line(92, 204, 108, 204, INK, 7)
     f.tex(60, 120, r"+", "end", w=30)
@@ -214,10 +226,9 @@ def t_paikka():
 
 def t_portaat():
     def stairs(f):
-        d = "M%d,%d H%d V%d H%d V%d H%d V%d" % (70 + 62 * 2, 66 + 56, 70 + 62 * 3, 66 + 112, 70 + 62 * 4, 66 + 168, 70 + 62 * 5, 66 + 224)
-        f.path(d, stroke=COLD, w=7)
+        f.path(stair_path(70, 66, 62, 56), stroke=COLD, w=7)
         f.tex(400, 312, r"\text{paksu porrasviiva}", "start", COLD, w=200)
-    return blank_table("ke14-tpo", 340, "Pääryhmien ruudukko, jossa paksu porrasviiva kulkee boorin kohdalta oikealle alaspäin. Kirjain A on "
+    return blank_table("ke14-tpo", 340, "Pääryhmien ruudukko, jossa paksu porrasviiva kulkee boorin kohdan vasemmalta puolelta ja alta sekä piin kohdan vasemmalta puolelta ja alta. Kirjain A on "
                        "ryhmässä 2 jaksolla 3, B ryhmässä 16 jaksolla 2 ja C ryhmässä 13 jaksolla 3.", {"Mg": "A", "O": "B", "Al": "C"}, stairs)
 
 
@@ -234,26 +245,25 @@ def t_kuori_fluori():
 
 
 def t_johtavuus():
-    f = Fig("ke14-tj", 400, "Neljän näytteen johtavuuskoe: näyte A on kiiltävä, harmaa ja LED palaa, näyte B on keltainen ja hauras ja LED ei pala, "
+    f = Fig("ke14-tj", 376, "Neljän näytteen johtavuuskoe: näyte A on kiiltävä, harmaa ja LED palaa, näyte B on keltainen ja hauras ja LED ei pala, "
             "näyte C on musta ja hauras ja LED palaa, näyte D on punaruskea ja kiiltävä ja LED palaa.")
     rows = (("A", "kiiltävä, harmaa", ALUMINIUM, True), ("B", "keltainen, hauras", SAND_LIGHT, False),
             ("C", "musta, hauras", INK, True), ("D", "punaruskea, kiiltävä", COPPER, True))
     f.tex(60, 26, r"\text{näyte}", "middle", MUTED, w=100)
     f.tex(310, 26, r"\text{ulkonäkö}", "middle", MUTED, w=220)
-    f.tex(520, 26, r"\text{LED}", "middle", MUTED, w=90)
+    f.tex(495, 26, r"\text{LED}", "middle", MUTED, w=90)
     for i, (name, look, col, lit) in enumerate(rows):
         y = 90 + 82 * i
         f.line(20, y - 38, 580, y - 38, RULE, 2)
         f.tex(60, y, name, "middle", size=30, w=50)
         f.rect(110, y - 22, 66, 44, col, INK, 2.5, 8)
-        f.tex(196, y, r"\text{%s}" % look, "start", w=290)
-        f.circle(520, y, 17, HEAT if lit else WHITE, INK, 3)
+        f.tex(196, y, r"\text{%s}" % look, "start", w=250)
+        f.circle(450, y, 17, HEAT if lit else WHITE, INK, 3)
         if lit:
             for k in range(6):
                 a = 2 * math.pi * k / 6
-                f.line(520 + 23 * math.cos(a), y + 23 * math.sin(a), 520 + 32 * math.cos(a), y + 32 * math.sin(a), HEAT, 4)
-        f.tex(548 if not lit else 560, y, r"\text{%s}" % ("p" if lit else "e"), "start", w=30)
-    f.tex(310, 388, r"\text{p = palaa, e = ei pala}", "middle", w=300)
+                f.line(450 + 23 * math.cos(a), y + 23 * math.sin(a), 450 + 32 * math.cos(a), y + 32 * math.sin(a), HEAT, 4)
+        f.tex(488, y, r"\text{%s}" % ("palaa" if lit else "ei pala"), "start", w=100)
     return f.svg()
 
 
@@ -277,7 +287,7 @@ def t_naapurit():
 
 
 def t_sulamis():
-    f = Fig("ke14-ts", 400, "Pylväskaavio alkalimetallien sulamispisteistä celsiusasteina: litium noin 181, natrium noin 98, kalium noin 63 ja "
+    f = Fig("ke14-ts", 400, "Pylväskaavio alkalimetallien sulamispisteistä celsiusasteina: litium noin 181, natrium noin 98, kalium noin 64 ja "
             "rubidium noin 39 astetta. Cesiumin kohdalla on kysymysmerkki.")
     base, top, vmax = 330, 50, 200
     Y = lambda v: base - v / vmax * (base - top)
@@ -285,7 +295,7 @@ def t_sulamis():
         f.line(90, Y(v), 560, Y(v), RULE_LIGHT, 1.5)
         f.tex(78, Y(v), str(v), "end", w=60)
     f.line(90, top - 20, 90, base, INK, 2.5); f.line(90, base, 560, base, INK, 2.5)
-    for i, (s, v) in enumerate((("Li", 181), ("Na", 98), ("K", 63), ("Rb", 39), ("Cs", None))):
+    for i, (s, v) in enumerate((("Li", 181), ("Na", 98), ("K", 64), ("Rb", 39), ("Cs", None))):
         x = 140 + 90 * i
         if v: f.rect(x - 24, Y(v), 48, base - Y(v), COLD_LIGHT, INK, 2.5)
         else: f.tex(x, Y(20), "?", "middle", size=36, w=50)

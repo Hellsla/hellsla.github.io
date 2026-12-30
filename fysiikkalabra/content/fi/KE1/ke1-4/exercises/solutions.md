@@ -19,19 +19,19 @@
 **Mallivastaus:** X on sarakkeessa $16$ ja kolmannella rivillä, joten se on ryhmässä $16$ jaksolla $3$.
 
 ## ke1-4-L1-04
-**Annettu:** strontium on ryhmässä $G = 2$
+**Annettu:** antimoni on ryhmässä $G = 15$
 **Kysytty:** ulkoelektronien lukumäärä $N_\mathrm{u}$
-**Periaate:** Ryhmissä $1$ ja $2$ ulkoelektroneja on ryhmän numeron verran.
-**Kaava:** $N_\mathrm{u} = G$
+**Periaate:** Ryhmissä $13$–$18$ ulkoelektroneja on ryhmän numero miinus kymmenen.
+**Kaava:** $N_\mathrm{u} = G - 10$
 **Muunnokset:** Ei tarvita: lasketaan hiukkasten lukumääriä.
-**Sijoitus:** $$\begin{aligned} N_\mathrm{u} &= G \\ &= 2 \end{aligned}$$
-**Vastaus:** $2$ ulkoelektronia. Lukumäärä on tarkka.
-**Järkevyys:** Myös magnesiumilla, joka on samassa ryhmässä, on kaksi ulkoelektronia.
+**Sijoitus:** $$\begin{aligned} N_\mathrm{u} &= G - 10 \\ &= 15 - 10 \\ &= 5 \end{aligned}$$
+**Vastaus:** $5$ ulkoelektronia. Lukumäärä on tarkka.
+**Järkevyys:** Myös fosforilla, joka on antimonin yläpuolella samassa ryhmässä, on viisi ulkoelektronia.
 
 ## ke1-4-L1-05
 **Kysytty:** epämetallin paikka
-**Periaate:** Epämetallit ovat järjestelmässä oikealla ylhäällä ja metallit porrasviivan vasemmalla puolella.
-**Mallivastaus:** B on ryhmässä $16$ jaksolla $2$, porrasviivan oikealla puolella. A ja C ovat vasemmalla puolella, joten ne ovat metalleja.
+**Periaate:** Epämetallit ovat järjestelmässä oikealla ylhäällä. Metallit ovat porrasviivan vasemmalla puolella (vetyä lukuun ottamatta), ja heti viivan oikealla puolella ovat puolimetallit boori ja pii.
+**Mallivastaus:** B on ryhmässä $16$ jaksolla $2$, porrasviivan oikealla puolella eikä viivan vieressä olevien puolimetallien paikalla, joten se on epämetalli. A ja C eli magnesium ja alumiini ovat viivan vasemmalla puolella, joten ne ovat metalleja.
 
 ## ke1-4-L1-06
 **Kysytty:** ryhmän $17$ nimi
@@ -60,13 +60,13 @@
 
 ## ke1-4-L2-02
 **Kysytty:** reaktiivisuusjärjestys
-**Periaate:** Halogeeneilla reaktiivisuus pienenee ryhmässä alaspäin, koska uusi elektroni vastaanotetaan heikommin, kun kuoria on enemmän.
+**Periaate:** Halogeeneilla reaktiivisuus pienenee ryhmässä alaspäin, koska uutta elektronia vedetään puoleensa heikommin, kun kuoria on enemmän.
 **Mallivastaus:** Fluori on ylimpänä ja reaktiivisin, sitten kloori ja sitten bromi: $\ce{F}$, $\ce{Cl}$, $\ce{Br}$.
 
 ## ke1-4-L2-03
-**Kysytty:** seleenin tyypillinen ioni
+**Kysytty:** rikin tyypillinen ioni
 **Periaate:** Atomi saa usein jalokaasun elektronirakenteen. Ryhmän $16$ atomilla on kuusi ulkoelektronia, joten siltä puuttuu kaksi.
-**Mallivastaus:** Seleeniatomi vastaanottaa kaksi elektronia, ja syntyy ioni $\ce{Se^2-}$.
+**Mallivastaus:** Rikkiatomi vastaanottaa kaksi elektronia, ja syntyy ioni $\ce{S^2-}$.
 
 ## ke1-4-L2-04
 **Kysytty:** näyte, joka kyseenalaistaa väitteen
@@ -74,50 +74,54 @@
 **Mallivastaus:** Näyte C on musta ja hauras, mutta LED palaa. Se voi olla grafiittia. Näytteen B LED ei pala, joten B ei koske väitettä.
 
 ## ke1-4-L2-05
-**Kysytty:** ennuste rubidiumin reaktiosta
-**Periaate:** Alkalimetallien reaktiivisuus kasvaa ryhmässä alaspäin, ja saman ryhmän reaktioissa syntyy samanlaisia aineita.
-**Mallivastaus:** Rubidium on kaliumin alapuolella, joten se reagoi vielä rajummin kuin kalium. Reaktiossa syntyy vetykaasua ja emäksinen liuos. Ulkoelektroni on kauempana ytimestä ja irtoaa helpommin.
+**Kysytty:** kumpi luovuttaa ulkoelektroninsa helpommin ja kumpi reagoi veden kanssa rajummin
+**Periaate:** Ryhmässä alaspäin atomilla on enemmän kuoria, joten ulkoelektronit ovat kauempana ytimestä ja irtoavat helpommin. Sama päättely pätee metalleihin, jotka luovuttavat elektroneja.
+**Mallivastaus:** Kalsium on magnesiumin alapuolella, joten sen ulkoelektronit ovat kauempana ytimestä ja se luovuttaa ne helpommin. Siksi kalsium reagoi veden kanssa rajummin kuin magnesium.
 
 ## ke1-4-L2-06
 **Kysytty:** selitys neonin reagoimattomuudelle
-**Periaate:** Atomin kemialliset ominaisuudet riippuvat ulkoelektroneista, ja täysi uloin kuori on pysyvä rakenne.
-**Mallivastaus:** Neonin elektronit ovat kuorilla $2$ ja $8$. Uloin kuori on täysi, joten neonin ei tarvitse luovuttaa eikä vastaanottaa elektroneja.
+**Periaate:** Atomin kemialliset ominaisuudet riippuvat ulkoelektroneista, ja jalokaasun elektronirakenne on pysyvä.
+**Mallivastaus:** Neonin elektronit ovat kuorilla $2$ ja $8$. Uloimmalla kuorella on kahdeksan elektronia, joten neonin ei tarvitse luovuttaa eikä vastaanottaa elektroneja.
 
 ## ke1-4-L2-07
 **Kysytty:** päättelyn virhe
 **Periaate:** Yksi ominaisuus ei riitä luokitteluun, ja paikka järjestelmässä kertoo luokasta.
-**Mallivastaus:** Hiili on ryhmässä $14$ jaksolla $2$, porrasviivan oikealla puolella, joten se on epämetalli. Grafiitti on poikkeus: se johtaa sähköä.
+**Mallivastaus:** Hiili on ryhmässä $14$ jaksolla $2$, porrasviivan oikealla puolella, joten se on epämetalli. Grafiitti on poikkeus: se on hiiltä ja johtaa sähköä, vaikka hiili ei ole metalli eikä puolimetalli.
 
 ## ke1-4-L3-01
-**Annettu:** kuvasta: vasemmalla arseeni, jonka $Z = 33$, ja oikealla bromi, jonka $Z = 35$
-**Kysytty:** peitetyn alkuaineen järjestysluku $Z$
-**Periaate:** Alkuaineet ovat järjestysluvun mukaisessa järjestyksessä, joten vierekkäisten ruutujen järjestysluvut eroavat yhdellä.
-**Kaava:** $Z = Z_\text{vasen} + 1$
-**Muunnokset:** Ei tarvita: lasketaan hiukkasten lukumääriä.
-**Sijoitus:** $$\begin{aligned} Z &= Z_\text{vasen} + 1 \\ &= 33 + 1 \\ &= 34 \end{aligned}$$
-**Vastaus:** $34$. Järjestysluku on tarkka kokonaisluku.
-**Järkevyys:** Oikea naapuri on $35$, joten $34$ sopii väliin. Alkuaine on ryhmässä $16$ rikin alapuolella, eli seleeni.
+**Kysytty:** järjestysluku, ulkoelektronien lukumäärä, tyypillinen ioni ja luokka sekä perustelut
+**Periaate:** Vierekkäisten ruutujen järjestysluvut eroavat yhdellä. Ryhmästä saadaan ulkoelektronit, ja niistä tyypillinen ioni. Paikka porrasviivan suhteen kertoo luokasta.
+**Mallivastaus:** Vasemmalla on arseeni ($Z = 33$) ja oikealla bromi ($Z = 35$), joten peitetyn alkuaineen järjestysluku on $34$.
+
+Se on ryhmässä $16$ rikin alapuolella, joten ulkoelektroneja on $16 - 10 = 6$. Kahdeksasta puuttuu kaksi, joten atomi vastaanottaa kaksi elektronia ja muodostaa ionin $\ce{X^2-}$.
+
+Ruutu on oikealla puolella, rikin alapuolella, joten alkuaine on epämetalli. Alkuaine on seleeni. Raja-alueella paikka yksin ei aina riitä, ja luokka kannattaa varmistaa taulukosta.
 
 ## ke1-4-L3-02
 **Kysytty:** arvio cesiumin sulamispisteestä
 **Periaate:** Saman ryhmän alkuaineiden ominaisuudet muuttuvat usein säännöllisesti, joten suuntaa voi jatkaa.
-**Kuvaajan lukeminen:** Pylväät ovat noin $181\,{}^\circ\text{C}$, $98\,{}^\circ\text{C}$, $63\,{}^\circ\text{C}$ ja $39\,{}^\circ\text{C}$. Arvo pienenee alaspäin, ja muutos pienenee koko ajan.
+**Kuvaajan lukeminen:** Pylväiden arvot ovat noin $181\,{}^\circ\text{C}$, $98\,{}^\circ\text{C}$, $64\,{}^\circ\text{C}$ ja $39\,{}^\circ\text{C}$. Arvo pienenee alaspäin, ja muutos pienenee koko ajan.
 **Mallivastaus:** Cesiumin arvo on hieman rubidiumin arvoa pienempi, noin $30\,{}^\circ\text{C}$. Taulukkoarvo on noin $29\,{}^\circ\text{C}$.
 
 ## ke1-4-L3-03
-**Kysytty:** selitys järjestykselle
-**Periaate:** Alkuaineet järjestetään järjestysluvun eli protonien lukumäärän mukaan. Atomimassa on isotooppien massojen painotettu keskiarvo.
-**Mallivastaus:** Telluurilla on $52$ protonia ja jodilla $53$, joten telluuri on ensin. Telluurin atomimassa on suurempi, koska sen luonnon isotoopeissa on paljon neutroneja. Järjestys atomimassan mukaan sijoittaisi jodin väärään ryhmään.
+**Kysytty:** jodin ryhmä ja ioni atomimassan mukaisessa järjestyksessä sekä mitä tämä kertoo järjestämisperusteesta
+**Periaate:** Alkuaineet järjestetään järjestysluvun eli protonien lukumäärän mukaan. Ryhmästä saadaan ulkoelektronit ja niistä tyypillinen ioni.
+**Mallivastaus:** Jodin atomimassa on pienempi kuin telluurin, joten atomimassan mukaan jodi tulisi ensin, ryhmään $16$, ja telluuri ryhmään $17$.
+
+Ryhmässä $16$ olisi kuusi ulkoelektronia, joten paikka ennustaisi ionin $\ce{I^2-}$. Jodi muodostaa kuitenkin ionin $\ce{I-}$ kuten halogeenit, joilla on seitsemän ulkoelektronia.
+
+Atomimassan mukainen järjestys veisi siis alkuaineet väärään ryhmään, joten järjestys perustuu järjestyslukuun. Telluurin atomimassa on suurempi, koska sen luonnon isotoopeissa on keskimäärin enemmän neutroneja kuin jodissa.
 
 ## ke1-4-L3-04
-**Annettu:** piin atomimassa $m_1 = 28{,}09$ ja tinan $m_2 = 118{,}7$
-**Kysytty:** germaniumin atomimassan arvio $m$
-**Periaate:** Saman ryhmän ominaisuudet muuttuvat säännöllisesti, joten puuttuvaa arvoa voi arvioida naapureiden keskiarvolla.
-**Kaava:** $m = \dfrac{m_1 + m_2}{2}$
-**Muunnokset:** Ei tarvita: atomimassat ovat samaa suuretta.
-**Sijoitus:** $$\begin{aligned} m &= \dfrac{m_1 + m_2}{2} \\ &= \dfrac{28{,}09 + 118{,}7}{2} \\ &= 73{,}395 \end{aligned}$$
-**Vastaus:** $73{,}40$, neljä merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Germaniumin mitattu atomimassa on $72{,}63$, joten arvio on lähellä, mutta ei tarkka. Paikka antaa arvion, ei mittaustulosta.
+**Kysytty:** germaniumin atomimassan arvio, arvion vertailu mitattuun ja päätelmä ennusteiden luotettavuudesta
+**Periaate:** Ominaisuudet muuttuvat järjestelmässä usein säännöllisesti, joten puuttuvaa arvoa voi arvioida naapureiden keskiarvolla.
+**Mallivastaus:** Piin ja tinan keskiarvo on
+$$\begin{aligned} m &= \dfrac{28{,}09\,\text{u} + 118{,}7\,\text{u}}{2} \\ &\approx 73{,}4\,\text{u} \end{aligned}$$
+
+Galliumin ja arseenin keskiarvo on
+$$\begin{aligned} m &= \dfrac{69{,}72\,\text{u} + 74{,}92\,\text{u}}{2} \\ &= 72{,}32\,\text{u} \end{aligned}$$
+
+Mitattu arvo on $72{,}63\,\text{u}$. Ensimmäinen arvio on noin $0{,}8\,\text{u}$ liian suuri ja toinen noin $0{,}3\,\text{u}$ liian pieni. Kumpikin valinta kelpaa, kun sen perustelee. Saman rivin naapurit osuivat tässä lähemmäs, mutta yksi tapaus ei riitä säännöksi. Paikka antaa hyvän arvion, ei mittaustulosta.
 
 ## ke1-4-L3-05
 **Kysytty:** selitys mallin rajalle

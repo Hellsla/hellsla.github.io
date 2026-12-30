@@ -22,8 +22,8 @@
       "id": "pr-kuori",
       "stage": "herata",
       "type": "choice",
-      "title": "Kertaa edellisistä opinnoista: kuorimalli",
-      "prompt": "Taulukossa jokaisella alkuaineella on järjestysluku. Natriumin järjestysluku on $11$. Miten neutraalin natriumatomin elektronit ovat kuorilla?",
+      "title": "Kertaa aiemmin opittua: kuorimalli",
+      "prompt": "Taulukossa jokaisella alkuaineella on järjestysluku. Natriumin järjestysluku on $11$. Miten neutraalin natriumatomin elektronit jakautuvat kuorille?",
       "choices": [
         {
           "text": "$2$, $8$, $1$",
@@ -53,16 +53,16 @@
       "choices": [
         {
           "text": "Se reagoi vielä rajummin kuin natrium.",
-          "feedback": "Teorian mukaan alkalimetallien reaktiivisuus kasvaa ryhmässä alaspäin: kalium reagoi niin rajusti, että vety syttyy.",
+          "feedback": "Kokeen 4 havainnoissa kalium reagoi natriumia rajummin, ja vety syttyi. Alkalimetallien reaktiivisuus kasvaa ryhmässä alaspäin.",
           "correct": true
         },
         {
           "text": "Se reagoi yhtä vilkkaasti kuin natrium.",
-          "feedback": "Saman ryhmän alkuaineet muistuttavat toisiaan, mutta reaktiivisuus muuttuu ryhmässä. Kalium on natriumia alempana."
+          "feedback": "Saman ryhmän alkuaineet muistuttavat toisiaan, mutta reaktiivisuus muuttuu ryhmässä. Vertaa kokeen 4 havaintoja natriumista ja kaliumista."
         },
         {
           "text": "Se ei reagoi veden kanssa lainkaan.",
-          "feedback": "Saman ryhmän alkuaineilla on samankaltaisia ominaisuuksia, joten kaliumkin reagoi veden kanssa."
+          "feedback": "Saman ryhmän alkuaineilla on samankaltaisia ominaisuuksia, ja kokeen 4 havaintojen mukaan kaliumkin reagoi veden kanssa."
         }
       ]
     },
@@ -194,7 +194,7 @@
       ],
       "title": "Johtopäätös",
       "prompt": "Miten ulkoelektronien lukumäärä liittyy ryhmän numeroon? Kirjoita kaksi tai kolme lausetta taulukoidesi perusteella.",
-      "model": "Saman ryhmän alkuaineilla on yhtä monta ulkoelektronia: litiumilla, natriumilla ja kaliumilla yksi. Jakson sisällä ulkoelektroneja tulee lisää, kun siirrytään oikealle. Ryhmissä $1$ ja $2$ niitä on ryhmän numeron verran. Ryhmissä $13$–$18$ niitä on ryhmän numero miinus kymmenen. Lukemat ovat simulaation mallin arvoja.",
+      "model": "Saman ryhmän alkuaineilla on yhtä monta ulkoelektronia: litiumilla, natriumilla ja kaliumilla yksi. Jakson sisällä ulkoelektroneja tulee lisää, kun siirrytään oikealle. Ryhmissä $1$ ja $2$ niitä on ryhmän numeron verran. Ryhmissä $13$–$18$ niitä on ryhmän numero miinus kymmenen; heliumilla niitä on kaksi. Lukemat ovat simulaation mallin arvoja.",
       "criteria": [
         "Kerroin, että saman ryhmän alkuaineilla on yhtä monta ulkoelektronia.",
         "Kerroin säännön ryhmille $1$ ja $2$ ja ryhmille $13$–$18$.",
@@ -207,8 +207,8 @@
       "type": "explain",
       "core": true,
       "title": "Koe 3: johtaako se sähköä?",
-      "prompt": "Voiko metallin ja epämetallin erottaa sähkönjohtokyvyn avulla? Tehkää koe pareittain luokassa. Virtapiirissä on paristo, vastus, LED ja näytekohta, ja LEDin napaisuus on oikein päin.\n\n1. Koskettakaa näytettä kahdella johtimella: alumiini, kupari, rauta, sinkki, rikki, grafiitti ja pii.\n2. Kirjatkaa jokaisesta aine, paikka jaksollisessa järjestelmässä, ulkonäkö ja se, palaako LED.\n3. Päätelkää, riittääkö johtavuus yksin luokitteluun.\n\nJos koetta ei tehdä, käytä teorian taulukkoa.\n\n*Turvallisuus:* käyttäkää vain paristoa (enintään $9\\,\\text{V}$), ei verkkovirtaa. Näytteitä ei jauheta, ja pii- ja rikkikappaleet pidetään ehjinä. Käyttäkää suojalaseja ja peskää kädet kokeen jälkeen.",
-      "model": "Metallit (alumiini, kupari, rauta ja sinkki) johtavat sähköä. Rikki on epämetalli eikä johda. Grafiitti johtaa, vaikka se on hiiltä eli epämetalli. Pii on puolimetalli ja puolijohde, ja sen LED voi jäädä heikoksi tai pimeäksi. Johtavuus yksin ei riitä luokitteluun, ja hapettunut pinta tai huono kosketus voi johtaa harhaan.",
+      "prompt": "Voiko metallin ja epämetallin erottaa sähkönjohtokyvyn avulla? Tehkää koe pareittain luokassa. Virtapiirissä on paristo, vastus, LED ja näytekohta, ja LED on kytketty oikein päin.\n\n1. Koskettakaa näytettä kahdella johtimella: alumiini, kupari, rauta, sinkki, rikki, grafiitti ja pii.\n2. Kirjatkaa jokaisesta aine, paikka jaksollisessa järjestelmässä, ulkonäkö ja se, palaako LED. Raudan, kuparin ja sinkin paikan löydätte MAFY-taulukkokirjan jaksollisesta järjestelmästä.\n3. Päätelkää, riittääkö johtavuus yksin luokitteluun.\n\nJos koetta ei tehdä, käytä teorian taulukkoa.\n\n*Turvallisuus:* käyttäkää vain paristoa (enintään $9\\,\\text{V}$), ei verkkovirtaa. Näytteitä ei jauheta, ja pii- ja rikkikappaleet pidetään ehjinä. Käyttäkää suojalaseja ja peskää kädet kokeen jälkeen.",
+      "model": "Metallit (alumiini, kupari, rauta ja sinkki) johtavat sähköä. Rikki on epämetalli eikä johda. Grafiitti johtaa, vaikka se on hiiltä eli epämetalli. Pii on puolimetalli ja puolijohde, joten LED voi palaa vain heikosti tai jäädä pimeäksi. Johtavuus yksin ei riitä luokitteluun, ja hapettunut pinta tai huono kosketus voi johtaa harhaan.",
       "criteria": [
         "Kirjasin näytteet ja sen, palaako LED.",
         "Perustelin, miksi grafiitti on poikkeus.",
@@ -220,11 +220,11 @@
       "stage": "tutki",
       "type": "explain",
       "core": true,
-      "title": "Koe 4: alkalimetallit veteen (video)",
-      "prompt": "Miten litium, natrium ja kalium reagoivat veden kanssa? Katsokaa reaktiot videolta; niitä ei saa kokeilla itse.\n\n1. Kirjaa jokaisesta metallista, kuinka nopea reaktio on.\n2. Kirjaa, mitä reaktiossa syntyy.\n3. Ennusta, miten rubidium käyttäytyisi.\n\nJos videota ei näytetä, käytä teorian kuvausta.",
-      "model": "Litium reagoi rauhallisimmin, natrium vilkkaammin ja kalium rajuimmin. Jokaisessa reaktiossa syntyy vetykaasua ja emäksinen liuos. Rubidium on kaliumin alapuolella, joten se reagoisi vielä rajummin.",
+      "title": "Koe 4: alkalimetallit ja vesi",
+      "prompt": "Miten litium, natrium ja kalium reagoivat veden kanssa? Niitä ei saa kokeilla itse. Taulukossa on havaintoja reaktioista kylmässä vedessä. Jos opettaja näyttää videon, vertailkaa sitä taulukkoon.\n\n| Metalli | Mitä nähdään? |\n|---|---|\n| litium | kuplii tasaisesti |\n| natrium | reagoi rajummin kuin litium, ja vety voi syttyä |\n| kalium | reagoi rajusti, ja vety syttyy violetilla liekillä |\n\nJokaisessa reaktiossa vapautuu vetykaasua ja syntyy emäksinen liuos.\n\nLähde: Wikipedia, artikkeli Alkali metal (luettu 30.12.2026).\n\n1. Järjestäkää metallit reaktion rajuuden mukaan ja verratkaa järjestystä niiden paikkaan ryhmässä.\n2. Kirjatkaa, mitä reaktiossa syntyy.\n3. Ennustakaa, miten rubidium käyttäytyisi, ja perustelkaa ennuste sen paikalla.",
+      "model": "Litium reagoi rauhallisimmin, natrium rajummin ja kalium rajuimmin, eli rajuus kasvaa ryhmässä alaspäin. Jokaisessa reaktiossa syntyy vetykaasua ja emäksinen liuos. Rubidium on kaliumin alapuolella, joten se reagoisi vielä rajummin.",
       "criteria": [
-        "Vertasin metallien reaktioiden nopeutta.",
+        "Vertasin reaktioiden rajuutta ja metallien paikkaa ryhmässä.",
         "Kerroin, mitä reaktiossa syntyy.",
         "Ennustin rubidiumin paikan perusteella."
       ]
@@ -276,7 +276,7 @@
           "feedback": "Jakso on vaakarivi ja ryhmä pystysarake. Kloori on jaksossa $3$."
         },
         {
-          "text": "Kloorilla on $17$ ulkoelektronia, mutta vain ryhmässä $18$ niitä olisi $8$.",
+          "text": "Ulkoelektroneja on $17$, sillä vain ryhmän $18$ alkuaineilla niitä on $8$.",
           "feedback": "Uloimmalla kuorella on kloorilla vain osa sen $17$ elektronista."
         }
       ]
@@ -309,7 +309,7 @@
           "feedback": "Ryhmässä $2$ ulkoelektroneja on kaksi, ei yhtä."
         }
       ],
-      "solution": "**Annettu:** $\\ce{Ba}$, järjestysluku $Z = 56$ ja ryhmä $2$\n\n**Kysytty:** ionin elektronien lukumäärä $N_\\mathrm{e}$\n\n**Periaate:** Ryhmän $2$ atomilla on kaksi ulkoelektronia, ja se luovuttaa ne tyypillisesti. Syntyy ioni, jonka varaus on $+2$.\n\n**Kaava:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 56 - 2 \\\\ &= 54 \\end{aligned}$$\n\n**Vastaus:** $54$ elektronia. Lukumäärä on tarkka.\n\n**Järkevyys:** Ionissa on kaksi elektronia vähemmän kuin protoneja, joten varaus on $+2$."
+      "solution": "**Annettu:** $\\ce{Ba}$, järjestysluku $Z = 56$ ja ryhmä $2$\n\n**Kysytty:** ionin elektronien lukumäärä $N_\\mathrm{e}$\n\n**Periaate:** Ryhmän $2$ atomilla on kaksi ulkoelektronia, ja se luovuttaa ne tyypillisesti. Syntyy ioni, jonka varaus on $+2$. Merkintä $q$ on ionin varaus alkeisvarauksina.\n\n**Kaava:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 56 - 2 \\\\ &= 54 \\end{aligned}$$\n\n**Vastaus:** $54$ elektronia. Lukumäärä on tarkka.\n\n**Järkevyys:** Ionissa on kaksi elektronia vähemmän kuin protoneja, joten varaus on $+2$."
     },
     {
       "id": "harjoitukset",
@@ -352,21 +352,21 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Ulkoelektronit",
-      "prompt": "Seleeni $\\ce{Se}$ on ryhmässä $16$. Kuinka monta ulkoelektronia sen atomilla on?",
-      "answer": 6,
+      "prompt": "Lyijy $\\ce{Pb}$ on ryhmässä $14$. Kuinka monta ulkoelektronia sen atomilla on?",
+      "answer": 4,
       "unit": "",
       "tolerance": 0.02,
       "mistakes": [
         {
-          "value": 16,
-          "feedback": "$16$ on ryhmän numero. Vähennä siitä kymmenen."
+          "value": 14,
+          "feedback": "$14$ on ryhmän numero. Vähennä siitä kymmenen."
         },
         {
           "value": 8,
-          "feedback": "Kahdeksan on täysi uloin kuori, joka on jalokaasuilla ryhmässä $18$."
+          "feedback": "Kahdeksan ulkoelektronia on jalokaasuilla ryhmässä $18$ (heliumilla kaksi)."
         }
       ],
-      "solution": "**Annettu:** seleeni on ryhmässä $G = 16$\n\n**Kysytty:** ulkoelektronien lukumäärä $N_\\mathrm{u}$\n\n**Periaate:** Ryhmissä $13$–$18$ ulkoelektroneja on ryhmän numero miinus kymmenen.\n\n**Kaava:** $N_\\mathrm{u} = G - 10$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{u} &= G - 10 \\\\ &= 16 - 10 \\\\ &= 6 \\end{aligned}$$\n\n**Vastaus:** $6$ ulkoelektronia. Lukumäärä on tarkka.\n\n**Järkevyys:** Rikki on seleenin yläpuolella, ja myös sillä on kuusi ulkoelektronia."
+      "solution": "**Annettu:** lyijy on ryhmässä $G = 14$\n\n**Kysytty:** ulkoelektronien lukumäärä $N_\\mathrm{u}$\n\n**Periaate:** Ryhmissä $13$–$18$ ulkoelektroneja on ryhmän numero miinus kymmenen.\n\n**Kaava:** $N_\\mathrm{u} = G - 10$\n\n**Muunnokset:** Ei tarvita: lasketaan hiukkasia.\n\n**Sijoitus:** $$\\begin{aligned} N_\\mathrm{u} &= G - 10 \\\\ &= 14 - 10 \\\\ &= 4 \\end{aligned}$$\n\n**Vastaus:** $4$ ulkoelektronia. Lukumäärä on tarkka.\n\n**Järkevyys:** Pii on lyijyn yläpuolella samassa ryhmässä, ja sillä on neljä ulkoelektronia."
     },
     {
       "id": "check-3",

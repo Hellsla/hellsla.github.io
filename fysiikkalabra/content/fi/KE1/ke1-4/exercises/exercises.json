@@ -47,7 +47,7 @@
   {
    "id": "ke1-4-L1-03",
    "level": 1,
-   "text": "Ruudukossa on pääryhmien jaksot $1$–$4$. Missä ryhmässä ja jaksossa kirjaimella X merkitty alkuaine on?",
+   "text": "Ruudukossa ovat pääryhmät jaksoilta $1$–$4$. Missä ryhmässä ja jaksossa kirjaimella X merkitty alkuaine on?",
    "answer": "ryhmä $16$, jakso $3$",
    "unit": "",
    "tolerance": 0.02,
@@ -67,7 +67,7 @@
     },
     {
      "text": "ryhmä $16$, jakso $4$",
-     "feedback": "Rivinumero on X:n rivin vasemmalla puolella. Se ei ole $4$."
+     "feedback": "Katso jakson numero X:n rivin vasemmasta reunasta. Se ei ole $4$."
     }
    ],
    "figure": "ke1-4/t-paikka",
@@ -79,8 +79,8 @@
   {
    "id": "ke1-4-L1-04",
    "level": 1,
-   "text": "Strontium $\\ce{Sr}$ on ryhmässä $2$. Kuinka monta ulkoelektronia sen atomilla on?",
-   "answer": 2,
+   "text": "Antimoni $\\ce{Sb}$ on ryhmässä $15$. Kuinka monta ulkoelektronia sen atomilla on?",
+   "answer": 5,
    "unit": "",
    "tolerance": 0.02,
    "core": true
@@ -202,7 +202,7 @@
     },
     {
      "text": "Se on jalokaasu jaksolla $2$.",
-     "feedback": "Jalokaasun uloin kuori on täysi, eli siinä on kahdeksan elektronia."
+     "feedback": "Jalokaasun uloimmalla kuorella on kahdeksan elektronia, heliumilla kaksi."
     },
     {
      "text": "Se on halogeeni jaksolla $3$.",
@@ -256,26 +256,26 @@
   {
    "id": "ke1-4-L2-03",
    "level": 2,
-   "text": "Seleeni $\\ce{Se}$ on ryhmässä $16$. Minkä ionin seleeniatomi tyypillisesti muodostaa?",
-   "answer": "$\\ce{Se^2-}$",
+   "text": "Rikki $\\ce{S}$ on ryhmässä $16$. Minkä ionin rikkiatomi tyypillisesti muodostaa?",
+   "answer": "$\\ce{S^2-}$",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "$\\ce{Se^2-}$",
-     "feedback": "Oikein: seleeni vastaanottaa kaksi elektronia.",
+     "text": "$\\ce{S^2-}$",
+     "feedback": "Oikein: rikki vastaanottaa kaksi elektronia.",
      "correct": true
     },
     {
-     "text": "$\\ce{Se^2+}$",
-     "feedback": "Plusmerkkinen ioni syntyy, kun atomi luovuttaa elektroneja. Seleeniltä puuttuu kaksi elektronia täydestä kuoresta."
+     "text": "$\\ce{S^2+}$",
+     "feedback": "Plusmerkkinen ioni syntyy, kun atomi luovuttaa elektroneja. Rikiltä puuttuu kaksi elektronia kahdeksasta."
     },
     {
-     "text": "$\\ce{Se^-}$",
-     "feedback": "Yksi elektroni ei täytä uloimpaa kuorta."
+     "text": "$\\ce{S^-}$",
+     "feedback": "Yksi elektroni ei riitä kahdeksaan ulkoelektroniin."
     },
     {
-     "text": "$\\ce{Se^6+}$",
+     "text": "$\\ce{S^6+}$",
      "feedback": "Kuuden elektronin luovuttaminen on paljon vaikeampaa kuin kahden vastaanottaminen."
     }
    ],
@@ -290,7 +290,7 @@
   {
    "id": "ke1-4-L2-04",
    "level": 2,
-   "text": "Neljän näytteen johtavuuskoe antoi kuvan tulokset. Opiskelija väittää, että kaikki näytteet, joiden kohdalla LED palaa, ovat metalleja. Mikä näyte antaa syyn epäillä väitettä?",
+   "text": "Kuvassa on neljän näytteen johtavuuskokeen tulokset. Opiskelija väittää, että kaikki näytteet, joiden kohdalla LED palaa, ovat metalleja. Mikä näyte antaa syyn epäillä väitettä?",
    "answer": "näyte C",
    "unit": "",
    "tolerance": 0.02,
@@ -326,8 +326,8 @@
   {
    "id": "ke1-4-L2-05",
    "level": 2,
-   "text": "Rubidium $\\ce{Rb}$ on ryhmässä $1$ kaliumin alapuolella. Ennusta, miten rubidium reagoi veden kanssa, ja perustele ennusteesi paikan avulla.",
-   "answer": "Rubidium reagoi vielä rajummin kuin kalium, ja syntyy vetykaasua ja emäksinen liuos.",
+   "text": "Magnesium $\\ce{Mg}$ ja kalsium $\\ce{Ca}$ ovat ryhmässä $2$, kalsium magnesiumin alapuolella. Kumpi luovuttaa ulkoelektroninsa helpommin? Ennusta myös, kumpi reagoi veden kanssa rajummin, ja perustele ennusteesi paikan avulla.",
+   "answer": "Kalsium luovuttaa ulkoelektroninsa helpommin ja reagoi veden kanssa rajummin.",
    "unit": "",
    "tolerance": 0.02,
    "core": true,
@@ -340,7 +340,7 @@
    "id": "ke1-4-L2-06",
    "level": 2,
    "text": "Neon $\\ce{Ne}$ ei juuri muodosta yhdisteitä. Selitä tämä neonin kuorimallin avulla.",
-   "answer": "Neonin uloin kuori on täysi, joten se ei luovuta eikä vastaanota elektroneja.",
+   "answer": "Neonin uloimmalla kuorella on kahdeksan elektronia. Rakenne on pysyvä, joten neon ei juuri luovuta eikä vastaanota elektroneja.",
    "unit": "",
    "tolerance": 0.02,
    "core": true,
@@ -363,16 +363,16 @@
      "correct": true
     },
     {
-     "text": "Grafiitti ei johda sähköä, joten havainto on väärä.",
-     "feedback": "Grafiitti johtaa sähköä. Virhe on päätelmässä, ei havainnossa."
+     "text": "Sähköä johtavat aineet ovat metalleja tai puolimetalleja, joten hiili on puolimetalli.",
+     "feedback": "Myös epämetalli voi johtaa sähköä: grafiitti on siitä esimerkki."
     },
     {
-     "text": "Hiili on metalli, mutta grafiitti ei ole hiiltä.",
-     "feedback": "Grafiitti on hiiltä, ja hiili on epämetalli."
+     "text": "Pii on samassa ryhmässä kuin hiili, joten hiilen on oltava puolimetalli.",
+     "feedback": "Saman ryhmän alkuaineet voivat kuulua eri luokkiin: hiili on epämetalli, pii puolimetalli."
     },
     {
-     "text": "Metallit eivät johda sähköä, joten päätelmä kääntyy.",
-     "feedback": "Metallit johtavat sähköä hyvin."
+     "text": "Grafiitti on eri alkuaine kuin hiili, joten tulos ei kerro hiilestä mitään.",
+     "feedback": "Grafiitti on hiiltä: se on yksi hiilen esiintymismuodoista."
     }
    ],
    "core": true,
@@ -386,19 +386,24 @@
   {
    "id": "ke1-4-L3-01",
    "level": 3,
-   "text": "Ruudukosta on peitetty yhden alkuaineen ruutu. Päättele naapureiden avulla, mikä on peitetyn alkuaineen järjestysluku.",
-   "answer": 34,
+   "text": "Ruudukosta on peitetty yhden alkuaineen ruutu. Päättele naapureiden avulla peitetyn alkuaineen järjestysluku. Ennusta sen jälkeen paikan perusteella, montako ulkoelektronia sen atomilla on, minkä ionin se tyypillisesti muodostaa ja onko se metalli vai epämetalli. Perustele jokainen päätelmä.",
+   "answer": "Järjestysluku on $34$, ulkoelektroneja on kuusi, tyypillinen ioni on $\\ce{X^2-}$ ja alkuaine on epämetalli.",
    "unit": "",
    "tolerance": 0.02,
    "figure": "ke1-4/t-naapurit",
    "hints": [
-    "Vierekkäisten ruutujen järjestysluvut kasvavat yhdellä vasemmalta oikealle."
+    "Vierekkäisten ruutujen järjestysluvut kasvavat yhdellä vasemmalta oikealle.",
+    "Mitä ryhmä kertoo ulkoelektroneista, ja kuinka monta elektronia puuttuu kahdeksasta?"
+   ],
+   "kind": [
+    "reasoning",
+    "model"
    ]
   },
   {
    "id": "ke1-4-L3-02",
    "level": 3,
-   "text": "Pylväskaaviossa on alkalimetallien sulamispisteitä (lähde: [Royal Society of Chemistry](https://www.rsc.org/periodic-table)). Arvioi kaavion suunnan perusteella, mikä cesiumin sulamispiste on.",
+   "text": "Pylväskaaviossa on alkalimetallien sulamispisteitä (lähde: alkuainetietokanta mendeleev). Arvioi cesiumin sulamispiste sen perusteella, miten sulamispiste muuttuu ryhmässä alaspäin.",
    "answer": "noin $30\\,{}^\\circ\\text{C}$",
    "unit": "",
    "tolerance": 0.02,
@@ -433,12 +438,13 @@
   {
    "id": "ke1-4-L3-03",
    "level": 3,
-   "text": "Telluurin $\\ce{Te}$ järjestysluku on $52$ ja atomimassa $127{,}6$. Jodin $\\ce{I}$ järjestysluku on $53$ ja atomimassa $126{,}9$. Miksi telluuri on järjestelmässä ennen jodia?",
-   "answer": "Alkuaineet järjestetään järjestysluvun mukaan, ei atomimassan mukaan.",
+   "text": "Telluurin $\\ce{Te}$ järjestysluku on $52$ ja atomimassa $127{,}6\\,\\text{u}$. Jodin $\\ce{I}$ järjestysluku on $53$ ja atomimassa $126{,}9\\,\\text{u}$. Järjestysluvun mukaan telluuri on ryhmässä $16$ ja jodi ryhmässä $17$. Jodi muodostaa tyypillisesti ionin $\\ce{I-}$. Opiskelija järjestää alkuaineet atomimassan mukaan. Mihin ryhmään jodi silloin joutuisi, ja minkä ionin paikka ennustaisi sille? Selitä, mitä tämä kertoo järjestämisperusteesta.",
+   "answer": "Jodi joutuisi ryhmään $16$, jonka paikka ennustaisi ionin $\\ce{I^2-}$. Se on ristiriidassa havaitun ionin $\\ce{I-}$ kanssa, joten järjestys perustuu järjestyslukuun.",
    "unit": "",
    "tolerance": 0.02,
    "hints": [
-    "Mikä luku ratkaisee paikan järjestelmässä?"
+    "Kumpi tulisi ensin, jos järjestettäisiin atomimassan mukaan?",
+    "Ryhmän numerosta saadaan ulkoelektronit ja niistä tyypillinen ioni."
    ],
    "kind": [
     "reasoning",
@@ -448,12 +454,12 @@
   {
    "id": "ke1-4-L3-04",
    "level": 3,
-   "text": "Mendelejevin aikaan germaniumia $\\ce{Ge}$ ei vielä tunnettu. Se on piin alapuolella ja tinan yläpuolella. Arvioi germaniumin atomimassa laskemalla piin ($28{,}09$) ja tinan ($118{,}7$) atomimassojen keskiarvo.",
-   "answer": 73.4,
+   "text": "Kun Mendelejev julkaisi järjestelmänsä vuonna 1869, germaniumia $\\ce{Ge}$ ei vielä tunnettu. Nykytaulukossa germaniumin yläpuolella on pii ($28{,}09\\,\\text{u}$) ja alapuolella tina ($118{,}7\\,\\text{u}$). Samalla rivillä sen vasemmalla puolella on gallium ($69{,}72\\,\\text{u}$) ja oikealla arseeni ($74{,}92\\,\\text{u}$). Arvioi germaniumin atomimassa naapureiden avulla: valitse itse, mitä naapureita käytät, ja perustele valinta. Vertaa sitten arviotasi mitattuun arvoon $72{,}63\\,\\text{u}$. Mitä poikkeama kertoo paikan avulla tehtyjen ennusteiden luotettavuudesta?",
+   "answer": "Esimerkiksi galliumin ja arseenin keskiarvo on $72{,}32\\,\\text{u}$, lähellä mitattua arvoa. Piin ja tinan keskiarvo on $73{,}4\\,\\text{u}$. Paikka antaa arvion, ei mittaustulosta.",
    "unit": "",
-   "tolerance": 0.01,
+   "tolerance": 0.02,
    "hints": [
-    "Keskiarvo on lukujen summa jaettuna kahdella."
+    "Naapurit voivat olla ylhäällä ja alhaalla tai vasemmalla ja oikealla."
    ],
    "kind": [
     "model",
