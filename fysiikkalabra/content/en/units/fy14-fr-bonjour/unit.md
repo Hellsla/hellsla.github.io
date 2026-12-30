@@ -47,10 +47,10 @@ English *pleasure*.
    end, so it is heard, as a *z*.
 2. **The French r** is made at the back of the throat, a little like a soft gargle. It is not the rolled Finnish *r*.
    Practise with <span lang="fr">Bonjour</span>, <span lang="fr">merci</span> and <span lang="fr">au revoir</span>.
-3. **Nasal vowels.** In *<span lang="fr">an, en, on, in, un</span>* at the end of a word or before another consonant, the air goes through
+3. **Nasal vowels.** In *<span lang="fr">an, en, on, in, un</span>* at the end of a word or before another consonant (not n or m), the air goes through
    the nose and you do **not** say the *n*: <span lang="fr">bonjour</span>, <span lang="fr">bien</span>, <span lang="fr">Finlande</span>, <span lang="fr">enchanté</span>, <span lang="fr">un peu</span>.
    A Finnish speaker easily says a clear *n* (*bon-ŽUR*); try *bõ-ŽUR* instead.
-4. **Liaison.** A silent final consonant is linked to the next word when that word starts with a vowel or a silent
+4. **Liaison.** A silent final consonant is often linked to the next word when that word starts with a vowel or a silent
    *h*: <span lang="fr">vous‿êtes</span> is *vu-ZÈT*, <span lang="fr">vous‿habitez</span> is *vu-za-bi-TE*. After *<span lang="fr">vous</span>* before a verb the liaison is
    compulsory, and the *s* sounds like a *z*.
 

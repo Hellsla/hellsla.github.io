@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ad65fecc08df7ec7
+CONTENT-HASH: bdcd233feb93fea9
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-Delta review of commits up to 3e5e98dda5 (B 992 and B 993), not a full review: only the changed places and the paragraph, question or figure around them were judged.
+Delta review of two changed sentences in unit.md (nasal vowels, liaison) on top of the previous PASS, not a full review: only these sentences, the paragraph around them and the page's other statements on the same rules were judged.
 
-- Facts and consistency only; the French was checked by a separate reviewer.
-- The rule is now limited to Finlande and France in all three feedbacks (lines 102, 184, 271), and the countries of the role-play (France, Italie, Japon, Inde) have the same forms as in fy14-fr-cadarache.
-- The gap "Je viens [[de]] Finlande" still has one correct option, and its feedback is right.
+- Nasal vowels: "before another consonant (not n or m)" is right. Before a doubled n or m the vowel is normally oral (bonne, année); the old wording wrongly included these. All five examples (bonjour, bien, Finlande, enchanté, un peu) fit the rule and agree with the listening tips.
+- Liaison: "often linked" is right, since liaison is compulsory, optional or forbidden depending on the words; the old wording implied it always happens. The next sentence still says it is compulsory after vous before a verb, with s sounding like z.
+- Consistency: the liaison feedbacks in inquiry.json (always made after vous before a verb, s as z, vu-ZÈT), the rubric in teacher.md and the slide text in kalvot.json ("often linked") say the same.

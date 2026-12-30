@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ad65fecc08df7ec7
+CONTENT-HASH: bdcd233feb93fea9
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 - (carried over) the Stop and think box on finlandais/finlandaise is placed after the sounds paragraph, although its answer is in item 1 of the list; its model answer is close to verbatim.
 
 ## Checked
-Delta review of commits up to 3e5e98dda5, not a full review (diff d4370623b0..3e5e98dda5). Read the diff, the phrase tip, the gap-fill line with feedback, the role-play with word bank and starters, the classmate task and the changed check feedback. The rule now says which countries take de and which du, d' or des; the whole phrases in the role-play give students what they need.
+Delta review of two sentences only, on top of the previous PASS, not a full review: "(not n or m)" in the nasal-vowel rule (item 3) and "often" in the liaison rule (item 4) of unit.md. A 16–19-year-old beginner can still follow both. The parenthesis sits right after "another consonant" and narrows the condition without breaking the sentence. "Often linked" reads well with the next sentence, which names the compulsory case after *vous* with its example and sound. The rest of the list is unchanged and still hangs together.
