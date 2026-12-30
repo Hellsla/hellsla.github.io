@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 205f33b969123dd0
+CONTENT-HASH: e2798aa0764ce74d
 
 ## Blocking
-- none
 
 ## Polish
-- content/fi-easy/FY2/fy2-5/exercises/exercises.json (fy2-5-L2-07) "merkittiin $10\,\text{min}$ välein" - suggest "$10\,\text{min}$:n välein", as in the Finnish set.
+- Samassa tehtävässä "Poltin paloi" olisi täsmällisemmin "Pelletit paloivat".
 
 ## Checked
-- delta: feedback, "opiskelija" wording, power question and solutions are plain and consistent.
+compact delta review: vertailu ja ":n"-taivutus oikein.

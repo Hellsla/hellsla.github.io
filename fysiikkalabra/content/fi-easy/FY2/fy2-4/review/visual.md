@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 865d91afaf30e568
+CONTENT-HASH: 3c020db0e0c9fba9
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json (Tutki, E_a : E_o question) — "vähintään kaksi riviä … laske kummaltakin" breaks if three rows are chosen — "laske jokaiselta".
+- [Minor] inquiry.json prompt: "laske jokaiselta energioiden suhde" is elliptical; "laske jokaiselta riviltä energioiden suhde".
 
 ## Checked
-- batch delta review: diff read; contact-1 opened; wording and first-person criteria natural.
+compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.

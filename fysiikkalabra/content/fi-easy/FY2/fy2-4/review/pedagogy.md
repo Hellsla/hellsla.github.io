@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 865d91afaf30e568
+CONTENT-HASH: 3c020db0e0c9fba9
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- "laske jokaiselta valitsemaltasi riviltä" olisi selkeämpi.
 
 ## Checked
-- batch delta review: inquiry prompt, past-tense criteria and summary wording stay plain and consistent.
+compact delta review: "jokaiselta" sopii vähintään kahteen riviin.

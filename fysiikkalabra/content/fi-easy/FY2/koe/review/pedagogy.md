@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c4c917d190a3ecb2
+CONTENT-HASH: 4fe2680cba359dc1
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- "saadaan polkemisessa hyödyksi" olisi luontevampi.
 
 ## Checked
-- delta review: the changed sentences stay plain and match their questions.
+compact delta review: kaksi virkettä selkeitä.

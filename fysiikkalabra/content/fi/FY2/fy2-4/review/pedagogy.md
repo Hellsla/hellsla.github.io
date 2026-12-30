@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2d3502a9df962bd8
+CONTENT-HASH: df97fe4a117fee5f
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- "laske jokaiselta valitsemaltasi riviltä" olisi täsmällisempi.
 
 ## Checked
-- batch delta review: "muutu hyötyenergiaksi" wording, exit ticket, inquiry prompt and criteria, lamp comparison and theory figure captures are clear and consistent.
+compact delta review: "jokaiselta" sopii vähintään kahteen riviin.

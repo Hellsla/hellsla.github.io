@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ebca3c1a0a82e25a
+CONTENT-HASH: 5e5ceaaf5a52d209
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- batch delta review: diff read in full; opened open-tarkista-1280-3 (opened solution; layout intact).
+compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

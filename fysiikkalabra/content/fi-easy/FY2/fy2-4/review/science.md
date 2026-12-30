@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 865d91afaf30e568
+CONTENT-HASH: 3c020db0e0c9fba9
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- batch delta review: the experiment prompt, the four criteria and the summary sentence say the same physics as the Finnish text and match the model answer (3 W + 57 W = 60 W, 5 %). Rendered page not opened.
+compact delta review: the energy ratio is computed for each chosen row (at least two); correct.

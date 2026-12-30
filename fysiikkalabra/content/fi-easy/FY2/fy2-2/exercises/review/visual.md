@@ -1,13 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: 7783edc589d3e73c
+VERDICT: PASS
+CONTENT-HASH: 45c76a4738c125ca
 
 ## Blocking
-- [Major] content/fi-easy/FY2/fy2-2/exercises/solutions.md (fy2-2-L2-06, Periaate) — "Energiat $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä, vaikka niiden lukuarvot laskee yhteen." is illogical ("although one adds them") and hard to follow for an S2 reader — "Energiat $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä. Siksi niiden lukuarvoja ei voi laskea suoraan yhteen." (fi already corrected).
 
 ## Polish
 
+
 ## Checked
-- Delta: diff read; lesson captures open-exercises-L2-1280-4 (solution layout) and open-tarkista-1280-2.
+compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

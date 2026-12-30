@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 205f33b969123dd0
+CONTENT-HASH: e2798aa0764ce74d
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] exercises.json fy2-5-L2-07 — "merkittiin $10\,\text{min}$ välein" — "$10\,\text{min}$:n välein", as in fi.
+
 
 ## Checked
-- delta: diff read; open-exercises-L2-1280-7 (5-18) opened; layout intact. Other changed sentences judged from the diff.
+compact delta review: 2 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2d3502a9df962bd8
+CONTENT-HASH: df97fe4a117fee5f
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json (Tutki, E_a : E_o question) — "vähintään kaksi riviä … laske kummaltakin" breaks if three rows are chosen — "laske jokaiselta".
-- [Minor] inquiry.json (bensiinimoottori feedback) — "poistuu kuumien pakokaasujen mukana ja moottorin lämpönä" is slightly zeugmatic — "… mukana ja lämpönä moottorista".
+- [Minor] inquiry.json prompt: "laske jokaiselta energioiden suhde" is elliptical; "laske jokaiselta riviltä energioiden suhde".
 
 ## Checked
-- batch delta review: diff read; contact-1 (figures, simulation, first screen, worked example) opened; prose changes fit.
+compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.

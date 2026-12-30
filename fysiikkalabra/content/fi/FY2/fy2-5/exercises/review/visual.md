@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ac1e94bd76dcefea
+CONTENT-HASH: 36a4e6e4a2946d4b
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- delta: diff read; open-exercises-L2-1280-7 (pellet check, 5-18) opened; no clipping. Other changed sentences judged from the diff.
+compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
