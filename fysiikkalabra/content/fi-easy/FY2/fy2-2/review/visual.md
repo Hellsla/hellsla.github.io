@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 44e65a4f3604d803
+CONTENT-HASH: 0b0f29bc5dcae3c1
 
 ## Blocking
 
 ## Polish
+- [Minor] content/fi-easy/FY2/fy2-2/inquiry.json (check 2, prefixes) — "Kuinka moninkertaisesti?" (unchanged) — "Kuinka moninkertainen sen energia on toiseen verrattuna?", as in fi.
 
 ## Checked
-- Delta (simulation buttons step relative to the view): fy2-2-sim-390, fy2-2-sim-1280, fy2-2-exp-koe-1-390-1.
-- Own 390 px captures of the built preview after ▲, ▲, ▼: labels apart and unclipped, "below the view" message correct, no page errors.
+- batch delta review: diff read in full; opened open-tarkista-1280-2 (changed options and question wrap cleanly).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

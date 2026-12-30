@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d5089f8c695dbfb2
+CONTENT-HASH: 141b6b245fda232a
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/fi-easy/FY2/fy2-4/exercises/solutions.md (fy2-4-L3-04) "Bensiiniauto ottaa tankista noin $3{,}1$ kertaa enemmän energiaa kuin sähköauto akusta." - suggest "$3{,}1$ kertaa niin paljon energiaa".
 
 ## Checked
-- Delta: merkitsevien numeroiden perustelut ovat selkeitä myös vähennyslaskussa ($9\,\text{kJ}$).
-- 'Kokonaishyötysuhde' ja 'suurin valoteho' ovat ymmärrettäviä tässä yhteydessä.
+- delta: "opiskelija" wording, pump solution rewrite and ledilamp solution are plain and match their tasks.

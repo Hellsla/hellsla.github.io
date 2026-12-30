@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8e0732f0b5b9a9db
+CONTENT-HASH: 938452c4e77d6402
 
 ## Blocking
 - none
@@ -8,4 +8,8 @@ CONTENT-HASH: 8e0732f0b5b9a9db
 - none
 
 ## Checked
-- Delta is the hyphen fix "tuotanto-osuuksien" in L3-06 task and solution; correct, meaning unchanged.
+- "pakkasta 10 °C" corrects the double negative.
+- "Kuinka moninkertainen" forms agree with unit "kertaa" and the solutions.
+- Option feedback in L2-08 and L2-12 still names the error.
+- Reworded solutions are clearer; numbers unchanged.
+- Emissions chart legible; colour backed by legend and values.

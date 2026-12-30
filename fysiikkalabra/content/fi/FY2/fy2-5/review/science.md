@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ec13be23da301546
+CONTENT-HASH: 3c03daf94b603343
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: The "prior" item is split in two with nothing lost: the joule is credited to its own chapter and 1 kWh = 3.6 MJ to the chapter on power, where it is derived (1000 W · 3600 s).
-- Hash the same at the start and the end.
+- batch delta review: every changed sentence and every fy2-5 row of the old/new list (kalvot.json included). 43 : 15 = 2,9, 430 : 170 = 2,5, 250 g gives a quarter of 15 MJ, 43 MJ = 11,9 kWh, 43 MJ needs 2,9 kg of wood, 25 kWh = 1 kW for 25 h. The changed options still have one correct one, and their feedback is right. Rendered page not opened.

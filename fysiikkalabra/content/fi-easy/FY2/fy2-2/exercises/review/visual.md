@@ -1,15 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: eb9766ae48eaa590
+VERDICT: FAIL
+CONTENT-HASH: 7783edc589d3e73c
 
 ## Blocking
-- none
+- [Major] content/fi-easy/FY2/fy2-2/exercises/solutions.md (fy2-2-L2-06, Periaate) — "Energiat $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä, vaikka niiden lukuarvot laskee yhteen." is illogical ("although one adds them") and hard to follow for an S2 reader — "Energiat $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä. Siksi niiden lukuarvoja ei voi laskea suoraan yhteen." (fi already corrected).
 
 ## Polish
-- none
 
 ## Checked
-- Delta. Own 390 px crops of the built fi-easy preview, solutions opened: pellet boiler task text, unit-ranking solution (64,8 GJ), order-of-magnitude paragraph, tea and calorie checks, meal-energy chain, slope answer.
-- Other "≈" replacements judged from the diff. No page overflow, no KaTeX errors.
+- Delta: diff read; lesson captures open-exercises-L2-1280-4 (solution layout) and open-tarkista-1280-2.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

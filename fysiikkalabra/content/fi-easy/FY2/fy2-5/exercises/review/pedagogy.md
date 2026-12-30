@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 20245fe2884ab499
+CONTENT-HASH: 205f33b969123dd0
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY2/fy2-5/exercises/exercises.json (fy2-5-L1-03 mistake) — "Jaoit väärin" does not say what was divided — "Jaoit massan lämpöarvolla. Tuloksen yksikön pitää olla MJ."
+- content/fi-easy/FY2/fy2-5/exercises/exercises.json (fy2-5-L2-07) "merkittiin $10\,\text{min}$ välein" - suggest "$10\,\text{min}$:n välein", as in the Finnish set.
 
 ## Checked
-- Delta: the L1-07 mistake hint now has the formula in LaTeX; it still names the slip without giving the answer.
-- L1-08 solution says the gas mass is not needed, which is true and helps the student.
-- L1-08 solution's 40,0 kWh with three figures follows 144 MJ; the steps and the check agree.
+- delta: feedback, "opiskelija" wording, power question and solutions are plain and consistent.

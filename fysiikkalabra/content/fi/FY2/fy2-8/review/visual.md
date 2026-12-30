@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 7e409e466b184cd5
+CONTENT-HASH: d8d4dd4d7ef5ffb1
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] assets/sims/fy2/fy2-8/sim.js thermometer (sim-390, sim-t100-390, exp-koe-1-390-1) — at phone width the "+15 °C" and "−18 °C" scale labels touch or cross the left edge of the thermometer card (older than this change) — widen the card leftwards on narrow canvases.
+- [Minor] for science: inquiry.json, feedback: "Siksi hiilipitoisen polttoaineen polttamisessa syntyy aina energian lisäksi hiilidioksidia." suggests that energy is created. Write "Siksi energian vapautuessa hiilipitoisesta polttoaineesta syntyy aina myös hiilidioksidia."
+- [Minor] inquiry.json, perustelutehtävä: "...ja vertaa niitä yhteen toiseen vaihtoehtoon." Write "...ja vertaa niitä jonkin toisen vaihtoehdon päästöihin." (also fi-easy).
 
 ## Checked
-- Delta. Captures: sim-390, sim-t100-390, sim-1280, exp-koe-1-390-1 (thermometer ticks now ink, clearly visible).
-- fig-2-390, fig-4-390 (moved axis title and legend, nothing clipped or overlapping).
-- theory-1280-1 to -4 (changed text, pause boxes, figures beside or under their text; layout intact).
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: changed sentences from the diff; theory-1280-1, fig-4-390, contact-5 (theory, Ennusta, Testaa ja arvioi, exit ticket); no clipping or broken maths.

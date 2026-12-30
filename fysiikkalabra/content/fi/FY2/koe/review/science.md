@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ea641f2b223b2a88
+CONTENT-HASH: 04447c5d09088cc0
 
 ## Blocking
 None.
 
 ## Polish
-- Carried from the earlier reports, outside this delta (C): k6 d) criteria 2 (timing) and 6 (wind is not steady) lie close to each other; k4 e) "Ero on todellinen vain, jos ..."; k1 j) radiation balance terms.
+None.
 
 ## Checked
-- Delta over the previous PASS (hash cd607446c4a70fda): one sentence in the sanity check of the solution of k2 b), "Yön aikana lataus ehtii hyvin." → "Lataus ehtii hyvin valmistua yön aikana." The rest of the diff is empty.
-- The claim is unchanged and correct: a charging time of about 3.9 h fits well within a night. It now says explicitly that the charging finishes.
-- Recomputed: battery 0.60 · 64 kWh = 38.4 kWh; grid 38.4 / 0.90 ≈ 42.7 kWh; time 42.7 / 11 ≈ 3.88 h ≈ 3 h 53 min (the answer's "noin 3 h 50 min" fits); 11 kW · 4 h = 44 kWh, close to 42.7 kWh. All agree with the solution.
-- Read: the diff and the solution of k2 b)–d) with its common mistakes. The other tasks were not judged again.
-- Not checked: the rendered page.
-- `practice.py check FY2/koe`: OK, 7 tasks, 120 points.
+- delta review: every changed sentence and every exam row of the old/new list, recomputed: 12 Wh = 43 kJ; 12 kg of pellets a day; CO2 8,5 t and 5,3 t, ratio 1,6, the rest of it from the boiler efficiencies; 440 kWh is 11 times 40 kWh; 175,2 GWh = 12 000 houses' electricity; 8176 houses, 8400 from the rounded value; 4600 houses; 24 and 35 TWh; food energy 2,2 MJ, battery 1,8 MJ and 2,7 h. Changed task texts, criteria and solutions still match; halved heating value with doubled mass still gives the same energy. Rendered page not opened.

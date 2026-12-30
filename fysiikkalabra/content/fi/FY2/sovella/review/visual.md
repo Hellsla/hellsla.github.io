@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e957d7e3e963e37c
+CONTENT-HASH: a9d84da8942fdb7b
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md, "Johtopäätös: ero lähteiden välillä …" — "joten se ei vaikuta" can read as the emission — "joten ero ei vaikuta tuotantotapojen vertailuun".
 
 ## Checked
-- Tick criteria (rasti) at 390 px: page-390-5, -6, -7 at full size: checkboxes aligned, first-person rows and grey detail distinct, LaTeX intact, nothing clipped.
-- contact-1, -2, -3 (tasks, rubrics, model answers).
-- Not opened: contact-4 to -7 (incl. 1280 px).
+- delta review: diff read; contact-3 (sources task model answers, task 1 data and table) opened; no overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

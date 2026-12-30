@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: eb9766ae48eaa590
+CONTENT-HASH: 7783edc589d3e73c
 
 ## Blocking
 - none
@@ -8,6 +8,5 @@ CONTENT-HASH: eb9766ae48eaa590
 - none
 
 ## Checked
-- Delta: likiarvomerkit ja tarkemmat välitulokset helpottavat ratkaisujen seuraamista.
-- L1-09:n uusi tehtävänanto on luonnollinen eikä paljasta vastausta.
-- Suuruusluokan rajan selitys on riittävä; viittaus tähän lukuun toimii.
+- Diff: "opiskelija" used consistently in L2-06; L3-04 question and the hint are clearer.
+- No answer disclosed by the new wording; levels unchanged.

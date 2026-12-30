@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c1b158e48c28cd62
+CONTENT-HASH: 78a87597c552e0af
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md, L3-04 Vastaus — `$\text{toe} 42\,\text{GJ}$` prints "toe42 GJ" (a space in maths is lost) — `$\text{toe}$ $42\,\text{GJ}$`, as for PJ and MWh.
+None.
 
 ## Checked
-- Delta judged: the L1-09 task text and the changed solution lines.
-- Rounded results recomputed, and ≈ is right in each: 2,27; 954,5; 5,64; 3194; 1,16 · 10^7; 7,3; 250,4; 0,89.
-- L3-04: 18 · 3,6 = 64,8 GJ; 3 200 000 : 64,8 = 49 383, so 49 000.
-- L1-11: 0,25 kg from 20 °C to 100 °C takes 84 kJ, so "noin 80 kJ" is right (the old 90 was not).
-- L1-12: 8,37 · 10^6 J; 7,5 · 10^6 and 1,05 · 10^7 J are both of the order 10^7; the limit √10 is right.
-- L1-09: a boiler produces thermal energy, it does not have it; 1 MJ = 1000 kJ is the only right option.
-- L3-05: the removed tolerance remark was not physics; 33 : 37 = 0,89 kg stands.
-- Figure `tikapuut-kohteet`: tea is two decades above 1 kJ; description and picture code agree.
-- The built page was not opened.
+- Every changed sentence judged against its task, answer and solution.
+- Recomputed: L1-03 140 GJ (88 tankfuls; 1600 MW gives 138 TJ a day); L2-01 3,0 MJ; L2-04 950; L2-05 1610 kJ and 7,3 km; L2-06 2,5 MJ.
+- L3-04: 3 200 000 : 64,8 = 49 400, so 49 000; the new "kuinka moninkertainen" asks for exactly this ratio; 46 000 houses.
+- L3-05: deficit 1,10 MJ a day, 33 MJ, 0,89 kg; the split sentence on fat says the same.
+- L1-09: 1 000 000 kJ = 1 GJ, so the new feedback is right. L1-10: 753,6 kJ. L1-12: 8,4 · 10^6 J.
+- L1-11: two decades above 1 kJ is 100 kJ; the new wording agrees with the figure code.
+- Hash the same at the start and the end; the built page was not opened.

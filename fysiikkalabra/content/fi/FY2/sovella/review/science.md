@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e957d7e3e963e37c
+CONTENT-HASH: a9d84da8942fdb7b
 
 ## Blocking
 None.
 
 ## Polish
-- s1 d) criterion 3: the old text asked that the two other facts be used "oikein" (correctly); the tick only says they were used to support the recommendation. The same word is gone from s2 b) criterion 2 (unit conversion). A student could tick a wrong conversion; the model answer still shows the right one. Not a physics error.
+- solutions.md:121, s1 Hyväksytään myös — "Lisäksi päästö on laskettu oikein, rajoitukset on käsitelty …" now stands apart from the "kun" that made it a condition — "Lisäksi edellytetään, että päästö on laskettu oikein, …".
 
 ## Checked
-- Delta review of the rasti criteria: only the self-assessment criteria changed in tasks.json. Tasks, answers and solutions were not re-reviewed in full.
-- Recomputed from the task data with own formulas: 311 600 / 186 200 / 4 180 t, reductions 40.2 % and 98.7 %, winter means 58.1 and 54.5 MW, calm output under 7 MW, so over 73 MW from elsewhere at a demand of 80 MW, solar in winter 7.1 MW on average (4 %). Every number in the ticks agrees.
-- s1 b): the condition (demand 80 MW, wind under 7 MW) moved to the detail line; the 73 MW claim keeps its condition.
-- s1 c): limits are still required for each named alternative, and the examples (rainfall, rated power, others' production) are right. s1 d): annual energy, peak power, emission, comparison, counterargument and assumptions are all still scored.
-- s2 a)-e): publisher, data period, unit, electricity or all energy, operational or life-cycle emissions, uncertainty and the effect of the difference are all still scored. No tick asks for anything the task does not ask.
-- The points of every part are unchanged and add up.
+- delta review: every changed sentence and every Sovella row of the old/new list. Recomputed: 27,1 so 28 turbines; gas 40 % and wind 99 % smaller emissions than coal, as the reworded question asks and its criterion states; biomass a sixth of the chips at capacity factor 0,70; 33 kg is 1,3 % of 2460 kg; g/kWh = t/GWh. The conditions for comparing sources, the lifetime sentence, the biomass coefficient's limits and the criteria keep their meaning; points unchanged. Rendered page not opened.

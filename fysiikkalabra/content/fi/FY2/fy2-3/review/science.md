@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 44a2afa608776b3b
+CONTENT-HASH: 1d8660601b309aa8
 
 ## Blocking
 None.
@@ -8,8 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta judged: one sentence added to the prompt of the conclusion (inquiry.json:264). The rest of the lesson was not judged again.
-- The question has one right answer: the energies are simulation values calculated from rated powers, not measurements.
-- It agrees with criterion 4 and with the end of the model answer.
-- Recomputed: 1800 W · 300 s = 540 kJ; 540 kJ : 10 W = 900 min = 15 h; 10 W · 24 h = 864 kJ.
-- Hash the same at the start and at the end.
+- batch delta review: every changed sentence judged, also in kalvot.json; recomputed 15 h (factor 180), 44 and 37 kWh, 22 kWh, 800 W, 12,5 h per kWh for the television and 1,92 €; the *Nopeus* text agrees with sim-spec.md (only the discs change); one correct option in each changed question. The simulation was not run.

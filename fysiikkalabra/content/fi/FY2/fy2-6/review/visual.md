@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a5f2f12731400af8
+CONTENT-HASH: 080435fa5347d2d7
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] figure "wind" legend (carried) — the "vajeet" swatch is paler than the area it names — give it the area's fill.
+- [Minor] inquiry.json (Pohdinta question) — "Miksi yksi, paras voimalatyyppi ei riitä?" has a stray comma between numeral and adjective and reads haltingly aloud — "Miksi yksi ainoa voimalatyyppi, vaikka paras, ei riitä?" or simply "Miksi pelkkä paras voimalatyyppi ei riitä?"
 
 ## Checked
-- Delta. Own 390 px capture of the summary list with the new Vakioteholla bullet: wraps well, formula and unit set correctly.
-- Fresh captures: contact-1 (figures). No overflow or KaTeX errors.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: contact-1, contact-2, contact-4, theory-1280-2 and -3, fig-row-1280, open-tarkista-1280-3 (figures, Pohdinta, Tutki, theory, worked example, feedback; new sentences natural and fit). Self-assessment criteria judged from the diff.

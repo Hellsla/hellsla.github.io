@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 645cc889fd4affe4
+CONTENT-HASH: 2d77f4faf28bbcf3
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY2/fy2-6/inquiry.json (tarkistus-3 criteria) — the fourth criterion demands an environmental effect of both, but the prompt names ympäristö only as an example — add "Mainitse myös ympäristövaikutus." to the prompt.
-- content/fi-easy/FY2/fy2-6/inquiry.json (johtopaatos criteria) — "Mainitsin vähintään kolme energialähdettä" is not asked in the prompt — add "Käytä esimerkkinä vähintään kolmea energialähdettä."
-- content/fi-easy/FY2/fy2-6/inquiry.json (data-viikko) — the weather-versus-adjustable evidence and the conclusion are folded in "Lisää tutkittavaa" — mark `data-viikko` `"core": true` so it stays in view.
+- content/fi-easy/FY2/fy2-6/lesson.md:99 — a reservoir cannot be "stored": "**Varastoitavuus:** polttoaineen ja vesialtaan voi varastoida. Tuulta ja auringonsäteilyä ei voi." (the fi text was corrected, this one was not) — "**Varastoitavuus:** polttoainetta voi varastoida ja vettä voi kerätä altaaseen. Tuulta ja auringonsäteilyä ei voi varastoida."
+- content/fi-easy/FY2/fy2-6/lesson.md:331 — wrong case: "Suuruusluokat vertaillaan kymmenen potensseilla." — "Suuruusluokkia vertaillaan kymmenen potensseilla."
+- content/fi-easy/FY2/fy2-6/lesson.md:98 — fragment: "voiko energialähteen tuoda voimalaan, kuten polttoaineen. Tai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on." — "Voiko energialähteen, kuten polttoaineen, tuoda voimalaan? Vai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on?"
 
 ## Checked
-- Learning path follows from the prerequisites; the opening question (why many plant types) is answered by the data tasks, the property table and the exit ticket.
-- The prediction comes before the table and each option's feedback repairs its misconception.
-- Statistics, the invented week and the typical powers are labelled by source.
-- Worked example is staged in seven steps, one step each.
-- Figures sit with their paragraphs and are legible at 390 px; 1280 px theory layout is uncluttered.
-- Phone captures show nothing clipped in the stages opened.
+- Opening question, predictions before the data table, data tasks and the conclusion task still match the slot goals; one-lesson workload.
+- Figure captures at 390 px are legible; descriptions changed in wording only and disclose no prediction answer.
+- Worked example is staged in seven steps.
+- Checks, feedback and exit ticket test concepts and remain consistent with the theory.
+- Simpler wording keeps the causal steps; 1280 px opening and theory figure are laid out well.

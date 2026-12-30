@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0c80927c227cb204
+CONTENT-HASH: db7866c653f81825
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:336 (L2-08) — the first and the last sentence of the new feedback say the same thing (a halved time doubles the power) — keep one (C).
 
 ## Checked
-- Delta judged: one principle line (3,6 MJ in 2,0 min) and the L1-09 answer line.
-- 3,6 · 10^6 J : 120 s = 30 kW. The new principle is right: average power needs no steady conversion.
-- L1-09: 5,0 · 735,5 W · 1800 s = 6 619 500 J ≈ 6,6 MJ, 1,84 kWh; the removed tolerance remark was not physics.
-- Both principles agree with the lesson's "kaava antaa aikavälin keskitehon".
-- Figure `graph-ab`: A 1500 W, B 500 W; description and code agree, no powers shown.
-- The built page was not opened.
+- Every changed sentence judged against its task, answer and solution.
+- Recomputed: L1-04 and L1-10 1500 W, 500 W, ratio 3; L1-09 6,62 MJ; L2-03 1200 W; L2-04 78,8 kWh and 16 €; L2-05 1,96 kWh, dryer and kettle 0,58 kWh.
+- L2-06: 1,5 · 2,0 = 3,0 kWh; the new "puolitoista kertaa niin paljon" corrects "hieman enemmän".
+- L2-07: a line as close as possible to all points, points not joined: agrees with the guardrails.
+- L3-04: 200 + 600 + 800 + 800 + 400 = 2800 MWh; 2,8 : 0,8 = 3,5; five hours, two at the maximum.
+- L3-05: 39,5 W, 346 kWh, 43 €, 14 a. L3-06: −40 snt, +120 snt, 3,3 snt.
+- L2-08: the energy is the same, so P is inversely proportional to t. L2-09: 116 W; the bulb comparison holds.
+- Hash the same at the start and the end; the built page was not opened.

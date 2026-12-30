@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: eb9766ae48eaa590
+CONTENT-HASH: 7783edc589d3e73c
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:283 — "Luku on järkevä" (number) and "tämän luvun mukaan" (chapter) use the same word in two meanings in one sentence — "Tulos on järkevä: …".
+None.
 
 ## Checked
-- Delta judged: the L1-09 task text and the changed solution lines.
-- Recomputed: 2,27; 954,5; 5,64; 3194; 1,16 · 10^7 l; 7,3 km; 250,4 kJ/km; 0,89 kg. The ≈ signs are right.
-- Unit comparison: 18 · 3,6 GJ = 64,8 GJ, and 3 200 000 : 64,8 = 49 400, so about 49 000 with two figures.
-- Tea water: 0,25 kg warmed by about 80 °C takes 84 kJ, so the new 80 kJ is right.
-- L1-12: the limit √10 ≈ 3,2 fits the rule in the task (over 3); 1800–2500 kcal gives 7,5–10,5 MJ, always 10^7 J.
-- L1-09: a boiler that produces thermal energy is the right wording; one option is correct.
-- Hash the same at the start and the end.
+- Every changed sentence judged against its task, answer and solution.
+- L2-06: 0,85 + 1,2 + 0,45 = 2,5 MJ; the student's 1650,85 kJ is 1,65 MJ, so the feedback fits.
+- L3-04: 3 200 000 : 64,8 = 49 400, so 49 000; the new "kuinka moninkertainen" asks for exactly this ratio.
+- L1-10: 753,6 kJ. L1-12: 8,4 · 10^6 J, order 10^7 J.
+- Hash the same at the start and the end; the built page was not opened.

@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e957d7e3e963e37c
+CONTENT-HASH: a9d84da8942fdb7b
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/fi/FY2/sovella/solutions.md "... tuulivoiman päästö on vain murto-osa kivihiilen päästöstä, joten se ei vaikuta tuotantotapojen vertailuun." - "se" could point to the emission; suggest "joten ero ei vaikuta".
 
 ## Checked
-- Delta review of the rasti criteria only (diff against main, read against tasks and solutions.md); tasks, solutions and coverage not rejudged.
-- Each rewritten tick is a first-person act a 16-19-year-old can find in their own answer, and it agrees with the current model answer (s1 a-c numbers 40 %, 99 %, 32 %, 31 %, 73 MW, 4 %, 7 MW; s2 a-e).
-- Points unchanged; the longer conditions and examples moved into the criterion details, which stay readable.
+- delta review: source note, source text, part questions, grading descriptions and solutions are clearer and still match; no workload or demand change.

@@ -1,20 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 16a67769c64d0f28
+CONTENT-HASH: 2d3502a9df962bd8
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:11 (`prior`) — "energian muuntumisessa osa energiasta päätyy lämpöenergiaksi" is stated without a condition, unlike fy2-2's "monissa todellisissa energianmuunnoksissa" — add "usein". Not blocking: the built page does not show this list (its prior-knowledge rows come from the curriculum and say "often").
+None.
 
 ## Checked
-- Full review: lesson, inquiry, exit ticket, lesson-answers.py, sim-spec and sim.js.
-- Recomputed in one script: 5/95 J, 60 W and 10 W for 3 W of light, 36 kJ, 15/45 kW, 75 %, 2/38 W, 250 W, 80 %, 30 % (wrong way 330 %), 70 %, 50/150 W and the mistake values.
-- Simulation run in the built page: engine 60 kW and lamp 40 W at 10, 20 and 30 s give E_a : E_o = 25 % and 5 %, E_h : E_o = 75 %; only t varies.
-- Changed code moves the P_o label only; the physics is untouched and no assertion was loosened.
-- Constant efficiency, the load dependence and "model values, not measurements" are stated in the model box and the experiments.
-- Efficiency at most 100 %, heater almost 100 %, heat engine and heat pump agree with the guardrails; no Carnot limit or chain product.
-- P_a/P_o = E_a/E_o is given with its condition (constant power).
-- Figures: arrow widths agree with 5 %, 30 % and the option values seen.
-- One correct option in every choice item; the feedback is right.
-- Hash the same at the start and the end.
+- batch delta review: every changed sentence and every fy2-4 row of the old/new list (kalvot.json included). "Ei muutu hyötyenergiaksi" and "ei ole laitteen hyötyenergiaa" mean the same as before and fit E_o = E_a + E_h; 60 W against 10 W for 3 W of light is six times as thick; 450 : 600 = 75 % losses; the past-tense criteria ask the same things and match the model answer. Rendered page not opened.

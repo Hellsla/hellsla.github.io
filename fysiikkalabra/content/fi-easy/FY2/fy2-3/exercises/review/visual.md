@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ea61980127c27abf
+CONTENT-HASH: 1ed76577ed417c4d
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] content/fi-easy/FY2/fy2-3/exercises/exercises.json (fy2-3-L1-10) — "Kuinka monta kertaa suurempi laitteen A teho on kuin laitteen B teho?" — "Kuinka moninkertainen laitteen A teho on laitteen B tehoon verrattuna?"
 
 ## Checked
-- Delta. Own 390 px crops of the built fi-easy preview, solutions opened: average-power principle and horsepower answer (tolerance sentence removed).
-- Text wraps cleanly; no page overflow, no KaTeX errors.
+- Delta: diff read; open-exercises-L2-1280-5 (power question and solution; layout intact).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,18 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 60b3dee857e1a841
+CONTENT-HASH: 52cbac0c179e8247
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:215 — the second sentence states a fact instead of something the student ticks as done — "Mainitsin myös, että häviöt 4 % ja 9 % ovat tilastotietoa." (wording).
-- inquiry.json:312 — equal length and water temperature are only implied — add "Putket ovat muuten samanlaiset." (C, repeated).
+- inquiry.json:210 and 138 — the model answer still says "Häviö ei katoa vaan muuttuu lämmöksi ympäristöön" and the solution "on muuttunut lämmöksi ympäristöön", while the changed criterion says "häviöenergia siirtyy lämpönä ympäristöön" — use the standard version's new wording: "Häviöenergia ei katoa vaan siirtyy lämpönä ympäristöön" (C).
 
 ## Checked
-- Previous Blocking item fixed: the prompt (inquiry.json:209) now asks which numbers are model values and which are statistics; the criterion (:215) covers both kinds.
-- The prompt, model answer and criterion agree with the data blocks: the 10 MW table is `source: model`, the network losses are `source: statistics` with a named source and year.
-- Recomputed: loss proportional to 1/U² from 0.80 MW at 20 kV gives 0.026 MW (110 kV) and 0.0020 MW (400 kV), so 8.0 % and 0.020 % of 10 MW.
-- Recomputed: 3 of 83 TWh is 3.6 %, about 4 %; 3.3 of 36.0 TWh is 9.2 %, about 9 %.
-- Every criterion asks only what the prompt and the data give.
-- Delta judged only: the rest of the lesson was not judged again, and the statistics were not compared with the source.
-- Hash the same at the start and at the end.
+- batch delta review: every changed sentence of inquiry.json and lesson.md read against its old version; the wrong option "vähintään puolet" is still wrong and its feedback right, the loss percentage is still taken from the energy sent, prompt and criterion agree; the approved pictures and figures.json texts (no diff in the packet) were not judged; hash the same at the start and at the end.

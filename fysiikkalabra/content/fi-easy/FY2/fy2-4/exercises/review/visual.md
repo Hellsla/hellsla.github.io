@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d5089f8c695dbfb2
+CONTENT-HASH: 141b6b245fda232a
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] exercises.json fy2-4-L3-05 — "Laske, kuinka suuri sähköenergia muuttuu vuodessa lämpöenergiaksi." — as in fi: "kuinka paljon sähköenergiaa muuttuu".
+- [Minor] solutions.md fy2-4-L3-05 Annettu — "ledilampun otettu sähköenergia" — "ledilampun ottama sähköenergia".
 
 ## Checked
-- Delta. Own 390 px crops of the built fi-easy preview, solutions opened: electric-car task text, both significant-figure answers, lamp comparison note, boiler answer.
-- The 9 kJ substitution and check lines judged from the diff. No page overflow, no KaTeX errors.
+- delta: diff read; open-exercises-L3-1280-6 (4-21/4-22) opened; layout intact. Changed solution prose judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

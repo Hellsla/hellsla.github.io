@@ -1,20 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e10b8a495207f0db
-
-Mode: delta. Only the last sentence of task 2b Reasonableness was reworded.
+CONTENT-HASH: c4c917d190a3ecb2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md task 2b Formula — the two fraction rows sit tight (the denominator t almost meets the E below); fits and is readable at 360 px — optional: `P &= \dfrac{E}{t} \\[4pt]`.
-- [Minor] koe rubric, panel share (carried) — bare fraction 5325/15 000 — end the chain "≈ 36 %".
-- [Minor] koe rubric, data centre (carried) — "GWh = 10^6 kWh" lacks the 1 — "1 GWh = 10^6 kWh".
-- [Minor] koe rubric, wind d) (carried) — "E = osuus·P·8760 h" unevenly spaced — add thin spaces.
+- [Minor] solutions.md, pellet emission check — "Pellettien päästö on noin $1{,}6$-kertainen" — add "öljyyn verrattuna", as in fi.
 
 ## Checked
-- The diff: "Lataus ehtii hyvin valmistua yön aikana." is correct and natural Finnish; the earlier wording item is resolved.
-- Source diff only, no captures opened for this hash (plain-prose change); the Polish items are carried from the previous review.
+- delta review: diff read; no fi-easy captures (layout as fi, per packet); fi contact-1 and contact-8 opened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

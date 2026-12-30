@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c8bae7cad0d6174a
+CONTENT-HASH: 1d7f1ea23d12e000
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:446, L2-08 Järkevyys — carried, outside this diff: 1400 turbines are called "tuhansien voimaloiden suuruusluokkaa" — "noin tuhannen voimalan suuruusluokkaa" (C).
+- exercises.json:203, L2-05 mistake 18.5 — "terawattitunteina" is a misspelt unit — "teravattitunteina".
+- solutions.md:410, L3-05 — "sen tehoa ei voi säätää nopeasti" is stronger than the lesson (the output can be lowered, but it is not used to follow quick changes) — "sen tehoa ei yleensä säädetä nopeasti" (C).
+- solutions.md:446, L2-08 Järkevyys — 1400 turbines are called "tuhansien voimaloiden suuruusluokkaa" — "noin tuhannen voimalan suuruusluokkaa" (C, repeated).
 
 ## Checked
-- Delta judged: L1-07, L2-02, L2-06, L3-01 and L3-04.
-- L1-07: production and imports cover consumption; the task and the solution do not conflict.
-- L2-02: 14·10^9 kWh : 1.6·10^6 kW = 8750 h; why 8800 h exceeds a year is explained rightly.
-- L2-06: A 32.0 %, B 28.5 %, C 33.3 %.
-- L3-01: 11 - 3.5 - 0.36 = 7.14 GW; 7.1 and 7 are both inside the tolerance, and the consumption given to a gigawatt is the limiting datum.
-- L3-04: 1.2, 3.2, 6.1, 6.7, 4.7, 1.0, -0.5 GW; 490 GWh, 32 %; one decimal as in the table is the right reason for a difference.
+- Delta judged: every changed row of exercises.json and solutions.md; each new sentence is right and fits its question and answer.
+- L3-02: "kuinka moninkertaisen" asks for the ratio 0.90 : 0.33 = 2.73 -> 2.7. L3-03: 90 : 11, about 8 times as much as Olkiluoto 3, 13.1 GW.
+- L2-09: 1734 houses -> 2000; the wrong options 2, 200 and 5000 come from the errors now described.
+- L3-04: Wednesday 0.6 and Thursday 0.4 GW, Sunday -0.5 GW. L3-05: energy and emissions both 33-fold; 16.6 and 10.6 €/MWh.
+- L2-07, new wording: a) "kuinka monta miljoonaa tonnia pienemmät" asks for the difference the solution computes, (820 - 45) g/kWh · 2.2·10⁹ kWh = 1.705 million t -> 1.7; "Kysytty" says the same. b) The new question asks for what the table lacks, and the solution lists controllability, costs, weather dependence, land use and waste; none of them is in the table. Nuclear (12 g/kWh, 60 a) follows from the table.
+- Every numeric answer of the set recomputed from the task data: all within tolerance, and the same in fi, fi-easy and en.
 - Hash the same at the start and at the end.

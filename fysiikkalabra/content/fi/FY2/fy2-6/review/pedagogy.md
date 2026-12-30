@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a5f2f12731400af8
+CONTENT-HASH: 080435fa5347d2d7
 
 ## Blocking
+- none
 
 ## Polish
-- lesson.md:110, :153 ja inquiry.json:93, 103, 247, 266 — 'teravattitunti' on väärin kirjoitettu — 'terawattitunti' (carried).
-- lesson.md:333 — 'yli kolmesataa tuulivoimalan nimellistehoa' on kömpelö — 'Olkiluoto 3:n nimellisteho on yli kolmesataakertainen tuulivoimalan nimellistehoon verrattuna.'
+- none
 
 ## Checked
-- Delta: the summary bullet now says E = Pt holds at constant power and P is the average power otherwise; it matches the formula section.
-- Rest of the lesson as approved earlier; not re-read.
+- Opening question, predictions before the data table, data tasks and the conclusion task still match the slot goals; one-lesson workload.
+- Figure captures at 390 px are legible; descriptions changed in wording only and disclose no prediction answer.
+- Worked example is staged in seven steps.
+- Checks, feedback and exit ticket test concepts and remain consistent with the theory.
+- Read-through changes (self-assessment in past tense, 'Yksi teravattitunti on tuhat gigawattituntia', storability sentence) are correct Finnish.

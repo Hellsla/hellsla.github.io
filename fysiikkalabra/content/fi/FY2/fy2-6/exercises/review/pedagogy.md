@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c8bae7cad0d6174a
+CONTENT-HASH: 1d7f1ea23d12e000
 
 ## Blocking
 - none
 
 ## Polish
-- fy2-6/exercises/solutions.md:257 (L3-01) — the answer's precision note is muddled. "Vastaus: $7{,}1\,\text{GW}$. Kulutus on annettu vain gigawatin tarkkuudella, joten noin $7\,\text{GW}$; desimaali näyttää tuulivoiman $0{,}36\,\text{GW}$."
-- fy2-6/exercises/solutions.md:369 — comma missing: "eli $30\,\%$, vaikka sen nimellisteho on ...".
+- content/fi/FY2/fy2-6/exercises/solutions.md:272 (fy2-6-L3-01, Vastaus) — "Desimaali näyttää, että tuulivoima antaa vielä $0{,}36\,\text{GW}$." is hard to follow (carried) — "Vastauksessa $7{,}1\,\text{GW}$ näkyy myös tuulivoiman pieni osuus $0{,}36\,\text{GW}$."
 
 ## Checked
-- "tasapainossa" and "tuotannon ja tuonnin on katettava kulutus" wording is correct and consistent (L1-07, L3-01, L3-04).
-- L2-02 reasonableness explains 8800 h against 8760 h.
-- L2-06 "opiskelija" change consistent in task and solution.
-- L3-01 student rounding to 7 GW stays within tolerance.
-- L3-04 answer text still follows from the table.
+- Delta is wording only: no number, answer or level changes.
+- Reworded questions (L2-07 b and others) still match their solutions.
+- No reworded text discloses an answer.
+- L3-04 'Keskiviikkona ja torstaina' agrees with the table (0,6 and 0,4 GW).

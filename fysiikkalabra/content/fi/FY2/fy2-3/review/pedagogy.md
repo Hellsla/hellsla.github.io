@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 44a2afa608776b3b
+CONTENT-HASH: 1d8660601b309aa8
 
 ## Blocking
+- none
 
 ## Polish
+- content/fi/FY2/fy2-3/lesson.md:183 — "Taulukossa oleva jääkaapin teho on teho kompressorin käydessä" repeats "teho" — "Taulukon jääkaapin teho on voimassa, kun kompressori käy."
 
 ## Checked
-- Delta only: the conclusion prompt now asks whether the numbers are model values or measurements.
-- The model answer and criterion 4 already answer it (model values from rated powers).
-- Nothing is disclosed before the student acts; wording is clear at this level.
+- batch delta review: hook, sim instructions (the *Nopeus* control exists), feedback, solutions, criteria and theory wording clear and consistent; figure and simulation captures read well.

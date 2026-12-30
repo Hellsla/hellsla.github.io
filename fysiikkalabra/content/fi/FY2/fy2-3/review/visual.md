@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 44a2afa608776b3b
+CONTENT-HASH: 1d8660601b309aa8
 
 ## Blocking
 
 ## Polish
+- [Minor] content/fi/FY2/fy2-3/inquiry.json (sim howto) — "Vetämällä aika muuttuu 15 minuutin askelin ja nuolinäppäimillä minuutin askelin." has no doer — "Kun vedät säädintä, aika muuttuu 15 minuutin askelin, ja nuolinäppäimillä minuutin askelin."
+- [Minor] content/fi/FY2/fy2-3/inquiry.json (data experiment) — "Kolmeen laitteeseen kytketään kuhunkin oma energiamittari" — "Kuhunkin kolmesta laitteesta kytketään oma energiamittari".
 
 ## Checked
-- Delta: fy2-3-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
-- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
+- batch delta review: diff read in full; opened theory-1280-2, sim-390 (control "Nopeus" matches the howto).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

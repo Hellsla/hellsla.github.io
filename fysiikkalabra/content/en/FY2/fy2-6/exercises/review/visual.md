@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2d26ceff79ac4e8c
+CONTENT-HASH: 4ebd34b9346a5901
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] for science: exercises/solutions.md:272 (fy2-6, consumption 11 GW task) — the answer box says 7.1 GW, then "that is, about 7 GW", and "The decimal shows" is vague — settle one precision, or write "The extra decimal shows that wind power still provides $0.36\,\text{GW}$."
+- [Minor] exercises.json fy2-6-L2-07 b) — "What other information that affects the choice would be needed but is not in the table?" is convoluted — "What else, not shown in the table, would you need to know before choosing?"
 
 ## Checked
-- Delta: own 390 px captures of the built page: task 6-7 with feedback and solution, the 8750 h solution, the 7.1 GW solution, the week task's answer and principle.
-- No overflow or KaTeX errors.
+- contact-5, open-exercises-L2-1280-6 (the reworded task b, table and solution fit; no overflow or KaTeX errors), contact-1 and -2 for figures.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

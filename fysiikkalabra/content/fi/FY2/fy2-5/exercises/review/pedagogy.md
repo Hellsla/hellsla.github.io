@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e96915dd6946c1ab
+CONTENT-HASH: ac1e94bd76dcefea
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/fi/FY2/fy2-5/exercises/solutions.md (fy2-5-L2-07, Periaate) "Poltin palaa tasaisesti, joten massa pienenee tasaisesti" - the task now says the pellets burn; suggest "Pelletit palavat tasaisesti, joten massa pienenee tasaisesti".
 
 ## Checked
-- L1-08 solution: 144 MJ : 3,6 MJ/kWh = 40,0 kWh; the note that the gas mass is not needed is clear; the reasonableness check holds.
-- The answer 40 kWh and its mistake feedback still match.
-- Mistake feedback change is notation only (E = Hm in LaTeX).
+- delta: reworded feedback, L2-07 question and the solutions are clear, match the tasks, and keep every step and value.

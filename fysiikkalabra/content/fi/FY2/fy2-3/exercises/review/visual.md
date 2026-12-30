@@ -1,12 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: 0c80927c227cb204
+VERDICT: FAIL
+CONTENT-HASH: db7866c653f81825
 
 ## Blocking
+- [Major] content/fi/FY2/fy2-3/exercises/exercises.json (line 336, feedback "Teho kasvaa nelinkertaiseksi.") — "Kun aika puolittuu, teho kaksinkertaistuu, sillä teho on kääntäen verrannollinen aikaan, ei ajan neliöön. Ajan puolittuminen kaksinkertaistaa tehon, ei nelinkertaista sitä." says the same thing twice — needless repetition that reads as an editing slip — "Teho on kääntäen verrannollinen aikaan, ei ajan neliöön. Siksi ajan puolittuminen kaksinkertaistaa tehon eikä nelinkertaista sitä."
 
 ## Polish
 
 ## Checked
-- Own 390 px element captures of the built preview page, every solution open, no KaTeX errors, width 390: tasks 3-8 and 3-9 (both changed solutions).
+- Delta: diff read; open-exercises-L2-1280-5 (power question, solution; layout intact).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

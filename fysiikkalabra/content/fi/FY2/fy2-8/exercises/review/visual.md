@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8e0732f0b5b9a9db
+CONTENT-HASH: 938452c4e77d6402
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy2-8-L1-01, L1-03, L3-06 hints — units "g/kWh", "kWh" in plain text (older, carried) — write them in LaTeX at the next text edit.
+- [Minor] exercises.json, fy2-8-L2-12, $10^{6}$ feedback: "jos muunnat arvon $1\,\text{kWh}$ arvoksi $3600\,\text{MJ}$" is stiff → "jos käytät muunnosta $1\,\text{kWh} = 3600\,\text{MJ}$".
+- [Minor] exercises.json, fy2-8-L2-08: "Ennuste ulottuu liian kauas aineiston ulkopuolelle. Aineisto kattaa vain viisi vuotta, ja ennuste ulottuisi kymmenen vuotta sen ulkopuolelle." repeats itself → second sentence "Aineisto kattaa vain viisi vuotta, mutta ennuste koskee vuotta, joka on kymmenen vuotta aineiston lopun jälkeen."
 
 ## Checked
-- Delta: own 390 px capture of fy2-8-L3-06 (8-27) with answer and solution open: "tuotanto-osuuksien" correct in the task and the solution, table and chains fit; no overflow or KaTeX errors.
-- Contact sheets not opened.
+- Delta: changed text from the diff, read in full.
+- contact-6, -7, -8 of the lesson's review/shots (L1-L3, solutions open, reduced size), fig-4-390 (emissions chart): legible; no overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6a539ceb756cfc2e
+CONTENT-HASH: 783261629c3a7b31
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- inquiry.json:406, model answer — "Bensiinistä vapautuu siis noin 2,5 kertaa enemmän." The Finnish text now says "noin 2,5 kertaa niin paljon energiaa kuin pelleteistä" (430 : 170) — use the same wording.
+- lesson.md:67 — "kaksi kertaa enemmän polttoainetta vapauttaa kaksi kertaa enemmän energiaa" — as in the Finnish text: "kun massa kaksinkertaistuu, myös vapautuva energia kaksinkertaistuu".
 
 ## Checked
-- Delta: The "prior" item is split in two with nothing lost: the joule is credited to its own chapter and 1 kWh = 3.6 MJ to the chapter on power, where it is derived (1000 W · 3600 s).
-- Hint of the unit task: same chapter reference; 43 MJ : 3,6 = 11,9 kWh.
-- Explain model answer recomputed: 17 · 10 = 170 MJ, 43 · 10 = 430 MJ, ratio 2.5; the corrected loss sentence (with the flue gases and to the surroundings) names both paths rightly.
-- Hash the same at the start and the end.
+- batch delta review: every changed sentence recomputed or compared with the Finnish text (43 : 15 = 2,9; 2200 kJ per 100 g = 22 MJ/kg; 43 MJ = 11,9 kWh; 25 kWh = 1 kW for 25 h); one correct option in each changed choice. Rendered page not opened.
