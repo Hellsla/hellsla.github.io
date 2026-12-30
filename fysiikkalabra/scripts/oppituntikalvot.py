@@ -334,7 +334,12 @@ def block(b, figs, in_list=False):
     if "h" in b: return f'<p{add("h")}>{md(b["h"])}</p>'
     if "math" in b:
         gloss = f'<p class="gloss" lang="fi">{md(b["gloss"], "fi")}</p>' if b.get("gloss") else ""
-        return f'<div{add("math key" if b.get("main") else "math")}>$${html.escape(b["math"], quote=False)}$${gloss}</div>'
+        tex = lambda t: "$$" + html.escape(t, quote=False) + "$$"
+        shown = tex(b["math"])
+        comma = re.sub(r"(?<=\d)\.(?=\d)", "{,}", b["math"])
+        if NOW["lang"] == BI and comma != b["math"]:      # the translation (key T) shows the Finnish formula: a decimal comma
+            shown = f'<span class="en-m">{shown}</span><span class="fi-m" lang="fi">{tex(comma)}</span>'
+        return f'<div{add("math key" if b.get("main") else "math")}>{shown}{gloss}</div>'
     if "answer" in b: return f'<div{add("ans")}><span class="ans-l">{md(W("answer"))}</span> <span class="ul2">{md(b["answer"])}</span></div>'
     if "symbols" in b:
         long = any(len(x) > 26 for _, v in b["symbols"] for x in ((v.en, v.fi) if isinstance(v, parit.Pair) else (v,)))

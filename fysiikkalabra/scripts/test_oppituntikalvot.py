@@ -207,6 +207,17 @@ CHOICES = r"""() => { const s = document.querySelector('.slide.cur'), c = s.quer
   return out; }"""
 
 
+# the translation's display formulas are Finnish: a decimal comma; presenting keeps the English point
+POINTS = r"""() => { const s = document.querySelector('.slide.cur'); if (!s.classList.contains('sb')) return [];
+  const seen = () => [...s.querySelectorAll('.math .katex-html')].filter(e => e.getClientRects().length).map(e => e.textContent);
+  const en = seen(); s.classList.add('tr'); const fi = seen(); s.classList.remove('tr'); const out = [];
+  if (fi.length !== en.length) out.push('formulas while translating: ' + fi.length + ' of ' + en.length);
+  fi.forEach((t, i) => { if (/\d\.\d/.test(t)) out.push('decimal point while translating: ' + t);
+    else if (/\d\.\d/.test(en[i] || '') && !/\d,\d/.test(t)) out.push('no decimal comma: ' + t); });
+  if (en.some(t => /\d,\d/.test(t) && !/\d\.\d/.test(t) && !/\d,\d{3}/.test(t))) out.push('decimal comma in English');
+  return out; }"""
+
+
 def bar_checks(pg, where):
     """Every step of the shown slide, from the first."""
     k = pg.evaluate("[...document.querySelectorAll('.slide')].findIndex(s => s.classList.contains('cur'))")
@@ -216,6 +227,8 @@ def bar_checks(pg, where):
         if pg.evaluate("!document.querySelector('.slide.cur .f:not(.on)')"): break
         pg.evaluate("kalvot.next()")
     check(f"{where}: the bar fits, is at most 15 % high and shows no term early", not bad, bad[:3])
+    points = pg.evaluate(POINTS)
+    check(f"{where}: the translation's display formulas have the decimal comma", not points, points[:3])
     said = pg.evaluate(CHOICES)
     check(f"{where}: the pictures' choices stand in Finnish in the bar while translating", not said, said[:3])
     pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(260)
