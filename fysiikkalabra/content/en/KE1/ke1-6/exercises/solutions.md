@@ -116,7 +116,7 @@ $$\begin{aligned} &\text{mass percentage(sand)} \\ &= \dfrac{m(\text{sand})}{m(\
 ## ke1-6-L3-04
 **Asked:** choosing a solvent and separating
 **Principle:** In extraction, the substances that dissolve well in the solvent move into it.
-**Model answer:** I choose ethanol, because the fragrance substances dissolve well in it but sugar dissolves poorly. With water I would get a lot of sugar in the solution and only a little of the fragrance substances. The fibre dissolves in neither, so I can separate the grated peel by filtration: the grated peel stays on the filter paper, and the solution runs through.
+**Model answer:** I choose ethanol, because the fragrance substances dissolve well in it but sugar dissolves poorly. With water I would get a lot of sugar in the solution and only a little of the fragrance substances. The fibre dissolves in neither, so I can separate the grated peel by filtration: the grated peel stays on the filter paper, and the solution runs through. Ethanol catches fire easily, so it is not handled near an open flame.
 
 ## ke1-6-L3-05
 **Asked:** an experimental plan

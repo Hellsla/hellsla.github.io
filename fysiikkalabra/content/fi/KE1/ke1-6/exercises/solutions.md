@@ -116,7 +116,7 @@ $$\begin{aligned} &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{
 ## ke1-6-L3-04
 **Kysytty:** liuottimen valinta ja erotus
 **Periaate:** Uutossa liuottimeen siirtyvät ne aineet, jotka liukenevat siihen hyvin.
-**Mallivastaus:** Valitsen etanolin, koska tuoksuaineet liukenevat siihen hyvin mutta sokeri huonosti. Vedellä saisin liuokseen paljon sokeria ja vain vähän tuoksuaineita. Kuitu ei liukene kumpaankaan, joten saan raasteen erilleen suodattamalla: raaste jää suodatinpaperille, ja liuos valuu läpi.
+**Mallivastaus:** Valitsen etanolin, koska tuoksuaineet liukenevat siihen hyvin mutta sokeri huonosti. Vedellä saisin liuokseen paljon sokeria ja vain vähän tuoksuaineita. Kuitu ei liukene kumpaankaan, joten saan raasteen erilleen suodattamalla: raaste jää suodatinpaperille, ja liuos valuu läpi. Etanoli syttyy helposti, joten sitä ei käsitellä avotulen lähellä.
 
 ## ke1-6-L3-05
 **Kysytty:** koesuunnitelma
