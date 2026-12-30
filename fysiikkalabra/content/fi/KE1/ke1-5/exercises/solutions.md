@@ -14,14 +14,9 @@
 **Mallivastaus:** Jokaisessa molekyylissä on yksi neliö ja yksi kolmio, ja kaikki molekyylit ovat samanlaisia. Aine on yhdiste.
 
 ## ke1-5-L1-04
-**Annettu:** kuvassa yksittäisiä ympyröitä, neliöiden pareja sekä ympyrän ja kolmion muodostamia molekyylejä
-**Kysytty:** eri aineiden lukumäärä $N$
-**Periaate:** Eri aineet näkyvät hiukkasmallissa erilaisina hiukkasina tai molekyyleinä. Samanlaiset kuuluvat samaan aineeseen.
-**Kaava:** $N = N_\text{alk} + N_\text{yhd}$, missä $N_\text{alk}$ on alkuaineiden ja $N_\text{yhd}$ yhdisteiden lukumäärä.
-**Muunnokset:** Ei tarvita: lasketaan lukumääriä.
-**Sijoitus:** $$\begin{aligned} N &= N_\text{alk} + N_\text{yhd} \\ &= 2 + 1 \\ &= 3 \end{aligned}$$
-**Vastaus:** $3$ eri ainetta. Lukumäärä on tarkka.
-**Järkevyys:** Alkuaineita ovat ympyrät yksittäin ja neliöparit, yhdiste on ympyrän ja kolmion molekyyli. Näyte on siis seos.
+**Kysytty:** eri aineiden lukumäärä
+**Periaate:** Samanlaiset hiukkaset tai molekyylit kuuluvat samaan aineeseen, erilaiset eri aineisiin.
+**Mallivastaus:** Kuvassa on kolmenlaisia hiukkasia: yksittäisiä ympyröitä, neliöiden pareja sekä ympyrän ja kolmion molekyylejä. Aineita on siis $3$: kaksi alkuainetta ja yksi yhdiste.
 
 ## ke1-5-L1-05
 **Kysytty:** heterogeeninen seos
@@ -111,4 +106,4 @@
 ## ke1-5-L3-05
 **Kysytty:** aineen luokka ja sulaminen
 **Periaate:** Seoksessa on useita aineita, joiden suhde voi vaihdella. Seos sulaa yleensä lämpötilavälillä.
-**Mallivastaus:** Sormuksessa on kultaa ja muita metalleja, joten se ei ole puhdas aine. Metallien suhde voi vaihdella, joten se ei ole yhdiste vaan seos. Tasaisena metalliseoksena se on homogeeninen. Siksi sen sulaminen tapahtuu yleensä lämpötilavälillä eikä yhdessä lämpötilassa.
+**Mallivastaus:** Sormuksessa on kultaa ja muita metalleja, joten se ei ole puhdas aine. Metallien suhde voi vaihdella, joten se ei ole yhdiste vaan seos. Tasaisena metalliseoksena se on homogeeninen. Siksi se sulaa yleensä lämpötilavälillä eikä yhdessä lämpötilassa.

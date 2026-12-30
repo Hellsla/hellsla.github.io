@@ -16,7 +16,7 @@
    "id": "hook",
    "stage": "herata",
    "type": "hook",
-   "text": "Mehupurkissa lukee ”$100\\,\\%$ mehua”. Hanavesikin näyttää täysin puhtaalta. Mitä veteen jäisi, jos lasillisen antaisi haihtua?",
+   "text": "Mehupurkissa lukee ”$100\\,\\%$ mehua”. Hanavesikin näyttää täysin puhtaalta. Mitä lasiin jäisi, jos lasillisen hanavettä antaisi haihtua?",
    "question": "Mikä on kemian mielessä puhdas aine?"
   },
   {
@@ -60,7 +60,7 @@
     },
     {
      "text": "Puhdas vesi alkaa jäätyä alemmassa lämpötilassa.",
-     "feedback": "Katso taulukkoasi: puhdas vesi alkaa jäätyä nollassa, ja suola laskee lämpötilan sen alapuolelle."
+     "feedback": "Katso taulukkoasi: puhdas vesi alkaa jäätyä nollassa, ja suola laskee jäätymislämpötilan sen alapuolelle."
     },
     {
      "text": "Kumpikin alkaa jäätyä samassa lämpötilassa.",
@@ -233,8 +233,8 @@
    "type": "explain",
    "title": "Koe 1: jäätyykö suolavesi samoin kuin vesi?",
    "figure": "ke1-5/haude",
-   "prompt": "Jäähdytä jää-suolahauteessa kahta koeputkea, toisessa tislattua vettä ja toisessa suolavettä, ja sekoita näytteitä. Kirjaa lämpötila $30\\,\\text{s}$:n välein. Kirjaa myös hetki, jolloin näet ensimmäisen kerran jäätä. Kirjoita lopuksi, miten näytteiden käyrät eroavat.\n\nLämpömittari mittaa anturia ympäröivän nesteen lämpötilan, ei koko näytteen. Neste voi alijäähtyä ennen kuin jäätä alkaa muodostua.\n\n*Turvallisuus:* jää-suolahaude voi olla noin $-20\\,{}^\\circ\\text{C}$: käytä käsineitä äläkä koske hauteeseen paljain käsin. Käytä suojalaseja ja digitaalilämpömittaria, älä lasista elohopeamittaria.",
-   "model": "Vesi jäätyy lähes samassa lämpötilassa, kun taas suolaveden lämpötila laskee jäätymisen aikana, ja sen jäätyminen alkaa alempana. Mitatut luvut riippuvat suolan määrästä ja mittaustavasta.",
+   "prompt": "Jäähdytä jää-suolahauteessa kahta koeputkea, toisessa tislattua vettä ja toisessa suolavettä, ja sekoita näytteitä. Kirjaa lämpötila $30\\,\\text{s}$:n välein. Kirjaa myös hetki, jolloin näet ensimmäisen kerran jäätä. Kirjoita lopuksi, miten näytteiden lämpötilat muuttuivat jäätymisen aikana ja miten ne eroavat toisistaan.\n\nLämpömittari mittaa anturia ympäröivän nesteen lämpötilan, ei koko näytteen. Neste voi alijäähtyä ennen kuin jäätä alkaa muodostua.\n\n*Turvallisuus:* jää-suolahaude voi olla noin $-20\\,{}^\\circ\\text{C}$: käytä käsineitä äläkä koske hauteeseen paljain käsin. Käytä suojalaseja ja digitaalilämpömittaria, älä lasista elohopeamittaria.",
+   "model": "Puhtaan veden lämpötila pysyy jäätymisen ajan lähes samana. Suolaveden jäätyminen alkaa alempana, ja sen lämpötila laskee jäätymisen aikana. Mitatut luvut riippuvat suolan määrästä ja mittaustavasta.",
    "criteria": [
     "Kirjasin kummankin näytteen lämpötilat ajan mukaan.",
     "Merkitsin hetken, jolloin jäätä näkyi.",
@@ -312,7 +312,7 @@
    "stage": "sovella",
    "type": "numeric",
    "title": "Mittaustaulukosta",
-   "prompt": "Sulaa näytettä jäähdytettiin, ja näytettä sekoitettiin. Missä lämpötilassa näyte jäätyy?\n\n| aika (min) | $0$ | $2$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|\n| $T$ ($^\\circ\\text{C}$) | $40$ | $33$ | $27$ | $27$ | $27$ | $22$ |",
+   "prompt": "Sulaa näytettä jäähdytettiin koko ajan sekoittaen. Missä lämpötilassa näyte jäätyy?\n\n| aika (min) | $0$ | $2$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|\n| $T$ ($^\\circ\\text{C}$) | $40$ | $33$ | $27$ | $27$ | $27$ | $22$ |",
    "answer": 27,
    "unit": "°C",
    "tolerance": 0.02,

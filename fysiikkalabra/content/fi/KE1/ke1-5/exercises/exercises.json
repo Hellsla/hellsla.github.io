@@ -98,19 +98,38 @@
   {
    "id": "ke1-5-L1-04",
    "level": 1,
-   "text": "Kuvassa on näyte hiukkasmallina. Kuinka monta eri ainetta näytteessä on?",
-   "answer": 3,
+   "text": "Kuvassa on näyte hiukkasmallina. Sama väri ja muoto tarkoittavat samaa alkuainetta, ja toisiinsa kiinni piirretyt hiukkaset ovat samassa molekyylissä. Kuinka monta eri ainetta näytteessä on?",
+   "answer": "$3$",
    "unit": "",
    "tolerance": 0.02,
    "figure": "ke1-5/kolme",
-   "hints": [
-    "Laske, montako erilaista hiukkasta tai molekyyliä kuvassa on. Atomien lukumäärää ei kysytä."
-   ],
    "kind": [
     "concept",
     "data"
    ],
-   "core": true
+   "core": true,
+   "choices": [
+    {
+     "text": "$3$",
+     "correct": true,
+     "feedback": "Oikein: yksittäiset ympyrät, neliöparit sekä ympyrän ja kolmion molekyylit ovat kolme eri ainetta."
+    },
+    {
+     "text": "$2$",
+     "feedback": "Tarkista, ovatko yksittäiset hiukkaset, parit ja kahdenlaisten hiukkasten molekyylit kaikki samaa ainetta."
+    },
+    {
+     "text": "$5$",
+     "feedback": "Samanlaiset molekyylit kuuluvat samaan aineeseen. Niiden määrää ei lasketa."
+    },
+    {
+     "text": "$4$",
+     "feedback": "Alkuaineen lajeja ei lasketa erikseen: laske erilaiset hiukkaset ja molekyylit."
+    }
+   ],
+   "hints": [
+    "Samanlaiset hiukkaset tai molekyylit ovat samaa ainetta. Laske erilaisten lajien määrä."
+   ]
   },
   {
    "id": "ke1-5-L1-05",
@@ -177,7 +196,7 @@
   {
    "id": "ke1-5-L1-07",
    "level": 1,
-   "text": "Astiassa on sekoitettu kahta nestettä, jotka eivät liukene toisiinsa. Kuvassa on myös suurennus seoksesta. Millainen seos kuvassa on?",
+   "text": "Astiassa on sekoitettu kaksi nestettä, jotka eivät liukene toisiinsa. Kuvassa on myös suurennus seoksesta. Millainen seos kuvassa on?",
    "answer": "emulsio",
    "unit": "",
    "tolerance": 0.02,
@@ -273,7 +292,7 @@
   {
    "id": "ke1-5-L2-02",
    "level": 2,
-   "text": "Aineen X puhtaan muodon sulamislämpötila on kirjallisuuden mukaan $122\\,{}^\\circ\\text{C}$. Taulukossa on kolmen näytteen sulamisvälit. Mikä näyte on todennäköisesti puhtain?",
+   "text": "Puhtaan aineen X sulamislämpötila on kirjallisuuden mukaan $122\\,{}^\\circ\\text{C}$. Taulukossa on kolmen näytteen sulamisvälit. Mikä näytteistä on todennäköisesti puhtain?",
    "answer": "näyte 2",
    "unit": "",
    "tolerance": 0.02,
@@ -559,7 +578,7 @@
   {
    "id": "ke1-5-L3-05",
    "level": 3,
-   "text": "Kultasormuksessa on 14 karaatin kultaa. Puhdas kulta on 24 karaattia, ja 14 karaatin kullassa $24$ osasta $14$ on kultaa ja loput muita metalleja, kuten hopeaa ja kuparia. Onko sormuksen aine puhdas aine, yhdiste vai seos? Perustele ja kerro, miksi sen sulamisen ei odoteta tapahtuvan yhdessä tarkassa lämpötilassa.",
+   "text": "Kultasormuksessa on 14 karaatin kultaa. Puhdas kulta on 24 karaattia, ja 14 karaatin kullassa $24$ osasta $14$ on kultaa ja loput muita metalleja, kuten hopeaa ja kuparia. Onko sormuksen aine puhdas aine, yhdiste vai seos? Perustele. Miksi sormus ei todennäköisesti sula yhdessä tarkassa lämpötilassa?",
    "answer": "Se on homogeeninen metalliseos, joten se sulaa yleensä lämpötilavälillä.",
    "unit": "",
    "tolerance": 0.02,

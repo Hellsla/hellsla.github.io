@@ -317,7 +317,7 @@ Kun seosta kuumennetaan, aineet reagoivat ja syntyy yhdiste, rauta(II)sulfidi $\
 
 ### Puhdas aine sulaa ja kiehuu tietyssä lämpötilassa
 
-Puhdas aine sulaa ja kiehuu tietyssä paineessa **tietyssä lämpötilassa**. Lämpötila pysyy silloin vakiona, kun aine sulaa tai jäätyy. Seos sulaa, jäätyy tai kiehuu yleensä **lämpötilavälillä**. Siksi mittaus voi paljastaa, että kirkkaalta näyttävä neste ei ole puhdas aine.
+Puhdas aine sulaa ja kiehuu tietyssä paineessa **tietyssä lämpötilassa**. Lämpötila pysyy silloin vakiona, kun aine sulaa tai jäätyy. Seos sulaa, jäätyy tai kiehuu yleensä **lämpötilavälillä**. Siksi mittaus voi paljastaa, että kirkkaalta näyttävä neste ei ole puhdas aine. Epäpuhtaus näkyy usein siten, että aine sulaa puhdasta ainetta alemmassa lämpötilassa ja leveämmällä lämpötilavälillä.
 
 Liuennut aine laskee liuoksen jäätymislämpötilaa. Kun suolavesi jäätyy, jää on lähes puhdasta vettä. Jäljelle jäävä liuos väkevöityy, ja siksi lämpötila laskee koko jäätymisen ajan.
 
