@@ -5842,7 +5842,8 @@
     "definition": "Yhden atomin massa atomimassayksiköissä (u). Jaksollisen järjestelmän arvo on alkuaineen isotooppien painotettu keskiarvo; moolimassalla (g/mol) on sama lukuarvo, mutta se on eri suure.",
     "lessons": [
       "ke1-7",
-      "ke1-3"
+      "ke1-3",
+      "ke1-4"
     ],
     "see_also": [
       "moolimassa",
@@ -5865,7 +5866,8 @@
     "term": "järjestysluku",
     "definition": "Atomin ytimessä olevien protonien lukumäärä Z. Se määrää, mitä alkuainetta atomi on.",
     "lessons": [
-      "ke1-3"
+      "ke1-3",
+      "ke1-4"
     ],
     "see_also": [
       "massaluku",
@@ -5901,7 +5903,8 @@
     "term": "ulkoelektroni",
     "definition": "Atomin uloimman kuoren elektroni. Ulkoelektronien määrä vaikuttaa suuresti alkuaineen kemialliseen käyttäytymiseen.",
     "lessons": [
-      "ke1-3"
+      "ke1-3",
+      "ke1-4"
     ],
     "see_also": [
       "elektronikuori"
@@ -5933,9 +5936,156 @@
     "locked": false
   },
   {
-    "term": "liuos",
-    "definition": "Kahden tai useamman aineen tasakoosteinen seos, jossa liuennut aine on jakautunut tasaisesti liuottimeen.",
+    "term": "jaksollinen järjestelmä",
+    "definition": "Taulukko, jossa alkuaineet ovat järjestysluvun mukaisessa järjestyksessä niin, että samankaltaiset alkuaineet ovat samassa pystysarakkeessa.",
     "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "ryhmä",
+    "definition": "Jaksollisen järjestelmän pystysarake. Saman pääryhmän alkuaineilla on yhtä monta ulkoelektronia (poikkeus: helium).",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "jakso",
+    "definition": "Jaksollisen järjestelmän vaakarivi. Jakson numero kertoo, kuinka monella elektronikuorella atomilla on elektroneja.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "alkalimetalli",
+    "definition": "Ryhmän 1 metalli, esimerkiksi litium, natrium tai kalium. Reagoi veden kanssa muodostaen vetyä ja emäksisen liuoksen. Vety ei ole alkalimetalli.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "maa-alkalimetalli",
+    "definition": "Ryhmän 2 metalli, esimerkiksi magnesium tai kalsium. Atomilla on kaksi ulkoelektronia.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "halogeeni",
+    "definition": "Ryhmän 17 alkuaine, esimerkiksi fluori, kloori, bromi tai jodi. Atomilla on seitsemän ulkoelektronia.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "jalokaasu",
+    "definition": "Ryhmän 18 alkuaine, esimerkiksi helium, neon tai argon. Jalokaasun elektronirakenne on pysyvä (heliumilla on uloimmalla kuorella kaksi ja muilla kahdeksan elektronia), joten jalokaasu reagoi huonosti.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "puolimetalli",
+    "definition": "Alkuaine, jonka ominaisuudet ovat metallien ja epämetallien välissä, esimerkiksi pii tai boori.",
+    "lessons": [
+      "ke1-4"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "puhdas aine",
+    "definition": "Aine, jossa on vain yhtä ainetta: alkuainetta tai yhdistettä. Sillä on tietyssä paineessa määrätty sulamis- ja kiehumislämpötila.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "seos",
+      "alkuaine",
+      "yhdiste"
+    ],
+    "locked": false
+  },
+  {
+    "term": "seos",
+    "definition": "Kahden tai useamman aineen sekoitus, jossa aineet eivät ole reagoineet keskenään. Seoksen koostumus voi vaihdella.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "puhdas aine",
+      "liuos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "alkuaine",
+    "definition": "Aine, jossa on vain atomeja, joilla on sama järjestysluku. Alkuaine voi koostua yksittäisistä atomeista tai molekyyleistä.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "yhdiste",
+      "puhdas aine"
+    ],
+    "locked": false
+  },
+  {
+    "term": "yhdiste",
+    "definition": "Puhdas aine, jossa eri alkuaineiden atomit ovat liittyneet toisiinsa kemiallisin sidoksin aina samassa lukumääräsuhteessa.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "alkuaine",
+      "seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "homogeeninen seos",
+    "definition": "Seos, jonka koostumus on sama joka kohdassa ja jonka osia ei erota edes mikroskoopilla.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "liuos",
+      "heterogeeninen seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "heterogeeninen seos",
+    "definition": "Seos, jonka eri osat voi erottaa silmällä tai mikroskoopilla.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "suspensio",
+      "emulsio",
+      "homogeeninen seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "liuos",
+    "definition": "Homogeeninen seos, jossa aineet ovat liuenneet liuottimeen.",
+    "lessons": [
+      "ke1-5",
       "ke1-8"
     ],
     "see_also": [
@@ -5946,8 +6096,9 @@
   },
   {
     "term": "liuotin",
-    "definition": "Liuoksen se osa, johon muut aineet liukenevat. Sokerivedessä liuotin on vesi.",
+    "definition": "Liuoksen aine, johon muut aineet liukenevat; yleensä se aine, jota on eniten.",
     "lessons": [
+      "ke1-5",
       "ke1-8"
     ],
     "see_also": [
@@ -5958,13 +6109,49 @@
   },
   {
     "term": "liuennut aine",
-    "definition": "Aine, joka on liuennut liuottimeen. Sokerivedessä liuennut aine on sokeri.",
+    "definition": "Liuoksen aine, joka on liuennut liuottimeen.",
     "lessons": [
+      "ke1-5",
       "ke1-8"
     ],
     "see_also": [
       "liuos",
       "liuotin"
+    ],
+    "locked": false
+  },
+  {
+    "term": "suspensio",
+    "definition": "Heterogeeninen seos, jossa nesteessä on kiinteitä rakeita.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "emulsio",
+      "heterogeeninen seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "emulsio",
+    "definition": "Heterogeeninen seos, jossa nesteessä on toisen nesteen pieniä pisaroita.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "suspensio",
+      "heterogeeninen seos"
+    ],
+    "locked": false
+  },
+  {
+    "term": "alijäähtyminen",
+    "definition": "Ilmiö, jossa neste jäähtyy jäätymislämpötilansa alapuolelle ennen kuin kiteytyminen alkaa.",
+    "lessons": [
+      "ke1-5"
+    ],
+    "see_also": [
+      "puhdas aine"
     ],
     "locked": false
   },

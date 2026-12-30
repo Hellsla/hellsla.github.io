@@ -3,7 +3,8 @@
   "fi": {
     "ke1-7": "Vesilasin molekyylit",
     "ke1-3": "Natrium ja kalsiumioni",
-    "ke1-8": "Ruokasuolaliuoksen konsentraatio",
+    "ke1-4": "Kalsium ja tuntematon alkuaine",
+    "ke1-5": "Neljä ainetta ja kaksi käyrää",
     "fy1-1": "Vetyatomi ja protoni",
     "fy1-2": "Valo Auringosta Neptunukseen",
     "fy1-3": "Vierimisaika ja sen virhearvio",
@@ -116,12 +117,14 @@
     "fy8-13": "Radonin annos keuhkoissa",
     "fy8-14": "Röntgensäteen vaimeneminen",
     "fy8-15": "Neutronin hajoaminen",
-    "fy8-16": "Galaksin punasiirtymä"
+    "fy8-16": "Galaksin punasiirtymä",
+    "ke1-8": "Ruokasuolaliuoksen konsentraatio"
   },
   "en": {
+    "ke1-5": "Four substances and two cooling curves",
     "ke1-7": "Molecules in a glass of water",
     "ke1-3": "Sodium atom and calcium ion",
-    "ke1-8": "Concentration of a table salt solution",
+    "ke1-4": "Calcium and an unknown element",
     "fy1-1": "Hydrogen atom and proton",
     "fy1-2": "Light from the Sun to Neptune",
     "fy1-3": "Rolling time and its uncertainty",
@@ -234,6 +237,10 @@
     "fy8-13": "Radon dose to the lungs",
     "fy8-14": "Attenuation of an X-ray beam",
     "fy8-15": "Decay of a neutron",
-    "fy8-16": "Redshift of a galaxy"
+    "fy8-16": "Redshift of a galaxy",
+    "ke1-8": "Concentration of a table salt solution"
+  },
+  "fi-easy": {
+    "ke1-5": "Neljä ainetta ja kaksi käyrää"
   }
 }

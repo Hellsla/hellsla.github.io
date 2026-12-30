@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6a5e34b27547a707
+CONTENT-HASH: 9402ba0cb5de3427
 
 ## Blocking
 
 ## Polish
-- [Minor] ke1-3-L3-03 solution (task 3-18) — "boori-10- että boori-11-atomeja" rendered with long dashes instead of hyphens in the round-2 capture — check the characters; "sekä atomeja boori-10 että boori-11" avoids it.
 
 ## Checked
-- Round-3 delta only: stage-exercises-390-1 (task 3-3, ke1-3-L1-03: new sentence reads naturally, card and figure lay out without clipping); round-2 finding fixed.
-- Unchanged content not re-reviewed.
+- Delta only: task 3-19 (ke1-3-L3-04), the changed feedback of "hydrogen and helium" and the changed model answer.
+- Own render of the built preview at 390 px with the option answered and Answer and Solution open (the packet captures do not open level 3): text, numbers with units and spectrum figure read correctly; nothing clipped, card layout intact.
+- Both changed sentences are natural and unambiguous.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

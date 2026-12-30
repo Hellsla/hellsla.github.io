@@ -1,0 +1,352 @@
+{
+ "title": "Insinöörilabra II: testaus",
+ "page": "../transatlantic-lesson-8.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 8",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Vertailukelpoinen koe**",
+    "**Keskiarvo** ja **vaihteluväli**",
+    "Kirjaa jokainen **epäonnistuminen**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Toimiiko ratkaisumme oikeasti?",
+   "left": [
+    {
+     "fig": "kalvo/readings",
+     "f": false
+    },
+    {
+     "p": "Epäonnistunut testi ei ole huono tulos: se kertoo, mitä pitää parantaa.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "fair",
+   "title": "Milloin testi on vertailukelpoinen?",
+   "left": [
+    {
+     "fig": "kalvo/ramps",
+     "f": false
+    },
+    {
+     "p": "Muuta yhtä asiaa, **muuttujaa**, ja seuraa yhtä tulosta. Pidä kaikki muu samana.",
+     "f": false
+    },
+    {
+     "p": "Kaksi luiskaa ja kaksi paristoa: kumpi aiheutti eron?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "mean",
+   "title": "Miksi toistaa ja mitä ilmoittaa",
+   "left": [
+    {
+     "p": "Toista vähintään viisi kertaa. Ilmoita **keskiarvo** ja **vaihteluväli**.",
+     "f": false
+    },
+    {
+     "p": "$$x_\\text{ka}=\\frac{x_1+x_2+\\dots+x_n}{n}$$",
+     "f": false
+    },
+    {
+     "p": "$$\\text{vaihteluväli}=x_\\text{max}-x_\\text{min}$$",
+     "f": false
+    },
+    {
+     "p": "Viisi lukemaa: keskiarvo $21{,}7\\,{}^\\circ\\text{C}$, vaihteluväli $1{,}5\\,\\text{K}$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "resolution",
+   "title": "Näkeekö mittarisi muutoksen?",
+   "left": [
+    {
+     "fig": "kalvo/scale",
+     "f": false
+    },
+    {
+     "p": "Lämpömittarissa on merkit $1\\,\\text{K}$ välein. Yksi ratkaisu on $0{,}2\\,\\text{K}$ lämpimämpi. Näyttääkö testi sen?",
+     "f": false
+    },
+    {
+     "p": "Ei näytä. Muutoksen on oltava **resoluutiota** ja vaihteluväliä suurempi. Suurenna muutosta tai käytä parempaa mittaria.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "nasa",
+   "title": "Laskuvarjo Marsiin",
+   "left": [
+    {
+     "fig": "kalvo/chute",
+     "f": false
+    },
+    {
+     "p": "NASA testasi sitä Maan yllä luotausraketilla. 7.9.2018 varjo avautui $38\\,\\text{km}$ korkeudella Mach-luvulla $1{,}8$ noin $0{,}4\\,\\text{s}$:ssa.",
+     "f": false
+    },
+    {
+     "p": "Se kesti noin $85\\,\\%$ suuremman kuorman kuin Marsissa odotettiin. Vaativampi testi antaa **turvamarginaalin**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta ensin",
+   "left": [
+    {
+     "fig": "kalvo/think",
+     "f": false
+    },
+    {
+     "p": "”I predict that the prototype will [result], because [reason].” Lisää odottamasi luku.",
+     "f": false
+    },
+    {
+     "p": "Kirjoita **hyväksymisraja** nyt, ennen testiä.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Turvallisuus ensin",
+   "left": [
+    {
+     "list": [
+      "Vain opettajan antamat osat ja virtalähde: enintään $5\\,\\text{V}$. Ei verkkovirtaa.",
+      "Vesi: vain lämmintä, ei kiehuvaa. Pyyhi roiskeet.",
+      "Liikkuvat, putoavat ja laukaistavat testit opettajan osoittamassa paikassa, muut syrjässä.",
+      "Kuuma osa, haju tai savu: irrota virta ja kerro opettajalle."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "plan",
+   "title": "Vaihe 1: kirjoita suunnitelma",
+   "left": [
+    {
+     "list": [
+      "Kysymys",
+      "Mitä muutamme (yksi asia)",
+      "Mitä pidämme samana (kolme asiaa)",
+      "Mitä mittaamme: väline, yksikkö, resoluutio",
+      "Toistot (vähintään $5$) ja hyväksymisraja"
+     ],
+     "f": false
+    },
+    {
+     "p": "Täytä ennen aloittamista kaikki kohdat paitsi tulos.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "pohdi",
+   "id": "failures",
+   "title": "Epäonnistuminen on tietoa",
+   "left": [
+    {
+     "fig": "kalvo/trouble",
+     "f": false
+    },
+    {
+     "p": "Lukemat hyppivät. Mikään ei muutu missään yrityksessä. Ensimmäinen yritys poikkeaa. Mitä muutat?",
+     "f": false
+    },
+    {
+     "p": "Löysä johto: korjaa. Mittari ei näe eroa: tarkempi resoluutio. Laitteisto ei valmis: odota. **Yksi muutos**, sitten toisto ja kirjaus.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "result",
+   "title": "Mitä tulos näyttää?",
+   "left": [
+    {
+     "fig": "kalvo/ranges",
+     "f": false
+    },
+    {
+     "p": "Vastaus, näyttö, seuraava muutos. Sitten yksi rivi: ”What we cannot conclude: [claim], because [reason].”",
+     "f": false
+    },
+    {
+     "p": "Kumpikin keskiarvo on $8{,}30\\,\\text{s}$: et voi sanoa, kumpi ratkaisu on nopeampi.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "update",
+   "title": "Tilannekatsaus kumppaniryhmälle",
+   "left": [
+    {
+     "list": [
+      "Kuudesta kahdeksaan lyhyttä virkettä ja yksi kuva prototyypistä.",
+      "Mitä rakensitte, testasitte ja huomasitte ja mikä epäonnistui.",
+      "Esittäkää yksi kysymys ja lisäksi: ”What did you notice about our test?”"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/letter",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "vertaa",
+   "id": "compare",
+   "title": "Menetelmä vai ilmiö?",
+   "left": [
+    {
+     "fig": "kalvo/felt",
+     "f": false
+    },
+    {
+     "p": "Keksittyä aineistoa. Huopaan kääritty kuppi pysyy molemmilla lämpimämpänä, mutta ero on $5{,}5\\,\\text{K}$ ja $3{,}5\\,\\text{K}$. Mistä se voisi johtua?",
+     "f": false
+    },
+    {
+     "p": "Huoneet olivat $20{,}5$ ja $25{,}0\\,{}^\\circ\\text{C}$. Tarkista myös paksuus, kansi ja mittari.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "challenge",
+   "title": "Testi, jonka toinen ryhmä voi toistaa",
+   "left": [
+    {
+     "fig": "kalvo/swap",
+     "f": false
+    },
+    {
+     "p": "Toinen ryhmä tekee testinne pelkän taulukon perusteella. Verratkaa keskiarvoa ja vaihteluväliä.",
+     "f": false
+    },
+    {
+     "p": "Jos ne eroavat, mitä suunnitelmasta puuttui?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Nimeä kaksi asiaa, jotka pidetään samoina.",
+      "Lukemat $5{,}0$, $5{,}4$, $5{,}2$, $5{,}4\\,\\text{s}$: keskiarvo ja vaihteluväli?",
+      "Miksi hyväksymisraja kirjoitetaan ensin?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Keskiarvo $5{,}3\\,\\text{s}$, vaihteluväli $0{,}4\\,\\text{s}$. Ensin asetettua rajaa tulos ei voi muuttaa.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stopwatch",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Tehtäväpäiväkirjan merkintä",
+   "left": [
+    {
+     "list": [
+      "Mitä testasitte, ja menikö se läpi? Keskiarvo, vaihteluväli ja yksiköt.",
+      "Suurin epäonnistuminen, mitä muutitte ja mikä oli osuutesi. Käytä sanaa ”because”.",
+      "Mitä kysyitte kumppaneilta, ja mitä testaatte seuraavaksi?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

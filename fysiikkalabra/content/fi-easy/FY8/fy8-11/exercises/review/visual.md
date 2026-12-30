@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 663764a6a40d51ad
+CONTENT-HASH: a82ee93c21571dfa
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 663764a6a40d51ad
 (none)
 
 ## Checked
-- Delta only, own 390 px element captures of the fi-easy preview, open solution: the changed Järkevyys/Reasonableness sentence of 11-6 (fission of heavy nuclei) wraps cleanly.
+- Delta only, own 390 px element captures of the current preview: exercise text "vain yhtä radionuklidia".
 - No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
 
 ## Scores
