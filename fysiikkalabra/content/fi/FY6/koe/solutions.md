@@ -630,7 +630,7 @@ Jännitteen nostamista rajoittaa turvallisuus: yli $120\,\text{V}$:n tasajännit
 
 Kun ratkaistaan $P = (E - RI)\,I$, missä $R = 4{,}5\,\text{m}\Omega$, virraksi saadaan noin $470\,\text{A}$ ja kaapelin lämpötehoksi noin $870\,\text{W}$, joten johtopäätös vain vahvistuu.
 
-Jos kaapelin häviöt haluttaisiin pitää ennallaan, sen resistanssin pitäisi olla kuudestoistaosa nykyisestä eli poikkipinta-alan $16$-kertainen, mikä ei ole käytännöllistä.
+Jos kaapelin häviöt haluttaisiin pitää ennallaan, sen resistanssin pitäisi olla nykyinen resistanssi jaettuna luvulla $16$ eli poikkipinta-alan $16$-kertainen, mikä ei ole käytännöllistä.
 
 Siksi tehoa siirretään suurella jännitteellä myös sähköverkossa.
 

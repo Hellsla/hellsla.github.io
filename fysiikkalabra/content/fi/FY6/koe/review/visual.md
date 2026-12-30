@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d00a16c9fa3ed481
+CONTENT-HASH: 9c976ad226434ff1
 
 ## Blocking
 None.
@@ -11,6 +11,7 @@ None.
 
 ## Checked
 Batch delta review of the FY6 language pass: all 16 fi koe rows (solutions 9, tasks 7) read as diff: grammar, typography, terms. No captures; judged from diff and text. The rest stands on the previous PASS.
+Delta: fy6-k7 e) cable-resistance sentence (solutions.md) judged in its paragraph: Finnish and LaTeX correct; no rendering.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
