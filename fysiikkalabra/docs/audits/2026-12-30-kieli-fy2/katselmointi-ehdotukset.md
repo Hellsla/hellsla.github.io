@@ -38,3 +38,8 @@ Katselmoinnit 2026-12-30. Pakolliset korjaukset (2) ja selvät kielivirheet teht
 | fi, fi-easy fy2-2, fi-easy lesson.md:48 | ”Omena painaa noin 0,1 kg” | vanha |
 | fi fy2-3/inquiry.json, lesson.md:183 | ”Vetämällä aika muuttuu…”; ”Kolmeen laitteeseen kytketään kuhunkin…”; jääkaapin teho | tyyli |
 | fi-easy fy2-3 | exercises.json L1-10 ”kuinka monta kertaa suurempi”; solutions.md:231 ”säästyvä hinta”; lesson.md:254 ”12 h:ksi”; inquiry.json:475 | vanha |
+| fi, fi-easy fy2-4/inquiry.json | ”laske jokaiselta energioiden suhde” → ”laske jokaiselta riviltä energioiden suhde” | uusintakatselmointi, tyyli |
+| fi fy2-6/exercises, L3-02 | Vastaus: ”Ydinvoimalan vuosienergia on $2{,}7$-kertainen tuulipuistoon verrattuna.” | uusintakatselmointi, tyyli |
+| fi-easy fy2-5/exercises | ”Poltin paloi” → ”Pelletit paloivat” | uusintakatselmointi, vanha |
+| fi-easy fy2-1/exercises, L3-04 | pitkä määriteketju → ”Siksi toisella energialähteellä on tuotettava yhtä paljon energiaa, kuin fossiilisista polttoaineista jätetään saamatta.” | uusintakatselmointi, tyyli |
+| fi-easy koe | ”saadaan polkemisessa hyödyksi” | uusintakatselmointi, tyyli |

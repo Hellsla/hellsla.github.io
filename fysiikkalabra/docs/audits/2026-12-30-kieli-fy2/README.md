@@ -11,7 +11,7 @@ Työjonon kohta 121.8 (B 1190). Vaihe 1 teki luettelon ja vaihe 2 korjaukset; ri
 - **Koko kurssin yhteiset muutokset (B 1192):** ”oppilas” → ”opiskelija” (64 kohtaa suomessa ja selkosuomessa), ”Selitä ja siirrä” → ”Selitä ja sovella” (fy2-2, fy2-3) ja itsearvioinnin kriteerit menneeseen muotoon (fy2-1…fy2-6, 28 kriteeriä).
 - **Yhteiset sanamuodot:** ”Arvo löytyy MAFY-taulukosta *X*.”, ”noin $\pm 4\,\%$:n tarkkuudella” ja ”Miten päättelit vastauksesi?”.
 - Vastaukset, lukuarvot, tunnukset, tarkistimen arvot ja vaihtoehtojen järjestys ovat ennallaan. Kaavat ovat joka virkkeessä samat kuin ennen, koska käännöstarkistin vertaa niitä muihin kieliin.
-- **Englanti:** kolme muutosta, koska samassa kohdassa oli sama virhe tai epäselvyys: fy2-6:n kuvan ”unit-power” vaihtoteksti, fy2-1-L3-04 c (”the replaced energy” → ”the replacement energy”) ja fy2-6-L2-07 b (kysymys siitä, mitä taulukosta puuttuu). Muissa painon 3 kohdissa englanti on selvä.
+- **Englanti:** neljä muutosta, koska samassa kohdassa oli sama virhe tai epäselvyys: katselmoinnin jälkeen fy2-6:n luvun virke sähkön varastoinnista, fy2-6:n kuvan ”unit-power” vaihtoteksti, fy2-1-L3-04 c (”the replaced energy” → ”the replacement energy”) ja fy2-6-L2-07 b (kysymys siitä, mitä taulukosta puuttuu). Muissa painon 3 kohdissa englanti on selvä.
 - **Katselmoinnit:** kaikkien osien kolme katselmointia tehtiin; kaksi pakollista ja noin 30 selvää kielikorjausta tehtiin, loput ehdotukset ovat tiedostossa `katselmointi-ehdotukset.md`. Vastauskentän fy2-2 ”tarkistus-2” yksikkö ”kpl” vaihdettiin muotoon ”vrk” (koordinaattorin lupa, B 910).
 - **Selkosuomi:** 164 muutosta kohtiin, joissa oli täsmälleen sama epäselvä tai virheellinen virke. Ne luetellaan lopussa.
 
