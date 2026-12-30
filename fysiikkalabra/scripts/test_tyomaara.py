@@ -37,7 +37,8 @@ with tempfile.TemporaryDirectory() as tmp:
 
 body = tyomaara.body([("FY1", "Fysiikka", [("fy1-1.html", "Luku yksi", {"core": 4, "other": 19, "minutes": 50})])])
 check("the approved title, lead and columns", all(x in body for x in ["<h1>Ydinpolku ja työmäärä</h1>",
-      "Aika on esimerkkirajaus, ei määräys: ryhmät etenevät eri tahtiin.", ">Luku<", ">Ydintehtävät<", ">Muut tehtävät<", ">Arvio (min)<"]), body)
+      "Aika on esimerkkirajaus, ei määräys: ryhmät etenevät eri tahtiin.", ">Luku<", ">Ydin&shy;<span class=\"nw\">tehtävät</span><", ">Muut <span class=\"nw\">tehtävät</span><", ">Arvio (min)<"]), body)
+check("every table's number columns have the same widths", body.count('<table class="tyomaara">') == 1, body)
 check("a row links to its chapter", '<a href="fy1-1.html">Luku yksi</a>' in body and ">19<" in body and ">50<" in body, body)
 
 site = pathlib.Path(sys.argv[1] if sys.argv[1:] else courses.ROOT / "preview")

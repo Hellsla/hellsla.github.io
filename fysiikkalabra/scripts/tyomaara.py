@@ -44,9 +44,11 @@ def body(courses):
     """courses: [(code, title, [(page, chapter title, estimate)])]. A table per course."""
     esc = lambda s: html.escape(str(s), quote=True)
     out = [f"<h1>{esc(TITLE)}</h1><p class=\"lead\">{esc(LEAD)}</p>"]
-    head = "".join(f'<th scope="col">{esc(c)}</th>' for c in COLUMNS)
+    # the word "tehtävät" stays whole, so every table breaks its heading alike ("Ydin-tehtävät"; "&shy;" as text, which tablefit.py leaves)
+    heading = lambda c: esc(c).replace("Ydintehtävät", "Ydin&shy;tehtävät").replace("tehtävät", '<span class="nw">tehtävät</span>')
+    head = "".join(f'<th scope="col">{heading(c)}</th>' for c in COLUMNS)
     for code, title, rows in courses:
-        out.append(f"<h2>{esc(code)} – {esc(title)}</h2><table><thead><tr>{head}</tr></thead><tbody>" + "".join(
+        out.append(f"<h2>{esc(code)} – {esc(title)}</h2><table class=\"tyomaara\"><thead><tr>{head}</tr></thead><tbody>" + "".join(
             f'<tr><th scope="row"><a href="{esc(page)}">{esc(name)}</a></th><td>{e["core"]}</td><td>{e["other"]}</td><td>{e["minutes"]}</td></tr>'
             for page, name, e in rows) + "</tbody></table>")
     return "".join(out)

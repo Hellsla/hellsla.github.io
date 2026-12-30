@@ -679,6 +679,7 @@ table{display:block;position:relative;width:fit-content;max-width:100%;overflow-
 th,td{padding:.45rem .7rem;text-align:left;border-bottom:1px solid var(--line-2);white-space:normal;hyphens:auto;-webkit-hyphens:auto}
 table caption{hyphens:auto;-webkit-hyphens:auto}
 /* a table still wider than its box is stacked (lesson.js, 2026-11-08): each row a block, each cell its heading beside the value */
+table.tyomaara{table-layout:fixed;width:100%}table.tyomaara th .nw{white-space:nowrap}table.tyomaara thead th:nth-child(2),table.tyomaara thead th:nth-child(3){width:5.4rem}table.tyomaara thead th:nth-child(4){width:4rem}   /* Ydinpolku ja työmäärä (117.6): the number columns alike in every course's table */
 table .tbl-lab{display:none}
 table.tbl-stack{width:100%}
 table.tbl-stack caption{display:block}
