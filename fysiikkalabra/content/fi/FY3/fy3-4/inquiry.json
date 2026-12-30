@@ -379,7 +379,7 @@
       "mistakes": [
         {
           "value": 10.3,
-          "feedback": "Käytit veden tiheyttä $1000\\,\\text{kg/m}^3$. Vesipatsas olisikin noin $10\\,\\text{m}$ korkea, mutta elohopean tiheys on 13,6-kertainen, joten patsas on vastaavasti matalampi."
+          "feedback": "Käytit veden tiheyttä $1000\\,\\text{kg/m}^3$. Vesipatsas olisikin noin $10\\,\\text{m}$ korkea, mutta elohopean tiheys on 13,6-kertainen veteen verrattuna, joten patsas on vastaavasti matalampi."
         },
         {
           "value": 0.000757,

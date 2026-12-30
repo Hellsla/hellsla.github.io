@@ -24,7 +24,7 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa aiemmalta tunnilta",
-      "prompt": "Kahdessa kylmälaukussa on sama eriste ja sama lämpötilaero sisä- ja ulkopuolen välillä, mutta toisen seinien yhteispinta-ala on kaksinkertainen. Kuinka suuri teho suuremman laukun seinien läpi johtuu pienempään laukkuun verrattuna, kun $P = UA\\Delta T$?",
+      "prompt": "Kahdessa kylmälaukussa on sama eriste ja sama lämpötilaero sisä- ja ulkopuolen välillä, mutta toisen seinien yhteispinta-ala on kaksinkertainen. Kuinka suuri teho johtuu suuremman laukun seinien läpi verrattuna pienempään laukkuun, kun $P = UA\\Delta T$?",
       "choices": [
         {
           "text": "Saman verran, koska eriste ja lämpötilaero ovat samat.",
