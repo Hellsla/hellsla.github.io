@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0a4a70fbc51fb9df
+CONTENT-HASH: 0e893606c4823f4e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] figure ke1-3/spektri — ticks only every 100 nm, while the solution quotes 410, 434 and 486 nm — add minor ticks (identical in Finnish).
-
-## Follow-ups (identical in Finnish; not failures of the translation)
-- [Major in the Finnish] figure ke1-3/spektri (L3-04): the description gives only sample X's wavelengths, not the reference lines, so a non-seeing student cannot solve the task. Add: H 410, 434, 486, 656; He 447, 502, 588, 668; Na 589 nm, in all languages.
-- L1-05: "Formula" $N_\text{outer} = N_\text{M}$ restates in symbols what words would say (for science).
+- [Minor] figure ke1-3/spektri (3-19) — ticks only every 100 nm, while the solution quotes 410, 434 and 486 nm — add minor ticks (identical in Finnish).
+- [Minor] for science: 3-19 model answer (identical in Finnish) — "No helium lines appear", although X's yellow line sits where helium also has one — "No other helium lines appear."
 
 ## Checked
-- Round 1: the Finnish subscript is now $N_\text{outer}$ (open-exercises-1280-1); the spectrum description is unchanged, as in Finnish.
-- contact-1…6 (task figures, stage-exercises, opened solutions)
-- fig-13 at 390; stage-exercises-390-1 and -6
-- open-exercises-1280-1; open-exercises-L2-1280-1, -2, -3
+- Delta: sulfur task and solution, mass-number hint, boron equation, spectrum description (now lists the reference lines, closing the earlier follow-up; read in the packet source).
+- stage-exercises-390-1, -2; open-exercises-1280-1; open-exercises-L2-1280-1, -2, -3, -4; fig-13-390
+- Own render of the opened sulfur solution: clean.
 
 ## Scores
-illustrations 4 · typography 5 · English 4 · accessibility 3
+illustrations 4 · typography 5 · English 4 · accessibility 4

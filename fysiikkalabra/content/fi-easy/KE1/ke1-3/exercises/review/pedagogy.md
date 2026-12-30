@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: eb18c167d9c6b0c3
+CONTENT-HASH: 1bcf989f701972bf
 
 ## Blocking
-- None.
 
 ## Polish
-- content/fi-easy/KE1/ke1-3/exercises/solutions.md, ke1-3-L3-03 (follow-up, same in Finnish) — "Siksi noin 0,81" skips why the distance from 10 equals the share. — Write 10(1 − x) + 11x = 10,81 first, so x = 0,81.
-- exercises.json, ke1-3-L2-07 (follow-up, same in Finnish) — recall of a theory sentence. — Ask about calcium's two last electrons and its ion.
-- exercises.json, ke1-3-L3-01 (follow-up, same in Finnish) — close to the exit ticket and the theory's model caveats. — Start from a concrete observation.
+- content/fi-easy/KE1/ke1-3/exercises/exercises.json:392 — "energiatasojen hienorakennetta" on vaikea — "Malli ei kerro elektronien tarkkaa paikkaa. Se ei myöskään näytä, että yhdellä kuorella on useita lähekkäisiä energiatasoja."
+- content/fi-easy/KE1/ke1-3/exercises/exercises.json:285 — "väriarvio on silmämääräinen" on vaikea — "Väri on arvioitu vain silmällä."
+- content/fi-easy/KE1/ke1-3/exercises/exercises.json:457 — L3-05 on lähinnä lukujen yhdistämistä, kevyt tasolle 3 — anna viivat luettaviksi spektrikuvasta tai lisää näyte, jossa on tuntematon viiva.
+- content/fi-easy/KE1/ke1-3/exercises/exercises.json:401 — L3-02 ratkeaa muistamalla teorian kobolttilasilause — kysy myös, mitä lasin läpi näkyisi, jos kaliumia on tai ei ole.
+- content/fi-easy/KE1/ke1-3/exercises/solutions.md:35 — "N_u = N_M" ei selitä mitään — "Lasketaan elektronit uloimmalta kuorelta, jolla niitä on. Tässä se on M-kuori."
 
 ## Checked
-- Translation compared with the Finnish: ids, levels, answers, choices, data and figures unchanged.
-- Changed sentences (split instructions, added "eli" glosses) are correct Finnish and give no answer away.
-- Levels fit the rubric; none repeats the worked example.
-- Distractor feedback names the specific error.
-- Figure tasks need their figures, which are legible on the phone captures and do not print the answer.
-- Solutions, opened at 1280 px, can be followed; only the L3-03 step above is terse.
+- 8 + 7 + 5 tehtävää täyttää määrät; tasot nousevat järkevästi.
+- Mikään ei toista esimerkkiä.
+- Valintapalautteet korjaavat valitun virhekäsityksen.
+- Ratkaisut etenevät symboleista lukuihin, sanallisissa on perusteltu mallivastaus.
+- Aineistotehtävät vaativat taulukon tai kuvan lukemista.
+- Kuvat antavat tarvittavat tiedot paljastamatta vastausta.
+- Boorin painotetun keskiarvon ratkaisu on seurattavissa.
+- 390 ja 1280 px:n kuvissa mikään ei leikkaudu.

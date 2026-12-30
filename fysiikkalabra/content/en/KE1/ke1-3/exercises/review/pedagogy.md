@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 0a4a70fbc51fb9df
+CONTENT-HASH: 0e893606c4823f4e
 
 ## Blocking
-- None.
 
 ## Polish
-- None specific to the translation.
+- content/en/KE1/ke1-3/exercises/exercises.json:457 — L3-05 is mostly exact list matching, light for level 3 — let the student read the lines from a spectrum picture, or include a sample with a line from no listed metal.
+- content/en/KE1/ke1-3/exercises/exercises.json:401 — L3-02 can be answered by recalling the cobalt-glass sentence in the theory — also ask what would be seen through the glass with and without potassium, and why.
+- content/en/KE1/ke1-3/exercises/solutions.md:35 — "N_outer = N_M" is a formula that explains nothing — write "Count the electrons on the outermost occupied shell, here M".
+- content/en/KE1/ke1-3/exercises/solutions.md:111 — L3-04 quotes 410, 434, 486 nm, which cannot be read from the axis — say first that X's lines are at the same positions as the hydrogen lines.
 
 ## Checked
-- Translation against Finnish: the same items, options and numbers; feedback and solutions keep their meaning.
-- Figure tasks (L1-03, L1-05, L1-07, L2-02, L2-04, L2-05, L3-04) and the tables read in English at phone width.
-- Follow-up (same in Finnish) exercises.json:57: L1-04 repeats the worked example (sodium 2, 8, 1) — use phosphorus or sulfur.
-- Follow-up (same in Finnish) solutions.md:109: L3-03 asserts the fraction from a "gap" — add 10(1 − x) + 11x = 10.81, so x = 0.81.
-- Follow-up (same in Finnish) exercises.json:392: "fine structure of the energy levels" is a specialist term with another meaning — "exact structure".
-- Follow-up (same in Finnish): L2-07 recalls a theory sentence; L3-01 is close to the exit ticket.
-- Follow-up (same in Finnish): L3-02 relies on sodium masking, which the theory does not teach.
+- 8 + 7 + 5 exercises meet the counts; levels rise sensibly.
+- None repeats the worked example.
+- Multiple-choice feedback addresses the chosen misconception.
+- Calculation solutions go symbols first, then numbers; word tasks have justified model answers.
+- Data tasks (table, flame picture, spectra) require reading the source.
+- Figures give the data needed without giving the answer.
+- Boron weighted-average solution can be followed step by step.
+- Captures at 390 and 1280 px show nothing clipped.
