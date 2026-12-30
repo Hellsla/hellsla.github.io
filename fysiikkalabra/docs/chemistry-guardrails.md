@@ -48,7 +48,7 @@ ei jätä väärää kuvaa; se pidetään. (Talo, sama kuin fysiikassa.)
 | moolimassa | *M* | g/mol | ei "moolipaino" eikä "molekyylipaino" (K) |
 | konsentraatio | *c* | mol/l (= mol/dm³) | liuoksen, ei liuottimen tilavuutta kohti; yksikköä "M" ei käytetä (K). YTL:n arvostelutekstit käyttävät pääosin muotoa mol/l |
 | tilavuus | *V* | l, dm³, ml | **AVOIN:** l vai L; ehdotus pieni l kuten fysiikassa |
-| massaprosentti | **AVOIN** tunnus | % | liuenneen massa / koko liuoksen (seoksen) massa (T r. 272–273) |
+| massaprosentti | ei tunnusta, vaan sanat: massaprosentti(NaCl) = *m*(NaCl) / *m*(liuos) · 100 % (B 1168) | % | liuenneen massa / koko liuoksen (seoksen) massa (T r. 272–273) |
 | moolitilavuus | *V*_m | dm³/mol tai l/mol | aina olosuhde; ideaalikaasun arvo NTP:ssä (273,15 K, 101,325 kPa) on 22,41 dm³/mol. KE4 (NTP T r. 723–724, *n* = *V*/*V*_m T r. 624–626). IUPAC:n STP (100 kPa) on eri olosuhde (IUPAC) |
 
 - Perusyhtälöt: $n = \dfrac{N}{N_\mathrm{A}}$, $n = \dfrac{m}{M}$, $c = \dfrac{n}{V}$; kaasulle $n = V/V_\mathrm{m}$. (K, SI)
@@ -90,7 +90,7 @@ ei jätä väärää kuvaa; se pidetään. (Talo, sama kuin fysiikassa.)
 - Ohje sanoo: aine ja pitoisuus, vaara ja suojaus (T r. 164–174), vähintään suojalasit labratyössä, toiminta vahingossa (Talo) ja jätteen käsittely (`docs/KEMIA_PLAN.md`).
 - Opiskelija harjoittelee luotettavaa tietoa: LD50- ja ADI-arvot, varoitusmerkinnät, pitoisuus, annostus. (T r. 164–174)
 - Yksinkertaistettua mallia ei esitetä täydellisenä turvallisuusneuvona. (Talo)
-- Ehdotus (**AVOIN**, opettaja): kotitutkimuksessa vain elintarvikkeita ja talousvaakaa, ei kuumennusta eikä kemikaalien sekoittamista, mitään ei maisteta.
+- Kotitutkimuksessa ei kuumennusta eikä kemikaalien sekoittamista, mitään ei maisteta. KE1:ssä hyväksytyt kotitutkimukset (B 1168): luku 1 suljettujen pakkausten etikettien lukeminen, luku 5 hanaveden ja tislatun veden haihdutusjälki, luku 6 vesiliukoinen tussi ja vesi, luku 8 sokeriliuos ja talousvaaka. Muu kotitutkimus kysytään opettajalta, ja jokainen valmis ohje näytetään opettajalle ennen julkaisua.
 
 ## 8. Ladonta: mitä nykyinen järjestelmä osaa (tarkistettu 2026-12-28)
 
