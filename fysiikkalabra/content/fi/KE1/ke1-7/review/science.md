@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: dd836ce60bbba147
+CONTENT-HASH: 04bb5268b4af7225
 
 ## Blocking
 
 ## Polish
-- lesson.md:858 — (avoin edellisestä raportista) $N$ on laskettu pyöristetystä $13{,}877\,\text{mol}$:sta: $8{,}357 \cdot 10^{24}$; pyöristämättä $8{,}356 \cdot 10^{24}$ — korjaa "8{,}356", myös lesson-answers.py:n kommenttiin. Lopputulos $8{,}36 \cdot 10^{24}$ on oikein.
+- lesson.md:856–858 — näkyvä sijoitus 13,877 mol · 6,022 · 10^23 1/mol antaa laskimella 8,357 · 10^24, mutta rivillä on pyöristämättömästä ainemäärästä laskettu 8,356 · 10^24 — näytä välitulos muodossa 13,8766 mol (kahdella rivillä), jolloin rivit täsmäävät. Lopputulos 8,36 · 10^24 on oikein kummallakin tavalla.
 
 ## Checked
-- Delta edellisestä PASSista (9205cb178eedcb98): vain paketin diff arvioitu; muu luku on edellisen katselmoinnin varassa.
-- Jyvätehtävä: 1000 g / 2,5 g = 400 ja 400 · 100 = 40 000, oikein.
-- Pisteet hiukkasten mallina ja *Vertailu*-valinta: sisältö ennallaan.
-- "Hiukkaset lasketaan punnitsemalla": yhden hiukkasen massan ehto säilyy; vertaus pariin ja tusinaan oikein.
-- $n$:n ja $N$:n yhteys: sanamuoto oikein, kaava ennallaan.
-- Koe 1: alumiini vasemmalla ja rauta oikealla sopii kokeen kysymykseen ja vertailuun.
-- EI TARKISTETTU: vastaavatko uudet lauseet oikean vaa'an aineesta (koe 1 rauta, koe 2 ruokasuola) kokeiden alkutilan asetuksia; asetukset eivät ole paketissa, eikä tiedostoja avattu.
-- Ei uusia turvallisuusohjeita. **Kotitutkimuksen turvallisuusohje vaatii yhä opettajan hyväksynnän; en hyväksy sitä.**
-- Avoinna opettajalle: atomimassojen vertailu MAOLin taulukkoon (ei repossa).
+- Vain muutokset (sanadiff mainiin) arvioitu; muu luku on edellisten katselmointien varassa.
+- Esimerkki laskettu itse: 250 g / 18,016 g/mol = 13,87655 mol ja N = 8,35646 · 10^24, eli 8,356 · 10^24 on oikein. Moolimassaa 18,016 g/mol ei ole pyöristetty.
+- Virhekäsitys: 1 mol O2-molekyylejä vastaa 2 mol happiatomeja; NaCl on ioniyhdiste: oikein.
+- Yhteenveto: ainemäärä kertoo, kuinka monta moolia hiukkasia on; 1 mol on 6,022 · 10^23 hiukkasta: oikein.
+- inquiry.json:230: samalla ainemäärällä suurempi moolimassa merkitsee suurempaa massaa: oikein.
+- inquiry.json:325: 100 g vettä 5,55 mol ja 3,34 · 10^24; 85 g sakkaroosia 0,248 mol ja 1,50 · 10^23; massasuhde 1,18 ja lukumääräsuhde 22,4 (laskettu itse): täsmäävät.
+- Exit-kysymys: kysymys on yhä oikein ja koskee molempia aineita.
+- Otsikko "Moolimassan avulla massasta saadaan ainemäärä": oikein (n = m/M).
+- Avoinna opettajalle: kotitutkimuksen turvallisuusohje (tämä PASS ei hyväksy sitä) ja atomimassojen vertailu MAOLin taulukkoon.

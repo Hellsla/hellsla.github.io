@@ -1,17 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 80e1cc4a5e750abf
+VERDICT: PASS
+CONTENT-HASH: a01fb2cb8d2ee497
 
 ## Blocking
-- [Major] solutions.md ke1-7-L2-05 (7-13), Järkevyys, 390 and 1280 px — the molar mass renders as a display box in mid-sentence and the obligatory comma before "joten" is missing; "joten 12,5 g on noin 0,05 mol sitä. Viisinkertaisena se on ..." reads clumsily — new student-facing text with a language error — use: "Kidevedellisen kupari(II)sulfaatin moolimassa on noin $250\,\text{g/mol}$, joten näytteessä sitä on noin $0{,}05\,\text{mol}$. Vettä on viisinkertainen määrä eli noin $0{,}25\,\text{mol}$." (no "=", so it stays in the text).
+- none
 
 ## Polish
-- [Minor] solutions.md 7-4 (ke1-7-L1-04), Substitution, first block, 1280 px (open-exercises-1280-2) — still shows: the continuation rows "= ..." start left of the first row's equals sign (aligned in the second block; phone wraps fine) — align in the shared math layout.
+- none
 
 ## Checked
-- Delta. 7-4 alignment checked on this language at 1280 px.
-- Own element captures from preview (scratchpad) of 7-4 (L1-04), 7-13 (L2-05), 7-20 (L3-05): 390 px cards, every solution open; 7-4 and the end of 7-13 also at 1280 px.
-- L1-04 Kaava with n = m/M and Valmiste A/B labels in L3-05 render clearly, nothing clipped.
-- check_layout.py ke1-7 --width 390 rerun: OK in all three languages (the packet shows an older FAIL).
+- Delta (diff read). Own element captures at 390 px of 7-13 (L2-05), 7-18 (L3-03), 7-20 (L3-05), every solution open, from the built preview.
+- Earlier Major (L2-05 sense check) resolved: the exact molar mass is inline, the sentence is whole, the comma is in place; no overflow (page width 390).
+- L3-03 a) and b) are separate paragraphs; L3-05 product A and B labels head their own calculations; nothing clipped.
+- Other changed exercise text judged from the diff only.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
