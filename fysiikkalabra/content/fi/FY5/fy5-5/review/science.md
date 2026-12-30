@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 658fe20990412322
+CONTENT-HASH: 3910ebc7bc7fab05
 
 ## Blocking
 
 ## Polish
-- meta.json `goals` — lists "painovoima ja gravitaatiokentän voimakkuus" without the extension status that the course slot gives ("syventävänä (opettaja 2026-11-15)") — use the slot's wording.
 
 ## Checked
-- Scope: field strength is not among FY5's central contents (gravitaatiolaki ja planetaarinen liike), and the slot marks it as extension; the new paragraph in lesson.md says so correctly.
-- The paragraph names the right two subsections: *Gravitaatiokentän voimakkuus* and *Kenttä eri taivaankappaleilla*.
-- Its core statement (weight at the Earth's surface is the gravitational force on the body) agrees with the section's opening paragraph and the summary.
-- The unmarked derivation g = γM/R² from mg = γMm/R² stands before the marked part as free-fall acceleration; no conflict with the marks.
-- inquiry.json: the field-strength goal is in `deepen`, not in the core `learn` list; consistent with the marks.
-- Summary line: g = γM/r² as the acceleration of a freely falling body, unit m/s², is right.
-- The previous report's mismatch is resolved for the theory and summary: they now agree with `etsi-virhe` and kalvot.json:14, both "Syventävä".
-- Recomputed the marked table from its rounded data, and g at 300 km (8,93 m/s²): agree with the text within the rounding it states.
+- Delta review: only the added exit-ticket question (trampoline jumper and the Earth) was judged.
+- Recomputed: F = 70 kg · 9,81 m/s² = 686,7 N ≈ 0,69 kN; a = 686,7 N / 5,97 · 10²⁴ kg = 1,150 · 10⁻²² m/s² ≈ 1,2 · 10⁻²² m/s².
+- Newton's third law: equal and opposite forces on two bodies; the accelerations differ because the masses do. Right mechanism.
+- The jumper is in the air and air resistance is left out, so the acceleration 9,81 m/s² holds on the way up and down.
+- Agrees with the gravitation law's definition (equal, opposite forces); scope within FY5.
+- Hash the same at start and end.

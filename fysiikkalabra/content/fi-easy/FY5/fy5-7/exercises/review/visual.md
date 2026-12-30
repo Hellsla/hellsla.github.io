@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c8e54008eedd2746
+CONTENT-HASH: 316fcd84293cf65d
+SCOPE: delta added-exercise from c8e54008eedd2746 base 57fb159093e1
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions.md L1-08 — "Se ei myöskään kasva…" follows two plural "ne" sentences, so "Se" has no clear referent — write "Jaksonaika ei myöskään kasva sen takia, että värähdyksiä on enemmän."
-- [Minor] solutions.md L3-04 (card 7-20) — Sijoitus now uses a ratio of times that the Kaava block does not show — add $p = \left(\tfrac{t_\text{lepo}}{t_\text{rasitus}} - 1\right) \cdot 100\,\%$ as the last Kaava row.
+- none
 
 ## Checked
-- Delta review: source diff read; captures current for this hash.
-- contact-6 and contact-7 (level 1–3 solutions; cards 7-16 and 7-20 render cleanly, the new chain fits).
-- open-exercises-1280-7 (card 7-9 area, layout intact).
-- The changed L1-08 solution and choice feedback were not located in an opened capture; judged from the source (plain prose in the shared components).
+- Delta: added fy5-7-L3-06 (7-22) only: open-exercises-L3-1280-8 and -9, plus an own 360 px element screenshot with the solution open.
+- Text, maths and layout are clean, nothing overflows, and the set still reads as one. The wrong-answer feedback (hidden until answered) was judged from the packet text.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

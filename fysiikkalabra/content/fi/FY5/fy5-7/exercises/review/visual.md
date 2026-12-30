@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 212642d491800853
+CONTENT-HASH: a73658ac00fc3a19
+SCOPE: delta added-exercise from 212642d491800853 base 57fb159093e1
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] exercises.json mistake feedback (unchanged) — "Mitä laskutoimitus tarkoittaa yksiköinä?" is awkward — "Mitä yksikköä laskutoimituksesi tulos vastaa?"
-- [Minor] solutions.md 7-14 and 7-16 (unchanged) — the heading "Kuvaajan lukeminen" stands over values read from a table — "Taulukon lukeminen".
-- [Minor] solutions.md 7-20 — Sijoitus uses $p = \left(\dfrac{t_\text{lepo}}{t_\text{rasitus}} - 1\right) \cdot 100\,\%$, but Kaava stops at the frequency form — add this symbolic step to Kaava.
+- [Minor] solutions.md fy5-7-L3-06, Järkevyys — "joten se on yläpuolella": "se" can be read as the half period; "joten punnus on yläpuolella".
 
 ## Checked
-- Delta; standard captures current for this hash.
-- open-exercises L1 -1…-9, L2 -1…-7, L3 -1…-6: 7-16 task (quotes, "0,37 s:n"), 7-20 new substitution form; rows aligned, nothing clipped.
-- Core card with solutions open (own element screenshot from preview/): 7-3, 7-8 (new model-answer paragraph), 7-10, 7-11.
-- The new wrong-answer feedback on 7-8 (hidden until answered) judged from the diff.
+- Delta: added fy5-7-L3-06 (7-22) only: open-exercises-L3-1280-8 and -9, plus an own 360 px element screenshot with the solution open.
+- Text, maths and layout are clean, nothing overflows, and the set still reads as one. The wrong-answer feedback (hidden until answered) was judged from the packet text.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

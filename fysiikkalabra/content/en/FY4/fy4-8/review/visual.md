@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f531cf0cba2e0cc8
+CONTENT-HASH: 7f75af52749c0c43
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] sim.js (run with a resistive force) — the dashed $h_2$ line is now ink like the $h_1$ line and has no label, so only its height tells them apart — label it $h_2$.
-- [Minor] inquiry.json conclusion prompt — "what the mechanical energy turns into" reads as all of it — "what the lost mechanical energy turns into".
-- [Minor] theory, formula heading — renders as "the work–energy principle" with a lower-case start — capitalise the rendered heading.
+- none
 
 ## Checked
-- batch delta review: sim-390, sim-t25/50/100-390, sim-t50-1280; own 390 px runs with 200 N on both tracks; fig-1–4-390; fig-row-1280; theory-1280-1/2; stage-selita-390-1–3; stage-tutki-390-3; stage-tarkista-390-1/2.
+- Delta review: new exit-ticket item 3 only, with its answer opened, in fy4-8-open-exit-1280; the equations render, the decimal mark is right, nothing is clipped, the wording reads naturally.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
