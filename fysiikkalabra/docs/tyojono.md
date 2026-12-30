@@ -179,4 +179,4 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - PED-02, PED-09 ja PED-15 kuuluvat riville 115.
 
 ## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
-- 120.2 FY14:n ranskankieliset esitykset puuttuvat vielä (fr-bonjour, fr-cadarache, fr-cafe, fr-lire, fr-nombres); muut FY14- ja TSC-esitykset on tehty (B 1124, B 1131, B 1149, B 1150, B 1173–1175, B 1178, B 1179 ja B 1181). Kalvot ja termit opettajalle ennen julkaisua.
+- 120.2 FY14:n ranskankieliset esitykset (fr-bonjour, fr-cadarache, fr-cafe, fr-lire, fr-nombres) on hyväksytty (B 1203), #2249 odottaa yhdistämistä; muut FY14- ja TSC-esitykset on tehty (B 1124, B 1131, B 1149, B 1150, B 1173–1175, B 1178, B 1179 ja B 1181).
