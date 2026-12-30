@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: etäisyyden kymmenpotenssi",
-      "intro": "Testaa ennuste 2. Muuta liukusäätimellä etäisyyttä $d = 10^{n}\\,\\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina. Siirrä liukusäädintä, kunnes sen otsikossa oleva eksponentti on täsmälleen haluttu, esimerkiksi $n = 8{,}00$, ja paina *Kirjaa mittaus*. Tee samoin muilla kahdella arvolla. Katso, mitä taulukon luvuille tapahtuu, kun $n$ kasvaa yhdellä. Vertaa lopuksi rivin $n = 9$ etäisyyden lukuarvoa kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.",
+      "intro": "Testaa ennuste 2. Muuta liukusäätimellä etäisyyttä $d = 10^{n}\\,\\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina. Siirrä liukusäädintä, kunnes sen otsikossa oleva eksponentti on täsmälleen haluttu, esimerkiksi $n = 8{,}00$, ja paina *Kirjaa mittaus*. Tee samoin muilla kahdella arvolla. Katso, mitä taulukon luvuille tapahtuu, kun $n$ kasvaa yhdellä. Vertaa lopuksi, millaisilla lukuarvoilla rivin $n = 9$ etäisyys ilmoitetaan kilometreinä, AU:na ja valon kulkuaikana sekunteina.",
       "initial": {
         "n": 7
       },

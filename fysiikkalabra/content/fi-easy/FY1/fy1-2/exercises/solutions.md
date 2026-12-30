@@ -161,9 +161,9 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 
 **Itsearviointi b):** Vastauksessani
 
-- vertaan matkoja samassa yksikössä ($\text{AU}$)
-- saan osuudeksi noin $0{,}225\,\%$
-- totean, että väite on väärä, ja selitän, että suuri lukuarvo johtuu pienestä yksiköstä.
+- vertasin matkoja samassa yksikössä ($\text{AU}$)
+- sain osuudeksi noin $0{,}225\,\%$
+- totesin, että väite on väärä, ja selitin, että suuri lukuarvo johtuu pienestä yksiköstä.
 
 
 ## fy1-2-L3-02
@@ -180,9 +180,9 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 
 **Itsearviointi b):** Vastauksessani
 
-- lasken vierityksen keston tuloksesta $674{,}4$ ja saan noin $11\,\text{min}$
-- totean, että väite alle minuutista on väärä
-- perustelen, että yhdelle näytölle ei saa mahtumaan sekä Kuun kokoa että Neptunuksen etäisyyttä.
+- laskin vierityksen keston tuloksesta $674{,}4$ ja sain noin $11\,\text{min}$
+- totesin, että väite alle minuutista on väärä
+- perustelin, että yhdelle näytölle ei saa mahtumaan sekä Kuun kokoa että Neptunuksen etäisyyttä.
 
 
 ## fy1-2-L3-03
@@ -242,9 +242,9 @@ Luonnonvakio on sama kaikkialla ja aina. Se ei voi kulua, likaantua, vahingoittu
 
 **Itsearviointi a):** Vastauksessani
 
-- kerron, että vanha kilogramma oli yhden esineen massa ja uusi määritelmä perustuu Planckin vakioon
-- selitän, että kopioiden massat erkanivat eikä kukaan tiennyt, mikä kappale muuttui
-- perustelen, että luonnonvakio on sama kaikkialla ja aina eikä voi kulua tai kadota.
+- kerroin, että vanha kilogramma oli yhden esineen massa ja uusi määritelmä perustuu Planckin vakioon
+- selitin, että kopioiden massat erkanivat eikä kukaan tiennyt, mikä kappale muuttui
+- perustelin, että luonnonvakio on sama kaikkialla ja aina eikä voi kulua tai kadota.
 
 **Kaava:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta m}{m} \cdot 100\,\% \end{aligned}$$
 
@@ -273,9 +273,9 @@ $$\begin{aligned}
 
 **Itsearviointi b):** Vastauksessani
 
-- muunnan massat samaan yksikköön ennen jakolaskua: $1\,\text{mg} = 10^{-6}\,\text{kg}$
-- saan muutokseksi $0{,}0001\,\%$
-- vertaan sitä havaittuun eroon $2{,}5\cdot10^{-6}\,\%$ ja totean muutoksen $40$-kertaiseksi.
+- muunsin massat samaan yksikköön ennen jakolaskua: $1\,\text{mg} = 10^{-6}\,\text{kg}$
+- sain muutokseksi $0{,}0001\,\%$
+- vertasin sitä havaittuun eroon $2{,}5\cdot10^{-6}\,\%$ ja totesin muutoksen $40$-kertaiseksi.
 
 ## fy1-2-L2-09
 **Kysytty:** matkan $s$ suuruusluokka, jonka valo kulkee yhden prosessorin kellojakson aikana.

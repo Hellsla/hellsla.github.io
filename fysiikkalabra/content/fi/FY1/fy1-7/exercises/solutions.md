@@ -103,9 +103,9 @@
 
 **Itsearviointi:** Vastauksessani
 
-- sanon, että sama massa ja suurempi tiheys tarkoittavat pienempää ainetilavuutta, joten kuparin ainetilavuus on pienempi
-- päättelen, että samankokoisista kappaleista kuparikappaleen täytyy olla ontto
-- sanon, että alumiinikappale voi olla umpinainen, ja että jos molemmat ovat ontot, kuparikappaleen onkalo on suhteellisesti suurempi
+- sanoin, että sama massa ja suurempi tiheys tarkoittavat pienempää ainetilavuutta, joten kuparin ainetilavuus on pienempi
+- päättelin, että samankokoisista kappaleista kuparikappaleen täytyy olla ontto
+- sanoin, että alumiinikappale voi olla umpinainen, ja että jos molemmat ovat ontot, kuparikappaleen onkalo on suhteellisesti suurempi
 
 ## fy1-7-L3-02
 **Annettu:** alumiinia $V_1 = 100\,\text{cm}^3$, $\rho_1 = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ ja rautaa $V_2 = 50\,\text{cm}^3$, $\rho_2 = 7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$; tilavuudet lasketaan yhteen
@@ -121,9 +121,9 @@
 
 **Itsearviointi:** Vastauksessani
 
-- sanon, että tulos on liian suuri
-- perustelen, että alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan, joten keskitiheyden täytyy olla lähempänä alumiinin tiheyttä kuin raudan tiheyttä
-- sanon, että ilmakuplat kasvattavat tilavuutta mutta eivät massaa, joten keskitiheys pienenee
+- sanoin, että tulos on liian suuri
+- perustelin, että alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan, joten keskitiheyden täytyy olla lähempänä alumiinin tiheyttä kuin raudan tiheyttä
+- sanoin, että ilmakuplat kasvattavat tilavuutta mutta eivät massaa, joten keskitiheys pienenee
 
 ## fy1-7-L3-03
 **Annettu:** langan massa $m = 0{,}50\,\text{kg}$, halkaisija $d = 1{,}0\,\text{mm}$ eli säde $r = 0{,}50\,\text{mm}$; taulukosta $\rho = 8960\,\tfrac{\text{kg}}{\text{m}^3}$

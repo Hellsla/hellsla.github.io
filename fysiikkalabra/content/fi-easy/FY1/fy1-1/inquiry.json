@@ -486,23 +486,23 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Suuruusluokkien ero",
-      "prompt": "Kohteen $\\text{A}$ koon suuruusluokka on $10^{3}\\,\\text{m}$. Kohteen $\\text{B}$ koon suuruusluokka on $10^{8}\\,\\text{m}$. Kuinka moninkertainen kohteen $\\text{B}$ koko on kohteeseen $\\text{A}$ verrattuna suuruusluokan tarkkuudella?",
+      "prompt": "Kohteen $\\text{A}$ koon suuruusluokka on $10^{3}\\,\\text{m}$. Kohteen $\\text{B}$ koon suuruusluokka on $10^{8}\\,\\text{m}$. Kuinka monta kertaa niin suuri kohteen $\\text{B}$ koko on kuin kohteen $\\text{A}$ koko suuruusluokan tarkkuudella?",
       "choices": [
         {
-          "text": "Noin $5$-kertainen",
+          "text": "Noin $5$ kertaa niin suuri",
           "feedback": "Laskit suuruusluokkien eron $8-3 = 5$. Sitten luit sen kokojen suhteeksi. Ero 5 kertoo kymmenpotenssin askelten määrän. Jokainen askel on kymmenkertainen koko, joten suhde on $10^{5}$."
         },
         {
-          "text": "Noin $10^{5}$-kertainen eli satatuhatkertainen",
+          "text": "Noin $10^{5}$ eli satatuhatta kertaa niin suuri",
           "feedback": "Oikein. Suuruusluokkien välissä on $8-3 = 5$ askelta. Jokainen askel on kymmenkertainen koko: $10\\cdot10\\cdot10\\cdot10\\cdot10 = 10^{5}$.",
           "correct": true
         },
         {
-          "text": "Noin $10^{11}$-kertainen eli satamiljardikertainen",
+          "text": "Noin $10^{11}$ eli sata miljardia kertaa niin suuri",
           "feedback": "Laskit eksponentit yhteen: $3+8 = 11$. Kokojen suhde on jakolasku. Kymmenpotenssien jakolaskussa eksponentit vähennetään: $10^{8}/10^{3} = 10^{8-3}$."
         },
         {
-          "text": "Noin $8/3 \\approx 2{,}7$-kertainen eli lähes kolminkertainen",
+          "text": "Noin $8/3 \\approx 2{,}7$ eli lähes kolme kertaa niin suuri",
           "feedback": "Jaoit eksponentit keskenään. Koko on kymmenpotenssi, ei eksponentti. Suhde on $10^{8}/10^{3}$. Se on eksponenttien erotus ylhäällä, $10^{8-3} = 10^{5}$."
         }
       ]
@@ -512,7 +512,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Laskeminen",
-      "prompt": "Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$. Neutronitähden halkaisija on noin $2{,}4\\cdot10^{4}\\,\\text{m}$, vaikka neutronitähden massa on suurempi kuin Auringon. Kuinka moninkertainen Auringon halkaisija on neutronitähden halkaisijaan verrattuna?",
+      "prompt": "Auringon halkaisija on $1{,}39\\cdot10^{9}\\,\\text{m}$. Neutronitähden halkaisija on noin $2{,}4\\cdot10^{4}\\,\\text{m}$, vaikka neutronitähden massa on suurempi kuin Auringon. Kuinka monta kertaa niin suuri Auringon halkaisija on kuin neutronitähden halkaisija?",
       "answer": 57917,
       "unit": "kertaa",
       "tolerance": 0.02,
@@ -528,7 +528,7 @@
         },
         {
           "value": 1.7266187e-05,
-          "feedback": "Jaoit pienemmän koon suuremmalla. Kun kysytään, kuinka monta kertaa Aurinko on suurempi, Auringon halkaisija jaetaan neutronitähden halkaisijalla."
+          "feedback": "Jaoit pienemmän koon suuremmalla. Kun kysytään, kuinka monta kertaa niin suuri Auringon halkaisija on, Auringon halkaisija jaetaan neutronitähden halkaisijalla."
         }
       ],
       "solution": "**Annettu:** Auringon halkaisija $d_\\text{Aurinko} = 1{,}39\\cdot10^{9}\\,\\text{m}$ ja neutronitähden halkaisija $d_\\text{neutronitähti} = 2{,}4\\cdot10^{4}\\,\\text{m}$\n\n**Kysytty:** kokojen suhde $k$ (kuinka monta kertaa niin suuri Auringon halkaisija on kuin neutronitähden halkaisija)\n\n**Periaate:** Kysymys \"kuinka monta kertaa niin suuri\" on jakolasku: suurempi koko jaetaan pienemmällä.\n\n**Kaava:** $k = \\dfrac{d_\\text{Aurinko}}{d_\\text{neutronitähti}}$\n\n**Muunnokset:** Ei tarvita. Molemmat halkaisijat ovat metreinä, joten yksikkö supistuu ja $k$ on pelkkä luku.\n\n**Sijoitus:** $k = \\dfrac{1{,}39\\cdot10^{9}\\,\\text{m}}{2{,}4\\cdot10^{4}\\,\\text{m}} = 5{,}79\\ldots\\cdot10^{4}$\n\n**Vastaus:** noin $5{,}8\\cdot10^{4}$ eli $58\\,000$ kertaa; kaksi merkitsevää numeroa, koska neutronitähden halkaisija $2{,}4\\cdot10^{4}\\,\\text{m}$ on annettu kahdella.\n\n**Järkevyys:** Suuruusluokat ovat $10^{9}\\,\\text{m}$ ja $10^{4}\\,\\text{m}$. Niiden välissä on viisi kymmenpotenssin askelta, joten suhteen pitää olla noin $10^{5}$, ja $5{,}8\\cdot10^{4}$ on sitä lähellä. Neutronitähti on siis pienempi kuin moni kaupunki, vaikka sen massa on suurempi kuin Auringon: koko ei kerro kohteen tyyppiä eikä massaa."
