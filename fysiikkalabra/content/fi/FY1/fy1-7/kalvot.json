@@ -1,7 +1,7 @@
 {
   "title": "Tiheys",
   "slides": [
-    {"type": "title", "id": "otsikko", "title": "Tiheys: $m = \\rho V$", "eyebrow": "FY1 · luku 7", "fig": "kalvo/title", "keys": ["**Tiheys** $\\rho = m : V$", "**Yksiköt**", "Tilavuus **vedensiirtymällä**"], "notes": "Jos mahdollista, anna oppilaiden punnita käsissään kahta samankokoista kappaletta, jotka ovat eri ainetta."},
+    {"type": "title", "id": "otsikko", "title": "Tiheys: $m = \\rho V$", "eyebrow": "FY1 · luku 7", "fig": "kalvo/title", "keys": ["**Tiheys** $\\rho = m : V$", "**Yksiköt**", "Tilavuus **vedensiirtymällä**"], "notes": "Jos mahdollista, anna opiskelijoiden punnita käsissään kahta samankokoista kappaletta, jotka ovat eri ainetta."},
 
     {"type": "pohdi", "id": "herate", "title": "Mistä aineesta kuutio on tehty?", "cols": "c46", "left": [{"p": "Kolme samankokoista kuutiota tuntuu kädessä aivan eripainoisilta.", "f": false}, {"p": "Miten tuntemattoman kappaleen aineen voisi päätellä vaa'alla ja mittalasilla?"}], "right": [{"fig": "kalvo/cubes", "f": false}]},
 

@@ -24,7 +24,7 @@
       "type": "choice",
       "optional": true,
       "title": "Kertaa: keskiarvo",
-      "prompt": "Oppilas mittaa saman ajan kolmesti ja saa $2{,}0\\,\\text{s}$, $2{,}2\\,\\text{s}$ ja $1{,}8\\,\\text{s}$. Mikä on mittaustulosten keskiarvo?",
+      "prompt": "Opiskelija mittaa saman ajan kolmesti ja saa $2{,}0\\,\\text{s}$, $2{,}2\\,\\text{s}$ ja $1{,}8\\,\\text{s}$. Mikä on mittaustulosten keskiarvo?",
       "choices": [
         {
           "text": "$2{,}2\\,\\text{s}$",
@@ -189,7 +189,7 @@
       "type": "choice",
       "optional": true,
       "title": "Etsi virhe",
-      "prompt": "Oppilas suunnittelee kokeen, jossa auton nopeus on $0{,}60\\,\\text{m/s}$ ja ajan epävarmuus $0{,}2\\,\\text{s}$. Suhteellisen epävarmuuden raja on $5\\,\\%$. Hän laskee lyhimmän matkan:\n\n$$\\begin{aligned} s_\\text{min} &= \\frac{v\\,\\Delta t}{\\varepsilon_\\text{max}} \\\\ &= \\frac{0{,}60\\,\\text{m/s} \\cdot 0{,}2\\,\\text{s}}{5} \\\\ &= 0{,}024\\,\\text{m} \\end{aligned}$$\n\nMissä on virhe?",
+      "prompt": "Opiskelija suunnittelee kokeen, jossa auton nopeus on $0{,}60\\,\\text{m/s}$ ja ajan epävarmuus $0{,}2\\,\\text{s}$. Suhteellisen epävarmuuden raja on $5\\,\\%$. Hän laskee lyhimmän matkan:\n\n$$\\begin{aligned} s_\\text{min} &= \\frac{v\\,\\Delta t}{\\varepsilon_\\text{max}} \\\\ &= \\frac{0{,}60\\,\\text{m/s} \\cdot 0{,}2\\,\\text{s}}{5} \\\\ &= 0{,}024\\,\\text{m} \\end{aligned}$$\n\nMissä on virhe?",
       "choices": [
         {
           "text": "Prosenttia ei muutettu desimaaliluvuksi: $5\\,\\% = 0{,}050$.",
@@ -212,7 +212,7 @@
       "type": "numeric",
       "optional": true,
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Oppilaat mittaavat käsikellolla kävelyvauhtia, noin $1{,}4\\,\\text{m/s}$. Ajan epävarmuus on $0{,}3\\,\\text{s}$, ja suhteellisen epävarmuuden pitää olla enintään $3{,}0\\,\\%$. Kuinka pitkä on lyhin kelvollinen mittausmatka? Vastaa metreinä.",
+      "prompt": "Opiskelijat mittaavat käsikellolla kävelyvauhtia, noin $1{,}4\\,\\text{m/s}$. Ajan epävarmuus on $0{,}3\\,\\text{s}$, ja suhteellisen epävarmuuden pitää olla enintään $3{,}0\\,\\%$. Kuinka pitkä on lyhin kelvollinen mittausmatka? Vastaa metreinä.",
       "answer": 14,
       "unit": "m",
       "tolerance": 0.02,
@@ -317,7 +317,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Epävarmuuden laskeminen",
-      "prompt": "Oppilas mittaa kävelyajan viisi kertaa: $9{,}8\\,\\text{s}$, $10{,}2\\,\\text{s}$, $10{,}0\\,\\text{s}$, $9{,}9\\,\\text{s}$ ja $10{,}1\\,\\text{s}$. Tässä harjoituksessa epävarmuus arvioidaan yksinkertaisesti ja varovaisesti: se on puolet vaihteluvälistä. Mikä on tuloksen suhteellinen epävarmuus prosentteina, kun epävarmuutena käytetään tätä arviota?",
+      "prompt": "Opiskelija mittaa kävelyajan viisi kertaa: $9{,}8\\,\\text{s}$, $10{,}2\\,\\text{s}$, $10{,}0\\,\\text{s}$, $9{,}9\\,\\text{s}$ ja $10{,}1\\,\\text{s}$. Tässä harjoituksessa epävarmuus arvioidaan yksinkertaisesti ja varovaisesti: se on puolet vaihteluvälistä. Mikä on tuloksen suhteellinen epävarmuus prosentteina, kun epävarmuutena käytetään tätä arviota?",
       "answer": 2.0,
       "unit": "%",
       "tolerance": 0.02,
@@ -344,12 +344,12 @@
       "type": "explain",
       "optional": true,
       "title": "4. Selitä johtopäätös",
-      "prompt": "Oppilaan raportin johtopäätös on tämä: ”Hypoteesi todistettiin oikeaksi, koska mittaus antoi nopeuden $0{,}42\\,\\text{m/s}$ kuten ennustettiin.” Selitä, mikä väitteessä on liian vahvaa. Kerro myös, miten johtopäätös pitäisi muotoilla.",
+      "prompt": "Opiskelijan raportin johtopäätös on tämä: ”Hypoteesi todistettiin oikeaksi, koska mittaus antoi nopeuden $0{,}42\\,\\text{m/s}$ kuten ennustettiin.” Selitä, mikä väitteessä on liian vahvaa. Kerro myös, miten johtopäätös pitäisi muotoilla.",
       "criteria": [
-        "Sanon, että yksi koe ei todista hypoteesia, vaan antaa sille tukea tai kumoaa sen.",
-        "Mainitsen, että tulokseen kuuluu epävarmuus ja että johtopäätös on vain niin vahva kuin aineisto.",
-        "Muotoilen johtopäätöksen niin, että siinä on tulos epävarmuuksineen ja vastaus tutkimuskysymykseen.",
-        "Mainitsen, mitä vielä pitäisi tutkia tai mikä jäi epävarmaksi."
+        "Sanoin, että yksi koe ei todista hypoteesia, vaan antaa sille tukea tai kumoaa sen.",
+        "Mainitsin, että tulokseen kuuluu epävarmuus ja että johtopäätös on vain niin vahva kuin aineisto.",
+        "Muotoilin johtopäätöksen niin, että siinä on tulos epävarmuuksineen ja vastaus tutkimuskysymykseen.",
+        "Mainitsin, mitä vielä pitäisi tutkia tai mikä jäi epävarmaksi."
       ],
       "model": "Yksi koe ei voi todistaa hypoteesia oikeaksi. Se voi antaa hypoteesille tukea, jos tulos osuu ennusteeseen epävarmuuden rajoissa. Se voi myös kumota hypoteesin. Johtopäätöksessä pitää olla tulos epävarmuuksineen, esimerkiksi $v = 0{,}42\\,\\text{m/s} \\pm 0{,}02\\,\\text{m/s}$. Tulosta pitää myös verrata ennusteeseen: tulos sopii ennusteeseen, joten mittaus tukee hypoteesia. Lisäksi on kerrottava, millä ehdoilla tulos on saatu, esimerkiksi tietyllä autolla ja alustalla. On kerrottava myös, mitä jäi tutkimatta, kuten pidemmät matkat. Näin toinen voi arvioida, kuinka paljon johtopäätökseen voi luottaa."
     },

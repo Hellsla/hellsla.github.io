@@ -245,7 +245,7 @@
     {
       "id": "fy1-2-L2-06",
       "level": 2,
-      "text": "Oppilas punnitsi viisi saman lajikkeen omenaa ja kirjasi tulokset taulukkoon. Etsi taulukosta virhe ja korjaa se. Laske sen jälkeen omenan keskimassa kilogrammoina.",
+      "text": "Opiskelija punnitsi viisi saman lajikkeen omenaa ja kirjasi tulokset taulukkoon. Etsi taulukosta virhe ja korjaa se. Laske sen jälkeen omenan keskimassa kilogrammoina.",
       "kind": [
         "data",
         "error"
@@ -287,7 +287,7 @@
       "id": "fy1-2-L2-07",
       "level": 2,
       "core": true,
-      "text": "Vesihana täyttää ämpäriä tasaisella virtaamalla $q = 0{,}20\\,\\textsf{l}/\\text{s}$. Oppilas laskee, kauanko tyhjän $12\\,\\textsf{l}$:n ämpärin täyttäminen kestää.\n\nOppilaan ratkaisu on: ”Aika on virtaaman ja tilavuuden tulo, $t = qV = 0{,}20\\,\\textsf{l}/\\text{s}\\cdot12\\,\\textsf{l} = 2{,}4$.” Hän päättelee, että ämpäri täyttyy $2{,}4$ sekunnissa.\n\nTarkista oppilaan laskun yksiköt. Selitä, mistä yksikkötarkastelu paljastaa virheen. Laske sitten oikea aika minuutteina.",
+      "text": "Vesihana täyttää ämpäriä tasaisella virtaamalla $q = 0{,}20\\,\\textsf{l}/\\text{s}$. Opiskelija laskee, kauanko tyhjän $12\\,\\textsf{l}$:n ämpärin täyttäminen kestää.\n\nOpiskelijan ratkaisu on: ”Aika on virtaaman ja tilavuuden tulo, $t = qV = 0{,}20\\,\\textsf{l}/\\text{s}\\cdot12\\,\\textsf{l} = 2{,}4$.” Hän päättelee, että ämpäri täyttyy $2{,}4$ sekunnissa.\n\nTarkista opiskelijan laskun yksiköt. Selitä, mistä yksikkötarkastelu paljastaa virheen. Laske sitten oikea aika minuutteina.",
       "figure": "fy1-2/tap-bucket",
       "kind": [
         "error",
@@ -369,7 +369,7 @@
     {
       "id": "fy1-2-L3-01",
       "level": 3,
-      "text": "Valovuosi on matka, jonka valo kulkee tyhjiössä yhdessä vuodessa. Käytä arvoja $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$, $1\\,\\text{a} = 3{,}156\\cdot10^{7}\\,\\text{s}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$.\n\na) Kuinka monta astronomista yksikköä yksi valovuosi on?\n\nb) Oppilas väittää: ”Voyager 2 on jo $142\\,\\text{AU}$:n päässä Auringosta, eli se on lähes valovuoden päässä, koska luku $142$ on niin suuri.” Arvioi väite laskemalla, kuinka monta prosenttia valovuodesta $142\\,\\text{AU}$ on.\n\nVastauskenttään tulee kohdan a) tulos.",
+      "text": "Valovuosi on matka, jonka valo kulkee tyhjiössä yhdessä vuodessa. Käytä arvoja $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$, $1\\,\\text{a} = 3{,}156\\cdot10^{7}\\,\\text{s}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$.\n\na) Kuinka monta astronomista yksikköä yksi valovuosi on?\n\nb) Opiskelija väittää: ”Voyager 2 on jo $142\\,\\text{AU}$:n päässä Auringosta, eli se on lähes valovuoden päässä, koska luku $142$ on niin suuri.” Arvioi väite laskemalla, kuinka monta prosenttia valovuodesta $142\\,\\text{AU}$ on.\n\nVastauskenttään tulee kohdan a) tulos.",
       "answer": 63250,
       "unit": "AU",
       "tolerance": 0.02
@@ -377,7 +377,7 @@
     {
       "id": "fy1-2-L3-02",
       "level": 3,
-      "text": "Näytön leveys on tarkalleen $1920\\,\\text{px}$. Kuvassa Kuun halkaisija, $3474\\,\\text{km}$, on yksi kuvapiste. Auringosta Neptunukseen on $30{,}07\\,\\text{AU}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$.\n\na) Kuinka moninkertainen Auringon ja Neptunuksen välinen etäisyys olisi tässä mittakaavassa yhden näytön leveyteen verrattuna?\n\nb) Oppilas väittää, että jos näyttöä vieritetään yksi näytön leveys sekunnissa, Neptunuksen etäisyyden voi vierittää läpi alle minuutissa. Arvioi väite laskemalla vierittämiseen kuluva aika, ja perustele, sopiiko tällainen mittakaavakuva etäisyyksien katsomiseen yhdellä silmäyksellä.\n\nVastauskenttään tulee kohdan a) tulos.",
+      "text": "Näytön leveys on tarkalleen $1920\\,\\text{px}$. Kuvassa Kuun halkaisija, $3474\\,\\text{km}$, on yksi kuvapiste. Auringosta Neptunukseen on $30{,}07\\,\\text{AU}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$.\n\na) Kuinka moninkertainen Auringon ja Neptunuksen välinen etäisyys olisi tässä mittakaavassa yhden näytön leveyteen verrattuna?\n\nb) Opiskelija väittää, että jos näyttöä vieritetään yksi näytön leveys sekunnissa, Neptunuksen etäisyyden voi vierittää läpi alle minuutissa. Arvioi väite laskemalla vierittämiseen kuluva aika, ja perustele, sopiiko tällainen mittakaavakuva etäisyyksien katsomiseen yhdellä silmäyksellä.\n\nVastauskenttään tulee kohdan a) tulos.",
       "answer": 674.4,
       "unit": "",
       "tolerance": 0.02,

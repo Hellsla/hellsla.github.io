@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Kärryn paikka mitataan radalta joka sekunti. Tulokset piirretään kuvaajaan. Pisteet asettuvat suunnilleen suoralle, mutta mikään suora ei kulje niistä kaikkien kautta. Kaksi oppilasta piirtää eri suorat. Kumpikin väittää, että hänen suoransa kertoo kärryn vauhdin.",
+      "text": "Kärryn paikka mitataan radalta joka sekunti. Tulokset piirretään kuvaajaan. Pisteet asettuvat suunnilleen suoralle, mutta mikään suora ei kulje niistä kaikkien kautta. Kaksi opiskelijaa piirtää eri suorat. Kumpikin väittää, että hänen suoransa kertoo kärryn vauhdin.",
       "question": "Miten päätetään, mikä suora kuvaa mittauksia parhaiten? Mitä suoran kulmakerroin kertoo?"
     },
     {
@@ -272,7 +272,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi esimerkkiaineiston lukemiin. Palaa sitten alun kysymykseen: miten päätetään, mikä suora kuvaa mittauksia parhaiten, ja mitä sen kulmakerroin kertoo? Kerro myös, miksi eri oppilaiden suorat voivat olla hieman erilaiset.",
+      "prompt": "Vertaa ennusteitasi esimerkkiaineiston lukemiin. Palaa sitten alun kysymykseen: miten päätetään, mikä suora kuvaa mittauksia parhaiten, ja mitä sen kulmakerroin kertoo? Kerro myös, miksi eri opiskelijoiden suorat voivat olla hieman erilaiset.",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -458,10 +458,10 @@
       "title": "4. Selitä",
       "prompt": "Selitä, miksi mittauspisteitä ei yhdistetä murtoviivaksi. Selitä myös, miksi suoran kulmakerroin lasketaan kahdesta suoran pisteestä, jotka ovat kaukana toisistaan, eikä kahdesta mittauspisteestä.",
       "criteria": [
-        "Sanon, että jokaisessa mittauksessa on satunnaisvirhe, jonka murtoviiva toistaisi.",
-        "Sanon, että sovitettu suora kuvaa yleistä riippuvuutta ja kulkee pisteiden joukon keskeltä.",
-        "Perustelen, että kaukana toisistaan olevilla pisteillä $\\Delta y$ on suuri verrattuna lukemavirheeseen. Siksi kulmakertoimen epävarmuus on pieni.",
-        "Sanon, että pisteet luetaan sovitetulta suoralta eikä yksittäisistä mittauspisteistä."
+        "Sanoin, että jokaisessa mittauksessa on satunnaisvirhe, jonka murtoviiva toistaisi.",
+        "Sanoin, että sovitettu suora kuvaa yleistä riippuvuutta ja kulkee pisteiden joukon keskeltä.",
+        "Perustelin, että kaukana toisistaan olevilla pisteillä $\\Delta y$ on suuri verrattuna lukemavirheeseen. Siksi kulmakertoimen epävarmuus on pieni.",
+        "Sanoin, että pisteet luetaan sovitetulta suoralta eikä yksittäisistä mittauspisteistä."
       ],
       "model": "Jokaisessa mittauksessa on satunnaisvirhe, joten pisteet hajaantuvat mallin ympärille. Murtoviiva yhdistäisi myös nämä virheet. Se antaisi jyrkästi vaihtelevan, epäuskottavan riippuvuuden. Sovitettu suora kulkee pisteiden joukon keskeltä ja kuvaa ilmiön yleistä riippuvuutta. Kulmakerroin $k = \\Delta y : \\Delta x$ lasketaan suoran kahdesta pisteestä, koska suoralla virheet on jo tasattu. Pisteet valitaan kaukana toisistaan. Silloin $\\Delta y$ on suuri verrattuna lukemavirheeseen, ja kulmakertoimen suhteellinen epävarmuus pienenee. Esimerkiksi $\\Delta x$:n kymmenkertaistaminen pienentää suhteellisen epävarmuuden kymmenesosaan.",
       "optional": true

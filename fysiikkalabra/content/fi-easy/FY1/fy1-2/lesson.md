@@ -220,7 +220,7 @@ Tässä $t$ on valon kulkuaika, $s$ valon kulkema matka ja $$\begin{aligned} c &
   <foreignObject x="35" y="341.5" width="530" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{valon kulkuaika } t = 499\,\text{s} = 8{,}32\,\text{min}$</div></foreignObject>
 </svg>
 
-### Yksikkö kertoo kaavan oikeellisuuden
+### Yksikkö kertoo, voiko kaava olla oikein
 Yksiköt kerrotaan ja jaetaan samalla tavalla kuin luvut. Siksi yksiköistä näkee, voiko kaava olla oikein. Kaavassa $s = ct$ oikean puolen yksikkö on $\text{m/s}\cdot\text{s} = \text{m}$. Se on pituuden yksikkö, ja vasemmalla puolella on matka $s$. Yksiköt täsmäävät. Jos ajan laskisi kaavalla $t = cs$, yksiköksi tulisi $\text{m/s}\cdot\text{m} = \text{m}^2/\text{s}$. Se ei ole ajan yksikkö, joten kaava on väärä.
 
 Yksikkötarkastelu ei todista kaavaa oikeaksi, koska kerroin, esimerkiksi $2$ tai $\pi$, ei näy yksiköistä. Se paljastaa kuitenkin monta virhettä ennen laskemista.

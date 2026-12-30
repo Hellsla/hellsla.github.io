@@ -256,7 +256,7 @@
           },
           {
             "value": 4.4e+26,
-            "feedback": "Laskit keskiarvon metreinä ilmoitetuista koista, mikä antaa suunnilleen maailmankaikkeuden koon puolikkaan. Suuruusluokilla keskikohta lasketaan eksponenttien keskiarvona."
+            "feedback": "Laskit keskiarvon suoraan metreinä ilmoitetuista luvuista, mikä antaa suunnilleen puolet maailmankaikkeuden koosta. Suuruusluokilla keskikohta lasketaan eksponenttien keskiarvona."
           }
         ],
         "solution": "**Annettu:** taulukosta Planckin pituuden rivillä $n_\\text{min} = -35$ ja maailmankaikkeuden rivillä $n_\\text{max} = 27$\n\n**Kysytty:** puolivälin eksponentti $n_\\text{keski}$\n\n**Periaate:** Koot ovat monessa eri kymmenpotenssissa, joten \"puolivälissä\" tarkoittaa yhtä monta suuruusluokkaa kummastakin päästä. Se on eksponenttien keskiarvo, ei kokojen keskiarvo metreinä.\n\n**Kaava:** $n_\\text{keski} = \\dfrac{n_\\text{min} + n_\\text{max}}{2}$\n\n**Muunnokset:** Ei tarvita: eksponentit ovat yksiköttömiä lukuja.\n\n**Sijoitus:** $n_\\text{keski} = \\dfrac{-35 + 27}{2} = \\dfrac{-8}{2} = -4$\n\n**Vastaus:** $-4$ eli koko noin $10^{-4}\\,\\text{m}$; tässä kokonaisluku, koska $(-35+27)/2=-4$. Kun zoomaat tähän, simulaation lähin kohde on hius, jonka $n = -4$: laskettu puoliväli ja simulaation kohde täsmäävät.\n\n**Järkevyys:** Keskikohdasta on Planckin pituuteen $-4 - (-35) = 31$ suuruusluokkaa ja maailmankaikkeuteen $27 - (-4) = 31$ suuruusluokkaa, joten väli on symmetrinen. Koko $10^{-4}\\,\\text{m}$ on kymmenesosamillimetri, noin hiuksen paksuus."
@@ -268,7 +268,7 @@
       "stage": "tutki",
       "type": "interpret",
       "title": "Miten koot on saatu selville?",
-      "text": "Yhtäkään simulaation kokoa ei ole saatu pelkästään mittanauhalla. Jokainen koko on päätelty mittauksista ja mallista, ja menetelmä vaihtelee mittakaavan mukaan.\n\n- **Protoni**, $1{,}7\\cdot10^{-15}\\,\\text{m}$: elektronien sironta protoneista ja atomien energiatasojen mittaus.\n- **Virus**, $1{,}0\\cdot10^{-7}\\,\\text{m}$: elektronimikroskooppi.\n- **Maa**, $1{,}27\\cdot10^{7}\\,\\text{m}$: geodeettiset mittaukset ja satelliitit.\n- **Maan radan säde (1 AU)**, $1{,}5\\cdot10^{11}\\,\\text{m}$: tutkamittaus planeetoista ja luotaimista.\n- **Lähin tähti**, $4{,}0\\cdot10^{16}\\,\\text{m}$: tähden näennäinen siirtyminen, kun Maa kiertää Aurinkoa (paralaksi).\n- **Havaittava maailmankaikkeus**, $8{,}8\\cdot10^{26}\\,\\text{m}$: galaksien havainnot ja laajenemisen malli.",
+      "text": "Simulaation kokoja ei voi mitata yhdellä mittanauhalla. Jokainen koko on päätelty mittauksista ja mallista, ja menetelmä vaihtelee mittakaavan mukaan.\n\n- **Protoni**, $1{,}7\\cdot10^{-15}\\,\\text{m}$: elektronien sironta protoneista ja atomien energiatasojen mittaus.\n- **Virus**, $1{,}0\\cdot10^{-7}\\,\\text{m}$: elektronimikroskooppi.\n- **Maa**, $1{,}27\\cdot10^{7}\\,\\text{m}$: geodeettiset mittaukset ja satelliitit.\n- **Maan radan säde (1 AU)**, $1{,}5\\cdot10^{11}\\,\\text{m}$: tutkamittaus planeetoista ja luotaimista.\n- **Lähin tähti**, $4{,}0\\cdot10^{16}\\,\\text{m}$: tähden näennäinen siirtyminen, kun Maa kiertää Aurinkoa (paralaksi).\n- **Havaittava maailmankaikkeus**, $8{,}8\\cdot10^{26}\\,\\text{m}$: galaksien havainnot ja laajenemisen malli.",
       "question": {
         "type": "choice",
         "prompt": "Protonia ei voi nähdä edes tehokkaalla mikroskoopilla. Mistä sen koko siis tiedetään?",
@@ -423,7 +423,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Valinnainen: Maan koko mitataan",
-      "prompt": "Kaksi mittaajaa seisoo samalla pohjois–etelä-suoralla $8{,}0\\cdot10^{2}\\,\\text{km}$:n päässä toisistaan. Keskipäivällä Aurinko on toisen mittaajan kohdalla suoraan pään päällä, mutta toisen mittaajan pystysuora tikku heittää varjon, josta päätellään, että auringonsäteet ovat $7{,}2^\\circ$:n kulmassa tikkuun nähden. Aurinko on niin kaukana, että sen säteet ovat yhdensuuntaiset, joten kulma $7{,}2^\\circ$ on myös mittaajien välistä kaarta vastaava keskuskulma Maan keskipisteessä. Maa on pallo. Mikä on Maan halkaisija? Vastaa kilometreinä.",
+      "prompt": "Kaksi mittaajaa seisoo samalla pohjois–etelä-suoralla $8{,}0\\cdot10^{2}\\,\\text{km}$:n päässä toisistaan. Keskipäivällä Aurinko on ensimmäisen mittaajan kohdalla suoraan pään päällä, mutta toisen mittaajan pystysuora tikku heittää varjon, josta päätellään, että auringonsäteet ovat $7{,}2^\\circ$:n kulmassa tikkuun nähden. Aurinko on niin kaukana, että sen säteet ovat yhdensuuntaiset, joten kulma $7{,}2^\\circ$ on myös mittaajien välistä kaarta vastaava keskuskulma Maan keskipisteessä. Maa on pallo. Mikä on Maan halkaisija? Vastaa kilometreinä.",
       "answer": 12732,
       "unit": "km",
       "tolerance": 0.03,
@@ -486,23 +486,23 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Suuruusluokkien ero",
-      "prompt": "Kohteen $\\text{A}$ koon suuruusluokka on $10^{3}\\,\\text{m}$ ja kohteen $\\text{B}$ koon suuruusluokka $10^{8}\\,\\text{m}$. Kuinka monta kertaa suurempi $\\text{B}$ on suuruusluokan tarkkuudella?",
+      "prompt": "Kohteen $\\text{A}$ koon suuruusluokka on $10^{3}\\,\\text{m}$ ja kohteen $\\text{B}$ koon suuruusluokka $10^{8}\\,\\text{m}$. Kuinka moninkertainen kohteen $\\text{B}$ koko on kohteeseen $\\text{A}$ verrattuna suuruusluokan tarkkuudella?",
       "choices": [
         {
-          "text": "Noin $5$ kertaa suurempi",
+          "text": "Noin $5$-kertainen",
           "feedback": "Laskit suuruusluokkien eron $8-3 = 5$ ja luit sen kokojen suhteeksi. Ero 5 kertoo kymmenpotenssin askelten määrän, ja jokainen askel kymmenkertaistaa koon, joten suhde on $10^{5}$."
         },
         {
-          "text": "Noin $10^{5}$ eli satatuhatta kertaa suurempi",
+          "text": "Noin $10^{5}$-kertainen eli satatuhatkertainen",
           "feedback": "Oikein. Suuruusluokkien välissä on $8-3 = 5$ askelta, ja jokainen askel kymmenkertaistaa koon: $10\\cdot10\\cdot10\\cdot10\\cdot10 = 10^{5}$.",
           "correct": true
         },
         {
-          "text": "Noin $10^{11}$ eli sata miljardia kertaa suurempi",
+          "text": "Noin $10^{11}$-kertainen eli satamiljardikertainen",
           "feedback": "Laskit eksponentit yhteen: $3+8 = 11$. Kokojen suhde on jakolasku, ja kymmenpotenssien jakolaskussa eksponentit vähennetään: $10^{8}/10^{3} = 10^{8-3}$."
         },
         {
-          "text": "Noin $8/3 \\approx 2{,}7$ eli lähes kolme kertaa suurempi",
+          "text": "Noin $8/3 \\approx 2{,}7$-kertainen eli lähes kolminkertainen",
           "feedback": "Jaoit eksponentit keskenään. Koko on kymmenpotenssi, ei eksponentti: suhde on $10^{8}/10^{3}$, ja sen eksponentti on eksponenttien erotus: $10^{8-3} = 10^{5}$."
         }
       ]
@@ -540,10 +540,10 @@
       "title": "4. Selitä",
       "prompt": "Selitä omin sanoin, mitä suuruusluokkien ero kertoo kahden kohteen koosta ja miksi simulaatio ei voi näyttää esimerkiksi Linnunrataa ja atomia samassa kuvassa oikeassa kokosuhteessa. Käytä sanoja malli, kymmenpotenssi ja suuruusluokka.",
       "criteria": [
-        "Sanon, että suuruusluokkien ero on kymmenpotenssin askelten määrä ja että jokainen askel on kymmenkertainen koko.",
-        "Sanon, että ero 5 tarkoittaa satatuhatkertaista eroa eikä viisinkertaista.",
-        "Perustelen laskemalla, että Linnunrata ($10^{21}\\,\\text{m}$) ja atomi ($10^{-10}\\,\\text{m}$) eroavat noin 31 suuruusluokkaa, joten kuvaan ei mahdu molempia.",
-        "Sanon, että simulaatio on malli, joka näyttää yhden mittakaavan kerrallaan ja jonka koot ovat pyöristettyjä."
+        "Sanoin, että suuruusluokkien ero on kymmenpotenssin askelten määrä ja että jokainen askel on kymmenkertainen koko.",
+        "Sanoin, että ero 5 tarkoittaa satatuhatkertaista eroa eikä viisinkertaista.",
+        "Perustelin laskemalla, että Linnunrata ($10^{21}\\,\\text{m}$) ja atomi ($10^{-10}\\,\\text{m}$) eroavat noin 31 suuruusluokkaa, joten kuvaan ei mahdu molempia.",
+        "Sanoin, että simulaatio on malli, joka näyttää yhden mittakaavan kerrallaan ja jonka koot ovat pyöristettyjä."
       ],
       "model": "Suuruusluokkien ero kertoo, montako kymmenpotenssin askelta kohteiden kokojen välillä on, ja jokainen askel kymmenkertaistaa koon. Jos ero on viisi, suurempi kohde on noin $10^{5}$ eli satatuhatta kertaa niin suuri kuin pienempi. Linnunrata on suuruusluokkaa $10^{21}\\,\\text{m}$ ja vetyatomi $10^{-10}\\,\\text{m}$, joten ero on $21 - (-10) = 31$ suuruusluokkaa. Jos Linnunrata täyttää kuvan, atomin koko olisi murto-osa pikselistä, ja päinvastoin. Siksi simulaatio on malli, joka piirtää kohteet oikeassa kokosuhteessa vain yhdelle mittakaavalle kerrallaan. Mallin koot ovat pyöristettyjä arvoja, ja niiden tarkkuus vaihtelee.",
       "optional": true

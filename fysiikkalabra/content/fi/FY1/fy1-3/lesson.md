@@ -1,6 +1,6 @@
 # Mittaaminen ja mittauksen luotettavuus
 
-> **Miksi** kymmenen oppilasta saa samasta kuulan vierimisajasta kymmenen eri tulosta, vaikka kaikki käyttävät samaa kelloa?
+> **Miksi** kymmenen opiskelijaa saa samasta kuulan vierimisajasta kymmenen eri tulosta, vaikka kaikilla on samanlainen kello?
 
 <svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: luokan pöydällä kalteva alumiinikouru, jonka alapäähän teräskuula on juuri vierinyt. Etualalla kymmenen kättä pitää sekuntikelloja; niiden viisarit ovat hieman eri kohdissa, vaikka ne mittasivat samaa vierimistä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -100,12 +100,12 @@ Ei poista. Systemaattinen virhe siirtää jokaista tulosta samaan suuntaan, jote
 ```
 
 ### Toistettavuus ja oikeellisuus
-Mittauksen luotettavuutta kuvataan kahdella asialla. **Toistettavuus** kertoo, kuinka lähelle toisiaan toistetut mittaukset osuvat, ja sitä heikentää satunnaisvirhe. **Oikeellisuus** kertoo, kuinka lähellä keskiarvo on oikeaa arvoa, ja sitä heikentää systemaattinen virhe. Mittaus voi olla toistettava mutta ei oikea, kuten kuvan alempi sarja. Luotettavassa mittauksessa on molemmat.
+Mittauksen luotettavuutta kuvataan kahdella asialla. **Toistettavuus** kertoo, kuinka lähelle toisiaan toistetut mittaukset osuvat, ja sitä heikentää satunnaisvirhe. **Oikeellisuus** kertoo, kuinka lähellä keskiarvo on oikeaa arvoa, ja sitä heikentää systemaattinen virhe. Mittauksen toistettavuus voi olla hyvä, vaikka oikeellisuus on huono, kuten kuvan alempi sarja. Luotettavassa mittauksessa on molemmat.
 
 ```pysahdy
-Mittaussarjan tulokset ovat tiiviisti ryhmässä, mutta niiden keskiarvo on kaukana oikeasta arvosta. Onko mittaus toistettava ja onko se oikea?
+Mittaussarjan tulokset ovat tiiviisti ryhmässä, mutta niiden keskiarvo on kaukana oikeasta arvosta. Onko mittauksen toistettavuus hyvä? Entä oikeellisuus?
 ---
-Mittaus on toistettava, koska tulokset osuvat lähelle toisiaan. Se ei ole oikea, koska keskiarvo on kaukana oikeasta arvosta. Syynä on systemaattinen virhe.
+Toistettavuus on hyvä, koska tulokset osuvat lähelle toisiaan. Oikeellisuus on huono, koska keskiarvo on kaukana oikeasta arvosta. Syynä on systemaattinen virhe.
 ```
 
 <figure class="unit-photo"><img src="pics/fy1/ligo-hanford.webp" alt="Aavikkomaisema, jonka keskellä pitkä betoniputki johtaa suurelle sinivalkoiselle rakennukselle. Oikealla toinen pitkä matala putki jatkuu horisonttiin."><figcaption>LIGO-gravitaatioaaltoilmaisin Hanfordissa Yhdysvalloissa. Sen kilometrien pituiset mittausvarret havaitsevat pituuden muutoksia, jotka ovat paljon atomiytimen kokoa pienempiä.</figcaption></figure>
@@ -163,7 +163,7 @@ Virhearvio on vaihteluvälin puolikas: $\Delta t = \frac{4{,}6\,\text{s} - 4{,}2
 Vaihteluvälin puolikas on yksinkertainen arvio tulosten hajonnasta, ei yleispätevä tapa määrittää mittausepävarmuutta. Se ei paljasta systemaattista virhettä, joka siirtää kaikkia tuloksia samaan suuntaan. Jos kaikki tulokset ovat samat, hajontaa ei näy, mutta epävarmuus ei silti ole nolla: silloin arvioidaan lukeman epävarmuus, kuten kohdassa *Lukeman epävarmuus* neuvotaan.
 
 ### Kahden tuloksen vertaaminen
-Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Jos välit $x_1 \pm \Delta x_1$ ja $x_2 \pm \Delta x_2$ menevät päällekkäin, mittaukset eivät osoita eroa: tulokset sopivat yhteen. Jos välit eivät mene päällekkäin, ero näyttää suuremmalta kuin epävarmuusarviot selittävät. Tämä on yksinkertainen tarkistus eikä tilastollinen testi, joten se antaa vihjeen erosta mutta ei todista sitä. Esimerkiksi $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ ja $3{,}35\,\text{s} \pm 0{,}10\,\text{s}$ sopivat yhteen, koska välit $3{,}06$–$3{,}30\,\text{s}$ ja $3{,}25$–$3{,}45\,\text{s}$ menevät osittain päällekkäin.
+Kahta mittaustulosta verrataan niiden epävarmuusvälien avulla. Jos välit $x_1 \pm \Delta x_1$ ja $x_2 \pm \Delta x_2$ menevät päällekkäin, mittaukset eivät osoita eroa: tulokset sopivat yhteen. Jos välit eivät mene päällekkäin, ero näyttää suuremmalta kuin epävarmuusarviot selittävät. Tämä on yksinkertainen tarkistus eikä tilastollinen testi, joten se antaa vihjeen erosta mutta ei todista sitä. Esimerkiksi $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ ja $3{,}35\,\text{s} \pm 0{,}10\,\text{s}$ sopivat yhteen, koska välit $3{,}06$–$3{,}30\,\text{s}$ ja $3{,}25$–$3{,}45\,\text{s}$ menevät osittain päällekkäin.
 
 <svg data-fig="compare-intervals" data-style="house" viewBox="0 0 600 370" role="img" aria-label="Kaavakuva mittakaavassa: kaksi paria vaakasuoria epävarmuusjanoja samalla aika-akselilla 3,0 sekunnista 3,5 sekuntiin. Ylemmät janat 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s menevät osittain päällekkäin, joten tulokset sopivat yhteen. Alempien janojen väliin jää rako, joten ero on suurempi kuin epävarmuusarviot selittävät." style="max-width:100%;font-size:24px">
   <foreignObject x="14" y="7.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{sopivat yhteen}$</div></foreignObject>
@@ -244,7 +244,7 @@ x = x_\text{lukema} - \Delta x_\text{sys}
 </svg>
 
 ## Esimerkki
-Oppilas mittaa kuulan vierimisajan rampilla käsikellolla kuusi kertaa ja saa tulokset $3{,}12\,\text{s}$, $3{,}25\,\text{s}$, $3{,}07\,\text{s}$, $3{,}31\,\text{s}$, $3{,}19\,\text{s}$ ja $3{,}15\,\text{s}$. Mikä on mittaustulos virhearvion kanssa ja kuinka suuri on suhteellinen epävarmuus?
+Opiskelija mittaa kuulan vierimisajan rampilla käsikellolla kuusi kertaa ja saa tulokset $3{,}12\,\text{s}$, $3{,}25\,\text{s}$, $3{,}07\,\text{s}$, $3{,}31\,\text{s}$, $3{,}19\,\text{s}$ ja $3{,}15\,\text{s}$. Mikä on mittaustulos virhearvion kanssa ja kuinka suuri on suhteellinen epävarmuus?
 
 <!-- vaihe -->
 
@@ -333,6 +333,6 @@ Moni ajattelee, että tarkka laite tai suuri toistojen määrä takaa oikean tul
 - Karkea virhe on yksittäinen erehdys, kuten väärin luettu tai kirjattu lukema. Se näkyy usein selvästi muista poikkeavana tuloksena, joka tarkistetaan; tulos jätetään pois vain, jos virheen syy löytyy, ja syy kirjataan.
 - Satunnaisvirhe vaihtelee mittauksesta toiseen ja näkyy hajontana. Keskiarvossa $\bar{x}$ satunnaisvirheen vaikutus vaimenee, vaikka yksittäisten tulosten hajonta ei pienene. Tällä kurssilla hajontaa arvioidaan likimääräisesti vaihteluvälin puolikkaalla $\Delta x$, joka on keskiarvolle varovainen epävarmuusarvio.
 - Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan, eikä toistaminen poista sitä. Se huomataan vertailuarvolla ja korjataan; jos virhe on kaikilla lukemilla sama, $x = x_\text{lukema} - \Delta x_\text{sys}$.
-- Toistettavuus kertoo satunnaisvirheestä ja oikeellisuus systemaattisesta virheestä. Luotettava mittaus on sekä toistettava että oikea.
+- Toistettavuus kertoo satunnaisvirheestä ja oikeellisuus systemaattisesta virheestä. Luotettavassa mittauksessa sekä toistettavuus että oikeellisuus on hyvä.
 - Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$ yksikköineen. Virhearvio pyöristetään yhteen merkitsevään numeroon (kahteen, jos ensimmäinen numero on 1), ja tulos samaan desimaaliin.
-- Kahta mittaustulosta verrataan niiden epävarmuusväleillä: jos välit menevät päällekkäin, mittaukset eivät osoita eroa. Tarkistus on karkea, ei tilastollinen testi.
+- Kahta mittaustulosta verrataan niiden epävarmuusvälien avulla: jos välit menevät päällekkäin, mittaukset eivät osoita eroa. Tarkistus on karkea, ei tilastollinen testi.

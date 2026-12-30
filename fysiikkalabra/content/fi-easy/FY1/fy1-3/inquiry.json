@@ -4,7 +4,7 @@
   "learn": [
     "erottamaan karkean virheen, satunnaisvirheen ja systemaattisen virheen toisistaan ja tunnistamaan, mistä ne syntyvät.",
     "laskemaan keskiarvon ja arvioimaan tulosten hajontaa vaihteluvälin puolikkaalla.",
-    "korjaamaan systemaattisen virheen ja arvioimaan, onko mittaus toistettava ja oikea."
+    "korjaamaan systemaattisen virheen ja arvioimaan mittauksen toistettavuutta ja oikeellisuutta."
   ],
   "prior": [
     "Mittaustulos ilmoitetaan lukuarvona ja yksikkönä. Merkitsevät numerot kertovat tuloksen tarkkuudesta (luku *Suureet, yksiköt ja SI-järjestelmä*)"
@@ -300,7 +300,7 @@
       "type": "interpret",
       "source": "simulated",
       "title": "Aineisto: lämpömittari jäävedessä",
-      "text": "Oppilas tarkistaa lämpömittarin. Hän upottaa sen sulavan jään ja veden seokseen, jonka lämpötila on $0\\,{}^\\circ\\text{C}$. Hän lukee mittaria kahdeksan kertaa (esimerkkiaineisto, ei oikea koe).\n\n| Lukukerta | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|\n| Lukema (${}^\\circ\\text{C}$) | 1,4 | 1,6 | 1,5 | 1,5 | 1,6 | 1,4 | 1,5 | 1,5 |\n\nLukemien keskiarvo on $1{,}5\\,{}^\\circ\\text{C}$ ja vaihteluvälin puolikas $0{,}1\\,{}^\\circ\\text{C}$.",
+      "text": "Opiskelija tarkistaa lämpömittarin. Hän upottaa sen sulavan jään ja veden seokseen, jonka lämpötila on $0\\,{}^\\circ\\text{C}$. Hän lukee mittaria kahdeksan kertaa (esimerkkiaineisto, ei oikea koe).\n\n| Lukukerta | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|\n| Lukema (${}^\\circ\\text{C}$) | 1,4 | 1,6 | 1,5 | 1,5 | 1,6 | 1,4 | 1,5 | 1,5 |\n\nLukemien keskiarvo on $1{,}5\\,{}^\\circ\\text{C}$ ja vaihteluvälin puolikas $0{,}1\\,{}^\\circ\\text{C}$.",
       "question": {
         "type": "choice",
         "prompt": "Mitä virhettä aineisto osoittaa?",
@@ -336,10 +336,10 @@
       ],
       "prompt": "Kirjoita kokeiden 1 ja 2 sekä lämpömittariaineiston perusteella: mitä keskiarvon ottaminen korjaa? Mitä se ei korjaa? Miten systemaattisen virheen voi huomata? Perustele mallin arvoilla ja aineistolla.",
       "criteria": [
-        "Sanon, että toistot ja keskiarvo vaimentavat satunnaisvirhettä, ja perustelen kokeella 1: keskiarvon ero oikeaan aikaan pieneni.",
-        "Sanon, että systemaattinen virhe säilyy keskiarvossa, ja perustelen kokeella 2: keskiarvo jäi noin $0{,}30\\,\\text{s}$ oikean ajan yläpuolelle.",
-        "Sanon, että systemaattisen virheen voi huomata vain vertaamalla tunnettuun vertailuarvoon tai toiseen mittaustapaan, kuten jäävettä lämpömittariaineistossa.",
-        "Kutsun simulaation lukuja mallin arvoiksi enkä oikeiksi mittauksiksi."
+        "Sanoin, että toistot ja keskiarvo vaimentavat satunnaisvirhettä, ja perustelin kokeella 1: keskiarvon ero oikeaan aikaan pieneni.",
+        "Sanoin, että systemaattinen virhe säilyy keskiarvossa, ja perustelin kokeella 2: keskiarvo jäi noin $0{,}30\\,\\text{s}$ oikean ajan yläpuolelle.",
+        "Sanoin, että systemaattisen virheen voi huomata vain vertaamalla tunnettuun vertailuarvoon tai toiseen mittaustapaan, kuten jäävettä lämpömittariaineistossa.",
+        "Kutsuin simulaation lukuja mallin arvoiksi enkä oikeiksi mittauksiksi."
       ],
       "model": "Kokeessa 1 yksittäisen tuloksen ero oikeaan aikaan oli mallin arvoissa $-0{,}22\\,\\text{s}$. 40 tuloksen keskiarvon ero oli alle $0{,}01\\,\\text{s}$. Keskiarvo siis vaimentaa satunnaisvirhettä. Vaihteluvälin puolikas pysyi silti noin $0{,}25\\,\\text{s}$:ssa, koska yksittäiset mittaukset heittelevät edelleen. Kokeessa 2 mallin kellossa oli systemaattinen virhe $+0{,}30\\,\\text{s}$. 40 toiston keskiarvo asettui noin $0{,}30\\,\\text{s}$ oikean ajan yläpuolelle. Keskiarvo ei siis korjaa systemaattista virhettä. Lämpömittariaineistossa lukemat toistuivat hyvin ($1{,}4\\,{}^\\circ\\text{C}$–$1{,}6\\,{}^\\circ\\text{C}$), mutta jäävedessä oikea arvo on $0\\,{}^\\circ\\text{C}$. Systemaattinen virhe huomattiin siis vertaamalla tunnettuun vertailuarvoon. Jos virhe on kaikilla lukemilla sama, se korjataan vähentämällä virhe lukemista."
     },
@@ -377,7 +377,7 @@
       "type": "choice",
       "title": "Karkea virhe",
       "justify": true,
-      "prompt": "Oppilas mittaa kuulan vierimisajan käsikellolla kuusi kertaa. Hän saa tulokset $3{,}12\\,\\text{s}$, $3{,}25\\,\\text{s}$, $3{,}07\\,\\text{s}$, $4{,}31\\,\\text{s}$, $3{,}19\\,\\text{s}$ ja $3{,}15\\,\\text{s}$. Mitä hänen kannattaa tehdä ennen keskiarvon laskemista?",
+      "prompt": "Opiskelija mittaa kuulan vierimisajan käsikellolla kuusi kertaa. Hän saa tulokset $3{,}12\\,\\text{s}$, $3{,}25\\,\\text{s}$, $3{,}07\\,\\text{s}$, $4{,}31\\,\\text{s}$, $3{,}19\\,\\text{s}$ ja $3{,}15\\,\\text{s}$. Mitä hänen kannattaa tehdä ennen keskiarvon laskemista?",
       "choices": [
         {
           "text": "Laskea keskiarvon kaikista kuudesta tuloksesta, koska keskiarvo vaimentaa virheet.",
@@ -404,7 +404,7 @@
       "type": "choice",
       "optional": true,
       "title": "Etsi virhe",
-      "prompt": "Oppilaan viivaimen nollakohta on kulunut, joten kaikki lukemat ovat noin $0{,}4\\,\\text{cm}$ liian suuria. Hän mittaa lasiputken pituuden kymmenen kertaa ja laskee keskiarvon. Hän päättelee: kymmenen mittausta kumoaa virheet, joten tulos on varmasti oikea. Missä on virhe?",
+      "prompt": "Opiskelijan viivaimen nollakohta on kulunut, joten kaikki lukemat ovat noin $0{,}4\\,\\text{cm}$ liian suuria. Hän mittaa lasiputken pituuden kymmenen kertaa ja laskee keskiarvon. Hän päättelee: kymmenen mittausta kumoaa virheet, joten tulos on varmasti oikea. Missä on virhe?",
       "choices": [
         {
           "text": "Keskiarvo vaimentaa vain satunnaisvirhettä. Kulunut nollakohta on systemaattinen virhe.",
@@ -430,7 +430,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Keittiövaaka näyttää tyhjänä $1{,}8\\,\\text{g}$. Oppilas punnitsee viisi samanlaista kolikkoa yhdessä viisi kertaa. Hän saa lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$. Mikä on yhden kolikon massa? Vastaa grammoina.",
+      "prompt": "Keittiövaaka näyttää tyhjänä $1{,}8\\,\\text{g}$. Opiskelija punnitsee viisi samanlaista kolikkoa yhdessä viisi kertaa. Hän saa lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$. Mikä on yhden kolikon massa? Vastaa grammoina.",
       "answer": 5.24,
       "unit": "g",
       "tolerance": 0.02,
@@ -496,7 +496,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Resoluutio ja epävarmuus",
-      "prompt": "Oppilas ottaa kuulan vierimisajan käsin sekuntikellolla. Kello näyttää sadasosasekunnit. Kello pysähtyy lukemaan $2{,}47\\,\\text{s}$. Mikä on järkevin arvio tämän yksittäisen ajan epävarmuudesta?",
+      "prompt": "Opiskelija ottaa kuulan vierimisajan käsin sekuntikellolla. Kello näyttää sadasosasekunnit. Kello pysähtyy lukemaan $2{,}47\\,\\text{s}$. Mikä on järkevin arvio tämän yksittäisen ajan epävarmuudesta?",
       "choices": [
         {
           "text": "Noin $0{,}2\\,\\text{s}$, koska kello käynnistetään ja pysäytetään käsin.",
@@ -554,10 +554,10 @@
       "title": "4. Selitä",
       "prompt": "Selitä omin sanoin, miten erotat toisistaan satunnaisen ja systemaattisen virheen. Selitä myös, mitä toistaminen niille tekee ja mitä toistettavuus ja oikeellisuus tarkoittavat.",
       "criteria": [
-        "Sanon, että satunnaisvirhe vaihtelee mittauksesta toiseen ja näkyy tulosten hajontana. Systemaattinen virhe taas on joka mittauksessa samaan suuntaan.",
-        "Sanon, että keskiarvo vaimentaa satunnaisvirhettä mutta ei systemaattista virhettä.",
-        "Sanon, että toistettavuus kertoo, kuinka lähellä toisiaan tulokset ovat. Oikeellisuus kertoo, kuinka lähellä oikeaa arvoa tulos on.",
-        "Sanon, mistä systemaattisen virheen voi huomata: vertailusta tunnettuun arvoon tai toiseen menetelmään."
+        "Sanoin, että satunnaisvirhe vaihtelee mittauksesta toiseen ja näkyy tulosten hajontana. Systemaattinen virhe taas on joka mittauksessa samaan suuntaan.",
+        "Sanoin, että keskiarvo vaimentaa satunnaisvirhettä mutta ei systemaattista virhettä.",
+        "Sanoin, että toistettavuus kertoo, kuinka lähellä toisiaan tulokset ovat. Oikeellisuus kertoo, kuinka lähellä oikeaa arvoa tulos on.",
+        "Sanoin, mistä systemaattisen virheen voi huomata: vertailusta tunnettuun arvoon tai toiseen menetelmään."
       ],
       "model": "Satunnaisvirhe vaihtelee kerta kerralta ja voi olla kumpaan suuntaan tahansa. Siksi se näkyy tulosten hajontana, esimerkiksi käsikellon reaktioaikana. Systemaattinen virhe on joka mittauksessa samaan suuntaan, esimerkiksi väärä nollakohta. Toistaminen ja keskiarvo vaimentavat satunnaisvirhettä, koska liian suuret ja liian pienet tulokset kumoavat toisensa. Systemaattinen virhe on kuitenkin yhtä suuri myös keskiarvossa. Toistettavuus kertoo, kuinka lähelle toisiaan toistetut tulokset osuvat. Se kertoo siis, kuinka pieni satunnaisvirhe on. Oikeellisuus kertoo, kuinka lähellä keskiarvo on oikeaa arvoa. Se kertoo siis, kuinka pieni systemaattinen virhe on. Systemaattisen virheen voi huomata vain vertaamalla tulosta tunnettuun vertailuarvoon tai toiseen mittaustapaan."
     },

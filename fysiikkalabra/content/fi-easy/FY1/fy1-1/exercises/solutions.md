@@ -198,12 +198,12 @@ Jos sade-intensiteetti, kesto tai ala on $20\,\%$ liian suuri, $N$ kasvaa $20\,\
 
 ## fy1-1-L3-05
 **Annettu:** $d_0 = 119{,}0\,\text{AU}$, $v = 15{,}341\,\text{km/s}$, $t = 7{,}25\,\text{a}$, $1\,\text{AU} = 1{,}496\cdot10^{8}\,\text{km}$, $1\,\text{a} = 3{,}156\cdot10^{7}\,\text{s}$ ja havainto $143{,}05\,\text{AU}$ Maasta (JPL, helmikuu 2026)
-**Kysytty:** oppilaan virhe, mallin ennuste $d$ yksikössä AU ja se, mitä mittaus kertoo mallista
+**Kysytty:** opiskelijan virhe, mallin ennuste $d$ yksikössä AU ja se, mitä mittaus kertoo mallista
 **Periaate:** Voyagerin etäisyys mallinnetaan tasaisella liikkeellä, $d = d_0 + vt$, koska nopeus muuttuu tällä välillä hyvin vähän. Yhteenlaskussa ja tulossa suureiden yksiköiden on sovittava yhteen.
 **Kaava:** $$\begin{aligned} s &= vt \\ d &= d_0 + s \end{aligned}$$ Ennen kuin lukuarvot lasketaan yhteen, molemmat matkat muutetaan yksikköön AU.
 **Muunnokset:** $t = 7{,}25\,\text{a} = 7{,}25\cdot3{,}156\cdot10^{7}\,\text{s} = 2{,}288\cdot10^{8}\,\text{s}$.
 **Sijoitus:** $s = 15{,}341\,\text{km/s}\cdot2{,}288\cdot10^{8}\,\text{s} = 3{,}510\cdot10^{9}\,\text{km} = \dfrac{3{,}510\cdot10^{9}\,\text{km}}{1{,}496\cdot10^{8}\,\text{km/AU}} = 23{,}46\,\text{AU}$ ja $d = 119{,}0\,\text{AU} + 23{,}46\,\text{AU} = 142{,}46\,\text{AU}$
-**Vastaus:** $142{,}5\,\text{AU}$, yksi desimaali kuten alkuetäisyydessä $119{,}0\,\text{AU}$, joka on summan epätarkin luku. Oppilas kertoi nopeuden $\text{km/s}$ vuosilla eikä sekunneilla, joten tulos ei ollut matka. Lisäksi hän laski yhteen kilometrejä ja astronomisia yksiköitä. Malli ei ollut väärä.
+**Vastaus:** $142{,}5\,\text{AU}$, yksi desimaali kuten alkuetäisyydessä $119{,}0\,\text{AU}$, joka on summan epätarkin luku. Opiskelija kertoi nopeuden $\text{km/s}$ vuosilla eikä sekunneilla, joten tulos ei ollut matka. Lisäksi hän laski yhteen kilometrejä ja astronomisia yksiköitä. Malli ei ollut väärä.
 **Mallivastaus mittauksesta:** Ennuste $142{,}5\,\text{AU}$ on etäisyys Auringosta. Havainto $143{,}05\,\text{AU}$ on etäisyys Maasta. Ero on noin $0{,}6\,\text{AU}$. Se on alle noin $1\,\text{AU}$:n, jonka verran nämä etäisyydet voivat erota, koska Maa kiertää Aurinkoa.
 
 Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja havainto tukee mallia. Se ei kuitenkaan todista mallia kaikkiin tilanteisiin. Nopeus voi muuttua hitaasti, ja malli pätee vain lähellä tarkasteltua väliä.

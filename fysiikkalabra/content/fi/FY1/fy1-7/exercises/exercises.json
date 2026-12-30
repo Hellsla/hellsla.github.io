@@ -308,7 +308,7 @@
       "id": "fy1-7-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas määritti metallikappaleen tiheyden vedensiirtymällä. Kappaleen massa on $107\\,\\text{g}$. Mittalasin lukema oli ennen upotusta $60\\,\\text{ml}$ ja upotuksen jälkeen $72\\,\\text{ml}$.\n\nOppilas laski $\\rho = 107\\,\\text{g} : 72\\,\\text{cm}^3 = 1{,}5\\,\\text{g/cm}^3$ ja päätteli kappaleen olevan kevyttä muovia.\n\nEtsi oppilaan virhe ja laske oikea tiheys yksikössä $\\text{g/cm}^3$. Mikä aine kappale voi olla?",
+      "text": "Opiskelija määritti metallikappaleen tiheyden vedensiirtymällä. Kappaleen massa on $107\\,\\text{g}$. Mittalasin lukema oli ennen upotusta $60\\,\\text{ml}$ ja upotuksen jälkeen $72\\,\\text{ml}$.\n\nOpiskelija laski $\\rho = 107\\,\\text{g} : 72\\,\\text{cm}^3 = 1{,}5\\,\\text{g/cm}^3$ ja päätteli kappaleen olevan kevyttä muovia.\n\nEtsi opiskelijan virhe ja laske oikea tiheys yksikössä $\\text{g/cm}^3$. Mikä aine kappale voi olla?",
       "kind": [
         "error",
         "experiment"
@@ -317,7 +317,7 @@
       "unit": "g/cm³",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 1.48611, "feedback": "Teit saman virheen kuin oppilas. Mitä mittalasin lukema upotuksen jälkeen sisältää?"},
+        {"value": 1.48611, "feedback": "Teit saman virheen kuin opiskelija. Mitä mittalasin lukema upotuksen jälkeen sisältää?"},
         {"value": 1.78333, "feedback": "Jaoit massan veden tilavuudella. Tarvitset kappaleen tilavuuden."}
       ]
     },
@@ -503,7 +503,7 @@
     {
       "id": "fy1-7-L3-04",
       "level": 3,
-      "text": "Oppilas määrittää metallikappaleen tiheyden vedensiirtymällä. Kappaleen massa on $113\\,\\text{g}$. Mittalasin lukema ennen upotusta on $50{,}0\\,\\text{ml}$ ja upotuksen jälkeen $62{,}0\\,\\text{ml}$.\n\nJälkeenpäin oppilas huomaa, että kappaleen pintaan oli jäänyt ilmakupla, jonka tilavuus on $2{,}0\\,\\text{ml}$.\n\nMikä on kappaleen todellinen tiheys yksikössä $\\text{g/cm}^3$? Laske myös oppilaan alun perin saama tiheys ja sen prosenttivirhe. Päättele taulukon perusteella, mihin metalliin kumpikin tiheys viittaa. Kerro lopuksi, miten kupla olisi voitu poistaa tai havaita.",
+      "text": "Opiskelija määrittää metallikappaleen tiheyden vedensiirtymällä. Kappaleen massa on $113\\,\\text{g}$. Mittalasin lukema ennen upotusta on $50{,}0\\,\\text{ml}$ ja upotuksen jälkeen $62{,}0\\,\\text{ml}$.\n\nJälkeenpäin opiskelija huomaa, että kappaleen pintaan oli jäänyt ilmakupla, jonka tilavuus on $2{,}0\\,\\text{ml}$.\n\nMikä on kappaleen todellinen tiheys yksikössä $\\text{g/cm}^3$? Laske myös opiskelijan alun perin saama tiheys ja sen prosenttivirhe. Päättele taulukon perusteella, mihin metalliin kumpikin tiheys viittaa. Kerro lopuksi, miten kupla olisi voitu poistaa tai havaita.",
       "kind": [
         "data",
         "error",
@@ -513,7 +513,7 @@
       "unit": "g/cm³",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 9.41667, "feedback": "Tämä on oppilaan alkuperäinen tulos. Kuplan tilavuus ei ole kappaleen tilavuutta."},
+        {"value": 9.41667, "feedback": "Tämä on opiskelijan alkuperäinen tulos. Kuplan tilavuus ei ole kappaleen tilavuutta."},
         {"value": 8.07143, "feedback": "Lisäsit kuplan tilavuuden. Kupla syrjäytti vettä kappaleen lisäksi. Pitääkö kuplan tilavuus lisätä vai vähentää?"}
       ]
     },

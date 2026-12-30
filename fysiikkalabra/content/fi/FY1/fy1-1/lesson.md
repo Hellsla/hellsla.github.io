@@ -350,7 +350,7 @@ Suuret kappaleet ovat lähes neutraaleja, joten niiden positiiviset ja negatiivi
 
 ## Esimerkki
 
-Vetyatomin halkaisija on noin $1{,}1\cdot10^{-10}\,\text{m}$ ja protonin halkaisija noin $1{,}7\cdot10^{-15}\,\text{m}$. Kuinka monta kertaa niin suuri vetyatomi on kuin protoni, ja kuinka monta kymmenpotenssia niiden suuruusluokkien välillä on?
+Vetyatomin halkaisija on noin $1{,}1\cdot10^{-10}\,\text{m}$ ja protonin halkaisija noin $1{,}7\cdot10^{-15}\,\text{m}$. Kuinka moninkertainen vetyatomin halkaisija on protonin halkaisijaan verrattuna, ja kuinka monta kymmenpotenssia niiden suuruusluokkien välillä on?
 
 <!-- vaihe -->
 

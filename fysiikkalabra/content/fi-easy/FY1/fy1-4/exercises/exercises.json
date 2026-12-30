@@ -469,7 +469,7 @@
     {
       "id": "fy1-4-L3-01",
       "level": 3,
-      "text": "Oppilas mittasi kärryn paikkaa $s$ ajan $t$ funktiona. Hän käynnisti sekuntikellon vasta sitten, kun kärry oli jo lähtenyt radan alusta. Oletetaan, että kärry liikkui samalla tasaisella nopeudella jo ennen kuin kello käynnistettiin.\n\nMittauspisteisiin sovitettu suora on $s = 0{,}85\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot t + 0{,}40\\,\\text{m}$. Tässä $s$ mitataan radan alusta.\n\nMikä aika sekuntikellon mukaan vastaa hetkeä, jolloin kärry oli radan alussa ($s = 0$)? Anna vastaus etumerkkeineen sekunteina ja perustele etumerkki.",
+      "text": "Opiskelija mittasi kärryn paikkaa $s$ ajan $t$ funktiona. Hän käynnisti sekuntikellon vasta sitten, kun kärry oli jo lähtenyt radan alusta. Oletetaan, että kärry liikkui samalla tasaisella nopeudella jo ennen kuin kello käynnistettiin.\n\nMittauspisteisiin sovitettu suora on $s = 0{,}85\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot t + 0{,}40\\,\\text{m}$. Tässä $s$ mitataan radan alusta.\n\nMikä aika sekuntikellon mukaan vastaa hetkeä, jolloin kärry oli radan alussa ($s = 0$)? Anna vastaus etumerkkeineen sekunteina ja perustele etumerkki.",
       "answer": -0.47,
       "unit": "s",
       "tolerance": 0.02,
@@ -499,7 +499,7 @@
     {
       "id": "fy1-4-L3-04",
       "level": 3,
-      "text": "Jousesta mitattiin venymä $x$ kuorman massan $m$ funktiona suuremmilla kuormilla kuin tavallisesti. Piirrä mittauspisteistä kuvaaja. Millä kuorman massan vaihteluvälillä lineaarinen malli pätee? Sovita suora sille välille ja anna sen kulmakerroin yksikössä $\\text{mm/g}$. Perustele, miksi malli ei päde koko mitatulla alueella.",
+      "text": "Jousesta mitattiin venymä $x$ kuorman massan $m$ funktiona suuremmilla kuormilla kuin tavallisesti. Piirrä mittauspisteistä kuvaaja. Millä kuorman massan arvoilla lineaarinen malli pätee? Sovita suora sille välille ja anna sen kulmakerroin yksikössä $\\text{mm/g}$. Perustele, miksi malli ei päde koko mitatulla alueella.",
       "kind": [
         "data",
         "graph",

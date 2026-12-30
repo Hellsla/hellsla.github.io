@@ -487,7 +487,7 @@
     {
       "id": "fy1-4-L3-01",
       "level": 3,
-      "text": "Oppilas mittasi kärryn paikkaa $s$ ajan $t$ funktiona, mutta käynnisti sekuntikellon vasta sitten, kun kärry oli jo lähtenyt radan alusta. Oletetaan, että kärry liikkui samalla tasaisella nopeudella jo ennen kellon käynnistämistä.\n\nMittauspisteisiin sovitettu suora on $s = 0{,}85\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot t + 0{,}40\\,\\text{m}$, missä $s$ mitataan radan alusta.\n\nMikä aika sekuntikellon mukaan vastaa hetkeä, jolloin kärry oli radan alussa ($s = 0$)? Anna vastaus etumerkkeineen sekunteina ja perustele etumerkki.",
+      "text": "Opiskelija mittasi kärryn paikkaa $s$ ajan $t$ funktiona, mutta käynnisti sekuntikellon vasta sitten, kun kärry oli jo lähtenyt radan alusta. Oletetaan, että kärry liikkui samalla tasaisella nopeudella jo ennen kellon käynnistämistä.\n\nMittauspisteisiin sovitettu suora on $s = 0{,}85\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot t + 0{,}40\\,\\text{m}$, missä $s$ mitataan radan alusta.\n\nMikä aika sekuntikellon mukaan vastaa hetkeä, jolloin kärry oli radan alussa ($s = 0$)? Anna vastaus etumerkkeineen sekunteina ja perustele etumerkki.",
       "answer": -0.47,
       "unit": "s",
       "tolerance": 0.02,
@@ -506,7 +506,7 @@
     {
       "id": "fy1-4-L3-03",
       "level": 3,
-      "text": "Suoralta $y = 2{,}0\\,x$ luetaan kaksi pistettä, ja kummankin $y$-arvon lukemavirhe on enintään $0{,}1$ yksikköä. Kulmakerroin lasketaan joko pisteistä $x = 4{,}0$ ja $x = 4{,}5$ tai pisteistä $x = 1{,}0$ ja $x = 9{,}0$.\n\nKuinka monta kertaa niin suuri on lähekkäisistä pisteistä lasketun kulmakertoimen suhteellinen epävarmuus kuin kaukana toisistaan olevista pisteistä lasketun? Käytä pahinta tapausta, jossa lukemavirheet summautuvat erotukseen $\\Delta y$. Perustele, miksi kaukana toisistaan olevat pisteet ovat parempi valinta.",
+      "text": "Suoralta $y = 2{,}0\\,x$ luetaan kaksi pistettä, ja kummankin $y$-arvon lukemavirhe on enintään $0{,}1$ yksikköä. Kulmakerroin lasketaan joko pisteistä $x = 4{,}0$ ja $x = 4{,}5$ tai pisteistä $x = 1{,}0$ ja $x = 9{,}0$.\n\nKuinka monta kertaa niin suuri kulmakertoimen suhteellinen epävarmuus on, kun pisteet ovat lähekkäin, kuin silloin, kun ne ovat kaukana toisistaan? Käytä pahinta tapausta, jossa lukemavirheet summautuvat erotukseen $\\Delta y$. Perustele, miksi kaukana toisistaan olevat pisteet ovat parempi valinta.",
       "answer": 16,
       "unit": "kertaa",
       "tolerance": 0.02,
@@ -517,7 +517,7 @@
     {
       "id": "fy1-4-L3-04",
       "level": 3,
-      "text": "Jousesta mitattiin venymä $x$ kuorman massan $m$ funktiona suuremmilla kuormilla kuin tavallisesti. Piirrä mittauspisteistä kuvaaja. Millä kuorman massan vaihteluvälillä lineaarinen malli pätee? Sovita suora sille välille ja anna sen kulmakerroin yksikössä $\\text{mm/g}$. Perustele, miksi malli ei päde koko mitatulla alueella.",
+      "text": "Jousesta mitattiin venymä $x$ kuorman massan $m$ funktiona suuremmilla kuormilla kuin tavallisesti. Piirrä mittauspisteistä kuvaaja. Millä kuorman massan arvoilla lineaarinen malli pätee? Sovita suora sille välille ja anna sen kulmakerroin yksikössä $\\text{mm/g}$. Perustele, miksi malli ei päde koko mitatulla alueella.",
       "kind": [
         "data",
         "graph",

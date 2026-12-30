@@ -659,7 +659,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa.",
+       "text": "Kirjoitin, että alumiini ei käy, koska sen tiheys on vain noin kolmasosa mitatusta tiheydestä.",
        "detail": "Myös kupari hyväksytään, jos se perustellaan mittauksen epävarmuudella.",
        "tag": "math",
        "points": 1
@@ -704,7 +704,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Messingin tiheys $8{,}5\\,\\text{g/cm}^3$ on juuri välin ulkopuolella. Messinki on epätodennäköinen, mutta vain niukasti, ja varma erottelu vaatisi tarkemman mittauksen."
+       "detail": "Messingin tiheys $8{,}5\\,\\text{g/cm}^3$ on juuri välin ulkopuolella. Messinki on epätodennäköinen, mutta ero välin ylärajaan on pieni. Varma erottelu vaatisi tarkemman mittauksen."
       }
      ]
     },

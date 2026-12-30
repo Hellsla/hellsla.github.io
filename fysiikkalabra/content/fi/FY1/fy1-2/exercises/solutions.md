@@ -138,13 +138,13 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Järkevyys:** Omenan massa on tavallisesti noin $150\,\text{g}$ eli noin $0{,}15\,\text{kg}$, ja arvot ovat lähellä toisiaan. Keskiarvo $154{,}9\,\text{g}$ on lukujen $147{,}9$ ja $160{,}8$ välissä, kuten keskiarvon pitää.
 
 ## fy1-2-L2-07
-**Annettu:** virtaama $q = 0{,}20\,\textsf{l}/\text{s}$ ja tyhjän ämpärin tilavuus $V = 12\,\textsf{l}$; oppilaan tulos $t = qV = 2{,}4$ sekuntia
-**Kysytty:** oppilaan virhe ja oikea täyttöaika $t$ minuutteina
+**Annettu:** virtaama $q = 0{,}20\,\textsf{l}/\text{s}$ ja tyhjän ämpärin tilavuus $V = 12\,\textsf{l}$; opiskelijan tulos $t = qV = 2{,}4$ sekuntia
+**Kysytty:** opiskelijan virhe ja oikea täyttöaika $t$ minuutteina
 **Periaate:** Aikaa laskettaessa tuloksen yksikön on oltava aikayksikkö. Virtaama kertoo, montako litraa tulee sekunnissa, joten kaavan on oltava $V = qt$.
 **Kaava:** $$\begin{aligned} V &= qt \\ t &= \dfrac{V}{q} \end{aligned}$$
-**Muunnokset:** Yksikkö tarkistetaan sijoittamalla: oppilaan kaavassa $\textsf{l}/\text{s}\cdot\textsf{l} = \textsf{l}^2/\text{s}$, mikä ei ole aikayksikkö, joten kaava on väärä. Sekunnit muunnetaan lopuksi minuuteiksi: $1\,\text{min} = 60\,\text{s}$.
+**Muunnokset:** Yksikkö tarkistetaan sijoittamalla: opiskelijan kaavassa $\textsf{l}/\text{s}\cdot\textsf{l} = \textsf{l}^2/\text{s}$, mikä ei ole aikayksikkö, joten kaava on väärä. Sekunnit muunnetaan lopuksi minuuteiksi: $1\,\text{min} = 60\,\text{s}$.
 **Sijoitus:** $t = \dfrac{12\,\textsf{l}}{0{,}20\,\textsf{l}/\text{s}} = 60\,\text{s} = \dfrac{60}{60}\,\text{min} = 1{,}0\,\text{min}$
-**Vastaus:** $1{,}0\,\text{min}$, kaksi merkitsevää numeroa kuten virtaamassa $0{,}20\,\textsf{l}/\text{s}$ ja tilavuudessa $12\,\textsf{l}$. Oppilaan $2{,}4$ ei ole sekunteja vaan yksikössä $\textsf{l}^2/\text{s}$.
+**Vastaus:** $1{,}0\,\text{min}$, kaksi merkitsevää numeroa kuten virtaamassa $0{,}20\,\textsf{l}/\text{s}$ ja tilavuudessa $12\,\textsf{l}$. Opiskelijan $2{,}4$ ei ole sekunteja vaan yksikössä $\textsf{l}^2/\text{s}$.
 **Järkevyys:** Joka sekunti tulee viidesosa litraa, joten litra täyttyy viidessä sekunnissa ja $12\,\textsf{l}$ kaksitoistakertaisessa ajassa eli $60\,\text{s}$:ssa. Täyttöaika on siis minuutin luokkaa, kuten ämpärin täyttämisestä tietää.
 
 ## fy1-2-L3-01

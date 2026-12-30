@@ -161,7 +161,7 @@
       "choices": [
         {
           "text": "$10^{-1}\\,\\text{m/s}$",
-          "feedback": "Tämä vaatisi, että nopeus olisi $v = t/g \\approx 0{,}2\\,\\text{m/s}$, eli kävelyä hitaampi. Kaava on kuitenkin $v = g\\,t$: kertoimena on $g$, ei jakajana, ja nopeus kasvaa joka sekunti."
+          "feedback": "Tämä vaatisi, että nopeus olisi $v = t/g \\approx 0{,}2\\,\\text{m/s}$, eli kävelyä hitaampi. Kaava on kuitenkin $v = g\\,t$: $g$ on kertoja, ei jakaja, ja nopeus kasvaa joka sekunti."
         },
         {
           "text": "$10^{0}\\,\\text{m/s}$",
@@ -320,7 +320,7 @@
     {
       "id": "fy1-6-L2-07",
       "level": 2,
-      "text": "Oppilaat mittaavat putoamiskiihtyvyyden kahdella allekkain olevalla valoportilla. Levosta pudotetun $5{,}0\\,\\text{cm}$ pitkän kappaleen nopeus saadaan kummassakin portissa kappaleen pituudesta ja valon katkeamisajasta $\\Delta t_\\text{valo}$.\n\nPudotushetkeä ei tunneta tarkasti, mutta kello mittaa hetket $t$, jolloin valon katkos on ajallisesti puolivälissä. Tällä hetkellä kappaleen nopeus on yhtä suuri kuin sen keskinopeus katkoksen aikana.\n\nLaske putoamiskiihtyvyys taulukon mittauksista. Selitä, miksi $g$ saadaan kahden portin nopeuksista, vaikka pudotushetki ei ole tiedossa.",
+      "text": "Opiskelijat mittaavat putoamiskiihtyvyyden kahdella allekkain olevalla valoportilla. Levosta pudotetun $5{,}0\\,\\text{cm}$ pitkän kappaleen nopeus saadaan kummassakin portissa kappaleen pituudesta ja valon katkeamisajasta $\\Delta t_\\text{valo}$.\n\nPudotushetkeä ei tunneta tarkasti, mutta kello mittaa hetket $t$, jolloin valon katkos on ajallisesti puolivälissä. Tällä hetkellä kappaleen nopeus on yhtä suuri kuin sen keskinopeus katkoksen aikana.\n\nLaske putoamiskiihtyvyys taulukon mittauksista. Selitä, miksi $g$ saadaan kahden portin nopeuksista, vaikka pudotushetki ei ole tiedossa.",
       "figure": "fy1-6/light-gates",
       "kind": [
         "data",
@@ -501,7 +501,7 @@
     {
       "id": "fy1-6-L3-05",
       "level": 3,
-      "text": "Oppilas pudotti kappaleen levosta ja mittasi sen nopeuden kolmella kellon lukemalla $t$. Kello oli käynnissä jo ennen pudotusta, mutta oppilas ei tiennyt, kuinka kauan.\n\nOppilas laski jokaisesta rivistä osamäärän $\\dfrac{v}{t}$ ja sai arvot $7{,}5\\,\\text{m/s}^2$, $8{,}9\\,\\text{m/s}^2$ ja $9{,}2\\,\\text{m/s}^2$. Putoamiskiihtyvyys on kuitenkin vakio.\n\nSelitä, miksi osamäärät eroavat toisistaan ja miksi ne ovat liian pieniä. Laske $g$ toisella tavalla niin, että kellon nollakohta ei vaikuta tulokseen, ja perustele menetelmä. Kuinka monta sekuntia ennen pudotusta kello oli käynnistetty?",
+      "text": "Opiskelija pudotti kappaleen levosta ja mittasi sen nopeuden kolmella kellon lukemalla $t$. Kello oli käynnissä jo ennen pudotusta, mutta opiskelija ei tiennyt, kuinka kauan.\n\nOpiskelija laski jokaisesta rivistä osamäärän $\\dfrac{v}{t}$ ja sai arvot $7{,}5\\,\\text{m/s}^2$, $8{,}9\\,\\text{m/s}^2$ ja $9{,}2\\,\\text{m/s}^2$. Putoamiskiihtyvyys on kuitenkin vakio.\n\nSelitä, miksi osamäärät eroavat toisistaan ja miksi ne ovat liian pieniä. Laske $g$ toisella tavalla niin, että kellon nollakohta ei vaikuta tulokseen, ja perustele menetelmä. Kuinka monta sekuntia ennen pudotusta kello oli käynnistetty?",
       "kind": [
         "data",
         "reasoning",

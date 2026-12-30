@@ -221,7 +221,7 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 ## fy1-6-L1-10
 **Kysytty:** ruukun osumisnopeuden $v$ suuruusluokka.
 
-**Periaate:** Ilmanvastus jätetään huomiotta ja ruukku lähtee levosta, joten ruukku on vapaassa pudotuksessa ja nopeus on $v = g\,t$. Suuruusluokan arvioimiseen riittää, että luku on oikeaa kymmenpotenssia.
+**Periaate:** Ilmanvastus jätetään huomiotta ja ruukku lähtee levosta, joten ruukku on vapaassa pudotuksessa ja nopeus on $v = g\,t$. Suuruusluokan arvioimiseen riittää oikea kymmenpotenssi.
 
 **Mallivastaus:** Arvio perustuu vapaan pudotuksen kaavaan, ja oletukset ja ääripäät on kirjattu alle.
 **Oletukset.** Aika $t = 2{,}0\,\text{s}$ on annettu. Putoamiskiihtyvyys $g = 9{,}81\,\text{m/s}^2$ (MAFY). Aika voi olla mitattu esimerkiksi välillä $1{,}95\ldots2{,}05\,\text{s}$, ja laskussa $g$ pyöristetään arvoon $10\,\text{m/s}^2$.

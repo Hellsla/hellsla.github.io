@@ -121,7 +121,7 @@
 ## fy1-8-L1-06
 **Kysytty:** tutkimuksen muutettava muuttuja.
 **Periaate:** Muutettava muuttuja on se, jota tutkija tarkoituksella muuttaa. Mitattava muuttuja on se, jota mitataan ja jonka odotetaan muuttuvan. Vakioitavat muuttujat pidetään samoina kaikissa mittauksissa, jotta muutos voidaan yhdistää muutettavaan muuttujaan.
-**Mallivastaus:** Muutettava muuttuja on veden lämpötila, koska oppilas valitsee sen itse. Mitattava muuttuja on sokeripalan liukenemisaika, jonka hän mittaa. Veden määrä ja sokeripalan koko vakioidaan, eli ne pidetään samoina. Kello on mittalaite eikä tutkimuksen muuttuja.
+**Mallivastaus:** Muutettava muuttuja on veden lämpötila, koska opiskelija valitsee sen itse. Mitattava muuttuja on sokeripalan liukenemisaika, jonka hän mittaa. Veden määrä ja sokeripalan koko vakioidaan, eli ne pidetään samoina. Kello on mittalaite eikä tutkimuksen muuttuja.
 
 ## fy1-8-L1-07
 **Kysytty:** mikä esitetyistä kysymyksistä on hyvä tutkimuskysymys.
@@ -158,19 +158,19 @@
 **Mallivastaus:** Suunnitelma korjataan käyttämällä molemmille kärryille samaa rampin kulmaa ja muuttamalla vain kärryn massaa. Alkuperäisessä suunnitelmassa massa ja kulma vaihtuvat yhtä aikaa, joten ajan ero ei kerro, kumpi sen aiheutti. Toistot ja tarkempi kello pienentävät satunnaisvirhettä ja mittauksen epävarmuutta, mutta eivät poista tätä suunnitteluvirhettä. Entistä raskaampi kärry ja jyrkempi ramppi pahentaisivat sitä.
 
 ## fy1-8-L2-07
-**Annettu:** taulukon pisteet $(t;\,s) = (0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; oppilaan lukema kulmakerroin on $3{,}3$
+**Annettu:** taulukon pisteet $(t;\,s) = (0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; opiskelijan lukema kulmakerroin on $3{,}3$
 **Kysytty:** auton nopeus $v$ yksikössä $\text{m/s}$ ja se, mitä luku $3{,}3$ kuvaa
-**Periaate:** Tasaisessa liikkeessä $s = vt$, joten kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit: kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akseleilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
+**Periaate:** Tasaisessa liikkeessä $s = vt$, joten kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Opiskelija vaihtoi akselit: kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akseleilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
 **Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta. Sovitettu suora kulkee esimerkiksi pisteiden $(2{,}0\,\text{s};\,0{,}60\,\text{m})$ ja $(8{,}0\,\text{s};\,2{,}40\,\text{m})$ kautta. Kulmakerroin luetaan kahdesta suoran pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Matka on metreinä ja aika sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $v = \dfrac{2{,}40\,\text{m} - 0{,}60\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{1{,}80\,\text{m}}{6{,}0\,\text{s}} = 0{,}30\,\text{m/s}$
-**Vastaus:** $0{,}30\,\text{m/s}$, kaksi merkitsevää numeroa kuten luetuissa pisteissä. Oppilaan luku $3{,}3$ on käänteisluku: $\dfrac{1}{0{,}30\,\text{m/s}} = 3{,}3\,\text{s/m}$. Oikein piirretyssä kuvaajassa $t$ on vaaka-akselilla, $s$ pystyakselilla, ja akseleilla ovat suure ja yksikkö, esimerkiksi $t\,(\text{s})$ ja $s\,(\text{m})$.
+**Vastaus:** $0{,}30\,\text{m/s}$, kaksi merkitsevää numeroa kuten luetuissa pisteissä. Opiskelijan luku $3{,}3$ on käänteisluku: $\dfrac{1}{0{,}30\,\text{m/s}} = 3{,}3\,\text{s/m}$. Oikein piirretyssä kuvaajassa $t$ on vaaka-akselilla, $s$ pystyakselilla, ja akseleilla ovat suure ja yksikkö, esimerkiksi $t\,(\text{s})$ ja $s\,(\text{m})$.
 **Järkevyys:** Matka kasvaa mittauspisteissä noin $0{,}6\,\text{m}$ joka kahden sekunnin aikana, joten nopeus on noin $0{,}3\,\text{m/s}$. Tulos on leluauton nopeuden luokkaa.
 ## fy1-8-L3-04
 **Annettu:** $\bar{t}_{50} = 3{,}12\,\text{s} \pm 0{,}04\,\text{s}$, $\bar{t}_{200} = 3{,}08\,\text{s} \pm 0{,}04\,\text{s}$; käsiajanoton epävarmuus $\Delta t_\text{käsi} = 0{,}15\,\text{s}$; pohdinnan väitteet ”koe onnistui hyvin”, ”hypoteesi oli oikein” ja ”virheitä oli vähän”
 **Kysytty:** kuinka moninkertainen $\Delta t_\text{käsi}$ on keskiarvojen erotukseen verrattuna, ja mitä väitteitä aineisto tukee
-**Periaate:** Pohdinta arvioi, mitä tulokset osoittavat ja kuinka luotettavia ne ovat. Keskiarvojen eroa verrataan niiden epävarmuuksiin. Tässä mittausarvojen epävarmuusvälit menevät päällekkäin, joten tämän aineiston perusteella ei voida luotettavasti päätellä, että pallojen vierimisajat poikkeavat toisistaan. Tulosten tulkinnassa on huomioitava myös käsiajanoton epävarmuus. Kokeen ei pidä väittää todistavan hypoteesia, ja väite ”virheitä oli vähän” pitää perustella luvuilla.
+**Periaate:** Pohdinta arvioi, mitä tulokset osoittavat ja kuinka luotettavia ne ovat. Keskiarvojen eroa verrataan niiden epävarmuuksiin. Tässä mittausarvojen epävarmuusvälit menevät päällekkäin, joten tämän aineiston perusteella ei voida luotettavasti päätellä, että pallojen vierimisajat poikkeavat toisistaan. Tulosten tulkinnassa on huomioitava myös käsiajanoton epävarmuus. Pohdinnassa ei pidä väittää, että koe todistaa hypoteesin, ja väite ”virheitä oli vähän” pitää perustella luvuilla.
 **Kaava:** $$\begin{aligned} d &= \bar{t}_{50} - \bar{t}_{200} \\ k &= \dfrac{\Delta t_\text{käsi}}{d} \end{aligned}$$
 **Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $d = 3{,}12\,\text{s} - 3{,}08\,\text{s} = 0{,}04\,\text{s}$, joten $k = \dfrac{0{,}15\,\text{s}}{0{,}04\,\text{s}} = 3{,}75 \approx 3{,}8$. Välit ovat $3{,}08$–$3{,}16\,\text{s}$ ja $3{,}04$–$3{,}12\,\text{s}$, ja ne menevät päällekkäin välillä $3{,}08$–$3{,}12\,\text{s}$.
@@ -189,9 +189,9 @@ Parempia lauseita: ”Keskiarvojen erotus $0{,}04\,\text{s}$ on yhtä suuri kuin
 **Sijoitus:** $r = \dfrac{80{,}0\,{}^\circ\text{C} - 74{,}0\,{}^\circ\text{C}}{3{,}0\,\text{min}} = \dfrac{6{,}0\,\text{K}}{3{,}0\,\text{min}} = 2{,}0\,\text{K/min}$. Sitten $T_\text{lasku} \ge \dfrac{1{,}0\,\text{K}}{0{,}050} = 20\,\text{K}$, joten $t = \dfrac{20\,\text{K}}{2{,}0\,\text{K/min}} = 10\,\text{min}$.
 **Vastaus:** vähintään $10\,\text{min}$, kaksi merkitsevää numeroa kuten aikavälissä $3{,}0\,\text{min}$ ja epävarmuudessa $1{,}0\,\text{K}$.
 
-Vakioitavia suureita: vesimäärä (muuten lämpökapasiteetti ja pinta-ala muuttuvat), veden alkulämpötila (jäähtymisnopeus riippuu lämpötilaerosta huoneeseen) ja ympäristö eli huoneen lämpötila ja ilmavirta. Lisäksi kaikissa astioissa on joko kansi tai ei missään.
+Vakioitavia suureita: vesimäärä (muuten lämpökapasiteetti ja pinta-ala muuttuvat), veden alkulämpötila (jäähtymisnopeus riippuu lämpötilaerosta huoneeseen) ja ympäristö eli huoneen lämpötila ja ilmavirta. Lisäksi kansi on joko kaikissa astioissa tai ei missään niistä.
 
-Käyrät piirretään samaan kuvaajaan, ja niistä verrataan alun kulmakertoimia eli laskunopeutta yhtä suuren lämpötilan laskun $T_\text{lasku}$ aikana, esimerkiksi ensimmäisen $20\,\text{K}$:n aikana. Epävarmuus otetaan vertailussa huomioon.
+Käyrät piirretään samaan kuvaajaan, ja niiden alun kulmakertoimia eli laskunopeuksia verrataan yhtä suuren lämpötilan laskun $T_\text{lasku}$ ajalta, esimerkiksi ensimmäisen $20\,\text{K}$:n ajalta. Epävarmuus otetaan vertailussa huomioon.
 **Järkevyys:** Lämpötilan laskun pitää olla $20\,\text{K}$, mikä on 20 kertaa epävarmuus $1{,}0\,\text{K}$, joten suhteellinen epävarmuus on $\tfrac{1}{20} = 5\,\%$. Todellisuudessa jäähtyminen hidastuu (vrt. aiempi jäähtymistehtävä), ja hitaimmin jäähtyvässä astiassa lasku on pienempi, joten $10\,\text{min}$ on alaraja: jakso kannattaa suunnitella pidemmäksi ja tarkistaa esikokeella.
 
 ## fy1-8-L1-10

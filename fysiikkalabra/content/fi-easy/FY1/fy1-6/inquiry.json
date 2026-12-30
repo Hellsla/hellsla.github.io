@@ -320,9 +320,9 @@
       "prompt": "Valitse ympäristöksi ilma. Aseta massoiksi $m_\\text{A} = 1{,}0\\,\\text{kg}$ ja $m_\\text{B} = 10\\,\\text{kg}$. Sovitaan näin: kaava $v = g\\,t$ kelpaa, kun pallon nopeus on enintään $5\\,\\%$ pienempi kuin $g\\,t$. Lue nopeudet puolen sekunnin välein. Mihin hetkeen asti kaava kelpaa pallolle A? Entä pallolle B? Pallot ovat samankokoiset. Miksi raja on silti eri?",
       "model": "Hetkellä $1{,}0\\,\\text{s}$ pallon A nopeus on $9{,}5\\,\\text{m/s}$ ja $g\\,t = 9{,}8\\,\\text{m/s}$. Ero on noin $3\\,\\%$. Hetkellä $1{,}5\\,\\text{s}$ nopeus on $13{,}8\\,\\text{m/s}$ ja $g\\,t = 14{,}7\\,\\text{m/s}$. Ero on noin $6\\,\\%$. Kaava kelpaa pallolle A siis noin yhden sekunnin ajan. Hetkellä $4{,}0\\,\\text{s}$ pallon B nopeus on $37{,}5\\,\\text{m/s}$ ja $g\\,t = 39{,}2\\,\\text{m/s}$. Ero on noin $4\\,\\%$. Kaava kelpaa siis pallolle B koko ajan. Ilmanvastus riippuu pallon koosta ja nopeudesta. Siksi samankokoisilla palloilla se on samalla nopeudella yhtä suuri. Se hidastaa kevyttä palloa enemmän kuin raskasta. Siksi kevyellä pallolla raja tulee aikaisemmin. Luvut ovat mallin arvoja, eivät mittauksia.",
       "criteria": [
-        "Sanon, että pallolle A kaava kelpaa noin $1{,}0\\,\\text{s}$ ja pallolle B koko ajan, $4{,}0\\,\\text{s}$. Perustelen tämän nopeuksilla.",
-        "Sanon, että samankokoisilla palloilla ilmanvastus on samalla nopeudella yhtä suuri. Se hidastaa kevyttä palloa enemmän, joten kevyellä pallolla raja tulee aikaisemmin.",
-        "Sanon, että luvut ovat simulaation mallin arvoja, eivät mittauksia."
+        "Sanoin, että pallolle A kaava kelpaa noin $1{,}0\\,\\text{s}$ ja pallolle B koko ajan, $4{,}0\\,\\text{s}$. Perustelin tämän nopeuksilla.",
+        "Sanoin, että samankokoisilla palloilla ilmanvastus on samalla nopeudella yhtä suuri. Se hidastaa kevyttä palloa enemmän, joten kevyellä pallolla raja tulee aikaisemmin.",
+        "Sanoin, että luvut ovat simulaation mallin arvoja, eivät mittauksia."
       ]
     },
     {
@@ -365,10 +365,10 @@
       "title": "Johtopäätös kokeista",
       "prompt": "Kirjoita kokeidesi perusteella johtopäätös. Miten putoavan kappaleen nopeus muuttuu tyhjiössä? Vaikuttaako massa siihen? Mitä ilma muuttaa? Käytä taulukkojesi lukuja. Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
-        "Sanon, että tyhjiössä nopeus kasvaa joka sekunti saman verran, noin $9{,}81\\,\\text{m/s}$, ja nimeän tämän putoamiskiihtyvyydeksi $g$.",
-        "Sanon taulukon luvuilla, että tyhjiössä eri massaisten pallojen nopeudet ovat samat.",
-        "Sanon, että ilmassa nopeus jää pienemmäksi kuin $g\\,t$ ja että ero on suurempi kevyellä pallolla.",
-        "Sanon, että luvut ovat simulaation mallin arvoja, eivät mittauksia."
+        "Sanoin, että tyhjiössä nopeus kasvaa joka sekunti saman verran, noin $9{,}81\\,\\text{m/s}$, ja nimesin tämän putoamiskiihtyvyydeksi $g$.",
+        "Sanoin taulukon luvuilla, että tyhjiössä eri massaisten pallojen nopeudet ovat samat.",
+        "Sanoin, että ilmassa nopeus jää pienemmäksi kuin $g\\,t$ ja että ero on suurempi kevyellä pallolla.",
+        "Sanoin, että luvut ovat simulaation mallin arvoja, eivät mittauksia."
       ],
       "model": "Simulaation mallin arvojen mukaan nopeus kasvaa tyhjiössä joka sekunti saman verran. Hetkillä $1{,}0\\,\\text{s}$, $2{,}0\\,\\text{s}$ ja $3{,}0\\,\\text{s}$ nopeus oli noin $9{,}8\\,\\text{m/s}$, $19{,}6\\,\\text{m/s}$ ja $29{,}4\\,\\text{m/s}$. Nopeuden kasvu sekunnissa on siis vakio, $g = 9{,}81\\,\\text{m/s}^2$, ja nopeus on $v = g\\,t$. Mallissa pallon massa ei vaikuttanut. Kun pallon B massa vaihtui, sen nopeus oli joka rivillä sama kuin pallon A nopeus. Ilmassa nopeus jäi pienemmäksi kuin $g\\,t$. Hetkellä $4{,}0\\,\\text{s}$ kevyen pallon ($0{,}1\\,\\text{kg}$) nopeus oli vain noin $10{,}5\\,\\text{m/s}$. Raskaan pallon ($10\\,\\text{kg}$) nopeus oli noin $37{,}5\\,\\text{m/s}$, ja kaavan arvo on $39{,}2\\,\\text{m/s}$. Pallot olivat samankokoiset. Siksi ero tulee ilmanvastuksesta: se hidastaa sitä enemmän, mitä pienempi massa on. Massa vaikuttaa vain siksi, että ilma on mukana. Kokeiden 1 ja 2 luvut ovat simulaation mallin arvoja. Ne toistavat kaavan $v = g\\,t$ eivätkä todista sitä. Ilman vaikutus näkyy vasta kokeessa 3."
     },
@@ -558,10 +558,10 @@
       "title": "4. Selitä",
       "prompt": "Selitä omin sanoin, miksi höyhen putoaa ilmassa hitaammin kuin vasara mutta tyhjiössä yhtä nopeasti. Selitä myös, miten putoamiskiihtyvyyden voi lukea $(t, v)$-kuvaajasta.",
       "criteria": [
-        "Sanon, että tyhjiössä kaikilla kappaleilla on sama putoamiskiihtyvyys $g$ massasta riippumatta.",
-        "Vertaan kahta samanmuotoista ja samankokoista kappaletta, joilla on sama nopeus. Sanon, että ilmanvastus hidastaa kevyttä enemmän kuin raskasta. Höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.",
-        "Sanon, että putoamiskiihtyvyys on $(t, v)$-kuvaajan suoran kulmakerroin $\\dfrac{\\Delta v}{\\Delta t}$.",
-        "Käytän yksiköitä oikein: nopeus yksikössä $\\text{m/s}$ ja kiihtyvyys yksikössä $\\text{m/s}^2$."
+        "Sanoin, että tyhjiössä kaikilla kappaleilla on sama putoamiskiihtyvyys $g$ massasta riippumatta.",
+        "Vertasin kahta samanmuotoista ja samankokoista kappaletta, joilla on sama nopeus. Sanoin, että ilmanvastus hidastaa kevyttä enemmän kuin raskasta. Höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.",
+        "Sanoin, että putoamiskiihtyvyys on $(t, v)$-kuvaajan suoran kulmakerroin $\\dfrac{\\Delta v}{\\Delta t}$.",
+        "Käytin yksiköitä oikein: nopeus yksikössä $\\text{m/s}$ ja kiihtyvyys yksikössä $\\text{m/s}^2$."
       ],
       "model": "Putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$ on sama kaikille kappaleille, kun ilmanvastusta ei ole. Siksi höyhen ja vasara putoavat tyhjiössä yhtä nopeasti, kuten Kuussa nähtiin. Ilmassa ilmanvastus hidastaa höyhentä paljon enemmän kuin vasaraa, koska höyhenellä on suuri pinta ja pieni massa. Siksi höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana. Putoamiskiihtyvyyden voi lukea $(t, v)$-kuvaajasta suoran kulmakertoimena. Valitse suoralta kaksi pistettä kaukana toisistaan ja laske $g = \\dfrac{\\Delta v}{\\Delta t}$. Kun kappale lähtee levosta, suora alkaa origosta."
     },

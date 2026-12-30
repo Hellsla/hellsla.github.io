@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Kärryn paikka mitataan radalta joka sekunti, ja tulokset piirretään kuvaajaan. Pisteet asettuvat suunnilleen suoralle, mutta mikään suora ei kulje niistä kaikkien kautta. Kaksi oppilasta piirtää eri suorat, ja kumpikin väittää, että hänen suoransa kertoo kärryn vauhdin.",
+      "text": "Kärryn paikka mitataan radalta joka sekunti, ja tulokset piirretään kuvaajaan. Pisteet asettuvat suunnilleen suoralle, mutta mikään suora ei kulje niistä kaikkien kautta. Kaksi opiskelijaa piirtää eri suorat, ja kumpikin väittää, että hänen suoransa kertoo kärryn vauhdin.",
       "question": "Miten päätetään, mikä suora kuvaa mittauksia parhaiten, ja mitä suoran kulmakerroin kertoo?"
     },
     {
@@ -100,7 +100,7 @@
         },
         {
           "text": "Ensimmäisen mittauspisteen kohdalle, koska suora alkaa siitä, noin $78{,}5\\,\\text{g}$.",
-          "feedback": "Esimerkkiaineisto kumoaa tämän. Ensimmäisessä pisteessä on jo $20\\,\\text{ml}$ nestettä. Suora jatkuu vasemmalle, ja sitä pitkin massa pienenee noin $0{,}80\\,\\text{g}$ jokaista vähennettyä millilitraa kohti (sama kulmakerroin kuin Kokeessa 2). Kohdassa $V = 0$ massa on siis nesteen massan ($20\\,\\text{ml} \\cdot 0{,}80\\,\\text{g/ml} = 16\\,\\text{g}$) verran pienempi: $78{,}5\\,\\text{g} - 16\\,\\text{g}$ eli noin $61$–$63\\,\\text{g}$."
+          "feedback": "Esimerkkiaineisto kumoaa tämän. Ensimmäisessä pisteessä on jo $20\\,\\text{ml}$ nestettä. Suora jatkuu vasemmalle, ja sitä pitkin massa pienenee noin $0{,}80\\,\\text{g}$ jokaista vähennettyä millilitraa kohti (sama kulmakerroin kuin Kokeessa 2). Kohdassa $V = 0$ massa on siis nesteen massan verran pienempi. Nesteen massa on $20\\,\\text{ml} \\cdot 0{,}80\\,\\text{g/ml} = 16\\,\\text{g}$, joten saadaan $78{,}5\\,\\text{g} - 16\\,\\text{g}$ eli noin $61$–$63\\,\\text{g}$."
         }
       ]
     },
@@ -272,7 +272,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi esimerkkiaineiston lukemiin. Palaa sitten alun kysymykseen: miten päätetään, mikä suora kuvaa mittauksia parhaiten, ja mitä sen kulmakerroin kertoo? Mainitse myös, miksi eri oppilaiden suorat voivat olla hieman erilaiset.",
+      "prompt": "Vertaa ennusteitasi esimerkkiaineiston lukemiin. Palaa sitten alun kysymykseen: miten päätetään, mikä suora kuvaa mittauksia parhaiten, ja mitä sen kulmakerroin kertoo? Mainitse myös, miksi eri opiskelijoiden suorat voivat olla hieman erilaiset.",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -458,10 +458,10 @@
       "title": "4. Selitä",
       "prompt": "Selitä, miksi mittauspisteitä ei yhdistetä murtoviivaksi ja miksi suoran kulmakerroin lasketaan kahdesta kaukana toisistaan olevasta suoran pisteestä eikä kahdesta mittauspisteestä.",
       "criteria": [
-        "Sanon, että jokaisessa mittauksessa on satunnaisvirhe, jonka murtoviiva toistaisi.",
-        "Sanon, että sovitettu suora kuvaa yleistä riippuvuutta ja kulkee pisteiden joukon keskeltä.",
-        "Perustelen, että kaukana toisistaan olevilla pisteillä $\\Delta y$ on suuri verrattuna lukemavirheeseen, joten kulmakertoimen virhe on pieni.",
-        "Sanon, että pisteet luetaan sovitetulta suoralta eikä yksittäisistä mittauspisteistä."
+        "Sanoin, että jokaisessa mittauksessa on satunnaisvirhe, jonka murtoviiva toistaisi.",
+        "Sanoin, että sovitettu suora kuvaa yleistä riippuvuutta ja kulkee pisteiden joukon keskeltä.",
+        "Perustelin, että kaukana toisistaan olevilla pisteillä $\\Delta y$ on suuri verrattuna lukemavirheeseen, joten kulmakertoimen virhe on pieni.",
+        "Sanoin, että pisteet luetaan sovitetulta suoralta eikä yksittäisistä mittauspisteistä."
       ],
       "model": "Jokaiseen mittaukseen kuuluu satunnaisvirhe, joten pisteet hajaantuvat mallin ympärille. Murtoviiva yhdistäisi myös nämä virheet ja antaisi jyrkästi vaihtelevan, epäuskottavan riippuvuuden. Sovitettu suora kulkee pisteiden joukon keskeltä ja kuvaa ilmiön yleistä riippuvuutta. Kulmakerroin $k = \\Delta y : \\Delta x$ lasketaan suoran kahdesta pisteestä, koska suoralla virheet on jo tasattu. Pisteet valitaan kaukana toisistaan, koska silloin $\\Delta y$ on suuri verrattuna lukemavirheeseen ja kulmakertoimen suhteellinen epävarmuus pienenee. Esimerkiksi $\\Delta x$:n kymmenkertaistaminen pienentää suhteellista epävarmuutta kymmenesosaan.",
       "optional": true

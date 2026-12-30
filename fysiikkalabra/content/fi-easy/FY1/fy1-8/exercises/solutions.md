@@ -121,7 +121,7 @@
 ## fy1-8-L1-06
 **Kysytty:** tutkimuksen muutettava muuttuja.
 **Periaate:** Muutettava muuttuja on se, jota tutkija muuttaa tarkoituksella. Mitattava muuttuja on se, jota mitataan ja jonka odotetaan muuttuvan. Vakioitavat muuttujat pidetään samoina kaikissa mittauksissa. Silloin muutoksen voi yhdistää muutettavaan muuttujaan.
-**Mallivastaus:** Muutettava muuttuja on veden lämpötila, koska oppilas valitsee sen itse. Mitattava muuttuja on sokeripalan liukenemisaika, jonka hän mittaa. Veden määrä ja sokeripalan koko vakioidaan eli pidetään samoina. Kello on mittalaite. Se ei ole tutkimuksen muuttuja.
+**Mallivastaus:** Muutettava muuttuja on veden lämpötila, koska opiskelija valitsee sen itse. Mitattava muuttuja on sokeripalan liukenemisaika, jonka hän mittaa. Veden määrä ja sokeripalan koko vakioidaan eli pidetään samoina. Kello on mittalaite. Se ei ole tutkimuksen muuttuja.
 
 ## fy1-8-L1-07
 **Kysytty:** mikä esitetyistä kysymyksistä on hyvä tutkimuskysymys.
@@ -158,14 +158,14 @@
 **Mallivastaus:** Suunnitelma korjataan käyttämällä molemmille kärryille samaa rampin kulmaa ja muuttamalla vain kärryn massaa. Alkuperäisessä suunnitelmassa massa ja kulma vaihtuvat yhtä aikaa. Siksi ajan ero ei kerro, kumpi sen aiheutti. Toistot ja tarkempi kello pienentävät satunnaisvirhettä ja mittauksen epävarmuutta, mutta ne eivät korjaa tätä suunnitteluvirhettä. Entistä raskaampi kärry ja jyrkempi ramppi pahentaisivat sitä.
 
 ## fy1-8-L2-07
-**Annettu:** taulukon pisteet $(t;\,s) = (0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; oppilaan lukema kulmakerroin on $3{,}3$
+**Annettu:** taulukon pisteet $(t;\,s) = (0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; opiskelijan lukema kulmakerroin on $3{,}3$
 **Kysytty:** auton nopeus $v$ yksikössä $\text{m/s}$ ja se, mitä luku $3{,}3$ kuvaa
-**Periaate:** Tasaisessa liikkeessä $s = vt$. Kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit. Kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akseleilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
+**Periaate:** Tasaisessa liikkeessä $s = vt$. Kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Opiskelija vaihtoi akselit. Kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akseleilta puuttuivat suureet ja yksiköt, joten lukemasta $3{,}3$ ei näe, mitä se kuvaa, ennen kuin akselit on nimetty.
 **Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta. Sovitettu suora kulkee esimerkiksi pisteiden $(2{,}0\,\text{s};\,0{,}60\,\text{m})$ ja $(8{,}0\,\text{s};\,2{,}40\,\text{m})$ kautta. Kulmakerroin luetaan kahdesta suoran pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Matka on metreinä ja aika sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $v = \dfrac{2{,}40\,\text{m} - 0{,}60\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{1{,}80\,\text{m}}{6{,}0\,\text{s}} = 0{,}30\,\text{m/s}$
-**Vastaus:** $0{,}30\,\text{m/s}$, kaksi merkitsevää numeroa kuten luetuissa pisteissä. Oppilaan luku $3{,}3$ on käänteisluku: $\dfrac{1}{0{,}30\,\text{m/s}} = 3{,}3\,\text{s/m}$. Oikein piirretyssä kuvaajassa $t$ on vaaka-akselilla ja $s$ pystyakselilla. Akseleilla ovat suure ja yksikkö, esimerkiksi $t\,(\text{s})$ ja $s\,(\text{m})$.
+**Vastaus:** $0{,}30\,\text{m/s}$, kaksi merkitsevää numeroa kuten luetuissa pisteissä. Opiskelijan luku $3{,}3$ on käänteisluku: $\dfrac{1}{0{,}30\,\text{m/s}} = 3{,}3\,\text{s/m}$. Oikein piirretyssä kuvaajassa $t$ on vaaka-akselilla ja $s$ pystyakselilla. Akseleilla ovat suure ja yksikkö, esimerkiksi $t\,(\text{s})$ ja $s\,(\text{m})$.
 **Järkevyys:** Matka kasvaa mittauspisteissä noin $0{,}6\,\text{m}$ joka kahden sekunnin aikana, joten nopeus on noin $0{,}3\,\text{m/s}$. Tulos on leluauton nopeuden luokkaa.
 
 ## fy1-8-L3-04

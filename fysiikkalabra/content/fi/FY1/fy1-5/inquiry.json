@@ -171,7 +171,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: lähtö 6,0 metrin kohdalta",
-      "intro": "Testaa ennuste 2. Nyt alkupaikka on $s_0 = 6{,}0\\,\\text{m}$ ja nopeus yhä $2{,}0\\,\\text{m/s}$. Muuta vain hetkeä $t$ ja kirjaa paikka $s$ ja matka $\\Delta s$ ainakin kolmella hetkellä $t > 0$, esimerkiksi $2{,}0\\,\\text{s}$, $4{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{s}$. Laske joka riville sekä paikka että matka jaettuna ajalla $t$.",
+      "intro": "Testaa ennuste 2. Nyt alkupaikka on $s_0 = 6{,}0\\,\\text{m}$ ja nopeus yhä $2{,}0\\,\\text{m/s}$. Muuta vain hetkeä $t$ ja kirjaa paikka $s$ ja matka $\\Delta s$ ainakin kolmella hetkellä $t > 0$, esimerkiksi $2{,}0\\,\\text{s}$, $4{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{s}$. Jaa joka rivillä sekä paikka että matka ajalla $t$.",
       "initial": {
         "s0": 6,
         "v": 2,
@@ -247,7 +247,7 @@
       "type": "interpret",
       "source": "example",
       "title": "Aineisto: kärryn paikka mitattuna",
-      "text": "Oppilas mittasi kärryn paikan mittanauhalla ja ajan sekuntikellolla (esimerkkiaineisto, ei oikea koe). Kärry liikkui suoralla radalla tasaisesti.\n\n| $t$ (s) | 0 | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 |\n|---|---|---|---|---|---|---|\n| $s$ (m) | 0,4 | 0,9 | 1,5 | 1,9 | 2,5 | 2,8 |\n\nPiirrä pisteet $(t, s)$-koordinaatistoon ja sovita niihin suora. Lue suoralta nopeus ja alkupaikka.",
+      "text": "Opiskelija mittasi kärryn paikan mittanauhalla ja ajan sekuntikellolla (esimerkkiaineisto, ei oikea koe). Kärry liikkui suoralla radalla tasaisesti.\n\n| $t$ (s) | 0 | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 |\n|---|---|---|---|---|---|---|\n| $s$ (m) | 0,4 | 0,9 | 1,5 | 1,9 | 2,5 | 2,8 |\n\nPiirrä pisteet $(t, s)$-koordinaatistoon ja sovita niihin suora. Lue suoralta nopeus ja alkupaikka.",
       "question": {
         "type": "choice",
         "prompt": "Mitä taulukosta voi päätellä?",

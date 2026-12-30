@@ -114,7 +114,7 @@
 **Kaava:** $$\begin{aligned} m_i &= \rho_i V_i \\ \bar{\rho} &= \dfrac{m_1 + m_2}{V_1 + V_2} \\ &= \dfrac{\rho_1 V_1 + \rho_2 V_2}{V_1 + V_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki suureet ovat yksiköissä $\text{g}$ ja $\text{cm}^3$.
 **Sijoitus:** Massat ovat $m_1 = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3} \cdot 100\,\text{cm}^3 = 270\,\text{g}$ ja $m_2 = 7{,}87\,\tfrac{\text{g}}{\text{cm}^3} \cdot 50\,\text{cm}^3 = 393{,}5\,\text{g}$, joten $\bar{\rho} = \dfrac{270\,\text{g} + 393{,}5\,\text{g}}{150\,\text{cm}^3} = 4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$
-**Mallivastaus b):** Tulos on liian suuri. Tavallisessa keskiarvossa kummallakin aineella on yhtä suuri paino, mutta alumiinin tilavuus on kaksinkertainen raudan tilavuuteen verrattuna. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
+**Mallivastaus b):** Tulos on liian suuri. Tavallisessa keskiarvossa kumpikin aine vaikuttaa yhtä paljon, mutta alumiinin tilavuus on kaksinkertainen raudan tilavuuteen verrattuna. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
 
 **Vastaus:** $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$, kolme merkitsevää numeroa kuten taulukon tiheyksissä $2{,}70\,\text{g/cm}^3$ ja $7{,}87\,\text{g/cm}^3$. Tilavuudet $100\,\text{cm}^3$ ja $50\,\text{cm}^3$ ovat tarkkoja arvoja, joten ne eivät rajoita tarkkuutta.
 **Järkevyys:** Tulos on alumiinin ja raudan tiheyksien välissä, ja lähempänä alumiinia, koska alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan. Kahden tiheyden tavallinen keskiarvo $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ olisi liian suuri.
@@ -178,25 +178,25 @@
 **Järkevyys:** Tiheys $920\,\tfrac{\text{kg}}{\text{m}^3}$ on sama kuin ruokaöljyn tai jään tiheys taulukossa, joten neste voi olla ruokaöljyä. Tarkistus pisteessä $V = 60\,\text{cm}^3$: $85\,\text{g}\,{+}\,0{,}92 \cdot 60\,\text{g} = 140\,\text{g}$, mitattu $140{,}5\,\text{g}$.
 
 ## fy1-7-L2-07
-**Annettu:** kappaleen massa $m = 107\,\text{g}$, mittalasin lukemat $V_1 = 60\,\text{ml}$ ja $V_2 = 72\,\text{ml}$; oppilaan tulos $\rho = 1{,}5\,\tfrac{\text{g}}{\text{cm}^3}$
-**Kysytty:** oppilaan virhe, oikea tiheys $\rho$ yksikössä $\text{g/cm}^3$ ja aine
+**Annettu:** kappaleen massa $m = 107\,\text{g}$, mittalasin lukemat $V_1 = 60\,\text{ml}$ ja $V_2 = 72\,\text{ml}$; opiskelijan tulos $\rho = 1{,}5\,\tfrac{\text{g}}{\text{cm}^3}$
+**Kysytty:** opiskelijan virhe, oikea tiheys $\rho$ yksikössä $\text{g/cm}^3$ ja aine
 **Periaate:** Vedensiirtymällä mitattu kappaleen tilavuus on mittalasin lukemien erotus. Mittalasin lukema $V_2$ sisältää myös veden, joka oli lasissa jo ennen upotusta. Tiheys on kappaleen massa jaettuna kappaleen tilavuudella.
 **Kaava:** $V = V_2 - V_1$ ja $\rho = \dfrac{m}{V}$
 **Muunnokset:** $V = 72\,\text{ml} - 60\,\text{ml} = 12\,\text{ml} = 12\,\text{cm}^3$, koska $1\,\text{ml} = 1\,\text{cm}^3$.
 **Sijoitus:** $\rho = \dfrac{107\,\text{g}}{12\,\text{cm}^3} = 8{,}92\,\tfrac{\text{g}}{\text{cm}^3}$
-**Vastaus:** Oppilas jakoi massan upotuksen jälkeisellä lukemalla $72\,\text{ml}$ eikä lukemien erotuksella, joten tilavuus oli kuusinkertainen ja tiheys liian pieni. Oikea tiheys on $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$, kaksi merkitsevää numeroa, koska tilavuus $12\,\text{ml}$ on kahden numeron luku. Taulukossa kuparin tiheys on $8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$, joten kappale voi olla kuparia, ei muovia.
+**Vastaus:** Opiskelija jakoi massan upotuksen jälkeisellä lukemalla $72\,\text{ml}$ eikä lukemien erotuksella, joten tilavuus oli kuusinkertainen ja tiheys liian pieni. Oikea tiheys on $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$, kaksi merkitsevää numeroa, koska tilavuus $12\,\text{ml}$ on kahden numeron luku. Taulukossa kuparin tiheys on $8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$, joten kappale voi olla kuparia, ei muovia.
 **Järkevyys:** Tulos $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$ on yli kahdeksan kertaa veden tiheys, mikä on metallille tavallista. Tilavuuden lukemien erotus on pienempi kuin kumpikaan lukema, joten erotuksessa on suhteellisesti enemmän epävarmuutta: jos kummankin lukeman epävarmuus on $1\,\text{ml}$, tilavuus on $12 \pm 2\,\text{ml}$ ja tiheys voi olla noin $7{,}6\text{–}10{,}7\,\tfrac{\text{g}}{\text{cm}^3}$.
 
 ## fy1-7-L3-04
 **Annettu:** kappaleen massa $m = 113\,\text{g}$, mittalasin lukemat $V_1 = 50{,}0\,\text{ml}$ ja $V_2 = 62{,}0\,\text{ml}$, ilmakuplan tilavuus $V_\text{k} = 2{,}0\,\text{ml}$; taulukosta kuparin tiheys $8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$ ja lyijyn $11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$
-**Kysytty:** kappaleen todellinen tiheys $\rho$ yksikössä $\text{g/cm}^3$, oppilaan saama tiheys $\rho'$, sen prosenttivirhe ja metallit, joihin tiheydet viittaavat
+**Kysytty:** kappaleen todellinen tiheys $\rho$ yksikössä $\text{g/cm}^3$, opiskelijan saama tiheys $\rho'$, sen prosenttivirhe ja metallit, joihin tiheydet viittaavat
 **Periaate:** Vedensiirtymällä mitattu tilavuus on lukemien erotus $V_2 - V_1$. Kupla syrjäyttää vettä kappaleen mukana, joten erotus sisältää kappaleen tilavuuden ja kuplan tilavuuden. Massa punnitaan erikseen, joten virhe tulee vain tilavuudesta.
 **Kaava:** $$\begin{aligned} V' &= V_2 - V_1 \\ V &= V' - V_\text{k} \\ \rho &= \dfrac{m}{V} \\ \rho' &= \dfrac{m}{V'} \\ p &= \dfrac{\rho' - \rho}{\rho} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** $1\,\text{ml} = 1\,\text{cm}^3$, joten $V' = 12{,}0\,\text{cm}^3$ ja $V_\text{k} = 2{,}0\,\text{cm}^3$.
-**Sijoitus:** $V' = 62{,}0\,\text{ml} - 50{,}0\,\text{ml} = 12{,}0\,\text{ml}$ ja $V = 12{,}0\,\text{cm}^3 - 2{,}0\,\text{cm}^3 = 10{,}0\,\text{cm}^3$. Todellinen tiheys on $\rho = \dfrac{113\,\text{g}}{10{,}0\,\text{cm}^3} = 11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ ja oppilaan tulos $\rho' = \dfrac{113\,\text{g}}{12{,}0\,\text{cm}^3} = 9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Virhe on $\dfrac{9{,}417 - 11{,}3}{11{,}3} \cdot 100\,\% = -16{,}7\,\%$.
+**Sijoitus:** $V' = 62{,}0\,\text{ml} - 50{,}0\,\text{ml} = 12{,}0\,\text{ml}$ ja $V = 12{,}0\,\text{cm}^3 - 2{,}0\,\text{cm}^3 = 10{,}0\,\text{cm}^3$. Todellinen tiheys on $\rho = \dfrac{113\,\text{g}}{10{,}0\,\text{cm}^3} = 11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ ja opiskelijan tulos $\rho' = \dfrac{113\,\text{g}}{12{,}0\,\text{cm}^3} = 9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Virhe on $\dfrac{9{,}417 - 11{,}3}{11{,}3} \cdot 100\,\% = -16{,}7\,\%$.
 **Vastaus:** Todellinen tiheys on $11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$, kolme merkitsevää numeroa, koska massa ja lukemat on annettu kolmella numerolla.
 
-Oppilaan tulos $9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on noin $17\,\%$ liian pieni, koska mitattu tilavuus oli liian suuri.
+Opiskelijan tulos $9{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on noin $17\,\%$ liian pieni, koska mitattu tilavuus oli liian suuri.
 
 Todellinen tiheys vastaa lyijyä ($11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$), mutta virheellinen tulos on lähempänä kuparia ($8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$), joten kuplan takia metalli voidaan tunnistaa väärin.
 

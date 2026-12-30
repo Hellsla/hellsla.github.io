@@ -40,7 +40,7 @@ Nopeus kasvaa joka sekunti $9{,}81\,\text{m/s}$, joten se on noin $39{,}2\,\text
 ```
 
 ### Massa ei vaikuta putoamiseen
-Kun ilmanvastusta ei ole, kaikki kappaleet putoavat samalla kiihtyvyydellä riippumatta massastaan. Tyhjiössä vasara ja höyhen putoavat yhtä nopeasti, ja kuulalla, jonka massa on $5\,\text{kg}$, on joka hetki sama nopeus kuin kuulalla, jonka massa on $1\,\text{kg}$. Syy selitetään myöhemmin voimien yhteydessä. Tässä luvussa massan merkityksettömyys on koetulos, jota tutkit itse.
+Kun ilmanvastusta ei ole, kaikki kappaleet putoavat samalla kiihtyvyydellä riippumatta massastaan. Tyhjiössä vasara ja höyhen putoavat yhtä nopeasti, ja kuulalla, jonka massa on $5\,\text{kg}$, on joka hetki sama nopeus kuin kuulalla, jonka massa on $1\,\text{kg}$. Syy selitetään myöhemmin voimien yhteydessä. Se, ettei massa vaikuta, on tässä luvussa koetulos, jonka tutkit itse.
 
 <svg data-fig="same-fall" data-style="house" viewBox="0 0 600 440" role="img" aria-label="Kaavakuva: kaksi teräspalloa, 1 kg ja 5 kg, putoavat levosta yhtä aikaa ilman ilmanvastusta; raskaampi pallo on suurempi. Pallot ovat jokaisella hetkellä, 0, 1 ja 2 sekuntia, samalla korkeudella, ja niiden nopeusnuolet ovat yhtä pitkät: 0; 9,81 ja 19,6 metriä sekunnissa. Katkoviiva kulkee molempien nuolten kärkien kautta." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-6-same-fall.webp" x="0" y="0" width="600" height="445" preserveAspectRatio="none"/>

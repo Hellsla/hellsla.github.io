@@ -4,7 +4,7 @@
       "id": "fy1-8-L1-01",
       "level": 1,
       "core": true,
-      "text": "Pallo vierii rinnettä alas. Oppilas mittaa sen kulkuajaksi käsikellolla $4{,}0\\,\\text{s}$. Ajanoton epävarmuus on $\\Delta t = 0{,}2\\,\\text{s}$. Kuinka suuri on ajan suhteellinen epävarmuus $\\varepsilon$ prosentteina?",
+      "text": "Pallo vierii rinnettä alas. Opiskelija mittaa sen kulkuajaksi käsikellolla $4{,}0\\,\\text{s}$. Ajanoton epävarmuus on $\\Delta t = 0{,}2\\,\\text{s}$. Kuinka suuri on ajan suhteellinen epävarmuus $\\varepsilon$ prosentteina?",
       "figure": "fy1-8/ramp-ball",
       "answer": 5.0,
       "unit": "%",
@@ -16,7 +16,7 @@
     {
       "id": "fy1-8-L1-02",
       "level": 1,
-      "text": "Oppilas kävelee kymmenen metrin matkan viisi kertaa. Hän mittaa ajat $12{,}3\\,\\text{s}$, $12{,}5\\,\\text{s}$, $12{,}2\\,\\text{s}$, $12{,}6\\,\\text{s}$ ja $12{,}4\\,\\text{s}$. Mikä on mittausten keskiarvo?",
+      "text": "Opiskelija kävelee kymmenen metrin matkan viisi kertaa. Hän mittaa ajat $12{,}3\\,\\text{s}$, $12{,}5\\,\\text{s}$, $12{,}2\\,\\text{s}$, $12{,}6\\,\\text{s}$ ja $12{,}4\\,\\text{s}$. Mikä on mittausten keskiarvo?",
       "answer": 12.4,
       "unit": "s",
       "tolerance": 0.02
@@ -57,7 +57,7 @@
     {
       "id": "fy1-8-L1-06",
       "level": 1,
-      "text": "Oppilas tutkii, miten veden lämpötila vaikuttaa siihen, kuinka kauan sokeripala liukenee. Hän laittaa saman kokoisia sokeripaloja samaan vesimäärään. Veden lämpötila on joka kerta eri. Hän mittaa, kuinka kauan palan liukeneminen kestää. Mikä on tutkimuksen muutettava muuttuja?",
+      "text": "Opiskelija tutkii, miten veden lämpötila vaikuttaa siihen, kuinka kauan sokeripala liukenee. Hän laittaa saman kokoisia sokeripaloja samaan vesimäärään. Veden lämpötila on joka kerta eri. Hän mittaa, kuinka kauan palan liukeneminen kestää. Mikä on tutkimuksen muutettava muuttuja?",
       "kind": [
         "concept"
       ],
@@ -67,7 +67,7 @@
       "choices": [
         {
           "text": "Veden lämpötila",
-          "feedback": "Oikein: muutettava muuttuja on se, jota tutkija muuttaa tarkoituksella. Tässä oppilas valitsee veden lämpötilan ja katsoo, miten liukenemisaika muuttuu.",
+          "feedback": "Oikein: muutettava muuttuja on se, jota tutkija muuttaa tarkoituksella. Tässä opiskelija valitsee veden lämpötilan ja katsoo, miten liukenemisaika muuttuu.",
           "correct": true
         },
         {
@@ -88,7 +88,7 @@
       "id": "fy1-8-L1-07",
       "level": 1,
       "core": true,
-      "text": "Oppilaat haluavat tutkia heiluria koulun fysiikan tunnilla yksinkertaisella kokeella. Mikä seuraavista on hyvä tutkimuskysymys?",
+      "text": "Opiskelijat haluavat tutkia heiluria koulun fysiikan tunnilla yksinkertaisella kokeella. Mikä seuraavista on hyvä tutkimuskysymys?",
       "kind": [
         "concept"
       ],
@@ -148,7 +148,7 @@
     {
       "id": "fy1-8-L1-09",
       "level": 1,
-      "text": "Oppilaat tutkivat, riippuuko leluauton kulkuaika rampin alapäästä maaliviivalle auton massasta. He lisäävät autoon painoja ($0\\,\\text{g}$, $50\\,\\text{g}$ ja $100\\,\\text{g}$). He käyttävät samaa ramppia ja samaa matkaa. He mittaavat ajan käsikellolla, jonka epävarmuus on $\\Delta t = 0{,}2\\,\\text{s}$. Päättele, mitkä väitteet tutkimussuunnitelmasta ovat tosia ja mitkä epätosia.",
+      "text": "Opiskelijat tutkivat, riippuuko leluauton kulkuaika rampin alapäästä maaliviivalle auton massasta. He lisäävät autoon painoja ($0\\,\\text{g}$, $50\\,\\text{g}$ ja $100\\,\\text{g}$). He käyttävät samaa ramppia ja samaa matkaa. He mittaavat ajan käsikellolla, jonka epävarmuus on $\\Delta t = 0{,}2\\,\\text{s}$. Päättele, mitkä väitteet tutkimussuunnitelmasta ovat tosia ja mitkä epätosia.",
       "kind": [
         "concept",
         "experiment"
@@ -249,7 +249,7 @@
     {
       "id": "fy1-8-L2-05",
       "level": 2,
-      "text": "Oppilas tutkii, vierivätkö kevyt ($50\\,\\text{g}$) ja raskas ($200\\,\\text{g}$) pallo saman rinteen alas yhtä nopeasti. Kuvassa pallot eroavat massan lisäksi myös koossa ja materiaalissa. Hän mittaa kummallakin pallolla viisi kulkuaikaa käsikellolla.\n\nHän päättelee: ”Raskas pallo on nopeampi, koska sen keskimääräinen aika on lyhyempi.”\n\nLaske kummankin pallon aikojen keskiarvo ja epävarmuus (puolet vaihteluvälistä). Kuinka monta prosenttia keskiarvojen erotus on epävarmuudesta? Päättele lisäksi, tukeeko aineisto oppilaan päätelmää. Nimeä myös yksi muuttuja, jota ei ole vakioitu.",
+      "text": "Opiskelija tutkii, vierivätkö kevyt ($50\\,\\text{g}$) ja raskas ($200\\,\\text{g}$) pallo saman rinteen alas yhtä nopeasti. Kuvassa pallot eroavat massan lisäksi myös koossa ja materiaalissa. Hän mittaa kummallakin pallolla viisi kulkuaikaa käsikellolla.\n\nHän päättelee: ”Raskas pallo on nopeampi, koska sen keskimääräinen aika on lyhyempi.”\n\nLaske kummankin pallon aikojen keskiarvo ja epävarmuus (puolet vaihteluvälistä). Kuinka monta prosenttia keskiarvojen erotus on epävarmuudesta? Päättele lisäksi, tukeeko aineisto opiskelijan päätelmää. Nimeä myös yksi muuttuja, jota ei ole vakioitu.",
       "figure": "fy1-8/two-balls-ramp",
       "kind": [
         "data",
@@ -298,7 +298,7 @@
       "id": "fy1-8-L2-06",
       "level": 2,
       "core": true,
-      "text": "Oppilas tutkii, vaikuttaako kärryn massa siihen, kuinka nopeasti kärry vierii rampin alas. Hänen suunnitelmansa on: ”Päästän kevyen kärryn loivaa ramppia alas ja raskaan kärryn jyrkkää ramppia alas ja vertaan aikoja.” Mikä muutos korjaa suunnitelman?",
+      "text": "Opiskelija tutkii, vaikuttaako kärryn massa siihen, kuinka nopeasti kärry vierii rampin alas. Hänen suunnitelmansa on: ”Päästän kevyen kärryn loivaa ramppia alas ja raskaan kärryn jyrkkää ramppia alas ja vertaan aikoja.” Mikä muutos korjaa suunnitelman?",
       "kind": [
         "error",
         "experiment"
@@ -329,7 +329,7 @@
     {
       "id": "fy1-8-L2-07",
       "level": 2,
-      "text": "Oppilas mittaa leluauton paikan eri ajanhetkillä (taulukko). Hän piirtää kuvaajan, jossa matka $s$ on vaaka-akselilla ja aika $t$ pystyakselilla. Akseleille ei ole merkitty suureita eikä yksiköitä. Hän lukee sovitetun suoran kulmakertoimeksi $3{,}3$ ja ilmoittaa sen auton nopeudeksi.\n\nPiirrä pisteisiin sovitettu suora oikein päin ($t$ vaaka-akselilla). Lue suoran kulmakerroin kahdesta suoran pisteestä, jotka ovat selvästi erillään. Mikä on auton nopeus? Vastaa yksikössä m/s ja selitä, mitä oppilaan luku $3{,}3$ oikeasti kuvaa.",
+      "text": "Opiskelija mittaa leluauton paikan eri ajanhetkillä (taulukko). Hän piirtää kuvaajan, jossa matka $s$ on vaaka-akselilla ja aika $t$ pystyakselilla. Akseleille ei ole merkitty suureita eikä yksiköitä. Hän lukee sovitetun suoran kulmakertoimeksi $3{,}3$ ja ilmoittaa sen auton nopeudeksi.\n\nPiirrä pisteisiin sovitettu suora oikein päin ($t$ vaaka-akselilla). Lue suoran kulmakerroin kahdesta suoran pisteestä, jotka ovat selvästi erillään. Mikä on auton nopeus? Vastaa yksikössä m/s ja selitä, mitä opiskelijan luku $3{,}3$ oikeasti kuvaa.",
       "kind": [
         "data",
         "graph",
@@ -373,7 +373,7 @@
     {
       "id": "fy1-8-L3-01",
       "level": 3,
-      "text": "Oppilas sovittaa mittauspisteisiin (matka ajan funktiona) kaksi suoraa. Jyrkimmän suoran kulmakerroin on $0{,}463\\,\\text{m/s}$. Loivimman suoran kulmakerroin on $0{,}397\\,\\text{m/s}$. Mittauspisteet mahtuvat näiden suorien väliin. Epävarmuudeksi otetaan puolet suorien kulmakertoimien erotuksesta. Kuinka suuri on nopeuden epävarmuus?",
+      "text": "Opiskelija sovittaa mittauspisteisiin (matka ajan funktiona) kaksi suoraa. Jyrkimmän suoran kulmakerroin on $0{,}463\\,\\text{m/s}$. Loivimman suoran kulmakerroin on $0{,}397\\,\\text{m/s}$. Mittauspisteet mahtuvat näiden suorien väliin. Epävarmuudeksi otetaan puolet suorien kulmakertoimien erotuksesta. Kuinka suuri on nopeuden epävarmuus?",
       "answer": 0.033,
       "unit": "m/s",
       "tolerance": 0.1,
@@ -384,7 +384,7 @@
     {
       "id": "fy1-8-L3-02",
       "level": 3,
-      "text": "Kuuma vesi jäähtyy kupissa. Lämpötila on $80{,}0\\,{}^\\circ\\text{C}$ hetkellä $t = 0\\,\\text{min}$, $68{,}0\\,{}^\\circ\\text{C}$ hetkellä $5{,}0\\,\\text{min}$, $52{,}0\\,{}^\\circ\\text{C}$ hetkellä $15{,}0\\,\\text{min}$ ja $47{,}0\\,{}^\\circ\\text{C}$ hetkellä $20{,}0\\,\\text{min}$.\n\nOppilaan hypoteesi on, että lämpötila laskee tasaisesti.\n\nLaske lämpötilan laskunopeus ensimmäisen viiden minuutin aikana ja viimeisen viiden minuutin aikana. Kuinka paljon suurempi ensimmäinen laskunopeus on? Vastaa yksikössä K/min.",
+      "text": "Kuuma vesi jäähtyy kupissa. Lämpötila on $80{,}0\\,{}^\\circ\\text{C}$ hetkellä $t = 0\\,\\text{min}$, $68{,}0\\,{}^\\circ\\text{C}$ hetkellä $5{,}0\\,\\text{min}$, $52{,}0\\,{}^\\circ\\text{C}$ hetkellä $15{,}0\\,\\text{min}$ ja $47{,}0\\,{}^\\circ\\text{C}$ hetkellä $20{,}0\\,\\text{min}$.\n\nOpiskelijan hypoteesi on, että lämpötila laskee tasaisesti.\n\nLaske lämpötilan laskunopeus ensimmäisen viiden minuutin aikana ja viimeisen viiden minuutin aikana. Kuinka paljon suurempi ensimmäinen laskunopeus on? Vastaa yksikössä K/min.",
       "answer": 1.4,
       "unit": "K/min",
       "tolerance": 0.02,
@@ -408,7 +408,7 @@
     {
       "id": "fy1-8-L3-04",
       "level": 3,
-      "text": "Oppilas tutki, vaikuttaako pallon massa vierimisaikaan (vrt. kevyen ja raskaan pallon mittaukset). Viiden toiston keskiarvot ovat $\\bar{t}_{50} = 3{,}12\\,\\text{s} \\pm 0{,}04\\,\\text{s}$ ja $\\bar{t}_{200} = 3{,}08\\,\\text{s} \\pm 0{,}04\\,\\text{s}$ (epävarmuus on puolet vaihteluvälistä). Oppilaan hypoteesi oli, että raskas pallo vierii rinteen alas nopeammin. Käsikellon ajanoton epävarmuudeksi arvioitiin yhdessä mittauksessa $0{,}15\\,\\text{s}$. Arvio sisältää reaktioajan. Reaktioaika voi olla eri suuri eri mittaussarjoissa, esimerkiksi eri ajanottajalla tai eri kerralla. Siksi se ei näy kokonaan viiden peräkkäisen toiston hajonnassa.\n\nPohdinnassa lukee: ”Koe onnistui hyvin. Raskaan pallon keskiarvo on pienempi, joten hypoteesi oli oikein. Virheitä oli vähän.”\n\nKuinka moninkertainen käsiajanoton epävarmuus $0{,}15\\,\\text{s}$ on keskiarvojen erotukseen verrattuna? Perustele sen avulla ja tulosten väleillä, mitä pohdinnan väitteitä aineisto tukee ja mitä ei. Kirjoita pohdintaan kaksi parempaa lausetta.",
+      "text": "Opiskelija tutki, vaikuttaako pallon massa vierimisaikaan (vrt. kevyen ja raskaan pallon mittaukset). Viiden toiston keskiarvot ovat $\\bar{t}_{50} = 3{,}12\\,\\text{s} \\pm 0{,}04\\,\\text{s}$ ja $\\bar{t}_{200} = 3{,}08\\,\\text{s} \\pm 0{,}04\\,\\text{s}$ (epävarmuus on puolet vaihteluvälistä). Opiskelijan hypoteesi oli, että raskas pallo vierii rinteen alas nopeammin. Käsikellon ajanoton epävarmuudeksi arvioitiin yhdessä mittauksessa $0{,}15\\,\\text{s}$. Arvio sisältää reaktioajan. Reaktioaika voi olla eri suuri eri mittaussarjoissa, esimerkiksi eri ajanottajalla tai eri kerralla. Siksi se ei näy kokonaan viiden peräkkäisen toiston hajonnassa.\n\nPohdinnassa lukee: ”Koe onnistui hyvin. Raskaan pallon keskiarvo on pienempi, joten hypoteesi oli oikein. Virheitä oli vähän.”\n\nKuinka moninkertainen käsiajanoton epävarmuus $0{,}15\\,\\text{s}$ on keskiarvojen erotukseen verrattuna? Perustele sen avulla ja tulosten väleillä, mitä pohdinnan väitteitä aineisto tukee ja mitä ei. Kirjoita pohdintaan kaksi parempaa lausetta.",
       "kind": [
         "data",
         "reasoning",
@@ -444,7 +444,7 @@
     {
       "id": "fy1-8-L3-05",
       "level": 3,
-      "text": "Oppilas suunnittelee tutkimuksen kysymykseen ”Riippuuko veden jäähtymisnopeus astian materiaalista?” Hän kaataa yhtä monta desilitraa $80\\,{}^\\circ\\text{C}$ vettä kolmeen samankokoiseen astiaan (lasi, metalli, muovi). Hän lukee lämpötilan joka minuutti. Muutettava muuttuja on astian materiaali. Mitattava muuttuja on lämpötilan lasku.\n\nEsikokeen lasiastian lämpötilat ovat taulukossa. Arvioi alun jäähtymisnopeus taulukon kolmen ensimmäisen minuutin muutoksesta. Lämpötilan laskun epävarmuudeksi arvioidaan $\\Delta T_\\text{lasku} = 1{,}0\\,\\text{K}$. Lämpötilan laskun suhteellinen epävarmuus saa olla enintään $5{,}0\\,\\%$. Oleta, että alun jäähtymisnopeus on kaikissa astioissa suunnilleen sama kuin lasiastiassa. Oleta myös, että nopeus pysyy vakiona.\n\nKuinka pitkä mittausjakso vähintään pitää suunnitella? Nimeä lisäksi kolme vakioitavaa suuretta perusteluineen ja kerro, miten kolmen astian jäähtymiskäyriä verrataan.",
+      "text": "Opiskelija suunnittelee tutkimuksen kysymykseen ”Riippuuko veden jäähtymisnopeus astian materiaalista?” Hän kaataa yhtä monta desilitraa $80\\,{}^\\circ\\text{C}$ vettä kolmeen samankokoiseen astiaan (lasi, metalli, muovi). Hän lukee lämpötilan joka minuutti. Muutettava muuttuja on astian materiaali. Mitattava muuttuja on lämpötilan lasku.\n\nEsikokeen lasiastian lämpötilat ovat taulukossa. Arvioi alun jäähtymisnopeus taulukon kolmen ensimmäisen minuutin muutoksesta. Lämpötilan laskun epävarmuudeksi arvioidaan $\\Delta T_\\text{lasku} = 1{,}0\\,\\text{K}$. Lämpötilan laskun suhteellinen epävarmuus saa olla enintään $5{,}0\\,\\%$. Oleta, että alun jäähtymisnopeus on kaikissa astioissa suunnilleen sama kuin lasiastiassa. Oleta myös, että nopeus pysyy vakiona.\n\nKuinka pitkä mittausjakso vähintään pitää suunnitella? Nimeä lisäksi kolme vakioitavaa suuretta perusteluineen ja kerro, miten kolmen astian jäähtymiskäyriä verrataan.",
       "kind": [
         "data",
         "model",
