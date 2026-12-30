@@ -31,7 +31,7 @@
     {
      "options": [
       {
-       "text": "Punaista valoa lisää"
+       "text": "Lisätään punaista valoa"
       },
       {
        "text": "Valaistaan pidempään"
@@ -212,7 +212,7 @@
      "f": false
     },
     {
-     "p": "Se pienenee **neljäsosaan**, koska säteily jakautuu nelinkertaiselle pallon pinnalle."
+     "p": "Se pienenee **neljäsosaan**, koska säteily jakautuu pallon pinnalle, jonka ala on nelinkertainen."
     },
     {
      "math": "\\dot{H}_2 = \\dot{H}_1 \\left(\\frac{r_1}{r_2}\\right)^2",
@@ -237,7 +237,7 @@
      "f": false
     },
     {
-     "p": "**a)** Kuinka suuri on aktiivisuus $15\\,\\text{h}$ kuluttua?",
+     "p": "**a)** Kuinka suuri on aktiivisuus $15\\,\\text{h}$:n kuluttua?",
      "f": false
     },
     {
@@ -304,7 +304,7 @@
      "f": "x"
     },
     {
-     "p": "Yksi röntgenfotoni kantaa yli $30\\,000$-kertaisen energian.",
+     "p": "Yhden röntgenfotonin energia on yli $30\\,000$-kertainen punaisen fotonin energiaan verrattuna.",
      "f": "x"
     }
    ],

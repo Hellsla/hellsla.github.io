@@ -178,7 +178,7 @@
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Sähkökentän voima varaukseen on $\\overline{F} = Q\\overline{E}$. Positiiviseen varaukseen voima osoittaa kentän suuntaan ja negatiiviseen kenttää vastaan.",
+    "**Periaate:** Sähkökentän voima varaukseen on $\\overline{F} = Q\\overline{E}$. Positiiviseen varaukseen kohdistuva voima osoittaa kentän suuntaan ja negatiiviseen kohdistuva kenttää vastaan.",
     "**Päätelmä:** Elektronin varaus on negatiivinen, joten voima osoittaa kenttää vastaan eli vasemmalle."
    ]
   },
@@ -196,7 +196,7 @@
    ],
    "figure": "fy6-11/fq-graph",
    "nimi": "Kentän voimakkuus mittauksesta",
-   "kysymys": "Kuvassa on pienen pallon sähköinen voima pallon varauksen funktiona, kun pallo on aina samassa kohdassa levyjen välissä. Lue kuvasta voima varauksella $4{,}0\\,\\text{nC}$ ja laske kentän voimakkuus pallon kohdalla.",
+   "kysymys": "Kuvassa on pieneen palloon kohdistuva sähköinen voima pallon varauksen funktiona, kun pallo on aina samassa kohdassa levyjen välissä. Lue kuvasta voima varauksella $4{,}0\\,\\text{nC}$ ja laske kentän voimakkuus pallon kohdalla.",
    "answer": 29.75,
    "unit": "kN/C",
    "tolerance": 0.05,
@@ -341,7 +341,7 @@
    "choices": [
     {
      "text": "Se kasvaa, koska varaus siirtyy kauemmas lähtöpaikastaan.",
-     "feedback": "Etäisyys ei ratkaise vaan kentän työn merkki. Kenttä tekee työtä varaukseen, joten energia pienenee."
+     "feedback": "Ratkaisevaa ei ole etäisyys vaan kentän tekemän työn merkki. Kenttä tekee työtä varaukseen, joten energia pienenee."
     },
     {
      "text": "Se pienenee, koska kenttä tekee positiivista työtä.",
@@ -420,7 +420,7 @@
     },
     {
      "value": 0.018,
-     "feedback": "Korotit jännitteen ensimmäiseen potenssiin. Energia on $\\tfrac12 CU^2$, ja jännite on neliössä."
+     "feedback": "Et korottanut jännitettä toiseen potenssiin. Energia on $\\tfrac12 CU^2$, ja jännite on neliössä."
     }
    ],
    "ratkaisu": [
@@ -515,7 +515,7 @@
     "fy6-14"
    ],
    "nimi": "LED ei syty",
-   "kysymys": "Oppilas kytkee LEDin ja etuvastuksen sarjaan paristoon, mutta LED ei pala. Kun hän kääntää LEDin toisin päin, se syttyy. Mikä selittää havainnon?",
+   "kysymys": "Opiskelija kytkee LEDin ja etuvastuksen sarjaan paristoon, mutta LED ei pala. Kun hän kääntää LEDin toisin päin, se syttyy. Mikä selittää havainnon?",
    "choices": [
     {
      "text": "LED oli aluksi rikki, ja kääntäminen korjasi sen jotenkin.",
@@ -537,7 +537,7 @@
    ],
    "ratkaisu": [
     "**Periaate:** Diodi ja LED johtavat vain päästösuuntaan, kun jännite ylittää kynnysjännitteen. Estosuunnassa virta on nolla.",
-    "**Päätelmä:** LED syttyi vasta käännettäessä, joten se oli ensin estosuunnassa. Päästösuunnassa anodi on kohti plusnapaa."
+    "**Päätelmä:** LED syttyi vasta, kun se käännettiin, joten se oli ensin estosuunnassa. Päästösuunnassa anodi on kohti plusnapaa."
    ]
   },
   {
@@ -698,7 +698,7 @@
     "fy6-12"
    ],
    "nimi": "Elektronisuihkun vauhti",
-   "kysymys": "Elektroni lähtee levosta ja kiihtyy sähkökentässä $300\\,\\text{V}$:n jännitteen läpi. Laske elektronin vauhti jännitteen jälkeen. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$, ja painovoima jätetään huomiotta.",
+   "kysymys": "Elektroni lähtee levosta ja kiihtyy sähkökentässä $300\\,\\text{V}$:n jännitteen läpi. Laske elektronin vauhti kiihdytyksen lopussa. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$, ja painovoima jätetään huomiotta.",
    "answer": 10272400.0,
    "unit": "m/s",
    "tolerance": 0.02,
@@ -767,7 +767,7 @@
    ],
    "figure": "fy6-13/ex-qu2",
    "nimi": "Kondensaattorin purkausteho",
-   "kysymys": "Kuvassa on kondensaattorin jännite sen varauksen funktiona latauksen aikana. Kondensaattori on varattu kuvan loppupisteeseen asti ja puretaan sitten täysin ajassa $0{,}20\\,\\text{ms}$. Laske keskimääräinen purkausteho.",
+   "kysymys": "Kuvassa on kondensaattorin jännite sen varauksen funktiona latauksen aikana. Kondensaattori ladataan kuvan loppupisteeseen asti ja puretaan sitten kokonaan ajassa $0{,}20\\,\\text{ms}$. Laske keskimääräinen purkausteho.",
    "answer": 2.4,
    "unit": "W",
    "tolerance": 0.03,
@@ -837,7 +837,7 @@
    ],
    "figure": "fy6-15/ex-askel",
    "nimi": "Askeljännite",
-   "kysymys": "Maahan on pudonnut sähköjohto, ja kuvassa on maan potentiaali etäisyyden funktiona johtimen kosketuskohdasta. Henkilö seisoo niin, että hänen toinen jalkansa on $2{,}0\\,\\text{m}$ ja toinen $3{,}0\\,\\text{m}$ päässä kosketuskohdasta. Kehon resistanssi jalalta jalalle on $4{,}0\\,\\text{k}\\Omega$. Laske kehon läpi kulkeva virta milliampeereina.",
+   "kysymys": "Maahan on pudonnut sähköjohto, ja kuvassa on maan potentiaali johtimen kosketuskohdasta mitatun etäisyyden funktiona. Henkilö seisoo niin, että hänen toinen jalkansa on $2{,}0\\,\\text{m}$:n ja toinen $3{,}0\\,\\text{m}$:n päässä kosketuskohdasta. Kehon resistanssi jalalta jalalle on $4{,}0\\,\\text{k}\\Omega$. Laske kehon läpi kulkeva virta milliampeereina.",
    "answer": 50.0,
    "unit": "mA",
    "tolerance": 0.03,
@@ -890,7 +890,7 @@
     "**Kuvasta:** Teho on $11\\,\\text{kW}$ ajan $2{,}0\\,\\text{h}$ ja $5{,}5\\,\\text{kW}$ ajan $1{,}0\\,\\text{h}$ (väli $2{,}0\\ldots 3{,}0\\,\\text{h}$).",
     "**Periaate ja ratkaisu symbolisesti:** Energia on teho kertaa aika, ja vaihtelevalla teholla se on kuvaajan alle jäävä pinta-ala: $W = P_1 t_1 + P_2 t_2$. Matka on $s = \\dfrac{W}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km}$.",
     "**Sijoitus:** $W = 11\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} + 5{,}5\\,\\text{kW} \\cdot 1{,}0\\,\\text{h} = 27{,}5\\,\\text{kWh}$ ja $s = \\dfrac{27{,}5\\,\\text{kWh}}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km} = 153\\,\\text{km}$.",
-    "**Järkevyys:** Kolmen tunnin latauksella saadaan noin $28\\,\\text{kWh}$, joka riittää sadan kilometrin ajoon ja vähän yli. Matka on tavallisen sähköauton arkipäivän ajoa."
+    "**Järkevyys:** Kolmen tunnin latauksella saadaan noin $28\\,\\text{kWh}$, joka riittää noin $150$ kilometrin ajoon. Matka on pidempi kuin tavallinen arkipäivän ajomatka."
    ]
   },
   {
@@ -945,7 +945,7 @@
     "fy6-13"
    ],
    "nimi": "Eriste kondensaattorin väliin",
-   "kysymys": "Oppilas lataa levykondensaattorin jännitelähteellä, irrottaa lähteen ja työntää sitten levyjen väliin eristelevyn, joka täyttää levyjen välin kokonaan ja jonka suhteellinen permittiivisyys on $3{,}0$. Mitä jännitemittari näyttää eristeen työntämisen jälkeen?",
+   "kysymys": "Opiskelija lataa levykondensaattorin jännitelähteellä, irrottaa lähteen ja työntää sitten levyjen väliin eristelevyn, joka täyttää levyjen välin kokonaan ja jonka suhteellinen permittiivisyys on $3{,}0$. Mitä jännitemittari näyttää eristeen työntämisen jälkeen?",
    "choices": [
     {
      "text": "Jännite pysyy samana, koska jännite on aina jännitelähteen eikä kondensaattorin ominaisuus.",

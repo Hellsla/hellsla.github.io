@@ -155,7 +155,7 @@
         "fy4-6",
         "fy4-3"
       ],
-      "text": "Moottorikelkka vetää jäätyneellä järvellä kahta rekeä peräkkäin. Kelkan ja etummaisen reen A välissä on köysi 1. Reen A ja takimmaisen reen B välissä on köysi 2. Köydet ovat vaakasuorat ja kevyet.\n\n| Reki | Massa kuormineen |\n|---|---|\n| A | $120\\,\\text{kg}$ |\n| B | $80\\,\\text{kg}$ |\n\nKummankin reen ja lumen välinen liukukitkakerroin on $0{,}10$. Kelkka lähtee liikkeelle niin, että reet kiihtyvät tasaisesti $0{,}50\\,\\text{m/s}^2$. Ilmanvastusta ei oteta huomioon.",
+      "text": "Moottorikelkka vetää jäätyneellä järvellä kahta rekeä peräkkäin. Kelkan ja etummaisen reen A välissä on köysi 1. Reen A ja takimmaisen reen B välissä on köysi 2. Köydet ovat vaakasuorat ja kevyet.\n\n| Reki | Massa kuormineen |\n|---|---|\n| A | $120\\,\\text{kg}$ |\n| B | $80\\,\\text{kg}$ |\n\nKummankin reen ja lumen välinen liukukitkakerroin on $0{,}10$. Kelkka lähtee liikkeelle niin, että reet kiihtyvät tasaisesti kiihtyvyydellä $0{,}50\\,\\text{m/s}^2$. Ilmanvastusta ei oteta huomioon.",
       "parts": [
         {
           "id": "a",
@@ -634,7 +634,7 @@
         "fy1-3",
         "fy1-8"
       ],
-      "text": "Opiskelijaryhmä määritti lepokitkakertoimen kahden pinnan välillä. Toinen pinta oli puhelimen silikonikuori. Toinen pinta oli kovakantisen kirjan kansi. Tässä on ote ryhmän raportista:\n\n> Asetimme puhelimen kirjan kannelle ja nostimme kirjan toista reunaa käsin, kunnes puhelin lähti liukumaan. Luimme kulman kulmamittarista, jonka vieressä kuvasimme mittauksen puhelimella. Toistimme mittauksen viisi kertaa.\n>\n> | Mittaus | 1 | 2 | 3 | 4 | 5 |\n> |---|---|---|---|---|---|\n> | $\\alpha_0$ | $22^\\circ$ | $24^\\circ$ | $21^\\circ$ | $23^\\circ$ | $33^\\circ$ |\n>\n> Mittauksessa 5 kirjaa nostettiin nykäisten, koska nostaja oli kiireinen.\n>\n> Laskimme lepokitkakertoimen suurimmasta kulmasta, koska silloin puhelin varmasti liukui: $\\mu_0 = \\sin 33^\\circ = 0{,}54$. Johtopäätös: silikonikuoren lepokitkakerroin on $0{,}54$, joten puhelin pysyy paikallaan kaikilla alle $33^\\circ$:n kaltevilla pinnoilla.",
+      "text": "Opiskelijaryhmä määritti lepokitkakertoimen kahden pinnan välillä. Toinen pinta oli puhelimen silikonikuori. Toinen pinta oli kovakantisen kirjan kansi. Tässä on ote ryhmän raportista:\n\n> Asetimme puhelimen kirjan kannelle ja nostimme kirjan toista reunaa käsin, kunnes puhelin lähti liukumaan. Luimme kulman kulmamittarista, ja kuvasimme mittauksen toisella puhelimella. Toistimme mittauksen viisi kertaa.\n>\n> | Mittaus | 1 | 2 | 3 | 4 | 5 |\n> |---|---|---|---|---|---|\n> | $\\alpha_0$ | $22^\\circ$ | $24^\\circ$ | $21^\\circ$ | $23^\\circ$ | $33^\\circ$ |\n>\n> Mittauksessa 5 kirjaa nostettiin nykäisten, koska nostaja oli kiireinen.\n>\n> Laskimme lepokitkakertoimen suurimmasta kulmasta, koska silloin puhelin varmasti liukui: $\\mu_0 = \\sin 33^\\circ = 0{,}54$. Johtopäätös: silikonikuoren lepokitkakerroin on $0{,}54$, joten puhelin pysyy paikallaan kaikilla alle $33^\\circ$:n kaltevilla pinnoilla.",
       "parts": [
         {
           "id": "a",
@@ -642,7 +642,7 @@
           "points": 5,
           "text": "Määritä lepokitkakerroin oikein ryhmän tuloksista. Arvioi tuloksen epävarmuus.",
           "hints": [
-            "Mikä voima ylittää rajansa, kun puhelin lähtee liukumaan? Miten kulma liittyy lepokitkakertoimeen?",
+            "Mikä voima on saavuttanut ylärajansa, kun puhelin lähtee liukumaan? Miten kulma liittyy lepokitkakertoimeen?",
             "Rajakulmalla $mg\\sin\\alpha_0 = \\mu_0 mg\\cos\\alpha_0$, joten $\\mu_0 = \\tan\\alpha_0$. Keskiarvo ja vaihteluväli kertovat tuloksen ja sen epävarmuuden.",
             "Lue raportin teksti: onko jokin mittaus tehty eri tavalla kuin muut? Käsittele se perustellusti ennen keskiarvoa. Laske epävarmuus arvojen $\\tan\\alpha_\\text{min}$ ja $\\tan\\alpha_\\text{max}$ avulla."
           ],
@@ -851,7 +851,7 @@
           "points": 5,
           "text": "Isä väittää: ”Minä liu'un pellolla pidemmälle kuin lapset, koska olen raskaampi.” Arvioi väite ensin a- ja b-kohdan mallilla. Arvioi väite sitten niin, että otat huomioon ilmanvastuksen.",
           "hints": [
-            "Mitkä a- ja b-kohdan yhtälöissä riippuu massasta? Mitä massalle tapahtuu liikeyhtälössä?",
+            "Mitkä a- ja b-kohdan yhtälöiden termit riippuvat massasta? Mitä massalle tapahtuu liikeyhtälössä?",
             "Mallissa painon osa ja kitka ovat verrannollisia massaan, joten massa supistuu. Ilmanvastus ei riipu massasta. Se riippuu nopeudesta, koosta ja asennosta.",
             "Kirjoita liikeyhtälö ilmanvastuksen kanssa ja jaa se massalla. Miten ilmanvastuksen osuus kiihtyvyydestä muuttuu, kun massa kasvaa mutta ilmanvastus kasvaa vain vähän?"
           ],
@@ -1115,7 +1115,7 @@
           "points": 3,
           "text": "Laske hissin nopeus hetkellä $3{,}0\\,\\text{s}$ ja kerro sen suunta.",
           "hints": [
-            "Hissi on levossa hetkellä $1{,}0\\,\\text{s}$, ja kiihtyvyys on sen jälkeen vakio. Millä yhtälöllä nopeus muuttuu?",
+            "Hissi on levossa hetkellä $1{,}0\\,\\text{s}$, ja kiihtyvyys on sen jälkeen vakio. Mistä yhtälöstä saat nopeuden?",
             "Kun kiihtyvyys on vakio, $v = v_0 + a\\,\\Delta t$. Alkunopeuden ja keston saat kuvaajasta.",
             "Aikaväli on $\\Delta t = 3{,}0\\,\\text{s} - 1{,}0\\,\\text{s}$, ja alkunopeus on nolla. Sijoita a-kohdan kiihtyvyys etumerkkeineen."
           ],

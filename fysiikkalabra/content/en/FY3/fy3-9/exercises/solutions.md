@@ -331,7 +331,7 @@ h &= \dfrac{399.5\,\text{kPa} - 101\,\text{kPa}}{9.81\,\tfrac{\text{kPa}}{\text{
 
 A water column of thirty metres adds about $3 \cdot 101\,\text{kPa}$ of pressure, and the atmospheric pressure is added on top of that. The ratio of the volumes is $6.0\,\textsf{l} : 1.5\,\textsf{l} = 4.0$, that is, the volume is a quarter.
 
-The ratios are inverse, as Boyle's law requires.
+The ratios are equal, as Boyle's law requires.
 **Reasonableness:** The row $h = 20.0\,\text{m}$ of the table gives the pressure $297\,\text{kPa}$, that is, about three times the atmospheric pressure, and the volume $2.0\,\textsf{l}$, that is, a third.
 
 Every additional $10\,\text{m}$ adds about $98\,\text{kPa}$ of pressure, that is, about one atmospheric pressure, so at the depth $30\,\text{m}$ the pressure is about $4$ times and the volume a quarter, $6.0\,\textsf{l} : 4 = 1.5\,\textsf{l}$.

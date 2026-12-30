@@ -56,7 +56,7 @@
  },
  "virheet": {
   "voima-cm": "Pituus on vielä senttimetreinä. Kaavassa $F_\\text{M}=I\\ell B$ pituuden pitää olla metreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
-  "voima-mt": "Magneettivuon tiheys on vielä milliteslalukuna. Muunna se tesloiksi: $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
+  "voima-mt": "Magneettivuon tiheys on vielä millitesloina. Muunna se tesloiksi: $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
   "virta-cm": "Pituus on vielä senttimetreinä. Muunna se metreiksi ennen sijoitusta: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
   "virta-mn": "Voima on vielä millinewtoneina. Muunna se newtoneiksi: $1\\,\\text{mN}=0{,}001\\,\\text{N}$.",
   "pituus-m": "Tulos on vielä metreinä. Kysytty yksikkö on senttimetri: $1\\,\\text{m}=100\\,\\text{cm}$.",

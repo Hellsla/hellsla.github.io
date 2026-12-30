@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d339980453de9a08
+CONTENT-HASH: 1916f133d587aaf9
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- mm-massa: the question says "tukipiste", the bucket and sign situations a fixing point and a wall.
+None.
 
 ## Checked
-Round 2 (delta). All 12 `testit` and all 900 generated rows (answers and both error values) recomputed with own formulas (Decimal, half up, 3 s.f.): no differences. Changed texts read in fi, en and fi-easy. The round 1 blocker is fixed: $g$ is given in all three mm-massa situations in every language.
+- The force is the weight G = mg of the body: right.

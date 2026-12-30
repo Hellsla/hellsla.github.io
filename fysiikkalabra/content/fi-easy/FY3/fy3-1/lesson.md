@@ -216,6 +216,6 @@ Arkikielessä sanotaan ”painan 70 kiloa”, mutta kilogramma on massan yksikk�
 - Paino on voima: $G = m g$. Massa kertoo, kuinka paljon ainetta kappaleessa on, ja se on sama kaikkialla.
 - $g = 9{,}81\,\text{m/s}^2$ Maan pinnalla, joten yhden kilogramman massan paino Maassa on $9{,}81\,\text{N}$. Kuussa $g = 1{,}62\,\text{m/s}^2$ ja Marsissa $3{,}71\,\text{m/s}^2$.
 
-<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: sama reppu riippuu jousivaa&#x27;assa Maassa ja Kuussa. Maassa jousi venyy pitkäksi. Kuussa jousi venyy vain kuudesosan siitä, koska Kuu vetää reppua kuusi kertaa heikommin. Venymät on piirretty mittakaavassa." style="max-width:100%;font-size:24px">
+<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: sama reppu riippuu voimamittarissa Maassa ja Kuussa. Maassa jousi venyy pitkäksi. Kuussa jousi venyy vain kuudesosan siitä, koska Kuu vetää reppua vain noin kuudesosan voimalla Maahan verrattuna. Venymät on piirretty mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-1-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
 </svg>

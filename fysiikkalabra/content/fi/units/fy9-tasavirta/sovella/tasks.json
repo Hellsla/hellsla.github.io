@@ -102,7 +102,7 @@
      "hints": [
       "Mihin raitoihin katkeaminen vaikuttaa? Muuttuuko ehjien raitojen jännite, kun yksi haara poistuu?",
       "Rinnankytkennässä jokaisen haaran yli on sama jännite, ja kokonaisvirta on haarojen virtojen summa: $I = I_1 + I_2 + \\dots$",
-      "Päättele ensin, mitä yhdelle ehjälle raidalle tapahtuu. Laske sitten, montako raitaa johtaa virtaa, ja käytä lauseketta $P = UI$. Mieti lopuksi, minkä lasin kohdan lämmitys loppuu."
+      "Päättele ensin, mitä yhdelle ehjälle raidalle tapahtuu. Laske sitten, montako raitaa johtaa virtaa, ja käytä lauseketta $P = UI$. Mieti lopuksi, missä kohdassa lasi ei enää lämpene."
      ],
      "criteria": [
       {
@@ -352,7 +352,7 @@
     "fy1-4",
     "fy6-6"
    ],
-   "text": "Opiskelijat tutkivat taskulampun paristokoteloa, jossa on kolme uutta AA-paristoa sarjassa. Kotelon napoihin kytkettiin säätövastus ja virtamittari sarjaan sekä jännitemittari kotelon napoihin. Säätövastusta muutettiin, ja jokaisella asetuksella luettiin virta $I$ ja napajännite $U$.\n\n| $I\\ (\\text{A})$ | $U\\ (\\text{V})$ |\n|---|---|\n| $0{,}10$ | $4{,}56$ |\n| $0{,}25$ | $4{,}43$ |\n| $0{,}40$ | $4{,}34$ |\n| $0{,}60$ | $4{,}18$ |\n| $0{,}80$ | $4{,}06$ |\n| $1{,}00$ | $3{,}89$ |",
+   "text": "Opiskelijat tutkivat taskulampun paristokoteloa, jossa on kolme uutta AA-paristoa sarjassa. Kotelon napoihin kytkettiin sarjaan säätövastus ja virtamittari, ja jännitemittari kytkettiin kotelon napojen välille. Säätövastusta muutettiin, ja jokaisella asetuksella luettiin virta $I$ ja napajännite $U$.\n\n| $I\\ (\\text{A})$ | $U\\ (\\text{V})$ |\n|---|---|\n| $0{,}10$ | $4{,}56$ |\n| $0{,}25$ | $4{,}43$ |\n| $0{,}40$ | $4{,}34$ |\n| $0{,}60$ | $4{,}18$ |\n| $0{,}80$ | $4{,}06$ |\n| $1{,}00$ | $3{,}89$ |",
    "parts": [
     {
      "id": "a",
@@ -473,7 +473,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Tulos on ekstrapolaatio yli kuusinkertaiseen virtaan mittausalueen ulkopuolelle; se olettaa, että $R_\\text{s}$ pysyy samana suurilla virroilla, joten se on vain arvio."
+       "detail": "Tulos on ekstrapoloitu kauas mittausalueen ulkopuolelle: virta on yli kuusinkertainen suurimpaan mitattuun virtaan verrattuna. Oletuksena on, että $R_\\text{s}$ pysyy samana suurilla virroilla, joten tulos on vain arvio."
       }
      ]
     },
@@ -481,11 +481,11 @@
      "id": "d",
      "kind": "calc",
      "points": 5,
-     "text": "Taskulampun lampun resistanssi on palaessaan $3{,}6\\,\\Omega$. Kuinka suuri teho lamppuun siirtyy, ja kuinka suuri osa paristojen lähdetehosta $EI$ se on?",
+     "text": "Taskulampun polttimon resistanssi on lampun palaessa $3{,}6\\,\\Omega$. Kuinka suuri teho lamppuun siirtyy, ja kuinka suuri osa paristojen lähdetehosta $EI$ se on?",
      "hints": [
       "Lamppu ja paristojen sisäinen resistanssi ovat samassa silmukassa. Mikä on silloin piirin kokonaisresistanssi?",
       "Virta on $I = \\dfrac{E}{R + R_\\text{s}}$, lampun teho $P = RI^2$ ja paristojen lähdeteho $EI$. Osuus on lampun teho jaettuna lähdeteholla.",
-      "Laske ensin virta $I$ b-kohdan arvoilla. Laske sitten lampun teho ja lähdeteho erikseen ja jaa ne."
+      "Laske ensin virta $I$ b-kohdan arvoilla. Laske sitten lampun teho ja lähdeteho erikseen ja jaa lampun teho lähdeteholla."
      ],
      "answer": {
       "value": 4.11,
@@ -701,7 +701,7 @@
      "points": 5,
      "text": "Arvioi ryhmän johtopäätös.",
      "hints": [
-      "Kuinka tarkkoja kolme resistanssia ovat? Mahtuvatko ne virherajojen puitteissa samalle arvolle?",
+      "Kuinka tarkkoja kolme resistanssia ovat? Sopiiko sama resistanssin arvo kaikkiin kolmeen tulokseen virherajojen puitteissa?",
       "Laske mittauksille 2 ja 3 virherajat kuten a-kohdassa ja merkitse jokaisen resistanssin väli $R \\pm \\Delta R$. Ohmin lain mukaan resistanssi $R = \\dfrac{U}{I}$ ei riipu jännitteestä.",
       "Onko resistanssin muutos virherajoja suurempi? Jos on, mikä sen voisi aiheuttaa? Tarkista tehon $P = UI$ avulla."
      ],
@@ -858,7 +858,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Häviöteho on vähän alle sadan watin, joten varaaja lämmittää tilaansa jatkuvasti kuin pieni lämmitin; paksumpi eristys vähentäisi häviötä."
+       "detail": "Häviöteho on vähän alle sadan watin, joten varaaja lämmittää jatkuvasti huonetta, jossa se on, kuin pieni lämmitin; paksumpi eristys vähentäisi häviötä."
       }
      ]
     },
@@ -899,9 +899,9 @@
      "id": "d",
      "kind": "calc",
      "points": 3,
-     "text": "Suihkussa käytetään $10\\,\\text{min}$ ajan $40\\,{}^\\circ\\text{C}$:n vettä $8{,}0\\,\\text{l}$ minuutissa. Kuinka paljon sähköenergiaa suihkun lämmin vesi vastaa, kun vesi on lämmitetty $15\\,{}^\\circ\\text{C}$:sta?",
+     "text": "Suihkussa käytetään $10\\,\\text{min}$:n ajan $40\\,{}^\\circ\\text{C}$:n vettä $8{,}0\\,\\text{l}$ minuutissa. Kuinka paljon sähköenergiaa suihkun lämmin vesi vastaa, kun vesi on lämmitetty $15\\,{}^\\circ\\text{C}$:sta?",
      "hints": [
-      "Mitä suihkuun lämmitettävälle vedelle tapahtuu? Kuinka suuri on veden massa, ja kuinka paljon lämpötila nousee kylmästä vedestä?",
+      "Mihin energiaa kuluu, kun suihkun vesi lämmitetään? Kuinka suuri on veden massa, ja kuinka paljon sen lämpötila nousee, kun kylmä vesi lämmitetään suihkuvedeksi?",
       "Veden lämmittämiseen tarvittava energia on $W = cm\\Delta T$. Sähköenergia kilowattitunteina saadaan jouleista: $1\\,\\text{kWh} = 3{,}6 \\cdot 10^6\\,\\text{J}$.",
       "Laske massa: vettä kuluu $8{,}0\\,\\text{l}$ minuutissa $10\\,\\text{min}$, ja yhden litran massa on $1{,}0\\,\\text{kg}$. Lämpötilan muutos on suihkuveden ja kylmän veden lämpötilojen erotus. Muunna lopuksi joulet kilowattitunneiksi."
      ],
@@ -1050,7 +1050,7 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "Laske lampun ja vastuksen teho c-kohdan kytkennässä. Kuinka suuri osa pariston tehosta muuttuu lampussa?",
+     "text": "Laske lampun ja vastuksen teho c-kohdan kytkennässä. Kuinka suuren osan pariston tehosta lamppu ottaa?",
      "hints": [
       "Mistä pariston teho muodostuu? Mitä tehoa verrataan mihin, kun lasketaan lampussa muuttuva osuus?",
       "Teho on jännitteen ja virran tulo $P = UI$. Laske se lampulle, vastukselle ja paristolle kunkin omalla jännitteellä.",
@@ -1181,7 +1181,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Virrat ovat yhdessä pariston virta: $0{,}10\\,\\text{A} + 0{,}20\\,\\text{A} = 0{,}30\\,\\text{A}$, ja pienempi resistanssi vie suuremman virran."
+       "detail": "Virrat ovat yhdessä pariston virta: $0{,}10\\,\\text{A} + 0{,}20\\,\\text{A} = 0{,}30\\,\\text{A}$, ja pienemmän resistanssin läpi kulkee suurempi virta."
       }
      ]
     },

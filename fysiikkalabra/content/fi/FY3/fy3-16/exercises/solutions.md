@@ -6,7 +6,7 @@
 **Muunnokset:** Lämpötilan muutos on sama celsiusasteina ja kelvineinä: $\Delta T = 300\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 280\,\text{K}$. Lopuksi $1\,\text{MJ} = 10^6\,\text{J}$.
 **Sijoitus:** $Q = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 20\,\text{kg} \cdot 280\,\text{K} = 4\,480\,000\,\text{J} = 4{,}48\,\text{MJ}$
 **Vastaus:** $4{,}5\,\text{MJ}$, kaksi merkitsevää numeroa, koska massa $20\,\text{kg}$ tunnetaan kahden numeron tarkkuudella.
-**Järkevyys:** Arvio: $800 \cdot 20 \cdot 300\,\text{J} \approx 4{,}8\,\text{MJ}$, joten tulos on oikeaa kokoluokkaa. $Q$ on positiivinen, koska kivet lämpenevät. Saman massan veden lämmittäminen yhtä paljon vaatisi noin viisinkertaisen energian, koska veden $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ on noin viisi kertaa suurempi.
+**Järkevyys:** Arvio: $800 \cdot 20 \cdot 300\,\text{J} \approx 4{,}8\,\text{MJ}$, joten tulos on oikeaa kokoluokkaa. $Q$ on positiivinen, koska kivet lämpenevät. Saman massan veden lämmittäminen yhtä paljon vaatisi noin viisinkertaisen energian, koska veden $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ on noin viisinkertainen kivien ominaislämpökapasiteettiin verrattuna.
 
 ## fy3-16-L1-02
 **Annettu:** vesi $m = 0{,}20\,\text{kg}$, jo kiehumispisteessä $100\,{}^\circ\text{C}$; taulukosta $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -68,7 +68,7 @@ $$
 **Muunnokset:** $t = 6{,}0\,\text{h} = 6{,}0 \cdot 3600\,\text{s} = 21\,600\,\text{s}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$, jotta watti kertaa sekunti on joule.
 **Sijoitus:** $P = 2{,}0 \cdot 0{,}50 \cdot 25\,\text{W} = 25\,\text{W}$ ja $m = \dfrac{25\,\text{W} \cdot 21\,600\,\text{s}}{334\,000\,\tfrac{\text{J}}{\text{kg}}} = \dfrac{540\,000\,\text{J}}{334\,000\,\tfrac{\text{J}}{\text{kg}}} = 1{,}617\,\text{kg}$
 **Vastaus:** $1{,}7\,\text{kg}$, kaksi merkitsevää numeroa, koska U-arvo $2{,}0$, pinta-ala $0{,}50\,\text{m}^2$, lämpötilaero $25\,\text{K}$ ja aika $6{,}0\,\text{h}$ ovat kaikki kahdella numerolla. Laskettu $1{,}617\,\text{kg}$ on pienin riittävä massa, joten se pyöristetään ylöspäin: $1{,}6\,\text{kg}$ ei riittäisi koko kuudeksi tunniksi.
-**Järkevyys:** Teho on $25\,\text{W}$, joten kuudessa tunnissa laukkuun tulee $540\,\text{kJ}$. Palautus: $1{,}617\,\text{kg} \cdot 334\,\tfrac{\text{kJ}}{\text{kg}} = 540\,\text{kJ}$. Vähän yli puolentoista kilon jääpussi on tavallinen koko, ja kaksinkertainen aika vaatisi kaksinkertaisen massan.
+**Järkevyys:** Teho on $25\,\text{W}$, joten kuudessa tunnissa laukkuun tulee $540\,\text{kJ}$. Tarkistus: $1{,}617\,\text{kg} \cdot 334\,\tfrac{\text{kJ}}{\text{kg}} = 540\,\text{kJ}$. Vähän yli puolentoista kilon jääpussi on tavallinen koko, ja kaksinkertainen aika vaatisi kaksinkertaisen massan.
 
 ## fy3-16-L2-02
 **Annettu:** vesi $m = 0{,}25\,\text{kg}$, $T_\text{alku} = 20\,{}^\circ\text{C}$, $T_\text{loppu} = 100\,{}^\circ\text{C}$; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
@@ -241,12 +241,12 @@ $$
 **Sijoitus:** $UA = \dfrac{100\,\tfrac{\text{kWh}}{\text{K}}}{720\,\text{h}} = 0{,}1389\,\dfrac{\text{kW}}{\text{K}} = 139\,\dfrac{\text{W}}{\text{K}}$
 **Vastaus:** $1{,}4 \cdot 10^{2}\,\dfrac{\text{W}}{\text{K}}$ (laskettu arvo $139\,\dfrac{\text{W}}{\text{K}}$), kaksi merkitsevää numeroa, koska suoran sovitus rajaa tarkkuutta.
 **Järkevyys:** Tarkistus aineistosta: helmikuun kaltaisella kuukaudella, jolloin $T_\text{ulko} = -8\,{}^\circ\text{C}$ ja $\Delta T \approx 28\,\text{K}$, teho on $139 \cdot 28\,\text{W} \approx 3{,}9\,\text{kW}$ ja energia $$\begin{aligned} &3{,}9\,\text{kW} \cdot 720\,\text{h} \\ &\approx 2800\,\text{kWh} \end{aligned}$$, mikä vastaa taulukon arvoa $2790\,\text{kWh}$.
-**Mallivastaus c)-kohtaan:** suora leikkaa vaaka-akselin, kun $E = 0$, eli kun $\Delta T = 0$: noin $+20\,{}^\circ\text{C}$:ssa, joka on talon sisälämpötila. Sen yläpuolella ulkona lämmitystä ei tarvita, joten suora kertoo sisälämpötilan, ei sattumanvaraista lukua. Todellisessa talossa ihmiset, laitteet ja aurinko tuottavat ilmaista lämpöä, joten leikkauspiste on tyypillisesti sisälämpötilaa alempana.
+**Mallivastaus c)-kohtaan:** suora leikkaa vaaka-akselin, kun $E = 0$, eli kun $\Delta T = 0$: noin $+20\,{}^\circ\text{C}$:ssa, joka on talon sisälämpötila. Kun ulkona on tätä lämpimämpää, lämmitystä ei tarvita. Leikkauspiste kertoo siis talon sisälämpötilan. Todellisessa talossa ihmiset, laitteet ja aurinko tuottavat ilmaista lämpöä, joten leikkauspiste on tyypillisesti sisälämpötilaa alempana.
 
 ## fy3-16-L2-07
 **Annettu:** jää $m = 0{,}80\,\text{kg}$, $T_\text{jää} = 0\,{}^\circ\text{C}$, ulkona $26\,{}^\circ\text{C}$, $A = 0{,}70\,\text{m}^2$, $U = 1{,}4\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$; tehtävässä annettu $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** jään kestoaika $t$ tunteina; lisäksi missä opiskelijan virhe on
-**Periaate:** Opiskelijan virhe on, että hän käytti lämpötilaeroksi ulkolämpötilaa kelvineinä, $26 + 273 = 299\,\text{K}$. Kaavaan $P = UA\Delta T$ tulee lämpötilojen erotus, ja erotus on sama celsiusasteina ja kelvineinä, koska asteikoilla on sama aste: $26\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 26\,\text{K}$ eli $299\,\text{K} - 273\,\text{K}$. Opiskelija jätti sisälämpötilan huomiotta. Kun jäätä on, sisällä on $0\,{}^\circ\text{C}$ ja seinän energia sulattaa jään, $UA\Delta T\,t = s\,m$.
+**Periaate:** Opiskelijan virhe on, että hän käytti lämpötilaeroksi ulkolämpötilaa kelvineinä, $26 + 273 = 299\,\text{K}$. Kaavaan $P = UA\Delta T$ tulee lämpötilojen erotus, ja erotus on sama celsiusasteina ja kelvineinä, koska celsiusaste ja kelvin ovat yhtä suuret: $26\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 26\,\text{K}$ eli $299\,\text{K} - 273\,\text{K}$. Opiskelija jätti sisälämpötilan huomiotta. Kun jäätä on, sisällä on $0\,{}^\circ\text{C}$ ja seinän energia sulattaa jään, $UA\Delta T\,t = s\,m$.
 **Kaava:** $$\begin{aligned} P &= U A\,\Delta T \\
 E &= P\,t \\
 Q &= s\,m \\
@@ -331,8 +331,8 @@ Todellinen tarvittava jäähdytysteho on laskettua suurempi, koska hallin ilmast
 **Kaava:** $Q = rm$
 **Muunnokset:** Ei tarvita: $r$ on yksikössä $\text{kJ/kg}$ ja massa kilogrammoina, joten tulos tulee suoraan kilojouleina.
 **Sijoitus:** $Q = 2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}30\,\text{kg} = 678\,\text{kJ}$
-**Vastaus:** $Q \approx 680\,\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}30\,\text{kg}$. Arvo $r = 2260\,\text{kJ/kg}$ on MAFY-taulukosta (aineiden olomuodon muutokset, vesi), ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Karkea arvio: $$\begin{aligned} &2300\,\text{kJ/kg} \cdot 0{,}3\,\text{kg} \\ &\approx 690\,\text{kJ} \end{aligned}$$. Höyrystyminen sitoo yli viisi kertaa enemmän lämpöä kuin saman veden lämmittäminen $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen, $$\begin{aligned} &0{,}30\,\text{kg} \cdot 4{,}19\,\text{kJ/(kg}\cdot\text{K)} \cdot 100\,\text{K} \\ &\approx 126\,\text{kJ} \end{aligned}$$, ja siksi veden höyrystäminen vaatii paljon enemmän energiaa kuin sen lämmittäminen.
+**Vastaus:** $Q \approx 680\,\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}30\,\text{kg}$. Arvo $r = 2260\,\text{kJ/kg}$ on MAFY-taulukosta (aineiden olomuodon muutokset, vesi), ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
+**Järkevyys:** Karkea arvio: $$\begin{aligned} &2300\,\text{kJ/kg} \cdot 0{,}3\,\text{kg} \\ &\approx 690\,\text{kJ} \end{aligned}$$. Höyrystyminen sitoo yli viisi kertaa niin paljon lämpöä kuin saman veden lämmittäminen $0\,{}^\circ\text{C}$:sta $100\,{}^\circ\text{C}$:seen, $$\begin{aligned} &0{,}30\,\text{kg} \cdot 4{,}19\,\text{kJ/(kg}\cdot\text{K)} \cdot 100\,\text{K} \\ &\approx 126\,\text{kJ} \end{aligned}$$, ja siksi veden höyrystäminen vaatii paljon enemmän energiaa kuin sen lämmittäminen.
 
 ## fy3-16-L2-09
 **Annettu:** kuvaajasta luettuna lämpötila nousee pisteestä $(0\,\text{s};\ 20\,{}^\circ\text{C})$ pisteeseen $(180\,\text{s};\ 60\,{}^\circ\text{C})$; $m = 2{,}0\,\text{kg}$ ja $P = 400\,\text{W}$

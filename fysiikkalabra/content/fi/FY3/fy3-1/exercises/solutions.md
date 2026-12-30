@@ -2,7 +2,7 @@
 **Annettu:** $m = 4{,}0\,\text{kg}$; taulukosta $g = 9{,}81\,\text{m/s}^2$ (Maa)
 **Kysytty:** kappaleen paino Maassa $G$ newtoneina
 **Periaate:** Paino on Maan ja kappaleen välisen vuorovaikutuksen voimakkuuden mitta, ja se on suoraan verrannollinen massaan. Kappale on Maan pinnalla, joten kerroin on Maan putoamiskiihtyvyys $g$.
-**Kaava:** $G = m g$. Kysytty paino on jo yksin vasemmalla puolella, joten kaavaa ei tarvitse ratkaista toisin: $G = m g$.
+**Kaava:** $G = m g$. Kysytty paino on jo yksin vasemmalla puolella, joten kaavaa $G = m g$ ei tarvitse muokata.
 **Muunnokset:** Massa on jo kilogrammoina ja $g$ yksikössä $\text{m/s}^2$, joten tulo tulee suoraan newtoneina: $1\,\text{N} = 1\,\text{kg} \cdot \text{m/s}^2$.
 **Sijoitus:** $G = 4{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 39{,}24\,\text{N}$
 **Vastaus:** $39\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $4{,}0\,\text{kg}$.
@@ -76,12 +76,12 @@ $$
 **Muunnokset:** Ei tarvita: massa supistuu, ja molemmat kiihtyvyydet ovat samassa yksikössä.
 **Sijoitus:** $N = \dfrac{9{,}81\,\text{m/s}^2}{1{,}62\,\text{m/s}^2} \approx 6{,}06$
 **Vastaus:** $6{,}1$ kananmunaa, kaksi merkitsevää numeroa.
-**Järkevyys:** Kuussa paino on noin kuudesosa Maan painosta, joten munia tarvitaan noin kuusi. Tulos ei riipu munan massasta.
+**Järkevyys:** Kuussa munan paino on noin kuudesosa siitä, mitä se on Maassa, joten munia tarvitaan noin kuusi. Tulos ei riipu munan massasta.
 
 ## fy3-1-L2-03
 **Annettu:** $m = 145\,\text{kg}$; taulukosta $g_\text{Maa} = 9{,}81\,\text{m/s}^2$ ja $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$
 **Kysytty:** painon pieneneminen $\Delta G = G_\text{Maa} - G_\text{Kuu}$ newtoneina
-**Periaate:** Massa on sama molemmissa paikoissa, ja paino on kummassakin $G = m g$ sen paikan $g$:llä. Erotus saadaan vähentämällä Kuun paino Maan painosta.
+**Periaate:** Massa on sama molemmissa paikoissa, ja paino on kummassakin $G = m g$ sen paikan $g$:llä. Erotus on paino Maassa miinus paino Kuussa.
 **Kaava:** $$\begin{aligned} \Delta G &= G_\text{Maa} - G_\text{Kuu} \\
 G_\text{Maa} &= m g_\text{Maa} \\
 G_\text{Kuu} &= m g_\text{Kuu} \\
@@ -92,7 +92,7 @@ $$
 **Muunnokset:** Massa on kilogrammoina ja $g$-arvot yksikössä $\text{m/s}^2$, joten tulos tulee newtoneina eikä muunnoksia tarvita.
 **Sijoitus:** $$\begin{aligned} \Delta G &= 145\,\text{kg} \\ &\cdot (9{,}81\,\text{m/s}^2 - 1{,}62\,\text{m/s}^2) \\ &= 145\,\text{kg} \cdot 8{,}19\,\text{m/s}^2 \\ &= 1187{,}55\,\text{N} \end{aligned}$$
 **Vastaus:** $1190\,\text{N}$, kolme merkitsevää numeroa kuten massassa $145\,\text{kg}$.
-**Järkevyys:** Maassa paino on noin $145 \cdot 9{,}81\,\text{N} \approx 1422\,\text{N}$ ja Kuussa noin $145 \cdot 1{,}62\,\text{N} \approx 235\,\text{N}$, ja erotus on $1422\,\text{N} - 235\,\text{N} \approx 1187\,\text{N}$. Kuussa paino on $\dfrac{1{,}62}{9{,}81} \approx \dfrac{1}{6}$ Maan painosta, joten se pienenee noin $\dfrac{5}{6}$ eli $83\,\%$.
+**Järkevyys:** Maassa paino on noin $145 \cdot 9{,}81\,\text{N} \approx 1422\,\text{N}$ ja Kuussa noin $145 \cdot 1{,}62\,\text{N} \approx 235\,\text{N}$, ja erotus on $1422\,\text{N} - 235\,\text{N} \approx 1187\,\text{N}$. Kuussa paino on $\dfrac{1{,}62}{9{,}81} \approx \dfrac{1}{6}$ siitä, mitä se on Maassa, joten se pienenee noin $\dfrac{5}{6}$ eli $83\,\%$.
 
 ## fy3-1-L2-04
 **Annettu:** $m = 0{,}20\,\text{kg}$ ja sen venymä $x_1 = 1{,}5\,\text{cm}$ Maassa; uusi venymä $x = 4{,}5\,\text{cm}$; taulukosta $g = 9{,}81\,\text{m/s}^2$
@@ -121,7 +121,7 @@ $$
 **Muunnokset:** Muunnoksia ei tarvita: $\dfrac{\text{m/s}^2}{\text{m/s}^2}$ supistuu, ja paino jää newtoneiksi.
 **Sijoitus:** $m = \dfrac{18\,\text{N}}{9{,}81\,\text{m/s}^2} = 1{,}835\,\text{kg}$, joten $G_\text{Mars} = 1{,}835\,\text{kg} \cdot 3{,}71\,\text{m/s}^2 = 6{,}807\,\text{N}$
 **Vastaus:** $6{,}8\,\text{N}$, kaksi merkitsevää numeroa kuten painossa $18\,\text{N}$.
-**Järkevyys:** Marsin $g$ on $\dfrac{3{,}71}{9{,}81} \approx 0{,}38$ Maan arvosta, ja $0{,}38 \cdot 18\,\text{N} \approx 6{,}8\,\text{N}$. Paino pienenee, koska Marsin vuorovaikutus on heikompi, ja mittarin pitää siksi näyttää vähemmän kuin Maassa.
+**Järkevyys:** Marsin $g$ on $\dfrac{3{,}71}{9{,}81} \approx 0{,}38$ Maan arvosta, ja $0{,}38 \cdot 18\,\text{N} \approx 6{,}8\,\text{N}$. Paino pienenee, koska Marsin ja kappaleen välinen vuorovaikutus on heikompi, joten mittarin pitää näyttää vähemmän kuin Maassa.
 
 ## fy3-1-L3-02
 **Annettu:** $m_\text{Maa} = 22{,}0\,\text{kg}$; taulukosta $g_\text{Maa} = 9{,}81\,\text{m/s}^2$ ja $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$
@@ -157,7 +157,7 @@ $$
 ## fy3-1-L1-06
 **Kysytty:** miten astronautin massa ja paino muuttuvat, kun hän siirtyy Maasta Kuuhun.
 **Periaate:** Massa kertoo, kuinka paljon ainetta kappaleessa on, ja aineen määrä pysyy samana paikasta riippumatta. Paino $G = m g$ on voima, joka kuvaa taivaankappaleen ja kappaleen välisen vuorovaikutuksen voimakkuutta, ja se riippuu paikan $g$:stä. Kuun $g = 1{,}62\,\text{m/s}^2$ on pienempi kuin Maan $9{,}81\,\text{m/s}^2$.
-**Mallivastaus:** Astronautin massa pysyy samana, koska ainetta on hänessä yhtä paljon kuin Maassa. Hänen painonsa pienenee, koska Kuun ja astronautin välinen vuorovaikutus on heikompi: Kuussa paino on noin kuudesosa Maan painosta. Väite, jonka mukaan massa pienenee, sekoittaa aineen määrän ja vuorovaikutuksen voimakkuuden. Väite, jonka mukaan paino ei muutu, ohittaa sen, että $g$ on Kuussa eri.
+**Mallivastaus:** Astronautin massa pysyy samana, koska ainetta on hänessä yhtä paljon kuin Maassa. Hänen painonsa pienenee, koska Kuun ja astronautin välinen vuorovaikutus on heikompi: Kuussa paino on noin kuudesosa siitä, mitä se on Maassa. Väite, jonka mukaan massa pienenee, sekoittaa aineen määrän ja vuorovaikutuksen voimakkuuden. Väite, jonka mukaan paino ei muutu, ohittaa sen, että $g$ on Kuussa eri.
 
 ## fy3-1-L1-07
 **Kysytty:** minkä kahden kappaleen välistä vuorovaikutusta kirjan paino kuvaa.
@@ -204,9 +204,9 @@ $$
 
 ## fy3-1-L2-07
 **Annettu:** voimamittarin lukema $4{,}9\,\text{N}$ Maassa; taulukosta $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** a) virhe oppilaan päättelyssä; b) kappaleen massa $m$ kilogrammoina
+**Kysytty:** a) virhe opiskelijan päättelyssä; b) kappaleen massa $m$ kilogrammoina
 **Periaate:** Voimamittari mittaa voimaa: jousen venymä kertoo, kuinka voimakas on Maan ja kappaleen välinen vuorovaikutus. Lukema newtoneina on siis paino $G$, ei massa. Massa saadaan painosta vasta, kun tunnetaan paikan $g$: $G = m g$.
-**Mallivastaus a):** Oppilas on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima, ja sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$, joten se on noin kymmenesosa lukemasta $4{,}9$, eli paljon pienempi kuin $4{,}9\,\text{kg}$.
+**Mallivastaus a):** Opiskelija on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima, ja sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$, joten se on noin kymmenesosa lukemasta $4{,}9$, eli paljon pienempi kuin $4{,}9\,\text{kg}$.
 **Kaava:** $$\begin{aligned} G &= m g \\
 m &= \dfrac{G}{g}
 \end{aligned}
@@ -214,7 +214,7 @@ $$
 **Muunnokset:** Muunnoksia ei tarvita: $1\,\text{N} = 1\,\text{kg} \cdot \text{m/s}^2$, joten $\dfrac{\text{N}}{\text{m/s}^2}$ on kilogramma.
 **Sijoitus:** $m = \dfrac{4{,}9\,\text{N}}{9{,}81\,\text{m/s}^2} = 0{,}4995\,\text{kg}$
 **Vastaus:** $0{,}50\,\text{kg}$, kaksi merkitsevää numeroa kuten painossa $4{,}9\,\text{N}$.
-**Järkevyys:** Yhden kilogramman massan paino on noin $10\,\text{N}$, joten $4{,}9\,\text{N}$ vastaa noin $0{,}5\,\text{kg}$:n massaa. Palautuslasku: $$\begin{aligned} &0{,}50\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 4{,}9\,\text{N} \end{aligned}$$. Oppilaan arvo $4{,}9\,\text{kg}$ painaisi Maassa noin $48\,\text{N}$, mikä ei vastaa lukemaa.
+**Järkevyys:** Yhden kilogramman massan paino on noin $10\,\text{N}$, joten $4{,}9\,\text{N}$ vastaa noin $0{,}5\,\text{kg}$:n massaa. Palautuslasku: $$\begin{aligned} &0{,}50\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 4{,}9\,\text{N} \end{aligned}$$. Jos kappaleen massa olisi $4{,}9\,\text{kg}$, sen paino Maassa olisi noin $48\,\text{N}$, mikä ei vastaa lukemaa.
 
 ## fy3-1-L3-04
 **Annettu:** Maassa $(m;\ x)$: $(0{,}10\,\text{kg};\ 1{,}1\,\text{cm})$, $(0{,}20;\ 2{,}1)$, $(0{,}30;\ 3{,}2)$, $(0{,}40;\ 4{,}1)$, $(0{,}50;\ 5{,}2)$, $(0{,}60\,\text{kg};\ 6{,}1\,\text{cm})$; tuntemattomalla taivaankappaleella $m_\text{X} = 0{,}50\,\text{kg}$ ja $x_\text{X} = 1{,}9\,\text{cm}$; $g_\text{Maa} = 9{,}81\,\text{m/s}^2$
@@ -247,7 +247,7 @@ $$
 **Sijoitus:** a) ja b)
 
 $$\begin{aligned} m_\text{yht} &= 520\,\text{kg} + 180\,\text{kg} \\ &\quad + 95\,\text{kg} + 140\,\text{kg} \\ &= 935\,\text{kg} \\ G_\text{Maa} &= 935\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 9172\,\text{N} \\ G_\text{Mars} &= 935\,\text{kg} \cdot 3{,}71\,\text{m/s}^2 = 3469\,\text{N} \\ m_\text{max} &= \dfrac{6000\,\text{N}}{3{,}71\,\text{m/s}^2} = 1617\,\text{kg} \\ m_\text{lisä} &= 1617\,\text{kg} - 935\,\text{kg} = 682\,\text{kg} \end{aligned}$$
-**Vastaus:** a) Yhteismassa on $935\,\text{kg}$; paino Maassa $9{,}17\,\text{kN}$ ja Marsissa $3{,}47\,\text{kN}$. Maassa paino ylittää rajan $6{,}00\,\text{kN}$, joten yksikkö ei voisi seistä jaloillaan Maassa, mutta Marsissa se kestää. b) Lisäkuorma voi olla enintään $682\,\text{kg}$. Marsiin voi viedä suuremman kokonaismassan ($1617\,\text{kg}$) kuin Maahan ($6000\,\text{N} : 9{,}81\,\text{m/s}^2 \approx 612\,\text{kg}$), koska sama massa painaa Marsissa vain noin $0{,}38$-kertaisesti ja jalkoihin kohdistuu pienempi voima.
+**Vastaus:** a) Yhteismassa on $935\,\text{kg}$; paino Maassa $9{,}17\,\text{kN}$ ja Marsissa $3{,}47\,\text{kN}$. Maassa paino ylittää rajan $6{,}00\,\text{kN}$, joten yksikkö ei voisi seistä jaloillaan Maassa, mutta Marsissa se kestää. b) Lisäkuorma voi olla enintään $682\,\text{kg}$. Marsiin voi viedä suuremman kokonaismassan ($1617\,\text{kg}$) kuin Maahan ($6000\,\text{N} : 9{,}81\,\text{m/s}^2 \approx 612\,\text{kg}$), koska saman massan paino on Marsissa vain noin $0{,}38$-kertainen Maahan verrattuna ja jalkoihin kohdistuu siksi pienempi voima.
 **Järkevyys:** Kun kokonaismassa on $1617\,\text{kg}$, paino Marsissa on $$\begin{aligned} &1617\,\text{kg} \cdot 3{,}71\,\text{m/s}^2 \\ &= 6000\,\text{N} \end{aligned}$$, täsmälleen jalkojen raja. Marsin sallittu kokonaismassa on $\dfrac{9{,}81}{3{,}71} \approx 2{,}64$-kertainen Maan sallittuun massaan nähden, ja $2{,}64 \cdot 612\,\text{kg} \approx 1620\,\text{kg}$.
 
 ## fy3-1-L1-09
@@ -272,7 +272,7 @@ Kuviosta A puuttuu mittarin voima $F$, vaikka mittari vetää kappaletta. Kuvios
 **Kaava:** $G = m g_\text{Mars}$; kysytty paino on jo yksin vasemmalla puolella
 **Muunnokset:** Massa on kilogrammoina ja $g$ yksikössä $\text{m/s}^2$, joten tulos tulee suoraan newtoneina.
 **Sijoitus:** $G = 85{,}0\,\text{kg} \cdot 3{,}72\,\text{m/s}^2 = 316{,}2\,\text{N}$
-**Vastaus:** $316\,\text{N}$, kolme merkitsevää numeroa kuten massassa ja taulukon arvossa. Arvo $g_\text{Mars} = 3{,}72\,\text{m/s}^2$ on MAFY-taulukosta *Aurinkokunta*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $316\,\text{N}$, kolme merkitsevää numeroa kuten massassa ja taulukon arvossa. Arvo $g_\text{Mars} = 3{,}72\,\text{m/s}^2$ on MAFY-taulukosta *Aurinkokunta*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Maassa paino olisi $$\begin{aligned} &85{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &\approx 834\,\text{N} \end{aligned}$$. Marsin $g$ on noin $0{,}38$-kertainen Maan arvoon nähden, ja $0{,}38 \cdot 834\,\text{N} \approx 317\,\text{N}$, joten tulos täsmää.
 
 ## fy3-1-L2-08

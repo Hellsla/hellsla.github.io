@@ -33,7 +33,7 @@
     "**Muunnokset.** Massa on grammoina, mutta kaavassa tarvitaan kilogrammoja: $1\\,\\text{g}=0{,}001\\,\\text{kg}$. Siis $m={{m}}\\cdot0{,}001\\,\\text{kg}$.",
     "**Laskeminen.** $G={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
     "**Vastaus.** $G={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0{,}001\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Pieni esine painaa korkeintaan noin $10\\,\\text{N}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0{,}001\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Pienen esineen paino on korkeintaan noin $10\\,\\text{N}$."
    ]
   },
   "g-kn": {

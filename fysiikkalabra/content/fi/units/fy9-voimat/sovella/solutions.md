@@ -47,7 +47,7 @@ T &= 280\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\
 \end{aligned}
 $$
 **Vastaus:** $T \approx 1{,}3\,\text{kN}$, kaksi merkitsevää numeroa kuten kulmassa $14^\circ$ ja kitkakertoimessa $0{,}25$.
-**Järkevyys:** Painon luiskan suuntainen komponentti on $665\,\text{N}$ ja kitka $666\,\text{N}$, joten vinssi tekee kitkaa vastaan lähes yhtä paljon kuin nostaa venettä. Veto on noin puolet painosta $2{,}7\,\text{kN}$: luiska pienentää tarvittavaa voimaa, ei työtä, mutta kitka syö siitä hyödystä paljon.
+**Järkevyys:** Painon luiskan suuntainen komponentti on $665\,\text{N}$ ja kitka $666\,\text{N}$, joten noin puolet vaijerin voimasta kumoaa kitkan ja puolet painon komponentin. Veto on noin puolet painosta $2{,}7\,\text{kN}$: luiska pienentää tarvittavaa voimaa, ei työtä, mutta kitka vie hyödystä suuren osan.
 
 ### c)
 **Annettu:** $m = 280\,\text{kg}$, $\alpha = 14^\circ$, lepokitkakerroin $\mu_0 = 0{,}35$, $g = 9{,}81\,\text{m/s}^2$
@@ -156,7 +156,7 @@ $$, sama tulos. Etummainen köysi on kireämpi, koska se kiihdyttää ja vetää
 ### d)
 **Kysytty:** pitääkö väite ”takimmaisen köyden voima on puolet etummaisen voimasta” paikkansa
 **Periaate:** Kumpikin köysi vetää kaikkia niitä rekiä, jotka ovat sen takana. Kun kitkakerroin on sama, jokainen reki tarvitsee vetoa $m(a + \mu g)$, eli vedon tarve on verrannollinen massaan.
-**Mallivastaus:** Väite ei pidä. Köysi 2 vetää vain rekeä B, köysi 1 molempia rekiä. b- ja c-kohdan tuloksista $$
+**Mallivastaus:** Väite ei pidä paikkaansa. Köysi 2 vetää vain rekeä B, köysi 1 molempia rekiä. b- ja c-kohdan tuloksista $$
 \begin{aligned}
 &T_2 : T_1 \\
 &= 118\,\text{N} : 296\,\text{N} \\
@@ -310,7 +310,7 @@ $$.
 **Periaate:** Kappaleen liiketilaa muuttavat vain siihen kohdistuvat ulkoiset voimat (Newtonin toinen laki). Voima ja vastavoima vaikuttavat eri kappaleisiin (kolmas laki). Lepokitka on enintään $\mu_0 N$.
 **Mallivastaus:** Kun Ella astuu, hänen jalkansa työntää maata taaksepäin. Kolmannen lain mukaan maa työntää jalkaa yhtä suurella voimalla eteenpäin. Tämä voima on maan lepokitka: jalka pyrkii liukumaan taaksepäin maan suhteen, ja kitka estää sen. Se on ainoa vaakasuora ulkoinen voima, joten juuri se kiihdyttää Ellaa eteenpäin.
 
-Ellan lihakset ovat hänen sisäisiä voimiaan, eivätkä ne yksin voi muuttaa koko kehon liiketilaa. Peilijäällä lepokitkakerroin on pieni, joten kitkan yläraja $\mu_0 N$ on pieni. Jos jalka työntää taaksepäin lujemmin kuin kitka pystyy vastustamaan, jalka liukuu. Siksi suurin mahdollinen kiihtyvyys jää pieneksi, ja jäällä kävellään lyhyin askelin jalka lähes pystysuoraan asetettuna.
+Ellan lihasten voimat ovat sisäisiä voimia, eivätkä ne yksin voi muuttaa koko kehon liiketilaa. Peilijäällä lepokitkakerroin on pieni, joten kitkan yläraja $\mu_0 N$ on pieni. Jos jalka työntää taaksepäin lujemmin kuin kitka pystyy vastustamaan, jalka liukuu. Siksi suurin mahdollinen kiihtyvyys jää pieneksi, ja jäällä kävellään lyhyin askelin jalka lähes pystysuoraan asetettuna.
 
 ### b)
 **Kysytty:** pitääkö väite ”moottori työntää autoa eteenpäin” paikkansa
@@ -454,7 +454,7 @@ $$. Matka on tamppautuneella lumella pitkä mutta mahdollinen.
 **Periaate:** Mallissa kaikki voimat ovat verrannollisia massaan, joten massa supistuu liikeyhtälöistä. Ilmanvastus riippuu nopeudesta, laskijan koosta ja asennosta, mutta ei massasta (luku *Ilmanvastus ja putoaminen ilmassa*).
 **Mallivastaus:** a- ja b-kohdan mallissa $a_1 = g(\sin\alpha - \mu\cos\alpha)$ ja $a_2 = -\mu g$, joten massa ei vaikuta nopeuteen eikä liukumatkaan: isä ja lapset pysähtyvät samaan kohtaan. Todellisuudessa ilmanvastus $F_\text{v}$ hidastaa jokaista lisää. Laskijan kiihtyvyyteen se vaikuttaa määrällä $F_\text{v} : m$. Isä on lasta suurempi, joten hänen ilmanvastuksensa on samalla nopeudella vähän suurempi, mutta hänen massansa on paljon suurempi, joten ilmanvastus on pienempi osa hänen painostaan.
 
-Isän hidastuvuus kasvaa siksi vähemmän, ja hän todennäköisesti liukuu pidemmälle. Väite voi siis pitää paikkansa, mutta syy on ilmanvastus eikä se, että raskas laskija painaisi liukuria eteenpäin. Myös asento, liukurin pohja ja lumen kohta vaikuttavat tulokseen.
+Isän hidastuvuus kasvaa siksi vähemmän, ja hän todennäköisesti liukuu pidemmälle. Väite voi siis pitää paikkansa, mutta syy on ilmanvastus eikä se, että raskas laskija painaisi liukuria eteenpäin. Myös asento, liukurin pohja ja lumen laatu vaikuttavat tulokseen.
 
 ### Yleisiä virheitä
 - Rinteessä kitkaksi otetaan $\mu mg$, vaikka $N = mg\cos\alpha$.
@@ -581,7 +581,7 @@ $$ Suhde on $$
 &= \sqrt{\dfrac{100\,\text{kg}}{75{,}0\,\text{kg}}} \\
 &= 1{,}155
 \end{aligned}
-$$. Raskaamman hyppääjän rajanopeus on noin $56\,\text{m/s}$ eli noin $15\,\%$ suurempi, vaikka massa on $33\,\%$ suurempi, koska rajanopeus kasvaa massan neliöjuuren mukana. Raskaampi saavuttaa rajanopeuden myös hitaammin, koska hänen painonsa on suurempi ja ilmanvastuksen on kasvettava suuremmaksi.
+$$. Raskaamman hyppääjän rajanopeus on noin $56\,\text{m/s}$ eli noin $15\,\%$ suurempi, vaikka massa on $33\,\%$ suurempi, koska rajanopeus on suoraan verrannollinen massan neliöjuureen. Raskaampi saavuttaa rajanopeuden myös hitaammin, koska hänen painonsa on suurempi ja ilmanvastuksen on kasvettava suuremmaksi.
 
 ### Yleisiä virheitä
 - Kiihtyvyys luetaan yhdestä pisteestä tai nopeuden arvosta; kiihtyvyys on nopeuden muutos jaettuna ajalla, ei nopeus.
@@ -623,7 +623,7 @@ $$
 **Annettu:** $a = -1{,}14\,\text{m/s}^2$ a-kohdasta, hissi levossa hetkellä $1{,}0\,\text{s}$ ja kiihtyvyys vakio aikavälillä $1{,}0\ldots 3{,}0\,\text{s}$
 **Kysytty:** nopeus $v$ hetkellä $3{,}0\,\text{s}$
 **Periaate:** Vakiokiihtyvyydellä nopeus muuttuu tasaisesti, $v = v_0 + a\,\Delta t$ (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*).
-**Kuvaajan lukeminen:** Kiihtyvyys kestää hetkestä $1{,}0\,\text{s}$ hetkeen $3{,}0\,\text{s}$, joten $$
+**Kuvaajan lukeminen:** Hissi kiihtyy hetkestä $1{,}0\,\text{s}$ hetkeen $3{,}0\,\text{s}$, joten $$
 \begin{aligned}
 \Delta t &= 3{,}0\,\text{s} - 1{,}0\,\text{s} \\
 &= 2{,}0\,\text{s}
@@ -729,7 +729,7 @@ Kun hissi lähtee alas, kiihtyvyys osoittaa alas ja $N - mg = ma < 0$, joten $N 
 ### Yleisiä virheitä
 - Painovoimaksi otetaan levyn lukema $650\,\text{N}$, jolloin $a$-kohdan yhtälö antaa nollan.
 - Kiihtyvyyden etumerkki sekoitetaan: valitaan ylös positiiviseksi mutta lasketaan $mg - N$, jolloin kiihtyvyys tulee positiivisena.
-- Nopeus lasketaan kaavalla $v = a\,t$ ajalla $3{,}0\,\text{s}$, vaikka kiihtyvyys kestää vain välin $1{,}0\ldots 3{,}0\,\text{s}$ ($\Delta t = 2{,}0\,\text{s}$).
+- Nopeus lasketaan kaavalla $v = a\,t$ ajalla $3{,}0\,\text{s}$, vaikka hissi kiihtyy vain välillä $1{,}0\ldots 3{,}0\,\text{s}$ ($\Delta t = 2{,}0\,\text{s}$).
 - Matkaksi lasketaan vain tasaisen nopeuden jakso ($2{,}29\,\text{m/s} \cdot 3{,}0\,\text{s}$), ja kiihtyvät jaksot unohdetaan.
 
 ### Hyväksytään myös

@@ -169,7 +169,7 @@
     },
     {
       "id": "fy9-sailymislait-s2",
-      "title": "Curlingkiven lyönti",
+      "title": "Curlingkiven heitto",
       "source": "example",
       "source_note": "Heiton luvut ovat keksitty esimerkki. Curlingkiven massa ja kitkakertoimen suuruusluokka eli likimääräinen koko vastaavat todellista lajia.",
       "skills": [
@@ -186,7 +186,7 @@
           "text": "Kuinka suuri on kiven ja jään välinen kitkakerroin?",
           "hints": [
             "Mikä voima tekee työtä, kun kivi liukuu jäällä? Mitä sen työ tekee kiven liike-energialle?",
-            "Energiaperiaate: liike-energia lähdössä miinus kitkan työ on liike-energia osumahetkellä, $\\tfrac12 mv_0^2 - \\mu mg s = \\tfrac12 mv_1^2$. Kitkavoima on $\\mu N$. Jää on vaakasuora, joten tukivoima on yhtä suuri kuin paino.",
+            "Energiaperiaate: liike-energia lähdössä miinus kitkan työn itseisarvo on liike-energia osumahetkellä, $\\tfrac12 mv_0^2 - \\mu mg s = \\tfrac12 mv_1^2$. Kitkavoima on $\\mu N$. Jää on vaakasuora, joten tukivoima on yhtä suuri kuin paino.",
             "Massa supistuu pois yhtälöstä. Ratkaise ensin $\\mu$ symbolein. Käytä lähtönopeutta, osumahetken nopeutta ja matkaa $27{,}0\\,\\text{m}$."
           ],
           "answer": {
@@ -351,7 +351,7 @@
               "points": 1
             },
             {
-              "text": "Perustelee kuvaajan kaarevuudella ja fysiikalla: jarrutusmatka kasvaa nopeuden neliössä, joten pysähtymismatka kasvaa nopeammin kuin nopeus.",
+              "text": "Perustelee kuvaajan kaarevuudella ja fysiikalla: jarrutusmatka on verrannollinen nopeuden neliöön, joten pysähtymismatka kasvaa nopeammin kuin nopeus.",
               "tag": "graph",
               "points": 2
             }
@@ -376,7 +376,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Nopeudet yksikössä $\\text{m/s}$ sijoittamalla ja suure $s_\\text{p} : v_0$ sekunteina jokaiselle mittaukselle."
+              "detail": "Nopeudet muunnetaan yksikköön $\\text{m/s}$ sijoittamalla, ja suure $s_\\text{p} : v_0$ lasketaan sekunteina jokaiselle mittaukselle."
             },
             {
               "key": "graph_fit",

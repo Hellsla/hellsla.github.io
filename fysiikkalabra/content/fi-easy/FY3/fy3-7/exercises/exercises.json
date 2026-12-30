@@ -205,7 +205,7 @@
         "data",
         "experiment"
       ],
-      "text": "Oppilas lämmittää $0{,}250\\,\\text{kg}$ jäätä $600\\,\\text{W}$:n uppokuumentimella. Hän mittaa lämpötilan $T$ ajan $t$ funktiona (taulukko, esimerkkiaineisto). Oleta, että kaikki kuumentimen energia siirtyy jäähän ja siitä syntyvään veteen.\n\na) Selitä taulukon avulla, mitä aineelle tapahtuu eri vaiheissa. Selitä myös, miksi lämpötila ei nouse noin hetkien $20\\,\\text{s}$ ja $150\\,\\text{s}$ välillä.\n\nb) Määritä taulukosta sulamiseen kuluva aika. Laske sen avulla jään ominaissulamislämpö. Taulukon rivit $20\\,\\text{s}$ ja $150\\,\\text{s}$ ovat jo tasanteen sisällä. Tasanne on kohta, jossa lämpötila ei muutu. Arvioi nousujen kulmakertoimista (nousun jyrkkyydestä), milloin lämpötila tarkalleen saavuttaa $0\\,{}^\\circ\\text{C}$ ja milloin se alkaa taas nousta.\n\nKirjoita vastauslaatikkoon kohdan b) ominaissulamislämpö yksikössä $\\text{kJ/kg}$.",
+      "text": "Opiskelija lämmittää $0{,}250\\,\\text{kg}$ jäätä $600\\,\\text{W}$:n uppokuumentimella. Hän mittaa lämpötilan $T$ ajan $t$ funktiona (taulukko, esimerkkiaineisto). Oleta, että kaikki kuumentimen energia siirtyy jäähän ja siitä syntyvään veteen.\n\na) Selitä taulukon avulla, mitä aineelle tapahtuu eri vaiheissa. Selitä myös, miksi lämpötila ei nouse noin hetkien $20\\,\\text{s}$ ja $150\\,\\text{s}$ välillä.\n\nb) Määritä taulukosta sulamiseen kuluva aika. Laske sen avulla jään ominaissulamislämpö. Taulukon rivit $20\\,\\text{s}$ ja $150\\,\\text{s}$ ovat jo tasanteen sisällä. Tasanne on kohta, jossa lämpötila ei muutu. Arvioi nousujen kulmakertoimista (nousun jyrkkyydestä), milloin lämpötila tarkalleen saavuttaa $0\\,{}^\\circ\\text{C}$ ja milloin se alkaa taas nousta.\n\nKirjoita vastauslaatikkoon kohdan b) ominaissulamislämpö yksikössä $\\text{kJ/kg}$.",
       "answer": 334,
       "unit": "kJ/kg",
       "tolerance": 0.05,
@@ -261,7 +261,7 @@
       "kind": [
         "error"
       ],
-      "text": "Oppilas keittää vettä avoimessa kattilassa sähköhellalla. Vesi kiehuu. Oppilas kirjoittaa muistiin: ”Kun nostan hellan tehoa, kiehuva vesi lämpenee yli $100\\,{}^\\circ\\text{C}$:n, koska veteen siirtyy enemmän energiaa, ja siksi se höyrystyy nopeammin.” Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\na) Selitä, mikä oppilaan päättelyssä on virheellistä.\n\nb) Hellan teho on $3{,}0\\,\\text{kW}$. Kuinka monta kilogrammaa vettä kiehuu pois $5{,}0\\,\\text{min}$:ssa? Kaikki hellan energia siirtyy veteen.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Opiskelija keittää vettä avoimessa kattilassa sähköhellalla. Vesi kiehuu. Opiskelija kirjoittaa muistiin: ”Kun nostan hellan tehoa, kiehuva vesi lämpenee yli $100\\,{}^\\circ\\text{C}$:n, koska veteen siirtyy enemmän energiaa, ja siksi se höyrystyy nopeammin.” Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\na) Selitä, mikä opiskelijan päättelyssä on virheellistä.\n\nb) Hellan teho on $3{,}0\\,\\text{kW}$. Kuinka monta kilogrammaa vettä kiehuu pois $5{,}0\\,\\text{min}$:ssa? Kaikki hellan energia siirtyy veteen.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "answer": 0.4,
       "unit": "kg",
       "tolerance": 0.02

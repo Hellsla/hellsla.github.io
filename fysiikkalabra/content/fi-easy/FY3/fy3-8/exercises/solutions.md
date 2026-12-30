@@ -101,7 +101,7 @@ $$
 **Muunnokset:** $\Delta l = 3{,}0\,\text{mm} = 0{,}0030\,\text{m}$, jotta yksiköt supistuvat. Lämpötilan muutos on sama celsiusasteina ja kelvineinä. Tulos ilmoitetaan yksikössä $10^{-6}\,\tfrac{1}{\text{K}}$. Siksi kerroin $10^{-6}$ jätetään yksikköön.
 **Sijoitus:** $\alpha = \dfrac{0{,}0030\,\text{m}}{5{,}00\,\text{m} \cdot 50\,\text{K}} = \dfrac{0{,}0030}{250}\,\tfrac{1}{\text{K}} = 0{,}000012\,\tfrac{1}{\text{K}} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$
 **Vastaus:** $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, joten palkki on terästä. Tuloksessa on kaksi merkitsevää numeroa, koska pituuden muutos $3{,}0\,\text{mm}$ on luettu kahdella numerolla. Arvot luetaan tarkasti ruudukosta, joten hyväksytään $11{,}6\ldots12{,}4$.
-**Järkevyys:** Yksiköt: $\dfrac{\text{m}}{\text{m} \cdot \text{K}} = \tfrac{1}{\text{K}}$. Vertailu taulukkoon: alumiinipalkki pitenisi $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 5{,}00\,\text{m} \cdot 50\,\text{K} = 5{,}75\,\text{mm}$. Kuparipalkki pitenisi $4{,}25\,\text{mm}$. Vain teräs antaa luetun arvon $3{,}0\,\text{mm}$. Millimetrin murto-osa metriä kohti on tyypillistä metalleille.
+**Järkevyys:** Yksiköt: $\dfrac{\text{m}}{\text{m} \cdot \text{K}} = \tfrac{1}{\text{K}}$. Vertailu taulukkoon: alumiinipalkki pitenisi $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 5{,}00\,\text{m} \cdot 50\,\text{K} = 5{,}75\,\text{mm}$. Kuparipalkki pitenisi $4{,}25\,\text{mm}$. Vain teräs antaa luetun arvon $3{,}0\,\text{mm}$. Metalleille on tyypillistä, että metri pitenee noin millimetrin.
 
 ## fy3-8-L2-08
 **Kysytty:** miten pituuden muutos $\Delta l$ muuttuu sauvasta A sauvaan B siirryttäessä
@@ -120,7 +120,7 @@ Lyhyempi sauva pitenee enemmän, koska sen lämpötilan muutos on kolminkertaine
 ## fy3-8-L3-01
 **Annettu:** teräksinen hammaspyörä, reiän halkaisija $d_0 = 75{,}000\,\text{mm}$ lämpötilassa $T_0 = 20\,{}^\circ\text{C}$, akselin halkaisija $d = 75{,}090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
 **Kysytty:** pienin lämpötila $T$, jossa reikä on vähintään akselin kokoinen
-**Periaate:** Tasaisesti lämpenevä metallikappale laajenee kaikkiin suuntiin samassa suhteessa kuin valokuvaa suurennettaessa. Myös reikä laajenee. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa kuin pituuden: $\Delta d = \alpha d_0 \Delta T$. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$. Akseli on kuitenkin tiellä, ja pyörä puristuu kiinni.
+**Periaate:** Tasaisesti lämpenevä metallikappale laajenee kaikkiin suuntiin samassa suhteessa, aivan kuin valokuvaa suurennettaisiin. Myös reikä laajenee. Reiän halkaisija on kappaleen oma mitta, joten sen muutos noudattaa samaa kaavaa kuin pituuden: $\Delta d = \alpha d_0 \Delta T$. Reikä ei siis pienene, vaikka sen ympärillä oleva aine laajenee. Jäähtyessään reikä pyrkii takaisin kokoon $75{,}000\,\text{mm}$. Akseli on kuitenkin tiellä, ja pyörä puristuu kiinni.
 **Kaava:** $$\begin{aligned} \Delta d &= \alpha d_0 \Delta T \\
 \Delta T &= \dfrac{\Delta d}{\alpha d_0} \\
 T &= T_0 + \Delta T
@@ -176,14 +176,14 @@ $$
 
 ## fy3-8-L1-08
 **Annettu:** alumiinitanko, $l_0 = 2{,}0\,\text{m}$, $T_0 = 15\,{}^\circ\text{C}$, $T = 65\,{}^\circ\text{C}$, $\alpha = 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu)
-**Kysytty:** tangon pituuden muutos $\Delta l$ millimetreinä (oppilaan laskun virhe)
-**Periaate:** Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan **muutokseen**. Se ei ole verrannollinen loppulämpötilaan. Oppilas sijoitti kaavaan loppulämpötilan $65$ lämpötilan muutoksen sijaan.
+**Kysytty:** tangon pituuden muutos $\Delta l$ millimetreinä (opiskelijan laskun virhe)
+**Periaate:** Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan **muutokseen**. Se ei ole verrannollinen loppulämpötilaan. Opiskelija sijoitti kaavaan loppulämpötilan $65$ lämpötilan muutoksen sijaan.
 **Kaava:** $\Delta l = \alpha l_0 \Delta T$, missä $\Delta T = T - T_0$. Kysytty $\Delta l$ on jo yksin vasemmalla puolella.
 **Muunnokset:** Lämpötilan muutos on sama celsiusasteina ja kelvineinä: $\Delta T = 65\,{}^\circ\text{C} - 15\,{}^\circ\text{C} = 50\,\text{K}$. Pituus on metreinä, joten $\Delta l$ tulee metreinä. Lopuksi $1\,\text{m} = 1000\,\text{mm}$.
 **Sijoitus:**
 $$\begin{aligned} \Delta l &= 23 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 2{,}0\,\text{m} \cdot 50\,\text{K} \\ &= 0{,}0023\,\text{m} \\ &= 2{,}3\,\text{mm} \end{aligned}$$
 **Vastaus:** $\Delta l = 2{,}3\,\text{mm}$, kaksi merkitsevää numeroa kuten annetuissa tiedoissa.
-**Järkevyys:** Oppilaan tulos $3{,}0\,\text{mm}$ syntyi kertoimella $65$ eikä $50$. Se on siis $\tfrac{65}{50} = 1{,}3$-kertainen eli $30\,\%$ liian suuri. Jos tanko olisi lämmitetty $0\,{}^\circ\text{C}$:sta $65\,{}^\circ\text{C}$:seen, oppilaan luku olisi ollut oikein. Tangon suhteellinen pituuden muutos $\alpha \Delta T = 0{,}12\,\%$ on metallille tyypillinen.
+**Järkevyys:** Opiskelijan tulos $3{,}0\,\text{mm}$ syntyi kertoimella $65$ eikä $50$. Se on siis $\tfrac{65}{50} = 1{,}3$-kertainen eli $30\,\%$ liian suuri. Jos tanko olisi lämmitetty $0\,{}^\circ\text{C}$:sta $65\,{}^\circ\text{C}$:seen, opiskelijan luku olisi ollut oikein. Tangon suhteellinen pituuden muutos $\alpha \Delta T = 0{,}12\,\%$ on metallille tyypillinen.
 
 ## fy3-8-L2-05
 **Annettu:** $1{,}000\,\text{kg}$ vettä: tilavuus lämpötilassa $4\,{}^\circ\text{C}$ on $V_4 = 1{,}00003\,\text{dm}^3$ ja lämpötilassa $10\,{}^\circ\text{C}$ $V_{10} = 1{,}00030\,\text{dm}^3$. Taulukon pienin tilavuus on $1{,}00003\,\text{dm}^3$.
@@ -210,7 +210,7 @@ Toisin kuin useimmat nesteet, vesi kutistuu lämmetessään välillä $0\,{}^\ci
 
 Syksyllä järven pintavesi jäähtyy, tihenee ja vajoaa. Tämä jatkuu, kunnes koko vesi on noin $4\,{}^\circ\text{C}$:ssa.
 
-Sen jälkeen kylmempi vesi on kevyempää ja jää pintaan. Pohjan vesi pysyy talvellakin noin $4\,{}^\circ\text{C}$:ssa, ja järvi jäätyy pinnalta.
+Sen jälkeen kylmempi vesi on harvempaa ja jää pintaan. Pohjan vesi pysyy talvellakin noin $4\,{}^\circ\text{C}$:ssa, ja järvi jäätyy pinnalta.
 **Järkevyys:** Kerroin $45 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on selvästi pienempi kuin kohdan c) vertailuarvo. Se on noin viidesosa siitä, koska $\gamma$ kasvaa lämpötilan mukana. Välillä $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ tilavuus pienenee, joten kerroin on siellä negatiivinen.
 
 ## fy3-8-L2-06
@@ -259,7 +259,7 @@ Kymmenen metrin höyryputki on epäkäytännöllinen koulun laboratoriossa. Mitt
 **Annettu:** teräskiskot, $l_0 = 25{,}0\,\text{m}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (tehtävässä annettu); kiskon lämpötila talven alin $T_\text{min} = -32\,{}^\circ\text{C}$, asennus $T_\text{as} = 8\,{}^\circ\text{C}$, kesän ylin $T_\text{max} = 52\,{}^\circ\text{C}$ (esimerkkiaineisto); rako ei saa sulkeutua, eikä se saa olla talvella yli $30\,\text{mm}$
 **Kysytty:** a) pienin asennusrako $g_\text{min}$; b) suurin asennusrako $g_\text{max}$; c) miksi rako $15\,\text{mm}$ kelpaa asennuslämpötilassa mutta ei talvipakkasella
 **Periaate:** Raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos, $\Delta l = \alpha l_0 \Delta T$. Kesällä kisko pitenee ja rako kapenee. Asennusraon on siis oltava vähintään tämä muutos. Talvella kisko lyhenee ja rako levenee. Asennusrako lisättynä talven muutoksella saa siis olla enintään $30\,\text{mm}$.
-**Taulukon lukeminen:** Taulukosta luetaan lämpötilat. Lämpötilan muutos asennuksesta kesään on $$\begin{aligned} \Delta T_\text{kesä} &= 52\,{}^\circ\text{C} - 8\,{}^\circ\text{C} \\ &= 44\,\text{K} \end{aligned}$$. Muutos asennuksesta talveen on $$\begin{aligned} \Delta T_\text{talvi} &= 8\,{}^\circ\text{C} - (-32\,{}^\circ\text{C}) \\ &= 40\,\text{K} \end{aligned}$$.
+**Taulukon lukeminen:** Taulukosta luetaan lämpötilat. Lämpötilan muutos asennuksesta kesään on $$\begin{aligned} \Delta T_\text{kesä} &= 52\,{}^\circ\text{C} - 8\,{}^\circ\text{C} \\ &= 44\,\text{K} \end{aligned}$$. Lämpötilan lasku asennuksesta talveen on $$\begin{aligned} \Delta T_\text{talvi} &= 8\,{}^\circ\text{C} - (-32\,{}^\circ\text{C}) \\ &= 40\,\text{K} \end{aligned}$$.
 **Kaava:** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\
 g_\text{min} &= \Delta l_\text{kesä} \\
 &= \alpha l_0 \Delta T_\text{kesä} \\

@@ -125,8 +125,8 @@ def hero():
 
 def scene():
     """A second everyday scene: the same backpack on a spring scale on the Earth and on the Moon."""
-    f = H.scene("fy31-scene", "Kuvitus: sama reppu riippuu jousivaa'assa Maassa ja Kuussa. Maassa jousi venyy pitkäksi, Kuussa "
-                "vain kuudesosan siitä, koska Kuu vetää reppua kuusi kertaa heikommin. Venymät on piirretty mittakaavassa.")
+    f = H.scene("fy31-scene", "Kuvitus: sama reppu riippuu voimamittarissa Maassa ja Kuussa. Maassa jousi venyy pitkäksi, Kuussa "
+                "vain kuudesosan siitä, koska Kuu vetää reppua vain noin kuudesosan voimalla Maahan verrattuna. Venymät on piirretty mittakaavassa.")
     f.rect(0, 0, 300, 360, H.grad(f, "fy31s-sky", H.ICE, H.GLASS))
     f.rect(300, 0, 300, 360, H.INK)
     for k in range(30): f.circle(310 + H.rnd(k, 2) * 280, H.rnd(k + 50, 2) * 300, 1 + H.rnd(k + 90, 2) * 1.4, H.WHITE)

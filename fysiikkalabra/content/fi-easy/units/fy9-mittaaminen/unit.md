@@ -830,7 +830,7 @@ Aineiston käsittelyssä edetään näin: *taulukko → laskettu sarake → kuva
 |---|---|---|
 | suoran kulmakerroin $\tfrac{\Delta y}{\Delta x}$ | muutosnopeus, jos riippuvuus on lineaarinen | $[y]/[x]$ |
 | käyrän tangentin kulmakerroin (graafinen derivointi) | muutosnopeus kyseisellä hetkellä: $s(t)$-kuvaajasta nopeus $v$, $v(t)$-kuvaajasta kiihtyvyys $a$ | $[y]/[x]$ |
-| käyrän ja vaaka-akselin välinen pinta-ala (graafinen integrointi) | tulon $y \cdot x$ summa: $v(t)$-kuvaajasta matka $s$, $F(x)$-kuvaajasta työ $W$ | $[y] \cdot [x]$ |
+| käyrän ja vaaka-akselin välinen pinta-ala (graafinen integrointi) | tulojen $y \cdot \Delta x$ summa: $v(t)$-kuvaajasta matka $s$, $F(x)$-kuvaajasta työ $W$ | $[y] \cdot [x]$ |
 
 Tangentti piirretään kosketuspisteeseen. Sen kulmakerroin luetaan tangentin kahdesta kaukana toisistaan olevasta pisteestä, ei mittauspisteistä. Pinta-ala jaetaan suorakulmioihin ja kolmioihin. Koevastaukseen kirjoitetaan, mistä luettiin ja mitä se tarkoittaa. ”Tangentti kulkee pisteiden $(\ldots)$ ja $(\ldots)$ kautta, joten nopeus $v = \tfrac{\Delta s}{\Delta t} = \ldots$” tai ”Suoran alle jäävä kolmio: matka $s = \tfrac{1}{2} \cdot \ldots \cdot \ldots = \ldots$”.
 

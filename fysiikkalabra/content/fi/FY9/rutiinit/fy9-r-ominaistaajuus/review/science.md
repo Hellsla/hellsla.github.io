@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: a2726225010d1d59
+CONTENT-HASH: 72b1c5cbb74ca3a6
 
-Round: 2
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,4 @@ None.
 None.
 
 ## Checked
-- Diff since round 1 read in the template JSON and in fi, en and fi-easy; the mathematics is identical in the three languages.
-- All 12 hand-computed tests and all 900 rows of the regenerated table (answers and both error values) recomputed with my own formulas: 0 differences.
-- The figure of the fundamentals is removed, so nothing suggests half a wavelength for the second natural frequency of the open pipe.
-- Changed feedback (om-yksi-s in fi, om-nelja in fi-easy) is correct.
+- A quarter of a wavelength fits a closed pipe at the fundamental, so the wavelength is 4L: right.

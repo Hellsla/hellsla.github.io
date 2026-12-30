@@ -58,7 +58,7 @@ def dam_d(): return _option("k34-d", [(150, 70), (185, 70), (275, 168), (185, 26
 
 
 def bricks():
-    f = Fig("k34-bricks", 520, "Sama voima F kohdistuu tiileen pystyssä pienellä alalla A1 ja kyljellään kolme kertaa suuremmalla alalla A2.", size=44)
+    f = Fig("k34-bricks", 520, "Sama voima F kohdistuu tiileen pystyssä pienellä alalla A1 ja kyljellään kolminkertaisella alalla A2.", size=44)
     ground = 330
     f.rect(20, ground, 560, 28, ICE, ICE_EDGE, 2.5)
     for cx, bw, bh, a in ((150, 60, 180, "A_1"), (430, 180, 60, r"A_2 = 3A_1")):

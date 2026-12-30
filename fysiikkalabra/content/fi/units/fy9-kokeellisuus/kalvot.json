@@ -30,10 +30,10 @@
 
   {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
    "left": [{"fig": "kalvo/tunnista", "f": false}],
-   "notes": "Kysy ensin: mitä tehtävä pyytää: suunnitelman, tuloksen vai arvion?"},
+   "notes": "Kysy ensin, mitä tehtävässä pyydetään: suunnitelmaa, tulosta vai arviota."},
 
   {"type": "pohdi", "id": "virhe-resoluutio", "title": "Virhe 1: kuinka tarkka mitattu aika on?", "cols": "c46",
-   "left": [{"p": "Käsin käytetty kello näyttää sadasosat. Mikä on ajan epävarmuus?", "f": false},
+   "left": [{"p": "Käsin käynnistettävä ja pysäytettävä kello näyttää sadasosat. Mikä on ajan epävarmuus?", "f": false},
      {"p": "**Sekunnin kymmenesosien luokkaa**, koska reaktioaika vaihtelee."},
      {"p": "Resoluutio on vain pienin näytetty askel."}],
    "right": [{"fig": "kalvo/clock", "f": false}]},
@@ -82,7 +82,7 @@
    "right": [{"fig": "kalvo/intercept", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
-   "left": [{"list": ["**Suunnitelma:** toinen voi tehdä kokeen sen perusteella.", "**Tulos:** $\\bar{x} \\pm \\Delta x$ yksikköineen.", "**Kulmakerroin** kaukaisista suoran pisteistä.", "**Virhelähde:** nimi, laji, suunta ja suuruus.", "**Johtopäätös:** tukee tai ei tue, ei todista."]}],
+   "left": [{"list": ["**Suunnitelma:** toinen voi tehdä kokeen sen perusteella.", "**Tulos:** $\\bar{x} \\pm \\Delta x$ yksikköineen.", "**Kulmakerroin** kaukana toisistaan olevista suoran pisteistä.", "**Virhelähde:** nimi, laji, suunta ja suuruus.", "**Johtopäätös:** tukee tai ei tue, ei todista."]}],
    "right": [{"fig": "kalvo/target", "f": false}]}
  ]
 }

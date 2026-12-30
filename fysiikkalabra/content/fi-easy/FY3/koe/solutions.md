@@ -14,7 +14,7 @@ Vaihtoehto $200\,\text{J}$ syntyy, jos voimaa $40\,\text{N}$ pidetään vakiona 
 Iho jäähtyy, ja siksi metalli tuntuu kylmältä. Kylmä ei ole aine, joka siirtyisi. Ominaislämpökapasiteetti ei yksin selitä tuntemusta. Metallin ominaislämpökapasiteetti massaa kohti on itse asiassa pienempi kuin puun.
 
 ### d)
-**Perustelu:** Hydrostaattinen paine on $p = \rho g h$, joten $$\begin{aligned} h &= \dfrac{p}{\rho g} \\ &= \dfrac{101\,000\,\text{Pa}}{1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \\ &\approx 10\,\text{m} \end{aligned}$$. Vaihtoehto $1\,\text{m}$ on kymmenen kertaa liian pieni: metrin vesipatsaan paine on vain noin $9{,}8\,\text{kPa}$.
+**Perustelu:** Hydrostaattinen paine on $p = \rho g h$, joten $$\begin{aligned} h &= \dfrac{p}{\rho g} \\ &= \dfrac{101\,000\,\text{Pa}}{1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \\ &\approx 10\,\text{m} \end{aligned}$$. Vaihtoehto $1\,\text{m}$ on vain kymmenesosa oikeasta syvyydestä: metrin vesipatsaan paine on vain noin $9{,}8\,\text{kPa}$.
 
 ### e)
 **Perustelu:** Sisäenergian muutos on $\Delta U = Q + W$, missä $W$ on kaasuun tehty työ. Lämpöä ei siirry, joten $Q = 0$. Mäntä kuitenkin tekee ilmaan työtä, joten $W > 0$ ja sisäenergia kasvaa. Siksi ilman lämpötila nousee. Sama tapahtuu pyöräpumpulle: se lämpenee. Vastaus ”sisäenergia ei muutu” unohtaa, että energiaa voi siirtyä myös työnä.

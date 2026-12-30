@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 12416fd955230898
+CONTENT-HASH: a62940b6f127a624
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lk-veto: sijoituksessa lukuarvot ovat ilman yksiköitä (sääntö 7).
-- lk-veto: kuvan tekstivastine ei mainitse kiihtyvyyttä a.
+None.
 
 ## Checked
-- Aiempi Blocking korjattu: numeroperustelu on kaikissa varianteissa ja kielissä tosi.
-- Uusi vetokuva: F pidempi kuin Fμ ja a näkyvissä; vakionopeuden kuvassa voimat yhtä pitkät.
-- Palautteet eivät anna vastausta.
+- 1 changed template rows read.
+- friction equals mu times normal force feedback read.

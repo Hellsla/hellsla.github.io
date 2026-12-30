@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 2c171197c85ccbd3
+CONTENT-HASH: d6b8f0cfbba58022
 
-Delta review of both changes after the merge.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,8 @@ None.
 None.
 
 ## Checked
-- Merged diff from main read in source (fi, en, fi-easy): p-5 sign of a mistake value, new braking solution wording and LaTeX, review link; own tolerance changes in place.
-- No new captures: main's changes judged from source and main's visual report (PASS, no open Blocking).
+- Read 30 changed task-bank rows (en, fi, fi-easy) in tasks p-1, p-8, p-10, p-11, p-12, p-15, p-17, p-18, p-20, p-23, p-24, p-26, p-28: questions, choices, feedback and solutions for language and LaTeX.
+- Task-bank pages have no captures: judged from the old/new list, rendering not inspected.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

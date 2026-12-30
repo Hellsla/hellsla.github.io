@@ -159,7 +159,7 @@ $$
 The electricity of the pump, $6.40\,\text{MWh}$, is calculated from the heat demand $16.0\,\text{MWh}$ and is not a separate measurement, so the rule for differences is not used.
 
 The result is the product $Q_1\left(1 - \tfrac{1}{\varepsilon}\right)$, and its figures are limited by the heat demand $16.0\,\text{MWh}$ and the coefficient of performance $2.50$ (both three figures).
-**Reasonableness:** The electricity saved is exactly the heat brought in from the outdoor air, and the pump uses only $\tfrac{1}{2.50} = 40\,\%$ of the electricity. Checking the balance: the heat entering the house is $$\begin{aligned} &9.60\,\text{MWh} + 6.40\,\text{MWh} \\ &= 16.0\,\text{MWh} \end{aligned}$$. The pump is not a perpetual motion machine, because it does not create energy but uses electricity to transfer heat from cold to warm.
+**Reasonableness:** The electricity saved is exactly the heat brought in from the outdoor air, and the pump uses only $\tfrac{1}{2.50} = 40\,\%$ of the electricity that direct electric heating would use. Checking the balance: the heat entering the house is $$\begin{aligned} &9.60\,\text{MWh} + 6.40\,\text{MWh} \\ &= 16.0\,\text{MWh} \end{aligned}$$. The pump is not a perpetual motion machine, because it does not create energy but uses electricity to transfer heat from cold to warm.
 
 ## fy3-11-L3-03
 **Given:** volume of fuel $V = 6.00\,\textsf{l}$ over a distance $s = 100\,\text{km}$ (the reference distance for consumption), speed $v = 80.0\,\tfrac{\text{km}}{\text{h}}$; density of petrol $\rho = 0.750\,\tfrac{\text{kg}}{\textsf{l}}$ and heat of combustion $H = 43.0\,\tfrac{\text{MJ}}{\text{kg}}$; efficiency $\eta = 28.0\,\% = 0.280$

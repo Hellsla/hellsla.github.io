@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7349aaca425313a3
-Round: 1
+CONTENT-HASH: 016b824df7153660
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- `co-mikro` values such as 0,0200 µC would more naturally be given in nC.
+None.
 
 ## Checked
-- Diff and new ranges: surface fields stay below about 3 MV/m for plausible sphere radii (about 1,4 cm small balls, 4,2 cm hanging hollow spheres).
-- Forces are all mN scale, so the under-1 N reasonableness line holds; hollow-sphere wording agrees in fi, en, fi-easy.
+- 3 changed template rows read.
+- three error feedbacks: distance must be squared (old said divided), content now right.

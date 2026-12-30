@@ -47,7 +47,7 @@
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $r={{r}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: voiman momentti $M$.",
     "**Periaate.** Voiman momentti on voiman ja voiman varren tulo. Varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta.",
     "**Kaava.** $M=Fr$",
-    "**Muunnokset.** Massasta saadaan voima painolla $G=mg$.",
+    "**Muunnokset.** Voima on kappaleen paino $G=mg$.",
     "**Sijoitus.** $M=mgr={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}$",
     "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx mg$."

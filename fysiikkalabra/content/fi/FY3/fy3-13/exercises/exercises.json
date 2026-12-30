@@ -20,7 +20,7 @@
     {
       "id": "fy3-13-L1-03",
       "level": 1,
-      "text": "Oppilasryhmä sai ekstrapoloimalla absoluuttisen nollapisteen arvoksi $-267{,}90\\,{}^\\circ\\text{C}$. Kuinka monta celsiusastetta tulos poikkeaa hyväksytystä arvosta $-273{,}15\\,{}^\\circ\\text{C}$?",
+      "text": "Opiskelijaryhmä sai ekstrapoloimalla absoluuttisen nollapisteen arvoksi $-267{,}90\\,{}^\\circ\\text{C}$. Kuinka monta celsiusastetta tulos poikkeaa hyväksytystä arvosta $-273{,}15\\,{}^\\circ\\text{C}$?",
       "answer": 5.25,
       "unit": "°C",
       "tolerance": 0.02
@@ -120,7 +120,7 @@
       "unit": "°C",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Yksikkömuunnoksia*."
+        "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
     }
   ],
@@ -153,7 +153,7 @@
     {
       "id": "fy3-13-L2-04",
       "level": 2,
-      "text": "Kokeessa lämpötilan lukematarkkuus on $\\pm 0{,}50\\,{}^\\circ\\text{C}$ ja paineen $\\pm 1{,}0\\,\\text{kPa}$. Mittauspisteiden suoran kulmakerroin on $0{,}36\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}$. Lämpötilan epävarmuus $\\pm 0{,}50\\,{}^\\circ\\text{C}$ vastaa suoralla tiettyä paineen muutosta. Kuinka monta prosenttia tämä paineen muutos on paineen epävarmuudesta $1{,}0\\,\\text{kPa}$?",
+      "text": "Kokeessa lämpötilan lukematarkkuus on $\\pm 0{,}50\\,{}^\\circ\\text{C}$ ja paineen $\\pm 1{,}0\\,\\text{kPa}$. Mittauspisteisiin sovitetun suoran kulmakerroin on $0{,}36\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}$. Lämpötilan epävarmuus $\\pm 0{,}50\\,{}^\\circ\\text{C}$ vastaa suoralla tiettyä paineen muutosta. Kuinka monta prosenttia tämä paineen muutos on paineen epävarmuudesta $1{,}0\\,\\text{kPa}$?",
       "answer": 18,
       "unit": "%",
       "tolerance": 0.02
@@ -328,7 +328,7 @@
         },
         {
           "text": "Paine ei muutu lämpötilan mukana, koska lukemien $102{,}0\\,\\text{kPa}$ ja $102{,}8\\,\\text{kPa}$ ero jää epävarmuuden sisään.",
-          "feedback": "Liian vahva päätelmä. Kun eroa ei voi osoittaa, se ei todista, ettei eroa ole: kaksi lähekkäistä lämpötilaa ei erota pientä muutosta. Koko aineistossa paine kasvaa selvästi, ja ero $13{,}5\\,\\text{kPa}$ on paljon epävarmuutta suurempi."
+          "feedback": "Liian vahva päätelmä. Vaikka eroa ei voi osoittaa, ero voi silti olla olemassa: kahden lähekkäisen lämpötilan lukemista pientä muutosta ei erota. Koko aineistossa paine kasvaa selvästi, ja ero $13{,}5\\,\\text{kPa}$ on paljon epävarmuutta suurempi."
         },
         {
           "text": "Paine kasvoi lämpötilasta $20{,}0\\,{}^\\circ\\text{C}$ lämpötilaan $60{,}0\\,{}^\\circ\\text{C}$, koska ero $13{,}5\\,\\text{kPa}$ on paljon suurempi kuin $\\Delta p$.",
@@ -337,7 +337,7 @@
         },
         {
           "text": "Paine on lämpötilassa $-100\\,{}^\\circ\\text{C}$ varmasti $62\\,\\text{kPa}$, koska suora sopii kaikkiin mittauspisteisiin.",
-          "feedback": "Ekstrapolointi esitetty varmana. Lämpötila $-100\\,{}^\\circ\\text{C}$ on $120\\,{}^\\circ\\text{C}$ mittausalueen alapuolella, ja suoran arvo on vain arvio, jonka epävarmuus kasvaa jatkettaessa. Suorana pysyminen siellä on oletus, ei mittaustulos."
+          "feedback": "Vastauksessa ekstrapoloitu arvo esitetään varmana. Lämpötila $-100\\,{}^\\circ\\text{C}$ on $120\\,{}^\\circ\\text{C}$ mittausalueen alapuolella, ja suoran arvo on vain arvio, jonka epävarmuus kasvaa jatkettaessa. Suorana pysyminen siellä on oletus, ei mittaustulos."
         }
       ]
     },
@@ -372,7 +372,7 @@
     {
       "id": "fy3-13-L3-02",
       "level": 3,
-      "text": "Typpikaasun paine on jäykässä astiassa $100{,}0\\,\\text{kPa}$ lämpötilassa $0\\,{}^\\circ\\text{C}$, ja paine on suoraan verrannollinen kelvinlämpötilaan.\n\nMikä paine suoran mukaan olisi lämpötilassa $77{,}0\\,\\text{K}$, jossa typpi kiehuu normaalipaineessa?\n\nNäin pienessä paineessa typpikaasu tiivistyy nesteeksi vasta noin $67\\,\\text{K}$:ssä. Perustele, miksi suoraa ei voi jatkaa absoluuttiseen nollapisteeseen asti. Vastaa paineena kilopascaleina.",
+      "text": "Typpikaasun paine on jäykässä astiassa $100{,}0\\,\\text{kPa}$ lämpötilassa $0\\,{}^\\circ\\text{C}$, ja paine on suoraan verrannollinen kelvinlämpötilaan.\n\nMikä paine suoran mukaan olisi lämpötilassa $77{,}0\\,\\text{K}$, jossa typpi kiehuu normaalipaineessa?\n\nNäin pienessä paineessa typpikaasu tiivistyy nesteeksi vasta noin $67\\,\\text{K}$:ssä. Perustele, miksi suoraa ei voi jatkaa absoluuttiseen nollapisteeseen asti. Anna paine kilopascaleina.",
       "answer": 28.2,
       "unit": "kPa",
       "tolerance": 0.02

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 299656ef039a77db
+CONTENT-HASH: 0dd42ccd2a36cc07
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY3/fy3-1/exercises/exercises.json:175 — L2-02:n vastaus on epäluonteva lukumäärä (noin 6,1 kananmunaa) — "Noin kuinka monta kananmunaa ..."
+None.
 
 ## Checked
-- Delta: L3-ratkaisun periaate on selvempi kahtena virkkeenä; päättely (12 kg kuvaajan alueen ulkopuolella) säilyy.
-- Arvioitu diffin perusteella; kuvakaappauksia ei avattu.
+Ratkaisujen neljä muuttunutta lausetta, myös massan ja painon lause; selviä.
