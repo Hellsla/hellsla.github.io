@@ -3,6 +3,7 @@ solutions.md. Three are task figures (the measuring circuit of s1, the lamp circ
 no answer; fy6-s1-graph is the model graph of s1 a. Circuit diagrams with IEC symbols: resistor a rectangle, cell a long
 thin (+) and a short thick (-) plate, lamp a circle with a cross, meters circles with their letter, fuse a rectangle with
 a line through it; conventional current + -> - in violet (#7048e8) as in the other FY6 chapters; field lines green."""
+from fbd import FBD
 from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, HOT, HOT_LIGHT, COLD, GLASS, GOOD, n
 
 CUR = "#7048e8"     # conventional current
@@ -162,8 +163,23 @@ def field3():
     return f.svg()
 
 
-FIGURES = {"fy6-s1-circuit": circuit1, "fy6-s1-graph": graph1, "fy6-s2-circuit": circuit2, "fy6-s3-field": field3}
+# --- fy6-s3 a, model free-body diagram: the droplet in flight; lengths show only which is longest and shortest -----
+def forces3():
+    f = Fig("fy6-s3-forces", 290, "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara suorakulmiona. Pisarasta lähtee "
+            "alaspäin kaksi voimaa: pitkä sähköinen voima F s ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v "
+            "osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.", width=300)
+    cx, cy, w, h = 150, 60, 130, 48
+    d = FBD(f, 1, body=(cx, cy, w, h), a_dir=(0, -1))        # forces are drawn lengths, not newtons
+    d.force("F_s", (0, -180), (cx - 36, cy), "electric", tex=r"\overline{F}_\text{s}", lab=(-30, -8))
+    d.force("G", (0, -55), (cx, cy), "gravity", lab=(20, -6))
+    d.force("F_v", (0, 95), (cx + 42, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(30, -8), push=True)
+    d.draw()
+    return f.svg()
+
+
+FIGURES = {"fy6-s3-forces": forces3, "fy6-s1-circuit": circuit1, "fy6-s1-graph": graph1, "fy6-s2-circuit": circuit2, "fy6-s3-field": field3}
 REUSE = {
+    "fy6-s3-forces": "reveals: the model free-body diagram of task fy6-s3 a (its solution)",
     "fy6-s1-circuit": "safe: the measuring circuit of the battery experiment (task fy6-s1)",
     "fy6-s1-graph": "reveals: the model graph, line and values of task fy6-s1 a and b (its solution)",
     "fy6-s2-circuit": "safe: the cable, fuse and two lamps with their ratings, no results (task fy6-s2)",

@@ -226,17 +226,30 @@ The resistances of the lamps were calculated from the rated values, so the resul
 
 ### a)
 **Given:** potential difference $U = 60\,\text{kV} = 6.0 \cdot 10^{4}\,\text{V}$, distance $d = 20\,\text{cm}$, charge $q = 6.0 \cdot 10^{-13}\,\text{C}$ and mass $m = 4.0 \cdot 10^{-10}\,\text{kg}$
-**Find:** the electric force $F$ acting on the droplet, the significance of the weight and the possibility of sparking
-**Principle:** Between the plates there is a uniform electric field whose strength is the potential difference divided by the distance.
+**Find:** the free-body diagram of the droplet, the magnitude $F$ of the electric force, the significance of the forces and whether the air withstands the field
+**Principle:** In the free-body diagram the electric force $F = qE$ acts on the droplet downwards, the weight $G = mg$ downwards and air resistance against the direction of motion, that is, upwards.
 
-A force in the direction of the field acts on the positively charged droplet, so the droplet moves towards the lower potential, that is, the grounded workpiece.
+<svg data-fig="fy6-s3-forces" viewBox="0 0 300 290" role="img" aria-label="Free-body diagram, arrows not to scale: the paint droplet as a rectangle. Two forces point downwards from the droplet: the long electric force F e and, from the centre, the clearly shorter weight G. Air resistance F d points upwards, and the tip of its arrow touches the droplet from below." style="max-width:100%;font-size:24px">
+  <rect x="85" y="36" width="130" height="48" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="114" y1="60" x2="114" y2="223" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M114,240 L106,222 L122,222 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="61.5" y="217.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{e}$</div></foreignObject>
+  <line x1="150" y1="60" x2="150" y2="98" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,115 L142,97 L158,97 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="153.5" y="94.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="192" y1="179" x2="192" y2="101" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M192,84 L200,102 L184,102 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="199.5" y="156.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{d}$</div></foreignObject>
+</svg>
 
-The significance of the weight is assessed by comparing it with the electric force, and sparking by comparing the strength of the field with the dielectric strength of air.
+The arrows are not drawn to scale.
+
+Between the plates there is a uniform electric field whose strength is the potential difference divided by the distance.
 **Formula:** $E = \dfrac{U}{d}$ and $F = qE$
 **Conversions:** $20\,\text{cm} = 0.20\,\text{m}$ and $60\,\text{kV} = 60 \cdot 1000\,\text{V} = 6.0 \cdot 10^{4}\,\text{V}$.
-**Substitution:** $E = \dfrac{6.0 \cdot 10^{4}\,\text{V}}{0.20\,\text{m}} = 3.0 \cdot 10^{5}\,\text{V/m}$ and $F = 6.0 \cdot 10^{-13}\,\text{C} \cdot 3.0 \cdot 10^{5}\,\text{V/m} = 1.8 \cdot 10^{-7}\,\text{N}$
+**Substitution:** $E = U : d = 60\,\text{kV} : 0.20\,\text{m} = 3.0 \cdot 10^{5}\,\text{V/m}$ and $F = qE = 6.0 \cdot 10^{-13}\,\text{C} \cdot 3.0 \cdot 10^{5}\,\text{V/m} = 1.8 \cdot 10^{-7}\,\text{N}$
 **Answer:** $F \approx 1.8 \cdot 10^{-7}\,\text{N}$ in the direction of the field towards the workpiece, two significant figures as in the initial data.
-**Reasonableness:** The weight of the droplet is $mg = 4.0 \cdot 10^{-10}\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 3.9 \cdot 10^{-9}\,\text{N}$, only about $2\,\%$ of the electric force, so the weight can be ignored. Air resistance is zero at the start, but it grows with the speed and can become significant (part c). The strength of the field, $$3.0 \cdot 10^{5}\,\text{V/m} = 0.30\,\text{MV/m}$$, is about a tenth of the dielectric strength of air, $3\,\text{MV/m}$, so no sparking occurs.
+**Reasonableness:** The weight is about $3.9 \cdot 10^{-9}\,\text{N}$, that is, about $2\,\%$ of the electric force, so it can be left out. Air resistance is zero at the start, but it grows with the speed and is eventually significant. The field $0.30\,\text{MV/m}$ is about a tenth of the dielectric strength of air, $3\,\text{MV/m}$, so the air withstands it.
 
 ### b)
 **Given:** $q = 6.0 \cdot 10^{-13}\,\text{C}$, $U = 6.0 \cdot 10^{4}\,\text{V}$, $m = 4.0 \cdot 10^{-10}\,\text{kg}$ and the droplet leaves from rest
