@@ -144,22 +144,42 @@ def dekantointi_draw(f, x0, y0):
 
 def dekantointi():
     f = Fig("ke16-dekant", 390, "Vasemmalla dekantointi: kirkas neste kaadetaan varovasti toiseen astiaan, ja pohjalle laskeutunut sakka jää "
-            "kallistettuun astiaan. Oikealla sentrifugointi: nopeasti pyöritetyssä putkessa kiinteä aine painuu putken pohjalle.")
+            "kallistettuun astiaan. Oikealla sentrifugointi: vinossa oleva putki kiertää pystysuoran akselin ympäri, putken pohja akselista poispäin, ja kiinteä aine painuu ulospäin putken pohjalle.")
     lip = dekantointi_draw(f, 60, 60)
     f.path(f"M{lip[0]:.0f},{lip[1]:.0f} Q{lip[0] + 30:.0f},{lip[1] + 40:.0f} {lip[0] + 28:.0f},250", stroke=WATER, w=6, extra='stroke-linecap="round"')
     beaker(f, int(lip[0]) - 5, 235, 110, 90, 40)
     f.tex(165, 368, r"\text{dekantointi}", "middle", w=200)
-    f.line(390, 20, 390, 340, RULE, 2, "6 6")
-    # centrifuge tube
-    f.path("M455,70 L455,255 Q455,290 490,290 Q525,290 525,255 L525,70 Z", GLASS)
-    f.path("M457,130 L523,130 L523,255 Q523,288 490,288 Q457,288 457,255 Z", WATER_LIGHT)
-    f.line(457, 130, 523, 130, WATER, 2)
-    grains(f, 466, 515, 240, 282, 5, 10, r=4)
-    f.path("M455,70 L455,255 Q455,290 490,290 Q525,290 525,255 L525,70", stroke=INK, w=3)
-    f.line(448, 70, 532, 70, INK, 4)
-    f.arrow(560, 110, 560, 270, INK, 3, 15)
-    f.path("M444,36 C444,60 530,62 537,42", stroke=INK, w=3, extra='stroke-linecap="round"')
-    f.path("M540,28 L546,48 L527,46 Z", INK)
+    f.line(372, 20, 372, 340, RULE, 2, "6 6")
+    # centrifuge: a vertical rotor axis, the tube tilted with its bottom away from the axis
+    f.rect(394, 250, 52, 34, ALUMINIUM, INK, 3, 6)
+    f.rect(414, 30, 12, 220, METAL_EDGE, INK, 2.5)
+    f.line(426, 105, 447, 105, INK, 8, cap="round")
+    mx, my, length, half = 447, 105, 150, 28
+    dx, dy = math.cos(math.radians(40)), math.sin(math.radians(40))   # along the tube, outwards
+
+    def at(t, s_):
+        return mx + t * dx - s_ * dy, my + t * dy + s_ * dx
+
+    def xy(p):
+        return f"{p[0]:.1f},{p[1]:.1f}"
+    outline = (f"M{xy(at(0, -half))} L{xy(at(length - half, -half))} A{half},{half} 0 0 1 {xy(at(length - half, half))} "
+               f"L{xy(at(0, half))}")
+    f.path(outline + " Z", GLASS)
+    # in the spinning rotor the liquid surface stands parallel to the axis
+    surf = 495
+    low, high = [((surf - mx + s_ * dy) / dx) for s_ in (half, -half)]
+    f.path(f"M{xy(at(high, -half))} L{xy(at(length - half, -half))} A{half},{half} 0 0 1 {xy(at(length - half, half))} "
+           f"L{xy(at(low, half))} Z", WATER_LIGHT)
+    f.line(*at(high, -half), *at(low, half), WATER, 2)
+    for u, v in ((21, 0), (18, -12), (18, 12), (11, -19), (11, -7), (11, 6), (11, 18), (2, -13), (2, 0), (2, 13), (-6, -6), (-6, 7)):
+        px, py = at(length - half + u, v)
+        f.circle(px, py, 5, SAND, GRAIN, 1.5)
+    f.path(outline, stroke=INK, w=3)
+    f.line(*at(0, -half - 7), *at(0, half + 7), INK, 4)
+    f.arrow(*at(46, -half - 22), *at(132, -half - 22), INK, 3, 15)
+    f.path("M392,46 C392,72 448,72 448,52", stroke=INK, w=3, extra='stroke-linecap="round"')
+    f.path("M449,34 L458,55 L438,54 Z", INK)
+    f.tex(420, 308, r"\text{akseli}", "middle", w=100)
     f.tex(490, 368, r"\text{sentrifugointi}", "middle", w=220)
     return f.svg()
 

@@ -1,22 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 1cc09808ad591317
+VERDICT: FAIL
+CONTENT-HASH: 25e561acb5b84fac
+
+Delta by the same reviewer of the old->new list and new captures (kierroksen 2 PASS, tiiviste 3cd5ad4699b71ce0, pohjana).
 
 ## Blocking
+- lesson.md:186–187 (figures.py `dekantointi`, uusi kaareva nuoli) — **A**. Nuoli kiertää putken suun ympäri, joten pystyssä oleva putki näyttää pyörivän oman pituusakselinsa ympäri. Sentrifugissa putki kiertää laitteen keskiakselia pohja ulospäin, ja siksi kiinteä aine painuu pohjalle. Oman akselinsa ympäri pyörivässä putkessa aine painuisi seinämille. Teksti (rivi 191, "näyteputkea pyöritetään nopeasti") ei korjaa kuvaa. — Piirrä keskiakseli ja vinossa tai vaakasuorassa oleva putki, jonka pohja osoittaa poispäin akselista, ja kiertonuoli akselin ympärille; tai poista kaareva nuoli. Täsmennä teksti: "näyteputki kiertää nopeasti laitteen keskiakselin ympäri, putken pohja ulospäin".
 
 ## Polish
-- inquiry.json:263 — ohje ei sano, milloin paperi nostetaan vedestä. Jos vesi ehtii paperin yläreunaan, liuotinrintamaa ei voi enää mitata ja R_f vääristyy. Lisää: "Nosta paperi vedestä ennen kuin vesi ehtii yläreunaan."
-- inquiry.json:263 — matkat mitataan pisteestä, mutta vesiliukoinen piste kulkee veden mukana ja voi hävitä. Lisää: "Merkitse pisteen paikka lyijykynällä paperin reunaan."
-- inquiry.json:263 — vettä on noin 1 cm, mutta pisteen korkeutta ei anneta. Lisää esimerkiksi "noin 2 cm:n päähän alareunasta".
-- lesson.md:597 — palovamman jäähdytyksen ja silmän huuhtelun kesto sekä ohjeen lähde puuttuvat yhä. Ota ne viranomaisen tai SPR:n ohjeesta. Sama koskee silmäohjetta kohdassa inquiry.json:263.
+- lesson.md, Turvallisuus — palovamman jäähdytyksen ja silmän huuhtelun kesto sekä ohjeen lähde puuttuvat yhä. Ota ne viranomaisen tai SPR:n ohjeesta; opettaja hyväksyy lopullisen tekstin.
 
 ## Checked
-- Katselmoitu vain muutokset; muu luku on kierroksen 2 hyväksynnän varassa.
-- Edellisen kierroksen neljästä huomautuksesta kolme on korjattu: maljan jäähtyminen, suureyhtälö sijoituksessa ja suojalasien toisto. Ensiapuohjeen kestot ovat auki.
-- Esimerkin sijoitus omalla laskulla: 4,30 g / 12,50 g · 100 % = 34,4 %; suureyhtälö on sama kuin Kaava-vaiheessa.
-- Luokkatyön määrät: 30 ml vettä liuottaa huoneenlämmössä noin 11 g ruokasuolaa (liukoisuus noin 36 g / 100 ml, yleistieto), joten alle 4 g suolaa liukenee kokonaan.
-- Luokkatyön välineet riittävät vaiheisiin 1–5; kirjattavista massoista saadaan hiekan ja suolan massat erotuksina.
-- Tussikoe: matkojen määritelmät ovat samat kuin teoriassa; mallivastaus ja kriteerit sopivat uuteen ohjeeseen.
-- Tussikoe on hyväksytty kotitutkimus (B 1168): vain vesi, ei kuumennusta, ei sekoittamista.
-- Jäteohjeet: hiekka ja paperit sekajätteeseen, laimea suolaliuos ja tussivesi viemäriin; ei ristiriitaa.
-- **Turvallisuus: tämä PASS ei hyväksy turvallisuustekstiä eikä kotikokeen ohjetta julkaistavaksi. Opettajan hyväksyntä tarvitaan (B 1127, B 1168).**
-- Ei tarkistettu: ensiapuohjeiden lähteet.
+- Kierroksen 2 muut huomiot korjattu: maljan jäähtyminen ennen punnitusta, suureyhtälö sijoituksessa, suojalasit kerran.
+- Luokkatyö: välineet, määrät, kirjattavat, vahinko ja jätteet sanottu. Noin 4 g seosta ja 30 ml vettä: suola liukenee kokonaan (liukoisuus noin 36 g / 100 ml).
+- Tussikoe: lähtöviiva 2 cm ja vesi 1 cm, joten piste jää pinnan yläpuolelle; rintama merkitään heti; vain vesi liuottimena.
+- **Turvallisuus- ja koeohjeet ovat luonnoksia: tämä raportti ei hyväksy niitä, opettaja hyväksyy.**
+- Esimerkin, virhekäsitysten, kuvatekstien ja palautteiden muutokset ovat kemiallisesti oikein; luvut eivät muuttuneet.
+- Johtopäätöksen ja check-3:n uudet kysymykset vastaavat mallivastauksia.
+- Avauskuva (390 ja 1280 px): sisältö ennallaan, ei kemian virhettä.

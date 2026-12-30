@@ -118,7 +118,7 @@ Suodatus erottaa vain liukenemattomat hiukkaset. Veteen liuennut suola kulkee pa
 
 Kun sameaa vettä seisotetaan, vettä tiheämpi liukenematon aine vajoaa vähitellen pohjalle. Tätä sanotaan **laskeutukseksi**. Kirkas neste voidaan sitten kaataa varovasti pois sakan päältä. Tämä on **dekantointia**.
 
-<svg data-fig="dekantointi" viewBox="0 0 600 390" role="img" aria-label="Vasemmalla dekantointi: kirkas neste kaadetaan varovasti toiseen astiaan, ja pohjalle laskeutunut sakka jää kallistettuun astiaan. Oikealla sentrifugointi: nopeasti pyöritetyssä putkessa kiinteä aine painuu putken pohjalle." style="max-width:100%;font-size:24px">
+<svg data-fig="dekantointi" viewBox="0 0 600 390" role="img" aria-label="Vasemmalla dekantointi: kirkas neste kaadetaan varovasti toiseen astiaan, ja pohjalle laskeutunut sakka jää kallistettuun astiaan. Oikealla sentrifugointi: vinossa oleva putki kiertää pystysuoran akselin ympäri, putken pohja akselista poispäin, ja kiinteä aine painuu ulospäin putken pohjalle." style="max-width:100%;font-size:24px">
   <g transform="rotate(52 130 130)">
   <path d="M60,60 L60,188 Q60,200 72,200 L188,200 Q200,200 200,188 L200,60 Z" fill="#eef5f9" stroke-linejoin="round"/>
   <path d="M60,60 L60,188 Q60,200 72,200 L188,200 Q200,200 200,188 L200,60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
@@ -152,43 +152,36 @@ Kun sameaa vettä seisotetaan, vettä tiheämpi liukenematon aine vajoaa vähite
   <line x1="216" y1="235" x2="227" y2="235" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <line x1="329" y1="235" x2="340" y2="235" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <foreignObject x="65" y="353.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{dekantointi}$</div></foreignObject>
-  <line x1="390" y1="20" x2="390" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
-  <path d="M455,70 L455,255 Q455,290 490,290 Q525,290 525,255 L525,70 Z" fill="#eef5f9" stroke-linejoin="round"/>
-  <path d="M457,130 L523,130 L523,255 Q523,288 490,288 Q457,288 457,255 Z" fill="#a9d1f0" stroke-linejoin="round"/>
-  <line x1="457" y1="130" x2="523" y2="130" stroke="#2f74b5" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="469" cy="278" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="479.5" cy="277.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="490" cy="279" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="499" cy="278" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="511" cy="276.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="474" cy="270" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="486" cy="270" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="495" cy="268" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="504.5" cy="269.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="471" cy="261" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="479.5" cy="260" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="488.5" cy="260.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="499" cy="259.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="509" cy="261.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="474" cy="251" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="483.5" cy="251" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="495.5" cy="251.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="503.5" cy="251.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="469.5" cy="242.5" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="480" cy="244" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="490" cy="243" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="498.5" cy="245" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <circle cx="511.5" cy="245" r="4" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
-  <path d="M455,70 L455,255 Q455,290 490,290 Q525,290 525,255 L525,70" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
-  <line x1="448" y1="70" x2="532" y2="70" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
-  <line x1="560" y1="110" x2="560" y2="256" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M560,270 L553,255 L567,255 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <path d="M444,36 C444,60 530,62 537,42" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M540,28 L546,48 L527,46 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="372" y1="20" x2="372" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <rect x="394" y="250" width="52" height="34" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <rect x="414" y="30" width="12" height="220" fill="#8a96a3" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="426" y1="105" x2="447" y2="105" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+  <path d="M465.0,83.6 L558.5,162.0 A28,28 0 0 1 522.5,204.9 L429.0,126.4 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M495.0,108.7 L558.5,162.0 A28,28 0 0 1 522.5,204.9 L495.0,181.8 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <line x1="495" y1="108.5" x2="495" y2="182" stroke="#2f74b5" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="556.5" cy="197" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="562" cy="186" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="546.5" cy="204" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="561" cy="176" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="553.5" cy="185" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="545" cy="195" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="537.5" cy="204.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="550.5" cy="174.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="542" cy="184.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="533.5" cy="194.5" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="539.5" cy="175" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <circle cx="531.5" cy="185" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="1.5"/>
+  <path d="M465.0,83.6 L558.5,162.0 A28,28 0 0 1 522.5,204.9 L429.0,126.4" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="469.5" y1="78" x2="424.5" y2="132" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="514.5" y1="96.5" x2="569.5" y2="142.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M580.5,151.5 L564.5,147 L573,136.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <path d="M392,46 C392,72 448,72 448,52" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M449,34 L458,55 L438,54 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="370" y="293.5" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{akseli}$</div></foreignObject>
   <foreignObject x="380" y="353.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sentrifugointi}$</div></foreignObject>
 </svg>
 
-**Sentrifugoinnissa** näyteputkea pyöritetään nopeasti. Kiinteä aine painuu putken pohjalle paljon nopeammin kuin pelkästään seisottamalla. Verinäytteestä erotetaan näin verisolut.
+**Sentrifugoinnissa** näyteputket kiertävät nopeasti laitteen keskiakselin ympäri, putken pohja ulospäin. Kiinteä aine painuu putken pohjalle paljon nopeammin kuin pelkästään seisottamalla. Verinäytteestä erotetaan näin verisolut.
 
 Jätevedenpuhdistuksessa kiintoainetta erotetaan muun muassa laskeutuksella.
 
