@@ -578,6 +578,13 @@ def sim_ready(pg):
     return True
 
 
+# a closed menu shows its chosen words whole: they never run under its arrow (117.14, fy9-kaasut)
+MENUS = r"""() => [...document.querySelectorAll('select')].filter(s => s.clientWidth && s.selectedIndex >= 0).map(s => {
+  const c = getComputedStyle(s), x = document.createElement('canvas').getContext('2d'); x.font = c.fontWeight + ' ' + c.fontSize + ' ' + c.fontFamily;
+  const t = s.options[s.selectedIndex].text, over = x.measureText(t).width - (s.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight) - parseFloat(c.fontSize));
+  return over > 1 ? t + ' cut by ' + Math.round(over) + ' px' : ''; }).filter(Boolean)"""
+
+
 # a label that runs past its picture's edge is cut off (a translated word is often longer)
 CUT = r"""() => { const out = [];
   for (const s of document.querySelectorAll('.slide.cur svg.sfig')) { const r = s.getBoundingClientRect(); if (!r.width) continue;
@@ -985,6 +992,9 @@ def browser(paths, shots, template=True):
                         check(f"{lid} slide {k + 1}: the simulation loads", ready)
                         start = slides[k].get("start")
                         if ready and start: started(pg, f"{lid} slide {k + 1}", start)
+                        if ready:
+                            menus = pg.query_selector(".slide.cur iframe").content_frame().evaluate(MENUS)
+                            check(f"{lid} slide {k + 1}: the simulation's menus show their words whole", not menus, menus)
                     else:
                         m = pg.evaluate(MEASURE)
                         check(f"{lid} slide {k + 1}: nothing outside or clipped", not m["out"], m["out"])
