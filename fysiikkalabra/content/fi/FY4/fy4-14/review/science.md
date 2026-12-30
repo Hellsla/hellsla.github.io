@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 0e336d7b0c35c673
+CONTENT-HASH: c205df9c74bc5d8b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 2: only the term oppilas → opiskelija changed (slide notes); nothing in the physics of drag altered.
+- delta review, B 1200: recomputed with my own integration of the model (0.26, 0.10 and 30 kg/m, opening in 3.0 s): peak air resistance at 80 kg is 5.0 weights belly down and 8.6 head first (up to 9.1 at 100 kg), so "much stronger" agrees with the lesson's five and nine times; the simulation does allow the head-first opening. Turning belly down raises k, so the drag exceeds the weight and the skydiver slows down. The approved Finnish wording is right as it stands.

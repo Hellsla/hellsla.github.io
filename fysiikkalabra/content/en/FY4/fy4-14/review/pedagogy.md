@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e35081a7605f8d8d
+CONTENT-HASH: e788727d04f3c279
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fy4-14 [en] lesson: Press Set up -johdannot: painikkeen nimi vastaa käyttöliittymää, ja lause kertoo, mitä näkyviin tulee.
+delta review, B 1200: fy4-14 [en] Mallin oletukset: englannin lause on luonteva ja sanoo saman turvallisuusasian kuin suomenkielinen; vastaa simulaation mallia.

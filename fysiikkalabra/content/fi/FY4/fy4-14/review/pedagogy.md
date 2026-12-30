@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 0e336d7b0c35c673
+CONTENT-HASH: c205df9c74bc5d8b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review, round 2: fy4-14 [fi] lesson: kalvojen muistiinpanon termi opiskelija taipuu oikein.
+delta review, B 1200: fy4-14 [fi] Mallin oletukset: lause vastaa lesson.md:n lukuja (noin viisinkertainen ja yhdeksänkertainen) ja mallin vakioita; turvallisuusviesti on selkeä.
