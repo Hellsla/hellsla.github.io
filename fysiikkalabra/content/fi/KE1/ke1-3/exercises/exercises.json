@@ -436,7 +436,7 @@
     },
     {
      "text": "vetyä ja heliumia",
-     "feedback": "Heliumin viivoja (esimerkiksi $502\\,\\text{nm}$) ei näy X:n spektrissä."
+     "feedback": "Heliumin muita viivoja (esimerkiksi $502\\,\\text{nm}$) ei näy X:n spektrissä, joten keltainen viiva ei tule heliumista."
     },
     {
      "text": "heliumia ja natriumia",

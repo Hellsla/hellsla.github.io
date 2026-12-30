@@ -111,7 +111,7 @@
 ## ke1-3-L3-04
 **Kysytty:** näytteen X alkuaineet
 **Periaate:** Jokaisella alkuaineella on oma viivaspektrinsä, ja seoksen spektrissä näkyvät kaikkien aineiden viivat.
-**Mallivastaus:** X:ssä on viivat kohdissa $410$, $434$, $486$ ja $656\,\text{nm}$ kuten vedyllä sekä kohdassa $589\,\text{nm}$ kuten natriumilla. Heliumin viivoja ei näy. Keltainen viiva ei tule heliumista, koska heliumin viivat $447$, $502$ ja $668\,\text{nm}$ puuttuvat.
+**Mallivastaus:** X:ssä on viivat kohdissa $410$, $434$, $486$ ja $656\,\text{nm}$ kuten vedyllä sekä kohdassa $589\,\text{nm}$ kuten natriumilla. Keltainen viiva ei tule heliumista, koska heliumin muut viivat $447$, $502$ ja $668\,\text{nm}$ puuttuvat.
 
 ## ke1-3-L3-05
 **Kysytty:** näytteiden metallit ja viivojen syy

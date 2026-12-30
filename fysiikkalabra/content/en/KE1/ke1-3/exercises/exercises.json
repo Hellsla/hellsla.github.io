@@ -436,7 +436,7 @@
         },
         {
           "text": "hydrogen and helium",
-          "feedback": "The helium lines (for example $502\\,\\text{nm}$) do not appear in the spectrum of X."
+          "feedback": "The other helium lines (for example $502\\,\\text{nm}$) do not appear in the spectrum of X, so the yellow line does not come from helium."
         },
         {
           "text": "helium and sodium",

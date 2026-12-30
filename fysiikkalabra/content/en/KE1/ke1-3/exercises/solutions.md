@@ -111,7 +111,7 @@
 ## ke1-3-L3-04
 **Asked:** the elements in sample X
 **Principle:** Each element has its own line spectrum, and the spectrum of a mixture shows the lines of all the substances.
-**Model answer:** X has lines at $410$, $434$, $486$ and $656\,\text{nm}$ like hydrogen, and at $589\,\text{nm}$ like sodium. No helium lines appear. The yellow line does not come from helium, because the helium lines $447$, $502$ and $668\,\text{nm}$ are missing.
+**Model answer:** X has lines at $410$, $434$, $486$ and $656\,\text{nm}$ like hydrogen, and at $589\,\text{nm}$ like sodium. The yellow line does not come from helium, because the other helium lines $447$, $502$ and $668\,\text{nm}$ are missing.
 
 ## ke1-3-L3-05
 **Asked:** the metals in the samples and the cause of the lines
