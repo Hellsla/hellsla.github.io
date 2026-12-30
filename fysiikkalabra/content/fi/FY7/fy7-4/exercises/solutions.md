@@ -56,7 +56,7 @@
 ## fy7-4-L1-07
 **Annettu:** etäisyys $r_1 = 4{,}0\,\text{cm}$, voima $F_1 = 0{,}60\,\text{N}$, uusi etäisyys $r_2 = 8{,}0\,\text{cm}$; virrat $I_1$ ja $I_2$ ja pituus $l = 1{,}0\,\text{m}$ pysyvät samoina
 **Kysytty:** voima $F_2$ newtoneina uudella etäisyydellä
-**Periaate:** Johtimen $1$ kentän suuruus on $B_1 = \dfrac{\mu_0 I_1}{2\pi r}$, ja se pienenee etäisyyden kasvaessa. Johtimeen $2$ kohdistuva voima on $F = I_2 l B_1$, joten voima on kääntäen verrannollinen etäisyyteen, kun virrat ja pituus eivät muutu.
+**Periaate:** Ensimmäisen johtimen kentän suuruus on $B_1 = \dfrac{\mu_0 I_1}{2\pi r}$, ja se pienenee etäisyyden kasvaessa. Toiseen johtimeen kohdistuva voima on $F = I_2 l B_1$, joten voima on kääntäen verrannollinen etäisyyteen, kun virrat ja pituus eivät muutu.
 **Kaava:** $$\begin{aligned} F &= I_2 l B_1 \\ B_1 &= \dfrac{\mu_0 I_1}{2\pi r} \\ F &= \dfrac{\mu_0 I_1 I_2 l}{2\pi r} \\ F_1 r_1 &= F_2 r_2 \\ F_2 &= F_1 \cdot \dfrac{r_1}{r_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: etäisyyksiä verrataan keskenään, joten senttimetrit supistuvat.
 **Sijoitus:** $F_2 = 0{,}60\,\text{N} \cdot \dfrac{4{,}0\,\text{cm}}{8{,}0\,\text{cm}} = 0{,}60\,\text{N} \cdot 0{,}50 = 0{,}30\,\text{N}$

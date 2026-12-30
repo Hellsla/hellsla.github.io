@@ -223,7 +223,7 @@
           },
           "criteria": [
             {
-              "text": "Kirjoitin, että pyörän pyörimistaajuus on neljästoistaosa jännitteen taajuudesta ja että pyörä etenee yhdellä kierroksella kehänsä pituuden $\\pi D$ verran.",
+              "text": "Kirjoitin, että jännitteen taajuus on $14$-kertainen pyörän pyörimistaajuuteen verrattuna ja että pyörä etenee yhdellä kierroksella kehänsä pituuden $\\pi D$ verran.",
               "tag": "transfer",
               "points": 1
             },
@@ -391,7 +391,7 @@
           },
           "criteria": [
             {
-              "text": "Kirjoitin, että kun teho on sama ja jännite $5{,}5$-kertainen, virta on $\\dfrac{1}{5{,}5}$ alkuperäisestä, joten häviö pienenee osaan $\\dfrac{1}{5{,}5^2} \\approx \\dfrac{1}{30}$.",
+              "text": "Kirjoitin, että kun teho on sama ja jännite $5{,}5$-kertainen, alkuperäinen virta on $5{,}5$-kertainen uuteen verrattuna ja alkuperäinen häviö $5{,}5^2 \\approx 30$-kertainen.",
               "tag": "concept",
               "points": 1
             },
@@ -442,7 +442,7 @@
           "text": "Kunnanvaltuutettu ehdottaa: ”Rakennetaan halvempi $20\\,\\text{kV}$:n johto ilman muuntajaa ja tehdään johtimista paksumpia, niin häviöt saadaan yhtä pieniksi kuin $110\\,\\text{kV}$:n johdolla.” Arvioi ehdotusta.",
           "criteria": [
             {
-              "text": "Kirjoitin, että resistanssin pitäisi olla noin kolmaskymmenesosa alkuperäisestä, joten poikkipinta-alan pitäisi olla noin $30$-kertainen.",
+              "text": "Kirjoitin, että alkuperäisen resistanssin pitäisi olla noin $30$-kertainen uuteen verrattuna, joten poikkipinta-alan pitäisi olla noin $30$-kertainen.",
               "tag": "math",
               "points": 1,
               "detail": "Vastaa noin $7{,}6\\,\\text{cm}$:n paksuista umpinaista johdinta."

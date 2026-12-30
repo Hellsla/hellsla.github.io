@@ -5,6 +5,6 @@
   },
   {
     "q": "Protoni ja elektroni lentävät samalla vauhdilla kohtisuoraan samaan magneettikenttään. Miten niiden radat eroavat?",
-    "a": "Radat kaartuvat vastakkaisiin suuntiin, koska varaukset ovat vastakkaismerkkiset. Varausten suuruus on sama, joten säde $r = mv : (|q|B)$ on verrannollinen massaan: elektronin radan säde on vain noin $\\tfrac{1}{1840}$ protonin radan säteestä."
+    "a": "Radat kaartuvat vastakkaisiin suuntiin, koska varaukset ovat vastakkaismerkkiset. Varausten suuruus on sama, joten säde $r = mv : (|q|B)$ on verrannollinen massaan: protonin radan säde on noin $1840$-kertainen elektronin radan säteeseen verrattuna."
   }
 ]

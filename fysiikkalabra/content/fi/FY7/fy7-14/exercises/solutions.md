@@ -1,7 +1,7 @@
 ## fy7-14-L1-01
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, kalvon paksuus $d = 420\,\text{nm}$, kohtisuora tulo
 **Kysytty:** kahdesta pinnasta heijastuneiden aaltojen matkaero $\Delta s$ nanometreinä
-**Periaate:** Alapinnasta heijastunut aalto kulkee kalvon läpi edestakaisin eli lisämatkan $2d$. Aallonpituus kalvossa on $\lambda : n$, kun se ilmassa on $\lambda$, joten lisämatkaan mahtuu yhtä monta aallonpituutta kuin ilmassa matkaan $2nd$. Kohtisuorassa tulossa matkaero on siksi $2nd$.
+**Periaate:** Alapinnasta heijastunut aalto kulkee kalvon läpi edestakaisin eli lisämatkan $2d$. Aallonpituus ilmassa on $n$-kertainen kalvossa olevaan aallonpituuteen verrattuna, joten lisämatkaan mahtuu yhtä monta aallonpituutta kuin ilmassa matkaan $2nd$. Kohtisuorassa tulossa matkaero on siksi $2nd$.
 **Kaava:** $\Delta s = 2nd$
 **Muunnokset:** Ei tarvita: paksuus on nanometreinä, ja taitekerroin on yksikötön.
 **Sijoitus:** $\Delta s = 2 \cdot 1{,}33 \cdot 420\,\text{nm} = 1117{,}2\,\text{nm}$
@@ -11,7 +11,7 @@
 ## fy7-14-L1-02
 **Annettu:** aallonpituus ilmassa $\lambda = 633\,\text{nm}$, magnesiumfluoridin taitekerroin $n = 1{,}38$
 **Kysytty:** aallonpituus magnesiumfluoridissa $\lambda_n$ nanometreinä
-**Periaate:** Aineessa valo etenee nopeudella $v = c : n$, mutta sen taajuus $f$ ei muutu rajapinnassa. Koska $\lambda = v : f$, aallonpituus lyhenee samassa suhteessa kuin nopeus eli arvoon $\lambda : n$.
+**Periaate:** Aineessa valo etenee nopeudella $v = c : n$, mutta sen taajuus $f$ ei muutu rajapinnassa. Koska $\lambda = v : f$, aallonpituus lyhenee samassa suhteessa kuin nopeus: se jaetaan taitekertoimella $n$.
 **Kaava:** $$\begin{aligned} \lambda_n &= \frac{v}{f} \\ v &= \frac{c}{n} \\ \lambda_n &= \frac{c}{nf} \\ \lambda &= \frac{c}{f} \\ \lambda_n &= \frac{\lambda}{n} \end{aligned}$$
 **Muunnokset:** Ei tarvita: aallonpituus on nanometreinä, ja taitekerroin on yksikötön.
 **Sijoitus:** $\lambda_n = \dfrac{633\,\text{nm}}{1{,}38} = 458{,}70\,\text{nm}$

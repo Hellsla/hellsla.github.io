@@ -104,7 +104,7 @@
         {
           "text": "Suurempi kuin keskellä, koska napojen kohdalla kenttäviivat ovat tiheimmillään.",
           "figure": "fy7-3/opt-axis-up",
-          "feedback": "Mallissa käy toisin: päässä $B$ on $1{,}25\\,\\text{mT}$ eli pienempi kuin keskellä, missä se on $2{,}46\\,\\text{mT}$. Käämin päässä kenttäviivat eivät tihene vaan levenevät, kun ne kääntyvät ulkopuolelle."
+          "feedback": "Mallissa käy toisin: päässä kenttä $B = 1{,}25\\,\\text{mT}$ on pienempi kuin keskellä, missä se on $2{,}46\\,\\text{mT}$. Käämin päässä kenttäviivat eivät tihene vaan levenevät, kun ne kääntyvät ulkopuolelle."
         }
       ]
     },

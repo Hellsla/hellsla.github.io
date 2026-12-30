@@ -858,7 +858,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Samalla teholla jännite on $5{,}5$-kertainen, virta vain noin $18\\,\\%$ vaihtoehdon A virrasta ja häviö virran neliön mukaan noin kolmaskymmenesosa."
+       "detail": "Samalla teholla jännite on $5{,}5$-kertainen, joten vaihtoehdon A virta on $5{,}5$-kertainen ja häviö virran neliön mukaan noin $30$-kertainen vaihtoehtoon B verrattuna."
       }
      ]
     },

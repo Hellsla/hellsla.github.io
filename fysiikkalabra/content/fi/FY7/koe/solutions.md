@@ -29,7 +29,7 @@ Muovi on eriste, joten siinä pyörrevirtoja ei synny ja magneetti putoaa lähes
 Valo ei voi päästä läpi vaimentumatta, koska jokainen suodin pysäyttää läpäisysuuntaansa vastaan kohtisuoran komponentin. Vaihtoehto, jossa suodin kääntää polarisaation takaisin, ei pidä paikkaansa, koska läpäissyt valo on polarisoitunut keskimmäisen suotimen suuntaan eikä ensimmäisen.
 
 ### g)
-**Perustelu:** Samalla teholla $P = UI$ virta on $I = P/U$, joten kymmenkertainen jännite tarkoittaa kymmenesosaa virrasta. Häviöteho on $P_\text{h} = RI^2$, joten se pienenee osaan $1 : 10^2$ eli sadasosaan.
+**Perustelu:** Samalla teholla $P = UI$ virta on $I = P/U$, joten kymmenkertainen jännite tarkoittaa kymmenesosaa virrasta. Häviöteho on $P_\text{h} = RI^2$, joten se jaetaan luvulla $10^2 = 100$ eli pienenee sadasosaan.
 
 Kymmenesosa tulee, kun virran neliöllistä vaikutusta ei huomioida. Häviöteho ei voi kasvaa, koska jännitteen nosto pienentää virtaa; kasvu syntyisi, jos virheellisesti käytettäisiin kaavaa $P_\text{h} = U^2/R$ johdon yli olevalle koko jännitteelle.
 
@@ -245,7 +245,7 @@ Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ mu
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $N_2 = \dfrac{150 \cdot 230\,\text{V}}{12{,}37\,\text{V}} = 2789$, $I_2 = \dfrac{46\,\text{W}}{230\,\text{V}} = 0{,}200\,\text{A}$ ja $I_1 = \dfrac{0{,}200\,\text{A} \cdot 230\,\text{V}}{12{,}37\,\text{V}} = 3{,}72\,\text{A}$
 **Vastaus:** Toisiossa tarvitaan noin $2790$ kierrosta, ja ensiökäämin virta on noin $3{,}7\,\text{A}$.
-**Järkevyys:** Jännite nousee $18{,}6$-kertaiseksi, joten toisiokäämin kierrosluku on $18{,}6$-kertainen ensiökäämin kierroslukuun ja ensiövirta $18{,}6$-kertainen toisiovirtaan verrattuna. Teho $U_1 I_1 = 12{,}37\,\text{V} \cdot 3{,}72\,\text{A} = 46\,\text{W}$ on kuorman teho.
+**Järkevyys:** Jännite nousee $18{,}6$-kertaiseksi, joten toisiokäämin kierrosluku on ensiökäämin kierroslukuun verrattuna yhtä moninkertainen ja ensiövirta on $18{,}6$-kertainen toisiovirtaan verrattuna. Teho $U_1 I_1 = 12{,}37\,\text{V} \cdot 3{,}72\,\text{A} = 46\,\text{W}$ on kuorman teho.
 
 ### d)
 **Kysytty:** miksi muuntaja toimii vain vaihtovirralla ja miksi siirtojännite on suuri
@@ -314,7 +314,7 @@ Korkeammilla kertaluvuilla spektrit ovat leveämpiä ja menevät päällekkäin;
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= RI^2 = \dfrac{RP^2}{U^2} \end{aligned}$$
 **Muunnokset:** $12\,\text{MW} = 12 \cdot 10^{6}\,\text{W}$, $20\,\text{kV} = 20 \cdot 10^{3}\,\text{V}$ ja $110\,\text{kV} = 110 \cdot 10^{3}\,\text{V}$
 **Sijoitus:** A: $I = \dfrac{12 \cdot 10^{6}\,\text{W}}{20 \cdot 10^{3}\,\text{V}} = 600\,\text{A}$ ja $P_\text{h} = 4{,}8\,\Omega \cdot (600\,\text{A})^2 = 1{,}728 \cdot 10^{6}\,\text{W}$, osuus $\dfrac{1{,}728\,\text{MW}}{12\,\text{MW}} = 0{,}144$. B: $I = \dfrac{12 \cdot 10^{6}\,\text{W}}{110 \cdot 10^{3}\,\text{V}} = 109{,}1\,\text{A}$ ja $P_\text{h} = 4{,}8\,\Omega \cdot (109{,}1\,\text{A})^2 = 5{,}71 \cdot 10^{4}\,\text{W}$, osuus $0{,}0048$
-**Vastaus:** Vaihtoehdossa A virta on $600\,\text{A}$ ja häviöteho noin $1{,}7\,\text{MW}$ eli $14\,\%$ tehosta. Vaihtoehdossa B virta on noin $109\,\text{A}$ ja häviöteho noin $57\,\text{kW}$ eli $0{,}48\,\%$. Ero johtuu siitä, että jännite on $5{,}5$-kertainen, virta vain noin $18\,\%$ vaihtoehdon A virrasta ja häviöteho virran neliön mukaan noin kolmaskymmenesosa.
+**Vastaus:** Vaihtoehdossa A virta on $600\,\text{A}$ ja häviöteho noin $1{,}7\,\text{MW}$ eli $14\,\%$ tehosta. Vaihtoehdossa B virta on noin $109\,\text{A}$ ja häviöteho noin $57\,\text{kW}$ eli $0{,}48\,\%$. Ero johtuu siitä, että jännite on $5{,}5$-kertainen, joten vaihtoehdon A virta on $5{,}5$-kertainen ja häviöteho virran neliön mukaan noin $30$-kertainen vaihtoehtoon B verrattuna.
 **Järkevyys:** Seitsemäsosan häviö tehosta on liian suuri käytännön voimajohdolle; jännitehäviö $RI = 2{,}9\,\text{kV}$ on $14\,\%$ siirtojännitteestä. B:n häviö on alle prosentin, mikä on tavallista suuruusluokkaa.
 
 ### b)

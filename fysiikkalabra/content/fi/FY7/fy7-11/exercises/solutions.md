@@ -139,7 +139,7 @@ Väite lasin värjäävästä vaikutuksesta on väärä, koska värit ovat valmi
 ## fy7-11-L1-08
 **Annettu:** punaisen reunan kulma vastapisteestä $\theta = 42{,}3^\circ$, auringon korkeus $h = 30{,}0^\circ$, vastapiste $30{,}0^\circ$ horisontin alapuolella
 **Kysytty:** punaisen reunan huipun korkeus $h_\text{p}$ horisontin yläpuolella asteina
-**Periaate:** Kaari on ympyrä vastapisteen ympärillä. Sen huippu on kulman $\theta$ päässä vastapisteestä suoraan ylöspäin, ja vastapiste on horisontin alapuolella, joten huipun korkeus horisontista saadaan, kun kulmasta $\theta$ vähennetään vastapisteen syvyys.
+**Periaate:** Kaari on ympyrä vastapisteen ympärillä. Sen huippu on kulman $\theta$ päässä vastapisteestä suoraan ylöspäin, ja vastapiste on horisontin alapuolella, joten huipun korkeus horisontista saadaan, kun tästä kulmasta vähennetään vastapisteen syvyys.
 **Kaava:** $h_\text{p} = \theta - h$
 **Muunnokset:** Ei tarvita: kaikki kulmat ovat asteina.
 **Sijoitus:** $h_\text{p} = 42{,}3^\circ - 30{,}0^\circ = 12{,}3^\circ$

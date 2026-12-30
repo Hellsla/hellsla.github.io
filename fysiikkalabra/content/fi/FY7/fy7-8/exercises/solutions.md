@@ -6,7 +6,7 @@
 **Muunnokset:** Ei tarvita: kierrosten lukumäärien suhde on yksikötön, ja jännite saadaan voltteina.
 **Sijoitus:** $U_2 = \dfrac{230\,\text{V} \cdot 60}{1200} = 11{,}5\,\text{V}$
 **Vastaus:** $11{,}5\,\text{V}$, kolme merkitsevää numeroa kuten jännitteessä $230\,\text{V}$; kierrosten lukumäärät ovat tarkkoja lukuja.
-**Järkevyys:** Ensiökäämissä on $20$ kertaa niin monta kierrosta kuin toisiokäämissä, joten toisiojännitteen on oltava kahdeskymmenesosa ensiöjännitteestä: $230\,\text{V} : 20 = 11{,}5\,\text{V}$. Ovikellolle sopiva pieni jännite on turvallinen koskea.
+**Järkevyys:** Ensiökäämissä on $20$ kertaa niin monta kierrosta kuin toisiokäämissä, joten ensiöjännitteen on oltava $20$-kertainen toisiojännitteeseen verrattuna: $230\,\text{V} : 20 = 11{,}5\,\text{V}$. Ovikellolle sopiva pieni jännite on turvallinen koskea.
 
 ## fy7-8-L1-02
 **Annettu:** ensiöjännite $U_1 = 230\,\text{V}$, toisiojännite $U_2 = 8{,}00\,\text{V}$, toisiokäämin kierrosten lukumäärä $N_2 = 40$, ideaalinen muuntaja
@@ -158,7 +158,7 @@ $$, mikä sopii mittauspisteiden $3{,}1\,\text{W}$ ($2{,}0\,\text{A}$) ja $7{,}4
 **Muunnokset:** Ei tarvita: jännite on voltteina, ja $k$ on voltteina kierrosta kohti.
 **Sijoitus:** $N_1 = \dfrac{6{,}00\,\text{V}}{0{,}012354\,\text{V/kierros}} = 485{,}7$
 **Vastaus:** $486$ kierrosta, kolme merkitsevää numeroa kuten jännitteissä. Hajonnan takia vastaus $485$–$487$ on hyvä.
-**Järkevyys:** Suurimmasta kierrosluvusta saadaan $N_1 = 6{,}00\,\text{V} \cdot 800 : 9{,}88\,\text{V} = 485{,}8$, joten tulos on sama. Jos toisiokäämissäkin olisi $486$ kierrosta, toisiojännite olisi sama kuin ensiöjännite, $6{,}00\,\text{V}$. Taulukossa toisiojännite on tätä pienempi, kun kierroksia on vähemmän, ja suurempi, kun niitä on enemmän, kuten pitääkin.
+**Järkevyys:** Suurimmasta kierrosluvusta saadaan $N_1 = 6{,}00\,\text{V} \cdot 800 : 9{,}88\,\text{V} = 485{,}8$, joten tulos on sama. Jos kierroksia olisi $N_2 = 486$, toisiojännite olisi sama kuin ensiöjännite $6{,}00\,\text{V}$ eli $U_2 = 6{,}00\,\text{V}$. Taulukossa jännite on tätä pienempi, kun $N_2$ on pienempi, ja suurempi, kun se on suurempi, kuten pitääkin.
 
 ## fy7-8-L2-06
 **Annettu:** $U_1 = 230\,\text{V}$ ja taulukon rivit $(I_2;\ U_2;\ I_1)$: $(0{,}20\,\text{A};\ 12{,}4\,\text{V};\ 0{,}020\,\text{A})$, $(0{,}60\,\text{A};\ 12{,}2\,\text{V};\ 0{,}042\,\text{A})$, $(1{,}00\,\text{A};\ 12{,}0\,\text{V};\ 0{,}063\,\text{A})$, $(1{,}50\,\text{A};\ 11{,}8\,\text{V};\ 0{,}089\,\text{A})$ ja $(2{,}00\,\text{A};\ 11{,}5\,\text{V};\ 0{,}114\,\text{A})$

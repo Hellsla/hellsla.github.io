@@ -387,7 +387,7 @@
         },
         {
           "text": "$10^{0}\\,\\text{m}$",
-          "feedback": "Tämä tulee, kun massaksi otetaan protonin massa $1{,}673\\cdot10^{-27}\\,\\text{kg}$: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 2{,}5\\,\\text{m}$. Massa vaikuttaa tulokseen ($r \\propto \\sqrt{m}$), ja elektronin massa on vain noin $\\tfrac{1}{1840}$ protonin massasta."
+          "feedback": "Tämä tulee, kun massaksi otetaan protonin massa $1{,}673\\cdot10^{-27}\\,\\text{kg}$: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 2{,}5\\,\\text{m}$. Massa vaikuttaa tulokseen ($r \\propto \\sqrt{m}$), ja protonin massa on noin $1840$-kertainen elektronin massaan verrattuna."
         }
       ],
       "reason_prompt": "Miten päättelit vastauksesi?",

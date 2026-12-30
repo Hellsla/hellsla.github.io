@@ -78,7 +78,7 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 - Magneettinen voima piirretään nopeuden tai kentän suuntaan, tai sen suunta päätellään negatiivisen varauksen säännöllä.
 - Sähköisen voiman suuntaa ei perustella levyjen merkeillä, tai päätellään, että sähkökenttä osoittaa kohti positiivista levyä.
 - Nopeus piirretään voimakuvioon voimana tai voimien kanssa samalla värillä.
-- Kiihdytysjännitteen kilovoltit unohdetaan muuntaa volteiksi, jolloin nopeudeksi saadaan vain noin $3\,\%$ oikeasta arvosta.
+- Kiihdytysjännitteen kilovoltit unohdetaan muuntaa volteiksi, jolloin oikea nopeus on noin $32$-kertainen saatuun verrattuna.
 - c-kohdassa jännite lasketaan kaavalla $U = Ed$ ottamatta huomioon, että $E$ on ensin ratkaistava voimien tasapainosta.
 - d-kohdassa osumakohtien etäisyydeksi annetaan säteiden erotus eikä halkaisijoiden erotus.
 
@@ -98,7 +98,7 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 ### b)
 **Annettu:** $f = 33{,}3\,\text{Hz}$ (a-kohta), $14$ jännitteen jaksoa pyörän kierrosta kohti ja pyörän halkaisija $D = 0{,}70\,\text{m}$
 **Kysytty:** pyöräilijän vauhti $v$
-**Periaate:** Magneettirenkaassa on $14$ pohjois- ja etelänavan paria. Kun yksi napapari ohittaa käämin, vuo käämin läpi tekee yhden kokonaisen vaihtelun, joten jännitteessä on $14$ jaksoa yhtä pyörän kierrosta kohti. Pyörän pyörimistaajuus on siksi neljästoistaosa jännitteen taajuudesta. Kun pyörä vierii luistamatta, se etenee yhdellä kierroksella kehänsä pituuden $\pi D$.
+**Periaate:** Magneettirenkaassa on $14$ pohjois- ja etelänavan paria. Kun yksi napapari ohittaa käämin, vuo käämin läpi tekee yhden kokonaisen vaihtelun, joten jännitteessä on $14$ jaksoa yhtä pyörän kierrosta kohti. Jännitteen taajuus on siksi $14$-kertainen pyörän pyörimistaajuuteen verrattuna. Kun pyörä vierii luistamatta, se etenee yhdellä kierroksella kehänsä pituuden $\pi D$.
 **Kaava:** $$\begin{aligned} f_\text{p} &= \dfrac{f}{14} \\ v &= \dfrac{s}{\Delta t} = \dfrac{\pi D}{T_\text{p}} = \pi D f_\text{p} \\ v &= \pi D \cdot \dfrac{f}{14} \end{aligned}$$
 **Muunnokset:** Vastaus muutetaan lopuksi: $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
 **Sijoitus:** $f_\text{p} = \dfrac{33{,}3\,\text{Hz}}{14} = 2{,}381\,\text{Hz}$ ja $v = \pi \cdot 0{,}70\,\text{m} \cdot 2{,}381\,\tfrac{1}{\text{s}} = 5{,}236\,\text{m/s} = 5{,}236 \cdot 3{,}6\,\text{km/h} = 18{,}8\,\text{km/h}$
@@ -170,7 +170,7 @@ $\approx 5{,}2\,\text{MW}$.
 ### b)
 **Annettu:** a-kohdan tiedot ja resistanssi $R = 9{,}40\,\Omega$, siirtojännite $U = 110\,\text{kV}$
 **Kysytty:** häviöteho $P_\text{h}$
-**Periaate:** Sama teho siirretään $110 : 20 = 5{,}5$-kertaisella jännitteellä, joten virta on $\dfrac{1}{5{,}5}$ alkuperäisestä. Häviöteho on verrannollinen virran neliöön, joten se pienenee osaan $\dfrac{1}{5{,}5^2} \approx \dfrac{1}{30}$. Johtimet ovat samat, joten resistanssi on sama kuin a-kohdassa.
+**Periaate:** Sama teho siirretään $110 : 20 = 5{,}5$-kertaisella jännitteellä, joten alkuperäinen virta on $5{,}5$-kertainen uuteen verrattuna. Häviöteho on verrannollinen virran neliöön, joten alkuperäinen häviöteho on $5{,}5^2 \approx 30$-kertainen uuteen verrattuna. Johtimet ovat samat, joten resistanssi on sama kuin a-kohdassa.
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= R I^2 = R\left(\dfrac{P}{U}\right)^2 \end{aligned}$$
 **Muunnokset:** $U = 110\,\text{kV} = 110 \cdot 10^{3}\,\text{V}$
 **Sijoitus:** $I = \dfrac{6{,}0 \cdot 10^{6}\,\text{W}}{110 \cdot 10^{3}\,\text{V}} = 54{,}5\,\text{A}$ ja $P_\text{h} = 9{,}40\,\Omega \cdot (54{,}5\,\text{A})^2 = 27\,970\,\text{W}$. Osuus on $28{,}0\,\text{kW} : 6000\,\text{kW} \approx 0{,}47\,\%$.
@@ -190,11 +190,11 @@ $\approx 5{,}2\,\text{MW}$.
 ### d)
 **Kysytty:** voiko $20\,\text{kV}$:n johdon häviön saada yhtä pieneksi paksummilla johtimilla
 **Periaate:** Häviöteho on $P_\text{h} = RI^2$. Kun jännite on $20\,\text{kV}$, virta on aina $300\,\text{A}$, joten ainoa keino pienentää häviötä on pienentää resistanssia. Resistanssi on kääntäen verrannollinen poikkipinta-alaan, ja johtimien massa on suoraan verrannollinen niiden tilavuuteen.
-**Mallivastaus:** *Tarvittava paksuus.* Jotta häviö olisi sama kuin $110\,\text{kV}$:n johdossa, resistanssin on oltava $28{,}0\,\text{kW} : 846\,\text{kW} \approx \dfrac{1}{30}$ alkuperäisestä. Poikkipinta-alan on siis oltava $30{,}25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. Umpinaisen pyöreän johtimen halkaisija olisi $2\sqrt{4{,}5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7{,}6\,\text{cm}$.
+**Mallivastaus:** *Tarvittava paksuus.* Jotta häviö olisi sama kuin $110\,\text{kV}$:n johdossa, resistanssin on pienennyttävä suhteessa $846\,\text{kW} : 28{,}0\,\text{kW} \approx 30$ eli noin kolmaskymmenesosaan. Poikkipinta-alan on siis oltava $30{,}25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. Umpinaisen pyöreän johtimen halkaisija olisi $2\sqrt{4{,}5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7{,}6\,\text{cm}$.
 
 *Alumiinin määrä.* Nykyisten johtimien massa on $m = \rho_\text{Al} l A = 2700\,\text{kg/m}^3$ $\cdot\, 5{,}0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
 
-*Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä: $5{,}5$-kertainen jännite pienentää häviön noin kolmaskymmenesosaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa, joten saman tuloksen saamiseksi poikkipinta-ala on kasvatettava noin $30$-kertaiseksi.
+*Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä: $5{,}5$-kertainen jännite pienentää häviön noin $30$:nteen osaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa, joten saman tuloksen saamiseksi poikkipinta-ala on kasvatettava noin $30$-kertaiseksi.
 
 *Johtopäätös.* Ehdotus toimisi periaatteessa, mutta johto olisi valtavan raskas ja kallis. Siksi pitkät siirrot tehdään suurella jännitteellä ja jännite lasketaan muuntajalla vasta käyttöpaikan lähellä.
 
@@ -299,7 +299,7 @@ Päätypinta on kohtisuorassa sivupintaa vastaan, joten päätypinnan normaali o
 **Kysytty:** ohuimman heijastusta vähentävän kalvon paksuus $d$ ja onko vihertävä heijastus merkki väärästä kalvosta
 **Periaate:** Kalvon ylä- ja alapinnasta heijastuneet aallot interferoivat.
 
-Kun valo tulee kohtisuoraan, alapinnasta heijastunut aalto kulkee lisämatkan $2d$ kalvossa, jossa aallonpituus on $\lambda : n$, joten aallonpituuteen $\lambda$ ilmassa verrattava matkaero on $2nd$. Kumpikin heijastus tapahtuu suuremman taitekertoimen ainetta vasten ($1{,}00 \to 1{,}38 \to 1{,}50$), joten kumpikin kääntää aallon vaiheen ja käännökset kumoavat toisensa.
+Kun valo tulee kohtisuoraan, alapinnasta heijastunut aalto kulkee lisämatkan $2d$ kalvossa, jossa aallonpituus on $\lambda : n$, joten ilmassa olevaan aallonpituuteen verrattava matkaero on $2nd$. Kumpikin heijastus tapahtuu suuremman taitekertoimen ainetta vasten ($1{,}00 \to 1{,}38 \to 1{,}50$), joten kumpikin kääntää aallon vaiheen ja käännökset kumoavat toisensa.
 
 Silloin aallot heikentävät toisiaan, kun $2nd = (k + \tfrac{1}{2})\lambda$, ja vahvistavat toisiaan, kun $2nd = k\lambda$. Ohuin heikentävä kalvo saadaan arvolla $k = 0$.
 **Kaava:** $$\begin{aligned} \Delta s &= 2nd \\ \Delta s &= \tfrac{1}{2}\lambda \\ 2nd &= \tfrac{1}{2}\lambda \\ d &= \dfrac{\lambda}{4n} \end{aligned}$$

@@ -56,7 +56,7 @@
 **Muunnokset:** Kulma pinnasta muutetaan tulokulmaksi normaalista: $\alpha_1 = 90^\circ - 25{,}0^\circ = 65{,}0^\circ$.
 **Sijoitus:** $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 65{,}0^\circ}{1{,}52} = \dfrac{0{,}9063}{1{,}52} = 0{,}5963$, joten $\alpha_2 = 36{,}60^\circ$
 **Vastaus:** $\alpha_2 \approx 36{,}6^\circ$, kolme merkitsevää numeroa kuten kulmassa $25{,}0^\circ$ ja taitekertoimissa.
-**Järkevyys:** Taitekulma $36{,}6^\circ$ on pienempi kuin tulokulma $65{,}0^\circ$, joten säde taittui kohti normaalia. Jos kulma $25{,}0^\circ$ sijoitettaisiin suoraan, saataisiin $16{,}1^\circ$. Se olisi väärin, koska kulma $25{,}0^\circ$ on mitattu pinnasta eikä normaalista.
+**Järkevyys:** Taitekulma $36{,}6^\circ$ on pienempi kuin tulokulma $65{,}0^\circ$, joten säde taittui kohti normaalia. Jos kulma $25{,}0^\circ$ sijoitettaisiin suoraan, saataisiin $16{,}1^\circ$. Se olisi väärin, koska annettu kulma on mitattu pinnasta eikä normaalista.
 
 ## fy7-10-L2-02
 **Annettu:** tulokulma ilmassa $\alpha_1 = 40{,}0^\circ$, taitekulma muovissa $\alpha_2 = 25{,}4^\circ$, ilman taitekerroin $n_1 = 1{,}00$, $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$

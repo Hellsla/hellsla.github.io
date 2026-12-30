@@ -60,7 +60,7 @@
      "left": [
        {"p": "Sama vauhti, sama kenttä. Piirrä veikkauksesi molemmista radoista.", "f": false},
        {"p": "Varaukset ovat erimerkkiset, joten radat kaartuvat **vastakkaisiin suuntiin**.", "f": "r"},
-       {"p": "Elektronin massa on vain noin $\\tfrac{1}{1840}$ protonin massasta, joten myös sen radan säde on vain noin $\\tfrac{1}{1840}$ protonin radan säteestä.", "f": "r"}
+       {"p": "Protonin massa on noin $1840$-kertainen elektronin massaan verrattuna, joten myös sen radan säde on noin $1840$-kertainen. Elektronin rata on siis **pienempi**.", "f": "r"}
      ],
      "right": [{"fig": "kalvo/pe", "f": false}]},
 
