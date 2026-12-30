@@ -1,19 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4bb168b1b6139289
+CONTENT-HASH: f94d6742f629412d
 
 ## Blocking
 
 ## Polish
-- inquiry.json:326 (`koe-maa`) — the model answer covers only the choice "vary I" — add one sentence: if r is varied, tan θ is plotted against 1/r.
-- inquiry.json:322 (`koe-maa`) — no range is given for r; for a 40 cm wire the long-wire formula is 2 % high at 4 cm and 8 % high at 8 cm — suggest r of about 2–5 cm.
-- inquiry.json:326 (`koe-maa`) — "Pienellä etäisyydellä … $5\,\%$" for a 1 mm error is the value at r = 2.0 cm — name that distance.
+- inquiry.json:326 (`koe-maa`) — the model answer covers only the choice "vary I", although step 7 now names the distance too — add one sentence: if r is varied, tan θ is plotted against 1/r.
+- inquiry.json:326 (`koe-maa`) — "Pienellä etäisyydellä … $5\,\%$" for a 1 mm error is the value at r = 2.0 cm; with the new range it is 2 % at 5 cm — name the distance.
 
 ## Checked
-- Previous Blocking A is fixed: the table has a B_h row. Own values 13.74, 14.83, 14.49, 14.53 µT round to the printed 14, 15, 14, 15 µT; step 8, the model answer and the first criterion now agree.
-- Previous Blocking B is fixed: "kun $r = 2{,}0\,\text{cm}$ … enintään noin $4\,\%$", and a larger effect at a larger r; 2.0 : 50 = 4 %.
-- Own fit through the origin: k = 0.688 1/A, B_h = 14.5 µT, unrounded 14.53, rounds to 15 µT.
-- tan θ = B/B_h, the solved B_h and the slope formula μ₀/(2πrk) are right for a north–south wire above the needle.
-- 1° reading error: 4 % at 30° and 60°, 3.5 % at 45°, 10 % at 10° and 80°; the best range is right.
-- lesson-answers.py gives the same values as the own script.
-- The task isolates one variable; the criteria ask only what the task and the model answer contain.
-- Hash identical at the start and the end.
+- batch delta review: step 7 and the three criteria judged. Range 2–5 cm recomputed with B_h = 14 µT and I = 2 A: θ = 55°, 44°, 36°, 30° at 2, 3, 4, 5 cm, inside the recommended 30°–60°; the long-wire formula is at most 3 % high for a 40 cm wire; a return wire at 50 cm changes the field by at most 4–10 %, as the model answer says (larger at larger r). Example data unchanged and right (13.7, 14.8, 14.5, 14.5 µT; k = 0.688 1/A). The criteria keep their content and match the task. Hash identical at the start and the end.

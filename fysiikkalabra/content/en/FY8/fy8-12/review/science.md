@@ -1,16 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 42e7617a4985a331
+CONTENT-HASH: 9670a91353240a19
 
 ## Blocking
 
 ## Polish
-- inquiry.json:274 — "Do not use radioactive sources. Potassium chloride is weakly radioactive by nature" answers the first half of the task question before the student measures, and KCl is itself a weak source — say "no other radioactive sources", and ask only what kind of radiation KCl emits (or how the result differs from table salt).
 
 ## Checked
-- Delta review: only koe-kcl and the lines added to lesson-answers.py were judged; unchanged text not re-read.
-- Example data recomputed from the counts (98, 101, 312, 297, 108 in 5 min): rates 19.6, 20.2, 62.4, 59.4, 21.6 and net rates 0.6, 42.8, 39.8, 2.0 per min all agree with the text and lesson-answers.py.
-- Counting statistics: the net uncertainty is about 3 per min for NaCl and aluminium, 4 for KCl; "cannot be told from background" and "remainder fits random variation" are right.
-- K-40: about 89 % beta (maximum 1.31 MeV, range about 2.1 mm in aluminium), so 3 mm stops the beta radiation; the 1.46 MeV gamma radiation passes; paper removes only a small part.
-- Magnitude: 10 g KCl has about 160 Bq, so some 40 pulses per min in a small thin-window counter at 1 cm is plausible.
-- Set-up: distance, sample mass and time are constant; NaCl is a proper control; background subtracted from every result.
-- The conclusion agrees with the lesson's penetration table and summary; the criteria ask only what the task gives.
+- batch delta review: safety line, time estimate, task question and the three criteria judged. "Other radioactive sources" now agrees with KCl being a weak source, and the question no longer gives its own answer away (previous Polish fixed). Five measurements of 5 min make 25 min, so about 30 min with set-up is right. The question matches step 6, the model answer (mostly beta radiation) and the criteria; NaCl stays as the control. Net rates recomputed: 0.6, 42.8, 39.8, 2.0 per min. Hash identical at the start and the end.
