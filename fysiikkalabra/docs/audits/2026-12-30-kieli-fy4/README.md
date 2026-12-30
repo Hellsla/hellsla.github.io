@@ -25,6 +25,13 @@ Kaikki muutokset sanatarkasti: [`muutokset.md`](muutokset.md) (tehty `git diff`i
 - **Jätetty:** kuvien tekstivastineissa luvuissa fy4-7 ja fy4-11 on yhä "kaksi kertaa pidempi". Ne eivät olleet luettelossa, ja muutos vaatisi kahden luvun täydet katselmoinnit kaikilla kielillä.
 - **"oppilas" → "opiskelija"** koko kurssissa (B 1192), 123 kohtaa (niistä yksi kuvan tekstivastine, fy4-13). Taivutusmuodot tarkistettiin.
 
+### Avoimet ehdotukset (ei tehty)
+
+- **fy4-16, sisältö (pedagogiikan katselmoija):** esimerkin kohtaan "Kaava ratkaistuna" energiaperiaate ensimmäiseksi riviksi, ja check-1 ja check-3 uuteen tilanteeseen, koska ne toistavat Teorian kysymykset lähes sanasta sanaan.
+- **fy4-13 englanti, tiedoston `muutokset.md` rivi "has a mass of 0.50 kg and weight 4.9 N":** "and a weight of 4.9 N" olisi parempi. Vain kieliasu, ei epäselvyys.
+- **Selkosuomi:** tehtävissä on yhä "oppilas". Vaihto vaatisi selkosuomen tehtäväsarjojen katselmoinnit.
+- **Kalvot:** `oppituntikalvot_laatu.py` antaa samat 132 virhettä ennen ja jälkeen muutosten (lähinnä 390 px:n lukutila), joten ne eivät johdu tästä työstä.
+
 ### Englanti ja selkosuomi
 
 Muutettiin vain kohdat, joissa oli sama epäselvyys: 19 kohtaa englannissa ("The initial state sets …" → "Press *Set up*: …", painikkeen nimi on "Set up") ja 18 selkosuomessa ("Alkutila valitsee …" → "Paina *Alkutila*: …" sekä fy4-8-L2-10 c, "miksi se muuttuu", tehtävässä ja ratkaisussa).
