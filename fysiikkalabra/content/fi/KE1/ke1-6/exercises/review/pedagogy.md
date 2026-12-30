@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 876c448836f66f5f
+CONTENT-HASH: b0308c9ade66329e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta by the same reviewer of the old->new list and new captures; the unchanged parts were not re-read.
-- The earlier four polish findings are fixed (L1-06 description and grammar, L3-02 reason, L3-01 distractors).
-- L3-01: one correct option; all start with magneettierotus, and each wrong option's feedback names its own error.
-- L2-02 solution's formula and substitution are split so each chain starts with its quantity.
-- L1-06 description gives the spots' positions and colours without the count.
-- L2-06 and L3-03 rewordings keep the question and its answer.
+- Delta by the same reviewer: only the L3-03 answer string changed.
+- "Ensimmäisellä kerralla ... Toisella kerralla ..." is natural Finnish and matches the question's two occasions.
+- The meaning is unchanged and agrees with the model solution reviewed earlier.

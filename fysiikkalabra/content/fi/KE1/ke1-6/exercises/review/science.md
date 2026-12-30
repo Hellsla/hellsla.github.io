@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 876c448836f66f5f
+CONTENT-HASH: b0308c9ade66329e
 
-Delta by the same reviewer of the old->new list and new captures (kierroksen 2 PASS, tiiviste a0d4b81ef6c4b70d, pohjana).
+Delta: L3-03:n vastauksen sanamuoto (edellinen PASS tiivisteelle 876c448836f66f5f).
 
 ## Blocking
 
@@ -10,8 +10,5 @@ Delta by the same reviewer of the old->new list and new captures (kierroksen 2 P
 - solutions.md, L3-04 — maininta etanolin syttyvyydestä puuttuu yhä. Tehtävä on ajatuskoe, joten puute ei estä; opettaja päättää turvallisuustekstistä.
 
 ## Checked
-- L3-01: uusista vaihtoehdoista vain yksi on oikein. Suodatus ennen korkin keräämistä, haihdutus ennen suodatusta ja dekantointi suolalle ovat vääriä, ja palaute kertoo oikean syyn.
-- L2-02: suureyhtälö näkyy nyt sijoituksessa; 5,20 g ja 65,0 % ennallaan.
-- L3-03: uusi sanamuoto, luvut ennallaan (19,70 g; −0,30 g; +0,40 g).
-- L2-06, L1-06 ja L3-05: sanamuutokset eivät muuta kemiaa.
-- t-kolme: ruudunlukijan teksti (oranssi, violetti, sininen ylhäältä alas) vastaa kuvaa.
+- L3-03: "Ensimmäisellä kerralla … Toisella kerralla …" vastaa tehtävän sanamuotoa ja mallivastausta. Syyt ovat oikein: hävikki pienentää summaa (19,70 g, −0,30 g), kosteus suurentaa sitä (20,40 g, +0,40 g).
+- Levyllä oleva muutos on sama kuin paketin diff: vain tämä vastausteksti muuttui. Luvut, yksiköt, answers.py, ratkaisut ja kuvat ovat ennallaan.

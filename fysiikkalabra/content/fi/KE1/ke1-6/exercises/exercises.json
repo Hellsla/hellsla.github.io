@@ -462,7 +462,7 @@
    "id": "ke1-6-L3-03",
    "level": 3,
    "text": "Opiskelija erotti toisistaan hiekan ja suolan, joita oli seoksessa yhteensä $20{,}00\\,\\text{g}$. Kuivaa hiekkaa saatiin $7{,}10\\,\\text{g}$ ja kuivaa suolaa $12{,}60\\,\\text{g}$. Toisella kerralla hän otti saman määrän seosta, ja massojen summaksi tuli $20{,}40\\,\\text{g}$. Miksi massojen summa voi ensimmäisellä kerralla olla seoksen massaa pienempi ja toisella kerralla sitä suurempi?",
-   "answer": "Ensimmäisessä osa aineesta jäi astioihin tai suodattimeen. Toisessa näyte jäi kosteaksi.",
+   "answer": "Ensimmäisellä kerralla osa aineesta jäi astioihin tai suodattimeen. Toisella kerralla näyte jäi kosteaksi.",
    "unit": "",
    "tolerance": 0.02,
    "kind": [
