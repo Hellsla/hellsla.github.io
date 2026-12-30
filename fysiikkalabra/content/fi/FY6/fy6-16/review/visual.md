@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2770abb628e61f49
+CONTENT-HASH: 7d1a6cef9cb3adf5
 
 ## Blocking
--
+None.
 
 ## Polish
-- [Minor] theory-1280-3 — figure 4 sits beside the one-line pointer and the Lukuarvojen lähteet text, apart from the paragraphs it explains; drop "Kuvassa näkyy…" and place the figure right after the two heating paragraphs.
-- [Minor] theory-1280-2 — in figure 2 the label "pistorasiat" touches the socket symbol at laptop width; move the label about 10 px left.
-- [Minor] fig-2-390 — the charger cable tail reaches the bottom edge; lift the lower row slightly.
+- [Minor] slide ennuste-vaiheet, option pictures (lessons/FY6/fy6-16/kalvot_figures.py opt_b, opt_c) — labels still say "1,7 kertaa nopeammin" and "3 kertaa nopeammin" while the text says "kolminkertaisella nopeudella" — align, e.g. "1,7-kertainen nopeus", "3-kertainen nopeus" (teacher figure approval applies).
 
 ## Checked
-- batch delta review: fig-1–5-390, fig-row-1280, theory-1280-2 and -3 (opened); captures current.
+Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Rendered: slide ennuste-vaiheet at 1920x1080 from preview/. The rest stands on the previous PASS.

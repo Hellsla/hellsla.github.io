@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9a387afbfec9e82c
+CONTENT-HASH: 1b3845f7e324b610
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- [Minor] solutions.md — 'sadasosa siitä' is a little unclear — 'sadasosa sulakkeen nimellisvirrasta'.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-15 L1-08, L2-08, L2-09.
-- no horizontal overflow, no KaTeX error on these.
+Batch delta review of the FY6 language pass: the fuse Principle sentence 'at most a few hundredths'. No captures; judged from diff and text. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

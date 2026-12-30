@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b30cc43b6542c92f
+CONTENT-HASH: a686c0f210b39cb5
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-2-sim-390, fig-1–9-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
+Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.

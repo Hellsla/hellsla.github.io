@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: da2e76ea88f6fd02
+CONTENT-HASH: 2bddee31553137b4
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-14-sim-390, fig-1–6, 9-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.
+Batch delta review of the FY6 language pass: 'oikein päin' in lesson and inquiry, worked-example question. No captures; judged from diff and text. The rest stands on the previous PASS.

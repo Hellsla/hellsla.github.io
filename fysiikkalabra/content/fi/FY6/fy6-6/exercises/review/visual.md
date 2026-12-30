@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dd5754066f9271de
+CONTENT-HASH: 8ddd7cec6e682a17
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] solutions fy6-6-L2-06, L3-05 — the boxed answer shows $172\,\%$ / $152{,}5\,\text{W}$ while the text justifies two significant figures ($170\,\%$, $150\,\text{W}$) — box the rounded value and give the unrounded one in the working, if the checker allows.
+None.
 
 ## Checked
-- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-01, L2-03, L2-06, L2-07, L3-01, L3-05; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
+Batch delta review of the FY6 language pass: the exercise-set rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

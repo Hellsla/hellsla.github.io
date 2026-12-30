@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 49ed4b07a071b53a
+CONTENT-HASH: e4a5a1240d524421
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-13-sim-390, fig-1–5, 8–11-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of the changed theory paragraph ($300\,\text{V}$:iin).
+Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c0fb8bbf847d669d
+CONTENT-HASH: c702955b5295e081
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] answer boxes fy6-6 L2-06, L3-05 — the box shows more figures (172 %, 152.5 W) than the solution says are justified — match the stated rounding.
+- [Minor] answer boxes fy6-6 L3-05 and related — more figures than the solution justifies (earlier finding) — match the rounding.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-6 L1-01, L2-03, L2-06, L3-01, L3-05.
-- no horizontal overflow, no KaTeX error on these.
+Batch delta review of the FY6 language pass: the two 'power' questions in exercises.json. No captures; judged from diff and text. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

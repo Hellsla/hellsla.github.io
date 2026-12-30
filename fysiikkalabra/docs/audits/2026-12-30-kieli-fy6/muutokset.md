@@ -47,7 +47,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
-| fy6-1/9 | Kuinka monta kertaa enemmän? | Kuinka moninkertaisen energian $3{,}0\,\text{V}$:n paristo siirtää? | monta kertaa enemmän on monitulkintainen |
+| fy6-1/9 | Kuinka monta kertaa enemmän? | Kuinka moninkertaisen energian jännitteeltään suurempi paristo siirtää? | monta kertaa enemmän on monitulkintainen |
 
 ## content/fi/FY6/fy6-1/lesson.md
 
@@ -601,7 +601,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 |---|---|---|---|
 | fy6-12/4 | joten protoni voi nousta $470\,\text{V}$ potentiaalia ylöspäin. Se on alle $600\,\text{V}$, joten protoni kääntyy ennen positiivista levyä: $470 : 600 \approx 0{,}78$ matkasta eli noin $16\,\text{mm}$ negatiivisesta levystä | joten protoni pääsee kohtaan, jonka potentiaali on $470\,\text{V}$. Se on alle $600\,\text{V}$, joten protoni kääntyy ennen positiivista levyä. Kääntymiskohta on $470 : 600 \approx 0{,}78$ matkasta eli noin $16\,\text{mm}$ negatiivisesta levystä | 'nousta 470 V potentiaalia' virheellinen |
 | fy6-12/24 | kun taas protonin massa olisi noin $4$ kertaa pienempi ja deuteronin noin kaksi kertaa pienempi, joten vaihtoehto on selvä. | kun taas protonin massaan verrattuna tulos on noin $4$-kertainen ja deuteronin massaan verrattuna noin kaksinkertainen, joten vaihtoehto on selvä. | monitulkintainen 'kertaa pienempi' |
-| fy6-12/5 | a) Vähintään $40\,\text{eV}$ energian omistaa $71\,\%$ ja vähintään $60\,\text{eV}$ energian $22\,\%$, joten väliin kuuluu | a) Liike-energia on vähintään $40\,\text{eV}$ elektroneista $71\,\%$:lla ja vähintään $60\,\text{eV}$ elektroneista $22\,\%$:lla, joten väliin kuuluu | prosentti ei omista energiaa |
+| fy6-12/5 | a) Vähintään $40\,\text{eV}$ energian omistaa $71\,\%$ ja vähintään $60\,\text{eV}$ energian $22\,\%$, joten väliin kuuluu | a) Elektroneista $71\,\%$:lla liike-energia on vähintään $40\,\text{eV}$ ja $22\,\%$:lla vähintään $60\,\text{eV}$, joten väliin kuuluu | prosentti ei omista energiaa |
 | fy6-12/22 | Väite, jonka mukaan positiivisen energia kasvaa, kääntää potentiaalin suunnan. | Väitteessä, jonka mukaan positiivisen varauksen energia kasvaa, potentiaalin muutoksen suunta on väärin päin. | väite ei käännä; vajaa 'positiivisen' |
 | fy6-12/23 | kaksi merkitsevää numeroa kuten levyjen välissä $6{,}0\,\text{cm}$. | kaksi merkitsevää numeroa kuten levyjen etäisyydessä $6{,}0\,\text{cm}$. | 'levyjen välissä' luetaan paikaksi |
 
@@ -610,7 +610,7 @@ Tunnus on sama kuin tiedostossa README.md. Tunnus, joka alkaa merkillä +, on li
 | tunnus | vanha | uusi | miksi |
 |---|---|---|---|
 | fy6-12/13 | Ksenonioni on noin $240\,000$ kertaa elektronia raskaampi, joten se on paljon hitaampi kuin esimerkin revontulielektroni, vaikka energiat ovat samaa suuruusluokkaa, mutta silti noin kymmenen kertaa nopeampi kuin raketin palokaasut. | Ksenonionin massa on noin $240\,000$-kertainen elektronin massaan verrattuna. Siksi ioni on paljon hitaampi kuin esimerkin revontulielektroni, vaikka energiat ovat samaa suuruusluokkaa. Ionin nopeus on silti noin kymmenkertainen raketin palokaasujen nopeuteen verrattuna. | ylipitkä virke, 'kertaa raskaampi' |
-| fy6-12/10 | Päästä protoni irti ja kirjaa lukemat, kun se on perillä, ainakin kahdella välillä, esimerkiksi $2{,}5\,\text{cm}$, $5{,}0\,\text{cm}$ ja $10{,}0\,\text{cm}$. | Tee koe ainakin kahdella levyjen välillä, esimerkiksi $2{,}5\,\text{cm}$, $5{,}0\,\text{cm}$ ja $10{,}0\,\text{cm}$. Päästä protoni joka kerta irti ja kirjaa lukemat, kun se on perillä. | ohjeen vaiheet sekaisin |
+| fy6-12/10 | Päästä protoni irti ja kirjaa lukemat, kun se on perillä, ainakin kahdella välillä, esimerkiksi $2{,}5\,\text{cm}$, $5{,}0\,\text{cm}$ ja $10{,}0\,\text{cm}$. | Tee koe ainakin kahdella levyjen välisellä etäisyydellä, esimerkiksi $2{,}5\,\text{cm}$, $5{,}0\,\text{cm}$ ja $10{,}0\,\text{cm}$. Päästä protoni joka kerta irti ja kirjaa lukemat, kun se on perillä. | ohjeen vaiheet sekaisin |
 | fy6-12/12 | Satelliitin ionimoottori kiihdyttää ksenonioneja ja työntää satelliittia sen reaktiovoimalla. | Satelliitin ionimoottori kiihdyttää ksenonioneja, ja ionien reaktiovoima työntää satelliittia eteenpäin. | 'sen' viittaa väärään sanaan |
 | fy6-12/29 | Ionit lähtevät lähes levosta ja kiihdytetään $1{,}2\,\text{kV}$:n potentiaalieron läpi. | Ionit lähtevät lähes levosta, ja ne kiihdytetään $1{,}2\,\text{kV}$:n potentiaalierolla. | aktiivi ja passiivi sekaisin |
 | fy6-12/8 | koska se on mallin kentissä vähintään miljardeja kertoja pienempi. | koska se on mallin kentissä alle miljardisosa sähköisestä voimasta. | 'miljardeja kertoja pienempi' epäselvä |

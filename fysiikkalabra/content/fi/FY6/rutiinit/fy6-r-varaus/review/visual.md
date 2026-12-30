@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3035d9302f5fa8c1
+CONTENT-HASH: 50bd99e7210a3f1c
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- [Minor] content/fi, aika step Sijoitus: "ja minuutteina jaetaan vielä luvulla 60" is awkward; write "Minuuteiksi tulos jaetaan vielä luvulla 60."
+None.
 
 ## Checked
-- Opened fi, en and fi-easy 360 px captures (solution open) of fy6-r-varaus; template and fi/en/fi-easy texts.
-- Rendered page at 360, 768, 1280 px in all three languages: no horizontal overflow, pictures load (opened solutions at those widths not inspected).
+Batch delta review of the FY6 language pass: six fi rows (case endings, 'syöttää', time-conversion and unit sentences); the earlier wording finding is fixed. No captures; judged from diff and text. The rest stands on the previous PASS.

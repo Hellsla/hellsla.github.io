@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b779a51d006175d1
+CONTENT-HASH: 5f4a39e4f598262b
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] fig-3-390 (phase currents) — the label "sauna heater" fills its bar edge to edge and touches the axis at 390 px — shorten it to "heater" or reduce it slightly.
+- [Minor] fig-3-390 — 'sauna heater' fills its bar (earlier finding) — 'heater'.
 
 ## Checked
-- batch delta review: fig-1..5-390, fig-row-1280, own 390 px captures of the changed charging, load-management, figure-lead, summary and prior-knowledge text.
+Batch delta review of the FY6 language pass: three inquiry sentences on electrical energy. No captures; judged from diff and text. The rest stands on the previous PASS.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5eb3cb28184e121c
+CONTENT-HASH: e752680927457b10
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+- [Minor] lesson.md, aria-label of figure vx-graph — still "kentänvoimakkuus" — write "sähkökentän voimakkuus".
 
 ## Checked
-- batch delta review: the diff; fy6-12-sim-390, fig-1–5-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Koe 2 with its Ydintehtävä tag, outside the closed box.
+Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Rendered: the Koe 1 intro at 390 px from preview/. Re-checked the corrected fy6-12/10 in the file. The rest stands on the previous PASS.

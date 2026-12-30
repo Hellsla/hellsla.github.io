@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 382abaa1bb81900f
+CONTENT-HASH: 3903f9aff83dda5d
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-6-sim-390, fig-1–5-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Conclusion card.
+Batch delta review of the FY6 language pass: the inquiry prompt 'At what power…'. No captures; judged from diff and text. The rest stands on the previous PASS.

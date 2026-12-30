@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a1404d2fcbb53940
+CONTENT-HASH: 2b7bb84ad860d02a
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-04, L1-10; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
+Batch delta review of the FY6 language pass: the exercise-set rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

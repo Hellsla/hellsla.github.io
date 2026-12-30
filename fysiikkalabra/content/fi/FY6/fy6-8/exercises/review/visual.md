@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e68cf5401ab4d2df
+CONTENT-HASH: 002c9d56b742956f
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta. Card 8-21 (fy6-8-L3-04): $0{,}3548$ renders in the aligned fraction row; table, chains, Vastaus and Järkevyys intact.
-- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
+Batch delta review of the FY6 language pass: the exercise-set rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Rendered: the virta solution (display row) at 390 px from preview/. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

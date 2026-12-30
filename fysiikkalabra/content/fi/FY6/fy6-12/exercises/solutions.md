@@ -236,7 +236,7 @@ Liike-energia on $90\,\text{eV}$ eli $1{,}4 \cdot 10^{-17}\,\text{J}$ kahden mer
 **Taulukon tulkinta:** Osuus pienenee vastajännitteen kasvaessa: $100\,\%$ arvolla $0\,\text{V}$ ja $0\,\%$ arvolla $100\,\text{V}$. Jyrkimmin se laskee välillä $40\,\text{V}$–$60\,\text{V}$.
 **Kaava:** $E_\text{k,ka} = \sum p_i E_i$, missä $p_i$ on välin osuus ja $E_i$ välin keskikohta, ja $v = \sqrt{\dfrac{2E_\text{k,ka}}{m}}$
 **Muunnokset:** $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, ja vastajännite $U_\text{v}$ voltteina vastaa energiaa $eU_\text{v}$, siis saman verran elektronivoltteina.
-**Sijoitus:** a) Liike-energia on vähintään $40\,\text{eV}$ elektroneista $71\,\%$:lla ja vähintään $60\,\text{eV}$ elektroneista $22\,\%$:lla, joten väliin kuuluu $71\,\% - 22\,\% = 49\,\%$.
+**Sijoitus:** a) Elektroneista $71\,\%$:lla liike-energia on vähintään $40\,\text{eV}$ ja $22\,\%$:lla vähintään $60\,\text{eV}$, joten väliin kuuluu $71\,\% - 22\,\% = 49\,\%$.
 
 b) Osuudet väleille $0$–$20$, $20$–$40$, $40$–$60$, $60$–$80$ ja $80$–$100\,\text{eV}$ ovat $2\,\%$, $27\,\%$, $49\,\%$, $19\,\%$ ja $3\,\%$, ja ne ovat yhteensä $100\,\%$. Keskikohdat ovat $10$, $30$, $50$, $70$ ja $90\,\text{eV}$, joten painotettu summa on $$\begin{aligned} &0{,}02 \cdot 10\,\text{eV} + 0{,}27 \cdot 30\,\text{eV} \\ &+ 0{,}49 \cdot 50\,\text{eV} + 0{,}19 \cdot 70\,\text{eV} \\ &+ 0{,}03 \cdot 90\,\text{eV} \\ &= 48{,}8\,\text{eV} \end{aligned}$$.
 

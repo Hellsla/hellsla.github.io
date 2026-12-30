@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: da14bcdae1805b8b
+CONTENT-HASH: f6a0747adbdb0a2f
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- [Minor] lang/fi.json sims.fy6-3 `selite` (outside this diff) — “Vaalea käyrä on komponentin ominaiskäyrä” shows while the capture has no curve yet — say when it appears.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-3-sim-390, fig-1–9, 15-390, fig-row-1280 (on one sheet); own 390 px capture of the changed Johtopäätös card.
+Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.

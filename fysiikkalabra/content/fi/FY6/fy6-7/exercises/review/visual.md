@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 674b704c892d27ed
+CONTENT-HASH: 7ca7ee766d73e9cf
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta. Card 7-9 (fy6-7-L1-09): new sentence "Energia on siis kuusi sadasosaa kilowattitunnista" is correct Finnish; choices and model answer intact.
-- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
+Batch delta review of the FY6 language pass: the exercise-set rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

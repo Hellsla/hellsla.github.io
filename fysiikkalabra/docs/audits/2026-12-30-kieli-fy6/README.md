@@ -1039,3 +1039,11 @@ Luettelossa ei ole makuasioita, desimaalipilkkuja, kaavojen merkintätapaa eikä
 | 22 | `fy6-r-sulake.json` variantit.ylikuorma-ei.tilanne, variantit.ylikuorma-kylla.tilanne | Sulake on $16\,\text{A}$. | Sulakkeen nimellisvirta on $16\,\text{A}$. | sulake ei ole virta (teksti B 651) | A | 1 | ei tehdä: makuasia |
 | 23 | `fy6-r-energia-jannitteesta.json` variantit.pallo.tilanne | kun levyjen jännite on | kun levyjen välinen jännite on | jännite on levyjen välillä (teksti B 651) | A | 1 | ei tehdä: makuasia |
 | 24 | `fy6-r-sahkon-hinta.json` variantit.vuosikulutus.ratkaisu[6] | ja jäljelle jää raha. | ja jäljelle jää rahayksikkö. | yksikkö, ei raha (teksti B 752) | A | 1 | ei tehdä: makuasia |
+
+## Vaihe 2: katselmoinnit (2026-12-30)
+
+- Fysiikka: koko luettelo rivi riviltä (luvut 1–16, koe, Sovella, rutiinit, englanti ja selkosuomi). Yksi estävä rivi, fy6-15/37 ("alle sadasosa"), korjattu ja tarkistettu uudelleen; sama virhe korjattu englannista ja selkosuomesta. Lisäksi korjattu fy6-1/9, fy6-4/16, fy6-8/13, fy6-14/26 ja fy6-16/36.
+- Pedagogiikka: kaikki PASS.
+- Ulkoasu ja kieli: kaksi estävää riviä, fy6-12/5 ja fy6-12/10, korjattu; kaikki kolme roolia katselmoivat korjaukset.
+- Kaikki FY6:n luvut, tehtäväsarjat, koe, Sovella ja rutiinit: kolme PASS-katselmointia kaikilla kielillä.
+- Avoimeksi jäi (ei estä): fy6-12:n kuvaajan tekstivastine "kentänvoimakkuus"; fy6-16:n kalvokuvan vaihtoehdot "1,7 kertaa nopeammin" ja "3 kertaa nopeammin" (kuvan muutos vaatii opettajan hyväksynnän); "sisäenergiaksi muuttuva teho" (fy6-6, kokeen ratkaisut; kaikki kielet).

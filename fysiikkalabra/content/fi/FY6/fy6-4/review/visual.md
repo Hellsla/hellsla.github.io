@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3eacfd8f9e946576
+CONTENT-HASH: fe797f24e1a62c7e
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: the added sentence at the end of the safety paragraph (inquiry.json oikea-koe).
-- Opened docs/audits/2026-12-30-117-5-kokeet-fy5-fy6/fy6-4-puhelin390.png: the sentence is natural Finnish, wraps cleanly, nothing clipped; rest of the card intact.
-- check_layout.py fy6-4 --width 360: OK.
+Batch delta review of the FY6 language pass: the lesson rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Rendered: slide kokonais at 1920x1080 from preview/. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

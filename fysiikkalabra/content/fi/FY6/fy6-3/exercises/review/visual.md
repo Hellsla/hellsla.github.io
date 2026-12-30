@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fdfdbca2ba0b956b
+CONTENT-HASH: 0e96fa9bd33ddd95
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta. Card 3-24 (fy6-3-L3-05): new precision reason in Vastaus is fluent; table, chains and Järkevyys intact.
-- Own element captures from the current preview (fi), solutions open, read at 390 px; 1280 px measured only (no KaTeX error, no formula past the card); contact sheets not opened.
+Batch delta review of the FY6 language pass: the exercise-set rows of listA/listB, judged for Finnish and typography from the old -> new text; corrected wording checked in the files. Nothing rendered for this item; layout judged from the text (the separate layout check covers widths). The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
