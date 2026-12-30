@@ -110,7 +110,7 @@
         "after": "exp-3",
         "min": 2
       },
-      "prompt": "An aluminium cube is held on a rod under water and pushed deeper and deeper until it is completely under water. How does the buoyant force change when the cube is pushed still deeper?",
+      "prompt": "An aluminium cube on a rod is lowered gradually into water until it is completely under water. How does the buoyant force change when the cube is pushed still deeper?",
       "choices": [
         {
           "text": "The buoyant force does not change once the cube is completely under water.",
@@ -526,7 +526,7 @@
       "title": "Apply to a new situation",
       "fbd": "equations",
       "optional": true,
-      "prompt": "An inflatable rubber boat has a mass of $18.0\\,\\text{kg}$ and a whole volume of $0.300\\,\\text{m}^3$. The boat is in fresh water, and it can float at most so that the whole boat is under water. How large can the mass of the additional load be when the boat stays floating at rest? Answer in kilograms.",
+      "prompt": "An inflatable rubber boat has a mass of $18.0\\,\\text{kg}$ and a whole volume of $0.300\\,\\text{m}^3$. The boat is in fresh water. The load is greatest when the boat still floats but is only just completely under water. How large can the mass of the additional load be when the boat stays floating at rest? Answer in kilograms.",
       "answer": 282.0,
       "unit": "kg",
       "tolerance": 0.02,

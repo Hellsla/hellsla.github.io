@@ -209,7 +209,7 @@
     {
       "id": "fy4-17-L2-06",
       "level": 2,
-      "text": "A ship moves from a river into the sea. In the river the water is fresh and in the sea salty, so the density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$, slightly greater than that of fresh water. The mass of the ship with its cargo does not change. What happens to the draught of the ship?",
+      "text": "A ship moves from a river into the sea. In the river the water is fresh and in the sea salty, so the density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$, slightly greater than that of fresh water. The mass of the ship with its cargo does not change. How does the draught of the ship, that is, the depth of the bottom of the hull below the water surface, change?",
       "kind": [
         "concept",
         "reasoning"

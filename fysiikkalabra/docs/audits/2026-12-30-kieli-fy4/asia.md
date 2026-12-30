@@ -1,6 +1,6 @@
 # FY4: rivit, joissa sisältö tarkentuu (työjono 121.8)
 
-Näitä ei ole tehty: opettaja päättää erikseen.
+Tehty 2026-12-30: opettaja hyväksyi kaikki yhdeksän (B 1220, kohdat 35–43; kohta 40 eli rivi 6 = ehdotus A). Sama asia korjattiin myös englannissa ja selkosuomessa.
 
 | # | Paikka | Nyt | Ehdotus | Miksi |
 | --- | --- | --- | --- | --- |
