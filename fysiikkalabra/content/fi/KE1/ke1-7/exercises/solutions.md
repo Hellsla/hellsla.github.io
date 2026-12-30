@@ -75,17 +75,17 @@
 
 
 ## ke1-7-L2-02
-**Annettu:** $m(\ce{C6H8O6}) = 250\,\text{mg}$ askorbiinihappoa $\ce{C6H8O6}$; $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
+**Annettu:** askorbiinihapon massa $m(\ce{C6H8O6}) = 250\,\text{mg}$; $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
 **Kysytty:** molekyylien lukumäärä $N(\ce{C6H8O6})$
 **Periaate:** Massa muunnetaan ensin ainemääräksi moolimassalla, sitten lukumääräksi Avogadron vakiolla.
 **Kaava:** $$\begin{aligned} &n(\ce{C6H8O6}) \\ &= \dfrac{m(\ce{C6H8O6})}{M(\ce{C6H8O6})} \\ &N(\ce{C6H8O6}) \\ &= n(\ce{C6H8O6}) \cdot N_\mathrm{A} \end{aligned}$$
 **Muunnokset:** $250\,\text{mg} = 0{,}250\,\text{g}$
 **Sijoitus:** $$\begin{aligned} &M(\ce{C6H8O6}) \\ &= 6 \cdot M(\ce{C}) \\ &\quad + 8 \cdot M(\ce{H}) \\ &\quad + 6 \cdot M(\ce{O}) \\ &= 6 \cdot 12{,}01\,\text{g/mol} \\ &\quad + 8 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 6 \cdot 16{,}00\,\text{g/mol} \\ &= 176{,}124\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &N(\ce{C6H8O6}) \\ &= \dfrac{m(\ce{C6H8O6}) \cdot N_\mathrm{A}}{M(\ce{C6H8O6})} \\ &= \dfrac{0{,}250\,\text{g}}{176{,}124\,\text{g/mol}} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 8{,}548 \cdot 10^{20} \end{aligned}$$
 **Vastaus:** $8{,}55 \cdot 10^{20}$ molekyyliä, kolme merkitsevää numeroa. Massan $250\,\text{mg}$ loppunolla on tässä luettu merkitseväksi, koska tabletin sisältö ilmoitetaan milligramman tarkkuudella.
-**Järkevyys:** $0{,}25\,\text{g}$ vastaa noin $1{,}4$ tuhannesosamoolia, ja siinä on noin $10^{21}$ molekyyliä.
+**Järkevyys:** $0{,}25\,\text{g}$ vastaa noin $0{,}0014\,\text{mol}$, ja siinä on noin $10^{21}$ molekyyliä.
 
 ## ke1-7-L2-03
-**Annettu:** vaakojen näytöistä $m(\ce{H2O}) = m(\ce{CO2}) = 18{,}0\,\text{g}$ kumpaakin ainetta, vettä $\ce{H2O}$ ja hiilidioksidia $\ce{CO2}$; $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$
+**Annettu:** $m(\ce{H2O}) = 18{,}0\,\text{g}$ ja $m(\ce{CO2}) = 18{,}0\,\text{g}$ (vaakojen näytöistä); $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $M(\ce{C}) = 12{,}01\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$
 **Kysytty:** molekyylien lukumäärien suhde vesi : hiilidioksidi
 **Periaate:** Molekyylien lukumäärä on verrannollinen ainemäärään, ja kun massa on sama, ainemäärä on kääntäen verrannollinen moolimassaan.
 **Kaava:** $$\begin{aligned} N &= \dfrac{m}{M} N_\mathrm{A} \\ \dfrac{N(\ce{H2O})}{N(\ce{CO2})} &= \dfrac{M(\ce{CO2})}{M(\ce{H2O})} \end{aligned}$$
@@ -97,7 +97,7 @@
 ## ke1-7-L2-04
 **Annettu:** kuvasta kaavayksikkö $\ce{Ca(OH)2}$ (yksi $\ce{Ca^2+}$ ja kaksi $\ce{OH-}$); $m(\ce{Ca(OH)2}) = 14{,}8\,\text{g}$; $M(\ce{Ca}) = 40{,}08\,\text{g/mol}$, $M(\ce{O}) = 16{,}00\,\text{g/mol}$, $M(\ce{H}) = 1{,}008\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
 **Kysytty:** happiatomien lukumäärä $N(\ce{O})$
-**Periaate:** Ensin kaavayksiköiden ainemäärä. Jokaisessa $\ce{Ca(OH)2}$-kaavayksikössä on kaksi happiatomia sulkujen alaindeksin vuoksi.
+**Periaate:** Ensin kaavayksiköiden ainemäärä. Jokaisessa $\ce{Ca(OH)2}$-kaavayksikössä on kaksi happiatomia, koska sulkujen alaindeksi 2 koskee myös happea.
 **Kaava:** $$\begin{aligned} &n(\ce{Ca(OH)2}) \\ &= \dfrac{m(\ce{Ca(OH)2})}{M(\ce{Ca(OH)2})} \\ N(\ce{O}) &= 2 \cdot n(\ce{Ca(OH)2}) \cdot N_\mathrm{A} \end{aligned}$$
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} &M(\ce{Ca(OH)2}) \\ &= M(\ce{Ca}) \\ &\quad + 2 \cdot M(\ce{O}) \\ &\quad + 2 \cdot M(\ce{H}) \\ &= 40{,}08\,\text{g/mol} \\ &\quad + 2 \cdot 16{,}00\,\text{g/mol} \\ &\quad + 2 \cdot 1{,}008\,\text{g/mol} \\ &= 74{,}096\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} N(\ce{O}) &= \dfrac{2 \cdot m(\ce{Ca(OH)2}) \cdot N_\mathrm{A}}{M(\ce{Ca(OH)2})} \\ &= \dfrac{2 \cdot 14{,}8\,\text{g}}{74{,}096\,\text{g/mol}} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 2{,}406 \cdot 10^{23} \end{aligned}$$
@@ -151,18 +151,20 @@
 **Kaava:** $N = n N_\mathrm{A}$ ja $m = N m_1 = n N_\mathrm{A} m_1$
 **Muunnokset:** $25\,\text{mg} = 25 \cdot 10^{-6}\,\text{kg}$
 **Sijoitus:** $$\begin{aligned} N &= n N_\mathrm{A} \\ &= 1\,\text{mol} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 6{,}022 \cdot 10^{23} \\ m &= N m_1 \\ &= 6{,}022 \cdot 10^{23} \cdot 25 \cdot 10^{-6}\,\text{kg} \\ &= 1{,}5055 \cdot 10^{19}\,\text{kg} \end{aligned}$$
-**Vastaus:** $1{,}5 \cdot 10^{19}\,\text{kg}$, kaksi merkitsevää numeroa kuten jyvän massassa. Massa on valtava: näin suuria lukumääriä tarvitaan vain hiukkasten laskemisessa.
+**Vastaus:** $1{,}5 \cdot 10^{19}\,\text{kg}$, kaksi merkitsevää numeroa kuten jyvän massassa. Massa on valtava: näin suuria lukumääriä tarvitaan yleensä vain hiukkasia laskettaessa.
 **Järkevyys:** $6 \cdot 10^{23}$ jyvää, kukin noin $2{,}5 \cdot 10^{-5}\,\text{kg}$, on noin $1{,}5 \cdot 10^{19}\,\text{kg}$.
 
 ## ke1-7-L3-03
 **Annettu:** $100$ pisaran massa $4{,}5\,\text{g}$ (esimerkkiaineisto); $M(\ce{H2O}) = 18{,}016\,\text{g/mol}$, $N_\mathrm{A} = 6{,}022 \cdot 10^{23}\,\text{1/mol}$
 **Kysytty:** yhden pisaran molekyylien lukumäärä $N(\ce{H2O})$
-**Periaate:** a) Yhden pisaran massa on pienempi kuin vaa'an lukematarkkuus $0{,}1\,\text{g}$, joten punnitaan monta pisaraa kerralla, esimerkiksi $100$ pisaraa tyhjässä kupissa: vähennetään kupin massa ja jaetaan pisaroiden lukumäärällä. b) Yhden pisaran massasta saadaan ainemäärä ja lukumäärä.
+**Periaate:** a) Yhden pisaran massa on pienempi kuin vaa'an lukematarkkuus $0{,}1\,\text{g}$, joten punnitaan monta pisaraa kerralla, esimerkiksi $100$ pisaraa tyhjässä kupissa: vähennetään kupin massa ja jaetaan pisaroiden lukumäärällä.
+
+b) Yhden pisaran massasta saadaan ainemäärä ja lukumäärä.
 **Kaava:** $$\begin{aligned} m_1(\ce{H2O}) &= \dfrac{m(\ce{H2O})}{100} \\ N(\ce{H2O}) &= \dfrac{m_1(\ce{H2O})}{M(\ce{H2O})} N_\mathrm{A} \end{aligned}$$
 **Muunnokset:** Ei tarvita: massa on grammoina ja moolimassa yksikössä $\text{g/mol}$.
 **Sijoitus:** $$\begin{aligned} M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\ &= 2 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 16{,}00\,\text{g/mol} \\ &= 18{,}016\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} m_1(\ce{H2O}) &= \dfrac{m(\ce{H2O})}{100} \\ &= \dfrac{4{,}5\,\text{g}}{100} \\ &= 0{,}045\,\text{g} \end{aligned}$$ $$\begin{aligned} N(\ce{H2O}) &= \dfrac{m_1(\ce{H2O}) \cdot N_\mathrm{A}}{M(\ce{H2O})} \\ &= \dfrac{0{,}045\,\text{g}}{18{,}016\,\text{g/mol}} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 1{,}504 \cdot 10^{21} \end{aligned}$$
 **Vastaus:** $1{,}5 \cdot 10^{21}$ molekyyliä, kaksi merkitsevää numeroa kuten massassa $4{,}5\,\text{g}$. Mitä enemmän pisaroita punnitaan kerralla, sitä vähemmän vaa'an näytön tarkkuus vaikuttaa tulokseen.
-**Järkevyys:** $0{,}045\,\text{g}$ vastaa $2{,}5$ tuhannesosamoolia, ja $0{,}0025 \cdot 6 \cdot 10^{23} = 1{,}5 \cdot 10^{21}$.
+**Järkevyys:** $0{,}045\,\text{g}$ vastaa $0{,}0025\,\text{mol}$, ja $0{,}0025 \cdot 6 \cdot 10^{23} = 1{,}5 \cdot 10^{21}$.
 
 ## ke1-7-L3-04
 **Annettu:** kuvaaja $m(n)$ erään metallin näytteistä, metalli on $\ce{Al}$, $\ce{Fe}$ tai $\ce{Cu}$

@@ -75,17 +75,17 @@
 
 
 ## ke1-7-L2-02
-**Given:** $m(\ce{C6H8O6}) = 250\,\text{mg}$ of ascorbic acid $\ce{C6H8O6}$; $M(\ce{C}) = 12.01\,\text{g/mol}$, $M(\ce{H}) = 1.008\,\text{g/mol}$, $M(\ce{O}) = 16.00\,\text{g/mol}$, $N_\mathrm{A} = 6.022 \cdot 10^{23}\,\text{1/mol}$
+**Given:** mass of ascorbic acid $m(\ce{C6H8O6}) = 250\,\text{mg}$; $M(\ce{C}) = 12.01\,\text{g/mol}$, $M(\ce{H}) = 1.008\,\text{g/mol}$, $M(\ce{O}) = 16.00\,\text{g/mol}$, $N_\mathrm{A} = 6.022 \cdot 10^{23}\,\text{1/mol}$
 **Asked:** number of molecules $N(\ce{C6H8O6})$
 **Principle:** The mass is first converted into amount of substance with the molar mass, then into a number with the Avogadro constant.
 **Formula:** $$\begin{aligned} &n(\ce{C6H8O6}) \\ &= \dfrac{m(\ce{C6H8O6})}{M(\ce{C6H8O6})} \\ &N(\ce{C6H8O6}) \\ &= n(\ce{C6H8O6}) \cdot N_\mathrm{A} \end{aligned}$$
 **Conversions:** $250\,\text{mg} = 0.250\,\text{g}$
 **Substitution:** $$\begin{aligned} &M(\ce{C6H8O6}) \\ &= 6 \cdot M(\ce{C}) \\ &\quad + 8 \cdot M(\ce{H}) \\ &\quad + 6 \cdot M(\ce{O}) \\ &= 6 \cdot 12.01\,\text{g/mol} \\ &\quad + 8 \cdot 1.008\,\text{g/mol} \\ &\quad + 6 \cdot 16.00\,\text{g/mol} \\ &= 176.124\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} &N(\ce{C6H8O6}) \\ &= \dfrac{m(\ce{C6H8O6}) \cdot N_\mathrm{A}}{M(\ce{C6H8O6})} \\ &= \dfrac{0.250\,\text{g}}{176.124\,\text{g/mol}} \\ &\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 8.548 \cdot 10^{20} \end{aligned}$$
 **Answer:** $8.55 \cdot 10^{20}$ molecules, three significant figures. The final zero of $250\,\text{mg}$ is read here as significant, because the content of a tablet is stated to the nearest milligram.
-**Sense check:** $0.25\,\text{g}$ is about $1.4$ thousandths of a mole, which contains about $10^{21}$ molecules.
+**Sense check:** $0.25\,\text{g}$ is about $0.0014\,\text{mol}$, which contains about $10^{21}$ molecules.
 
 ## ke1-7-L2-03
-**Given:** from the displays $m(\ce{H2O}) = m(\ce{CO2}) = 18.0\,\text{g}$ of each substance, water $\ce{H2O}$ and carbon dioxide $\ce{CO2}$; $M(\ce{H}) = 1.008\,\text{g/mol}$, $M(\ce{C}) = 12.01\,\text{g/mol}$, $M(\ce{O}) = 16.00\,\text{g/mol}$
+**Given:** $m(\ce{H2O}) = 18.0\,\text{g}$ and $m(\ce{CO2}) = 18.0\,\text{g}$ (from the displays of the scales); $M(\ce{H}) = 1.008\,\text{g/mol}$, $M(\ce{C}) = 12.01\,\text{g/mol}$, $M(\ce{O}) = 16.00\,\text{g/mol}$
 **Asked:** ratio of the numbers of molecules, water : carbon dioxide
 **Principle:** The number of molecules is proportional to the amount of substance, and when the mass is the same, the amount of substance is inversely proportional to the molar mass.
 **Formula:** $$\begin{aligned} N &= \dfrac{m}{M} N_\mathrm{A} \\ \dfrac{N(\ce{H2O})}{N(\ce{CO2})} &= \dfrac{M(\ce{CO2})}{M(\ce{H2O})} \end{aligned}$$
@@ -151,18 +151,20 @@
 **Formula:** $N = n N_\mathrm{A}$ and $m = N m_1 = n N_\mathrm{A} m_1$
 **Conversions:** $25\,\text{mg} = 25 \cdot 10^{-6}\,\text{kg}$
 **Substitution:** $$\begin{aligned} N &= n N_\mathrm{A} \\ &= 1\,\text{mol} \\ &\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 6.022 \cdot 10^{23} \\ m &= N m_1 \\ &= 6.022 \cdot 10^{23} \cdot 25 \cdot 10^{-6}\,\text{kg} \\ &= 1.5055 \cdot 10^{19}\,\text{kg} \end{aligned}$$
-**Answer:** $1.5 \cdot 10^{19}\,\text{kg}$, two significant figures as in the mass of a grain. The mass is huge: such large numbers are needed only for counting particles.
+**Answer:** $1.5 \cdot 10^{19}\,\text{kg}$, two significant figures as in the mass of a grain. The mass is huge: such large numbers are usually needed only for counting particles.
 **Sense check:** $6 \cdot 10^{23}$ grains of about $2.5 \cdot 10^{-5}\,\text{kg}$ each is about $1.5 \cdot 10^{19}\,\text{kg}$.
 
 ## ke1-7-L3-03
 **Given:** mass of $100$ drops $4.5\,\text{g}$ (example data); $M(\ce{H2O}) = 18.016\,\text{g/mol}$, $N_\mathrm{A} = 6.022 \cdot 10^{23}\,\text{1/mol}$
 **Asked:** number of molecules $N(\ce{H2O})$ in one drop
-**Principle:** a) The mass of one drop is smaller than the reading accuracy of the scales, $0.1\,\text{g}$, so many drops are weighed at once, for example $100$ drops in an empty cup: subtract the mass of the cup and divide by the number of drops. b) The mass of one drop gives the amount of substance and the number.
+**Principle:** a) The mass of one drop is smaller than the reading accuracy of the scales, $0.1\,\text{g}$, so many drops are weighed at once, for example $100$ drops in an empty cup: subtract the mass of the cup and divide by the number of drops.
+
+b) The mass of one drop gives the amount of substance and the number.
 **Formula:** $$\begin{aligned} m_1(\ce{H2O}) &= \dfrac{m(\ce{H2O})}{100} \\ N(\ce{H2O}) &= \dfrac{m_1(\ce{H2O})}{M(\ce{H2O})} N_\mathrm{A} \end{aligned}$$
 **Conversions:** None needed: the mass is in grams and the molar mass in $\text{g/mol}$.
 **Substitution:** $$\begin{aligned} M(\ce{H2O}) &= 2 \cdot M(\ce{H}) + M(\ce{O}) \\ &= 2 \cdot 1.008\,\text{g/mol} \\ &\quad + 16.00\,\text{g/mol} \\ &= 18.016\,\text{g/mol} \end{aligned}$$ $$\begin{aligned} m_1(\ce{H2O}) &= \dfrac{m(\ce{H2O})}{100} \\ &= \dfrac{4.5\,\text{g}}{100} \\ &= 0.045\,\text{g} \end{aligned}$$ $$\begin{aligned} N(\ce{H2O}) &= \dfrac{m_1(\ce{H2O}) \cdot N_\mathrm{A}}{M(\ce{H2O})} \\ &= \dfrac{0.045\,\text{g}}{18.016\,\text{g/mol}} \\ &\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 1.504 \cdot 10^{21} \end{aligned}$$
 **Answer:** $1.5 \cdot 10^{21}$ molecules, two significant figures as in the mass $4.5\,\text{g}$. The more drops are weighed at once, the smaller the effect of the scales' display on the result.
-**Sense check:** $0.045\,\text{g}$ is $2.5$ thousandths of a mole, and $0.0025 \cdot 6 \cdot 10^{23} = 1.5 \cdot 10^{21}$.
+**Sense check:** $0.045\,\text{g}$ is $0.0025\,\text{mol}$, and $0.0025 \cdot 6 \cdot 10^{23} = 1.5 \cdot 10^{21}$.
 
 ## ke1-7-L3-04
 **Given:** graph $m(n)$ for samples of a metal, the metal is $\ce{Al}$, $\ce{Fe}$ or $\ce{Cu}$
