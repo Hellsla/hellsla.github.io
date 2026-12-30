@@ -1,0 +1,391 @@
+{
+ "title": "Pinches, lasers and other paths to fusion",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Pinches** and lasers",
+    "**Target gain** at NIF",
+    "Result, plan or claim?"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Why so many machines?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why have fusion researchers built so many different machines instead of agreeing on one?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "In December 2022 a laser laboratory reported a breakthrough; private companies promise fusion electricity soon; ITER plans its first D–T experiments for 2039."
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "A current in a plasma",
+   "left": [
+    {
+     "p": "A very large current runs **along** a plasma column. **What does its own magnetic field do?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Pushes it out to the walls."
+      },
+      {
+       "text": "Squeezes it inward.",
+       "right": true
+      },
+      {
+       "text": "Nothing."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Parallel currents attract: the column is **pinched**.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/current",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "pinches",
+   "title": "Two pinches",
+   "left": [
+    {
+     "fig": "kalvo/pinch",
+     "f": false
+    },
+    {
+     "p": "**Z-pinch**: current along the plasma, circular field. **Theta-pinch**: current around the tube, field along it.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "The earliest fusion machines of the 1950s were pinches."
+  },
+  {
+   "type": "pohdi",
+   "id": "unstable",
+   "title": "Squeezed well, held badly",
+   "left": [
+    {
+     "p": "**Why does a Z-pinch compress plasma but hold it badly?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/unstable",
+     "f": false
+    },
+    {
+     "p": "The column is unstable: **kinks** and **sausages**. The plasma escapes.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "ZETA reported neutrons in 1958, but they came from instabilities. Scylla I, a theta-pinch, made real thermonuclear fusion in 1958, but the plasma escaped through the open ends."
+  },
+  {
+   "type": "teoria",
+   "id": "inertial",
+   "title": "A very fast squeeze",
+   "left": [
+    {
+     "fig": "kalvo/icf",
+     "f": false
+    },
+    {
+     "p": "**Inertial confinement**: no magnetic field. Only **inertia** holds the capsule together.",
+     "f": "g1"
+    },
+    {
+     "p": "NIF: 192 laser beams heat a gold cylinder; its X-rays squeeze the capsule.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "The gold cylinder is the hohlraum. The capsule is the size of a peppercorn; it is held for less than a billionth of a second."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "The 2022 breakthrough",
+   "left": [
+    {
+     "p": "Lasers gave $2.05\\,\\text{MJ}$ to a target; it released $3.15\\,\\text{MJ}$. **Did the facility make more energy than it used?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Yes, about $50\\,\\%$ more."
+      },
+      {
+       "text": "No: the laser light took far more electricity.",
+       "right": true
+      },
+      {
+       "text": "Nobody knows."
+      }
+     ]
+    },
+    {
+     "p": "**B.** The lasers drew about $300\\,\\text{MJ}$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nif",
+     "f": false,
+     "credit": "Photo: Lawrence Livermore National Security, CC BY-SA 3.0, via Wikimedia Commons"
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "gain",
+   "title": "Target gain",
+   "left": [
+    {
+     "math": "G = \\frac{E_\\text{fusion}}{E_\\text{laser}}",
+     "f": false
+    },
+    {
+     "p": "**5 December 2022**: $3.15\\,\\text{MJ}$ from $2.05\\,\\text{MJ}$, the first $G > 1$.",
+     "f": "g1"
+    },
+    {
+     "p": "In LLNL's usage this is **ignition**.",
+     "f": "g2"
+    },
+    {
+     "p": "A scientific milestone, not a power plant.",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "pen": true,
+   "notes": "By mid-2026 NIF had reached ignition eleven times in all, with target gains up to about 4. In 2014 NIF fired about one shot every two days; a power plant would need several a second."
+  },
+  {
+   "type": "tulkitse",
+   "id": "record",
+   "title": "The record shot",
+   "left": [
+    {
+     "fig": "kalvo/shots",
+     "f": false
+    },
+    {
+     "p": "**What was the target gain on 7 April 2025?**",
+     "f": false
+    },
+    {
+     "p": "$G = 8.6 : 2.08 \\approx 4.1$.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "Source: Lawrence Livermore National Laboratory. Energies as published; for 2024 to one decimal, the fusion energy only estimated."
+  },
+  {
+   "type": "esimerkki",
+   "id": "example",
+   "title": "Two different gains",
+   "left": [
+    {
+     "p": "$E_\\text{laser} = 2.05\\,\\text{MJ}$, $E_\\text{fusion} = 3.15\\,\\text{MJ}$, $E_\\text{el} \\approx 300\\,\\text{MJ}$.",
+     "f": false
+    },
+    {
+     "p": "**Find the target gain and the ratio of fusion energy to electricity drawn.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "Energy out over energy in",
+   "left": [
+    {
+     "math": "G = \\frac{3.15\\,\\text{MJ}}{2.05\\,\\text{MJ}} = 1.54",
+     "f": "g1"
+    },
+    {
+     "math": "\\frac{E_\\text{fusion}}{E_\\text{el}} = \\frac{3.15\\,\\text{MJ}}{300\\,\\text{MJ}} = 0.0105",
+     "f": "g2"
+    },
+    {
+     "answer": "$G \\approx 1.5$, but only about $1\\,\\%$ of the electricity drawn",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "About 0.7 % of the electricity reaches the target as laser light. The electricity is known only roughly."
+  },
+  {
+   "type": "sovella",
+   "id": "needed",
+   "title": "What gain would be needed?",
+   "left": [
+    {
+     "p": "Record shot: the lasers drew about $300\\,\\text{MJ}$ for $2.08\\,\\text{MJ}$ on target. **What $G$ would make the fusion energy equal the electricity?**",
+     "f": false
+    },
+    {
+     "math": "G = \\frac{300\\,\\text{MJ}}{2.08\\,\\text{MJ}} = 144",
+     "f": "g1"
+    },
+    {
+     "answer": "About $140$, some $35$ times the record",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/shots",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Lasers that turn under 1 % of their electricity into light need a gain over a hundred just to break even."
+  },
+  {
+   "type": "teoria",
+   "id": "compact",
+   "title": "Smaller tokamaks",
+   "left": [
+    {
+     "p": "**Spherical tokamak**: aspect ratio $R : a$ below $2$ (ITER about $3$).",
+     "f": false
+    },
+    {
+     "p": "**High-temperature superconductors**: about $20\\,\\text{K}$; a magnet reached $20\\,\\text{T}$ in 2021.",
+     "f": "g1"
+    },
+    {
+     "p": "A stronger field can hold the plasma in a much smaller machine.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/aspect",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "START (Culham, 1991) showed that the shape can hold a high pressure for a given field; MAST Upgrade started in 2020. The narrow central column has little room for coils and shielding. STEP plans a prototype plant by 2040."
+  },
+  {
+   "type": "teoria",
+   "id": "private",
+   "title": "Private claims",
+   "left": [
+    {
+     "fig": "kalvo/private",
+     "f": false
+    },
+    {
+     "p": "These are the companies' own **claims** and targets; many earlier ones have slipped.",
+     "f": "g1"
+    },
+    {
+     "p": "As of November 2026 no fusion device has produced net electricity.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "CFS hopes for a gain above one. In 2023 Helion agreed to sell electricity to Microsoft from 2028; in 2026 full power was reported not to come before 2029 or 2030. General Fusion cut a quarter of its staff in 2025; its shares now trade on the Nasdaq. Check the latest statements before the lesson."
+  },
+  {
+   "type": "sovella",
+   "id": "sort",
+   "title": "Result, plan or claim?",
+   "left": [
+    {
+     "fig": "kalvo/claims",
+     "f": false
+    },
+    {
+     "p": "**Sort A, B and C.**",
+     "f": false
+    },
+    {
+     "p": "**A** measured result, **B** public plan, **C** company claim.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "A measured result has happened and been reported with data. A public plan is a goal of a public project. A company claim is a target the company sets for itself."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the question",
+   "left": [
+    {
+     "p": "**Why are so many concepts still tried?**",
+     "f": false
+    },
+    {
+     "p": "Each trades one difficulty for another: pinches are unstable, lasers need better drivers, compact machines face heat in a small space.",
+     "f": true
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

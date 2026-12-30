@@ -1,0 +1,363 @@
+{
+ "title": "Apollo 13: epäonnistuminen, innovointi ja ongelmanratkaisu",
+ "page": "../transatlantic-lesson-10.html",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "TSC · oppitunti 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Epäonnistuminen** on usein syiden ketju",
+    "Jaa rajallinen energia: $E=Pt$",
+    "Rakenna **sovitinmalli**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "question",
+   "title": "Mitä tapahtuu, kun tekniikka pettää?",
+   "left": [
+    {
+     "fig": "kalvo/apollo",
+     "f": false
+    },
+    {
+     "p": "Apollo 13 laukaistiin 11. huhtikuuta 1970. Sen piti olla kolmas laskeutuminen Kuuhun.",
+     "f": false
+    },
+    {
+     "p": "Insinöörit eivät kysy, kenen syy se oli. He kysyvät, mikä petti, miksi ja mitä ihmiset tekivät sillä vähällä, mitä heillä oli.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "facts",
+   "title": "Mitä Apollo 13:lla tapahtui",
+   "left": [
+    {
+     "list": [
+      "13. huhtikuuta 1970, noin $320\\,000\\,\\text{km}$ Maasta: yksi **happisäiliö** räjähti ja toinenkin petti.",
+      "Kolmesta **polttokennosta**, tärkeimmästä sähkönlähteestä, menetettiin kaksi.",
+      "Miehistö siirtyi **kuumoduuliin**. Laskeutuminen peruttiin.",
+      "17. huhtikuuta: laskeutuminen Tyyneenmereen."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/timeline",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "vertaa",
+   "id": "story",
+   "title": "Fakta vai tarina?",
+   "left": [
+    {
+     "fig": "kalvo/story",
+     "f": false
+    },
+    {
+     "p": "Elokuvan mukaan miehistön ensimmäiset sanat olivat ”Houston, we have a problem”. Tarkista väite: mitä NASA:n asiakirjat sanovat?",
+     "f": false
+    },
+    {
+     "p": "”Houston, we’ve had a problem here.” Lähellä, mutta ei sanatarkasti. Se, mitä et löydä lähteestä, on ”tarkistamaton” eikä ”tosi”.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "mistake",
+   "title": "Yksi virhe vai syyketju?",
+   "left": [
+    {
+     "fig": "kalvo/tank",
+     "f": false
+    },
+    {
+     "p": "Väite: ”Yksi virhe aiheutti räjähdyksen.” Onko se mielestäsi totta? Mistä tarkistaisit?",
+     "f": false
+    },
+    {
+     "p": "Ei ole. Tutkintalautakunta löysi useita **syitä** peräkkäin, **syyketjun**.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tulkitse",
+   "id": "chain",
+   "title": "Missä tarkistus olisi katkaissut ketjun?",
+   "left": [
+    {
+     "fig": "kalvo/chain",
+     "f": false
+    },
+    {
+     "p": "1965: säiliön lämmittimien **jännite** nostettiin $28\\,\\text{V}$:sta $65\\,\\text{V}$:iin, mutta kytkimiä ei vaihdettu.",
+     "f": false
+    },
+    {
+     "p": "Valitse yksi vaihe. Minkä tarkistuksen olisit tehnyt siinä?",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "air",
+   "title": "Ilma suljetussa ohjaamossa",
+   "left": [
+    {
+     "fig": "kalvo/cabin",
+     "f": false
+    },
+    {
+     "p": "Ihmiset kuluttavat happea ja hengittävät ulos **hiilidioksidia**. **Elossapitojärjestelmän** pitää tuoda toista ja poistaa toista koko ajan.",
+     "f": false
+    },
+    {
+     "p": "Apollo 13: neliönmalliset suodatinpatruunat eivät sopineet pyöreisiin aukkoihin. Maaryhmä liitti ne toisiinsa muovipussien, pahvin ja teipin avulla.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "power",
+   "title": "Teho ja energia",
+   "left": [
+    {
+     "p": "**Teho** $P$ kertoo, kuinka nopeasti **energiaa** kuluu.",
+     "f": false
+    },
+    {
+     "p": "$$P=UI$$",
+     "f": false
+    },
+    {
+     "p": "$$E=Pt$$",
+     "f": false
+    },
+    {
+     "p": "$150\\,\\text{W}$:n tuuletin käy $10\\,\\text{h}$:",
+     "f": "g1"
+    },
+    {
+     "p": "$$E=150\\,\\text{W}\\cdot10\\,\\text{h}=1{,}5\\,\\text{kWh}$$",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fan",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "predict",
+   "title": "Ennusta ensin",
+   "left": [
+    {
+     "fig": "kalvo/eight",
+     "f": false
+    },
+    {
+     "p": "Minkä järjestelmän sammuttaisit ensin, ja mitä et sammuttaisi koskaan?",
+     "f": false
+    },
+    {
+     "p": "Montako kahdeksasta on pakko pitää päällä? Kirjoita arviosi ennen laskemista.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "budget",
+   "title": "Tee energiabudjetti",
+   "left": [
+    {
+     "list": [
+      "Suurin keskimääräinen teho: $P_\\text{max}=E/t$.",
+      "Jätä $10\\,\\%$ **energiavaraksi**: $P_\\text{budjetti}=0{,}90\\,P_\\text{max}$.",
+      "Laske vähimmäistehot yhteen. Ylittyykö budjetti? Silloin suunnitelma ei toimi.",
+      "Jaa ylijäävä teho ja perustele jokainen valinta."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/budget",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "table",
+   "title": "Oma energiabudjettisi",
+   "left": [
+    {
+     "fig": "kalvo/systems",
+     "f": false
+    },
+    {
+     "p": "Harjoitusalus akkuvirralla: $E=36\\,\\text{kWh}$, matka $60\\,\\text{h}$. Valitse teho jokaiselle järjestelmälle.",
+     "f": false
+    },
+    {
+     "p": "Luvut ovat keksittyjä harjoituslukuja. Ne eivät ole Apollon tietoja.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "adapter",
+   "title": "Liitä neliö ympyrään",
+   "left": [
+    {
+     "fig": "kalvo/adapter",
+     "f": false
+    },
+    {
+     "p": "Rakenna **sovitin** paperista, ohuesta pahvista, muovipussista ja teipistä. Piirrä ensin luonnos.",
+     "f": false
+    },
+    {
+     "p": "Testaa sopivuus, saumat ja lujuus. Muuta yhtä asiaa ja testaa uudelleen.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "safety",
+   "title": "Turvallisuus ensin",
+   "left": [
+    {
+     "list": [
+      "Kukaan ei hengitä mallin läpi eikä vie sitä kasvojen lähelle.",
+      "Ei kemikaaleja, suodattimia eikä kuumentamista.",
+      "Leikkaa kädestä poispäin. Sulje sakset.",
+      "Ripusta punnus matalalle, pois jalkojen ja kasvojen tieltä.",
+      "Noudata koulun ohjeita. Epävarma? Kysy."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/safety",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "analysis",
+   "title": "Vika-analyysin viisi kysymystä",
+   "left": [
+    {
+     "list": [
+      "Mikä petti?",
+      "Miksi? Nimeä syyketju, älä syyllistä.",
+      "Mitä se muutti?",
+      "Mitä tehtiin niillä aineksilla, joita oli?",
+      "Mitä teemme ensi kerralla?"
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/frame",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true
+  },
+  {
+   "type": "sovella",
+   "id": "check",
+   "title": "Testaa itsesi",
+   "left": [
+    {
+     "list": [
+      "Miksi hiilidioksidi pitää poistaa suljetusta ohjaamosta?",
+      "Tuuletin käyttää $150\\,\\text{W}$:n tehoa $10\\,\\text{h}$. Paljonko energiaa kuluu?",
+      "Miksi energiabudjetissa pidetään energiavara?"
+     ],
+     "f": false
+    },
+    {
+     "p": "Se kertyy ja muuttuu vaaralliseksi. $E=1{,}5\\,\\text{kWh}$. Voi tulla vika tai matka pidentyä.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "log",
+   "title": "Tehtäväpäiväkirjan merkintä",
+   "left": [
+    {
+     "list": [
+      "Mitä opit epäonnistumisesta, rajallisesta energiasta ja päätöksistä?",
+      "Säilytä budjettitaulukko, sovittimen luonnos ja analyysi projektisi mukana.",
+      "Jos ehdit: liitä se johonkin oman projektisi epäonnistumiseen."
+     ],
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/logbook",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  }
+ ]
+}

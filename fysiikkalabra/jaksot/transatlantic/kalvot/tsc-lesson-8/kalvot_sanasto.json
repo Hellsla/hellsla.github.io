@@ -1,0 +1,18 @@
+{"slides": {
+  "title": [["fair-test"], ["mean"], ["range"], ["failure"]],
+  "question": [],
+  "fair": [["variable"]],
+  "mean": [["mean"], ["range"], ["reading", "g1"]],
+  "resolution": [["resolution", "g1"], ["range", "g1"]],
+  "nasa": [["margin", "g1"]],
+  "predict": [["pass-criterion", "g1"]],
+  "safety": [],
+  "plan": [["pass-criterion"], ["resolution"]],
+  "failures": [["failure"], ["resolution", "g1"]],
+  "result": [],
+  "update": [["prototype"]],
+  "compare": [],
+  "challenge": [["mean"], ["range"]],
+  "check": [["fair-test"], ["mean"], ["range"], ["pass-criterion"]],
+  "log": [["mean"], ["range"], ["failure"]]
+}}

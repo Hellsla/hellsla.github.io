@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bdf08667fede2ef2
+CONTENT-HASH: a0ee008ba48666c5
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- inquiry.json:417 (not in the diff) — melting does not reduce the heat the tea gives out; less of it is left to warm the liquid from 0 °C — say so.
+- none
 
 ## Checked
-batch delta review: the four changed sentences say the same as the Finnish version and agree with solve() in sim.js and my own energy balance (all-frozen case below 0 °C); 'kaikkea jäätä' is the right boundary (26,57 °C); 'kirjattu' suits model values (5,9 g and 18,5 g, difference 12,6 g); no choice, number or figure changed; captures not opened; hash the same at the start and the end.
+batch delta review: the record prompt now asks what the difference from the table value may be due to; this fits the model answer, which lists several possible causes in both directions, and claims no single certain cause. Example data recomputed: 17.7 kJ, 4.0 kJ, 13.7 kJ, s = 342 kJ/kg. No physics claim changed.

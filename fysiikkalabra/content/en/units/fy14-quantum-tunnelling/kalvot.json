@@ -1,0 +1,399 @@
+{
+ "title": "Waves, probability and quantum tunnelling",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Particles that travel as **waves**",
+    "The **de Broglie wavelength**",
+    "**Tunnelling** powers the Sun"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Too slow to meet",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why can the Sun shine, when its protons are far too slow to reach each other?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "The centre of the Sun is about 15.7 million kelvins. Classical physics says that fusion there should practically never happen. Ask: is that impossible, or only unlikely?"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "One electron at a time",
+   "left": [
+    {
+     "p": "Electrons go to two narrow **slits**, one at a time. **What picture do thousands of dots make?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Two bright stripes, one behind each slit."
+      },
+      {
+       "text": "Many bright and dark bands, as for a wave.",
+       "right": true
+      },
+      {
+       "text": "An even spread, no pattern."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Bands, as for a **wave**.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/setup",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "tulkitse",
+   "id": "dots",
+   "title": "Particle or wave?",
+   "left": [
+    {
+     "fig": "kalvo/dots",
+     "f": false
+    },
+    {
+     "p": "**What looks like a particle, what like a wave? Where will the next electron land?**",
+     "f": false
+    },
+    {
+     "p": "A dot is a particle; the bands are a wave. The next dot: we know only its **probability**.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "A simulation; the real experiment was done by Merli, Missiroli and Pozzi (1974). Davisson and Germer saw electron diffraction from crystals in 1927."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "duality",
+   "title": "Wave–particle duality",
+   "left": [
+    {
+     "fig": "kalvo/duality",
+     "f": false
+    },
+    {
+     "p": "**Wave–particle duality**: detected at one point, but it travels as a wave.",
+     "f": "g1"
+    },
+    {
+     "p": "Born 1926: the square of the wave's amplitude gives the **probability** of finding it there.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "pen": true,
+   "notes": "It is not sometimes a wave and sometimes a particle: it is always the same quantum object."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "broglie",
+   "title": "The de Broglie wavelength",
+   "left": [
+    {
+     "p": "Every moving particle has a **de Broglie wavelength**:",
+     "f": false
+    },
+    {
+     "math": "\\lambda = \\frac{h}{p} = \\frac{h}{mv}",
+     "f": false
+    },
+    {
+     "p": "$h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}$",
+     "f": false
+    },
+    {
+     "p": "From the **kinetic energy**, the **momentum** is $p = \\sqrt{2mE_\\text{k}}$.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lam",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "pen": true,
+   "notes": "Louis de Broglie proposed it in his doctoral thesis in 1924. For a ball or a car the wavelength is so tiny that we never notice it."
+  },
+  {
+   "type": "pohdi",
+   "id": "compare",
+   "title": "Electron or proton?",
+   "left": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    },
+    {
+     "p": "**Same kinetic energy: which has the longer de Broglie wavelength?**",
+     "f": false
+    },
+    {
+     "p": "The **electron**: less mass, less momentum, $\\lambda = h/p$ longer.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "diffraction",
+   "title": "Do electrons diffract?",
+   "left": [
+    {
+     "p": "Electrons are accelerated from rest through $100\\,\\text{V}$. **Find their wavelength and compare it with the atom spacing.**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/gun",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "m = 9.109 · 10⁻³¹ kg, e = 1.602 · 10⁻¹⁹ C."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "solution",
+   "title": "From voltage to wavelength",
+   "left": [
+    {
+     "p": "The field's work $eU$ becomes kinetic energy.",
+     "f": false
+    },
+    {
+     "math": "\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2meU}}",
+     "f": "g1"
+    },
+    {
+     "math": "p = \\sqrt{2meU} = 5.402 \\cdot 10^{-24}\\,\\text{kg}\\cdot\\text{m/s}",
+     "f": "g2"
+    },
+    {
+     "math": "\\lambda = \\frac{6.626 \\cdot 10^{-34}\\,\\text{J}\\cdot\\text{s}}{5.402 \\cdot 10^{-24}\\,\\text{kg}\\cdot\\text{m/s}} = 1.227 \\cdot 10^{-10}\\,\\text{m}",
+     "f": "g3"
+    },
+    {
+     "answer": "$\\lambda \\approx 0.123\\,\\text{nm}$, about the atom spacing: they **diffract**",
+     "f": "g4"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/gun",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "The speed p/m is about 5.9 · 10⁶ m/s, 2 % of the speed of light, so classical momentum is good enough. This is why electron microscopes see much smaller details than light microscopes."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "A wall that is too high",
+   "left": [
+    {
+     "p": "The electron has too little energy to get over. **The barrier is made twice as wide. What happens?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "It always bounces back."
+      },
+      {
+       "text": "It sometimes passes, far more rarely.",
+       "right": true
+      },
+      {
+       "text": "It passes half as often."
+      }
+     ]
+    },
+    {
+     "p": "**B.** The chance falls very fast with the width.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/walls",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "oivalla",
+   "id": "tunnel",
+   "title": "Quantum tunnelling",
+   "left": [
+    {
+     "fig": "kalvo/barrier",
+     "f": false
+    },
+    {
+     "p": "In the **energy barrier** the wave shrinks. A small wave comes out: **quantum tunnelling**.",
+     "f": "g1"
+    },
+    {
+     "p": "Same energy afterwards; most particles bounce back.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "No borrowed energy and no hole. Used in alpha decay (Gamow; Gurney and Condon, 1928), the scanning tunnelling microscope (Binnig and Rohrer, 1981) and flash memory."
+  },
+  {
+   "type": "tulkitse",
+   "id": "table",
+   "title": "How fast does it fall?",
+   "left": [
+    {
+     "p": "Model values for an electron $1\\,\\text{eV}$ below the top of the barrier.",
+     "f": false
+    },
+    {
+     "p": "**By what factor does the chance fall when the width grows from $0.25$ to $0.50\\,\\text{nm}$?**",
+     "f": false
+    },
+    {
+     "p": "About $13$: far more than $2$.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/table",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "The real chance also depends on the electron's own energy and can be a few times larger. It falls roughly exponentially with width and height, and faster for heavier particles."
+  },
+  {
+   "type": "tulkitse",
+   "id": "sunbarrier",
+   "title": "Two protons in the Sun",
+   "left": [
+    {
+     "fig": "kalvo/sunbarrier",
+     "f": false
+    },
+    {
+     "p": "Core: $15.7$ million K, $k_\\text{B}T \\approx 1.35\\,\\text{keV}$. At $2\\,\\text{fm}$ the barrier is $720\\,\\text{keV}$.",
+     "f": false
+    },
+    {
+     "p": "**Can classical protons get close enough?**",
+     "f": false
+    },
+    {
+     "p": "No: they turn back at about $1000\\,\\text{fm}$.",
+     "f": true
+    }
+   ],
+   "layout": "graph",
+   "notes": "The strong nuclear force acts only within a few femtometres. Logarithmic axes: each step is ten times more."
+  },
+  {
+   "type": "sovella",
+   "id": "protonwave",
+   "title": "The proton's wave",
+   "left": [
+    {
+     "p": "A **proton** in the Sun's core: $1.35\\,\\text{keV}$. **Find its de Broglie wavelength.**",
+     "f": false
+    },
+    {
+     "math": "\\lambda = \\frac{h}{\\sqrt{2mE_\\text{k}}}",
+     "f": "g1"
+    },
+    {
+     "answer": "$\\lambda \\approx 779\\,\\text{fm}$: close to the $1000\\,\\text{fm}$ where it turns back",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sunbarrier",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "m = 1.673 · 10⁻²⁷ kg. The wave reaches far into the barrier, so there is a tiny chance to tunnel close enough to fuse."
+  },
+  {
+   "type": "teoria",
+   "id": "slow",
+   "title": "Why the Sun shines slowly",
+   "left": [
+    {
+     "fig": "kalvo/weak",
+     "f": false
+    },
+    {
+     "p": "Two protons cannot stay together: one must turn into a neutron, through the **weak interaction**.",
+     "f": "g1"
+    },
+    {
+     "p": "So an average **proton** waits about $9$ billion years.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero",
+   "notes": "d: deuteron (one proton and one neutron bound), e⁺: positron, ν: neutrino. Atkinson and Houtermans made the first calculation of fusion in stars in 1929."
+  },
+  {
+   "type": "pohdi",
+   "id": "back",
+   "title": "Back to the question",
+   "left": [
+    {
+     "p": "**Why can the Sun shine?** Use: barrier, classical physics, tunnelling, probability.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/barrier",
+     "f": false
+    },
+    {
+     "p": "Protons tunnel through the barrier with a tiny probability, and the core holds huge numbers of them.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

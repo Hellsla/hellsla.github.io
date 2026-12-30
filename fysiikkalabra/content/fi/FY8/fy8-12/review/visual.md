@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d18c92edf737fe28
+CONTENT-HASH: 5e2e8dc3328a0ade
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fig-row-1280, Ydinajatus first paragraph — the range "1,7–3,3 eV" wraps before the dash, leaving "1,7" at a line end — keep the range unbroken (shared component).
+- [Minor] inquiry.json, safety line: "muita" comes before the only allowed source is named. Suggestion: "Käytä säteilylähteenä vain kaliumkloridia."
 
 ## Checked
-batch delta review: fig-1…7 and 10-390, sim-390, fig-row-1280, stage-selita-390-5, -6, -10; summary and feedback wording judged from the diff.
+- batch delta review: docs/audits/2026-12-30-117-5-kokeet-fy7-fy8/fy8-12-puhelin-390-mallivastaus.png (opened optional activity, model answer and self-assessment at 390 px); changed wording, numbers and criteria render correctly, natural language, nothing clipped.

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: bdf08667fede2ef2
+CONTENT-HASH: a0ee008ba48666c5
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY3/fy3-14/inquiry.json:245 — tehtävä puhuu yhä "mittauksista", vaikka vihje sanoo nyt "kirjattu" ja luvut ovat mallin arvoja — "Kirjaa tarvittaessa molemmat tulokset taulukkoon."
+-
 
 ## Checked
-- batch delta review: "jos vettä riittää", "ellei kaikki vesi jäädy" ja "kaiken jään" tarkentavat rajatapaukset oikein, ovat selkeää suomea ja sopivat simulaation neljään lopputilaan.
+batch delta review: the koe-oikea record prompt now asks what the difference from the table value might be due to; clear, correct Finnish, matches task step 7, criterion 3 and the model answer.
