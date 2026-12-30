@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: de07bbd6994269cd
+CONTENT-HASH: 90e466a0e4befe3c
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-batch delta review of the 121.8 language corrections: intensity and measurement stems, feedback and solutions; the middle-polariser question still matches its model answer.
+batch delta review of the 121.8 language corrections: suodin to suodatin in the shop-window task and solution; consistent.
