@@ -442,7 +442,7 @@
           "text": "Kunnanvaltuutettu ehdottaa: ”Rakennetaan halvempi $20\\,\\text{kV}$:n johto ilman muuntajaa ja tehdään johtimista paksumpia, niin häviöt saadaan yhtä pieniksi kuin $110\\,\\text{kV}$:n johdolla.” Arvioi ehdotusta.",
           "criteria": [
             {
-              "text": "Kirjoitin, että alkuperäisen resistanssin pitäisi olla noin $30$-kertainen uuteen verrattuna, joten poikkipinta-alan pitäisi olla noin $30$-kertainen.",
+              "text": "Kirjoitin, että resistanssin pitäisi pienentyä noin $30$:nteen osaan, joten poikkipinta-alan pitäisi olla noin $30$-kertainen alkuperäiseen verrattuna.",
               "tag": "math",
               "points": 1,
               "detail": "Vastaa noin $7{,}6\\,\\text{cm}$:n paksuista umpinaista johdinta."
