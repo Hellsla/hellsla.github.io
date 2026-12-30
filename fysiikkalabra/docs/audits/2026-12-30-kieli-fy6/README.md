@@ -1050,6 +1050,13 @@ Luettelossa ei ole makuasioita, desimaalipilkkuja, kaavojen merkintätapaa eikä
 - Kaikki FY6:n luvut, tehtäväsarjat, koe, Sovella ja rutiinit: kolme PASS-katselmointia kaikilla kielillä.
 - Avoimeksi jäi (ei estä): fy6-12:n kuvaajan tekstivastine "kentänvoimakkuus"; fy6-16:n kalvokuvan vaihtoehdot "1,7 kertaa nopeammin" ja "3 kertaa nopeammin" (kuvan muutos vaatii opettajan hyväksynnän); "sisäenergiaksi muuttuva teho" (fy6-6, kokeen ratkaisut; kaikki kielet).
 
+## Lisäerä: katselmoinnit (2026-12-30)
+
+- Fysiikka: kaikki 232 + 219 riviä tarkistettu, ei vääriä rivejä. Pedagogiikka: kaikki PASS.
+- Ulkoasu ja kieli: neljä estävää riviä (fy6-4/30, fy6-10/40, fy6-12/30, fy6-12/47) korjattu ja katselmoitu uudelleen, PASS.
+- Avoimeksi jäi opettajalle (turvallisuustekstit, ei muutettu): fy6-15 `lesson.md`, johdonsuojakatkaisija: "sen voi kääntää takaisin päälle" ei sano, että vika tai ylikuorma on ensin poistettava; fy6-15-L1-04 Järkevyys: "muuten virta ohittaa kengät"; pilkku virkkeessä "niin, että jalat pysyvät vierekkäin, tai tasajalkaa hyppien".
+- Viilaus, ei tehty: fy6-15/29, "ihmisen virtatien resistanssi".
+
 ## Odottavat rivit (B)
 
 12 sisältöriviä tiedostossa `asia.md`. Kaksi riviä (fy6-2/4 ja fy6-2/5) on tarpeettomia termipäätöksen jälkeen, ja fy6-15/45 jää ennalleen.
