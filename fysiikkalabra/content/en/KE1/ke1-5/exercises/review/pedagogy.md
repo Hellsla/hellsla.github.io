@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a6e1251e948de192
+CONTENT-HASH: d659692e00924d79
 
 ## Blocking
 
 ## Polish
-- exercises.json L1-08 and feedback, solutions.md L1-08 and L3-05 — "even alloy", "even mixture" are not idiomatic. Fix: "uniform alloy", "uniform mixture".
-- solutions.md L3-04 — "it keeps burning going even though other gases are present". Fix: "it still supports combustion even though other gases are present".
-- exercises.json L3-05 — "$14$ carat gold" and a bare "Justify." Fix: "$14$-carat gold", "Justify your answer."
-- figures.json, description of `ke1-5/puu` — "whether the substance has only one substance". Fix: "First it asks whether there is only one substance."
+- content/en/KE1/ke1-5/exercises/exercises.json L1-08 — the added "(homogeneous)" hands the student a step of the classification. Fix: "Bronze is a uniform alloy of copper and tin."
 
 ## Checked
-- All 20 tasks, options, feedback, hints and solutions read in English: clear, no Finnish words.
-- Terms match the lesson (pure substance, compound, homogeneous, solvent, emulsion, supercooling).
-- Tasks and solutions teach the same content; figure labels are English in the captures viewed.
-- Exercise captures at 390 px and with solutions open at 1280 px: nothing clipped.
-- Levels and the Finnish design were not re-judged.
+- Delta review of the previous full review plus the diff HEAD~1..HEAD; unchanged material was not re-judged.
+- Earlier Polish fixed: "uniform" for "even", L3-04 "supports combustion", L3-05 "$14$-carat" and "Justify your answer", figure description.
+- "packed tightly" in the option is correct English; answers, correct options and levels unchanged.

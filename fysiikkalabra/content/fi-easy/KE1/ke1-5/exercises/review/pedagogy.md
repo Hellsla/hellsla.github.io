@@ -1,16 +1,12 @@
-VERDICT: FAIL
-CONTENT-HASH: edcf5716673385ea
+VERDICT: PASS
+CONTENT-HASH: bcfe9ec665ae2ef2
 
 ## Blocking
-- exercises.json L2-07 (`answer` ja kaikki kolme `choices`) — kysymys on muutettu muotoon "Kummassa vedessä on …?", mutta vastaukset alkavat yhä "Veteen X/Y". Lause on virheellistä suomea, myös oikeassa vastauksessa. Korjaus: "Vedessä X, eikä kumpikaan vesi ole puhdas aine.", "Vedessä Y, eikä kumpikaan vesi ole puhdas aine.", "Vedessä X, mutta vesi Y on silti puhdas aine." Sama teksti `answer`-kenttään.
 
 ## Polish
-- exercises.json L1-08 — "Siinä on kuparia ja tinaa tasaisesti." Korjaus: "Siinä kupari ja tina ovat sekoittuneet tasaisesti."
 
 ## Checked
-- Muut tehtävät, vaihtoehdot, palautteet, vihjeet ja ratkaisut: selkeää suomea.
-- Vaikeat sanat selitetty (kirjallisuus, sulamisväli, laimea, anturi, kumoa).
-- Termit vastaavat sanastoa ja luvun tekstiä.
-- Tehtävät ja ratkaisut opettavat saman kuin suomenkieliset.
-- Ydintehtävien loppuosa 390 px:n leveydellä (contact-4): ei leikkautumista.
-- Tasoja ja suomenkielistä rakennetta ei arvioitu uudelleen.
+- Delta review of the previous full review plus the diff HEAD~1..HEAD; unchanged material was not re-judged.
+- Earlier Blocking fixed: L2-07 `answer` and all three choices now read "Vedessä X/Y …", matching the question; the correct option is unchanged.
+- Earlier Polish fixed: L1-08 "kupari ja tina ovat sekoittuneet tasaisesti", easy Finnish.
+- No other exercise changes in the diff.

@@ -1,16 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: 119171d261680915
+VERDICT: PASS
+CONTENT-HASH: d56c6fe194688435
 
 ## Blocking
-- example-names.json ("en" block) — ke1-5 has no English name, so the English Examples box reads "Example 1: Neljä ainetta ja kaksi käyrää" (captures #17, #30); inquiry.example_name falls back to Finnish. Fix: add `"ke1-5": "Four substances and two curves"` under "en". This does not change the content hash.
 
 ## Polish
-- content/en/KE1/ke1-5/inquiry.json `prior` — "chapter *The structure of the atom and the electron shell model*", but the English chapter is titled "Atomic structure and the electron shell model". Fix: use that title.
-- assets/sims/ke1/ke1-5/sim.js:59 (`fmt`) — the English simulation shows decimal commas ("3,0 g", "10,0 °C"), while the text says "3.0 g". Fix: format by page language (shared pattern, also in FY2 sims).
+- content/en/KE1/ke1-5/inquiry.json, intros of experiments B and C — "at at least four different times" repeats "at". Fix: "record ... at four or more different times".
 
 ## Checked
-- English reads naturally in lesson.md, inquiry.json and exit-ticket.json; terms are consistent.
-- The translation teaches the same: predictions, experiments, feedback, worked-example stages, checks and safety text.
-- Figure labels and descriptions are in English in the captures viewed.
-- Contact sheets 1–4 and 6 (390 and 1280 px): no clipping seen; the only Finnish found is the example name.
-- The Finnish design was not re-judged.
+- Delta review of the previous full review plus the diff HEAD~1..HEAD; unchanged material was not re-judged.
+- Earlier Blocking fixed: example-names.json has the English name "Four substances and two cooling curves".
+- Earlier Polish fixed: the chapter title in `prior`; the simulation takes the decimal separator from the page strings (format.decimal "." in lang/en.json; checked in code, not in a capture).
+- Reworded experiment intros, bath instructions, magnet alt text (checked against the photo) and the melting-range sentence: clear, same teaching, no new problem.

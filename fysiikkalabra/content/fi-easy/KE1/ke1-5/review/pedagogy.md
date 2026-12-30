@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f93f88c064d54034
+CONTENT-HASH: 2ff68c85813e7539
 
 ## Blocking
 
 ## Polish
-- inquiry.json `koe1.prompt` — "Mittaa toiseen koeputkeen … Mittaa toiseen …" on S2-lukijalle epäselvä. Korjaus: "Mittaa yhteen koeputkeen $10\,\text{ml}$ tislattua vettä. Mittaa toiseen koeputkeen $10\,\text{ml}$ suolavettä, …".
-- inquiry.json `simulaatio.calc` — "sitä kylmemmässä se jäätyy". Korjaus: "sitä alemmassa lämpötilassa se jäätyy".
-- inquiry.json `simulaatio.model` — "Suola on liuoksessa ioneina; neliö on yksinkertaistus." Sanaa *ioni* ei selitetä. Korjaus: "Liuoksessa suola on ioneina (sähköisesti varattuina hiukkasina). Neliö on yksinkertaistus."
 
 ## Checked
-- lesson.md, inquiry.json: selkeät lauseet, vaikeat sanat selitetty ensimmäisellä kerralla, ohjeet selvät.
-- Tärkeät käsitteet (meta.json, 5 kpl) vastaavat tekstiä ja sanastoa.
-- Sama opetus: ennusteet, kokeet, palautteet, esimerkin vaiheet, tarkistukset ja turvallisuusohjeet.
-- Poistumislippu vastaa suomenkielistä.
-- Tutkimuksen ja testausvaiheen kuvakaappaukset (contact-4): ei leikkautumista.
-- Suomenkielistä rakennetta ei arvioitu uudelleen.
+- Delta review of the previous full review plus the diff HEAD~1..HEAD; unchanged material was not re-judged.
+- Earlier Polish fixed: koe1 instructions, "alemmassa lämpötilassa" throughout, the word ioni explained.
+- New wording (haude, liuetessaan, magnet alt text checked against the photo) stays easy Finnish and is correct.
+- Recheck of the later uncommitted diff of lesson.md only (heading, melting-range paragraph, summary bullet: "tietty sulamislämpötila ja tietty kiehumislämpötila"): clear, easy Finnish, correct, and consistent with inquiry.json:343, so the former Polish item there is dropped.

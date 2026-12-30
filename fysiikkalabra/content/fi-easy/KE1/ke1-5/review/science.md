@@ -1,22 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: f93f88c064d54034
+VERDICT: PASS
+CONTENT-HASH: 2ff68c85813e7539
 
 ## Blocking
-- content/fi-easy/KE1/ke1-5/inquiry.json:246 — **A**: "Tee haude (kylmä astia) dekantterilasiin". Haude ei ole astia vaan jään ja suolan kylmä seos, joka tehdään astiaan. Selitys on työohjeen avainsanassa, ja turvaohje nojaa siihen ("Älä koske hauteeseen paljain käsin", "Kaada haude … viemäriin"): lukija voi ymmärtää, että vain astiaan ei saa koskea. Suomenkielisessä tekstissä virhettä ei ole. — "Tee haude (kylmä seos, jossa näytteet jäähtyvät) dekantterilasiin: …"
-- content/fi-easy/KE1/ke1-5/inquiry.json:103 — **A**: sama virhe simulaation oletuksissa: "Näyte on hauteessa eli astiassa, jonka lämpötila on −20 °C". — "Näyte on hauteessa eli kylmässä seoksessa, jonka lämpötila on …" (lämpötila LaTeXina kuten nyt).
+Ei löydöksiä.
 
 ## Polish
-- content/fi-easy/KE1/ke1-5/lesson.md:170 — alt-teksti "Magneetti on lasimaljan alla": kuvassa magneetti on ylemmän maljan päällä ja rauta maljan alapinnassa. — "Magneetti on ylemmän lasimaljan päällä. Rautahiutaleet ovat kasana maljan alla. Keltainen rikki jää alempaan maljaan."
-- content/fi-easy/KE1/ke1-5/inquiry.json:312 — "liuetessaan (sekoittuessaan nesteeseen)": myös savi sekoittuu veteen liukenematta. — "(sekoittuessaan nesteeseen niin, ettei ainetta enää näe)", kuten lesson.md:ssä.
-- content/fi-easy/KE1/ke1-5/inquiry.json:49 ja muut kohdat — "kylmemmässä lämpötilassa": lämpötila on alempi, ei kylmempi; lesson.md käyttää sanaa "alemmassa". — "alemmassa lämpötilassa".
+Ei löydöksiä.
 
 ## Checked
-- Koe 1 verrattu suomeen lause lauseelta: jää : suola noin 3 : 1 massana, 10 ml + 10 ml, 3 g / 100 g vettä, 30 s, lopetus jäähileisenä. Samat määrät ja järjestys.
-- Koe 1, turvallisuus: käsineet, suojalasit, digitaalimittari, lasinsirut, paleltuman ensiapu, viemäri ja sirujen poikkeus ovat kaikki mukana. Vain hauteen selitys on väärin.
-- Koe 2 ja pohdintatehtävä: sama merkitys, "ei maisteta" säilyy.
-- L3-01 (ei paketissa, luettu vain turvallisuuden osalta): vastaa suomea.
-- Muut sulkuselitykset (järjestysluku, hila, sidos, väkevöityy, alijäähtyä, epäpuhtaus) ovat koulutasolla oikein.
-- inquiry.json: rakenne ja kaikki luvut samat kuin suomessa; oikeat vaihtoehdot ennallaan.
-- Laskettu itse: 3 g → −1,9 °C, 6 g → −3,8 °C (100 g vettä); siirtotehtävä 27 °C.
-- Kuvien nimiöt ja simulaation tekstit samat kuin suomessa.
-- Turvatekstit vaativat opettajan hyväksynnän, myös korjattu sanamuoto.
+- Tämä oli deltakatselmointi: pohjana oman roolin edellinen täysi katselmointi (hash f93f88c064d54034) ja muutokset HEAD~1..HEAD. Muuttumatonta tekstiä ei luettu uudelleen kokonaan.
+- Uusintatarkistus (vain lesson.md:n kolmen rivin diff): deltan Blocking-löydös "aina samassa lämpötilassa" on korjattu riveillä 319, 321 ja 471; sulamis- ja kiehumislämpötila ovat nyt erikseen, ja paine-ehto on riveillä 321 ja 471.
+- Edelliset Blocking-löydökset korjattu: haude on "kylmä seos" (inquiry.json:103 ja 246).
+- Edelliset Polish-löydökset korjattu: magneetin alt-teksti (lesson.md:170), liukenemisen selitys (inquiry.json:312), "alemmassa lämpötilassa".
+- Koe 1 verrattu suomeen kokonaan: jää : suola noin 3 : 1 massana, 10 ml + 10 ml, 3 g / 100 g vettä, 30 s, lopetus jäähileisenä. "Ensimmäiseen" ja "toiseen koeputkeen": merkitys sama.
+- Koe 1, turvallisuus: −20 °C, käsineet, ei paljain käsin, suojalasit, digitaalimittari, sirut, paleltuman ensiapu ja viemäri vastaavat suomea.
+- Simulaation oletukset (inquiry.json:103): suola ioneina, neliö yksinkertaistus; oikein.
+- sim.js:59–60: desimaalipilkku säilyy selkosuomessa; malli ja luvut ennallaan (koodi luettu, ei ajettu selaimessa).
+- Turvatekstit vaativat opettajan hyväksynnän, myös korjattu hauteen selitys; tämä PASS ei ole se.
