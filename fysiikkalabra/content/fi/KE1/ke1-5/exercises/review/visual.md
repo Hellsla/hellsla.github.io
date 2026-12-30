@@ -1,21 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: de59a659e98c771d
+VERDICT: PASS
+CONTENT-HASH: e14580952609e120
 
 ## Blocking
-- [Critical] ke1-5-L2-01 figure (fig-10-390) — the answer 31 °C cannot be read: ticks are 10 °C apart and the plateau lies just above 30. Reading 30 falls outside the 3 % tolerance — essential information is unreadable — use finer ticks that show 31 (e.g. labels every 5 °C, gridlines every 1 °C), or move the plateau onto a labelled gridline and update answer and solution.
-- [Major] ke1-5-L1-04 feedback, unclear Finnish:
-  - "Alkuaineen lajeja ei lasketa erikseen: laske erilaiset hiukkaset ja molekyylit." → "Älä laske alkuaineita vaan aineita: kuinka monta erilaista hiukkas- tai molekyylityyppiä näet?"
-  - "Tarkista, ovatko yksittäiset hiukkaset, parit ja kahdenlaisten hiukkasten molekyylit kaikki samaa ainetta." → "Vertaa yksittäisiä hiukkasia, pareja ja kahdesta erilaisesta hiukkasesta koostuvia molekyylejä. Mitkä niistä ovat eri aineita?"
-- [Major] ke1-5-L2-02 Periaate — "Epäpuhtaudet yleensä laskevat ja leventävät sulamisväliä." is clumsy → "Epäpuhtaudet yleensä laskevat sulamislämpötilaa ja leventävät sulamisväliä."
-- [Major] ke1-5-L3-05 (5-20) — "14 karaatin", "24 karaattia" are plain text beside LaTeX "24" and "14" in the same sentence — the house rule requires quantities in LaTeX — write "$14$ karaatin", "$24$ karaattia".
 
 ## Polish
-- [Minor] L1-07 — solution says "suurennoksessa", task "suurennus" — use "suurennuksessa".
-- [Minor] L3-02 figure — 105 °C, quoted in the solution, cannot be read between the ticks — add a guide line.
-- [Minor] for science: L3-02 model answer "lähellä astian kuumaa pohjaa eikä nesteessä" — a probe near the bottom is still in the liquid; "eikä keskellä nestettä".
+- [Minor] L2-01 solution — "korkeus lukuakselilla" → "korkeus lämpötila-akselilla".
+- [Minor] L2-06 solution — "Hetken $2{,}0\,\text{min}$ jälkeen" reads awkwardly → "Ajankohdan $2{,}0\,\text{min}$ jälkeen".
 
 ## Checked
-- contact-2…6; fig-8…11-390; open-exercises-1280-1/2; open-exercises-L2-1280-1…3 (these show level 3).
+- Round-1 findings all verified fixed: L2-01 graph has 1 °C gridlines and 5 °C labels, so 31 °C is readable; L1-04 feedback; L2-02 Periaate; L3-05 LaTeX numbers; L1-07 "suurennuksessa"; L3-02 guide lines and probe wording.
+- contact-2…6; fig-10-390; open-exercises-L2-1280-1 (level 3).
+- All 13 core solutions (levels 1 and 2) opened at 390 px: own rendering to the scratchpad, as the packet captures omit the core card. No clipping or broken maths.
+- L2-07 table and new solution chain.
 
 ## Scores
-illustrations 3 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

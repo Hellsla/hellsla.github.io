@@ -1,17 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: de59a659e98c771d
+VERDICT: PASS
+CONTENT-HASH: e14580952609e120
 
 ## Blocking
-- exercises/solutions.md:71 (ke1-5-L2-05) — "kaksi vetyatomin molekyyliä ja kaksi happiatomin molekyyliä" contradicts the figure, which has six hydrogen pairs and four oxygen pairs. A student counting them cannot follow the solution. — "Piirroksessa on erikseen kaksiatomisia vetymolekyylejä ja happimolekyylejä, siis kahden alkuaineen seos."
+- None.
 
 ## Polish
-- exercises.json:127 (L1-04, option 4) — "Alkuaineen lajeja ei lasketa erikseen" is unintelligible. — "Samanlaiset hiukkaset tai molekyylit ovat samaa ainetta. Kuvassa on kolmea erilaista lajia: tarkista laskusi."
-- exercises.json:374 and :499 (L2-04, L2-07) — Both are one-step "is this labelled drink pure?" questions, repeat each other and a theory sentence, and are perus rather than soveltava. — Turn one into a data or two-step task (e.g. evaporation residue masses of two waters).
-- exercises/solutions.md:87 (L3-01) — Only freezing is accepted, although evaporating a sample is a valid, simpler test taught in the lesson. — Add it as an accepted method, with its limit.
+- exercises.json (ke1-5-L2-04): still a one-step perus-type question, labelled soveltava. A second step (e.g. why the drink looking uniform does not settle it) would raise it.
 
 ## Checked
-- Level 1 covers classification, particle models and mixture types; figures are needed and legible and do not give the answer away.
-- L2-01, L2-02, L2-06: data and graph reading is real; feedback names the error.
-- L3 tasks demand reasoning; solutions L3-02 to L3-05 can be followed.
-- None copies the worked example outright.
-- Phone and 1280 px captures: tables and graphs unclipped.
+- Round 1 blocking fixed: L2-05 solution now matches the figure.
+- L2-07 is now a real data task: compare residue per litre, then judge purity; distractors target comparing raw masses and "small residue means pure"; table shows decimal commas.
+- L1-04 feedback is clear and repairs the element/substance confusion.
+- L3-01 accepts evaporation with its limit.
+- L2-01 graph has 1 degree gridlines, so 31 degrees is readable.
+- L3-02 solution reads the graph values as approximate.
