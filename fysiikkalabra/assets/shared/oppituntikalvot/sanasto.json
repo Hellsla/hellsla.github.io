@@ -1016,5 +1016,7 @@
   "confinement-time": {"en": "energy confinement time", "fi": "energian koossapitoaika"},
   "triple-product": {"en": "triple product", "fi": "kolmitulo"},
   "ignition": {"en": "ignition", "fi": "syttyminen"},
-  "stationary-state": {"en": "stationary state", "fi": "stationaarinen tila", "match": "stationary states?"}
+  "stationary-state": {"en": "stationary state", "fi": "stationaarinen tila", "match": "stationary states?"},
+  "energy-barrier": {"en": "energy barrier", "fi": "energiavalli", "match": "energy barriers?"},
+  "de-broglie-wavelength": {"en": "de Broglie wavelength", "fi": "de Broglien aallonpituus"}
 }
