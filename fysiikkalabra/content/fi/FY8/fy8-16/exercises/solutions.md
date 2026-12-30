@@ -180,7 +180,7 @@ $$
 
 **Vastaus:** $1{,}3\,\text{eV}$, kaksi merkitsevää numeroa kuten venymiskertoimessa $1100$.
 
-**Järkevyys:** Aallonpituus $964\,\text{nm}$ on lähi-infrapunaa, hieman näkyvän valon rajan $1{,}7\,\text{eV}$ alapuolella. Tyypillinen fotoni oli siis paljon heikompi kuin vedyn ionisoimiseen tarvittava $13{,}6\,\text{eV}$. Fotoneja on kuitenkin valtavasti enemmän kuin atomeja, joten atomit pysyivät ionisoituina niin kauan, kuin harvinaisia yli $13{,}6\,\text{eV}$:n fotoneja riitti.
+**Järkevyys:** Aallonpituus $964\,\text{nm}$ on lähi-infrapunaa, hieman näkyvän valon rajan $1{,}7\,\text{eV}$ alapuolella. Tyypillinen fotoni oli siis paljon heikompi kuin vedyn ionisoimiseen tarvittava $13{,}6\,\text{eV}$. Fotoneja on kuitenkin valtavasti enemmän kuin atomeja, joten atomit pysyivät ionisoituina niin kauan kuin harvinaisia yli $13{,}6\,\text{eV}$:n fotoneja riitti.
 
 Kun lämpötila laski noin $3000\,\text{K}$:iin, niitä oli liian vähän, elektronit sitoutuivat atomeihin ja valo pääsi kulkemaan vapaasti.
 
