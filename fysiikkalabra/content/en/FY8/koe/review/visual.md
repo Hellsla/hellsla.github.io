@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f7d92821c3705d6a
+CONTENT-HASH: 234c0e44f2954379
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md: "thicker than the value calculated with the model" compares shield with value; write "thicker than the thickness calculated with the model".
+(none)
 
 ## Checked
-batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.
+batch delta review: judged from text only (git diff; no captures opened); "thickness"/"paksuus" wording and typography; earlier Polish resolved.

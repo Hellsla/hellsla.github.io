@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f7d92821c3705d6a
+CONTENT-HASH: 234c0e44f2954379
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: f7d92821c3705d6a
 - none
 
 ## Checked
-batch delta review: shield-thickness sentence clear and consistent.
+batch delta review: "thickness calculated with the model" is clear and consistent.

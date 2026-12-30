@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4c6ff5eb2bfaa20b
+CONTENT-HASH: d1f8258e46f9569f
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 4c6ff5eb2bfaa20b
 - none
 
 ## Checked
-batch delta review: shield-thickness sentence clear and consistent.
+batch delta review: "mallilla laskettu paksuus" is clear and consistent.

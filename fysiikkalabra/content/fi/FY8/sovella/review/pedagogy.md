@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c4776614aca5016f
+CONTENT-HASH: 0e778dbfd0efe8e3
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: c4776614aca5016f
 - none
 
 ## Checked
-batch delta review: solutions and criteria wording clear, consistent and answering.
+batch delta review: counting-time condition in s3 d criterion matches the model answer; clear.

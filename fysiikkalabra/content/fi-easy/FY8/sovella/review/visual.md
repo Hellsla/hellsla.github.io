@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1b8e5761caaf519b
+CONTENT-HASH: c4c839965f959efa
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 1b8e5761caaf519b
 (none)
 
 ## Checked
-batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography.
+batch delta review: judged from text only (git diff; no captures opened); added counting-time condition: language and typography.
