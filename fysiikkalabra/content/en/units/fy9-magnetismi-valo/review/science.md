@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f3426ec47e0c51de
+CONTENT-HASH: c919d854de2a85c9
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+- unit.md, derivation of the transmission loss, step 1 (row 642 corrected only in fi and fi-easy): 'The power consumed in a conductor is P = UI'. P is the transmitted power. Proposal: 'The transmitted power is $P = UI$, so'.
 
 ## Checked
-- Rajakulmakuva katsottu: merkintä α₁ > α_r on nyt tiheämmässä aineessa toisen säteen tulokulman kaaren alla, eli se kuuluu oikeaan kulmaan. Ennen se oli aineen n₂ puolella. Säteet, kulmat ja kokonaisheijastuminen ennallaan ja oikein.
-- Muuntajan vihje: jännitteiden suhde on kierroslukujen suhde, U₂/U₁ = N₂/N₁; sanamuoto ja kaava sopivat yhteen.
-- Muuttuneet kohdat vastaavat suomenkielistä lähdettä: samat luvut, tunnukset ja väitteet.
+- Rows 651, 666, 688: flux zero at 0.25 s with constant slope, so 0.30 A is unchanged; B = 0.195 T with 4.6 cm (+9 %); mean of sin² = 0.5.

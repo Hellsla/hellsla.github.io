@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8c41d8dc13bd2a13
+CONTENT-HASH: 67e673d9c45f16d7
 
-Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- p-9: 250 eV = 4,005 · 10⁻¹⁷ J, palautteen luku oikein; ”jouleiksi” ja ”jouleina” oikein.
-- p-13 (fi): C on verrannollinen lukuun 1/d, oikein.
-- p-21: eriste täyttää koko välin; Q = 3,0 · ε₀ · 0,040 m² / 0,50 mm · 12 V = 25,5 nC vastaa vastausta. Sama fi ja fi-easy; en oli jo oikein.
+- Rows 594, 595: 27.5 kWh / 18 kWh per 100 km = 153 km, longer than an ordinary weekday's driving.
+- All changed sentences of the bank read old against new in the changed languages.

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f447a3631a533eec
+CONTENT-HASH: 83d618013e958b03
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-Ei ole.
+- sovella s8 a: ”yli kymmenkertaisen energian jään lämmittämiseen verrattuna”. Ehdotus: ”Jään sulattaminen vaatii yli kymmenen kertaa niin paljon energiaa (50,1 kJ) kuin jään lämmittäminen (3,78 kJ).”
 
 ## Checked
-- unit.md: $T = \theta + 273{,}15\,\text{K}$ ja sen ympärillä oleva teksti ($T$ kelvineinä, $\theta$ celsiusasteina); docs/fy9/kaavanimet.tsv:n rivi vastaa.
+- 15 changed fi-easy rows in the list read.
+- Criteria, lt-3 option, s5, s7, s8, s10 rows read for clarity and short sentences.

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: dc0b3102ef6a4144
+CONTENT-HASH: d668af9cfc58ee58
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-- s4 a: 2.0 MWh : 1.2 MW = 1.7 h; the new sentence (production must match consumption at every moment) agrees with the principle line and the second criterion.
+- Row 339: a temperature difference is the same in kelvins and degrees Celsius; the described mistake (adding 273 to it) is a real one.
+- All changed Finnish sentences read old against new. Reworded Sovella questions, hints and criteria against their solutions (s4, s8 read in source): no change in the physics.

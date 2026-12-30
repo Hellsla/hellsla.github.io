@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7ea1aeb8384eccee
+CONTENT-HASH: 8e3ef5aa2e4ff63d
 
-Delta review 2026-12-24 against #2039 (8255b78357): the thickness symbol in the exponent of the concrete wall task (fi, en, fi-easy); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- p-13 ratkaisu/3 (486 nm): fi now says 'syaani viiva', but en still says 'the blue line' and fi-easy 'sininen viiva'. Proposal: en 'the cyan line of the hydrogen spectrum', fi-easy 'Se on vetyspektrin syaani (sinivihreä) viiva.'
 
 ## Checked
-- Shield task: the exponent is now d/d₁⸝₂ with d the wall thickness, as in the unit and beside d₁⸝₂. 80 µSv/h · (1/2)^(15/5.0) = 10 µSv/h. d is not defined in words, but the next sentence computes d/d₁⸝₂ = 15 cm / 5.0 cm, so it cannot be misread. No x is left in the task.
-- Same change in all three languages.
+- Changed photon, level and decay sentences checked; 2.55 eV = 486 nm is cyan, so the new Finnish colour name is right.
+- All changed sentences of the bank read old against new in the changed languages.

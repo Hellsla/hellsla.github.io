@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: be1f17ccfd07b7c8
+CONTENT-HASH: dba2153f36bdf4f2
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-Ei ole.
+- sovella s2 d: ”≈ 43-kertaisella korkeudella napojen yli kiertävään satelliittiin verrattuna” on selkosuomeksi raskas. Ehdotus: ”Se on noin 43 kertaa niin korkealla kuin satelliitti, joka kiertää napojen yli.”
 
 ## Checked
-- sovella/tasks.json: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) yhdessä pisteytysrivissä; muu rivi ennallaan.
+- 36 changed fi-easy rows in the list read.
+- Vetokoukku rows of s1, s2 hint and criteria of tarkistus-3 read.

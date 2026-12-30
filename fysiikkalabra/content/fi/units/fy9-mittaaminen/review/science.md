@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1296acb8471b3e11
+CONTENT-HASH: 502c923bc094c5c0
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei huomautettavaa.
+None.
 
 ## Polish
-- `kalvot.json` rivi 95: vanha kirjoitusasu ”yksiköineen” jäi kalvoihin.
+None.
 
 ## Checked
-- Kaikki muutokset (`inquiry.json`, `sovella/solutions.md`, `sovella/tasks.json`) ovat yksikköineen-sanan kirjoitusasuja; kulmakertoimen ja vakiotermin merkitys, kaava m = ρV + m₀ ja yksikötön kulmakerroin (g/g) pitävät yhä yhtä tekstin kanssa.
+- Rows 8, 13, 25: (0.948 + 0.892)/2 = 0.920 exactly; area as the sum of products with the interval, right.
+- All changed Finnish sentences read old against new. Reworded graph, uncertainty and fit sentences: meaning unchanged, criteria of s9 read against the task.

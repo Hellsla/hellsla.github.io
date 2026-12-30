@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 440e89cd78fed6cb
+CONTENT-HASH: 5937c01281dc52a8
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-Ei ole.
+None.
 
 ## Checked
-- unit.md: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) taulukoissa, kuvan "steps" teksteissä ja aria-labelissa sekä pisteytyskohdassa; inquiry.json: sama kohdissa learn, pisteytysohje ja palaute, merkitys ei muutu.
-- Lisätty pyöristyslause (summa $102\,\%$): aria-labelin osuudet 3+6+15+16+17+14+15+16 = 102, vastaa kuvaa.
-- Kuvan "steps" levennetyt tekstilaatikot vain lähteestä; renderöinti kuuluu visuaaliselle katselmoinnille.
+- 18 changed fi-easy rows in the list read.
+- Criteria, testi-12 title, tehtävätyypit and teacher rows read; language stays simple.

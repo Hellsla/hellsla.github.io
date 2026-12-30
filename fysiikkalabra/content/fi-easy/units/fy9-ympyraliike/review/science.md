@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: be1f17ccfd07b7c8
+CONTENT-HASH: dba2153f36bdf4f2
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei huomautettavaa.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- Yksi arviointikriteerin sana (yksikköineen). Kriteeri pyytää yhä kierrosajan T ja suureen 1/T² arvot yksikköineen (s ja 1/s²), pisteet ennallaan.
+- Rows 225, 240: the hitch exerts the force on the drawbar in every changed task, hint, criterion and solution line; 0.50 g = 4.9 m/s² reached at 19 m/s on the 75 m bend.
+- All changed easy-Finnish sentences read old against new. No statement became false and no condition was lost.

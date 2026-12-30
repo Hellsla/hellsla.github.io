@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 91ebe7d3dff74f73
+CONTENT-HASH: f65dda39e429724e
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-p-28: (2.0 + 7.0)/2·5.0 = 22.5 m; the band 21.94–23.06 accepts 23; the errors 35 and 5.0 stay out.
+- Changed questions, options and feedback on uncertainty and graphs: one correct option remains, meaning unchanged.
+- All changed sentences of the bank read old against new in the changed languages.

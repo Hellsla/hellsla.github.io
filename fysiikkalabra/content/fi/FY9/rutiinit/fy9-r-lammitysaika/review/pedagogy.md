@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fb61e6afc676d2fe
+CONTENT-HASH: 067bc0b9fd511cf7
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- la-dt: järkevyys ”alle 100 K” on heikko tarkistus; vertaa keittämiseen (noin 80 K).
-- Sijoitus on ilman yksiköitä (sääntö 7).
+None.
 
 ## Checked
-- Ei aiempia Blocking-kohtia; la-t:n järkevyys kattaa nyt koko aika-alueen.
-- Palautteet kohdistuvat kilo-, sekunti- ja massavirheisiin, vastausta ei anneta.
-- Kuva ei paljasta tulosta; kolme kieltä yhtäpitävät.
+- 2 changed template rows read.
+- unit and 100 K sanity rows read.

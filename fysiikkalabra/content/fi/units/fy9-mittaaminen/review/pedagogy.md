@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1296acb8471b3e11
+CONTENT-HASH: 502c923bc094c5c0
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-- kalvot.json rivi 95: "**Kulmakerroin** suoralta, yksiköineen." jäi korjaamatta; -> "yksikköineen". UUSI
+None.
 
 ## Checked
-- "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) inquiry.json:ssa (tavoite ja tehtäväteksti) sekä sovella/tasks.json- ja solutions.md-tiedostoissa; tehtävät ja pisteytys eivät muutu muuten.
+- 43 changed fi rows in the list read.
+- Criteria koevastaus and tarkista-3 tickable; s9 hints and s10 area hint keep the same demand; s8 curvature explanation clear.

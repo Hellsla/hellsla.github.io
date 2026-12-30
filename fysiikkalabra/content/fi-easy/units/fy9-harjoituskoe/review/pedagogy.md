@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b4bc8b219b394910
+CONTENT-HASH: 3fcc34130202a75f
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-- (aiemmin avoin) content/fi-easy/units/fy9-harjoituskoe/inquiry.json (Osa I:n aloitusteksti) ja teacher.md (rivit 3, 19, 20, 21, 31): pisteyksikkö on yhä muodossa `$2$ p`, `$20$ p` jne., kun unit.md:ssä se on `$2\,\text{p}$`.
-- (aiemmin avoin) content/fi-easy/units/fy9-harjoituskoe/figures.json, voimakuvion tekstivastine: vasemman kuvion nopeusnuolta v ei mainita, vaikka oikean sanotaan olevan "pidempi"; myös F_v < G ja F_v = G puuttuvat.
+- sovella/solutions.md s10 kuvan aria-label: ”värähdysjakson neliö”, kun sama ratkaisu ja fi käyttävät ”jaksonajan neliö”. Ehdotus: ”jaksonajan neliö”.
 
 ## Checked
-- unit.md: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) Osien II ja III ohjeessa ja Osan I pisteytyksessä (B 869:n kohta "vastaus yksikköineen" on johdonmukainen).
+- 19 changed fi-easy rows in the list read.
+- Figure description, braking wording, gamma-energy rows, part texts and teacher rows read as easy Finnish.

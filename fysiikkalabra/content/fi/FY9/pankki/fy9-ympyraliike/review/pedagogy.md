@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 9843235ae7066c73
+CONTENT-HASH: 1073ad7a08e7a924
 
-Delta review of the changes on claude/fy9-vastausrajat against origin/main (d92d32ba7), bank fy9-ympyraliike (all three languages): the rounding in p-21's reasonableness sentence (13 to 12,5 degrees). The rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,5 @@ None.
 None.
 
 ## Checked
-- p-21: the sentence now agrees with the substitution line and the answer field in fi, en and fi-easy.
+- 31 changed bank rows (all languages) read; choices, keys and values unchanged per brief.
+- p-9, p-16, p-19, p-26, p-27 questions and feedbacks read; each still addresses its option.
