@@ -65,6 +65,10 @@ def lost(a, b, s2=False):
     return bool(fa - fb) if s2 else fa != fb
 
 
+# an experiment's one-word name or option (121.9): words spelled alike in Finnish and in a translation
+ALIKE = {"beta", "gamma", "helium", "helium-4", "neon", "argon", "krypton", "xenon", "radon", "magnesium", "radio", "data"}
+ONE_WORD = re.compile(r"[a-zäöå]{3,}(?:-\d+)?")
+
 S2 = False   # set by check_lesson for an S2 language
 
 
@@ -79,6 +83,7 @@ def same_data(a, b, path, errs, key=None, parent=None):
         for i, (x, y) in enumerate(zip(a, b)): same_data(x, y, f"{path}[{i}]", errs, key, parent)
     elif is_text(key, a, parent):
         if lost(a, b, S2): errs.append(f"{path}: formulas differ from Finnish: {formula_diff(a, b)}")
+        if parent in ("names", "values") and not S2 and a == b and ONE_WORD.fullmatch(a) and a not in ALIKE: errs.append(f"{path}: {b!r} is left in Finnish")
     elif a != b: errs.append(f"{path}: {b!r} differs from Finnish {a!r} (only texts are translated)")
 
 

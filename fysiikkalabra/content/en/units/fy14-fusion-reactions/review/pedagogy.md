@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9f13828f6cdd5142
+CONTENT-HASH: e5bcb0a30d90b3cb
 
 ## Blocking
 None.
@@ -13,4 +13,4 @@ None.
 - (carried over) Theory sections are about 1040 words (guide: about 500), in a lesson that is already very full.
 
 ## Checked
-Delta review of commit 17749dc609, not a full review. Read check-1 with all options and feedback: exactly one option is right ("momenta of equal size, neutron lighter" is more precise than before), and the feedback fits. Read the coal-equivalent solution (answer now matches the data; old item closed). Looked at the barrier figure at 390 px: "strong force" now points into the well and "tunnelling" and "fast nucleus" are clear of the curve (old item closed).
+Delta review only: the Sun's core temperature, now $15.7$ million kelvin in the opening text and in one option feedback of inquiry.json, and $1.57 \cdot 10^{7}\ \text{K}$ in the "how hot" row of the laboratory table. The unit now gives one value throughout; "ten times hotter" still holds as a round comparison, and nothing is disclosed before the student acts. The rest was not re-reviewed.

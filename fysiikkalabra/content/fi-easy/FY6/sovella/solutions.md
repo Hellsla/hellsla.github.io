@@ -196,13 +196,29 @@ Lamppujen jännite on $R_\text{r} I = 2{,}0\,\Omega \cdot 4{,}3\,\text{A} \appro
 
 ### a)
 **Annettu:** potentiaaliero $U = 60\,\text{kV} = 6{,}0 \cdot 10^{4}\,\text{V}$, etäisyys $d = 20\,\text{cm}$, varaus $q = 6{,}0 \cdot 10^{-13}\,\text{C}$ ja massa $m = 4{,}0 \cdot 10^{-10}\,\text{kg}$
-**Kysytty:** pisaraan vaikuttava sähkövoima $F$, painon merkitys ja kipinöinnin mahdollisuus
-**Periaate:** Levyjen välissä on homogeeninen sähkökenttä. Sen voimakkuus on potentiaaliero jaettuna etäisyydellä. Positiivisesti varautuneeseen pisaraan vaikuttaa kentän suuntainen voima. Pisara kulkee siis kohti pienempää potentiaalia eli maadoitettua työkappaletta. Painon merkitys arvioidaan vertaamalla painoa sähkövoimaan. Kipinöinti arvioidaan vertaamalla kentän voimakkuutta ilman läpilyöntilujuuteen.
+**Kysytty:** pisaran voimakuvio, sähkövoiman suuruus $F$, voimien merkitys ja se, kestääkö ilma kentän
+**Periaate:** Voimakuviossa pisaraan vaikuttavat sähkövoima $F = qE$ alaspäin ja paino $G = mg$ alaspäin. Ilmanvastus vaikuttaa liikkeen suuntaa vastaan eli ylöspäin.
+
+<svg data-fig="fy6-s3-forces" viewBox="0 0 300 296" role="img" aria-label="Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähkövoima F ja paljon lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin. Sen nuolen kärki koskettaa pisaraa alhaalta." style="max-width:100%;font-size:24px">
+  <circle cx="150" cy="60" r="55" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="122" y1="60" x2="122" y2="243" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M122,260 L114,242 L130,242 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="79.5" y="235.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="150" y1="60" x2="150" y2="128" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,145 L142,127 L158,127 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="159.5" y="122.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="194" y1="188" x2="194" y2="110" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M194,93 L202,111 L186,111 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="195.5" y="163.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{v}$</div></foreignObject>
+  <foreignObject x="0" y="272" width="300" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:18px">$\text{Nuolet eivät ole mittakaavassa.}$</div></foreignObject>
+</svg>
+
+Levyjen välissä on homogeeninen sähkökenttä. Sen voimakkuus on potentiaaliero jaettuna etäisyydellä.
 **Kaava:** $E = \dfrac{U}{d}$ ja $F = qE$
 **Muunnokset:** $20\,\text{cm} = 0{,}20\,\text{m}$ ja $60\,\text{kV} = 60 \cdot 1000\,\text{V} = 6{,}0 \cdot 10^{4}\,\text{V}$.
-**Sijoitus:** $E = \dfrac{6{,}0 \cdot 10^{4}\,\text{V}}{0{,}20\,\text{m}} = 3{,}0 \cdot 10^{5}\,\text{V/m}$ ja $F = 6{,}0 \cdot 10^{-13}\,\text{C} \cdot 3{,}0 \cdot 10^{5}\,\text{V/m} = 1{,}8 \cdot 10^{-7}\,\text{N}$
+**Sijoitus:** $E = U : d = 60\,\text{kV} : 0{,}20\,\text{m} = 3{,}0 \cdot 10^{5}\,\text{V/m}$ ja $F = qE = 6{,}0 \cdot 10^{-13}\,\text{C} \cdot 3{,}0 \cdot 10^{5}\,\text{V/m} = 1{,}8 \cdot 10^{-7}\,\text{N}$
 **Vastaus:** $F \approx 1{,}8 \cdot 10^{-7}\,\text{N}$ kentän suuntaan kohti työkappaletta. Vastauksessa on kaksi merkitsevää numeroa, kuten lähtötiedoissa.
-**Järkevyys:** Pisaran paino on $mg = 4{,}0 \cdot 10^{-10}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}9 \cdot 10^{-9}\,\text{N}$, eli vain noin $2\,\%$ sähkövoimasta. Painon voi siis jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla. Se kuitenkin kasvaa, kun nopeus kasvaa, ja voi tulla merkittäväksi (c-kohta). Kentän voimakkuus $$3{,}0 \cdot 10^{5}\,\text{V/m} = 0{,}30\,\text{MV/m}$$ on noin kymmenesosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$. Kipinöintiä ei siis synny.
+**Järkevyys:** Paino on noin $3{,}9 \cdot 10^{-9}\,\text{N}$ eli noin $2\,\%$ sähkövoimasta. Sen voi siis jättää pois. Ilmanvastus on lähdössä nolla. Se kuitenkin kasvaa, kun nopeus kasvaa, ja on lopulta merkittävä. Kenttä $0{,}30\,\text{MV/m}$ on noin kymmenesosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, joten ilma kestää sen.
 
 ### b)
 **Annettu:** $q = 6{,}0 \cdot 10^{-13}\,\text{C}$, $U = 6{,}0 \cdot 10^{4}\,\text{V}$, $m = 4{,}0 \cdot 10^{-10}\,\text{kg}$ ja pisara lähtee levosta

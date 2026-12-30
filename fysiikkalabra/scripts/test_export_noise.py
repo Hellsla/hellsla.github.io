@@ -63,6 +63,7 @@ def exp3():
 def with_exp3(mut=None):
     d = copy.deepcopy(good); a = exp3()
     if mut: mut(a)
+    d["activities"] = [x for x in d["activities"] if x["id"] != "exp-3"]   # the lesson has its own exp-3 now; the test's one takes its place
     i = next(i for i, x in enumerate(d["activities"]) if x["id"] == "exp-2")
     d["activities"].insert(i + 1, a)
     return d

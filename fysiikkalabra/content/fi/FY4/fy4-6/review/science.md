@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 01823697171af99c
+CONTENT-HASH: 3e99f10a1f2d50f2
 
 ## Blocking
+- none
 
 ## Polish
+- koe-oikea, model table: the heading "tulos $F$ (N)" is less exact than step 4, which asks for the mean of three readings (1,17 and 2,33 are means). "keskiarvo $F$ (N)" would match it and the English version.
 
 ## Checked
-- `aineisto`, earlier Blocking finding: the "Voimakuvio" step now names the object as the block and the weights on it taken as one body, which is the object the four drawn forces belong to. Resolved.
-- Table header now defines m as the block and the weights together; it agrees with N = mg in the hints, the solution and the diagram.
-- Diagram spec: m = 1,00 kg gives G = N = 9,81 N; F = F_μ = 3,5 N as in the table; horizontal and vertical sums are zero, as constant velocity requires; friction opposes the sliding on the table; no internal force between the weights and the block is drawn, correct for the combined body.
-- Equations F − μN = 0 and N − mg = 0 match the diagram, axes and signs.
-- Recomputed μ: 0,347, 0,357, 0,347, 0,352; mean 0,350, answer 0,35; the common-mistake value 3,4375 is the mean of F/m; load ratio 4 against reading ratio 4,06.
+batch delta review: the record prompt now asks for the readings and the coefficient for each situation, as step 6 and the criteria do. The row for the block with a weight on top (0.800 kg in total) agrees with step 6, where m includes the weights, and with "mass doubled". Recomputed: means 1.17 N, 1.17 N, 2.33 N; coefficients 0.297 in all three, rounded 0.30.

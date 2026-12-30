@@ -1,7 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: 81176b0f7b201021
+CONTENT-HASH: 89e5efbf3920b407
 
 ## Blocking
+None.
 
 ## Polish
 - inquiry.json:655 (`siirto`) — the task says only "yksinkertaistetussa mallissa"; that the magnet has one pole pair and that the flux varies as in a coil turning in a uniform field is first said in the solution — add "magneetissa on yksi napapari, ja vuo vaihtelee kuten tasaisessa kentässä pyörivässä käämissä" to the prompt.
@@ -10,13 +11,7 @@ CONTENT-HASH: 81176b0f7b201021
 - assets/sims/fy7/fy7-7/sim-spec.md — still says "sivujen induktiovirta" though the model has no load and no current (the student texts are right) — "induktiojännitteen suunta".
 
 ## Checked
-- All numbers of the worked example, both experiments, `siirto`, `tarkistus-2`, their mistakes and the mains values recomputed from the task data (numerical flux derivative, numerical rms): all agree with lesson-answers.py.
-- Changed simulation run in the browser at seven N, B, f settings: e₀, e(θ), Φ(θ) and T match my own formulas; a change of N, B or f starts a sweep from θ = 0.
-- Directions in the simulation and the derivation figure: v × B gives the drawn cross and dot; velocities agree with the rotation.
-- Φ(t), e(t) and coil positions in the figure agree with e = −N dΦ/dt; the power figure has mean ½P₀.
-- Conditions stated: uniform field, steady rotation, start position, one pole pair (pf for p pairs), sinusoidal rms, P = UI for a resistive load only.
-- Derivation from e = vBl: two sides, radius b/2, gives NBA · 2πf.
-- Each choice has exactly one correct option; distractor feedback is right.
-- Koe 1 varies only f and koe 2 only B; the measured keys exist in simState.
-- Wind figures are mutually consistent (19,8 TWh at 24 % gives 82,5 TWh consumption; capacity factor 27 %); the source itself was not opened.
-- Scope: inside FY7; no self-induction.
+- Delta review of 117.4: only the changed lines were judged, in context. The rest stands on the PASS of version 81176b0f7b201021.
+- New exit question recomputed from its text: 100 · 0.25 T · 0.020 m² · 2π · 12 Hz = 37.7 V, about 38 V; T = 83.3 ms; without 2π 6.0 V, as the answer says. All agree.
+- The conditions are stated: rotation axis perpendicular to the field, steady 12 revolutions per second. The formula is the lesson's own.
+- Numbers of the changed files compared across fi, en and fi-easy by script: no difference.

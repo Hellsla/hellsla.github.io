@@ -96,7 +96,7 @@
           "feedback": "The mass is the same, but the atoms are not equally heavy. That is why the numbers differ. Compare the readings for aluminium and iron in the simulation."
         },
         {
-          "text": "The size of the sample decides the number of atoms.",
+          "text": "The volume of the sample decides the number of atoms.",
           "feedback": "For the same mass, iron has a smaller volume than aluminium, but the number of atoms is decided by the mass divided by the mass of one atom, not by the volume."
         }
       ]

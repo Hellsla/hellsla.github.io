@@ -1,14 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 0cee27145aaca27c
+CONTENT-HASH: 2fa9ccbc6e4ac02b
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- batch delta review: own 390 px captures of the opened Käyttöohje/How to use, calculation box, Hint 1 and the edited Teoria paragraph; packet captures sim-390, fig-5-390, fig-row-1280. Changed sentences read naturally, KaTeX renders, nothing clipped, no overflow at 390 px.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+- batch delta review: koe-oikea wording only; docs/audits/2026-12-30-117-5-kokeet-fy3-fy4/fy3-14-puhelin-390.png (opened box); new record prompt reads naturally, maths renders, nothing clipped.

@@ -17,6 +17,11 @@ def lsq(x, y):
 PHI1 = [(0, 0.0), (2, 0.6), (4, 0.6), (5.5, 0.0)]          # s, mWb
 N1 = 200
 out["k1-d"] = {"e_first": N1 * 0.6e-3 / 2, "e_last": N1 * 0.6e-3 / 1.5, "no_dt": N1 * 0.6e-3, "no_N_mV": 0.6 / 1.5}
+out["k1-b"] = {"B_mT": mu0 * 500 / 0.250 * 1.20 * 1e3, "no_l_mT": mu0 * 500 * 1.20 * 1e3, "cm_uT": mu0 * 500 / 25.0 * 1.20 * 1e6,
+              "no_N_uT": mu0 / 0.250 * 1.20 * 1e6}
+_s = math.sin(math.radians(45.0)) / 1.333
+out["k1-h"] = {"sin": _s, "angle": math.degrees(math.asin(_s)), "divided_angle": 45.0 / 1.333,
+              "swapped": math.degrees(math.asin(1.333 * math.sin(math.radians(45.0))))}
 out["k1-g"] = {"loss_ratio": 1 / 10 ** 2}
 n_core, n_clad = 1.50, 1.44
 out["k1-i"] = {"crit": math.degrees(math.asin(n_clad / n_core))}

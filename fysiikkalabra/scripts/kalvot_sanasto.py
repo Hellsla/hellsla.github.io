@@ -6,7 +6,7 @@ mode and the translation (key T). The file is the choice of terms, never a copy 
 
 Every slide is listed (an empty list: no bar). A term is an id of assets/shared/oppituntikalvot/sanasto.json, in the order of
 the bar; a second value is the step it appears at: the name of a step on the slide ("g1"), or a block ("left2", "right1", the
-column's n:th block), whose own step it then shares. A term without a step is there from the start."""
+column's n:th block), whose own step it then shares, or a row of a list ("left1.3"), which then has that step alone. A term without a step is there from the start."""
 import json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -18,7 +18,7 @@ WORDS = i18n.ROOT / "assets/shared/oppituntikalvot/sanasto.json"
 MOST = 5                                    # the commission's section 6
 MARK = ("\x01", "\x02")                     # a term in a line of text: oppituntikalvot.md makes it <b class="key-term">
 MATHS = re.compile(r"(\$[^$]*\$)")
-BLOCK = re.compile(r"(left|right)(\d+)")
+BLOCK = re.compile(r"(left|right)(\d+)(?:\.(\d+))?")
 
 
 def of(folder):
@@ -64,7 +64,7 @@ def lines(slide):
             step = f if isinstance(f, str) else None
             for k in ("p", "h", "answer"):
                 if isinstance(b.get(k), parit.Pair): yield b[k], step
-            for x in b.get("list", []): yield x, step
+            for i, x in enumerate(b.get("list", []), 1): yield x, b.get("item_f", {}).get(i, step)
             for _, x in b.get("symbols", []): yield x, step
             for o in b.get("options", []):
                 if "text" in o: yield o["text"], step
@@ -127,11 +127,13 @@ def apply(deck, choice, words, pictured=frozenset()):
             seen |= said
             m = BLOCK.fullmatch(step or "")
             if m:
-                column, n = s.get(m[1], []), int(m[2])
-                if not 1 <= n <= len(column): raise ValueError(f"{where}: {tid}: no block {step}")
+                column, n, row = s.get(m[1], []), int(m[2]), int(m[3] or 0)
+                if not 1 <= n <= len(column) or (m[3] and not 1 <= row <= len(column[n - 1].get("list", []))): raise ValueError(f"{where}: {tid}: no block {step}")
                 f = column[n - 1].get("f", True)
                 if f is False: raise ValueError(f"{where}: {tid}: the block {step} shows at once")
-                if f is True: column[n - 1]["f"] = f = f"t-{step}"
+                if m[3]:                    # one row of a list; a list that is one group keeps its own step
+                    if f is True: f = column[n - 1].setdefault("item_f", {}).setdefault(row, f"t-{step}")
+                elif f is True: column[n - 1]["f"] = f = f"t-{step}"
                 step = f
             s["vocab"].append({"en": term["en"], "fi": term["fi"], "step": step, "rx": pattern(term)})
         for _, pair in parit.pairs_of({"slides": [s]}): pair.bar = True

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ade614c679f024a
+CONTENT-HASH: 369bce76b40bc4f6
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: 2ade614c679f024a
 (none)
 
 ## Checked
-- Delta only, own 390 px element captures of the fi preview, open solution: the changed Vastaus (difference of the wavelengths, 15,3 nm) with the boxed result wraps cleanly.
-- No KaTeX errors, page width 390 px. 1280 px and unchanged cards not opened.
+- Delta only: own 390 px element capture of the rebuilt preview, opened solution "Järkevyys" (comma removed before "kuin"): correct, wraps cleanly.
+- No KaTeX or page errors, page width 390 px; unchanged cards not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
