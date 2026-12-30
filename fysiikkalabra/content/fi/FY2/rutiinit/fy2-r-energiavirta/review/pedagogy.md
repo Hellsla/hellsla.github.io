@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bfea125a74c9e59b
+CONTENT-HASH: 1910cead47be9b0b
 
 ## Blocking
 None.
@@ -9,6 +9,4 @@ None.
 - The picture's grid lines are faint when scaled to phone width (carried over).
 
 ## Checked
-Round 1. Read the diff (situation texts in fi, en, fi-easy), the picture `rutiini-energiavirta.png`, the previous report, and from the template JSONs the name, the situations, questions, alt texts and solutions of the first variants in Finnish and the start of en and fi-easy; not the row table. No 360 px capture or page preview.
-
-The new Finnish sentence is correct and fluent. It defines $E_\text{o}$, $E_\text{a}$ and $E_\text{h}$ before the solution uses them, matches the labels in the picture and discloses no answer: the student still reads the thicknesses (8, 2 and 6 squares) from the grid. The three languages agree. The hash is the one given by the caller; `reviews.py hash` does not resolve a routine template id, so it was not recomputed.
+Delta. Read the diff file (en situation texts: word order of the repeated sentence) and grepped the sentence in the en template. "The picture shows the energy $E_\text{o}$ taken in by the motor, the useful energy $E_\text{a}$ and the losses $E_\text{h}$" now attaches the symbol to the energy, not the motor. Meaning, labels and what the student must read from the arrows are unchanged; no answer disclosed. No picture or page preview. Hash as given by the caller.

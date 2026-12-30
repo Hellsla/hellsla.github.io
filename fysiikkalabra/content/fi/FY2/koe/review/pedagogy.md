@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: cd607446c4a70fda
+CONTENT-HASH: ea641f2b223b2a88
 
-Delta over the previous PASS (be52dba1fe610217): in one solution (part b, charging time) the formula rearrangement is split from one inline line into a two-line aligned block.
+Delta over the previous PASS (cd607446c4a70fda): one sentence in the plausibility check of part b (charging time) now says the charging has time to finish during the night.
 
 ## Blocking
 None.
@@ -13,5 +13,5 @@ None.
 - solutions k2-b: 'Conversions' uses 0.88 h before 3.88 h has been calculated (older than this change).
 
 ## Checked
-- The same two equations, P = E/t then t = E/P, now on separate lines: easier to follow on a phone, same layout as part a. No task text, rubric or answer changed.
-- Read: the diff, the packet head, solutions.md around parts a-c, the previous report. Rest not rejudged, polish carried over; captures not opened.
+- The sentence names what finishes and when, so the plausibility conclusion is clearer and matches the computed 3.9 h. Good Finnish. No task text, rubric or answer changed.
+- Read: the diff and the previous report. Rest not rejudged, polish carried over; packets and captures not opened.
