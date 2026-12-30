@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 485159f27e3d2ff0
+CONTENT-HASH: 9223e70862eb9ec7
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:78 (L2-02), carried over — 6,1 is given to two figures without a reason although both accelerations have three (6,06).
+- `solutions.md`:95 ja 160: "kuudesosa(n) Maan painosta" on kirjaimellisesti Maan oma paino; ehdotus: "kuudesosa(n) siitä, mitä se on Maassa". Rivi 79 on jo korjattu.
 
 ## Checked
-- Delta review: only the principle of the unknown-body graph task changed. It now says that g from the graph gives the weight of the 12 kg body although that mass lies outside the graph; the old text called the mass the calculated quantity. Right.
-- Recomputed from the points: g = 50 N / 10 kg = 5,0 m/s², G = 60 N; agrees with the rest of the solution.
-- Extending the line is justified by G = mg with a constant g, which the principle states.
-- Hash the same at the start and the end.
+Delta: muuttuneet rivit; 3,71/9,81 ≈ 0,38, lisäkuorma 682 kg, 4,9 kg painaa 48 N; L1-06:ssa ja L1-09:ssä palaute ja oikea vaihtoehto ennallaan.

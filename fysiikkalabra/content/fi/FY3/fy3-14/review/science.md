@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0cee27145aaca27c
+CONTENT-HASH: b70f71dafe9594e5
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:413 (not in the diff) — melting does not reduce the heat the tea gives out; less of it is left to warm the liquid from 0 °C — say so.
+None.
 
 ## Checked
-batch delta review: the four changed sentences agree with solve() in sim.js and my own energy balance (the freezing water covers the missing warming only while it lasts, all-frozen case below 0 °C); 'kaiken jään' is the right boundary (26,57 °C); 'kirjattu' suits model values (5,9 g and 18,5 g, difference 12,6 g); no choice, number or figure changed; captures not opened; hash the same at the start and the end.
+Muuttuneet rivit, kalvot ja lista 14.22–14.42. Laskettu raja 26,6 °C, 40 °C:n vedellä 10,1 °C, jäljellä 62,4 g ja 24,7 g sekä kylmän jään lisäys 12,6 g; neljä lopputilaa rajatapauksineen oikein; kuvaajan 26,6 °C:n teksti on rajaviivan vieressä.

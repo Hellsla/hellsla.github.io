@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 47d68225ef076c85
+CONTENT-HASH: d6edbe122dd34960
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review: three wording changes (interaction, held force meter, bottle mass ignored) clear and consistent; figure captures legible.
+Selkosuomen vaihtotekstit, ennustepalaute, check-3:n otsikko ja kriteerit sekä figures.json; lauseet ovat lyhyitä ja selviä.

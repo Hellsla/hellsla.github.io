@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0b15d22c3af613dc
+CONTENT-HASH: 52c69e4c6546f5cc
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi-easy/FY3/fy3-6/exercises/solutions.md:230 | "ja se suurentaa sitä" | "ja se suurentaa tarvittavaa massaa" | Selkokielessä "se" ja "sitä" jäävät epäselviksi.
 
 ## Checked
-- L2-05: table, line end points, graph-reading values (25.7, 31.4), ΔT, slope, c = 4225 → 4200 and answer box agree.
-- The energy balance (29 749 J, about 1 %) and part b (water) still follow; the closing sentence explains the sign of the deviation.
-- The unit added to the numerator of the mixing-temperature substitution is consistent and easy to follow.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).
+Tehtävien sanamuutokset ja muuttuneet ratkaisurivit.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 37d507270ada11cd
+CONTENT-HASH: 76553bbc60f18289
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the piston stands still only in the picture; steam about 1700 times the water's volume; deposition defined rightly; equilibrium needs liquid left in the closed vessel; r ≈ Pt/Δm with losses making it too large. Recomputed 1130 s, 565 s and r/s = 6,8. All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
-- Hash the same at the start and the end.
+- Muuttuneet rivit: $r/s$ = 6,8, höyrystys 5,4-kertainen lämmitykseen nähden, höyry noin 1700-kertainen, 7,5-kertainen aika, kymmenesosa 264/2524; oikeat vaihtoehdot ennallaan.

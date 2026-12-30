@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4a61b8954d0f0fcc
+CONTENT-HASH: 2fed9bc4a3cf45ab
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/fi/FY3/fy3-8/exercises/solutions.md:104 | "pitenee ... vain millimetrin murto-osan" | "pitenee ... enintään noin millimetrin" | Alumiini pitenee metriä kohti 50 K:ssa 1,15 mm.
 
 ## Checked
-- Delta: "lämpötilan muutos on kolminkertainen" on täsmällisempi kuin "lämpötila nousee kolminkertaisesti" ja vastaa suhdetta 30 K : 10 K = 3 samassa ratkaisussa.
-- Judged from the packet diff and the surrounding solution; captures not opened.
+Tehtävätekstit, L2-11:n palautteet ja muuttuneet ratkaisut; palaute vastaa vaihtoehtoja.

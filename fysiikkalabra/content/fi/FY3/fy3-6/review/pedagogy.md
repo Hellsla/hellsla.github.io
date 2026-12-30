@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 103019b7498e0ce4
+CONTENT-HASH: f1a51d347cbecc3a
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: "Mallissa käy" feedback stays gated and repairs; the added model-assumption request matches criterion and model answer; figures and simulation legible.
+Ydinajatus (myös pysähdyskohdan asiayhteys), vaihtoteksti, ennusteet, pohdinta, siirto, check-kohdat, exit ticket ja kalvot.

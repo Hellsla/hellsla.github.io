@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4636a59a5302afef
+CONTENT-HASH: 6ebcc1fcea65059e
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: the added model/measurement request matches its criterion and model answer; figures legible.
+Lukutekstin, ennusteiden palautteiden, johtopäätöksen, kriteerien ja kalvojen muutokset.

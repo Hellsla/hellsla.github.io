@@ -1,16 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 4a61b8954d0f0fcc
+VERDICT: FAIL
+CONTENT-HASH: 2fed9bc4a3cf45ab
 
 ## Blocking
-None.
+- **A** solutions.md:264 (fy3-8-L3-04) – "Lämpötilan muutos asennuksesta talveen on … 8 °C − (−32 °C) = 40 K": muutos asennuksesta talveen on −40 K, ja luku opettaa, että jäähtyessä $\Delta T$ on negatiivinen (lesson.md:69). Vanha "Jäähtymisen" kertoi, että luku on suuruus. Ehdotus: "Lämpötila laskee asennuksesta talveen".
 
 ## Polish
-- solutions.md:391 (L2-11, not in the diff) — the solution uses the limit √10 ≈ 3,2, while the task text and the correct option's feedback use 3. Same result (4,8); use one limit.
-- solutions.md:258 (L2-07, not in the diff) — the check uses 10,4 m, just below the limit 10,42 m — use 10,42 m.
+- solutions.md:104 – alumiinilla samat luvut antavat 5,75 mm / 5 m = 1,15 mm, ei murto-osaa – "vain noin millimetrin".
+- solutions.md:39 – "litraa lisää vettä" kuulostaa lisätyltä vedeltä – "Vesi tarvitsee lähes litran lisää tilaa".
 
 ## Checked
-- Delta review: the one changed sentence, in L2-08 (my previous report called it L2-03 by mistake), with its task, options and whole solution.
-- 'lämpötilan muutos on kolminkertainen' is right: 30 K against 10 K; it no longer reads as the temperature itself tripling, and it matches the options' feedback.
-- L2-08 recomputed: 0,48 mm and 0,72 mm, ratio 0,5 · 3 = 1,5; one correct option.
-- answers.py: 21 numeric answers recomputed with my own formulas, no difference.
-- Captures not opened (wording change). Hash the same at the start and the end.
+- Kaikki muuttuneet rivit; 13,2, 12,0 ja 25,2 mm, 12,9 mm, 26-, 16- ja 94-kertaiset kertoimet, 53 °C, 0,48 m.

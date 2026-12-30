@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4433b6d5d45b80e0
+CONTENT-HASH: bb909b7545cd3edb
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the feedback openings ("mallissa käy …") and a request to name one model assumption changed; the model answer gives one (no heat to the surroundings). All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
-- Hash the same at the start and the end.
+- Muuttuneet rivit: hiekka 5,2-kertainen, rauta 9,3-kertainen, kylmää vettä kolminkertainen määrä ja 35 °C, kriteerien aikamuoto.

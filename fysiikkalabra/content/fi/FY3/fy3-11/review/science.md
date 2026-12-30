@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e9dfbd3324d12240
+CONTENT-HASH: 5c381370d2daa1a3
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: W_k = pA Δs = p ΔV; work only when the piston moves; cooling before or during the return agrees with the cycle figure's steps 2 and 3; recomputed Q1 = 560/650/740 J, Q2 = 520/550/580 J, W = 40/100/160 J, η = 7/15/22 %, the whole percents the simulation shows; one correct option.
+Muuttuneet virkkeet, vaihtoteksti ja kalvot: työn merkki (550 J:n virhe syntyy Q + 150 J), pinta-ala, Q₂ > 0, 60 K:n tila, tehotaseet 800 MW.

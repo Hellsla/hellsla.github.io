@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 485159f27e3d2ff0
+CONTENT-HASH: 9223e70862eb9ec7
 
 ## Blocking
 None.
@@ -8,6 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: one solution sentence now says the weight of a 12 kg body is computed although the mass lies outside the graph; correct Finnish and clearer than before.
-- Consistent with the reading step and the accepted range; no answer or task text changed.
-- Judged from the packet diff; captures not opened.
+Tehtävien L1-06, L1-09 ja L2-07 tekstit ja palautteet sekä muuttuneet ratkaisurivit; vastaukset ja tehtävät vastaavat toisiaan.

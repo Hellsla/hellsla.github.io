@@ -1,19 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 9513edc0c5bdaae2
-Round: 2
-Mode: delta
+VERDICT: FAIL
+CONTENT-HASH: 6570ef3630c935a1
 
 ## Blocking
+- `exercises/solutions.md:220` (fy3-12-L2-08), A: "Pelkkä pinta-ala antaisi myös väärän järjestyksen. Seinällä U-arvo on pieni, mutta pinta-ala on suuri." Syy on väärä: seinä on viimeisenä sekä alojen (2,0; 8,0; 80; 90 m²) että tehojen (60; 216; 288; 459 W) järjestyksessä. Paikkaa vaihtavat yläpohja ja ikkunat. Korjaus: "… Yläpohjalla U-arvo on pieni, mutta pinta-ala on suuri." Rivi ei kuulu deltaan.
 
 ## Polish
-- exercises/solutions.md:198 (L3-05) — the first row P_im = (1 − f)S + fS/2 sets the outgoing power at the top equal to the absorbed solar power without saying so; the old text wrote the balance explicitly — open with P_lähtö = P_im and P_lähtö = (1 − f)S + fS/2.
+- `exercises/exercises.json:143` (L1-09): lisätyn huomautuksen jälkeen "Siinä $\lambda$ on…" viittaa todelliseen U-arvoon eikä kaavaan. Ehdotus: λ:n selitys ennen huomautusta.
+- `exercises/solutions.md:164–165` (L2-06): "6 kertaa liian pieni" ja "kuusi kertaa liian pieni". Ehdotus: "kuudesosa oikeasta", kuten suomen tekstissä.
 
 ## Checked
-- Every changed Kaava starts from P = UAΔT, E = Pt, Q = cmΔT or the energy balance, and solves the asked quantity symbolically; every row algebraically right.
-- L1-05 balance P_säteily = P_im = P_tulo − P_heij right (239 W/m²).
-- L2-04: P_im = (1 − r)P_tulo, ΔP_im = (r1 − r2)P_tulo = 3.4 W/m² right.
-- L3-04 albedo: ΔP = IΔA(a_jää − a_meri) from P_meri − P_jää right; recomputed 1.75·10¹⁴ W, 0.343 W/m².
-- L3-05: (1 − f/2)S = 239 W/m² with f/2 = 0.40 gives S = 398.3 W/m²; ground check 239 + 0.40·398.3 consistent.
-- L3-01, L3-02: cmΔT = Pt and cmΔT = 10fE_v; conditions (no change of state) stated.
-- L3-03: W = (U1 − U2)AΔT t/ε right; L2-07 slope k = UA right.
-- Sijoitus and answers unchanged; hash identical at start and end.
+Muuttuneet virkkeet. L2-01 −20 °C; L3-04 0,343 W/m²; L1-08: yksi oikea vaihtoehto.

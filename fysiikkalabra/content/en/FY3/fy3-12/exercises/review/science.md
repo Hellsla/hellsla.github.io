@@ -1,15 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: 5f7368261962b11e
+VERDICT: FAIL
+CONTENT-HASH: 61f44fa2c4c541ad
 
 ## Blocking
-None.
+- `exercises/solutions.md:264` (fy3-12-L2-08), A: "the area alone would also give it wrong, because the wall has a small U-value but a large area." Syy on väärä: seinä on viimeisenä sekä alojen (2,0; 8,0; 80; 90 m²) että tehojen (60; 216; 288; 459 W) järjestyksessä. Paikkaa vaihtavat yläpohja ja ikkunat. Korjaus: "…, because the roof has a small U-value but a large area." Rivi ei ole tämän deltan muutos, mutta sama virhe kuin suomen rivillä 220.
 
 ## Polish
 None.
 
 ## Checked
-- Delta review: the changed lines of L3-01 and L3-04, read with their tasks. The rest was not re-read.
-- L3-01: c is given in the task text, not in a table, so the correction is right; recomputed 20.05 K, answer 20 K.
-- L3-04: "intensity (power per unit area)" is the right quantity for 90 W/m², used the same way throughout the solution; the share a is reflected and 1 − a absorbed.
-- L3-04: recomputed 90 · 3.6 · 10¹² · 0.54 / 5.1 · 10¹⁴ = 0.343 W/m², answer 0.34.
-- Hash the same at the start and the end.
+Muuttuneet virkkeet (L1-09, L2-05, L2-01) oikein; L2-01 −20 °C; L1-09 210 W, todellinen U-arvo pienempi.

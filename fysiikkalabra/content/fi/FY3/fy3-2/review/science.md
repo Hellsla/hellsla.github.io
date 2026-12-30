@@ -1,19 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: 5c96d14e60fcd625
+VERDICT: FAIL
+CONTENT-HASH: b413873fc04e692f
 
 ## Blocking
+- **B** `inquiry.json`:118 (pred-3, Aino, palaute): "työtä tekee vain liikkeen suuntainen voima" ei pidä paikkaansa: myös vino voima tekee työtä, ja liikettä vastaan suuntautuva kitka tekee negatiivista työtä. Vanha muotoilu puhui voimasta liikkeen suunnassa, ja selkosuomessa sanotaan yhä "ei ole liikkeen suuntaista osaa". Ehdotus: "työtä tekee vain voiman liikkeen suuntainen osa, eikä kannattelevalla voimalla ole sellaista osaa."
 
 ## Polish
-- lessons/FY3/fy3-2/sim-spec.md:1 — 'työ muuttuu lämmöksi' breaks the energy-into-heat rule; the page itself is right — write 'työ kasvattaa laatikon ja lattian sisäenergiaa'.
-- lessons/FY3/fy3-2/ — no lesson-answers.py; the numbers of the inquiry and the worked example are right but recomputed by no script — add one.
+- `inquiry.json`:113 ja 122: "Teoriatiivistelmä", mutta kehotteessa "Teoria-osa".
 
 ## Checked
-- Recomputed with own formulas: 98 N; 600 and 1200 J; 120 and 30 W; 2.0 kJ distractor; pause task 30 W; worked example 4.0 J (error 8.0); 240 W (mistakes 9.6, 0.24); ratio 3; 98, 590, 490 J; 180 J (mistakes 240, 120), mean 22.5 N; exit ticket 20 J.
-- Conditions stated where used: W = Fs constant force along the motion, area for a varying force, P = Fv uniform motion with the force along it, W = Gh at steady speed.
-- Joule table: 19.6 J per drop, losses about 1 % in one direction, marked as invented; Joule's 1850 value 772.7 ft·lbf/Btu = 4.16 J/(g·°C).
-- Heat is a transfer throughout; work raises internal energy; scope kept (no E_k, no cos α).
-- Simulation run in the browser on this language's preview page: W and P right at five settings; F = 0 leaves the box still; no page errors. The code empties a started pull when a slider changes.
-- exp-1 varies only s, exp-2 only t; W and P exist in simState; the model box says W and P come from the formulas.
-- One correct option in each choice item; distractor feedback right.
-- Six figures viewed in this language: F = G arrows equal, spring graph to scale (0.20 m, 40 N).
-- Hash the same at the start and the end.
+Delta: muuttuneet rivit; 98 J nostossa ja 0 J kannettaessa, kaksinkertainen nopeus antaa kaksinkertaisen tehon, yksi oikea vaihtoehto kussakin.

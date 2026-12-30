@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 103019b7498e0ce4
+CONTENT-HASH: f1a51d347cbecc3a
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: recomputed 26,8 and 44,0 °C (8,5 and 30 kJ, 160 and 838 J/K), 40,0, 55,0 and 63,1 °C; feedback wording is right for model values, one correct option each; the added request for a model assumption matches the model answer and criterion 4.
+- Kaikki muuttuneet rivit, poistumislippu ja kalvot: hiekka 5,2-kertainen, rauta 9,3-kertainen, 35 °C, pata 4500 J/K ja vesi 838 J/K (massasuhde 50); yhtä suuret massat ja energiat sanotaan kysymyksissä.

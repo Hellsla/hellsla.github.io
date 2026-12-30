@@ -1,16 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: 8f618c7d3049a694
+VERDICT: FAIL
+CONTENT-HASH: 1ddf5eac372869ac
 
 ## Blocking
-None.
+- `exercises/solutions.md:220` (fy3-12-L2-08), A: "Myös pelkän pinta-alan perusteella järjestys olisi väärä, koska seinän pinta-ala on suuri mutta U-arvo pieni." Syy on väärä: alojen järjestys on ovi 2,0 < ikkunat 8,0 < yläpohja 80 < seinä 90 m², tehojen 60 < yläpohja 216 < ikkunat 288 < seinä 459 W. Seinä on kummassakin viimeisenä; paikkaa vaihtavat yläpohja ja ikkunat. Korjaus: "…, koska yläpohjan pinta-ala on suuri mutta U-arvo pieni." Virhe oli jo vanhassa virkkeessä.
 
 ## Polish
 None.
 
 ## Checked
-- Delta review: L3-01 and L3-04, read with their task texts; other tasks not re-read.
-- L3-01: c is given in the task, so removing 'taulukosta' is right; 50 400 J / 2514 J/K = 20,05 K.
-- L3-04: 90 W/m² is power per area, so 'intensiteetti' is the right quantity; it is explained at first use and used consistently in the solution.
-- L3-04: 'osuus a heijastuu' states the albedo correctly.
-- L3-04 recomputed: ΔP = 1,7496 · 10¹⁴ W, 0,343 W/m².
-- Hash the same at the start and the end.
+Muuttuneet virkkeet. L2-01 −20 °C; L2-05 7,0 W; L2-06 57,6 W ja kuudesosa; L2-07 0,35; L3-04 0,343; L3-05 16,3 °C; L1-09 pintavastusten vaikutus oikeaan suuntaan.

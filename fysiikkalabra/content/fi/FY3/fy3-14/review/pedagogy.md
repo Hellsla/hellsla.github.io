@@ -1,10 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: 0cee27145aaca27c
+VERDICT: FAIL
+CONTENT-HASH: b70f71dafe9594e5
 
 ## Blocking
+- `inquiry.json:259`: "jäätä jää sulamatta juuri sen verran enemmän kuin tämä lämpömäärä olisi sulattanut" kuulostaa siltä, että lisäys on suurempi kuin määrä, jonka lämpö olisi sulattanut. Ehdotus: "joten sulamatta jää enemmän jäätä: juuri sen verran, kuin tämä lämpömäärä olisi sulattanut."
 
 ## Polish
-- content/fi/FY3/fy3-14/inquiry.json:241 — tehtävä puhuu yhä "mittauksista", vaikka vihje sanoo nyt "kirjattu" ja luvut ovat mallin arvoja — "Kirjaa tarvittaessa molemmat tulokset taulukkoon."
+None.
 
 ## Checked
-- batch delta review: "jos vettä riittää", "ellei kaikki vesi jäädy" ja "kaiken jään" tarkentavat rajatapaukset oikein ja sopivat simulaation neljään lopputilaan; "kirjattu" on selkeä.
+Sulamisen virkkeet, tutkimuksen ohjeet, palautteet, ratkaisut, kriteerit ja kalvot.

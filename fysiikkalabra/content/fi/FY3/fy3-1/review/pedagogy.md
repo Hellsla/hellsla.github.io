@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ede6e0987f25d882
+CONTENT-HASH: 7b35b893518053e6
 
 ## Blocking
+None.
 
 ## Polish
-- none
+- content/fi/FY3/fy3-1/kalvot.json:435 | "Miksi astronautti painaa Kuussa vain kuudesosan?" | "Miksi astronautin paino Kuussa on vain kuudesosa Maan painosta?" | "kuudesosan" jää ilman vertailukohtaa.
 
 ## Checked
-- batch delta review: the two wording additions are clear and match the task and feedback; simulation and figures legible at 390 and 1280 px.
+Kuvan vaihtoteksti, ennuste- ja kalibrointipalautteet, check-2, itsearvioinnin kriteerit ja kalvon muuttuneet rivit; uusi kieli on selvää ja vastaa sisältöä.

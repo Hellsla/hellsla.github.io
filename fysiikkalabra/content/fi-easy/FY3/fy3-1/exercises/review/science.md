@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fd96b91b7f028d4a
+CONTENT-HASH: c7e6e5f28dd5895b
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (fy3-1-L2-02), Vastaus: "kaksi merkitsevää numeroa" has no reason. The mass cancels and both accelerations have three figures, so either give 6,06 or say why two are enough.
+- `solutions.md`:79, 95 ja 160: "kuudesosa(n) Maan painosta" on kirjaimellisesti Maan oma paino; ehdotus: "kuudesosa(n) siitä, mitä se on Maassa".
+- `solutions.md`:217: "arvo $4{,}9\,\text{kg}$ painaisi": kappale painaa, ei arvo; käytä suomen riviä 217.
 
 ## Checked
-- L2-02: N m g_Kuu = m g_Maa, so N = 9,81/1,62 = 6,056; the key 6,1 with 2 % accepts 6,06 too. Equal weights and the same mass in both places: right model.
-- answers.py, task text and solution agree. Hash the same at the start and the end.
+Delta: muuttuneet rivit; 4,9 N / 9,81 m/s² ≈ 0,50 kg eli noin kymmenesosa lukemasta, 0,38-suhde, L2-08:n ekstrapolointi.

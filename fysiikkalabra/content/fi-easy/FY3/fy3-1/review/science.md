@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 47d68225ef076c85
+CONTENT-HASH: d6edbe122dd34960
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- `inquiry.json`:425: "kuudesosa(n) Maan painosta" on kirjaimellisesti Maan oma paino; ehdotus: "kuudesosa(n) siitä, mitä se on Maassa".
 
 ## Checked
-- batch delta review: the newton meter measures the weight when held still (condition added), the bottle's own mass is left out of the 1,5 kg reading, and the Moon-astronaut interaction is named. All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
-- Hash the same at the start and the end.
+Delta: vaihtoteksti (Kuun voima noin 1/6), pred-1 (294/98,1 = 3) ja kriteerit.

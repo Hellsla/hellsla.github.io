@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4636a59a5302afef
+CONTENT-HASH: 6ebcc1fcea65059e
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: only the prompt's request to say whether the numbers are model values changed; the model answer's last sentence and criterion 4 answer it; 3,6/1,2 = 3,0 K.
+Muuttuneet virkkeet ja kalvot: energiatase 390 − 240 = 150 W/m², 3,6/1,2 = 3,0 K, −18 °C ja +15 °C, U-arvovertailut, vapaat elektronit.

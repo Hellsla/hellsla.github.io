@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d7ffead2596834bb
+CONTENT-HASH: be0e46cf3a4a32c1
 
 ## Blocking
 None.
 
 ## Polish
-- Järkevyys: 100 kPa:n kutsuminen "näin pieneksi paineeksi" on outoa.
-- fi-easy: "Astioissa on kaasu A ja kaasu B" esittelisi nimet ennen käyttöä.
+None.
 
 ## Checked
-- Kierros 3 (delta, viimeinen): korjausten diff; ylikirjoittaa kierroksen 2 raportin.
-- fi-easy `n-a`, `n-b`: toistuva lause poistettu; tilanne etenee astioista kuvaan ja tilavuuteen.
-- Hash alussa ja lopussa d7ffead2596834bb.
+Tilanne- ja muunnostekstit; kaksi astiaa erottuu selvästi.
