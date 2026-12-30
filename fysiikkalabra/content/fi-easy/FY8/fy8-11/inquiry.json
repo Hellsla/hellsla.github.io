@@ -86,7 +86,7 @@
         "after": "koe-2",
         "min": 3
       },
-      "prompt": "Ketjussa on alussa $1000$ neutronia, ja kasvukerroin on $k = 1{,}04$. Neutroneja on siis jokaisessa sukupolvessa $4\\,\\%$ enemmän kuin edellisessä. Kuinka monta neutronia ketjussa suunnilleen on $30$ sukupolven kuluttua?",
+      "prompt": "Ketjussa on alussa $1000$ neutronia, ja kasvukerroin on $k = 1{,}04$. Neutroneja on siis jokaisessa sukupolvessa $4\\,\\%$ enemmän kuin edellisessä. Kuinka monta neutronia ketjussa on suunnilleen $30$ sukupolven kuluttua?",
       "choices": [
         {
           "text": "Noin $3000$, koska kasvu kertautuu sukupolvesta toiseen.",

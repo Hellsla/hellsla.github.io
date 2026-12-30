@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f4217d33360ba647
+CONTENT-HASH: 3c3e6452f2117122
 
 ## Blocking
 (none)
@@ -8,4 +8,7 @@ CONTENT-HASH: f4217d33360ba647
 (none)
 
 ## Checked
-- batch delta review: fig-1 to fig-5 and sim at 390 px, fig-row at 1280 px, stage-selita-390-1 (changed sentence on P and A): renders, nothing clipped, labels legible.
+- Round 2 delta: open-exit-1280 (new third question and its opened answer): wording natural, maths aligned, symbols and decimals correct for the language, nothing clipped.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

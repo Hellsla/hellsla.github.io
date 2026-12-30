@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 17e49ae3837134f3
+CONTENT-HASH: f55cb73d03764d48
 
 Round: 1
+Mode: delta
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta, distance answer: the significant figures are now justified by the wavelength difference 15,3 nm, which is the quantity that limits precision; clear for the student.
+- Delta: "niin kauan kuin" is correct; the reasoning is unchanged.
 - Hash identical at start and end.

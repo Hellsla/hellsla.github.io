@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4380af0a82253315
+CONTENT-HASH: f94d6742f629412d
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] inquiry.json example task — "Ryhmä määritti sen mittaamalla. Ryhmä mittasi …" repeats the subject — "Ryhmä määritti sen näin: se mittasi …"
+- none
 
 ## Checked
-- batch delta review: figure and row captures, sim-390, Tutki 390 (new open task, example text), and the packet diff.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- batch delta review: the opened optional activity with model answer and self-assessment at 390 px, captured from preview/ into the scratchpad; changed wording, numbers and criteria render correctly, natural language, nothing clipped.

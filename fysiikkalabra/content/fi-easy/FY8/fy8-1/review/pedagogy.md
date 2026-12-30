@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d7532108a399365e
+CONTENT-HASH: a95f5ca58f409396
+
+Round: 2
+Mode: delta
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY8/fy8-1/lesson.md:16 — "Kaavassa $P$ on teho ja $A$ on pinta-ala." comes two sentences after the formula — move it right after the sentence with $I = P/A$.
+- content/fi-easy/FY8/fy8-1/exit-ticket.json:12 — the new model answer starts from numbers without naming the principle or the photoelectric equation — Lisää perustelu: "Yksi fotoni antaa energiansa yhdelle elektronille. Siksi $E_\text{k,max} = hf - W = hc : \lambda - W$."
 
 ## Checked
-- batch delta review: the added sentence defining $P$ and $A$ is clear; figures 1–5 at 390 px read well, labels and symbols carry the meaning beside colour.
+- New third exit-ticket question: tests the core relation and threshold wavelength, both taught in the lesson; calcium is a new case, not a repeat of the two earlier questions.
+- Model answer is followable and answers both parts; it is shown only as the answer.
+- Hash identical at start and end.

@@ -404,13 +404,13 @@
             {
               "key": "graph_fit",
               "points": 1,
-              "detail": "Piirtää suoran, joka sopii kaikkiin pisteisiin, ja jatkaa sitä $r$-akselille asti."
+              "detail": "Suora sopii kaikkiin pisteisiin, ja sitä on jatkettu $r$-akselille asti."
             },
             {
               "text": "Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta tai kahden kaukaisen mittauspisteen nettopulssitaajuuksien suhteesta. Jätin laskun tai suoran jatkeen näkyviin.",
               "tag": "graph",
               "points": 1,
-              "detail": "Lukee tai laskee leikkauskohdan $r$-akselilla sovitetulta suoralta kahdesta pisteestä, jotka ovat mittausalueen päissä (esimerkiksi $r = 2{,}0\\,\\text{cm}$ ja $r = 20\\,\\text{cm}$), ei kahdesta vierekkäisestä mittauspisteestä."
+              "detail": "Leikkauskohta $r$-akselilla on luettu tai laskettu sovitetulta suoralta kahdesta pisteestä, jotka ovat mittausalueen päissä (esimerkiksi $r = 2{,}0\\,\\text{cm}$ ja $r = 20\\,\\text{cm}$), ei kahdesta vierekkäisestä mittauspisteestä."
             },
             {
               "key": "units_precision",
@@ -575,7 +575,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Ratkaisee ajan kaavasta $N = N_0 \\left(\\tfrac{1}{2}\\right)^{t / T_{1/2}}$, esimerkiksi logaritmin avulla."
+              "detail": "Aika on ratkaistu kaavasta $N = N_0 \\left(\\tfrac{1}{2}\\right)^{t / T_{1/2}}$, esimerkiksi logaritmin avulla."
             },
             {
               "key": "calculation",
