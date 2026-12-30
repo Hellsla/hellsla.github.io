@@ -80,7 +80,7 @@ Uudet = lisätty sanasto.jsonin loppuun tässä erässä (8 termiä).
 | claim | väite |  |
 | baseline | perussuunnitelma |  |
 | institutional plan | virallinen suunnitelma |  |
-| paid promotion | maksettu mainos | uusi |
+| paid promotion | kaupallinen yhteistyö | uusi |
 | collaboration | yhteistyö |  |
 | fusion gain | fuusiovahvistus |  |
 

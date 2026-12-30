@@ -101,7 +101,7 @@
        "text": "Hallitukset piilottivat hinnan"
       },
       {
-       "text": "Liian lähellä vetypommin fysiikkaa ja polttoainetta",
+       "text": "Liian lähellä aseita",
        "right": true
       }
      ]
@@ -154,7 +154,8 @@
    "right": [
     {
      "fig": "kalvo/richter",
-     "f": false
+     "f": false,
+     "credit": "Kuva: tuntematon tekijä, public domain, Wikimedia Commons"
     }
    ],
    "cols": "c55",
@@ -257,7 +258,8 @@
    "right": [
     {
      "fig": "kalvo/zeta",
-     "f": false
+     "f": false,
+     "credit": "Kuva: UKAEA (tuntematon kuvaaja), public domain, Wikimedia Commons"
     }
    ],
    "cols": "c55",
@@ -295,7 +297,8 @@
    "right": [
     {
      "fig": "kalvo/zeta",
-     "f": false
+     "f": false,
+     "credit": "Kuva: UKAEA (tuntematon kuvaaja), public domain, Wikimedia Commons"
     }
    ],
    "cols": "c55"

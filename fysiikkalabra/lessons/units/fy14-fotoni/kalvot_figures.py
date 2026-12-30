@@ -1,6 +1,6 @@
 """Pictures of the slide deck of fy14-fotoni (work queue 120.2): new drawings beside the page's own figures.
 Facts and numbers are the page's own."""
-import importlib.util, pathlib
+import importlib.util, pathlib, re
 from figlib import Fig, INK, WHITE
 
 def _load(name, path):
@@ -72,14 +72,36 @@ def meter():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "em": own("em"), "fit": own("fit"), "led": led, "slits": slits, "bulb": bulb, "meter": meter,
+def fitplain():
+    """The page's graph without the slope label: the slope is what the next slide asks for."""
+    s, n = re.subn(r"<foreignObject(?:(?!</foreignObject>).)*?fit: slope(?:(?!</foreignObject>).)*</foreignObject>", "", own("fit")(), flags=re.S)
+    assert n == 1, n
+    return s
+
+
+def data():
+    widths, rh = [260, 320, 240], 72
+    head = [r"\text{LED}", r"f\ (10^{14}\,\text{Hz})", r"U_\text{s}\ (\text{V})"]
+    rows = [["red", "4.80", "0.55"], ["yellow", "5.08", "0.69"], ["green", "5.71", "0.93"], ["blue", "6.38", "1.17"], ["violet", "7.40", "1.60"]]
+    w = sum(widths)
+    f = Fig("fy14ft-kv-dt", rh * 6 + 6, "Five LEDs: wavelength, frequency and stopping voltage, an invented example.", width=w)
+    for r, row in enumerate([head] + [[r"\text{" + a + "}", b, c] for a, b, c in rows]):
+        y, x = 3 + r * rh, 0
+        if r == 0:
+            f.add(f'<rect x="0" y="{y}" width="{w}" height="{rh}" fill="#e9ecef"/>')
+        f.line(0, y + rh, w, y + rh, "#adb5bd", 3)
+        for c, cell in enumerate(row):
+            tex(f, x + widths[c] / 2, y + rh / 2, cell, 38, INK, widths[c], rh - 8)
+            x += widths[c]
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "em": own("em"), "fit": own("fit"), "fitplain": fitplain, "data": data, "led": led, "slits": slits, "bulb": bulb, "meter": meter,
            "stations": table("fy14ft-kv-st", "The stations and what they measure.", ["station", "you find"],
                              [["photoelectric", "Planck's constant"], ["electron beam", "e/m"], ["double slit", "single photons"], ["hot filament", "spectrum, temperature"],
                               ["spectra", "lines or continuous"], ["oil drops", "charge steps"]], [320, 420], rh=74),
            "safety": table("fy14ft-kv-sf", "Safety at the stations.", ["at the station", "rule"],
                            [["high voltage", "ask before wiring"], ["thin glass tube", "do not touch"], ["hot lamps", "do not touch"], ["bright LED", "no close look"], ["alpha source", "instructor only"]], [360, 420], rh=76),
-           "data": table("fy14ft-kv-dt", "Five LEDs: wavelength, frequency and stopping voltage, an invented example.", ["LED", "f (10¹⁴ Hz)", "U (V)"],
-                         [["red", "4.80", "0.55"], ["yellow", "5.08", "0.69"], ["green", "5.71", "0.93"], ["blue", "6.38", "1.17"], ["violet", "7.40", "1.60"]], [260, 320, 200], rh=72),
            "report": table("fy14ft-kv-rp", "The parts of a lab report in order.", ["part", "says"],
                            [["title, aim", "the question"], ["background", "physics, equation"], ["method", "what you did"], ["results", "tables, graph"],
                             ["analysis", "fit, uncertainty"], ["discussion", "compare, sources"], ["conclusion", "the answer"]], [300, 440], size=36, rh=66)}

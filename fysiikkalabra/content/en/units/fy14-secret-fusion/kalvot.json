@@ -101,7 +101,7 @@
        "text": "Governments hid its high cost"
       },
       {
-       "text": "Too close to H-bomb physics and fuel",
+       "text": "Too near weapons",
        "right": true
       }
      ]
@@ -154,7 +154,8 @@
    "right": [
     {
      "fig": "kalvo/richter",
-     "f": false
+     "f": false,
+     "credit": "Photo: Unknown author, public domain, via Wikimedia Commons"
     }
    ],
    "cols": "c55",
@@ -257,7 +258,8 @@
    "right": [
     {
      "fig": "kalvo/zeta",
-     "f": false
+     "f": false,
+     "credit": "Photo: UKAEA (unknown photographer), public domain, via Wikimedia Commons"
     }
    ],
    "cols": "c55",
@@ -295,7 +297,8 @@
    "right": [
     {
      "fig": "kalvo/zeta",
-     "f": false
+     "f": false,
+     "credit": "Photo: UKAEA (unknown photographer), public domain, via Wikimedia Commons"
     }
    ],
    "cols": "c55"

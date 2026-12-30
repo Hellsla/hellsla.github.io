@@ -226,11 +226,11 @@
    ],
    "right": [
     {
-     "fig": "kalvo/card",
-     "f": false
+     "fig": "kalvo/dead",
+     "f": true
     }
    ],
-   "cols": "c64",
+   "cols": "c46",
    "notes": "Stellaraattori jätettiin syrjään vuoden 1969 jälkeen ja heräsi henkiin Wendelstein 7-X:ssä."
   },
   {

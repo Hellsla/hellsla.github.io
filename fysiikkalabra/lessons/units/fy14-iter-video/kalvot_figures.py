@@ -47,6 +47,6 @@ FIGURES = {"hero": hero, "play": play, "thermo": thermo,
            "old": table("fy14iv-kv-t2", "Outdated claims: the number of nations and the first plasma date.", ["video (2022)", "check (Nov 2026)"],
                         [["35 nations", "34 (UK left)"], ["first plasma 2025", "research 2034"], ["", "D–T 2039"]], [380, 500]),
            "ctx": table("fy14iv-kv-t3", "Claims that need context: cost, fusion energy, fuel and net energy.", ["video (2022)", "check (Nov 2026)"],
-                        [["22 billion USD", "€18–22 bn officially"], ["no net fusion yet", "NIF 2022: target only"], ["fuel from water", "tritium: not from water"], ["\"net energy\"", "Q = 10, no electricity"]], [360, 520]),
+                        [["22 billion USD", "€18–22 bn officially"], ["no net fusion yet", "NIF 2022: target only"], ["fuel from water", "tritium: not from water"], ["``net energy''", "Q = 10, no electricity"]], [360, 520]),
            "ask": cards("fy14iv-kv-ak", "Four questions for a source: who, when, what kind of claim, precise wording.",
                         [("who?", "made it,", "and why"), ("when?", "date of", "the facts"), ("what?", "result, plan", "or opinion"), ("how?", "exact", "wording")], w=1120, bw=260, bh=240, size=34)}

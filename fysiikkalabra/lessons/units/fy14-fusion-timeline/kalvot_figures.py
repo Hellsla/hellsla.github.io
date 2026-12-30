@@ -78,7 +78,20 @@ def cardex():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "eras": eras(False), "shapes": shapes, "steps": steps, "card": cardex,
+def dead():
+    f = Fig("fy14tl-kv-de", 340, "Time line with three dead ends marked by crosses: Huemul 1951, ZETA 1958 and cold fusion 1989.", width=900)
+    X = lambda y: 60 + (y - 1940) * 13.0
+    f.line(30, 170, 870, 170, INK, 7)
+    for y, s, up in ((1951, "Huemul", True), (1958, "ZETA", False), (1989, "cold fusion", True)):
+        x = X(y)
+        for d in (-1, 1):
+            f.line(x - 20, 170 - 20 * d, x + 20, 170 + 20 * d, RED, 10)
+        tex(f, x, 110 if up else 230, str(y), 42, RED, 150, 56)
+        word(f, x, 50 if up else 290, s, 40, INK, 290, 56)
+    return f.svg()
+
+
+FIGURES = {"dead": dead, "hero": hero, "eras": eras(False), "shapes": shapes, "steps": steps, "card": cardex,
            "claims": table("fy14tl-kv-cl", "Claims and what checking showed.", ["claim", "year", "checked by others"],
                            [["Huemul", "1951", "inspection: false"], ["ZETA", "1958", "withdrawn"], ["cold fusion", "1989", "not repeated"], ["T-3", "1968", "confirmed 1969"]], [320, 180, 400]),
            "world": cards("fy14tl-kv-wd", "In the 1950s research in the United States, Britain and the Soviet Union; since 2015 events from seven countries.",

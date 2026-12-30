@@ -1,6 +1,6 @@
 """Pictures of the slide deck of fy14-secret-fusion (work queue 120.2): new drawings beside the page's own figures.
 Facts and numbers are the page's own."""
-import importlib.util, pathlib
+import importlib.util, math, pathlib
 from figlib import Fig, INK, WHITE
 
 def _load(name, path):
@@ -61,7 +61,32 @@ def years():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "beam": beam, "bend": bend, "eight": eight, "years": years, "pinch": lambda: own("pinch")().replace('fill="#ffffff"/>', 'fill="none"/>', 1), "neutrons": own("neutrons"),
+def neutrons():
+    """The page's neutron drawing with the two clouds further apart, so that the captions do not touch."""
+    f = Fig("fy14sf-kv-neutrons", 460, "Diagram comparing the speeds of neutrons from two sources. Left, fusion in a hot plasma, "
+            "where ions move at random: a round orange cloud with twelve dark arrows of equal length pointing out in all "
+            "directions. Right, a few accelerated ions, pushed to the right: the same cloud with a white arrow inside it "
+            "pointing right, and twelve dark arrows pointing out in all directions, longest to the right and shortest to the "
+            "left. A longer arrow means a faster neutron; the differences are drawn ten times larger.", width=680)
+    for cx, kind in ((160, "hot"), (520, "beam")):
+        cy = 150
+        f.circle(cx, cy, 46, page.H.grad(f, f"sf-n-{kind}", page.HEAT_LIGHT, page.HEAT), page.INK, 1.5)
+        for k in range(12):
+            a = 2 * math.pi * k / 12
+            L = 56 if kind == "hot" else 56 * (1 + 0.32 * math.cos(a))
+            x0, y0 = cx + 51 * math.cos(a), cy + 51 * math.sin(a)
+            f.arrow(x0, y0, x0 + L * math.cos(a) + 1e-6, y0 + L * math.sin(a), page.INK, 3.5, 13)
+    f.arrow(494, 150, 546, 150, page.WHITE, 6, 20)
+    f.tex(160, 296, r"\text{fusion in a hot plasma}", "middle", size=26, w=296)
+    f.tex(160, 330, r"\text{ions move at random}", "middle", size=24, w=296, color=page.MUTED)
+    f.tex(520, 296, r"\text{a few accelerated ions}", "middle", size=26, w=296)
+    f.tex(520, 330, r"\text{pushed to the right}", "middle", size=24, w=296, color=page.MUTED)
+    f.tex(340, 386, r"\text{Longer arrow: faster neutron.}", "middle", size=26, w=580)
+    f.tex(340, 422, r"\text{Differences drawn ten times larger.}", "middle", size=24, w=580, color=page.MUTED)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "beam": beam, "bend": bend, "eight": eight, "years": years, "pinch": lambda: own("pinch")().replace('fill="#ffffff"/>', 'fill="none"/>', 1), "neutrons": neutrons,
            "zeta": photo("zeta", "Photograph of the large ring of the ZETA machine with technicians.", 1600, 1242),
            "richter": photo("richter", "Photograph of Ronald Richter beside President Juan Perón.", 1024, 576),
            "spitzer": photo("spitzer", "Photograph of Lyman Spitzer at a desk.", 1260, 1600),

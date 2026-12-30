@@ -71,7 +71,7 @@
    "title": "Mihin se keskittyy?",
    "left": [
     {
-     "p": "Videossa on sopimuksia hallinnoivan yrityksen maksettu mainos. **Mihin se käyttää eniten aikaa?**",
+     "p": "Videossa on kaupallinen yhteistyö sopimuksia hallinnoivan yrityksen kanssa. **Mihin se käyttää eniten aikaa?**",
      "f": false
     },
     {
@@ -228,7 +228,7 @@
   {
    "type": "pohdi",
    "id": "sponsor",
-   "title": "Maksettu mainos",
+   "title": "Kaupallinen yhteistyö",
    "left": [
     {
      "p": "**Miten katsojan on parasta suhtautua siihen?**",
