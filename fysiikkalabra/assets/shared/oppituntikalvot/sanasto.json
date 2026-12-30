@@ -1035,5 +1035,13 @@
   "blanket": {"en": "blanket", "fi": "vaippa"},
   "cryostat": {"en": "cryostat", "fi": "kryostaatti"},
   "superconducting": {"en": "superconducting", "fi": "suprajohtava"},
-  "tritium-breeding": {"en": "breeding", "fi": "hyötäminen", "match": "breed(?:ing)?"}
+  "tritium-breeding": {"en": "breeding", "fi": "hyötäminen", "match": "breed(?:ing)?"},
+  "pinch": {"en": "pinch", "fi": "pinch-ilmiö (kurouma)", "match": "pinch(?:es|ed)?"},
+  "z-pinch": {"en": "Z-pinch", "fi": "Z-pinch"},
+  "theta-pinch": {"en": "theta-pinch", "fi": "theta-pinch"},
+  "inertial-confinement": {"en": "inertial confinement", "fi": "inertiakoossapito"},
+  "target-gain": {"en": "target gain", "fi": "kohtiovahvistus"},
+  "spherical-tokamak": {"en": "spherical tokamak", "fi": "pallotokamak"},
+  "aspect-ratio": {"en": "aspect ratio", "fi": "muotosuhde"},
+  "claim": {"en": "claim", "fi": "väite", "match": "claims?"}
 }
