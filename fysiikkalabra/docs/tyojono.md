@@ -168,7 +168,7 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 - 117.3 Tarkistuksen korjauksista jäljellä jaetut kohdat (muu julkaistu #2171): nimiön tausta valkoisissa korteissa (`templates/site.css:220`, K18), kiihtyvyysnuolen paikka (`scripts/fbdspec.py`, fy4-4) ja nuolen ⇒ sisältävän kaavan rivitys (`scripts/mathlayout.py`, fy9-voimat-pankki). `scripts/test_vastaus_nykykaytos.py`: valmiin sivun kerrosta CI ei aja (`--no-built`).
 - 117.8 Englannin tunnukset F_d ja F_b (B 1100) julkaistu #2171. Avoinna: jousen voiman F_v englanniksi (fy5-8, `sim.js:188`), fy5-2:n laatikon voima F_b ja sukeltajan F_d, FY6:n, FY7:n ja FY14:n iso alaindeksi F_B.
 - 117.4 Kokeiden ja lukujen aukot: KOE-01, PED-08, YO-05, FY5-10; ehdotukset opettajalle pieninä erinä.
-  - Varattu: claude/117-4-fy1 (FY1): B 1169:n ehdotukset 4, 15 ja 13.
+  - FY1 tehty (B 1169:n ehdotukset 4, 15 ja 13; #2226).
 - 117.5 Oikeat kokeet: LOPS-03, -06, -07, -08, SIM-04, SIM-07; ensin yksi luonnos kurssia kohti.
 - 117.6 Pienet parannukset: PED-03, PED-10, KOE-10, SIM-02, UX-14. Jaettu, rivin 114 jälkeen.
 - 117.9 FY1–FY2: FY1-koe (1), FY2-koe (tehtävän 2 b kaava kahdelle riville), FY1-sovella (2) ja FY2-rutiinit (3) omien katselmointiensa kautta (lista `docs/audits/2026-12-26-kuvakorjaukset-fy1-2/TEKSTIT.md`, "Ei tehty"). Uudet piirrokset on hyväksytty (B 1115) ja tulevat #2159:n mukana. Sama jäähdytystornin tunnus vielä: fy3-11 `hero`, FY14 fusion-society (`docs/audits/2026-12-26-piirrokset-fy1-2/README.md`).
