@@ -29,3 +29,6 @@ for d in (0.5,1.0): print('paluu',d, r/d*100,'%')
 # 6 FY8
 c={'tausta':98,'KCl':312,'paperi':297,'alumiini':108}
 for k_,v in c.items(): print(k_,v/5,(v-98)/5,sqrt(v)/5)
+# 1 FY3: jään mukana 2 g vettä (todellinen T2 ja siitä laskettu s)
+Tw=(c*0.2*45-333e3*0.038)/(c*0.24); sw=(c*0.2*(45-Tw)-c*0.04*Tw)/0.04
+print('markä jää', Tw, sw, (sw-333e3)/333e3*100)
