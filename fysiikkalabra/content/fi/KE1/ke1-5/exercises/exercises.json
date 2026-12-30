@@ -112,11 +112,11 @@
     {
      "text": "$3$",
      "correct": true,
-     "feedback": "Oikein: yksittäiset ympyrät, neliöparit sekä ympyrän ja kolmion molekyylit ovat kolme eri ainetta."
+     "feedback": "Oikein: yksittäiset ympyrät, neliöparit sekä ympyrän ja neliön molekyylit ovat kolme eri ainetta."
     },
     {
      "text": "$2$",
-     "feedback": "Tarkista, ovatko yksittäiset hiukkaset, parit ja kahdenlaisten hiukkasten molekyylit kaikki samaa ainetta."
+     "feedback": "Alkuaineita on kaksi, mutta kysytään aineita. Vertaa yksittäisiä hiukkasia, pareja ja kahdesta erilaisesta hiukkasesta koostuvia molekyylejä. Mitkä niistä ovat eri aineita?"
     },
     {
      "text": "$5$",
@@ -124,7 +124,7 @@
     },
     {
      "text": "$4$",
-     "feedback": "Alkuaineen lajeja ei lasketa erikseen: laske erilaiset hiukkaset ja molekyylit."
+     "feedback": "Älä laske alkuaineita vaan aineita: kuinka monta erilaista hiukkas- tai molekyylityyppiä näet?"
     }
    ],
    "hints": [
@@ -430,7 +430,7 @@
   {
    "id": "ke1-5-L2-06",
    "level": 2,
-   "text": "Kahta näytettä, P ja Q, jäähdytettiin samalla tavalla. Jäätä näkyi kummassakin näytteessä ensimmäisen kerran hetkellä $2{,}0\\,\\text{min}$. Kumpi näyte on todennäköisesti seos?",
+   "text": "Kahta näytettä, P ja Q, jäähdytettiin samalla tavalla. Kiinteää ainetta näkyi kummassakin näytteessä ensimmäisen kerran hetkellä $2{,}0\\,\\text{min}$. Kumpi näyte on todennäköisesti seos?",
    "answer": "näyte Q",
    "unit": "",
    "tolerance": 0.02,
@@ -498,30 +498,50 @@
   {
    "id": "ke1-5-L2-07",
    "level": 2,
-   "text": "Lähdevesipullon etiketissä lukee ”puhdasta lähdevettä”. Onko lähdevesi kemian mielessä puhdas aine?",
-   "answer": "Ei ole, koska siinä on veden lisäksi liuenneita suoloja.",
+   "text": "Kahta pullotettua vettä, X ja Y, haihdutettiin kuiviin. Taulukossa on näytteen tilavuus ja jäljelle jääneen kiinteän aineen massa. Kumpaan veteen on liuennut litraa kohti enemmän kiinteää ainetta, ja onko kumpikaan vesi puhdas aine?",
+   "answer": "Veteen X, eikä kumpikaan vesi ole puhdas aine.",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "Ei ole, koska siinä on veden lisäksi liuenneita suoloja.",
-     "feedback": "Oikein. Etiketin ”puhdas” tarkoittaa, ettei vedessä ole haitallisia aineita.",
+     "text": "Veteen X, eikä kumpikaan vesi ole puhdas aine.",
+     "feedback": "Oikein. Vedestä X jäisi litraa kohti enemmän ainetta, ja kummastakin vedestä jää jotain, joten molemmat ovat seoksia.",
      "correct": true
     },
     {
-     "text": "On, koska etiketti vakuuttaa sen olevan puhdasta.",
-     "feedback": "Etiketti käyttää sanaa arkikielen merkityksessä. Kemistille lähdevesi on seos."
+     "text": "Veteen Y, eikä kumpikaan vesi ole puhdas aine.",
+     "feedback": "Näytteestä Y jäi enemmän ainetta, mutta näyte oli tilavuudeltaan kaksinkertainen. Vertaa massoja samaa tilavuutta kohti."
     },
     {
-     "text": "On, koska lähdevesi on kirkasta ja väritöntä.",
-     "feedback": "Liuenneet aineet eivät välttämättä näy."
+     "text": "Veteen X, mutta vesi Y on silti puhdas aine.",
+     "feedback": "Myös vedestä Y jäi kiinteää ainetta, joten siinä on veden lisäksi muita aineita. Pienikin määrä tekee vedestä seoksen."
     }
    ],
    "kind": [
-    "concept",
+    "data",
     "reasoning"
    ],
-   "core": true
+   "core": true,
+   "data": {
+    "caption": "Haihdutuksen tulokset",
+    "columns": [
+     "Vesi",
+     "Tilavuus (ml)",
+     "Jäännöksen massa (g)"
+    ],
+    "rows": [
+     [
+      "X",
+      "250",
+      "0.080"
+     ],
+     [
+      "Y",
+      "500",
+      "0.12"
+     ]
+    ]
+   }
   }
  ],
  "level3": [
@@ -578,7 +598,7 @@
   {
    "id": "ke1-5-L3-05",
    "level": 3,
-   "text": "Kultasormuksessa on 14 karaatin kultaa. Puhdas kulta on 24 karaattia, ja 14 karaatin kullassa $24$ osasta $14$ on kultaa ja loput muita metalleja, kuten hopeaa ja kuparia. Onko sormuksen aine puhdas aine, yhdiste vai seos? Perustele. Miksi sormus ei todennäköisesti sula yhdessä tarkassa lämpötilassa?",
+   "text": "Kultasormuksessa on $14$ karaatin kultaa. Puhdas kulta on $24$ karaattia, ja $14$ karaatin kullassa $24$ osasta $14$ on kultaa ja loput muita metalleja, kuten hopeaa ja kuparia. Onko sormuksen aine puhdas aine, yhdiste vai seos? Perustele. Miksi sormus ei todennäköisesti sula yhdessä tarkassa lämpötilassa?",
    "answer": "Se on homogeeninen metalliseos, joten se sulaa yleensä lämpötilavälillä.",
    "unit": "",
    "tolerance": 0.02,

@@ -2925,8 +2925,9 @@
       "akselit": "$t\\ (\\text{min})$",
       "malli": "$\\text{hiukkasmalli}$",
       "vesi": "$\\text{vesi}$",
+      "jaa_leg": "$\\text{jää}$",
       "suolaa_leg": "$\\text{suola}$",
-      "lukemat": "Lämpötila $T = {{T}}\\,{}^\\circ\\text{C}$, jäätyminen alkaa ${{alku}}\\,{}^\\circ\\text{C}$:ssa, vedestä jäätä ${{j}}\\,\\%$."
+      "lukemat": "Lämpötila $T = {{T}}\\,{}^\\circ\\text{C}$, jäätyminen alkaa ${{alku}}\\,{}^\\circ\\text{C}$:ssa, vedestä jäätynyt ${{j}}\\,\\%$."
     }
   },
   "practice": {

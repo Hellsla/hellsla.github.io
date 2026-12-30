@@ -131,11 +131,19 @@ new p5((p) => {
     const ly = bottom + fh * 1.5;
     if (narrow) {
       p.stroke(...INK); p.strokeWeight(1); p.fill(...BLUE); p.circle(x - 90, ly - fh * 0.3, 13); lab(__('vesi'), x - 50, ly, INK, fh);
+      iceKey(x + 110, ly); lab(__('jaa_leg'), x + 170, ly, INK, fh);
       p.fill(...ORANGE); p.rect(x + w - 10, ly - fh * 0.3 - 6, 12, 12, 2); lab(__('suolaa_leg'), x + w + 60, ly, INK, fh);
     } else {
       p.stroke(...INK); p.strokeWeight(1); p.fill(...BLUE); p.circle(x + 14, ly - fh * 0.3, 12); lab(__('vesi'), x + 55, ly, INK, fh);
+      iceKey(x + 100, ly); lab(__('jaa_leg'), x + 138, ly, INK, fh);
       p.fill(...ORANGE); p.rect(x + 8, ly + fh * 1.1, 12, 12, 2); lab(__('suolaa_leg'), x + 74, ly + fh * 1.7, INK, fh);
     }
+  }
+
+  // the ice symbol of the picture: a white particle on the ice band
+  function iceKey(x, y) {
+    p.noStroke(); p.fill(...ICE); p.rect(x - 11, y - fh * 0.3 - 10, 22, 20, 4);
+    p.stroke(...INK); p.strokeWeight(1); p.fill(255); p.circle(x, y - fh * 0.3, 11);
   }
 
   function lab(s, x, y, col, size) {

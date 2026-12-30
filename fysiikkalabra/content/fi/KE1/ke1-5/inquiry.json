@@ -89,7 +89,7 @@
      "correct": true
     },
     {
-     "text": "Se nousee, kun jäätä alkaa muodostua.",
+     "text": "Se nousee koko jäätymisen ajan.",
      "feedback": "Mittauksissasi lämpötila laskee. Jäätyessä liuos väkevöityy, ja sen jäätymislämpötila laskee."
     }
    ]
@@ -99,8 +99,8 @@
    "stage": "tutki",
    "type": "sim",
    "text": "Jäähdytä vettä tai suolavettä ja seuraa, miten lämpötila muuttuu ajan kuluessa.",
-   "howto": "Säädä suolan määrä ja aika liukusäätimillä. *Käynnistä* näyttää jäähtymisen liikkeenä, ja nopeuden voi valita. Ruudun alla näkyvät lämpötila, jäätymisen alku ja jäätyneen veden osuus.",
-   "model": "Tämä on malli, ei mittaus. Näyte on laimea ruokasuolaliuos tai puhdas vesi, joka on hauteessa $-20\\,{}^\\circ\\text{C}$:n lämpötilassa. Alijäähtymistä ei ole. Suola jää liuokseen, ja jää on puhdasta vettä. Hiukkaset eivät ole mittakaavassa, ja niiden lukumäärä on vain esimerkki.",
+   "howto": "Säädä suolan määrä ja aika liukusäätimillä. *Käynnistä* näyttää jäähtymisen liikkeenä, ja nopeuden voi valita. Kuvan alla näkyvät lämpötila, jäätymisen alku ja jäätyneen veden osuus.",
+   "model": "Tämä on malli, ei mittaus. Näyte on laimea ruokasuolaliuos tai puhdas vesi, joka on hauteessa $-20\\,{}^\\circ\\text{C}$:n lämpötilassa. Alijäähtymistä ei ole. Suola jää liuokseen, ja jää on puhdasta vettä. Hiukkaset eivät ole mittakaavassa, ja niiden lukumäärä on vain esimerkki. Suola on liuoksessa ioneina; neliö on yksinkertaistus.",
    "calc": "Lämpöä siirtyy näytteestä hauteeseen sitä nopeammin, mitä suurempi on lämpötilaero. Suolaliuoksen jäätymislämpötila on sitä alempi, mitä väkevämpää liuos on, ja liuos väkevöityy sitä mukaa kuin vettä jäätyy."
   },
   {
@@ -109,10 +109,10 @@
    "type": "experiment",
    "core": true,
    "title": "Koe A: suolan määrä",
-   "intro": "Missä lämpötilassa jäätyminen alkaa? Paina *Alkutila*. Vaihda suolan määrää ja kirjaa vähintään kolme lukemaa. Ota mukaan myös puhdas vesi.",
+   "intro": "Missä lämpötilassa jäätyminen alkaa? Paina *Alkutila*: aika on $8\\,\\text{min}$, ja näytteessä on jo jäätä. Vaihda suolan määrää ja kirjaa vähintään kolme kertaa lämpötila, jäätyneen veden osuus ja lämpötila, jossa jäätyminen alkoi. Ota mukaan myös puhdas vesi.",
    "initial": {
     "suola": 0,
-    "aika": 0
+    "aika": 8
    },
    "locked": [
     "aika"
@@ -127,6 +127,16 @@
     "aika": "aika"
    },
    "measure": [
+    {
+     "key": "T",
+     "label": "$T$ ($^\\circ\\text{C}$)",
+     "decimals": 1
+    },
+    {
+     "key": "jaa",
+     "label": "jäätä ($\\%$)",
+     "decimals": 0
+    },
     {
      "key": "tAlku",
      "label": "jäätyminen alkaa ($^\\circ\\text{C}$)",
@@ -233,7 +243,7 @@
    "type": "explain",
    "title": "Koe 1: jäätyykö suolavesi samoin kuin vesi?",
    "figure": "ke1-5/haude",
-   "prompt": "Jäähdytä jää-suolahauteessa kahta koeputkea, toisessa tislattua vettä ja toisessa suolavettä, ja sekoita näytteitä. Kirjaa lämpötila $30\\,\\text{s}$:n välein. Kirjaa myös hetki, jolloin näet ensimmäisen kerran jäätä. Kirjoita lopuksi, miten näytteiden lämpötilat muuttuivat jäätymisen aikana ja miten ne eroavat toisistaan.\n\nLämpömittari mittaa anturia ympäröivän nesteen lämpötilan, ei koko näytteen. Neste voi alijäähtyä ennen kuin jäätä alkaa muodostua.\n\n*Turvallisuus:* jää-suolahaude voi olla noin $-20\\,{}^\\circ\\text{C}$: käytä käsineitä äläkä koske hauteeseen paljain käsin. Käytä suojalaseja ja digitaalilämpömittaria, älä lasista elohopeamittaria.",
+   "prompt": "Jäähdytä jää-suolahauteessa kahta koeputkea, joista toisessa on tislattua vettä ja toisessa suolavettä. Sekoita näytteitä. Kirjaa lämpötila $30\\,\\text{s}$:n välein. Kirjaa myös hetki, jolloin näet ensimmäisen kerran jäätä. Kirjoita lopuksi, miten näytteiden lämpötilat muuttuivat jäätymisen aikana ja miten ne eroavat toisistaan.\n\nLämpömittari mittaa anturia ympäröivän nesteen lämpötilan, ei koko näytteen. Neste voi alijäähtyä ennen kuin jäätä alkaa muodostua.\n\n*Turvallisuus:* jää-suolahaude voi olla noin $-20\\,{}^\\circ\\text{C}$: käytä käsineitä äläkä koske hauteeseen paljain käsin. Käytä suojalaseja ja digitaalilämpömittaria, älä lasista elohopeamittaria.",
    "model": "Puhtaan veden lämpötila pysyy jäätymisen ajan lähes samana. Suolaveden jäätyminen alkaa alempana, ja sen lämpötila laskee jäätymisen aikana. Mitatut luvut riippuvat suolan määrästä ja mittaustavasta.",
    "criteria": [
     "Kirjasin kummankin näytteen lämpötilat ajan mukaan.",
@@ -248,7 +258,7 @@
    "optional": true,
    "title": "Koe 2: mitä hanavedestä jää? (kotona)",
    "prompt": "Laita puhtaalle lasille pisara hanavettä ja erikseen pisara tislattua vettä. Anna pisaroiden kuivua ja kirjaa, jääkö lasiin jälki. Päättele, mitä havainto kertoo.\n\n*Turvallisuus:* käytä vain hanavettä ja tislattua vettä. Mitään ei maisteta.",
-   "model": "Jos hanaveden pisarasta jää jälki, vedessä on ollut liuenneita aineita, jotka jäivät lasille, kun vesi haihtui. Hanavesi on siis seos. Silmä näyttää vain näkyvän jäämän: se, ettei jälkeä näy, ei todista, että neste on puhdas aine.",
+   "model": "Jos hanaveden pisarasta jää jälki, vedessä on ollut liuenneita aineita, jotka jäivät lasille, kun vesi haihtui. Hanavesi on siis seos. Silmällä huomaa vain näkyvän jäämän. Vaikka jälkeä ei näkyisi, se ei todista, että neste on puhdas aine.",
    "criteria": [
     "Kirjasin kummankin pisaran jäljen.",
     "Päättelin, että näkyvä jälki on liuenneita aineita.",
@@ -392,10 +402,10 @@
    "type": "explain",
    "title": "3. Hiukkasmalli",
    "prompt": "Selitä, miten erotat hiukkasmallikuvasta alkuaineen, yhdisteen ja seoksen toisistaan.",
-   "model": "Alkuaineen kuvassa on vain yhden alkuaineen hiukkasia, joko yksittäisiä atomeja tai samanlaisia molekyylejä. Yhdisteessä on vain yhdenlaisia molekyylejä, joissa on eri alkuaineiden atomeja. Seoksessa on vähintään kahdenlaisia hiukkasia, jotka eivät ole liittyneet toisiinsa.",
+   "model": "Alkuaineen kuvassa on vain yhden alkuaineen hiukkasia, joko yksittäisiä atomeja tai samanlaisia molekyylejä. Molekyyliyhdisteen kuvassa on vain yhdenlaisia molekyylejä, joissa on eri alkuaineiden atomeja. Seoksessa on vähintään kahdenlaisia hiukkasia, jotka eivät ole liittyneet toisiinsa.",
    "criteria": [
     "Kerroin, että alkuaineessa on vain yhtä alkuainetta.",
-    "Kerroin, että yhdisteen molekyylit ovat keskenään samanlaisia ja niissä on eri alkuaineita.",
+    "Kerroin, että molekyyliyhdisteen molekyylit ovat keskenään samanlaisia ja niissä on eri alkuaineita.",
     "Kerroin, että seoksessa on eri aineiden hiukkasia sekaisin."
    ]
   }

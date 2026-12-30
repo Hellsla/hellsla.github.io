@@ -131,14 +131,33 @@ def cool_axes(f, ylo, yhi, xhi, yt, xt, xlabel=r"t\ (\text{min})", ylabel=r"T\ (
     return Axes(f, (96, bottom), (480, top), x=(0, xhi), y=(ylo, yhi), xticks=xt, yticks=yt, xlabel=xlabel, ylabel=ylabel)
 
 
+def model_curve(salt, tmax=30, dt=0.01):
+    """Temperature against time in the simulation's model (assets/sims/ke1/ke1-5/sim.js, curve()): (t, T) pairs."""
+    bath, k, k_ice, c, latent = -20, 0.2, 0.4, 4.19, 334
+    d = 2 * 1.86 * (salt / 58.44) / 0.1
+    T, frozen, out = 10, 0.0, []
+    for i in range(round(tmax / dt) + 1):
+        out.append((i * dt, T))
+        tf = -d / (1 - frozen) if frozen < 1 else 0
+        if frozen < 1 and T <= tf + 1e-9:
+            rate = k * c * (T - bath) / (latent + (c * d / (1 - frozen) ** 2 if d > 0 else 0))
+            frozen = min(1, frozen + rate * dt)
+            if frozen < 1: T = -d / (1 - frozen)
+            if d > 0: T = max(bath, T)
+        elif frozen >= 1: T += -k_ice * (T - bath) * dt
+        else: T = max(tf, T - k * (T - bath) * dt)
+    return out
+
+
 def kayrat():
     f = Fig("ke15-kayrat", 390, "Kaksi jäähtymiskäyrää. Puhtaan veden lämpötila laskee nollaan celsiusasteeseen, pysyy siinä jäätymisen "
             "ajan ja laskee sitten taas. Suolaveden jäätyminen alkaa alle nollassa, ja lämpötila laskee koko jäätymisen ajan.")
-    ax = cool_axes(f, -10, 10, 14, [-10, -5, 0, 5, 10], [0, 4, 8, 12])
-    ax.line([(0, 10), (3, 0), (10, 0), (13, -8)], COLD)
-    ax.line([(0, 10), (3.6, -2), (10, -5), (12.5, -10)], HEAT)
-    f.tex(ax.X(6.5), ax.Y(0) - 18, r"\text{puhdas vesi}", "middle", COLD, w=200)
-    f.tex(ax.X(5.2), ax.Y(-5.2), r"\text{suolavesi}", "middle", HEAT, w=150)
+    ax = cool_axes(f, -20, 10, 30, [-20, -10, 0, 10], [0, 10, 20, 30])
+    ax.line(model_curve(0)[::10], COLD)
+    ax.line(model_curve(3)[::10], HEAT)
+    f.tex(ax.X(12), ax.Y(0) - 18, r"\text{puhdas vesi}", "middle", COLD, w=200)
+    f.tex(ax.X(12), ax.Y(-8), r"\text{suolavesi}", "middle", HEAT, w=150)
+    f.tex(ax.X(9), ax.Y(-16), r"\text{mallikäyrät}", "middle", MUTED, w=190)
     return f.svg()
 
 
@@ -153,7 +172,7 @@ def haude():
         f.rect(x, y, 20, 17, WHITE, ICE_EDGE, 1.5, 4)
     for k in range(60):
         f.circle(100 + 280 * H.rnd(k, 14), 250 + 118 * H.rnd(k, 15), 2, MUTED)
-    for tx, fill in ((170, COLD_LIGHT), (300, HEAT_LIGHT)):
+    for tx, fill in ((170, COLD_LIGHT), (300, COLD_LIGHT)):
         f.path(f"M{tx - 24},130 V325 Q{tx - 24},350 {tx},350 Q{tx + 24},350 {tx + 24},325 V130", GLASS, INK, 3)
         f.path(f"M{tx - 22},250 H{tx + 22} V325 Q{tx + 22},348 {tx},348 Q{tx - 22},348 {tx - 22},325 Z", fill)
         f.line(tx + 9, 105, tx + 9, 322, METAL_EDGE, 7, cap="round")
@@ -169,8 +188,8 @@ def haude():
     f.tex(505, 415, r"\text{jää ja suola}", "middle", w=180)
     f.tex(470, 140, r"\text{lämpömittari}", "middle", w=190)
     f.line(400, 130, 380, 98, INK, 2)
-    f.tex(50, 110, r"\text{sauva}", "middle", w=90)
-    f.line(80, 125, 157, 190, INK, 2)
+    f.tex(95, 30, r"\text{sekoitussauva}", "middle", w=180)
+    f.line(100, 50, 159, 150, INK, 2)
     f.circle(500, 275, 42, WHITE, INK, 3)
     f.rect(492, 222, 16, 12, INK)
     f.line(500, 275, 500, 247, HOT, 4, cap="round"); f.line(500, 275, 520, 285, INK, 3, cap="round")
@@ -183,6 +202,8 @@ def esim_kayrat():
     f = Fig("ke15-esim", 390, "Kahden kirkkaan nesteen jäähtymiskäyrät. Näytteen 1 lämpötila pysyy jäätymisen ajan arvossa 17 "
             "celsiusastetta. Näytteen 2 jäätyminen alkaa 12 celsiusasteessa, ja lämpötila laskee jäätymisen aikana 9 asteeseen.")
     ax = cool_axes(f, 0, 30, 12, [0, 5, 10, 15, 20, 25, 30], [0, 4, 8, 12])
+    for t, T in ((3, 17), (4, 12), (8.5, 9)):
+        f.line(ax.X(0), ax.Y(T), ax.X(t), ax.Y(T), MUTED, 1.5, "6 5")
     ax.line([(0, 28), (3, 17), (9, 17), (11.5, 6)], COLD)
     ax.line([(0, 24), (4, 12), (8.5, 9), (10, 2)], HEAT)
     f.tex(ax.X(6), ax.Y(17) - 18, r"\text{näyte 1}", "middle", COLD, w=140)
@@ -203,14 +224,14 @@ def t_yhdiste():
 
 def t_kolme():
     f = Fig("ke15-tkolme", 300, "Näyte hiukkasmallina, ei mittakaavassa: yksittäisiä sinisiä ympyröitä, kahden oranssin neliön "
-            "molekyylejä ja molekyylejä, joissa on yksi sininen ympyrä ja yksi vihreä kolmio.")
+            "molekyylejä ja molekyylejä, joissa on yksi sininen ympyrä ja yksi oranssi neliö.")
     for x, y, k in spots(80, 62, 5, 3, 110, 90, 21):
         a = k * 2.3
         if k % 3 == 0: disc(f, x, y, 15)
         elif k % 3 == 1: pair(f, x, y, square, a)
         else:
             disc(f, x - 12 * math.cos(a), y - 12 * math.sin(a), 13)
-            triangle(f, x + 14 * math.cos(a), y + 14 * math.sin(a), 16)
+            square(f, x + 13 * math.cos(a), y + 13 * math.sin(a), 12)
     return f.svg()
 
 
@@ -252,10 +273,13 @@ def t_puu():
 
 
 def t_kayra():
-    f = Fig("ke15-tkayra", 390, "Erään kirkkaan nesteen jäähtymiskäyrä: lämpötila laskee, pysyy välillä 3 minuuttia 7 minuuttia "
-            "vakiona ja laskee sitten taas.")
-    ax = cool_axes(f, 10, 60, 10, [10, 20, 30, 40, 50, 60], [0, 2, 4, 6, 8, 10])
-    ax.line([(0, 55), (3, 31), (7, 31), (9.6, 18)], COLD)
+    f = Fig("ke15-tkayra", 420, "Erään kirkkaan nesteen jäähtymiskäyrä: lämpötila laskee, pysyy välillä 3 minuuttia 7 minuuttia "
+            "vakiona ja laskee sitten taas. Ruudukon vaakaviivojen väli on yksi celsiusaste.")
+    ax = Axes(f, (96, 340), (480, 50), x=(0, 10), y=(20, 45), xticks=[0, 2, 4, 6, 8, 10], yticks=[20, 25, 30, 35, 40, 45],
+              xlabel=r"t\ (\text{min})", ylabel=r"T\ (^\circ\text{C})")
+    for T in range(21, 45):
+        if T % 5: f.line(ax.X(0), ax.Y(T), ax.X(10), ax.Y(T), RULE, 1)
+    ax.line([(0, 43), (3, 31), (7, 31), (9.6, 22)], COLD)
     return f.svg()
 
 
@@ -276,6 +300,7 @@ def t_kiehuminen():
     ax = cool_axes(f, 60, 110, 12, [60, 70, 80, 90, 100, 110], [0, 2, 4, 6, 8, 10, 12])
     ax.line([(0, 62), (4, 101), (11, 105)], HOT)
     ax.guide(4, 101)
+    f.line(ax.X(0), ax.Y(105), ax.X(11), ax.Y(105), MUTED, 1.5, "6 5")
     f.tex(ax.X(4) + 16, ax.Y(101) + 40, r"\text{kiehuminen alkaa}", "start", w=250)
     return f.svg()
 

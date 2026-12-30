@@ -10,13 +10,13 @@
 
 ## ke1-5-L1-03
 **Kysytty:** aineen tyyppi
-**Periaate:** Yhdisteessä on vain yhdenlaisia molekyylejä, joissa on eri alkuaineiden atomeja.
+**Periaate:** Molekyyliyhdisteessä on vain yhdenlaisia molekyylejä, joissa on eri alkuaineiden atomeja.
 **Mallivastaus:** Jokaisessa molekyylissä on yksi neliö ja yksi kolmio, ja kaikki molekyylit ovat samanlaisia. Aine on yhdiste.
 
 ## ke1-5-L1-04
 **Kysytty:** eri aineiden lukumäärä
 **Periaate:** Samanlaiset hiukkaset tai molekyylit kuuluvat samaan aineeseen, erilaiset eri aineisiin.
-**Mallivastaus:** Kuvassa on kolmenlaisia hiukkasia: yksittäisiä ympyröitä, neliöiden pareja sekä ympyrän ja kolmion molekyylejä. Aineita on siis $3$: kaksi alkuainetta ja yksi yhdiste.
+**Mallivastaus:** Kuvassa on kolmenlaisia hiukkasia: yksittäisiä ympyröitä, neliöiden pareja sekä ympyrän ja neliön molekyylejä. Aineita on siis $3$: kaksi alkuainetta ja yksi yhdiste. Alkuaineita on vain kaksi, sillä yhdisteessä on samoja atomeja kuin kahdessa muussa aineessa.
 
 ## ke1-5-L1-05
 **Kysytty:** heterogeeninen seos
@@ -31,7 +31,7 @@
 ## ke1-5-L1-07
 **Kysytty:** seoksen tyyppi
 **Periaate:** Emulsiossa nesteessä on toisen nesteen pieniä pisaroita.
-**Mallivastaus:** Nesteet eivät liukene toisiinsa, ja suurennoksessa näkyy pisaroita, joten seos on emulsio. Se on heterogeeninen.
+**Mallivastaus:** Nesteet eivät liukene toisiinsa, ja suurennuksessa näkyy pisaroita, joten seos on emulsio. Se on heterogeeninen.
 
 ## ke1-5-L1-08
 **Kysytty:** lokero, johon pronssi kuuluu
@@ -51,7 +51,7 @@
 
 ## ke1-5-L2-02
 **Kysytty:** puhtain näyte
-**Periaate:** Puhdas aine sulaa tietyssä lämpötilassa. Epäpuhtaudet yleensä laskevat ja leventävät sulamisväliä.
+**Periaate:** Puhdas aine sulaa tietyssä lämpötilassa. Epäpuhtaudet yleensä laskevat sulamislämpötilaa ja leventävät sulamisväliä.
 **Taulukon lukeminen:** Jokaiselta näytteeltä luetaan sulamisvälin alku ja loppu ja verrataan niitä arvoon $122\,{}^\circ\text{C}$.
 **Mallivastaus:** Näyte $2$ sulaa välillä $121$–$122\,{}^\circ\text{C}$, joten se on lähimpänä kirjallisuusarvoa ja sen väli on kapein. Se on todennäköisesti puhtain.
 
@@ -68,7 +68,7 @@
 ## ke1-5-L2-05
 **Kysytty:** kuvan virhe
 **Periaate:** Yhdisteessä eri alkuaineiden atomit ovat samoissa molekyyleissä.
-**Mallivastaus:** Piirroksessa on erikseen kaksi vetyatomin molekyyliä ja kaksi happiatomin molekyyliä, siis alkuaineiden seos. Vedessä jokaisessa molekyylissä on kaksi vetyatomia ja yksi happiatomi.
+**Mallivastaus:** Piirroksessa on erikseen vetymolekyylejä, joissa on kaksi vetyatomia, ja happimolekyylejä, joissa on kaksi happiatomia, siis alkuaineiden seos. Vedessä jokaisessa molekyylissä on kaksi vetyatomia ja yksi happiatomi.
 
 ## ke1-5-L2-06
 **Kysytty:** seos
@@ -77,20 +77,23 @@
 **Mallivastaus:** Hetken $2{,}0\,\text{min}$ jälkeen P:n lämpötila on koko ajan $5\,{}^\circ\text{C}$, mutta Q:n laskee $4\,{}^\circ\text{C}$:sta nollaan. Siksi Q on todennäköisesti seos.
 
 ## ke1-5-L2-07
-**Kysytty:** onko lähdevesi puhdas aine
-**Periaate:** Kemiassa puhdas aine on yhtä ainetta, arkikielessä sana tarkoittaa usein haitattomuutta.
-**Mallivastaus:** Lähdeveteen on liuennut kalliosta ja maaperästä suoloja, joten se on seos, tarkemmin liuos.
+**Kysytty:** vesi, jossa on litraa kohti enemmän liuennutta kiinteää ainetta, ja se, onko kumpikaan puhdas aine
+**Periaate:** Veden haihtuessa liuenneet kiinteät aineet jäävät jäljelle. Näytteiden tilavuudet ovat eri suuret, joten massoja verrataan litraa kohti.
+**Taulukon lukeminen:** Kummankin näytteen massa jaetaan sen tilavuudella litroina.
+**Mallivastaus:** Vedessä X on $0{,}080\,\text{g} : 0{,}250\,\textsf{l} = 0{,}32\,\text{g/l}$ ja vedessä Y $0{,}12\,\text{g} : 0{,}500\,\textsf{l} = 0{,}24\,\text{g/l}$. Vedessä X on siis enemmän, vaikka näytteestä Y jäi suurempi massa. Kummastakin vedestä jää kiinteää ainetta, joten kumpikin on seos.
 
 ## ke1-5-L3-01
 **Kysytty:** koesuunnitelma
 **Periaate:** Puhdas aine jäätyy tietyssä lämpötilassa, liuoksen lämpötila laskee jäätymisen aikana ja jäätyminen alkaa alempana.
 **Mallivastaus:** Jäähdytän näytettä jää-suolahauteessa koeputkessa ja sekoitan sitä. Kirjaan lämpötilan $30\,\text{s}$:n välein ja hetken, jolloin näen ensimmäisen kerran jäätä. Tislattu vesi jäätyy lähellä $0\,{}^\circ\text{C}$:ta vakiolämpötilassa. Suolavesi alkaa jäätyä alempana, ja sen lämpötila laskee jäätymisen aikana. Lämpömittari mittaa vain anturia ympäröivää nestettä, ja neste voi alijäähtyä, joten toistan mittauksen. Käytän käsineitä ja suojalaseja.
 
+Myös haihduttaminen kelpaa: kun pisara kuivuu puhtaalla lasilla, suolavedestä jää kiinteää suolaa. Puuttuva jäämä ei silti todista, että neste on puhdas aine.
+
 ## ke1-5-L3-02
 **Kysytty:** päätelmän arviointi
 **Periaate:** Puhtaan aineen lämpötila pysyy kiehumisen ajan samana, seoksen yleensä muuttuu.
 **Kuvaajan lukeminen:** Kiehumisen alku on kohdassa $4\,\text{min}$, ja käyrä nousee vielä sen jälkeen.
-**Mallivastaus:** Kiehuminen ei yksin kerro puhtaudesta, sillä myös seokset kiehuvat. Kuvaajassa lämpötila nousee kiehumisen aikana $101\,{}^\circ\text{C}$:sta $105\,{}^\circ\text{C}$:een, joten neste on todennäköisesti seos. Mittaukseen voi vaikuttaa esimerkiksi se, että anturi on lähellä astian kuumaa pohjaa eikä nesteessä, tai se, että nestettä ei sekoiteta.
+**Mallivastaus:** Kiehuminen ei yksin kerro puhtaudesta, sillä myös seokset kiehuvat. Kuvaajassa lämpötila nousee kiehumisen aikana noin $101\,{}^\circ\text{C}$:sta noin $105\,{}^\circ\text{C}$:een, joten neste on todennäköisesti seos. Mittaukseen voi vaikuttaa esimerkiksi se, että anturi on lähellä astian kuumaa pohjaa eikä keskellä nestettä, tai se, että nestettä ei sekoiteta.
 
 ## ke1-5-L3-03
 **Kysytty:** alijäähtymisen selitys ja jäätymislämpötila

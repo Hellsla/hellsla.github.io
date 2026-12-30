@@ -1,12 +1,9 @@
 VERDICT: DONE
 
-Draft, round 1, Finnish only. All check_lesson.py steps ok (lint warns: no display formula; the chapter has none). Not committed.
+- figures.py: kayrat drawn from the sim model, "mallikäyrät"; salt tube colourless, "sekoitussauva"; guides in esim and boiling figures; L2-01 1 °C grid; "kolme" now two elements, three substances.
+- lesson.md: juice answered; mixture photos side by side; four sentences reworded; sample 2 "todennäköisesti".
+- inquiry.json: pred-2 option; Koe A starts at 8 min, measures T and ice; Koe 1 and Koe 2 wording; check-3 "molekyyliyhdiste"; ions note; "Kuvan alla".
+- exit-ticket.json: "todennäköisesti", drying a drop accepted.
+- sim.js, lang/fi.json: ice legend, "vedestä jäätynyt".
 
-- content/fi/KE1/ke1-5: lesson.md (5 photos, figures), inquiry.json, exit-ticket.json, meta.json
-- exercises/: 20 tasks (8/7/5, 8 with figures), solutions.md
-- lessons/KE1/ke1-5: figures.py, answers.py, lesson-answers.py, sim-spec.md
-- assets/sims/ke1/ke1-5/sim.js (cooling curve), tests/sims/ke1-5.json
-- assets/shared/sim-esikatselu: ke1-5.webp, manifest.json
-- lang/fi.json sims.ke1-5, glossary.json (12 terms), example-names.json, scripts/ci_durations.json
-
-For the teacher: opening question reworded to "Mikä on kemian mielessä puhdas aine, ja onko mehu sellainen?"; one worked example with parts a and b instead of two; home experiment in an optional box; safety sentences need approval.
+Not done, left to teacher: Koe 1 waste and accident instruction. No safety sentence added or changed.
