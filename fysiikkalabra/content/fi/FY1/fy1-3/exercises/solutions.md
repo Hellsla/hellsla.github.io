@@ -190,7 +190,7 @@ Kymmenen kierroksen mittaus pienentää reaktioajan suhteellista osuutta: virhea
 **Sijoitus:** $N \ge \dfrac{0{,}2\,\text{s}}{0{,}01 \cdot 1{,}5\,\text{s}} = 13{,}33\ldots$
 **Vastaus:** Heilahduksia täytyy mitata vähintään $14$, koska $N$ on kokonaisluku ja $13$ ei riitä ($0{,}2\,\text{s} : (13 \cdot 1{,}5\,\text{s}) \approx 1{,}03\,\%$).
 **Järkevyys:** Tarkistus: $N = 14$ antaa $\Delta T = 0{,}2\,\text{s} : 14 \approx 0{,}0143\,\text{s}$ ja $0{,}0143\,\text{s} : 1{,}5\,\text{s} \approx 0{,}95\,\%$, joten vaatimus täyttyy. Yhden heilahduksen mittaus antaisi epävarmuudeksi $0{,}2\,\text{s} : 1{,}5\,\text{s} \approx 13\,\%$.
-**Mallivastaus:** Reaktioajan virhe ei kasva ajan pituuden mukana, vaan se on suunnilleen sama alussa ja lopussa. Pitkä mittaus jaetaan monelle heilahdukselle, jolloin yhteen heilahdukseen tuleva osuus pienenee. Toistaminen pienentää myös satunnaisvirhettä keskiarvon avulla.
+**Mallivastaus:** Reaktioajan aiheuttama virhe ei kasva mitattavan ajan mukana, vaan se on suunnilleen yhtä suuri lyhyessä ja pitkässä mittauksessa. Pitkä mittaus jaetaan monelle heilahdukselle, jolloin yhteen heilahdukseen tuleva osuus pienenee. Toistaminen pienentää myös satunnaisvirhettä keskiarvon avulla.
 
 ## fy1-3-L3-04
 **Annettu:** taulukon kahdeksan aikaa; kuudes tulos $2{,}97\,\text{s}$ poikkeaa muista, ja laboratoriopäiväkirjassa on sen kohdalla merkintä, että kello pysäytettiin myöhään

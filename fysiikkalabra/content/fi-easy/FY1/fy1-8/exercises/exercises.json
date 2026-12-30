@@ -35,7 +35,7 @@
     {
       "id": "fy1-8-L1-04",
       "level": 1,
-      "text": "Pöydän pituus mitataan viisi kertaa viivoittimella: $24{,}1\\,\\text{cm}$, $24{,}4\\,\\text{cm}$, $24{,}0\\,\\text{cm}$, $24{,}3\\,\\text{cm}$ ja $24{,}2\\,\\text{cm}$. Epävarmuus arvioidaan puolena mittausten vaihteluvälistä. Kuinka suuri epävarmuus on?",
+      "text": "Kirjan pituus mitataan viisi kertaa viivoittimella: $24{,}1\\,\\text{cm}$, $24{,}4\\,\\text{cm}$, $24{,}0\\,\\text{cm}$, $24{,}3\\,\\text{cm}$ ja $24{,}2\\,\\text{cm}$. Epävarmuus arvioidaan puolena mittausten vaihteluvälistä. Kuinka suuri epävarmuus on?",
       "answer": 0.2,
       "unit": "cm",
       "tolerance": 0.02,

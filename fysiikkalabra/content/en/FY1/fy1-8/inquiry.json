@@ -198,7 +198,7 @@
         },
         {
           "text": "The formula is wrong: the distance should be calculated by dividing the uncertainty by the speed.",
-          "feedback": "The formula is correct. The shortest time is $t_\\text{min} = \\Delta t : \\varepsilon_\\text{max}$ and the distance is $s = v\\,t_\\text{min}$. Dividing the uncertainty by the speed would give a combination of seconds and speed that has no unit of distance."
+          "feedback": "The formula is correct. The shortest time is $t_\\text{min} = \\Delta t : \\varepsilon_\\text{max}$ and the distance is $s = v\\,t_\\text{min}$. If the uncertainty were divided by the speed, the unit of the result would be $\\text{s}^2/\\text{m}$, which is not a unit of distance."
         },
         {
           "text": "The uncertainty should be converted to milliseconds before substituting.",

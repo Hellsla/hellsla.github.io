@@ -211,7 +211,7 @@ The mean of series B is closer to the true value, although its scatter is larger
 **Substitution:** $N \ge \dfrac{0.2\,\text{s}}{0.01 \cdot 1.5\,\text{s}} = 13.33\ldots$
 **Answer:** At least $14$ swings must be timed, because $N$ is an integer and $13$ is not enough ($0.2\,\text{s} : (13 \cdot 1.5\,\text{s}) \approx 1.03\,\%$).
 **Reasonableness:** Check: $N = 14$ gives $\Delta T = 0.2\,\text{s} : 14 \approx 0.0143\,\text{s}$ and $0.0143\,\text{s} : 1.5\,\text{s} \approx 0.95\,\%$, so the requirement is met. Timing a single swing would give the uncertainty $0.2\,\text{s} : 1.5\,\text{s} \approx 13\,\%$.
-**Model answer:** The error from reaction time does not grow with the length of the time; it is about the same at the start and at the end. A long measurement is divided among many swings, so the share per swing becomes smaller. Repeating also reduces random error through the mean.
+**Model answer:** The error caused by reaction time does not grow with the time being measured; it is about the same in a short and in a long measurement. A long measurement is divided among many swings, so the share per swing becomes smaller. Repeating also reduces random error through the mean.
 
 ## fy1-3-L3-04
 **Given:** the eight times of the table; the sixth result $2.97\,\text{s}$ differs from the others, and the laboratory notebook has a note at it that the clock was stopped late

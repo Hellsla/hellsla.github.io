@@ -198,7 +198,7 @@
         },
         {
           "text": "Kaava on väärä: matka pitäisi laskea jakamalla epävarmuus nopeudella.",
-          "feedback": "Kaava on oikein. Lyhin aika on $t_\\text{min} = \\Delta t : \\varepsilon_\\text{max}$ ja matka $s = v\\,t_\\text{min}$. Epävarmuuden jakaminen nopeudella antaisi sekuntien ja nopeuden yhdistelmän, jolla ei ole matkan yksikköä."
+          "feedback": "Kaava on oikein. Lyhin aika on $t_\\text{min} = \\Delta t : \\varepsilon_\\text{max}$ ja matka $s = v\\,t_\\text{min}$. Jos epävarmuus jaettaisiin nopeudella, tuloksen yksikkö olisi $\\text{s}^2/\\text{m}$, joka ei ole matkan yksikkö."
         },
         {
           "text": "Epävarmuus pitäisi muuttaa millisekunneiksi ennen sijoitusta.",
