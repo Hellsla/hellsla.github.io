@@ -1,0 +1,17 @@
+{"slides": {
+  "title": [],
+  "why": [],
+  "terrace": [],
+  "order": [],
+  "greet": [["fr-bonjour"], ["fr-excusez", "left2"]],
+  "choose": [["fr-voudrais", "left2"]],
+  "veux": [["fr-voudrais", "left3"]],
+  "ask": [],
+  "bill": [["fr-addition", "left2"]],
+  "pay": [],
+  "coffee": [],
+  "tu": [["fr-vous", "g1"], ["fr-tu", "g2"]],
+  "waiter": [],
+  "summary": [],
+  "sounds": []
+}}

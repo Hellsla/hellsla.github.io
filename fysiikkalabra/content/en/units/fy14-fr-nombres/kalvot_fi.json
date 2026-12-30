@@ -1,0 +1,317 @@
+{
+ "title": "Luvut ja hinnat",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Laske** sataan",
+    "Sano ja ymmärrä **hintoja**",
+    "Lukujen ääntäminen"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Yhdeksänkymmentäseitsemän",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi 97 on yksi vaikeimmista hinnoista tunnistaa ranskalaisessa kaupassa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "market",
+   "title": "Ostoksilla",
+   "left": [
+    {
+     "p": "ITER-vierailulla ostat tavaroita: kahvin, voileivän, bussilipun, postikortin. Joka kerta joku sanoo hinnan ranskaksi, nopeasti.",
+     "f": false
+    },
+    {
+     "p": "Tilanne on harjoittelua varten, ja kaikki hinnat on keksitty.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/market",
+     "f": false,
+     "credit": "A morning market in the old town of Aix-en-Provence. Photo: Lauri Hellsten, © all rights reserved"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "small",
+   "title": "0–19",
+   "left": [
+    {
+     "p": "Luvuilla 0–16 on omat sanansa. 17–19 ovat kymmenen ja seitsemän ja niin edelleen.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/small",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "tens",
+   "title": "Kymmenet 60:een",
+   "left": [
+    {
+     "p": "Ykköset lisätään yhdysmerkillä. Luvuissa 21, 31, 41, 51 ja 61 sanotaan ja yksi: et un.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/tens",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "build",
+   "title": "Laske kahdellakymmenellä",
+   "left": [
+    {
+     "p": "70:stä 99:ään Ranskassa lasketaan kahdenkymmenen avulla. **Miten 80 muodostetaan?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "$4 \\cdot 20$",
+       "right": true
+      },
+      {
+       "text": "$8 \\cdot 10$"
+      },
+      {
+       "text": "$60 + 20$"
+      }
+     ]
+    },
+    {
+     "p": "Quatre-vingts on $4 \\cdot 20$, vähän kuin vanhan englannin four score.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "seventy",
+   "title": "70–100",
+   "left": [
+    {
+     "fig": "kalvo/seventy",
+     "f": false
+    },
+    {
+     "p": "70:stä ja 90:stä jatketaan luvuilla 10–19. Quatre-vingts saa s:n vain, kun sen perään ei tule lukua. 100 on cent.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "belgium",
+   "title": "Septante ja nonante",
+   "left": [
+    {
+     "p": "Belgiassa ja Sveitsissä sanotaan **septante** (70) ja **nonante** (90).",
+     "f": false
+    },
+    {
+     "p": "Kolmessa Sveitsin kantonissa (Vaud, Valais, Fribourg) 80 on **huitante**.",
+     "f": true
+    },
+    {
+     "p": "Ranskassa kuulet soixante-dix ja quatre-vingt-dix.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "euros",
+   "title": "Hinnat euroina",
+   "left": [
+    {
+     "p": "Yksi euro on 100 **centimes**. Ranskassa käytetään desimaalipilkkua ja € tulee luvun jälkeen.",
+     "f": false
+    },
+    {
+     "p": "Sano **euros** eurojen ja senttien väliin.",
+     "f": false
+    },
+    {
+     "p": "2,50 € = deux euros cinquante",
+     "f": false
+    },
+    {
+     "p": "1,80 € = un euro quatre-vingts",
+     "f": false
+    },
+    {
+     "p": "0,90 € = quatre-vingt-dix centimes",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/price",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "ask",
+   "title": "Kysy, jos et ymmärrä",
+   "left": [
+    {
+     "p": "**C'est combien ?** Paljonko se maksaa?",
+     "f": false
+    },
+    {
+     "p": "**Ça fait combien ?** Paljonko se tekee yhteensä?",
+     "f": true
+    },
+    {
+     "p": "**Vous pouvez répéter, s'il vous plaît ?** Voisitteko toistaa?",
+     "f": true
+    },
+    {
+     "p": "**Vous pouvez l'écrire, s'il vous plaît ?** Voisitteko kirjoittaa sen?",
+     "f": true
+    },
+    {
+     "p": "**Plus lentement, s'il vous plaît.** Hitaammin, kiitos.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "final",
+   "title": "Six, dix, sept, huit",
+   "left": [
+    {
+     "p": "Six ja dix päättyvät selvään s:ään yksinään: SIS, DIS.",
+     "f": false
+    },
+    {
+     "p": "Konsonantin edellä s on mykkä: six croissants, si krwa-SÃ.",
+     "f": true
+    },
+    {
+     "p": "Sept on SET ja huit on YIT: ranskan u on suomen y.",
+     "f": true
+    },
+    {
+     "p": "Sanan vingt lopun gt ja sanan cent t ovat mykkiä: VẼ, SÃ. Luvuissa 21–29 vingt-sanan t kuuluu (vẽt-DÖ), luvuissa 81–99 ei koskaan: quatre-vingt-un on ka-trö-vẽ-Ẽ.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "liaison",
+   "title": "Sidonta euros-sanan kanssa",
+   "left": [
+    {
+     "p": "Euro alkaa vokaalilla, joten mykkä loppukonsonantti sidotaan siihen.",
+     "f": false
+    },
+    {
+     "p": "Samoin: dix euros di-zö-RO, un euro ẽ-nö-RO.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/liaisons",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "z",
+   "title": "Piilevä z",
+   "left": [
+    {
+     "p": "**Miksi sanoissa deux euros kuuluu z mutta sanoissa deux croissants ei?**",
+     "f": false
+    },
+    {
+     "p": "Euro alkaa vokaalilla, joten sanan deux mykkä loppukonsonantti sidotaan siihen. Konsonantin edellä x pysyy mykkänä.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/z",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "sovella",
+   "id": "catch",
+   "title": "Nappaa hinta",
+   "left": [
+    {
+     "p": "Kuulet **quatre-vingt-dix-sept euros**: ka-trö-vẽ-di-se-tö-RO. **Mitä maksat?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "87 €"
+      },
+      {
+       "text": "97 €",
+       "right": true
+      },
+      {
+       "text": "77 €"
+      }
+     ]
+    },
+    {
+     "p": "$4 \\cdot 20 + 17 = 97$. Kuuntele loppua: paino on viimeisellä tavulla, ja se kertoo ykköset.",
+     "f": true
+    }
+   ]
+  }
+ ]
+}

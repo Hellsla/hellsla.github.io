@@ -1,0 +1,338 @@
+{
+ "title": "At a research centre in Provence",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**CEA**, CNRS and Cadarache",
+    "**Ask** for help and the way",
+    "Floors and countries in French"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "One quiet valley",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why do researchers from so many countries work in one quiet valley in Provence?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "labs",
+   "title": "Science in France",
+   "left": [
+    {
+     "p": "The **CEA** was created in 1945 under Charles de Gaulle, first for atomic energy. Since 2010 its name has included alternative energies. Nine centres in France (cea.fr, 2026).",
+     "f": false
+    },
+    {
+     "p": "The **CNRS** was founded in 1939. It is the largest public research body in Europe (staff figure from 2021) and does fundamental research in every field.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/labs",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "cadarache",
+   "title": "Cadarache",
+   "left": [
+    {
+     "p": "**Cadarache** is one of the CEA's centres. Research there began in 1959, and over 5,000 people work on energy.",
+     "f": false
+    },
+    {
+     "p": "Fission reactors and their fuel, nuclear waste, solar energy and fusion.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/site",
+     "credit": "Photo: Johannes Reimer, CC BY 4.0, via Wikimedia Commons",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "west",
+   "title": "WEST holds a plasma",
+   "left": [
+    {
+     "p": "The tokamak Tore Supra (1988–2010) was rebuilt as **WEST**. Its plasma records:",
+     "f": false
+    },
+    {
+     "fig": "kalvo/west",
+     "f": "g1"
+    },
+    {
+     "p": "In 2025 the CEA called it a world record for plasma duration in a tokamak, 25 % longer than China's EAST had managed a few weeks before.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "minutes",
+   "title": "How long is that?",
+   "left": [
+    {
+     "p": "In February 2025 WEST held a plasma for $1\\,337\\,\\text{s}$. **How many minutes is that?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "≈ 13 min"
+      },
+      {
+       "text": "≈ 22 min",
+       "right": true
+      },
+      {
+       "text": "≈ 39 min"
+      }
+     ]
+    },
+    {
+     "p": "$1\\,337\\,\\text{s} / 60 \\approx 22.3\\,\\text{min}$, which is over 22 minutes.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "iter",
+   "title": "ITER is not part of the CEA",
+   "left": [
+    {
+     "p": "**ITER** is a separate international organisation, built next to the Cadarache centre.",
+     "f": false
+    },
+    {
+     "p": "28 June 2005, Moscow: the partners chose Cadarache instead of Rokkasho in Japan. The ITER Agreement was signed in Paris on 21 November 2006.",
+     "f": true
+    },
+    {
+     "p": "Seven members: China, the European Union, India, Japan, Korea, Russia and the United States.",
+     "f": true
+    },
+    {
+     "p": "As of November 2026, the start of research operation is planned for 2034.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tulkitse",
+   "id": "where",
+   "title": "Where is it?",
+   "left": [
+    {
+     "p": "**Find the Durance, Aix-en-Provence and the star.**",
+     "f": false
+    },
+    {
+     "p": "Cadarache and ITER are in **Saint-Paul-lez-Durance**, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur: dry hills and oak woods, about 35 km north of Aix-en-Provence.",
+     "f": true
+    },
+    {
+     "p": "An international school opened in nearby Manosque in 2007 for the children of the staff.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/map",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "polite",
+   "title": "A polite request",
+   "left": [
+    {
+     "p": "At a research centre you speak to adults at work, so you use **vous**.",
+     "f": false
+    },
+    {
+     "p": "1. Get attention: **Excusez-moi** or **Pardon**, with madame or monsieur.",
+     "f": false
+    },
+    {
+     "p": "2. Say what you need: **Je cherche …** (I am looking for) or **Où est … ?** (Where is …?)",
+     "f": false
+    },
+    {
+     "p": "3. Be polite: **s'il vous plaît**.",
+     "f": false
+    },
+    {
+     "p": "4. Thank: **Merci beaucoup, c'est très gentil.** The answer is often Je vous en prie.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "way",
+   "title": "Directions",
+   "left": [
+    {
+     "p": "**à gauche** on the left  ·  **à droite** on the right",
+     "f": false
+    },
+    {
+     "p": "**tout droit** straight on",
+     "f": false
+    },
+    {
+     "p": "**au bout du couloir** at the end of the corridor",
+     "f": false
+    },
+    {
+     "p": "**à côté de …** next to …  ·  **en face de …** opposite …",
+     "f": false
+    },
+    {
+     "p": "**au rez-de-chaussée** on the ground floor",
+     "f": false
+    },
+    {
+     "p": "**au premier étage** on the first floor (one level up)",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "floor",
+   "title": "Which floor?",
+   "left": [
+    {
+     "p": "A receptionist says your meeting room is **au premier étage**. **Do you stay on the ground floor or go up one level?**",
+     "f": false
+    },
+    {
+     "p": "Go up one level. In Finland the premier étage is the toinen kerros.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/floors",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "sovella",
+   "id": "plan",
+   "title": "Find your way",
+   "left": [
+    {
+     "p": "You are at the star. **Where is the library? Say it in French.**",
+     "f": false
+    },
+    {
+     "p": "**C'est à gauche, la deuxième porte.** It is on the left, the second door.",
+     "f": true
+    },
+    {
+     "p": "**Le laboratoire est au premier étage.**",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "say",
+   "title": "Introduce and ask",
+   "left": [
+    {
+     "p": "**Je m'appelle … Je suis lycéen / lycéenne.** (lukiolainen)",
+     "f": false
+    },
+    {
+     "p": "**Je viens de Finlande, d'Espoo, près d'Helsinki.**",
+     "f": false
+    },
+    {
+     "p": "**Nous visitons ITER avec notre classe. J'ai rendez-vous avec …**",
+     "f": false
+    },
+    {
+     "p": "**Qu'est-ce que vous faites ici ? Vous venez d'où ?**",
+     "f": false
+    },
+    {
+     "p": "**Vous pouvez m'aider, s'il vous plaît ? Vous pouvez répéter plus lentement ?**",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "countries",
+   "title": "From which country?",
+   "left": [
+    {
+     "p": "**de** / **d'**: feminine countries, and every singular country that starts with a vowel.",
+     "f": false
+    },
+    {
+     "p": "**du**: masculine. **des**: plural.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/countries",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

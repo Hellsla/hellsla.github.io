@@ -1,0 +1,317 @@
+{
+ "title": "Numbers and prices",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Count** to 100",
+    "Say and catch **prices**",
+    "The sounds of numbers"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Ninety-seven",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why is 97 one of the hardest prices to catch in a French shop?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "market",
+   "title": "Buying things",
+   "left": [
+    {
+     "p": "On a visit to ITER you buy things: a coffee, a sandwich, a bus ticket, a postcard. Every time someone tells you a price in French, quickly.",
+     "f": false
+    },
+    {
+     "p": "This is a scenario for practice, and every price is invented.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/market",
+     "f": false,
+     "credit": "A morning market in the old town of Aix-en-Provence. Photo: Lauri Hellsten, © all rights reserved"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "small",
+   "title": "0–19",
+   "left": [
+    {
+     "p": "0–16 have their own words. 17–19 are ten and seven and so on.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/small",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "tens",
+   "title": "The tens to 60",
+   "left": [
+    {
+     "p": "Add the units with a hyphen. For 21, 31, 41, 51 and 61 you say and one: et un.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/tens",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "build",
+   "title": "Count with twenties",
+   "left": [
+    {
+     "p": "From 70 to 99 France counts with twenties. **How is 80 built?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "$4 \\cdot 20$",
+       "right": true
+      },
+      {
+       "text": "$8 \\cdot 10$"
+      },
+      {
+       "text": "$60 + 20$"
+      }
+     ]
+    },
+    {
+     "p": "Quatre-vingts is $4 \\cdot 20$, a little like the old English four score.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "seventy",
+   "title": "70–100",
+   "left": [
+    {
+     "fig": "kalvo/seventy",
+     "f": false
+    },
+    {
+     "p": "From 70 and 90 count on with 10–19. Quatre-vingts has an s only when no number follows. 100 is cent.",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "belgium",
+   "title": "Septante and nonante",
+   "left": [
+    {
+     "p": "In Belgium and Switzerland people say **septante** (70) and **nonante** (90).",
+     "f": false
+    },
+    {
+     "p": "In three Swiss cantons (Vaud, Valais, Fribourg) 80 is **huitante**.",
+     "f": true
+    },
+    {
+     "p": "In France you will hear soixante-dix and quatre-vingt-dix.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "euros",
+   "title": "Prices in euros",
+   "left": [
+    {
+     "p": "One euro is 100 **centimes**. French writes a decimal comma and puts € after the number.",
+     "f": false
+    },
+    {
+     "p": "Say **euros** between the euros and the cents.",
+     "f": false
+    },
+    {
+     "p": "2,50 € = deux euros cinquante",
+     "f": false
+    },
+    {
+     "p": "1,80 € = un euro quatre-vingts",
+     "f": false
+    },
+    {
+     "p": "0,90 € = quatre-vingt-dix centimes",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/price",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "ask",
+   "title": "Ask when you miss it",
+   "left": [
+    {
+     "p": "**C'est combien ?** How much is it?",
+     "f": false
+    },
+    {
+     "p": "**Ça fait combien ?** How much does it come to?",
+     "f": true
+    },
+    {
+     "p": "**Vous pouvez répéter, s'il vous plaît ?** Could you repeat, please?",
+     "f": true
+    },
+    {
+     "p": "**Vous pouvez l'écrire, s'il vous plaît ?** Could you write it down, please?",
+     "f": true
+    },
+    {
+     "p": "**Plus lentement, s'il vous plaît.** More slowly, please.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "final",
+   "title": "Six, dix, sept, huit",
+   "left": [
+    {
+     "p": "Six and dix end in a clear s when they stand alone: SIS, DIS.",
+     "f": false
+    },
+    {
+     "p": "Before a consonant the s is silent: six croissants, si krwa-SÃ.",
+     "f": true
+    },
+    {
+     "p": "Sept is SET and huit is YIT: the French u is the Finnish y.",
+     "f": true
+    },
+    {
+     "p": "The final gt of vingt and t of cent are silent: VẼ, SÃ. In 21–29 the t of vingt is heard (vẽt-DÖ), never in 81–99: quatre-vingt-un is ka-trö-vẽ-Ẽ.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "liaison",
+   "title": "Liaison with euros",
+   "left": [
+    {
+     "p": "Euro starts with a vowel, so a silent final consonant is linked to it.",
+     "f": false
+    },
+    {
+     "p": "Also: dix euros di-zö-RO, un euro ẽ-nö-RO.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/liaisons",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "z",
+   "title": "A hidden z",
+   "left": [
+    {
+     "p": "**Why do you hear a z in deux euros but not in deux croissants?**",
+     "f": false
+    },
+    {
+     "p": "Euro starts with a vowel, so the silent final consonant of deux is linked to it. Before a consonant the x stays silent.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/z",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "sovella",
+   "id": "catch",
+   "title": "Catch the price",
+   "left": [
+    {
+     "p": "You hear **quatre-vingt-dix-sept euros**: ka-trö-vẽ-di-se-tö-RO. **What do you pay?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "87 €"
+      },
+      {
+       "text": "97 €",
+       "right": true
+      },
+      {
+       "text": "77 €"
+      }
+     ]
+    },
+    {
+     "p": "$4 \\cdot 20 + 17 = 97$. Listen for the end: the stress is on the last syllable, and it tells you the units.",
+     "f": true
+    }
+   ]
+  }
+ ]
+}

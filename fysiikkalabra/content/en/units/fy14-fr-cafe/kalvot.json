@@ -1,0 +1,340 @@
+{
+ "title": "Au café: a role-play",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Order** a drink and food",
+    "Ask the **price** and the bill",
+    "**Pay** and thank"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "About ten phrases",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Why can about ten short phrases get you through a whole café visit in France?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "terrace",
+   "title": "On a terrace",
+   "left": [
+    {
+     "p": "After a long morning at ITER, you sit down at a café terrace in Provence with a friend. The waiter comes to your table.",
+     "f": false
+    },
+    {
+     "p": "The café, its menu and its prices are invented for practice.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/terrace",
+     "credit": "A café terrace on the Rue de Buci in Paris. Photo: zoetnet, CC BY 2.0, via Wikimedia Commons",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "order",
+   "title": "A simple order",
+   "left": [
+    {
+     "p": "A visit to a café follows a simple order, and each step has its own phrase.",
+     "f": false
+    },
+    {
+     "p": "Greet, order, ask, ask for the bill, pay and thank.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "greet",
+   "title": "1. Greet",
+   "left": [
+    {
+     "p": "When the waiter comes, say **Bonjour, madame** or **Bonjour, monsieur** before anything else.",
+     "f": false
+    },
+    {
+     "p": "Call a waiter with **S'il vous plaît !** or **Excusez-moi !**",
+     "f": true
+    },
+    {
+     "p": "Not with Garçon !: it is old-fashioned, and many waiters find it rude.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "choose",
+   "title": "2. Order",
+   "left": [
+    {
+     "p": "The waiter asks **Vous avez choisi ?** or **Vous désirez ?**",
+     "f": false
+    },
+    {
+     "p": "Answer: **Je voudrais …** (I would like) or **Je vais prendre …** (I'll have), and s'il vous plaît.",
+     "f": true
+    },
+    {
+     "p": "**Et avec ça ?** means anything else?",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/waiter",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "veux",
+   "title": "Voudrais or veux?",
+   "left": [
+    {
+     "p": "**Which sentence do you use with a waiter?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Je veux un café."
+      },
+      {
+       "text": "Je voudrais un café.",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**Je veux** (I want) is grammatically correct but sounds like a demand, as in English. **Je voudrais** (I would like) is the polite form.",
+     "f": true
+    },
+    {
+     "p": "Short orders are fine when they end politely: Un café, s'il vous plaît.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "ask",
+   "title": "3. Ask",
+   "left": [
+    {
+     "p": "**Qu'est-ce que vous avez comme sandwichs ?** What kind of sandwiches do you have?",
+     "f": false
+    },
+    {
+     "p": "**Qu'est-ce qu'il y a dans la quiche ?** What is in the quiche?",
+     "f": true
+    },
+    {
+     "p": "**C'est combien, le croque-monsieur ?** How much is the croque-monsieur?",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "bill",
+   "title": "No bill yet",
+   "left": [
+    {
+     "p": "You have finished your coffee and the waiter has not brought the bill. **What do you say?**",
+     "f": false
+    },
+    {
+     "p": "**L'addition, s'il vous plaît.**",
+     "f": true
+    },
+    {
+     "p": "In France the waiter usually does not hurry you, and the bill often comes only when you ask for it.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "pay",
+   "title": "4. Pay and thank",
+   "left": [
+    {
+     "p": "**Je peux payer par carte ?** Or pay in cash (en espèces).",
+     "f": false
+    },
+    {
+     "p": "The service charge is already included in French prices by law (service compris), so a tip is not required.",
+     "f": true
+    },
+    {
+     "p": "Many people round up a small bill: **Gardez la monnaie.** (Keep the change.)",
+     "f": true
+    },
+    {
+     "p": "Then **Merci, bonne journée !** and **Au revoir !**",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "coffee",
+   "title": "Coffee words",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "A small cup of strong black coffee; with milk or cream; with a little milk foam; longer and weaker.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "tu",
+   "title": "Vous or tu?",
+   "left": [
+    {
+     "p": "**What do you say to the waiter, and what to your friend?**",
+     "f": false
+    },
+    {
+     "p": "The waiter is an adult you do not know: **vous**, even if you are only two teenagers at the table.",
+     "f": "g1"
+    },
+    {
+     "p": "With your friend you say **tu**: Tu prends quoi ? (What are you having?)",
+     "f": "g2"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/talk",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "waiter",
+   "title": "The waiter may also say",
+   "left": [
+    {
+     "p": "**Sur place ou à emporter ?** To eat here or to take away?",
+     "f": false
+    },
+    {
+     "p": "**Ça fait …** That comes to …",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "summary",
+   "title": "Your phrases",
+   "left": [
+    {
+     "p": "**Bonjour, madame / monsieur. Excusez-moi !**",
+     "f": false
+    },
+    {
+     "p": "**Je voudrais un thé, s'il vous plaît.**",
+     "f": false
+    },
+    {
+     "p": "**Je vais prendre un croissant.**",
+     "f": false
+    },
+    {
+     "p": "**C'est combien, la tarte ?**",
+     "f": false
+    },
+    {
+     "p": "**L'addition, s'il vous plaît. Voilà.**",
+     "f": false
+    },
+    {
+     "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "sounds",
+   "title": "Say it",
+   "left": [
+    {
+     "p": "**Je voudrais un café, s'il vous plaît.** žö vu-DRÈ ẽ ka-FE, sil vu PLÈ",
+     "f": false
+    },
+    {
+     "p": "The s of vous is silent before a consonant.",
+     "f": true
+    },
+    {
+     "p": "**L'addition, s'il vous plaît.** la-di-SJÕ: -tion sounds like sjõ.",
+     "f": true
+    },
+    {
+     "p": "**Un croissant et un jus d'orange.** ẽ krwa-SÃ e ẽ žy do-RÃŽ: the t of croissant and et is silent.",
+     "f": true
+    }
+   ]
+  }
+ ]
+}

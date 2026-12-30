@@ -1,0 +1,340 @@
+{
+ "title": "Au café: roolileikki",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Tilaa** juotavaa ja syötävää",
+    "Kysy **hinta** ja pyydä lasku",
+    "**Maksa** ja kiitä"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Noin kymmenen lausetta",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miten noin kymmenellä lyhyellä lauseella pärjää koko kahvilakäynnin Ranskassa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "terrace",
+   "title": "Terassilla",
+   "left": [
+    {
+     "p": "Pitkän aamun jälkeen ITERissä istahdat ystäväsi kanssa kahvilan terassille Provencessa. Tarjoilija tulee pöytäänne.",
+     "f": false
+    },
+    {
+     "p": "Kahvila, sen ruokalista ja hinnat on keksitty harjoittelua varten.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/terrace",
+     "credit": "A café terrace on the Rue de Buci in Paris. Photo: zoetnet, CC BY 2.0, via Wikimedia Commons",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "order",
+   "title": "Yksinkertainen järjestys",
+   "left": [
+    {
+     "p": "Kahvilakäynti etenee yksinkertaisessa järjestyksessä, ja joka vaiheella on oma lauseensa.",
+     "f": false
+    },
+    {
+     "p": "Tervehdi, tilaa, kysy, pyydä lasku, maksa ja kiitä.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "greet",
+   "title": "1. Tervehdi",
+   "left": [
+    {
+     "p": "Kun tarjoilija tulee, sano ennen mitään muuta **Bonjour, madame** tai **Bonjour, monsieur**.",
+     "f": false
+    },
+    {
+     "p": "Kutsu tarjoilijaa: **S'il vous plaît !** tai **Excusez-moi !**",
+     "f": true
+    },
+    {
+     "p": "Älä huuda Garçon !: se on vanhanaikaista, ja moni tarjoilija pitää sitä töykeänä.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "choose",
+   "title": "2. Tilaa",
+   "left": [
+    {
+     "p": "Tarjoilija kysyy **Vous avez choisi ?** tai **Vous désirez ?** (Oletteko valinneet? Mitä saisi olla?)",
+     "f": false
+    },
+    {
+     "p": "Vastaa: **Je voudrais …** (haluaisin) tai **Je vais prendre …** (otan) ja lisää s'il vous plaît.",
+     "f": true
+    },
+    {
+     "p": "**Et avec ça ?** tarkoittaa: tuleeko muuta?",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/waiter",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "veux",
+   "title": "Voudrais vai veux?",
+   "left": [
+    {
+     "p": "**Kumman lauseen sanot tarjoilijalle?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Je veux un café."
+      },
+      {
+       "text": "Je voudrais un café.",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**Je veux** (haluan) on kieliopillisesti oikein mutta kuulostaa vaatimukselta, kuten englannin I want. **Je voudrais** (haluaisin) on kohtelias muoto.",
+     "f": true
+    },
+    {
+     "p": "Lyhyt tilaus käy, kun sen lopettaa kohteliaasti: Un café, s'il vous plaît.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "ask",
+   "title": "3. Kysy",
+   "left": [
+    {
+     "p": "**Qu'est-ce que vous avez comme sandwichs ?** Millaisia voileipiä teillä on?",
+     "f": false
+    },
+    {
+     "p": "**Qu'est-ce qu'il y a dans la quiche ?** Mitä piirakassa (quiche) on?",
+     "f": true
+    },
+    {
+     "p": "**C'est combien, le croque-monsieur ?** Paljonko croque-monsieur maksaa?",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "bill",
+   "title": "Laskua ei näy",
+   "left": [
+    {
+     "p": "Olet juonut kahvisi, eikä tarjoilija ole tuonut laskua. **Mitä sanot?**",
+     "f": false
+    },
+    {
+     "p": "**L'addition, s'il vous plaît.** (Lasku, kiitos.)",
+     "f": true
+    },
+    {
+     "p": "Ranskassa tarjoilija ei yleensä hoputa, ja lasku tulee usein vasta, kun sitä pyytää.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "pay",
+   "title": "4. Maksa ja kiitä",
+   "left": [
+    {
+     "p": "**Je peux payer par carte ?** (Voinko maksaa kortilla?) Tai maksa käteisellä (en espèces).",
+     "f": false
+    },
+    {
+     "p": "Palvelumaksu sisältyy Ranskassa lain mukaan jo hintoihin (service compris), joten juomarahaa ei tarvitse antaa.",
+     "f": true
+    },
+    {
+     "p": "Moni pyöristää pienen laskun ylöspäin: **Gardez la monnaie.** (Pitäkää vaihtorahat.)",
+     "f": true
+    },
+    {
+     "p": "Sitten **Merci, bonne journée !** ja **Au revoir !**",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "coffee",
+   "title": "Kahvisanat",
+   "left": [
+    {
+     "fig": "kalvo/cups",
+     "f": false
+    },
+    {
+     "p": "Pieni kuppi vahvaa mustaa kahvia; maidon tai kerman kanssa; tilkka maitovaahtoa; pidempi ja miedompi kahvi.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "tu",
+   "title": "Vous vai tu?",
+   "left": [
+    {
+     "p": "**Miten puhut tarjoilijalle, entä ystävällesi?**",
+     "f": false
+    },
+    {
+     "p": "Tarjoilija on tuntematon aikuinen: **vous**, vaikka pöydässä olisi vain kaksi nuorta.",
+     "f": "g1"
+    },
+    {
+     "p": "Ystävälle sanot **tu**: Tu prends quoi ? (Mitä sinä otat?)",
+     "f": "g2"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/talk",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "waiter",
+   "title": "Tarjoilija voi myös sanoa",
+   "left": [
+    {
+     "p": "**Sur place ou à emporter ?** Syöttekö täällä vai otatteko mukaan?",
+     "f": false
+    },
+    {
+     "p": "**Ça fait …** Se tekee …",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "summary",
+   "title": "Omat lauseesi",
+   "left": [
+    {
+     "p": "**Bonjour, madame / monsieur. Excusez-moi !**",
+     "f": false
+    },
+    {
+     "p": "**Je voudrais un thé, s'il vous plaît.**",
+     "f": false
+    },
+    {
+     "p": "**Je vais prendre un croissant.**",
+     "f": false
+    },
+    {
+     "p": "**C'est combien, la tarte ?**",
+     "f": false
+    },
+    {
+     "p": "**L'addition, s'il vous plaît. Voilà.**",
+     "f": false
+    },
+    {
+     "p": "**Merci beaucoup. Bonne journée ! Au revoir !**",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "sounds",
+   "title": "Sano ääneen",
+   "left": [
+    {
+     "p": "**Je voudrais un café, s'il vous plaît.** žö vu-DRÈ ẽ ka-FE, sil vu PLÈ",
+     "f": false
+    },
+    {
+     "p": "Sanan vous s on mykkä konsonantin edellä.",
+     "f": true
+    },
+    {
+     "p": "**L'addition, s'il vous plaît.** la-di-SJÕ: -tion ääntyy sjõ.",
+     "f": true
+    },
+    {
+     "p": "**Un croissant et un jus d'orange.** ẽ krwa-SÃ e ẽ žy do-RÃŽ: sanojen croissant ja et t on mykkä.",
+     "f": true
+    }
+   ]
+  }
+ ]
+}

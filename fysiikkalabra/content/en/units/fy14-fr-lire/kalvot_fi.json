@@ -1,0 +1,319 @@
+{
+ "title": "Ranskankielinen uutinen ilman sanakirjaa",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Lue** ranskankielinen uutinen fuusiosta",
+    "Käytä **samannäköisiä** sanoja",
+    "Varo **pettäviä ystäviä**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Ilman sanakirjaa",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Kuinka paljon fuusiota käsittelevästä ranskankielisestä uutisesta ymmärrät muutaman viikon ranskan opintojen jälkeen?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "cafe",
+   "title": "Lehti pöydällä",
+   "left": [
+    {
+     "p": "(Kuvitellun) vierailusi viimeisenä aamuna syöt aamiaista kahvilassa Manosquessa. Paikallislehden tiedesivulla on sanat tokamak, Cadarache ja ITER. Sinulla ei ole sanakirjaa.",
+     "f": false
+    },
+    {
+     "p": "Uutisteksti on kirjoitettu tätä kurssia varten sanomalehden tyyliin; sen tiedot on tarkistettu CEA:n, EUROfusionin ja ITERin lähteistä marraskuussa 2026.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "gist",
+   "title": "Kuinka paljon ymmärrät?",
+   "left": [
+    {
+     "p": "Noin 200 sanan ranskankielinen uutinen, ei sanakirjaa, viisi minuuttia. **Arvaa nyt.**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Aiheen ja pääasiat",
+       "right": true
+      },
+      {
+       "text": "En juuri mitään"
+      },
+      {
+       "text": "Joka lauseen sana sanalta"
+      }
+     ]
+    },
+    {
+     "p": "Useimmat aloittelijat saavat selville aiheen ja pääasiat: nimet, luvut ja kansainväliset sanat kantavat ne.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "why-words",
+   "title": "Osaat enemmän kuin luulet",
+   "left": [
+    {
+     "p": "Englanti on lainannut hyvin paljon sanoja ranskasta ja latinasta, ja ruotsikin paljon ranskasta: trottoar (trottoir), paraply (parapluie), byrå (bureau).",
+     "f": false
+    },
+    {
+     "fig": "kalvo/chain",
+     "f": "g1"
+    },
+    {
+     "p": "Tiede käyttää kaikkialla samoja kansainvälisiä sanoja: plasma, tokamak, physiciens, projet.",
+     "f": "g2"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "five",
+   "title": "Viisi keinoa",
+   "left": [
+    {
+     "p": "1. Aloita helpoimmasta: otsikko, paikka, nimet, päivämäärät, luvut.",
+     "f": false
+    },
+    {
+     "p": "2. Käytä englannin, ruotsin tai suomen kaltaisia sanoja. Lue ne ääneen, jos kirjoitusasu peittää ne.",
+     "f": false
+    },
+    {
+     "p": "3. Käytä sanojen päätteitä.",
+     "f": false
+    },
+    {
+     "p": "4. Päättele yhteydestä: mitä lause vaatii?",
+     "f": false
+    },
+    {
+     "p": "5. Ohita se, mitä et tarvitse.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "first",
+   "title": "Ensisilmäys: nimet ja luvut",
+   "left": [
+    {
+     "p": "**Fusion nucléaire : record de durée à Cadarache**",
+     "f": false
+    },
+    {
+     "p": "Saint-Paul-lez-Durance (Bouches-du-Rhône). Le 12 février 2025, dans leur tokamak WEST, installé au centre de Cadarache, les physiciens du CEA ont maintenu un plasma pendant 1 337 secondes, soit plus de 22 minutes. Selon le CEA, ils ont battu un record mondial de durée : c'est 25 % de plus que le record du tokamak chinois EAST, établi quelques semaines plus tôt.",
+     "f": false
+    },
+    {
+     "p": "**Lue vain nimet ja luvut. Mistä teksti kertoo?** Fuusioennätyksestä ja ITERin etenemisestä.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "plasma",
+   "title": "Magneetit yhteydestä",
+   "left": [
+    {
+     "p": "Un plasma est un gaz très chaud, à plusieurs dizaines de millions de degrés. Aucun matériau ne résiste à cette température : la machine utilise donc des aimants très puissants pour garder le plasma loin des parois.",
+     "f": false
+    },
+    {
+     "p": "**Mitä ovat aimants? Mitä niiden pitää tehdä?**",
+     "f": "g1"
+    },
+    {
+     "p": "Ne pitävät kuuman kaasun erossa seinistä, joten niiden täytyy olla magneetteja.",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "iter",
+   "title": "ITER-kappale",
+   "left": [
+    {
+     "p": "Selon les chercheurs, ce résultat est important pour ITER, le grand projet international construit juste à côté. Sept membres participent au projet : la Chine, l'Union européenne, l'Inde, le Japon, la Corée, la Russie et les États-Unis. Leur objectif : produire 500 mégawatts de puissance de fusion avec seulement 50 mégawatts de chauffage. Attention : ITER ne produira pas d'électricité. C'est une expérience scientifique.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/power",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "site",
+   "title": "Työmaa",
+   "left": [
+    {
+     "p": "Le chantier avance. En juillet 2026, les équipes ont installé le sixième des neuf modules qui forment le cœur de la machine, avec presque six mois d'avance sur le calendrier. Selon le calendrier actuel, les premières expériences scientifiques commenceront en 2034.",
+     "f": false
+    },
+    {
+     "p": "**Mikä on le chantier? Mitkä sanat kertovat sen?**",
+     "f": "g1"
+    },
+    {
+     "p": "Rakennustyömaa: se etenee, ja ryhmät asensivat sinne moduuleja.",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "vertaa",
+   "id": "truefalse",
+   "title": "Vrai vai faux?",
+   "left": [
+    {
+     "p": "**Aiempi ennätys tehtiin Japanissa.**",
+     "f": false
+    },
+    {
+     "p": "Faux: le record du tokamak chinois EAST. Se tehtiin Kiinassa.",
+     "f": true
+    },
+    {
+     "p": "**ITER tuottaa sähköä Provenceen.**",
+     "f": "g1"
+    },
+    {
+     "p": "Faux: ITER ne produira pas d'électricité. Se on tieteellinen koe.",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "actuel",
+   "title": "Samannäköinen sana",
+   "left": [
+    {
+     "p": "Teksti päättyy: « Selon le calendrier actuel … » **Mitä actuel tarkoittaa?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "todellinen"
+      },
+      {
+       "text": "nykyinen",
+       "right": true
+      },
+      {
+       "text": "tarkka"
+      }
+     ]
+    },
+    {
+     "p": "Actuel on pettävä ystävä: le calendrier actuel on nykyinen aikataulu. Actuellement tarkoittaa nykyisin, ei itse asiassa.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "friends",
+   "title": "Pettävät ystävät",
+   "left": [
+    {
+     "p": "**actuel** nykyinen · **éventuellement** mahdollisesti (ei lopulta)",
+     "f": false
+    },
+    {
+     "p": "**une expérience** koe tai kokemus",
+     "f": false
+    },
+    {
+     "p": "**un milliard** miljardi, $10^{9}$ (ei miljoona)",
+     "f": false
+    },
+    {
+     "p": "**un billion** biljoona, $10^{12}$",
+     "f": false
+    },
+    {
+     "p": "**une librairie** kirjakauppa (ei kirjasto)",
+     "f": false
+    },
+    {
+     "p": "**le calendrier** kalenteri mutta myös aikataulu",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "endings",
+   "title": "Sanojen päätteet",
+   "left": [
+    {
+     "p": "Monella ranskan päätteellä on säännöllinen englannin vastine.",
+     "f": false
+    },
+    {
+     "p": "**Mitä réacteur tarkoittaa?** Reaktoria.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/endings",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "summary",
+   "title": "Osittainenkin on oikeaa",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Osittainen ymmärtäminen on oikeaa ymmärtämistä:** aihe, tosiasiat ja luvut ovat jo suurin osa uutisesta.",
+     "f": false
+    }
+   ],
+   "pen": false,
+   "layout": "hero"
+  }
+ ]
+}
