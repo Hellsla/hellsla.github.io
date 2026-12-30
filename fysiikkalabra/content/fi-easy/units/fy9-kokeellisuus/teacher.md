@@ -10,7 +10,7 @@
 - **Kotona: Tehtävät.** Kymmenen koetehtävää. Jokainen tekee vähintään yhden koesuunnitelman (Sisäpelikenkien pito tai Rypsiöljyn lämpeneminen), tehtävän Raportti pudotuskokeesta ja kuvaajatehtävän Heilurin pituus ja jaksonaika ja arvioi ne pisteytysohjeella. Tehtävät Rantakiven tiheys ja Polkupyörän jarrutusmatka ovat lisäharjoitusta. Liukukitkan mittaus ja Käämin magneettikenttä ja virhelähteet täydentävät kuvaajatehtäviä. Pitkät 15 pisteen tehtävät Vanhan pariston sisäinen resistanssi (kytkentäkaavio ja virheen suunta) ja Akryylilevyn taitekerroin (sädekuvio ja mittausalueen valinta) yhdistävät moduuleja. Niistä riittää yksi. Heilurin tehtävä kannattaa piirtää millimetripaperille tai taulukkolaskennalla, kuten kokeessa.
 
 ## Lähtötasotestin käyttö
-- Yli kaksi väärää vastausta kysymyksissä 1, 2 ja 4 (virheiden lajit, resoluutio): ohjaa opiskelija luvun *Mittaaminen ja mittauksen luotettavuus* teoriaan ennen Tehtäviä.
+- Vähintään kaksi väärää vastausta kysymyksissä 1, 2 ja 4 (virheiden lajit, resoluutio): ohjaa opiskelija luvun *Mittaaminen ja mittauksen luotettavuus* teoriaan ennen Tehtäviä.
 - Väärä vastaus kysymyksessä 5 (kulmakerroin): luku *Graafinen esitys ja suoran sovittaminen* ja Sovellan tehtävä ”Jousivakio kuvaajasta”.
 - Väärä vastaus kysymyksissä 3 ja 6 (muuttujat, johtopäätös): luku *Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi*.
 

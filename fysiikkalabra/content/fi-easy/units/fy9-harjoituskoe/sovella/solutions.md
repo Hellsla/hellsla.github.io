@@ -228,7 +228,7 @@ $$
 **Periaate:** Johdon lämpötila nousee, kunnes johdosta siirtyy ympäristöön yhtä suuri teho kuin johdossa syntyy. Lämmön siirtyminen riippuu siitä, kuinka suuri osa pinnasta koskettaa vapaasti ilmaa.
 **Mallivastaus:** Johdossa syntyy sama lämpöteho, noin $110\,\text{W}$, oli johto kelalla tai auki. Auki levitetty johto luovuttaa eli antaa lämpöä ilmaan koko pinnaltaan. Siksi se lämpenee vain vähän. Kelalla kierrokset ovat tiiviisti toistensa päällä. Ne lämmittävät toisiaan, ja vain kelan ulkopinta luovuttaa lämpöä ilmaan.
 
-Siksi lämpötila nousee paljon korkeammaksi, ennen kuin luovutettu teho on yhtä suuri kuin syntyvä teho. Kuparin resistanssi kasvaa, kun lämpötila nousee. Se lisää lämpenemistä vähän. Kuuma eristys voi pehmetä ja sulaa. Silloin syntyy oikosulku tai tulipalo. Siksi jatkojohto kelataan kokonaan auki, kun siihen kytketään suuri kuorma.
+Siksi lämpötila nousee paljon korkeammaksi, ennen kuin luovutettu teho on yhtä suuri kuin syntyvä teho. Kuparin resistanssi kasvaa, kun lämpötila nousee. Se lisää lämpenemistä vähän. Kuuma eristys voi pehmetä ja sulaa. Silloin voi syntyä oikosulku tai tulipalo. Siksi jatkojohto kelataan kokonaan auki, kun siihen kytketään suuri kuorma.
 
 ### Yleisiä virheitä
 - a-kohdassa käytetään vain yhden johtimen pituutta $25{,}0\,\text{m}$. Silloin resistanssi on vain puolet oikeasta.

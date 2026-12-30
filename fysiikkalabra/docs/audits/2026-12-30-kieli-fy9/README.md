@@ -4,7 +4,7 @@ Päivä 2026-12-30. Luettelo tehtiin ensin, ja korjaukset samaan pull requestiin
 
 ## Mitä tehtiin
 
-**976 rivistä 961 on tehty, 10 jätettiin tekemättä ja 5 odottaa opettajaa** (`asia.md`). Rivi 808 tehtiin opettajan hyväksymällä sanamuodolla (B 1197).
+**976 rivistä 966 on tehty ja 10 jätettiin tekemättä.** Viimeiset viisi riviä (114, 560, 647, 870 ja 871) tehtiin opettajan hyväksymillä sanamuodoilla (B 1220, kohdat 85–89; `asia.md`). Rivi 808 tehtiin opettajan hyväksymällä sanamuodolla (B 1197).
 
 - Osa ehdotuksista tehtiin toisella sanamuodolla kuin taulukossa, kun lause luettiin osana kappalettaan. Lopullinen teksti on lähdetiedostossa.
 - Tarkistuskysymysten kriteerit ovat menneessä muodossa ("Kerroin", "Laskin") kaikissa yksiköissä, myös niissä, joita luettelossa ei mainittu.

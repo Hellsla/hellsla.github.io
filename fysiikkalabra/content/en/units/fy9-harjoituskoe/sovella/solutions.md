@@ -228,7 +228,7 @@ $$
 **Principle:** The temperature of the cord rises until it transfers as much power to the surroundings as is produced in it. The transfer of heat depends on how much of the surface is freely in contact with the air.
 **Model answer:** The same heating power, about $110\,\text{W}$, is produced in the cord whether it is on the reel or spread out. A cord that is spread out gives off heat to the air from its whole surface, so it warms only a little. On a reel the turns lie tightly on top of each other: they heat each other, and only the outer surface of the reel gives off heat to the air.
 
-The temperature therefore rises much higher before the power given off equals the power produced. The resistance of copper increases as the temperature rises, which adds a little to the heating. Hot insulation can soften and melt, which causes a short circuit or a fire. That is why an extension cord is unwound completely when a large load is connected to it.
+The temperature therefore rises much higher before the power given off equals the power produced. The resistance of copper increases as the temperature rises, which adds a little to the heating. Hot insulation can soften and melt, which can cause a short circuit or a fire. That is why an extension cord is unwound completely when a large load is connected to it.
 
 ### Yleisiä virheitä
 - In part a only the length of one conductor, $25.0\,\text{m}$, is used, which halves the resistance.
