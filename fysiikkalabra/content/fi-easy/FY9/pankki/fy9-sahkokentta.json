@@ -515,7 +515,7 @@
     "fy6-14"
    ],
    "nimi": "LED ei syty",
-   "kysymys": "Oppilas kytkee LEDin ja etuvastuksen sarjaan paristoon. LED ei pala. Kun hän kääntää LEDin toisin päin, se syttyy. Mikä selittää havainnon?",
+   "kysymys": "Opiskelija kytkee LEDin ja etuvastuksen sarjaan paristoon. LED ei pala. Kun hän kääntää LEDin toisin päin, se syttyy. Mikä selittää havainnon?",
    "choices": [
     {
      "text": "LED oli aluksi rikki, ja kääntäminen korjasi sen jotenkin.",

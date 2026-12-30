@@ -4,13 +4,14 @@ Päivä 2026-12-30. Luettelo tehtiin ensin, ja korjaukset samaan pull requestiin
 
 ## Mitä tehtiin
 
-**976 rivistä 960 on tehty, 10 jätettiin tekemättä ja 6 odottaa opettajaa** (`asia.md`).
+**976 rivistä 961 on tehty, 10 jätettiin tekemättä ja 5 odottaa opettajaa** (`asia.md`). Rivi 808 tehtiin opettajan hyväksymällä sanamuodolla (B 1197).
 
 - Osa ehdotuksista tehtiin toisella sanamuodolla kuin taulukossa, kun lause luettiin osana kappalettaan. Lopullinen teksti on lähdetiedostossa.
 - Tarkistuskysymysten kriteerit ovat menneessä muodossa ("Kerroin", "Laskin") kaikissa yksiköissä, myös niissä, joita luettelossa ei mainittu.
 - Sisältörivit (B 910) tehtiin myös englanniksi ja selkosuomeksi silloin, kun sama virhe oli niissä. Vastaukset, avaimet, vaihtoehtojen järjestys ja tehtävien lukuarvot eivät muuttuneet. Uusia lukuja on vain järkevyystarkasteluissa.
 - Aiemmin hyväksyttyjen lauseiden kielikorjaukset ovat omassa commitissaan. Ne voi yhdistää vasta, kun B 1192 ja B 1193 ovat `main`-haaran tiedostossa `docs/hyvaksynnat.md`.
 - Kuvista muuttui vain yksi alt-teksti (nro 910). Piirroksiin ja näkyviin merkintöihin ei koskettu, joten ennen ja jälkeen -kuvia ei ole.
+- "Oppilas" vaihdettiin sanaan "opiskelija". Kohtia oli yksi (selkosuomen tehtäväpankki `fy9-sahkokentta`).
 - Yhteisiin tiedostoihin kuuluvia rivejä ei ollut: `jaetut.json` on tyhjä.
 
 ### Katselmoinnit ja tarkistukset
@@ -19,7 +20,7 @@ Kolme deltakatselmointia: 97 kohdetta (45 osiota kieliversioineen, 14 tehtäväp
 
 - Fysiikan katselmoija sai koko vanha → uusi -luettelon ja tarkisti kaikki 38 sisältöriviä laskemalla tai tehtävän tiedoista. Yhtään riviä ei peruttu.
 - Kielen katselmoija antoi ensin kolme FAILia (liike s6 d, voimat s7 d selkosuomi, moderni röntgen). Ne korjattiin, samoin kaikkien katselmoijien pienet huomiot muutamaa makuasiaa lukuun ottamatta.
-- Sivut on katsottu selaimessa leveyksillä 390 ja 1280 px. Vanha vika, johon tämä työ ei koske: `fy9-energia/unit.md` rivi 429 vuotaa 390 px:n leveydellä 29 px yli, kun lohko avataan (sama kaikilla kielillä).
+- Sivut on katsottu selaimessa leveyksillä 390 ja 1280 px. Vanha ylivuoto korjattiin: `fy9-energia/teacher.md` rivin 3 kaava vuoti 390 px:n leveydellä 29 px yli, kun lohko avattiin (sama kaikilla kielillä). Kaava jaettiin kahteen osaan, sisältö ei muuttunut.
 
 ### Ei tehdä: makuasia
 

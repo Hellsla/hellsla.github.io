@@ -652,7 +652,7 @@
    "type": "choice",
    "fold": "Kertaustesti FY6",
    "title": "16. Mittarit",
-   "prompt": "Opiskelija haluaa mitata pöytälampun läpi kulkevan sähkövirran ja lampun napojen välisen jännitteen yleismittareilla. Miten mittarit kytketään?",
+   "prompt": "Opiskelija haluaa mitata paristoon kytketyn pienen lampun läpi kulkevan sähkövirran ja lampun napojen välisen jännitteen yleismittareilla. Miten mittarit kytketään?",
    "choices": [
     {
      "text": "Virtamittari sarjaan lampun kanssa ja jännitemittari rinnan lampun kanssa.",
