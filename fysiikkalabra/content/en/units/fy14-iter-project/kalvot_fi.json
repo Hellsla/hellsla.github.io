@@ -1,0 +1,381 @@
+{
+ "title": "ITER: miksi, missä ja kuka",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Miksi yksi **yhteinen** kone",
+    "Paikka ja seitsemän **jäsentä**",
+    "**Suunnitelmat** ja päivämäärät"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Yksi kone, monta kilpailijaa",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi usein eri mieltä olevat maat rakentaisivat yhden fuusiokoneen yhdessä?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Eteläranskalaisella kukkulalla noin 5000 ihmistä tekee sitä (2026). Jotkin osat painavat satoja tonneja; kone ei ole vielä tehnyt ensimmäistä plasmaansa."
+  },
+  {
+   "type": "teoria",
+   "id": "tokamak",
+   "title": "ITER on tokamak",
+   "left": [
+    {
+     "p": "Renkaan muotoinen tyhjiökammio; käämit tekevät renkaan suuntaisen kentän, joka ohjaa varattuja hiukkasia.",
+     "f": false
+    },
+    {
+     "p": "**Keskuskäämi** ajaa **plasmavirtaa** kuin muuntajassa. Virran kenttä kiertää viivat spiraaleiksi.",
+     "f": "g1"
+    },
+    {
+     "p": "**Stellaraattorissa** kierre tulee ulkoisista käämeistä.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tokamak",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Miksi jakaa yksi kone?",
+   "left": [
+    {
+     "p": "Osapuolet rakensivat yhden yhteisen koneen monen kansallisen sijaan. **Mikä oli tärkein syy?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Liian kallis ja riskialtis yhdelle maalle.",
+       "right": true
+      },
+      {
+       "text": "Laki kieltää yhtä maata rakentamasta sitä."
+      },
+      {
+       "text": "Vain yksi paikka sopi siihen."
+      }
+     ]
+    },
+    {
+     "p": "**A.** Enemmän tehoa ulos kuin sisään vaatii valtavan koneen ja uutta tekniikkaa.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/size",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Jakaminen yhdistää myös monen laboratorion osaamisen, ja sillä oli kylmän sodan jälkeen poliittista arvoa. Jokainen jäsen saa kaikki tieteelliset tulokset ja immateriaalioikeudet."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "story",
+   "title": "Genevestä ITERiin",
+   "left": [
+    {
+     "fig": "kalvo/story",
+     "f": false
+    },
+    {
+     "p": "Gorbatšov ehdotti sitä Reaganille Genevessä. EY, Japani, Neuvostoliitto ja USA suunnittelivat sen yhdessä.",
+     "f": false
+    },
+    {
+     "p": "*ITER* on myös latinaa: ”tie”.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "members",
+   "title": "Seitsemän jäsentä",
+   "left": [
+    {
+     "p": "Kiina, EU, Intia, Japani, Korea, Venäjä, USA. EU isäntänä maksaa $45{,}6\\,\\%$, muut kukin $9{,}1\\,\\%$.",
+     "f": false
+    },
+    {
+     "p": "Pääosin **luontoissuorituksina**: noin yhdeksän kymmenesosaa valmiina osina, ei rahana.",
+     "f": "g1"
+    },
+    {
+     "p": "**ITER-järjestö** kokoaa koneen ja käyttää sitä.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/share",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Jokaisella jäsenellä on kansallinen virasto, joka tekee sopimukset oman teollisuutensa kanssa; Euroopan virasto on Fusion for Energy. Pääjohtaja vuoden 2022 lokakuusta on Pietro Barabaschi; ITER-neuvosto tekee suuret päätökset."
+  },
+  {
+   "type": "pohdi",
+   "id": "france",
+   "title": "Kuka maksaa?",
+   "left": [
+    {
+     "p": "”ITER on ranskalainen hanke, joten Ranska maksaa sen.” **Mikä on vialla?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/aerial",
+     "f": false,
+     "credit": "Kuva: Oak Ridge National Laboratory, CC BY 2.0, Wikimedia Commons (2017)"
+    },
+    {
+     "p": "Se kuuluu seitsemälle jäsenelle. EU maksaa suurimman osan, pääosin omien tehtaidensa osina.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "site",
+   "title": "Paikan valinta",
+   "left": [
+    {
+     "fig": "kalvo/offers",
+     "f": false
+    },
+    {
+     "p": "Joulukuussa 2003 ministerit jakautuivat: Cadarache vai Rokkasho.",
+     "f": false
+    },
+    {
+     "p": "Moskovassa **28.6.2005**: Cadarache. Japani sai hyvityksen: Broader Approach -hankkeet, kuten JT-60SA.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero",
+   "notes": "EU valitsi Cadarachen ainoaksi ehdokkaakseen marraskuussa 2003; Kanada vetäytyi joulukuussa 2003. Ensimmäinen pääjohtaja Kaname Ikeda oli japanilainen. Paikka täytti geologiset, hydrologiset ja seismiset vaatimukset."
+  },
+  {
+   "type": "pohdi",
+   "id": "host",
+   "title": "Mitä isäntä saa?",
+   "left": [
+    {
+     "p": "**Mitä Ranska ja EU saavat ja maksavat isäntänä? Mitä muut saavat?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pit",
+     "f": false,
+     "credit": "Kuva: Oak Ridge National Laboratory, CC BY 2.0, Wikimedia Commons (2018)"
+    },
+    {
+     "p": "Työtä ja urakoita, mutta EU maksaa eniten ja Ranska rakensi tiet ja koulun. Muut maksavat vähemmän ja saavat kaikki tulokset.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Ranska valmisteli 180 hehtaarin alueen ja 42 hehtaarin tasanteen, avasi Manosqueen kansainvälisen koulun ja sovitti 104 km teitä raskaimmille osille."
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Uusi suunnitelma",
+   "left": [
+    {
+     "p": "Vuonna 2016 ensimmäinen plasma suunniteltiin vuodelle 2025. Vuonna 2024 tehtiin uusi suunnitelma. **Milloin ensimmäiset kokeet alkavat sen mukaan?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "2027"
+      },
+      {
+       "text": "2030"
+      },
+      {
+       "text": "2034",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** Tutkimuskäyttö 2034, D–T 2039. Nämä ovat suunnitelmia, eivät tuloksia.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Vuoden 2024 suunnitelma jättää varhaisen koeplasman pois ja aloittaa valmiimmalla koneella."
+  },
+  {
+   "type": "tulkitse",
+   "id": "schedule",
+   "title": "Kaksi suunnitelmaa",
+   "left": [
+    {
+     "fig": "kalvo/schedule",
+     "f": false
+    },
+    {
+     "p": "**Montako vuotta myöhemmin D–T-käyttö on vuoden 2024 suunnitelmassa?**",
+     "f": false
+    },
+    {
+     "p": "$2039 - 2035 = 4$ vuotta.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "delay",
+   "title": "Miksi viivästys?",
+   "left": [
+    {
+     "p": "Pandemia hidasti tehtaita; ainutkertaiset osat olivat vaikeita; aikataulut olivat optimistisia.",
+     "f": false
+    },
+    {
+     "p": "Vuonna 2022 astian lohkojen hitsausreunat olivat väärän muotoisia ja jäähdytysputkissa oli säröjä.",
+     "f": "g1"
+    },
+    {
+     "p": "Korjaukset ja muutokset: noin viisi miljardia euroa lisää.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coil",
+     "f": false,
+     "credit": "Kuva: Johannes Reimer, CC BY 4.0, Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Jakaminen tuo myös organisatorisia haasteita: tuhansia rajapintoja eri maiden osien välillä ja päätökset seitsemän jäsenen kesken omine budjetteineen. Yhdysvallat erosi 1998 ja palasi 2003."
+  },
+  {
+   "type": "teoria",
+   "id": "progress",
+   "title": "Kokoonpano 2026",
+   "left": [
+    {
+     "p": "Heinäkuussa 2026 kuudes yhdeksästä **tyhjiöastian** moduulista laskettiin kuiluun, noin puoli vuotta uutta aikataulua edellä.",
+     "f": false
+    },
+    {
+     "p": "Marraskuussa 2026 seurasi seitsemäs.",
+     "f": "g1"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/solenoid",
+     "f": false,
+     "credit": "Kuva: Oak Ridge National Laboratory, CC BY 2.0, Wikimedia Commons (2016): keskussolenoidin moduuli"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "sovella",
+   "id": "date",
+   "title": "Päivämäärän lukeminen",
+   "left": [
+    {
+     "fig": "kalvo/news18",
+     "f": false
+    },
+    {
+     "p": "**Oliko lehti väärässä?**",
+     "f": false
+    },
+    {
+     "p": "Ei: se kertoi silloisen suunnitelman. Se korvattiin 2024, joten kerro aina, minkä vuoden suunnitelmaa lainaat.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "pohdi",
+   "id": "errors",
+   "title": "Etsi virheet",
+   "left": [
+    {
+     "fig": "kalvo/news26",
+     "f": false
+    },
+    {
+     "p": "**Mitä pitää korjata?**",
+     "f": false
+    },
+    {
+     "p": "Rakentajia on seitsemän jäsentä; $500\\,\\text{MW}$ on fuusioteho, ei sähköä; 2025 oli vuoden 2016 suunnitelma.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "back",
+   "title": "Voiko se onnistua?",
+   "left": [
+    {
+     "p": "**Anna yksi syy onnistumiselle, yksi sitä vastaan ja oma johtopäätöksesi. Mitkä tiedot ovat suunnitelmia?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Puolesta: kokoonpano etenee nopeammin. Vastaan: monta viivästystä. Vuodet 2034 ja 2039 ovat suunnitelmia.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  }
+ ]
+}

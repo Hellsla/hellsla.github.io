@@ -1,0 +1,382 @@
+{
+ "title": "Suuret koneet ja maailmanpolitiikka: 1970-luvulta 1985:een",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Neutraalisuihkut** ja radioaallot",
+    "**Suprajohtavat** magneetit",
+    "Raha ja Geneven **huippukokous**"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Miksi niin suuria?",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Mikä sai fuusiokoneet kasvamaan niin suuriksi 1970- ja 1980-luvuilla?**",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Vuoden 1968 T-3-tokamak mahtui yhteen huoneeseen; JET (1983) on katedraalin kokoisessa hallissa, ja sen maksoi kokonainen maaryhmä."
+  },
+  {
+   "type": "teoria",
+   "id": "problems",
+   "title": "Kolme ongelmaa",
+   "left": [
+    {
+     "p": "Hyödyllinen plasma tarvitsee noin $100$ miljoonaa K, riittävän **tiheyden** ja riittävän pitkään säilyvän energian. Varhaiset tokamakit saavuttivat noin kymmenen miljoonaa K.",
+     "f": false
+    },
+    {
+     "p": "Siis lisää **kuumennusta**, voimakkaampia **magneetteja** ja **paljon suurempia koneita**, koska suurempi plasma menettää lämpöä hitaammin.",
+     "f": "g1"
+    },
+    {
+     "fig": "kalvo/needs",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "p1",
+   "title": "Kuumentaminen virralla",
+   "left": [
+    {
+     "p": "Plasmavirta kuumentaa plasmaa kuten virta vedenkeittimessä. Kuumemmalla plasmalla on **pienempi resistanssi**. **Mitä tälle kuumennukselle tapahtuu?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Se heikkenee.",
+       "right": true
+      },
+      {
+       "text": "Se voimistuu."
+      },
+      {
+       "text": "Se pysyy samana."
+      }
+     ]
+    },
+    {
+     "p": "**A.** $P = RI^2$: sama virta, pienempi $R$, pienempi teho. Yli $20$–$30$ miljoonan K:n se ei riitä.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/current",
+     "f": false
+    }
+   ],
+   "cols": "c55"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "heating",
+   "title": "Virran lisäksi",
+   "left": [
+    {
+     "p": "**Neutraalisuihku**: ionit kiihdytetään kymmeniin keV:hen ja tehdään sitten **neutraaleiksi**, jottei kenttä poikkeuta niitä.",
+     "f": false
+    },
+    {
+     "p": "**Radioaallot** hiukkasten kiertoliikkeen taajuudella.",
+     "f": "g1"
+    },
+    {
+     "p": "Princetonin PLT: noin $60$ miljoonaa K 24.7.1978.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heating",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c46",
+   "notes": "Tulos esiteltiin Innsbruckin konferenssissa elokuussa 1978: tokamak pystyi reaktorin vaatimiin lämpötiloihin. Tiheyttä ja koossapitoaikaa piti vielä parantaa."
+  },
+  {
+   "type": "pohdi",
+   "id": "neutral",
+   "title": "Miksi neutraaleja?",
+   "left": [
+    {
+     "fig": "kalvo/beam",
+     "f": false
+    },
+    {
+     "p": "**Miksi suihkun hiukkaset tehdään neutraaleiksi ennen kuin ne menevät sisään?**",
+     "f": false
+    },
+    {
+     "p": "Magneettinen voima kääntäisi ionit pois. Neutraalit atomit lentävät sisään, ionisoituvat ja jäävät loukkuun.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "magnets",
+   "title": "Voimakkaammat magneetit",
+   "left": [
+    {
+     "p": "Kuparikäämeillä on resistanssi: voimakas kenttä vaatii valtavan tehon, joten pulssit olivat lyhyitä.",
+     "f": false
+    },
+    {
+     "p": "**Suprajohteella**, joka jäähdytetään nestehe­liumilla muutamaan kelviniin, **ei ole resistanssia**.",
+     "f": "g1"
+    },
+    {
+     "p": "T-7 (1979) oli ensimmäinen suprajohtava tokamak; suuremman T-15:n ensimmäinen plasma oli 1988.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stamp",
+     "f": false,
+     "credit": "Kuva: Mariluna (skannaus), public domain, Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c64"
+  },
+  {
+   "type": "ennusta",
+   "id": "p2",
+   "title": "Öljykriisi",
+   "left": [
+    {
+     "p": "Vuonna 1973 USA käytti fuusioon noin $40$ miljoonaa dollaria vuodessa; sitten tuli öljykriisi. **Arvioi vuosibudjetti 1978.**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Noin 40 miljoonaa."
+      },
+      {
+       "text": "Noin 80 miljoonaa."
+      },
+      {
+       "text": "Noin 330 miljoonaa.",
+       "right": true
+      }
+     ]
+    },
+    {
+     "p": "**C.** $332$ miljoonaa, noin kahdeksankertainen.",
+     "f": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/oil",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "notes": "Öljysaarto kesti lokakuusta 1973 maaliskuuhun 1974 ja teki energiaturvallisuudesta poliittisen painopisteen."
+  },
+  {
+   "type": "tulkitse",
+   "id": "budget",
+   "title": "Rahaa fuusiolle",
+   "left": [
+    {
+     "fig": "kalvo/budget",
+     "f": false
+    },
+    {
+     "p": "**Kuinka paljon budjetti kasvoi vuosina 1978–1984?**",
+     "f": false
+    },
+    {
+     "p": "$332$:sta $469$ miljoonaan: noin $1{,}4$-kertaiseksi, paljon hitaammin kuin 1973–1978.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "machines",
+   "title": "Suuret koneet",
+   "left": [
+    {
+     "p": "**TFTR** (USA, 1982) poltti D–T-polttoainetta vuodesta 1993: $10{,}7\\,\\text{MW}$ fuusiotehoa 1994.",
+     "f": false
+    },
+    {
+     "p": "**JET** (Eurooppa, Culham): ensimmäinen plasma 25.6.1983. **JT-60** (Japani): 1985.",
+     "f": "g1"
+    },
+    {
+     "p": "**INTOR** (vuodesta 1978): neljän mahdin yhteinen tutkimus. Sitä ei rakennettu.",
+     "f": "g2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/jet",
+     "f": false,
+     "credit": "Kuva: EFDA JET, CC BY-SA 3.0, Wikimedia Commons"
+    }
+   ],
+   "layout": "side",
+   "cols": "c55",
+   "notes": "Öljykriisin rahat tekivät koneet mahdollisiksi. Neuvostoliitossa suprajohtava T-15 seurasi 1988."
+  },
+  {
+   "type": "tulkitse",
+   "id": "size",
+   "title": "Kaksi sädettä",
+   "left": [
+    {
+     "fig": "kalvo/radius",
+     "f": false
+    },
+    {
+     "p": "**Millä koneella putken säde $r$ on suurin, ja mitä hyötyä suuresta plasmasta on?**",
+     "f": false
+    },
+    {
+     "p": "JET, $r = 1{,}25\\,\\text{m}$: lämmön täytyy kulkea pidempään, joten se säilyy kauemmin.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "esimerkki",
+   "id": "beam-ex",
+   "title": "Nopeat atomit",
+   "left": [
+    {
+     "p": "PLT:n suihkut antoivat deuteriumatomeille $E_\\text{k} = 40\\,\\text{keV}$. $m = 3{,}344 \\cdot 10^{-27}\\,\\text{kg}$. **Laske vauhti.**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/beamfast",
+     "f": false
+    }
+   ],
+   "layout": "side",
+   "cols": "c55"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "beam-sol",
+   "title": "Liike-energia",
+   "left": [
+    {
+     "math": "E_\\text{k} = 40 \\cdot 10^{3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 6{,}408 \\cdot 10^{-15}\\,\\text{J}",
+     "f": "g1"
+    },
+    {
+     "math": "v = \\sqrt{\\frac{2E_\\text{k}}{m}} = \\sqrt{\\frac{2 \\cdot 6{,}408 \\cdot 10^{-15}\\,\\text{J}}{3{,}344 \\cdot 10^{-27}\\,\\text{kg}}}",
+     "f": "g2"
+    },
+    {
+     "answer": "$v \\approx 1{,}96 \\cdot 10^{6}\\,\\text{m/s}$, noin $0{,}65\\,\\%$ valon nopeudesta",
+     "f": "g3"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/beamfast",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "pen": true,
+   "notes": "Klassinen kaava riittää, koska vauhti on paljon valon nopeutta pienempi. Atomit ovat paljon nopeampia kuin plasman ionit (noin 5 keV 60 miljoonassa K) ja jakavat energiaansa törmäyksissä."
+  },
+  {
+   "type": "teoria",
+   "id": "geneva",
+   "title": "Geneve 1985",
+   "left": [
+    {
+     "p": "19.–21.11.1985: Gorbatšov ja Reagan tapaavat. Aseista ei päästä sopuun, mutta Gorbatšov ehdottaa **yhteistä fuusiokoetta**.",
+     "f": false
+    },
+    {
+     "p": "Vuodesta 1987 neljä osapuolta suunnitteli sitä: **ITER**, latinaksi *tie*. ITER-sopimus allekirjoitettiin 21.11.2006.",
+     "f": "g1"
+    },
+    {
+     "fig": "kalvo/geneva",
+     "f": false
+    }
+   ],
+   "layout": "hero",
+   "notes": "Idea tuli Gorbatšovin neuvonantajalta, fuusiofyysikko Jevgeni Velihovilta. Marraskuussa 2026 vuoden 2024 suunnitelman mukaan tutkimuskäyttö alkaa 2034 ja D–T-käyttö 2039: nämä ovat suunnitelmia, eivät tuloksia."
+  },
+  {
+   "type": "pohdi",
+   "id": "easier",
+   "title": "Miksi fuusio eikä aseet?",
+   "left": [
+    {
+     "fig": "kalvo/geneva",
+     "f": false
+    },
+    {
+     "p": "**Asevalvonnasta ei sovittu. Miksi fuusio oli helpompi? Anna kaksi syytä.**",
+     "f": false
+    },
+    {
+     "p": "Fuusiovoima oli vuosikymmenten päässä, joten se ei antanut kummallekaan sotilaallista etua. Koneet olivat yhdelle liian kalliita.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "sovella",
+   "id": "news-err",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "fig": "kalvo/news",
+     "f": false
+    },
+    {
+     "p": "Sanomalehden väite elokuussa 1978. **Mikä on suurin virhe?**",
+     "f": false
+    },
+    {
+     "p": "Lämpötila on vain yksi kolmesta ehdosta: **tiheys** ja **koossapitoaika** olivat vielä kaukana, eikä D–T-polttoainetta ollut käytetty.",
+     "f": true
+    }
+   ],
+   "layout": "hero",
+   "notes": "Tänäkään päivänä yksikään fuusiokone ei ole tuottanut sähköä (marraskuu 2026). Voimaloita koskeva ennuste on väite, ei tulos."
+  }
+ ]
+}
