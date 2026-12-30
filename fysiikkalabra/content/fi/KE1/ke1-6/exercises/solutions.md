@@ -65,7 +65,7 @@
 **Periaate:** Hiekan massa saadaan punnitusten erotuksena, ja massaprosentti on sen osuus seoksen massasta.
 **Kaava:** $$\begin{aligned} &m(\text{hiekka}) \\ &= m(\text{astia+hiekka}) \\ &\quad - m(\text{astia}) \\ &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki massat ovat grammoina.
-**Sijoitus:** $$\begin{aligned} m(\text{hiekka}) &= 50{,}50\,\text{g} - 45{,}30\,\text{g} \\ &= 5{,}20\,\text{g} \\ &\text{massaprosentti(hiekka)} \\ &= \dfrac{5{,}20\,\text{g}}{8{,}00\,\text{g}} \cdot 100\,\% \\ &= 65{,}0\,\% \end{aligned}$$
+**Sijoitus:** $$\begin{aligned} m(\text{hiekka}) &= m(\text{astia+hiekka}) \\ &\quad - m(\text{astia}) \\ &= 50{,}50\,\text{g} - 45{,}30\,\text{g} \\ &= 5{,}20\,\text{g} \\ &\text{massaprosentti(hiekka)} \\ &= \dfrac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \\ &= \dfrac{5{,}20\,\text{g}}{8{,}00\,\text{g}} \cdot 100\,\% \\ &= 65{,}0\,\% \end{aligned}$$
 **Vastaus:** $65{,}0\,\%$, kolme merkitsevää numeroa kuten massoissa.
 **Järkevyys:** $5{,}20\,\text{g}$ on vähän yli puolet $8{,}00\,\text{g}$:sta, joten tulos on yli $50\,\%$.
 

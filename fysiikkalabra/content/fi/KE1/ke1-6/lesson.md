@@ -582,19 +582,23 @@ Tässä $m(\text{aine})$ on erotetun aineen massa ja $m(\text{seos})$ koko seoks
 
 ### Luokassa: paljonko seoksessa on hiekkaa?
 
-1. Punnitse hiekan ja suolan seos sekä erikseen kuiva suodatinpaperi ja tyhjä haihdutusmalja.
-2. Liuota suola veteen.
+Tarvitset suojalasit, vaa'an, kaksi keitinlasia, lasisauvan, suppilon, suodatinpaperin, haihdutusmaljan, lämmittimen, pihdit, vettä sekä hiekan ja suolan seosta. Seosta tarvitaan noin $4\,\text{g}$ ja vettä noin $30\,\textsf{ml}$.
+
+1. Punnitse hiekan ja suolan seosta noin $4\,\text{g}$ ja erikseen kuiva suodatinpaperi ja tyhjä haihdutusmalja.
+2. Liuota suola noin $30\,\textsf{ml}$:aan vettä ja sekoita lasisauvalla.
 3. Suodata seos. Huuhtele suodattimelle jäänyt hiekka.
 4. Kuivaa hiekka ja suodatinpaperi, punnitse ne yhdessä ja vähennä paperin massa.
-5. Haihduta suodos maljassa, kuivaa suola, punnitse malja ja suola ja vähennä maljan massa.
+5. Haihduta suodos maljassa ja kuivaa suola. Anna maljan jäähtyä ennen punnitsemista. Punnitse malja ja suola ja vähennä maljan massa.
 
-Kirjaa seoksen, kuivan hiekan ja kuivan suolan massa. Vaaka mittaa vain sen massan, joka kupilla on. Kosteaksi jäänyt näyte antaa liian suuren tuloksen, ja suodattimeen jäänyt tai roiskunut aine liian pienen. Vertaa hiekan ja suolan massojen summaa seoksen massaan.
+Kirjaa seoksen, suodatinpaperin, maljan, kuivan hiekan ja kuivan suolan massa. Vaaka mittaa vain sen massan, joka kupilla on. Kosteaksi jäänyt näyte antaa liian suuren tuloksen, ja suodattimeen jäänyt tai roiskunut aine liian pienen. Vertaa hiekan ja suolan massojen summaa seoksen massaan.
 
-**Turvallisuus.** Käytä suojalaseja koko työn ajan. Haihdutuksessa käytetään suojalaseja ja mietoa lämmitystä. Seosta ei haihduteta kuivaksi kovalla lämmöllä, koska suola roiskuu. Kuumaa astiaa käsitellään pihdeillä.
+**Turvallisuus.** Käytä suojalaseja koko työn ajan. Haihdutuksessa käytetään mietoa lämmitystä. Seosta ei haihduteta kuivaksi kovalla lämmöllä, koska suola roiskuu. Kuumaa astiaa käsitellään pihdeillä.
 
 Jos saat palovamman, jäähdytä sitä heti viileällä juoksevalla vedellä. Kerro opettajalle. Jos silmään roiskuu, huuhtele silmää heti runsaalla vedellä. Kerro opettajalle.
 
-Tislaus tehdään vain opettajan näytöksenä. Tislauksessa käytetään kiehumakiviä, eikä laitteisto saa olla umpinainen. Hiekka laitetaan sekajätteeseen ja pieni määrä ruokasuolaliuosta viemäriin koulun ohjeen mukaan. Rautajauhetta ei puhalleta.
+Tislaus tehdään vain opettajan näytöksenä. Tislauksessa käytetään kiehumakiviä, eikä laitteisto saa olla umpinainen.
+
+Hiekka laitetaan sekajätteeseen ja pieni määrä ruokasuolaliuosta viemäriin koulun ohjeen mukaan. Käytetty suodatinpaperi laitetaan sekajätteeseen hiekan mukana. Rautajauhetta ei puhalleta.
 
 ### Kromatografia
 
@@ -719,6 +723,7 @@ Kysytään hiekan massaprosenttia.
 ```latex
 \begin{aligned}
 &\text{massaprosentti(hiekka)} \\
+&= \frac{m(\text{hiekka})}{m(\text{seos})} \cdot 100\,\% \\
 &= \frac{4{,}30\,\text{g}}{12{,}50\,\text{g}} \cdot 100\,\% \\
 &= 34{,}4\,\%
 \end{aligned}
