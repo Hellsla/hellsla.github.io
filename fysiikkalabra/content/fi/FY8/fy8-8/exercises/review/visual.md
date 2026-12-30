@@ -1,14 +1,10 @@
-VERDICT: PASS
-CONTENT-HASH: 0edbb43d7e504139
+VERDICT: FAIL
+CONTENT-HASH: 44642f19cd9c9e20
 
 ## Blocking
-(none)
+- [Major] solutions.md L147: "-kertainen" without comparator. Write: "gammafotonin energia on noin $293\,000$-kertainen (eli $2{,}93 \cdot 10^{5}$-kertainen) vihreän valon fotonin energiaan verrattuna".
 
 ## Polish
-- [Minor] task 8-13 Järkevyys: a display chain sits inside parentheses, leaving "(" and ")." on separate lines; write the sum as its own sentence outside them (carried).
 
 ## Checked
-- Delta: own 390 px captures of preview/fy8-8.html (?ratkaisut=1), solution open: tasks 8-9, 8-13, 8-17 and 8-23 (all changed sentences). No KaTeX errors, page width 390, nothing clipped.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+batch delta review: open-exercises-L2-1280-4; solutions.md lines.

@@ -1,14 +1,10 @@
-VERDICT: PASS
-CONTENT-HASH: 6c04c6eb60604dc4
+VERDICT: FAIL
+CONTENT-HASH: 06298665cf595443
 
 ## Blocking
-(none)
+- [Major] lesson.md L117: "joka" attaches to "aallonpituus", as if the wavelength lifted the electron. Write: "Absorptiossa samoista kaavoista saadaan elektronin tasolta $E_\text{a}$ tasolle $E_\text{y}$ nostavan fotonin energia ja aallonpituus."
 
 ## Polish
-(none)
 
 ## Checked
-- Round 2 delta: own captures of the absorption paragraph at 390 and 1280 px (390 opened); existing theory-1280-3 for layout. The new sentence reads clearly; nothing shifted.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: contact-2, stage-selita-390-2; lesson.md L117.

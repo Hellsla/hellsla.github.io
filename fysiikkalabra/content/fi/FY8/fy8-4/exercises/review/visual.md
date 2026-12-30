@@ -1,17 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 95b233c0b6237328
+VERDICT: FAIL
+CONTENT-HASH: 9113be78bde2ccec
 
 ## Blocking
-(none)
+- [Major] exercises.json level1[7].choices[0].feedback: wrong object case "antamalla fotonille massa". Write: "... opiskelijan päättelyä ei voi korjata antamalla fotonille massaa."
+- [Major] solutions.md L225: "-kertainen" without comparator. Write: "b) kaistalla 4 on noin $11$-kertainen osumamäärä kaistaan 3 verrattuna (laskettu $11{,}43$)."
 
 ## Polish
-- [Minor] solutions.md, fy8-4-L2-06 answer — "Viiden pisteen sovituksesta tuloksen epävarmuus on" is compressed — "Kun suora sovitetaan viiteen pisteeseen, tuloksen epävarmuus on noin $0{,}02\,\text{pm}$".
-- [Minor] solutions.md, fy8-4-L3-05 momentum figure at 390 px (unchanged, carried) — the value lines under the triangle are very small (values also in the text) — enlarge the figure text at the next figure change.
-- [Minor] solutions.md, fy8-4-L3-05 reasonableness at 390 px (unchanged, carried) — the displayed E = hc/λ inside parentheses leaves "(" and ")," stranded — make it a sentence of its own.
+- [Minor] solutions.md L370: "... noin $4\,\text{nm}$ lyhyempi kuin $550\,\text{nm}$."
 
 ## Checked
-- Delta: own 390 px element captures of the built preview (fi), solutions opened: fy8-4-L2-06 (new Answer sentences) and fy8-4-L3-05 (1,5748 line, chains, figure, answer).
-- The changed text wraps inside the card; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+batch delta review: open-exercises-L2-1280-8; diff rows.

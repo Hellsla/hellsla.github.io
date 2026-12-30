@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8fa284fcddbdf9cf
+CONTENT-HASH: ce5ff0f425ebc414
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] solutions.md L370: "... on $14\,\text{nm}$ lyhyempi kuin $450\,\text{nm}$."
 
 ## Checked
-- Delta: own 390 px element captures of the built preview (fi), solutions opened: fy8-2-L3-06 (Reading the graph, answer, reasonableness, model answer).
-- The changed sentences wrap inside the card; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+batch delta review: open-exercises-L3-1280-7; diff rows.
