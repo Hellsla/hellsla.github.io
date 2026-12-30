@@ -331,7 +331,7 @@
         "Kerroin, että ensiökäämin vaihtovirta synnyttää rautasydämeen muuttuvan magneettivuon, joka kulkee toisiokäämin läpi.",
         "Selitin, että muuttuva vuo indusoi toisiokäämiin jännitteen, joka on verrannollinen kierrosten lukumäärään.",
         "Selitin, että tasavirran vuo ei muutu, joten tasavirralla toisiokäämiin ei indusoidu jännitettä.",
-        "Kytkin jännitteen muuttamisen siirtohäviöihin: suurjännitteellä virta ja häviöt ovat pienet."
+        "Yhdistin jännitteen muuttamisen siirtohäviöihin: suurjännitteellä virta ja häviöt ovat pienet."
       ],
       "optional": true
     },

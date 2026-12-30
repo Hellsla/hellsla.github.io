@@ -359,7 +359,7 @@
       "model": "Kun käämi pyörii, sen läpi kulkeva vuo vaihtelee kosinin tavoin: $\\Phi = BA\\cos(2\\pi f t)$. Induktiolain mukaan jännite on verrannollinen vuon muutosnopeuteen eli $\\Phi(t)$-kuvaajan jyrkkyyteen. Kun käämin taso on kohtisuorassa kenttää vastaan, vuo on suurimmillaan mutta ei hetkeen muutu, koska sivut liikkuvat kenttäviivojen suuntaisesti: jännite on nolla. Kun käämin taso on kentän suuntainen, vuo on nolla, mutta sivut liikkuvat kohtisuoraan kenttäviivojen poikki ja vuo muuttuu nopeimmin: jännite on suurin. Kosinikäyrän jyrkkyys vaihtelee sinin tavoin, joten jännite on $e = e_0 \\sin(2\\pi f t)$. Puolen kierroksen välein vuon muutoksen suunta kääntyy (vuo alkaa kasvaa pienenemisen sijaan), joten jännitteen merkki ja virran suunta vaihtuvat.",
       "criteria": [
         "Kerroin, että käämin pyöriessä sen läpi kulkeva vuo vaihtelee jaksollisesti arvojen $BA$ ja $-BA$ välillä.",
-        "Kytkin jännitteen vuon muutosnopeuteen enkä vuon suuruuteen.",
+        "Yhdistin jännitteen vuon muutosnopeuteen enkä vuon suuruuteen.",
         "Nimesin oikein asennot: jännite on nolla, kun käämin taso on kohtisuorassa kenttää vastaan, ja suurin, kun taso on kentän suuntainen.",
         "Selitin merkin vaihtumisen sillä, että vuon muutoksen suunta kääntyy puolen kierroksen välein."
       ]
